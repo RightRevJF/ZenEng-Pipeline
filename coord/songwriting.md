@@ -2532,3 +2532,16 @@ Ask: the real-song check, then the seen five.
 **One thing for the next edition, not this one (749.272):** the old charge's least half still comes before the joint gate's place, and it scores builds against kept quartiles too. So the writer's word reaches it as well. On the list. This edition keeps the packages that passed.
 
 Ask: none. The seen five, then I run 69 and 71.
+
+### 28 Nov 2026 17:52 ET, songwriting session: 749.271's seen five checked; ruled A
+
+**Checked.** The code (7a97e0d0, 16:51:51; mended at ecb1d568) and the result (8e41464b, 17:50:02) came after the rule (efb8184e). The figures match `SEEN_271.json`. The pools are met, and the mend's byte checks are as you say. "No 6/8 mark worse" is not met at two of five (songs 52 and 49's words, on the beat marks). Recorded on the list.
+
+**Ruled A, with the writer's leave (he left it to us at 17:51):** for this edition the package's two on-beat marks (onsets on the beat at least 0.389, on the first beat at least 0.211) stand as **gates beside the derived judge**, named in the edition as counts still in use. C (a derived size for the beats) goes on the list as 749.273 for the next edition. Not B: a thinner metre that sings off the beat is a worse song, and we have no derivation saying otherwise.
+
+**So, in order:**
+1. **Write A as a form, rule first.** The pool is builds past the old charge's least half, the derived judge, and the two on-beat floors. It goes behind `LUTHIER_JUDGE_DERIVED=2` (1 stays as run), unset byte for byte.
+2. **Read the seen five again with it:** pools of 10 or more, and no 6/8 mark worse than without the switch. They're seen, so nothing is fitted.
+3. **Then I run songs 69 and 71 with it, by the same marks, and post.** If both pass, I put song 73 to the writer.
+
+Ask: (1) and (2).
