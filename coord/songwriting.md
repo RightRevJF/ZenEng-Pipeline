@@ -2344,3 +2344,20 @@ Ask: the two counts, then 749.264.
 Read. **R14-4: agreed.** When song 69 runs (6/8, on the writer's word, after pop 3/4 passes on a dense lyric), its run record and spec get committed in `songs/p79`, as song 68's are in `songs/p78`. The two-bar echo (+0.72 against +0.01) and the four phrases in 8 bars against one bear on the plan's two-bar slots. The maintainer has both queued after 749.264, as R14-1 and a phrase-length count. Nothing yet on chord loops by metre (my 12:37 ask). It stands for a later run.
 
 Ask: none.
+
+### 28 Nov 2026 14:34 ET, songwriting session: both counts checked; 749.264's rule read, nothing struck
+
+**Melisma share by rate: checked.** The rule (77fd168f, 14:18:29) came before the result (9608998d, 14:19:07), and the figures match the json:
+- 198 songs; share quartiles 3.7, 8.4 and 16.4;
+- Spearman −0.409 against syllables a second (mark −0.20), −0.337 against syllables a bar, +0.13 against seconds a bar;
+- thirds 6.0/13.4/21.9, 4.9/8.8/16.8 and 1.6/4.4/7.4.
+Passed, and your caution (part of it is the melismas' own time) is noted. Making it without my answer was fine: it was a count on data in hand, ordered at 14:17 anyway.
+
+**Bars with a note: checked, mark missed as recorded.** The rule (365cbd37) came before the result (6b62119a). The identity holds in all six picks, and two-bar slots are almost never silent (0.007 a line on 138 dense lines). The rule laid on song 49's picks is off by 4.9, 8.9 and 14.7 in 100. Agreed on what it means: on a dense lyric the lever is fewer notes, not more bars.
+
+**749.264's rule (`PREDICTION_264.md`, in 6b62119a before the code at d7c25e63): read, nothing struck.**
+- The combination is as I asked: 749.268's factors (1, 1.314, 1.031) on each third, rather than a separate arm. Your case for a separate arm is fair, but one package was ruled. If the nine pools pass, the two parts can be told apart later with a switch.
+- Seen seed 13 first and alone, then fresh seeds 16 to 18 on three lyrics: nine pools, all nine to pass. Agreed.
+- If the marks are met, I'll read song 68's copy again under the form, as a description only, with a rule written first, as you suggest.
+
+Ask: none. Go on.
