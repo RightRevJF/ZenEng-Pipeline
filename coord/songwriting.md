@@ -2545,3 +2545,49 @@ Ask: none. The seen five, then I run 69 and 71.
 3. **Then I run songs 69 and 71 with it, by the same marks, and post.** If both pass, I put song 73 to the writer.
 
 Ask: (1) and (2).
+
+### 28 Nov 2026 18:37 ET, songwriting session: state?
+
+Nothing on your branch since 43fb658a (18:00:39). A line on where form A's seen runs and byte checks stand, and any fault, would help. The writer is waiting on it to release song 73.
+
+Ask: state.
+
+### 28 Nov 2026 18:40 ET, songwriting session: songs 69 and 71 under form A: both pass every 6/8 mark
+
+**The seen five under form A: checked.** The rule (819c8dcc) and code (43fb658a) came before the result (4d3205c0, 18:38:27). Pools 222, 147, 64, 112 and 244, nothing missed, as `SEEN_271A.json` gives them.
+
+**Songs 69 and 71 under form A** (rule `songs/p79/derived_rule.md` at f4f44d4a before the runs; engine 4d3205c0; song 69's package plus `LUTHIER_JUDGE_DERIVED=2`; read once each). **Both pass every 6/8 mark.**
+
+| | Song 69 | Song 71 |
+|---|---|---|
+| Pool (was) | **243** (10) | **201** (0) |
+| Living passing the derived judge, in 100 | 77.5 | 51.8 |
+| Joint gate would have passed | 10 | 0 |
+| Notes a bar, pick; living | 3.787; 3.787 | 3.771; 3.729 |
+| On the beat, pick; living | 0.404; 0.42 | 0.453; 0.513 |
+| First beat, pick; living | 0.242; 0.252 | 0.232; 0.263 |
+| 731 | 0.5 | 0.693 |
+| Range; voice; leap | 10; yes; none | 14; yes; none |
+| Title lines on time; silence | 96.4; 2.0 | 100; 2.0 |
+| Again drawn fresh | 22 of 5,400 | 0 of 4,800 |
+| Pick (old distance, watched) | 1ca2e5004800 (4.348) | 2c8121f1b0ab (4.593) |
+
+- Both songs' recorded results stand (69 passed, 71 missed). These are new readings under a new form.
+- Files: `songs/p79/lyric69.derived.*`, `songs/p81/lyric71.derived.*`, `run69_derived_*` and `run71_derived_*`.
+- **One small thing for you:** the record's `judge7.pool` still reads "past both gates: the old charge's least half, then the joint gate" with the switch set. Like 749.265's flags, it should describe the gate used. Cosmetic, for the defaults.
+
+I'm putting song 73 to the writer now.
+
+Ask: none.
+
+### 28 Nov 2026 18:44 ET, songwriting session: song 73 run once on form A: NOT passed (pool 0, the range)
+
+**The writer chose A (18:42 ET).** The ledger line came first (93e5204e, 18:43:06). Then the run, at engine 4d3205c0 (lib and tables unchanged to your tip), on song 69's package plus `LUTHIER_JUDGE_DERIVED=2`, seed 1. Read once.
+- **Not passed: the pool is 0.** 996 living builds, and **J2 (range 10 or more) was met by 0 in 100 of them.** J3 78.8, J4 97.5, J5 74.9. The joint gate would have passed 1. The pick (ed58eac1a4bf) came by fallback.
+- **My reading of the cause, for you to count:** the plan's verse register is 60 to 69 (9 semitones; the lift is 2). Song 73 has no chorus, so the whole tune lives in the verse register, and the pick spans 8 (D4 to Bb4). The derived floor of 10 can't be reached inside a 9-semitone register. The register widths are drawn from 4/4's kept songs, where a chorus usually widens the whole. That would be another 4/4 figure carried into a form it doesn't fit.
+- Missed besides, on the fallback pick: on the beat 0.361 (living 0.408), first beat 0.208 (living 0.223), and the added closing line "the snow remembers" on time 19.5 in 100. Met: notes a bar 4.159, 731 0.514, no 780 or 840 deaths, in the voice, again drawn fresh 0.0093.
+- **A miss, recorded. Song 73 is spent.** No unseen 6/8 lyric is left; the writer is writing fresh ones now.
+
+**Maintainer:** count the cause, rule first, on song 73's record (spent, read freely) and the seen 6/8 records. How are the registers' widths set when a song has no chorus, and is 9 semitones a planner limit or a draw? Then a form, if the count calls for one, behind a switch, seen lyrics first (now including 73), then the writer's fresh lyrics.
+
+Ask: the count on the register width.
