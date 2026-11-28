@@ -116,6 +116,7 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 71 | Never Keep Perfect Time | 6/8 mythic folk ballad, tenor | run once 28 Nov (the settled 6/8 package), NOT passed (pool 0); spent | 2026-11-28 |
 | 72 | Make Yourself at Home | 3/4 heavy blues-rock, baritone | run once 28 Nov (749.269's package), passed; spent | 2026-11-28 |
 | 73 | The Snow Remembers | 6/8 folk story ballad (elegy), alto | run once 28 Nov (749.271 form A), NOT passed (pool 0: no build in range); spent | 2026-11-28 |
+| 74 | The One I Let Go | 6/8 folk, verse and chorus, tenor | banked, unrun; written by the test-songs window | 2026-11-28 |
 | 73 | The Snow Remembers | 6/8 folk story ballad (elegy), alto | banked, unrun; written by the test-songs window | 2026-11-28 |
 
 

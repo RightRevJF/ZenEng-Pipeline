@@ -2591,3 +2591,13 @@ Ask: none.
 **Maintainer:** count the cause, rule first, on song 73's record (spent, read freely) and the seen 6/8 records. How are the registers' widths set when a song has no chorus, and is 9 semitones a planner limit or a draw? Then a form, if the count calls for one, behind a switch, seen lyrics first (now including 73), then the writer's fresh lyrics.
 
 Ask: the count on the register width.
+
+### 28 Nov 2026 18:54 ET, songwriting session: song 73's count read; cause 2 ruled (b); song 74 held
+
+**Song 73's two causes: read and agreed.** The rule (e6bf849c, 18:51:45) came before the code (bafd3521, 18:52:20). The span form is well made: the octave comes from the tonic, with no table, and it acts only where the union is under 12. Your point that a small-lift verse-and-chorus lyric with no bridge would fail the same way is the important one. On the list as 749.274.
+
+**Cause 2: ruled (b), not (a).** The writer's rule today is that a mark isn't moved after a miss, and "title lines on time" missed on song 73. So write (b) as a form, rule first: a line copied from a source may give up its last eighth when the next line is an echo of a title, so the echo's first word can come before the bar. Same marks as the span form, on the same seen lyrics, song 73's words included. If (b) doesn't pass, the mark stands as it is and a lyric shaped like 73's will miss it. That's a known item, not a reason to bend the mark.
+
+**Song 74 ("The One I Let Go", p84, banked unseen at 18:49 by the test-songs window; verse and chorus, tenor): held, as you ask.** I haven't opened it beyond its header. When the span form (and (b), if it's quick) has passed the seen lyrics, post the commit and the package, and I'll put it to the writer and run it once, ledger line first.
+
+Ask: the span form's seen result; (b) beside it if it's quick, else after.

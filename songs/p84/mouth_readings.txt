@@ -1,0 +1,50 @@
+Verse 1        7 syl 1.75/s fr  3.65 | Kettle on at six again
+Verse 1        6 syl 1.50/s fr  3.45 | her coat beside my coat
+Verse 1        7 syl 1.75/s fr  3.88 | twenty winters in this house
+Verse 1        6 syl 1.50/s fr  3.10 | and every one was good   <- held vowel close (UH in 'good')
+Verse 1        7 syl 1.75/s fr  4.08 | but the road out past the mill   <- held vowel close (IH in 'mill')
+Verse 1        6 syl 1.50/s fr  3.82 | still bends the way it did   <- held vowel close (IH in 'did'); cluster 4 at 'bends the'
+Verse 1        7 syl 1.75/s fr  4.17 | and some nights I take the bend
+Verse 1        6 syl 1.50/s fr  2.73 | as slow as I can go
+Chorus 1       5 syl 1.25/s fr  2.23 | The one I let go
+Chorus 1       7 syl 1.75/s fr  3.32 | took a part of me along
+Chorus 1       5 syl 1.25/s fr  2.90 | the one I kept close   <- cluster 4 at 'kept close'
+Chorus 1       7 syl 1.75/s fr  3.77 | never asked me where it's gone   <- cluster 4 at 'asked me'
+Chorus 1       5 syl 1.25/s fr  2.23 | the one I let go
+Verse 2        7 syl 1.75/s fr  3.88 | There were two of them that spring   <- held vowel close (IH in 'spring'); cluster 4 at 'that spring'
+Verse 2        6 syl 1.50/s fr  3.42 | and both of them were kind
+Verse 2        7 syl 1.75/s fr  3.45 | one was laughter at the fair
+Verse 2        6 syl 1.50/s fr  3.30 | and one was still as snow
+Verse 2        7 syl 1.75/s fr  3.92 | and the whole town had its say
+Verse 2        6 syl 1.50/s fr  3.10 | there's no such thing as two   <- held vowel close (UW in 'two')
+Verse 2        7 syl 1.75/s fr  3.50 | and the women said it too   <- held vowel close (UW in 'too')
+Verse 2        6 syl 1.50/s fr  2.83 | and so I made my choice
+Chorus 2       5 syl 1.25/s fr  2.23 | The one I let go
+Chorus 2       7 syl 1.75/s fr  3.32 | took a part of me along
+Chorus 2       5 syl 1.25/s fr  2.90 | the one I kept close   <- cluster 4 at 'kept close'
+Chorus 2       7 syl 1.75/s fr  3.77 | never asked me where it's gone   <- cluster 4 at 'asked me'
+Chorus 2       5 syl 1.25/s fr  2.23 | the one I let go
+Bridge         7 syl 1.75/s fr  3.75 | She said don't you write to me   <- held vowel close (IY in 'me')
+Bridge         6 syl 1.50/s fr  2.80 | and so I never did   <- held vowel close (IH in 'did')
+Bridge         7 syl 1.75/s fr  3.32 | but I write it every year   <- held vowel close (IH in 'year')
+Bridge         6 syl 1.50/s fr  3.35 | in frost upon the glass
+Bridge         7 syl 1.75/s fr  3.62 | and my wife has seen it there
+Bridge         6 syl 1.50/s fr  2.83 | and never says a word   <- held vowel close (ER in 'word')
+Chorus 3       5 syl 1.25/s fr  2.23 | The one I let go
+Chorus 3       7 syl 1.75/s fr  3.32 | took a part of me along
+Chorus 3       5 syl 1.25/s fr  2.90 | the one I kept close   <- cluster 4 at 'kept close'
+Chorus 3       7 syl 1.75/s fr  3.77 | never asked me where it's gone   <- cluster 4 at 'asked me'
+Chorus 3       5 syl 1.25/s fr  2.23 | the one I let go
+lines 37 | syllables median 6 | range 5 - 7 | flagged 16
+hook row: 'The One I Let Go' 5 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+212 words. Per 100 words (acclaimed hits; all hits):
+  I: 11.3  (7.6; 8.4)
+  you: 0.5  (4.5; 5.4)
+  I + you: 11.8  (12.9; 14.2)
+  named feelings: 0.0  (1.2; 1.5)
+  we: 0.0
+- No feeling is named. One plain feeling, stated late against the images, is allowed (acclaimed hits name about one in 100 words).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
