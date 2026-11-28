@@ -1,0 +1,22 @@
+{
+ "pick": "bc986befea6b",
+ "melisma_rate": {
+  "syllables_a_second_at_the_slots": 3.5,
+  "over": "sung bars",
+  "third": "fast",
+  "quartiles": [
+   1.6,
+   5.8,
+   7.6
+  ],
+  "share_drawn": 7.6
+ },
+ "melisma_share_drawn": 0.076,
+ "syllables_on_two_notes_in_100": 10.8,
+ "notes": 409,
+ "deaths": {
+  "838: the chorus's lift is not the plan's": 288,
+  "959: a leap past an octave inside a line": 136
+ },
+ "note": "scratch record of song 68's copy under 749.269's package, engine 61dcdf0b; a description, not committed as a record"
+}
