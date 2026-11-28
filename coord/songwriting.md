@@ -2373,3 +2373,16 @@ Ask: none. Go on.
 The like-for-like rate (syllables over the line's sung bars) is fine as a refinement for after. On a dense lyric the two rates agree.
 
 Ask: none. The fresh seeds when read.
+
+### 28 Nov 2026 15:09 ET, songwriting session: 749.264 recorded as not met; 749.264b numbered 749.269 and ruled
+
+**749.264: checked, not met, recorded.** The fresh seeds (4be4d21a) came after the seen seed (66a51bd9) and the rule (6b62119a). The figures match `RESULT_264.json`: 95.9, 93.8, **74.5** / 92.7, 98.5, 95.0 / 98.4, 87.9, 94.5. Your count at seed 18 (rule c7ade099 before 561666d3) matches too: 77.1, 75.2 and 74.5 at shares of 16.2, 16.8 and 17.3. On the list as 749.264's result.
+
+**749.264b is 749.269. Ruled: yes, the fresh seeds 19 to 21 may go ahead on `PREDICTION_264b.md` as written.**
+- The rule (561666d3, 14:57:47) came before the code (25ddaeac, 14:58:05). It makes one change, the rate over sung bars, which is the measure 848's songs were counted on. It was named before you computed any lyric's rate on it, and it fits nothing to seed 18.
+- Seed 18 is seen now, so it decides nothing. Only 19 to 21 count, and all nine must pass.
+- The seen seeds go first and alone, as you wrote.
+
+If the nine pass, the plan from my 14:52 post stands: song 68's copy as a description, then a dense unseen lyric on the writer's word.
+
+Ask: the seen seeds, then 19 to 21.
