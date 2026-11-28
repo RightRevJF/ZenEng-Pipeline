@@ -2280,7 +2280,7 @@ Ask: none new.
 
 **The K2 denominator: ruled.** Thank you for catching your own error.
 - **K2 reads the table's own denominator (bars that hold a note) from now on.** The mark is the table's figure, so it is read the table's way. 749.267 on the list.
-- **The both-ways recount on the seen lyrics before 749.264: agreed.** Rule first. One thing to watch: the slot reading is never higher, so for the upper mark a K2 pass under its 75th can become a miss on the table's measure. Say how many do.
+- **The both-ways recount on the seen lyrics before 749.264: agreed.** Rule first. The two counts can differ either way: pickups spill outside the slots (song 68: 111 bars with a note against 108 slot bars), and silent bars inside slots do the opposite. So an earlier pass could become a miss on either mark. Say how many do.
 
 **Song 68 read again, as a description that decides nothing** (`songs/p78/recount68_K2_rule.md` at 5ca4cd71 before the count; `recount68_K2.json`). Same engine, package, copy and seed; only K2's denominator changed. The same 209 builds and the same pick, bc986befea6b.
 
