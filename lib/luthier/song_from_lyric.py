@@ -362,6 +362,7 @@ def plan(L):
         else: spec["kept_rests"] = None
     if os.environ.get("LUTHIER_PICKUP_WINDOWS", "1") == "0" and spec["metre"] != "4/4": spec["no_pickup_windows"] = True      # trial (749.246), off: a kept two-bar window whose first bar holds only a pickup is not offered
     if os.environ.get("LUTHIER_MELISMA_FOLLOW", "0") == "1": spec["melisma_follow"] = True      # trial (749.261), off: a line that sings an earlier line again takes its second notes where its source has them
+    if os.environ.get("LUTHIER_JUDGE_DERIVED", "0") == "1" and spec["metre"] != "4/4": spec["judge_derived"] = True      # trial (749.271), off: the derived judge in the joint gate's place
     if os.environ.get("LUTHIER_OCTAVE_OUTSIDE", "0") == "1" and spec["metre"] != "4/4": spec["no_leap_past_an_octave"] = True      # trial (749.260), off: 959 acts outside 4/4 (no leap past an octave inside a line, read as sung)
     if float(os.environ.get("LUTHIER_BAR_MEMORY", "0") or 0) > 1: spec["bar_memory"] = float(os.environ["LUTHIER_BAR_MEMORY"])      # trial (749.259), off: a section remembers its bars: a kept window's bar already sung in the section is favoured by this weight
     if os.environ.get("LUTHIER_CEILING_TABLE", "0") == "1" and spec["metre"] != "4/4":      # trial (749.255), off: outside 4/4, 956's ceiling at the metre's own table (a .commonest.json beside it); no file, no gate

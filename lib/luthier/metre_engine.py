@@ -698,6 +698,16 @@ class Engine:
             if a_: r["pitch scaling"] = a_["alpha"]
             if b_: r["rhythm scaling"] = b_["alpha"]
         return {k: v for k, v in r.items() if k in self.Q}
+    def derived(self, notes):
+        """749.271: the derived judge's four quantities on a build's own notes (J1 failed its check on real tunes and is out). J2 range 10 or more (9 with five pitch classes or fewer); J3 the order of the beats on onsets; J4 the commonest pitch 0.43 or under (32 notes or more); J5 over half of moves a step."""
+        import collections as _c
+        ns = sorted(notes, key=lambda n: n["on"]); p = [n["p"] for n in ns]; q = self.BAR // 3 if self.BAR % 3 == 0 else self.BEAT
+        rng = max(p) - min(p); j2 = rng >= (9 if len(set(x % 12 for x in p)) <= 5 else 10); pos = _c.Counter(n["on"] % self.BAR for n in ns); e = self.BAR // 6
+        if self.S["metre"] == "6/8": v = [pos.get(e * i, 0) for i in range(6)]; j3 = v[0] >= v[3] >= (v[1] + v[2] + v[4] + v[5]) / 4.0
+        elif self.S["metre"] == "3/4": b_ = [pos.get(2 * e * i, 0) for i in range(3)]; o_ = [pos.get(2 * e * i + e, 0) for i in range(3)]; j3 = b_[0] >= b_[1] and b_[0] >= b_[2] and sum(b_) >= sum(o_)
+        else: j3 = True
+        j4 = (max(_c.Counter(p).values()) / len(p) <= 0.43) if len(p) >= 32 else True; mv = [abs(a - b) for a, b in zip(p, p[1:]) if a != b]; j5 = (sum(1 for d in mv if d <= 2) / len(mv) > 0.5) if mv else True
+        return dict(J2=bool(j2), J3=bool(j3), J4=bool(j4), J5=bool(j5), passes=bool(j2 and j3 and j4 and j5))
     def directed(self, notes):
         """863: readings with a direction known in advance, each made so that more is better. Surprise is each note's bits under the kept moves (given the move before where the
         table has pairs). 'low surprise': minus the mean, counted only above the kept lower quartile where the table gives one (too much is bad; a little too little is harmless).
@@ -771,7 +781,11 @@ class Engine:
             if J is not None:
                 for c in alive: c["d7"] = J.distance(c["readings"]); c["directed"] = self.directed(c["notes"])
                 half = float(np.median([c["charge"] for c in alive])); first = [c for c in alive if c["charge"] <= half]                           # 874 (749.62): the old charge gates first: the least half of the builds
-                ok = [c for c in first if c["d7"] <= J.gate]; band = ok; wgate = None; n_joint = len(ok)
+                ok = [c for c in first if c["d7"] <= J.gate]; band = ok; wgate = None; n_joint = len(ok); dj_ = None
+                if self.S.get("judge_derived"):                                                                                                     # trial (749.271), off: in the joint gate's place, four quantities read on the build's own notes, each range derived (PREDICTION_271.md); no table of songs
+                    for c in alive: c["dj"] = self.derived(c["notes"])
+                    ok = [c for c in first if c["dj"]["passes"]]; band = ok; n_joint = len(ok)
+                    dj_ = dict(living_passing_in_100=round(100 * float(np.mean([c["dj"]["passes"] for c in alive])), 1), **{k: round(100 * float(np.mean([c["dj"][k] for c in alive])), 1) for k in ("J2", "J3", "J4", "J5")}, past_the_old_charge_and_the_derived_judge=len(ok), the_joint_gate_would_have_passed=sum(1 for c in first if c["d7"] <= J.gate))
                 if self.WW and self.WW.get("gate") is not None:                                                                                     # 881: the words' gate: a build whose words fit its notes less well than nine kept songs in ten is passed over
                     sung_ = getattr(self, "as_sung", None)                                                                                         # 914 (749.91): the fit is read on the notes as sung, melismas placed, where the song's maker gives the engine the means
                     for c in alive: f_ = WW_.fit([x for x in (sung_(c["notes"]) if sung_ else c["notes"]) if x.get("melisma") != "second"], self.BAR, self.BEAT, parts=True); c["fit"] = f_["all"]; c["fit_len"] = f_["length"]; c["fit_h"] = f_["height"]
@@ -824,7 +838,7 @@ class Engine:
                         if chose_ is not None: chose_["the_pick_range"] = int(pick["readings"]["range"])
                     elif not in_(pick): self._key_pick["note"] = "no tune in the pool is inside the voice in the asked key: the engine's pick stands"
                 j7 = dict(kept_songs=J.n, readings_read_together=J.names, gate=round(J.gate, 3), a_kept_songs_usual_distance=round(J.usual, 3), kept_middle_half=[round(x, 3) for x in J.band], builds=len(alive), pass_the_gate=len(ok), in_the_kept_middle_half=len(band),
-                          builds_distance_quartiles=[round(float(x), 3) for x in np.quantile([c["d7"] for c in alive], (0.25, 0.5, 0.75))], pick_distance=round(pick["d7"], 3), pick_directed=pick["directed"], words_gate=wgate, pick_words_fit=WW_.fit(pick["notes"], self.BAR, self.BEAT, parts=True) if self.WW else None,
+                          derived_judge=dj_, builds_distance_quartiles=[round(float(x), 3) for x in np.quantile([c["d7"] for c in alive], (0.25, 0.5, 0.75))], pick_distance=round(pick["d7"], 3), pick_directed=pick["directed"], words_gate=wgate, pick_words_fit=WW_.fit(pick["notes"], self.BAR, self.BEAT, parts=True) if self.WW else None,
                           pool="past both gates: the old charge's least half, then the joint gate; the pick is the first of them in the order built" if ok else "no build passed the joint gate: the least distance among the old charge's least half", gates_passed=dict(old_charge_least_half=len(first), joint_gate=n_joint, words_gate=n_words_ if wgate else None), gates_removed=dict(old_charge=len(alive) - len(first), joint_gate=len(first) - n_joint, words_gate=(n_joint - n_words_) if wgate and not wgate.get("no build past the joint gate also passed: the gate is waived") else None), shortlist=[dict(fp=c["fp"], distance=round(c["d7"], 3), old_charge=round(c["charge"], 3), **{k_: round(v_, 3) for k_, v_ in c["directed"].items()}) for c in short],
                           the_old_pick=dict(fp=old_pick, distance=round(next(c["d7"] for c in alive if c["fp"] == old_pick), 3), passes=bool(next(c["d7"] for c in alive if c["fp"] == old_pick) <= J.gate)), withheld_reading_old_charge_of_the_pick=round(pick["charge"], 3), the_old_pick_notes=[[n["on"], n["p"], n["sec"]] for n in next(c["notes"] for c in alive if c["fp"] == old_pick)])
         if isinstance(j7, dict) and j7.get("builds") and chose_ is not None: j7["range_choice"] = chose_
