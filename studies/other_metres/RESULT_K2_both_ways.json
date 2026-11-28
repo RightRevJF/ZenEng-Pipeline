@@ -1,0 +1,118 @@
+{
+ "55 seed 13": {
+  "slot_bars": 142,
+  "pool_K2_median_slot": 2.69,
+  "pool_K2_median_table": 3.032,
+  "pool_bars_with_a_note_median": 126.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 91.2,
+  "six_table": 91.2,
+  "six_in_RESULT_261": 91.2,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.718,
+   "notes_a_bar_table": 3.19,
+   "bars_with_a_note": 121
+  }
+ },
+ "55 seed 14": {
+  "slot_bars": 142,
+  "pool_K2_median_slot": 2.768,
+  "pool_K2_median_table": 2.992,
+  "pool_bars_with_a_note_median": 131.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 91.2,
+  "six_table": 91.2,
+  "six_in_RESULT_261": 91.2,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.838,
+   "notes_a_bar_table": 3.124,
+   "bars_with_a_note": 129
+  }
+ },
+ "55 seed 15": {
+  "slot_bars": 142,
+  "pool_K2_median_slot": 2.563,
+  "pool_K2_median_table": 2.943,
+  "pool_bars_with_a_note_median": 124.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 96.8,
+  "six_table": 96.8,
+  "six_in_RESULT_261": 96.8,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.577,
+   "notes_a_bar_table": 2.952,
+   "bars_with_a_note": 124
+  }
+ },
+ "49 seed 13": {
+  "slot_bars": 128,
+  "pool_K2_median_slot": 2.672,
+  "pool_K2_median_table": 2.906,
+  "pool_bars_with_a_note_median": 119.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 94.4,
+  "six_table": 94.4,
+  "six_in_RESULT_261": 94.4,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.656,
+   "notes_a_bar_table": 3.009,
+   "bars_with_a_note": 113
+  }
+ },
+ "49 seed 14": {
+  "slot_bars": 128,
+  "pool_K2_median_slot": 2.555,
+  "pool_K2_median_table": 2.771,
+  "pool_bars_with_a_note_median": 118.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 99.6,
+  "six_table": 99.6,
+  "six_in_RESULT_261": 99.6,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.539,
+   "notes_a_bar_table": 2.754,
+   "bars_with_a_note": 118
+  }
+ },
+ "49 seed 15": {
+  "slot_bars": 128,
+  "pool_K2_median_slot": 2.617,
+  "pool_K2_median_table": 2.858,
+  "pool_bars_with_a_note_median": 118.0,
+  "K2_met_slot": 100.0,
+  "K2_met_table": 100.0,
+  "six_slot": 94.4,
+  "six_table": 94.4,
+  "six_in_RESULT_261": 94.4,
+  "same_run": true,
+  "side_slot": true,
+  "side_table": true,
+  "pick": {
+   "notes_a_bar": 2.688,
+   "notes_a_bar_table": 2.73,
+   "bars_with_a_note": 126
+  }
+ },
+ "pools that change side": 0,
+ "all the same run": true
+}

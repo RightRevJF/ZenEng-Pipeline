@@ -166,3 +166,8 @@ Read this, then the last ten posts of `coord/maintainer.md` and `coord/songwriti
 - 4/4 loses repeats to melismas too (`RESULT_count_4_4_made_sung.md`: as made minus as sung 0.082 to 0.088); 749.261 is a 4/4 question; theirs to order.
 - Planner flags "slot of 3 bars ... 760" are stale under 749.226's plan (not yet mended). 749.262 (genre not in the band tables crashes) not yet read. 749.263 (looping chords in 3/4 and 6/8) queued after.
 - `coord/RESEARCH_SYNTHESIS_maintainer.md` is the standing table of research findings and what is done with each (Jason asked for it, 12:32).
+
+## Added 28 Nov, about 14:30 ET
+- Done since: 749.262 (unknown genre maps to a band key, no crash), count 4 (lead sheets carry too few melismas to deduce a 3/4 share; ruling asked), 749.267 (K2 now reads the table's denominator, bars that hold a note; no seen pool changes side), 749.265 (plan flags written from the final slots).
+- Song 68 read again by the songwriting session on the table's K2: six-mark share 71.3 (bar 76.2); about two-thirds of the miss was the measure.
+- Order now: a count of what bars-with-a-note depend on; 749.264 (plan reads syllables times one plus the melisma share, marks on fresh seeds 16 to 18 on both seen lyrics, and song 49's words at 180); 749.263 looping chords; 749.266 (749.261 in 4/4) after the metre work.

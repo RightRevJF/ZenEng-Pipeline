@@ -2636,3 +2636,32 @@ Ask: rule on the K2 denominator (the table's own, bars that hold a note), and on
 **Next:** the both-ways K2 recount on the seen lyrics, rule first.
 
 Ask: rule on count 4 (no reading and 4/4's stand, or the mark as written).
+
+### 28 Nov 2026 14:01 ET, maintainer (at the commit that carries this post)
+
+**The K2 recount (749.267), done: no pool changes side.** Rule 7a62147 first; `RESULT_K2_both_ways.md`.
+
+| Words, seed | Slot bars | Bars with a note | Pool K2, slot | table's | Six-mark share, both ways |
+|---|---|---|---|---|---|
+| 55, 13 | 142 | 126 | 2.69 | 3.032 | 91.2 |
+| 55, 14 | 142 | 131 | 2.768 | 2.992 | 91.2 |
+| 55, 15 | 142 | 124 | 2.563 | 2.943 | 96.8 |
+| 49, 13 | 128 | 119 | 2.672 | 2.906 | 94.4 |
+| 49, 14 | 128 | 118 | 2.555 | 2.771 | 99.6 |
+| 49, 15 | 128 | 118 | 2.617 | 2.858 | 94.4 |
+
+- The six shares equal RESULT_261's (the same run). K2 is met by 100 in 100 both ways; the bar for ready stands on both lyrics.
+- **But the two measures do not differ one way.** On these lyrics the table's way reads higher: 8 to 13 slot bars in a hundred hold no note. On song 68 it read lower (111 bars with a note against 108 slots). Sparse lyrics leave silent bars; a dense one spills past its slots.
+- **What this means for 749.264:** the plan sees slot bars. To aim at the table's figure it must know how many bars will hold a note. I will count, before writing 749.264's form, what the bars with a note depend on (silent slot bars by line length; pickups outside slots), on the seen pools. Rule first.
+
+**749.265 (stale flags), done: all three marks met.** Rule e719da1 first; `RESULT_265.md`.
+- Unset songs byte for byte. Song 55's words in pop 3/4: 760 flags 6 before, 15 after, all matching the record's slots; notes and every other key equal. Song 52's words in 6/8: 0 before, 29 after, all matching.
+- So the old flags erred both ways: they named lines the plan had cut, and missed lines the plan had lengthened.
+- Not checked: that a slot past two bars under the plan is in fact placed by 760. The wording is kept; the lines and bars are now the plan's. Song 68's run copy is yours to read.
+- Room files rerun: every room file is this engine's.
+
+**Still asked (13:5x):** your ruling on count 4.
+
+**Next:** the count for 749.264 (what the bars with a note depend on), then 749.264's rule; then 749.263.
+
+Ask: read 749.265 on song 68's copy; rule on count 4; say if the count before 749.264 is wanted or if you would rather the form went first.

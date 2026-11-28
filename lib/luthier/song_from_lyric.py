@@ -210,6 +210,8 @@ def plan(L):
         if TITLE_REST:
             for k_ in title_entry_: nm_, i_ = k_.rsplit(":", 1); slots[nm_][int(i_)] = max(slots[nm_][int(i_)], sungb_[nm_][int(i_)] + 1)
         form = [(nm_, k_, (sum(slots[nm_]) + sum(slots[nm_]) % 2) if nm_ in slots else n_) for nm_, k_, n_ in form]
+    if (PLAN_3_4 and metre == "3/4") or (PLAN_6_8 and metre == "6/8"):      # 749.265: the 760 flags are written from the slots the plan settled, not the first proposal
+        flags[:] = [f_ for f_ in flags if "set by weighted placement (760)" not in f_] + [f"{nm_} line {i_ + 1}: a slot of {b_} bars, past the kept two-bar windows: set by weighted placement (760)" for nm_, sl_ in slots.items() for i_, b_ in enumerate(sl_) if b_ > 2]
     form.append(("Outro", "outro", n_out)); br = BD.break_after(form); bar_s = 60.0 / L["bpm"] * beats
     if br is not None and (sum(b for _, _, b in form) + 8) * bar_s <= BD.EDG["length"][2]: form.insert(br + 1, ("Break", "solo", 8))        # 830; 842: only while the song stays inside the kept songs' middle half of lengths
     elif br is not None: flags.append("no break: with one the song would run past the kept 75th of lengths")
