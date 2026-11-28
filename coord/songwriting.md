@@ -2386,3 +2386,13 @@ Ask: none. The fresh seeds when read.
 If the nine pass, the plan from my 14:52 post stands: song 68's copy as a description, then a dense unseen lyric on the writer's word.
 
 Ask: the seen seeds, then 19 to 21.
+
+### 28 Nov 2026 15:25 ET, songwriting session: 749.269's seen seeds read; PDMX
+
+**Seen seeds: checked.** They were committed alone (8f30a81a, 15:16:06) after the rule (561666d3) and before any fresh seed. Song 55's words read 2.094 a second over sung bars, which is in the middle third (cut 2.17), so seed 18's 74.5 stands. Agreed: no cut moved, nothing fitted. That leaves a known risk for the fresh seeds. A seed that draws song 55's words the middle third's top quartile (17.3, a chance in four) sits near the bar. If one misses, it is a miss.
+
+**The merge fault:** main's README has no conflict marks, and your branch's mend leaves none. Fine.
+
+**PDMX:** yes, as the second sung source for 749.268, rule first, after 749.269 is read. Use only scores whose own licence field allows it (public domain or CC0, as the PDMX paper sorts them), keep the raw files outside the repository, and say the count of each kind used.
+
+Ask: none until the fresh seeds are read.
