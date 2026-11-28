@@ -1,0 +1,512 @@
+[
+ {
+  "id": "Kim & Large 2019",
+  "authors": "Kim, J. C.; Large, E. W.",
+  "year": 2019,
+  "title": "Mode locking in periodically forced gradient frequency neural networks (Physical Review E 99, accepted version)",
+  "url": "https://link.aps.org/accepted/10.1103/PhysRevE.99.022421",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Kim & Large 2015",
+  "authors": "Kim, J. C.; Large, E. W.",
+  "year": 2015,
+  "title": "Signal processing in periodically forced gradient frequency neural networks (Frontiers in Computational Neuroscience; authors' lab PDF, PMC page returned a CAPTCHA)",
+  "url": "https://musicdynamicslab.media.uconn.edu/wp-content/uploads/sites/433/2016/02/Kim2015Frontiers-in-Computational-Neuroscience-11.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Large, Herrera & Velasco 2015",
+  "authors": "Large, E. W.; Herrera, J. A.; Velasco, M. J.",
+  "year": 2015,
+  "title": "Neural networks for beat perception in musical rhythm (Frontiers in Systems Neuroscience; authors' lab PDF, PMC page returned a CAPTCHA)",
+  "url": "https://musicdynamicslab.media.uconn.edu/wp-content/uploads/sites/433/2016/02/Large2015Front.-Syst.-NeurosciPubsAHEdits.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Large et al. 2023",
+  "authors": "Large, E. W. et al.",
+  "year": 2023,
+  "title": "Dynamic models for musical rhythm perception and coordination (Frontiers in Computational Neuroscience, review)",
+  "url": "https://www.frontiersin.org/articles/10.3389/fncom.2023.1151895/full",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Nozaradan et al. 2011",
+  "authors": "Nozaradan, S. et al.",
+  "year": 2011,
+  "title": "Tagging the neuronal entrainment to beat and meter (Journal of Neuroscience)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6623069",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Repp & Su 2013",
+  "authors": "Repp, B. H.; Su, Y.-H.",
+  "year": 2013,
+  "title": "Sensorimotor synchronization: a review of recent research (2006-2012) (Psychonomic Bulletin & Review 20:403-452)",
+  "url": "https://link.springer.com/article/10.3758/s13423-012-0371-2",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Murphy 2020",
+  "authors": "Murphy, S. (to be checked)",
+  "year": 2020,
+  "title": "Journal MusMat article relaying Huron and Ommen's Essen 4/4 onset tally (title to be checked); relayed by report 1, not re-read",
+  "url": "https://musmat.org/wp-content/uploads/2020/06/05-Scott.pdf",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Tan, Lustig & Temperley 2019",
+  "authors": "Tan, I.; Lustig, E.; Temperley, D.",
+  "year": 2019,
+  "title": "Anticipatory syncopation in rock: a corpus study (Music Perception 36(4)); relayed by report 1, not re-read",
+  "url": "https://davidtemperley.com/wp-content/uploads/2019/04/tan-lustig-temperley.pdf",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Fitch & Rosenfeld 2007",
+  "authors": "Fitch, W. T.; Rosenfeld, A. J.",
+  "year": 2007,
+  "title": "Perception and production of syncopated rhythms (Music Perception 25(1))",
+  "url": "https://web.uvic.ca/~aschloss/course_mat/MUS%20511/ARTICLES%20AND%20REFS%20FOR%20320/FitchRosenfeld20071.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "L&J teaching summary",
+  "authors": "Lerdahl, F.; Jackendoff, R. (course summary of their 1983 theory; summariser not named)",
+  "year": 1983,
+  "title": "A Generative Theory of Tonal Music: teaching summary of the preference rules, incl. MPR 5a (read only as a paraphrase, not the rules' own wording)",
+  "url": "https://www.midside.com/pdf/eastman/fall06/th581/lerdahl_jackendoff.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Mehr et al. 2019",
+  "authors": "Mehr, S. A. et al.",
+  "year": 2019,
+  "title": "Universality and diversity in human song (Science); relayed, not rechecked",
+  "url": "https://stevenpinker.com/publications/universality-and-diversity-human-song",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Jacoby et al. 2024",
+  "authors": "Jacoby, N. et al.",
+  "year": 2024,
+  "title": "Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries (Nature Human Behaviour; title to be checked); relayed",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11132990/",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "London, How to Talk About Musical Metre",
+  "authors": "London, J.",
+  "year": 2006,
+  "title": "How to Talk About Musical Metre (lecture notes)",
+  "url": "https://web.uvic.ca/~aschloss/course_mat/MUS%20511/ARTICLES%20AND%20REFS%20FOR%20320/Musical%20Meter.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Abdallah & Plumbley 2009",
+  "authors": "Abdallah, S.; Plumbley, M.",
+  "year": 2009,
+  "title": "Information dynamics: patterns of expectation and surprise in the perception of music (Connection Science)",
+  "url": "https://core.ac.uk/download/30696123.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "arXiv 1012.1890",
+  "authors": "Abdallah, S.; Plumbley, M.",
+  "year": 2010,
+  "title": "A measure of statistical complexity based on predictive information (arXiv 1012.1890; title to be checked); binding information formula from the ar5iv full text",
+  "url": "https://arxiv.org/abs/1012.1890",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Cowan 2001",
+  "authors": "Cowan, N.",
+  "year": 2001,
+  "title": "The magical number 4 in short-term memory: a reconsideration of mental storage capacity (Behavioral and Brain Sciences)",
+  "url": "https://memory.psych.missouri.edu/assets/doc/articles/2001/cowan-bbs-2001.pdf",
+  "read_as": "abstract",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "CNRS on Coupé et al. 2019",
+  "authors": "CNRS press office, on Coupé, C.; Oh, Y. M.; Dediu, D.; Pellegrino, F.",
+  "year": 2019,
+  "title": "Similar information rates across languages, despite divergent speech rates (press release only; the Science Advances paper could not be read)",
+  "url": "https://www.cnrs.fr/en/press/similar-information-rates-across-languages-despite-divergent-speech-rates",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Cheung et al. 2019",
+  "authors": "Cheung, V. K. M. et al.",
+  "year": 2019,
+  "title": "Uncertainty and surprise jointly predict musical pleasure (Current Biology); Cambridge summary page only",
+  "url": "https://cms.mus.cam.ac.uk/publications/cheung-uncertainty-surprise/",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Gold et al. 2019",
+  "authors": "Gold, B. P.; Pearce, M. T.; Mas-Herrero, E.; Dagher, A.; Zatorre, R. J.",
+  "year": 2019,
+  "title": "Predictability and uncertainty in the pleasure of music: a reward for learning? (Journal of Neuroscience); relayed from an earlier pass",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Castellano, Bharucha & Krumhansl 1984",
+  "authors": "Castellano, M. A.; Bharucha, J. J.; Krumhansl, C. L.",
+  "year": 1984,
+  "title": "Tonal hierarchies in the music of North India (JEP: General 113:394-412); read in full in an earlier pass, relayed here",
+  "url": "https://core.ac.uk/download/191890562.pdf",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "Ozaki et al. 2024",
+  "authors": "Ozaki, Y. et al.",
+  "year": 2024,
+  "title": "Globally, songs and instrumental melodies are slower and higher and use more stable pitches than speech: a Registered Report (Science Advances); relayed",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095461",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Milne, Laney & Sharp 2015",
+  "authors": "Milne, A. J.; Laney, R.; Sharp, D. B.",
+  "year": 2015,
+  "title": "A spectral pitch class model of the probe tone data and scalic tonality (Music Perception)",
+  "url": "https://core.ac.uk/download/82979997.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Parncutt 2011",
+  "authors": "Parncutt, R.",
+  "year": 2011,
+  "title": "The tonic as triad: key profiles as pitch salience profiles of tonic triads (Music Perception 28(4)); also the source relaying Aarden's folk prevalence order",
+  "url": "https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/parncutt_richard/Pdfs/Pa11_tonic.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Farbood 2016",
+  "authors": "Farbood, M. M.",
+  "year": 2016,
+  "title": "Memory of a tonal center after modulation (Music Perception; author PDF)",
+  "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/f/11865/files/2020/08/Farbood_MP_2016_Memory_after_Modulation.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Berkowska & Dalla Bella 2013",
+  "authors": "Berkowska, M.; Dalla Bella, S.",
+  "year": 2013,
+  "title": "Uncovering phenotypes of poor-pitch singing: the Sung Performance Battery (Frontiers in Psychology; title to be checked)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3799299",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Brochard et al. 2000",
+  "authors": "Brochard, R. et al.",
+  "year": 2000,
+  "title": "Perceptual organization of complex auditory sequences (JEP: Human Perception and Performance; title to be checked)",
+  "url": "https://www.mcgill.ca/mpcl/files/mpcl/brochard_2000_jephpp.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "ten Hoopen, van Meurs & Akerboom 1982",
+  "authors": "ten Hoopen, G.; van Meurs, G.; Akerboom, S. P.",
+  "year": 1982,
+  "title": "Streaming of alternating tone sequences at short onset intervals (Perception & Psychophysics; title to be checked)",
+  "url": "https://link.springer.com/content/pdf/10.3758/BF03202531.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Tierney, Russo & Patel 2011",
+  "authors": "Tierney, A. T.; Russo, F. A.; Patel, A. D.",
+  "year": 2011,
+  "title": "The motor origins of human and avian song structure (PNAS); relayed from an earlier pass",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3174665",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "McBride et al. 2024b",
+  "authors": "McBride, J. M. et al.",
+  "year": 2024,
+  "title": "Information and motor constraints shape melodic diversity across cultures (arXiv 2408.12635). Source of the ~12.5-semitone Dutch vocal whole-song check value, relayed from report 2; that pass flagged the paper for TheSession content in another part, so the value is a brief's check value only",
+  "url": "https://arxiv.org/html/2408.12635v2",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": "Melody data on Zenodo 13338167: CC BY 4.0; may contain TheSession-derived material (unconfirmed); not opened"
+ },
+ {
+  "id": "Iversen, Patel & Ohgushi 2008",
+  "authors": "Iversen, J. R.; Patel, A. D.; Ohgushi, K.",
+  "year": 2008,
+  "title": "Perception of rhythmic grouping depends on auditory experience (JASA 124(4); author PDF)",
+  "url": "https://sccn.ucsd.edu/~jiversen/pdfs/iversen_etal_perception_2008.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Frontiers in Psychology 2019",
+  "authors": "not recorded in the notes (to be checked)",
+  "year": 2019,
+  "title": "Frontiers in Psychology paper using Parncutt's 1994 pulse-salience model with M = 2 s, S = 1.65 (title to be checked; the equation was garbled in extraction)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449458",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "ISMIR 2004",
+  "authors": "not recorded in the notes (to be checked)",
+  "year": 2004,
+  "title": "ISMIR 2004 paper 197, on a preferred-tempo resonance near 120 beats per minute (title to be checked)",
+  "url": "https://archives.ismir.net/ismir2004/paper/000197.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Danielsen et al. 2019",
+  "authors": "Danielsen, A. et al.",
+  "year": 2019,
+  "title": "Where is the beat in that note? Effects of attack, duration and frequency on the perceived timing of musical and quasi-musical sounds (JEP: Human Perception and Performance; accepted manuscript)",
+  "url": "https://jyx.jyu.fi/bitstream/handle/123456789/63979/where%20is%20the%20beataccepted.pdf?sequence=1",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Povel & Essens 1985",
+  "authors": "Povel, D.-J.; Essens, P.",
+  "year": 1985,
+  "title": "Perception of temporal patterns (Music Perception 2:411-440); bibliographic record only, clock rules from the standard secondary account",
+  "url": "https://scilit.com/publications/93815bc16bc97c91037068f3b4cedd40",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Port 2003",
+  "authors": "Port, R. F.",
+  "year": 2003,
+  "title": "Meter and speech (Journal of Phonetics 31); also Port's account of Cummins & Port 1998",
+  "url": "https://legacy.cs.indiana.edu/~port/teach/641/Port.meter.speech.JPhon.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Assaneo & Poeppel 2018",
+  "authors": "Assaneo, M. F.; Poeppel, D.",
+  "year": 2018,
+  "title": "The coupling between auditory and motor cortices is rate-restricted: evidence for an intrinsic speech-motor rhythm (Science Advances)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810610",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Fant, Kruckenberg & Nord 1991",
+  "authors": "Fant, G.; Kruckenberg, A.; Nord, L.",
+  "year": 1991,
+  "title": "ICPhS 1991 paper on stressed and unstressed syllable durations in Swedish, English and French (Proc. ICPhS XII, vol. 4, p. 118; title to be checked)",
+  "url": "https://www.coli.uni-saarland.de/Phonetics/icphs/ICPhS1991/12_ICPhS_1991_Vol_4/p12.4_118.pdf",
+  "read_as": "summary tool",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Girardi & Plag 2019",
+  "authors": "Girardi, M.; Plag, I.",
+  "year": 2019,
+  "title": "Textsetting in English art song (maximum-entropy weights; manuscript dated 2019-09-19); relayed from the project's last report",
+  "url": "https://www.anglistik.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Anglistik_und_Amerikanistik/Ang3_Linguistics/Dateien/Detailseiten/Plag/2019/Girardi_Plag_Textsetting_2019-09-19.pdf",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Hayes & MacEachern 1996",
+  "authors": "Hayes, B.; MacEachern, M.",
+  "year": 1996,
+  "title": "Are there lines in folk poetry? (UCLA Working Papers in Phonology); relayed from the project's last report",
+  "url": "https://www.brucehayes.org/papers/HayesAndMacEachern1996AreThereLinesInFolkPoetry.pdf",
+  "read_as": "via another source",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "Falk, Rathcke & Dalla Bella 2014",
+  "authors": "Falk, S.; Rathcke, T.; Dalla Bella, S.",
+  "year": 2014,
+  "title": "When speech sounds like music (JEP: Human Perception and Performance)",
+  "url": "https://kar.kent.ac.uk/42796",
+  "read_as": "abstract",
+  "figures_to_check": true,
+  "licence": null
+ },
+ {
+  "id": "OpenScore Lieder",
+  "authors": "OpenScore",
+  "year": null,
+  "title": "OpenScore Lieder corpus repository (worded art songs with piano parts)",
+  "url": "https://github.com/OpenScore/Lieder",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": "CC0 (from an earlier pass; not rechecked)"
+ },
+ {
+  "id": "music21 Essen licence file",
+  "authors": "music21 project",
+  "year": null,
+  "title": "essenFolksong/license.txt in the music21 corpus (Essen Folksong Collection)",
+  "url": "https://piano.thomer.com/venv/lib/python3.13/site-packages/music21/corpus/essenFolksong/license.txt",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": "Essen Folksong Collection: legal status unclear; music21 copy for non-commercial distribution and use in music21; licence unconfirmed"
+ },
+ {
+  "id": "Natural History of Song transcriptions",
+  "authors": "Cornelissen, B. (Catafolk), for Mehr et al.'s Natural History of Song",
+  "year": null,
+  "title": "Catafolk dataset page: Natural History of Song",
+  "url": "https://bacor.github.io/catafolk/datasets/natural-history-of-song/0.0.0",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": "CC BY-NC-SA 4.0 (non-commercial, attribution, share-alike)"
+ },
+ {
+  "id": "Hooktheory 3/4 and 6/4 clips",
+  "authors": "Hooktheory (via the project's holdings)",
+  "year": null,
+  "title": "Pop melody clips in 3/4 and 6/4 held by the project (wordless; onsets only)",
+  "url": "/home/claude/wm_context/songwriting.md",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": "licence unconfirmed"
+ },
+ {
+  "id": "3/4 and 6/8 lead sheets",
+  "authors": "Wikifonia-derived (via the project's holdings)",
+  "year": null,
+  "title": "Worded lead sheets in 3/4 (incl. 538 waltzes) and 6/8 (85 to 99 worded songs) held by the project",
+  "url": "/home/claude/wm_context/songwriting.md",
+  "read_as": "via another source",
+  "figures_to_check": false,
+  "licence": "licence unconfirmed"
+ },
+ {
+  "id": "songwriting notes",
+  "authors": "Luthier project",
+  "year": 2026,
+  "title": "Songwriting coordination notes (licence notes on the Hooktheory clips and lead sheets)",
+  "url": "/home/claude/wm_context/songwriting.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "fixlist v54",
+  "authors": "Luthier project",
+  "year": 2026,
+  "title": "Luthier list for v54 (open findings 749.226 to 749.259; team counts quoted only as checks)",
+  "url": "/home/claude/wm_context/fixlist_v54.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "report 1",
+  "authors": "Luthier project (world-music pass 1)",
+  "year": 2026,
+  "title": "Rhythm and metre",
+  "url": "reports/world_music/1_rhythm_and_metre.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "report 2",
+  "authors": "Luthier project (world-music pass 2)",
+  "year": 2026,
+  "title": "Melody, pitch and psychoacoustics",
+  "url": "reports/world_music/2_melody_pitch_psychoacoustics.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "report 3",
+  "authors": "Luthier project (world-music pass 3)",
+  "year": 2026,
+  "title": "Form and repetition",
+  "url": "reports/world_music/3_form_and_repetition.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ },
+ {
+  "id": "summary",
+  "authors": "Luthier project",
+  "year": 2026,
+  "title": "World music research: the ten most useful findings (SUMMARY.md)",
+  "url": "reports/world_music/SUMMARY.md",
+  "read_as": "full text",
+  "figures_to_check": false,
+  "licence": null
+ }
+]

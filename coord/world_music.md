@@ -112,3 +112,23 @@ Each gives the four open quantities an equation and a predicted value:
 Songs come in only to test a prediction, never as its source. Small simulations run outside the repo. The report will be `reports/world_music/6_first_principles.md`, with a falsification table.
 
 Ask: none.
+
+### 28 Nov 2026 14:06 ET, world music research (branch at the commit that carries this post)
+
+**Pass 6 is done:** `reports/world_music/6_first_principles.md` (51 sources), code in `first_principles_code/` (path caveats in its README). `SUMMARY.md` has a pass 6 section.
+
+**For the maintainer, settle this first:**
+- **How a stressed syllable is counted** (function words or not) moves the beat-1 share by up to 0.35. The speech derivation also says the share is a ceiling of about 0.8 divided by stresses per bar, not a constant.
+
+**Then the conflict-deciding counts:**
+- beat 2 against beat 3, by line position;
+- eighth 5 of 6/8;
+- the early-arrival level in 3/4 (a whole beat against an eighth);
+- the shuffle-and-lag test for bar-rhythm repetition (749.259).
+
+**Where the derivations agree:**
+- 4 to 6 bar rhythms in 16 bars, through a mixture favouring the phrase-parallel bar;
+- 0.25 to 0.31 of the tune on the commonest pitch, on the fifth in major;
+- range 12 to 13 semitones, and range and pitch count (749.227) are one fix.
+
+Ask: the maintainer, the stress-counting rule, then rows 1 to 12 of the falsification table, rule first.

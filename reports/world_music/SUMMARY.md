@@ -1,11 +1,12 @@
 # World music research: the ten most useful findings
 
-28 November 2026, branch `world-music`. Five passes:
+28 November 2026, branch `world-music`. Five reading passes, then a sixth that derives the same answers from first principles:
 1. rhythm and metre;
 2. melody, pitch and psychoacoustics;
 3. form and repetition;
 4. music as a language;
-5. the world's traditions, region by region.
+5. the world's traditions, region by region;
+6. first principles: the same questions derived from mathematics, physics and perception.
 
 The ten findings below are ranked by how directly each bears on the 3/4 and 6/8 work. Every figure comes from the five reports beside this page, where each claim carries its link and its label. This page has no new figures and is not a result for the engine. The maintainer tests each idea rule first.
 
@@ -45,6 +46,22 @@ The three numbers the engine needs most still haven't been published for 3/4 or 
   This is our count of the Global Jukebox codes, not a published figure, and it needs redoing rule first. The scripts are in `cantometrics_count/`. Nobody has measured how long a call is against its response.
 - **No study ties 3/4 or 6/8 to lullabies or any feeling.** "Lullabies are in 6/8" traces back to a news feature, not a count.
 - **The engine's devices already have names in music theory.** The stress rule, early entry, a line sung again and the padded fourth bar each match a preference rule in Lerdahl and Jackendoff. The 4/4 figures left over outside 4/4 (749.256) are those rules' weights, not yet fitted for other metres.
+
+## Pass 6: the same questions, derived from first principles
+
+At the writer's word ("Stop... trying first to be emulative. Be novel"), five derivations from outside music corpora gave each open question an equation. Songs enter only as checks. The details are in `6_first_principles.md`, the code in `first_principles_code/`. Every value below is our inference until the counts are made.
+
+| Question | Derived answer | Do the derivations agree? |
+|---|---|---|
+| Beat one's share in 3/4 | About 0.42 to 0.52 of on-beat notes at moderate tempo, falling as the beat slows. For stressed syllables it depends on how many stresses a bar carries (about 0.8 divided by stresses per bar). | Yes, once one counting rule is settled: whether short words like "the" count as stressed moves the figure by up to 0.35 |
+| Beat three against beat two | Equal by the mathematics of time alone. Something else breaks the tie: line edges, the long-note-at-group-end law, or a "don't hold through a beat" rule | No. One count by line position settles it |
+| 6/8 | The first eighth is strongest, the fourth next; the sixth beats the second | Yes. The fifth eighth is disputed |
+| Early arrival | Never from timing alone; a style setting. In 3/4 a whole beat early, not an eighth. Ceilings for a melody alone run from 0.1 to 0.375 of strong beats; 3/4 tolerates fewer than 6/8 | The shape agrees; the ceilings differ |
+| Bar rhythms in 16 bars | 4 to 6, made by copying about 55 to 75 in 100 bars from the section, favouring the matching bar of the last phrase. A constant bonus can't do it; a mixture can | Yes, two independent routes |
+| Commonest pitch | 0.25 to 0.31 of the tune, on the fifth in major and the home note in minor. The engine's 0.39 to 0.42 is the level a single phrase needs to make its key clear | Yes, two independent routes |
+| Range | 12 to 13 semitones, never under 10, with at least 8 pitches. The 9-semitone range forces the engine's 6 pitches, so range and pitch count are one fix | Yes |
+
+The report's falsification table (36 rows) puts the conflict-deciding counts first.
 
 ## The first counts to make (cheapest first)
 

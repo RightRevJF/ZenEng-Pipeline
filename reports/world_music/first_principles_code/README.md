@@ -11,3 +11,5 @@ The simulations behind `../6_first_principles.md`. None of them reads song data:
 | `rhythm_math/` | combinatorics and Fourier analysis of rhythm (Q1 to Q3) | `python3 derive.py` (about 50 s; `--quick` about 20 s). Run from inside the folder |
 
 Seeds are fixed. Nothing under `lib/` or `tables/` is read or changed.
+
+**Known path caveats:** several scripts still write to or import from `/home/claude/fp_sims/...`, the folder they were first run in. These are `oscillators/devil.py`, `fixedpoint.py`, `anticip.py`, `grfnn.py` and `asym.py`, and every script in `information/`. Before rerunning, either change that path to this folder or link `/home/claude/fp_sims` to it (`ln -sfn "$PWD" /home/claude/fp_sims` from here). Scripts that import sibling modules must be run from their own folder without `-I`: `oscillators/gamma.py`, both `derive.py` files and the speech scripts. The speech README's note that the code lives outside the repository is out of date.
