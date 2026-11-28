@@ -1,0 +1,23 @@
+# Run 15 brief for the imaginers and the Skeptic (28 Nov 2026, the 18:17 ET pass; a paper pass)
+
+Project: judging great music from the notes alone (pitch, rhythm, harmony, form; words set aside), and turning what is found into rules the Luthier song engine can use. Yardstick: lasting love plus covers by other artists (outcome here: y_foreign within artist = the song was taken up by another artist; second outcome: an age-adjusted cover rate). Jason's conviction: music is math; the answers are in the notes.
+
+The system (since run 13), in order of weight:
+1. Let the data propose the formula: a search over a grammar of note features (and their z-differences/products) on a discovery set, confirmed once on a held-out set. From run 15: discovery on POOLED within-artist songs of Hooktheory (about 9,600 songs, transcribed hit choruses/verses, key known) and Lakh MIDI skyline melodies (about 5,800 songs, key unknown, so key-free features only); held-out third of artists of both sources.
+2. Compare real hit melodies with the engine's own melodies (unlimited fresh builds, 4/4, 3/4, 6/8); features that separate them are rules the engine breaks.
+3. Predict numbers, not directions (from memory span, learning by ear, breath, a comfortable beat near 0.6 s, cross-cultural counts).
+4. A song as a peak: score a melody and every one-note (and one-rhythm) edit on an intrinsic objective that never reads covers; does the original score best among its neighbours? Do covered songs sit on peaks more than others by the same artist?
+5. Papers rarely. This pass read one: card_1.md in this folder (McBride et al. 2025, arXiv 2408.12635: information and motor constraints; folk chroma entropy 1.7-2.8 bits/note; repetition fraction after stripping repeated runs: rhythm 71%, pitch 51%; total information T = H(chroma,duration) x L_NR, folk 80-144 bits; pitch-rhythm mutual information 0.05-0.15 bits; about 6 bits/s).
+
+Where things stand (read these if you want detail; all under studies/judging_research/):
+- run14/report.md and run14/experiments/*/RESULT.md (engine gap in 4/4 and 3/4, rule trials, building-block tables, Lakh replication, a failed search).
+- formulas_ledger.json (every formula a search has picked; never re-pick one): run 13's "rhythm_rep2 - step_share" leaned the predicted way on Hooktheory's sealed half (+0.017 vs +0.027 predicted) and on Lakh (+0.027 vs +0.03), neither clearing a bar.
+- ideas.json (138 ideas with status); run12/first_principles.md (the last one written).
+- Grammar code: run13/experiments/features13.py (61 base features), run14/experiments/features14.py (+ beat-circle Fourier bc1-4, RQA rqa_rr/rqa_det, form periods form_p1/2/4, contour_rep3), run15/experiments/features15.py (+ this pass's information family inf_* and building-block typicality blk_*).
+
+The engine's gap list (run 13 in 4/4, run 14 in 3/4; this pass reruns it on the latest engine and adds 6/8): real against engine medians, 4/4: repeated notes 0.18 vs 0.39 of intervals; commonest pitch 0.34 vs 0.46 of the time; rhythm 3-grams heard before 0.54 vs 0.36; phrase range 9 vs 5.7 semitones; notes a phrase 18 vs 9; distinct note lengths 4 vs 6. 3/4: repeated notes 0.065 vs 0.23; notes a phrase 18.5 vs 7.5; phrases in 8 bars 1 vs 4; pitch echo two bars later +0.01 vs +0.72 (the engine copies two-bar units). Building blocks: real songs lean on plain grid bars (4/4 straight eighths 4.3% of bars vs engine 0.1%; four quarters 3.1% vs 0.9%; 3/4 three quarters 14.2% vs 0.3%, dotted half 12.1% vs 1.4%) and on whole-bar repetition forms (AAAAAAAA, ABABABAB), never on the engine's two-bar loop after an opening bar (3/4 ABCBCBCB 16.7% of engine windows, 0 real). A gate on repeated notes raises "realness" about +0.5 log-odds; phrase length cannot be reached by any gate (the engine breathes after every lyric line).
+Run 13's realness score (how much like a typical hit a song is) went the WRONG way with uptake: sounding typical is not being covered.
+
+Retired, do not propose: S = 1 + g/pi. Listening tests by Jason are out. Physics vector results: no rich-get-richer in cover timing (so the age-adjusted cover rate is the honest second outcome); predictive information killed on whole Lakh songs; the performer's field waits on data; roughness and arrangement invariants are pilots.
+
+Rules for you: compute anything you like on the notes or engine builds (data in /home/claude/dl/run15/: hook15.json, lakh15.json, tables15.json, b_*.json builds, may still be building; /home/claude/dl/hooktheory/Hooktheory.json.gz), but NEVER read an outcome (y, y_foreign, covers, fitness.json, data/*discogs*.json, or the data pack's covers files). Do not commit or push anything. Write in plain language.
