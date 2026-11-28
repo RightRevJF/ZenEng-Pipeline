@@ -1,0 +1,839 @@
+{
+ "four_four": {
+  "real_bars": 107943,
+  "engine_bars": 164976,
+  "distinct_real": 9560,
+  "distinct_engine": 4446,
+  "top_real_cells": [
+   {
+    "cell": "x.x.x.x.x.x.x.x.",
+    "real_share": 0.042920800793011124,
+    "engine_share": 0.0011638056444573757
+   },
+   {
+    "cell": "x...............",
+    "real_share": 0.039650556312127695,
+    "engine_share": 0.012510910677916789
+   },
+   {
+    "cell": "x...x...x...x...",
+    "real_share": 0.031386935697544076,
+    "engine_share": 0.008940694404034527
+   },
+   {
+    "cell": "x.......x.......",
+    "real_share": 0.02243776808130217,
+    "engine_share": 0.002588255261371351
+   },
+   {
+    "cell": "..x.x.x.x.x.x.x.",
+    "real_share": 0.013747996627849883,
+    "engine_share": 0.0027882843565124626
+   },
+   {
+    "cell": "x.....x.....x...",
+    "real_share": 0.012052657421046293,
+    "engine_share": 0.0014911259819610125
+   },
+   {
+    "cell": "..........x.x.x.",
+    "real_share": 0.011756204663572441,
+    "engine_share": 0.012426049849675104
+   },
+   {
+    "cell": "xxxxxxxxxxxxxxxx",
+    "real_share": 0.011487544352111762,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x...x...x...x.x.",
+    "real_share": 0.010774204904440306,
+    "engine_share": 0.003558093298419164
+   },
+   {
+    "cell": "....x...x...x...",
+    "real_share": 0.010310997470887413,
+    "engine_share": 0.006079672194743478
+   },
+   {
+    "cell": "............x.x.",
+    "real_share": 0.009430903347136916,
+    "engine_share": 0.034411065852002716
+   },
+   {
+    "cell": "x.......x...x...",
+    "real_share": 0.009356790157768451,
+    "engine_share": 0.00404907380467462
+   },
+   {
+    "cell": "x...........x...",
+    "real_share": 0.00896769591358402,
+    "engine_share": 0.0015032489574241103
+   },
+   {
+    "cell": "x.x.x.x...x.x.x.",
+    "real_share": 0.00836552624996526,
+    "engine_share": 0.0010183299389002036
+   },
+   {
+    "cell": "x.........x.x.x.",
+    "real_share": 0.008004224451794002,
+    "engine_share": 0.004837067209775967
+   },
+   {
+    "cell": "x...........x.x.",
+    "real_share": 0.007939375411096598,
+    "engine_share": 0.0027458539423916204
+   },
+   {
+    "cell": "..............x.",
+    "real_share": 0.00775409243767544,
+    "engine_share": 0.03298661623508874
+   },
+   {
+    "cell": "........x.x.x.x.",
+    "real_share": 0.007337205747477835,
+    "engine_share": 0.0040066433905537775
+   },
+   {
+    "cell": "x...x...x.......",
+    "real_share": 0.006790620975885421,
+    "engine_share": 0.003455048006982834
+   },
+   {
+    "cell": "x.x.x.x.x...x.x.",
+    "real_share": 0.006633130448477438,
+    "engine_share": 0.0016366016875181844
+   }
+  ],
+  "over_in_real": [
+   {
+    "cell": "xxxxxxxxxxxxxxxx",
+    "log_ratio": 7.489601563946862,
+    "real_share": 0.011487544352111762,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.....x.x..x..x.",
+    "log_ratio": 4.9909015920265265,
+    "real_share": 0.0009356790157768451,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.x.x.x.x..x..x.",
+    "log_ratio": 4.656388219890646,
+    "real_share": 0.0013433015573033917,
+    "engine_share": 6.061487731548832e-06
+   },
+   {
+    "cell": "x.....xxx..x..x.",
+    "log_ratio": 4.585436483918362,
+    "real_share": 0.0006206979609608775,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x..x..x..x..x..x",
+    "log_ratio": 4.434955532980066,
+    "real_share": 0.0010746412458427133,
+    "engine_share": 6.061487731548832e-06
+   },
+   {
+    "cell": "x..xx.x.x.x.x.x.",
+    "log_ratio": 4.3549128253065295,
+    "real_share": 0.0004909998795660673,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x..xx..xx..xx..x",
+    "log_ratio": 4.3549128253065295,
+    "real_share": 0.0004909998795660673,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.x.x.x.x.x.xxxx",
+    "log_ratio": 4.237129789650146,
+    "real_share": 0.00043541498753972004,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "xxx.x.x.x.x.x.x.",
+    "log_ratio": 4.216076380452313,
+    "real_share": 0.0004261508388686622,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.x.xxx.x.x.xxx.",
+    "log_ratio": 4.172591268512575,
+    "real_share": 0.00040762254152654643,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "xx.xx.xx.xx.x.x.",
+    "log_ratio": 4.150118412660516,
+    "real_share": 0.00039835839285548856,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.xxx.xxx.xxx.xx",
+    "log_ratio": 4.127128894435818,
+    "real_share": 0.0003890942441844307,
+    "engine_share": 0.0
+   },
+   {
+    "cell": ".xxxxxxxxxxxxxxx",
+    "log_ratio": 4.127128894435818,
+    "real_share": 0.0003890942441844307,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "xxxxx.x.x.x.x.x.",
+    "log_ratio": 4.103598397025624,
+    "real_share": 0.0003798300955133728,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "..x.x.xx..x.x.xx",
+    "log_ratio": 4.054808232856192,
+    "real_share": 0.0003613017981712571,
+    "engine_share": 0.0
+   }
+  ],
+  "over_in_engine": [
+   {
+    "cell": "x....x...x.x....",
+    "log_ratio": -7.287566130918997,
+    "real_share": 0.0,
+    "engine_share": 0.012771554650373388
+   },
+   {
+    "cell": "....x....x.x....",
+    "log_ratio": -6.612284963888444,
+    "real_share": 0.0,
+    "engine_share": 0.006497914848220347
+   },
+   {
+    "cell": ".....x...x.x....",
+    "log_ratio": -6.36389529174722,
+    "real_share": 0.0,
+    "engine_share": 0.005067403743574823
+   },
+   {
+    "cell": ".....x...x......",
+    "log_ratio": -5.905059653116044,
+    "real_share": 0.0,
+    "engine_share": 0.003200465522257783
+   },
+   {
+    "cell": "..x.x.x...xx....",
+    "log_ratio": -5.681443400304023,
+    "real_share": 0.0,
+    "engine_share": 0.002557947822713607
+   },
+   {
+    "cell": "x.x..x.x.x.x....",
+    "log_ratio": -5.55564964090156,
+    "real_share": 0.0,
+    "engine_share": 0.002254873436136165
+   },
+   {
+    "cell": "..x.x.x...x....x",
+    "log_ratio": -5.380274411797898,
+    "real_share": 0.0,
+    "engine_share": 0.0018911841722432355
+   },
+   {
+    "cell": "...x....x.......",
+    "log_ratio": -5.29703170139369,
+    "real_share": 9.264148671057873e-06,
+    "engine_share": 0.003485355445640578
+   },
+   {
+    "cell": "x.x..x.x.x.xx...",
+    "log_ratio": -5.239873287553742,
+    "real_share": 0.0,
+    "engine_share": 0.0016426631752497333
+   },
+   {
+    "cell": "x....x.....x....",
+    "log_ratio": -5.239873287553742,
+    "real_share": 0.0,
+    "engine_share": 0.0016426631752497333
+   },
+   {
+    "cell": "....x.x.x.x....x",
+    "log_ratio": -5.202415725018842,
+    "real_share": 0.0,
+    "engine_share": 0.001582048297934245
+   },
+   {
+    "cell": "x.xxxx..x..xx...",
+    "log_ratio": -5.127132664598293,
+    "real_share": 0.0,
+    "engine_share": 0.0014668800310348171
+   },
+   {
+    "cell": "x...xx.xx.x.x...",
+    "log_ratio": -5.102131362392876,
+    "real_share": 0.0,
+    "engine_share": 0.0014305111046455242
+   },
+   {
+    "cell": "..x...x.x.x....x",
+    "log_ratio": -4.952191215101961,
+    "real_share": 0.0,
+    "engine_share": 0.0012304820095044129
+   },
+   {
+    "cell": "....xx.xx.x.x...",
+    "log_ratio": -4.949737226140394,
+    "real_share": 9.264148671057873e-06,
+    "engine_share": 0.0024609640190088257
+   }
+  ],
+  "top_real_forms": [
+   {
+    "form": "ABCDEFGH",
+    "real_share": 0.07438801112090594,
+    "engine_share": 0.08671569962771271
+   },
+   {
+    "form": "AAAAAAAA",
+    "real_share": 0.035125788295924595,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCDABCD",
+    "real_share": 0.024411744761646436,
+    "engine_share": 0.007491146826477799
+   },
+   {
+    "form": "ABABABAB",
+    "real_share": 0.02420831355529938,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCD----",
+    "real_share": 0.02041093103682105,
+    "engine_share": 0.00013620266957232362
+   },
+   {
+    "form": "ABCDABCE",
+    "real_share": 0.019258154200854413,
+    "engine_share": 0.003949877417597385
+   },
+   {
+    "form": "ABCDEFG-",
+    "real_share": 0.014782667661219231,
+    "engine_share": 0.005130300553890856
+   },
+   {
+    "form": "ABCDAEFG",
+    "real_share": 0.014104563640062386,
+    "engine_share": 0.010669209116498683
+   },
+   {
+    "form": "ABCDABEF",
+    "real_share": 0.013290838814674171,
+    "engine_share": 0.01166802869336239
+   },
+   {
+    "form": "ABACABAC",
+    "real_share": 0.013155218010442803,
+    "engine_share": 0.00263325161173159
+   },
+   {
+    "form": "ABACDEFG",
+    "real_share": 0.012002441174476165,
+    "engine_share": 0.009942794878779623
+   },
+   {
+    "form": "ABCDEBFG",
+    "real_share": 0.009086593883501729,
+    "engine_share": 0.02778534459275402
+   },
+   {
+    "form": "ABCBDEFG",
+    "real_share": 0.009018783481386045,
+    "engine_share": 0.02106601289385272
+   },
+   {
+    "form": "ABACABAD",
+    "real_share": 0.00895097307927036,
+    "engine_share": 0.0034504676291655318
+   },
+   {
+    "form": "ABABABAC",
+    "real_share": 0.008815352275038992,
+    "engine_share": 0.00013620266957232362
+   }
+  ],
+  "top_engine_forms": [
+   {
+    "form": "ABCDEFGH",
+    "engine_share": 0.08671569962771271,
+    "real_share": 0.07438801112090594
+   },
+   {
+    "form": "ABCDEFCG",
+    "engine_share": 0.028829565059475166,
+    "real_share": 0.006441988200990032
+   },
+   {
+    "form": "ABCDEBFG",
+    "engine_share": 0.02778534459275402,
+    "real_share": 0.009086593883501729
+   },
+   {
+    "form": "ABCDEFCD",
+    "engine_share": 0.022655044038863162,
+    "real_share": 0.00447548653963518
+   },
+   {
+    "form": "ABCBDEFG",
+    "engine_share": 0.02106601289385272,
+    "real_share": 0.009018783481386045
+   },
+   {
+    "form": "ABCD-EFG",
+    "engine_share": 0.020203395986561335,
+    "real_share": 0.0006781040211568455
+   },
+   {
+    "form": "AABABABC",
+    "engine_share": 0.01997639153727413,
+    "real_share": 0.00020343120634705363
+   },
+   {
+    "form": "ABCDEFGD",
+    "engine_share": 0.014619086534096068,
+    "real_share": 0.006441988200990032
+   }
+  ],
+  "top10_real_cover_real": 0.20652566632389316,
+  "top10_real_cover_engine": 0.05154689166909126,
+  "distinct_letters_real_mean": 4.755882552383536,
+  "distinct_letters_engine_mean": 5.635794061563606
+ },
+ "three_four": {
+  "real_bars": 6118,
+  "engine_bars": 25574,
+  "distinct_real": 400,
+  "distinct_engine": 140,
+  "top_real_cells": [
+   {
+    "cell": "x...x...x...",
+    "real_share": 0.14187643020594964,
+    "engine_share": 0.0028935637757097053
+   },
+   {
+    "cell": "x...........",
+    "real_share": 0.12062765609676365,
+    "engine_share": 0.013646672401657935
+   },
+   {
+    "cell": "x.x.x.x.x.x.",
+    "real_share": 0.09986923831317424,
+    "engine_share": 0.14538202862282004
+   },
+   {
+    "cell": "x.......x...",
+    "real_share": 0.06963059823471723,
+    "engine_share": 3.910221318526629e-05
+   },
+   {
+    "cell": "x.....x.x.x.",
+    "real_share": 0.03007518796992481,
+    "engine_share": 0.005748025338234144
+   },
+   {
+    "cell": "x.......x.x.",
+    "real_share": 0.029748283752860413,
+    "engine_share": 0.0010557597560021898
+   },
+   {
+    "cell": "x...x.......",
+    "real_share": 0.022556390977443608,
+    "engine_share": 0.00547430984593728
+   },
+   {
+    "cell": "x.....x.....",
+    "real_share": 0.021085322000653807,
+    "engine_share": 0.10236959411902714
+   },
+   {
+    "cell": "x...x...x.x.",
+    "real_share": 0.019941157240928407,
+    "engine_share": 0.08899663720966607
+   },
+   {
+    "cell": "x.....x.x...",
+    "real_share": 0.018633540372670808,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "....x...x...",
+    "real_share": 0.018470088264138606,
+    "engine_share": 0.0007820442637053258
+   },
+   {
+    "cell": "x...x.....x.",
+    "real_share": 0.017979731938542007,
+    "engine_share": 0.002463439430671776
+   },
+   {
+    "cell": "x...x.x.x.x.",
+    "real_share": 0.017489375612945408,
+    "engine_share": 0.05853601313834363
+   },
+   {
+    "cell": "x.x.x...x...",
+    "real_share": 0.017325923504413206,
+    "engine_share": 0.021388910612340658
+   },
+   {
+    "cell": "x...x.x.x...",
+    "real_share": 0.014874141876430207,
+    "engine_share": 0.0030499726284507703
+   },
+   {
+    "cell": "x.x.x.......",
+    "real_share": 0.014710689767898006,
+    "engine_share": 0.02021584421678267
+   },
+   {
+    "cell": "........x...",
+    "real_share": 0.014056881333769205,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.........x.",
+    "real_share": 0.013403072899640406,
+    "engine_share": 0.10475482912332838
+   },
+   {
+    "cell": "x.x.x.x.x...",
+    "real_share": 0.012585812356979404,
+    "engine_share": 0.0070775005865331975
+   },
+   {
+    "cell": "........x.x.",
+    "real_share": 0.011932003922850605,
+    "engine_share": 0.0006256354109642606
+   }
+  ],
+  "over_in_real": [
+   {
+    "cell": "x.......x...",
+    "log_ratio": 6.736104842915367,
+    "real_share": 0.06963059823471723,
+    "engine_share": 3.910221318526629e-05
+   },
+   {
+    "cell": "x.....x.x...",
+    "log_ratio": 6.117400138609939,
+    "real_share": 0.018633540372670808,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "........x...",
+    "log_ratio": 5.838376128901272,
+    "real_share": 0.014056881333769205,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "xxxxxxxxxxxx",
+    "log_ratio": 5.562122752273114,
+    "real_share": 0.010624387054593004,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "....x.......",
+    "log_ratio": 4.955986948702798,
+    "real_share": 0.005720823798627002,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.........xx",
+    "log_ratio": 4.868975571713168,
+    "real_share": 0.005230467473030402,
+    "engine_share": 0.0
+   },
+   {
+    "cell": "x.x...x.x...",
+    "log_ratio": 3.9627351756925133,
+    "real_share": 0.006374632232755802,
+    "engine_share": 7.820442637053257e-05
+   },
+   {
+    "cell": "x...x...x...",
+    "log_ratio": 3.822323021975769,
+    "real_share": 0.14187643020594964,
+    "engine_share": 0.0028935637757097053
+   },
+   {
+    "cell": "x.......x.x.",
+    "log_ratio": 3.249749652912904,
+    "real_share": 0.029748283752860413,
+    "engine_share": 0.0010557597560021898
+   },
+   {
+    "cell": "....x...x...",
+    "log_ratio": 3.0641440209177597,
+    "real_share": 0.018470088264138606,
+    "engine_share": 0.0007820442637053258
+   },
+   {
+    "cell": "........x.x.",
+    "log_ratio": 2.8433197593946407,
+    "real_share": 0.011932003922850605,
+    "engine_share": 0.0006256354109642606
+   },
+   {
+    "cell": "x.x.........",
+    "log_ratio": 2.408559941933463,
+    "real_share": 0.0049035632559660015,
+    "engine_share": 0.0003910221318526629
+   },
+   {
+    "cell": "x...........",
+    "log_ratio": 2.11983277671143,
+    "real_share": 0.12062765609676365,
+    "engine_share": 0.013646672401657935
+   },
+   {
+    "cell": "x...x.....x.",
+    "log_ratio": 1.92311512819935,
+    "real_share": 0.017979731938542007,
+    "engine_share": 0.002463439430671776
+   },
+   {
+    "cell": "x.....x.x.x.",
+    "log_ratio": 1.5956115615608977,
+    "real_share": 0.03007518796992481,
+    "engine_share": 0.005748025338234144
+   }
+  ],
+  "over_in_engine": [
+   {
+    "cell": "x..x......x.",
+    "log_ratio": -5.3525656319201556,
+    "real_share": 0.0,
+    "engine_share": 0.03253304137014155
+   },
+   {
+    "cell": "x...x.x..x..",
+    "log_ratio": -4.471076406784673,
+    "real_share": 0.0,
+    "engine_share": 0.013451161335731602
+   },
+   {
+    "cell": "x...xxx.xxx.",
+    "log_ratio": -4.423589740518684,
+    "real_share": 0.0,
+    "engine_share": 0.012825525924767342
+   },
+   {
+    "cell": "x...xxx.....",
+    "log_ratio": -4.389583372533489,
+    "real_share": 0.0,
+    "engine_share": 0.012395401579729412
+   },
+   {
+    "cell": "xxx.x.....x.",
+    "log_ratio": -3.9602507830186813,
+    "real_share": 0.0,
+    "engine_share": 0.008055055916164854
+   },
+   {
+    "cell": "x...x.x.xxx.",
+    "log_ratio": -3.5475129155814376,
+    "real_share": 0.0,
+    "engine_share": 0.005317900993196215
+   },
+   {
+    "cell": "x...x.xx....",
+    "log_ratio": -3.4950664402088947,
+    "real_share": 0.0,
+    "engine_share": 0.005044185500899351
+   },
+   {
+    "cell": "x.x.x.xx....",
+    "log_ratio": -3.0281350100001294,
+    "real_share": 0.00016345210853220007,
+    "engine_share": 0.006334558536013138
+   },
+   {
+    "cell": "x...xxx...x.",
+    "log_ratio": -2.8470396949294194,
+    "real_share": 0.0,
+    "engine_share": 0.002619848283412841
+   },
+   {
+    "cell": "x.x.x...x.xx",
+    "log_ratio": -2.770666716144846,
+    "real_share": 0.00032690421706440013,
+    "engine_share": 0.007351216078830062
+   },
+   {
+    "cell": "x...x...xxx.",
+    "log_ratio": -2.4669843023466234,
+    "real_share": 0.0004903563255966002,
+    "engine_share": 0.007233909439274263
+   },
+   {
+    "cell": "x..x..x.....",
+    "log_ratio": -2.444511446494565,
+    "real_share": 0.002288329519450801,
+    "engine_share": 0.02662860717916634
+   },
+   {
+    "cell": "..........x.",
+    "log_ratio": -2.367772303539782,
+    "real_share": 0.005884275907159202,
+    "engine_share": 0.060882145929459605
+   },
+   {
+    "cell": "x...x.x.....",
+    "log_ratio": -2.2071544579303,
+    "real_share": 0.008009153318077803,
+    "engine_share": 0.07007116602799718
+   },
+   {
+    "cell": "x.........x.",
+    "log_ratio": -2.1022634554616175,
+    "real_share": 0.013403072899640406,
+    "engine_share": 0.10475482912332838
+   }
+  ],
+  "top_real_forms": [
+   {
+    "form": "AAAAAAAA",
+    "real_share": 0.07806691449814127,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABABABAB",
+    "real_share": 0.028500619578686492,
+    "engine_share": 0.0003125
+   },
+   {
+    "form": "ABCDEFGH",
+    "real_share": 0.01734820322180917,
+    "engine_share": 0.0109375
+   },
+   {
+    "form": "AAABAAAB",
+    "real_share": 0.013630731102850062,
+    "engine_share": 0.0
+   },
+   {
+    "form": "AAAAAAAB",
+    "real_share": 0.013630731102850062,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABBBBBBB",
+    "real_share": 0.011152416356877323,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCDABCD",
+    "real_share": 0.008674101610904586,
+    "engine_share": 0.000625
+   },
+   {
+    "form": "ABCDABCE",
+    "real_share": 0.007434944237918215,
+    "engine_share": 0.0
+   },
+   {
+    "form": "AABCAABD",
+    "real_share": 0.007434944237918215,
+    "engine_share": 0.0
+   },
+   {
+    "form": "AABCAABC",
+    "real_share": 0.007434944237918215,
+    "engine_share": 0.0
+   },
+   {
+    "form": "AAAAAABC",
+    "real_share": 0.007434944237918215,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABACABAC",
+    "real_share": 0.007434944237918215,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCDEFG-",
+    "real_share": 0.006195786864931847,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCD----",
+    "real_share": 0.006195786864931847,
+    "engine_share": 0.0
+   },
+   {
+    "form": "ABCDEBFG",
+    "real_share": 0.006195786864931847,
+    "engine_share": 0.0021875
+   }
+  ],
+  "top_engine_forms": [
+   {
+    "form": "ABCBCBCB",
+    "engine_share": 0.166875,
+    "real_share": 0.0
+   },
+   {
+    "form": "ABCDCDCE",
+    "engine_share": 0.15125,
+    "real_share": 0.0
+   },
+   {
+    "form": "ABCBCBDE",
+    "engine_share": 0.06625,
+    "real_share": 0.0
+   },
+   {
+    "form": "ABCDCDED",
+    "engine_share": 0.0484375,
+    "real_share": 0.0012391573729863693
+   },
+   {
+    "form": "ABCDCBCD",
+    "engine_share": 0.0475,
+    "real_share": 0.0
+   },
+   {
+    "form": "ABCDEFCG",
+    "engine_share": 0.0390625,
+    "real_share": 0.0012391573729863693
+   },
+   {
+    "form": "ABCDEDCF",
+    "engine_share": 0.0378125,
+    "real_share": 0.0
+   },
+   {
+    "form": "ABCBDEFB",
+    "engine_share": 0.0303125,
+    "real_share": 0.0
+   }
+  ],
+  "top10_real_cover_real": 0.5740438051650867,
+  "top10_real_cover_engine": 0.3656056932822398,
+  "distinct_letters_real_mean": 3.970260223048327,
+  "distinct_letters_engine_mean": 4.8534375
+ },
+ "predictions": {
+  "P1_top10_cover_real_40_engine_25": false,
+  "P2_top_real_form_periodic": false,
+  "top_real_form": "ABCDEFGH",
+  "P3_engine_top_form_more_letters": false,
+  "top_engine_form": "ABCDEFGH"
+ }
+}
