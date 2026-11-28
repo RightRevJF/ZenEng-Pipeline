@@ -1,0 +1,182 @@
+{
+ "A": [
+  {
+   "metre": "3/4",
+   "level": "beat",
+   "phase_deg": 180.0,
+   "possible_as_locked_lead": false,
+   "dw_over_K_needed": null
+  },
+  {
+   "metre": "3/4",
+   "level": "bar",
+   "phase_deg": 60.0,
+   "possible_as_locked_lead": true,
+   "dw_over_K_needed": 0.866
+  },
+  {
+   "metre": "6/8",
+   "level": "beat",
+   "phase_deg": 120.0,
+   "possible_as_locked_lead": false,
+   "dw_over_K_needed": null
+  },
+  {
+   "metre": "6/8",
+   "level": "bar",
+   "phase_deg": 60.0,
+   "possible_as_locked_lead": true,
+   "dw_over_K_needed": 0.866
+  },
+  {
+   "metre": "4/4",
+   "level": "beat",
+   "phase_deg": 180.0,
+   "possible_as_locked_lead": false,
+   "dw_over_K_needed": null
+  },
+  {
+   "metre": "4/4",
+   "level": "half",
+   "phase_deg": 90.0,
+   "possible_as_locked_lead": false,
+   "dw_over_K_needed": 1.0
+  },
+  {
+   "metre": "4/4",
+   "level": "bar",
+   "phase_deg": 45.0,
+   "possible_as_locked_lead": true,
+   "dw_over_K_needed": 0.707
+  },
+  {
+   "metre": "3/4",
+   "level": "quarter early, bar level",
+   "phase_deg": 120.0,
+   "possible_as_locked_lead": false
+  },
+  {
+   "metre": "6/8",
+   "level": "dotted quarter early, bar level",
+   "phase_deg": 180.0,
+   "possible_as_locked_lead": false
+  }
+ ],
+ "B": {
+  "3/4": {
+   "beat1 by eighth": 0.841,
+   "beat1 by quarter": 0.173,
+   "beat2 by eighth": 0.668,
+   "beat2 by quarter": -0.173,
+   "beat3 by eighth": 0.841,
+   "beat3 by quarter": -0.0
+  },
+  "6/8": {
+   "slot1 by eighth": 0.704,
+   "slot1 by quarter(2 eighths)": 0.903,
+   "slot1 by dotted quarter": 0.398,
+   "slot4 by eighth": 0.505,
+   "slot4 by quarter(2 eighths)": 0.307,
+   "slot4 by dotted quarter": -0.398
+  },
+  "4/4": {
+   "beat1 by eighth": 0.891,
+   "beat1 by quarter": 0.417,
+   "beat2 by eighth": 0.475,
+   "beat2 by quarter": -0.417,
+   "beat3 by eighth": 0.858,
+   "beat3 by quarter": 0.305,
+   "beat4 by eighth": 0.554,
+   "beat4 by quarter": -0.305
+  }
+ },
+ "C_analytic": {
+  "p=0.33|B=0.0|half-beat (3/4, 4/4 eighth)": 0.375,
+  "p=0.33|B=0.0|third-beat (6/8 eighth)": 0.5,
+  "p=0.33|B=0.0|sixth-bar (bar level, eighth)": 0.5,
+  "p=0.33|B=0.5|half-beat (3/4, 4/4 eighth)": 0.562,
+  "p=0.33|B=0.5|third-beat (6/8 eighth)": 0.75,
+  "p=0.33|B=0.5|sixth-bar (bar level, eighth)": 0.75,
+  "p=0.33|B=1.0|half-beat (3/4, 4/4 eighth)": 0.75,
+  "p=0.33|B=1.0|third-beat (6/8 eighth)": 1.0,
+  "p=0.33|B=1.0|sixth-bar (bar level, eighth)": 1.0,
+  "p=1.00|B=0.0|half-beat (3/4, 4/4 eighth)": 0.25,
+  "p=1.00|B=0.0|third-beat (6/8 eighth)": 0.5,
+  "p=1.00|B=0.0|sixth-bar (bar level, eighth)": 0.5,
+  "p=1.00|B=0.5|half-beat (3/4, 4/4 eighth)": 0.375,
+  "p=1.00|B=0.5|third-beat (6/8 eighth)": 0.75,
+  "p=1.00|B=0.5|sixth-bar (bar level, eighth)": 0.75,
+  "p=1.00|B=1.0|half-beat (3/4, 4/4 eighth)": 0.5,
+  "p=1.00|B=1.0|third-beat (6/8 eighth)": 1.0,
+  "p=1.00|B=1.0|sixth-bar (bar level, eighth)": 1.0
+ },
+ "C_sim_halfbeat": {
+  "0.0": {
+   "amp_rel": 1.0,
+   "pred_cuberoot": 1.0,
+   "phase_shift_deg": 0.0
+  },
+  "0.1": {
+   "amp_rel": 0.962,
+   "pred_cuberoot": 0.928,
+   "phase_shift_deg": 0.0
+  },
+  "0.2": {
+   "amp_rel": 0.896,
+   "pred_cuberoot": 0.843,
+   "phase_shift_deg": 0.0
+  },
+  "0.3": {
+   "amp_rel": 0.786,
+   "pred_cuberoot": 0.737,
+   "phase_shift_deg": 0.0
+  },
+  "0.4": {
+   "amp_rel": 0.636,
+   "pred_cuberoot": 0.585,
+   "phase_shift_deg": 0.0
+  },
+  "0.5": {
+   "amp_rel": 0.296,
+   "pred_cuberoot": 0.0,
+   "phase_shift_deg": 0.0
+  },
+  "0.6": {
+   "amp_rel": 0.537,
+   "pred_cuberoot": 0.585,
+   "phase_shift_deg": 180.0
+  }
+ },
+ "C_sim_thirdbeat": {
+  "0.0": {
+   "amp_rel": 1.0,
+   "pred": 1.0,
+   "phase_shift_deg": 0.0,
+   "pred_phase_deg": 0.0
+  },
+  "0.2": {
+   "amp_rel": 0.909,
+   "pred": 0.897,
+   "phase_shift_deg": 5.2,
+   "pred_phase_deg": -13.9
+  },
+  "0.4": {
+   "amp_rel": 0.727,
+   "pred": 0.809,
+   "phase_shift_deg": 25.9,
+   "pred_phase_deg": -40.9
+  },
+  "0.5": {
+   "amp_rel": 0.669,
+   "pred": 0.794,
+   "phase_shift_deg": 51.8,
+   "pred_phase_deg": -60.0
+  },
+  "0.6": {
+   "amp_rel": 0.708,
+   "pred": 0.809,
+   "phase_shift_deg": 83.8,
+   "pred_phase_deg": -79.1
+  }
+ }
+}

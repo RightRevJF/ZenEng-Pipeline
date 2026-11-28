@@ -1,0 +1,173 @@
+Q1 main grid (BASE)
+3/4 dactylic  rho=2.33 p=0.41 S/bar=1.00 ceil=1.00 slots=[0.944, 0.003, 0.004, 0.002, 0.038, 0.01] mid=[0.957, 0.002, 0.004, 0.002, 0.026, 0.009] early1=0.097 ant=0.015 late=0.008
+3/4 dactylic  rho=2.75 p=0.41 S/bar=1.00 ceil=1.00 slots=[0.934, 0.004, 0.013, 0.0, 0.03, 0.019] mid=[0.937, 0.005, 0.016, 0.0, 0.019, 0.023] early1=0.07 ant=0.022 late=0.014
+3/4 trochaic  rho=2.33 p=0.54 S/bar=1.00 ceil=1.00 slots=[0.786, 0.008, 0.043, 0.079, 0.074, 0.01] mid=[0.703, 0.008, 0.065, 0.135, 0.083, 0.005] early1=0.093 ant=0.083 late=0.03
+3/4 trochaic  rho=2.75 p=0.54 S/bar=1.27 ceil=0.79 slots=[0.582, 0.009, 0.082, 0.155, 0.162, 0.01] mid=[0.421, 0.01, 0.135, 0.271, 0.16, 0.003] early1=0.257 ant=0.135 late=0.038
+3/4 iambic    rho=2.33 p=0.50 S/bar=1.00 ceil=1.00 slots=[0.924, 0.01, 0.015, 0.01, 0.023, 0.018] mid=[0.926, 0.014, 0.02, 0.012, 0.019, 0.009] early1=None ant=0.038 late=0.026
+3/4 iambic    rho=2.75 p=0.50 S/bar=1.16 ceil=0.86 slots=[0.797, 0.006, 0.053, 0.086, 0.044, 0.014] mid=[0.746, 0.008, 0.072, 0.111, 0.051, 0.011] early1=None ant=0.091 late=0.02
+3/4 anapestic rho=2.33 p=0.33 S/bar=0.71 ceil=1.00 slots=[0.94, 0.003, 0.008, 0.015, 0.024, 0.011] mid=[0.914, 0.005, 0.011, 0.025, 0.034, 0.011] early1=None ant=0.026 late=0.011
+3/4 anapestic rho=2.75 p=0.33 S/bar=0.71 ceil=1.00 slots=[0.926, 0.001, 0.009, 0.008, 0.041, 0.013] mid=[0.904, 0.002, 0.011, 0.009, 0.054, 0.02] early1=None ant=0.023 late=0.013
+3/4 mixed     rho=2.33 p=0.46 S/bar=0.92 ceil=1.00 slots=[0.827, 0.009, 0.048, 0.039, 0.067, 0.009] mid=[0.809, 0.01, 0.058, 0.049, 0.065, 0.009] early1=0.135 ant=0.051 late=0.035
+3/4 mixed     rho=2.75 p=0.46 S/bar=1.09 ceil=0.92 slots=[0.705, 0.009, 0.087, 0.083, 0.104, 0.013] mid=[0.662, 0.01, 0.111, 0.108, 0.099, 0.009] early1=0.28 ant=0.082 late=0.039
+6/8 dactylic  rho=3.0  p=0.41 S/bar=1.00 ceil=1.00 slots=[0.957, 0.004, 0.002, 0.003, 0.023, 0.012] mid=[0.963, 0.007, 0.0, 0.007, 0.007, 0.017] early1=0.063 ant=0.013 late=0.019
+6/8 dactylic  rho=3.6  p=0.41 S/bar=1.40 ceil=0.71 slots=[0.657, 0.003, 0.009, 0.285, 0.03, 0.016] mid=[0.272, 0.002, 0.02, 0.667, 0.025, 0.013] early1=0.093 ant=0.021 late=0.022
+6/8 trochaic  rho=3.0  p=0.54 S/bar=1.40 ceil=0.71 slots=[0.547, 0.002, 0.054, 0.237, 0.151, 0.009] mid=[0.364, 0.002, 0.092, 0.414, 0.117, 0.012] early1=0.29 ant=0.05 late=0.106
+6/8 trochaic  rho=3.6  p=0.54 S/bar=1.56 ceil=0.64 slots=[0.489, 0.006, 0.047, 0.247, 0.203, 0.009] mid=[0.362, 0.003, 0.083, 0.433, 0.108, 0.01] early1=0.507 ant=0.031 late=0.159
+6/8 iambic    rho=3.0  p=0.50 S/bar=1.40 ceil=0.71 slots=[0.68, 0.003, 0.025, 0.226, 0.058, 0.008] mid=[0.565, 0.004, 0.035, 0.311, 0.075, 0.011] early1=None ant=0.027 late=0.023
+6/8 iambic    rho=3.6  p=0.50 S/bar=1.40 ceil=0.72 slots=[0.688, 0.002, 0.033, 0.222, 0.049, 0.006] mid=[0.57, 0.003, 0.046, 0.31, 0.066, 0.005] early1=None ant=0.037 late=0.02
+6/8 anapestic rho=3.0  p=0.33 S/bar=1.00 ceil=1.00 slots=[0.965, 0.003, 0.005, 0.007, 0.009, 0.011] mid=[0.969, 0.004, 0.009, 0.009, 0.004, 0.004] early1=None ant=0.013 late=0.004
+6/8 anapestic rho=3.6  p=0.33 S/bar=1.00 ceil=1.00 slots=[0.958, 0.007, 0.008, 0.011, 0.009, 0.007] mid=[0.959, 0.011, 0.014, 0.007, 0.002, 0.007] early1=None ant=0.015 late=0.009
+6/8 mixed     rho=3.0  p=0.46 S/bar=1.20 ceil=0.83 slots=[0.65, 0.007, 0.028, 0.228, 0.075, 0.012] mid=[0.596, 0.007, 0.037, 0.287, 0.061, 0.012] early1=0.341 ant=0.025 late=0.046
+6/8 mixed     rho=3.6  p=0.45 S/bar=1.36 ceil=0.74 slots=[0.552, 0.009, 0.049, 0.248, 0.11, 0.033] mid=[0.489, 0.011, 0.063, 0.321, 0.08, 0.036] early1=0.524 ant=0.032 late=0.061
+Q1 sweeps (mixed English)
+3/4 rho=2.33 gamma=0.0 slots=[0.78, 0.008, 0.071, 0.036, 0.085, 0.02] mid=[0.761, 0.005, 0.084, 0.045, 0.086, 0.018] early1=0.151 ant=0.06
+3/4 rho=2.33 gamma=1.0 slots=[0.856, 0.008, 0.037, 0.036, 0.051, 0.012] mid=[0.837, 0.008, 0.048, 0.048, 0.045, 0.014] early1=0.133 ant=0.051
+3/4 rho=2.33 alpha=0.0 slots=[0.822, 0.011, 0.061, 0.015, 0.076, 0.015] mid=[0.82, 0.01, 0.073, 0.018, 0.065, 0.013] early1=0.204 ant=0.04
+3/4 rho=2.33 alpha=1.0 slots=[0.819, 0.005, 0.041, 0.061, 0.061, 0.013] mid=[0.805, 0.005, 0.051, 0.075, 0.055, 0.009] early1=0.196 ant=0.074
+3/4 rho=2.33 lam_D=0.25 slots=[0.818, 0.006, 0.052, 0.038, 0.071, 0.015] mid=[0.798, 0.008, 0.066, 0.048, 0.065, 0.014] early1=0.195 ant=0.052
+3/4 rho=2.33 lam_D=1.0 slots=[0.826, 0.008, 0.046, 0.049, 0.063, 0.008] mid=[0.818, 0.008, 0.054, 0.063, 0.049, 0.009] early1=0.205 ant=0.064
+3/4 rho=2.33 T=None slots=[0.914, 0.0, 0.031, 0.024, 0.031, 0.0] mid=[0.906, 0.0, 0.04, 0.032, 0.022, 0.0] early1=0.15 ant=0.024
+3/4 rho=2.33 T=0.6 slots=[0.571, 0.05, 0.105, 0.079, 0.122, 0.072] mid=[0.535, 0.057, 0.124, 0.093, 0.124, 0.067] early1=0.279 ant=0.17
+3/4 rho=2.33 f_short=0.3 slots=[0.803, 0.008, 0.057, 0.039, 0.083, 0.011] mid=[0.783, 0.01, 0.07, 0.05, 0.075, 0.011] early1=0.206 ant=0.042
+3/4 rho=2.33 fw=0.3 slots=[0.608, 0.012, 0.077, 0.077, 0.16, 0.066] mid=[0.801, 0.009, 0.067, 0.046, 0.065, 0.012] early1=0.194 ant=0.054
+3/4 rho=2.33 fw=0.6 slots=[0.481, 0.019, 0.087, 0.098, 0.209, 0.105] mid=[0.826, 0.013, 0.055, 0.036, 0.059, 0.011] early1=0.194 ant=0.049
+3/4 rho=2.75 gamma=0.0 slots=[0.651, 0.008, 0.122, 0.082, 0.112, 0.026] mid=[0.618, 0.01, 0.155, 0.104, 0.095, 0.019] early1=0.389 ant=0.099
+3/4 rho=2.75 gamma=1.0 slots=[0.716, 0.003, 0.073, 0.089, 0.11, 0.008] mid=[0.686, 0.002, 0.092, 0.115, 0.098, 0.006] early1=0.363 ant=0.081
+3/4 rho=2.75 alpha=0.0 slots=[0.704, 0.006, 0.115, 0.054, 0.109, 0.013] mid=[0.663, 0.008, 0.148, 0.072, 0.098, 0.012] early1=0.294 ant=0.061
+3/4 rho=2.75 alpha=1.0 slots=[0.715, 0.005, 0.067, 0.119, 0.085, 0.01] mid=[0.662, 0.005, 0.087, 0.153, 0.082, 0.011] early1=0.224 ant=0.107
+3/4 rho=2.75 lam_D=0.25 slots=[0.699, 0.005, 0.079, 0.064, 0.142, 0.012] mid=[0.658, 0.006, 0.104, 0.082, 0.142, 0.008] early1=0.343 ant=0.049
+3/4 rho=2.75 lam_D=1.0 slots=[0.691, 0.005, 0.071, 0.104, 0.116, 0.012] mid=[0.644, 0.006, 0.092, 0.128, 0.118, 0.012] early1=0.245 ant=0.111
+3/4 rho=2.75 T=None slots=[0.768, 0.0, 0.053, 0.097, 0.081, 0.0] mid=[0.718, 0.0, 0.07, 0.128, 0.084, 0.0] early1=0.176 ant=0.095
+3/4 rho=2.75 T=0.6 slots=[0.51, 0.054, 0.105, 0.107, 0.15, 0.073] mid=[0.475, 0.067, 0.133, 0.131, 0.128, 0.066] early1=0.468 ant=0.18
+3/4 rho=2.75 f_short=0.3 slots=[0.704, 0.004, 0.097, 0.078, 0.101, 0.017] mid=[0.665, 0.005, 0.124, 0.1, 0.089, 0.016] early1=0.34 ant=0.065
+3/4 rho=2.75 fw=0.3 slots=[0.527, 0.019, 0.111, 0.102, 0.157, 0.084] mid=[0.668, 0.006, 0.122, 0.097, 0.095, 0.012] early1=0.324 ant=0.079
+3/4 rho=2.75 fw=0.6 slots=[0.412, 0.027, 0.123, 0.108, 0.205, 0.124] mid=[0.656, 0.006, 0.1, 0.112, 0.106, 0.019] early1=0.327 ant=0.091
+6/8 rho=3.3 gamma=0.0 slots=[0.613, 0.005, 0.034, 0.222, 0.102, 0.024] mid=[0.549, 0.006, 0.044, 0.288, 0.086, 0.026] early1=0.342 ant=0.043
+6/8 rho=3.3 gamma=1.0 slots=[0.655, 0.01, 0.03, 0.217, 0.067, 0.022] mid=[0.588, 0.013, 0.039, 0.283, 0.056, 0.021] early1=0.283 ant=0.033
+6/8 rho=3.3 alpha=0.0 slots=[0.634, 0.006, 0.022, 0.255, 0.064, 0.019] mid=[0.565, 0.007, 0.028, 0.325, 0.053, 0.022] early1=0.253 ant=0.023
+6/8 rho=3.3 alpha=1.0 slots=[0.636, 0.008, 0.04, 0.21, 0.091, 0.015] mid=[0.572, 0.007, 0.052, 0.275, 0.077, 0.016] early1=0.303 ant=0.043
+6/8 rho=3.3 lam_D=0.25 slots=[0.63, 0.011, 0.044, 0.212, 0.085, 0.018] mid=[0.567, 0.014, 0.057, 0.278, 0.071, 0.014] early1=0.317 ant=0.041
+6/8 rho=3.3 lam_D=1.0 slots=[0.612, 0.006, 0.021, 0.264, 0.073, 0.025] mid=[0.533, 0.007, 0.027, 0.344, 0.062, 0.026] early1=0.267 ant=0.029
+6/8 rho=3.3 T=None slots=[0.656, 0.0, 0.001, 0.296, 0.036, 0.01] mid=[0.589, 0.0, 0.001, 0.388, 0.007, 0.014] early1=0.296 ant=0.0
+6/8 rho=3.3 T=0.6 slots=[0.485, 0.058, 0.08, 0.177, 0.129, 0.071] mid=[0.43, 0.075, 0.099, 0.227, 0.102, 0.067] early1=0.534 ant=0.105
+6/8 rho=3.3 f_short=0.3 slots=[0.635, 0.012, 0.036, 0.207, 0.081, 0.027] mid=[0.571, 0.015, 0.048, 0.274, 0.064, 0.029] early1=0.385 ant=0.036
+6/8 rho=3.3 fw=0.3 slots=[0.478, 0.018, 0.068, 0.198, 0.131, 0.107] mid=[0.582, 0.006, 0.041, 0.291, 0.057, 0.022] early1=0.324 ant=0.029
+6/8 rho=3.3 fw=0.6 slots=[0.378, 0.037, 0.097, 0.18, 0.15, 0.158] mid=[0.547, 0.011, 0.048, 0.293, 0.079, 0.022] early1=0.322 ant=0.037
+Q2
+3/4 trochaic w=60.0  bpm=60   fshort=0 early1=0.14 early8=0.025 ant=0.087 late=0.024 E/(E+L)=0.782 snap=0.009 snap|short=None beat1=0.772
+3/4 mixed    w=60.0  bpm=60   fshort=0 early1=0.151 early8=0.027 ant=0.055 late=0.034 E/(E+L)=0.619 snap=0.007 snap|short=None beat1=0.823
+3/4 trochaic w=60.0  bpm=90   fshort=0 early1=0.055 early8=0.005 ant=0.074 late=0.02 E/(E+L)=0.788 snap=0.021 snap|short=None beat1=0.785
+3/4 mixed    w=60.0  bpm=90   fshort=0 early1=0.279 early8=0.0 ant=0.041 late=0.026 E/(E+L)=0.609 snap=0.003 snap|short=None beat1=0.83
+3/4 trochaic w=60.0  bpm=120  fshort=0 early1=0.14 early8=0.02 ant=0.063 late=0.016 E/(E+L)=0.8 snap=0.006 snap|short=None beat1=0.785
+3/4 mixed    w=60.0  bpm=120  fshort=0 early1=0.234 early8=0.026 ant=0.056 late=0.035 E/(E+L)=0.615 snap=0.015 snap|short=None beat1=0.821
+3/4 trochaic w=60.0  bpm=150  fshort=0 early1=0.145 early8=0.02 ant=0.086 late=0.037 E/(E+L)=0.698 snap=0.011 snap|short=None beat1=0.752
+3/4 mixed    w=60.0  bpm=150  fshort=0 early1=0.162 early8=0.0 ant=0.063 late=0.033 E/(E+L)=0.657 snap=0.011 snap|short=None beat1=0.829
+3/4 trochaic w=60.0  bpm=180  fshort=0 early1=0.145 early8=0.025 ant=0.089 late=0.028 E/(E+L)=0.762 snap=0.015 snap|short=None beat1=0.778
+3/4 mixed    w=60.0  bpm=180  fshort=0 early1=0.192 early8=0.041 ant=0.062 late=0.037 E/(E+L)=0.623 snap=0.012 snap|short=None beat1=0.842
+3/4 trochaic w=60.0  bpm=210  fshort=0 early1=0.115 early8=0.015 ant=0.077 late=0.021 E/(E+L)=0.783 snap=0.013 snap|short=None beat1=0.778
+3/4 mixed    w=60.0  bpm=210  fshort=0 early1=0.157 early8=0.0 ant=0.057 late=0.041 E/(E+L)=0.586 snap=0.013 snap|short=None beat1=0.823
+3/4 trochaic w=111.0 bpm=60   fshort=0 early1=0.21 early8=0.03 ant=0.086 late=0.025 E/(E+L)=0.776 snap=0.009 snap|short=None beat1=0.754
+3/4 mixed    w=111.0 bpm=60   fshort=0 early1=0.225 early8=0.014 ant=0.044 late=0.026 E/(E+L)=0.625 snap=0.012 snap|short=None beat1=0.836
+3/4 trochaic w=111.0 bpm=90   fshort=0 early1=0.125 early8=0.02 ant=0.078 late=0.029 E/(E+L)=0.726 snap=0.019 snap|short=None beat1=0.769
+3/4 mixed    w=111.0 bpm=90   fshort=0 early1=0.159 early8=0.0 ant=0.068 late=0.043 E/(E+L)=0.615 snap=0.011 snap|short=None beat1=0.819
+3/4 trochaic w=111.0 bpm=120  fshort=0 early1=0.145 early8=0.01 ant=0.074 late=0.027 E/(E+L)=0.732 snap=0.007 snap|short=None beat1=0.773
+3/4 mixed    w=111.0 bpm=120  fshort=0 early1=0.141 early8=0.014 ant=0.071 late=0.045 E/(E+L)=0.612 snap=0.01 snap|short=None beat1=0.814
+3/4 trochaic w=111.0 bpm=150  fshort=0 early1=0.1 early8=0.02 ant=0.104 late=0.055 E/(E+L)=0.652 snap=0.011 snap|short=None beat1=0.75
+3/4 mixed    w=111.0 bpm=150  fshort=0 early1=0.169 early8=0.026 ant=0.055 late=0.052 E/(E+L)=0.513 snap=0.011 snap|short=None beat1=0.819
+3/4 trochaic w=111.0 bpm=180  fshort=0 early1=0.165 early8=0.075 ant=0.128 late=0.057 E/(E+L)=0.693 snap=0.009 snap|short=None beat1=0.722
+3/4 mixed    w=111.0 bpm=180  fshort=0 early1=0.225 early8=0.028 ant=0.12 late=0.072 E/(E+L)=0.624 snap=0.004 snap|short=None beat1=0.76
+3/4 trochaic w=111.0 bpm=210  fshort=0 early1=0.205 early8=0.105 ant=0.172 late=0.099 E/(E+L)=0.635 snap=0.01 snap|short=None beat1=0.675
+3/4 mixed    w=111.0 bpm=210  fshort=0 early1=0.292 early8=0.069 ant=0.14 late=0.094 E/(E+L)=0.599 snap=0.009 snap|short=None beat1=0.739
+3/4 trochaic w=160.0 bpm=60   fshort=0 early1=0.145 early8=0.03 ant=0.074 late=0.027 E/(E+L)=0.732 snap=0.013 snap|short=None beat1=0.767
+3/4 mixed    w=160.0 bpm=60   fshort=0 early1=0.208 early8=0.028 ant=0.057 late=0.04 E/(E+L)=0.588 snap=0.013 snap|short=None beat1=0.818
+3/4 trochaic w=160.0 bpm=90   fshort=0 early1=0.11 early8=0.035 ant=0.081 late=0.03 E/(E+L)=0.731 snap=0.01 snap|short=None beat1=0.786
+3/4 mixed    w=160.0 bpm=90   fshort=0 early1=0.119 early8=0.03 ant=0.078 late=0.061 E/(E+L)=0.561 snap=0.009 snap|short=None beat1=0.815
+3/4 trochaic w=160.0 bpm=120  fshort=0 early1=0.135 early8=0.04 ant=0.117 late=0.056 E/(E+L)=0.675 snap=0.008 snap|short=None beat1=0.72
+3/4 mixed    w=160.0 bpm=120  fshort=0 early1=0.194 early8=0.032 ant=0.097 late=0.062 E/(E+L)=0.609 snap=0.007 snap|short=None beat1=0.767
+3/4 trochaic w=160.0 bpm=150  fshort=0 early1=0.23 early8=0.105 ant=0.178 late=0.13 E/(E+L)=0.578 snap=0.006 snap|short=None beat1=0.642
+3/4 mixed    w=160.0 bpm=150  fshort=0 early1=0.254 early8=0.111 ant=0.154 late=0.11 E/(E+L)=0.583 snap=0.003 snap|short=None beat1=0.711
+3/4 trochaic w=160.0 bpm=180  fshort=0 early1=0.235 early8=0.135 ant=0.218 late=0.149 E/(E+L)=0.594 snap=0.011 snap|short=None beat1=0.576
+3/4 mixed    w=160.0 bpm=180  fshort=0 early1=0.276 early8=0.092 ant=0.202 late=0.138 E/(E+L)=0.594 snap=0.003 snap|short=None beat1=0.668
+3/4 trochaic w=160.0 bpm=210  fshort=0 early1=0.28 early8=0.175 ant=0.273 late=0.181 E/(E+L)=0.601 snap=0.004 snap|short=None beat1=0.535
+3/4 mixed    w=160.0 bpm=210  fshort=0 early1=0.348 early8=0.152 ant=0.265 late=0.183 E/(E+L)=0.592 snap=0.009 snap|short=None beat1=0.565
+6/8 trochaic w=60.0  bpm=45   fshort=0 early1=0.33 early8=0.025 ant=0.044 late=0.105 E/(E+L)=0.295 snap=0.066 snap|short=None beat1=0.541
+6/8 mixed    w=60.0  bpm=45   fshort=0 early1=0.295 early8=0.049 ant=0.041 late=0.038 E/(E+L)=0.518 snap=0.046 snap|short=None beat1=0.66
+6/8 trochaic w=60.0  bpm=60   fshort=0 early1=0.26 early8=0.01 ant=0.045 late=0.088 E/(E+L)=0.34 snap=0.059 snap|short=None beat1=0.556
+6/8 mixed    w=60.0  bpm=60   fshort=0 early1=0.269 early8=0.075 ant=0.04 late=0.03 E/(E+L)=0.571 snap=0.045 snap|short=None beat1=0.633
+6/8 trochaic w=60.0  bpm=75   fshort=0 early1=0.345 early8=0.015 ant=0.043 late=0.116 E/(E+L)=0.27 snap=0.049 snap|short=None beat1=0.549
+6/8 mixed    w=60.0  bpm=75   fshort=0 early1=0.279 early8=0.029 ant=0.038 late=0.039 E/(E+L)=0.491 snap=0.032 snap|short=None beat1=0.616
+6/8 trochaic w=60.0  bpm=90   fshort=0 early1=0.31 early8=0.0 ant=0.03 late=0.106 E/(E+L)=0.223 snap=0.065 snap|short=None beat1=0.543
+6/8 mixed    w=60.0  bpm=90   fshort=0 early1=0.184 early8=0.026 ant=0.033 late=0.039 E/(E+L)=0.46 snap=0.037 snap|short=None beat1=0.652
+6/8 trochaic w=60.0  bpm=110  fshort=0 early1=0.37 early8=0.01 ant=0.032 late=0.127 E/(E+L)=0.202 snap=0.048 snap|short=None beat1=0.536
+6/8 mixed    w=60.0  bpm=110  fshort=0 early1=0.203 early8=0.013 ant=0.034 late=0.035 E/(E+L)=0.49 snap=0.039 snap|short=None beat1=0.644
+6/8 trochaic w=60.0  bpm=130  fshort=0 early1=0.295 early8=0.0 ant=0.03 late=0.11 E/(E+L)=0.216 snap=0.063 snap|short=None beat1=0.563
+6/8 mixed    w=60.0  bpm=130  fshort=0 early1=0.429 early8=0.039 ant=0.03 late=0.064 E/(E+L)=0.318 snap=0.052 snap|short=None beat1=0.611
+6/8 trochaic w=111.0 bpm=45   fshort=0 early1=0.325 early8=0.005 ant=0.04 late=0.121 E/(E+L)=0.248 snap=0.07 snap|short=None beat1=0.557
+6/8 mixed    w=111.0 bpm=45   fshort=0 early1=0.329 early8=0.041 ant=0.035 late=0.052 E/(E+L)=0.4 snap=0.039 snap|short=None beat1=0.626
+6/8 trochaic w=111.0 bpm=60   fshort=0 early1=0.33 early8=0.01 ant=0.038 late=0.11 E/(E+L)=0.26 snap=0.071 snap|short=None beat1=0.53
+6/8 mixed    w=111.0 bpm=60   fshort=0 early1=0.219 early8=0.027 ant=0.028 late=0.034 E/(E+L)=0.455 snap=0.042 snap|short=None beat1=0.643
+6/8 trochaic w=111.0 bpm=75   fshort=0 early1=0.315 early8=0.015 ant=0.056 late=0.118 E/(E+L)=0.32 snap=0.045 snap|short=None beat1=0.547
+6/8 mixed    w=111.0 bpm=75   fshort=0 early1=0.254 early8=0.063 ant=0.042 late=0.03 E/(E+L)=0.588 snap=0.024 snap|short=None beat1=0.661
+6/8 trochaic w=111.0 bpm=90   fshort=0 early1=0.405 early8=0.035 ant=0.053 late=0.128 E/(E+L)=0.294 snap=0.047 snap|short=None beat1=0.503
+6/8 mixed    w=111.0 bpm=90   fshort=0 early1=0.389 early8=0.083 ant=0.053 late=0.047 E/(E+L)=0.529 snap=0.043 snap|short=None beat1=0.618
+6/8 trochaic w=111.0 bpm=110  fshort=0 early1=0.345 early8=0.01 ant=0.052 late=0.131 E/(E+L)=0.286 snap=0.054 snap|short=None beat1=0.491
+6/8 mixed    w=111.0 bpm=110  fshort=0 early1=0.324 early8=0.056 ant=0.039 late=0.051 E/(E+L)=0.429 snap=0.026 snap|short=None beat1=0.606
+6/8 trochaic w=111.0 bpm=130  fshort=0 early1=0.325 early8=0.1 ant=0.094 late=0.088 E/(E+L)=0.516 snap=0.056 snap|short=None beat1=0.476
+6/8 mixed    w=111.0 bpm=130  fshort=0 early1=0.373 early8=0.06 ant=0.068 late=0.058 E/(E+L)=0.54 snap=0.039 snap|short=None beat1=0.579
+6/8 trochaic w=160.0 bpm=45   fshort=0 early1=0.355 early8=0.01 ant=0.043 late=0.122 E/(E+L)=0.261 snap=0.033 snap|short=None beat1=0.536
+6/8 mixed    w=160.0 bpm=45   fshort=0 early1=0.36 early8=0.04 ant=0.029 late=0.049 E/(E+L)=0.37 snap=0.038 snap|short=None beat1=0.618
+6/8 trochaic w=160.0 bpm=60   fshort=0 early1=0.31 early8=0.005 ant=0.05 late=0.107 E/(E+L)=0.318 snap=0.054 snap|short=None beat1=0.538
+6/8 mixed    w=160.0 bpm=60   fshort=0 early1=0.311 early8=0.054 ant=0.044 late=0.047 E/(E+L)=0.484 snap=0.039 snap|short=None beat1=0.64
+6/8 trochaic w=160.0 bpm=75   fshort=0 early1=0.225 early8=0.02 ant=0.052 late=0.084 E/(E+L)=0.381 snap=0.053 snap|short=None beat1=0.547
+6/8 mixed    w=160.0 bpm=75   fshort=0 early1=0.244 early8=0.051 ant=0.051 late=0.043 E/(E+L)=0.545 snap=0.041 snap|short=None beat1=0.62
+6/8 trochaic w=160.0 bpm=90   fshort=0 early1=0.32 early8=0.065 ant=0.099 late=0.101 E/(E+L)=0.493 snap=0.047 snap|short=None beat1=0.484
+6/8 mixed    w=160.0 bpm=90   fshort=0 early1=0.415 early8=0.123 ant=0.073 late=0.064 E/(E+L)=0.532 snap=0.038 snap|short=None beat1=0.567
+6/8 trochaic w=160.0 bpm=110  fshort=0 early1=0.385 early8=0.12 ant=0.091 late=0.122 E/(E+L)=0.427 snap=0.055 snap|short=None beat1=0.445
+6/8 mixed    w=160.0 bpm=110  fshort=0 early1=0.366 early8=0.141 ant=0.101 late=0.066 E/(E+L)=0.605 snap=0.031 snap|short=None beat1=0.552
+6/8 trochaic w=160.0 bpm=130  fshort=0 early1=0.43 early8=0.165 ant=0.129 late=0.126 E/(E+L)=0.506 snap=0.041 snap|short=None beat1=0.393
+6/8 mixed    w=160.0 bpm=130  fshort=0 early1=0.508 early8=0.153 ant=0.127 late=0.106 E/(E+L)=0.543 snap=0.024 snap|short=None beat1=0.486
+4/4 trochaic w=60.0  bpm=70   fshort=0 early1=0.205 early8=0.01 ant=0.069 late=0.027 E/(E+L)=0.716 snap=0.013 snap|short=None beat1=0.521
+4/4 mixed    w=60.0  bpm=70   fshort=0 early1=0.229 early8=0.014 ant=0.05 late=0.029 E/(E+L)=0.636 snap=0.011 snap|short=None beat1=0.624
+4/4 trochaic w=60.0  bpm=90   fshort=0 early1=0.2 early8=0.02 ant=0.066 late=0.04 E/(E+L)=0.627 snap=0.016 snap|short=None beat1=0.544
+4/4 mixed    w=60.0  bpm=90   fshort=0 early1=0.198 early8=0.0 ant=0.064 late=0.031 E/(E+L)=0.676 snap=0.014 snap|short=None beat1=0.603
+4/4 trochaic w=60.0  bpm=110  fshort=0 early1=0.205 early8=0.015 ant=0.058 late=0.03 E/(E+L)=0.661 snap=0.014 snap|short=None beat1=0.539
+4/4 mixed    w=60.0  bpm=110  fshort=0 early1=0.219 early8=0.016 ant=0.049 late=0.027 E/(E+L)=0.642 snap=0.011 snap|short=None beat1=0.616
+4/4 trochaic w=60.0  bpm=130  fshort=0 early1=0.255 early8=0.025 ant=0.07 late=0.019 E/(E+L)=0.79 snap=0.013 snap|short=None beat1=0.518
+4/4 mixed    w=60.0  bpm=130  fshort=0 early1=0.23 early8=0.054 ant=0.08 late=0.04 E/(E+L)=0.667 snap=0.011 snap|short=None beat1=0.599
+4/4 trochaic w=60.0  bpm=150  fshort=0 early1=0.235 early8=0.005 ant=0.076 late=0.027 E/(E+L)=0.736 snap=0.011 snap|short=None beat1=0.511
+4/4 mixed    w=60.0  bpm=150  fshort=0 early1=0.152 early8=0.015 ant=0.07 late=0.037 E/(E+L)=0.653 snap=0.01 snap|short=None beat1=0.612
+4/4 trochaic w=60.0  bpm=170  fshort=0 early1=0.245 early8=0.015 ant=0.088 late=0.036 E/(E+L)=0.713 snap=0.023 snap|short=None beat1=0.529
+4/4 mixed    w=60.0  bpm=170  fshort=0 early1=0.19 early8=0.0 ant=0.06 late=0.043 E/(E+L)=0.583 snap=0.013 snap|short=None beat1=0.597
+4/4 trochaic w=111.0 bpm=70   fshort=0 early1=0.2 early8=0.015 ant=0.068 late=0.023 E/(E+L)=0.75 snap=0.017 snap|short=None beat1=0.543
+4/4 mixed    w=111.0 bpm=70   fshort=0 early1=0.194 early8=0.014 ant=0.068 late=0.034 E/(E+L)=0.667 snap=0.016 snap|short=None beat1=0.613
+4/4 trochaic w=111.0 bpm=90   fshort=0 early1=0.23 early8=0.01 ant=0.077 late=0.033 E/(E+L)=0.697 snap=0.012 snap|short=None beat1=0.518
+4/4 mixed    w=111.0 bpm=90   fshort=0 early1=0.245 early8=0.038 ant=0.055 late=0.026 E/(E+L)=0.679 snap=0.014 snap|short=None beat1=0.623
+4/4 trochaic w=111.0 bpm=110  fshort=0 early1=0.175 early8=0.005 ant=0.075 late=0.031 E/(E+L)=0.707 snap=0.016 snap|short=None beat1=0.538
+4/4 mixed    w=111.0 bpm=110  fshort=0 early1=0.222 early8=0.042 ant=0.078 late=0.042 E/(E+L)=0.647 snap=0.013 snap|short=None beat1=0.608
+4/4 trochaic w=111.0 bpm=130  fshort=0 early1=0.165 early8=0.02 ant=0.094 late=0.037 E/(E+L)=0.714 snap=0.016 snap|short=None beat1=0.524
+4/4 mixed    w=111.0 bpm=130  fshort=0 early1=0.136 early8=0.015 ant=0.091 late=0.038 E/(E+L)=0.708 snap=0.007 snap|short=None beat1=0.609
+4/4 trochaic w=111.0 bpm=150  fshort=0 early1=0.17 early8=0.035 ant=0.113 late=0.048 E/(E+L)=0.703 snap=0.012 snap|short=None beat1=0.515
+4/4 mixed    w=111.0 bpm=150  fshort=0 early1=0.125 early8=0.0 ant=0.11 late=0.057 E/(E+L)=0.661 snap=0.016 snap|short=None beat1=0.608
+4/4 trochaic w=111.0 bpm=170  fshort=0 early1=0.18 early8=0.04 ant=0.131 late=0.055 E/(E+L)=0.705 snap=0.01 snap|short=None beat1=0.5
+4/4 mixed    w=111.0 bpm=170  fshort=0 early1=0.224 early8=0.03 ant=0.106 late=0.058 E/(E+L)=0.649 snap=0.016 snap|short=None beat1=0.578
+4/4 trochaic w=160.0 bpm=70   fshort=0 early1=0.18 early8=0.025 ant=0.074 late=0.036 E/(E+L)=0.671 snap=0.025 snap|short=None beat1=0.525
+4/4 mixed    w=160.0 bpm=70   fshort=0 early1=0.137 early8=0.0 ant=0.081 late=0.043 E/(E+L)=0.655 snap=0.013 snap|short=None beat1=0.613
+4/4 trochaic w=160.0 bpm=90   fshort=0 early1=0.205 early8=0.05 ant=0.113 late=0.046 E/(E+L)=0.712 snap=0.016 snap|short=None beat1=0.509
+4/4 mixed    w=160.0 bpm=90   fshort=0 early1=0.145 early8=0.0 ant=0.08 late=0.044 E/(E+L)=0.644 snap=0.02 snap|short=None beat1=0.601
+4/4 trochaic w=160.0 bpm=110  fshort=0 early1=0.135 early8=0.025 ant=0.144 late=0.062 E/(E+L)=0.699 snap=0.016 snap|short=None beat1=0.513
+4/4 mixed    w=160.0 bpm=110  fshort=0 early1=0.269 early8=0.038 ant=0.121 late=0.074 E/(E+L)=0.62 snap=0.01 snap|short=None beat1=0.571
+4/4 trochaic w=160.0 bpm=130  fshort=0 early1=0.21 early8=0.065 ant=0.128 late=0.071 E/(E+L)=0.645 snap=0.02 snap|short=None beat1=0.47
+4/4 mixed    w=160.0 bpm=130  fshort=0 early1=0.241 early8=0.025 ant=0.153 late=0.094 E/(E+L)=0.618 snap=0.021 snap|short=None beat1=0.543
+4/4 trochaic w=160.0 bpm=150  fshort=0 early1=0.2 early8=0.075 ant=0.179 late=0.088 E/(E+L)=0.67 snap=0.019 snap|short=None beat1=0.463
+4/4 mixed    w=160.0 bpm=150  fshort=0 early1=0.24 early8=0.04 ant=0.173 late=0.119 E/(E+L)=0.593 snap=0.013 snap|short=None beat1=0.519
+4/4 trochaic w=160.0 bpm=170  fshort=0 early1=0.24 early8=0.11 ant=0.217 late=0.113 E/(E+L)=0.658 snap=0.014 snap|short=None beat1=0.433
+4/4 mixed    w=160.0 bpm=170  fshort=0 early1=0.247 early8=0.082 ant=0.229 late=0.138 E/(E+L)=0.624 snap=0.013 snap|short=None beat1=0.493
+3/4 mixed    w=111.0 bpm=100  fshort=0.0 early1=0.22 early8=0.035 ant=0.061 late=0.038 E/(E+L)=0.619 snap=0.009 snap|short=None beat1=0.816
+3/4 mixed    w=111.0 bpm=100  fshort=0.3 early1=0.152 early8=0.014 ant=0.042 late=0.044 E/(E+L)=0.488 snap=0.046 snap|short=0.126 beat1=0.806
+3/4 mixed    w=111.0 bpm=100  fshort=0.6 early1=0.175 early8=0.013 ant=0.047 late=0.05 E/(E+L)=0.485 snap=0.067 snap|short=0.107 beat1=0.802
+6/8 mixed    w=111.0 bpm=70   fshort=0.0 early1=0.342 early8=0.041 ant=0.045 late=0.051 E/(E+L)=0.47 snap=0.04 snap|short=None beat1=0.622
+6/8 mixed    w=111.0 bpm=70   fshort=0.3 early1=0.373 early8=0.06 ant=0.038 late=0.062 E/(E+L)=0.38 snap=0.08 snap|short=0.18 beat1=0.615
+6/8 mixed    w=111.0 bpm=70   fshort=0.6 early1=0.394 early8=0.031 ant=0.039 late=0.069 E/(E+L)=0.36 snap=0.119 snap|short=0.181 beat1=0.615
+4/4 mixed    w=111.0 bpm=110  fshort=0.0 early1=0.27 early8=0.015 ant=0.085 late=0.043 E/(E+L)=0.661 snap=0.014 snap|short=None beat1=0.598
+4/4 mixed    w=111.0 bpm=110  fshort=0.3 early1=0.226 early8=0.036 ant=0.069 late=0.056 E/(E+L)=0.552 snap=0.052 snap|short=0.157 beat1=0.584
+4/4 mixed    w=111.0 bpm=110  fshort=0.6 early1=0.171 early8=0.0 ant=0.051 late=0.055 E/(E+L)=0.48 snap=0.092 snap|short=0.145 beat1=0.596
