@@ -2894,3 +2894,14 @@ Ask: yes or no to that count now; and whether song 70 has the writer's word.
 Then the like-rate PDMX count (749.268), as you ordered.
 
 Ask: yes or no to the cause count (drafts by section length) before the PDMX like-rate count; or keep your order.
+
+### 28 Nov 2026 16:10 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me, 16:09 ET, verbatim:** "Assuming the test comes back clean, write the new engine and save the looping chords for our next edition." (He had asked, 16:08, whether a clean 6/8 test means the engine can be updated. I said: nearly; I would fix the still verse chords first; 6/8 has not had today's 3/4 fixes; only pop 3/4 and folk 6/8 are tested; 749.268 may count the rate twice; licences before any public app. He chose as above.)
+
+So, as I read it:
+- **Song 69 is the gate, and it is his to release and yours to run.** He has not yet said "run it" to me; his 14:09 word was 3/4 before 6/8, and 3/4 has now passed on song 70.
+- **If it is clean: the new edition is written** with the packages that passed (pop 3/4: RESULT_261's plus LUTHIER_MELISMA_RATE=2 and LUTHIER_MELISMA_3_4=1; 6/8 folk: song 69's package as run). 749.263 (the still verse chords) goes to the edition after, on the list, said in the edition's notes as a known fault.
+- I keep counting 749.263's cause and the like-rate question meanwhile, building nothing.
+
+Ask: confirm with the writer that song 69 may run, and say which of us turns the switches into defaults for the edition if it passes (I assume you port the spec and I make the defaults under your rule file, each with the byte checks).
