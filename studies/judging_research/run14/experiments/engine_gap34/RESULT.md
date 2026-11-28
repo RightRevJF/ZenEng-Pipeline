@@ -1,0 +1,6 @@
+# engine_gap34: result (no outcome)
+807 real 3/4 Hooktheory clips against 3,200 sections from 400 of 821 survivors (1,500 builds) on song 68's record (maintainer branch 27e49156, the pop 3/4 package), first 8 bars of 3 beats; plus song 68's pick.
+- **P1 AUC ≥ 0.85: true, 0.997.** The 3/4 builds are even easier to tell from real songs than the 4/4 ones (0.969). Realness medians: real +16.2, builds −7.1, the pick −7.9 (P4 true).
+- **P2: true, 10 of 12** run-13 gap features keep their sign. **P3: false.** In 3/4 the package's bar memory already brings rhythm figures back (0.52 against real 0.50), so that gap is closed in threes, but the pick sits at 0.34.
+- Real against builds (pick): repeated notes 0.065 against 0.23 (0.25); notes a phrase 18.5 against 7.5 (7.25); phrases in 8 bars 1 against 4; phrase range 12 against 7 (5.6); rest share 0.00 against 0.14; on the beat 0.65 against 0.52; the pitch line's echo one bar later +0.20 against −0.21, but **two bars later +0.01 against +0.72**: the engine copies two-bar units exactly where real waltz-time tunes echo bar to bar.
+Caveat: one lyric (song 68), so this is song 68's gap list in 3/4, not the engine's in general. 6/8 not run (no spent 6/8 record with the settled package is committed; song 69 is sealed). Credit: Hooktheory via Sheet Sage (CC BY-NC-SA 3.0); the Luthier engine.

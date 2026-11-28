@@ -1,0 +1,6 @@
+# rule_trial: result (no outcome; the engine was not changed)
+Gates applied to run 13's 4/4 survivors (eight songs, 400 builds each), readouts on what each gate does not use.
+- **Gate A, rhythm figures come back** (rhythm_rep3 ≥ 0.366, the real 25th percentile): keeps 1% to 80% of builds (P1 true: at least 10% in 7 of 8; song 55 keeps 1%). **Realness barely moves** (median shift about 0; P2 false), and repeated notes, phrase length and phrase range do not move (P3: phrase_notes moved toward real in 3 of 8). In the engine's pool, rhythm repetition is independent of the other gaps: choosing for it fixes it and nothing else.
+- **Gate B, fewer repeated notes** (unison_share ≤ 0.344, the real 75th): keeps 11% to 46% (P4 true) and **raises realness by about 0.5 log-odds** (P5 true; 0.25 to 1.0 by song). Both gates together keep 0% to 31%.
+- **What no gate reaches:** notes a phrase stays at 8 to 12 under every gate (real 18). Phrase length is made by the engine setting one lyric line per phrase with a breath after it; selection cannot find long phrases the generator never makes. That fix has to be in how lines are joined, not in a gate.
+So the rule trial sorts the gap list: repeated notes and one-pitch leaning are selectable now; phrase length and range need a change to the generator; rhythm figures again can be selected without cost, but buys nothing else.

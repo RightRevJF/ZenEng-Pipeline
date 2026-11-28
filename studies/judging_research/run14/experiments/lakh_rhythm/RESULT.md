@@ -1,0 +1,4 @@
+# lakh_rhythm: result (an estimate: power 0.14 before the join, under the 0.2 floor)
+Predicted +0.03 for run 13's formula (rhythm figures again minus steps) on Lakh skyline melodies, within artist.
+**Came out +0.027 (SE 0.015, p .079)**, 5,788 songs, 1,647 artists; halves +0.016 and +0.038; the conditional logit failed (singular covariance). Readings: rhythm_rep2 alone +0.016 (SE 0.016); rhythm_rep3 +0.016 (SE 0.015).
+By the rule this is an estimate: it passes and kills nothing. The realised SE (0.015) was smaller than the 0.021 assumed, so the power was understated (about 0.27 at the real SE); by the rule written first, it stays an estimate. Said plainly: on a second source, read from arrangers' MIDI files rather than transcriptions, the formula landed almost exactly on its prediction, both halves the same way. With Hooktheory's sealed half (+0.017), the lead now leans the same way on two sources, and neither clears a bar.

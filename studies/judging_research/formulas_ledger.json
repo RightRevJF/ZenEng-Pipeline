@@ -1,7 +1,8 @@
 {
  "note": "Every formula selected by a search, its discovery split and every confirmation (new system, from run 13). A formula is never re-selected; one confirmed on two splits is a candidate for the McGill hold-out and for unseen melodies.",
  "grammar": {
-  "run13": "features13.py base features (61), pairwise z-differences and z-products: 3,969 candidates, 1,323 past the notes-side gates"
+  "run13": "features13.py base features (61), pairwise z-differences and z-products: 3,969 candidates, 1,323 past the notes-side gates",
+  "run14": "features14.py: 71 features (61 + beat-circle Fourier, RQA, form periods, contour repetition), differences and products: 5,329 candidates, 1,700 gated"
  },
  "formulas": [
   {
@@ -30,6 +31,16 @@
      "se": 0.013803465774821546,
      "p": 0.2148145337191274,
      "verdict": "unsettled"
+    },
+    {
+     "run": "run14",
+     "split": "Lakh skyline melodies (second source)",
+     "prediction": 0.03,
+     "counted": false,
+     "beta": 0.0265,
+     "se": 0.0151,
+     "p": 0.079,
+     "verdict": "estimate"
     }
    ]
   },
@@ -87,6 +98,93 @@
      "beta": -0.007125727999021434,
      "se": 0.013004605456943843,
      "p": 0.5837339212055483,
+     "verdict": "estimate"
+    }
+   ]
+  },
+  {
+   "name": "density * downbeat",
+   "spec": [
+    "prod",
+    "density",
+    "downbeat"
+   ],
+   "found_in": "run14",
+   "discovery_split": "md5(artist+'run14') mod 2 == 0",
+   "discovery": {
+    "beta": 0.03779091559886118,
+    "se": 0.009896269359914868,
+    "p": 0.00013415504659700648,
+    "n": 4314,
+    "artists": 789
+   },
+   "confirmations": [
+    {
+     "run": "run14",
+     "split": "md5(artist+'run14') mod 2 == 1",
+     "prediction": 0.01889545779943059,
+     "counted": false,
+     "beta": 0.004338449838128734,
+     "se": 0.012945750704157344,
+     "p": 0.7375304958063843,
+     "verdict": "estimate"
+    }
+   ]
+  },
+  {
+   "name": "downbeat * on_beat",
+   "spec": [
+    "prod",
+    "downbeat",
+    "on_beat"
+   ],
+   "found_in": "run14",
+   "discovery_split": "md5(artist+'run14') mod 2 == 0",
+   "discovery": {
+    "beta": -0.029162394661248314,
+    "se": 0.009864957972712377,
+    "p": 0.0031149540348132405,
+    "n": 4314,
+    "artists": 789
+   },
+   "confirmations": [
+    {
+     "run": "run14",
+     "split": "md5(artist+'run14') mod 2 == 1",
+     "prediction": -0.014581197330624157,
+     "counted": false,
+     "beta": -0.002377153710223085,
+     "se": 0.012289078631578479,
+     "p": 0.8466173011052005,
+     "verdict": "estimate"
+    }
+   ]
+  },
+  {
+   "name": "downbeat * offbeat16",
+   "spec": [
+    "prod",
+    "downbeat",
+    "offbeat16"
+   ],
+   "found_in": "run14",
+   "discovery_split": "md5(artist+'run14') mod 2 == 0",
+   "discovery": {
+    "beta": 0.032551529807111915,
+    "se": 0.01130159819350744,
+    "p": 0.003973486159787252,
+    "n": 4314,
+    "artists": 789
+   },
+   "confirmations": [
+    {
+     "run": "run14",
+     "split": "md5(artist+'run14') mod 2 == 1",
+     "prediction": 0.016275764903555957,
+     "counted": false,
+     "beta": 0.0029163509591285473,
+     "se": 0.012051461444888431,
+     "p": 0.8087867671034967,
      "verdict": "estimate"
     }
    ]

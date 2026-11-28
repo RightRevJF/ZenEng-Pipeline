@@ -1332,6 +1332,60 @@
    "status": "untested",
    "status_set_by": "run13 supplemental trial",
    "note": "not run in the supplemental trial"
+  },
+  {
+   "id": "R14-1",
+   "idea": "engine_gap34: the engine's 3/4 builds (song 68) against real 3/4 clips",
+   "stance": "run14 tweak 4",
+   "proposed": "run14",
+   "status": "done",
+   "status_set_by": "run14",
+   "note": "AUC 0.997; two-bar copying (ac_2bar 0.72 vs 0.01); long phrases missing"
+  },
+  {
+   "id": "R14-2",
+   "idea": "rule_trial: gates on the engine's 4/4 builds (rhythm figures again; repeated notes)",
+   "stance": "run14 tweak 1",
+   "proposed": "run14",
+   "status": "done",
+   "status_set_by": "run14",
+   "note": "repeated-notes gate raises realness ~0.5; rhythm gate moves nothing else; phrase length unreachable by gates"
+  },
+  {
+   "id": "R14-3",
+   "idea": "blocks: bar-rhythm cells and 8-bar forms, real vs engine, 4/4 and 3/4",
+   "stance": "run14 tweak 3",
+   "proposed": "run14",
+   "status": "done",
+   "status_set_by": "run14",
+   "note": "plain grid bars missing from the engine; engine cells never seen in real songs; 3/4 two-bar loops"
+  },
+  {
+   "id": "R14-4",
+   "idea": "lakh_rhythm: run 13's formula on Lakh skyline melodies",
+   "stance": "run14 tweak 2",
+   "proposed": "run14",
+   "status": "estimate",
+   "status_set_by": "run14",
+   "note": "+0.027 (SE 0.015) vs +0.03; power 0.14 before the join"
+  },
+  {
+   "id": "R14-5",
+   "idea": "search14: new operators (beat-circle Fourier, RQA, form periods, contour), new split",
+   "stance": "run14",
+   "proposed": "run14",
+   "status": "estimate",
+   "status_set_by": "run14",
+   "note": "nothing above chance (1 vs 1.7 at p<.001); confirmations ~0"
+  },
+  {
+   "id": "R14-6",
+   "idea": "Pooled search: discover on Hooktheory+Lakh within-artist songs with grounded candidates from the gap list and cell tables, confirm across sources",
+   "stance": "run14 lesson",
+   "proposed": "run14",
+   "status": "untested",
+   "status_set_by": "run14",
+   "note": ""
   }
  ]
 }
