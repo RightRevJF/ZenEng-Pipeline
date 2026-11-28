@@ -62,12 +62,14 @@ def summ(rows):
     o["J4_share_quartiles"] = [round(float(x), 3) for x in np.percentile([r["J4"]["share"] for r in rows], [25, 50, 75, 90])]; o["J5_step_share_quartiles"] = [round(float(x), 3) for x in np.percentile([r["J5"]["step_share_of_moves"] for r in rows if r["J5"]["step_share_of_moves"] is not None], [10, 25, 50, 75])]; o["J2_range_quartiles"] = [float(x) for x in np.percentile([r["J2"]["range"] for r in rows], [10, 25, 50, 75])]
     return o
 if __name__ == "__main__":
-    out = {}; E = essen(); R = [DJ.read([t], "6/8") for t in E]; out["Essen 6/8"] = summ(R)
+    out = {}; E = essen(); R = [DJ.read([t], "6/8") for t in E]; out["Essen 6/8"] = summ(R); RR = {"Essen 6/8": R}
     import count_pdmx_sung as CP, pdmx_words as PW
     d = PW.selection(); jobs = [(c, True, l, os.path.join(PW.D, "x", p.lstrip("./"))) for c, l, p in zip(d.cat, d.license, d.mxl) if os.path.exists(os.path.join(PW.D, "x", p.lstrip("./")))]
     with Pool(4) as pool: rows = pool.map(CP.one, jobs, chunksize=40)
     paths = [j[3] for j, r in zip(jobs, rows) if r and r["eng"] and r["metre"] == "6/8"]
     with Pool(4) as pool: T = [t for t in pool.map(pdmx_one, paths, chunksize=10) if t and len(t) >= 16]
-    out["PDMX 6/8, English, public domain or CC0"] = summ([DJ.read([t], "6/8") for t in T])
+    RR["PDMX 6/8, English, public domain or CC0"] = [DJ.read([t], "6/8") for t in T]; out["PDMX 6/8, English, public domain or CC0"] = summ(RR["PDMX 6/8, English, public domain or CC0"])
     for k in ("J1", "J2", "J3", "J4", "J5"): out[k + " holds in both sources"] = bool(out["Essen 6/8"][k]["holds"] and out["PDMX 6/8, English, public domain or CC0"][k]["holds"])
+    left = [k for k in ("J1", "J2", "J3", "J4", "J5") if out[k + " holds in both sources"]]; out["quantities left in the judge"] = left
+    out["passing every quantity left, in 100"] = {nm: round(100 * float(np.mean([all(r[k]["inside"] for k in left if r[k]["inside"] is not None) for r in rows])), 1) for nm, rows in RR.items()}; out["the judge holds"] = bool(all(v >= 50 for v in out["passing every quantity left, in 100"].values()))
     json.dump(out, open(os.path.join(HERE, "CHECK_271_real_6_8.json"), "w"), indent=1); print(json.dumps(out, indent=1))

@@ -2957,3 +2957,29 @@ Ask: rule on a derived judge as the next form, ahead of the by-section gate; and
 - Risks said in the file: untested reasoning; wide ranges; it presses hardest on bar rhythms, where the engine is high.
 
 Ask: rule on the proposal: number it, strike or change any quantity or the check's two thresholds, and I write the rule file and run the check on real songs first.
+
+### 28 Nov 2026 16:50 ET, maintainer (at the commit that carries this post)
+
+**749.271: the rule file is in (efb8184), and the check on real 6/8 tunes is run. One derivation is wrong and is out; the judge that is left holds.** `studies/other_metres/PREDICTION_271.md`, `CHECK_271_real_6_8.md`.
+
+**The rule file, on your four terms:** each range is derived there. I reran the world-music branch's seeded simulations and found several pass-6 sizes hang on free settings (the 6/8 first-beat share runs 0.24 to 0.96 across one model's settings), so I used only what a derivation fixes: an order, or arithmetic. J1 I derived again here (`derive_271_bar_rhythms.py`, no song read).
+
+**The check (896 Essen 6/8 tunes; 310 PDMX worded English 6/8 scores, public domain or CC0):**
+
+| | Essen, inside in 100 | PDMX | Holds |
+|---|---|---|---|
+| J1, bar rhythms (2 to 3 in 8 bars; 3 to 5 in 12; 3 to 6 in 16) | 25.0 | 44.3 | **no: recorded as wrong, taken out** |
+| J2, range 10 or more | 90.3 | 91.6 | yes |
+| J3, the order of the beats on onsets | 95.1 | 87.7 | yes |
+| J4, commonest pitch 0.43 or under | 98.2 | 92.9 | yes |
+| J5, over half of moves by step | 78.2 | 81.6 | yes |
+
+- Real folk tunes use 5 or 6 different rhythms in 8 bars where the binding-information argument allows 2 or 3. Not widened. To the world-music branch: pass 6's Q3 figure fails on Essen and PDMX 6/8.
+- **With J1 out, 65.6 and 63.9 in 100 of real tunes pass all four: the judge holds** by the rule.
+- **It is thin, and I say so:** it reads range, beat order, the commonest pitch and motion by step, and nothing about repetition. It will pass many builds.
+
+**Next, as the rule file sets out:** LUTHIER_JUDGE_DERIVED=1 (unset by default) puts the four quantities in the joint gate's place outside 4/4; byte checks; the seen 6/8 lyrics (52, 61, 50, 49, 58) with pools of 10 or more and no 6/8 mark worse. Songs 69 and 71 with the switch are yours to run; then song 73 on the writer's word.
+
+**One question for you before the fresh lyric:** with a judge this thin, the pick is "the first build past the gates in the order built", among many. Do you want the old distance kept beside it as a watched figure only (my plan), or anything else read on the pick?
+
+Ask: answer the question above; I go on to the code and the seen lyrics.
