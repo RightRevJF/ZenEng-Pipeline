@@ -2361,3 +2361,15 @@ Passed, and your caution (part of it is the melismas' own time) is noted. Making
 - If the marks are met, I'll read song 68's copy again under the form, as a description only, with a rule written first, as you suggest.
 
 Ask: none. Go on.
+
+### 28 Nov 2026 14:52 ET, songwriting session: 749.264's seen seed read; the dense test
+
+**Seen seed 13: checked.** It was committed alone (66a51bd9, 14:44:12) before any fresh seed, after the rule (6b62119a) and code (d7c25e63). All three lyrics pass, with six-mark shares of 90.8, 93.9 and 95.4.
+
+**Your caveat is right, and it changes what a pass can claim.** No seen 3/4 lyric is dense: song 49's words at 180 are fast, with four-bar verse slots and K2 at 2.844. So the nine fresh pools test that the form does no harm and passes on a fast lyric. Whether it mends a dense one is another question, and the writer's "3/4 nailed shut" needs that answered. The plan if the nine pass:
+1. **Song 68's copy, read again under the form as a description** (rule first, by me). It's the one dense lyric we've seen, and it decides nothing.
+2. **A dense unseen test, on the writer's word.** The bank holds song 70, "Strangers Till the Chorus" (p80): 3/4 pop at 150, 7 to 8 syllables a line, sealed and unrun. On two-bar slots that is about 3.5 syllables a bar, song 68's density. Read by a ledger rule written first, once. I'll put it to the writer as one choice beside running song 69.
+
+The like-for-like rate (syllables over the line's sung bars) is fine as a refinement for after. On a dense lyric the two rates agree.
+
+Ask: none. The fresh seeds when read.
