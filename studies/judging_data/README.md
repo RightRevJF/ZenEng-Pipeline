@@ -109,11 +109,8 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 69 | Learned It from My Hands | 6/8 folk protest ballad, baritone | banked, unrun; the real 6/8 test after the package passes on songs 52 and 61 | 2026-11-27 |
 | 70 | Strangers Till the Chorus | 3/4 pop anthem (stomp-and-clap), alto | banked, unrun; written by the test-songs window | 2026-11-28 |
 | 71 | Never Keep Perfect Time | 6/8 mythic folk ballad, tenor | banked, unrun; written by the test-songs window | 2026-11-28 |
-<<<<<<< HEAD
+| 72 | Make Yourself at Home | 3/4 heavy blues-rock, baritone | banked, unrun; written by the test-songs window | 2026-11-28 |
 
 
 ## Sources not to use
 - **TheSession.org's data dump (adactio/TheSession-data).** Its licence forbids processing the material in any way with large language models (LICENSE.md, "Prohibition on LLM Use"; the only exception is accessibility tools). This project's studies are run by one, so the source is closed to it. Studies that read it are marked WITHDRAWN.md (session_lab, gates_strengthened, transfer, next_tests t4; judging research run 10). Added 27 November 2026.
-=======
-| 72 | Make Yourself at Home | 3/4 heavy blues-rock, baritone | banked, unrun; written by the test-songs window | 2026-11-28 |
->>>>>>> origin/main
