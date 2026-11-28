@@ -1,0 +1,1095 @@
+{
+ "clips, first 8 bars (a song counted once: its first clip of 8 bars or more)": {
+  "4/4": {
+   "n": 10665,
+   "units_again_mean": 0.445,
+   "one_unit_throughout_share": 0.102,
+   "two_chords_or_fewer_share": 0.093
+  },
+  "3/4": {
+   "n": 341,
+   "units_again_mean": 0.302,
+   "one_unit_throughout_share": 0.035,
+   "two_chords_or_fewer_share": 0.126
+  }
+ },
+ "engine, seen pop 3/4 picks, first 8 bars": {
+  "verse": {
+   "n": 30,
+   "units_again_mean": 0.667,
+   "one_unit_throughout_share": 0.4,
+   "two_chords_or_fewer_share": 0.633
+  },
+  "chorus": {
+   "n": 30,
+   "units_again_mean": 0.333,
+   "one_unit_throughout_share": 0.0,
+   "two_chords_or_fewer_share": 0.167
+  }
+ },
+ "engine, whole sections": {
+  "verse": {
+   "n": 30,
+   "units_again_mean": 0.667,
+   "one_unit_throughout_share": 0.0,
+   "two_chords_or_fewer_share": 0.1
+  },
+  "chorus": {
+   "n": 30,
+   "units_again_mean": 0.57,
+   "one_unit_throughout_share": 0.0,
+   "two_chords_or_fewer_share": 0.1
+  }
+ },
+ "mark": {
+  "engine_verses_one_unit": 0.4,
+  "clips_3_4_one_unit": 0.035,
+  "loops_more": true
+ },
+ "engine, by record": {
+  "55_s16": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "G",
+     "C",
+     "C",
+     "F",
+     "G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "C G",
+     "C G",
+     "C F",
+     "C G",
+     "F",
+     "F",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "G",
+     "C",
+     "C",
+     "F",
+     "G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "C G",
+     "C G",
+     "C F",
+     "C G",
+     "F",
+     "F",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "G",
+     "C",
+     "C",
+     "F",
+     "G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "C G",
+     "C G",
+     "C F",
+     "C G",
+     "F",
+     "F",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "55_s17": {
+   "Verse 1": {
+    "first_8": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "D F#m",
+     "E A",
+     "D F#m",
+     "E A",
+     "D",
+     "Bm",
+     "E",
+     "A"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "D F#m",
+     "E A",
+     "D F#m",
+     "E A",
+     "D",
+     "Bm",
+     "E",
+     "A"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "D F#m",
+     "E A",
+     "D F#m",
+     "E A",
+     "D",
+     "Bm",
+     "E",
+     "A"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "55_s18": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "C",
+     "F G",
+     "C",
+     "F G",
+     "G",
+     "F C",
+     "Dm C",
+     "F Am"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "C",
+     "F G",
+     "C",
+     "F G",
+     "G",
+     "F C",
+     "Dm C",
+     "F Am"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C",
+     "C"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "C",
+     "F G",
+     "C",
+     "F G",
+     "G",
+     "F C",
+     "Dm C",
+     "F Am"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "49_s16": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "C",
+     "C",
+     "C",
+     "F",
+     "F",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "Am",
+     "Am",
+     "Dm",
+     "Dm",
+     "G",
+     "G",
+     "F G",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "C",
+     "C",
+     "C",
+     "F",
+     "F",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "Am",
+     "Am",
+     "Dm",
+     "Dm",
+     "G",
+     "G",
+     "F G",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "49_s17": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "C",
+     "G",
+     "G",
+     "Am",
+     "Am",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "G",
+     "F",
+     "G",
+     "F",
+     "C",
+     "Am",
+     "Dm",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "C",
+     "G",
+     "G",
+     "Am",
+     "Am",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "G",
+     "F",
+     "G",
+     "F",
+     "C",
+     "Am",
+     "Dm",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "49_s18": {
+   "Verse 1": {
+    "first_8": [
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "F G",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "C",
+     "G",
+     "C",
+     "G",
+     "C",
+     "G",
+     "F",
+     "G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "C G",
+     "F G",
+     "F G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "C",
+     "G",
+     "C",
+     "G",
+     "C",
+     "G",
+     "F",
+     "G"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "55_s19": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "F",
+     "C",
+     "C",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "C",
+     "C F",
+     "G F",
+     "G",
+     "F",
+     "C",
+     "C F",
+     "C F"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "F",
+     "C",
+     "C",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "C",
+     "C F",
+     "G F",
+     "G",
+     "F",
+     "C",
+     "C F",
+     "C F"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "F",
+     "C",
+     "C",
+     "F",
+     "F"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "C",
+     "C F",
+     "G F",
+     "G",
+     "F",
+     "C",
+     "C F",
+     "C F"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "55_s20": {
+   "Verse 1": {
+    "first_8": [
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb",
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb",
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb",
+     "Eb"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb",
+     "Bb F",
+     "Bb F",
+     "Bb",
+     "Bb"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   }
+  },
+  "55_s21": {
+   "Verse 1": {
+    "first_8": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "D",
+     "G",
+     "D",
+     "G",
+     "A",
+     "G D",
+     "Em A",
+     "Bm G"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "D",
+     "G",
+     "D",
+     "G",
+     "A",
+     "G D",
+     "Em A",
+     "Bm G"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 3": {
+    "first_8": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D"
+    ],
+    "m8": {
+     "again": 1.0,
+     "one": true,
+     "two_chords": true
+    }
+   },
+   "Chorus 3": {
+    "first_8": [
+     "D",
+     "G",
+     "D",
+     "G",
+     "A",
+     "G D",
+     "Em A",
+     "Bm G"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "49_s19": {
+   "Verse 1": {
+    "first_8": [
+     "A",
+     "D",
+     "E",
+     "A",
+     "Bm E",
+     "A F#m",
+     "E",
+     "D"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "A",
+     "D",
+     "A",
+     "A",
+     "A",
+     "A",
+     "D",
+     "D"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "A",
+     "D",
+     "E",
+     "A",
+     "Bm E",
+     "A F#m",
+     "E",
+     "D"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "A",
+     "D",
+     "A",
+     "A",
+     "A",
+     "A",
+     "D",
+     "D"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": true
+    }
+   }
+  },
+  "49_s20": {
+   "Verse 1": {
+    "first_8": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "E",
+     "E"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "A",
+     "E",
+     "F#m",
+     "F#m",
+     "A",
+     "E",
+     "Bm E",
+     "Bm"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "D",
+     "E",
+     "E"
+    ],
+    "m8": {
+     "again": 0.6666666666666666,
+     "one": false,
+     "two_chords": true
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "A",
+     "E",
+     "F#m",
+     "F#m",
+     "A",
+     "E",
+     "Bm E",
+     "Bm"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  },
+  "49_s21": {
+   "Verse 1": {
+    "first_8": [
+     "C",
+     "F Am",
+     "Dm F",
+     "C",
+     "G",
+     "F",
+     "Dm F",
+     "F Am"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 1": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "F",
+     "C",
+     "C",
+     "G F",
+     "G F"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Verse 2": {
+    "first_8": [
+     "C",
+     "F Am",
+     "Dm F",
+     "C",
+     "G",
+     "F",
+     "Dm F",
+     "F Am"
+    ],
+    "m8": {
+     "again": 0.0,
+     "one": false,
+     "two_chords": false
+    }
+   },
+   "Chorus 2": {
+    "first_8": [
+     "C",
+     "C",
+     "F",
+     "F",
+     "C",
+     "C",
+     "G F",
+     "G F"
+    ],
+    "m8": {
+     "again": 0.3333333333333333,
+     "one": false,
+     "two_chords": false
+    }
+   }
+  }
+ }
+}

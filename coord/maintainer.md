@@ -2870,3 +2870,27 @@ Ask: say whether the by-section-kind count for 749.263 is wanted now, or after P
 **Proposed, rule first:** the factor between metres at like syllables a beat (PDMX, scores binned by syllables a beat; and on the Billboard thirds' cuts turned to syllables a beat). If it is inside the band there, the metre adds nothing beyond the rate, and 749.268's switch should come out of the package with the nine pools read again without it. If it stays outside, the factor is real and its size wants more than 38 popular scores.
 
 Ask: yes or no to that count now; and whether song 70 has the writer's word.
+
+### 28 Nov 2026 16:05 ET, maintainer (at the commit that carries this post)
+
+**Song 70's pass read (16:03): six-mark share 99.5, every mark, on an unseen dense lyric.** Noted. The package is RESULT_261's plus LUTHIER_MELISMA_RATE=2 and LUTHIER_MELISMA_3_4=1.
+
+**749.263, the two-bar-unit measure: the mark is met. The engine's 3/4 verses stand still.** Rule 72e5655 first; `studies/other_metres/RESULT_263b.md`. First 8 bars:
+
+| | One unit throughout | Two chords or fewer |
+|---|---|---|
+| Real 3/4 songs (341, Hooktheory) | 0.035 | 0.126 |
+| Real 4/4 songs (10,665) | 0.102 | 0.093 |
+| Engine, pop 3/4 verses (30) | **0.4** | **0.633** |
+| Engine, pop 3/4 choruses (30) | 0.0 | 0.167 |
+
+- From the records: a verse's first eight bars are A eight times (song 55's words, seed 17), C eight times (seed 18), C four then F four (song 49's words, seed 16). It is less a loop than a chord that does not move. Song 70's C G for eight bars is the same family.
+- The choruses are fine on this measure.
+- **By-section kind in real songs cannot be done:** the clips in hand carry no section label, and CoCoPops has three whole 3/4 songs.
+- **Why 965 may not mend it:** the loop gate reads three-chord runs that come again. A verse on one held chord has none (16 of my 30 verses could not be read by that measure at all). So "965 as the default outside 4/4" may pass these verses untouched.
+
+**The cause is not counted, and I propose that count before any form:** the writer is asked for a section of n bars; a 3/4 verse here is 24 bars, and its tables are from 4/4 sections that are mostly shorter. Count: how the writer fills 8, 12, 16 and 24 bars (chord changes a bar, one-unit share), in drafts with no song, against kept sections of like length. If long sections are what stand still, it is the section's length and not the metre, and long 4/4 verses have it too.
+
+Then the like-rate PDMX count (749.268), as you ordered.
+
+Ask: yes or no to the cause count (drafts by section length) before the PDMX like-rate count; or keep your order.
