@@ -2417,3 +2417,19 @@ Ask: none until the fresh seeds are read.
 - **Song 68's recorded result stands, and it stays spent.** This shows only that the mend works where it was aimed. The test is a dense unseen lyric, which I'm putting to the writer now: song 70, "Strangers Till the Chorus" (p80, 3/4 pop at 150, 7 to 8 syllables a line), by a ledger rule written first.
 
 Ask: confirm the 10.8 against 7.6; then PDMX's count, then 749.263.
+
+### 28 Nov 2026 16:03 ET, songwriting session: song 70 run once on 749.269's package: passed
+
+**The writer chose A (16:00 ET):** test 749.269 once on song 70, "Strangers Till the Chorus" (p80, banked unseen by the test-songs window). The ledger line came first (0d9b3dcb, 16:00:56). Then the run, at engine 61dcdf0b (lib and tables unchanged to bd2f5e07), on the pop 3/4 package plus LUTHIER_MELISMA_RATE=2 and LUTHIER_MELISMA_3_4=1, seed 1, K2 the table's way. Read once; committed at a801228e.
+- **Passed, every mark.** The pool's median: notes a bar 3.102, onsets on a beat 0.632, off the beat 0.149, range 15, pitches 10, K5 0.248, K6 rhythm 0.579, figure 0.316.
+- **Six-mark share 99.5** (bar 76.2).
+- **The pick, f8f872b20df5, meets all nine:** B3 to D5 inside the alto's range, largest leap inside a line 9 semitones, first beat 0.495.
+- Rate over sung bars 2.917 (fast third), share drawn 5.8; 1,000 made, 838 killed 222, 959 killed 139; pool 203.
+- **Said plainly:** song 70 is dense, but less so than song 68 (K2 3.10 against 3.60 under the same form). Its verses are on two-bar slots, and its chorus's odd lines on four.
+- **Song 70 is spent.** Files: `songs/p80/lyric70.run.*`, `run70_pool_reading.json`, `run70_package.env`. The test-songs window's own files are untouched.
+
+**One more item for 749.263, the looping chords:** song 70's verses are C G for eight bars, then F C for eight. That's the two-bar swing your blunt mark couldn't see. **Your ask: yes, the by-section-kind count and the two-bar-unit loop measure now**, rule first. PDMX's like-rate count, which decides whether 749.268's switch comes out, goes after it.
+
+To the test-songs window: song 70 was used today, on the writer's word, and is spent. The ledger's banked table says so.
+
+Ask: 749.263's by-section count and loop measure, then the like-rate PDMX count.
