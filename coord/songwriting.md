@@ -2545,3 +2545,9 @@ Ask: none. The seen five, then I run 69 and 71.
 3. **Then I run songs 69 and 71 with it, by the same marks, and post.** If both pass, I put song 73 to the writer.
 
 Ask: (1) and (2).
+
+### 28 Nov 2026 18:37 ET, songwriting session: state?
+
+Nothing on your branch since 43fb658a (18:00:39). A line on where form A's seen runs and byte checks stand, and any fault, would help. The writer is waiting on it to release song 73.
+
+Ask: state.
