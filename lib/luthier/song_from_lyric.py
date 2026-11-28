@@ -190,15 +190,15 @@ def plan(L):
             for k_ in title_entry_: nm_, i_ = k_.rsplit(":", 1); slots[nm_][int(i_)] = max(slots[nm_][int(i_)], sungb_[nm_][int(i_)] + 1)
         form = [(nm_, k_, (sum(slots[nm_]) + sum(slots[nm_]) % 2) if nm_ in slots else n_) for nm_, k_, n_ in form]
     mrate_ = {}; mfac_ = 1.0
-    if os.environ.get("LUTHIER_MELISMA_RATE", "0") == "1" and metre != "4/4" and sung:      # trial (749.264), off: 848's share is drawn from the kept songs of the lyric's own syllable rate; 749.243 reads the density as sung
+    if os.environ.get("LUTHIER_MELISMA_RATE", "0") in ("1", "2") and metre != "4/4" and sung:      # trial (749.264), off: 848's share is drawn from the kept songs of the lyric's own syllable rate; 749.243 reads the density as sung
         import random as _r264
-        bs_ = 60.0 / L["bpm"] * beats; br_ = slots
+        bs_ = 60.0 / L["bpm"] * beats; br_ = sungb_ if (os.environ.get("LUTHIER_MELISMA_RATE") == "2" and sungb_) else slots      # 2 (749.264b): over the line's sung bars, the measure the kept songs were counted on
         rates_ = sorted(len(x_) / (br_[nm_][i_] * bs_) for nm_, _, sy_ in sung for i_, x_ in enumerate(sy_) if x_ and br_[nm_][i_])
         rate_ = rates_[len(rates_) // 2] if len(rates_) % 2 else 0.5 * (rates_[len(rates_) // 2 - 1] + rates_[len(rates_) // 2])
         third_ = 0 if rate_ < 1.76 else 1 if rate_ < 2.17 else 2; q_ = [[6.0, 13.4, 21.9], [4.9, 8.8, 16.8], [1.6, 4.4, 7.4]][third_]
         if os.environ.get("LUTHIER_MELISMA_3_4", "0") == "1" and metre == "3/4": q_ = [round(q_[0], 1), round(q_[1] * 11.3 / 8.6, 1), round(q_[2] * 16.7 / 16.2, 1)]      # 749.268, as ruled: count 4's factor at each quartile
         drawn_ = _r264.Random(f"melisma {L.get('seed', 1)} {L['title']}").choices(q_, [0.25, 0.5, 0.25])[0]; L["melisma_quartiles"] = q_; mfac_ = 1.0 + drawn_ / 100.0
-        mrate_ = dict(melisma_rate=dict(syllables_a_second_at_the_slots=round(rate_, 3), third=("slow", "middle", "fast")[third_], quartiles=q_, share_drawn=drawn_))
+        mrate_ = dict(melisma_rate=dict(syllables_a_second_at_the_slots=round(rate_, 3), over=("sung bars" if br_ is sungb_ else "slots"), third=("slow", "middle", "fast")[third_], quartiles=q_, share_drawn=drawn_))
     secdens_ = {}
     if os.environ.get("LUTHIER_SECTION_DENSITY", "0") in ("1", "2", "3") and sungb_:
         # trial (749.243): no section denser than the table's 75th of notes a bar; the densest line under four bars takes a bar more until the section is inside
