@@ -1,0 +1,133 @@
+{
+ "files": 6391,
+ "read": 4064,
+ "by_metre": {
+  "3/4": {
+   "songs": 626,
+   "run limit 1": {
+    "p25": 0.0,
+    "median": 0.72,
+    "p75": 2.86,
+    "mean": 2.72,
+    "share of songs with none": 0.48
+   },
+   "run limit 3": {
+    "p25": 0.0,
+    "median": 0.93,
+    "p75": 3.28,
+    "mean": 3.07,
+    "share of songs with none": 0.46
+   },
+   "run limit any": {
+    "p25": 0.0,
+    "median": 1.12,
+    "p75": 3.64,
+    "mean": 3.26,
+    "share of songs with none": 0.43
+   }
+  },
+  "4/4": {
+   "songs": 3334,
+   "run limit 1": {
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 2.58,
+    "mean": 2.24,
+    "share of songs with none": 0.51
+   },
+   "run limit 3": {
+    "p25": 0.0,
+    "median": 0.71,
+    "p75": 3.19,
+    "mean": 2.75,
+    "share of songs with none": 0.47
+   },
+   "run limit any": {
+    "p25": 0.0,
+    "median": 0.93,
+    "p75": 3.53,
+    "mean": 3.04,
+    "share of songs with none": 0.43
+   }
+  },
+  "6/8": {
+   "songs": 104,
+   "run limit 1": {
+    "p25": 0.0,
+    "median": 1.98,
+    "p75": 8.27,
+    "mean": 5.34,
+    "share of songs with none": 0.31
+   },
+   "run limit 3": {
+    "p25": 0.0,
+    "median": 2.53,
+    "p75": 9.23,
+    "mean": 6.2,
+    "share of songs with none": 0.29
+   },
+   "run limit any": {
+    "p25": 0.0,
+    "median": 3.18,
+    "p75": 9.88,
+    "mean": 6.77,
+    "share of songs with none": 0.26
+   }
+  }
+ },
+ "848_quartiles_4_4": [
+  3.8,
+  8.6,
+  16.2
+ ],
+ "factor 3/4 over 4/4": {
+  "run limit 1": {
+   "p25": null,
+   "median": null,
+   "p75": 1.109,
+   "mean": 1.214
+  },
+  "run limit 3": {
+   "p25": null,
+   "median": 1.31,
+   "p75": 1.028,
+   "mean": 1.116
+  },
+  "run limit any": {
+   "p25": null,
+   "median": 1.204,
+   "p75": 1.031,
+   "mean": 1.072
+  }
+ },
+ "deduced 3/4 quartiles (848 x factor at its own quartile)": [
+  null,
+  11.3,
+  16.7
+ ],
+ "factor 6/8 over 4/4": {
+  "run limit 1": {
+   "p25": null,
+   "median": null,
+   "p75": 3.205,
+   "mean": 2.384
+  },
+  "run limit 3": {
+   "p25": null,
+   "median": 3.563,
+   "p75": 2.893,
+   "mean": 2.255
+  },
+  "run limit any": {
+   "p25": null,
+   "median": 3.419,
+   "p75": 2.799,
+   "mean": 2.227
+  }
+ },
+ "deduced 6/8 quartiles (848 x factor at its own quartile)": [
+  null,
+  30.6,
+  46.9
+ ]
+}

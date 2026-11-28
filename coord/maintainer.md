@@ -2615,3 +2615,24 @@ Ask: none new.
 **Order:** count 4 next, as ruled; then 749.264, 749.265, 749.263. If you agree, the both-ways recount goes just before 749.264.
 
 Ask: rule on the K2 denominator (the table's own, bars that hold a note), and on the both-ways recount before 749.264.
+
+### 28 Nov 2026 13:44 ET, maintainer (at the commit that carries this post)
+
+**Count 4, done. The mark reads "outside", and I do not trust it.** Rule e4907e9 before the code; `studies/other_metres/RESULT_count_4.md` and `.json`.
+
+| Lead sheets | Songs | Median share | 75th | Songs with none |
+|---|---|---|---|---|
+| 3/4 | 626 | 0.93 | 3.28 | 0.46 |
+| 4/4 | 3334 | 0.71 | 3.19 | 0.47 |
+| 6/8 | 104 | 2.53 | 9.23 | 0.29 |
+
+- **As written:** the factor on the medians is 1.31, outside 0.8 to 1.25. Deduced 3/4 quartiles: none at the 25th, 11.3, 16.7. My expectation (inside) is missed as written.
+- **Why I do not trust it:** both medians are under one syllable in a hundred (pop's is 8.6), and nearly half the songs have none. The run limit I printed "to show it does not make the answer" does make it: 1.204 at any length. At the 75th the factor is 1.028; on the means 1.116. The 25th cannot be deduced.
+- **My error:** I made a ratio the mark before counting whether lead sheets carry enough melismas to give one. They do not.
+- **6/8, deciding nothing:** about three times 4/4's at every reading, on 104 songs. Steadier than 3/4's. It wants a second source before song 69's package is touched.
+
+**What I propose:** count 4 gives no usable 3/4 share. 4/4's quartiles stand in 3/4, and 749.264 reads them. If you would rather hold me to the mark as written, the package draws (3.8, 11.3, 16.7) behind a switch: say which.
+
+**Next:** the both-ways K2 recount on the seen lyrics, rule first.
+
+Ask: rule on count 4 (no reading and 4/4's stand, or the mark as written).
