@@ -1,0 +1,295 @@
+{
+ "outcome_info": {
+  "md5": [
+   "047085c74ba8b106a8b2a3f7441d6618",
+   "b7048f5553a42a791ea09edf8a4d8ae5"
+  ],
+  "drops": 0,
+  "y1": 1269,
+  "y_foreign1": 1205,
+  "lakh_with_y": 3821
+ },
+ "gated": 780,
+ "stops": {
+  "stability": 333,
+  "renaming": 6,
+  "near a ledger formula": 9
+ },
+ "tested": 780,
+ "discovery_rows": 9348,
+ "selected": [
+  {
+   "name": "unison_share - inf_bpb",
+   "spec": [
+    "diff",
+    "unison_share",
+    "inf_bpb"
+   ],
+   "discovery": {
+    "beta": 0.04281082767851,
+    "se": 0.010935745153603214,
+    "p": 9.049383411476022e-05,
+    "n": 9268,
+    "artists": 2152,
+    "n_H": 5463,
+    "n_L": 3805
+   },
+   "stability": 0.3820214498460338
+  },
+  {
+   "name": "step_share - unison_share",
+   "spec": [
+    "diff",
+    "step_share",
+    "unison_share"
+   ],
+   "discovery": {
+    "beta": -0.03695334643663771,
+    "se": 0.00951367214677887,
+    "p": 0.0001026522253689389,
+    "n": 9268,
+    "artists": 2152,
+    "n_H": 5463,
+    "n_L": 3805
+   },
+   "stability": 0.31849252426825736
+  },
+  {
+   "name": "unison_share - inf_Hjoint",
+   "spec": [
+    "diff",
+    "unison_share",
+    "inf_Hjoint"
+   ],
+   "discovery": {
+    "beta": 0.0365717797028164,
+    "se": 0.009901199852193843,
+    "p": 0.00022103931505192335,
+    "n": 9268,
+    "artists": 2152,
+    "n_H": 5463,
+    "n_L": 3805
+   },
+   "stability": 0.41756222185925435
+  }
+ ],
+ "top25": [
+  {
+   "name": "unison_share - inf_bpb",
+   "beta": 0.04281082767851,
+   "p": 9.049383411476022e-05,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - unison_share",
+   "beta": -0.03695334643663771,
+   "p": 0.0001026522253689389,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - inf_Hjoint",
+   "beta": 0.0365717797028164,
+   "p": 0.00022103931505192335,
+   "uses_new": true
+  },
+  {
+   "name": "unison_share - inf_T",
+   "beta": 0.036316140608049045,
+   "p": 0.00042274249508407057,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - rqa_rr",
+   "beta": -0.03291402146137161,
+   "p": 0.0006112287691689788,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share",
+   "beta": 0.030050738071680197,
+   "p": 0.001112349378212213,
+   "uses_new": false
+  },
+  {
+   "name": "step_share",
+   "beta": -0.0306937031284419,
+   "p": 0.0013158938995344704,
+   "uses_new": false
+  },
+  {
+   "name": "int_entropy - unison_share",
+   "beta": -0.030188268843408778,
+   "p": 0.0015482121987907252,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - dur_entropy",
+   "beta": 0.030204316509819206,
+   "p": 0.0016616363107812982,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - inf_Hdur",
+   "beta": 0.030204316509819206,
+   "p": 0.0016616363107812982,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - rqa_det",
+   "beta": -0.030624117553782908,
+   "p": 0.0017931300771560914,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hpc - walk_area_pd",
+   "beta": -0.029656667886583016,
+   "p": 0.002065009194845341,
+   "uses_new": true
+  },
+  {
+   "name": "unison_share - n_dur",
+   "beta": 0.02893504767036051,
+   "p": 0.0021472180782027093,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - phrase_notes",
+   "beta": 0.03442809327878567,
+   "p": 0.0021751470843415165,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - inf_nr_p",
+   "beta": -0.033607807372502414,
+   "p": 0.0022445188207338264,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - rest_share",
+   "beta": -0.027782822819383317,
+   "p": 0.0026193756033000295,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - joint_rep2",
+   "beta": -0.030920464412632843,
+   "p": 0.0036392953126419287,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - pitch_rep2",
+   "beta": -0.03087053233063666,
+   "p": 0.004158105786995287,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hjoint - walk_area_pd",
+   "beta": -0.027421167928805078,
+   "p": 0.004184083695411929,
+   "uses_new": true
+  },
+  {
+   "name": "unison_share - dur_cv",
+   "beta": 0.02638499566449103,
+   "p": 0.004265285123942793,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - inf_nr_j",
+   "beta": -0.030853729325943227,
+   "p": 0.004576631804771639,
+   "uses_new": true
+  },
+  {
+   "name": "rest_share - inf_Hpc",
+   "beta": 0.026580333818255666,
+   "p": 0.0047840834882261,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - inf_mi",
+   "beta": -0.026674390316324778,
+   "p": 0.0052514867573983486,
+   "uses_new": true
+  },
+  {
+   "name": "rqa_rr - inf_bpb",
+   "beta": 0.029010478115049088,
+   "p": 0.005432252889650886,
+   "uses_new": true
+  },
+  {
+   "name": "unison_share - vl_dist",
+   "beta": 0.029000609420875022,
+   "p": 0.005516691725541163,
+   "uses_new": true
+  }
+ ],
+ "top25_using_new_operators": 12,
+ "p_under_001": 5,
+ "expected_under_001": 0.78,
+ "p_under_01": 40,
+ "expected_under_01": 7.8,
+ "top12_plain_features": [
+  {
+   "name": "unison_share",
+   "p": 0.001112349378212213,
+   "beta": 0.030050738071680197
+  },
+  {
+   "name": "step_share",
+   "p": 0.0013158938995344704,
+   "beta": -0.0306937031284419
+  },
+  {
+   "name": "inf_Hjoint",
+   "p": 0.011764064675762773,
+   "beta": -0.0254767392596424
+  },
+  {
+   "name": "inf_bpb",
+   "p": 0.014525499282503875,
+   "beta": -0.032941464342684704
+  },
+  {
+   "name": "int_entropy",
+   "p": 0.03588671953917049,
+   "beta": -0.01983803220317506
+  },
+  {
+   "name": "rqa_rr",
+   "p": 0.04608854968249951,
+   "beta": 0.0179918422005187
+  },
+  {
+   "name": "inf_T",
+   "p": 0.08290595701819523,
+   "beta": -0.019468849884112516
+  },
+  {
+   "name": "dur_entropy",
+   "p": 0.17103860035436724,
+   "beta": -0.013550051858558298
+  },
+  {
+   "name": "inf_Hdur",
+   "p": 0.17103860035436724,
+   "beta": -0.013550051858558298
+  },
+  {
+   "name": "leap_share",
+   "p": 0.22424447279835402,
+   "beta": 0.011250851146514567
+  },
+  {
+   "name": "n_dur",
+   "p": 0.22751356034470593,
+   "beta": -0.01196910863895078
+  },
+  {
+   "name": "mean_abs_int",
+   "p": 0.2351414357591214,
+   "beta": 0.011711186750163215
+  }
+ ]
+}
