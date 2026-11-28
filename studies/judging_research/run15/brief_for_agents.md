@@ -2,6 +2,8 @@
 
 Project: judging great music from the notes alone (pitch, rhythm, harmony, form; words set aside), and turning what is found into rules the Luthier song engine can use. Yardstick: lasting love plus covers by other artists (outcome here: y_foreign within artist = the song was taken up by another artist; second outcome: an age-adjusted cover rate). Jason's conviction: music is math; the answers are in the notes.
 
+**THIS PASS IS RE-KEYED (Jason, live, 18:45 ET): "You're still focused on meter? Don't be, those problems are solved. Key on music is a universal language."** So: no 3/4 or 6/8 work, no metre-specific features or gates. Look for what holds across cultures, sources, keys and metres: numbers from many cultures tested on hit melodies; a universal grammar (only features that depend on neither key nor metre: intervals, contour, pitch-class sets up to transposition, durations and their ratios, repetition, information); objectives built from universal constraints (information the ear can hold, with a floor against blandness). The engine comparison stays in 4/4 only, read for which universal numbers the engine misses.
+
 The system (since run 13), in order of weight:
 1. Let the data propose the formula: a search over a grammar of note features (and their z-differences/products) on a discovery set, confirmed once on a held-out set. From run 15: discovery on POOLED within-artist songs of Hooktheory (about 9,600 songs, transcribed hit choruses/verses, key known) and Lakh MIDI skyline melodies (about 5,800 songs, key unknown, so key-free features only); held-out third of artists of both sources.
 2. Compare real hit melodies with the engine's own melodies (unlimited fresh builds, 4/4, 3/4, 6/8); features that separate them are rules the engine breaks.

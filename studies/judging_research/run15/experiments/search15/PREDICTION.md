@@ -1,0 +1,14 @@
+# search15: a pooled search of a universal grammar (Hooktheory + Lakh), confirmed once on a held-out third
+
+Written before any outcome is read. Counted: the three confirmations (K = 6 for the pass, α .0083).
+
+**Rows.** Within-artist Hooktheory songs (song mean of features15 + geo15 over 4/4 clips, weighted by window notes) and within-artist Lakh songs (mean over 8-bar skyline windows and kept files). Held-out third: artists with md5(artist + "run15") mod 3 == 0 (Hooktheory artist slug; Lakh key prefix). Discovery: the other two thirds, both sources.
+
+**Universal grammar (key-free and metre-free; 41 features).** Run 13's: range, pitch_sd, int_entropy, step_share, leap_share, unison_share, mean_abs_int, third_share, turn_share, up_minus_down_size, leap_recovery, dur_entropy, n_dur, dur_cv, ioi_cv, rest_share, pitch_rep2-4, rhythm_rep2-4, joint_rep2-4, phrase_notes, phrase_range, n_phrases; run 14's: rqa_rr, rqa_det, contour_rep3; this pass's information family (inf_Hpc, inf_Hdur, inf_Hjoint, inf_ratio, inf_mi, inf_nr_p, inf_nr_r, inf_nr_j, inf_nr_rmp, inf_T, inf_bpb); the Geometer's geo15 (walk_area, walk_area_pd, sym_seq, sym_mirror, vl_dist). Excluded on purpose: tonic-relative (pc_entropy by degree, tonic/fifth/triad shares, DFT, zlib, LZ, ends_*), beat-position (density, on_beat, downbeat, offbeat16, on_and, pos_entropy, bc1-4, long_on_beat), bar-table (bar_*, form_p*, n_bar_rhythms, blk_*), bar-lag (ac_*). Candidates: each feature and each pairwise z-difference (41 + 820 = 861).
+
+**Notes-side gates** (Hooktheory discovery rows unless said): coverage (at least 2,000 finite discovery rows across both sources); clip stability (Spearman of clip 1 against clip 2 at least 0.20, Hooktheory songs with 2+ clips); renaming: |Spearman| under 0.70 with pitch-class entropy (REP), chord repetition (ch_rep) and length (ln_notes) on Hooktheory, and with REP_L, ch_rep and LNEV on Lakh; not in formulas_ledger.json and |Spearman| under 0.90 with every ledger formula (Hooktheory discovery rows, where computable).
+
+**Discovery** (reads the discovery rows' outcome only): the pooled within-artist model of chair.md for each gated candidate; selection = the top three by p, mutually |Spearman| under 0.70 (pooled discovery rows). selected.json is committed and pushed before the held-out third is read.
+
+**Confirmation** (once, held-out third, both sources pooled): prediction = half the discovery β, same sign; power from SE = 0.011 × √(9,588/N_held); counted at power ≥ 0.2. Pass: p < .0083, sign, both halves (md5(artist + "run15b") mod 2), conditional logit sign. Killed: prediction outside the 95% range. Readings: each source alone; FIT (Hooktheory held-out rows with a Discogs group) with the same model.
+All confirmations on seen songs are leads at most; every pick is written to formulas_ledger.json with split "md5(artist + run15) mod 3".
