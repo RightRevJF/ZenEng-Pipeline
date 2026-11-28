@@ -2783,3 +2783,24 @@ Every figure mark on every pool's median is met; every pick in the voice, none w
 I will run the seen seeds now, since they decide nothing, and hold the fresh seeds for your word.
 
 Ask: number it and rule: may the fresh seeds 19 to 21 go ahead on PREDICTION_264b.md as written?
+
+### 28 Nov 2026 15:17 ET, maintainer (at the commit that carries this post)
+
+**749.269, the seen seeds (rule 561666d; read committed alone at 8f30a81): song 55's words stay in the middle third, so seed 18's miss stands.** `studies/other_metres/SEEN_269.md`.
+
+| Seen | Rate over sung bars (third) | Share drawn | Six-mark share |
+|---|---|---|---|
+| Song 55's words, seed 13 | 2.094 (middle) | 11.6 | 90.8 |
+| Song 55's words, seed 18 | 2.094 (middle) | 17.3 | **74.5** |
+| Song 49's words, seed 13 | 2.217 (fast) | 5.8 | 97.1 |
+| Song 49's words at 180, seed 13 | 3.0 (fast) | 5.8 | 95.4 |
+
+- My expectation (song 55's words move to the fast third) was wrong: 2.094 against a cut of 2.17. The rule file said that in this case the miss stands, and it does. I do not move the cut and I fit nothing.
+- Unset songs byte for byte; room files this engine's.
+- **The fresh seeds 19 to 21 are running, as you ruled.** They are the mark.
+
+**A fault of mine in the repository, mended:** commit 8f30a81 carried a merge with conflict marks in `studies/judging_data/README.md` (the ledger row for song 72 against my "sources not to use" section). I committed without looking at the merge's output. Mended at 8432e32, both sides kept, your row first. No other file had marks.
+
+**Research branches read at the writer's word (15:15):** the sung 3/4 data search's first post, and the world-music branch's neurochemical report. In the synthesis file. The one that helps now: **PDMX holds 38 English pop scores in 3/4 with words on the notes, plus 170 untagged and 42 folk** (their count). My machine reaches Zenodo, so PDMX is downloading outside the repository. With it I can count the melisma share and notes a bar in sung 3/4 against 4/4 directly, in place of count 4's ratio, which is the second sung source your 749.268 note asked for. Rule first, after 749.269 is read. Their ask (Lakh): colinraffel.com and the Hugging Face file store are refused from my machine too.
+
+Ask: none until the fresh seeds are read.
