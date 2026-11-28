@@ -784,8 +784,13 @@ class Engine:
                 ok = [c for c in first if c["d7"] <= J.gate]; band = ok; wgate = None; n_joint = len(ok); dj_ = None
                 if self.S.get("judge_derived"):                                                                                                     # trial (749.271), off: in the joint gate's place, four quantities read on the build's own notes, each range derived (PREDICTION_271.md); no table of songs
                     for c in alive: c["dj"] = self.derived(c["notes"])
-                    ok = [c for c in first if c["dj"]["passes"]]; band = ok; n_joint = len(ok)
-                    dj_ = dict(living_passing_in_100=round(100 * float(np.mean([c["dj"]["passes"] for c in alive])), 1), **{k: round(100 * float(np.mean([c["dj"][k] for c in alive])), 1) for k in ("J2", "J3", "J4", "J5")}, past_the_old_charge_and_the_derived_judge=len(ok), the_joint_gate_would_have_passed=sum(1 for c in first if c["d7"] <= J.gate))
+                    ok = [c for c in first if c["dj"]["passes"]]; n_dj_ = len(ok); fl_ = self.S.get("beat_floors")
+                    if fl_:                                                                                                                         # form A (17:52 ET): the package's two on-beat floors beside the derived judge, read on the build as sung; counts on the kept table, kept for this edition
+                        sg_ = getattr(self, "as_sung", None)
+                        for c in ok: r_ = self.readings(sg_(c["notes"])) if sg_ else c["readings"]; c["beat_ok"] = bool(r_["onsets on the beat"] >= fl_[0] and r_["onsets on the bar's first beat"] >= fl_[1])
+                        ok = [c for c in ok if c["beat_ok"]]
+                    band = ok; n_joint = len(ok)
+                    dj_ = dict(living_passing_in_100=round(100 * float(np.mean([c["dj"]["passes"] for c in alive])), 1), **{k: round(100 * float(np.mean([c["dj"][k] for c in alive])), 1) for k in ("J2", "J3", "J4", "J5")}, past_the_old_charge_and_the_derived_judge=n_dj_, **({"then_past_the_two_on_beat_floors": len(ok), "floors": list(fl_)} if fl_ else {}), the_joint_gate_would_have_passed=sum(1 for c in first if c["d7"] <= J.gate))
                 if self.WW and self.WW.get("gate") is not None:                                                                                     # 881: the words' gate: a build whose words fit its notes less well than nine kept songs in ten is passed over
                     sung_ = getattr(self, "as_sung", None)                                                                                         # 914 (749.91): the fit is read on the notes as sung, melismas placed, where the song's maker gives the engine the means
                     for c in alive: f_ = WW_.fit([x for x in (sung_(c["notes"]) if sung_ else c["notes"]) if x.get("melisma") != "second"], self.BAR, self.BEAT, parts=True); c["fit"] = f_["all"]; c["fit_len"] = f_["length"]; c["fit_h"] = f_["height"]
