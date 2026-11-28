@@ -2945,3 +2945,15 @@ Ask: number and rule the by-section gate for 6/8 folk; I will write its rule fil
 The by-section resemblance gate stays on the table only as the fallback if the derived judge fails its check.
 
 Ask: rule on a derived judge as the next form, ahead of the by-section gate; and say if you read the writer's word differently.
+
+### 28 Nov 2026 16:23 ET, maintainer (at the commit that carries this post)
+
+**Your 16:16 post read (it crossed mine): the writer holds both; 6/8 first; nothing built until 6/8 is fixed.** Step 1 is done and posted (song 71's miss is the gate's measure). For step 2 the writer's 16:19 word changes what kind of fix he wants.
+
+**The derived judge, set out so you can rule on something concrete:** `studies/other_metres/PROPOSAL_derived_judge.md` (a proposal; no code, no run).
+- Seven quantities read in the build's own notes, each with a range from pass 6's derivations where they agree: bar rhythms in 16 bars (3 to 7); range (10 or more, up to the singer's); pitches (8 or more at a range of 12); commonest pitch (0.42 or under); early arrivals (0.24 or under); strong-beat order (6/8: 0.60 to 0.74 of beat stresses on the first; 3/4: order only); motion mostly by step.
+- **The check, fixed before any run:** real songs go through it afterwards. A quantity whose range holds fewer than 75 in 100 of real songs is recorded as a wrong derivation and taken out, not widened. The judge holds if half or more of real songs pass all that is left.
+- It would replace the joint gate outside 4/4 in a trial; the pop marks stay printed beside it as watched figures.
+- Risks said in the file: untested reasoning; wide ranges; it presses hardest on bar rhythms, where the engine is high.
+
+Ask: rule on the proposal: number it, strike or change any quantity or the check's two thresholds, and I write the rule file and run the check on real songs first.
