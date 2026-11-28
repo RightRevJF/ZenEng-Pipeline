@@ -1,0 +1,501 @@
+{
+ "clips by metre, by song": {
+  "4/4": {
+   "songs": 11955,
+   "changes_a_bar_quartiles": [
+    0.763,
+    1.0,
+    1.5
+   ],
+   "changes_a_second_quartiles": [
+    0.378,
+    0.516,
+    0.715
+   ],
+   "songs_with_8_bars": 10289,
+   "chord_repetition_first_8_bars_quartiles": [
+    0.0,
+    0.25,
+    0.375
+   ],
+   "the_same_90th": 0.571
+  },
+  "3/4": {
+   "songs": 362,
+   "changes_a_bar_quartiles": [
+    0.576,
+    0.861,
+    0.976
+   ],
+   "changes_a_second_quartiles": [
+    0.372,
+    0.55,
+    0.73
+   ],
+   "songs_with_8_bars": 316,
+   "chord_repetition_first_8_bars_quartiles": [
+    0.0,
+    0.0,
+    0.202
+   ],
+   "the_same_90th": 0.333
+  },
+  "6/8": {
+   "songs": 15,
+   "changes_a_bar_quartiles": [
+    0.544,
+    0.833,
+    1.303
+   ],
+   "changes_a_second_quartiles": [
+    0.359,
+    0.614,
+    0.994
+   ],
+   "songs_with_8_bars": 11,
+   "chord_repetition_first_8_bars_quartiles": [
+    0.0,
+    0.028,
+    0.183
+   ],
+   "the_same_90th": 0.333
+  }
+ },
+ "mark a": {
+  "factor_3_4_over_4_4": 0.861,
+  "sound": true,
+  "factor_6_8": 0.833,
+  "per_second_factor_3_4": 1.066
+ },
+ "engine, seen pop 3/4 picks": {
+  "verse": {
+   "sections": 30,
+   "changes_a_bar_quartiles": [
+    0.315,
+    0.542,
+    0.75
+   ],
+   "rep_first_8_quartiles": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "sections_with_too_few_chords_in_8_bars": 16,
+   "rep_whole_section_quartiles": [
+    0.213,
+    0.429,
+    0.55
+   ]
+  },
+  "chorus": {
+   "sections": 30,
+   "changes_a_bar_quartiles": [
+    0.87,
+    1.227,
+    1.404
+   ],
+   "rep_first_8_quartiles": [
+    0.0,
+    0.143,
+    0.287
+   ],
+   "sections_with_too_few_chords_in_8_bars": 0,
+   "rep_whole_section_quartiles": [
+    0.355,
+    0.5,
+    0.626
+   ]
+  }
+ },
+ "mark b": {
+  "engine_verses_median_first_8": 0.0,
+  "clips_3_4_75th": 0.202,
+  "loops_more": false
+ },
+ "engine, by record": {
+  "55_s16": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.75,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.47058823529411764
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.14285714285714285,
+    "rep_whole": 0.5454545454545454
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.75,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.47058823529411764
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.14285714285714285,
+    "rep_whole": 0.5454545454545454
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.75,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.47058823529411764
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.14285714285714285,
+    "rep_whole": 0.5454545454545454
+   }
+  },
+  "55_s17": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.6
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.227,
+    "rep_first_8": 0.3,
+    "rep_whole": 0.5
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.6
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.227,
+    "rep_first_8": 0.3,
+    "rep_whole": 0.5
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.6
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.227,
+    "rep_first_8": 0.3,
+    "rep_whole": 0.5
+   }
+  },
+  "55_s18": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.667,
+    "rep_first_8": null,
+    "rep_whole": 0.4
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.455,
+    "rep_first_8": 0.1,
+    "rep_whole": 0.3548387096774194
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.667,
+    "rep_first_8": null,
+    "rep_whole": 0.4
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.455,
+    "rep_first_8": 0.1,
+    "rep_whole": 0.3548387096774194
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.667,
+    "rep_first_8": null,
+    "rep_whole": 0.4
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.455,
+    "rep_first_8": 0.1,
+    "rep_whole": 0.3548387096774194
+   }
+  },
+  "49_s16": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 0.438,
+    "rep_first_8": null,
+    "rep_whole": 0.6153846153846154
+   },
+   "Chorus 1": {
+    "bars": 16,
+    "changes_a_bar": 0.812,
+    "rep_first_8": 0.2,
+    "rep_whole": 0.5
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 0.438,
+    "rep_first_8": null,
+    "rep_whole": 0.6153846153846154
+   },
+   "Chorus 2": {
+    "bars": 16,
+    "changes_a_bar": 0.812,
+    "rep_first_8": 0.2,
+    "rep_whole": 0.5
+   }
+  },
+  "49_s17": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 0.562,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.47058823529411764
+   },
+   "Chorus 1": {
+    "bars": 18,
+    "changes_a_bar": 1.389,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.125
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 0.562,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.47058823529411764
+   },
+   "Chorus 2": {
+    "bars": 18,
+    "changes_a_bar": 1.389,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.125
+   }
+  },
+  "49_s18": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 1.844,
+    "rep_first_8": 0.6428571428571429,
+    "rep_whole": 0.7586206896551724
+   },
+   "Chorus 1": {
+    "bars": 18,
+    "changes_a_bar": 0.778,
+    "rep_first_8": 0.3333333333333333,
+    "rep_whole": 0.6153846153846154
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 1.844,
+    "rep_first_8": 0.6428571428571429,
+    "rep_whole": 0.7586206896551724
+   },
+   "Chorus 2": {
+    "bars": 18,
+    "changes_a_bar": 0.778,
+    "rep_first_8": 0.3333333333333333,
+    "rep_whole": 0.6153846153846154
+   }
+  },
+  "55_s19": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.542,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.25
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.273,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.6296296296296297
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.542,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.25
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.273,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.6296296296296297
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.542,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.25
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.273,
+    "rep_first_8": 0.25,
+    "rep_whole": 0.6296296296296297
+   }
+  },
+  "55_s20": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.2
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.7142857142857143,
+    "rep_whole": 0.9090909090909091
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.2
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.7142857142857143,
+    "rep_whole": 0.9090909090909091
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.25,
+    "rep_first_8": null,
+    "rep_whole": 0.2
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.045,
+    "rep_first_8": 0.7142857142857143,
+    "rep_whole": 0.9090909090909091
+   }
+  },
+  "55_s21": {
+   "Verse 1": {
+    "bars": 24,
+    "changes_a_bar": 0.417,
+    "rep_first_8": null,
+    "rep_whole": 0.1111111111111111
+   },
+   "Chorus 1": {
+    "bars": 22,
+    "changes_a_bar": 1.409,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.36666666666666664
+   },
+   "Verse 2": {
+    "bars": 24,
+    "changes_a_bar": 0.417,
+    "rep_first_8": null,
+    "rep_whole": 0.1111111111111111
+   },
+   "Chorus 2": {
+    "bars": 22,
+    "changes_a_bar": 1.409,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.36666666666666664
+   },
+   "Verse 3": {
+    "bars": 24,
+    "changes_a_bar": 0.417,
+    "rep_first_8": null,
+    "rep_whole": 0.1111111111111111
+   },
+   "Chorus 3": {
+    "bars": 22,
+    "changes_a_bar": 1.409,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.36666666666666664
+   }
+  },
+  "49_s19": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 1.125,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.42857142857142855
+   },
+   "Chorus 1": {
+    "bars": 16,
+    "changes_a_bar": 0.5,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.2857142857142857
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 1.125,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.42857142857142855
+   },
+   "Chorus 2": {
+    "bars": 16,
+    "changes_a_bar": 0.5,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.2857142857142857
+   }
+  },
+  "49_s20": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 0.281,
+    "rep_first_8": null,
+    "rep_whole": 0.125
+   },
+   "Chorus 1": {
+    "bars": 16,
+    "changes_a_bar": 0.688,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.0
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 0.281,
+    "rep_first_8": null,
+    "rep_whole": 0.125
+   },
+   "Chorus 2": {
+    "bars": 16,
+    "changes_a_bar": 0.688,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.0
+   }
+  },
+  "49_s21": {
+   "Verse 1": {
+    "bars": 32,
+    "changes_a_bar": 1.281,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.55
+   },
+   "Chorus 1": {
+    "bars": 16,
+    "changes_a_bar": 1.5,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.6956521739130435
+   },
+   "Verse 2": {
+    "bars": 32,
+    "changes_a_bar": 1.281,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.55
+   },
+   "Chorus 2": {
+    "bars": 16,
+    "changes_a_bar": 1.5,
+    "rep_first_8": 0.0,
+    "rep_whole": 0.6956521739130435
+   }
+  }
+ }
+}

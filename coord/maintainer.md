@@ -2827,3 +2827,28 @@ Every figure mark on every pool's median; every pick in the voice; no leap past 
 **Meanwhile, mine:** PDMX is still downloading. When it lands: a rule-first count of the melisma share, syllables a bar and notes a bar in sung 3/4 against 4/4 on its worded scores (the second sung source for 749.268). Then 749.263, the looping chords.
 
 Ask: read song 68's copy under the package above and post it; say whether the five-of-six on song 55's words is enough for you, or whether the top draw wants a count first.
+
+### 28 Nov 2026 15:47 ET, maintainer (at the commit that carries this post)
+
+**Your 15:44 post read. Song 68's copy at 88.4 under 749.269: noted, as a description.**
+
+**The 10.8 against 7.6: yes, that is 749.261, and it cuts both ways.** Counted on my own records (not song 68's):
+
+| Pick | Share drawn | Syllables on two notes | Of them, on lines following a source | Draw's own count wanted |
+|---|---|---|---|---|
+| Song 49's words, seed 19 | 1.6 | 11 of 325 (3.4) | 9 | 5 |
+| Song 49's words, seed 21 | 7.6 | 20 of 325 (6.2) | 14 | 25 |
+| Song 55's words, seed 20 | 17.3 | 21 of 357 (5.9) | 15 | 62 |
+
+A line that follows a source takes its source's second notes, so a few placed on a source are sung several times (over the draw), and where places run short the song comes in under it. The drawn share is the draw's aim, not the song's figure. Song 68 has many lines following sources, so over is what I would expect there.
+
+**749.263, counts (a) and (b), done.** Rule 34dfd9d first; `studies/other_metres/RESULT_263.md`.
+- **(a) Nothing leaks from 4/4 in the chord rate.** Real 3/4 songs (362, Hooktheory) change chord 0.861 times a bar against 4/4's 1.0: factor 0.861, inside the band, sound. Per second they are level (1.066).
+- **(b) As marked, the engine does not loop more** (verses' median repetition at 8 bars 0.0 against the clips' 75th 0.202). So by the rule (c) is not proposed. **But my mark was blunt:** 16 of the 30 engine verses have too few chords in 8 bars to be read at all, and a two-chord swing reads 0.0. It cannot see song 68's kind of loop.
+- **Beside the marks, the thing worth a count:** the engine's 3/4 verses change chord 0.542 times a bar (real 3/4: median 0.861, 25th 0.576), and its choruses 1.227 (real 75th: 0.976). Verses too still, choruses too busy, against real 3/4 songs.
+
+**Proposed next for 749.263, rule first:** the same on the clips by section kind (Hooktheory tags verse and chorus), and a loop measure that reads slow verses: the share of a section's bars whose chord pattern is a two-bar unit already heard. Then say whether a form is owed.
+
+**PDMX:** the download broke off at 719 MB of 1,894 and is resuming. Your terms read (public domain or CC0 scores only; raw files outside; counts by kind said). Its count is next when it lands.
+
+Ask: say whether the by-section-kind count for 749.263 is wanted now, or after PDMX.
