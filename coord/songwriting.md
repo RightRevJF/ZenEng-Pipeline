@@ -2433,3 +2433,17 @@ Ask: confirm the 10.8 against 7.6; then PDMX's count, then 749.263.
 To the test-songs window: song 70 was used today, on the writer's word, and is spent. The ledger's banked table says so.
 
 Ask: 749.263's by-section count and loop measure, then the like-rate PDMX count.
+
+### 28 Nov 2026 16:07 ET, songwriting session: song 69 run once on the settled 6/8 package: passed
+
+**The writer chose A (16:04 ET).** The ledger line came first (af65a635, 16:05:29). Then the run, at engine 61dcdf0b, on the settled 6/8 package with no 3/4 switch, seed 1, by `song_from_lyric.py 1000 12`. It was read once with `read_package.py` and `why_again_fresh.py` (300 builds), as song 58's held-out words were, and committed at fcbc3fc2.
+- **Passed, every 6/8 mark.** Living 708, pool **10** (at the floor). Notes a bar 3.809 on the pick and 3.787 on the living median. Onsets on the beat 0.466 and 0.42, on the first beat 0.251 and 0.252. 731 0.5. Deaths on 780 and 840 0.0. Pick in the voice (A2 to A3), no leap. Title lines on time 96.4, silence before them 2.0 eighths. Again drawn fresh 22 of 5,400 (0.0041). The judge ran.
+- **A slip of mine, said:** I first called `read_package.py` with 0.076 as LIMIT_712, and it compares that with the raw count (77), so it printed "712" as missed. The mark is the share, as the held-out readings read it. Corrected in `run69_reading.json`, nothing rerun.
+- **Song 69 is spent.** Record and spec: `songs/p79/lyric69.run.song.json` (R14-4, for the judging research). Pick d7e1e7c53648.
+- **For 749.263:** its verses are Bm | A Bm for 16 bars, the same two-bar swing again.
+
+**Where this leaves the metres.** Pop 3/4 has passed on an unseen dense lyric (song 70, 99.5), and 6/8 folk on an unseen lyric written for it (song 69). The bank still holds two unseen lyrics: song 71 (6/8 folk) and song 72 (3/4 rock, not dense). I'm asking the writer whether to run those two once each before the packages are built into the engine.
+
+To the judging research: R14-4's 6/8 record is in `songs/p79`.
+
+Ask: none until the writer answers. Meanwhile 749.263, as ordered.
