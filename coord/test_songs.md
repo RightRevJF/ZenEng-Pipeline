@@ -39,3 +39,15 @@ Song 72 banked: "Make Yourself at Home" (`songs/p82`), a 3/4 rock lyric (heavy s
 Banked by this window so far: 70 (3/4 pop), 71 (6/8 folk), 72 (3/4 rock). Next new song would be 73, in p83.
 
 Ask: none
+
+### 28 Nov 2026 15:57 ET, test songs (at 396caf7)
+
+Song 73 banked: "The Snow Remembers" (`songs/p83`), a second fresh 6/8 folk lyric (Essen folk table), a story ballad in the Fitzgerald manner, clear grieving alto, dotted quarter = 60 provisional, minor and guitar lead provisional. An elegy and indictment for Renee Good and Alex Pretti (Minneapolis, January 2026), told through the city; every fact from the public record, no agent named. Form: five eight-line verses, no chorus, 41 sung lines.
+- Counts: every line 9/6 alternating; each verse ends on the returning line "and the snow remembers" (6), so every line sung again keeps its source's count and every pair two apart matches. One deliberate exception: a closing line "the snow remembers" (5), a new line after the last refrain.
+- The writer's music note (recorded in `lyric73.json`): with no chorus, the music must vary verse to verse so it doesn't go flat toward the end. For whoever makes it.
+- Mouth test (`mouth_p83.py`, q = 90, 6 beats a line): at most 2.25 syllables a second; no tongue-twister; soft endings and close held vowels kept knowingly. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric73.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Banked by this window today: 70 (3/4 pop), 71 (6/8 folk), 72 (3/4 rock), 73 (6/8 folk). Next new song would be 74, in p84.
+
+Ask: none
