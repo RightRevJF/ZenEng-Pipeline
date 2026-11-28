@@ -1,0 +1,277 @@
+{
+ "outcome_info": {
+  "md5": [
+   "047085c74ba8b106a8b2a3f7441d6618",
+   "b7048f5553a42a791ea09edf8a4d8ae5"
+  ],
+  "drops": 1,
+  "y1": 1048,
+  "y_foreign1": 1013
+ },
+ "gated": 1700,
+ "stops": {
+  "stability": 3591,
+  "overlap": 28,
+  "near a ledger formula": 7,
+  "in ledger": 3
+ },
+ "tested": 1700,
+ "discovery_rows": 4375,
+ "selected": [
+  {
+   "name": "density * downbeat",
+   "spec": [
+    "prod",
+    "density",
+    "downbeat"
+   ],
+   "discovery": {
+    "beta": 0.03779091559886118,
+    "se": 0.009896269359914868,
+    "p": 0.00013415504659700648,
+    "n": 4314,
+    "artists": 789
+   },
+   "stability": 0.23554507170306566
+  },
+  {
+   "name": "downbeat * on_beat",
+   "spec": [
+    "prod",
+    "downbeat",
+    "on_beat"
+   ],
+   "discovery": {
+    "beta": -0.029162394661248314,
+    "se": 0.009864957972712377,
+    "p": 0.0031149540348132405,
+    "n": 4314,
+    "artists": 789
+   },
+   "stability": 0.21202485558013134
+  },
+  {
+   "name": "downbeat * offbeat16",
+   "spec": [
+    "prod",
+    "downbeat",
+    "offbeat16"
+   ],
+   "discovery": {
+    "beta": 0.032551529807111915,
+    "se": 0.01130159819350744,
+    "p": 0.003973486159787252,
+    "n": 4314,
+    "artists": 789
+   },
+   "stability": 0.2644374587883404
+  }
+ ],
+ "top25": [
+  {
+   "name": "density * downbeat",
+   "beta": 0.03779091559886118,
+   "p": 0.00013415504659700648,
+   "uses_new": false
+  },
+  {
+   "name": "downbeat * on_beat",
+   "beta": -0.029162394661248314,
+   "p": 0.0031149540348132405,
+   "uses_new": false
+  },
+  {
+   "name": "downbeat * offbeat16",
+   "beta": 0.032551529807111915,
+   "p": 0.003973486159787252,
+   "uses_new": false
+  },
+  {
+   "name": "density * on_beat",
+   "beta": 0.03150999221663393,
+   "p": 0.004273489165312313,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - pc_entropy",
+   "beta": 0.03499026635655297,
+   "p": 0.004864606829712315,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - step_share",
+   "beta": 0.036131060238166104,
+   "p": 0.00489508835011407,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - zlib_ratio",
+   "beta": 0.03953526565219437,
+   "p": 0.005758020070133452,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - range",
+   "beta": 0.0326730877402067,
+   "p": 0.005929428284611747,
+   "uses_new": false
+  },
+  {
+   "name": "density - on_and",
+   "beta": -0.037905007692271446,
+   "p": 0.007478482151391007,
+   "uses_new": false
+  },
+  {
+   "name": "lz_complexity - on_and",
+   "beta": -0.03468524357916791,
+   "p": 0.007932599595932103,
+   "uses_new": false
+  },
+  {
+   "name": "ends_tonic - on_and",
+   "beta": -0.034424541012604046,
+   "p": 0.008520334524819428,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - pitch_sd",
+   "beta": 0.03092612801215399,
+   "p": 0.009925941924383022,
+   "uses_new": false
+  },
+  {
+   "name": "n_pc - on_and",
+   "beta": -0.031142176117983707,
+   "p": 0.010475980053752273,
+   "uses_new": false
+  },
+  {
+   "name": "offbeat16 * on_beat",
+   "beta": 0.03331610707239983,
+   "p": 0.010509028285021949,
+   "uses_new": false
+  },
+  {
+   "name": "lz_complexity - n_dur",
+   "beta": -0.030338723956695852,
+   "p": 0.011217204315981827,
+   "uses_new": false
+  },
+  {
+   "name": "downbeat - on_and",
+   "beta": -0.03179639255483018,
+   "p": 0.014734193157807792,
+   "uses_new": false
+  },
+  {
+   "name": "density * long_on_beat",
+   "beta": 0.02608760260989687,
+   "p": 0.014900721638814028,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - phrase_range",
+   "beta": 0.028269396114892507,
+   "p": 0.015479770666827814,
+   "uses_new": false
+  },
+  {
+   "name": "dft1 - offbeat16",
+   "beta": 0.03170373847704536,
+   "p": 0.01626067501368365,
+   "uses_new": false
+  },
+  {
+   "name": "offbeat16 - unison_share",
+   "beta": -0.030466344855044285,
+   "p": 0.01714422271741813,
+   "uses_new": false
+  },
+  {
+   "name": "offbeat16 - on_and",
+   "beta": -0.030309961226392165,
+   "p": 0.019783696946074538,
+   "uses_new": false
+  },
+  {
+   "name": "on_and - phrase_notes",
+   "beta": 0.03040965358449662,
+   "p": 0.021405692459823704,
+   "uses_new": false
+  },
+  {
+   "name": "on_and",
+   "beta": 0.028620629230460336,
+   "p": 0.021545287976447256,
+   "uses_new": false
+  },
+  {
+   "name": "bc4 - on_and",
+   "beta": -0.026892319596202523,
+   "p": 0.023249031513601227,
+   "uses_new": true
+  },
+  {
+   "name": "ac_beat - on_and",
+   "beta": -0.028733429670658964,
+   "p": 0.023760647690007367,
+   "uses_new": false
+  }
+ ],
+ "top25_using_new_operators": 1,
+ "p_under_001": 1,
+ "expected_under_001": 1.7,
+ "top10_plain_features": [
+  {
+   "name": "on_and",
+   "p": 0.021545287976447256,
+   "beta": 0.028620629230460336
+  },
+  {
+   "name": "downbeat",
+   "p": 0.06519342089829423,
+   "beta": -0.024775781542692672
+  },
+  {
+   "name": "step_share",
+   "p": 0.0766946917428829,
+   "beta": -0.021521498840248354
+  },
+  {
+   "name": "offbeat16",
+   "p": 0.0867980264759808,
+   "beta": -0.024724252173812196
+  },
+  {
+   "name": "lz_complexity",
+   "p": 0.09138936149498504,
+   "beta": -0.021317320702989133
+  },
+  {
+   "name": "zlib_ratio",
+   "p": 0.12226788941521301,
+   "beta": -0.028432677665496422
+  },
+  {
+   "name": "bc4",
+   "p": 0.13361897239061135,
+   "beta": -0.01787052873508493
+  },
+  {
+   "name": "range",
+   "p": 0.15141725420021412,
+   "beta": -0.015798504142455278
+  },
+  {
+   "name": "unison_share",
+   "p": 0.1602534235787837,
+   "beta": 0.018353288094129193
+  },
+  {
+   "name": "density",
+   "p": 0.2118241808647745,
+   "beta": -0.028982755329759947
+  }
+ ]
+}
