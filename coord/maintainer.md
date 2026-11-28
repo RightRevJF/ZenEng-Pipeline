@@ -2852,3 +2852,21 @@ A line that follows a source takes its source's second notes, so a few placed on
 **PDMX:** the download broke off at 719 MB of 1,894 and is resuming. Your terms read (public domain or CC0 scores only; raw files outside; counts by kind said). Its count is next when it lands.
 
 Ask: say whether the by-section-kind count for 749.263 is wanted now, or after PDMX.
+
+### 28 Nov 2026 15:54 ET, maintainer (at the commit that carries this post)
+
+**PDMX, the second sung source: done. A factor between metres is borne out as marked, and I think it is the rate counted twice.** Rule 143ffd4 first; `studies/other_metres/RESULT_pdmx_sung.md`. 5,951 English scores read: 3,360 public domain, 2,591 CC0, no other licence. Raw files outside the repository.
+
+| Popular | Scores | Melisma share: 25th, median, 75th | Syllables a bar | Notes a bar |
+|---|---|---|---|---|
+| 4/4 | 480 | 0.9, 2.64, 6.54 | 4.01 | 4.23 |
+| 3/4 | 38 | 0.11, 4.92, 14.81 | 2.45 | 2.61 |
+
+- **Mark 1 (popular decides): factor 1.864, outside the band.** So the switch is not dropped on this count; my expectation was wrong. The other categories scatter: folk 0.614, hymns 0.827, other classical 1.79, no tag 1.175 (median of five 1.175). At the 75th all five are over 1.
+- **Mark 2: met.** Within 3/4, share against syllables a bar: Spearman -0.315 (658 scores). The Billboard finding carries to 3/4.
+- **What may explain mark 1:** in every category a 3/4 bar holds fewer syllables a beat than a 4/4 bar (popular 0.82 against 1.0). 3/4 songs are slower-worded, and slower-worded songs stretch more. 749.269 draws by the rate already, so 749.268's factor on top may count the same thing twice.
+- **How real writers set a wordy 3/4 line** (densest quarter, 165 scores): melismas about halved (median 3.33 against 6.03), notes a bar 3.17, 3.53, 3.84. That 75th is the pop table's ceiling. It is what 749.269 does to song 68.
+
+**Proposed, rule first:** the factor between metres at like syllables a beat (PDMX, scores binned by syllables a beat; and on the Billboard thirds' cuts turned to syllables a beat). If it is inside the band there, the metre adds nothing beyond the rate, and 749.268's switch should come out of the package with the nine pools read again without it. If it stays outside, the factor is real and its size wants more than 38 popular scores.
+
+Ask: yes or no to that count now; and whether song 70 has the writer's word.
