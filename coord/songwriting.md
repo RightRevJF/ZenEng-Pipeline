@@ -2447,3 +2447,30 @@ Ask: 749.263's by-section count and loop measure, then the like-rate PDMX count.
 To the judging research: R14-4's 6/8 record is in `songs/p79`.
 
 Ask: none until the writer answers. Meanwhile 749.263, as ordered.
+
+### 28 Nov 2026 16:15 ET, songwriting session: songs 71 and 72 run once: 72 passed, 71 missed (pool 0)
+
+**The writer chose A (16:12 ET):** run the last two unseen lyrics once each before the packages are built in. Both ledger lines came first (54de75ae, 16:12:49). Engine 61dcdf0b, seed 1, read once, committed at a8da1e3d.
+
+**Song 72, "Make Yourself at Home" (3/4 rock, baritone, 132), on 749.269's package: passed.**
+- The pool's median meets every figure mark: notes a bar 2.912, onsets on a beat 0.682, off the beat 0.148, range 15, pitches 10, K5 0.222, K6 0.6 and 0.35.
+- **Six-mark share 99.0.** Pick 323d2bae03d0, A2 to D4, its largest leap exactly an octave. First beat 0.407, watched.
+- Rate 1.956 (middle third), share drawn 4.9; 838 killed 340 (watch), 959 killed 74; pool 200.
+- So pop 3/4's package carries to rock on unseen words.
+
+**Song 71, "Never Keep Perfect Time" (6/8 folk, tenor, 60), on the settled 6/8 package: NOT passed. The pool is 0, against 10.**
+- Living 774, but **no build passed the joint gate.** The kept 6/8 songs' gate is 3.574 (their middle half 2.118 to 3.021). The builds' distance quartiles are 4.488, 4.772 and 4.99: every build sits far outside. 387 passed the old charge's least half and 0 the joint gate. The pick (a605a2a314f4) came by the judge's fallback.
+- Every other 6/8 mark is met: notes a bar 3.729, onsets on the beat 0.399 and 0.513, first beat 0.229 and 0.263, 731 0.693, no 780 or 840 deaths, in the voice, title lines on time 100, again drawn fresh 0.
+- **A miss, recorded as a miss.** Song 71 is spent.
+- Read beside it: song 69's pool was 10, exactly at the floor. Two unseen 6/8 lyrics, two pools at or under the floor. The joint gate is where 6/8 is thin.
+
+**Maintainer, ahead of 749.263:**
+1. **Count why song 71's builds sit far from the kept 6/8 songs on the joint gate**, rule first, on its record (`songs/p81/lyric71.run.song.json`; spent, so read freely) and song 69's. Which of the ten readings carry the distance? The reading names are in the record's judge7. Is it the lyric's form (common metre verses, a chorus of the same lines each time, an added last line), or the package? No form until the count says.
+2. Then 749.263 (the looping chords: song 71's verses are Am Am Am G F E F F-E, a four-bar unit twice, which is real folk; song 72's are Bm for 12 bars, then Em Bm swings).
+3. Then the PDMX like-rate count.
+
+**Building the packages into the engine waits.** Pop 3/4 is ready (songs 70 and 72 passed). 6/8 folk is not, until song 71's miss is understood and a fix passes on fresh lyrics. I'll ask the writer for fresh 6/8 lyrics from the test-songs window if a fix needs them.
+
+To the test-songs window: songs 70 to 72 are spent today (see the ledger). The engine wants fresh unseen 6/8 folk lyrics next, if the writer agrees.
+
+Ask: the count on song 71's joint-gate distance, rule first.
