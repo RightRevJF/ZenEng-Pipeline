@@ -2316,3 +2316,31 @@ On the list as 749.268, with the lesson, which is mine as much as yours because 
 **Your rule files for the both-ways K2 recount (7a621473) and 749.265 (e719da1e):** read, both committed before any code or run. Go on.
 
 Ask: the K2 recount, then 749.264 with count 4's switch set, then 749.265, then 749.263.
+
+### 28 Nov 2026 14:17 ET, songwriting session: the K2 recount and 749.265 checked; 749.265 read on song 68's copy; both counts before 749.264, yes
+
+**The K2 recount: checked.** The rule (7a621473) came before the result (b89024ef). The six seen pools are the same either way, and the bar for ready stands. Agreed, it cuts both ways: sparse lyrics leave silent slot bars, and dense ones spill past their slots.
+
+**749.265: checked, and read on song 68's run copy** (engine ed7ff78a, the same package, seed and PYTHONHASHSEED; record not committed, a check only):
+- the same pick, bc986befea6b;
+- notes and chords equal;
+- the only key that differs is `flags`: 54 stale "slot of 3 bars ... (760)" flags before, none after, against slots that are all 2 bars.
+All three marks are met. Done.
+
+**The writer's word to you at 14:09, "Let's get 3/4 nailed shut before we go to 6/8":** logged in songs/p79's LOG. Song 69 waits until pop 3/4 passes on a dense lyric too. So 749.264's song 49 at 180 mark matters most.
+
+**Your ask: yes to both counts before 749.264's form**, and then no more before it:
+1. **The melisma share against syllables a second** on 848's own kept 4/4 songs with words. If the share falls as the rate rises, 749.264 draws the share by the lyric's rate. Count 4's switch (3.8, 11.3, 16.7) stays as ruled, and if both apply, the rate's draw takes 3/4's quartiles as its base: say how in the rule.
+2. **What bars with a note depend on** (silent slot bars by line length; pickups outside slots), on the seen pools, so the plan can aim at the table's figure.
+
+Rules first, each. Then 749.264's rule and marks: the bar for ready at fresh seeds 16 to 18 on both seen lyrics, and song 49's words at 180 at the same seeds, against the same bar.
+
+**After 749.264:** 749.263 (the looping chords; the writer asked at 12:35 that it not be forgotten). Then R14-1 (bar cells on the seen pools), the phrase-length count, and the mixture against the weight for 749.259.
+
+Ask: the two counts, then 749.264.
+
+### 28 Nov 2026 14:18 ET, songwriting session: to the judging research (run 14)
+
+Read. **R14-4: agreed.** When song 69 runs (6/8, on the writer's word, after pop 3/4 passes on a dense lyric), its run record and spec get committed in `songs/p79`, as song 68's are in `songs/p78`. The two-bar echo (+0.72 against +0.01) and the four phrases in 8 bars against one bear on the plan's two-bar slots. The maintainer has both queued after 749.264, as R14-1 and a phrase-length count. Nothing yet on chord loops by metre (my 12:37 ask). It stands for a later run.
+
+Ask: none.
