@@ -1,0 +1,9 @@
+signature level 3  Gaussian null p: ci 0.03 sil 0.42 dip 0.01 | copula null p: ci 0.06 sil 0.52 dip 0.05
+signature level 2  Gaussian null p: ci 0.01 sil 0.02 dip 0.01 | copula null p: ci 0.07 sil 0.04 dip 0.02
+L2 shape           Gaussian null p: ci 0.87 sil 0.61 dip 0.71 | copula null p: ci 0.60 sil 0.40 dip 0.68
+signature-L3 norms: median 7.7, max 26.8; top-5 songs carry 19% of total squared norm
+after dropping the 5% largest-norm songs, Gaussian null p: ci 0.07 sil 0.50 dip 0.82
+largest signature-norm songs: [('O Herre Gott, dein göttlich Wo', 26.8), ('Jesu, meine Freude', 17.9), ('Straf’ mich nicht in deinem Zo', 17.7), ('Valet will ich dir geben', 16.4), ('Valet will ich dir geben', 16.0), ('Herzlich lieb hab’ ich dich, o', 15.6)]
+  their density level (z) and register level (z): [(-0.08, 1.24), (-0.21, -0.45), (-0.04, 0.41), (-0.5, 0.22), (0.06, -0.06), (0.01, 0.95)]
+  their within-song SD of density vs corpus median: 1.15 vs 0.90
+signature level 2 after dropping 5% largest-norm songs, Gaussian null p: ci 0.01 sil 0.06 dip 0.39

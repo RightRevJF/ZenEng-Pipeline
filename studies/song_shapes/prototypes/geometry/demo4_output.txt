@@ -1,0 +1,4 @@
+3 verse-chorus cycles          H1 max persistence median 1.19; its AR(1) surrogates 0.49; share of songs above their surrogate: 1.00
+smooth GP, length 0.08         H1 max persistence median 1.15; its AR(1) surrogates 0.51; share of songs above their surrogate: 0.97
+smooth GP, length 0.20         H1 max persistence median 0.95; its AR(1) surrogates 0.52; share of songs above their surrogate: 0.57
+chorale density (32 bins, window 6 bins ~ one phrase): median 0.34 vs AR(1) 0.35; share above surrogate 0.45

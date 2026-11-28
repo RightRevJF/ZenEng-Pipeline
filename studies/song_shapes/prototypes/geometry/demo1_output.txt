@@ -1,0 +1,27 @@
+=== 1a. k-means on smooth GP curves (N=300, M=50, length-scale 0.2) ===
+  centroid ~ U (concave-up)  corr with cos(pi t) +0.48, cos(2 pi t) +0.88
+  centroid ~ arch            corr with cos(pi t) -0.55, cos(2 pi t) -0.83
+  centroid ~ descending      corr with cos(pi t) +0.94, cos(2 pi t) -0.29
+  centroid ~ ascending       corr with cos(pi t) -0.84, cos(2 pi t) +0.49
+  first 3 principal components vs cosines:  [0.98, 0.99, 0.99]
+  variance share of first 3 PCs: [0.421 0.312 0.156]
+  dist-dip (raw p-value) on L2 distances: dip=0.0008 p=1.000
+  NAIVE Gaussian null fitted to the normalised curves: cluster index p=0.01, best silhouette p=0.01, dip p=0.54 (6.1s)
+  CORRECT Gaussian null fitted to raw curves, same normalisation applied: cluster index p=0.43, best silhouette p=0.47, dip p=0.68
+  -> k-means still returns 4 named shapes, but no test finds clusters.
+
+=== 1b. One late-peak shape, random timing only (N=120) ===
+  L2 k-means (k=2) mean peak position per "type": [0.48, 0.79]
+  elastic matrix for 120 curves: 127.8s (17.9 ms per pair)
+  median L2 distance 2.581; median elastic amplitude distance 0.289; median phase distance 0.329
+  |corr| of first phase-PC score with the true warp parameter: 0.98
+  SRVF spread before alignment 10.074 -> after alignment 2.250 (one amplitude shape)
+  dist-dip p on L2 distances 0.032; on elastic amplitude distances 0.997
+
+=== 1c. Three planted shapes + random timing (N=120): positive control ===
+  ARI: L2 k-means 0.50; L2 average-linkage 0.52; elastic average-linkage 1.00
+  dist-dip p: L2 0.9920 ; elastic amplitude 0.0000
+
+=== 1d. Type I error of dist-dip on elastic distances (null GP curves, N=60, 20 replicates) ===
+  share of replicates with p < .05: elastic 0.00, L2 0.00  (527s)
+  median p: elastic 0.99, L2 0.99

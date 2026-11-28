@@ -1,0 +1,38 @@
+Loaded 120 four-part chorales in 9s; minor = 64, major = 56
+
+=== Q1. Shared shape strength R = |mean path|^2 / mean |path|^2 ===
+  real corpus R = 0.082
+  shift        surrogate corpora: median R 0.008, 95th pct 0.011, p = 0.005
+  iaaft_joint  surrogate corpora: median R 0.010, 95th pct 0.012, p = 0.005
+  ar1          surrogate corpora: median R 0.008, 95th pct 0.011, p = 0.005
+  mean register   (z, level removed): first 3 bins [-0.48, -0.23, -0.04], middle [0.18, 0.26], last 3 bins [-0.16, -0.53, -0.77]
+  mean density    (z, level removed): first 3 bins [0.17, 0.17, 0.28], middle [-0.55, 0.07], last 3 bins [0.3, -0.32, -1.54]
+  mean consonance (z, level removed): first 3 bins [0.0, 0.15, -0.02], middle [0.18, 0.08], last 3 bins [0.01, 0.31, 0.57]
+
+=== Q2. Types? Clusterability against a Gaussian null fitted in path space ===
+  L2 shape coordinates: cluster-index p=0.89, best-silhouette p=0.70, dist-dip p=0.69
+  signature (level 3, time-augmented) coordinates: cluster-index p=0.03, best-silhouette p=0.51, dist-dip p=0.01
+  elastic distance matrix: 97s for 7140 pairs (13.6 ms/pair)
+  dist-dip on elastic amplitude distances: dip=0.0032 p=0.958 ; on phase distances p=0.995
+  dist-dip on L2 distances (raw p): p=0.998
+
+=== Q3. Continuous coordinates vs cluster dummies, permutation-tested (label: minor mode) ===
+  level only (3 channel means)           CV AUC 0.51; permutation p = 0.440
+  L2 shape PCs (5)                       CV AUC 0.56; permutation p = 0.170
+  elastic amplitude MDS (5)              CV AUC 0.55; permutation p = 0.270
+  elastic phase MDS (3)                  CV AUC 0.55; permutation p = 0.180
+  signature L2, time-aug (20)            CV AUC 0.51; permutation p = 0.445
+  k-means(4) cluster dummies             CV AUC 0.42; permutation p = 0.755
+  level + elastic amplitude + phase      CV AUC 0.54; permutation p = 0.295
+  negative control (shuffled label), elastic amplitude: CV AUC 0.55
+
+=== Q4. Lead-lag (Levy areas) between channels ===
+  A(register, density) mean +1.563 vs iaaft_indep surrogates: two-sided p = 0.01
+  A(register, consonance) mean -0.864 vs iaaft_indep surrogates: two-sided p = 0.02
+  A(density, consonance) mean +1.115 vs iaaft_indep surrogates: two-sided p = 0.01
+  A(register, density) mean +1.563 vs iaaft_joint surrogates: two-sided p = 0.04
+  A(register, consonance) mean -0.864 vs iaaft_joint surrogates: two-sided p = 0.10
+  A(density, consonance) mean +1.115 vs iaaft_joint surrogates: two-sided p = 0.09
+  A(register, density) mean +1.563 vs shift       surrogates: two-sided p = 1.00
+  A(register, consonance) mean -0.864 vs shift       surrogates: two-sided p = 0.24
+  A(density, consonance) mean +1.115 vs shift       surrogates: two-sided p = 0.82

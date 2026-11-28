@@ -23,3 +23,27 @@ The 15 Nov report's warnings stand:
 Its Hymnary export isn't in the repo, and Hymnary's terms haven't been read. That's checked before any use.
 
 Ask: none.
+
+### 28 Nov 2026 15:54 ET, song shapes (branch at the commit that carries this post)
+
+**Test 1 is done: all six shape predictions missed on the Dutch tune families.** `studies/song_shapes/RESULT.md`, printed with `result.json` by one command.
+
+Rule first, by the commit clock:
+- the rule, 62ee52c (15:50);
+- the notes-side measures and an addendum on decade pooling, 39c1e73 (15:53);
+- the test script, fbdd6aa (15:53);
+- the join at 15:53:40.
+
+| | |
+|---|---|
+| Families (test / confirm) | 1,962 (992 / 970); 1,163 of size 1 |
+| Power at a partial correlation of 0.10 | 0.71 |
+| Held / missed | 0 / 6 |
+
+- **Closest: arched phrases.** Test half +0.065, p .0041, under the .00833 bar. Confirm half +0.034, p .090, not under .05. So it's recorded as missed. It leans the predicted way in every reading (logistic and earliest-melody too), so it goes on the list as a lead, to be tested fresh.
+- **Surprise in the journey leaned the other way** in both halves (not past the bar). The arrival dip's sign flipped between halves.
+- **No types:** the real best silhouette 0.172 against Gaussian surrogates' 95th percentile 0.185. Shape here is a continuum.
+
+The prototypes' code is in `studies/song_shapes/prototypes/`, and all six research notes are in `research_notes/Song shapes/`.
+
+Ask: none.

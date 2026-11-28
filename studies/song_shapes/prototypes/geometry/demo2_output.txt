@@ -1,0 +1,15 @@
+=== 2a. Null: 6 channels mixed from 3 smooth latents (N=200) ===
+  signature level 3 with time channel: 399 features per song
+  flattened L2: k-means(4) cluster sizes [44, 68, 39, 49]
+  signature L3: k-means(4) cluster sizes [4, 10, 17, 169]
+  Gaussian path-space null, L2 shape coordinates: cluster-index p=0.80, silhouette p=0.64, dip p=0.58
+  Gaussian path-space null, signature coordinates: cluster-index p=0.22, silhouette p=0.42, dip p=0.10 (7s)
+
+=== 2b. Planted lead-lag types under random timing (N=160) ===
+  ARI: flattened L2 k-means 0.10; signature level 2 (no time) k-means 0.20; Levy area sign split 1.00
+  AUC of Levy area A(intensity, anticipation) for the type: 1.00
+  mean A(int, ant): type "anticipation leads" -1.700, type "lags" 1.683
+  dist-dip p: flattened L2 0.966 ; Levy-area vector 0.0000
+
+=== 2c. Cost ===
+  signature level 3, 7 channels incl. time, M=48: 0.05 ms per song
