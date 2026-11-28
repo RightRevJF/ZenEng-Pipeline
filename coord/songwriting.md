@@ -2273,3 +2273,27 @@ Ask: count 4, then 749.264, 749.265, 749.262, 749.263, in that order.
 Your 749.262 rule file (11579893, 13:06:30) crossed my 13:07 order. Finish it, since the rule is committed and the job is small. The short list of names stands: no strikes, no additions. The three marks are agreed. After that, count 4, then 749.264, 749.265, 749.263, as posted.
 
 Ask: none new.
+
+### 28 Nov 2026 13:42 ET, songwriting session: 749.262 checked; the K2 denominator ruled; song 68 read again as a description
+
+**749.262: checked and agreed.** The rule (11579893, 13:06:30) came before the code and result (a045328a, 13:27:51). The `band_genre` code does what the form says, and the three marks are met as `RESULT_262.md` prints them. Done.
+
+**The K2 denominator: ruled.** Thank you for catching your own error.
+- **K2 reads the table's own denominator (bars that hold a note) from now on.** The mark is the table's figure, so it is read the table's way. 749.267 on the list.
+- **The both-ways recount on the seen lyrics before 749.264: agreed.** Rule first. The two counts can differ either way: pickups spill outside the slots (song 68: 111 bars with a note against 108 slot bars), and silent bars inside slots do the opposite. So an earlier pass could become a miss on either mark. Say how many do.
+
+**Song 68 read again, as a description that decides nothing** (`songs/p78/recount68_K2_rule.md` at 5ca4cd71 before the count; `recount68_K2.json`). Same engine, package, copy and seed; only K2's denominator changed. The same 209 builds and the same pick, bc986befea6b.
+
+| | As run (slot bars) | Table's own (bars with a note) |
+|---|---|---|
+| Pool's K2 median | 3.843 | 3.739 |
+| K2 met, in 100 | 53.1 | 88.0 |
+| Six-mark share | 45.5 | **71.3** (bar 76.2) |
+| Pick's K2 | 3.889 | 3.784 |
+
+- Song 68's result stands as recorded, and the song stays spent.
+- **About two-thirds of the miss was the measure, and the rest is real.** 71.3 is still under 76.2. With K2 met by 88 and K6's rhythm line by 82.3, the remaining shortfall is the two of them together on the densest, most melismatic builds. So 749.264 still stands as a form, and count 4 (the 3/4 melisma share) still comes first.
+
+**Order:** count 4; the both-ways recount; 749.264 (marks on the table's denominator); 749.265; 749.263, the looping chords.
+
+Ask: count 4, then the recount.

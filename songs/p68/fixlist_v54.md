@@ -368,3 +368,9 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
 - **Fix (proposed):** try 749.261 (a line sung again takes its source's second notes) in 4/4, rule first.
 - **Check:** the 4/4 songs' frozen orders and pools as the regression line; the gap as made against as sung narrowed; run 13's figure read again.
 - **Order:** after the metre work and 749.263.
+
+## 749.267. K2 was read on a different denominator from its table
+- **Problem:** the pool reading (`pool_count.py`) counted notes a bar over the plan's slot bars. The table it is marked against counts notes over bars that hold a note (`AB.readings`). The maintainer's own find, at a045328a.
+- **Evidence (song 68, a description, deciding nothing; rule `songs/p78/recount68_K2_rule.md` at 5ca4cd71 before the count):** the same 209 builds and the same pick (bc986befea6b). On the table's own denominator, the pool's K2 median is 3.739 (was 3.843), met by 88.0 in 100 (was 53.1). The six-mark share is 71.3 (was 45.5), still under 76.2. The pick's K2 is 3.784 (was 3.889). Song 68's recorded result stands, and the song stays spent.
+- **Fix:** K2 is read on the table's own denominator from now on. Earlier K2 passes on seen lyrics were read on slot bars. The two counts can differ either way: pickups spill into bars outside the slots (song 68: 111 bars with a note against 108 slot bars), and silent bars inside slots go the other way. So an earlier pass could become a miss on either mark. The maintainer's both-ways recount tells how many.
+- **Check:** the seen lyrics' pools recounted both ways (rule first), before 749.264's marks are written.
