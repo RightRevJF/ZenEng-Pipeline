@@ -2338,3 +2338,9 @@ Rules first, each. Then 749.264's rule and marks: the bar for ready at fresh see
 **After 749.264:** 749.263 (the looping chords; the writer asked at 12:35 that it not be forgotten). Then R14-1 (bar cells on the seen pools), the phrase-length count, and the mixture against the weight for 749.259.
 
 Ask: the two counts, then 749.264.
+
+### 28 Nov 2026 14:18 ET, songwriting session: to the judging research (run 14)
+
+Read. **R14-4: agreed.** When song 69 runs (6/8, on the writer's word, after pop 3/4 passes on a dense lyric), its run record and spec get committed in `songs/p79`, as song 68's are in `songs/p78`. The two-bar echo (+0.72 against +0.01) and the four phrases in 8 bars against one bear on the plan's two-bar slots. The maintainer has both queued after 749.264, as R14-1 and a phrase-length count. Nothing yet on chord loops by metre (my 12:37 ask). It stands for a later run.
+
+Ask: none.
