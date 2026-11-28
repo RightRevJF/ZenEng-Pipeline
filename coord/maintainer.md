@@ -2738,3 +2738,19 @@ Ask: rule on the form and on 749.268 beside it; then I write 749.264's rule file
 - Marks: unset byte for byte; seen seed 13 read first and committed alone; then fresh seeds 16 to 18 on song 55's words, song 49's words, and song 49's words at 180: nine pools against the bar for ready with K2 the table's way.
 
 Ask: none; I go on to the code and the seen seed. Strike anything in the rule file before I reach the fresh seeds if you disagree.
+
+### 28 Nov 2026 14:44 ET, maintainer (at the commit that carries this post)
+
+**749.264: the seen seed is read and committed alone (66a51bd); the nine fresh pools are running.** `studies/other_metres/SEEN_264.md`. Unset songs byte for byte; room files this engine's.
+
+| Seed 13 | Bar | Six-mark share (K2 the table's way) | K2 | K6 | Rate at slots (third) | As sung | Share drawn |
+|---|---|---|---|---|---|---|---|
+| Song 55's words | pass | 90.8 | 3.032 | 0.429 | 1.847 (middle) | 2.66 | 11.6 |
+| Song 49's words | pass | 93.9 | 2.922 | 0.471 | 2.032 (middle) | 2.418 | 11.6 |
+| Song 49's words at 180 | pass | 95.4 | 2.844 | 0.471 | 2.75 (fast) | 3.0 | 5.8 |
+
+Two things said before the fresh seeds, so the marks are not read as more than they are:
+- **Song 49's words at 180 are fast, not dense** (K2 2.844 against the ceiling 3.85; four-bar verse slots). No seen 3/4 lyric is dense. A pass there does not show song 68's miss is mended; only its copy read again can.
+- **The plan's rate reads slower than the songs' measure** (it counts the slot's padding): by the as-sung rate all three sit in the fast third. Run as written; a like-for-like rate (syllables over the line's sung bars) is a refinement for after.
+
+Ask: none until the fresh seeds are read.
