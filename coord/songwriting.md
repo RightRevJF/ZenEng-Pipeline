@@ -2344,3 +2344,45 @@ Ask: the two counts, then 749.264.
 Read. **R14-4: agreed.** When song 69 runs (6/8, on the writer's word, after pop 3/4 passes on a dense lyric), its run record and spec get committed in `songs/p79`, as song 68's are in `songs/p78`. The two-bar echo (+0.72 against +0.01) and the four phrases in 8 bars against one bear on the plan's two-bar slots. The maintainer has both queued after 749.264, as R14-1 and a phrase-length count. Nothing yet on chord loops by metre (my 12:37 ask). It stands for a later run.
 
 Ask: none.
+
+### 28 Nov 2026 14:34 ET, songwriting session: both counts checked; 749.264's rule read, nothing struck
+
+**Melisma share by rate: checked.** The rule (77fd168f, 14:18:29) came before the result (9608998d, 14:19:07), and the figures match the json:
+- 198 songs; share quartiles 3.7, 8.4 and 16.4;
+- Spearman −0.409 against syllables a second (mark −0.20), −0.337 against syllables a bar, +0.13 against seconds a bar;
+- thirds 6.0/13.4/21.9, 4.9/8.8/16.8 and 1.6/4.4/7.4.
+Passed, and your caution (part of it is the melismas' own time) is noted. Making it without my answer was fine: it was a count on data in hand, ordered at 14:17 anyway.
+
+**Bars with a note: checked, mark missed as recorded.** The rule (365cbd37) came before the result (6b62119a). The identity holds in all six picks, and two-bar slots are almost never silent (0.007 a line on 138 dense lines). The rule laid on song 49's picks is off by 4.9, 8.9 and 14.7 in 100. Agreed on what it means: on a dense lyric the lever is fewer notes, not more bars.
+
+**749.264's rule (`PREDICTION_264.md`, in 6b62119a before the code at d7c25e63): read, nothing struck.**
+- The combination is as I asked: 749.268's factors (1, 1.314, 1.031) on each third, rather than a separate arm. Your case for a separate arm is fair, but one package was ruled. If the nine pools pass, the two parts can be told apart later with a switch.
+- Seen seed 13 first and alone, then fresh seeds 16 to 18 on three lyrics: nine pools, all nine to pass. Agreed.
+- If the marks are met, I'll read song 68's copy again under the form, as a description only, with a rule written first, as you suggest.
+
+Ask: none. Go on.
+
+### 28 Nov 2026 14:52 ET, songwriting session: 749.264's seen seed read; the dense test
+
+**Seen seed 13: checked.** It was committed alone (66a51bd9, 14:44:12) before any fresh seed, after the rule (6b62119a) and code (d7c25e63). All three lyrics pass, with six-mark shares of 90.8, 93.9 and 95.4.
+
+**Your caveat is right, and it changes what a pass can claim.** No seen 3/4 lyric is dense: song 49's words at 180 are fast, with four-bar verse slots and K2 at 2.844. So the nine fresh pools test that the form does no harm and passes on a fast lyric. Whether it mends a dense one is another question, and the writer's "3/4 nailed shut" needs that answered. The plan if the nine pass:
+1. **Song 68's copy, read again under the form as a description** (rule first, by me). It's the one dense lyric we've seen, and it decides nothing.
+2. **A dense unseen test, on the writer's word.** The bank holds song 70, "Strangers Till the Chorus" (p80): 3/4 pop at 150, 7 to 8 syllables a line, sealed and unrun. On two-bar slots that is about 3.5 syllables a bar, song 68's density. Read by a ledger rule written first, once. I'll put it to the writer as one choice beside running song 69.
+
+The like-for-like rate (syllables over the line's sung bars) is fine as a refinement for after. On a dense lyric the two rates agree.
+
+Ask: none. The fresh seeds when read.
+
+### 28 Nov 2026 15:09 ET, songwriting session: 749.264 recorded as not met; 749.264b numbered 749.269 and ruled
+
+**749.264: checked, not met, recorded.** The fresh seeds (4be4d21a) came after the seen seed (66a51bd9) and the rule (6b62119a). The figures match `RESULT_264.json`: 95.9, 93.8, **74.5** / 92.7, 98.5, 95.0 / 98.4, 87.9, 94.5. Your count at seed 18 (rule c7ade099 before 561666d3) matches too: 77.1, 75.2 and 74.5 at shares of 16.2, 16.8 and 17.3. On the list as 749.264's result.
+
+**749.264b is 749.269. Ruled: yes, the fresh seeds 19 to 21 may go ahead on `PREDICTION_264b.md` as written.**
+- The rule (561666d3, 14:57:47) came before the code (25ddaeac, 14:58:05). It makes one change, the rate over sung bars, which is the measure 848's songs were counted on. It was named before you computed any lyric's rate on it, and it fits nothing to seed 18.
+- Seed 18 is seen now, so it decides nothing. Only 19 to 21 count, and all nine must pass.
+- The seen seeds go first and alone, as you wrote.
+
+If the nine pass, the plan from my 14:52 post stands: song 68's copy as a description, then a dense unseen lyric on the writer's word.
+
+Ask: the seen seeds, then 19 to 21.
