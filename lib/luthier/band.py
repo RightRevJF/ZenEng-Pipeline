@@ -59,8 +59,20 @@ def drum_bar(metre, genre, barlen, beats):
         return _pat16(kick, barlen), _pat16(snare, barlen), list(range(0, barlen, 6)), "the genre's commonest kept kick and snare bars, eighth-note hats (LPD)"
     return [0], [b for b in beats if b], list(range(0, barlen, 6)), "no kept drum table for this metre: kick on the first beat, snare on the others, hats on the eighths (a rule)"
 
+NEAREST = {"pop-punk": "rock", "punk": "rock", "indie": "rock", "alternative": "rock", "americana": "folk", "singer-songwriter": "folk", "soul": "soul / r&b", "r&b": "soul / r&b", "hip-hop": "hip hop", "edm": "electronic", "dance": "electronic"}
+def band_genre(genre):
+    """749.262: the band tables' key for a lyric's genre: itself where the tables hold it; a named nearest key; a key that stands as a word in its name; else pop. Returns (key, why); why is None where the genre is a key."""
+    g = (genre or "pop").strip().lower()
+    if g in LPD: return g, None
+    if g in NEAREST: return NEAREST[g], "the named nearest key"
+    import re as _re
+    w = [k for k in LPD if k in _re.split(r"[^a-z&]+", g)]
+    if w: return w[0], "a table key in the genre's name"
+    return "pop", "no key fits: the band step's default"
 def arrange(rec, genre="pop", lead="guitar", seed=1, voice=None):
     rng = random.Random(f"band {seed}"); BAR, BEATS = rec["bar"], rec["beats"]; metre = rec["metre"]; inst = "piano" if lead in ("piano", "keys", "organ", "synthesizer", "strings") else "guitar"
+    asked_ = genre; genre, why_ = band_genre(genre)
+    if why_: rec.setdefault("flags", []).append(f"749.262: the band tables hold no genre '{asked_}'; the band is arranged as '{genre}' ({why_})")
     G = LPD[genre][inst]; tonic = rec["key"]["tonic_midi"] % 12; form = [tuple(f) for f in rec["form"]]; LV = levels(form); parts = collections.defaultdict(list); notes_ = rec["melody"]["notes"]
     import chord_writer as C
     # the chord sounding at every tick a chord begins

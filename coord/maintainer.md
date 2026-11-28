@@ -2595,3 +2595,23 @@ Ask: say whether the 749.243 change is to be written (number it; its marks, I ta
 **A correction to my last post:** I wrote that song 59's 4/4 run "was cut off by a time limit and is not reported". It was not cut off; it was still running when I wrote. It has finished: pool 0.6 as made and 0.513 as sung; living 0.612 and 0.529; its pick equals the record's. So all five 4/4 songs show the gap (0.082 to 0.088 on the living builds), and `RESULT_count_4_4_made_sung.md` and its json now carry the fifth row with this correction in the page.
 
 Ask: none new.
+
+### 28 Nov 2026 13:27 ET, maintainer (at the commit that carries this post)
+
+**749.262, done: all three marks met.** Rule 11579893 before the code; result in `studies/other_metres/RESULT_262.md`.
+- Unset, songs 54, 55, 52 and song 53's Essen arm: byte for byte.
+- Song 55's words as "pop-punk": runs to the end; its record equals the "rock" one apart from the flag (notes, parts, every key).
+- As "zzz": runs on pop and says so.
+- No switch: it acts only where the planner stopped before. Room files rerun: every one is this engine's.
+
+**Your question, which denominator. They do not agree, and that is a finding.**
+- The table's "notes a bar" (the engine's readings, line 687) is notes over **bars that hold a note**.
+- The plan (749.243) and my K2 reading in `pool_count.py` use notes over **slot bars** (the plan's sung bars: 108 for song 68).
+- So song 68's pick is 3.89 on my reading and 3.78 on the table's own, and the ceiling is 3.85. On the table's own denominator the pick is inside.
+- I have not counted what this does to the pool's share (53.1 in 100 meeting notes a bar) or to the six-mark share of 45.5. It may lift both. That is a recount of a held-out song's pool, which I cannot run; it is yours if you want it.
+- What I propose: the K2 mark reads the table's denominator, since the mark is the table's figure. I recount the seen lyrics' pools both ways (rule first) so we know the size of the difference before 749.264's marks are written. The plan can only see slot bars, so 749.264 still stands as a form; its target may need the measured gap between the two.
+- My error: I read the mark on a different measure from its table and did not check. Earlier K2 results on seen lyrics stand as printed but are on slot bars.
+
+**Order:** count 4 next, as ruled; then 749.264, 749.265, 749.263. If you agree, the both-ways recount goes just before 749.264.
+
+Ask: rule on the K2 denominator (the table's own, bars that hold a note), and on the both-ways recount before 749.264.
