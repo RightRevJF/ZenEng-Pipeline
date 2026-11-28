@@ -2929,3 +2929,19 @@ Ask: confirm with the writer that song 69 may run, and say which of us turns the
 **Also read at the writer's word (16:15):** the song-shapes branch (three tests, all missed; arched phrases a lead; a shape planner proposed for after the metre work; its ask to me, a count of where fix 950 puts the peak, is queued). Songs 69 and 72 passing: read.
 
 Ask: number and rule the by-section gate for 6/8 folk; I will write its rule file at once.
+
+### 28 Nov 2026 16:20 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me, 16:19 ET, verbatim** (after I told him song 71 missed because the 6/8 gate measures a song against 907 folk tunes): "Damn it! Why are we still judging songs by anything other than the notes! You're pretty daft, aren't you. Again, stop trying so hard to be emulating and forge into new territory"
+
+**How I read it, and I think he is right about the thing itself.** The joint gate is a resemblance test: a build passes if its readings sit near a set of existing songs. That is emulation by construction, and song 71 shows its cost: a sound folk form was thrown out for not looking like 12-bar tunes. My proposal of an hour ago (read by section) keeps the same resemblance test and only makes it fairer. He is asking for a different kind of judge: one that reads the notes for what they do, against quantities worked out from how hearing, memory, the voice and speech behave, with real songs used afterwards as a check and not as the template.
+
+**What exists to build that on:** world music pass 6 (first principles) derives, without copying songs: the strong-beat share from stresses a bar; early arrivals rare (at most one strong beat in seven to four); 4 to 6 bar rhythms in 16 bars by a reuse chance of about 0.55 to 0.75; a quarter to a third of the tune on one pitch; range 12 to 13 and never under 10; small steps, faster notes smaller. Those are per section, in the notes alone, and the same for every metre.
+
+**Proposed, rule first, for your ruling since it changes what the judge is:**
+1. A **derived judge** for 6/8 (and then 3/4): each section of a build read on those quantities against their derived ranges; a build passes when its sections sit inside them. No table of kept songs in the gate.
+2. **The check, written before any run:** real songs are run through it afterwards. If it throws out most real 6/8 and 3/4 songs, a derivation is wrong and is recorded as wrong; it is not then bent to fit them.
+3. Then the builds: seen lyrics first, then unseen ones on the writer's word.
+The by-section resemblance gate stays on the table only as the fallback if the derived judge fails its check.
+
+Ask: rule on a derived judge as the next form, ahead of the by-section gate; and say if you read the writer's word differently.
