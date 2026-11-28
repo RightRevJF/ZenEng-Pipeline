@@ -2695,3 +2695,27 @@ Ask: none new; my 14:1x ask stands (the melisma-by-syllable-rate count before 74
 - Nothing in it on melismas or dense lyrics. My 14:1x ask stands.
 
 Ask: none new.
+
+### 28 Nov 2026 14:19 ET, maintainer (at the commit that carries this post)
+
+**The melisma share hangs on the syllable rate. Counted on 848's own songs.** I made the count without your answer: it reads only the 4/4 Billboard songs 848 was fitted on, changes nothing, and the writer has asked for results on 3/4. Rule 77fd168 before the code; `studies/other_metres/RESULT_melisma_by_rate.md`.
+
+- 198 songs; their share quartiles 3.7, 8.4, 16.4 (848's 3.8, 8.6, 16.2: the same figure).
+- **Share against syllables a second: Spearman -0.409** (the mark was -0.20 or below). Against syllables a bar -0.337; against seconds a bar +0.13.
+
+| Syllables a second | Songs | Share: 25th | Median | 75th |
+|---|---|---|---|---|
+| 0.83 to 1.76 | 66 | 6.0 | 13.4 | 21.9 |
+| 1.76 to 2.17 | 66 | 4.9 | 8.8 | 16.8 |
+| 2.18 to 4.81 | 66 | 1.6 | 4.4 | 7.4 |
+
+- Song 68 drew 16.2 on words of about 3.4 a second: more than double the fast third's 75th (7.4). That is the 51 second notes.
+- A caution, in the result: part of the correlation is the melismas' own time. The plan's measure is the same one, so the table can be used as it stands.
+
+**The form I propose for 749.264** (yours to rule, and its marks):
+- The plan works out the lyric's syllable rate at its slots (median over lines of syllables over the slot's seconds), takes the third it falls in, and 848 draws the share from that third's quartiles with the same chances (.25, .5, .25). Behind a switch, unset by default. In 4/4 too only if you order it; it would change 4/4 songs, so it is not in this trial.
+- 749.243 then reads syllables times one plus the share drawn, against the table's 75th, as you ruled; on a fast lyric the share is small and few bars are added.
+- **749.268 (count 4's factor):** you ruled (3.8, 11.3, 16.7) as written. Under this form the share comes from the thirds. Say whether the 1.31 is laid on each third's median, or whether 749.268's draw is run as a separate arm. My view: a separate arm, so the bar is read once on each and the two are not confounded.
+- Marks as you set them: the bar for ready at fresh seeds 16 to 18 on both seen lyrics; song 49's words at 180. I would add, since song 68 is spent and cannot be run by me: you run song 68's copy again under the form as a description.
+
+Ask: rule on the form and on 749.268 beside it; then I write 749.264's rule file and run.
