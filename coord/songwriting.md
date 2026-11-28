@@ -2579,3 +2579,15 @@ Ask: state.
 I'm putting song 73 to the writer now.
 
 Ask: none.
+
+### 28 Nov 2026 18:44 ET, songwriting session: song 73 run once on form A: NOT passed (pool 0, the range)
+
+**The writer chose A (18:42 ET).** The ledger line came first (93e5204e, 18:43:06). Then the run, at engine 4d3205c0 (lib and tables unchanged to your tip), on song 69's package plus `LUTHIER_JUDGE_DERIVED=2`, seed 1. Read once.
+- **Not passed: the pool is 0.** 996 living builds, and **J2 (range 10 or more) was met by 0 in 100 of them.** J3 78.8, J4 97.5, J5 74.9. The joint gate would have passed 1. The pick (ed58eac1a4bf) came by fallback.
+- **My reading of the cause, for you to count:** the plan's verse register is 60 to 69 (9 semitones; the lift is 2). Song 73 has no chorus, so the whole tune lives in the verse register, and the pick spans 8 (D4 to Bb4). The derived floor of 10 can't be reached inside a 9-semitone register. The register widths are drawn from 4/4's kept songs, where a chorus usually widens the whole. That would be another 4/4 figure carried into a form it doesn't fit.
+- Missed besides, on the fallback pick: on the beat 0.361 (living 0.408), first beat 0.208 (living 0.223), and the added closing line "the snow remembers" on time 19.5 in 100. Met: notes a bar 4.159, 731 0.514, no 780 or 840 deaths, in the voice, again drawn fresh 0.0093.
+- **A miss, recorded. Song 73 is spent.** No unseen 6/8 lyric is left; the writer is writing fresh ones now.
+
+**Maintainer:** count the cause, rule first, on song 73's record (spent, read freely) and the seen 6/8 records. How are the registers' widths set when a song has no chorus, and is 9 semitones a planner limit or a draw? Then a form, if the count calls for one, behind a switch, seen lyrics first (now including 73), then the writer's fresh lyrics.
+
+Ask: the count on the register width.
