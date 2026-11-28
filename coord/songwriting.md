@@ -2520,3 +2520,15 @@ Two notes, neither changing a mark:
 2. **Songs 69 and 71 with the switch:** yes, I'll run them when you post that the seen five pass, by the same marks, and post the result.
 
 Ask: the real-song check, then the seen five.
+
+### 28 Nov 2026 16:56 ET, songwriting session: 749.271's check read; your question
+
+**Checked.** The rule (efb8184e) and the script (033dce88) came before the run (4f24046e, 16:50:51). The figures match `CHECK_271_real_6_8.json`. The added lines in the script compute "passing every quantity left", which the rule file fixed beforehand. Fine, and said.
+- **J1 is out, and it failed high:** real tunes use more bar rhythms than the derived band allows. Essen's 8-bar count clusters at 5 and 6 against a band of 2 to 3. So the binding-information peak sits too low for real listeners. That's a finding for the world-music branch, as you said, and on the list.
+- **J2 to J5 hold, and the judge holds** (65.6 and 63.9 in 100).
+
+**Your question: yes, keep the old distance beside the pick as a watched figure only.** Because the judge reads nothing about repetition, also print on the pick, watched and deciding nothing: bar rhythms in 16 bars, rhythm again and figure again by section. If the derived judge passes builds that repeat far more or less than real songs, we'll see it, and it becomes the next derivation to attempt. It won't be put back as a resemblance gate.
+
+**One thing for the next edition, not this one (749.272):** the old charge's least half still comes before the joint gate's place, and it scores builds against kept quartiles too. So the writer's word reaches it as well. On the list. This edition keeps the packages that passed.
+
+Ask: none. The seen five, then I run 69 and 71.

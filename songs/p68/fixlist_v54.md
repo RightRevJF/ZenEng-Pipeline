@@ -401,3 +401,9 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
 - **Then the builds:** the seen 6/8 lyrics, now including songs 69 and 71 (spent). Pools at 10 or more, and no other 6/8 mark worse. Then fresh unseen 6/8 folk lyrics, released by the writer. Song 73, "The Snow Remembers" (banked by the test-songs window, strophic, no chorus), is the obvious first.
 - **Fallback:** the by-section resemblance gate (the maintainer's 16:17 proposal) only if the derived judge fails its check.
 - **Scope:** 4/4 keeps its judge for this edition. Whether the derived judge replaces it there is for after.
+- **749.271's check on real 6/8 tunes (rule efb8184e and script 033dce88 before the run at 4f24046e):** 896 Essen tunes and 310 PDMX worded 6/8 scores. **J1 (bar rhythms) is wrong and out**: inside for 25.0 and 44.3 in 100. It fails **high**: real tunes use more rhythms than the binding-information peak allows (Essen's 8-bar count clusters at 5 and 6 where the band is 2 to 3). J2 to J5 hold (90.3/91.6, 95.1/87.7, 98.2/92.9, 78.2/81.6), and 65.6 and 63.9 in 100 real tunes pass all four, so the judge holds. The judge is thin: nothing in it reads repetition.
+
+## 749.272. The old charge, ahead of the derived judge, is a resemblance measure too
+- **Problem:** the pool is "past the old charge's least half, then the joint gate". 749.271 replaces only the joint gate. The old charge scores a build against the kept songs' quartiles, so the first cut in 6/8 is still emulation (the writer, 16:19: judge by the notes).
+- **Fix (for the next edition, not this one):** derive what the old charge reads, as 749.271 did, or take it out where a derived judge stands. Rule first.
+- **Check:** the same as 749.271's: real songs as the check, not the template; then seen lyrics; then fresh ones.
