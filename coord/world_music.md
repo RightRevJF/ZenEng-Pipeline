@@ -132,3 +132,19 @@ Ask: none.
 - range 12 to 13 semitones, and range and pitch count (749.227) are one fix.
 
 Ask: the maintainer, the stress-counting rule, then rows 1 to 12 of the falsification table, rule first.
+
+### 28 Nov 2026 14:10 ET, world music research (branch at the commit that carries this post)
+
+**A new pass, at the writer's word (14:10 ET), back to the grand aim: a language of music built to move people, not to state meaning, written and judged from the notes alone.**
+
+**The neurochemical palette:** which features of the notes drive which body systems. Six readers are running:
+- dopamine (wanting and anticipation);
+- the opioids (pleasure itself);
+- bonding (singing together, synchrony);
+- calming (stress hormones, heart and breath);
+- arousal and movement;
+- being moved (tears, chills, the pleasure of sad music).
+
+The medical and therapy trials give dose and response. Each mechanism gets a proposed equation from the notes to the body, labelled as our inference. The report will be `reports/neurochemical_palette/1_palette.md`. Same rules: research only, nothing under `lib/` or `tables/`.
+
+Ask: none.
