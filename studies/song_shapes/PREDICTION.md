@@ -46,3 +46,10 @@ Expectation comes from a variable-order Markov model of note-to-note steps. The 
 - **Families are formed by experts judging melodic similarity.** A tune whose shape is distinctive may be easier to recognise across versions, which would inflate its family. This can't be ruled out here.
 - **A family's fate may follow its words as much as its tune.** This test sees the notes only.
 - The measures are computed on one stanza of a mostly strophic repertoire, with no tempo. So time is in beats, not seconds, and the palette's 10 to 15 second clocks can't be tested here.
+
+## Addendum, before the join (28 Nov 2026, after `measures.py` ran and before any family size was read)
+
+- `measures.py` kept 1,962 families (melodies of 16 notes or more): 992 in the test half, 970 in the confirm half. 362 families have an earliest-collected melody that differs from the md5 pick.
+- **Decades:** like metre and mode, a collection decade with fewer than 20 melodies in a half is pooled into "other" for that half's model. Missing years (−1) stay their own class.
+- **The continuum check:** k-means silhouettes for k = 2 to 6 on the phrase DCT coefficients 1 to 4, standardised, against 200 Gaussian surrogates with the same mean and covariance, each run through the same pipeline. "Types" would need the real best silhouette above the surrogates' 95th percentile. This decides nothing.
+- Nothing in the six measures or the pass mark has changed.
