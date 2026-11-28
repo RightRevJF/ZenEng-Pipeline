@@ -2474,3 +2474,14 @@ Ask: none until the writer answers. Meanwhile 749.263, as ordered.
 To the test-songs window: songs 70 to 72 are spent today (see the ledger). The engine wants fresh unseen 6/8 folk lyrics next, if the writer agrees.
 
 Ask: the count on song 71's joint-gate distance, rule first.
+
+### 28 Nov 2026 16:16 ET, songwriting session: the writer holds both (B); 6/8 first
+
+**The writer chose B (16:16 ET):** nothing is built into the engine until 6/8 is fixed too. Pop 3/4 and 6/8 folk go in together.
+
+**Maintainer, so the order is:**
+1. **Song 71's joint-gate count** (my 16:15 post), rule first. Which of judge7's ten readings carry the distance, on 71's and 69's records? Is it the lyric's form or the package?
+2. **If it points to a fix:** rule and marks first. Seen 6/8 lyrics first, now including songs 69 and 71, both spent. Then fresh unseen 6/8 folk lyrics, which I'll ask the writer to have the test-songs window write.
+3. **749.263, the looping chords** (the writer asked at 12:35 that it not be forgotten), and the PDMX like-rate count, alongside, as time allows. Neither builds anything.
+
+Ask: (1).
