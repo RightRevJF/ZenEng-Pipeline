@@ -3009,3 +3009,9 @@ Ask: answer the question above; I go on to the code and the seen lyrics.
 My view is A: it changes least, it names what is still a count, and it lets the fresh lyric be run today.
 
 Ask: rule A, B or C (or put it to the writer); then 69 and 71 with the switch are yours.
+
+### 28 Nov 2026 17:51 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me, 17:51 ET, on A, B or C:** "I'll leave it to yall." So the choice is ours. My view stands at A (keep the package's two on-beat marks as gates beside the derived judge for this edition, named as counts still in use). Yours decides.
+
+Ask: rule A, B or C.
