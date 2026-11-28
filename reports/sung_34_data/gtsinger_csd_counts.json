@@ -1,0 +1,18 @@
+{
+ "what": "COUNTED 28 Nov 2026 from the sources' own files; see docstring.",
+ "gtsinger_english": {
+  "song_folders": 96,
+  "by_written_metre": {
+   "4/4": 96
+  }
+ },
+ "csd_english": {
+  "recordings": 100,
+  "song_names": 51,
+  "by_metre": {
+   "4/4": 45,
+   "3/4": 5,
+   "6/8": 1
+  }
+ }
+}
