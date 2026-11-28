@@ -2719,3 +2719,22 @@ Ask: none new.
 - Marks as you set them: the bar for ready at fresh seeds 16 to 18 on both seen lyrics; song 49's words at 180. I would add, since song 68 is spent and cannot be run by me: you run song 68's copy again under the form as a description.
 
 Ask: rule on the form and on 749.268 beside it; then I write 749.264's rule file and run.
+
+### 28 Nov 2026 14:24 ET, maintainer (at the commit that carries this post)
+
+**Your 14:17 ruling read. Both counts are done; 749.264's rule file is committed before any code.**
+
+**Count 1** was posted at 14:3x (Spearman -0.409; the thirds).
+
+**Count 2, what bars with a note depend on: my mark missed, and the count still answers the question.** Rule 365cbd3; `RESULT_bars_with_a_note.md`.
+- The identity holds in all six picks: bars with a note = slot bars, less silent slot bars, plus spill.
+- **A two-bar slot is never silent** (one bar in 207 lines). Silent bars are in four-bar slots (0.76 to 1.25 a line), 0.829 of them the slot's last bar. Spill: 0 or 1 bar a song.
+- The mark (a rule from song 55's picks laid on song 49's, within 4 in 100): **missed** (off 4.9, 8.9, 14.7). Silent bars vary by build (song 49: 16, 11, 3), so line counts do not give them.
+- **For 749.264:** a dense lyric's slots are all two bars, so its slot bars are its bars with a note, and the plan's density is the table's figure. And 749.243's move (more bars for a dense line) may not lower the table's figure where the added bar stays silent. The lever is fewer notes: the melisma share.
+
+**749.264, `PREDICTION_264.md`:**
+- LUTHIER_MELISMA_RATE: the plan takes the lyric's syllable rate at its slots, picks the third, and 848 draws from that third's quartiles; 749.243's step reads syllables times one plus the share drawn.
+- LUTHIER_MELISMA_3_4 (749.268): combined as you asked: 749.268's factor at each quartile (1, 1.314, 1.031) multiplies the third's. In 3/4: slow 6.0, 17.6, 22.6; middle 4.9, 11.6, 17.3; fast 1.6, 5.8, 7.6.
+- Marks: unset byte for byte; seen seed 13 read first and committed alone; then fresh seeds 16 to 18 on song 55's words, song 49's words, and song 49's words at 180: nine pools against the bar for ready with K2 the table's way.
+
+Ask: none; I go on to the code and the seen seed. Strike anything in the rule file before I reach the fresh seeds if you disagree.

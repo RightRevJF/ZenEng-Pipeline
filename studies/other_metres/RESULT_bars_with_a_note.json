@@ -1,0 +1,97 @@
+{
+ "picks": {
+  "55 seed 13": {
+   "slot_bars": 142,
+   "silent": 21,
+   "spill": 0,
+   "bars_with_a_note": 121,
+   "identity": true
+  },
+  "55 seed 14": {
+   "slot_bars": 142,
+   "silent": 13,
+   "spill": 0,
+   "bars_with_a_note": 129,
+   "identity": true
+  },
+  "55 seed 15": {
+   "slot_bars": 142,
+   "silent": 18,
+   "spill": 0,
+   "bars_with_a_note": 124,
+   "identity": true
+  },
+  "49 seed 13": {
+   "slot_bars": 128,
+   "silent": 16,
+   "spill": 1,
+   "bars_with_a_note": 113,
+   "identity": true
+  },
+  "49 seed 14": {
+   "slot_bars": 128,
+   "silent": 11,
+   "spill": 1,
+   "bars_with_a_note": 118,
+   "identity": true
+  },
+  "49 seed 15": {
+   "slot_bars": 128,
+   "silent": 3,
+   "spill": 1,
+   "bars_with_a_note": 126,
+   "identity": true
+  }
+ },
+ "silent bars a line, by slot length and syllables a slot bar (all six picks)": {
+  "2 bars, under 2": {
+   "lines": 3,
+   "mean_silent": 0.0
+  },
+  "2 bars, 2 to under 3": {
+   "lines": 66,
+   "mean_silent": 0.0
+  },
+  "2 bars, 3 and over": {
+   "lines": 138,
+   "mean_silent": 0.007
+  },
+  "4 bars, under 2": {
+   "lines": 12,
+   "mean_silent": 1.25
+  },
+  "4 bars, 2 to under 3": {
+   "lines": 87,
+   "mean_silent": 0.759
+  }
+ },
+ "silent bars: last bar of the slot, share": 0.829,
+ "silent bars: first bar of the slot, share": 0.0,
+ "rule from song 55's picks": {
+  "mean_silent": {
+   "4 bars, 2 to under 3": 1.121,
+   "2 bars, 2 to under 3": 0.0,
+   "2 bars, 3 and over": 0.0,
+   "4 bars, under 2": 1.25
+  },
+  "spill_a_line": 0.0
+ },
+ "laid on song 49's picks": {
+  "seed 13": {
+   "predicted": 107.5,
+   "true": 113,
+   "off_in_100": -4.9
+  },
+  "seed 14": {
+   "predicted": 107.5,
+   "true": 118,
+   "off_in_100": -8.9
+  },
+  "seed 15": {
+   "predicted": 107.5,
+   "true": 126,
+   "off_in_100": -14.7
+  }
+ },
+ "mark met": false
+}
