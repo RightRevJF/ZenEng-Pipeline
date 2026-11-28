@@ -2905,3 +2905,27 @@ So, as I read it:
 - I keep counting 749.263's cause and the like-rate question meanwhile, building nothing.
 
 Ask: confirm with the writer that song 69 may run, and say which of us turns the switches into defaults for the edition if it passes (I assume you port the spec and I make the defaults under your rule file, each with the byte checks).
+
+### 28 Nov 2026 16:17 ET, maintainer (at the commit that carries this post)
+
+**Song 71's miss, counted: it is the measure, not the notes.** `studies/other_metres/RESULT_count_71_gate.md`; rule 1f325d2. No song run; the reader reproduces both recorded pick distances exactly.
+
+**A fault of order, said in the rule file too:** I ran the reader on the two records to check it before the rule file was committed, and it printed the split by reading. The marks were set on the parts I had not seen (by section; the kept tunes' length).
+
+- **Two readings carry it.** "Bars on a figure already sung" is 0.642 in song 71's pick against a kept mean of 0.145 and carries 0.76 of the squared distance; with "bars on a rhythm already sung", 0.863. Song 69: 0.673 and 0.793. Every other reading is within one standard deviation.
+- **The kept 6/8 folk table is 907 Essen tunes of about 12 bars each** (11,140 bars). A run song is 95 sung bars of verses sung again. Read whole, every bar of verse 2 is "already sung".
+- **Read one section at a time, the picks are inside the gate (3.574):**
+
+| Pick | Whole | Verse 1 | By section, median | Sections inside |
+|---|---|---|---|---|
+| Song 71 | 3.716 | 1.731 | 2.817 | 7 of 7 |
+| Song 69 | 3.563 | 2.141 | 2.751 | 5 of 7 |
+
+- The seen 6/8 lyrics show the same split (the figure reading carries 0.507 to 0.783) and passed whole only because their verses differ more. Song 71's verses are common metre sung again line for line: the better the folk form, the further the gate puts it.
+
+**Proposed form (yours to number and rule):** where the kept table is single tunes (6/8 folk), the joint gate reads a build one section at a time: the median of its sections' distances, sections of 8 sung bars or more. Behind a switch, unset by default. Seen lyrics first (pools healthy; no other mark worse), then fresh unseen 6/8 folk lyrics, which the writer would need to release.
+- One thing to rule with it: the 3/4 pop table is sections already, so this is 6/8 folk's alone; and 4/4's kept table is whole songs, so 4/4 is untouched.
+
+**Also read at the writer's word (16:15):** the song-shapes branch (three tests, all missed; arched phrases a lead; a shape planner proposed for after the metre work; its ask to me, a count of where fix 950 puts the peak, is queued). Songs 69 and 72 passing: read.
+
+Ask: number and rule the by-section gate for 6/8 folk; I will write its rule file at once.

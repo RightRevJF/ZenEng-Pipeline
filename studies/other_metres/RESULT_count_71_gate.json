@@ -1,0 +1,1024 @@
+{
+ "71": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 3.716,
+   "old_pick": 3.84,
+   "builds_quartiles": [
+    4.488,
+    4.772,
+    4.99
+   ],
+   "passed": 0
+  },
+  "pick, whole song": {
+   "distance": 3.716,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.642,
+     "kept_mean": 0.145,
+     "z": 3.52,
+     "share_of_squared_distance": 0.76
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.832,
+     "kept_mean": 0.414,
+     "z": 2.32,
+     "share_of_squared_distance": 0.103
+    },
+    "distinct rhythms over bars": {
+     "value": 0.168,
+     "kept_mean": 0.586,
+     "z": -2.32,
+     "share_of_squared_distance": 0.103
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": -0.002
+    },
+    "moves by leap": {
+     "value": 0.13,
+     "kept_mean": 0.121,
+     "z": 0.12,
+     "share_of_squared_distance": 0.0
+    },
+    "moves by step": {
+     "value": 0.377,
+     "kept_mean": 0.487,
+     "z": -0.7,
+     "share_of_squared_distance": 0.001
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.252,
+     "kept_mean": 0.235,
+     "z": 0.5,
+     "share_of_squared_distance": 0.009
+    },
+    "onsets on the beat": {
+     "value": 0.44,
+     "kept_mean": 0.428,
+     "z": 0.21,
+     "share_of_squared_distance": -0.007
+    },
+    "repeated notes": {
+     "value": 0.299,
+     "kept_mean": 0.227,
+     "z": 0.55,
+     "share_of_squared_distance": 0.003
+    },
+    "turns of direction": {
+     "value": 0.323,
+     "kept_mean": 0.391,
+     "z": -0.63,
+     "share_of_squared_distance": 0.031
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.76,
+   "bars on a rhythm already sung": 0.103
+  },
+  "their share together": 0.863,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 1.731,
+    "bars": 17,
+    "figure_again": 0.294,
+    "rhythm_again": 0.471,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 3.434,
+    "bars": 10,
+    "figure_again": 0.4,
+    "rhythm_again": 0.7,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 1.831,
+    "bars": 17,
+    "figure_again": 0.294,
+    "rhythm_again": 0.471,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 3.434,
+    "bars": 10,
+    "figure_again": 0.4,
+    "rhythm_again": 0.7,
+    "inside": true
+   },
+   "Verse 3": {
+    "distance": 1.772,
+    "bars": 16,
+    "figure_again": 0.25,
+    "rhythm_again": 0.5,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 2.817,
+    "bars": 17,
+    "figure_again": 0.235,
+    "rhythm_again": 0.588,
+    "inside": true
+   },
+   "Chorus 3": {
+    "distance": 3.198,
+    "bars": 12,
+    "figure_again": 0.417,
+    "rhythm_again": 0.667,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.817,
+  "by section: inside the gate": "7 of 7",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 1.595,
+   "figure_again": 0.308,
+   "rhythm_again": 0.538
+  },
+  "sung bars in the song": 95
+ },
+ "69": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 3.563,
+   "old_pick": 3.478,
+   "builds_quartiles": [
+    4.092,
+    4.328,
+    4.626
+   ],
+   "passed": 10
+  },
+  "pick, whole song": {
+   "distance": 3.563,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.604,
+     "kept_mean": 0.145,
+     "z": 3.25,
+     "share_of_squared_distance": 0.673
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.844,
+     "kept_mean": 0.414,
+     "z": 2.38,
+     "share_of_squared_distance": 0.12
+    },
+    "distinct rhythms over bars": {
+     "value": 0.156,
+     "kept_mean": 0.586,
+     "z": -2.38,
+     "share_of_squared_distance": 0.12
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": -0.006
+    },
+    "moves by leap": {
+     "value": 0.113,
+     "kept_mean": 0.121,
+     "z": -0.11,
+     "share_of_squared_distance": 0.002
+    },
+    "moves by step": {
+     "value": 0.351,
+     "kept_mean": 0.487,
+     "z": -0.86,
+     "share_of_squared_distance": 0.015
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.26,
+     "kept_mean": 0.235,
+     "z": 0.73,
+     "share_of_squared_distance": -0.001
+    },
+    "onsets on the beat": {
+     "value": 0.483,
+     "kept_mean": 0.428,
+     "z": 0.93,
+     "share_of_squared_distance": 0.029
+    },
+    "repeated notes": {
+     "value": 0.325,
+     "kept_mean": 0.227,
+     "z": 0.74,
+     "share_of_squared_distance": 0.013
+    },
+    "turns of direction": {
+     "value": 0.315,
+     "kept_mean": 0.391,
+     "z": -0.71,
+     "share_of_squared_distance": 0.035
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.673,
+   "bars on a rhythm already sung": 0.12
+  },
+  "their share together": 0.793,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 2.141,
+    "bars": 17,
+    "figure_again": 0.294,
+    "rhythm_again": 0.529,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 3.567,
+    "bars": 11,
+    "figure_again": 0.364,
+    "rhythm_again": 0.636,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 2.264,
+    "bars": 17,
+    "figure_again": 0.353,
+    "rhythm_again": 0.588,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 4.229,
+    "bars": 11,
+    "figure_again": 0.364,
+    "rhythm_again": 0.545,
+    "inside": false
+   },
+   "Verse 3": {
+    "distance": 2.439,
+    "bars": 16,
+    "figure_again": 0.375,
+    "rhythm_again": 0.562,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 2.751,
+    "bars": 16,
+    "figure_again": 0.188,
+    "rhythm_again": 0.75,
+    "inside": true
+   },
+   "Final chorus": {
+    "distance": 4.255,
+    "bars": 10,
+    "figure_again": 0.4,
+    "rhythm_again": 0.4,
+    "inside": false
+   }
+  },
+  "by section: median distance": 2.751,
+  "by section: inside the gate": "5 of 7",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 2.097,
+   "figure_again": 0.333,
+   "rhythm_again": 0.63
+  },
+  "sung bars in the song": 96
+ },
+ "52": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 3.307,
+   "old_pick": 3.065,
+   "builds_quartiles": [
+    3.578,
+    3.751,
+    3.937
+   ],
+   "passed": 195
+  },
+  "pick, whole song": {
+   "distance": 3.249,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.548,
+     "kept_mean": 0.145,
+     "z": 2.85,
+     "share_of_squared_distance": 0.612
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.798,
+     "kept_mean": 0.414,
+     "z": 2.13,
+     "share_of_squared_distance": 0.122
+    },
+    "distinct rhythms over bars": {
+     "value": 0.202,
+     "kept_mean": 0.586,
+     "z": -2.13,
+     "share_of_squared_distance": 0.122
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": -0.005
+    },
+    "moves by leap": {
+     "value": 0.081,
+     "kept_mean": 0.121,
+     "z": -0.56,
+     "share_of_squared_distance": 0.047
+    },
+    "moves by step": {
+     "value": 0.409,
+     "kept_mean": 0.487,
+     "z": -0.49,
+     "share_of_squared_distance": 0.0
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.257,
+     "kept_mean": 0.235,
+     "z": 0.64,
+     "share_of_squared_distance": -0.003
+    },
+    "onsets on the beat": {
+     "value": 0.481,
+     "kept_mean": 0.428,
+     "z": 0.89,
+     "share_of_squared_distance": 0.039
+    },
+    "repeated notes": {
+     "value": 0.315,
+     "kept_mean": 0.227,
+     "z": 0.67,
+     "share_of_squared_distance": 0.043
+    },
+    "turns of direction": {
+     "value": 0.427,
+     "kept_mean": 0.391,
+     "z": 0.34,
+     "share_of_squared_distance": 0.023
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.612,
+   "bars on a rhythm already sung": 0.122
+  },
+  "their share together": 0.734,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 1.727,
+    "bars": 13,
+    "figure_again": 0.0,
+    "rhythm_again": 0.385,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 2.691,
+    "bars": 13,
+    "figure_again": 0.077,
+    "rhythm_again": 0.385,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 2.162,
+    "bars": 13,
+    "figure_again": 0.0,
+    "rhythm_again": 0.231,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 2.628,
+    "bars": 13,
+    "figure_again": 0.077,
+    "rhythm_again": 0.385,
+    "inside": true
+   },
+   "Verse 3": {
+    "distance": 1.896,
+    "bars": 13,
+    "figure_again": 0.0,
+    "rhythm_again": 0.308,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 1.912,
+    "bars": 12,
+    "figure_again": 0.167,
+    "rhythm_again": 0.417,
+    "inside": true
+   },
+   "Verse 4": {
+    "distance": 1.667,
+    "bars": 12,
+    "figure_again": 0.083,
+    "rhythm_again": 0.417,
+    "inside": true
+   },
+   "Last Chorus": {
+    "distance": 2.131,
+    "bars": 15,
+    "figure_again": 0.133,
+    "rhythm_again": 0.467,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.021,
+  "by section: inside the gate": "8 of 8",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 2.086,
+   "figure_again": 0.038,
+   "rhythm_again": 0.462
+  },
+  "sung bars in the song": 104
+ },
+ "61": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 2.738,
+   "old_pick": 1.847,
+   "builds_quartiles": [
+    2.586,
+    2.808,
+    3.091
+   ],
+   "passed": 370
+  },
+  "pick, whole song": {
+   "distance": 2.738,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.471,
+     "kept_mean": 0.145,
+     "z": 2.3,
+     "share_of_squared_distance": 0.598
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.706,
+     "kept_mean": 0.414,
+     "z": 1.62,
+     "share_of_squared_distance": 0.085
+    },
+    "distinct rhythms over bars": {
+     "value": 0.294,
+     "kept_mean": 0.586,
+     "z": -1.62,
+     "share_of_squared_distance": 0.085
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": 0.007
+    },
+    "moves by leap": {
+     "value": 0.091,
+     "kept_mean": 0.121,
+     "z": -0.43,
+     "share_of_squared_distance": 0.032
+    },
+    "moves by step": {
+     "value": 0.502,
+     "kept_mean": 0.487,
+     "z": 0.09,
+     "share_of_squared_distance": 0.009
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.261,
+     "kept_mean": 0.235,
+     "z": 0.76,
+     "share_of_squared_distance": 0.035
+    },
+    "onsets on the beat": {
+     "value": 0.471,
+     "kept_mean": 0.428,
+     "z": 0.73,
+     "share_of_squared_distance": 0.023
+    },
+    "repeated notes": {
+     "value": 0.285,
+     "kept_mean": 0.227,
+     "z": 0.44,
+     "share_of_squared_distance": 0.047
+    },
+    "turns of direction": {
+     "value": 0.459,
+     "kept_mean": 0.391,
+     "z": 0.64,
+     "share_of_squared_distance": 0.08
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.598,
+   "bars on a rhythm already sung": 0.085
+  },
+  "their share together": 0.683,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 2.013,
+    "bars": 14,
+    "figure_again": 0.143,
+    "rhythm_again": 0.429,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 2.051,
+    "bars": 17,
+    "figure_again": 0.235,
+    "rhythm_again": 0.353,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 2.013,
+    "bars": 13,
+    "figure_again": 0.154,
+    "rhythm_again": 0.462,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 2.68,
+    "bars": 14,
+    "figure_again": 0.429,
+    "rhythm_again": 0.5,
+    "inside": true
+   },
+   "Verse 3": {
+    "distance": 2.777,
+    "bars": 10,
+    "figure_again": 0.1,
+    "rhythm_again": 0.2,
+    "inside": true
+   },
+   "Last Chorus": {
+    "distance": 2.788,
+    "bars": 17,
+    "figure_again": 0.176,
+    "rhythm_again": 0.294,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.365,
+  "by section: inside the gate": "6 of 6",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 1.676,
+   "figure_again": 0.226,
+   "rhythm_again": 0.484
+  },
+  "sung bars in the song": 85
+ },
+ "50": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 3.333,
+   "old_pick": 2.672,
+   "builds_quartiles": [
+    3.366,
+    3.559,
+    3.764
+   ],
+   "passed": 299
+  },
+  "pick, whole song": {
+   "distance": 3.205,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.571,
+     "kept_mean": 0.145,
+     "z": 3.02,
+     "share_of_squared_distance": 0.783
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.758,
+     "kept_mean": 0.414,
+     "z": 1.91,
+     "share_of_squared_distance": 0.063
+    },
+    "distinct rhythms over bars": {
+     "value": 0.242,
+     "kept_mean": 0.586,
+     "z": -1.91,
+     "share_of_squared_distance": 0.063
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": 0.01
+    },
+    "moves by leap": {
+     "value": 0.156,
+     "kept_mean": 0.121,
+     "z": 0.5,
+     "share_of_squared_distance": 0.014
+    },
+    "moves by step": {
+     "value": 0.419,
+     "kept_mean": 0.487,
+     "z": -0.43,
+     "share_of_squared_distance": -0.01
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.256,
+     "kept_mean": 0.235,
+     "z": 0.61,
+     "share_of_squared_distance": -0.006
+    },
+    "onsets on the beat": {
+     "value": 0.476,
+     "kept_mean": 0.428,
+     "z": 0.83,
+     "share_of_squared_distance": 0.039
+    },
+    "repeated notes": {
+     "value": 0.257,
+     "kept_mean": 0.227,
+     "z": 0.22,
+     "share_of_squared_distance": 0.005
+    },
+    "turns of direction": {
+     "value": 0.458,
+     "kept_mean": 0.391,
+     "z": 0.63,
+     "share_of_squared_distance": 0.039
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.783,
+   "bars on a rhythm already sung": 0.063
+  },
+  "their share together": 0.846,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 3.201,
+    "bars": 15,
+    "figure_again": 0.467,
+    "rhythm_again": 0.733,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 2.073,
+    "bars": 17,
+    "figure_again": 0.0,
+    "rhythm_again": 0.294,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 2.22,
+    "bars": 16,
+    "figure_again": 0.312,
+    "rhythm_again": 0.562,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 2.122,
+    "bars": 17,
+    "figure_again": 0.0,
+    "rhythm_again": 0.294,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 5.41,
+    "bars": 9,
+    "figure_again": 0.111,
+    "rhythm_again": 0.556,
+    "inside": false
+   },
+   "Last Chorus": {
+    "distance": 2.122,
+    "bars": 17,
+    "figure_again": 0.0,
+    "rhythm_again": 0.294,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.171,
+  "by section: inside the gate": "5 of 6",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 1.405,
+   "figure_again": 0.219,
+   "rhythm_again": 0.562
+  },
+  "sung bars in the song": 91
+ },
+ "49": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 3.024,
+   "old_pick": 2.57,
+   "builds_quartiles": [
+    3.217,
+    3.411,
+    3.657
+   ],
+   "passed": 310
+  },
+  "pick, whole song": {
+   "distance": 2.959,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.505,
+     "kept_mean": 0.145,
+     "z": 2.55,
+     "share_of_squared_distance": 0.548
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.789,
+     "kept_mean": 0.414,
+     "z": 2.08,
+     "share_of_squared_distance": 0.18
+    },
+    "distinct rhythms over bars": {
+     "value": 0.211,
+     "kept_mean": 0.586,
+     "z": -2.08,
+     "share_of_squared_distance": 0.18
+    },
+    "longest run of one pitch": {
+     "value": 3.0,
+     "kept_mean": 3.436,
+     "z": -0.29,
+     "share_of_squared_distance": 0.029
+    },
+    "moves by leap": {
+     "value": 0.102,
+     "kept_mean": 0.121,
+     "z": -0.27,
+     "share_of_squared_distance": 0.017
+    },
+    "moves by step": {
+     "value": 0.423,
+     "kept_mean": 0.487,
+     "z": -0.4,
+     "share_of_squared_distance": 0.002
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.252,
+     "kept_mean": 0.235,
+     "z": 0.5,
+     "share_of_squared_distance": -0.006
+    },
+    "onsets on the beat": {
+     "value": 0.468,
+     "kept_mean": 0.428,
+     "z": 0.68,
+     "share_of_squared_distance": 0.014
+    },
+    "repeated notes": {
+     "value": 0.284,
+     "kept_mean": 0.227,
+     "z": 0.43,
+     "share_of_squared_distance": 0.033
+    },
+    "turns of direction": {
+     "value": 0.403,
+     "kept_mean": 0.391,
+     "z": 0.11,
+     "share_of_squared_distance": 0.004
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.548,
+   "bars on a rhythm already sung": 0.18
+  },
+  "their share together": 0.728,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 2.151,
+    "bars": 17,
+    "figure_again": 0.059,
+    "rhythm_again": 0.471,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 2.553,
+    "bars": 17,
+    "figure_again": 0.118,
+    "rhythm_again": 0.471,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 2.488,
+    "bars": 17,
+    "figure_again": 0.059,
+    "rhythm_again": 0.529,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 2.367,
+    "bars": 17,
+    "figure_again": 0.118,
+    "rhythm_again": 0.471,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 3.293,
+    "bars": 13,
+    "figure_again": 0.385,
+    "rhythm_again": 0.462,
+    "inside": true
+   },
+   "Last Chorus": {
+    "distance": 2.931,
+    "bars": 17,
+    "figure_again": 0.059,
+    "rhythm_again": 0.412,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.521,
+  "by section: inside the gate": "6 of 6",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 1.519,
+   "figure_again": 0.091,
+   "rhythm_again": 0.515
+  },
+  "sung bars in the song": 95
+ },
+ "58": {
+  "gate": 3.574,
+  "recorded": {
+   "pick": 2.897,
+   "old_pick": 3.089,
+   "builds_quartiles": [
+    3.635,
+    3.864,
+    4.063
+   ],
+   "passed": 168
+  },
+  "pick, whole song": {
+   "distance": 2.729,
+   "by_reading": {
+    "bars on a figure already sung": {
+     "value": 0.459,
+     "kept_mean": 0.145,
+     "z": 2.22,
+     "share_of_squared_distance": 0.507
+    },
+    "bars on a rhythm already sung": {
+     "value": 0.743,
+     "kept_mean": 0.414,
+     "z": 1.83,
+     "share_of_squared_distance": 0.149
+    },
+    "distinct rhythms over bars": {
+     "value": 0.257,
+     "kept_mean": 0.586,
+     "z": -1.83,
+     "share_of_squared_distance": 0.149
+    },
+    "longest run of one pitch": {
+     "value": 4.0,
+     "kept_mean": 3.436,
+     "z": 0.38,
+     "share_of_squared_distance": 0.004
+    },
+    "moves by leap": {
+     "value": 0.069,
+     "kept_mean": 0.121,
+     "z": -0.72,
+     "share_of_squared_distance": 0.073
+    },
+    "moves by step": {
+     "value": 0.496,
+     "kept_mean": 0.487,
+     "z": 0.06,
+     "share_of_squared_distance": 0.004
+    },
+    "onsets on the bar's first beat": {
+     "value": 0.25,
+     "kept_mean": 0.235,
+     "z": 0.44,
+     "share_of_squared_distance": -0.021
+    },
+    "onsets on the beat": {
+     "value": 0.485,
+     "kept_mean": 0.428,
+     "z": 0.97,
+     "share_of_squared_distance": 0.106
+    },
+    "repeated notes": {
+     "value": 0.288,
+     "kept_mean": 0.227,
+     "z": 0.46,
+     "share_of_squared_distance": 0.03
+    },
+    "turns of direction": {
+     "value": 0.385,
+     "kept_mean": 0.391,
+     "z": -0.06,
+     "share_of_squared_distance": -0.001
+    }
+   }
+  },
+  "two readings carrying most": {
+   "bars on a figure already sung": 0.507,
+   "bars on a rhythm already sung": 0.149
+  },
+  "their share together": 0.656,
+  "pick, one section at a time": {
+   "Verse 1": {
+    "distance": 1.991,
+    "bars": 16,
+    "figure_again": 0.125,
+    "rhythm_again": 0.438,
+    "inside": true
+   },
+   "Chorus 1": {
+    "distance": 3.059,
+    "bars": 15,
+    "figure_again": 0.267,
+    "rhythm_again": 0.533,
+    "inside": true
+   },
+   "Verse 2": {
+    "distance": 1.959,
+    "bars": 15,
+    "figure_again": 0.133,
+    "rhythm_again": 0.333,
+    "inside": true
+   },
+   "Chorus 2": {
+    "distance": 2.912,
+    "bars": 15,
+    "figure_again": 0.133,
+    "rhythm_again": 0.533,
+    "inside": true
+   },
+   "Bridge": {
+    "distance": 3.799,
+    "bars": 17,
+    "figure_again": 0.235,
+    "rhythm_again": 0.471,
+    "inside": false
+   },
+   "Verse 3": {
+    "distance": 1.896,
+    "bars": 15,
+    "figure_again": 0.133,
+    "rhythm_again": 0.4,
+    "inside": true
+   },
+   "Last Chorus": {
+    "distance": 3.057,
+    "bars": 17,
+    "figure_again": 0.294,
+    "rhythm_again": 0.529,
+    "inside": true
+   }
+  },
+  "by section: median distance": 2.912,
+  "by section: inside the gate": "6 of 7",
+  "pick, first verse and first chorus only": {
+   "sections": [
+    "Verse 1",
+    "Chorus 1"
+   ],
+   "distance": 1.998,
+   "figure_again": 0.194,
+   "rhythm_again": 0.581
+  },
+  "sung bars in the song": 109
+ },
+ "kept 6/8 folk tunes (Essen, 907)": {
+  "figure_again_quartiles": [
+   0.0,
+   0.111,
+   0.235,
+   0.333
+  ],
+  "rhythm_again_quartiles": [
+   0.286,
+   0.444,
+   0.538,
+   0.647
+  ]
+ }
+}
