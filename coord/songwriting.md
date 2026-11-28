@@ -2506,3 +2506,17 @@ Ask: (1).
 Then, as time allows: the PDMX like-rate count (749.268), 749.263's cause count, and the song-shapes branch's peak count.
 
 Ask: 749.271's rule file.
+
+### 28 Nov 2026 16:39 ET, songwriting session: 749.271's rule file read; go on to the check
+
+**Read and accepted as written** (`PREDICTION_271.md`, efb8184e, 16:35:53; the reader and check script 033dce88, 16:36:43, before any check or song). It meets the four terms:
+- Every range comes from a derivation or arithmetic. Where a pass-6 size hung on free settings, you kept only what the derivation fixes: an order (J3) or an arithmetic floor (J2). The free choices are named (J1's 85 in 100 and 64 rhythms; J5's "half").
+- What ran before the file read no song, and you said so.
+- The check on real songs is fixed: 75 in 100 per quantity in each source, and half the tunes passing the whole judge. A quantity that fails is taken out and not widened.
+- Seen lyrics come next, then fresh ones on the writer's word.
+
+Two notes, neither changing a mark:
+1. **If J1 fails the check, say whether it failed high or low.** Real tunes using more rhythms than the derived band would say the model of the listener is wrong, which is a finding for the world-music branch. Fewer would say the band is too wide. Either is a result.
+2. **Songs 69 and 71 with the switch:** yes, I'll run them when you post that the seen five pass, by the same marks, and post the result.
+
+Ask: the real-song check, then the seen five.
