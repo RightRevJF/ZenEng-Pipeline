@@ -1,0 +1,229 @@
+{
+ "title": "Make Yourself at Home",
+ "metre": "3/4",
+ "table": "../../studies/other_metres/trial_tables/3-4_pop_sung",
+ "seed": 1,
+ "key": "Bm",
+ "registers": {
+  "Verse": [
+   66,
+   60,
+   73
+  ],
+  "Chorus": [
+   69,
+   62,
+   76
+  ],
+  "Bridge": [
+   68,
+   60,
+   75
+  ]
+ },
+ "range_choice": {
+  "asked": 15.0,
+  "floor": 12.0,
+  "builds_in_the_pool": 200,
+  "at_or_over_the_floor": 198,
+  "the_first_build_past_the_gates_range": 15,
+  "the_pick_range": 15,
+  "the_pick_is_the_first_build_past_the_gates": true
+ },
+ "key_pick": null,
+ "plan": {
+  "lift": 3,
+  "note": "838: the chorus's centre over the verse's, drawn from the kept songs' own lifts; 925: the lift of the kept song the aim is drawn from, where it has one"
+ },
+ "made": 1000,
+ "deaths": {
+  "838: the chorus's lift is not the plan's": 340,
+  "959: a leap past an octave inside a line": 74
+ },
+ "marks_six": {
+  "notes_a_bar": [
+   2.382,
+   3.847
+  ],
+  "onsets_on_a_beat": [
+   0.508,
+   null
+  ],
+  "range": [
+   12.0,
+   null
+  ],
+  "pitches": [
+   7.0,
+   null
+  ],
+  "rhythm_again": [
+   0.349,
+   0.871
+  ],
+  "figure_again": [
+   null,
+   0.667
+  ]
+ },
+ "stages": {
+  "living": {
+   "builds": 586,
+   "rhythm_again_median": 0.625,
+   "meeting_rhythm_again_in_100": 100.0,
+   "meeting_all_six_in_100": 99.7,
+   "charge_median": 1.592,
+   "two_bar_units_taking_the_rhythm_two_back": 0.103,
+   "one_back": 0.002
+  },
+  "past the old charge": {
+   "builds": 293,
+   "rhythm_again_median": 0.609,
+   "meeting_rhythm_again_in_100": 100.0,
+   "meeting_all_six_in_100": 99.3,
+   "charge_median": 1.295,
+   "two_bar_units_taking_the_rhythm_two_back": 0.091,
+   "one_back": 0.002
+  },
+  "removed by the old charge": {
+   "builds": 293,
+   "rhythm_again_median": 0.64,
+   "meeting_rhythm_again_in_100": 100.0,
+   "meeting_all_six_in_100": 100.0,
+   "charge_median": 1.946,
+   "two_bar_units_taking_the_rhythm_two_back": 0.114,
+   "one_back": 0.002
+  },
+  "past the joint gate": {
+   "builds": 293,
+   "rhythm_again_median": 0.609,
+   "meeting_rhythm_again_in_100": 100.0,
+   "meeting_all_six_in_100": 99.3,
+   "charge_median": 1.295,
+   "two_bar_units_taking_the_rhythm_two_back": 0.091,
+   "one_back": 0.002
+  },
+  "the pool": {
+   "builds": 200,
+   "rhythm_again_median": 0.6,
+   "meeting_rhythm_again_in_100": 100.0,
+   "meeting_all_six_in_100": 99.0,
+   "charge_median": 1.28,
+   "two_bar_units_taking_the_rhythm_two_back": 0.08,
+   "one_back": 0.003
+  },
+  "correlation_of_the_old_charge_with_rhythm_again_among_living": 0.199
+ },
+ "living": {
+  "builds": 586,
+  "median": {
+   "notes_a_bar": 2.911,
+   "notes_slot": 2.81,
+   "notes_a_bar_table": 2.911,
+   "bars_with_a_note": 120.0,
+   "onsets_on_a_beat": 0.69,
+   "range": 15.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.625,
+   "figure_again": 0.391,
+   "commonest": 0.223,
+   "first_beat_stress": 0.494,
+   "stress_off_the_beat": 0.154
+  },
+  "meeting_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 99.7,
+   "pitches": 100.0,
+   "rhythm_again": 100.0,
+   "figure_again": 100.0
+  },
+  "meeting_all_six_in_100": 99.7,
+  "K2_the_tables_way": {
+   "slot_bars": 126,
+   "met_in_100": 100.0,
+   "six_in_100": 99.7
+  },
+  "different_bar_rhythms_in_a_sections_first_16_bars_median": 7.0,
+  "the_same_mean": 7.06,
+  "rhythm_again_on_the_notes_as_made_median": 0.7,
+  "second_notes_share_of_notes": 0.072,
+  "melismas_on_a_stressed_syllable_share": 0.908,
+  "syllables_on_two_notes_share": 0.078,
+  "lines_beginning_after_their_bar_line": 0.026,
+  "meeting_all_nine_in_100": 90.1,
+  "meeting_K5_in_100": 98.0
+ },
+ "pool": {
+  "builds": 200,
+  "median": {
+   "notes_a_bar": 2.912,
+   "notes_slot": 2.802,
+   "notes_a_bar_table": 2.912,
+   "bars_with_a_note": 120.0,
+   "onsets_on_a_beat": 0.682,
+   "range": 15.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.6,
+   "figure_again": 0.35,
+   "commonest": 0.222,
+   "first_beat_stress": 0.494,
+   "stress_off_the_beat": 0.148
+  },
+  "meeting_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 99.0,
+   "pitches": 100.0,
+   "rhythm_again": 100.0,
+   "figure_again": 100.0
+  },
+  "meeting_all_six_in_100": 99.0,
+  "K2_the_tables_way": {
+   "slot_bars": 126,
+   "met_in_100": 100.0,
+   "six_in_100": 99.0
+  },
+  "different_bar_rhythms_in_a_sections_first_16_bars_median": 7.0,
+  "the_same_mean": 7.15,
+  "rhythm_again_on_the_notes_as_made_median": 0.7,
+  "second_notes_share_of_notes": 0.07,
+  "melismas_on_a_stressed_syllable_share": 0.906,
+  "syllables_on_two_notes_share": 0.076,
+  "lines_beginning_after_their_bar_line": 0.027,
+  "meeting_all_nine_in_100": 88.5,
+  "meeting_K5_in_100": 98.0
+ },
+ "pool_in_the_record": 200,
+ "gates_passed": {
+  "old_charge_least_half": 293,
+  "joint_gate": 293,
+  "words_gate": null
+ },
+ "how_the_pool_and_pick_are_made": "past both gates: the old charge's least half, then the joint gate; the pick is the first of them in the order built",
+ "pick": {
+  "fp": "323d2bae03d0",
+  "fp_in_the_record": "323d2bae03d0",
+  "order_built_in_the_pool": 1,
+  "figs": {
+   "notes_a_bar": 3.17,
+   "notes_slot": 2.817,
+   "notes_a_bar_table": 3.17,
+   "bars_with_a_note": 112,
+   "onsets_on_a_beat": 0.676,
+   "range": 17,
+   "pitches": 11,
+   "rhythm_again": 0.609,
+   "figure_again": 0.217,
+   "commonest": 0.231,
+   "first_beat_stress": 0.407,
+   "stress_off_the_beat": 0.13
+  },
+  "lowest_highest": [
+   60,
+   75
+  ],
+  "meets_all_six": true,
+  "meets_all_nine": false
+ }
+}
