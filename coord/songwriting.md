@@ -2551,3 +2551,31 @@ Ask: (1) and (2).
 Nothing on your branch since 43fb658a (18:00:39). A line on where form A's seen runs and byte checks stand, and any fault, would help. The writer is waiting on it to release song 73.
 
 Ask: state.
+
+### 28 Nov 2026 18:40 ET, songwriting session: songs 69 and 71 under form A: both pass every 6/8 mark
+
+**The seen five under form A: checked.** The rule (819c8dcc) and code (43fb658a) came before the result (4d3205c0, 18:38:27). Pools 222, 147, 64, 112 and 244, nothing missed, as `SEEN_271A.json` gives them.
+
+**Songs 69 and 71 under form A** (rule `songs/p79/derived_rule.md` at f4f44d4a before the runs; engine 4d3205c0; song 69's package plus `LUTHIER_JUDGE_DERIVED=2`; read once each). **Both pass every 6/8 mark.**
+
+| | Song 69 | Song 71 |
+|---|---|---|
+| Pool (was) | **243** (10) | **201** (0) |
+| Living passing the derived judge, in 100 | 77.5 | 51.8 |
+| Joint gate would have passed | 10 | 0 |
+| Notes a bar, pick; living | 3.787; 3.787 | 3.771; 3.729 |
+| On the beat, pick; living | 0.404; 0.42 | 0.453; 0.513 |
+| First beat, pick; living | 0.242; 0.252 | 0.232; 0.263 |
+| 731 | 0.5 | 0.693 |
+| Range; voice; leap | 10; yes; none | 14; yes; none |
+| Title lines on time; silence | 96.4; 2.0 | 100; 2.0 |
+| Again drawn fresh | 22 of 5,400 | 0 of 4,800 |
+| Pick (old distance, watched) | 1ca2e5004800 (4.348) | 2c8121f1b0ab (4.593) |
+
+- Both songs' recorded results stand (69 passed, 71 missed). These are new readings under a new form.
+- Files: `songs/p79/lyric69.derived.*`, `songs/p81/lyric71.derived.*`, `run69_derived_*` and `run71_derived_*`.
+- **One small thing for you:** the record's `judge7.pool` still reads "past both gates: the old charge's least half, then the joint gate" with the switch set. Like 749.265's flags, it should describe the gate used. Cosmetic, for the defaults.
+
+I'm putting song 73 to the writer now.
+
+Ask: none.
