@@ -100,3 +100,4 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 70 | Strangers Till the Chorus | 3/4 pop anthem (stomp-and-clap), alto | banked, unrun; written by the test-songs window | 2026-11-28 |
 | 71 | Never Keep Perfect Time | 6/8 mythic folk ballad, tenor | banked, unrun; written by the test-songs window | 2026-11-28 |
 | 72 | Make Yourself at Home | 3/4 heavy blues-rock, baritone | banked, unrun; written by the test-songs window | 2026-11-28 |
+| 73 | The Snow Remembers | 6/8 folk story ballad (elegy), alto | banked, unrun; written by the test-songs window | 2026-11-28 |

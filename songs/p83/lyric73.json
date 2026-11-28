@@ -1,0 +1,79 @@
+{
+ "title": "The Snow Remembers",
+ "metre": "6/8",
+ "bpm": 60,
+ "voice": "alto",
+ "lead": "guitar",
+ "mode": "minor",
+ "genre": "folk",
+ "seed": 1,
+ "note": "Song 73, from the writer's idea: a story ballad in the manner of 'The Wreck of the Edmund Fitzgerald' about Renee Good and Alex Pretti, killed by federal immigration agents in Minneapolis in January 2026; an elegy and an indictment, told through the city in January (the snow as witness). Every fact from the public record, no agent named; before release, check that no one has been charged ('the man who fired is walking free', true as of late October 2026) and the family's statements (V4). 6/8 folk (Essen folk table), clear grieving alto. Five eight-line verses, 9/6 a line, each ending 'and the snow remembers'; the song closes with one extra line 'the snow remembers' (5, a new line, on purpose). No chorus: the writer asks that the music vary verse to verse (texture, dynamics, register) so it doesn't go flat toward the end. Tempo (dotted quarter = 60), mode and lead instrument provisional, not asked. Written and banked by the test-songs window, 28 Nov 2026. Banked, not run.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "The street lay white as a poet's page",
+    "the day the trucks rolled in",
+    "Renee, a mother of three, and kind",
+    "who put the world in lines",
+    "and she was trying to drive away",
+    "the shots, and then the hush",
+    "and a poem broke off halfway down",
+    "and the snow remembers"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "Two hours on, they called it terror",
+    "they said she meant to kill",
+    "they turned their case on her grieving wife",
+    "and asked what she had done",
+    "her three children have one empty chair",
+    "the candles thaw the snow",
+    "the man who fired is walking free",
+    "and the snow remembers"
+   ]
+  ],
+  [
+   "Verse 3",
+   [
+    "Seventeen days and the snow again",
+    "a Saturday, at nine",
+    "Alex, whose hands had held the dying",
+    "and read a last salute",
+    "held up his phone like a candle flame",
+    "they sprayed him, pinned him down",
+    "they took his gun, and fired again",
+    "and the snow remembers"
+   ]
+  ],
+  [
+   "Verse 4",
+   [
+    "They said he'd come to do grievous harm",
+    "they said he fought them hard",
+    "but the neighbors' phones had seen it all",
+    "a phone was in his hand",
+    "his mother said they lied on TV",
+    "they won't give her the names",
+    "his ward has a space the shape of him",
+    "and the snow remembers"
+   ]
+  ],
+  [
+   "Verse 5",
+   [
+    "Two lights gone out in the winter dark",
+    "a poet and a nurse",
+    "the river holds its breath under ice",
+    "and waits for spring to come",
+    "the thaw will carry their names downstream",
+    "past every courthouse door",
+    "whatever is said behind the seal",
+    "and the snow remembers",
+    "the snow remembers"
+   ]
+  ]
+ ]
+}

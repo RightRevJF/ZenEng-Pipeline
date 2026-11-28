@@ -1,0 +1,57 @@
+Verse 1        9 syl 2.25/s fr  4.93 | The street lay white as a poet's page
+Verse 1        6 syl 1.50/s fr  3.42 | the day the trucks rolled in   <- held vowel reduced (IH0 in 'in')
+Verse 1        9 syl 2.25/s fr  4.12 | Renee, a mother of three, and kind
+Verse 1        6 syl 1.50/s fr  3.28 | who put the world in lines
+Verse 1        9 syl 2.25/s fr  4.38 | and she was trying to drive away
+Verse 1        6 syl 1.50/s fr  3.42 | the shots, and then the hush
+Verse 1        9 syl 2.25/s fr  4.53 | and a poem broke off halfway down
+Verse 1        6 syl 1.50/s fr  3.02 | and the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+Verse 2        9 syl 2.25/s fr  4.15 | Two hours on, they called it terror   <- held vowel reduced (ER0 in 'terror')
+Verse 2        6 syl 1.50/s fr  3.33 | they said she meant to kill   <- held vowel close (IH in 'kill')
+Verse 2        9 syl 2.25/s fr  4.90 | they turned their case on her grieving wife
+Verse 2        6 syl 1.50/s fr  3.82 | and asked what she had done   <- cluster 4 at 'asked what'
+Verse 2        9 syl 2.25/s fr  4.85 | her three children have one empty chair
+Verse 2        6 syl 1.50/s fr  3.17 | the candles thaw the snow
+Verse 2        9 syl 2.25/s fr  4.12 | the man who fired is walking free   <- held vowel close (IY in 'free')
+Verse 2        6 syl 1.50/s fr  3.02 | and the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+Verse 3        9 syl 2.25/s fr  4.62 | Seventeen days and the snow again
+Verse 3        6 syl 1.50/s fr  2.62 | a Saturday, at nine
+Verse 3        9 syl 2.25/s fr  5.30 | Alex, whose hands had held the dying   <- held vowel reduced (IH0 in 'dying'); cluster 4 at 'hands had'
+Verse 3        6 syl 1.50/s fr  3.25 | and read a last salute   <- held vowel close (UW in 'salute')
+Verse 3        9 syl 2.25/s fr  5.08 | held up his phone like a candle flame
+Verse 3        6 syl 1.50/s fr  3.95 | they sprayed him, pinned him down
+Verse 3        9 syl 2.25/s fr  4.75 | they took his gun, and fired again
+Verse 3        6 syl 1.50/s fr  3.02 | and the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+Verse 4        9 syl 2.25/s fr  5.20 | They said he'd come to do grievous harm
+Verse 4        6 syl 1.50/s fr  3.50 | they said he fought them hard
+Verse 4        9 syl 2.25/s fr  4.95 | but the neighbors' phones had seen it all
+Verse 4        6 syl 1.50/s fr  3.02 | a phone was in his hand
+Verse 4        9 syl 2.25/s fr  4.35 | his mother said they lied on TV   <- held vowel close (IY in 'tv')
+Verse 4        6 syl 1.50/s fr  3.28 | they won't give her the names
+Verse 4        9 syl 2.25/s fr  5.05 | his ward has a space the shape of him   <- held vowel close (IH in 'him')
+Verse 4        6 syl 1.50/s fr  3.02 | and the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+Verse 5        9 syl 2.25/s fr  4.95 | Two lights gone out in the winter dark
+Verse 5        6 syl 1.50/s fr  2.62 | a poet and a nurse   <- held vowel close (ER in 'nurse')
+Verse 5        9 syl 2.25/s fr  4.88 | the river holds its breath under ice   <- cluster 4 at 'its breath'
+Verse 5        6 syl 1.50/s fr  3.87 | and waits for spring to come   <- cluster 4 at 'for spring'
+Verse 5        9 syl 2.25/s fr  4.78 | the thaw will carry their names downstream   <- held vowel close (IY in 'downstream')
+Verse 5        6 syl 1.50/s fr  3.75 | past every courthouse door
+Verse 5        9 syl 2.25/s fr  4.60 | whatever is said behind the seal   <- held vowel close (IY in 'seal')
+Verse 5        6 syl 1.50/s fr  3.02 | and the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+Verse 5        5 syl 1.25/s fr  2.42 | the snow remembers   <- held vowel reduced (ER0 in 'remembers')
+lines 41 | syllables median 6 | range 5 - 9 | flagged 20
+hook row: 'The Snow Remembers' 5 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+252 words. Per 100 words (acclaimed hits; all hits):
+  I: 0.0  (7.6; 8.4)
+  you: 0.0  (4.5; 5.4)
+  I + you: 0.0  (12.9; 14.2)
+  named feelings: 0.0  (1.2; 1.5)
+  we: 0.0
+  sections with no I, you or we: Verse 1, Verse 2, Verse 3, Verse 4, Verse 5
+- "I" plus "you" is 0.0 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- Nobody is addressed. A "you" can warm a song for listeners, but it is no route to acclaim or covers: within an artist, critics' listed songs and the more covered songs both have a little less of it (studies/lyric_lines, studies/covers_lines).
+- No feeling is named. One plain feeling, stated late against the images, is allowed (acclaimed hits name about one in 100 words).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
