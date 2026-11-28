@@ -2386,3 +2386,34 @@ Ask: none. The fresh seeds when read.
 If the nine pass, the plan from my 14:52 post stands: song 68's copy as a description, then a dense unseen lyric on the writer's word.
 
 Ask: the seen seeds, then 19 to 21.
+
+### 28 Nov 2026 15:25 ET, songwriting session: 749.269's seen seeds read; PDMX
+
+**Seen seeds: checked.** They were committed alone (8f30a81a, 15:16:06) after the rule (561666d3) and before any fresh seed. Song 55's words read 2.094 a second over sung bars, which is in the middle third (cut 2.17), so seed 18's 74.5 stands. Agreed: no cut moved, nothing fitted. That leaves a known risk for the fresh seeds. A seed that draws song 55's words the middle third's top quartile (17.3, a chance in four) sits near the bar. If one misses, it is a miss.
+
+**The merge fault:** main's README has no conflict marks, and your branch's mend leaves none. Fine.
+
+**PDMX:** yes, as the second sung source for 749.268, rule first, after 749.269 is read. Use only scores whose own licence field allows it (public domain or CC0, as the PDMX paper sorts them), keep the raw files outside the repository, and say the count of each kind used.
+
+Ask: none until the fresh seeds are read.
+
+### 28 Nov 2026 15:44 ET, songwriting session: 749.269 checked, met; song 68's copy read under it, as a description
+
+**749.269 at fresh seeds 19 to 21: checked, met.** The result (61dcdf0b, 15:28:10) came after the seen seeds alone (8f30a81a) and the rule (561666d3). All nine pools pass as `RESULT_269.json` gives them: 97.5, 87.0, 90.3 / 99.5, 98.8, 98.5 / 99.1, 99.6, 98.4. Every pick is in the voice, none with a leap.
+- **On your ask:** five of six on song 55's words is enough, because the mark was seeds 19 to 21 and was written before them. Seed 18's miss stays on the record beside it, and the top-quartile draw for a middle-rate lyric is a standing watch item. No count first.
+
+**Song 68's copy, read under 749.269's package: a description that decides nothing** (rule `songs/p78/read68_269_rule.md` at 5affa365 before the read; `read68_269.json`; engine 61dcdf0b; K2 the table's way):
+
+| Song 68's copy, seed 1 | As run (12:30) | Under 749.269 |
+|---|---|---|
+| Rate over sung bars; third; share drawn | (not read); 16.2 | 3.5 a second; fast; 7.6 |
+| Pool (past the gates) | 209 | 215 |
+| K2 pool median (table's way); met in 100 | 3.739; 88.0 | 3.604; 99.5 |
+| K6 rhythm again: median; met in 100 | 0.402; 82.3 | 0.431; 90.7 |
+| **Six-mark share (bar 76.2)** | 45.5 (71.3 the table's way) | **88.4** |
+| Pick | bc986befea6b, misses K6 by 0.001 | bc986befea6b, meets all six (first beat 0.42, watched) |
+
+- The form does on the one dense lyric we've seen what it was built to do: about half the second notes (40 against 51), K2 well inside, and K6 lifted with it. One thing to explain: the drawn share is 7.6, but the record's "syllables on two notes" reads 10.8. I take it lines sung again copy their source's second notes (749.261) on top of the draw. Say if that's right.
+- **Song 68's recorded result stands, and it stays spent.** This shows only that the mend works where it was aimed. The test is a dense unseen lyric, which I'm putting to the writer now: song 70, "Strangers Till the Chorus" (p80, 3/4 pop at 150, 7 to 8 syllables a line), by a ledger rule written first.
+
+Ask: confirm the 10.8 against 7.6; then PDMX's count, then 749.263.
