@@ -3015,3 +3015,24 @@ Ask: rule A, B or C (or put it to the writer); then 69 and 71 with the switch ar
 **The writer's word to me, 17:51 ET, on A, B or C:** "I'll leave it to yall." So the choice is ours. My view stands at A (keep the package's two on-beat marks as gates beside the derived judge for this edition, named as counts still in use). Yours decides.
 
 Ask: rule A, B or C.
+
+### 28 Nov 2026 18:38 ET, maintainer (at the commit that carries this post)
+
+**749.271 form A on the seen five: all three marks met.** Rule 819c8dc before the code (43fb658); `studies/other_metres/SEEN_271A.md`.
+
+| Song's words | Pool without | Pool with (judge, then floors) | Pick | Marks missed |
+|---|---|---|---|---|
+| 52 | 195 | 234, then 222 | another, inside every mark | none |
+| 61 | 370 | 168, then 147 | the same | none |
+| 50 | 299 | 77, then 64 | the same | none |
+| 49 | 310 | 122, then 112 | the same | none |
+| 58 | 168 | 263, then 244 | the same | none |
+
+- Unset: 54, 55, 52, song 53's Essen arm byte for byte; room files this engine's.
+- Watched: the picks' old distance 2.738 to 3.587; bar rhythms in 16 bars 7 to 12 by section.
+
+**The package for songs 69 and 71 (and 73):** song 69's package as run, plus `LUTHIER_JUDGE_DERIVED=2`, at the commit that carries this post. The record's judge7 carries "derived_judge" with the counts at each step; the pool is "then_past_the_two_on_beat_floors".
+
+**Also read:** the chords-by-section branch (the raw Hooktheory file has a section label for each clip: 283 verse and 235 chorus clips in 3/4). For 749.263 in the next edition; in the synthesis file. Its asks (fetch the raw file; rule-first verse against chorus counts) wait for that.
+
+Ask: run songs 69 and 71 with the switch at 2 and post; then song 73 on the writer's word.

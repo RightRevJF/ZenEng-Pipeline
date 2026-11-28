@@ -1,0 +1,403 @@
+{
+ "52": {
+  "without": {
+   "pool": 195,
+   "derived_judge": null,
+   "pick": "26202ca969e6",
+   "old_distance_of_the_pick_watched": 3.307,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 893,
+    "pool": 195,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 101,
+    "notes_a_bar": 4.149,
+    "onsets_on_the_beat": 0.453,
+    "onsets_on_the_first_beat": 0.236,
+    "stressed_on_the_first_beat": 0.278,
+    "range": 10,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": false,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [],
+    "rhythm_again_by_section_median": 0.385,
+    "figure_again_by_section_median": 0.077
+   }
+  },
+  "with": {
+   "pool": 222,
+   "derived_judge": {
+    "living_passing_in_100": 52.1,
+    "J2": 65.5,
+    "J3": 88.0,
+    "J4": 99.9,
+    "J5": 93.3,
+    "past_the_old_charge_and_the_derived_judge": 234,
+    "then_past_the_two_on_beat_floors": 222,
+    "floors": [
+     0.389,
+     0.211
+    ],
+    "the_joint_gate_would_have_passed": 195
+   },
+   "pick": "0eb1c1de47e0",
+   "old_distance_of_the_pick_watched": 3.587,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 893,
+    "pool": 222,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 101,
+    "notes_a_bar": 4.149,
+    "onsets_on_the_beat": 0.427,
+    "onsets_on_the_first_beat": 0.236,
+    "stressed_on_the_first_beat": 0.295,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": true,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [],
+    "rhythm_again_by_section_median": 0.439,
+    "figure_again_by_section_median": 0.167
+   }
+  }
+ },
+ "61": {
+  "without": {
+   "pool": 370,
+   "derived_judge": null,
+   "pick": "88a8030a1da4",
+   "old_distance_of_the_pick_watched": 2.738,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 739,
+    "pool": 370,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.02,
+    "bars_of_sung_phrases": 83,
+    "notes_a_bar": 3.855,
+    "onsets_on_the_beat": 0.456,
+    "onsets_on_the_first_beat": 0.253,
+    "stressed_on_the_first_beat": 0.252,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": false,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     11,
+     12
+    ],
+    "rhythm_again_by_section_median": 0.391,
+    "figure_again_by_section_median": 0.165
+   }
+  },
+  "with": {
+   "pool": 147,
+   "derived_judge": {
+    "living_passing_in_100": 42.9,
+    "J2": 46.7,
+    "J3": 98.9,
+    "J4": 99.3,
+    "J5": 92.0,
+    "past_the_old_charge_and_the_derived_judge": 168,
+    "then_past_the_two_on_beat_floors": 147,
+    "floors": [
+     0.389,
+     0.211
+    ],
+    "the_joint_gate_would_have_passed": 370
+   },
+   "pick": "88a8030a1da4",
+   "old_distance_of_the_pick_watched": 2.738,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 739,
+    "pool": 147,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.02,
+    "bars_of_sung_phrases": 83,
+    "notes_a_bar": 3.855,
+    "onsets_on_the_beat": 0.456,
+    "onsets_on_the_first_beat": 0.253,
+    "stressed_on_the_first_beat": 0.252,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": true,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     11,
+     12
+    ],
+    "rhythm_again_by_section_median": 0.391,
+    "figure_again_by_section_median": 0.165
+   }
+  }
+ },
+ "50": {
+  "without": {
+   "pool": 299,
+   "derived_judge": null,
+   "pick": "0770c7fe3075",
+   "old_distance_of_the_pick_watched": 3.333,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 765,
+    "pool": 299,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 91,
+    "notes_a_bar": 4.077,
+    "onsets_on_the_beat": 0.437,
+    "onsets_on_the_first_beat": 0.235,
+    "stressed_on_the_first_beat": 0.215,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": false,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     12,
+     7,
+     12,
+     12
+    ],
+    "rhythm_again_by_section_median": 0.425,
+    "figure_again_by_section_median": 0.056
+   }
+  },
+  "with": {
+   "pool": 64,
+   "derived_judge": {
+    "living_passing_in_100": 17.4,
+    "J2": 22.5,
+    "J3": 96.1,
+    "J4": 99.0,
+    "J5": 83.9,
+    "past_the_old_charge_and_the_derived_judge": 77,
+    "then_past_the_two_on_beat_floors": 64,
+    "floors": [
+     0.389,
+     0.211
+    ],
+    "the_joint_gate_would_have_passed": 299
+   },
+   "pick": "0770c7fe3075",
+   "old_distance_of_the_pick_watched": 3.333,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 765,
+    "pool": 64,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 91,
+    "notes_a_bar": 4.077,
+    "onsets_on_the_beat": 0.437,
+    "onsets_on_the_first_beat": 0.235,
+    "stressed_on_the_first_beat": 0.215,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": true,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     12,
+     7,
+     12,
+     12
+    ],
+    "rhythm_again_by_section_median": 0.425,
+    "figure_again_by_section_median": 0.056
+   }
+  }
+ },
+ "49": {
+  "without": {
+   "pool": 310,
+   "derived_judge": null,
+   "pick": "b451821f0cb3",
+   "old_distance_of_the_pick_watched": 3.024,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 706,
+    "pool": 310,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 92,
+    "notes_a_bar": 3.772,
+    "onsets_on_the_beat": 0.438,
+    "onsets_on_the_first_beat": 0.236,
+    "stressed_on_the_first_beat": 0.214,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": false,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     8,
+     9,
+     7,
+     9,
+     9
+    ],
+    "rhythm_again_by_section_median": 0.471,
+    "figure_again_by_section_median": 0.088
+   }
+  },
+  "with": {
+   "pool": 112,
+   "derived_judge": {
+    "living_passing_in_100": 33.1,
+    "J2": 39.0,
+    "J3": 96.5,
+    "J4": 97.7,
+    "J5": 90.8,
+    "past_the_old_charge_and_the_derived_judge": 122,
+    "then_past_the_two_on_beat_floors": 112,
+    "floors": [
+     0.389,
+     0.211
+    ],
+    "the_joint_gate_would_have_passed": 310
+   },
+   "pick": "b451821f0cb3",
+   "old_distance_of_the_pick_watched": 3.024,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 706,
+    "pool": 112,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 92,
+    "notes_a_bar": 3.772,
+    "onsets_on_the_beat": 0.438,
+    "onsets_on_the_first_beat": 0.236,
+    "stressed_on_the_first_beat": 0.214,
+    "range": 12,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": true,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     8,
+     9,
+     7,
+     9,
+     9
+    ],
+    "rhythm_again_by_section_median": 0.471,
+    "figure_again_by_section_median": 0.088
+   }
+  }
+ },
+ "58": {
+  "without": {
+   "pool": 168,
+   "derived_judge": null,
+   "pick": "ef35940f98df",
+   "old_distance_of_the_pick_watched": 2.897,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 810,
+    "pool": 168,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 114,
+    "notes_a_bar": 4.061,
+    "onsets_on_the_beat": 0.425,
+    "onsets_on_the_first_beat": 0.218,
+    "stressed_on_the_first_beat": 0.229,
+    "range": 18,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": false,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     9,
+     9,
+     8
+    ],
+    "rhythm_again_by_section_median": 0.471,
+    "figure_again_by_section_median": 0.133
+   }
+  },
+  "with": {
+   "pool": 244,
+   "derived_judge": {
+    "living_passing_in_100": 66.5,
+    "J2": 100.0,
+    "J3": 75.6,
+    "J4": 100.0,
+    "J5": 89.1,
+    "past_the_old_charge_and_the_derived_judge": 263,
+    "then_past_the_two_on_beat_floors": 244,
+    "floors": [
+     0.389,
+     0.211
+    ],
+    "the_joint_gate_would_have_passed": 168
+   },
+   "pick": "ef35940f98df",
+   "old_distance_of_the_pick_watched": 2.897,
+   "marks_missed": [],
+   "pick_figures": {
+    "made": 1000,
+    "living": 810,
+    "pool": 244,
+    "deaths_780_in_10": 0.0,
+    "deaths_840_in_10": 0.0,
+    "bars_of_sung_phrases": 114,
+    "notes_a_bar": 4.061,
+    "onsets_on_the_beat": 0.425,
+    "onsets_on_the_first_beat": 0.218,
+    "stressed_on_the_first_beat": 0.229,
+    "range": 18,
+    "inside_the_voice": true,
+    "leap_past_an_octave_in_a_line": false
+   },
+   "judge_ran": true,
+   "switch_in_the_record": true,
+   "watched": {
+    "bar_rhythms_in_16_bars_by_section": [
+     9,
+     9,
+     8
+    ],
+    "rhythm_again_by_section_median": 0.471,
+    "figure_again_by_section_median": 0.133
+   }
+  }
+ }
+}
