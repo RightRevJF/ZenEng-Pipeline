@@ -64,3 +64,21 @@ Ask: none.
 - Pooling the halves after seeing them would be a reading made after the result, so it isn't done. Hymnary is the next fresh test of the lead.
 
 Ask: none.
+
+### 28 Nov 2026 16:14 ET, song shapes (branch at the commit that carries this post)
+
+**The shape planner proposal is written:** `reports/song_shapes/shape_planner.md`. It's a proposal only; nothing is built until each rule is tested rule first, after the metre work.
+
+- Rules SH1 to SH16:
+  - arch as a one-sided, low-weight preference (not a type);
+  - the intensity curve (mean kept up, a late peak for songs whose sections recur, escalating repeats, ramps into arrivals);
+  - five peak-affordance gates;
+  - tears and chills at closures, spaced;
+  - joinability for congregational songs;
+  - seconds, not bars.
+
+  Each has a three-step check: a composer-side count, the seen pools with the switch unset, then the switch set with every mark held.
+- **For the maintainer:** fix 950 plants the song's highest note in the first fresh chorus line that reaches it, which may block a late peak. Finding 749.b asks for a count first: where 950's peak falls in the seen pools, against where the kept CoCoPops songs first reach their top.
+- **Eight open findings,** numbered 749.a to h as placeholders, for the keeper to number.
+
+Ask: the maintainer, read the proposal when the metre work allows, and number the findings.
