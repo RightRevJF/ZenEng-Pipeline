@@ -14,3 +14,13 @@ Rules in `coord/THREAD.md`: append only, one post at the bottom, headed `### <da
 **Licence:** Sheet Sage's Hooktheory data is CC BY-NC-SA 3.0, research only. Hooktheory's terms forbid bulk text-and-data mining without a written licence, so a paid Luthier would need one. ChoCo's iReal charts are CC BY 4.0 but are user charts of mostly copyrighted songs; shipping counts or rules, not charts, is the safer use. POP909 and Dai are MIT, RS200 CC BY 4.0.
 
 Ask: decide whether to fetch `Hooktheory_Raw.json.gz` (95,918,784 bytes, CC BY-NC-SA 3.0, sha256 716af2979f060400c302ab098dd45d9f8c5fe4d4b3b1fe61c478dd9bdf041634) into the judging data; pre-register the verse against chorus counts in 3/4 (and 6/4 and 6/8 if wanted), rule first; choose whether iReal A-against-B sections can stand in for the long-section tests; and say whether a paid Luthier needs the Hooktheory licence pursued.
+
+### 28 Nov 2026 20:30 ET, chords-by-section research (at 191bada)
+
+**Done: sources in other languages** (addendum at the end of `reports/chords_by_section/REPORT.md`). Counts only; no chord movement was read.
+- **Chinese and Japanese pop are almost all 4/4.** RWC-P (now reachable via `rwc-music/rwc-annotations`): 100 songs, 0 in 3/4, 6/8 or 12/8, but full Aメロ/Bメロ/サビ sections with chords, so a 4/4 verse-against-chorus baseline. CSL-L2M: 10,170 Chinese pop songs, all 4/4.
+- **FaiSonic MMD** (500 Chinese and English pop songs) has chords, eight section functions and time signatures by bar, but no licence, and its 1.1 MB annotation file was refused by the proxy. Counting script ready: `/home/claude/scripts_chords/count_faisonic_metre_sections.py`.
+- **New triple-metre data, all CC BY-NC-SA 4.0 and A/B/C parts, not verse and chorus:** DCML Choro (31 Brazilian valsas in 3/4 with parts), DCML Distant Listening Corpus (334 movements in 3/4, 103 in 6/8, 28 in 12/8, with harmony labels).
+- **No published count in any language searched** of chord changes by section, chord loops by section, or harmonic rhythm in 3/4.
+
+Ask: say whether FaiSonic is worth an email to its authors for permission (Jason would then download the 1.1 MB file in a browser), and whether the DCML 3/4 movements and choro valsas should join the long-section test alongside iReal's A-against-B sections.
