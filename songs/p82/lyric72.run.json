@@ -1,0 +1,95 @@
+{
+ "title": "Make Yourself at Home",
+ "metre": "3/4",
+ "bpm": 132,
+ "voice": "baritone",
+ "lead": "guitar",
+ "mode": "minor",
+ "genre": "rock",
+ "seed": 1,
+ "note": "Song 72, from the writer's idea: the richer you become, the less giving; comfort breeds callousness. Comfort personified as 'she', a guest who takes over, moving down the ladder from the billionaire to the millionaire to the ordinary middle-class singer, who catches himself in the act in the bridge. Heavy sneering blues-rock in 3/4 (a big dirty guitar riff, drums on the first beat; Hooktheory pop/rock table; 3/4 is not a waltz). Gritty baritone, half preacher, half barroom, cracking to a shout on the bridge. Verses and bridge 8/7; chorus 5/7/5/7/5, the same each time; each verse ends on the hook line (7). Tempo (quarter = 132), mode and lead instrument provisional, not asked. Written and banked by the test-songs window, 28 Nov 2026. Banked, not run. RUN COPY: run once by the songwriting session on the writer's A (28 Nov 16:12 ET), 749.269's pop 3/4 package, engine 61dcdf0b. The banked lyric72.json is untouched.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "I watched him on my phone at lunch",
+    "ride a rocket into space",
+    "his name is on the cancer wing",
+    "where my mama couldn't pay",
+    "and Comfort lay down in his sheets",
+    "with her weight upon his bones",
+    "she whispered you can't help them all",
+    "so just make yourself at home"
+   ]
+  ],
+  [
+   "Chorus 1",
+   [
+    "Make yourself at home",
+    "Comfort's changing all the locks",
+    "she's got all your keys",
+    "and she won't answer the door",
+    "make yourself at home"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "I parked cars at his Christmas thing",
+    "up the hill behind the gate",
+    "they raised a hundred grand for kids",
+    "and I smiled and learned to wait",
+    "a man was sleeping by the wall",
+    "so they had me make him go",
+    "and Comfort stayed when they went home",
+    "she said make yourself at home"
+   ]
+  ],
+  [
+   "Chorus 2",
+   [
+    "Make yourself at home",
+    "Comfort's changing all the locks",
+    "she's got all your keys",
+    "and she won't answer the door",
+    "make yourself at home"
+   ]
+  ],
+  [
+   "Verse 3",
+   [
+    "And now she's living in my house",
+    "where the doorbell has an eye",
+    "I watched the neighbor's ambulance",
+    "on the app and killed the light",
+    "I sent a heart to someone's kid",
+    "forty dollars from her goal",
+    "she moved my chair to face the screen",
+    "and says make yourself at home"
+   ]
+  ],
+  [
+   "Bridge",
+   [
+    "I'm cussing out the billionaires",
+    "with the window rolled up tight",
+    "a man holds up a cardboard sign",
+    "and I'm staring at the light",
+    "she leans across and locks my door",
+    "says it's nothing personal",
+    "it doesn't take a billion, friend",
+    "just enough to look away"
+   ]
+  ],
+  [
+   "Chorus 3",
+   [
+    "Make yourself at home",
+    "Comfort's changing all the locks",
+    "she's got all your keys",
+    "and she won't answer the door",
+    "make yourself at home"
+   ]
+  ]
+ ]
+}
