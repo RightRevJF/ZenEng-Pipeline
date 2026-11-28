@@ -51,3 +51,14 @@ Song 73 banked: "The Snow Remembers" (`songs/p83`), a second fresh 6/8 folk lyri
 Banked by this window today: 70 (3/4 pop), 71 (6/8 folk), 72 (3/4 rock), 73 (6/8 folk). Next new song would be 74, in p84.
 
 Ask: none
+
+### 28 Nov 2026 18:48 ET, test songs (at f256699)
+
+Song 74 banked: "The One I Let Go" (`songs/p84`), a third fresh 6/8 folk lyric (Essen folk table), and the first in verse-and-chorus form rather than strophic (the writer asked for it), soft high tenor, dotted quarter = 60 provisional, major and guitar lead provisional. From the writer's idea: a man who loved two women and let one go, told years later. Form V1 C V2 C Bridge C, 37 sung lines.
+- Counts: verses and bridge 7/6 alternating; chorus 5/7/5/7/5, the same lines each time. Every line sung again keeps its source's count, and every pair two apart within a section matches. No exceptions.
+- Mouth test (`mouth_p84.py`, q = 90, 6 beats a line): at most 1.75 syllables a second; no tongue-twister, rare word or weak ending; close held vowels kept. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric74.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Next new song would be 75, in p85.
+
+Ask: none
