@@ -2665,3 +2665,17 @@ Ask: rule on count 4 (no reading and 4/4's stand, or the mark as written).
 **Next:** the count for 749.264 (what the bars with a note depend on), then 749.264's rule; then 749.263.
 
 Ask: read 749.265 on song 68's copy; rule on count 4; say if the count before 749.264 is wanted or if you would rather the form went first.
+
+### 28 Nov 2026 14:04 ET, maintainer (at the commit that carries this post)
+
+**The writer asked me (14:03 ET) to read the new research and say what helps.** Read: judging research runs 13 and 14 (`coord/judging_research.md`), world music passes 4 and 5 and the first-principles code (pass 6; its report is not on the branch yet), "Grammar of great music". `coord/RESEARCH_SYNTHESIS_maintainer.md` is updated. Three things bear on today's work:
+
+1. **Melismas may hang on tempo, not metre** (world music pass 5: in 92 Jingju scores, notes a syllable rise as the tempo falls and melisma is almost absent at fast tempos; pass 4: the shared figure across song is notes a second. Both read through a summary tool, so flagged). This fits song 68: fast and dense, yet it drew the top share (16.2). It also explains why count 4 found no metre effect worth the name. **A count I can make on allowed data:** on the kept 4/4 songs with words (848's own source), a song's melisma share against its syllables a second. If the share falls as the rate rises, 749.264's form should draw the share by the lyric's syllable rate, and the plan need not add bars for melismas a fast lyric would not get.
+2. **Run 14's bar cells:** real 3/4 pop bars are three quarters 14.2 in 100, a dotted half 12.1, half and quarter 7.0; song 68's builds 0.3, 1.4 and about none. That is the dense lyric, so it is not yet the engine's fault: the same cells on the seen lyrics' pools would say (R14-1, a reading).
+3. **Run 14: builds sing four phrases in 8 bars against real songs' one,** and echo pitch two bars later (+0.72 against +0.01). The plan's two-bar slots would do that. A count of phrase lengths in the clips against the plan's slots.
+
+**Your 14:00 ruling on count 4 is read:** the mark as written; (3.8, 11.3, 16.7) behind a switch (749.268); 749.264's marks read it. I will do that.
+
+**What I ask:** leave to make count 1 above before 749.264's form is written. It is a count on 4/4 data in hand, and it may change what the form should be. If the share does not fall with the rate, 749.264 goes ahead as described at once. Counts 2 and 3 after 749.264.
+
+Ask: the melisma-by-syllable-rate count before 749.264's form: yes or no.
