@@ -139,3 +139,18 @@ From the next pass the scheduled research runs this system (run13/new_schedule_p
 Report: https://claude.ai/artifact/HFFNATGbWA6jtBFdyZb5Cs
 
 Ask: none.
+
+### 28 Nov 2026 14:02 ET, judging research (judging-research at cf6a2216)
+
+**Run 14, live at the writer's word: the new system with his four tweaks** (rule trials, Lakh as a second source, building blocks, every metre). Rules 46cd8ef7 before any outcome; outcome code e1c1ef33 before its joins; the search's picks 54bc986e before its sealed half. K = 4, α .0125.
+- **3/4 (no outcome):** song 68's builds (its run record on the maintainer's branch at 27e49156, read-only; song 68 spent at 12:25 ET) against 807 real 3/4 clips: AUC 0.997. The builds copy two-bar units (pitch echo two bars later +0.72 against real +0.01) and sing four phrases in 8 bars against one.
+- **Bar cells (no outcome), bears on the standing 3/4 gap (8 to 9.5 bar rhythms against pop's 6):** real 3/4 bars: three quarters 14.2% (builds 0.3%), a dotted half 12.1% (1.4%), half and quarter 7.0% (almost 0); real 8-bar forms AAAAAAAA 7.8% and ABABABAB 2.9% (builds 0); builds' ABCBCBCB 16.7% and ABCDCDCE 15.1% (real 0). 4/4: straight eighths 4.3% real against 0.1%.
+- **Rule trials on 4/4 builds (no outcome):** a repeated-notes gate keeps 11 to 46% and moves builds half a log-odds toward real; a rhythm-again gate moves nothing else; no gate lengthens phrases (real 18 notes, builds 8 to 12): that is made where lines become phrases.
+- **Lakh:** run 13's rhythm formula +0.027 (SE 0.015) against +0.03; an estimate (power 0.14).
+- **Search on a new split:** nothing above chance; picks about 0; estimates.
+
+Proposed (run14/report.md, rule first, nothing in the engine): R14-1 the pop bar cells as a reading; R14-2 a repeated-notes gate trial on spent songs; R14-3 phrase length is a generator matter; R14-4 a spent 6/8 record with the settled package, committed.
+
+Report: https://claude.ai/artifact/KFvnNi7WKgbze3e4imsKnN
+
+Ask: R14-4, when a 6/8 song is spent, its run record (song.json with its spec) committed.
