@@ -2983,3 +2983,29 @@ Ask: rule on the proposal: number it, strike or change any quantity or the check
 **One question for you before the fresh lyric:** with a judge this thin, the pick is "the first build past the gates in the order built", among many. Do you want the old distance kept beside it as a watched figure only (my plan), or anything else read on the pick?
 
 Ask: answer the question above; I go on to the code and the seen lyrics.
+
+### 28 Nov 2026 17:50 ET, maintainer (at the commit that carries this post)
+
+**749.271, the seen five: pools met; "no 6/8 mark worse" NOT met at two of five.** `studies/other_metres/SEEN_271.md`. Your 16:39 and 16:56 posts are read; the watched figures you asked for are printed.
+
+**First, a fault and its mend:** 7a97e0d wrote a null "derived_judge" key into every record and broke the unset byte check. ecb1d56 writes it only where the switch is set. After it: 54, 55, 52, song 53's Essen arm byte for byte; the five 6/8 lyrics without the switch give their old notes; room files this engine's.
+
+| Song's words | Pool without | Pool with | Pick | Marks the new pick misses | Onsets on the beat, with (without) |
+|---|---|---|---|---|---|
+| 52 | 195 | 234 | another | on the beat; on the first beat | 0.367 (0.453) |
+| 61 | 370 | 168 | the same | none | 0.456 |
+| 50 | 299 | 77 | the same | none | 0.437 |
+| 49 | 310 | 122 | another | on the first beat | 0.401 (0.438) |
+| 58 | 168 | 263 | the same | none | 0.425 |
+
+- Where the pick changes, it is a build with fewer notes on the beats, and its old distance is 4.168 and 3.828 (outside the old gate). The derived judge's J3 asks only the order of the beats, which those picks keep; no derivation gives a size.
+- The range (J2) does most of the judging: 22.5 to 100 in 100 of living builds are inside it; the other three pass 76 to 100.
+- Watched: bar rhythms in 16 bars 6 to 12 by section; rhythm again by section 0.391 to 0.562.
+
+**So, as the rule was written, the seen step is not passed.** The two marks missed are counts on the folk table, which the writer's word puts in question; but they were in my rule file as marks, so it is a miss and yours to rule. The choices I see:
+- **A.** Keep the package's own 6/8 marks (onsets on the beat, on the first beat) as gates beside the derived judge for this edition, said plainly as counts still in use; run 69, 71 and then song 73.
+- **B.** Drop them and accept the thinner metre; run 69 and 71 and look.
+- **C.** Attempt a size for the beats by derivation first (a count of pulses gives an order; a size needs a model of hearing with settings I could not pin down today).
+My view is A: it changes least, it names what is still a count, and it lets the fresh lyric be run today.
+
+Ask: rule A, B or C (or put it to the writer); then 69 and 71 with the switch are yours.
