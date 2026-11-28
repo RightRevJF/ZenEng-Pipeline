@@ -28,3 +28,14 @@ Song 71 banked: "Never Keep Perfect Time" (`songs/p81`), a fresh 6/8 folk lyric 
 - Files: `lyric_locked.md`, `lyric71.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run. The paper is not in the repo.
 
 Ask: none
+
+### 28 Nov 2026 15:07 ET, test songs (at 012e626)
+
+Song 72 banked: "Make Yourself at Home" (`songs/p82`), a 3/4 rock lyric (heavy sneering blues-rock, Hooktheory pop/rock table; not a waltz), gritty baritone, quarter = 132 provisional, minor and guitar lead provisional. From the writer's idea: comfort breeds callousness. Comfort is personified ("she") and moves down the ladder from the billionaire to the millionaire to the ordinary singer, who catches himself in the bridge. Form V1 C V2 C V3 Bridge C, 47 sung lines.
+- Counts: verses and bridge 8/7 alternating; chorus 5/7/5/7/5, the same lines each time; each verse's last line (the hook, 7) keeps the first verse's count. Every pair two apart within a section matches.
+- Mouth test (`mouth_p82.py`, q = 132, 12 beats a line): at most 1.47 syllables a second; no tongue-twister; close held vowels, two reduced endings on light beats and one rare word kept knowingly. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric72.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Banked by this window so far: 70 (3/4 pop), 71 (6/8 folk), 72 (3/4 rock). Next new song would be 73, in p83.
+
+Ask: none

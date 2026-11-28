@@ -1,0 +1,60 @@
+Verse 1        8 syl 1.47/s fr  2.86 | I watched him on my phone at lunch
+Verse 1        7 syl 1.28/s fr  2.68 | ride a rocket into space
+Verse 1        8 syl 1.47/s fr  2.73 | his name is on the cancer wing   <- held vowel close (IH in 'wing')
+Verse 1        7 syl 1.28/s fr  2.46 | where my mama couldn't pay
+Verse 1        8 syl 1.47/s fr  3.39 | and Comfort lay down in his sheets   <- held vowel close (IY in 'sheets')
+Verse 1        7 syl 1.28/s fr  2.77 | with her weight upon his bones
+Verse 1        8 syl 1.47/s fr  3.34 | she whispered you can't help them all
+Verse 1        7 syl 1.28/s fr  2.90 | so just make yourself at home
+Chorus 1       5 syl 0.92/s fr  1.96 | Make yourself at home
+Chorus 1       7 syl 1.28/s fr  2.84 | Comfort's changing all the locks
+Chorus 1       5 syl 0.92/s fr  2.07 | she's got all your keys   <- held vowel close (IY in 'keys')
+Chorus 1       7 syl 1.28/s fr  2.58 | and she won't answer the door
+Chorus 1       5 syl 0.92/s fr  1.96 | make yourself at home
+Verse 2        8 syl 1.47/s fr  3.70 | I parked cars at his Christmas thing   <- held vowel close (IH in 'thing'); cluster 4 at 'parked cars'
+Verse 2        7 syl 1.28/s fr  2.86 | up the hill behind the gate
+Verse 2        8 syl 1.47/s fr  3.83 | they raised a hundred grand for kids   <- held vowel close (IH in 'kids')
+Verse 2        7 syl 1.28/s fr  3.03 | and I smiled and learned to wait
+Verse 2        8 syl 1.47/s fr  2.73 | a man was sleeping by the wall
+Verse 2        7 syl 1.28/s fr  2.57 | so they had me make him go
+Verse 2        8 syl 1.47/s fr  3.59 | and Comfort stayed when they went home
+Verse 2        7 syl 1.28/s fr  2.77 | she said make yourself at home
+Chorus 2       5 syl 0.92/s fr  1.96 | Make yourself at home
+Chorus 2       7 syl 1.28/s fr  2.84 | Comfort's changing all the locks
+Chorus 2       5 syl 0.92/s fr  2.07 | she's got all your keys   <- held vowel close (IY in 'keys')
+Chorus 2       7 syl 1.28/s fr  2.58 | and she won't answer the door
+Chorus 2       5 syl 0.92/s fr  1.96 | make yourself at home
+Verse 3        8 syl 1.47/s fr  2.73 | And now she's living in my house
+Verse 3        7 syl 1.28/s fr  2.40 | where the doorbell has an eye
+Verse 3        8 syl 1.47/s fr  2.97 | I watched the neighbor's ambulance   <- held vowel reduced (AH0 in 'ambulance')
+Verse 3        7 syl 1.28/s fr  2.75 | on the app and killed the light
+Verse 3        8 syl 1.47/s fr  3.26 | I sent a heart to someone's kid   <- held vowel close (IH in 'kid')
+Verse 3        7 syl 1.28/s fr  2.71 | forty dollars from her goal
+Verse 3        8 syl 1.47/s fr  3.28 | she moved my chair to face the screen   <- held vowel close (IY in 'screen')
+Verse 3        7 syl 1.28/s fr  2.84 | and says make yourself at home
+Bridge         8 syl 1.47/s fr  2.84 | I'm cussing out the billionaires   <- rare: cussing
+Bridge         7 syl 1.28/s fr  2.82 | with the window rolled up tight
+Bridge         8 syl 1.47/s fr  3.39 | a man holds up a cardboard sign
+Bridge         7 syl 1.28/s fr  2.64 | and I'm staring at the light
+Bridge         8 syl 1.47/s fr  3.23 | she leans across and locks my door
+Bridge         7 syl 1.28/s fr  2.58 | says it's nothing personal   <- held vowel reduced (AH0 in 'personal')
+Bridge         8 syl 1.47/s fr  3.45 | it doesn't take a billion, friend
+Bridge         7 syl 1.28/s fr  2.44 | just enough to look away
+Chorus 3       5 syl 0.92/s fr  1.96 | Make yourself at home
+Chorus 3       7 syl 1.28/s fr  2.84 | Comfort's changing all the locks
+Chorus 3       5 syl 0.92/s fr  2.07 | she's got all your keys   <- held vowel close (IY in 'keys')
+Chorus 3       7 syl 1.28/s fr  2.58 | and she won't answer the door
+Chorus 3       5 syl 0.92/s fr  1.96 | make yourself at home
+lines 47 | syllables median 7 | range 5 - 8 | flagged 12
+hook row: 'Make Yourself at Home' 5 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+274 words. Per 100 words (acclaimed hits; all hits):
+  I: 4.7  (7.6; 8.4)
+  you: 4.7  (4.5; 5.4)
+  I + you: 9.4  (12.9; 14.2)
+  named feelings: 0.0  (1.2; 1.5)
+  we: 0.0
+- No feeling is named. One plain feeling, stated late against the images, is allowed (acclaimed hits name about one in 100 words).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
