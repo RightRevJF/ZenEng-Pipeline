@@ -15,7 +15,7 @@ def figs(E, notes, phr, by_section):
         for x in s: by.setdefault(x["sec"], []).append([x["on"], x["dur"], x["p"]])
         for v in by.values():
             if len(set(n[0] // BL for n in v)) >= 4: q = MK.structure(v, BL); wr.append(q["bars on a rhythm already sung"]); wf.append(q["bars on a figure already sung"])
-    return dict(notes_a_bar=len(ns) / phr, onsets_on_a_beat=r["onsets on the beat"], range=max(p) - min(p), pitches=len(set(p)), rhythm_again=float(np.median(wr)) if by_section else w["bars on a rhythm already sung"], figure_again=float(np.median(wf)) if by_section else w["bars on a figure already sung"],
+    return dict(notes_a_bar=len(ns) / phr, notes_a_bar_table=len(ns) / len(set(n[0] // BL for n in ns)), bars_with_a_note=len(set(n[0] // BL for n in ns)), onsets_on_a_beat=r["onsets on the beat"], range=max(p) - min(p), pitches=len(set(p)), rhythm_again=float(np.median(wr)) if by_section else w["bars on a rhythm already sung"], figure_again=float(np.median(wf)) if by_section else w["bars on a figure already sung"],
                 commonest=max(collections.Counter(p).values()) / len(p), first_beat_stress=float(np.mean([x["on"] % BL == 0 for x in st])), stress_off_the_beat=float(np.mean([x["on"] % E.BEAT != 0 for x in st])))
 def met(mk, k, v): lo, hi = mk[k]; return bool((lo is None or v >= lo) and (hi is None or v <= hi))
 if __name__ == "__main__":
@@ -44,6 +44,7 @@ if __name__ == "__main__":
         return sum(min(o) - E.line_start(s_, i_) > 0 for (s_, i_), o in by.items()), len(by)
     def desc(cs):
         o = dict(builds=len(cs), median={k: round(float(np.median([c["_f"][k] for c in cs])), 3) for k in cs[0]["_f"]}, meeting_in_100={k: round(100 * float(np.mean([met(six, k, c["_f"][k]) for c in cs])), 1) for k in six}, meeting_all_six_in_100=round(100 * float(np.mean([all(met(six, k, c["_f"][k]) for k in six) for c in cs])), 1))
+        o["K2_the_tables_way"] = dict(slot_bars=phr, met_in_100=round(100 * float(np.mean([met(six, "notes_a_bar", c["_f"]["notes_a_bar_table"]) for c in cs])), 1), six_in_100=round(100 * float(np.mean([all(met(six, k, c["_f"]["notes_a_bar_table" if k == "notes_a_bar" else k]) for k in six) for c in cs])), 1))
         dd = [x for x in (d16(c) for c in cs) if x is not None]; o["different_bar_rhythms_in_a_sections_first_16_bars_median"] = float(np.median(dd)) if dd else None; o["the_same_mean"] = round(float(np.mean(dd)), 2) if dd else None
         o["rhythm_again_on_the_notes_as_made_median"] = round(float(np.median([figs(E, c["notes"], phr, pop34)["rhythm_again"] for c in cs])), 3); sg = [sung(c["notes"]) for c in cs]; o["second_notes_share_of_notes"] = round(float(np.mean([sum(1 for x in v if x.get("melisma") == "second") / len(v) for v in sg])), 3)
         ml = [x for v in sg for x in v if x.get("melisma") == "first"]; o["melismas_on_a_stressed_syllable_share"] = round(sum(1 for x in ml if x["stress"]) / len(ml), 3) if ml else None; o["syllables_on_two_notes_share"] = round(float(np.mean([sum(1 for x in v if x.get("melisma") == "first") / max(1, sum(1 for x in v if x.get("melisma") != "second")) for v in sg])), 3)
