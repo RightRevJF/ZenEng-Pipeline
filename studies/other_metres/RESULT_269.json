@@ -1,0 +1,1207 @@
+{
+ "55_s19": {
+  "seed": 19,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 97.5,
+  "six_mark_share_slot_K2": 97.5,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 99.4,
+   "range": 100.0,
+   "pitches": 100.0,
+   "rhythm_again": 98.1,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.711,
+   "notes_a_bar_table": 2.939,
+   "bars_with_a_note": 132.0,
+   "onsets_on_a_beat": 0.688,
+   "range": 17.0,
+   "pitches": 12.0,
+   "rhythm_again": 0.455,
+   "figure_again": 0.2,
+   "commonest": 0.191,
+   "first_beat_stress": 0.449,
+   "stress_off_the_beat": 0.134
+  },
+  "pool_builds": 316,
+  "living": 824,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.094,
+   "over": "sung bars",
+   "third": "middle",
+   "quartiles": [
+    4.9,
+    11.6,
+    17.3
+   ],
+   "share_drawn": 11.6
+  },
+  "rate_as_sung_in_the_pick": 2.217,
+  "share_as_sung": 0.083,
+  "second_notes_in_the_pick": 40,
+  "slot_bars": 142,
+  "slots": {
+   "Verse 1": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 3": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 3": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Tag": [
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.796,
+   "notes_a_bar_table": 2.985,
+   "bars_with_a_note": 133,
+   "onsets_on_a_beat": 0.657,
+   "range": 17,
+   "pitches": 13,
+   "rhythm_again": 0.364,
+   "figure_again": 0.143,
+   "commonest": 0.181,
+   "first_beat_stress": 0.492,
+   "stress_off_the_beat": 0.171
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.5,
+  "two_back": 0.034,
+  "as_made": 0.5,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 176
+  }
+ },
+ "55_s20": {
+  "seed": 20,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 87.0,
+  "six_mark_share_slot_K2": 87.0,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 99.6,
+   "range": 92.1,
+   "pitches": 99.6,
+   "rhythm_again": 94.9,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.655,
+   "notes_a_bar_table": 3.0,
+   "bars_with_a_note": 126.0,
+   "onsets_on_a_beat": 0.694,
+   "range": 13.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.45,
+   "figure_again": 0.25,
+   "commonest": 0.246,
+   "first_beat_stress": 0.449,
+   "stress_off_the_beat": 0.128
+  },
+  "pool_builds": 254,
+  "living": 672,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.094,
+   "over": "sung bars",
+   "third": "middle",
+   "quartiles": [
+    4.9,
+    11.6,
+    17.3
+   ],
+   "share_drawn": 17.3
+  },
+  "rate_as_sung_in_the_pick": 2.418,
+  "share_as_sung": 0.059,
+  "second_notes_in_the_pick": 21,
+  "slot_bars": 142,
+  "slots": {
+   "Verse 1": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 3": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 3": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Tag": [
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.662,
+   "notes_a_bar_table": 2.953,
+   "bars_with_a_note": 128,
+   "onsets_on_a_beat": 0.728,
+   "range": 15,
+   "pitches": 13,
+   "rhythm_again": 0.381,
+   "figure_again": 0.143,
+   "commonest": 0.331,
+   "first_beat_stress": 0.444,
+   "stress_off_the_beat": 0.096
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 9.0,
+  "two_back": 0.024,
+  "as_made": 0.5,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 321,
+   "959: a leap past an octave inside a line": 7
+  }
+ },
+ "55_s21": {
+  "seed": 21,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 90.3,
+  "six_mark_share_slot_K2": 90.3,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 96.1,
+   "pitches": 100.0,
+   "rhythm_again": 94.2,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.676,
+   "notes_a_bar_table": 3.057,
+   "bars_with_a_note": 124.0,
+   "onsets_on_a_beat": 0.686,
+   "range": 13.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.421,
+   "figure_again": 0.2,
+   "commonest": 0.247,
+   "first_beat_stress": 0.46,
+   "stress_off_the_beat": 0.128
+  },
+  "pool_builds": 259,
+  "living": 617,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.094,
+   "over": "sung bars",
+   "third": "middle",
+   "quartiles": [
+    4.9,
+    11.6,
+    17.3
+   ],
+   "share_drawn": 11.6
+  },
+  "rate_as_sung_in_the_pick": 2.217,
+  "share_as_sung": 0.068,
+  "second_notes_in_the_pick": 13,
+  "slot_bars": 142,
+  "slots": {
+   "Verse 1": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Verse 3": [
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    4
+   ],
+   "Chorus 3": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    2,
+    2,
+    2
+   ],
+   "Tag": [
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.606,
+   "notes_a_bar_table": 2.96,
+   "bars_with_a_note": 125,
+   "onsets_on_a_beat": 0.738,
+   "range": 13,
+   "pitches": 10,
+   "rhythm_again": 0.5,
+   "figure_again": 0.35,
+   "commonest": 0.249,
+   "first_beat_stress": 0.433,
+   "stress_off_the_beat": 0.096
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 9.0,
+  "two_back": 0.025,
+  "as_made": 0.5,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 356,
+   "959: a leap past an octave inside a line": 27
+  }
+ },
+ "49_s19": {
+  "seed": 19,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 99.5,
+  "six_mark_share_slot_K2": 99.5,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 100.0,
+   "pitches": 100.0,
+   "rhythm_again": 99.5,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.555,
+   "notes_a_bar_table": 2.788,
+   "bars_with_a_note": 118.0,
+   "onsets_on_a_beat": 0.713,
+   "range": 16.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.184,
+   "commonest": 0.269,
+   "first_beat_stress": 0.486,
+   "stress_off_the_beat": 0.079
+  },
+  "pool_builds": 205,
+  "living": 567,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.217,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 1.6
+  },
+  "rate_as_sung_in_the_pick": 2.387,
+  "share_as_sung": 0.007,
+  "second_notes_in_the_pick": 11,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.625,
+   "notes_a_bar_table": 2.824,
+   "bars_with_a_note": 119,
+   "onsets_on_a_beat": 0.717,
+   "range": 16,
+   "pitches": 10,
+   "rhythm_again": 0.559,
+   "figure_again": 0.192,
+   "commonest": 0.262,
+   "first_beat_stress": 0.529,
+   "stress_off_the_beat": 0.071
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.277,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 287,
+   "959: a leap past an octave inside a line": 146
+  }
+ },
+ "49_s20": {
+  "seed": 20,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 98.8,
+  "six_mark_share_slot_K2": 98.8,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 99.6,
+   "pitches": 100.0,
+   "rhythm_again": 99.2,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.602,
+   "notes_a_bar_table": 2.702,
+   "bars_with_a_note": 123.0,
+   "onsets_on_a_beat": 0.718,
+   "range": 16.0,
+   "pitches": 12.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.213,
+   "commonest": 0.235,
+   "first_beat_stress": 0.479,
+   "stress_off_the_beat": 0.086
+  },
+  "pool_builds": 260,
+  "living": 560,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.217,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 1.6
+  },
+  "rate_as_sung_in_the_pick": 2.387,
+  "share_as_sung": 0.025,
+  "second_notes_in_the_pick": 6,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.586,
+   "notes_a_bar_table": 2.691,
+   "bars_with_a_note": 123,
+   "onsets_on_a_beat": 0.74,
+   "range": 16,
+   "pitches": 12,
+   "rhythm_again": 0.529,
+   "figure_again": 0.125,
+   "commonest": 0.248,
+   "first_beat_stress": 0.45,
+   "stress_off_the_beat": 0.086
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.197,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 344,
+   "959: a leap past an octave inside a line": 96
+  }
+ },
+ "49_s21": {
+  "seed": 21,
+  "bpm": 133,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 98.5,
+  "six_mark_share_slot_K2": 98.5,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 100.0,
+   "pitches": 100.0,
+   "rhythm_again": 98.5,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.68,
+   "notes_a_bar_table": 2.75,
+   "bars_with_a_note": 125.0,
+   "onsets_on_a_beat": 0.714,
+   "range": 15.0,
+   "pitches": 12.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.176,
+   "commonest": 0.224,
+   "first_beat_stress": 0.486,
+   "stress_off_the_beat": 0.079
+  },
+  "pool_builds": 275,
+  "living": 603,
+  "rate": {
+   "syllables_a_second_at_the_slots": 2.217,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 7.6
+  },
+  "rate_as_sung_in_the_pick": 2.387,
+  "share_as_sung": 0.058,
+  "second_notes_in_the_pick": 20,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.695,
+   "notes_a_bar_table": 2.76,
+   "bars_with_a_note": 125,
+   "onsets_on_a_beat": 0.774,
+   "range": 18,
+   "pitches": 14,
+   "rhythm_again": 0.588,
+   "figure_again": 0.265,
+   "commonest": 0.197,
+   "first_beat_stress": 0.55,
+   "stress_off_the_beat": 0.036
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.169,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 352,
+   "959: a leap past an octave inside a line": 45
+  }
+ },
+ "49f_s19": {
+  "seed": 19,
+  "bpm": 180,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 99.1,
+  "six_mark_share_slot_K2": 99.1,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 100.0,
+   "pitches": 100.0,
+   "rhythm_again": 99.1,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.555,
+   "notes_a_bar_table": 2.795,
+   "bars_with_a_note": 118.0,
+   "onsets_on_a_beat": 0.719,
+   "range": 16.0,
+   "pitches": 10.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.243,
+   "commonest": 0.257,
+   "first_beat_stress": 0.486,
+   "stress_off_the_beat": 0.079
+  },
+  "pool_builds": 221,
+  "living": 509,
+  "rate": {
+   "syllables_a_second_at_the_slots": 3.0,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 1.6
+  },
+  "rate_as_sung_in_the_pick": 2.727,
+  "share_as_sung": 0.008,
+  "second_notes_in_the_pick": 0,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.539,
+   "notes_a_bar_table": 2.754,
+   "bars_with_a_note": 118,
+   "onsets_on_a_beat": 0.542,
+   "range": 14,
+   "pitches": 9,
+   "rhythm_again": 0.529,
+   "figure_again": 0.294,
+   "commonest": 0.277,
+   "first_beat_stress": 0.443,
+   "stress_off_the_beat": 0.207
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.279,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 358,
+   "959: a leap past an octave inside a line": 133
+  }
+ },
+ "49f_s20": {
+  "seed": 20,
+  "bpm": 180,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 99.6,
+  "six_mark_share_slot_K2": 99.6,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 100.0,
+   "pitches": 100.0,
+   "rhythm_again": 99.6,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.602,
+   "notes_a_bar_table": 2.702,
+   "bars_with_a_note": 124.0,
+   "onsets_on_a_beat": 0.727,
+   "range": 15.0,
+   "pitches": 11.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.211,
+   "commonest": 0.249,
+   "first_beat_stress": 0.479,
+   "stress_off_the_beat": 0.079
+  },
+  "pool_builds": 235,
+  "living": 581,
+  "rate": {
+   "syllables_a_second_at_the_slots": 3.0,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 1.6
+  },
+  "rate_as_sung_in_the_pick": 3.0,
+  "share_as_sung": 0.025,
+  "second_notes_in_the_pick": 6,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.586,
+   "notes_a_bar_table": 2.669,
+   "bars_with_a_note": 124,
+   "onsets_on_a_beat": 0.722,
+   "range": 14,
+   "pitches": 11,
+   "rhythm_again": 0.425,
+   "figure_again": 0.214,
+   "commonest": 0.251,
+   "first_beat_stress": 0.536,
+   "stress_off_the_beat": 0.107
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.188,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 338,
+   "959: a leap past an octave inside a line": 81
+  }
+ },
+ "49f_s21": {
+  "seed": 21,
+  "bpm": 180,
+  "passes": true,
+  "figure_marks_missed_on_the_pool_median": [],
+  "second_marks_met": true,
+  "six_mark_share_tables_K2": 98.4,
+  "six_mark_share_slot_K2": 98.4,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 100.0,
+   "range": 99.2,
+   "pitches": 100.0,
+   "rhythm_again": 99.2,
+   "figure_again": 100.0
+  },
+  "K2_met_tables_way": 100.0,
+  "pool_median": {
+   "notes_a_bar": 2.672,
+   "notes_a_bar_table": 2.752,
+   "bars_with_a_note": 125.0,
+   "onsets_on_a_beat": 0.709,
+   "range": 15.0,
+   "pitches": 12.0,
+   "rhythm_again": 0.529,
+   "figure_again": 0.235,
+   "commonest": 0.247,
+   "first_beat_stress": 0.486,
+   "stress_off_the_beat": 0.071
+  },
+  "pool_builds": 253,
+  "living": 682,
+  "rate": {
+   "syllables_a_second_at_the_slots": 3.0,
+   "over": "sung bars",
+   "third": "fast",
+   "quartiles": [
+    1.6,
+    5.8,
+    7.6
+   ],
+   "share_drawn": 7.6
+  },
+  "rate_as_sung_in_the_pick": 3.0,
+  "share_as_sung": 0.058,
+  "second_notes_in_the_pick": 20,
+  "slot_bars": 128,
+  "slots": {
+   "Verse 1": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "Chorus 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Bridge": [
+    4,
+    4,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Last Chorus": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "pick": {
+   "notes_a_bar": 2.695,
+   "notes_a_bar_table": 2.76,
+   "bars_with_a_note": 125,
+   "onsets_on_a_beat": 0.638,
+   "range": 15,
+   "pitches": 12,
+   "rhythm_again": 0.588,
+   "figure_again": 0.176,
+   "commonest": 0.191,
+   "first_beat_stress": 0.493,
+   "stress_off_the_beat": 0.157
+  },
+  "in_the_voice": true,
+  "leap": false,
+  "d16": 8.0,
+  "two_back": 0.166,
+  "as_made": 0.529,
+  "deaths": {
+   "838: the chorus's lift is not the plan's": 274,
+   "959: a leap past an octave inside a line": 44
+  }
+ }
+}

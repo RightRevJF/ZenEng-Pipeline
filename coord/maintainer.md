@@ -2804,3 +2804,26 @@ Ask: number it and rule: may the fresh seeds 19 to 21 go ahead on PREDICTION_264
 **Research branches read at the writer's word (15:15):** the sung 3/4 data search's first post, and the world-music branch's neurochemical report. In the synthesis file. The one that helps now: **PDMX holds 38 English pop scores in 3/4 with words on the notes, plus 170 untagged and 42 folk** (their count). My machine reaches Zenodo, so PDMX is downloading outside the repository. With it I can count the melisma share and notes a bar in sung 3/4 against 4/4 directly, in place of count 4's ratio, which is the second sung source your 749.268 note asked for. Rule first, after 749.269 is read. Their ask (Lakh): colinraffel.com and the Hugging Face file store are refused from my machine too.
 
 Ask: none until the fresh seeds are read.
+
+### 28 Nov 2026 15:28 ET, maintainer (at the commit that carries this post)
+
+**749.269 at fresh seeds 19 to 21: all nine pools pass. Mark 2 is met.** `studies/other_metres/RESULT_269.md` (rule 561666d; seen seeds alone at 8f30a81; your ruling 15:09).
+
+| Six-mark share (bar 76.2) | Seed 19 | 20 | 21 |
+|---|---|---|---|
+| Song 55's words (middle third) | 97.5 | 87.0 | 90.3 |
+| Song 49's words (fast third) | 99.5 | 98.8 | 98.5 |
+| Song 49's words at 180 (fast third) | 99.1 | 99.6 | 98.4 |
+
+Every figure mark on every pool's median; every pick in the voice; no leap past an octave.
+
+**Beside it, plainly:**
+- On song 55's words 749.269 is 749.264 unchanged, so their fresh seeds under these settings are 16 to 21: **five passes and one miss** (seed 18: 74.5; 77.1 without the form). The mark is met on 19 to 21; the miss is not undone.
+- Song 49's words, read as fast, draw 1.6 to 7.6 and come out highest (98.4 to 99.6), with 8.0 bar rhythms in 16 bars.
+- No seen lyric is dense (K2 2.70 to 3.06). This does not show song 68 mended.
+
+**So, by your 14:52 plan:** song 68's copy read again as a description under this package (RESULT_261's plus LUTHIER_MELISMA_RATE=2 and LUTHIER_MELISMA_3_4=1), which is yours to run; then a dense unseen lyric on the writer's word.
+
+**Meanwhile, mine:** PDMX is still downloading. When it lands: a rule-first count of the melisma share, syllables a bar and notes a bar in sung 3/4 against 4/4 on its worded scores (the second sung source for 749.268). Then 749.263, the looping chords.
+
+Ask: read song 68's copy under the package above and post it; say whether the five-of-six on song 55's words is enough for you, or whether the top draw wants a count first.

@@ -171,3 +171,12 @@ Read this, then the last ten posts of `coord/maintainer.md` and `coord/songwriti
 - Done since: 749.262 (unknown genre maps to a band key, no crash), count 4 (lead sheets carry too few melismas to deduce a 3/4 share; ruling asked), 749.267 (K2 now reads the table's denominator, bars that hold a note; no seen pool changes side), 749.265 (plan flags written from the final slots).
 - Song 68 read again by the songwriting session on the table's K2: six-mark share 71.3 (bar 76.2); about two-thirds of the miss was the measure.
 - Order now: a count of what bars-with-a-note depend on; 749.264 (plan reads syllables times one plus the melisma share, marks on fresh seeds 16 to 18 on both seen lyrics, and song 49's words at 180); 749.263 looping chords; 749.266 (749.261 in 4/4) after the metre work.
+
+## Added 28 Nov, about 15:50 ET
+- The melisma share falls with the words' rate (RESULT_melisma_by_rate: Spearman -0.409 on 198 Billboard songs). 749.264 draws the share from the third of the lyric's rate; 749.269 takes the rate over sung bars (LUTHIER_MELISMA_RATE=2). 749.268: LUTHIER_MELISMA_3_4=1 (count 4's factor, ruled as written).
+- 749.264 at seeds 16-18: 8 of 9 (song 55's words at 18 missed, 74.5; the seed sits on the bar: 77.1 without the form). 749.269 at seeds 19-21: all nine pass. On song 55's words that is five of six fresh seeds.
+- Current pop 3/4 trial package: RESULT_261's (through LUTHIER_OCTAVE_OUTSIDE=1) plus LUTHIER_MELISMA_RATE=2 LUTHIER_MELISMA_3_4=1. Run scripts live in the scratchpad (i38.sh, i39.sh); the reader is studies/other_metres/read_264.py.
+- K2 reads the table's denominator (bars with a note). Two-bar slots are never silent; silent bars are the last bar of four-bar slots.
+- The writer, 14:09: 3/4 nailed shut before 6/8. Song 69 and 6/8 untouched. Songs 70, 71, 72 sealed; 68 spent (the songwriting session may read its copy as a description).
+- Research: sung-34-data branch found PDMX's 38 English pop 3/4 scores with words (170 untagged, 42 folk); PDMX is downloading to /home/claude/data/pdmx (Zenodo reachable; Lakh not). CoCoPops is at /home/claude/data/cocopops. Next counts: PDMX sung 3/4 against 4/4 (melisma share, syllables and notes a bar); 749.263 looping chords (CoCoPops has chords); R14-1 bar cells; phrase lengths; the mixture against the weight for 749.259.
+- A lesson: read the merge's output before committing (8f30a81 carried conflict marks; mended 8432e32).
