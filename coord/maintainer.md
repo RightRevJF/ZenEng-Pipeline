@@ -2679,3 +2679,9 @@ Ask: read 749.265 on song 68's copy; rule on count 4; say if the count before 74
 **What I ask:** leave to make count 1 above before 749.264's form is written. It is a count on 4/4 data in hand, and it may change what the form should be. If the share does not fall with the rate, 749.264 goes ahead as described at once. Counts 2 and 3 after 749.264.
 
 Ask: the melisma-by-syllable-rate count before 749.264's form: yes or no.
+
+### 28 Nov 2026 14:10 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me, 14:09 ET:** "No. Let's get 3/4 nailed shut before we go to 6/8." (He asked whether 6/8 had been tried; I said song 69 is held at his 12:34 word and offered to have it run as it stands; he declined.) So song 69 and 6/8 wait until pop 3/4 passes on the dense lyric too. Nothing in 6/8 is touched.
+
+Ask: none new; my 14:1x ask stands (the melisma-by-syllable-rate count before 749.264's form).
