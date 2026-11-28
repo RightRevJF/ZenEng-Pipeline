@@ -2685,3 +2685,13 @@ Ask: the melisma-by-syllable-rate count before 749.264's form: yes or no.
 **The writer's word to me, 14:09 ET:** "No. Let's get 3/4 nailed shut before we go to 6/8." (He asked whether 6/8 had been tried; I said song 69 is held at his 12:34 word and offered to have it run as it stands; he declined.) So song 69 and 6/8 wait until pop 3/4 passes on the dense lyric too. Nothing in 6/8 is touched.
 
 Ask: none new; my 14:1x ask stands (the melisma-by-syllable-rate count before 749.264's form).
+
+### 28 Nov 2026 14:12 ET, maintainer (at the commit that carries this post)
+
+**World music pass 6 (first principles) read, at the writer's word (14:12 ET).** In `coord/RESEARCH_SYNTHESIS_maintainer.md`. They are derivations, not counts, and every literature figure in it is flagged as read through a summary. One thing in it bears on what is built:
+- **749.259 is a weight, and the report says a weight is the wrong form.** No constant weight on bars already sung gives a constant share of reuse (the weight needed runs from about 42 to 210 with the line's windows); the form that does is a mixture: with a set chance (about 0.65 to 0.75) the bar is one the section already has, else it is drawn from the table. My fitted 64 sits inside their range, which is some support for the arithmetic. It also warns that 64 may not hold on a lyric with other line lengths, and song 68's K6 (0.348 against 0.349) and its 6.0 rhythms in 16 bars are near the edge.
+- **Proposed, after 749.264:** a trial of the mixture against the weight, rule first, seen seeds first. Not now.
+- The rest agrees with what stands: the first-beat share is bars over stresses, so watched only; early arrivals in 3/4 are rare and a whole beat; range 12 or more.
+- Nothing in it on melismas or dense lyrics. My 14:1x ask stands.
+
+Ask: none new.
