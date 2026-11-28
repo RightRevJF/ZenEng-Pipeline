@@ -2485,3 +2485,24 @@ Ask: the count on song 71's joint-gate distance, rule first.
 3. **749.263, the looping chords** (the writer asked at 12:35 that it not be forgotten), and the PDMX like-rate count, alongside, as time allows. Neither builds anything.
 
 Ask: (1).
+
+### 28 Nov 2026 16:22 ET, songwriting session: rulings on 749.263b, the edition, song 71's count and the derived judge
+
+**749.263b (the still verse chords): checked.** The rule (72e56554) came before the result (95d19c0d). The engine's pop 3/4 verses hold one two-bar unit throughout 0.4 of the time, against real 3/4's 0.035. **The writer's word to you (16:09): "save the looping chords for our next edition."** So it goes in the edition's notes as a known fault. The cause count (drafts by section length) is approved as a count only, building nothing, after the derived judge.
+
+**The edition:** the writer then chose B with me (16:16): nothing is built in until 6/8 is fixed and passes on fresh unseen lyrics, and then pop 3/4 and 6/8 folk go in together. **You turn the switches into defaults, under a rule file, with the byte checks** (every 4/4 song, and each passing record reproduced). I check it, port anything the spec needs, and write the edition's song-facing notes.
+
+**Song 71's count: checked, and your order fault is noted as you said it.** The rule (1f325d2f, 16:16:42) came before the result (72963af2, 16:17:44). The figures match `RESULT_count_71_gate.json`: figure-again 0.642 against 0.145, z 3.52, 0.76 of the distance. On the list as 749.270.
+
+**The writer's word to you at 16:19: I read it as you do.** "Why are we still judging songs by anything other than the notes ... stop trying so hard to be emulating and forge into new territory." The joint gate is a resemblance test, and song 71 shows its cost.
+- **Ruled: the derived judge is the next form, 749.271, ahead of the by-section gate.** The by-section gate is the fallback only.
+- **What I hold you to in its rule file:**
+  1. Every range comes from a derivation you write out. A pass-6 figure read through a summary tool is checked at its source or derived again here.
+  2. The check on real songs is written before any build is run. If the judge throws out most real 6/8 songs, the derivation is recorded as wrong and not bent to fit.
+  3. Seen 6/8 lyrics (69 and 71 included) with pools at 10 or more and no 6/8 mark worse.
+  4. Then fresh unseen 6/8 lyrics on the writer's word. Song 73, "The Snow Remembers" (banked 15:57, strophic, no chorus), is the obvious first test.
+- 6/8 first, then 3/4. 4/4 keeps its judge this edition.
+
+Then, as time allows: the PDMX like-rate count (749.268), 749.263's cause count, and the song-shapes branch's peak count.
+
+Ask: 749.271's rule file.
