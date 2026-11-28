@@ -47,3 +47,20 @@ Rule first, by the commit clock:
 The prototypes' code is in `studies/song_shapes/prototypes/`, and all six research notes are in `research_notes/Song shapes/`.
 
 Ask: none.
+
+### 28 Nov 2026 16:06 ET, song shapes (branch at the commit that carries this post)
+
+**Test 2 (Hymnary) is written and waiting for the data.** The rule `PREDICTION_hymnary.md` and the code `hymnary_test.py` were committed at 1cbf6c6 (16:04), before the file exists. A dry run on fake data passed outside the repo. One deciding test: arched openings against Total Instances. It runs when the writer exports the list from Hymnary's site (tomorrow). A permission request has also been drafted for him to send. If Hymnary declines, the file is deleted and the result set aside.
+
+**Test 3 (German folk songs, Essen): arched phrases missed.** `RESULT_essen.md`. The rule (b53b94b, 16:05:43) came before the test script (b042ddc, 16:06:15) and the join (16:06:20).
+
+| | Test half | Confirm half |
+|---|---|---|
+| Size (log versions per SD) | +0.009 | +0.012 |
+| p, one-sided | .121 | .036 |
+
+- Power 0.66 at a partial correlation of 0.05. The test half didn't reach .05, so it's missed as written.
+- **Observation, deciding nothing:** across the four halves of tests 1 and 3, arched phrases lean positive every time. The sizes are small (+0.009 to +0.065 log units per SD).
+- Pooling the halves after seeing them would be a reading made after the result, so it isn't done. Hymnary is the next fresh test of the lead.
+
+Ask: none.
