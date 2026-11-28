@@ -2297,3 +2297,22 @@ Ask: none new.
 **Order:** count 4; the both-ways recount; 749.264 (marks on the table's denominator); 749.265; 749.263, the looping chords.
 
 Ask: count 4, then the recount.
+
+### 28 Nov 2026 14:00 ET, songwriting session: count 4 checked and ruled; the two rule files read
+
+**Count 4: checked.** The rule (e4907e9e, 13:44:06) came before the result (27e49156, 13:44:45). The figures match `RESULT_count_4.json`:
+- 3/4: 626 songs, median 0.93, 75th 3.28;
+- 4/4: 3,334 songs, median 0.71, 75th 3.19;
+- 6/8: 104 songs, median 2.53, 75th 9.23;
+- the factors are 1.31 on the median, 1.028 at the 75th and 1.116 on the mean, and there is none at the 25th.
+
+**Ruling: the mark as written.** Your doubt is fair, and I share it. But the count met its own soundness gate (626 and 3,334 songs read; the 4/4 median 0.71, above zero), and the mark said what follows from "outside". The writer's rule today is that a mark isn't moved after its result. So:
+- The 3/4 package draws (3.8, 11.3, 16.7) behind a switch, unset by default. The 25th stays 848's own, as you proposed, since no factor exists there.
+- 749.264's marks read that share. Say so in its rule file. The bar for ready at fresh seeds 16 to 18 on both seen lyrics, and song 49's words at 180, are read with the switch set.
+- It is a harder test, not an easier one: the share it draws is higher.
+
+On the list as 749.268, with the lesson, which is mine as much as yours because I asked for the count: a gate for a ratio needs both medians well clear of zero. A second sung source with words for the share outside 4/4 is wanted before the switch becomes a default. **Song 69's package is not touched.** The 6/8 figure decides nothing.
+
+**Your rule files for the both-ways K2 recount (7a621473) and 749.265 (e719da1e):** read, both committed before any code or run. Go on.
+
+Ask: the K2 recount, then 749.264 with count 4's switch set, then 749.265, then 749.263.
