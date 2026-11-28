@@ -254,7 +254,12 @@ def plan(L):
     vf, vc, vt = R_["verse"]["floor"][1], R_["verse"]["centre"][1], R_["verse"]["top"][1]                                               # the kept medians: floor on the tonic, centre a third above, top a sixth above
     reg = {"Verse": [T0 + vc, T0 + vf, T0 + vt], "Chorus": [T0 + vc + lift, T0 + max(-3, min(lift, max(0, lift - 1))), T0 + vt + lift], "Bridge": [T0 + R_["bridge"]["centre"][1], T0 + R_["bridge"]["floor"][1], T0 + R_["bridge"]["top"][1]]}
     vary = [name for name, lines in L["sections"] if lines and all(how.get(f"{name}:{i}", ["fresh"])[0] == "copy" for i in range(len(lines)))]      # 839: only a section that would return note for note
-    reg = {k: [int(round(x)) for x in v] for k, v in reg.items()}; tw = [w for w, _, _, _ in LS.syllables(L["title"])] if L.get("title") else []
+    reg = {k: [int(round(x)) for x in v] for k, v in reg.items()}; span_note_ = None
+    if os.environ.get("LUTHIER_SPAN_OCTAVE", "0") == "1" and metre == "6/8":                     # trial (song 73's miss), off: the planned span (the union of the registers of the kinds the lyric sings) is at least the octave on the tonic; no table read
+        kinds_s_ = [k_ for k_ in ("Verse", "Chorus", "Bridge") if any(kk_ == k_ for _, kk_, _ in sung)] or ["Verse"]; lo_s_ = min(reg[k_][1] for k_ in kinds_s_); hi_s_ = max(reg[k_][2] for k_ in kinds_s_); want_s_ = min(12, V[1] - V[0])
+        if hi_s_ - lo_s_ < want_s_:
+            top_s_ = max(kinds_s_, key=lambda k_: (reg[k_][2], k_ == "Chorus")); span_note_ = dict(kinds=kinds_s_, span_before=hi_s_ - lo_s_, raised=top_s_, top_from=reg[top_s_][2], top_to=lo_s_ + want_s_); reg[top_s_][2] = lo_s_ + want_s_
+    tw = [w for w, _, _, _ in LS.syllables(L["title"])] if L.get("title") else []
     hooks = [f"{name}:{i}" for name, lines in L["sections"] for i, ln in enumerate(lines) if tw and " ".join(tw) in " ".join(w for w, _, _, _ in LS.syllables(ln))]     # 840: the lines that sing the title
     spec = dict(title=L["title"], metre=metre, seed=L.get("seed", 1), scale=[(x + 0) % 12 for x in SCALES[L.get("mode", "major")]], sung=sung, slots=slots, how=how,
                 registers=reg, plan=dict(lift=lift, note="838: the chorus's centre over the verse's, drawn from the kept songs' own lifts; 925: the lift of the kept song the aim is drawn from, where it has one"), hooks=hooks, vary_returns=vary, gates=[dict(type="plan lift", lift=lift, within=2), dict(type="hook beat", at_least=0.5)], clash_rule=True, borrow=dict(rhythm=0.0, figure=FIGURE_BORROW), early_entries=EARLY)      # 818: kept songs sing six bars in ten on a rhythm already sung
@@ -386,6 +391,7 @@ def plan(L):
             spec["key_asked"] = dict(key=nm_, tonic_midi=t_, registers_moved_by=sh_, tonic_pc=pc_, voice=list(Vk_), note="968: the registers are moved so the tune is drawn where it would sit in the voice, against the asked tonic")
     flags[:] = list(dict.fromkeys(flags))                                                      # 902 (749.81): each flag once
     spec.update(mrate_)
+    if span_note_: spec["span_octave"] = span_note_
     return spec, form, flags
 first_name = {}
 def bass(form_bars, tonic_midi, barlen, beats, mode):
