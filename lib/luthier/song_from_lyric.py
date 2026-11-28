@@ -189,12 +189,22 @@ def plan(L):
         if TITLE_REST:
             for k_ in title_entry_: nm_, i_ = k_.rsplit(":", 1); slots[nm_][int(i_)] = max(slots[nm_][int(i_)], sungb_[nm_][int(i_)] + 1)
         form = [(nm_, k_, (sum(slots[nm_]) + sum(slots[nm_]) % 2) if nm_ in slots else n_) for nm_, k_, n_ in form]
+    mrate_ = {}; mfac_ = 1.0
+    if os.environ.get("LUTHIER_MELISMA_RATE", "0") == "1" and metre != "4/4" and sung:      # trial (749.264), off: 848's share is drawn from the kept songs of the lyric's own syllable rate; 749.243 reads the density as sung
+        import random as _r264
+        bs_ = 60.0 / L["bpm"] * beats; br_ = slots
+        rates_ = sorted(len(x_) / (br_[nm_][i_] * bs_) for nm_, _, sy_ in sung for i_, x_ in enumerate(sy_) if x_ and br_[nm_][i_])
+        rate_ = rates_[len(rates_) // 2] if len(rates_) % 2 else 0.5 * (rates_[len(rates_) // 2 - 1] + rates_[len(rates_) // 2])
+        third_ = 0 if rate_ < 1.76 else 1 if rate_ < 2.17 else 2; q_ = [[6.0, 13.4, 21.9], [4.9, 8.8, 16.8], [1.6, 4.4, 7.4]][third_]
+        if os.environ.get("LUTHIER_MELISMA_3_4", "0") == "1" and metre == "3/4": q_ = [round(q_[0], 1), round(q_[1] * 11.3 / 8.6, 1), round(q_[2] * 16.7 / 16.2, 1)]      # 749.268, as ruled: count 4's factor at each quartile
+        drawn_ = _r264.Random(f"melisma {L.get('seed', 1)} {L['title']}").choices(q_, [0.25, 0.5, 0.25])[0]; L["melisma_quartiles"] = q_; mfac_ = 1.0 + drawn_ / 100.0
+        mrate_ = dict(melisma_rate=dict(syllables_a_second_at_the_slots=round(rate_, 3), third=("slow", "middle", "fast")[third_], quartiles=q_, share_drawn=drawn_))
     secdens_ = {}
     if os.environ.get("LUTHIER_SECTION_DENSITY", "0") in ("1", "2", "3") and sungb_:
         # trial (749.243): no section denser than the table's 75th of notes a bar; the densest line under four bars takes a bar more until the section is inside
         q75_ = T["readings_quartiles"]["notes a bar"][2]; pad5_ = style_.get("phrases") == "padded" or (metre == "6/8" and not style_ and not PLAN_6_8_FOLK); grp5_ = {k_: ks_ for ks_ in grp_.values() for k_ in ks_} if (SHARED_BARS and os.environ.get("LUTHIER_SECTION_DENSITY") != "3") else {}      # 3: the move is kept to the section that needs it
         for nm_, _, sy_ in sung:
-            while sum(len(x_) for x_ in sy_) / float(sum(sungb_[nm_])) > q75_:
+            while mfac_ * sum(len(x_) for x_ in sy_) / float(sum(sungb_[nm_])) > q75_:
                 c5_ = [(len(sy_[i_]) / float(sungb_[nm_][i_]), -i_) for i_ in range(len(sy_)) if sungb_[nm_][i_] < 4]
                 if not c5_: break
                 i5_ = -max(c5_)[1]; b5_ = sungb_[nm_][i5_] + 1
@@ -372,6 +382,7 @@ def plan(L):
             spec["registers"] = {k_: [x_ + sh_ for x_ in v_] for k_, v_ in spec["registers"].items()}
             spec["key_asked"] = dict(key=nm_, tonic_midi=t_, registers_moved_by=sh_, tonic_pc=pc_, voice=list(Vk_), note="968: the registers are moved so the tune is drawn where it would sit in the voice, against the asked tonic")
     flags[:] = list(dict.fromkeys(flags))                                                      # 902 (749.81): each flag once
+    spec.update(mrate_)
     return spec, form, flags
 first_name = {}
 def bass(form_bars, tonic_midi, barlen, beats, mode):
@@ -536,7 +547,7 @@ def melisma_notes(ns, L, scale, key="midi", how=None, cap=None, share=None, clas
     sits on a word's last syllable (kept 94 in 100), two and a half times as often at a line's end (kept 20 against 8), on a note a quarter long or more, and its
     second note is the scale step below (kept: the first move down 59 in 100; two notes 73 in 100). The readings were taken before; the record keeps both."""
     import random as _r2
-    rng = _r2.Random(f"melisma {L.get('seed', 1)} {L['title']}"); share_ = rng.choices([ORN["song_q"][0], ORN["song_median"], ORN["song_q"][1]], [0.25, 0.5, 0.25])[0] / 100.0; share = share_ if share is None else share / 100.0      # 932 (749.110): the aimed song's own share, where the song has an aim
+    rng = _r2.Random(f"melisma {L.get('seed', 1)} {L['title']}"); share_ = rng.choices(L.get("melisma_quartiles") or [ORN["song_q"][0], ORN["song_median"], ORN["song_q"][1]], [0.25, 0.5, 0.25])[0] / 100.0; share = share_ if share is None else share / 100.0      # 932 (749.110): the aimed song's own share, where the song has an aim
     lo = min(n[key] for n in ns); hi_ = max(n[key] for n in ns); cands = []; w = []; ends = []
     def second_(i, n):                                                                       # 967 (749.225; studies/returning_clash), used only where clash is given: the second note of a melisma on syllable i, or None where both the step below and the step above are shut out
         d1_ = max(3, (n["dur"] // 2) // 3 * 3); fol_ = lambda q_: next((j_ for j_, m_ in enumerate(ns[i + 1:]) if m_[key] != q_), len(ns) - i - 1)
