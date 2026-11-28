@@ -11,13 +11,13 @@ For the engine, that pattern changes how five rules should be read [OUR INFERENC
 
 Leaning on one pitch also splits into two variables, a tonal anchor and a leaned-on pitch. Raga and makam show that these can be different notes [OUR INFERENCE, from MEASURED qualitative sources]. The evidence still gives none of the engine's numbers directly. No region reports any of these: a stressed-syllable share by beat in triple metre, an anticipation rate in 3/4 or 6/8, a count of distinct bar rhythms per section, a per-song commonest-pitch share, or a call-to-response length ratio. Every value below is a prior for the maintainer to test rule first. None is a result.
 
-**How to read this report.** Every claim carries one of three labels. **[MEASURED]** means a study or corpus count reports it. **[THEORY ONLY]** means a published model or description states it with no data behind that point. **[OUR INFERENCE]** means it was worked out in the notes or here, and no source states it. The project's own counts from [fixlist_v54.md](/home/claude/wm_context/fixlist_v54.md) are labelled MEASURED (project count).
+**How to read this report.** Every claim carries one of three labels. **[MEASURED]** means a study or corpus count reports it. **[THEORY ONLY]** means a published model or description states it with no data behind that point. **[OUR INFERENCE]** means it was worked out in the notes or here, and no source states it. The project's own counts from [fixlist_v54.md](../../songs/p68/fixlist_v54.md) are labelled MEASURED (project count).
 
 On reading routes: unless a citation says otherwise, every source was read through a summarising web-fetch tool, not as the original. **Every exact figure must be checked against the original before it goes into a rule file.** Sources read only through an abstract, a catalogue record or another paper are marked inline. Three were read directly as full text: Bozkurt 2014, Bozkurt 2015 and Cano & Beveridge 2019. The reading route and a check flag for every source are in `5_regional_dialects.sources.json`.
 
 What was excluded: no TheSession.org data was opened or used. Papers built mainly on it are mentioned only with a flag. No figure from the project's withdrawn studies appears. Nothing restricted, sacred, ceremonial or healing was opened or counted, and nothing in this report recommends using such material.
 
-The report builds on the three earlier world-music reports (`1_rhythm_and_metre.md`, `2_melody_pitch_psychoacoustics.md`, `3_form_and_repetition.md`) and on [Mathematics of fitting words to metre](/home/claude/wm_context/Mathematics%20of%20fitting%20words%20to%20metre.md). It refers to their findings rather than repeating them.
+The report builds on the three earlier world-music reports (`1_rhythm_and_metre.md`, `2_melody_pitch_psychoacoustics.md`, `3_form_and_repetition.md`) and on [Mathematics of fitting words to metre](https://github.com/RightRevJF/zeneng-pipeline/blob/luthier-v8-stage1/reports/Mathematics%20of%20fitting%20words%20to%20metre.md). It refers to their findings rather than repeating them.
 
 ## Sub-Saharan Africa and the diaspora alternate voices three times as often as Europe, by our count
 
@@ -266,7 +266,7 @@ Every corpus or archive named in this report is listed below with its licence an
 | Corpus or archive | Licence | Machine processing | Source |
 |---|---|---|---|
 | Hooktheory 3/4 and 6/4 clips (project holding) | CC BY-NC-SA 3.0 if from the Sheet Sage release; that origin **unconfirmed** | Non-commercial, share-alike, if so | [Sheet Sage README](https://github.com/edychat/sheetsage) |
-| 3/4 and 6/8 lead sheets (Wikifonia-derived) | **Licence unconfirmed**; songs largely in copyright | Unconfirmed; store aggregates only | [Report 1, licence table](/home/claude/zeneng-pipeline/reports/world_music/1_rhythm_and_metre.md) |
+| 3/4 and 6/8 lead sheets (Wikifonia-derived) | **Licence unconfirmed**; songs largely in copyright | Unconfirmed; store aggregates only | [Report 1, licence table](../../reports/world_music/1_rhythm_and_metre.md) |
 | Essen Folksong Collection, including the Chinese sets | **Licence unconfirmed**; legal status "unclear"; the music21 copy is for non-commercial use | Non-commercial research appears allowed; confirm | [music21 licence file](https://piano.thomer.com/venv/lib/python3.13/site-packages/music21/corpus/essenFolksong/license.txt); [KernScores data](https://kernscores.stanford.edu/help/data) |
 | OpenScore Lieder | CC0 (not rechecked) | Yes | [OpenScore Lieder](https://github.com/OpenScore/Lieder) |
 | Meertens Tune Collections | CC BY-NC-SA 3.0 (not rechecked) | Non-commercial | [MTC](https://www.liederenbank.nl/mtc/) |
@@ -301,7 +301,7 @@ Every corpus or archive named in this report is listed below with its licence an
 | ACMUS-MIR bambuco set | Article CC BY 4.0; data **licence unconfirmed** | Unknown | [ACMUS-MIR](https://acmus-mir.github.io/project/meterextraction) |
 | corpusCOFLA (flamenco) | **Licence unconfirmed** | Unknown | [Kroher et al. 2015](https://arxiv.org/abs/1510.04029v1) |
 | Nottingham Music Database | **Licence unconfirmed** | Unknown | [NMD](https://abc.sourceforge.net/NMD/) |
-| TheSession.org | Licence bars AI processing | **Never used** | [Report 1, licence table](/home/claude/zeneng-pipeline/reports/world_music/1_rhythm_and_metre.md) |
+| TheSession.org | Licence bars AI processing | **Never used** | [Report 1, licence table](../../reports/world_music/1_rhythm_and_metre.md) |
 
 Two licence entries from earlier passes change here. Weimar was "licence unconfirmed" in report 2 and is ODbL. Cantometrics was "unconfirmed" in reports 2 and 3 and is now a stated conflict, read as non-commercial [MEASURED, licence pages as read]. SymbTr's share-alike term would bind any derived table the project publishes [OUR INFERENCE].
 

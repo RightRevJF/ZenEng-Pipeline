@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "world-music SUMMARY",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "World music research: the ten most useful findings",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "report 2",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "World music pass 2: melody, pitch and psychoacoustics",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/2_melody_pitch_psychoacoustics.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "report 3",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "World music pass 3: form and repetition",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/3_form_and_repetition.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "report 4",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "Music shares language's grid, not its dictionary (world music pass 4)",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/4_music_as_language.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "report 1",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "World music pass 1: rhythm and metre",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/1_rhythm_and_metre.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Grammar of great music",
+    "authors": "Project (Luthier research)",
+    "year": 2026,
+    "title": "Lasting songs share a skeleton, not a language",
+    "url": "/home/claude/zeneng-pipeline/reports/Grammar%20of%20great%20music.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "expectation_reward.md",
+    "authors": "Project (Luthier research notes)",
+    "year": 2026,
+    "title": "Musical expectation, information theory and reward as a candidate grammar of great music",
+    "url": "/home/claude/research_notes/Grammar%20of%20great%20music/expectation_reward.md",
+    "read_as": "full text",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Salimpoor et al. 2011",
+    "authors": "Salimpoor, V. N. et al.",
+    "year": 2011,
+    "title": "Anatomically distinct dopamine release during anticipation and experience of peak emotion to music. Nature Neuroscience",
+    "url": "https://www.zlab.mcgill.ca/publications/docs/salimpoor_2011_nn.pdf",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Salimpoor et al. 2013",
+    "authors": "Salimpoor, V. N. et al.",
+    "year": 2013,
+    "title": "Interactions between the nucleus accumbens and auditory cortices predict music reward value. Science 340:216-219",
+    "url": "https://www.zlab.mcgill.ca/publications/docs/Science-2013-Salimpoor-216-9.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Ferreri et al. 2019",
+    "authors": "Ferreri, L. et al.",
+    "year": 2019,
+    "title": "Dopamine modulates the reward experiences elicited by music. PNAS (read through a press release and PubMed record only)",
+    "url": "https://www.neurociencies.ub.edu/?p=828",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Ferreri et al. 2019, PubMed",
+    "authors": "Ferreri, L. et al.",
+    "year": 2019,
+    "title": "PubMed record of Ferreri et al. 2019 (PMID 30670642)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30670642/",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Mas-Herrero et al. 2021",
+    "authors": "Mas-Herrero, E., Dagher, A., Farrés-Franch, M. & Zatorre, R. J.",
+    "year": 2021,
+    "title": "Unraveling the temporal dynamics of reward signals in music-induced pleasure with TMS. Journal of Neuroscience 41(17):3889-3899 (full text PDF, CC BY-NC-SA 4.0)",
+    "url": "https://diposit.ub.edu/bitstreams/bce14833-c6f3-412b-9e41-4e4d10c535f2/download",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gold et al. 2019 PNAS",
+    "authors": "Gold, B. P., Mas-Herrero, E., Zeighami, Y., Benovoy, M., Dagher, A. & Zatorre, R. J.",
+    "year": 2019,
+    "title": "Musical reward prediction errors engage the nucleus accumbens and motivate learning. PNAS 116(8):3310-3315 (press account only)",
+    "url": "https://neurosciencenews.com/music-reward-unexpected-10724/",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gold et al. 2019 PNAS, record",
+    "authors": "Gold, B. P. et al.",
+    "year": 2019,
+    "title": "PolyPublie record of Gold et al. 2019 PNAS",
+    "url": "https://publications.polymtl.ca/43352/",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Shany et al. 2019",
+    "authors": "Shany, O. et al.",
+    "year": 2019,
+    "title": "Surprise-related activation in the nucleus accumbens interacts with music-induced pleasantness. Social Cognitive and Affective Neuroscience 14(4):459-470",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6523415",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Mas-Herrero et al. 2014",
+    "authors": "Mas-Herrero, E. et al.",
+    "year": 2014,
+    "title": "Dissociation between musical and monetary reward responses in specific musical anhedonia. Current Biology",
+    "url": "https://www.ub.edu/brainvitge/wp-content/uploads/2014/12/Mas_Current_Biology_2014.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Martínez-Molina et al. 2016",
+    "authors": "Martínez-Molina, N. et al.",
+    "year": 2016,
+    "title": "Neural correlates of specific musical anhedonia. PNAS (mirror copy)",
+    "url": "https://Www.Gwern.net/doc/music/music-distraction/2016-martnezmolina.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Solberg & Dibben 2019",
+    "authors": "Solberg, R. T. & Dibben, N.",
+    "year": 2019,
+    "title": "Peak experiences with electronic dance music: subjective experiences, physiological responses, and musical characteristics of the break routine. Music Perception",
+    "url": "https://eprints.whiterose.ac.uk/145911/1/Solberg%26Dibben2019.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Egermann et al. 2015",
+    "authors": "Egermann, H., Fernando, N., Chuen, L. & McAdams, S.",
+    "year": 2015,
+    "title": "Music induces universal emotion-related psychophysiological responses: comparing Canadian listeners to Congolese Pygmies. Frontiers in Psychology 5:1341",
+    "url": "https://frontiersin.org/articles/10.3389/fpsyg.2014.01341/full",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Vuust et al. 2022",
+    "authors": "Vuust, P. et al.",
+    "year": 2022,
+    "title": "Music in the brain. Nature Reviews Neuroscience",
+    "url": "https://discovery.ucl.ac.uk/10148463/8/Friston_Vuust_et_al_NRN.pdf",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Kathios et al. 2024",
+    "authors": "Kathios, N. et al.",
+    "year": 2024,
+    "title": "Bohlen-Pierce novel-scale study of prediction, preference and exposure (Psychological Science; title as in earlier pass, to check)",
+    "url": "https://par.nsf.gov/servlets/purl/10516817",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gold et al. 2019 J Neurosci",
+    "authors": "Gold, B. P., Pearce, M. T., Mas-Herrero, E., Dagher, A. & Zatorre, R. J.",
+    "year": 2019,
+    "title": "Predictability and uncertainty in the pleasure of music: a reward for learning? Journal of Neuroscience",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gold et al. 2023",
+    "authors": "Gold, B. P., Pearce, M. T., McIntosh, A. R., Chang, C., Dagher, A. & Zatorre, R. J.",
+    "year": 2023,
+    "title": "Naturalistic fMRI follow-up of musical predictability and pleasure. Frontiers in Neuroscience (title to check)",
+    "url": "https://frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1209398/pdf",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Cheung et al. 2019 and 2023",
+    "authors": "Cheung, V. K. M. et al.",
+    "year": 2019,
+    "title": "Uncertainty and surprise jointly predict musical pleasure (Current Biology 2019) and the 2023 reanalysis; parameter priors taken via expectation_reward.md",
+    "url": "https://pure.mpg.de/pubman/item/item_3558121_1/component/file_3558256/Cheung_2023.pdf",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "de Fleurian et al. 2024",
+    "authors": "de Fleurian, R., Clemente, A., Benetos, E. & Pearce, M. T.",
+    "year": 2024,
+    "title": "Large-scale study of musical expectation and chill onsets (bioRxiv preprint; title to check); dataset of 1,019 pieces and 1,806 onsets",
+    "url": "https://www.biorxiv.org/content/10.1101/2024.10.02.616280.full.pdf",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": "licence unconfirmed (dataset)"
+  },
+  {
+    "id": "de Fleurian & Pearce 2021",
+    "authors": "de Fleurian, R. & Pearce, M. T.",
+    "year": 2021,
+    "title": "Corpus analysis of chills-eliciting music, ChiM corpus (i-Perception)",
+    "url": "https://rcastoragev2.blob.core.windows.net/0695c63ed1e5b482bf323b2bf1d15ab4/PMC8323431.pdf",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": "licence unconfirmed (ChiM corpus)"
+  },
+  {
+    "id": "Madison & Schiölde 2017",
+    "authors": "Madison, G. & Schiölde, G.",
+    "year": 2017,
+    "title": "Repeated listening increases the liking for music regardless of its complexity. Frontiers in Neuroscience",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5374342",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Mallik et al. 2017",
+    "authors": "Mallik, A., Chanda, M. L. & Levitin, D. J.",
+    "year": 2017,
+    "title": "Anhedonia to music and mu-opioids: evidence from the administration of naltrexone. Scientific Reports 7:41952",
+    "url": "https://www.nature.com/articles/srep41952",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Mas-Herrero et al. 2023",
+    "authors": "Mas-Herrero, E., Ferreri, L., Cardona, G., Zatorre, R. J., Pla-Juncà, F., Antonijoan, R. M., Riba, J., Valle, M. & Rodríguez-Fornells, A.",
+    "year": 2023,
+    "title": "The role of opioid transmission in music-induced pleasure. Annals of the New York Academy of Sciences 1520:105-114 (title to check)",
+    "url": "https://ddd.uab.cat/pub/artpub/2023/302812/302812.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Laeng et al. 2021",
+    "authors": "Laeng, B., Garvija, L., Løseth, G., Eikemo, M., Ernst, G. & Leknes, S.",
+    "year": 2021,
+    "title": "'Defrosting' music chills with naltrexone: the role of endogenous opioids for the intensity of musical pleasure. Consciousness and Cognition 90:103105 (read through a citing 2024 CABN article and Mas-Herrero 2023)",
+    "url": "https://link.springer.com/article/10.3758/s13415-024-01168-x",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Laeng et al. 2021, UiO record",
+    "authors": "Laeng, B. et al.",
+    "year": 2021,
+    "title": "UiO repository record of Laeng et al. 2021",
+    "url": "https://duo.uio.no/handle/10852/72011",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Putkinen et al. 2025",
+    "authors": "Putkinen, V. et al.",
+    "year": 2025,
+    "title": "PET-fMRI study of mu-opioid receptor binding during pleasurable music. European Journal of Nuclear Medicine and Molecular Imaging (title to check)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316753/",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Dunbar et al. 2012",
+    "authors": "Dunbar, R. I. M. et al.",
+    "year": 2012,
+    "title": "Performance of music elevates pain threshold and positive affect. Evolutionary Psychology 10(4) (press account only)",
+    "url": "https://www.salon.com/2012/11/23/music_gets_you_high/",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Weinstein et al. 2016",
+    "authors": "Weinstein, D., Launay, J., Pearce, E., Dunbar, R. I. M. & Stewart, L.",
+    "year": 2016,
+    "title": "Singing and social bonding: changes in connectivity and pain threshold as a function of group size. Evolution and Human Behavior",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856205",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Plomp & Levelt 1965",
+    "authors": "Plomp, R. & Levelt, W. J. M.",
+    "year": 1965,
+    "title": "Tonal consonance and critical bandwidth. Journal of the Acoustical Society of America",
+    "url": "https://www.mpi.nl/publications/item66382/tonal-consonance-and-critical-bandwidth",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Harrison & Pearce 2020",
+    "authors": "Harrison, P. M. C. & Pearce, M. T.",
+    "year": 2020,
+    "title": "Simultaneous consonance in music perception and composition. Psychological Review",
+    "url": "https://core.ac.uk/download/228298307.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "McDermott, Lehr & Oxenham 2010",
+    "authors": "McDermott, J. H., Lehr, A. J. & Oxenham, A. J.",
+    "year": 2010,
+    "title": "Individual differences reveal the basis of consonance. Current Biology",
+    "url": "https://mcdermottlab.mit.edu/papers/McDermott_Lehr_Oxenham_2010_consonance_individual_differences.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Witek et al. 2014",
+    "authors": "Witek, M. A. G., Clarke, E. F., Wallentin, M., Kringelbach, M. L. & Vuust, P.",
+    "year": 2014,
+    "title": "Syncopation, body-movement and pleasure in groove music. PLOS ONE",
+    "url": "https://www.scienceopen.com/document_file/d9d000f1-421f-4984-8e28-d5dc02f2762e/PubMedCentral/d9d000f1-421f-4984-8e28-d5dc02f2762e.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: licence unconfirmed"
+  },
+  {
+    "id": "Eerola et al. 2021",
+    "authors": "Eerola, T., Vuoskoski, J. K., Kautiainen, H., Peltola, H.-R., Putkinen, V. & Schäfer, K.",
+    "year": 2021,
+    "title": "Being moved by listening to unfamiliar sad music induces reward-related hormonal changes in empathic listeners. Annals of the New York Academy of Sciences 1502:121-131 (repository record only) (title to check)",
+    "url": "https://dro.dur.ac.uk/33627",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Schladt et al. 2017",
+    "authors": "Schladt, T. M. et al.",
+    "year": 2017,
+    "title": "Choir versus solo singing: effects on mood, and salivary oxytocin and cortisol concentrations. Frontiers in Human Neuroscience",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00430/full",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Kreutz 2014; Fancourt et al. 2016; Grape et al. (2002 or 2003)",
+    "authors": "Kreutz, G.; Fancourt, D. et al.; Grape, C. et al.",
+    "year": null,
+    "title": "Choir and singing oxytocin studies relayed by Schladt et al. 2017 (originals not read; Grape year to check)",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00430/full",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Keeler et al. 2015",
+    "authors": "Keeler, J. R. et al.",
+    "year": 2015,
+    "title": "The neurochemistry and social flow of singing: bonding and oxytocin. Frontiers in Human Neuroscience",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00518/full",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Ooishi et al. 2017",
+    "authors": "Ooishi, Y. et al.",
+    "year": 2017,
+    "title": "Increase in salivary oxytocin and decrease in salivary cortisol after listening to relaxing slow-tempo and exciting fast-tempo music. PLOS ONE (read via PMC and a PDF copy)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5718605",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Tarr et al. 2015",
+    "authors": "Tarr, B., Launay, J., Cohen, E. & Dunbar, R.",
+    "year": 2015,
+    "title": "Synchrony and exertion during dance independently raise pain threshold and encourage social bonding. Biology Letters",
+    "url": "https://bura.brunel.ac.uk/bitstream/2438/12538/1/Fulltext.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Tarr 2014",
+    "authors": "Tarr, B.",
+    "year": 2014,
+    "title": "Oxford DPhil thesis on synchrony, dance, pain threshold and social bonding (only the abstract and opening read; title to check)",
+    "url": "https://ora.ox.ac.uk/objects/uuid:a65086c0-2032-4542-9ba0-56510b9f9bf6/files/dk930bx17z",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Pearce, Launay & Dunbar 2015",
+    "authors": "Pearce, E., Launay, J. & Dunbar, R. I. M.",
+    "year": 2015,
+    "title": "The ice-breaker effect: singing mediates fast social bonding. Royal Society Open Science",
+    "url": "https://ora.ox.ac.uk/objects/uuid:e02457e7-5a9a-47d5-9bfb-65bf0f08b13f/files/m89585b363bfb8ac374f074e62750e40f",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Rennung & Göritz 2016",
+    "authors": "Rennung, M. & Göritz, A. S.",
+    "year": 2016,
+    "title": "Prosocial consequences of interpersonal synchrony: a meta-analysis. Zeitschrift für Psychologie",
+    "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/97119/2151-2604_a000252.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Atwood, Schachner & Mehr 2022",
+    "authors": "Atwood, S., Schachner, A. & Mehr, S. A.",
+    "year": 2022,
+    "title": "Expectancy effects threaten the inferential validity of synchrony-prosociality research. Open Mind (title to check)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987344",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Kirschner & Tomasello 2010",
+    "authors": "Kirschner, S. & Tomasello, M.",
+    "year": 2010,
+    "title": "Joint music making promotes prosocial behavior in 4-year-old children. Evolution and Human Behavior",
+    "url": "https://www.eva.mpg.de/documents/Elsevier/Kirschner_Joint_EvolHumBeh_2010_1552719.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Baier et al. 2021",
+    "authors": "Baier, D., Wöllner, C. & Wolf, A. (authors as given in the notes; check)",
+    "year": 2021,
+    "title": "Kindergarten field test of joint singing and helping (Frontiers in Psychology; title to check)",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.784255",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bowsher-Murray et al., preprint",
+    "authors": "Bowsher-Murray, C., Jones, C. R. G. & von dem Hagen, E.",
+    "year": null,
+    "title": "Affiliative effects of interpersonal synchrony (preprint manuscript; year to check)",
+    "url": "https://orca.cardiff.ac.uk/154446/1/Affiliative%20Effects%20of%20Interpersonal%20Synchrony%20-%20PrePrint%20Manuscript.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Savage et al. 2021, response",
+    "authors": "Savage, P. E., Loui, P., Tarr, B., Schachner, A., Glowacki, L., Mithen, S. & Fitch, W. T.",
+    "year": 2021,
+    "title": "Toward inclusive theories of the evolution of musicality (authors' response). Behavioral and Brain Sciences",
+    "url": "https://par.nsf.gov/servlets/purl/10333130",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Mehr et al. 2021",
+    "authors": "Mehr, S. A., Krasnow, M. M., Bryant, G. A. & Hagen, E. H.",
+    "year": 2021,
+    "title": "Origins of music in credible signaling. Behavioral and Brain Sciences (via report 4)",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/4_music_as_language.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Savage et al. 2015; Mehr et al. 2019",
+    "authors": "Savage, P. E. et al.; Mehr, S. A. et al.",
+    "year": 2015,
+    "title": "Statistical universals reveal the structures and functions of human music (PNAS 2015); Universality and diversity in human song (Science 2019); figures via report 3 and SUMMARY",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/3_form_and_repetition.md",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Berkowska & Dalla Bella 2013",
+    "authors": "Berkowska, M. & Dalla Bella, S.",
+    "year": 2013,
+    "title": "Uncovering phenotypes of poor-pitch singing: the Sung Performance Battery (Frontiers in Psychology; via report 6, title to check)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3799299",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Pfordresher & Demorest 2020",
+    "authors": "Pfordresher, P. Q. & Demorest, S. M.",
+    "year": 2020,
+    "title": "Seattle Singing Accuracy Protocol chapter (AIRS anthology)",
+    "url": "https://ubwp.buffalo.edu/apal-pfordresher/wp-content/uploads/sites/79/2022/01/PfordresherDemorest_2020_AIRS_chapter.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bernardi, Porta & Sleight 2006",
+    "authors": "Bernardi, L., Porta, C. & Sleight, P.",
+    "year": 2006,
+    "title": "Cardiovascular, cerebrovascular, and respiratory changes induced by different types of music in musicians and non-musicians: the importance of silence. Heart 92",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1860846",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bernardi et al. 2009",
+    "authors": "Bernardi, L. et al.",
+    "year": 2009,
+    "title": "Dynamic interactions between musical, cardiovascular, and cerebral rhythms in humans. Circulation 119",
+    "url": "https://www.psych.mcgill.ca/labs/mcl/pdf/nicolo6.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Koelsch & Jäncke 2015",
+    "authors": "Koelsch, S. & Jäncke, L.",
+    "year": 2015,
+    "title": "Music and the heart. European Heart Journal",
+    "url": "https://doc.rero.ch/record/298843/files/ehv430.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Ellis & Thayer 2010",
+    "authors": "Ellis, R. J. & Thayer, J. F.",
+    "year": 2010,
+    "title": "Music and autonomic nervous system (dys)function. Music Perception (also relays Ellis 2009 and Hodges 2010)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3011183",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Watanabe, Ooishi & Kashino 2015",
+    "authors": "Watanabe, K., Ooishi, Y. & Kashino, M.",
+    "year": 2015,
+    "title": "Sympathetic tone induced by high acoustic tempo requires fast respiration. PLOS ONE (title to check)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0135589",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "de Witte et al. 2020",
+    "authors": "de Witte, M. et al.",
+    "year": 2020,
+    "title": "Effects of music interventions on stress-related outcomes: a systematic review and two meta-analyses. Health Psychology Review",
+    "url": "https://pure.uva.nl/ws/files/58927620/Effects_of_music_interventions_on_stress_related_outcomes_a_systematic_review_and_two_meta_analyses.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bradt, Dileo & Shim 2013",
+    "authors": "Bradt, J., Dileo, C. & Shim, M.",
+    "year": 2013,
+    "title": "Music interventions for preoperative anxiety. Cochrane Database of Systematic Reviews CD006908 (summary page only)",
+    "url": "https://www.cochrane.org/CD006908/ANAESTH_music-interventions-preoperative-anxiety",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "SMJ perioperative review",
+    "authors": "Author not confirmed",
+    "year": null,
+    "title": "Using music interventions in perioperative care. Southern Medical Journal",
+    "url": "https://sma.org/southern-medical-journal/article/using-music-interventions-in-perioperative-care/",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Thoma et al. 2013",
+    "authors": "Thoma, M. V. et al.",
+    "year": 2013,
+    "title": "The effect of music on the human stress response. PLOS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0070156",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Koelsch et al. 2011",
+    "authors": "Koelsch, S. et al.",
+    "year": 2011,
+    "title": "Effects of music listening on cortisol levels and propofol consumption during spinal anesthesia. Frontiers in Psychology (title to check)",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2011.00058/full",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Linnemann et al. 2015",
+    "authors": "Linnemann, A. et al.",
+    "year": 2015,
+    "title": "Music listening as a means of stress reduction in daily life. Psychoneuroendocrinology (title to check)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26142566/",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bainbridge et al. 2021",
+    "authors": "Bainbridge, C. M., Bertolo, M. et al.",
+    "year": 2021,
+    "title": "Infants relax in response to unfamiliar foreign lullabies. Nature Human Behaviour (abstract and figure captions only)",
+    "url": "https://www.nature.com/articles/s41562-020-00963-z",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Trehub, Unyk & Trainor 1993",
+    "authors": "Trehub, S. E., Unyk, A. M. & Trainor, L. J.",
+    "year": 1993,
+    "title": "Adults identify infant-directed music across cultures. Infant Behavior and Development 16",
+    "url": "https://trainorlab.mcmaster.ca/publications/pdfs/1993_Trainor_Unyk.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gomez & Danuser 2007",
+    "authors": "Gomez, P. & Danuser, B.",
+    "year": 2007,
+    "title": "Relationships between musical structure and psychophysiological measures of emotion. Emotion 7:377-387",
+    "url": "https://scispace.com/pdf/relationships-between-musical-structure-and-4ky190bfpa.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: licence unconfirmed"
+  },
+  {
+    "id": "Sci. Rep. 2021 concert study",
+    "authors": "Probably Czepiel, A. et al. (authors and title not captured; check)",
+    "year": 2021,
+    "title": "Live string-quintet concert study of audience physiological synchrony. Scientific Reports, s41598-021-00492-3",
+    "url": "https://www.nature.com/articles/s41598-021-00492-3",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Gingras et al. 2015",
+    "authors": "Gingras, B., Marin, M. M., Puig-Waldmüller, E. & Fitch, W. T.",
+    "year": 2015,
+    "title": "The eye is listening: music-induced arousal and individual differences predict pupillary responses. Frontiers in Human Neuroscience",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00619/full",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: licence unconfirmed"
+  },
+  {
+    "id": "Bianco et al.",
+    "authors": "Bianco, R., Ptasczynski, L. E. & Omigie, D.",
+    "year": null,
+    "title": "Pupil responses to pitch deviants reflect predictability of melodic sequences (manuscript; year and title to check)",
+    "url": "https://eprints-gro.gold.ac.uk/27737/3/Manuscript_revised_bl.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: licence unconfirmed"
+  },
+  {
+    "id": "Joshi et al. 2016",
+    "authors": "Joshi, S., Li, Y., Kalwani, R. M. & Gold, J. I.",
+    "year": 2016,
+    "title": "Relationships between pupil diameter and neuronal activity in the locus coeruleus, colliculi, and cingulate cortex. Neuron",
+    "url": "https://www.cnbc.cmu.edu/braingroup/papers/Joshi_etal_2016.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Megemont et al. 2022",
+    "authors": "Megemont, M., McBurney-Lin, J. & Yang, H.",
+    "year": 2022,
+    "title": "Pupil diameter is not an accurate real-time readout of locus coeruleus activity. eLife (title to check)",
+    "url": "https://cdn.elifesciences.org/articles/70510/elife-70510-v1.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Spiech et al. 2022",
+    "authors": "Spiech, C., Sioros, G., Endestad, T., Danielsen, A. & Laeng, B.",
+    "year": 2022,
+    "title": "Pupil drift rate indexes groove ratings. Scientific Reports (CC BY 4.0)",
+    "url": "https://rcastoragev2.blob.core.windows.net/f837f4ba61ad91ac3dcc4ada36471047/PMC9270355.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: view-only on OSF, licence unconfirmed"
+  },
+  {
+    "id": "Matthews et al. 2020",
+    "authors": "Matthews, T. E., Witek, M. A. G., Lund, T., Vuust, P. & Penhune, V. B.",
+    "year": 2020,
+    "title": "The sensation of groove engages motor and reward networks. NeuroImage 214:116768 (CC BY-NC-ND 4.0)",
+    "url": "https://research.birmingham.ac.uk/en/publications/the-sensation-of-groove-engages-motor-and-reward-networks/",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Stupacher et al. 2013",
+    "authors": "Stupacher, J., Hove, M. J., Novembre, G., Schütz-Bosbach, S. & Keller, P. E.",
+    "year": 2013,
+    "title": "Musical groove modulates motor cortex excitability: a TMS investigation. Brain and Cognition 82:127-136",
+    "url": "https://researchers.westernsydney.edu.au/en/publications/musical-groove-modulates-motor-cortex-excitability-a-tms-investig/",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Etani et al. 2018",
+    "authors": "Etani, T., Marui, A., Kawase, S. & Keller, P. E.",
+    "year": 2018,
+    "title": "Optimal tempo for groove: its relation to directions of body movement and Japanese nori. Frontiers in Psychology",
+    "url": "https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00462/text",
+    "read_as": "abstract",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Senn et al. 2018",
+    "authors": "Senn, O., Kilchenmann, L., Bechtold, T. & Hoesl, F.",
+    "year": 2018,
+    "title": "Groove in drum patterns as a function of both rhythmic properties and listeners' attitudes. PLOS ONE (title to check)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199604",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Senn et al. 2018 dataset",
+    "authors": "Senn, O. et al.",
+    "year": 2018,
+    "title": "Groove rating dataset (Zenodo record 1215349); contents (ratings only or transcriptions) unconfirmed",
+    "url": "https://zenodo.org/record/1215349",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": "CC BY 4.0 (machine processing allowed with attribution)"
+  },
+  {
+    "id": "Janata, Tomic & Haberman 2012 via Hurley et al. 2014",
+    "authors": "Hurley, B. K., Martens, P. A. & Janata, P. (relaying Janata, Tomic & Haberman 2012)",
+    "year": 2014,
+    "title": "Spontaneous sensorimotor coupling with multipart music. JEP: Human Perception and Performance (relays Sensorimotor coupling in music and the psychology of the groove, JEP: General 2012)",
+    "url": "https://escholarship.org/content/qt06k2j4h8/qt06k2j4h8.pdf?t=plo4qb",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Styns et al. 2007",
+    "authors": "Styns, F., van Noorden, L., Moelants, D. & Leman, M.",
+    "year": 2007,
+    "title": "Walking on music. Human Movement Science 26:769-785",
+    "url": "https://core.ac.uk/download/55699008.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: licence unconfirmed"
+  },
+  {
+    "id": "Leman et al. 2013",
+    "authors": "Leman, M., Moelants, D., Varewyck, M., Styns, F., van Noorden, L. & Martens, J.-P.",
+    "year": 2013,
+    "title": "Activating and relaxing music entrains the speed of beat synchronized walking. PLOS ONE 8:e67932",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067932",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "stimuli: audio licence unconfirmed"
+  },
+  {
+    "id": "McIntosh et al. 1997",
+    "authors": "McIntosh, G. C., Brown, S. H., Rice, R. R. & Thaut, M. H.",
+    "year": 1997,
+    "title": "Rhythmic auditory-motor facilitation of gait patterns in patients with Parkinson's disease. JNNP 62:22-26",
+    "url": "https://doi.org/10.1136/jnnp.62.1.22",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Ghai & Ghai 2019",
+    "authors": "Ghai, S. & Ghai, I.",
+    "year": 2019,
+    "title": "Effects of (music-based) rhythmic auditory cueing training on gait and posture post-stroke: a systematic review and dose-response meta-analysis. Scientific Reports (title to check)",
+    "url": "https://www.nature.com/articles/s41598-019-38723-3",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Terry et al. 2020",
+    "authors": "Terry, P. C., Karageorghis, C. I., Curran, M. L., Martin, O. V. & Parsons-Smith, R. L.",
+    "year": 2020,
+    "title": "Effects of music in exercise and sport: a meta-analytic review. Psychological Bulletin (accepted manuscript)",
+    "url": "https://bura.brunel.ac.uk/bitstream/2438/19875/1/FullText-AAM.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Sloboda 1991",
+    "authors": "Sloboda, J. A.",
+    "year": 1991,
+    "title": "Music structure and emotional response: some empirical findings. Psychology of Music 19 (read through a blog summary only)",
+    "url": "https://musicbrainerblogger.blogspot.com/2008/12/music-structure-and-emotional-response.html",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "THE report on Sloboda",
+    "authors": "Times Higher Education",
+    "year": null,
+    "title": "Press report of Sloboda's performance study with ten pianists' Chopin recordings",
+    "url": "https://www.timeshighereducation.com/node/9329",
+    "read_as": "via another source",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bannister & Eerola 2018",
+    "authors": "Bannister, S. & Eerola, T.",
+    "year": 2018,
+    "title": "Suppressing the chills: effects of musical manipulation on the chills response. Frontiers in Psychology (also relays Guhn et al. 2007, Grewe et al. 2007, Panksepp 1995)",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02046/pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Bannister & Eerola 2021",
+    "authors": "Bannister, S. & Eerola, T.",
+    "year": 2021,
+    "title": "Study of social versus structural framing and two types of musical chills (PACA; title to check)",
+    "url": "https://durham-repository.worktribe.com/OutputFile/1234646",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "chill timestamps: licence unconfirmed"
+  },
+  {
+    "id": "Mori & Iwanaga 2017",
+    "authors": "Mori, K. & Iwanaga, M.",
+    "year": 2017,
+    "title": "Two types of peak emotional responses to music: the psychophysiology of chills and tears. Scientific Reports",
+    "url": "https://www.nature.com/articles/srep46063",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Wassiliwizky et al. 2017",
+    "authors": "Wassiliwizky, E. et al.",
+    "year": 2017,
+    "title": "The emotional power of poetry: neural circuitry, psychophysiology and compositional principles. Social Cognitive and Affective Neuroscience",
+    "url": "https://refubium.fu-berlin.de/bitstream/fub188/20311/1/nsx069.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Vuoskoski & Eerola 2017",
+    "authors": "Vuoskoski, J. K. & Eerola, T.",
+    "year": 2017,
+    "title": "The pleasure evoked by sad music is mediated by feelings of being moved. Frontiers in Psychology",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00439/pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Vuoskoski et al. 2022",
+    "authors": "Vuoskoski, J. K. et al.",
+    "year": 2022,
+    "title": "Continuous ratings of being moved and chills across sadly and joyfully moving music (PLOS ONE; title to check); ratings on OSF osf.io/xgj85",
+    "url": "https://rcastoragev2.blob.core.windows.net/1861b490cb34411efabe7ace1ca83a01/PMC8754323.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "article CC BY; data licence unconfirmed"
+  },
+  {
+    "id": "Sachs, Damasio & Habibi 2015",
+    "authors": "Sachs, M. E., Damasio, A. & Habibi, A.",
+    "year": 2015,
+    "title": "The pleasures of sad music: a systematic review. Frontiers in Human Neuroscience",
+    "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00404/full",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Zickfeld et al. 2020",
+    "authors": "Zickfeld, J. H. et al.",
+    "year": 2020,
+    "title": "Physiological correlates of kama muta (being moved), compared with awe. Psychophysiology (title to check)",
+    "url": "https://repositorio.iscte-iul.pt/bitstream/10071/20878/1/2020_Psychophysiology.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Nusbaum et al. 2014",
+    "authors": "Nusbaum, E. C. et al.",
+    "year": 2014,
+    "title": "Listening between the notes: aesthetic chills in everyday music listening. Psychology of Aesthetics, Creativity, and the Arts",
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/c/122043/files/2020/08/2014a_Nusbaum_PACA.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": null
+  },
+  {
+    "id": "Ladinig et al. 2021",
+    "authors": "Ladinig, O., Brooks, C., Hansen, N. C., Horn, K. & Huron, D.",
+    "year": 2021,
+    "title": "Enjoying sad music: a test of the prolactin theory. Musicae Scientiae",
+    "url": "https://researchers.westernsydney.edu.au/en/publications/enjoying-sad-music-a-test-of-the-prolactin-theory/",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "Huron 2011",
+    "authors": "Huron, D.",
+    "year": 2011,
+    "title": "Why is sad music pleasurable? A possible role for prolactin. Musicae Scientiae (record only)",
+    "url": "https://www.sciencegate.app/document/10.1177/102986491101500202",
+    "read_as": "abstract",
+    "figures_to_check": false,
+    "licence": null
+  },
+  {
+    "id": "ChillsDB repeated-exposure preprint",
+    "authors": "Authors not captured",
+    "year": 2024,
+    "title": "ChillsDB repeated-exposure preprint (bioRxiv)",
+    "url": "https://www.biorxiv.org/content/10.1101/2024.03.01.582918.full.pdf",
+    "read_as": "summary tool",
+    "figures_to_check": true,
+    "licence": "licence unconfirmed; clips third-party copyrighted"
+  },
+  {
+    "id": "infant-relax",
+    "authors": "The Music Lab (Bainbridge et al.)",
+    "year": 2021,
+    "title": "infant-relax data and code repository",
+    "url": "https://github.com/themusiclab/infant-relax",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": "LICENSE.txt present, type not seen: licence unconfirmed"
+  },
+  {
+    "id": "PMEmo",
+    "authors": "Zhang, K. et al. (repository owner guanghaoyin)",
+    "year": null,
+    "title": "PMEmo dataset repository",
+    "url": "https://github.com/guanghaoyin/PMEmo",
+    "read_as": "summary tool",
+    "figures_to_check": false,
+    "licence": "page links an MIT license; data and audio terms not seen: licence unconfirmed"
+  },
+  {
+    "id": "OpenScore Lieder",
+    "authors": "OpenScore",
+    "year": null,
+    "title": "OpenScore Lieder corpus (licence per world-music SUMMARY)",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "CC0 (machine processing allowed)"
+  },
+  {
+    "id": "Essen Folksong Collection",
+    "authors": "Schaffrath, H. et al. (music21 and KernScores copies)",
+    "year": null,
+    "title": "Essen Folksong Collection",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/3_form_and_repetition.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "legal status unclear; music21 copy non-commercial; licence unconfirmed"
+  },
+  {
+    "id": "Hooktheory clips",
+    "authors": "Project-held",
+    "year": null,
+    "title": "Hooktheory melody and chord clips",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "licence unconfirmed"
+  },
+  {
+    "id": "3/4 and 6/8 lead sheets",
+    "authors": "Project-held (Wikifonia-derived)",
+    "year": null,
+    "title": "Lead sheets in 3/4 and 6/8",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "licence unconfirmed; aggregate counts only"
+  },
+  {
+    "id": "Global Jukebox / Cantometrics codes",
+    "authors": "Global Jukebox",
+    "year": null,
+    "title": "Cantometrics codes",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "article CC BY 4.0; data licence unconfirmed, stricter reading taken"
+  },
+  {
+    "id": "NHS Discography (Catafolk copy)",
+    "authors": "Mehr, S. A. et al.",
+    "year": null,
+    "title": "Natural History of Song Discography transcriptions",
+    "url": "/home/claude/zeneng-pipeline/reports/world_music/SUMMARY.md",
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "CC BY-NC-SA 4.0 (non-commercial machine processing allowed)"
+  },
+  {
+    "id": "Bowling et al. 2018 chord ratings; incon package",
+    "authors": "Bowling, D. L. et al.; Harrison, P. M. C.",
+    "year": 2018,
+    "title": "Chord pleasantness ratings and the incon consonance package (named via Harrison & Pearce 2020)",
+    "url": null,
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "licence unconfirmed"
+  },
+  {
+    "id": "DEAM",
+    "authors": "Aljanaki, A. et al.",
+    "year": null,
+    "title": "DEAM continuous valence and arousal dataset (named only)",
+    "url": null,
+    "read_as": "via another source",
+    "figures_to_check": false,
+    "licence": "licence unconfirmed"
+  }
+]

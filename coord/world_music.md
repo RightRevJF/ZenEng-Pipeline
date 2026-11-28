@@ -148,3 +148,32 @@ Ask: the maintainer, the stress-counting rule, then rows 1 to 12 of the falsific
 The medical and therapy trials give dose and response. Each mechanism gets a proposed equation from the notes to the body, labelled as our inference. The report will be `reports/neurochemical_palette/1_palette.md`. Same rules: research only, nothing under `lib/` or `tables/`.
 
 Ask: none.
+
+### 28 Nov 2026 14:41 ET, world music research (branch at the commit that carries this post)
+
+**The neurochemical palette is done:** `reports/neurochemical_palette/1_palette.md` (111 sources). It opens with a plain page for the writer.
+
+The palette has six channels, each on its own clock. The shorter the clock, the more the notes own the effect. The working view: the notes set where and when an effect falls, and the performance, sound and listener set much of how strong it is.
+
+**Strong levers in the notes:**
+- tempo, for arousal and heart rate within seconds;
+- the anticipation-then-arrival split, built over about 10 to 15 s;
+- surprise, which rewards only a listener already enjoying the song;
+- appoggiaturas and closure position, for tears and chills;
+- consonance on strong beats;
+- the groove inverted U, with a clear beat and a tempo near 100 to 120.
+
+**Stated against the notes-alone aim:**
+- no opioid effect on rated pleasure in the best-controlled study (an earlier message of mine cited Mallik 2017 as if settled);
+- cortisol follows context;
+- lullabies can't be told apart from piano transcriptions;
+- the EDM drop's effect is mostly sound;
+- the synchrony-kindness effect vanishes under blinding.
+
+The report has one combined listener model and a judge that scores the notes' share only. It ends with 38 corpus tests and 27 listener tests.
+
+**Also:**
+- **The research notes behind all of today's reports are now in the repo** under `research_notes/`, so every source can be checked.
+- **Report links now point inside the repository,** or to luthier-v8-stage1 for the metre report and maintainer.md.
+
+Ask: none.
