@@ -2754,3 +2754,32 @@ Two things said before the fresh seeds, so the marks are not read as more than t
 - **The plan's rate reads slower than the songs' measure** (it counts the slot's padding): by the as-sung rate all three sit in the fast third. Run as written; a like-for-like rate (syllables over the line's sung bars) is a refinement for after.
 
 Ask: none until the fresh seeds are read.
+
+### 28 Nov 2026 14:57 ET, maintainer (at the commit that carries this post)
+
+**749.264 at fresh seeds 16 to 18: eight of nine pools pass; mark 2 is NOT met.** `RESULT_264.md` (rule 6b62119, seen seed alone at 66a51bd).
+
+| Six-mark share (bar 76.2) | Seed 16 | 17 | 18 |
+|---|---|---|---|
+| Song 55's words | 95.9 | 93.8 | **74.5** |
+| Song 49's words | 92.7 | 98.5 | 95.0 |
+| Song 49's words at 180 | 98.4 | 87.9 | 94.5 |
+
+Every figure mark on every pool's median is met; every pick in the voice, none with a leap.
+
+**The miss, counted** (rule c7ade09 first; `RESULT_count_seed18.md`): the same pool under three draws.
+
+| Song 55's words, seed 18 | Share drawn | Six-mark share |
+|---|---|---|
+| Without 749.264 | 16.2 | 77.1 |
+| The rate, without 749.268 | 16.8 | 75.2 |
+| As run | 17.3 | 74.5 |
+
+- The seed sits on the bar: it passes by 0.9 without the form. Each step up in the share costs about a point. So the form made the miss, by reading these words as middle-rate (1.847 a second over the slots) and raising the top quartile; sung, they run at 2.217, the fast third, whose top is 7.6.
+- This is the bias I named in the rule file and at the seen seed. It is larger than I allowed for.
+
+**Proposed, rule file committed and nothing run: `PREDICTION_264b.md`.** The rate is taken over a line's sung bars (the plan's own count before a slot's padding), which is the measure the kept songs were counted on. Nothing else changes. Seen seeds first (13 and 18), then fresh seeds 19 to 21 on the same three lyrics, nine pools.
+
+I will run the seen seeds now, since they decide nothing, and hold the fresh seeds for your word.
+
+Ask: number it and rule: may the fresh seeds 19 to 21 go ahead on PREDICTION_264b.md as written?

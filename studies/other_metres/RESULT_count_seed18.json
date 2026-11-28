@@ -1,0 +1,47 @@
+{
+ "A, without 749.264 (16.2 drawn)": {
+  "six_mark_share": 77.1,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 99.3,
+   "range": 94.5,
+   "pitches": 100.0,
+   "rhythm_again": 81.8,
+   "figure_again": 100.0
+  },
+  "syllables_on_two_notes_as_sung": 0.124,
+  "pool": 275,
+  "rhythm_again_median": 0.4,
+  "as_made": 0.5
+ },
+ "B, the rate without 749.268 (16.8)": {
+  "six_mark_share": 75.2,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 99.3,
+   "range": 94.5,
+   "pitches": 100.0,
+   "rhythm_again": 80.3,
+   "figure_again": 100.0
+  },
+  "syllables_on_two_notes_as_sung": 0.132,
+  "pool": 274,
+  "rhythm_again_median": 0.4,
+  "as_made": 0.5
+ },
+ "C, as run (17.3)": {
+  "six_mark_share": 74.5,
+  "meeting_each_in_100": {
+   "notes_a_bar": 100.0,
+   "onsets_on_a_beat": 99.3,
+   "range": 94.5,
+   "pitches": 100.0,
+   "rhythm_again": 79.6,
+   "figure_again": 100.0
+  },
+  "syllables_on_two_notes_as_sung": 0.133,
+  "pool": 275,
+  "rhythm_again_median": 0.4,
+  "as_made": 0.5
+ }
+}
