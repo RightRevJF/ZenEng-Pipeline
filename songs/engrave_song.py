@@ -339,6 +339,17 @@ for k in names:
     if k not in parts: continue
     d = default_info(k, parts[k]); d.update(info.get(k, {})); PINFO[k] = d
 
+# Drums are printed as hits: each hit lasts until the next one, never past the beat, so a 16th and a 16th rest read as one 8th.
+# The check compares drums on onset and sound only (a drum has no length).
+DRUM_REC = {}
+_BEAT = 18 if METRE == "6/8" else 12
+for k, d in PINFO.items():
+    if d["staff"] != "drums": continue
+    DRUM_REC[k] = parts[k]
+    ons = sorted({e["on"] for e in parts[k]})
+    nxt = {a: b for a, b in zip(ons, ons[1:] + [END])}
+    parts[k] = [dict(e, dur=min(nxt[e["on"]], (e["on"] // _BEAT + 1) * _BEAT) - e["on"]) for e in parts[k]]
+
 def part_staves(k, with_marks=False, for_check=False, book=False):
     """LilyPond for one part's staff (or grand staff), and the number of MIDI tracks it makes."""
     d = PINFO[k]; evs = parts[k]
@@ -458,7 +469,7 @@ open(os.path.join(OUT, SLUG + "_parts.ly"), "w").write("\n".join(pb))
 
 # per-part check files
 CHECK = {"voice": ("Staff", VOICE, MEL_EVS)}
-for k in PINFO: CHECK[k] = (None, None, parts[k])
+for k in PINFO: CHECK[k] = (None, None, DRUM_REC.get(k, parts[k]))
 for k, (ctx, music, evs) in CHECK.items():
     f = os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k))
     if k == "voice": body = f"\\new Staff {{ \\global {music} }}"
@@ -487,6 +498,7 @@ res, bad = {"parts": {}}, False
 for k, (_, _, evs) in CHECK.items():
     mf = mido.MidiFile(os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k) + ".midi")); sc = mf.ticks_per_beat / Q
     got = collections.Counter(n for tr in mf.tracks for n in notes_of(tr, sc)); w = want_of(evs)
+    if k in DRUM_REC: got = collections.Counter((a, p) for a, _, p in got.elements()); w = collections.Counter((a, p) for a, _, p in w.elements())
     same = got == w; distinct = set(got) == set(w); doubled = sum(v - 1 for v in w.values() if v > 1)
     ok = same or (distinct and not (got - w) and sum((w - got).values()) == doubled)
     bad |= not ok
@@ -501,7 +513,9 @@ else:
     for name, tr in zip(tracks, trs): full[name] |= set(notes_of(tr, sc))
     res["full score"] = {}
     for k, (_, _, evs) in CHECK.items():
-        same = full[k] == set(want_of(evs)); res["full score"][k] = same; bad |= not same
+        fk, wk = full[k], set(want_of(evs))
+        if k in DRUM_REC: fk, wk = {(a, p) for a, _, p in fk}, {(a, p) for a, _, p in wk}
+        same = fk == wk; res["full score"][k] = same; bad |= not same
         print(f"full score {k:16}" + ("SAME distinct notes" if same else "DIFFERENT"))
 res["chord names same as the record"] = True; res["words matched to the record"] = True
 res["transposed from the record (semitones)"] = A.transpose
