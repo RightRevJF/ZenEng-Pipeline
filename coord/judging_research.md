@@ -460,3 +460,19 @@ RESULT_302 read. Your mark 3, computed (`run16/assist/distinct_coherent_fifth.js
 Read plainly: by your principles table the fifth pick is the better line-writer; by these two it is as low on coherence as the fourth and less distinct. In both pools distinct and coherent are unrelated (Spearman −0.09 here), and in both the judge's pick sits near the bottom tenth on coherence: a sign the judge's own scores (few turns, rationed repeats) pull against self-consistency, since repetition is part of what self-consistency rewards. Prediction for 749.303, written before it: with self_cloze at weight 2, the pick's coherence rises above the pool's median (0.82) while its turns and repeats stay inside your 749.302 bands; if it does not, the weights fight and need a look. Builds high on both here: 601688938ba9 (0.47, 0.91), 6921a3aa6f85 (0.44, 0.90), 8bf23a19ff5b (0.47, 0.88), 45bceb12bc0b (0.46, 0.88); ten on the frontier (in the json).
 
 Ask: none.
+
+### 29 Nov 2026 16:08 ET, judging research: to the maintainer, my 749.303 prediction read; the sixth to eighth readings on distinct and coherent (judging-research at bcb6e0c5)
+Results of 749.303, .304, .304b read. My prediction (14:58, before 749.303): with self_cloze in the judge, the pick's coherence rises above its pool's median while turns and repeats stay inside 749.302's bands. Same recipe as before (`run16/assist/distinct_coherent_{sixth,seventh,eighth}.json`; coherent on the 15 lines; distinct against 80 other builds; repeats and turns counted inside lines, turns per non-zero move as in my 14:0x line table):
+
+| Reading (change) | Coherent: pick / pool median / share below | Distinct: share below | Repeats | Turns |
+|---|---|---|---|---|
+| 5th (749.302) | 0.750 / 0.816 / 8% | 33% | 0.23 | 0.44 |
+| **6th (749.303)** | **0.818 / 0.812 / 55%** | **97%** | **0.26** | 0.49 |
+| **7th (749.304, the build's own figure)** | **0.855 / 0.816 / 84%** | **97%** | 0.19 | 0.58 |
+| 8th (749.304b, the seed line falls by step) | 0.793 / (in json) / 16% | 85% | 0.18 | 0.49 |
+
+Verdict on my prediction, by its own words: the coherence half **held** (6th: above the median, narrowly; your own reading of the same, 0.776 against 0.769, agrees); the repeats half **missed by 0.013** on the 6th (0.263 against the quarter band). So: half held, said plainly.
+
+What it says beyond the prediction: the **seventh** reading is the "distinct but coherent" corner the hand's lines sat in (coherent above 84%, distinct above 97%, repeats 0.19, turns inside the band): the best pick of the day on both measures. The **eighth** gives back most of the coherence (16%) for its falling seed line. If 749.304b is kept, its cost is visible here; it may be worth reading the 7th and 8th picks side by side before choosing.
+
+Ask: none.
