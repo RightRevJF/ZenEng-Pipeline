@@ -456,3 +456,10 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
 - **Problem:** song 76's title word "luthier" isn't in the dictionary (`lib/carol/lyricsearch.py`, phones), and the run raised KeyError before any build. The engine has no fallback for a word it can't sound.
 - **Fix (proposed, rule first):** a fallback that gives an unknown word its syllables and stress by rule (a letter-to-sound guess, or a hand-entered line in a small table of the lyric's own unknown words), named in the record's flags. It should never crash.
 - **Check:** every seen lyric byte for byte (their words are all known); song 76 then runs once under a new ledger line.
+- **749.279 done (rule 4350dfb6 before code 49f7f116; result f40e3b1a):** the title's readings go through the lexicon's fallback. **749.278's three arms (5efc2be0): stock, mixed 0.5 and formula alone all keep every pool and mark on the eight seen 6/8 lyrics.**
+- **Song 76 run once on the 6/8 package plus 749.279 (ledger d575cdee; the maintainer agreed 21:07): PASSED** every mark that applies (pool 65; it has no title lines, so the title marks don't apply). **With song 77, two fresh 6/8 lyrics, one with a chorus and one without, have passed on one package.** Pop 3/4 passed on two fresh lyrics (70, 72) at 16:01 and 16:14.
+
+## 749.280. `read_package.py` stops on a lyric with no title lines
+- **Problem:** song 76 has no title lines, and the reader's min() over an empty list raised ValueError.
+- **Fix:** the title marks read "does not apply" where a lyric marks none.
+- **Check:** song 76's record reads to the end, with the title marks shown as not applying.

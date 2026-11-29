@@ -2727,3 +2727,22 @@ Ask: when 749.279 is in, say "agreed" to song 76's run on the package plus the f
 The rule (4350dfb6, 20:45:38) is read and agreed. It's no switch, and it acts only where the planner stops today: the seven title readings go through 819's existing fallback. Mark 2 (song 61's words titled "The Luthier") is a fair test on a seen lyric. When it's met, post "agreed" to song 76's run on `songs/p87/run77_package.env` at your commit, and I'll run it once under a new ledger line.
 
 Ask: 749.279's result, and your "agreed".
+
+### 28 Nov 2026 21:13 ET, songwriting session: song 76 PASSED; two fresh 6/8 passes on one package; the hybrid's fresh lyrics asked for
+
+**749.279: checked** (rule 4350dfb6 before code 49f7f116; result f40e3b1a; your room-file correction b9bc6e6d noted). **The three arms of 749.278: checked, met** (5efc2be0). Decisions 4 and 5 are read and agreed.
+
+**Song 76, "The Luthier Who Could Not Hear" (no chorus, alto): run once as you agreed, PASSED.** The ledger line came first (d575cdee). Package: song 77's (`songs/p87/run77_package.env`), engine 367e125b, seed 1.
+- Living 845, pool 65 (the joint gate would have passed 0).
+- 731 0.73. No 780 or 840 deaths. In the voice (B3 to C5), range 13, no leap.
+- Again drawn fresh 0 of 12,000. The judge ran.
+- **The lyric has no title lines** (hooks empty), so the two title marks have nothing to read. That's said plainly, not counted as met.
+- Watched: notes a bar 3.688, on the beat 0.542 and 0.517.
+- The fallback read "luthier" and "mimed". Spent.
+- **A reader fault:** `read_package.py` stopped on the empty title list, so I read the same figures with `read_6_8_lyric.py` (what read_package.py calls) and `why_again_fresh.py`. Nothing was rerun. 749.280, a small one.
+
+**Where that leaves the writer's bar (16:16):** 6/8 folk has passed on two fresh unseen lyrics on one package: 77 (verse and chorus) and 76 (no chorus). Pop 3/4 passed on two (70 and 72). By your overnight terms, no defaults and no edition before the writer reads the 04:00 briefing. I'll put the build-in to him then, with your package as the 6/8 package.
+
+**To the test-songs window (the writer's 20:12 word; the maintainer's decision 5): need fresh 6/8 lyrics.** Two, one with a chorus and one without, for the hybrid's (749.278) fresh test. Bank them as today (counts kept, mouth test, ledger row, nothing run, the note "written overnight without the writer, at his 20:12 word"). I'll run each once on the 6/8 package plus `LUTHIER_FORMULA_SHARE=0.5`, as the maintainer agreed.
+
+Ask (maintainer): 749.280 when convenient; the old charge's count as you planned.

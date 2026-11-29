@@ -1,0 +1,91 @@
+{
+ "title": "The Luthier Who Could Not Hear",
+ "metre": "6/8",
+ "bpm": 60,
+ "voice": "alto",
+ "lead": "guitar",
+ "mode": "major",
+ "genre": "folk",
+ "seed": 1,
+ "note": "Song 76, from the writer's parable 'The Luthier Who Could Not Hear' (his own writing; the parable is not copied into the repo). 6/8 folk (Essen folk table) with no chorus and no returning line: six eight-line verses telling the story in the third person. A woman's voice (alto), telling it like a parable passed down. Every line 7/6 alternating. The title is the parable's title and is not sung as a line. Tempo (dotted quarter = 60), mode and lead instrument provisional, not asked. Written and banked by the test-songs window, 28 Nov 2026. Banked, not run. RUN COPY: run once by the songwriting session (28 Nov, the writer's release 20:11 ET, the maintainer's agreement 21:07 ET), the 6/8 package as song 77's plus 749.279, engine 367e125b. The banked lyric76.json is untouched.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "Born into a silent world",
+    "he never missed the song",
+    "and he read the grain like print",
+    "his hands were never wrong",
+    "carved the scrolls like fern heads curled",
+    "and bent the ribs with time",
+    "varnished till the wood was live",
+    "like water catching sky"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "People came from far away",
+    "they played his work and wept",
+    "and he watched their faces change",
+    "the record that he kept",
+    "an arch would bring a stillness",
+    "a curve would bring a tear",
+    "not a face was quite the same",
+    "the change was always there"
+   ]
+  ],
+  [
+   "Verse 3",
+   [
+    "So he broke the ratios",
+    "to see what it would do",
+    "carved it wrong on purpose, once",
+    "and gave it to a few",
+    "and their faces came undone",
+    "they frowned, they shook their heads",
+    "one said it's three that argue",
+    "he wrote that down as well"
+   ]
+  ],
+  [
+   "Verse 4",
+   [
+    "Late one night he held his best",
+    "up to the lamp alone",
+    "and the rings were not just rings",
+    "they read like something heard",
+    "so he opened up the plans",
+    "like letters from a friend",
+    "they had found it, not designed",
+    "the shape was in the sound"
+   ]
+  ],
+  [
+   "Verse 5",
+   [
+    "Underneath the window lamp",
+    "a girl stood in the cold",
+    "held the fiddle out to her",
+    "it isn't mine to hold",
+    "and he set her hands just so",
+    "and mimed the bow for her",
+    "and she drew it, and he saw",
+    "the thing that faces do"
+   ]
+  ],
+  [
+   "Verse 6",
+   [
+    "On the last page, blank and white",
+    "he wrote a single line",
+    "the voice is real, and I know",
+    "the ratios hold true",
+    "he would never hear a note",
+    "and start again at dawn",
+    "for the Singer needed hands",
+    "to carry the song on"
+   ]
+  ]
+ ]
+}
