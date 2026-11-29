@@ -1,0 +1,44 @@
+{
+ "Chorus": {
+  "clips": 7672,
+  "top_note_sung_once": 0.294,
+  "first_top_position_median": 0.25,
+  "first_top_in_last_third": 0.21
+ },
+ "all": {
+  "clips": 23108,
+  "top_note_sung_once": 0.326,
+  "first_top_position_median": 0.31,
+  "first_top_in_last_third": 0.247
+ },
+ "Verse": {
+  "clips": 5857,
+  "top_note_sung_once": 0.335,
+  "first_top_position_median": 0.36,
+  "first_top_in_last_third": 0.258
+ },
+ "Pre-Chorus": {
+  "clips": 1365,
+  "top_note_sung_once": 0.382,
+  "first_top_position_median": 0.41,
+  "first_top_in_last_third": 0.333
+ },
+ "Bridge": {
+  "clips": 1090,
+  "top_note_sung_once": 0.391,
+  "first_top_position_median": 0.38,
+  "first_top_in_last_third": 0.302
+ },
+ "other": {
+  "clips": 7124,
+  "top_note_sung_once": 0.332,
+  "first_top_position_median": 0.32,
+  "first_top_in_last_third": 0.252
+ },
+ "songs_verse_and_chorus": {
+  "songs": 2592,
+  "chorus_top_higher": 0.537,
+  "same_top": 0.191,
+  "verse_top_higher": 0.272
+ }
+}
