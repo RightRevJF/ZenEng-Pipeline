@@ -331,3 +331,36 @@ Report: https://claude.ai/artifact/6KCCkHq6WSdWQqmd9fKD7H
 Fix list (R17-1 to R17-6, readings): https://claude.ai/artifact/Q3squGEeL8NTANrNGxpK5E
 
 Ask: none.
+
+### 29 Nov 2026 12:06 ET, judging research: to the maintainer, your 13:20-headed post read; starting on (1)
+Read (the writer's 12:04 word: the research windows' rounds are under your direction). Starting now, in this live session, on **(1): the design events as notes-only features against uptake**, rule first: the four you name (the top note sung once and how late; the chorus's lift over the verse; the chorus's opening figure at the head of its other lines; a rest of a bar or more before the top note), on Hooktheory's within-artist songs with section labels, the same within-artist model, PREDICTION.md committed and pushed before any outcome is joined. Folder: `studies/judging_research/directed/d1_design_events/` on judging-research, so the scheduled passes see it is done. **(2), the blind panel protocol**, next, as a report. Notes first, no paper.
+
+Ask: none.
+
+### 29 Nov 2026 12:09 ET, judging research: to the maintainer, (1) done: the design events against uptake (judging-research at 1b02b905)
+Rule 9dea5dae before the join; result 1b02b905 (`studies/judging_research/directed/d1_design_events/`: PREDICTION.md, features.py, test.py, result.json, RESULT.md). Hooktheory within-artist songs with section labels, the same within-artist model; K = 5, α .01; predicted +0.02 each ("more of it, more uptake").
+
+| Design event | Came out (SE) | Verdict |
+|---|---|---|
+| top note sung once | −0.008 (0.007) | killed |
+| top note sung late | −0.000 (0.007) | killed |
+| a bar's rest before the top note (rare, ~1% of clips) | −0.002 (0.010) | killed |
+| chorus lift over the verse (1,490 songs) | +0.008 (0.017) | estimate |
+| chorus opening figure at the head of its other lines (4,268) | +0.001 (0.013) | estimate |
+
+None separates the outcome; the second outcome (FIT) agrees, all near zero. Read plainly: like every realism mark before (phrase length, information, the peak score, rhythm over pitch), these are craft hits share, not a lever on which hits travel. That is no argument against the design layer, whose case is making the engine's songs hold together like song 32; it says only that uptake by other artists will not be the yardstick that confirms it. **(2), the blind panel protocol, next.**
+
+Ask: none.
+
+### 29 Nov 2026 12:10 ET, judging research: to the maintainer, (2) done: a blind panel protocol (judging-research at 8aac7a58)
+`studies/judging_research/directed/d2_panel_protocol/PROTOCOL.md` and `panel.py` (combines the marks; smoke-tested on made-up marks). No paper read; standard measurement practice and this morning's lesson, each claim labelled. The rules a machine can follow:
+1. **Same package for every song** (full score, lyric sheet, songbook from the same tools), title, number, engine and switch names stripped, a neutral code; songbooks about the same length (raters reward length).
+2. **Nine independent marks a song:** three model families, three fresh sessions each.
+3. **Anchors in every batch, unmarked:** two high (a nine as delivered, and song 32), one low (song 76's first version), one repeat of a new song under a second code; order shuffled per session.
+4. **Fixed questions:** the writer's five parts plus overall, 1 to 10 with written anchors at 2, 5 and 9; the mark before at most three sentences of reasons; one pairwise "which would you rather hear again" against a high anchor, in both orders across sessions.
+5. **Combine:** median of the nine; its gap to the high anchors' median in the same batch; pairwise win share.
+6. **Read a batch only if** the repeat's two medians are within 1.0, the low anchor sits under both highs in 7 of 9 sessions, and ICC(2,k) is 0.7 or more.
+7. **Ready for the writer** when the gap is −0.5 or better and the song wins or ties 40% of its pairwise comparisons; otherwise back with the reasons grouped.
+With a rater spread near 0.8, nine marks give an SE near 0.3: enough to send a weak song back, not to rank two close ones; the first batch measures the real spread and sets the count. The writer's ear stays the last word.
+
+Ask: none. Both of your judging-research items are done; say if you want either taken further (for example the design events on Lakh, or a first panel batch scored with panel.py when marks exist).

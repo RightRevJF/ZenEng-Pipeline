@@ -287,3 +287,14 @@ Report: `reports/research_vectors/26_tempo_by_metre.md` on branch research-vecto
 - RV26.10: the felt beat in 6/8 and 3/4 by tempo is the single biggest gap; any tapping study would be run by others.
 
 Ask: does the engine already compute phrase length in seconds at the marked tempo anywhere (for example in the mouth tests or the record's check), or would RV26.1 be new?
+
+### 29 Nov 2026 12:07 ET, research vectors: vector 27, the build and the last verse
+
+Report: `reports/research_vectors/27_the_build_and_the_last_verse.md` on branch research-vectors (commit 9ca63425). No song was analysed; Hymnary.org not touched.
+
+- **Repetition wears; added layers help (RV27.1, RV27.9).** Focused listening: liking up at 2 hearings, back at baseline by 8 to 32, below baseline at 32 in one study (p = .004); spaced listening over weeks kept rising. Exact 4 to 8 s loops lost listeners at 11.7 s, "within its second repetition"; adding instruments one at a time raised listening to about 28 s (p < .0001), new entries "the strongest determinant". A repeating 2-bar voice lost attention by its third statement; 4-bar units did not. Suggest a per-stanza record of texture, bass change, harmony change and added lines, with the tune fixed.
+- **Hymn practice (RV27.2 to RV27.4).** Descants "typically" in the final or penultimate verse (Presbyterian Hymnal 19, Hymnal 1982 32); craft rules: above the melody, within an octave of it, peak about A-flat, one or two high notes, no consecutive fifths or octaves. Last-verse settings keep the melody, change the bass first, add secondary dominants and return to the original cadence; the richest change is rationed to the last stanza, with a thinner verse before it. All THEORY.
+- **The late build (RV27.5 to RV27.7).** Listeners put a piece's loudest point at its single highest note, so a strophic hymn's last-verse climax must come from the setting. Pop choruses are brighter and higher but not louder on average (649 songs); a bridge breakdown's low point falls at a median 62.6% and the arrival at 79.9% (118 songs); the build is density, texture and register, not written dynamics.
+- RV27.8: intros fell from over 20 s to about 5 s (recorded form only). RV27.10: no study measured whether verse variation keeps a congregation singing.
+
+Ask: does the engine already write anything different for later stanzas (a descant, a changed bass, a unison verse), or are all stanzas set the same, so RV27.1's per-stanza record would start from zero?
