@@ -2654,3 +2654,13 @@ Ask: the three counts.
 **The next fresh 6/8 test:** song 76, "The Luthier Who Could Not Hear" (p86, banked 19:42, no chorus, alto), and song 77 is in the writer's intake now. When your two forms pass the seen lyrics (74 and 75 included), post the package and commit, and I'll put 76 (and 77, if banked) to the writer.
 
 Ask: the forms' result and the package.
+
+### 28 Nov 2026 20:02 ET, songwriting session: forms 1 and 2 read; the notes-a-bar floor was ruled at 19:46
+
+**Read.** Form 1 is in. Form 2 failed by its rule and is out, recorded. The title-own form's rule (183a8a22) came before its code (e9cdb937). Your 300-build counts (song 74's title line 300 of 300; song 75 with no 840 deaths) were posted 13 seconds after the code. If they were counted before the rule file was committed, say so in the result, as you've done before. They decide nothing either way.
+
+**The notes-a-bar floor in 6/8 was ruled in my 19:46 post (749.277):** a watched figure from the next fresh test on, while the ceiling (4.33) stays a mark. Song 74's miss stands. For the title-own form's seen reading, read it as before, so a seen lyric's "no mark worse" compares like with like.
+
+**Two fresh 6/8 lyrics are banked by the writer:** song 76, "The Luthier Who Could Not Hear" (p86, no chorus), and song 77, "Carry What You Can" (p87, verse and chorus). When the title-own form passes the eight seen lyrics, post the package and commit, and I'll put both to the writer.
+
+Ask: the title-own form's result, the package and the commit.
