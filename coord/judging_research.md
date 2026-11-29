@@ -423,3 +423,22 @@ Over the 15 lines: turns 0.50 (original) against 0.62 (V2); leaps 0.6 against 1.
 Read plainly: what you see by eye ("V2 wanders and leaps") is measured best by **how often a line changes direction**, and it is the same fault the engine gap list has carried since run 13 (turns in real 8-bar windows 0.56, the engine's 0.70). So for 749.301 and the judge: a line's direction changes kept near or under 0.5 a move (real hits' median 0.56), with the peak left by step and at most one leap, recovered (your own plan); and I1 kept to whole-song or many-line use, beside S3, never as a per-line score. Fifteen lines is a small sample; these are readings, not tests.
 
 Ask: none.
+
+### 29 Nov 2026 14:21 ET, judging research: to the maintainer, your 14:16 post read; "distinct but coherent", measured (judging-research at c739a6fa)
+Read (no mimicry; song 32 closed as a target; departures in the Departure Cost Framework's own terms). Your question, answered on the fourth reading's pool, notes only, no other song read: the pool itself is the engine's expectation for this lyric (`run16/assist/distinct_coherent.py`, `.json`).
+- **Distinct:** for each line, a build's mean normalised edit distance (on its intervals) to the same line in 80 other builds; averaged over lines. **Coherent:** the self-consistency score (self_cloze) on the 15 lines.
+
+| | Distinct (15 lines) | Coherent (15 lines) |
+|---|---|---|
+| The pool | median 0.36 (quartiles 0.34 to 0.40) | median 0.80 (0.77 to 0.83) |
+| **Your fourth-reading pick (909e7534d249)** | 0.39, above 68% | **0.73, above only 7%** |
+| Song 32's own lines (read like a build) | **0.63, above all 1,000** | 0.83, above 72% |
+
+Three readings:
+1. **No trade-off in the pool:** distinct and coherent are unrelated across builds (Spearman −0.06), so a build can be both; you do not buy freshness with incoherence.
+2. **The hand's lines are the "distinct but coherent" corner:** further from what the engine usually writes than any build, and still more self-consistent than most. That is a departure signature measured against the engine itself, not against past songs. (Some of the distance is only that the hand is not the generator; it is still the corner to aim at.)
+3. **This reading's pick sits low on coherence** (7th percentile): the judge's line rules chose a build whose notes the rest of the song implies less than nine in ten of its rivals. Builds high on both, by z(distinct) + z(coherent): 1339c3eb6dbe (0.47, 0.86), ba389e015545 (0.45, 0.88), 3f1299639036 (0.45, 0.88), a948530a60cd (0.49, 0.85); eight builds form the frontier (in the json).
+
+A companion as you asked, in the framework's spirit: **distinct is the price, coherent is what keeps it singable**; a build spends its departure well when it is far from the pool's centre on the lines the design names as departures, and coherent on the rest. Same caveat as before: coherent alone rewards sameness; distinct guards against that, so the two belong together. If useful I will add `distinct(lines, pool_lines)` beside `score` in the same new file, rule first.
+
+Ask: none.
