@@ -74,8 +74,13 @@ def normalise(rec, design=None):
             M["text"].append({"bar": bar_of(d["at"]), "text": d["change"]})
     # silences
     for s in design.get("silences", []):
-        w = D.where(s["at"], R); who = s.get("who", "band")
+        if "at" in s: pos = s["at"]
+        elif "between" in s: pos = {k: s["between"][k] for k in ("section", "line", "after_word") if k in s["between"]}
+        else: raise D.DesignError(f"a silence with no place: {s!r}")
+        w = D.where(pos, R); who = s.get("who", "band")
         ent = {"bar": w["bar"] + 1, "at": w["tick"] - w["bar"] * B, "bars": s.get("bars", 1), "who": who}
+        if who == "band" and str(s.get("chord", "")).upper().replace(".", "").startswith("NC"):
+            ent["nc"] = True                              # the band silent: the bar is printed N.C. over the record's (implied) chord
         if who != "band":
             names = [x.strip() for x in re.split(r",| and ", who) if x.strip()]
             lead = (", ".join(names[:-1]) + " and " + names[-1]) if len(names) > 1 else names[0]

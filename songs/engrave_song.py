@@ -365,6 +365,16 @@ for name, kind, bars in FORM:
 _bars = collections.defaultdict(list)
 for a, ln, nm in spans: _bars[a // BAR].append(nm)
 assert [" ".join(_bars[b]) for b in range(NBARS)] == [c for n, _, _ in FORM for c in R["chords"][n]], "chord names differ from the record"
+# a band silence the design marks N.C.: printed N.C. over the record's implied chord (the record is not changed)
+NC_BARS = {int(x["bar"]) - 1 + k for x in (R.get("marks") or {}).get("silence", []) if x.get("nc") for k in range(int(x.get("bars", 1)))}
+if NC_BARS:
+    _sp = []
+    for a, ln, nm in spans:
+        if a // BAR in NC_BARS:
+            if _sp and _sp[-1][2] == "N.C." and _sp[-1][0] + _sp[-1][1] == a: _sp[-1] = (_sp[-1][0], _sp[-1][1] + ln, "N.C.")
+            else: _sp.append((a, ln, "N.C."))
+        else: _sp.append((a, ln, nm))
+    spans = _sp
 def ch_tokens(a, ln):
     return [STD[ln]] if ln in STD and a % BAR + ln <= BAR else [s for _, _, s in grid_tokens(a, ln, split_half=False)]
 def chtok(nm, s):
@@ -638,6 +648,7 @@ res["chord names same as the record"] = True; res["words matched to the record"]
 res["transposed from the record (semitones)"] = A.transpose
 res["plan against the parts (warnings)"] = plan_against_parts()
 res["marks printed"] = MARKS
+res["bars printed N.C. over the record's implied chord"] = sorted(b + 1 for b in NC_BARS)
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
 sys.exit(1 if bad else 0)

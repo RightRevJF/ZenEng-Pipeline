@@ -81,6 +81,8 @@ for i, (n, k, b) in enumerate(FORM):
         if j and any(bb == bar for bb, _ in KEYS_AT[1:]): small.append("→ " + kname(key_at_bar(bar)).upper())
         if bar in TEMPI: small.append((TEMPI[bar].get("text") or "TEMPO").upper() + (f" {TEMPI[bar]['bpm']}" if TEMPI[bar].get("bpm") else ""))
         nums = " ".join(number(x, bar) for x in c.split())
+        if any(x.get("nc") and int(x["bar"]) <= bar < int(x["bar"]) + int(x.get("bars", 1)) for x in MARKS.get("silence", [])):
+            nums = "N.C."
         cells.append(f'<div class="bar">{html.escape(nums)}' + (f'<span class="sm">{html.escape(" ".join(small))}</span>' if small else "") + "</div>")
     ways = "; ".join(f"{x} {w}" for x, w in PS.get(n, {}).get("players", []))
     _dirs = [f"bar {x['bar']}: {x['text']}" for x in MARKS.get("silence", []) + MARKS.get("text", [])
