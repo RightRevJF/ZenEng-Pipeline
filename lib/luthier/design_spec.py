@@ -165,10 +165,10 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             cm = statistics.median(cohf(l) for l in LS[::max(1, len(LS) // 150)][:150]); cand0 = [j for j in range(len(ok)) if met[j] == top]
             if len(cand0) > 250: cand0 = cand0[::len(cand0) // 250 + 1]
             coh = {j: cohf(LS[j]) for j in cand0}; dis = {j: PR.distinct_song(LS[j], {k: [o[k] for o in others if o is not LS[j] and k in o] for k in keys}) or 0.0 for j in cand0}
-            cand = [j for j in cand0 if coh[j] >= cm] or cand0
-            jb = max(cand, key=lambda j: (round(dis[j], 6), -ok[j][2]["charge"]))
+            least_ = min(ok[j][2]["charge"] for j in cand0); cand = [j for j in cand0 if ok[j][2]["charge"] <= least_ + 0.05]      # 749.305b: the engine's own pick (rule 730): least charge, then nearest the kept medians
+            jb = min(cand, key=lambda j: (ok[j][2]["distance"], ok[j][2]["fp"]))
             fails = collections.Counter(k for x in ok for k, v in x[1]["inside"].items() if not v)
-            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
+            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", pick="rule 730: least charge, then nearest the kept medians", charge=round(ok[jb][2]["charge"], 3), distance=round(ok[jb][2]["distance"], 3), bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
                              builds_outside_each_band=dict(fails), read_for_the_pick=len(cand0), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), distinct=round(dis[jb], 3), distinct_above_among_read=round(sum(1 for q in dis.values() if q < dis[jb]) / len(dis), 3))
             best = ok[jb]; pick = best[2]["notes"]
         elif ok:
