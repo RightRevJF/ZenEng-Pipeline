@@ -520,7 +520,8 @@ def marks_line():
         elif kind == "ritstart": tk.append(f'\\override TextSpanner.bound-details.left.text = \\markup \\italic "{label}" <>\\startTextSpan')
         elif kind == "ritend": tk.append('<>\\stopTextSpan')
         elif len(label) <= 32: tk.append(f'<>^\\markup \\italic "{label}"')
-        else: tk.append(f'<>^\\markup \\italic \\override #\'(line-width . 34) \\wordwrap-string #"{label}"')   # a long direction wraps
+        else: tk.append(f'<>^\\markup \\small \\italic \\override #\'(line-width . 30) \\override #\'(box-padding . 0.6) '
+                        f'\\whiteout \\pad-around #0.6 \\wordwrap-string #"{label}"')   # a long direction wraps, in a block of its own
         pos = b
     tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
 # footer notes: the song's key moments, read from the record and the plan

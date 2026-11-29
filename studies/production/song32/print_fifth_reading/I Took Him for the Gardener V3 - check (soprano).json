@@ -1,0 +1,169 @@
+{
+ "parts": {
+  "voice": {
+   "record": 250,
+   "score": 250,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "piano": {
+   "record": 618,
+   "score": 618,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "cello": {
+   "record": 72,
+   "score": 72,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "strings": {
+   "record": 150,
+   "score": 150,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  }
+ },
+ "full score": {
+  "voice": true,
+  "piano": true,
+  "cello": true,
+  "strings": true
+ },
+ "chord names same as the record": true,
+ "words matched to the record": true,
+ "transposed from the record (semitones)": 0,
+ "plan against the parts (warnings)": {},
+ "marks printed": {
+  "key": [
+   {
+    "bar": 55,
+    "key": "D"
+   }
+  ],
+  "tempo": [
+   {
+    "bar": 67,
+    "bpm": 48,
+    "text": "Broadening"
+   },
+   {
+    "bar": 79,
+    "bpm": 44,
+    "text": "Slower",
+    "shape": "rit"
+   }
+  ],
+  "dynamics": [
+   {
+    "bar": 1,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 5,
+    "part": "all",
+    "mark": "pp"
+   },
+   {
+    "bar": 13,
+    "part": "all",
+    "mark": "mp"
+   },
+   {
+    "bar": 21,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 29,
+    "part": "all",
+    "mark": "mf"
+   },
+   {
+    "bar": 37,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 41,
+    "part": "all",
+    "mark": "mp"
+   },
+   {
+    "bar": 49,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 59,
+    "part": "all",
+    "mark": "f"
+   },
+   {
+    "bar": 67,
+    "part": "all",
+    "mark": "ff"
+   },
+   {
+    "bar": 79,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 49,
+    "part": "all",
+    "hairpin": "cresc",
+    "to_bar": 52
+   }
+  ],
+  "silence": [
+   {
+    "bar": 54,
+    "at": 0,
+    "bars": 1,
+    "who": "band",
+    "nc": true
+   },
+   {
+    "bar": 56,
+    "at": 0,
+    "bars": 1,
+    "who": "voice",
+    "text": "voice rests; the band holds the D major chord through it"
+   },
+   {
+    "bar": 77,
+    "at": 0,
+    "bars": 1,
+    "who": "voice and piano and cello",
+    "text": "voice, piano and cello rest; the strings alone hold A"
+   }
+  ],
+  "text": [
+   {
+    "bar": 55,
+    "text": "soft and full: everyone back, a little louder than the bars before"
+   },
+   {
+    "bar": 75,
+    "text": "the band drops back under the last line"
+   }
+  ]
+ },
+ "full score compared on onset and pitch (a pitch held over itself in one part)": [
+  "piano"
+ ],
+ "bars printed N.C. over the record's implied chord": [
+  54
+ ],
+ "tempo": "\\tempo 4. = 52",
+ "key": "Dm",
+ "metre": "6/8",
+ "bars": 82
+}
