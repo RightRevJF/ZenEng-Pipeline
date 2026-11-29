@@ -235,6 +235,18 @@ if not X.get("about") and isinstance(_wim, dict) and _wim:       # the design's 
     _cl = lambda v: re.sub(r"\s*\((?:intake|from the intake)[^)]*\)", "", v).strip()     # provenance notes stay in the design
     X["about"] = " ".join((_cl(v)[:1].upper() + _cl(v)[1:]).rstrip(".") + "." for v in _wim.values() if isinstance(v, str))
 W(X["about"] + "\n" if X.get("about") else "*(From the writer's intake: not given to this songbook.)*\n")
+_DP = MARKS.get("departures") or []; _DB = MARKS.get("departure_budget") or {}
+if _DP or _DB:
+    W("**Where it departs.** " + (f"A {_DB['type'].lower()} song: " if _DB.get("type") else "") +
+      (f"{_DB['total']} departure units to spend, at most {_DB['per_moment']} at one moment" if _DB.get("total") else "") +
+      (f"; {_DB['spent']} spent, {_DB['left']} left" if _DB.get("spent") is not None else "") + ". Everything else stays familiar.\n")
+    for d in sorted(_DP, key=lambda d: d.get("bar", 0)):
+        where_ = (f"Bar {d['bar']}" + (f", “{d['word']}”" if d.get("word") else "")) if d.get("bar") else "Throughout"
+        W(f"* **{where_}:** {d['what']}" + (f" ({d['dimension']}, {d['price']} unit{'s' if d['price'] != 1 else ''})" if d.get("price") is not None else "") +
+          (f". {d['why'][:1].upper() + d['why'][1:]}" if d.get("why") else "") + ".")
+    for pf in _DB.get("profile", []):
+        W(f"* **Across the song:** the {pf['feature']} sits {pf['end']}er than most songs'" + (f". {pf['why'][:1].upper() + pf['why'][1:]}" if pf.get("why") else "") + ".")
+    W("")
 W("**Playing it:**\n")
 first_sec = sung[0]
 SOFT = {"pp": "very soft", "p": "soft", "mp": "moderately soft", "mf": "moderately full", "f": "full", "ff": "very full"}
@@ -411,6 +423,7 @@ nn.append(f"Nothing louder than {sec_level(peak['section'])}, and that only in {
 for x in sorted(MARKS.get("silence", []), key=lambda x: -int(x["bar"])):
     if STOP and int(x["bar"]) == STOP["bar"]: continue
     nn.insert(0, f"Bar {x['bar']}: " + ("nothing sounds but the voice." if x.get("who", "band") == "band" else sil_text(x) + "."))
+if _DP: nn.insert(0, "The departures are the song's: " + "; ".join(f"bar {d['bar']}, {d['what']}" for d in sorted(_DP, key=lambda d: d.get("bar", 0)) if d.get("bar")) + ". Play them as written and nothing else like them.")
 for i, x in enumerate(nn, 1): W(f"{i}. {x}")
 W("\n**Mix priorities**\n")
 mp = ["**The words.** The voice is always in front.", f"**The {LEAD_INST}** is the pulse; clear, never loud."]

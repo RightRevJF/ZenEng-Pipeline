@@ -505,6 +505,7 @@ def marks_line():
     events += [(int(x["bar"]) - 1, "stop", silence_text(x)) for x in MARKS.get("silence", [])
                if not (STOP and int(x["bar"]) == STOP["bar"])]
     events += [(int(x["bar"]) - 1, "text", x["text"]) for x in MARKS.get("text", [])]
+    events += [(int(d["bar"]) - 1, "text", d["what"]) for d in MARKS.get("departures", []) if d.get("kind") == "grid" and d.get("bar")]   # grid breaks marked
     for r in RITS:
         events += [(r["t0"] // BAR, "ritstart", (r.get("text") or "rit.") + (f" (to ♩{'.' if METRE == '6/8' else ''} = {r['bpm']})" if r.get("bpm") else "")),
                    (max(r["t1"] // BAR, r["t0"] // BAR + 1), "ritend", "")]

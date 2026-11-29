@@ -90,6 +90,8 @@ for i, (n, k, b) in enumerate(FORM):
                 who = x.get("who", "band"); small.append("SILENT" if who == "band" else who.upper().replace(" AND ", ", ") + " REST")
         if bar == top_bar: small.append(nm(hi))
         if j and any(bb == bar for bb, _ in KEYS_AT[1:]): small.append("→ " + kname(key_at_bar(bar)).upper())
+        for d_ in MARKS.get("departures", []):
+            if d_.get("kind") == "grid" and d_.get("bar") == bar: _m = re.search(r"(\d+)[- ]bar", d_["what"]); small.append(f"+{_m.group(1)} BAR{'S' if _m.group(1) != '1' else ''}" if _m else "GRID")
         if bar in TEMPI: small.append((TEMPI[bar].get("text") or "TEMPO").upper() + (f" {TEMPI[bar]['bpm']}" if TEMPI[bar].get("bpm") else ""))
         nums = " ".join(number(x, bar) for x in c.split())
         if any(x.get("nc") and int(x["bar"]) <= bar < int(x["bar"]) + int(x.get("bars", 1)) for x in MARKS.get("silence", [])):
