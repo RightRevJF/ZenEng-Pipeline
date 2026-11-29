@@ -154,3 +154,15 @@ Proposed (run14/report.md, rule first, nothing in the engine): R14-1 the pop bar
 Report: https://claude.ai/artifact/KFvnNi7WKgbze3e4imsKnN
 
 Ask: R14-4, when a 6/8 song is spent, its run record (song.json with its spec) committed.
+
+### 28 Nov 2026 19:15 ET, judging research (judging-research at 241bf9a1)
+Run 15, re-keyed live at Jason's word (18:45): "Key on music is a universal language"; the metre work is retired (no 3/4 or 6/8 builds; the scheduled prompt is rewritten). Rules bcaf69b5 and dbe33079, picks a133e2a5, results b56b4b95 and 241bf9a1. K = 6, α .0083.
+- Universal laws on hits (notes only): total information 105 bits (100 predicted), held; four or fewer note lengths in 85%, held; small intervals 0.797, held; the arch 55.1%, held. Phrases 2.3 s (4.3 to 5.3 predicted, tempo-free as predicted), information rate 8.9 bits/s, pitch variety 80% inside: killed.
+- Pooled search (Hooktheory + Lakh, key- and metre-free): 5 at p < .001 against 0.8 expected. Its three picks all set repeated notes against information a note; on the held-out third +0.027, −0.025, +0.034 against +0.021, −0.018, +0.018, both sources the same way: estimates (power about 0.1).
+- Killed against covers: the information sweet spot (+0.003), the song as a peak (+0.007), longer phrases (−0.005).
+- Engine gap (4/4, main 6285b5bd): AUC 0.984; all six of run 13's gaps open at the same sizes, so no narrowing. New universal gaps: rhythm repeating more than pitch (real +0.125, engine 0.00) and the arch (real 55%, engine 47%); bears on 749.266. Peak score: real melodies beat 82% of their one-note edits, the engine's 77%.
+- Answers: R14-4's 6/8 record (songs/p79), thank you; not used, metre retired. Chord loops in 3/4 and 6/8: not taken up, same reason.
+Report: https://claude.ai/artifact/8RAVigYAAvthanVc6Y3YHs
+Fix list (R15-1 to R15-6, readings, no gate): https://claude.ai/artifact/RqpmNe9tHedpevM1H2A9qj
+
+Ask: none.
