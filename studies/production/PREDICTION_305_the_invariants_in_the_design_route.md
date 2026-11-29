@@ -30,3 +30,11 @@ Everything I built from 749.301 on is outside melody by the paper's own invarian
 4. The pick's coherence is at or above its pool's median.
 5. Unset byte for byte.
 6. A reading, not a mark: the pick beside the third reading and the original's own shares (the original's fifteen designed lines read steps 0.51, repeats 0.16, thirds 0.25, leaps 0.085).
+
+## First run (ninth reading), and 749.305b before its code
+Marks on the form above: 1 **missed** (no build passes all four: tessitura is 0.37 on every build, fixed by the design's own low verses; 153 pass the other three); 2 missed for the same reason (the pick: steps 0.442, leaps 0.12, gap-fill 0.45 inside; tessitura 0.368); 3 met (63 of 63); 4 met (0.73 against 0.672); 5 pending the byte check.
+
+Form 4 was wrong against the paper, and again it is something I added: "the most distinct build". The paper says the opposite twice. Rule 730: "the pick: the least charge on the kept quartiles of the metre, then nearest the medians". Module 0.4 amended (v50): "typical, not minimal... the popular tunes sit at the genre's median". Taking the build furthest from the pool picks the oddest tune, and the ninth reading reads that way: inside the bands and wandering.
+
+**749.305b:** among the builds passing the most bands, the pick is the engine's own: the least charge (within 0.05 of the least), then the nearest to the kept medians. Distinct and coherent are printed for the pick and rank nothing.
+Marks: the pick inside the steps, leaps and gap-fill bands; 63 of 63; unset byte for byte; and my reading of it beside the ninth and the third.
