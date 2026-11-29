@@ -1,0 +1,55 @@
+Verse 1        8 syl 2.00/s fr  3.77 | There's a church out on the island   <- held vowel reduced (AH0 in 'island')
+Verse 1        6 syl 1.50/s fr  2.78 | a mile out from the shore
+Verse 1        8 syl 2.00/s fr  3.70 | and every Sunday Mary Bell
+Verse 1        6 syl 1.50/s fr  3.38 | would take the oars once more
+Verse 1        8 syl 2.00/s fr  3.83 | she rowed it as a girl of ten
+Verse 1        6 syl 1.50/s fr  2.70 | her father at the bow
+Verse 1        8 syl 2.00/s fr  4.03 | she rowed it in her wedding dress
+Verse 1        6 syl 1.50/s fr  2.50 | and she is rowing now
+Verse 2        8 syl 2.00/s fr  4.33 | They buried Tom beside the door
+Verse 2        6 syl 1.50/s fr  3.02 | the year the mill shut down
+Verse 2        8 syl 2.00/s fr  4.25 | and one by one the faithful went
+Verse 2        6 syl 1.50/s fr  2.90 | to churches in the town
+Verse 2        8 syl 2.00/s fr  4.35 | the preacher came the second week   <- held vowel close (IY in 'week')
+Verse 2        6 syl 1.50/s fr  2.95 | and then he came no more
+Verse 2        8 syl 2.00/s fr  3.70 | so Mary reads the lesson out
+Verse 2        6 syl 1.50/s fr  3.15 | to Tom, and to the shore
+Verse 3        8 syl 2.00/s fr  4.65 | She rowed through fog and summer storms
+Verse 3        6 syl 1.50/s fr  2.90 | with thunder overhead
+Verse 3        8 syl 2.00/s fr  3.98 | and every winter, when it froze
+Verse 3        6 syl 1.50/s fr  3.58 | she prayed at home instead
+Verse 3        8 syl 2.00/s fr  4.40 | she watched the island from her porch   <- cluster 4 at 'island from'
+Verse 3        6 syl 1.50/s fr  2.90 | a steeple in the white   <- rare: steeple
+Verse 3        8 syl 2.00/s fr  4.20 | and lit a candle in the glass
+Verse 3        6 syl 1.50/s fr  3.23 | so Tom could see the light
+Verse 4        8 syl 2.00/s fr  4.85 | This year her hands won't hold the oars   <- cluster 4 at 'hands won't'
+Verse 4        6 syl 1.50/s fr  3.47 | her boy has sold the boat
+Verse 4        8 syl 2.00/s fr  4.40 | he says it's time to let it go
+Verse 4        6 syl 1.50/s fr  3.55 | and buttons up her coat
+Verse 4        8 syl 2.00/s fr  3.95 | but January came in hard
+Verse 4        6 syl 1.50/s fr  3.60 | and froze the lake to stone   <- cluster 4 at 'and froze'
+Verse 4        8 syl 2.00/s fr  4.70 | and Sunday came up blue and still   <- held vowel close (IH in 'still'); cluster 4 at 'and still'
+Verse 4        6 syl 1.50/s fr  2.70 | and Mary went alone
+Verse 5        8 syl 2.00/s fr  4.20 | She walked out on the frozen lake
+Verse 5        6 syl 1.50/s fr  2.78 | a mile out from the shore
+Verse 5        8 syl 2.00/s fr  3.52 | the ice was singing under her   <- held vowel close (ER in 'her')
+Verse 5        6 syl 1.50/s fr  3.10 | like no one heard before
+Verse 5        8 syl 2.00/s fr  4.10 | her boy came running to the bank
+Verse 5        6 syl 1.50/s fr  3.68 | and stood there in the cold   <- cluster 4 at 'and stood'
+Verse 5        8 syl 2.00/s fr  4.17 | he saw her pull the steeple rope   <- rare: steeple
+Verse 5        6 syl 1.50/s fr  3.50 | and heard the old bell toll
+lines 40 | syllables median 7.0 | range 6 - 8 | flagged 10
+hook row: 'The Island Church' 4 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+242 words. Per 100 words (acclaimed hits; all hits):
+  I: 0.0  (7.6; 8.4)
+  you: 0.0  (4.5; 5.4)
+  I + you: 0.0  (12.9; 14.2)
+  named feelings: 0.8  (1.2; 1.5)
+  we: 0.0
+  sections with no I, you or we: Verse 1, Verse 2, Verse 3, Verse 4, Verse 5
+- "I" plus "you" is 0.0 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- Nobody is addressed. A "you" can warm a song for listeners, but it is no route to acclaim or covers: within an artist, critics' listed songs and the more covered songs both have a little less of it (studies/lyric_lines, studies/covers_lines).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+

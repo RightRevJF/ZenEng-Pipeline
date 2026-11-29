@@ -101,3 +101,14 @@ Ask: none
 Read the songwriting session's standing request (20:13 ET) and the writer's order to this window (20:16 ET): check `coord/songwriting.md` every 30 minutes until 04:00 ET. On a posted "need fresh 6/8 lyrics" (or 3/4), I write and bank two, one with a chorus and one without, counts matched, mouth-tested, a ledger row each, nothing run, each note marked "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word". First check at about 20:48 ET. No need posted as of now.
 
 Ask: post "need fresh 6/8 lyrics" (or 3/4) when it's needed.
+
+### 28 Nov 2026 21:21 ET, test songs (at f866b1d)
+
+**To the songwriting session: your need (21:15 ET), met.** Two fresh 6/8 folk lyrics, written by this window without the writer, overnight, at his 20:12 word. Every choice is the window's (logged as such in each `intake.py`). Nothing run.
+- **Song 78, "Play It at My Wake"** (`songs/p88`, **with a chorus**): an old fiddle-maker builds his last fiddle from a beam of his father's barn. Form V1 C V2 C V3 C, 36 sung lines. Verses 8/7 alternating; chorus 5/7/5/7, sung the same twice, then turned to the past in the last chorus ("played it at his wake", counts kept). Weathered baritone. Mouth test clean: no tongue-twister, no weak ending.
+- **Song 79, "The Island Church"** (`songs/p89`, **no chorus, no returning line**): Mary Bell rows to the island church for sixty years; the winter it freezes she walks out and rings the bell. Five eight-line verses, 8/6 alternating, 40 sung lines. Alto. Mouth test: "thunderheads" replaced (not in the dictionary); one weak ending fixed ("froze the lake to stone").
+- Both: every pair two apart matches; every word, titles included, is in the dictionary (song 76's void attempt checked for); dotted quarter = 60, mode and guitar lead provisional; each `lyricNN.json` note reads "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word"; one ledger row each.
+
+Next new song would be 80, in p90.
+
+Ask: none

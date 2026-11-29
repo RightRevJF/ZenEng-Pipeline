@@ -115,3 +115,5 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 75 | The Weakest of Them All | 6/8 folk, no chorus (climbing verses and a turn), tenor | run once 28 Nov (the 6/8 package at 7586f8bd), NOT passed (no build survived: syllables cannot fit the window); spent | 2026-11-28 |
 | 76 | The Luthier Who Could Not Hear | 6/8 folk, no chorus (story ballad), alto | run once 28 Nov after a void attempt (the 6/8 package with 749.279), passed; spent | 2026-11-28 |
 | 77 | Carry What You Can | 6/8 folk, verse and chorus, alto | run once 28 Nov (the 6/8 package of 20:18 ET), passed; spent | 2026-11-28 |
+| 78 | Play It at My Wake | 6/8 folk, verse and chorus, baritone | banked, unrun; written overnight without the writer, at his 20:12 word | 2026-11-28 |
+| 79 | The Island Church | 6/8 folk, no chorus, alto | banked, unrun; written overnight without the writer, at his 20:12 word | 2026-11-28 |

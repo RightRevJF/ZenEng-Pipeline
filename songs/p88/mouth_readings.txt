@@ -1,0 +1,51 @@
+Verse 1        8 syl 2.00/s fr  4.33 | My father raised the barn in spring   <- held vowel close (IH in 'spring'); cluster 4 at 'in spring'
+Verse 1        7 syl 1.75/s fr  4.47 | with his brothers and his hands
+Verse 1        8 syl 2.00/s fr  4.60 | they pegged the beams of maple wood   <- held vowel close (UH in 'wood')
+Verse 1        7 syl 1.75/s fr  3.35 | on the rise above the land
+Verse 1        8 syl 2.00/s fr  4.70 | and sixty years it held the hay
+Verse 1        7 syl 1.75/s fr  3.55 | and the swallows and the rain
+Verse 1        8 syl 2.00/s fr  4.40 | they're tearing down the barn this week   <- held vowel close (IY in 'week')
+Verse 1        7 syl 1.75/s fr  3.17 | for a wider county lane
+Chorus 1       5 syl 1.25/s fr  2.55 | Play it at my wake
+Chorus 1       7 syl 1.75/s fr  3.35 | not a hymn, a dancing tune   <- held vowel close (UW in 'tune')
+Chorus 1       5 syl 1.25/s fr  2.55 | play it at my wake
+Chorus 1       7 syl 1.75/s fr  3.57 | and the barn will fill the room   <- held vowel close (UW in 'room')
+Verse 2        8 syl 2.00/s fr  4.35 | I asked the crew to save one beam   <- held vowel close (IY in 'beam'); cluster 4 at 'asked the'
+Verse 2        7 syl 1.75/s fr  3.65 | and they set it by my door
+Verse 2        8 syl 2.00/s fr  4.28 | I split it on the winter bench
+Verse 2        7 syl 1.75/s fr  3.70 | like I've done a hundred more
+Verse 2        8 syl 2.00/s fr  4.88 | I carved the scroll, I bent the ribs   <- held vowel close (IH in 'ribs'); cluster 4 at 'carved the'
+Verse 2        7 syl 1.75/s fr  3.80 | and the shavings fell like snow   <- rare: shavings
+Verse 2        8 syl 2.00/s fr  3.62 | the way he whistled on the roof   <- held vowel close (UW in 'roof'); rare: whistled
+Verse 2        7 syl 1.75/s fr  3.68 | sixty-seven years ago
+Chorus 2       5 syl 1.25/s fr  2.55 | Play it at my wake
+Chorus 2       7 syl 1.75/s fr  3.35 | not a hymn, a dancing tune   <- held vowel close (UW in 'tune')
+Chorus 2       5 syl 1.25/s fr  2.55 | play it at my wake
+Chorus 2       7 syl 1.75/s fr  3.57 | and the barn will fill the room   <- held vowel close (UW in 'room')
+Verse 3        8 syl 2.00/s fr  4.42 | The varnish wants a month to cure   <- held vowel close (UH in 'cure')
+Verse 3        7 syl 1.75/s fr  4.05 | and my heart has less than that
+Verse 3        8 syl 2.00/s fr  4.42 | so string it up and tune it high
+Verse 3        7 syl 1.75/s fr  4.10 | don't you dare to leave it flat
+Verse 3        8 syl 2.00/s fr  3.70 | and when they lay me out at home
+Verse 3        7 syl 1.75/s fr  3.50 | with the neighbors at the door
+Verse 3        8 syl 2.00/s fr  4.50 | don't let them play me something slow
+Verse 3        7 syl 1.75/s fr  3.90 | let the barn dance on the floor
+Chorus 3       5 syl 1.25/s fr  3.05 | Played it at his wake
+Chorus 3       7 syl 1.75/s fr  3.35 | not a hymn, a dancing tune   <- held vowel close (UW in 'tune')
+Chorus 3       5 syl 1.25/s fr  3.05 | played it at his wake
+Chorus 3       7 syl 1.75/s fr  3.88 | and the barn filled up the room   <- held vowel close (UW in 'room')
+lines 36 | syllables median 7.0 | range 5 - 8 | flagged 14
+hook row: 'Play It at My Wake' 5 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+230 words. Per 100 words (acclaimed hits; all hits):
+  I: 6.1  (7.6; 8.4)
+  you: 0.4  (4.5; 5.4)
+  I + you: 6.5  (12.9; 14.2)
+  named feelings: 0.0  (1.2; 1.5)
+  we: 0.0
+  sections with no I, you or we: Chorus 3
+- "I" plus "you" is 6.5 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- No feeling is named. One plain feeling, stated late against the images, is allowed (acclaimed hits name about one in 100 words).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
