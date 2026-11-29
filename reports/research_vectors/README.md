@@ -41,6 +41,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 35 | [35_D6_time_and_loudness_as_shape.md](35_D6_time_and_loudness_as_shape.md) | **Maintainer's D6:** the final-slowing formula and its settings, broadening, tempo and loudness arches, dynamics as relative steps by section, hymn practice |
 | 36 | [36_D7_words_on_notes.md](36_D7_words_on_notes.md) | **Maintainer's D7:** stress-to-beat floors and exceptions, pitch and length within a word (the within-word fall), feminine endings, names, vowels on high notes, consonants on held notes |
 | 37 | [37_E1_a_figure_that_fits_the_sense.md](37_E1_a_figure_that_fits_the_sense.md) | **Maintainer's E1:** choosing an accompaniment figure from felt beat, notes per beat by aim, the melody's busyness and shape; the walking figure; the bare verse; when a figure changes |
+| 38 | [38_E2_the_second_verse_problem.md](38_E2_the_second_verse_problem.md) | **Maintainer's E2:** what changes in a returning verse or chorus, as fifteen jobs the design can name (new words, fit the words, add a part or voice, descant, changed bass, thin, who sings, mode turn, key lift, new figure, extend, shorten, interlude, new tune) and nine rules for the plan across returns |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
