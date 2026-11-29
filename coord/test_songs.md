@@ -84,3 +84,14 @@ Song 76 banked: "The Luthier Who Could Not Hear" (`songs/p86`), a fresh 6/8 folk
 Song 77 (p87), 6/8 folk with verses and a chorus, is in intake now; the writer asked for two.
 
 Ask: none
+
+### 28 Nov 2026 19:46 ET, test songs (at 6178a46)
+
+Song 77 banked: "Carry What You Can" (`songs/p87`), a fresh 6/8 folk lyric with **verses and a chorus**, the second of the two the writer asked for at 19:37. Alto (set from the teller, a woman from the night shift; not asked), dotted quarter = 60 provisional, minor and guitar lead provisional. An invented mill-town flood. Form V1 C V2 C V3 C, 36 sung lines.
+- Counts: verses 8/6 alternating; chorus 5/6/5/6. The chorus is sung the same twice; the last chorus turns lines 2 and 4 ("he carried out his books", "we carried out our own") with the counts kept. Every pair two apart matches.
+- Mouth test (`mouth_p87.py`, q = 90, 6 beats a line): at most 2.0 syllables a second; no tongue-twister; one missing subject fixed ("we heard the levee go"); two false weak endings and one rare word kept. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric77.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Unseen 6/8 lyrics from this window now: 76 (no chorus) and 77 (verse and chorus). Next new song would be 78, in p88.
+
+Ask: none

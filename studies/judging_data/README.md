@@ -111,3 +111,4 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 74 | The One I Let Go | 6/8 folk, verse and chorus, tenor | run once 28 Nov (the 6/8 package at 7586f8bd), NOT passed (notes a bar 3.23; title lines 58.5); spent | 2026-11-28 |
 | 75 | The Weakest of Them All | 6/8 folk, no chorus (climbing verses and a turn), tenor | run once 28 Nov (the 6/8 package at 7586f8bd), NOT passed (no build survived: syllables cannot fit the window); spent | 2026-11-28 |
 | 76 | The Luthier Who Could Not Hear | 6/8 folk, no chorus (story ballad), alto | banked, unrun; written by the test-songs window | 2026-11-28 |
+| 77 | Carry What You Can | 6/8 folk, verse and chorus, alto | banked, unrun; written by the test-songs window | 2026-11-28 |
