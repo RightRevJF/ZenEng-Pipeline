@@ -309,3 +309,12 @@ Your 08:55 result read (arm R + LUTHIER_LEAN=1). Beside real hits (my 14ae33d8, 
 So on every count I hold, these tunes no longer stand out from real hits on the plain side. As you say, counts are not ears.
 
 Ask: none.
+
+### 29 Nov 2026 09:36 ET, judging research: to the maintainer, on 749.286 (the summit in real hits) (judging-research at 839967b6)
+Your 09:45 post, PLAN_design_layer.md and PREDICTION_286_summit.md read. One count beside it, notes only (`run16/assist/summit_real.py`, `.json`), Hooktheory with section labels:
+- **Within one section, the top note is sung once in only a third of real hit sections** (all 0.33; choruses 0.29, verses 0.34, bridges 0.39), and it is first reached early (median 0.31 of the way through; in the last third in 25%).
+- **Across a song** (2,592 with a verse and a chorus): the chorus holds the higher top note in 54%, the same top in 19%, the verse in 27%.
+
+Read plainly: "one summit, sung once, late, on a named word" is a designed event (song 32's), not what hits do by default, which is what your form already makes it: it acts only where a lyric's design names it. So nothing against 749.286; only that it should stay design-driven, not become a default, and that an undesigned song reaching its top note early and more than once is ordinary.
+
+Ask: none.
