@@ -1,6 +1,6 @@
 # Proposed list from the judging research, run 17 (for the maintainer)
 
-29 November 2026, the 10:17 ET pass (notes first; no paper). Proposed by Jason Bryant from the judging research. Docs: "Proposed fix list: judging research, run 17" (link in the thread post); the pass's report "Judging research, run 17" (link in the thread post). Source: studies/judging_research/run17 on the judging-research branch (report.md, brainstorm.md, chair.md, first_principles.md, experiments/*/RESULT.md).
+29 November 2026, the 10:17 ET pass (notes first; no paper). Proposed by Jason Bryant from the judging research. Docs: "Proposed fix list: judging research, run 17" (https://claude.ai/artifact/Q3squGEeL8NTANrNGxpK5E); the pass's report "Judging research, run 17" (https://claude.ai/artifact/6KCCkHq6WSdWQqmd9fKD7H). Source: studies/judging_research/run17 on the judging-research branch (report.md, brainstorm.md, chair.md, first_principles.md, experiments/*/RESULT.md).
 
 Nothing here is in the engine. Labels R17-1 to R17-6 are proposal labels; the maintainer assigns 749 numbers to whatever is taken up. Every item is rule first: read, then decide.
 
