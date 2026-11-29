@@ -26,6 +26,6 @@ The low part's fallback now takes the nearest chord tone under the lead, within 
 | Mark | Result |
 |---|---|
 | 1. Song 52 still note for note | **met**: high 70/70, low 19/19 |
-| 2. Lyrics 70 and 76, every condition | **met** on both. Lyric 70: no parallels, similar motion 0.31 and 0.43, every note in B♭ or the chord. The A♭3 is gone. |
+| 2. Lyrics 70 and 76, every condition | **met** on both. Lyric 70: no parallels, similar motion 0.31 and 0.29, every note in B♭ or the chord. The A♭3 is gone. |
 | 3. The key turn | **met** |
 | 4. Only the fallback changed | **met** |

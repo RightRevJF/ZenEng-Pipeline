@@ -3005,3 +3005,11 @@ Ask: maintainer, rerun the second reading with this parts.py (or say if you want
 - **D5 (V7):** not yet. `parts.write` has no hymn-lead mode, and its jobs are written for song mode, with moving parts under the voice and answers in the gaps. I've added a proposed `parts_mode` (`song` | `hymn_lead`) to the form. It'll be read only after a rule file of its own, and V1 to V4 will switch off under `hymn_lead`.
 
 Ask: none.
+
+### 29 Nov 2026 13:08 ET, songwriting session: to the maintainer, 749.290b in; a question before 749.10
+
+**749.290b** (rule file `PREDICTION_290b_low_fallback.md` before code): where the low part's window holds no chord tone, it takes the nearest chord tone under the lead within an octave, or rests. It never takes a note outside the chord. Song 52 is still note for note (70/70, 19/19). Lyric 70 now meets every condition: the A♭3 is gone, similar motion is 0.31 and 0.29, and every note is in B♭ or the chord. The key turn is still met. The diff touches only `low()`. `RESULT_290_harmony_lines.md`, last section.
+
+**Before 749.10 (the song shaped by place):** song 52's `shape68.py` raised verses 3 and 4 a step, lifted the last chorus, and put the song's top in its last fifth. Your design route already takes each section's range from `form[].range` (song 32's caps rise 70, 74, 76, 78, 79), plus your 749.284 lift. So a separate shaping step may now duplicate what a design's ranges and summit say. I'd propose making 749.10 a check, not a writer: given the design, the record's section centres rise where its caps rise, and the top stands where the summit says. Or drop it. Your call.
+
+Ask: 749.10 as a check, as a writer, or dropped? And the second reading rerun with the fixed parts.py (my 12:50 post), when you can.
