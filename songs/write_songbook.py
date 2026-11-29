@@ -18,6 +18,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("lyric"); ap.add_argument("plan"); ap.add_argument("outdir")
 ap.add_argument("--extras"); ap.add_argument("--printed"); ap.add_argument("--edition", default=""); ap.add_argument("--voice")
 ap.add_argument("--parts")
+ap.add_argument("--editions", default="", help='voice editions printed by engrave_song.py --transpose, e.g. "lower voice:-3"')
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); X = json.load(open(A.extras)) if A.extras else {}
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
@@ -193,19 +194,22 @@ for n, k, b in FORM:
     same_as = next((s for s in kind_prev if seen_tunes[s] == tune), None)
     same_pitch = next((s for s in kind_prev if seen_tunes[s][0] == tune[0]), None)
     first = lines[(n, secl[0])][0]
-    mbits = [f"{nm(slo)}–{nm(shi)}. {wordq(first)} starts on {nm(first['midi'])} ({where(first)})"]
-    if same_as: mbits.append(f"the tune of {same_as} again, note for note")
-    elif same_pitch: mbits.append(f"{same_pitch}'s notes in a rhythm of its own")
-    elif kind_prev: mbits.append(f"its own tune over {kind_prev[0]}'s chords" if R["chords"][n] == R["chords"][kind_prev[0]] else "its own tune")
-    mbits.append(f"the highest, {nm(shi)} on {wordq(top)} {at_beat(top['on'])}, over {cn(chord_at(top['on']))}")
-    if slo != shi: mbits.append(f"the lowest {nm(slo)} on {wordq(bot)} ({where(bot)})")
-    ends = []
-    for i in secl:
-        ln = [x for x in lines[(n, i)] if x["text"]]; e = ln[-1]; lastn = lines[(n, i)][-1]; c = chord_at(lastn["on"])
-        ends.append(f"{wordq(e)} {nm(lastn['midi'])} over {cn(c)} (bar {bar_of(lastn['on'])})")
-    mbits.append("the lines land on " + "; ".join(ends))
+    mbits = [f"{nm(slo)}–{nm(shi)}, from {nm(first['midi'])} on {wordq(first)}"]
     le = lines[(n, secl[-1])][-1]; lc_ = chord_at(le["on"])
-    mbits.append("the section ends settled on the home chord" if root_pc(lc_) == TONIC and le["midi"] % 12 == TONIC else f"the section ends open, over {cn(lc_)}")
+    close = ("ends home" if root_pc(lc_) == TONIC and le["midi"] % 12 == TONIC
+             else f"ends over the home chord on {nm(le['midi'])}, short of home" if root_pc(lc_) == TONIC
+             else f"ends open, over {cn(lc_)}")
+    if same_as:
+        mbits.append(f"{same_as}'s tune again, note for note"); mbits.append(close)
+    else:
+        if same_pitch: mbits.append(f"{same_pitch}'s notes in a rhythm of its own")
+        elif kind_prev: mbits.append(f"its own tune over {kind_prev[0]}'s chords" if R["chords"][n] == R["chords"][kind_prev[0]] else "its own tune")
+        mbits.append(f"peaks on {wordq(top)} ({nm(shi)}, bar {bar_of(top['on'])})")
+        lands = []
+        for i in secl:
+            m_ = nm(lines[(n, i)][-1]["midi"])
+            if m_ not in lands: lands.append(m_)
+        mbits.append("lines land on " + join_and(lands)); mbits.append(close)
     W(f"* **Melody:** " + "; ".join(mbits) + ".")
     new, gone = changes(n)
     acc = "; ".join(f"{x} {w}" for x, w in pw.items()) or "the voice alone"
@@ -254,6 +258,20 @@ for n in sung:
     ns = [x for (s, i), v in lines.items() if s == n for x in v]
     secr.append(f"{n} {nm(min(x['midi'] for x in ns))}–{nm(max(x['midi'] for x in ns))}")
 W("* **Where it sits:** " + "; ".join(secr) + ".")
+if A.editions:
+    _MAJ = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]; _MIN = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"]
+    _IV = {1: "a half step", 2: "a whole step", 3: "a minor third", 4: "a major third", 5: "a fourth", 6: "a tritone", 7: "a fifth"}
+    _kr = R["key"]["key"].rstrip("m"); _kpc = (["C","C#","D","Eb","E","F","F#","G","Ab","A","Bb","B"].index(_kr) if _kr in ["C","C#","D","Eb","E","F","F#","G","Ab","A","Bb","B"]
+           else ["C","Db","D","D#","E","F","Gb","G","G#","A","A#","B"].index(_kr))
+    eds = [f"as written, in {keyname(KEY)} ({nm(lo)}–{nm(hi)})"]
+    for ed in A.editions.split(","):
+        lab, n_ = ed.rsplit(":", 1); n_ = int(n_)
+        nk = (_MIN if MINOR else _MAJ)[(_kpc + n_) % 12]
+        flat = "♭" in nk or nk == "F" or (MINOR and nk in {"D", "G", "C"})
+        pn = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"] if flat else ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"]
+        en = lambda p: f"{pn[p % 12]}{p // 12 - 1}"
+        eds.append(f"the {lab} edition in {nk}{' minor' if MINOR else ' major'} ({en(lo + n_)}–{en(hi + n_)}), {_IV.get(abs(n_), f'{abs(n_)} half steps')} {'down' if n_ < 0 else 'up'}")
+    W("* **Editions:** " + "; ".join(eds) + ". The band's parts move with the voice.")
 longest = max(lines.items(), key=lambda kv: kv[1][-1]["on"] + kv[1][-1]["dur"] - kv[1][0]["on"])
 dur_s = (longest[1][-1]["on"] + longest[1][-1]["dur"] - longest[1][0]["on"]) / Q * (60.0 / (BPM * (1.5 if METRE == "6/8" else 1)))
 W(f"* **The longest line** is “{line_text(*longest[0])}” ({longest[0][0]}), about {dur_s:.1f} seconds: breathe before it.")
