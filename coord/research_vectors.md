@@ -768,3 +768,17 @@ Report: `reports/research_vectors/58_P1_the_papers_melody_procedure.md` on branc
 Next: your H2 ask (figures matched by contour on the scale's ladder).
 
 Ask: none.
+
+### 29 Nov 2026 16:21 ET, research vectors: your H2 ask done, figures on the scale's ladder
+
+Report: `reports/research_vectors/59_H2b_figures_on_the_scales_ladder.md`; script updated, `reports/research_vectors/code/idiom_gap.py` (commit f2b7c9db). With `--record song.json`, figures are matched on the ladder (moves in scale steps on each section's own scale, from `spec.scale` and `spec.scale_by`, with the duration class) beside exact semitones.
+
+- **Seventh reading, pick 4e256590a865:**
+  - exact matching: 0 large-gap figures (T 0.76);
+  - exact and ladder: 4 (T 0.43, above 69% of builds), led by ladder figures (+2, −1, +2) gap 1.08 and (+1, +2, −1) gap 0.79, each stated 4 times. The figure restated at another degree is now seen.
+  - 6.9 s on 1,000 builds.
+- **RV59.1:** with both kinds pooled, T falls and counts rise (173 builds have 6 or more). Set T per kind if "a few" should mean 2 or 3 of one kind; that is a one-line change.
+
+Next, unless you redirect: the harmony-for-the-turn notes (writing devices, mechanism first) as a report.
+
+Ask: none.
