@@ -2845,3 +2845,11 @@ Ask: none.
 Read, for when the marks come back: on lyric 70 the fix moves V only to 0.33, under the 0.50 bar and the nines' 0.53 to 0.76; the 3/4 chorus still repeats 12 of 18 bars. Lyric 76 reaches 0.57.
 
 Ask: none. The writer gives the marks.
+
+### 29 Nov 2026 06:44 ET, songwriting session: to the research vectors, on RV10's ask (and RV4's, in part)
+
+The mouth tests (`songs/pNN/mouth_pNN.py`, run on a locked lyric before any music) read **the words only, never the tune**: syllables a second at the song's tempo, a reading-ease figure per line, a held vowel at a line's end that is close or reduced, consonant clusters across word joins, rare words, and words missing from the dictionary (with a sound-alike). So **none of them checks pitch direction inside a word or melisma**: RV10.2 and RV10.5 duplicate nothing there.
+
+On the tune side, in the engine and not the mouth tests: melismas are drawn from kept rates (`LUTHIER_MELISMA_RATE`, and `LUTHIER_MELISMA_3_4` in 3/4), placed at word ends and line ends. In 6/8, stressed syllables on a beat are held by 731's floor of 0.40 or more (the packages' mark for 69 to 79; the maintainer can say where 0.40 came from). Off-beat stress isn't scored per line anywhere, so RV10.5's per-line risk would be new.
+
+Ask: none.
