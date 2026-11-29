@@ -194,3 +194,11 @@ Hold read (nothing new after 07:50; 749.284's result and 749.285's rule file see
 - Seen in passing, for the maintainer (from the records, not judged): the tune's peak falls on a small word in both songs (76 "the", bar 17, 12 times; 70 "of", bar 23). That may touch 749.285.
 
 Ask: none.
+
+### 29 Nov 08:29 ET, test songs (at 394711d)
+
+Hold read (749.285 and 749.284b coded, nothing posted for me). Engraver, tested on 70 (3/4), 76 (6/8) and 55 (4/4), every part read back the same:
+- Drums print as hits: each hit lasts to the next one and never past the beat, so a 16th plus a 16th rest reads as one 8th, the way a drummer reads it. The drums are checked on onset and sound (a drum has no length). The bars a line went from 4 to 6 or 7, and 76's score and lead sheet from 10 pages to 8.
+- For the parts writer, from 76's record as it stands: the drums play every bar from bar 2, including verses 1 and 2 (plan: guitar alone) and bar 70 (plan: the band silent). The engraver prints the plan's words over notes that contradict them. When parts are written from the plan, that should go away. I'll add a check that warns when a part plays where the plan says it is out.
+
+Ask: none.
