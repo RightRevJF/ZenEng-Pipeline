@@ -24,6 +24,7 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 | `aimed[]` | a word and what it `lands` on (a pitch or a degree), `over` a chord, `where` in the line | that syllable lands as named |
 | `designed_lines` | lines whose notes are given outright (song 32 had nine) | open question, below |
 | `line_plans` | per section: which lines are the cell, seeded, designed or searched, and the searched lines' centre | (guidance for the search) |
+| `harmony[]` (749.290) | harmony voices: `{voice: high, job: line}` (the words with the lead, a third to a sixth above) or `{voice: low, job: ooh}` (long notes under it); the place by `sections`/`lines`/`at`/`bars`, or `places: [...]` sung as one line; `options: {low, high}` | `lib/luthier/harmony.py` writes them (harm68's rules, any key and metre); kept apart from `players[]` so `parts.write` never sees them |
 | `players[]` | each instrument's `jobs[]`: `sections`, `lines` or `bars`, or `at` a position, and the `job` in words from a fixed list (below) | write that part doing that job there, and nothing where its jobs say silent |
 
 **Players' jobs (approved 29 Nov 11:50 with three changes):** each job is `{"job": <one name from the list>, "sections" | "lines" | "bars" | "at" (+ "until"), "options": {...}, "note": "words"}`. The parts writer reads only `job` and `options`; `note` is for people. Every position resolves through one shared function, `lib/luthier/design.py: where(entry, record)`, used by the melody side and the parts side alike.
