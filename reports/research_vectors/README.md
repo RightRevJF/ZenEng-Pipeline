@@ -19,6 +19,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 13 | [13_key_changes_and_lifts.md](13_key_changes_and_lifts.md) | How often songs change key, how it is heard, and range limits on lifts |
 | 14 | [14_song_form_and_lengths.md](14_song_form_and_lengths.md) | Form types by era and style; 3/4, folk and hymn forms; phrase lengths in bars and seconds |
 | 15 | [15_writing_for_the_voice.md](15_writing_for_the_voice.md) | Melody ranges by singer and era, registers and breath, keys for voice editions |
+| 16 | [16_silence_stops_delay.md](16_silence_stops_delay.md) | Rests, stops and holds; what delay does to tension and reward |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
