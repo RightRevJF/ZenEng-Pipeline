@@ -31,10 +31,11 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 25 | [25_hymn_harmonisation_and_parts.md](25_hymn_harmonisation_and_parts.md) | Voice-leading rules and how often Bach and hymnals keep them, doubling and cadences, unison against parts, amateurs singing inner parts |
 | 26 | [26_tempo_by_metre.md](26_tempo_by_metre.md) | Preferred beat rate and its limits, tempos actually used (hymns, dance, pop, worship), breath, phrase seconds and syllable rate |
 | 27 | [27_the_build_and_the_last_verse.md](27_the_build_and_the_last_verse.md) | Repetition fatigue and attention, the late build in songs, descants and last-verse settings, how folk singers vary stanzas |
+| 28 | [28_test_plan_update.md](28_test_plan_update.md) | **Test plan update:** RV19.1 to RV27.10 folded into the plan of vector 17; method items M10 to M13; new bundles O (tempo and breath), P (emotional aim), Q (stanzas and last verse), R (four-part writing); updated order of work |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
-The consolidated plan in [17_test_plan.md](17_test_plan.md) supersedes the short list below; it keeps the same order.
+The consolidated plan in [17_test_plan.md](17_test_plan.md), updated by [28_test_plan_update.md](28_test_plan_update.md), supersedes the short list below.
 
 1. **Method before measures: RV9.1 to RV9.5.** Split by artist or tune family rather than by song hash, fold covers and duplicates first, add a newer-song hold-out, state power at the number of independent groups, and add an equivalence test so a miss can be read. Published artist-filter results moved accuracy by 8 to 25 points.
 2. **The 3/4 still verse, one diagnostic.** RV1.1 to RV1.5 (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break), RV5.2 (sentence completion), RV6.1 and RV6.2 (bass on beat one, bass motion under held chords) and RV2.1 (verse surprise and its drop into the chorus) can share one PREDICTION file comparing real 3/4 verses with fresh engine verses.
