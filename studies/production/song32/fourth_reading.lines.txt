@@ -1,0 +1,31 @@
+{'living': 1000, 'dropped': 0, 'the_pick': 0.8598, 'its_scores': {'S2': 0.581, 'S3': 1.0, 'S6': 0.926, 'S7': 0.889, 'S10': 0.926, 'S11': 0.938, 'S13': 0.662, 'S4': 0.543, 'S5': 0.75, 'S1': 1.0, 'S8': 1.0, 'S9': 1.0, 'S12': 1.0}, 'the_old_pick': 0.8248, 'quartiles': [0.8128, 0.8231, 0.8318, 0.8598], 'fp': '909e7534d249', 'old_fp': '1200fdf9fcb0'}
+Verse 1 1: it=F4/1 was=G4/1 still=G4/1 dark=Bb4/1 (rest) i=A4/1 brought=A4/1 the=G4/1 spices=G4/2 spices=F4/1
+Verse 1 2: i=G4/1 knew=A4/2 how=G4/1 to=G4/1 wash=Bb4/1 the=A4/1 dead=A4/4
+Verse 1 3: i'd=A4/1.5 tied=G4/0.5 my=A4/1 hair=A4/1 back=Bb4/1 for=A4/1 the=A4/3 work=F4/1
+Verse 1 4: and=F4/1.5 the=G4/0.5 stone=F4/1 was=F4/1 moved=E4/1 instead=D4/1 instead=E4/3
+Refrain 1 1: i=F4/1 took=G4/2 him=G4/1 for=Bb4/2 the=C5/1 gardener=D5/2 gardener=D5/1 gardener=D5/1
+Refrain 1 2: the=C5/3 first=C5/2 one=C5/1 out=D5/2 at=C5/1 dawn=A4/1
+Refrain 1 3: i=G4/2 said=G4/1 sir=G4/1 if=Bb4/1 you=Bb4/1 carried=C5/2 carried=Bb4/1 him=A4/1
+Refrain 1 4: just=Bb4/3 tell=C5/1 me=C5/1 where=C5/1 he's=D5/3 gone=A4/1
+Verse 2 1: i=F4/2 found=G4/1 his=G4/1 linen=Bb4/1 linen=A4/1 lying=G4/2 lying=F4/1 flat=F4/1
+Verse 2 2: the=E4/1 cloth=G4/1 that=A4/1 wrapped=Bb4/2 his=A4/1 head=A4/4
+Verse 2 3: folded=A4/2 folded=G4/2 in=A4/1 a=A4/1 place=Bb4/1 by=A4/1 itself=A4/1 itself=F4/1
+Verse 2 4: as=F4/1 if=G4/1 he'd=A4/1 made=Bb4/2 the=A4/1 bed=A4/3
+Verse 3 1: two=F4/1 sat=G4/1 in=G4/1 white=Bb4/2 on=A4/1 either=Bb4/2 either=A4/1 side=G4/1
+Verse 3 2: with=G4/2 no=A4/1 one=A4/1.5 in=Bb4/0.5 between=A4/1 between=A4/2
+Verse 3 3: they=A4/2 asked=G4/2 me=A4/2 why=A4/1 i=Bb4/1 cried=A4/1 (rest) i=A4/1 turned=F4/1
+Verse 3 4: and=G4/2 someone=F4/1 someone=G4/1 stood=G4/1 among=G4/1 among=A4/2 the=G4/1 trees=F4/1
+The Name 1: he=G4/2 asked=G4/1 me=A4/1 who=Bb4/1 i=C5/1 came=D5/2 to=C5/1 find=Bb4/1
+The Name 2: i=Bb4/2 said=C5/1 just=Bb4/1 give=C5/1 me=C5/1 back=E5/1 the=D5/1 body=C5/1 body=Bb4/1
+The Name 3: and=C5/2 then=C5/1 he=D5/1 only=C5/1 only=D5/1 said=E5/2 my=D5/1 name=A4/1
+The Name 4: mary=F#5/5 mary=F#5/1 (rest) and=E5/1 i=D5/1 said=E5/2 rabboni=D5/1 rabboni=E5/2 rabboni=E5/2
+Verse 4 1: god=C#5/1 walked=F#5/1 the=E5/1 first=D5/1 garden=C#5/1 garden=B4/1 in=A4/1 the=G4/1 evening=A4/1 evening=G4/1
+Verse 4 2: and=G4/1 called=A4/1 the=B4/1 man=B4/2 he'd=D5/1 made=E5/2 by=C#5/1 name=C#5/1
+Verse 4 3: i=B4/1 walked=B4/1 this=C#5/1 one=D5/1 in=D5/1 the=E5/1 dark=E5/2 and=E5/1 called=F#5/1
+Verse 4 4: and=D5/1 he=E5/1 answered=F#5/1 answered=E5/1 with=C#5/1 my=C#5/1 name=C#5/3
+Refrain 3 1: i=F#4/1 took=G4/2 him=G4/1 for=B4/2 the=C#5/1 gardener=D5/2 gardener=D5/1 gardener=D5/1
+Refrain 3 2: the=C#5/3 first=C#5/2 one=C#5/1 out=D5/2 at=C#5/1 dawn=A4/1
+Refrain 3 3: his=A4/2 hands=B4/1 in=D5/2 the=F#5/1 earth=A5/2 again=G5/1 again=F#5/1
+Refrain 3 4: come=E5/3 back=F#5/2 to=F#5/1 tend=G5/2 his=F#5/1 own=C#5/1
+Refrain 3 5: i=F#4/1 took=G4/2 him=G4/1 for=B4/2 the=C#5/1 gardener=D5/2 gardener=D5/1 gardener=D5/3 (rest) and=C#5/1 he=C#5/1 was=D5/4
+sixteenths 0.012

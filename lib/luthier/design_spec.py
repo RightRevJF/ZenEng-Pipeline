@@ -66,6 +66,8 @@ def build(lyric, design, N=1000):
         cs, ci = tc["line"]["section"], tc["line"]["line"] - 1; sy = SY[cs][ci]; pk = max(i for i, x in enumerate(sy) if x[1]); cap = reg[cs][2]
         for i in range(pk, len(sy)): rules[f"{cs}:{ci}"].setdefault("pin", {})[str(i)] = cap
         rules[f"{cs}:{ci}"]["climb"] = True
+        sds_ = [s_ for sd in tc.get("seeds", []) for s_ in (sd.get("sections") or [sd["section"]])]
+        if sds_: rules[f"{cs}:{ci}"]["head_cap"] = [max((sd.get("contour") or {}).get("keep_first", 4) for sd in tc["seeds"]), min(reg[s_][2] for s_ in sds_), max(reg[s_][1] for s_ in sds_)]      # the cell's opening sits inside the range of the lines that open on it
         for sd in tc.get("seeds", []):      # the cell is drawn first (the engine's first_draw); each seeded line opens on its first pitches
             for s_ in (sd.get("sections") or [sd["section"]]):
                 if how.get(f"{s_}:{sd['line'] - 1}", ["fresh"])[0] == "fresh": rules[f"{s_}:{sd['line'] - 1}"]["seed"] = [cs, ci, (sd.get("contour") or {}).get("keep_first", 4)]
@@ -109,7 +111,17 @@ def build(lyric, design, N=1000):
             for w in re.findall(r"[A-Za-z'’]+", ln): hs.add(k); k += len(SL.syllables(w, []))
             word_heads[f"{n}:{i}"] = hs
     spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
-                line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=True)
+                line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=bool(design.get("lean")), directed=os.environ.get("DESIGN_DIRECTED", "1") != "0")
+    cz = {}      # 749.301: a rest where the sense breaks inside a line (a full stop, semicolon or colon)
+    for n in SY:
+        for i, ln in enumerate(lines[n]):
+            import song_from_lyric as SL2; k = 0; toks = re.findall(r"[A-Za-z'’]+|[.;:]", ln); js = []
+            for a_, w in enumerate(toks):
+                if w in ".;:":
+                    if k and k < len(SY[n][i]) and f"{n}:{i}" not in gaps: js.append(k - 1)
+                else: k += len(SL2.syllables(w, []))
+            if js: cz[f"{n}:{i}"] = js
+    spec["caesura"] = cz
     sm = design.get("summit")
     if sm:
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))

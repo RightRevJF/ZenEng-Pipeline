@@ -49,7 +49,7 @@ class Engine:
         self.SLOTS = {s: spec.get("slots", {}).get(s, [2] * len(self.LINES[s])) for s in self.SUNG}
         self.SUNGB = {id(self.LINES[s_][i_]): b_ for s_, v_ in (spec.get("sung_bars") or {}).items() for i_, b_ in enumerate(v_)}; self._part = False      # trial (749.226)
         self.TENTRY = set(spec.get("title_entry") or ()); self._made = {}; self.RESTB = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("title_entry_rest") or {}).items()}      # trial (749.232 changed)
-        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.GAP = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in self._gap_spec.items()}; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
+        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.GAP = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in self._gap_spec.items()}; self.CZ = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("caesura") or {}).items()}; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
         self.HOW = {(s, int(i)): v for (s, i), v in self.HOW.items()}; self.stats = collections.Counter()
         self._runin = None; self.AIM = False; self.RUN = 3; self.RUNP = 2; self.MV = (1.0, 1.0, 50.0, 1.0)                                                # 926, 927
         self.TILT = None; tg = spec.get("target")                                               # 920 (749.94): the song is aimed at one kept song, not at the kept middle
@@ -161,6 +161,10 @@ class Engine:
         if bars == 1: return self.BARS.get(n, [])
         return []
     def rhythm(self, rng, sy, tmin, slot, cap=None, hook=False, room=None):
+        cz_ = getattr(self, "CZ", {}).get(id(sy)) if not self._part else None      # 749.301 (design): room for a rest where the sense breaks: the next syllable a quarter or more after
+        if cz_ and slot // self.BAR in (1, 2):
+            fo_ = [x_ for x_ in self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, hook) if all(j_ + 1 < len(x_[0]) and x_[0][j_ + 1] - x_[0][j_] >= 12 for j_ in cz_)]
+            if fo_: top_ = max(f_ for _, f_ in fo_); self.stats["749.301: a line with room for its rest"] += 1; return list(rng.choices([o_ for o_, _ in fo_], [math.exp(4.0 * (f_ - top_)) for _, f_ in fo_])[0])
         g_ = getattr(self, "GAP", {}).get(id(sy)) if not self._part else None      # 749.288 (design): a silence inside the line
         if g_:
             j_ = g_["after"]; fb_ = g_["first_bars"]; nb_ = g_["bars"]; k4_ = lambda fo: list(rng.choices([o for o, _ in fo], [math.exp(4.0 * (f - max(f2 for _, f2 in fo))) for _, f in fo])[0])
@@ -591,6 +595,75 @@ class Engine:
                 self._lsc[key] = v
             tot += w * self._lsc[key]
         return tot
+    def walk(self, rng, ons, U, sec, i, prev, pin, sh):
+        """749.301 (design): a line built from its goals. The first note, the pins, a peak and the last note are set; the notes between are filled by step,
+        with repeats or a neighbour where notes are spare and one leap of a fifth or less where they are short (first in a rise, last in a fall). No table is read."""
+        n = len(ons); mu, lo, hi = self.reg(sec, i); sy = self.LINES[sec][i]; S = self.SCALE
+        lad = [q for q in range(lo - 12, hi + 13) if q % 12 in S]; ix = lambda p: min(range(len(lad)), key=lambda k_: (abs(lad[k_] - p), k_))
+        ct = lambda t, p: min((q for q in range(max(lo, p - 4), min(hi, p + 4) + 1) if q % 12 in self.chord_at(U + t) and q % 12 in S), key=lambda q: (abs(q - p), q), default=p)
+        G = {int(j): ix(p) for j, p in pin.items() if int(j) < n}      # goals, as places on the scale's ladder
+        if 0 not in G:
+            base = prev if prev is not None else mu; base = max(lo, min(hi, base + rng.choice((-2, -1, 0, 0, 1, 2))))
+            G[0] = ix(ct(ons[0], base) if (sy[0][1] and self.on_beat(U + ons[0])) else base)
+        if sh and sh.get("degree") is not None and 0 not in pin and min(sh["peak"], n - 1) > 0 and min(sh["peak"], n - 1) not in G:      # the first note leaves the peak room under the cap
+            top_ = max(k_ for k_ in range(len(lad)) if lad[k_] <= hi); G[0] = max(ix(lo), min(G[0], top_ - sh["degree"]))
+        if sh and sh["kind"] == "fall" and 0 not in pin and (n - 1) in G: G[0] = max(G[0], G[n - 1] + 1)      # a fall begins over its landing note
+        chorus = self.KIND.get(sec) == "Chorus"
+        if sh and n > 1: pk = min(sh["peak"], n - 1)
+        else:
+            st = [j for j in range(1, n - 1) if sy[j][1]] or list(range(1, max(2, n - 1)))
+            pk = min(st, key=lambda j: (abs(j - 0.6 * (n - 1)), j)) if n > 2 else n - 1
+            if not chorus and rng.random() < 0.35: pk = None      # a verse line may recite: no peak, the line stays about its first note
+        if pk is not None and pk not in G and pk < n:
+            if sh and sh.get("degree") is not None and pk > 0: G[pk] = G[0] + sh["degree"]
+            else:
+                jb0 = max(j for j in G if j < pk); G[pk] = max(G[jb0] + 1, min(G[0] + rng.choice((3, 4, 5) if chorus else (2, 2, 3, 4)), G[jb0] + (pk - jb0) + 2))      # within reach: steps, and one leap of a fourth at most
+            while lad[min(G[pk], len(lad) - 1)] > hi and G[pk] > G[0] + 1: G[pk] -= 1
+            if not sh:
+                q = ct(ons[pk], lad[min(G[pk], len(lad) - 1)])
+                if lad[G[0]] < q <= hi: G[pk] = ix(q)
+        if n - 1 not in G:
+            top = max(G.values()); e = ct(ons[-1], lad[max(0, G[0] - rng.choice((0, 1, 2, 2, 3)))])
+            G[n - 1] = min(ix(e), top - 1) if (pk is not None and pk != n - 1 and top > G[0]) else ix(e)
+            jb = max(j for j in G if j < n - 1); m_ = n - 1 - jb      # the last note is reached by step from the goal before it: within as many steps as there are notes
+            if abs(G[n - 1] - G[jb]) > m_:
+                want = G[jb] + (m_ if G[n - 1] > G[jb] else -m_); near = [k_ for k_ in range(min(want, G[jb]), max(want, G[jb]) + 1) if lad[k_] % 12 in self.chord_at(U + ons[-1]) and k_ != G[jb]]
+                G[n - 1] = min(near, key=lambda k_: abs(k_ - want)) if near else want
+        ks = sorted(G); out = [None] * n
+        for a_, b_ in zip(ks, ks[1:]):
+            m = b_ - a_; d = G[b_] - G[a_]; sg = 1 if d > 0 else -1; mv = []
+            if abs(d) <= m:
+                topg = max(G.values())
+                for _try in range(40):
+                    mv = [sg] * abs(d); spare = m - abs(d)
+                    while spare >= 2 and rng.random() < (0.4 + 0.02 * _try): k_ = rng.randrange(len(mv) + 1); t_ = rng.choice((1, -1)); mv[k_:k_] = [t_, -t_]; spare -= 2
+                    for _ in range(spare): mv.insert(rng.randrange(len(mv) + 1), 0)
+                    if rng.random() < 0.35:      # two steps and a repeat may be sung as a third and a step's rest: a skip inside the walk (added after the first reading: the lines were all steps)
+                        cand2_ = [k_ for k_ in range(len(mv) - 1) if mv[k_] == mv[k_ + 1] == sg]
+                        if cand2_: k_ = rng.choice(cand2_); mv[k_], mv[k_ + 1] = (2 * sg, 0) if rng.random() < 0.5 else (0, 2 * sg)
+                    run0 = any(mv[k_] == mv[k_ + 1] == mv[k_ + 2] == 0 for k_ in range(len(mv) - 2))      # never more than three alike in a row
+                    acc = [G[a_]]
+                    for x_ in mv: acc.append(acc[-1] + x_)
+                    peak_twice = any(v_ >= topg for v_ in acc[1:-1]) or (G[a_] == topg and mv and mv[0] == 0) or (G[b_] == topg and mv and mv[-1] == 0)      # the highest goal stands alone
+                    if not run0 and not peak_twice: break
+            else:
+                L = abs(d) - (m - 1)
+                if L > 4:      # too far for one leap of a fifth: thirds shared out
+                    q_, r_ = divmod(abs(d), m); mv = [sg * (q_ + (1 if k_ < r_ else 0)) for k_ in range(m)]
+                else: mv = ([sg * L] + [sg] * (m - 1)) if sg > 0 else ([sg] * (m - 1) + [sg * L])
+            p_ = G[a_]; out[a_] = p_
+            for k_, x_ in enumerate(mv): p_ += x_; out[a_ + 1 + k_] = p_
+        ps = [lad[max(0, min(len(lad) - 1, x_))] for x_ in out]
+        for j in range(n):      # a long note a semitone from a chord tone moves onto it, where it is not a goal
+            if j in G: continue
+            long_ = (j == n - 1) or ons[j + 1] - ons[j] >= self.BEAT; ch = self.chord_at(U + ons[j])
+            if long_ and ps[j] % 12 not in ch:
+                for q in (ps[j] - 1, ps[j] + 1):
+                    if q % 12 in ch and lo <= q <= hi and not (j and ps[j - 1] == max(ps) and q < ps[j]): ps[j] = q; break      # but the step down from the line's peak stands
+        if any(q < lo or q > hi for j, q in enumerate(ps) if j not in pin): return None
+        hc = self.S.get("line_rules", {}).get(f"{sec}:{i}", {}).get("head_cap")      # a line other lines open on keeps its first notes inside their range
+        if hc and any(q > hc[1] or q < hc[2] for q in ps[:hc[0]]): return None
+        return ps
     def shaped(self, rng, ons, U, sec, i, prev, rule, lines, k):
         """749.287 to .289 (design): a line's pitches drawn under its pins, its seed and its shape; the stock draw where it has none."""
         pin_ = {int(a_): b_ for a_, b_ in (rule.get("pin") or {}).items()}
@@ -600,8 +673,8 @@ class Engine:
                 for j_ in range(min(rule["seed"][2], len(src_), len(ons))): pin_.setdefault(j_, self.mode_map(src_[j_][1], self.scale_of(rule["seed"][0], rule["seed"][1]), self.scale_of(sec, i)))
         sh_ = rule.get("shape"); hard_ = bool(pin_ or sh_ or rule.get("climb")); ps = None
         sc_ = lambda a_, b_: sum(1 for q_ in range(min(a_, b_) + 1, max(a_, b_) + 1) if q_ % 12 in self.SCALE) * (1 if b_ >= a_ else -1)
-        for _ in range(600 if hard_ else 20):
-            ps = self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
+        for _ in range(600 if hard_ else 60 if self.S.get("directed") else 20):
+            ps = self.walk(rng, ons, U, sec, i, prev, pin_, sh_) if self.S.get("directed") else self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
             if ps and hard_:
                 ps = list(ps)
                 for j_, q_ in pin_.items():
@@ -794,6 +867,10 @@ class Engine:
             # trial (749.226): a line of three sung bars holds its last note through the padded bar at the kept table's held-bar share; otherwise the bar rests
             for j, n in enumerate(flat):
                 if (j + 1 == len(flat) or (flat[j + 1]["sec"], flat[j + 1]["line"]) != (n["sec"], n["line"])) and self.SUNGB.get(id(self.LINES[n["sec"]][n["line"]])) == 3 and self.SLOTS[n["sec"]][n["line"]] == 4 and rng.random() < self.S.get("held_bar_share", 0): n["dur"] = max(n["dur"], self.line_start(n["sec"], n["line"]) + 4 * self.BAR - self.BEAT - n["on"])
+        for k_, js_ in (self.S.get("caesura") or {}).items():                              # 749.301 (design): a rest where the sense breaks inside a line
+            gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
+            for j_ in js_:
+                if j_ + 1 < len(ln_) and ln_[j_ + 1]["on"] - ln_[j_]["on"] >= 12: ln_[j_]["dur"] = min(ln_[j_]["dur"], ln_[j_ + 1]["on"] - ln_[j_]["on"] - 6)
         for k_, g_ in self._gap_spec.items():                                              # 749.288 (design): the note before a silence ends at its bar's end
             gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
             if g_["after"] < len(ln_):

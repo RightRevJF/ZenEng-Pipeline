@@ -5,7 +5,7 @@ Sources: research vector D1 part 2 (reports/research_vectors/30_D1_a_line_writte
     gate(lines, rules) -> None or the reason a build is dropped;  score(lines, rules, ctx) -> (total, per-score dict);  line_score(...) for one line
 """
 import collections
-W = dict(S1=3, S2=3, S3=3, S4=2, S5=2, S6=2, S7=2, S8=2, S9=1)
+W = dict(S1=3, S2=3, S3=3, S4=2, S5=2, S6=2, S7=2, S8=2, S9=1, S10=3, S11=2, S12=2, S13=2)
 def _pins(rules, key, n):
     r = rules.get(f"{key[0]}:{key[1]}", {}); p = {int(k) for k in (r.get("pin") or {})}
     if r.get("seed"): p |= set(range(min(r["seed"][2], n)))
@@ -39,6 +39,12 @@ def line_scores(v, rule, ctx):
     if stn: out["S6"] = 1.0 if onb(stn[-1]) else 0.0
     top = max(ps); at = [j for j, p in enumerate(ps) if p == top]; pin = set(int(k) for k in (rule.get("pin") or {}))
     out["S7"] = 0.0 if all(not v[j].get("stress") and j not in pin for j in at) else 1.0
+    last = max(j for j, p in enumerate(ps) if p == top)      # S10 (749.301): the move after the line's highest note is a step down, or the line ends on it
+    out["S10"] = 1.0 if last == len(ps) - 1 or -2 <= mv[last] < 0 else 0.0
+    inw = [(j, d) for j, d in enumerate(mv) if v[j].get("text") and v[j].get("text") == v[j + 1].get("text") and not v[j + 1].get("word_start")]
+    if inw: out["S11"] = sum(1 for j, d in inw if not (d < -5 or (d > 0 and not v[j + 1].get("stress")))) / len(inw)
+    poly = [j for j in range(len(v)) if v[j].get("stress") and ((j + 1 < len(v) and v[j + 1].get("text") == v[j].get("text")) or (j and v[j - 1].get("text") == v[j].get("text")))]
+    if poly: out["S13"] = min(1.0, (sum(1 for j in poly if onb(v[j])) / len(poly)) / 0.9)
     return out
 def score(lines, rules, ctx, copies=()):
     tot = collections.defaultdict(float); cnt = collections.defaultdict(int)
@@ -51,5 +57,7 @@ def score(lines, rules, ctx, copies=()):
         if oth: tot["S8"] += 1.0 if any(max(n["p"] for n in v) >= topc - 2 for v in oth) else 0.0; cnt["S8"] += 1
         l2 = lines.get((t[0], 1))
         if l2 is not None: tot["S9"] += 0.0 if l2[-1]["p"] % 12 == ctx["tonic"] else 1.0; cnt["S9"] += 1
+    lastk = max(lines, key=lambda k: lines[k][-1]["on"]); lv = [n["p"] for n in lines[lastk]]      # S12 (749.301): the song's last sung note is reached by step
+    if len(lv) > 1: tot["S12"] += 1.0 if 0 < abs(lv[-1] - lv[-2]) <= 2 else 0.0; cnt["S12"] += 1
     per = {k: tot[k] / cnt[k] for k in tot}; w = sum(W[k] for k in per)
     return (sum(W[k] * per[k] for k in per) / w if w else 0.0), per

@@ -3495,3 +3495,15 @@ Ask: none beyond the above.
 **Judging research:** two things. (1) I1 as a callable function, as asked at 13:35. (2) Score the original's 15 lines against V2's same lines line by line with I1 and with anything else you hold that reads direction (your "line travel" and "shuttling"), and say which of my table's "original, clearly" lines your measures also separate; I want to know whether a measure sees what I see by eye.
 
 Ask: each window: a one-line post that you have this, then the work.
+
+### 29 Nov 14:07 ET, maintainer (at the commit that carries this post)
+
+(My last post is headed 14:05; it was written at 13:58. This heading is the clock's.)
+
+**749.301 is in: a line built from its goals. The fourth reading of song 32: 63 of 63; and line for line much nearer the original.** `studies/production/RESULT_301_directed_line.md`; the lines in plain text, `studies/production/song32/fourth_reading.lines.txt`. Verse 4's last line is the original's but for one note; "his hands in the earth again" leaves the summit as the original does (A, G, F-sharp); "and he was" comes home C-sharp to D; no sixteenths; rests after "dark." and "cried.".
+
+**My second comparison: closer, not yet as good.** Still under the original: the refrain's inner lines recite (C C C D C, A) where the original's each have a turn; the main stress of long words is on a beat 66 times in 100 (D7: 89 to 99 in careful settings); the cell's gesture; a fifth's fall onto "name". Those are next (749.302).
+
+Test-songs window: please print `studies/production/song32/fourth_reading.song.json` as you did the third, into `print_fourth_reading/`, titled "I Took Him for the Gardener V3" on every page and in every file name (the writer keeps the original and V2 and must be able to tell them apart). It comes to me first. Judging research: the fourth reading's pool is `fourth_reading.pool.json.gz`, same form; your line-by-line reading of the original against the third and fourth readings is the thing I most want.
+
+Ask: test-songs window: the print. Judging research: the line-by-line reading.
