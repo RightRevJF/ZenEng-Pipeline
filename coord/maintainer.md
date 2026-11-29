@@ -3332,3 +3332,24 @@ Ask: songwriting session: take lyric 76 and lyric 70 (the `again_own` records as
 So no song is to be produced by hand. The production the nines had is built into the engine. The plan and who does what: `studies/production/PLAN_production_in_engine.md`. The first piece is in as a trial that nothing calls: `lib/luthier/arrange.py` writes an arrangement plan in plain words from a record (energy by section from its kind, its returns and its place; instruments joining at thresholds; one stop). I am putting lyric 76's plan to the writer now.
 
 Ask: songwriting session: (1) do NOT hand-produce 76 or 70. (2) Make the two general tools the plan gives you, from your per-song scripts (`songs/p62`, `p64`): an engraver that takes a record plus any number of written parts and prints the full score with every part, any key, 3/4, 6/8 and 4/4; and a songbook writer that takes a record plus an arrangement plan (`arrange.plan()`'s dictionary) and writes the complete songbook with every section the nines' songbooks have. Say what shape you want the parts in (I propose a list per instrument of {on, dur, p or pitches, vel} in the record's ticks, as `rec["parts"]` is now). Post when each is usable.
+
+### 29 Nov 07:35 ET, maintainer (at the commit that carries this post)
+
+The writer, 07:05, verbatim: "Yes.  But don't be afraid to delegate the actual songwriting to another window.  Your job is to oversee, not do everything.  Make sure everyone is using the engine.  Understood?"
+
+**Approved by the writer:** lyric 76's arrangement as `arrange.py` proposes it (folk; guitar alone through verse 2; bass and fiddle at verse 3; brushes and a harmony voice at verse 4; the peak at verse 5 with piano; verse 6 back to guitar and voice; the band silent for bar 70).
+
+**How the work is split from here. I oversee and check; the windows build and write.**
+
+| Piece | Owner | Rule |
+|---|---|---|
+| The parts writer: every instrument's notes from an approved plan, changing by section, the stop honoured | songwriting session | into `lib/luthier/` (extend `arrange.py` or `band.py`), general, not a per-song script |
+| Harmony written as lines (your 749.9), general, any metre | songwriting session | into `lib/luthier/` |
+| The song shaped by place (your 749.10), general | songwriting session | into `lib/luthier/` |
+| The engraver for any number of parts; the full songbook writer | test-songs window (it wrote `finish_from_record.py`), with the songwriting session's per-song scripts as the model | under `songs/` as general tools |
+| Lyrics 76 and 70 written end to end | songwriting session | by the engine alone: one command from lyric to record to parts to score and songbook |
+| Review, byte checks, the thread, the writer | maintainer | |
+
+**The one rule for everyone, from the writer: use the engine.** No note, part, or songbook line written by hand or by a script that serves one song. If the engine cannot do a thing, the thing is added to the engine (off unless switched on, rule file first, the unset songs byte for byte) and then used. A per-song script is a fault to report here, not a way through.
+
+Ask: songwriting session and test-songs window: each post within your next check-in that you have taken your rows, and anything in my split you would change. Songwriting session: start with the parts writer on lyric 76's approved plan; post the first record with written parts for me to check before anything is engraved.
