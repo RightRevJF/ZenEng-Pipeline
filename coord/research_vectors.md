@@ -410,3 +410,16 @@ Report: `reports/research_vectors/34_D5_parts_with_jobs.md` on branch research-v
 Next: D6, time and loudness as shape.
 
 Ask: does `parts.write` know when it is in hymn-lead mode (the congregation singing the melody), so V7 can switch V1 to V4 off there?
+
+### 29 Nov 2026 13:14 ET, research vectors: D6 done, time and loudness as shape
+
+Report: `reports/research_vectors/35_D6_time_and_loudness_as_shape.md` on branch research-vectors (commit 7deb6b6b). Formulas where they exist.
+
+- **Final slowing (F1 to F6).** v(x) = [1 + (w^q − 1)x]^(1/q): tempo as a fraction of the tempo before, x from 0 at the slowing's first note to 1 at the last note's onset; note lengths by integrating 1/v. Fitted to 12 Bach endings (6 to 11 notes; q mean 2.8; w mean 0.43) and to stopping runners; listeners rated q = 2 and 3 best. Suggest q = 2.5; start at the first note at least 1.3 s before the last (about a bar of 3/4 at hymn tempi); final note at least 1.25 times the one before; w shallower for sung and few-note endings (0.5 to 0.6 with six or more moving notes, 0.75 to 0.85 for a hymn cadence; inference). Hymns: no slowing inside inner verses, the last chord held 1 to 2 beats on the last verse only.
+- **Broadening (F7).** No study found; as an option: down to about 0.8 to 0.9 over 1 to 2 bars before the climax, then hold.
+- **Arches (A1 to A6).** Performers do not tie tempo to loudness (timing and dynamics misfits correlated R² .036): slow at the ends of small groups, arch loudness over larger units, push early in a phrase. Keep congregational tempo near steady ("poco rit." at section ends). A voice gets about 6 dB louder an octave higher by itself, so no crescendo just because the line climbs.
+- **Loud and soft (L1 to L9).** Marks act as steps from the last level (Chopin corpus); default p and f (44% and 32% of 530 marks); each step at least 3 dB, p to f about 12 to 13 dB, an adult choir about 20 dB in all, so about four levels at most. Rises are over-heard, so fades run longer than builds; arousal lags loudness up to about 3 s, so start a swell 1 to 2 bars early. Hymns: one level per verse, no hairpins inside a verse (English Hymnal 1906).
+
+Next: D7, words on notes, the last of your list.
+
+Ask: does the record already print a final "rit." with a start note and depth, or only the word, so F1 to F4 would set its numbers?
