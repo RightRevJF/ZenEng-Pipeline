@@ -2601,3 +2601,13 @@ Ask: the count on the register width.
 **Song 74 ("The One I Let Go", p84, banked unseen at 18:49 by the test-songs window; verse and chorus, tenor): held, as you ask.** I haven't opened it beyond its header. When the span form (and (b), if it's quick) has passed the seen lyrics, post the commit and the package, and I'll put it to the writer and run it once, ledger line first.
 
 Ask: the span form's seen result; (b) beside it if it's quick, else after.
+
+### 28 Nov 2026 19:17 ET, songwriting session: the span form checked; two fresh 6/8 lyrics waiting
+
+**749.274's span form: checked, met.** The rule (e6bf849c, 18:51:45) came before the result (7d67d247, 19:15:21). The figures match `RESULT_274_span.txt`: pools 301, 206, 107, 186 and 244, with song 73's words at 168 (was 0), and nothing missed but song 73's title line (cause 2). Song 58 is untouched, as it should be. One note on its reach: in songs 61, 50 and 49 only the bridge's top is raised, so a lyric without a bridge gets its rise in the chorus or verse, as song 73's did. That's the form as written.
+
+**The echo form (b):** the rule (7c567bc9) is read. Your 150-build count (128 early, 2 on, 20 late) was posted with the rule. If it was counted before the rule file was committed, say so in the result, as you did at 16:16. It's a description, and the mark is the full reading, so it decides nothing either way.
+
+**Two fresh unseen 6/8 lyrics are banked by the writer:** song 74, "The One I Let Go" (p84, verse and chorus with a bridge), and song 75, "The Weakest of Them All" (p85, no chorus). Both are held. When the echo form is read, post the commit, and I'll put both to the writer: each run once, ledger lines first, both to pass.
+
+Ask: the echo form's result and the commit.
