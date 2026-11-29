@@ -1,5 +1,5 @@
 {
- "design_version": 1,
+ "design_version": 2,
  "song": "I Took Him for the Gardener",
  "number": 32,
  "lyric": "songs/p32/lyric.py",
@@ -967,7 +967,7 @@
   }
  ],
  "designed_lines": {
-  "note": "In song 32 these lines' notes were written, not searched. Listed for the capability test so the engine's song can be read against them. Whether a design may name notes, or only shapes and landings, is for the maintainer and the writer.",
+  "note": "Form (a), the maintainer 29 Nov 11:50: the engine does not read these notes (nor title_cell.notes); they stay as the record of what song 32 sang. The engine reaches the cell's shape, the aims, the summit and the turn by its own search.",
   "lines": [
    {
     "section": "Refrain 1",
@@ -1450,56 +1450,217 @@
    "name": "piano",
    "jobs": [
     {
+     "job": "figure",
      "sections": [
-      "Intro"
-     ],
-     "job": "the walking figure in the left hand (root, fifth, tenth | octave, tenth, fifth in eighths); a right-hand chord in bars 1 and 3"
-    },
-    {
-     "sections": [
-      "Verse 1"
-     ],
-     "job": "bare: the root and fifth in dotted quarters, the dark"
-    },
-    {
-     "sections": [
+      "Intro",
       "Refrain 1",
       "Verse 2",
       "Refrain 2",
       "Interlude",
       "Verse 3",
-      "The Name"
+      "The Name",
+      "Verse 4",
+      "Refrain 3"
      ],
-     "job": "the walking figure; the right hand a chord on each bar's first beat, held, in the refrains and the Name"
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth",
+       "tenth",
+       "octave",
+       "tenth",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       36,
+       47
+      ]
+     },
+     "note": "the walking figure in the left hand, rocking in eighths"
     },
     {
+     "job": "bare",
+     "sections": [
+      "Verse 1"
+     ],
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth"
+      ],
+      "step_len": 3,
+      "register": [
+       36,
+       47
+      ]
+     },
+     "note": "bare: the root and fifth in dotted quarters, the dark"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Intro"
+     ],
+     "bars": [
+      1,
+      3
+     ],
+     "options": {
+      "hand": "right",
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 62,
+      "n": 3
+     },
+     "note": "a right-hand chord in bars 1 and 3"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Refrain 1",
+      "Refrain 2",
+      "The Name"
+     ],
+     "options": {
+      "hand": "right",
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 62,
+      "n": 3
+     },
+     "note": "a chord on each bar's first beat, held"
+    },
+    {
+     "job": "held_chord",
      "at": {
       "section": "The Name",
       "line": 4,
       "word": "Mary"
      },
-     "job": "one D major chord a bar, held, no figure"
+     "until": "section end",
+     "options": {
+      "left": [
+       "root",
+       "fifth",
+       "tenth"
+      ],
+      "right_low": 62,
+      "n": 3
+     },
+     "note": "one D major chord a bar, held, no figure"
     },
     {
+     "job": "chord_on_beats",
      "sections": [
       "Verse 4",
       "Refrain 3"
      ],
-     "job": "full: the figure, the right hand a chord on both beats, higher"
+     "options": {
+      "hand": "right",
+      "beats": [
+       0,
+       3
+      ],
+      "hold": false,
+      "low": 66,
+      "n": 3,
+      "last_line_n": 2
+     },
+     "note": "full: a chord on both beats, higher"
     },
     {
+     "job": "silent",
      "at": {
       "section": "Refrain 3",
       "line": 5,
       "bar_of_line": 3
      },
-     "job": "silent"
+     "bars": 1
     },
     {
+     "job": "bare",
      "sections": [
       "Coda"
      ],
-     "job": "the right hand states the title cell in D major (refrain 3's line 1, the voice's own notes); then the open D chord with an added E, A4 on top, let ring"
+     "bars": [
+      1,
+      2
+     ],
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth"
+      ],
+      "together": true,
+      "step_len": 6,
+      "register": [
+       36,
+       47
+      ]
+     }
+    },
+    {
+     "job": "state_cell",
+     "sections": [
+      "Coda"
+     ],
+     "options": {
+      "hand": "right",
+      "source": {
+       "section": "Refrain 3",
+       "line": 1
+      },
+      "displace": 0
+     },
+     "note": "the title cell in D major (refrain 3's line 1, the voice's own notes)"
+    },
+    {
+     "job": "held_chord",
+     "sections": [
+      "Coda"
+     ],
+     "bars": [
+      3
+     ],
+     "options": {
+      "left": [
+       "root",
+       "fifth"
+      ],
+      "right_low": 62,
+      "n": 3
+     }
+    },
+    {
+     "job": "held_chord",
+     "sections": [
+      "Coda"
+     ],
+     "bars": [
+      4
+     ],
+     "options": {
+      "left": [
+       "root",
+       "fifth"
+      ],
+      "right": [
+       62,
+       64,
+       66,
+       69
+      ],
+      "ring": true
+     },
+     "note": "the open D chord with an added E, A4 on top, let ring"
     }
    ]
   },
@@ -1507,6 +1668,7 @@
    "name": "cello",
    "jobs": [
     {
+     "job": "root_held",
      "sections": [
       "Verse 2",
       "Refrain 2",
@@ -1515,35 +1677,62 @@
       "Verse 4",
       "Refrain 3"
      ],
-     "job": "the root a bar, held"
+     "options": {
+      "register": [
+       36,
+       52
+      ],
+      "prefer_upper": true
+     },
+     "note": "the root a bar, held (from verse 4 a held bass line)"
     },
     {
+     "job": "answer",
      "sections": [
       "Verse 2",
       "Verse 3"
      ],
-     "job": "answers each line: the line's last three notes an octave below, in eighths, after the singer lands, ending by the next line's downbeat"
+     "options": {
+      "n": 3,
+      "displace": -12,
+      "start": "last_onset+1",
+      "step_len": 1,
+      "end": "line_start+2bars"
+     },
+     "note": "each line's last three notes an octave below, in eighths, after the singer lands, ending by the next line's downbeat"
     },
     {
+     "job": "sing",
      "sections": [
       "Interlude"
      ],
-     "job": "sings the refrain's first two lines an octave below the voice, one note changed: DAWN's A3 rises to C#4 over A, the leading tone, the first lean toward the light"
+     "options": {
+      "source": {
+       "section": "Refrain 1",
+       "lines": [
+        1,
+        2
+       ]
+      },
+      "displace": -12,
+      "changes": [
+       {
+        "word": "dawn",
+        "to": "leading_tone",
+        "hold_to": "section_end"
+       }
+      ]
+     },
+     "note": "the refrain's first two lines an octave below the voice, one note changed: DAWN's A3 rises to C#4 over A, the leading tone"
     },
     {
-     "sections": [
-      "Verse 4",
-      "Refrain 3"
-     ],
-     "job": "a held bass line"
-    },
-    {
+     "job": "silent",
      "at": {
       "section": "Refrain 3",
       "line": 5,
       "bar_of_line": 3
      },
-     "job": "silent"
+     "bars": 1
     }
    ]
   },
@@ -1551,15 +1740,25 @@
    "name": "strings",
    "jobs": [
     {
+     "job": "pad",
      "sections": [
       "Refrain 1",
       "Refrain 2",
       "Verse 4",
       "Refrain 3"
      ],
-     "job": "a soft pad; a high note added in refrain 3"
+     "options": {
+      "low": 57,
+      "n": 3,
+      "add_top_in": {
+       "Refrain 3": 74
+      },
+      "last_line_softer": 18
+     },
+     "note": "a soft pad; a high note added in refrain 3"
     },
     {
+     "job": "swell",
      "sections": [
       "Interlude"
      ],
@@ -1567,9 +1766,15 @@
       3,
       4
      ],
-     "job": "swell into verse 3"
+     "options": {
+      "low": 57,
+      "n": 3,
+      "step": 8
+     },
+     "note": "swell into verse 3"
     },
     {
+     "job": "build",
      "sections": [
       "The Name"
      ],
@@ -1577,27 +1782,58 @@
       1,
       2
      ],
-     "job": "build through the first two lines"
+     "options": {
+      "low": 57,
+      "n": 3,
+      "step": 2
+     },
+     "note": "build through the first two lines"
     },
     {
+     "job": "pad",
      "at": {
       "section": "The Name",
       "line": 4,
       "word": "Mary"
      },
-     "job": "the pad with a high A added"
+     "until": "section end",
+     "options": {
+      "low": 57,
+      "n": 3,
+      "add_top": 69
+     },
+     "note": "the pad with a high A added"
     },
     {
+     "job": "hold",
      "at": {
       "section": "Refrain 3",
       "line": 5,
       "bar_of_line": 3
      },
-     "job": "hold A alone"
+     "bars": 1,
+     "options": {
+      "chord": true,
+      "low": 57,
+      "n": 3
+     },
+     "note": "the strings alone, holding the A chord"
     }
    ]
   }
  ],
+ "aim": {
+  "song": "bittersweet to joyful",
+  "by_section": {
+   "Verse 1": "sad",
+   "Verse 2": "sad",
+   "Verse 3": "sad",
+   "The Name": "tender, then joyful from 'Mary'",
+   "Verse 4": "joyful",
+   "Refrain 3": "joyful"
+  },
+  "words": "minor while she weeps; the name is the sunrise"
+ },
  "checks_song_32_passed": [
   "A5 once, on 'earth'",
   "no F-sharp before 'Mary'",

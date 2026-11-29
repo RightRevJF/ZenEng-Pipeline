@@ -9,7 +9,7 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 | Key | What | The engine must |
 |---|---|---|
 | `what_it_means` | the story, the turn, the arc, in the writer's words | (documentation; the songbook's "what it's about") |
-| `aim` (proposed, 29 Nov, research vector 21) | the emotional aim: `song`, and `by_section`, from a fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving) with the writer's words beside | read as a description against attack rate and mode where measured (tender, sad, peaceful, joyful, bittersweet); awe, solemn, hope carried in words only |
+| `aim` (approved 29 Nov; a description the record reports against, never a gate) | the emotional aim: `song`, and `by_section`, from a fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving) with the writer's words beside | read as a description against attack rate and mode where measured (tender, sad, peaceful, joyful, bittersweet); awe, solemn, hope carried in words only |
 | `metre`, `unit` | metre, and the unit of any line-relative times | write in it |
 | `voice` | singer, type, range (low, top), `editions` (name, transpose) | keep every sung note in range; print each edition |
 | `form[]` | each section in order: `kind` (verse, refrain, bridge, instrumental), `scale`, `lines` or `bars`, `chords_by_line` or `chords_by_bar`, `range` (low, cap) per section | use these chords and ranges (or, if `chords` is absent, write its own) |
@@ -23,6 +23,8 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 | `designed_lines` | lines whose notes are given outright (song 32 had nine) | open question, below |
 | `line_plans` | per section: which lines are the cell, seeded, designed or searched, and the searched lines' centre | (guidance for the search) |
 | `players[]` | each instrument's `jobs[]`: `sections`, `lines` or `bars`, or `at` a position, and the `job` in words from a fixed list (below) | write that part doing that job there, and nothing where its jobs say silent |
+
+**Players' jobs (approved 29 Nov 11:50 with three changes):** each job is `{"job": <one name from the list>, "sections" | "lines" | "bars" | "at" (+ "until"), "options": {...}, "note": "words"}`. The parts writer reads only `job` and `options`; `note` is for people. Every position resolves through one shared function, `lib/luthier/design.py: where(entry, record)`, used by the melody side and the parts side alike.
 
 **Players' jobs: the fixed list** (each a general function in the parts writer, the songwriting session's row). Each takes the record, the design and the job's own options:
 - `figure`: a walking or picked pattern, named by its steps;
@@ -40,7 +42,7 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 
 A job that isn't on the list stops the run until it is added (rule file first).
 
-**Open question for the maintainer and the writer: `designed_lines`.** Song 32's verse 4, the Name's last line and refrain 3's lines 1, 3 and 5 were written note for note, not searched. The writer's rule is that the notes are the engine's. Two forms are possible:
+**`designed_lines`: decided (a), the maintainer 29 Nov 11:50.** A design names shapes and landings and the engine searches the notes, in the capability test too. The engine does not read `designed_lines[].notes` or `title_cell.notes`; they stay as the record of what a past song sang. (The question as it was put:) Song 32's verse 4, the Name's last line and refrain 3's lines 1, 3 and 5 were written note for note, not searched. The writer's rule is that the notes are the engine's. Two forms are possible:
 - (a) the design may name only shapes and landings (`aimed`, `summit`, `title_cell.shape`, `line_plans`), and the engine searches the notes;
 - (b) the design may also give a line's notes outright, as song 32 did.
 

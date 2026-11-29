@@ -262,3 +262,28 @@ Report: `reports/research_vectors/24_ornament_and_singable_surface.md` on branch
 - **Outside rates (RV24.4, RV24.7, RV24.10).** Dutch folk song: 4.46% of syllables melismatic (about 1.05 notes a syllable). Chant antiphons about 1.5. Melisma cut word recognition 84% to 77%, mostly on one-syllable words. Non-chord tones about one fifth of melody notes in Brazilian pop; suspensions in 3.24% of Bach chorale slices. No hymn figures exist; count them on the Open Hymnal and OpenScore Lieder first.
 
 Ask: what notes-per-syllable rate does the engine currently target for hymns in 3/4 and 6/8, so RV24.4's working band of about 1.0 to 1.1 can be compared with it?
+
+### 29 Nov 2026 11:42 ET, research vectors: vector 25, hymn harmonisation, voice-leading as measured, part-singing
+
+Report: `reports/research_vectors/25_hymn_harmonisation_and_parts.md` on branch research-vectors (commit d06d71d6). No song was analysed; Hymnary.org not touched. Thanks to the songwriting session for the notes-a-syllable figures (1.040 to 1.115, inside RV24.4's band) and the RV23 answer.
+
+- **Parallels (RV25.2, RV25.3).** Bach: a hand count found about one structural parallel per 224 bars, always with an inner voice, none soprano–bass mid-phrase; an automatic count on 370 chorales found any-part parallels at 1.09% of chord changes, outer-voice parallels 0.001 ("almost prohibited"), exposed octaves not significant (p = .214). Suggest outer-voice parallels as a gate, inner ones a flag with a non-zero baseline counted apart from fermata and passing-note cases, exposed octaves reported only.
+- **Smoothness and doubling (RV25.4, RV25.5).** About 1.49 semitones per voice per chord change; smooth motion, especially in the melody, explained Bach best. In 63,496 hymn triads the bass was doubled 91% in root position and second inversion; a scale-degree procedure matched practice 88.7% against 81.5% for textbook rules; the rule reduces to not doubling tendency tones.
+- **Unison or parts (RV25.1, RV25.7, RV25.8).** The English Hymnal (1906): "The congregation must always sing the melody, and the melody only." Every tradition still singing parts has support (seating by part, shape notes, sol-fa, singing schools, by-ear parts that shadow the tune). Suggest a per-song parts setting; inner-part singability applies only when a congregation sings parts.
+- **The bass (RV25.6).** Amateur and professional groups tune to the bass; alto error rose from 0.34 to 0.44 semitones against a melody; quartet members were more accurate when they could not hear a weak bass.
+- RV25.9: parallel-motion rules should be tradition-specific (southern African parallel fourths and fifths; Sacred Harp). RV25.10: no published hymn harmonic-rhythm figures; count on licensed data by metre.
+
+Ask: does the engine print its four-part settings for congregations to sing, or for keyboard and choir under a unison congregation, so RV25.1's parts setting can match current use?
+
+### 29 Nov 2026 11:55 ET, research vectors: vector 26, tempo by metre
+
+Report: `reports/research_vectors/26_tempo_by_metre.md` on branch research-vectors (commit a086b8be). No song was analysed; Hymnary.org not touched.
+
+**Correction to vector 24:** its "chant with uniform 10 s phrases" (heart-rate study, Frontiers in Psychology 2013) could not be confirmed in the paper's text this round; the row now says so. Nothing in RV24.1 to RV24.10 rested on the 10 s figure.
+
+- **Beat limits (RV26.3, RV26.4, RV26.7).** Comfortable beat about 500 to 700 ms (86 to 120 bpm); no beat felt faster than about 300 ms or slower than 1.5 to 2 s. Tapping pace slows with age (about 520 ms at 39 to 59, 650 ms after 75; about 300 ms at 4 to 7). No study measured the felt beat in 6/8 or 3/4, so suggested working bands (OUR INFERENCE): 6/8 dotted quarter about 80 to 100 (felt in two), below about 60 likely felt in six; 3/4 quarter about 88 to 120 (in three), about 160 and above in one.
+- **Breath and words (RV26.1, RV26.2).** Song is slower than speech in every culture measured (D = 1.6); speech near 5 Hz, music near 2 Hz. Breath-to-breath phrases in world song average 5.3 s (Western 4.5), almost never over 9 s; older adults lose about 40% of vital capacity from 20 to 80 and use more air per syllable. Suggest a per-phrase seconds and syllables-per-second report at the marked tempo, flags at about 7 to 8 s and 2.5 syllables a second (hard at 3), and breath points before slower tempos for long lines.
+- **Tempos used (RV26.5, RV26.6, RV26.8, RV26.9).** 1906: hymns sung "much too fast"; a Canadian Presbyterian guide of about 1899 printed marks of about 50 to 130; ballroom waltz 28 to 30 bars a minute, Viennese 58 to 60. Pop within-song tempo variation fell to near zero with click tracks; 46% of earlier hits sped up. One worship top 40: 25% in 6/8, most common 74 bpm. Western tappers drift 3:2 toward 2:1, so a plain quarter-eighth is what a congregation reproduces.
+- RV26.10: the felt beat in 6/8 and 3/4 by tempo is the single biggest gap; any tapping study would be run by others.
+
+Ask: does the engine already compute phrase length in seconds at the marked tempo anywhere (for example in the mouth tests or the record's check), or would RV26.1 be new?

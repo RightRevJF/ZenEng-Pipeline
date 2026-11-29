@@ -1,0 +1,151 @@
+"""parts.py (749.288): every player's notes from the design file's `players` (songs/DESIGN_FORM.md), by general jobs.
+
+    from parts import write
+    parts, honoured = write(rec, design)
+
+A port of songs/p32/build_p32.py's parts, made general. The record gives what design.py needs (form, bar, melody.notes, line
+starts) and the chord of every bar: `bar_chords` ([name per bar], a pair for a bar of two chords), or `chords` ({section: ["Dm",
+"Dm G", ...]}). Positions resolve through design.where/bars_of. Jobs are applied in the order written; `held_chord` replaces the
+player's other notes in its bars, `silent` clears them, design `silences[]` clear everyone they name. A job not in JOBS, or a place
+that does not resolve, raises DesignError. Nothing in the engine calls this module until the maintainer wires it in."""
+import re, collections
+from design import where, bars_of, section_starts, line_starts, DesignError
+PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+QUAL = {"": (0, 4, 7), "m": (0, 3, 7), "7": (0, 4, 7, 10), "maj7": (0, 4, 7, 11), "m7": (0, 3, 7, 10), "sus4": (0, 5, 7), "7sus4": (0, 5, 7, 10),
+        "add9": (0, 4, 7, 2), "sus2": (0, 2, 7), "dim": (0, 3, 6)}
+def parse(c):
+    base, _, bs = c.partition("/"); m = re.fullmatch(r"([A-G])([b#]?)(.*)", base)
+    if not m: raise DesignError(f"chord not understood: {c!r}")
+    r = (PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12; q = m.group(3)
+    if q not in QUAL: raise DesignError(f"chord quality not known: {c!r}")
+    b = None
+    if bs: mb = re.fullmatch(r"([A-G])([b#]?)", bs); b = (PC[mb.group(1)] + {"b": -1, "#": 1, "": 0}[mb.group(2)]) % 12
+    return r, q, b
+def tones(c): r, q, _ = parse(c); return {(r + i) % 12 for i in QUAL[q]}
+def third(c): r, q, _ = parse(c); return (r + QUAL[q][1]) % 12
+def at_or_above(pc, lo):
+    p = lo
+    while p % 12 != pc: p += 1
+    return p
+def voicing(c, lo, n):
+    out, p, T = [], lo, tones(c)
+    while len(out) < n:
+        if p % 12 in T: out.append(p)
+        p += 1
+    return out
+def bar_chords(rec):
+    if rec.get("bar_chords"): return [x if isinstance(x, (list, tuple)) else (x, x) for x in rec["bar_chords"]]
+    out = []
+    for name, _k, nb in rec["form"]:
+        for k in range(nb):
+            c = rec["chords"][name][k].split(); out.append((c[0], c[-1]))
+    return out
+def key_at(design, rec, tick):
+    k = design.get("key", {}).get("start", "C major")
+    for t in design.get("key", {}).get("turns", []):
+        if where(t["at"], rec)["tick"] <= tick: k = t["to"]
+    return k
+def tonic_pc(key): name = key.split()[0]; return (PC[name[0]] + {"b": -1, "#": 1}.get(name[1:2], 0)) % 12
+def base_vel(design, sec):
+    for d in design.get("dynamics", []):
+        if d.get("section") == sec and "velocity" in d: return d["velocity"]
+    return 60
+STEP = {"root": lambda r, t: r, "fifth": lambda r, t: r + 7, "tenth": lambda r, t: t, "octave": lambda r, t: r + 12}
+JOBS = ("figure", "bare", "chord_on_beats", "held_chord", "root_held", "answer", "sing", "pad", "swell", "build", "state_cell", "silent", "hold")
+def write(rec, design):
+    B = rec["bar"]; BC = bar_chords(rec); S = section_starts(rec)
+    sec_of = []
+    for name, _k, nb in rec["form"]: sec_of += [name] * nb
+    def k_in_sec(b): return b - S[sec_of[b]][0] // B
+    parts = collections.defaultdict(list); honoured = []
+    lines = collections.OrderedDict()
+    for n in sorted(rec["melody"]["notes"], key=lambda n: n["on"]): lines.setdefault((n["sec"], n["line"]), []).append(n)
+    def ch(b, half=0): return BC[b][half]
+    def roots(b, reg):
+        c = ch(b); r = at_or_above(parse(c)[0] if parse(c)[2] is None else parse(c)[2], reg[0]); return r, at_or_above(third(c), r + 12)
+    for pl in design.get("players", []):
+        name = pl["name"]; P = parts[name]
+        for job in pl["jobs"]:
+            j = job["job"]; o = job.get("options", {})
+            if j not in JOBS: raise DesignError(f"{name}: job {j!r} is not in the fixed list")
+            bars = bars_of(job, rec); done = []
+            if j in ("silent", "held_chord", "hold") and j != "hold":
+                P[:] = [e for e in P if e["on"] // B not in bars]
+            if j == "silent": honoured.append((name, j, bars)); continue
+            for b in bars:
+                st = b * B; sec = sec_of[b]; k = k_in_sec(b); v = base_vel(design, sec); c = ch(b)
+                if j in ("figure", "bare"):
+                    reg = o.get("register", [36, 47]); r, t = roots(b, reg); L = o.get("step_len", 1)
+                    if o.get("together"): P.append(dict(on=st, dur=B, p=[r, r + 7], vel=v - 2 - 3 * k, sec=sec, job=j))
+                    else:
+                        for i, s in enumerate(o["steps"]):
+                            if i * L >= B: break
+                            P.append(dict(on=st + i * L, dur=L, p=[STEP[s](r, t)], vel=v - (0 if i == 0 else (8 if j == "figure" else 6)), sec=sec, job=j))
+                elif j == "chord_on_beats":
+                    last = _last_line_bar(rec, sec, b)
+                    n_ = o.get("last_line_n", o.get("n", 3)) if last else o.get("n", 3)
+                    beats = [0] if last and "last_line_n" in o else o.get("beats", [0])
+                    for e in beats:
+                        dur = (B - e if o.get("hold") else (beats[beats.index(e) + 1] - e if beats.index(e) + 1 < len(beats) else B - e)) if not (last and "last_line_n" in o) else B // 2
+                        P.append(dict(on=st + e, dur=dur, p=voicing(c, o.get("low", 62), n_), vel=v - 6 - (14 if last and "last_line_n" in o else 0) - (4 if e else 0), sec=sec, job=j))
+                elif j == "held_chord":
+                    r, t = roots(b, [36, 47]); left = [STEP[s](r, t) for s in o.get("left", ["root", "fifth"])]
+                    right = o.get("right") or voicing(c, o.get("right_low", 62), o.get("n", 3))
+                    if "at" in job: P += [dict(on=st, dur=B, p=left, vel=v, sec=sec, job=j), dict(on=st, dur=B, p=right, vel=v - 4, sec=sec, job=j)]
+                    else: P.append(dict(on=st, dur=B, p=left + right, vel=v - 4, sec=sec, job=j))
+                elif j == "root_held":
+                    reg = o.get("register", [36, 52]); r = at_or_above(parse(c)[0], 36)
+                    q = r + 12 if (o.get("prefer_upper") and r + 12 <= reg[1]) else r
+                    P.append(dict(on=st, dur=B, p=[q], vel=v - 4, sec=sec, job=j))
+                elif j in ("pad", "swell", "build", "hold"):
+                    pad = voicing(c, o.get("low", 57), o.get("n", 3)); sv = v - 10
+                    if j in ("swell", "build"): sv += o.get("step", 4) * ((bars.index(b) + 1) if j == "swell" else k)
+                    top = o.get("add_top") or o.get("add_top_in", {}).get(sec)
+                    if top and not (o.get("last_line_softer") and _last_line_bar(rec, sec, b)): pad = pad + [voicing(c, top, 1)[0]]
+                    if o.get("last_line_softer") and _last_line_bar(rec, sec, b): sv = max(30, sv - o["last_line_softer"])
+                    if j == "hold" and any(e["on"] == st for e in P): continue
+                    P.append(dict(on=st, dur=B, p=pad, vel=sv, sec=sec, job=j))
+                done.append(b)
+            if j == "answer":
+                for (sec_, li), ns in lines.items():
+                    if sec_ not in job.get("sections", []): continue
+                    t = ns[-1]["on"] + 1; stop = line_starts(rec, sec_)[li] + 2 * B
+                    fig = [x["midi"] + o.get("displace", -12) for x in ns[-o.get("n", 3):]]
+                    if t + 3 > stop: continue
+                    b0 = t // B * B; held = [e for e in P if e["on"] == b0 and e["job"] == "root_held"]
+                    P[:] = [e for e in P if not (e["on"] == b0 and e["job"] == "root_held")]
+                    if held and t > b0: P.append(dict(held[0], dur=t - b0, vel=50))
+                    for i, q in enumerate(fig):
+                        P.append(dict(on=t + i, dur=1 if i < len(fig) - 1 else max(1, min(2, stop - (t + i))), p=[q], vel=56, sec=sec_, job=j))
+                    done.append(t // B)
+            elif j == "sing":
+                src = o["source"]; s0 = S[src["section"]][0]; d = S[job["sections"][0]][0] - s0; end = S[job["sections"][0]][1]
+                for (sec_, li), ns in lines.items():
+                    if sec_ != src["section"] or li + 1 not in src["lines"]: continue
+                    for n in ns:
+                        q = n["midi"] + o.get("displace", 0); dur = n["dur"]
+                        for chg in o.get("changes", []):
+                            if re.sub(r"[^a-z]", "", n["text"].lower()) == chg["word"] and chg["to"] == "leading_tone":
+                                lt = (tonic_pc(key_at(design, rec, n["on"] + d)) - 1) % 12; q = at_or_above(lt, q)
+                                if chg.get("hold_to") == "section_end": dur = end - (n["on"] + d)
+                        P.append(dict(on=n["on"] + d, dur=dur, p=[q], vel=54, sec=job["sections"][0], job=j)); done.append((n["on"] + d) // B)
+            elif j == "state_cell":
+                src = o["source"]; ns = lines[(src["section"], src["line"] - 1)]; at0 = line_starts(rec, src["section"])[src["line"] - 1]
+                c0 = S[job["sections"][0]][0]
+                for i, n in enumerate(ns):
+                    P.append(dict(on=c0 + (n["on"] - at0), dur=n["dur"] if i < len(ns) - 1 else 4, p=[n["midi"] + o.get("displace", 0)], vel=50, sec=job["sections"][0], job=j))
+                done.append(c0 // B)
+            honoured.append((name, j, sorted(set(done))))
+    for sil in design.get("silences", []):
+        who = sil["who"]; w = where(sil["at"], rec); bs = set(range(w["bar"], w["bar"] + int(sil.get("bars", 1))))
+        names = list(parts) if who == "band" else [x for x in parts if x in who]
+        for x in names: parts[x] = [e for e in parts[x] if e["on"] // B not in bs]
+    for x, P in parts.items():
+        P.sort(key=lambda e: (e["on"], e["p"][0]))
+        for a, b_ in zip(P, P[1:]):
+            if a["on"] + a["dur"] > b_["on"] and a["job"] in ("root_held", "sing") and b_["job"] in ("sing", "answer", "root_held"): a["dur"] = b_["on"] - a["on"]
+    return dict(parts), honoured
+def _last_line_bar(rec, sec, b):
+    """the bar lies in the last line of the song's last sung section (song 32: refrain 3's line 5)"""
+    sung = [n for n, k, _ in rec["form"] if k not in ("intro", "instrumental", "interlude", "coda", "outro")]
+    return bool(sung) and sec == sung[-1] and b * rec["bar"] >= line_starts(rec, sec)[-1]
