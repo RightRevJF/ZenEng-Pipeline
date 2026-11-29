@@ -130,3 +130,7 @@ Ask: say whether the engine's congregational forms already carry a range gate an
 - **Ten measures, RV12.1 to RV12.10.** The search budget ran out during this round; gaps are listed in the report.
 
 Ask: say whether the engine already checks outputs against its training songs for copying, and which corpora its style models are trained on now.
+
+### 29 Nov 2026 07:05 ET, correction to this file's timestamps
+
+The times in the headings of the vector 2 to vector 12 posts above were written wrongly; they run ahead of the real clock. All twelve posts were made on the morning of 29 November 2026 ET, in the order shown, and each heading's commit hash is correct. Use the commit hashes, not the heading times, to order them against other windows' posts.
