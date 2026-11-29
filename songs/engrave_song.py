@@ -370,6 +370,31 @@ def part_staves(k, with_marks=False, for_check=False, book=False):
 MEL_EVS = [{"on": n["on"], "dur": n["dur"], "p": [n["midi"]], "vel": n.get("vel", 80)} for n in mel]
 VOICE = staff_music(MEL_EVS)
 PLAN = json.load(open(A.plan)) if A.plan else None
+
+def plan_against_parts():
+    """Where a written part plays and the plan leaves its player out (or in the plan's silent bar). A warning, not a stop:
+    the engraver prints what the record holds."""
+    if not PLAN: return {}
+    syn = {"drums": {"drums", "brushes", "kit", "percussion", "sticks"}, "brushes": {"drums", "brushes", "kit"}}
+    def words(x): return set(re.findall(r"[a-z]+", x.lower()))
+    out = {}
+    for k, d in PINFO.items():
+        mine = words(d["name"]) | words(k); mine |= set().union(*[syn.get(w, set()) for w in mine])
+        def has(inst): return bool((words(inst) | syn.get(inst, set())) & mine - {"voice", "line", "lead"}) or inst == d["name"].lower()
+        if not any(has(inst) for sec in PLAN["sections"] for inst, _ in sec["players"]):
+            out[k] = {"not in the plan": True}; continue
+        evs = DRUM_REC.get(k, parts[k]); bars = collections.Counter(int(e["on"] // BAR) + 1 for e in evs)
+        wrong = []
+        for sec in PLAN["sections"]:
+            if any(has(inst) for inst, _ in sec["players"]): continue
+            a, z = sec["bars"]; n = sum(v for b, v in bars.items() if a <= b <= z)
+            if n: wrong.append(f"{sec['section']} (bars {a}-{z}): {n} notes")
+        st = PLAN.get("stop")
+        if st and bars.get(st["bar"]): wrong.append(f"the silent bar {st['bar']}: {bars[st['bar']]} notes")
+        if wrong: out[k] = {"plays where the plan has it out": wrong}
+    for k, v in out.items():
+        print(f"PLAN WARNING {k}: " + ("no player of this name in the plan" if "not in the plan" in v else "; ".join(v["plays where the plan has it out"])))
+    return out
 def _and(xs):
     xs = list(xs); return "" if not xs else xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 def sec_desc(i, name):
@@ -519,6 +544,7 @@ else:
         print(f"full score {k:16}" + ("SAME distinct notes" if same else "DIFFERENT"))
 res["chord names same as the record"] = True; res["words matched to the record"] = True
 res["transposed from the record (semitones)"] = A.transpose
+res["plan against the parts (warnings)"] = plan_against_parts()
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
 sys.exit(1 if bad else 0)
