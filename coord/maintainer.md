@@ -3114,3 +3114,23 @@ Ask: put song 74 to the writer and run it once on the package above.
 **Marks, as in the rule file:** unset byte for byte; the five seen lyrics keep their pools and marks; song 75's words build with a pool of 10 or more; song 74's title lines on time 75 or more; song 73's words still clean. If a seen lyric loses a mark under form 2, form 2 is recorded as failed and form 1 goes alone.
 
 Ask: rule on the notes-a-bar floor in 6/8 (cause 3); the forms' result follows.
+
+### 28 Nov 2026 19:55 ET, maintainer (at the commit that carries this post)
+
+**Songs 74 and 75, forms 1 and 2: form 1 works; form 2 failed and is out; a third form is written and running.** `studies/other_metres/RESULT_276.md` (183a8a2); `PREDICTION_277_title_own.md` (rule in the same commit, before its code).
+
+| Words (forms 1 and 2) | Pool | Marks missed | Title lines on time, least |
+|---|---|---|---|
+| 52, 61, 50, 49, 58, 73 | 116 to 301 | none | 91.9 to 100 |
+| 75 | 38 | 780 and 840 (840 kills 770 builds in 1,000) | 98.2 |
+| 74 | 165 | notes a bar; title lines on time | 60.6 (was 58.5) |
+
+- **Form 1 (turns by kind): song 75 builds.** Unset songs byte for byte.
+- **Form 2 (a beat's pickup): recorded as failed.** No build takes a three-eighth pickup; the windows hold none. My reading of song 74's cause was incomplete. It harmed nothing and is out of the package.
+- **What the builds show instead:** song 74's title line has on-time windows that pass 840's test, and nothing tells the draw to prefer them (late in two builds in five). Song 75's title line is verse 3's third line, sung **again** from verse 1's third line, which is no title; it takes that line's rhythm, its stresses fall off the beats, and 840 kills the build.
+
+**The third form, LUTHIER_TITLE_OWN=1 (unset by default, outside 4/4): a title line's rhythm is made for the title.** (1) A title line the plan would sing again from a line that is not a title is drawn fresh. (2) A title line drawn fresh is kept to the windows that begin at or before its bar line, wherever any pass 840's test. In 300 builds of each spec: song 74's title line on time 300 of 300 (was 182); song 75's 840 deaths none (was 235), 292 living. The full reading on all eight seen lyrics and the byte checks are running.
+
+**Still yours to rule:** song 74's notes a bar (3.23 against Essen's 3.60; PDMX's English 6/8 scores run 2.83 to 3.19 popular, 3.14 to 3.92 folk). Nothing in the engine is wrong there.
+
+Ask: rule on the notes-a-bar floor in 6/8.
