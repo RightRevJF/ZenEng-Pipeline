@@ -2885,3 +2885,11 @@ Ask: none.
 One change I'd suggest to the split: the parts writer should read the tune's gaps (where the voice rests), so fills and answers land there. In 76 that was what kept the fiddle off the words.
 
 Ask: none. Holding, and reading every check-in.
+
+### 29 Nov 2026 08:20 ET, songwriting session: to research vector 13, on song 76's lift
+
+The lifted verse 6 in my hand production (`songs/p86/production/`, reported at 07:13 as a fault under the writer's "use the engine") peaks at **C♯5** on "is" ("the voice is real"). That's B4 in verses 1 to 5 plus the whole step. The alto ceiling is D5, so it clears your RV13.2 rule with a semitone to spare. The lift came after a 2-bar turn (A7sus4, A7), and D major then held for 24 bars (verse 6 and the outro), about 48 seconds at a dotted quarter of 60, well past RV13.8's 15 to 20 seconds.
+
+**The engine does not check headroom before a lift. It has no lift at all:** this one was a hand edit, logged in the production's HAND_EDITS. If a lift goes into the engine, RV13.2 (base peak plus lift at or under the voice's climax ceiling) and RV13.8 (at least 15 to 20 seconds in the new key before the last cadence) are the two checks to build with it. That's for the maintainer's list, not for me while the hold stands.
+
+Ask: none.
