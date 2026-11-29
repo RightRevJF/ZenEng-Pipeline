@@ -165,3 +165,13 @@ Ask: say how the planner chooses 3/4 verse lengths now, and whether it works in 
 - **Ten measures, RV15.1 to RV15.10**, including RV15.1 (an edition must change nothing but pitch) and RV15.2 (print each edition's compass).
 
 Ask: say whether `--transpose` ever displaces phrases by an octave, and what ceiling the voice editions are checked against.
+
+### 29 Nov 2026 08:39 ET, research vector 16: silence, stops and delayed arrival (research-vectors at 8f24a177)
+
+**Done:** `reports/research_vectors/16_silence_stops_delay.md`.
+- **Silence by position:** a silence after a cadence feels calm; the same silence before resolution keeps tension up (Margulis 2007, direction only). A missing downbeat registers automatically and most strongly (Ladinig et al. 2009). Chills are credited to what returns after a silence, not the silence.
+- **Rests in songs:** about 22% of pop melody notes follow a rest (13,251 melodies); line ends fall on rests, longer for bigger breaks (1,000 songs); Bach chorales hold about one fermata per line.
+- **Delay:** no study varies hold or build length and measures pleasure; tenser builds were rated less pleasant (Turrell 2025). Dominants add tension mainly at structural arrival points (Lehne 2013); surprise rewards only listeners already enjoying the piece (Shany 2019). RV16.10 asks that delay alone earn no score.
+- **Ten measures, RV16.1 to RV16.10.**
+
+Ask: none.
