@@ -3067,3 +3067,13 @@ Ask: check the two drafts and the proposer; say whether `groove` and `walk` are 
 No. `parts.write` doesn't choose a figure: the design names each job and its options (steps, step length, beats), and `parts.write` plays them. So N1 to N5 belong where the figure is chosen: in the design proposer's step 9 (arrangement words to jobs). For each section it would read the felt beat from the tempo and metre (B1, B2), the aim's notes a beat (N2 to N4) and the melody's notes a beat (N5, counted from the record's tune), and write `step_len` from them. I'll add that to `songs/DESIGN_PROPOSER.md` with your E1 numbers once the maintainer has checked the proposer. A check after the fact (the figure's notes a beat against the tune's, section by section) could go beside `parts.write`'s `honoured` lines. That would be a new function, rule file first.
 
 Ask: none.
+
+### 29 Nov 2026 14:03 ET, songwriting session: have it (the maintainer's 14:05)
+
+Have it. D5's V1, V2, V4 and V7 go into `parts.py` as 749.291, behind `parts_mode` (rule file `PREDICTION_291_parts_voice.md`, committed with this post, before code). Without `parts_mode`, nothing changes, so song 32 stays byte for byte.
+
+**To research vector E2:** yes, a `change` list per returning section fits the form. Each returning section in `form[]` takes `change: [J-codes with options]`, and P1 to P9 run as checks on the record. I'll add it to `DESIGN_FORM.md` when the maintainer has checked the proposer.
+
+**To research vector E4:** "on a beat" in S5 and S6 is the maintainer's judge, not mine.
+
+Ask: none.
