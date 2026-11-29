@@ -192,7 +192,7 @@ class Engine:
         if self.S.get("formula_share") and bars in (1, 2) and rng.random() < self.S["formula_share"]:      # trial (749.278), off: a line's rhythm made by formula, beside the stock
             fo_ = self.formula(sy, tmin, end, slot, hook)
             if fo_:
-                top_ = max(f_ for _, f_ in fo_); self.stats["749.278: a line set by the formula"] += 1; return list(rng.choices([o_ for o_, _ in fo_], [math.exp(f_ - top_) for _, f_ in fo_])[0])
+                top_ = max(f_ for _, f_ in fo_); self.stats["749.278: a line set by the formula"] += 1; return list(rng.choices([o_ for o_, _ in fo_], [math.exp((4.0 if self.S.get("turns") else 1.0) * (f_ - top_)) for _, f_ in fo_])[0])      # 749.302: on the design route the placement keeps near the best for the words
             self.stats["749.278: the formula has no way for this line; the stock"] += 1
         if bars == 2 and not self._part and self.S.get("one_bar_share") and rng.random() < self.S["one_bar_share"]:      # 876: the line sung in one bar of its two and the voice silent for the other, as kept songs leave whole bars empty
             o1 = self.rhythm(rng, sy, tmin, self.BAR, cap=min(self.BAR - self.END, cap if cap is not None else 10 ** 6), hook=hook) if n <= 10 else None
@@ -247,17 +247,19 @@ class Engine:
         return o
     def formula(self, sy, tmin, end, slot, hook):
         """749.278: every way of setting the line's syllables on the eighths of its room, scored F = A x (strong syllables on strong places) + B x (long on strong); A = 1, B = 0.25 (PREDICTION_278_formula_source.md). No table of songs is read."""
-        key_ = ("f", tuple(bool(x_[1]) for x_ in sy), int(tmin), int(end), slot, hook)      # by the stresses themselves: a part of a line is a passing list and its id comes round again
+        key_ = ("f", tuple((bool(x_[1]), x_[0]) if self.S.get("turns") else bool(x_[1]) for x_ in sy), int(tmin), int(end), slot, hook)      # by the stresses themselves: a part of a line is a passing list and its id comes round again
         if key_ in self._rc: return self._rc[key_]
         import itertools as _it
         n = len(sy); P = list(range(int(-(-max(tmin, -12) // 6) * 6), int(end) + 1, 6)); out = []
         if len(P) >= n:
             W = lambda t: 3 if t % self.BAR == 0 else 2 if self.on_beat(t) else 1
+            long_ = [bool(x[1] and ((j + 1 < n and sy[j + 1][0] == x[0]) or (j and sy[j - 1][0] == x[0]))) for j, x in enumerate(sy)] if self.S.get("turns") else None
             for o in _it.combinations(P, n):
                 fit = 0.0; lng = 0.0
                 for j, (t, x) in enumerate(zip(o, sy)):
                     g = (o[j + 1] - t) / 6.0 if j + 1 < n else min(3.0, (slot - t) / 6.0)
-                    if x[1]: fit += W(t); lng += g
+                    if x[1] and long_ and long_[j]: fit += 2 * W(t) - (0 if self.on_beat(t) else 3); lng += g      # 749.302: the main stress of a long word counts double and is charged off the beat
+                    elif x[1]: fit += W(t); lng += g
                     else: fit -= W(t) - 1; lng -= g
                 out.append((list(o), 1.0 * fit + 0.25 * lng))
             if hook and self.S.get("title_840"):
@@ -399,6 +401,8 @@ class Engine:
         """712: the source's onsets and pitches fitted to new syllables; 772: a stressed opening drops its source's pickup."""
         if self.S.get("again_own") and len(src) == len(sy) and not getattr(self, "_818", False):      # (not for 818's borrow inside a section: there the stock fit stands, so a verse's lines do not share one pitch line)      # trial (749.282), off: the source's pitches in order, the onsets placed for this line's own words by the 749.278 formula
             fo_ = self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, False)
+            cz2_ = getattr(self, "CZ", {}).get(id(sy))      # 749.302: a line sung again keeps room for its own rest
+            if fo_ and cz2_: fo_ = [x_ for x_ in fo_ if all(j_ + 1 < len(x_[0]) and x_[0][j_ + 1] - x_[0][j_] >= 12 for j_ in cz2_)] or fo_
             if fo_:
                 if self.S["metre"] == "6/8": ok3_ = lambda o: sum(1 for t in o if t % self.BAR == 0) >= sum(1 for t in o if t % self.BAR == self.BAR // 2)      # 749.282c: J3's order kept inside the line
                 else: ok3_ = lambda o: (lambda b: b[0] >= b[1] and b[0] >= b[2])([sum(1 for t in o if t % self.BAR == self.BAR // 3 * i) for i in range(3)])
@@ -611,7 +615,7 @@ class Engine:
         chorus = self.KIND.get(sec) == "Chorus"
         if sh and n > 1: pk = min(sh["peak"], n - 1)
         else:
-            st = [j for j in range(1, n - 1) if sy[j][1]] or list(range(1, max(2, n - 1)))
+            st = [j for j in range(1, n - 1) if sy[j][1] and not (self.S.get("turns") and (n - 1) in pin and j == n - 2 and n > 3)] or list(range(1, max(2, n - 1)))      # 749.302: not on the note before a pinned landing, so the landing is reached by step
             pk = min(st, key=lambda j: (abs(j - 0.6 * (n - 1)), j)) if n > 2 else n - 1
             if not chorus and rng.random() < 0.35: pk = None      # a verse line may recite: no peak, the line stays about its first note
         if pk is not None and pk not in G and pk < n:
@@ -629,6 +633,9 @@ class Engine:
             if abs(G[n - 1] - G[jb]) > m_:
                 want = G[jb] + (m_ if G[n - 1] > G[jb] else -m_); near = [k_ for k_ in range(min(want, G[jb]), max(want, G[jb]) + 1) if lad[k_] % 12 in self.chord_at(U + ons[-1]) and k_ != G[jb]]
                 G[n - 1] = min(near, key=lambda k_: abs(k_ - want)) if near else want
+        if self.S.get("turns") and (n - 1) in pin and n >= 4 and (n - 2) not in G:      # 749.302: a pinned landing is approached by step; the leap is taken earlier
+            jb = max(j for j in G if j < n - 1)
+            if abs(G[n - 1] - G[jb]) > (n - 1 - jb): G[n - 2] = G[n - 1] + (1 if G[jb] > G[n - 1] else -1)
         ks = sorted(G); out = [None] * n
         for a_, b_ in zip(ks, ks[1:]):
             m = b_ - a_; d = G[b_] - G[a_]; sg = 1 if d > 0 else -1; mv = []
@@ -636,12 +643,13 @@ class Engine:
                 topg = max(G.values())
                 for _try in range(40):
                     mv = [sg] * abs(d); spare = m - abs(d)
-                    while spare >= 2 and rng.random() < (0.4 + 0.02 * _try): k_ = rng.randrange(len(mv) + 1); t_ = rng.choice((1, -1)); mv[k_:k_] = [t_, -t_]; spare -= 2
+                    while spare >= 2 and rng.random() < (0.75 if self.S.get("turns") else 0.4 + 0.02 * _try): k_ = rng.randrange(len(mv) + 1); t_ = rng.choice((1, -1)); mv[k_:k_] = [t_, -t_]; spare -= 2      # 749.302: spare notes turn on a neighbour three times in four
                     for _ in range(spare): mv.insert(rng.randrange(len(mv) + 1), 0)
                     if rng.random() < 0.35:      # two steps and a repeat may be sung as a third and a step's rest: a skip inside the walk (added after the first reading: the lines were all steps)
                         cand2_ = [k_ for k_ in range(len(mv) - 1) if mv[k_] == mv[k_ + 1] == sg]
                         if cand2_: k_ = rng.choice(cand2_); mv[k_], mv[k_ + 1] = (2 * sg, 0) if rng.random() < 0.5 else (0, 2 * sg)
                     run0 = any(mv[k_] == mv[k_ + 1] == mv[k_ + 2] == 0 for k_ in range(len(mv) - 2))      # never more than three alike in a row
+                    if self.S.get("turns") and chorus: run0 = run0 or any(mv[k_] == mv[k_ + 1] == 0 for k_ in range(len(mv) - 1))      # 749.302: under a title no pitch more than twice running
                     acc = [G[a_]]
                     for x_ in mv: acc.append(acc[-1] + x_)
                     peak_twice = any(v_ >= topg for v_ in acc[1:-1]) or (G[a_] == topg and mv and mv[0] == 0) or (G[b_] == topg and mv and mv[-1] == 0)      # the highest goal stands alone

@@ -111,7 +111,7 @@ def build(lyric, design, N=1000):
             for w in re.findall(r"[A-Za-z'’]+", ln): hs.add(k); k += len(SL.syllables(w, []))
             word_heads[f"{n}:{i}"] = hs
     spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
-                line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=bool(design.get("lean")), directed=os.environ.get("DESIGN_DIRECTED", "1") != "0")
+                line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=bool(design.get("lean")), directed=os.environ.get("DESIGN_DIRECTED", "1") != "0", turns=os.environ.get("DESIGN_TURNS", "1") != "0", formula_share=1.0 if os.environ.get("DESIGN_TURNS", "1") != "0" else 0.0)
     cz = {}      # 749.301: a rest where the sense breaks inside a line (a full stop, semicolon or colon)
     for n in SY:
         for i, ln in enumerate(lines[n]):

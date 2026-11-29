@@ -5,7 +5,7 @@ Sources: research vector D1 part 2 (reports/research_vectors/30_D1_a_line_writte
     gate(lines, rules) -> None or the reason a build is dropped;  score(lines, rules, ctx) -> (total, per-score dict);  line_score(...) for one line
 """
 import collections
-W = dict(S1=3, S2=3, S3=3, S4=2, S5=2, S6=2, S7=2, S8=2, S9=1, S10=3, S11=2, S12=2, S13=2)
+W = dict(S1=3, S2=3, S3=3, S4=2, S5=2, S6=2, S7=2, S8=2, S9=1, S10=3, S11=2, S12=2, S13=2, S14=2, S15=2)
 def _pins(rules, key, n):
     r = rules.get(f"{key[0]}:{key[1]}", {}); p = {int(k) for k in (r.get("pin") or {})}
     if r.get("seed"): p |= set(range(min(r["seed"][2], n)))
@@ -39,6 +39,10 @@ def line_scores(v, rule, ctx):
     if stn: out["S6"] = 1.0 if onb(stn[-1]) else 0.0
     top = max(ps); at = [j for j, p in enumerate(ps) if p == top]; pin = set(int(k) for k in (rule.get("pin") or {}))
     out["S7"] = 0.0 if all(not v[j].get("stress") and j not in pin for j in at) else 1.0
+    nz = [d for d in mv if d != 0]      # S14 (749.302): direction changes between 0.3 and 0.6 of moves; S15: repeats at most a quarter of moves
+    if len(mv) >= 3:
+        tr = sum(1 for a_, b_ in zip(nz, nz[1:]) if (a_ > 0) != (b_ > 0)) / len(mv); out["S14"] = 1.0 if 0.3 <= tr <= 0.6 else max(0.0, tr / 0.3) if tr < 0.3 else max(0.0, (0.9 - tr) / 0.3)
+        rp = sum(1 for d in mv if d == 0) / len(mv); out["S15"] = 1.0 if rp <= 0.25 else max(0.0, (0.5 - rp) / 0.25)
     last = max(j for j, p in enumerate(ps) if p == top)      # S10 (749.301): the move after the line's highest note is a step down, or the line ends on it
     out["S10"] = 1.0 if last == len(ps) - 1 or -2 <= mv[last] < 0 else 0.0
     inw = [(j, d) for j, d in enumerate(mv) if v[j].get("text") and v[j].get("text") == v[j + 1].get("text") and not v[j + 1].get("word_start")]

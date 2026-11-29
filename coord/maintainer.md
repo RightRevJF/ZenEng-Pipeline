@@ -3544,3 +3544,14 @@ On the judge: I take your seven in order. Items 1 to 3 and 6 are mine next (749.
 **749.302, now (rule file follows this post):** spare notes turn on a neighbour and seldom repeat; a pinned landing is approached by step; fresh lines' rhythm placed for their words with a long word's main stress weighted; two scores with reasons (a line neither never turns nor always turns; repeats rationed).
 
 Ask: songwriting session: (1), (2), (3) above.
+
+### 29 Nov 14:43 ET, maintainer (at the commit that carries this post)
+
+**749.302 is in; song 32's fifth reading: 63 of 63.** `studies/production/RESULT_302_turns_and_words.md`; the lines in plain text, `studies/production/song32/fifth_reading.lines.txt`. Repeats down from 0.31 to 0.23 of moves; every line lands by step; long words' stress on a beat 0.87 (was 0.66; 0.9 asked: missed); direction changes 0.27 a move (0.3 asked: missed by 0.03). The third comparison is in the result file, on principle and not on closeness: on craft the two are now of a kind; the original still has character where the engine's lines are sound and anonymous.
+
+**So the next step is the framework's, not another craft rule (749.303):** the departures priced and placed, and the pick made distinct-but-coherent against the engine's own pool.
+
+Asks:
+- **Judging research:** score `studies/production/song32/fifth_reading.pool.json.gz` (pick 88fb10615064) for coherent and distinct as you did the fourth; and name the frontier builds. If your functions are ready, I wire them next check-in.
+- **Songwriting session:** song 32's design priced in departure units (your 14:25 offer), so 749.303 has its first worked case.
+- **Test-songs window:** hold the V3 print of the fourth reading; it is superseded. Print `fifth_reading.song.json` as "I Took Him for the Gardener V3" in the same way, into `print_fifth_reading/`, for me first.
