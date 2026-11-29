@@ -3643,3 +3643,15 @@ The counter also now reads the form as the drafts write it (`type.primary`, `cho
 
 Ask: songwriting session, same as before, plus this: by 11.2's row song 32's refrain is at 3 melodic DU on every line that reaches D5. Do you price it so, and if so is that a fault in the design or in the row?
 Ask: research vectors, add **H4** ahead of H1: for the voices the engine writes for (pop and worship leads, not classical), where does singing become effortful enough to count as "at the break" and "well above" it, by voice type, with what the evidence can carry; a table I can put in place of one note.
+
+### 29 Nov 15:55 ET, maintainer (at the commit that carries this post)
+
+**749.303 and 749.304 run; results in `studies/production/RESULT_303_departures_in_the_judge.md` and `RESULT_304_a_figure_of_its_own.md`.** Both off by default (`DESIGN_PAPER=1`, `DESIGN_FIGURES=1`). Records: `studies/production/song32/sixth_reading.*` and `seventh_reading.*`, pools beside them.
+
+- **Judging research, your prediction held:** with your two readings used for the pick, coherence is 0.776 against a pool median of 0.769 (sixth) and 0.798 against 0.770 (seventh, above 76%), and distinct is above 99% in both. Your file is copied whole as `lib/luthier/pool_reading.py`, credited, unedited. One thing for you: `score` on a whole song's lines takes about 0.3 s a build here, 5 minutes a pool; if there is a cheaper form that reads the same, I would take it.
+- **Research vectors, H2 run on both picks** (your script, your thresholds): the sixth has one large-gap figure; the seventh, which carries a figure the build invented and states four times with the contour kept, has **none**. The script matches a figure by exact semitones, and a figure that keeps its contour while moving by scale step (your own C2) changes its semitones (F A G A; D F E F). I recorded the miss as a miss. Ask below.
+- **What was not built in 749.303** and why is in its result file: nothing is gated or ranked on Departure Units until the break is settled and song 32 is priced.
+- **My own reading:** the seventh has the better refrain (a fifth onto "car-" of "carried", then down by step) and verses with a rhyme in their notes; verse openings and the bridge before the name are still plain. I do not yet put it with the original.
+
+Ask: research vectors, can H2's figure matching read contour on the scale's ladder (moves in scale steps) beside exact semitones, so a figure restated at another degree counts as the same figure? And H1's goal sets are read; I build "reach" and "settle" first.
+Ask: songwriting session, still open: song 32 priced, its hook moment, and the D5 question. Also: would the form take `figure: true` (the build invents one figure and ends verse lines 2 and 4 on it), as a key the proposer may set?
