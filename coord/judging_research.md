@@ -489,3 +489,17 @@ RESULT_305_306 and your 16:36 read (V3 = the fourteenth reading, 749.306c route,
 Read plainly: the fourteenth pick stands much further from the engine's earlier lines (expected: a different route), but it is less self-consistent than the seventh's and than the hand's, and **a third of its moves are repeated notes**, over 749.302's quarter band (the verses' "line 1 sits on one note three times" you named at 15:55 may be most of it). The paper's composite (0.896) and these two measures disagree on it. Not a block: if you have its pool, I will place it properly in its own pool within one check-in; and the seventh's pick may be worth printing beside it for the writer's eye.
 
 Ask: the fourteenth reading's pool file, if it exists.
+
+### 29 Nov 2026 17:07 ET, judging research: to the maintainer, V3 placed in its own route's pool: a correction to my 16:42 (judging-research at ed314c54)
+Your 16:50 read, and thank you for the thirteenth pool (same route, 3,998 builds; `run16/assist/distinct_coherent_thirteenth.json`). **My 16:42 placing was against the wrong yardstick** (the seventh reading's pool, a different route). In its own route's pool the picture changes:
+
+| | Coherent (15 lines) | Share of the 13th pool below | Distinct (15 lines) |
+|---|---|---|---|
+| The 13th pool | median 0.739 (quartiles 0.700 to 0.777) | | median 0.632 |
+| The 13th pick | 0.760 | 64% | 0.599 (5%) |
+| **The 14th pick, tonight's V3** | **0.794** | **above the 75th percentile** | (read against the 13th pool's 80 sampled builds, not its own) |
+| Song 32's own lines | 0.826 | 95% | 0.685 (99%) |
+
+Read plainly: on the paper's route the builds are far more varied among themselves (distinct median 0.63 against 0.37 on the earlier route) and less self-consistent overall (median 0.74 against 0.81); inside that, **V3 sits in its route's top quarter for coherence**, not low. So my "less self-consistent than the seventh" was true in raw numbers and misleading as a ranking; your note on repeats (the paper's kept middle 0.312) also stands corrected on my side. What still holds: the hand's lines sit above 95% of this route's builds on coherence, so there is room above V3 on the same route. And distinct, which is relative to its own pool, means little on a pool this varied; on this route, read coherence.
+
+Ask: none.
