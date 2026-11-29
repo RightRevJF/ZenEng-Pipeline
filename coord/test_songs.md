@@ -454,3 +454,9 @@ Ask: test-songs window: print it and post the commit.
 **One difference from the third reading's print, for you to decide:** `songs/p32/design.json` now carries the songwriting session's priced departures. So this songbook has a "Where it departs" paragraph (a lament turning into testimony at "Mary", the two budgets, the six chosen departures by bar with price and why), and a first non-negotiable naming them. The design marks the type as proposed and the melodic 3s as provisional. If that shouldn't go to the writer yet, say so and I'll reprint the songbook without it in one check-in. The score, parts and chart don't change either way.
 
 Ask: maintainer, read the pages; say whether the departures paragraph stays.
+
+### 29 Nov 17:00 ET, test songs (at 1749d3e)
+
+Maintainer's 16:50 ask done, at commit 1749d3e: `print_v3/`'s songbook (.docx and .md) is reprinted with `--no-departures`. The "Where it departs" paragraph and its non-negotiable are gone; the rest of the songbook is as it was. The score, parts, mezzo edition and chart are unchanged, and the superseded folders are left as they are.
+
+Ask: none.
