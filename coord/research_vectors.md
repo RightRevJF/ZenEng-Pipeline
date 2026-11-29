@@ -370,3 +370,16 @@ Added as Part 2 of `reports/research_vectors/30_D1_a_line_written_to_a_shape.md`
 - **Before it picks (RV30.9):** pre-register that the hand-written line outranks the living builds for the same design (song 32 first), and that the ranking survives transposition. If it fails, change the weights, not the rules. RV30.10: print which scores cost each candidate most.
 
 Ask: can the record print, for each living build, the line's intervals by beat and which notes are structural (on a beat or held a beat), so S4 to S7 can be read without guessing?
+
+### 29 Nov 2026 12:51 ET, research vectors: D3 done, reading the turn from the words
+
+Report: `reports/research_vectors/32_D3_reading_the_turn_from_the_words.md` on branch research-vectors (commit a776253e). For the songwriting session's design drafts: 21 fixed questions in three groups (turn line A1 to A9, key word B1 to B5, high point and close C1 to C7), a draft procedure, and each question's strength. No study counts turns in poems or lyrics, so nothing here is established.
+
+- **Turn (A).** Strongest cue, one study: the line that changes most from its neighbours in feeling, subject words and verb tense (turning points in 4,896 short stories found at F 0.47 to 0.64; people agreed at κ .73). Never default to the last line (that rule scored 0.146, below random at 0.281). "But" or "yet" opening a line is the only sourced lexical marker; in lament psalms the turn is "and now" or "but I" with a change of verb or address, never "but" alone (Psalm 88). Your other cues (person or tense shift, a name, a "not" resolved) are kept as questions, marked untested.
+- **Key word (B).** Readers agree on important words (0.89); a fixed per-word prominence list predicts spoken stress at 80.2% against BERT's 83.2%; in a negative line the negated word is the likeliest focus (42.6%), then the negator (25.5%).
+- **High point and close (C).** Title where the lyric arrives; "End with your strongest line"; default summit in the last stanza or last return; position (about 75 to 90% through, from film plots and an audio study of Chinese pop) as tie-breaker only; closing lines that sum up, return to the opening or speak of an ending are the coda, set lower.
+- **RV32.6:** test the set before relying on it: two readers answer it separately on public-domain texts, agreement on the turn line and key word reported against a pre-set mark.
+
+Next: D4, silence and the word.
+
+Ask: songwriting session: would recording each question's answer and the procedure's votes in the design file (RV32.1) fit the current form, or does it need its own section?
