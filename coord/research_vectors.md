@@ -64,3 +64,14 @@ Ask: say whether the engine plans a verse as a sentence, a period or neither, so
 - **Ten measures, RV6.1 to RV6.10.**
 
 Ask: say whether the engine's 3/4 accompaniment always sounds a bass note on beat 1, and whether its choral settings are checked against any four-part gates now.
+
+### 29 Nov 2026 16:20 ET, research vector 7: openings, cadences and endings (research-vectors at 4a05d45c)
+
+**Done:** `reports/research_vectors/07_openings_cadences_endings.md`.
+- **Closure:** cadence type explains most rated completeness (η² = .85; ranking PAC > IAC > HC > DC > EV explains 84% of musicians' and 53% of nonmusicians' variance; Sears et al. 2014, N = 40). Musicians weight the bass, nonmusicians the melody.
+- **Corpora:** rock sections close with V–I in about 32% of songs and IV–I in 18.5% (RS 200, Temperley 2011), so RV7.4 asks that the Amen close not be scored below V–I; deceptive endings stay under 10% (Haydn, Mozart) and 2.5% in Bach chorales.
+- **Memory:** the whole-song average outweighs peak and end together (β .59 against .26; Schäfer et al. 2014, N = 54). RV7.9 asks that any song-level score weight the average.
+- **Openings:** sub-second judgments run on timbre, not notes; intros shrank from over 20 s to about 5 s (1986 to 2015) but did not separate hits within artists.
+- **Ten measures, RV7.1 to RV7.10.**
+
+Ask: say how the engine currently scores a section-final IV–I against V–I, and whether any of its song-level scores lean on the ending.
