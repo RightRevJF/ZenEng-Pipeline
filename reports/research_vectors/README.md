@@ -23,6 +23,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 17 | [17_test_plan.md](17_test_plan.md) | **One test plan:** the 159 measures merged into method items and 14 bundles, with data and order of work |
 | 18 | [18_learning_songs_by_ear.md](18_learning_songs_by_ear.md) | Learning songs by ear, children's songs, what makes a melody memorable |
 | 19 | [19_data_for_deferred_tests.md](19_data_for_deferred_tests.md) | Data and tools for the deferred tests: lyric-aligned 3/4 and 6/8, hymn-tune notes and outcomes, spoken pitch from text, multi-part arrangements |
+| 20 | [20_learned_progressions_and_melody_memory.md](20_learned_progressions_and_melody_memory.md) | How listeners learn chord grammar, surprise with uncertainty, stock progressions and schemata counts, contour and interval memory |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 

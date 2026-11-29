@@ -1,0 +1,101 @@
+# Research vector 20: how listeners learn chord progressions, stock patterns, and what they remember of a tune
+
+29 November 2026. Research only: no song was analysed, nothing in the engine was touched. Items are numbered RV20.k. Builds on vectors 1 (harmonic motion), 2 (tension curves), 7 (cadences), 9 (judging from notes) and 18 (learning songs by ear), and fills the gap vector 18 left on contour and interval memory. Measures here belong with the test plan's Bundle D (surprise and tension) and Bundle G (repetition and self-teaching) in `17_test_plan.md`.
+
+## For Jason
+
+People learn which chord tends to follow which simply by hearing music, and they learn it fast: in one experiment, half an hour with a brand-new scale was enough for listeners, trained or not, to tell "right" from "wrong" in tunes they had never heard. Trained and untrained listeners end up with nearly the same sense of what should come next, and children have most of it by age six or seven, so one model of expectation can stand for a whole congregation. The best-known study of pleasure in chords found that people liked a surprising chord most when everything before it made the next step seem clear, and liked a plain, expected chord most after a stretch that left them unsure. Stock progressions go in and out of fashion: the four-chord pop loop rose through the 1990s, peaked around 2008 to 2012 and then fell, and musicians, but not non-musicians, feel they have heard a loop before in proportion to how common it is. A new tune is held first by its shape, its first six or seven notes and the notes at phrase ends, on downbeats and long notes; the exact intervals come later and need a clear key, and a plausible change of chord under a familiar tune passes unnoticed while a clashing one does not.
+
+## Why this vector
+
+The project's aim is a language of music that can be judged from the notes. Harmony is the part of that language listeners learn most completely without lessons, so how they learn it says what a progression has to do to feel both familiar and fresh. Stock patterns (named progressions and voice-leading schemata) are where that learning shows most plainly in the music itself. And what listeners remember of a melody sets which features of a new hymn tune have to be strong for it to be taken up.
+
+Labels: MEASURED, THEORY, OUR INFERENCE. Every web source was read through a summarising fetch tool; several were read as abstracts or second-hand (marked). Several pages were blocked: the Cell full text of the pleasure study, PubMed and two PMC pages behind bot checks (not bypassed), and the three Dowling papers' open copies, whose host needed an approval nobody answered. Check figures against the originals before they enter a rule. Notes (outside the repository): `/home/claude/research_notes/How listeners learn progressions/` (`statistical_learning.md`, `schemata_counts.md`, `melody_memory.md`).
+
+## What the evidence says
+
+### 1. How fast listeners learn a chord grammar
+
+| Finding | Materials | N | Link | Label | Read how |
+|---|---|---|---|---|---|
+| After 25 min hearing 5 melodies 100 times, recognition near ceiling (t(20)=33.10) and liking for heard melodies (t(20)=3.60), but no generalisation to new melodies (t(20)=0.67) | Two grammars in the Bohlen–Pierce scale, same four chords in reverse order, so only chord-to-chord order differed | 22 musicians | [Humans Rapidly Learn Grammatical Structure in a New Musical Scale](https://pmc.ncbi.nlm.nih.gov/articles/PMC2927013) (Music Perception 27(5), 2010) | MEASURED | Full text via summariser |
+| After 30 min hearing 400 different melodies, listeners generalised to new melodies (t(23)=4.26); probe-tone fit to the grammar rose from .08 to .56 | Same | 24 musicians | Same | MEASURED | Same |
+| Same design with non-musicians: generalisation t(23)=2.35; fit rose from −.03 to .42; training made no significant difference (F(1,92)=1.98) | Same | 24 non-musicians | Same | MEASURED | Same |
+| Adults learned a novel chord grammar from chord-to-chord statistics alone | Artificial chord grammar | not read | [Learning harmony: the role of serial statistics](https://api.philpapers.org/rec/JONLHT-2) (Cognitive Science, 2009) | THEORY | Abstract only |
+| Implicit learning of an artificial melodic grammar: accuracy .659; no musician vs non-musician difference; knowledge implicit | Artificial melodies | 29 | [PLoS ONE 8(7):e66174](https://pmc.ncbi.nlm.nih.gov/articles/PMC3706544) (2013) | MEASURED | Full text via summariser |
+| A learned-statistics model (IDyOM type) predicted listeners' surprise at chords "relatively effectively"; a sensory memory model "remarkably" poorly; no variance figures given | 300 popular-music chord sequences | 50 | [Dissociating sensory and cognitive theories of harmony perception through computational modeling](https://cms.mus.cam.ac.uk/publications/harrison-dissociating-sensory-cognitive-harmony/) (ICMPC15/ESCOM10, 2018) | MEASURED | Abstract only |
+
+### 2. Surprise, uncertainty and pleasure
+
+| Finding | Materials | N | Link | Label | Read how |
+|---|---|---|---|---|---|
+| Pleasure was high for a surprising chord in a low-uncertainty context, and for an unsurprising chord in a high-uncertainty context; amygdala, hippocampus and auditory cortex tracked this interaction; nucleus accumbens tracked uncertainty only | About 80,000 chords from 745 US Billboard songs, melody and lyrics removed | not read | [Uncertainty and surprise jointly predict musical pleasure and amygdala, hippocampus, and auditory cortex activity](https://cms.mus.cam.ac.uk/publications/cheung-uncertainty-surprise/) (Current Biology 29(23), 2019); [press release](https://www.cbs.mpg.de/music-pleasure-in-pop-songs) | MEASURED | Abstract and press release; full text not reached |
+| Liking follows an inverted U in note-level surprise (study 1 linear β=−0.21, quadratic β=−0.09, 26.3% of variance; study 2 quadratic β=−0.18, 41.6%); uncertainty explained 19.1% and 34.9%; surprise × uncertainty only marginal (p=.06), leaning toward liking predictable notes in uncertain contexts | Melodies, no chords | 43; 27 | [Predictability and Uncertainty in the Pleasure of Music: A Reward for Learning?](https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811) (J Neurosci 39(47), 2019) | MEASURED | Full text via summariser |
+
+No direct replication of the chord-level pattern was found. Neither source reports metre, and no study compared chord surprise in triple and duple time.
+
+### 3. Who holds the grammar
+
+| Finding | N | Link | Label | Read how |
+|---|---|---|---|---|
+| Chord priming "never" significantly larger in musicians; tonic targets faster than subdominant by 190 ms (non-musicians) and 90 ms (musicians); tension profiles correlate across groups at r=.77 to .94; the only expertise difference came at 75 ms per chord, a speed real music never uses | Review of many studies | [Are we "experienced listeners"? A review of the musical capacities that do not depend on formal musical training](https://lead.ube.fr/wp-content/uploads/2023/09/000002-are-we-experienced-listeners-a-review-of-the-musical-capacities-that-do-not-depend-on-formal-musical-training.pdf) (Cognition 100, 2006) | MEASURED | Full text via summariser |
+| Children responded faster to tonic chords in all three experiments (about 79–100 ms, 22 ms, 180 ms); implicit harmonic knowledge "relatively complete" by 6–7 without lessons | 23, 36, 44 children | [Children's implicit knowledge of harmony in Western music](https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergDS2005.pdf) (Dev Sci 8(6), 2005) | MEASURED; THEORY | Full text via summariser |
+| In behaviour, 5-year-olds knew key membership but not harmony; 4-year-olds neither; EEG suggested 4-year-olds were sensitive to both | not read | [MacEwan repository record](https://roam.macewan.ca/items/2407e87a-376c-4edc-b673-72366f89a249/full) (Dev Sci 17, 2014) | MEASURED | Abstract only |
+| Tsimane' listeners rated consonant and dissonant chords as equally pleasant; Bolivian town dwellers preferred consonance less than US listeners | not read | [Indifference to dissonance in native Amazonians reveals cultural variation in music perception](https://carta.anthropogeny.org/node/310437) (Nature, 2016) | MEASURED; THEORY (preference shaped by exposure) | Abstract only |
+
+### 4. Stock progressions and schemata: published counts
+
+| Finding | Corpus | N | Link | Label | Read how |
+|---|---|---|---|---|---|
+| Galant schemata are sparse: 244 hand-annotated instances (0.13% of 191k candidate spans): Fenaroli 60 (13 minor), Fonte 59, Quiescenza 52, Prinner 32, Indugio 14, Do-Re-Mi 5, Sol-Fa-Mi 4, Lamento 2, Lully 2, Morte 1 | Mozart piano sonatas | 54 movements, about 7,500 bars | [Voice-Leading Schema Recognition Using Rhythm and Pitch Features](https://archives.ismir.net/ismir2020/paper/000124.pdf) (ISMIR 2020); data at github.com/DCMLab/schema_annotation_data (licence unchecked) | MEASURED | Full text via summariser |
+| Meyer 17 plus 23 variants, Prinner 22 plus 8, cadence 40 plus 15 | Haydn, Mozart, Beethoven sonatas | 40 sonata parts | [An initial computational model for musical schemata theory](https://archives.ismir.net/ismir2019/paper/000018.pdf) (ISMIR 2019) | MEASURED | Full text via summariser |
+| The I–V–vi–IV family was low in the early 1990s, rose to a peak in 2008–2012, then fell to 2016; vi–IV–I–V "almost always eclipsed" I–V–vi–IV in 2009–2014; IV–I–V–vi "barely present before 2000"; the rotation on V in only 10 songs; exact shares are in image examples not read | Billboard Year-End Hot 100, 1990–2016 | "2715 songs" (a later paper cites 2,517, conflict) | [Tonal Ambiguity in Popular Music's Axis Progressions](https://mtosmt.org/ojs/index.php/mto/article/view/308/110) (Music Theory Online 23.3, 2017) | MEASURED | Full text via summariser |
+| Songs with each looped progression: vi–IV–I–V 112, I–V–vi–IV 68, I–vi–IV–V 32, vi–I–V–IV 26, vi–IV–V–I 10, I–V–IV–vi 1 | Hooktheory loops | 249 songs | [Common Chord Progressions and Feelings of Remembering](https://taju.uniarts.fi/bitstream/10024/6036/1/2020_Music_%26_Science_Jimenez_Kuusi_Doll_Common_chord_progressions_and_feelings_of_remembering.pdf) (Music & Science 3, 2020; CC BY-NC 4.0) | MEASURED | Full text via summariser |
+| Sacred Harp function model, major: tonic I 78% / vi 22%; subdominant ii 54% / IV 46%; dominant V 72% / iii 21% / vii° 7%. Minor: dominant III 35%, VII 33%, v 32% (modal, no leading tone); tonic moves to dominant more often than to subdominant | 1991 Denson Sacred Harp | tune count not read | [A Corpus-Based Model of Harmonic Function in Shape-Note Hymnody](https://robertkelleyphd.com/home/ShapeNoteMusic/ACorpusBasedModelOfHarmonicFunctionInShapeNoteHymnodyPaper.pdf) (2016) | MEASURED (model parameters) | Full text via summariser |
+| Japan's "royal road" IV–V–iii–vi: used by 40% of the top 20 best-selling Japanese singles of all time; the year's top seller had it 23% of the time, 1989–2019 | Japanese best-sellers | 20; 31 years | "The Royal Road Progression in Japanese Popular Music" (Music Theory Spectrum 45(2), 2023), as cited on Wikipedia | MEASURED | Second-hand only; paper paywalled |
+
+No counts were found for hymnal or worship stock progressions, Bach chorale progression n-grams, ♭VII–IV–I, the Andalusian cadence, maqam ostinatos or C-pop's Canon progression, and none by metre.
+
+### 5. Do listeners recognise stock patterns?
+
+| Finding | N | Link | Label | Read how |
+|---|---|---|---|---|
+| Confidence of having heard a song using a loop tracked the loop's Hooktheory frequency for players (r=.92 and .85, p<.05) but not for non-players (r=.69, p=.13); 84.6% of the songs non-players named had the wrong harmony; liking not measured | 231 | Common Chord Progressions and Feelings of Remembering (above) | MEASURED | Full text via summariser |
+| Listeners easily rejected a chord clashing with key and melody (AUC .885 to .922) but not a plausible substitute (AUC .602 to .660); rejecting a plausible substitute depended on knowing that song | 120 | Jimenez, Kuusi & Ojala, Music Perception 40(2), 2022 (title not recorded in notes) | MEASURED | Full text via summariser |
+
+### 6. What listeners remember of a melody
+
+| Finding | Materials | N | Link | Label | Read how |
+|---|---|---|---|---|---|
+| Contour is a weak long-term cue: a filled delay of a few seconds "greatly reduced" contour matching; telling a melody from a same-contour lure improved over 5 to 15 s; tonal beat atonal only when the delay held other melodies; exact vs inexact transpositions "close to chance" in near keys | Review of the Dowling studies and others | — | [Halpern & Bartlett 2010 review chapter](https://core.ac.uk/download/216950589.pdf) | MEASURED (second-hand) | Full text via summariser; the Dowling papers themselves not read |
+| Contour dominates for short melodies and early notes; exact intervals for longer melodies, later notes, and when the key is clear; only intervals were affected by key distance | 8 experiments | — | [Warwick PhD record](https://wrap.warwick.ac.uk/111835/) (1983) | THEORY | Abstract only |
+| Familiar tunes with notes moved to other octaves but contour kept: within about 3% of the original; contour broken: about 40% lower; contour kept, intervals distorted: 20 to 27% lower; directions reversed: about 60% lower | Familiar tunes | 25, 18, 16, 22 | Idson & Massaro, Perception & Psychophysics 24(6), 1978 | MEASURED | Full text via summariser |
+| After 15 min, telling 18-tone tonal melodies from same-contour lures: A′ .823 in the learned rhythm, .615 in a new rhythm | 18-tone tonal melodies | 20 | Jones & Ralston, Memory & Cognition 19, 1991 | MEASURED | Full text via summariser |
+| Recognition of once-heard pop phrases only moderate (AUC .68); weak out-of-sample fit (R² .09 explicit, .25 implicit); recognition went with varied contour and motives rare within the set; false alarms with unusual duration patterns and atypical repetition | 80 pop phrases of 6 to 13 notes | 34 | The role of features and context in recognition of novel melodies (Music Perception 31(5), 2014) | MEASURED | Full author PDF via summariser |
+| Songs identified at note 6.35 on average (77% by note 7, 87% by note 12); phrase boundaries, rising-then-falling contour, long downbeat notes helped (R² .30); no pitch measure predicted; beat one clearly the best position; included 6/8 tunes but no separate 6/8 analysis | 34 familiar songs, one note at a time | 28 | Schulkind, Posner & Rubin, Music Perception 21(2), 2003 | MEASURED | Full text via summariser |
+| Change detection, adults: out-of-key 2.64 d′, against implied harmony 2.69, within harmony 1.80; 5-year-olds noticed key changes only, 7-year-olds both | Short melodies | 18 adults | Trainor & Trehub, 1994 | MEASURED | Full text via summariser |
+| Clear-key, chunkable note lists recalled better (6 notes .87 vs .73; 9 notes .77 vs .64) | Notated recall | — | Lörch, 2021 | MEASURED | Read visually |
+| Structured 12-note sequences 93.5 to 99.3% vs unstructured 52 to 63%; rhythm conflicting with structure 69.2% | Musicians' dictation | — | Deutsch, 1980 | MEASURED | Full text via summariser |
+| Order recognition fell from about .92 to .82 as contour changes rose from 0 to 3 | — | — | Boltz et al., 1985 | MEASURED | Second-hand |
+| Pitch changes detected faster in 4/4 than 3/4 (no numbers) | — | — | Smith & Cuddy, 1989 | THEORY | One second-hand sentence |
+| 2-month-olds recognised a 14-note folk phrase after 15 repetitions (t(15)=3.42); US and Turkish listeners each remember their own music better, training does not remove it | — | 16 | Plantinga & Trainor 2009; Demorest et al. 2008 (via review) | MEASURED | Full text; second-hand |
+
+## Suggestions to the maintainer
+
+- **RV20.1 Score chord surprise with its context's uncertainty, not alone.** For each chord, compute surprise (negative log probability of this chord given the ones before) and uncertainty (entropy of the prediction before it), from a model trained on licensed corpora. Pre-register, in a PREDICTION file, that in a held-out real set the songs that lasted (by the plan's outcome sources) place more chords in the two published high-pleasure cells (high surprise with low uncertainty; low surprise with high uncertainty) than matched songs that did not, and report where fresh engine songs fall. Belongs with Bundle D. Pleasure was measured in pop chords without melody; this tests the pattern in the notes and outcomes, not anyone's listening.
+- **RV20.2 Measure familiarity by chord-to-chord transitions, not chord vocabulary.** The learning experiments differed only in chord order. Report, for each engine song, the share of its chord bigrams and trigrams that are common (say, top 20) in the matching real corpus for its metre, against real songs' own shares.
+- **RV20.3 Count the engine's use of stock loops and their rotations against the published counts and against the project's own 3/4 and 6/8 counts.** The four-chord loop is a fashion, not a mark of quality, so set no target from Billboard; report where the engine sits, by metre, and use only licensed corpora for anything that ships.
+- **RV20.4 For hymns, compare the engine's function use with the Sacred Harp model.** In major: tonic I against vi, subdominant ii against IV, dominant V, iii and vii°. In minor, whether the dominant has a leading tone. This is a description first; any rule needs the project's own count on licensed hymn data (vector 19's sources).
+- **RV20.5 Make the first six or seven notes, the phrase-end notes and the long downbeat notes of the melody the identity carriers, and measure them.** Count, for real and engine tunes: how distinct the opening six notes are within the corpus; the share of phrase-end notes that are long and on a downbeat; whether the contour rises then falls within the opening phrase. Belongs with Bundle G.
+- **RV20.6 Keep the key clear early in a new tune.** Exact intervals are remembered only once a tonal centre is easy to hold. Count how many notes it takes for the tonic and dominant to be stated in the melody, real against engine, by metre.
+- **RV20.7 Prefer one rare motive and some contour variety to a wholly typical tune, as a soft weight only.** Rarity within a set predicted "heard it before"; the fit was weak (R² .09 to .25), so this cannot be a gate.
+- **RV20.8 Let reharmonisations of a verse be plausible substitutes, never clashes.** Plausible substitutes passed as the same tune; clashes did not. When the engine varies a later verse's chords, require that each new chord fits the melody note it lies under and the key.
+- **RV20.9 Use one Western-tonal expectation model for the whole congregation, but keep children's settings to a plain tonic–dominant frame.** Untrained listeners and children from about 6 or 7 share the grammar; 4 and 5-year-olds do not yet hear harmony in behaviour.
+- **RV20.10 Build triple-metre chord expectations from the project's own counts, by beat position.** No published study measured chord surprise or melody memory by metre; the one triple-time hint (pitch changes detected more slowly in 3/4) has no numbers.
+
+## Gaps
+
+- The three Dowling papers ("Scale and contour: two components of a theory of memory for melodies", 1978; Dowling and Bartlett 1981; Dowling, Kwak and Andrews 1995) were not read: their open copies redirect to a host that needed approval. Their findings above are second-hand.
+- Not reached: the Cell full text of the 2019 pleasure study (participants and effect sizes); the Jonaitis and Saffran numbers; Richards's exact shares (in images); the royal road paper itself; the DCML schema data licence; Kelley's tune count; MUSACT; Tillmann, Bharucha and Bigand 2000; Edworthy 1985; Holleran, Jones and Butler 1995; Boltz 1991; the Chinese-listener mode study (bot check).
+- Not found: counts of stock progressions in hymnals or worship song, Bach chorale n-grams, ♭VII–IV–I, the Andalusian cadence, maqam ostinatos, C-pop; any study of four-chord-loop fatigue; any measure of chord surprise or melody memory by metre; any study of how expectation strength grows with hours of exposure.
+- Every figure came through a summarising tool; check against the originals before any enters a rule.
