@@ -110,3 +110,4 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 73 | The Snow Remembers | 6/8 folk story ballad (elegy), alto | run once 28 Nov (749.271 form A), NOT passed (pool 0: no build in range); spent | 2026-11-28 |
 | 74 | The One I Let Go | 6/8 folk, verse and chorus, tenor | run once 28 Nov (the 6/8 package at 7586f8bd), NOT passed (notes a bar 3.23; title lines 58.5); spent | 2026-11-28 |
 | 75 | The Weakest of Them All | 6/8 folk, no chorus (climbing verses and a turn), tenor | run once 28 Nov (the 6/8 package at 7586f8bd), NOT passed (no build survived: syllables cannot fit the window); spent | 2026-11-28 |
+| 76 | The Luthier Who Could Not Hear | 6/8 folk, no chorus (story ballad), alto | banked, unrun; written by the test-songs window | 2026-11-28 |

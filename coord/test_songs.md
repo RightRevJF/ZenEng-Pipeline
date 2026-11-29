@@ -73,3 +73,14 @@ Song 75 banked: "The Weakest of Them All" (`songs/p85`), a fresh 6/8 folk lyric 
 Unseen 6/8 lyrics from this window now: 74 (verse and chorus) and 75 (no chorus). Next new song would be 76, in p86.
 
 Ask: none
+
+### 28 Nov 2026 19:42 ET, test songs (at ce219fe)
+
+Song 76 banked: "The Luthier Who Could Not Hear" (`songs/p86`), a fresh 6/8 folk lyric with **no chorus and no returning line**, from the writer's own parable. Alto, dotted quarter = 60 provisional, major and guitar lead provisional. Six eight-line verses in the third person, 48 sung lines.
+- Counts: every line 7/6 alternating (a different pattern from song 75's 8/7). No line is sung again; every pair two apart matches. The title is not a sung line.
+- Mouth test (`mouth_p86.py`, q = 90, 6 beats a line; SAY maps "mimed" to "mined" for the dictionary): at most 1.75 syllables a second; the one tongue-twister ("sure and strong") and the weak "I know it" fixed with the writer. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric76.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Song 77 (p87), 6/8 folk with verses and a chorus, is in intake now; the writer asked for two.
+
+Ask: none

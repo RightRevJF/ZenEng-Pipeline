@@ -1,0 +1,63 @@
+Verse 1        7 syl 1.75/s fr  3.62 | Born into a silent world   <- held vowel close (ER in 'world')
+Verse 1        6 syl 1.50/s fr  2.93 | he never missed the song
+Verse 1        7 syl 1.75/s fr  4.30 | and he read the grain like print   <- held vowel close (IH in 'print')
+Verse 1        6 syl 1.50/s fr  3.12 | his hands were never wrong   <- cluster 4 at 'hands were'
+Verse 1        7 syl 1.75/s fr  5.33 | carved the scrolls like fern heads curled   <- held vowel close (ER in 'curled'); cluster 4 at 'carved the'
+Verse 1        6 syl 1.50/s fr  3.77 | and bent the ribs with time
+Verse 1        7 syl 1.75/s fr  3.97 | varnished till the wood was live   <- rare: varnished
+Verse 1        6 syl 1.50/s fr  3.15 | like water catching sky
+Verse 2        7 syl 1.75/s fr  3.45 | People came from far away
+Verse 2        6 syl 1.50/s fr  3.92 | they played his work and wept
+Verse 2        7 syl 1.75/s fr  4.05 | and he watched their faces change
+Verse 2        6 syl 1.50/s fr  3.73 | the record that he kept
+Verse 2        7 syl 1.75/s fr  3.73 | an arch would bring a stillness   <- held vowel reduced (AH0 in 'stillness')
+Verse 2        6 syl 1.50/s fr  3.07 | a curve would bring a tear
+Verse 2        7 syl 1.75/s fr  3.77 | not a face was quite the same
+Verse 2        6 syl 1.50/s fr  3.05 | the change was always there
+Verse 3        7 syl 1.75/s fr  3.32 | So he broke the ratios
+Verse 3        6 syl 1.50/s fr  3.12 | to see what it would do   <- held vowel close (UW in 'do')
+Verse 3        7 syl 1.75/s fr  4.12 | carved it wrong on purpose, once
+Verse 3        6 syl 1.50/s fr  3.05 | and gave it to a few   <- held vowel close (UW in 'few')
+Verse 3        7 syl 1.75/s fr  3.70 | and their faces came undone
+Verse 3        6 syl 1.50/s fr  3.77 | they frowned, they shook their heads
+Verse 3        7 syl 1.75/s fr  3.95 | one said it's three that argue   <- held vowel close (UW in 'argue'); cluster 4 at 'it's three'
+Verse 3        6 syl 1.50/s fr  3.17 | he wrote that down as well
+Verse 4        7 syl 1.75/s fr  4.38 | Late one night he held his best
+Verse 4        6 syl 1.50/s fr  2.83 | up to the lamp alone
+Verse 4        7 syl 1.75/s fr  4.08 | and the rings were not just rings   <- held vowel close (IH in 'rings')
+Verse 4        6 syl 1.50/s fr  3.35 | they read like something heard   <- held vowel close (ER in 'heard')
+Verse 4        7 syl 1.75/s fr  3.75 | so he opened up the plans
+Verse 4        6 syl 1.50/s fr  3.38 | like letters from a friend
+Verse 4        7 syl 1.75/s fr  4.25 | they had found it, not designed
+Verse 4        6 syl 1.50/s fr  3.17 | the shape was in the sound
+Verse 5        7 syl 1.75/s fr  3.45 | Underneath the window lamp
+Verse 5        6 syl 1.50/s fr  3.40 | a girl stood in the cold
+Verse 5        7 syl 1.75/s fr  3.65 | held the fiddle out to her   <- held vowel close (ER in 'her')
+Verse 5        6 syl 1.50/s fr  3.25 | it isn't mine to hold
+Verse 5        7 syl 1.75/s fr  4.35 | and he set her hands just so   <- weak ending 'so'; cluster 4 at 'hands just'
+Verse 5        6 syl 1.50/s fr  3.17 | and mined the bow for her   <- held vowel close (ER in 'her')
+Verse 5        7 syl 1.75/s fr  3.57 | and she drew it, and he saw
+Verse 5        6 syl 1.50/s fr  3.15 | the thing that faces do   <- held vowel close (UW in 'do')
+Verse 6        7 syl 1.75/s fr  4.38 | On the last page, blank and white
+Verse 6        6 syl 1.50/s fr  2.85 | he wrote a single line
+Verse 6        7 syl 1.75/s fr  3.10 | the voice is real, and I know
+Verse 6        6 syl 1.50/s fr  3.00 | the ratios hold true   <- held vowel close (UW in 'true'); cluster 4 at 'hold true'
+Verse 6        7 syl 1.75/s fr  3.17 | he would never hear a note
+Verse 6        6 syl 1.50/s fr  3.58 | and start again at dawn   <- cluster 4 at 'and start'
+Verse 6        7 syl 1.75/s fr  3.77 | for the Singer needed hands
+Verse 6        6 syl 1.50/s fr  2.65 | to carry the song on
+lines 48 | syllables median 6.5 | range 6 - 7 | flagged 17
+hook row: 'The Luthier Who Could Not Hear' 8 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+274 words. Per 100 words (acclaimed hits; all hits):
+  I: 0.7  (7.6; 8.4)
+  you: 0.0  (4.5; 5.4)
+  I + you: 0.7  (12.9; 14.2)
+  named feelings: 0.4  (1.2; 1.5)
+  we: 0.0
+  sections with no I, you or we: Verse 1, Verse 2, Verse 3, Verse 4
+- "I" plus "you" is 0.7 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- Nobody is addressed. A "you" can warm a song for listeners, but it is no route to acclaim or covers: within an artist, critics' listed songs and the more covered songs both have a little less of it (studies/lyric_lines, studies/covers_lines).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
