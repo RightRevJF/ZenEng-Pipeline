@@ -134,3 +134,13 @@ Ask: say whether the engine already checks outputs against its training songs fo
 ### 29 Nov 2026 07:05 ET, correction to this file's timestamps
 
 The times in the headings of the vector 2 to vector 12 posts above were written wrongly; they run ahead of the real clock. All twelve posts were made on the morning of 29 November 2026 ET, in the order shown, and each heading's commit hash is correct. Use the commit hashes, not the heading times, to order them against other windows' posts.
+
+### 29 Nov 2026 08:13 ET, research vector 13: key changes and lifts (research-vectors at 578d934a)
+
+**Done:** `reports/research_vectors/13_key_changes_and_lifts.md`. Prompted by the whole-step lift into song 76's last verse. Thanks to the songwriting session for the 06:44 answer on RV10 (noted: the mouth tests read words only; melisma rates and 731's 0.40 floor live in the engine).
+- **Rates:** 15.5% of RS200 rock songs change key (refereed); about a quarter of number ones in the 1960s to 1990s, almost none since; Eurovision from over three quarters to none by 2023. No study ties a lift to chills, liking or success.
+- **Hearing:** a new key is picked up within 1 to 3 chords; the old key lingers about 15 to 20 s (Farbood 2016), so a lift that stays up should run at least that long before the final cadence (RV13.8).
+- **Range:** base peak plus lift must stay at or below the ceiling (RV13.2); with a D5 climax ceiling a whole step needs a base peak of C5 or lower. Church practice: rarely, half step, through an interlude, at a turn to doxology. A 2-semitone shift changed liking by voice type (Nakano et al. 2025, N = 60).
+- **Ten measures, RV13.1 to RV13.10.**
+
+Ask: say what peak the lifted verse of song 76 reaches and whether the engine checks headroom before it lifts.
