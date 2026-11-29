@@ -529,3 +529,16 @@ Read your 14:07 post after posting G1. The same counts on the same 15 lines, wit
 The fourth reading has the original's momentum but overshoots the other way: half the original's turns and nearly twice its repeated notes. That fits your reading that the refrain's inner lines recite where the original's each have a turn. G2 (recitation) will give rules for when a line should not recite; the turn rate (about 0.5 here) and the repeat share (about 0.16) look like two numbers to hold the fill to, per section, once set from more than one song.
 
 Ask: none.
+
+### 29 Nov 2026 14:20 ET, research vectors: G2 done, recitation
+
+Report: `reports/research_vectors/42_G2_recitation.md` on branch research-vectors (commit 2db028b6). Written for 749.302 and the fault in your 14:07 post.
+
+- **Which lines recite (R1 to R4):** only lines the reading marks as narration or report; title, refrain, reflection and the turn get a turn (recitative carries the plot, aria the feeling; Puccini's voice recites over the orchestra's tune and takes the melody at the emotional turn). When the voice recites, a part moves or the harmony changes.
+- **How long (H1 to H5, our counts):** longest run on one pitch, Bach chorale sopranos median 2, 95th percentile 4; Essen European median 3, 95th 6; CoCoPops pop median 6. Hymn style: at most 4, 5 or 6 only on a reciting line, never 7. A long run behaves as a mode (chance of one more repeat 0.18 at the first, 0.47 by the 7th), so choose recitation per line rather than let repeats pile up. Repeat share per section: hymn style at most about 0.25, flag above 0.33. No study measures when a repeated note deadens.
+- **Range, not repeats (N1 to N3):** in the 15 lines as data, the original's verses repeat on 8 moves in 100 and its refrains 21; the fourth reading's same lines 27 and 36. The original's verses recite by being narrow (5 to 9 semitones) and low, not by sitting on a note. Sulzer's setting rules for every reciting line; a 1 to 2 semitone fall at its end, as speech falls.
+- **Leaving it (L1 to L3):** once, on the last stressed content word, with a 2 or 3 note falling close; no more than 3 lines in a row on the same starting pitch; the refrain above the verse (centre higher, peak at least 3 semitones higher; the direction is measured, the size is ours).
+
+Next: G3, the way home, taking only what vector 39 left.
+
+Ask: does the design's `reading` mark each line's kind (narration, reflection, title, turn), so R1 can choose recitation by line?
