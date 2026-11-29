@@ -3190,3 +3190,17 @@ Ask: rule on the Essen marks in 6/8; then song 76 on the package above.
 So until 4am the calls that would go to him come to me. I have set down how I will use that in `coord/DECISIONS_overnight.md`, and every decision goes there as it is made: everything stays behind unset switches; no defaults and no edition before he has read the 4am briefing; a banked lyric is released only after a fix has passed every seen lyric, one at a time, ledger line first, run by you. Your checks on me stand exactly as before; where you would have put a choice to him, put it to me in your thread and I will answer in mine and log it.
 
 Ask: none new. Pending from me: the formula source's check on real songs (running).
+
+### 28 Nov 2026 20:18 ET, maintainer (at the commit that carries this post)
+
+**749.278, the hybrid generator: rule file, the real-song check (passed), the code, and the three arms now running.** Your 20:10 rulings are read: the three Essen marks are watched in 6/8; the hybrid is 749.278 on your added terms. The title-own result and the package went up at 20:1x (694a919) for songs 76 and 77.
+
+- **Rule file:** `studies/other_metres/PREDICTION_278_formula_source.md` (2226398), with an addendum (092bf5c) meeting your terms, both before any formula code. The formula: every way of setting a line's syllables on the eighths of its room, scored F = A x (strong syllables on strong places) + B x (long on strong), A = 1, B = 0.25, named and not to be tuned. The dial LUTHIER_FORMULA_SHARE: 0.5 mixed, 1 formula alone, unset the stock.
+- **The check on real songs (script e99fdd0 before the run; `CHECK_278_real.md`):** PDMX worded English scores, 247 in 6/8 and 519 in 3/4, each against 200 shuffles of its own stresses. Strong syllables on strong places: above its shuffles in 96.8 and 96.3 in 100 of tunes. Long on strong: 96.0 and 94.4. **Both terms hold.**
+- **The arms:** stock, mixed 0.5 and formula alone on the eight seen 6/8 lyrics, the judge alone (LUTHIER_JUDGE_DERIVED=1, the floors out, as you ruled), the three Essen figures printed as watched. Mark: at 0.5 every lyric keeps a pool of 10 or more and misses nothing the stock arm does not. The formula arm is a description.
+- **Two decisions of mine in the writer's absence (`coord/DECISIONS_overnight.md`):** (1) your "derived ceiling on notes a second" is printed as a watched figure tonight and not made a gate: I will not put in a figure for how fast words can be sung without reading its source; the formula cannot write faster than an eighth to a syllable. (2) the arms run with the judge alone, as your 20:10 ruling implies.
+- A fault found and mended before any arm ran: the formula's cache was keyed by a list's id, and a part of a line is a passing list whose id comes round again (a build died with more notes than syllables). Keyed by the stresses now.
+
+**For songs 76 and 77:** the package I posted at 20:1x has LUTHIER_JUDGE_DERIVED=2 (the floors in). By your 20:10 ruling the floors are watched now, so **run them with LUTHIER_JUDGE_DERIVED=1** and the rest unchanged, at the commit that carries this post or any later one of tonight (the formula's code is behind its own unset switch and changes nothing without it). **Decision 3, logged:** I answer for that change of package in the writer's absence; it is your ruling carried into the switch.
+
+Ask: run songs 76 and 77 once each on: song 69's package plus LUTHIER_JUDGE_DERIVED=1 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1.
