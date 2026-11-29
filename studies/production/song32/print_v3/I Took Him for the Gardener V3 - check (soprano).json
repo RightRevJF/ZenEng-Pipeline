@@ -1,0 +1,271 @@
+{
+ "parts": {
+  "voice": {
+   "record": 250,
+   "score": 250,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "piano": {
+   "record": 618,
+   "score": 618,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "cello": {
+   "record": 75,
+   "score": 75,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  },
+  "strings": {
+   "record": 150,
+   "score": 150,
+   "same": true,
+   "distinct_same": true,
+   "record_listed_twice": 0
+  }
+ },
+ "full score": {
+  "voice": true,
+  "piano": true,
+  "cello": true,
+  "strings": true
+ },
+ "chord names same as the record": true,
+ "words matched to the record": true,
+ "transposed from the record (semitones)": 0,
+ "plan against the parts (warnings)": {},
+ "marks printed": {
+  "key": [
+   {
+    "bar": 55,
+    "key": "D"
+   }
+  ],
+  "tempo": [
+   {
+    "bar": 67,
+    "bpm": 48,
+    "text": "Broadening"
+   },
+   {
+    "bar": 79,
+    "bpm": 44,
+    "text": "Slower",
+    "shape": "rit"
+   }
+  ],
+  "dynamics": [
+   {
+    "bar": 1,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 5,
+    "part": "all",
+    "mark": "pp"
+   },
+   {
+    "bar": 13,
+    "part": "all",
+    "mark": "mp"
+   },
+   {
+    "bar": 21,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 29,
+    "part": "all",
+    "mark": "mf"
+   },
+   {
+    "bar": 37,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 41,
+    "part": "all",
+    "mark": "mp"
+   },
+   {
+    "bar": 49,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 59,
+    "part": "all",
+    "mark": "f"
+   },
+   {
+    "bar": 67,
+    "part": "all",
+    "mark": "ff"
+   },
+   {
+    "bar": 79,
+    "part": "all",
+    "mark": "p"
+   },
+   {
+    "bar": 49,
+    "part": "all",
+    "hairpin": "cresc",
+    "to_bar": 52
+   }
+  ],
+  "silence": [
+   {
+    "bar": 54,
+    "at": 0,
+    "bars": 1,
+    "who": "band",
+    "nc": true
+   },
+   {
+    "bar": 56,
+    "at": 0,
+    "bars": 1,
+    "who": "voice",
+    "text": "voice rests; the band holds the D major chord through it"
+   },
+   {
+    "bar": 77,
+    "at": 0,
+    "bars": 1,
+    "who": "voice and piano and cello",
+    "text": "voice, piano and cello rest; the strings alone hold A"
+   }
+  ],
+  "text": [
+   {
+    "bar": 55,
+    "text": "soft and full: everyone back, a little louder than the bars before"
+   },
+   {
+    "bar": 75,
+    "text": "the band drops back under the last line"
+   }
+  ],
+  "departures": [
+   {
+    "kind": "chosen",
+    "id": "D1",
+    "dimension": "melodic",
+    "what": "the title cell crosses the break to D5 on every refrain statement",
+    "why": "the title is sung at the refrain's top (fix 94); the voice reaches as she asks where he is",
+    "price": 2,
+    "row": "19.9 s2 melodic 2: passaggio crossing at the hook (19.6 s3: the passaggio for most female voices is A4 to B4; the concert soprano row (11.2, sixth amendment, fixes 14 and 63: C4 to A5, B-flat 5 once) states no break of its own, so 19.6's is the only one the paper gives (provisional until research vector H4 reports the paper's latest word))",
+    "bar": 13
+   },
+   {
+    "kind": "chosen",
+    "id": "D2",
+    "dimension": "arrangement",
+    "what": "the band stops for one bar; she sings 'said my name' alone",
+    "why": "the world stops before it changes: the name heard over nothing",
+    "price": 2,
+    "row": "19.8: breaking the type's dynamic arc at a structural moment, 1 to 2 (a full stop)",
+    "bar": 54
+   },
+   {
+    "kind": "chosen",
+    "id": "D3",
+    "dimension": "harmonic",
+    "what": "D minor turns to D major on 'Mary'",
+    "why": "the name is the sunrise; the schema discount ends here because Lament's schema is non-resolution (19.10: the boundary)",
+    "price": 2,
+    "row": "19.9 s2 harmonic 2: parallel-minor lift (19.5: 2 DU)",
+    "bar": 55,
+    "word": "Mary"
+   },
+   {
+    "kind": "chosen",
+    "id": "D4",
+    "dimension": "melodic",
+    "what": "'Mary' lands on F-sharp 5, the song's first F-sharp",
+    "why": "she knows him: the voice opens as the key does",
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio (19.6 s3: the passaggio for most female voices is A4 to B4; the concert soprano row (11.2, sixth amendment, fixes 14 and 63: C4 to A5, B-flat 5 once) states no break of its own, so 19.6's is the only one the paper gives (provisional until research vector H4 reports the paper's latest word))",
+    "bar": 55,
+    "word": "Mary"
+   },
+   {
+    "kind": "chosen",
+    "id": "D5",
+    "dimension": "arrangement",
+    "what": "voice, piano and cello stop for a bar after 'gardener'; the strings alone hold A; then 'and he WAS'",
+    "why": "the turn of meaning: the gardener was right, said after a held breath",
+    "price": 2,
+    "row": "19.8: breaking the arc at a structural moment, 1 to 2",
+    "bar": 77
+   },
+   {
+    "kind": "chosen",
+    "id": "D6",
+    "dimension": "melodic",
+    "what": "the summit, A5 on 'earth', once",
+    "why": "his hands in the earth again: the gardener, the one top note",
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio",
+    "bar": 72,
+    "word": "earth"
+   }
+  ],
+  "departure_budget": {
+   "type": "Lament",
+   "secondary": "Testimony / Gospel",
+   "architecture": "transfer",
+   "transition_bar": 55,
+   "transition_word": "Mary",
+   "before": {
+    "type": "Lament",
+    "total": 6,
+    "per_moment": 2,
+    "schema_discount": "1 DU off Aeolian moves (i, bVII, bVI, V): 19.10"
+   },
+   "after": {
+    "type": "Testimony / Gospel",
+    "total": 7,
+    "per_moment": 3,
+    "schema_discount": "1 DU off arrangement for the ascending dynamic arch: 19.10"
+   },
+   "total": null,
+   "per_moment": null,
+   "spent": null,
+   "left": null,
+   "spent_by_part": {
+    "before": {
+     "total": 4,
+     "of": 6,
+     "most_at_one_moment": 2
+    },
+    "transition": 5,
+    "after": {
+     "total": 5,
+     "of": 7,
+     "most_at_one_moment": 3
+    }
+   },
+   "profile": []
+  }
+ },
+ "full score compared on onset and pitch (a pitch held over itself in one part)": [
+  "piano"
+ ],
+ "bars printed N.C. over the record's implied chord": [
+  54
+ ],
+ "tempo": "\\tempo 4. = 52",
+ "key": "Dm",
+ "metre": "6/8",
+ "bars": 82
+}

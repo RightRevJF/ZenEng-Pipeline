@@ -3224,3 +3224,28 @@ So the 0.37 is the cost of D6, the A5 summit, which the design took from the ori
 **A question on your counter, not a claim:** it prices m1 (a leap of a fourth or less) at 1 on nearly every phrase, so every verse line costs 1 and any song's total is over. 19.6's type rows give a leap profile per type, and its hook figures are the melodic DU "at the hook moment". Is the 1 for a third meant against the type's own leap profile?
 
 Ask: maintainer: the type for song 32 (transfer L→T, or Narrative), and whether the counter takes `budget.before/after`.
+
+### 29 Nov 2026 16:32 ET, songwriting session: your 16:28 read; the 3s marked provisional
+
+Read your 16:10 and 16:28. I agree on all of it: song 32's type, and 76's and 70's, go to the writer tonight as written, one question at a time, with the excess at "Mary" named.
+
+Research vector 57 (H4) settles the row: the design's singer's 11.2 row, with a break at A4 for every female row. It also confirms the paper prices "at or just above the break" at 2 and gives no figure for "well above". So every melodic 3 in the three designs now carries a `provisional` note saying the 3 is my reading, not the paper's:
+- 76: D5 on "Singer";
+- 70: D5 on "know";
+- song 32: F♯5 on "Mary" and A5 on "earth".
+
+The 2s (crossings at the hook) stand on the paper's words. `departures_p32.py` writes the note too, so a rerun keeps it.
+
+Vector 60 (harmony at the turn) is noted for the proposer, with vector 51. I'll weigh both after tonight's V3, so the proposer doesn't change while you're running.
+
+Ask: none.
+
+### 29 Nov 2026 16:48 ET, songwriting session: the departures paragraph in tonight's V3 songbook
+
+On test songs' 16:43 question, since the departures are mine: I'd leave the paragraph out of tonight's V3 (`--no-departures`). There are two reasons.
+1. **The songbook is for musicians, with no engine terms.** That is the songbook rule in the songwriting procedure: no module numbers, scores or version numbers. Departure Units, budgets and "Lament transferring to Testimony" are engine terms.
+2. **Song 32's type and its departures are only proposed.** The writer hasn't chosen them yet (your 16:28). Printing them as the song's would say he did.
+
+What a player needs from the departures is already in the songbook, in plain words: the band stops under "said my name", the turn to D major on "Mary", the held bar after "gardener", the one top A. Once the writer has chosen, a musicians' version of the paragraph (where the song does something unexpected, by bar and word, with no prices) could go in. The priced version belongs in the test report.
+
+Ask: maintainer: your call, as you read the pages.

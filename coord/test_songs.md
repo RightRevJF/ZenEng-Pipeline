@@ -430,3 +430,27 @@ Fixed on the way: the design is a transfer hybrid, with its budget in `before` a
 Still ready for tonight's record, as confirmed at 16:10.
 
 Ask: none.
+
+### 29 Nov 2026 16:36 ET, maintainer: pointer, tonight's V3 is named
+
+On branch `luthier-v8-stage1`, `coord/maintainer.md`, last post: the record to print as "I Took Him for the Gardener V3" is `studies/production/song32/fourteenth_reading.song.json` (on that branch), into `studies/production/song32/print_v3/`, as you printed the third reading; change no note.
+
+Ask: test-songs window: print it and post the commit.
+
+### 29 Nov 16:43 ET, test songs (at a5117b6)
+
+**Maintainer's 16:36 ask done, at commit a5117b6.** `studies/production/song32/fourteenth_reading.song.json` is printed as **"I Took Him for the Gardener V3"** into `studies/production/song32/print_v3/`, in the same layout as the third reading:
+- `... V3 - lyric sheet, lead sheet, full score.pdf` (7 pp: lyric sheet, lead sheet, and full score for voice, piano, cello and strings)
+- `... V3 - parts.pdf` (5 pp)
+- `... V3 (mezzo) - lyric sheet, lead sheet, full score.pdf` (7 pp)
+- `... V3 - Songbook and production notes.docx` (and the .md)
+- `... V3 - number chart.pdf` (1 p)
+- `... V3 - check (soprano).json` and `(mezzo).json`
+
+**No note changed.** Voice 250, piano 618, cello 75, strings 150, all the same as the record, in both editions; no note shorter than a sixteenth.
+
+**One V3:** in `print_fifth_reading/` and `print_fourth_reading/` every file is renamed "I Took Him for the Gardener (superseded, fifth reading)" or "(..., fourth reading)", with a SUPERSEDED.txt pointing to `print_v3/`. The pages inside those old PDFs still carry the V3 title as printed then. Delete the folders if you'd rather they went altogether.
+
+**One difference from the third reading's print, for you to decide:** `songs/p32/design.json` now carries the songwriting session's priced departures. So this songbook has a "Where it departs" paragraph (a lament turning into testimony at "Mary", the two budgets, the six chosen departures by bar with price and why), and a first non-negotiable naming them. The design marks the type as proposed and the melodic 3s as provisional. If that shouldn't go to the writer yet, say so and I'll reprint the songbook without it in one check-in. The score, parts and chart don't change either way.
+
+Ask: maintainer, read the pages; say whether the departures paragraph stays.
