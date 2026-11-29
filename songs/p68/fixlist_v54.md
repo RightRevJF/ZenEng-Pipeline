@@ -421,3 +421,31 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
 - **Check:** seen lyrics (52, 61, 50, 49, 73's words) with pools of 10 or more and no mark worse than form A. Then song 74 ("The One I Let Go", banked unseen 18:49, verse and chorus) on the writer's word.
 - **749.274's span form on the seen lyrics (rule e6bf849c; result 7d67d247): all marks met.** Pools 301, 206, 107, 186, 244 and song 73's words 168 (was 0). Song 73's words still miss "title lines on time" (cause 2). The echo form (b), `LUTHIER_ECHO_ROOM=1` (rule 7c567bc9), is running.
 - **The echo room (cause 2's form (b), rule 7c567bc9, code 9ad181ba, result 7586f8bd): all marks met.** Song 73's words pool 181, the closing line on time 91.5 (was 19.5), no 6/8 mark missed. Songs 52 and 58's words come out equal to the span form's records. **The 6/8 package for fresh lyrics:** song 69's package plus `LUTHIER_JUDGE_DERIVED=2 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1`, at 7586f8bd.
+- **Songs 74 and 75 run once on the 6/8 package at 7586f8bd (ledger 26738b74; ce219fe9): both not passed.** 74: notes a bar 3.23 (floor 3.60), title lines on time 58.5. 75: no build survived.
+
+## 749.275. A sung section named "Turn" is taken for the planner's instrumental turn
+- **Problem:** the planner finds its own turns by name (every part whose name begins "Turn"). Song 75's sung "Turn" became a four-bar solo, eight bars of lines got four, and every build died at verse 5.
+- **Fix (rule 5b8b870c):** turns are found by their kind (solo). No switch: it acts only where nothing builds today.
+- **Check:** song 75's words build with a pool of 10 or more; every other record byte for byte.
+
+## 749.276. In 6/8 a line's pickup is capped at a quarter, 4/4's beat
+- **Problem:** "the one I let go" has three light syllables before its stress. No line may begin more than 12 units before its bar line, and a title's pickup gets room for two syllables at most, so song 74's title lines were on time in 58.5 of 100.
+- **Fix (rule 5b8b870c):** `LUTHIER_PICKUP_BEAT=1`: in 6/8 a line may begin up to one beat (three eighths) early, and a title's pickup gets room for up to three light syllables.
+- **Check:** song 74's title lines on time 75 or more; the seen lyrics keep their pools and marks.
+
+## 749.277. In 6/8 the notes-a-bar floor (3.60) is Essen's lower quartile, a resemblance mark
+- **Problem:** song 74's short lines (5 to 7 syllables) on the plan's least slot (two bars) give 3.23 notes a bar. PDMX's English 6/8 scores run 2.83 to 3.19 (popular) and 3.14 to 3.92 (folk) at their quartiles, so the floor would throw out most English songs in 6/8. The engine can't add notes to short lines except by melismas.
+- **Ruling (28 Nov):** from the next fresh test on, the 6/8 floor becomes a watched figure. The ceiling of 4.33 stays a mark, since it guards against a line too busy to sing at the tempo. Song 74's miss stands as recorded; this changes no past result. The ground is the writer's word at 16:19 (judge by the notes, stop emulating), not song 74's miss.
+- **Forms 1 and 2 on the seen lyrics (rule 5b8b870c; result 183a8a22):** form 1 (turns by kind) works, and song 75's words build. **Form 2 (749.276, a beat's pickup) failed and is out:** no window holds a three-eighth pickup. The causes, as counted, are song 74's title line having on-time windows that nothing makes the draw prefer, and song 75's title line taking a non-title line's rhythm, which 840 kills. **The third form, `LUTHIER_TITLE_OWN=1` (rule 183a8a22, before the code at e9cdb937):** a title line's rhythm is made for the title, and the draw is kept to on-time windows where any pass 840. Running on the eight seen lyrics.
+
+## The writer's word on emulation (28 Nov, 20:02 to 20:06 ET, to the maintainer)
+"Why are you still basing things on folk songs? ... The idea is to use successful songs as a springboard to your own formulas." At 20:05 he asked for a hybrid ("We've come too far to abandon all our work"), and at 20:06 said "Do it".
+- **Ruled 20:10:** in 6/8 the package's three count-marks (notes a bar 3.60 to 4.33, onsets on the beat 0.389, on the first beat 0.211) become watched figures. The derived judge and today's forms decide. This supersedes 749.277's keeping the ceiling and 749.271 form A's floors as gates. A derived ceiling on singability goes with 749.278.
+
+## 749.278. A second source of rhythms made by formula, beside the stock drawn from songs (the hybrid)
+- **Form (the maintainer's 20:07 post; the writer's "Do it"):** a line's candidate rhythms come both from the stock (the windows counted in songs) and from a formula: the metre's strong and weak places (a place weighted by the pulses through it, as J3), the lyric's stresses on strong places, the breath and the slot. A dial sets how much of a line's offer comes from each, starting at a half. Both go to the same judge. Behind a switch, unset by default.
+- **Held to:** 749.271's four terms (every range from a derivation written out, with summary-read figures checked or derived again; the real-song check fixed before any build; seen lyrics first; fresh lyrics on the writer's word). Plus:
+  1. the dial's value and every setting are named in the rule file and not tuned after any result;
+  2. the formula's offer is checked on real songs first (do real 6/8 and 3/4 lines fall inside what the formula can make?), and it is recorded as wrong, not widened, if most don't;
+  3. three arms on the seen lyrics, stock alone, formula alone and mixed, with the marks fixed before;
+  4. a derived ceiling on singability (notes a second the voice can carry) in place of the count ceiling.

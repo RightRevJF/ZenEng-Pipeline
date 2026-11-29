@@ -1,0 +1,36 @@
+{
+ "6/8": {
+  "tunes": 247,
+  "strong_syllables_on_strong_places": {
+   "above_its_shuffles_in_100": 96.8,
+   "holds": true,
+   "real_median": 0.887,
+   "shuffled_median": 0.433
+  },
+  "long_on_strong": {
+   "above_its_shuffles_in_100": 96.0,
+   "holds": true,
+   "real_median": 0.297,
+   "shuffled_median": -0.095
+  },
+  "stressed_share_median": 0.473
+ },
+ "3/4": {
+  "tunes": 519,
+  "strong_syllables_on_strong_places": {
+   "above_its_shuffles_in_100": 96.3,
+   "holds": true,
+   "real_median": 0.764,
+   "shuffled_median": 0.386
+  },
+  "long_on_strong": {
+   "above_its_shuffles_in_100": 94.4,
+   "holds": true,
+   "real_median": 0.304,
+   "shuffled_median": -0.161
+  },
+  "stressed_share_median": 0.466
+ },
+ "strong_syllables_on_strong_places holds in both metres": true,
+ "long_on_strong holds in both metres": true
+}

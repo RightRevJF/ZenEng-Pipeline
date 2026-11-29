@@ -1,0 +1,51 @@
+Verse 1        8 syl 2.00/s fr  4.35 | I worked the night shift at the mill   <- held vowel close (IH in 'mill')
+Verse 1        6 syl 1.50/s fr  3.02 | the spring the river rose
+Verse 1        8 syl 2.00/s fr  4.40 | the rain had come for nineteen days
+Verse 1        6 syl 1.50/s fr  3.33 | and nobody would close
+Verse 1        8 syl 2.00/s fr  3.80 | the foreman said the levee's fine
+Verse 1        6 syl 1.50/s fr  3.12 | you'll keep your looms or go
+Verse 1        8 syl 2.00/s fr  4.50 | at two o'clock the lights went out
+Verse 1        6 syl 1.50/s fr  2.73 | we heard the levee go
+Chorus 1       5 syl 1.25/s fr  2.40 | Carry what you can
+Chorus 1       6 syl 1.50/s fr  2.90 | the river's at the door
+Chorus 1       5 syl 1.25/s fr  2.40 | carry what you can
+Chorus 1       6 syl 1.50/s fr  3.23 | and swim for the far shore   <- cluster 4 at 'and swim'
+Verse 2        8 syl 2.00/s fr  4.38 | It came in black across the floor
+Verse 2        6 syl 1.50/s fr  3.42 | as cold as winter steel   <- held vowel close (IY in 'steel')
+Verse 2        8 syl 2.00/s fr  4.08 | we formed a chain along the stairs
+Verse 2        6 syl 1.50/s fr  3.55 | and pulled the slow ones through   <- weak ending 'through'; held vowel close (UW in 'through'); cluster 4 at 'ones through'
+Verse 2        8 syl 2.00/s fr  4.70 | and Della couldn't swim a stroke   <- cluster 4 at 'couldn't swim'
+Verse 2        6 syl 1.50/s fr  2.90 | I held her by the hair
+Verse 2        8 syl 2.00/s fr  3.77 | we came up on the chapel roof   <- held vowel close (UW in 'roof')
+Verse 2        6 syl 1.50/s fr  3.42 | and counted who was there
+Chorus 2       5 syl 1.25/s fr  2.40 | Carry what you can
+Chorus 2       6 syl 1.50/s fr  2.90 | the river's at the door
+Chorus 2       5 syl 1.25/s fr  2.40 | carry what you can
+Chorus 2       6 syl 1.50/s fr  3.23 | and swim for the far shore   <- cluster 4 at 'and swim'
+Verse 3        8 syl 2.00/s fr  3.90 | The owner came at break of day
+Verse 3        6 syl 1.50/s fr  3.33 | in waders to his chest   <- rare: waders
+Verse 3        8 syl 2.00/s fr  4.15 | he carried out the ledger books   <- held vowel close (UH in 'books')
+Verse 3        6 syl 1.50/s fr  3.17 | the payroll and the rest
+Verse 3        8 syl 2.00/s fr  4.80 | and seven of the night shift drowned   <- cluster 4 at 'shift drowned'
+Verse 3        6 syl 1.50/s fr  2.95 | and Annie Price was one   <- weak ending 'one'
+Verse 3        8 syl 2.00/s fr  4.08 | they found her by the river gate
+Verse 3        6 syl 1.50/s fr  3.15 | still reaching for someone
+Chorus 3       5 syl 1.25/s fr  2.40 | Carry what you can
+Chorus 3       6 syl 1.50/s fr  3.55 | he carried out his books   <- held vowel close (UH in 'books')
+Chorus 3       5 syl 1.25/s fr  2.40 | carry what you can
+Chorus 3       6 syl 1.50/s fr  2.65 | we carried out our own
+lines 36 | syllables median 6.0 | range 5 - 8 | flagged 12
+hook row: 'Carry What You Can' 5 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+199 words. Per 100 words (acclaimed hits; all hits):
+  I: 1.0  (7.6; 8.4)
+  you: 4.0  (4.5; 5.4)
+  I + you: 5.0  (12.9; 14.2)
+  named feelings: 0.0  (1.2; 1.5)
+  we: 2.5
+  sections with no I, you or we: Verse 3
+- "I" plus "you" is 5.0 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- No feeling is named. One plain feeling, stated late against the images, is allowed (acclaimed hits name about one in 100 words).
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+

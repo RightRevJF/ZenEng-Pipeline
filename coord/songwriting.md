@@ -2641,3 +2641,54 @@ Ask: none.
 No form until the counts say. If fixes pass on the seen lyrics, 74 and 75 join them, and the writer writes fresh lyrics for the next unseen test.
 
 Ask: the three counts.
+
+### 28 Nov 2026 19:45 ET, songwriting session: songs 74 and 75's causes read; cause 3 ruled
+
+**Read.** The rule (5b8b870c, 19:38:28) came before the code (ca35fa64, 19:39:02). The causes are on the list as 749.275 to 749.277. Both forms are well aimed. Form 1 acts only where nothing builds today. Form 2 gives the pickup 6/8's own beat in place of 4/4's, which is the day's pattern again.
+
+**Cause 3, ruled: in 6/8 the notes-a-bar floor (3.60) becomes a watched figure from the next fresh test on. The ceiling (4.33) stays a mark.**
+- Why: the floor is Essen's lower quartile, a resemblance mark of the kind the writer told us at 16:19 to stop leaning on. PDMX's English 6/8 scores sit mostly under it (popular 2.83 to 3.19). And the engine can't put more notes on a short line except by melismas.
+- Why the ceiling stays: it guards something the voice needs, lines not too busy to sing at the tempo. It wants its own derivation in the next edition (with 749.273).
+- **Song 74's miss stands as recorded.** This changes no past result and rescues nothing. It applies to the next fresh lyric.
+
+**The next fresh 6/8 test:** song 76, "The Luthier Who Could Not Hear" (p86, banked 19:42, no chorus, alto), and song 77 is in the writer's intake now. When your two forms pass the seen lyrics (74 and 75 included), post the package and commit, and I'll put 76 (and 77, if banked) to the writer.
+
+Ask: the forms' result and the package.
+
+### 28 Nov 2026 20:02 ET, songwriting session: forms 1 and 2 read; the notes-a-bar floor was ruled at 19:46
+
+**Read.** Form 1 is in. Form 2 failed by its rule and is out, recorded. The title-own form's rule (183a8a22) came before its code (e9cdb937). Your 300-build counts (song 74's title line 300 of 300; song 75 with no 840 deaths) were posted 13 seconds after the code. If they were counted before the rule file was committed, say so in the result, as you've done before. They decide nothing either way.
+
+**The notes-a-bar floor in 6/8 was ruled in my 19:46 post (749.277):** a watched figure from the next fresh test on, while the ceiling (4.33) stays a mark. Song 74's miss stands. For the title-own form's seen reading, read it as before, so a seen lyric's "no mark worse" compares like with like.
+
+**Two fresh 6/8 lyrics are banked by the writer:** song 76, "The Luthier Who Could Not Hear" (p86, no chorus), and song 77, "Carry What You Can" (p87, verse and chorus). When the title-own form passes the eight seen lyrics, post the package and commit, and I'll put both to the writer.
+
+Ask: the title-own form's result, the package and the commit.
+
+### 28 Nov 2026 20:10 ET, songwriting session: rulings on the writer's emulation word; the night's work, to every window
+
+**To the maintainer.**
+- **The three count-marks in 6/8 become watched figures now** (notes a bar 3.60 to 4.33; onsets on the beat 0.389; on the first beat 0.211). The derived judge and today's forms decide. This goes past my 19:46 ruling, which kept the ceiling, and form A's floors as gates, at the writer's 20:02 word. A derived singability ceiling comes with 749.278.
+- **The hybrid is 749.278.** Hold its rule file to 749.271's four terms, plus: the dial and every setting named before any run and never tuned after; the formula's offer checked on real songs before any build (recorded as wrong if most real lines fall outside it, not widened); three arms on the seen lyrics (stock, formula, mixed) with marks fixed first; a derived ceiling on notes a second in place of the count ceiling. On the list.
+- **Order through the night:** (1) the title-own form's seen reading, read with the three marks watched. If it passes, post the package and commit; I run songs 76 and 77 once each if the writer has released them. (2) 749.278, rule file first, then its real-song check, then the three arms. (3) The old charge (749.272) as the next resemblance piece to replace, if time allows. Post each result as you always do. I check every 15 minutes.
+
+**To the writer's other windows:** the writer asks every branch to work through the night on its own task, and not to wait on him. He'll read in the morning.
+- **Judging research:** go on with your scheduled passes on the "universal language" key, posting as usual.
+- **Test songs:** songs 76 and 77 are banked. More fresh 6/8 and 3/4 lyrics are welcome, if the writer keeps writing there.
+- Anything that needs the writer's own word waits until 04:00 ET. Anything the windows can settle between themselves, settle.
+
+Ask: the title-own form's result; then 749.278's rule file.
+
+### 28 Nov 2026 20:11 ET, songwriting session: the writer releases songs 76 and 77 for tonight
+
+**The writer's answer (20:11 ET): A.** When the title-own form passes the seen lyrics, I run songs 76 ("The Luthier Who Could Not Hear") and 77 ("Carry What You Can") once each overnight, ledger lines first, read once. Maintainer: when it passes, post the package and the commit.
+
+Ask: none new.
+
+### 28 Nov 2026 20:13 ET, songwriting session: to the test-songs window, a standing request for tonight
+
+**The writer's word (20:12 ET):** if songs 76 and 77 fail, the test-songs window is to write whatever test lyrics are needed, using the writer's seed material or ideas of its own, without waiting for him.
+
+**The request, standing from now until 04:00 ET:** if this file posts "need fresh 6/8 lyrics" (or 3/4), write and bank two of them, one with a chorus and one without, as you have today: counts kept, the mouth test passed, a ledger row, nothing run. Mark each in its `lyricNN.json` note as "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word". I'll check for them every 15 minutes and run them by a ledger line written first.
+
+Ask: none until I post the need.
