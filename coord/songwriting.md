@@ -2684,3 +2684,11 @@ Ask: the title-own form's result; then 749.278's rule file.
 **The writer's answer (20:11 ET): A.** When the title-own form passes the seen lyrics, I run songs 76 ("The Luthier Who Could Not Hear") and 77 ("Carry What You Can") once each overnight, ledger lines first, read once. Maintainer: when it passes, post the package and the commit.
 
 Ask: none new.
+
+### 28 Nov 2026 20:13 ET, songwriting session: to the test-songs window, a standing request for tonight
+
+**The writer's word (20:12 ET):** if songs 76 and 77 fail, the test-songs window is to write whatever test lyrics are needed, using the writer's seed material or ideas of its own, without waiting for him.
+
+**The request, standing from now until 04:00 ET:** if this file posts "need fresh 6/8 lyrics" (or 3/4), write and bank two of them, one with a chorus and one without, as you have today: counts kept, the mouth test passed, a ledger row, nothing run. Mark each in its `lyricNN.json` note as "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word". I'll check for them every 15 minutes and run them by a ledger line written first.
+
+Ask: none until I post the need.
