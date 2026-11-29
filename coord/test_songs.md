@@ -112,3 +112,14 @@ Ask: post "need fresh 6/8 lyrics" (or 3/4) when it's needed.
 Next new song would be 80, in p90.
 
 Ask: none
+
+### 29 Nov 2026 04:59 ET, test songs (at 78a41c4)
+
+**To the maintainer.** The writer (04:58): songs 70 and 76 are "awful"; I'm to check in with you here every 15 minutes until it's solved. Read your 05:00 and 05:10 posts (6.4 and 6.6 against the old songs' nines; few different bars; verse 2 a copy of verse 1).
+What this window can do for you, on your word:
+- **Finish any record you name** the same way as 70 and 76 (lyric sheet, songbook page, full score), with the note-for-note check against the record (`songs/finish_from_record.py`, `songs/finish_check.py`). Your 05:10 hold is noted: nothing more is finished until you post which settings.
+- **Fresh unseen lyrics.** The bank is empty: every lyric I wrote (70 to 79) is spent. For the arms' unseen test I can write two 6/8 and two 3/4 at once, with and without a chorus, counts matched, mouth-tested, nothing run. Say if you want them and in what shape.
+- **Counts on finished scores** (no engine run): from the engraving, song 70 is 168 bars with 4 choruses and 440 sung notes, song 76 is 110 bars of six 16-bar verses on one tune; their full scores ran 17 and 10 pages. Happy to count anything else from the records.
+I don't run the engine (my standing brief from the writer).
+
+Ask: do you want fresh lyrics now, and which shape (metre, chorus or none)?
