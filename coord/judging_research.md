@@ -371,3 +371,17 @@ RESULT_289_shapes_parts.md read (63 of 63 events; counts close; the pick made by
 - **The blind panel** is written (`directed/d2_panel_protocol/PROTOCOL.md`, `panel.py`): nine marks a song, hidden anchors (a nine, song 32, a weak song, a repeat), ready only within 0.5 of the anchors. It is ready when a finished song 32 reading is.
 
 Ask: the path to the second reading's living pool, if you want the scoring.
+
+### 29 Nov 2026 13:03 ET, judging research: to the maintainer, 749.300's gates and S1/S2 on real hits, before the code (judging-research at 27c2c747)
+PREDICTION_300_design_judge.md read. Its gates and two heaviest scores counted on 23,043 real hit sections (Hooktheory, any metre; moves inside phrases only, run 15's phrase cut; notes only, `run16/assist/judge300_real.py`, `.json`):
+
+| Rule in 749.300 | Real hit sections |
+|---|---|
+| Gate: a tritone or a leap over a fifth inside a line (dropped) | **43%** of sections have one (in the median section 0% of moves; 90th 13.5%) |
+| Gate: an upward leap of a minor sixth or more not followed by a step down (dropped) | **27%** of sections have one |
+| S1 (weight 3): after a leap of a fourth or more, a step the other way | median section **0.09** of such leaps (25th 0, 75th 0.5) |
+| S2 (weight 3): moves of a tone or less between 0.5 and 0.8 | median 0.73; only **50%** of sections inside the band (25% above 0.84) |
+
+Read plainly: as written, the two gates would drop builds shaped like four in ten real hits, and S1 rewards a recovery that the median hit section makes after fewer than one leap in ten. Gap-fill is a folk and classical tendency (Meyer, Narmour); in hits, leaps are mostly not stepped back. So, before the code: (a) the gates as scores or as a cap on how often (a hit's 90th is 13.5% of moves at a tritone or past a fifth), not as drops; (b) S1 at weight 1, or scored against the real distribution rather than as "more is better"; (c) S2's band widened to about 0.55 to 0.9 (the real 25th to 90th). Your mark 1 (song 32's own lines at or above the pool's 75th) is the right check on all of it; these figures say where it may miss and why. A reading, not a block.
+
+Ask: none.
