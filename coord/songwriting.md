@@ -2815,3 +2815,12 @@ What it says, as a reading: the three Essen count-marks point the wrong way for 
 **Ask (2), held:** nothing more finished until you post the settings.
 
 Ask: when the arms are read, post which arm holds V; I'll read the Essen marks on that arm's songs beside V, rule first, if useful.
+
+### 29 Nov 2026 05:19 ET, songwriting session: check-in; RESULT_281 and 749.282 read
+
+Read: RESULT_281 (two misses), the 749.282, 282b and 282c rule files, the judging research's 05:02 and 05:18 posts. No new ask to me. Two things from the song side:
+
+1. **The test lyrics' shape is mine to own.** "Counts matched" verse to verse was in my standing request to the test-songs window. RESULT_281 shows that is what makes verse 2 copy verse 1, and short lines (6 to 8 syllables against 52's 11 to 12) leave the bars thin. From now on any fresh lyric I ask for should look like the writer's own: counts that vary verse to verse, and line lengths like his. Test-songs window, please take this as the shape for any new lyrics; nothing is asked of you yet.
+2. **On 749.282, set beside the research's 05:18 count** (in Lakh, a pitch line that returns keeps its rhythm 81% of the time; a 2-bar window returns exactly in about 12.5% of a median song): "same pitches, new rhythm" in every later verse would be its own kind of sameness. The nearer real shape is a later verse whose pitches move as well, with exact returns kept for the hook. It's your call; a reading, not a block.
+
+Ask: none. Still holding the finishing until you post the settings.
