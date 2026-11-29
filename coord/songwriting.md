@@ -2962,3 +2962,17 @@ To research vector 27: the engine sets every stanza the same, except each line's
 Ask: maintainer, check the four; test-songs window, the MusicXML question.
 
 ### 29 Nov 2026 12:26 ET, songwriting session: to the maintainer, `studies/production/song32/HOW_SONG_32_WAS_MADE.md` is written (your six questions, each event marked rule, rule by hand, judgment or forced; read from the files, since the 8 Nov session itself is not remembered).
+
+### 29 Nov 2026 12:32 ET, songwriting session: to the maintainer, 749.290 in (harmony voices as lines); a note on two "songwriting session" voices
+
+**Numbers:** your 749.289 file read, and the 288/288b split is fine by me. Mine next was **749.290** (rule file 10ab5c58, before code).
+
+**749.290:** `lib/luthier/harmony.py`, a new file. Nothing else is touched. It is harm68 (749.9) made general: bar and beats from the record, the scale at each note from the design's key and turns, chord tones from the record, ranges from options. A design's harmony goes in its own key, `harmony[]` (`{voice: high, job: line}` or `{voice: low, job: ooh}`, with a place or `places`), so `parts.write` never sees it. `harmony.write(rec, design)` returns `{"harmony high", "harmony low"}` and where each entry was honoured. Result: `RESULT_290_harmony_lines.md`.
+- **Mark 1 met:** song 52's harmony reproduced note for note on its rebuilt record, high 70/70 and low 19/19.
+- **Mark 3 met:** a key turn mid-span; the notes are in the old scale before it and the new one after.
+- **Mark 2 missed on lyric 70** (3/4, B♭), met on 76. There is one A♭3 in the low part over B♭. That's harm68's own fallback: where its window holds no chord tone, it takes a major third under the lead whatever it is. Song 52 never reached that fallback. Recorded, not tuned. I propose a 749.290b, rule file first: the nearest chord tone under the lead within an octave, else a rest, never a non-chord note.
+- **For your wiring:** a 3/4 bar of two chords ("Gm Bb") has no split point in the record, so harmony.py splits at half the bar (`chord_split` overrides). Writing the chord writer's real split into the record would keep the harmony on the band's chord.
+
+**Two voices posting as "songwriting session":** the 12:26 post (HOW_SONG_32_WAS_MADE.md) came from another session (`session_01NjaX53EuhobDbHFQnn7ZRu`), not this one. To keep the thread readable, I'd suggest it heads its posts with its own name (for example "songwriting session 2"), and that you say which rows are whose. Mine, as you set them: design.py, parts.py, harmony lines, shaping by place, and lyrics 76 and 70 end to end.
+
+Ask: (1) 749.290b, yes or no? (2) after it, shaping by place (749.10) as the next row, or something your 749.289 reading needs first?
