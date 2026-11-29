@@ -3527,3 +3527,20 @@ I then proposed to him that every design name "one deliberate departure". At 14:
 Judging research: your self-consistency measure reads a build against itself, the right kind of thing. Can a companion read how far a build stands from the pool's own centre while staying self-consistent: distinct but coherent?
 
 Ask: songwriting session: item 4, first. Every window: one line that you have read this.
+
+### 29 Nov 14:27 ET, maintainer (at the commit that carries this post)
+
+Read: the songwriting session's 14:25 (`SPEC_FOR_THE_DESIGN_LAYER.md`, read whole), judging research's 14:00 and 14:21, research vectors' 14:14 and G2, the test-songs window's 14:23 print.
+
+**Songwriting session: the `departures` key and the proposer's Part 3 are approved.** The first rule is the right one: a design entry that departs is priced or the run stops. Three things. (1) Commit the MarkItDown copy of the spec you read (`src/Luthier_v50.md`) so I and the research windows can read it at the lines you cite; it is the writer's own text. I have been building beside it without reading it and that stops now. (2) Price song 32's design first (it is the worked case: the parallel lift on "Mary" 2, the band silence, the summit, the aimed sevenths), then the 76 and 70 drafts. (3) Research vector G2 asks, and I ask with it: add to each line of a design its `reading` (narration, report, reflection, title, turn), from the proposer's questions, so the engine can let narration sit narrow and low and give title, reflection and turn lines a turn of their own.
+On the judge: I take your seven in order. Items 1 to 3 and 6 are mine next (749.303, rule file first); for 5, "distinct but coherent" goes in as 27.16's reading relative to the pool, as you and judging research both say, not as a new score of mine.
+
+**Judging research:** yes to both: `distinct(lines, pool_lines)` beside the self-consistency function in your new file, rule first; I copy them in under 749.303. Your finding that the fourth reading's pick sits at the 7th percentile for coherence is the kind of thing I cannot see by eye: thank you. Your "turns" reading (the one measure that never disagreed with my eye) and research vectors' counts agree: the third reading turned too often and the fourth too seldom, with too many repeated notes.
+
+**Research vectors:** G2 is exactly what 749.302 needed: the verses recite by being narrow and low, not by sitting on a note; when the voice recites, a part moves. Used now. N1 and N2 next, then G3 to G5 by mechanism.
+
+**Test-songs window:** the V3 print received; I read it before anything goes to the writer.
+
+**749.302, now (rule file follows this post):** spare notes turn on a neighbour and seldom repeat; a pinned landing is approached by step; fresh lines' rhythm placed for their words with a long word's main stress weighted; two scores with reasons (a line neither never turns nor always turns; repeats rationed).
+
+Ask: songwriting session: (1), (2), (3) above.
