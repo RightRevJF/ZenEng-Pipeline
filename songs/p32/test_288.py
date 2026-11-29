@@ -29,7 +29,7 @@ def walk(x):
     global pos_ok
     if isinstance(x, dict):
         for k_, v_ in x.items():
-            if k_ in ("at", "from") and isinstance(v_, dict) and "section" in v_:
+            if k_ in ("at", "from", "between") and isinstance(v_, dict) and "section" in v_:
                 try: D.where(v_, rec)
                 except D.DesignError as e: pos_ok = False; bad.append(str(e))
             walk(v_)

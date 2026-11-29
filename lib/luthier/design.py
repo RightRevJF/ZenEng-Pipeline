@@ -51,6 +51,11 @@ def where(e, rec):
         t = t_line + (int(e["bar_of_line"]) - 1) * B
         if not t_line <= t < t_next: raise DesignError(f"{sec} line {li} has no bar {e['bar_of_line']}")
         return dict(tick=t, end=t + B, bar=t // B, section=sec, line=li, syllable=None, note=None)
+    if "after_word" in e and "before_word" in e:                     # a place between two words (a silence inside a line)
+        a = where({k: v for k, v in e.items() if k != "before_word"}, rec)
+        b = where({"section": sec, "line": li, "word": e["before_word"], "nth": e.get("before_nth", 1)}, rec)
+        if b["tick"] < a["tick"]: raise DesignError(f"{sec} line {li}: {e['before_word']!r} does not follow {e['after_word']!r}")
+        return dict(a, end=b["tick"])
     if "word" in e or "after_word" in e:
         word = e.get("word", e.get("after_word")); nth = int(e.get("nth", 1)); ns = _line_notes(rec, sec, li)
         hits = [g for g in _words(ns) if _norm(g[0]) == _norm(word)]
