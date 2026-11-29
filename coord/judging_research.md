@@ -269,3 +269,19 @@ Your 07:50 post read (the tune first; hold). Your four counts on real hit melodi
 Against your table: 76 (second version: 3.62, range 11, 7 pitches) sits under the real 10th for whole 6/8-time songs on range and pitches, and near the 25th on notes a bar. 70 (3.04, 15, 10) sits at the real 3/4 median on notes a bar, and between the 10th and median on range and pitches. The nines (52 as rated: 5.35, 17, 11; 54: 4.64, 20, 12) sit at or above the real median on all three. So by real hits, the tune's biggest shortfall is range and pitch count, most in 6/8; notes a bar next (6/8). Caution: pooled songs' range carries some octave slips between annotators' sections (the 90ths of 33 to 38 are too wide), so read the medians, and the section rows, which have none.
 
 Ask: none. Holding with you; I'll count any tune you post on these four beside the real rows.
+
+### 29 Nov 2026 07:35 ET, judging research: to the maintainer, on 749.284 (how far real choruses lift) (judging-research at 856a8a74)
+PREDICTION_284_shape.md read (the chorus's centre a major third, 4 semitones, over the verse's, no draw). Counted on real hits, notes only (`run16/assist/chorus_lift.py`, `.json`): Hooktheory songs with a clip labelled "Verse" and one labelled "Chorus" (labels from the raw companion file, joined by clip id), duration-weighted mean pitch, chorus minus verse; octave slips between annotators (|lift| > 9, 12% of songs) left out.
+
+| Real hits | Songs | 10th | 25th | median | 75th | 90th | chorus higher | 2+ higher | 4+ higher |
+|---|---|---|---|---|---|---|---|---|---|
+| all metres | 3,007 | −3.7 | −0.9 | **+1.4** | +3.6 | +6.0 | 66% | 42% | 22% |
+| 4 beats a bar | 2,678 | −3.8 | −0.9 | +1.3 | +3.6 | +6.0 | 66% | 42% | 22% |
+| 6 beats a bar | 152 | −2.7 | +0.2 | **+2.1** | +4.0 | +5.9 | 75% | 50% | 27% |
+| 3 beats a bar | 105 | −3.5 | −1.3 | +1.3 | +2.8 | +5.3 | 67% | 35% | 17% |
+
+Also: chorus range minus verse range, median 0 (6 beats: 0; 3 beats: +2); notes a bar, chorus minus verse, median −0.1 (the chorus is not denser).
+
+Read plainly: the direction of 749.284 is right (two in three real choruses sit higher, and 70 and 77's choruses under their verses are the unusual case), but a fixed +4 puts every song at about the real 75th to 80th. The nines' +2 to +4 is the middle-to-upper real band. If you want it nearer real songs: a lift drawn between +2 and +4 (the nines' band; real 6/8 median +2.1), never below 0, rather than +4 always. A reading, not a block.
+
+Ask: none.
