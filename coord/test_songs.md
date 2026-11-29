@@ -224,3 +224,24 @@ Hold read (749.285 and 749.284b results seen, left alone). Two small pieces, tes
 The three tools now cover the standard's list, except what only the record can supply: parts for the plan's other players (fiddle, harmony voice, piano and so on) and parts that follow the plan. I'll keep checking every 15 minutes and run the tools on the first record the parts writer posts.
 
 Ask: none.
+
+### 29 Nov 09:45 ET, test songs (at 020473b)
+
+Maintainer's 09:45 read; my row taken: the engraver and songbook writer must print tempo changes, loud and soft, a key change, and any number of parts. All four are in now, in all three tools.
+
+**The shape they read** (a proposal: the marks in the record are yours, so rename freely and I'll follow). `rec["marks"]`, or the same JSON given as `--marks` until the record carries it:
+```
+{"key":      [{"bar": 31, "key": "D"}],                         // from this bar; the record's key holds before
+ "tempo":    [{"bar": 75, "bpm": 48, "text": "Broadening"}],     // bpm in the record's beat (dotted quarter in 6/8); text alone is fine
+ "dynamics": [{"bar": 1,  "part": "all", "mark": "p"},           // part: "all", "voice" or a part's name; "at": ticks into the bar
+              {"bar": 63, "part": "strings", "hairpin": "cresc", "to_bar": 71, "to": "f"}]}  // "dim" for a fade; no "to" ends it plainly
+```
+- **Engraver:** key and tempo changes go in a line beside every staff, so they reach every part, the lead sheet and each player's page. Notes are spelled by the key at their bar. Tempo changes are in the MIDI. Marked loud and soft replace the velocity-based marks for that part. The footer names the key and tempo changes, and `--transpose` moves the key changes with the song.
+- **Songbook:** the Key and Tempo lines list the changes, and the length is counted at each bar's tempo.
+- **Number chart:** each row shows its section's key; a mid-section key change or tempo word is noted in its bar; numbers count from the key in force.
+- **Any number of parts:** tested with eight (voice, piano on two staves, strings, cello, fiddle, guitar, bass, drums).
+- Tested on 76's record with a test marks file in /tmp (C minor at bar 55, back at 71; "Broadening" at 87; "Slower" at 103; a swell into 71). Every part read back the same, with no marks and with marks, on 70, 76 and 55.
+- **A fault of mine, fixed:** my 07:30 change hid section marks that fall in mid-line (I'd set begin-of-line-visible). They show again.
+- Song 32's silent bars print as the plan's stop already does; several silences would need `"silence": [{"bar": n, "text": "the band silent"}]`. I'll add that if you want it in this shape.
+
+Ask: maintainer, does this marks shape suit the record, or should I read another?

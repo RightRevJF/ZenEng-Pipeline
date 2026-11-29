@@ -34,8 +34,11 @@ ap.add_argument("--style", default="", help="the style line printed top left, e.
 ap.add_argument("--transpose", type=int, default=0,
                 help="a voice edition: move the whole song by N semitones (e.g. -3 for a lower edition a minor third down); "
                      "every note is still checked against the record, moved by N")
+ap.add_argument("--marks", help="marks.json: the song's marks if the record has none yet (key changes, tempo changes, "
+                "loud and soft); the same shape as the record's 'marks'")
 A = ap.parse_args()
 R = json.load(open(A.record))
+if A.marks: R["marks"] = json.load(open(A.marks))
 _SH = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def _pc(r): return (_SH[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:]]) % 12
 _KEYS_MAJ = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"]
@@ -56,6 +59,9 @@ def transpose_record(R, n, extra_parts=None):
         return root(m.group(1)) + m.group(2) + ("/" + root(m.group(3)) if m.group(3) else "")
     R["chords"] = {k: [" ".join(mv(t) for t in c.split()) for c in v] for k, v in R["chords"].items()}
     for nt in R["melody"]["notes"]: nt["midi"] += n
+    for km in R.get("marks", {}).get("key", []):
+        mi2 = km["key"].endswith("m") and len(km["key"]) > 1; r2 = km["key"][:-1] if mi2 else km["key"]
+        km["key"] = (_KEYS_MIN if mi2 else _KEYS_MAJ)[(_pc(r2) + n) % 12] + ("m" if mi2 else "")
     for k, evs in list(R["parts"].items()) + list((extra_parts or {}).items()):
         if k == "drums": continue
         for e in evs: e["p"] = [p + n for p in e["p"]]
@@ -86,9 +92,23 @@ def lyroot(r):
     if acc == "b": return base + ("s" if base in "ea" else "es")
     if acc == "#": return base + "is"
     return base
-def pitch(m):
+MARKS = R.get("marks") or {}
+def _names_for(key):
+    mi = key.endswith("m") and len(key) > 1; kr = key[:-1] if mi else key
+    fl = kr in {"F", "Bb", "Eb", "Ab", "Db", "Gb", "Cb"} or (mi and kr in {"D", "G", "C", "F", "Bb", "Eb"})
+    return (["c", "des", "d", "ees", "e", "f", "ges", "g", "aes", "a", "bes", "b"] if fl
+            else ["c", "cis", "d", "dis" if kr in {"E", "B", "F#", "C#"} or (mi and kr in {"C#", "G#", "D#"}) else "ees",
+                  "e", "f", "fis", "g", "gis", "a", "ais" if kr in {"B", "F#", "C#"} or (mi and kr in {"G#", "D#"}) else "bes", "b"])
+KEY_AT = [(0, KEYNAME)] + sorted((int(k["bar"]) - 1, k["key"]) for k in MARKS.get("key", []))
+def key_at(on):
+    k = KEY_AT[0][1]
+    for b, kk in KEY_AT:
+        if on // BAR >= b: k = kk
+    return k
+def pitch(m, on=0):
     o = m // 12 - 4
-    return NAMES[m % 12] + ("'" * o if o > 0 else "," * (-o))
+    nm_ = (_names_for(key_at(on)) if len(KEY_AT) > 1 else NAMES)
+    return nm_[m % 12] + ("'" * o if o > 0 else "," * (-o))
 
 # ------------------------------------------------------------------ durations
 STD = {48: "1", 36: "2.", 24: "2", 18: "4.", 12: "4", 9: "8.", 6: "8", 3: "16"}
@@ -139,8 +159,8 @@ def write_voice(groups, kind, rest="r", dyn=None):
     """One voice (no overlaps): LilyPond text with bar checks. kind 'pitched' or 'drum'. dyn: {onset: '\\mf'}."""
     toks, pos = [], 0
     dyn = dyn or {}
-    def nt(ps):
-        names = [DRUM[p] if kind == "drum" else pitch(p) for p in ps]
+    def nt(ps, on=0):
+        names = [DRUM[p] if kind == "drum" else pitch(p, on) for p in ps]
         return names[0] if len(names) == 1 else "<" + " ".join(names) + ">"
     def bar(p_): return " |" if p_ % BAR == 0 else ""
     def gap(frm, to):
@@ -162,11 +182,11 @@ def write_voice(groups, kind, rest="r", dyn=None):
         d = dyn.get(on, "")
         if dur % 3 or (on % 3):
             assert (on % BAR) + dur <= BAR, f"an off-grid note across a bar line at {on}"
-            toks.append(nt(ps) + frac_token(dur) + d + bar(on + dur))
+            toks.append(nt(ps, on) + frac_token(dur) + d + bar(on + dur))
         else:
             parts = grid_tokens(on, dur)
             for i, (p_, v, s) in enumerate(parts):
-                toks.append(nt(ps) + s + ("~" if i < len(parts) - 1 else "") + (d if i == 0 else "") + bar(p_ + v))
+                toks.append(nt(ps, on) + s + ("~" if i < len(parts) - 1 else "") + (d if i == 0 else "") + bar(p_ + v))
         pos = on + dur
     if pos < END: gap(pos, END)
     return " ".join(toks)
@@ -178,8 +198,27 @@ def groups_of(events):
     return [(on, dur, sorted(ps)) for (on, dur), ps in by.items()]
 
 VEL_MARK = [(40, "\\pp"), (55, "\\p"), (70, "\\mp"), (85, "\\mf"), (100, "\\f"), (999, "\\ff")]
-def dynamics(events):
-    """A dynamic at a section's first note when the part's median velocity there changes."""
+def marked_dynamics(events, part):
+    """The marks' loud and soft for this part ('all' applies to every part): a mark on the first note at or after its bar
+    (and beat, 'at' in ticks within the bar); a swell ('cresc' or 'dim') from its bar to 'to_bar', ending on 'to' or \\!."""
+    ms = [m for m in MARKS.get("dynamics", []) if m.get("part", "all") in ("all", part)]
+    if not ms or not events: return None
+    ons = sorted({e["on"] for e in events}); out = collections.defaultdict(str)
+    def first_at(t):
+        return next((o for o in ons if o >= t), None)
+    for m in ms:
+        t = (int(m["bar"]) - 1) * BAR + int(m.get("at", 0)); o = first_at(t)
+        if o is None: continue
+        if m.get("mark"): out[o] += "\\" + m["mark"]
+        if m.get("hairpin"):
+            out[o] += "\\<" if m["hairpin"] == "cresc" else "\\>"
+            o2 = first_at((int(m["to_bar"]) - 1) * BAR)
+            if o2 is not None and o2 > o: out[o2] += ("\\" + m["to"]) if m.get("to") else "\\!"
+    return dict(out)
+def dynamics(events, part=None):
+    """A dynamic at a section's first note when the part's median velocity there changes (or the marks', when given)."""
+    md = marked_dynamics(events, part)
+    if md is not None: return md
     out, last = {}, None
     for name, kind, bars in FORM:
         a, z = SEC_START[name] * BAR, (SEC_START[name] + bars) * BAR
@@ -190,12 +229,12 @@ def dynamics(events):
         if mark != last: out[first] = mark; last = mark
     return out
 
-def staff_music(events, kind="pitched"):
+def staff_music(events, kind="pitched", part=None):
     """Every voice of a part as LilyPond: one voice, or several with \\voiceOne.. (the extra voices in spacers)."""
     gs = groups_of(events)
     vs = pack_voices(gs)
     if not vs: return write_voice([], kind)
-    dyn = dynamics(events)
+    dyn = dynamics(events, part)
     if len(vs) == 1: return write_voice(vs[0], kind, dyn=dyn)
     cmds = ["\\voiceOne", "\\voiceTwo", "\\voiceThree", "\\voiceFour"]
     body = []
@@ -357,18 +396,18 @@ def part_staves(k, with_marks=False, for_check=False, book=False):
     sh = "" if book else d["short"]
     W = (lambda m: "\\compressMMRests { " + m + " }") if book else (lambda m: m)
     if d["staff"] == "drums":
-        return f'\\new DrumStaff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} \\drummode {{ {W("\\global " + staff_music(evs, "drum"))} }}', 1
+        return f'\\new DrumStaff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} \\drummode {{ {W("<< \\changes { \\global " + staff_music(evs, "drum", k) + " } >>")} }}', 1
     if d["staff"] == "grand":
         up = [dict(e, p=[p for p in e["p"] if p >= 60]) for e in evs]; dn = [dict(e, p=[p for p in e["p"] if p < 60]) for e in evs]
         up = [e for e in up if e["p"]]; dn = [e for e in dn if e["p"]]
         s = (f'\\new PianoStaff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} << '
-             f'\\new Staff {{ \\clef "treble" {W("\\global " + staff_music(up))} }} '
-             f'\\new Staff {{ \\clef "bass" {W("\\global " + staff_music(dn))} }} >>')
+             f'\\new Staff {{ \\clef "treble" {W("<< \\changes { \\global " + staff_music(up, part=k) + " } >>")} }} '
+             f'\\new Staff {{ \\clef "bass" {W("<< \\changes { \\global " + staff_music(dn, part=k) + " } >>")} }} >>')
         return s, 2
-    return f'\\new Staff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} {{ \\clef "{d["staff"]}" {W("\\global " + staff_music(evs))} }}', 1
+    return f'\\new Staff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} {{ \\clef "{d["staff"]}" {W("<< \\changes { \\global " + staff_music(evs, part=k) + " } >>")} }}', 1
 
 MEL_EVS = [{"on": n["on"], "dur": n["dur"], "p": [n["midi"]], "vel": n.get("vel", 80)} for n in mel]
-VOICE = staff_music(MEL_EVS)
+VOICE = staff_music(MEL_EVS, part="voice")
 PLAN = json.load(open(A.plan)) if A.plan else None
 
 def plan_against_parts():
@@ -427,15 +466,36 @@ def marks_line():
 _hi = max(n["midi"] for n in mel); _top = next(n for n in mel if n["midi"] == _hi)
 _PN = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
 _tw = _top["text"] or "(held)"
+def _kn(k):
+    mi = k.endswith("m") and len(k) > 1; return (k[:-1] if mi else k).replace("b", "♭").replace("#", "♯") + (" minor" if mi else " major")
 FOOT = " · ".join(x for x in [f"Bar {STOP['bar']}: the band silent" if STOP else "",
                               f"the top note, {_PN[_hi % 12]}{_hi // 12 - 1}, on “{_tw}” (bar {_top['on'] // BAR + 1})",
-                              f"{KROOT.replace('b', '♭').replace('#', '♯')} {'minor' if MINOR else 'major'}"] if x)
+                              "; ".join([f"{_kn(KEYNAME)}"] + [f"{_kn(k)} from bar {b + 1}" for b, k in KEY_AT[1:]]),
+                              "; ".join(f"{t.get('text') or 'tempo'} at bar {t['bar']}" for t in MARKS.get("tempo", []))] if x)
 TEMPO = f"\\tempo 4. = {BPM}" if METRE == "6/8" else f"\\tempo 4 = {BPM}"
 GLOBAL = f"\\key {lyroot(KROOT)} \\{'minor' if MINOR else 'major'} \\time {METRE} {TEMPO}"
+def changes_track():
+    """Key and tempo changes from the marks, as a spacer line run beside every staff."""
+    ev = []
+    for b, k in KEY_AT[1:]:
+        mi = k.endswith("m") and len(k) > 1; kr = k[:-1] if mi else k
+        ev.append((b, 0, f'\\key {lyroot(kr)} \\{"minor" if mi else "major"}'))
+    beat = "4." if METRE == "6/8" else "4"
+    for t in MARKS.get("tempo", []):
+        txt = f'"{t["text"]}" ' if t.get("text") else ""
+        ev.append((int(t["bar"]) - 1, 1, f"\\tempo {txt}" + (f"{beat} = {t['bpm']}" if t.get("bpm") else "")))
+    if not ev: return "{ }"
+    tk, pos = [], 0
+    for b, _, cmd in sorted(ev):
+        if b > pos: tk.append(f"s{STD[BAR]}*{b - pos}"); pos = b
+        tk.append(cmd)
+    tk.append(f"s{STD[BAR]}*{NBARS - pos}")
+    return "{ " + " ".join(tk) + " }"
+CHANGES = changes_track()
 
-ly = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
+ly = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'changes = {CHANGES}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
       '\\paper { #(set-paper-size "letter") print-page-number = ##t '
-      'oddFooterMarkup = \\markup \\column { \\fill-line { \\small \\fromproperty #\'header:footnotes } \\fill-line { \\small "Words and music: Jason Bryant" \\fromproperty #\'page:page-number-string } } evenFooterMarkup = \\oddFooterMarkup }',
+      'oddFooterMarkup = \\markup \\column { \\small \\wordwrap-field #\'header:footnotes \\fill-line { \\small "Words and music: Jason Bryant" \\fromproperty #\'page:page-number-string } } evenFooterMarkup = \\oddFooterMarkup }',
       f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" poet = "{A.style}" footnotes = "{FOOT}" tagline = ##f }}']
 def lyric_sheet():
     secs = list(locked.items()); total = sum(len(l) + 2 for _, l in secs); acc, cut = 0, len(secs)
@@ -449,14 +509,14 @@ def lyric_sheet():
             for l in lines: c.append('\\line { "' + l.replace('"', '\\"') + '" }')
         return "\n".join(c + ["}"])
     return '\\bookpart { \\header { subtitle = "Lyric sheet" } \\markup \\fontsize #0.5 \\fill-line { ' + col(secs[:cut]) + " " + col(secs[cut:]) + " } }"
-LAYOUT = '\\layout { \\context { \\Score \\override RehearsalMark.break-visibility = #begin-of-line-visible \\override RehearsalMark.self-alignment-X = #LEFT } }'
+LAYOUT = '\\layout { \\context { \\Score \\override RehearsalMark.break-visibility = #end-of-line-invisible \\override RehearsalMark.self-alignment-X = #LEFT } }'
 ly.append(LAYOUT)
 ly.append("\\book {"); ly.append(f'\\bookOutputName "{SLUG}"'); ly.append(lyric_sheet())
 ly.append('\\bookpart { \\header { subtitle = "Lead sheet: melody, chords and words" } \\score { << \\new ChordNames \\chordNames '
-          f'\\new Staff {{ \\clef "treble" \\compressMMRests << \\marks \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
+          f'\\new Staff {{ \\clef "treble" \\compressMMRests << \\marks \\changes \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
           f'\\new Lyrics \\lyricsto "lsl" {{ {LYRICS} }} >> \\layout {{ indent = 0 }} }} }}')
 fs = ["\\new ChordNames \\chordNames",
-      f'\\new Staff \\with {{ instrumentName = "{A.voice}" shortInstrumentName = "V." }} {{ \\clef "treble" << \\marks \\new Voice = "fsl" {{ \\global {VOICE} }} >> }}',
+      f'\\new Staff \\with {{ instrumentName = "{A.voice}" shortInstrumentName = "V." }} {{ \\clef "treble" << \\marks \\changes \\new Voice = "fsl" {{ \\global {VOICE} }} >> }}',
       f'\\new Lyrics \\lyricsto "fsl" {{ {LYRICS} }}']
 tracks = ["chord names", "voice"]
 for k in PINFO:
@@ -471,7 +531,7 @@ ly.append("}")
 open(os.path.join(OUT, SLUG + ".ly"), "w").write("\n".join(ly))
 
 # the parts book: one part per player, with the section marks, chord names where asked, and the part's notes
-pb = ['\\version "2.24.0"', LAYOUT, f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
+pb = ['\\version "2.24.0"', LAYOUT, f'global = {{ {GLOBAL} }}', f'changes = {CHANGES}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
       '\\paper { #(set-paper-size "letter") }', f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" tagline = ##f }}',
       "\\book {", f'\\bookOutputName "{SLUG}_parts"']
 for k, d in PINFO.items():
@@ -497,9 +557,9 @@ CHECK = {"voice": ("Staff", VOICE, MEL_EVS)}
 for k in PINFO: CHECK[k] = (None, None, DRUM_REC.get(k, parts[k]))
 for k, (ctx, music, evs) in CHECK.items():
     f = os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k))
-    if k == "voice": body = f"\\new Staff {{ \\global {music} }}"
+    if k == "voice": body = f"\\new Staff << \\changes {{ \\global {music} }} >>"
     else: body = part_staves(k)[0]
-    open(f + ".ly", "w").write(f'\\version "2.24.0"\nglobal = {{ {GLOBAL} }}\n\\score {{ {body} \\midi {{ }} }}\n')
+    open(f + ".ly", "w").write(f'\\version "2.24.0"\nglobal = {{ {GLOBAL} }}\nchanges = {CHANGES}\n\\score {{ {body} \\midi {{ }} }}\n')
 json.dump({"tracks": tracks, "parts": {k: dict(v) for k, v in PINFO.items()}}, open(os.path.join(OUT, "layout.json"), "w"), indent=1)
 print("written", os.path.join(OUT, SLUG + ".ly"), "and", SLUG + "_parts.ly;", len(PINFO), "parts:", ", ".join(PINFO))
 
@@ -545,6 +605,7 @@ else:
 res["chord names same as the record"] = True; res["words matched to the record"] = True
 res["transposed from the record (semitones)"] = A.transpose
 res["plan against the parts (warnings)"] = plan_against_parts()
+res["marks printed"] = MARKS
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
 sys.exit(1 if bad else 0)

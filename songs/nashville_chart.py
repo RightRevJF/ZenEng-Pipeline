@@ -10,6 +10,7 @@ import json, os, re, sys, argparse, subprocess, html
 ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("plan"); ap.add_argument("outdir"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
 ap.add_argument("--editions", default="", help='voice editions, e.g. "lower voice:-3" (the numbers stay; 1 moves)')
+ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet")
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
 TITLE = R["title"] + (f" ({A.edition})" if A.edition else "")
@@ -17,8 +18,18 @@ KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
 _PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def pc(r): return (_PC[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:2] if len(r) > 1 and r[1] in "b#" else ""]) % 12
 TON = pc(KEY.rstrip("m"))
+MARKS = (json.load(open(A.marks)) if A.marks else (R.get("marks") or {}))
+KEYS_AT = [(1, KEY)] + sorted((int(m["bar"]), m["key"]) for m in MARKS.get("key", []))
+TEMPI = {int(t["bar"]): t for t in MARKS.get("tempo", [])}
+def key_at_bar(b):
+    k = KEY
+    for bb, kk in KEYS_AT:
+        if b >= bb: k = kk
+    return k
+def kname(k): return k.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if k.endswith("m") else " major")
 NUM = {0: "1", 1: "♭2", 2: "2", 3: "♭3", 4: "3", 5: "4", 6: "♯4", 7: "5", 8: "♭6", 9: "6", 10: "♭7", 11: "7"}
-def number(ch):
+def number(ch, bar=1):
+    TON = pc(key_at_bar(bar).rstrip("m"))
     m = re.match(r"^([A-G][b#]?)(.*?)(?:/([A-G][b#]?))?$", ch); root, q, bass = m.group(1), m.group(2), m.group(3)
     n = NUM[(pc(root) - TON) % 12]
     q = {"m": "m", "": "", "7": "⁷", "maj7": "△7", "m7": "m⁷", "sus4": "sus", "sus2": "sus2", "dim": "°", "add9": "add9"}.get(q, q)
@@ -27,6 +38,11 @@ FORM = R["form"]; S0, t = {}, 0
 for n, k, b in FORM: S0[n] = t; t += b
 NB = t; BPM = R["bpm"]; MET = R["metre"]
 secs = 2 * 60.0 / BPM * NB if MET == "6/8" else (3 if MET == "3/4" else 4) * 60.0 / BPM * NB
+if TEMPI:
+    _per, cur, secs = secs / NB, BPM, 0.0
+    for b in range(1, NB + 1):
+        if b in TEMPI and TEMPI[b].get("bpm"): cur = TEMPI[b]["bpm"]
+        secs += _per * BPM / cur
 mins = f"{int(secs // 60)}:{int(round(secs % 60)):02d}"
 tempo = f"♩. = {BPM}" if MET == "6/8" else f"♩ = {BPM}"
 PS = {s["section"]: s for s in P["sections"]}; order = [s["section"] for s in P["sections"]]; STOP = P.get("stop")
@@ -48,10 +64,12 @@ for i, (n, k, b) in enumerate(FORM):
         elif j == 0 and gone and len(now) == 1: small.append(short(now[0]) + " ALONE")
         if STOP and bar == STOP["bar"]: small.append("SILENT")
         if bar == top_bar: small.append(nm(hi))
-        nums = " ".join(number(x) for x in c.split())
+        if j and any(bb == bar for bb, _ in KEYS_AT[1:]): small.append("→ " + kname(key_at_bar(bar)).upper())
+        if bar in TEMPI: small.append((TEMPI[bar].get("text") or "TEMPO").upper() + (f" {TEMPI[bar]['bpm']}" if TEMPI[bar].get("bpm") else ""))
+        nums = " ".join(number(x, bar) for x in c.split())
         cells.append(f'<div class="bar">{html.escape(nums)}' + (f'<span class="sm">{html.escape(" ".join(small))}</span>' if small else "") + "</div>")
     ways = "; ".join(f"{x} {w}" for x, w in PS.get(n, {}).get("players", []))
-    rows.append(f'<tr><td class="sec"><b>{html.escape(n.upper())}</b> <span class="box">{b}</span><br><i>{MET} · {html.escape(KEY.replace("b", "♭"))} {"minor" if MINOR else "major"}</i><br><span class="bn">bar {a}</span></td>'
+    rows.append(f'<tr><td class="sec"><b>{html.escape(n.upper())}</b> <span class="box">{b}</span><br><i>{MET} · {html.escape(kname(key_at_bar(a)))}</i><br><span class="bn">bar {a}</span></td>'
                 f'<td class="bars"><div class="grid">{"".join(cells)}</div></td><td class="note">{html.escape(ways.capitalize())}</td></tr>')
 keyname = KEY.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if MINOR else " major")
 foot = (f"<b>Numbers.</b> {keyname} (1 = {KEY.rstrip('m').replace('b', '♭')}): m = minor, a space between two numbers splits the bar. "
@@ -84,7 +102,7 @@ td.sec {{ width: 15%; }} td.bars {{ width: 55%; }} td.note {{ width: 30%; font-s
 .foot {{ margin-top: 6px; font-size: 7.5pt; }}
 </style></head><body>
 <h1>{html.escape(TITLE)}</h1>
-<div class="sub"><b>{MET}, {tempo}</b> · KEY: {html.escape(keyname)} · {NB} bars · {mins}<br>Words and music: Jason Bryant</div>
+<div class="sub"><b>{MET}, {tempo}</b> · KEY: {html.escape("; ".join([keyname] + [f"{kname(k)} from bar {b}" for b, k in KEYS_AT[1:]]))} · {NB} bars · {mins}<br>Words and music: Jason Bryant</div>
 <table>{''.join(rows)}</table><div class="foot">{foot}</div></body></html>"""
 slug = re.sub(r"[^A-Za-z0-9]+", "_", TITLE).strip("_")
 hp = os.path.join(A.outdir, slug + "_nashville.html"); open(hp, "w").write(doc)
