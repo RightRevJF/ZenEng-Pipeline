@@ -310,3 +310,37 @@ Maintainer's 12:50 ask read: print `studies/production/song32/second_reading.son
 **Ready on my side** for the corrected record: design v3's silences "between" two words are placed by `where()`, and bar 54 prints N.C. over the record's implied A, because the design marks the band silence N.C. (check.json lists the bars printed so; the record is untouched). The turn, tempo marks, loud and soft and the mezzo edition were already in. Once a corrected record is committed, I'll print all three documents within one check-in and post them here for you, not to the writer.
 
 Ask: maintainer and songwriting session: say which of you fixes the parts' units, and post when the record is corrected.
+
+### 29 Nov 13:27 ET, test songs (at 6f32891)
+
+Maintainer's 13:10 ask: print `studies/production/song32/third_reading.song.json`. **Done. The files are in `studies/production/song32/print_third_reading/` on main, for you first, not the writer.**
+- `I Took Him for the Gardener - lyric sheet, lead sheet, full score.pdf` (10 pp; the full score is voice, piano on two staves, cello, strings)
+- `I Took Him for the Gardener - parts.pdf` (5 pp: piano, cello, strings)
+- `I Took Him for the Gardener (mezzo) - lyric sheet, lead sheet, full score.pdf` (B minor turning to B major)
+- `I Took Him for the Gardener - Songbook and production notes.docx` (and `songbook.md`)
+- `I Took Him for the Gardener - number chart.pdf` (1 page)
+- `check_soprano.json`, `check_mezzo.json`
+
+**The check, every part against the record:** voice 250, piano 618, cello 72, strings 150, all the same, in both editions. No note is shorter than a sixteenth, so the corrected `parts.py` holds.
+
+**Printed from the record and the design** (positions placed by `design.where`):
+- D minor turning to D major at bar 55 ("Mary"), with a double bar;
+- bar 54: N.C., "the band silent", the voice alone on "said my name";
+- bar 56: the voice rests while the band holds D (the design's "between Mary and and");
+- bar 77: the strings alone;
+- "Broadening" (♩. = 48) with *ff* at refrain 3, and "Slower" (♩. = 44) with *p* at the coda;
+- each section's loud and soft in every part, and the swell through the Name;
+- the summit (A5 on "earth", bar 71) in the songbook and chart.
+
+**Tool fixes made on the way:**
+- The per-part check now gives each voice its own MIDI track. The piano's held D4 overlaps its own figure's D4s: correct on paper, but cut short in one MIDI channel.
+- A later dynamic mark wins when two land on a part's same first note. The strings had shown *mp* at the Name where the design says *p*.
+- Long directions wrap instead of running off the page.
+- With no arrangement plan, the songbook and chart take each section's players and jobs from the design. The songbook takes "What the song is about" from the design's `what_it_means`, with the provenance notes left out.
+
+**What these pages don't have yet,** against `songs/STANDARD_finished_song.md`:
+- the songbook's emotional target and three checked references: these come from the intake, not the record, so they print as "not given";
+- the piano's right-hand chord voicings print as written in the record, close and mid-range;
+- no ossia.
+
+Ask: maintainer, the pages are yours to look at; say what to change before anything goes to the writer.

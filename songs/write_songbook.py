@@ -21,6 +21,7 @@ ap.add_argument("--parts")
 ap.add_argument("--editions", default="", help='voice editions printed by engrave_song.py --transpose, e.g. "lower voice:-3"')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet (the same file given to engrave_song.py)")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
+ap.add_argument("--style", default="", help="the style line, as given to engrave_song.py --style")
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); X = json.load(open(A.extras)) if A.extras else {}
 if A.marks: R["marks"] = json.load(open(A.marks))
@@ -155,6 +156,21 @@ def wordq(n):
 def where(n): return f"bar {bar_of(n['on'])}"
 
 # ------------------------------------------------------------------ the plan
+if not P.get("sections") and A.design:
+    # no arrangement plan: each section's players and their jobs come from the design (players[].jobs[]), in the
+    # design's own words; the level from the marks
+    _D = json.load(open(A.design)); _E = {"pp": 0.45, "p": 0.55, "mp": 0.65, "mf": 0.75, "f": 0.85, "ff": 0.95}
+    _secs = []
+    for n_, k_, b_ in FORM:
+        pl = []
+        for pp_ in _D.get("players", []):
+            ways_ = [(j.get("note") or j.get("job", "").replace("_", " ")).split(";")[0].strip()
+                     for j in pp_.get("jobs", []) if n_ in j.get("sections", []) and j.get("job") != "silent"]
+            ways_ = [w for w in ways_ if w]
+            if ways_: pl.append([pp_["name"], "; ".join(dict.fromkeys(ways_))])
+        _secs.append({"section": n_, "kind": k_, "bars": [S0[n_] + 1, S0[n_] + b_], "energy": _E.get(next((m["mark"] for m in MARKS.get("dynamics", []) if m.get("mark") and int(m["bar"]) == S0[n_] + 1
+                                                                              and m.get("part", "all") in ("all", "voice")), "mp"), 0.65), "players": pl})
+    P = dict(P, sections=_secs)
 PS = {s["section"]: s for s in P["sections"]}
 STOP = P.get("stop")
 def players(sec): return [a for a, _ in PS.get(sec, {}).get("players", [])]
@@ -179,7 +195,8 @@ def what_happens(sec):
     now = players(sec); new, gone = changes(sec); bits = []
     if order.index(sec) == 0: bits.append(f"{join_and(now).capitalize()}" + (" alone" if len(now) == 1 else ""))
     else:
-        if new: bits.append(f"{join_and(new).capitalize()} come{'s' if len(new) == 1 else ''} in")
+        _pl = len(new) > 1 or new[0].endswith("s") if new else False     # strings, drums, brushes: plural
+        if new: bits.append(f"{join_and(new).capitalize()} come{'' if _pl else 's'} in")
         if gone: bits.append(f"{join_and(gone)} out" if bits else f"{join_and(gone).capitalize()} out")
         if not new and not gone: bits.append("As before" if len(now) > 1 else f"{now[0].capitalize()} alone" if now else "")
     if STOP and STOP["before"] == sec: bits.append(f"after the band's silent bar ({STOP['bar']})")
@@ -195,7 +212,7 @@ def label(sec):
 # ------------------------------------------------------------------ writing
 o = []; W = o.append
 W(f'---\ntitle: "{FULL}"\nsubtitle: "Songbook and production notes"\nauthor: "Words and music: Jason Bryant"\n---\n')
-style = X.get("style") or f"{P.get('genre', '').capitalize()} song in {METRE}, for {VOICE.lower()} and {join_and(dict.fromkeys(a for s in P['sections'] for a, _ in s['players']))}"
+style = X.get("style") or (A.style[:1].upper() + A.style[1:] + f", for {VOICE.lower()} and {join_and(dict.fromkeys(a for s in P['sections'] for a, _ in s['players']))}" if A.style else None) or f"{P.get('genre', '').capitalize()} song in {METRE}, for {VOICE.lower()} and {join_and(dict.fromkeys(a for s in P['sections'] for a, _ in s['players']))}"
 feel = X.get("feel") or f"{felt.capitalize()}."
 W("## At a glance\n")
 W("| | |\n|---|---|")
@@ -210,6 +227,10 @@ W("| Bars | Section | What happens |\n|---|---|---|")
 for n, k, b in FORM: W(f"| {bars_txt(S0[n] + 1, S0[n] + b)} | {label(n)} | {what_happens(n)} |")
 W("")
 W("## What the song is about\n")
+_wim = (json.load(open(A.design)).get("what_it_means") if A.design else None)
+if not X.get("about") and isinstance(_wim, dict) and _wim:       # the design's own words, approved with the design
+    _cl = lambda v: re.sub(r"\s*\((?:intake|from the intake)[^)]*\)", "", v).strip()     # provenance notes stay in the design
+    X["about"] = " ".join((_cl(v)[:1].upper() + _cl(v)[1:]).rstrip(".") + "." for v in _wim.values() if isinstance(v, str))
 W(X["about"] + "\n" if X.get("about") else "*(From the writer's intake: not given to this songbook.)*\n")
 W("**Playing it:**\n")
 first_sec = sung[0]
