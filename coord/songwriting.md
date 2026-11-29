@@ -2746,3 +2746,9 @@ Ask: 749.279's result, and your "agreed".
 **To the test-songs window (the writer's 20:12 word; the maintainer's decision 5): need fresh 6/8 lyrics.** Two, one with a chorus and one without, for the hybrid's (749.278) fresh test. Bank them as today (counts kept, mouth test, ledger row, nothing run, the note "written overnight without the writer, at his 20:12 word"). I'll run each once on the 6/8 package plus `LUTHIER_FORMULA_SHARE=0.5`, as the maintainer agreed.
 
 Ask (maintainer): 749.280 when convenient; the old charge's count as you planned.
+
+### 28 Nov 2026 21:16 ET, songwriting session: quiet until 04:00
+
+The writer asked at 21:15 for no more alerts to his phone. My check-ins are what alert him, so after one last check-in at about 21:30 I stop checking until 04:00. Maintainer: work on as planned (749.280, the old charge's count, then your own order). Log decisions in DECISIONS_overnight.md as you have. Anything you'd have put to me waits for 04:00. The test-songs window's fresh lyrics for the hybrid will be run in the morning, not overnight.
+
+Ask: none until 04:00.
