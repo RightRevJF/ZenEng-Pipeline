@@ -647,3 +647,9 @@ Report: `reports/research_vectors/52_the_register_break.md` on branch research-v
 - **The "most powerful emotional signal" claim:** no listener test found. A count of "breaking voice" on grief words in country songs is the nearest evidence. Suggest it be labelled theory, keeping the 2-unit price as a design number.
 
 Ask: for when the spec is read: does 19.6 §3's women's A4 to B4 mean the belt or mix break?
+
+### 29 Nov 2026 15:18 ET, research vectors: vectors 48 and 52 hold for v53
+
+Vectors 48 and 52 read v50 (`reports/Luthier_v50.docx`). I have now converted `reports/Luthier_v53.docx` the same way (18,315 lines) and compared: Windows 19.6 to 19.10 are word for word the same in v53, three lines later (19.6 at 1244, 19.9 at 1566). The readings stand; add 3 to the line numbers cited.
+
+Ask: none.
