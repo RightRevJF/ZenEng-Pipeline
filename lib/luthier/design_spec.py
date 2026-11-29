@@ -31,8 +31,10 @@ def build(lyric, design, N=1000):
             for i, ln in enumerate(SY[n]):
                 if (st.get("section") and st["section"] != n) or (st.get("line") and st["line"] - 1 != i): continue
                 ix = [k for k, x in enumerate(ln) if x[0] == st["word"].lower()]
-                for g in range(0, len(ix) - len(st["stress"]) + 1, len(st["stress"])):
-                    for k, v in zip(ix[g:g + len(st["stress"])], st["stress"]): ln[k] = (ln[k][0], bool(v))
+                if not ix: continue
+                pat = st.get("pattern") or st["stress"]
+                for g in range(0, len(ix) - len(pat) + 1, len(pat)):
+                    for k, v in zip(ix[g:g + len(pat)], pat): ln[k] = (ln[k][0], bool(v))
     F = design["form"]; home = scale(design["key"]["start"])
     chords = {}; form = []; slots = {}; sung = []; reg = {}; scale_by = {}; order = [f["section"] for f in F if f.get("lines")]
     for f in F:
@@ -64,16 +66,27 @@ def build(lyric, design, N=1000):
         cs, ci = tc["line"]["section"], tc["line"]["line"] - 1; sy = SY[cs][ci]; pk = max(i for i, x in enumerate(sy) if x[1]); cap = reg[cs][2]
         for i in range(pk, len(sy)): rules[f"{cs}:{ci}"].setdefault("pin", {})[str(i)] = cap
         rules[f"{cs}:{ci}"]["climb"] = True
-        seeded = [(sec_, s["line"] - 1) for s in tc.get("seeds", []) for sec_ in (s.get("sections") or [s["section"]])] + [(cs, ci)]; seeded.sort(key=lambda x: (order.index(x[0]), x[1])); root = seeded[0]
-        for s_, i_ in seeded[1:]:
-            if how.get(f"{s_}:{i_}", ["fresh"])[0] == "fresh": rules[f"{s_}:{i_}"]["seed"] = [root[0], root[1], 4]
+        for sd in tc.get("seeds", []):      # the cell is drawn first (the engine's first_draw); each seeded line opens on its first pitches
+            for s_ in (sd.get("sections") or [sd["section"]]):
+                if how.get(f"{s_}:{sd['line'] - 1}", ["fresh"])[0] == "fresh": rules[f"{s_}:{sd['line'] - 1}"]["seed"] = [cs, ci, (sd.get("contour") or {}).get("keep_first", 4)]
+    gaps_keys = {f"{(sl.get('between') or sl.get('at'))['section']}:{(sl.get('between') or sl.get('at'))['line'] - 1}" for sl in design.get("silences", []) if "voice" in sl.get("who", "")}
     for a in design.get("aimed", []):
         for sec in [a["section"]] + ([a["also"]] if a.get("also") else []):
             if how.get(f"{sec}:{a['line'] - 1}", ["fresh"])[0] != "copy": rules[f"{sec}:{a['line'] - 1}"].setdefault("pin", {})[str(find(SY[sec][a["line"] - 1], a["word"], a.get("nth", 1)))] = a["lands"]["midi"]
+    def shape_(sec, i, c):      # of a contour the engine reads the shape's name, the peak's word and its degree; not the list of degrees (the 11:50 ruling)
+        if not c or not c.get("shape"): return
+        rules[f"{sec}:{i}"]["shape"] = dict(kind=c["shape"], peak=find(SY[sec][i], c["peak_word"]) if c.get("peak_word") else 0, degree=c.get("peak_degree"))
+    if tc and tc.get("contour"): shape_(cs, ci, tc["contour"]); rules[f"{cs}:{ci}"].pop("climb", None)
+    for ls in design.get("line_shapes", []):
+        if how.get(f"{ls['section']}:{ls['line'] - 1}", ["fresh"])[0] == "fresh" and f"{ls['section']}:{ls['line'] - 1}" not in gaps_keys: shape_(ls["section"], ls["line"] - 1, ls.get("contour"))
+    for sd in (tc or {}).get("seeds", []):
+        for sec_ in (sd.get("sections") or [sd["section"]]):
+            c = (sd.get("contour") or {}).get(sec_)
+            if c and how.get(f"{sec_}:{sd['line'] - 1}", ["fresh"])[0] == "fresh" and "seed" not in rules[f"{sec_}:{sd['line'] - 1}"]: shape_(sec_, sd["line"] - 1, c)
     gaps = {}
     for sl in design.get("silences", []):      # 749.288: the voice's silences inside a line
         if "voice" not in sl.get("who", ""): continue
-        a = sl["at"]; sy = SY[a["section"]][a["line"] - 1]; key = f"{a['section']}:{a['line'] - 1}"
+        a = dict(sl.get("at") or {}, **(sl.get("between") or {})); sy = SY[a["section"]][a["line"] - 1]; key = f"{a['section']}:{a['line'] - 1}"
         if a.get("after_word"): j = max(i for i, x in enumerate(sy) if x[0] == a["after_word"].lower()); fb = a.get("bar_of_line", 2) - 1 if a.get("bar_of_line") else (1 if j + 1 <= 4 else 2)
         else:
             w = [x.strip("'") for x in re.findall(r"[A-Za-z']+", sl.get("then", "")) if x.strip("'")]
@@ -84,20 +97,46 @@ def build(lyric, design, N=1000):
         for r in tc.get("returns", []):      # the cell at the head of a longer line
             if r.get("line") and f"{r['section']}:{r['line'] - 1}" in gaps:
                 key = f"{r['section']}:{r['line'] - 1}"; gaps[key]["head_from"] = [cs, ci]; rules[key]["seed"] = [cs, ci, len(SY[cs][ci])]
+    def hold_(key):      # a pinned syllable's later syllables of the same word hold its pitch ("Ma-ry", "rab-BO-ni", "GAR-den-er")
+        sec_, i_ = key.rsplit(":", 1); sy = SY[sec_][int(i_)]; pins = rules[key].get("pin") or {}
+        for j in sorted(int(x) for x in list(pins)):
+            k = j + 1
+            while k < len(sy) and sy[k][0] == sy[j][0] and not sy[k][1] and str(k) not in pins and k not in word_heads[key]: pins[str(k)] = pins[str(j)]; k += 1
+    word_heads = {}
+    for n in SY:
+        for i, ln in enumerate(lines[n]):
+            import song_from_lyric as SL; k = 0; hs = set()
+            for w in re.findall(r"[A-Za-z'’]+", ln): hs.add(k); k += len(SL.syllables(w, []))
+            word_heads[f"{n}:{i}"] = hs
     spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
-                line_rules=dict(rules), gaps=gaps, gates=gates, clash_rule=True, again_own=4.0, lean=True)
+                line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=True)
     sm = design.get("summit")
     if sm:
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
         if sm.get("pitch"):
             key = f"{sm['section']}:{sm['line'] - 1}"; rules[key].setdefault("pin", {})[str(k)] = sm["pitch"]["midi"]; r0 = reg[sm["section"]]; reg[key] = [r0[0], r0[1], max(r0[2], sm["pitch"]["midi"])]; spec["line_rules"] = dict(rules)
+    for key in list(rules):
+        if rules[key].get("pin"): hold_(key)
+    spec["line_rules"] = dict(rules)
     return spec, SY
 def run(lyric, design, N=1000):
     spec, SY = build(lyric, design, N); E = M.Engine(spec); r = E.run(N, spec["seed"])
     if not r.get("pick"): return dict(spec=spec, made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r.get("stats"))
     ns = [dict(on=n["on"], dur=n["dur"], midi=n["p"], sec=n["sec"], line=n["line"], text=n.get("text"), stress=n.get("stress")) for n in r["pick"]["notes"]]
-    return dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
+    import song_from_lyric as SL; by = collections.OrderedDict(); LN = dict((n_, ls_) for n_, ls_ in lyric["sections"])
+    for n in ns: by.setdefault((n["sec"], n["line"]), []).append(n)
+    for (sec, i), v in by.items():      # word_start: the first note of each sung word (the parts' side asks for it)
+        k = 0
+        for w in re.findall(r"[A-Za-z'’]+", LN[sec][i]):
+            if k < len(v): v[k]["word_start"] = True
+            k += len(SL.syllables(w, []))
+    kinds = {f["section"]: f["kind"] for f in design["form"]}
+    rec = dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
                 melody=dict(made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r["stats"], notes=ns, stressed_on_beat=r["pick"].get("stressed_on_beat")), spec=spec)
+    rec["form"] = [[n, kinds[n], len(b)] for n, b in spec["form"]]; rec["chords"] = {n: [c if isinstance(c, str) else " ".join(c) for c in b] for n, b in spec["form"]}
+    if design.get("players"):
+        import parts as PT; rec["parts"], rec["parts_honoured"] = PT.write(rec, design)
+    return rec
 if __name__ == "__main__":
     L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); N_ = int(sys.argv[4]) if len(sys.argv) > 4 else 1000
     if len(sys.argv) > 5: D.update(json.load(open(sys.argv[5])))      # an overlay: entries the design's form does not yet carry

@@ -1,0 +1,64 @@
+honoured     summit: earth | highest 81, 1 time(s), on [('Refrain 3', 3, 'earth')]
+honoured     aimed: dawn (Refrain 1) | sings 69, asked 69
+honoured     aimed: dawn (Refrain 2) | sings 69, asked 69
+honoured     aimed: gone (Refrain 1) | sings 69, asked 69
+honoured     aimed: gone (Refrain 2) | sings 69, asked 69
+honoured     aimed: name (The Name) | sings 69, asked 69
+honoured     aimed: Mary (The Name) | sings 78, asked 78
+honoured     aimed: Rabboni (The Name) | sings 76, asked 76
+honoured     aimed: name (Verse 4) | sings 73, asked 73
+honoured     aimed: own (Refrain 3) | sings 73, asked 73
+honoured     aimed: was (Refrain 3) | sings 74, asked 74
+honoured     the turn: nothing of the new scale sung before Mary | 0 early: []
+honoured     the turn: the old scale's notes gone after Mary | 0 late: []
+honoured     the cell: its peak the section's cap, held | [65, 65, 67, 67, 69, 74, 74, 74], cap 74
+honoured     the cell returns: Refrain 2 line 1 | [65, 65, 67, 67, 69, 74, 74, 74] against [65, 65, 67, 67, 69, 74, 74, 74]
+honoured     the cell returns: Refrain 3 line 1 | [66, 66, 67, 67, 69, 74, 74, 74] against [66, 66, 67, 67, 69, 74, 74, 74]
+honoured     the cell returns: Refrain 3 line 5 | [66, 66, 67, 67, 69, 74, 74, 74, 71, 74, 74] against [66, 66, 67, 67, 69, 74, 74, 74]
+honoured     the cell returns: Coda (an instrument states it) | [('piano', [79, 80, 81, 82])]
+honoured     the cell and its seeds open on the same four pitches | {'Verse 1:1': [65, 65, 67, 67], 'Verse 2:1': [65, 65, 67, 67], 'Verse 3:1': [65, 65, 67, 67], 'Refrain 1:1': [65, 65, 67, 67]}
+honoured     the voice silent inside The Name line 4, after 'mary' | 'mary' ends at bar 55, 'and' begins in bar 57
+honoured     the voice silent inside Refrain 3 line 5, after 'gardener' | 'gardener' ends at bar 76, 'and' begins in bar 78
+honoured     the cell at the head of Refrain 3 line 5 | [66, 66, 67, 67, 69, 74, 74, 74] against [66, 66, 67, 67, 69, 74, 74, 74]
+honoured     the cell climbs (up by a fourth or less, down by a step) | [65, 65, 67, 67, 69, 74]
+honoured     range: Verse 1 | 65 to 70, asked 62 to 70
+honoured     range: Refrain 1 | 65 to 74, asked 62 to 74
+honoured     range: Verse 2 | 65 to 70, asked 62 to 70
+honoured     range: Refrain 2 | 65 to 74, asked 62 to 74
+honoured     range: Verse 3 | 62 to 70, asked 62 to 70
+honoured     range: The Name | 65 to 78, asked 62 to 76
+honoured     range: Verse 4 | 66 to 78, asked 64 to 78
+honoured     range: Refrain 3 | 66 to 81, asked 64 to 79
+honoured     the voice | 62 to 81
+honoured     tempo (3 entries) carried in the record for the score and the parts | equal to the design's
+honoured     dynamics (14 entries) carried in the record for the score and the parts | equal to the design's
+honoured     player: piano, figure | bars [1, 2, 3]... (70)
+honoured     player: piano, bare | bars [5, 6, 7]... (8)
+honoured     player: piano, chord_on_beats | bars [1, 3] (2)
+honoured     player: piano, chord_on_beats | bars [13, 14, 15]... (26)
+honoured     player: piano, held_chord | bars [55, 56, 57]... (4)
+honoured     player: piano, chord_on_beats | bars [59, 60, 61]... (20)
+honoured     player: piano, silent | bars [77] (1)
+honoured     player: piano, bare | bars [79, 80] (2)
+honoured     player: piano, state_cell | bars [79, 80, 81]... (4)
+honoured     player: piano, held_chord | bars [81] (1)
+honoured     player: piano, held_chord | bars [82] (1)
+honoured     player: cello, root_held | bars [21, 22, 23]... (54)
+honoured     player: cello, answer | bars [21, 22, 23]... (16)
+honoured     player: cello, sing | bars [36, 37, 38]... (5)
+honoured     player: cello, silent | bars [77] (1)
+honoured     player: strings, pad | bars [13, 14, 15]... (36)
+honoured     player: strings, swell | bars [39, 40] (2)
+honoured     player: strings, build | bars [49, 50, 51]... (4)
+honoured     player: strings, pad | bars [55, 56, 57]... (4)
+honoured     player: strings, hold | bar 77: [[57, 61, 64]] (read from the notes; parts.write lists no bars for it)
+honoured     every job of every player written | 20 of 20
+honoured     silence: band, bar 54 | sounding there: []
+honoured     silence: voice and piano and cello, bar 77 | sounding there: []
+honoured     shape: Refrain 1 line 1, climb | [65, 65, 67, 67, 69, 74, 74, 74]; peak on syllable 6, 5 steps over the first note
+honoured     shape: Verse 4 line 4, fall | [74, 71, 78, 74, 73, 73, 73]; peak on syllable 3, 2 steps over the first note
+honoured     shape: Verse 4 line 1, arch | [69, 74, 69, 69, 67, 67, 71, 71, 69, 67]; peak on syllable 2, 3 steps over the first note
+honoured     shape: Verse 4 line 2, climb | [66, 67, 67, 71, 69, 74, 73, 71]; peak on syllable 6, 5 steps over the first note
+honoured     shape: Verse 4 line 3, arch | [69, 69, 67, 69, 67, 67, 71, 74, 76]; peak on syllable 9, 4 steps over the first note
+honoured     shape: Refrain 3 line 3, climb | [69, 71, 71, 76, 81, 74, 74]; peak on syllable 5, 7 steps over the first note
+63 of 63 rows honoured

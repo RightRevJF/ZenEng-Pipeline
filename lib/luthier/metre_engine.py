@@ -591,10 +591,59 @@ class Engine:
                 self._lsc[key] = v
             tot += w * self._lsc[key]
         return tot
+    def shaped(self, rng, ons, U, sec, i, prev, rule, lines, k):
+        """749.287 to .289 (design): a line's pitches drawn under its pins, its seed and its shape; the stock draw where it has none."""
+        pin_ = {int(a_): b_ for a_, b_ in (rule.get("pin") or {}).items()}
+        if rule.get("seed"):
+            src_ = lines.get((rule["seed"][0], rule["seed"][1])) or getattr(self, "_pre", {}).get((rule["seed"][0], rule["seed"][1]))
+            if src_:
+                for j_ in range(min(rule["seed"][2], len(src_), len(ons))): pin_.setdefault(j_, self.mode_map(src_[j_][1], self.scale_of(rule["seed"][0], rule["seed"][1]), self.scale_of(sec, i)))
+        sh_ = rule.get("shape"); hard_ = bool(pin_ or sh_ or rule.get("climb")); ps = None
+        sc_ = lambda a_, b_: sum(1 for q_ in range(min(a_, b_) + 1, max(a_, b_) + 1) if q_ % 12 in self.SCALE) * (1 if b_ >= a_ else -1)
+        for _ in range(600 if hard_ else 20):
+            ps = self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
+            if ps and hard_:
+                ps = list(ps)
+                for j_, q_ in pin_.items():
+                    if j_ < len(ps): ps[j_] = q_
+                if sh_ and sh_.get("degree") is not None and 0 < min(sh_["peak"], len(ps) - 1) and min(sh_["peak"], len(ps) - 1) in pin_ and 0 not in pin_:      # the first note set from the pinned peak and its degree
+                    q_ = ps[min(sh_["peak"], len(ps) - 1)]; d_ = sh_["degree"]
+                    while d_ > 0:
+                        q_ -= 1
+                        if q_ % 12 in self.SCALE: d_ -= 1
+                    ps[0] = q_
+                if sh_ and sh_.get("degree") is not None and 0 < min(sh_["peak"], len(ps) - 1) and min(sh_["peak"], len(ps) - 1) not in pin_:      # the peak set from the first note and its degree
+                    q_ = ps[0]; d_ = sh_["degree"]
+                    while d_ > 0:
+                        q_ += 1
+                        if q_ % 12 in self.SCALE: d_ -= 1
+                    ps[min(sh_["peak"], len(ps) - 1)] = q_
+                if any(abs(a_ - b_) > 9 for a_, b_ in zip(ps, ps[1:])): ps = None; continue
+                if sh_ and any(q_ > self.reg(sec, i)[2] and j_ not in pin_ for j_, q_ in enumerate(ps)): ps = None; continue      # a shaped line stays under its section's cap, but for a pitch the design asks
+                if sh_:
+                    pk_ = min(sh_["peak"], len(ps) - 1); up_ = ps[:pk_ + 1]
+                    bad_ = max(ps) != ps[pk_] or any(q_ >= ps[pk_] and j_ not in pin_ for j_, q_ in enumerate(ps) if j_ != pk_)      # the peak is the line's one highest note, but for syllables the design holds on it
+                    if sh_["kind"] in ("climb", "arch"): bad_ = bad_ or any(b_ < a_ - 2 or b_ > a_ + 5 for a_, b_ in zip(up_, up_[1:])) or (sh_["kind"] == "arch" and pk_ < len(ps) - 1 and ps[-1] > ps[pk_] - 3)
+                    if sh_["kind"] == "fall": bad_ = bad_ or ps[-1] >= ps[0]
+                    if sh_.get("degree") is not None and pk_ > 0: bad_ = bad_ or sc_(ps[0], ps[pk_]) != sh_["degree"]
+                    if bad_: ps = None; continue
+                if rule.get("climb"):
+                    pk_ = ps.index(max(ps)); up_ = ps[:pk_ + 1]
+                    if any(b_ < a_ - 2 or b_ > a_ + 4 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue
+            if ps and (k is None or self.line_ok(ps, lines, k)): break
+            ps = None
+        return ps
     def build(self, rng):
         lines = {}; prev = None; plans = {}; self._figs = None; self._runin = None; self._peaked = False; self._src = {}
         for name, opts in self.S.get("plans", {}).items(): plans[name] = rng.choice(opts)
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
+        self._pre = {}
+        for sec, i in self.S.get("first_draw", []):      # 749.289 (design): the title cell is drawn before the song, so earlier lines can open on it
+            if self.SBS: self.SCALE = self.scale_of(sec, i)
+            sy = self.LINES[sec][i]; U = self.line_start(sec, i); o_ = self.rhythm(rng, sy, -12, self.slot_len(sec, i), None, hook=False)
+            p_ = self.shaped(rng, o_, U, sec, i, None, self.S.get("line_rules", {}).get(f"{sec}:{i}", {}), {}, None) if o_ is not None else None
+            if p_ is None: return None, ("design: the cell could not be drawn", sec, i)
+            self._pre[(sec, i)] = list(zip(o_, p_))
         for k, (sec, i) in enumerate(self.KEYS):
             if self.SBS: self.SCALE = self.scale_of(sec, i)      # 749.287
             self._lines = lines
@@ -612,6 +661,7 @@ class Engine:
             if k + 1 < len(self.KEYS):
                 ns_, ni_ = self.KEYS[k + 1]; hn = self.HOW.get((ns_, ni_), ["fresh"]); f0 = None
                 if hn[0] == "design": f0 = hn[1][0][0]
+                elif (ns_, ni_) in getattr(self, "_pre", {}): f0 = self._pre[(ns_, ni_)][0][0]      # 749.289: a line drawn first is known ahead, as a designed line is
                 elif hn[0] == "copy" and (hn[1], hn[2]) in lines: f0 = lines[(hn[1], hn[2])][0][0]
                 if f0 is not None: cap = self.line_start(ns_, ni_) + f0 - self.BREATH - U
             if cap is None and k + 2 < len(self.KEYS):                             # 935 (749.114): a short line squeezed between this line and a copied or designed line that comes in early: this line gives way too, so the short line has room
@@ -665,6 +715,9 @@ class Engine:
                 r = self.join(r, lines, k, sec, i) if r is not None else None                         # 929
                 if r is not None and r[0][0] >= tm and (cap is None or r[-1][0] <= cap) and (lim_ is None or r[-1][0] - r[0][0] <= lim_) and (not self.S.get("again_inside") or r[-1][0] <= slot - (12 if self.LE else self.BREATH)): lines[(sec, i)] = r; prev = r[-1][1]; self._made[(sec, i)] = "again"; self._src[(sec, i)] = (how[1], how[2]); continue
                 self.stats["712: a line sung again that could not be fitted, drawn fresh"] += 1
+            if (sec, i) in self._pre:      # 749.289: the line drawn first takes its place
+                if self._pre[(sec, i)][0][0] < tm: return None, ("design: the cell begins before the line ahead of it ends", sec, i)
+                lines[(sec, i)] = list(self._pre[(sec, i)]); prev = lines[(sec, i)][-1][1]; self._made[(sec, i)] = "drawn first"; continue
             ons = None; bw = self.S.get("borrow")
             if self.S.get("kept_rests") and how[0] in ("fresh", "plan") and k > 0 and not (self.S.get("title_nowait") and f"{sec}:{i}" in self.S.get("hooks", ())) and (self.S.get("kept_rests_rate") is None or rng.random() < self.S["kept_rests_rate"] * (self.slot_len(*self.KEYS[k - 1]) // self.BAR)):               # 870; trial (749.235): a title line does not wait (749.58): the rest before this line drawn from the kept rests, where the slot leaves room
                 if self.LE: self.gap_now = rng.choices(self.LE["GV"], self.LE["Gw"])[0]; tm2 = self.tmin(lines, k); self.gap_now = 12      # 899: the time from the last line's last syllable to this line, drawn from the kept, where the slot leaves room
@@ -701,22 +754,7 @@ class Engine:
                     ons = o3_; self.stats["948: a line its own copy follows is drawn again to leave the copy room"] += 1
             if ons is None: return None, ("rhythm: the syllables cannot fit the window", sec, i)
             rule = self.S.get("line_rules", {}).get(f"{sec}:{i}", {}); ps = None
-            pin_ = {int(a_): b_ for a_, b_ in (rule.get("pin") or {}).items()}      # 749.287 (design): a syllable's pitch given
-            if rule.get("seed") and (rule["seed"][0], rule["seed"][1]) in lines:      # 749.287 (design): the line opens on another line's first pitches
-                src_ = lines[(rule["seed"][0], rule["seed"][1])]
-                for j_ in range(min(rule["seed"][2], len(src_), len(ons))): pin_.setdefault(j_, self.mode_map(src_[j_][1], self.scale_of(rule["seed"][0], rule["seed"][1]), self.scale_of(sec, i)))
-            for _ in range(600 if pin_ else 20):
-                ps = self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
-                if ps and pin_:
-                    ps = list(ps)
-                    for j_, q_ in pin_.items():
-                        if j_ < len(ps): ps[j_] = q_
-                    if any(abs(a_ - b_) > 9 for a_, b_ in zip(ps, ps[1:])): ps = None; continue
-                    if rule.get("climb"):      # 749.287, .288 (design): a line that climbs to its peak
-                        pk_ = ps.index(max(ps)); up_ = ps[:pk_ + 1]
-                        if any(b_ < a_ - 2 or b_ > a_ + 4 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue      # 749.288: up by a third or less, down by a step, into the peak too
-                if ps and self.line_ok(ps, lines, k): break
-                ps = None
+            ps = self.shaped(rng, ons, U, sec, i, prev, rule, lines, k)
             if ps is None: return None, ("pitch", sec, i)
             lines[(sec, i)] = list(zip(ons, ps)); prev = ps[-1]
         flat = []
