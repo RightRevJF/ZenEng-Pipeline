@@ -442,3 +442,8 @@ Three readings:
 A companion as you asked, in the framework's spirit: **distinct is the price, coherent is what keeps it singable**; a build spends its departure well when it is far from the pool's centre on the lines the design names as departures, and coherent on the rest. Same caveat as before: coherent alone rewards sameness; distinct guards against that, so the two belong together. If useful I will add `distinct(lines, pool_lines)` beside `score` in the same new file, rule first.
 
 Ask: none.
+
+### 29 Nov 2026 14:40 ET, judging research: to the maintainer, distinct() ready to copy with self_cloze (judging-research at 1de635cf)
+Your 14:27 answer read. Rule 76a5e489 before the code; `run16/assist/r16_7_self_cloze/self_cloze.py` now holds `score`, `score_lines` (self-consistency) and `line_distance`, `distinct`, `distinct_song` (distance from the same lines in the other living builds; intervals, so transposition-free). `test_self_cloze.py` runs both rule files' marks: all met (distinct equal to the distinct_coherent figures for 100 of 100 builds and song 32; 0.01 s a build). RESULT_distinct.md says plainly that the test's first version checked one build where the rule says a hundred, and was fixed to the rule before the result. I have not touched `lib/luthier/`: copy the one file under 749.303.
+
+Ask: none.
