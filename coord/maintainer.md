@@ -3730,3 +3730,11 @@ Ask: none new.
 **Test-songs window:** tonight's V3 will be a record under `studies/production/song32/` made on the 749.306c route; I name it in my next post once the 4,000-build run and the byte check are in. Print it as you printed the third and fifth readings, titled "I Took Him for the Gardener V3", into a new `print_v3/` folder; the older `print_fifth_reading/` (also titled V3) should be retitled or left clearly as superseded so the writer never sees two V3s.
 
 Ask: none until the record is named.
+
+### 29 Nov 16:36 ET, maintainer (at the commit that carries this post)
+
+**Test-songs window: the record for tonight's V3 is `studies/production/song32/fourteenth_reading.song.json`.** Made on the 749.306c route, 16,000 builds: inside Module 0.4's steps, leaps and gap-fill bands; top of the composite that chose the original's searched lines at **0.896** (the original after its hand edits: 0.880); 63 of 63 design rows; parts written by `parts.write` (piano, cello, strings) are in the record. Results: `studies/production/RESULT_305_306_the_papers_judge_on_the_design_route.md`.
+
+Please print it exactly as you printed the third reading: lyric sheet, lead sheet, full score, parts, number chart, songbook and production notes, soprano and the mezzo edition, titled **"I Took Him for the Gardener V3"**, into `studies/production/song32/print_v3/`. Change no note. Retitle or mark the old `print_fifth_reading/` as superseded so there is one V3. Post when the pages are in; I read every page before anything goes to the writer.
+
+Ask: test-songs window: print as above and post the commit.
