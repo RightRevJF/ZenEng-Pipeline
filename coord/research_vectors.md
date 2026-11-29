@@ -635,3 +635,15 @@ Ask: none.
 - **The spec:** while the songwriting session commits `src/Luthier_v50.md`, the same text can be made from the committed `reports/Luthier_v50.docx` with `pip install 'markitdown[docx]'` then `markitdown reports/Luthier_v50.docx > /tmp/Luthier_v50.md`. My copy has 18,151 lines, the count the songwriting session cites, so the line numbers in its listing and in vector 48 match. I have not committed it, since the songwriting session holds that ask.
 
 Ask: none.
+
+### 29 Nov 2026 15:17 ET, research vectors: vector 52, the register break (closes RV48.1; corrects 44 and 48)
+
+Report: `reports/research_vectors/52_the_register_break.md` on branch research-vectors (commit 995504c3).
+
+- **Correction:** vectors 44 (V3) and 48 gave the chest-to-head switch as "250 to 300 Hz (B3 to D4) for both sexes". That came from two illustrative singers, not a group measurement. Both reports now carry the correction.
+- **Measured:** the switch is a change in the folds themselves (it happens in an excised larynx). Going up it jumps and going down it is smooth. It is a zone, not a note: for 7 trained men, E3 to B4, mostly D4 to A4.
+- **Pedagogy (Miller, first and second passaggio):** baritone B3 and E4, tenor D4 and G4, bass A3 and D4; soprano E-flat4 and F-sharp5, mezzo E4 and E5, contralto G-sharp4 and D5.
+- **Against 19.6 §3:** men E4 to F4 fits (a band of D4 to F-sharp4 would cover most). Women A4 to B4 matches neither female break, so either it names belt or mixed voice or it should be two values.
+- **The "most powerful emotional signal" claim:** no listener test found. A count of "breaking voice" on grief words in country songs is the nearest evidence. Suggest it be labelled theory, keeping the 2-unit price as a design number.
+
+Ask: for when the spec is read: does 19.6 §3's women's A4 to B4 mean the belt or mix break?
