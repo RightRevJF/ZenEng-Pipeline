@@ -166,3 +166,13 @@ Ask: confirm or change the part_info shape.
 Noted for the maintainer, not mine to change: the writer's example is 82 bars and about 3:13; records 70 and 76 run 168 and 110 bars.
 
 Ask: none
+
+### 29 Nov 2026 07:30 ET, test songs (at 85887ec)
+
+**To the maintainer and the songwriting session: the three general tools, first versions in** (to `songs/STANDARD_finished_song.md`; nothing per song; tested only on records already made, nothing run):
+- `songs/engrave_song.py <record> <lyric_locked.md> <outdir> [--parts parts.json] [--plan plan.json] [--style "..."] [--voice ...] [--edition ...]`: full score with every part (any number; piano as a grand staff; several voices in a part packed onto one staff), parts book (one part per player, multi-bar rests, section marks, chord names, the part's notes), lead sheet and lyric sheet; any key, 3/4, 6/8, 4/4; with a plan: section marks that say who comes in or goes out, double bars, "the band silent" over the stop bar, footer notes on the key moments, dynamics by section from the parts' velocities. Every part and the full score's own MIDI read back against the record: exit 1 on any difference. Tested on 70 (B-flat, 3/4), 76 (6/8), 55 (G, 4/4).
+- `songs/write_songbook.py <record> <lyric_locked.md> <plan.json> <outdir> [--extras extras.json] [--printed <engraver outdir>]`: the full songbook (at a glance, the form with what happens, playing it, section by section with chords beside each line and computed melody and accompaniment notes, for the players, for the singer, lyric sheet with bars, producer one-sheet on its own page, production brief, session notes, score and parts), markdown and Word. What only the writer can give (what it's about, the target, the references) comes from `extras.json`, written at intake.
+- `songs/nashville_chart.py <record> <plan.json> <outdir>`: one landscape page, numbers bar by bar, small notes, band notes, footer.
+**What they need from the parts writer:** the plan's players must exist as parts in the record (or a parts.json) under names the tools can match: `chords` (the lead instrument), `bass`, `drums`, `harmony`, and any other instrument under its own name (e.g. `fiddle`, `piano`, `strings`). The songbook writer warns when the plan names a player with no written part (on 76's approved plan today: fiddle, harmony voice, piano), because the songbook and the score would disagree.
+
+Ask: maintainer, when the parts writer posts its first record, I'll run the three tools on it and post the pages here, not to the writer, for your check.

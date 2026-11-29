@@ -29,6 +29,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("lyric"); ap.add_argument("outdir")
 ap.add_argument("--parts"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
 ap.add_argument("--no-compile", action="store_true")
+ap.add_argument("--plan", help="the approved arrangement plan (arrange.plan()'s dictionary): section labels, the stop")
+ap.add_argument("--style", default="", help="the style line printed top left, e.g. 'folk ballad, 6/8'")
 A = ap.parse_args()
 R = json.load(open(A.record))
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
@@ -326,20 +328,49 @@ def part_staves(k, with_marks=False, for_check=False, book=False):
 
 MEL_EVS = [{"on": n["on"], "dur": n["dur"], "p": [n["midi"]], "vel": n.get("vel", 80)} for n in mel]
 VOICE = staff_music(MEL_EVS)
-marks = [(SEC_START[n], re.sub(r"^Turn \d+$", "Turn", n)) for n, _, _ in FORM]
+PLAN = json.load(open(A.plan)) if A.plan else None
+def _and(xs):
+    xs = list(xs); return "" if not xs else xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+def sec_desc(i, name):
+    if not PLAN: return ""
+    ps = {s["section"]: [a for a, _ in s["players"]] for s in PLAN["sections"]}
+    now = ps.get(name, []); prev = ps.get(FORM[i - 1][0], []) if i else []
+    new = [a for a in now if a not in prev]; gone = [a for a in prev if a not in now]
+    if i == 0 or len(now) == 1: return _and(now) + (" alone" if len(now) == 1 and i else "")
+    bits = []
+    if new: bits.append(_and(new) + " in")
+    if gone: bits.append(_and(gone) + " out")
+    return "; ".join(bits)
+marks = []
+for i, (n, _, _) in enumerate(FORM):
+    d = sec_desc(i, n); lab = re.sub(r"^Turn \d+$", "Turn", n)
+    marks.append((SEC_START[n], lab + (f" · {d}" if d else "")))
+STOP = PLAN.get("stop") if PLAN else None
 def marks_line():
     tk, pos = [], 0
-    for b, label in marks:
+    events = [(b, "mark", label) for b, label in marks] + ([(STOP["bar"] - 1, "stop", "")] if STOP else [])
+    for b, kind, label in sorted(events):
         if b > pos: tk.append(f"s{STD[BAR]}*{b-pos}")
-        tk.append(f'\\mark \\markup \\box "{label}"'); pos = b
+        if kind == "mark":
+            if b > 0: tk.append('\\bar "||"')
+            tk.append(f'\\mark \\markup \\box \\small "{label}"')
+        else: tk.append('<>^\\markup \\italic "the band silent"')
+        pos = b
     tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
+# footer notes: the song's key moments, read from the record and the plan
+_hi = max(n["midi"] for n in mel); _top = next(n for n in mel if n["midi"] == _hi)
+_PN = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
+_tw = _top["text"] or "(held)"
+FOOT = " · ".join(x for x in [f"Bar {STOP['bar']}: the band silent" if STOP else "",
+                              f"the top note, {_PN[_hi % 12]}{_hi // 12 - 1}, on “{_tw}” (bar {_top['on'] // BAR + 1})",
+                              f"{KROOT.replace('b', '♭').replace('#', '♯')} {'minor' if MINOR else 'major'}"] if x)
 TEMPO = f"\\tempo 4. = {BPM}" if METRE == "6/8" else f"\\tempo 4 = {BPM}"
 GLOBAL = f"\\key {lyroot(KROOT)} \\{'minor' if MINOR else 'major'} \\time {METRE} {TEMPO}"
 
 ly = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
       '\\paper { #(set-paper-size "letter") print-page-number = ##t '
-      'oddFooterMarkup = \\markup \\fill-line { \\fromproperty #\'header:title "Words and music: Jason Bryant" \\fromproperty #\'page:page-number-string } evenFooterMarkup = \\oddFooterMarkup }',
-      f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" tagline = ##f }}']
+      'oddFooterMarkup = \\markup \\column { \\fill-line { \\small \\fromproperty #\'header:footnotes } \\fill-line { \\small "Words and music: Jason Bryant" \\fromproperty #\'page:page-number-string } } evenFooterMarkup = \\oddFooterMarkup }',
+      f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" poet = "{A.style}" footnotes = "{FOOT}" tagline = ##f }}']
 def lyric_sheet():
     secs = list(locked.items()); total = sum(len(l) + 2 for _, l in secs); acc, cut = 0, len(secs)
     for i, (_, l) in enumerate(secs):
@@ -352,6 +383,8 @@ def lyric_sheet():
             for l in lines: c.append('\\line { "' + l.replace('"', '\\"') + '" }')
         return "\n".join(c + ["}"])
     return '\\bookpart { \\header { subtitle = "Lyric sheet" } \\markup \\fontsize #0.5 \\fill-line { ' + col(secs[:cut]) + " " + col(secs[cut:]) + " } }"
+LAYOUT = '\\layout { \\context { \\Score \\override RehearsalMark.break-visibility = #begin-of-line-visible \\override RehearsalMark.self-alignment-X = #LEFT } }'
+ly.append(LAYOUT)
 ly.append("\\book {"); ly.append(f'\\bookOutputName "{SLUG}"'); ly.append(lyric_sheet())
 ly.append('\\bookpart { \\header { subtitle = "Lead sheet: melody, chords and words" } \\score { << \\new ChordNames \\chordNames '
           f'\\new Staff {{ \\clef "treble" \\compressMMRests << \\marks \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
@@ -364,14 +397,15 @@ for k in PINFO:
     s, n = part_staves(k); fs.append(s); tracks += [k] * n
 nstaves = 1 + sum(2 if PINFO[k]["staff"] == "grand" else 1 for k in PINFO)
 size = 15 if nstaves <= 6 else (13 if nstaves <= 9 else 11)
-ly.append('\\bookpart { \\header { subtitle = "Full score" } \\score { << ' + "\n".join(fs) +
+_who = ", ".join([A.voice.lower()] + [PINFO[k]["name"].lower() for k in PINFO])
+ly.append('\\bookpart { \\header { subtitle = "Full score: ' + _who + '" } \\score { << ' + "\n".join(fs) +
           f' >> \\midi {{ }} \\layout {{ #(layout-set-staff-size {size}) \\context {{ \\Staff \\RemoveEmptyStaves \\override VerticalAxisGroup.remove-first = ##t }} '
           '\\context { \\DrumStaff \\RemoveEmptyStaves \\override VerticalAxisGroup.remove-first = ##t } } } }')
 ly.append("}")
 open(os.path.join(OUT, SLUG + ".ly"), "w").write("\n".join(ly))
 
 # the parts book: one part per player, with the section marks, chord names where asked, and the part's notes
-pb = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
+pb = ['\\version "2.24.0"', LAYOUT, f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
       '\\paper { #(set-paper-size "letter") }', f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" tagline = ##f }}',
       "\\book {", f'\\bookOutputName "{SLUG}_parts"']
 for k, d in PINFO.items():
