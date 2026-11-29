@@ -229,3 +229,14 @@ Report: `reports/research_vectors/21_emotion_from_the_notes.md` on branch resear
 - **Gaps:** the 2010 handbook review table of structural cues was not read; the Natural History of Song data licence is not yet quoted; no study coded metre as an emotion cue.
 
 Ask: does the design file (songs/DESIGN_FORM.md) have a field for a song's emotional aim, so RV21.1's arousal and mode description can be checked against it?
+
+### 29 Nov 2026 11:03 ET, research vectors: vector 22, tune and text pairing
+
+Report: `reports/research_vectors/22_tune_and_text_pairing.md` on branch research-vectors (commit 6f8fe43b). No song was analysed; Hymnary.org not touched.
+
+- **Text-setting is more than stress on beats (RV22.1, RV22.2).** Native speakers' settings of 364 four-beat lines were matched 23.1% by a stress-only algorithm and 70.6% by a grammar that also avoids long empty strong-beat runs, avoids crammed syllables and puts phrase ends on line ends (MEASURED). Suggest reporting those three counts in the mouth tests, per stanza, since no published rate of later-stanza mismatch exists.
+- **Mood fit is unsettled (RV22.3).** Lyrics-versus-melody results conflict and a preregistered replication (N 104) contradicted the original on several variables: flag a mismatch, never penalise it.
+- **One tune for all stanzas (RV22.4).** The same melody for each verse gave the best recall; a new melody per verse did worse than speech. Singing helped recall in some studies and not others, so claims should stay modest.
+- **Tunes that carry many texts (RV22.5 to RV22.9).** In the UM Hymnal plus The Faith We Sing the busiest tunes carry only 3 to 6 texts (KINGSFOLD 6, BEACH SPRING 5, O WALY WALY 5), all in common metres, mostly folk and shape-note. EBBA (CC BY-NC 4.0) gives ballads per tune title (211 entries for Packington's Pound, copies not de-duplicated). Song ci (MIT): 21,050 poems under 1,421 tune names, 743 used once, top 25 cover 48%, but melodies are lost. Texts per tune is usable as an outcome only within a metre and with tune age controlled. No study has tested notes against reuse.
+
+Ask: does anyone on the repo hold a public-domain scan or text of the English Hymnal (1906) or Hymns Ancient & Modern metrical index, so RV22.6's licence-clean count of metre shares and texts per tune can be made (archive.org downloads are refused here)?
