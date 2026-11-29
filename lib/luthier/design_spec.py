@@ -76,7 +76,7 @@ def build(lyric, design, N=1000):
     def shape_(sec, i, c):      # of a contour the engine reads the shape's name, the peak's word and its degree; not the list of degrees (the 11:50 ruling)
         if not c or not c.get("shape"): return
         rules[f"{sec}:{i}"]["shape"] = dict(kind=c["shape"], peak=find(SY[sec][i], c["peak_word"]) if c.get("peak_word") else 0, degree=c.get("peak_degree"))
-    if tc and tc.get("contour"): shape_(cs, ci, tc["contour"]); rules[f"{cs}:{ci}"].pop("climb", None)
+    if tc and tc.get("contour"): shape_(cs, ci, tc["contour"])      # the cell keeps 749.288b's climb as well: up by a third or less, into the peak too
     for ls in design.get("line_shapes", []):
         if how.get(f"{ls['section']}:{ls['line'] - 1}", ["fresh"])[0] == "fresh" and f"{ls['section']}:{ls['line'] - 1}" not in gaps_keys: shape_(ls["section"], ls["line"] - 1, ls.get("contour"))
     for sd in (tc or {}).get("seeds", []):
@@ -119,10 +119,26 @@ def build(lyric, design, N=1000):
         if rules[key].get("pin"): hold_(key)
     spec["line_rules"] = dict(rules)
     return spec, SY
-def run(lyric, design, N=1000):
-    spec, SY = build(lyric, design, N); E = M.Engine(spec); r = E.run(N, spec["seed"])
+def run(lyric, design, N=1000, judge=True, keep=False):
+    spec, SY = build(lyric, design, N); spec["keep_pool"] = True; E = M.Engine(spec); r = E.run(N, spec["seed"])
     if not r.get("pick"): return dict(spec=spec, made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r.get("stats"))
-    ns = [dict(on=n["on"], dur=n["dur"], midi=n["p"], sec=n["sec"], line=n["line"], text=n.get("text"), stress=n.get("stress")) for n in r["pick"]["notes"]]
+    pick = r["pick"]["notes"]; judged = None
+    if judge:      # 749.300: the pick by the design's judge, among the living builds
+        import design_judge as J; tc = design.get("title_cell"); copies = {tuple([k.rsplit(":", 1)[0], int(k.rsplit(":", 1)[1])]) for k, v in spec["how"].items() if v[0] == "copy"}
+        ctx = dict(bar=E.BAR, beats=E.BEATS, tonic=NOTE[design["key"]["start"][0]] % 12 if len(design["key"]["start"].split()[0]) == 1 else pc(design["key"]["start"].split()[0]), title=(tc["line"]["section"], tc["line"]["line"] - 1) if tc else None)
+        rows = []
+        for c in E._pool:
+            L_ = collections.OrderedDict()
+            for n in c["notes"]: L_.setdefault((n["sec"], n["line"]), []).append(n)
+            g = J.gate(L_, spec["line_rules"], copies, spec["registers"])
+            if g: rows.append((None, g, c)); continue
+            t, per = J.score(L_, spec["line_rules"], ctx, copies); rows.append((t, per, c))
+        ok = [x for x in rows if x[0] is not None]
+        if ok:
+            best = max(ok, key=lambda x: (round(x[0], 6), -x[2]["charge"])); pick = best[2]["notes"]
+            judged = dict(living=len(rows), dropped=len(rows) - len(ok), the_pick=round(best[0], 4), its_scores={k: round(v, 3) for k, v in best[1].items()}, the_old_pick=next((round(x[0], 4) if x[0] is not None else x[1] for x in rows if x[2]["fp"] == r["pick"]["fp"]), None),
+                          quartiles=[round(sorted(x[0] for x in ok)[int(q * (len(ok) - 1))], 4) for q in (0.25, 0.5, 0.75, 1.0)], fp=best[2]["fp"], old_fp=r["pick"]["fp"])
+    ns = [dict(on=n["on"], dur=n["dur"], midi=n["p"], sec=n["sec"], line=n["line"], text=n.get("text"), stress=n.get("stress")) for n in pick]
     import song_from_lyric as SL; by = collections.OrderedDict(); LN = dict((n_, ls_) for n_, ls_ in lyric["sections"])
     for n in ns: by.setdefault((n["sec"], n["line"]), []).append(n)
     for (sec, i), v in by.items():      # word_start: the first note of each sung word (the parts' side asks for it)
@@ -133,6 +149,7 @@ def run(lyric, design, N=1000):
     kinds = {f["section"]: f["kind"] for f in design["form"]}
     rec = dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
                 melody=dict(made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r["stats"], notes=ns, stressed_on_beat=r["pick"].get("stressed_on_beat")), spec=spec)
+    rec["design_judge"] = judged; rec["pool"] = [dict(fp=c["fp"], charge=c["charge"], notes=[[n["on"], n["dur"], n["p"]] for n in c["notes"]]) for c in E._pool] if keep else None
     rec["form"] = [[n, kinds[n], len(b)] for n, b in spec["form"]]; rec["chords"] = {n: [c if isinstance(c, str) else " ".join(c) for c in b] for n, b in spec["form"]}
     if design.get("players"):
         import parts as PT; rec["parts"], rec["parts_honoured"] = PT.write(rec, design)
@@ -140,5 +157,7 @@ def run(lyric, design, N=1000):
 if __name__ == "__main__":
     L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); N_ = int(sys.argv[4]) if len(sys.argv) > 4 else 1000
     if len(sys.argv) > 5: D.update(json.load(open(sys.argv[5])))      # an overlay: entries the design's form does not yet carry
-    rec = run(L, D, N_)
+    rec = run(L, D, N_, judge=os.environ.get("DESIGN_JUDGE", "1") != "0", keep=os.environ.get("DESIGN_POOL", "0") == "1")
+    if rec.get("pool"): json.dump(dict(bar=rec["bar"], lines=[[n["sec"], n["line"]] for n in rec["melody"]["notes"]], pool=rec.pop("pool")), open(sys.argv[3].replace(".song.json", "") + ".pool.json", "w"))
+    rec.pop("pool", None)
     json.dump(rec, open(sys.argv[3], "w"), indent=1, default=float); print("survivors", rec.get("melody", rec).get("survivors"), "deaths", rec.get("melody", rec).get("deaths"))

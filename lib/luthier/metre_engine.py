@@ -924,6 +924,7 @@ class Engine:
             r = self.readings(c["notes"]); ch, dist = self.charge(r); c.update(readings=r, charge=ch, distance=dist, n=k)
             c["fp"] = hashlib.sha1(json.dumps([(n["on"], n["p"]) for n in c["notes"]]).encode()).hexdigest()[:12]; alive.append(c)
         if not alive: return dict(made=N, survivors=0, deaths=dict(deaths), stats=dict(self.stats))
+        if self.S.get("keep_pool"): self._pool = alive      # 749.300: the living builds kept for the design's judge
         least = min(c["charge"] for c in alive); near = [c for c in alive if c["charge"] <= least + 0.05]; pick = min(near, key=lambda c: c["distance"]); old_pick = pick["fp"]; j7 = None; pgate = None; cgate = None; chose_ = None
         if self.S.get("judge") == 7:                                                         # 860-863: the gate, the place a kept song usually stands, then readings whose direction is known
             try:

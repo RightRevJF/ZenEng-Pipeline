@@ -1,0 +1,55 @@
+"""design_judge.py (749.300): a build judged by rules for a good line and by its design. No song is read; each score has a rule's direction.
+Sources: research vector D1 part 2 (reports/research_vectors/30_D1_a_line_written_to_a_shape.md) and studies/production/song32/HOW_SONG_32_WAS_MADE.md.
+
+    lines = {(section, line): [note, ...]} with notes {on, dur, p, stress, text}; rules = the spec's line_rules; ctx = dict(bar, beats, scale_of, kind_of, tonic, title)
+    gate(lines, rules) -> None or the reason a build is dropped;  score(lines, rules, ctx) -> (total, per-score dict);  line_score(...) for one line
+"""
+import collections
+W = dict(S1=3, S2=3, S3=3, S4=2, S5=2, S6=2, S7=2, S8=2, S9=1)
+def _pins(rules, key, n):
+    r = rules.get(f"{key[0]}:{key[1]}", {}); p = {int(k) for k in (r.get("pin") or {})}
+    if r.get("seed"): p |= set(range(min(r["seed"][2], n)))
+    return p
+def gate(lines, rules, copies=(), registers=None):
+    for key, v in lines.items():
+        if registers:      # the design's own ranges: a returning line must sit in the range of the section it returns in (a pitch the design asks may pass)
+            r = registers.get(f"{key[0]}:{key[1]}") or registers.get(key[0]); pin = _pins(rules, key, len(v))
+            if r and any((n["p"] < r[1] or n["p"] > r[2]) and j not in pin for j, n in enumerate(v)): return f"outside its section's range: {key[0]} line {key[1] + 1}"
+        if key in copies: continue
+        ps = [n["p"] for n in v]; pin = _pins(rules, key, len(ps))
+        for j, (a, b) in enumerate(zip(ps, ps[1:])):
+            if j in pin and j + 1 in pin: continue
+            d = b - a
+            if abs(d) == 6 or abs(d) > 7: return f"a leap of {abs(d)} semitones inside {key[0]} line {key[1] + 1}"
+    return None
+def line_scores(v, rule, ctx):
+    ps = [n["p"] for n in v]; mv = [b - a for a, b in zip(ps, ps[1:])]; out = {}; bar, beats = ctx["bar"], set(ctx["beats"]); onb = lambda n: (n["on"] % bar) in beats
+    lp = [(j, d) for j, d in enumerate(mv) if abs(d) >= 5 and j + 1 < len(mv)]
+    if lp: out["S1"] = sum(1 for j, d in lp if 0 < abs(mv[j + 1]) <= 2 and (mv[j + 1] > 0) != (d > 0)) / len(lp)
+    if mv:
+        st = sum(1 for d in mv if abs(d) <= 2) / len(mv); out["S2"] = 1.0 if 0.5 <= st <= 0.8 else max(0.0, (st - 0.2) / 0.3) if st < 0.5 else max(0.0, (1.0 - st) / 0.2)
+    out["S3"] = 1.0 if max(ps) - min(ps) > 2 else 0.0
+    sh = rule.get("shape")
+    if sh and sh["kind"] in ("climb", "arch") and min(sh["peak"], len(ps) - 1) > 0:
+        pk = min(sh["peak"], len(ps) - 1); rise = ps[pk] - min(ps[:pk + 1]); up = [d for d in mv[:pk] if d > 0]
+        if rise > 0 and up: out["S4"] = max(0.0, 1.0 - max(up) / rise)
+    if sh:
+        pk = min(sh["peak"], len(ps) - 1); out["S5"] = 0.5 * onb(v[pk]) + 0.5 * (v[pk]["dur"] >= max(n["dur"] for n in v[:-1] or v))
+    stn = [n for n in v if n.get("stress")]
+    if stn: out["S6"] = 1.0 if onb(stn[-1]) else 0.0
+    top = max(ps); at = [j for j, p in enumerate(ps) if p == top]; pin = set(int(k) for k in (rule.get("pin") or {}))
+    out["S7"] = 0.0 if all(not v[j].get("stress") and j not in pin for j in at) else 1.0
+    return out
+def score(lines, rules, ctx, copies=()):
+    tot = collections.defaultdict(float); cnt = collections.defaultdict(int)
+    for key, v in lines.items():
+        if key in copies: continue
+        for k, x in line_scores(v, rules.get(f"{key[0]}:{key[1]}", {}), ctx).items(): tot[k] += x; cnt[k] += 1
+    t = ctx.get("title")      # S8, S9: the refrain under a designed title
+    if t and t in lines:
+        topc = max(n["p"] for n in lines[t]); oth = [v for k, v in lines.items() if k[0] == t[0] and k != t]
+        if oth: tot["S8"] += 1.0 if any(max(n["p"] for n in v) >= topc - 2 for v in oth) else 0.0; cnt["S8"] += 1
+        l2 = lines.get((t[0], 1))
+        if l2 is not None: tot["S9"] += 0.0 if l2[-1]["p"] % 12 == ctx["tonic"] else 1.0; cnt["S9"] += 1
+    per = {k: tot[k] / cnt[k] for k in tot}; w = sum(W[k] for k in per)
+    return (sum(W[k] * per[k] for k in per) / w if w else 0.0), per
