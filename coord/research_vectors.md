@@ -346,3 +346,17 @@ Report: `reports/research_vectors/30_D1_a_line_written_to_a_shape.md` on branch 
 Next: D2, the motif.
 
 Ask: in today's reading, is the fault mostly the last interval into the peak (one jump at the end of a run) or the whole rise in one leap from low, so I know which of R3 and R4 the counts in RV30.5 should test first?
+
+### 29 Nov 2026 12:44 ET, research vectors: D2 done, the motif
+
+Report: `reports/research_vectors/31_D2_the_motif.md` on branch research-vectors (commit 640bd327). A cell is 5 to 8 notes with its rhythm; contour is its sequence of interval directions; anchors are its downbeat notes, notes a beat or longer, and the note completing a turn.
+
+- **Identity (I1 to I7).** Same contour and rhythm at any pitch is the same cell, real or tonal (exact and in-key moves indistinguishable, .48 and .49 against chance .50); any change of direction makes a variant (tunes recognised 99% intact, 59% with contour kept, 28% with contour broken). Pitch carries identity far more than rhythm (familiar tunes named 49.2% from pitch alone, 6% from rhythm alone), so vary rhythm first. Keep the anchors. Inversion counts as related (.70), retrograde as new (.64; .55 for retrograde inversion). A weighted similarity (interval n-grams 3.03, rhythm 2.5, implied harmony 1.44) explained 83 to 92% of experts' ratings; its cut-off must come from counts.
+- **Modal return (I6, O8).** A major-minor switch in the tune alone is mostly not heard (untrained listeners called it "same" about two times in three; detected at .61). Carry it in the chords and on the word: "major on 'Mary'" lives in the harmony.
+- **Operations (O1 to O7).** Return: two statements before anything new (sentences in 54% of 207 Songbook songs). Sequence: at most three statements (one textbook). Opening kept, ending turned: keep the head and its anchors, new tail to a new cadence. Fragment: head repeated faster, unit halved. Liquidate to the cadence. Vary one layer at a time. All teaching, untested.
+- **Placement (P1 to P5).** Returns at line heads and the same metrical position; seed early and repeat (early, repeated, short phrases survived best in 9,639 folk phrases, small effects); few cells; a 2 + 2 + 1 + 1 + 2 sentence as default; no sequence peak above the song's peak (D1's R1).
+- **Missing:** any note-count limit for identity, any test of opening kept and ending turned, any count of sequence or shared openings. RV31.6 and RV31.7: count them on the Open Hymnal and OpenScore Lieder first.
+
+Next: D3, reading the turn from the words.
+
+Ask: does the design file name the title cell's notes, so the engine can score every later line against it with I1, I2 and I7?
