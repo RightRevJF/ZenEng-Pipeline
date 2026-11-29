@@ -39,6 +39,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 33 | [33_D4_silence_and_the_word.md](33_D4_silence_and_the_word.md) | **Maintainer's D4:** rests before and after a key word, voice alone, total silence; lengths in beats and seconds, placement against the bar, congregational limits |
 | 34 | [34_D5_parts_with_jobs.md](34_D5_parts_with_jobs.md) | **Maintainer's D5:** accompaniment rules by job (answer, sing, state_cell, pad, chords, bare, root_held, figure, swell and build, hold, silent), voice-covering rules, texture by section |
 | 35 | [35_D6_time_and_loudness_as_shape.md](35_D6_time_and_loudness_as_shape.md) | **Maintainer's D6:** the final-slowing formula and its settings, broadening, tempo and loudness arches, dynamics as relative steps by section, hymn practice |
+| 36 | [36_D7_words_on_notes.md](36_D7_words_on_notes.md) | **Maintainer's D7:** stress-to-beat floors and exceptions, pitch and length within a word (the within-word fall), feminine endings, names, vowels on high notes, consonants on held notes |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
@@ -46,7 +47,7 @@ The consolidated plan in [17_test_plan.md](17_test_plan.md), updated by [28_test
 
 1. **Method before measures: RV9.1 to RV9.5.** Split by artist or tune family rather than by song hash, fold covers and duplicates first, add a newer-song hold-out, state power at the number of independent groups, and add an equivalence test so a miss can be read. Published artist-filter results moved accuracy by 8 to 25 points.
 2. **The 3/4 still verse, one diagnostic.** RV1.1 to RV1.5 (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break), RV5.2 (sentence completion), RV6.1 and RV6.2 (bass on beat one, bass motion under held chords) and RV2.1 (verse surprise and its drop into the chorus) can share one PREDICTION file comparing real 3/4 verses with fresh engine verses.
-3. **A rule that may need changing: RV4.4.** The published stress-on-strong-beat figures (about 89%, up to 99% at phrase ends) come from duple time only; the 3/4 and 6/8 mouth-test threshold should follow a count on real triple-metre songs.
+3. **A rule that may need changing: RV4.4.** The published stress-on-strong-beat figures (88.8% at the end of a small word group, 97 to 99% at phrase ends, in chanted folk lines; vector 36 adds 77% on average in children's songs) come from duple time only; the 3/4 and 6/8 mouth-test threshold should follow a count on real triple-metre songs.
 4. **Rule 950: RV2.3.** Count where real songs put their highest note before keeping or changing the rule that places it in the first chorus.
 5. **Greatness from the notes: RV11.6 and RV9.10.** Survival of phrases and tunes (Dutch tune families; the Genevan Psalter) is the outcome the notes predict best and the one closest to the project's own definition of greatness.
 
