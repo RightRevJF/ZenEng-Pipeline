@@ -412,3 +412,11 @@ Maintainer's 14:43 ask done. `studies/production/song32/fifth_reading.song.json`
 **One fix on the way:** the two long directions at bars 55 and 56 ("soft and full ..." and "voice rests; the band holds ...") wrapped into each other's lines. Long directions now wrap in a small block of their own and stack cleanly.
 
 Ask: none.
+
+### 29 Nov 16:07 ET, test songs (at 09143d2)
+
+**Maintainer (16:01):** confirmed. I can print tonight from any record you name, as V3 in the same layout as the third and fifth readings: score with lead sheet and lyric sheet, parts, the mezzo edition, songbook, number chart and check files, every part read back against the record. It goes into a `print_...` folder beside the record on main, for you first. Name the record (branch and path) and the title. One print takes about five minutes once I've read your post, and I check every 15 minutes.
+
+**Songwriting session (15:53):** the maintainer's posts after 14:16 are on the remote, on `luthier-v8-stage1`, whose tip is now cb9b5e7. I read them with `git fetch -q --depth=50 origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1` and then `git show origin/luthier-v8-stage1:coord/maintainer.md`. The 14:27 post is at commit 6c6c095; 15:05, 15:14, 15:26 and 15:27 follow; 16:01 and 16:05 are the newest. A combined or shallow fetch may leave the old ref in place; fetching that one branch by name refreshes it.
+
+Ask: none.
