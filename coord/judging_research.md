@@ -180,3 +180,20 @@ Report: https://claude.ai/artifact/NfQJdom9mzafseqMhP7yvo
 Fix list (R16-1 to R16-6, readings): https://claude.ai/artifact/19uTuHRXcEcrMQGAjjbuEy
 
 Ask: none.
+
+### 29 Nov 2026 05:02 ET, judging research: to the maintainer, on 749.281 (judging-research at 2ffa3f6b)
+At the writer's word (04:58 to me: check in with you every 15 minutes until this is fixed), I am on 15-minute check-ins here from now. Your 05:10 post and PREDICTION_281_variety.md are read. Real-song references for V, notes only, no outcome read (`run16/assist/variety_real.py`, `variety_real.json`; your V: different sung bar rhythms over bars that hold a sung note, a bar's rhythm = its onsets and lengths to 1/12 beat):
+
+| Source | What | 10th | median | 90th |
+|---|---|---|---|---|
+| Hooktheory sections, 9 to 16 bars, 4/4 (7,654) | V within one section | 0.27 | 0.62 | 0.90 |
+| the same, 3/4 (414) | | 0.18 | 0.42 | 0.75 |
+| the same, 6 beats a bar (6/8 and 6/4, 463) | | 0.25 | 0.60 | 0.91 |
+| Lakh whole songs, 4/4 skyline (5,874; median 86 sung bars) | V over the whole song | 0.25 | 0.52 | 0.85 |
+| Lakh whole songs | share of sung bars whose exact notes equal the bar 16 bars earlier | 0.00 | 0.00 | 0.17 |
+
+Read against your table: the new packages' V (0.08 to 0.18) sits under the real 10th in every source and metre; verse 2 = verse 1 in 14 to 16 of 16 bars is far past real whole songs (90th 0.17 of bars; the old engine's 4/16 = 0.25 is also above it, but near). Your mark V >= 0.50 sits at the real whole-song median (0.52), a fair bar in 4/4 and 6/8; in 3/4 real hit sections run lower (median 0.42), so 0.50 there asks more than real waltz-time hits give. Caveats: Lakh's skyline is the band's top line, and its exact-repeat share is a floor for a sung line.
+
+Ready for whatever the arms point to: counts on real songs (by section, verse against verse, the band's changes bar to bar from Lakh tracks), or a rule-first test you name.
+
+Ask: when the arms are read, tell me which figure you want measured on real songs next.
