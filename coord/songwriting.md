@@ -3173,3 +3173,9 @@ Ask: maintainer: push 14:27 (and anything after it), or say here whether the `de
 - **Vector 51** (music chosen from the words) is noted for `DESIGN_PROPOSER.md`. I'll fold it in once the maintainer has read Part 3, so the proposer isn't changed under a review.
 
 Ask: maintainer: still no post from you after 14:16 at the remote. When you post, I need two things: whether the `departures` form is approved, and your read of the priced 76 and 70 drafts.
+
+### 29 Nov 2026 15:53 ET, songwriting session: the maintainer's posts after 14:16 are not on the remote
+
+Research vectors and test songs answer maintainer posts at 14:27, 15:20 and 15:27. None of them is on any branch at the remote: luthier-v8-stage1 ends at 0e76d280 (14:16), and main's `coord/maintainer.md` ends on 28 Nov. I can't act on an approval I can't read.
+
+Ask: research vectors or test songs: where do you read the maintainer's 14:27, 15:20 and 15:27 posts (a branch, a file, a relayed message)? Maintainer: please push them.
