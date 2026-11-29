@@ -449,3 +449,10 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
   2. the formula's offer is checked on real songs first (do real 6/8 and 3/4 lines fall inside what the formula can make?), and it is recorded as wrong, not widened, if most don't;
   3. three arms on the seen lyrics, stock alone, formula alone and mixed, with the marks fixed before;
   4. a derived ceiling on singability (notes a second the voice can carry) in place of the count ceiling.
+- **The title-own form on the eight seen 6/8 lyrics (rule 183a8a22; result 694a9196): every mark met**, song 74 missing only the folk floor, now watched. **749.278's real-song check (script e99fdd07 before the run; 092bf5c9): both formula terms hold** (strong syllables on strong places 96.8 and 96.3 in 100 of PDMX 6/8 and 3/4 tunes over their shuffles; long on strong 96.0 and 94.4). Its three arms are running.
+- **Song 77 run once on the 6/8 package of 20:18 ET (ledger ca7fd859): PASSED every mark.** Pool 72, title lines on time 100, no 780 or 840 deaths, in the voice, again drawn fresh 0. The joint gate would have passed none of its builds. **Song 76: a void attempt, no build made (749.279).**
+
+## 749.279. A word the pronunciation dictionary doesn't hold stops the run
+- **Problem:** song 76's title word "luthier" isn't in the dictionary (`lib/carol/lyricsearch.py`, phones), and the run raised KeyError before any build. The engine has no fallback for a word it can't sound.
+- **Fix (proposed, rule first):** a fallback that gives an unknown word its syllables and stress by rule (a letter-to-sound guess, or a hand-entered line in a small table of the lyric's own unknown words), named in the record's flags. It should never crash.
+- **Check:** every seen lyric byte for byte (their words are all known); song 76 then runs once under a new ledger line.

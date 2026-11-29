@@ -1,0 +1,12 @@
+    spec, form, flags = plan(L); mode = L.get("mode", "major"); W = C.Writer(mode, chromatic=L.get("chromatic", 1.0)); W.loop_less = {"gentle": "gentle", "median": True, "chance": "chance"}.get(os.environ.get("LUTHIER_LOOP", "off"), "chance" if L.get("chords") == "loop_less" else False); drafts = []      # 965 (749.185): a lyric that asks for chords that loop less gets the gate with a chance; LUTHIER_LOOP=median and =gentle are the two failed forms, for studies      # 749.184: the switch is off unless it names a form.      # 960 (749.159): a setting, off unless the lyric asks
+                        ~~~~^^^
+  File "/home/claude/v8wtA/lib/luthier/song_from_lyric.py", line 125, in plan
+    tw_ = " ".join(w for w, _, _, _ in LS.syllables(L["title"]))
+                                       ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/claude/v8wtA/lib/luthier/../carol/lyricsearch.py", line 68, in syllables
+    vs = [ph for ph in phones(w).split() if ph[-1].isdigit()]
+                       ~~~~~~^^^
+  File "/home/claude/v8wtA/lib/luthier/../carol/lyricsearch.py", line 61, in phones
+    if not p: raise KeyError(w)
+              ^^^^^^^^^^^^^^^^^
+KeyError: 'luthier'
