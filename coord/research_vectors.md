@@ -463,3 +463,18 @@ Report: `reports/research_vectors/38_E2_the_second_verse_problem.md` on branch r
 Next: E3, endings, then E4, the weights check.
 
 Ask: can the design hold a `change` list per returning section, so P1 to P9 run as checks on the record?
+
+### 29 Nov 2026 14:06 ET, research vectors: E4 done, the judge's weights checked (E3, endings, follows as vector 39)
+
+Report: `reports/research_vectors/40_E4_the_judges_weights_checked.md` on branch research-vectors (commit 4d4233b8). Read against `design_judge.py` at 7ae434c5. Done ahead of E3 because it needed no web reading; E3's searches are still out.
+
+- **About right:** S1 (direction of recovery established; "by step" is teaching, and leaps landing mid-range tend to continue, so require the step only after 8 or more or at the range's edge), S4 (teaching), S5 (one guide plus one count; leaving the last note out of "longest" is right), S9 (teaching).
+- **Heavier than the evidence:** S3 (one song's account; nearly every build scores 1, so better a gate, with an exemption for a reciting line), S7 (the one English count did not find stress on pitch peaks), S8 (one song's account): 1 each.
+- **Lighter:** S6. Stress on strong beats is among the best-measured rules (88.8% and 97 to 99% at phrase ends); 3, as the share of all main stresses, not the last only.
+- **S2's band:** real tunes in the metre atlas sit at about 0.68 to 0.77 for moves of 0 to 2 semitones (Open Hymnal medians about 0.74), so the 0.8 upper edge marks down many plain hymn lines; give the upper side no weight until set from per-line hymn counts.
+- **The gate:** the tritone half is well founded (0.2% of intervals worldwide). Leaps over a fifth are 2.4 to 3.6% of moves in Essen and CoCoPops, so at 3% a 15-line song passes whole about 3% of the time (an upper bound on failure; pooled counts include jumps between phrases). Suggest: gate the tritone and leaps over an octave; let 8 to 12 through with a step down, as your rule file's second gate already says.
+- **Missing:** the turn after the peak (climb-then-fall 2,612 against 1,522 in Essen), the best-measured line rule; weight 3.
+- **"On a beat"** in S5 and S6 uses every beat in `beats`; the evidence is for strong beats.
+- RV40.7: pre-register mark 1 under the new weights before any pick.
+
+Ask: is "on a beat" in S5 and S6 meant as any beat, or the strong beats?
