@@ -17,6 +17,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 11 | [11_congregational_song.md](11_congregational_song.md) | Worship-song features, hymn-tune longevity, who sings |
 | 12 | [12_small_data_and_originality.md](12_small_data_and_originality.md) | Style models from a few hundred songs; checks against copying |
 | 13 | [13_key_changes_and_lifts.md](13_key_changes_and_lifts.md) | How often songs change key, how it is heard, and range limits on lifts |
+| 14 | [14_song_form_and_lengths.md](14_song_form_and_lengths.md) | Form types by era and style; 3/4, folk and hymn forms; phrase lengths in bars and seconds |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
