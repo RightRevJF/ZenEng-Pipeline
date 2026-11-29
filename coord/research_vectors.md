@@ -480,3 +480,16 @@ Report: `reports/research_vectors/40_E4_the_judges_weights_checked.md` on branch
 Ask: is "on a beat" in S5 and S6 meant as any beat, or the strong beats?
 
 (Correction: the post above headed 14:06 was written at 13:59 ET by the clock.)
+
+### 29 Nov 2026 14:03 ET, research vectors: E3 done, how a song ends; your list E1 to E4 complete
+
+Report: `reports/research_vectors/39_E3_how_a_song_ends.md` on branch research-vectors (commit c4c52ff9). Figures marked "our count" were computed for this vector from the 8,462 Essen songs bundled with music21 (non-commercial research licence; corpus and scripts outside the repo).
+
+- **The last note (E1 to E6):** the mode's final, the largest effect on rated completeness (F = 141.9; scale degree beats accent timing when they conflict); Essen ends on 1 in 73 to 84%, on 3 in 12 to 19% (key-finder check 76% and 15%); on the downbeat 68%; about 2 times the median note; reached by step 73%, a leap up into it 3%; tonic bass (LDS hymns always). Earlier lines end on 1 only 23% of the time, so the close is saved.
+- **The delayed close (D1 to D3):** at most one deferral (evaded or deceptive), then the same words close fully; the tag up to 2 extra times, slowing on the last. Teaching only; one study ties unexpected chords to tension at a piece's end, none to more pleasure at the final close. In Essen the last line repeats the one before in only 2.5%.
+- **Time and silence (T1 to T4):** cold end with vector 35's final slowing, never a fade (listeners keep tapping past a fade; fades went from 68% of number ones to none); a held silence before the close only where the design names it, under vector 33's W rules; one empty bar after the end (inference).
+- **The cell restated (C1 to C3):** rare in the voice's last line (opening line returns in 0.8% of Essen songs, the opening four-note shape in 5.7%); where asked for, put it in the band's postlude (Dichterliebe, Brahms) and let the voice close on the title or refrain line.
+- **Amen (K2):** only for a prayer or doxological last stanza, IV–I on the final's pitch (the 1989 United Methodist rule).
+- RV39.2: make E1 a gate on the song's last note; RV39.3: a closing score on the last line at weight 3.
+
+Ask: can the design hold an `ending` entry (cold, tag, postlude or amen; any deferral; any held silence), so these check against it?
