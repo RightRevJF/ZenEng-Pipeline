@@ -12,8 +12,11 @@ Models: variable-order Markov, orders 0 to 3, PPM with Witten-Bell escape (as Wi
             engine's own idiom, not an outside corpus.
 Figures: n-grams of 3 to 5 events (both viewpoints) stated at least 3 times in the build; a figure's gap is the
   mean over its 2nd and later statements of (IC_long - IC_short) per event.
+  With --record song.json, figures are also matched on the scale's ladder (moves in scale steps on each section's
+  own scale from spec.scale and spec.scale_by, with the duration class), so a figure restated at another degree
+  counts as the same figure; such figures are printed with the tag 'ladder'.
 """
-import gzip, json, math, sys, collections, time
+import gzip, json, math, sys, collections, time, bisect
 
 MAXO = 3
 def dur_class(a, b):
@@ -48,6 +51,18 @@ class Counts:
             p = lam * cnt.get(sym, 0) / n + (1 - lam) * p
         return p
 
+def ladder_steps(notes, lines, scale_of):
+    """Per note (None at a line start): the move in scale steps on the section's own scale (vector 55, ladder).
+    scale_of(section) -> sorted pitch classes; a note off the scale is placed on the nearest scale degree below."""
+    out = []
+    def idx(p, pcs):
+        lad = [o * 12 + pc for o in range(0, 11) for pc in pcs]
+        return bisect.bisect_right(lad, p) - 1
+    for j, (on, du, p) in enumerate(notes):
+        if j == 0 or lines[j] != lines[j - 1]: out.append(None); continue
+        pcs = scale_of(lines[j][0]); out.append((idx(p, pcs) - idx(notes[j - 1][2], pcs), dur_class(notes[j - 1][1], du)))
+    return out
+
 def build_events(b, lines):
     ev = events(b["notes"], lines); seqs = []; cur = []
     for e in ev:
@@ -66,8 +81,12 @@ def count_build(seqs):
             for i, x in enumerate(sym): cs[v].add(sym[max(0, i - MAXO):i], x)
     return cs
 
-def main(path, pick=None):
+def main(path, pick=None, record=None):
     t0 = time.time(); d = json.load(gzip.open(path)); lines = [tuple(x) for x in d["lines"]]
+    scale_of = None
+    if record:
+        sp = json.load(open(record))["spec"]; base = sorted(sp["scale"]); by = {k: sorted(v) for k, v in (sp.get("scale_by") or {}).items()}
+        scale_of = lambda sec: by.get(sec, base)
     builds = d["pool"]; per = [build_events(b, lines) for b in builds]
     pool = [Counts(), Counts()]; own = []
     for ev, seqs in per:
@@ -96,14 +115,30 @@ def main(path, pick=None):
                 for n in (3, 4, 5):
                     if i + n <= len(s): starts[tuple(s[i:i + n])].append(k + i)
             k += len(s)
+        if scale_of:
+            lad = ladder_steps(builds[bi]["notes"], lines, scale_of); lseqs = []; cur = []
+            for e in lad:
+                if e is None:
+                    if cur: lseqs.append(cur)
+                    cur = []
+                else: cur.append(e)
+            if cur: lseqs.append(cur)
+            lstarts = collections.defaultdict(list); k = 0
+            for s2 in lseqs:
+                for i in range(len(s2)):
+                    for n in (3, 4, 5):
+                        if i + n <= len(s2): lstarts[("ladder",) + tuple(s2[i:i + n])].append(k + i)
+                k += len(s2)
+            for g, pos in lstarts.items():
+                if g not in starts: starts[g] = pos
         figs = []
         for g, pos in starts.items():
             if len(pos) < 3: continue
-            later = pos[1:]; n = len(g)
+            later = pos[1:]; n = len(g) - (1 if g and g[0] == "ladder" else 0)
             gap = sum(icl[p + j] - ics[p + j] for p in later for j in range(n)) / (len(later) * n)
             first_long = sum(icl[pos[0] + j] for j in range(n)) / n
             figs.append((gap, first_long, len(pos), g))
-        figs.sort(reverse=True)
+        figs.sort(key=lambda f: f[0], reverse=True)
         rows.append(dict(fp=builds[bi]["fp"], mean_long=sum(icl) / len(icl), mean_short=sum(ics) / len(ics), figs=figs))
     # thresholds from the pool itself
     allgaps = sorted(f[0] for r in rows for f in r["figs"])
@@ -120,4 +155,6 @@ def main(path, pick=None):
             for f in r["figs"][:5]: print("   gap %.2f  first IC_long %.2f  stated %d  %s" % f)
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    a = sys.argv[1:]; rec = None
+    if "--record" in a: i = a.index("--record"); rec = a[i + 1]; del a[i:i + 2]
+    main(a[0], a[1] if len(a) > 1 else None, rec)
