@@ -361,6 +361,15 @@ class Engine:
         return 0.6 if self.MV[3] == 1.0 else 0.6 / (0.6 + 0.4 * self.MV[3])
     def again(self, rng, src, src_st0, sy, U, sec, i, tmin, slot):
         """712: the source's onsets and pitches fitted to new syllables; 772: a stressed opening drops its source's pickup."""
+        if self.S.get("again_own") and len(src) == len(sy):      # trial (749.282), off: the source's pitches in order, the onsets placed for this line's own words by the 749.278 formula
+            fo_ = self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, False)
+            if fo_:
+                if self.S["metre"] == "6/8": ok3_ = lambda o: sum(1 for t in o if t % self.BAR == 0) >= sum(1 for t in o if t % self.BAR == self.BAR // 2)      # 749.282c: J3's order kept inside the line
+                else: ok3_ = lambda o: (lambda b: b[0] >= b[1] and b[0] >= b[2])([sum(1 for t in o if t % self.BAR == self.BAR // 3 * i) for i in range(3)])
+                fo3_ = [x_ for x_ in fo_ if ok3_(x_[0])]; fo_ = fo3_ or fo_
+                top_ = max(f_ for _, f_ in fo_); o_ = rng.choices([x_ for x_, _ in fo_], [math.exp(float(self.S["again_own"]) * (f_ - top_)) for _, f_ in fo_])[0]; self.stats["749.282: a line sung again, its rhythm placed for its own words"] += 1
+                return [(t_, p_) for t_, (_, p_) in zip(o_, src)]
+            self.stats["749.282: the formula has no way for this line; the stock"] += 1
         floor = max(tmin, 0) if (sy[0][1] and not src_st0 and src[0][0] < 0) else tmin
         if floor != tmin: self.stats["772: a line sung again, stressed opening: its source's pickup dropped"] += 1
         keep = [(t, p) for t, p in src if t >= floor] or src[-1:]
