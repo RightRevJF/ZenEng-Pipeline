@@ -723,6 +723,15 @@ class Engine:
             # trial (749.226): a line of three sung bars holds its last note through the padded bar at the kept table's held-bar share; otherwise the bar rests
             for j, n in enumerate(flat):
                 if (j + 1 == len(flat) or (flat[j + 1]["sec"], flat[j + 1]["line"]) != (n["sec"], n["line"])) and self.SUNGB.get(id(self.LINES[n["sec"]][n["line"]])) == 3 and self.SLOTS[n["sec"]][n["line"]] == 4 and rng.random() < self.S.get("held_bar_share", 0): n["dur"] = max(n["dur"], self.line_start(n["sec"], n["line"]) + 4 * self.BAR - self.BEAT - n["on"])
+        if self.S.get("summit"):                                                            # 749.286 (design): the named note is the song's one highest
+            s_sec, s_line, s_k = self.S["summit"]; ln_ = [n for n in flat if (n["sec"], n["line"]) == (s_sec, s_line)]
+            if s_k < len(ln_):
+                n = ln_[s_k]; M_ = max(x["p"] for x in flat if x is not n)
+                if n["p"] <= M_:
+                    ch_ = self.chord_at(n["on"]); q_ = next((q for q in range(M_ + 1, M_ + 5) if q % 12 in ch_ and q % 12 in self.SCALE), None) or next(q for q in range(M_ + 1, M_ + 4) if q % 12 in self.SCALE)
+                    # no more than an octave from the notes beside it (the rule file's mark 3; its text said a ninth, the mark governs)
+                    nb_ = ([ln_[s_k - 1]["p"]] if s_k > 0 else []) + ([ln_[s_k + 1]["p"]] if s_k + 1 < len(ln_) else [])
+                    if all(abs(q_ - x) <= 12 for x in nb_): n["p"] = q_; self.stats["749.286: the summit raised over every other note"] += 1
         if self.S.get("lean"):                                                              # trial (749.285), off: an unstressed one-syllable word an eighth before a stressed syllable on a beat begins a sixteenth later
             for j in range(len(flat) - 1):
                 n = flat[j]; nx = flat[j + 1]; same = lambda a_, b_: (a_["sec"], a_["line"]) == (b_["sec"], b_["line"])
@@ -801,6 +810,9 @@ class Engine:
         if self.S.get("target") and not self.runs_ok([n["p"] for n in (getattr(self, "as_sung", None) or (lambda x: x))(ns)], self.RUN): return "926: a run of one pitch longer than the kept song's longest, across the lines"
         med = lambda sec, lines=None: float(np.median([n["p"] for n in ns if n["sec"] == sec and (lines is None or n["line"] in lines)]))
         for gte in self.S.get("gates", []):
+            if gte["type"] == "summit":                                                       # 749.286
+                ln_ = by[(gte["at"][0], gte["at"][1])]; top_ = max(n["p"] for n in ns)
+                if gte["at"][2] >= len(ln_) or ln_[gte["at"][2]]["p"] != top_ or sum(1 for n in ns if n["p"] == top_) != 1: return "design: the summit"
             if gte["type"] == "median above" and med(gte["a"], gte.get("a_lines")) < med(gte["b"]) + gte["by"]: return "design: " + gte["name"]
             if gte["type"] == "top only in" and (max(n["p"] for n in ns) != gte["pitch"] or any(n["p"] >= gte["pitch"] and [n["sec"], n["line"]] not in gte["lines"] for n in ns)): return "design: " + gte["name"]
             if gte["type"] == "plan lift":                                                    # 838: the chorus's median over the verse's within two semitones of the song's plan

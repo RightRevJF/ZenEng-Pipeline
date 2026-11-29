@@ -408,6 +408,11 @@ def plan(L):
         spec["place_shift"] = ps_
     if os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8": spec["pickup_beat"] = 18      # trial (song 74), off: a line may begin up to one beat (three eighths) before its bar line
     if os.environ.get("LUTHIER_TITLE_OWN", "0") == "1" and metre != "4/4": spec["title_own"] = True      # trial (songs 74/75), off: a title line's rhythm is made for the title
+    ds_ = L.get("design") or {}      # 749.286: the design layer. A lyric without "design" is untouched
+    if ds_.get("summit"):
+        sm_ = ds_["summit"]; sy_s_ = next(s_ for nm_, _, s_ in sung if nm_ == sm_["section"])[sm_["line"] - 1]; ix_ = [i_ for i_, x_ in enumerate(sy_s_) if x_[0].lower() == sm_["word"].lower()]
+        if not ix_: raise SystemExit(f"design: the summit's word {sm_['word']!r} is not in {sm_['section']} line {sm_['line']}")
+        spec["summit"] = [sm_["section"], sm_["line"] - 1, next((i_ for i_ in ix_ if sy_s_[i_][1]), ix_[0])]; spec["gates"] = list(spec.get("gates", [])) + [dict(type="summit", name="the summit", at=spec["summit"])]
     if os.environ.get("LUTHIER_LEAN", "0") == "1" and metre != "4/4": spec["lean"] = True      # trial (749.285), off: a small word leans into the beat
     if float(os.environ.get("LUTHIER_AGAIN_OWN", "0") or 0) > 0 and metre != "4/4": spec["again_own"] = float(os.environ["LUTHIER_AGAIN_OWN"])      # trial (749.282), off: a line sung again takes a rhythm placed for its own words
     if float(os.environ.get("LUTHIER_FORMULA_SHARE", "0") or 0) > 0 and metre != "4/4": spec["formula_share"] = float(os.environ["LUTHIER_FORMULA_SHARE"])      # trial (749.278), off: the share of lines drawn fresh whose rhythm is made by formula
@@ -540,6 +545,11 @@ def write(L, N=1000, K=12):
     if any(n == "Break" for n, _, _ in form):                                                # 830: the lead instrument plays the first verse's tune over the break
         b0 = sum(nb for n, k, nb in form[:[n for n, _, _ in form].index("Break")]) * E.BAR; vname = next(n for n, k, b in form if k == "verse"); v0 = sum(nb for n, k, nb in form[:[n for n, _, _ in form].index(vname)]) * E.BAR
         rec["parts"]["break"] = [dict(on=n["on"] - v0 + b0, dur=n["dur"], p=[n["midi"] + (12 if L.get("lead", "guitar") == "guitar" else 0)], vel=88) for n in rec["melody"]["notes"] if n["sec"] == vname and n["on"] - v0 < 8 * E.BAR - 6]
+    if rec["spec"].get("summit"):      # 749.286: said in the record; a design entry not honoured stops the run
+        s_sec_, s_line_, s_k_ = rec["spec"]["summit"]; ns_ = rec["melody"]["notes"]; top_ = max(x_["midi"] for x_ in ns_); at_ = [x_ for x_ in ns_ if x_["midi"] == top_]
+        ok_ = len(at_) == 1 and (at_[0]["sec"], at_[0]["line"]) == (s_sec_, s_line_)
+        rec["design_honoured"] = dict(summit=dict(section=s_sec_, line=s_line_ + 1, word=at_[0].get("text"), pitch=top_, the_only_highest_note=ok_))
+        if not ok_: raise SystemExit("design: the summit is not the song's one highest note in the finished record: " + json.dumps([(x_["sec"], x_["line"] + 1, x_.get("text")) for x_ in at_]))
     return rec
 def vary_returns(rec):
     """962 (749.167): a section that returns note for note varies. In each section of the chosen tune whose every line was copied from an earlier one, each line after
