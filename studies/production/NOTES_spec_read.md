@@ -29,3 +29,19 @@ Read: `reports/Luthier_v53.docx` (MarkItDown copy; line numbers are that copy's)
 ## So 749.303 is written from the paper
 
 See `PREDICTION_303_departures_in_the_judge.md`.
+
+## Second read, 29 Nov: Windows 19.5 (headings), 19.7, 19.8, 46, Modules 11.21, 11.23, 19.6 s3
+
+What these say that changes the design route:
+
+- **19.7 s1, where the hook lands in the bar is priced by type.** Narrative, Anthem, Lament, Prophetic: on the downbeat, 0 DU; displaced 1; syncopated 2. Love Song and Contemplative lean off the beat at 0 DU. The design form has no key for this; the judge has never read it. It is a rhythmic DU at the hook moment and belongs in 749.303's per-phrase count.
+- **19.7 s2, density is priced by type** (baseline 0 DU; a tier above 1; two tiers 2), and the sung band is floor 2, baseline 3.5 to 7, ceiling 10 notes a bar. Narrative: speech-paced verse, medium-high at the interpretive declaration, low during scene-setting. My "lean" step and the sixteenth caps were unpriced private rules for the same thing.
+- **19.7 s3, syncopation is priced by type.** Narrative: follows the lyric's stress; syncopation that overrides lyric stress is 1 DU.
+- **19.7 s4, a phrase needs 4 bars** before a hook's spend registers (Contemplative 8). Song 32's lines are 2 bars each in 6/8; a pair makes the 4. A reading, not a gate.
+- **19.8, the arrangement is priced too:** density tier by section and by type (Narrative: T1 intro, T1 to T2 verse, T3 chorus, T2 bridge, T3 final), dynamic arc by type (Narrative: rising through the verse, peak at the interpretive declaration), signature carrier (Narrative: the lead voice). A design's players can be checked against these rows, and a departure from them is an arrangement DU at that moment.
+- **11.21, the plant.** A motif plant is the hook's opening four-note cell, moved into the verse's register, as the verse's last four notes: the title pre-echoed. "Placed, verified, never weighted." Song 32's design `seed` is this, by another name. Research vector 49's C1 to C3 (a figure that returns at least three times, contour and rhythm kept) is the same family. The design form should call it `plant` and the check should use 11.17's classes (exact, transposed, tonal, varied, shape).
+- **11.23, the attentional ledger.** Nominal DU against the ceiling is the rule; registered DU (nominal times a precision from the trailing entropy of the last 8 notes) is information. Thresholds for a bar's melodic DU from note surprise: IC at or above the corpus p75 gives 1, p90 gives 2; half the onsets off the beat gives 1. Four flags, all information: wasted, unheard, ceiling, unspent ("a hook whose registered spend never reaches half its ceiling has not deployed its payload").
+- **Window 46.** The surprise model is two variable-order Markov models (orders 0 to 3, Witten-Bell), melody on intervals and scale degrees. **It is not in this repository**: it lives in the app's code (`attention.py`, `search/calibrations.json`). Nothing on the Luthier route computes a per-note surprise today. And Window 46's own finding: melodic surprise predicted nothing in listeners' arousal; chord surprise in a clear context did (+1.35). So a melody-only surprise reading is weak evidence by the paper's own test; the chord channel is where it was found.
+- **19.6 s3.** The break is written as "approximately E4 to F4" for men and "A4 to B4" for women, with no source, and a peak at or just above it costs 2 melodic DU. By type: Narrative "determined by the story's emotional content". The paper does not say which of a woman's two breaks it means; that is a gap in the paper, and research vector 52 is right to ask.
+
+What I do with it: 749.303's per-phrase count takes all four dimensions the paper prices (harmonic, melodic, rhythmic, arrangement), not melody alone; the rule file gets an addendum before any code, since the marks do not change.

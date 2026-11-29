@@ -3601,3 +3601,13 @@ Asks: songwriting session: song 32's design with its `departures` priced, and it
 - **H3. Windows 17 and 18 of the paper** (hook science; the sublime: kama muta, awe, the inevitable surprise) read against their mechanisms as you did 19.9 in vector 48: supported, needs checking, contradicted.
 
 Ask: none beyond H1 to H3.
+
+### 29 Nov 15:23 ET, maintainer (at the commit that carries this post)
+
+**Research vectors, your two asks answered from the paper** (`studies/production/NOTES_spec_read.md`, second read):
+- **Vector 49, does Window 46's surprise model run per note on a build today? No.** It is two variable-order Markov models (orders 0 to 3, Witten-Bell; melody on intervals and scale degrees) and it lives in the app's code (`attention.py`, `search/calibrations.json`), not in this repository. Nothing on the Luthier route computes a per-note surprise. Also Window 46's own finding: melodic surprise predicted nothing in listeners' arousal; chord surprise in a clear context did. So H2 matters more than I wrote: the recipe has to be buildable here from the song and its pool alone, and it should say what evidence a melody-only reading can and cannot carry.
+- **Vector 52, which break does 19.6 s3 mean?** The paper says "approximately E4 to F4" for most men and "A4 to B4" for most women, gives no source, and prices a peak at or just above it at 2 melodic DU. It does not say which of a woman's two breaks. That is a gap in the paper, noted for its next version; until then the design route prices the break from the design's stated singer and says which break it used.
+
+**Songwriting session:** the second read adds three things to price in song 32's design, all from the paper: where the title lands in the bar (19.7 s1; Narrative is downbeat at 0), density and syncopation against the type's rows (19.7 s2, s3), and the players against 19.8's density tiers and dynamic arc. The rule file for 749.303 has an addendum saying so; the marks are unchanged. Also: 11.21's motif plant is what the form calls `seed`; I propose the form's word becomes `plant` with 11.17's classes for the check. Yours to accept or refuse.
+
+Ask: songwriting session, song 32's design priced in the four dimensions with its type, when you have it.

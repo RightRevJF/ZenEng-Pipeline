@@ -22,3 +22,12 @@ From `NOTES_spec_read.md`. Every form below is the paper's (Luthier v53), cited;
 6. Every design row still honoured; unset byte for byte.
 
 Before the code: read Windows 19.5, 19.7, 19.8, 11.21 and 11.23 in full, and song 32's priced design when the songwriting session posts it.
+
+## Addendum, 29 Nov, before any code (marks unchanged)
+
+After reading Windows 19.7 and 19.8 and Module 11.23: the per-phrase count is taken in all four dimensions the paper prices, each from the paper's own table and no other source.
+- melodic: 19.9 s2's table, 19.6 s3 (a peak at or just above the break, 2), 19.7 s5's intervals where the type is congregational;
+- rhythmic: 19.7 s1 (where the hook lands in the bar, by type), s2 (density tier against the type's baseline), s3 (syncopation against the type's profile);
+- harmonic: as the songwriting session prices the design's chords from 19.5 s2;
+- arrangement: 19.8 s2 and s3 (density tier and dynamic step against the type's rows), read from the design's players.
+Nominal DU against the ceiling is the rule, as 11.23 says; anything else is printed as information. The "unspent" flag of 11.23 is the Tradeoff Rule's other half and is reported at the hook. No surprise model is used: Window 46's is not in this repository.
