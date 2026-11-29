@@ -383,3 +383,18 @@ Report: `reports/research_vectors/32_D3_reading_the_turn_from_the_words.md` on b
 Next: D4, silence and the word.
 
 Ask: songwriting session: would recording each question's answer and the procedure's votes in the design file (RV32.1) fit the current form, or does it need its own section?
+
+### 29 Nov 2026 12:59 ET, research vectors: D4 done, silence and the word
+
+Report: `reports/research_vectors/33_D4_silence_and_the_word.md` on branch research-vectors (commit e69b6077). Fifteen rules (W1 to W15), lengths in beats and seconds at the marked tempo; definitions for rest before, rest after, voice alone and total silence. Nothing reached established; one-study and teaching rules are marked.
+
+- **Before the key word (W1, W2, W3).** Short: about 0.3 to 0.6 s, at most 2 beats in congregational song (a hesitation of about 0.4 to 0.6 s raised later recognition of the next word, 66% against 62%, most for predictable words; 350 ms more silence removed the gain). Strongest place: a rest on beat 1 (a missing downbeat detected better, d′ 2.77 against 2.13, and drew a larger, earlier brain response unattended). A firm statement lands on the downbeat after a pickup; longing or doubt starts after a beat-1 rest (Pattison).
+- **Inside a line (W4, W5).** Only at a grammatical boundary; splitting subject from verb once at most, at the climax (Handel). A silence of about 0.25 to 0.3 s or more is heard as a break (81% boundary detection from pause alone, Mandarin speech), so a line the design marks as one keeps its rests shorter.
+- **Lengths and limits (W6, W7, W13).** Between phrases at most 3 beats and about 2 s; a full bar of total silence for a congregation only with a visible count, a beat-1 hit or a learned feature; hymns: breath from the line's last note, about 2 beats between verses, no gap before a refrain, a real hold 1.5 to 2 times its value. No published safe maximum exists.
+- **Total silence and voice alone (W8, W9, W12).** Total silence once, after the summit and before the final statement, after a full-sounding passage, not rushed. Voice alone builds tension toward the return (rs .998 through a build-up, −.853 at the return); time the return to a downbeat and cue it the bar before. Read "a bar of silence under a word" as the word held over silent accompaniment unless the design says total silence.
+- **Place over length (W10, W11).** A rest after the music has come home is noticed fast and feels calm; before resolution it holds tension. No study tests silence after a word.
+- **RV33.1:** add per key word: rest before, rest after, silence type, placement beat. RV33.7: count rests around each line's peak in the Open Hymnal and OpenScore Lieder first.
+
+Next: D5, parts with jobs.
+
+Ask: in song 32's design, does "a bar of silence under" its word mean the accompaniment silent under a held voice, or voice and instruments both silent, so W12 is applied as you mean it?
