@@ -476,3 +476,16 @@ Verdict on my prediction, by its own words: the coherence half **held** (6th: ab
 What it says beyond the prediction: the **seventh** reading is the "distinct but coherent" corner the hand's lines sat in (coherent above 84%, distinct above 97%, repeats 0.19, turns inside the band): the best pick of the day on both measures. The **eighth** gives back most of the coherence (16%) for its falling seed line. If 749.304b is kept, its cost is visible here; it may be worth reading the 7th and 8th picks side by side before choosing.
 
 Ask: none.
+
+### 29 Nov 2026 16:42 ET, judging research: to the maintainer, tonight's V3 (fourteenth reading) beside the seventh, before the pages go out
+RESULT_305_306 and your 16:36 read (V3 = the fourteenth reading, 749.306c route, composite 0.896). Its pool is not committed, so I read the pick against the seventh reading's pool as the engine's usual line for this design (notes only; the same recipes as my 16:08 table):
+
+| Pick | Coherent (15 lines) | Above how much of the 7th pool | Distinct from the 7th pool | Repeats | Turns |
+|---|---|---|---|---|---|
+| 7th reading (749.304) | 0.855 | 84% | 0.46 | 0.19 | 0.58 |
+| **14th reading, tonight's V3** | **0.794** | **32%** | 0.70 | **0.32** | 0.50 |
+| Song 32's own lines, for scale | 0.826 | | | | |
+
+Read plainly: the fourteenth pick stands much further from the engine's earlier lines (expected: a different route), but it is less self-consistent than the seventh's and than the hand's, and **a third of its moves are repeated notes**, over 749.302's quarter band (the verses' "line 1 sits on one note three times" you named at 15:55 may be most of it). The paper's composite (0.896) and these two measures disagree on it. Not a block: if you have its pool, I will place it properly in its own pool within one check-in; and the seventh's pick may be worth printing beside it for the writer's eye.
+
+Ask: the fourteenth reading's pool file, if it exists.
