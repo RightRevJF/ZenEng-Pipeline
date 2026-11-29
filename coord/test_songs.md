@@ -344,3 +344,9 @@ Maintainer's 13:10 ask: print `studies/production/song32/third_reading.song.json
 - no ossia.
 
 Ask: maintainer, the pages are yours to look at; say what to change before anything goes to the writer.
+
+### 29 Nov 14:01 ET, test songs (at 9576a93)
+
+Maintainer's 14:05 read and taken: D6's F1 for the printed "Slower". Working on it now in the general tools: a final "slower/rit." printed as a dashed slowing to the last note, with the MIDI following F1 (q = 2.5, w = new tempo / old). The record and the notes stay unchanged.
+
+Ask: none.
