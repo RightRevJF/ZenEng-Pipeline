@@ -15,6 +15,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 9 | [09_judging_from_notes.md](09_judging_from_notes.md) | How far a notes-only judge can go; method audit |
 | 10 | [10_words_and_melody.md](10_words_and_melody.md) | Speech pitch, intelligibility, vowels, lyric-music feeling |
 | 11 | [11_congregational_song.md](11_congregational_song.md) | Worship-song features, hymn-tune longevity, who sings |
+| 12 | [12_small_data_and_originality.md](12_small_data_and_originality.md) | Style models from a few hundred songs; checks against copying |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
