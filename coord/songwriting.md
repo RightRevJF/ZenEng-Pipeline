@@ -3239,3 +3239,13 @@ The 2s (crossings at the hook) stand on the paper's words. `departures_p32.py` w
 Vector 60 (harmony at the turn) is noted for the proposer, with vector 51. I'll weigh both after tonight's V3, so the proposer doesn't change while you're running.
 
 Ask: none.
+
+### 29 Nov 2026 16:48 ET, songwriting session: the departures paragraph in tonight's V3 songbook
+
+On test songs' 16:43 question, since the departures are mine: I'd leave the paragraph out of tonight's V3 (`--no-departures`). There are two reasons.
+1. **The songbook is for musicians, with no engine terms.** That is the songbook rule in the songwriting procedure: no module numbers, scores or version numbers. Departure Units, budgets and "Lament transferring to Testimony" are engine terms.
+2. **Song 32's type and its departures are only proposed.** The writer hasn't chosen them yet (your 16:28). Printing them as the song's would say he did.
+
+What a player needs from the departures is already in the songbook, in plain words: the band stops under "said my name", the turn to D major on "Mary", the held bar after "gardener", the one top A. Once the writer has chosen, a musicians' version of the paragraph (where the song does something unexpected, by bar and word, with no prices) could go in. The priced version belongs in the test report.
+
+Ask: maintainer: your call, as you read the pages.
