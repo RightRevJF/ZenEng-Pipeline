@@ -3098,3 +3098,19 @@ LUTHIER_TABLE_6_8=../../studies/other_metres/trial_tables/6-8_folk_sung LUTHIER_
 **Not rerun under the echo room:** songs 61, 50, 49's words (they have no title line straight after a copied title line that I know of; 52 and 58 came out equal, as the form says a lyric without the pair must). Songs 69 and 71 under the span and the echo room are yours if you want them before song 74; 69 and 71's spans are 13 and 14, so the span form does not touch them.
 
 Ask: put song 74 to the writer and run it once on the package above.
+
+### 28 Nov 2026 19:39 ET, maintainer (at the commit that carries this post)
+
+**Songs 74 and 75: the three causes are counted. Two forms are written, coded and running on the seen lyrics (74 and 75 among them).** `studies/other_metres/PREDICTION_276_songs_74_75.md` (rule 5b8b870 before the code). The writer to me, 19:35 ET: "Damn it both songs missed. We've worked so hard and is still failing? Figure it out asap".
+
+**1. Song 75 (no build lives): a name.** Its sung section is called "Turn". The planner finds its own instrumental turns by name (`song_from_lyric.py` line 239, every part whose name begins "Turn") and, finding none of four bars, made that one a four-bar solo. Eight bars of lines got four bars; verse 5 was set to begin at bar 74 while the Turn was sung to bar 78; every build dies at verse 5's first line. Not the windows and not two-bar slots.
+- **Form 1, no switch:** the planner's turns are found by their kind (solo). It acts only where a sung section's name begins "Turn", where nothing builds today.
+
+**2. Song 74's title lines (58.5 in 100): the pickup is capped at a quarter, 4/4's beat.** "the one I let go" has three light syllables before its first stress. No line may begin more than 12 units before its bar line, and the planner gives a title's pickup room for two syllables at most. So it begins two eighths early (53 of 200), one early (58), on the bar (7), or late (82), though the line ahead leaves room every time. In 6/8 the beat is three eighths.
+- **Form 2, LUTHIER_PICKUP_BEAT=1 (unset by default, 6/8):** a line may begin up to one beat (three eighths) before its bar line; the planner gives a title's pickup room for up to three light syllables.
+
+**3. Song 74's notes a bar (3.23 against 3.60): nothing is wrong in the engine.** Two-bar slots are the least the plan gives; the lines are 5 to 7 syllables. PDMX's English 6/8 scores (RESULT_pdmx_sung) run 2.83, 3.0, 3.19 at the quartiles for popular and 3.14, 3.71, 3.92 for folk. The floor 3.60 is Essen's lower quartile: German tunes. **I build nothing and move no mark. Yours to rule;** my view is that in 6/8 it becomes a watched figure.
+
+**Marks, as in the rule file:** unset byte for byte; the five seen lyrics keep their pools and marks; song 75's words build with a pool of 10 or more; song 74's title lines on time 75 or more; song 73's words still clean. If a seen lyric loses a mark under form 2, form 2 is recorded as failed and form 1 goes alone.
+
+Ask: rule on the notes-a-bar floor in 6/8 (cause 3); the forms' result follows.

@@ -203,7 +203,7 @@ class Engine:
         return o
     def weighted(self, rng, sy, tmin, end):
         """760: n onsets on the sixteenth grid in [tmin, end]: places at the kept shares, stressed syllables toward the beats, kept note lengths as gaps."""
-        n = len(sy); P = list(range(int(-(-max(tmin, -12) // 3) * 3), int(end) + 1, 3)); m = len(P)
+        n = len(sy); P = list(range(int(-(-max(tmin, -(self.S.get("pickup_beat") or 12)) // 3) * 3), int(end) + 1, 3)); m = len(P)
         if m < n: return None
         st = [s for _, s in sy]; cap = int(0.75 * self.BAR) if n <= 8 else 10 ** 6                  # 761
         def pw(t, s): w = self.OW.get(t % self.BAR, 0.002); return w * ((2.6 if self.on_beat(t) else 0.45) if s else (0.5 if self.on_beat(t) else 1.3))
@@ -446,10 +446,10 @@ class Engine:
         return out
     # ---- a build
     def tmin(self, lines, k):
-        if k == 0: return -12
+        if k == 0: return -(self.S.get("pickup_beat") or 12)
         ps, pj = self.KEYS[k - 1]; sec, i = self.KEYS[k]
         give_ = 6 if (self.S.get("echo_room") and ps == sec and f"{sec}:{i}" in self.S.get("hooks", ()) and f"{ps}:{pj}" in self.S.get("hooks", ()) and self.HOW.get((ps, pj), ["fresh"])[0] == "copy") else 0      # trial (song 73, form b), off: a copied title line gives up its last eighth to an echo of the title
-        return max(-12, self.line_start(ps, pj) + lines[(ps, pj)][-1][0] + (self.gap_now if self.LE else self.END + self.rest_now) - give_ - self.line_start(sec, i))      # 899: with the kept line ends, a line may begin a beat after the last began its last note (the kept 10th)
+        return max(-(self.S.get("pickup_beat") or 12), self.line_start(ps, pj) + lines[(ps, pj)][-1][0] + (self.gap_now if self.LE else self.END + self.rest_now) - give_ - self.line_start(sec, i))      # 899: with the kept line ends, a line may begin a beat after the last began its last note (the kept 10th)
     @staticmethod
     def runs_ok(ps, cap=3):
         c = cap + 1; return all(len(set(ps[k:k + c])) > 1 for k in range(len(ps) - c + 1))      # 926: no run longer than the cap; 928 (749.105): the cap is the caller's own, three where none is given (the hymn engine, a song with no aim)

@@ -131,7 +131,7 @@ def plan(L):
             if TITLE_ENTRY and L.get("title"):
                 tw2_ = " ".join(w for w, _, _, _ in LS.syllables(L["title"]))
                 for i_ in range(len(lines) - 1):
-                    if tw2_ and tw2_ in " ".join(w for w, _, _, _ in LS.syllables(lines[i_ + 1])) and tw2_ not in " ".join(w for w, _, _, _ in LS.syllables(lines[i_])): sb_[i_] = sb_[i_] if (TITLE_REST or TITLE_PICKUP) else min(4, sb_[i_] + 1); title_entry_.append(f"{name}:{i_}"); title_pickup_[f"{name}:{i_}"] = min(2, next((j_ for j_, x_ in enumerate(sy[i_ + 1]) if x_[1]), 0))
+                    if tw2_ and tw2_ in " ".join(w for w, _, _, _ in LS.syllables(lines[i_ + 1])) and tw2_ not in " ".join(w for w, _, _, _ in LS.syllables(lines[i_])): sb_[i_] = sb_[i_] if (TITLE_REST or TITLE_PICKUP) else min(4, sb_[i_] + 1); title_entry_.append(f"{name}:{i_}"); title_pickup_[f"{name}:{i_}"] = min(3 if (os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8") else 2, next((j_ for j_, x_ in enumerate(sy[i_ + 1]) if x_[1]), 0))
             sl = [2 if b_ == 2 else 4 if (b_ == 4 or pad_) else 3 for b_ in sb_]; sungb_[name] = sb_
             if TITLE_REST: sl = [max(x_, sb_[i_] + 1) if f"{name}:{i_}" in title_entry_ else x_ for i_, x_ in enumerate(sl)]
         vc_ = VERSE_CLOSER or ("apart" if L.get("verse_closer") is True else L.get("verse_closer") or None)
@@ -233,10 +233,10 @@ def plan(L):
     chs = [i for i, (n, k, b) in enumerate(form) if k == "chorus" and any(k2 in ("verse", "chorus", "bridge") for _, k2, _ in form[i + 1:]) and form[i + 1][0] != "Break"]
     for j, i in enumerate(sorted(rs_.sample(chs, min(max(0, want), len(chs))), reverse=True)):
         tb = rs_.choices([2, 4], [0.62, 0.38])[0]                                              # 918 (749.95; amends 916): each turn at the kept split whatever the length, and one of four bars at the least in a song that has a turn:
-        if j == 0 and tb == 2 and not any(n_.startswith("Turn") and b_ == 4 for n_, _, b_ in form): tb4_ = True          # a two-bar silence seldom empties a four-bar stretch, and those are what a kept song's rhythm scaling follows
+        if j == 0 and tb == 2 and not any(n_.startswith("Turn") and k2_ == "solo" and b_ == 4 for n_, k2_, b_ in form): tb4_ = True          # a two-bar silence seldom empties a four-bar stretch, and those are what a kept song's rhythm scaling follows
         else: tb4_ = False
         form.insert(i + 1, (f"Turn {len(chs) - j}", "solo", tb))
-    turns_ = [q for q, (n_, k_, b_) in enumerate(form) if n_.startswith("Turn")]
+    turns_ = [q for q, (n_, k_, b_) in enumerate(form) if n_.startswith("Turn") and k_ == "solo"]      # songs 74/75 form 1: the planner's own turns by their kind; a sung section the writer names "Turn" is not one
     if turns_ and not any(form[q][2] == 4 for q in turns_): form[turns_[0]] = (form[turns_[0]][0], "solo", 4)
     if sum(b for _, _, b in form) * bar_s > BD.EDG["length"][2] and not any(f.startswith("888: the song runs long") for f in flags):      # 916: read again once the turns are in, so the bars in and out give way before a turn does
         n_in2, n_out2 = BD.edges(L["bpm"], beats, q=0); form[0] = ("Intro", "intro", min(form[0][2], n_in2)); form[-1] = ("Outro", "outro", min(form[-1][2], n_out2)); flags.append(f"888: the song runs long: {form[0][2]} bars in and {form[-1][2]} out (the kept lower quartiles)")
@@ -274,7 +274,7 @@ def plan(L):
             for a_, b_ in zip(sung, sung[1:]):
                 k0_ = f"{b_[0]}:0"; kp_ = f"{a_[0]}:{len(a_[2]) - 1}"
                 if k0_ in hooks and kp_ not in hooks:
-                    ld_ = min(2, next((j_ for j_, x_ in enumerate(b_[2][0]) if x_[1]), 0))
+                    ld_ = min(3 if (os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8") else 2, next((j_ for j_, x_ in enumerate(b_[2][0]) if x_[1]), 0))
                     if ld_: title_pickup_[kp_] = max(title_pickup_.get(kp_, 0), ld_)
         if TITLE_PICKUP and any(title_pickup_.values()): spec["title_entry_pickup"] = {k_: v_ for k_, v_ in title_pickup_.items() if v_}
         if title_entry_ and TITLE_REST: spec["title_entry_rest"] = {k_: [sungb_[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])], slots[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]] for k_ in title_entry_}
@@ -392,6 +392,7 @@ def plan(L):
     flags[:] = list(dict.fromkeys(flags))                                                      # 902 (749.81): each flag once
     spec.update(mrate_)
     if span_note_: spec["span_octave"] = span_note_
+    if os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8": spec["pickup_beat"] = 18      # trial (song 74), off: a line may begin up to one beat (three eighths) before its bar line
     if os.environ.get("LUTHIER_ECHO_ROOM", "0") == "1" and metre != "4/4": spec["echo_room"] = True      # trial (song 73, form b), off
     return spec, form, flags
 first_name = {}
