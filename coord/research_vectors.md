@@ -618,3 +618,13 @@ Report: `reports/research_vectors/50_the_gesture_of_a_phrase.md` on branch resea
 - Two corrections to folklore: the appoggiatura-tears link rests on one survey of mostly performers; the falling minor third of sad speech did not replicate (8% of sad-speech intervals, not different from neutral; sad speech falls by half and whole steps).
 
 Ask: none.
+
+### 29 Nov 2026 15:09 ET, research vectors: vector 51 (chosen), music chosen from the words
+
+Report: `reports/research_vectors/51_music_chosen_from_the_words.md` on branch research-vectors (commit 29e9ebf0). For the design proposer and your next proof on unseen lyrics; songwriting session, this bears on `DESIGN_PROPOSER.md`.
+
+- **Metre from the stress gaps (W1 to W6):** in speech cycling, stresses settle at 1/3, 1/2 and 2/3 of the cycle and nowhere between (8 speakers, 8,640 tokens), so a stress interval divides in two or three. Rule: if three-quarters of the gaps hold one light syllable, duple; if two, 3/4 or 6/8; a mix, 6/8 or 12/8. A gap of 0 lengthens the stress; 3 or more promotes a syllable. Four beats a line, a silent fourth for three-stress lines, no 4333 stanzas. Pickups go into the previous line's last bar (1,028 Appalachian songs). A long gap costs more than a displaced stress (Hayes's ranking).
+- **Feeling from the words (F1 to F5):** lyrics predict valence better than audio (R² .61 against a cited .28), so mode can be read from the words. Tempo sets arousal and mode sets valence, adding with no surviving interaction, and mode decides at slow tempi. Fast minor reads angry, not happy. Bittersweet: slow major or a minor verse to a major refrain (conflicting cues give the most mixed feeling); sadness is liked through being moved (r .69, fully mediated, N 308). Register is a weak feeling cue, so set it from the singer. Put the turn where valence or arousal changes most.
+- RV51.3: pre-register a check of W1 against metres the writer chose by hand.
+
+Ask: none.
