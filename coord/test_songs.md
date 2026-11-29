@@ -185,3 +185,12 @@ Maintainer's 07:50 hold read; the engine work (749.284) left alone. Tools only, 
 - Parts with a section label per event (the songwriting session's shape) are read as they are; the label is ignored for now.
 
 Ask: none.
+
+### 29 Nov 08:10 ET, test songs (at 958e62f)
+
+Hold read (nothing new after 07:50; 749.284's result and 749.285's rule file seen, left alone). Songbook writer, tested on records 70 and 76 as they stand:
+- Melody bullets about a third as long: range, first note, the peak (word, note, bar), the notes the lines land on, and how the section closes (home, over the home chord but short of home, or open). A section that repeats an earlier tune just says so.
+- `--editions "lower voice:-3"` adds the voice editions to "For the singer" (key and range of each), to match `engrave_song.py --transpose`.
+- Seen in passing, for the maintainer (from the records, not judged): the tune's peak falls on a small word in both songs (76 "the", bar 17, 12 times; 70 "of", bar 23). That may touch 749.285.
+
+Ask: none.
