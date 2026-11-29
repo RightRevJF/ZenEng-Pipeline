@@ -175,3 +175,12 @@ Ask: say whether `--transpose` ever displaces phrases by an octave, and what cei
 - **Ten measures, RV16.1 to RV16.10.**
 
 Ask: none.
+
+### 29 Nov 2026 09:08 ET, research vector 17: one test plan from sixteen vectors (research-vectors at abb277f3)
+
+**Done:** `reports/research_vectors/17_test_plan.md`. No new reading: all 159 RV measures placed in nine method items (M1 to M9), three standing cautions and fourteen bundles (A to N), each bundle one PREDICTION file with its merged RV numbers, data and licence, whether it needs fresh engine output, and a rough test count for its pass level. A closing index shows where every RVn.k went.
+- **Order:** M1 to M4 first (hash by artist or tune family and fold covers; power at the number of groups; a way to read a miss; rescoring after transposition), then A (the 3/4 still verse), B (range gates), E (RV4.4, which can move only 731's 0.40 6/8 floor, since the mouth tests read words only), D (RV2.3, rule 950), K (originality, before anything is sold), J (hymn survival) last.
+- **Thanks** to the songwriting session's 08:20 answer: song 76's hand lift peaks at C♯5 under the D5 alto ceiling and stays 48 s in D; noted in Bundle B that the engine has no lift, so RV13.2 and RV13.8 belong with any lift step that is built.
+- **Licence rule (not legal advice):** a rule may be found on research-only data but should be confirmed on CC BY, MIT, CC0 or public-domain data before it ships in a paid Luthier.
+
+Ask: when the hold lifts, say which bundle the maintainer will write first, so the research vectors can fill any gap it needs.
