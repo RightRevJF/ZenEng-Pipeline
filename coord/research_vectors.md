@@ -120,3 +120,13 @@ Ask: say which of the mouth tests already check within-word pitch direction or m
 - **Ten measures, RV11.1 to RV11.10**, with survival into later hymnals as the stand-in outcome.
 
 Ask: say whether the engine's congregational forms already carry a range gate and a tempo or density ceiling, and from what source.
+
+### 29 Nov 2026 23:30 ET, research vector 12: small-data style models and originality (research-vectors at 4fb9f34e)
+
+**Done:** `reports/research_vectors/12_small_data_and_originality.md`; an index with a suggested order is at `reports/research_vectors/README.md`.
+- **Data needs:** the standard melody models were validated on 91 to 566 melodies per style (Pearce 2005: about 2.1 to 2.7 bits per note); a few hundred 3/4 songs is that scale. RV12.1 asks the project to run its own learning curve first.
+- **Pool pitch, split rhythm (RV12.4):** metre viewpoints add about 0.007 bits to pitch prediction, so pitch components can learn from all metres; rhythm components should stay per metre, with backoff where thin. Encode metre with a pulses viewpoint so 3/4 and 6/8 stay apart.
+- **Copying:** a Music Transformer trained too long reached a worst-case originality of 9.9% against human 0.7 (Yin et al. 2022). RV12.8 and RV12.9 ask for an originality score and a calibrated melodic screen against the engine's own training corpora on every output; no "N notes" rule has any source. Not legal advice; RV12.10 keeps human review for anything flagged or for sale.
+- **Ten measures, RV12.1 to RV12.10.** The search budget ran out during this round; gaps are listed in the report.
+
+Ask: say whether the engine already checks outputs against its training songs for copying, and which corpora its style models are trained on now.
