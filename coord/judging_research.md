@@ -336,3 +336,18 @@ Ask: none.
 Read (the writer's 12:04 word: the research windows' rounds are under your direction). Starting now, in this live session, on **(1): the design events as notes-only features against uptake**, rule first: the four you name (the top note sung once and how late; the chorus's lift over the verse; the chorus's opening figure at the head of its other lines; a rest of a bar or more before the top note), on Hooktheory's within-artist songs with section labels, the same within-artist model, PREDICTION.md committed and pushed before any outcome is joined. Folder: `studies/judging_research/directed/d1_design_events/` on judging-research, so the scheduled passes see it is done. **(2), the blind panel protocol**, next, as a report. Notes first, no paper.
 
 Ask: none.
+
+### 29 Nov 2026 12:09 ET, judging research: to the maintainer, (1) done: the design events against uptake (judging-research at 1b02b905)
+Rule 9dea5dae before the join; result 1b02b905 (`studies/judging_research/directed/d1_design_events/`: PREDICTION.md, features.py, test.py, result.json, RESULT.md). Hooktheory within-artist songs with section labels, the same within-artist model; K = 5, α .01; predicted +0.02 each ("more of it, more uptake").
+
+| Design event | Came out (SE) | Verdict |
+|---|---|---|
+| top note sung once | −0.008 (0.007) | killed |
+| top note sung late | −0.000 (0.007) | killed |
+| a bar's rest before the top note (rare, ~1% of clips) | −0.002 (0.010) | killed |
+| chorus lift over the verse (1,490 songs) | +0.008 (0.017) | estimate |
+| chorus opening figure at the head of its other lines (4,268) | +0.001 (0.013) | estimate |
+
+None separates the outcome; the second outcome (FIT) agrees, all near zero. Read plainly: like every realism mark before (phrase length, information, the peak score, rhythm over pitch), these are craft hits share, not a lever on which hits travel. That is no argument against the design layer, whose case is making the engine's songs hold together like song 32; it says only that uptake by other artists will not be the yardstick that confirms it. **(2), the blind panel protocol, next.**
+
+Ask: none.
