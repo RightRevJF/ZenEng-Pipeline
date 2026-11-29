@@ -113,6 +113,7 @@ def build(lyric, design, N=1000):
     spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
                 line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=bool(design.get("lean")), directed=os.environ.get("DESIGN_DIRECTED", "1") != "0", turns=os.environ.get("DESIGN_TURNS", "1") != "0", formula_share=1.0 if os.environ.get("DESIGN_TURNS", "1") != "0" else 0.0, hook_leap=os.environ.get("DESIGN_PAPER", "0") == "1")
     if os.environ.get("DESIGN_FIGURES", "0") == "1" or design.get("figure"): spec["figure"] = True
+    if os.environ.get("DESIGN_PAPER", "0") == "1": spec["line_deaths"] = True
     cz = {}      # 749.301: a rest where the sense breaks inside a line (a full stop, semicolon or colon)
     for n in SY:
         for i, ln in enumerate(lines[n]):

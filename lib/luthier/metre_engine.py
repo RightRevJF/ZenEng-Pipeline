@@ -720,7 +720,8 @@ class Engine:
                 for j_ in range(min(rule["seed"][2], len(src_), len(ons))): pin_.setdefault(j_, self.mode_map(src_[j_][1], self.scale_of(rule["seed"][0], rule["seed"][1]), self.scale_of(sec, i)))
         sh_ = rule.get("shape"); hard_ = bool(pin_ or sh_ or rule.get("climb")); ps = None
         sc_ = lambda a_, b_: sum(1 for q_ in range(min(a_, b_) + 1, max(a_, b_) + 1) if q_ % 12 in self.SCALE) * (1 if b_ >= a_ else -1)
-        for _ in range(600 if hard_ else 60 if self.S.get("directed") else 20):
+        ld_ = self.S.get("line_deaths")
+        for _ in range(600 if hard_ else 60 if self.S.get("directed") else 200 if ld_ else 20):
             ps = self.walk(rng, ons, U, sec, i, prev, pin_, sh_) if self.S.get("directed") else self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
             if ps and hard_:
                 ps = list(ps)
@@ -750,6 +751,11 @@ class Engine:
                 if rule.get("climb"):
                     pk_ = ps.index(max(ps)); up_ = ps[:pk_ + 1]
                     if any(b_ < a_ - 2 or b_ > a_ + 4 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue
+            if ps and ld_ and not sh_:      # 749.306c: the old search's per-line deaths, applied where the line is drawn
+                sy_ = self.LINES[sec][i]; top_ = max(ps)
+                if any((abs(b_ - a_) == 6 or abs(b_ - a_) > 7) and not (j_ in pin_ and j_ + 1 in pin_) for j_, (a_, b_) in enumerate(zip(ps, ps[1:]))): ps = None; continue
+                if all(not sy_[j_][1] and j_ not in pin_ for j_ in range(len(ps)) if ps[j_] == top_): ps = None; continue
+                if len(ps) >= 4 and max(ps) - min(ps) <= 2 and not pin_: ps = None; continue
             if ps and (k is None or self.line_ok(ps, lines, k)): break
             ps = None
         return ps
