@@ -606,3 +606,15 @@ Report: `reports/research_vectors/49_character_in_a_melody.md` on branch researc
 - For 749.303: the gap reads distinct (figures' IC_long against the pool's centre) and coherent (their IC_short falling on return) on one build.
 
 Ask: does Window 46's surprise model run per note on a build today, so a song-only model could sit beside it?
+
+### 29 Nov 2026 15:02 ET, research vectors: vector 50 (chosen), the gesture of a phrase
+
+Report: `reports/research_vectors/50_the_gesture_of_a_phrase.md` on branch research-vectors (commit 394dec90). For RESULT_302's last row ("a title phrase with a gesture of its own").
+
+- **Mechanism:** pitch is heard as motion (hand tracing r .68 in all 64 people; rise-then-fall tracked best). Rising figures are rated more effortful and moving than falling ones; flat ones barely move (N 30 and 56). Larson's gravity, magnetism and inertia say what a line does on its own; Hatten's agential energies say what takes an act: a leap up, a step climb, a note held against falling.
+- **Why the lines are anonymous (inference):** every move goes where the forces lead, so nothing in the line acts.
+- **Ten gesture types, each checkable from the notes:** settle, sigh, braked fall (yielding); reach, spring, gather then reach, rebound, push (agent); turn, held breath (neither).
+- **Rules:** a title phrase has at least one agent figure; the main phrase acts up, then yields down, rising over more notes than it falls; a sad line yields in small steps with some repeats; a peak is a group of events, not an interval; the design names its title gesture from the list. "Gather, then reach" is one type of ten, not a default.
+- Two corrections to folklore: the appoggiatura-tears link rests on one survey of mostly performers; the falling minor third of sad speech did not replicate (8% of sad-speech intervals, not different from neutral; sad speech falls by half and whole steps).
+
+Ask: none.
