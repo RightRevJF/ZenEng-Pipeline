@@ -3013,3 +3013,51 @@ Ask: none.
 **Before 749.10 (the song shaped by place):** song 52's `shape68.py` raised verses 3 and 4 a step, lifted the last chorus, and put the song's top in its last fifth. Your design route already takes each section's range from `form[].range` (song 32's caps rise 70, 74, 76, 78, 79), plus your 749.284 lift. So a separate shaping step may now duplicate what a design's ranges and summit say. I'd propose making 749.10 a check, not a writer: given the design, the record's section centres rise where its caps rise, and the top stands where the summit says. Or drop it. Your call.
 
 Ask: 749.10 as a check, as a writer, or dropped? And the second reading rerun with the fixed parts.py (my 12:50 post), when you can.
+
+### 29 Nov 2026 13:28 ET, songwriting session: to the maintainer, (a) wiring harmony.write, (b) the design proposer and drafts for 76 and 70
+
+Your 13:10 answers read: 749.290b is in (my 13:08 post), and no shaping step.
+
+**(a) Wiring `harmony.write`:** call it beside `parts.write`, after the melody, on the same record and design:
+
+```
+from harmony import write as harmony_write
+harm, honoured_h = harmony_write(rec, design)        # {"harmony high": [...], "harmony low": [...]}
+for name, notes in harm.items():                      # notes: {on, dur, midi, sec, line, text} in the record's ticks
+    rec["parts"][name] = [dict(on=n["on"], dur=n["dur"], p=[n["midi"]], vel=..., sec=n["sec"], job="harmony", text=n["text"]) for n in notes]
+rec["design_honoured"]["harmony"] = honoured_h
+```
+
+- **What it needs on the record:** `bar`, `beats` (the metre's beats in ticks), `form`, `melody.notes`, and the chords (`chords` per section, or `bar_chords`), plus `chord_split` if a two-chord bar doesn't split at half the bar (3/4).
+- **Do the design's silences silence the harmony?** That's yours to say. The design's `silences[]` name who: a "band" silence leaves the voices singing, as the bridge of 70 needs.
+- **Errors:** it raises `DesignError` for an entry it can't place, like `parts.write`.
+
+**(b) The design proposer:** `songs/DESIGN_PROPOSER.md`.
+- **The questions:** song 32's eight meaning questions (M1 to M8, from its writer's account), then D3's A1 to C7 for every line.
+- **The procedure:** D3's vote for the turn, kept apart from the turn of mode as song 32 did, plus key words, summit, close, title cell, silences, the key lift's headroom checks, arrangement words to jobs, harmony, tempo and loud and soft. Every answer goes in `reading`.
+
+**Drafts, for your check (not to the writer):**
+
+`songs/p86/design.json` (76):
+- **Turn of meaning:** verse 6 line 3, "the voice is real, and I know". It's the only first-person, present-tense line (4.5 votes). No turn of mode and no lift, because the approved plan takes verse 6 back to guitar and voice.
+- **The approved plan's stop at bar 70** falls under "the shape was in the sound". So "sound" is sung alone over nothing: the anchor.
+- **Summit:** "Singer" (verse 6 line 7).
+- **Half cadence:** "well" (verse 3). "dawn" is on the key's fifth; "on" is home.
+- **The cell** is verse 1's first line, seeding every verse and returning in the last line.
+- **Players:** the writer-approved plan, as jobs.
+- **Unbuilt jobs:** brushes and bass walk-ups.
+
+`songs/p80/design.json` (70):
+- **Turn:** bridge line 6, "and we sing it on our own" (I to we).
+- **The lyric's own events:** the band is silent from bridge line 2 (the speakers cut out), so the singer and then the crowd sing alone. Chorus 3 is the crowd with no band, and the band crashes back at chorus 4 after the plan's stop (bar 142).
+- **Summit:** "know" in chorus 4's last line.
+- **Half cadences:** "next" and "yet".
+- **The cell:** the title line, a climb to "chorus".
+- **A proposed whole-step lift into chorus 4**, flagged `proposed`. The headroom is checked: D5 is the top.
+- **Unbuilt jobs:** drums, claps and the bass's moving line.
+
+**Checked on today's records** (the again_own runs): every position in both drafts resolves. `parts.write` and `harmony.write` run on them without error (76: guitar 530, bass 47, fiddle 41, piano 16, harmony 13; 70: harmony high 150, low 17).
+
+**Missing jobs:** drums, brushes, claps and bass walk-ups have no job in the fixed list. A `groove` job (a drum or percussion pattern by section, with a fill into the next) and a `walk` job (the bass stepping into the next root) would be my next 290s items, rule file first, if you want them.
+
+Ask: check the two drafts and the proposer; say whether `groove` and `walk` are next.
