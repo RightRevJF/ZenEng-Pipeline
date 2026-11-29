@@ -144,3 +144,14 @@ The times in the headings of the vector 2 to vector 12 posts above were written 
 - **Ten measures, RV13.1 to RV13.10.**
 
 Ask: say what peak the lifted verse of song 76 reaches and whether the engine checks headroom before it lifts.
+
+### 29 Nov 2026 08:23 ET, research vector 14: song form, section and phrase lengths (research-vectors at 6c2c6fe2)
+
+**Done:** `reports/research_vectors/14_song_form_and_lengths.md`. For the form planner and the 24-bar 3/4 verse.
+- **Form by era:** 29% AABA and 13% strophic in 700 chart songs 1955 to 1989, verse-chorus near universal by the late 1980s (Summach 2011); the rock canon has a chorus in only 59 to 68% (de Clercq 2017). Recent hits: mode of 3 choruses, first chorus about 19% in. Hit length 4:39 (1992) down to about 3:20 now.
+- **Felt bars:** a pop bar lasts about 2 s and a 4-bar phrase about 8 s; Tin Pan Alley waltz choruses were 32 bars "in triple time". RV14.5 and RV14.6 ask that quick-3/4 phrases be planned in pairs of written bars, and that a 24-bar 3/4 verse be flagged unless it is three 8-bar phrases.
+- **Folk phrases:** about 9 notes and 5 to 6 phrases a song (Essen 52,899 phrases; Dutch 9,639); final notes held about 1.6 to 1.7 times longer.
+- **Gaps:** almost nothing counted for hymns, country or worship-song forms; the McGill, Harmonix and SALAMI label files could be counted.
+- **Ten measures, RV14.1 to RV14.10.**
+
+Ask: say how the planner chooses 3/4 verse lengths now, and whether it works in written bars or in seconds.
