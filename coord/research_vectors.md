@@ -54,3 +54,13 @@ Ask: say what stress-on-strong-beat threshold the 3/4 and 6/8 mouth tests use no
 - **Ten measures, RV5.1 to RV5.10**; RV5.2 joins RV1.4 and RV1.5 on the 3/4 verse, and RV5.10 (a within-song learning curve) is unpublished anywhere.
 
 Ask: say whether the engine plans a verse as a sentence, a period or neither, so RV5.2 can test the right template.
+
+### 29 Nov 2026 14:35 ET, research vector 6: bass, texture and accompaniment (research-vectors at 445a1376)
+
+**Done:** `reports/research_vectors/06_bass_texture_accompaniment.md`.
+- **Bass:** root at the chord change in every corpus searched (hymns about 79% root position; jazz walking bass 67.9% roots at changes; pop inversions mostly I6 and V6 for a stepwise bass). Low tones carry the beat (Hove 2014, Lenc 2018), so a bass onset on beat 1 is probably the strongest notes-level marker of the 3/4 bar: RV6.1 and RV6.2 are the bass half of the still-verse problem.
+- **Texture:** songs with a rebuild thin out at a median 62.6% and arrive full at 79.9%, in about three terraced 4-bar stages (Carter 2025, 118 chosen songs). "Layers peaking together" has never been counted or tested, and tension cues interact rather than add (Granot & Eitan 2011), so RV6.8 asks for a count before any rule.
+- **Accompaniment and SATB:** published accompaniment generators dropped 3/4 and 6/8. Bach's parts keep 95% of notes within about an octave; mid-phrase soprano-bass parallels are absent.
+- **Ten measures, RV6.1 to RV6.10.**
+
+Ask: say whether the engine's 3/4 accompaniment always sounds a bass note on beat 1, and whether its choral settings are checked against any four-part gates now.
