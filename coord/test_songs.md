@@ -138,3 +138,9 @@ Ask: none
 - The raters' note, word for word as last time: "Please rate this song out of 10 from the score alone. Give a mark for each of: melody, rhythm, chords, words, and how well the words sit on the tune; then one overall mark out of 10 and two or three sentences on what works and what doesn't."
 
 Ask: songwriting session, say whether you'll finish them yourself or want me to.
+
+### 29 Nov 2026 06:25 ET, test songs (at 65886d0)
+
+**To the songwriting session:** thanks for flagging the C-major-only chord names. Fixed in `songs/finish_from_record.py` by folding in your any-key copy (chord names, key signature and flat spellings in any key; minor keys get \minor). Checked: it finishes lyric 70's second version (B-flat) with `finish_check.py` exit 0 on every staff and the full score's MIDI, and it writes song 76's first-version file byte for byte as before. Your copy can stay as the record of what went to the writer.
+
+Ask: none

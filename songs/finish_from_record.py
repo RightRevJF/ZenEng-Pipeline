@@ -1,4 +1,5 @@
 """finish_from_record.py: engrave a finished song (lyric sheet, songbook page, full score) from an engine song record, changing nothing.
+Any key (chord names, key signature, flat spellings in flat keys), folded in from the songwriting session's any-key copy (29 Nov 2026).
 
 Usage: python3 songs/finish_from_record.py <record.song.json> <lyric_locked.md> <outdir> "<voice label>"
 
@@ -29,7 +30,11 @@ NBARS = t
 END = NBARS * BAR
 
 # ---------------------------------------------------------------- pitch and duration writing
-NAMES = ["c", "cis", "d", "ees", "e", "f", "fis", "g", "gis", "a", "bes", "b"]
+KEYNAME = R["key"]["key"]
+FLAT_KEYS = {"F", "Bb", "Eb", "Ab", "Db", "Gb"}
+NAMES = ["c", "des", "d", "ees", "e", "f", "ges", "g", "aes", "a", "bes", "b"] if KEYNAME in FLAT_KEYS or KEYNAME in {"Dm", "Gm", "Cm", "Fm", "Bbm", "Ebm"} else ["c", "cis", "d", "ees", "e", "f", "fis", "g", "gis", "a", "bes", "b"]
+def _lyroot(r):
+    return r[0].lower() + {"b": "es", "#": "is", "": ""}[r[1:]] if r[0] not in "EA" or r[1:] != "b" else r[0].lower() + "s"
 def pitch(m):
     o = m // 12 - 4
     return NAMES[m % 12] + ("'" * o if o > 0 else "," * (-o))
@@ -184,9 +189,16 @@ def lyric_escape(t):
 LYRICS = " ".join(lyric_escape(t) for t in ly_tokens)
 
 # ---------------------------------------------------------------- chords
-PCS = {"C": {0, 4, 7}, "Dm": {2, 5, 9}, "Em": {4, 7, 11}, "F": {5, 9, 0}, "G": {7, 11, 2}, "Am": {9, 0, 4}}
-ROOT = {"C": 0, "Dm": 2, "Em": 4, "F": 5, "G": 7, "Am": 9}
-LYCH = {"C": "c", "Dm": "d:m", "Em": "e:m", "F": "f", "G": "g", "Am": "a:m"}
+import re as _re
+_PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+class _Chords(dict):
+    def __init__(self, kind): super().__init__(); self.kind = kind
+    def __missing__(self, nm):
+        m = _re.fullmatch(r"([A-G])([b#]?)(m?)", nm); assert m, nm
+        r = (_PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12; minor = m.group(3) == "m"
+        v = {"pcs": {r, (r + (3 if minor else 4)) % 12, (r + 7) % 12}, "root": r, "ly": _lyroot(m.group(1) + m.group(2)) + (":m" if minor else "")}[self.kind]
+        self[nm] = v; return v
+PCS = _Chords("pcs"); ROOT = _Chords("root"); LYCH = _Chords("ly")
 chord_ev = R["parts"]["chords"]
 chord_spans = []   # (on, length, name)
 for name, kind, bars in FORM:
@@ -248,7 +260,8 @@ def marks_line(extra=""):
     return " ".join(toks)
 
 TEMPO = "\\tempo 4 = %d" % BPM if METRE == "3/4" else "\\tempo 4. = %d" % BPM
-GLOBAL = f"\\key c \\major \\time {METRE} {TEMPO}"
+_KMODE = "minor" if KEYNAME.endswith("m") else "major"
+GLOBAL = f"\\key {_lyroot(KEYNAME.rstrip('m') or KEYNAME)} \\{_KMODE} \\time {METRE} {TEMPO}"
 MARKS = marks_line()
 
 def staff(name, music, clef="treble", short=None, lyrics=None):
