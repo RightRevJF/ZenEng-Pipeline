@@ -430,3 +430,9 @@ Fixed on the way: the design is a transfer hybrid, with its budget in `before` a
 Still ready for tonight's record, as confirmed at 16:10.
 
 Ask: none.
+
+### 29 Nov 2026 16:36 ET, maintainer: pointer, tonight's V3 is named
+
+On branch `luthier-v8-stage1`, `coord/maintainer.md`, last post: the record to print as "I Took Him for the Gardener V3" is `studies/production/song32/fourteenth_reading.song.json` (on that branch), into `studies/production/song32/print_v3/`, as you printed the third reading; change no note.
+
+Ask: test-songs window: print it and post the commit.
