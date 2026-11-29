@@ -1,0 +1,745 @@
+{
+ "design_version": 3,
+ "status": "DRAFT by the design proposer (songs/DESIGN_PROPOSER.md), for the maintainer's check; not approved by the writer",
+ "song": "Strangers Till the Chorus",
+ "number": 70,
+ "lyric": "songs/p80/lyric70.json",
+ "what_it_means": {
+  "story": "one person who came alone, at a concert; the right song comes on and the whole room moves as one",
+  "turn": "'and we sing it on our own' (Bridge line 6): the speakers cut out and the crowd carries the song; strangers become a 'we' without the band",
+  "arc": "I to we: verses alone, choruses together; the room's own voice in the bridge; the band crashes back for the last chorus"
+ },
+ "metre": "3/4",
+ "unit": "eighth (a bar = 6)",
+ "voice": {
+  "singer": "one person who came alone; the crowd on every chorus",
+  "type": "alto",
+  "range": {
+   "low": {
+    "midi": 55,
+    "name": "G3"
+   },
+   "top": {
+    "midi": 74,
+    "name": "D5"
+   }
+  },
+  "editions": [
+   {
+    "name": "tenor",
+    "transpose": -5
+   }
+  ]
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental"
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Pre-chorus 1",
+   "kind": "pre",
+   "lines": 4,
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "refrain",
+   "lines": 6,
+   "range": {
+    "low": {
+     "midi": 60,
+     "name": "C4"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Pre-chorus 2",
+   "kind": "pre",
+   "lines": 4,
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 70,
+     "name": "Bb4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "refrain",
+   "lines": 6,
+   "range": {
+    "low": {
+     "midi": 60,
+     "name": "C4"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "refrain",
+   "lines": 6,
+   "range": {
+    "low": {
+     "midi": 60,
+     "name": "C4"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Chorus 4",
+   "kind": "refrain",
+   "lines": 6,
+   "range": {
+    "low": {
+     "midi": 60,
+     "name": "C4"
+    },
+    "cap": {
+     "midi": 74,
+     "name": "D5"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental"
+  }
+ ],
+ "key": {
+  "start": "Bb major",
+  "turns": [
+   {
+    "at": {
+     "section": "Chorus 4",
+     "line": 1
+    },
+    "to": "C major",
+    "how": "a whole step up, after the band's silent bar",
+    "why": "the band crashes back after the crowd has carried the song: the room lifts. Headroom (RV13.2): the summit's D5 is the voice's top in the new key; 18 bars in C before the end (RV13.8)",
+    "proposed": true
+   }
+  ],
+  "note": "B-flat is the key the engine chose from the voice's range; the lift is a proposal for the maintainer and the writer"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 150
+  },
+  {
+   "from": {
+    "section": "Outro"
+   },
+   "mark": "poco rit.",
+   "factor": 0.9
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "mp",
+   "velocity": 56
+  },
+  {
+   "section": "Verse 1",
+   "mark": "mp",
+   "velocity": 56
+  },
+  {
+   "section": "Pre-chorus 1",
+   "mark": "mf",
+   "velocity": 64
+  },
+  {
+   "section": "Chorus 1",
+   "mark": "f",
+   "velocity": 74
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mf",
+   "velocity": 62
+  },
+  {
+   "section": "Pre-chorus 2",
+   "mark": "f",
+   "velocity": 70
+  },
+  {
+   "section": "Chorus 2",
+   "mark": "f",
+   "velocity": 78
+  },
+  {
+   "section": "Bridge",
+   "mark": "p",
+   "velocity": 48
+  },
+  {
+   "section": "Chorus 3",
+   "mark": "mf",
+   "velocity": 64
+  },
+  {
+   "section": "Chorus 4",
+   "mark": "ff",
+   "velocity": 86
+  },
+  {
+   "section": "Outro",
+   "mark": "mp",
+   "velocity": 56
+  }
+ ],
+ "summit": {
+  "section": "Chorus 4",
+  "line": 6,
+  "word": "know",
+  "pitch": {
+   "midi": 74,
+   "name": "D5"
+  },
+  "once": true,
+  "why": "'now I'd know you anywhere': the last return, its last line (C3); where strangers become known (M5, the body: a face recognised)"
+ },
+ "silences": [
+  {
+   "who": "band",
+   "at": {
+    "section": "Bridge",
+    "line": 2
+   },
+   "bars": 6,
+   "voice": "the singer alone: 'and the singer steps away / for a second no one sings' (the speakers cut out)",
+   "why": "the lyric's own event: the PA cuts out (M4); voice alone, never total silence (D4 W12)"
+  },
+  {
+   "who": "band",
+   "at": {
+    "section": "Bridge",
+    "line": 5
+   },
+   "bars": 4,
+   "voice": "the singer and the crowd (harmony) alone: 'then the voice behind me starts / and we sing it on our own'"
+  },
+  {
+   "who": "band",
+   "at": {
+    "section": "Chorus 3",
+    "line": 1
+   },
+   "bars": 18,
+   "voice": "the crowd sings the whole chorus on its own: lead and harmony, no band",
+   "why": "'the singer turns around just to hear us': the room's chorus"
+  },
+  {
+   "who": "band",
+   "at": {
+    "section": "Chorus 3",
+    "line": 6,
+    "bar_of_line": 2
+   },
+   "bars": 1,
+   "voice": "the plan's stop (bar 142): the bar before chorus 4"
+  }
+ ],
+ "title_cell": {
+  "line": {
+   "section": "Chorus 1",
+   "line": 1
+  },
+  "words": "We were strangers till the chorus",
+  "contour": {
+   "shape": "climb",
+   "peak_word": "chorus",
+   "peak_degree": 4
+  },
+  "returns": [
+   {
+    "section": "Chorus 1",
+    "line": 5,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 5,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 3",
+    "line": 1,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 3",
+    "line": 5,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 4",
+    "line": 1,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 4",
+    "line": 5,
+    "how": "the same"
+   },
+   {
+    "section": "Chorus 4",
+    "line": 1,
+    "how": "in C major after the lift"
+   }
+  ],
+  "seeds": [
+   {
+    "sections": [
+     "Verse 1",
+     "Verse 2"
+    ],
+    "line": 1,
+    "how": "opens on the cell's first three notes and turns down (the singer alone, not yet 'we')",
+    "contour": {
+     "keep_first": 3,
+     "then": "fall"
+    }
+   }
+  ]
+ },
+ "line_shapes": [
+  {
+   "section": "Pre-chorus 1",
+   "line": 4,
+   "contour": {
+    "shape": "climb",
+    "peak_word": "next"
+   },
+   "note": "anticipation"
+  },
+  {
+   "section": "Pre-chorus 2",
+   "line": 4,
+   "contour": {
+    "shape": "climb",
+    "peak_word": "yet"
+   }
+  },
+  {
+   "section": "Bridge",
+   "line": 6,
+   "contour": {
+    "shape": "arch",
+    "peak_word": "own"
+   },
+   "note": "the turn: 'and we sing it on our own'"
+  },
+  {
+   "section": "Chorus 4",
+   "line": 6,
+   "contour": {
+    "shape": "climb",
+    "peak_word": "know"
+   },
+   "note": "to the summit by steps (D1 R3, R4)"
+  }
+ ],
+ "stress": [],
+ "aimed": [
+  {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "way",
+   "lands": "the second degree",
+   "over": "the dominant",
+   "meaning": "open: no one is on their way (M6)"
+  },
+  {
+   "section": "Pre-chorus 1",
+   "line": 4,
+   "word": "next",
+   "lands": "the fifth degree",
+   "over": "the dominant",
+   "meaning": "a half cadence: the room knows what's next"
+  },
+  {
+   "section": "Pre-chorus 2",
+   "line": 4,
+   "word": "yet",
+   "lands": "the fifth degree",
+   "over": "the dominant",
+   "meaning": "a half cadence: 'we haven't hit it yet'"
+  },
+  {
+   "section": "Bridge",
+   "line": 4,
+   "word": "hum",
+   "lands": "the fifth degree",
+   "over": "N.C.",
+   "meaning": "the bar fridge's hum in the silence"
+  },
+  {
+   "section": "Chorus 4",
+   "line": 6,
+   "word": "anywhere",
+   "lands": "the tonic",
+   "over": "the tonic chord",
+   "meaning": "home: known anywhere"
+  }
+ ],
+ "players": [
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Outro"
+     ],
+     "options": {
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 55,
+      "n": 3
+     },
+     "note": "chords, one to a bar"
+    },
+    {
+     "job": "figure",
+     "sections": [
+      "Pre-chorus 1",
+      "Chorus 1",
+      "Pre-chorus 2",
+      "Chorus 2",
+      "Chorus 4"
+     ],
+     "options": {
+      "hand": "both",
+      "steps": [
+       "root",
+       "tenth",
+       "fifth",
+       "octave",
+       "tenth",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       43,
+       55
+      ]
+     },
+     "note": "moving eighths"
+    },
+    {
+     "job": "held_chord",
+     "sections": [
+      "Bridge"
+     ],
+     "lines": [
+      1
+     ],
+     "options": {
+      "left": [
+       "root",
+       "fifth"
+      ],
+      "right_low": 55,
+      "n": 3
+     },
+     "note": "the bridge's first line, before the speakers cut out"
+    }
+   ]
+  },
+  {
+   "name": "bass",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Pre-chorus 1",
+      "Chorus 1",
+      "Verse 2",
+      "Pre-chorus 2",
+      "Chorus 2",
+      "Chorus 4"
+     ],
+     "options": {
+      "register": [
+       28,
+       43
+      ]
+     },
+     "note": "roots (the plan's moving line has no job yet)"
+    }
+   ]
+  },
+  {
+   "name": "electric guitar",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Chorus 1",
+      "Pre-chorus 2"
+     ],
+     "options": {
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 52,
+      "n": 4
+     },
+     "note": "held chords"
+    },
+    {
+     "job": "figure",
+     "sections": [
+      "Chorus 2",
+      "Chorus 4"
+     ],
+     "options": {
+      "hand": "both",
+      "steps": [
+       "octave",
+       "root",
+       "fifth",
+       "octave",
+       "fifth",
+       "root"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "a driving figure"
+    }
+   ]
+  },
+  {
+   "name": "strings",
+   "jobs": [
+    {
+     "job": "pad",
+     "sections": [
+      "Chorus 2",
+      "Chorus 4"
+     ],
+     "options": {
+      "low": 57,
+      "n": 3
+     },
+     "note": "long notes"
+    }
+   ]
+  }
+ ],
+ "harmony": [
+  {
+   "voice": "high",
+   "job": "line",
+   "places": [
+    {
+     "sections": [
+      "Chorus 1",
+      "Chorus 2"
+     ],
+     "lines": [
+      1,
+      5
+     ]
+    }
+   ],
+   "note": "the crowd on the title line"
+  },
+  {
+   "voice": "high",
+   "job": "line",
+   "places": [
+    {
+     "sections": [
+      "Bridge"
+     ],
+     "lines": [
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "sections": [
+      "Chorus 3",
+      "Chorus 4"
+     ]
+    }
+   ],
+   "note": "the crowd from 'then the voice behind me starts' to the end"
+  },
+  {
+   "voice": "low",
+   "job": "ooh",
+   "sections": [
+    "Chorus 3"
+   ],
+   "note": "the room's 'oh' under the a cappella chorus"
+  }
+ ],
+ "unbuilt_jobs": [
+  {
+   "player": "drums",
+   "sections": [
+    "Pre-chorus 1",
+    "Chorus 1",
+    "Verse 2",
+    "Pre-chorus 2",
+    "Chorus 2",
+    "Chorus 4"
+   ],
+   "plan": "cross-stick and kick; full kit with a fill into the next section"
+  },
+  {
+   "player": "claps",
+   "sections": [
+    "Chorus 3"
+   ],
+   "plan": "the crowd's claps on 2 and 3 under the a cappella chorus (stomp-and-clap, the lyric's note)"
+  },
+  {
+   "player": "bass",
+   "plan": "a moving line"
+  }
+ ],
+ "aim": {
+  "song": "joyful",
+  "by_section": {
+   "Verse 1": "bittersweet",
+   "Pre-chorus 1": "driving",
+   "Chorus 1": "joyful",
+   "Bridge": "awe",
+   "Chorus 3": "tender",
+   "Chorus 4": "joyful"
+  },
+  "words": "collective effervescence: strangers become a room"
+ },
+ "arrangement_source": "arrange.plan(rec, 'pop', 'piano') as proposed (not yet approved by the writer), changed where the lyric names an event: the bridge's speakers cutting out (band silent from bridge line 2), the crowd alone through chorus 3, the band back at chorus 4 after the plan's stop",
+ "reading": {
+  "reader": "songwriting session, 29 Nov 2026",
+  "questions": {
+   "M1": "the right song comes on and a room of strangers sings as one",
+   "M2": "verses: 'I', alone; choruses: 'we'; the bridge moves from 'I' to 'we sing it on our own'",
+   "M3": "'now I'd know you anywhere' means the room, not one person, by the last chorus",
+   "M4": "'then the speakers cut out cold' (Bridge line 1)",
+   "M5": "'now I'd know you anywhere' (a face known): last chorus",
+   "M6": "'like somebody's on their way' (V1 L8): no one is coming",
+   "M7": "none (a night, a club): no light word",
+   "M8": "the title line; 'collective effervescence' is the writer's idea, not a lyric word",
+   "A1": "largest change: Bridge L6 'and we sing it on our own' (person, subject, event), then Bridge L1 (the speakers cut out)",
+   "A2": "none open with but or yet; Bridge L1 and L5 open with 'then' (a halting turn, half vote each)",
+   "A4": "Bridge L6: I to we",
+   "A5": "no tense change",
+   "A6": "Bridge L6 answers V1's 'texting no one'",
+   "A7": "Chorus L6 'now I'd know you anywhere' (recognition, every chorus)",
+   "A8": "Bridge L7-8: scene to meaning (the singer turns to hear us)",
+   "A9": "the bridge (half vote)",
+   "B1": "turn line: 'own'; summit line: 'know'",
+   "B4": "'you' as object in 'now I'd know you anywhere'",
+   "C1": "title at the chorus's first line; last return chorus 4 line 5",
+   "C3": "Chorus 4 line 6",
+   "C6": "no coda lines; the outro is instrumental",
+   "C7": "'know' is the key word of the summit line"
+  },
+  "votes": {
+   "turn_line": {
+    "Bridge line 6": 4.0,
+    "Bridge line 1": 2.5,
+    "Bridge line 8": 1.5
+   },
+   "key_word": "know",
+   "high_point": "Chorus 4 line 6"
+  }
+ }
+}

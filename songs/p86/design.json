@@ -1,0 +1,569 @@
+{
+ "design_version": 3,
+ "status": "DRAFT by the design proposer (songs/DESIGN_PROPOSER.md), for the maintainer's check; not approved by the writer",
+ "song": "The Luthier Who Could Not Hear",
+ "number": 76,
+ "lyric": "songs/p86/lyric76.json",
+ "what_it_means": {
+  "story": "a luthier born deaf learns from his players' faces what his instruments do; breaks the ratios and sees faces come undone; finds the old plans were found, not designed; the shape was in the sound",
+  "turn": "the voice is real, and I know the ratios hold true (Verse 6 lines 3-4): the only first-person line, present tense: the parable's teller becomes the luthier's witness",
+  "arc": "wonder that has made peace with loss; the build is the band's (no chorus); the peak at verse 5 when the girl draws the bow, then verse 6 back to guitar and voice for the notebook's line"
+ },
+ "metre": "6/8",
+ "unit": "eighth (a bar = 6)",
+ "voice": {
+  "singer": "a woman telling a parable passed down",
+  "type": "alto",
+  "range": {
+   "low": {
+    "midi": 55,
+    "name": "G3"
+   },
+   "top": {
+    "midi": 74,
+    "name": "D5"
+   }
+  },
+  "editions": [
+   {
+    "name": "baritone",
+    "transpose": -7
+   }
+  ]
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "C major"
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 71,
+     "name": "B4"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Verse 6",
+   "kind": "verse",
+   "scale": "C major",
+   "lines": 8,
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 72,
+     "name": "C5"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "C major"
+  }
+ ],
+ "key": {
+  "start": "C major",
+  "turns": [],
+  "note": "no turn of mode: the meaning turns in words (verse 6) and the arrangement carries the build; no key lift (the approved plan takes verse 6 back to guitar and voice)"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "dotted_quarter": 60
+  },
+  {
+   "from": {
+    "section": "Verse 6",
+    "line": 8
+   },
+   "mark": "poco rit.",
+   "factor": 0.9
+  },
+  {
+   "from": {
+    "section": "Outro"
+   },
+   "dotted_quarter": 54,
+   "mark": "slower"
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p",
+   "velocity": 48
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p",
+   "velocity": 50
+  },
+  {
+   "section": "Verse 2",
+   "mark": "p",
+   "velocity": 52
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp",
+   "velocity": 58
+  },
+  {
+   "section": "Verse 4",
+   "mark": "mf",
+   "velocity": 64
+  },
+  {
+   "section": "Verse 5",
+   "mark": "f",
+   "velocity": 72
+  },
+  {
+   "section": "Verse 6",
+   "mark": "p",
+   "velocity": 50
+  },
+  {
+   "section": "Outro",
+   "mark": "pp",
+   "velocity": 44
+  }
+ ],
+ "summit": {
+  "section": "Verse 6",
+  "line": 7,
+  "word": "Singer",
+  "pitch": {
+   "midi": 74,
+   "name": "D5"
+  },
+  "once": true,
+  "why": "for the Singer needed hands: where the meaning becomes something hands do (M5); the name (B5); in the last stanza near its end (C3)"
+ },
+ "silences": [
+  {
+   "who": "band",
+   "at": {
+    "section": "Verse 4",
+    "line": 8,
+    "bar_of_line": 2
+   },
+   "bars": 1,
+   "voice": "sings 'the sound' alone",
+   "why": "the approved plan's stop (bar 70, the bar before verse 5) falls under 'the shape was in the sound': the deaf man's discovery, sung over nothing (M4)"
+  }
+ ],
+ "title_cell": {
+  "line": {
+   "section": "Verse 1",
+   "line": 1
+  },
+  "words": "Born into a silent world",
+  "note": "the title is not sung; the first line of the first verse is the cell",
+  "contour": {
+   "shape": "arch",
+   "peak_word": "silent",
+   "peak_degree": 3
+  },
+  "returns": [
+   {
+    "section": "Verse 6",
+    "line": 8,
+    "how": "the cell's first four notes, then down home to the tonic on 'on'"
+   }
+  ],
+  "seeds": [
+   {
+    "sections": [
+     "Verse 2",
+     "Verse 3",
+     "Verse 4",
+     "Verse 5",
+     "Verse 6"
+    ],
+    "line": 1,
+    "how": "opens on the cell's first three notes and turns",
+    "contour": {
+     "keep_first": 3,
+     "then": "own"
+    }
+   }
+  ]
+ },
+ "line_shapes": [
+  {
+   "section": "Verse 4",
+   "line": 8,
+   "contour": {
+    "shape": "fall",
+    "peak_word": "shape"
+   },
+   "note": "falls into 'sound', sung alone"
+  },
+  {
+   "section": "Verse 5",
+   "line": 7,
+   "contour": {
+    "shape": "climb",
+    "peak_word": "saw"
+   },
+   "note": "the girl draws the bow; he sees"
+  },
+  {
+   "section": "Verse 6",
+   "line": 3,
+   "contour": {
+    "shape": "arch",
+    "peak_word": "real"
+   }
+  },
+  {
+   "section": "Verse 6",
+   "line": 7,
+   "contour": {
+    "shape": "climb",
+    "peak_word": "Singer"
+   },
+   "note": "to the summit by steps, not one leap (D1 R3, R4)"
+  }
+ ],
+ "stress": [],
+ "aimed": [
+  {
+   "section": "Verse 3",
+   "line": 8,
+   "word": "well",
+   "lands": "the second degree",
+   "over": "G",
+   "meaning": "a half cadence: he writes down what he cannot hear (M6)"
+  },
+  {
+   "section": "Verse 4",
+   "line": 8,
+   "word": "sound",
+   "lands": "the third degree",
+   "over": "N.C.",
+   "meaning": "the anchor, sung alone"
+  },
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "word": "do",
+   "lands": "the fifth degree",
+   "over": "G",
+   "meaning": "open: the thing that faces do"
+  },
+  {
+   "section": "Verse 6",
+   "line": 6,
+   "word": "dawn",
+   "lands": "the fifth degree",
+   "over": "A minor",
+   "meaning": "light without arrival (M7)"
+  },
+  {
+   "section": "Verse 6",
+   "line": 8,
+   "word": "on",
+   "lands": "the tonic",
+   "over": "C",
+   "meaning": "home: the close (C6)"
+  }
+ ],
+ "players": [
+  {
+   "name": "guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 6",
+      "Outro"
+     ],
+     "options": {
+      "hand": "both",
+      "steps": [
+       "root",
+       "fifth",
+       "tenth",
+       "octave",
+       "tenth",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "fingerpicked"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 4",
+      "Verse 5"
+     ],
+     "options": {
+      "beats": [
+       0,
+       3
+      ],
+      "hold": false,
+      "low": 52,
+      "n": 4
+     },
+     "note": "strummed"
+    }
+   ]
+  },
+  {
+   "name": "bass",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 3",
+      "Verse 4",
+      "Verse 5"
+     ],
+     "options": {
+      "register": [
+       28,
+       43
+      ]
+     },
+     "note": "roots on the beat (the plan's walk-ups in verses 4 and 5 have no job yet)"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "pad",
+     "sections": [
+      "Verse 3",
+      "Verse 4"
+     ],
+     "options": {
+      "low": 60,
+      "n": 1
+     },
+     "note": "long notes under the voice"
+    },
+    {
+     "job": "answer",
+     "sections": [
+      "Verse 5"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "start": "last_onset+1",
+      "step_len": 1,
+      "end": "line_start+2bars"
+     },
+     "note": "answers at the line ends"
+    }
+   ]
+  },
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 5"
+     ],
+     "options": {
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 55,
+      "n": 3
+     },
+     "note": "chords at the bar's start"
+    }
+   ]
+  }
+ ],
+ "harmony": [
+  {
+   "voice": "high",
+   "job": "line",
+   "places": [
+    {
+     "sections": [
+      "Verse 4"
+     ],
+     "lines": [
+      7
+     ]
+    },
+    {
+     "sections": [
+      "Verse 5"
+     ],
+     "lines": [
+      8
+     ]
+    }
+   ],
+   "note": "the plan's harmony voice on the last line (verse 4's line 8 is the voice alone, so line 7 there)"
+  }
+ ],
+ "unbuilt_jobs": [
+  {
+   "player": "brushes",
+   "sections": [
+    "Verse 4",
+    "Verse 5"
+   ],
+   "plan": "on the beats; verse 5 a full pattern with a fill into verse 6"
+  },
+  {
+   "player": "bass",
+   "sections": [
+    "Verse 4",
+    "Verse 5"
+   ],
+   "plan": "walk-ups into the changes"
+  }
+ ],
+ "aim": {
+  "song": "tender to hope",
+  "by_section": {
+   "Verse 1": "tender",
+   "Verse 2": "tender",
+   "Verse 3": "bittersweet",
+   "Verse 4": "awe",
+   "Verse 5": "joyful",
+   "Verse 6": "hope"
+  },
+  "words": "wonder that has made peace with loss"
+ },
+ "arrangement_source": "arrange.plan(rec, 'folk', 'guitar') as the writer approved it (maintainer 07:35): guitar alone through verse 2; bass and fiddle at verse 3; brushes and a harmony voice at verse 4; the peak at verse 5 with piano; verse 6 back to guitar and voice; the band silent for bar 70",
+ "reading": {
+  "reader": "songwriting session, 29 Nov 2026",
+  "questions": {
+   "M1": "the deaf luthier who learns the music from faces",
+   "M2": "a woman telling it in the third person; one line in the first person (V6 L3, 'and I know')",
+   "M3": "the ratios hold true: what he found by faces is real",
+   "M4": "'the shape was in the sound' (V4 L8)",
+   "M5": "'the Singer needed hands' (V6 L7)",
+   "M6": "'he wrote that down as well' (V3 L8)",
+   "M7": "'and start again at dawn' (V6 L6)",
+   "M8": "the parable's own title and 'the ratios hold' (the writer's parable)",
+   "A1": "largest change from neighbours: V6 L3 (person he to I, tense past to present, from scene to statement), then V4 L8 (from describing to meaning)",
+   "A2": "no line opens with but or yet",
+   "A3": "V3 L1 'So he broke the ratios' (a turn of action, not of meaning)",
+   "A4": "V6 L3: he to I (half vote)",
+   "A5": "V6 L3: past to present ('the voice is real, and I know')",
+   "A6": "V4 L7-8 resolves V3's broken ratios ('they had found it, not designed'); V6 L4 answers 'to see what it would do'",
+   "A7": "V5 L8 a recognition ('he saw the thing that faces do')",
+   "A8": "V4 L7-8 and V6 L3-4 move from scene to meaning",
+   "A9": "no chorus: the last verse (half vote)",
+   "B1": "turn line: 'real'; anchor line: 'sound'; summit line: 'Singer'",
+   "B3": "V4 L7 'not designed': the negated word 'designed'",
+   "B5": "'Singer' (a name), 'sound', 'hands'",
+   "C1": "no sung title; the first line returns at the close",
+   "C3": "V6 L7 'for the Singer needed hands'",
+   "C4": "V6 L7 sits at about 0.92 of the sung lines (tie-break only)",
+   "C6": "V6 L8 'to carry the song on' is the close",
+   "C7": "the summit's word 'Singer' is the key word"
+  },
+  "votes": {
+   "turn_line": {
+    "Verse 6 line 3": 4.5,
+    "Verse 4 line 8": 3.0,
+    "Verse 5 line 8": 2.0
+   },
+   "key_word": "Singer",
+   "high_point": "Verse 6 line 7"
+  }
+ }
+}

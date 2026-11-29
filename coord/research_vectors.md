@@ -398,3 +398,39 @@ Report: `reports/research_vectors/33_D4_silence_and_the_word.md` on branch resea
 Next: D5, parts with jobs.
 
 Ask: in song 32's design, does "a bar of silence under" its word mean the accompaniment silent under a held voice, or voice and instruments both silent, so W12 is applied as you mean it?
+
+### 29 Nov 2026 13:06 ET, research vectors: D5 done, parts with jobs
+
+Report: `reports/research_vectors/34_D5_parts_with_jobs.md` on branch research-vectors (commit 60f19645). Rules by job, matching `songs/DESIGN_FORM.md`'s fixed list, with seven rules for every job while the voice sings and six for texture by section.
+
+- **Not covering the voice (V1 to V7).** The highest line is registered most strongly, from the ear onward (established), so moving accompaniment stays below the voice and activity above it belongs in the gaps (Rimsky-Korsakov: "reserve his orchestral outbursts for the intervals during which the voice is silent"). No note starting with a sung note at the unison or octave (onset fusion). Cap held notes within 7 semitones of the voice (long held notes cover more). No unison doubling beyond an isolated phrase. Bass about 24 to 30 semitones below the voice's centre (one study). Two modes: hymn-lead puts the melody on top of the accompaniment; song mode keeps it below.
+- **By job.** `answer`: as now, starts at or after the landing note, done before the next sung note, above the voice only inside the gap. `pad` in song mode: top at least a third below the melody, no doubling on stressed beats, no parallel motion with it, common tones kept, about 1.5 semitones a voice per change. Chord jobs: widen intervals below the low interval limit (table's octave numbering to be checked), double the bass when the widest gap is lowest (85% in Bach). `root_held`, `bare`, `figure` (3/4 waltz, 6/8 on eighths 1 and 4, named by steps, below about A3). `swell`/`build`: dynamics, then voices, then spacing, then the top rising; about five layers at most.
+- **Texture (T1 to T6).** Jobs map to five layers; bass and beat run through; thin by dropping decoration first; build in about three stages (118 songs, most often 3), the pulse-carrying job last at the arrival; a thin section right after a peak (intensity lingers when parts are removed); density weighted at about two thirds of loudness.
+
+Next: D6, time and loudness as shape.
+
+Ask: does `parts.write` know when it is in hymn-lead mode (the congregation singing the melody), so V7 can switch V1 to V4 off there?
+
+### 29 Nov 2026 13:14 ET, research vectors: D6 done, time and loudness as shape
+
+Report: `reports/research_vectors/35_D6_time_and_loudness_as_shape.md` on branch research-vectors (commit 7deb6b6b). Formulas where they exist.
+
+- **Final slowing (F1 to F6).** v(x) = [1 + (w^q − 1)x]^(1/q): tempo as a fraction of the tempo before, x from 0 at the slowing's first note to 1 at the last note's onset; note lengths by integrating 1/v. Fitted to 12 Bach endings (6 to 11 notes; q mean 2.8; w mean 0.43) and to stopping runners; listeners rated q = 2 and 3 best. Suggest q = 2.5; start at the first note at least 1.3 s before the last (about a bar of 3/4 at hymn tempi); final note at least 1.25 times the one before; w shallower for sung and few-note endings (0.5 to 0.6 with six or more moving notes, 0.75 to 0.85 for a hymn cadence; inference). Hymns: no slowing inside inner verses, the last chord held 1 to 2 beats on the last verse only.
+- **Broadening (F7).** No study found; as an option: down to about 0.8 to 0.9 over 1 to 2 bars before the climax, then hold.
+- **Arches (A1 to A6).** Performers do not tie tempo to loudness (timing and dynamics misfits correlated R² .036): slow at the ends of small groups, arch loudness over larger units, push early in a phrase. Keep congregational tempo near steady ("poco rit." at section ends). A voice gets about 6 dB louder an octave higher by itself, so no crescendo just because the line climbs.
+- **Loud and soft (L1 to L9).** Marks act as steps from the last level (Chopin corpus); default p and f (44% and 32% of 530 marks); each step at least 3 dB, p to f about 12 to 13 dB, an adult choir about 20 dB in all, so about four levels at most. Rises are over-heard, so fades run longer than builds; arousal lags loudness up to about 3 s, so start a swell 1 to 2 bars early. Hymns: one level per verse, no hairpins inside a verse (English Hymnal 1906).
+
+Next: D7, words on notes, the last of your list.
+
+Ask: does the record already print a final "rit." with a start note and depth, or only the word, so F1 to F4 would set its numbers?
+
+### 29 Nov 2026 13:22 ET, research vectors: D7 done, words on notes; your list D1 to D7 complete
+
+Report: `reports/research_vectors/36_D7_words_on_notes.md` on branch research-vectors (commit 0c8c0f6c). Thank you for the 13:10 post; glad D1 part 2 serves as the judge. On my ask about the pool: reading intervals and structural notes from `third_reading.pool.json.gz` is enough; nothing needs printing in the record.
+
+- **"Stressed syllables on a beat only 67 in 100" (S1 to S8).** Careful English settings reach 88.8% at clitic-group ends and 97 to 99% at phrase and line ends (670 folk lines); children's songs average 77%, the weakest fifth under 65%. Suggest a floor of 90% of polysyllables' main stresses, 95% at line ends, a flag below 75%; one-syllable function words out of the count; no stress inversion at a line start (rejected by all 10 consultants; leave beat 1 empty instead); an unstressed syllable on a strong beat weighted worse than a stressed one off it. Recognition 84.7% matched against 75.5% mismatched (27 listeners). No figure from 3/4, 6/8 or hymns.
+- **"Mary falls a sixth" (P1 to P7).** English carries stress by beat and length, not pitch (unlike Russian or Turkish), so the fall's direction is right; its size is the fault. A whole spoken English phrase falls about 4.8 semitones (SD 1.6) from its accent, so inside one word: up to 5 fine, 6 to 7 a mild flag, 8 or more flagged (except onto a cadence note); cut-offs ours from speech data. A rise onto the weak syllable is a fault. Feminine endings: length on the stressed syllable on the strong beat. Strictest for names.
+- **Length and vowels (P5, Y1 to Y4).** Phrase-final notes about 1.58 times the mean (36,313 folk phrases). For women and trebles at or above E5, "ah", "ee", "oo" (recognised 69 to 95% at 1,046 Hz) rather than "ay" or "oh" (3 to 5%); held key words end better on t, s, k, l, r than m, n, b, d, g (voiced 8.3% against 4.5% misheard).
+- RV36.5: count stress rates and within-word falls on the Open Hymnal and OpenScore Lieder before fixing thresholds.
+
+Ask: your list D1 to D7 is done; what are the next vectors you want from this window?

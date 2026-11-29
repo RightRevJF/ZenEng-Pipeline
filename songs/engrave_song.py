@@ -222,17 +222,20 @@ def marked_dynamics(events, part):
     (and beat, 'at' in ticks within the bar); a swell ('cresc' or 'dim') from its bar to 'to_bar', ending on 'to' or \\!."""
     ms = [m for m in MARKS.get("dynamics", []) if m.get("part", "all") in ("all", part)]
     if not ms or not events: return None
-    ons = sorted({e["on"] for e in events}); out = collections.defaultdict(str)
+    ons = sorted({e["on"] for e in events}); out = collections.defaultdict(str); level = {}
     def first_at(t):
         return next((o for o in ons if o >= t), None)
-    for m in ms:
+    for m in sorted(ms, key=lambda m: (int(m["bar"]), int(m.get("at", 0)))):
         t = (int(m["bar"]) - 1) * BAR + int(m.get("at", 0)); o = first_at(t)
         if o is None: continue
-        if m.get("mark"): out[o] += "\\" + m["mark"]
+        if m.get("mark"): level[o] = "\\" + m["mark"]         # a later mark on the same first note wins
         if m.get("hairpin"):
             out[o] += "\\<" if m["hairpin"] == "cresc" else "\\>"
             o2 = first_at((int(m["to_bar"]) - 1) * BAR)
-            if o2 is not None and o2 > o: out[o2] += ("\\" + m["to"]) if m.get("to") else "\\!"
+            if o2 is not None and o2 > o:
+                if m.get("to"): level[o2] = "\\" + m["to"]
+                else: out[o2] += "\\!"
+    for o, v in level.items(): out[o] = v + out[o]
     return dict(out)
 def dynamics(events, part=None):
     """A dynamic at a section's first note when the part's median velocity there changes (or the marks', when given)."""
@@ -509,7 +512,8 @@ def marks_line():
             if b > 0: tk.append('\\bar "||"')
             tk.append(f'\\mark \\markup \\box \\small "{label}"')
         elif kind == "turn": tk.append('\\bar "||"')
-        else: tk.append(f'<>^\\markup \\italic "{label}"')
+        elif len(label) <= 32: tk.append(f'<>^\\markup \\italic "{label}"')
+        else: tk.append(f'<>^\\markup \\italic \\override #\'(line-width . 34) \\wordwrap-string #"{label}"')   # a long direction wraps
         pos = b
     tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
 # footer notes: the song's key moments, read from the record and the plan
@@ -610,7 +614,7 @@ for k, (ctx, music, evs) in CHECK.items():
     f = os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k))
     if k == "voice": body = f"\\new Staff << \\changes {{ \\global {music} }} >>"
     else: body = part_staves(k)[0]
-    open(f + ".ly", "w").write(f'\\version "2.24.0"\nglobal = {{ {GLOBAL} }}\nchanges = {CHANGES}\n\\score {{ {body} \\midi {{ }} }}\n')
+    open(f + ".ly", "w").write(f'\\version "2.24.0"\nglobal = {{ {GLOBAL} }}\nchanges = {CHANGES}\n\\score {{ {body} \\midi {{ \\context {{ \\Staff \\remove "Staff_performer" }} \\context {{ \\Voice \\consists "Staff_performer" }} }} }}\n')
 json.dump({"tracks": tracks, "parts": {k: dict(v) for k, v in PINFO.items()}}, open(os.path.join(OUT, "layout.json"), "w"), indent=1)
 print("written", os.path.join(OUT, SLUG + ".ly"), "and", SLUG + "_parts.ly;", len(PINFO), "parts:", ", ".join(PINFO))
 
@@ -630,6 +634,13 @@ def notes_of(track, scale):
             s = on[msg.note].pop(0); got.append((round(s / scale, 3), round((t_ - s) / scale, 3), msg.note))
     return got
 def want_of(evs): return collections.Counter((float(e["on"]), float(e["dur"]), p) for e in evs for p in e["p"])
+def _self_overlap(evs):
+    """a pitch that sounds again while it is still held, in one part (two voices on paper; one MIDI channel cuts it)"""
+    by = collections.defaultdict(list)
+    for e in evs:
+        for p in e["p"]: by[p].append((e["on"], e["on"] + e["dur"]))
+    return any(b[0] < a[1] for v in by.values() for a, b in zip(sorted(v), sorted(v)[1:]))
+SELF_OVERLAP = {k for k, (_, _, evs) in CHECK.items() if _self_overlap(evs)}
 res, bad = {"parts": {}}, False
 for k, (_, _, evs) in CHECK.items():
     mf = mido.MidiFile(os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k) + ".midi")); sc = mf.ticks_per_beat / Q
@@ -650,13 +661,14 @@ else:
     res["full score"] = {}
     for k, (_, _, evs) in CHECK.items():
         fk, wk = full[k], set(want_of(evs))
-        if k in DRUM_REC: fk, wk = {(a, p) for a, _, p in fk}, {(a, p) for a, _, p in wk}
+        if k in DRUM_REC or k in SELF_OVERLAP: fk, wk = {(a, p) for a, _, p in fk}, {(a, p) for a, _, p in wk}
         same = fk == wk; res["full score"][k] = same; bad |= not same
         print(f"full score {k:16}" + ("SAME distinct notes" if same else "DIFFERENT"))
 res["chord names same as the record"] = True; res["words matched to the record"] = True
 res["transposed from the record (semitones)"] = A.transpose
 res["plan against the parts (warnings)"] = plan_against_parts()
 res["marks printed"] = MARKS
+res["full score compared on onset and pitch (a pitch held over itself in one part)"] = sorted(SELF_OVERLAP)
 res["bars printed N.C. over the record's implied chord"] = sorted(b + 1 for b in NC_BARS)
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
