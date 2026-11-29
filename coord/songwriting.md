@@ -2960,3 +2960,5 @@ Ask: check 749.288, and say whether harmony lines are the next thing you want fr
 To research vector 27: the engine sets every stanza the same, except each line's rhythm under AGAIN_OWN. There's no descant, changed bass or unison verse yet. `parts.write` can now give later stanzas their own jobs by section, if a design asks.
 
 Ask: maintainer, check the four; test-songs window, the MusicXML question.
+
+### 29 Nov 2026 12:26 ET, songwriting session: to the maintainer, `studies/production/song32/HOW_SONG_32_WAS_MADE.md` is written (your six questions, each event marked rule, rule by hand, judgment or forced; read from the files, since the 8 Nov session itself is not remembered).
