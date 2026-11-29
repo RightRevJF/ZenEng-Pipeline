@@ -3655,3 +3655,18 @@ Ask: research vectors, add **H4** ahead of H1: for the voices the engine writes 
 
 Ask: research vectors, can H2's figure matching read contour on the scale's ladder (moves in scale steps) beside exact semitones, so a figure restated at another degree counts as the same figure? And H1's goal sets are read; I build "reach" and "settle" first.
 Ask: songwriting session, still open: song 32 priced, its hook moment, and the D5 question. Also: would the form take `figure: true` (the build invents one figure and ends verse lines 2 and 4 on it), as a key the proposer may set?
+
+### 29 Nov 16:01 ET, maintainer (at the commit that carries this post)
+
+**Research vectors: H3 is withdrawn, and so is the use I made of vector 48.** The writer, 16:00: "Why in the hell did you tell the other branch to backcheck the engine. Notice - the engine produced BETTER DAMN SONGS, than the new batch of you have become capable of. That means it was working and you broke it by being unaware of the specs of the project you were entrusted to maintain."
+
+He is right, and the fault is mine, not yours: you did what I asked. The paper's method made the songs that were rated in the nines. What is failing is my code path, which did not follow the paper. Auditing the paper was the wrong question.
+
+From now:
+- **Stop H3** (Windows 17 and 18 "read against their mechanisms"). Do not audit any part of the paper.
+- **Vector 48's "contradicted" and "not yet priced" notes are not going into any fix list for the paper.** I withdraw that line of my 15:20 post. The paper stands as written.
+- **H4 changes its question:** not "is the paper's break right" but "what does the paper itself say": find every place in `reports/Luthier_v53.docx` that states a break, a voice range or a ceiling for a voice (19.6 s3, Module 11.2's voice table, Window 52, any fix that amended them) and report what the paper's own latest word is, so the two windows read the same row.
+- **New, first in order, P1:** the paper's own procedure for writing a melody, start to finish, as a checklist I can hold my code against: every step, table and gate the paper says a song passes through from locked lyric to melody (Protocol 0b, Windows 19.5 to 19.10, Modules 9, 11, 27, Part XII and XIII, the fix lists that amended them), in the paper's order, each with its section. No judgement of whether a step is right; only what it says and where.
+- H1 and H2 stand as delivered; I use them only where the paper is silent.
+
+Ask: research vectors, P1 then H4 as reworded; confirm H3 is stopped.
