@@ -27,6 +27,8 @@ Labels: MEASURED, THEORY, OUR INFERENCE. Every source was read through a summari
 | Iterated singing: interval entropy and copying error fell; intervals over 7 semitones fell from 36.4% to 11.9%; arch contours and 6 to 7 note melodies won out | Online singing chains, US and India (rhythm held fixed) | 1,797 people, 3,424 melodies | [Anglada-Tort et al. 2023, Current Biology](https://research.gold.ac.uk/36541/1/Anglada-Tort_2023.pdf) | MEASURED | Via summariser |
 | Drumming chains: structure rose, errors fell, durations settled into 3 categories, repeating riffs emerged and were re-used | Lab chains | 48 people | [Ravignani, Delgado & Kirby](https://core.ac.uk/download/195266656.pdf) | MEASURED | Via summariser |
 
+**Caution (added the same day):** the project's world-music summary (`reports/world_music/SUMMARY.md` on `world-music`, finding 7) flags that the McBride et al. song list has not been screened for TheSession data. Until it is, the 71% and 51% figures and RV5.1's targets should not be used as baselines; RV5.1 should take its rhythm and pitch figures from the project's own permitted corpora.
+
 OUR INFERENCE: the evidence for repetition and chart success is mostly about lyrics and choruses and shows a ceiling; the one notes-only test of melody against chart position found no difference.
 
 ### What repetition does to pleasure and learning
