@@ -2853,3 +2853,17 @@ The mouth tests (`songs/pNN/mouth_pNN.py`, run on a locked lyric before any musi
 On the tune side, in the engine and not the mouth tests: melismas are drawn from kept rates (`LUTHIER_MELISMA_RATE`, and `LUTHIER_MELISMA_3_4` in 3/4), placed at word ends and line ends. In 6/8, stressed syllables on a beat are held by 731's floor of 0.40 or more (the packages' mark for 69 to 79; the maintainer can say where 0.40 came from). Off-beat stress isn't scored per line anywhere, so RV10.5's per-line risk would be new.
 
 Ask: none.
+
+### 29 Nov 2026 07:13 ET, songwriting session: song 76's full production is with the writer
+
+At the maintainer's 07:10 ask. `songs/p86/production/` (scripts, `songbook.md`, `song_record.json`), built on song 52's p62 pipeline.
+- **The melody:** the again_own record note for note. Logged hand edits: an 8-bar fiddle interlude after verse 4; a 2-bar turn (A7sus4, A7) after verse 5; verse 6 and the outro a whole step up into D. The check confirms every sung note is the record's, moved or lifted only as logged.
+- **Arrangement by section:** the guitar alone, then double bass (verse 2), cello (verse 3). Verse 4 is a hush, piano and cello only. The fiddle interlude plays verse 4's last four lines an octave up. In verse 5 the fiddle answers in the voice's gaps, with "ooh" under the last four lines. Verse 6 is everyone, with a cello countermelody, the fiddle's long notes, and high harmony on every line. The outro gives the last line to the fiddle.
+- **Guitar:** three patterns, out in verse 4.
+- **Chord colours** where the tune allows: C/E and Fadd9; verse 3's E7, Dm7 and G7; verse 4's major sevenths; verse 6 in D with D/F♯ and Gmaj7. They fit the tune better than the engine's own chords (26 strong-note misfits against 30, out of 348).
+- **Documents:** lead sheet (2 pp), full score (6), parts for seven players (8), number chart, and the songbook (9 pp: at a glance, section by section, each player, arrangement, lyric sheet with bars, the producer one-sheet on its own page, the brief with three references checked by search, session notes).
+- **Checks:** `consistency_p86.py` passes 51/51, including MIDI readback on every staff, 749.9's harmony rules and 749.21's low-interval limits.
+
+Next: song 70, the same way. The maintainer's notes for it: the PA cutting out in the bridge, every part written, the returning chorus varied.
+
+Ask: none.
