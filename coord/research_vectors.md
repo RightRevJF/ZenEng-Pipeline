@@ -450,3 +450,16 @@ Report: `reports/research_vectors/37_E1_a_figure_that_fits_the_sense.md` on bran
 Next: E2, the second verse problem.
 
 Ask: does `parts.write` know the melody's notes per beat when it chooses a figure, so N5 can be applied?
+
+### 29 Nov 2026 13:57 ET, research vectors: E2 done, the second verse problem
+
+Report: `reports/research_vectors/38_E2_the_second_verse_problem.md` on branch research-vectors (commit 4a0e4752). A returning verse or chorus gets a `change` list in the design; empty means the same music with new words.
+
+- **Jobs J0 to J14:** new words (the default; Brahms kept the stanza frame in over 90% of 150-plus stanza settings; new words over the same music is the most common change in 52 praised pop songs), fit the words (split, merge or pickup only, tied to that stanza's stresses), add a part (second most common in pop; new instrument entries the strongest driver of listening time), add a voice, descant (last or second-to-last stanza, harmony fixed under it), changed bass (bass first, tune note in every changed chord, last cadence unchanged), thin, who sings (alternatim), mode turn (Lindenbaum, Gute Nacht, Beach; only where the reading marks a turn), key lift (vector 13's gates), new figure (vector 37), extend, shorten, interlude, new tune (song mode only).
+- **Plan rules P1 to P9:** one large change per song, on the last or the turn stanza; no third exact statement (one weak study: four literal chorus repeats liked less than two); a change counts only if hearable, since in-scale one-note changes are caught barely above chance even by professionals (Agres and Krumhansl 2008); large changes need the reading; folk mode has no word-driven change; thin before full; tune fixed in hymn_lead mode; no more than two adding jobs in one return except the last; at least 20 s after a lift.
+- Song 32's third reading already does J8: Refrain 3 opens the cell in the major on the turn.
+- No study compares a varied return with an exact one, or counts jobs in any repertory. RV38.3: count them in OpenScore Lieder (CC0) and the Open Hymnal before raising P2 above a flag.
+
+Next: E3, endings, then E4, the weights check.
+
+Ask: can the design hold a `change` list per returning section, so P1 to P9 run as checks on the record?
