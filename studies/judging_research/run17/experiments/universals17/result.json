@@ -1,0 +1,60 @@
+{
+ "law3": {
+  "hook": {
+   "n": 3139,
+   "slope_raw": -0.8700373438634446,
+   "half_r": 0.6201830576339128,
+   "reliability": 0.7655715873731175,
+   "slope_corrected": -1.136454589241977
+  },
+  "lakh": {
+   "n": 5017,
+   "slope_raw": -1.4889175404811734,
+   "half_r": 0.5942263671213229,
+   "reliability": 0.7454730135900474,
+   "slope_corrected": -1.9972789267190874
+  },
+  "engine": {
+   "n": 1200,
+   "slope_raw": -0.27137971345800405,
+   "half_r": 0.6038105582957074,
+   "reliability": 0.7529699254971209,
+   "slope_corrected": -0.36041242056093475
+  }
+ },
+ "law1": {
+  "hook": {
+   "n": 8461,
+   "median": -0.018690781308571908
+  },
+  "lakh": {
+   "n": 5874,
+   "median": 0.10744629281437544
+  },
+  "engine": {
+   "n": 1200,
+   "median": -0.02983111899258148
+  }
+ },
+ "law2_reading": {
+  "hook": {
+   "n": 6877,
+   "median_ratio": 2.0,
+   "median_share_in_2to1": 0.25,
+   "mean_share_in_2to1": 0.28974347209759677,
+   "tempo_slope": 0.2806233972378725
+  },
+  "engine": {
+   "n": 1200,
+   "median_ratio": 2.0,
+   "median_share_in_2to1": 0.25862068965517243,
+   "mean_share_in_2to1": 0.26040739741602814,
+   "tempo_slope": 0.29352264437982956
+  }
+ },
+ "verdicts": {
+  "law3": "held",
+  "law3_engine_misses": true,
+  "law1": "held"
+ }
+}

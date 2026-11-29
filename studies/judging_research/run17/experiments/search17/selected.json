@@ -1,0 +1,308 @@
+{
+ "K": 2,
+ "alpha": 0.025,
+ "K_rule": "2 (rename17, peak17) + picks with power >= 0.2 at .05/5",
+ "outcome_info": {
+  "md5": [
+   "047085c74ba8b106a8b2a3f7441d6618",
+   "b7048f5553a42a791ea09edf8a4d8ae5"
+  ],
+  "drops": 1,
+  "y1": 1426,
+  "y_foreign1": 1364,
+  "lakh_with_y": 3980
+ },
+ "gated": 1059,
+ "stops": {
+  "stability": 804,
+  "renaming": 12,
+  "near a ledger formula": 10,
+  "in ledger": 6
+ },
+ "tested": 1059,
+ "discovery_rows": 9793,
+ "selected": [
+  {
+   "name": "unison_share - vl_dist",
+   "spec": [
+    "diff",
+    "unison_share",
+    "vl_dist"
+   ],
+   "discovery": {
+    "beta": 0.031927164693563256,
+    "se": 0.010155884121767498,
+    "p": 0.0016682009756046126,
+    "n": 9138,
+    "artists": 2068,
+    "n_H": 5216,
+    "n_L": 3922
+   },
+   "stability": 0.23191715385450767,
+   "n_held_within": 4335,
+   "power_at_05_over_5": 0.0549892994798539,
+   "counted": false
+  },
+  {
+   "name": "inf_Hpc - gr_recip",
+   "spec": [
+    "diff",
+    "inf_Hpc",
+    "gr_recip"
+   ],
+   "discovery": {
+    "beta": -0.030829327613843008,
+    "se": 0.010182877736915237,
+    "p": 0.0024653241709260403,
+    "n": 9698,
+    "artists": 2162,
+    "n_H": 5737,
+    "n_L": 3961
+   },
+   "stability": 0.2335981312257172,
+   "n_held_within": 4652,
+   "power_at_05_over_5": 0.05502125134081339,
+   "counted": false
+  },
+  {
+   "name": "n_phrases - inf_Hpc",
+   "spec": [
+    "diff",
+    "n_phrases",
+    "inf_Hpc"
+   ],
+   "discovery": {
+    "beta": 0.02874764107209933,
+    "se": 0.00954902916252983,
+    "p": 0.002607919765347238,
+    "n": 9701,
+    "artists": 2163,
+    "n_H": 5740,
+    "n_L": 3961
+   },
+   "stability": 0.38940667461635425,
+   "n_held_within": 4654,
+   "power_at_05_over_5": 0.04815777627890265,
+   "counted": false
+  }
+ ],
+ "top25": [
+  {
+   "name": "unison_share - vl_dist",
+   "beta": 0.031927164693563256,
+   "p": 0.0016682009756046126,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hpc - gr_recip",
+   "beta": -0.030829327613843008,
+   "p": 0.0024653241709260403,
+   "uses_new": true
+  },
+  {
+   "name": "n_phrases - inf_Hpc",
+   "beta": 0.02874764107209933,
+   "p": 0.002607919765347238,
+   "uses_new": false
+  },
+  {
+   "name": "rqa_det - inf_Hpc",
+   "beta": 0.02903925862640423,
+   "p": 0.003124822821644525,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hjoint - gr_recip",
+   "beta": -0.027906475203510212,
+   "p": 0.004320482316821143,
+   "uses_new": true
+  },
+  {
+   "name": "unison_share - inf_nr_rmp",
+   "beta": 0.027069201882934078,
+   "p": 0.004724992523267946,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - z12_1",
+   "beta": -0.02697441515422274,
+   "p": 0.005252055287460439,
+   "uses_new": false
+  },
+  {
+   "name": "inf_nr_p - inf_bpb",
+   "beta": 0.028878165583571497,
+   "p": 0.005252619083754669,
+   "uses_new": false
+  },
+  {
+   "name": "inf_bpb - gr_recip",
+   "beta": -0.03120273144825811,
+   "p": 0.005476342000055139,
+   "uses_new": true
+  },
+  {
+   "name": "n_phrases - vl_dist",
+   "beta": 0.024853837092541756,
+   "p": 0.005874551371698268,
+   "uses_new": false
+  },
+  {
+   "name": "rest_share - inf_Hpc",
+   "beta": 0.02740910419082545,
+   "p": 0.0060672353034560075,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hpc - inf_mi",
+   "beta": -0.02632642061411722,
+   "p": 0.006722957217912612,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hjoint - inf_ratio",
+   "beta": -0.02632189259799078,
+   "p": 0.007379411038153031,
+   "uses_new": false
+  },
+  {
+   "name": "inf_ratio - inf_bpb",
+   "beta": 0.029734356085620445,
+   "p": 0.007475013318684397,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - gr_cyc",
+   "beta": 0.024344021303069886,
+   "p": 0.007514413371392625,
+   "uses_new": true
+  },
+  {
+   "name": "step_share - rqa_det",
+   "beta": -0.02442728601066349,
+   "p": 0.007993494231221688,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hjoint - walk_area_pd",
+   "beta": -0.024591827063315443,
+   "p": 0.008023321806564941,
+   "uses_new": false
+  },
+  {
+   "name": "rest_share - vl_dist",
+   "beta": 0.023887457313011996,
+   "p": 0.008318550492876798,
+   "uses_new": false
+  },
+  {
+   "name": "rqa_det - inf_nr_rmp",
+   "beta": 0.023692665021576347,
+   "p": 0.008328363014505302,
+   "uses_new": false
+  },
+  {
+   "name": "rqa_det - inf_bpb",
+   "beta": 0.027710535973248997,
+   "p": 0.009547737503555812,
+   "uses_new": false
+  },
+  {
+   "name": "inf_T - gr_recip",
+   "beta": -0.02576166459884851,
+   "p": 0.01009548654942197,
+   "uses_new": true
+  },
+  {
+   "name": "inf_Hpc - sym_mirror",
+   "beta": -0.0248342945019106,
+   "p": 0.010322728405181851,
+   "uses_new": false
+  },
+  {
+   "name": "phrase_notes - inf_nr_p",
+   "beta": -0.024646599696953486,
+   "p": 0.01135966790825795,
+   "uses_new": false
+  },
+  {
+   "name": "inf_ratio - inf_nr_rmp",
+   "beta": 0.023736757186477088,
+   "p": 0.011495728940888806,
+   "uses_new": false
+  },
+  {
+   "name": "contour_rep3 - inf_nr_p",
+   "beta": -0.0244933894353274,
+   "p": 0.011543997489258733,
+   "uses_new": false
+  }
+ ],
+ "top25_using_new_operators": 5,
+ "p_under_001": 0,
+ "expected_under_001": 1.06,
+ "p_under_01": 20,
+ "expected_under_01": 10.6,
+ "top12_plain_features": [
+  {
+   "name": "inf_bpb",
+   "p": 0.025477732213144366,
+   "beta": -0.030904597580278293
+  },
+  {
+   "name": "unison_share",
+   "p": 0.02734108096550597,
+   "beta": 0.01998894519786987
+  },
+  {
+   "name": "inf_Hjoint",
+   "p": 0.029652675659930867,
+   "beta": -0.021376076819682236
+  },
+  {
+   "name": "step_share",
+   "p": 0.030052702787560632,
+   "beta": -0.019350714082280052
+  },
+  {
+   "name": "inf_nr_rmp",
+   "p": 0.062843781724351,
+   "beta": -0.016711906745220988
+  },
+  {
+   "name": "inf_nr_p",
+   "p": 0.09539041356142894,
+   "beta": 0.01769236698942824
+  },
+  {
+   "name": "inf_T",
+   "p": 0.14394225028024285,
+   "beta": -0.016113240176115567
+  },
+  {
+   "name": "n_phrases",
+   "p": 0.1487758062441622,
+   "beta": 0.011416714097811817
+  },
+  {
+   "name": "phrase_notes",
+   "p": 0.2122936774415336,
+   "beta": -0.015053157536014708
+  },
+  {
+   "name": "z12_5",
+   "p": 0.22585004168639145,
+   "beta": 0.01051124439240113
+  },
+  {
+   "name": "rest_share",
+   "p": 0.25841266318251876,
+   "beta": 0.009931525405059507
+  },
+  {
+   "name": "inf_nr_j",
+   "p": 0.2628499018001622,
+   "beta": 0.012347346986910625
+  }
+ ]
+}
