@@ -1,0 +1,4199 @@
+{
+ "55 the package": {
+  "pool": 163,
+  "derived_judge": null,
+  "pick": "8f3b7ba35fca",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 435,
+   "pool": 163,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 493,
+    "959: a leap past an octave inside a line": 72
+   },
+   "bars_of_sung_phrases": 142,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Tag": [
+     2,
+     2
+    ]
+   },
+   "shared_bars": {
+    "Verse 2:0": [
+     2,
+     3
+    ],
+    "Verse 2:4": [
+     2,
+     3
+    ],
+    "Verse 2:5": [
+     3,
+     2
+    ],
+    "Verse 1:6": [
+     3,
+     2
+    ],
+    "Verse 3:7": [
+     2,
+     3
+    ],
+    "Chorus 2:4": [
+     3,
+     2
+    ],
+    "Chorus 2:6": [
+     2,
+     3
+    ]
+   },
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     69,
+     60,
+     76
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 163,
+    "at_or_over_the_floor": 150,
+    "the_first_build_past_the_gates_range": 12,
+    "the_pick_range": 12,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    48,
+    60
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.641,
+    "onsets_on_a_beat": 0.669,
+    "first_beat_stress": 0.46,
+    "stress_off_the_beat": 0.123,
+    "range": 12,
+    "pitches": 8,
+    "commonest": 0.219,
+    "rhythm_again_in_sections": 0.474,
+    "figure_again_in_sections": 0.211,
+    "rhythm_again_whole": 0.769,
+    "figure_again_whole": 0.62
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 248,
+   "living_median": {
+    "notes_a_bar": 2.683,
+    "onsets_on_a_beat": 0.704,
+    "first_beat_stress": 0.449,
+    "stress_off_the_beat": 0.123,
+    "range": 14.0,
+    "pitches": 9.0,
+    "commonest": 0.291,
+    "rhythm_again_in_sections": 0.45,
+    "figure_again_in_sections": 0.25,
+    "rhythm_again_whole": 0.775,
+    "figure_again_whole": 0.635
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.648,
+     2.718
+    ],
+    "onsets_on_a_beat": [
+     0.675,
+     0.728
+    ],
+    "first_beat_stress": [
+     0.428,
+     0.471
+    ],
+    "stress_off_the_beat": [
+     0.102,
+     0.144
+    ],
+    "range": [
+     12.0,
+     16.0
+    ],
+    "pitches": [
+     8.0,
+     10.0
+    ],
+    "commonest": [
+     0.256,
+     0.343
+    ],
+    "rhythm_again_in_sections": [
+     0.4,
+     0.476
+    ],
+    "figure_again_in_sections": [
+     0.211,
+     0.3
+    ],
+    "rhythm_again_whole": [
+     0.762,
+     0.79
+    ],
+    "figure_again_whole": [
+     0.613,
+     0.654
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": false
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 27.4
+  },
+  "old_distance": 1.885,
+  "formula_lines": null,
+  "stock_lines": 78767,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.099,
+   "onsets_on_a_beat": 0.669,
+   "range": 12,
+   "pitches": 8,
+   "commonest_pitch": 0.219,
+   "bar_rhythms_in_16_bars_by_section": [
+    7,
+    7,
+    10,
+    8,
+    10,
+    9
+   ]
+  }
+ },
+ "55 with the derived judge": {
+  "pool": 199,
+  "derived_judge": {
+   "living_passing_in_100": 89.2,
+   "J2": 98.4,
+   "J3": 98.9,
+   "J4": 91.3,
+   "J5": 47.4,
+   "past_the_old_charge_and_the_derived_judge": 199,
+   "the_joint_gate_would_have_passed": 218
+  },
+  "pick": "8f3b7ba35fca",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 435,
+   "pool": 160,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 493,
+    "959: a leap past an octave inside a line": 72
+   },
+   "bars_of_sung_phrases": 142,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Tag": [
+     2,
+     2
+    ]
+   },
+   "shared_bars": {
+    "Verse 2:0": [
+     2,
+     3
+    ],
+    "Verse 2:4": [
+     2,
+     3
+    ],
+    "Verse 2:5": [
+     3,
+     2
+    ],
+    "Verse 1:6": [
+     3,
+     2
+    ],
+    "Verse 3:7": [
+     2,
+     3
+    ],
+    "Chorus 2:4": [
+     3,
+     2
+    ],
+    "Chorus 2:6": [
+     2,
+     3
+    ]
+   },
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     69,
+     60,
+     76
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 160,
+    "at_or_over_the_floor": 148,
+    "the_first_build_past_the_gates_range": 12,
+    "the_pick_range": 12,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    48,
+    60
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.641,
+    "onsets_on_a_beat": 0.669,
+    "first_beat_stress": 0.46,
+    "stress_off_the_beat": 0.123,
+    "range": 12,
+    "pitches": 8,
+    "commonest": 0.219,
+    "rhythm_again_in_sections": 0.474,
+    "figure_again_in_sections": 0.211,
+    "rhythm_again_whole": 0.769,
+    "figure_again_whole": 0.62
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 248,
+   "living_median": {
+    "notes_a_bar": 2.683,
+    "onsets_on_a_beat": 0.704,
+    "first_beat_stress": 0.449,
+    "stress_off_the_beat": 0.123,
+    "range": 14.0,
+    "pitches": 9.0,
+    "commonest": 0.291,
+    "rhythm_again_in_sections": 0.45,
+    "figure_again_in_sections": 0.25,
+    "rhythm_again_whole": 0.775,
+    "figure_again_whole": 0.635
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.648,
+     2.718
+    ],
+    "onsets_on_a_beat": [
+     0.675,
+     0.728
+    ],
+    "first_beat_stress": [
+     0.428,
+     0.471
+    ],
+    "stress_off_the_beat": [
+     0.102,
+     0.144
+    ],
+    "range": [
+     12.0,
+     16.0
+    ],
+    "pitches": [
+     8.0,
+     10.0
+    ],
+    "commonest": [
+     0.256,
+     0.343
+    ],
+    "rhythm_again_in_sections": [
+     0.4,
+     0.476
+    ],
+    "figure_again_in_sections": [
+     0.211,
+     0.3
+    ],
+    "rhythm_again_whole": [
+     0.762,
+     0.79
+    ],
+    "figure_again_whole": [
+     0.613,
+     0.654
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": false
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 27.4
+  },
+  "old_distance": 1.885,
+  "formula_lines": null,
+  "stock_lines": 78767,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.099,
+   "onsets_on_a_beat": 0.669,
+   "range": 12,
+   "pitches": 8,
+   "commonest_pitch": 0.219,
+   "bar_rhythms_in_16_bars_by_section": [
+    7,
+    7,
+    10,
+    8,
+    10,
+    9
+   ]
+  }
+ },
+ "55 with the judge and the formula at 0.5": {
+  "pool": 214,
+  "derived_judge": {
+   "living_passing_in_100": 88.6,
+   "J2": 95.9,
+   "J3": 100.0,
+   "J4": 92.2,
+   "J5": 44.0,
+   "past_the_old_charge_and_the_derived_judge": 214,
+   "the_joint_gate_would_have_passed": 232
+  },
+  "pick": "317d3b559bf7",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 464,
+   "pool": 170,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 485,
+    "959: a leap past an octave inside a line": 51
+   },
+   "bars_of_sung_phrases": 142,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     2,
+     3
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "Tag": [
+     2,
+     2
+    ]
+   },
+   "shared_bars": {
+    "Verse 2:0": [
+     2,
+     3
+    ],
+    "Verse 2:4": [
+     2,
+     3
+    ],
+    "Verse 2:5": [
+     3,
+     2
+    ],
+    "Verse 1:6": [
+     3,
+     2
+    ],
+    "Verse 3:7": [
+     2,
+     3
+    ],
+    "Chorus 2:4": [
+     3,
+     2
+    ],
+    "Chorus 2:6": [
+     2,
+     3
+    ]
+   },
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     69,
+     60,
+     76
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 170,
+    "at_or_over_the_floor": 164,
+    "the_first_build_past_the_gates_range": 14,
+    "the_pick_range": 14,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "D",
+   "lowest_highest": [
+    50,
+    64
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.704,
+    "onsets_on_a_beat": 0.685,
+    "first_beat_stress": 0.529,
+    "stress_off_the_beat": 0.102,
+    "range": 14,
+    "pitches": 9,
+    "commonest": 0.229,
+    "rhythm_again_in_sections": 0.333,
+    "figure_again_in_sections": 0.19,
+    "rhythm_again_whole": 0.759,
+    "figure_again_whole": 0.602
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 273,
+   "living_median": {
+    "notes_a_bar": 2.676,
+    "onsets_on_a_beat": 0.653,
+    "first_beat_stress": 0.492,
+    "stress_off_the_beat": 0.166,
+    "range": 14.0,
+    "pitches": 9.0,
+    "commonest": 0.293,
+    "rhythm_again_in_sections": 0.435,
+    "figure_again_in_sections": 0.304,
+    "rhythm_again_whole": 0.772,
+    "figure_again_whole": 0.667
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.634,
+     2.711
+    ],
+    "onsets_on_a_beat": [
+     0.608,
+     0.684
+    ],
+    "first_beat_stress": [
+     0.471,
+     0.513
+    ],
+    "stress_off_the_beat": [
+     0.134,
+     0.193
+    ],
+    "range": [
+     12.0,
+     16.0
+    ],
+    "pitches": [
+     8.0,
+     10.0
+    ],
+    "commonest": [
+     0.258,
+     0.346
+    ],
+    "rhythm_again_in_sections": [
+     0.391,
+     0.476
+    ],
+    "figure_again_in_sections": [
+     0.25,
+     0.35
+    ],
+    "rhythm_again_whole": [
+     0.757,
+     0.787
+    ],
+    "figure_again_whole": [
+     0.641,
+     0.685
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": false,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 41.8
+  },
+  "old_distance": 1.557,
+  "formula_lines": 39267,
+  "stock_lines": 37212,
+  "pick_figures_watched": {
+   "notes_a_bar": 2.887,
+   "onsets_on_a_beat": 0.685,
+   "range": 14,
+   "pitches": 9,
+   "commonest_pitch": 0.229,
+   "bar_rhythms_in_16_bars_by_section": [
+    8,
+    12,
+    9,
+    10,
+    7,
+    12
+   ]
+  }
+ },
+ "49 the package": {
+  "pool": 206,
+  "derived_judge": null,
+  "pick": "fdde74a4832d",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 599,
+   "pool": 206,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 365,
+    "959: a leap past an octave inside a line": 36
+   },
+   "bars_of_sung_phrases": 128,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Last Chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     72
+    ],
+    "Chorus": [
+     70,
+     63,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     74
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 206,
+    "at_or_over_the_floor": 206,
+    "the_first_build_past_the_gates_range": 16,
+    "the_pick_range": 16,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    47,
+    64
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.594,
+    "onsets_on_a_beat": 0.765,
+    "first_beat_stress": 0.457,
+    "stress_off_the_beat": 0.079,
+    "range": 17,
+    "pitches": 11,
+    "commonest": 0.274,
+    "rhythm_again_in_sections": 0.425,
+    "figure_again_in_sections": 0.182,
+    "rhythm_again_whole": 0.814,
+    "figure_again_whole": 0.593
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 344,
+   "living_median": {
+    "notes_a_bar": 2.672,
+    "onsets_on_a_beat": 0.703,
+    "first_beat_stress": 0.479,
+    "stress_off_the_beat": 0.079,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.275,
+    "rhythm_again_in_sections": 0.471,
+    "figure_again_in_sections": 0.243,
+    "rhythm_again_whole": 0.813,
+    "figure_again_whole": 0.604
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.641,
+     2.711
+    ],
+    "onsets_on_a_beat": [
+     0.667,
+     0.727
+    ],
+    "first_beat_stress": [
+     0.45,
+     0.514
+    ],
+    "stress_off_the_beat": [
+     0.05,
+     0.114
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.237,
+     0.304
+    ],
+    "rhythm_again_in_sections": [
+     0.412,
+     0.529
+    ],
+    "figure_again_in_sections": [
+     0.184,
+     0.294
+    ],
+    "rhythm_again_whole": [
+     0.8,
+     0.826
+    ],
+    "figure_again_whole": [
+     0.583,
+     0.623
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 54.4
+  },
+  "old_distance": 2.113,
+  "formula_lines": null,
+  "stock_lines": 132162,
+  "pick_figures_watched": {
+   "notes_a_bar": 2.938,
+   "onsets_on_a_beat": 0.765,
+   "range": 17,
+   "pitches": 11,
+   "commonest_pitch": 0.274,
+   "bar_rhythms_in_16_bars_by_section": [
+    3,
+    10,
+    3,
+    10,
+    10,
+    9
+   ]
+  }
+ },
+ "49 with the derived judge": {
+  "pool": 288,
+  "derived_judge": {
+   "living_passing_in_100": 99.1,
+   "J2": 100.0,
+   "J3": 99.1,
+   "J4": 100.0,
+   "J5": 27.0,
+   "past_the_old_charge_and_the_derived_judge": 288,
+   "the_joint_gate_would_have_passed": 293
+  },
+  "pick": "fdde74a4832d",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 585,
+   "pool": 212,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 382,
+    "959: a leap past an octave inside a line": 33
+   },
+   "bars_of_sung_phrases": 128,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Last Chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     72
+    ],
+    "Chorus": [
+     70,
+     63,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     74
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 212,
+    "at_or_over_the_floor": 212,
+    "the_first_build_past_the_gates_range": 16,
+    "the_pick_range": 16,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    47,
+    64
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.594,
+    "onsets_on_a_beat": 0.765,
+    "first_beat_stress": 0.457,
+    "stress_off_the_beat": 0.079,
+    "range": 17,
+    "pitches": 11,
+    "commonest": 0.274,
+    "rhythm_again_in_sections": 0.425,
+    "figure_again_in_sections": 0.182,
+    "rhythm_again_whole": 0.814,
+    "figure_again_whole": 0.593
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 330,
+   "living_median": {
+    "notes_a_bar": 2.672,
+    "onsets_on_a_beat": 0.704,
+    "first_beat_stress": 0.486,
+    "stress_off_the_beat": 0.079,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.276,
+    "rhythm_again_in_sections": 0.471,
+    "figure_again_in_sections": 0.26,
+    "rhythm_again_whole": 0.814,
+    "figure_again_whole": 0.605
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.641,
+     2.703
+    ],
+    "onsets_on_a_beat": [
+     0.667,
+     0.728
+    ],
+    "first_beat_stress": [
+     0.457,
+     0.521
+    ],
+    "stress_off_the_beat": [
+     0.043,
+     0.114
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.236,
+     0.309
+    ],
+    "rhythm_again_in_sections": [
+     0.425,
+     0.529
+    ],
+    "figure_again_in_sections": [
+     0.188,
+     0.294
+    ],
+    "rhythm_again_whole": [
+     0.802,
+     0.826
+    ],
+    "figure_again_whole": [
+     0.583,
+     0.625
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 53.9
+  },
+  "old_distance": 2.113,
+  "formula_lines": null,
+  "stock_lines": 132815,
+  "pick_figures_watched": {
+   "notes_a_bar": 2.938,
+   "onsets_on_a_beat": 0.765,
+   "range": 17,
+   "pitches": 11,
+   "commonest_pitch": 0.274,
+   "bar_rhythms_in_16_bars_by_section": [
+    3,
+    10,
+    3,
+    10,
+    10,
+    9
+   ]
+  }
+ },
+ "49 with the judge and the formula at 0.5": {
+  "pool": 315,
+  "derived_judge": {
+   "living_passing_in_100": 98.6,
+   "J2": 100.0,
+   "J3": 99.8,
+   "J4": 98.7,
+   "J5": 39.0,
+   "past_the_old_charge_and_the_derived_judge": 315,
+   "the_joint_gate_would_have_passed": 317
+  },
+  "pick": "5a04e92d8c9e",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 633,
+   "pool": 231,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 329,
+    "959: a leap past an octave inside a line": 38
+   },
+   "bars_of_sung_phrases": 128,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     3,
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Last Chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     72
+    ],
+    "Chorus": [
+     70,
+     63,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     74
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 231,
+    "at_or_over_the_floor": 231,
+    "the_first_build_past_the_gates_range": 14,
+    "the_pick_range": 14,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    48,
+    62
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.594,
+    "onsets_on_a_beat": 0.636,
+    "first_beat_stress": 0.621,
+    "stress_off_the_beat": 0.121,
+    "range": 14,
+    "pitches": 9,
+    "commonest": 0.226,
+    "rhythm_again_in_sections": 0.529,
+    "figure_again_in_sections": 0.294,
+    "rhythm_again_whole": 0.792,
+    "figure_again_whole": 0.592
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 368,
+   "living_median": {
+    "notes_a_bar": 2.68,
+    "onsets_on_a_beat": 0.628,
+    "first_beat_stress": 0.543,
+    "stress_off_the_beat": 0.107,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.284,
+    "rhythm_again_in_sections": 0.412,
+    "figure_again_in_sections": 0.243,
+    "rhythm_again_whole": 0.798,
+    "figure_again_whole": 0.626
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.648,
+     2.719
+    ],
+    "onsets_on_a_beat": [
+     0.586,
+     0.662
+    ],
+    "first_beat_stress": [
+     0.507,
+     0.579
+    ],
+    "stress_off_the_beat": [
+     0.071,
+     0.157
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.246,
+     0.323
+    ],
+    "rhythm_again_in_sections": [
+     0.353,
+     0.471
+    ],
+    "figure_again_in_sections": [
+     0.182,
+     0.294
+    ],
+    "rhythm_again_whole": [
+     0.783,
+     0.814
+    ],
+    "figure_again_whole": [
+     0.602,
+     0.653
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 47.0
+  },
+  "old_distance": 1.726,
+  "formula_lines": 68623,
+  "stock_lines": 65625,
+  "pick_figures_watched": {
+   "notes_a_bar": 2.656,
+   "onsets_on_a_beat": 0.636,
+   "range": 14,
+   "pitches": 9,
+   "commonest_pitch": 0.226,
+   "bar_rhythms_in_16_bars_by_section": [
+    6,
+    8,
+    6,
+    8,
+    12,
+    10
+   ]
+  }
+ },
+ "68 the package": {
+  "pool": 215,
+  "derived_judge": null,
+  "pick": "bc986befea6b",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 576,
+   "pool": 215,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 288,
+    "959: a leap past an octave inside a line": 136
+   },
+   "bars_of_sung_phrases": 108,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Final chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     67,
+     59,
+     74
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 215,
+    "at_or_over_the_floor": 215,
+    "the_first_build_past_the_gates_range": 14,
+    "the_pick_range": 14,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "D",
+   "lowest_highest": [
+    50,
+    64
+   ],
+   "voice": [
+    48,
+    69
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.787,
+    "onsets_on_a_beat": 0.572,
+    "first_beat_stress": 0.42,
+    "stress_off_the_beat": 0.215,
+    "range": 14,
+    "pitches": 9,
+    "commonest": 0.252,
+    "rhythm_again_in_sections": 0.365,
+    "figure_again_in_sections": 0.135,
+    "rhythm_again_whole": 0.802,
+    "figure_again_whole": 0.64
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 317,
+   "living_median": {
+    "notes_a_bar": 3.833,
+    "onsets_on_a_beat": 0.544,
+    "first_beat_stress": 0.448,
+    "stress_off_the_beat": 0.215,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.283,
+    "rhythm_again_in_sections": 0.419,
+    "figure_again_in_sections": 0.218,
+    "rhythm_again_whole": 0.82,
+    "figure_again_whole": 0.685
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.778,
+     3.889
+    ],
+    "onsets_on_a_beat": [
+     0.527,
+     0.557
+    ],
+    "first_beat_stress": [
+     0.425,
+     0.47
+    ],
+    "stress_off_the_beat": [
+     0.204,
+     0.243
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.248,
+     0.322
+    ],
+    "rhythm_again_in_sections": [
+     0.36,
+     0.471
+    ],
+    "figure_again_in_sections": [
+     0.167,
+     0.272
+    ],
+    "rhythm_again_whole": [
+     0.811,
+     0.847
+    ],
+    "figure_again_whole": [
+     0.658,
+     0.712
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": false,
+     "median": false
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 10.1
+  },
+  "old_distance": 2.425,
+  "formula_lines": null,
+  "stock_lines": 81295,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.685,
+   "onsets_on_a_beat": 0.572,
+   "range": 14,
+   "pitches": 9,
+   "commonest_pitch": 0.252,
+   "bar_rhythms_in_16_bars_by_section": [
+    5,
+    7,
+    6
+   ]
+  }
+ },
+ "68 with the derived judge": {
+  "pool": 278,
+  "derived_judge": {
+   "living_passing_in_100": 95.1,
+   "J2": 99.8,
+   "J3": 99.0,
+   "J4": 96.2,
+   "J5": 13.7,
+   "past_the_old_charge_and_the_derived_judge": 278,
+   "the_joint_gate_would_have_passed": 288
+  },
+  "pick": "bc986befea6b",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 576,
+   "pool": 211,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 288,
+    "959: a leap past an octave inside a line": 136
+   },
+   "bars_of_sung_phrases": 108,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Final chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     67,
+     59,
+     74
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 211,
+    "at_or_over_the_floor": 211,
+    "the_first_build_past_the_gates_range": 14,
+    "the_pick_range": 14,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "D",
+   "lowest_highest": [
+    50,
+    64
+   ],
+   "voice": [
+    48,
+    69
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.787,
+    "onsets_on_a_beat": 0.572,
+    "first_beat_stress": 0.42,
+    "stress_off_the_beat": 0.215,
+    "range": 14,
+    "pitches": 9,
+    "commonest": 0.252,
+    "rhythm_again_in_sections": 0.365,
+    "figure_again_in_sections": 0.135,
+    "rhythm_again_whole": 0.802,
+    "figure_again_whole": 0.64
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 317,
+   "living_median": {
+    "notes_a_bar": 3.833,
+    "onsets_on_a_beat": 0.544,
+    "first_beat_stress": 0.448,
+    "stress_off_the_beat": 0.215,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.283,
+    "rhythm_again_in_sections": 0.419,
+    "figure_again_in_sections": 0.218,
+    "rhythm_again_whole": 0.82,
+    "figure_again_whole": 0.685
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.778,
+     3.889
+    ],
+    "onsets_on_a_beat": [
+     0.527,
+     0.557
+    ],
+    "first_beat_stress": [
+     0.425,
+     0.47
+    ],
+    "stress_off_the_beat": [
+     0.204,
+     0.243
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.248,
+     0.322
+    ],
+    "rhythm_again_in_sections": [
+     0.36,
+     0.471
+    ],
+    "figure_again_in_sections": [
+     0.167,
+     0.272
+    ],
+    "rhythm_again_whole": [
+     0.811,
+     0.847
+    ],
+    "figure_again_whole": [
+     0.658,
+     0.712
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": false,
+     "median": false
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 10.1
+  },
+  "old_distance": 2.425,
+  "formula_lines": null,
+  "stock_lines": 81295,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.685,
+   "onsets_on_a_beat": 0.572,
+   "range": 14,
+   "pitches": 9,
+   "commonest_pitch": 0.252,
+   "bar_rhythms_in_16_bars_by_section": [
+    5,
+    7,
+    6
+   ]
+  }
+ },
+ "68 with the judge and the formula at 0.5": {
+  "pool": 275,
+  "derived_judge": {
+   "living_passing_in_100": 94.5,
+   "J2": 100.0,
+   "J3": 97.7,
+   "J4": 96.7,
+   "J5": 19.6,
+   "past_the_old_charge_and_the_derived_judge": 275,
+   "the_joint_gate_would_have_passed": 289
+  },
+  "pick": "6b9a33e900fe",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 577,
+   "pool": 167,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 281,
+    "959: a leap past an octave inside a line": 142
+   },
+   "bars_of_sung_phrases": 108,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Final chorus": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     68,
+     60,
+     75
+    ],
+    "Chorus": [
+     67,
+     59,
+     74
+    ],
+    "Bridge": [
+     70,
+     60,
+     77
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 167,
+    "at_or_over_the_floor": 166,
+    "the_first_build_past_the_gates_range": 17,
+    "the_pick_range": 17,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "E",
+   "lowest_highest": [
+    49,
+    68
+   ],
+   "voice": [
+    48,
+    69
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.602,
+    "onsets_on_a_beat": 0.558,
+    "first_beat_stress": 0.436,
+    "stress_off_the_beat": 0.204,
+    "range": 19,
+    "pitches": 12,
+    "commonest": 0.183,
+    "rhythm_again_in_sections": 0.237,
+    "figure_again_in_sections": 0.147,
+    "rhythm_again_whole": 0.766,
+    "figure_again_whole": 0.604
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 335,
+   "living_median": {
+    "notes_a_bar": 3.824,
+    "onsets_on_a_beat": 0.539,
+    "first_beat_stress": 0.425,
+    "stress_off_the_beat": 0.232,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.297,
+    "rhythm_again_in_sections": 0.397,
+    "figure_again_in_sections": 0.231,
+    "rhythm_again_whole": 0.793,
+    "figure_again_whole": 0.667
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.755,
+     3.889
+    ],
+    "onsets_on_a_beat": [
+     0.516,
+     0.561
+    ],
+    "first_beat_stress": [
+     0.403,
+     0.453
+    ],
+    "stress_off_the_beat": [
+     0.196,
+     0.271
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.26,
+     0.33
+    ],
+    "rhythm_again_in_sections": [
+     0.346,
+     0.462
+    ],
+    "figure_again_in_sections": [
+     0.186,
+     0.283
+    ],
+    "rhythm_again_whole": [
+     0.775,
+     0.811
+    ],
+    "figure_again_whole": [
+     0.631,
+     0.694
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": false,
+     "median": false
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": false,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 6.6
+  },
+  "old_distance": 1.675,
+  "formula_lines": 43447,
+  "stock_lines": 39725,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.505,
+   "onsets_on_a_beat": 0.558,
+   "range": 19,
+   "pitches": 12,
+   "commonest_pitch": 0.183,
+   "bar_rhythms_in_16_bars_by_section": [
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "70 the package": {
+  "pool": 203,
+  "derived_judge": null,
+  "pick": "f8f872b20df5",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 639,
+   "pool": 203,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 222,
+    "959: a leap past an octave inside a line": 139
+   },
+   "bars_of_sung_phrases": 136,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 1": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 2": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 4": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     67,
+     60,
+     74
+    ],
+    "Chorus": [
+     65,
+     58,
+     72
+    ],
+    "Bridge": [
+     69,
+     60,
+     76
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 203,
+    "at_or_over_the_floor": 203,
+    "the_first_build_past_the_gates_range": 15,
+    "the_pick_range": 15,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "C",
+   "lowest_highest": [
+    59,
+    74
+   ],
+   "voice": [
+    55,
+    74
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.235,
+    "onsets_on_a_beat": 0.63,
+    "first_beat_stress": 0.495,
+    "stress_off_the_beat": 0.16,
+    "range": 15,
+    "pitches": 10,
+    "commonest": 0.28,
+    "rhythm_again_in_sections": 0.579,
+    "figure_again_in_sections": 0.316,
+    "rhythm_again_whole": 0.883,
+    "figure_again_whole": 0.715
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 383,
+   "living_median": {
+    "notes_a_bar": 3.206,
+    "onsets_on_a_beat": 0.63,
+    "first_beat_stress": 0.505,
+    "stress_off_the_beat": 0.155,
+    "range": 15.0,
+    "pitches": 10.0,
+    "commonest": 0.267,
+    "rhythm_again_in_sections": 0.579,
+    "figure_again_in_sections": 0.368,
+    "rhythm_again_whole": 0.869,
+    "figure_again_whole": 0.701
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.154,
+     3.265
+    ],
+    "onsets_on_a_beat": [
+     0.604,
+     0.657
+    ],
+    "first_beat_stress": [
+     0.469,
+     0.515
+    ],
+    "stress_off_the_beat": [
+     0.134,
+     0.175
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.232,
+     0.304
+    ],
+    "rhythm_again_in_sections": [
+     0.5,
+     0.632
+    ],
+    "figure_again_in_sections": [
+     0.316,
+     0.421
+    ],
+    "rhythm_again_whole": [
+     0.854,
+     0.883
+    ],
+    "figure_again_whole": [
+     0.679,
+     0.715
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 67.9
+  },
+  "old_distance": 2.187,
+  "formula_lines": null,
+  "stock_lines": 100583,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.212,
+   "onsets_on_a_beat": 0.63,
+   "range": 15,
+   "pitches": 10,
+   "commonest_pitch": 0.28,
+   "bar_rhythms_in_16_bars_by_section": [
+    2,
+    8,
+    2,
+    8,
+    5,
+    8,
+    8
+   ]
+  }
+ },
+ "70 with the derived judge": {
+  "pool": 320,
+  "derived_judge": {
+   "living_passing_in_100": 98.9,
+   "J2": 100.0,
+   "J3": 100.0,
+   "J4": 98.9,
+   "J5": 8.2,
+   "past_the_old_charge_and_the_derived_judge": 320,
+   "the_joint_gate_would_have_passed": 323
+  },
+  "pick": "dbc5dec91729",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 646,
+   "pool": 209,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 226,
+    "959: a leap past an octave inside a line": 128
+   },
+   "bars_of_sung_phrases": 136,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 1": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 2": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 4": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     67,
+     60,
+     74
+    ],
+    "Chorus": [
+     65,
+     58,
+     72
+    ],
+    "Bridge": [
+     69,
+     60,
+     76
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 209,
+    "at_or_over_the_floor": 209,
+    "the_first_build_past_the_gates_range": 13,
+    "the_pick_range": 13,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "Bb",
+   "lowest_highest": [
+    57,
+    70
+   ],
+   "voice": [
+    55,
+    74
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.103,
+    "onsets_on_a_beat": 0.637,
+    "first_beat_stress": 0.515,
+    "stress_off_the_beat": 0.17,
+    "range": 13,
+    "pitches": 9,
+    "commonest": 0.296,
+    "rhythm_again_in_sections": 0.579,
+    "figure_again_in_sections": 0.316,
+    "rhythm_again_whole": 0.912,
+    "figure_again_whole": 0.723
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 395,
+   "living_median": {
+    "notes_a_bar": 3.221,
+    "onsets_on_a_beat": 0.631,
+    "first_beat_stress": 0.505,
+    "stress_off_the_beat": 0.155,
+    "range": 15.0,
+    "pitches": 10.0,
+    "commonest": 0.261,
+    "rhythm_again_in_sections": 0.579,
+    "figure_again_in_sections": 0.353,
+    "rhythm_again_whole": 0.869,
+    "figure_again_whole": 0.693
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.154,
+     3.268
+    ],
+    "onsets_on_a_beat": [
+     0.605,
+     0.657
+    ],
+    "first_beat_stress": [
+     0.469,
+     0.515
+    ],
+    "stress_off_the_beat": [
+     0.134,
+     0.18
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.234,
+     0.298
+    ],
+    "rhythm_again_in_sections": [
+     0.526,
+     0.632
+    ],
+    "figure_again_in_sections": [
+     0.316,
+     0.375
+    ],
+    "rhythm_again_whole": [
+     0.854,
+     0.883
+    ],
+    "figure_again_whole": [
+     0.672,
+     0.715
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 71.4
+  },
+  "old_distance": 2.304,
+  "formula_lines": null,
+  "stock_lines": 101145,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.08,
+   "onsets_on_a_beat": 0.637,
+   "range": 13,
+   "pitches": 9,
+   "commonest_pitch": 0.296,
+   "bar_rhythms_in_16_bars_by_section": [
+    2,
+    7,
+    2,
+    8,
+    5,
+    7,
+    8
+   ]
+  }
+ },
+ "70 with the judge and the formula at 0.5": {
+  "pool": 301,
+  "derived_judge": {
+   "living_passing_in_100": 99.8,
+   "J2": 100.0,
+   "J3": 100.0,
+   "J4": 99.8,
+   "J5": 9.8,
+   "past_the_old_charge_and_the_derived_judge": 301,
+   "the_joint_gate_would_have_passed": 301
+  },
+  "pick": "a8e961e98230",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 602,
+   "pool": 221,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 243,
+    "959: a leap past an octave inside a line": 155
+   },
+   "bars_of_sung_phrases": 136,
+   "sung_bars": {
+    "Verse 1": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 1": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Verse 2": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Pre-chorus 2": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Chorus 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 4": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     67,
+     60,
+     74
+    ],
+    "Chorus": [
+     65,
+     58,
+     72
+    ],
+    "Bridge": [
+     69,
+     60,
+     76
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 221,
+    "at_or_over_the_floor": 220,
+    "the_first_build_past_the_gates_range": 15,
+    "the_pick_range": 15,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "Bb",
+   "lowest_highest": [
+    57,
+    72
+   ],
+   "voice": [
+    55,
+    74
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 3.125,
+    "onsets_on_a_beat": 0.624,
+    "first_beat_stress": 0.469,
+    "stress_off_the_beat": 0.191,
+    "range": 15,
+    "pitches": 10,
+    "commonest": 0.254,
+    "rhythm_again_in_sections": 0.579,
+    "figure_again_in_sections": 0.316,
+    "rhythm_again_whole": 0.847,
+    "figure_again_whole": 0.679
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 368,
+   "living_median": {
+    "notes_a_bar": 3.206,
+    "onsets_on_a_beat": 0.608,
+    "first_beat_stress": 0.49,
+    "stress_off_the_beat": 0.16,
+    "range": 16.0,
+    "pitches": 10.0,
+    "commonest": 0.259,
+    "rhythm_again_in_sections": 0.526,
+    "figure_again_in_sections": 0.316,
+    "rhythm_again_whole": 0.854,
+    "figure_again_whole": 0.686
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     3.154,
+     3.272
+    ],
+    "onsets_on_a_beat": [
+     0.577,
+     0.645
+    ],
+    "first_beat_stress": [
+     0.469,
+     0.517
+    ],
+    "stress_off_the_beat": [
+     0.134,
+     0.187
+    ],
+    "range": [
+     15.0,
+     17.0
+    ],
+    "pitches": [
+     10.0,
+     11.0
+    ],
+    "commonest": [
+     0.229,
+     0.295
+    ],
+    "rhythm_again_in_sections": [
+     0.474,
+     0.581
+    ],
+    "figure_again_in_sections": [
+     0.263,
+     0.368
+    ],
+    "rhythm_again_whole": [
+     0.832,
+     0.869
+    ],
+    "figure_again_whole": [
+     0.664,
+     0.708
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 66.6
+  },
+  "old_distance": 2.019,
+  "formula_lines": 55687,
+  "stock_lines": 51844,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.102,
+   "onsets_on_a_beat": 0.624,
+   "range": 15,
+   "pitches": 10,
+   "commonest_pitch": 0.254,
+   "bar_rhythms_in_16_bars_by_section": [
+    6,
+    6,
+    6,
+    6,
+    8,
+    6,
+    6
+   ]
+  }
+ },
+ "72 the package": {
+  "pool": 200,
+  "derived_judge": null,
+  "pick": "323d2bae03d0",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 586,
+   "pool": 200,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 340,
+    "959: a leap past an octave inside a line": 74
+   },
+   "bars_of_sung_phrases": 126,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     73
+    ],
+    "Chorus": [
+     69,
+     62,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     75
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 200,
+    "at_or_over_the_floor": 198,
+    "the_first_build_past_the_gates_range": 15,
+    "the_pick_range": 15,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "Bm",
+   "lowest_highest": [
+    45,
+    62
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.817,
+    "onsets_on_a_beat": 0.676,
+    "first_beat_stress": 0.407,
+    "stress_off_the_beat": 0.13,
+    "range": 17,
+    "pitches": 11,
+    "commonest": 0.231,
+    "rhythm_again_in_sections": 0.609,
+    "figure_again_in_sections": 0.2,
+    "rhythm_again_whole": 0.857,
+    "figure_again_whole": 0.652
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 359,
+   "living_median": {
+    "notes_a_bar": 2.73,
+    "onsets_on_a_beat": 0.69,
+    "first_beat_stress": 0.494,
+    "stress_off_the_beat": 0.148,
+    "range": 15.0,
+    "pitches": 10.0,
+    "commonest": 0.226,
+    "rhythm_again_in_sections": 0.652,
+    "figure_again_in_sections": 0.4,
+    "rhythm_again_whole": 0.869,
+    "figure_again_whole": 0.706
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.687,
+     2.806
+    ],
+    "onsets_on_a_beat": [
+     0.651,
+     0.718
+    ],
+    "first_beat_stress": [
+     0.475,
+     0.519
+    ],
+    "stress_off_the_beat": [
+     0.099,
+     0.194
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.203,
+     0.247
+    ],
+    "rhythm_again_in_sections": [
+     0.609,
+     0.7
+    ],
+    "figure_again_in_sections": [
+     0.333,
+     0.44
+    ],
+    "rhythm_again_whole": [
+     0.856,
+     0.88
+    ],
+    "figure_again_whole": [
+     0.683,
+     0.726
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": false,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 89.4
+  },
+  "old_distance": 2.262,
+  "formula_lines": null,
+  "stock_lines": 110244,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.17,
+   "onsets_on_a_beat": 0.676,
+   "range": 17,
+   "pitches": 11,
+   "commonest_pitch": 0.231,
+   "bar_rhythms_in_16_bars_by_section": [
+    8,
+    8,
+    8
+   ]
+  }
+ },
+ "72 with the derived judge": {
+  "pool": 292,
+  "derived_judge": {
+   "living_passing_in_100": 100.0,
+   "J2": 100.0,
+   "J3": 100.0,
+   "J4": 100.0,
+   "J5": 18.0,
+   "past_the_old_charge_and_the_derived_judge": 292,
+   "the_joint_gate_would_have_passed": 292
+  },
+  "pick": "323d2bae03d0",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 584,
+   "pool": 195,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 341,
+    "959: a leap past an octave inside a line": 75
+   },
+   "bars_of_sung_phrases": 126,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     73
+    ],
+    "Chorus": [
+     69,
+     62,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     75
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 195,
+    "at_or_over_the_floor": 193,
+    "the_first_build_past_the_gates_range": 15,
+    "the_pick_range": 15,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "Bm",
+   "lowest_highest": [
+    45,
+    62
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.817,
+    "onsets_on_a_beat": 0.676,
+    "first_beat_stress": 0.407,
+    "stress_off_the_beat": 0.13,
+    "range": 17,
+    "pitches": 11,
+    "commonest": 0.231,
+    "rhythm_again_in_sections": 0.609,
+    "figure_again_in_sections": 0.2,
+    "rhythm_again_whole": 0.857,
+    "figure_again_whole": 0.652
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 354,
+   "living_median": {
+    "notes_a_bar": 2.73,
+    "onsets_on_a_beat": 0.693,
+    "first_beat_stress": 0.494,
+    "stress_off_the_beat": 0.142,
+    "range": 15.0,
+    "pitches": 10.0,
+    "commonest": 0.227,
+    "rhythm_again_in_sections": 0.667,
+    "figure_again_in_sections": 0.4,
+    "rhythm_again_whole": 0.869,
+    "figure_again_whole": 0.705
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.685,
+     2.802
+    ],
+    "onsets_on_a_beat": [
+     0.654,
+     0.72
+    ],
+    "first_beat_stress": [
+     0.475,
+     0.519
+    ],
+    "stress_off_the_beat": [
+     0.099,
+     0.191
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.204,
+     0.247
+    ],
+    "rhythm_again_in_sections": [
+     0.609,
+     0.7
+    ],
+    "figure_again_in_sections": [
+     0.333,
+     0.44
+    ],
+    "rhythm_again_whole": [
+     0.856,
+     0.88
+    ],
+    "figure_again_whole": [
+     0.683,
+     0.726
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": false,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 90.1
+  },
+  "old_distance": 2.262,
+  "formula_lines": null,
+  "stock_lines": 110244,
+  "pick_figures_watched": {
+   "notes_a_bar": 3.17,
+   "onsets_on_a_beat": 0.676,
+   "range": 17,
+   "pitches": 11,
+   "commonest_pitch": 0.231,
+   "bar_rhythms_in_16_bars_by_section": [
+    8,
+    8,
+    8
+   ]
+  }
+ },
+ "72 with the judge and the formula at 0.5": {
+  "pool": 291,
+  "derived_judge": {
+   "living_passing_in_100": 99.8,
+   "J2": 100.0,
+   "J3": 99.8,
+   "J4": 100.0,
+   "J5": 29.5,
+   "past_the_old_charge_and_the_derived_judge": 291,
+   "the_joint_gate_would_have_passed": 292
+  },
+  "pick": "34f21abd07be",
+  "in_the_voice": true,
+  "leap": false,
+  "arm": {
+   "made": 1000,
+   "living": 583,
+   "pool": 199,
+   "deaths": {
+    "838: the chorus's lift is not the plan's": 343,
+    "959: a leap past an octave inside a line": 74
+   },
+   "bars_of_sung_phrases": 126,
+   "sung_bars": {
+    "Verse 1": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 1": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 2": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 2": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "Verse 3": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Bridge": [
+     3,
+     2,
+     3,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "Chorus 3": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "shared_bars": null,
+   "title_room": null,
+   "registers": {
+    "Verse": [
+     66,
+     60,
+     73
+    ],
+    "Chorus": [
+     69,
+     62,
+     76
+    ],
+    "Bridge": [
+     68,
+     60,
+     75
+    ]
+   },
+   "range_choice": {
+    "asked": 15.0,
+    "floor": 12.0,
+    "builds_in_the_pool": 199,
+    "at_or_over_the_floor": 199,
+    "the_first_build_past_the_gates_range": 14,
+    "the_pick_range": 14,
+    "the_pick_is_the_first_build_past_the_gates": true
+   },
+   "key": "Bm",
+   "lowest_highest": [
+    45,
+    61
+   ],
+   "voice": [
+    43,
+    64
+   ],
+   "inside_the_voice": true,
+   "leap_past_an_octave_in_a_line": false,
+   "deaths_780_in_10": 0.0,
+   "deaths_840_in_10": 0.0,
+   "pick": {
+    "notes_a_bar": 2.754,
+    "onsets_on_a_beat": 0.631,
+    "first_beat_stress": 0.556,
+    "stress_off_the_beat": 0.074,
+    "range": 16,
+    "pitches": 10,
+    "commonest": 0.213,
+    "rhythm_again_in_sections": 0.583,
+    "figure_again_in_sections": 0.4,
+    "rhythm_again_whole": 0.852,
+    "figure_again_whole": 0.711
+   },
+   "stress_table": {
+    "primary": {
+     "downbeat": 0.5427,
+     "beat": -0.2354,
+     "off the beat": -0.4925
+    },
+    "unstressed": {
+     "downbeat": -1.1543,
+     "beat": 0.1817,
+     "off the beat": 0.3144
+    }
+   },
+   "seconds": [],
+   "living_read": 346,
+   "living_median": {
+    "notes_a_bar": 2.714,
+    "onsets_on_a_beat": 0.628,
+    "first_beat_stress": 0.559,
+    "stress_off_the_beat": 0.136,
+    "range": 15.0,
+    "pitches": 10.0,
+    "commonest": 0.22,
+    "rhythm_again_in_sections": 0.609,
+    "figure_again_in_sections": 0.4,
+    "rhythm_again_whole": 0.856,
+    "figure_again_whole": 0.717
+   },
+   "living_quartiles": {
+    "notes_a_bar": [
+     2.667,
+     2.778
+    ],
+    "onsets_on_a_beat": [
+     0.589,
+     0.659
+    ],
+    "first_beat_stress": [
+     0.525,
+     0.586
+    ],
+    "stress_off_the_beat": [
+     0.105,
+     0.191
+    ],
+    "range": [
+     14.0,
+     16.0
+    ],
+    "pitches": [
+     9.0,
+     10.0
+    ],
+    "commonest": [
+     0.2,
+     0.247
+    ],
+    "rhythm_again_in_sections": [
+     0.583,
+     0.68
+    ],
+    "figure_again_in_sections": [
+     0.36,
+     0.458
+    ],
+    "rhythm_again_whole": [
+     0.836,
+     0.873
+    ],
+    "figure_again_whole": [
+     0.693,
+     0.738
+    ]
+   },
+   "marks": {
+    "notes_a_bar": {
+     "pick": true,
+     "median": true
+    },
+    "onsets_on_a_beat": {
+     "pick": true,
+     "median": true
+    },
+    "first_beat_stress": {
+     "pick": true,
+     "median": true
+    },
+    "stress_off_the_beat": {
+     "pick": true,
+     "median": true
+    },
+    "range": {
+     "pick": true,
+     "median": true
+    },
+    "pitches": {
+     "pick": true,
+     "median": true
+    },
+    "commonest": {
+     "pick": true,
+     "median": true
+    },
+    "rhythm_again_in_sections": {
+     "pick": true,
+     "median": true
+    },
+    "figure_again_in_sections": {
+     "pick": true,
+     "median": true
+    }
+   },
+   "living_meeting_every_figure_mark_in_100": 86.4
+  },
+  "old_distance": 2.381,
+  "formula_lines": 56597,
+  "stock_lines": 54599,
+  "pick_figures_watched": {
+   "notes_a_bar": 2.711,
+   "onsets_on_a_beat": 0.631,
+   "range": 16,
+   "pitches": 10,
+   "commonest_pitch": 0.213,
+   "bar_rhythms_in_16_bars_by_section": [
+    8,
+    8,
+    8,
+    9
+   ]
+  }
+ }
+}
