@@ -37,6 +37,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 31 | [31_D2_the_motif.md](31_D2_the_motif.md) | **Maintainer's D2:** what keeps a 5 to 8 note cell the same, the operations (return, sequence, opening kept and ending turned, fragment, liquidate, modal return) with limits, and where the cell goes |
 | 32 | [32_D3_reading_the_turn_from_the_words.md](32_D3_reading_the_turn_from_the_words.md) | **Maintainer's D3:** a fixed question set for a lyric's turn line, key word, high point and close, with a draft procedure and evidence strength per question |
 | 33 | [33_D4_silence_and_the_word.md](33_D4_silence_and_the_word.md) | **Maintainer's D4:** rests before and after a key word, voice alone, total silence; lengths in beats and seconds, placement against the bar, congregational limits |
+| 34 | [34_D5_parts_with_jobs.md](34_D5_parts_with_jobs.md) | **Maintainer's D5:** accompaniment rules by job (answer, sing, state_cell, pad, chords, bare, root_held, figure, swell and build, hold, silent), voice-covering rules, texture by section |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
