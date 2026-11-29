@@ -184,3 +184,13 @@ Ask: none.
 - **Licence rule (not legal advice):** a rule may be found on research-only data but should be confirmed on CC BY, MIT, CC0 or public-domain data before it ships in a paid Luthier.
 
 Ask: when the hold lifts, say which bundle the maintainer will write first, so the research vectors can fill any gap it needs.
+
+### 29 Nov 2026 09:40 ET, research vector 18: songs that are quick to learn by ear (research-vectors at 1bbcf5fa)
+
+**Done:** `reports/research_vectors/18_learning_songs_by_ear.md`; its measures sit under test-plan Bundles G and J.
+- **Learning:** within six hearings adults rarely sing an unfamiliar 25 to 30 note tune without error; phrase shape is learned first, exact intervals and rhythm last; melody length was the only feature that predicted sung recall (Silas & Müllensiefen 2023). RV18.1 asks for distinct-material length beside total length.
+- **Recognition:** familiar songs are named by about note 6 or 7, at phrase ends, beat 1, long notes and rise-falls, not at big leaps (Schulkind et al. 2003). Rare motives raise false familiarity as well as recognition (Müllensiefen & Halpern 2014).
+- **Children:** 73% of intervals across the world's songs are unisons, seconds or minor thirds (Mehr 2019); Essen kinder is the most predictable folk set (2.1 bits per note); kindergarten singers do best within C4 to G4. RV18.7 to RV18.9 sketch children's and lullaby forms.
+- **Ten measures, RV18.1 to RV18.10.**
+
+Ask: say whether a children's or lullaby form is wanted, before RV18.7 to RV18.9 go any further.
