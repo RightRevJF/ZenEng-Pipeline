@@ -1,0 +1,445 @@
+"""engrave_song.py: the general engraver. A song record plus any number of written parts in, the printed song out:
+full score (every part), parts book (one part per player), lead sheet (melody, chords, words) and lyric sheet, with
+every part read back from LilyPond's MIDI against the record, note for note. Any key, 3/4, 6/8 and 4/4. Nothing is
+written by hand and nothing is changed: every note, chord, word, dynamic and the tempo come from the record.
+
+Usage:
+  python3 songs/engrave_song.py <record.song.json> <lyric_locked.md> <outdir> [--parts parts.json]
+                                [--edition "label"] [--voice "Alto"] [--no-compile]
+
+Inputs:
+  record.song.json  the engine's song record (title, metre, bpm, key, form, chords, melody.notes, parts, ...).
+  lyric_locked.md   the locked lyric (## section headers); supplies only the display form of the words (capitals,
+                    commas). Every word is matched to the record's words first; the script stops on any mismatch.
+  parts.json        optional: {"parts": {name: [{on, dur, p:[midi...], vel}]}, "part_info": {name: {...}},
+                    "order": [names]}. Parts here are added to (or replace) the record's own parts.
+                    part_info keys (all optional): "name" (printed), "short", "staff" ("treble", "treble_8", "bass",
+                    "bass_8", "grand", "drums"), "chords" (true: print chord names over its part), "note" (a line
+                    printed at the top of its part in the parts book), "section_notes" ({section: words}, printed
+                    at the section's mark in its part).
+Outputs in outdir: <Title>[ (edition)].ly and .pdf (lyric sheet, lead sheet, full score), "<Title> - parts.pdf",
+  check_*.ly/.midi, check.json (every part against the record; the full score's own MIDI track by track).
+Exit 2 if the words or chords do not match the record; exit 1 if any printed note differs from the record.
+"""
+import json, os, re, sys, collections, subprocess, argparse
+from fractions import Fraction
+import pyphen, mido
+
+ap = argparse.ArgumentParser()
+ap.add_argument("record"); ap.add_argument("lyric"); ap.add_argument("outdir")
+ap.add_argument("--parts"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
+ap.add_argument("--no-compile", action="store_true")
+A = ap.parse_args()
+R = json.load(open(A.record))
+OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
+METRE, BPM, BAR = R["metre"], R["bpm"], R["bar"]
+Q = 12                                               # record ticks per quarter
+NUM, DEN = map(int, METRE.split("/"))
+assert BAR == NUM * (Q * 4 // DEN), (METRE, BAR)
+HALF = BAR // 2 if METRE in ("6/8", "4/4") else None  # notes are split at the middle of a 6/8 or 4/4 bar
+TITLE = R["title"]
+FULLTITLE = TITLE + (f" ({A.edition})" if A.edition else "")
+SLUG = re.sub(r"[^A-Za-z0-9]+", "_", FULLTITLE).strip("_")
+
+# ------------------------------------------------------------------ form and key
+FORM = R["form"]; SEC_START, t = {}, 0
+for name, kind, bars in FORM: SEC_START[name] = t; t += bars
+NBARS = t; END = NBARS * BAR
+KEYNAME = R["key"]["key"]
+MINOR = KEYNAME.endswith("m")
+KROOT = KEYNAME[:-1] if KEYNAME.endswith("m") and len(KEYNAME) > 1 else KEYNAME
+FLATS = {"F", "Bb", "Eb", "Ab", "Db", "Gb", "Cb"} | ({"D", "G", "C", "F", "Bb", "Eb"} if MINOR else set())
+NAMES = (["c", "des", "d", "ees", "e", "f", "ges", "g", "aes", "a", "bes", "b"] if KROOT in FLATS
+         else ["c", "cis", "d", "ees", "e", "f", "fis", "g", "gis", "a", "bes", "b"])
+def lyroot(r):
+    base = r[0].lower(); acc = r[1:]
+    if acc == "b": return base + ("s" if base in "ea" else "es")
+    if acc == "#": return base + "is"
+    return base
+def pitch(m):
+    o = m // 12 - 4
+    return NAMES[m % 12] + ("'" * o if o > 0 else "," * (-o))
+
+# ------------------------------------------------------------------ durations
+STD = {48: "1", 36: "2.", 24: "2", 18: "4.", 12: "4", 9: "8.", 6: "8", 3: "16"}
+def align(v):
+    if METRE == "6/8": return {48: 999, 36: 36, 24: 999, 18: 18, 12: 6, 9: 3, 6: 3, 3: 3}[v]
+    if METRE == "4/4": return {48: 48, 36: 12, 24: 12, 18: 6, 12: 6, 9: 3, 6: 3, 3: 3}[v]
+    return {48: 999, 36: 36, 24: 12, 18: 6, 12: 6, 9: 3, 6: 3, 3: 3}[v]
+def grid_tokens(pos, length, split_half=True):
+    out = []
+    while length > 0:
+        inbar = pos % BAR; lim = BAR - inbar
+        if split_half and HALF and inbar < HALF and not (inbar == 0 and length >= BAR): lim = min(lim, HALF - inbar)
+        for v in (48, 36, 24, 18, 12, 9, 6, 3):
+            if v <= length and v <= lim and inbar % align(v) == 0:
+                out.append((pos, v, STD[v])); pos += v; length -= v; break
+        else:
+            raise SystemExit(f"cannot write a length of {length} ticks at tick {pos}")
+    return out
+def frac_token(length):
+    for base in (6, 12, 18, 24, 36, 48):
+        if base >= length:
+            f = Fraction(length, base); return f"{STD[base]}*{f.numerator}/{f.denominator}"
+    raise SystemExit(f"no written value for a length of {length}")
+def spacer(length):
+    f = Fraction(length, 3); return f"s16*{f.numerator}/{f.denominator}"
+
+DRUM = {35: "bda", 36: "bd", 37: "ss", 38: "sn", 39: "hc", 40: "sne", 41: "tomfl", 42: "hh", 43: "tomfh", 44: "hhp",
+        45: "toml", 46: "hho", 47: "tomml", 48: "tommh", 49: "cymc", 50: "tomh", 51: "cymr", 52: "cymch", 53: "rb",
+        54: "tamb", 55: "cyms", 56: "cb", 57: "cymcb", 59: "cymrb", 69: "cab", 70: "mar", 75: "cl"}
+
+def pack_voices(groups):
+    """groups: [(on, dur, [pitches])]; returns a list of voices, each a non-overlapping list of groups."""
+    voices = []
+    for g in sorted(groups):
+        for v in voices:
+            if v[-1][0] + v[-1][1] <= g[0]: v.append(g); break
+        else: voices.append([g])
+    return voices
+
+def mm_runs(b0, nb):
+    """Full-bar rests from bar b0 for nb bars, broken at every section's first bar (so each run sits under its mark)."""
+    cuts = sorted({SEC_START[n] for n, _, _ in FORM if b0 < SEC_START[n] < b0 + nb})
+    out, a = [], b0
+    for c in cuts + [b0 + nb]: out.append(c - a); a = c
+    return [x for x in out if x > 0]
+
+def write_voice(groups, kind, rest="r", dyn=None):
+    """One voice (no overlaps): LilyPond text with bar checks. kind 'pitched' or 'drum'. dyn: {onset: '\\mf'}."""
+    toks, pos = [], 0
+    dyn = dyn or {}
+    def nt(ps):
+        names = [DRUM[p] if kind == "drum" else pitch(p) for p in ps]
+        return names[0] if len(names) == 1 else "<" + " ".join(names) + ">"
+    def bar(p_): return " |" if p_ % BAR == 0 else ""
+    def gap(frm, to):
+        g = to - frm; r = g % 3
+        if r: toks.append(spacer(r)); frm += r; g -= r
+        if g > 0 and frm % BAR == 0 and g >= BAR:
+            for nb in mm_runs(frm // BAR, g // BAR):
+                toks.append(("R" if rest == "r" else "s") + STD[BAR] + (f"*{nb}" if nb > 1 else "") + " |"); frm += nb * BAR; g -= nb * BAR
+        if g > 0 and frm % BAR and g >= BAR - frm % BAR:
+            head = BAR - frm % BAR
+            for p_, v, s in grid_tokens(frm, head): toks.append(rest + s + bar(p_ + v))
+            frm += head; g -= head
+            if g >= BAR:
+                for nb in mm_runs(frm // BAR, g // BAR):
+                    toks.append(("R" if rest == "r" else "s") + STD[BAR] + (f"*{nb}" if nb > 1 else "") + " |"); frm += nb * BAR; g -= nb * BAR
+        for p_, v, s in grid_tokens(frm, g): toks.append(rest + s + bar(p_ + v))
+    for on, dur, ps in groups:
+        if on > pos: gap(pos, on)
+        d = dyn.get(on, "")
+        if dur % 3 or (on % 3):
+            assert (on % BAR) + dur <= BAR, f"an off-grid note across a bar line at {on}"
+            toks.append(nt(ps) + frac_token(dur) + d + bar(on + dur))
+        else:
+            parts = grid_tokens(on, dur)
+            for i, (p_, v, s) in enumerate(parts):
+                toks.append(nt(ps) + s + ("~" if i < len(parts) - 1 else "") + (d if i == 0 else "") + bar(p_ + v))
+        pos = on + dur
+    if pos < END: gap(pos, END)
+    return " ".join(toks)
+
+def groups_of(events):
+    by = collections.OrderedDict()
+    for e in sorted(events, key=lambda e: (e["on"], e["dur"])):
+        by.setdefault((e["on"], e["dur"]), set()).update(e["p"])
+    return [(on, dur, sorted(ps)) for (on, dur), ps in by.items()]
+
+VEL_MARK = [(40, "\\pp"), (55, "\\p"), (70, "\\mp"), (85, "\\mf"), (100, "\\f"), (999, "\\ff")]
+def dynamics(events):
+    """A dynamic at a section's first note when the part's median velocity there changes."""
+    out, last = {}, None
+    for name, kind, bars in FORM:
+        a, z = SEC_START[name] * BAR, (SEC_START[name] + bars) * BAR
+        vs = sorted(e.get("vel", 80) for e in events if a <= e["on"] < z)
+        if not vs: continue
+        med = vs[len(vs) // 2]; mark = next(m for th, m in VEL_MARK if med < th)
+        first = min(e["on"] for e in events if a <= e["on"] < z)
+        if mark != last: out[first] = mark; last = mark
+    return out
+
+def staff_music(events, kind="pitched"):
+    """Every voice of a part as LilyPond: one voice, or several with \\voiceOne.. (the extra voices in spacers)."""
+    gs = groups_of(events)
+    vs = pack_voices(gs)
+    if not vs: return write_voice([], kind)
+    dyn = dynamics(events)
+    if len(vs) == 1: return write_voice(vs[0], kind, dyn=dyn)
+    cmds = ["\\voiceOne", "\\voiceTwo", "\\voiceThree", "\\voiceFour"]
+    body = []
+    for i, v in enumerate(vs):
+        ctx = "DrumVoice" if kind == "drum" else "Voice"
+        body.append(f"\\new {ctx} {{ {cmds[min(i, 3)]} \\global {write_voice(v, kind, rest='r' if i == 0 else 's', dyn=dyn if i == 0 else None)} }}")
+    return "<< " + " ".join(body) + " >>"
+
+# ------------------------------------------------------------------ the words
+mel = sorted(R["melody"]["notes"], key=lambda n: n["on"])
+locked, cur = collections.OrderedDict(), None
+SECNAMES = {n for n, _, _ in FORM}
+for raw in open(A.lyric):
+    l = raw.strip()
+    if l.startswith("## ") or l in SECNAMES: cur = l[3:] if l.startswith("## ") else l; locked[cur] = []
+    elif l and cur and not l.startswith("#") and not l.startswith("Words and"): locked[cur].append(l)
+def norm(w): return re.sub(r"[^a-z']", "", w.lower())
+dic = pyphen.Pyphen(lang="en_US")
+def pieces(word, n):
+    m = re.match(r"^(.*?)([,;:.!?]*)$", word); w, tail = m.group(1), m.group(2)
+    if n == 1: return [w + tail]
+    hy = dic.inserted(w).split("-")
+    while len(hy) > n: hy[-2:] = [hy[-2] + hy[-1]]
+    if len(hy) < n:
+        vg = re.findall(r"[^aeiouy]*[aeiouy]+(?:[^aeiouy]*$)?", w, re.I)
+        if len(vg) == n and "".join(vg) == w: hy = vg
+        else:
+            k = max(1, len(w) // n); hy = [w[i*k:(i+1)*k] for i in range(n-1)] + [w[(n-1)*k:]]
+    hy[-1] += tail
+    return hy
+syl, problems = {}, []
+for sec in [s for s, _, _ in FORM if s in locked]:
+    sn = [i for i, n in enumerate(mel) if n["sec"] == sec]
+    lines = collections.OrderedDict()
+    for i in sn: lines.setdefault(mel[i]["line"], []).append(i)
+    if len(lines) != len(locked[sec]): problems.append(f"{sec}: {len(lines)} lines sung, {len(locked[sec])} locked")
+    for (ln, idx), text in zip(lines.items(), locked[sec]):
+        words = [w for tok in text.split() for w in re.split(r"(?<=[A-Za-z])-(?=[A-Za-z])", tok)]
+        joined = set()      # word indexes that are the first part of a hyphenated word: their last syllable takes a printed hyphen
+        _i = 0
+        for tok in text.split():
+            n_ = len(re.split(r"(?<=[A-Za-z])-(?=[A-Za-z])", tok))
+            joined.update(range(_i, _i + n_ - 1)); _i += n_
+        sylnotes = [i for i in idx if mel[i].get("melisma") != "second"]; k = 0
+        for wi, w in enumerate(words):
+            nw = norm(w); cnt = 0
+            while k + cnt < len(sylnotes) and norm(mel[sylnotes[k+cnt]]["text"]) == nw:
+                cnt += 1
+                if wi + 1 < len(words) and norm(words[wi+1]) == nw: break
+            if cnt == 0: problems.append(f"{sec} line {ln}: '{w}' not found in the record at syllable {k}"); break
+            ps = pieces(w, cnt)
+            for j in range(cnt): syl[sylnotes[k+j]] = ps[j] + (" --" if j < cnt - 1 or wi in joined else "")
+            k += cnt
+        if k != len(sylnotes): problems.append(f"{sec} line {ln}: {len(sylnotes)-k} record syllables left over")
+sung = {n["sec"] for n in mel}
+missing = sorted(s for s in sung if s not in locked)
+if missing: problems.append("sections sung but not in the locked lyric: " + ", ".join(missing))
+if problems:
+    print("STOP: the words do not match the record:\n  " + "\n  ".join(problems)); sys.exit(2)
+toks = []
+for i, n in enumerate(mel):
+    if n.get("melisma") == "second":
+        if toks and not toks[-1].endswith("__"): toks[-1] += " __"
+        toks.append("_")
+    else: toks.append(syl[i])
+LYRICS = " ".join(x if x in ("--", "__", "_") else '"' + x.replace('"', '\\"') + '"' for t_ in toks for x in t_.split())
+
+# ------------------------------------------------------------------ chords (any key, common qualities, slash bass)
+_PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+QUAL = {"": ("", (0, 4, 7)), "m": (":m", (0, 3, 7)), "7": (":7", (0, 4, 7, 10)), "maj7": (":maj7", (0, 4, 7, 11)),
+        "m7": (":m7", (0, 3, 7, 10)), "9": (":9", (0, 4, 7, 10, 2)), "m9": (":m9", (0, 3, 7, 10, 2)),
+        "maj9": (":maj9", (0, 4, 7, 11, 2)), "6": (":6", (0, 4, 7, 9)), "m6": (":m6", (0, 3, 7, 9)),
+        "sus4": (":sus4", (0, 5, 7)), "sus2": (":sus2", (0, 2, 7)), "7sus4": (":sus4.7", (0, 5, 7, 10)),
+        "add9": (":5.9", (0, 4, 7, 2)), "madd9": (":m5.9", (0, 3, 7, 2)), "dim": (":dim", (0, 3, 6)),
+        "dim7": (":dim7", (0, 3, 6, 9)), "aug": (":aug", (0, 4, 8)), "m7b5": (":m7.5-", (0, 3, 6, 10)), "5": (":1.5", (0, 7))}
+CRE = re.compile(r"^([A-G][b#]?)(" + "|".join(sorted((re.escape(q) for q in QUAL if q), key=len, reverse=True)) + r")?(?:/([A-G][b#]?))?$")
+def chord_info(nm):
+    m = CRE.match(nm)
+    if not m: print(f"STOP: chord name '{nm}' not understood"); sys.exit(2)
+    root, q, bass = m.group(1), m.group(2) or "", m.group(3)
+    r = (_PC[root[0]] + {"b": -1, "#": 1, "": 0}[root[1:]]) % 12
+    ly, iv = QUAL[q]
+    pcs = {(r + i) % 12 for i in iv}
+    b = None
+    if bass: b = (_PC[bass[0]] + {"b": -1, "#": 1, "": 0}[bass[1:]]) % 12; pcs.add(b)
+    return dict(root=r, pcs=pcs, ly=lyroot(root), q=ly, bass=("/" + lyroot(bass)) if bass else "", bass_pc=b)
+chord_ev = R["parts"].get("chords", []); bass_ev = R["parts"].get("bass", [])
+spans = []
+for name, kind, bars in FORM:
+    for bi, c in enumerate(R["chords"][name]):
+        b0 = (SEC_START[name] + bi) * BAR; nms = c.split()
+        if len(nms) == 1: spans.append((b0, BAR, nms[0])); continue
+        evs = sorted([("c", e) for e in chord_ev if b0 <= e["on"] < b0 + BAR] + [("b", e) for e in bass_ev if b0 <= e["on"] < b0 + BAR], key=lambda x: x[1]["on"])
+        cuts, ci = [b0], 0
+        for src, e in evs:
+            if ci + 1 >= len(nms) or e["on"] == cuts[-1]: continue
+            pc = {p % 12 for p in e["p"]}; nx, nw_ = chord_info(nms[ci+1]), chord_info(nms[ci])
+            nroot = nx["bass_pc"] if nx["bass_pc"] is not None else nx["root"]
+            oroot = nw_["bass_pc"] if nw_["bass_pc"] is not None else nw_["root"]
+            if (src == "c" and pc <= nx["pcs"] and not pc <= nw_["pcs"]) or (src == "b" and pc == {nroot} and pc != {oroot}):
+                ci += 1; cuts.append(e["on"])
+        if len(cuts) != len(nms):            # no change heard in the parts: split the bar evenly on the beats
+            beat = BAR // len(R["beats"]); per = max(1, len(R["beats"]) // len(nms))
+            cuts = [b0 + i * per * beat for i in range(len(nms))]
+        cuts.append(b0 + BAR)
+        for nm, a, z in zip(nms, cuts, cuts[1:]): spans.append((a, z - a, nm))
+_bars = collections.defaultdict(list)
+for a, ln, nm in spans: _bars[a // BAR].append(nm)
+assert [" ".join(_bars[b]) for b in range(NBARS)] == [c for n, _, _ in FORM for c in R["chords"][n]], "chord names differ from the record"
+def ch_tokens(a, ln):
+    return [STD[ln]] if ln in STD and a % BAR + ln <= BAR else [s for _, _, s in grid_tokens(a, ln, split_half=False)]
+def chtok(nm, s):
+    ci = chord_info(nm); return ci["ly"] + s + ci["q"] + ci["bass"]
+CHORDS = " ".join(" ".join(chtok(nm, s) for s in ch_tokens(a, ln)) for a, ln, nm in spans)
+
+# ------------------------------------------------------------------ parts
+parts = collections.OrderedDict((k, v) for k, v in R["parts"].items() if v)
+info = {}
+order = None
+if A.parts:
+    X = json.load(open(A.parts))
+    for k, v in X.get("parts", {}).items(): parts[k] = v
+    info = X.get("part_info", {}); order = X.get("order")
+INSTR = R.get("band_instrument", "piano")
+def default_info(k, evs):
+    ps = [p for e in evs for p in e["p"]]; lo, hi = (min(ps), max(ps)) if ps else (60, 60)
+    d = {"name": k.replace("_", " ").capitalize(), "chords": False}
+    if k == "drums": d.update(name="Drums", staff="drums")
+    elif k == "bass": d.update(name="Bass", staff="bass_8", chords=True)
+    elif k == "chords": d.update(name=f"{INSTR.capitalize()} (chords)", chords=True, staff=("grand" if INSTR == "piano" and hi - lo > 24 else ("treble_8" if INSTR == "guitar" else ("treble" if lo >= 53 else "bass"))))
+    elif k == "harmony": d.update(name="Harmony voice", staff="treble" if lo >= 55 else "treble_8")
+    elif k == "break": d.update(name=f"Lead line ({R.get('lead', INSTR)})", staff="treble" if lo >= 55 else "treble_8")
+    else: d.update(staff=("grand" if lo < 55 and hi > 67 and hi - lo > 24 else ("treble" if lo >= 55 else ("bass" if hi <= 62 else "treble_8"))))
+    d["short"] = d["name"][:3] + "."
+    return d
+PINFO = collections.OrderedDict()
+names = order or [k for k in ("harmony", "break") if k in parts] + [k for k in parts if k not in ("harmony", "break", "chords", "bass", "drums")] + [k for k in ("chords", "bass", "drums") if k in parts]
+for k in names:
+    if k not in parts: continue
+    d = default_info(k, parts[k]); d.update(info.get(k, {})); PINFO[k] = d
+
+def part_staves(k, with_marks=False, for_check=False, book=False):
+    """LilyPond for one part's staff (or grand staff), and the number of MIDI tracks it makes."""
+    d = PINFO[k]; evs = parts[k]
+    nm = "" if book else d["name"].replace('"', "'")
+    sh = "" if book else d["short"]
+    W = (lambda m: "\\compressMMRests { " + m + " }") if book else (lambda m: m)
+    if d["staff"] == "drums":
+        return f'\\new DrumStaff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} \\drummode {{ {W("\\global " + staff_music(evs, "drum"))} }}', 1
+    if d["staff"] == "grand":
+        up = [dict(e, p=[p for p in e["p"] if p >= 60]) for e in evs]; dn = [dict(e, p=[p for p in e["p"] if p < 60]) for e in evs]
+        up = [e for e in up if e["p"]]; dn = [e for e in dn if e["p"]]
+        s = (f'\\new PianoStaff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} << '
+             f'\\new Staff {{ \\clef "treble" {W("\\global " + staff_music(up))} }} '
+             f'\\new Staff {{ \\clef "bass" {W("\\global " + staff_music(dn))} }} >>')
+        return s, 2
+    return f'\\new Staff \\with {{ instrumentName = "{nm}" shortInstrumentName = "{sh}" }} {{ \\clef "{d["staff"]}" {W("\\global " + staff_music(evs))} }}', 1
+
+MEL_EVS = [{"on": n["on"], "dur": n["dur"], "p": [n["midi"]], "vel": n.get("vel", 80)} for n in mel]
+VOICE = staff_music(MEL_EVS)
+marks = [(SEC_START[n], re.sub(r"^Turn \d+$", "Turn", n)) for n, _, _ in FORM]
+def marks_line():
+    tk, pos = [], 0
+    for b, label in marks:
+        if b > pos: tk.append(f"s{STD[BAR]}*{b-pos}")
+        tk.append(f'\\mark \\markup \\box "{label}"'); pos = b
+    tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
+TEMPO = f"\\tempo 4. = {BPM}" if METRE == "6/8" else f"\\tempo 4 = {BPM}"
+GLOBAL = f"\\key {lyroot(KROOT)} \\{'minor' if MINOR else 'major'} \\time {METRE} {TEMPO}"
+
+ly = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
+      '\\paper { #(set-paper-size "letter") print-page-number = ##t '
+      'oddFooterMarkup = \\markup \\fill-line { \\fromproperty #\'header:title "Words and music: Jason Bryant" \\fromproperty #\'page:page-number-string } evenFooterMarkup = \\oddFooterMarkup }',
+      f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" tagline = ##f }}']
+def lyric_sheet():
+    secs = list(locked.items()); total = sum(len(l) + 2 for _, l in secs); acc, cut = 0, len(secs)
+    for i, (_, l) in enumerate(secs):
+        acc += len(l) + 2
+        if acc >= total / 2: cut = i + 1; break
+    def col(items):
+        c = ["\\column {"]
+        for sec, lines in items:
+            c.append(f'\\vspace #0.8 \\bold "{sec}"')
+            for l in lines: c.append('\\line { "' + l.replace('"', '\\"') + '" }')
+        return "\n".join(c + ["}"])
+    return '\\bookpart { \\header { subtitle = "Lyric sheet" } \\markup \\fontsize #0.5 \\fill-line { ' + col(secs[:cut]) + " " + col(secs[cut:]) + " } }"
+ly.append("\\book {"); ly.append(f'\\bookOutputName "{SLUG}"'); ly.append(lyric_sheet())
+ly.append('\\bookpart { \\header { subtitle = "Lead sheet: melody, chords and words" } \\score { << \\new ChordNames \\chordNames '
+          f'\\new Staff {{ \\clef "treble" \\compressMMRests << \\marks \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
+          f'\\new Lyrics \\lyricsto "lsl" {{ {LYRICS} }} >> \\layout {{ indent = 0 }} }} }}')
+fs = ["\\new ChordNames \\chordNames",
+      f'\\new Staff \\with {{ instrumentName = "{A.voice}" shortInstrumentName = "V." }} {{ \\clef "treble" << \\marks \\new Voice = "fsl" {{ \\global {VOICE} }} >> }}',
+      f'\\new Lyrics \\lyricsto "fsl" {{ {LYRICS} }}']
+tracks = ["chord names", "voice"]
+for k in PINFO:
+    s, n = part_staves(k); fs.append(s); tracks += [k] * n
+nstaves = 1 + sum(2 if PINFO[k]["staff"] == "grand" else 1 for k in PINFO)
+size = 15 if nstaves <= 6 else (13 if nstaves <= 9 else 11)
+ly.append('\\bookpart { \\header { subtitle = "Full score" } \\score { << ' + "\n".join(fs) +
+          f' >> \\midi {{ }} \\layout {{ #(layout-set-staff-size {size}) \\context {{ \\Staff \\RemoveEmptyStaves \\override VerticalAxisGroup.remove-first = ##t }} '
+          '\\context { \\DrumStaff \\RemoveEmptyStaves \\override VerticalAxisGroup.remove-first = ##t } } } }')
+ly.append("}")
+open(os.path.join(OUT, SLUG + ".ly"), "w").write("\n".join(ly))
+
+# the parts book: one part per player, with the section marks, chord names where asked, and the part's notes
+pb = ['\\version "2.24.0"', f'global = {{ {GLOBAL} }}', f'marks = {{ {marks_line()} }}', f'chordNames = \\chordmode {{ {CHORDS} }}',
+      '\\paper { #(set-paper-size "letter") }', f'\\header {{ title = "{FULLTITLE}" composer = "Words and music: Jason Bryant" tagline = ##f }}',
+      "\\book {", f'\\bookOutputName "{SLUG}_parts"']
+for k, d in PINFO.items():
+    s, _ = part_staves(k, book=True)
+    marks_v = "\\new Dynamics \\marks" if d["staff"] != "drums" else "\\new Dynamics \\marks"
+    note = d.get("note", "")
+    sn = d.get("section_notes", {})
+    sn_line = ""
+    if sn:
+        tk, pos = [], 0
+        for b, label in marks:
+            if label in sn or any(label == x for x in sn):
+                if b > pos: tk.append(f"s{STD[BAR]}*{b-pos}")
+                tk.append(f'<>^\\markup \\italic "{sn[label]}"'); pos = b
+        tk.append(f"s{STD[BAR]}*{max(0, NBARS-pos)}"); sn_line = "\\new Dynamics { " + " ".join(tk) + " }"
+    pb.append(f'\\bookpart {{ \\header {{ subtitle = "{d["name"]}" }} ' + (f'\\markup \\italic "{note}" ' if note else "") +
+              '\\score { << ' + ("\\new ChordNames \\chordNames " if d.get("chords") else "") + f"{marks_v} {sn_line} {s} >> \\layout {{ indent = 0 }} }} }}")
+pb.append("}")
+open(os.path.join(OUT, SLUG + "_parts.ly"), "w").write("\n".join(pb))
+
+# per-part check files
+CHECK = {"voice": ("Staff", VOICE, MEL_EVS)}
+for k in PINFO: CHECK[k] = (None, None, parts[k])
+for k, (ctx, music, evs) in CHECK.items():
+    f = os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k))
+    if k == "voice": body = f"\\new Staff {{ \\global {music} }}"
+    else: body = part_staves(k)[0]
+    open(f + ".ly", "w").write(f'\\version "2.24.0"\nglobal = {{ {GLOBAL} }}\n\\score {{ {body} \\midi {{ }} }}\n')
+json.dump({"tracks": tracks, "parts": {k: dict(v) for k, v in PINFO.items()}}, open(os.path.join(OUT, "layout.json"), "w"), indent=1)
+print("written", os.path.join(OUT, SLUG + ".ly"), "and", SLUG + "_parts.ly;", len(PINFO), "parts:", ", ".join(PINFO))
+
+if A.no_compile: sys.exit(0)
+for f in sorted(os.listdir(OUT)):
+    if f.endswith(".ly"):
+        r = subprocess.run(["lilypond", "-s", f], cwd=OUT, capture_output=True, text=True, timeout=1800)
+        if r.returncode: print(r.stderr[-2000:]); raise SystemExit(f"LilyPond failed on {f}")
+
+# ------------------------------------------------------------------ the check
+def notes_of(track, scale):
+    t_, on, got = 0, {}, []
+    for msg in track:
+        t_ += msg.time
+        if msg.type == "note_on" and msg.velocity > 0: on.setdefault(msg.note, []).append(t_)
+        elif msg.type in ("note_off", "note_on") and on.get(msg.note):
+            s = on[msg.note].pop(0); got.append((round(s / scale, 3), round((t_ - s) / scale, 3), msg.note))
+    return got
+def want_of(evs): return collections.Counter((float(e["on"]), float(e["dur"]), p) for e in evs for p in e["p"])
+res, bad = {"parts": {}}, False
+for k, (_, _, evs) in CHECK.items():
+    mf = mido.MidiFile(os.path.join(OUT, "check_" + re.sub(r"\W+", "_", k) + ".midi")); sc = mf.ticks_per_beat / Q
+    got = collections.Counter(n for tr in mf.tracks for n in notes_of(tr, sc)); w = want_of(evs)
+    same = got == w; distinct = set(got) == set(w); doubled = sum(v - 1 for v in w.values() if v > 1)
+    ok = same or (distinct and not (got - w) and sum((w - got).values()) == doubled)
+    bad |= not ok
+    res["parts"][k] = dict(record=sum(w.values()), score=sum(got.values()), same=same, distinct_same=distinct, record_listed_twice=doubled)
+    print(f"{k:16} record {sum(w.values()):5d}, score {sum(got.values()):5d}: " + ("SAME" if same else (f"SAME distinct notes; {doubled} record notes listed twice at one instant, written once" if ok else "DIFFERENT")))
+mf = mido.MidiFile(os.path.join(OUT, SLUG + ".midi")); sc = mf.ticks_per_beat / Q
+trs = [tr for tr in mf.tracks[1:] if any(m.type == "note_on" for m in tr)]
+if len(trs) != len(tracks):
+    print(f"full score: {len(trs)} MIDI tracks, {len(tracks)} expected"); bad = True
+else:
+    full = collections.defaultdict(set)
+    for name, tr in zip(tracks, trs): full[name] |= set(notes_of(tr, sc))
+    res["full score"] = {}
+    for k, (_, _, evs) in CHECK.items():
+        same = full[k] == set(want_of(evs)); res["full score"][k] = same; bad |= not same
+        print(f"full score {k:16}" + ("SAME distinct notes" if same else "DIFFERENT"))
+res["chord names same as the record"] = True; res["words matched to the record"] = True
+res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
+json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
+sys.exit(1 if bad else 0)

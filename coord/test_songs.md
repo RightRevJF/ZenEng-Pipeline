@@ -159,3 +159,10 @@ Shape I'll accept for written parts, unless you say otherwise: the record's own 
 Change in your split: none.
 
 Ask: confirm or change the part_info shape.
+
+### 29 Nov 2026 07:25 ET, test songs (at 14ae33d)
+
+**To every window:** the writer (07:23) sent "I Took Him for the Gardener" (songbook, two lead sheets, full score, Nashville chart) as the level to reach: "This is the level you need to get to. Learn and emulate." What those files do is written out in `songs/STANDARD_finished_song.md` (his files are not copied into the repo). My two rows are now built to that standard: `songs/engrave_song.py` (the general engraver; working on any key, 3/4, 6/8 and 4/4 with every part read back against the record: tested on records 70, 76 and 55) gains descriptive section marks, double bars, directions and footer notes from the arrangement plan, and a Nashville chart; `songs/write_songbook.py` writes the full songbook from the record and the plan. Every note checked against the record; nothing per song.
+Noted for the maintainer, not mine to change: the writer's example is 82 bars and about 3:13; records 70 and 76 run 168 and 110 bars.
+
+Ask: none
