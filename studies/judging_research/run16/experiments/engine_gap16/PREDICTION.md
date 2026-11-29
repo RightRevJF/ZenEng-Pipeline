@@ -1,0 +1,13 @@
+# engine_gap16: the engine's 4/4 melodies against real hit melodies, on fresh builds, with rule trials (no outcome)
+
+Written before the comparison is run on these builds (seeds 2600 + song). Step 1 (notes_first, seeds 1600 + song) has already shown the gap list on the same engine, so P1 and P2 below are replications, not predictions; P3 to P5 are new.
+
+**Builds:** the committed metre engine on main 5889d0a3 (lib tree c8b590f3, unchanged since run 15; read only, /home/claude/mainro), 1,500 builds each for songs 50, 54, 55, 58, 60, 61, 62, 66 (spent or seen specs, as run 15), seeds 2600 + song; up to 150 survivors a song (seeded shuffle), every section with 12+ notes in its 8-bar window. Real: the 4/4 within-artist Hooktheory clips (features15, first 8 bars), plus this pass's geo16 features and the chant score on the same windows. Discriminator, folds and gap rule as run 15's engine_gap15 (L2 logistic on features15; each engine build its own fold group; gap = |AUC − 0.5| ≥ 0.15 with 7 of 8 songs the same sign).
+
+**Checks (written first):**
+- P1 (replication): out-of-fold AUC at least 0.90.
+- P2 (replication): of run 13's six headline gaps, at least 4 still open by half.
+- P3 (rule trials, tweak A; each a gate on the builds of each song, builds as units, realness from the run-15 model trained without that song): for each gap item g in {unison_share, top_pc_share, rhythm_rep3, phrase_range, phrase_notes, n_dur, inf_nr_rmp, rp_ioi_same, chant}, keep the builds whose median section value sits on the real side of the real 75th percentile (when the engine median is above the real median) or 25th percentile (below). Reported per gate: share kept (median over songs), realness change (median over songs, log-odds), and how far each OTHER headline gap moves (kept-build median minus all-build median, as a share of the real-minus-engine gap). **Sorting rule (written first):** a gap is "a gate can fix now" if its gate keeps at least 10% of builds in 6 of 8 songs and raises realness by at least 0.3; otherwise "only a change to the generator can fix it".
+- P4 (run 15's first principles): the combined gate UR = unison_share at or below the real 75th percentile AND inf_nr_rmp above 0 (rhythm repeating more than pitch). Prediction: it keeps at least 5% of builds in 6 of 8 songs, and its median realness gain exceeds the plain repeated-notes gate's by at least 0.2 log-odds.
+- P5 (new): the chant gate (chant at or above the real 25th percentile) raises realness by at least 0.2 log-odds, the chant score not being in the realness model.
+- Readings: the 4/4 bar-cell table (the five commonest real cells, real against engine; tweak C); the engine's universal numbers beside universals16.

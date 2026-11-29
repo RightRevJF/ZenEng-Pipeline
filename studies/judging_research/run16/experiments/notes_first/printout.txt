@@ -1,0 +1,50 @@
+AUC 0.983 {'P1_auc_at_least_0_90': True, 'P2_at_least_4_of_6_still_open': True, 'still_open': 6, 'P3_gateB': True}
+  unison_share {'run13_gap': -0.205, 'run15_gap': -0.205, 'still_open_half': True}
+  top_pc_share {'run13_gap': -0.115, 'run15_gap': -0.117, 'still_open_half': True}
+  rhythm_rep3 {'run13_gap': 0.184, 'run15_gap': 0.184, 'still_open_half': True}
+  phrase_range {'run13_gap': 3.333, 'run15_gap': 3.333, 'still_open_half': True}
+  phrase_notes {'run13_gap': 8.75, 'run15_gap': 8.75, 'still_open_half': True}
+  n_dur {'run13_gap': -2.0, 'run15_gap': -2.0, 'still_open_half': True}
+  gap unison_share: AUC 0.230 real 0.182 engine 0.387
+  gap pc_entropy: AUC 0.766 real 2.279 engine 1.877
+  gap inf_Hpc: AUC 0.758 real 2.333 engine 1.941
+  gap n_dur: AUC 0.249 real 4.000 engine 6.000
+  gap top_pc_share: AUC 0.251 real 0.340 engine 0.457
+  gap phrase_range: AUC 0.747 real 9.000 engine 5.667
+  gap inf_nr_rmp: AUC 0.737 real 0.125 engine 0.000
+  gap turn_share: AUC 0.264 real 0.560 engine 0.704
+  gap dft1: AUC 0.271 real 0.348 engine 0.556
+  gap rhythm_rep2: AUC 0.726 real 0.692 engine 0.556
+  gap range: AUC 0.724 real 12.000 engine 8.000
+  gap n_phrases: AUC 0.277 real 2.000 engine 4.000
+  gap blk_cell: AUC 0.723 real -6.126 engine -7.742
+  gap dur_entropy: AUC 0.277 real 1.485 engine 1.889
+  gap inf_Hdur: AUC 0.277 real 1.485 engine 1.889
+  gap rhythm_rep3: AUC 0.722 real 0.541 engine 0.357
+  gap rest_share: AUC 0.284 real 0.089 engine 0.181
+  gap phrase_notes: AUC 0.709 real 18.000 engine 9.250
+ trial 50 {'builds': 150, 'kept_share': 0.27, 'realness_all': -4.47, 'realness_kept': -4.01}
+ trial 54 {'builds': 150, 'kept_share': 0.25, 'realness_all': -2.89, 'realness_kept': -2.04}
+ trial 55 {'builds': 150, 'kept_share': 0.42, 'realness_all': -4.91, 'realness_kept': -4.64}
+ trial 58 {'builds': 150, 'kept_share': 0.43, 'realness_all': -3.86, 'realness_kept': -3.26}
+ trial 60 {'builds': 150, 'kept_share': 0.09, 'realness_all': -3.48, 'realness_kept': -3.05}
+ trial 61 {'builds': 150, 'kept_share': 0.4, 'realness_all': -3.81, 'realness_kept': -3.18}
+ trial 62 {'builds': 150, 'kept_share': 0.42, 'realness_all': -3.73, 'realness_kept': -3.26}
+ trial 66 {'builds': 150, 'kept_share': 0.4, 'realness_all': -3.76, 'realness_kept': -3.66}
+ cell {'cell': 'x.x.x.x.x.x.x.x.', 'real_share': 0.045591069174031496, 'engine_share': 0.0011117463947652626}
+ cell {'cell': 'x...............', 'real_share': 0.03750415309987375, 'engine_share': 0.013150371640937679}
+ cell {'cell': 'x...x...x...x...', 'real_share': 0.032414113894610935, 'engine_share': 0.008385744234800839}
+ cell {'cell': 'x.......x.......', 'real_share': 0.02115755199681042, 'engine_share': 0.0031764182707578934}
+ cell {'cell': '..x.x.x.x.x.x.x.', 'real_share': 0.013163665359824573, 'engine_share': 0.003001715265866209}
+run 15 AUC 0.984 this pass 0.983
+  unison_share: real 0.182 | engine run15 0.387 now 0.387 | AUC run15 0.235 now 0.230
+  top_pc_share: real 0.340 | engine run15 0.455 now 0.457 | AUC run15 0.256 now 0.251
+  rhythm_rep3: real 0.541 | engine run15 0.357 now 0.357 | AUC run15 0.722 now 0.722
+  phrase_range: real 9.000 | engine run15 5.667 now 5.667 | AUC run15 0.744 now 0.747
+  phrase_notes: real 18.000 | engine run15 9.250 now 9.250 | AUC run15 0.710 now 0.709
+  n_dur: real 4.000 | engine run15 6.000 now 6.000 | AUC run15 0.245 now 0.249
+  inf_nr_rmp: real 0.125 | engine run15 0.000 now 0.000 | AUC run15 0.736 now 0.737
+  inf_Hpc: real 2.333 | engine run15 1.947 now 1.941 | AUC run15 0.754 now 0.758
+  inf_T: real 59.702 | engine run15 67.466 now 67.214 | AUC run15 0.445 now 0.446
+gap list run15: ['unison_share', 'pc_entropy', 'n_dur', 'inf_Hpc', 'phrase_range', 'top_pc_share', 'inf_nr_rmp', 'turn_share', 'dur_entropy', 'inf_Hdur', 'rhythm_rep2', 'dft1', 'n_phrases', 'blk_cell']
+gap list now  : ['unison_share', 'pc_entropy', 'inf_Hpc', 'n_dur', 'top_pc_share', 'phrase_range', 'inf_nr_rmp', 'turn_share', 'dft1', 'rhythm_rep2', 'range', 'n_phrases', 'blk_cell', 'dur_entropy']
