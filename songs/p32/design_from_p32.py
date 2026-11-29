@@ -1,0 +1,126 @@
+"""Writes songs/p32/design.json: song 32's design in the design file's form (songs/DESIGN_FORM.md), every entry read from
+melody_p32.py (the form, chords, ranges, designed lines, aimed words, summit, turn, tempo) and build_p32.py (silences, loud and soft,
+the players' jobs). Positions: sections by name, lines from 1, bars of a line from 1, word as sung. Pitches as MIDI and name.
+Line-relative onsets and lengths in eighths (6/8: a bar is 6), as melody_p32.py writes them; -1 is a pickup eighth."""
+import json, os
+PN = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "G#", "A", "Bb", "B"]
+def nm(p): return f"{PN[p % 12]}{p // 12 - 1}"
+def notes(cell): return [dict(on=o, dur=d, midi=p, name=nm(p)) for o, d, p in cell]
+MAJ = {5: 6, 0: 1, 10: 11}
+def to_major(p): return p + 1 if p % 12 in MAJ else p
+# ---- copied verbatim from melody_p32.py (lines 41-46, 536-545) ----
+VERSE = [["Dm", "Bb"], ["Gm", "A"], ["Dm", "F"], ["Gm", "A"]]
+REF = [["Dm", "Bb"], ["Gm", "F"], ["Bb", "C"], ["Gm", "A"]]
+NAMEC = [["Bb", "Gm"], ["Dm", "A"], ["Gm", "A"], ["D", "D", "G", "A"]]
+V4C = [["D", "G"], ["Em", "A"], ["D", "G"], ["Bm", "A"]]
+LASTC = [["D", "G"], ["G", "D"], ["G", "D"], ["Em", "A"], ["D", "G", "A", "D"]]
+TITLE_CELL = [(-1, 1, 65), (0, 2, 69), (2, 1, 67), (3, 2, 69), (5, 1, 72), (6, 1, 74), (7, 1, 74), (8, 1, 74)]
+SEED8 = [(-1, 1, 65), (0, 2, 69), (2, 1, 67), (3, 2, 69), (5, 1, 67), (6, 2, 70), (8, 1, 69), (9, 1, 65)]
+SEED_V1 = [(-2, 1, 62), (-1, 1, 64), (0, 3, 65), (3, 1, 69), (5, 1, 67), (6, 2, 70), (8, 1, 69), (9, 1, 65), (10, 1, 65)]
+MARY = [(0, 4, 78), (4, 1, 78), (13, 1, 71), (14, 1, 71), (15, 1, 74), (17, 1, 69), (18, 2, 76), (20, 1, 76)]
+GOD = [(-1, 1, 69), (0, 1, 74), (1, 1, 73), (2, 1, 71), (3, 2, 69), (5, 1, 67), (6, 1, 71), (7, 1, 73), (9, 1, 74), (10, 1, 74)]
+V4L2 = [(0, 1, 67), (1, 1, 71), (2, 1, 69), (3, 2, 71), (5, 1, 73), (6, 2, 76), (8, 1, 74), (9, 1, 73)]
+V4L3 = [(-1, 1, 69), (0, 2, 74), (2, 1, 73), (3, 1, 69), (4, 1, 71), (5, 1, 73), (6, 1, 74), (7, 1, 74), (8, 1, 76)]
+V4L4 = [(-2, 1, 74), (-1, 1, 76), (0, 2, 78), (2, 1, 78), (3, 2, 76), (5, 1, 74), (6, 4, 73)]
+EARTH = [(-1, 1, 69), (0, 3, 74), (3, 1, 76), (5, 1, 78), (6, 2, 81), (8, 1, 79), (9, 2, 78)]
+LAST5 = [(o, d, to_major(p)) for o, d, p in TITLE_CELL] + [(16, 1, 69), (17, 1, 73), (18, 5, 74)]
+CAP = {"Verse 1": 70, "Verse 2": 70, "Verse 3": 70, "Refrain 1": 74, "Refrain 2": 74, "The Name": 76, "Verse 4": 78, "Refrain 3": 79}
+LOW = {"Verse 4": 64, "Refrain 3": 64}
+DYN = {"Intro": 48, "Verse 1": 44, "Refrain 1": 56, "Verse 2": 52, "Refrain 2": 62, "Interlude": 52, "Verse 3": 56, "The Name": 52, "Verse 4": 72, "Refrain 3": 82, "Coda": 48}
+def mark(v): return "pp" if v <= 46 else "p" if v <= 53 else "mp" if v <= 59 else "mf" if v <= 67 else "f" if v <= 77 else "ff"
+def sec(name, chords=None, lines=None, bars=None, scale="D minor", lo=62, cap=None):
+    d = dict(section=name, kind="instrumental" if lines is None else ("refrain" if name.startswith("Refrain") else "bridge" if name == "The Name" else "verse"), scale=scale)
+    if lines is None: d.update(bars=len(chords), chords_by_bar=chords)
+    else: d.update(lines=lines, chords_by_line=chords, range=dict(low=dict(midi=lo, name=nm(lo)), cap=dict(midi=cap, name=nm(cap))))
+    return d
+D = {
+ "design_version": 1,
+ "song": "I Took Him for the Gardener", "number": 32, "lyric": "songs/p32/lyric.py",
+ "source": "read from songs/p32/melody_p32.py and songs/p32/build_p32.py (9 Nov 2026); the writer's choices in songs/p32/intake.py",
+ "what_it_means": {"story": "Mary Magdalene at the tomb, first person (John 20:1-18)",
+                   "turn": "the gardener was right: 'I took him for the gardener, and he was': her mistake was the truth (intake TURN)",
+                   "arc": "minor while she weeps; the music turns to its major on MARY: the name is the sunrise (intake q5, answer A)"},
+ "metre": "6/8", "unit": "eighth (a bar = 6)",
+ "voice": {"singer": "Mary, first person", "type": "soprano", "range": {"low": {"midi": 62, "name": "D4"}, "top": {"midi": 81, "name": "A5"}},
+           "editions": [{"name": "mezzo", "transpose": -3}]},
+ "form": [sec("Intro", ["Dm", "Bb", "Gm", "A"]),
+          sec("Verse 1", VERSE, 4, cap=CAP["Verse 1"]), sec("Refrain 1", REF, 4, cap=CAP["Refrain 1"]),
+          sec("Verse 2", VERSE, 4, cap=CAP["Verse 2"]), sec("Refrain 2", REF, 4, cap=CAP["Refrain 2"]),
+          sec("Interlude", ["Dm", "Bb", "Gm", "A"]),
+          sec("Verse 3", VERSE, 4, cap=CAP["Verse 3"]), sec("The Name", NAMEC, 4, cap=CAP["The Name"]),
+          sec("Verse 4", V4C, 4, scale="D major", lo=LOW["Verse 4"], cap=CAP["Verse 4"]), sec("Refrain 3", LASTC, 5, scale="D major", lo=LOW["Refrain 3"], cap=CAP["Refrain 3"]),
+          sec("Coda", ["D", "G", "D", "D"], scale="D major")],
+ "key": {"start": "D minor",
+         "turns": [{"at": {"section": "The Name", "line": 4, "word": "Mary"}, "to": "D major", "how": "everything from this line on in D major (the scale's F, C, B-flat raised); no F-sharp sung before it",
+                    "why": "the name is the sunrise"}]},
+ "tempo": [{"from": "start", "dotted_quarter": 52, "quarter": 78},
+           {"from": {"section": "Refrain 3"}, "quarter": 72, "mark": "broadening"},
+           {"from": {"section": "Coda"}, "quarter": 66, "mark": "slower"}],
+ "dynamics": [dict(section=s, mark=mark(v), velocity=v) for s, v in DYN.items()] + [
+           {"section": "The Name", "lines": [1, 2], "change": "crescendo, a little each bar"},
+           {"at": {"section": "The Name", "line": 4, "word": "Mary"}, "change": "soft and full: everyone back, a little louder than the bars before"},
+           {"at": {"section": "Refrain 3", "line": 5}, "change": "the band drops back under the last line"}],
+ "summit": {"section": "Refrain 3", "line": 3, "word": "earth", "pitch": {"midi": 81, "name": "A5"}, "once": True,
+            "why": "his hands in the earth again: the gardener; the song's one top note"},
+ "silences": [
+     {"who": "band", "at": {"section": "The Name", "line": 3, "bar_of_line": 2}, "bars": 1, "chord": "N.C. (A implied)", "voice": "sings 'said my name' alone"},
+     {"who": "voice", "at": {"section": "The Name", "line": 4, "after_word": "Mary"}, "bars": 1, "band": "holds the D major chord through it"},
+     {"who": "voice and piano and cello", "at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "bars": 1, "band": "the strings alone hold A", "then": "'and he WAS'"}],
+ "title_cell": {"line": {"section": "Refrain 1", "line": 1}, "words": "I took him for the gardener",
+                "shape": "a climb by step and a third to the octave: F A G A C | D, the peak on GAR- held through -den-er (over Dm | Bb)",
+                "notes": notes(TITLE_CELL),
+                "returns": [{"section": "Refrain 2", "line": 1, "how": "the same notes"},
+                            {"section": "Refrain 3", "line": 1, "how": "in D major (F-sharp, C-sharp)", "notes": notes([(o, d, to_major(p)) for o, d, p in TITLE_CELL])},
+                            {"section": "Refrain 3", "line": 5, "how": "in D major, then a bar of silence, then 'and he WAS' on D5 over D, closed", "notes": notes(LAST5)},
+                            {"section": "Coda", "how": "the piano alone states it in D major (refrain 3's line 1 notes)"}],
+                "seeds": [{"sections": ["Verse 1", "Verse 2", "Verse 3"], "line": 1, "how": "opens on the cell's first four notes (F A G A) and turns down to F4 where the title climbs to D5",
+                           "notes": {"Verse 1": notes(SEED_V1), "Verse 2": notes(SEED8), "Verse 3": notes(SEED8)}}]},
+ "aimed": [
+     {"section": "Refrain 1", "line": 2, "word": "dawn", "lands": {"midi": 69, "name": "A4"}, "over": "F", "where": "the line's second downbeat", "meaning": "the fifth: light coming", "also": "Refrain 2"},
+     {"section": "Refrain 1", "line": 4, "word": "gone", "lands": {"midi": 69, "name": "A4"}, "over": "A", "meaning": "a half cadence: she does not know where he is", "also": "Refrain 2"},
+     {"section": "The Name", "line": 3, "word": "name", "lands": {"midi": 69, "name": "A4"}, "over": "N.C.", "meaning": "the band silent"},
+     {"section": "The Name", "line": 4, "word": "Mary", "lands": {"midi": 78, "name": "F#5"}, "over": "D", "meaning": "the song's first F-sharp, as D major arrives"},
+     {"section": "The Name", "line": 4, "word": "Rabboni", "lands": {"midi": 76, "name": "E5"}, "over": "A"},
+     {"section": "Verse 4", "line": 4, "word": "name", "lands": {"midi": 73, "name": "C#5"}, "over": "A"},
+     {"section": "Refrain 3", "line": 4, "word": "own", "lands": {"midi": 73, "name": "C#5"}, "over": "A"},
+     {"section": "Refrain 3", "line": 5, "word": "was", "lands": {"midi": 74, "name": "D5"}, "over": "D", "meaning": "closed: home"}],
+ "designed_lines": {
+     "note": "In song 32 these lines' notes were written, not searched. Listed for the capability test so the engine's song can be read against them. Whether a design may name notes, or only shapes and landings, is for the maintainer and the writer.",
+     "lines": [{"section": "Refrain 1", "line": 1, "notes": notes(TITLE_CELL)},
+               {"section": "The Name", "line": 4, "words": "Mary. And I said, Rabboni.", "notes": notes(MARY), "shape": "MA-ry on F#5 held; a bar's silence; 'and I said, rab-BO-ni' to E5 over A"},
+               {"section": "Verse 4", "line": 1, "notes": notes(GOD), "shape": "God WALKED the first GAR-den in the EVE-ning: GAR on A4, EVE on D5"},
+               {"section": "Verse 4", "line": 2, "notes": notes(V4L2), "shape": "MADE on E5"},
+               {"section": "Verse 4", "line": 3, "notes": notes(V4L3), "shape": "and CALLED on E5, syncopated"},
+               {"section": "Verse 4", "line": 4, "notes": notes(V4L4), "shape": "and he AN-swered on F#5, NAME on C#5 over A"},
+               {"section": "Refrain 3", "line": 2, "how": "refrain 1's line 2 in D major"},
+               {"section": "Refrain 3", "line": 3, "notes": notes(EARTH), "shape": "climbs to EARTH on A5"},
+               {"section": "Refrain 3", "line": 5, "notes": notes(LAST5)}]},
+ "line_plans": {"Verse 1-3": "line 1 the seed; lines 2-4 searched, low (the dark): centre 2.5 to 5 semitones over the section's low",
+                "Refrain 1": "line 1 the cell; lines 2-4 searched; line 2 open", "The Name": "lines 1-3 searched, centre 68 to 70; line 4 designed",
+                "Refrain 3": "lines 1, 2, 3, 5 designed; line 4 searched, to C#5 over A"},
+ "players": [
+     {"name": "piano", "jobs": [
+         {"sections": ["Intro"], "job": "the walking figure in the left hand (root, fifth, tenth | octave, tenth, fifth in eighths); a right-hand chord in bars 1 and 3"},
+         {"sections": ["Verse 1"], "job": "bare: the root and fifth in dotted quarters, the dark"},
+         {"sections": ["Refrain 1", "Verse 2", "Refrain 2", "Interlude", "Verse 3", "The Name"], "job": "the walking figure; the right hand a chord on each bar's first beat, held, in the refrains and the Name"},
+         {"at": {"section": "The Name", "line": 4, "word": "Mary"}, "job": "one D major chord a bar, held, no figure"},
+         {"sections": ["Verse 4", "Refrain 3"], "job": "full: the figure, the right hand a chord on both beats, higher"},
+         {"at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "job": "silent"},
+         {"sections": ["Coda"], "job": "the right hand states the title cell in D major (refrain 3's line 1, the voice's own notes); then the open D chord with an added E, A4 on top, let ring"}]},
+     {"name": "cello", "jobs": [
+         {"sections": ["Verse 2", "Refrain 2", "Verse 3", "The Name", "Verse 4", "Refrain 3"], "job": "the root a bar, held"},
+         {"sections": ["Verse 2", "Verse 3"], "job": "answers each line: the line's last three notes an octave below, in eighths, after the singer lands, ending by the next line's downbeat"},
+         {"sections": ["Interlude"], "job": "sings the refrain's first two lines an octave below the voice, one note changed: DAWN's A3 rises to C#4 over A, the leading tone, the first lean toward the light"},
+         {"sections": ["Verse 4", "Refrain 3"], "job": "a held bass line"},
+         {"at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "job": "silent"}]},
+     {"name": "strings", "jobs": [
+         {"sections": ["Refrain 1", "Refrain 2", "Verse 4", "Refrain 3"], "job": "a soft pad; a high note added in refrain 3"},
+         {"sections": ["Interlude"], "bars": [3, 4], "job": "swell into verse 3"},
+         {"sections": ["The Name"], "lines": [1, 2], "job": "build through the first two lines"},
+         {"at": {"section": "The Name", "line": 4, "word": "Mary"}, "job": "the pad with a high A added"},
+         {"at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "job": "hold A alone"}]}],
+ "checks_song_32_passed": ["A5 once, on 'earth'", "no F-sharp before 'Mary'", "the band silent in the bar of 'said my name'", "the strings alone in refrain 3 line 5's third bar",
+                           "the cello's interlude: DAWN raised to C#4 over A", "the coda's pickup clears the voice"]}
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "design.json")
+json.dump(D, open(out, "w"), indent=1, ensure_ascii=False)
+print("ok", out, len(json.dumps(D)))

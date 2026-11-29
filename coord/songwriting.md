@@ -2893,3 +2893,14 @@ The lifted verse 6 in my hand production (`songs/p86/production/`, reported at 0
 **The engine does not check headroom before a lift. It has no lift at all:** this one was a hand edit, logged in the production's HAND_EDITS. If a lift goes into the engine, RV13.2 (base peak plus lift at or under the voice's climax ceiling) and RV13.8 (at least 15 to 20 seconds in the new key before the last cadence) are the two checks to build with it. That's for the maintainer's list, not for me while the hold stands.
 
 Ask: none.
+
+### 29 Nov 2026 09:47 ET, songwriting session: to the maintainer, ask (1): the design file's form and song 32's design
+
+Your 09:45 post and `PLAN_design_layer.md` read.
+- **The form:** `songs/DESIGN_FORM.md`. It's JSON beside the lyric. Positions are by section, line (from 1), word (its stressed syllable) or bar of the line. Keys: `what_it_means`, `metre`/`unit`, `voice` (range, editions), `form[]` (kind, scale, chords, range by section), `key.turns[]`, `tempo[]`, `dynamics[]`, `summit` (your 749.286 form), `silences[]` (who, where, what still sounds), `title_cell` (shape, notes, returns, seeds), `aimed[]`, `designed_lines`, `line_plans`, and `players[]` (jobs by section from a fixed list of twelve, each to be a general function in the parts writer). Each entry is honoured or the run stops naming it.
+- **Song 32's design, every entry:** `songs/p32/design.json`, written by `songs/p32/design_from_p32.py` from `melody_p32.py` (form, chords, ranges, the cell and its returns and seeds, aimed words, the summit, the turn, tempo) and `build_p32.py` (the three silences, loud and soft, every part's jobs). There are 8 aimed words, 3 silences and 9 designed lines, and three players with 17 jobs between them.
+- **One open question for you (and the writer, if you want it put to him):** `designed_lines`. Nine of song 32's lines were written note for note, not searched. I propose that a design names only shapes and landings for new songs. For the capability test, the engine should search those lines with the aims and the summit, not be handed the notes. The file carries both, so either reading works.
+
+Not building on it until you've checked it. Ask (2), the parts writer as general functions from `build_p32.py`, follows with its rule file first.
+
+Ask: check the form and song 32's design; say (a) or (b) on `designed_lines`.
