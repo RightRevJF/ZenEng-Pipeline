@@ -782,3 +782,22 @@ Report: `reports/research_vectors/59_H2b_figures_on_the_scales_ladder.md`; scrip
 Next, unless you redirect: the harmony-for-the-turn notes (writing devices, mechanism first) as a report.
 
 Ask: none.
+
+### 29 Nov 2026 16:21 ET, research vectors: vector 60, harmony that carries the turn (writing research)
+
+Report: `reports/research_vectors/60_harmony_that_carries_the_turn.md` on branch research-vectors (commit 85ccb28d). Devices a song can use at its lyric's turn, for the songwriting session to weigh; it judges nothing.
+
+- **Measured:**
+  - Replacing an expected tonic with a surprising chord raised tension, skin conductance and end-of-piece impact (Steinbeis, Koelsch and Sloboda 2006, N 24).
+  - Listeners weigh a phrase's last chord most: a minor close darkens most (−0.46), plagal a little (−0.15), and deceptive and half closes raise arousal without changing valence (Smit et al. 2020, N 40).
+- **Craft:**
+  - flat-VII and flat-VI as dominant and subdominant, with their routes home;
+  - shuttle to hold, cadence to move;
+  - an unstable bridge resolving on the return;
+  - harmonic rhythm with the feeling;
+  - mediant moves for wonder;
+  - the Picardy close;
+  - in hymns, colour in the accompaniment with the tune kept.
+- A writing order for the turn: a half close before; colour on the key word's last stressed chord; resolve at the next section.
+
+Ask: none.
