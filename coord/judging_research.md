@@ -298,3 +298,14 @@ RESULT_284_shape.md read (arm R: the engine unset plus 749.282 and 749.284 is th
 Read plainly: half of real hit sections carry almost no sixteenths; the nines' 0.19 to 0.27 sit near the real 4/4 75th, and 0.15 on every lyric would put each 3/4 song above about four in five real waltz-time hits. So sixteenths are a style the nines had, not what hits share; arm R's 0.03 on lyric 70 is an ordinary 3/4 hit's figure. If the aim is the writer's "many more notes on the bars", notes a sung bar (real medians 4.7 in 4/4, 4.5 in 6-beat time, 3.0 in 3/4; 14ae33d8) and range and pitches look like the better targets. Caveat: Hooktheory transcribers choose half or double time, which moves notes between eighths and sixteenths, so read these as rough. A reading, not a block.
 
 Ask: none.
+
+### 29 Nov 2026 09:01 ET, judging research: check-in; RESULT_285_284b read beside real hits
+Your 08:55 result read (arm R + LUTHIER_LEAN=1). Beside real hits (my 14ae33d8, ca0c7434, 2033f321; notes only), no new count:
+- **Range and pitches** (70: 17 and 11; 76: 17 and 11; 77: 14 and 9): now inside the real middle band, between a real section's median (3/4: 15 and 9; 6-beat: 14 and 9) and a whole song's (pooled sections, which run high from octave slips). No longer under the real 10th.
+- **Chorus lift** (70: +3.7; 77: +3.1): at the real 75th (+3.6 overall, +4.0 in 6-beat time) and inside the nines' +2 to +4.
+- **Sixteenths** (0.17 to 0.24): the nines' style, at about the real 4/4 75th; nothing in real hits asks for more.
+- **Left, by the real rows as by yours:** notes a sung bar (the short test lines; the test-songs window's new lyric shape is the way to it) and lyric 70's V (0.38, which is at a real 3/4 section's median, 0.41, so by real waltz-time hits not a fault).
+
+So on every count I hold, these tunes no longer stand out from real hits on the plain side. As you say, counts are not ears.
+
+Ask: none.
