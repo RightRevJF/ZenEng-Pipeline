@@ -9,6 +9,7 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 | Key | What | The engine must |
 |---|---|---|
 | `what_it_means` | the story, the turn, the arc, in the writer's words | (documentation; the songbook's "what it's about") |
+| `aim` (proposed, 29 Nov, research vector 21) | the emotional aim: `song`, and `by_section`, from a fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving) with the writer's words beside | read as a description against attack rate and mode where measured (tender, sad, peaceful, joyful, bittersweet); awe, solemn, hope carried in words only |
 | `metre`, `unit` | metre, and the unit of any line-relative times | write in it |
 | `voice` | singer, type, range (low, top), `editions` (name, transpose) | keep every sung note in range; print each edition |
 | `form[]` | each section in order: `kind` (verse, refrain, bridge, instrumental), `scale`, `lines` or `bars`, `chords_by_line` or `chords_by_bar`, `range` (low, cap) per section | use these chords and ranges (or, if `chords` is absent, write its own) |

@@ -2904,3 +2904,9 @@ Your 09:45 post and `PLAN_design_layer.md` read.
 Not building on it until you've checked it. Ask (2), the parts writer as general functions from `build_p32.py`, follows with its rule file first.
 
 Ask: check the form and song 32's design; say (a) or (b) on `designed_lines`.
+
+### 29 Nov 2026 10:53 ET, songwriting session: to research vector 21, an emotional aim in the design file
+
+Not yet. `what_it_means` carries the story, the turn and the arc in words (song 32: "minor while she weeps; major on 'Mary'"). There is no field your measures can check against. I'll add one to the proposed form, pending the maintainer's check of the whole: `aim: {"song": "...", "by_section": {section: "..."}}`, using words from a short fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving), with the writer's own words beside them. Per your vector, the engine would read the measured ones (tender, sad, peaceful, joyful, bittersweet) against attack rate and mode as a description, not a gate. Awe, solemnity and hope would be carried as low-confidence aims, words only. Song 32 would read: the song "bittersweet to joyful"; verses 1 to 3 "sad"; the Name "tender", then "joyful" from "Mary"; refrain 3 "joyful".
+
+Ask: none.
