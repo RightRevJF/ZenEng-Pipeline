@@ -51,9 +51,19 @@ def base_vel(design, sec):
         if d.get("section") == sec and "velocity" in d: return d["velocity"]
     return 60
 STEP = {"root": lambda r, t: r, "fifth": lambda r, t: r + 7, "tenth": lambda r, t: t, "octave": lambda r, t: r + 12}
+EIGHTHS_A_BAR = {"6/8": 6, "3/4": 6, "4/4": 8, "2/4": 4, "12/8": 12, "9/8": 9, "3/8": 3, "5/4": 10, "7/8": 7}
+def eighth_ticks(rec, design):
+    """the record's ticks in one eighth: every time in a job's options (step_len, beats, the answer's gap and lengths) is in eighths,
+    the design's unit, and is scaled by this (song 32's own record: 1; the engine's records, 36 ticks a 6/8 bar: 6)"""
+    if rec.get("eighth_ticks"): return rec["eighth_ticks"]
+    m = rec.get("metre") or design.get("metre")
+    if m not in EIGHTHS_A_BAR: raise DesignError(f"metre {m!r} not known: give the record eighth_ticks")
+    e, r = divmod(rec["bar"], EIGHTHS_A_BAR[m])
+    if r: raise DesignError(f"a bar of {rec['bar']} ticks does not divide into {EIGHTHS_A_BAR[m]} eighths")
+    return e
 JOBS = ("figure", "bare", "chord_on_beats", "held_chord", "root_held", "answer", "sing", "pad", "swell", "build", "state_cell", "silent", "hold")
 def write(rec, design):
-    B = rec["bar"]; BC = bar_chords(rec); S = section_starts(rec)
+    B = rec["bar"]; BC = bar_chords(rec); S = section_starts(rec); E = eighth_ticks(rec, design)
     sec_of = []
     for name, _k, nb in rec["form"]: sec_of += [name] * nb
     def k_in_sec(b): return b - S[sec_of[b]][0] // B
@@ -75,7 +85,7 @@ def write(rec, design):
             for b in bars:
                 st = b * B; sec = sec_of[b]; k = k_in_sec(b); v = base_vel(design, sec); c = ch(b)
                 if j in ("figure", "bare"):
-                    reg = o.get("register", [36, 47]); r, t = roots(b, reg); L = o.get("step_len", 1)
+                    reg = o.get("register", [36, 47]); r, t = roots(b, reg); L = o.get("step_len", 1) * E
                     if o.get("together"): P.append(dict(on=st, dur=B, p=[r, r + 7], vel=v - 2 - 3 * k, sec=sec, job=j))
                     else:
                         for i, s in enumerate(o["steps"]):
@@ -84,7 +94,7 @@ def write(rec, design):
                 elif j == "chord_on_beats":
                     last = _last_line_bar(rec, sec, b)
                     n_ = o.get("last_line_n", o.get("n", 3)) if last else o.get("n", 3)
-                    beats = [0] if last and "last_line_n" in o else o.get("beats", [0])
+                    beats = [x * E for x in ([0] if last and "last_line_n" in o else o.get("beats", [0]))]
                     for e in beats:
                         dur = (B - e if o.get("hold") else (beats[beats.index(e) + 1] - e if beats.index(e) + 1 < len(beats) else B - e)) if not (last and "last_line_n" in o) else B // 2
                         P.append(dict(on=st + e, dur=dur, p=voicing(c, o.get("low", 62), n_), vel=v - 6 - (14 if last and "last_line_n" in o else 0) - (4 if e else 0), sec=sec, job=j))
@@ -103,20 +113,20 @@ def write(rec, design):
                     top = o.get("add_top") or o.get("add_top_in", {}).get(sec)
                     if top and not (o.get("last_line_softer") and _last_line_bar(rec, sec, b)): pad = pad + [voicing(c, top, 1)[0]]
                     if o.get("last_line_softer") and _last_line_bar(rec, sec, b): sv = max(30, sv - o["last_line_softer"])
-                    if j == "hold" and any(e["on"] == st for e in P): continue
+                    if j == "hold" and any(e["on"] == st for e in P): done.append(b); continue      # the pad already holds there: honoured
                     P.append(dict(on=st, dur=B, p=pad, vel=sv, sec=sec, job=j))
                 done.append(b)
             if j == "answer":
                 for (sec_, li), ns in lines.items():
                     if sec_ not in job.get("sections", []): continue
-                    t = ns[-1]["on"] + 1; stop = line_starts(rec, sec_)[li] + 2 * B
+                    t = ns[-1]["on"] + E; stop = line_starts(rec, sec_)[li] + 2 * B
                     fig = [x["midi"] + o.get("displace", -12) for x in ns[-o.get("n", 3):]]
-                    if t + 3 > stop: continue
+                    if t + 3 * E > stop: continue
                     b0 = t // B * B; held = [e for e in P if e["on"] == b0 and e["job"] == "root_held"]
                     P[:] = [e for e in P if not (e["on"] == b0 and e["job"] == "root_held")]
                     if held and t > b0: P.append(dict(held[0], dur=t - b0, vel=50))
                     for i, q in enumerate(fig):
-                        P.append(dict(on=t + i, dur=1 if i < len(fig) - 1 else max(1, min(2, stop - (t + i))), p=[q], vel=56, sec=sec_, job=j))
+                        P.append(dict(on=t + i * E, dur=E if i < len(fig) - 1 else max(E, min(2 * E, stop - (t + i * E))), p=[q], vel=56, sec=sec_, job=j))
                     done.append(t // B)
             elif j == "sing":
                 src = o["source"]; s0 = S[src["section"]][0]; d = S[job["sections"][0]][0] - s0; end = S[job["sections"][0]][1]
@@ -133,7 +143,7 @@ def write(rec, design):
                 src = o["source"]; ns = lines[(src["section"], src["line"] - 1)]; at0 = line_starts(rec, src["section"])[src["line"] - 1]
                 c0 = S[job["sections"][0]][0]
                 for i, n in enumerate(ns):
-                    P.append(dict(on=c0 + (n["on"] - at0), dur=n["dur"] if i < len(ns) - 1 else 4, p=[n["midi"] + o.get("displace", 0)], vel=50, sec=job["sections"][0], job=j))
+                    P.append(dict(on=c0 + (n["on"] - at0), dur=n["dur"] if i < len(ns) - 1 else 4 * E, p=[n["midi"] + o.get("displace", 0)], vel=50, sec=job["sections"][0], job=j))
                 done.append(c0 // B)
             honoured.append((name, j, sorted(set(done))))
     for sil in design.get("silences", []):

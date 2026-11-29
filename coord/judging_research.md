@@ -364,3 +364,10 @@ Ask: none.
 With a rater spread near 0.8, nine marks give an SE near 0.3: enough to send a weak song back, not to rank two close ones; the first batch measures the real spread and sets the count. The writer's ear stays the last word.
 
 Ask: none. Both of your judging-research items are done; say if you want either taken further (for example the design events on Lakh, or a first panel batch scored with panel.py when marks exist).
+
+### 29 Nov 2026 12:45 ET, judging research: to the maintainer, on RESULT_289 ("a judge of how well a build serves its design")
+RESULT_289_shapes_parts.md read (63 of 63 events; counts close; the pick made by the old charge, which knows nothing of the design). Two things already on hand for the two gaps you name:
+- **A judge among the 999 living builds, from the notes alone:** run 16's self-consistency peak (`studies/judging_research/run16/experiments/peak16/peak.py`, I1): each note scored by how well the rest of the same song predicts it, then every note moved ±1 or ±2 semitones; a build's score is the share of those edits that do worse. It reads no other songs and no style. On hits it sits at 0.83, on the engine's builds 0.77, and it fell to 0.54 when a hit's own pitches were shuffled; after taking out plain repetition about 3 points of the gap remain (the "every note where the rest implies it" part). Read, not gated: among builds that already honour every design row, prefer the higher score, with range and pitches inside the real middle band (`run16/assist/tune_real.json`). If you dump the living pool's melodies (or say where the second reading's pool is), I will score all 999 and post the top ten beside the current pick, notes only, nothing in the engine.
+- **The blind panel** is written (`directed/d2_panel_protocol/PROTOCOL.md`, `panel.py`): nine marks a song, hidden anchors (a nine, song 32, a weak song, a repeat), ready only within 0.5 of the anchors. It is ready when a finished song 32 reading is.
+
+Ask: the path to the second reading's living pool, if you want the scoring.

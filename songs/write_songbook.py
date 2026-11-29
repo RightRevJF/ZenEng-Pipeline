@@ -106,6 +106,11 @@ mins = f"{int(seconds // 60)}:{int(round(seconds % 60)):02d}"
 CH = {}
 for n, k, b in FORM:
     for i, c in enumerate(R["chords"][n]): CH[S0[n] + i + 1] = c          # bar number (1-based) -> "C" or "F C"
+for _x in (R.get("marks") or {}).get("silence", []):          # a band silence marked N.C. in the design
+    if _x.get("nc"):
+        for _k in range(int(_x.get("bars", 1))):
+            _b = int(_x["bar"]) + _k
+            if _b in CH and "(" not in CH[_b]: CH[_b] = f"N.C.({CH[_b]})"
 def chord_at(tick):
     cs = CH[bar_of(tick)].split()
     if len(cs) == 1: return cs[0]

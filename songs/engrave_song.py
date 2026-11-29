@@ -365,6 +365,16 @@ for name, kind, bars in FORM:
 _bars = collections.defaultdict(list)
 for a, ln, nm in spans: _bars[a // BAR].append(nm)
 assert [" ".join(_bars[b]) for b in range(NBARS)] == [c for n, _, _ in FORM for c in R["chords"][n]], "chord names differ from the record"
+# a band silence the design marks N.C.: printed N.C. over the record's implied chord (the record is not changed)
+NC_BARS = {int(x["bar"]) - 1 + k for x in (R.get("marks") or {}).get("silence", []) if x.get("nc") for k in range(int(x.get("bars", 1)))}
+if NC_BARS:
+    _sp = []
+    for a, ln, nm in spans:
+        if a // BAR in NC_BARS:
+            if _sp and _sp[-1][2] == "N.C." and _sp[-1][0] + _sp[-1][1] == a: _sp[-1] = (_sp[-1][0], _sp[-1][1] + ln, "N.C.")
+            else: _sp.append((a, ln, "N.C."))
+        else: _sp.append((a, ln, nm))
+    spans = _sp
 def ch_tokens(a, ln):
     return [STD[ln]] if ln in STD and a % BAR + ln <= BAR else [s for _, _, s in grid_tokens(a, ln, split_half=False)]
 def chtok(nm, s):
@@ -399,6 +409,15 @@ for k in names:
     if k not in parts: continue
     d = default_info(k, parts[k]); d.update(info.get(k, {})); PINFO[k] = d
 
+# A note shorter than a sixteenth (3 ticks) is not a written value: most often a part written in another unit
+# (eighths taken as ticks). Stop and name it rather than print it.
+_short = collections.Counter((k, e.get("job", "")) for k in PINFO for e in parts[k] if e["dur"] < 3 and PINFO[k]["staff"] != "drums")
+_short_v = sum(1 for n in R["melody"]["notes"] if n["dur"] < 3)
+if _short or _short_v:
+    print("STOP: notes shorter than a sixteenth (3 ticks), which no score can show as written: " +
+          "; ".join([f"{k}{' (' + j + ')' if j else ''}: {c}" for (k, j), c in _short.items()] + ([f"voice: {_short_v}"] if _short_v else [])) +
+          f". The record's bar is {BAR} ticks; a part written in eighths needs its offsets and lengths times {BAR // (NUM if DEN == 8 else NUM * 2)}.")
+    sys.exit(2)
 # Drums are printed as hits: each hit lasts until the next one, never past the beat, so a 16th and a 16th rest read as one 8th.
 # The check compares drums on onset and sound only (a drum has no length).
 DRUM_REC = {}
@@ -638,6 +657,7 @@ res["chord names same as the record"] = True; res["words matched to the record"]
 res["transposed from the record (semitones)"] = A.transpose
 res["plan against the parts (warnings)"] = plan_against_parts()
 res["marks printed"] = MARKS
+res["bars printed N.C. over the record's implied chord"] = sorted(b + 1 for b in NC_BARS)
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
 sys.exit(1 if bad else 0)

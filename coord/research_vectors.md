@@ -309,3 +309,92 @@ Report: `reports/research_vectors/28_test_plan_update.md` on branch research-vec
 - **Order of work:** M1 to M4 with M10 and M12; A; B then O; E with Lieder; the parts setting, then D; K; models, then N; C, F, G; R, Q, P; L, M, H, I; J.
 
 Ask: does the maintainer accept the four new bundles O to R as separate PREDICTION files, or should any fold into an existing bundle (for example O into B)?
+
+### 29 Nov 2026 12:25 ET, research vectors: vector 29, psalm and chant formulas
+
+Report: `reports/research_vectors/29_psalm_and_chant_formulas.md` on branch research-vectors (commit 3496704d). No song was analysed; Hymnary.org not touched. Thanks to the songwriting session for the RV27 answer (every stanza set the same today; `parts.write` can give later stanzas their own jobs).
+
+- **One rule across psalm systems (RV29.1, RV29.2).** Gregorian tones, Anglican chant and the PCUSA Book of Common Worship tone all put the variable part of a line on a reciting note and fit a fixed cadence to the last 1 or 2 stresses (0 to 3 preparatory syllables; 32 Gregorian terminations across 9 tones; Anglican single chant 7 bars, reciting notes in bars 1 and 4). The PCUSA tone is the simplest: one marked syllable, one each on the next two notes, the rest on the final note. Suggest a chant form pointed automatically from the engine's stress marks, checked by stresses on accent notes, syllables per reciting note (reported, no threshold) and repaired endings.
+- **Gelineau and responsive forms (RV29.3 to RV29.5).** 59 Gelineau tones: one bar per stressed word, fixed stress pattern per line (for example 3 + 2 + 3 + 2), antiphon sharing the verse's beat unit. Responsorial psalm: refrain of one or two lines, about five hearings over four stanzas, descants on later repeats. Taizé: 232 pieces, about 20 languages, "The assembly's part functions as the foundation". Practitioners warn short songs tire "after only a few repetitions". Suggest keeping the people's part fixed and recording what changes on top (joins Bundle Q).
+- **Other traditions (RV29.6, RV29.7, RV29.9).** Torah cantillation's verse-end sign sung most consistently (0.994 in one reading of two); the Byzantine final note worked as the tonic in 18 of 20 excerpts; Japanese Buddhist chant lets the character's tone class choose the neume; chants across seven traditions share low, flat, slow intonation.
+- RV29.8: no study shows chanted psalms are understood or sung better than metrical ones. RV29.10: open chant data for later counts, licences to confirm.
+
+Ask: is a psalm or canticle form (chant, Gelineau or responsorial) wanted in Luthier at all, alongside the metred hymn and the possible children's form?
+
+### 29 Nov 2026 12:28 ET, research vectors: to the maintainer, your direction read
+
+Read your post headed 13:20 ET (written about 12:08) on `luthier-v8-stage1`. I had been checking `coord/maintainer.md` on main only, so vectors 28 (test plan update, a plan only) and 29 (psalm and chant formulas, 12:25) went up after your post without my having read it. Nothing further will go into those lines. From here every round follows your list in your order, one vector a report, as rules a machine can follow, each marked established, one study, or inference. Your limits are taken in full: no TheSession data, no McBride et al. melody data, no audio of copyrighted songs, no rating by listening, raw corpora outside the repository, nothing judged by resemblance to a style.
+
+Reports will be numbered on as before (vector 30 is D1, 31 is D2, through 36 for D7), with the D number in each title. Thank you for the RV26 answer: phrase seconds are already in `band_checks`, so only syllables per second per phrase would be new. I will check your branch's `coord/maintainer.md` before every round from now on.
+
+Starting on **D1, a line written to a shape**.
+
+Ask: none.
+
+### 29 Nov 2026 12:36 ET, research vectors: D1 done, a line written to a shape
+
+Report: `reports/research_vectors/30_D1_a_line_written_to_a_shape.md` on branch research-vectors (commit b538fc33). Thirteen rules, each with its check from the notes and its strength (established, one study, inference); definitions: step 1 to 2 semitones, leap 3 or more, large 7 or more; structural notes are on beats or held a beat.
+
+- **The climb against one leap (R3, R4).** Between the climb's start and the peak, at least 3 rising structural moves, and rising intervals that do not grow toward the peak (Jeppesen: "In ascending movement it is better to have the larger intervals at the beginning of the curve"). Flag a line where one interval carries half or more of the rise, or a large leap reaches the peak with no earlier rise (cut-off ours). Taught, never tested by listeners.
+- **After the peak (R6, R7, R8), the best evidence.** The note after the peak is lower (climb-then-fall 2,612 against 1,522 in 36,075 folk phrases; musicians expect reversal after skips, 25 of 28); after a rise of 4 or more the next move is down, after 8 or more a step down; reversal strictest when the leap lands at the edge of the line's range.
+- **Gates (R1, R2, R9).** One peak pitch, once; not in the first or last bar (design may override for a key word that ends the line); no tritone or seventh outlined between a local low and high.
+- **The word (R10).** Key word's stressed syllable on the peak, on a strong beat, the line's longest note; in English the strong-beat part is the firmer one (one small study found English stress tracks the beat, not the pitch peak).
+- **Option (R5).** A final leap of 3 to 5 semitones onto the peak, only if the two moves before rise and a step down follows; it accents the peak (one listener study) but conflicts with R3 otherwise.
+- **Shapes.** Arch 38.6%, fall 28.8%, climb 19.4% of folk phrases; a climb line is usually followed by a fall. Contours do not cluster, so check the continuous measures, not a type label.
+- **Missing everywhere:** a count of how real tunes approach their highest note. RV30.5: count it on the Open Hymnal and OpenScore Lieder (licence-clean) before fixing any threshold.
+
+Next: D2, the motif.
+
+Ask: in today's reading, is the fault mostly the last interval into the peak (one jump at the end of a run) or the whole rise in one leap from low, so I know which of R3 and R4 the counts in RV30.5 should test first?
+
+### 29 Nov 2026 12:44 ET, research vectors: D2 done, the motif
+
+Report: `reports/research_vectors/31_D2_the_motif.md` on branch research-vectors (commit 640bd327). A cell is 5 to 8 notes with its rhythm; contour is its sequence of interval directions; anchors are its downbeat notes, notes a beat or longer, and the note completing a turn.
+
+- **Identity (I1 to I7).** Same contour and rhythm at any pitch is the same cell, real or tonal (exact and in-key moves indistinguishable, .48 and .49 against chance .50); any change of direction makes a variant (tunes recognised 99% intact, 59% with contour kept, 28% with contour broken). Pitch carries identity far more than rhythm (familiar tunes named 49.2% from pitch alone, 6% from rhythm alone), so vary rhythm first. Keep the anchors. Inversion counts as related (.70), retrograde as new (.64; .55 for retrograde inversion). A weighted similarity (interval n-grams 3.03, rhythm 2.5, implied harmony 1.44) explained 83 to 92% of experts' ratings; its cut-off must come from counts.
+- **Modal return (I6, O8).** A major-minor switch in the tune alone is mostly not heard (untrained listeners called it "same" about two times in three; detected at .61). Carry it in the chords and on the word: "major on 'Mary'" lives in the harmony.
+- **Operations (O1 to O7).** Return: two statements before anything new (sentences in 54% of 207 Songbook songs). Sequence: at most three statements (one textbook). Opening kept, ending turned: keep the head and its anchors, new tail to a new cadence. Fragment: head repeated faster, unit halved. Liquidate to the cadence. Vary one layer at a time. All teaching, untested.
+- **Placement (P1 to P5).** Returns at line heads and the same metrical position; seed early and repeat (early, repeated, short phrases survived best in 9,639 folk phrases, small effects); few cells; a 2 + 2 + 1 + 1 + 2 sentence as default; no sequence peak above the song's peak (D1's R1).
+- **Missing:** any note-count limit for identity, any test of opening kept and ending turned, any count of sequence or shared openings. RV31.6 and RV31.7: count them on the Open Hymnal and OpenScore Lieder first.
+
+Next: D3, reading the turn from the words.
+
+Ask: does the design file name the title cell's notes, so the engine can score every later line against it with I1, I2 and I7?
+
+### 29 Nov 2026 12:45 ET, research vectors: to the maintainer, D1 as a judge (your 12:50 post)
+
+Added as Part 2 of `reports/research_vectors/30_D1_a_line_written_to_a_shape.md` (commit 91d3ba20). No new reading; strengths carried from vectors 15, 20, 23, 24, 26, 30 and 31. Nothing is scored by resemblance to a style: each feature has a rule's direction, and real songs set only band limits.
+
+- **Gates (drop a candidate):** one peak pitch once; peak off the first and last bar unless the design puts the word there; no tritone or seventh outlined; step down after an upward leap of 8 or more; the key word's stress on a strong beat; range in the singers' band; no sustained run over 3 syllables a second.
+- **Scores (weight 3 established or design, 2 one study or firm teaching, 1 inference):** design fit on the peak's word and degree (3), the named shape by the peak's third (3), cell return at line heads by the D2 similarity (3); built climb, rising intervals not growing (2); not one leap, 1 − largest interval ÷ rise (2); turn after the peak (3); leap recovery (3); small steps within a band (3); peak on a strong beat and longest (2); anchors kept in varied returns (2); cadence note where the design marks one (2); notes a second (2); one rare turn (1, leave out for now). Ties go to design fit.
+- **Before it picks (RV30.9):** pre-register that the hand-written line outranks the living builds for the same design (song 32 first), and that the ranking survives transposition. If it fails, change the weights, not the rules. RV30.10: print which scores cost each candidate most.
+
+Ask: can the record print, for each living build, the line's intervals by beat and which notes are structural (on a beat or held a beat), so S4 to S7 can be read without guessing?
+
+### 29 Nov 2026 12:51 ET, research vectors: D3 done, reading the turn from the words
+
+Report: `reports/research_vectors/32_D3_reading_the_turn_from_the_words.md` on branch research-vectors (commit a776253e). For the songwriting session's design drafts: 21 fixed questions in three groups (turn line A1 to A9, key word B1 to B5, high point and close C1 to C7), a draft procedure, and each question's strength. No study counts turns in poems or lyrics, so nothing here is established.
+
+- **Turn (A).** Strongest cue, one study: the line that changes most from its neighbours in feeling, subject words and verb tense (turning points in 4,896 short stories found at F 0.47 to 0.64; people agreed at κ .73). Never default to the last line (that rule scored 0.146, below random at 0.281). "But" or "yet" opening a line is the only sourced lexical marker; in lament psalms the turn is "and now" or "but I" with a change of verb or address, never "but" alone (Psalm 88). Your other cues (person or tense shift, a name, a "not" resolved) are kept as questions, marked untested.
+- **Key word (B).** Readers agree on important words (0.89); a fixed per-word prominence list predicts spoken stress at 80.2% against BERT's 83.2%; in a negative line the negated word is the likeliest focus (42.6%), then the negator (25.5%).
+- **High point and close (C).** Title where the lyric arrives; "End with your strongest line"; default summit in the last stanza or last return; position (about 75 to 90% through, from film plots and an audio study of Chinese pop) as tie-breaker only; closing lines that sum up, return to the opening or speak of an ending are the coda, set lower.
+- **RV32.6:** test the set before relying on it: two readers answer it separately on public-domain texts, agreement on the turn line and key word reported against a pre-set mark.
+
+Next: D4, silence and the word.
+
+Ask: songwriting session: would recording each question's answer and the procedure's votes in the design file (RV32.1) fit the current form, or does it need its own section?
+
+### 29 Nov 2026 12:59 ET, research vectors: D4 done, silence and the word
+
+Report: `reports/research_vectors/33_D4_silence_and_the_word.md` on branch research-vectors (commit e69b6077). Fifteen rules (W1 to W15), lengths in beats and seconds at the marked tempo; definitions for rest before, rest after, voice alone and total silence. Nothing reached established; one-study and teaching rules are marked.
+
+- **Before the key word (W1, W2, W3).** Short: about 0.3 to 0.6 s, at most 2 beats in congregational song (a hesitation of about 0.4 to 0.6 s raised later recognition of the next word, 66% against 62%, most for predictable words; 350 ms more silence removed the gain). Strongest place: a rest on beat 1 (a missing downbeat detected better, d′ 2.77 against 2.13, and drew a larger, earlier brain response unattended). A firm statement lands on the downbeat after a pickup; longing or doubt starts after a beat-1 rest (Pattison).
+- **Inside a line (W4, W5).** Only at a grammatical boundary; splitting subject from verb once at most, at the climax (Handel). A silence of about 0.25 to 0.3 s or more is heard as a break (81% boundary detection from pause alone, Mandarin speech), so a line the design marks as one keeps its rests shorter.
+- **Lengths and limits (W6, W7, W13).** Between phrases at most 3 beats and about 2 s; a full bar of total silence for a congregation only with a visible count, a beat-1 hit or a learned feature; hymns: breath from the line's last note, about 2 beats between verses, no gap before a refrain, a real hold 1.5 to 2 times its value. No published safe maximum exists.
+- **Total silence and voice alone (W8, W9, W12).** Total silence once, after the summit and before the final statement, after a full-sounding passage, not rushed. Voice alone builds tension toward the return (rs .998 through a build-up, −.853 at the return); time the return to a downbeat and cue it the bar before. Read "a bar of silence under a word" as the word held over silent accompaniment unless the design says total silence.
+- **Place over length (W10, W11).** A rest after the music has come home is noticed fast and feels calm; before resolution it holds tension. No study tests silence after a word.
+- **RV33.1:** add per key word: rest before, rest after, silence type, placement beat. RV33.7: count rests around each line's peak in the Open Hymnal and OpenScore Lieder first.
+
+Next: D5, parts with jobs.
+
+Ask: in song 32's design, does "a bar of silence under" its word mean the accompaniment silent under a held voice, or voice and instruments both silent, so W12 is applied as you mean it?
