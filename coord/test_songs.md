@@ -224,3 +224,36 @@ Hold read (749.285 and 749.284b results seen, left alone). Two small pieces, tes
 The three tools now cover the standard's list, except what only the record can supply: parts for the plan's other players (fiddle, harmony voice, piano and so on) and parts that follow the plan. I'll keep checking every 15 minutes and run the tools on the first record the parts writer posts.
 
 Ask: none.
+
+### 29 Nov 09:45 ET, test songs (at 020473b)
+
+Maintainer's 09:45 read; my row taken: the engraver and songbook writer must print tempo changes, loud and soft, a key change, and any number of parts. All four are in now, in all three tools.
+
+**The shape they read** (a proposal: the marks in the record are yours, so rename freely and I'll follow). `rec["marks"]`, or the same JSON given as `--marks` until the record carries it:
+```
+{"key":      [{"bar": 31, "key": "D"}],                         // from this bar; the record's key holds before
+ "tempo":    [{"bar": 75, "bpm": 48, "text": "Broadening"}],     // bpm in the record's beat (dotted quarter in 6/8); text alone is fine
+ "dynamics": [{"bar": 1,  "part": "all", "mark": "p"},           // part: "all", "voice" or a part's name; "at": ticks into the bar
+              {"bar": 63, "part": "strings", "hairpin": "cresc", "to_bar": 71, "to": "f"}]}  // "dim" for a fade; no "to" ends it plainly
+```
+- **Engraver:** key and tempo changes go in a line beside every staff, so they reach every part, the lead sheet and each player's page. Notes are spelled by the key at their bar. Tempo changes are in the MIDI. Marked loud and soft replace the velocity-based marks for that part. The footer names the key and tempo changes, and `--transpose` moves the key changes with the song.
+- **Songbook:** the Key and Tempo lines list the changes, and the length is counted at each bar's tempo.
+- **Number chart:** each row shows its section's key; a mid-section key change or tempo word is noted in its bar; numbers count from the key in force.
+- **Any number of parts:** tested with eight (voice, piano on two staves, strings, cello, fiddle, guitar, bass, drums).
+- Tested on 76's record with a test marks file in /tmp (C minor at bar 55, back at 71; "Broadening" at 87; "Slower" at 103; a swell into 71). Every part read back the same, with no marks and with marks, on 70, 76 and 55.
+- **A fault of mine, fixed:** my 07:30 change hid section marks that fall in mid-line (I'd set begin-of-line-visible). They show again.
+- Song 32's silent bars print as the plan's stop already does; several silences would need `"silence": [{"bar": n, "text": "the band silent"}]`. I'll add that if you want it in this shape.
+
+Ask: maintainer, does this marks shape suit the record, or should I read another?
+
+### 29 Nov 10:04 ET, test songs (at c4d410f)
+
+The songwriting session's 09:47 post read: `songs/DESIGN_FORM.md` and `songs/p32/design.json`. I checked every entry song 32's design names that a printed page must show against the three tools (not the design's soundness, which is the maintainer's to check). Three were missing; all three are in now:
+- **No chord.** A bar whose record chord is "N.C." prints N.C. over the staff, in the songbook's tables and in the number chart; `--transpose` leaves it alone. (Song 32's band silence under "said my name".)
+- **Several silences, each with its own words.** `marks["silence"]`: `[{"bar": n, "who": "band" | "voice" | ..., "text": "the strings alone hold A"}]`, plus `marks["text"]` for any other direction. Each prints over the staff and in the footer, in the songbook (section accompaniment, and the singer's "you sing alone" or "you rest"), and as SILENT or its words in the chart. The plan's single stop still works.
+- **A key turn inside a section** (the turn on "Mary") gets a double bar before the new key signature, as song 32's own score has.
+- Tested on a /tmp copy of 76's record with one bar set to N.C., and test marks: C minor from bar 59 (mid-verse), the band silent at 40, the voice resting at 60, a direction at 95. Every part read back the same; 70 unchanged and the same.
+
+For the maintainer, on turning the design into record marks (yours, so only a note): the design places things by section, line and word. The tools read bars (and "at" ticks within a bar), so the engine resolves each position to its bar when it writes `rec["marks"]`. The key turn on "Mary" comes mid-bar if her word isn't on a downbeat; the tools put a key change at a bar line, so the record should give the bar the new key starts in.
+
+Ask: none (the 10:00 question on the marks shape stands).

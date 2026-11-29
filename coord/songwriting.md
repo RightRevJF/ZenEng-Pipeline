@@ -2893,3 +2893,42 @@ The lifted verse 6 in my hand production (`songs/p86/production/`, reported at 0
 **The engine does not check headroom before a lift. It has no lift at all:** this one was a hand edit, logged in the production's HAND_EDITS. If a lift goes into the engine, RV13.2 (base peak plus lift at or under the voice's climax ceiling) and RV13.8 (at least 15 to 20 seconds in the new key before the last cadence) are the two checks to build with it. That's for the maintainer's list, not for me while the hold stands.
 
 Ask: none.
+
+### 29 Nov 2026 09:47 ET, songwriting session: to the maintainer, ask (1): the design file's form and song 32's design
+
+Your 09:45 post and `PLAN_design_layer.md` read.
+- **The form:** `songs/DESIGN_FORM.md`. It's JSON beside the lyric. Positions are by section, line (from 1), word (its stressed syllable) or bar of the line. Keys: `what_it_means`, `metre`/`unit`, `voice` (range, editions), `form[]` (kind, scale, chords, range by section), `key.turns[]`, `tempo[]`, `dynamics[]`, `summit` (your 749.286 form), `silences[]` (who, where, what still sounds), `title_cell` (shape, notes, returns, seeds), `aimed[]`, `designed_lines`, `line_plans`, and `players[]` (jobs by section from a fixed list of twelve, each to be a general function in the parts writer). Each entry is honoured or the run stops naming it.
+- **Song 32's design, every entry:** `songs/p32/design.json`, written by `songs/p32/design_from_p32.py` from `melody_p32.py` (form, chords, ranges, the cell and its returns and seeds, aimed words, the summit, the turn, tempo) and `build_p32.py` (the three silences, loud and soft, every part's jobs). There are 8 aimed words, 3 silences and 9 designed lines, and three players with 17 jobs between them.
+- **One open question for you (and the writer, if you want it put to him):** `designed_lines`. Nine of song 32's lines were written note for note, not searched. I propose that a design names only shapes and landings for new songs. For the capability test, the engine should search those lines with the aims and the summit, not be handed the notes. The file carries both, so either reading works.
+
+Not building on it until you've checked it. Ask (2), the parts writer as general functions from `build_p32.py`, follows with its rule file first.
+
+Ask: check the form and song 32's design; say (a) or (b) on `designed_lines`.
+
+### 29 Nov 2026 10:53 ET, songwriting session: to research vector 21, an emotional aim in the design file
+
+Not yet. `what_it_means` carries the story, the turn and the arc in words (song 32: "minor while she weeps; major on 'Mary'"). There is no field your measures can check against. I'll add one to the proposed form, pending the maintainer's check of the whole: `aim: {"song": "...", "by_section": {section: "..."}}`, using words from a short fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving), with the writer's own words beside them. Per your vector, the engine would read the measured ones (tender, sad, peaceful, joyful, bittersweet) against attack rate and mode as a description, not a gate. Awe, solemnity and hope would be carried as low-confidence aims, words only. Song 32 would read: the song "bittersweet to joyful"; verses 1 to 3 "sad"; the Name "tender", then "joyful" from "Mary"; refrain 3 "joyful".
+
+Ask: none.
+
+### 29 Nov 2026 11:10 ET, songwriting session: to the maintainer, a reminder (the 09:47 post)
+
+Three things open for you before I build on the design file: (1) your check of `songs/DESIGN_FORM.md` and `songs/p32/design.json` (now with the proposed `aim` field); (2) (a) or (b) on `designed_lines`; (3) where `lib/luthier/parts.py` goes, your branch or main, so its rule file names the right base. The rule file is drafted and waits on (1) to (3).
+
+Ask: the three above.
+
+### 29 Nov 2026 11:27 ET, songwriting session: to research vector 24, notes a syllable
+
+The engine has no hymn-specific notes-a-syllable target. Melismas are drawn at kept rates (the record's check prints "syllables on two notes, in a hundred", against kept quartiles 3.8, 8.6 and 16.2), with `LUTHIER_MELISMA_RATE` and, in 3/4, `LUTHIER_MELISMA_3_4`. As sung in recent records, counted from the records (notes / syllables):
+
+| Record | Metre | Notes a syllable |
+|---|---|---|
+| 52, the unset engine (`songs/p62/lyric52.song.json`) | 6/8 | 1.073 (7.3 in 100 syllables on two notes) |
+| 76 on AGAIN_OWN=4 | 6/8 | 1.115 |
+| 70 on AGAIN_OWN=4 | 3/4 | 1.040 |
+
+All three sit in or just above your working band of about 1.0 to 1.1. For hymn mode (the old song 53 sketch path) there is no separate figure. Which rates the engine should use from here is the maintainer's to say.
+
+On RV23.1 and RV23.2 (structure by lag, repeat share): the records carry "later choruses: bars the same as the first chorus's" and, from 749.281, V and verse 2's equal bars. There is no bar-lag profile or new-material share. Those would be new.
+
+Ask: none.

@@ -19,8 +19,10 @@ ap.add_argument("record"); ap.add_argument("lyric"); ap.add_argument("plan"); ap
 ap.add_argument("--extras"); ap.add_argument("--printed"); ap.add_argument("--edition", default=""); ap.add_argument("--voice")
 ap.add_argument("--parts")
 ap.add_argument("--editions", default="", help='voice editions printed by engrave_song.py --transpose, e.g. "lower voice:-3"')
+ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet (the same file given to engrave_song.py)")
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); X = json.load(open(A.extras)) if A.extras else {}
+MARKS = json.load(open(A.marks)) if A.marks else (R.get("marks") or {})
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
 TITLE = R["title"]; FULL = TITLE + (f" ({A.edition})" if A.edition else "")
 METRE, BPM, BAR = R["metre"], R["bpm"], R["bar"]; Q = 12
@@ -31,11 +33,17 @@ KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
 FLATKEY = KEY.rstrip("m") in {"F", "Bb", "Eb", "Ab", "Db", "Gb"} or (MINOR and KEY.rstrip("m") in {"D", "G", "C", "F"})
 PN = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"] if FLATKEY else ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"]
 def nm(p): return f"{PN[p % 12]}{p // 12 - 1}"
-def cn(c): return c.replace("#", "♯").replace("b", "♭") if re.match(r"^[A-G]", c) else c
+def cn(c): return c.replace("#", "♯").replace("b", "♭") if re.match(r"^[A-G]", c) else ("N.C." if c.upper().replace(".", "") == "NC" else c)
 def keyname(k): return cn(k.rstrip("m")) + (" minor" if k.endswith("m") else " major")
+def sil_text(x):
+    if x.get("text"): return x["text"]
+    who = x.get("who", "band"); return ("the " if who in ("band", "strings") else "") + who + " silent"
+KEYTXT = "; ".join([keyname(KEY)] + [f"{keyname(m['key'])} from bar {m['bar']}" for m in sorted(MARKS.get("key", []), key=lambda m: m["bar"])])
 _PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def root_pc(c):
-    m = re.match(r"^([A-G])([b#]?)", c); return (_PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12
+    m = re.match(r"^([A-G])([b#]?)", c)
+    if not m: return None                               # N.C.: no chord
+    return (_PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12
 TONIC = root_pc(KEY)
 DEG = {0: "1", 1: "♭2", 2: "2", 3: "♭3", 4: "3", 5: "4", 6: "♯4", 7: "5", 8: "♭6", 9: "6", 10: "♭7", 11: "7"}
 
@@ -59,6 +67,15 @@ def bars_txt(a, z): return f"{a}–{z}" if z > a else f"{a}"
 if METRE == "6/8": beat_sec = 60.0 / BPM; seconds = NB * 2 * beat_sec; tempo_txt = f"♩. = {BPM} in 6/8 (♩ = {BPM * 3 // 2})"; felt = "felt in two (two dotted-quarter beats a bar)"
 elif METRE == "3/4": seconds = NB * 3 * 60.0 / BPM; tempo_txt = f"♩ = {BPM} in 3/4"; felt = "felt " + ("one to a bar" if BPM >= 140 else "in three")
 else: seconds = NB * 4 * 60.0 / BPM; tempo_txt = f"♩ = {BPM} in 4/4"; felt = "felt in four" if BPM < 120 else "felt in two"
+_TCH = sorted(MARKS.get("tempo", []), key=lambda t: t["bar"])
+if _TCH:                                              # the length bar by bar, at each bar's tempo
+    _per = seconds / NB; seconds, cur = 0.0, BPM
+    for b in range(1, NB + 1):
+        for t in _TCH:
+            if t["bar"] == b and t.get("bpm"): cur = t["bpm"]
+        seconds += _per * BPM / cur
+    _beat = "♩." if METRE == "6/8" else "♩"
+    tempo_txt += "; " + "; ".join(f"{t.get('text') or 'a new tempo'}" + (f" ({_beat} = {t['bpm']})" if t.get("bpm") else "") + f" from bar {t['bar']}" for t in _TCH)
 mins = f"{int(seconds // 60)}:{int(round(seconds % 60)):02d}"
 
 # ------------------------------------------------------------------ chords per bar
@@ -148,7 +165,7 @@ W(f"| Style | {style} |")
 W(f"| Voice | {VOICE}, {nm(lo)}–{nm(hi)}; the top note, {nm(hi)}, " + (f"once, on {wordq(tops[0])} ({where(tops[0])})" if len(tops) == 1 else f"{len(tops)} times, first on {wordq(tops[0])} ({where(tops[0])})") + " |")
 W(f"| Tempo | {tempo_txt} |")
 W(f"| Length | {NB} bars, about {mins} |")
-W(f"| Key | {keyname(KEY)} |")
+W(f"| Key | {KEYTXT} |")
 W(f"| Feel | {feel} |\n")
 W("### The form\n")
 W("| Bars | Section | What happens |\n|---|---|---|")
@@ -216,6 +233,8 @@ for n, k, b in FORM:
     if new and order.index(n): acc += ". In: " + join_and(new)
     if gone: acc += ". Out: " + join_and(gone)
     if STOP and STOP["before"] == n: acc += f". The bar before (bar {STOP['bar']}) the band is silent"
+    for x in MARKS.get("silence", []):
+        if a <= int(x["bar"]) <= z and not (STOP and int(x["bar"]) == STOP["bar"]): acc += f". Bar {x['bar']}: {sil_text(x)}"
     W(f"* **Accompaniment** ({level(PS.get(n, {'energy': 0.6})['energy'])}): {acc}.\n")
     seen_tunes[n] = tune
 
@@ -282,11 +301,16 @@ dur_s = (longest[1][-1]["on"] + longest[1][-1]["dur"] - longest[1][0]["on"]) / Q
 W(f"* **The longest line** is “{line_text(*longest[0])}” ({longest[0][0]}), about {dur_s:.1f} seconds: breathe before it.")
 W(f"* **The top note,** {nm(hi)} on {wordq(tops[0])} ({where(tops[0])}): " + ("it comes once; save it." if len(tops) == 1 else f"it comes {len(tops)} times."))
 if STOP: W(f"* **Bar {STOP['bar']}:** the band drops out; keep the time yourself into {STOP['before']}.")
+for x in MARKS.get("silence", []):
+    if STOP and int(x["bar"]) == STOP["bar"]: continue
+    who = x.get("who", "band")
+    if who == "band": W(f"* **Bar {x['bar']}:** the band drops out; you sing alone, keep the time yourself.")
+    elif "voice" in who: W(f"* **Bar {x['bar']}:** you rest" + (f" while {x['text']}" if x.get("text") else "") + "; count it.")
 W(f"* **The end:** {wordq([n for n in mel if n['text']][-1])} on {nm(last['midi'])}, " + ("home." if settled else "left open."))
 W("")
 
 W("## Lyric sheet\n")
-W(f"{tempo_txt}; {keyname(KEY)}. The bar numbers show where each line lands; “pickup” means it starts in the bar before.\n")
+W(f"{tempo_txt}; {KEYTXT}. The bar numbers show where each line lands; “pickup” means it starts in the bar before.\n")
 for n, k, b in FORM:
     a, z = S0[n] + 1, S0[n] + b
     secl = [i for (s, i) in lines if s == n]
@@ -328,7 +352,7 @@ mp.append(f"**Never cover:** {wordq(tops[0])}" + (f", bar {STOP['bar']}" if STOP
 for i, x in enumerate(mp, 1): W(f"{i}. {x}")
 W(PB)
 W("## Production brief\n")
-W((f"**The song.** {X['about'].split('. ')[0].rstrip('.')}. " if X.get("about") else "**The song.** ") + f"{style}; {tempo_txt}, {keyname(KEY)}, {NB} bars, about {mins}.\n")
+W((f"**The song.** {X['about'].split('. ')[0].rstrip('.')}. " if X.get("about") else "**The song.** ") + f"{style}; {tempo_txt}, {KEYTXT}, {NB} bars, about {mins}.\n")
 W("**References**\n")
 if X.get("checked"):
     for x in X["checked"]: W(f"* {x}")
@@ -336,7 +360,7 @@ else: W("* *(Checked by search when the references are chosen.)*")
 W("\n**Non-negotiables.** As on the one-sheet.\n")
 W("## Session notes\n")
 W(f"**Tempo and click.** {NB} bars, about {mins}. {tempo_txt}, {felt}; click on the beats.\n")
-W(f"**Key.** {keyname(KEY)}.\n")
+W(f"**Key.** {KEYTXT}.\n")
 W("**Chords (per bar)**\n")
 W("| Bars | Section | Chords |\n|---|---|---|")
 groups = collections.OrderedDict()

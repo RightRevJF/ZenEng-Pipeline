@@ -1,0 +1,47 @@
+# The design file (`design.json` beside the lyric): proposed form
+
+Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask (`studies/production/PLAN_design_layer.md`). The first instance is song 32's, `songs/p32/design.json` (written by `songs/p32/design_from_p32.py` from `melody_p32.py` and `build_p32.py`).
+
+**What it is.** What the song means, written as events the engine must honour, approved by the writer before any music, as the lyric is. The notes are the engine's. Every entry is either honoured (and the record says where) or the run stops naming the entry.
+
+**Positions.** Sections are named as in the lyric. Lines count from 1, and so do the bars of a line. A word is named as sung, with `nth` where the line has it twice. `{"section", "line", "word"}` names one syllable (the word's stressed one). `{"section", "line", "bar_of_line"}` names one bar. Pitches are given as `{"midi", "name"}`. Line-relative times are in the metre's unit (`unit`), with negative values for pickups.
+
+| Key | What | The engine must |
+|---|---|---|
+| `what_it_means` | the story, the turn, the arc, in the writer's words | (documentation; the songbook's "what it's about") |
+| `aim` (proposed, 29 Nov, research vector 21) | the emotional aim: `song`, and `by_section`, from a fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving) with the writer's words beside | read as a description against attack rate and mode where measured (tender, sad, peaceful, joyful, bittersweet); awe, solemn, hope carried in words only |
+| `metre`, `unit` | metre, and the unit of any line-relative times | write in it |
+| `voice` | singer, type, range (low, top), `editions` (name, transpose) | keep every sung note in range; print each edition |
+| `form[]` | each section in order: `kind` (verse, refrain, bridge, instrumental), `scale`, `lines` or `bars`, `chords_by_line` or `chords_by_bar`, `range` (low, cap) per section | use these chords and ranges (or, if `chords` is absent, write its own) |
+| `key.start`, `key.turns[]` | the home key; each turn `at` a position, `to` a key or mode, `how`, `why` | change scale and chords at that syllable, and not before (e.g. no raised note sung earlier) |
+| `tempo[]` | `from` a position: dotted quarter or quarter, `mark` | carry each change in the record and the score |
+| `dynamics[]` | a mark per section (and velocity), plus `change` entries at positions | carry them in the record (the parts' levels) and the score |
+| `summit` | the one top note: position, optional pitch, `once` | that syllable holds the song's highest pitch, alone (749.286) |
+| `silences[]` | `who` (band, voice, named players), `at`, `bars`, what still sounds | nobody named plays there; what is named holds |
+| `title_cell` | the line, its `shape` in words, optional `notes`; `returns[]` (where, `how`: same, in the new key, then...); `seeds[]` (lines that open on the cell and turn away) | write the cell once, then return it as listed, and seed the listed lines |
+| `aimed[]` | a word and what it `lands` on (a pitch or a degree), `over` a chord, `where` in the line | that syllable lands as named |
+| `designed_lines` | lines whose notes are given outright (song 32 had nine) | open question, below |
+| `line_plans` | per section: which lines are the cell, seeded, designed or searched, and the searched lines' centre | (guidance for the search) |
+| `players[]` | each instrument's `jobs[]`: `sections`, `lines` or `bars`, or `at` a position, and the `job` in words from a fixed list (below) | write that part doing that job there, and nothing where its jobs say silent |
+
+**Players' jobs: the fixed list** (each a general function in the parts writer, the songwriting session's row). Each takes the record, the design and the job's own options:
+- `figure`: a walking or picked pattern, named by its steps;
+- `bare`: the root and fifth only, slow;
+- `chord_on_beats`: right-hand or pad chords on the beats, held or repeated;
+- `held_chord`: one chord a bar, no figure;
+- `root_held`: one bass note a bar;
+- `answer`: the line's last *n* notes, displaced (octave or interval), in the gap after the singer lands, ending by the next line;
+- `sing`: another section's lines, displaced, with listed changes;
+- `pad`: a held voicing, with optional added top;
+- `swell` and `build`: a pad or part growing over listed bars;
+- `state_cell`: the title cell played;
+- `silent`: nothing;
+- `hold`: one named note alone.
+
+A job that isn't on the list stops the run until it is added (rule file first).
+
+**Open question for the maintainer and the writer: `designed_lines`.** Song 32's verse 4, the Name's last line and refrain 3's lines 1, 3 and 5 were written note for note, not searched. The writer's rule is that the notes are the engine's. Two forms are possible:
+- (a) the design may name only shapes and landings (`aimed`, `summit`, `title_cell.shape`, `line_plans`), and the engine searches the notes;
+- (b) the design may also give a line's notes outright, as song 32 did.
+
+The test "capable of the old engine" reads the same either way: every designed event of song 32 is carried. I'd propose (a) for new songs. For the capability test, it would show whether the engine's search can reach song 32's events without being handed the notes.

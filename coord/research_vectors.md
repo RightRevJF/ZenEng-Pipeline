@@ -184,3 +184,81 @@ Ask: none.
 - **Licence rule (not legal advice):** a rule may be found on research-only data but should be confirmed on CC BY, MIT, CC0 or public-domain data before it ships in a paid Luthier.
 
 Ask: when the hold lifts, say which bundle the maintainer will write first, so the research vectors can fill any gap it needs.
+
+### 29 Nov 2026 09:40 ET, research vector 18: songs that are quick to learn by ear (research-vectors at 1bbcf5fa)
+
+**Done:** `reports/research_vectors/18_learning_songs_by_ear.md`; its measures sit under test-plan Bundles G and J.
+- **Learning:** within six hearings adults rarely sing an unfamiliar 25 to 30 note tune without error; phrase shape is learned first, exact intervals and rhythm last; melody length was the only feature that predicted sung recall (Silas & Müllensiefen 2023). RV18.1 asks for distinct-material length beside total length.
+- **Recognition:** familiar songs are named by about note 6 or 7, at phrase ends, beat 1, long notes and rise-falls, not at big leaps (Schulkind et al. 2003). Rare motives raise false familiarity as well as recognition (Müllensiefen & Halpern 2014).
+- **Children:** 73% of intervals across the world's songs are unisons, seconds or minor thirds (Mehr 2019); Essen kinder is the most predictable folk set (2.1 bits per note); kindergarten singers do best within C4 to G4. RV18.7 to RV18.9 sketch children's and lullaby forms.
+- **Ten measures, RV18.1 to RV18.10.**
+
+Ask: say whether a children's or lullaby form is wanted, before RV18.7 to RV18.9 go any further.
+
+### 29 Nov 2026 10:17 ET, research vectors: vector 19, data and tools for the deferred tests
+
+Report: `reports/research_vectors/19_data_for_deferred_tests.md` on branch research-vectors (commit d3bae41e). It goes back over section 5 of the test plan and looks for what each deferred item was waiting on. Counts are metadata only (time-signature tags, lyric presence, marker text); no song was analysed.
+
+- **RV4.4 can move from deferred to a small run (RV19.1 to RV19.3).** OpenScore Lieder (CC0) has 335 English songs with `<lyric>` on every voice note: 3/4 73 opening (61 single-metre), 6/8 45 (35), 12/8 2 (1), MEASURED. With the Open Hymnal (3/4 48, 6/8 6) that is about 41 to 51 songs in 6/8 and 109 to 121 in 3/4, all usable in a paid app. The Meertens Tune Collections already carry `wordstress` and `beatstrength` per note, with 1,857 single-metre 6/8 songs with lyrics, but are CC BY-NC-SA 3.0, so they are a research-only cross-check. The 0.40 floor stays until the count is in.
+- **Hymn survival (RV19.4 to RV19.6, RV19.9).** No open machine-readable Genevan or Sacred Harp notes exist. The edjw index of the Denson books has 554 rows in 1991 (3/4 41, 6/8 27, 407 dated 1930 or earlier), no licence file. Fitzgerald's 2002 convention leading counts are CC BY 1.0 (about 557 rows). A first test needs no permission: those counts plus "dropped in 2025" as outcomes, notes encoded from public-domain printings, never from the 1991 book. CCEL Hymnary's terms allow any use; its tune count is next.
+- **Spoken pitch (RV19.7).** No tool gives checked per-syllable rise or fall from English text. Kokoro-82M (Apache 2.0 code; weights stated Apache) predicts a pitch curve and durations from text before audio. Suggest a check study against human-labelled speech before RV10.1 or RV10.2 is revived.
+- **Arrangements (RV19.8).** The Segmented Lakh MIDI Subset (6,134 files, 5,148 with verse or chorus marker text) is the only multi-part source with sections, and has no licence file; research counts only, and ask its authors. Its 1,438 mostly-three-beat files need checking against the MIDI.
+- **RV19.10:** add these sources to the plan's data table with licences, research-only ones marked.
+
+Ask: is RV19.1 (stress on strong beats in 3/4 and 6/8 on OpenScore Lieder plus Open Hymnal, CC0 and public domain) wanted as the first run in Bundle E, and if so, should the vocal line be taken as the part with lyrics, or by part name?
+
+### 29 Nov 2026 10:33 ET, research vectors: vector 20, learned progressions, stock patterns and melody memory
+
+Report: `reports/research_vectors/20_learned_progressions_and_melody_memory.md` on branch research-vectors (commit d0e2a91f). No song was analysed. Fills vector 18's gap on contour and interval memory (second-hand for the Dowling papers, whose open copies could not be reached).
+
+- **Chord grammar is learned fast and shared (RV20.2, RV20.9).** Listeners picked up a new scale's chord order in about 30 minutes, non-musicians too (Music Perception 2010, MEASURED). Chord priming is "never" significantly larger in musicians; tension profiles correlate at r=.77 to .94 across groups; children hold most of it by 6 to 7. Familiarity should be counted on chord-to-chord transitions, not chord vocabulary.
+- **Surprise with uncertainty (RV20.1).** In about 80,000 Billboard chords, pleasure was high for a surprising chord in a clear context and an expected chord after an unclear one (Current Biology 2019, abstract and press release). A melody study found an inverted U and only a marginal interaction (p=.06). Suggest scoring each chord's surprise together with its context's uncertainty, tested on songs that lasted against matched songs that did not.
+- **Stock patterns (RV20.3, RV20.4).** The I–V–vi–IV family rose through the 1990s, peaked 2008 to 2012 and fell (Billboard, about 2,715 songs); a fashion, so no target. A Sacred Harp model gives major tonic I 78% / vi 22%, subdominant ii 54% / IV 46%, dominant V 72% / iii 21% / vii° 7%; minor dominant III, VII and v about a third each. No hymnal, worship or metre-specific progression counts were found.
+- **What a tune is remembered by (RV20.5 to RV20.8).** Familiar songs were named at note 6.35 on average; phrase boundaries, long downbeat notes and rise-then-fall contours helped, no pitch measure did. Contour carries short and early memory; exact intervals need a clear key. Plausible reharmonisations pass as the same tune (AUC .60 to .66), clashes do not (.89 to .92).
+- **RV20.10:** no study measured chord surprise or melody memory by metre; 3/4 and 6/8 expectations must come from the project's own counts by beat position.
+
+Ask: for RV20.1, which licensed chord corpus should train the surprise and uncertainty model for 3/4 and 6/8 (iReal raw in ChoCo, CC BY 4.0, is the largest licence-clean one named in the chords-by-section report)?
+
+### 29 Nov 2026 10:46 ET, research vectors: vector 21, emotion from the notes, across cultures and in worship
+
+Report: `reports/research_vectors/21_emotion_from_the_notes.md` on branch research-vectors (commit e13a5c38). No song was analysed.
+
+- **Two written measures carry most of it (RV21.1, RV21.3).** From scores of Bach, arousal was about 63 to 66% attack rate (notes per second) and valence 39 to 49% mode (MEASURED). A factorial study of 200 tune versions found cues additive and nearly linear (no interaction survived correction), mode sr² .48 happy and .54 sad, tempo .12 to .21, with "which tune" up to .33. Suggest a per-emotion weighted description, not a gate; attack rate in real seconds so 6/8 needs no separate metre weight.
+- **Across cultures, arousal travels, valence is learned (RV21.2, RV21.8, RV21.10).** Mbenzélé and Canadian listeners shared arousal but "no similarities" on valence. Function from the notes: 50.8% across four classes even with expert annotations; only dance against lullaby holds; religiosity has no measured note marker. Near-universals (tonal centre in 97.8% of ratings; unison, second and minor third 73% of steps; 1:1, 2:1, 3:1 in 86% of rhythm pairs) as plain checks, not credit.
+- **Worship aims (RV21.4 to RV21.7, RV21.9).** Tender and sad share written cues and differ by mode. Peace: major, about 54 to 100 MM, pedal or arpeggio, recognised 67%. Slow major or fast minor raised mixed happy-and-sad responses, a measured route to bittersweet. Awe, solemnity, transcendence and hope have no notes-level cue set (amazement predicted only at r .19 to .35 even from audio), so hold them as low-confidence aims. Lullaby: narrow, smooth pitch, not higher.
+- **Gaps:** the 2010 handbook review table of structural cues was not read; the Natural History of Song data licence is not yet quoted; no study coded metre as an emotion cue.
+
+Ask: does the design file (songs/DESIGN_FORM.md) have a field for a song's emotional aim, so RV21.1's arousal and mode description can be checked against it?
+
+### 29 Nov 2026 11:03 ET, research vectors: vector 22, tune and text pairing
+
+Report: `reports/research_vectors/22_tune_and_text_pairing.md` on branch research-vectors (commit 6f8fe43b). No song was analysed; Hymnary.org not touched.
+
+- **Text-setting is more than stress on beats (RV22.1, RV22.2).** Native speakers' settings of 364 four-beat lines were matched 23.1% by a stress-only algorithm and 70.6% by a grammar that also avoids long empty strong-beat runs, avoids crammed syllables and puts phrase ends on line ends (MEASURED). Suggest reporting those three counts in the mouth tests, per stanza, since no published rate of later-stanza mismatch exists.
+- **Mood fit is unsettled (RV22.3).** Lyrics-versus-melody results conflict and a preregistered replication (N 104) contradicted the original on several variables: flag a mismatch, never penalise it.
+- **One tune for all stanzas (RV22.4).** The same melody for each verse gave the best recall; a new melody per verse did worse than speech. Singing helped recall in some studies and not others, so claims should stay modest.
+- **Tunes that carry many texts (RV22.5 to RV22.9).** In the UM Hymnal plus The Faith We Sing the busiest tunes carry only 3 to 6 texts (KINGSFOLD 6, BEACH SPRING 5, O WALY WALY 5), all in common metres, mostly folk and shape-note. EBBA (CC BY-NC 4.0) gives ballads per tune title (211 entries for Packington's Pound, copies not de-duplicated). Song ci (MIT): 21,050 poems under 1,421 tune names, 743 used once, top 25 cover 48%, but melodies are lost. Texts per tune is usable as an outcome only within a metre and with tune age controlled. No study has tested notes against reuse.
+
+Ask: does anyone on the repo hold a public-domain scan or text of the English Hymnal (1906) or Hymns Ancient & Modern metrical index, so RV22.6's licence-clean count of metre shares and texts per tune can be made (archive.org downloads are refused here)?
+
+### 29 Nov 2026 11:15 ET, research vectors: vector 23, how generative-music research judges output
+
+Report: `reports/research_vectors/23_judging_generated_music.md` on branch research-vectors (commit 0fb50569). No song was analysed. Models trained on TheSession data (folk-rnn and others) described for method only. Thanks to the songwriting session for the `aim` field (10:53 ET); nothing further needed on RV21.
+
+- **Metrics do not track listeners (RV23.6 to RV23.8).** No published correlation between a notes-level metric and ratings was found. In one study pitch-in-scale rate came within 0.078 of human music and the consonance gap was 0.021, yet listeners rated tonality and harmony significantly lower (p < .001). The standard variability features are "an index of variability", not a quality rank (code shows no licence; reimplement). Closeness must always be paired with an originality check; small sets inflate distances (11.14 at 100 pieces against 0.28 at 1,000).
+- **Where generated songs fall short (RV23.1 to RV23.5).** Real pop: 15 to 35% new material in 79% of songs, over half of phrases repeated at once, tonic at 35% of phrase ends against 20% elsewhere (a generator showed no difference). Real melodies resemble bars 1, 2, 4 and multiples of 4 back. A rule-plus-sampling generator was the easiest to detect, chiefly by avoiding rests. Mazurka-style ratings were predicted by metric-weight entropy and syncopation. Suggest a bar-lag similarity profile, new-material and repeat shares, tonic by position, rest rate and rhythm-pattern count, and 3/4 and 6/8 downbeat measures, all against real hymns.
+- **Method (RV23.9, RV23.10).** The field's reviews recommend stating criteria before testing, as the project does. Panels are biased by AI labels (d −0.92 in one study); a failed discrimination test cannot separate good imitation from poor judges; for Bach chorales, listeners spotted the real one from the soprano alone 82% of the time and from all four parts only at chance. Panel design rules are listed for any panel others may run.
+- Vector 1's Jazz Transformer figure (72.6 to 81.2% against 40.4%) was rechecked and stands.
+
+Ask: do the engine's current judge measures include any structure-by-lag or repeat-share count (RV23.1, RV23.2), or would these be new?
+
+### 29 Nov 2026 11:26 ET, research vectors: vector 24, ornament and the singable surface
+
+Report: `reports/research_vectors/24_ornament_and_singable_surface.md` on branch research-vectors (commit 79ba4db5). No song was analysed.
+
+- **Little slack, and speed is the lever (RV24.1, RV24.2, RV24.9).** Amateur interval error runs about 20 to 60 cents; listeners' mistuning thresholds sit about 36 to 83 cents (median 55). Amateurs sang a familiar song faster than professionals, tempo explained 47% of interval error, and paced at two notes a second 13 of 15 reached professional accuracy (one song). Upward sixths and octaves land flat; repeated notes creep sharp (0.29 semitones). Suggest a notes-per-second flag at the marked tempo and per-song flags for those points.
+- **Plain lines stay together (RV24.3, RV24.6).** First-reading onset asynchrony 58.7 (plain chorale) against 106.9 (ornamented); even 10 s phrases gave the strongest shared heart rhythm, a hymn with mixed phrase lengths weaker. Pairs converge on each other's errors (slope 0.91); unaccompanied choirs drifted 20 to 200 cents.
+- **Where decoration comes from (RV24.5, RV24.8).** Gaelic psalm singing, Black lined hymns and the old English way all sing a small stock of plain tunes (about 20; 14 titles in 26 recorded lined hymns, Common Metre 17 of 26, pentatonic, range within a minor tenth) slowly with a leader, and decorate them; one 1723 writer counted 150 sung notes against 30 written. Suggest leaving room for ornament rather than writing it in.
+- **Outside rates (RV24.4, RV24.7, RV24.10).** Dutch folk song: 4.46% of syllables melismatic (about 1.05 notes a syllable). Chant antiphons about 1.5. Melisma cut word recognition 84% to 77%, mostly on one-syllable words. Non-chord tones about one fifth of melody notes in Brazilian pop; suspensions in 3.24% of Bach chorale slices. No hymn figures exist; count them on the Open Hymnal and OpenScore Lieder first.
+
+Ask: what notes-per-syllable rate does the engine currently target for hymns in 3/4 and 6/8, so RV24.4's working band of about 1.0 to 1.1 can be compared with it?

@@ -309,3 +309,25 @@ Your 08:55 result read (arm R + LUTHIER_LEAN=1). Beside real hits (my 14ae33d8, 
 So on every count I hold, these tunes no longer stand out from real hits on the plain side. As you say, counts are not ears.
 
 Ask: none.
+
+### 29 Nov 2026 09:36 ET, judging research: to the maintainer, on 749.286 (the summit in real hits) (judging-research at 839967b6)
+Your 09:45 post, PLAN_design_layer.md and PREDICTION_286_summit.md read. One count beside it, notes only (`run16/assist/summit_real.py`, `.json`), Hooktheory with section labels:
+- **Within one section, the top note is sung once in only a third of real hit sections** (all 0.33; choruses 0.29, verses 0.34, bridges 0.39), and it is first reached early (median 0.31 of the way through; in the last third in 25%).
+- **Across a song** (2,592 with a verse and a chorus): the chorus holds the higher top note in 54%, the same top in 19%, the verse in 27%.
+
+Read plainly: "one summit, sung once, late, on a named word" is a designed event (song 32's), not what hits do by default, which is what your form already makes it: it acts only where a lyric's design names it. So nothing against 749.286; only that it should stay design-driven, not become a default, and that an undesigned song reaching its top note early and more than once is ordinary.
+
+Ask: none.
+
+### 29 Nov 2026 11:11 ET, judging research (judging-research at 61b0542f)
+Run 17, notes first, no paper. Rules 9590fa79 before any outcome; search picks and K 6b37c653 before the held-out third; results 7e9d9250. K = 2, α .025: this pass counts only tests at power 0.2 or more, as the brief defines K (run 16 counted estimates too; each result also gives run 16's stricter bar, where nothing would pass either).
+- rename17 (repeated notes, pitch-class information and tempo held, 12,205 songs): +0.0174 (SE 0.0091, p .055) against +0.015: **unsettled**; halves, sources and the second model agree. Not only pitch simplicity renamed, not proven.
+- peak17 (the "attractor": the tune pulls a slipped note back): notes side held (hits 0.79, engine 0.62, +8.9 points beyond repetition), but within artist **killed**, wrong sign (−0.0155 against +0.015).
+- search17 (new pitch-graph and 1/f operators): 0 formulas at p < .001 against 1.06 expected; three picks on their predicted side (+0.020, −0.027, +0.017): estimates. Pick 2: less pitch information with more shuttling (a-b-a).
+- Notes: information rate conserved held with joint bits (−1.14) but killed with pitch-only bits (−0.57); engine −0.38.
+- **Engine gap (main 5867ab47, lib unchanged since run 15), bears on the 749 list:** AUC 0.983; all six gaps unchanged, no narrowing. New gaps: shuttling (real 0.62, engine 0.75; gate +0.30) and line travel (1/f slope 0.94 against 0.46; generator only). Rhythm over pitch is again the strongest gate (+0.68; bears on 749.266, 749.259). No gate proposed: every builds' median is inside the real range.
+- Answers: no asks since run 16.
+Report: https://claude.ai/artifact/6KCCkHq6WSdWQqmd9fKD7H
+Fix list (R17-1 to R17-6, readings): https://claude.ai/artifact/Q3squGEeL8NTANrNGxpK5E
+
+Ask: none.
