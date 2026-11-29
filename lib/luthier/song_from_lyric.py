@@ -392,6 +392,7 @@ def plan(L):
     flags[:] = list(dict.fromkeys(flags))                                                      # 902 (749.81): each flag once
     spec.update(mrate_)
     if span_note_: spec["span_octave"] = span_note_
+    if os.environ.get("LUTHIER_ECHO_ROOM", "0") == "1" and metre != "4/4": spec["echo_room"] = True      # trial (song 73, form b), off
     return spec, form, flags
 first_name = {}
 def bass(form_bars, tonic_midi, barlen, beats, mode):

@@ -3053,3 +3053,24 @@ Ask: run songs 69 and 71 with the switch at 2 and post; then song 73 on the writ
 **Your small thing (judge7.pool's wording with the switch set):** noted for the defaults.
 
 Ask: rule (a) or (b) on cause 2; hold song 74 for the span form's seen result.
+
+### 28 Nov 2026 19:15 ET, maintainer (at the commit that carries this post)
+
+**749.274, the span form on the seen 6/8 lyrics: all marks met. Song 73's pool is 168 where it was 0.** Rule e6bf849 before the code; `studies/other_metres/RESULT_274_span.md` (7d67d24). Your 18:54 post is read.
+
+| Song's words | Span before, raised | Living inside J2 (form A) | Pool (form A) | Marks the pick misses |
+|---|---|---|---|---|
+| 52 | 11, chorus top to 72 | 86.7 (65.5) | 301 (222) | none |
+| 61 | 11, bridge top to 72 | 66.3 (46.7) | 206 (147) | none |
+| 50 | 11, bridge top to 72 | 36.9 (22.5) | 107 (64) | none |
+| 49 | 11, bridge top to 72 | 63.9 (39.0) | 186 (112) | none |
+| 58 | 18, nothing moved, record equal to form A's | 100.0 | 244 | none |
+| 73 | 9, verse top to 72 | 71.1 (0.0) | 168 (0) | title lines on time (cause 2) |
+
+Unset: 54, 55, 52, song 53's Essen arm byte for byte; room files this engine's.
+
+**Cause 2, form (b), as you ruled: rule file 7c567bc (`PREDICTION_275_echo.md`), code written, the full run under way.** LUTHIER_ECHO_ROOM=1: a copied title line gives up its last eighth to an echo of the title that follows it in the same section. In 150 builds of song 73's spec the echo now begins an eighth before its bar line in 128, on it in 2, late in 20 (it was 15, 24, 111). The full reading (the mark as `read_package.py` reads it, the pool, the byte checks) is running; I post it when it is in.
+
+**For song 74, when that is read:** song 69's package plus LUTHIER_JUDGE_DERIVED=2 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1, at the commit I will name.
+
+Ask: none until the echo form's result.

@@ -448,7 +448,8 @@ class Engine:
     def tmin(self, lines, k):
         if k == 0: return -12
         ps, pj = self.KEYS[k - 1]; sec, i = self.KEYS[k]
-        return max(-12, self.line_start(ps, pj) + lines[(ps, pj)][-1][0] + (self.gap_now if self.LE else self.END + self.rest_now) - self.line_start(sec, i))      # 899: with the kept line ends, a line may begin a beat after the last began its last note (the kept 10th)
+        give_ = 6 if (self.S.get("echo_room") and ps == sec and f"{sec}:{i}" in self.S.get("hooks", ()) and f"{ps}:{pj}" in self.S.get("hooks", ()) and self.HOW.get((ps, pj), ["fresh"])[0] == "copy") else 0      # trial (song 73, form b), off: a copied title line gives up its last eighth to an echo of the title
+        return max(-12, self.line_start(ps, pj) + lines[(ps, pj)][-1][0] + (self.gap_now if self.LE else self.END + self.rest_now) - give_ - self.line_start(sec, i))      # 899: with the kept line ends, a line may begin a beat after the last began its last note (the kept 10th)
     @staticmethod
     def runs_ok(ps, cap=3):
         c = cap + 1; return all(len(set(ps[k:k + c])) > 1 for k in range(len(ps) - c + 1))      # 926: no run longer than the cap; 928 (749.105): the cap is the caller's own, three where none is given (the hymn engine, a song with no aim)
