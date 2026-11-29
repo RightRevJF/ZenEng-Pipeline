@@ -9,7 +9,7 @@ for a in sys.argv[1:]:
     for k in range(300):
         c, err = E.build(rng)
         if err or E.gates(c): continue
-        r = c.get("readings") or E.readings(c["notes"]); ch = E.charge(r); liv.append(dict(n=k, charge=ch, ok=E.derived(c["notes"])["passes"]))
+        r = c.get("readings") or E.readings(c["notes"]); ch = E.charge(r); ch = ch[0] if isinstance(ch, tuple) else ch; liv.append(dict(n=k, charge=ch, ok=E.derived(c["notes"])["passes"]))
         for q, (lo, m, hi) in E.Q.items():
             if q in r and q not in M.UNCHARGED: sp_ = ((hi - lo) or M.FLOOR(m)); parts[q].append(max(0.0, lo - r[q]) / sp_ + max(0.0, r[q] - hi) / sp_)
     half = float(np.median([x["charge"] for x in liv])); lo_ = [x for x in liv if x["charge"] <= half]; hi_ = [x for x in liv if x["charge"] > half]

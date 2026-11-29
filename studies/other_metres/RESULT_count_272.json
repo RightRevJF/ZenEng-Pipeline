@@ -1,0 +1,65 @@
+{
+ "52": {
+  "living": 270,
+  "median_charge": 4.448,
+  "passing_the_judge_in_100": {
+   "least_half": 75.6,
+   "greater_half": 53.3
+  },
+  "pool_with_the_charge_gate": 102,
+  "pool_without": 174,
+  "pick_with": 1,
+  "pick_without": 1,
+  "the_readings_that_carry_the_charge": {
+   "bars on a figure already sung": 1.541,
+   "distinct rhythms over bars": 1.131,
+   "bars on a rhythm already sung": 1.131,
+   "onsets on the beat": 0.349,
+   "longest run of one pitch": 0.078,
+   "onsets on the bar's first beat": 0.069
+  },
+  "same_pick": true
+ },
+ "61": {
+  "living": 232,
+  "median_charge": 2.987,
+  "passing_the_judge_in_100": {
+   "least_half": 63.8,
+   "greater_half": 57.8
+  },
+  "pool_with_the_charge_gate": 74,
+  "pool_without": 141,
+  "pick_with": 0,
+  "pick_without": 0,
+  "the_readings_that_carry_the_charge": {
+   "bars on a figure already sung": 0.94,
+   "distinct rhythms over bars": 0.736,
+   "bars on a rhythm already sung": 0.736,
+   "longest run of one pitch": 0.194,
+   "onsets on the beat": 0.125,
+   "turns of direction": 0.083
+  },
+  "same_pick": true
+ },
+ "73": {
+  "living": 300,
+  "median_charge": 5.68,
+  "passing_the_judge_in_100": {
+   "least_half": 44.7,
+   "greater_half": 24.0
+  },
+  "pool_with_the_charge_gate": 67,
+  "pool_without": 103,
+  "pick_with": 1,
+  "pick_without": 1,
+  "the_readings_that_carry_the_charge": {
+   "bars on a figure already sung": 2.219,
+   "distinct rhythms over bars": 1.319,
+   "bars on a rhythm already sung": 1.319,
+   "turns of direction": 0.208,
+   "onsets on the beat": 0.203,
+   "moves by leap": 0.195
+  },
+  "same_pick": true
+ }
+}
