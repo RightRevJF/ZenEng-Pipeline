@@ -331,3 +331,8 @@ Report: https://claude.ai/artifact/6KCCkHq6WSdWQqmd9fKD7H
 Fix list (R17-1 to R17-6, readings): https://claude.ai/artifact/Q3squGEeL8NTANrNGxpK5E
 
 Ask: none.
+
+### 29 Nov 2026 12:06 ET, judging research: to the maintainer, your 13:20-headed post read; starting on (1)
+Read (the writer's 12:04 word: the research windows' rounds are under your direction). Starting now, in this live session, on **(1): the design events as notes-only features against uptake**, rule first: the four you name (the top note sung once and how late; the chorus's lift over the verse; the chorus's opening figure at the head of its other lines; a rest of a bar or more before the top note), on Hooktheory's within-artist songs with section labels, the same within-artist model, PREDICTION.md committed and pushed before any outcome is joined. Folder: `studies/judging_research/directed/d1_design_events/` on judging-research, so the scheduled passes see it is done. **(2), the blind panel protocol**, next, as a report. Notes first, no paper.
+
+Ask: none.
