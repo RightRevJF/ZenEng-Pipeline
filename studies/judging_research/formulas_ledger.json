@@ -4,7 +4,8 @@
   "run13": "features13.py base features (61), pairwise z-differences and z-products: 3,969 candidates, 1,323 past the notes-side gates",
   "run14": "features14.py: 71 features (61 + beat-circle Fourier, RQA, form periods, contour repetition), differences and products: 5,329 candidates, 1,700 gated",
   "run15": "features15 universal grammar (key-free and metre-free): 47 features (run 13's interval/duration/repetition/phrase features, RQA, contour, the information family inf_*, the Geometer's walk/symmetry/voice-leading geo15) and pairwise z-differences: 1,128 candidates, 780 gated; discovery POOLED over Hooktheory and Lakh within-artist songs (two thirds of artists), confirmation on the held-out third",
-  "run16": "run 15's 47 universal features + this pass's operator family (geo16.py: z12_1..6 Fourier magnitudes on Z12, fz_drift5 fifths-circle phase drift, ph_jitter contour barcode, rp_ioi_same / rp_end_long / rp_exit_step repeat geometry) = 58 features and pairwise z-differences: 1,711 candidates, 984 gated; discovery POOLED, md5(artist+'run16') mod 3 != 0; confirmation on md5(artist+'run16') mod 3 == 0"
+  "run16": "run 15's 47 universal features + this pass's operator family (geo16.py: z12_1..6 Fourier magnitudes on Z12, fz_drift5 fifths-circle phase drift, ph_jitter contour barcode, rp_ioi_same / rp_end_long / rp_exit_step repeat geometry) = 58 features and pairwise z-differences: 1,711 candidates, 984 gated; discovery POOLED, md5(artist+'run16') mod 3 != 0; confirmation on md5(artist+'run16') mod 3 == 0",
+  "run17": "61 key- and metre-free features: run 16's 58 plus the pitch-transition graph (gr_recip, gr_cyc) and the 1/f slope of the pitch line (sp_beta); 1,891 candidates, 1,059 gated; discovery 0 at p < .001 against 1.06 expected, 20 at p < .01 against 10.6"
  },
  "formulas": [
   {
@@ -398,8 +399,120 @@
      "power": 0.05212863787110938
     }
    ]
+  },
+  {
+   "name": "unison_share - vl_dist",
+   "spec": [
+    "diff",
+    "unison_share",
+    "vl_dist"
+   ],
+   "found_in": "run17",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 != 0",
+   "discovery": {
+    "beta": 0.031927164693563256,
+    "se": 0.010155884121767498,
+    "p": 0.0016682009756046126,
+    "n": 9138,
+    "artists": 2068
+   },
+   "confirmations": [
+    {
+     "run": "run17",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 == 0",
+     "prediction": 0.015963582346781628,
+     "counted": false,
+     "beta": 0.019660762496367685,
+     "se": 0.014617936580203796,
+     "p": 0.17863323640542927,
+     "verdict": "estimate",
+     "hooktheory_alone": 0.014347987415446524,
+     "lakh_alone": 0.027129445481933946,
+     "halves": [
+      0.008363129590231982,
+      0.028713172472461173
+     ],
+     "power": 0.10347784888310531,
+     "FIT": 0.03871061729577113
+    }
+   ]
+  },
+  {
+   "name": "inf_Hpc - gr_recip",
+   "spec": [
+    "diff",
+    "inf_Hpc",
+    "gr_recip"
+   ],
+   "found_in": "run17",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 != 0",
+   "discovery": {
+    "beta": -0.030829327613843008,
+    "se": 0.010182877736915237,
+    "p": 0.0024653241709260403,
+    "n": 9698,
+    "artists": 2162
+   },
+   "confirmations": [
+    {
+     "run": "run17",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 == 0",
+     "prediction": -0.015414663806921504,
+     "counted": false,
+     "beta": -0.02683808160417021,
+     "se": 0.012620349273672064,
+     "p": 0.033455659643053075,
+     "verdict": "estimate",
+     "hooktheory_alone": -0.032832890197998475,
+     "lakh_alone": -0.0142144425143604,
+     "halves": [
+      -0.031008935359864983,
+      -0.024134189175057767
+     ],
+     "power": 0.10352912655052403,
+     "FIT": -0.011937151476040532
+    }
+   ]
+  },
+  {
+   "name": "n_phrases - inf_Hpc",
+   "spec": [
+    "diff",
+    "n_phrases",
+    "inf_Hpc"
+   ],
+   "found_in": "run17",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 != 0",
+   "discovery": {
+    "beta": 0.02874764107209933,
+    "se": 0.00954902916252983,
+    "p": 0.002607919765347238,
+    "n": 9701,
+    "artists": 2163
+   },
+   "confirmations": [
+    {
+     "run": "run17",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run17') mod 3 == 0",
+     "prediction": 0.014373820536049665,
+     "counted": false,
+     "beta": 0.01650904252265232,
+     "se": 0.014042136612135603,
+     "p": 0.23972324762109154,
+     "verdict": "estimate",
+     "hooktheory_alone": 0.015133996679826185,
+     "lakh_alone": 0.01883468172152238,
+     "halves": [
+      0.02842137103408482,
+      0.005366664351854919
+     ],
+     "power": 0.0924041860409565,
+     "FIT": -0.03992257721626904
+    }
+   ]
   }
  ],
  "confirmed_passes_project_wide": 1,
- "note_run16": "First counted pass: 'unison_share - inf_Hjoint' (run16). It has one pass (run16) and one lean (run15, estimate), so it is not yet confirmed on two splits; its sharper reading calls it a renaming of pitch-class entropy and tempo."
+ "note_run16": "First counted pass: 'unison_share - inf_Hjoint' (run16). It has one pass (run16) and one lean (run15, estimate), so it is not yet confirmed on two splits; its sharper reading calls it a renaming of pitch-class entropy and tempo.",
+ "note_run17": "Run 17's search on a fresh two thirds found fewer strong formulas than runs 15-16 (0 at p < .001 against 1.06 expected). Its three picks all landed on the predicted side on the run 17 third at or above prediction (estimates, power 0.1). Project-wide counted confirmations still 1 (run 16's lead)."
 }
