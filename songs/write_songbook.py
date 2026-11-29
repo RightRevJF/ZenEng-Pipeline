@@ -20,6 +20,7 @@ ap.add_argument("--extras"); ap.add_argument("--printed"); ap.add_argument("--ed
 ap.add_argument("--parts")
 ap.add_argument("--editions", default="", help='voice editions printed by engrave_song.py --transpose, e.g. "lower voice:-3"')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet (the same file given to engrave_song.py)")
+ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
 ap.add_argument("--style", default="", help="the style line, as given to engrave_song.py --style")
 A = ap.parse_args()
@@ -34,7 +35,7 @@ if A.design or _needs_norm(R):
     R = normalise(R, json.load(open(A.design)) if A.design else None)
 MARKS = R.get("marks") or {}
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
-TITLE = R["title"]; FULL = TITLE + (f" ({A.edition})" if A.edition else "")
+TITLE = A.title or R["title"]; FULL = TITLE + (f" ({A.edition})" if A.edition else "")
 METRE, BPM, BAR = R["metre"], R["bpm"], R["bar"]; Q = 12
 VOICE = A.voice or X.get("voice") or "Voice"
 

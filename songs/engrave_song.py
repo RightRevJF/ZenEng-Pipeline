@@ -36,6 +36,7 @@ ap.add_argument("--transpose", type=int, default=0,
                      "every note is still checked against the record, moved by N")
 ap.add_argument("--marks", help="marks.json: the song's marks if the record has none yet (key changes, tempo changes, "
                 "loud and soft); the same shape as the record's 'marks'")
+ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json: its key turn, tempo, loud and soft and silences are placed by "
                 "lib/luthier/design.py's where() and printed (marks_from_design.py)")
 A = ap.parse_args()
@@ -82,7 +83,7 @@ Q = 12                                               # record ticks per quarter
 NUM, DEN = map(int, METRE.split("/"))
 assert BAR == NUM * (Q * 4 // DEN), (METRE, BAR)
 HALF = BAR // 2 if METRE in ("6/8", "4/4") else None  # notes are split at the middle of a 6/8 or 4/4 bar
-TITLE = R["title"]
+TITLE = A.title or R["title"]
 FULLTITLE = TITLE + (f" ({A.edition})" if A.edition else "")
 SLUG = re.sub(r"[^A-Za-z0-9]+", "_", FULLTITLE).strip("_")
 
