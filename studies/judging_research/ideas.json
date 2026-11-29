@@ -1511,7 +1511,7 @@
    "proposed": "run15",
    "status": "passed once (run16, lead on seen songs: unison_share - inf_Hjoint +0.0385, p .0052); sharper reading says renaming of pitch-class entropy",
    "status_set_by": "run16",
-   "note": "+0.027, -0.025, +0.034 on held-out third; both sources"
+   "note": "+0.027, -0.025, +0.034 on held-out third; both sources Run 17: rename17 (repeated notes with inf_Hpc and tempo held, all songs) +0.0174, unsettled."
   },
   {
    "id": "R16-1",
@@ -1624,6 +1624,94 @@
    "proposed": "run16",
    "status": "estimates, all on prediction",
    "status_set_by": "run16"
+  },
+  {
+   "id": "R17-1",
+   "idea": "Pitch-transition graph operators gr_recip (shuttling a-b-a), gr_cyc (loops a pitch)",
+   "stance": "Geometer",
+   "proposed": "run17",
+   "status": "in the grammar; pick 2 (inf_Hpc - gr_recip) estimate -0.027 against -0.015; engine gap (real 0.62, engine 0.75), gate +0.30",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-2",
+   "idea": "1/f slope of the pitch line sp_beta (Fourier over time)",
+   "stance": "Geometer",
+   "proposed": "run17",
+   "status": "in the grammar, not picked; engine gap (real 0.94, engine 0.46); gate +0.27 (generator only)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-3",
+   "idea": "Self-similarity graph smoothness gs_r_on_p",
+   "stance": "Geometer",
+   "proposed": "run17",
+   "status": "dropped (adds nothing to realness)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-4",
+   "idea": "Law 1: pitch is a one-step pull to the mean (median rho2 - rho1^2 = 0 +- 0.05)",
+   "stance": "Listener",
+   "proposed": "run17",
+   "status": "held (notes; -0.019); algebra, little added",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-5",
+   "idea": "Law 2: a phrase closes on a note twice as long",
+   "stance": "Listener",
+   "proposed": "run17",
+   "status": "reading: median ratio 2.0 for hits and engine; only 25% of phrases in the 2:1 band",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-6",
+   "idea": "Law 3: information rate conserved (slope of ln notes/s on ln bits/note = -1)",
+   "stance": "Listener",
+   "proposed": "run17",
+   "status": "held with joint bits (-1.14) but killed with pitch-only bits (-0.57, law3b); strong form retired; engine -0.36/-0.38",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-7",
+   "idea": "O1 pitch attractor: bits a note's context restores against +-1, +-2 slips (peak objective)",
+   "stance": "Inventor",
+   "proposed": "run17",
+   "status": "notes held (hits 0.788 vs engine 0.623, residual +8.9); killed against uptake (-0.0155 against +0.015)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-8",
+   "idea": "O2 rhythm attractor; O3 two arrangers' files as natural edits (P11-5)",
+   "stance": "Inventor",
+   "proposed": "run17",
+   "status": "notes only, not run (demoted in round 2)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-9",
+   "idea": "rename17: repeated notes with pitch-class information and tempo held",
+   "stance": "first principles run16",
+   "proposed": "run17",
+   "status": "unsettled (+0.0174, SE 0.0091, p .055, against +0.015)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-10",
+   "idea": "search17 picks: unison - vl_dist; inf_Hpc - gr_recip; n_phrases - inf_Hpc",
+   "stance": "search",
+   "proposed": "run17",
+   "status": "estimates, all on the predicted side (+0.020, -0.027, +0.017)",
+   "status_set_by": "run17"
+  },
+  {
+   "id": "R17-11",
+   "idea": "The arch and fewer note lengths against uptake, all songs",
+   "stance": "gap list",
+   "proposed": "run17",
+   "status": "estimates (-0.008 against -0.013; -0.012 against -0.010)",
+   "status_set_by": "run17"
   }
  ]
 }

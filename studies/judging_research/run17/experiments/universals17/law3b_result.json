@@ -1,0 +1,46 @@
+{
+ "pitch": {
+  "hook": {
+   "n": 3137,
+   "slope_raw": -0.427886676081617,
+   "reliability": 0.7457295398888255,
+   "slope_corrected": -0.5737826560356011
+  },
+  "lakh": {
+   "n": 5015,
+   "slope_raw": -0.5472987066631253,
+   "reliability": 0.6987219240344227,
+   "slope_corrected": -0.7832854356465885
+  },
+  "engine": {
+   "n": 1200,
+   "slope_raw": -0.30309748336432674,
+   "reliability": 0.792947333416506,
+   "slope_corrected": -0.3822416326925471
+  }
+ },
+ "duration": {
+  "hook": {
+   "n": 2889,
+   "slope_raw": -0.49367961966848795,
+   "reliability": 0.7035151433119886,
+   "slope_corrected": -0.7017327549544379
+  },
+  "lakh": {
+   "n": 4918,
+   "slope_raw": -1.152188450005443,
+   "reliability": 0.7401106575167731,
+   "slope_corrected": -1.5567786226336444
+  },
+  "engine": {
+   "n": 1200,
+   "slope_raw": -0.21875160512030015,
+   "reliability": 0.634113428500093,
+   "slope_corrected": -0.3449723587114794
+  }
+ },
+ "verdict": {
+  "pitch_only_hits": "killed (rate not conserved)",
+  "engine_above_minus_0_6": true
+ }
+}

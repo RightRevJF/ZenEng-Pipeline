@@ -63,3 +63,5 @@ Run 18 is a paper pass; both can be frozen now.
    - Lines that travel: the 1/f slope 0.94 against 0.46.
    - Law 3's trade: −1.14 against −0.36.
    - Straight-eighth bars: 4.6% against 0.1%.
+
+*Orchestrator's note (after this file was written):* experiment 5A was run this pass (experiments/universals17/law3b.py). Pitch-only slope on hits −0.57: killed by its rule (above −0.7); duration-only −0.70; engine −0.38. Law 3 in its strong form is retired; hits trade pitch information against speed about half as much as a fixed channel would, and the engine less. Experiment 5B is left for run 18's chair to freeze.

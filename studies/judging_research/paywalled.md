@@ -60,3 +60,7 @@ None. The one paper (arXiv:2609.35369) was free.
 ## Run 12
 
 None. Both papers (arXiv:1812.06946, arXiv:2204.13536) were free.
+
+## Run 17
+
+None. No paper this pass (run 17 is not a paper pass; the inbox is empty).
