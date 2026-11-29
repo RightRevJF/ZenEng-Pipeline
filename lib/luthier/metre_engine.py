@@ -626,6 +626,16 @@ class Engine:
             if not sh:
                 q = ct(ons[pk], lad[min(G[pk], len(lad) - 1)])
                 if lad[G[0]] < q <= hi: G[pk] = ix(q)
+        ks_ = 0
+        while ks_ in pin: ks_ += 1
+        seeded = bool(getattr(self, "_fig", None)) and self.KIND.get(sec) == "Verse" and not sh and ks_ >= 3 and n - ks_ >= 2 and not any(j in pin for j in range(ks_, n))      # 749.304b: a line that opens on the seed
+        if seeded:      # after the rise, down by step to a chord tone two to four ladder steps under the seed's last note (19.6 s5)
+            b_ = ix(pin[ks_ - 1]); m_ = n - ks_
+            for k_ in [k2 for k2 in list(G) if k2 >= ks_]: del G[k_]
+            ch_ = self.chord_at(U + ons[-1]); want = [b_ - d_ for d_ in range(min(4, m_), 1, -1) if b_ - d_ >= 0 and lad[b_ - d_] >= lo]
+            pick_ = [w_ for w_ in want if lad[w_] % 12 in ch_] or want
+            if pick_: G[n - 1] = rng.choice(pick_[:2]); pk = None
+            else: seeded = False
         if n - 1 not in G:
             top = max(G.values()); e = ct(ons[-1], lad[max(0, G[0] - rng.choice((0, 1, 2, 2, 3)))])
             G[n - 1] = min(ix(e), top - 1) if (pk is not None and pk != n - 1 and top > G[0]) else ix(e)
@@ -678,6 +688,7 @@ class Engine:
                         if cand2_: k_ = rng.choice(cand2_); mv[k_], mv[k_ + 1] = (2 * sg, 0) if rng.random() < 0.5 else (0, 2 * sg)
                     run0 = any(mv[k_] == mv[k_ + 1] == mv[k_ + 2] == 0 for k_ in range(len(mv) - 2))      # never more than three alike in a row
                     if self.S.get("turns") and chorus: run0 = run0 or any(mv[k_] == mv[k_ + 1] == 0 for k_ in range(len(mv) - 1))      # 749.302: under a title no pitch more than twice running
+                    if getattr(self, "_fig", None) and self.KIND.get(sec) == "Verse": run0 = run0 or any(mv[k_] == mv[k_ + 1] == 0 for k_ in range(len(mv) - 1)) or (seeded and 0 in mv and _try < 30)      # 749.304b: no pitch three times running in a verse; after a seed no repeat at all while a turn can be found
                     acc = [G[a_]]
                     for x_ in mv: acc.append(acc[-1] + x_)
                     peak_twice = any(v_ >= topg for v_ in acc[1:-1]) or (G[a_] == topg and mv and mv[0] == 0) or (G[b_] == topg and mv and mv[-1] == 0)      # the highest goal stands alone
