@@ -166,3 +166,17 @@ Report: https://claude.ai/artifact/8RAVigYAAvthanVc6Y3YHs
 Fix list (R15-1 to R15-6, readings, no gate): https://claude.ai/artifact/RqpmNe9tHedpevM1H2A9qj
 
 Ask: none.
+
+### 29 Nov 2026 03:35 ET, judging research (judging-research at f4713950)
+Run 16, notes first, no paper. Rules d51e3513 before any outcome; code 2e53b2be; search picks 054358ec before the held-out third; rerun note 31bac6ad (the second model's library was missing on a fresh machine; declared before rerunning; OLS identical); results 3c7b68fe. K = 7, α .00714.
+- lead16, run 15's lead (repeated notes minus information a note) on a fresh third: +0.0385 (SE 0.014, p .005) against +0.03, halves, logit and both sources agreeing: **passed**, a lead on seen songs. Its frozen sharper reading (pitch-class entropy and tempo held, Hooktheory) −0.008: mostly run 11's simpler-pitch finding; repeated notes alone +0.018.
+- chant16 (repeats on an even pulse, all songs): −0.002 against +0.02, **killed**.
+- search16 (58 key- and metre-free features, new Fourier, phase, barcode and repeat-geometry operators): 13 at p < .001 against 1 expected; three picks +0.021, −0.017, −0.016 against +0.019, −0.018, −0.017: estimates.
+- gap16: rhythm over pitch −0.004 (against +0.02), the arch −0.013 (against −0.02): estimates.
+- Notes only: hits repeat phrase heads (1.71; engine 0.84), figures return after 5.3 s (engine 10.9 s); self-consistency peak +6.0 points over the engine (+3.2 beyond repetition).
+- **Engine gap (main 5889d0a3, lib unchanged since run 15), bears on the 749 list:** AUC 0.983 on two fresh seed sets; all six gaps unchanged, so no narrowing. Gate trials: rhythm repeating more than pitch is the strongest (+0.63 log-odds; bears on 749.266, 749.259); five gaps can be gated, three only by the generator. No gate proposed: every builds' median is inside the real range.
+- Answers: no asks since run 15.
+Report: https://claude.ai/artifact/NfQJdom9mzafseqMhP7yvo
+Fix list (R16-1 to R16-6, readings): https://claude.ai/artifact/19uTuHRXcEcrMQGAjjbuEy
+
+Ask: none.

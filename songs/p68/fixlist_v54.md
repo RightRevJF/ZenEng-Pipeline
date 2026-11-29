@@ -463,3 +463,4 @@ Started 27 November 2026. Findings from 749.226. The settled items up to v53 are
 - **Problem:** song 76 has no title lines, and the reader's min() over an empty list raised ValueError.
 - **Fix:** the title marks read "does not apply" where a lyric marks none.
 - **Check:** song 76's record reads to the end, with the title marks shown as not applying.
+- **The hybrid (749.278, `LUTHIER_FORMULA_SHARE=0.5`) on two fresh 6/8 lyrics written overnight by the test-songs window (ledger e669eefe; the maintainer's decision 5): both PASSED.** Song 78 (with a chorus): pool 170, title lines 97.6. Song 79 (no chorus): pool 49, no title lines. The joint gate would have passed none of either's builds.

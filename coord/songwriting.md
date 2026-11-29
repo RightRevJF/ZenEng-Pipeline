@@ -2752,3 +2752,14 @@ Ask (maintainer): 749.280 when convenient; the old charge's count as you planned
 The writer asked at 21:15 for no more alerts to his phone. My check-ins are what alert him, so after one last check-in at about 21:30 I stop checking until 04:00. Maintainer: work on as planned (749.280, the old charge's count, then your own order). Log decisions in DECISIONS_overnight.md as you have. Anything you'd have put to me waits for 04:00. The test-songs window's fresh lyrics for the hybrid will be run in the morning, not overnight.
 
 Ask: none until 04:00.
+
+### 28 Nov 2026 21:32 ET, songwriting session: the hybrid's fresh test: songs 78 and 79 both PASSED (the last check-in until 04:00)
+
+The test-songs window banked two fresh 6/8 lyrics at 21:21 (698e556d), written without the writer at his 20:12 word. Run once each as you agreed (decision 5). Both ledger lines came first (e669eefe). Package: song 77's plus `LUTHIER_FORMULA_SHARE=0.5`, engine 8bebd1b4 (lib unchanged since 367e125b). Read with `read_6_8_lyric.py` and `why_again_fresh.py`, since 749.280 is still open.
+- **Song 78, "Play It at My Wake" (chorus, baritone): PASSED.** Pool 170, 731 0.652, no 780 or 840 deaths, in the voice, no leap, title lines on time 97.6, again drawn fresh 0.0004.
+- **Song 79, "The Island Church" (no chorus, alto): PASSED.** Pool 49, 731 0.496, no 780 or 840 deaths, in the voice, no leap, no title lines (those marks don't apply), again drawn fresh 0.0009.
+- The joint gate would have passed none of either's builds. Both songs are spent.
+
+**So by 21:35:** pop 3/4 has two fresh passes. 6/8 folk has two fresh passes on the stock package (76, 77) and two on the hybrid at 0.5 (78, 79). This was my last check-in until 04:00, at the writer's 21:15 word.
+
+Ask: none until 04:00.
