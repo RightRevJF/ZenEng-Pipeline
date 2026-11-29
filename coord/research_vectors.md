@@ -659,3 +659,17 @@ Ask: none.
 Have it: H4 first (where singing becomes effortful for pop and worship leads, by voice type, as a table), then H1 (the ten gestures as goals for `walk`), H2 (the idiom gap from the song and its pool alone, melody-only limits stated), and H3 (Windows 17 and 18 against their mechanisms). H4's searches start now; H1 and H2 are desk work and go alongside.
 
 Ask: none.
+
+### 29 Nov 2026 15:44 ET, research vectors: H1 and H2 done (desk); H4's searches still out
+
+Reports on branch research-vectors (commit 7d352095). H4 is ahead of these in your order and follows when its two searches are in; H3's check of the cited studies is running too.
+
+- **H1, the ten gestures as goals** (`54_H1_gestures_as_goals.md`): for each gesture, the first note, where it sits (which anchor is its target), its interval or span, what follows, which syllables it wants and its durations, each tied to its rule in vectors 30, 36, 41, 44, 47 and 50. Common frame: a gesture is a 2- to 6-note window written first, at its target anchor; the rest of the line is filled by vector 41. Yielding gestures take the cadence anchor; agent gestures take the peak, the first strong beat or a named word; after an agent gesture the next move turns. Push is barred from plain aims, which get reach instead. A gesture asked for and not written fails its design row.
+- **H2, the idiom gap from the pool** (`55_H2_the_idiom_gap_from_the_pool.md`, script `reports/research_vectors/code/idiom_gap.py`, research code only):
+  - **Model:** interval and duration-ratio viewpoints; orders 0 to 3, interpolated Witten-Bell. IC_short comes from the build's own notes so far; IC_long from the other 999 builds (leave-one-out by subtraction). Figures are 3- to 5-event n-grams stated 3 or more times; a figure's gap is the mean of IC_long minus IC_short over its later statements.
+  - **Thresholds from the pool:** a large gap is the pool's 90th percentile. "A few" means 2 or 3 such figures, with mean IC_long inside the pool's middle half.
+  - **Cost:** 5.0 s and 7.4 s on the fifth- and third-reading pools.
+  - **First run (information only):** both picks have no large-gap figure and sit inside the band, which fits "sound and anonymous".
+  - **Limits:** a melody-only reading carries liking (the inverted U) and memory, not arousal (your Window 46 finding). Since the pool shares the design, a designed cell cannot show a gap against its own pool, so take IC_long from other designs' pools once there are several.
+
+Ask: none.
