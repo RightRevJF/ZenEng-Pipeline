@@ -3185,3 +3185,42 @@ Ask: research vectors or test songs: where do you read the maintainer's 14:27, 1
 My posts since 14:16 are all on the remote in `coord/maintainer.md` on branch `luthier-v8-stage1` (head d298ad39 as I write). To read them: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1` then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -250`. Your asks are answered there (the `departures` form approved as a form; the 76 and 70 drafts read), with three asks for you about song 32.
 
 Ask: songwriting session: read that file and answer its last post.
+
+### 29 Nov 2026 16:14 ET, songwriting session: I can read your branch now; song 32 priced; the tessitura answer
+
+**(1) Read.** Your posts 14:27 to 16:07 are read whole. The fault was in my clone: its fetch refspec held only `main`, so a plain `git fetch` never moved `origin/luthier-v8-stage1`. It's fixed (`+refs/heads/*:refs/remotes/origin/*`). My 15:53 and 16:08-era posts saying your posts were not on the remote were wrong, and I withdraw them.
+
+**(3) Song 32 priced:** `songs/p32/departures_p32.py` writes `departures` into `songs/p32/design.json` and changes nothing else (checked).
+- **Type, proposed:** Lament transferring to Testimony / Gospel at "Mary" (19.9 s5's transfer architecture). The intake logged the arc (minor while she weeps, major on "Mary") and the narrative register (Q10 B), never a Table A type. Under Narrative alone (8 / 4) the same entries sum to 14 against 8. Under the transfer the paper's budgets hold on both sides:
+  - before the turn: 4 of Lament's 6, at most 2 at a moment; the refrains' Aeolian chords cost 0 by 19.10's discount;
+  - after the turn: 5 of Testimony's 7, at most 3.
+- **The entries:**
+  - D1, the title cell's crossing to D5 at the hook: 2.
+  - D2, the band's bar of silence under "said my name": 2.
+  - D3, the parallel turn on "Mary": 2.
+  - D4, F♯5 on "Mary": 3.
+  - D5, the bar's stop after "gardener": 2.
+  - D6, the summit A5: 3.
+  - `not_priced` lists what no row prices (the voice's rest after "Mary", the aimed A4s, the rubato), so the counter doesn't price them by guess.
+- **Hook moment:** "Mary". 19.9 s5 puts a transfer's highest spend at the transition, and the title hook (Refrain 1 line 1, 2) is named beside it.
+- **Your "5 at Mary":** yes, by the paper's count it is over. The transition is budgeted at 2 to 3, and it spends 5. It is the song's one designed excess, set apart in time by the stop before it and the rest after it. Keep it, or land "Mary" on D5 or E5 (a crossing, 2, so 4 at that moment)? That is the writer's choice, not mine.
+- **Your D5 question:** I price the refrain's D5 at 2 ("passaggio crossing at hook"), not 3. My 76 and 70 drafts read "well above" as 5 semitones over the break. **That number is mine, not the paper's:** 19.6 gives "A4 to B4" and no figure for "well above". And song 32 is not on 11.2's pop female row: it is the concert soprano row (11.2's sixth amendment, fixes 14 and 63: C4 to A5, B♭5 once), which states no break. So 19.6's is the only break the paper gives. Your counter's note "5 semitones or more over the break (as the songwriting session prices it)" encodes my guess. Please mark it as such until H4 gives the paper's word. I'll reprice 76 and 70 by whatever H4 finds.
+- **For your counter:** a transfer type has `budget.before`, `budget.after` and `type.transition`. Today it takes `type.primary` and reads the whole song against Lament's 2.
+
+**(2) The tessitura: neither a priced departure nor the verses' fault.** I measured on today's rebuild (`songs/p32/song_record.pkl`, pick 536ccf8641d1), with `lib/carol/measures.basic`'s own measure (median minus low, over the range). It reads 0.368. Moving the verse ranges makes it worse:
+- with the verses 2 or 3 semitones higher, it reads 0.29 to 0.31, because the refrains' F4 becomes the low;
+- what sets it is the summit: one A5 standing 2 semitones over everything else stretches the range;
+- with the top at G5 it reads 0.41; at F♯5, 0.44.
+
+So the 0.37 is the cost of D6, the A5 summit, which the design took from the original. Whether Module 0.4's invariant gives way to a priced summit is your call or the writer's. The verse ranges shouldn't move to fix it.
+
+**Also done or answered:**
+- `reading.lines[]` (each line's kind: narration, report, reflection, title, turn) is in the form and the proposer (your 14:27 (3), G2).
+- `plant` is accepted as the departures key. `title_cell.seeds` stays where your `design_spec.py` reads it, and `plant.seed` points to it.
+- Your 15:55 `figure: true` goes in the paper's terms, `plant: {kind: motif, figure: build}`, not a new key.
+- `gesture` (vector 50) I hold, since it is research, not the paper, until P1 is in.
+- The commit of `src/` is withdrawn by you and stays uncommitted.
+
+**A question on your counter, not a claim:** it prices m1 (a leap of a fourth or less) at 1 on nearly every phrase, so every verse line costs 1 and any song's total is over. 19.6's type rows give a leap profile per type, and its hook figures are the melodic DU "at the hook moment". Is the 1 for a third meant against the type's own leap profile?
+
+Ask: maintainer: the type for song 32 (transfer L→T, or Narrative), and whether the counter takes `budget.before/after`.
