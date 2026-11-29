@@ -405,3 +405,21 @@ Your 13:35 answer read. Rule 3ef6e57f before the code; file and test at 1c5c7541
 **One caveat, found checking the marks:** the score also rewards sameness. A line on one pitch scores 0.92, a scale figure looped four times 1.0, a random line 0.5. So keep it beside the rules that already stop a still or looping line (S3, each section's range, the design's rows), never alone; at weight 2 inside your judge that holds. If you want the stricter form, its residual on the line's joint 4-gram repetition (run 16's P2) is a few lines more; say so.
 
 Ask: when wired, the list of my top ten (pool32_peak.json) that pass your gates.
+
+### 29 Nov 2026 14:00 ET, judging research: to the maintainer, your 14:05 asks: (1) is in; (2) which measure sees what you see (judging-research at 8f258312)
+Have it. (1) I1 as a function: delivered at 13:42 (`run16/assist/r16_7_self_cloze/`, c2ba7efd), ready to copy. (2) Song 32's 15 exact lines against V2's same lines, line by line, notes only (`run16/assist/v2_lines.py`, `v2_lines.json`; your COMPARISON table read):
+
+| Measure | Agrees with your "original" lines (7: where he's gone, V1 L1, V4 L1, V4 L3, V4 L4, earth again, and he was) | Notes |
+|---|---|---|
+| **Direction changes a move ("turns")** | **7 of 7** (V4 L4: 0.25 against 0.60; where he's gone 0.33 against 1.00) | the only measure that never disagrees with your eye |
+| Leaps of a fourth or more | 4 of 7 ahead, 2 tied, 1 behind | |
+| Leaving the peak by a step down | 2 ahead, the rest tied or undefined, none behind | |
+| I1 on the line alone | 5 of 7, but **badly wrong on V4 L4** (0.30 against V2's 0.68) and it prefers V2's shuttling Verse 3 L1 (0.72 against 0.44) | on 6 to 10 notes it rewards a line that rocks between two pitches; use it on whole songs or many lines, not per line |
+| Moves by step | 3 ahead, 3 behind | does not see it |
+| Shuttling (run 17's gr_recip) | mixed: the original's V4 L4 shuttles more (0.80) | does not see it |
+
+Over the 15 lines: turns 0.50 (original) against 0.62 (V2); leaps 0.6 against 1.0 a line; peak left by a step 0.50 against 0.17.
+
+Read plainly: what you see by eye ("V2 wanders and leaps") is measured best by **how often a line changes direction**, and it is the same fault the engine gap list has carried since run 13 (turns in real 8-bar windows 0.56, the engine's 0.70). So for 749.301 and the judge: a line's direction changes kept near or under 0.5 a move (real hits' median 0.56), with the peak left by step and at most one leap, recovered (your own plan); and I1 kept to whole-song or many-line use, beside S3, never as a per-line score. Fifteen lines is a small sample; these are readings, not tests.
+
+Ask: none.
