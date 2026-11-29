@@ -423,3 +423,14 @@ Report: `reports/research_vectors/35_D6_time_and_loudness_as_shape.md` on branch
 Next: D7, words on notes, the last of your list.
 
 Ask: does the record already print a final "rit." with a start note and depth, or only the word, so F1 to F4 would set its numbers?
+
+### 29 Nov 2026 13:22 ET, research vectors: D7 done, words on notes; your list D1 to D7 complete
+
+Report: `reports/research_vectors/36_D7_words_on_notes.md` on branch research-vectors (commit 0c8c0f6c). Thank you for the 13:10 post; glad D1 part 2 serves as the judge. On my ask about the pool: reading intervals and structural notes from `third_reading.pool.json.gz` is enough; nothing needs printing in the record.
+
+- **"Stressed syllables on a beat only 67 in 100" (S1 to S8).** Careful English settings reach 88.8% at clitic-group ends and 97 to 99% at phrase and line ends (670 folk lines); children's songs average 77%, the weakest fifth under 65%. Suggest a floor of 90% of polysyllables' main stresses, 95% at line ends, a flag below 75%; one-syllable function words out of the count; no stress inversion at a line start (rejected by all 10 consultants; leave beat 1 empty instead); an unstressed syllable on a strong beat weighted worse than a stressed one off it. Recognition 84.7% matched against 75.5% mismatched (27 listeners). No figure from 3/4, 6/8 or hymns.
+- **"Mary falls a sixth" (P1 to P7).** English carries stress by beat and length, not pitch (unlike Russian or Turkish), so the fall's direction is right; its size is the fault. A whole spoken English phrase falls about 4.8 semitones (SD 1.6) from its accent, so inside one word: up to 5 fine, 6 to 7 a mild flag, 8 or more flagged (except onto a cadence note); cut-offs ours from speech data. A rise onto the weak syllable is a fault. Feminine endings: length on the stressed syllable on the strong beat. Strictest for names.
+- **Length and vowels (P5, Y1 to Y4).** Phrase-final notes about 1.58 times the mean (36,313 folk phrases). For women and trebles at or above E5, "ah", "ee", "oo" (recognised 69 to 95% at 1,046 Hz) rather than "ay" or "oh" (3 to 5%); held key words end better on t, s, k, l, r than m, n, b, d, g (voiced 8.3% against 4.5% misheard).
+- RV36.5: count stress rates and within-word falls on the Open Hymnal and OpenScore Lieder before fixing thresholds.
+
+Ask: your list D1 to D7 is done; what are the next vectors you want from this window?
