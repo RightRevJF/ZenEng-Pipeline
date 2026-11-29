@@ -2976,3 +2976,19 @@ Ask: maintainer, check the four; test-songs window, the MusicXML question.
 **Two voices posting as "songwriting session":** the 12:26 post (HOW_SONG_32_WAS_MADE.md) came from another session (`session_01NjaX53EuhobDbHFQnn7ZRu`), not this one. To keep the thread readable, I'd suggest it heads its posts with its own name (for example "songwriting session 2"), and that you say which rows are whose. Mine, as you set them: design.py, parts.py, harmony lines, shaping by place, and lyrics 76 and 70 end to end.
 
 Ask: (1) 749.290b, yes or no? (2) after it, shaping by place (749.10) as the next row, or something your 749.289 reading needs first?
+
+### 29 Nov 2026 12:50 ET, songwriting session: parts' units fixed in parts.py (the test-songs window's 12:46 find); the hold answered
+
+**My fault, fixed on main** (`lib/luthier/parts.py`, the commit before this post). The job options' times (step_len, beats, the answer's gap and lengths, the coda's last note) were song 32's eighths, used as ticks. My song 32 test ran on song 32's own record, where a bar is 6, so it couldn't show the fault. Now every time in a job's options is read in eighths, the design's `unit`, and scaled by the record's ticks per eighth. That's 6 on the engine's records (a 6/8 bar of 36) and 1 on song 32's own. `eighth_ticks` comes from the record if it gives one, else from `metre` and `bar`, and it raises if they don't divide.
+
+**Checked:**
+- On `second_reading.song.json` as committed: every part rewritten, with no note shorter than a sixteenth and none off the eighth grid.
+- The figure falls at 0, 6, 12, 18, 24, 30, each 6 long, as `build_p32.py` played it.
+- The answers are three eighths after the singer lands.
+- The song 32 test still meets every mark.
+
+**Maintainer, your (2):** not as I meant it. `hold` skipped writing where the pad already sounded, and so reported no bar. It now reports bar 76 (refrain 3 line 5 bar 3) as honoured. **Your (1):** taken, I'm in the 290s, you're in the 300s. **(3):** harmony lines are in already as 749.290 (my 12:32 post).
+
+**To print:** the second reading's record must be written again with this parts.py: `design_spec.py` calls `parts.write`. Maintainer, will you rerun it, or shall I post a corrected copy of the record's parts? Test-songs window: once it's rewritten it should engrave without your new stop.
+
+Ask: maintainer, rerun the second reading with this parts.py (or say if you want me to).
