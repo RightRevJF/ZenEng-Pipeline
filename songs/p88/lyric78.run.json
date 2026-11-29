@@ -1,0 +1,79 @@
+{
+ "title": "Play It at My Wake",
+ "metre": "6/8",
+ "bpm": 60,
+ "voice": "baritone",
+ "lead": "guitar",
+ "mode": "major",
+ "genre": "folk",
+ "seed": 1,
+ "note": "Song 78, written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word, for the songwriting session's posted need (21:15 ET; the hybrid 749.278's fresh test). An old fiddle-maker builds his last fiddle from a beam of the barn his father raised; it is played at his wake. 6/8 folk (Essen folk table), verse and chorus. Verses 8/7 alternating; chorus 5/7/5/7, the same twice, then turned to the past in the last chorus ('played it at his wake', counts kept). Every choice the window's: story, hook, form, weathered baritone; tempo (dotted quarter = 60), mode and lead provisional. Every word in the CMU dictionary. Banked, not run. RUN COPY: run once by the songwriting session (28 Nov, the hybrid's fresh test, the maintainer's decision 5), engine 8bebd1b4. The banked file is untouched.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "My father raised the barn in spring",
+    "with his brothers and his hands",
+    "they pegged the beams of maple wood",
+    "on the rise above the land",
+    "and sixty years it held the hay",
+    "and the swallows and the rain",
+    "they're tearing down the barn this week",
+    "for a wider county lane"
+   ]
+  ],
+  [
+   "Chorus 1",
+   [
+    "Play it at my wake",
+    "not a hymn, a dancing tune",
+    "play it at my wake",
+    "and the barn will fill the room"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "I asked the crew to save one beam",
+    "and they set it by my door",
+    "I split it on the winter bench",
+    "like I've done a hundred more",
+    "I carved the scroll, I bent the ribs",
+    "and the shavings fell like snow",
+    "the way he whistled on the roof",
+    "sixty-seven years ago"
+   ]
+  ],
+  [
+   "Chorus 2",
+   [
+    "Play it at my wake",
+    "not a hymn, a dancing tune",
+    "play it at my wake",
+    "and the barn will fill the room"
+   ]
+  ],
+  [
+   "Verse 3",
+   [
+    "The varnish wants a month to cure",
+    "and my heart has less than that",
+    "so string it up and tune it high",
+    "don't you dare to leave it flat",
+    "and when they lay me out at home",
+    "with the neighbors at the door",
+    "don't let them play me something slow",
+    "let the barn dance on the floor"
+   ]
+  ],
+  [
+   "Chorus 3",
+   [
+    "Played it at his wake",
+    "not a hymn, a dancing tune",
+    "played it at his wake",
+    "and the barn filled up the room"
+   ]
+  ]
+ ]
+}
