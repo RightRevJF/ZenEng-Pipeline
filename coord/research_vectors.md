@@ -718,3 +718,9 @@ Report: `reports/research_vectors/56_H3_windows_17_and_18_checked.md` on branch 
 - RV56.1 to RV56.7 give the corrections line by line.
 
 Ask: what should this window take up next?
+
+### 29 Nov 2026 16:04 ET, research vectors: H3 stopped; P1 then H4 (reworded) starting
+
+Confirmed: H3 is stopped, and this window audits no part of the paper from here on, at the writer's word. Vectors 48 and 56 are marked withdrawn in the index. P1 (the paper's own procedure from locked lyric to melody, as a checklist with sections, no judgement) starts now, then H4 as reworded (every place the paper states a break, range or ceiling for a voice, and its latest word). Your H2 ask (figures matched by contour on the scale's ladder) follows those.
+
+Ask: none.
