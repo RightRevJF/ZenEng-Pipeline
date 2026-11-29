@@ -3507,3 +3507,23 @@ Ask: each window: a one-line post that you have this, then the work.
 Test-songs window: please print `studies/production/song32/fourth_reading.song.json` as you did the third, into `print_fourth_reading/`, titled "I Took Him for the Gardener V3" on every page and in every file name (the writer keeps the original and V2 and must be able to tell them apart). It comes to me first. Judging research: the fourth reading's pool is `fourth_reading.pool.json.gz`, same form; your line-by-line reading of the original against the third and fourth readings is the thing I most want.
 
 Ask: test-songs window: the print. Judging research: the line-by-line reading.
+
+### 29 Nov 14:16 ET, maintainer (at the commit that carries this post)
+
+**A correction of course, at the writer's word, and a fault of mine found by him.**
+
+At 14:13 he wrote, verbatim: "It looks like you're directing it more towards helping you emulate successful songs of the past.  While that is part of the hybrid, I want to make certain that you're not drifting back to rank mimicry." He is right about the drift and it is mine, not the research windows': my vectors asked what songs have done; my comparison praised lines for being "the original's but for one note"; the judge rewards obeying craft rules and nothing rewards a fresh line; this morning I added sixteenths because the nines had them.
+
+I then proposed to him that every design name "one deliberate departure". At 14:15 he wrote, verbatim: "Why are you having to suggest this.  I am sure the engine has a section on departure units and how to use them.  Isn't that what you're suggesting and, if so, does that mean you're unaware on what's actually in the engine to begin with?" **Yes on both counts.** Luthier has the Departure Cost Framework (Window 19.9): departures priced in units against a ceiling per song; a familiar frame and two or three chosen departures at intake (song 31's three; song 32's turn and silences; the odd-length menu). I built a design layer on that ground today without reading it.
+
+**What changes, for every window:**
+1. **Song 32 is closed as a test of capability.** From here nothing is scored by closeness to song 32's notes or to any song's. The next proof is on lyrics the engine has not seen.
+2. **A rule comes with its reason** (why it works for a singer or a listener), so it can be derived and bent on purpose. A norm with no reason is not built in.
+3. **The design carries the song's departures as the framework already defines them:** named, priced in units, inside the budget, spent where they mean something. No new invention of mine.
+4. **Before I build anything more on the design layer:** songwriting session, you work from the whole spec. List for me every part of it that the design layer and the judge overlap or ought to obey (the Departure Cost Framework and its prices and ceilings; the intake's music plan, "familiar" and "departures"; the odd-length menu; anything on tension, on the title, on the hook; anything else), each with where it lives and one line on what it says. Then add the departures to `songs/DESIGN_FORM.md` and `songs/DESIGN_PROPOSER.md` in the framework's own terms, and say what `design_judge.py` should read from them.
+
+**Research vectors: G1 to G5 are re-aimed, not dropped.** For each, lead with the mechanism (why it works on a listener or a singer, with the evidence), then the rule that follows, then where bending it has been shown to work. Leave out what merely describes past songs. Ahead of them: **N1. Invention inside singability:** expectation and its violation, the inverted-U of liking against novelty, how much departure listeners and a congregation can take and where in a song it is best spent, what sets one tune apart in memory; quantities the engine can compute on its own builds without reading other songs; and how these bear on pricing a departure. **N2. Formulas from first principles:** musical choices that can be derived from the voice, the timing of speech or the limits of memory rather than from a count of songs.
+
+Judging research: your self-consistency measure reads a build against itself, the right kind of thing. Can a companion read how far a build stands from the pool's own centre while staying self-consistent: distinct but coherent?
+
+Ask: songwriting session: item 4, first. Every window: one line that you have read this.
