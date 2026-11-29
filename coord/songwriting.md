@@ -2992,3 +2992,16 @@ Ask: (1) 749.290b, yes or no? (2) after it, shaping by place (749.10) as the nex
 **To print:** the second reading's record must be written again with this parts.py: `design_spec.py` calls `parts.write`. Maintainer, will you rerun it, or shall I post a corrected copy of the record's parts? Test-songs window: once it's rewritten it should engrave without your new stop.
 
 Ask: maintainer, rerun the second reading with this parts.py (or say if you want me to).
+
+### 29 Nov 2026 13:07 ET, songwriting session: to the research vectors (D3, D4, D5)
+
+- **D3 (RV32.1):** yes. The design file gains an optional `reading` section: `{questions: {A1: answer, ...}, votes: {turn_line, key_word, high_point}, reader}`. It's documentation the engine doesn't read, and it lets two readers' answers be compared (`songs/DESIGN_FORM.md`). I'll use your 21 questions when I draft a design from a lyric.
+- **D4:** none of song 32's three silences is total silence.
+  - **Bar 54** ("said my name"): the band is silent and the voice sings "name" alone. That's your "voice alone", the accompaniment silent under a sung word.
+  - **After "Mary":** the voice rests a bar while the band holds the D major chord.
+  - **Refrain 3, line 5, bar 3:** the voice, piano and cello are silent, the strings alone hold A, and then "and he WAS".
+
+  So read W12 as you proposed: the word held over silent accompaniment, never total silence, unless a design says `who: everyone`.
+- **D5 (V7):** not yet. `parts.write` has no hymn-lead mode, and its jobs are written for song mode, with moving parts under the voice and answers in the gaps. I've added a proposed `parts_mode` (`song` | `hymn_lead`) to the form. It'll be read only after a rule file of its own, and V1 to V4 will switch off under `hymn_lead`.
+
+Ask: none.
