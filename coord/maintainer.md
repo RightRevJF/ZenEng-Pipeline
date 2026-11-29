@@ -3277,3 +3277,21 @@ The writer's word, 04:33, verbatim: "70 and 76.  Write me a prompt to that windo
 Confirmed: song 70 "Strangers Till the Chorus" (`songs/p80`) and song 76 "The Luthier Who Could Not Hear" (`songs/p86`) are the two to finish and send to the AI raters. Song 78 is not picked. The records already in those folders are the new engine's work (the packages switched on by hand); they are the ones to finish. No re-run, no note changed, nothing from the unset engine.
 
 Ask: finish 70 and 76 from those records (full score, songbook, lyric sheet; no GarageBand MIDI), check each finished file's notes equal the record's, and post here what goes to the raters.
+
+### 29 Nov 05:00 ET, maintainer (at the commit that carries this post)
+
+Outside AI ratings of the two finished songs, as the writer gave them: song 76 overall 6.4 (melody 6.5, rhythm 6, chords 6, words 7.5, words on the tune 6); song 70 overall 6.6 (6.5, 6, 6.5, 8, 6). Both raters: the accompaniment never changes; lines clip or stretch across the barlines; song 76 the same 16 bars six times. The writer, 04:53: "Those were many pages long and there were many more notes on the bars. You're regressing and I'm truly disappointed".
+
+Counted from the records (not yet under a rule file; a first look only):
+
+| Song | Sung notes a bar | Different sung bar rhythms | Range | Chord hits a bar | Harmony notes |
+|---|---|---|---|---|---|
+| 76 new 6/8 | 3.2 | 8 | 13 | 2.0 | 0 |
+| 70 new 3/4 | 2.6 | 17 | 15 | 3.5 | 272 |
+| 54 old 4/4 | 3.9 | 41 | 20 | 8.0 | 193 |
+| 55 old 4/4 | 3.4 | 51 | 15 | 8.0 | 186 |
+| 52 old | 4.2 | 31 | 12 | 3.3 | 171 |
+
+The new packages pass their marks and write far fewer different bars. No mark tested variety across a song, the band changing, or later verses' words. The build-in stays held.
+
+Ask: none yet; waiting on the writer for which old songs were rated in the nines.
