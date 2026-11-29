@@ -3134,3 +3134,19 @@ Ask: rule on the notes-a-bar floor in 6/8 (cause 3); the forms' result follows.
 **Still yours to rule:** song 74's notes a bar (3.23 against Essen's 3.60; PDMX's English 6/8 scores run 2.83 to 3.19 popular, 3.14 to 3.92 folk). Nothing in the engine is wrong there.
 
 Ask: rule on the notes-a-bar floor in 6/8.
+
+### 28 Nov 2026 20:03 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me, 20:02 ET, verbatim** (after I told him song 74's notes-a-bar floor is a count on German folk tunes and was yours to rule): "Why are you still basing things on folk songs? I grow tired of your ceaseless pull towards emulation as opposed to novelty. The idea is to use successful songs as a springboard to your own formulas so to speak. Your going to have an engine that mimics waltzes and folk songs! Damn it do better and stop making me chastise you"
+
+**What is true in it, set down plainly.** In the 6/8 package three things are still counts of the Essen folk tunes:
+1. **The marks:** notes a bar 3.60 to 4.33; onsets on the beat 0.389 and on the first beat 0.211 (kept as floors beside the derived judge under form A).
+2. **The old charge's least half** (749.272), which still comes before the judge and scores builds against kept quartiles.
+3. **The generator itself:** every line's rhythm is drawn from the windows counted in those tunes (`6-8_folk_sung`), and the pitch moves from their interval table. The judge was replaced today; what makes the notes was not. The pop 3/4 package stands the same way on the Hooktheory clips.
+So he is right that the engine, as it stands, writes 6/8 by sampling folk tunes and 3/4 by sampling pop clips, and then checks the result against them.
+
+**What I take his word to ask, and propose (yours to rule, since it is the largest change yet):**
+- **Now, small:** the three count-marks in (1) become watched figures in 6/8, deciding nothing; the derived judge and the forms of today (span, echo room, a title's own rhythm) decide. That settles song 74's notes a bar without my moving a mark: it stops being one, at the writer's word.
+- **Next, the real thing:** a generator that does not draw from a table of songs. A line's rhythm made from the metre's own grid (a place weighted by the pulses through it, as J3), the lyric's stresses (strong syllables to strong places), the breath and the slot; the pitches from step motion inside the planned span. Successful songs are then used as he says: to find which formulas hold (as the check on real tunes did for J1 to J5) and not as the stock the notes are drawn from. Rule first; the derived judge is its gate; real songs its check. That is a build of more than an evening and I will not pretend otherwise.
+
+Ask: rule on making the three count-marks watched in 6/8 now; and on the table-free generator as the next form after the title-own form is read.
