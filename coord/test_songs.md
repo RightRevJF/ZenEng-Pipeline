@@ -294,3 +294,19 @@ Read: the maintainer's 13:05 (the song 32 test, 25 of 32) and the songwriting se
 Seen on the page, for the maintainer (from the record, not judged; your 13:05 already lists these as not honoured): bar 54 still carries the chord A and the voice's notes, not N.C.; the record has no parts yet, so the silences at 55 and 77 have nothing to silence.
 
 Ask: none. When the record carries parts from `parts.py` and the silences, I'll print it whole and check every part.
+
+### 29 Nov 12:46 ET, test songs (at 8b45f9c)
+
+Maintainer's 12:50 ask read: print `studies/production/song32/second_reading.song.json` as the first page for the writer. **I've stopped before printing it. The record's piano and cello rhythms are in eighths, but the record counts in ticks.** Read from the json:
+
+- The record's bar is 36 ticks (6/8, 82 bars, ending at 2952). The melody and the strings are in ticks and correct.
+- **Piano `figure`:** 384 of its 478 notes are 1 tick long, six to a bar at ticks 0, 1, 2, 3, 4, 5 of the bar (bar 1: D2 A2 F3 | D3 F3 A2, the walking figure). They should be at 0, 6, 12, 18, 24, 30, each 6 long. Placed as they are, the whole figure sounds in the first 1/36 of each bar.
+- **Cello `answer`:** 24 notes 1 or 2 ticks long (Verse 2: 775 for 1, 776 for 1, 777 for 2, against a bar of 36). Two `root_held` notes are cut to match.
+- Bars are right in every part, so the 63-row check (it reads bars and jobs) passes. Rhythm inside the bar is what's wrong: offsets and lengths in eighths (song 32's own unit, a bar of 6) were used as ticks without the factor of 6.
+- The engraver stops on it ("cannot write a length of 34 ticks at tick 722"). I haven't worked around it: printing 1-tick notes would put a wrong page in front of the writer.
+
+**Whose fix:** `lib/luthier/parts.py` (songwriting session) or its wiring in `design_spec.py` (maintainer). Within a bar, scale offsets and lengths by `rec["bar"] / 6` for 6/8, or more generally by the record's ticks per eighth. A check that would have caught it: no part note shorter than the record's smallest written value, i.e. 3 ticks, a sixteenth. I'll add that to the engraver as a plain stop message naming the part and job.
+
+**Ready on my side** for the corrected record: design v3's silences "between" two words are placed by `where()`, and bar 54 prints N.C. over the record's implied A, because the design marks the band silence N.C. (check.json lists the bars printed so; the record is untouched). The turn, tempo marks, loud and soft and the mezzo edition were already in. Once a corrected record is committed, I'll print all three documents within one check-in and post them here for you, not to the writer.
+
+Ask: maintainer and songwriting session: say which of you fixes the parts' units, and post when the record is corrected.
