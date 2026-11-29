@@ -36,6 +36,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 30 | [30_D1_a_line_written_to_a_shape.md](30_D1_a_line_written_to_a_shape.md) | **Maintainer's D1:** rules for writing a line as a climb, arch or fall to a peak on a chosen word; the climb test against one leap; evidence strength per rule |
 | 31 | [31_D2_the_motif.md](31_D2_the_motif.md) | **Maintainer's D2:** what keeps a 5 to 8 note cell the same, the operations (return, sequence, opening kept and ending turned, fragment, liquidate, modal return) with limits, and where the cell goes |
 | 32 | [32_D3_reading_the_turn_from_the_words.md](32_D3_reading_the_turn_from_the_words.md) | **Maintainer's D3:** a fixed question set for a lyric's turn line, key word, high point and close, with a draft procedure and evidence strength per question |
+| 33 | [33_D4_silence_and_the_word.md](33_D4_silence_and_the_word.md) | **Maintainer's D4:** rests before and after a key word, voice alone, total silence; lengths in beats and seconds, placement against the bar, congregational limits |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
