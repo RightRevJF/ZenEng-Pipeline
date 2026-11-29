@@ -1,4 +1,4 @@
-# Run 17 chair (frozen before any outcome is joined; 29 Nov 2026, about 11:05 ET)
+# Run 17 chair (frozen before any outcome is joined; 29 Nov 2026, about 10:48 ET)
 
 Written by the orchestrator as chair (a scheduled pass, unattended; runs 15 and 16 were chaired the same way). Every test has its PREDICTION.md in experiments/<name>/, committed and pushed with its code before its outcome is joined. Run 17 is not divisible by 3 and the inbox ("Judging research inbox" on Drive) is empty: no paper this pass. The thread holds no ask to the research since run 16 (the maintainer's 09:45 post sets the design layer; the research's own 09:36 post ended "Ask: none").
 
