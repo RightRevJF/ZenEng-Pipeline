@@ -15,3 +15,17 @@
 2. The pick is inside the steps, leaps and gap-fill bands.
 3. Every design row honoured (63 of 63); unset byte for byte.
 4. A reading: the pick beside the tenth, the third and the original's own lines, said plainly.
+
+## First runs, and 749.306b before its code
+Eleventh reading (1,000 builds): mark 1 **missed** (18 builds pass the composite's gates, because the old leap and tritone death drops 941 of the stock draw's 1,000); mark 2 met (steps 0.396, leaps 0.166, gap-fill 0.593; composite 0.850, beta 1.09); mark 3 met for the rows (63 of 63). Twelfth reading (4,000 builds, same form): 205 pass, 32 inside three bands; pick 0.855; steps 0.415, leaps 0.115, gap-fill 0.476; 63 of 63.
+
+My reading: both are the best the design route has written, and both still carry faults the original's own maker removed by hand and then wrote down as rules. Verse 3 line 2 of the twelfth is D D E D D E; verse 1 line 4 of the eleventh is G A A G G A A.
+
+**749.306b: the rest of the original's `evaluate` and the two rules its maker drew from the hand edits** (`HOW_SONG_32_WAS_MADE.md` section 3; `melody_p32.py` lines 668 to 700; `finalize_p32.py`). Each is a death, on lines the design has not written:
+1. the line's peak on an unstressed syllable (`floor:reduced_peak`);
+2. a line whose pitches stay within a tone (edit 1, rule c, the stricter reading);
+3. in a refrain under a designed title, no walked line reaching within a step (2 semitones) of the title's top (edit 1, rule a);
+4. the refrain's second line ending on the tonic ("the line before the refrain's midpoint stays open");
+5. more than three lines whose last stressed syllable is off the beat (`final-stress-offbeat`).
+The pick stays the top of the composite inside the most bands.
+Marks (4,000 builds): at least 10 builds pass everything; the pick inside the three bands; 63 of 63; unset byte for byte; my reading.
