@@ -26,6 +26,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 20 | [20_learned_progressions_and_melody_memory.md](20_learned_progressions_and_melody_memory.md) | How listeners learn chord grammar, surprise with uncertainty, stock progressions and schemata counts, contour and interval memory |
 | 21 | [21_emotion_from_the_notes.md](21_emotion_from_the_notes.md) | Emotion from written cues (arousal, mode, tender vs sad, peace, bittersweet), what holds across cultures, the emotions of worship |
 | 22 | [22_tune_and_text_pairing.md](22_tune_and_text_pairing.md) | Hymn metres and tunes that carry many texts, measured text-setting fit across stanzas, mood fit, contrafacta and ci tune patterns as outcomes |
+| 23 | [23_judging_generated_music.md](23_judging_generated_music.md) | How generative-music research judges output: notes-level metrics and their limits, where generated songs fall short, frameworks and listening-test pitfalls |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
