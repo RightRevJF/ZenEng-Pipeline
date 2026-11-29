@@ -32,3 +32,8 @@
 
 ## The one thing I need from you
 **Shall I build pop 3/4 and 6/8 folk into the engine now, as they passed?** The formula dial would stay off by default until it passes an unseen lyric of its own.
+
+## Added at 03:55 ET
+- **The hybrid passed its own unseen test before the night was out.** The test-songs window wrote two fresh 6/8 lyrics at your 20:12 word; the songwriting session ran each once at 21:32 with half the lines made by formula: song 78 (with a chorus) and song 79 (without) both passed.
+- So 6/8 has four fresh passes: two on the song stock (76, 77) and two on the half-formula hybrid (78, 79).
+- The one thing I need from you is unchanged, with one addition: whether the engine's 6/8 default should be the hybrid (the dial at a half), now that it has passed unseen.
