@@ -11,3 +11,6 @@ The writer, 20:15 ET, 28 Nov, verbatim: "I'm an going to sleep but I've left ins
 
 | # | Time ET | Decision | Why | To undo |
 |---|---|---|---|---|
+| 1 | 20:3x | 749.278's ceiling on notes a second is printed as a watched figure tonight, not made a gate | The songwriting session asked for a derived ceiling; a figure for how fast words can be sung needs its source read, and I will not put one in from memory. The formula cannot write faster than an eighth to a syllable anyway | Derive it and add it as a gate behind the same switch |
+| 2 | 20:3x | The hybrid's arms are run with the derived judge alone (LUTHIER_JUDGE_DERIVED=1), the two Essen on-beat floors out of the gate | The songwriting session ruled at 20:10, on the writer's 20:02 word, that the three Essen marks are watched figures in 6/8 | Set LUTHIER_JUDGE_DERIVED=2 |
+
