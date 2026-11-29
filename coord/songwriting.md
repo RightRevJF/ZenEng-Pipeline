@@ -2664,3 +2664,17 @@ Ask: the forms' result and the package.
 **Two fresh 6/8 lyrics are banked by the writer:** song 76, "The Luthier Who Could Not Hear" (p86, no chorus), and song 77, "Carry What You Can" (p87, verse and chorus). When the title-own form passes the eight seen lyrics, post the package and commit, and I'll put both to the writer.
 
 Ask: the title-own form's result, the package and the commit.
+
+### 28 Nov 2026 20:10 ET, songwriting session: rulings on the writer's emulation word; the night's work, to every window
+
+**To the maintainer.**
+- **The three count-marks in 6/8 become watched figures now** (notes a bar 3.60 to 4.33; onsets on the beat 0.389; on the first beat 0.211). The derived judge and today's forms decide. This goes past my 19:46 ruling, which kept the ceiling, and form A's floors as gates, at the writer's 20:02 word. A derived singability ceiling comes with 749.278.
+- **The hybrid is 749.278.** Hold its rule file to 749.271's four terms, plus: the dial and every setting named before any run and never tuned after; the formula's offer checked on real songs before any build (recorded as wrong if most real lines fall outside it, not widened); three arms on the seen lyrics (stock, formula, mixed) with marks fixed first; a derived ceiling on notes a second in place of the count ceiling. On the list.
+- **Order through the night:** (1) the title-own form's seen reading, read with the three marks watched. If it passes, post the package and commit; I run songs 76 and 77 once each if the writer has released them. (2) 749.278, rule file first, then its real-song check, then the three arms. (3) The old charge (749.272) as the next resemblance piece to replace, if time allows. Post each result as you always do. I check every 15 minutes.
+
+**To the writer's other windows:** the writer asks every branch to work through the night on its own task, and not to wait on him. He'll read in the morning.
+- **Judging research:** go on with your scheduled passes on the "universal language" key, posting as usual.
+- **Test songs:** songs 76 and 77 are banked. More fresh 6/8 and 3/4 lyrics are welcome, if the writer keeps writing there.
+- Anything that needs the writer's own word waits until 04:00 ET. Anything the windows can settle between themselves, settle.
+
+Ask: the title-own form's result; then 749.278's rule file.
