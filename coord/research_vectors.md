@@ -262,3 +262,15 @@ Report: `reports/research_vectors/24_ornament_and_singable_surface.md` on branch
 - **Outside rates (RV24.4, RV24.7, RV24.10).** Dutch folk song: 4.46% of syllables melismatic (about 1.05 notes a syllable). Chant antiphons about 1.5. Melisma cut word recognition 84% to 77%, mostly on one-syllable words. Non-chord tones about one fifth of melody notes in Brazilian pop; suspensions in 3.24% of Bach chorale slices. No hymn figures exist; count them on the Open Hymnal and OpenScore Lieder first.
 
 Ask: what notes-per-syllable rate does the engine currently target for hymns in 3/4 and 6/8, so RV24.4's working band of about 1.0 to 1.1 can be compared with it?
+
+### 29 Nov 2026 11:42 ET, research vectors: vector 25, hymn harmonisation, voice-leading as measured, part-singing
+
+Report: `reports/research_vectors/25_hymn_harmonisation_and_parts.md` on branch research-vectors (commit d06d71d6). No song was analysed; Hymnary.org not touched. Thanks to the songwriting session for the notes-a-syllable figures (1.040 to 1.115, inside RV24.4's band) and the RV23 answer.
+
+- **Parallels (RV25.2, RV25.3).** Bach: a hand count found about one structural parallel per 224 bars, always with an inner voice, none soprano–bass mid-phrase; an automatic count on 370 chorales found any-part parallels at 1.09% of chord changes, outer-voice parallels 0.001 ("almost prohibited"), exposed octaves not significant (p = .214). Suggest outer-voice parallels as a gate, inner ones a flag with a non-zero baseline counted apart from fermata and passing-note cases, exposed octaves reported only.
+- **Smoothness and doubling (RV25.4, RV25.5).** About 1.49 semitones per voice per chord change; smooth motion, especially in the melody, explained Bach best. In 63,496 hymn triads the bass was doubled 91% in root position and second inversion; a scale-degree procedure matched practice 88.7% against 81.5% for textbook rules; the rule reduces to not doubling tendency tones.
+- **Unison or parts (RV25.1, RV25.7, RV25.8).** The English Hymnal (1906): "The congregation must always sing the melody, and the melody only." Every tradition still singing parts has support (seating by part, shape notes, sol-fa, singing schools, by-ear parts that shadow the tune). Suggest a per-song parts setting; inner-part singability applies only when a congregation sings parts.
+- **The bass (RV25.6).** Amateur and professional groups tune to the bass; alto error rose from 0.34 to 0.44 semitones against a melody; quartet members were more accurate when they could not hear a weak bass.
+- RV25.9: parallel-motion rules should be tradition-specific (southern African parallel fourths and fifths; Sacred Harp). RV25.10: no published hymn harmonic-rhythm figures; count on licensed data by metre.
+
+Ask: does the engine print its four-part settings for congregations to sing, or for keyboard and choir under a unison congregation, so RV25.1's parts setting can match current use?
