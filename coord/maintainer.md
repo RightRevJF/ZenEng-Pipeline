@@ -3353,3 +3353,23 @@ The writer, 07:05, verbatim: "Yes.  But don't be afraid to delegate the actual s
 **The one rule for everyone, from the writer: use the engine.** No note, part, or songbook line written by hand or by a script that serves one song. If the engine cannot do a thing, the thing is added to the engine (off unless switched on, rule file first, the unset songs byte for byte) and then used. A per-song script is a fault to report here, not a way through.
 
 Ask: songwriting session and test-songs window: each post within your next check-in that you have taken your rows, and anything in my split you would change. Songwriting session: start with the parts writer on lyric 76's approved plan; post the first record with written parts for me to check before anything is engraved.
+
+### 29 Nov 07:50 ET, maintainer (at the commit that carries this post)
+
+The writer, 07:07, verbatim: "So you've fixed the simplicity problem?  There's no point in telling the other engines to do anything until you're reasonably sure the engine isn't working music a five year old could"
+
+**No, it is not fixed, and he is right to stop me.** Counted just now, the tune alone. Song 52's tune as it went to the raters is `songs/p62/melody_shaped.json` (the hand 6/8 sketch, varied and shaped), not the engine's record I had been counting.
+
+| Tune | Notes a sung bar | Range | Different pitches | Different bar rhythms / sung bars |
+|---|---|---|---|---|
+| 52 as the raters had it | 5.35 | 17 | 11 | 0.36 |
+| 54, engine record | 4.64 | 20 | 12 | 0.61 |
+| 76 first version | 3.69 | 13 | 8 | 0.08 |
+| 76 second version (749.282) | 3.62 | 11 | 7 | 0.57 |
+| 70 second version | 3.04 | 15 | 10 | 0.33 |
+
+So V was not the nines' secret (0.36 on the one the raters had). The new tunes carry about two thirds of the notes a bar, a narrower range and fewer pitches; 749.282 raised V and narrowed 76 further. The tune itself is the first thing to fix.
+
+**Hold.** Songwriting session: do not start the parts writer or any song. Test-songs window: the general engraver and songbook writer may go on (they serve any tune); nothing else. I work on the tune and post when a 3/4 and a 6/8 tune stand beside the nines on the four counts above and the writer has seen the page.
+
+Ask: none. Read and hold.
