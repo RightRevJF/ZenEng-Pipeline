@@ -257,6 +257,9 @@ def plan(L):
     reg = {"Verse": [T0 + vc, T0 + vf, T0 + vt], "Chorus": [T0 + vc + lift, T0 + max(-3, min(lift, max(0, lift - 1))), T0 + vt + lift], "Bridge": [T0 + R_["bridge"]["centre"][1], T0 + R_["bridge"]["floor"][1], T0 + R_["bridge"]["top"][1]]}
     vary = [name for name, lines in L["sections"] if lines and all(how.get(f"{name}:{i}", ["fresh"])[0] == "copy" for i in range(len(lines)))]      # 839: only a section that would return note for note
     reg = {k: [int(round(x)) for x in v] for k, v in reg.items()}; span_note_ = None
+    if SHAPE_:      # 749.284b: the verse's top the octave over its floor; no other top under it; all inside the voice
+        cap_ = reg["Verse"][1] + (V[1] - V[0]); reg["Verse"][2] = min(cap_, reg["Verse"][1] + 12)
+        for k_ in ("Chorus", "Bridge"): reg[k_][2] = min(cap_, max(reg[k_][2], reg["Verse"][2]))
     if os.environ.get("LUTHIER_SPAN_OCTAVE", "0") == "1" and metre == "6/8":                     # trial (song 73's miss), off: the planned span (the union of the registers of the kinds the lyric sings) is at least the octave on the tonic; no table read
         kinds_s_ = [k_ for k_ in ("Verse", "Chorus", "Bridge") if any(kk_ == k_ for _, kk_, _ in sung)] or ["Verse"]; lo_s_ = min(reg[k_][1] for k_ in kinds_s_); hi_s_ = max(reg[k_][2] for k_ in kinds_s_); want_s_ = min(12, V[1] - V[0])
         if hi_s_ - lo_s_ < want_s_:
@@ -401,10 +404,11 @@ def plan(L):
             if b_ is None: continue
             k_ = seen_.get(b_, 0); seen_[b_] = k_ + 1
             ps_[nm_] = (min(4, k_) if k_ < nv_ - 1 or nv_ < 3 else 1) if (only_ and b_ == "Verse") else min(2, k_)
-            if ps_[nm_]: spec["registers"][nm_] = [x_ + ps_[nm_] for x_ in spec["registers"][kd_]]
+            if ps_[nm_]: spec["registers"][nm_] = [x_ + ps_[nm_] for x_ in spec["registers"][kd_]]; spec["registers"][nm_][2] = min(spec["registers"][nm_][2], spec["registers"]["Verse"][1] + (V[1] - V[0]))
         spec["place_shift"] = ps_
     if os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8": spec["pickup_beat"] = 18      # trial (song 74), off: a line may begin up to one beat (three eighths) before its bar line
     if os.environ.get("LUTHIER_TITLE_OWN", "0") == "1" and metre != "4/4": spec["title_own"] = True      # trial (songs 74/75), off: a title line's rhythm is made for the title
+    if os.environ.get("LUTHIER_LEAN", "0") == "1" and metre != "4/4": spec["lean"] = True      # trial (749.285), off: a small word leans into the beat
     if float(os.environ.get("LUTHIER_AGAIN_OWN", "0") or 0) > 0 and metre != "4/4": spec["again_own"] = float(os.environ["LUTHIER_AGAIN_OWN"])      # trial (749.282), off: a line sung again takes a rhythm placed for its own words
     if float(os.environ.get("LUTHIER_FORMULA_SHARE", "0") or 0) > 0 and metre != "4/4": spec["formula_share"] = float(os.environ["LUTHIER_FORMULA_SHARE"])      # trial (749.278), off: the share of lines drawn fresh whose rhythm is made by formula
     if os.environ.get("LUTHIER_ECHO_ROOM", "0") == "1" and metre != "4/4": spec["echo_room"] = True      # trial (song 73, form b), off

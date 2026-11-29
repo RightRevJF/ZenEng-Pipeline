@@ -374,7 +374,7 @@ class Engine:
         return 0.6 if self.MV[3] == 1.0 else 0.6 / (0.6 + 0.4 * self.MV[3])
     def again(self, rng, src, src_st0, sy, U, sec, i, tmin, slot):
         """712: the source's onsets and pitches fitted to new syllables; 772: a stressed opening drops its source's pickup."""
-        if self.S.get("again_own") and len(src) == len(sy):      # trial (749.282), off: the source's pitches in order, the onsets placed for this line's own words by the 749.278 formula
+        if self.S.get("again_own") and len(src) == len(sy) and not getattr(self, "_818", False):      # (not for 818's borrow inside a section: there the stock fit stands, so a verse's lines do not share one pitch line)      # trial (749.282), off: the source's pitches in order, the onsets placed for this line's own words by the 749.278 formula
             fo_ = self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, False)
             if fo_:
                 if self.S["metre"] == "6/8": ok3_ = lambda o: sum(1 for t in o if t % self.BAR == 0) >= sum(1 for t in o if t % self.BAR == self.BAR // 2)      # 749.282c: J3's order kept inside the line
@@ -723,6 +723,14 @@ class Engine:
             # trial (749.226): a line of three sung bars holds its last note through the padded bar at the kept table's held-bar share; otherwise the bar rests
             for j, n in enumerate(flat):
                 if (j + 1 == len(flat) or (flat[j + 1]["sec"], flat[j + 1]["line"]) != (n["sec"], n["line"])) and self.SUNGB.get(id(self.LINES[n["sec"]][n["line"]])) == 3 and self.SLOTS[n["sec"]][n["line"]] == 4 and rng.random() < self.S.get("held_bar_share", 0): n["dur"] = max(n["dur"], self.line_start(n["sec"], n["line"]) + 4 * self.BAR - self.BEAT - n["on"])
+        if self.S.get("lean"):                                                              # trial (749.285), off: an unstressed one-syllable word an eighth before a stressed syllable on a beat begins a sixteenth later
+            for j in range(len(flat) - 1):
+                n = flat[j]; nx = flat[j + 1]; same = lambda a_, b_: (a_["sec"], a_["line"]) == (b_["sec"], b_["line"])
+                if n["stress"] or not nx["stress"] or not same(n, nx) or nx["on"] - n["on"] != 6 or (nx["on"] % self.BAR) not in self.BEATS or nx["text"] == n["text"]: continue
+                if j and same(flat[j - 1], n) and flat[j - 1]["text"] == n["text"]: continue
+                if self.HOW.get((n["sec"], n["line"]), ["fresh"])[0] == "design": continue
+                if j and flat[j - 1]["on"] + flat[j - 1]["dur"] >= n["on"] and same(flat[j - 1], n): flat[j - 1]["dur"] = n["on"] + 3 - flat[j - 1]["on"]
+                n["on"] += 3; n["dur"] = 3; self.stats["749.285: a small word leans into the beat"] += 1
         for j in range(len(flat) - 1):
             if flat[j]["on"] + flat[j]["dur"] > flat[j + 1]["on"]: flat[j]["dur"] = flat[j + 1]["on"] - flat[j]["on"]
         if self.S.get("melisma_follow"):                                                    # trial (749.261): each note marked with its place in its line, and a line sung again with the line it sang, for the melisma step

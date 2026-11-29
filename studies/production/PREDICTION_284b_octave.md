@@ -13,3 +13,7 @@ The verse's top is the octave over its floor; the chorus's and the bridge's tops
 3. The sections' means still climb as in `RESULT_284_shape.md` arm R (chorus 1 at least 2 over verse 1 on 70 and 77; 76's verse 5 at least 2 over verse 1).
 4. Sixteenths at least 0.15 on each (749.285's mark 1, read again on this arm).
 5. Unset byte for byte.
+
+## Added before the run (29 Nov, after reading arm R plus 749.285 on lyric 77)
+
+Lyric 77's verse 1 there carries 3 different pitch lines in 8 (unset: 8 of 8). Cause read in the code: 749.282 also took hold of 818's borrow inside a section, so a borrowed line kept its source's pitches whole. Mended in the same run: 749.282 does not apply to 818's borrow; the stock fit stands there. Mark 6: verse 1's different pitch lines at least 6 of 8 on each lyric.
