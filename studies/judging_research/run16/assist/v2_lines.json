@@ -1,0 +1,730 @@
+{
+ "lines": [
+  {
+   "section": "Verse 1",
+   "line": 1,
+   "words": "It was still dark. I brought the spices;",
+   "original": {
+    "n": 9,
+    "i1": 0.7638888888888888,
+    "steps": 0.625,
+    "turns": 0.5,
+    "travel": 0.17647058823529413,
+    "recip": 0.2857142857142857,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     62,
+     64,
+     65,
+     69,
+     67,
+     70,
+     69,
+     65,
+     65
+    ]
+   },
+   "v2": {
+    "n": 9,
+    "i1": 0.3194444444444444,
+    "steps": 0.75,
+    "turns": 0.6,
+    "travel": 0.2,
+    "recip": 0.5,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     67,
+     65,
+     65,
+     62,
+     62
+    ]
+   }
+  },
+  {
+   "section": "Refrain 1",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "original": {
+    "n": 8,
+    "i1": 0.53125,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6923076923076923,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     72,
+     74,
+     74,
+     74
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.5,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6923076923076923,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     70,
+     74,
+     74,
+     74
+    ]
+   }
+  },
+  {
+   "section": "Refrain 1",
+   "line": 4,
+   "words": "just tell me where he's gone.",
+   "original": {
+    "n": 6,
+    "i1": 0.2916666666666667,
+    "steps": 0.6,
+    "turns": 0.3333333333333333,
+    "travel": 0.16666666666666666,
+    "recip": 0.0,
+    "peak_out": 0.0,
+    "leaps": 1,
+    "pitches": [
+     67,
+     69,
+     72,
+     74,
+     69,
+     69
+    ]
+   },
+   "v2": {
+    "n": 6,
+    "i1": 0.2708333333333333,
+    "steps": 0.6,
+    "turns": 1.0,
+    "travel": 0.7777777777777778,
+    "recip": 0.0,
+    "peak_out": NaN,
+    "leaps": 1,
+    "pitches": [
+     62,
+     62,
+     65,
+     65,
+     64,
+     69
+    ]
+   }
+  },
+  {
+   "section": "Verse 2",
+   "line": 1,
+   "words": "I found his linen lying flat,",
+   "original": {
+    "n": 8,
+    "i1": 0.4375,
+    "steps": 0.5714285714285714,
+    "turns": 0.8333333333333334,
+    "travel": 0.0,
+    "recip": 0.7142857142857143,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     67,
+     70,
+     69,
+     65
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.265625,
+    "steps": 0.7142857142857143,
+    "turns": 0.6,
+    "travel": 0.2,
+    "recip": 0.5,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     67,
+     65,
+     65,
+     62
+    ]
+   }
+  },
+  {
+   "section": "Refrain 2",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "original": {
+    "n": 8,
+    "i1": 0.53125,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6923076923076923,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     72,
+     74,
+     74,
+     74
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.5,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6923076923076923,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     70,
+     74,
+     74,
+     74
+    ]
+   }
+  },
+  {
+   "section": "Refrain 2",
+   "line": 4,
+   "words": "just tell me where he's gone.",
+   "original": {
+    "n": 6,
+    "i1": 0.2916666666666667,
+    "steps": 0.6,
+    "turns": 0.3333333333333333,
+    "travel": 0.16666666666666666,
+    "recip": 0.0,
+    "peak_out": 0.0,
+    "leaps": 1,
+    "pitches": [
+     67,
+     69,
+     72,
+     74,
+     69,
+     69
+    ]
+   },
+   "v2": {
+    "n": 6,
+    "i1": 0.2708333333333333,
+    "steps": 0.6,
+    "turns": 1.0,
+    "travel": 0.7777777777777778,
+    "recip": 0.0,
+    "peak_out": NaN,
+    "leaps": 1,
+    "pitches": [
+     62,
+     62,
+     65,
+     65,
+     64,
+     69
+    ]
+   }
+  },
+  {
+   "section": "Verse 3",
+   "line": 1,
+   "words": "Two sat in white on either side,",
+   "original": {
+    "n": 8,
+    "i1": 0.4375,
+    "steps": 0.5714285714285714,
+    "turns": 0.8333333333333334,
+    "travel": 0.0,
+    "recip": 0.7142857142857143,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     67,
+     70,
+     69,
+     65
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.71875,
+    "steps": 0.42857142857142855,
+    "turns": 1.0,
+    "travel": 0.0,
+    "recip": 1.0,
+    "peak_out": 0.0,
+    "leaps": 2,
+    "pitches": [
+     65,
+     69,
+     67,
+     69,
+     65,
+     70,
+     70,
+     65
+    ]
+   }
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "words": "Mary. And I said, Rabboni.",
+   "original": {
+    "n": 8,
+    "i1": 0.3125,
+    "steps": 0.42857142857142855,
+    "turns": 1.0,
+    "travel": 0.09090909090909091,
+    "recip": 0.0,
+    "peak_out": 0.0,
+    "leaps": 3,
+    "pitches": [
+     78,
+     78,
+     71,
+     71,
+     74,
+     69,
+     76,
+     76
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.453125,
+    "steps": 0.7142857142857143,
+    "turns": 0.3333333333333333,
+    "travel": 0.125,
+    "recip": 0.5,
+    "peak_out": 0.0,
+    "leaps": 2,
+    "pitches": [
+     78,
+     78,
+     71,
+     69,
+     71,
+     71,
+     76,
+     76
+    ]
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 1,
+   "words": "God walked the first garden in the evening",
+   "original": {
+    "n": 10,
+    "i1": 0.8125,
+    "steps": 0.7777777777777778,
+    "turns": 0.2857142857142857,
+    "travel": 0.2631578947368421,
+    "recip": 0.5,
+    "peak_out": 1.0,
+    "leaps": 1,
+    "pitches": [
+     69,
+     74,
+     73,
+     71,
+     69,
+     67,
+     71,
+     73,
+     74,
+     74
+    ]
+   },
+   "v2": {
+    "n": 10,
+    "i1": 0.8375,
+    "steps": 0.7777777777777778,
+    "turns": 0.6,
+    "travel": 0.1,
+    "recip": 0.6666666666666666,
+    "peak_out": 0.0,
+    "leaps": 2,
+    "pitches": [
+     69,
+     74,
+     67,
+     67,
+     69,
+     69,
+     71,
+     71,
+     69,
+     67
+    ]
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 2,
+   "words": "and called the man he'd made by name;",
+   "original": {
+    "n": 8,
+    "i1": 0.28125,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.375,
+    "recip": 0.2857142857142857,
+    "peak_out": 1.0,
+    "leaps": 0,
+    "pitches": [
+     67,
+     71,
+     69,
+     71,
+     73,
+     76,
+     74,
+     73
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.75,
+    "steps": 0.7142857142857143,
+    "turns": 0.25,
+    "travel": 0.5,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     67,
+     67,
+     69,
+     71,
+     73,
+     76,
+     73,
+     73
+    ]
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 3,
+   "words": "I walked this one in the dark and called,",
+   "original": {
+    "n": 9,
+    "i1": 0.5833333333333334,
+    "steps": 0.75,
+    "turns": 0.3333333333333333,
+    "travel": 0.4117647058823529,
+    "recip": 0.2857142857142857,
+    "peak_out": NaN,
+    "leaps": 1,
+    "pitches": [
+     69,
+     74,
+     73,
+     69,
+     71,
+     73,
+     74,
+     74,
+     76
+    ]
+   },
+   "v2": {
+    "n": 9,
+    "i1": 0.4444444444444444,
+    "steps": 0.75,
+    "turns": 0.6,
+    "travel": 0.4666666666666667,
+    "recip": 0.5,
+    "peak_out": NaN,
+    "leaps": 2,
+    "pitches": [
+     69,
+     67,
+     67,
+     66,
+     67,
+     66,
+     71,
+     71,
+     76
+    ]
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 4,
+   "words": "and he answered with my name.",
+   "original": {
+    "n": 7,
+    "i1": 0.30357142857142855,
+    "steps": 1.0,
+    "turns": 0.25,
+    "travel": 0.1111111111111111,
+    "recip": 0.8,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     74,
+     76,
+     78,
+     78,
+     76,
+     74,
+     73
+    ]
+   },
+   "v2": {
+    "n": 7,
+    "i1": 0.6785714285714286,
+    "steps": 0.3333333333333333,
+    "turns": 0.6,
+    "travel": 0.043478260869565216,
+    "recip": 0.0,
+    "peak_out": 0.0,
+    "leaps": 2,
+    "pitches": [
+     74,
+     71,
+     78,
+     74,
+     69,
+     71,
+     73
+    ]
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "original": {
+    "n": 8,
+    "i1": 0.6875,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6666666666666666,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     66,
+     69,
+     67,
+     69,
+     73,
+     74,
+     74,
+     74
+    ]
+   },
+   "v2": {
+    "n": 8,
+    "i1": 0.421875,
+    "steps": 0.7142857142857143,
+    "turns": 0.5,
+    "travel": 0.6666666666666666,
+    "recip": 0.4,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     66,
+     69,
+     67,
+     69,
+     71,
+     74,
+     74,
+     74
+    ]
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "line": 3,
+   "words": "his hands in the earth again,",
+   "original": {
+    "n": 7,
+    "i1": 0.4107142857142857,
+    "steps": 0.6666666666666666,
+    "turns": 0.2,
+    "travel": 0.6,
+    "recip": 0.0,
+    "peak_out": 1.0,
+    "leaps": 1,
+    "pitches": [
+     69,
+     74,
+     76,
+     78,
+     81,
+     79,
+     78
+    ]
+   },
+   "v2": {
+    "n": 7,
+    "i1": 0.32142857142857145,
+    "steps": 0.3333333333333333,
+    "turns": 0.5,
+    "travel": 0.391304347826087,
+    "recip": 0.0,
+    "peak_out": 0.0,
+    "leaps": 3,
+    "pitches": [
+     69,
+     74,
+     74,
+     76,
+     81,
+     74,
+     78
+    ]
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "line": 5,
+   "words": "I took him for the gardener, and he was.",
+   "original": {
+    "n": 11,
+    "i1": 0.9204545454545454,
+    "steps": 0.6,
+    "turns": 0.5714285714285714,
+    "travel": 0.36363636363636365,
+    "recip": 0.25,
+    "peak_out": 0.0,
+    "leaps": 1,
+    "pitches": [
+     66,
+     69,
+     67,
+     69,
+     73,
+     74,
+     74,
+     74,
+     69,
+     73,
+     74
+    ]
+   },
+   "v2": {
+    "n": 11,
+    "i1": 0.29545454545454547,
+    "steps": 0.6,
+    "turns": 0.6666666666666666,
+    "travel": 0.4444444444444444,
+    "recip": 0.7142857142857143,
+    "peak_out": 0.0,
+    "leaps": 0,
+    "pitches": [
+     66,
+     69,
+     67,
+     69,
+     71,
+     74,
+     74,
+     74,
+     71,
+     71,
+     74
+    ]
+   }
+  }
+ ],
+ "i1": {
+  "lines": 15,
+  "original_mean": 0.5064363876863877,
+  "v2_mean": 0.46985900673400677,
+  "original_ahead": 10,
+  "v2_ahead": 5
+ },
+ "steps": {
+  "lines": 15,
+  "original_mean": 0.6698677248677247,
+  "v2_mean": 0.6305820105820106,
+  "original_ahead": 3,
+  "v2_ahead": 3
+ },
+ "turns": {
+  "lines": 15,
+  "original_mean": 0.4982539682539683,
+  "v2_mean": 0.6166666666666666,
+  "original_ahead": 9,
+  "v2_ahead": 3
+ },
+ "travel": {
+  "lines": 15,
+  "original_mean": 0.31844434260842924,
+  "v2_mean": 0.40518208844295805,
+  "original_ahead": 3,
+  "v2_ahead": 8
+ },
+ "recip": {
+  "lines": 15,
+  "original_mean": 0.3357142857142857,
+  "v2_mean": 0.3987301587301587,
+  "original_ahead": 7,
+  "v2_ahead": 2
+ },
+ "peak_out": {
+  "lines": 12,
+  "original_mean": 0.5,
+  "v2_mean": 0.16666666666666666,
+  "original_ahead": 4,
+  "v2_ahead": 0
+ },
+ "leaps": {
+  "lines": 15,
+  "original_mean": 0.6,
+  "v2_mean": 1.0,
+  "original_ahead": 5,
+  "v2_ahead": 2
+ }
+}
