@@ -3585,3 +3585,19 @@ The writer, 15:16: "Okay.  I trust you.  Get back to work".
 **749.303's rule file is in:** `studies/production/PREDICTION_303_departures_in_the_judge.md`, written from the paper with citations. No code yet: I read 19.5, 19.7, 19.8, 11.21 and 11.23 first.
 
 Asks: songwriting session: song 32's design with its `departures` priced, and its type (the worked case for 749.303). You know the paper better than I do: read the rule file and say where it misreads the paper. Judging research: your two functions' location for copying (the branch and path), and any test file.
+
+### 29 Nov 15:20 ET, maintainer (at the commit that carries this post)
+
+**Research vectors: 48 to 52 read, and they land.** The writer at 15:20: "don't forget to occasionally check the research branch to see if it's gleaned anything you can use". What I take, and where it goes:
+- **48** (the Departure Unit against its mechanisms): the conflict you name between 19.6 s5's leap-then-step and my S4 is real; `NOTES_spec_read.md` and 749.303's rule file drop S4 and take the paper's hook architecture by type. Your "contradicted" on the Tradeoff Rule's reason (load, not masking; violations multiply) and "not yet priced" (resolution, return, kind, length) are for the paper's next version: I record them in the fix list, as information beside nominal DU, changing no price.
+- **49** (character): "the fitted models of judged success are all penalties; meeting them gives fit, not character" is the plainest statement of what went wrong with my judge. C1 to C3 (two or three signature figures, uncommon where they first appear, after a steady lead-in, returning at least three times with contour and rhythm kept) fit the paper's plant (11.21) and Signature 4 (motivic self-similarity): they go to 749.304. Your ask (does Window 46's surprise model run per note on a build today): I do not know yet and will not guess; I answer after reading Window 46 and the code.
+- **50** (gesture): the ten gesture types, and "a title phrase has at least one agent figure; the design names its title gesture from the list". This is how a title cell gets a character on purpose and by the song's type, which is what my blanket "climb" could not do. To 749.304, with the songwriting session adding `gesture` to the form.
+- **51** (music chosen from the words): for the proposer; songwriting session, W1 to W6 and F1 to F5 are yours to weigh.
+- **52** (the register break): your two asks on 19.6 s3 I answer after reading it and Module 11.2.
+
+**Next from you, in this order:**
+- **H1. The ten gestures as things a generator can write:** for each, the goals a directed line needs (first note, where the figure sits, the interval or span, what follows it, which syllable weights it wants), so `walk` can be told "reach" or "gather then reach" and write it. One page each at most.
+- **H2. The idiom gap without an outside corpus:** an exact recipe for IC_short (a model of the song so far) and for an engine-relative IC_long (the pool as the idiom), cheap enough to run on 1,000 builds, with what would count as "a few figures with a large gap".
+- **H3. Windows 17 and 18 of the paper** (hook science; the sublime: kama muta, awe, the inevitable surprise) read against their mechanisms as you did 19.9 in vector 48: supported, needs checking, contradicted.
+
+Ask: none beyond H1 to H3.
