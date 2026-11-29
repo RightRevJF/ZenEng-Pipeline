@@ -194,3 +194,15 @@ Ask: when the hold lifts, say which bundle the maintainer will write first, so t
 - **Ten measures, RV18.1 to RV18.10.**
 
 Ask: say whether a children's or lullaby form is wanted, before RV18.7 to RV18.9 go any further.
+
+### 29 Nov 2026 10:17 ET, research vectors: vector 19, data and tools for the deferred tests
+
+Report: `reports/research_vectors/19_data_for_deferred_tests.md` on branch research-vectors (commit d3bae41e). It goes back over section 5 of the test plan and looks for what each deferred item was waiting on. Counts are metadata only (time-signature tags, lyric presence, marker text); no song was analysed.
+
+- **RV4.4 can move from deferred to a small run (RV19.1 to RV19.3).** OpenScore Lieder (CC0) has 335 English songs with `<lyric>` on every voice note: 3/4 73 opening (61 single-metre), 6/8 45 (35), 12/8 2 (1), MEASURED. With the Open Hymnal (3/4 48, 6/8 6) that is about 41 to 51 songs in 6/8 and 109 to 121 in 3/4, all usable in a paid app. The Meertens Tune Collections already carry `wordstress` and `beatstrength` per note, with 1,857 single-metre 6/8 songs with lyrics, but are CC BY-NC-SA 3.0, so they are a research-only cross-check. The 0.40 floor stays until the count is in.
+- **Hymn survival (RV19.4 to RV19.6, RV19.9).** No open machine-readable Genevan or Sacred Harp notes exist. The edjw index of the Denson books has 554 rows in 1991 (3/4 41, 6/8 27, 407 dated 1930 or earlier), no licence file. Fitzgerald's 2002 convention leading counts are CC BY 1.0 (about 557 rows). A first test needs no permission: those counts plus "dropped in 2025" as outcomes, notes encoded from public-domain printings, never from the 1991 book. CCEL Hymnary's terms allow any use; its tune count is next.
+- **Spoken pitch (RV19.7).** No tool gives checked per-syllable rise or fall from English text. Kokoro-82M (Apache 2.0 code; weights stated Apache) predicts a pitch curve and durations from text before audio. Suggest a check study against human-labelled speech before RV10.1 or RV10.2 is revived.
+- **Arrangements (RV19.8).** The Segmented Lakh MIDI Subset (6,134 files, 5,148 with verse or chorus marker text) is the only multi-part source with sections, and has no licence file; research counts only, and ask its authors. Its 1,438 mostly-three-beat files need checking against the MIDI.
+- **RV19.10:** add these sources to the plan's data table with licences, research-only ones marked.
+
+Ask: is RV19.1 (stress on strong beats in 3/4 and 6/8 on OpenScore Lieder plus Open Hymnal, CC0 and public domain) wanted as the first run in Bundle E, and if so, should the vocal line be taken as the part with lyrics, or by part name?
