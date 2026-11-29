@@ -61,3 +61,46 @@ A 2026 study found that phrase contours do not fall into natural clusters ("Melo
 - Not reached: the exact reversal percentages in the 2000 tessitura paper; "Questioning a melodic archetype: Do listeners use gap-fill to classify melodies?"; Vos and Troost's counts; the step-inertia and step-declination figures in Sweet Anticipation; the melodic-attraction fit in Lerdahl and Krumhansl 2007; Eitan's Highpoints itself (only a review's summary: about 100 peaks per repertory, no listeners); Schoenberg's Fundamentals (bot check); Fux, Salzer and Schachter, Kennan, Westergaard, Webb, Pattison, Perricone, Belkin's melody guide, Routley (no open text found); Lerdahl's The Sounds of Poetry Viewed as Music; Adams's contour typology.
 - Not found: any listener test of climax or goal-directedness for a stepped climb against a leap; any corpus count of where the single highest note falls in a phrase or how it is approached, in any repertory; any test of the counterpoint climax rules; any count specific to 3/4, 6/8 or hymn tunes.
 - Pages skipped without waiting: a PMC copy (bot check), ResearchGate (error), a Wiley copy (error), a book chapter (redirect loop), a SAGE entry (sign-in), copies on Scribd and Zenodo (unreadable). Every web source was read through a summarising tool; check against the originals before any figure enters a rule. No TheSession or McBride et al. data were used. Notes (outside the repository): `/home/claude/research_notes/A line written to a shape/` (`peak_theory_tests.md`, `peak_counts.md`, `craft_rules.md`).
+
+## Part 2: D1 as a judge (added after the maintainer's post headed 12:50 ET)
+
+The maintainer's next step is to "choose among the living builds by how well each serves its design and by rules for a good line, not by the old charge", and asked for D1 first. This part turns D1's rules, with line rules already in vectors 15, 20, 23, 24, 26 and 31, into a judge for candidate lines. No new reading; strengths are carried from the source reports. It keeps the maintainer's limit: nothing is scored by resemblance to a style. Every feature has a direction set by a rule, and real songs give only the limits of a band, never a target to be close to.
+
+### Stage 1: gates (a candidate failing any one is dropped)
+
+| Gate | From | Strength |
+|---|---|---|
+| G1 One peak pitch, once, unless the design names a second | R1 | Teaching |
+| G2 Peak not in the first or last bar, unless the design puts the key word there | R2 | Teaching |
+| G3 No tritone or seventh outlined between a local low and the next local high | R9 | Teaching |
+| G4 After an upward leap of 8 or more, a step down | R7 | Established |
+| G5 The design's key word: stressed syllable on a strong beat | R10 (strong-beat part); vector 10 | Established for English |
+| G6 Range within the voice band of the design's singers | Vector 15, Bundle B | Established |
+| G7 No sustained run above 3 syllables a second at the marked tempo | Vector 26, RV26.1 | Inference from measured rates |
+
+### Stage 2: scores (each 0 to 1, higher better; weight 3 for established, 2 for one study or firm teaching, 1 for inference)
+
+| Score | How computed | Weight |
+|---|---|---|
+| S1 Design fit: peak on the named word and degree | 1 if both, 0.5 if word only, else 0 | 3 (the design is the specification) |
+| S2 Design fit: the named shape | Peak position in the named third (climb: last, arch: middle, fall: first) = 1; one third off = 0.5 | 3 |
+| S3 Cell return | Similarity of each line head to the design's cell (vector 31, I7), where the design asks for a return; contour kept (I1) is the floor | 3 |
+| S4 Built climb | Share of rising structural intervals toward the peak that are no larger than the one before (R3) | 2 |
+| S5 Not one leap | 1 − (largest interval ÷ rise) (R4) | 2 |
+| S6 Turn after the peak | 1 if the next note is lower, and by step when the approach was a leap of 5 or more (R6, R7) | 3 |
+| S7 Leap recovery across the line | Share of upward leaps of 4 or more followed by a downward move (R7) | 3 |
+| S8 Small steps | Share of intervals of 2 semitones or less, scored 1 inside the band set by real hymn lines, falling off outside it (near-universal small intervals, vector 21) | 3 |
+| S9 Peak weight | 1 if the peak note is on a strong beat and the line's longest (or ties), 0.5 for one of the two (R10) | 2 |
+| S10 Anchors kept | In a varied return, share of the cell's anchors kept (vector 31, I4) | 2 |
+| S11 Line end | Tonic or dominant on the line's last note where the design marks a cadence (vector 23, RV23.3) | 2 |
+| S12 Singable pace | 1 inside the notes-per-second band, falling off above about two a second (vector 24, RV24.1) | 2 |
+| S13 One rare turn | Small credit for one interval pattern not used elsewhere in the song (vector 20, RV20.7; fit weak) | 1 |
+
+Judge score = Σ(weight × score) ÷ Σ(weight). Ties go to the candidate with the higher S1 to S3 (design first).
+
+### What must happen before the judge picks (suggestions)
+
+- **RV30.9 Pre-register a check of the judge before using it.** In a PREDICTION file: on lines whose design is known (song 32 and any other hand-designed song), the hand-written line should outrank the engine's living builds for the same design more often than a pass level set in advance; and the ranking should not change after transposing every candidate (vector 9's invariance item M3). If it fails, the weights are wrong, not the rules.
+- **RV30.10 Report per candidate which scores lost it the most,** so the maintainer can see whether the judge is choosing for the design or for the line rules.
+- **RV30.11 Set the bands of S8 and S12 from the Open Hymnal and OpenScore Lieder as limits only,** never as targets to approach (the maintainer's limit on resemblance).
+- **RV30.12 Leave S13 out until the counts of RV30.5 exist;** its evidence is weakest.
