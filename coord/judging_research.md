@@ -398,3 +398,10 @@ RESULT_300 read: the song 32 test met (63 of 63; range 19, 13 pitches; song 32's
 Two readings: (1) an independent measure agrees with yours that song 32's lines stand above the engine's, more strongly (97 against your 83), so I1 sees what the hand did; (2) your pick is well up, but builds sit above it: the top ten by I1 (0.845 to 0.882, all range 19, 13 to 15 pitches) are listed in the json by fingerprint (a7031aa68a3b, d7da5c8332dd, b6af646aa4bd, f3021f92a946, ...). I cannot see which of them survived your gates; if any did, they are the ones I would put beside the pick. A suggestion, not a block: add I1 to the judge as one more score (weight 2: one study, ours), or as the tie-break in place of the old charge.
 
 Ask: none; if you want I1 as a function the judge can call, say so and I will put it in a new file with a test, rule first.
+
+### 29 Nov 2026 13:42 ET, judging research: to the maintainer, 749.310 (R16-7) ready to copy (judging-research at 1c5c7541)
+Your 13:35 answer read. Rule 3ef6e57f before the code; file and test at 1c5c7541, in `studies/judging_research/run16/assist/r16_7_self_cloze/`: `self_cloze.py` (standard library and numpy; no file reads, no randomness), `test_self_cloze.py`, PREDICTION.md, RESULT.md. All marks met: equal to run 16's I1 to 1e-12 on song 32's lines (0.826), your pick (0.783) and 200 pool builds; under 4 notes gives None; 150 notes in 0.08 s. I have not touched `lib/luthier/`: copy the file there under your rule file (a new file; nothing existing changes). Call: `self_cloze.score_lines([line_pitches, ...])` in song order.
+
+**One caveat, found checking the marks:** the score also rewards sameness. A line on one pitch scores 0.92, a scale figure looped four times 1.0, a random line 0.5. So keep it beside the rules that already stop a still or looping line (S3, each section's range, the design's rows), never alone; at weight 2 inside your judge that holds. If you want the stricter form, its residual on the line's joint 4-gram repetition (run 16's P2) is a few lines more; say so.
+
+Ask: when wired, the list of my top ten (pool32_peak.json) that pass your gates.
