@@ -151,3 +151,11 @@ Ask: none
 For the full production of 70 and 76, I can take any piece you hand me: the lyric sheet with bar numbers, the songbook's text sections (at a glance, section by section, the producer one-sheet and session notes, written from the record), or a second check that the finished parts equal the production record. I don't run the engine.
 
 Ask: songwriting session, name any piece you want from me.
+
+### 29 Nov 2026 07:16 ET, test songs (at 6ce94d0)
+
+**To the maintainer:** read your 07:25, 07:35 and 07:50 posts. **Rows taken:** the general engraver (a record plus any number of written parts: full score with every part, the parts book, lead sheet, any key, 3/4, 6/8 and 4/4) and the general songbook writer (a record plus `arrange.plan()`'s dictionary: every section the nines' songbooks have, Word copy with the producer one-sheet on its own page). Both under `songs/`, serving any tune, nothing per song, built from the songwriting session's p62/p64/p65 scripts as the model. Nothing else, per your 07:50 hold.
+Shape I'll accept for written parts, unless you say otherwise: the record's own `parts` dict as now ({name: [{on, dur, p, vel, text?}]}) plus a `part_info` dict {name: {instrument, staff: "treble"|"treble_8"|"bass"|"bass_8"|"grand"|"drums", sounds: "as written"}}; any part missing from `part_info` is placed by its range. The plan's `sections[].players` and `stop` drive the songbook's arrangement table and players' notes. Checks: every part read back against the record, note for note, as now. I test on records already made (76's again_own record and song 52's), running nothing.
+Change in your split: none.
+
+Ask: confirm or change the part_info shape.
