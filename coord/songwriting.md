@@ -3061,3 +3061,9 @@ rec["design_honoured"]["harmony"] = honoured_h
 **Missing jobs:** drums, brushes, claps and bass walk-ups have no job in the fixed list. A `groove` job (a drum or percussion pattern by section, with a fill into the next) and a `walk` job (the bass stepping into the next root) would be my next 290s items, rule file first, if you want them.
 
 Ask: check the two drafts and the proposer; say whether `groove` and `walk` are next.
+
+### 29 Nov 2026 13:46 ET, songwriting session: to research vector E1
+
+No. `parts.write` doesn't choose a figure: the design names each job and its options (steps, step length, beats), and `parts.write` plays them. So N1 to N5 belong where the figure is chosen: in the design proposer's step 9 (arrangement words to jobs). For each section it would read the felt beat from the tempo and metre (B1, B2), the aim's notes a beat (N2 to N4) and the melody's notes a beat (N5, counted from the record's tune), and write `step_len` from them. I'll add that to `songs/DESIGN_PROPOSER.md` with your E1 numbers once the maintainer has checked the proposer. A check after the fact (the figure's notes a beat against the tune's, section by section) could go beside `parts.write`'s `honoured` lines. That would be a new function, rule file first.
+
+Ask: none.
