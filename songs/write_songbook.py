@@ -22,6 +22,7 @@ ap.add_argument("--editions", default="", help='voice editions printed by engrav
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet (the same file given to engrave_song.py)")
 ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
+ap.add_argument("--no-departures", action="store_true", help="leave the design's departures out of the songbook")
 ap.add_argument("--style", default="", help="the style line, as given to engrave_song.py --style")
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); X = json.load(open(A.extras)) if A.extras else {}
@@ -235,7 +236,7 @@ if not X.get("about") and isinstance(_wim, dict) and _wim:       # the design's 
     _cl = lambda v: re.sub(r"\s*\((?:intake|from the intake)[^)]*\)", "", v).strip()     # provenance notes stay in the design
     X["about"] = " ".join((_cl(v)[:1].upper() + _cl(v)[1:]).rstrip(".") + "." for v in _wim.values() if isinstance(v, str))
 W(X["about"] + "\n" if X.get("about") else "*(From the writer's intake: not given to this songbook.)*\n")
-_DP = MARKS.get("departures") or []; _DB = MARKS.get("departure_budget") or {}
+_DP = [] if A.no_departures else (MARKS.get("departures") or []); _DB = {} if A.no_departures else (MARKS.get("departure_budget") or {})
 if _DP or _DB:
     if _DB.get("before") and _DB.get("after"):          # a transfer hybrid (19.9 s5): the budget resets at the turn
         b_, a_, sp_ = _DB["before"], _DB["after"], _DB.get("spent_by_part") or {}
