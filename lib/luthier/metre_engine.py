@@ -153,6 +153,11 @@ class Engine:
             if x[1]: break
             lead += 1
         room_ = (12 if self.LE else self.BREATH) if room is None else room; end = slot - room_ if cap is None else min(slot - room_, cap); out = []; bars = slot // self.BAR; early = []
+        if self.S.get("formula_share") and bars in (1, 2) and rng.random() < self.S["formula_share"]:      # trial (749.278), off: a line's rhythm made by formula, beside the stock
+            fo_ = self.formula(sy, tmin, end, slot, hook)
+            if fo_:
+                top_ = max(f_ for _, f_ in fo_); self.stats["749.278: a line set by the formula"] += 1; return list(rng.choices([o_ for o_, _ in fo_], [math.exp(f_ - top_) for _, f_ in fo_])[0])
+            self.stats["749.278: the formula has no way for this line; the stock"] += 1
         if bars == 2 and not self._part and self.S.get("one_bar_share") and rng.random() < self.S["one_bar_share"]:      # 876: the line sung in one bar of its two and the voice silent for the other, as kept songs leave whole bars empty
             o1 = self.rhythm(rng, sy, tmin, self.BAR, cap=min(self.BAR - self.END, cap if cap is not None else 10 ** 6), hook=hook) if n <= 10 else None
             if o1 is not None and hook and self.S.get("title_840") == 2 and 2 * sum(1 for t_, x_ in zip(o1, sy) if x_[1] and self.on_beat(t_)) < sum(1 for x_ in sy if x_[1]): o1 = None; self.stats["749.248: a title line's one-bar rhythm fails 840's test and is not taken"] += 1      # trial (749.248): 749.244 on 876's path
@@ -204,6 +209,27 @@ class Engine:
         o = self.weighted(rng, sy, tmin, end)
         if o is not None: self.stats["760: a line set by the weighted rule"] += 1
         return o
+    def formula(self, sy, tmin, end, slot, hook):
+        """749.278: every way of setting the line's syllables on the eighths of its room, scored F = A x (strong syllables on strong places) + B x (long on strong); A = 1, B = 0.25 (PREDICTION_278_formula_source.md). No table of songs is read."""
+        key_ = ("f", tuple(bool(x_[1]) for x_ in sy), int(tmin), int(end), slot, hook)      # by the stresses themselves: a part of a line is a passing list and its id comes round again
+        if key_ in self._rc: return self._rc[key_]
+        import itertools as _it
+        n = len(sy); P = list(range(int(-(-max(tmin, -12) // 6) * 6), int(end) + 1, 6)); out = []
+        if len(P) >= n:
+            W = lambda t: 3 if t % self.BAR == 0 else 2 if self.on_beat(t) else 1
+            for o in _it.combinations(P, n):
+                fit = 0.0; lng = 0.0
+                for j, (t, x) in enumerate(zip(o, sy)):
+                    g = (o[j + 1] - t) / 6.0 if j + 1 < n else min(3.0, (slot - t) / 6.0)
+                    if x[1]: fit += W(t); lng += g
+                    else: fit -= W(t) - 1; lng -= g
+                out.append((list(o), 1.0 * fit + 0.25 * lng))
+            if hook and self.S.get("title_840"):
+                ok8_ = lambda o_: (lambda v_: (not v_) or sum(1 for t_ in v_ if self.on_beat(t_)) * 2 >= len(v_))([t_ for t_, x_ in zip(o_, sy) if x_[1]])
+                o8_ = [x_ for x_ in out if ok8_(x_[0])]; out = o8_ or out
+            if hook and self.S.get("title_own"):
+                ot_ = [x_ for x_ in out if x_[0][0] <= 0]; out = ot_ or out
+        self._rc[key_] = out; return out
     def weighted(self, rng, sy, tmin, end):
         """760: n onsets on the sixteenth grid in [tmin, end]: places at the kept shares, stressed syllables toward the beats, kept note lengths as gaps."""
         n = len(sy); P = list(range(int(-(-max(tmin, -(self.S.get("pickup_beat") or 12)) // 3) * 3), int(end) + 1, 3)); m = len(P)
