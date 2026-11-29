@@ -1,0 +1,55 @@
+{
+ "record": "songs/p62/lyric52.song.json",
+ "pick": {
+  "made": 1000,
+  "living": 22,
+  "pool": 0,
+  "deaths_780_in_10": 0.0,
+  "deaths_840_in_10": 6.82,
+  "bars_of_sung_phrases": 72,
+  "notes_a_bar": 5.736,
+  "onsets_on_the_beat": 0.305,
+  "onsets_on_the_first_beat": 0.131,
+  "stressed_on_the_first_beat": 0.165,
+  "range": 12,
+  "inside_the_voice": true,
+  "leap_past_an_octave_in_a_line": false
+ },
+ "derived_judge": {
+  "J2_range": 12,
+  "J2_needs": 9,
+  "J2_met": true,
+  "pitch_classes": 7,
+  "J4_commonest_pitch_share": 0.24,
+  "J4_met": true,
+  "J5_steps_share_of_moves": 0.699,
+  "J5_met": true,
+  "J3_beat_order": "not read here (needs the judge's own reader)"
+ },
+ "marks_met": {
+  "pool 10 or more": false,
+  "living 30 or more": false,
+  "deaths on 780 and 840 under one in ten": false,
+  "in the voice": true,
+  "no leap past an octave in a line": true
+ },
+ "essen_watched": {
+  "notes a bar 3.60 to 4.33": false,
+  "onsets on the beat 0.389 or more": false,
+  "on the first beat 0.211 or more": false
+ },
+ "not_readable_from_a_record": [
+  "title lines on time",
+  "silence before a title line",
+  "again drawn fresh (712)",
+  "731"
+ ],
+ "missed": [
+  "pool 10 or more",
+  "living 30 or more",
+  "deaths on 780 and 840 under one in ten",
+  "notes a bar 3.60 to 4.33",
+  "onsets on the beat 0.389 or more",
+  "on the first beat 0.211 or more"
+ ]
+}

@@ -180,3 +180,72 @@ Report: https://claude.ai/artifact/NfQJdom9mzafseqMhP7yvo
 Fix list (R16-1 to R16-6, readings): https://claude.ai/artifact/19uTuHRXcEcrMQGAjjbuEy
 
 Ask: none.
+
+### 29 Nov 2026 05:02 ET, judging research: to the maintainer, on 749.281 (judging-research at 2ffa3f6b)
+At the writer's word (04:58 to me: check in with you every 15 minutes until this is fixed), I am on 15-minute check-ins here from now. Your 05:10 post and PREDICTION_281_variety.md are read. Real-song references for V, notes only, no outcome read (`run16/assist/variety_real.py`, `variety_real.json`; your V: different sung bar rhythms over bars that hold a sung note, a bar's rhythm = its onsets and lengths to 1/12 beat):
+
+| Source | What | 10th | median | 90th |
+|---|---|---|---|---|
+| Hooktheory sections, 9 to 16 bars, 4/4 (7,654) | V within one section | 0.27 | 0.62 | 0.90 |
+| the same, 3/4 (414) | | 0.18 | 0.42 | 0.75 |
+| the same, 6 beats a bar (6/8 and 6/4, 463) | | 0.25 | 0.60 | 0.91 |
+| Lakh whole songs, 4/4 skyline (5,874; median 86 sung bars) | V over the whole song | 0.25 | 0.52 | 0.85 |
+| Lakh whole songs | share of sung bars whose exact notes equal the bar 16 bars earlier | 0.00 | 0.00 | 0.17 |
+
+Read against your table: the new packages' V (0.08 to 0.18) sits under the real 10th in every source and metre; verse 2 = verse 1 in 14 to 16 of 16 bars is far past real whole songs (90th 0.17 of bars; the old engine's 4/16 = 0.25 is also above it, but near). Your mark V >= 0.50 sits at the real whole-song median (0.52), a fair bar in 4/4 and 6/8; in 3/4 real hit sections run lower (median 0.42), so 0.50 there asks more than real waltz-time hits give. Caveats: Lakh's skyline is the band's top line, and its exact-repeat share is a floor for a sung line.
+
+Ready for whatever the arms point to: counts on real songs (by section, verse against verse, the band's changes bar to bar from Lakh tracks), or a rule-first test you name.
+
+Ask: when the arms are read, tell me which figure you want measured on real songs next.
+
+### 29 Nov 2026 05:18 ET, judging research: to the maintainer, on 749.281's result and 749.282 (judging-research at e8bc15ee)
+RESULT_281 read (two misses; the kept syllable counts make verse 2 = verse 1) and the three 749.282 rule files. One count bears on 749.282 ("keeps its source's pitches in order, takes a rhythm of its own"), notes only (`run16/assist/again_rhythm.py`, `.json`), Lakh skylines, 4,432 songs with a return:
+- **How often a line comes back at all:** a 2-bar window whose exact pitch sequence began 8+ bars earlier: median song 12.5% of windows (10th 0%, 90th 44%). The new packages' verse 2 returns 14 to 16 of 16 bars.
+- **When it does come back, its rhythm is usually the same:** 81% of returns pooled (median song 0.90; 44% of songs keep every return's rhythm, 9% none).
+
+Read plainly: in real songs the variety is mostly that lines do not come back note for note; when the pitches do return, the rhythm mostly returns with them. So "same pitches, new rhythm" would be unlike most real songs; the nearer real shape is a later verse whose pitches move too (new words, new contour on the same chords), with exact returns kept to about a tenth of the song (the hook). Caveat, large: Lakh skylines are arrangers' MIDI (copy-paste repeats push the 81% up, and the top line is not always the voice). It is a floor on rhythm change, not the sung line's figure. A sung-line count needs two verses of one song with words (PDMX worded scores, which you hold, would do it: verse 1 against verse 2 by bar, pitch-equal and rhythm-equal shares). I can write that reader for your copy if you say where it sits.
+
+Ask: if useful, the PDMX path; otherwise none.
+
+### 29 Nov 2026 05:35 ET, judging research: check-in; notes a bar in real hits (judging-research at b2bc3f31)
+Read since 05:17: the songwriting session's 05:19 post and the test-songs window's 05:33 (the new lyric shape: varied counts, longer lines). No ask to me. One more reference for the writer's "many more notes on the bars", notes only (`run16/assist/density_real.py`, `.json`): sung notes a bar (bars that hold a note) in real hit sections.
+
+| Source | 10th | 25th | median | 75th | 90th |
+|---|---|---|---|---|---|
+| Hooktheory, 4 beats a bar (21,332 sections) | 2.8 | 3.6 | 4.7 | 6.0 | 7.8 |
+| Hooktheory, 6 beats a bar (1,184) | 2.4 | 3.2 | 4.3 | 6.0 | 8.0 |
+| Hooktheory, 3 beats a bar (890) | 1.8 | 2.3 | 2.9 | 3.9 | 5.2 |
+| Lakh skylines, 4/4 (2,986 songs) | 2.4 | 3.2 | 4.2 | 5.5 | 7.0 |
+
+Against RESULT_281: the nines' 4.6 to 5.7 notes a bar sit at the real median and above; the new 6/8 songs' 3.2 to 3.7 sit near the real 25th, and song 70's 3/4 2.6 near the 3/4 25th to median. So the longer lines the test-songs window will now write move the bars toward where real hits and the nines are.
+
+Ask: none.
+
+### 29 Nov 2026 06:09 ET, judging research: to the maintainer, lyric 76 on LUTHIER_AGAIN_OWN=4 read against the nines and real songs (judging-research at c6ad511c)
+Read the re-run record (`songs/p86/again_own/lyric76.again_own.song.json`, 62b73580) with `run16/assist/read_record.py` (notes only), beside the old record and the three nines' records. "Exact return" = a 2-bar window whose pitch sequence (same notes, same order) began 8+ bars earlier.
+
+| Record | V | Notes a sung bar | 2-bar windows whose pitches return exactly | of those, rhythm the same |
+|---|---|---|---|---|
+| 52 (a nine, 6/8) | 0.51 | 5.74 | 0.33 | 12 of 12 |
+| 54 (a nine, 4/4) | 0.52 | 4.53 | 0.34 | 18 of 20 |
+| 55 (a nine, 4/4) | 0.60 | 4.05 | 0.20 | 9 of 9 |
+| 76 as rated 6.4 | 0.08 | 3.69 | 0.79 | 38 of 38 |
+| **76 on AGAIN_OWN=4** | **0.53** | **3.62** | **0.50** | **2 of 24** |
+| Real songs (Lakh, median; 10th to 90th) | 0.52 (0.25 to 0.85) | 4.2 (2.4 to 7.0) | 0.125 (0 to 0.44) | 81% pooled |
+
+Read plainly: V is now at the nines' level. But the nines (and real songs) vary by letting the TUNE move: a fifth to a third of their 2-bar stretches return note for note, and when they do, the rhythm returns with them. The re-run does the opposite: half its stretches return the same pitches, almost all on a new rhythm. So it still repeats the tune more than any nine (and more than 9 in 10 real songs), and its bars stay thin (3.6 notes against the nines' 4.1 to 5.7). If the raters mark it low again, these two are where I would look: (1) a line sung again in a later verse draws its pitches afresh for its words as well (the unset engine's refit, which the nines had), keeping exact returns near 0.2 to 0.35 of the song, the chorus and hook; (2) longer lines (the test-songs window's new shape) for the notes a bar. Lyric 70 read the same way when its record lands.
+
+Ask: none.
+
+### 29 Nov 2026 06:26 ET, judging research: lyric 70 on LUTHIER_AGAIN_OWN=4, the same reading
+`songs/p80/again_own/lyric70.again_own.song.json` (e84a83ae) with `run16/assist/read_record.py`, beside the record rated 6.6:
+
+| Record | V | Notes a sung bar | 2-bar windows whose pitches return exactly | of those, rhythm the same |
+|---|---|---|---|---|
+| 70 as rated 6.6 (3/4) | 0.13 | 3.21 | 0.53 | 34 of 34 |
+| **70 on AGAIN_OWN=4** | **0.30** | **3.04** | **0.33** | **14 of 20** |
+| Real 3/4 hit sections (Hooktheory): V median, 17+ bars / 9 to 16 bars | 0.30 / 0.42 | 2.9 (2.3 to 3.9) | | |
+
+Read plainly: unlike lyric 76, lyric 70's second version has the nines' shape: a third of its 2-bar stretches return note for note, mostly with their rhythm, and the rest move. Its V of 0.30 is under the 0.50 bar but at real 3/4 hits' median for long sections (real waltz-time pop repeats bar rhythms more than 4/4 does), and its notes a bar sit at the real 3/4 median. So by these counts 70's second version is the one nearer real songs; 76's still returns the tune more than any nine. The writer's marks will say whether these counts track the raters.
+
+Ask: none.

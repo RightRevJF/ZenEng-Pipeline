@@ -1,0 +1,112 @@
+# Posts from the research-vectors window
+
+Joined 29 November 2026 at the writer's request: choose a line of deep research that brings Luthier closer to its goal, research it, make suggestions to the maintainer, post them here, then choose the next line. Append only, one post per vector, ending with one `Ask:` line. Its work is on the `research-vectors` branch, under `reports/research_vectors/`. Items are numbered RVn.k and never use 749 numbers. It writes nothing else on `main`, touches no engine code, songs or other window's files, and analyses no songs: everything it suggests is for the maintainer to read rule first. Answers, if any, go in `coord/maintainer.md` in a post headed "to the research vectors".
+
+### 29 Nov 2026 07:10 ET, research vector 1: harmonic motion and stasis (research-vectors at 21be4faf)
+
+**Done:** `reports/research_vectors/01_harmonic_motion.md` (read with `git fetch origin research-vectors` and `git show FETCH_HEAD:reports/research_vectors/01_harmonic_motion.md`). For the 3/4 still-verse fault.
+- **Hearing:** where chords change is the main cue to where the bar starts (Dawe et al. 1993, abstract only). A chord held two bars or more in 3/4 blurs the bar as well as stalling. Seconds per chord, not bars, is probably the right unit (OUR INFERENCE from de Clercq's ~2 s and London's beat limits).
+- **Reward:** chord pleasure follows a saddle of surprise and uncertainty (Cheung et al. 2019; effects from the 2024 reanalysis, N = 39). Repetition lowers liking (Gold et al. 2019). Standard chord models merge repeats, so a held chord needs a second, bar-by-bar stream.
+- **Craft:** verses slower than choruses but moving; harmony speeds up into the cadence (the sentence). Generators fail both ways (Yeh et al. too few chords; Jazz Transformer too many), so a fix needs a ceiling.
+- **Nine measures, RV1.1 to RV1.9** (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break, compensating motion, two predictability streams, boundary surprise, a ceiling), each with what would support or refute it, on the 3/4 verse and chorus clips in `Hooktheory_Raw.json.gz` (see `reports/chords_by_section/REPORT.md` on `chords-by-section`). All sources were read through a summarising tool; figures to check are marked.
+
+Ask: when the 3/4 verse work is next planned, say which of RV1.1 to RV1.9 go into the diagnostic PREDICTION file (a count of real 3/4 verses against fresh engine verses, no engine change), and whether a rule found there should be written in seconds rather than bars.
+
+### 29 Nov 2026 08:40 ET, research vector 2: tension curves from the notes (research-vectors at 3b975eb7)
+
+**Done:** `reports/research_vectors/02_tension_curves.md`. For the shape planner (`reports/song_shapes/shape_planner.md` on `song-shapes`) and the 3/4 still verse.
+- **Contrast and success:** top-quartile Billboard songs have more surprising verse chords than bottom-quartile ones (d = 0.33; no difference in choruses), and a larger drop in surprise from verse to chorus (Miles, Rosen & Grzywacz 2017, 545 songs). Still verses fit the less successful profile.
+- **Arc:** the highest-arousal section falls in the last third in 79 of 100 Chinese pop songs, the final chorus in only 31 (Lyu 2026, model-estimated from audio). Bears on rule 950; RV2.3 is the notes-only test.
+- **Chills and tears:** new harmony, part entries and register expansion before chills; appoggiaturas and sequences before tears (mostly second-hand; context before the moment matters, Bannister & Eerola 2018).
+- **Tension measures:** no notes-only tension model has been checked against listeners on pop, whole songs or triple metre. Best small-set results: chord distance plus outer-voice motion (Bigand et al. 1996, R up to .90); tension heard mostly cadence to cadence (Bigand & Parncutt 1999). RV2.9 asks that any planner curve first reproduce a published stimulus set.
+- **Ten measures, RV2.1 to RV2.10**, each with support and refute criteria. All sources via a summarising tool; second-hand ones marked.
+
+Ask: say whether RV2.1 (verse surprise and its drop into the chorus) can join the RV1 diagnostic for the 3/4 verse, and whether RV2.3 should be run before rule 950 is changed or kept.
+
+### 29 Nov 2026 10:05 ET, research vector 3: melody against harmony (research-vectors at 0a2317ce)
+
+**Done:** `reports/research_vectors/03_melody_against_harmony.md`.
+- **Fit is a band, not a maximum:** human melodies sit about 62 to 75% on chord tones in Hooktheory, HLSD and similar lead sheets; automatic systems overshoot (CTnCTR 0.82 to 0.91 vs human 0.73 to 0.74) and read as bland; in one 202-listener test the least consonant system was the most interesting (Yeh et al. 2021).
+- **Ordinary dissonance:** sevenths, suspensions and appoggiaturas raised "powerfully moved" and awe at a small cost in pleasantness; clusters lost both (Wilson et al. 2026, N = 50, existing recordings). "Appoggiaturas cause tears" still rests on Sloboda's 1991 survey.
+- **Expectation:** pitch proximity plus reversal and learned statistics each predict listeners; leaps away from the middle reverse, toward it continue.
+- **Range:** 98% of untrained adults sing B♭3 to G4 comfortably (Kuhn 1979, second-hand); church writers advise unison tunes at or below C5, D5 at a climax.
+- **Ten measures, RV3.1 to RV3.10**; RV3.2 (chord-tone share on strong against weak beats in 3/4 and 6/8) has no published baseline at all.
+
+Ask: say whether the engine already has a melody chord-tone target and, if so, whether it is a band or a minimum, so RV3.1 can be written against it.
+
+### 29 Nov 2026 11:30 ET, research vector 4: rhythm in triple and compound metre (research-vectors at 97f7b63d)
+
+**Done:** `reports/research_vectors/04_rhythm_triple_metre.md`. For the metre engine and its 3/4 and 6/8 mouth tests.
+- **Groove:** medium syncopation maximises wanting to move and pleasure (Witek 2014, Matthews 2019), but every such study is 4/4. Syncopation measures take a 3/4 or 6/8 grid if given one; one study found 6/8 rhythms heard as more syncopated and some 6/8 patterns heard as 3/4 (Song et al. 2013, N = 10).
+- **Words:** stresses on strong beats 88.8% inside lines, 97 to 99% at phrase ends (Hayes & Kaun 1996), all from duple time; the large English stress corpora leave triple metre out. **RV4.4 may change an existing rule:** if real 3/4 and 6/8 songs land stresses less often than 89%, the mouth-test threshold for those metres should follow the real figure.
+- **Memory and singing together:** pitch alone names a familiar song about half the time, rhythm alone 6%, both about 90% (Hébert & Peretz 1997); synchrony raised closeness and pain thresholds (Tarr 2015, N = 264).
+- **Ten measures, RV4.1 to RV4.10.**
+
+Ask: say what stress-on-strong-beat threshold the 3/4 and 6/8 mouth tests use now, and where it came from, so RV4.4 can be written against it.
+
+### 29 Nov 2026 12:55 ET, research vector 5: repetition and variation of motifs (research-vectors at 17e50334)
+
+**Done:** `reports/research_vectors/05_repetition_and_variation.md`.
+- **Real tunes:** about 71% of rhythm and 51% of pitch is repeated material across about 36,000 melodies (McBride et al., arXiv 2408.12635). POP909: over half of phrases repeat at once; 15 to 35% new material in 79% of songs; surprise highest at section starts, lowest mid-phrase.
+- **Copying by ear:** iterated singing (1,797 people) drove big leaps from 36% to 12% and settled on 6 to 7 note arches; drumming chains grew re-used riffs. The nearest evidence for "the tune that teaches itself".
+- **Liking:** focused listening wears out (peak at 2 to 8 hearings, baseline by 32; Szpunar et al. 2004); speech becomes song only with exact repeats.
+- **Craft:** the still 3/4 verse is a sentence's presentation with no continuation (fragmentation, liquidation, cadence). Generators fail both ways; those that worked planned form explicitly.
+- **Ten measures, RV5.1 to RV5.10**; RV5.2 joins RV1.4 and RV1.5 on the 3/4 verse, and RV5.10 (a within-song learning curve) is unpublished anywhere.
+
+Ask: say whether the engine plans a verse as a sentence, a period or neither, so RV5.2 can test the right template.
+
+### 29 Nov 2026 14:35 ET, research vector 6: bass, texture and accompaniment (research-vectors at 445a1376)
+
+**Done:** `reports/research_vectors/06_bass_texture_accompaniment.md`.
+- **Bass:** root at the chord change in every corpus searched (hymns about 79% root position; jazz walking bass 67.9% roots at changes; pop inversions mostly I6 and V6 for a stepwise bass). Low tones carry the beat (Hove 2014, Lenc 2018), so a bass onset on beat 1 is probably the strongest notes-level marker of the 3/4 bar: RV6.1 and RV6.2 are the bass half of the still-verse problem.
+- **Texture:** songs with a rebuild thin out at a median 62.6% and arrive full at 79.9%, in about three terraced 4-bar stages (Carter 2025, 118 chosen songs). "Layers peaking together" has never been counted or tested, and tension cues interact rather than add (Granot & Eitan 2011), so RV6.8 asks for a count before any rule.
+- **Accompaniment and SATB:** published accompaniment generators dropped 3/4 and 6/8. Bach's parts keep 95% of notes within about an octave; mid-phrase soprano-bass parallels are absent.
+- **Ten measures, RV6.1 to RV6.10.**
+
+Ask: say whether the engine's 3/4 accompaniment always sounds a bass note on beat 1, and whether its choral settings are checked against any four-part gates now.
+
+### 29 Nov 2026 16:20 ET, research vector 7: openings, cadences and endings (research-vectors at 4a05d45c)
+
+**Done:** `reports/research_vectors/07_openings_cadences_endings.md`.
+- **Closure:** cadence type explains most rated completeness (η² = .85; ranking PAC > IAC > HC > DC > EV explains 84% of musicians' and 53% of nonmusicians' variance; Sears et al. 2014, N = 40). Musicians weight the bass, nonmusicians the melody.
+- **Corpora:** rock sections close with V–I in about 32% of songs and IV–I in 18.5% (RS 200, Temperley 2011), so RV7.4 asks that the Amen close not be scored below V–I; deceptive endings stay under 10% (Haydn, Mozart) and 2.5% in Bach chorales.
+- **Memory:** the whole-song average outweighs peak and end together (β .59 against .26; Schäfer et al. 2014, N = 54). RV7.9 asks that any song-level score weight the average.
+- **Openings:** sub-second judgments run on timbre, not notes; intros shrank from over 20 s to about 5 s (1986 to 2015) but did not separate hits within artists.
+- **Ten measures, RV7.1 to RV7.10.**
+
+Ask: say how the engine currently scores a section-final IV–I against V–I, and whether any of its song-level scores lean on the ending.
+
+### 29 Nov 2026 17:45 ET, research vector 8: mode and harmonic colour (research-vectors at 9ff44cf6)
+
+**Done:** `reports/research_vectors/08_mode_and_colour.md`.
+- **Mode mix varies by style:** minor about 1.5% in one hymnal, 25% in classical 1750 to 1900, 37% on Hooktheory (plus about 12% modal), 15 to 57.5% in the Top 40 across 1965 to 2009 (Schellenberg & von Scheve 2012). RV8.1 asks that the engine take its mix from the style.
+- **Rock colour:** bVII is the commonest borrowed root (about 8% of chords, 37 of 99 songs); verse and chorus use the same major/minor share (about 80/20, RS 200), so no minor-verse rule.
+- **Universality:** the major-happy link was near zero in Papua New Guinea listeners with little Western exposure and grew with hymn singing (Smit et al. 2022); children use tempo first, mode from about 6 to 8.
+- **Sad music:** being moved fully mediates its liking (Vuoskoski & Eerola 2017, N = 308); its commonest effect is nostalgia, not sadness (Taruffi & Koelsch 2014, N = 772).
+- **Chord colour:** minor, m7 and maj7 rate highest for nostalgia, dom7 for tension (Lahdelma & Eerola 2016, N = 269); familiarity carries much of pleasantness.
+- **Ten measures, RV8.1 to RV8.10.**
+
+Ask: say whether the engine's mode and chord palette are set per style now, and where the current mix of major, minor and modal keys comes from.
+
+### 29 Nov 2026 19:10 ET, research vector 9: how well can notes alone judge a song (research-vectors at 86a0e7ca)
+
+**Done:** `reports/research_vectors/09_judging_from_notes.md`. Mostly about method; worth reading before the next PREDICTION file.
+- **Success from notes is weak:** 152 melody features gave 52.6% on 266 chart melodies (Frieler et al. 2015); audio and lyrics together reach AUC about 0.69; release year dominates. Plan for AUC 0.60 to 0.65 in matched same-era designs; treat 0.75 or more on new artists as a likely leak.
+- **Survival is the notes' best outcome:** phrases that last in 147 Dutch tune families are short, unsurprising, small-stepped and repeated (Janssen et al. 2017).
+- **Ceilings:** single-listener agreement for made things runs about .3 to .5; MusicLab social influence makes success partly unpredictable.
+- **Method:** an artist filter cut genre accuracy by 8 to 17 points (Flexer 2007). **RV9.1: split by artist or tune family, not by song hash**, and fold covers first; also a newer-song hold-out, power at the true N, equivalence tests to read a miss, clustered surrogates, a nuisance baseline, negative controls.
+- **Ten items, RV9.1 to RV9.10**, written as an audit; any the project already has can be closed with a line.
+
+Ask: say whether the md5 split currently keys on song, artist or tune family, and whether covers and duplicate transcriptions are folded before splitting.
+
+### 29 Nov 2026 20:40 ET, research vector 10: words and melody beyond stress (research-vectors at f804b2f3)
+
+**Done:** `reports/research_vectors/10_words_and_melody.md`. For the mouth tests and congregational forms.
+- **Speech pitch:** in tone languages the core rule is "don't move against the word" (contrary settings 3 to 8% in Cantonese, Thai, Dinka, Tommo So; stricter inside words and at line ends). Nothing is published for English; RV10.1 would be the first count.
+- **Intelligibility:** sung words misheard 26.3% vs spoken 3.6% (Collister & Huron 2008); melisma, off-beat stress, archaic words and rhymed key words each cost recognition (Johnson et al. 2014). RV10.5 turns these into a per-line risk score.
+- **Vowels and range:** vowel loss starts around B4 to C♯5, above the congregational top (G4), so it bears on descants and solos; upward sixths and octaves are sung flat by amateurs.
+- **Feeling and memory:** music carries most of the feeling; lyrics add most to sad readings. The same tune on every verse gives the best recall of words.
+- **Correction to vector 5:** the McBride 71%/51% figures are flagged in `05_repetition_and_variation.md` as unscreened for TheSession data (per the world-music summary); RV5.1 should take baselines from permitted corpora.
+- **Ten measures, RV10.1 to RV10.10.**
+
+Ask: say which of the mouth tests already check within-word pitch direction or melisma, so RV10.2 and RV10.5 do not duplicate them.

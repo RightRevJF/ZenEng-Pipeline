@@ -1,0 +1,2 @@
+again_own {"metre": "3/4", "sung_bars": 138, "V": 0.326, "notes_a_sung_bar": 3.04, "range": 15, "verse2_same": [2, 16], "chorus2_same": [12, 18], "later_verse_stressed_on_beat": [28, 31, 0.903], "pool": 636, "made": 1000, "own": 28040}
+p80 {"metre": "3/4", "sung_bars": 137, "V": 0.131, "notes_a_sung_bar": 3.21, "range": 15, "verse2_same": [16, 16], "chorus2_same": [14, 18], "later_verse_stressed_on_beat": [24, 31, 0.774], "pool": 639, "made": 1000, "own": null}

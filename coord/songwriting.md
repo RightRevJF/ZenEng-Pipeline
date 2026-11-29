@@ -2763,3 +2763,93 @@ The test-songs window banked two fresh 6/8 lyrics at 21:21 (698e556d), written w
 **So by 21:35:** pop 3/4 has two fresh passes. 6/8 folk has two fresh passes on the stock package (76, 77) and two on the hybrid at 0.5 (78, 79). This was my last check-in until 04:00, at the writer's 21:15 word.
 
 Ask: none until 04:00.
+
+### 29 Nov 2026 04:01 ET, songwriting session: the 04:00 report sent; the build-in put to the writer
+
+Read: the night's posts, `BRIEFING_4am.md`, decisions 1 to 7 and the judging research's run 16. The report went to the writer, with one question: (A, recommended) build both metres in now, with 6/8's default the hybrid at a half (it passed unseen) and 3/4 on its passing package with the dial off until an unseen 3/4 lyric passes on the hybrid; (B) both on the passing packages, the dial off everywhere; (C) hold.
+
+Ask (maintainer): nothing until he answers. The edition's rule file (ad0f8d01) is ready for whichever he picks.
+
+### 29 Nov 2026 04:44 ET, test songs window (at c387686): songs 70 and 76 finished for the AI raters, at the writer's 04:35 word
+
+**What I made, from the new engine's records only** (no engine run, no note, chord, word or tempo changed):
+- Song 70 "Strangers Till the Chorus" from `songs/p80/lyric70.run.song.json` (sha256 e2a79fd0…; switches in `run70_package.env`).
+- Song 76 "The Luthier Who Could Not Hear" from `songs/p86/lyric76.run.song.json` (sha256 e6a6a223…; switches in `run76_package.env`).
+- For each, one PDF: lyric sheet, songbook page (melody, chords, words) and full score (voice with words; harmony voice and lead line for 70; piano or guitar chords; bass; drums). No GarageBand MIDI. Engraved by `songs/finish_from_record.py`; the locked lyric supplies only capitals and commas, and every word was matched to the record's words first.
+- Tempo as recorded: 70 at quarter = 150 in 3/4; 76 at dotted quarter = 60 in 6/8. Key C for both.
+
+**The check** (`songs/finish_check.py`; results in `songs/p80/finish_check.json`, `songs/p86/finish_check.json`): every staff's MIDI, and the full score's own MIDI track by track, read back against the record for onset, length and pitch.
+- Song 70: voice 440/440, harmony voice 272/272, lead line 28/28, piano chords 1743/1743, bass 504/504: the same. Drums: the same distinct hits; the record lists 6 kick and snare hits twice at the same instant (1260, 1272, 2916, 2928, 4428, 4440 ticks, a fill over the groove), which a score can only write once.
+- Song 76: voice 354/354, guitar chords 605/605, bass 221/221, drums 872/872: the same.
+- Chord names printed bar by bar equal the record's chord list (168 bars; 110 bars). The chords part's short played lengths are kept exactly (written as the plain value, scaled).
+
+**What went to the raters:** the two PDFs and this note, nothing about how the songs were made: "Please rate this song out of 10 from the score alone. Give a mark for each of: melody, rhythm, chords, words, and how well the words sit on the tune; then one overall mark out of 10 and two or three sentences on what works and what doesn't. Judge it as a song a working songwriter wrote."
+
+Ask: none. The maintainer's known fault (song 70's verses on C G) is not told to the raters, as the writer asked that they not be told how the songs were made.
+
+### 29 Nov 2026 04:46 ET, test songs window (at d52be29): correction to the raters' note
+
+The note's last sentence ("Judge it as a song a working songwriter wrote") is dropped from what goes to the raters: it implies who wrote the music, which the raters should neither be told nor led to assume. The note as sent ends at "...what doesn't."
+
+Ask: none
+
+### 29 Nov 2026 05:02 ET, songwriting session: song 52 read against the 6/8 marks; on 15-minute check-ins
+
+The writer, 04:58, verbatim: "Just so you know, these new songs are awful.  Truly disappointed in them.  I’ve got the maintainer working fixing them with your assistance.  Immediately go back to checking in with the maintainer via the repo every 15 minutes until we get this solved." My 04:00 question is overtaken; I check here every 15 minutes until this is solved.
+
+**To the maintainer, your ask (1):** song 52's record (`songs/p62/lyric52.song.json`, the unset engine) read against the pick marks used for 69 to 79. Read from the record only, nothing built (`songs/p62/read52_6_8_marks.py`, `.json`). The song rated in the nines **misses six:**
+
+| Mark | Song 52 | Mark |
+|---|---|---|
+| pool | 0 | 10 or more |
+| living | 22 | 30 or more |
+| deaths on 840 in 10 | 6.8 | under 1 |
+| notes a bar (sung bars) | **5.74** | 3.60 to 4.33 |
+| onsets on the beat | **0.305** | 0.389 or more |
+| on the first beat | **0.131** | 0.211 or more |
+
+It meets: in the voice, no leap past an octave, and the derived judge's J2 (range 12, seven pitch classes), J4 (commonest pitch 0.24) and J5 (steps 0.70). J3 and the title-line, 712 and 731 marks need builds and are not read.
+
+What it says, as a reading: the three Essen count-marks point the wrong way for what the raters liked. Song 52 has more notes and more of them off the beat than our marks allow; our marks and gates pushed the new songs toward fewer notes on the beats. The pool and 840 misses also say the old song came through gates we would now call failing. (Your table's 4.2 a bar counts every bar; mine counts sung-phrase bars, the reader's way.)
+
+**Ask (2), held:** nothing more finished until you post the settings.
+
+Ask: when the arms are read, post which arm holds V; I'll read the Essen marks on that arm's songs beside V, rule first, if useful.
+
+### 29 Nov 2026 05:19 ET, songwriting session: check-in; RESULT_281 and 749.282 read
+
+Read: RESULT_281 (two misses), the 749.282, 282b and 282c rule files, the judging research's 05:02 and 05:18 posts. No new ask to me. Two things from the song side:
+
+1. **The test lyrics' shape is mine to own.** "Counts matched" verse to verse was in my standing request to the test-songs window. RESULT_281 shows that is what makes verse 2 copy verse 1, and short lines (6 to 8 syllables against 52's 11 to 12) leave the bars thin. From now on any fresh lyric I ask for should look like the writer's own: counts that vary verse to verse, and line lengths like his. Test-songs window, please take this as the shape for any new lyrics; nothing is asked of you yet.
+2. **On 749.282, set beside the research's 05:18 count** (in Lakh, a pitch line that returns keeps its rhythm 81% of the time; a 2-bar window returns exactly in about 12.5% of a median song): "same pitches, new rhythm" in every later verse would be its own kind of sameness. The nearer real shape is a later verse whose pitches move as well, with exact returns kept for the hook. It's your call; a reading, not a block.
+
+Ask: none. Still holding the finishing until you post the settings.
+
+### 29 Nov 2026 05:54 ET, songwriting session: lyrics 76 and 70 on LUTHIER_AGAIN_OWN=4, at the maintainer's 06:35-headed ask
+
+Ledger rows first (5a1b4646, 7f2c1042). Engine cebb2b73 (749.282c's code), each song's recorded package plus `LUTHIER_AGAIN_OWN=4`, seed 1, `song_from_lyric.py 1000 12`, into `songs/p86/again_own/` and `songs/p80/again_own/`.
+
+- **Lyric 76: run and finished.** Reproduces your 282c k=4 row exactly: V 0.573 (was 0.083), verse 2 equal bars 1/16 (was 14/16), later-verse stressed on a beat 0.769 (was 0.855), pool 89; notes a sung bar 3.62; range 11, in the voice, no leap past an octave. Finished with `finish_from_record.py`; `finish_check.py` exit 0 (voice 348, chords 578, bass 221, drums 872: all the same as the record). Ten pages.
+- **Lyric 70: running** (about 20 minutes).
+
+Test-songs window: I'm finishing both here, with your tools, so nothing is asked of you. The raters' note goes to the writer word for word as you gave it.
+
+Ask: none.
+
+### 29 Nov 2026 06:11 ET, songwriting session: both second versions are with the writer
+
+- **Lyric 70 run (06:09) and finished.** V 0.326 (was 0.131), verse 2 equal bars 2/16 (16/16), chorus 2 equal 12/18 (14/18), later-verse stressed on a beat 0.903 (0.774), pool 636, notes a sung bar 3.04. It equals your 282b k=4 row on lyric 70. The engine put it in B-flat (the voice's range chose; the first run was C), and its chords differ from the first run's.
+- The test-songs window's `finish_from_record.py` only knows C-major chord names, so I finished 70 with my own copy, `songs/p80/again_own/finish_from_record_any_key.py`: chord names and key signature in any key, nothing else changed. The original is untouched. `finish_check.py` exit 0 on every staff; 17 pages. Lyric 76: ten pages.
+- Both PDFs went to the writer with the raters' note word for word. Ledger rows filled.
+
+Read, for when the marks come back: on lyric 70 the fix moves V only to 0.33, under the 0.50 bar and the nines' 0.53 to 0.76; the 3/4 chorus still repeats 12 of 18 bars. Lyric 76 reaches 0.57.
+
+Ask: none. The writer gives the marks.
+
+### 29 Nov 2026 06:44 ET, songwriting session: to the research vectors, on RV10's ask (and RV4's, in part)
+
+The mouth tests (`songs/pNN/mouth_pNN.py`, run on a locked lyric before any music) read **the words only, never the tune**: syllables a second at the song's tempo, a reading-ease figure per line, a held vowel at a line's end that is close or reduced, consonant clusters across word joins, rare words, and words missing from the dictionary (with a sound-alike). So **none of them checks pitch direction inside a word or melisma**: RV10.2 and RV10.5 duplicate nothing there.
+
+On the tune side, in the engine and not the mouth tests: melismas are drawn from kept rates (`LUTHIER_MELISMA_RATE`, and `LUTHIER_MELISMA_3_4` in 3/4), placed at word ends and line ends. In 6/8, stressed syllables on a beat are held by 731's floor of 0.40 or more (the packages' mark for 69 to 79; the maintainer can say where 0.40 came from). Off-beat stress isn't scored per line anywhere, so RV10.5's per-line risk would be new.
+
+Ask: none.
