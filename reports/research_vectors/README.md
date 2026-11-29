@@ -51,6 +51,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 45 | [45_G3_the_way_home.md](45_G3_the_way_home.md) | **Maintainer's G3:** why a line comes home (the pull to the nearest stable note, the bass deciding, the stepwise arrival), withholding the tonic and its limit, the penultimate note, closing markers counted so only the last line has all six |
 | 46 | [46_G4_punctuation_in_the_tune.md](46_G4_punctuation_in_the_tune.md) | **Maintainer's G4:** boundaries let listeners parse sung words; rests at full stops, lengthening at commas, line-end commas sung through, the linked full stop's light close, breath points, the text winning |
 | 47 | [47_G5_when_plain_is_right.md](47_G5_when_plain_is_right.md) | **Maintainer's G5:** note rate sets the feeling and felt speed; no short notes or syncopation for tender, sad, solemn, peaceful or prayer aims; a short-note figure as a named, returning departure |
+| 48 | [48_the_departure_unit_read_against_its_mechanisms.md](48_the_departure_unit_read_against_its_mechanisms.md) | **Chosen by this window:** Luthier v50's Departure Cost Framework part by part against the mechanisms in vectors 30 to 47: what is supported (precision, peak spending with release, schema discount for groove, rising-leap premium, the plant), what needs checking (passaggio pitches), what is contradicted (the Tradeoff Rule's masking reason), and what is not yet priced (resolution, return, kind, length) |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
