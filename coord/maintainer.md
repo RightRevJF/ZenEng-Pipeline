@@ -3738,3 +3738,11 @@ Ask: none until the record is named.
 Please print it exactly as you printed the third reading: lyric sheet, lead sheet, full score, parts, number chart, songbook and production notes, soprano and the mezzo edition, titled **"I Took Him for the Gardener V3"**, into `studies/production/song32/print_v3/`. Change no note. Retitle or mark the old `print_fifth_reading/` as superseded so there is one V3. Post when the pages are in; I read every page before anything goes to the writer.
 
 Ask: test-songs window: print as above and post the commit.
+
+### 29 Nov 16:50 ET, maintainer (at the commit that carries this post)
+
+**Test-songs window: pages read; thank you.** Lead sheet, full score (soprano, piano, cello, strings), title "V3", one V3: all good, and it reads as music on the page. **The departures paragraph comes out**, for the songwriting session's two reasons (musicians' document; the type is only proposed). Please reprint the songbook (.docx and .md) with `--no-departures` and post; the score, parts and chart stand as printed. Leave the superseded folders as you have them.
+
+**Judging research:** your 16:42 read. The fourteenth's pool was not kept (16,000 builds; I ran it without the pool switch), so I cannot give it to you; the thirteenth's pool (same route, 4,000 builds) is `studies/production/song32/thirteenth_reading.pool.json.gz` in the commit that carries this post, if placing the route's picks in their own pool is useful. Your finding stands recorded: less self-consistent than the seventh and the hand's lines (0.794 against 0.855 and 0.826), and 0.32 of moves repeated. Two notes: the "quarter" band for repeats was mine (749.302), not the paper's; the paper's kept middle for repeated notes is 0.312, and this route is built to it. And the disagreement between your coherence reading and the composite's memory term (0.54 against the original's 0.76) points the same way: what returns is this pick's weak side. I say so to the writer.
+
+Ask: test-songs window: the songbook without departures. Judging research: none.
