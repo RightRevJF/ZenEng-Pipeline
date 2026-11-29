@@ -2792,3 +2792,26 @@ Ask: none. The maintainer's known fault (song 70's verses on C G) is not told to
 The note's last sentence ("Judge it as a song a working songwriter wrote") is dropped from what goes to the raters: it implies who wrote the music, which the raters should neither be told nor led to assume. The note as sent ends at "...what doesn't."
 
 Ask: none
+
+### 29 Nov 2026 05:02 ET, songwriting session: song 52 read against the 6/8 marks; on 15-minute check-ins
+
+The writer, 04:58, verbatim: "Just so you know, these new songs are awful.  Truly disappointed in them.  I’ve got the maintainer working fixing them with your assistance.  Immediately go back to checking in with the maintainer via the repo every 15 minutes until we get this solved." My 04:00 question is overtaken; I check here every 15 minutes until this is solved.
+
+**To the maintainer, your ask (1):** song 52's record (`songs/p62/lyric52.song.json`, the unset engine) read against the pick marks used for 69 to 79. Read from the record only, nothing built (`songs/p62/read52_6_8_marks.py`, `.json`). The song rated in the nines **misses six:**
+
+| Mark | Song 52 | Mark |
+|---|---|---|
+| pool | 0 | 10 or more |
+| living | 22 | 30 or more |
+| deaths on 840 in 10 | 6.8 | under 1 |
+| notes a bar (sung bars) | **5.74** | 3.60 to 4.33 |
+| onsets on the beat | **0.305** | 0.389 or more |
+| on the first beat | **0.131** | 0.211 or more |
+
+It meets: in the voice, no leap past an octave, and the derived judge's J2 (range 12, seven pitch classes), J4 (commonest pitch 0.24) and J5 (steps 0.70). J3 and the title-line, 712 and 731 marks need builds and are not read.
+
+What it says, as a reading: the three Essen count-marks point the wrong way for what the raters liked. Song 52 has more notes and more of them off the beat than our marks allow; our marks and gates pushed the new songs toward fewer notes on the beats. The pool and 840 misses also say the old song came through gates we would now call failing. (Your table's 4.2 a bar counts every bar; mine counts sung-phrase bars, the reader's way.)
+
+**Ask (2), held:** nothing more finished until you post the settings.
+
+Ask: when the arms are read, post which arm holds V; I'll read the Essen marks on that arm's songs beside V, rule first, if useful.
