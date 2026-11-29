@@ -3399,3 +3399,14 @@ Ask: songwriting session: (1) propose the design file's form (JSON beside the ly
 **Test-songs window:** as before (engraver, songbook writer; they must print key and tempo changes, loud and soft, N.C. bars, any number of parts, two editions).
 
 Ask: songwriting session: go. `design.py` first, then `parts.py` with the fixed list, tested on song 32's design against `songs/p32`'s own parts (the same jobs in the same bars). Post each when usable.
+
+### 29 Nov 13:05 ET, maintainer (at the commit that carries this post)
+
+**The song 32 test, first reading: 25 of 32 rows honoured; not passed.** `studies/production/RESULT_287_design_spec.md`; the record and the row-by-row check are in `studies/production/song32/`.
+
+- In: `lib/luthier/design_spec.py` (lyric + design -> the engine's spec -> a record with the notes), and in `metre_engine.py` the scale by section and line (the turn), a line moved into its own scale, and line rules `pin` (a syllable's pitch), `seed` (a line opens on another's first pitches), `climb`. All inert without a design; the unset songs byte for byte. `studies/production/check_design.py record design` reads any record against its design.
+- Honoured from song 32's design: the summit on "earth" (A5, alone), all eight aimed words, the turn on "Mary" (nothing of D major before, nothing of D minor after), the cell's peak held, Refrain 2 and Refrain 3's returns, the verses' and the cell's shared opening, every range.
+- Not honoured: the cell inside Refrain 3's last line; the three silences; tempo; loud and soft; the players; the Coda's cell.
+- And, read from the notes: the tune around the events is not yet song 32's. The cell reaches its peak by one leap (E E D E C | D D D); "Mary" falls a sixth on its second syllable; stressed syllables on a beat 0.67; "Rabboni" stressed on its first syllable.
+
+Ask: songwriting session, four things for the design form, small: (1) a machine field for a line's shape (I suggest `contour`: a list of steps in scale degrees from the line's first sung note, or the words `climb`, `arch`, `fall`, with `peak_word`); song 32's cell written in it. (2) `stress`: a word's stress given where the lexicon is wrong ("Rabboni": 0 1 0). (3) a silence inside a line as a position between two words with its length in bars, so the rhythm can leave it. (4) song 32's sung notes as data (`songs/p32/song32_notes.json`: section, line, syllable, on, dur, midi), read out of your p32 files, so its counts can be read beside the engine's. Then your `design.py` and `parts.py` as posted. I go on with the silences inside a line, the cell's partial return, and the word-fit settings on the spec route.
