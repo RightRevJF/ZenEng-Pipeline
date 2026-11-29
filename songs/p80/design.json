@@ -741,5 +741,105 @@
    "key_word": "know",
    "high_point": "Chorus 4 line 6"
   }
+ },
+ "departures": {
+  "status": "proposed by the songwriting session, 29 Nov; the type was never asked at intake, so the type, the profile departures and the grid breaks are the writer's to choose",
+  "type": {
+   "primary": "Anthem",
+   "secondary": null,
+   "architecture": null,
+   "proposed": true,
+   "why": "I to we, the room's declaration, the largest peak at the final chorus (Table A's A)"
+  },
+  "budget": {
+   "total": 8,
+   "per_moment": 3,
+   "schema_discount": null,
+   "source": "Window 19.9 s3; 19.10 (no discount for Anthem)"
+  },
+  "familiar": {
+   "profile": "fix 80 corpus profile",
+   "class": "pop 3/4",
+   "bands": "middle half on every feature not chosen"
+  },
+  "chosen": [
+   {
+    "id": "D1",
+    "dimension": "arrangement",
+    "what": "the speakers cut out: the band silent from Bridge line 2 through Chorus 3 (the singer alone, then the crowd alone)",
+    "at": {
+     "section": "Bridge",
+     "line": 2
+    },
+    "price": 2,
+    "row": "19.8: breaking the Anthem's ascending arc at a structural moment, 1 to 2",
+    "discount": 0,
+    "entries": [
+     "silences[0]",
+     "silences[1]",
+     "silences[2]"
+    ],
+    "why": "the lyric's own event: the PA cuts and strangers carry the song; one absence, priced once"
+   },
+   {
+    "id": "D2",
+    "dimension": "harmonic",
+    "what": "the key lifts a whole step, B-flat to C, as the band crashes back",
+    "at": {
+     "section": "Chorus 4",
+     "line": 1
+    },
+    "price": 3,
+    "row": "19.5: modulation to a non-parallel key, 3",
+    "discount": 0,
+    "entries": [
+     "key.turns[0]"
+    ],
+    "why": "the room lifts when the band returns to the crowd's song"
+   },
+   {
+    "id": "D3",
+    "dimension": "melodic",
+    "what": "the summit, D5 on 'know'",
+    "at": {
+     "section": "Chorus 4",
+     "line": 6,
+     "word": "know"
+    },
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio (Module 11.2 female row: break 69 (A4), final-chorus top 72 (C5))",
+    "discount": 0,
+    "entries": [
+     "summit"
+    ],
+    "why": "'now I'd know you anywhere': a stranger's face known"
+   }
+  ],
+  "profile_departures": [],
+  "grid_breaks": [],
+  "plant": {
+   "kind": "none"
+  },
+  "hook_moment": {
+   "at": {
+    "section": "Chorus 4",
+    "line": 1
+   },
+   "target": "at or near per_moment",
+   "row": "19.9 s4 practical test"
+  },
+  "spent": {
+   "by_writer_draft": {
+    "total": 8,
+    "left": 0,
+    "most_at_one_moment": 3
+   },
+   "note": "the engine writes this block from the build"
+  },
+  "flags": [
+   "the draft spends the whole total on three departures; no room is left for a profile departure or a grid break. If the writer wants either, one of D1 to D3 must cost less (the lift as a parallel move is not possible from major; the summit at C5 is still 3; D1 as a thinning rather than a stop would be 1)",
+   "Chorus 4 line 1 (lift 3, band re-entry 0: the Anthem's arc rising to its final chorus is the type's own baseline) is at the ceiling of 3; the summit five lines later is also 3, so the final chorus spends at the ceiling twice",
+   "D3: D5 is over Module 11.2 female row: break 69 (A4), final-chorus top 72 (C5); in the original B-flat the summit would have been C5"
+  ]
  }
 }

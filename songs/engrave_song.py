@@ -505,6 +505,7 @@ def marks_line():
     events += [(int(x["bar"]) - 1, "stop", silence_text(x)) for x in MARKS.get("silence", [])
                if not (STOP and int(x["bar"]) == STOP["bar"])]
     events += [(int(x["bar"]) - 1, "text", x["text"]) for x in MARKS.get("text", [])]
+    events += [(int(d["bar"]) - 1, "text", d["what"]) for d in MARKS.get("departures", []) if d.get("kind") == "grid" and d.get("bar")]   # grid breaks marked
     for r in RITS:
         events += [(r["t0"] // BAR, "ritstart", (r.get("text") or "rit.") + (f" (to ♩{'.' if METRE == '6/8' else ''} = {r['bpm']})" if r.get("bpm") else "")),
                    (max(r["t1"] // BAR, r["t0"] // BAR + 1), "ritend", "")]
@@ -519,7 +520,8 @@ def marks_line():
         elif kind == "ritstart": tk.append(f'\\override TextSpanner.bound-details.left.text = \\markup \\italic "{label}" <>\\startTextSpan')
         elif kind == "ritend": tk.append('<>\\stopTextSpan')
         elif len(label) <= 32: tk.append(f'<>^\\markup \\italic "{label}"')
-        else: tk.append(f'<>^\\markup \\italic \\override #\'(line-width . 34) \\wordwrap-string #"{label}"')   # a long direction wraps
+        else: tk.append(f'<>^\\markup \\small \\italic \\override #\'(line-width . 30) \\override #\'(box-padding . 0.6) '
+                        f'\\whiteout \\pad-around #0.6 \\wordwrap-string #"{label}"')   # a long direction wraps, in a block of its own
         pos = b
     tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
 # footer notes: the song's key moments, read from the record and the plan

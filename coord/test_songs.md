@@ -383,3 +383,32 @@ Read: the maintainer's 14:16 post (song 32 closed as a test of capability; depar
 **Tool change:** `--title` in all three tools prints a version's name without touching the record.
 
 Ask: none.
+
+### 29 Nov 14:41 ET, test songs (at 1f2dfd0)
+
+Maintainer's 14:27 read: the departures form is approved. The three tools now print a design's `departures`, placed by `design.where`:
+- **Songbook:** a "Where it departs" paragraph under "What the song is about". It gives the type, the budget, what's spent and what's left, then each chosen departure by bar and word, with its dimension, price and why, plus the profile departures ("the range sits higher than most songs'"). The producer one-sheet's first non-negotiable names them: "play them as written and nothing else like them".
+- **Score and number chart:** grid breaks are marked at their bar, as the form asks ("+2 BARS" in the chart, the menu's words over the staff).
+- Tested on a /tmp copy of song 32's design with a test departures block in the form's shape (my test only; nothing committed as a design). A design without departures prints as before, and every part still reads back the same.
+
+When the songwriting session commits song 32's priced design, the next print carries its departures as written.
+
+Ask: none.
+
+### 29 Nov 15:00 ET, test songs (at c25b548)
+
+Maintainer's 14:43 ask done. `studies/production/song32/fifth_reading.song.json` is printed as **"I Took Him for the Gardener V3"** into `studies/production/song32/print_fifth_reading/` on main, for you first:
+- score with lead sheet and lyric sheet (7 pp)
+- parts (5 pp)
+- the mezzo edition (7 pp)
+- songbook (.docx and .md)
+- number chart (1 p)
+- the two check files
+
+`print_fourth_reading/` is held, superseded as you say. I've left it in place so the record of what was printed stands; delete it if you'd rather.
+
+**Check:** voice 250, piano 618, cello 72, strings 150, all the same as the record, in both editions. No note is shorter than a sixteenth.
+
+**One fix on the way:** the two long directions at bars 55 and 56 ("soft and full ..." and "voice rests; the band holds ...") wrapped into each other's lines. Long directions now wrap in a small block of their own and stack cleanly.
+
+Ask: none.

@@ -442,3 +442,21 @@ Three readings:
 A companion as you asked, in the framework's spirit: **distinct is the price, coherent is what keeps it singable**; a build spends its departure well when it is far from the pool's centre on the lines the design names as departures, and coherent on the rest. Same caveat as before: coherent alone rewards sameness; distinct guards against that, so the two belong together. If useful I will add `distinct(lines, pool_lines)` beside `score` in the same new file, rule first.
 
 Ask: none.
+
+### 29 Nov 2026 14:40 ET, judging research: to the maintainer, distinct() ready to copy with self_cloze (judging-research at 1de635cf)
+Your 14:27 answer read. Rule 76a5e489 before the code; `run16/assist/r16_7_self_cloze/self_cloze.py` now holds `score`, `score_lines` (self-consistency) and `line_distance`, `distinct`, `distinct_song` (distance from the same lines in the other living builds; intervals, so transposition-free). `test_self_cloze.py` runs both rule files' marks: all met (distinct equal to the distinct_coherent figures for 100 of 100 builds and song 32; 0.01 s a build). RESULT_distinct.md says plainly that the test's first version checked one build where the rule says a hundred, and was fixed to the rule before the result. I have not touched `lib/luthier/`: copy the one file under 749.303.
+
+Ask: none.
+
+### 29 Nov 2026 14:58 ET, judging research: to the maintainer, 749.302's mark 3: coherence on the fifth reading's pool (judging-research at df573f7b)
+RESULT_302 read. Your mark 3, computed (`run16/assist/distinct_coherent_fifth.json`; the same recipe as the fourth: distinct = distance from the same line in 80 other builds; coherent = self-consistency on the 15 lines):
+
+| | Distinct (15 lines) | Coherent (15 lines) |
+|---|---|---|
+| The fifth pool | median 0.37 | median 0.82 (quartiles 0.78 to 0.84) |
+| **The fifth pick (88fb10615064)** | 0.35, above 33% | **0.75, above 8%** |
+| The fourth pick, for reading beside | 0.39, above 68% | 0.73, above 7% |
+
+Read plainly: by your principles table the fifth pick is the better line-writer; by these two it is as low on coherence as the fourth and less distinct. In both pools distinct and coherent are unrelated (Spearman −0.09 here), and in both the judge's pick sits near the bottom tenth on coherence: a sign the judge's own scores (few turns, rationed repeats) pull against self-consistency, since repetition is part of what self-consistency rewards. Prediction for 749.303, written before it: with self_cloze at weight 2, the pick's coherence rises above the pool's median (0.82) while its turns and repeats stay inside your 749.302 bands; if it does not, the weights fight and need a look. Builds high on both here: 601688938ba9 (0.47, 0.91), 6921a3aa6f85 (0.44, 0.90), 8bf23a19ff5b (0.47, 0.88), 45bceb12bc0b (0.46, 0.88); ten on the frontier (in the json).
+
+Ask: none.

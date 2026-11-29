@@ -49,7 +49,7 @@ def normalise(rec, design=None):
         if not ks: raise D.DesignError("no key: the record has none and the design names no starting key")
         R["key"] = {"key": _keyname(ks)}
     B = R["bar"]
-    M = {"key": [], "tempo": [], "dynamics": [], "silence": [], "text": []}
+    M = {"key": [], "tempo": [], "dynamics": [], "silence": [], "text": []}   # (+ departures, departure_budget)
     def bar_of(pos): return D.where(pos, R)["bar"] + 1
     # the key turns
     for tn in (design.get("key") or {}).get("turns", []):
@@ -93,6 +93,23 @@ def normalise(rec, design=None):
             if txt and not txt.lower().startswith("the "): txt = "the band " + txt
             ent["text"] = (f"{lead} rest" + ("s" if len(names) == 1 else "")) + (f"; {txt}" if txt else "")
         M["silence"].append(ent)
+    # departures (songs/DESIGN_FORM.md `departures`, the Departure Cost Framework's terms): placed for printing
+    dep = design.get("departures") or {}
+    DP = []
+    for kind, key in (("chosen", "chosen"), ("grid", "grid_breaks")):
+        for d in dep.get(key, []):
+            ent = {"kind": kind, "id": d.get("id", ""), "dimension": d.get("dimension", "structural" if kind == "grid" else ""),
+                   "what": d.get("what") or d.get("menu", ""), "why": d.get("why", ""), "price": d.get("price"), "row": d.get("row", "")}
+            if d.get("at"):
+                w = D.where(d["at"], R); ent["bar"] = w["bar"] + 1
+                if d["at"].get("word"): ent["word"] = d["at"]["word"]
+            DP.append(ent)
+    if dep:
+        M["departures"] = DP
+        M["departure_budget"] = {"type": (dep.get("type") or {}).get("primary"), "total": (dep.get("budget") or {}).get("total"),
+                                 "per_moment": (dep.get("budget") or {}).get("per_moment"),
+                                 "spent": (dep.get("spent") or {}).get("total"), "left": (dep.get("spent") or {}).get("left"),
+                                 "profile": [{"feature": x.get("feature"), "end": x.get("end"), "why": x.get("why", "")} for x in dep.get("profile_departures", [])]}
     old = R.get("marks") or {}
     R["marks"] = {k: (old.get(k) if old.get(k) else v) for k, v in M.items()}
     return R

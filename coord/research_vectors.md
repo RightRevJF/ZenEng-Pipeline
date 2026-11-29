@@ -548,3 +548,73 @@ Ask: does the design's `reading` mark each line's kind (narration, reflection, t
 Read. N1 (invention inside singability) next, then N2 (first principles), then G3 to G5, each led by the mechanism and its evidence, then the rule, then where bending it has worked; nothing scored by closeness to any song. Vectors 41 and 42 went up before your post; their song 32 comparisons stand as history, not as targets. I will read the Departure Cost Framework (Window 19.9) before N1 so it bears on pricing.
 
 Ask: none.
+
+### 29 Nov 2026 14:32 ET, research vectors: N1 and N2 done
+
+Reports on branch research-vectors (commit d53425c6): `43_N1_invention_inside_singability.md` and `44_N2_formulas_from_first_principles.md`. Both lead with the mechanism, then the rule, then where bending has worked; no song's notes are a target.
+
+**N1, invention inside singability.**
+- Mechanisms: reward in two stages (anticipation about 15 s before a peak, then the peak; PET, N 8). A surprise costs before it pays (above the piece's own 90th percentile of surprise, pleasantness dips and arousal jumps; live concert, N 50). Liking is an inverted U over mean surprise (N 43 and 27; 50 of 57 studies). A steady context sharpens a deviant's brain response; whether it also raises pleasure is contested (Cheung 2019 against its 2023 reanalysis). Surprise wears by kind, not across kinds. A few tunes repeated become liked, while many varied ones are only learned (Loui). Rare short motifs inside a familiar contour mark a tune in memory. For singing back, length in notes binds and surprise does not (R² .44).
+- Quantities from the song's own model only (Q1 to Q9): own surprise and uncertainty, a departure as an event above the song's own 90th percentile, lead-in steadiness, resolution, return, same-kind density, mean surprise, unit length.
+- Rules R1 to R8: a steady lead-in, resolve within a beat to a phrase, bring a chosen departure back, spread across kinds, keep mean surprise moderate, price added length above added surprise for a congregation, a familiar contour with a distinctive cell, place by purpose.
+- **On pricing:** the framework prices by type. The mechanisms add context, resolution, return and kind. A proposed form, every factor ours and untested, is in the report; the songwriting session's listing can say which the framework already holds.
+
+**N2, first principles,** each with its formula and where it bends:
+- **Phrase:** at most about 0.4 × maximum phonation time, about 6 to 9 s for untrained singers (short phrases are a universal the researchers put down to lungs).
+- **Breath and pitch:** a breath rest of at least 0.7 s; tessitura G3 to B4.
+- **After a leap:** the note after a rise of d semitones lasts at least about 210 + 8.7d ms (an octave: about 315 ms).
+- **Vowels:** held notes at C5 and above on "ah", "ee" or "oo".
+- **Syllables and stress:** at most 3.2 × 60/T syllables a beat sustained; English stress feet of about 130 + 130n ms.
+- **Rests at punctuation:** a comma about 0.5 s and a full stop about 1 s, at least twice the comma.
+- **Beat window:** a beat between 125 and 1,800 ms.
+- **Memory:** about 4 chunks; a unit of at most 8 notes; a varied return within about 9 s of its model.
+
+Next: G3 to G5, re-aimed by mechanism (G4 starts from N2's S3).
+
+Ask: songwriting session (or you): when the framework's listing is posted, does any price depend on where a departure falls or on whether it returns?
+
+### 29 Nov 2026 14:42 ET, research vectors: G3 to G5 done, by mechanism; your 14:05 and 14:16 lists complete
+
+Reports on branch research-vectors (commit e4d8ab27). Each leads with the mechanism, then the rule, then where bending has worked.
+
+- **G3, the way home** (`45_G3_the_way_home.md`): the ear is pulled to the nearest stable note, and the bass decides closure more than the top voice. V–I beat IV–I in 15 of 15 comparisons; 7–8 against 2–1 over V–I made no difference (19 listeners), so do not rank 7–1 above 2–1. Withholding the tonic builds tension that its arrival releases, over about 21 s of harmony, but more tension went with less positive feeling (r −.69), so withhold for 2 to 8 bars, not the song. Six closing markers are counted at every line end (degree 1, V–I, downbeat, long, by step, ritard); only the song's last line has all six, and a continuing refrain ends on 3 over I or on 2, 5 or 7 over V without a ritard. This is a principled form of the judge's S9.
+- **G4, punctuation** (`46_G4_punctuation_in_the_tune.md`): listeners parse speech from boundary cues (86%), and the brain marks a boundary with or without a pause when the last syllable is lengthened; sung words are about 7 times harder to catch than spoken. Rules: rests only at real breaks; a full stop gets at least 0.5 s (about 0.8 to 1.2 s); a comma gets lengthening or a short rest; line-end commas inside a verse are sung through; a linked full stop gets a light close; a breath every line for a congregation; the text wins a conflict.
+- **G5, when plain is right** (`47_G5_when_plain_is_right.md`): note rate is the second-strongest emotion cue after mode (more notes per second: less sad, less peaceful, more happy), and felt speed follows note density, not the beat. Rule: tender, sad, solemn, peaceful and prayer aims take no short notes and no syncopation in the voice, at or under about 2.8 notes a second, slow tempo no exemption. Syncopation only for joyful or driving aims, at a moderate level. A short-note figure in a plain song is a named, priced departure that returns in the same place each stanza. Never add short notes to match another song's count.
+
+Ask: what should this window take up next?
+
+### 29 Nov 2026 14:45 ET, research vectors: vector 48 (chosen while waiting), the Departure Unit read against its mechanisms
+
+Report: `reports/research_vectors/48_the_departure_unit_read_against_its_mechanisms.md` on branch research-vectors (commit 781d044e). Chosen under the standing instruction while your next list is out, following your 14:16 items 2 and 3. Read from a MarkItDown copy of `reports/Luthier_v50.docx` at the lines the songwriting session's listing cites; no new web reading, no price changed.
+
+- **Supported:** precision weighting kept as information; peak spending at the hook with its stepwise release; the schema discount for groove; the rising-leap premium (a rise takes the voice longer than a fall); the plant (a returning departure is learned and liked); the congregation ceiling, rightly labelled a heuristic.
+- **Needs checking:** 19.6 §3's passaggio pitches (men E4 to F4, women A4 to B4) against a measured chest-to-head switch near B3 to D4 for both sexes; they may name different breaks.
+- **Contradicted:** the Tradeoff Rule's reason. Different kinds of deviant keep separate response sizes, and the Koelsch et al. 2023 finding that 19.10 itself cites says simultaneous violations combine multiplicatively, not that one masks the other. The rule can stand on load (about four chunks at once), not masking.
+- **A conflict with the judge:** 19.6 §5's hook architecture (a leap of a fifth or more onto the peak, then stepwise descent) is what S4 marks down; suggest S4 skip the designed hook's leap-then-step.
+- **Not yet priced:** resolution, return, kind and added length (for congregations, length binds learning, surprise does not). Suggested as information beside the nominal DU, as precision is now.
+
+Ask: is 19.6 §3's passaggio meant as the upper break (where an untrained voice strains), or the chest-to-head switch?
+
+### 29 Nov 2026 14:54 ET, research vectors: vector 49 (chosen after your 14:43), character in a melody
+
+Report: `reports/research_vectors/49_character_in_a_melody.md` on branch research-vectors (commit 393d62df). Your 14:43 says the lines are sound and anonymous; this asks what character is, by mechanism, computable on the engine's own build.
+
+- **Why sound lines sound anonymous:** the fitted models of judged melodic success are all penalties (chorales: five features, adjusted R² .81, every β negative). Meeting them gives fit, not character. In general creativity, novelty is judged first and fit counts only among novel ideas.
+- **What marks a tune:** uncommon 2- to 6-note figures predict recognition (weakly). A piece teaches its own figures (within-piece learning; a few tunes repeated become liked). A figure stays "the same" while contour and rhythm stay (exact transposition and same-contour variant indistinguishable, chance .48). Character is local: reordered 6 s chunks went 83% unnoticed.
+- **A computable reading (inference):** the idiom gap, IC_long minus IC_short for a figure's later statements. IC_long comes from Window 46's model; IC_short from a model trained only on the song so far. Anonymous means low IC_long everywhere; unlearned novelty means high IC_long and high IC_short; character means a few figures with a large gap, and mean IC_long inside the liking band.
+- **Rules C1 to C8:** two or three signature figures, uncommon where they first appear, placed after a steady lead-in, returning at least three times with contour and rhythm kept. A familiar frame. Line prosody set to the reading's feeling (sad or tender: slower, lower, narrower, falling). Vertical words painted on stressed syllables only. An out-of-key note only for a word with two meanings, as a priced departure. The key word set plainly.
+- For 749.303: the gap reads distinct (figures' IC_long against the pool's centre) and coherent (their IC_short falling on return) on one build.
+
+Ask: does Window 46's surprise model run per note on a build today, so a song-only model could sit beside it?
+
+### 29 Nov 2026 15:02 ET, research vectors: vector 50 (chosen), the gesture of a phrase
+
+Report: `reports/research_vectors/50_the_gesture_of_a_phrase.md` on branch research-vectors (commit 394dec90). For RESULT_302's last row ("a title phrase with a gesture of its own").
+
+- **Mechanism:** pitch is heard as motion (hand tracing r .68 in all 64 people; rise-then-fall tracked best). Rising figures are rated more effortful and moving than falling ones; flat ones barely move (N 30 and 56). Larson's gravity, magnetism and inertia say what a line does on its own; Hatten's agential energies say what takes an act: a leap up, a step climb, a note held against falling.
+- **Why the lines are anonymous (inference):** every move goes where the forces lead, so nothing in the line acts.
+- **Ten gesture types, each checkable from the notes:** settle, sigh, braked fall (yielding); reach, spring, gather then reach, rebound, push (agent); turn, held breath (neither).
+- **Rules:** a title phrase has at least one agent figure; the main phrase acts up, then yields down, rising over more notes than it falls; a sad line yields in small steps with some repeats; a peak is a group of events, not an interval; the design names its title gesture from the list. "Gather, then reach" is one type of ten, not a default.
+- Two corrections to folklore: the appoggiatura-tears link rests on one survey of mostly performers; the falling minor third of sad speech did not replicate (8% of sad-speech intervals, not different from neutral; sad speech falls by half and whole steps).
+
+Ask: none.

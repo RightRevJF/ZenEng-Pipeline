@@ -565,5 +565,114 @@
    "key_word": "Singer",
    "high_point": "Verse 6 line 7"
   }
+ },
+ "departures": {
+  "status": "proposed by the songwriting session, 29 Nov; the type was never asked at intake, so the type, the profile departures and the grid breaks are the writer's to choose",
+  "type": {
+   "primary": "Narrative",
+   "secondary": null,
+   "architecture": null,
+   "proposed": true,
+   "why": "a parable told verse by verse with no chorus: the story carries it (Table A's N)"
+  },
+  "budget": {
+   "total": 8,
+   "per_moment": 4,
+   "schema_discount": null,
+   "source": "Window 19.9 s3; 19.10 (no discount for Narrative)"
+  },
+  "familiar": {
+   "profile": "fix 80 corpus profile",
+   "class": "folk 6/8 (Essen)",
+   "bands": "middle half on every feature not chosen"
+  },
+  "chosen": [
+   {
+    "id": "D1",
+    "dimension": "arrangement",
+    "what": "the band stops for one bar; the voice sings 'the sound' alone",
+    "at": {
+     "section": "Verse 4",
+     "line": 8,
+     "bar_of_line": 2
+    },
+    "price": 2,
+    "row": "19.8: breaking the type's dynamic arc at a structural moment, 1 to 2 (a full stop is the top of the range)",
+    "discount": 0,
+    "entries": [
+     "silences[0]",
+     "aimed[1]"
+    ],
+    "why": "the deaf man's discovery, 'the shape was in the sound', heard over nothing"
+   },
+   {
+    "id": "D2",
+    "dimension": "melodic",
+    "what": "the summit, D5 on 'Singer'",
+    "at": {
+     "section": "Verse 6",
+     "line": 7,
+     "word": "Singer"
+    },
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio (Module 11.2 female row: break 69 (A4), final-chorus top 72 (C5); D5 is 5 semitones over the break)",
+    "discount": 0,
+    "entries": [
+     "summit"
+    ],
+    "why": "where the meaning becomes something hands do: the Singer needed hands"
+   },
+   {
+    "id": "D3",
+    "dimension": "arrangement",
+    "what": "verse 6 drops from f to p, back to guitar and voice",
+    "at": {
+     "section": "Verse 6"
+    },
+    "price": 1,
+    "row": "19.8: breaking the arc at a structural moment, 1 to 2 (a drop, not a stop)",
+    "discount": 0,
+    "entries": [
+     "dynamics[6]"
+    ],
+    "why": "the teller becomes the witness: 'the voice is real' is said close, not shouted"
+   }
+  ],
+  "profile_departures": [],
+  "grid_breaks": [],
+  "plant": {
+   "kind": "motif",
+   "seed": {
+    "section": "Verse 1",
+    "line": 1
+   },
+   "pays": {
+    "section": "Verse 6",
+    "line": 8
+   },
+   "row": "11.21",
+   "why": "the cell seeded in every verse comes home at the end (title_cell.returns)"
+  },
+  "hook_moment": {
+   "at": {
+    "section": "Verse 6",
+    "line": 7,
+    "word": "Singer"
+   },
+   "target": "at or near per_moment",
+   "row": "19.9 s4 practical test",
+   "note": "by §1.2 the hook section of a song with no chorus and no refrain is the first stanza's last couplet; the spend peaks at the summit instead. The writer says which: the turn as the hook, or a spend at Verse 1's last couplet"
+  },
+  "spent": {
+   "by_writer_draft": {
+    "total": 6,
+    "left": 2,
+    "most_at_one_moment": 3
+   },
+   "note": "the engine writes this block from the build; these are the draft's own sums"
+  },
+  "flags": [
+   "D2: D5 is over Module 11.2 female row: break 69 (A4), final-chorus top 72 (C5); the voice's range in this design was set to D5 by hand. Either the summit comes down to C5 (still 3 semitones over the break, price 3) or the writer sets a row whose top reaches D5"
+  ]
  }
 }
