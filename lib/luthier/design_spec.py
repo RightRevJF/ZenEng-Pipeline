@@ -147,10 +147,10 @@ def run(lyric, design, N=1000, judge=True, keep=False):
         for c in E._pool:
             L_ = collections.OrderedDict()
             for n in c["notes"]: L_.setdefault((n["sec"], n["line"]), []).append(n)
-            g = J.gate(L_, spec["line_rules"], copies, spec["registers"])
+            g = J.gate(L_, spec["line_rules"], copies, spec["registers"], leaps=not paper)
             if g: rows.append((None, g, c)); continue
             t, per = J.score(L_, spec["line_rules"], ctx, copies)
-            if paper: ck = J.checklist(L_, ctx, copies); per = dict(per, checklist=ck); t = sum(1 for x in ck.values() if x is not False) + t      # a build missing an item ranks under one that meets it; the score orders builds that meet the same number
+            if paper: ck = J.checklist(L_, ctx, copies); rd_, in_ = J.invariants(L_); per = dict(per, checklist=ck, invariants=rd_, inside=in_)      # 749.305: Module 0.4's bands are the gate; the checklist is printed and ranks nothing
             rows.append((t, per, c))
         ok = [x for x in rows if x[0] is not None]; pool_read = None
         if ok and paper:      # 749.303 form 7 (Module 27.16's reading against the pool): among builds level on the checklist, the most distinct that is no less coherent than the pool's middle
@@ -160,15 +160,16 @@ def run(lyric, design, N=1000, judge=True, keep=False):
                 d = collections.OrderedDict()
                 for n in c["notes"]: d.setdefault((n["sec"], n["line"]), []).append(n["p"])
                 return {k: d[k] for k in keys if k in d}
-            LS = [L(x[2]) for x in ok]; step = max(1, len(ok) // 80); others = LS[::step][:80]
-            coh = [PR.score_lines([l[k] for k in keys if k in l]) or 0.0 for l in LS]
-            dis = [PR.distinct_song(l, {k: [o[k] for o in others if o is not l and k in o] for k in keys}) or 0.0 for l in LS]
-            met = [sum(1 for v in x[1]["checklist"].values() if v is not False) for x in ok]; top = max(met); cm = statistics.median(coh); sm2 = statistics.median(x[0] for x, m in zip(ok, met) if m == top)
-            cand = [j for j in range(len(ok)) if met[j] == top and coh[j] >= cm and ok[j][0] >= sm2] or [j for j in range(len(ok)) if met[j] == top]
-            jb = max(cand, key=lambda j: (round(dis[j], 6), round(ok[j][0], 6), -ok[j][2]["charge"]))
-            rk = lambda xs, v: round(sum(1 for q in xs if q < v) / len(xs), 3)
-            pool_read = dict(checklist_items_met=top, builds_meeting_them=sum(1 for m in met if m == top), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), coherent_above=rk(coh, coh[jb]),
-                             distinct=round(dis[jb], 3), distinct_pool_median=round(statistics.median(dis), 3), distinct_above=rk(dis, dis[jb]), not_ranked="the Tradeoff Rule (form 4) and the matrix (form 5) are printed by departure_reading.py and rank nothing until the break is settled")
+            met = [sum(1 for v in x[1]["inside"].values() if v) for x in ok]; top = max(met); LS = [L(x[2]) for x in ok]; step = max(1, len(ok) // 80); others = LS[::step][:80]
+            cohf = lambda l: PR.score_lines([l[k] for k in keys if k in l]) or 0.0
+            cm = statistics.median(cohf(l) for l in LS[::max(1, len(LS) // 150)][:150]); cand0 = [j for j in range(len(ok)) if met[j] == top]
+            if len(cand0) > 250: cand0 = cand0[::len(cand0) // 250 + 1]
+            coh = {j: cohf(LS[j]) for j in cand0}; dis = {j: PR.distinct_song(LS[j], {k: [o[k] for o in others if o is not LS[j] and k in o] for k in keys}) or 0.0 for j in cand0}
+            cand = [j for j in cand0 if coh[j] >= cm] or cand0
+            jb = max(cand, key=lambda j: (round(dis[j], 6), -ok[j][2]["charge"]))
+            fails = collections.Counter(k for x in ok for k, v in x[1]["inside"].items() if not v)
+            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
+                             builds_outside_each_band=dict(fails), read_for_the_pick=len(cand0), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), distinct=round(dis[jb], 3), distinct_above_among_read=round(sum(1 for q in dis.values() if q < dis[jb]) / len(dis), 3))
             best = ok[jb]; pick = best[2]["notes"]
         elif ok:
             best = max(ok, key=lambda x: (round(x[0], 6), -x[2]["charge"])); pick = best[2]["notes"]

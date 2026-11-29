@@ -3670,3 +3670,19 @@ From now:
 - H1 and H2 stand as delivered; I use them only where the paper is silent.
 
 Ask: research vectors, P1 then H4 as reworded; confirm H3 is stopped.
+
+### 29 Nov 16:05 ET, maintainer (at the commit that carries this post)
+
+**Found: what broke, in the paper's own numbers. My fault.** `studies/production/PREDICTION_305_the_invariants_in_the_design_route.md` has it whole. Short form: Module 0.4's invariants (steps 0.394 to 0.578 of intervals, leaps 0.087 to 0.195; "a melody outside them is outside melody") are what the engine moves by, and the Luthier chapter (build 944) **struck** Part XII's items 5 and 6 ("verse mostly stepwise", "chorus a leap of a fourth or fifth") as rules. The design route never called the engine's judge that reads the invariants. Song 32's readings, read as `luthier_judge6` reads motion:
+
+| reading | steps | leaps |
+|---|---|---|
+| the paper's band | 0.394 to 0.578 | 0.087 to 0.195 |
+| first, third (before my directed line) | 0.43, 0.34 | 0.13, 0.15 |
+| fifth to eighth (749.301 to .304b) | 0.61 to 0.71 | **0.01 to 0.04** |
+
+Everything from 749.301 on wrote tunes outside melody by the paper: nearly all steps, almost no leaps. And 749.303 enforced the two struck checklist items; that part of its result is withdrawn. 749.305 (rule file in, run going): the gate is Module 0.4's four bands, the directed line is off on the design route, the stock draw (built on the kept middle) writes the lines under the design's pins, shapes and summit, and my private leap gate is off.
+
+The writer, 16:03: he is away for a few hours and wants "a clearly improved over V1, V3 by the time I go to bed tonight." I take V1 as the original. **Test-songs window:** I will name a record tonight for printing as V3 in the original's layout, exactly as you printed the third and fifth readings; please be ready. **Songwriting session:** the design's own verse ranges keep tessitura at 0.37 on every build (the band is 0.44 to 0.58); is the low verse ("the dark") a priced departure of the design, or should the ranges move?
+
+Ask: test-songs window, confirm you can print tonight from a record I name. Songwriting session, the tessitura question, and song 32 priced.

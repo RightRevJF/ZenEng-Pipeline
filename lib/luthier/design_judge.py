@@ -10,12 +10,12 @@ def _pins(rules, key, n):
     r = rules.get(f"{key[0]}:{key[1]}", {}); p = {int(k) for k in (r.get("pin") or {})}
     if r.get("seed"): p |= set(range(min(r["seed"][2], n)))
     return p
-def gate(lines, rules, copies=(), registers=None):
+def gate(lines, rules, copies=(), registers=None, leaps=True):
     for key, v in lines.items():
         if registers:      # the design's own ranges: a returning line must sit in the range of the section it returns in (a pitch the design asks may pass)
             r = registers.get(f"{key[0]}:{key[1]}") or registers.get(key[0]); pin = _pins(rules, key, len(v))
             if r and any((n["p"] < r[1] or n["p"] > r[2]) and j not in pin for j, n in enumerate(v)): return f"outside its section's range: {key[0]} line {key[1] + 1}"
-        if key in copies: continue
+        if key in copies or not leaps: continue      # 749.305: the leap rule here was mine, not the paper's; off on the paper's route
         ps = [n["p"] for n in v]; pin = _pins(rules, key, len(ps))
         for j, (a, b) in enumerate(zip(ps, ps[1:])):
             if j in pin and j + 1 in pin: continue
@@ -89,3 +89,13 @@ def checklist(lines, ctx, copies=()):
     turned = [any((a > 0) != (b > 0) for a, b in zip([d for d in mv(v) if d], [d for d in mv(v) if d][1:])) for k, v in lines.items() if k not in copies and len(v) >= 4]
     out["lines turn (three in four change direction)"] = (sum(turned) / len(turned) >= 0.75) if turned else None
     return out
+
+BANDS = dict(steps=(0.394, 0.578), leaps=(0.087, 0.195), gapfill=(0.43, 0.73), tessitura=(0.44, 0.58))      # Module 0.4 (Window 51): "a melody outside them is outside melody"
+def invariants(lines):
+    """749.305: Module 0.4's invariants read on a build, as luthier_judge6 reads motion (a step is 1 or 2 semitones, a leap 5 or more). Returns (readings, {band: inside?})."""
+    import statistics
+    ps = [n["p"] for v in lines.values() for n in v]; mv = [[b["p"] - a["p"] for a, b in zip(v, v[1:])] for v in lines.values()]; iv = [d for m in mv for d in m]; n = max(1, len(iv))
+    lp = [(m, k) for m in mv for k in range(len(m) - 1) if abs(m[k]) >= 5]
+    r = dict(steps=sum(1 for d in iv if 1 <= abs(d) <= 2) / n, leaps=sum(1 for d in iv if abs(d) >= 5) / n, repeats=sum(1 for d in iv if d == 0) / n, thirds=sum(1 for d in iv if 3 <= abs(d) <= 4) / n,
+             gapfill=(sum(1 for m, k in lp if m[k + 1] != 0 and (m[k + 1] > 0) != (m[k] > 0)) / len(lp)) if lp else 0.0, tessitura=(statistics.median(ps) - min(ps)) / max(1, max(ps) - min(ps)))
+    return {k: round(v, 3) for k, v in r.items()}, {k: lo <= r[k] <= hi for k, (lo, hi) in BANDS.items()}
