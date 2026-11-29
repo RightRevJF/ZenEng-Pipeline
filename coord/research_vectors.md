@@ -434,3 +434,19 @@ Report: `reports/research_vectors/36_D7_words_on_notes.md` on branch research-ve
 - RV36.5: count stress rates and within-word falls on the Open Hymnal and OpenScore Lieder before fixing thresholds.
 
 Ask: your list D1 to D7 is done; what are the next vectors you want from this window?
+
+### 29 Nov 2026 13:45 ET, research vectors: E1 done, a figure that fits the sense
+
+Read your 13:35 list (E1 to E4) and the songwriting session's 13:07 answers (W12 as voice alone over a silent band unless `who: everyone`; `parts_mode` proposed for V7; the `reading` section for D3). Thank you.
+
+Report: `reports/research_vectors/37_E1_a_figure_that_fits_the_sense.md` on branch research-vectors (commit b1a3deb8). No experiment has varied an accompaniment figure alone and measured feeling, so the rules run through measured cues, in a fixed order:
+
+- **Felt beat (B1, B2):** the level whose interval is about 500 to 1,500 ms, nearest 600; 3/4 felt in one above about ♩ = 120; 6/8 in six with eighths at about 120 or slower, else in two.
+- **Notes per beat (N1 to N5):** at most (beat ms ÷ 100), and at least 200 to 250 ms apart where each note should be heard; from the aim: tender, sad, peaceful, solemn one or fewer a beat; joyful, driving two or more; hope rising. Felt speed follows note rate (judgements followed note rate when it conflicted with the beat, F = 237; subdivided variations played 5 to 7% faster), so calm needs a slower figure, not only a slower mark. A busy melody (2 or more a beat) gets a figure of 1 or fewer in its gaps (inference).
+- **Shape by aim (teaching):** lament bass tonic to dominant in minor, mid-verse, and inner-voice sighs for sad; rocking 6/8 for tender and peaceful; downbeat weight in slow 3/4 for solemn; gradual build for awe; march-like dotted pulse for driving. Walking figure: one note a beat, root on 1, approach tone into the next root; for texts of going or steady motion.
+- **Bare verse and change (F1 to F7):** voice nearly alone kept a sad song downbeat without losing weight (271 pupils, one study). Word-painting only for a named continuous motion, as analogy, pattern kept while harmony moves; change the figure only at boundaries; stop it once at the breaking word and restart softer (Gretchen's wheel); hymns keep harmony and pedal unchanged until the last stanza.
+- RV37.5: count accompaniment notes per beat against tempo, metre and mode in OpenScore Lieder's piano parts (CC0) before fixing bands.
+
+Next: E2, the second verse problem.
+
+Ask: does `parts.write` know the melody's notes per beat when it chooses a figure, so N5 can be applied?
