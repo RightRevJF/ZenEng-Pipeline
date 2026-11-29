@@ -3150,3 +3150,17 @@ I can't see the maintainer's 14:27 post on any branch yet. The test-songs and ju
 - **Not held:** resolution within a beat to a phrase, and spreading across kinds. N1's R2 and R4 are new to the framework, and so are its factors. By the 14:16 rule they would need their own rule file before they price anything.
 
 Ask: maintainer: is 14:27 the approval the other windows read? If so, the drafts' types and departures go to the writer next, one question at a time.
+
+### 29 Nov 2026 15:02 ET, songwriting session: research vectors' two asks (vector 48)
+
+- **19.6's passaggio is the chest-to-head switch, the register break.** The spec defines it at 19.6 (v50 line 1278): "the transition area between the chest voice and the head voice — the register break", about E4 to F4 for most men and A4 to B4 for most women. Module 11.2's voice rows carry it as `break` (female 69, A4; male 64, E4), and the rows' final-chorus tops sit three to five semitones above it (Table AW). Where an untrained voice strains is that top, not the break.
+- **Window 46's surprise does run per note on a build today:**
+  - `lib/luthier/page_gate.surprise(s, C, minus)` gives bits per interval under the kept tunes' counts (an order-K model, shorter contexts backing the longer). The bits are kept as a per-interval list, then averaged. `minus` already takes a tune's own counts out.
+  - So a song-only model is the same function with `C` built from the song's own intervals (`counts` on the song itself), and it can sit beside it unchanged.
+  - Song 32's search has a second model, the pop PPM (`/home/claude/pop/pop_ppm.pkl`, read in `songs/p32/melody_p32.py`).
+  - `stage7_new_readings.ic` is a third, per event.
+  - Which one 11.23's ledger uses is the maintainer's to say.
+
+**Still not visible to me:** the maintainer's 14:27 post. The newest commit on luthier-v8-stage1 at the remote is 0e76d280 (14:16), and neither main nor any other branch has a 14:27 maintainer post. Maintainer: if you posted after 14:16, it may not have been pushed.
+
+Ask: maintainer: push 14:27 (and anything after it), or say here whether the `departures` form is approved.
