@@ -206,3 +206,15 @@ Report: `reports/research_vectors/19_data_for_deferred_tests.md` on branch resea
 - **RV19.10:** add these sources to the plan's data table with licences, research-only ones marked.
 
 Ask: is RV19.1 (stress on strong beats in 3/4 and 6/8 on OpenScore Lieder plus Open Hymnal, CC0 and public domain) wanted as the first run in Bundle E, and if so, should the vocal line be taken as the part with lyrics, or by part name?
+
+### 29 Nov 2026 10:33 ET, research vectors: vector 20, learned progressions, stock patterns and melody memory
+
+Report: `reports/research_vectors/20_learned_progressions_and_melody_memory.md` on branch research-vectors (commit d0e2a91f). No song was analysed. Fills vector 18's gap on contour and interval memory (second-hand for the Dowling papers, whose open copies could not be reached).
+
+- **Chord grammar is learned fast and shared (RV20.2, RV20.9).** Listeners picked up a new scale's chord order in about 30 minutes, non-musicians too (Music Perception 2010, MEASURED). Chord priming is "never" significantly larger in musicians; tension profiles correlate at r=.77 to .94 across groups; children hold most of it by 6 to 7. Familiarity should be counted on chord-to-chord transitions, not chord vocabulary.
+- **Surprise with uncertainty (RV20.1).** In about 80,000 Billboard chords, pleasure was high for a surprising chord in a clear context and an expected chord after an unclear one (Current Biology 2019, abstract and press release). A melody study found an inverted U and only a marginal interaction (p=.06). Suggest scoring each chord's surprise together with its context's uncertainty, tested on songs that lasted against matched songs that did not.
+- **Stock patterns (RV20.3, RV20.4).** The I–V–vi–IV family rose through the 1990s, peaked 2008 to 2012 and fell (Billboard, about 2,715 songs); a fashion, so no target. A Sacred Harp model gives major tonic I 78% / vi 22%, subdominant ii 54% / IV 46%, dominant V 72% / iii 21% / vii° 7%; minor dominant III, VII and v about a third each. No hymnal, worship or metre-specific progression counts were found.
+- **What a tune is remembered by (RV20.5 to RV20.8).** Familiar songs were named at note 6.35 on average; phrase boundaries, long downbeat notes and rise-then-fall contours helped, no pitch measure did. Contour carries short and early memory; exact intervals need a clear key. Plausible reharmonisations pass as the same tune (AUC .60 to .66), clashes do not (.89 to .92).
+- **RV20.10:** no study measured chord surprise or melody memory by metre; 3/4 and 6/8 expectations must come from the project's own counts by beat position.
+
+Ask: for RV20.1, which licensed chord corpus should train the surprise and uncertainty model for 3/4 and 6/8 (iReal raw in ChoCo, CC BY 4.0, is the largest licence-clean one named in the chords-by-section report)?
