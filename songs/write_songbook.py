@@ -33,12 +33,17 @@ KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
 FLATKEY = KEY.rstrip("m") in {"F", "Bb", "Eb", "Ab", "Db", "Gb"} or (MINOR and KEY.rstrip("m") in {"D", "G", "C", "F"})
 PN = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"] if FLATKEY else ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"]
 def nm(p): return f"{PN[p % 12]}{p // 12 - 1}"
-def cn(c): return c.replace("#", "♯").replace("b", "♭") if re.match(r"^[A-G]", c) else c
+def cn(c): return c.replace("#", "♯").replace("b", "♭") if re.match(r"^[A-G]", c) else ("N.C." if c.upper().replace(".", "") == "NC" else c)
 def keyname(k): return cn(k.rstrip("m")) + (" minor" if k.endswith("m") else " major")
+def sil_text(x):
+    if x.get("text"): return x["text"]
+    who = x.get("who", "band"); return ("the " if who in ("band", "strings") else "") + who + " silent"
 KEYTXT = "; ".join([keyname(KEY)] + [f"{keyname(m['key'])} from bar {m['bar']}" for m in sorted(MARKS.get("key", []), key=lambda m: m["bar"])])
 _PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def root_pc(c):
-    m = re.match(r"^([A-G])([b#]?)", c); return (_PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12
+    m = re.match(r"^([A-G])([b#]?)", c)
+    if not m: return None                               # N.C.: no chord
+    return (_PC[m.group(1)] + {"b": -1, "#": 1, "": 0}[m.group(2)]) % 12
 TONIC = root_pc(KEY)
 DEG = {0: "1", 1: "♭2", 2: "2", 3: "♭3", 4: "3", 5: "4", 6: "♯4", 7: "5", 8: "♭6", 9: "6", 10: "♭7", 11: "7"}
 
@@ -228,6 +233,8 @@ for n, k, b in FORM:
     if new and order.index(n): acc += ". In: " + join_and(new)
     if gone: acc += ". Out: " + join_and(gone)
     if STOP and STOP["before"] == n: acc += f". The bar before (bar {STOP['bar']}) the band is silent"
+    for x in MARKS.get("silence", []):
+        if a <= int(x["bar"]) <= z and not (STOP and int(x["bar"]) == STOP["bar"]): acc += f". Bar {x['bar']}: {sil_text(x)}"
     W(f"* **Accompaniment** ({level(PS.get(n, {'energy': 0.6})['energy'])}): {acc}.\n")
     seen_tunes[n] = tune
 
@@ -294,6 +301,11 @@ dur_s = (longest[1][-1]["on"] + longest[1][-1]["dur"] - longest[1][0]["on"]) / Q
 W(f"* **The longest line** is “{line_text(*longest[0])}” ({longest[0][0]}), about {dur_s:.1f} seconds: breathe before it.")
 W(f"* **The top note,** {nm(hi)} on {wordq(tops[0])} ({where(tops[0])}): " + ("it comes once; save it." if len(tops) == 1 else f"it comes {len(tops)} times."))
 if STOP: W(f"* **Bar {STOP['bar']}:** the band drops out; keep the time yourself into {STOP['before']}.")
+for x in MARKS.get("silence", []):
+    if STOP and int(x["bar"]) == STOP["bar"]: continue
+    who = x.get("who", "band")
+    if who == "band": W(f"* **Bar {x['bar']}:** the band drops out; you sing alone, keep the time yourself.")
+    elif "voice" in who: W(f"* **Bar {x['bar']}:** you rest" + (f" while {x['text']}" if x.get("text") else "") + "; count it.")
 W(f"* **The end:** {wordq([n for n in mel if n['text']][-1])} on {nm(last['midi'])}, " + ("home." if settled else "left open."))
 W("")
 

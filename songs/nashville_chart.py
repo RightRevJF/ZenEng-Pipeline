@@ -29,6 +29,7 @@ def key_at_bar(b):
 def kname(k): return k.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if k.endswith("m") else " major")
 NUM = {0: "1", 1: "♭2", 2: "2", 3: "♭3", 4: "3", 5: "4", 6: "♯4", 7: "5", 8: "♭6", 9: "6", 10: "♭7", 11: "7"}
 def number(ch, bar=1):
+    if ch.upper().replace(".", "") in ("NC", "N/C"): return "N.C."
     TON = pc(key_at_bar(bar).rstrip("m"))
     m = re.match(r"^([A-G][b#]?)(.*?)(?:/([A-G][b#]?))?$", ch); root, q, bass = m.group(1), m.group(2), m.group(3)
     n = NUM[(pc(root) - TON) % 12]
@@ -63,6 +64,9 @@ for i, (n, k, b) in enumerate(FORM):
         elif j == 0 and new: small.append("+ " + " ".join(short(x) for x in new))
         elif j == 0 and gone and len(now) == 1: small.append(short(now[0]) + " ALONE")
         if STOP and bar == STOP["bar"]: small.append("SILENT")
+        for x in MARKS.get("silence", []):
+            if int(x["bar"]) == bar and not (STOP and bar == STOP["bar"]):
+                who = x.get("who", "band"); small.append("SILENT" if who == "band" else (x.get("text") or who + " silent").upper())
         if bar == top_bar: small.append(nm(hi))
         if j and any(bb == bar for bb, _ in KEYS_AT[1:]): small.append("→ " + kname(key_at_bar(bar)).upper())
         if bar in TEMPI: small.append((TEMPI[bar].get("text") or "TEMPO").upper() + (f" {TEMPI[bar]['bpm']}" if TEMPI[bar].get("bpm") else ""))

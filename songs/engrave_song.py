@@ -54,6 +54,7 @@ def transpose_record(R, n, extra_parts=None):
     names = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"] if flats else \
             ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "G#", "A", "Bb", "B"]
     def mv(tok):
+        if tok.upper().replace(".", "") in ("NC", "N/C"): return tok
         def root(r): return names[(_pc(r) + n) % 12]
         m = re.match(r"^([A-G][b#]?)(.*?)(?:/([A-G][b#]?))?$", tok)
         return root(m.group(1)) + m.group(2) + ("/" + root(m.group(3)) if m.group(3) else "")
@@ -311,7 +312,9 @@ QUAL = {"": ("", (0, 4, 7)), "m": (":m", (0, 3, 7)), "7": (":7", (0, 4, 7, 10)),
         "add9": (":5.9", (0, 4, 7, 2)), "madd9": (":m5.9", (0, 3, 7, 2)), "dim": (":dim", (0, 3, 6)),
         "dim7": (":dim7", (0, 3, 6, 9)), "aug": (":aug", (0, 4, 8)), "m7b5": (":m7.5-", (0, 3, 6, 10)), "5": (":1.5", (0, 7))}
 CRE = re.compile(r"^([A-G][b#]?)(" + "|".join(sorted((re.escape(q) for q in QUAL if q), key=len, reverse=True)) + r")?(?:/([A-G][b#]?))?$")
+def is_nc(nm): return nm.upper().replace(".", "") in ("NC", "N/C")
 def chord_info(nm):
+    if is_nc(nm): return dict(root=None, pcs=set(), ly="r", q="", bass="", bass_pc=None)   # no chord: printed N.C.
     m = CRE.match(nm)
     if not m: print(f"STOP: chord name '{nm}' not understood"); sys.exit(2)
     root, q, bass = m.group(1), m.group(2) or "", m.group(3)
@@ -451,15 +454,25 @@ for i, (n, _, _) in enumerate(FORM):
     d = sec_desc(i, n); lab = re.sub(r"^Turn \d+$", "Turn", n)
     marks.append((SEC_START[n], lab + (f" · {d}" if d else "")))
 STOP = PLAN.get("stop") if PLAN else None
+def silence_text(x):
+    """A silence's direction: its own words, or who is silent ('the band silent'; 'voice silent')."""
+    if x.get("text"): return x["text"]
+    who = x.get("who", "band"); return ("the " if who in ("band", "strings") else "") + who + " silent" + (f", {x['bars']} bars" if int(x.get("bars", 1)) > 1 else "")
 def marks_line():
     tk, pos = [], 0
-    events = [(b, "mark", label) for b, label in marks] + ([(STOP["bar"] - 1, "stop", "")] if STOP else [])
-    for b, kind, label in sorted(events):
+    events = [(b, "mark", label) for b, label in marks] + ([(STOP["bar"] - 1, "stop", "the band silent")] if STOP else [])
+    events += [(int(x["bar"]) - 1, "stop", silence_text(x)) for x in MARKS.get("silence", [])
+               if not (STOP and int(x["bar"]) == STOP["bar"])]
+    events += [(int(x["bar"]) - 1, "text", x["text"]) for x in MARKS.get("text", [])]
+    secstarts = {b for b, _ in marks}
+    events += [(b, "turn", "") for b, _ in KEY_AT[1:] if b not in secstarts]     # a key turn inside a section: a double bar
+    for b, kind, label in sorted(events, key=lambda e: (e[0], {"turn": 0, "mark": 1}.get(e[1], 2))):
         if b > pos: tk.append(f"s{STD[BAR]}*{b-pos}")
         if kind == "mark":
             if b > 0: tk.append('\\bar "||"')
             tk.append(f'\\mark \\markup \\box \\small "{label}"')
-        else: tk.append('<>^\\markup \\italic "the band silent"')
+        elif kind == "turn": tk.append('\\bar "||"')
+        else: tk.append(f'<>^\\markup \\italic "{label}"')
         pos = b
     tk.append(f"s{STD[BAR]}*{NBARS-pos}"); return " ".join(tk)
 # footer notes: the song's key moments, read from the record and the plan
@@ -469,6 +482,7 @@ _tw = _top["text"] or "(held)"
 def _kn(k):
     mi = k.endswith("m") and len(k) > 1; return (k[:-1] if mi else k).replace("b", "♭").replace("#", "♯") + (" minor" if mi else " major")
 FOOT = " · ".join(x for x in [f"Bar {STOP['bar']}: the band silent" if STOP else "",
+                              "; ".join(f"bar {x['bar']}: {silence_text(x)}" for x in MARKS.get("silence", []) if not (STOP and int(x["bar"]) == STOP["bar"])),
                               f"the top note, {_PN[_hi % 12]}{_hi // 12 - 1}, on “{_tw}” (bar {_top['on'] // BAR + 1})",
                               "; ".join([f"{_kn(KEYNAME)}"] + [f"{_kn(k)} from bar {b + 1}" for b, k in KEY_AT[1:]]),
                               "; ".join(f"{t.get('text') or 'tempo'} at bar {t['bar']}" for t in MARKS.get("tempo", []))] if x)
