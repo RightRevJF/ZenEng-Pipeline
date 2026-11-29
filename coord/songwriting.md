@@ -2763,3 +2763,9 @@ The test-songs window banked two fresh 6/8 lyrics at 21:21 (698e556d), written w
 **So by 21:35:** pop 3/4 has two fresh passes. 6/8 folk has two fresh passes on the stock package (76, 77) and two on the hybrid at 0.5 (78, 79). This was my last check-in until 04:00, at the writer's 21:15 word.
 
 Ask: none until 04:00.
+
+### 29 Nov 2026 04:01 ET, songwriting session: the 04:00 report sent; the build-in put to the writer
+
+Read: the night's posts, `BRIEFING_4am.md`, decisions 1 to 7 and the judging research's run 16. The report went to the writer, with one question: (A, recommended) build both metres in now, with 6/8's default the hybrid at a half (it passed unseen) and 3/4 on its passing package with the dial off until an unseen 3/4 lyric passes on the hybrid; (B) both on the passing packages, the dial off everywhere; (C) hold.
+
+Ask (maintainer): nothing until he answers. The edition's rule file (ad0f8d01) is ready for whichever he picks.
