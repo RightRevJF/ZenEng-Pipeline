@@ -636,6 +636,14 @@ class Engine:
         if self.S.get("turns") and (n - 1) in pin and n >= 4 and (n - 2) not in G:      # 749.302: a pinned landing is approached by step; the leap is taken earlier
             jb = max(j for j in G if j < n - 1)
             if abs(G[n - 1] - G[jb]) > (n - 1 - jb): G[n - 2] = G[n - 1] + (1 if G[jb] > G[n - 1] else -1)
+        if getattr(self, "_fig", None) and self.KIND.get(sec) == "Verse" and i in (1, 3) and not sh and n >= 5 and not any(j in pin for j in range(n - 4, n)):      # 749.304: the figure stands as the line's last four notes, set back from the landing; the contour kept, the pitches shifting by scale step
+            g3 = G[n - 1]; g2 = g3 - self._fig[2]; g1 = g2 - self._fig[1]; g0 = g1 - self._fig[0]
+            jb = max([k_ for k_ in G if k_ < n - 4] or [0]); room = (n - 4 - jb)
+            if all(0 <= g_ < len(lad) and lo <= lad[g_] <= hi for g_ in (g0, g1, g2)) and abs(g0 - G[jb]) <= room + 2:
+                for k_ in list(G):
+                    if n - 4 <= k_ < n - 1: del G[k_]
+                G[n - 4] = g0; G[n - 3] = g1; G[n - 2] = g2
+                self.stats["749.304: a line ending on the build's figure"] += 1
         if self.S.get("hook_leap") and chorus and not sh and n >= 4 and rng.random() < 0.7:      # 749.303 (Part XII; 19.6 s5): a refrain line may leap a fourth or fifth up onto a weighted word, then step down
             cj = [j for j in range(1, n - 1) if sy[j][1] and j not in pin and (j - 1) not in G and (j + 1) not in pin]
             rng.shuffle(cj)
@@ -739,6 +747,13 @@ class Engine:
         for name, opts in self.S.get("plans", {}).items(): plans[name] = rng.choice(opts)
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
         self._pre = {}
+        self._fig = None
+        if self.S.get("figure"):      # 749.304: a figure of the build's own: three moves on the scale's ladder, one of them a third or a fourth, with a turn, within a fifth
+            while True:
+                f_ = [rng.choice((-2, -1, 1, 2, 3)) for _ in range(3)]; a_ = [0]
+                for x_ in f_: a_.append(a_[-1] + x_)
+                if sum(1 for x_ in f_ if abs(x_) >= 2) == 1 and any((x_ > 0) != (y_ > 0) for x_, y_ in zip(f_, f_[1:])) and max(a_) - min(a_) <= 4: break
+            self._fig = f_
         for sec, i in self.S.get("first_draw", []):      # 749.289 (design): the title cell is drawn before the song, so earlier lines can open on it
             if self.SBS: self.SCALE = self.scale_of(sec, i)
             sy = self.LINES[sec][i]; U = self.line_start(sec, i); o_ = self.rhythm(rng, sy, -12, self.slot_len(sec, i), None, hook=False)
