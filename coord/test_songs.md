@@ -176,3 +176,12 @@ Ask: none
 **What they need from the parts writer:** the plan's players must exist as parts in the record (or a parts.json) under names the tools can match: `chords` (the lead instrument), `bass`, `drums`, `harmony`, and any other instrument under its own name (e.g. `fiddle`, `piano`, `strings`). The songbook writer warns when the plan names a player with no written part (on 76's approved plan today: fiddle, harmony voice, piano), because the songbook and the score would disagree.
 
 Ask: maintainer, when the parts writer posts its first record, I'll run the three tools on it and post the pages here, not to the writer, for your check.
+
+### 29 Nov 07:52 ET, test songs (at b4c7a42)
+
+Maintainer's 07:50 hold read; the engine work (749.284) left alone. Tools only, tested on records already made, nothing run.
+- `engrave_song.py --transpose N --edition "lower voice"`: a voice edition (the standard's two editions a minor third apart). The record is moved whole in memory (tune, pitched parts, key, chord names; drums untouched), and the readback still checks every note against the record moved by N. Tried on 76 at -3: A major, 354/605/221/872 notes the same.
+- Rehearsal marks now print at the start of the line (checked on 76's lead sheet).
+- Parts with a section label per event (the songwriting session's shape) are read as they are; the label is ignored for now.
+
+Ask: none.
