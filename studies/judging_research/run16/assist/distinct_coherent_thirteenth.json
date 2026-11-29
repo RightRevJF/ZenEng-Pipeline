@@ -1,0 +1,188 @@
+{
+ "builds": 3998,
+ "spearman_distinct_coherent_15": -0.008053755624925704,
+ "spearman_distinct15_distinctall": 0.6251214996524522,
+ "pool_distinct_15": {
+  "p25": 0.6184969411375663,
+  "p50": 0.6318832671957673,
+  "p75": 0.6463527612433861
+ },
+ "pool_coherent_15": {
+  "p25": 0.7004132231404959,
+  "p50": 0.7386363636363636,
+  "p75": 0.7768595041322314
+ },
+ "song32": {
+  "distinct_15": 0.6846769179894179,
+  "coherent_15": 0.8264462809917356,
+  "distinct_share_below": 0.9912456228114057,
+  "coherent_share_below": 0.9459729864932466
+ },
+ "pick": {
+  "fp": "e4035e03492c",
+  "distinct_all": 0.6715859487734488,
+  "distinct_15": 0.5992232142857143,
+  "coherent_15": 0.7603305785123967,
+  "is_pick": true,
+  "distinct_share_below": 0.04852426213106553,
+  "coherent_share_below": 0.6425712856428214
+ },
+ "top10_distinct_and_coherent": [
+  {
+   "fp": "e394a8379504",
+   "distinct_all": 0.7029322991822992,
+   "distinct_15": 0.6713826058201058,
+   "coherent_15": 0.8946280991735537,
+   "is_pick": false
+  },
+  {
+   "fp": "e470f137a82b",
+   "distinct_all": 0.6889099326599326,
+   "distinct_15": 0.7010800264550264,
+   "coherent_15": 0.8130165289256198,
+   "is_pick": false
+  },
+  {
+   "fp": "361400ae53ef",
+   "distinct_all": 0.6909239718614718,
+   "distinct_15": 0.6656190476190476,
+   "coherent_15": 0.9070247933884298,
+   "is_pick": false
+  },
+  {
+   "fp": "cd4c3fbe129e",
+   "distinct_all": 0.7159048821548821,
+   "distinct_15": 0.7024828042328043,
+   "coherent_15": 0.7975206611570248,
+   "is_pick": false
+  },
+  {
+   "fp": "494b52de413c",
+   "distinct_all": 0.7308382936507937,
+   "distinct_15": 0.6734097222222222,
+   "coherent_15": 0.8698347107438017,
+   "is_pick": false
+  },
+  {
+   "fp": "f63eba895771",
+   "distinct_all": 0.6961147186147186,
+   "distinct_15": 0.6859384920634921,
+   "coherent_15": 0.8347107438016529,
+   "is_pick": false
+  },
+  {
+   "fp": "ccd5be13e997",
+   "distinct_all": 0.7047709235209236,
+   "distinct_15": 0.6747668650793651,
+   "coherent_15": 0.8636363636363636,
+   "is_pick": false
+  },
+  {
+   "fp": "6671e4538413",
+   "distinct_all": 0.7133725649350648,
+   "distinct_15": 0.7202718253968253,
+   "coherent_15": 0.737603305785124,
+   "is_pick": false
+  },
+  {
+   "fp": "55962ce172ff",
+   "distinct_all": 0.7164246632996634,
+   "distinct_15": 0.7046749338624337,
+   "coherent_15": 0.7789256198347108,
+   "is_pick": false
+  },
+  {
+   "fp": "3b90dfa7eb97",
+   "distinct_all": 0.7136420755170754,
+   "distinct_15": 0.6888895502645502,
+   "coherent_15": 0.8171487603305785,
+   "is_pick": false
+  }
+ ],
+ "pareto_front": [
+  {
+   "fp": "54a99661b938",
+   "distinct_all": 0.6858948112073112,
+   "distinct_15": 0.6428177910052909,
+   "coherent_15": 0.9194214876033058,
+   "is_pick": false
+  },
+  {
+   "fp": "6671e4538413",
+   "distinct_all": 0.7133725649350648,
+   "distinct_15": 0.7202718253968253,
+   "coherent_15": 0.737603305785124,
+   "is_pick": false
+  },
+  {
+   "fp": "ccd5be13e997",
+   "distinct_all": 0.7047709235209236,
+   "distinct_15": 0.6747668650793651,
+   "coherent_15": 0.8636363636363636,
+   "is_pick": false
+  },
+  {
+   "fp": "e394a8379504",
+   "distinct_all": 0.7029322991822992,
+   "distinct_15": 0.6713826058201058,
+   "coherent_15": 0.8946280991735537,
+   "is_pick": false
+  },
+  {
+   "fp": "f63eba895771",
+   "distinct_all": 0.6961147186147186,
+   "distinct_15": 0.6859384920634921,
+   "coherent_15": 0.8347107438016529,
+   "is_pick": false
+  },
+  {
+   "fp": "494b52de413c",
+   "distinct_all": 0.7308382936507937,
+   "distinct_15": 0.6734097222222222,
+   "coherent_15": 0.8698347107438017,
+   "is_pick": false
+  },
+  {
+   "fp": "0025fffb1c23",
+   "distinct_all": 0.6963167388167388,
+   "distinct_15": 0.6753224206349205,
+   "coherent_15": 0.8367768595041323,
+   "is_pick": false
+  },
+  {
+   "fp": "e470f137a82b",
+   "distinct_all": 0.6889099326599326,
+   "distinct_15": 0.7010800264550264,
+   "coherent_15": 0.8130165289256198,
+   "is_pick": false
+  },
+  {
+   "fp": "3b90dfa7eb97",
+   "distinct_all": 0.7136420755170754,
+   "distinct_15": 0.6888895502645502,
+   "coherent_15": 0.8171487603305785,
+   "is_pick": false
+  },
+  {
+   "fp": "cd4c3fbe129e",
+   "distinct_all": 0.7159048821548821,
+   "distinct_15": 0.7024828042328043,
+   "coherent_15": 0.7975206611570248,
+   "is_pick": false
+  },
+  {
+   "fp": "55962ce172ff",
+   "distinct_all": 0.7164246632996634,
+   "distinct_15": 0.7046749338624337,
+   "coherent_15": 0.7789256198347108,
+   "is_pick": false
+  },
+  {
+   "fp": "361400ae53ef",
+   "distinct_all": 0.6909239718614718,
+   "distinct_15": 0.6656190476190476,
+   "coherent_15": 0.9070247933884298,
+   "is_pick": false
+  }
+ ]
+}
