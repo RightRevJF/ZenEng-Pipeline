@@ -47,7 +47,9 @@
    }
   ],
   "cond_logit": {
-   "error": "No module named 'statsmodels'"
+   "beta": 0.1687096854844045,
+   "se": 0.06717869376309454,
+   "converged": true
   },
   "by_source": {
    "H": {

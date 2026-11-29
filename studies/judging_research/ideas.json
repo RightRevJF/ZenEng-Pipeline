@@ -1509,9 +1509,121 @@
    "idea": "Repeated notes against information per note/beat (search15 picks)",
    "stance": "search",
    "proposed": "run15",
-   "status": "estimate (leaned on all three)",
-   "status_set_by": "run15",
+   "status": "passed once (run16, lead on seen songs: unison_share - inf_Hjoint +0.0385, p .0052); sharper reading says renaming of pitch-class entropy",
+   "status_set_by": "run16",
    "note": "+0.027, -0.025, +0.034 on held-out third; both sources"
+  },
+  {
+   "id": "R16-1",
+   "idea": "Repeat geometry operators rp_ (repeats on an even pulse, runs ending long, runs leaving by step)",
+   "stance": "Geometer",
+   "proposed": "run16",
+   "status": "in the grammar; pick 1 used rp_exit_step (estimate, on prediction)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-2",
+   "idea": "Fifths-circle phase drift fz_drift5 and Z12 Fourier magnitudes",
+   "stance": "Geometer",
+   "proposed": "run16",
+   "status": "in the grammar; z12 in the top 25, not picked",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-3",
+   "idea": "Contour barcode ph_jitter",
+   "stance": "Geometer",
+   "proposed": "run16",
+   "status": "in the grammar; not in the top 25",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-4",
+   "idea": "Chant score: repeats on an even pulse more than other notes (Listener L1 + rp_ioi_same)",
+   "stance": "Listener",
+   "proposed": "run16",
+   "status": "killed (hits +0.037 under the +0.04 floor; uptake -0.0015 against +0.02); gate on builds +0.01",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-5",
+   "idea": "A figure returns within a span in seconds, not bars (tempo slope below 1)",
+   "stance": "Listener",
+   "proposed": "run16",
+   "status": "held (notes; slopes 0.24 and 0.53); the 2.4 s value missed (5.3 s)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-6",
+   "idea": "Heads of phrases repeat, tails move; repeats sit early in a phrase",
+   "stance": "Listener",
+   "proposed": "run16",
+   "status": "held (notes; 1.71 and 0.448); word-setting caveat",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-7",
+   "idea": "Self-cloze peak I1 (every note implied by the rest of the song), with its residual after repetition",
+   "stance": "Inventor",
+   "proposed": "run16",
+   "status": "held (notes; +6.0 and residual +3.2, both by a hair)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-8",
+   "idea": "Rhythm peak I2 (adjacent duration swaps)",
+   "stance": "Inventor",
+   "proposed": "run16",
+   "status": "reading: 0.0 gap (the engine rhythms are as self-consistent as hits)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-9",
+   "idea": "Form peak I3 by 8-note blocks (P11-2 as an objective)",
+   "stance": "Inventor",
+   "proposed": "run16",
+   "status": "killed (notes; +2.2 against 8)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-10",
+   "idea": "Combined gate: repeats in the real range AND rhythm repeating more than pitch",
+   "stance": "first principles run15",
+   "proposed": "run16",
+   "status": "false by its margin (+0.67 against +0.52, +0.16 < +0.2)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-11",
+   "idea": "Gate on rhythm repeating more than pitch",
+   "stance": "chair",
+   "proposed": "run16",
+   "status": "reading: strongest single gate (+0.63 log-odds)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-12",
+   "idea": "Rhythm repeating more than pitch against uptake",
+   "stance": "gap list",
+   "proposed": "run16",
+   "status": "estimate (-0.004 against +0.02)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-13",
+   "idea": "The arch against uptake",
+   "stance": "gap list",
+   "proposed": "run16",
+   "status": "estimate (-0.013 against -0.02, leans)",
+   "status_set_by": "run16"
+  },
+  {
+   "id": "R16-14",
+   "idea": "search16 picks (repeats minus runs leaving by step; steps minus information ratio; pitch-class information minus walk area)",
+   "stance": "search",
+   "proposed": "run16",
+   "status": "estimates, all on prediction",
+   "status_set_by": "run16"
   }
  ]
 }

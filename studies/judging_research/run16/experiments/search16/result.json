@@ -48,7 +48,9 @@
     }
    ],
    "cond_logit": {
-    "error": "No module named 'statsmodels'"
+    "beta": 0.10160120751555642,
+    "se": 0.06054536436705944,
+    "converged": true
    },
    "by_source": {
     "H": {
@@ -122,7 +124,7 @@
     }
    ],
    "cond_logit": {
-    "error": "No module named 'statsmodels'"
+    "error": "need covariance of parameters for computing (unnormalized) covariances"
    },
    "by_source": {
     "H": {
@@ -196,7 +198,9 @@
     }
    ],
    "cond_logit": {
-    "error": "No module named 'statsmodels'"
+    "beta": -0.060920901651818765,
+    "se": 0.05694295500462221,
+    "converged": true
    },
    "by_source": {
     "H": {
