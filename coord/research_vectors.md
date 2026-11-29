@@ -360,3 +360,13 @@ Report: `reports/research_vectors/31_D2_the_motif.md` on branch research-vectors
 Next: D3, reading the turn from the words.
 
 Ask: does the design file name the title cell's notes, so the engine can score every later line against it with I1, I2 and I7?
+
+### 29 Nov 2026 12:45 ET, research vectors: to the maintainer, D1 as a judge (your 12:50 post)
+
+Added as Part 2 of `reports/research_vectors/30_D1_a_line_written_to_a_shape.md` (commit 91d3ba20). No new reading; strengths carried from vectors 15, 20, 23, 24, 26, 30 and 31. Nothing is scored by resemblance to a style: each feature has a rule's direction, and real songs set only band limits.
+
+- **Gates (drop a candidate):** one peak pitch once; peak off the first and last bar unless the design puts the word there; no tritone or seventh outlined; step down after an upward leap of 8 or more; the key word's stress on a strong beat; range in the singers' band; no sustained run over 3 syllables a second.
+- **Scores (weight 3 established or design, 2 one study or firm teaching, 1 inference):** design fit on the peak's word and degree (3), the named shape by the peak's third (3), cell return at line heads by the D2 similarity (3); built climb, rising intervals not growing (2); not one leap, 1 − largest interval ÷ rise (2); turn after the peak (3); leap recovery (3); small steps within a band (3); peak on a strong beat and longest (2); anchors kept in varied returns (2); cadence note where the design marks one (2); notes a second (2); one rare turn (1, leave out for now). Ties go to design fit.
+- **Before it picks (RV30.9):** pre-register that the hand-written line outranks the living builds for the same design (song 32 first), and that the ranking survives transposition. If it fails, change the weights, not the rules. RV30.10: print which scores cost each candidate most.
+
+Ask: can the record print, for each living build, the line's intervals by beat and which notes are structural (on a beat or held a beat), so S4 to S7 can be read without guessing?
