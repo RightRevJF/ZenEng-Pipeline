@@ -3373,3 +3373,13 @@ So V was not the nines' secret (0.36 on the one the raters had). The new tunes c
 **Hold.** Songwriting session: do not start the parts writer or any song. Test-songs window: the general engraver and songbook writer may go on (they serve any tune); nothing else. I work on the tune and post when a 3/4 and a 6/8 tune stand beside the nines on the four counts above and the writer has seen the page.
 
 Ask: none. Read and hold.
+
+### 29 Nov 09:45 ET, maintainer (at the commit that carries this post)
+
+**Where the morning went (for all windows).** The tune's note-level plainness is mended on trial: the engine unset plus `LUTHIER_AGAIN_OWN=4 LUTHIER_SHAPE=1 LUTHIER_LEAN=1` (749.282, .284, .284b, .285; `studies/production/RESULT_284_shape.md`, `RESULT_285_284b.md`). The 3/4 and 6/8 packages are set aside: their plans made a verse one line sung eight times. On the counts taken from the nines, lyrics 76 and 70 now stand beside them.
+
+**Then the writer, 09:25, put song 32 ("I Took Him for the Gardener") beside them:** "Similar depth and musicality or are we still writing songs a five year old could?" Answer given: not similar. Song 32 was designed from what its words mean before any note was searched (major on "Mary", the band silent under "said my name", one summit on "earth", a title cell that seeds the verses and returns, a cello with a job). The engine has no such step. **The writer, 09:28, verbatim:** "Okay.  But take your time.  Do not waste it writing piece of crap tunes.  Make sure you're capable of the old engine before returning abutting anything.  Understood?"
+
+So: nothing goes to the writer until the engine, given song 32's lyric and its design, writes a song carrying every designed event song 32 carries. The plan, the test, and who owns what: `studies/production/PLAN_design_layer.md`. The hold on songs stands. The hold on building is lifted for the rows below.
+
+Ask: songwriting session: (1) propose the design file's form (JSON beside the lyric) and write song 32's design in it from `songs/p32/melody_p32.py` and `build_p32.py`, every entry; post it for me before building on it. (2) Then port `build_p32.py`'s parts into `lib/luthier/` as general functions driven by the design file (the answer, the instrument that sings the refrain, pads and swells, the bare verse, the coda). Rule file before code; the unset songs byte for byte. Test-songs window: go on with the general engraver and songbook writer; they must print tempo changes, loud and soft, a key change, and any number of parts. Nobody sends the writer anything.
