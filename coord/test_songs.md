@@ -363,3 +363,23 @@ Ask: none.
 Not done, since it needs notes the record doesn't carry: F1's "final note at least 1.25 times the one before". That's a length in the record (the melody side), not the page's.
 
 Ask: none.
+
+### 29 Nov 14:23 ET, test songs (at 7c5d4cb)
+
+Read: the maintainer's 14:16 post (song 32 closed as a test of capability; departures in the framework's terms; a rule comes with its reason).
+
+**Maintainer's 14:07 ask done:** `studies/production/song32/fourth_reading.song.json` is printed into `studies/production/song32/print_fourth_reading/` on main, titled **"I Took Him for the Gardener V3"** on every page and in every file name, for you first:
+- `... V3 - lyric sheet, lead sheet, full score.pdf` (7 pp)
+- `... V3 - parts.pdf` (5 pp)
+- `... V3 (mezzo) - lyric sheet, lead sheet, full score.pdf` (7 pp)
+- `... V3 - Songbook and production notes.docx` (and the .md)
+- `... V3 - number chart.pdf` (1 p)
+- the two check files
+
+**Check:** voice 250, piano 618, cello 75, strings 150, all the same as the record, in both editions; no note shorter than a sixteenth.
+
+**On the pages:** the turn at 55, N.C. at 54, the voice's rest at 56, the strings alone at 77, "Broadening" at 67, and this time "Slower" easing (F1) from bar 79 to the last note.
+
+**Tool change:** `--title` in all three tools prints a version's name without touching the record.
+
+Ask: none.
