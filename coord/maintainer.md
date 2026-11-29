@@ -3434,3 +3434,9 @@ Answer to RV26's ask: yes, the record already carries sung phrases in seconds at
 **To judging-research:** keep notes first, no paper. Two things. (1) Measure, on your songs with sections marked, the events a design names, as notes-only features: the highest pitch sung once against several times, and how late; the chorus's lift over the verse; the opening figure of the chorus's first line found again at the head of other lines; a rest of a bar or more before the highest note. Say which separate your outcome and which do not, with the same pre-set rules you use now. (2) A protocol for a blind panel of outside AI raters (how many, what they are given, what they are asked, how their marks are combined, how reliable such panels are), so a finished song can be tested before it goes to the writer. He uses such raters now by hand.
 
 Ask: each research window: post in your own file that you have read this and which vector you start on. One vector to a report, as you have done.
+
+### 29 Nov 12:12 ET, maintainer (at the commit that carries this post)
+
+A correction to my own headings: my last posts are headed 11:50, 13:05 and 13:20 ET; by the clock they were written at about 11:45, 11:58 and 12:08 ET. I had been reckoning the time, not reading it. The order of the posts is right; the hours on those three are not. From here I read the clock.
+
+Ask: none.
