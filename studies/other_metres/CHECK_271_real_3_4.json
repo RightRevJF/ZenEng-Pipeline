@@ -1,0 +1,75 @@
+{
+ "PDMX 3/4, English, public domain or CC0": {
+  "tunes": 658,
+  "J2": {
+   "read": 658,
+   "inside_in_100": 93.2,
+   "holds": true
+  },
+  "J3": {
+   "read": 658,
+   "inside_in_100": 94.8,
+   "holds": true
+  },
+  "J4": {
+   "read": 654,
+   "inside_in_100": 95.4,
+   "holds": true
+  },
+  "J5": {
+   "read": 658,
+   "inside_in_100": 85.1,
+   "holds": true
+  },
+  "range_quartiles": [
+   10.0,
+   12.0,
+   14.0,
+   17.0
+  ],
+  "notes_median": 80.0
+ },
+ "Hooktheory 3/4 clips, by song": {
+  "tunes": 301,
+  "J2": {
+   "read": 301,
+   "inside_in_100": 88.0,
+   "holds": true
+  },
+  "J3": {
+   "read": 301,
+   "inside_in_100": 82.7,
+   "holds": true
+  },
+  "J4": {
+   "read": 235,
+   "inside_in_100": 96.6,
+   "holds": true
+  },
+  "J5": {
+   "read": 301,
+   "inside_in_100": 67.1,
+   "holds": false
+  },
+  "range_quartiles": [
+   9.0,
+   12.0,
+   15.0,
+   19.0
+  ],
+  "notes_median": 48.0
+ },
+ "J2 holds in both sources": true,
+ "J3 holds in both sources": true,
+ "J4 holds in both sources": true,
+ "J5 holds in both sources": false,
+ "quantities left in the judge (J2 kept if it holds on PDMX's whole tunes, as the rule file says)": [
+  "J2",
+  "J3",
+  "J4"
+ ],
+ "passing every quantity left, in 100": {
+  "PDMX 3/4, English, public domain or CC0": 86.0,
+  "Hooktheory 3/4 clips, by song": 70.4
+ }
+}

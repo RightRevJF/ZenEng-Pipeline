@@ -738,7 +738,7 @@ class Engine:
         elif self.S["metre"] == "3/4": b_ = [pos.get(2 * e * i, 0) for i in range(3)]; o_ = [pos.get(2 * e * i + e, 0) for i in range(3)]; j3 = b_[0] >= b_[1] and b_[0] >= b_[2] and sum(b_) >= sum(o_)
         else: j3 = True
         j4 = (max(_c.Counter(p).values()) / len(p) <= 0.43) if len(p) >= 32 else True; mv = [abs(a - b) for a, b in zip(p, p[1:]) if a != b]; j5 = (sum(1 for d in mv if d <= 2) / len(mv) > 0.5) if mv else True
-        return dict(J2=bool(j2), J3=bool(j3), J4=bool(j4), J5=bool(j5), passes=bool(j2 and j3 and j4 and j5))
+        return dict(J2=bool(j2), J3=bool(j3), J4=bool(j4), J5=bool(j5), passes=bool(j2 and j3 and j4 and (j5 or self.S["metre"] == "3/4")))      # J5 failed its check on real 3/4 songs (CHECK_271_real_3_4.md) and is out of the judge there; it is still printed
     def directed(self, notes):
         """863: readings with a direction known in advance, each made so that more is better. Surprise is each note's bits under the kept moves (given the move before where the
         table has pairs). 'low surprise': minus the mean, counted only above the kept lower quartile where the table gives one (too much is bad; a little too little is harmless).
