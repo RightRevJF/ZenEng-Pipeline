@@ -21,6 +21,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 15 | [15_writing_for_the_voice.md](15_writing_for_the_voice.md) | Melody ranges by singer and era, registers and breath, keys for voice editions |
 | 16 | [16_silence_stops_delay.md](16_silence_stops_delay.md) | Rests, stops and holds; what delay does to tension and reward |
 | 17 | [17_test_plan.md](17_test_plan.md) | **One test plan:** the 159 measures merged into method items and 14 bundles, with data and order of work |
+| 18 | [18_learning_songs_by_ear.md](18_learning_songs_by_ear.md) | Learning songs by ear, children's songs, what makes a melody memorable |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
