@@ -28,12 +28,14 @@ HOOK_PLACE = {"Narrative": "down", "Anthem": "down", "Lament": "down", "Blues": 
 # Window 19.6 s7, tessitura verse / chorus as tiers of the singer's compass (0 low, 1 mid, 2 high).
 # A pair means either tier is the baseline ("mid-to-high").
 TESS = {"Narrative": ((1,), (1, 2)), "Anthem": ((1,), (2,)), "Lament": ((0, 1), (1,)), "Love Song": ((0, 1), (1,))}
-# Window 19.6 s3: "approximately E4 to F4" for men, "A4 to B4" for women. The paper names no other break.
-BREAK = {"soprano": (69, 71), "mezzo": (69, 71), "alto": (69, 71), "female": (69, 71),
-         "tenor": (64, 65), "baritone": (64, 65), "bass": (64, 65), "male": (64, 65)}
+# Window 19.6 s3: "approximately E4 to F4" for men, "A4 to B4" for women.
+# Module 11.2's voice rows give the break as one note (female 69, A4; male 64, E4); the songwriting session
+# prices designs from that row, so the counter reads the same note.
+BREAK = {"soprano": (69, 69), "mezzo": (69, 69), "alto": (69, 69), "female": (69, 69),
+         "tenor": (64, 64), "baritone": (64, 64), "bass": (64, 64), "male": (64, 64)}
 MINE = {"a leap": "3 semitones or more (a third is the smallest leap)",
-        "just above the break": "the peak from the break's lower note to 2 semitones over its upper note",
-        "well above the break": "the peak 5 semitones or more over the break's upper note",
+        "just above the break": "the peak from the break to 4 semitones over it",
+        "well above the break": "the peak 5 semitones or more over the break (as the songwriting session prices it)",
         "tessitura tier": "thirds of the design's compass; a phrase's tier is that of its median pitch",
         "held high": "every note of the phrase in the top tier, 4 notes or more",
         "density band": "19.7 s2's sung band (3.5 to 7 a bar of 4/4; ceiling 10) scaled to the bar's length",
@@ -88,7 +90,8 @@ def text_of(ns):
 
 def read(rec, design, kind=None):
     dep = design.get("departures") or {}
-    kind = kind or dep.get("type") or "Narrative"
+    ty = dep.get("type"); ty = ty.get("primary") if isinstance(ty, dict) else ty
+    kind = kind or ty or "Narrative"
     total, ceiling = BUDGET[kind]
     bar = rec["bar"]; beats = rec["beats"]
     P = phrases(rec); K = keys_by_phrase(design, P)
@@ -101,13 +104,14 @@ def read(rec, design, kind=None):
     title = norm((design.get("title_cell") or {}).get("words", ""))
     summit = design.get("summit") or {}
     hm = dep.get("hook_moment") or []; hm = [hm] if isinstance(hm, dict) else hm
+    hm = [h.get("at", h) for h in hm]   # the form writes {"at": {section, line, word}}
     priced = collections.defaultdict(lambda: {"harmonic": 0, "arrangement": 0, "why": []})
     for e in dep.get("chosen", []):
         at = e.get("at") or {}
         if e.get("dimension") in ("harmonic", "arrangement") and "section" in at:
             for ph in P:
                 if ph[0] == at["section"] and (at.get("line") is None or ph[1] == at["line"] - 1):
-                    priced[ph][e["dimension"]] = max(priced[ph][e["dimension"]], e.get("du", 0)); priced[ph]["why"].append(e.get("what", ""))
+                    priced[ph][e["dimension"]] = max(priced[ph][e["dimension"]], e.get("price", e.get("du", 0)) - e.get("discount", 0)); priced[ph]["why"].append(e.get("what", ""))
     rows = []
     for ph, ns in P.items():
         sec, li = ph; key = K[ph]; ps = [n["midi"] for n in ns]; why = []
@@ -127,7 +131,7 @@ def read(rec, design, kind=None):
         if over >= 1: m = max(m, over); why.append(f"m{over} tessitura {over} tier over the baseline")
         if moment and dg in (6, 7): m = max(m, 2); why.append(f"m2 peak on the {dg}th")
         if any(i >= 7 for i in iv): m = max(m, 2); why.append("m2 rising leap of a 5th or more")
-        if moment and brk and brk[0] <= peak <= brk[1] + 2 and min(ps) < brk[0]: m = max(m, 2); why.append("m2 the break crossed at the peak")
+        if moment and brk and brk[0] <= peak <= brk[1] + 4 and min(ps) < brk[0]: m = max(m, 2); why.append("m2 the break crossed at the peak")
         if brk and peak >= brk[1] + 5: m = max(m, 3); why.append("m3 peak well above the break")
         if len(ps) >= 4 and all(tier(p) == 2 for p in ps): m = max(m, 3); why.append("m3 the whole phrase held high")
         if any(abs(i) > 12 for i in iv): m = max(m, 3); why.append("m3 leap past an octave")
