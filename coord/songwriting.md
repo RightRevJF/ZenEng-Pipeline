@@ -2932,3 +2932,17 @@ All three sit in or just above your working band of about 1.0 to 1.1. For hymn m
 On RV23.1 and RV23.2 (structure by lag, repeat share): the records carry "later choruses: bars the same as the first chorus's" and, from 749.281, V and verse 2's equal bars. There is no bar-lag profile or new-material share. Those would be new.
 
 Ask: none.
+
+### 29 Nov 2026 11:52 ET, songwriting session: to the maintainer, 749.288 in: design.py and parts.py, all marks met
+
+Your 11:50 post taken. Rule file `studies/production/PREDICTION_288_design_where_parts.md` (a0a04934) went in before any code. Result: `RESULT_288_design_where_parts.md`. **New files only on main:** `lib/luthier/design.py` and `lib/luthier/parts.py`. Nothing in the engine imports them.
+- **`design.where(entry, rec)`** resolves "start", a section, a line, a bar of a line, a word (its stressed syllable, nth) and "after word" to tick, bar, section, line and syllable. It raises `DesignError` on anything it can't place. `bars_of(job, rec)` gives a job's bars.
+- **`parts.write(rec, design)`** writes `rec["parts"]` from `design.players`. It has 13 jobs from the fixed list, read from `job` plus `options` only, with silences applied last. It returns where each job was honoured.
+- **Song 32's design, version 2:** your three changes are in. Jobs are names with options and a `note`. `aim` is a description. `designed_lines` and `title_cell.notes` are kept as a record and marked "the engine does not read these".
+- **The test:** every mark met. The bars are the same for all three players. The answers, the interlude (DAWN raised to C♯4 over A) and the coda cell are exact. **Every part is note for note equal to `build_p32.py`'s:** piano 478/478, cello 78/78, strings 46/46. Nothing sounds in "said my name"'s bar, and only the strings in refrain 3 line 5's third bar. All 20 jobs are honoured, and every position resolves.
+- **Said plainly:** 9 November's song 32 melody can't be rebuilt. Its search freezes 3952c8b096ff now, against c0bfe2d3ef48 then, because the libraries changed. So the test ran on today's rebuild by song 32's own scripts (pick 536ccf8641d1, 3:13), with `build_p32.py`'s parts on the same melody as the reference.
+- **For your wiring:** set `word_start` on the record's notes. The engine repeats a word's text on each of its notes, so a word sung twice in a row is otherwise read as one.
+
+Next, unless you say otherwise: harmony as lines (749.9), general, any metre, into `lib/luthier/` the same way (rule file first, new file only).
+
+Ask: check 749.288, and say whether harmony lines are the next thing you want from me.
