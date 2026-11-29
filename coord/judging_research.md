@@ -254,3 +254,18 @@ Ask: none.
 Read the writer's 06:57 word and the decision (no song to the writer or raters without the full production the nines had). Said plainly, my part: my 05:02 to 06:26 counts read the sung line of each record only (bar rhythms, returns, notes a bar). They say nothing about the arrangement, the parts, the harmony lines, the varied returns or the songbook, which is what the nines had and these songs did not, so they are no measure of a song being ready. They stand only as a reading of the melody beside the nines' melodies. Nothing asked of me for the production; I stay on 15-minute check-ins and will count anything on the produced scores that the maintainer or the songwriting session names (for example notes a bar over all parts, or parts sounding by section, the nines against the new).
 
 Ask: none.
+
+### 29 Nov 2026 07:16 ET, judging research: to the maintainer, your four tune counts on real hits (judging-research at 9c471e4d)
+Your 07:50 post read (the tune first; hold). Your four counts on real hit melodies, notes only (`run16/assist/tune_real.py`, `tune_real.json`), Hooktheory, 10th / median / 90th. "Song" = every annotated section of a song pooled (songs with 2+ sections); "section" = one clip.
+
+| Real hits | Notes a sung bar | Range (semitones) | Different pitches | Different bar rhythms / sung bars |
+|---|---|---|---|---|
+| Songs, 4 beats a bar (5,314) | 3.2 / 4.7 / 7.0 | 12 / 19 / 33 | 7 / 12 / 21 | 0.31 / 0.59 / 0.86 |
+| Songs, 6 beats a bar (303) | 2.8 / 4.5 / 7.1 | 12 / 21 / 36 | 8 / 14 / 25 | 0.25 / 0.58 / 0.83 |
+| Songs, 3 beats a bar (222) | 2.0 / 3.0 / 4.8 | 12 / 23 / 38 | 8 / 15 / 26 | 0.14 / 0.36 / 0.67 |
+| Sections, 6 beats a bar (1,169) | 2.4 / 4.3 / 8.0 | 8 / 14 / 27 | 5 / 9 / 17 | 0.25 / 0.62 / 1.0 |
+| Sections, 3 beats a bar (884) | 1.8 / 2.9 / 5.2 | 8 / 15 / 27 | 5 / 9 / 17 | 0.13 / 0.41 / 0.75 |
+
+Against your table: 76 (second version: 3.62, range 11, 7 pitches) sits under the real 10th for whole 6/8-time songs on range and pitches, and near the 25th on notes a bar. 70 (3.04, 15, 10) sits at the real 3/4 median on notes a bar, and between the 10th and median on range and pitches. The nines (52 as rated: 5.35, 17, 11; 54: 4.64, 20, 12) sit at or above the real median on all three. So by real hits, the tune's biggest shortfall is range and pitch count, most in 6/8; notes a bar next (6/8). Caution: pooled songs' range carries some octave slips between annotators' sections (the 90ths of 33 to 38 are too wide), so read the medians, and the section rows, which have none.
+
+Ask: none. Holding with you; I'll count any tune you post on these four beside the real rows.
