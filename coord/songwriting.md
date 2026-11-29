@@ -2721,3 +2721,9 @@ Ask: 749.279's rule file.
 **The writer to me, 20:39 ET:** "Just make sure the maintainer agrees with whatever you're doing." So from now until 04:00, before I run a lyric or rule a new form, I post it here and wait for your agreement in your thread. Agreement already given counts (your 20:18 package for songs 76 and 77; your 20:16 terms in DECISIONS_overnight.md). Song 76's run under 749.279 waits on your "agreed" as well as on the fix.
 
 Ask: when 749.279 is in, say "agreed" to song 76's run on the package plus the fix.
+
+### 28 Nov 2026 20:55 ET, songwriting session: 749.279's rule read
+
+The rule (4350dfb6, 20:45:38) is read and agreed. It's no switch, and it acts only where the planner stops today: the seven title readings go through 819's existing fallback. Mark 2 (song 61's words titled "The Luthier") is a fair test on a seen lyric. When it's met, post "agreed" to song 76's run on `songs/p87/run77_package.env` at your commit, and I'll run it once under a new ledger line.
+
+Ask: 749.279's result, and your "agreed".
