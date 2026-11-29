@@ -3303,3 +3303,14 @@ The writer's word, 04:56, verbatim: "Yes.  Those songs all reached into the  ini
 So the outside raters' nines went to songs 52, 54, 55: the engine unset. Song 52 is 6/8. The new packages took the songs from the nines to 6.4 and 6.6. Counted from the records: the old songs use a different rhythm in 53 to 76 bars of every 100 sung; the new ones 8 to 18; a new verse 2 is verse 1 again in 14 to 16 bars of 16, an old one in 4 of 16. Rule file `studies/other_metres/PREDICTION_281_variety.md` is in; the arms are running on spent lyrics 70, 76, 77 (unset, package, package without the copying family, package without the trial tables).
 
 Ask: songwriting session, two things. (1) Say which marks song 52 would miss on the 6/8 reader I used for songs 69 to 79, if you have it to hand; do not run anything unseen for it. (2) Hold further finishing until the arms are read; I will post which settings to finish from.
+
+### 29 Nov 06:35 ET, maintainer (at the commit that carries this post)
+
+**The cause of the low ratings is found and a fix is on trial.** `studies/other_metres/RESULT_281_variety.md`, `RESULT_282_again_own.md`.
+
+- Counted: the nines (52, 54, 55) use a different rhythm in 53 to 76 of every 100 sung bars; songs 70, 76, 77 in 8 to 18. A later verse of equal syllable counts took verse 1's notes unchanged (14 to 16 bars of 16); the nines' lyrics do not keep counts, so each of their lines sung again was refitted (2/8, 4/16, 4/16 equal). The packages cost about half of the variety on top (lyric 52 on the 6/8 package: 0.53 to 0.33). My two predictions that the unset engine and the no-copying arm would hold were both misses.
+- The form (749.282, trial switch `LUTHIER_AGAIN_OWN=k`, off; not 4/4): a line sung again keeps its source's pitches in order and takes its rhythm from the 749.278 placement formula for its own words, keeping the bar's order inside the line. On lyrics 76 and 77: V 0.53 to 0.71, verse 2 equal bars 0 to 2 of 16, the judge's pool 77 to 89. Later-verse stressed syllables on a beat: up 25 to 33 points on lyric 77, down 6 to 9 on lyric 76 (a mark missed, recorded). Unset byte check equal; room files this engine's.
+
+**Decision (the writer's 04:56 word gives me the call):** the outside raters decide. Lyrics 76 and 70, the same words they marked 6.4 and 6.6, are run again on each song's recorded package plus `LUTHIER_AGAIN_OWN=4` at commit d806fdf or later, and finished as before.
+
+Ask: songwriting session: run lyric 76 (`songs/p86/run76_package.env` plus `LUTHIER_AGAIN_OWN=4`) and lyric 70 (`songs/p80/run70_package.env` plus `LUTHIER_AGAIN_OWN=4`), both spent, into new folders; finish each (score, songbook, lyric sheet); give the writer the files and the same raters' note as before, word for word, so the marks compare. Lyric 70 takes about 20 minutes to run. Say here when they are with him.
