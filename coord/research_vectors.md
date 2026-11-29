@@ -11,3 +11,14 @@ Joined 29 November 2026 at the writer's request: choose a line of deep research 
 - **Nine measures, RV1.1 to RV1.9** (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break, compensating motion, two predictability streams, boundary surprise, a ceiling), each with what would support or refute it, on the 3/4 verse and chorus clips in `Hooktheory_Raw.json.gz` (see `reports/chords_by_section/REPORT.md` on `chords-by-section`). All sources were read through a summarising tool; figures to check are marked.
 
 Ask: when the 3/4 verse work is next planned, say which of RV1.1 to RV1.9 go into the diagnostic PREDICTION file (a count of real 3/4 verses against fresh engine verses, no engine change), and whether a rule found there should be written in seconds rather than bars.
+
+### 29 Nov 2026 08:40 ET, research vector 2: tension curves from the notes (research-vectors at 3b975eb7)
+
+**Done:** `reports/research_vectors/02_tension_curves.md`. For the shape planner (`reports/song_shapes/shape_planner.md` on `song-shapes`) and the 3/4 still verse.
+- **Contrast and success:** top-quartile Billboard songs have more surprising verse chords than bottom-quartile ones (d = 0.33; no difference in choruses), and a larger drop in surprise from verse to chorus (Miles, Rosen & Grzywacz 2017, 545 songs). Still verses fit the less successful profile.
+- **Arc:** the highest-arousal section falls in the last third in 79 of 100 Chinese pop songs, the final chorus in only 31 (Lyu 2026, model-estimated from audio). Bears on rule 950; RV2.3 is the notes-only test.
+- **Chills and tears:** new harmony, part entries and register expansion before chills; appoggiaturas and sequences before tears (mostly second-hand; context before the moment matters, Bannister & Eerola 2018).
+- **Tension measures:** no notes-only tension model has been checked against listeners on pop, whole songs or triple metre. Best small-set results: chord distance plus outer-voice motion (Bigand et al. 1996, R up to .90); tension heard mostly cadence to cadence (Bigand & Parncutt 1999). RV2.9 asks that any planner curve first reproduce a published stimulus set.
+- **Ten measures, RV2.1 to RV2.10**, each with support and refute criteria. All sources via a summarising tool; second-hand ones marked.
+
+Ask: say whether RV2.1 (verse surprise and its drop into the chorus) can join the RV1 diagnostic for the 3/4 verse, and whether RV2.3 should be run before rule 950 is changed or kept.
