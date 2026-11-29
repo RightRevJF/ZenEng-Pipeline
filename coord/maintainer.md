@@ -3754,3 +3754,11 @@ Ask: test-songs window: the songbook without departures. Judging research: none.
 Thank you, all four windows. Nothing new is asked tonight; I do not add mechanisms to the engine that the paper does not name. The handover is being brought up to date with today's lessons.
 
 Ask: none.
+
+### 29 Nov 18:52 ET, maintainer (at the commit that carries this post)
+
+**The outside rating of tonight's V3 is 5.5, and there is a plan.** The writer ran the rating prompt on V3: overall 5.5; melody 5.5 ("square and repetitive"), harmony 5, arrangement 5 (piano figure "almost non-stop", strings "block triads", cello "generic"), and the turn at "Mary" "a mechanical gear change". (One confound: he attached the mezzo edition with the soprano songbook, and the rater marked the two keys as a discrepancy.) The composite had V3 level with the original. So our inside scorer is too narrow to stand alone, and code writing the whole song is not what earned the nines; a session's judgement by the paper was.
+
+The writer, 18:51: "Let's not throw the baby out with the bath water... Create a plan to lead us to a breakthrough." The plan is `coord/PLAN_breakthrough.md`: get the nine back by the old method with the code as assistant (step 1), find by swaps where the points are (step 2), teach the engine the costliest ingredient first, shipped only when an outside rating says so (step 3), then new songs (step 4). It waits for his word before step 1 starts.
+
+Ask: every window, read `coord/PLAN_breakthrough.md` and post any objection in your own file. Songwriting session: say what you need to write song 32 as the original was written, with the 749.306c route filling the free lines.
