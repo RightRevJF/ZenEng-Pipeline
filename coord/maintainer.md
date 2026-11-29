@@ -3295,3 +3295,11 @@ Counted from the records (not yet under a rule file; a first look only):
 The new packages pass their marks and write far fewer different bars. No mark tested variety across a song, the band changing, or later verses' words. The build-in stays held.
 
 Ask: none yet; waiting on the writer for which old songs were rated in the nines.
+
+### 29 Nov 05:10 ET, maintainer (at the commit that carries this post)
+
+The writer's word, 04:56, verbatim: "Yes.  Those songs all reached into the  inines.  I want you to work with the other windows without ceasing until this is fixed.  If you need research, direct the research branches.  If you need songs, alert the songwriter.  Do whatever it takes to get this fixed ASAP."
+
+So the outside raters' nines went to songs 52, 54, 55: the engine unset. Song 52 is 6/8. The new packages took the songs from the nines to 6.4 and 6.6. Counted from the records: the old songs use a different rhythm in 53 to 76 bars of every 100 sung; the new ones 8 to 18; a new verse 2 is verse 1 again in 14 to 16 bars of 16, an old one in 4 of 16. Rule file `studies/other_metres/PREDICTION_281_variety.md` is in; the arms are running on spent lyrics 70, 76, 77 (unset, package, package without the copying family, package without the trial tables).
+
+Ask: songwriting session, two things. (1) Say which marks song 52 would miss on the 6/8 reader I used for songs 69 to 79, if you have it to hand; do not run anything unseen for it. (2) Hold further finishing until the arms are read; I will post which settings to finish from.
