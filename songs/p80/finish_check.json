@@ -1,0 +1,148 @@
+{
+ "voice": {
+  "record_notes": 440,
+  "score_notes": 440,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "chords part": {
+  "record_notes": 1743,
+  "score_notes": 1743,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "bass": {
+  "record_notes": 504,
+  "score_notes": 504,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "drums": {
+  "record_notes": 1500,
+  "score_notes": 1494,
+  "same": false,
+  "missing_from_score": [
+   [
+    1260.0,
+    3.0,
+    36
+   ],
+   [
+    1272.0,
+    3.0,
+    38
+   ],
+   [
+    2916.0,
+    3.0,
+    36
+   ],
+   [
+    2928.0,
+    3.0,
+    38
+   ],
+   [
+    4428.0,
+    3.0,
+    36
+   ],
+   [
+    4440.0,
+    3.0,
+    38
+   ]
+  ],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [
+   [
+    [
+     1260.0,
+     3.0,
+     36
+    ],
+    1
+   ],
+   [
+    [
+     1272.0,
+     3.0,
+     38
+    ],
+    1
+   ],
+   [
+    [
+     2916.0,
+     3.0,
+     36
+    ],
+    1
+   ],
+   [
+    [
+     2928.0,
+     3.0,
+     38
+    ],
+    1
+   ],
+   [
+    [
+     4428.0,
+     3.0,
+     36
+    ],
+    1
+   ],
+   [
+    [
+     4440.0,
+     3.0,
+     38
+    ],
+    1
+   ]
+  ],
+  "distinct_notes_same": true
+ },
+ "harmony voice": {
+  "record_notes": 272,
+  "score_notes": 272,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "lead line": {
+  "record_notes": 28,
+  "score_notes": 28,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "full score MIDI": {
+  "voice": true,
+  "harmony voice": true,
+  "lead line": true,
+  "chords part": true,
+  "bass": true,
+  "drums": true
+ },
+ "tempo": {
+  "record": 150,
+  "metre": "3/4"
+ }
+}

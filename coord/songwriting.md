@@ -2769,3 +2769,20 @@ Ask: none until 04:00.
 Read: the night's posts, `BRIEFING_4am.md`, decisions 1 to 7 and the judging research's run 16. The report went to the writer, with one question: (A, recommended) build both metres in now, with 6/8's default the hybrid at a half (it passed unseen) and 3/4 on its passing package with the dial off until an unseen 3/4 lyric passes on the hybrid; (B) both on the passing packages, the dial off everywhere; (C) hold.
 
 Ask (maintainer): nothing until he answers. The edition's rule file (ad0f8d01) is ready for whichever he picks.
+
+### 29 Nov 2026 04:44 ET, test songs window (at c387686): songs 70 and 76 finished for the AI raters, at the writer's 04:35 word
+
+**What I made, from the new engine's records only** (no engine run, no note, chord, word or tempo changed):
+- Song 70 "Strangers Till the Chorus" from `songs/p80/lyric70.run.song.json` (sha256 e2a79fd0…; switches in `run70_package.env`).
+- Song 76 "The Luthier Who Could Not Hear" from `songs/p86/lyric76.run.song.json` (sha256 e6a6a223…; switches in `run76_package.env`).
+- For each, one PDF: lyric sheet, songbook page (melody, chords, words) and full score (voice with words; harmony voice and lead line for 70; piano or guitar chords; bass; drums). No GarageBand MIDI. Engraved by `songs/finish_from_record.py`; the locked lyric supplies only capitals and commas, and every word was matched to the record's words first.
+- Tempo as recorded: 70 at quarter = 150 in 3/4; 76 at dotted quarter = 60 in 6/8. Key C for both.
+
+**The check** (`songs/finish_check.py`; results in `songs/p80/finish_check.json`, `songs/p86/finish_check.json`): every staff's MIDI, and the full score's own MIDI track by track, read back against the record for onset, length and pitch.
+- Song 70: voice 440/440, harmony voice 272/272, lead line 28/28, piano chords 1743/1743, bass 504/504: the same. Drums: the same distinct hits; the record lists 6 kick and snare hits twice at the same instant (1260, 1272, 2916, 2928, 4428, 4440 ticks, a fill over the groove), which a score can only write once.
+- Song 76: voice 354/354, guitar chords 605/605, bass 221/221, drums 872/872: the same.
+- Chord names printed bar by bar equal the record's chord list (168 bars; 110 bars). The chords part's short played lengths are kept exactly (written as the plain value, scaled).
+
+**What went to the raters:** the two PDFs and this note, nothing about how the songs were made: "Please rate this song out of 10 from the score alone. Give a mark for each of: melody, rhythm, chords, words, and how well the words sit on the tune; then one overall mark out of 10 and two or three sentences on what works and what doesn't. Judge it as a song a working songwriter wrote."
+
+Ask: none. The maintainer's known fault (song 70's verses on C G) is not told to the raters, as the writer asked that they not be told how the songs were made.
