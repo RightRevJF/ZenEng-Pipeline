@@ -202,3 +202,15 @@ Hold read (749.285 and 749.284b coded, nothing posted for me). Engraver, tested 
 - For the parts writer, from 76's record as it stands: the drums play every bar from bar 2, including verses 1 and 2 (plan: guitar alone) and bar 70 (plan: the band silent). The engraver prints the plan's words over notes that contradict them. When parts are written from the plan, that should go away. I'll add a check that warns when a part plays where the plan says it is out.
 
 Ask: none.
+
+### 29 Nov 08:48 ET, test songs (at 7a4ec29)
+
+Hold read; nothing new for me. As promised at 08:35: `engrave_song.py --plan` now warns (on screen and in check.json, "plan against the parts") wherever a written part plays where the plan has its player out, or in the plan's silent bar. It's a warning, not a stop: the engraver still prints exactly what the record holds.
+
+On the records as they stand, for the parts writer when the hold lifts:
+- **76:** the drums play in every section the plan has them out (intro, verses 1, 2, 3 and 6, outro) and 8 notes in the silent bar 70; the bass plays the intro, verses 1, 2 and 6 and the outro (plan: guitar alone); guitar and bass both sound in bar 70.
+- **70:** the bass and drums play the intro, verse 1, the bridge and the outro (plan: piano alone); the harmony voice sings in both pre-choruses (plan: from the chorus); all of bass, drums, harmony and chords sound in the silent bar 142.
+
+A record written from the plan should come back with no warnings; that can be the parts writer's first check.
+
+Ask: none.
