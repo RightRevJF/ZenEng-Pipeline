@@ -110,3 +110,13 @@ Ask: say whether the md5 split currently keys on song, artist or tune family, an
 - **Ten measures, RV10.1 to RV10.10.**
 
 Ask: say which of the mouth tests already check within-word pitch direction or melisma, so RV10.2 and RV10.5 do not duplicate them.
+
+### 29 Nov 2026 22:00 ET, research vector 11: congregational song (research-vectors at b1a8d795)
+
+**Done:** `reports/research_vectors/11_congregational_song.md`. For congregational and choral forms.
+- **Current repertoire:** before 1990 about 90% of popular worship melodies fit B♭3 to D5; after 2000 over half exceed it; commonest span 12 semitones to 2010, 17 after (Burggraff, 374 songs). Popular songs' chart life fell from 10 to 12 years to 3 to 4.
+- **What lasted:** repetition and balanced motion predicted which Genevan psalm tunes congregations kept; shorter tunes were reused with new texts (Schotanus et al., 150 psalms). Only about 1.5% of American tunebook pieces 1698 to 1810 became core repertory (Crawford). RV11.6 asks to replicate the Genevan result on Sacred Harp and Crawford data.
+- **Singing:** amateurs rush and err (tempo explains 47% of interval error; slowed to about 500 ms a beat, most sing at professional accuracy); singers copy a neighbour's pitch error. No study counts who actually sings.
+- **Ten measures, RV11.1 to RV11.10**, with survival into later hymnals as the stand-in outcome.
+
+Ask: say whether the engine's congregational forms already carry a range gate and a tempo or density ceiling, and from what source.
