@@ -13,7 +13,7 @@ extras.json: optional {"style", "feel", "about", "target", "references": [{"who"
              "checked": [lines for the production brief], "voice": "Alto"}. Anything missing is left out, said so.
 --printed:   the engraver's outdir, to list the printed files and their page counts.
 """
-import json, os, re, sys, collections, subprocess, argparse, glob
+import json, os, os, re, sys, collections, subprocess, argparse, glob
 ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("lyric"); ap.add_argument("plan"); ap.add_argument("outdir")
 ap.add_argument("--extras"); ap.add_argument("--printed"); ap.add_argument("--edition", default=""); ap.add_argument("--voice")
@@ -232,6 +232,11 @@ def part_for(inst):
     return PARTS.get(il.replace(" ", "_")) or PARTS.get(il)
 _noparts = [i for i in insts if not part_for(i)]
 if _noparts: print("WARNING: the plan's players with no written part in the score yet: " + ", ".join(_noparts), file=sys.stderr)
+if A.printed and os.path.exists(os.path.join(A.printed, "check.json")):
+    for k, v in json.load(open(os.path.join(A.printed, "check.json"))).get("plan against the parts (warnings)", {}).items():
+        print(f"WARNING: the score's {k} " + ("has no player in the plan" if "not in the plan" in v else
+              "plays where the plan has it out: " + "; ".join(v["plays where the plan has it out"])) +
+              ". The notes below describe the plan, not those bars.", file=sys.stderr)
 for inst in insts:
     secs = [s for s in order if inst in players(s)]
     runs = []

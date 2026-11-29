@@ -9,6 +9,7 @@ Usage: python3 songs/nashville_chart.py <record.song.json> <plan.json> <outdir> 
 import json, os, re, sys, argparse, subprocess, html
 ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("plan"); ap.add_argument("outdir"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
+ap.add_argument("--editions", default="", help='voice editions, e.g. "lower voice:-3" (the numbers stay; 1 moves)')
 A = ap.parse_args()
 R = json.load(open(A.record)); P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
 TITLE = R["title"] + (f" ({A.edition})" if A.edition else "")
@@ -55,7 +56,19 @@ for i, (n, k, b) in enumerate(FORM):
 keyname = KEY.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if MINOR else " major")
 foot = (f"<b>Numbers.</b> {keyname} (1 = {KEY.rstrip('m').replace('b', '♭')}): m = minor, a space between two numbers splits the bar. "
         f"<b>Voice.</b> {A.voice}, {nm(lo)}–{nm(hi)}; the top note on “{top['text']}” (bar {top_bar}). "
-        + (f"<b>Anchors:</b> bar {STOP['bar']} the band silent, before {STOP['before']}." if STOP else ""))
+        + (f"<b>Anchors:</b> bar {STOP['bar']} the band silent, before {STOP['before']}. " if STOP else ""))
+if A.editions:
+    _N = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
+    _kr = KEY.rstrip("m"); _kpc = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}[_kr[0]] + {"b": -1, "#": 1, "": 0}[_kr[1:]]
+    eds = []
+    for ed in A.editions.split(","):
+        lab, n_ = ed.rsplit(":", 1); n_ = int(n_)
+        k2 = _N[(_kpc + n_) % 12]
+        pn = (["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"] if ("♭" in k2 or k2 == "F")
+              else ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"])
+        en = lambda p: f"{pn[p % 12]}{p // 12 - 1}"
+        eds.append(f"{lab}, 1 = {k2} ({en(lo + n_)}–{en(hi + n_)})")
+    foot += "<b>Editions</b> (the same numbers): " + "; ".join(eds) + "."
 ZOOM = 1.0 if NB <= 112 else round(max(0.62, 112 / NB), 2)
 doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @page {{ size: letter landscape; margin: 0.45in; }}
