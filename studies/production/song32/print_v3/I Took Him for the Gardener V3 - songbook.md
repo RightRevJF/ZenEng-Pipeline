@@ -35,15 +35,6 @@ author: "Words and music: Jason Bryant"
 
 Mary Magdalene at the tomb, first person (John 20:1-18). The gardener was right: 'I took him for the gardener, and he was': her mistake was the truth. Minor while she weeps; the music turns to its major on MARY: the name is the sunrise.
 
-**Where it departs.** A lament that turns into testimony / gospel at bar 55 (“Mary”); the departure budget starts again there. Before the turn: 6 units, at most 2 at one moment (4 spent). After it: 7 units, at most 3 at one moment (5 spent). The turn itself carries 5, the song's highest spend. Everything else stays familiar.
-
-* **Bar 13:** the title cell crosses the break to D5 on every refrain statement (melodic, 2 units). The title is sung at the refrain's top (fix 94); the voice reaches as she asks where he is.
-* **Bar 54:** the band stops for one bar; she sings 'said my name' alone (arrangement, 2 units). The world stops before it changes: the name heard over nothing.
-* **Bar 55, “Mary”:** D minor turns to D major on 'Mary' (harmonic, 2 units). The name is the sunrise; the schema discount ends here because Lament's schema is non-resolution (19.10: the boundary).
-* **Bar 55, “Mary”:** 'Mary' lands on F-sharp 5, the song's first F-sharp (melodic, 3 units). She knows him: the voice opens as the key does.
-* **Bar 72, “earth”:** the summit, A5 on 'earth', once (melodic, 3 units). His hands in the earth again: the gardener, the one top note.
-* **Bar 77:** voice, piano and cello stop for a bar after 'gardener'; the strings alone hold A; then 'and he WAS' (arrangement, 2 units). The turn of meaning: the gardener was right, said after a held breath.
-
 **Playing it:**
 
 * **Start very soft (pp).** Verse 1 with piano.
@@ -281,15 +272,14 @@ Each sung line is shown with the chords under it. 6/8 at ♩. = 52, felt in two 
 
 **Non-negotiables**
 
-1. The departures are the song's: bar 13, the title cell crosses the break to D5 on every refrain statement; bar 54, the band stops for one bar; she sings 'said my name' alone; bar 55, D minor turns to D major on 'Mary'; bar 55, 'Mary' lands on F-sharp 5, the song's first F-sharp; bar 72, the summit, A5 on 'earth', once; bar 77, voice, piano and cello stop for a bar after 'gardener'; the strings alone hold A; then 'and he WAS'. Play them as written and nothing else like them.
-2. Bar 54: nothing sounds but the voice.
-3. Bar 56: voice rests; the band holds the D major chord through it.
-4. Bar 77: voice, piano and cello rest; the strings alone hold A.
-5. A5 is the top note, once, on “earth” (bar 72).
-6. The piano carries the song from the first bar to the last.
-7. Verse 1, Verse 2 and The Name stay small: piano.
-8. The last note on D5 over D, settled.
-9. Nothing louder than ff, and that only in Refrain 3.
+1. Bar 54: nothing sounds but the voice.
+2. Bar 56: voice rests; the band holds the D major chord through it.
+3. Bar 77: voice, piano and cello rest; the strings alone hold A.
+4. A5 is the top note, once, on “earth” (bar 72).
+5. The piano carries the song from the first bar to the last.
+6. Verse 1, Verse 2 and The Name stay small: piano.
+7. The last note on D5 over D, settled.
+8. Nothing louder than ff, and that only in Refrain 3.
 
 **Mix priorities**
 
