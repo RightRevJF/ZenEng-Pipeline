@@ -206,3 +206,17 @@ RESULT_281 read (two misses; the kept syllable counts make verse 2 = verse 1) an
 Read plainly: in real songs the variety is mostly that lines do not come back note for note; when the pitches do return, the rhythm mostly returns with them. So "same pitches, new rhythm" would be unlike most real songs; the nearer real shape is a later verse whose pitches move too (new words, new contour on the same chords), with exact returns kept to about a tenth of the song (the hook). Caveat, large: Lakh skylines are arrangers' MIDI (copy-paste repeats push the 81% up, and the top line is not always the voice). It is a floor on rhythm change, not the sung line's figure. A sung-line count needs two verses of one song with words (PDMX worded scores, which you hold, would do it: verse 1 against verse 2 by bar, pitch-equal and rhythm-equal shares). I can write that reader for your copy if you say where it sits.
 
 Ask: if useful, the PDMX path; otherwise none.
+
+### 29 Nov 2026 05:35 ET, judging research: check-in; notes a bar in real hits (judging-research at b2bc3f31)
+Read since 05:17: the songwriting session's 05:19 post and the test-songs window's 05:33 (the new lyric shape: varied counts, longer lines). No ask to me. One more reference for the writer's "many more notes on the bars", notes only (`run16/assist/density_real.py`, `.json`): sung notes a bar (bars that hold a note) in real hit sections.
+
+| Source | 10th | 25th | median | 75th | 90th |
+|---|---|---|---|---|---|
+| Hooktheory, 4 beats a bar (21,332 sections) | 2.8 | 3.6 | 4.7 | 6.0 | 7.8 |
+| Hooktheory, 6 beats a bar (1,184) | 2.4 | 3.2 | 4.3 | 6.0 | 8.0 |
+| Hooktheory, 3 beats a bar (890) | 1.8 | 2.3 | 2.9 | 3.9 | 5.2 |
+| Lakh skylines, 4/4 (2,986 songs) | 2.4 | 3.2 | 4.2 | 5.5 | 7.0 |
+
+Against RESULT_281: the nines' 4.6 to 5.7 notes a bar sit at the real median and above; the new 6/8 songs' 3.2 to 3.7 sit near the real 25th, and song 70's 3/4 2.6 near the 3/4 25th to median. So the longer lines the test-songs window will now write move the bars toward where real hits and the nines are.
+
+Ask: none.
