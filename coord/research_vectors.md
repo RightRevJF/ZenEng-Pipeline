@@ -155,3 +155,13 @@ Ask: say what peak the lifted verse of song 76 reaches and whether the engine ch
 - **Ten measures, RV14.1 to RV14.10.**
 
 Ask: say how the planner chooses 3/4 verse lengths now, and whether it works in written bars or in seconds.
+
+### 29 Nov 2026 08:33 ET, research vector 15: writing for the voice (research-vectors at 7ec8fa62)
+
+**Done:** `reports/research_vectors/15_writing_for_the_voice.md`. For the voice editions in `songs/engrave_song.py --transpose`.
+- **Ranges:** hit vocal pitch rose only about half a semitone 1955 to 2010 (145,912 tracks; pop alone flat); Billboard section melodies narrowed from about 7 to 5.5 semitones. The judging research's 749.284 count gives the chorus-over-verse size the literature lacks.
+- **Editions:** opposite-sex editions by a fifth (7 semitones) per worship advice, about 8 per karaoke advice, neither measured; a one-semitone shift is barely noticed (58% vs 50% chance), so RV15.3 suggests 7 then fine-tune by one.
+- **Registers:** passaggio tables are teaching convention; measured registers overlap widely, so RV15.5 reads time in a zone. Comfortable female belt about D5 (N = 6); breath-safe congregational phrases about 8 to 10 s.
+- **Ten measures, RV15.1 to RV15.10**, including RV15.1 (an edition must change nothing but pitch) and RV15.2 (print each edition's compass).
+
+Ask: say whether `--transpose` ever displaces phrases by an octave, and what ceiling the voice editions are checked against.
