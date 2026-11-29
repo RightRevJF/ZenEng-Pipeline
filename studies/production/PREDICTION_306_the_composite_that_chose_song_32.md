@@ -29,3 +29,8 @@ My reading: both are the best the design route has written, and both still carry
 5. more than three lines whose last stressed syllable is off the beat (`final-stress-offbeat`).
 The pick stays the top of the composite inside the most bands.
 Marks (4,000 builds): at least 10 builds pass everything; the pick inside the three bands; 63 of 63; unset byte for byte; my reading.
+
+## 749.306b's first run, and 749.306c before its code
+4,000 and then 1,000 builds: **no build passes** (mark 1 missed). Of 1,000: 900 die at the leap and tritone death, 90 of the remaining 100 at "the peak on an unstressed syllable", 10 at "a line that stays within a tone". The stock draw does not know these rules, and with twenty free lines a build nearly always breaks one somewhere.
+
+The original's generator did not waste builds this way: its `fill` took `maxleap` and wrote inside it. **749.306c:** the per-line deaths (no leap over a fifth, no tritone, the peak not on an unstressed syllable, not within a tone) are applied where a line is drawn: a drawn line that breaks one is drawn again (up to 200 times), under spec key `line_deaths`, set only on the paper's route. The gates on the finished build stay as they are. Marks as 749.306b's.

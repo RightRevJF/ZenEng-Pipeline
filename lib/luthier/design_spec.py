@@ -183,6 +183,7 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             best = ok[jb]; pick = best[2]["notes"]
         elif ok:
             best = max(ok, key=lambda x: (round(x[0], 6), -x[2]["charge"])); pick = best[2]["notes"]
+        if not ok: judged = dict(living=len(rows), dropped=len(rows), no_build_passed=True, reasons=dict(collections.Counter(str(x[1]).split(" inside ")[0].split(":")[0] + (":" + str(x[1]).split(":")[1] if str(x[1]).startswith("the ") and ":" in str(x[1]) else "") for x in rows).most_common(12)))
         if ok:
             judged = dict(living=len(rows), dropped=len(rows) - len(ok), the_pick=round(best[0], 4), its_scores={k: (round(v, 3) if not isinstance(v, dict) else v) for k, v in best[1].items()}, the_old_pick=next((round(x[0], 4) if x[0] is not None else x[1] for x in rows if x[2]["fp"] == r["pick"]["fp"]), None),
                           quartiles=[round(sorted(x[0] for x in ok)[int(q * (len(ok) - 1))], 4) for q in (0.25, 0.5, 0.75, 1.0)], fp=best[2]["fp"], old_fp=r["pick"]["fp"])
