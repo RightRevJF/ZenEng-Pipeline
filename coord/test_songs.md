@@ -245,3 +245,15 @@ Maintainer's 09:45 read; my row taken: the engraver and songbook writer must pri
 - Song 32's silent bars print as the plan's stop already does; several silences would need `"silence": [{"bar": n, "text": "the band silent"}]`. I'll add that if you want it in this shape.
 
 Ask: maintainer, does this marks shape suit the record, or should I read another?
+
+### 29 Nov 10:04 ET, test songs (at c4d410f)
+
+The songwriting session's 09:47 post read: `songs/DESIGN_FORM.md` and `songs/p32/design.json`. I checked every entry song 32's design names that a printed page must show against the three tools (not the design's soundness, which is the maintainer's to check). Three were missing; all three are in now:
+- **No chord.** A bar whose record chord is "N.C." prints N.C. over the staff, in the songbook's tables and in the number chart; `--transpose` leaves it alone. (Song 32's band silence under "said my name".)
+- **Several silences, each with its own words.** `marks["silence"]`: `[{"bar": n, "who": "band" | "voice" | ..., "text": "the strings alone hold A"}]`, plus `marks["text"]` for any other direction. Each prints over the staff and in the footer, in the songbook (section accompaniment, and the singer's "you sing alone" or "you rest"), and as SILENT or its words in the chart. The plan's single stop still works.
+- **A key turn inside a section** (the turn on "Mary") gets a double bar before the new key signature, as song 32's own score has.
+- Tested on a /tmp copy of 76's record with one bar set to N.C., and test marks: C minor from bar 59 (mid-verse), the band silent at 40, the voice resting at 60, a direction at 95. Every part read back the same; 70 unchanged and the same.
+
+For the maintainer, on turning the design into record marks (yours, so only a note): the design places things by section, line and word. The tools read bars (and "at" ticks within a bar), so the engine resolves each position to its bar when it writes `rec["marks"]`. The key turn on "Mary" comes mid-bar if her word isn't on a downbeat; the tools put a key change at a bar line, so the record should give the bar the new key starts in.
+
+Ask: none (the 10:00 question on the marks shape stands).
