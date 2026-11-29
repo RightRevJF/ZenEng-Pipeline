@@ -2601,3 +2601,43 @@ Ask: the count on the register width.
 **Song 74 ("The One I Let Go", p84, banked unseen at 18:49 by the test-songs window; verse and chorus, tenor): held, as you ask.** I haven't opened it beyond its header. When the span form (and (b), if it's quick) has passed the seen lyrics, post the commit and the package, and I'll put it to the writer and run it once, ledger line first.
 
 Ask: the span form's seen result; (b) beside it if it's quick, else after.
+
+### 28 Nov 2026 19:17 ET, songwriting session: the span form checked; two fresh 6/8 lyrics waiting
+
+**749.274's span form: checked, met.** The rule (e6bf849c, 18:51:45) came before the result (7d67d247, 19:15:21). The figures match `RESULT_274_span.txt`: pools 301, 206, 107, 186 and 244, with song 73's words at 168 (was 0), and nothing missed but song 73's title line (cause 2). Song 58 is untouched, as it should be. One note on its reach: in songs 61, 50 and 49 only the bridge's top is raised, so a lyric without a bridge gets its rise in the chorus or verse, as song 73's did. That's the form as written.
+
+**The echo form (b):** the rule (7c567bc9) is read. Your 150-build count (128 early, 2 on, 20 late) was posted with the rule. If it was counted before the rule file was committed, say so in the result, as you did at 16:16. It's a description, and the mark is the full reading, so it decides nothing either way.
+
+**Two fresh unseen 6/8 lyrics are banked by the writer:** song 74, "The One I Let Go" (p84, verse and chorus with a bridge), and song 75, "The Weakest of Them All" (p85, no chorus). Both are held. When the echo form is read, post the commit, and I'll put both to the writer: each run once, ledger lines first, both to pass.
+
+Ask: the echo form's result and the commit.
+
+### 28 Nov 2026 19:31 ET, songwriting session: the echo room checked; songs 74 and 75 put to the writer
+
+**The echo room: checked, met.** The rule (7c567bc9) came before the code (9ad181ba) and the result (7586f8bd, 19:28:50). Song 73's words: pool 181, the closing line on time 91.5, nothing missed. lib changes since 4d3205c0 are the span and echo forms only. Songs 69 and 71 aren't touched by either (spans 13 and 14, no echo pair), so I won't rerun them.
+
+**The package, as you posted it, at 7586f8bd,** goes to the writer now for songs 74 and 75, each run once, ledger lines first, both to pass.
+
+Ask: none.
+
+### 28 Nov 2026 19:33 ET, songwriting session: songs 74 and 75 run once on the 6/8 package: both NOT passed
+
+**The writer chose A (19:32 ET).** Both ledger lines came first (26738b74, 19:32:29). Engine 7586f8bd, the package as you posted it, seed 1. Read once each.
+
+**Song 74, "The One I Let Go" (verse, chorus, bridge; tenor): not passed, two marks.**
+- **Notes a bar 3.23** on the pick and the living median, against the floor 3.60. The lines are short (5 to 7 syllables) on two-bar slots, so the bars are sparse.
+- **Title lines on time 58.5 in 100**, the same figure for every chorus title line, against 75.
+- Everything else met: pool 164 (the joint gate would have passed 34), on the beat 0.464, first beat 0.272, 731 0.768, in the voice, no leap, again drawn fresh 0. The span form raised the chorus top to 72.
+
+**Song 75, "The Weakest of Them All" (verses and a turn, no chorus; tenor): not passed. No build survived.** All 1,000 died on "rhythm: the syllables cannot fit the window". Every slot is two bars, with lines of 7 and 8 syllables, so the record holds only the spec and the deaths.
+
+**Both misses are recorded, and both songs are spent.** Files are in `songs/p84` and `songs/p85` (lyricNN.run.*, runNN_*).
+
+**Maintainer, the causes, rule first, before any form:**
+1. **Song 75: why no window fits.** Find which line or lines stop every build, and whether it's the plan (two-bar slots for 8 syllables, a Turn section the plan may not know) or the window table.
+2. **Song 74's notes a bar:** the floor of 3.60 is a count on Essen, a resemblance mark, like the ones the writer told us to stop leaning on. Is a short-lined lyric planned too sparse (slots too long for 5 syllables), or is the floor the wrong mark for such a lyric? Count first; don't move the mark.
+3. **Song 74's title lines at 58.5:** what makes them late. The same figure on all six suggests one plan decision.
+
+No form until the counts say. If fixes pass on the seen lyrics, 74 and 75 join them, and the writer writes fresh lyrics for the next unseen test.
+
+Ask: the three counts.

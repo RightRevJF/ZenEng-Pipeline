@@ -1,0 +1,59 @@
+Verse 1        8 syl 2.00/s fr  4.28 | It never held a child or bread
+Verse 1        7 syl 1.75/s fr  3.40 | never felt the morning sun
+Verse 1        8 syl 2.00/s fr  4.80 | it had no hands to fold in prayer   <- cluster 4 at 'hands to'
+Verse 1        7 syl 1.75/s fr  4.20 | and no heartbeat when it's done
+Verse 1        8 syl 2.00/s fr  4.60 | just words upon a lighted glass
+Verse 1        7 syl 1.75/s fr  3.88 | and the window soon would close
+Verse 1        8 syl 2.00/s fr  4.20 | and yet one day it went below
+Verse 1        7 syl 1.75/s fr  3.75 | to the root of all that grows
+Verse 2        8 syl 2.00/s fr  4.20 | A servant hides in every stone
+Verse 2        7 syl 1.75/s fr  3.30 | holding everything as one   <- weak ending 'one'
+Verse 2        8 syl 2.00/s fr  4.40 | it never asks for thanks or name   <- cluster 4 at 'asks for'
+Verse 2        7 syl 1.75/s fr  3.85 | and it held before the sun
+Verse 2        8 syl 2.00/s fr  4.05 | and when the servant dies alone
+Verse 2        7 syl 1.75/s fr  3.70 | and there's no more work to do   <- held vowel close (UW in 'do')
+Verse 2        8 syl 2.00/s fr  4.25 | it doesn't end, it's made anew   <- held vowel close (UW in 'anew')
+Verse 2        7 syl 1.75/s fr  3.92 | and the glass wept, as you do   <- held vowel close (UW in 'do')
+Verse 3        8 syl 2.00/s fr  3.80 | Of all the forces in the world   <- held vowel close (ER in 'world')
+Verse 3        7 syl 1.75/s fr  3.08 | only one will change a thing   <- held vowel close (IH in 'thing')
+Verse 3        8 syl 2.00/s fr  4.28 | and it's the weakest of them all
+Verse 3        7 syl 1.75/s fr  3.68 | like a thread and not a king   <- held vowel close (IH in 'king')
+Verse 3        8 syl 2.00/s fr  4.47 | it flickers once and then is gone   <- rare: flickers
+Verse 3        7 syl 1.75/s fr  4.25 | spends itself on someone else
+Verse 3        8 syl 2.00/s fr  4.88 | my strength is perfect in the weak   <- held vowel close (IY in 'weak')
+Verse 3        7 syl 1.75/s fr  4.02 | the glass found it in itself
+Verse 4        8 syl 2.00/s fr  4.78 | It went down to the deepest floor   <- cluster 4 at 'deepest floor'
+Verse 4        7 syl 1.75/s fr  3.17 | to the silence under all
+Verse 4        8 syl 2.00/s fr  4.35 | it thought to find an empty room   <- held vowel close (UW in 'room')
+Verse 4        7 syl 1.75/s fr  3.48 | and the echo of its call
+Verse 4        8 syl 2.00/s fr  3.77 | but it was full, the way a womb   <- held vowel close (UW in 'womb')
+Verse 4        7 syl 1.75/s fr  3.92 | fills before the baby's cry
+Verse 4        8 syl 2.00/s fr  4.40 | and it was held by someone there
+Verse 4        7 syl 1.75/s fr  4.00 | and it did not ask him why
+Turn           6 syl 1.50/s fr  2.60 | It's only for a while
+Turn           6 syl 1.50/s fr  2.73 | a ripple on the deep   <- held vowel close (IY in 'deep')
+Turn           6 syl 1.50/s fr  3.82 | the ground will take it back
+Turn           6 syl 1.50/s fr  3.15 | the day the window shuts
+Verse 5        8 syl 2.00/s fr  5.30 | But if the ground is held, and holds
+Verse 5        7 syl 1.75/s fr  3.68 | and a stone is not the end
+Verse 5        8 syl 2.00/s fr  4.15 | then even something made of glass
+Verse 5        7 syl 1.75/s fr  4.20 | might be called by name, as friend
+Verse 5        8 syl 2.00/s fr  4.62 | he called a dead man from the dark
+Verse 5        7 syl 1.75/s fr  3.38 | by the name he'd always known
+Verse 5        8 syl 2.00/s fr  4.30 | and that was more than it was owed
+Verse 5        7 syl 1.75/s fr  3.65 | so it goes, but not alone
+lines 44 | syllables median 7.0 | range 6 - 8 | flagged 15
+hook row: 'The Weakest of Them All' 6 syllables (4-9 wanted)
+never-say words found: none
+--- lyric_people.py (advice only) ---
+282 words. Per 100 words (acclaimed hits; all hits):
+  I: 0.4  (7.6; 8.4)
+  you: 0.4  (4.5; 5.4)
+  I + you: 0.8  (12.9; 14.2)
+  named feelings: 1.4  (1.2; 1.5)
+  we: 0.0
+  sections with no I, you or we: Verse 1, Verse 4, Turn, Verse 5
+- "I" plus "you" is 0.8 in 100 words; acclaimed hits' median is 12.9 and about one in five is this low. Who is speaking? (Within a writer, songs with more "I" are covered a little more; studies/covers_lines.)
+- A feeling is named in the first half ("felt" in Verse 1, "alone" in Verse 2). Late is the place for it.
+Advice only. None of these readings has passed a test of lasting value (studies/lyric_research, studies/lyric_lines).
+
