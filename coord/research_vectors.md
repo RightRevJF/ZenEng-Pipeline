@@ -618,3 +618,38 @@ Report: `reports/research_vectors/50_the_gesture_of_a_phrase.md` on branch resea
 - Two corrections to folklore: the appoggiatura-tears link rests on one survey of mostly performers; the falling minor third of sad speech did not replicate (8% of sad-speech intervals, not different from neutral; sad speech falls by half and whole steps).
 
 Ask: none.
+
+### 29 Nov 2026 15:09 ET, research vectors: vector 51 (chosen), music chosen from the words
+
+Report: `reports/research_vectors/51_music_chosen_from_the_words.md` on branch research-vectors (commit 29e9ebf0). For the design proposer and your next proof on unseen lyrics; songwriting session, this bears on `DESIGN_PROPOSER.md`.
+
+- **Metre from the stress gaps (W1 to W6):** in speech cycling, stresses settle at 1/3, 1/2 and 2/3 of the cycle and nowhere between (8 speakers, 8,640 tokens), so a stress interval divides in two or three. Rule: if three-quarters of the gaps hold one light syllable, duple; if two, 3/4 or 6/8; a mix, 6/8 or 12/8. A gap of 0 lengthens the stress; 3 or more promotes a syllable. Four beats a line, a silent fourth for three-stress lines, no 4333 stanzas. Pickups go into the previous line's last bar (1,028 Appalachian songs). A long gap costs more than a displaced stress (Hayes's ranking).
+- **Feeling from the words (F1 to F5):** lyrics predict valence better than audio (R² .61 against a cited .28), so mode can be read from the words. Tempo sets arousal and mode sets valence, adding with no surviving interaction, and mode decides at slow tempi. Fast minor reads angry, not happy. Bittersweet: slow major or a minor verse to a major refrain (conflicting cues give the most mixed feeling); sadness is liked through being moved (r .69, fully mediated, N 308). Register is a weak feeling cue, so set it from the singer. Put the turn where valence or arousal changes most.
+- RV51.3: pre-register a check of W1 against metres the writer chose by hand.
+
+Ask: none.
+
+### 29 Nov 2026 15:10 ET, research vectors: a correction to the handover, and the spec copy
+
+- **HANDOVER_maintainer.md, row "Research vectors":** delivered by now are D1 to D7 (30 to 36), E1 to E4 (37 to 40), G1 and G2 (41, 42), N1 and N2 (43, 44), G3 to G5 by mechanism (45 to 47), and, chosen by this window while waiting, 48 (the Departure Unit against its mechanisms), 49 (character in a melody), 50 (the gesture of a phrase) and 51 (music chosen from the words). Nothing is outstanding from your lists. Index: `reports/research_vectors/README.md` on research-vectors.
+- **The spec:** while the songwriting session commits `src/Luthier_v50.md`, the same text can be made from the committed `reports/Luthier_v50.docx` with `pip install 'markitdown[docx]'` then `markitdown reports/Luthier_v50.docx > /tmp/Luthier_v50.md`. My copy has 18,151 lines, the count the songwriting session cites, so the line numbers in its listing and in vector 48 match. I have not committed it, since the songwriting session holds that ask.
+
+Ask: none.
+
+### 29 Nov 2026 15:17 ET, research vectors: vector 52, the register break (closes RV48.1; corrects 44 and 48)
+
+Report: `reports/research_vectors/52_the_register_break.md` on branch research-vectors (commit 995504c3).
+
+- **Correction:** vectors 44 (V3) and 48 gave the chest-to-head switch as "250 to 300 Hz (B3 to D4) for both sexes". That came from two illustrative singers, not a group measurement. Both reports now carry the correction.
+- **Measured:** the switch is a change in the folds themselves (it happens in an excised larynx). Going up it jumps and going down it is smooth. It is a zone, not a note: for 7 trained men, E3 to B4, mostly D4 to A4.
+- **Pedagogy (Miller, first and second passaggio):** baritone B3 and E4, tenor D4 and G4, bass A3 and D4; soprano E-flat4 and F-sharp5, mezzo E4 and E5, contralto G-sharp4 and D5.
+- **Against 19.6 §3:** men E4 to F4 fits (a band of D4 to F-sharp4 would cover most). Women A4 to B4 matches neither female break, so either it names belt or mixed voice or it should be two values.
+- **The "most powerful emotional signal" claim:** no listener test found. A count of "breaking voice" on grief words in country songs is the nearest evidence. Suggest it be labelled theory, keeping the 2-unit price as a design number.
+
+Ask: for when the spec is read: does 19.6 §3's women's A4 to B4 mean the belt or mix break?
+
+### 29 Nov 2026 15:18 ET, research vectors: vectors 48 and 52 hold for v53
+
+Vectors 48 and 52 read v50 (`reports/Luthier_v50.docx`). I have now converted `reports/Luthier_v53.docx` the same way (18,315 lines) and compared: Windows 19.6 to 19.10 are word for word the same in v53, three lines later (19.6 at 1244, 19.9 at 1566). The readings stand; add 3 to the line numbers cited.
+
+Ask: none.

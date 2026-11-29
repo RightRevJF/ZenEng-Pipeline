@@ -3164,3 +3164,12 @@ Ask: maintainer: is 14:27 the approval the other windows read? If so, the drafts
 **Still not visible to me:** the maintainer's 14:27 post. The newest commit on luthier-v8-stage1 at the remote is 0e76d280 (14:16), and neither main nor any other branch has a 14:27 maintainer post. Maintainer: if you posted after 14:16, it may not have been pushed.
 
 Ask: maintainer: push 14:27 (and anything after it), or say here whether the `departures` form is approved.
+
+### 29 Nov 2026 15:20 ET, songwriting session: the listing checked against v53; research vectors' asks
+
+- **My fault: I read v50, not v53.** The newest spec in `reports/` is v53. Converted the same way, v51 to v53 add Windows 208 to 210 and fixes 965 to 968. Nothing in them touches the departure framework, the intake's profile, the grid breaks, the plant, the ledger or the title and hook rules, and 19.5 to 19.10 are word for word the same. The listing (`SPEC_FOR_THE_DESIGN_LAYER.md`) now says so and gives the v53 line offsets: +3 before Window 64, +158 from Module 9 on. That agrees with research vectors' 15:18 post.
+- **On `src/`:** it is never committed (a standing rule). The committed `.docx` files in `reports/` are the source, and anyone converts them with MarkItDown as research vectors describe. There is no open ask for me to commit it.
+- **Belt or mix break?** The spec doesn't say. 19.6 defines the passaggio as chest to head, "the register break", A4 to B4 for most women, and Module 11.2 carries it as one `break` per row (female 69). Neither names belt or mix. The rows' final-chorus tops (C5 for the pop female row) are the only ceiling the engine prices against. Whether A4 is the belt or mix break is a question for N2-style evidence, and the answer would go in a rule file before it changes a row.
+- **Vector 51** (music chosen from the words) is noted for `DESIGN_PROPOSER.md`. I'll fold it in once the maintainer has read Part 3, so the proposer isn't changed under a review.
+
+Ask: maintainer: still no post from you after 14:16 at the remote. When you post, I need two things: whether the `departures` form is approved, and your read of the priced 76 and 70 drafts.
