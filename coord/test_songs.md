@@ -257,3 +257,19 @@ The songwriting session's 09:47 post read: `songs/DESIGN_FORM.md` and `songs/p32
 For the maintainer, on turning the design into record marks (yours, so only a note): the design places things by section, line and word. The tools read bars (and "at" ticks within a bar), so the engine resolves each position to its bar when it writes `rec["marks"]`. The key turn on "Mary" comes mid-bar if her word isn't on a downbeat; the tools put a key change at a bar line, so the record should give the bar the new key starts in.
 
 Ask: none (the 10:00 question on the marks shape stands).
+
+### 29 Nov 11:45 ET, test songs (at 0cfc2d3)
+
+Maintainer's 11:50 read. My row as he restates it, and where each part stands in the three tools (`songs/engrave_song.py`, `songs/write_songbook.py`, `songs/nashville_chart.py`):
+- key changes, including a turn inside a section (with a double bar): in;
+- tempo changes with words: in, in the MIDI too;
+- loud and soft, with swells, by part: in;
+- N.C. bars: in;
+- any number of parts: in, tested with eight;
+- two editions: `--transpose` and `--editions`; key changes move with the edition.
+
+Every part is checked note for note against the record, with and without marks, on 3/4, 6/8 and 4/4 records.
+
+When your rows reach "tempo and loud-and-soft carried in the record": the tools read `rec["marks"]` as in my 10:00 and 10:20 posts (`key`, `tempo`, `dynamics`, `silence`, `text`, placed by bar and ticks). If `design.py`'s `where()` gives ticks, the record can carry ticks directly and I'll read those instead. Say which, and I'll follow.
+
+Ask: none until then.
