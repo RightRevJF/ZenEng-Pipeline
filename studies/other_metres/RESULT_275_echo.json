@@ -1,0 +1,73 @@
+{
+ "song": 73,
+ "derived_judge": {
+  "living_passing_in_100": 37.1,
+  "J2": 67.2,
+  "J3": 94.7,
+  "J4": 98.4,
+  "J5": 63.7,
+  "past_the_old_charge_and_the_derived_judge": 234,
+  "then_past_the_two_on_beat_floors": 181,
+  "floors": [
+   0.389,
+   0.211
+  ],
+  "the_joint_gate_would_have_passed": 0
+ },
+ "pick": "e6f4b97e4737",
+ "old_distance_watched": 4.878,
+ "missed": [],
+ "pick_figures": {
+  "made": 1000,
+  "living": 999,
+  "pool": 181,
+  "deaths_780_in_10": 0.0,
+  "deaths_840_in_10": 0.0,
+  "bars_of_sung_phrases": 82,
+  "notes_a_bar": 4.159,
+  "onsets_on_the_beat": 0.408,
+  "onsets_on_the_first_beat": 0.24,
+  "stressed_on_the_first_beat": 0.278,
+  "range": 12,
+  "inside_the_voice": true,
+  "leap_past_an_octave_in_a_line": false
+ },
+ "title_lines": {
+  "builds_made": 1000,
+  "on_time_in_100": {
+   "Verse 1:7": 100.0,
+   "Verse 2:7": 100.0,
+   "Verse 3:7": 100.0,
+   "Verse 4:7": 100.0,
+   "Verse 5:7": 100.0,
+   "Verse 5:8": 91.5
+  },
+  "silence_before_in_eighths_median": {
+   "Verse 1:7": 2.0,
+   "Verse 2:7": 2.0,
+   "Verse 3:7": 2.0,
+   "Verse 4:7": 2.0,
+   "Verse 5:7": 2.0,
+   "Verse 5:8": 1.0
+  },
+  "deaths_on_840_in_10": 0.0
+ },
+ "echo_room_in_the_record": true,
+ "span": {
+  "kinds": [
+   "Verse"
+  ],
+  "span_before": 9,
+  "raised": "Verse",
+  "top_from": 69,
+  "top_to": 72
+ },
+ "refrain_last_note": {
+  "on": 3078,
+  "dur": 6
+ },
+ "echo_first_note_on": 3090,
+ "no_overlap": true,
+ "again_drawn_fresh": 245,
+ "late_lines": 0.104
+}

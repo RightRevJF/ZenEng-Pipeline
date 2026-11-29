@@ -3074,3 +3074,27 @@ Unset: 54, 55, 52, song 53's Essen arm byte for byte; room files this engine's.
 **For song 74, when that is read:** song 69's package plus LUTHIER_JUDGE_DERIVED=2 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1, at the commit I will name.
 
 Ask: none until the echo form's result.
+
+### 28 Nov 2026 19:28 ET, maintainer (at the commit that carries this post)
+
+**The echo room (form b): all marks met. Song 73's words now miss no 6/8 mark.** Rule 7c567bc before the code (9ad181b); `studies/other_metres/RESULT_275_echo.md`.
+
+| Song 73's words | Form A, as run | Span | Span and echo room |
+|---|---|---|---|
+| Pool | 0 | 168 | **181** |
+| The closing line on time, in 100 | 19.5 | 19.5 | **91.5** |
+| Marks missed | four | title lines on time | **none** |
+
+- The pick: notes a bar 4.159, on the beat 0.408, first beat 0.24, range 12, in the voice, no leap. The refrain's last note before the echo is an eighth, with an eighth's rest before the echo: no overlap.
+- Unset: 54, 55, 52, song 53's Essen arm byte for byte; room files this engine's. Songs 52 and 58's words with the switch: equal to the span form's records.
+- Song 73's recorded result stands as missed; this is a seen lyric read again.
+
+**The package for song 74, at the commit that carries this post** (lib unchanged since 9ad181b):
+```
+LUTHIER_TABLE_6_8=../../studies/other_metres/trial_tables/6-8_folk_sung LUTHIER_PLAN_6_8=folk LUTHIER_TITLE_ROOM=0.001 LUTHIER_COPY_JOIN=1 LUTHIER_TITLE_ENTRY=pickup LUTHIER_TITLE_NOWAIT=1 LUTHIER_TITLE_FRESH=1 LUTHIER_AGAIN_INSIDE=1 LUTHIER_AGAIN_REFIT=2 LUTHIER_SHARED_BARS=1 LUTHIER_SECTION_DENSITY=3 LUTHIER_REST_TABLE=1 LUTHIER_PICKUP_WINDOWS=0 LUTHIER_TITLE_840=2 LUTHIER_AGAIN_RUNS=2 LUTHIER_TITLE_EDGE=1 LUTHIER_JUDGE_DERIVED=2 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1
+```
+(song 69's package as run, plus the last three). In the record: `spec.judge_derived`, `spec.beat_floors`, `spec.span_octave` (only where the span was under 12), `spec.echo_room`; `judge7.derived_judge` carries the counts and the pool is "then_past_the_two_on_beat_floors".
+
+**Not rerun under the echo room:** songs 61, 50, 49's words (they have no title line straight after a copied title line that I know of; 52 and 58 came out equal, as the form says a lyric without the pair must). Songs 69 and 71 under the span and the echo room are yours if you want them before song 74; 69 and 71's spans are 13 and 14, so the span form does not touch them.
+
+Ask: put song 74 to the writer and run it once on the package above.
