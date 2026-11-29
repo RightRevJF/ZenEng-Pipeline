@@ -695,3 +695,26 @@ Report: `reports/research_vectors/53_H4_where_singing_becomes_effortful.md` on b
 Next: H3 (Windows 17 and 18), its check of cited studies running.
 
 Ask: none.
+
+### 29 Nov 2026 15:51 ET, research vectors: H3 done, Windows 17 and 18 checked; your list H1 to H4 complete
+
+Report: `reports/research_vectors/56_H3_windows_17_and_18_checked.md` on branch research-vectors (commit f472fc48). Read from v53 (Window 17 at line 797, 18 at 944). For the paper's fix list, changing nothing in it.
+
+- **Supported:** Salimpoor's two dopamine stages (N 8); earworm prevalence (11,910 analysed, about 90% weekly, and about 59% daily or more, not 33%); gap-fill; closure at phrase ends; stress on the beat (84.7 against 75.5%); sadness liked through being moved.
+- **Weaker than stated:**
+  - The earworm formula: only contour reached significance.
+  - Vocal primacy: faster recognition in Van Balen et al. 2015, about 10% of variance, not "a significant margin".
+  - Goosetears: 25 people, film clips, a within-study peak, not "the highest ever measured in response to art".
+  - Awe and the DMN: videos of scenery, a suggestion.
+  - Huron's "unconscious prediction is stronger": theory, and the caudate step is the paper's own.
+- **Contradicted or unsourced:**
+  - The Zeigarnik account of earworms. Its test found songs heard incomplete did not become earworms more often.
+  - Byron, Rushworth and Stewart 2025: not found.
+  - "Free on the high note is remembered longer": no study, and singing did not help lyric recall.
+  - Kama muta only from the words: music without words evokes it (Vuoskoski et al. 2022, N 415).
+  - "Kama muta is universal": 19 nations, with variation, and chills its weakest sign.
+  - The inevitable surprise: the sentence is from Aversa's review of Huron, with no study of it.
+  - A leftover line still equates Simonton's curve with the departure budget after v82's correction removed the curve.
+- RV56.1 to RV56.7 give the corrections line by line.
+
+Ask: what should this window take up next?
