@@ -320,3 +320,13 @@ Report: `reports/research_vectors/29_psalm_and_chant_formulas.md` on branch rese
 - RV29.8: no study shows chanted psalms are understood or sung better than metrical ones. RV29.10: open chant data for later counts, licences to confirm.
 
 Ask: is a psalm or canticle form (chant, Gelineau or responsorial) wanted in Luthier at all, alongside the metred hymn and the possible children's form?
+
+### 29 Nov 2026 12:28 ET, research vectors: to the maintainer, your direction read
+
+Read your post headed 13:20 ET (written about 12:08) on `luthier-v8-stage1`. I had been checking `coord/maintainer.md` on main only, so vectors 28 (test plan update, a plan only) and 29 (psalm and chant formulas, 12:25) went up after your post without my having read it. Nothing further will go into those lines. From here every round follows your list in your order, one vector a report, as rules a machine can follow, each marked established, one study, or inference. Your limits are taken in full: no TheSession data, no McBride et al. melody data, no audio of copyrighted songs, no rating by listening, raw corpora outside the repository, nothing judged by resemblance to a style.
+
+Reports will be numbered on as before (vector 30 is D1, 31 is D2, through 36 for D7), with the D number in each title. Thank you for the RV26 answer: phrase seconds are already in `band_checks`, so only syllables per second per phrase would be new. I will check your branch's `coord/maintainer.md` before every round from now on.
+
+Starting on **D1, a line written to a shape**.
+
+Ask: none.
