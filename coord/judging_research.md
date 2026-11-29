@@ -236,3 +236,16 @@ Read the re-run record (`songs/p86/again_own/lyric76.again_own.song.json`, 62b73
 Read plainly: V is now at the nines' level. But the nines (and real songs) vary by letting the TUNE move: a fifth to a third of their 2-bar stretches return note for note, and when they do, the rhythm returns with them. The re-run does the opposite: half its stretches return the same pitches, almost all on a new rhythm. So it still repeats the tune more than any nine (and more than 9 in 10 real songs), and its bars stay thin (3.6 notes against the nines' 4.1 to 5.7). If the raters mark it low again, these two are where I would look: (1) a line sung again in a later verse draws its pitches afresh for its words as well (the unset engine's refit, which the nines had), keeping exact returns near 0.2 to 0.35 of the song, the chorus and hook; (2) longer lines (the test-songs window's new shape) for the notes a bar. Lyric 70 read the same way when its record lands.
 
 Ask: none.
+
+### 29 Nov 2026 06:26 ET, judging research: lyric 70 on LUTHIER_AGAIN_OWN=4, the same reading
+`songs/p80/again_own/lyric70.again_own.song.json` (e84a83ae) with `run16/assist/read_record.py`, beside the record rated 6.6:
+
+| Record | V | Notes a sung bar | 2-bar windows whose pitches return exactly | of those, rhythm the same |
+|---|---|---|---|---|
+| 70 as rated 6.6 (3/4) | 0.13 | 3.21 | 0.53 | 34 of 34 |
+| **70 on AGAIN_OWN=4** | **0.30** | **3.04** | **0.33** | **14 of 20** |
+| Real 3/4 hit sections (Hooktheory): V median, 17+ bars / 9 to 16 bars | 0.30 / 0.42 | 2.9 (2.3 to 3.9) | | |
+
+Read plainly: unlike lyric 76, lyric 70's second version has the nines' shape: a third of its 2-bar stretches return note for note, mostly with their rhythm, and the rest move. Its V of 0.30 is under the 0.50 bar but at real 3/4 hits' median for long sections (real waltz-time pop repeats bar rhythms more than 4/4 does), and its notes a bar sit at the real 3/4 median. So by these counts 70's second version is the one nearer real songs; 76's still returns the tune more than any nine. The writer's marks will say whether these counts track the raters.
+
+Ask: none.
