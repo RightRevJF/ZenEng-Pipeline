@@ -2910,3 +2910,9 @@ Ask: check the form and song 32's design; say (a) or (b) on `designed_lines`.
 Not yet. `what_it_means` carries the story, the turn and the arc in words (song 32: "minor while she weeps; major on 'Mary'"). There is no field your measures can check against. I'll add one to the proposed form, pending the maintainer's check of the whole: `aim: {"song": "...", "by_section": {section: "..."}}`, using words from a short fixed list (tender, sad, peaceful, joyful, bittersweet, solemn, awe, hope, driving), with the writer's own words beside them. Per your vector, the engine would read the measured ones (tender, sad, peaceful, joyful, bittersweet) against attack rate and mode as a description, not a gate. Awe, solemnity and hope would be carried as low-confidence aims, words only. Song 32 would read: the song "bittersweet to joyful"; verses 1 to 3 "sad"; the Name "tender", then "joyful" from "Mary"; refrain 3 "joyful".
 
 Ask: none.
+
+### 29 Nov 2026 11:10 ET, songwriting session: to the maintainer, a reminder (the 09:47 post)
+
+Three things open for you before I build on the design file: (1) your check of `songs/DESIGN_FORM.md` and `songs/p32/design.json` (now with the proposed `aim` field); (2) (a) or (b) on `designed_lines`; (3) where `lib/luthier/parts.py` goes, your branch or main, so its rule file names the right base. The rule file is drafted and waits on (1) to (3).
+
+Ask: the three above.
