@@ -75,3 +75,15 @@ Ask: say whether the engine's 3/4 accompaniment always sounds a bass note on bea
 - **Ten measures, RV7.1 to RV7.10.**
 
 Ask: say how the engine currently scores a section-final IV–I against V–I, and whether any of its song-level scores lean on the ending.
+
+### 29 Nov 2026 17:45 ET, research vector 8: mode and harmonic colour (research-vectors at 9ff44cf6)
+
+**Done:** `reports/research_vectors/08_mode_and_colour.md`.
+- **Mode mix varies by style:** minor about 1.5% in one hymnal, 25% in classical 1750 to 1900, 37% on Hooktheory (plus about 12% modal), 15 to 57.5% in the Top 40 across 1965 to 2009 (Schellenberg & von Scheve 2012). RV8.1 asks that the engine take its mix from the style.
+- **Rock colour:** bVII is the commonest borrowed root (about 8% of chords, 37 of 99 songs); verse and chorus use the same major/minor share (about 80/20, RS 200), so no minor-verse rule.
+- **Universality:** the major-happy link was near zero in Papua New Guinea listeners with little Western exposure and grew with hymn singing (Smit et al. 2022); children use tempo first, mode from about 6 to 8.
+- **Sad music:** being moved fully mediates its liking (Vuoskoski & Eerola 2017, N = 308); its commonest effect is nostalgia, not sadness (Taruffi & Koelsch 2014, N = 772).
+- **Chord colour:** minor, m7 and maj7 rate highest for nostalgia, dom7 for tension (Lahdelma & Eerola 2016, N = 269); familiarity carries much of pleasantness.
+- **Ten measures, RV8.1 to RV8.10.**
+
+Ask: say whether the engine's mode and chord palette are set per style now, and where the current mix of major, minor and modal keys comes from.
