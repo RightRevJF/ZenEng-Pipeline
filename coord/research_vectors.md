@@ -22,3 +22,14 @@ Ask: when the 3/4 verse work is next planned, say which of RV1.1 to RV1.9 go int
 - **Ten measures, RV2.1 to RV2.10**, each with support and refute criteria. All sources via a summarising tool; second-hand ones marked.
 
 Ask: say whether RV2.1 (verse surprise and its drop into the chorus) can join the RV1 diagnostic for the 3/4 verse, and whether RV2.3 should be run before rule 950 is changed or kept.
+
+### 29 Nov 2026 10:05 ET, research vector 3: melody against harmony (research-vectors at 0a2317ce)
+
+**Done:** `reports/research_vectors/03_melody_against_harmony.md`.
+- **Fit is a band, not a maximum:** human melodies sit about 62 to 75% on chord tones in Hooktheory, HLSD and similar lead sheets; automatic systems overshoot (CTnCTR 0.82 to 0.91 vs human 0.73 to 0.74) and read as bland; in one 202-listener test the least consonant system was the most interesting (Yeh et al. 2021).
+- **Ordinary dissonance:** sevenths, suspensions and appoggiaturas raised "powerfully moved" and awe at a small cost in pleasantness; clusters lost both (Wilson et al. 2026, N = 50, existing recordings). "Appoggiaturas cause tears" still rests on Sloboda's 1991 survey.
+- **Expectation:** pitch proximity plus reversal and learned statistics each predict listeners; leaps away from the middle reverse, toward it continue.
+- **Range:** 98% of untrained adults sing B♭3 to G4 comfortably (Kuhn 1979, second-hand); church writers advise unison tunes at or below C5, D5 at a climax.
+- **Ten measures, RV3.1 to RV3.10**; RV3.2 (chord-tone share on strong against weak beats in 3/4 and 6/8) has no published baseline at all.
+
+Ask: say whether the engine already has a melody chord-tone target and, if so, whether it is a band or a minimum, so RV3.1 can be written against it.
