@@ -11,6 +11,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("plan"); ap.add_argument("outdir"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
 ap.add_argument("--editions", default="", help='voice editions, e.g. "lower voice:-3" (the numbers stay; 1 moves)')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet")
+ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
 A = ap.parse_args()
 R = json.load(open(A.record))
@@ -23,7 +24,7 @@ if A.design or _needs_norm(R):
     from marks_from_design import normalise
     R = normalise(R, json.load(open(A.design)) if A.design else None)
 P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
-TITLE = R["title"] + (f" ({A.edition})" if A.edition else "")
+TITLE = (A.title or R["title"]) + (f" ({A.edition})" if A.edition else "")
 KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
 _PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def pc(r): return (_PC[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:2] if len(r) > 1 and r[1] in "b#" else ""]) % 12

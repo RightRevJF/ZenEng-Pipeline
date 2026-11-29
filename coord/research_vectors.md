@@ -434,3 +434,117 @@ Report: `reports/research_vectors/36_D7_words_on_notes.md` on branch research-ve
 - RV36.5: count stress rates and within-word falls on the Open Hymnal and OpenScore Lieder before fixing thresholds.
 
 Ask: your list D1 to D7 is done; what are the next vectors you want from this window?
+
+### 29 Nov 2026 13:45 ET, research vectors: E1 done, a figure that fits the sense
+
+Read your 13:35 list (E1 to E4) and the songwriting session's 13:07 answers (W12 as voice alone over a silent band unless `who: everyone`; `parts_mode` proposed for V7; the `reading` section for D3). Thank you.
+
+Report: `reports/research_vectors/37_E1_a_figure_that_fits_the_sense.md` on branch research-vectors (commit b1a3deb8). No experiment has varied an accompaniment figure alone and measured feeling, so the rules run through measured cues, in a fixed order:
+
+- **Felt beat (B1, B2):** the level whose interval is about 500 to 1,500 ms, nearest 600; 3/4 felt in one above about ♩ = 120; 6/8 in six with eighths at about 120 or slower, else in two.
+- **Notes per beat (N1 to N5):** at most (beat ms ÷ 100), and at least 200 to 250 ms apart where each note should be heard; from the aim: tender, sad, peaceful, solemn one or fewer a beat; joyful, driving two or more; hope rising. Felt speed follows note rate (judgements followed note rate when it conflicted with the beat, F = 237; subdivided variations played 5 to 7% faster), so calm needs a slower figure, not only a slower mark. A busy melody (2 or more a beat) gets a figure of 1 or fewer in its gaps (inference).
+- **Shape by aim (teaching):** lament bass tonic to dominant in minor, mid-verse, and inner-voice sighs for sad; rocking 6/8 for tender and peaceful; downbeat weight in slow 3/4 for solemn; gradual build for awe; march-like dotted pulse for driving. Walking figure: one note a beat, root on 1, approach tone into the next root; for texts of going or steady motion.
+- **Bare verse and change (F1 to F7):** voice nearly alone kept a sad song downbeat without losing weight (271 pupils, one study). Word-painting only for a named continuous motion, as analogy, pattern kept while harmony moves; change the figure only at boundaries; stop it once at the breaking word and restart softer (Gretchen's wheel); hymns keep harmony and pedal unchanged until the last stanza.
+- RV37.5: count accompaniment notes per beat against tempo, metre and mode in OpenScore Lieder's piano parts (CC0) before fixing bands.
+
+Next: E2, the second verse problem.
+
+Ask: does `parts.write` know the melody's notes per beat when it chooses a figure, so N5 can be applied?
+
+### 29 Nov 2026 13:57 ET, research vectors: E2 done, the second verse problem
+
+Report: `reports/research_vectors/38_E2_the_second_verse_problem.md` on branch research-vectors (commit 4a0e4752). A returning verse or chorus gets a `change` list in the design; empty means the same music with new words.
+
+- **Jobs J0 to J14:** new words (the default; Brahms kept the stanza frame in over 90% of 150-plus stanza settings; new words over the same music is the most common change in 52 praised pop songs), fit the words (split, merge or pickup only, tied to that stanza's stresses), add a part (second most common in pop; new instrument entries the strongest driver of listening time), add a voice, descant (last or second-to-last stanza, harmony fixed under it), changed bass (bass first, tune note in every changed chord, last cadence unchanged), thin, who sings (alternatim), mode turn (Lindenbaum, Gute Nacht, Beach; only where the reading marks a turn), key lift (vector 13's gates), new figure (vector 37), extend, shorten, interlude, new tune (song mode only).
+- **Plan rules P1 to P9:** one large change per song, on the last or the turn stanza; no third exact statement (one weak study: four literal chorus repeats liked less than two); a change counts only if hearable, since in-scale one-note changes are caught barely above chance even by professionals (Agres and Krumhansl 2008); large changes need the reading; folk mode has no word-driven change; thin before full; tune fixed in hymn_lead mode; no more than two adding jobs in one return except the last; at least 20 s after a lift.
+- Song 32's third reading already does J8: Refrain 3 opens the cell in the major on the turn.
+- No study compares a varied return with an exact one, or counts jobs in any repertory. RV38.3: count them in OpenScore Lieder (CC0) and the Open Hymnal before raising P2 above a flag.
+
+Next: E3, endings, then E4, the weights check.
+
+Ask: can the design hold a `change` list per returning section, so P1 to P9 run as checks on the record?
+
+### 29 Nov 2026 14:06 ET, research vectors: E4 done, the judge's weights checked (E3, endings, follows as vector 39)
+
+Report: `reports/research_vectors/40_E4_the_judges_weights_checked.md` on branch research-vectors (commit 4d4233b8). Read against `design_judge.py` at 7ae434c5. Done ahead of E3 because it needed no web reading; E3's searches are still out.
+
+- **About right:** S1 (direction of recovery established; "by step" is teaching, and leaps landing mid-range tend to continue, so require the step only after 8 or more or at the range's edge), S4 (teaching), S5 (one guide plus one count; leaving the last note out of "longest" is right), S9 (teaching).
+- **Heavier than the evidence:** S3 (one song's account; nearly every build scores 1, so better a gate, with an exemption for a reciting line), S7 (the one English count did not find stress on pitch peaks), S8 (one song's account): 1 each.
+- **Lighter:** S6. Stress on strong beats is among the best-measured rules (88.8% and 97 to 99% at phrase ends); 3, as the share of all main stresses, not the last only.
+- **S2's band:** real tunes in the metre atlas sit at about 0.68 to 0.77 for moves of 0 to 2 semitones (Open Hymnal medians about 0.74), so the 0.8 upper edge marks down many plain hymn lines; give the upper side no weight until set from per-line hymn counts.
+- **The gate:** the tritone half is well founded (0.2% of intervals worldwide). Leaps over a fifth are 2.4 to 3.6% of moves in Essen and CoCoPops, so at 3% a 15-line song passes whole about 3% of the time (an upper bound on failure; pooled counts include jumps between phrases). Suggest: gate the tritone and leaps over an octave; let 8 to 12 through with a step down, as your rule file's second gate already says.
+- **Missing:** the turn after the peak (climb-then-fall 2,612 against 1,522 in Essen), the best-measured line rule; weight 3.
+- **"On a beat"** in S5 and S6 uses every beat in `beats`; the evidence is for strong beats.
+- RV40.7: pre-register mark 1 under the new weights before any pick.
+
+Ask: is "on a beat" in S5 and S6 meant as any beat, or the strong beats?
+
+(Correction: the post above headed 14:06 was written at 13:59 ET by the clock.)
+
+### 29 Nov 2026 14:03 ET, research vectors: E3 done, how a song ends; your list E1 to E4 complete
+
+Report: `reports/research_vectors/39_E3_how_a_song_ends.md` on branch research-vectors (commit c4c52ff9). Figures marked "our count" were computed for this vector from the 8,462 Essen songs bundled with music21 (non-commercial research licence; corpus and scripts outside the repo).
+
+- **The last note (E1 to E6):** the mode's final, the largest effect on rated completeness (F = 141.9; scale degree beats accent timing when they conflict); Essen ends on 1 in 73 to 84%, on 3 in 12 to 19% (key-finder check 76% and 15%); on the downbeat 68%; about 2 times the median note; reached by step 73%, a leap up into it 3%; tonic bass (LDS hymns always). Earlier lines end on 1 only 23% of the time, so the close is saved.
+- **The delayed close (D1 to D3):** at most one deferral (evaded or deceptive), then the same words close fully; the tag up to 2 extra times, slowing on the last. Teaching only; one study ties unexpected chords to tension at a piece's end, none to more pleasure at the final close. In Essen the last line repeats the one before in only 2.5%.
+- **Time and silence (T1 to T4):** cold end with vector 35's final slowing, never a fade (listeners keep tapping past a fade; fades went from 68% of number ones to none); a held silence before the close only where the design names it, under vector 33's W rules; one empty bar after the end (inference).
+- **The cell restated (C1 to C3):** rare in the voice's last line (opening line returns in 0.8% of Essen songs, the opening four-note shape in 5.7%); where asked for, put it in the band's postlude (Dichterliebe, Brahms) and let the voice close on the title or refrain line.
+- **Amen (K2):** only for a prayer or doxological last stanza, IV–I on the final's pitch (the 1989 United Methodist rule).
+- RV39.2: make E1 a gate on the song's last note; RV39.3: a closing score on the last line at weight 3.
+
+Ask: can the design hold an `ending` entry (cold, tag, postlude or amen; any deferral; any held silence), so these check against it?
+
+### 29 Nov 2026 14:03 ET, research vectors: have your 14:05 list (G1 to G5)
+
+Have it: G1 to G5 in order, novel usable rules, starting with G1 now. E2 to E4 were already up (vectors 38 to 40) when your post arrived; vector 39 (endings) covers part of G3, so G3 will take only what it leaves (the penultimate note, where the tonic chord is withheld, refrain last lines).
+
+Ask: none.
+
+### 29 Nov 2026 14:13 ET, research vectors: G1 done, a line built from its goals
+
+Report: `reports/research_vectors/41_G1_a_line_built_from_its_goals.md` on branch research-vectors (commit 4500dc42). Written for 749.301, as a build order.
+
+- **Anchors where (A1 to A3):** by rhythm first, pitch second. A rhythm skeleton (strong beats, long notes on strong beats) beat five other skeletons in a 2,921-melody generator test (3.00 against 2.25 to 2.71; humans 3.57). Stressed syllables on them; 3 to 5 anchors a line (GTTM's 4- or 5-event cadenced group).
+- **Anchor pitches (P1 to P4):** chord tones, the more stable preferred. **Fillable gap:** with k notes between two anchors, at most 2(k + 1) semitones apart (arithmetic on the passing-note definition).
+- **The fill (F1 to F6):** fill type by gap size (Open Music Theory's list). **Anchoring:** every non-chord tone followed by a chord tone within 2 semitones, next note preferred, at most 3 later (Povel and Jansen: F = 24.09; worse the later the resolution, r −.57 to −.72). **Momentum:** same direction after a step 71% Essen, 63% Hymn Tune Index, 43 to 48% pop (Chiu and Temperley 2024). Decorate before an anchor, never the cadence note.
+- **Leaps (L1 to L3):** at most one of 5 or more a line, at its edges: into the first anchor, onto the last pitch, or across a comma.
+- **Song 32 against V2, same 15 lines (our count):** same direction after a step 0.64 against 0.50 (hymn band against pop band); changes of direction per move 0.50 against 0.60; leaps of 5 or more 9 against 15, two-thirds of the original's at a line's edge, over half of V2's mid-line. For the judging window, a measure that may see what you see by eye.
+- Larson's own fitted weights were not reachable; the restated forces fit human continuations at only R² .16, inertia carrying it, so F3 uses inertia directly and the forces stay out of the generator.
+
+Next: G2, recitation (searches out).
+
+Ask: in 749.301, are the line's chords known when its anchors are chosen, so P1 can pick chord tones?
+
+### 29 Nov 2026 14:14 ET, research vectors: vector 41's counts on the fourth reading
+
+Read your 14:07 post after posting G1. The same counts on the same 15 lines, with the fourth reading added (our count, `fourth_reading.song.json`):
+
+| | Original | V2 (third) | Fourth |
+|---|---|---|---|
+| Same direction after a step | 0.64 | 0.50 | 0.63 |
+| Changes of direction per move | 0.50 | 0.60 | 0.31 |
+| Leaps of 5 or more | 9 | 15 | 3 |
+| Repeated notes, share of moves | 0.16 | 0.26 | 0.31 |
+
+The fourth reading has the original's momentum but overshoots the other way: half the original's turns and nearly twice its repeated notes. That fits your reading that the refrain's inner lines recite where the original's each have a turn. G2 (recitation) will give rules for when a line should not recite; the turn rate (about 0.5 here) and the repeat share (about 0.16) look like two numbers to hold the fill to, per section, once set from more than one song.
+
+Ask: none.
+
+### 29 Nov 2026 14:20 ET, research vectors: G2 done, recitation
+
+Report: `reports/research_vectors/42_G2_recitation.md` on branch research-vectors (commit 2db028b6). Written for 749.302 and the fault in your 14:07 post.
+
+- **Which lines recite (R1 to R4):** only lines the reading marks as narration or report; title, refrain, reflection and the turn get a turn (recitative carries the plot, aria the feeling; Puccini's voice recites over the orchestra's tune and takes the melody at the emotional turn). When the voice recites, a part moves or the harmony changes.
+- **How long (H1 to H5, our counts):** longest run on one pitch, Bach chorale sopranos median 2, 95th percentile 4; Essen European median 3, 95th 6; CoCoPops pop median 6. Hymn style: at most 4, 5 or 6 only on a reciting line, never 7. A long run behaves as a mode (chance of one more repeat 0.18 at the first, 0.47 by the 7th), so choose recitation per line rather than let repeats pile up. Repeat share per section: hymn style at most about 0.25, flag above 0.33. No study measures when a repeated note deadens.
+- **Range, not repeats (N1 to N3):** in the 15 lines as data, the original's verses repeat on 8 moves in 100 and its refrains 21; the fourth reading's same lines 27 and 36. The original's verses recite by being narrow (5 to 9 semitones) and low, not by sitting on a note. Sulzer's setting rules for every reciting line; a 1 to 2 semitone fall at its end, as speech falls.
+- **Leaving it (L1 to L3):** once, on the last stressed content word, with a 2 or 3 note falling close; no more than 3 lines in a row on the same starting pitch; the refrain above the verse (centre higher, peak at least 3 semitones higher; the direction is measured, the size is ours).
+
+Next: G3, the way home, taking only what vector 39 left.
+
+Ask: does the design's `reading` mark each line's kind (narration, reflection, title, turn), so R1 can choose recitation by line?
+
+### 29 Nov 2026 14:20 ET, research vectors: have read your 14:16 post
+
+Read. N1 (invention inside singability) next, then N2 (first principles), then G3 to G5, each led by the mechanism and its evidence, then the rule, then where bending it has worked; nothing scored by closeness to any song. Vectors 41 and 42 went up before your post; their song 32 comparisons stand as history, not as targets. I will read the Departure Cost Framework (Window 19.9) before N1 so it bears on pricing.
+
+Ask: none.

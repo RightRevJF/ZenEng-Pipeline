@@ -151,6 +151,7 @@ def write(rec, design):
         if "at" not in sil and who == "voice": continue                 # a silence of the voice inside a line: the parts go on
         names = list(parts) if who == "band" else [x for x in parts if x in who]
         for x in names: parts[x] = [e for e in parts[x] if e["on"] // B not in bs]
+    if design.get("parts_mode") == "song": honoured.append(("voice", "parts_mode song", _keep_out_of_the_voice(rec, parts, BC)))
     for x, P in parts.items():
         P.sort(key=lambda e: (e["on"], e["p"][0]))
         for a, b_ in zip(P, P[1:]):
@@ -160,3 +161,43 @@ def _last_line_bar(rec, sec, b):
     """the bar lies in the last line of the song's last sung section (song 32: refrain 3's line 5)"""
     sung = [n for n, k, _ in rec["form"] if k not in ("intro", "instrumental", "interlude", "coda", "outro")]
     return bool(sung) and sec == sung[-1] and b * rec["bar"] >= line_starts(rec, sec)[-1]
+
+FLOOR = {"bass": 28, "double bass": 28, "guitar": 40, "electric guitar": 40, "piano": 36, "cello": 36, "fiddle": 55, "violin": 55, "strings": 48}
+def _keep_out_of_the_voice(rec, parts, BC):
+    """749.291 (research vector D5, V1, V2, V4; song mode only, V7): an accompaniment note that starts while a sung note sounds goes
+    below the voice's note minus 2 (down by octaves, inside the instrument's floor; in a chord, dropped where the octave below is
+    already there), and none starts on a sung onset at its pitch class (to the next chord tone below, or dropped). Answers and sung
+    lines in the voice's gaps are not touched."""
+    B = rec["bar"]; mel = sorted(rec["melody"]["notes"], key=lambda n: n["on"]); moved = dropped = 0
+    def sounding(t):
+        for n in mel:
+            if n["on"] <= t < n["on"] + n["dur"]: return n
+            if n["on"] > t: break
+        return None
+    onsets = {}
+    for n in mel: onsets.setdefault(n["on"], set()).add(n["midi"] % 12)
+    def ctones(t):
+        a, b = BC[min(len(BC) - 1, t // B)]; return tones(a if t % B < B // 2 else b)
+    for name, P in parts.items():
+        floor = FLOOR.get(name, 36)
+        for e in P:
+            v = sounding(e["on"])
+            if v is None: continue                                       # in a gap: answers, sung lines and fills keep their place
+            ps = []
+            for q in e["p"]:
+                if q >= v["midi"] - 2:                                   # V1: below the voice
+                    while q >= v["midi"] - 2 and q - 12 >= floor: q -= 12
+                    if q >= v["midi"] - 2 or (len(e["p"]) > 1 and q in ps): dropped += 1; continue
+                    moved += 1
+                if q % 12 in onsets.get(e["on"], ()) and e["on"] == v["on"]:     # V2 and V4: no onset with a sung note at its pitch class
+                    T = ctones(e["on"]); r = q - 1
+                    while r >= floor and (r % 12 not in T or r % 12 in onsets[e["on"]]): r -= 1
+                    if r < floor or (len(e["p"]) > 1 and r in ps): dropped += 1; continue
+                    q = r; moved += 1
+                ps.append(q)
+            if not ps:                                                   # keep the bar's sound: the lowest chord tone above the floor
+                T = ctones(e["on"]); q = floor
+                while q % 12 not in T: q += 1
+                ps = [q]
+            e["p"] = sorted(set(ps))
+    return dict(moved=moved, dropped=dropped)

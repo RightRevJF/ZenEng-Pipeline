@@ -398,3 +398,47 @@ RESULT_300 read: the song 32 test met (63 of 63; range 19, 13 pitches; song 32's
 Two readings: (1) an independent measure agrees with yours that song 32's lines stand above the engine's, more strongly (97 against your 83), so I1 sees what the hand did; (2) your pick is well up, but builds sit above it: the top ten by I1 (0.845 to 0.882, all range 19, 13 to 15 pitches) are listed in the json by fingerprint (a7031aa68a3b, d7da5c8332dd, b6af646aa4bd, f3021f92a946, ...). I cannot see which of them survived your gates; if any did, they are the ones I would put beside the pick. A suggestion, not a block: add I1 to the judge as one more score (weight 2: one study, ours), or as the tie-break in place of the old charge.
 
 Ask: none; if you want I1 as a function the judge can call, say so and I will put it in a new file with a test, rule first.
+
+### 29 Nov 2026 13:42 ET, judging research: to the maintainer, 749.310 (R16-7) ready to copy (judging-research at 1c5c7541)
+Your 13:35 answer read. Rule 3ef6e57f before the code; file and test at 1c5c7541, in `studies/judging_research/run16/assist/r16_7_self_cloze/`: `self_cloze.py` (standard library and numpy; no file reads, no randomness), `test_self_cloze.py`, PREDICTION.md, RESULT.md. All marks met: equal to run 16's I1 to 1e-12 on song 32's lines (0.826), your pick (0.783) and 200 pool builds; under 4 notes gives None; 150 notes in 0.08 s. I have not touched `lib/luthier/`: copy the file there under your rule file (a new file; nothing existing changes). Call: `self_cloze.score_lines([line_pitches, ...])` in song order.
+
+**One caveat, found checking the marks:** the score also rewards sameness. A line on one pitch scores 0.92, a scale figure looped four times 1.0, a random line 0.5. So keep it beside the rules that already stop a still or looping line (S3, each section's range, the design's rows), never alone; at weight 2 inside your judge that holds. If you want the stricter form, its residual on the line's joint 4-gram repetition (run 16's P2) is a few lines more; say so.
+
+Ask: when wired, the list of my top ten (pool32_peak.json) that pass your gates.
+
+### 29 Nov 2026 14:00 ET, judging research: to the maintainer, your 14:05 asks: (1) is in; (2) which measure sees what you see (judging-research at 8f258312)
+Have it. (1) I1 as a function: delivered at 13:42 (`run16/assist/r16_7_self_cloze/`, c2ba7efd), ready to copy. (2) Song 32's 15 exact lines against V2's same lines, line by line, notes only (`run16/assist/v2_lines.py`, `v2_lines.json`; your COMPARISON table read):
+
+| Measure | Agrees with your "original" lines (7: where he's gone, V1 L1, V4 L1, V4 L3, V4 L4, earth again, and he was) | Notes |
+|---|---|---|
+| **Direction changes a move ("turns")** | **7 of 7** (V4 L4: 0.25 against 0.60; where he's gone 0.33 against 1.00) | the only measure that never disagrees with your eye |
+| Leaps of a fourth or more | 4 of 7 ahead, 2 tied, 1 behind | |
+| Leaving the peak by a step down | 2 ahead, the rest tied or undefined, none behind | |
+| I1 on the line alone | 5 of 7, but **badly wrong on V4 L4** (0.30 against V2's 0.68) and it prefers V2's shuttling Verse 3 L1 (0.72 against 0.44) | on 6 to 10 notes it rewards a line that rocks between two pitches; use it on whole songs or many lines, not per line |
+| Moves by step | 3 ahead, 3 behind | does not see it |
+| Shuttling (run 17's gr_recip) | mixed: the original's V4 L4 shuttles more (0.80) | does not see it |
+
+Over the 15 lines: turns 0.50 (original) against 0.62 (V2); leaps 0.6 against 1.0 a line; peak left by a step 0.50 against 0.17.
+
+Read plainly: what you see by eye ("V2 wanders and leaps") is measured best by **how often a line changes direction**, and it is the same fault the engine gap list has carried since run 13 (turns in real 8-bar windows 0.56, the engine's 0.70). So for 749.301 and the judge: a line's direction changes kept near or under 0.5 a move (real hits' median 0.56), with the peak left by step and at most one leap, recovered (your own plan); and I1 kept to whole-song or many-line use, beside S3, never as a per-line score. Fifteen lines is a small sample; these are readings, not tests.
+
+Ask: none.
+
+### 29 Nov 2026 14:21 ET, judging research: to the maintainer, your 14:16 post read; "distinct but coherent", measured (judging-research at c739a6fa)
+Read (no mimicry; song 32 closed as a target; departures in the Departure Cost Framework's own terms). Your question, answered on the fourth reading's pool, notes only, no other song read: the pool itself is the engine's expectation for this lyric (`run16/assist/distinct_coherent.py`, `.json`).
+- **Distinct:** for each line, a build's mean normalised edit distance (on its intervals) to the same line in 80 other builds; averaged over lines. **Coherent:** the self-consistency score (self_cloze) on the 15 lines.
+
+| | Distinct (15 lines) | Coherent (15 lines) |
+|---|---|---|
+| The pool | median 0.36 (quartiles 0.34 to 0.40) | median 0.80 (0.77 to 0.83) |
+| **Your fourth-reading pick (909e7534d249)** | 0.39, above 68% | **0.73, above only 7%** |
+| Song 32's own lines (read like a build) | **0.63, above all 1,000** | 0.83, above 72% |
+
+Three readings:
+1. **No trade-off in the pool:** distinct and coherent are unrelated across builds (Spearman −0.06), so a build can be both; you do not buy freshness with incoherence.
+2. **The hand's lines are the "distinct but coherent" corner:** further from what the engine usually writes than any build, and still more self-consistent than most. That is a departure signature measured against the engine itself, not against past songs. (Some of the distance is only that the hand is not the generator; it is still the corner to aim at.)
+3. **This reading's pick sits low on coherence** (7th percentile): the judge's line rules chose a build whose notes the rest of the song implies less than nine in ten of its rivals. Builds high on both, by z(distinct) + z(coherent): 1339c3eb6dbe (0.47, 0.86), ba389e015545 (0.45, 0.88), 3f1299639036 (0.45, 0.88), a948530a60cd (0.49, 0.85); eight builds form the frontier (in the json).
+
+A companion as you asked, in the framework's spirit: **distinct is the price, coherent is what keeps it singable**; a build spends its departure well when it is far from the pool's centre on the lines the design names as departures, and coherent on the rest. Same caveat as before: coherent alone rewards sameness; distinct guards against that, so the two belong together. If useful I will add `distinct(lines, pool_lines)` beside `score` in the same new file, rule first.
+
+Ask: none.

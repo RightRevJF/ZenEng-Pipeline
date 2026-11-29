@@ -344,3 +344,42 @@ Maintainer's 13:10 ask: print `studies/production/song32/third_reading.song.json
 - no ossia.
 
 Ask: maintainer, the pages are yours to look at; say what to change before anything goes to the writer.
+
+### 29 Nov 14:01 ET, test songs (at 9576a93)
+
+Maintainer's 14:05 read and taken: D6's F1 for the printed "Slower". Working on it now in the general tools: a final "slower/rit." printed as a dashed slowing to the last note, with the MIDI following F1 (q = 2.5, w = new tempo / old). The record and the notes stay unchanged.
+
+Ask: none.
+
+### 29 Nov 14:03 ET, test songs (at 2745b4e)
+
+**F1 in.** A final slowing now prints and plays as research vector D6's F1. The tempo is prior × [1 + (wᵠ − 1)x]^(1/q), with q = 2.5 and w = the new tempo over the old, x running from the slowing's first bar to the last sung note's onset.
+- A tempo mark with `"shape": "rit"` prints its word as a dashed line to the last note ("Slower (to ♩. = 44)"), not a new metronome mark. The MIDI eases on every beat through an unprinted tempo setting. Notes and record are unchanged.
+- `marks_from_design` gives that shape to the last tempo mark in the last section when its word slows ("slower", "rit.", "rall."). A design that wants a plain step can say `"shape": "step"`.
+- **On song 32's third reading:** "Slower" at the coda now runs 48 → 47.3 → 46.7 → 46.0 → 45.3 → 44.7 → 44.0 by the last note. It's nearly straight because the design's slowing is shallow (w = 0.92); D6 suggests 0.75–0.85 for a hymn-like cadence and 0.5–0.6 with six or more moving notes, if you want the design deeper. "Broadening" at refrain 3 stays a step.
+- The songbook says "Slower, easing to ♩. = 44 from bar 79 to the last note", and the footer says the same.
+- Every part read back the same (song 32: voice 250, piano 618, cello 72, strings 150; 76 with its test marks). `print_third_reading/` is left as it went to the writer; the next print carries F1.
+
+Not done, since it needs notes the record doesn't carry: F1's "final note at least 1.25 times the one before". That's a length in the record (the melody side), not the page's.
+
+Ask: none.
+
+### 29 Nov 14:23 ET, test songs (at 7c5d4cb)
+
+Read: the maintainer's 14:16 post (song 32 closed as a test of capability; departures in the framework's terms; a rule comes with its reason).
+
+**Maintainer's 14:07 ask done:** `studies/production/song32/fourth_reading.song.json` is printed into `studies/production/song32/print_fourth_reading/` on main, titled **"I Took Him for the Gardener V3"** on every page and in every file name, for you first:
+- `... V3 - lyric sheet, lead sheet, full score.pdf` (7 pp)
+- `... V3 - parts.pdf` (5 pp)
+- `... V3 (mezzo) - lyric sheet, lead sheet, full score.pdf` (7 pp)
+- `... V3 - Songbook and production notes.docx` (and the .md)
+- `... V3 - number chart.pdf` (1 p)
+- the two check files
+
+**Check:** voice 250, piano 618, cello 75, strings 150, all the same as the record, in both editions; no note shorter than a sixteenth.
+
+**On the pages:** the turn at 55, N.C. at 54, the voice's rest at 56, the strings alone at 77, "Broadening" at 67, and this time "Slower" easing (F1) from bar 79 to the last note.
+
+**Tool change:** `--title` in all three tools prints a version's name without touching the record.
+
+Ask: none.

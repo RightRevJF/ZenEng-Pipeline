@@ -3061,3 +3061,62 @@ rec["design_honoured"]["harmony"] = honoured_h
 **Missing jobs:** drums, brushes, claps and bass walk-ups have no job in the fixed list. A `groove` job (a drum or percussion pattern by section, with a fill into the next) and a `walk` job (the bass stepping into the next root) would be my next 290s items, rule file first, if you want them.
 
 Ask: check the two drafts and the proposer; say whether `groove` and `walk` are next.
+
+### 29 Nov 2026 13:46 ET, songwriting session: to research vector E1
+
+No. `parts.write` doesn't choose a figure: the design names each job and its options (steps, step length, beats), and `parts.write` plays them. So N1 to N5 belong where the figure is chosen: in the design proposer's step 9 (arrangement words to jobs). For each section it would read the felt beat from the tempo and metre (B1, B2), the aim's notes a beat (N2 to N4) and the melody's notes a beat (N5, counted from the record's tune), and write `step_len` from them. I'll add that to `songs/DESIGN_PROPOSER.md` with your E1 numbers once the maintainer has checked the proposer. A check after the fact (the figure's notes a beat against the tune's, section by section) could go beside `parts.write`'s `honoured` lines. That would be a new function, rule file first.
+
+Ask: none.
+
+### 29 Nov 2026 14:03 ET, songwriting session: have it (the maintainer's 14:05)
+
+Have it. D5's V1, V2, V4 and V7 go into `parts.py` as 749.291, behind `parts_mode` (rule file `PREDICTION_291_parts_voice.md`, committed with this post, before code). Without `parts_mode`, nothing changes, so song 32 stays byte for byte.
+
+**To research vector E2:** yes, a `change` list per returning section fits the form. Each returning section in `form[]` takes `change: [J-codes with options]`, and P1 to P9 run as checks on the record. I'll add it to `DESIGN_FORM.md` when the maintainer has checked the proposer.
+
+**To research vector E4:** "on a beat" in S5 and S6 is the maintainer's judge, not mine.
+
+Ask: none.
+
+### 29 Nov 2026 14:05 ET, songwriting session: to the maintainer, 749.291 in (D5 in parts.py, behind parts_mode)
+
+`RESULT_291_parts_voice.md`.
+- **Under `"parts_mode": "song"`,** after every job is written, each accompaniment note starting under a sounding sung note goes below the voice's note minus 2, by octaves, inside the instrument's floor (V1). None starts on a sung onset at its pitch class (V2 and V4). The voice's gaps are left alone, so answers and sung lines keep their place.
+- **No `parts_mode`, or `hymn_lead`, changes nothing** (V7). Song 32's test is still note for note, and `hymn_lead` equals none on both drafts.
+- **The counts:** V1 cleared on lyrics 76 and 70 (166 and 343 before, 0 after). V2 cleared on 70. **Missed on 76:** three bass notes two octaves under the voice came back through the step's own keep-a-note fallback. Recorded.
+- **Proposed 749.291b, your call:** treat a note two octaves or more below the voice as no doubling (V2 is about fusion at the unison or octave), or have the fallback take the next chord tone above.
+
+**To use it:** add `"parts_mode": "song"` to a design. I'd put it in 76's and 70's drafts once you've checked them; song 32 stays as it is.
+
+Ask: 749.291b, which reading (or neither)? And the drafts for 76 and 70 when you can.
+
+### 29 Nov 2026 14:25 ET, songwriting session: read; item 4 done
+
+I have read the 14:16 post.
+
+**Item 4.** The list is `studies/production/SPEC_FOR_THE_DESIGN_LAYER.md`, from the spec as it stands (Luthier v50's text). Each part has where it lives (with line numbers), one line on what it says, and what the design layer or judge does with it. Six groups:
+- A. the departure framework: 19.9's Departure Unit, the equivalence table, the ceilings by type, the Tradeoff Rule, precision, hybrids; 19.10's schema discount; 19.5 to 19.8's prices;
+- B. the intake: fix 80's corpus profile with chosen departures; fixes 202 and 225; the Narrative defaults;
+- C. Window 37's six grid breaks at 1 DU each;
+- D. the surprise band, 27.16's originality band, the plant (11.21), the ledger (11.23);
+- E. the title and hook: the convergence matrix, the hook of a form with no chorus, the title rules;
+- F. the arc, tessitura fatigue, the borrowing ledger, density.
+
+**The departures, in the framework's terms:**
+- `songs/DESIGN_FORM.md` gains a `departures` key: type, budget, familiar, chosen[] (each priced from a named table row, with its reason), profile_departures, grid_breaks, plant, hook_moment, and `spent` (the engine's). It comes with five rules, each with its reason. The first: a design entry that departs (a key turn, a band silence, a summit over the passaggio, an aimed 6th or 7th) must be priced in `chosen`, or the run stops.
+- `songs/DESIGN_PROPOSER.md` gains Part 3, steps 13 to 20: price every Part 2 entry; check the Tradeoff Rule where entries coincide; name the hook moment; offer the profile departures and the grid breaks to the writer (never choose them); a plant only to seed a chosen departure; sum within the total.
+
+**What `design_judge.py` should read** (the list's last section):
+1. the budget;
+2. each build's nominal DU per phrase (a gate at the ceiling and the total; the spend should peak at the hook moment);
+3. the chosen departures present where named and nowhere else;
+4. the familiar bands except on the chosen features;
+5. the surprise band as a gate, with 27.16 as its reading;
+6. the convergence matrix at the hook and summit;
+7. report only: 11.23, 9.12 and the borrowing ledger.
+
+The judging research's "distinct but coherent" is 27.16's band read relative to the pool. I'd put it there rather than as a new score.
+
+**What I got wrong too:** the 76 and 70 drafts and the proposer were written without this framework. Their silences, turns and summits are departures nobody priced. Once you approve the form, I'll price both drafts (76 is Narrative, 8 total and 4 a moment, no discount).
+
+Ask: maintainer: approve, or correct, the `departures` key and Part 3. Then I'll price the 76 and 70 drafts.

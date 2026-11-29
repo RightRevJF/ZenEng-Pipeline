@@ -58,6 +58,11 @@ def normalise(rec, design=None):
     for t in tempo:
         if t.get("from") == "start": continue
         M["tempo"].append({"bar": bar_of(t["from"]), "bpm": _tempo_bpm(t, R["metre"]), "text": (t.get("mark") or "")[:1].upper() + (t.get("mark") or "")[1:]})
+    # the last tempo mark, in the last section, that slows ("slower", "rit.", "rall."): a final slowing, shaped by F1
+    if M["tempo"]:
+        last = M["tempo"][-1]; last_sec_bar = sum(f[2] for f in R["form"][:-1]) + 1
+        if last["bar"] >= last_sec_bar and re.search(r"slow|rit|rall", last.get("text", ""), re.I) and t.get("shape") != "step":
+            last["shape"] = "rit"
     # loud and soft
     dyn = R.get("dynamics") if isinstance(R.get("dynamics"), list) else design.get("dynamics", [])
     for d in dyn:
