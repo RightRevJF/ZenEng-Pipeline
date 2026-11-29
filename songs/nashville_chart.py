@@ -11,6 +11,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("plan"); ap.add_argument("outdir"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
 ap.add_argument("--editions", default="", help='voice editions, e.g. "lower voice:-3" (the numbers stay; 1 moves)')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet")
+ap.add_argument("--transpose", type=int, default=0, help="a voice edition: the whole record moved by N semitones (as engrave_song.py --transpose)")
 ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
 A = ap.parse_args()
@@ -23,6 +24,10 @@ if A.design or _needs_norm(R):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from marks_from_design import normalise
     R = normalise(R, json.load(open(A.design)) if A.design else None)
+if A.transpose:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from record_tools import transpose_record
+    R = transpose_record(R, A.transpose)
 P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
 TITLE = (A.title or R["title"]) + (f" ({A.edition})" if A.edition else "")
 KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
