@@ -398,3 +398,15 @@ Report: `reports/research_vectors/33_D4_silence_and_the_word.md` on branch resea
 Next: D5, parts with jobs.
 
 Ask: in song 32's design, does "a bar of silence under" its word mean the accompaniment silent under a held voice, or voice and instruments both silent, so W12 is applied as you mean it?
+
+### 29 Nov 2026 13:06 ET, research vectors: D5 done, parts with jobs
+
+Report: `reports/research_vectors/34_D5_parts_with_jobs.md` on branch research-vectors (commit 60f19645). Rules by job, matching `songs/DESIGN_FORM.md`'s fixed list, with seven rules for every job while the voice sings and six for texture by section.
+
+- **Not covering the voice (V1 to V7).** The highest line is registered most strongly, from the ear onward (established), so moving accompaniment stays below the voice and activity above it belongs in the gaps (Rimsky-Korsakov: "reserve his orchestral outbursts for the intervals during which the voice is silent"). No note starting with a sung note at the unison or octave (onset fusion). Cap held notes within 7 semitones of the voice (long held notes cover more). No unison doubling beyond an isolated phrase. Bass about 24 to 30 semitones below the voice's centre (one study). Two modes: hymn-lead puts the melody on top of the accompaniment; song mode keeps it below.
+- **By job.** `answer`: as now, starts at or after the landing note, done before the next sung note, above the voice only inside the gap. `pad` in song mode: top at least a third below the melody, no doubling on stressed beats, no parallel motion with it, common tones kept, about 1.5 semitones a voice per change. Chord jobs: widen intervals below the low interval limit (table's octave numbering to be checked), double the bass when the widest gap is lowest (85% in Bach). `root_held`, `bare`, `figure` (3/4 waltz, 6/8 on eighths 1 and 4, named by steps, below about A3). `swell`/`build`: dynamics, then voices, then spacing, then the top rising; about five layers at most.
+- **Texture (T1 to T6).** Jobs map to five layers; bass and beat run through; thin by dropping decoration first; build in about three stages (118 songs, most often 3), the pulse-carrying job last at the arrival; a thin section right after a peak (intensity lingers when parts are removed); density weighted at about two thirds of loudness.
+
+Next: D6, time and loudness as shape.
+
+Ask: does `parts.write` know when it is in hymn-lead mode (the congregation singing the melody), so V7 can switch V1 to V4 off there?
