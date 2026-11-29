@@ -31,8 +31,36 @@ ap.add_argument("--parts"); ap.add_argument("--edition", default=""); ap.add_arg
 ap.add_argument("--no-compile", action="store_true")
 ap.add_argument("--plan", help="the approved arrangement plan (arrange.plan()'s dictionary): section labels, the stop")
 ap.add_argument("--style", default="", help="the style line printed top left, e.g. 'folk ballad, 6/8'")
+ap.add_argument("--transpose", type=int, default=0,
+                help="a voice edition: move the whole song by N semitones (e.g. -3 for a lower edition a minor third down); "
+                     "every note is still checked against the record, moved by N")
 A = ap.parse_args()
 R = json.load(open(A.record))
+_SH = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+def _pc(r): return (_SH[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:]]) % 12
+_KEYS_MAJ = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"]
+_KEYS_MIN = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "G#", "A", "Bb", "B"]
+def transpose_record(R, n, extra_parts=None):
+    """Move a whole record by n semitones in memory: the tune, every pitched part, the key and the chord names."""
+    if not n: return R
+    R = json.loads(json.dumps(R))
+    kn = R["key"]["key"]; mi = kn.endswith("m") and len(kn) > 1; kr = kn[:-1] if mi else kn
+    nk = (_KEYS_MIN if mi else _KEYS_MAJ)[(_pc(kr) + n) % 12]
+    R["key"]["key"] = nk + ("m" if mi else "")
+    flats = nk in {"F", "Bb", "Eb", "Ab", "Db", "Gb"} or (mi and nk in {"D", "G", "C", "F", "Bb", "Eb"})
+    names = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"] if flats else \
+            ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "G#", "A", "Bb", "B"]
+    def mv(tok):
+        def root(r): return names[(_pc(r) + n) % 12]
+        m = re.match(r"^([A-G][b#]?)(.*?)(?:/([A-G][b#]?))?$", tok)
+        return root(m.group(1)) + m.group(2) + ("/" + root(m.group(3)) if m.group(3) else "")
+    R["chords"] = {k: [" ".join(mv(t) for t in c.split()) for c in v] for k, v in R["chords"].items()}
+    for nt in R["melody"]["notes"]: nt["midi"] += n
+    for k, evs in list(R["parts"].items()) + list((extra_parts or {}).items()):
+        if k == "drums": continue
+        for e in evs: e["p"] = [p + n for p in e["p"]]
+    return R
+R = transpose_record(R, A.transpose)
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
 METRE, BPM, BAR = R["metre"], R["bpm"], R["bar"]
 Q = 12                                               # record ticks per quarter
@@ -289,6 +317,8 @@ info = {}
 order = None
 if A.parts:
     X = json.load(open(A.parts))
+    if A.transpose: transpose_record({"key": {"key": "C"}, "chords": {}, "melody": {"notes": []}, "parts": {}}, A.transpose,
+                     {k: v for k, v in X.get("parts", {}).items() if X.get("part_info", {}).get(k, {}).get("staff") != "drums"})
     for k, v in X.get("parts", {}).items(): parts[k] = v
     info = X.get("part_info", {}); order = X.get("order")
 INSTR = R.get("band_instrument", "piano")
@@ -474,6 +504,7 @@ else:
         same = full[k] == set(want_of(evs)); res["full score"][k] = same; bad |= not same
         print(f"full score {k:16}" + ("SAME distinct notes" if same else "DIFFERENT"))
 res["chord names same as the record"] = True; res["words matched to the record"] = True
+res["transposed from the record (semitones)"] = A.transpose
 res["tempo"] = TEMPO; res["key"] = KEYNAME; res["metre"] = METRE; res["bars"] = NBARS
 json.dump(res, open(os.path.join(OUT, "check.json"), "w"), indent=1)
 sys.exit(1 if bad else 0)
