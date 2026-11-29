@@ -32,6 +32,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 26 | [26_tempo_by_metre.md](26_tempo_by_metre.md) | Preferred beat rate and its limits, tempos actually used (hymns, dance, pop, worship), breath, phrase seconds and syllable rate |
 | 27 | [27_the_build_and_the_last_verse.md](27_the_build_and_the_last_verse.md) | Repetition fatigue and attention, the late build in songs, descants and last-verse settings, how folk singers vary stanzas |
 | 28 | [28_test_plan_update.md](28_test_plan_update.md) | **Test plan update:** RV19.1 to RV27.10 folded into the plan of vector 17; method items M10 to M13; new bundles O (tempo and breath), P (emotional aim), Q (stanzas and last verse), R (four-part writing); updated order of work |
+| 29 | [29_psalm_and_chant_formulas.md](29_psalm_and_chant_formulas.md) | Psalm tones, Anglican chant, Gelineau, responsorial and Taizé forms, and formula chant in other traditions: one fixed formula carrying changing text |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
