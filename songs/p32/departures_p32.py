@@ -51,5 +51,9 @@ D["departures"] = {
   "'Mary' spends 5 (D3 harmonic 2 + D4 melodic 3) where 19.9 s5 budgets the transition at 2 to 3 and the Tradeoff Rule asks 0 to 1 beside a 2: by the paper's count it is over. It is the song's one designed excess, isolated in time by D2 before it and the voice's rest after it. The writer's choice: keep it as the one deliberate excess, or land 'Mary' on D5 or E5 (a crossing, 2: the moment then spends 4)",
   "D1 and D4 and D6 turn on where the break is put for a trained soprano: provisional until H4",
   "whether a restated departure (the title cell's crossing in three refrains) counts against the total once or at each statement is not stated in 19.9; counted here once per side of the transition"]}
+NOTE = ("provisional: the paper prices a peak at or just above the break at 2 (19.6 s3, l.1283) and gives no figure for 'well above'; "
+        "3 here is the songwriting session's reading, not the paper's (research vector 57, H4; the maintainer 16:28)")
+for e in D["departures"]["chosen"]:
+    if e["dimension"] == "melodic" and e["price"] == 3: e["provisional"] = NOTE
 json.dump(D, open(P, "w"), indent=1, ensure_ascii=False)
 print("ok")
