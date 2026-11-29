@@ -6,6 +6,8 @@ A desk check, no new web reading. The spec is read from a MarkItDown copy of `re
 
 This report proposes no change of price. For each part of the framework it says what mechanism the spec gives, whether the evidence this window has gathered supports it, and where the two disagree. Strength marks are as in the source vectors.
 
+**Correction (29 November, vector 52):** the "250 to 300 Hz (B3 to D4) for both sexes" figure cited here comes from two illustrative singers (one baritone, one soprano) in Castellengo and Henrich's paper, not from a group measurement of its 19 plus 18 singers. Vector 52 gives the measured zones and the pedagogical values that replace it.
+
 ## For Jason
 
 Your Departure Cost Framework already rests on the right idea. Listeners' minds predict what comes next, a departure is a broken prediction, and a genre's own habits are not departures for listeners who know them. Several of its parts match what the research measured. A surprise registers more after steady music; the spec added that in v49, and the evidence for it is good. A hook should spend its budget at one point and then come home by step. Groove needs syncopation. Laments and contemplative songs should stay plain.

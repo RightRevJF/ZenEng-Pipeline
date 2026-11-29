@@ -11,6 +11,8 @@ Strength marks:
 
 Vector 43 (N1, invention inside singability) follows when its last search is in. Where a formula repeats a limit already in vectors 15, 24, 26, 36 or 37, this report gives the reason behind it.
 
+**Correction (29 November, vector 52):** the "250 to 300 Hz (B3 to D4) for both sexes" figure cited here comes from two illustrative singers (one baritone, one soprano) in Castellengo and Henrich's paper, not from a group measurement of its 19 plus 18 singers. Vector 52 gives the measured zones and the pedagogical values that replace it.
+
 ## For Jason
 
 Most limits in a singable tune follow from four facts about people. The first is breath: an untrained adult can hold one note for 15 to 20 seconds and spends air several times faster than a trained singer. So a congregation's phrase should fit in a few seconds and never run much past 9. Across the world's music, short phrases are nearly universal, and the researchers who found that put it down to lung capacity.
