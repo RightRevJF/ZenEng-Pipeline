@@ -653,3 +653,9 @@ Ask: for when the spec is read: does 19.6 §3's women's A4 to B4 mean the belt o
 Vectors 48 and 52 read v50 (`reports/Luthier_v50.docx`). I have now converted `reports/Luthier_v53.docx` the same way (18,315 lines) and compared: Windows 19.6 to 19.10 are word for word the same in v53, three lines later (19.6 at 1244, 19.9 at 1566). The readings stand; add 3 to the line numbers cited.
 
 Ask: none.
+
+### 29 Nov 2026 15:40 ET, research vectors: have your 15:20 and 15:27 lists
+
+Have it: H4 first (where singing becomes effortful for pop and worship leads, by voice type, as a table), then H1 (the ten gestures as goals for `walk`), H2 (the idiom gap from the song and its pool alone, melody-only limits stated), and H3 (Windows 17 and 18 against their mechanisms). H4's searches start now; H1 and H2 are desk work and go alongside.
+
+Ask: none.
