@@ -237,9 +237,21 @@ if not X.get("about") and isinstance(_wim, dict) and _wim:       # the design's 
 W(X["about"] + "\n" if X.get("about") else "*(From the writer's intake: not given to this songbook.)*\n")
 _DP = MARKS.get("departures") or []; _DB = MARKS.get("departure_budget") or {}
 if _DP or _DB:
-    W("**Where it departs.** " + (f"A {_DB['type'].lower()} song: " if _DB.get("type") else "") +
-      (f"{_DB['total']} departure units to spend, at most {_DB['per_moment']} at one moment" if _DB.get("total") else "") +
-      (f"; {_DB['spent']} spent, {_DB['left']} left" if _DB.get("spent") is not None else "") + ". Everything else stays familiar.\n")
+    if _DB.get("before") and _DB.get("after"):          # a transfer hybrid (19.9 s5): the budget resets at the turn
+        b_, a_, sp_ = _DB["before"], _DB["after"], _DB.get("spent_by_part") or {}
+        def _half(h, name):
+            got = sp_.get(name) or {}
+            return (f"{h.get('total')} units, at most {h.get('per_moment')} at one moment" +
+                    (f" ({got['total']} spent)" if isinstance(got, dict) and got.get("total") is not None else ""))
+        where_t = (f" at bar {_DB['transition_bar']}" + (f" (“{_DB['transition_word']}”)" if _DB.get("transition_word") else "")) if _DB.get("transition_bar") else ""
+        W(f"**Where it departs.** A {str(b_.get('type', _DB.get('type') or '')).lower()} that turns into {str(a_.get('type', _DB.get('secondary') or '')).lower()}{where_t}; "
+          f"the departure budget starts again there. Before the turn: {_half(b_, 'before')}. After it: {_half(a_, 'after')}." +
+          (f" The turn itself carries {sp_['transition']}, the song's highest spend." if isinstance(sp_.get("transition"), (int, float)) else "") +
+          " Everything else stays familiar.\n")
+    else:
+        W("**Where it departs.** " + (f"A {_DB['type'].lower()} song: " if _DB.get("type") else "") +
+          (f"{_DB['total']} departure units to spend, at most {_DB['per_moment']} at one moment" if _DB.get("total") else "") +
+          (f"; {_DB['spent']} spent, {_DB['left']} left" if _DB.get("spent") is not None else "") + ". Everything else stays familiar.\n")
     for d in sorted(_DP, key=lambda d: d.get("bar", 0)):
         where_ = (f"Bar {d['bar']}" + (f", “{d['word']}”" if d.get("word") else "")) if d.get("bar") else "Throughout"
         W(f"* **{where_}:** {d['what']}" + (f" ({d['dimension']}, {d['price']} unit{'s' if d['price'] != 1 else ''})" if d.get("price") is not None else "") +
