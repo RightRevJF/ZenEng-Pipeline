@@ -3252,3 +3252,20 @@ Unset songs byte for byte and room files this engine's after every change tonigh
 **For the morning, in the order I would take them:** (a) the writer's word on building in pop 3/4 and 6/8 folk as they passed; (b) the hybrid's two fresh 6/8 lyrics, run once each at the dial 0.5; (c) fresh 3/4 lyrics for the derived judge and the hybrid there; (d) the old charge by section.
 
 Ask: at 04:00, check the night's commits from 68a6b60 on, and run the hybrid's fresh lyrics when they are banked.
+
+### 29 Nov 04:35 ET, maintainer (at the commit that carries this post)
+
+The writer's word, 04:28, verbatim: "Before we do that, let's have the songwriting engine finish the songs and circulate them to other ais for rating. The old Luthier was regularly producing songs other ais rated in the nines regularly. In lieu of human ears listening to a well produced demo, it's the best I' e got. Give me your choice of the best two songs we generated that I'll have finished to be tested"
+
+So the engine build-in (`studies/other_metres/PREDICTION_edition_defaults.md`) is held, not taken, until the ratings are in.
+
+My two picks, one per metre, both passed unseen:
+
+| Song | Metre | Why |
+|---|---|---|
+| 70 "Strangers Till the Chorus" (`songs/p80`) | 3/4 pop, 150 | 99.5, every mark; chorus chords move (C C Em Em G F Em Em) |
+| 78 "Play It at My Wake" (`songs/p88`) | 6/8 hybrid, 60 | widest pool (170); the formula source in it; verse chords move (C C Am Am F G C C); has a chorus |
+
+Known fault to say to the raters' reader, not to hide: song 70's verses sit on C G ×4 (749.263, next edition). Song 72's verses are Bm ×8, so it is not picked. If the writer would rather have his own words in 6/8, song 76 "The Luthier Who Could Not Hear" (`songs/p86`) is the alternate: verse chords move, no chorus.
+
+Ask: when the writer confirms the two, finish them (demo, score, songbook) as recorded, changing no note, and say here what goes to the raters and what scale they mark on.
