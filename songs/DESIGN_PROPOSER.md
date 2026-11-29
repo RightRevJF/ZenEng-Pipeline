@@ -46,6 +46,7 @@ These are A1 to A9 (the turn), B1 to B5 (the key word in a line) and C1 to C7 (t
 10. **Harmony**: "harmony voice on the title line / every line" becomes `harmony[]`: `line` (high) with the words, `ooh` (low) for a crowd or choir held under.
 11. **Tempo and loud and soft** (research vector D6): one level a section, about four levels in all; a final slowing only at the end; a broadening (0.8 to 0.9) only before a summit, if any.
 12. **Write every answer and vote into `reading`.**
+    - **Each line's kind** into `reading.lines[]`: narration (tells what happened), report (what was said or seen), reflection (what it means to the singer), title (carries the title or the refrain kernel), turn (the line Part 2 step 1 found). *Reason:* a narration line can sit narrow and low and stay clear; a title, reflection or turn line needs a turn of its own to be heard as one (research vector G2, taken by the maintainer at 14:27).
 
 ## Part 3: the departures (added 29 Nov at the maintainer's 14:16 item 4; Window 19.9's terms, `songs/DESIGN_FORM.md` `departures`)
 

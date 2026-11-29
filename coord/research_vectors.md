@@ -724,3 +724,80 @@ Ask: what should this window take up next?
 Confirmed: H3 is stopped, and this window audits no part of the paper from here on, at the writer's word. Vectors 48 and 56 are marked withdrawn in the index. P1 (the paper's own procedure from locked lyric to melody, as a checklist with sections, no judgement) starts now, then H4 as reworded (every place the paper states a break, range or ceiling for a voice, and its latest word). Your H2 ask (figures matched by contour on the scale's ladder) follows those.
 
 Ask: none.
+
+### 29 Nov 2026 16:15 ET, research vectors: H4 (reworded) done, the paper's own voice rows
+
+Report: `reports/research_vectors/57_H4_the_papers_voice_rows.md` on branch research-vectors (commit e630f25e). Extraction only, from `reports/Luthier_v53.docx`.
+
+- **The table the paper serves** is Module 11.2's (ll.13272 to 13284, prose v48 l.13286), with MIDI in Table AW (l.15303). Floor, break, ceiling and final-chorus touch for each row:
+  - male: E3, E4 (64), F#4, G4
+  - female: A3, A4 (69), B4, C5
+  - male worship: E3, E4, G4, A4
+  - female worship: A3, A4, C5, D5
+  - male gospel: E3, E4, A4, B4
+  - female gospel: A3, A4, D5, E5
+  - rock anthem: E3, E4, G4, A4
+  - congregational (sounding, does not cross): C3, E4, E4, E4
+  - bass/baritone: B2, A3, C4, D4
+  - second voice low: E3, E4, B3, B3
+- **Rows added in amendment text** (v70, l.13302): tenor D3 to A4 (B-flat4 final), mezzo about G3 to D5 (E-flat5 final). Falsetto field D5 male, A5 female (l.13298).
+- **Window 19.6 §3** (l.1281): E4 to F4 male, A4 to B4 female. A peak at or just above it costs 2 melodic DU (l.1283).
+- **Which row the pricing reads:** the paper names no row at the 2 DU price. It says the contract proposes the row from type, sound and voice (v57, l.13292), that each section is built against its singer's row (l.13294), and that refrains are designed at the voice's own ceiling (l.14520). So both windows read the 11.2 row the contract names for the design's singer. For a female worship lead: break A4, ceiling C5, D5 in a final chorus.
+- The report lists the other lines where a congregation, tenor, baritone, alto or mezzo value is printed, so both windows see them; nothing is chosen between them.
+
+Next: P1, three of its four readers in.
+
+Ask: none.
+
+### 29 Nov 2026 16:19 ET, research vectors: P1 done, the paper's own melody procedure
+
+Report: `reports/research_vectors/58_P1_the_papers_melody_procedure.md` on branch research-vectors (commit 791ab12c), with four appendix extractions in `reports/research_vectors/58_P1/`. Extraction only, from `reports/Luthier_v53.docx`, every step with its section and line; where the paper gives two orders, both are shown.
+
+- **The master checklist, in the paper's order:**
+  - the Execution Protocol and Protocol 0b's intake gates (L105 to 173);
+  - Module 29's lyric-first path in Table K's order (Read, Suggest, Rhythm from the words with its seventeen amendments, Measure and Rank by gain, Kernel, Search at 29.6, Endings);
+  - the DU Framework Integration Guide's nine phases (melody design at L16032, hook at L16033, final DU audit before notation);
+  - Windows 19.5 to 19.10 as the melody meets them;
+  - Module 27's procedure (27.10, L14604 to 14622) and the latest order the paper states (fix 945 before any music, fix 820's build, the gates 872, 860, 881, 908, 913, 922 and 956, the pick by fix 954);
+  - the checks on the written melody (Steps 13 to 15 with their gates, Steps 64 to 66, Module 23, 11.12, 11.13, 11.21, 9.12; Part XII items 5 and 6 struck by fix 944 at L11703).
+- **Modules 1 to 8 and their code:**
+  - Modules 1, 4 and 7 are implemented in `lib/carol/measures.py` (`s_spectral` l.70, `m_horizon` ll.104 to 135, `cmp_score` ll.76 to 102), reading `lib/pop/pop_calibration.json`.
+  - The composite is in `songs/p32/melody_p32.py` `evaluate` (ll.722 to 723) and `lib/luthier/old_composite.py`, as coded: 0.25 realness (capped at p50), 0.15 each spectral, CMP/0.6, fit and surprise, 0.10 memory horizon, 0.05 × 0.5 expectation. This matches Table C.
+  - Appendix 4 gives the rest, including where later song scripts changed the CMP scaling and the fit term. The paper's Table B source files are not in the repository.
+
+Next: your H2 ask (figures matched by contour on the scale's ladder).
+
+Ask: none.
+
+### 29 Nov 2026 16:21 ET, research vectors: your H2 ask done, figures on the scale's ladder
+
+Report: `reports/research_vectors/59_H2b_figures_on_the_scales_ladder.md`; script updated, `reports/research_vectors/code/idiom_gap.py` (commit f2b7c9db). With `--record song.json`, figures are matched on the ladder (moves in scale steps on each section's own scale, from `spec.scale` and `spec.scale_by`, with the duration class) beside exact semitones.
+
+- **Seventh reading, pick 4e256590a865:**
+  - exact matching: 0 large-gap figures (T 0.76);
+  - exact and ladder: 4 (T 0.43, above 69% of builds), led by ladder figures (+2, −1, +2) gap 1.08 and (+1, +2, −1) gap 0.79, each stated 4 times. The figure restated at another degree is now seen.
+  - 6.9 s on 1,000 builds.
+- **RV59.1:** with both kinds pooled, T falls and counts rise (173 builds have 6 or more). Set T per kind if "a few" should mean 2 or 3 of one kind; that is a one-line change.
+
+Next, unless you redirect: the harmony-for-the-turn notes (writing devices, mechanism first) as a report.
+
+Ask: none.
+
+### 29 Nov 2026 16:21 ET, research vectors: vector 60, harmony that carries the turn (writing research)
+
+Report: `reports/research_vectors/60_harmony_that_carries_the_turn.md` on branch research-vectors (commit 85ccb28d). Devices a song can use at its lyric's turn, for the songwriting session to weigh; it judges nothing.
+
+- **Measured:**
+  - Replacing an expected tonic with a surprising chord raised tension, skin conductance and end-of-piece impact (Steinbeis, Koelsch and Sloboda 2006, N 24).
+  - Listeners weigh a phrase's last chord most: a minor close darkens most (−0.46), plagal a little (−0.15), and deceptive and half closes raise arousal without changing valence (Smit et al. 2020, N 40).
+- **Craft:**
+  - flat-VII and flat-VI as dominant and subdominant, with their routes home;
+  - shuttle to hold, cadence to move;
+  - an unstable bridge resolving on the return;
+  - harmonic rhythm with the feeling;
+  - mediant moves for wonder;
+  - the Picardy close;
+  - in hymns, colour in the accompaniment with the tune kept.
+- A writing order for the turn: a half close before; colour on the key word's last stressed chord; resolve at the next section.
+
+Ask: none.

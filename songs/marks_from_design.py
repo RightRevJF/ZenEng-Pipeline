@@ -106,9 +106,14 @@ def normalise(rec, design=None):
             DP.append(ent)
     if dep:
         M["departures"] = DP
-        M["departure_budget"] = {"type": (dep.get("type") or {}).get("primary"), "total": (dep.get("budget") or {}).get("total"),
-                                 "per_moment": (dep.get("budget") or {}).get("per_moment"),
-                                 "spent": (dep.get("spent") or {}).get("total"), "left": (dep.get("spent") or {}).get("left"),
+        ty = dep.get("type") or {}; bu = dep.get("budget") or {}; sp = dep.get("spent") or {}
+        tr = ty.get("transition") or (bu.get("transition") if isinstance(bu.get("transition"), dict) else None)
+        M["departure_budget"] = {"type": ty.get("primary"), "secondary": ty.get("secondary"), "architecture": ty.get("architecture"),
+                                 "transition_bar": (D.where(tr, R)["bar"] + 1) if tr else None,
+                                 "transition_word": tr.get("word") if tr else None,
+                                 "before": bu.get("before"), "after": bu.get("after"),
+                                 "total": bu.get("total"), "per_moment": bu.get("per_moment"),
+                                 "spent": sp.get("total"), "left": sp.get("left"), "spent_by_part": sp.get("by_draft") or sp.get("by_part"),
                                  "profile": [{"feature": x.get("feature"), "end": x.get("end"), "why": x.get("why", "")} for x in dep.get("profile_departures", [])]}
     old = R.get("marks") or {}
     R["marks"] = {k: (old.get(k) if old.get(k) else v) for k, v in M.items()}
