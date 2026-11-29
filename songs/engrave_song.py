@@ -504,6 +504,9 @@ def marks_line():
     events += [(int(x["bar"]) - 1, "stop", silence_text(x)) for x in MARKS.get("silence", [])
                if not (STOP and int(x["bar"]) == STOP["bar"])]
     events += [(int(x["bar"]) - 1, "text", x["text"]) for x in MARKS.get("text", [])]
+    for r in RITS:
+        events += [(r["t0"] // BAR, "ritstart", (r.get("text") or "rit.") + (f" (to ♩{'.' if METRE == '6/8' else ''} = {r['bpm']})" if r.get("bpm") else "")),
+                   (max(r["t1"] // BAR, r["t0"] // BAR + 1), "ritend", "")]
     secstarts = {b for b, _ in marks}
     events += [(b, "turn", "") for b, _ in KEY_AT[1:] if b not in secstarts]     # a key turn inside a section: a double bar
     for b, kind, label in sorted(events, key=lambda e: (e[0], {"turn": 0, "mark": 1}.get(e[1], 2))):
@@ -512,6 +515,8 @@ def marks_line():
             if b > 0: tk.append('\\bar "||"')
             tk.append(f'\\mark \\markup \\box \\small "{label}"')
         elif kind == "turn": tk.append('\\bar "||"')
+        elif kind == "ritstart": tk.append(f'\\override TextSpanner.bound-details.left.text = \\markup \\italic "{label}" <>\\startTextSpan')
+        elif kind == "ritend": tk.append('<>\\stopTextSpan')
         elif len(label) <= 32: tk.append(f'<>^\\markup \\italic "{label}"')
         else: tk.append(f'<>^\\markup \\italic \\override #\'(line-width . 34) \\wordwrap-string #"{label}"')   # a long direction wraps
         pos = b
@@ -526,25 +531,52 @@ FOOT = " · ".join(x for x in [f"Bar {STOP['bar']}: the band silent" if STOP els
                               "; ".join(f"bar {x['bar']}: {silence_text(x)}" for x in MARKS.get("silence", []) if not (STOP and int(x["bar"]) == STOP["bar"])),
                               f"the top note, {_PN[_hi % 12]}{_hi // 12 - 1}, on “{_tw}” (bar {_top['on'] // BAR + 1})",
                               "; ".join([f"{_kn(KEYNAME)}"] + [f"{_kn(k)} from bar {b + 1}" for b, k in KEY_AT[1:]]),
-                              "; ".join(f"{t.get('text') or 'tempo'} at bar {t['bar']}" for t in MARKS.get("tempo", []))] if x)
+                              "; ".join(f"{t.get('text') or 'tempo'} " + ("easing from bar " + str(t['bar']) + " to the end" if t.get("shape") == "rit" else f"at bar {t['bar']}") for t in MARKS.get("tempo", []))] if x)
 TEMPO = f"\\tempo 4. = {BPM}" if METRE == "6/8" else f"\\tempo 4 = {BPM}"
 GLOBAL = f"\\key {lyroot(KROOT)} \\{'minor' if MINOR else 'major'} \\time {METRE} {TEMPO}"
+LAST_ON = max(n["on"] for n in R["melody"]["notes"])
+def _rit_entries():
+    """tempo marks shaped as a final slowing ('shape': 'rit'), each with the tempo before it, its start and end ticks"""
+    out, cur = [], BPM
+    for t in sorted(MARKS.get("tempo", []), key=lambda t: int(t["bar"])):
+        t0 = (int(t["bar"]) - 1) * BAR
+        if t.get("shape") == "rit":
+            t1 = LAST_ON if LAST_ON > t0 else END - BAR
+            out.append(dict(t, prior=cur, t0=t0, t1=t1))
+        if t.get("bpm"): cur = t["bpm"]
+    return out
+RITS = _rit_entries()
+def f1_tempo(prior, w, x, q=2.5):
+    """research vector D6, F1 (final slowing): tempo = prior * [1 + (w^q - 1) x]^(1/q), x from 0 to 1"""
+    return prior * (1 + (w ** q - 1) * x) ** (1 / q)
 def changes_track():
-    """Key and tempo changes from the marks, as a spacer line run beside every staff."""
+    """Key and tempo changes from the marks, as a spacer line run beside every staff (a final slowing as an unprinted
+    tempo set on every beat, shaped by F1)."""
     ev = []
     for b, k in KEY_AT[1:]:
         mi = k.endswith("m") and len(k) > 1; kr = k[:-1] if mi else k
-        ev.append((b, 0, f'\\key {lyroot(kr)} \\{"minor" if mi else "major"}'))
+        ev.append((b * BAR, 0, f'\\key {lyroot(kr)} \\{"minor" if mi else "major"}'))
     beat = "4." if METRE == "6/8" else "4"
+    qmul = 1.5 if METRE == "6/8" else 1.0                  # the record's beat in quarters
     for t in MARKS.get("tempo", []):
+        if t.get("shape") == "rit": continue
         txt = f'"{t["text"]}" ' if t.get("text") else ""
-        ev.append((int(t["bar"]) - 1, 1, f"\\tempo {txt}" + (f"{beat} = {t['bpm']}" if t.get("bpm") else "")))
+        ev.append(((int(t["bar"]) - 1) * BAR, 1, f"\\tempo {txt}" + (f"{beat} = {t['bpm']}" if t.get("bpm") else "")))
+    step = 18 if METRE == "6/8" else 12
+    for r in RITS:
+        w = (r["bpm"] / r["prior"]) if r.get("bpm") else 0.6
+        span = max(r["t1"] - r["t0"], 1)
+        for tk_ in range(r["t0"], r["t1"] + 1, step):
+            v = f1_tempo(r["prior"], w, min(1.0, (tk_ - r["t0"]) / span)) * qmul
+            ev.append((tk_, 2, f"\\set Score.tempoWholesPerMinute = #(ly:make-moment {round(v * 100)} 400)"))
     if not ev: return "{ }"
     tk, pos = [], 0
-    for b, _, cmd in sorted(ev):
-        if b > pos: tk.append(f"s{STD[BAR]}*{b - pos}"); pos = b
+    for t_, _, cmd in sorted(ev):
+        if t_ > pos:
+            g = t_ - pos
+            tk.append(f"s{STD[BAR]}*{g // BAR}" if g % BAR == 0 and pos % BAR == 0 else spacer(g)); pos = t_
         tk.append(cmd)
-    tk.append(f"s{STD[BAR]}*{NBARS - pos}")
+    if END > pos: tk.append(spacer(END - pos) if (END - pos) % BAR or pos % BAR else f"s{STD[BAR]}*{(END - pos) // BAR}")
     return "{ " + " ".join(tk) + " }"
 CHANGES = changes_track()
 
