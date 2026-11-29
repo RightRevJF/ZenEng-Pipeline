@@ -2,6 +2,8 @@
 
 Songwriting session, 29 Nov 2026, at the maintainer's 14:16 post, item 4. This was read from the spec as it stands, `src/Luthier_v50.md` (MarkItDown copy, not committed; 18,151 lines). Each entry gives where the part lives, one line on what it says, and what the design layer or the judge should do with it. The writer's correction stands over all of it: no mimicry, and a rule comes with its reason.
 
+**Checked against v53 (15:25).** I read v50 first; the newest spec is v53 (`reports/Luthier_v53.docx`, 18,315 lines in the same MarkItDown copy). v51 to v53 add Windows 208 to 210 (the borrow, the loop gate with a chance, clashes no rule saw) and fixes 965 to 968. None of them changes a part listed here. Windows 19.5 to 19.10 are word for word the same. The line numbers below are v50's: add 3 before Window 64, and 158 from Module 9 on (9.12 is at 12792, 11.12 at 13376, 11.21 at 13475, the Narrative defaults at 13553).
+
 ## A. The departure framework (the ground the design layer should have been built on)
 
 | Part | Where (v50 lines) | What it says | For the design layer / judge |
