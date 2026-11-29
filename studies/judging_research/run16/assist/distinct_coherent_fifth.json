@@ -1,0 +1,174 @@
+{
+ "builds": 1000,
+ "spearman_distinct_coherent_15": -0.09478664091971586,
+ "spearman_distinct15_distinctall": 0.7028547311804239,
+ "pool_distinct_15": {
+  "p25": 0.3395718419312169,
+  "p50": 0.3734178240740741,
+  "p75": 0.4032026289682539
+ },
+ "pool_coherent_15": {
+  "p25": 0.7830578512396694,
+  "p50": 0.815599173553719,
+  "p75": 0.8409090909090909
+ },
+ "song32": {
+  "distinct_15": 0.6635568783068783,
+  "coherent_15": 0.8264462809917356,
+  "distinct_share_below": 1.0,
+  "coherent_share_below": 0.613
+ },
+ "pick": {
+  "fp": "88fb10615064",
+  "distinct_all": 0.4495576298701298,
+  "distinct_15": 0.350780753968254,
+  "coherent_15": 0.75,
+  "is_pick": true,
+  "distinct_share_below": 0.33,
+  "coherent_share_below": 0.08
+ },
+ "top10_distinct_and_coherent": [
+  {
+   "fp": "601688938ba9",
+   "distinct_all": 0.47321849446849445,
+   "distinct_15": 0.4704179894179894,
+   "coherent_15": 0.9111570247933884,
+   "is_pick": false
+  },
+  {
+   "fp": "8bf23a19ff5b",
+   "distinct_all": 0.47157843314093306,
+   "distinct_15": 0.46589318783068784,
+   "coherent_15": 0.8842975206611571,
+   "is_pick": false
+  },
+  {
+   "fp": "45bceb12bc0b",
+   "distinct_all": 0.5266971801346803,
+   "distinct_15": 0.4625413359788359,
+   "coherent_15": 0.8832644628099173,
+   "is_pick": false
+  },
+  {
+   "fp": "afae935663fb",
+   "distinct_all": 0.48063326719576716,
+   "distinct_15": 0.4661392195767195,
+   "coherent_15": 0.878099173553719,
+   "is_pick": false
+  },
+  {
+   "fp": "6921a3aa6f85",
+   "distinct_all": 0.45541035353535353,
+   "distinct_15": 0.44005952380952384,
+   "coherent_15": 0.9049586776859504,
+   "is_pick": false
+  },
+  {
+   "fp": "f012e22204a4",
+   "distinct_all": 0.47456574675324675,
+   "distinct_15": 0.47100595238095244,
+   "coherent_15": 0.871900826446281,
+   "is_pick": false
+  },
+  {
+   "fp": "7ab327da84a4",
+   "distinct_all": 0.45342998436748433,
+   "distinct_15": 0.41690410052910054,
+   "coherent_15": 0.9173553719008265,
+   "is_pick": false
+  },
+  {
+   "fp": "511b3055791c",
+   "distinct_all": 0.4852284752284751,
+   "distinct_15": 0.4582585978835978,
+   "coherent_15": 0.8739669421487604,
+   "is_pick": false
+  },
+  {
+   "fp": "6e7b4c2b4cbf",
+   "distinct_all": 0.4849280002405002,
+   "distinct_15": 0.47332076719576716,
+   "coherent_15": 0.8512396694214877,
+   "is_pick": false
+  },
+  {
+   "fp": "dc165b8b585e",
+   "distinct_all": 0.4502331349206349,
+   "distinct_15": 0.41708432539682533,
+   "coherent_15": 0.9080578512396694,
+   "is_pick": false
+  }
+ ],
+ "pareto_front": [
+  {
+   "fp": "4548d79c2359",
+   "distinct_all": 0.4743153258778259,
+   "distinct_15": 0.48706514550264557,
+   "coherent_15": 0.8171487603305785,
+   "is_pick": false
+  },
+  {
+   "fp": "f012e22204a4",
+   "distinct_all": 0.47456574675324675,
+   "distinct_15": 0.47100595238095244,
+   "coherent_15": 0.871900826446281,
+   "is_pick": false
+  },
+  {
+   "fp": "85996bd1a3fc",
+   "distinct_all": 0.46230835137085136,
+   "distinct_15": 0.4893422619047619,
+   "coherent_15": 0.8161157024793388,
+   "is_pick": false
+  },
+  {
+   "fp": "601688938ba9",
+   "distinct_all": 0.47321849446849445,
+   "distinct_15": 0.4704179894179894,
+   "coherent_15": 0.9111570247933884,
+   "is_pick": false
+  },
+  {
+   "fp": "72a7cd9f8ca0",
+   "distinct_all": 0.5337925384800384,
+   "distinct_15": 0.5269477513227513,
+   "coherent_15": 0.7789256198347108,
+   "is_pick": false
+  },
+  {
+   "fp": "4925996af882",
+   "distinct_all": 0.4579112554112553,
+   "distinct_15": 0.47599305555555554,
+   "coherent_15": 0.8409090909090909,
+   "is_pick": false
+  },
+  {
+   "fp": "2f2700174bb7",
+   "distinct_all": 0.5267700817700818,
+   "distinct_15": 0.47967096560846567,
+   "coherent_15": 0.8223140495867769,
+   "is_pick": false
+  },
+  {
+   "fp": "5c334c2d2214",
+   "distinct_all": 0.3882906445406445,
+   "distinct_15": 0.30748048941798944,
+   "coherent_15": 0.9204545454545454,
+   "is_pick": false
+  },
+  {
+   "fp": "6e7b4c2b4cbf",
+   "distinct_all": 0.4849280002405002,
+   "distinct_15": 0.47332076719576716,
+   "coherent_15": 0.8512396694214877,
+   "is_pick": false
+  },
+  {
+   "fp": "7ab327da84a4",
+   "distinct_all": 0.45342998436748433,
+   "distinct_15": 0.41690410052910054,
+   "coherent_15": 0.9173553719008265,
+   "is_pick": false
+  }
+ ]
+}
