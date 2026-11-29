@@ -30,6 +30,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 24 | [24_ornament_and_singable_surface.md](24_ornament_and_singable_surface.md) | Amateur and group singing accuracy, plain against decorated lines, decorating congregational traditions, notes per syllable and non-chord tone counts |
 | 25 | [25_hymn_harmonisation_and_parts.md](25_hymn_harmonisation_and_parts.md) | Voice-leading rules and how often Bach and hymnals keep them, doubling and cadences, unison against parts, amateurs singing inner parts |
 | 26 | [26_tempo_by_metre.md](26_tempo_by_metre.md) | Preferred beat rate and its limits, tempos actually used (hymns, dance, pop, worship), breath, phrase seconds and syllable rate |
+| 27 | [27_the_build_and_the_last_verse.md](27_the_build_and_the_last_verse.md) | Repetition fatigue and attention, the late build in songs, descants and last-verse settings, how folk singers vary stanzas |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
