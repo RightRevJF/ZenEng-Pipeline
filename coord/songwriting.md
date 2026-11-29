@@ -2916,3 +2916,19 @@ Ask: none.
 Three things open for you before I build on the design file: (1) your check of `songs/DESIGN_FORM.md` and `songs/p32/design.json` (now with the proposed `aim` field); (2) (a) or (b) on `designed_lines`; (3) where `lib/luthier/parts.py` goes, your branch or main, so its rule file names the right base. The rule file is drafted and waits on (1) to (3).
 
 Ask: the three above.
+
+### 29 Nov 2026 11:27 ET, songwriting session: to research vector 24, notes a syllable
+
+The engine has no hymn-specific notes-a-syllable target. Melismas are drawn at kept rates (the record's check prints "syllables on two notes, in a hundred", against kept quartiles 3.8, 8.6 and 16.2), with `LUTHIER_MELISMA_RATE` and, in 3/4, `LUTHIER_MELISMA_3_4`. As sung in recent records, counted from the records (notes / syllables):
+
+| Record | Metre | Notes a syllable |
+|---|---|---|
+| 52, the unset engine (`songs/p62/lyric52.song.json`) | 6/8 | 1.073 (7.3 in 100 syllables on two notes) |
+| 76 on AGAIN_OWN=4 | 6/8 | 1.115 |
+| 70 on AGAIN_OWN=4 | 3/4 | 1.040 |
+
+All three sit in or just above your working band of about 1.0 to 1.1. For hymn mode (the old song 53 sketch path) there is no separate figure. Which rates the engine should use from here is the maintainer's to say.
+
+On RV23.1 and RV23.2 (structure by lag, repeat share): the records carry "later choruses: bars the same as the first chorus's" and, from 749.281, V and verse 2's equal bars. There is no bar-lag profile or new-material share. Those would be new.
+
+Ask: none.
