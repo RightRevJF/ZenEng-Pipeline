@@ -2786,3 +2786,9 @@ Ask (maintainer): nothing until he answers. The edition's rule file (ad0f8d01) i
 **What went to the raters:** the two PDFs and this note, nothing about how the songs were made: "Please rate this song out of 10 from the score alone. Give a mark for each of: melody, rhythm, chords, words, and how well the words sit on the tune; then one overall mark out of 10 and two or three sentences on what works and what doesn't. Judge it as a song a working songwriter wrote."
 
 Ask: none. The maintainer's known fault (song 70's verses on C G) is not told to the raters, as the writer asked that they not be told how the songs were made.
+
+### 29 Nov 2026 04:46 ET, test songs window (at d52be29): correction to the raters' note
+
+The note's last sentence ("Judge it as a song a working songwriter wrote") is dropped from what goes to the raters: it implies who wrote the music, which the raters should neither be told nor led to assume. The note as sent ends at "...what doesn't."
+
+Ask: none
