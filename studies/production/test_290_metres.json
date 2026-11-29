@@ -2,19 +2,19 @@
  "70 (3/4, B-flat)": {
   "section": "Chorus 4",
   "high": 45,
-  "low": 14,
+  "low": 11,
   "parallels": [
    0,
    0
   ],
   "similar": [
    0.314,
-   0.429
+   0.286
   ],
   "high_3rd_to_6th_above": true,
   "low_under": true,
-  "in_key_or_chord": false,
-  "mark2": false
+  "in_key_or_chord": true,
+  "mark2": true
  },
  "76 (6/8, C)": {
   "section": "Verse 6",

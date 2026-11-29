@@ -99,18 +99,21 @@ def low(ctx, span, lo=55, hi=69):
                 if p % 12 not in ct: continue
                 bad = sum(1 for n in snd if n["dur"] >= 6 and _ic(n["midi"], p) in (1, 2, 6, 10, 11))
                 cs.append((p, 6.0 * bad + (0 if _ic(top, p) in (3, 4, 8, 9) else 0.8)))
-            if not cs: cs = [(max(lo, top - 4), 6.0)]
+            if not cs:                                                    # 749.290b: the nearest chord tone under the lead within an octave, the floor widened by up to a third; else a rest
+                near = [p for p in range(max(lo - 4, top - 12), top) if p % 12 in ct]
+                cs = [(max(near), 6.0)] if near else [(None, 6.0)]
             cands.append(cs)
         best = [{p: (c, None) for p, c in cands[0]}]
         for k in range(1, len(segs)):
             la, lb = segs[k - 1][2][-1]["midi"], segs[k][2][0]["midi"]; row = {}
             for p, c in cands[k]:
-                row[p] = min(((best[-1][q][0] + _trans(q, la, p, lb) - (0.8 if q == p else 0) + c, q) for q in best[-1]), key=lambda x: x[0])
+                row[p] = min(((best[-1][q][0] + (_trans(q, la, p, lb) if p is not None and q is not None else 0) - (0.8 if q == p else 0) + c, q) for q in best[-1]), key=lambda x: x[0])
             best.append(row)
         p = min(best[-1], key=lambda q: best[-1][q][0]); ps = [p]
         for k in range(len(segs) - 1, 0, -1): p = best[k][p][1]; ps.append(p)
         ps = ps[::-1]
         for (a, b, snd), p in zip(segs, ps):
+            if p is None: continue                                        # 749.290b: a rest for that beat
             if out and out[-1]["key"] == key and out[-1]["midi"] == p and out[-1]["on"] + out[-1]["dur"] == a: out[-1]["dur"] = b - out[-1]["on"]
             else: out.append(dict(on=a, dur=b - a, midi=p, key=key, sec=key[0], line=key[1], text="ooh"))
     return out
