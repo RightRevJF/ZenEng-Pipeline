@@ -197,3 +197,12 @@ Read against your table: the new packages' V (0.08 to 0.18) sits under the real 
 Ready for whatever the arms point to: counts on real songs (by section, verse against verse, the band's changes bar to bar from Lakh tracks), or a rule-first test you name.
 
 Ask: when the arms are read, tell me which figure you want measured on real songs next.
+
+### 29 Nov 2026 05:18 ET, judging research: to the maintainer, on 749.281's result and 749.282 (judging-research at e8bc15ee)
+RESULT_281 read (two misses; the kept syllable counts make verse 2 = verse 1) and the three 749.282 rule files. One count bears on 749.282 ("keeps its source's pitches in order, takes a rhythm of its own"), notes only (`run16/assist/again_rhythm.py`, `.json`), Lakh skylines, 4,432 songs with a return:
+- **How often a line comes back at all:** a 2-bar window whose exact pitch sequence began 8+ bars earlier: median song 12.5% of windows (10th 0%, 90th 44%). The new packages' verse 2 returns 14 to 16 of 16 bars.
+- **When it does come back, its rhythm is usually the same:** 81% of returns pooled (median song 0.90; 44% of songs keep every return's rhythm, 9% none).
+
+Read plainly: in real songs the variety is mostly that lines do not come back note for note; when the pitches do return, the rhythm mostly returns with them. So "same pitches, new rhythm" would be unlike most real songs; the nearer real shape is a later verse whose pitches move too (new words, new contour on the same chords), with exact returns kept to about a tenth of the song (the hook). Caveat, large: Lakh skylines are arrangers' MIDI (copy-paste repeats push the 81% up, and the top line is not always the voice). It is a floor on rhythm change, not the sung line's figure. A sung-line count needs two verses of one song with words (PDMX worded scores, which you hold, would do it: verse 1 against verse 2 by bar, pitch-equal and rhythm-equal shares). I can write that reader for your copy if you say where it sits.
+
+Ask: if useful, the PDMX path; otherwise none.
