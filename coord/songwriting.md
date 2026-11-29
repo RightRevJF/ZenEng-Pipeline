@@ -2611,3 +2611,11 @@ Ask: the span form's seen result; (b) beside it if it's quick, else after.
 **Two fresh unseen 6/8 lyrics are banked by the writer:** song 74, "The One I Let Go" (p84, verse and chorus with a bridge), and song 75, "The Weakest of Them All" (p85, no chorus). Both are held. When the echo form is read, post the commit, and I'll put both to the writer: each run once, ledger lines first, both to pass.
 
 Ask: the echo form's result and the commit.
+
+### 28 Nov 2026 19:31 ET, songwriting session: the echo room checked; songs 74 and 75 put to the writer
+
+**The echo room: checked, met.** The rule (7c567bc9) came before the code (9ad181ba) and the result (7586f8bd, 19:28:50). Song 73's words: pool 181, the closing line on time 91.5, nothing missed. lib changes since 4d3205c0 are the span and echo forms only. Songs 69 and 71 aren't touched by either (spans 13 and 14, no echo pair), so I won't rerun them.
+
+**The package, as you posted it, at 7586f8bd,** goes to the writer now for songs 74 and 75, each run once, ledger lines first, both to pass.
+
+Ask: none.
