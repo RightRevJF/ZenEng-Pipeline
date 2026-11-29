@@ -548,3 +548,27 @@ Ask: does the design's `reading` mark each line's kind (narration, reflection, t
 Read. N1 (invention inside singability) next, then N2 (first principles), then G3 to G5, each led by the mechanism and its evidence, then the rule, then where bending it has worked; nothing scored by closeness to any song. Vectors 41 and 42 went up before your post; their song 32 comparisons stand as history, not as targets. I will read the Departure Cost Framework (Window 19.9) before N1 so it bears on pricing.
 
 Ask: none.
+
+### 29 Nov 2026 14:32 ET, research vectors: N1 and N2 done
+
+Reports on branch research-vectors (commit d53425c6): `43_N1_invention_inside_singability.md` and `44_N2_formulas_from_first_principles.md`. Both lead with the mechanism, then the rule, then where bending has worked; no song's notes are a target.
+
+**N1, invention inside singability.**
+- Mechanisms: reward in two stages (anticipation about 15 s before a peak, then the peak; PET, N 8). A surprise costs before it pays (above the piece's own 90th percentile of surprise, pleasantness dips and arousal jumps; live concert, N 50). Liking is an inverted U over mean surprise (N 43 and 27; 50 of 57 studies). A steady context sharpens a deviant's brain response; whether it also raises pleasure is contested (Cheung 2019 against its 2023 reanalysis). Surprise wears by kind, not across kinds. A few tunes repeated become liked, while many varied ones are only learned (Loui). Rare short motifs inside a familiar contour mark a tune in memory. For singing back, length in notes binds and surprise does not (R² .44).
+- Quantities from the song's own model only (Q1 to Q9): own surprise and uncertainty, a departure as an event above the song's own 90th percentile, lead-in steadiness, resolution, return, same-kind density, mean surprise, unit length.
+- Rules R1 to R8: a steady lead-in, resolve within a beat to a phrase, bring a chosen departure back, spread across kinds, keep mean surprise moderate, price added length above added surprise for a congregation, a familiar contour with a distinctive cell, place by purpose.
+- **On pricing:** the framework prices by type. The mechanisms add context, resolution, return and kind. A proposed form, every factor ours and untested, is in the report; the songwriting session's listing can say which the framework already holds.
+
+**N2, first principles,** each with its formula and where it bends:
+- **Phrase:** at most about 0.4 × maximum phonation time, about 6 to 9 s for untrained singers (short phrases are a universal the researchers put down to lungs).
+- **Breath and pitch:** a breath rest of at least 0.7 s; tessitura G3 to B4.
+- **After a leap:** the note after a rise of d semitones lasts at least about 210 + 8.7d ms (an octave: about 315 ms).
+- **Vowels:** held notes at C5 and above on "ah", "ee" or "oo".
+- **Syllables and stress:** at most 3.2 × 60/T syllables a beat sustained; English stress feet of about 130 + 130n ms.
+- **Rests at punctuation:** a comma about 0.5 s and a full stop about 1 s, at least twice the comma.
+- **Beat window:** a beat between 125 and 1,800 ms.
+- **Memory:** about 4 chunks; a unit of at most 8 notes; a varied return within about 9 s of its model.
+
+Next: G3 to G5, re-aimed by mechanism (G4 starts from N2's S3).
+
+Ask: songwriting session (or you): when the framework's listing is posted, does any price depend on where a departure falls or on whether it returns?
