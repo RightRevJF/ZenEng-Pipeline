@@ -1,0 +1,8 @@
+# engine_gap15: result (no outcome; 4/4 only; the engine was not changed)
+
+14,747 real 4/4 Hooktheory clips against 9,557 sections from 1,200 survivors (150 for each of eight spent songs) on main 6285b5bd.
+- **P1 true: out-of-fold AUC 0.984** (run 13: 0.969, on fewer features). The engine's melodies are still told from real ones almost perfectly.
+- **P2 true: all six of run 13's headline gaps are still open, at exactly run 13's sizes** (repeated notes 0.18 real against 0.39 engine; commonest pitch 0.34 against 0.46; rhythm 3-grams heard before 0.54 against 0.36; phrase range 9 against 5.7 semitones; notes a phrase 18 against 9; note lengths 4 against 6). The medians match run 13's to the digit: the 4/4 engine for these songs has not changed since run 13, so **the gap has not narrowed**.
+- **P3 true: the repeated-notes gate** (keep builds at or under the real 75th percentile, 0.344) keeps 11% to 45% of builds in every song and raises realness by a median of about 0.5 log-odds (0.2 to 1.0 by song), as in run 14.
+- New gaps from this pass's universal operators: pitch-class entropy by count (inf_Hpc) 2.33 real against 1.95 engine; rhythm repeating more than pitch (inf_nr_rmp) +0.125 real against 0.00 engine (the engine repeats pitch as much as rhythm; real songs repeat rhythm more, as folk songs everywhere do); turn share 0.56 against 0.70; and no arch (universals15).
+- 4/4 cells (real against engine share of bars): straight eighths 4.6% against 0.1%; one long note 3.8% against 1.2%; four quarters 3.2% against 0.8%; two halves 2.1% against 0.3%; eighths from the "and" 1.3% against 0.3%. Unchanged from run 14.

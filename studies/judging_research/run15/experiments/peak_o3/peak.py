@@ -40,7 +40,9 @@ class WB:
             elif a is None: q = self.p1(b, x)
             else:
                 n, t = self.t2.get((a, b), (0, 0)); lo = self.p1(b, x); q = lo if n == 0 else (self.c2[(a, b)].get(x, 0) + t * lo) / (n + t)
-            v = math.log2(q); self.cache[key] = v
+            v = math.log2(q)
+            if len(self.cache) > 1500000: self.cache.clear()   # memory only (run 1 was killed for memory); results unchanged
+            self.cache[key] = v
         return v
 
 def score_all(M, s):

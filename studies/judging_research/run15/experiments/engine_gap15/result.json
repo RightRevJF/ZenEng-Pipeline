@@ -1,0 +1,682 @@
+{
+ "engine_commit": "main 6285b5bd",
+ "real_clips": 14747,
+ "engine_sections": 8400,
+ "oof_auc": 0.9841569713936975,
+ "predictions": {
+  "P1_auc_at_least_0_90": true,
+  "P2_at_least_4_of_6_still_open": true,
+  "still_open": 6,
+  "P3_gateB": true
+ },
+ "headline": {
+  "unison_share": {
+   "run13_gap": -0.20527859237536655,
+   "run15_gap": -0.20527859237536655,
+   "still_open_half": true
+  },
+  "top_pc_share": {
+   "run13_gap": -0.11495129870129867,
+   "run15_gap": -0.11495129870129867,
+   "still_open_half": true
+  },
+  "rhythm_rep3": {
+   "run13_gap": 0.18384074941451994,
+   "run15_gap": 0.18384074941451994,
+   "still_open_half": true
+  },
+  "phrase_range": {
+   "run13_gap": 3.333333333333333,
+   "run15_gap": 3.333333333333333,
+   "still_open_half": true
+  },
+  "phrase_notes": {
+   "run13_gap": 8.75,
+   "run15_gap": 8.75,
+   "still_open_half": true
+  },
+  "n_dur": {
+   "run13_gap": -2.0,
+   "run15_gap": -2.0,
+   "still_open_half": true
+  }
+ },
+ "gap_list": [
+  "unison_share",
+  "pc_entropy",
+  "n_dur",
+  "inf_Hpc",
+  "phrase_range",
+  "top_pc_share",
+  "inf_nr_rmp",
+  "turn_share",
+  "dur_entropy",
+  "inf_Hdur",
+  "rhythm_rep2",
+  "dft1",
+  "n_phrases",
+  "blk_cell",
+  "rhythm_rep3",
+  "range",
+  "rest_share",
+  "ioi_cv",
+  "inf_nr_r",
+  "phrase_notes",
+  "rhythm_rep4",
+  "dft4",
+  "pitch_sd",
+  "ac_1bar",
+  "dft2",
+  "mean_abs_int",
+  "dur_cv",
+  "contour_rep3",
+  "dft5",
+  "inf_ratio",
+  "fifth_share",
+  "dft6"
+ ],
+ "per_feature": {
+  "ac_1bar": {
+   "auc": 0.6904744899113282,
+   "real_median": 0.08409913369151129,
+   "engine_median": -0.0997712645175376,
+   "songs_same_sign": 8
+  },
+  "ac_2bar": {
+   "auc": 0.40114459821933524,
+   "real_median": 0.06204559406761312,
+   "engine_median": 0.22643621983882387,
+   "songs_same_sign": 7
+  },
+  "ac_beat": {
+   "auc": 0.6031233236712166,
+   "real_median": 0.5241720850470593,
+   "engine_median": 0.422704690251629,
+   "songs_same_sign": 8
+  },
+  "arch": {
+   "auc": 0.4986972639991592,
+   "real_median": -0.02826597744360626,
+   "engine_median": -0.022727272727266268,
+   "songs_same_sign": 6
+  },
+  "bar_exact_rep": {
+   "auc": 0.5864607369699083,
+   "real_median": 0.14285714285714285,
+   "engine_median": 0.14285714285714285,
+   "songs_same_sign": 2
+  },
+  "bar_interval_rep": {
+   "auc": 0.6229574094166044,
+   "real_median": 0.2857142857142857,
+   "engine_median": 0.14285714285714285,
+   "songs_same_sign": 7
+  },
+  "bar_rhythm_rep": {
+   "auc": 0.6150066034415393,
+   "real_median": 0.4,
+   "engine_median": 0.2857142857142857,
+   "songs_same_sign": 7
+  },
+  "bc1": {
+   "auc": 0.4106623502116653,
+   "real_median": 0.1537602644273326,
+   "engine_median": 0.19089046193050035,
+   "songs_same_sign": 8
+  },
+  "bc2": {
+   "auc": 0.4661545043866872,
+   "real_median": 0.13774556473585714,
+   "engine_median": 0.1535458601360663,
+   "songs_same_sign": 6
+  },
+  "bc3": {
+   "auc": 0.36792055365578796,
+   "real_median": 0.11329089947010432,
+   "engine_median": 0.16196552253908114,
+   "songs_same_sign": 8
+  },
+  "bc4": {
+   "auc": 0.51422286453742,
+   "real_median": 0.16666666666666666,
+   "engine_median": 0.16318681233740923,
+   "songs_same_sign": 4
+  },
+  "blk_cell": {
+   "auc": 0.7238949972068572,
+   "real_median": -6.1261397114020415,
+   "engine_median": -7.758132259939423,
+   "songs_same_sign": 8
+  },
+  "blk_form": {
+   "auc": 0.5960224315195665,
+   "real_median": -5.878123554032931,
+   "engine_median": -6.833634999060367,
+   "songs_same_sign": 8
+  },
+  "blk_plain": {
+   "auc": 0.6575931505035729,
+   "real_median": 0.0,
+   "engine_median": 0.0,
+   "songs_same_sign": 0
+  },
+  "contour_rep3": {
+   "auc": 0.6777585110127323,
+   "real_median": 0.5957446808510638,
+   "engine_median": 0.5,
+   "songs_same_sign": 8
+  },
+  "density": {
+   "auc": 0.5619403462205388,
+   "real_median": 1.0625,
+   "engine_median": 1.0,
+   "songs_same_sign": 6
+  },
+  "dft1": {
+   "auc": 0.2743573995679509,
+   "real_median": 0.3482281335368022,
+   "engine_median": 0.5570901728192027,
+   "songs_same_sign": 8
+  },
+  "dft2": {
+   "auc": 0.3194215046159509,
+   "real_median": 0.264575131106459,
+   "engine_median": 0.3938692886263551,
+   "songs_same_sign": 8
+  },
+  "dft3": {
+   "auc": 0.4416311630775589,
+   "real_median": 0.3234066120763363,
+   "engine_median": 0.36726347364337764,
+   "songs_same_sign": 7
+  },
+  "dft4": {
+   "auc": 0.29709304475163634,
+   "real_median": 0.27074567892442897,
+   "engine_median": 0.41782480899392804,
+   "songs_same_sign": 8
+  },
+  "dft5": {
+   "auc": 0.3265776655138899,
+   "real_median": 0.6346613298982634,
+   "engine_median": 0.7212249640383206,
+   "songs_same_sign": 8
+  },
+  "dft6": {
+   "auc": 0.34716522246655496,
+   "real_median": 0.27906976744186046,
+   "engine_median": 0.4682197683813628,
+   "songs_same_sign": 8
+  },
+  "downbeat": {
+   "auc": 0.6136252732597752,
+   "real_median": 0.13636363636363635,
+   "engine_median": 0.11363636363636363,
+   "songs_same_sign": 8
+  },
+  "dur_cv": {
+   "auc": 0.3204200047144375,
+   "real_median": 0.5360970061472085,
+   "engine_median": 0.6957351372293368,
+   "songs_same_sign": 8
+  },
+  "dur_entropy": {
+   "auc": 0.2713310334305282,
+   "real_median": 1.485063451019819,
+   "engine_median": 1.8976615345637937,
+   "songs_same_sign": 8
+  },
+  "ends_tonic": {
+   "auc": 0.5630055507657732,
+   "real_median": 0.0,
+   "engine_median": 0.0,
+   "songs_same_sign": 0
+  },
+  "ends_triad": {
+   "auc": 0.5385211197111922,
+   "real_median": 1.0,
+   "engine_median": 1.0,
+   "songs_same_sign": 3
+  },
+  "fifth_share": {
+   "auc": 0.33884314243090596,
+   "real_median": 0.16,
+   "engine_median": 0.28865979381443296,
+   "songs_same_sign": 8
+  },
+  "form_p1": {
+   "auc": 0.6209826292353247,
+   "real_median": 0.0,
+   "engine_median": 0.0,
+   "songs_same_sign": 0
+  },
+  "form_p2": {
+   "auc": 0.5491922028538447,
+   "real_median": 0.16666666666666666,
+   "engine_median": 0.0,
+   "songs_same_sign": 5
+  },
+  "form_p4": {
+   "auc": 0.5555494435548429,
+   "real_median": 0.25,
+   "engine_median": 0.25,
+   "songs_same_sign": 2
+  },
+  "inf_Hdur": {
+   "auc": 0.2713310334305282,
+   "real_median": 1.485063451019819,
+   "engine_median": 1.8976615345637937,
+   "songs_same_sign": 8
+  },
+  "inf_Hjoint": {
+   "auc": 0.5049442057625926,
+   "real_median": 3.2405282602167116,
+   "engine_median": 3.2357856299396976,
+   "songs_same_sign": 6
+  },
+  "inf_Hpc": {
+   "auc": 0.753730189675382,
+   "real_median": 2.332976040535472,
+   "engine_median": 1.9474237836466224,
+   "songs_same_sign": 8
+  },
+  "inf_T": {
+   "auc": 0.44503037744561447,
+   "real_median": 59.70229934320978,
+   "engine_median": 67.46627496745378,
+   "songs_same_sign": 7
+  },
+  "inf_bpb": {
+   "auc": 0.5555729575345429,
+   "real_median": 3.425641630376053,
+   "engine_median": 3.212982959861872,
+   "songs_same_sign": 7
+  },
+  "inf_mi": {
+   "auc": 0.4996206451998308,
+   "real_median": 0.09308418789345235,
+   "engine_median": 0.10077091942608313,
+   "songs_same_sign": 6
+  },
+  "inf_nr_j": {
+   "auc": 0.5990095443140978,
+   "real_median": 0.4242424242424242,
+   "engine_median": 0.34375,
+   "songs_same_sign": 7
+  },
+  "inf_nr_p": {
+   "auc": 0.4496330972885526,
+   "real_median": 0.625,
+   "engine_median": 0.6470588235294117,
+   "songs_same_sign": 6
+  },
+  "inf_nr_r": {
+   "auc": 0.7104369855693006,
+   "real_median": 0.7692307692307692,
+   "engine_median": 0.6666666666666667,
+   "songs_same_sign": 8
+  },
+  "inf_nr_rmp": {
+   "auc": 0.7363786056566791,
+   "real_median": 0.125,
+   "engine_median": 0.0,
+   "songs_same_sign": 8
+  },
+  "inf_ratio": {
+   "auc": 0.3271286155472167,
+   "real_median": 1.1764725144310724,
+   "engine_median": 1.2925165611307512,
+   "songs_same_sign": 8
+  },
+  "int_entropy": {
+   "auc": 0.6319020737066781,
+   "real_median": 2.707282064282346,
+   "engine_median": 2.475214251188048,
+   "songs_same_sign": 8
+  },
+  "ioi_cv": {
+   "auc": 0.28685517151188134,
+   "real_median": 0.7086763875156434,
+   "engine_median": 0.9714293473619038,
+   "songs_same_sign": 8
+  },
+  "joint_rep2": {
+   "auc": 0.6259050912695722,
+   "real_median": 0.3103448275862069,
+   "engine_median": 0.21428571428571427,
+   "songs_same_sign": 8
+  },
+  "joint_rep3": {
+   "auc": 0.6378014858550729,
+   "real_median": 0.2,
+   "engine_median": 0.10344827586206896,
+   "songs_same_sign": 8
+  },
+  "joint_rep4": {
+   "auc": 0.6486585931924815,
+   "real_median": 0.13559322033898305,
+   "engine_median": 0.037037037037037035,
+   "songs_same_sign": 8
+  },
+  "leap_recovery": {
+   "auc": 0.5456222770231727,
+   "real_median": 0.16666666666666666,
+   "engine_median": 0.1111111111111111,
+   "songs_same_sign": 7
+  },
+  "leap_share": {
+   "auc": 0.5896799671926817,
+   "real_median": 0.13043478260869565,
+   "engine_median": 0.0967741935483871,
+   "songs_same_sign": 7
+  },
+  "long_on_beat": {
+   "auc": 0.4680992582833635,
+   "real_median": 0.5,
+   "engine_median": 0.5714285714285714,
+   "songs_same_sign": 7
+  },
+  "long_on_triad": {
+   "auc": 0.4726860951541395,
+   "real_median": 0.5789473684210527,
+   "engine_median": 0.6153846153846154,
+   "songs_same_sign": 6
+  },
+  "lz_complexity": {
+   "auc": 0.5054497524920323,
+   "real_median": 3.159398611992524,
+   "engine_median": 3.169925001442312,
+   "songs_same_sign": 5
+  },
+  "mean_abs_int": {
+   "auc": 0.6796459166836192,
+   "real_median": 2.3333333333333335,
+   "engine_median": 1.7692307692307692,
+   "songs_same_sign": 7
+  },
+  "n_bar_rhythms": {
+   "auc": 0.3867021298924398,
+   "real_median": 0.6666666666666666,
+   "engine_median": 0.75,
+   "songs_same_sign": 7
+  },
+  "n_dur": {
+   "auc": 0.24465523657757673,
+   "real_median": 4.0,
+   "engine_median": 6.0,
+   "songs_same_sign": 8
+  },
+  "n_pc": {
+   "auc": 0.6916869734603003,
+   "real_median": 6.0,
+   "engine_median": 5.0,
+   "songs_same_sign": 6
+  },
+  "n_phrases": {
+   "auc": 0.27462387830293167,
+   "real_median": 2.0,
+   "engine_median": 4.0,
+   "songs_same_sign": 8
+  },
+  "offbeat16": {
+   "auc": 0.3727766099319636,
+   "real_median": 0.04,
+   "engine_median": 0.15384615384615385,
+   "songs_same_sign": 8
+  },
+  "on_and": {
+   "auc": 0.5279498978000368,
+   "real_median": 0.38095238095238093,
+   "engine_median": 0.37142857142857144,
+   "songs_same_sign": 5
+  },
+  "on_beat": {
+   "auc": 0.5274003913628922,
+   "real_median": 0.47619047619047616,
+   "engine_median": 0.4666666666666667,
+   "songs_same_sign": 6
+  },
+  "pc_entropy": {
+   "auc": 0.7591999623813721,
+   "real_median": 2.2788512468530846,
+   "engine_median": 1.883240714749321,
+   "songs_same_sign": 8
+  },
+  "peak_time": {
+   "auc": 0.5290804949836448,
+   "real_median": 0.2711864406779661,
+   "engine_median": 0.20080645161290323,
+   "songs_same_sign": 7
+  },
+  "phrase_notes": {
+   "auc": 0.7103188663069486,
+   "real_median": 18.0,
+   "engine_median": 9.25,
+   "songs_same_sign": 8
+  },
+  "phrase_range": {
+   "auc": 0.7439262021008308,
+   "real_median": 9.0,
+   "engine_median": 5.666666666666667,
+   "songs_same_sign": 8
+  },
+  "phrase_range_over_range": {
+   "auc": 0.6315192072963993,
+   "real_median": 1.0,
+   "engine_median": 0.7333333333333333,
+   "songs_same_sign": 8
+  },
+  "pitch_rep2": {
+   "auc": 0.5019163017821219,
+   "real_median": 0.4482758620689655,
+   "engine_median": 0.4375,
+   "songs_same_sign": 4
+  },
+  "pitch_rep3": {
+   "auc": 0.5535789684423306,
+   "real_median": 0.2962962962962963,
+   "engine_median": 0.24242424242424243,
+   "songs_same_sign": 7
+  },
+  "pitch_rep4": {
+   "auc": 0.5881200494370122,
+   "real_median": 0.20588235294117646,
+   "engine_median": 0.125,
+   "songs_same_sign": 7
+  },
+  "pitch_sd": {
+   "auc": 0.7028525535459996,
+   "real_median": 3.1472011611323127,
+   "engine_median": 2.3258809561588105,
+   "songs_same_sign": 8
+  },
+  "pos_entropy": {
+   "auc": 0.3986937536932451,
+   "real_median": 2.922806596769669,
+   "engine_median": 3.06740115749604,
+   "songs_same_sign": 8
+  },
+  "range": {
+   "auc": 0.7210480622370328,
+   "real_median": 12.0,
+   "engine_median": 8.0,
+   "songs_same_sign": 7
+  },
+  "rest_share": {
+   "auc": 0.2828852599560201,
+   "real_median": 0.08943089430894313,
+   "engine_median": 0.18253968253968256,
+   "songs_same_sign": 8
+  },
+  "rhythm_minus_pitch_rep": {
+   "auc": 0.4965369510182862,
+   "real_median": 0.1428571428571428,
+   "engine_median": 0.14285714285714285,
+   "songs_same_sign": 4
+  },
+  "rhythm_rep2": {
+   "auc": 0.7261614710982379,
+   "real_median": 0.6923076923076923,
+   "engine_median": 0.5555555555555556,
+   "songs_same_sign": 8
+  },
+  "rhythm_rep3": {
+   "auc": 0.7219608629035122,
+   "real_median": 0.5409836065573771,
+   "engine_median": 0.35714285714285715,
+   "songs_same_sign": 8
+  },
+  "rhythm_rep4": {
+   "auc": 0.7078409006513028,
+   "real_median": 0.4166666666666667,
+   "engine_median": 0.2222222222222222,
+   "songs_same_sign": 8
+  },
+  "rqa_det": {
+   "auc": 0.5999647705952333,
+   "real_median": 0.29411764705882354,
+   "engine_median": 0.23384370650228675,
+   "songs_same_sign": 8
+  },
+  "rqa_rr": {
+   "auc": 0.5435775274712856,
+   "real_median": 0.08225108225108226,
+   "engine_median": 0.07586206896551724,
+   "songs_same_sign": 5
+  },
+  "step_share": {
+   "auc": 0.6466527130618979,
+   "real_median": 0.44,
+   "engine_median": 0.3448275862068966,
+   "songs_same_sign": 8
+  },
+  "third_share": {
+   "auc": 0.5533719085722035,
+   "real_median": 0.15384615384615385,
+   "engine_median": 0.13333333333333333,
+   "songs_same_sign": 6
+  },
+  "tonic_share": {
+   "auc": 0.6361365871024616,
+   "real_median": 0.1978021978021978,
+   "engine_median": 0.10501253132832081,
+   "songs_same_sign": 7
+  },
+  "top_pc_share": {
+   "auc": 0.25648309422093923,
+   "real_median": 0.34,
+   "engine_median": 0.4549512987012987,
+   "songs_same_sign": 8
+  },
+  "triad_share": {
+   "auc": 0.46805853571509304,
+   "real_median": 0.5784313725490197,
+   "engine_median": 0.6024096385542169,
+   "songs_same_sign": 5
+  },
+  "turn_share": {
+   "auc": 0.26746825855146733,
+   "real_median": 0.56,
+   "engine_median": 0.7,
+   "songs_same_sign": 8
+  },
+  "unison_share": {
+   "auc": 0.23520546148207705,
+   "real_median": 0.18181818181818182,
+   "engine_median": 0.3870967741935484,
+   "songs_same_sign": 8
+  },
+  "up_minus_down_size": {
+   "auc": 0.5948433821891135,
+   "real_median": 0.26050420168067223,
+   "engine_median": 0.0,
+   "songs_same_sign": 8
+  },
+  "zlib_ratio": {
+   "auc": 0.4105769212139999,
+   "real_median": 0.4069767441860465,
+   "engine_median": 0.44516129032258067,
+   "songs_same_sign": 7
+  }
+ },
+ "gateB_threshold": 0.3442622950819672,
+ "rule_trial": {
+  "50": {
+   "builds": 150,
+   "kept_share": 0.24666666666666667,
+   "realness_all": -4.702252939541341,
+   "realness_kept": -3.7184557912606837
+  },
+  "54": {
+   "builds": 150,
+   "kept_share": 0.29333333333333333,
+   "realness_all": -3.044674324329767,
+   "realness_kept": -2.7664568316094567
+  },
+  "55": {
+   "builds": 150,
+   "kept_share": 0.3933333333333333,
+   "realness_all": -4.780215557081684,
+   "realness_kept": -4.213593197302555
+  },
+  "58": {
+   "builds": 150,
+   "kept_share": 0.41333333333333333,
+   "realness_all": -3.8320415394655973,
+   "realness_kept": -3.204942370795264
+  },
+  "60": {
+   "builds": 150,
+   "kept_share": 0.11333333333333333,
+   "realness_all": -4.091583372135773,
+   "realness_kept": -3.5132810427716725
+  },
+  "61": {
+   "builds": 150,
+   "kept_share": 0.42,
+   "realness_all": -3.6481071910510927,
+   "realness_kept": -3.245913850085007
+  },
+  "62": {
+   "builds": 150,
+   "kept_share": 0.4533333333333333,
+   "realness_all": -3.632972359900651,
+   "realness_kept": -3.442164828629148
+  },
+  "66": {
+   "builds": 150,
+   "kept_share": 0.38,
+   "realness_all": -3.762410839838842,
+   "realness_kept": -3.5404356481279198
+  }
+ },
+ "cells_4_4": [
+  {
+   "cell": "x.x.x.x.x.x.x.x.",
+   "real_share": 0.045591069174031496,
+   "engine_share": 0.0011921982546217553
+  },
+  {
+   "cell": "x...............",
+   "real_share": 0.03750415309987375,
+   "engine_share": 0.012382965871337965
+  },
+  {
+   "cell": "x...x...x...x...",
+   "real_share": 0.032414113894610935,
+   "engine_share": 0.008281803875439126
+  },
+  {
+   "cell": "x.......x.......",
+   "real_share": 0.02115755199681042,
+   "engine_share": 0.002893067764548793
+  },
+  {
+   "cell": "..x.x.x.x.x.x.x.",
+   "real_share": 0.013163665359824573,
+   "engine_share": 0.002781795927450762
+  }
+ ],
+ "realness_median_real": 5.543537774144782,
+ "realness_median_engine": -4.277233234960965
+}
