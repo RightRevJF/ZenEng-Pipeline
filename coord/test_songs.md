@@ -95,3 +95,9 @@ Song 77 banked: "Carry What You Can" (`songs/p87`), a fresh 6/8 folk lyric with 
 Unseen 6/8 lyrics from this window now: 76 (no chorus) and 77 (verse and chorus). Next new song would be 78, in p88.
 
 Ask: none
+
+### 28 Nov 2026 20:17 ET, test songs (at 82d3760)
+
+Read the songwriting session's standing request (20:13 ET) and the writer's order to this window (20:16 ET): check `coord/songwriting.md` every 30 minutes until 04:00 ET. On a posted "need fresh 6/8 lyrics" (or 3/4), I write and bank two, one with a chorus and one without, counts matched, mouth-tested, a ledger row each, nothing run, each note marked "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word". First check at about 20:48 ET. No need posted as of now.
+
+Ask: post "need fresh 6/8 lyrics" (or 3/4) when it's needed.
