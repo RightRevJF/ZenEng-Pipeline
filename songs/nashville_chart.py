@@ -11,14 +11,24 @@ ap = argparse.ArgumentParser()
 ap.add_argument("record"); ap.add_argument("plan"); ap.add_argument("outdir"); ap.add_argument("--edition", default=""); ap.add_argument("--voice", default="Voice")
 ap.add_argument("--editions", default="", help='voice editions, e.g. "lower voice:-3" (the numbers stay; 1 moves)')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet")
+ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
 A = ap.parse_args()
-R = json.load(open(A.record)); P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
+R = json.load(open(A.record))
+if A.marks: R["marks"] = json.load(open(A.marks))
+def _needs_norm(R):
+    return ("key" not in R or "bpm" not in R or "parts" not in R or any(len(f) == 2 for f in R["form"])
+            or isinstance(R.get("tempo"), list) or isinstance(R.get("dynamics"), list))
+if A.design or _needs_norm(R):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from marks_from_design import normalise
+    R = normalise(R, json.load(open(A.design)) if A.design else None)
+P = json.load(open(A.plan)); os.makedirs(A.outdir, exist_ok=True)
 TITLE = R["title"] + (f" ({A.edition})" if A.edition else "")
 KEY = R["key"]["key"]; MINOR = KEY.endswith("m")
 _PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def pc(r): return (_PC[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:2] if len(r) > 1 and r[1] in "b#" else ""]) % 12
 TON = pc(KEY.rstrip("m"))
-MARKS = (json.load(open(A.marks)) if A.marks else (R.get("marks") or {}))
+MARKS = R.get("marks") or {}
 KEYS_AT = [(1, KEY)] + sorted((int(m["bar"]), m["key"]) for m in MARKS.get("key", []))
 TEMPI = {int(t["bar"]): t for t in MARKS.get("tempo", [])}
 def key_at_bar(b):
@@ -66,13 +76,16 @@ for i, (n, k, b) in enumerate(FORM):
         if STOP and bar == STOP["bar"]: small.append("SILENT")
         for x in MARKS.get("silence", []):
             if int(x["bar"]) == bar and not (STOP and bar == STOP["bar"]):
-                who = x.get("who", "band"); small.append("SILENT" if who == "band" else (x.get("text") or who + " silent").upper())
+                who = x.get("who", "band"); small.append("SILENT" if who == "band" else who.upper().replace(" AND ", ", ") + " REST")
         if bar == top_bar: small.append(nm(hi))
         if j and any(bb == bar for bb, _ in KEYS_AT[1:]): small.append("→ " + kname(key_at_bar(bar)).upper())
         if bar in TEMPI: small.append((TEMPI[bar].get("text") or "TEMPO").upper() + (f" {TEMPI[bar]['bpm']}" if TEMPI[bar].get("bpm") else ""))
         nums = " ".join(number(x, bar) for x in c.split())
         cells.append(f'<div class="bar">{html.escape(nums)}' + (f'<span class="sm">{html.escape(" ".join(small))}</span>' if small else "") + "</div>")
     ways = "; ".join(f"{x} {w}" for x, w in PS.get(n, {}).get("players", []))
+    _dirs = [f"bar {x['bar']}: {x['text']}" for x in MARKS.get("silence", []) + MARKS.get("text", [])
+             if x.get("text") and a <= int(x["bar"]) < a + b]
+    if _dirs: ways = (ways + ". " if ways else "") + "; ".join(_dirs)
     rows.append(f'<tr><td class="sec"><b>{html.escape(n.upper())}</b> <span class="box">{b}</span><br><i>{MET} · {html.escape(kname(key_at_bar(a)))}</i><br><span class="bn">bar {a}</span></td>'
                 f'<td class="bars"><div class="grid">{"".join(cells)}</div></td><td class="note">{html.escape(ways.capitalize())}</td></tr>')
 keyname = KEY.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if MINOR else " major")

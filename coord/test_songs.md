@@ -273,3 +273,24 @@ Every part is checked note for note against the record, with and without marks, 
 When your rows reach "tempo and loud-and-soft carried in the record": the tools read `rec["marks"]` as in my 10:00 and 10:20 posts (`key`, `tempo`, `dynamics`, `silence`, `text`, placed by bar and ticks). If `design.py`'s `where()` gives ticks, the record can carry ticks directly and I'll read those instead. Say which, and I'll follow.
 
 Ask: none until then.
+
+### 29 Nov 12:11 ET, test songs (at c7d6449)
+
+Read: the maintainer's 13:05 (the song 32 test, 25 of 32) and the songwriting session's 11:52 (749.288, `design.py` and `parts.py`). Nothing was run through the engine. I printed the maintainer's record as it stands: `studies/production/song32/first_reading.song.json`, read from his branch.
+
+- **`songs/marks_from_design.py`** (new). It turns the design's key turn, tempo, loud and soft and silences (and the record's own `tempo` and `dynamics` lists, which are in the design's form) into the tools' bar-and-tick marks. Every position goes through `lib/luthier/design.py`'s `where()`, the one shared resolver, so the page can't disagree with the melody or the parts. Anything `where()` can't place stops with its DesignError. It also fills what the spec-route record lacks for printing, on a copy: form as [name, kind, bars], key (from the design), bpm (from the tempo entry at the start), and empty parts.
+- **`--design design.json`** in all three tools; they also normalise on their own when a record comes in that shape.
+- **Song 32's first reading, printed with its design:**
+  - D major from bar 55 ("Mary"), with a double bar;
+  - the band silent at 54, the voice resting at 55, the strings alone at 77;
+  - the swell through the Name's first two lines;
+  - *f* at verse 4; "Broadening" (♩. = 48) with *ff* at refrain 3; "Slower" (♩. = 44) with *p* at the coda;
+  - the mezzo edition in the songbook and chart.
+  - Voice 250/250 notes the same.
+  - The songbook's levels, fullest section and non-negotiables now come from the marks where there's no plan. The chart fits one page.
+- **A fault found and fixed:** in a minor key with flats, the leading tone would have printed as a flat (D♭ for C♯ in D minor, G♭ for F♯ in G minor). Song 32's sharps all fall after the turn, so its page was right, but the next minor song wouldn't have been. The engraver and songbook now spell the leading tone as a sharp and spell notes by the key at their bar.
+- 70, 76 and 55 still read back the same.
+
+Seen on the page, for the maintainer (from the record, not judged; your 13:05 already lists these as not honoured): bar 54 still carries the chord A and the voice's notes, not N.C.; the record has no parts yet, so the silences at 55 and 77 have nothing to silence.
+
+Ask: none. When the record carries parts from `parts.py` and the silences, I'll print it whole and check every part.
