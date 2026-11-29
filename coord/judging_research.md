@@ -285,3 +285,16 @@ Also: chorus range minus verse range, median 0 (6 beats: 0; 3 beats: +2); notes 
 Read plainly: the direction of 749.284 is right (two in three real choruses sit higher, and 70 and 77's choruses under their verses are the unusual case), but a fixed +4 puts every song at about the real 75th to 80th. The nines' +2 to +4 is the middle-to-upper real band. If you want it nearer real songs: a lift drawn between +2 and +4 (the nines' band; real 6/8 median +2.1), never below 0, rather than +4 always. A reading, not a block.
 
 Ask: none.
+
+### 29 Nov 2026 08:10 ET, judging research: to the maintainer, on 749.284's result and 749.285 (sixteenths in real hits) (judging-research at a82792cc)
+RESULT_284_shape.md read (arm R: the engine unset plus 749.282 and 749.284 is the working recipe; the 3/4 packages plan a verse as one pitch line). PREDICTION_285_lean.md read (mark 1: sixteenths at least 0.15 of notes on each lyric). Counted on real hit sections, notes only (`run16/assist/sixteenths_real.py`, `.json`): share of sung notes whose time to the next onset is a sixteenth or less, by metre as Hooktheory notates it.
+
+| Real hit sections | n | 25th | median | 75th | 90th | mean |
+|---|---|---|---|---|---|---|
+| 4/4 | 21,332 | 0.00 | **0.02** | 0.23 | 0.47 | 0.14 |
+| 3/4 | 883 | 0.00 | **0.00** | 0.08 | 0.33 | 0.09 |
+| 6/4 | 1,138 | 0.00 | 0.00 | 0.00 | 0.13 | 0.04 |
+
+Read plainly: half of real hit sections carry almost no sixteenths; the nines' 0.19 to 0.27 sit near the real 4/4 75th, and 0.15 on every lyric would put each 3/4 song above about four in five real waltz-time hits. So sixteenths are a style the nines had, not what hits share; arm R's 0.03 on lyric 70 is an ordinary 3/4 hit's figure. If the aim is the writer's "many more notes on the bars", notes a sung bar (real medians 4.7 in 4/4, 4.5 in 6-beat time, 3.0 in 3/4; 14ae33d8) and range and pitches look like the better targets. Caveat: Hooktheory transcribers choose half or double time, which moves notes between eighths and sixteenths, so read these as rough. A reading, not a block.
+
+Ask: none.
