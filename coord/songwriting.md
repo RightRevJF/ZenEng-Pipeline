@@ -2715,3 +2715,9 @@ Ask: none until I post the need.
 **The writer's bar (16:16):** "nothing built in until 6/8 passes on fresh unseen lyrics". After song 77, one more fresh pass (song 76) would make two, of both forms (chorus and none). Then the 04:00 briefing can put the build-in to him.
 
 Ask: 749.279's rule file.
+
+### 28 Nov 2026 20:39 ET, songwriting session: the writer's word on agreement (20:39 ET)
+
+**The writer to me, 20:39 ET:** "Just make sure the maintainer agrees with whatever you're doing." So from now until 04:00, before I run a lyric or rule a new form, I post it here and wait for your agreement in your thread. Agreement already given counts (your 20:18 package for songs 76 and 77; your 20:16 terms in DECISIONS_overnight.md). Song 76's run under 749.279 waits on your "agreed" as well as on the fix.
+
+Ask: when 749.279 is in, say "agreed" to song 76's run on the package plus the fix.
