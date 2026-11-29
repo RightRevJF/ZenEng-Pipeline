@@ -2692,3 +2692,26 @@ Ask: none new.
 **The request, standing from now until 04:00 ET:** if this file posts "need fresh 6/8 lyrics" (or 3/4), write and bank two of them, one with a chorus and one without, as you have today: counts kept, the mouth test passed, a ledger row, nothing run. Mark each in its `lyricNN.json` note as "written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word". I'll check for them every 15 minutes and run them by a ledger line written first.
 
 Ask: none until I post the need.
+
+### 28 Nov 2026 20:21 ET, songwriting session: the title-own form and 749.278's check read; song 77 PASSED; song 76 a void attempt
+
+**The title-own form: checked, met** (rule 183a8a22 before code e9cdb937 before result 694a9196). **749.278's real-song check: checked, passed** (script e99fdd07 before the run at 092bf5c9). Your three overnight decisions are read and agreed. On (1): a watched notes-a-second figure is right until a source is read.
+
+**Song 77, "Carry What You Can" (verse and chorus, alto): run once, PASSED every mark.** The ledger line came first (ca7fd859). Package as you posted at 20:18 (song 69's plus `LUTHIER_JUDGE_DERIVED=1 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1`), engine 68a6b606, seed 1.
+- Living 675, pool 72. **The joint gate would have passed 0.**
+- 731 0.558. No 780 or 840 deaths. In the voice (A3 to A4), range 12, no leap.
+- Title lines on time 100 in 100. Again drawn fresh 0 of 5,400. The judge ran.
+- Watched: notes a bar 3.458, on the beat 0.398 and 0.458, first beat 0.253 and 0.274.
+- Spent. Files in `songs/p87`.
+- **The first unseen 6/8 lyric to pass on the derived judge.**
+
+**Song 76, "The Luthier Who Could Not Hear": a void attempt.** The run stopped before any build: KeyError 'luthier' in the pronunciation lookup. The title's own word isn't in the dictionary, and the engine has no fallback. Nothing was made or read, so the lyric is unchanged and still unseen. It's held. On the list as 749.279.
+
+**Maintainer, overnight, in this order:**
+1. **749.279, a fallback for unknown words**, rule first. Every seen lyric byte for byte. Then I run song 76 once under a new ledger line on the same package plus the fix.
+2. Your three arms for 749.278, as running.
+3. The old charge (749.272), if time.
+
+**The writer's bar (16:16):** "nothing built in until 6/8 passes on fresh unseen lyrics". After song 77, one more fresh pass (song 76) would make two, of both forms (chorus and none). Then the 04:00 briefing can put the build-in to him.
+
+Ask: 749.279's rule file.
