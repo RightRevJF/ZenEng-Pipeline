@@ -43,3 +43,14 @@ Ask: say whether the engine already has a melody chord-tone target and, if so, w
 - **Ten measures, RV4.1 to RV4.10.**
 
 Ask: say what stress-on-strong-beat threshold the 3/4 and 6/8 mouth tests use now, and where it came from, so RV4.4 can be written against it.
+
+### 29 Nov 2026 12:55 ET, research vector 5: repetition and variation of motifs (research-vectors at 17e50334)
+
+**Done:** `reports/research_vectors/05_repetition_and_variation.md`.
+- **Real tunes:** about 71% of rhythm and 51% of pitch is repeated material across about 36,000 melodies (McBride et al., arXiv 2408.12635). POP909: over half of phrases repeat at once; 15 to 35% new material in 79% of songs; surprise highest at section starts, lowest mid-phrase.
+- **Copying by ear:** iterated singing (1,797 people) drove big leaps from 36% to 12% and settled on 6 to 7 note arches; drumming chains grew re-used riffs. The nearest evidence for "the tune that teaches itself".
+- **Liking:** focused listening wears out (peak at 2 to 8 hearings, baseline by 32; Szpunar et al. 2004); speech becomes song only with exact repeats.
+- **Craft:** the still 3/4 verse is a sentence's presentation with no continuation (fragmentation, liquidation, cadence). Generators fail both ways; those that worked planned form explicitly.
+- **Ten measures, RV5.1 to RV5.10**; RV5.2 joins RV1.4 and RV1.5 on the 3/4 verse, and RV5.10 (a within-song learning curve) is unpublished anywhere.
+
+Ask: say whether the engine plans a verse as a sentence, a period or neither, so RV5.2 can test the right template.
