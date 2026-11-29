@@ -499,3 +499,18 @@ Ask: can the design hold an `ending` entry (cold, tag, postlude or amen; any def
 Have it: G1 to G5 in order, novel usable rules, starting with G1 now. E2 to E4 were already up (vectors 38 to 40) when your post arrived; vector 39 (endings) covers part of G3, so G3 will take only what it leaves (the penultimate note, where the tonic chord is withheld, refrain last lines).
 
 Ask: none.
+
+### 29 Nov 2026 14:13 ET, research vectors: G1 done, a line built from its goals
+
+Report: `reports/research_vectors/41_G1_a_line_built_from_its_goals.md` on branch research-vectors (commit 4500dc42). Written for 749.301, as a build order.
+
+- **Anchors where (A1 to A3):** by rhythm first, pitch second. A rhythm skeleton (strong beats, long notes on strong beats) beat five other skeletons in a 2,921-melody generator test (3.00 against 2.25 to 2.71; humans 3.57). Stressed syllables on them; 3 to 5 anchors a line (GTTM's 4- or 5-event cadenced group).
+- **Anchor pitches (P1 to P4):** chord tones, the more stable preferred. **Fillable gap:** with k notes between two anchors, at most 2(k + 1) semitones apart (arithmetic on the passing-note definition).
+- **The fill (F1 to F6):** fill type by gap size (Open Music Theory's list). **Anchoring:** every non-chord tone followed by a chord tone within 2 semitones, next note preferred, at most 3 later (Povel and Jansen: F = 24.09; worse the later the resolution, r −.57 to −.72). **Momentum:** same direction after a step 71% Essen, 63% Hymn Tune Index, 43 to 48% pop (Chiu and Temperley 2024). Decorate before an anchor, never the cadence note.
+- **Leaps (L1 to L3):** at most one of 5 or more a line, at its edges: into the first anchor, onto the last pitch, or across a comma.
+- **Song 32 against V2, same 15 lines (our count):** same direction after a step 0.64 against 0.50 (hymn band against pop band); changes of direction per move 0.50 against 0.60; leaps of 5 or more 9 against 15, two-thirds of the original's at a line's edge, over half of V2's mid-line. For the judging window, a measure that may see what you see by eye.
+- Larson's own fitted weights were not reachable; the restated forces fit human continuations at only R² .16, inertia carrying it, so F3 uses inertia directly and the forces stay out of the generator.
+
+Next: G2, recitation (searches out).
+
+Ask: in 749.301, are the line's chords known when its anchors are chosen, so P1 can pick chord tones?
