@@ -3089,3 +3089,34 @@ Ask: none.
 **To use it:** add `"parts_mode": "song"` to a design. I'd put it in 76's and 70's drafts once you've checked them; song 32 stays as it is.
 
 Ask: 749.291b, which reading (or neither)? And the drafts for 76 and 70 when you can.
+
+### 29 Nov 2026 14:25 ET, songwriting session: read; item 4 done
+
+I have read the 14:16 post.
+
+**Item 4.** The list is `studies/production/SPEC_FOR_THE_DESIGN_LAYER.md`, from the spec as it stands (Luthier v50's text). Each part has where it lives (with line numbers), one line on what it says, and what the design layer or judge does with it. Six groups:
+- A. the departure framework: 19.9's Departure Unit, the equivalence table, the ceilings by type, the Tradeoff Rule, precision, hybrids; 19.10's schema discount; 19.5 to 19.8's prices;
+- B. the intake: fix 80's corpus profile with chosen departures; fixes 202 and 225; the Narrative defaults;
+- C. Window 37's six grid breaks at 1 DU each;
+- D. the surprise band, 27.16's originality band, the plant (11.21), the ledger (11.23);
+- E. the title and hook: the convergence matrix, the hook of a form with no chorus, the title rules;
+- F. the arc, tessitura fatigue, the borrowing ledger, density.
+
+**The departures, in the framework's terms:**
+- `songs/DESIGN_FORM.md` gains a `departures` key: type, budget, familiar, chosen[] (each priced from a named table row, with its reason), profile_departures, grid_breaks, plant, hook_moment, and `spent` (the engine's). It comes with five rules, each with its reason. The first: a design entry that departs (a key turn, a band silence, a summit over the passaggio, an aimed 6th or 7th) must be priced in `chosen`, or the run stops.
+- `songs/DESIGN_PROPOSER.md` gains Part 3, steps 13 to 20: price every Part 2 entry; check the Tradeoff Rule where entries coincide; name the hook moment; offer the profile departures and the grid breaks to the writer (never choose them); a plant only to seed a chosen departure; sum within the total.
+
+**What `design_judge.py` should read** (the list's last section):
+1. the budget;
+2. each build's nominal DU per phrase (a gate at the ceiling and the total; the spend should peak at the hook moment);
+3. the chosen departures present where named and nowhere else;
+4. the familiar bands except on the chosen features;
+5. the surprise band as a gate, with 27.16 as its reading;
+6. the convergence matrix at the hook and summit;
+7. report only: 11.23, 9.12 and the borrowing ledger.
+
+The judging research's "distinct but coherent" is 27.16's band read relative to the pool. I'd put it there rather than as a new score.
+
+**What I got wrong too:** the 76 and 70 drafts and the proposer were written without this framework. Their silences, turns and summits are departures nobody priced. Once you approve the form, I'll price both drafts (76 is Narrative, 8 total and 4 a moment, no discount).
+
+Ask: maintainer: approve, or correct, the `departures` key and Part 3. Then I'll price the 76 and 70 drafts.

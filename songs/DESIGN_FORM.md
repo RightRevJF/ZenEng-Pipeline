@@ -52,3 +52,55 @@ A job that isn't on the list stops the run until it is added (rule file first).
 - (b) the design may also give a line's notes outright, as song 32 did.
 
 The test "capable of the old engine" reads the same either way: every designed event of song 32 is carried. I'd propose (a) for new songs. For the capability test, it would show whether the engine's search can reach song 32's events without being handed the notes.
+
+## `departures`: the song's departures in the Departure Cost Framework's own terms (proposed 29 Nov, at the maintainer's 14:16 item 4)
+
+The engine already defines what a departure is, what it costs and how many a song may spend (Window 19.9; its sources and the full list are in `studies/production/SPEC_FOR_THE_DESIGN_LAYER.md`). This key carries those terms into the design. It invents nothing: each field is a field the spec already has, and each price is a row of the spec's tables.
+
+**Why it is built this way.** Listeners have one prediction system, not one for each of harmony, melody and rhythm (19.9, the reason for the Departure Unit). A departure registers only when the listener can tell it from what was expected. So it must stand on a familiar frame (fix 80, Window 64's moderate departure), and it must not be masked by another one at the same moment (the Tradeoff Rule). A song that spends nothing delivers no payload; a song that spends everywhere has no frame left (the 1/f boundary). The design names where the spending goes, because where the song means something is the writer's to say, not the search's.
+
+```json
+"departures": {
+  "type": {"primary": "Narrative", "secondary": null, "architecture": null},
+  "budget": {"total": 8, "per_moment": 4, "schema_discount": null,
+             "source": "Window 19.9 s3; 19.10 (no discount for Narrative)"},
+  "familiar": {"profile": "fix 80 corpus profile", "class": "<the type-to-corpus map's row>",
+               "bands": "middle half (25th to 75th) on every feature not chosen below"},
+  "chosen": [
+    {"id": "D1", "dimension": "arrangement", "what": "the band stops under the anchor word",
+     "at": {"section": "...", "line": 3, "word": "..."},
+     "price": 2, "row": "19.8: breaking the type's dynamic arc at a structural moment, 1 to 2",
+     "discount": 0, "entries": ["silences[0]"],
+     "why": "the world stops for the singer here; the voice alone makes the listener hear it"}
+  ],
+  "profile_departures": [
+    {"feature": "range", "end": "high", "target": "75th to 95th", "why": "..."}
+  ],
+  "grid_breaks": [
+    {"menu": "a 1-bar extension on a chorus (9 bars)", "at": {"section": "..."}, "price": 1,
+     "row": "Window 37", "why": "..."}
+  ],
+  "plant": {"kind": "none | colour | motif | offer", "seed": {...}, "pays": {...}, "row": "11.21"},
+  "hook_moment": {"at": {...}, "target": "at or near per_moment", "row": "19.9 s4 practical test"},
+  "spent": {"total": 0, "by_moment": [], "left": 8}
+}
+```
+
+| Field | What it is (in the framework's terms) | The engine must |
+|---|---|---|
+| `type` | the song type of Table A, and for a hybrid its secondary and architecture (additive, compression, transfer; 19.9 s5, Module 25) | take the budget from it; a hybrid takes the lower per-moment ceiling (the three accounting rules, v43 fix 5.7) |
+| `budget` | the total and the per-moment ceiling of 19.9 s3, and the schema discount of 19.10 if the type has one | refuse a design whose `chosen` and `grid_breaks` sum over `total` |
+| `familiar` | the frame the departures stand on: fix 80's corpus profile, the middle half of each melodic feature | keep every build inside the bands on every feature not named in `profile_departures` |
+| `chosen[]` | each deliberate departure: `dimension` (harmonic, melodic, rhythmic, arrangement, structural), `what`, `at` (a position as elsewhere in this form), `price` (DU, from a named `row` of the spec's tables), `discount` (19.10, 0 or 1), `entries` (which other design entries carry it: a key turn, a silence, a summit, an aimed degree), `why` (what it means there) | write it at `at` and nowhere else; price every other moment of the build and keep it within the ceiling |
+| `profile_departures[]` | fix 80's two or three features pushed outside the band, with the end and the target percentiles | score the build for landing in the target, not the middle |
+| `grid_breaks[]` | items from Window 37's menu, 1 structural DU each | lay the form out with them; the chart and score mark them |
+| `plant` | 11.21's plant: none, colour, motif or offer, with its seed and its payoff | place the seed quietly where named; the payoff is the chosen departure it prepares |
+| `hook_moment` | where the per-moment spend should peak (the hook, or the turn in a song whose hook is the turn) | report the spend there against the ceiling; the verses spend below it |
+| `spent` | written by the engine, not the writer: the nominal DU per phrase, the total and what is left; registered DU and 11.23's flags beside it, as information | write it into the record and the test report |
+
+**Rules that come with it, each with its reason:**
+1. **A design entry that departs must be priced.** A key turn, a band silence, a summit above the passaggio, an aimed note on the 6th or 7th, a hook off the type's metric default: each costs DU by 19.5 to 19.8, so each must appear in `chosen` with its price. An unpriced departure stops the run, naming the entry. *Reason:* an unpriced departure is spent without being counted, and the ceiling no longer means anything.
+2. **A required degree is not a departure** (v43 fix 5.7): landing the hook where Table A requires costs 0.
+3. **Nominal DU governs** (v52 fix 1.1). Registered DU and the four flags are printed and rank nothing. *Reason:* registered DU can only be lower than nominal, so a ceiling read in it would loosen the budget by up to 2.5 times.
+4. **The writer chooses the departures** (fix 80): the proposer offers them priced and the writer picks two or three. The engine does not add a departure the design does not name. *Reason:* where a song means something is the writer's; the search can only spend at random.
+5. **Nothing is scored by closeness to another song.** The familiar frame is a band of the type's corpus, not one tune. *Reason:* the writer's 14:13 order; and a band is what fix 80 and Window 64 measured, never a nearest neighbour.
