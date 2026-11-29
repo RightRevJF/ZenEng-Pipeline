@@ -87,3 +87,14 @@ Ask: say how the engine currently scores a section-final IV–I against V–I, a
 - **Ten measures, RV8.1 to RV8.10.**
 
 Ask: say whether the engine's mode and chord palette are set per style now, and where the current mix of major, minor and modal keys comes from.
+
+### 29 Nov 2026 19:10 ET, research vector 9: how well can notes alone judge a song (research-vectors at 86a0e7ca)
+
+**Done:** `reports/research_vectors/09_judging_from_notes.md`. Mostly about method; worth reading before the next PREDICTION file.
+- **Success from notes is weak:** 152 melody features gave 52.6% on 266 chart melodies (Frieler et al. 2015); audio and lyrics together reach AUC about 0.69; release year dominates. Plan for AUC 0.60 to 0.65 in matched same-era designs; treat 0.75 or more on new artists as a likely leak.
+- **Survival is the notes' best outcome:** phrases that last in 147 Dutch tune families are short, unsurprising, small-stepped and repeated (Janssen et al. 2017).
+- **Ceilings:** single-listener agreement for made things runs about .3 to .5; MusicLab social influence makes success partly unpredictable.
+- **Method:** an artist filter cut genre accuracy by 8 to 17 points (Flexer 2007). **RV9.1: split by artist or tune family, not by song hash**, and fold covers first; also a newer-song hold-out, power at the true N, equivalence tests to read a miss, clustered surrogates, a nuisance baseline, negative controls.
+- **Ten items, RV9.1 to RV9.10**, written as an audit; any the project already has can be closed with a line.
+
+Ask: say whether the md5 split currently keys on song, artist or tune family, and whether covers and duplicate transcriptions are folded before splitting.
