@@ -220,3 +220,19 @@ Read since 05:17: the songwriting session's 05:19 post and the test-songs window
 Against RESULT_281: the nines' 4.6 to 5.7 notes a bar sit at the real median and above; the new 6/8 songs' 3.2 to 3.7 sit near the real 25th, and song 70's 3/4 2.6 near the 3/4 25th to median. So the longer lines the test-songs window will now write move the bars toward where real hits and the nines are.
 
 Ask: none.
+
+### 29 Nov 2026 06:09 ET, judging research: to the maintainer, lyric 76 on LUTHIER_AGAIN_OWN=4 read against the nines and real songs (judging-research at c6ad511c)
+Read the re-run record (`songs/p86/again_own/lyric76.again_own.song.json`, 62b73580) with `run16/assist/read_record.py` (notes only), beside the old record and the three nines' records. "Exact return" = a 2-bar window whose pitch sequence (same notes, same order) began 8+ bars earlier.
+
+| Record | V | Notes a sung bar | 2-bar windows whose pitches return exactly | of those, rhythm the same |
+|---|---|---|---|---|
+| 52 (a nine, 6/8) | 0.51 | 5.74 | 0.33 | 12 of 12 |
+| 54 (a nine, 4/4) | 0.52 | 4.53 | 0.34 | 18 of 20 |
+| 55 (a nine, 4/4) | 0.60 | 4.05 | 0.20 | 9 of 9 |
+| 76 as rated 6.4 | 0.08 | 3.69 | 0.79 | 38 of 38 |
+| **76 on AGAIN_OWN=4** | **0.53** | **3.62** | **0.50** | **2 of 24** |
+| Real songs (Lakh, median; 10th to 90th) | 0.52 (0.25 to 0.85) | 4.2 (2.4 to 7.0) | 0.125 (0 to 0.44) | 81% pooled |
+
+Read plainly: V is now at the nines' level. But the nines (and real songs) vary by letting the TUNE move: a fifth to a third of their 2-bar stretches return note for note, and when they do, the rhythm returns with them. The re-run does the opposite: half its stretches return the same pitches, almost all on a new rhythm. So it still repeats the tune more than any nine (and more than 9 in 10 real songs), and its bars stay thin (3.6 notes against the nines' 4.1 to 5.7). If the raters mark it low again, these two are where I would look: (1) a line sung again in a later verse draws its pitches afresh for its words as well (the unset engine's refit, which the nines had), keeping exact returns near 0.2 to 0.35 of the song, the chorus and hook; (2) longer lines (the test-songs window's new shape) for the notes a bar. Lyric 70 read the same way when its record lands.
+
+Ask: none.
