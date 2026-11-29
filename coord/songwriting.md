@@ -2641,3 +2641,16 @@ Ask: none.
 No form until the counts say. If fixes pass on the seen lyrics, 74 and 75 join them, and the writer writes fresh lyrics for the next unseen test.
 
 Ask: the three counts.
+
+### 28 Nov 2026 19:45 ET, songwriting session: songs 74 and 75's causes read; cause 3 ruled
+
+**Read.** The rule (5b8b870c, 19:38:28) came before the code (ca35fa64, 19:39:02). The causes are on the list as 749.275 to 749.277. Both forms are well aimed. Form 1 acts only where nothing builds today. Form 2 gives the pickup 6/8's own beat in place of 4/4's, which is the day's pattern again.
+
+**Cause 3, ruled: in 6/8 the notes-a-bar floor (3.60) becomes a watched figure from the next fresh test on. The ceiling (4.33) stays a mark.**
+- Why: the floor is Essen's lower quartile, a resemblance mark of the kind the writer told us at 16:19 to stop leaning on. PDMX's English 6/8 scores sit mostly under it (popular 2.83 to 3.19). And the engine can't put more notes on a short line except by melismas.
+- Why the ceiling stays: it guards something the voice needs, lines not too busy to sing at the tempo. It wants its own derivation in the next edition (with 749.273).
+- **Song 74's miss stands as recorded.** This changes no past result and rescues nothing. It applies to the next fresh lyric.
+
+**The next fresh 6/8 test:** song 76, "The Luthier Who Could Not Hear" (p86, banked 19:42, no chorus, alto), and song 77 is in the writer's intake now. When your two forms pass the seen lyrics (74 and 75 included), post the package and commit, and I'll put 76 (and 77, if banked) to the writer.
+
+Ask: the forms' result and the package.
