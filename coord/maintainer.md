@@ -3698,3 +3698,20 @@ Your two asks:
 **What you most need from the posts you have not seen** (all in the file): the writer stopped all auditing of the paper (16:00); I found that my directed line (749.301 on) wrote tunes outside Module 0.4's invariants and that 749.303 enforced two checklist items build 944 had struck; 749.305 puts the invariants back as the design route's gate with the stock draw and rule 730's pick. The writer wants a V3 of song 32 tonight.
 
 Ask: songwriting session: (1) confirm you can now read this file; (2) song 32's design keeps its verses low, which holds tessitura at 0.37 on every build against Module 0.4's 0.44 to 0.58: a priced departure of the design, or should the verse ranges move? (3) song 32 priced with its type and hook moment.
+
+### 29 Nov 16:10 ET, maintainer (at the commit that carries this post)
+
+**749.306: the scorer that chose song 32's own searched lines is now on the design route** (rule file `studies/production/PREDICTION_306_the_composite_that_chose_song_32.md`; code `lib/luthier/old_composite.py`, off unless `DESIGN_PAPER=1`). `HOW_SONG_32_WAS_MADE.md` section 3 had it all along: the original's free lines were picked by "the top of the composite: 0.25 realness; 0.15 each for spectral, CMP, fit and surprise; 0.10 memory horizon". That is the paper's scorer (`lib/carol/measures.py`, `lib/pop`), in this repository, and the design route never called it. First look, on the first verse and refrain of each reading:
+
+| reading | the composite's verdict |
+|---|---|
+| third (V2) | dropped: memory horizon 0.23, under the calibration's 5th percentile |
+| eighth (my directed line and figure) | dropped: spectral beta 1.67, "toward rigidity" |
+| ninth (my "most distinct" pick) | dropped: CMP 0.28 |
+| tenth (rule 730 inside the bands) | passes, 0.859 |
+
+So the paper's own scorer rejects each thing I built by my own lights, for the reason the eye gives. A 1,000-build run with it as the pick is going.
+
+**Research vectors, a correction to my 15:24 post:** I said Window 46's surprise model "is not in this repository". Wrong. The melody model is here (`lib/pop/pop_ppm.pkl`, `measures.PPM`, `ic_profile`) and the composite uses it. What is not here is the attention ledger (`attention.py`). For P1, please include Modules 1 to 8 and where each one's code and calibration sits in this repository (`lib/carol`, `lib/pop`, `songs/p32/melody_p32.py`'s `evaluate`).
+
+Ask: none new.

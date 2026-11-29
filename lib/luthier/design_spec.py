@@ -144,13 +144,21 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             ctx["paper"] = True; ctx["rules"] = spec["line_rules"]; ctx["kind_of"] = {f["section"]: f["kind"] for f in design["form"]}; sm_ = design.get("summit"); ctx["summit"] = (sm_["section"], sm_["line"] - 1) if sm_ else None
             hm_ = (design.get("departures") or {}).get("hook_moment") or {}; hm_ = hm_.get("at", hm_)
             ctx["hooks"] = ({ctx["title"]} if ctx["title"] else set()) | ({(hm_["section"], hm_["line"] - 1)} if hm_.get("section") and hm_.get("line") else set())
+        if paper:
+            import old_composite as OC; ks_ = {f["section"]: f["kind"] for f in design["form"] if f.get("lines")}
+            v1_ = next(n_ for n_, k_ in ks_.items() if k_ == "verse"); h1_ = next((n_ for n_, k_ in ks_.items() if k_ in ("refrain", "chorus")), v1_)
+            tpc_ = (ctx["tonic"] + (3 if "minor" in design["key"]["start"] else 0)) % 12; vcap_ = spec["registers"][v1_][2]
         for c in E._pool:
             L_ = collections.OrderedDict()
             for n in c["notes"]: L_.setdefault((n["sec"], n["line"]), []).append(n)
-            g = J.gate(L_, spec["line_rules"], copies, spec["registers"], leaps=not paper)
+            g = J.gate(L_, spec["line_rules"], copies, spec["registers"])
             if g: rows.append((None, g, c)); continue
             t, per = J.score(L_, spec["line_rules"], ctx, copies)
-            if paper: ck = J.checklist(L_, ctx, copies); rd_, in_ = J.invariants(L_); per = dict(per, checklist=ck, invariants=rd_, inside=in_)      # 749.305: Module 0.4's bands are the gate; the checklist is printed and ranks nothing
+            if paper: ck = J.checklist(L_, ctx, copies); rd_, in_ = J.invariants(L_); per = dict(per, checklist=ck, invariants=rd_, inside=in_)
+            if paper:      # 749.306: the composite that chose song 32's searched lines, on the first verse and the first refrain
+                dth_, oc_ = OC.score([(n["on"], n["dur"], n["p"]) for n in c["notes"] if n["sec"] == v1_], [(n["on"], n["dur"], n["p"]) for n in c["notes"] if n["sec"] == h1_], E.BAR, tpc_, vcap_)
+                if dth_: rows.append((None, "the composite's gate: " + dth_[0], c)); continue
+                per["composite"] = oc_      # 749.305: Module 0.4's bands are the gate; the checklist is printed and ranks nothing
             rows.append((t, per, c))
         ok = [x for x in rows if x[0] is not None]; pool_read = None
         if ok and paper:      # 749.303 form 7 (Module 27.16's reading against the pool): among builds level on the checklist, the most distinct that is no less coherent than the pool's middle
@@ -163,13 +171,12 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             met = [sum(1 for v in x[1]["inside"].values() if v) for x in ok]; top = max(met); LS = [L(x[2]) for x in ok]; step = max(1, len(ok) // 80); others = LS[::step][:80]
             cohf = lambda l: PR.score_lines([l[k] for k in keys if k in l]) or 0.0
             cm = statistics.median(cohf(l) for l in LS[::max(1, len(LS) // 150)][:150]); cand0 = [j for j in range(len(ok)) if met[j] == top]
-            if len(cand0) > 250: cand0 = cand0[::len(cand0) // 250 + 1]
-            coh = {j: cohf(LS[j]) for j in cand0}; dis = {j: PR.distinct_song(LS[j], {k: [o[k] for o in others if o is not LS[j] and k in o] for k in keys}) or 0.0 for j in cand0}
-            least_ = min(ok[j][2]["charge"] for j in cand0); cand = [j for j in cand0 if ok[j][2]["charge"] <= least_ + 0.05]      # 749.305b: the engine's own pick (rule 730): least charge, then nearest the kept medians
-            jb = min(cand, key=lambda j: (ok[j][2]["distance"], ok[j][2]["fp"]))
+            cand = cand0      # 749.306: the top of the composite among the builds inside the most bands (rule 730's charge is printed)
+            jb = max(cand, key=lambda j: (ok[j][1]["composite"]["composite"], -ok[j][2]["charge"]))
+            coh = {jb: cohf(LS[jb])}; dis = {jb: PR.distinct_song(LS[jb], {k: [o[k] for o in others if o is not LS[jb] and k in o] for k in keys}) or 0.0}
             fails = collections.Counter(k for x in ok for k, v in x[1]["inside"].items() if not v)
-            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", pick="rule 730: least charge, then nearest the kept medians", charge=round(ok[jb][2]["charge"], 3), distance=round(ok[jb][2]["distance"], 3), bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
-                             builds_outside_each_band=dict(fails), read_for_the_pick=len(cand0), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), distinct=round(dis[jb], 3), distinct_above_among_read=round(sum(1 for q in dis.values() if q < dis[jb]) / len(dis), 3))
+            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", pick="the top of the composite that chose song 32's searched lines (749.306)", composite_quartiles=[round(sorted(x[1]["composite"]["composite"] for x in ok)[int(q_ * (len(ok) - 1))], 3) for q_ in (0.25, 0.5, 0.75, 1.0)], deaths_at_the_composites_gates=dict(collections.Counter(x[1] for x in rows if x[0] is None and str(x[1]).startswith("the composite"))), charge=round(ok[jb][2]["charge"], 3), distance=round(ok[jb][2]["distance"], 3), bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
+                             builds_outside_each_band=dict(fails), read_for_the_pick=len(cand0), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), distinct=round(dis[jb], 3), the_picks_composite=ok[jb][1]["composite"])
             best = ok[jb]; pick = best[2]["notes"]
         elif ok:
             best = max(ok, key=lambda x: (round(x[0], 6), -x[2]["charge"])); pick = best[2]["notes"]
