@@ -38,6 +38,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 32 | [32_D3_reading_the_turn_from_the_words.md](32_D3_reading_the_turn_from_the_words.md) | **Maintainer's D3:** a fixed question set for a lyric's turn line, key word, high point and close, with a draft procedure and evidence strength per question |
 | 33 | [33_D4_silence_and_the_word.md](33_D4_silence_and_the_word.md) | **Maintainer's D4:** rests before and after a key word, voice alone, total silence; lengths in beats and seconds, placement against the bar, congregational limits |
 | 34 | [34_D5_parts_with_jobs.md](34_D5_parts_with_jobs.md) | **Maintainer's D5:** accompaniment rules by job (answer, sing, state_cell, pad, chords, bare, root_held, figure, swell and build, hold, silent), voice-covering rules, texture by section |
+| 35 | [35_D6_time_and_loudness_as_shape.md](35_D6_time_and_loudness_as_shape.md) | **Maintainer's D6:** the final-slowing formula and its settings, broadening, tempo and loudness arches, dynamics as relative steps by section, hymn practice |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
