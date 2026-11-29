@@ -140,7 +140,7 @@ def run(lyric, design, N=1000, judge=True, keep=False):
         ctx = dict(bar=E.BAR, beats=E.BEATS, tonic=NOTE[design["key"]["start"][0]] % 12 if len(design["key"]["start"].split()[0]) == 1 else pc(design["key"]["start"].split()[0]), title=(tc["line"]["section"], tc["line"]["line"] - 1) if tc else None)
         paper = os.environ.get("DESIGN_PAPER", "0") == "1"; rows = []
         if paper:      # 749.303: the judge's private rules for steps, leaps and turns give way to the paper's checklist
-            ctx["paper"] = True; ctx["kind_of"] = {f["section"]: f["kind"] for f in design["form"]}; sm_ = design.get("summit"); ctx["summit"] = (sm_["section"], sm_["line"] - 1) if sm_ else None
+            ctx["paper"] = True; ctx["rules"] = spec["line_rules"]; ctx["kind_of"] = {f["section"]: f["kind"] for f in design["form"]}; sm_ = design.get("summit"); ctx["summit"] = (sm_["section"], sm_["line"] - 1) if sm_ else None
             hm_ = (design.get("departures") or {}).get("hook_moment") or {}; hm_ = hm_.get("at", hm_)
             ctx["hooks"] = ({ctx["title"]} if ctx["title"] else set()) | ({(hm_["section"], hm_["line"] - 1)} if hm_.get("section") and hm_.get("line") else set())
         for c in E._pool:

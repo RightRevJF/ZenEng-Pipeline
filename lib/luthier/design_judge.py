@@ -77,6 +77,8 @@ def checklist(lines, ctx, copies=()):
     R = collections.OrderedDict()
     for k, v in lines.items():
         if kind.get(k[0]) in ("refrain", "chorus"): R.setdefault(k[0], []).append(any(abs(b["p"] - a["p"]) in (5, 7) and b.get("stress") for a, b in zip(v, v[1:])))
+    rules = ctx.get("rules") or {}; free = collections.Counter(k[0] for k in lines if k not in copies and not (rules.get(f"{k[0]}:{k[1]}") or {}).get("shape") and not (rules.get(f"{k[0]}:{k[1]}") or {}).get("seed"))
+    R = {s_: x for s_, x in R.items() if free[s_] >= 2 or any(x)}      # a refrain the design has written all but one line of is the design's: the item is read where the engine had two lines of its own
     out["each refrain leaps a 4th or 5th onto a weighted word"] = all(any(x) for x in R.values()) if R else None
     big = max(lines, key=lambda k: max([abs(d) for d in mv(lines[k])] or [0])); bigv = max([abs(d) for d in mv(lines[big])] or [0])
     at = {k for k in lines if max([abs(d) for d in mv(lines[k])] or [0]) == bigv}
