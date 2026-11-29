@@ -122,16 +122,16 @@ def plan(L):
             med_ = T["readings_quartiles"]["notes a bar"][1]; sb_ = [min((2, 3, 4), key=lambda b_: (round(abs(len(x) / b_ - med_), 6), b_)) for x in sy]; pad_ = style_.get("phrases") == "padded" or (metre == "6/8" and not style_ and not PLAN_6_8_FOLK)
             if TITLE_ROOM and L.get("title"):
                 # trial (749.229): a line that sings the title takes more bars, to four, until half its stresses can land on a beat in half the kept windows
-                tw_ = " ".join(w for w, _, _, _ in LS.syllables(L["title"]))
+                tw_ = " ".join(w for w, _, _, _ in syllables(L["title"], flags))
                 for i_, ln_ in enumerate(lines):
-                    if tw_ and tw_ in " ".join(w for w, _, _, _ in LS.syllables(ln_)):
+                    if tw_ and tw_ in " ".join(w for w, _, _, _ in syllables(ln_, flags)):
                         b0_ = sb_[i_]; ld_ = {b_: _land(T, sy[i_], b_) for b_ in range(b0_, 5)}; ok_ = next((b_ for b_ in range(b0_, 5) if ld_[b_] >= TITLE_ROOM_SHARE), None)
                         if ok_ is None and TITLE_ROOM_SHARE != 0.5: ok_ = max(ld_, key=lambda b_: (ld_[b_], -b_))      # none reaches the share asked: the most favourable, and the record says so
                         if ok_ is not None and ok_ != b0_: sb_[i_] = ok_; title_room_[f"{name}:{i_}"] = [b0_, ok_] + ([round(ld_[ok_], 3)] if TITLE_ROOM_SHARE != 0.5 else [])
             if TITLE_ENTRY and L.get("title"):
-                tw2_ = " ".join(w for w, _, _, _ in LS.syllables(L["title"]))
+                tw2_ = " ".join(w for w, _, _, _ in syllables(L["title"], flags))
                 for i_ in range(len(lines) - 1):
-                    if tw2_ and tw2_ in " ".join(w for w, _, _, _ in LS.syllables(lines[i_ + 1])) and tw2_ not in " ".join(w for w, _, _, _ in LS.syllables(lines[i_])): sb_[i_] = sb_[i_] if (TITLE_REST or TITLE_PICKUP) else min(4, sb_[i_] + 1); title_entry_.append(f"{name}:{i_}"); title_pickup_[f"{name}:{i_}"] = min(3 if (os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8") else 2, next((j_ for j_, x_ in enumerate(sy[i_ + 1]) if x_[1]), 0))
+                    if tw2_ and tw2_ in " ".join(w for w, _, _, _ in syllables(lines[i_ + 1], flags)) and tw2_ not in " ".join(w for w, _, _, _ in syllables(lines[i_], flags)): sb_[i_] = sb_[i_] if (TITLE_REST or TITLE_PICKUP) else min(4, sb_[i_] + 1); title_entry_.append(f"{name}:{i_}"); title_pickup_[f"{name}:{i_}"] = min(3 if (os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8") else 2, next((j_ for j_, x_ in enumerate(sy[i_ + 1]) if x_[1]), 0))
             sl = [2 if b_ == 2 else 4 if (b_ == 4 or pad_) else 3 for b_ in sb_]; sungb_[name] = sb_
             if TITLE_REST: sl = [max(x_, sb_[i_] + 1) if f"{name}:{i_}" in title_entry_ else x_ for i_, x_ in enumerate(sl)]
         vc_ = VERSE_CLOSER or ("apart" if L.get("verse_closer") is True else L.get("verse_closer") or None)
@@ -259,8 +259,8 @@ def plan(L):
         kinds_s_ = [k_ for k_ in ("Verse", "Chorus", "Bridge") if any(kk_ == k_ for _, kk_, _ in sung)] or ["Verse"]; lo_s_ = min(reg[k_][1] for k_ in kinds_s_); hi_s_ = max(reg[k_][2] for k_ in kinds_s_); want_s_ = min(12, V[1] - V[0])
         if hi_s_ - lo_s_ < want_s_:
             top_s_ = max(kinds_s_, key=lambda k_: (reg[k_][2], k_ == "Chorus")); span_note_ = dict(kinds=kinds_s_, span_before=hi_s_ - lo_s_, raised=top_s_, top_from=reg[top_s_][2], top_to=lo_s_ + want_s_); reg[top_s_][2] = lo_s_ + want_s_
-    tw = [w for w, _, _, _ in LS.syllables(L["title"])] if L.get("title") else []
-    hooks = [f"{name}:{i}" for name, lines in L["sections"] for i, ln in enumerate(lines) if tw and " ".join(tw) in " ".join(w for w, _, _, _ in LS.syllables(ln))]     # 840: the lines that sing the title
+    tw = [w for w, _, _, _ in syllables(L["title"], flags)] if L.get("title") else []
+    hooks = [f"{name}:{i}" for name, lines in L["sections"] for i, ln in enumerate(lines) if tw and " ".join(tw) in " ".join(w for w, _, _, _ in syllables(ln, flags))]     # 840: the lines that sing the title
     spec = dict(title=L["title"], metre=metre, seed=L.get("seed", 1), scale=[(x + 0) % 12 for x in SCALES[L.get("mode", "major")]], sung=sung, slots=slots, how=how,
                 registers=reg, plan=dict(lift=lift, note="838: the chorus's centre over the verse's, drawn from the kept songs' own lifts; 925: the lift of the kept song the aim is drawn from, where it has one"), hooks=hooks, vary_returns=vary, gates=[dict(type="plan lift", lift=lift, within=2), dict(type="hook beat", at_least=0.5)], clash_rule=True, borrow=dict(rhythm=0.0, figure=FIGURE_BORROW), early_entries=EARLY)      # 818: kept songs sing six bars in ten on a rhythm already sung
     if closer_: spec["verse_closer"] = dict(form=closer_form_, lines_given_one_bar=closer_, note="958: verse lines of 6 to 8 syllables given one bar; off unless the lyric asks (749.153)")
