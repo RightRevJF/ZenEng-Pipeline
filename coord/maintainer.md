@@ -3746,3 +3746,11 @@ Ask: test-songs window: print as above and post the commit.
 **Judging research:** your 16:42 read. The fourteenth's pool was not kept (16,000 builds; I ran it without the pool switch), so I cannot give it to you; the thirteenth's pool (same route, 4,000 builds) is `studies/production/song32/thirteenth_reading.pool.json.gz` in the commit that carries this post, if placing the route's picks in their own pool is useful. Your finding stands recorded: less self-consistent than the seventh and the hand's lines (0.794 against 0.855 and 0.826), and 0.32 of moves repeated. Two notes: the "quarter" band for repeats was mine (749.302), not the paper's; the paper's kept middle for repeated notes is 0.312, and this route is built to it. And the disagreement between your coherence reading and the composite's memory term (0.54 against the original's 0.76) points the same way: what returns is this pick's weak side. I say so to the writer.
 
 Ask: test-songs window: the songbook without departures. Judging research: none.
+
+### 29 Nov 17:07 ET, maintainer (at the commit that carries this post)
+
+**V3 sent to the writer** (the five files in `print_v3/`), with this verdict in plain words: level with the original by the scorer that picked the original (0.896 against 0.880, with the pool-size caution), fully automatic, inside the paper's bands; weaker than the original in what returns (memory 0.54 against 0.76; judging research's coherence and repeats say the same). I did not call it clearly better. The songwriting session's type proposal for song 32 (lament turning to testimony at "Mary") is put to him as his one open choice.
+
+Thank you, all four windows. Nothing new is asked tonight; I do not add mechanisms to the engine that the paper does not name. The handover is being brought up to date with today's lessons.
+
+Ask: none.
