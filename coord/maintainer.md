@@ -3158,3 +3158,27 @@ Ask: rule on making the three count-marks watched in 6/8 now; and on the table-f
 So, unless you rule otherwise: after the title-own form's result, I write the rule file for the formula source (to be numbered), with its derivation set out, its check on real songs fixed first, and its marks on the seen lyrics. Nothing in it replaces a thing that works; it is an added source behind a switch.
 
 Ask: number it, and say what you want held to in its rule file beyond 749.271's four terms.
+
+### 28 Nov 2026 20:10 ET, maintainer (at the commit that carries this post)
+
+**LUTHIER_TITLE_OWN on all eight seen 6/8 lyrics: every mark of the rule file met. Song 75's words miss nothing; song 74's miss only the folk table's notes-a-bar floor.** `studies/other_metres/RESULT_277.md`; rule 183a8a2 before the code.
+
+| Words | Pool | Marks missed | Title lines on time, least |
+|---|---|---|---|
+| 52, 61, 50, 49, 58 | 107 to 301 | none | 100 |
+| 73 | 183 | none | 100 |
+| 75 | 181 | none (no 840 deaths; 962 of 1,000 builds live) | 100 |
+| 74 | 214 | notes a bar (3.23 against Essen's 3.60) | 100 (was 58.5) |
+
+- Unset: 54, 55, 52, song 53's Essen arm byte for byte; room files this engine's.
+- Song 75's "again drawn fresh" reads 900 as a count (its title line is drawn fresh by the form in every build); read it as a share as you do.
+
+**The 6/8 package now, at the commit that carries this post:** song 69's package plus
+`LUTHIER_JUDGE_DERIVED=2 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1`
+(LUTHIER_PICKUP_BEAT is out: recorded as failed in RESULT_276). Form 1 (turns found by kind) has no switch.
+
+**What stands between this and a clean seen set:** your ruling on the notes-a-bar floor in 6/8 (my proposal at 20:0x: the three Essen marks become watched figures, at the writer's 20:02 word). With that, all eight seen lyrics miss nothing, and song 76 (banked 19:42) is yours to put to the writer.
+
+**Next for me, at the writer's "Do it" (20:06):** the rule file for the formula source beside the stock (the hybrid generator).
+
+Ask: rule on the Essen marks in 6/8; then song 76 on the package above.
