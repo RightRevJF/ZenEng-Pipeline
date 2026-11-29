@@ -155,6 +155,9 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             if g: rows.append((None, g, c)); continue
             t, per = J.score(L_, spec["line_rules"], ctx, copies)
             if paper: ck = J.checklist(L_, ctx, copies); rd_, in_ = J.invariants(L_); per = dict(per, checklist=ck, invariants=rd_, inside=in_)
+            if paper:
+                od_ = J.old_deaths(L_, spec["line_rules"], ctx, copies)
+                if od_: rows.append((None, "the old search's death: " + od_.split(":")[0], c)); continue
             if paper:      # 749.306: the composite that chose song 32's searched lines, on the first verse and the first refrain
                 dth_, oc_ = OC.score([(n["on"], n["dur"], n["p"]) for n in c["notes"] if n["sec"] == v1_], [(n["on"], n["dur"], n["p"]) for n in c["notes"] if n["sec"] == h1_], E.BAR, tpc_, vcap_)
                 if dth_: rows.append((None, "the composite's gate: " + dth_[0], c)); continue
@@ -175,7 +178,7 @@ def run(lyric, design, N=1000, judge=True, keep=False):
             jb = max(cand, key=lambda j: (ok[j][1]["composite"]["composite"], -ok[j][2]["charge"]))
             coh = {jb: cohf(LS[jb])}; dis = {jb: PR.distinct_song(LS[jb], {k: [o[k] for o in others if o is not LS[jb] and k in o] for k in keys}) or 0.0}
             fails = collections.Counter(k for x in ok for k, v in x[1]["inside"].items() if not v)
-            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", pick="the top of the composite that chose song 32's searched lines (749.306)", composite_quartiles=[round(sorted(x[1]["composite"]["composite"] for x in ok)[int(q_ * (len(ok) - 1))], 3) for q_ in (0.25, 0.5, 0.75, 1.0)], deaths_at_the_composites_gates=dict(collections.Counter(x[1] for x in rows if x[0] is None and str(x[1]).startswith("the composite"))), charge=round(ok[jb][2]["charge"], 3), distance=round(ok[jb][2]["distance"], 3), bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
+            pool_read = dict(gate="Module 0.4: steps, leaps, gap-fill, tessitura", pick="the top of the composite that chose song 32's searched lines (749.306)", composite_quartiles=[round(sorted(x[1]["composite"]["composite"] for x in ok)[int(q_ * (len(ok) - 1))], 3) for q_ in (0.25, 0.5, 0.75, 1.0)], deaths_at_the_composites_gates=dict(collections.Counter(x[1] for x in rows if x[0] is None and str(x[1]).startswith("the composite"))), deaths_of_the_old_search=dict(collections.Counter(x[1] for x in rows if x[0] is None and str(x[1]).startswith("the old search"))), charge=round(ok[jb][2]["charge"], 3), distance=round(ok[jb][2]["distance"], 3), bands_passed_by_the_living_builds_kept=top, of=4, builds_passing_that_many=sum(1 for m in met if m == top), builds_passing_all_four=sum(1 for m in met if m == 4),
                              builds_outside_each_band=dict(fails), read_for_the_pick=len(cand0), candidates=len(cand), coherent=round(coh[jb], 3), coherent_pool_median=round(cm, 3), distinct=round(dis[jb], 3), the_picks_composite=ok[jb][1]["composite"])
             best = ok[jb]; pick = best[2]["notes"]
         elif ok:

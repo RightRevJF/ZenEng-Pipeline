@@ -99,3 +99,24 @@ def invariants(lines):
     r = dict(steps=sum(1 for d in iv if 1 <= abs(d) <= 2) / n, leaps=sum(1 for d in iv if abs(d) >= 5) / n, repeats=sum(1 for d in iv if d == 0) / n, thirds=sum(1 for d in iv if 3 <= abs(d) <= 4) / n,
              gapfill=(sum(1 for m, k in lp if m[k + 1] != 0 and (m[k + 1] > 0) != (m[k] > 0)) / len(lp)) if lp else 0.0, tessitura=(statistics.median(ps) - min(ps)) / max(1, max(ps) - min(ps)))
     return {k: round(v, 3) for k, v in r.items()}, {k: lo <= r[k] <= hi for k, (lo, hi) in BANDS.items()}
+
+def old_deaths(lines, rules, ctx, copies=()):
+    """749.306b: the deaths of song 32's own evaluate and the two rules drawn from its maker's hand edits (HOW_SONG_32_WAS_MADE.md section 3), on lines the design has not written.
+    ctx: bar, beats, tonic, title (section, line) or None, kind_of. Returns None or the reason."""
+    bar, beats = ctx["bar"], set(ctx["beats"]); off = 0; kind = ctx.get("kind_of") or {}
+    designed = lambda k: bool((rules.get(f"{k[0]}:{k[1]}") or {}).get("shape")) or k == ctx.get("title")
+    for k, v in lines.items():
+        if k in copies or designed(k): continue
+        ps = [n["p"] for n in v]; pin = _pins(rules, k, len(ps)); top = max(ps)
+        if all(not v[j].get("stress") and j not in pin for j in range(len(ps)) if ps[j] == top): return f"the peak on an unstressed syllable: {k[0]} line {k[1] + 1}"
+        if len(ps) >= 4 and max(ps) - min(ps) <= 2 and not pin: return f"a line that stays within a tone: {k[0]} line {k[1] + 1}"
+        st = [n for n in v if n.get("stress")]
+        if st and (st[-1]["on"] % bar) not in beats: off += 1
+    if off > 3: return f"{off} lines end their last stress off the beat"
+    t = ctx.get("title")
+    if t and t in lines:
+        topc = max(n["p"] for n in lines[t]); oth = [v for k, v in lines.items() if k[0] == t[0] and k != t and not designed(k)]
+        if oth and not any(max(n["p"] for n in v) >= topc - 2 for v in oth): return "no walked refrain line reaches within a step of the title's top"
+        l2 = lines.get((t[0], 1))
+        if l2 is not None and l2[-1]["p"] % 12 == ctx["tonic"]: return "the refrain's second line ends on the tonic"
+    return None
