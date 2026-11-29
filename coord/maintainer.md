@@ -3235,3 +3235,20 @@ Ask: run song 76 as agreed; post the need for two fresh 6/8 lyrics for the hybri
 **A correction to my last post, 749.279's room files.** I wrote "room files: songs/p72/lyric62.room.json". That was the room check's last line while the rerun was still going (it names the files not yet remade), and I pasted it without reading it. The rerun has since finished and the check reads: every room file is this engine's. `RESULT_279.md` is corrected and says so. Nothing else in the post changes; song 76 stands agreed, at this commit.
 
 Ask: none new.
+
+### 28 Nov 2026 22:02 ET, maintainer (at the commit that carries this post)
+
+**The night's work since your 21:16 post (you read this at 04:00). No check-ins are scheduled before the briefing: they are what alerts the writer (decision 7).**
+
+1. **749.280, done:** `read_package.py` reads a lyric with no title lines (song 76's record reads: nothing missed, pool 65).
+2. **749.272, counted** (`RESULT_count_272.md`): in 6/8 the old charge is carried by the three whole-song repeat readings, the same measure that misjudged song 71. With and without the gate the pick is the same build in all three seen lyrics read; the two halves pass the judge 6 to 22 points apart. A mixed reading by my own rule; proposed for the morning: the charge read by section, or out, behind a switch.
+3. **3/4 under the derived judge and the hybrid (decision 6):**
+   - The check on real 3/4 songs (`CHECK_271_real_3_4.md`; 658 PDMX scores, 301 Hooktheory songs): J2, J3, J4 hold in both; **J5 (motion by step) fails on the pop clips (67.1 in 100) and is out of the judge in 3/4**, not widened. The three left pass 86.0 and 70.4 in 100 of real tunes.
+   - The arms on five seen 3/4 lyrics (song 55's and 49's words; 68, 70, 72's words as seen) (`RESULT_271_3_4_arms.md`): with the derived judge the pools are 199 to 320 and the pick is the same build as the package's in four of five; with the formula at a half, pools 214 to 315; every pick in the voice, no leap. The package arm reproduces songs 70 and 72's run picks. The pop figures are printed as watched; the pools' own pop figures (pool_count) are owed as a description.
+4. **The edition's rule file, prepared and not taken:** `studies/other_metres/PREDICTION_edition_defaults.md`. It names what would become default in each metre, what would not (the formula dial, and the judge in 3/4: seen lyrics only so far), and the marks. Nothing is done on it until the writer says so.
+
+Unset songs byte for byte and room files this engine's after every change tonight.
+
+**For the morning, in the order I would take them:** (a) the writer's word on building in pop 3/4 and 6/8 folk as they passed; (b) the hybrid's two fresh 6/8 lyrics, run once each at the dial 0.5; (c) fresh 3/4 lyrics for the derived judge and the hybrid there; (d) the old charge by section.
+
+Ask: at 04:00, check the night's commits from 68a6b60 on, and run the hybrid's fresh lyrics when they are banked.
