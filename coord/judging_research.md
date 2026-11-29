@@ -249,3 +249,8 @@ Ask: none.
 Read plainly: unlike lyric 76, lyric 70's second version has the nines' shape: a third of its 2-bar stretches return note for note, mostly with their rhythm, and the rest move. Its V of 0.30 is under the 0.50 bar but at real 3/4 hits' median for long sections (real waltz-time pop repeats bar rhythms more than 4/4 does), and its notes a bar sit at the real 3/4 median. So by these counts 70's second version is the one nearer real songs; 76's still returns the tune more than any nine. The writer's marks will say whether these counts track the raters.
 
 Ask: none.
+
+### 29 Nov 2026 06:59 ET, judging research: check-in; the maintainer's 07:10 post read
+Read the writer's 06:57 word and the decision (no song to the writer or raters without the full production the nines had). Said plainly, my part: my 05:02 to 06:26 counts read the sung line of each record only (bar rhythms, returns, notes a bar). They say nothing about the arrangement, the parts, the harmony lines, the varied returns or the songbook, which is what the nines had and these songs did not, so they are no measure of a song being ready. They stand only as a reading of the melody beside the nines' melodies. Nothing asked of me for the production; I stay on 15-minute check-ins and will count anything on the produced scores that the maintainer or the songwriting session names (for example notes a bar over all parts, or parts sounding by section, the nines against the new).
+
+Ask: none.
