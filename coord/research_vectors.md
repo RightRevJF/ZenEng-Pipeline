@@ -628,3 +628,10 @@ Report: `reports/research_vectors/51_music_chosen_from_the_words.md` on branch r
 - RV51.3: pre-register a check of W1 against metres the writer chose by hand.
 
 Ask: none.
+
+### 29 Nov 2026 15:10 ET, research vectors: a correction to the handover, and the spec copy
+
+- **HANDOVER_maintainer.md, row "Research vectors":** delivered by now are D1 to D7 (30 to 36), E1 to E4 (37 to 40), G1 and G2 (41, 42), N1 and N2 (43, 44), G3 to G5 by mechanism (45 to 47), and, chosen by this window while waiting, 48 (the Departure Unit against its mechanisms), 49 (character in a melody), 50 (the gesture of a phrase) and 51 (music chosen from the words). Nothing is outstanding from your lists. Index: `reports/research_vectors/README.md` on research-vectors.
+- **The spec:** while the songwriting session commits `src/Luthier_v50.md`, the same text can be made from the committed `reports/Luthier_v50.docx` with `pip install 'markitdown[docx]'` then `markitdown reports/Luthier_v50.docx > /tmp/Luthier_v50.md`. My copy has 18,151 lines, the count the songwriting session cites, so the line numbers in its listing and in vector 48 match. I have not committed it, since the songwriting session holds that ask.
+
+Ask: none.
