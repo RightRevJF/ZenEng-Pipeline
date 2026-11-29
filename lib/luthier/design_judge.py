@@ -63,5 +63,27 @@ def score(lines, rules, ctx, copies=()):
         if l2 is not None: tot["S9"] += 0.0 if l2[-1]["p"] % 12 == ctx["tonic"] else 1.0; cnt["S9"] += 1
     lastk = max(lines, key=lambda k: lines[k][-1]["on"]); lv = [n["p"] for n in lines[lastk]]      # S12 (749.301): the song's last sung note is reached by step
     if len(lv) > 1: tot["S12"] += 1.0 if 0 < abs(lv[-1] - lv[-2]) <= 2 else 0.0; cnt["S12"] += 1
-    per = {k: tot[k] / cnt[k] for k in tot}; w = sum(W[k] for k in per)
+    per = {k: tot[k] / cnt[k] for k in tot}
+    if ctx.get("paper"):      # 749.303: these four were private rules; Part XII's checklist stands in their place
+        for k in ("S2", "S4", "S14", "S15"): per.pop(k, None)
+    w = sum(W[k] for k in per)
     return (sum(W[k] * per[k] for k in per) / w if w else 0.0), per
+def checklist(lines, ctx, copies=()):
+    """749.303, Part XII's melodic contour checklist read on a build. ctx: kind_of {section: verse|refrain|chorus|bridge}, summit (section, line) or None,
+    hooks {(section, line)}: the title lines and the design's hook moment. Returns {item: True|False|None}; None where the item does not apply."""
+    kind = ctx["kind_of"]; mv = lambda v: [b["p"] - a["p"] for a, b in zip(v, v[1:])]
+    V = [d for k, v in lines.items() if kind.get(k[0]) == "verse" for d in mv(v)]
+    out = {"verse mostly by step": (sum(1 for d in V if abs(d) <= 2) / len(V) >= 0.5) if V else None}
+    R = collections.OrderedDict()
+    for k, v in lines.items():
+        if kind.get(k[0]) in ("refrain", "chorus"): R.setdefault(k[0], []).append(any(abs(b["p"] - a["p"]) in (5, 7) and b.get("stress") for a, b in zip(v, v[1:])))
+    out["each refrain leaps a 4th or 5th onto a weighted word"] = all(any(x) for x in R.values()) if R else None
+    big = max(lines, key=lambda k: max([abs(d) for d in mv(lines[k])] or [0])); bigv = max([abs(d) for d in mv(lines[big])] or [0])
+    at = {k for k in lines if max([abs(d) for d in mv(lines[k])] or [0]) == bigv}
+    hot = set(ctx.get("hooks") or ()) | ({ctx["summit"]} if ctx.get("summit") else set()) | {k for k in lines if kind.get(k[0]) in ("refrain", "chorus")}
+    out["the largest leap is in a refrain, at the hook or at the summit"] = bool(at & hot)
+    top = max(n["p"] for v in lines.values() for n in v)
+    out["the highest pitch is at the summit"] = (max(n["p"] for n in lines[ctx["summit"]]) == top) if ctx.get("summit") in lines else None
+    turned = [any((a > 0) != (b > 0) for a, b in zip([d for d in mv(v) if d], [d for d in mv(v) if d][1:])) for k, v in lines.items() if k not in copies and len(v) >= 4]
+    out["lines turn (three in four change direction)"] = (sum(turned) / len(turned) >= 0.75) if turned else None
+    return out

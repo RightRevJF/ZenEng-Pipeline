@@ -636,6 +636,26 @@ class Engine:
         if self.S.get("turns") and (n - 1) in pin and n >= 4 and (n - 2) not in G:      # 749.302: a pinned landing is approached by step; the leap is taken earlier
             jb = max(j for j in G if j < n - 1)
             if abs(G[n - 1] - G[jb]) > (n - 1 - jb): G[n - 2] = G[n - 1] + (1 if G[jb] > G[n - 1] else -1)
+        if self.S.get("hook_leap") and chorus and not sh and n >= 4 and rng.random() < 0.7:      # 749.303 (Part XII; 19.6 s5): a refrain line may leap a fourth or fifth up onto a weighted word, then step down
+            cj = [j for j in range(1, n - 1) if sy[j][1] and j not in pin and (j - 1) not in G and (j + 1) not in pin]
+            rng.shuffle(cj)
+            for j in sorted(cj, key=lambda j_: j_ != pk):
+                top_ = G[j] if j in G else None; jb = max(k_ for k_ in G if k_ < j - 1) if any(k_ < j - 1 for k_ in G) else None
+                for L_ in rng.sample((3, 4), 2):
+                    for lowk in ([top_ - L_] if top_ is not None else [k_ for k_ in range(max(0, G[0] - 2), G[0] + 3)]):
+                        hk = lowk + L_
+                        if lowk < 0 or hk >= len(lad) or lad[lowk] < lo or lad[hk] > hi or lad[hk] - lad[lowk] not in (5, 7): continue
+                        if jb is not None and abs(lowk - G[jb]) > (j - 1 - jb): continue
+                        if top_ is None and any(G[k_] >= hk for k_ in G if k_ != j and lad[G[k_]] != lad[hk]) and (n - 1) in pin: continue
+                        jn = min(k_ for k_ in G if k_ > j) if any(k_ > j for k_ in G) else None
+                        if jn is not None and abs(G[jn] - hk) > (jn - j): continue
+                        G[j - 1] = lowk; G[j] = hk
+                        if (j + 1) not in G and j + 1 < n: G[j + 1] = hk - 1      # the step down that delivers it
+                        break
+                    else: continue
+                    break
+                else: continue
+                break
         ks = sorted(G); out = [None] * n
         for a_, b_ in zip(ks, ks[1:]):
             m = b_ - a_; d = G[b_] - G[a_]; sg = 1 if d > 0 else -1; mv = []
