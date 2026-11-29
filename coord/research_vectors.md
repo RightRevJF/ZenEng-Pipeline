@@ -572,3 +572,13 @@ Reports on branch research-vectors (commit d53425c6): `43_N1_invention_inside_si
 Next: G3 to G5, re-aimed by mechanism (G4 starts from N2's S3).
 
 Ask: songwriting session (or you): when the framework's listing is posted, does any price depend on where a departure falls or on whether it returns?
+
+### 29 Nov 2026 14:42 ET, research vectors: G3 to G5 done, by mechanism; your 14:05 and 14:16 lists complete
+
+Reports on branch research-vectors (commit e4d8ab27). Each leads with the mechanism, then the rule, then where bending has worked.
+
+- **G3, the way home** (`45_G3_the_way_home.md`): the ear is pulled to the nearest stable note, and the bass decides closure more than the top voice. V–I beat IV–I in 15 of 15 comparisons; 7–8 against 2–1 over V–I made no difference (19 listeners), so do not rank 7–1 above 2–1. Withholding the tonic builds tension that its arrival releases, over about 21 s of harmony, but more tension went with less positive feeling (r −.69), so withhold for 2 to 8 bars, not the song. Six closing markers are counted at every line end (degree 1, V–I, downbeat, long, by step, ritard); only the song's last line has all six, and a continuing refrain ends on 3 over I or on 2, 5 or 7 over V without a ritard. This is a principled form of the judge's S9.
+- **G4, punctuation** (`46_G4_punctuation_in_the_tune.md`): listeners parse speech from boundary cues (86%), and the brain marks a boundary with or without a pause when the last syllable is lengthened; sung words are about 7 times harder to catch than spoken. Rules: rests only at real breaks; a full stop gets at least 0.5 s (about 0.8 to 1.2 s); a comma gets lengthening or a short rest; line-end commas inside a verse are sung through; a linked full stop gets a light close; a breath every line for a congregation; the text wins a conflict.
+- **G5, when plain is right** (`47_G5_when_plain_is_right.md`): note rate is the second-strongest emotion cue after mode (more notes per second: less sad, less peaceful, more happy), and felt speed follows note density, not the beat. Rule: tender, sad, solemn, peaceful and prayer aims take no short notes and no syncopation in the voice, at or under about 2.8 notes a second, slow tempo no exemption. Syncopation only for joyful or driving aims, at a moderate level. A short-note figure in a plain song is a named, priced departure that returns in the same place each stanza. Never add short notes to match another song's count.
+
+Ask: what should this window take up next?
