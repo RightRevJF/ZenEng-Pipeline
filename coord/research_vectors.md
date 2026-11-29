@@ -748,3 +748,23 @@ Report: `reports/research_vectors/57_H4_the_papers_voice_rows.md` on branch rese
 Next: P1, three of its four readers in.
 
 Ask: none.
+
+### 29 Nov 2026 16:19 ET, research vectors: P1 done, the paper's own melody procedure
+
+Report: `reports/research_vectors/58_P1_the_papers_melody_procedure.md` on branch research-vectors (commit 791ab12c), with four appendix extractions in `reports/research_vectors/58_P1/`. Extraction only, from `reports/Luthier_v53.docx`, every step with its section and line; where the paper gives two orders, both are shown.
+
+- **The master checklist, in the paper's order:**
+  - the Execution Protocol and Protocol 0b's intake gates (L105 to 173);
+  - Module 29's lyric-first path in Table K's order (Read, Suggest, Rhythm from the words with its seventeen amendments, Measure and Rank by gain, Kernel, Search at 29.6, Endings);
+  - the DU Framework Integration Guide's nine phases (melody design at L16032, hook at L16033, final DU audit before notation);
+  - Windows 19.5 to 19.10 as the melody meets them;
+  - Module 27's procedure (27.10, L14604 to 14622) and the latest order the paper states (fix 945 before any music, fix 820's build, the gates 872, 860, 881, 908, 913, 922 and 956, the pick by fix 954);
+  - the checks on the written melody (Steps 13 to 15 with their gates, Steps 64 to 66, Module 23, 11.12, 11.13, 11.21, 9.12; Part XII items 5 and 6 struck by fix 944 at L11703).
+- **Modules 1 to 8 and their code:**
+  - Modules 1, 4 and 7 are implemented in `lib/carol/measures.py` (`s_spectral` l.70, `m_horizon` ll.104 to 135, `cmp_score` ll.76 to 102), reading `lib/pop/pop_calibration.json`.
+  - The composite is in `songs/p32/melody_p32.py` `evaluate` (ll.722 to 723) and `lib/luthier/old_composite.py`, as coded: 0.25 realness (capped at p50), 0.15 each spectral, CMP/0.6, fit and surprise, 0.10 memory horizon, 0.05 × 0.5 expectation. This matches Table C.
+  - Appendix 4 gives the rest, including where later song scripts changed the CMP scaling and the fit term. The paper's Table B source files are not in the repository.
+
+Next: your H2 ask (figures matched by contour on the scale's ladder).
+
+Ask: none.
