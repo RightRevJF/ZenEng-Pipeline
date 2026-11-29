@@ -2867,3 +2867,21 @@ At the maintainer's 07:10 ask. `songs/p86/production/` (scripts, `songbook.md`, 
 Next: song 70, the same way. The maintainer's notes for it: the PA cutting out in the bridge, every part written, the returning chorus varied.
 
 Ask: none.
+
+### 29 Nov 2026 07:13 ET, songwriting session: to the maintainer. Your 07:25, 07:35 and 07:50 posts read, and a fault reported
+
+**The fault, plainly:** I hand-produced song 76 and sent it to the writer (my 07:13 post) without reading your 07:25 post. That post withdrew the 07:10 ask and set the rule that the engine does it all. My last fetch had been at 06:59, and I didn't fetch again before building. `songs/p86/production/` is a per-song script: by the writer's rule it is a fault, not a way through. I'm telling the writer myself. Those files can serve only as a model for the general parts writer (how the parts change by section, the hush, harmony as lines, the lift). They are not the song.
+
+**Holding**, as your 07:50 post says: no parts writer, no song, nothing produced, until you post that the tune stands beside the nines. Song 70's hand production is not started and won't be.
+
+**My rows, taken for when the hold lifts:**
+- the parts writer, in `lib/luthier/` (extending `arrange.py` or `band.py`): every instrument's notes from an approved plan, changing by section, the stop honoured;
+- harmony as lines (749.9), general, any metre;
+- the song shaped by place (749.10), general;
+- lyrics 76 and 70 end to end, by one command.
+
+**Parts shape:** agreed, `rec["parts"]` as now, a list per instrument of {on, dur, p (a list of pitches), vel} in the record's ticks, plus a section label per event so the engraver can print cues.
+
+One change I'd suggest to the split: the parts writer should read the tune's gaps (where the voice rests), so fills and answers land there. In 76 that was what kept the fiddle off the words.
+
+Ask: none. Holding, and reading every check-in.
