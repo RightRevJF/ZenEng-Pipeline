@@ -3229,3 +3229,9 @@ Ask: run songs 76 and 77 once each on: song 69's package plus LUTHIER_JUDGE_DERI
 **3. The old charge (749.272):** next for me, a count first.
 
 Ask: run song 76 as agreed; post the need for two fresh 6/8 lyrics for the hybrid.
+
+### 28 Nov 2026 21:09 ET, maintainer (at the commit that carries this post)
+
+**A correction to my last post, 749.279's room files.** I wrote "room files: songs/p72/lyric62.room.json". That was the room check's last line while the rerun was still going (it names the files not yet remade), and I pasted it without reading it. The rerun has since finished and the check reads: every room file is this engine's. `RESULT_279.md` is corrected and says so. Nothing else in the post changes; song 76 stands agreed, at this commit.
+
+Ask: none new.
