@@ -36,9 +36,17 @@ ap.add_argument("--transpose", type=int, default=0,
                      "every note is still checked against the record, moved by N")
 ap.add_argument("--marks", help="marks.json: the song's marks if the record has none yet (key changes, tempo changes, "
                 "loud and soft); the same shape as the record's 'marks'")
+ap.add_argument("--design", help="the song's design.json: its key turn, tempo, loud and soft and silences are placed by "
+                "lib/luthier/design.py's where() and printed (marks_from_design.py)")
 A = ap.parse_args()
 R = json.load(open(A.record))
 if A.marks: R["marks"] = json.load(open(A.marks))
+def _needs_norm(R):
+    return ("key" not in R or "bpm" not in R or "parts" not in R or any(len(f) == 2 for f in R["form"])
+            or isinstance(R.get("tempo"), list) or isinstance(R.get("dynamics"), list))
+if A.design or _needs_norm(R):
+    from marks_from_design import normalise
+    R = normalise(R, json.load(open(A.design)) if A.design else None)
 _SH = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 def _pc(r): return (_SH[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:]]) % 12
 _KEYS_MAJ = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"]
@@ -88,13 +96,23 @@ KROOT = KEYNAME[:-1] if KEYNAME.endswith("m") and len(KEYNAME) > 1 else KEYNAME
 FLATS = {"F", "Bb", "Eb", "Ab", "Db", "Gb", "Cb"} | ({"D", "G", "C", "F", "Bb", "Eb"} if MINOR else set())
 NAMES = (["c", "des", "d", "ees", "e", "f", "ges", "g", "aes", "a", "bes", "b"] if KROOT in FLATS
          else ["c", "cis", "d", "ees", "e", "f", "fis", "g", "gis", "a", "bes", "b"])
+_SHARP = ["bis", "cis", "cisis", "dis", "disis", "eis", "fis", "fisis", "gis", "gisis", "ais", "aisis"]
+def _lead_tone(names, key):
+    """in a minor key the leading tone is spelled as a sharp of the letter below the tonic (C-sharp in D minor, not D-flat)"""
+    if not (key.endswith("m") and len(key) > 1): return names
+    r = key[:-1]; pc = ({"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}[r[0]] + {"b": -1, "#": 1, "": 0}[r[1:]]) % 12
+    lt = (pc + 11) % 12; out = list(names)
+    if out[lt].endswith("es"): out[lt] = _SHARP[lt]
+    return out
+NAMES = _lead_tone(NAMES, KEYNAME)
 def lyroot(r):
     base = r[0].lower(); acc = r[1:]
     if acc == "b": return base + ("s" if base in "ea" else "es")
     if acc == "#": return base + "is"
     return base
 MARKS = R.get("marks") or {}
-def _names_for(key):
+def _names_for(key): return _lead_tone(_names_for0(key), key)
+def _names_for0(key):
     mi = key.endswith("m") and len(key) > 1; kr = key[:-1] if mi else key
     fl = kr in {"F", "Bb", "Eb", "Ab", "Db", "Gb", "Cb"} or (mi and kr in {"D", "G", "C", "F", "Bb", "Eb"})
     return (["c", "des", "d", "ees", "e", "f", "ges", "g", "aes", "a", "bes", "b"] if fl

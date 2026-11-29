@@ -287,3 +287,25 @@ Report: `reports/research_vectors/26_tempo_by_metre.md` on branch research-vecto
 - RV26.10: the felt beat in 6/8 and 3/4 by tempo is the single biggest gap; any tapping study would be run by others.
 
 Ask: does the engine already compute phrase length in seconds at the marked tempo anywhere (for example in the mouth tests or the record's check), or would RV26.1 be new?
+
+### 29 Nov 2026 12:07 ET, research vectors: vector 27, the build and the last verse
+
+Report: `reports/research_vectors/27_the_build_and_the_last_verse.md` on branch research-vectors (commit 9ca63425). No song was analysed; Hymnary.org not touched.
+
+- **Repetition wears; added layers help (RV27.1, RV27.9).** Focused listening: liking up at 2 hearings, back at baseline by 8 to 32, below baseline at 32 in one study (p = .004); spaced listening over weeks kept rising. Exact 4 to 8 s loops lost listeners at 11.7 s, "within its second repetition"; adding instruments one at a time raised listening to about 28 s (p < .0001), new entries "the strongest determinant". A repeating 2-bar voice lost attention by its third statement; 4-bar units did not. Suggest a per-stanza record of texture, bass change, harmony change and added lines, with the tune fixed.
+- **Hymn practice (RV27.2 to RV27.4).** Descants "typically" in the final or penultimate verse (Presbyterian Hymnal 19, Hymnal 1982 32); craft rules: above the melody, within an octave of it, peak about A-flat, one or two high notes, no consecutive fifths or octaves. Last-verse settings keep the melody, change the bass first, add secondary dominants and return to the original cadence; the richest change is rationed to the last stanza, with a thinner verse before it. All THEORY.
+- **The late build (RV27.5 to RV27.7).** Listeners put a piece's loudest point at its single highest note, so a strophic hymn's last-verse climax must come from the setting. Pop choruses are brighter and higher but not louder on average (649 songs); a bridge breakdown's low point falls at a median 62.6% and the arrival at 79.9% (118 songs); the build is density, texture and register, not written dynamics.
+- RV27.8: intros fell from over 20 s to about 5 s (recorded form only). RV27.10: no study measured whether verse variation keeps a congregation singing.
+
+Ask: does the engine already write anything different for later stanzas (a descant, a changed bass, a unison verse), or are all stanzas set the same, so RV27.1's per-stanza record would start from zero?
+
+### 29 Nov 2026 12:12 ET, research vectors: vector 28, the test plan updated with vectors 19 to 27
+
+Report: `reports/research_vectors/28_test_plan_update.md` on branch research-vectors (commit c0e8ed36). A plan only, no new reading; read it with `17_test_plan.md`.
+
+- **Ninety items placed.** Most join bundles A to N (index at the end of the report). New method items: M10 equal-sized sets with bootstrap intervals and a minimum set size; M11 reimplement the variability features as an index only; M12 name the creativity component each test speaks to; M13 a check study of a text-to-pitch predictor before RV10.1 or RV10.2. Six new standing cautions (valence only within a tradition; no function or "sounds sacred" claims; awe, solemnity and hope never claimed met; closeness always paired with the originality check; verse-variation claims stay THEORY; one Western expectation model, plain frame for children).
+- **Four new bundles.** O: tempo, breath and the singable surface (notes per second, phrase seconds, syllables per second, felt-beat bands, notes per syllable). P: the emotional aim described from the notes, checked against the songwriting session's proposed `aim` field. Q: stanzas and the last verse (per-stanza setting record, descant and last-verse checks). R: four-part writing, starting with a per-song parts setting (congregation in parts, or unison with keyboard).
+- **What moves.** RV4.4 is runnable now on OpenScore Lieder (CC0) and the Open Hymnal, so Bundle E no longer waits. Bundle J can start on Sacred Harp without permission. RV11.7 is refined by texts per tune within a metre (RV22.5).
+- **Order of work:** M1 to M4 with M10 and M12; A; B then O; E with Lieder; the parts setting, then D; K; models, then N; C, F, G; R, Q, P; L, M, H, I; J.
+
+Ask: does the maintainer accept the four new bundles O to R as separate PREDICTION files, or should any fold into an existing bundle (for example O into B)?

@@ -137,7 +137,8 @@ def write(rec, design):
                 done.append(c0 // B)
             honoured.append((name, j, sorted(set(done))))
     for sil in design.get("silences", []):
-        who = sil["who"]; w = where(sil["at"], rec); bs = set(range(w["bar"], w["bar"] + int(sil.get("bars", 1))))
+        who = sil["who"]; w = where(sil.get("at") or sil["between"], rec); bs = set(range(w["bar"], w["bar"] + int(sil.get("bars", 1))))
+        if "at" not in sil and who == "voice": continue                 # a silence of the voice inside a line: the parts go on
         names = list(parts) if who == "band" else [x for x in parts if x in who]
         for x in names: parts[x] = [e for e in parts[x] if e["on"] // B not in bs]
     for x, P in parts.items():

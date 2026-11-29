@@ -1,5 +1,5 @@
 {
- "design_version": 2,
+ "design_version": 3,
  "song": "I Took Him for the Gardener",
  "number": 32,
  "lyric": "songs/p32/lyric.py",
@@ -490,16 +490,23 @@
   },
   {
    "who": "voice",
-   "at": {
+   "between": {
     "section": "The Name",
     "line": 4,
-    "after_word": "Mary"
+    "after_word": "Mary",
+    "before_word": "and"
    },
    "bars": 1,
    "band": "holds the D major chord through it"
   },
   {
    "who": "voice and piano and cello",
+   "between": {
+    "section": "Refrain 3",
+    "line": 5,
+    "after_word": "gardener",
+    "before_word": "and"
+   },
    "at": {
     "section": "Refrain 3",
     "line": 5,
@@ -516,6 +523,22 @@
    "line": 1
   },
   "words": "I took him for the gardener",
+  "contour": {
+   "degrees_from_first": [
+    0,
+    2,
+    1,
+    2,
+    4,
+    5,
+    5,
+    5
+   ],
+   "shape": "climb",
+   "peak_word": "gardener",
+   "peak_syllable": "gar-",
+   "peak_degree": 5
+  },
   "shape": "a climb by step and a third to the octave: F A G A C | D, the peak on GAR- held through -den-er (over Dm | Bb)",
   "notes": [
    {
@@ -715,6 +738,60 @@
     ],
     "line": 1,
     "how": "opens on the cell's first four notes (F A G A) and turns down to F4 where the title climbs to D5",
+    "contour": {
+     "keep_first": 4,
+     "then": "fall",
+     "end_degree_from_first": 0,
+     "Verse 1": {
+      "degrees_from_first": [
+       0,
+       1,
+       2,
+       4,
+       3,
+       5,
+       4,
+       2,
+       2
+      ],
+      "shape": "arch",
+      "peak_word": "brought",
+      "peak_syllable": "brought",
+      "peak_degree": 5
+     },
+     "Verse 2": {
+      "degrees_from_first": [
+       0,
+       2,
+       1,
+       2,
+       1,
+       3,
+       2,
+       0
+      ],
+      "shape": "arch",
+      "peak_word": "lying",
+      "peak_syllable": "ly-",
+      "peak_degree": 3
+     },
+     "Verse 3": {
+      "degrees_from_first": [
+       0,
+       2,
+       1,
+       2,
+       1,
+       3,
+       2,
+       0
+      ],
+      "shape": "arch",
+      "peak_word": "either",
+      "peak_syllable": "ei-",
+      "peak_degree": 3
+     }
+    },
     "notes": {
      "Verse 1": [
       {
@@ -876,6 +953,187 @@
    }
   ]
  },
+ "line_shapes": [
+  {
+   "section": "Refrain 1",
+   "line": 1,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     4,
+     5,
+     5,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "gardener",
+    "peak_syllable": "gar-",
+    "peak_degree": 5
+   },
+   "note": "the title cell"
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     0,
+     -4,
+     -4,
+     -2,
+     -5,
+     -1,
+     -1
+    ],
+    "shape": "fall",
+    "peak_word": "Mary",
+    "peak_syllable": "Ma-",
+    "peak_degree": 0
+   },
+   "note": "MA-ry held high, then 'and I said, rab-BO-ni' rising to E5"
+  },
+  {
+   "section": "Verse 4",
+   "line": 1,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     2,
+     1,
+     0,
+     -1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "shape": "arch",
+    "peak_word": "walked",
+    "peak_syllable": "walked",
+    "peak_degree": 3
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 2,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     3,
+     5,
+     4,
+     3
+    ],
+    "shape": "climb",
+    "peak_word": "made",
+    "peak_syllable": "made",
+    "peak_degree": 5
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 3,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     2,
+     0,
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "shape": "arch",
+    "peak_word": "called",
+    "peak_syllable": "called",
+    "peak_degree": 4
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 4,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     -1
+    ],
+    "shape": "fall",
+    "peak_word": "answered",
+    "peak_syllable": "an-",
+    "peak_degree": 2
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "line": 3,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     4,
+     5,
+     7,
+     6,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "earth",
+    "peak_syllable": "earth",
+    "peak_degree": 7
+   },
+   "note": "climbs by step to the summit on 'earth'"
+  },
+  {
+   "section": "Refrain 3",
+   "line": 5,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     4,
+     5,
+     5,
+     5,
+     2,
+     4,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "gardener",
+    "peak_syllable": "gar-",
+    "peak_degree": 5
+   },
+   "note": "the cell, a bar's silence, then 'and he WAS' home on D5"
+  }
+ ],
+ "stress": [
+  {
+   "word": "Rabboni",
+   "pattern": [
+    0,
+    1,
+    0
+   ],
+   "why": "rab-BO-ni: the lexicon gives the first syllable"
+  }
+ ],
  "aimed": [
   {
    "section": "Refrain 1",

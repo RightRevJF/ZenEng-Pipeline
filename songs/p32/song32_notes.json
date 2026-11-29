@@ -1,0 +1,1209 @@
+{
+ "song": "I Took Him for the Gardener",
+ "unit": "eighth (6/8 bar = 6)",
+ "source": "Writes songs/p32/song32_notes.json: song 32's sung notes as data (section, line from 1, syllable, on, dur, midi), as far as the repo",
+ "lines": [
+  {
+   "section": "Verse 1",
+   "line": 1,
+   "words": "It was still dark. I brought the spices;",
+   "line_start": 24,
+   "kind": "exact",
+   "why": "designed: the seed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "it",
+     "on": 22,
+     "dur": 1,
+     "midi": 62
+    },
+    {
+     "syllable": 2,
+     "text": "was",
+     "on": 23,
+     "dur": 1,
+     "midi": 64
+    },
+    {
+     "syllable": 3,
+     "text": "still",
+     "on": 24,
+     "dur": 3,
+     "midi": 65
+    },
+    {
+     "syllable": 4,
+     "text": "dark",
+     "on": 27,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "i",
+     "on": 29,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 6,
+     "text": "brought",
+     "on": 30,
+     "dur": 2,
+     "midi": 70
+    },
+    {
+     "syllable": 7,
+     "text": "the",
+     "on": 32,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 8,
+     "text": "spices",
+     "on": 33,
+     "dur": 1,
+     "midi": 65
+    },
+    {
+     "syllable": 9,
+     "text": "spices",
+     "on": 34,
+     "dur": 1,
+     "midi": 65
+    }
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "line": 2,
+   "words": "I knew how to wash the dead.",
+   "line_start": 36,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "line": 3,
+   "words": "I'd tied my hair back for the work,",
+   "line_start": 48,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "line": 4,
+   "words": "and the stone was moved instead.",
+   "line_start": 60,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 1",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "line_start": 72,
+   "kind": "exact",
+   "why": "designed: the title cell",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 71,
+     "dur": 1,
+     "midi": 65
+    },
+    {
+     "syllable": 2,
+     "text": "took",
+     "on": 72,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "him",
+     "on": 74,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "for",
+     "on": 75,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "the",
+     "on": 77,
+     "dur": 1,
+     "midi": 72
+    },
+    {
+     "syllable": 6,
+     "text": "gardener",
+     "on": 78,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 7,
+     "text": "gardener",
+     "on": 79,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "gardener",
+     "on": 80,
+     "dur": 1,
+     "midi": 74
+    }
+   ]
+  },
+  {
+   "section": "Refrain 1",
+   "line": 2,
+   "words": "the first one out at dawn;",
+   "line_start": 84,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 1",
+   "line": 3,
+   "words": "I said, sir, if you carried him,",
+   "line_start": 96,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 1",
+   "line": 4,
+   "words": "just tell me where he's gone.",
+   "line_start": 108,
+   "kind": "exact",
+   "why": "hand edit (finalize_p32.py 1)",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "just",
+     "on": 107,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 2,
+     "text": "tell",
+     "on": 108,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "me",
+     "on": 110,
+     "dur": 1,
+     "midi": 72
+    },
+    {
+     "syllable": 4,
+     "text": "where",
+     "on": 111,
+     "dur": 2,
+     "midi": 74
+    },
+    {
+     "syllable": 5,
+     "text": "he's",
+     "on": 113,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 6,
+     "text": "gone",
+     "on": 114,
+     "dur": 4,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "line": 1,
+   "words": "I found his linen lying flat,",
+   "line_start": 120,
+   "kind": "exact",
+   "why": "designed: the seed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 119,
+     "dur": 1,
+     "midi": 65
+    },
+    {
+     "syllable": 2,
+     "text": "found",
+     "on": 120,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "his",
+     "on": 122,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "linen",
+     "on": 123,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "linen",
+     "on": 125,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 6,
+     "text": "lying",
+     "on": 126,
+     "dur": 2,
+     "midi": 70
+    },
+    {
+     "syllable": 7,
+     "text": "lying",
+     "on": 128,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 8,
+     "text": "flat",
+     "on": 129,
+     "dur": 1,
+     "midi": 65
+    }
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "line": 2,
+   "words": "the cloth that wrapped his head",
+   "line_start": 132,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "line": 3,
+   "words": "folded in a place by itself,",
+   "line_start": 144,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "line": 4,
+   "words": "as if he'd made the bed.",
+   "line_start": 156,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 2",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "line_start": 168,
+   "kind": "exact",
+   "why": "designed: the title cell",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 167,
+     "dur": 1,
+     "midi": 65
+    },
+    {
+     "syllable": 2,
+     "text": "took",
+     "on": 168,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "him",
+     "on": 170,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "for",
+     "on": 171,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "the",
+     "on": 173,
+     "dur": 1,
+     "midi": 72
+    },
+    {
+     "syllable": 6,
+     "text": "gardener",
+     "on": 174,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 7,
+     "text": "gardener",
+     "on": 175,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "gardener",
+     "on": 176,
+     "dur": 1,
+     "midi": 74
+    }
+   ]
+  },
+  {
+   "section": "Refrain 2",
+   "line": 2,
+   "words": "the first one out at dawn;",
+   "line_start": 180,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 2",
+   "line": 3,
+   "words": "I said, sir, if you carried him,",
+   "line_start": 192,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 2",
+   "line": 4,
+   "words": "just tell me where he's gone.",
+   "line_start": 204,
+   "kind": "exact",
+   "why": "hand edit (finalize_p32.py 1); the last note's length as the pick had it, not recorded",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "just",
+     "on": 203,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 2,
+     "text": "tell",
+     "on": 204,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "me",
+     "on": 206,
+     "dur": 1,
+     "midi": 72
+    },
+    {
+     "syllable": 4,
+     "text": "where",
+     "on": 207,
+     "dur": 2,
+     "midi": 74
+    },
+    {
+     "syllable": 5,
+     "text": "he's",
+     "on": 209,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 6,
+     "text": "gone",
+     "on": 210,
+     "dur": null,
+     "midi": 69
+    }
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "line": 1,
+   "words": "Two sat in white on either side,",
+   "line_start": 240,
+   "kind": "exact",
+   "why": "designed: the seed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "two",
+     "on": 239,
+     "dur": 1,
+     "midi": 65
+    },
+    {
+     "syllable": 2,
+     "text": "sat",
+     "on": 240,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "in",
+     "on": 242,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "white",
+     "on": 243,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "on",
+     "on": 245,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 6,
+     "text": "either",
+     "on": 246,
+     "dur": 2,
+     "midi": 70
+    },
+    {
+     "syllable": 7,
+     "text": "either",
+     "on": 248,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 8,
+     "text": "side",
+     "on": 249,
+     "dur": 1,
+     "midi": 65
+    }
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "line": 2,
+   "words": "with no one in between;",
+   "line_start": 252,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "line": 3,
+   "words": "they asked me why I cried. I turned,",
+   "line_start": 264,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "line": 4,
+   "words": "and someone stood among the trees.",
+   "line_start": 276,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "The Name",
+   "line": 1,
+   "words": "He asked me who I came to find;",
+   "line_start": 288,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "The Name",
+   "line": 2,
+   "words": "I said, just give me back the body.",
+   "line_start": 300,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "The Name",
+   "line": 3,
+   "words": "And then he only said my name.",
+   "line_start": 312,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "words": "Mary. And I said, Rabboni.",
+   "line_start": 324,
+   "kind": "exact",
+   "why": "designed: MARY",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "mary",
+     "on": 324,
+     "dur": 4,
+     "midi": 78
+    },
+    {
+     "syllable": 2,
+     "text": "mary",
+     "on": 328,
+     "dur": 1,
+     "midi": 78
+    },
+    {
+     "syllable": 3,
+     "text": "and",
+     "on": 337,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 4,
+     "text": "i",
+     "on": 338,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 5,
+     "text": "said",
+     "on": 339,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 6,
+     "text": "rabboni",
+     "on": 341,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 7,
+     "text": "rabboni",
+     "on": 342,
+     "dur": 2,
+     "midi": 76
+    },
+    {
+     "syllable": 8,
+     "text": "rabboni",
+     "on": 344,
+     "dur": 1,
+     "midi": 76
+    }
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "line": 1,
+   "words": "God walked the first garden in the evening",
+   "line_start": 348,
+   "kind": "exact",
+   "why": "designed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "god",
+     "on": 347,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 2,
+     "text": "walked",
+     "on": 348,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 3,
+     "text": "the",
+     "on": 349,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 4,
+     "text": "first",
+     "on": 350,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 5,
+     "text": "garden",
+     "on": 351,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 6,
+     "text": "garden",
+     "on": 353,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 7,
+     "text": "in",
+     "on": 354,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 8,
+     "text": "the",
+     "on": 355,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 9,
+     "text": "evening",
+     "on": 357,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 10,
+     "text": "evening",
+     "on": 358,
+     "dur": 1,
+     "midi": 74
+    }
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "line": 2,
+   "words": "and called the man he'd made by name;",
+   "line_start": 360,
+   "kind": "exact",
+   "why": "designed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "and",
+     "on": 360,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 2,
+     "text": "called",
+     "on": 361,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 3,
+     "text": "the",
+     "on": 362,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 4,
+     "text": "man",
+     "on": 363,
+     "dur": 2,
+     "midi": 71
+    },
+    {
+     "syllable": 5,
+     "text": "he'd",
+     "on": 365,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 6,
+     "text": "made",
+     "on": 366,
+     "dur": 2,
+     "midi": 76
+    },
+    {
+     "syllable": 7,
+     "text": "by",
+     "on": 368,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "name",
+     "on": 369,
+     "dur": 1,
+     "midi": 73
+    }
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "line": 3,
+   "words": "I walked this one in the dark and called,",
+   "line_start": 372,
+   "kind": "exact",
+   "why": "designed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 371,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 2,
+     "text": "walked",
+     "on": 372,
+     "dur": 2,
+     "midi": 74
+    },
+    {
+     "syllable": 3,
+     "text": "this",
+     "on": 374,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 4,
+     "text": "one",
+     "on": 375,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "in",
+     "on": 376,
+     "dur": 1,
+     "midi": 71
+    },
+    {
+     "syllable": 6,
+     "text": "the",
+     "on": 377,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 7,
+     "text": "dark",
+     "on": 378,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "and",
+     "on": 379,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 9,
+     "text": "called",
+     "on": 380,
+     "dur": 1,
+     "midi": 76
+    }
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "line": 4,
+   "words": "and he answered with my name.",
+   "line_start": 384,
+   "kind": "exact",
+   "why": "designed",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "and",
+     "on": 382,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 2,
+     "text": "he",
+     "on": 383,
+     "dur": 1,
+     "midi": 76
+    },
+    {
+     "syllable": 3,
+     "text": "answered",
+     "on": 384,
+     "dur": 2,
+     "midi": 78
+    },
+    {
+     "syllable": 4,
+     "text": "answered",
+     "on": 386,
+     "dur": 1,
+     "midi": 78
+    },
+    {
+     "syllable": 5,
+     "text": "with",
+     "on": 387,
+     "dur": 2,
+     "midi": 76
+    },
+    {
+     "syllable": 6,
+     "text": "my",
+     "on": 389,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 7,
+     "text": "name",
+     "on": 390,
+     "dur": 4,
+     "midi": 73
+    }
+   ]
+  },
+  {
+   "section": "Refrain 3",
+   "line": 1,
+   "words": "I took him for the gardener,",
+   "line_start": 396,
+   "kind": "exact",
+   "why": "designed: the cell in D major",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 395,
+     "dur": 1,
+     "midi": 66
+    },
+    {
+     "syllable": 2,
+     "text": "took",
+     "on": 396,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "him",
+     "on": 398,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "for",
+     "on": 399,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "the",
+     "on": 401,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 6,
+     "text": "gardener",
+     "on": 402,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 7,
+     "text": "gardener",
+     "on": 403,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "gardener",
+     "on": 404,
+     "dur": 1,
+     "midi": 74
+    }
+   ]
+  },
+  {
+   "section": "Refrain 3",
+   "line": 2,
+   "words": "the first one out at dawn,",
+   "line_start": 408,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 3",
+   "line": 3,
+   "words": "his hands in the earth again,",
+   "line_start": 420,
+   "kind": "exact",
+   "why": "designed: EARTH",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "his",
+     "on": 419,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 2,
+     "text": "hands",
+     "on": 420,
+     "dur": 3,
+     "midi": 74
+    },
+    {
+     "syllable": 3,
+     "text": "in",
+     "on": 423,
+     "dur": 1,
+     "midi": 76
+    },
+    {
+     "syllable": 4,
+     "text": "the",
+     "on": 425,
+     "dur": 1,
+     "midi": 78
+    },
+    {
+     "syllable": 5,
+     "text": "earth",
+     "on": 426,
+     "dur": 2,
+     "midi": 81
+    },
+    {
+     "syllable": 6,
+     "text": "again",
+     "on": 428,
+     "dur": 1,
+     "midi": 79
+    },
+    {
+     "syllable": 7,
+     "text": "again",
+     "on": 429,
+     "dur": 2,
+     "midi": 78
+    }
+   ]
+  },
+  {
+   "section": "Refrain 3",
+   "line": 4,
+   "words": "come back to tend his own.",
+   "line_start": 432,
+   "kind": "described",
+   "songbook": [
+    "(no description)"
+   ]
+  },
+  {
+   "section": "Refrain 3",
+   "line": 5,
+   "words": "I took him for the gardener, and he was.",
+   "line_start": 444,
+   "kind": "exact",
+   "why": "designed: the cell, a bar's silence, and he WAS",
+   "notes": [
+    {
+     "syllable": 1,
+     "text": "i",
+     "on": 443,
+     "dur": 1,
+     "midi": 66
+    },
+    {
+     "syllable": 2,
+     "text": "took",
+     "on": 444,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 3,
+     "text": "him",
+     "on": 446,
+     "dur": 1,
+     "midi": 67
+    },
+    {
+     "syllable": 4,
+     "text": "for",
+     "on": 447,
+     "dur": 2,
+     "midi": 69
+    },
+    {
+     "syllable": 5,
+     "text": "the",
+     "on": 449,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 6,
+     "text": "gardener",
+     "on": 450,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 7,
+     "text": "gardener",
+     "on": 451,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 8,
+     "text": "gardener",
+     "on": 452,
+     "dur": 1,
+     "midi": 74
+    },
+    {
+     "syllable": 9,
+     "text": "and",
+     "on": 460,
+     "dur": 1,
+     "midi": 69
+    },
+    {
+     "syllable": 10,
+     "text": "he",
+     "on": 461,
+     "dur": 1,
+     "midi": 73
+    },
+    {
+     "syllable": 11,
+     "text": "was",
+     "on": 462,
+     "dur": 5,
+     "midi": 74
+    }
+   ]
+  }
+ ],
+ "missing": [
+  "Verse 1 line 2",
+  "Verse 1 line 3",
+  "Verse 1 line 4",
+  "Refrain 1 line 2",
+  "Refrain 1 line 3",
+  "Verse 2 line 2",
+  "Verse 2 line 3",
+  "Verse 2 line 4",
+  "Refrain 2 line 2",
+  "Refrain 2 line 3",
+  "Verse 3 line 2",
+  "Verse 3 line 3",
+  "Verse 3 line 4",
+  "The Name line 1",
+  "The Name line 2",
+  "The Name line 3",
+  "Refrain 3 line 2",
+  "Refrain 3 line 4"
+ ],
+ "counts": {
+  "lines": 33,
+  "exact": 15,
+  "notes_exact": 121
+ }
+}

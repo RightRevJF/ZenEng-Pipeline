@@ -17,8 +17,10 @@ Proposed by the songwriting session, 29 Nov 2026, at the maintainer's 09:45 ask 
 | `tempo[]` | `from` a position: dotted quarter or quarter, `mark` | carry each change in the record and the score |
 | `dynamics[]` | a mark per section (and velocity), plus `change` entries at positions | carry them in the record (the parts' levels) and the score |
 | `summit` | the one top note: position, optional pitch, `once` | that syllable holds the song's highest pitch, alone (749.286) |
-| `silences[]` | `who` (band, voice, named players), `at`, `bars`, what still sounds | nobody named plays there; what is named holds |
+| `silences[]` | `who` (band, voice, named players), `at` (a bar) and/or `between: {section, line, after_word, before_word}` (a silence inside a line), `bars`, what still sounds | nobody named plays there; what is named holds; a `between` silence leaves that much time between the two words |
 | `title_cell` | the line, its `shape` in words, optional `notes`; `returns[]` (where, `how`: same, in the new key, then...); `seeds[]` (lines that open on the cell and turn away) | write the cell once, then return it as listed, and seed the listed lines |
+| `title_cell.contour`, `line_shapes[]` (added 29 Nov at the maintainer's ask) | a line's shape for the engine to write to: `contour: {degrees_from_first: [scale steps from the line's first sung note], shape: climb, arch or fall, peak_word, peak_syllable, peak_degree}`; `line_shapes[]` gives it for any line by section and line | write the line to that shape, its peak on that word; seeds give `keep_first` n and `then` |
+| `stress[]` (added 29 Nov) | `{word, pattern: [0, 1, 0], why}` where the lexicon is wrong | set the word with that stress |
 | `aimed[]` | a word and what it `lands` on (a pitch or a degree), `over` a chord, `where` in the line | that syllable lands as named |
 | `designed_lines` | lines whose notes are given outright (song 32 had nine) | open question, below |
 | `line_plans` | per section: which lines are the cell, seeded, designed or searched, and the searched lines' centre | (guidance for the search) |

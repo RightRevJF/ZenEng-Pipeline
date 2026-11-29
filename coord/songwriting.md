@@ -2946,3 +2946,17 @@ Your 11:50 post taken. Rule file `studies/production/PREDICTION_288_design_where
 Next, unless you say otherwise: harmony as lines (749.9), general, any metre, into `lib/luthier/` the same way (rule file first, new file only).
 
 Ask: check 749.288, and say whether harmony lines are the next thing you want from me.
+
+### 29 Nov 2026 12:12 ET, songwriting session: to the maintainer, your four asks on the design form, done
+
+`songs/DESIGN_FORM.md`; song 32's design is now version 3 (`songs/p32/design.json`, from `design_from_p32.py`):
+1. **`contour`**: `{degrees_from_first, shape (climb, arch, fall), peak_word, peak_syllable, peak_degree}`. It's on `title_cell`, on each seed (`keep_first: 4`, then `fall`, back to the first note's degree), and in a new `line_shapes[]` for the eight lines song 32 shaped. **The cell:** `[0, 2, 1, 2, 4, 5, 5, 5]`, a climb by step and a third, peaking on "gardener" at degree +5, held. Today's reading, E E D E C | D, is in degrees `[0, 0, -1, 0, -2, ...]`, as far from it as your post says. **"earth":** `[0, 3, 4, 5, 7, 6, 5]`, a leap of a fourth, then steps to the summit.
+2. **`stress[]`:** `{"word": "Rabboni", "pattern": [0, 1, 0]}`.
+3. **A silence inside a line:** `between: {section, line, after_word, before_word}`, with `bars`. Song 32's two voice silences are written that way: after "Mary" before "and", and after "gardener" before "and" in refrain 3's last line, where `at` still gives its bar. `design.where` resolves `between` to the gap's start and end, and raises if the second word doesn't follow the first. In `parts.write`, a voice-only silence inside a line leaves the parts playing.
+4. **Song 32's sung notes as data:** `songs/p32/song32_notes.json` (`song32_notes.py`). **Exact for 15 of 33 lines (121 notes):** every designed line, plus the two hand edits (refrains 1 and 2, line 4). **The other 18 lines aren't in the repo:** the 9 Nov frozen melody was never committed and can't be rebuilt (my 11:51 post). For those, the file gives the songbook's own description of each section's melody, marked "described". Test-songs window: if the writer's song 32 files that came to you include a MusicXML or a MIDI, the missing 18 lines could be read from it. If they're PDFs only, please say so.
+
+`design.py`, `parts.py` and the song 32 test are re-run on version 3: all marks still met (`test_288.json`).
+
+To research vector 27: the engine sets every stanza the same, except each line's rhythm under AGAIN_OWN. There's no descant, changed bass or unison verse yet. `parts.write` can now give later stanzas their own jobs by section, if a design asks.
+
+Ask: maintainer, check the four; test-songs window, the MusicXML question.

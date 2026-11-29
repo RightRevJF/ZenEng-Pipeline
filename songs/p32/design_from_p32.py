@@ -6,8 +6,34 @@ import json, os
 PN = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "G#", "A", "Bb", "B"]
 def nm(p): return f"{PN[p % 12]}{p // 12 - 1}"
 def notes(cell): return [dict(on=o, dur=d, midi=p, name=nm(p)) for o, d, p in cell]
+DMIN_L = [2, 4, 5, 7, 9, 10, 0]; DMAJ_L = [2, 4, 6, 7, 9, 11, 1]
+def deg(p, scale):
+    """the scale degree of a pitch counted from the tonic (scale[0]) at C-1, so differences are steps of the scale"""
+    n = p - scale[0]; o, r = divmod(n, 12); pc = (scale[0] + r) % 12
+    i = scale.index(pc) if pc in scale else min(range(7), key=lambda k: abs(((scale[k] - scale[0]) % 12) - r))
+    return o * 7 + i
+def contour(cell, words, scale, shape):
+    """scale-degree steps from the line's first sung note (0 = the first note), the shape in words, and the peak's word"""
+    ds = [deg(p, scale) for _, _, p in cell]; d0 = ds[0]; top = max(p for _, _, p in cell)
+    k = [p for _, _, p in cell].index(top)
+    whole = []; cur = []
+    for w in words:
+        cur.append(w)
+        if not w.endswith("-"): whole += ["".join(x.strip("-") for x in cur)] * len(cur); cur = []
+    return dict(degrees_from_first=[d - d0 for d in ds], shape=shape, peak_word=whole[k], peak_syllable=words[k], peak_degree=ds[k] - d0)
 MAJ = {5: 6, 0: 1, 10: 11}
 def to_major(p): return p + 1 if p % 12 in MAJ else p
+W_CELL = ["I", "took", "him", "for", "the", "gar-", "-den-", "-er"]
+W_EARTH = ["his", "hands", "in", "the", "earth", "a-", "-gain"]
+W_MARY = ["Ma-", "-ry", "and", "I", "said", "rab-", "-bo-", "-ni"]
+W_GOD = ["God", "walked", "the", "first", "gar-", "-den", "in", "the", "eve-", "-ning"]
+W_V4L2 = ["and", "called", "the", "man", "he'd", "made", "by", "name"]
+W_V4L3 = ["I", "walked", "this", "one", "in", "the", "dark", "and", "called"]
+W_V4L4 = ["and", "he", "an-", "-swered", "with", "my", "name"]
+W_LAST5 = W_CELL + ["and", "he", "was"]
+W_SEED_V1 = ["it", "was", "still", "dark", "I", "brought", "the", "spi-", "-ces"]
+W_SEED_V2 = ["I", "found", "his", "lin-", "-en", "ly-", "-ing", "flat"]
+W_SEED_V3 = ["Two", "sat", "in", "white", "on", "ei-", "-ther", "side"]
 # ---- copied verbatim from melody_p32.py (lines 41-46, 536-545) ----
 VERSE = [["Dm", "Bb"], ["Gm", "A"], ["Dm", "F"], ["Gm", "A"]]
 REF = [["Dm", "Bb"], ["Gm", "F"], ["Bb", "C"], ["Gm", "A"]]
@@ -34,7 +60,7 @@ def sec(name, chords=None, lines=None, bars=None, scale="D minor", lo=62, cap=No
     else: d.update(lines=lines, chords_by_line=chords, range=dict(low=dict(midi=lo, name=nm(lo)), cap=dict(midi=cap, name=nm(cap))))
     return d
 D = {
- "design_version": 2,
+ "design_version": 3,
  "song": "I Took Him for the Gardener", "number": 32, "lyric": "songs/p32/lyric.py",
  "source": "read from songs/p32/melody_p32.py and songs/p32/build_p32.py (9 Nov 2026); the writer's choices in songs/p32/intake.py",
  "what_it_means": {"story": "Mary Magdalene at the tomb, first person (John 20:1-18)",
@@ -64,9 +90,10 @@ D = {
             "why": "his hands in the earth again: the gardener; the song's one top note"},
  "silences": [
      {"who": "band", "at": {"section": "The Name", "line": 3, "bar_of_line": 2}, "bars": 1, "chord": "N.C. (A implied)", "voice": "sings 'said my name' alone"},
-     {"who": "voice", "at": {"section": "The Name", "line": 4, "after_word": "Mary"}, "bars": 1, "band": "holds the D major chord through it"},
-     {"who": "voice and piano and cello", "at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "bars": 1, "band": "the strings alone hold A", "then": "'and he WAS'"}],
+     {"who": "voice", "between": {"section": "The Name", "line": 4, "after_word": "Mary", "before_word": "and"}, "bars": 1, "band": "holds the D major chord through it"},
+     {"who": "voice and piano and cello", "between": {"section": "Refrain 3", "line": 5, "after_word": "gardener", "before_word": "and"}, "at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "bars": 1, "band": "the strings alone hold A", "then": "'and he WAS'"}],
  "title_cell": {"line": {"section": "Refrain 1", "line": 1}, "words": "I took him for the gardener",
+                "contour": contour(TITLE_CELL, W_CELL, DMIN_L, "climb"),
                 "shape": "a climb by step and a third to the octave: F A G A C | D, the peak on GAR- held through -den-er (over Dm | Bb)",
                 "notes": notes(TITLE_CELL),
                 "returns": [{"section": "Refrain 2", "line": 1, "how": "the same notes"},
@@ -74,7 +101,19 @@ D = {
                             {"section": "Refrain 3", "line": 5, "how": "in D major, then a bar of silence, then 'and he WAS' on D5 over D, closed", "notes": notes(LAST5)},
                             {"section": "Coda", "how": "the piano alone states it in D major (refrain 3's line 1 notes)"}],
                 "seeds": [{"sections": ["Verse 1", "Verse 2", "Verse 3"], "line": 1, "how": "opens on the cell's first four notes (F A G A) and turns down to F4 where the title climbs to D5",
+                           "contour": {"keep_first": 4, "then": "fall", "end_degree_from_first": 0,
+                                       "Verse 1": contour(SEED_V1, W_SEED_V1, DMIN_L, "arch"), "Verse 2": contour(SEED8, W_SEED_V2, DMIN_L, "arch"), "Verse 3": contour(SEED8, W_SEED_V3, DMIN_L, "arch")},
                            "notes": {"Verse 1": notes(SEED_V1), "Verse 2": notes(SEED8), "Verse 3": notes(SEED8)}}]},
+ "line_shapes": [
+     {"section": "Refrain 1", "line": 1, "contour": contour(TITLE_CELL, W_CELL, DMIN_L, "climb"), "note": "the title cell"},
+     {"section": "The Name", "line": 4, "contour": contour(MARY, W_MARY, DMAJ_L, "fall"), "note": "MA-ry held high, then 'and I said, rab-BO-ni' rising to E5"},
+     {"section": "Verse 4", "line": 1, "contour": contour(GOD, W_GOD, DMAJ_L, "arch")},
+     {"section": "Verse 4", "line": 2, "contour": contour(V4L2, W_V4L2, DMAJ_L, "climb")},
+     {"section": "Verse 4", "line": 3, "contour": contour(V4L3, W_V4L3, DMAJ_L, "arch")},
+     {"section": "Verse 4", "line": 4, "contour": contour(V4L4, W_V4L4, DMAJ_L, "fall")},
+     {"section": "Refrain 3", "line": 3, "contour": contour(EARTH, W_EARTH, DMAJ_L, "climb"), "note": "climbs by step to the summit on 'earth'"},
+     {"section": "Refrain 3", "line": 5, "contour": contour(LAST5, W_LAST5, DMAJ_L, "climb"), "note": "the cell, a bar's silence, then 'and he WAS' home on D5"}],
+ "stress": [{"word": "Rabboni", "pattern": [0, 1, 0], "why": "rab-BO-ni: the lexicon gives the first syllable"}],
  "aimed": [
      {"section": "Refrain 1", "line": 2, "word": "dawn", "lands": {"midi": 69, "name": "A4"}, "over": "F", "where": "the line's second downbeat", "meaning": "the fifth: light coming", "also": "Refrain 2"},
      {"section": "Refrain 1", "line": 4, "word": "gone", "lands": {"midi": 69, "name": "A4"}, "over": "A", "meaning": "a half cadence: she does not know where he is", "also": "Refrain 2"},
