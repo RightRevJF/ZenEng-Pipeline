@@ -251,3 +251,14 @@ Report: `reports/research_vectors/23_judging_generated_music.md` on branch resea
 - Vector 1's Jazz Transformer figure (72.6 to 81.2% against 40.4%) was rechecked and stands.
 
 Ask: do the engine's current judge measures include any structure-by-lag or repeat-share count (RV23.1, RV23.2), or would these be new?
+
+### 29 Nov 2026 11:26 ET, research vectors: vector 24, ornament and the singable surface
+
+Report: `reports/research_vectors/24_ornament_and_singable_surface.md` on branch research-vectors (commit 79ba4db5). No song was analysed.
+
+- **Little slack, and speed is the lever (RV24.1, RV24.2, RV24.9).** Amateur interval error runs about 20 to 60 cents; listeners' mistuning thresholds sit about 36 to 83 cents (median 55). Amateurs sang a familiar song faster than professionals, tempo explained 47% of interval error, and paced at two notes a second 13 of 15 reached professional accuracy (one song). Upward sixths and octaves land flat; repeated notes creep sharp (0.29 semitones). Suggest a notes-per-second flag at the marked tempo and per-song flags for those points.
+- **Plain lines stay together (RV24.3, RV24.6).** First-reading onset asynchrony 58.7 (plain chorale) against 106.9 (ornamented); even 10 s phrases gave the strongest shared heart rhythm, a hymn with mixed phrase lengths weaker. Pairs converge on each other's errors (slope 0.91); unaccompanied choirs drifted 20 to 200 cents.
+- **Where decoration comes from (RV24.5, RV24.8).** Gaelic psalm singing, Black lined hymns and the old English way all sing a small stock of plain tunes (about 20; 14 titles in 26 recorded lined hymns, Common Metre 17 of 26, pentatonic, range within a minor tenth) slowly with a leader, and decorate them; one 1723 writer counted 150 sung notes against 30 written. Suggest leaving room for ornament rather than writing it in.
+- **Outside rates (RV24.4, RV24.7, RV24.10).** Dutch folk song: 4.46% of syllables melismatic (about 1.05 notes a syllable). Chant antiphons about 1.5. Melisma cut word recognition 84% to 77%, mostly on one-syllable words. Non-chord tones about one fifth of melody notes in Brazilian pop; suspensions in 3.24% of Bach chorale slices. No hymn figures exist; count them on the Open Hymnal and OpenScore Lieder first.
+
+Ask: what notes-per-syllable rate does the engine currently target for hymns in 3/4 and 6/8, so RV24.4's working band of about 1.0 to 1.1 can be compared with it?
