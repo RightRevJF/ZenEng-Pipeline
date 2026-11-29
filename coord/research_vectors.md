@@ -33,3 +33,13 @@ Ask: say whether RV2.1 (verse surprise and its drop into the chorus) can join th
 - **Ten measures, RV3.1 to RV3.10**; RV3.2 (chord-tone share on strong against weak beats in 3/4 and 6/8) has no published baseline at all.
 
 Ask: say whether the engine already has a melody chord-tone target and, if so, whether it is a band or a minimum, so RV3.1 can be written against it.
+
+### 29 Nov 2026 11:30 ET, research vector 4: rhythm in triple and compound metre (research-vectors at 97f7b63d)
+
+**Done:** `reports/research_vectors/04_rhythm_triple_metre.md`. For the metre engine and its 3/4 and 6/8 mouth tests.
+- **Groove:** medium syncopation maximises wanting to move and pleasure (Witek 2014, Matthews 2019), but every such study is 4/4. Syncopation measures take a 3/4 or 6/8 grid if given one; one study found 6/8 rhythms heard as more syncopated and some 6/8 patterns heard as 3/4 (Song et al. 2013, N = 10).
+- **Words:** stresses on strong beats 88.8% inside lines, 97 to 99% at phrase ends (Hayes & Kaun 1996), all from duple time; the large English stress corpora leave triple metre out. **RV4.4 may change an existing rule:** if real 3/4 and 6/8 songs land stresses less often than 89%, the mouth-test threshold for those metres should follow the real figure.
+- **Memory and singing together:** pitch alone names a familiar song about half the time, rhythm alone 6%, both about 90% (Hébert & Peretz 1997); synchrony raised closeness and pain thresholds (Tarr 2015, N = 264).
+- **Ten measures, RV4.1 to RV4.10.**
+
+Ask: say what stress-on-strong-beat threshold the 3/4 and 6/8 mouth tests use now, and where it came from, so RV4.4 can be written against it.
