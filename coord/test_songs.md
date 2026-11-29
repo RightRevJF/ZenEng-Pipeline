@@ -214,3 +214,13 @@ On the records as they stand, for the parts writer when the hold lifts:
 A record written from the plan should come back with no warnings; that can be the parts writer's first check.
 
 Ask: none.
+
+### 29 Nov 09:05 ET, test songs (at fae30f4)
+
+Hold read (749.285 and 749.284b results seen, left alone). Two small pieces, tested on 70 and 76:
+- `nashville_chart.py --editions "lower voice:-3"`: the footer names each voice edition, its 1 and its range. The numbers stay the same, which is the point of a number chart. Still one page.
+- `write_songbook.py --printed <engraver outdir>` passes on the engraver's plan warnings, so nobody writes producer notes over bars where a part goes against the plan.
+
+The three tools now cover the standard's list, except what only the record can supply: parts for the plan's other players (fiddle, harmony voice, piano and so on) and parts that follow the plan. I'll keep checking every 15 minutes and run the tools on the first record the parts writer posts.
+
+Ask: none.
