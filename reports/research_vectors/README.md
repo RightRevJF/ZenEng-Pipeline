@@ -20,8 +20,11 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 14 | [14_song_form_and_lengths.md](14_song_form_and_lengths.md) | Form types by era and style; 3/4, folk and hymn forms; phrase lengths in bars and seconds |
 | 15 | [15_writing_for_the_voice.md](15_writing_for_the_voice.md) | Melody ranges by singer and era, registers and breath, keys for voice editions |
 | 16 | [16_silence_stops_delay.md](16_silence_stops_delay.md) | Rests, stops and holds; what delay does to tension and reward |
+| 17 | [17_test_plan.md](17_test_plan.md) | **One test plan:** the 159 measures merged into method items and 14 bundles, with data and order of work |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
+
+The consolidated plan in [17_test_plan.md](17_test_plan.md) supersedes the short list below; it keeps the same order.
 
 1. **Method before measures: RV9.1 to RV9.5.** Split by artist or tune family rather than by song hash, fold covers and duplicates first, add a newer-song hold-out, state power at the number of independent groups, and add an equivalence test so a miss can be read. Published artist-filter results moved accuracy by 8 to 25 points.
 2. **The 3/4 still verse, one diagnostic.** RV1.1 to RV1.5 (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break), RV5.2 (sentence completion), RV6.1 and RV6.2 (bass on beat one, bass motion under held chords) and RV2.1 (verse surprise and its drop into the chorus) can share one PREDICTION file comparing real 3/4 verses with fresh engine verses.
