@@ -31,3 +31,11 @@ After reading Windows 19.7 and 19.8 and Module 11.23: the per-phrase count is ta
 - harmonic: as the songwriting session prices the design's chords from 19.5 s2;
 - arrangement: 19.8 s2 and s3 (density tier and dynamic step against the type's rows), read from the design's players.
 Nominal DU against the ceiling is the rule, as 11.23 says; anything else is printed as information. The "unspent" flag of 11.23 is the Tradeoff Rule's other half and is reported at the hook. No surprise model is used: Window 46's is not in this repository.
+
+## Second addendum, 29 Nov, after the counter's first print and before any mark is read
+
+I wrote the counter (`lib/luthier/departure_reading.py`, reading only, writes no note) and printed it on the third and fifth readings to see that it ran. Form 2 as I wrote it above is wrong against the paper and I say so before anything is marked: I wrote "its peak on the 6th or 7th" and "crossing the passaggio at the peak" for every phrase, where 19.9 s2's table says "**hook** on 2nd scale degree", "**hook** on 6th or 7th scale degree" and "passaggio crossing **at hook**". Read my way, a soprano singing anywhere in her compass costs 2 DU a phrase (over twenty of thirty-three phrases), which prices nothing. Form 2 is therefore the table's own words:
+- the degree clauses and the break-crossing clause are counted **only at a hook moment**;
+- the leap clauses, the tessitura clauses, "peak well above passaggio" and "sustained high tessitura through full phrase" are counted on any phrase.
+A **hook moment** is what the design names: `departures.hook_moment` (for a Narrative, the interpretive line: 19.7 s1, 19.6 s7), the title lines, and the summit. A design that names no hook moment is read with the title lines and the summit only, and the record says so.
+The marks are unchanged. What the first print showed, the right way round or the wrong: in both readings the title line is among the cheapest phrases of the song and the spend peaks in Verse 4. That is recorded here so it cannot later be passed off as a prediction.
