@@ -33,7 +33,7 @@ Labels: MEASURED, THEORY, OUR INFERENCE. Every source was read through a summari
 
 | Finding | Measured on | N | Link | Label | Read how |
 |---|---|---|---|---|---|
-| Choosing the major cadence as happier: about zero for listeners with little Western exposure, about 1 for hymn-singing groups (whose hymnals are 86 to 92% major chords), 3.5 for Sydney non-musicians, 9.0 for musicians (logits) | Papua New Guinea and Sydney | 170 + 79 | [Smit et al. 2022, PLOS ONE](https://journals.plos.org/plosone/) | MEASURED | Via summariser |
+| Choosing the major cadence as happier: about zero for listeners with little Western exposure, about 1 for hymn-singing groups (whose hymnals are 86 to 92% major chords), 3.5 for Sydney non-musicians, 9.0 for musicians (logits) | Papua New Guinea and Sydney | 170 + 79 | Smit et al. 2022, PLOS ONE, "Emotional responses in Papua New Guinea show negligible evidence for a universal effect of major versus minor music" | MEASURED | Via summariser |
 | Mode changed valence for UK listeners but not for Kho or Kalash listeners | Harmonised melodies, Pakistan and UK | 101; 34; 34 | Athanasopoulos et al. 2021, PLOS ONE | MEASURED | Via summariser |
 | Mafa listeners recognised happy, sad and scary above chance, but the mode effect was much weaker than for Westerners and tempo did more | Western excerpts | 21 | Fritz et al. 2009, Current Biology | MEASURED | Press release and supplement |
 | Children use tempo before mode; mode from about 6 to 8 years | Developmental studies | — | Dalla Bella et al. 2001; Gerardi & Gerken 1995 | MEASURED | Abstracts |
