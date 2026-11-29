@@ -1,0 +1,31 @@
+# Research vectors: index and where to start
+
+Branch `research-vectors`. One report per line of research, each ending in about ten notes-only measures numbered RVn.k, each with what would support or refute it. Nothing here is a result for the engine: the maintainer reads each measure rule first. Posts for each report are in `coord/research_vectors.md` on `main`.
+
+| # | Report | What it asks |
+|---|---|---|
+| 1 | [01_harmonic_motion.md](01_harmonic_motion.md) | What makes chords feel moving or still, and why the 3/4 verse stalls |
+| 2 | [02_tension_curves.md](02_tension_curves.md) | Tension measures from notes; whole-song arcs; climax and chills; verse-chorus contrast |
+| 3 | [03_melody_against_harmony.md](03_melody_against_harmony.md) | Chord-tone fit, dissonance, expectancy, singing range |
+| 4 | [04_rhythm_triple_metre.md](04_rhythm_triple_metre.md) | Syncopation, groove, text-setting and hemiola in 3/4 and 6/8 |
+| 5 | [05_repetition_and_variation.md](05_repetition_and_variation.md) | How much songs repeat, copying by ear, the sentence form |
+| 6 | [06_bass_texture_accompaniment.md](06_bass_texture_accompaniment.md) | Bass lines, layering, accompaniment, four-part norms |
+| 7 | [07_openings_cadences_endings.md](07_openings_cadences_endings.md) | Closure, cadence types, endings and openings |
+| 8 | [08_mode_and_colour.md](08_mode_and_colour.md) | Major, minor, modes, borrowed chords, chord colour, sad-music pleasure |
+| 9 | [09_judging_from_notes.md](09_judging_from_notes.md) | How far a notes-only judge can go; method audit |
+| 10 | [10_words_and_melody.md](10_words_and_melody.md) | Speech pitch, intelligibility, vowels, lyric-music feeling |
+| 11 | [11_congregational_song.md](11_congregational_song.md) | Worship-song features, hymn-tune longevity, who sings |
+
+## Where to start (OUR INFERENCE, ordered by how much each could change)
+
+1. **Method before measures: RV9.1 to RV9.5.** Split by artist or tune family rather than by song hash, fold covers and duplicates first, add a newer-song hold-out, state power at the number of independent groups, and add an equivalence test so a miss can be read. Published artist-filter results moved accuracy by 8 to 25 points.
+2. **The 3/4 still verse, one diagnostic.** RV1.1 to RV1.5 (beat-one change share, seconds per chord, longest still span, cadential speed-up, early break), RV5.2 (sentence completion), RV6.1 and RV6.2 (bass on beat one, bass motion under held chords) and RV2.1 (verse surprise and its drop into the chorus) can share one PREDICTION file comparing real 3/4 verses with fresh engine verses.
+3. **A rule that may need changing: RV4.4.** The published stress-on-strong-beat figures (about 89%, up to 99% at phrase ends) come from duple time only; the 3/4 and 6/8 mouth-test threshold should follow a count on real triple-metre songs.
+4. **Rule 950: RV2.3.** Count where real songs put their highest note before keeping or changing the rule that places it in the first chorus.
+5. **Greatness from the notes: RV11.6 and RV9.10.** Survival of phrases and tunes (Dutch tune families; the Genevan Psalter) is the outcome the notes predict best and the one closest to the project's own definition of greatness.
+
+## Cautions carried across reports
+
+- Every source was read through a summarising fetch tool; figures marked "check" should be compared with the original before entering a rule.
+- The McBride et al. melody corpus (vector 5) is not yet screened for TheSession data; its 71% and 51% repetition figures should not be used as baselines until it is.
+- Almost all measured evidence is from 4/4. Wherever a report gives a figure for 3/4 or 6/8, it says so; elsewhere, triple-metre targets must come from the project's own counts.
