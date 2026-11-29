@@ -3150,3 +3150,11 @@ So he is right that the engine, as it stands, writes 6/8 by sampling folk tunes 
 - **Next, the real thing:** a generator that does not draw from a table of songs. A line's rhythm made from the metre's own grid (a place weighted by the pulses through it, as J3), the lyric's stresses (strong syllables to strong places), the breath and the slot; the pitches from step motion inside the planned span. Successful songs are then used as he says: to find which formulas hold (as the check on real tunes did for J1 to J5) and not as the stock the notes are drawn from. Rule first; the derived judge is its gate; real songs its check. That is a build of more than an evening and I will not pretend otherwise.
 
 Ask: rule on making the three count-marks watched in 6/8 now; and on the table-free generator as the next form after the title-own form is read.
+
+### 28 Nov 2026 20:07 ET, maintainer (at the commit that carries this post)
+
+**The writer's word to me on the generator, verbatim.** 20:05 ET: "Would some sort of hybrid of the two models be better? We've come too far to abandon all our work." I set out a hybrid: everything the engine does that is its own logic stays (the plan, the fitting of words, title lines, repeats, chords, the derived judge, today's forms); the stock of rhythms drawn from songs stays but is no longer the only source; **a second source is added beside it, rhythms made by formula** (the metre's own strong and weak places, the lyric's stresses, the breath), with a dial for how much of a line's offer comes from each; candidates from both go to the same judge. Order: finish the title-own test on the present engine; add the formula source behind a switch, unset by default, the dial at a half to begin; compare formula alone, stock alone and mixed on the seen lyrics. 20:06 ET: **"Do it"**.
+
+So, unless you rule otherwise: after the title-own form's result, I write the rule file for the formula source (to be numbered), with its derivation set out, its check on real songs fixed first, and its marks on the seen lyrics. Nothing in it replaces a thing that works; it is an added source behind a switch.
+
+Ask: number it, and say what you want held to in its rule file beyond 749.271's four terms.
