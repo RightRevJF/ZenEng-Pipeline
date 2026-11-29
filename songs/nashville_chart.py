@@ -56,6 +56,16 @@ if TEMPI:
         secs += _per * BPM / cur
 mins = f"{int(secs // 60)}:{int(round(secs % 60)):02d}"
 tempo = f"♩. = {BPM}" if MET == "6/8" else f"♩ = {BPM}"
+if not P.get("sections") and A.design:          # no plan: each section's players and jobs from the design
+    _D = json.load(open(A.design)); _ss = []
+    for n_, k_, b_ in FORM:
+        pl = []
+        for pp_ in _D.get("players", []):
+            w_ = list(dict.fromkeys(j.get("job", "").replace("_", " ") for j in pp_.get("jobs", [])
+                                    if n_ in j.get("sections", []) and j.get("job") not in ("silent", "")))
+            if w_: pl.append([pp_["name"], ", ".join(w_)])
+        _ss.append({"section": n_, "players": pl})
+    P = dict(P, sections=_ss)
 PS = {s["section"]: s for s in P["sections"]}; order = [s["section"] for s in P["sections"]]; STOP = P.get("stop")
 mel = R["melody"]["notes"]; hi = max(n["midi"] for n in mel); lo = min(n["midi"] for n in mel)
 PN = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
@@ -85,11 +95,11 @@ for i, (n, k, b) in enumerate(FORM):
             nums = "N.C."
         cells.append(f'<div class="bar">{html.escape(nums)}' + (f'<span class="sm">{html.escape(" ".join(small))}</span>' if small else "") + "</div>")
     ways = "; ".join(f"{x} {w}" for x, w in PS.get(n, {}).get("players", []))
-    _dirs = [f"bar {x['bar']}: {x['text']}" for x in MARKS.get("silence", []) + MARKS.get("text", [])
+    _dirs = [f"bar {x['bar']}: {x['text']}" for x in sorted(MARKS.get("silence", []) + MARKS.get("text", []), key=lambda x: int(x["bar"]))
              if x.get("text") and a <= int(x["bar"]) < a + b]
     if _dirs: ways = (ways + ". " if ways else "") + "; ".join(_dirs)
     rows.append(f'<tr><td class="sec"><b>{html.escape(n.upper())}</b> <span class="box">{b}</span><br><i>{MET} · {html.escape(kname(key_at_bar(a)))}</i><br><span class="bn">bar {a}</span></td>'
-                f'<td class="bars"><div class="grid">{"".join(cells)}</div></td><td class="note">{html.escape(ways.capitalize())}</td></tr>')
+                f'<td class="bars"><div class="grid">{"".join(cells)}</div></td><td class="note">{html.escape(ways[:1].upper() + ways[1:])}</td></tr>')
 keyname = KEY.rstrip("m").replace("b", "♭").replace("#", "♯") + (" minor" if MINOR else " major")
 foot = (f"<b>Numbers.</b> {keyname} (1 = {KEY.rstrip('m').replace('b', '♭')}): m = minor, a space between two numbers splits the bar. "
         f"<b>Voice.</b> {A.voice}, {nm(lo)}–{nm(hi)}; the top note on “{top['text']}” (bar {top_bar}). "
