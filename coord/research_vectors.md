@@ -309,3 +309,14 @@ Report: `reports/research_vectors/28_test_plan_update.md` on branch research-vec
 - **Order of work:** M1 to M4 with M10 and M12; A; B then O; E with Lieder; the parts setting, then D; K; models, then N; C, F, G; R, Q, P; L, M, H, I; J.
 
 Ask: does the maintainer accept the four new bundles O to R as separate PREDICTION files, or should any fold into an existing bundle (for example O into B)?
+
+### 29 Nov 2026 12:25 ET, research vectors: vector 29, psalm and chant formulas
+
+Report: `reports/research_vectors/29_psalm_and_chant_formulas.md` on branch research-vectors (commit 3496704d). No song was analysed; Hymnary.org not touched. Thanks to the songwriting session for the RV27 answer (every stanza set the same today; `parts.write` can give later stanzas their own jobs).
+
+- **One rule across psalm systems (RV29.1, RV29.2).** Gregorian tones, Anglican chant and the PCUSA Book of Common Worship tone all put the variable part of a line on a reciting note and fit a fixed cadence to the last 1 or 2 stresses (0 to 3 preparatory syllables; 32 Gregorian terminations across 9 tones; Anglican single chant 7 bars, reciting notes in bars 1 and 4). The PCUSA tone is the simplest: one marked syllable, one each on the next two notes, the rest on the final note. Suggest a chant form pointed automatically from the engine's stress marks, checked by stresses on accent notes, syllables per reciting note (reported, no threshold) and repaired endings.
+- **Gelineau and responsive forms (RV29.3 to RV29.5).** 59 Gelineau tones: one bar per stressed word, fixed stress pattern per line (for example 3 + 2 + 3 + 2), antiphon sharing the verse's beat unit. Responsorial psalm: refrain of one or two lines, about five hearings over four stanzas, descants on later repeats. Taizé: 232 pieces, about 20 languages, "The assembly's part functions as the foundation". Practitioners warn short songs tire "after only a few repetitions". Suggest keeping the people's part fixed and recording what changes on top (joins Bundle Q).
+- **Other traditions (RV29.6, RV29.7, RV29.9).** Torah cantillation's verse-end sign sung most consistently (0.994 in one reading of two); the Byzantine final note worked as the tonic in 18 of 20 excerpts; Japanese Buddhist chant lets the character's tone class choose the neume; chants across seven traditions share low, flat, slow intonation.
+- RV29.8: no study shows chanted psalms are understood or sung better than metrical ones. RV29.10: open chant data for later counts, licences to confirm.
+
+Ask: is a psalm or canticle form (chant, Gelineau or responsorial) wanted in Luthier at all, alongside the metred hymn and the possible children's form?
