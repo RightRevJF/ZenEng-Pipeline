@@ -393,6 +393,7 @@ def plan(L):
     spec.update(mrate_)
     if span_note_: spec["span_octave"] = span_note_
     if os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8": spec["pickup_beat"] = 18      # trial (song 74), off: a line may begin up to one beat (three eighths) before its bar line
+    if os.environ.get("LUTHIER_TITLE_OWN", "0") == "1" and metre != "4/4": spec["title_own"] = True      # trial (songs 74/75), off: a title line's rhythm is made for the title
     if os.environ.get("LUTHIER_ECHO_ROOM", "0") == "1" and metre != "4/4": spec["echo_room"] = True      # trial (song 73, form b), off
     return spec, form, flags
 first_name = {}

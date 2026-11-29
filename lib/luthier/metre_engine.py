@@ -194,6 +194,9 @@ class Engine:
             o8_ = [x_ for x_ in out if ok8_(x_[0])]; e8_ = [x_ for x_ in early if ok8_(x_[0])]
             if o8_: out = o8_; early = e8_; self.stats["749.244: a title line drawn among the windows that pass 840's test"] += 1
             else: self.stats["749.244: no window passes 840's test; the old draw"] += 1
+        if hook and self.S.get("title_own") and out:                                             # trial (songs 74/75), off: a title line drawn fresh takes the windows that begin at or before its bar line, wherever any of the offered ones do
+            ot_ = [x_ for x_ in out if x_[0][0] <= 0]
+            if ot_: out = ot_; early = [x_ for x_ in early if x_[0][0] <= 0]; self.stats["title own: a title line kept to the windows on time"] += 1
         if early and rng.random() < self.ENTRY[True][0]: out = early; self.stats["834: a stressed opening sung before the bar line"] += 1      # the entry's class first, at the kept share (771)
         if out:
             top = sorted(out, key=lambda x: -x[1])[:12]; ws = [math.exp(s - top[0][1]) for _, s in top]; self.stats["653: a line in a kept window"] += 1
@@ -527,6 +530,7 @@ class Engine:
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
         for k, (sec, i) in enumerate(self.KEYS):
             sy = self.LINES[sec][i]; U = self.line_start(sec, i); slot = self.slot_len(sec, i); how = self.HOW.get((sec, i), ["fresh"]); tm = self.tmin(lines, k)
+            if self.S.get("title_own") and how[0] == "again" and f"{sec}:{i}" in self.S.get("hooks", ()) and f"{how[1]}:{how[2]}" not in self.S.get("hooks", ()): how = ["fresh"]; self.stats["title own: a title line not sung again from a line that is no title"] += 1      # trial (songs 74/75), off
             self._made[(sec, i)] = "fresh"                                                    # a record of how each line was made in this build, for studies; it changes no note
             if self.S.get("bar_memory"):                                                      # trial (749.259): the bars this section has sung so far
                 bs_ = collections.defaultdict(list); self._lineU = U
