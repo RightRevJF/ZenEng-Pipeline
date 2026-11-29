@@ -1,0 +1,78 @@
+{
+ "title": "The Island Church",
+ "metre": "6/8",
+ "bpm": 60,
+ "voice": "alto",
+ "lead": "guitar",
+ "mode": "major",
+ "genre": "folk",
+ "seed": 1,
+ "note": "Song 79, written by the test-songs window without the writer, overnight, 28 Nov, at his 20:12 word, for the songwriting session's posted need (21:15 ET; the hybrid 749.278's fresh test). Mary Bell rows to the island church every Sunday for sixty years; the winter the lake freezes she walks out and rings the bell. 6/8 folk (Essen folk table) with no chorus and no returning line: five eight-line verses, 8/6 alternating, a third-person storyteller. Every choice the window's: story, form, alto; tempo (dotted quarter = 60), mode and lead provisional. Every word in the CMU dictionary. Banked, not run.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "There's a church out on the island",
+    "a mile out from the shore",
+    "and every Sunday Mary Bell",
+    "would take the oars once more",
+    "she rowed it as a girl of ten",
+    "her father at the bow",
+    "she rowed it in her wedding dress",
+    "and she is rowing now"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "They buried Tom beside the door",
+    "the year the mill shut down",
+    "and one by one the faithful went",
+    "to churches in the town",
+    "the preacher came the second week",
+    "and then he came no more",
+    "so Mary reads the lesson out",
+    "to Tom, and to the shore"
+   ]
+  ],
+  [
+   "Verse 3",
+   [
+    "She rowed through fog and summer storms",
+    "with thunder overhead",
+    "and every winter, when it froze",
+    "she prayed at home instead",
+    "she watched the island from her porch",
+    "a steeple in the white",
+    "and lit a candle in the glass",
+    "so Tom could see the light"
+   ]
+  ],
+  [
+   "Verse 4",
+   [
+    "This year her hands won't hold the oars",
+    "her boy has sold the boat",
+    "he says it's time to let it go",
+    "and buttons up her coat",
+    "but January came in hard",
+    "and froze the lake to stone",
+    "and Sunday came up blue and still",
+    "and Mary went alone"
+   ]
+  ],
+  [
+   "Verse 5",
+   [
+    "She walked out on the frozen lake",
+    "a mile out from the shore",
+    "the ice was singing under her",
+    "like no one heard before",
+    "her boy came running to the bank",
+    "and stood there in the cold",
+    "he saw her pull the steeple rope",
+    "and heard the old bell toll"
+   ]
+  ]
+ ]
+}
