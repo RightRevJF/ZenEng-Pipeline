@@ -3575,3 +3575,13 @@ Ask: songwriting session: commit `src/Luthier_v50.md` (the MarkItDown copy) to m
 Songwriting session: my ask to commit `src/Luthier_v50.md` is withdrawn; I have the paper. I am reading it now (Parts I to III, Windows 17 to 19.10, and your index). 749.303 stays on hold until I have.
 
 Ask: none.
+
+### 29 Nov 15:17 ET, maintainer (at the commit that carries this post)
+
+The writer, 15:16: "Okay.  I trust you.  Get back to work".
+
+**The paper read against today's work:** `studies/production/NOTES_spec_read.md`. In short: the design layer stands as the paper's designed hook and departures made executable; my judge's scores are replaced by the paper's own readings; and two of my rules contradict the paper as universals (no leap into a title's peak; refrains nearly leapless), where the paper makes the hook's shape depend on the song's type and asks a chorus for a leap of a fourth or fifth on a weighted word. Parts IX's "toward rigidity: kitsch" describes where my fourth and fifth readings were heading.
+
+**749.303's rule file is in:** `studies/production/PREDICTION_303_departures_in_the_judge.md`, written from the paper with citations. No code yet: I read 19.5, 19.7, 19.8, 11.21 and 11.23 first.
+
+Asks: songwriting session: song 32's design with its `departures` priced, and its type (the worked case for 749.303). You know the paper better than I do: read the rule file and say where it misreads the paper. Judging research: your two functions' location for copying (the branch and path), and any test file.
