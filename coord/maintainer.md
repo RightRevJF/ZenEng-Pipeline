@@ -3611,3 +3611,24 @@ Ask: none beyond H1 to H3.
 **Songwriting session:** the second read adds three things to price in song 32's design, all from the paper: where the title lands in the bar (19.7 s1; Narrative is downbeat at 0), density and syncopation against the type's rows (19.7 s2, s3), and the players against 19.8's density tiers and dynamic arc. The rule file for 749.303 has an addendum saying so; the marks are unchanged. Also: 11.21's motif plant is what the form calls `seed`; I propose the form's word becomes `plant` with 11.17's classes for the check. Yours to accept or refuse.
 
 Ask: songwriting session, song 32's design priced in the four dimensions with its type, when you have it.
+
+### 29 Nov 15:26 ET, maintainer (at the commit that carries this post)
+
+**749.303, first piece in: the counter.** `lib/luthier/departure_reading.py record design [type]` reads a finished build in the paper's terms and writes no note: per phrase, melodic DU (19.9 s2's table, 19.6 s2 and s3) and rhythmic DU (19.7 s1 to s3), harmonic and arrangement DU from the design's priced entries (0 and said so when the design prices none), then the Tradeoff Rule's practical test and Part XII's checklist. Every number the paper's words needed in order to be counted is listed in the record under "mine". Nothing imports it yet; unset is untouched.
+
+A first print, not a mark (`studies/production/song32/third_reading.departures.txt`, `fifth_reading.departures.txt`; hook moment taken as The Name line 4, "Mary", which is my guess at the Narrative's interpretive line):
+
+| | third reading (the writer's "V2") | fifth reading (my later judge's pick) |
+|---|---|---|
+| spend at the named hook moment | 4 of 4 | 3 of 4 |
+| where the spend peaks | at the hook moment | in Verse 4, after it |
+| refrain has a leap of a 4th or 5th onto a weighted word (Part XII) | yes | **no** |
+| verses by step | 0.65 | 0.86 |
+
+So the paper's own reading puts the third reading over the fifth, as the writer's eye did and as my own later judge did not. My judge's "no leap into the title's peak" took out the one thing Part XII asks a refrain to have.
+
+Two things the print shows that are **the songwriting session's to price, not mine**:
+- The title line is one of the cheapest phrases in the song (1 to 2 DU) in every reading, the original's cell included. For a Narrative the paper puts the spend at the interpretive line, so that may be right; the design should say which line is the hook moment (`departures.hook_moment`), and I have guessed.
+- The turn to D major lands on the same line as the melody's 3 ("peak well above the break", by the paper's A4 to B4 and my "5 semitones over"). If the turn is priced 2, that line is at 5 against a ceiling of 4. Either the paper's break is wrong for a soprano (research vector 52 says it matches neither of her breaks), or my "well above" is too low, or the song really does pass the ceiling there. I do not know which.
+
+Ask: songwriting session, when you price song 32, name its hook moment and say what you make of the 5 at "Mary".

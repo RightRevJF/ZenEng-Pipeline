@@ -100,6 +100,7 @@ def read(rec, design, kind=None):
     kinds = {s[0]: s[1] for s in rec["form"]}
     title = norm((design.get("title_cell") or {}).get("words", ""))
     summit = design.get("summit") or {}
+    hm = dep.get("hook_moment") or []; hm = [hm] if isinstance(hm, dict) else hm
     priced = collections.defaultdict(lambda: {"harmonic": 0, "arrangement": 0, "why": []})
     for e in dep.get("chosen", []):
         at = e.get("at") or {}
@@ -114,17 +115,19 @@ def read(rec, design, kind=None):
         peak = max(ps); words = norm(" ".join(text_of(ns)))
         hook = bool(title) and " ".join(title) in " ".join(words)
         top = summit.get("section") == sec and summit.get("line", 0) - 1 == li
+        named = any(h.get("section") == sec and h.get("line", 0) - 1 == li for h in hm)
+        moment = hook or top or named   # the table's "hook": only here are the degree and break clauses counted
         # --- melodic, Window 19.9 s2 ---
         m = 0
         if any(3 <= abs(i) <= 5 for i in iv): m = max(m, 1); why.append("m1 leap of a 4th or less")
         dg = degree(peak, key)
-        if dg == 2: m = max(m, 1); why.append("m1 peak on the 2nd")
+        if moment and dg == 2: m = max(m, 1); why.append("m1 peak on the 2nd")
         base = TESS.get(kind, ((1,), (2,)))[0 if kinds.get(sec) == "verse" else 1]
         over = tier(statistics.median(ps)) - max(base)
         if over >= 1: m = max(m, over); why.append(f"m{over} tessitura {over} tier over the baseline")
-        if dg in (6, 7): m = max(m, 2); why.append(f"m2 peak on the {dg}th")
+        if moment and dg in (6, 7): m = max(m, 2); why.append(f"m2 peak on the {dg}th")
         if any(i >= 7 for i in iv): m = max(m, 2); why.append("m2 rising leap of a 5th or more")
-        if brk and brk[0] <= peak <= brk[1] + 2 and min(ps) < brk[0]: m = max(m, 2); why.append("m2 the break crossed at the peak")
+        if moment and brk and brk[0] <= peak <= brk[1] + 2 and min(ps) < brk[0]: m = max(m, 2); why.append("m2 the break crossed at the peak")
         if brk and peak >= brk[1] + 5: m = max(m, 3); why.append("m3 peak well above the break")
         if len(ps) >= 4 and all(tier(p) == 2 for p in ps): m = max(m, 3); why.append("m3 the whole phrase held high")
         if any(abs(i) > 12 for i in iv): m = max(m, 3); why.append("m3 leap past an octave")
@@ -147,16 +150,16 @@ def read(rec, design, kind=None):
             cost = {"down": {"down": 0, "beat": 1, "off": 2}, "lean": {"down": 1, "beat": 0, "off": 0}}[want][where]
             if cost: r = max(r, cost); why.append(f"r{cost} the hook's first stress lands {where}, the type asks {want}")
         h, a = priced[ph]["harmonic"], priced[ph]["arrangement"]
-        rows.append(dict(sec=sec, line=li + 1, hook=hook, summit=top, mel=m, rhy=r, har=h, arr=a, du=m + r + h + a,
+        rows.append(dict(sec=sec, line=li + 1, hook=hook, summit=top, named=named, mel=m, rhy=r, har=h, arr=a, du=m + r + h + a,
                          peak=peak, degree=dg, why=why + priced[ph]["why"], ivs=iv, ns=ns, kind=kinds.get(sec)))
     # --- the Tradeoff Rule's practical test, Window 19.9 s4 ---
-    hooks = [x for x in rows if x["hook"] or x["summit"]]
+    hooks = [x for x in rows if x["hook"] or x["summit"] or x["named"]]
     top = max(x["du"] for x in rows)
     tr = dict(ceiling=ceiling, budget=total, over=[(x["sec"], x["line"], x["du"]) for x in rows if x["du"] > ceiling],
               hook_spend=max((x["du"] for x in hooks), default=None), peak_spend=top,
               peak_at_hook=bool(hooks) and max(x["du"] for x in hooks) == top,
               payload_delivered=bool(hooks) and max(x["du"] for x in hooks) >= ceiling - 1,
-              spent_elsewhere=[(x["sec"], x["line"], x["du"]) for x in rows if not (x["hook"] or x["summit"]) and x["du"] >= ceiling - 1])
+              spent_elsewhere=[(x["sec"], x["line"], x["du"]) for x in rows if not (x["hook"] or x["summit"] or x["named"]) and x["du"] >= ceiling - 1])
     # --- Part XII, the contour checklist ---
     def steps(xs): iv = [i for x in xs for i in x["ivs"]]; return sum(1 for i in iv if abs(i) <= 2) / max(1, len(iv))
     V = [x for x in rows if x["kind"] == "verse"]; R = [x for x in rows if x["kind"] in ("refrain", "chorus")]
@@ -168,10 +171,10 @@ def read(rec, design, kind=None):
                refrain_leap_4th_5th_on_weighted_word=any(weighted_leap(x) for x in R) if R else None,
                refrain_lines_with_it=[(x["sec"], x["line"]) for x in R if weighted_leap(x)],
                largest_leap=(big["sec"], big["line"], max([abs(i) for i in big["ivs"]] or [0])),
-               largest_leap_at_hook_or_summit=big["hook"] or big["summit"],
+               largest_leap_at_hook_or_summit=big["hook"] or big["summit"] or big["named"],
                highest_pitch=(hi_row["sec"], hi_row["line"], hi_row["peak"]), highest_at_summit=hi_row["summit"] or not summit)
     for x in rows: x.pop("ns"); x.pop("ivs")
-    return dict(type=kind, rows=rows, tradeoff=tr, checklist=chk, mine=MINE,
+    return dict(type=kind, hook_moment_named=bool(hm), rows=rows, tradeoff=tr, checklist=chk, mine=MINE,
                 unpriced_dimensions=[d for d in ("harmonic", "arrangement") if not any(e.get("dimension") == d for e in dep.get("chosen", []))])
 
 
@@ -181,7 +184,7 @@ def show(R):
     if R["unpriced_dimensions"]: print("not priced in the design, counted 0 here:", ", ".join(R["unpriced_dimensions"]))
     print(f"{'phrase':22} mel rhy har arr  DU")
     for x in R["rows"]:
-        tag = ("HOOK " if x["hook"] else "") + ("SUMMIT " if x["summit"] else "")
+        tag = ("HOOK " if x["hook"] else "") + ("SUMMIT " if x["summit"] else "") + ("NAMED " if x["named"] else "")
         print(f"{x['sec'][:16]:16} {x['line']:<5} {x['mel']:>3} {x['rhy']:>3} {x['har']:>3} {x['arr']:>3} {x['du']:>3}  {tag}{'; '.join(x['why'])}")
     print("tradeoff:", json.dumps({k: v for k, v in t.items()}))
     print("checklist:", json.dumps(R["checklist"]))
