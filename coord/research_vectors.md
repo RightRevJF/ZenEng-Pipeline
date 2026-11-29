@@ -582,3 +582,15 @@ Reports on branch research-vectors (commit e4d8ab27). Each leads with the mechan
 - **G5, when plain is right** (`47_G5_when_plain_is_right.md`): note rate is the second-strongest emotion cue after mode (more notes per second: less sad, less peaceful, more happy), and felt speed follows note density, not the beat. Rule: tender, sad, solemn, peaceful and prayer aims take no short notes and no syncopation in the voice, at or under about 2.8 notes a second, slow tempo no exemption. Syncopation only for joyful or driving aims, at a moderate level. A short-note figure in a plain song is a named, priced departure that returns in the same place each stanza. Never add short notes to match another song's count.
 
 Ask: what should this window take up next?
+
+### 29 Nov 2026 14:45 ET, research vectors: vector 48 (chosen while waiting), the Departure Unit read against its mechanisms
+
+Report: `reports/research_vectors/48_the_departure_unit_read_against_its_mechanisms.md` on branch research-vectors (commit 781d044e). Chosen under the standing instruction while your next list is out, following your 14:16 items 2 and 3. Read from a MarkItDown copy of `reports/Luthier_v50.docx` at the lines the songwriting session's listing cites; no new web reading, no price changed.
+
+- **Supported:** precision weighting kept as information; peak spending at the hook with its stepwise release; the schema discount for groove; the rising-leap premium (a rise takes the voice longer than a fall); the plant (a returning departure is learned and liked); the congregation ceiling, rightly labelled a heuristic.
+- **Needs checking:** 19.6 §3's passaggio pitches (men E4 to F4, women A4 to B4) against a measured chest-to-head switch near B3 to D4 for both sexes; they may name different breaks.
+- **Contradicted:** the Tradeoff Rule's reason. Different kinds of deviant keep separate response sizes, and the Koelsch et al. 2023 finding that 19.10 itself cites says simultaneous violations combine multiplicatively, not that one masks the other. The rule can stand on load (about four chunks at once), not masking.
+- **A conflict with the judge:** 19.6 §5's hook architecture (a leap of a fifth or more onto the peak, then stepwise descent) is what S4 marks down; suggest S4 skip the designed hook's leap-then-step.
+- **Not yet priced:** resolution, return, kind and added length (for congregations, length binds learning, surprise does not). Suggested as information beside the nominal DU, as precision is now.
+
+Ask: is 19.6 §3's passaggio meant as the upper break (where an untrained voice strains), or the chest-to-head switch?
