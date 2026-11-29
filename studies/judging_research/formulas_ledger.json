@@ -2,7 +2,8 @@
  "note": "Every formula selected by a search, its discovery split and every confirmation (new system, from run 13). A formula is never re-selected; one confirmed on two splits is a candidate for the McGill hold-out and for unseen melodies.",
  "grammar": {
   "run13": "features13.py base features (61), pairwise z-differences and z-products: 3,969 candidates, 1,323 past the notes-side gates",
-  "run14": "features14.py: 71 features (61 + beat-circle Fourier, RQA, form periods, contour repetition), differences and products: 5,329 candidates, 1,700 gated"
+  "run14": "features14.py: 71 features (61 + beat-circle Fourier, RQA, form periods, contour repetition), differences and products: 5,329 candidates, 1,700 gated",
+  "run15": "features15 universal grammar (key-free and metre-free): 47 features (run 13's interval/duration/repetition/phrase features, RQA, contour, the information family inf_*, the Geometer's walk/symmetry/voice-leading geo15) and pairwise z-differences: 1,128 candidates, 780 gated; discovery POOLED over Hooktheory and Lakh within-artist songs (two thirds of artists), confirmation on the held-out third"
  },
  "formulas": [
   {
@@ -186,6 +187,102 @@
      "se": 0.012051461444888431,
      "p": 0.8087867671034967,
      "verdict": "estimate"
+    }
+   ]
+  },
+  {
+   "name": "unison_share - inf_bpb",
+   "spec": [
+    "diff",
+    "unison_share",
+    "inf_bpb"
+   ],
+   "found_in": "run15",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 != 0",
+   "discovery": {
+    "beta": 0.04281082767851,
+    "se": 0.010935745153603214,
+    "p": 9.049383411476022e-05,
+    "n": 9268,
+    "artists": 2152
+   },
+   "confirmations": [
+    {
+     "run": "run15",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 == 0",
+     "prediction": 0.021405413839255,
+     "counted": false,
+     "beta": 0.026760511954066982,
+     "se": 0.01480139474798264,
+     "p": 0.0706108092463112,
+     "verdict": "estimate",
+     "hooktheory_alone": 0.024209389566527763,
+     "lakh_alone": 0.032038189611556696,
+     "power": 0.11112471192654273
+    }
+   ]
+  },
+  {
+   "name": "step_share - unison_share",
+   "spec": [
+    "diff",
+    "step_share",
+    "unison_share"
+   ],
+   "found_in": "run15",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 != 0",
+   "discovery": {
+    "beta": -0.03695334643663771,
+    "se": 0.00951367214677887,
+    "p": 0.0001026522253689389,
+    "n": 9268,
+    "artists": 2152
+   },
+   "confirmations": [
+    {
+     "run": "run15",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 == 0",
+     "prediction": -0.018476673218318855,
+     "counted": false,
+     "beta": -0.024685992448541638,
+     "se": 0.012633110533782972,
+     "p": 0.05069284440285896,
+     "verdict": "estimate",
+     "hooktheory_alone": -0.01984721093546732,
+     "lakh_alone": -0.03360126815058333,
+     "power": 0.07864124773875943
+    }
+   ]
+  },
+  {
+   "name": "unison_share - inf_Hjoint",
+   "spec": [
+    "diff",
+    "unison_share",
+    "inf_Hjoint"
+   ],
+   "found_in": "run15",
+   "discovery_split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 != 0",
+   "discovery": {
+    "beta": 0.0365717797028164,
+    "se": 0.009901199852193843,
+    "p": 0.00022103931505192335,
+    "n": 9268,
+    "artists": 2152
+   },
+   "confirmations": [
+    {
+     "run": "run15",
+     "split": "pooled Hooktheory+Lakh, md5(artist+'run15') mod 3 == 0",
+     "prediction": 0.0182858898514082,
+     "counted": false,
+     "beta": 0.03352728156248351,
+     "se": 0.013597303621509056,
+     "p": 0.01367343000711215,
+     "verdict": "estimate",
+     "hooktheory_alone": 0.027913649653242445,
+     "lakh_alone": 0.04427662357622169,
+     "power": 0.07680762621154269
     }
    ]
   }

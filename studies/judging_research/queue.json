@@ -987,5 +987,13 @@
   "id": "arXiv:1704.06017",
   "from": "run12",
   "reason": "a nonparametric attachment function: tests sublinear or saturating attachment (fine-bins RESULT's open case)"
+ },
+ {
+  "title": "Counter-evidence for the universal-structure view of hits (to choose at run 18)",
+  "authors": "",
+  "year": null,
+  "id": "",
+  "from_": "run15",
+  "reason": "run 18 paper pass: counter-evidence for the Skeptic"
  }
 ]

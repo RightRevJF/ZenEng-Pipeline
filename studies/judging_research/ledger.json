@@ -305,5 +305,15 @@
   "read": "arXiv HTML v1 in full; card_2.md",
   "verdict": "theory and simulation; counter-evidence (lock-in under popularity bias); the lock-in did not show in cover timing of hits",
   "run": "run12"
+ },
+ {
+  "title": "Information and motor constraints shape melodic diversity across cultures",
+  "authors": "John M. McBride, Nahie Kim, Yuri Nishikawa, Mekhmed Saadakeev, Marcus Pearce, Tsvi Tlusty",
+  "year": 2025,
+  "doi": "arXiv:2408.12635",
+  "venue": "arXiv 2408.12635 v4",
+  "read": "arXiv HTML v4 in full; run15/card_1.md",
+  "verdict": "used for construction: the information operator family and two universal laws (total information held on hits, 105 bits; pitch variety killed narrowly); its data uses TheSession.org material in one check and was not opened",
+  "run": "run15"
  }
 ]

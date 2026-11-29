@@ -1383,9 +1383,135 @@
    "idea": "Pooled search: discover on Hooktheory+Lakh within-artist songs with grounded candidates from the gap list and cell tables, confirm across sources",
    "stance": "run14 lesson",
    "proposed": "run14",
-   "status": "untested",
-   "status_set_by": "run14",
+   "status": "run (run15 search15)",
+   "status_set_by": "run15",
    "note": ""
+  },
+  {
+   "id": "R15-1",
+   "idea": "Information operator family (entropies, repetition-stripped length, total information, pitch-rhythm MI) in the grammar",
+   "stance": "card_1 / Geometer",
+   "proposed": "run15",
+   "status": "in grammar",
+   "status_set_by": "run15",
+   "note": "the search's top picks set repeated notes against information a note or a beat"
+  },
+  {
+   "id": "R15-2",
+   "idea": "Geometer: walk area (arch), walk area pitch-duration, sym_seq, sym_mirror, vl_dist",
+   "stance": "Geometer",
+   "proposed": "run15",
+   "status": "in grammar",
+   "status_set_by": "run15",
+   "note": "arch held on hits (55.1% negative), engine has none (47%)"
+  },
+  {
+   "id": "R15-3",
+   "idea": "Listener L1: a phrase lasts one breath (4.3-5.3 s), tempo-free",
+   "stance": "Listener",
+   "proposed": "run15",
+   "status": "killed",
+   "status_set_by": "run15",
+   "note": "hits 2.3 s; tempo halves 2.24 vs 2.36 s (the tempo-free part held)"
+  },
+  {
+   "id": "R15-4",
+   "idea": "Listener L2 / Inventor O1: total information 100 bits on 60 notes (hits on the value)",
+   "stance": "Listener",
+   "proposed": "run15",
+   "status": "held (notes)",
+   "status_set_by": "run15",
+   "note": "Hooktheory median 105 bits; engine 103"
+  },
+  {
+   "id": "R15-5",
+   "idea": "info_band: closeness to 100 bits predicts uptake (+0.10)",
+   "stance": "Listener+Inventor",
+   "proposed": "run15",
+   "status": "killed",
+   "status_set_by": "run15",
+   "note": "+0.003 (SE 0.0085)"
+  },
+  {
+   "id": "R15-6",
+   "idea": "Listener L3: four or fewer note lengths cover 90% in 80%+ of hits",
+   "stance": "Listener",
+   "proposed": "run15",
+   "status": "held (notes)",
+   "status_set_by": "run15",
+   "note": "85%"
+  },
+  {
+   "id": "R15-7",
+   "idea": "Card: pitch-class entropy 1.7-2.8 bits in 85%+ of hits",
+   "stance": "card_1",
+   "proposed": "run15",
+   "status": "killed (narrowly)",
+   "status_set_by": "run15",
+   "note": "80% inside"
+  },
+  {
+   "id": "R15-8",
+   "idea": "Small intervals 0-3 semitones 0.657-0.803",
+   "stance": "world_music",
+   "proposed": "run15",
+   "status": "held (notes)",
+   "status_set_by": "run15",
+   "note": "0.797; engine 0.847 outside"
+  },
+  {
+   "id": "R15-9",
+   "idea": "Information rate 5.4-6.6 bits/s",
+   "stance": "card_1",
+   "proposed": "run15",
+   "status": "killed",
+   "status_set_by": "run15",
+   "note": "8.9 bits/s; engine 5.2"
+  },
+  {
+   "id": "R15-10",
+   "idea": "Inventor O2: surprisal vs other artists, two-sided",
+   "stance": "Inventor",
+   "proposed": "run15",
+   "status": "dropped",
+   "status_set_by": "run15",
+   "note": "typicality again (Skeptic)"
+  },
+  {
+   "id": "R15-11",
+   "idea": "Inventor O3: peak with form-matched surrogates (Delta), uptake +0.03",
+   "stance": "Inventor",
+   "proposed": "run15",
+   "status": "killed (covers); notes: real 82% vs engine 77%",
+   "status_set_by": "run15",
+   "note": "+0.007 (SE 0.007) vs +0.03; real minus engine Delta 7.0 points (predicted 8)"
+  },
+  {
+   "id": "R15-12",
+   "idea": "Time's arrow: melody beats its own retrograde under a forward model",
+   "stance": "Inventor",
+   "proposed": "run15",
+   "status": "reading",
+   "status_set_by": "run15",
+   "note": "hits 77% forward-better, Lakh 69%, engine 53%"
+  },
+  {
+   "id": "R15-13",
+   "idea": "gap_phrase: longer phrases predict uptake (+0.02)",
+   "stance": "chair",
+   "proposed": "run15",
+   "status": "killed",
+   "status_set_by": "run15",
+   "note": "-0.005 (SE 0.0105)"
+  },
+  {
+   "id": "R15-14",
+   "idea": "Repeated notes against information per note/beat (search15 picks)",
+   "stance": "search",
+   "proposed": "run15",
+   "status": "estimate (leaned on all three)",
+   "status_set_by": "run15",
+   "note": "+0.027, -0.025, +0.034 on held-out third; both sources"
   }
  ]
 }
