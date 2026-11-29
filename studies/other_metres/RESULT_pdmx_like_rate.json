@@ -1,0 +1,44 @@
+{
+ "scores": 3957,
+ "bins": {
+  "under 0.7": {
+   "scores_3_4": 211,
+   "scores_4_4": 907,
+   "median_3_4": 15.38,
+   "median_4_4": 6.0,
+   "readable": true,
+   "factor": 2.563
+  },
+  "0.7 to under 0.9": {
+   "scores_3_4": 231,
+   "scores_4_4": 954,
+   "median_3_4": 5.88,
+   "median_4_4": 4.92,
+   "readable": true,
+   "factor": 1.195
+  },
+  "0.9 to under 1.1": {
+   "scores_3_4": 128,
+   "scores_4_4": 690,
+   "median_3_4": 4.24,
+   "median_4_4": 2.98,
+   "readable": true,
+   "factor": 1.423
+  },
+  "1.1 and over": {
+   "scores_3_4": 88,
+   "scores_4_4": 748,
+   "median_3_4": 3.12,
+   "median_4_4": 2.27,
+   "readable": true,
+   "factor": 1.374
+  }
+ },
+ "readable_bins": 4,
+ "median_of_the_readable_factors": 1.399,
+ "all_scores_factor_without_binning": 1.52,
+ "syllables_a_beat_medians": {
+  "3/4": 0.801,
+  "4/4": 0.861
+ }
+}
