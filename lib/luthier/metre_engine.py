@@ -42,14 +42,14 @@ class Engine:
         self.IV = {int(k): v for k, v in T["intervals"].items()}; self.IVT = sum(self.IV.values())
         self.IV2 = {int(k): {int(j): c for j, c in v.items()} for k, v in T.get("interval_pairs", {}).items()}     # 817: where the table has them, a move is drawn given the move before
         self.OW = {int(k): v for k, v in T["onset_weights"].items()}; self.DUR = {int(k): v for k, v in T["durations"].items()}; self.DT = sum(self.DUR.values())
-        self.Q = T["readings_quartiles"]; self.SCALE = set(spec["scale"]); self.SCALE0 = set(spec["scale"]); self.SBS = {k_: set(v_) for k_, v_ in (spec.get("scale_by") or {}).items()}; self.CH = {k: set(v) for k, v in spec["chords"].items()}
+        self.Q = T["readings_quartiles"]; self.SCALE = set(spec["scale"]); self.SCALE0 = set(spec["scale"]); self._gap_spec = spec.get("gaps") or {}; self.SBS = {k_: set(v_) for k_, v_ in (spec.get("scale_by") or {}).items()}; self.CH = {k: set(v) for k, v in spec["chords"].items()}
         self.BAR0 = {}; self.CHORD = []; b = 0
         for sec, chs in spec["form"]: self.BAR0[sec] = b; self.CHORD += chs; b += len(chs)
         self.NBARS = b; self.SUNG = [s for s, _, _ in spec["sung"]]; self.KIND = {s: k for s, k, _ in spec["sung"]}; self.LINES = {s: [[(t, bool(st)) for t, st in ln] for ln in ls] for s, _, ls in spec["sung"]}
         self.SLOTS = {s: spec.get("slots", {}).get(s, [2] * len(self.LINES[s])) for s in self.SUNG}
         self.SUNGB = {id(self.LINES[s_][i_]): b_ for s_, v_ in (spec.get("sung_bars") or {}).items() for i_, b_ in enumerate(v_)}; self._part = False      # trial (749.226)
         self.TENTRY = set(spec.get("title_entry") or ()); self._made = {}; self.RESTB = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("title_entry_rest") or {}).items()}      # trial (749.232 changed)
-        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
+        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.GAP = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in self._gap_spec.items()}; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
         self.HOW = {(s, int(i)): v for (s, i), v in self.HOW.items()}; self.stats = collections.Counter()
         self._runin = None; self.AIM = False; self.RUN = 3; self.RUNP = 2; self.MV = (1.0, 1.0, 50.0, 1.0)                                                # 926, 927
         self.TILT = None; tg = spec.get("target")                                               # 920 (749.94): the song is aimed at one kept song, not at the kept middle
@@ -161,6 +161,15 @@ class Engine:
         if bars == 1: return self.BARS.get(n, [])
         return []
     def rhythm(self, rng, sy, tmin, slot, cap=None, hook=False, room=None):
+        g_ = getattr(self, "GAP", {}).get(id(sy)) if not self._part else None      # 749.288 (design): a silence inside the line
+        if g_:
+            j_ = g_["after"]; fb_ = g_["first_bars"]; nb_ = g_["bars"]; k4_ = lambda fo: list(rng.choices([o for o, _ in fo], [math.exp(4.0 * (f - max(f2 for _, f2 in fo))) for _, f in fo])[0])
+            if g_.get("head_from") and tuple(g_["head_from"]) in getattr(self, "_lines", {}): a_ = [t for t, _ in self._lines[tuple(g_["head_from"])]][:j_ + 1]
+            else:
+                fa_ = self.formula(sy[:j_ + 1], tmin, fb_ * self.BAR - 6, fb_ * self.BAR, hook); a_ = k4_(fa_) if fa_ else None
+            rest_ = slot - (fb_ + nb_) * self.BAR; fb2_ = self.formula(sy[j_ + 1:], 0, rest_ - (12 if self.LE else self.BREATH), rest_, False)
+            if a_ is None or len(a_) != j_ + 1 or not fb2_: return None
+            self.stats["749.288: a line with a silence inside it"] += 1; return a_ + [x + (fb_ + nb_) * self.BAR for x in k4_(fb2_)]
         if self.RESTB and id(sy) in self.RESTB and not self._part and slot == self.RESTB[id(sy)][1] * self.BAR: slot = max(2, self.RESTB[id(sy)][0]) * self.BAR      # trial (749.232 changed): the line ahead of a title line is drawn in its sung bars; the bar more is rest
         if slot in (3 * self.BAR, 4 * self.BAR) and self.SUNGB.get(id(sy)) in (3, 4) and len(sy) >= 4:
             # trial (749.226): a four-bar phrase read as two windows; three sung bars are a two-bar window and a one-bar rhythm, the fourth bar left to the hold or the rest
@@ -588,6 +597,7 @@ class Engine:
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
         for k, (sec, i) in enumerate(self.KEYS):
             if self.SBS: self.SCALE = self.scale_of(sec, i)      # 749.287
+            self._lines = lines
             sy = self.LINES[sec][i]; U = self.line_start(sec, i); slot = self.slot_len(sec, i); how = self.HOW.get((sec, i), ["fresh"]); tm = self.tmin(lines, k)
             if self.S.get("title_own") and how[0] == "again" and f"{sec}:{i}" in self.S.get("hooks", ()) and f"{how[1]}:{how[2]}" not in self.S.get("hooks", ()): how = ["fresh"]; self.stats["title own: a title line not sung again from a line that is no title"] += 1      # trial (songs 74/75), off
             self._made[(sec, i)] = "fresh"                                                    # a record of how each line was made in this build, for studies; it changes no note
@@ -702,9 +712,9 @@ class Engine:
                     for j_, q_ in pin_.items():
                         if j_ < len(ps): ps[j_] = q_
                     if any(abs(a_ - b_) > 9 for a_, b_ in zip(ps, ps[1:])): ps = None; continue
-                    if rule.get("climb"):      # 749.287 (design): a line that climbs to its peak: never down by more than a step on the way, at least a fifth from first note to peak, three pitches or more on the way
+                    if rule.get("climb"):      # 749.287, .288 (design): a line that climbs to its peak
                         pk_ = ps.index(max(ps)); up_ = ps[:pk_ + 1]
-                        if any(b_ < a_ - 2 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue
+                        if any(b_ < a_ - 2 or b_ > a_ + 4 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue      # 749.288: up by a third or less, down by a step, into the peak too
                 if ps and self.line_ok(ps, lines, k): break
                 ps = None
             if ps is None: return None, ("pitch", sec, i)
@@ -746,6 +756,10 @@ class Engine:
             # trial (749.226): a line of three sung bars holds its last note through the padded bar at the kept table's held-bar share; otherwise the bar rests
             for j, n in enumerate(flat):
                 if (j + 1 == len(flat) or (flat[j + 1]["sec"], flat[j + 1]["line"]) != (n["sec"], n["line"])) and self.SUNGB.get(id(self.LINES[n["sec"]][n["line"]])) == 3 and self.SLOTS[n["sec"]][n["line"]] == 4 and rng.random() < self.S.get("held_bar_share", 0): n["dur"] = max(n["dur"], self.line_start(n["sec"], n["line"]) + 4 * self.BAR - self.BEAT - n["on"])
+        for k_, g_ in self._gap_spec.items():                                              # 749.288 (design): the note before a silence ends at its bar's end
+            gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
+            if g_["after"] < len(ln_):
+                n = ln_[g_["after"]]; e_ = self.line_start(gs_, int(gi_)) + g_["first_bars"] * self.BAR; n["dur"] = max(3, min(n["dur"], e_ - n["on"]))
         if self.S.get("summit"):                                                            # 749.286 (design): the named note is the song's one highest
             s_sec, s_line, s_k = self.S["summit"]; ln_ = [n for n in flat if (n["sec"], n["line"]) == (s_sec, s_line)]
             if s_k < len(ln_):

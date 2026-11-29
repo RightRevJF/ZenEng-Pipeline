@@ -25,7 +25,15 @@ def find(sy, word, nth=1):
     first = [i for i in ix if i == 0 or sy[i - 1][0] != w or i - 1 not in ix]; start = first[min(nth, len(first)) - 1]; run = [i for i in ix if i >= start and all(sy[j][0] == w for j in range(start, i + 1))]
     return next((i for i in run if sy[i][1]), run[0])
 def build(lyric, design, N=1000):
-    lines = dict((n, ls) for n, ls in lyric["sections"]); SY = {n: [syl(l) for l in ls] for n, ls in lines.items()}; F = design["form"]; home = scale(design["key"]["start"])
+    lines = dict((n, ls) for n, ls in lyric["sections"]); SY = {n: [syl(l) for l in ls] for n, ls in lines.items()};
+    for st in design.get("stress", []):      # a word's stress given where the lexicon is wrong: {"word", "stress": [0, 1, 0], optional "section", "line"}
+        for n in SY:
+            for i, ln in enumerate(SY[n]):
+                if (st.get("section") and st["section"] != n) or (st.get("line") and st["line"] - 1 != i): continue
+                ix = [k for k, x in enumerate(ln) if x[0] == st["word"].lower()]
+                for g in range(0, len(ix) - len(st["stress"]) + 1, len(st["stress"])):
+                    for k, v in zip(ix[g:g + len(st["stress"])], st["stress"]): ln[k] = (ln[k][0], bool(v))
+    F = design["form"]; home = scale(design["key"]["start"])
     chords = {}; form = []; slots = {}; sung = []; reg = {}; scale_by = {}; order = [f["section"] for f in F if f.get("lines")]
     for f in F:
         if f.get("lines"):
@@ -62,8 +70,22 @@ def build(lyric, design, N=1000):
     for a in design.get("aimed", []):
         for sec in [a["section"]] + ([a["also"]] if a.get("also") else []):
             if how.get(f"{sec}:{a['line'] - 1}", ["fresh"])[0] != "copy": rules[f"{sec}:{a['line'] - 1}"].setdefault("pin", {})[str(find(SY[sec][a["line"] - 1], a["word"], a.get("nth", 1)))] = a["lands"]["midi"]
+    gaps = {}
+    for sl in design.get("silences", []):      # 749.288: the voice's silences inside a line
+        if "voice" not in sl.get("who", ""): continue
+        a = sl["at"]; sy = SY[a["section"]][a["line"] - 1]; key = f"{a['section']}:{a['line'] - 1}"
+        if a.get("after_word"): j = max(i for i, x in enumerate(sy) if x[0] == a["after_word"].lower()); fb = a.get("bar_of_line", 2) - 1 if a.get("bar_of_line") else (1 if j + 1 <= 4 else 2)
+        else:
+            w = [x.strip("'") for x in re.findall(r"[A-Za-z']+", sl.get("then", "")) if x.strip("'")]
+            if not w: raise SystemExit(f"design: the silence in {key} names neither the word before it nor the words after")
+            j = max(i for i, x in enumerate(sy) if x[0] == w[0].lower() and (i == 0 or sy[i - 1][0] != w[0].lower())) - 1; fb = a["bar_of_line"] - 1
+        gaps[key] = dict(after=j, first_bars=fb, bars=sl.get("bars", 1))
+    if tc:
+        for r in tc.get("returns", []):      # the cell at the head of a longer line
+            if r.get("line") and f"{r['section']}:{r['line'] - 1}" in gaps:
+                key = f"{r['section']}:{r['line'] - 1}"; gaps[key]["head_from"] = [cs, ci]; rules[key]["seed"] = [cs, ci, len(SY[cs][ci])]
     spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
-                line_rules=dict(rules), gates=gates, clash_rule=True, again_own=4.0, lean=True)
+                line_rules=dict(rules), gaps=gaps, gates=gates, clash_rule=True, again_own=4.0, lean=True)
     sm = design.get("summit")
     if sm:
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
@@ -77,5 +99,7 @@ def run(lyric, design, N=1000):
     return dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
                 melody=dict(made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r["stats"], notes=ns, stressed_on_beat=r["pick"].get("stressed_on_beat")), spec=spec)
 if __name__ == "__main__":
-    L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); rec = run(L, D, int(sys.argv[4]) if len(sys.argv) > 4 else 1000)
+    L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); N_ = int(sys.argv[4]) if len(sys.argv) > 4 else 1000
+    if len(sys.argv) > 5: D.update(json.load(open(sys.argv[5])))      # an overlay: entries the design's form does not yet carry
+    rec = run(L, D, N_)
     json.dump(rec, open(sys.argv[3], "w"), indent=1, default=float); print("survivors", rec.get("melody", rec).get("survivors"), "deaths", rec.get("melody", rec).get("deaths"))

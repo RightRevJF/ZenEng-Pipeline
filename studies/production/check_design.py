@@ -37,13 +37,24 @@ if tc:
         row(f"the cell returns: {r['section']} line {r['line']}", q[:len(want)] == want, f"{q} against {want}")
     heads = {(s_, s["line"] - 1): P(s_, s["line"] - 1)[:4] for s in tc.get("seeds", []) for s_ in (s.get("sections") or [s["section"]])}; heads[(cs, ci)] = p[:4]
     row("the cell and its seeds open on the same four pitches", len(set(map(tuple, heads.values()))) == 1, str({f"{k[0]}:{k[1] + 1}": v for k, v in heads.items()}))
+for k_, g_ in (S.get("gaps") or {}).items():
+    sec_, i_ = k_.rsplit(":", 1); ln = L[(sec_, int(i_))]; a_ = ln[g_["after"]]; b_ = ln[g_["after"] + 1]; bar = R["bar"]
+    row(f"the voice silent inside {sec_} line {int(i_) + 1}, after {a_['text']!r}", (b_["on"] // bar) - ((a_["on"] + a_["dur"] - 1) // bar) >= g_["bars"] + 1, f"{a_['text']!r} ends at bar {(a_['on'] + a_['dur'] - 1) // bar + 1}, {b_['text']!r} begins in bar {b_['on'] // bar + 1}")
+    if g_.get("head_from"):
+        src = L[(g_["head_from"][0], g_["head_from"][1])]; want = [DS.M.Engine.mode_map(None, n["midi"], set(S["scale"]), set(S["scale_by"].get(sec_, S["scale"]))) for n in src]
+        row(f"the cell at the head of {sec_} line {int(i_) + 1}", [n["midi"] for n in ln[:len(src)]] == want and [n["on"] % (99 * bar) - ln[0]["on"] for n in ln[:len(src)]] == [n["on"] - src[0]["on"] for n in src], f"{[n['midi'] for n in ln[:len(src)]]} against {want}")
+if tc:
+    up = p[:p.index(max(p)) + 1]; row("the cell climbs by step and third", not any(b < a - 2 or b > a + 4 for a, b in zip(up, up[1:])) and up[-1] - up[0] >= 7 and len(set(up)) >= 4, str(up))
 kinds = {f["section"]: f for f in D["form"] if f.get("lines")}; firstref = next((s for s, f in kinds.items() if f["kind"] == "refrain"), None)
 for s, f in kinds.items():
     lo, cap = f["range"]["low"]["midi"], f["range"]["cap"]["midi"]; ps = [n["midi"] for n in ns if n["sec"] == s]; over = [x for x in ps if x < lo or x > cap]
     asked = {a_["lands"]["midi"] for a_ in D.get("aimed", []) if a_["section"] == s} | ({sm["pitch"]["midi"]} if sm and sm["section"] == s and sm.get("pitch") else set())      # a pitch the design itself asks may pass the section's cap
     row(f"range: {s}", not [x for x in over if x not in asked], f"{min(ps)} to {max(ps)}, asked {lo} to {cap}")
 v = D["voice"]["range"]; ps = [n["midi"] for n in ns]; row("the voice", v["low"]["midi"] <= min(ps) and max(ps) <= v["top"]["midi"], f"{min(ps)} to {max(ps)}")
-for name in ("silences", "tempo", "dynamics", "players"):
-    if D.get(name): row(f"{name} ({len(D[name])} entries)", False, "not built in this step")
+for name in ("tempo", "dynamics"):
+    if D.get(name): row(f"{name} ({len(D[name])} entries) carried in the record for the score and the parts", R.get(name) == D[name], "equal to the design's" if R.get(name) == D[name] else "not carried")
+if D.get("players"): row(f"players ({len(D['players'])})", bool(R.get("parts")) and all(p_["name"] in R["parts"] for p_ in D["players"]), "parts in the record: " + str(sorted((R.get("parts") or {}).keys())))
+for sl in D.get("silences", []):
+    if "voice" not in sl.get("who", "") or sl.get("who") != "voice": row(f"silence: {sl['who']} ({sl['at']['section']})", False, "the players' side: not built in this step")
 for name, ok, said in rows: print(("honoured     " if ok else "NOT honoured ") + name + " | " + said)
 print(f"{sum(1 for r in rows if r[1])} of {len(rows)} rows honoured")
