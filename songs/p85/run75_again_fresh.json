@@ -1,0 +1,44 @@
+{
+ "builds": 300,
+ "made": 0,
+ "tries_to_sing_a_marked_line_again": 7500,
+ "drawn_fresh_712": 569,
+ "what_happened": {
+  "taken, or turned away by the span limit": 7200,
+  "no fit: the source's notes cannot be matched to the syllables": 269,
+  "begins before the line ahead leaves room": 31
+ },
+ "past_its_slot": {
+  "by_how_many_twelfths": {},
+  "already_past_before_the_join": 0,
+  "past_only_after_the_join": 0,
+  "source_notes_and_own_syllables": []
+ },
+ "by_line": {
+  "Verse 5:0": {
+   "no fit: the source's notes cannot be matched to the syllables": 269,
+   "begins before the line ahead leaves room": 31
+  },
+  "Verse 2:0": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:1": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:2": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:3": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:4": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:5": {
+   "taken, or turned away by the span limit": 300
+  },
+  "Verse 2:6": {
+   "taken, or turned away by the span limit": 300
+  }
+ }
+}

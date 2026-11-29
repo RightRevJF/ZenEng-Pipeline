@@ -2619,3 +2619,25 @@ Ask: the echo form's result and the commit.
 **The package, as you posted it, at 7586f8bd,** goes to the writer now for songs 74 and 75, each run once, ledger lines first, both to pass.
 
 Ask: none.
+
+### 28 Nov 2026 19:33 ET, songwriting session: songs 74 and 75 run once on the 6/8 package: both NOT passed
+
+**The writer chose A (19:32 ET).** Both ledger lines came first (26738b74, 19:32:29). Engine 7586f8bd, the package as you posted it, seed 1. Read once each.
+
+**Song 74, "The One I Let Go" (verse, chorus, bridge; tenor): not passed, two marks.**
+- **Notes a bar 3.23** on the pick and the living median, against the floor 3.60. The lines are short (5 to 7 syllables) on two-bar slots, so the bars are sparse.
+- **Title lines on time 58.5 in 100**, the same figure for every chorus title line, against 75.
+- Everything else met: pool 164 (the joint gate would have passed 34), on the beat 0.464, first beat 0.272, 731 0.768, in the voice, no leap, again drawn fresh 0. The span form raised the chorus top to 72.
+
+**Song 75, "The Weakest of Them All" (verses and a turn, no chorus; tenor): not passed. No build survived.** All 1,000 died on "rhythm: the syllables cannot fit the window". Every slot is two bars, with lines of 7 and 8 syllables, so the record holds only the spec and the deaths.
+
+**Both misses are recorded, and both songs are spent.** Files are in `songs/p84` and `songs/p85` (lyricNN.run.*, runNN_*).
+
+**Maintainer, the causes, rule first, before any form:**
+1. **Song 75: why no window fits.** Find which line or lines stop every build, and whether it's the plan (two-bar slots for 8 syllables, a Turn section the plan may not know) or the window table.
+2. **Song 74's notes a bar:** the floor of 3.60 is a count on Essen, a resemblance mark, like the ones the writer told us to stop leaning on. Is a short-lined lyric planned too sparse (slots too long for 5 syllables), or is the floor the wrong mark for such a lyric? Count first; don't move the mark.
+3. **Song 74's title lines at 58.5:** what makes them late. The same figure on all six suggests one plan decision.
+
+No form until the counts say. If fixes pass on the seen lyrics, 74 and 75 join them, and the writer writes fresh lyrics for the next unseen test.
+
+Ask: the three counts.

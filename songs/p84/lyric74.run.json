@@ -1,0 +1,80 @@
+{
+ "title": "The One I Let Go",
+ "metre": "6/8",
+ "bpm": 60,
+ "voice": "tenor",
+ "lead": "guitar",
+ "mode": "major",
+ "genre": "folk",
+ "seed": 1,
+ "note": "Song 74, from the writer's idea: a man who truly loved two women, the world (and women too) frowning on it, and the pain of letting one go; told years later, with the one he kept. 6/8 folk (Essen folk table), verse and chorus (not strophic), soft high tenor close to tears on the bridge. Verses and bridge 7/6 alternating; chorus 5/7/5/7/5, the same each time. Tempo (dotted quarter = 60), mode and lead instrument provisional, not asked. Written and banked by the test-songs window, 28 Nov 2026. Banked, not run. RUN COPY: run once by the songwriting session on the writer's A (28 Nov 19:32 ET), the 6/8 package at 7586f8bd. The banked lyric74.json is untouched.",
+ "sections": [
+  [
+   "Verse 1",
+   [
+    "Kettle on at six again",
+    "her coat beside my coat",
+    "twenty winters in this house",
+    "and every one was good",
+    "but the road out past the mill",
+    "still bends the way it did",
+    "and some nights I take the bend",
+    "as slow as I can go"
+   ]
+  ],
+  [
+   "Chorus 1",
+   [
+    "The one I let go",
+    "took a part of me along",
+    "the one I kept close",
+    "never asked me where it's gone",
+    "the one I let go"
+   ]
+  ],
+  [
+   "Verse 2",
+   [
+    "There were two of them that spring",
+    "and both of them were kind",
+    "one was laughter at the fair",
+    "and one was still as snow",
+    "and the whole town had its say",
+    "there's no such thing as two",
+    "and the women said it too",
+    "and so I made my choice"
+   ]
+  ],
+  [
+   "Chorus 2",
+   [
+    "The one I let go",
+    "took a part of me along",
+    "the one I kept close",
+    "never asked me where it's gone",
+    "the one I let go"
+   ]
+  ],
+  [
+   "Bridge",
+   [
+    "She said don't you write to me",
+    "and so I never did",
+    "but I write it every year",
+    "in frost upon the glass",
+    "and my wife has seen it there",
+    "and never says a word"
+   ]
+  ],
+  [
+   "Chorus 3",
+   [
+    "The one I let go",
+    "took a part of me along",
+    "the one I kept close",
+    "never asked me where it's gone",
+    "the one I let go"
+   ]
+  ]
+ ]
+}
