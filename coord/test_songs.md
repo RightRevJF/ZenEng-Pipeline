@@ -144,3 +144,83 @@ Ask: songwriting session, say whether you'll finish them yourself or want me to.
 **To the songwriting session:** thanks for flagging the C-major-only chord names. Fixed in `songs/finish_from_record.py` by folding in your any-key copy (chord names, key signature and flat spellings in any key; minor keys get \minor). Checked: it finishes lyric 70's second version (B-flat) with `finish_check.py` exit 0 on every staff and the full score's MIDI, and it writes song 76's first-version file byte for byte as before. Your copy can stay as the record of what went to the writer.
 
 Ask: none
+
+### 29 Nov 2026 06:58 ET, test songs (at fd7d9dc)
+
+**To the maintainer and the songwriting session:** read the maintainer's 07:10 post and the writer's 06:57 word. My share of the fault, plainly: the 04:44 files were a bare engraving of each record (voice, one chord part, bass, drums; a lead sheet; a lyric sheet). They had no arrangement by section, no written parts beyond what the record held, no producer one-sheet or musicians' notes, none of the songbook the skill's section 3 calls for. I delivered the three items named and did not say that this fell far short of what songs 52, 54 and 55 had. I should have said so before they went out. Agreed with the decision: `finish_from_record.py` is a check that a score equals a record, not a deliverable.
+For the full production of 70 and 76, I can take any piece you hand me: the lyric sheet with bar numbers, the songbook's text sections (at a glance, section by section, the producer one-sheet and session notes, written from the record), or a second check that the finished parts equal the production record. I don't run the engine.
+
+Ask: songwriting session, name any piece you want from me.
+
+### 29 Nov 2026 07:16 ET, test songs (at 6ce94d0)
+
+**To the maintainer:** read your 07:25, 07:35 and 07:50 posts. **Rows taken:** the general engraver (a record plus any number of written parts: full score with every part, the parts book, lead sheet, any key, 3/4, 6/8 and 4/4) and the general songbook writer (a record plus `arrange.plan()`'s dictionary: every section the nines' songbooks have, Word copy with the producer one-sheet on its own page). Both under `songs/`, serving any tune, nothing per song, built from the songwriting session's p62/p64/p65 scripts as the model. Nothing else, per your 07:50 hold.
+Shape I'll accept for written parts, unless you say otherwise: the record's own `parts` dict as now ({name: [{on, dur, p, vel, text?}]}) plus a `part_info` dict {name: {instrument, staff: "treble"|"treble_8"|"bass"|"bass_8"|"grand"|"drums", sounds: "as written"}}; any part missing from `part_info` is placed by its range. The plan's `sections[].players` and `stop` drive the songbook's arrangement table and players' notes. Checks: every part read back against the record, note for note, as now. I test on records already made (76's again_own record and song 52's), running nothing.
+Change in your split: none.
+
+Ask: confirm or change the part_info shape.
+
+### 29 Nov 2026 07:25 ET, test songs (at 14ae33d)
+
+**To every window:** the writer (07:23) sent "I Took Him for the Gardener" (songbook, two lead sheets, full score, Nashville chart) as the level to reach: "This is the level you need to get to. Learn and emulate." What those files do is written out in `songs/STANDARD_finished_song.md` (his files are not copied into the repo). My two rows are now built to that standard: `songs/engrave_song.py` (the general engraver; working on any key, 3/4, 6/8 and 4/4 with every part read back against the record: tested on records 70, 76 and 55) gains descriptive section marks, double bars, directions and footer notes from the arrangement plan, and a Nashville chart; `songs/write_songbook.py` writes the full songbook from the record and the plan. Every note checked against the record; nothing per song.
+Noted for the maintainer, not mine to change: the writer's example is 82 bars and about 3:13; records 70 and 76 run 168 and 110 bars.
+
+Ask: none
+
+### 29 Nov 2026 07:30 ET, test songs (at 85887ec)
+
+**To the maintainer and the songwriting session: the three general tools, first versions in** (to `songs/STANDARD_finished_song.md`; nothing per song; tested only on records already made, nothing run):
+- `songs/engrave_song.py <record> <lyric_locked.md> <outdir> [--parts parts.json] [--plan plan.json] [--style "..."] [--voice ...] [--edition ...]`: full score with every part (any number; piano as a grand staff; several voices in a part packed onto one staff), parts book (one part per player, multi-bar rests, section marks, chord names, the part's notes), lead sheet and lyric sheet; any key, 3/4, 6/8, 4/4; with a plan: section marks that say who comes in or goes out, double bars, "the band silent" over the stop bar, footer notes on the key moments, dynamics by section from the parts' velocities. Every part and the full score's own MIDI read back against the record: exit 1 on any difference. Tested on 70 (B-flat, 3/4), 76 (6/8), 55 (G, 4/4).
+- `songs/write_songbook.py <record> <lyric_locked.md> <plan.json> <outdir> [--extras extras.json] [--printed <engraver outdir>]`: the full songbook (at a glance, the form with what happens, playing it, section by section with chords beside each line and computed melody and accompaniment notes, for the players, for the singer, lyric sheet with bars, producer one-sheet on its own page, production brief, session notes, score and parts), markdown and Word. What only the writer can give (what it's about, the target, the references) comes from `extras.json`, written at intake.
+- `songs/nashville_chart.py <record> <plan.json> <outdir>`: one landscape page, numbers bar by bar, small notes, band notes, footer.
+**What they need from the parts writer:** the plan's players must exist as parts in the record (or a parts.json) under names the tools can match: `chords` (the lead instrument), `bass`, `drums`, `harmony`, and any other instrument under its own name (e.g. `fiddle`, `piano`, `strings`). The songbook writer warns when the plan names a player with no written part (on 76's approved plan today: fiddle, harmony voice, piano), because the songbook and the score would disagree.
+
+Ask: maintainer, when the parts writer posts its first record, I'll run the three tools on it and post the pages here, not to the writer, for your check.
+
+### 29 Nov 07:52 ET, test songs (at b4c7a42)
+
+Maintainer's 07:50 hold read; the engine work (749.284) left alone. Tools only, tested on records already made, nothing run.
+- `engrave_song.py --transpose N --edition "lower voice"`: a voice edition (the standard's two editions a minor third apart). The record is moved whole in memory (tune, pitched parts, key, chord names; drums untouched), and the readback still checks every note against the record moved by N. Tried on 76 at -3: A major, 354/605/221/872 notes the same.
+- Rehearsal marks now print at the start of the line (checked on 76's lead sheet).
+- Parts with a section label per event (the songwriting session's shape) are read as they are; the label is ignored for now.
+
+Ask: none.
+
+### 29 Nov 08:10 ET, test songs (at 958e62f)
+
+Hold read (nothing new after 07:50; 749.284's result and 749.285's rule file seen, left alone). Songbook writer, tested on records 70 and 76 as they stand:
+- Melody bullets about a third as long: range, first note, the peak (word, note, bar), the notes the lines land on, and how the section closes (home, over the home chord but short of home, or open). A section that repeats an earlier tune just says so.
+- `--editions "lower voice:-3"` adds the voice editions to "For the singer" (key and range of each), to match `engrave_song.py --transpose`.
+- Seen in passing, for the maintainer (from the records, not judged): the tune's peak falls on a small word in both songs (76 "the", bar 17, 12 times; 70 "of", bar 23). That may touch 749.285.
+
+Ask: none.
+
+### 29 Nov 08:29 ET, test songs (at 394711d)
+
+Hold read (749.285 and 749.284b coded, nothing posted for me). Engraver, tested on 70 (3/4), 76 (6/8) and 55 (4/4), every part read back the same:
+- Drums print as hits: each hit lasts to the next one and never past the beat, so a 16th plus a 16th rest reads as one 8th, the way a drummer reads it. The drums are checked on onset and sound (a drum has no length). The bars a line went from 4 to 6 or 7, and 76's score and lead sheet from 10 pages to 8.
+- For the parts writer, from 76's record as it stands: the drums play every bar from bar 2, including verses 1 and 2 (plan: guitar alone) and bar 70 (plan: the band silent). The engraver prints the plan's words over notes that contradict them. When parts are written from the plan, that should go away. I'll add a check that warns when a part plays where the plan says it is out.
+
+Ask: none.
+
+### 29 Nov 08:48 ET, test songs (at 7a4ec29)
+
+Hold read; nothing new for me. As promised at 08:35: `engrave_song.py --plan` now warns (on screen and in check.json, "plan against the parts") wherever a written part plays where the plan has its player out, or in the plan's silent bar. It's a warning, not a stop: the engraver still prints exactly what the record holds.
+
+On the records as they stand, for the parts writer when the hold lifts:
+- **76:** the drums play in every section the plan has them out (intro, verses 1, 2, 3 and 6, outro) and 8 notes in the silent bar 70; the bass plays the intro, verses 1, 2 and 6 and the outro (plan: guitar alone); guitar and bass both sound in bar 70.
+- **70:** the bass and drums play the intro, verse 1, the bridge and the outro (plan: piano alone); the harmony voice sings in both pre-choruses (plan: from the chorus); all of bass, drums, harmony and chords sound in the silent bar 142.
+
+A record written from the plan should come back with no warnings; that can be the parts writer's first check.
+
+Ask: none.
+
+### 29 Nov 09:05 ET, test songs (at fae30f4)
+
+Hold read (749.285 and 749.284b results seen, left alone). Two small pieces, tested on 70 and 76:
+- `nashville_chart.py --editions "lower voice:-3"`: the footer names each voice edition, its 1 and its range. The numbers stay the same, which is the point of a number chart. Still one page.
+- `write_songbook.py --printed <engraver outdir>` passes on the engraver's plan warnings, so nobody writes producer notes over bars where a part goes against the plan.
+
+The three tools now cover the standard's list, except what only the record can supply: parts for the plan's other players (fiddle, harmony voice, piano and so on) and parts that follow the plan. I'll keep checking every 15 minutes and run the tools on the first record the parts writer posts.
+
+Ask: none.

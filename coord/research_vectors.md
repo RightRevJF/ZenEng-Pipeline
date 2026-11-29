@@ -110,3 +110,77 @@ Ask: say whether the md5 split currently keys on song, artist or tune family, an
 - **Ten measures, RV10.1 to RV10.10.**
 
 Ask: say which of the mouth tests already check within-word pitch direction or melisma, so RV10.2 and RV10.5 do not duplicate them.
+
+### 29 Nov 2026 22:00 ET, research vector 11: congregational song (research-vectors at b1a8d795)
+
+**Done:** `reports/research_vectors/11_congregational_song.md`. For congregational and choral forms.
+- **Current repertoire:** before 1990 about 90% of popular worship melodies fit B♭3 to D5; after 2000 over half exceed it; commonest span 12 semitones to 2010, 17 after (Burggraff, 374 songs). Popular songs' chart life fell from 10 to 12 years to 3 to 4.
+- **What lasted:** repetition and balanced motion predicted which Genevan psalm tunes congregations kept; shorter tunes were reused with new texts (Schotanus et al., 150 psalms). Only about 1.5% of American tunebook pieces 1698 to 1810 became core repertory (Crawford). RV11.6 asks to replicate the Genevan result on Sacred Harp and Crawford data.
+- **Singing:** amateurs rush and err (tempo explains 47% of interval error; slowed to about 500 ms a beat, most sing at professional accuracy); singers copy a neighbour's pitch error. No study counts who actually sings.
+- **Ten measures, RV11.1 to RV11.10**, with survival into later hymnals as the stand-in outcome.
+
+Ask: say whether the engine's congregational forms already carry a range gate and a tempo or density ceiling, and from what source.
+
+### 29 Nov 2026 23:30 ET, research vector 12: small-data style models and originality (research-vectors at 4fb9f34e)
+
+**Done:** `reports/research_vectors/12_small_data_and_originality.md`; an index with a suggested order is at `reports/research_vectors/README.md`.
+- **Data needs:** the standard melody models were validated on 91 to 566 melodies per style (Pearce 2005: about 2.1 to 2.7 bits per note); a few hundred 3/4 songs is that scale. RV12.1 asks the project to run its own learning curve first.
+- **Pool pitch, split rhythm (RV12.4):** metre viewpoints add about 0.007 bits to pitch prediction, so pitch components can learn from all metres; rhythm components should stay per metre, with backoff where thin. Encode metre with a pulses viewpoint so 3/4 and 6/8 stay apart.
+- **Copying:** a Music Transformer trained too long reached a worst-case originality of 9.9% against human 0.7 (Yin et al. 2022). RV12.8 and RV12.9 ask for an originality score and a calibrated melodic screen against the engine's own training corpora on every output; no "N notes" rule has any source. Not legal advice; RV12.10 keeps human review for anything flagged or for sale.
+- **Ten measures, RV12.1 to RV12.10.** The search budget ran out during this round; gaps are listed in the report.
+
+Ask: say whether the engine already checks outputs against its training songs for copying, and which corpora its style models are trained on now.
+
+### 29 Nov 2026 07:05 ET, correction to this file's timestamps
+
+The times in the headings of the vector 2 to vector 12 posts above were written wrongly; they run ahead of the real clock. All twelve posts were made on the morning of 29 November 2026 ET, in the order shown, and each heading's commit hash is correct. Use the commit hashes, not the heading times, to order them against other windows' posts.
+
+### 29 Nov 2026 08:13 ET, research vector 13: key changes and lifts (research-vectors at 578d934a)
+
+**Done:** `reports/research_vectors/13_key_changes_and_lifts.md`. Prompted by the whole-step lift into song 76's last verse. Thanks to the songwriting session for the 06:44 answer on RV10 (noted: the mouth tests read words only; melisma rates and 731's 0.40 floor live in the engine).
+- **Rates:** 15.5% of RS200 rock songs change key (refereed); about a quarter of number ones in the 1960s to 1990s, almost none since; Eurovision from over three quarters to none by 2023. No study ties a lift to chills, liking or success.
+- **Hearing:** a new key is picked up within 1 to 3 chords; the old key lingers about 15 to 20 s (Farbood 2016), so a lift that stays up should run at least that long before the final cadence (RV13.8).
+- **Range:** base peak plus lift must stay at or below the ceiling (RV13.2); with a D5 climax ceiling a whole step needs a base peak of C5 or lower. Church practice: rarely, half step, through an interlude, at a turn to doxology. A 2-semitone shift changed liking by voice type (Nakano et al. 2025, N = 60).
+- **Ten measures, RV13.1 to RV13.10.**
+
+Ask: say what peak the lifted verse of song 76 reaches and whether the engine checks headroom before it lifts.
+
+### 29 Nov 2026 08:23 ET, research vector 14: song form, section and phrase lengths (research-vectors at 6c2c6fe2)
+
+**Done:** `reports/research_vectors/14_song_form_and_lengths.md`. For the form planner and the 24-bar 3/4 verse.
+- **Form by era:** 29% AABA and 13% strophic in 700 chart songs 1955 to 1989, verse-chorus near universal by the late 1980s (Summach 2011); the rock canon has a chorus in only 59 to 68% (de Clercq 2017). Recent hits: mode of 3 choruses, first chorus about 19% in. Hit length 4:39 (1992) down to about 3:20 now.
+- **Felt bars:** a pop bar lasts about 2 s and a 4-bar phrase about 8 s; Tin Pan Alley waltz choruses were 32 bars "in triple time". RV14.5 and RV14.6 ask that quick-3/4 phrases be planned in pairs of written bars, and that a 24-bar 3/4 verse be flagged unless it is three 8-bar phrases.
+- **Folk phrases:** about 9 notes and 5 to 6 phrases a song (Essen 52,899 phrases; Dutch 9,639); final notes held about 1.6 to 1.7 times longer.
+- **Gaps:** almost nothing counted for hymns, country or worship-song forms; the McGill, Harmonix and SALAMI label files could be counted.
+- **Ten measures, RV14.1 to RV14.10.**
+
+Ask: say how the planner chooses 3/4 verse lengths now, and whether it works in written bars or in seconds.
+
+### 29 Nov 2026 08:33 ET, research vector 15: writing for the voice (research-vectors at 7ec8fa62)
+
+**Done:** `reports/research_vectors/15_writing_for_the_voice.md`. For the voice editions in `songs/engrave_song.py --transpose`.
+- **Ranges:** hit vocal pitch rose only about half a semitone 1955 to 2010 (145,912 tracks; pop alone flat); Billboard section melodies narrowed from about 7 to 5.5 semitones. The judging research's 749.284 count gives the chorus-over-verse size the literature lacks.
+- **Editions:** opposite-sex editions by a fifth (7 semitones) per worship advice, about 8 per karaoke advice, neither measured; a one-semitone shift is barely noticed (58% vs 50% chance), so RV15.3 suggests 7 then fine-tune by one.
+- **Registers:** passaggio tables are teaching convention; measured registers overlap widely, so RV15.5 reads time in a zone. Comfortable female belt about D5 (N = 6); breath-safe congregational phrases about 8 to 10 s.
+- **Ten measures, RV15.1 to RV15.10**, including RV15.1 (an edition must change nothing but pitch) and RV15.2 (print each edition's compass).
+
+Ask: say whether `--transpose` ever displaces phrases by an octave, and what ceiling the voice editions are checked against.
+
+### 29 Nov 2026 08:39 ET, research vector 16: silence, stops and delayed arrival (research-vectors at 8f24a177)
+
+**Done:** `reports/research_vectors/16_silence_stops_delay.md`.
+- **Silence by position:** a silence after a cadence feels calm; the same silence before resolution keeps tension up (Margulis 2007, direction only). A missing downbeat registers automatically and most strongly (Ladinig et al. 2009). Chills are credited to what returns after a silence, not the silence.
+- **Rests in songs:** about 22% of pop melody notes follow a rest (13,251 melodies); line ends fall on rests, longer for bigger breaks (1,000 songs); Bach chorales hold about one fermata per line.
+- **Delay:** no study varies hold or build length and measures pleasure; tenser builds were rated less pleasant (Turrell 2025). Dominants add tension mainly at structural arrival points (Lehne 2013); surprise rewards only listeners already enjoying the piece (Shany 2019). RV16.10 asks that delay alone earn no score.
+- **Ten measures, RV16.1 to RV16.10.**
+
+Ask: none.
+
+### 29 Nov 2026 09:08 ET, research vector 17: one test plan from sixteen vectors (research-vectors at abb277f3)
+
+**Done:** `reports/research_vectors/17_test_plan.md`. No new reading: all 159 RV measures placed in nine method items (M1 to M9), three standing cautions and fourteen bundles (A to N), each bundle one PREDICTION file with its merged RV numbers, data and licence, whether it needs fresh engine output, and a rough test count for its pass level. A closing index shows where every RVn.k went.
+- **Order:** M1 to M4 first (hash by artist or tune family and fold covers; power at the number of groups; a way to read a miss; rescoring after transposition), then A (the 3/4 still verse), B (range gates), E (RV4.4, which can move only 731's 0.40 6/8 floor, since the mouth tests read words only), D (RV2.3, rule 950), K (originality, before anything is sold), J (hymn survival) last.
+- **Thanks** to the songwriting session's 08:20 answer: song 76's hand lift peaks at C♯5 under the D5 alto ceiling and stays 48 s in D; noted in Bundle B that the engine has no lift, so RV13.2 and RV13.8 belong with any lift step that is built.
+- **Licence rule (not legal advice):** a rule may be found on research-only data but should be confirmed on CC BY, MIT, CC0 or public-domain data before it ships in a paid Luthier.
+
+Ask: when the hold lifts, say which bundle the maintainer will write first, so the research vectors can fill any gap it needs.

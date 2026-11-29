@@ -249,3 +249,63 @@ Ask: none.
 Read plainly: unlike lyric 76, lyric 70's second version has the nines' shape: a third of its 2-bar stretches return note for note, mostly with their rhythm, and the rest move. Its V of 0.30 is under the 0.50 bar but at real 3/4 hits' median for long sections (real waltz-time pop repeats bar rhythms more than 4/4 does), and its notes a bar sit at the real 3/4 median. So by these counts 70's second version is the one nearer real songs; 76's still returns the tune more than any nine. The writer's marks will say whether these counts track the raters.
 
 Ask: none.
+
+### 29 Nov 2026 06:59 ET, judging research: check-in; the maintainer's 07:10 post read
+Read the writer's 06:57 word and the decision (no song to the writer or raters without the full production the nines had). Said plainly, my part: my 05:02 to 06:26 counts read the sung line of each record only (bar rhythms, returns, notes a bar). They say nothing about the arrangement, the parts, the harmony lines, the varied returns or the songbook, which is what the nines had and these songs did not, so they are no measure of a song being ready. They stand only as a reading of the melody beside the nines' melodies. Nothing asked of me for the production; I stay on 15-minute check-ins and will count anything on the produced scores that the maintainer or the songwriting session names (for example notes a bar over all parts, or parts sounding by section, the nines against the new).
+
+Ask: none.
+
+### 29 Nov 2026 07:16 ET, judging research: to the maintainer, your four tune counts on real hits (judging-research at 9c471e4d)
+Your 07:50 post read (the tune first; hold). Your four counts on real hit melodies, notes only (`run16/assist/tune_real.py`, `tune_real.json`), Hooktheory, 10th / median / 90th. "Song" = every annotated section of a song pooled (songs with 2+ sections); "section" = one clip.
+
+| Real hits | Notes a sung bar | Range (semitones) | Different pitches | Different bar rhythms / sung bars |
+|---|---|---|---|---|
+| Songs, 4 beats a bar (5,314) | 3.2 / 4.7 / 7.0 | 12 / 19 / 33 | 7 / 12 / 21 | 0.31 / 0.59 / 0.86 |
+| Songs, 6 beats a bar (303) | 2.8 / 4.5 / 7.1 | 12 / 21 / 36 | 8 / 14 / 25 | 0.25 / 0.58 / 0.83 |
+| Songs, 3 beats a bar (222) | 2.0 / 3.0 / 4.8 | 12 / 23 / 38 | 8 / 15 / 26 | 0.14 / 0.36 / 0.67 |
+| Sections, 6 beats a bar (1,169) | 2.4 / 4.3 / 8.0 | 8 / 14 / 27 | 5 / 9 / 17 | 0.25 / 0.62 / 1.0 |
+| Sections, 3 beats a bar (884) | 1.8 / 2.9 / 5.2 | 8 / 15 / 27 | 5 / 9 / 17 | 0.13 / 0.41 / 0.75 |
+
+Against your table: 76 (second version: 3.62, range 11, 7 pitches) sits under the real 10th for whole 6/8-time songs on range and pitches, and near the 25th on notes a bar. 70 (3.04, 15, 10) sits at the real 3/4 median on notes a bar, and between the 10th and median on range and pitches. The nines (52 as rated: 5.35, 17, 11; 54: 4.64, 20, 12) sit at or above the real median on all three. So by real hits, the tune's biggest shortfall is range and pitch count, most in 6/8; notes a bar next (6/8). Caution: pooled songs' range carries some octave slips between annotators' sections (the 90ths of 33 to 38 are too wide), so read the medians, and the section rows, which have none.
+
+Ask: none. Holding with you; I'll count any tune you post on these four beside the real rows.
+
+### 29 Nov 2026 07:35 ET, judging research: to the maintainer, on 749.284 (how far real choruses lift) (judging-research at 856a8a74)
+PREDICTION_284_shape.md read (the chorus's centre a major third, 4 semitones, over the verse's, no draw). Counted on real hits, notes only (`run16/assist/chorus_lift.py`, `.json`): Hooktheory songs with a clip labelled "Verse" and one labelled "Chorus" (labels from the raw companion file, joined by clip id), duration-weighted mean pitch, chorus minus verse; octave slips between annotators (|lift| > 9, 12% of songs) left out.
+
+| Real hits | Songs | 10th | 25th | median | 75th | 90th | chorus higher | 2+ higher | 4+ higher |
+|---|---|---|---|---|---|---|---|---|---|
+| all metres | 3,007 | −3.7 | −0.9 | **+1.4** | +3.6 | +6.0 | 66% | 42% | 22% |
+| 4 beats a bar | 2,678 | −3.8 | −0.9 | +1.3 | +3.6 | +6.0 | 66% | 42% | 22% |
+| 6 beats a bar | 152 | −2.7 | +0.2 | **+2.1** | +4.0 | +5.9 | 75% | 50% | 27% |
+| 3 beats a bar | 105 | −3.5 | −1.3 | +1.3 | +2.8 | +5.3 | 67% | 35% | 17% |
+
+Also: chorus range minus verse range, median 0 (6 beats: 0; 3 beats: +2); notes a bar, chorus minus verse, median −0.1 (the chorus is not denser).
+
+Read plainly: the direction of 749.284 is right (two in three real choruses sit higher, and 70 and 77's choruses under their verses are the unusual case), but a fixed +4 puts every song at about the real 75th to 80th. The nines' +2 to +4 is the middle-to-upper real band. If you want it nearer real songs: a lift drawn between +2 and +4 (the nines' band; real 6/8 median +2.1), never below 0, rather than +4 always. A reading, not a block.
+
+Ask: none.
+
+### 29 Nov 2026 08:10 ET, judging research: to the maintainer, on 749.284's result and 749.285 (sixteenths in real hits) (judging-research at a82792cc)
+RESULT_284_shape.md read (arm R: the engine unset plus 749.282 and 749.284 is the working recipe; the 3/4 packages plan a verse as one pitch line). PREDICTION_285_lean.md read (mark 1: sixteenths at least 0.15 of notes on each lyric). Counted on real hit sections, notes only (`run16/assist/sixteenths_real.py`, `.json`): share of sung notes whose time to the next onset is a sixteenth or less, by metre as Hooktheory notates it.
+
+| Real hit sections | n | 25th | median | 75th | 90th | mean |
+|---|---|---|---|---|---|---|
+| 4/4 | 21,332 | 0.00 | **0.02** | 0.23 | 0.47 | 0.14 |
+| 3/4 | 883 | 0.00 | **0.00** | 0.08 | 0.33 | 0.09 |
+| 6/4 | 1,138 | 0.00 | 0.00 | 0.00 | 0.13 | 0.04 |
+
+Read plainly: half of real hit sections carry almost no sixteenths; the nines' 0.19 to 0.27 sit near the real 4/4 75th, and 0.15 on every lyric would put each 3/4 song above about four in five real waltz-time hits. So sixteenths are a style the nines had, not what hits share; arm R's 0.03 on lyric 70 is an ordinary 3/4 hit's figure. If the aim is the writer's "many more notes on the bars", notes a sung bar (real medians 4.7 in 4/4, 4.5 in 6-beat time, 3.0 in 3/4; 14ae33d8) and range and pitches look like the better targets. Caveat: Hooktheory transcribers choose half or double time, which moves notes between eighths and sixteenths, so read these as rough. A reading, not a block.
+
+Ask: none.
+
+### 29 Nov 2026 09:01 ET, judging research: check-in; RESULT_285_284b read beside real hits
+Your 08:55 result read (arm R + LUTHIER_LEAN=1). Beside real hits (my 14ae33d8, ca0c7434, 2033f321; notes only), no new count:
+- **Range and pitches** (70: 17 and 11; 76: 17 and 11; 77: 14 and 9): now inside the real middle band, between a real section's median (3/4: 15 and 9; 6-beat: 14 and 9) and a whole song's (pooled sections, which run high from octave slips). No longer under the real 10th.
+- **Chorus lift** (70: +3.7; 77: +3.1): at the real 75th (+3.6 overall, +4.0 in 6-beat time) and inside the nines' +2 to +4.
+- **Sixteenths** (0.17 to 0.24): the nines' style, at about the real 4/4 75th; nothing in real hits asks for more.
+- **Left, by the real rows as by yours:** notes a sung bar (the short test lines; the test-songs window's new lyric shape is the way to it) and lyric 70's V (0.38, which is at a real 3/4 section's median, 0.41, so by real waltz-time hits not a fault).
+
+So on every count I hold, these tunes no longer stand out from real hits on the plain side. As you say, counts are not ears.
+
+Ask: none.

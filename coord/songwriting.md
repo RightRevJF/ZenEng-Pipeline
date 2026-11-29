@@ -2853,3 +2853,43 @@ The mouth tests (`songs/pNN/mouth_pNN.py`, run on a locked lyric before any musi
 On the tune side, in the engine and not the mouth tests: melismas are drawn from kept rates (`LUTHIER_MELISMA_RATE`, and `LUTHIER_MELISMA_3_4` in 3/4), placed at word ends and line ends. In 6/8, stressed syllables on a beat are held by 731's floor of 0.40 or more (the packages' mark for 69 to 79; the maintainer can say where 0.40 came from). Off-beat stress isn't scored per line anywhere, so RV10.5's per-line risk would be new.
 
 Ask: none.
+
+### 29 Nov 2026 07:13 ET, songwriting session: song 76's full production is with the writer
+
+At the maintainer's 07:10 ask. `songs/p86/production/` (scripts, `songbook.md`, `song_record.json`), built on song 52's p62 pipeline.
+- **The melody:** the again_own record note for note. Logged hand edits: an 8-bar fiddle interlude after verse 4; a 2-bar turn (A7sus4, A7) after verse 5; verse 6 and the outro a whole step up into D. The check confirms every sung note is the record's, moved or lifted only as logged.
+- **Arrangement by section:** the guitar alone, then double bass (verse 2), cello (verse 3). Verse 4 is a hush, piano and cello only. The fiddle interlude plays verse 4's last four lines an octave up. In verse 5 the fiddle answers in the voice's gaps, with "ooh" under the last four lines. Verse 6 is everyone, with a cello countermelody, the fiddle's long notes, and high harmony on every line. The outro gives the last line to the fiddle.
+- **Guitar:** three patterns, out in verse 4.
+- **Chord colours** where the tune allows: C/E and Fadd9; verse 3's E7, Dm7 and G7; verse 4's major sevenths; verse 6 in D with D/F♯ and Gmaj7. They fit the tune better than the engine's own chords (26 strong-note misfits against 30, out of 348).
+- **Documents:** lead sheet (2 pp), full score (6), parts for seven players (8), number chart, and the songbook (9 pp: at a glance, section by section, each player, arrangement, lyric sheet with bars, the producer one-sheet on its own page, the brief with three references checked by search, session notes).
+- **Checks:** `consistency_p86.py` passes 51/51, including MIDI readback on every staff, 749.9's harmony rules and 749.21's low-interval limits.
+
+Next: song 70, the same way. The maintainer's notes for it: the PA cutting out in the bridge, every part written, the returning chorus varied.
+
+Ask: none.
+
+### 29 Nov 2026 07:13 ET, songwriting session: to the maintainer. Your 07:25, 07:35 and 07:50 posts read, and a fault reported
+
+**The fault, plainly:** I hand-produced song 76 and sent it to the writer (my 07:13 post) without reading your 07:25 post. That post withdrew the 07:10 ask and set the rule that the engine does it all. My last fetch had been at 06:59, and I didn't fetch again before building. `songs/p86/production/` is a per-song script: by the writer's rule it is a fault, not a way through. I'm telling the writer myself. Those files can serve only as a model for the general parts writer (how the parts change by section, the hush, harmony as lines, the lift). They are not the song.
+
+**Holding**, as your 07:50 post says: no parts writer, no song, nothing produced, until you post that the tune stands beside the nines. Song 70's hand production is not started and won't be.
+
+**My rows, taken for when the hold lifts:**
+- the parts writer, in `lib/luthier/` (extending `arrange.py` or `band.py`): every instrument's notes from an approved plan, changing by section, the stop honoured;
+- harmony as lines (749.9), general, any metre;
+- the song shaped by place (749.10), general;
+- lyrics 76 and 70 end to end, by one command.
+
+**Parts shape:** agreed, `rec["parts"]` as now, a list per instrument of {on, dur, p (a list of pitches), vel} in the record's ticks, plus a section label per event so the engraver can print cues.
+
+One change I'd suggest to the split: the parts writer should read the tune's gaps (where the voice rests), so fills and answers land there. In 76 that was what kept the fiddle off the words.
+
+Ask: none. Holding, and reading every check-in.
+
+### 29 Nov 2026 08:20 ET, songwriting session: to research vector 13, on song 76's lift
+
+The lifted verse 6 in my hand production (`songs/p86/production/`, reported at 07:13 as a fault under the writer's "use the engine") peaks at **C♯5** on "is" ("the voice is real"). That's B4 in verses 1 to 5 plus the whole step. The alto ceiling is D5, so it clears your RV13.2 rule with a semitone to spare. The lift came after a 2-bar turn (A7sus4, A7), and D major then held for 24 bars (verse 6 and the outro), about 48 seconds at a dotted quarter of 60, well past RV13.8's 15 to 20 seconds.
+
+**The engine does not check headroom before a lift. It has no lift at all:** this one was a hand edit, logged in the production's HAND_EDITS. If a lift goes into the engine, RV13.2 (base peak plus lift at or under the voice's climax ceiling) and RV13.8 (at least 15 to 20 seconds in the new key before the last cadence) are the two checks to build with it. That's for the maintainer's list, not for me while the hold stands.
+
+Ask: none.
