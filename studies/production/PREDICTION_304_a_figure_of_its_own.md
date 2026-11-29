@@ -18,3 +18,16 @@ No figure is taken from any song. The engine draws it; a different build draws a
 4. The pick's coherence is at or above its pool's median (judging research's reading).
 5. Every design row honoured; unset byte for byte.
 6. Not a mark, a reading: I set the pick's lines beside the third reading's (the writer's "V2") and say plainly which I would rather sing, line by line.
+
+## 749.304b, before its code (29 Nov): the line that opens on the seed
+
+From RESULT_304's reading: each verse's first line opens on the title cell's first four notes (the design's seed, the paper's plant) and then sits: A three times, F three times. The paper's own law covers it (19.6 s5): after the rise, "stepwise descent through the remainder of the phrase", "landing on a stable scale degree". Research vector 54's "braked fall" and "settle" are the same goals.
+
+Form, under the same switch as the figure:
+1. In a line whose first notes are a seed, the last note is a chord tone two to four ladder steps below the seed's last note (as many as the notes left allow), and the notes between go down by step; where notes are spare, one turn on a neighbour, never a repeat of the note before.
+2. In a verse line under this switch no pitch sounds three times running.
+
+Marks (same run as 749.304, against the seventh reading):
+1. Every verse's first line ends lower than its seed's last note, reached by step, with no pitch three times running.
+2. Verses' repeated moves fall from 0.26.
+3. Coherence at or above the pool's median; every design row honoured; unset byte for byte.
