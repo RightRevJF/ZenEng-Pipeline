@@ -1,0 +1,17 @@
+# 749.306: the pick by the composite that chose song 32's own searched lines (rule file, before code)
+
+## Why
+749.305b (tenth reading): the engine's rule 730 pick among builds inside Module 0.4's bands. Steps 0.424, leaps 0.134, gap-fill 0.44 inside; tessitura 0.368 (the design's low verses); 63 of 63. One build was within 0.05 of the least charge, so the pick was forced. By my eye it is of the third reading's kind: inside melody, a good falling third refrain line, and no better than V2 overall.
+
+`HOW_SONG_32_WAS_MADE.md` section 3 says how the original's searched lines were chosen, and the design route has never done it: "The search built 500 tunes... 348 survived `evaluate`. The pick was the top of the composite: 0.25 realness; 0.15 each for spectral, CMP, fit and surprise; 0.10 memory horizon; a 0.05 constant." That scorer is the paper's (Modules 1 to 8, Window 46's melody model) and it is in this repository: `lib/carol/measures.py`, `lib/pop/pop_calibration.json`, `lib/pop/pop_ppm.pkl`; `songs/p32/melody_p32.py` lines 668 to 725 are the call. It made the songs that were rated in the nines. I told research vectors at 15:24 that Window 46's model "is not in this repository": wrong, the melody model is here; corrected in the thread.
+
+## The form (under DESIGN_PAPER=1)
+1. `lib/luthier/old_composite.py`: `melody_p32.evaluate`'s measured part, unchanged in its numbers, taken out of song 32's script so any design can call it: on the first verse and the first refrain (or chorus), spectral beta inside the calibration's p05 to p95, CMP, memory horizon, surprise and realness each at or over p05 (a build under any is dropped), then the composite with the weights above. The calibration tonic is the key's relative major, as that script read D minor in F.
+2. The old search's deaths that the design route had and I switched off in 749.305 come back: no leap over a fifth and no tritone inside a line the design has not written.
+3. The pick: among the living builds that pass the composite's gates and the most of Module 0.4's bands, the top of the composite. Rule 730's charge, and distinct and coherent, are printed and rank nothing.
+
+## Marks (song 32's lyric and design, 1,000 builds, stock draw)
+1. At least 50 builds pass the composite's five gates.
+2. The pick is inside the steps, leaps and gap-fill bands.
+3. Every design row honoured (63 of 63); unset byte for byte.
+4. A reading: the pick beside the tenth, the third and the original's own lines, said plainly.
