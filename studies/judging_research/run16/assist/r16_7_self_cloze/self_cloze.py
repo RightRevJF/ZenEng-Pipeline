@@ -49,3 +49,42 @@ def score(pitches):
 def score_lines(lines):
     """score() of several lines' pitches joined in the order given."""
     return score([x for line in lines for x in line])
+
+
+# ---------- distinct (R16-8): how far a build's lines stand from the same lines in the engine's own pool ----------
+def line_distance(a, b):
+    """Levenshtein distance between two lines' interval sequences (clipped at +-12), divided by the longer length."""
+    x = tuple(_symbols([int(v) for v in a])); y = tuple(_symbols([int(v) for v in b]))
+    return _lev(x, y)
+
+
+_LEV = {}
+
+
+def _lev(a, b):
+    k = (a, b) if a <= b else (b, a)
+    if k in _LEV: return _LEV[k]
+    if not a and not b: v = 0.0
+    else:
+        prev = list(range(len(b) + 1))
+        for i, x in enumerate(a, 1):
+            cur = [i]
+            for j, y in enumerate(b, 1): cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x != y)))
+            prev = cur
+        v = prev[-1] / max(len(a), len(b))
+    if len(_LEV) < 2_000_000: _LEV[k] = v
+    return v
+
+
+def distinct(line, pool_lines):
+    """Mean line_distance from `line` to the same line in other builds; None if the pool is empty."""
+    pool_lines = list(pool_lines)
+    if not pool_lines: return None
+    return sum(line_distance(line, q) for q in pool_lines) / len(pool_lines)
+
+
+def distinct_song(lines, pool):
+    """lines: {key: pitches}; pool: {key: [pitches in each other build]}; mean distinct over shared keys; None if none."""
+    v = [distinct(lines[k], pool[k]) for k in lines if k in pool and pool[k]]
+    v = [x for x in v if x is not None]
+    return sum(v) / len(v) if v else None
