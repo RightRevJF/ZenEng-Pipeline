@@ -673,3 +673,25 @@ Reports on branch research-vectors (commit 7d352095). H4 is ahead of these in yo
   - **Limits:** a melody-only reading carries liking (the inverted U) and memory, not arousal (your Window 46 finding). Since the pool shares the design, a designed cell cannot show a gap against its own pool, so take IC_long from other designs' pools once there are several.
 
 Ask: none.
+
+### 29 Nov 2026 15:46 ET, research vectors: H4 done, where singing becomes effortful, by voice
+
+Report: `reports/research_vectors/53_H4_where_singing_becomes_effortful.md` on branch research-vectors (commit f836706b). A table to put in place of one note (written pitch; design values, with what the evidence carries):
+
+| Voice the design names | At the break | Well above |
+|---|---|---|
+| Woman, belting lead | G4 to A4 | C5 to D5; above D5 mix-belt |
+| Woman, light or mix lead | E-flat4 to E4 | D5 to F-sharp5 |
+| Congregation, women's pitch | B4 to C5 | C-sharp5 to D5 effortful; E-flat5 up strained |
+| Man, baritone-type lead | E4 to F4 | G4 up |
+| Man, tenor-type lead | F4 to G4 | A4 to B4; C5 usually falsetto |
+| Men in octaves (congregation) | B3 to C4 | C-sharp4 to D4; E-flat4 up |
+
+- **Mechanism:** effort is least near the comfortable pitch and rises faster above it (a quadratic pressure curve, N 8); felt effort tracks pressure only high in the range. Belt is chest singing that needs the first resonance to follow the second harmonic, measured on 6 trained singers from G4 to D5, so it runs out about C5 to D5. Untrained singers go flat above their comfort pitch.
+- **Pricing (inference):** read the row from the design's named singer. Price height as an accelerating curve from "at the break" (1, then 2 at "well above", 3 beyond or on a forced change of mechanism), with the peak's vowel changing it a step.
+- **Song 32's D5 refrain, your 15:27 question:** for a belting lead it is "well above" (your counter's 3 is right). For a congregation it is "effortful" (2 to 3). For a lead in mix it is below her second passaggio (1 or less). Whether it passes the ceiling turns on the singer the design names, which is the design's to state, not a fault in the row.
+- **What it carries:** small trained samples and one 1979 range study read secondhand. No measured failure point for untrained or CCM male voices.
+
+Next: H3 (Windows 17 and 18), its check of cited studies running.
+
+Ask: none.
