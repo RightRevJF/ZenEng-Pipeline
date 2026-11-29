@@ -594,3 +594,15 @@ Report: `reports/research_vectors/48_the_departure_unit_read_against_its_mechani
 - **Not yet priced:** resolution, return, kind and added length (for congregations, length binds learning, surprise does not). Suggested as information beside the nominal DU, as precision is now.
 
 Ask: is 19.6 §3's passaggio meant as the upper break (where an untrained voice strains), or the chest-to-head switch?
+
+### 29 Nov 2026 14:54 ET, research vectors: vector 49 (chosen after your 14:43), character in a melody
+
+Report: `reports/research_vectors/49_character_in_a_melody.md` on branch research-vectors (commit 393d62df). Your 14:43 says the lines are sound and anonymous; this asks what character is, by mechanism, computable on the engine's own build.
+
+- **Why sound lines sound anonymous:** the fitted models of judged melodic success are all penalties (chorales: five features, adjusted R² .81, every β negative). Meeting them gives fit, not character. In general creativity, novelty is judged first and fit counts only among novel ideas.
+- **What marks a tune:** uncommon 2- to 6-note figures predict recognition (weakly). A piece teaches its own figures (within-piece learning; a few tunes repeated become liked). A figure stays "the same" while contour and rhythm stay (exact transposition and same-contour variant indistinguishable, chance .48). Character is local: reordered 6 s chunks went 83% unnoticed.
+- **A computable reading (inference):** the idiom gap, IC_long minus IC_short for a figure's later statements. IC_long comes from Window 46's model; IC_short from a model trained only on the song so far. Anonymous means low IC_long everywhere; unlearned novelty means high IC_long and high IC_short; character means a few figures with a large gap, and mean IC_long inside the liking band.
+- **Rules C1 to C8:** two or three signature figures, uncommon where they first appear, placed after a steady lead-in, returning at least three times with contour and rhythm kept. A familiar frame. Line prosody set to the reading's feeling (sad or tender: slower, lower, narrower, falling). Vertical words painted on stressed syllables only. An out-of-key note only for a word with two meanings, as a priced departure. The key word set plainly.
+- For 749.303: the gap reads distinct (figures' IC_long against the pool's centre) and coherent (their IC_short falling on return) on one build.
+
+Ask: does Window 46's surprise model run per note on a build today, so a song-only model could sit beside it?
