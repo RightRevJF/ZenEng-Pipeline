@@ -40,6 +40,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 34 | [34_D5_parts_with_jobs.md](34_D5_parts_with_jobs.md) | **Maintainer's D5:** accompaniment rules by job (answer, sing, state_cell, pad, chords, bare, root_held, figure, swell and build, hold, silent), voice-covering rules, texture by section |
 | 35 | [35_D6_time_and_loudness_as_shape.md](35_D6_time_and_loudness_as_shape.md) | **Maintainer's D6:** the final-slowing formula and its settings, broadening, tempo and loudness arches, dynamics as relative steps by section, hymn practice |
 | 36 | [36_D7_words_on_notes.md](36_D7_words_on_notes.md) | **Maintainer's D7:** stress-to-beat floors and exceptions, pitch and length within a word (the within-word fall), feminine endings, names, vowels on high notes, consonants on held notes |
+| 37 | [37_E1_a_figure_that_fits_the_sense.md](37_E1_a_figure_that_fits_the_sense.md) | **Maintainer's E1:** choosing an accompaniment figure from felt beat, notes per beat by aim, the melody's busyness and shape; the walking figure; the bare verse; when a figure changes |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
