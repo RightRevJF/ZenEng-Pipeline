@@ -1,0 +1,81 @@
+"""design_spec.py (749.287): a lyric and its design become the spec metre_engine.Engine takes; the engine runs; the record says, entry by entry, what was honoured.
+
+    python3 lib/luthier/design_spec.py lyric.json design.json out.song.json [builds, default 1000]
+
+lyric.json: {"title", "sections": [[name, [line, ...]], ...]}. The design's form is songs/DESIGN_FORM.md. Designed lines' notes and the title cell's notes are not read:
+the design names shapes and landings and the engine searches (the maintainer's 11:50 post, 29 Nov). What this step does not build is listed in the record as not honoured.
+"""
+import json, os, re, sys, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import metre_engine as M
+NOTE = dict(C=0, D=2, E=4, F=5, G=7, A=9, B=11)
+MAJOR = [0, 2, 4, 5, 7, 9, 11]; MINOR = [0, 2, 3, 5, 7, 8, 10]
+def pc(name): return (NOTE[name[0]] + name[1:].count("#") + (name[1:2] == "#") * 0 - name[1:].count("b")) % 12
+def scale(name):
+    root, mode = name.split()[0], name.split()[1]; return sorted((pc(root) + x) % 12 for x in (MAJOR if mode == "major" else MINOR))
+def chord(name):
+    m = re.match(r"^([A-G][#b]?)(m(?!aj))?", name); r = pc(m.group(1)); return sorted({r, (r + (3 if m.group(2) else 4)) % 12, (r + 7) % 12})
+def kind(k): return {"verse": "Verse", "refrain": "Chorus", "chorus": "Chorus", "bridge": "Bridge", "pre": "Verse"}.get(k, "Verse")
+def syl(line):
+    import song_from_lyric as SL
+    return [(w.lower(), bool(st)) for w, v, st, fn in SL.syllables(line, [])]
+def find(sy, word, nth=1):
+    w = re.sub(r"[^a-z']", "", word.lower()); ix = [i for i, x in enumerate(sy) if x[0] == w]; 
+    if not ix: raise SystemExit(f"design: the word {word!r} is not in the line {' '.join(dict.fromkeys(x[0] for x in sy))!r}")
+    first = [i for i in ix if i == 0 or sy[i - 1][0] != w or i - 1 not in ix]; start = first[min(nth, len(first)) - 1]; run = [i for i in ix if i >= start and all(sy[j][0] == w for j in range(start, i + 1))]
+    return next((i for i in run if sy[i][1]), run[0])
+def build(lyric, design, N=1000):
+    lines = dict((n, ls) for n, ls in lyric["sections"]); SY = {n: [syl(l) for l in ls] for n, ls in lines.items()}; F = design["form"]; home = scale(design["key"]["start"])
+    chords = {}; form = []; slots = {}; sung = []; reg = {}; scale_by = {}; order = [f["section"] for f in F if f.get("lines")]
+    for f in F:
+        if f.get("lines"):
+            bars = [c for ln in f["chords_by_line"] for c in ln]; slots[f["section"]] = [len(ln) for ln in f["chords_by_line"]]; sung.append([f["section"], kind(f["kind"]), [[list(x) for x in ln] for ln in SY[f["section"]]]])
+            lo, cap = f["range"]["low"]["midi"], f["range"]["cap"]["midi"]; reg[f["section"]] = [int(round(lo + 0.45 * (cap - lo))), lo, cap]; reg.setdefault(kind(f["kind"]), reg[f["section"]])
+        else: bars = list(f["chords_by_bar"])
+        for c in bars: chords[c] = chord(c)
+        form.append([f["section"], bars])
+        if scale(f["scale"]) != home: scale_by[f["section"]] = scale(f["scale"])
+    for k in ("Verse", "Chorus", "Bridge"): reg.setdefault(k, reg[order[0]])
+    rules = collections.defaultdict(dict); gates = []; notes_ = []
+    for t in design["key"].get("turns", []):      # the turn: from that line on in its section, the new scale (later sections carry their own)
+        a = t["at"]; to = scale(t["to"])
+        for i in range(a["line"] - 1, len(lines[a["section"]])): scale_by[f"{a['section']}:{i}"] = to
+    how = {}; first = {}
+    for n in order:      # a returning verse is sung again (each line on its own rhythm, 749.282); a returning refrain is copied where the words return, else again
+        k = next(f["kind"] for f in F if f["section"] == n); ch = next(f["chords_by_line"] for f in F if f["section"] == n)
+        if k in first:
+            src = first[k]; sch = next(f["chords_by_line"] for f in F if f["section"] == src)
+            for i, ln in enumerate(lines[n]):
+                if i >= len(lines[src]): continue
+                same_words = re.sub(r"[^a-z ]", "", ln.lower()) == re.sub(r"[^a-z ]", "", lines[src][i].lower())
+                if same_words: how[f"{n}:{i}"] = ["copy", src, i]
+                elif len(SY[n][i]) == len(SY[src][i]) and [c[0][0] for c in [ch[i]]] == [c[0][0] for c in [sch[i]]] and len(ch[i]) == len(sch[i]) and k == "verse" and scale_by.get(n) == scale_by.get(src): how[f"{n}:{i}"] = ["again", src, i]
+        else: first[k] = n
+    tc = design.get("title_cell")
+    if tc:      # the cell: its last stressed syllable is the section's cap and what follows holds it; the cell and the seeded lines share their first four pitches (the earliest of them is drawn free)
+        cs, ci = tc["line"]["section"], tc["line"]["line"] - 1; sy = SY[cs][ci]; pk = max(i for i, x in enumerate(sy) if x[1]); cap = reg[cs][2]
+        for i in range(pk, len(sy)): rules[f"{cs}:{ci}"].setdefault("pin", {})[str(i)] = cap
+        rules[f"{cs}:{ci}"]["climb"] = True
+        seeded = [(sec_, s["line"] - 1) for s in tc.get("seeds", []) for sec_ in (s.get("sections") or [s["section"]])] + [(cs, ci)]; seeded.sort(key=lambda x: (order.index(x[0]), x[1])); root = seeded[0]
+        for s_, i_ in seeded[1:]:
+            if how.get(f"{s_}:{i_}", ["fresh"])[0] == "fresh": rules[f"{s_}:{i_}"]["seed"] = [root[0], root[1], 4]
+    for a in design.get("aimed", []):
+        for sec in [a["section"]] + ([a["also"]] if a.get("also") else []):
+            if how.get(f"{sec}:{a['line'] - 1}", ["fresh"])[0] != "copy": rules[f"{sec}:{a['line'] - 1}"].setdefault("pin", {})[str(find(SY[sec][a["line"] - 1], a["word"], a.get("nth", 1)))] = a["lands"]["midi"]
+    spec = dict(title=lyric["title"], metre=design["metre"], seed=lyric.get("seed", 1), scale=home, scale_by=scale_by, chords=chords, form=form, sung=sung, slots=slots, how=how, registers=reg,
+                line_rules=dict(rules), gates=gates, clash_rule=True, again_own=4.0, lean=True)
+    sm = design.get("summit")
+    if sm:
+        k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
+        if sm.get("pitch"):
+            key = f"{sm['section']}:{sm['line'] - 1}"; rules[key].setdefault("pin", {})[str(k)] = sm["pitch"]["midi"]; r0 = reg[sm["section"]]; reg[key] = [r0[0], r0[1], max(r0[2], sm["pitch"]["midi"])]; spec["line_rules"] = dict(rules)
+    return spec, SY
+def run(lyric, design, N=1000):
+    spec, SY = build(lyric, design, N); E = M.Engine(spec); r = E.run(N, spec["seed"])
+    if not r.get("pick"): return dict(spec=spec, made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r.get("stats"))
+    ns = [dict(on=n["on"], dur=n["dur"], midi=n["p"], sec=n["sec"], line=n["line"], text=n.get("text"), stress=n.get("stress")) for n in r["pick"]["notes"]]
+    return dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
+                melody=dict(made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r["stats"], notes=ns, stressed_on_beat=r["pick"].get("stressed_on_beat")), spec=spec)
+if __name__ == "__main__":
+    L = json.load(open(sys.argv[1])); D = json.load(open(sys.argv[2])); rec = run(L, D, int(sys.argv[4]) if len(sys.argv) > 4 else 1000)
+    json.dump(rec, open(sys.argv[3], "w"), indent=1, default=float); print("survivors", rec.get("melody", rec).get("survivors"), "deaths", rec.get("melody", rec).get("deaths"))

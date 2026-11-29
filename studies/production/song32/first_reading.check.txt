@@ -1,0 +1,33 @@
+honoured     summit: earth | highest 81, 1 time(s), on [('Refrain 3', 3, 'earth')]
+honoured     aimed: dawn (Refrain 1) | sings 69, asked 69
+honoured     aimed: dawn (Refrain 2) | sings 69, asked 69
+honoured     aimed: gone (Refrain 1) | sings 69, asked 69
+honoured     aimed: gone (Refrain 2) | sings 69, asked 69
+honoured     aimed: name (The Name) | sings 69, asked 69
+honoured     aimed: Mary (The Name) | sings 78, asked 78
+honoured     aimed: Rabboni (The Name) | sings 76, asked 76
+honoured     aimed: name (Verse 4) | sings 73, asked 73
+honoured     aimed: own (Refrain 3) | sings 73, asked 73
+honoured     aimed: was (Refrain 3) | sings 74, asked 74
+honoured     the turn: nothing of the new scale sung before Mary | 0 early: []
+honoured     the turn: the old scale's notes gone after Mary | 0 late: []
+honoured     the cell: its peak the section's cap, held | [64, 64, 62, 64, 72, 74, 74, 74], cap 74
+honoured     the cell returns: Refrain 2 line 1 | [64, 64, 62, 64, 72, 74, 74, 74] against [64, 64, 62, 64, 72, 74, 74, 74]
+honoured     the cell returns: Refrain 3 line 1 | [64, 64, 62, 64, 73, 74, 74, 74] against [64, 64, 62, 64, 73, 74, 74, 74]
+NOT honoured the cell returns: Refrain 3 line 5 | [73, 71, 73, 73, 69, 69, 71, 73, 69, 71, 74] against [64, 64, 62, 64, 73, 74, 74, 74]
+NOT honoured the cell returns: Coda | an instrument's return: not built in this step
+honoured     the cell and its seeds open on the same four pitches | {'Verse 1:1': [64, 64, 62, 64], 'Verse 2:1': [64, 64, 62, 64], 'Verse 3:1': [64, 64, 62, 64], 'Refrain 1:1': [64, 64, 62, 64]}
+honoured     range: Verse 1 | 62 to 70, asked 62 to 70
+honoured     range: Refrain 1 | 62 to 74, asked 62 to 74
+honoured     range: Verse 2 | 62 to 70, asked 62 to 70
+honoured     range: Refrain 2 | 62 to 74, asked 62 to 74
+honoured     range: Verse 3 | 62 to 70, asked 62 to 70
+honoured     range: The Name | 65 to 78, asked 62 to 76
+honoured     range: Verse 4 | 66 to 76, asked 64 to 78
+NOT honoured range: Refrain 3 | 62 to 81, asked 64 to 79
+honoured     the voice | 62 to 81
+NOT honoured silences (3 entries) | not built in this step
+NOT honoured tempo (3 entries) | not built in this step
+NOT honoured dynamics (14 entries) | not built in this step
+NOT honoured players (3 entries) | not built in this step
+25 of 32 rows honoured

@@ -42,7 +42,7 @@ class Engine:
         self.IV = {int(k): v for k, v in T["intervals"].items()}; self.IVT = sum(self.IV.values())
         self.IV2 = {int(k): {int(j): c for j, c in v.items()} for k, v in T.get("interval_pairs", {}).items()}     # 817: where the table has them, a move is drawn given the move before
         self.OW = {int(k): v for k, v in T["onset_weights"].items()}; self.DUR = {int(k): v for k, v in T["durations"].items()}; self.DT = sum(self.DUR.values())
-        self.Q = T["readings_quartiles"]; self.SCALE = set(spec["scale"]); self.CH = {k: set(v) for k, v in spec["chords"].items()}
+        self.Q = T["readings_quartiles"]; self.SCALE = set(spec["scale"]); self.SCALE0 = set(spec["scale"]); self.SBS = {k_: set(v_) for k_, v_ in (spec.get("scale_by") or {}).items()}; self.CH = {k: set(v) for k, v in spec["chords"].items()}
         self.BAR0 = {}; self.CHORD = []; b = 0
         for sec, chs in spec["form"]: self.BAR0[sec] = b; self.CHORD += chs; b += len(chs)
         self.NBARS = b; self.SUNG = [s for s, _, _ in spec["sung"]]; self.KIND = {s: k for s, k, _ in spec["sung"]}; self.LINES = {s: [[(t, bool(st)) for t, st in ln] for ln in ls] for s, _, ls in spec["sung"]}
@@ -86,8 +86,18 @@ class Engine:
         at = [0] if n == 1 else [0, half if half in self.BEATS else self.BEATS[-1]] if n == 2 else ([0] + self.BEATS[len(self.BEATS) - n + 1:] if len(self.BEATS) >= n else [round(i * self.BAR / n / 3) * 3 for i in range(n)])
         return self.CH[c[max(i for i, x in enumerate(at) if x <= max(0, t) % self.BAR)]]
     def on_beat(self, t): return (t % self.BAR) in self.BEATS
-    def placed(self, r, sec, src_sec, U):
+    def scale_of(self, sec, i):
+        """749.287: the scale of a line (a design's turn); the song's own where none is named."""
+        return self.SBS.get(f"{sec}:{i}") or self.SBS.get(sec) or self.SCALE0
+    def mode_map(self, p, src, dst):
+        """749.287: a pitch moved degree for degree from one scale to another of the same tonic order (a minor third becomes a major third)."""
+        if src == dst or p % 12 not in src or len(src) != len(dst): return p
+        a_ = sorted(src); b_ = sorted(dst); q = b_[a_.index(p % 12)]; d = (q - p) % 12
+        return p + (d if d <= 6 else d - 12)
+    def placed(self, r, sec, src_sec, U, i=None, src_i=None):
         """749.284 (trial): a line sung again or copied, moved by the difference of its section's shift and its source's; to a scale tone, and on a beat to a chord tone within two semitones."""
+        if self.SBS and i is not None and src_i is not None and self.scale_of(sec, i) != self.scale_of(src_sec, src_i):
+            r = [(t, self.mode_map(p, self.scale_of(src_sec, src_i), self.scale_of(sec, i))) for t, p in r]; self.stats["749.287: a line moved into its own scale"] += 1
         PS = self.S.get("place_shift"); d = (PS.get(sec, 0) - PS.get(src_sec, 0)) if PS else 0
         if not d: return r
         out = []
@@ -577,6 +587,7 @@ class Engine:
         for name, opts in self.S.get("plans", {}).items(): plans[name] = rng.choice(opts)
         self._lh = self.draw_heights(rng) if self.S.get("line_heights") else None
         for k, (sec, i) in enumerate(self.KEYS):
+            if self.SBS: self.SCALE = self.scale_of(sec, i)      # 749.287
             sy = self.LINES[sec][i]; U = self.line_start(sec, i); slot = self.slot_len(sec, i); how = self.HOW.get((sec, i), ["fresh"]); tm = self.tmin(lines, k)
             if self.S.get("title_own") and how[0] == "again" and f"{sec}:{i}" in self.S.get("hooks", ()) and f"{how[1]}:{how[2]}" not in self.S.get("hooks", ()): how = ["fresh"]; self.stats["title own: a title line not sung again from a line that is no title"] += 1      # trial (songs 74/75), off
             self._made[(sec, i)] = "fresh"                                                    # a record of how each line was made in this build, for studies; it changes no note
@@ -636,11 +647,11 @@ class Engine:
                             if self.runs_ok([p_ for _, p_ in trial], self.RUN): new = trial; self.stats["839: a returning line lifts one held note"] += 1
                             break
                 if self.AIM: new = self.join(new, lines, k, sec, i) or new                           # 929: a copy that would run past the cap at its join moves its first note (the whole-build gate stands behind it)
-                new = self.placed(new, sec, how[1], U)
+                new = self.placed(new, sec, how[1], U, i, how[2])
                 lines[(sec, i)] = new; prev = new[-1][1]; self.stats["780: a copied line keeps its source's join"] += 1; self._made[(sec, i)] = "copy"; self._src[(sec, i)] = (how[1], how[2]); continue
             if how[0] == "again":
                 src = lines[(how[1], how[2])]; r = self.again(rng, src, self.LINES[how[1]][how[2]][0][1], sy, U, sec, i, tm, slot)
-                r = self.placed(r, sec, how[1], U) if r is not None else None
+                r = self.placed(r, sec, how[1], U, i, how[2]) if r is not None else None
                 r = self.join(r, lines, k, sec, i) if r is not None else None                         # 929
                 if r is not None and r[0][0] >= tm and (cap is None or r[-1][0] <= cap) and (lim_ is None or r[-1][0] - r[0][0] <= lim_) and (not self.S.get("again_inside") or r[-1][0] <= slot - (12 if self.LE else self.BREATH)): lines[(sec, i)] = r; prev = r[-1][1]; self._made[(sec, i)] = "again"; self._src[(sec, i)] = (how[1], how[2]); continue
                 self.stats["712: a line sung again that could not be fitted, drawn fresh"] += 1
@@ -680,8 +691,20 @@ class Engine:
                     ons = o3_; self.stats["948: a line its own copy follows is drawn again to leave the copy room"] += 1
             if ons is None: return None, ("rhythm: the syllables cannot fit the window", sec, i)
             rule = self.S.get("line_rules", {}).get(f"{sec}:{i}", {}); ps = None
-            for _ in range(20):
+            pin_ = {int(a_): b_ for a_, b_ in (rule.get("pin") or {}).items()}      # 749.287 (design): a syllable's pitch given
+            if rule.get("seed") and (rule["seed"][0], rule["seed"][1]) in lines:      # 749.287 (design): the line opens on another line's first pitches
+                src_ = lines[(rule["seed"][0], rule["seed"][1])]
+                for j_ in range(min(rule["seed"][2], len(src_), len(ons))): pin_.setdefault(j_, self.mode_map(src_[j_][1], self.scale_of(rule["seed"][0], rule["seed"][1]), self.scale_of(sec, i)))
+            for _ in range(600 if pin_ else 20):
                 ps = self.pitches(rng, ons, U, sec, i, prev, avoid=set(rule.get("avoid", [])) or None, end_off=rule.get("end_off"))
+                if ps and pin_:
+                    ps = list(ps)
+                    for j_, q_ in pin_.items():
+                        if j_ < len(ps): ps[j_] = q_
+                    if any(abs(a_ - b_) > 9 for a_, b_ in zip(ps, ps[1:])): ps = None; continue
+                    if rule.get("climb"):      # 749.287 (design): a line that climbs to its peak: never down by more than a step on the way, at least a fifth from first note to peak, three pitches or more on the way
+                        pk_ = ps.index(max(ps)); up_ = ps[:pk_ + 1]
+                        if any(b_ < a_ - 2 for a_, b_ in zip(up_, up_[1:])) or up_[-1] - up_[0] < 7 or len(set(up_)) < 4: ps = None; continue
                 if ps and self.line_ok(ps, lines, k): break
                 ps = None
             if ps is None: return None, ("pitch", sec, i)
@@ -728,6 +751,7 @@ class Engine:
             if s_k < len(ln_):
                 n = ln_[s_k]; M_ = max(x["p"] for x in flat if x is not n)
                 if n["p"] <= M_:
+                    if self.SBS: self.SCALE = self.scale_of(n["sec"], n["line"])
                     ch_ = self.chord_at(n["on"]); q_ = next((q for q in range(M_ + 1, M_ + 5) if q % 12 in ch_ and q % 12 in self.SCALE), None) or next(q for q in range(M_ + 1, M_ + 4) if q % 12 in self.SCALE)
                     # no more than an octave from the notes beside it (the rule file's mark 3; its text said a ninth, the mark governs)
                     nb_ = ([ln_[s_k - 1]["p"]] if s_k > 0 else []) + ([ln_[s_k + 1]["p"]] if s_k + 1 < len(ln_) else [])
