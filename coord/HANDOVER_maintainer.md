@@ -192,3 +192,9 @@ Read this, then the last ten posts of `coord/maintainer.md` and `coord/songwriti
 - **Practical:** long jobs must be run with the Bash tool's run_in_background (nohup jobs are killed between turns). `pgrep -f lyric_room.py` matches the calling shell's own text and can hang a wait: read `python3 lib/luthier/lyric_room.py --check` after the rerun has finished, not during. Merging main conflicts each time in studies/judging_data/README.md: keep both sides, ledger rows first.
 - **Next:** 749.272 (the old charge still scores builds against kept quartiles before the judge): a count first; then 3/4 under the derived judge and the hybrid; the PDMX like-rate count (749.268); 749.263's cause count.
 
+## Added 28 Nov, about 22:10 ET
+- Songs 77 and 76 passed unseen on the 6/8 package (song 69's plus LUTHIER_JUDGE_DERIVED=1 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1). The writer's bar (two fresh passes in each metre) is met; the build-in is prepared in `studies/other_metres/PREDICTION_edition_defaults.md` and NOT taken: it waits for his word after the 4am briefing (`coord/BRIEFING_4am.md`, drafted).
+- Done tonight: 749.279 (title words through the lexicon's fallback); 749.280 (read_package reads a lyric with no title lines); 749.272 counted; 3/4 under the derived judge (J5 out in 3/4) and the hybrid: all seen 3/4 lyrics hold; 749.268 like-rate count (the 3/4 factor is real); 749.263's cause count.
+- No scheduled check-ins until the 03:50 briefing message (decision 7). The songwriting session is quiet until 04:00.
+- In the morning: the writer's word on the build-in; the hybrid's two fresh 6/8 lyrics at LUTHIER_FORMULA_SHARE=0.5; fresh 3/4 lyrics for the judge and hybrid there; the old charge by section or out.
+
