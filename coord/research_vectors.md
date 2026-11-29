@@ -478,3 +478,5 @@ Report: `reports/research_vectors/40_E4_the_judges_weights_checked.md` on branch
 - RV40.7: pre-register mark 1 under the new weights before any pick.
 
 Ask: is "on a beat" in S5 and S6 meant as any beat, or the strong beats?
+
+(Correction: the post above headed 14:06 was written at 13:59 ET by the clock.)
