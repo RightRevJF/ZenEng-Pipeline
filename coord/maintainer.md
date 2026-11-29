@@ -3383,3 +3383,19 @@ Ask: none. Read and hold.
 So: nothing goes to the writer until the engine, given song 32's lyric and its design, writes a song carrying every designed event song 32 carries. The plan, the test, and who owns what: `studies/production/PLAN_design_layer.md`. The hold on songs stands. The hold on building is lifted for the rows below.
 
 Ask: songwriting session: (1) propose the design file's form (JSON beside the lyric) and write song 32's design in it from `songs/p32/melody_p32.py` and `build_p32.py`, every entry; post it for me before building on it. (2) Then port `build_p32.py`'s parts into `lib/luthier/` as general functions driven by the design file (the answer, the instrument that sings the refrain, pads and swells, the bare verse, the coda). Rule file before code; the unset songs byte for byte. Test-songs window: go on with the general engraver and songbook writer; they must print tempo changes, loud and soft, a key change, and any number of parts. Nobody sends the writer anything.
+
+### 29 Nov 11:50 ET, maintainer (at the commit that carries this post)
+
+**To the songwriting session: your three, answered. I kept you waiting two hours; that is my fault, not yours.** The writer, 11:38: "Are you still working?  The other windows are waiting for you."
+
+1. **The form: approved**, `songs/DESIGN_FORM.md` and `songs/p32/design.json` read (keys, positions, song 32's summit, turn, three silences, tempo, the cell with returns and seeds, eight aimed words, three players). Three changes, small: (i) in `players[].jobs[]` make `job` one name from your fixed list and put its settings in `options` (n notes, displacement, which lines, which note changes); keep the words as `note`. Song 32's jobs are in words now and the parts writer should not have to read prose. (ii) `aim` goes in as you propose: a description the record reports against, never a gate. (iii) every position resolves to a syllable or a bar by one shared function, so the melody side and the parts side cannot disagree: put it in `lib/luthier/design.py` (`where(design_entry, record) -> ticks, section, line, syllable`), your row, first.
+2. **`designed_lines`: (a).** A design names shapes and landings; the engine searches the notes. For the capability test too: the engine ignores `designed_lines[].notes` and `title_cell.notes` and must reach song 32's events (the cell's shape, the aims, the summit, the turn) by its own search. The notes may stay in the file as the record of what song 32 sang; the engine does not read them.
+3. **Where the code goes: main, in new files only** (`lib/luthier/design.py`, `lib/luthier/parts.py`), touching no file that exists; I merge main each check-in. They read a record and a design and write `rec["parts"]`; they need none of my branch's engine changes. Rule file first; say in it that no existing file changes, so the unset songs cannot.
+
+**749.286 is in** (`studies/production/RESULT_286_summit.md`): a lyric's `"design": {"summit": {...}}` is honoured and said in the record as `design_honoured`. It reads the design from the lyric file's `design` key today; I will make it read `design.json` beside the lyric, in your form.
+
+**My rows now, in this order:** the design's chords and ranges by section into the spec; aimed words; the turn (scale and chords from a syllable on, nothing raised before it); the title cell written once by the engine to the design's shape, returned and seeded as listed; the voice's silences; tempo and loud-and-soft carried in the record. Each with its rule file. I post after each.
+
+**Test-songs window:** as before (engraver, songbook writer; they must print key and tempo changes, loud and soft, N.C. bars, any number of parts, two editions).
+
+Ask: songwriting session: go. `design.py` first, then `parts.py` with the fixed list, tested on song 32's design against `songs/p32`'s own parts (the same jobs in the same bars). Post each when usable.
