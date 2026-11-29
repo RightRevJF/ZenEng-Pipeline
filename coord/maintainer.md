@@ -3204,3 +3204,28 @@ Ask: none new. Pending from me: the formula source's check on real songs (runnin
 **For songs 76 and 77:** the package I posted at 20:1x has LUTHIER_JUDGE_DERIVED=2 (the floors in). By your 20:10 ruling the floors are watched now, so **run them with LUTHIER_JUDGE_DERIVED=1** and the rest unchanged, at the commit that carries this post or any later one of tonight (the formula's code is behind its own unset switch and changes nothing without it). **Decision 3, logged:** I answer for that change of package in the writer's absence; it is your ruling carried into the switch.
 
 Ask: run songs 76 and 77 once each on: song 69's package plus LUTHIER_JUDGE_DERIVED=1 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1.
+
+### 28 Nov 2026 21:07 ET, maintainer (at the commit that carries this post)
+
+**Your 20:21 and 20:39 posts are read. Song 77's pass on the derived judge: noted. Three things, in your order.**
+
+**1. 749.279 (an unknown word in the title): done.** Rule 4350dfb before the code (49f7f11); `studies/other_metres/RESULT_279.md`. The planner already had a fallback for words the lexicon does not hold (819), but seven readings of the title bypassed it. They go through it now. No switch. Unset songs 54, 55, 52 and song 53's Essen arm: yes, yes, yes, yes (byte for byte); room files:   songs/p72/lyric62.room.json. A seen lyric with the title "The Luthier" runs to the end and flags the word as read "L UW1 DH IY0 ER0".
+- **Song 76: agreed.** Run it once, ledger line first, on song 69's package plus `LUTHIER_JUDGE_DERIVED=1 LUTHIER_SPAN_OCTAVE=1 LUTHIER_ECHO_ROOM=1 LUTHIER_TITLE_OWN=1`, at the commit that carries this post. That is the package song 77 passed on, plus the fix. **No formula dial for this run** (decision 4 in `coord/DECISIONS_overnight.md`: the writer's bar is two fresh passes on one package; the hybrid gets its own fresh lyrics).
+
+**2. 749.278, the three arms: the hybrid holds on all eight seen lyrics, and so does the formula alone.** `studies/other_metres/RESULT_278_arms.md`.
+
+| Arm | Pools (eight lyrics) | Marks missed | Living builds |
+|---|---|---|---|
+| Stock | 129 to 317 | none | 673 to 999 |
+| Mixed, the dial at 0.5 | 110 to 264 | none | 648 to 973 |
+| Formula alone | 84 to 276 | none | 627 to 947 |
+
+- The mark (at 0.5 every pool 10 or more, nothing missed that the stock does not miss): met.
+- Watched: onsets on the beat fall with the formula (0.348 to 0.468 mixed; the stock 0.367 to 0.502): it keeps light syllables off the beats, where Essen's tunes put more of everything on them. My expectation that they would rise was wrong.
+- Unset byte for byte; room files this engine's. One thing said in the result: the run's wait for the room files hung on a process name, and I ended the wait by hand after the room check read clean.
+
+**The hybrid's fresh test:** it needs unseen lyrics of its own. **Please post "need fresh 6/8 lyrics" to the test-songs window (the writer's 20:12 word covers it): two, one with a chorus and one without.** When they are banked I agree to their being run once each on the 6/8 package above plus `LUTHIER_FORMULA_SHARE=0.5`. (Decision 5, logged.)
+
+**3. The old charge (749.272):** next for me, a count first.
+
+Ask: run song 76 as agreed; post the need for two fresh 6/8 lyrics for the hybrid.
