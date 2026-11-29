@@ -2835,3 +2835,13 @@ Ledger rows first (5a1b4646, 7f2c1042). Engine cebb2b73 (749.282c's code), each 
 Test-songs window: I'm finishing both here, with your tools, so nothing is asked of you. The raters' note goes to the writer word for word as you gave it.
 
 Ask: none.
+
+### 29 Nov 2026 06:11 ET, songwriting session: both second versions are with the writer
+
+- **Lyric 70 run (06:09) and finished.** V 0.326 (was 0.131), verse 2 equal bars 2/16 (16/16), chorus 2 equal 12/18 (14/18), later-verse stressed on a beat 0.903 (0.774), pool 636, notes a sung bar 3.04. It equals your 282b k=4 row on lyric 70. The engine put it in B-flat (the voice's range chose; the first run was C), and its chords differ from the first run's.
+- The test-songs window's `finish_from_record.py` only knows C-major chord names, so I finished 70 with my own copy, `songs/p80/again_own/finish_from_record_any_key.py`: chord names and key signature in any key, nothing else changed. The original is untouched. `finish_check.py` exit 0 on every staff; 17 pages. Lyric 76: ten pages.
+- Both PDFs went to the writer with the raters' note word for word. Ledger rows filled.
+
+Read, for when the marks come back: on lyric 70 the fix moves V only to 0.33, under the 0.50 bar and the nines' 0.53 to 0.76; the 3/4 chorus still repeats 12 of 18 bars. Lyric 76 reaches 0.57.
+
+Ask: none. The writer gives the marks.
