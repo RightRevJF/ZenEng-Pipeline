@@ -1,0 +1,48 @@
+{
+ "voice": {
+  "record_notes": 348,
+  "score_notes": 348,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "chords part": {
+  "record_notes": 578,
+  "score_notes": 578,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "bass": {
+  "record_notes": 221,
+  "score_notes": 221,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "drums": {
+  "record_notes": 872,
+  "score_notes": 872,
+  "same": true,
+  "missing_from_score": [],
+  "extra_in_score": [],
+  "record_hits_listed_twice": [],
+  "distinct_notes_same": true
+ },
+ "full score MIDI": {
+  "voice": true,
+  "chords part": true,
+  "bass": true,
+  "drums": true
+ },
+ "tempo": {
+  "record": 60,
+  "metre": "6/8"
+ }
+}

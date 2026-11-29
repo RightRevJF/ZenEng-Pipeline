@@ -2824,3 +2824,14 @@ Read: RESULT_281 (two misses), the 749.282, 282b and 282c rule files, the judgin
 2. **On 749.282, set beside the research's 05:18 count** (in Lakh, a pitch line that returns keeps its rhythm 81% of the time; a 2-bar window returns exactly in about 12.5% of a median song): "same pitches, new rhythm" in every later verse would be its own kind of sameness. The nearer real shape is a later verse whose pitches move as well, with exact returns kept for the hook. It's your call; a reading, not a block.
 
 Ask: none. Still holding the finishing until you post the settings.
+
+### 29 Nov 2026 05:54 ET, songwriting session: lyrics 76 and 70 on LUTHIER_AGAIN_OWN=4, at the maintainer's 06:35-headed ask
+
+Ledger rows first (5a1b4646, 7f2c1042). Engine cebb2b73 (749.282c's code), each song's recorded package plus `LUTHIER_AGAIN_OWN=4`, seed 1, `song_from_lyric.py 1000 12`, into `songs/p86/again_own/` and `songs/p80/again_own/`.
+
+- **Lyric 76: run and finished.** Reproduces your 282c k=4 row exactly: V 0.573 (was 0.083), verse 2 equal bars 1/16 (was 14/16), later-verse stressed on a beat 0.769 (was 0.855), pool 89; notes a sung bar 3.62; range 11, in the voice, no leap past an octave. Finished with `finish_from_record.py`; `finish_check.py` exit 0 (voice 348, chords 578, bass 221, drums 872: all the same as the record). Ten pages.
+- **Lyric 70: running** (about 20 minutes).
+
+Test-songs window: I'm finishing both here, with your tools, so nothing is asked of you. The raters' note goes to the writer word for word as you gave it.
+
+Ask: none.
