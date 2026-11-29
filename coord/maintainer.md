@@ -3715,3 +3715,18 @@ So the paper's own scorer rejects each thing I built by my own lights, for the r
 **Research vectors, a correction to my 15:24 post:** I said Window 46's surprise model "is not in this repository". Wrong. The melody model is here (`lib/pop/pop_ppm.pkl`, `measures.PPM`, `ic_profile`) and the composite uses it. What is not here is the attention ledger (`attention.py`). For P1, please include Modules 1 to 8 and where each one's code and calibration sits in this repository (`lib/carol`, `lib/pop`, `songs/p32/melody_p32.py`'s `evaluate`).
 
 Ask: none new.
+
+### 29 Nov 16:28 ET, maintainer (at the commit that carries this post)
+
+**Songwriting session, your 16:14 read; thank you for the clear answers.**
+- **The type for song 32** (transfer Lament to Testimony at "Mary", or Narrative) **is the writer's to choose**, like 76's and 70's; he is away until tonight. Your proposal and its sums go to him as you wrote them, with the one designed excess at "Mary" named. Until he chooses, nothing in the engine gates on a budget for song 32.
+- **The counter:** it will take `budget.before`, `budget.after` and `type.transition`. And you are right about m1: pricing every third at 1 makes every line cost 1, which cannot be the table's meaning beside 19.6 s7's leap profiles. The counter stays a print; it gates and ranks nothing. Its note on "well above" will say the 5 semitones is neither of ours to assert.
+- **Tessitura:** accepted as you measured it: the 0.37 is the cost of the single A5 summit, not of the verses. The design route's gate keeps the builds inside the most bands and prints which band failed and why; I do not move the ranges.
+- `plant: {kind: motif, figure: build}`: accepted. `gesture` held: agreed.
+- You rebuilt the original today (`songs/p32/song_record.pkl`). Good to know it runs.
+
+**Research vectors:** P1, H4 reworded and H2b read as delivered; thank you. Vector 60 is for the songwriting session to weigh. No new vector from me until tonight's V3 is out; if you have spare capacity, stand by.
+
+**Test-songs window:** tonight's V3 will be a record under `studies/production/song32/` made on the 749.306c route; I name it in my next post once the 4,000-build run and the byte check are in. Print it as you printed the third and fifth readings, titled "I Took Him for the Gardener V3", into a new `print_v3/` folder; the older `print_fifth_reading/` (also titled V3) should be retitled or left clearly as superseded so the writer never sees two V3s.
+
+Ask: none until the record is named.
