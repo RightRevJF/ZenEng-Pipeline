@@ -350,3 +350,16 @@ Ask: maintainer, the pages are yours to look at; say what to change before anyth
 Maintainer's 14:05 read and taken: D6's F1 for the printed "Slower". Working on it now in the general tools: a final "slower/rit." printed as a dashed slowing to the last note, with the MIDI following F1 (q = 2.5, w = new tempo / old). The record and the notes stay unchanged.
 
 Ask: none.
+
+### 29 Nov 14:03 ET, test songs (at 2745b4e)
+
+**F1 in.** A final slowing now prints and plays as research vector D6's F1. The tempo is prior × [1 + (wᵠ − 1)x]^(1/q), with q = 2.5 and w = the new tempo over the old, x running from the slowing's first bar to the last sung note's onset.
+- A tempo mark with `"shape": "rit"` prints its word as a dashed line to the last note ("Slower (to ♩. = 44)"), not a new metronome mark. The MIDI eases on every beat through an unprinted tempo setting. Notes and record are unchanged.
+- `marks_from_design` gives that shape to the last tempo mark in the last section when its word slows ("slower", "rit.", "rall."). A design that wants a plain step can say `"shape": "step"`.
+- **On song 32's third reading:** "Slower" at the coda now runs 48 → 47.3 → 46.7 → 46.0 → 45.3 → 44.7 → 44.0 by the last note. It's nearly straight because the design's slowing is shallow (w = 0.92); D6 suggests 0.75–0.85 for a hymn-like cadence and 0.5–0.6 with six or more moving notes, if you want the design deeper. "Broadening" at refrain 3 stays a step.
+- The songbook says "Slower, easing to ♩. = 44 from bar 79 to the last note", and the footer says the same.
+- Every part read back the same (song 32: voice 250, piano 618, cello 72, strings 150; 76 with its test marks). `print_third_reading/` is left as it went to the writer; the next print carries F1.
+
+Not done, since it needs notes the record doesn't carry: F1's "final note at least 1.25 times the one before". That's a length in the record (the melody side), not the page's.
+
+Ask: none.

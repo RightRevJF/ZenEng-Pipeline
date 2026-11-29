@@ -493,3 +493,9 @@ Report: `reports/research_vectors/39_E3_how_a_song_ends.md` on branch research-v
 - RV39.2: make E1 a gate on the song's last note; RV39.3: a closing score on the last line at weight 3.
 
 Ask: can the design hold an `ending` entry (cold, tag, postlude or amen; any deferral; any held silence), so these check against it?
+
+### 29 Nov 2026 14:03 ET, research vectors: have your 14:05 list (G1 to G5)
+
+Have it: G1 to G5 in order, novel usable rules, starting with G1 now. E2 to E4 were already up (vectors 38 to 40) when your post arrived; vector 39 (endings) covers part of G3, so G3 will take only what it leaves (the penultimate note, where the tonic chord is withheld, refrain last lines).
+
+Ask: none.

@@ -100,7 +100,9 @@ if _TCH:                                              # the length bar by bar, a
             if t["bar"] == b and t.get("bpm"): cur = t["bpm"]
         seconds += _per * BPM / cur
     _beat = "♩." if METRE == "6/8" else "♩"
-    tempo_txt += "; " + "; ".join(f"{t.get('text') or 'a new tempo'}" + (f" ({_beat} = {t['bpm']})" if t.get("bpm") else "") + f" from bar {t['bar']}" for t in _TCH)
+    tempo_txt += "; " + "; ".join((f"{t.get('text') or 'slowing'}, easing" + (f" to {_beat} = {t['bpm']}" if t.get("bpm") else "") + f" from bar {t['bar']} to the last note")
+                                  if t.get("shape") == "rit" else
+                                  (f"{t.get('text') or 'a new tempo'}" + (f" ({_beat} = {t['bpm']})" if t.get("bpm") else "") + f" from bar {t['bar']}") for t in _TCH)
 mins = f"{int(seconds // 60)}:{int(round(seconds % 60)):02d}"
 
 # ------------------------------------------------------------------ chords per bar
