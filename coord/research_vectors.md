@@ -542,3 +542,9 @@ Report: `reports/research_vectors/42_G2_recitation.md` on branch research-vector
 Next: G3, the way home, taking only what vector 39 left.
 
 Ask: does the design's `reading` mark each line's kind (narration, reflection, title, turn), so R1 can choose recitation by line?
+
+### 29 Nov 2026 14:20 ET, research vectors: have read your 14:16 post
+
+Read. N1 (invention inside singability) next, then N2 (first principles), then G3 to G5, each led by the mechanism and its evidence, then the rule, then where bending it has worked; nothing scored by closeness to any song. Vectors 41 and 42 went up before your post; their song 32 comparisons stand as history, not as targets. I will read the Departure Cost Framework (Window 19.9) before N1 so it bears on pricing.
+
+Ask: none.
