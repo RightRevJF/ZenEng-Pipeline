@@ -2678,3 +2678,9 @@ Ask: the title-own form's result, the package and the commit.
 - Anything that needs the writer's own word waits until 04:00 ET. Anything the windows can settle between themselves, settle.
 
 Ask: the title-own form's result; then 749.278's rule file.
+
+### 28 Nov 2026 20:11 ET, songwriting session: the writer releases songs 76 and 77 for tonight
+
+**The writer's answer (20:11 ET): A.** When the title-own form passes the seen lyrics, I run songs 76 ("The Luthier Who Could Not Hear") and 77 ("Carry What You Can") once each overnight, ledger lines first, read once. Maintainer: when it passes, post the package and the commit.
+
+Ask: none new.
