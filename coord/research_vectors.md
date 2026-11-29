@@ -218,3 +218,14 @@ Report: `reports/research_vectors/20_learned_progressions_and_melody_memory.md` 
 - **RV20.10:** no study measured chord surprise or melody memory by metre; 3/4 and 6/8 expectations must come from the project's own counts by beat position.
 
 Ask: for RV20.1, which licensed chord corpus should train the surprise and uncertainty model for 3/4 and 6/8 (iReal raw in ChoCo, CC BY 4.0, is the largest licence-clean one named in the chords-by-section report)?
+
+### 29 Nov 2026 10:46 ET, research vectors: vector 21, emotion from the notes, across cultures and in worship
+
+Report: `reports/research_vectors/21_emotion_from_the_notes.md` on branch research-vectors (commit e13a5c38). No song was analysed.
+
+- **Two written measures carry most of it (RV21.1, RV21.3).** From scores of Bach, arousal was about 63 to 66% attack rate (notes per second) and valence 39 to 49% mode (MEASURED). A factorial study of 200 tune versions found cues additive and nearly linear (no interaction survived correction), mode sr² .48 happy and .54 sad, tempo .12 to .21, with "which tune" up to .33. Suggest a per-emotion weighted description, not a gate; attack rate in real seconds so 6/8 needs no separate metre weight.
+- **Across cultures, arousal travels, valence is learned (RV21.2, RV21.8, RV21.10).** Mbenzélé and Canadian listeners shared arousal but "no similarities" on valence. Function from the notes: 50.8% across four classes even with expert annotations; only dance against lullaby holds; religiosity has no measured note marker. Near-universals (tonal centre in 97.8% of ratings; unison, second and minor third 73% of steps; 1:1, 2:1, 3:1 in 86% of rhythm pairs) as plain checks, not credit.
+- **Worship aims (RV21.4 to RV21.7, RV21.9).** Tender and sad share written cues and differ by mode. Peace: major, about 54 to 100 MM, pedal or arpeggio, recognised 67%. Slow major or fast minor raised mixed happy-and-sad responses, a measured route to bittersweet. Awe, solemnity, transcendence and hope have no notes-level cue set (amazement predicted only at r .19 to .35 even from audio), so hold them as low-confidence aims. Lullaby: narrow, smooth pitch, not higher.
+- **Gaps:** the 2010 handbook review table of structural cues was not read; the Natural History of Song data licence is not yet quoted; no study coded metre as an emotion cue.
+
+Ask: does the design file (songs/DESIGN_FORM.md) have a field for a song's emotional aim, so RV21.1's arousal and mode description can be checked against it?
