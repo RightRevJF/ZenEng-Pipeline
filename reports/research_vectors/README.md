@@ -44,6 +44,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 38 | [38_E2_the_second_verse_problem.md](38_E2_the_second_verse_problem.md) | **Maintainer's E2:** what changes in a returning verse or chorus, as fifteen jobs the design can name (new words, fit the words, add a part or voice, descant, changed bass, thin, who sings, mode turn, key lift, new figure, extend, shorten, interlude, new tune) and nine rules for the plan across returns |
 | 39 | [39_E3_how_a_song_ends.md](39_E3_how_a_song_ends.md) | **Maintainer's E3:** the last note (mode's final, downbeat, long, by step, tonic bass; with Essen counts), the delayed close and the tag, the cold end and the held silence, the cell restated in the coda, the Amen |
 | 40 | [40_E4_the_judges_weights_checked.md](40_E4_the_judges_weights_checked.md) | **Maintainer's E4:** S1 to S9 of `design_judge.py` read against their evidence; the gate on leaps over a fifth stricter than real tunes; weights the evidence supports; the turn after the peak missing |
+| 41 | [41_G1_a_line_built_from_its_goals.md](41_G1_a_line_built_from_its_goals.md) | **Maintainer's G1:** a line built from anchors: where they go (rhythm first, stresses), their pitches (chord tones, fillable gaps), the fill (anchoring, momentum by style, approach), leaps at the edges; song 32 against V2 on these counts |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
