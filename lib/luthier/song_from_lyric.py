@@ -250,6 +250,8 @@ def plan(L):
         if SHAPE_FROM == "the song":                                                           # 944: no kept song is drawn. The chorus's lift over the verse is the kept songs' middle lift: the theory's "the top is the chorus's", which holds in three kept songs in four (studies/shape_from_the_song)
             import statistics as _st0; AIM_ = None; lift = int(round(_st0.median([x for x in KR0_["lifts"] if x is not None])))
         elif KR0_.get("lifts") and KR0_["lifts"][AIM_] is not None: lift = int(round(KR0_["lifts"][AIM_]))
+    SHAPE_ = os.environ.get("LUTHIER_SHAPE", "0") == "1" and metre != "4/4"      # trial (749.284), off: the chorus a third over the verse, no draw; each section shifted by its place
+    if SHAPE_: lift = max(1, min(4, V[1] - V[0] - 12))
     lift = max(-3, min(lift, V[1] - V[0] - 12)); T0 = 60                                           # 838: the registers on the tonic, from the kept quartiles; the lift clamped to the voice
     vf, vc, vt = R_["verse"]["floor"][1], R_["verse"]["centre"][1], R_["verse"]["top"][1]                                               # the kept medians: floor on the tonic, centre a third above, top a sixth above
     reg = {"Verse": [T0 + vc, T0 + vf, T0 + vt], "Chorus": [T0 + vc + lift, T0 + max(-3, min(lift, max(0, lift - 1))), T0 + vt + lift], "Bridge": [T0 + R_["bridge"]["centre"][1], T0 + R_["bridge"]["floor"][1], T0 + R_["bridge"]["top"][1]]}
@@ -392,6 +394,15 @@ def plan(L):
     flags[:] = list(dict.fromkeys(flags))                                                      # 902 (749.81): each flag once
     spec.update(mrate_)
     if span_note_: spec["span_octave"] = span_note_
+    if SHAPE_:
+        ps_ = {}; seen_ = {}; nv_ = sum(1 for nm_, kd_, _ in sung if nm_.startswith("Verse")); only_ = not any(kd_ == "Chorus" for _, kd_, _ in sung)
+        for nm_, kd_, _ in sung:
+            b_ = "Verse" if nm_.startswith("Verse") else "Chorus" if kd_ == "Chorus" else None
+            if b_ is None: continue
+            k_ = seen_.get(b_, 0); seen_[b_] = k_ + 1
+            ps_[nm_] = (min(4, k_) if k_ < nv_ - 1 or nv_ < 3 else 1) if (only_ and b_ == "Verse") else min(2, k_)
+            if ps_[nm_]: spec["registers"][nm_] = [x_ + ps_[nm_] for x_ in spec["registers"][kd_]]
+        spec["place_shift"] = ps_
     if os.environ.get("LUTHIER_PICKUP_BEAT", "0") == "1" and metre == "6/8": spec["pickup_beat"] = 18      # trial (song 74), off: a line may begin up to one beat (three eighths) before its bar line
     if os.environ.get("LUTHIER_TITLE_OWN", "0") == "1" and metre != "4/4": spec["title_own"] = True      # trial (songs 74/75), off: a title line's rhythm is made for the title
     if float(os.environ.get("LUTHIER_AGAIN_OWN", "0") or 0) > 0 and metre != "4/4": spec["again_own"] = float(os.environ["LUTHIER_AGAIN_OWN"])      # trial (749.282), off: a line sung again takes a rhythm placed for its own words

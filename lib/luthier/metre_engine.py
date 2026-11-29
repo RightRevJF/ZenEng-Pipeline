@@ -86,6 +86,19 @@ class Engine:
         at = [0] if n == 1 else [0, half if half in self.BEATS else self.BEATS[-1]] if n == 2 else ([0] + self.BEATS[len(self.BEATS) - n + 1:] if len(self.BEATS) >= n else [round(i * self.BAR / n / 3) * 3 for i in range(n)])
         return self.CH[c[max(i for i, x in enumerate(at) if x <= max(0, t) % self.BAR)]]
     def on_beat(self, t): return (t % self.BAR) in self.BEATS
+    def placed(self, r, sec, src_sec, U):
+        """749.284 (trial): a line sung again or copied, moved by the difference of its section's shift and its source's; to a scale tone, and on a beat to a chord tone within two semitones."""
+        PS = self.S.get("place_shift"); d = (PS.get(sec, 0) - PS.get(src_sec, 0)) if PS else 0
+        if not d: return r
+        out = []
+        for t, p in r:
+            q = p + d
+            while q % 12 not in self.SCALE: q += 1 if d > 0 else -1
+            if self.on_beat(U + t):
+                ch = self.chord_at(U + t)
+                if q % 12 not in ch: q = min((q + e for e in (1, -1, 2, -2) if (q + e) % 12 in ch and (q + e) % 12 in self.SCALE), key=lambda z: abs(z - q), default=q)
+            out.append((t, q))
+        self.stats["749.284: a line moved by its section's place"] += 1; return out
     def reg(self, sec, i):
         R = self.S["registers"]; r = tuple(R.get(f"{sec}:{i}") or R.get(sec) or R[self.KIND[sec]])
         lh = getattr(self, "_lh", None)                                                      # 749.201, a trial form (studies/line_heights): a line drawn about its own centre, the part's centre moved by the line's height in a kept contour
@@ -623,9 +636,11 @@ class Engine:
                             if self.runs_ok([p_ for _, p_ in trial], self.RUN): new = trial; self.stats["839: a returning line lifts one held note"] += 1
                             break
                 if self.AIM: new = self.join(new, lines, k, sec, i) or new                           # 929: a copy that would run past the cap at its join moves its first note (the whole-build gate stands behind it)
+                new = self.placed(new, sec, how[1], U)
                 lines[(sec, i)] = new; prev = new[-1][1]; self.stats["780: a copied line keeps its source's join"] += 1; self._made[(sec, i)] = "copy"; self._src[(sec, i)] = (how[1], how[2]); continue
             if how[0] == "again":
                 src = lines[(how[1], how[2])]; r = self.again(rng, src, self.LINES[how[1]][how[2]][0][1], sy, U, sec, i, tm, slot)
+                r = self.placed(r, sec, how[1], U) if r is not None else None
                 r = self.join(r, lines, k, sec, i) if r is not None else None                         # 929
                 if r is not None and r[0][0] >= tm and (cap is None or r[-1][0] <= cap) and (lim_ is None or r[-1][0] - r[0][0] <= lim_) and (not self.S.get("again_inside") or r[-1][0] <= slot - (12 if self.LE else self.BREATH)): lines[(sec, i)] = r; prev = r[-1][1]; self._made[(sec, i)] = "again"; self._src[(sec, i)] = (how[1], how[2]); continue
                 self.stats["712: a line sung again that could not be fitted, drawn fresh"] += 1
