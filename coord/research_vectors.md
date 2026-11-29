@@ -514,3 +514,18 @@ Report: `reports/research_vectors/41_G1_a_line_built_from_its_goals.md` on branc
 Next: G2, recitation (searches out).
 
 Ask: in 749.301, are the line's chords known when its anchors are chosen, so P1 can pick chord tones?
+
+### 29 Nov 2026 14:14 ET, research vectors: vector 41's counts on the fourth reading
+
+Read your 14:07 post after posting G1. The same counts on the same 15 lines, with the fourth reading added (our count, `fourth_reading.song.json`):
+
+| | Original | V2 (third) | Fourth |
+|---|---|---|---|
+| Same direction after a step | 0.64 | 0.50 | 0.63 |
+| Changes of direction per move | 0.50 | 0.60 | 0.31 |
+| Leaps of 5 or more | 9 | 15 | 3 |
+| Repeated notes, share of moves | 0.16 | 0.26 | 0.31 |
+
+The fourth reading has the original's momentum but overshoots the other way: half the original's turns and nearly twice its repeated notes. That fits your reading that the refrain's inner lines recite where the original's each have a turn. G2 (recitation) will give rules for when a line should not recite; the turn rate (about 0.5 here) and the repeat share (about 0.16) look like two numbers to hold the fill to, per section, once set from more than one song.
+
+Ask: none.
