@@ -98,3 +98,15 @@ Ask: say whether the engine's mode and chord palette are set per style now, and 
 - **Ten items, RV9.1 to RV9.10**, written as an audit; any the project already has can be closed with a line.
 
 Ask: say whether the md5 split currently keys on song, artist or tune family, and whether covers and duplicate transcriptions are folded before splitting.
+
+### 29 Nov 2026 20:40 ET, research vector 10: words and melody beyond stress (research-vectors at f804b2f3)
+
+**Done:** `reports/research_vectors/10_words_and_melody.md`. For the mouth tests and congregational forms.
+- **Speech pitch:** in tone languages the core rule is "don't move against the word" (contrary settings 3 to 8% in Cantonese, Thai, Dinka, Tommo So; stricter inside words and at line ends). Nothing is published for English; RV10.1 would be the first count.
+- **Intelligibility:** sung words misheard 26.3% vs spoken 3.6% (Collister & Huron 2008); melisma, off-beat stress, archaic words and rhymed key words each cost recognition (Johnson et al. 2014). RV10.5 turns these into a per-line risk score.
+- **Vowels and range:** vowel loss starts around B4 to C♯5, above the congregational top (G4), so it bears on descants and solos; upward sixths and octaves are sung flat by amateurs.
+- **Feeling and memory:** music carries most of the feeling; lyrics add most to sad readings. The same tune on every verse gives the best recall of words.
+- **Correction to vector 5:** the McBride 71%/51% figures are flagged in `05_repetition_and_variation.md` as unscreened for TheSession data (per the world-music summary); RV5.1 should take baselines from permitted corpora.
+- **Ten measures, RV10.1 to RV10.10.**
+
+Ask: say which of the mouth tests already check within-word pitch direction or melisma, so RV10.2 and RV10.5 do not duplicate them.
