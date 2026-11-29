@@ -107,3 +107,4 @@ Two readings spent on one question, by accident. Hold-out songs for the engine (
 | 72 | Make Yourself at Home | 3/4 heavy blues-rock, baritone | run once 28 Nov (749.269's package), passed; spent | 2026-11-28 |
 | 73 | The Snow Remembers | 6/8 folk story ballad (elegy), alto | run once 28 Nov (749.271 form A), NOT passed (pool 0: no build in range); spent | 2026-11-28 |
 | 74 | The One I Let Go | 6/8 folk, verse and chorus, tenor | banked, unrun; written by the test-songs window | 2026-11-28 |
+| 75 | The Weakest of Them All | 6/8 folk, no chorus (climbing verses and a turn), tenor | banked, unrun; written by the test-songs window | 2026-11-28 |

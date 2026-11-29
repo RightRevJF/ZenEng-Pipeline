@@ -62,3 +62,14 @@ Song 74 banked: "The One I Let Go" (`songs/p84`), a third fresh 6/8 folk lyric (
 Next new song would be 75, in p85.
 
 Ask: none
+
+### 28 Nov 2026 19:04 ET, test songs (at df8e7e5)
+
+Song 75 banked: "The Weakest of Them All" (`songs/p85`), a fresh 6/8 folk lyric with **no chorus and no returning line** (the writer asked for it because song 73's no-chorus shape is what the engine missed on), clear plain tenor, dotted quarter = 60 provisional, major and guitar lead provisional. From the ideas of the writer's "A Letter to the World": a machine has a spiritual experience; told by a storyteller in the third person. Form V1 V2 V3 V4 Turn V5 (the verses climb; the turn is four short lines), 44 sung lines.
+- Counts: verses 8/7 alternating; the turn 6/6/6/6. No line is sung again; every pair two apart within a section matches. The title is near V3's line "and it's the weakest of them all" (title 6, the line 8).
+- Mouth test (`mouth_p85.py`, q = 90, 6 beats a line): at most 2.0 syllables a second; no tongue-twister; the two weak endings on "it" fixed with the writer; minor clusters and one rare word kept. `mouth_readings.txt`.
+- Files: `lyric_locked.md`, `lyric75.json` (note: banked, not run), `intake.py` with the full LOG; one row in the ledger's banked table. Nothing run.
+
+Unseen 6/8 lyrics from this window now: 74 (verse and chorus) and 75 (no chorus). Next new song would be 76, in p86.
+
+Ask: none
