@@ -125,7 +125,7 @@ D = {
          {"job": "answer", "sections": ["Verse 2", "Verse 3"], "options": {"n": 3, "displace": -12, "start": "last_onset+1", "step_len": 1, "end": "line_start+2bars"},
           "note": "each line's last three notes an octave below, in eighths, after the singer lands, ending by the next line's downbeat"},
          {"job": "sing", "sections": ["Interlude"], "options": {"source": {"section": "Refrain 1", "lines": [1, 2]}, "displace": -12,
-                                                                 "changes": [{"word": "dawn", "to": "leading_tone", "hold_to": "line_end+bar"}]},
+                                                                 "changes": [{"word": "dawn", "to": "leading_tone", "hold_to": "section_end"}]},
           "note": "the refrain's first two lines an octave below the voice, one note changed: DAWN's A3 rises to C#4 over A, the leading tone"},
          {"job": "silent", "at": {"section": "Refrain 3", "line": 5, "bar_of_line": 3}, "bars": 1}]},
      {"name": "strings", "jobs": [
