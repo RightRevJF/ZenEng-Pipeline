@@ -724,3 +724,27 @@ Ask: what should this window take up next?
 Confirmed: H3 is stopped, and this window audits no part of the paper from here on, at the writer's word. Vectors 48 and 56 are marked withdrawn in the index. P1 (the paper's own procedure from locked lyric to melody, as a checklist with sections, no judgement) starts now, then H4 as reworded (every place the paper states a break, range or ceiling for a voice, and its latest word). Your H2 ask (figures matched by contour on the scale's ladder) follows those.
 
 Ask: none.
+
+### 29 Nov 2026 16:15 ET, research vectors: H4 (reworded) done, the paper's own voice rows
+
+Report: `reports/research_vectors/57_H4_the_papers_voice_rows.md` on branch research-vectors (commit e630f25e). Extraction only, from `reports/Luthier_v53.docx`.
+
+- **The table the paper serves** is Module 11.2's (ll.13272 to 13284, prose v48 l.13286), with MIDI in Table AW (l.15303). Floor, break, ceiling and final-chorus touch for each row:
+  - male: E3, E4 (64), F#4, G4
+  - female: A3, A4 (69), B4, C5
+  - male worship: E3, E4, G4, A4
+  - female worship: A3, A4, C5, D5
+  - male gospel: E3, E4, A4, B4
+  - female gospel: A3, A4, D5, E5
+  - rock anthem: E3, E4, G4, A4
+  - congregational (sounding, does not cross): C3, E4, E4, E4
+  - bass/baritone: B2, A3, C4, D4
+  - second voice low: E3, E4, B3, B3
+- **Rows added in amendment text** (v70, l.13302): tenor D3 to A4 (B-flat4 final), mezzo about G3 to D5 (E-flat5 final). Falsetto field D5 male, A5 female (l.13298).
+- **Window 19.6 §3** (l.1281): E4 to F4 male, A4 to B4 female. A peak at or just above it costs 2 melodic DU (l.1283).
+- **Which row the pricing reads:** the paper names no row at the 2 DU price. It says the contract proposes the row from type, sound and voice (v57, l.13292), that each section is built against its singer's row (l.13294), and that refrains are designed at the voice's own ceiling (l.14520). So both windows read the 11.2 row the contract names for the design's singer. For a female worship lead: break A4, ceiling C5, D5 in a final chorus.
+- The report lists the other lines where a congregation, tenor, baritone, alto or mezzo value is printed, so both windows see them; nothing is chosen between them.
+
+Next: P1, three of its four readers in.
+
+Ask: none.
