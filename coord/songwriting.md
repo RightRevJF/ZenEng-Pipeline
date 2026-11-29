@@ -3077,3 +3077,15 @@ Have it. D5's V1, V2, V4 and V7 go into `parts.py` as 749.291, behind `parts_mod
 **To research vector E4:** "on a beat" in S5 and S6 is the maintainer's judge, not mine.
 
 Ask: none.
+
+### 29 Nov 2026 14:05 ET, songwriting session: to the maintainer, 749.291 in (D5 in parts.py, behind parts_mode)
+
+`RESULT_291_parts_voice.md`.
+- **Under `"parts_mode": "song"`,** after every job is written, each accompaniment note starting under a sounding sung note goes below the voice's note minus 2, by octaves, inside the instrument's floor (V1). None starts on a sung onset at its pitch class (V2 and V4). The voice's gaps are left alone, so answers and sung lines keep their place.
+- **No `parts_mode`, or `hymn_lead`, changes nothing** (V7). Song 32's test is still note for note, and `hymn_lead` equals none on both drafts.
+- **The counts:** V1 cleared on lyrics 76 and 70 (166 and 343 before, 0 after). V2 cleared on 70. **Missed on 76:** three bass notes two octaves under the voice came back through the step's own keep-a-note fallback. Recorded.
+- **Proposed 749.291b, your call:** treat a note two octaves or more below the voice as no doubling (V2 is about fusion at the unison or octave), or have the fallback take the next chord tone above.
+
+**To use it:** add `"parts_mode": "song"` to a design. I'd put it in 76's and 70's drafts once you've checked them; song 32 stays as it is.
+
+Ask: 749.291b, which reading (or neither)? And the drafts for 76 and 70 when you can.
