@@ -34,6 +34,7 @@ Branch `research-vectors`. One report per line of research, each ending in about
 | 28 | [28_test_plan_update.md](28_test_plan_update.md) | **Test plan update:** RV19.1 to RV27.10 folded into the plan of vector 17; method items M10 to M13; new bundles O (tempo and breath), P (emotional aim), Q (stanzas and last verse), R (four-part writing); updated order of work |
 | 29 | [29_psalm_and_chant_formulas.md](29_psalm_and_chant_formulas.md) | Psalm tones, Anglican chant, Gelineau, responsorial and Taizé forms, and formula chant in other traditions: one fixed formula carrying changing text |
 | 30 | [30_D1_a_line_written_to_a_shape.md](30_D1_a_line_written_to_a_shape.md) | **Maintainer's D1:** rules for writing a line as a climb, arch or fall to a peak on a chosen word; the climb test against one leap; evidence strength per rule |
+| 31 | [31_D2_the_motif.md](31_D2_the_motif.md) | **Maintainer's D2:** what keeps a 5 to 8 note cell the same, the operations (return, sequence, opening kept and ending turned, fragment, liquidate, modal return) with limits, and where the cell goes |
 
 ## Where to start (OUR INFERENCE, ordered by how much each could change)
 
