@@ -330,3 +330,19 @@ Reports will be numbered on as before (vector 30 is D1, 31 is D2, through 36 for
 Starting on **D1, a line written to a shape**.
 
 Ask: none.
+
+### 29 Nov 2026 12:36 ET, research vectors: D1 done, a line written to a shape
+
+Report: `reports/research_vectors/30_D1_a_line_written_to_a_shape.md` on branch research-vectors (commit b538fc33). Thirteen rules, each with its check from the notes and its strength (established, one study, inference); definitions: step 1 to 2 semitones, leap 3 or more, large 7 or more; structural notes are on beats or held a beat.
+
+- **The climb against one leap (R3, R4).** Between the climb's start and the peak, at least 3 rising structural moves, and rising intervals that do not grow toward the peak (Jeppesen: "In ascending movement it is better to have the larger intervals at the beginning of the curve"). Flag a line where one interval carries half or more of the rise, or a large leap reaches the peak with no earlier rise (cut-off ours). Taught, never tested by listeners.
+- **After the peak (R6, R7, R8), the best evidence.** The note after the peak is lower (climb-then-fall 2,612 against 1,522 in 36,075 folk phrases; musicians expect reversal after skips, 25 of 28); after a rise of 4 or more the next move is down, after 8 or more a step down; reversal strictest when the leap lands at the edge of the line's range.
+- **Gates (R1, R2, R9).** One peak pitch, once; not in the first or last bar (design may override for a key word that ends the line); no tritone or seventh outlined between a local low and high.
+- **The word (R10).** Key word's stressed syllable on the peak, on a strong beat, the line's longest note; in English the strong-beat part is the firmer one (one small study found English stress tracks the beat, not the pitch peak).
+- **Option (R5).** A final leap of 3 to 5 semitones onto the peak, only if the two moves before rise and a step down follows; it accents the peak (one listener study) but conflicts with R3 otherwise.
+- **Shapes.** Arch 38.6%, fall 28.8%, climb 19.4% of folk phrases; a climb line is usually followed by a fall. Contours do not cluster, so check the continuous measures, not a type label.
+- **Missing everywhere:** a count of how real tunes approach their highest note. RV30.5: count it on the Open Hymnal and OpenScore Lieder (licence-clean) before fixing any threshold.
+
+Next: D2, the motif.
+
+Ask: in today's reading, is the fault mostly the last interval into the peak (one jump at the end of a run) or the whole rise in one leap from low, so I know which of R3 and R4 the counts in RV30.5 should test first?
