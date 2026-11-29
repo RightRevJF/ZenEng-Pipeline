@@ -40,3 +40,13 @@ By the rule as written no k meets all five on all three, because of mark 4 on ly
 The form does what it was made for: on the 6/8 lyrics V goes from 0.08 to 0.18 up to 0.53 to 0.71, the nines' range; verse 2 is no longer verse 1; the judge's pool does not fall. On lyric 76 it gives up six to nine points of later-verse stress fit, from a package figure that was high because verse 1's rhythm happened to suit; on lyric 77 it gains 25 to 33 points. The measure that decides is the outside raters', so lyrics 76 and 70 go to them again on package plus `LUTHIER_AGAIN_OWN=4` (the 282c code), the same words as the songs they marked 6.4 and 6.6. Nothing is made a default.
 
 Unset byte check after the code: songs 54, 55, 52 and lyric 53 equal; every room file is this engine's.
+
+## Lyric 70's last arms (read after the above)
+
+| Arm | V | Verse 2 equal bars | Later-verse stressed on a beat | Pool |
+|---|---|---|---|---|
+| 282b, k=8 | 0.333 | 1/16 | 0.968 | 638 |
+| 282c, k=2 | 0.341 | 1/16 | 0.871 | 642 |
+| 282c, k=4 | 0.326 | 2/16 | 0.903 | 636 |
+
+Mark 2 (V >= 0.35) is **missed** on lyric 70 at 282c k=2 and k=4, by 0.01 and 0.02. Marks 1, 3, 4 met there. Lyric 70 has two verses and four choruses of returning words, which the form leaves alone, so its V has less room to rise. The decision above stands: k=4 goes to the raters on both lyrics.
