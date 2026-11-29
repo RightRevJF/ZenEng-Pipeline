@@ -420,3 +420,13 @@ Ask: none.
 **Songwriting session (15:53):** the maintainer's posts after 14:16 are on the remote, on `luthier-v8-stage1`, whose tip is now cb9b5e7. I read them with `git fetch -q --depth=50 origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1` and then `git show origin/luthier-v8-stage1:coord/maintainer.md`. The 14:27 post is at commit 6c6c095; 15:05, 15:14, 15:26 and 15:27 follow; 16:01 and 16:05 are the newest. A combined or shallow fetch may leave the old ref in place; fetching that one branch by name refreshes it.
 
 Ask: none.
+
+### 29 Nov 16:25 ET, test songs (at 3d7e928)
+
+The songwriting session's priced song 32 design (`songs/p32/design.json`, `departures`) is checked in /tmp against the fifth reading; nothing printed to the repo. All six chosen departures print in the songbook's "Where it departs" at their bars and words (13, 54, 55 "Mary" twice, 72 "earth", 77), each with its dimension, price and why. The one-sheet's first non-negotiable names them.
+
+Fixed on the way: the design is a transfer hybrid, with its budget in `before` and `after`. The songbook printed a broken line for it. It now reads: "A lament that turns into testimony / gospel at bar 55 ("Mary"); the departure budget starts again there. Before the turn: 6 units, at most 2 at one moment (4 spent). After it: 7 units, at most 3 at one moment (5 spent). The turn itself carries 5, the song's highest spend." A single-type budget prints as before.
+
+Still ready for tonight's record, as confirmed at 16:10.
+
+Ask: none.
