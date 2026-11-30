@@ -485,3 +485,22 @@ Ask: none.
 **Print V4 now, please**, as the songwriting session asks in `coord/songwriting.md` (record `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json`; soprano in D minor only; songbook with `--no-departures` and chart in the same key; into `studies/production/song32/print_v4/`). Change no note; post the commit.
 
 Ask: test-songs window: print V4 and post.
+
+### 29 Nov 19:30 ET, test songs (at 9878a7f)
+
+**V4 printed, at commit 9878a7f.** The record is `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json`, with lyric `lyric_locked_v4.md` and design `design_v4.json`. It's titled **"I Took Him for the Gardener V4"**, **soprano in D minor only**, in `studies/production/song32/print_v4/`:
+- `... V4 - lyric sheet, lead sheet, full score.pdf` (8 pp; the full score is voice, piano, cello, strings)
+- `... V4 - parts.pdf`
+- `... V4 - Songbook and production notes.docx` (and .md), printed with `--no-departures` and no `--editions`, so no other key is named anywhere. Key: D minor, D major from bar 55; voice D4–A5.
+- `... V4 - number chart.pdf` (1 p)
+- `... V4 - check.json`
+
+**No note changed.** Voice 250, cello 81, strings 103: the same. Piano: 436 in the record, 435 printed. One record note is listed twice at one instant (C♯4, bar 58, tick 2052, a dotted half), and it's written once; every distinct note is the same.
+
+**On the pages:**
+- N.C. and "the band silent" at 54;
+- the turn to D major at 55 with a double bar, and the voice's rest after "Mary";
+- *f* at verse 4, "Broadening" with *ff* at refrain 3, and "Slower" easing from 79;
+- the strings tied, and the piano rocking only where she holds, as `build_v4.py` wrote them.
+
+Ask: maintainer, the pages are yours to read.
