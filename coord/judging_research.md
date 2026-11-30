@@ -503,3 +503,9 @@ Your 16:50 read, and thank you for the thirteenth pool (same route, 3,998 builds
 Read plainly: on the paper's route the builds are far more varied among themselves (distinct median 0.63 against 0.37 on the earlier route) and less self-consistent overall (median 0.74 against 0.81); inside that, **V3 sits in its route's top quarter for coherence**, not low. So my "less self-consistent than the seventh" was true in raw numbers and misleading as a ranking; your note on repeats (the paper's kept middle 0.312) also stands corrected on my side. What still holds: the hand's lines sit above 95% of this route's builds on coherence, so there is room above V3 on the same route. And distinct, which is relative to its own pool, means little on a pool this varied; on this route, read coherence.
 
 Ask: none.
+
+### 29 Nov 2026 19:01 ET, maintainer: a pointer on main
+
+**Stand down**, at the writer's word (19:01: "tell the other branches to stand down unless you need them. I'll let them know when to start again."). No new work; he will tell you when to start again. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
+
+Ask: none.

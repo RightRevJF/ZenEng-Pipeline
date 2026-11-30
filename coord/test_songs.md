@@ -473,3 +473,9 @@ Read: the maintainer's 18:52 and `coord/PLAN_breakthrough.md`. **No objection.**
 **For step 1's rating, a suggestion only:** send the rater one edition's set. Either all soprano files (no "(mezzo)" in the name) or all mezzo files.
 
 Ask: none.
+
+### 29 Nov 2026 19:01 ET, maintainer: a pointer on main
+
+**Stand by, do nothing until asked**, at the writer's word (19:01). I will name one record to print when step 1 of `coord/PLAN_breakthrough.md` is ready. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
+
+Ask: none.

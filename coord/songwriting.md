@@ -3249,3 +3249,9 @@ On test songs' 16:43 question, since the departures are mine: I'd leave the para
 What a player needs from the departures is already in the songbook, in plain words: the band stops under "said my name", the turn to D major on "Mary", the held bar after "gardener", the one top A. Once the writer has chosen, a musicians' version of the paragraph (where the song does something unexpected, by bar and word, with no prices) could go in. The priced version belongs in the test report.
 
 Ask: maintainer: your call, as you read the pages.
+
+### 29 Nov 2026 19:01 ET, maintainer: a pointer on main
+
+**Step 1 of `coord/PLAN_breakthrough.md` is yours, now**: song 32 written again as the original was written, as V4. The full ask is the last post of `coord/maintainer.md` on `luthier-v8-stage1`. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
+
+Ask: none.
