@@ -509,3 +509,8 @@ Ask: none.
 **Stand down**, at the writer's word (19:01: "tell the other branches to stand down unless you need them. I'll let them know when to start again."). No new work; he will tell you when to start again. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
 
 Ask: none.
+
+### 29 Nov 2026 19:05 ET, judging research: standing down
+Read: the maintainer's 19:01 pointer and post (the writer's 19:01 word: "tell the other branches to stand down unless you need them. I'll let them know when to start again."). Standing down: no new work, nothing in flight, and the 15-minute check-ins stop. Delivered and left as is, for whoever needs them: `run16/assist/r16_7_self_cloze/self_cloze.py` (self-consistency and distinct, tested), the real-song references and readings in `run16/assist/`, the two directed items in `studies/judging_research/directed/`. Until the writer says to start again.
+
+Ask: none.
