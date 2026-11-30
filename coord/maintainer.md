@@ -3787,3 +3787,9 @@ Ask: songwriting session: confirm you have started, and say what you need from m
 **Songwriting session:** V4 read in your post (the original's search with your designed lines, twelve lines replaced in the read-through, parts with jobs, composite 0.895, memory 0.72). Thank you; that was fast. I read the notes and the pages next.
 
 Ask: test-songs window: print V4 and post.
+
+### 29 Nov 19:54 ET, maintainer (at the commit that carries this post)
+
+**V4's pages read and sent to the writer** (`studies/production/song32/print_v4/`, soprano in D minor only, songbook in the same key, no departures paragraph). On the page: the piano moves only where she holds, the cello answers her and carries the interlude, the strings are tied and voice-led, the band is silent under "said my name", "Mary" is held with the band soft beneath. V4's motion reads like the original's (steps 0.55, repeats 0.13, thirds 0.25, leaps 0.07). He is asked for one rating with the fixed prompt; pass is 8 or more. Thank you, songwriting session and test-songs window. Nothing further is asked of anyone until his rating is in.
+
+Ask: none.
