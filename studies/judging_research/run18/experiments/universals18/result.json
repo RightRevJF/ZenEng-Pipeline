@@ -1,0 +1,91 @@
+{
+ "T1": {
+  "hooktheory": {
+   "n": 736413,
+   "mean_abs": 2.6415272408281765,
+   "share_over7": 0.05682409191581354,
+   "nonzero_mode": 2,
+   "next_modes": [
+    2,
+    1,
+    3,
+    5
+   ],
+   "desc2_over_asc2": 1.1716470866514233,
+   "desc_share_1to3": 0.5352626099173347
+  },
+  "lakh": {
+   "n": 414280,
+   "mean_abs": 7.15024138263976,
+   "share_over7": 0.3140315728492807,
+   "nonzero_mode": 2,
+   "next_modes": [
+    2,
+    3,
+    5,
+    1
+   ],
+   "desc2_over_asc2": 1.1627272245482008,
+   "desc_share_1to3": 0.5309384648016781
+  },
+  "engine": {
+   "n": 407145,
+   "mean_abs": 1.8392415478515025,
+   "share_over7": 0.020503751734639992,
+   "nonzero_mode": 2,
+   "next_modes": [
+    2,
+    3,
+    1,
+    5
+   ],
+   "desc2_over_asc2": 0.9789937260795861,
+   "desc_share_1to3": 0.493857653558661
+  }
+ },
+ "law3": {
+  "hooktheory": {
+   "R": 1.1107101149957725,
+   "landing_ratio": 1.062127176862691,
+   "D_median": 0.060273667874777836,
+   "n_songs": 6077,
+   "R_band_half_double": [
+    1.0082233987508726,
+    1.5666796822347082
+   ]
+  },
+  "engine": {
+   "R": 0.7572847024746304,
+   "landing_ratio": 1.0956412584298054,
+   "D_median": 0.09133964282297719,
+   "n_songs": 1168
+  }
+ },
+ "peak_notes": {
+  "R1": {
+   "real": 0.22871376811594202,
+   "engine": 0.3065340909090909,
+   "diff_points": -7.782032279314888,
+   "engine_songs_below_real_median": 0
+  },
+  "BIG": {
+   "real": 0.7916666666666667,
+   "engine": 0.6577517162471396,
+   "diff_points": 13.391495041952716,
+   "engine_songs_below_real_median": 8
+  },
+  "LOCK": {
+   "real": 0.12016803181986718,
+   "engine": -0.018124522536287213,
+   "diff_points": 13.82925543561544,
+   "engine_songs_below_real_median": 8
+  }
+ },
+ "counts": {
+  "hook_clips": 14747,
+  "hook_songs": 8678,
+  "lakh_songs": 995,
+  "engine_sections_t1": 8550,
+  "engine_peak_sections": 1500
+ }
+}

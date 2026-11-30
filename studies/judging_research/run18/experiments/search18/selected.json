@@ -1,0 +1,308 @@
+{
+ "K": 2,
+ "alpha": 0.025,
+ "K_rule": "2 (ease18, room18) + picks with power >= 0.2 at .05/5 (chair.md)",
+ "outcome_info": {
+  "md5": [
+   "047085c74ba8b106a8b2a3f7441d6618",
+   "b7048f5553a42a791ea09edf8a4d8ae5"
+  ],
+  "drops": 0,
+  "y1": 1376,
+  "y_foreign1": 1326,
+  "lakh_with_y": 3840
+ },
+ "gated": 1171,
+ "stops": {
+  "stability": 1076,
+  "renaming": 12,
+  "near a ledger formula": 10,
+  "in ledger": 9
+ },
+ "tested": 1171,
+ "discovery_rows": 9673,
+ "selected": [
+  {
+   "name": "unison_share - rp_end_long",
+   "spec": [
+    "diff",
+    "unison_share",
+    "rp_end_long"
+   ],
+   "discovery": {
+    "beta": 0.04457934039684981,
+    "se": 0.008976158645087587,
+    "p": 6.820147681801312e-07,
+    "n": 9575,
+    "artists": 2167,
+    "n_H": 5759,
+    "n_L": 3816
+   },
+   "stability": 0.2342125479549063,
+   "n_held_within": 4781,
+   "power_at_05_over_5": 0.12614798106764077,
+   "counted": false
+  },
+  {
+   "name": "rhythm_rep2 - rp_end_long",
+   "spec": [
+    "diff",
+    "rhythm_rep2",
+    "rp_end_long"
+   ],
+   "discovery": {
+    "beta": 0.047845659680651825,
+    "se": 0.009820938933243352,
+    "p": 1.1058554977908655e-06,
+    "n": 9575,
+    "artists": 2167,
+    "n_H": 5759,
+    "n_L": 3816
+   },
+   "stability": 0.2201438125918571,
+   "n_held_within": 4781,
+   "power_at_05_over_5": 0.1491668265645051,
+   "counted": false
+  },
+  {
+   "name": "unison_share - dur_entropy",
+   "spec": [
+    "diff",
+    "unison_share",
+    "dur_entropy"
+   ],
+   "discovery": {
+    "beta": 0.04094683379269718,
+    "se": 0.009174660637327713,
+    "p": 8.080675474185893e-06,
+    "n": 9575,
+    "artists": 2167,
+    "n_H": 5759,
+    "n_L": 3816
+   },
+   "stability": 0.31092754260886657,
+   "n_held_within": 4781,
+   "power_at_05_over_5": 0.10360838158039129,
+   "counted": false
+  }
+ ],
+ "top25": [
+  {
+   "name": "unison_share - rp_end_long",
+   "beta": 0.04457934039684981,
+   "p": 6.820147681801312e-07,
+   "uses_new": false
+  },
+  {
+   "name": "rhythm_rep2 - rp_end_long",
+   "beta": 0.047845659680651825,
+   "p": 1.1058554977908655e-06,
+   "uses_new": false
+  },
+  {
+   "name": "inf_nr_r - rp_end_long",
+   "beta": 0.045251392589245425,
+   "p": 3.3675925980700088e-06,
+   "uses_new": false
+  },
+  {
+   "name": "rhythm_rep3 - rp_end_long",
+   "beta": 0.04470528888749463,
+   "p": 3.4640196087672803e-06,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - dur_entropy",
+   "beta": 0.04094683379269718,
+   "p": 8.080675474185893e-06,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - inf_Hdur",
+   "beta": 0.04094683379269718,
+   "p": 8.080675474185893e-06,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - n_dur",
+   "beta": 0.03872282051562048,
+   "p": 1.3528413216146497e-05,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - z12_3",
+   "beta": -0.040466087222904915,
+   "p": 1.5320012844955326e-05,
+   "uses_new": false
+  },
+  {
+   "name": "dur_entropy - z12_3",
+   "beta": -0.04012365517328297,
+   "p": 1.735864679693083e-05,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hdur - z12_3",
+   "beta": -0.04012365517328297,
+   "p": 1.735864679693083e-05,
+   "uses_new": false
+  },
+  {
+   "name": "inf_nr_j - rp_end_long",
+   "beta": 0.04230304158660937,
+   "p": 2.4301416210733925e-05,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - ph_jitter",
+   "beta": 0.038790821494254016,
+   "p": 2.6624348875068172e-05,
+   "uses_new": false
+  },
+  {
+   "name": "n_dur - z12_3",
+   "beta": -0.03839866122212558,
+   "p": 3.883146140455931e-05,
+   "uses_new": false
+  },
+  {
+   "name": "inf_Hjoint - z12_3",
+   "beta": -0.04018459087626747,
+   "p": 4.4190896225920885e-05,
+   "uses_new": false
+  },
+  {
+   "name": "joint_rep2 - rp_end_long",
+   "beta": 0.039001466025093225,
+   "p": 4.932454062981167e-05,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - rp_ioi_same",
+   "beta": -0.03406567123693491,
+   "p": 9.1661437170748e-05,
+   "uses_new": false
+  },
+  {
+   "name": "step_share - inf_nr_j",
+   "beta": -0.038905415194463895,
+   "p": 0.00011194265063270633,
+   "uses_new": false
+  },
+  {
+   "name": "inf_nr_p - rp_end_long",
+   "beta": 0.03985885655852141,
+   "p": 0.00011534170836570682,
+   "uses_new": false
+  },
+  {
+   "name": "rhythm_rep2 - inf_bpb",
+   "beta": 0.03628000970380043,
+   "p": 0.0001155097539097473,
+   "uses_new": false
+  },
+  {
+   "name": "inf_bpb - z12_3",
+   "beta": -0.043455073515050534,
+   "p": 0.00014639148209667291,
+   "uses_new": false
+  },
+  {
+   "name": "rest_share - rp_end_long",
+   "beta": 0.03380584781301418,
+   "p": 0.00019545425007773734,
+   "uses_new": false
+  },
+  {
+   "name": "step_share",
+   "beta": -0.034324741030763474,
+   "p": 0.00019881464144827238,
+   "uses_new": false
+  },
+  {
+   "name": "pitch_rep2 - rp_end_long",
+   "beta": 0.03601520991319486,
+   "p": 0.0002061597964887253,
+   "uses_new": false
+  },
+  {
+   "name": "unison_share - gr_cyc",
+   "beta": 0.03421069520851219,
+   "p": 0.00022089031024966792,
+   "uses_new": false
+  },
+  {
+   "name": "inf_nr_r - inf_bpb",
+   "beta": 0.033260960606589646,
+   "p": 0.0003230240688225472,
+   "uses_new": false
+  }
+ ],
+ "top25_using_new_operators": 0,
+ "p_under_001": 54,
+ "expected_under_001": 1.17,
+ "p_under_01": 178,
+ "expected_under_01": 11.7,
+ "top12_plain_features": [
+  {
+   "name": "step_share",
+   "p": 0.00019881464144827238,
+   "beta": -0.034324741030763474
+  },
+  {
+   "name": "unison_share",
+   "p": 0.0003500895072784193,
+   "beta": 0.03291547328846888
+  },
+  {
+   "name": "inf_Hjoint",
+   "p": 0.0009589697593953585,
+   "beta": -0.03166472268537349
+  },
+  {
+   "name": "dur_entropy",
+   "p": 0.002766501778044477,
+   "beta": -0.0272896139935278
+  },
+  {
+   "name": "inf_Hdur",
+   "p": 0.002766501778044477,
+   "beta": -0.0272896139935278
+  },
+  {
+   "name": "rhythm_rep2",
+   "p": 0.0033773189246055994,
+   "beta": 0.030920916965776847
+  },
+  {
+   "name": "n_dur",
+   "p": 0.007914794180760541,
+   "beta": -0.023669568002536858
+  },
+  {
+   "name": "inf_nr_r",
+   "p": 0.011323854717403176,
+   "beta": 0.0265276100077917
+  },
+  {
+   "name": "rhythm_rep3",
+   "p": 0.012930343942310648,
+   "beta": 0.025185462226945936
+  },
+  {
+   "name": "rhythm_rep4",
+   "p": 0.022773250044715438,
+   "beta": 0.022691228932134565
+  },
+  {
+   "name": "inf_bpb",
+   "p": 0.028808173581368682,
+   "beta": -0.03140769086611236
+  },
+  {
+   "name": "inf_nr_j",
+   "p": 0.04953654748816748,
+   "beta": 0.02096351799028761
+  }
+ ]
+}
