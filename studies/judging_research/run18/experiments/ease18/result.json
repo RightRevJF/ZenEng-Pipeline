@@ -1,0 +1,246 @@
+{
+ "outcome_info": {
+  "md5": [
+   "047085c74ba8b106a8b2a3f7441d6618",
+   "b7048f5553a42a791ea09edf8a4d8ae5"
+  ],
+  "drops": 2,
+  "y1": 2091,
+  "y_foreign1": 2000,
+  "lakh_with_y": 0
+ },
+ "test": {
+  "prediction": 0.03,
+  "counted": true,
+  "alpha": 0.025,
+  "main": {
+   "beta": -0.005991636935341937,
+   "se": 0.012368617992409405,
+   "p": 0.6280860485320721,
+   "n": 6414,
+   "artists": 1324,
+   "n_H": 6414,
+   "n_L": 0,
+   "extra": [
+    "inf_Hpc",
+    "unison_share",
+    "gr_recip",
+    "beat_sec"
+   ]
+  },
+  "range": [
+   -0.03023412820046437,
+   0.018250854329780495
+  ],
+  "halves": [
+   {
+    "beta": -0.011735785974814266,
+    "se": 0.015325814814910042,
+    "p": 0.4438233894263197,
+    "n": 3106,
+    "artists": 644,
+    "n_H": 3106,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "unison_share",
+     "gr_recip",
+     "beat_sec"
+    ]
+   },
+   {
+    "beta": -0.004144789129885791,
+    "se": 0.018907819892376176,
+    "p": 0.8264862216975659,
+    "n": 3308,
+    "artists": 680,
+    "n_H": 3308,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "unison_share",
+     "gr_recip",
+     "beat_sec"
+    ]
+   }
+  ],
+  "cond_logit": {
+   "beta": 0.003786583742516223,
+   "se": 0.0674546579272856,
+   "converged": true
+  },
+  "by_source": {
+   "H": {
+    "beta": -0.005991636935341937,
+    "se": 0.012368617992409405,
+    "p": 0.6280860485320721,
+    "n": 6414,
+    "artists": 1324,
+    "n_H": 6414,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "unison_share",
+     "gr_recip",
+     "beat_sec"
+    ]
+   }
+  },
+  "verdict": "killed",
+  "power": 0.631554649164773,
+  "se_assumed": 0.011639751963078909,
+  "n_within": 8563,
+  "K": 2,
+  "readings": {
+   "better_account_band_0_pm_0_01": true,
+   "no_extra_controls": {
+    "beta": 0.008629052161644075,
+    "se": 0.00921769628459695,
+    "p": 0.3492012243623761,
+    "n": 8560,
+    "artists": 1616,
+    "n_H": 8560,
+    "n_L": 0
+   },
+   "FIT": {
+    "beta": -0.022735159735321427,
+    "se": 0.03972120136252726,
+    "p": 0.5670724318713951,
+    "n": 1313,
+    "artists": 313,
+    "n_H": 1313,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "unison_share",
+     "gr_recip",
+     "beat_sec"
+    ]
+   },
+   "inf_Hpc_slope_tempo_held": {
+    "beta": -0.029378420667564277,
+    "se": 0.011441001029109093,
+    "p": 0.010234055562194996,
+    "n": 6417,
+    "artists": 1325,
+    "n_H": 6417,
+    "n_L": 0,
+    "extra": [
+     "beat_sec"
+    ]
+   },
+   "inf_Hpc_slope_tempo_and_EaseL3_held": {
+    "beta": -0.028156880853110033,
+    "se": 0.011336419747205723,
+    "p": 0.013000548735615344,
+    "n": 6414,
+    "artists": 1324,
+    "n_H": 6414,
+    "n_L": 0,
+    "extra": [
+     "beat_sec",
+     "EaseL3"
+    ]
+   },
+   "unison_slope_inf_Hpc_tempo_held": {
+    "beta": 0.019203437778759366,
+    "se": 0.01295006483866739,
+    "p": 0.13810535972528323,
+    "n": 6417,
+    "artists": 1325,
+    "n_H": 6417,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "beat_sec"
+    ]
+   },
+   "unison_slope_inf_Hpc_tempo_EaseL3_held": {
+    "beta": 0.017280023874754843,
+    "se": 0.013419896969697752,
+    "p": 0.19787058860163942,
+    "n": 6414,
+    "artists": 1324,
+    "n_H": 6414,
+    "n_L": 0,
+    "extra": [
+     "inf_Hpc",
+     "beat_sec",
+     "EaseL3"
+    ]
+   },
+   "pick2_tempo_held": {
+    "beta": -0.04132392377876518,
+    "se": 0.010968149290224286,
+    "p": 0.000164804995759534,
+    "n": 6414,
+    "artists": 1324,
+    "n_H": 6414,
+    "n_L": 0,
+    "extra": [
+     "beat_sec"
+    ]
+   },
+   "pick2_tempo_EaseL3_held": {
+    "beta": -0.040488609163851295,
+    "se": 0.011174289968130037,
+    "p": 0.0002907871599193639,
+    "n": 6414,
+    "artists": 1324,
+    "n_H": 6414,
+    "n_L": 0,
+    "extra": [
+     "beat_sec",
+     "EaseL3"
+    ]
+   },
+   "parts": {
+    "nz_abs_int": {
+     "beta": -0.007849518479976357,
+     "se": 0.011345184885853305,
+     "p": 0.48901202935282784,
+     "n": 6414,
+     "artists": 1324,
+     "n_H": 6414,
+     "n_L": 0,
+     "extra": [
+      "inf_Hpc",
+      "unison_share",
+      "gr_recip",
+      "beat_sec"
+     ]
+    },
+    "leap7": {
+     "beta": -0.0064665162325893075,
+     "se": 0.010793298403738032,
+     "p": 0.5490906852160297,
+     "n": 6414,
+     "artists": 1324,
+     "n_H": 6414,
+     "n_L": 0,
+     "extra": [
+      "inf_Hpc",
+      "unison_share",
+      "gr_recip",
+      "beat_sec"
+     ]
+    },
+    "phrase_range": {
+     "beta": 0.00111362616029012,
+     "se": 0.012489003130704002,
+     "p": 0.9289479681493173,
+     "n": 6414,
+     "artists": 1324,
+     "n_H": 6414,
+     "n_L": 0,
+     "extra": [
+      "inf_Hpc",
+      "unison_share",
+      "gr_recip",
+      "beat_sec"
+     ]
+    }
+   }
+  }
+ }
+}
