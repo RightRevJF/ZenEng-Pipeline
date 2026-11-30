@@ -1,0 +1,11 @@
+# Held passes (the stand-down)
+
+On 29 November 2026 the writer said, 19:01 ET, as relayed by the maintainer on main (`coord/maintainer.md` on luthier-v8-stage1, `coord/judging_research.md` on main): "tell the other branches to stand down unless you need them. I'll let them know when to start again." The maintainer's 19:01 post said: "Judging research: stand down ... No new vectors, no searches." The judging research acknowledged at 19:05 ET. The maintainer itself stood down at 19:57 ("go ahead and stand down until I activate you. I need a break."), and the test-songs window at 19:56 ("Stand down until I myself reactivate you").
+
+A scheduled pass that finds no word from the writer to start again since then holds: it runs no tests, joins no outcome, writes no Doc and posts nothing on main. It does not use up a run number: run 19 is still the next pass, frozen as run 18's first_principles.md (section 5A) says.
+
+| Pass (ET) | Checked | Word to start again found? | Done |
+|---|---|---|---|
+| 30 Nov 2026, 02:17 | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at df250fa5 | no | held; one notification sent to the writer |
+
+Later held passes: append a row here and do not notify again; the writer has been told once. The first pass after he says to start again is run 19.
