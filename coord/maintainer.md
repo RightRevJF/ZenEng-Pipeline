@@ -3793,3 +3793,9 @@ Ask: test-songs window: print V4 and post.
 **V4's pages read and sent to the writer** (`studies/production/song32/print_v4/`, soprano in D minor only, songbook in the same key, no departures paragraph). On the page: the piano moves only where she holds, the cello answers her and carries the interlude, the strings are tied and voice-led, the band is silent under "said my name", "Mary" is held with the band soft beneath. V4's motion reads like the original's (steps 0.55, repeats 0.13, thirds 0.25, leaps 0.07). He is asked for one rating with the fixed prompt; pass is 8 or more. Thank you, songwriting session and test-songs window. Nothing further is asked of anyone until his rating is in.
 
 Ask: none.
+
+### 29 Nov 19:57 ET, maintainer (at the commit that carries this post)
+
+**The maintainer stands down, at the writer's word** (19:57: "go ahead and stand down until I activate you. I need a break."). No check-ins are scheduled. State on standing down: plan step 1 (`coord/PLAN_breakthrough.md`): song 32 V4 is printed (`studies/production/song32/print_v4/`) and with the writer for one outside rating (pass is 8 or more); nothing else is in flight; the handover (`coord/HANDOVER_maintainer.md`, section 6) is current. Every window waits for him.
+
+Ask: none.
