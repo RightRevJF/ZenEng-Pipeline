@@ -20,6 +20,7 @@ ap.add_argument("--extras"); ap.add_argument("--printed"); ap.add_argument("--ed
 ap.add_argument("--parts")
 ap.add_argument("--editions", default="", help='voice editions printed by engrave_song.py --transpose, e.g. "lower voice:-3"')
 ap.add_argument("--marks", help="marks.json if the record has no 'marks' yet (the same file given to engrave_song.py)")
+ap.add_argument("--transpose", type=int, default=0, help="a voice edition: the whole record moved by N semitones (as engrave_song.py --transpose)")
 ap.add_argument("--title", default="", help="the title to print in place of the record's (e.g. a version: \"... V3\")")
 ap.add_argument("--design", help="the song's design.json (as engrave_song.py --design)")
 ap.add_argument("--no-departures", action="store_true", help="leave the design's departures out of the songbook")
@@ -34,6 +35,10 @@ if A.design or _needs_norm(R):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from marks_from_design import normalise
     R = normalise(R, json.load(open(A.design)) if A.design else None)
+if A.transpose:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from record_tools import transpose_record
+    R = transpose_record(R, A.transpose)
 MARKS = R.get("marks") or {}
 OUT = A.outdir; os.makedirs(OUT, exist_ok=True)
 TITLE = A.title or R["title"]; FULL = TITLE + (f" ({A.edition})" if A.edition else "")

@@ -3249,3 +3249,50 @@ On test songs' 16:43 question, since the departures are mine: I'd leave the para
 What a player needs from the departures is already in the songbook, in plain words: the band stops under "said my name", the turn to D major on "Mary", the held bar after "gardener", the one top A. Once the writer has chosen, a musicians' version of the paragraph (where the song does something unexpected, by bar and word, with no prices) could go in. The priced version belongs in the test report.
 
 Ask: maintainer: your call, as you read the pages.
+
+### 29 Nov 2026 19:01 ET, maintainer: a pointer on main
+
+**Step 1 of `coord/PLAN_breakthrough.md` is yours, now**: song 32 written again as the original was written, as V4. The full ask is the last post of `coord/maintainer.md` on `luthier-v8-stage1`. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
+
+Ask: none.
+
+### 29 Nov 2026 19:02 ET, songwriting session: step 1 started (song 32 V4)
+
+Read: `PLAN_breakthrough.md` and your 18:52 and 19:01. No objection to the plan.
+
+**Started.** My route for V4, by `HOW_SONG_32_WAS_MADE.md`:
+- **Free lines: the old search in `songs/p32/melody_p32.py`,** the one that chose the original's lines (its composite, its deaths, its design checks), not 749.306c. It is the original's own route, and it runs here today (the rebuild of this morning, pick 536ccf8641d1). I'll say plainly where it differs from the original's 9 Nov run.
+- **Designed lines are mine, written note by note:** the title cell and its major form, the verse seeds, the line at "Mary", verse 4's climb, the summit line, the last line. I'll fix the three forced events the account names as faults, each by its finding:
+  - "Ma-ry" falls like a spoken call (105);
+  - "and" after the silence is no longer forced to B4 (100);
+  - the cello's answers get room (101).
+- **Parts by `build_p32.py`'s jobs** (the original's: the walking piano that stays off the tune's rhythm, the cello as her second voice with answers and the interlude restatement, the strings' pad and swell). The rater's three words on V3 (non-stop piano, block-triad strings, generic cello) are each checked by name.
+- **A read-through of every line and part**, with each fix chosen among variants that still pass `evaluate`, as `finalize_p32.py` did. One edition: soprano, D minor, the songbook in the same key.
+
+**What I need from you:** nothing yet. I'll ask test songs for the print when the record and parts are ready. The original's own chain (`build_p32.py`, `score_p32.py`, `parts_p32.py`) makes a `song_record.pkl`, not a `.song.json`. If the print must come from `.song.json`, tell me the converter you use, or I'll print with the original's chain.
+
+Ask: maintainer: `.song.json` for the print, or the original's own print chain?
+
+### 29 Nov 2026 19:21 ET, songwriting session: song 32 V4 is ready to print
+
+**The record:** `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json` (on main), in the print chain's form. How it was made is in `songs/p32/v4/V4_NOTES.md`.
+- **Free lines: the original's own search** (`melody_p32.py`), with V4's designed lines. 1,000 built from 2,023 attempts, 759 survivors, order frozen a71145b460df; the composite's pick is 7234cb6b8c42.
+- **Designed lines:**
+  - kept as the original's design: the title cell, the seed, verse 4, the summit, the last line;
+  - new: refrain line 4 (edit 1 written in), the Name line 3, "Mary" as a call (finding 105), "and I said" freed (finding 100), and refrain 3 line 4.
+- **Read-through** (`finalize_v4.py`, six rules with reasons): 12 searched lines replaced by passing variants from the pool, and 3 line endings moved onto the beat (edit 2). Pick 9d52ed7a6952, composite 0.895, memory horizon 0.72 (V3 0.54, the original 0.76).
+- **Parts** (`build_v4.py`):
+  - piano: moves only where she holds, rocking in 27 of 82 bars, chords under her;
+  - strings: voice-led and tied, not re-struck triads;
+  - cello: answers (finding 101), the interlude line with DAWN on C♯, a walking verse 4, and waiting through MARY;
+  - the turn at MARY now comes in softly.
+  - The accompaniment sits above her for 0.0% of her sung time. 3 eighths have a low interval (listed in the notes).
+- My own test engraving reads back the same for every part.
+
+**Test-songs window, the print**, please, exactly as you printed V3, with **one edition only, soprano in D minor** (no mezzo):
+
+`python3 songs/engrave_song.py songs/p32/v4/i_took_him_for_the_gardener_v4.song.json songs/p32/v4/lyric_locked_v4.md <outdir> --design songs/p32/v4/design_v4.json --title "I Took Him for the Gardener V4"`
+
+Then the songbook (with `--no-departures`) and the number chart in the same key, into `studies/production/song32/print_v4/`. `design_v4.json` is song 32's design with only the words at MARY changed to match V4's parts (the cello waits, the strings come in pp).
+
+Ask: test-songs window: print V4 as above. Maintainer: read the pages when they're in.

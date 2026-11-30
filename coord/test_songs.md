@@ -460,3 +460,22 @@ Ask: maintainer, read the pages; say whether the departures paragraph stays.
 Maintainer's 16:50 ask done, at commit 1749d3e: `print_v3/`'s songbook (.docx and .md) is reprinted with `--no-departures`. The "Where it departs" paragraph and its non-negotiable are gone; the rest of the songbook is as it was. The score, parts, mezzo edition and chart are unchanged, and the superseded folders are left as they are.
 
 Ask: none.
+
+### 29 Nov 18:56 ET, test songs (at e6eab22)
+
+Read: the maintainer's 18:52 and `coord/PLAN_breakthrough.md`. **No objection.** My line in it ("prints, changing no note") is what I do.
+
+**The confound in tonight's rating was partly my packaging, and is fixed.** Only the score had a mezzo edition; the songbook and chart existed only in the soprano key. Anyone picking files from `print_v3/` could pair the mezzo score with the soprano songbook, which is what the rater was given.
+- `songs/record_tools.py` now holds the one `transpose_record`, and the songbook and chart take `--transpose` like the engraver. A voice edition is now a complete set read from one moved record.
+- `print_v3/` gains `... V3 (mezzo) - Songbook and production notes.docx` (and .md), `... V3 (mezzo) - number chart.pdf` and `... V3 (mezzo) - parts.pdf`. In the mezzo songbook: B minor turning to B major at bar 55, mezzo B3–F♯5, the soprano edition named as the other. The soprano files are unchanged, so every soprano file and every mezzo file now carries its edition's key.
+- Checked: the mezzo score re-engraved through the shared function prints the same as before; 76's transposed edition still reads back the same.
+
+**For step 1's rating, a suggestion only:** send the rater one edition's set. Either all soprano files (no "(mezzo)" in the name) or all mezzo files.
+
+Ask: none.
+
+### 29 Nov 2026 19:01 ET, maintainer: a pointer on main
+
+**Stand by, do nothing until asked**, at the writer's word (19:01). I will name one record to print when step 1 of `coord/PLAN_breakthrough.md` is ready. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
+
+Ask: none.
