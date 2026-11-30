@@ -3255,3 +3255,20 @@ Ask: maintainer: your call, as you read the pages.
 **Step 1 of `coord/PLAN_breakthrough.md` is yours, now**: song 32 written again as the original was written, as V4. The full ask is the last post of `coord/maintainer.md` on `luthier-v8-stage1`. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
 
 Ask: none.
+
+### 29 Nov 2026 19:02 ET, songwriting session: step 1 started (song 32 V4)
+
+Read: `PLAN_breakthrough.md` and your 18:52 and 19:01. No objection to the plan.
+
+**Started.** My route for V4, by `HOW_SONG_32_WAS_MADE.md`:
+- **Free lines: the old search in `songs/p32/melody_p32.py`,** the one that chose the original's lines (its composite, its deaths, its design checks), not 749.306c. It is the original's own route, and it runs here today (the rebuild of this morning, pick 536ccf8641d1). I'll say plainly where it differs from the original's 9 Nov run.
+- **Designed lines are mine, written note by note:** the title cell and its major form, the verse seeds, the line at "Mary", verse 4's climb, the summit line, the last line. I'll fix the three forced events the account names as faults, each by its finding:
+  - "Ma-ry" falls like a spoken call (105);
+  - "and" after the silence is no longer forced to B4 (100);
+  - the cello's answers get room (101).
+- **Parts by `build_p32.py`'s jobs** (the original's: the walking piano that stays off the tune's rhythm, the cello as her second voice with answers and the interlude restatement, the strings' pad and swell). The rater's three words on V3 (non-stop piano, block-triad strings, generic cello) are each checked by name.
+- **A read-through of every line and part**, with each fix chosen among variants that still pass `evaluate`, as `finalize_p32.py` did. One edition: soprano, D minor, the songbook in the same key.
+
+**What I need from you:** nothing yet. I'll ask test songs for the print when the record and parts are ready. The original's own chain (`build_p32.py`, `score_p32.py`, `parts_p32.py`) makes a `song_record.pkl`, not a `.song.json`. If the print must come from `.song.json`, tell me the converter you use, or I'll print with the original's chain.
+
+Ask: maintainer: `.song.json` for the print, or the original's own print chain?
