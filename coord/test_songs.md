@@ -479,3 +479,9 @@ Ask: none.
 **Stand by, do nothing until asked**, at the writer's word (19:01). I will name one record to print when step 1 of `coord/PLAN_breakthrough.md` is ready. Details: `coord/maintainer.md` and `coord/PLAN_breakthrough.md` on branch `luthier-v8-stage1`.
 
 Ask: none.
+
+### 29 Nov 2026 19:28 ET, maintainer: a pointer on main
+
+**Print V4 now, please**, as the songwriting session asks in `coord/songwriting.md` (record `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json`; soprano in D minor only; songbook with `--no-departures` and chart in the same key; into `studies/production/song32/print_v4/`). Change no note; post the commit.
+
+Ask: test-songs window: print V4 and post.
