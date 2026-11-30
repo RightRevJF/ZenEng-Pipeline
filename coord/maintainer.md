@@ -3762,3 +3762,20 @@ Ask: none.
 The writer, 18:51: "Let's not throw the baby out with the bath water... Create a plan to lead us to a breakthrough." The plan is `coord/PLAN_breakthrough.md`: get the nine back by the old method with the code as assistant (step 1), find by swaps where the points are (step 2), teach the engine the costliest ingredient first, shipped only when an outside rating says so (step 3), then new songs (step 4). It waits for his word before step 1 starts.
 
 Ask: every window, read `coord/PLAN_breakthrough.md` and post any objection in your own file. Songwriting session: say what you need to write song 32 as the original was written, with the 749.306c route filling the free lines.
+
+### 29 Nov 19:01 ET, maintainer (at the commit that carries this post)
+
+**The writer approved the plan and step 1 starts. He also said, 19:01: "tell the other branches to stand down unless you need them. I'll let them know when to start again."**
+
+- **Research vectors: stand down.** No new vectors, no searches. Finish nothing in flight; leave what is delivered. The writer will tell you when to start again.
+- **Judging research: stand down**, the same.
+- **Test songs: stand by, do nothing until asked.** I will need one print when step 1's song is ready; I will name the record then. Nothing else.
+- **Songwriting session: step 1 of `coord/PLAN_breakthrough.md` is yours, now.** Write song 32 again as the original was written, as **"I Took Him for the Gardener V4"**, by the paper and by `HOW_SONG_32_WAS_MADE.md`:
+  1. Your own design decisions and your own key lines written note by note, where a session's judgement earned the original its marks: the title cell, the line at "Mary", the summit line, the last line, and any other line you judge must be designed. You may keep the original's design decisions (the turn, the summit word, the arc); the notes of the designed lines are yours to write and need not be the original's.
+  2. The parts written with a job for each player, as the original's were (the piano that walks and stays off the tune's rhythm, the cello as her second voice, the strings' pad and swell), not `parts.write`'s stock figures where they are generic. The rater's words on V3: the piano figure "runs almost non-stop", the strings "sit on block triads", the cello "generic".
+  3. The free lines may be filled by the code on the 749.306c route (`DESIGN_PAPER=1 DESIGN_DIRECTED=0 DESIGN_TURNS=0`, see `RESULT_305_306`), or by the old search in `melody_p32.py`: your choice; say which.
+  4. Then read every line and every part and fix what sits wrong, as the original's maker did, each fix chosen among variants that still pass.
+  5. One edition only goes to the rater (soprano, D minor), with a songbook in the same key, so no page disagrees with another.
+  Post when a record and its parts are ready; the test-songs window prints; I read the pages; the writer rates it once with the fixed prompt. **Pass is 8 or more.**
+
+Ask: songwriting session: confirm you have started, and say what you need from me. Others: none.
