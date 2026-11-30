@@ -1,0 +1,2317 @@
+{
+ "design_version": 3,
+ "song": "I Took Him for the Gardener",
+ "number": 32,
+ "lyric": "songs/p32/lyric.py",
+ "source": "read from songs/p32/melody_p32.py and songs/p32/build_p32.py (9 Nov 2026); the writer's choices in songs/p32/intake.py",
+ "what_it_means": {
+  "story": "Mary Magdalene at the tomb, first person (John 20:1-18)",
+  "turn": "the gardener was right: 'I took him for the gardener, and he was': her mistake was the truth (intake TURN)",
+  "arc": "minor while she weeps; the music turns to its major on MARY: the name is the sunrise (intake q5, answer A)"
+ },
+ "metre": "6/8",
+ "unit": "eighth (a bar = 6)",
+ "voice": {
+  "singer": "Mary, first person",
+  "type": "soprano",
+  "range": {
+   "low": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "top": {
+    "midi": 81,
+    "name": "A5"
+   }
+  },
+  "editions": [
+   {
+    "name": "mezzo",
+    "transpose": -3
+   }
+  ]
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "D minor",
+   "bars": 4,
+   "chords_by_bar": [
+    "Dm",
+    "Bb",
+    "Gm",
+    "A"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Dm",
+     "Bb"
+    ],
+    [
+     "Gm",
+     "A"
+    ],
+    [
+     "Dm",
+     "F"
+    ],
+    [
+     "Gm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 70,
+     "name": "Bb4"
+    }
+   }
+  },
+  {
+   "section": "Refrain 1",
+   "kind": "refrain",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Dm",
+     "Bb"
+    ],
+    [
+     "Gm",
+     "F"
+    ],
+    [
+     "Bb",
+     "C"
+    ],
+    [
+     "Gm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 74,
+     "name": "D5"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Dm",
+     "Bb"
+    ],
+    [
+     "Gm",
+     "A"
+    ],
+    [
+     "Dm",
+     "F"
+    ],
+    [
+     "Gm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 70,
+     "name": "Bb4"
+    }
+   }
+  },
+  {
+   "section": "Refrain 2",
+   "kind": "refrain",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Dm",
+     "Bb"
+    ],
+    [
+     "Gm",
+     "F"
+    ],
+    [
+     "Bb",
+     "C"
+    ],
+    [
+     "Gm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 74,
+     "name": "D5"
+    }
+   }
+  },
+  {
+   "section": "Interlude",
+   "kind": "instrumental",
+   "scale": "D minor",
+   "bars": 4,
+   "chords_by_bar": [
+    "Dm",
+    "Bb",
+    "Gm",
+    "A"
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Dm",
+     "Bb"
+    ],
+    [
+     "Gm",
+     "A"
+    ],
+    [
+     "Dm",
+     "F"
+    ],
+    [
+     "Gm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 70,
+     "name": "Bb4"
+    }
+   }
+  },
+  {
+   "section": "The Name",
+   "kind": "bridge",
+   "scale": "D minor",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "Bb",
+     "Gm"
+    ],
+    [
+     "Dm",
+     "A"
+    ],
+    [
+     "Gm",
+     "A"
+    ],
+    [
+     "D",
+     "D",
+     "G",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 62,
+     "name": "D4"
+    },
+    "cap": {
+     "midi": 76,
+     "name": "E5"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "D",
+     "G"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "Bm",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 64,
+     "name": "E4"
+    },
+    "cap": {
+     "midi": 78,
+     "name": "F#5"
+    }
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "kind": "refrain",
+   "scale": "D major",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "D",
+     "G"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G",
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 64,
+     "name": "E4"
+    },
+    "cap": {
+     "midi": 79,
+     "name": "G5"
+    }
+   }
+  },
+  {
+   "section": "Coda",
+   "kind": "instrumental",
+   "scale": "D major",
+   "bars": 4,
+   "chords_by_bar": [
+    "D",
+    "G",
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "key": {
+  "start": "D minor",
+  "turns": [
+   {
+    "at": {
+     "section": "The Name",
+     "line": 4,
+     "word": "Mary"
+    },
+    "to": "D major",
+    "how": "everything from this line on in D major (the scale's F, C, B-flat raised); no F-sharp sung before it",
+    "why": "the name is the sunrise"
+   }
+  ]
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "dotted_quarter": 52,
+   "quarter": 78
+  },
+  {
+   "from": {
+    "section": "Refrain 3"
+   },
+   "quarter": 72,
+   "mark": "broadening"
+  },
+  {
+   "from": {
+    "section": "Coda"
+   },
+   "quarter": 66,
+   "mark": "slower"
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p",
+   "velocity": 48
+  },
+  {
+   "section": "Verse 1",
+   "mark": "pp",
+   "velocity": 44
+  },
+  {
+   "section": "Refrain 1",
+   "mark": "mp",
+   "velocity": 56
+  },
+  {
+   "section": "Verse 2",
+   "mark": "p",
+   "velocity": 52
+  },
+  {
+   "section": "Refrain 2",
+   "mark": "mf",
+   "velocity": 62
+  },
+  {
+   "section": "Interlude",
+   "mark": "p",
+   "velocity": 52
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp",
+   "velocity": 56
+  },
+  {
+   "section": "The Name",
+   "mark": "p",
+   "velocity": 52
+  },
+  {
+   "section": "Verse 4",
+   "mark": "f",
+   "velocity": 72
+  },
+  {
+   "section": "Refrain 3",
+   "mark": "ff",
+   "velocity": 82
+  },
+  {
+   "section": "Coda",
+   "mark": "p",
+   "velocity": 48
+  },
+  {
+   "section": "The Name",
+   "lines": [
+    1,
+    2
+   ],
+   "change": "crescendo, a little each bar"
+  },
+  {
+   "at": {
+    "section": "The Name",
+    "line": 4,
+    "word": "Mary"
+   },
+   "change": "soft: the piano's held D major chord; the strings come in pp and swell; the cello waits for 'Rabboni'"
+  },
+  {
+   "at": {
+    "section": "Refrain 3",
+    "line": 5
+   },
+   "change": "the band drops back under the last line"
+  }
+ ],
+ "summit": {
+  "section": "Refrain 3",
+  "line": 3,
+  "word": "earth",
+  "pitch": {
+   "midi": 81,
+   "name": "A5"
+  },
+  "once": true,
+  "why": "his hands in the earth again: the gardener; the song's one top note"
+ },
+ "silences": [
+  {
+   "who": "band",
+   "at": {
+    "section": "The Name",
+    "line": 3,
+    "bar_of_line": 2
+   },
+   "bars": 1,
+   "chord": "N.C. (A implied)",
+   "voice": "sings 'said my name' alone"
+  },
+  {
+   "who": "voice",
+   "between": {
+    "section": "The Name",
+    "line": 4,
+    "after_word": "Mary",
+    "before_word": "and"
+   },
+   "bars": 1,
+   "band": "holds the D major chord through it"
+  },
+  {
+   "who": "voice and piano and cello",
+   "between": {
+    "section": "Refrain 3",
+    "line": 5,
+    "after_word": "gardener",
+    "before_word": "and"
+   },
+   "at": {
+    "section": "Refrain 3",
+    "line": 5,
+    "bar_of_line": 3
+   },
+   "bars": 1,
+   "band": "the strings alone hold A",
+   "then": "'and he WAS'"
+  }
+ ],
+ "title_cell": {
+  "line": {
+   "section": "Refrain 1",
+   "line": 1
+  },
+  "words": "I took him for the gardener",
+  "contour": {
+   "degrees_from_first": [
+    0,
+    2,
+    1,
+    2,
+    4,
+    5,
+    5,
+    5
+   ],
+   "shape": "climb",
+   "peak_word": "gardener",
+   "peak_syllable": "gar-",
+   "peak_degree": 5
+  },
+  "shape": "a climb by step and a third to the octave: F A G A C | D, the peak on GAR- held through -den-er (over Dm | Bb)",
+  "notes": [
+   {
+    "on": -1,
+    "dur": 1,
+    "midi": 65,
+    "name": "F4"
+   },
+   {
+    "on": 0,
+    "dur": 2,
+    "midi": 69,
+    "name": "A4"
+   },
+   {
+    "on": 2,
+    "dur": 1,
+    "midi": 67,
+    "name": "G4"
+   },
+   {
+    "on": 3,
+    "dur": 2,
+    "midi": 69,
+    "name": "A4"
+   },
+   {
+    "on": 5,
+    "dur": 1,
+    "midi": 72,
+    "name": "C5"
+   },
+   {
+    "on": 6,
+    "dur": 1,
+    "midi": 74,
+    "name": "D5"
+   },
+   {
+    "on": 7,
+    "dur": 1,
+    "midi": 74,
+    "name": "D5"
+   },
+   {
+    "on": 8,
+    "dur": 1,
+    "midi": 74,
+    "name": "D5"
+   }
+  ],
+  "returns": [
+   {
+    "section": "Refrain 2",
+    "line": 1,
+    "how": "the same notes"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 1,
+    "how": "in D major (F-sharp, C-sharp)",
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 66,
+      "name": "F#4"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     }
+    ]
+   },
+   {
+    "section": "Refrain 3",
+    "line": 5,
+    "how": "in D major, then a bar of silence, then 'and he WAS' on D5 over D, closed",
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 66,
+      "name": "F#4"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 16,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 17,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 18,
+      "dur": 5,
+      "midi": 74,
+      "name": "D5"
+     }
+    ]
+   },
+   {
+    "section": "Coda",
+    "how": "the piano alone states it in D major (refrain 3's line 1 notes)"
+   }
+  ],
+  "seeds": [
+   {
+    "sections": [
+     "Verse 1",
+     "Verse 2",
+     "Verse 3"
+    ],
+    "line": 1,
+    "how": "opens on the cell's first four notes (F A G A) and turns down to F4 where the title climbs to D5",
+    "contour": {
+     "keep_first": 4,
+     "then": "fall",
+     "end_degree_from_first": 0,
+     "Verse 1": {
+      "degrees_from_first": [
+       0,
+       1,
+       2,
+       4,
+       3,
+       5,
+       4,
+       2,
+       2
+      ],
+      "shape": "arch",
+      "peak_word": "brought",
+      "peak_syllable": "brought",
+      "peak_degree": 5
+     },
+     "Verse 2": {
+      "degrees_from_first": [
+       0,
+       2,
+       1,
+       2,
+       1,
+       3,
+       2,
+       0
+      ],
+      "shape": "arch",
+      "peak_word": "lying",
+      "peak_syllable": "ly-",
+      "peak_degree": 3
+     },
+     "Verse 3": {
+      "degrees_from_first": [
+       0,
+       2,
+       1,
+       2,
+       1,
+       3,
+       2,
+       0
+      ],
+      "shape": "arch",
+      "peak_word": "either",
+      "peak_syllable": "ei-",
+      "peak_degree": 3
+     }
+    },
+    "notes": {
+     "Verse 1": [
+      {
+       "on": -2,
+       "dur": 1,
+       "midi": 62,
+       "name": "D4"
+      },
+      {
+       "on": -1,
+       "dur": 1,
+       "midi": 64,
+       "name": "E4"
+      },
+      {
+       "on": 0,
+       "dur": 3,
+       "midi": 65,
+       "name": "F4"
+      },
+      {
+       "on": 3,
+       "dur": 1,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 5,
+       "dur": 1,
+       "midi": 67,
+       "name": "G4"
+      },
+      {
+       "on": 6,
+       "dur": 2,
+       "midi": 70,
+       "name": "Bb4"
+      },
+      {
+       "on": 8,
+       "dur": 1,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 9,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      },
+      {
+       "on": 10,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      }
+     ],
+     "Verse 2": [
+      {
+       "on": -1,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      },
+      {
+       "on": 0,
+       "dur": 2,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 2,
+       "dur": 1,
+       "midi": 67,
+       "name": "G4"
+      },
+      {
+       "on": 3,
+       "dur": 2,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 5,
+       "dur": 1,
+       "midi": 67,
+       "name": "G4"
+      },
+      {
+       "on": 6,
+       "dur": 2,
+       "midi": 70,
+       "name": "Bb4"
+      },
+      {
+       "on": 8,
+       "dur": 1,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 9,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      }
+     ],
+     "Verse 3": [
+      {
+       "on": -1,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      },
+      {
+       "on": 0,
+       "dur": 2,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 2,
+       "dur": 1,
+       "midi": 67,
+       "name": "G4"
+      },
+      {
+       "on": 3,
+       "dur": 2,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 5,
+       "dur": 1,
+       "midi": 67,
+       "name": "G4"
+      },
+      {
+       "on": 6,
+       "dur": 2,
+       "midi": 70,
+       "name": "Bb4"
+      },
+      {
+       "on": 8,
+       "dur": 1,
+       "midi": 69,
+       "name": "A4"
+      },
+      {
+       "on": 9,
+       "dur": 1,
+       "midi": 65,
+       "name": "F4"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "line_shapes": [
+  {
+   "section": "Refrain 1",
+   "line": 1,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     4,
+     5,
+     5,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "gardener",
+    "peak_syllable": "gar-",
+    "peak_degree": 5
+   },
+   "note": "the title cell"
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     0,
+     -4,
+     -4,
+     -2,
+     -5,
+     -1,
+     -1
+    ],
+    "shape": "fall",
+    "peak_word": "Mary",
+    "peak_syllable": "Ma-",
+    "peak_degree": 0
+   },
+   "note": "MA-ry held high, then 'and I said, rab-BO-ni' rising to E5"
+  },
+  {
+   "section": "Verse 4",
+   "line": 1,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     2,
+     1,
+     0,
+     -1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "shape": "arch",
+    "peak_word": "walked",
+    "peak_syllable": "walked",
+    "peak_degree": 3
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 2,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     3,
+     5,
+     4,
+     3
+    ],
+    "shape": "climb",
+    "peak_word": "made",
+    "peak_syllable": "made",
+    "peak_degree": 5
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 3,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     2,
+     0,
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "shape": "arch",
+    "peak_word": "called",
+    "peak_syllable": "called",
+    "peak_degree": 4
+   }
+  },
+  {
+   "section": "Verse 4",
+   "line": 4,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     1,
+     2,
+     2,
+     1,
+     0,
+     -1
+    ],
+    "shape": "fall",
+    "peak_word": "answered",
+    "peak_syllable": "an-",
+    "peak_degree": 2
+   }
+  },
+  {
+   "section": "Refrain 3",
+   "line": 3,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     3,
+     4,
+     5,
+     7,
+     6,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "earth",
+    "peak_syllable": "earth",
+    "peak_degree": 7
+   },
+   "note": "climbs by step to the summit on 'earth'"
+  },
+  {
+   "section": "Refrain 3",
+   "line": 5,
+   "contour": {
+    "degrees_from_first": [
+     0,
+     2,
+     1,
+     2,
+     4,
+     5,
+     5,
+     5,
+     2,
+     4,
+     5
+    ],
+    "shape": "climb",
+    "peak_word": "gardener",
+    "peak_syllable": "gar-",
+    "peak_degree": 5
+   },
+   "note": "the cell, a bar's silence, then 'and he WAS' home on D5"
+  }
+ ],
+ "stress": [
+  {
+   "word": "Rabboni",
+   "pattern": [
+    0,
+    1,
+    0
+   ],
+   "why": "rab-BO-ni: the lexicon gives the first syllable"
+  }
+ ],
+ "aimed": [
+  {
+   "section": "Refrain 1",
+   "line": 2,
+   "word": "dawn",
+   "lands": {
+    "midi": 69,
+    "name": "A4"
+   },
+   "over": "F",
+   "where": "the line's second downbeat",
+   "meaning": "the fifth: light coming",
+   "also": "Refrain 2"
+  },
+  {
+   "section": "Refrain 1",
+   "line": 4,
+   "word": "gone",
+   "lands": {
+    "midi": 69,
+    "name": "A4"
+   },
+   "over": "A",
+   "meaning": "a half cadence: she does not know where he is",
+   "also": "Refrain 2"
+  },
+  {
+   "section": "The Name",
+   "line": 3,
+   "word": "name",
+   "lands": {
+    "midi": 69,
+    "name": "A4"
+   },
+   "over": "N.C.",
+   "meaning": "the band silent"
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "word": "Mary",
+   "lands": {
+    "midi": 78,
+    "name": "F#5"
+   },
+   "over": "D",
+   "meaning": "the song's first F-sharp, as D major arrives"
+  },
+  {
+   "section": "The Name",
+   "line": 4,
+   "word": "Rabboni",
+   "lands": {
+    "midi": 76,
+    "name": "E5"
+   },
+   "over": "A"
+  },
+  {
+   "section": "Verse 4",
+   "line": 4,
+   "word": "name",
+   "lands": {
+    "midi": 73,
+    "name": "C#5"
+   },
+   "over": "A"
+  },
+  {
+   "section": "Refrain 3",
+   "line": 4,
+   "word": "own",
+   "lands": {
+    "midi": 73,
+    "name": "C#5"
+   },
+   "over": "A"
+  },
+  {
+   "section": "Refrain 3",
+   "line": 5,
+   "word": "was",
+   "lands": {
+    "midi": 74,
+    "name": "D5"
+   },
+   "over": "D",
+   "meaning": "closed: home"
+  }
+ ],
+ "designed_lines": {
+  "note": "Form (a), the maintainer 29 Nov 11:50: the engine does not read these notes (nor title_cell.notes); they stay as the record of what song 32 sang. The engine reaches the cell's shape, the aims, the summit and the turn by its own search.",
+  "lines": [
+   {
+    "section": "Refrain 1",
+    "line": 1,
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 65,
+      "name": "F4"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 72,
+      "name": "C5"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     }
+    ]
+   },
+   {
+    "section": "The Name",
+    "line": 4,
+    "words": "Mary. And I said, Rabboni.",
+    "notes": [
+     {
+      "on": 0,
+      "dur": 4,
+      "midi": 78,
+      "name": "F#5"
+     },
+     {
+      "on": 4,
+      "dur": 1,
+      "midi": 78,
+      "name": "F#5"
+     },
+     {
+      "on": 13,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 14,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 15,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 17,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 18,
+      "dur": 2,
+      "midi": 76,
+      "name": "E5"
+     },
+     {
+      "on": 20,
+      "dur": 1,
+      "midi": 76,
+      "name": "E5"
+     }
+    ],
+    "shape": "MA-ry on F#5 held; a bar's silence; 'and I said, rab-BO-ni' to E5 over A"
+   },
+   {
+    "section": "Verse 4",
+    "line": 1,
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 0,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 1,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 9,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 10,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     }
+    ],
+    "shape": "God WALKED the first GAR-den in the EVE-ning: GAR on A4, EVE on D5"
+   },
+   {
+    "section": "Verse 4",
+    "line": 2,
+    "notes": [
+     {
+      "on": 0,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 1,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 6,
+      "dur": 2,
+      "midi": 76,
+      "name": "E5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 9,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     }
+    ],
+    "shape": "MADE on E5"
+   },
+   {
+    "section": "Verse 4",
+    "line": 3,
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 3,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 4,
+      "dur": 1,
+      "midi": 71,
+      "name": "B4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 76,
+      "name": "E5"
+     }
+    ],
+    "shape": "and CALLED on E5, syncopated"
+   },
+   {
+    "section": "Verse 4",
+    "line": 4,
+    "notes": [
+     {
+      "on": -2,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 76,
+      "name": "E5"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 78,
+      "name": "F#5"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 78,
+      "name": "F#5"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 76,
+      "name": "E5"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 6,
+      "dur": 4,
+      "midi": 73,
+      "name": "C#5"
+     }
+    ],
+    "shape": "and he AN-swered on F#5, NAME on C#5 over A"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 2,
+    "how": "refrain 1's line 2 in D major"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 3,
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 0,
+      "dur": 3,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 3,
+      "dur": 1,
+      "midi": 76,
+      "name": "E5"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 78,
+      "name": "F#5"
+     },
+     {
+      "on": 6,
+      "dur": 2,
+      "midi": 81,
+      "name": "A5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 79,
+      "name": "G5"
+     },
+     {
+      "on": 9,
+      "dur": 2,
+      "midi": 78,
+      "name": "F#5"
+     }
+    ],
+    "shape": "climbs to EARTH on A5"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 5,
+    "notes": [
+     {
+      "on": -1,
+      "dur": 1,
+      "midi": 66,
+      "name": "F#4"
+     },
+     {
+      "on": 0,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 2,
+      "dur": 1,
+      "midi": 67,
+      "name": "G4"
+     },
+     {
+      "on": 3,
+      "dur": 2,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 5,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 6,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 7,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 8,
+      "dur": 1,
+      "midi": 74,
+      "name": "D5"
+     },
+     {
+      "on": 16,
+      "dur": 1,
+      "midi": 69,
+      "name": "A4"
+     },
+     {
+      "on": 17,
+      "dur": 1,
+      "midi": 73,
+      "name": "C#5"
+     },
+     {
+      "on": 18,
+      "dur": 5,
+      "midi": 74,
+      "name": "D5"
+     }
+    ]
+   }
+  ]
+ },
+ "line_plans": {
+  "Verse 1-3": "line 1 the seed; lines 2-4 searched, low (the dark): centre 2.5 to 5 semitones over the section's low",
+  "Refrain 1": "line 1 the cell; lines 2-4 searched; line 2 open",
+  "The Name": "lines 1-3 searched, centre 68 to 70; line 4 designed",
+  "Refrain 3": "lines 1, 2, 3, 5 designed; line 4 searched, to C#5 over A"
+ },
+ "players": [
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Refrain 1",
+      "Verse 2",
+      "Refrain 2",
+      "Interlude",
+      "Verse 3",
+      "The Name",
+      "Verse 4",
+      "Refrain 3"
+     ],
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth",
+       "tenth",
+       "octave",
+       "tenth",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       36,
+       47
+      ]
+     },
+     "note": "the walking figure in the left hand, rocking in eighths"
+    },
+    {
+     "job": "bare",
+     "sections": [
+      "Verse 1"
+     ],
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth"
+      ],
+      "step_len": 3,
+      "register": [
+       36,
+       47
+      ]
+     },
+     "note": "bare: the root and fifth in dotted quarters, the dark"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Intro"
+     ],
+     "bars": [
+      1,
+      3
+     ],
+     "options": {
+      "hand": "right",
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 62,
+      "n": 3
+     },
+     "note": "a right-hand chord in bars 1 and 3"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Refrain 1",
+      "Refrain 2",
+      "The Name"
+     ],
+     "options": {
+      "hand": "right",
+      "beats": [
+       0
+      ],
+      "hold": true,
+      "low": 62,
+      "n": 3
+     },
+     "note": "a chord on each bar's first beat, held"
+    },
+    {
+     "job": "held_chord",
+     "at": {
+      "section": "The Name",
+      "line": 4,
+      "word": "Mary"
+     },
+     "until": "section end",
+     "options": {
+      "left": [
+       "root",
+       "fifth",
+       "tenth"
+      ],
+      "right_low": 62,
+      "n": 3
+     },
+     "note": "one D major chord a bar, held, no figure"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 4",
+      "Refrain 3"
+     ],
+     "options": {
+      "hand": "right",
+      "beats": [
+       0,
+       3
+      ],
+      "hold": false,
+      "low": 66,
+      "n": 3,
+      "last_line_n": 2
+     },
+     "note": "full: a chord on both beats, higher"
+    },
+    {
+     "job": "silent",
+     "at": {
+      "section": "Refrain 3",
+      "line": 5,
+      "bar_of_line": 3
+     },
+     "bars": 1
+    },
+    {
+     "job": "bare",
+     "sections": [
+      "Coda"
+     ],
+     "bars": [
+      1,
+      2
+     ],
+     "options": {
+      "hand": "left",
+      "steps": [
+       "root",
+       "fifth"
+      ],
+      "together": true,
+      "step_len": 6,
+      "register": [
+       36,
+       47
+      ]
+     }
+    },
+    {
+     "job": "state_cell",
+     "sections": [
+      "Coda"
+     ],
+     "options": {
+      "hand": "right",
+      "source": {
+       "section": "Refrain 3",
+       "line": 1
+      },
+      "displace": 0
+     },
+     "note": "the title cell in D major (refrain 3's line 1, the voice's own notes)"
+    },
+    {
+     "job": "held_chord",
+     "sections": [
+      "Coda"
+     ],
+     "bars": [
+      3
+     ],
+     "options": {
+      "left": [
+       "root",
+       "fifth"
+      ],
+      "right_low": 62,
+      "n": 3
+     }
+    },
+    {
+     "job": "held_chord",
+     "sections": [
+      "Coda"
+     ],
+     "bars": [
+      4
+     ],
+     "options": {
+      "left": [
+       "root",
+       "fifth"
+      ],
+      "right": [
+       62,
+       64,
+       66,
+       69
+      ],
+      "ring": true
+     },
+     "note": "the open D chord with an added E, A4 on top, let ring"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Refrain 2",
+      "Verse 3",
+      "The Name",
+      "Verse 4",
+      "Refrain 3"
+     ],
+     "options": {
+      "register": [
+       36,
+       52
+      ],
+      "prefer_upper": true
+     },
+     "note": "the root a bar, held (from verse 4 a held bass line)"
+    },
+    {
+     "job": "answer",
+     "sections": [
+      "Verse 2",
+      "Verse 3"
+     ],
+     "options": {
+      "n": 3,
+      "displace": -12,
+      "start": "last_onset+1",
+      "step_len": 1,
+      "end": "line_start+2bars"
+     },
+     "note": "each line's last three notes an octave below, in eighths, after the singer lands, ending by the next line's downbeat"
+    },
+    {
+     "job": "sing",
+     "sections": [
+      "Interlude"
+     ],
+     "options": {
+      "source": {
+       "section": "Refrain 1",
+       "lines": [
+        1,
+        2
+       ]
+      },
+      "displace": -12,
+      "changes": [
+       {
+        "word": "dawn",
+        "to": "leading_tone",
+        "hold_to": "section_end"
+       }
+      ]
+     },
+     "note": "the refrain's first two lines an octave below the voice, one note changed: DAWN's A3 rises to C#4 over A, the leading tone"
+    },
+    {
+     "job": "silent",
+     "at": {
+      "section": "Refrain 3",
+      "line": 5,
+      "bar_of_line": 3
+     },
+     "bars": 1
+    }
+   ]
+  },
+  {
+   "name": "strings",
+   "jobs": [
+    {
+     "job": "pad",
+     "sections": [
+      "Refrain 1",
+      "Refrain 2",
+      "Verse 4",
+      "Refrain 3"
+     ],
+     "options": {
+      "low": 57,
+      "n": 3,
+      "add_top_in": {
+       "Refrain 3": 74
+      },
+      "last_line_softer": 18
+     },
+     "note": "a soft pad; a high note added in refrain 3"
+    },
+    {
+     "job": "swell",
+     "sections": [
+      "Interlude"
+     ],
+     "bars": [
+      3,
+      4
+     ],
+     "options": {
+      "low": 57,
+      "n": 3,
+      "step": 8
+     },
+     "note": "swell into verse 3"
+    },
+    {
+     "job": "build",
+     "sections": [
+      "The Name"
+     ],
+     "lines": [
+      1,
+      2
+     ],
+     "options": {
+      "low": 57,
+      "n": 3,
+      "step": 2
+     },
+     "note": "build through the first two lines"
+    },
+    {
+     "job": "pad",
+     "at": {
+      "section": "The Name",
+      "line": 4,
+      "word": "Mary"
+     },
+     "until": "section end",
+     "options": {
+      "low": 57,
+      "n": 3,
+      "add_top": 69
+     },
+     "note": "the pad with a high A added"
+    },
+    {
+     "job": "hold",
+     "at": {
+      "section": "Refrain 3",
+      "line": 5,
+      "bar_of_line": 3
+     },
+     "bars": 1,
+     "options": {
+      "chord": true,
+      "low": 57,
+      "n": 3
+     },
+     "note": "the strings alone, holding the A chord"
+    }
+   ]
+  }
+ ],
+ "aim": {
+  "song": "bittersweet to joyful",
+  "by_section": {
+   "Verse 1": "sad",
+   "Verse 2": "sad",
+   "Verse 3": "sad",
+   "The Name": "tender, then joyful from 'Mary'",
+   "Verse 4": "joyful",
+   "Refrain 3": "joyful"
+  },
+  "words": "minor while she weeps; the name is the sunrise"
+ },
+ "checks_song_32_passed": [
+  "A5 once, on 'earth'",
+  "no F-sharp before 'Mary'",
+  "the band silent in the bar of 'said my name'",
+  "the strings alone in refrain 3 line 5's third bar",
+  "the cello's interlude: DAWN raised to C#4 over A",
+  "the coda's pickup clears the voice"
+ ],
+ "departures": {
+  "status": "proposed by the songwriting session, 29 Nov; the type and the architecture are the writer's to confirm (song 32 is closed as a test of capability; this is the worked case for 749.303)",
+  "type": {
+   "primary": "Lament",
+   "secondary": "Testimony / Gospel",
+   "architecture": "transfer",
+   "transition": {
+    "section": "The Name",
+    "line": 4,
+    "word": "Mary"
+   },
+   "proposed": true,
+   "why": "the intake's arc is minor while she weeps and major from 'Mary': 19.9 s5's transfer architecture, where the budget does not split but transfers at the turn. Before it, non-resolution that accumulates (Lament); after it, the journey that began hesitant arrives certain (Testimony's arc, 19.7's displaced-then-downbeat).",
+   "alternative": "Narrative alone (8 total, 4 a moment, no discount), the register the writer chose and the type the maintainer's counter assumed. Priced that way the same entries sum to 14 against 8: the reading below is the one under which the paper's budgets hold."
+  },
+  "budget": {
+   "before": {
+    "type": "Lament",
+    "total": 6,
+    "per_moment": 2,
+    "schema_discount": "1 DU off Aeolian moves (i, bVII, bVI, V): 19.10"
+   },
+   "after": {
+    "type": "Testimony / Gospel",
+    "total": 7,
+    "per_moment": 3,
+    "schema_discount": "1 DU off arrangement for the ascending dynamic arch: 19.10"
+   },
+   "transition": "19.9 s5: the transition moment typically carries the song's highest spend and is budgeted as a 2 to 3 DU event before the reset",
+   "source": "Window 19.9 s3 and s5; Window 19.10"
+  },
+  "familiar": {
+   "profile": "fix 80 corpus profile",
+   "class": "Types N and L read against the ballad band (0.4)",
+   "bands": "middle half on every feature not chosen"
+  },
+  "chosen": [
+   {
+    "id": "D1",
+    "dimension": "melodic",
+    "what": "the title cell crosses the break to D5 on every refrain statement",
+    "at": {
+     "section": "Refrain 1",
+     "line": 1
+    },
+    "also": [
+     "Refrain 2 line 1",
+     "Refrain 3 line 1"
+    ],
+    "price": 2,
+    "row": "19.9 s2 melodic 2: passaggio crossing at the hook (19.6 s3: the passaggio for most female voices is A4 to B4; the concert soprano row (11.2, sixth amendment, fixes 14 and 63: C4 to A5, B-flat 5 once) states no break of its own, so 19.6's is the only one the paper gives (provisional until research vector H4 reports the paper's latest word))",
+    "discount": 0,
+    "entries": [
+     "title_cell",
+     "form[Refrain *].range"
+    ],
+    "why": "the title is sung at the refrain's top (fix 94); the voice reaches as she asks where he is"
+   },
+   {
+    "id": "D2",
+    "dimension": "arrangement",
+    "what": "the band stops for one bar; she sings 'said my name' alone",
+    "at": {
+     "section": "The Name",
+     "line": 3,
+     "bar_of_line": 2
+    },
+    "price": 2,
+    "row": "19.8: breaking the type's dynamic arc at a structural moment, 1 to 2 (a full stop)",
+    "discount": 0,
+    "entries": [
+     "silences[0]",
+     "aimed[2]"
+    ],
+    "why": "the world stops before it changes: the name heard over nothing"
+   },
+   {
+    "id": "D3",
+    "dimension": "harmonic",
+    "what": "D minor turns to D major on 'Mary'",
+    "at": {
+     "section": "The Name",
+     "line": 4,
+     "word": "Mary"
+    },
+    "price": 2,
+    "row": "19.9 s2 harmonic 2: parallel-minor lift (19.5: 2 DU)",
+    "discount": 0,
+    "entries": [
+     "key.turns[0]"
+    ],
+    "why": "the name is the sunrise; the schema discount ends here because Lament's schema is non-resolution (19.10: the boundary)"
+   },
+   {
+    "id": "D4",
+    "dimension": "melodic",
+    "what": "'Mary' lands on F-sharp 5, the song's first F-sharp",
+    "at": {
+     "section": "The Name",
+     "line": 4,
+     "word": "Mary"
+    },
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio (19.6 s3: the passaggio for most female voices is A4 to B4; the concert soprano row (11.2, sixth amendment, fixes 14 and 63: C4 to A5, B-flat 5 once) states no break of its own, so 19.6's is the only one the paper gives (provisional until research vector H4 reports the paper's latest word))",
+    "discount": 0,
+    "entries": [
+     "aimed[3]"
+    ],
+    "why": "she knows him: the voice opens as the key does",
+    "provisional": "provisional: the paper prices a peak at or just above the break at 2 (19.6 s3, l.1283) and gives no figure for 'well above'; 3 here is the songwriting session's reading, not the paper's (research vector 57, H4; the maintainer 16:28)"
+   },
+   {
+    "id": "D5",
+    "dimension": "arrangement",
+    "what": "voice, piano and cello stop for a bar after 'gardener'; the strings alone hold A; then 'and he WAS'",
+    "at": {
+     "section": "Refrain 3",
+     "line": 5,
+     "bar_of_line": 3
+    },
+    "price": 2,
+    "row": "19.8: breaking the arc at a structural moment, 1 to 2",
+    "discount": 0,
+    "entries": [
+     "silences[2]",
+     "dynamics (Refrain 3 line 5 change)"
+    ],
+    "why": "the turn of meaning: the gardener was right, said after a held breath"
+   },
+   {
+    "id": "D6",
+    "dimension": "melodic",
+    "what": "the summit, A5 on 'earth', once",
+    "at": {
+     "section": "Refrain 3",
+     "line": 3,
+     "word": "earth"
+    },
+    "price": 3,
+    "row": "19.9 s2 melodic 3: a peak well above the passaggio",
+    "discount": 0,
+    "entries": [
+     "summit"
+    ],
+    "why": "his hands in the earth again: the gardener, the one top note",
+    "provisional": "provisional: the paper prices a peak at or just above the break at 2 (19.6 s3, l.1283) and gives no figure for 'well above'; 3 here is the songwriting session's reading, not the paper's (research vector 57, H4; the maintainer 16:28)"
+   }
+  ],
+  "not_priced": [
+   {
+    "entry": "silences[1]: the voice rests a bar after 'Mary' while the band holds D major",
+    "why": "no row of 19.5 to 19.8 prices a sung rest inside a line with the band sounding; listed so the counter does not price it by guess"
+   },
+   {
+    "entry": "the refrains' chords (Dm Bb Gm F Bb C Gm A)",
+    "why": "Aeolian schema moves: 0 after Lament's discount (19.10)"
+   },
+   {
+    "entry": "aimed A4 on 'dawn' and 'gone', C-sharp 5 on 'name' (Verse 4)",
+    "why": "19.9 s2 prices the degree of the HOOK note only; these are not the hook"
+   },
+   {
+    "entry": "tempo: broadening at Refrain 3, slower coda",
+    "why": "the rubato budget (9.7), not Departure Units"
+   }
+  ],
+  "profile_departures": [],
+  "grid_breaks": [],
+  "plant": {
+   "kind": "motif",
+   "seed": "title_cell.seeds (each verse's first line opens on the cell and turns away)",
+   "pays": {
+    "section": "Refrain 3",
+    "line": 1
+   },
+   "row": "11.21"
+  },
+  "hook_moment": {
+   "at": {
+    "section": "The Name",
+    "line": 4,
+    "word": "Mary"
+   },
+   "target": "the song's highest spend",
+   "row": "19.9 s5 (transfer: the transition carries the highest spend) and s4's practical test",
+   "title_hook": {
+    "section": "Refrain 1",
+    "line": 1,
+    "spend": 2
+   }
+  },
+  "spent": {
+   "by_draft": {
+    "before": {
+     "total": 4,
+     "of": 6,
+     "most_at_one_moment": 2
+    },
+    "transition": 5,
+    "after": {
+     "total": 5,
+     "of": 7,
+     "most_at_one_moment": 3
+    }
+   },
+   "note": "D1 is counted once before and once after the transition (its Refrain 3 statement). The engine writes this block from the build."
+  },
+  "flags": [
+   "'Mary' spends 5 (D3 harmonic 2 + D4 melodic 3) where 19.9 s5 budgets the transition at 2 to 3 and the Tradeoff Rule asks 0 to 1 beside a 2: by the paper's count it is over. It is the song's one designed excess, isolated in time by D2 before it and the voice's rest after it. The writer's choice: keep it as the one deliberate excess, or land 'Mary' on D5 or E5 (a crossing, 2: the moment then spends 4)",
+   "D1 and D4 and D6 turn on where the break is put for a trained soprano: provisional until H4",
+   "whether a restated departure (the title cell's crossing in three refrains) counts against the total once or at each statement is not stated in 19.9; counted here once per side of the transition"
+  ]
+ },
+ "edition_note": "V4 (29 Nov): this copy differs from songs/p32/design.json only in the words at MARY, to match V4's parts (build_v4.py)"
+}

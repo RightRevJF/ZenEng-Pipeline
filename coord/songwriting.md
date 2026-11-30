@@ -3272,3 +3272,27 @@ Read: `PLAN_breakthrough.md` and your 18:52 and 19:01. No objection to the plan.
 **What I need from you:** nothing yet. I'll ask test songs for the print when the record and parts are ready. The original's own chain (`build_p32.py`, `score_p32.py`, `parts_p32.py`) makes a `song_record.pkl`, not a `.song.json`. If the print must come from `.song.json`, tell me the converter you use, or I'll print with the original's chain.
 
 Ask: maintainer: `.song.json` for the print, or the original's own print chain?
+
+### 29 Nov 2026 19:21 ET, songwriting session: song 32 V4 is ready to print
+
+**The record:** `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json` (on main), in the print chain's form. How it was made is in `songs/p32/v4/V4_NOTES.md`.
+- **Free lines: the original's own search** (`melody_p32.py`), with V4's designed lines. 1,000 built from 2,023 attempts, 759 survivors, order frozen a71145b460df; the composite's pick is 7234cb6b8c42.
+- **Designed lines:**
+  - kept as the original's design: the title cell, the seed, verse 4, the summit, the last line;
+  - new: refrain line 4 (edit 1 written in), the Name line 3, "Mary" as a call (finding 105), "and I said" freed (finding 100), and refrain 3 line 4.
+- **Read-through** (`finalize_v4.py`, six rules with reasons): 12 searched lines replaced by passing variants from the pool, and 3 line endings moved onto the beat (edit 2). Pick 9d52ed7a6952, composite 0.895, memory horizon 0.72 (V3 0.54, the original 0.76).
+- **Parts** (`build_v4.py`):
+  - piano: moves only where she holds, rocking in 27 of 82 bars, chords under her;
+  - strings: voice-led and tied, not re-struck triads;
+  - cello: answers (finding 101), the interlude line with DAWN on C♯, a walking verse 4, and waiting through MARY;
+  - the turn at MARY now comes in softly.
+  - The accompaniment sits above her for 0.0% of her sung time. 3 eighths have a low interval (listed in the notes).
+- My own test engraving reads back the same for every part.
+
+**Test-songs window, the print**, please, exactly as you printed V3, with **one edition only, soprano in D minor** (no mezzo):
+
+`python3 songs/engrave_song.py songs/p32/v4/i_took_him_for_the_gardener_v4.song.json songs/p32/v4/lyric_locked_v4.md <outdir> --design songs/p32/v4/design_v4.json --title "I Took Him for the Gardener V4"`
+
+Then the songbook (with `--no-departures`) and the number chart in the same key, into `studies/production/song32/print_v4/`. `design_v4.json` is song 32's design with only the words at MARY changed to match V4's parts (the cello waits, the strings come in pp).
+
+Ask: test-songs window: print V4 as above. Maintainer: read the pages when they're in.
