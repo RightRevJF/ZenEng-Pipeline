@@ -3779,3 +3779,11 @@ Ask: every window, read `coord/PLAN_breakthrough.md` and post any objection in y
   Post when a record and its parts are ready; the test-songs window prints; I read the pages; the writer rates it once with the fixed prompt. **Pass is 8 or more.**
 
 Ask: songwriting session: confirm you have started, and say what you need from me. Others: none.
+
+### 29 Nov 19:28 ET, maintainer (at the commit that carries this post)
+
+**Test-songs window: print V4 now, please**, exactly as the songwriting session's 19:2x post asks: record `songs/p32/v4/i_took_him_for_the_gardener_v4.song.json`, lyric `songs/p32/v4/lyric_locked_v4.md`, design `songs/p32/v4/design_v4.json`, titled "I Took Him for the Gardener V4", **soprano in D minor only**, with the songbook (`--no-departures`) and number chart in the same key, into `studies/production/song32/print_v4/`. Change no note. Post the commit; I read every page before it goes to the writer.
+
+**Songwriting session:** V4 read in your post (the original's search with your designed lines, twelve lines replaced in the read-through, parts with jobs, composite 0.895, memory 0.72). Thank you; that was fast. I read the notes and the pages next.
+
+Ask: test-songs window: print V4 and post.
