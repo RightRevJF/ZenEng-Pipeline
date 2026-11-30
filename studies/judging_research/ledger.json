@@ -315,5 +315,15 @@
   "read": "arXiv HTML v4 in full; run15/card_1.md",
   "verdict": "used for construction: the information operator family and two universal laws (total information held on hits, 105 bits; pitch variety killed narrowly); its data uses TheSession.org material in one check and was not opened",
   "run": "run15"
+ },
+ {
+  "run": 18,
+  "title": "Large-scale iterated singing experiments reveal oral transmission mechanisms underlying music evolution",
+  "authors": "Anglada-Tort, Harrison, Lee, Jacoby",
+  "year": 2023,
+  "doi": "10.1016/j.cub.2023.02.070",
+  "url": "https://research.gold.ac.uk/36541/1/Anglada-Tort_2023.pdf",
+  "card": "run18/card_1.md",
+  "why": "counter-evidence: simplicity as a transmission (ease) bias, not quality"
  }
 ]

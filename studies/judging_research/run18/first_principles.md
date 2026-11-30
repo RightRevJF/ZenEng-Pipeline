@@ -62,3 +62,5 @@ Pitch information carries most of pick 2 (−0.048 alone); shuttling less (+0.02
    - Fewer near misses (0.167 against 0.259) and LOCK (+0.12 against −0.02).
    - Self-restoring pitch (79% against 62%) and the 1/f slope (0.94 against 0.46), run 17.
    - Straight-eighth bars (4.6% against 0.1%).
+
+*Orchestrator's note (after this file was written):* experiment 5B was run this pass (experiments/shuttle18, rule committed first in 76673488, run after the outcome results, a reading). Within artist, corr(inf_Hpc, gr_recip) −0.26 and the R² of shuttling on pitch information, repeated notes and turns 0.13: held. Shuttling has room of its own; a test holding it beside pitch information costs about 7% in SE. Experiment 5A is left for run 19's chair to freeze.

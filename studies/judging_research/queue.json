@@ -997,11 +997,19 @@
   "reason": "run 18 paper pass: counter-evidence for the Skeptic"
  },
  {
-  "title": "Counter-evidence: why simpler-pitched songs might be taken up more without being better (ease of singing, arranging, or covering); or a derivation of the pitch-information/speed trade",
+  "title": "A derivation or operator for shuttling (going back over the same pair of notes): why a-b-a figures might help a tune be taken up (e.g., call-and-response, neighbour-note figures in oral traditions), or counter-evidence",
   "authors": "",
   "year": null,
   "id": "",
-  "from_": "run17",
-  "reason": "run 18 paper pass: the Skeptic's counter-evidence (runs 16 and 17 both name it)"
+  "from_": "run18",
+  "reason": "run 21 paper pass: pick 2 has two confirmations; its shuttling half has no account yet"
+ },
+ {
+  "title": "Jacoby & McDermott 2017, integer ratio priors on rhythm (iterated reproduction)",
+  "authors": "Jacoby, McDermott",
+  "year": 2017,
+  "id": "10.1016/j.cub.2016.12.031",
+  "from_": "run18",
+  "reason": "the card's rhythm gap: the paper held rhythm fixed; still on paywalled.md"
  }
 ]

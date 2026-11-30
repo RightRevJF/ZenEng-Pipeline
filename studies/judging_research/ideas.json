@@ -1702,8 +1702,8 @@
    "idea": "search17 picks: unison - vl_dist; inf_Hpc - gr_recip; n_phrases - inf_Hpc",
    "stance": "search",
    "proposed": "run17",
-   "status": "estimates, all on the predicted side (+0.020, -0.027, +0.017)",
-   "status_set_by": "run17"
+   "status": "estimates, all on the predicted side (+0.020, -0.027, +0.017); run 18: pick 2 confirmed again on the run 18 third (-0.043, p .0013, estimate)",
+   "status_set_by": "run18"
   },
   {
    "id": "R17-11",
@@ -1712,6 +1712,134 @@
    "proposed": "run17",
    "status": "estimates (-0.008 against -0.013; -0.012 against -0.010)",
    "status_set_by": "run17"
+  },
+  {
+   "id": "R18-1",
+   "idea": "Near misses nm_near / nm_near4 (Geometer): figures returning with one note nudged",
+   "stance": "operator",
+   "proposed": "run18",
+   "status": "grammar; engine gap (real 0.167, engine 0.259, AUC 0.31); estimate -0.0055 against -0.010",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-2",
+   "idea": "tp_h0, spread of 3-note states (H0 persistence) (Geometer)",
+   "stance": "operator",
+   "proposed": "run18",
+   "status": "held back: range against repeats (R2 0.57)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-3",
+   "idea": "go_xform, dihedral orbits of figures (Geometer)",
+   "stance": "operator",
+   "proposed": "run18",
+   "status": "held back: shuttling, stability 0.12",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-4",
+   "idea": "E, by-ear reproduction (Listener)",
+   "stance": "law",
+   "proposed": "run18",
+   "status": "notes reading only: hits 0.681, engine 0.783; repetition plus length (R2 0.62)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-5",
+   "idea": "Law 2, the amateur octave (Listener)",
+   "stance": "law",
+   "proposed": "run18",
+   "status": "numeric half killed on the notes (song median 15); uptake estimate -0.013 against -0.03 (would be killed)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-6",
+   "idea": "Law 3, leaps land on long notes (Listener)",
+   "stance": "law",
+   "proposed": "run18",
+   "status": "killed on the notes (median D 0.06 against 0.4 +- 0.2)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-7",
+   "idea": "Breath ceiling, no run over 8 s (Listener)",
+   "stance": "law",
+   "proposed": "run18",
+   "status": "killed while checking (median run 11.1 s)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-8",
+   "idea": "ROOM R1: slips that add no new transition (Inventor)",
+   "stance": "peak",
+   "proposed": "run18",
+   "status": "counted room18: unsettled (+0.0097 against +0.020); notes side held (-7.8 points)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-9",
+   "idea": "R2 least travel (Inventor)",
+   "stance": "peak",
+   "proposed": "run18",
+   "status": "withdrawn for EaseL3",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-10",
+   "idea": "LOCK = BIG - RBIG: pitch order locked, rhythm free (Inventor)",
+   "stance": "peak",
+   "proposed": "run18",
+   "status": "notes side held (+13.8 points); uptake estimate -0.007 against +0.010 (would be killed)",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-11",
+   "idea": "EaseL3, the paper's ease of reproduction with unisons out (Skeptic, from card_1)",
+   "stance": "paper",
+   "proposed": "run18",
+   "status": "counted ease18: killed (-0.006 against +0.030); the lead did not shrink with it held",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-12",
+   "idea": "T1 hits against the oral-transmission attractors (card_1)",
+   "stance": "paper",
+   "proposed": "run18",
+   "status": "held: mean |i| 2.64, over-7 5.7%, mode 2, descending 2s 1.17x",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-13",
+   "idea": "T3 re-singing simulation (card_1)",
+   "stance": "paper",
+   "proposed": "run18",
+   "status": "deferred: parameters not from the paper",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-14",
+   "idea": "search18 picks: unison - rp_end_long; rhythm_rep2 - rp_end_long; unison - dur_entropy",
+   "stance": "search",
+   "proposed": "run18",
+   "status": "failed on the run 18 third (-0.009, -0.025, +0.004 against +0.02); discovery excess 54 at p < .001 belonged to the split",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-15",
+   "idea": "Pick 2 (inf_Hpc - gr_recip) second confirmation",
+   "stance": "search",
+   "proposed": "run18",
+   "status": "-0.043 (p .0013) on the run 18 third, estimate by the floor; shuttle18: shuttling R2 0.13 on pitch information, repeats and turns",
+   "status_set_by": "run18"
+  },
+  {
+   "id": "R18-16",
+   "idea": "Engine gap: hits step down by a tone more than up (1.17), the engine does not (0.98)",
+   "stance": "gap list",
+   "proposed": "run18",
+   "status": "new gap reading (universals18); proposed as a reading R18-k",
+   "status_set_by": "run18"
   }
  ]
 }
