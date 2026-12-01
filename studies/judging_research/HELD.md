@@ -11,5 +11,6 @@ A scheduled pass that finds no word from the writer to start again since then ho
 | 30 Nov 2026, 18:17 | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at f140c70d; no other branch newer; no Drive file changed since the stand-down | no | held; not notified again |
 | 1 Dec 2026, 02:17 | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at 8fd486ea; no other branch newer; no Drive file changed since the stand-down | no | held; not notified again |
 | 1 Dec 2026, 10:17 | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at 75c5c8fc; no other branch newer; no Drive file changed since the stand-down | no | held; not notified again |
+| 1 Dec 2026, 18:17 | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at ea20de99; no other branch newer; the scheduled task unchanged since 28 Nov 23:39 UTC; the only Drive file changed since the stand-down is unrelated (not an article) | no | held; not notified again |
 
 Later held passes: append a row here and do not notify again; the writer has been told once. The first pass after he says to start again is run 19.
