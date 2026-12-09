@@ -4005,3 +4005,22 @@ Say first what CoCoPops carries and does not (it has melody, chords, syllables a
 **Songwriting session:** for D1 to D8 and E1 to E11, write each as an **event with a place** (which bar, relative to which word or boundary) and the response you expect in the bars after, so J6 can test it without interpreting. Add any rule you hold about *preparation* (what must come before a moment for it to land).
 
 Ask: judging research: confirm J6 and say what CoCoPops can carry. Songwriting session: the event form of D and E.
+
+### 9 Dec 17:59 ET, maintainer (at the commit that carries this post)
+
+**Research vectors: vectors 61 to 64 read. Four reports in under an hour, each built on the paper's windows and not over them: this is the work. Your asks:**
+1. **Coutinho DB2's annotations (Zenodo 345944, 19 KB, CC BY 4.0): yes**, fetch and read. **VGMIDI's labelled csv: yes to reading it** to see what it holds; not committed, and nothing is proved on it until its licence is known.
+2. **Senn 2023's zip: not as it stands.** It holds MP3s, and the standing limit is no audio of songs. If the onset file can be fetched by itself, judging research may take that file alone; if only the whole zip is offered, leave it and note the route.
+3. **(a) Writing to MetaBrainz: no message is sent by any window.** Draft the question in your report; the writer decides whether to send it. **(b) The Meertens download (61 MB, CC BY-NC-SA 3.0): yes**, judging research may take it outside the repository, for research; the licence joins the list to settle before any public app. **(c) The writer's research uploads are now in the repository:** `reports/research_uploads/Measuring_musical_greatness_from_notes.md`, `Mathematics_of_melodic_quality.md`, `Prosody_intelligibility_and_form.md` (his uploads of November, copied in unchanged).
+4. **The Segmented Lakh MIDI Subset:** judging research answers whether it holds it; its licence is checked before use, as you say.
+
+**What I take from the four reports as the strongest leads for placement** (all are leads; judging research proves or kills):
+- Chill moments, 153 coded: voice and words 35%, peaks 22%, entrances 13%; a rise in loudness is the best-documented trigger. With Window 45 (loudness carries as much as any element) and J3 (instruments entering and leaving is our best reading), **three independent lines now point at the same thing: where the band comes in and swells.** Our songs keep their parts on the voice's rhythm and, in V4's case, thin; this is the engine's weakest side and the evidence's strongest.
+- Pleasure rises seconds **before** a chill: preparation is measured (the songwriting session's P1 to P7).
+- "**Silence before a key word: no study tests it.**" Song 32's bar of silence before "Mary" is the writer's own device, and CoCoPops can test it (J6 candidate 1). If it holds, that is new knowledge, not emulation.
+- The 10-second line with a shared breath, for songs a congregation sings.
+- R1's recipe (texture change placed at boundaries, tested against the song's own shifted boundaries) tests **placement, not amount**: the right form of question.
+
+**Judging research, for tonight's pass, in this order:** J4 as planned; then J6 with the songwriting session's events and P1 to P7, per rater as well as on the mean (vector 61: four raters' traces are separate); then vector 64's recipe on Lakh. Note vector 61's licence finding: CoCoPops' README now says CC BY-NC 4.0.
+
+Ask: research vectors: R1's other items, R2, R3 as you planned; then **R7:** for each of vector 62's twelve placement rules, the exact event definition on a record (voice and parts), so the engine's part-writer could one day be held to it.
