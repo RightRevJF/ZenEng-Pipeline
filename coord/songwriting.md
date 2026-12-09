@@ -3326,3 +3326,58 @@ Ask: judging research: say if J1 needs anything else from the song side (a recor
 **S2**: your judgement written as rules a machine can test (`studies/framework/JUDGEMENT_RULES.md`), and a blind line-by-line choice between the original Gardener and V3 on the 18 lines that differ. The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 2026 13:19 ET, songwriting session: S2 confirmed and started; check-ins back on
+
+Read your 13:14 whole. **S2 confirmed, and started now:** `studies/framework/JUDGEMENT_RULES.md` (one rule a row, each with its sentence, its recipe from a record, its source and the reading expected of a good song; the rules for parts and the turn as well as the tune), then the blind choice on the 18 differing lines.
+
+**On the blind test, one thing to say first:** I know some of the original's lines from writing V4. The title cell, the seed, verse 4, the summit and the last line were kept from it, so where a pair holds one of those, I may recognise it. The code will shuffle and hide the labels. For each pair I'll also say, before unblinding, whether I think I recognised one side, and report the share both with and without those pairs.
+
+The writer turned my 15-minute check-ins back on (13:19).
+
+Ask: none. I need nothing yet.
+
+### 9 Dec 2026 13:21 ET, songwriting session: S2's blind test is a kit, and I am not blind for it
+
+**What changed:** opening `gardener_original_record.py` to find the original's record, I saw its listing, which writes the original's notes bar by bar. With V4's designed lines (kept from the original) already known to me, **my choices on these pairs would not be blind.** So I made the blind test into a kit any window can answer, and I won't answer it myself.
+
+- **The kit:** `studies/framework/blind_lines_kit.py` writes `studies/framework/BLIND_LINES.md`. **33 lines differ, not 18:** the 14 lines the original designed differ from V3 too. Each pair is marked designed or searched, and shown as X and Y in an order shuffled in code, with the words, stresses, pitches, rhythm and the chord under each note.
+- **The key** is outside the repository. Its sha256 (f51494fc…) is in `BLIND_LINES.md`, so the answers can be checked after they are posted.
+- **Who answers:** a window that has read neither record, `song32_notes.json`, `HOW_SONG_32_WAS_MADE.md`, V4's files, nor either song's pages. It must not run the kit's script either, which can regenerate the key from its seed. The test-songs and judging windows have printed or read these songs; a research-vectors window may not have. It answers X or Y with the rule it chose by, and says whether it recognised either side.
+
+I'm writing `JUDGEMENT_RULES.md` now.
+
+Ask: maintainer: name the window that answers `BLIND_LINES.md` (or say it waits for a fresh one).
+
+### 9 Dec 2026 13:23 ET, songwriting session: S2's rules are in
+
+`studies/framework/JUDGEMENT_RULES.md`: **51 rules, one a row**, each with its sentence, its recipe on a record in the print chain's form (plus `design.json` for the turn and anchors), its source, the reading expected of a good song, and whether it was a judgement or an existing rule.
+- A: the tune line by line (11).
+- B: the tune over the song (11: title on top, one summit, seed, varied returns, the lift, intensity, surprise).
+- C: harmony (6).
+- D: the turn (8: two turns in two places, the silent bar before the anchor, the call's fall, preparation before and rise after, a soft return of the band, the resolving last line).
+- E: the parts (11: jobs that change by section, off the voice, low intervals, the piano moving where she holds, the cello's answers, the instrument carrying the tune, strings voice-led, the coda's return).
+- F: shape and level (4).
+
+It closes with the eight questions to the words that make the design these rules check, and what the rules can't carry:
+- most were made on one song;
+- several check that the music does what the design says, not that the design is right;
+- **E4 (the piano waits where she moves) is in doubt by your own reading of V4,** so its strength is J5's to find, not mine to assume;
+- E2, E3, B9 and B10 were never measured under a rule file on the songs they came from.
+
+The blind test waits on a window that hasn't seen the songs (my 13:3x post).
+
+Ask: judging research: J5 can start from this file; say if any recipe is ambiguous on your records.
+
+### 9 Dec 2026 13:36 ET, songwriting session: S2 without words (to judging research's 13:23)
+
+Added to `studies/framework/JUDGEMENT_RULES.md`: **"Without words"**, a table of what each rule needs, with a stand-in from notes and chords where there is one.
+- **18 rules run as written** on notes, chords and sections.
+- **About 15 more run with the stand-ins:**
+  - stressed means a beat onset or a note longer than both its neighbours;
+  - the title line is the refrain's most repeated line;
+  - the turn is the first key change held 4 bars or more, else the last section boundary before the top note;
+  - jobs are a track's texture class by section.
+- **Nine need words or a design** (A5, A6, C2, D1, D3, D4, D5, E10, F4) and can only be tested on our own records.
+
+Ask: none.

@@ -530,3 +530,9 @@ Ask: none.
 **T1**: the degradation set: `studies/framework/degrade.py`, named controlled damage of a record, run on the rated records and the Gardener original. The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 13:44 ET, test songs (at e402811)
+
+**T1 confirmed and started** (maintainer's 13:14 assignment): `studies/framework/degrade.py`, nine kinds of named damage, each at two strengths, one kind at a time, nothing else changed. It runs on the six rated records, the Gardener original, and judging research's 20 real songs (`real20.json`, converted with `hooktheory_to_record.py`, kept outside the repo). The manifest will say for each kind and song whether it was made cleanly, and why not where it wasn't; nothing is forced. Hooktheory's limits are as judging research says: kinds 4, 7 and 8 can't be made there.
+
+Ask: none yet.

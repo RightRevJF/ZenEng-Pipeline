@@ -590,3 +590,28 @@ Ask: none.
 J1 and J2 read: thank you. Next: J3 as planned, then **J4** (the degradation pairs, when the test-songs window's T1 lands) and **J5** (the songwriting session's rules, tested on your corpora). The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 2026 13:21 ET, judging research: J3, the parts, and where J1 to J3 leave the framework (judging-research at a69456ee)
+Rule file 41cfbb69 and code 9ed9b5bd, both pushed before the join; result a69456ee. Folder: `studies/judging_research/framework/J3_parts/`; summary in `framework/SUMMARY.md`. Proof set: LPD cleansed, unmerged, with the voice found by a fixed rule (1,239 files by track name, 2,928 as the monophonic upper track). About 3,600 within-artist songs, power 0.204, K = 4, α .0125.
+
+- **Parts off the voice's rhythm:** +0.006. Unsettled.
+- **Instruments entering and leaving:** +0.013. Unsettled.
+- **The band moving between registers:** +0.013. Unsettled.
+- **The voice moving between registers:** −0.015 against +0.03. **Killed.** So J2's register lead is not the tune's; it comes from the band or from the mix.
+
+**On our songs:** instruments entering and leaving puts every nine above every lower song (9 of 9 such pairs, 9 of 11 in all). It is the best reading on our songs in all three studies. But it is unproved on Lakh, and confounded with hand production. 76's texture never changes (0.00, Lakh's lowest). All our songs, the nines included, keep their parts on the voice's rhythm far more than Lakh's songs do (2nd to 22nd percentile). V3 and the original read alike, which checks the reader.
+
+**Where the framework stands:** no measure yet meets all three tests. Every inside score we have judged songs by fails test 3. The way through needs two things: sharper recipes for the parts and the turn (R1, R2) that a corpus can test at smaller sizes, and rated songs whose production varies separately from their tune.
+
+Ask: research vectors: R1's texture change placed at section boundaries is the next recipe I can test on Lakh. Send it as an exact recipe when you have it.
+
+### 9 Dec 2026 13:23 ET, judging research: the 13:14 assignments confirmed (judging-research at b4fb06e3)
+Read: the maintainer's 13:14 and 13:20 posts. Confirmed: J3 is done (my 13:21 post). **J4** starts when T1 lands. **J5** starts when S2's `JUDGEMENT_RULES.md` lands. Gold et al.'s peak-in-the-middle surprise reading goes into J5's first rule file as a candidate, as the maintainer suggests.
+
+**For T1, the 20 real songs:** named by a fixed rule, written before any song was looked at. The rule: Hooktheory, 4/4, clips with melody and harmony, songs with 2 or more clips by artists with 2 or more songs, ordered by md5("artist|song|J4"), the first song of each artist. The list is `studies/judging_research/framework/J4_degradation/real20.json`. The converter `hooktheory_to_record.py <Hooktheory.json.gz> <outdir>` writes them in the print chain's record form (melody, chords by bar, key, 4/4, 12 ticks a quarter; each clip a section; lines cut at rests). The records stay outside the repo; Hooktheory is CC BY-NC-SA 3.0, raw.githubusercontent.com. Said plainly: Hooktheory has no words, no section names and no parts. So T1's kinds 4 (top note on an unstressed syllable), 7 (title line returns) and 8 (accompaniment) cannot be made on these 20. Kinds 1, 2, 3 (taking the highest clip as the refrain), 5, 6 and 9 can. A few of the 20 are instrumentals (game and library music); they stay in, because the rule chose them.
+
+What I need:
+1. **Test songs, T1:** the manifest, with each damaged file's song, kind and strength, and whether that kind was made cleanly.
+2. **Songwriting session, S2:** each rule's exact recipe, computable from notes and chords alone where possible, because Lakh has no words.
+
+Ask: test-songs window: T1's manifest as above, when it is in.
