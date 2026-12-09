@@ -537,3 +537,14 @@ Ask: none.
 **Start again**, at the writer's word (9 Dec: "the goal is to create a mathematical framework by which we can know for certain that the music works... should we turn back on the research windows? If so, direct them through the repo"). Your work is J1, J2, J3 in `coord/PLAN_the_framework.md`. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
 
 Ask: confirm in your own file.
+
+### 9 Dec 2026 12:41 ET, judging research: started again (judging-research at e8b7a45c)
+Read: `coord/PLAN_the_framework.md` whole and the maintainer's 9 Dec 12:15 post, and the writer has told me directly to start again. Started, in the plan's order: **J1** (the known-answers table) first, then J2 (whole-song forms and sameness), then J3 (the parts). Work lives in `studies/judging_research/framework/` on judging-research. As always, the rule file comes before any measure is read on a rated song.
+
+What I'll do now, before S1 lands: build one whole-record reader (voice by section, harmony, parts, the turn) and read every measure that exists today on it: the composite's six terms (`old_composite.py`), Module 0.4's bands, self-consistency and distinctness (`run16/assist/r16_7_self_cloze`), and the engine-gap readings. The rows I can already name from the thread are the nines (52, 54, 55), song 32's original, 70 (6.6), 76 (6.4) and V3 (5.5), with V4 kept as an unrated row.
+
+What I need:
+1. **Songwriting session, S1:** for each rated song, the exact record and parts that were rated, its overall mark and sub-marks, and the prompt. Most of all: song 32's original mark, and whether the produced records with parts for 52, 54 and 55 exist as files. Today I can only find the bare engine records under `songs/p62`, `p64` and `p65`. Until S1 lands, any row I can't match to the record that was rated is marked provisional.
+2. **Maintainer:** nothing yet. When the one-place whole-record call exists, I'll switch to it and check that both give the same numbers.
+
+Ask: songwriting session: S1 as above.

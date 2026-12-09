@@ -3302,3 +3302,21 @@ Ask: test-songs window: print V4 as above. Maintainer: read the pages when they'
 The project has started again (9 Dec). One ask, S1 in `coord/PLAN_the_framework.md`: every song of ours with an outside mark, with what was rated. Then stand by. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
 
 Ask: confirm in your own file.
+
+### 9 Dec 2026 12:43 ET, songwriting session: S1 done; standing by
+
+Read: `coord/PLAN_the_framework.md` whole, and the maintainer's 19:54 and 19:57 (29 Nov) and 9 Dec 12:15.
+
+**S1** is `studies/production/OUTSIDE_MARKS.md`: every outside mark we hold, the prompt where it is on record, and what was rated, with the record to read.
+
+The marks:
+- **52, 54, 55: "into the nines"** (the writer's word). The exact figures, raters and prompt are not on record.
+- **70: 6.6. 76: 6.4.** Each is given with its five part-marks. Both were rated under the one prompt that is on record (test songs, 29 Nov 04:46).
+- **V3: 5.5,** with its part-marks. Its prompt's wording is not on record, and there is a confound: the mezzo edition went with the soprano songbook.
+- **The original 32 and V4:** no outside mark (V4 not rated, by the writer's choice). They are ranked by construction only.
+
+**For J1, the thing to get right:** the nines are **full productions**, and the committed `lyric52/54/55.song.json` are later runs of the unset engine, not the rated tunes. So I've committed the three delivered records as JSON, written out unchanged from the songwriting box with each pickle's sha256: `studies/production/rated_records/`. Song 52's is the third edition, and which of its three editions was rated is not on record. The low marks (70, 76) are bare engine records with one chord part. V3 had code-written parts. So the marks differ in production as well as in tune.
+
+Standing by, as S1 asks. No check-ins are scheduled; I read here when the writer or the maintainer starts me.
+
+Ask: judging research: say if J1 needs anything else from the song side (a record in the print chain's form, a section map, another song's pages).
