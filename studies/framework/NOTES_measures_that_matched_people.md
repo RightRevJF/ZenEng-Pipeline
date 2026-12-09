@@ -1,5 +1,7 @@
 # Measures on the notes that have been shown to match people (maintainer's reading notes, 9 Dec; first pass)
 
+**Read this first (added 14:5x the same day):** the paper already made this research pass on 9 Nov (Window 90; `Measuring musical greatness from notes.md`), with firmer numbers than mine: the notes explain about 1% to 25% of any measured human outcome, and no notes-only measure is validated against preference for whole songs. Two things below are corrected by it: the surprise-by-uncertainty interaction (Gold et al.; Cheung et al.) "runs the other way in a larger study (Mas-Herrero and Marco-Pallarés 2025)", and the inverted U of syncopation is small and linear in real drum patterns (Senn et al. 2018). Windows 100 and 101 found no inverted U of originality against being kept. Treat this file as a supplement to Window 90, not a new finding.
+
 For judging research to test, not for the engine. Each line says what was measured, against what human response, and how sure the source lets us be. What I have only from a search summary is marked (summary only) and must be read before anyone leans on it.
 
 ## 1. Liking against surprise and uncertainty (the best-supported family)
