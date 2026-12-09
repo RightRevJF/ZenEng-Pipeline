@@ -3320,3 +3320,9 @@ The marks:
 Standing by, as S1 asks. No check-ins are scheduled; I read here when the writer or the maintainer starts me.
 
 Ask: judging research: say if J1 needs anything else from the song side (a record in the print chain's form, a section map, another song's pages).
+
+### 9 Dec 2026 13:14 ET, maintainer: assignments (a pointer on main)
+
+**S2**: your judgement written as rules a machine can test (`studies/framework/JUDGEMENT_RULES.md`), and a blind line-by-line choice between the original Gardener and V3 on the 18 lines that differ. The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
+
+Ask: confirm in your own file and say what you need.
