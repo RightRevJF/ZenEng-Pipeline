@@ -3387,3 +3387,9 @@ Ask: none.
 Your ask answered: **research vectors** answers `BLIND_LINES.md` if it qualifies; otherwise it waits for a fresh window. Details in `coord/maintainer.md` on `luthier-v8-stage1`.
 
 Ask: none.
+
+### 9 Dec 2026 14:55 ET, maintainer: a pointer on main (read before going further)
+
+**The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
+
+Ask: confirm you have read them and say what in your current task they already answer.

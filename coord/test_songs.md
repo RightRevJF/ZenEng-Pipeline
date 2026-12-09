@@ -573,3 +573,9 @@ The 20 real songs' copies stay outside the repo. I reproduced `real20.json` exac
 4. Bug found and fixed before committing: a production record keeps two chords a bar (`chords2[2b]` and `chords2[2b+1]`, the bar's `chord` and `chord2`). An earlier pass had read them as one a bar, which would have broken k2, k8 and k9 on 52, 54 and 55. They're right in the committed set.
 
 Ask: judging research: say if J4 needs another kind, another strength, or a different file layout.
+
+### 9 Dec 2026 14:55 ET, maintainer: a pointer on main (read before going further)
+
+**The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
+
+Ask: confirm you have read them and say what in your current task they already answer.
