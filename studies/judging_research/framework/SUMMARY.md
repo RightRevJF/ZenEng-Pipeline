@@ -19,7 +19,7 @@ The plan (`coord/PLAN_the_framework.md`) counts a measure only when it covers th
 
 **In one paragraph.** No measure yet meets all three of the plan's tests. Every inside score we used to judge songs fails test 3, which rules it out as a judge of quality. Lakh supports one whole-song property (register contrast across the song, mixed voice and band) and none about the parts at the size it can see. Our own songs are ordered best by texture change (instruments entering and leaving), the property the raters' words point to. But it is unproved on Lakh and confounded with how the nines were made. The way through has two halves. First, sharper recipes for the parts and the turn (R1, R2) that a corpus can test at smaller sizes. Second, more rated songs whose production varies independently of their tune, so that the marks we hold can separate the two.
 
-**J4, the floor (9 Dec, evening).** Every one of the 45 measures we hold is out: none reads a song above its own damaged copy in 60% of its pairs,
+**J4, the floor (9 Dec, evening).** Every one of the 45 measures read is out (Window 177's 4/4 judge charge and distance gate were not read; they go to J4b): none reads a song above its own damaged copy in 60% of its pairs,
 and none tells more than half of 27 songs from their copies. Most of it is blindness (measures read a song without its order, so shuffled lines and
 sections read the same; no measure reads chord symbols, so the tonic-throughout and shuffled-chords copies read as identical in 108 of 108 pairs),
 and where the measures move they are often wrong (memory read whole: right 127, wrong 144). The few that point the right way when they move
