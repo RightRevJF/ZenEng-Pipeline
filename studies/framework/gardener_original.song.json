@@ -1,0 +1,2830 @@
+{
+"metre": "6/8",
+"bar": 36,
+"beats": [
+0,
+18
+],
+"tempo": [
+{
+"from": "start",
+"dotted_quarter": 52,
+"quarter": 78
+},
+{
+"from": {
+"section": "Refrain 3"
+},
+"quarter": 72,
+"mark": "broadening"
+},
+{
+"from": {
+"section": "Coda"
+},
+"quarter": 66,
+"mark": "slower"
+}
+],
+"dynamics": [
+{
+"section": "Intro",
+"mark": "p",
+"velocity": 48
+},
+{
+"section": "Verse 1",
+"mark": "pp",
+"velocity": 44
+},
+{
+"section": "Refrain 1",
+"mark": "mp",
+"velocity": 56
+},
+{
+"section": "Verse 2",
+"mark": "p",
+"velocity": 52
+},
+{
+"section": "Refrain 2",
+"mark": "mf",
+"velocity": 62
+},
+{
+"section": "Interlude",
+"mark": "p",
+"velocity": 52
+},
+{
+"section": "Verse 3",
+"mark": "mp",
+"velocity": 56
+},
+{
+"section": "The Name",
+"mark": "p",
+"velocity": 52
+},
+{
+"section": "Verse 4",
+"mark": "f",
+"velocity": 72
+},
+{
+"section": "Refrain 3",
+"mark": "ff",
+"velocity": 82
+},
+{
+"section": "Coda",
+"mark": "p",
+"velocity": 48
+},
+{
+"section": "The Name",
+"lines": [
+1,
+2
+],
+"change": "crescendo, a little each bar"
+},
+{
+"at": {
+"section": "The Name",
+"line": 4,
+"word": "Mary"
+},
+"change": "soft and full: everyone back, a little louder than the bars before"
+},
+{
+"at": {
+"section": "Refrain 3",
+"line": 5
+},
+"change": "the band drops back under the last line"
+}
+],
+"form": [
+[
+"Intro",
+"instrumental",
+4
+],
+[
+"Verse 1",
+"verse",
+8
+],
+[
+"Refrain 1",
+"refrain",
+8
+],
+[
+"Verse 2",
+"verse",
+8
+],
+[
+"Refrain 2",
+"refrain",
+8
+],
+[
+"Interlude",
+"instrumental",
+4
+],
+[
+"Verse 3",
+"verse",
+8
+],
+[
+"The Name",
+"bridge",
+10
+],
+[
+"Verse 4",
+"verse",
+8
+],
+[
+"Refrain 3",
+"refrain",
+12
+],
+[
+"Coda",
+"instrumental",
+4
+]
+],
+"chords": {
+"Intro": [
+"Dm",
+"Bb",
+"Gm",
+"A"
+],
+"Verse 1": [
+"Dm",
+"Bb",
+"Gm",
+"A",
+"Dm",
+"F",
+"Gm",
+"A"
+],
+"Refrain 1": [
+"Dm",
+"Bb",
+"Gm",
+"F",
+"Bb",
+"C",
+"Gm",
+"A"
+],
+"Verse 2": [
+"Dm",
+"Bb",
+"Gm",
+"A",
+"Dm",
+"F",
+"Gm",
+"A"
+],
+"Refrain 2": [
+"Dm",
+"Bb",
+"Gm",
+"F",
+"Bb",
+"C",
+"Gm",
+"A"
+],
+"Interlude": [
+"Dm",
+"Bb",
+"Gm",
+"A"
+],
+"Verse 3": [
+"Dm",
+"Bb",
+"Gm",
+"A",
+"Dm",
+"F",
+"Gm",
+"A"
+],
+"The Name": [
+"Bb",
+"Gm",
+"Dm",
+"A",
+"Gm",
+"A",
+"D",
+"D",
+"G",
+"A"
+],
+"Verse 4": [
+"D",
+"G",
+"Em",
+"A",
+"D",
+"G",
+"Bm",
+"A"
+],
+"Refrain 3": [
+"D",
+"G",
+"G",
+"D",
+"G",
+"D",
+"Em",
+"A",
+"D",
+"G",
+"A",
+"D"
+],
+"Coda": [
+"D",
+"G",
+"D",
+"D"
+]
+},
+"line_starts": {
+"Verse 1": [
+144,
+216,
+288,
+360
+],
+"Refrain 1": [
+432,
+504,
+576,
+648
+],
+"Verse 2": [
+720,
+792,
+864,
+936
+],
+"Refrain 2": [
+1008,
+1080,
+1152,
+1224
+],
+"Verse 3": [
+1440,
+1512,
+1584,
+1656
+],
+"The Name": [
+1728,
+1800,
+1872,
+1944
+],
+"Verse 4": [
+2088,
+2160,
+2232,
+2304
+],
+"Refrain 3": [
+2376,
+2448,
+2520,
+2592,
+2664
+]
+},
+"title": "I Took Him for the Gardener (the original; voice only)",
+"melody": {
+"notes": [
+{
+"on": 132,
+"dur": 6,
+"midi": 62,
+"sec": "Verse 1",
+"line": 0,
+"text": "it",
+"stress": false,
+"word_start": true
+},
+{
+"on": 138,
+"dur": 6,
+"midi": 64,
+"sec": "Verse 1",
+"line": 0,
+"text": "was",
+"stress": false,
+"word_start": true
+},
+{
+"on": 144,
+"dur": 18,
+"midi": 65,
+"sec": "Verse 1",
+"line": 0,
+"text": "still",
+"stress": true,
+"word_start": false
+},
+{
+"on": 162,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 0,
+"text": "dark",
+"stress": true,
+"word_start": false
+},
+{
+"on": 174,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 180,
+"dur": 12,
+"midi": 70,
+"sec": "Verse 1",
+"line": 0,
+"text": "brought",
+"stress": true,
+"word_start": false
+},
+{
+"on": 192,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 198,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 1",
+"line": 0,
+"text": "spices",
+"stress": true,
+"word_start": false
+},
+{
+"on": 204,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 1",
+"line": 0,
+"text": "spices",
+"stress": false,
+"word_start": false
+},
+{
+"on": 216,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 1",
+"line": 1,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 234,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 1,
+"text": "knew",
+"stress": true,
+"word_start": false
+},
+{
+"on": 240,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 1,
+"text": "how",
+"stress": false,
+"word_start": true
+},
+{
+"on": 246,
+"dur": 6,
+"midi": 64,
+"sec": "Verse 1",
+"line": 1,
+"text": "to",
+"stress": false,
+"word_start": true
+},
+{
+"on": 252,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 1,
+"text": "wash",
+"stress": true,
+"word_start": false
+},
+{
+"on": 258,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 1",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 270,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 1,
+"text": "dead",
+"stress": true,
+"word_start": false
+},
+{
+"on": 282,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 2,
+"text": "i'd",
+"stress": true,
+"word_start": false
+},
+{
+"on": 288,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 1",
+"line": 2,
+"text": "tied",
+"stress": true,
+"word_start": false
+},
+{
+"on": 294,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 2,
+"text": "my",
+"stress": false,
+"word_start": true
+},
+{
+"on": 300,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 1",
+"line": 2,
+"text": "hair",
+"stress": true,
+"word_start": false
+},
+{
+"on": 306,
+"dur": 6,
+"midi": 62,
+"sec": "Verse 1",
+"line": 2,
+"text": "back",
+"stress": true,
+"word_start": false
+},
+{
+"on": 312,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 1",
+"line": 2,
+"text": "for",
+"stress": false,
+"word_start": true
+},
+{
+"on": 318,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 2,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 324,
+"dur": 18,
+"midi": 69,
+"sec": "Verse 1",
+"line": 2,
+"text": "work",
+"stress": true,
+"word_start": false
+},
+{
+"on": 348,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 3,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 354,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 1",
+"line": 3,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 360,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 3,
+"text": "stone",
+"stress": true,
+"word_start": false
+},
+{
+"on": 366,
+"dur": 12,
+"midi": 65,
+"sec": "Verse 1",
+"line": 3,
+"text": "was",
+"stress": false,
+"word_start": true
+},
+{
+"on": 378,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 1",
+"line": 3,
+"text": "moved",
+"stress": true,
+"word_start": false
+},
+{
+"on": 390,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 1",
+"line": 3,
+"text": "instead",
+"stress": false,
+"word_start": false
+},
+{
+"on": 396,
+"dur": 24,
+"midi": 69,
+"sec": "Verse 1",
+"line": 3,
+"text": "instead",
+"stress": true,
+"word_start": false
+},
+{
+"on": 426,
+"dur": 6,
+"midi": 65,
+"sec": "Refrain 1",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 432,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 0,
+"text": "took",
+"stress": true,
+"word_start": false
+},
+{
+"on": 444,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 1",
+"line": 0,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 450,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 0,
+"text": "for",
+"stress": false,
+"word_start": true
+},
+{
+"on": 462,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 468,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 1",
+"line": 0,
+"text": "gardener",
+"stress": true,
+"word_start": false
+},
+{
+"on": 474,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 1",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 480,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 1",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 492,
+"dur": 12,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 504,
+"dur": 12,
+"midi": 70,
+"sec": "Refrain 1",
+"line": 1,
+"text": "first",
+"stress": true,
+"word_start": false
+},
+{
+"on": 516,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 1,
+"text": "one",
+"stress": false,
+"word_start": true
+},
+{
+"on": 522,
+"dur": 12,
+"midi": 74,
+"sec": "Refrain 1",
+"line": 1,
+"text": "out",
+"stress": true,
+"word_start": false
+},
+{
+"on": 534,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 1,
+"text": "at",
+"stress": false,
+"word_start": true
+},
+{
+"on": 540,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 1,
+"text": "dawn",
+"stress": true,
+"word_start": false
+},
+{
+"on": 558,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 2,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 576,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 1",
+"line": 2,
+"text": "said",
+"stress": true,
+"word_start": false
+},
+{
+"on": 588,
+"dur": 6,
+"midi": 65,
+"sec": "Refrain 1",
+"line": 2,
+"text": "sir",
+"stress": true,
+"word_start": false
+},
+{
+"on": 600,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 1",
+"line": 2,
+"text": "if",
+"stress": false,
+"word_start": true
+},
+{
+"on": 606,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 2,
+"text": "you",
+"stress": false,
+"word_start": true
+},
+{
+"on": 612,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 2,
+"text": "carried",
+"stress": true,
+"word_start": false
+},
+{
+"on": 618,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 2,
+"text": "carried",
+"stress": false,
+"word_start": false
+},
+{
+"on": 624,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 2,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 642,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 1",
+"line": 3,
+"text": "just",
+"stress": false,
+"word_start": true
+},
+{
+"on": 648,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 3,
+"text": "tell",
+"stress": true,
+"word_start": false
+},
+{
+"on": 660,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 1",
+"line": 3,
+"text": "me",
+"stress": false,
+"word_start": true
+},
+{
+"on": 666,
+"dur": 12,
+"midi": 74,
+"sec": "Refrain 1",
+"line": 3,
+"text": "where",
+"stress": true,
+"word_start": false
+},
+{
+"on": 678,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 3,
+"text": "he's",
+"stress": true,
+"word_start": false
+},
+{
+"on": 684,
+"dur": 24,
+"midi": 69,
+"sec": "Refrain 1",
+"line": 3,
+"text": "gone",
+"stress": true,
+"word_start": false
+},
+{
+"on": 714,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 720,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 2",
+"line": 0,
+"text": "found",
+"stress": true,
+"word_start": false
+},
+{
+"on": 732,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 2",
+"line": 0,
+"text": "his",
+"stress": false,
+"word_start": true
+},
+{
+"on": 738,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 2",
+"line": 0,
+"text": "linen",
+"stress": true,
+"word_start": false
+},
+{
+"on": 750,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 2",
+"line": 0,
+"text": "linen",
+"stress": false,
+"word_start": false
+},
+{
+"on": 756,
+"dur": 12,
+"midi": 70,
+"sec": "Verse 2",
+"line": 0,
+"text": "lying",
+"stress": true,
+"word_start": false
+},
+{
+"on": 768,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 2",
+"line": 0,
+"text": "lying",
+"stress": false,
+"word_start": false
+},
+{
+"on": 774,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 0,
+"text": "flat",
+"stress": true,
+"word_start": false
+},
+{
+"on": 786,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 792,
+"dur": 12,
+"midi": 65,
+"sec": "Verse 2",
+"line": 1,
+"text": "cloth",
+"stress": true,
+"word_start": false
+},
+{
+"on": 804,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 1,
+"text": "that",
+"stress": false,
+"word_start": true
+},
+{
+"on": 810,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 2",
+"line": 1,
+"text": "wrapped",
+"stress": true,
+"word_start": false
+},
+{
+"on": 822,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 2",
+"line": 1,
+"text": "his",
+"stress": false,
+"word_start": true
+},
+{
+"on": 828,
+"dur": 12,
+"midi": 64,
+"sec": "Verse 2",
+"line": 1,
+"text": "head",
+"stress": true,
+"word_start": false
+},
+{
+"on": 846,
+"dur": 6,
+"midi": 64,
+"sec": "Verse 2",
+"line": 2,
+"text": "folded",
+"stress": true,
+"word_start": false
+},
+{
+"on": 852,
+"dur": 6,
+"midi": 64,
+"sec": "Verse 2",
+"line": 2,
+"text": "folded",
+"stress": false,
+"word_start": false
+},
+{
+"on": 858,
+"dur": 6,
+"midi": 64,
+"sec": "Verse 2",
+"line": 2,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 864,
+"dur": 12,
+"midi": 62,
+"sec": "Verse 2",
+"line": 2,
+"text": "a",
+"stress": false,
+"word_start": true
+},
+{
+"on": 882,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 2,
+"text": "place",
+"stress": true,
+"word_start": false
+},
+{
+"on": 888,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 2,
+"text": "by",
+"stress": false,
+"word_start": true
+},
+{
+"on": 894,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 2",
+"line": 2,
+"text": "itself",
+"stress": false,
+"word_start": false
+},
+{
+"on": 900,
+"dur": 18,
+"midi": 64,
+"sec": "Verse 2",
+"line": 2,
+"text": "itself",
+"stress": true,
+"word_start": false
+},
+{
+"on": 924,
+"dur": 6,
+"midi": 62,
+"sec": "Verse 2",
+"line": 3,
+"text": "as",
+"stress": false,
+"word_start": true
+},
+{
+"on": 930,
+"dur": 6,
+"midi": 62,
+"sec": "Verse 2",
+"line": 3,
+"text": "if",
+"stress": false,
+"word_start": true
+},
+{
+"on": 936,
+"dur": 18,
+"midi": 62,
+"sec": "Verse 2",
+"line": 3,
+"text": "he'd",
+"stress": true,
+"word_start": false
+},
+{
+"on": 954,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 2",
+"line": 3,
+"text": "made",
+"stress": true,
+"word_start": false
+},
+{
+"on": 966,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 2",
+"line": 3,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 972,
+"dur": 24,
+"midi": 64,
+"sec": "Verse 2",
+"line": 3,
+"text": "bed",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1002,
+"dur": 6,
+"midi": 65,
+"sec": "Refrain 2",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1008,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 0,
+"text": "took",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1020,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 2",
+"line": 0,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1026,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 0,
+"text": "for",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1038,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1044,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 2",
+"line": 0,
+"text": "gardener",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1050,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 2",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1056,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 2",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1068,
+"dur": 12,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1080,
+"dur": 12,
+"midi": 70,
+"sec": "Refrain 2",
+"line": 1,
+"text": "first",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1092,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 1,
+"text": "one",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1098,
+"dur": 12,
+"midi": 74,
+"sec": "Refrain 2",
+"line": 1,
+"text": "out",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1110,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 1,
+"text": "at",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1116,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 1,
+"text": "dawn",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1134,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 2,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1152,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 2",
+"line": 2,
+"text": "said",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1164,
+"dur": 6,
+"midi": 65,
+"sec": "Refrain 2",
+"line": 2,
+"text": "sir",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1176,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 2",
+"line": 2,
+"text": "if",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1182,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 2,
+"text": "you",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1188,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 2,
+"text": "carried",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1194,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 2,
+"text": "carried",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1200,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 2,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1218,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 2",
+"line": 3,
+"text": "just",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1224,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 3,
+"text": "tell",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1236,
+"dur": 6,
+"midi": 72,
+"sec": "Refrain 2",
+"line": 3,
+"text": "me",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1242,
+"dur": 12,
+"midi": 74,
+"sec": "Refrain 2",
+"line": 3,
+"text": "where",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1254,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 3,
+"text": "he's",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1260,
+"dur": 30,
+"midi": 69,
+"sec": "Refrain 2",
+"line": 3,
+"text": "gone",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1434,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 0,
+"text": "two",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1440,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 3",
+"line": 0,
+"text": "sat",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1452,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 0,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1458,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 3",
+"line": 0,
+"text": "white",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1470,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 0,
+"text": "on",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1476,
+"dur": 12,
+"midi": 70,
+"sec": "Verse 3",
+"line": 0,
+"text": "either",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1488,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 3",
+"line": 0,
+"text": "either",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1494,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 0,
+"text": "side",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1506,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 1,
+"text": "with",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1512,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 3",
+"line": 1,
+"text": "no",
+"stress": true,
+"word_start": true
+},
+{
+"on": 1524,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 1,
+"text": "one",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1530,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 1,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1536,
+"dur": 12,
+"midi": 65,
+"sec": "Verse 3",
+"line": 1,
+"text": "between",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1548,
+"dur": 18,
+"midi": 64,
+"sec": "Verse 3",
+"line": 1,
+"text": "between",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1572,
+"dur": 12,
+"midi": 64,
+"sec": "Verse 3",
+"line": 2,
+"text": "they",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1584,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 2,
+"text": "asked",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1590,
+"dur": 12,
+"midi": 65,
+"sec": "Verse 3",
+"line": 2,
+"text": "me",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1602,
+"dur": 12,
+"midi": 62,
+"sec": "Verse 3",
+"line": 2,
+"text": "why",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1614,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 2,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1620,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 2,
+"text": "cried",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1632,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 2,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1638,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 3",
+"line": 2,
+"text": "turned",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1650,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 3,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1656,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 3",
+"line": 3,
+"text": "someone",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1668,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 3",
+"line": 3,
+"text": "someone",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1674,
+"dur": 6,
+"midi": 65,
+"sec": "Verse 3",
+"line": 3,
+"text": "stood",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1680,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 3",
+"line": 3,
+"text": "among",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1692,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 3",
+"line": 3,
+"text": "among",
+"stress": true,
+"word_start": true
+},
+{
+"on": 1698,
+"dur": 12,
+"midi": 67,
+"sec": "Verse 3",
+"line": 3,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1710,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 3",
+"line": 3,
+"text": "trees",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1722,
+"dur": 6,
+"midi": 65,
+"sec": "The Name",
+"line": 0,
+"text": "he",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1728,
+"dur": 6,
+"midi": 65,
+"sec": "The Name",
+"line": 0,
+"text": "asked",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1734,
+"dur": 12,
+"midi": 65,
+"sec": "The Name",
+"line": 0,
+"text": "me",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1746,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 0,
+"text": "who",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1752,
+"dur": 12,
+"midi": 69,
+"sec": "The Name",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1764,
+"dur": 12,
+"midi": 67,
+"sec": "The Name",
+"line": 0,
+"text": "came",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1776,
+"dur": 6,
+"midi": 65,
+"sec": "The Name",
+"line": 0,
+"text": "to",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1782,
+"dur": 6,
+"midi": 67,
+"sec": "The Name",
+"line": 0,
+"text": "find",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1794,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1800,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "said",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1812,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "just",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1818,
+"dur": 12,
+"midi": 74,
+"sec": "The Name",
+"line": 1,
+"text": "give",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1830,
+"dur": 6,
+"midi": 72,
+"sec": "The Name",
+"line": 1,
+"text": "me",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1836,
+"dur": 6,
+"midi": 72,
+"sec": "The Name",
+"line": 1,
+"text": "back",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1842,
+"dur": 12,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1854,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "body",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1860,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 1,
+"text": "body",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1872,
+"dur": 6,
+"midi": 67,
+"sec": "The Name",
+"line": 2,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1878,
+"dur": 6,
+"midi": 67,
+"sec": "The Name",
+"line": 2,
+"text": "then",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1884,
+"dur": 6,
+"midi": 67,
+"sec": "The Name",
+"line": 2,
+"text": "he",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1890,
+"dur": 6,
+"midi": 70,
+"sec": "The Name",
+"line": 2,
+"text": "only",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1896,
+"dur": 12,
+"midi": 69,
+"sec": "The Name",
+"line": 2,
+"text": "only",
+"stress": false,
+"word_start": false
+},
+{
+"on": 1908,
+"dur": 6,
+"midi": 72,
+"sec": "The Name",
+"line": 2,
+"text": "said",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1914,
+"dur": 12,
+"midi": 72,
+"sec": "The Name",
+"line": 2,
+"text": "my",
+"stress": false,
+"word_start": true
+},
+{
+"on": 1926,
+"dur": 12,
+"midi": 69,
+"sec": "The Name",
+"line": 2,
+"text": "name",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1944,
+"dur": 24,
+"midi": 78,
+"sec": "The Name",
+"line": 3,
+"text": "mary",
+"stress": true,
+"word_start": false
+},
+{
+"on": 1968,
+"dur": 6,
+"midi": 78,
+"sec": "The Name",
+"line": 3,
+"text": "mary",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2022,
+"dur": 6,
+"midi": 71,
+"sec": "The Name",
+"line": 3,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2028,
+"dur": 6,
+"midi": 71,
+"sec": "The Name",
+"line": 3,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2034,
+"dur": 6,
+"midi": 74,
+"sec": "The Name",
+"line": 3,
+"text": "said",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2046,
+"dur": 6,
+"midi": 69,
+"sec": "The Name",
+"line": 3,
+"text": "rabboni",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2052,
+"dur": 12,
+"midi": 76,
+"sec": "The Name",
+"line": 3,
+"text": "rabboni",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2064,
+"dur": 6,
+"midi": 76,
+"sec": "The Name",
+"line": 3,
+"text": "rabboni",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2082,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 4",
+"line": 0,
+"text": "god",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2088,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 0,
+"text": "walked",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2094,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2100,
+"dur": 6,
+"midi": 71,
+"sec": "Verse 4",
+"line": 0,
+"text": "first",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2106,
+"dur": 12,
+"midi": 69,
+"sec": "Verse 4",
+"line": 0,
+"text": "garden",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2118,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 4",
+"line": 0,
+"text": "garden",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2124,
+"dur": 6,
+"midi": 71,
+"sec": "Verse 4",
+"line": 0,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2130,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2142,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 0,
+"text": "evening",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2148,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 0,
+"text": "evening",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2160,
+"dur": 6,
+"midi": 67,
+"sec": "Verse 4",
+"line": 1,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2166,
+"dur": 6,
+"midi": 71,
+"sec": "Verse 4",
+"line": 1,
+"text": "called",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2172,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 4",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2178,
+"dur": 12,
+"midi": 71,
+"sec": "Verse 4",
+"line": 1,
+"text": "man",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2190,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 1,
+"text": "he'd",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2196,
+"dur": 12,
+"midi": 76,
+"sec": "Verse 4",
+"line": 1,
+"text": "made",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2208,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 1,
+"text": "by",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2214,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 1,
+"text": "name",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2226,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 4",
+"line": 2,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2232,
+"dur": 12,
+"midi": 74,
+"sec": "Verse 4",
+"line": 2,
+"text": "walked",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2244,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 2,
+"text": "this",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2250,
+"dur": 6,
+"midi": 69,
+"sec": "Verse 4",
+"line": 2,
+"text": "one",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2256,
+"dur": 6,
+"midi": 71,
+"sec": "Verse 4",
+"line": 2,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2262,
+"dur": 6,
+"midi": 73,
+"sec": "Verse 4",
+"line": 2,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2268,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 2,
+"text": "dark",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2274,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 2,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2280,
+"dur": 6,
+"midi": 76,
+"sec": "Verse 4",
+"line": 2,
+"text": "called",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2292,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 3,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2298,
+"dur": 6,
+"midi": 76,
+"sec": "Verse 4",
+"line": 3,
+"text": "he",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2304,
+"dur": 12,
+"midi": 78,
+"sec": "Verse 4",
+"line": 3,
+"text": "answered",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2316,
+"dur": 6,
+"midi": 78,
+"sec": "Verse 4",
+"line": 3,
+"text": "answered",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2322,
+"dur": 12,
+"midi": 76,
+"sec": "Verse 4",
+"line": 3,
+"text": "with",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2334,
+"dur": 6,
+"midi": 74,
+"sec": "Verse 4",
+"line": 3,
+"text": "my",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2340,
+"dur": 24,
+"midi": 73,
+"sec": "Verse 4",
+"line": 3,
+"text": "name",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2370,
+"dur": 6,
+"midi": 66,
+"sec": "Refrain 3",
+"line": 0,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2376,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 0,
+"text": "took",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2388,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 3",
+"line": 0,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2394,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 0,
+"text": "for",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2406,
+"dur": 6,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 0,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2412,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 0,
+"text": "gardener",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2418,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2424,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 0,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2376,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 1,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2388,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 3",
+"line": 1,
+"text": "first",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2394,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 1,
+"text": "one",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2406,
+"dur": 6,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 1,
+"text": "out",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2412,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 1,
+"text": "at",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2418,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 1,
+"text": "dawn",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2514,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 2,
+"text": "his",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2520,
+"dur": 18,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 2,
+"text": "hands",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2538,
+"dur": 6,
+"midi": 76,
+"sec": "Refrain 3",
+"line": 2,
+"text": "in",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2550,
+"dur": 6,
+"midi": 78,
+"sec": "Refrain 3",
+"line": 2,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2556,
+"dur": 12,
+"midi": 81,
+"sec": "Refrain 3",
+"line": 2,
+"text": "earth",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2568,
+"dur": 6,
+"midi": 79,
+"sec": "Refrain 3",
+"line": 2,
+"text": "again",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2574,
+"dur": 12,
+"midi": 78,
+"sec": "Refrain 3",
+"line": 2,
+"text": "again",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2424,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 3,
+"text": "come",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2436,
+"dur": 12,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 3,
+"text": "back",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2448,
+"dur": 12,
+"midi": 71,
+"sec": "Refrain 3",
+"line": 3,
+"text": "to",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2460,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 3,
+"text": "tend",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2466,
+"dur": 12,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 3,
+"text": "his",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2478,
+"dur": 6,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 3,
+"text": "own",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2658,
+"dur": 6,
+"midi": 66,
+"sec": "Refrain 3",
+"line": 4,
+"text": "i",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2664,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 4,
+"text": "took",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2676,
+"dur": 6,
+"midi": 67,
+"sec": "Refrain 3",
+"line": 4,
+"text": "him",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2682,
+"dur": 12,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 4,
+"text": "for",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2694,
+"dur": 6,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 4,
+"text": "the",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2700,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 4,
+"text": "gardener",
+"stress": true,
+"word_start": false
+},
+{
+"on": 2706,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 4,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2712,
+"dur": 6,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 4,
+"text": "gardener",
+"stress": false,
+"word_start": false
+},
+{
+"on": 2760,
+"dur": 6,
+"midi": 69,
+"sec": "Refrain 3",
+"line": 4,
+"text": "and",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2766,
+"dur": 6,
+"midi": 73,
+"sec": "Refrain 3",
+"line": 4,
+"text": "he",
+"stress": false,
+"word_start": true
+},
+{
+"on": 2772,
+"dur": 30,
+"midi": 74,
+"sec": "Refrain 3",
+"line": 4,
+"text": "was",
+"stress": true,
+"word_start": false
+}
+]
+},
+"parts": {},
+"source": "designed lines from songs/p32/song32_notes.json; searched lines transcribed from the original's printed lead sheet by the maintainer, 9 Dec 2026"
+}

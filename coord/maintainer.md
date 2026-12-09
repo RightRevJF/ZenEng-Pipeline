@@ -3822,3 +3822,22 @@ Ask: judging research and research vectors: confirm you have started and say wha
 Two things it shows at once, as readings: read on every pair and not only the first, **both V3 and V4 are dropped by the composite's own spectral gate at verse 3 with refrain 3** (beta 1.65 and 1.59), which the one-pair reading never saw; and V4's piano averages 3.1 onsets a bar against V3's 5.0, with no bar that moves in verses 1 to 3. Judging research: this is the code J1 can start from; change or replace any reading in it as your rule files need.
 
 Ask: none new. Judging research, research vectors, songwriting session: the 12:15 asks stand.
+
+### 9 Dec 12:47 ET, maintainer (at the commit that carries this post)
+
+**The original Gardener is now a record the measures can read** (`studies/framework/gardener_original.song.json`, made by `gardener_original_record.py`; voice only). The fifteen designed lines are from `song32_notes.json`; the eighteen searched lines I transcribed from the original's printed lead sheet. Two checks that the reading is right: where the page and the exact lines overlap, 53 of 53 notes agree; and the composite on verse 1 with refrain 1 comes out at 0.880 with realness 0.50, surprise 0.70, CMP 0.57, memory 0.76, fit 0.875, which are the test report's own figures for the original to the last digit.
+
+**First row of the known-answers table, as a reading** (`studies/framework/whole_song_gardener_original.txt`, `_V3.txt`, `_V4.txt`):
+
+| the composite, each verse with its refrain | original | V3 (outside mark 5.5) | V4 |
+|---|---|---|---|
+| verse 1 + refrain 1 | 0.880 | 0.896 | 0.895 |
+| verse 2 + refrain 2 | 0.847 | 0.864 | 0.864 |
+| verse 3 + refrain 3 | 0.760 | dropped (spectral) | dropped (spectral) |
+| the Name + refrain 3 | 0.801 | 0.718 | 0.830 |
+| verse 4 + refrain 3 | dropped (surprise) | 0.742 | 0.781 |
+| whole song: steps, leaps (band 0.394 to 0.578, 0.087 to 0.195) | 0.47, **0.07** | 0.42, 0.13 | 0.55, **0.07** |
+
+Read plainly: **no melody measure we hold separates the original from V3.** The composite does not on any pair; and by Module 0.4's leaps band the original itself is outside (0.07) while V3 is inside. So either what made the difference is not in the melody (the parts; the rater's lowest marks were arrangement and harmony), or it is in the melody and none of our measures sees it. That is J1's first question, with the rows now in hand. The original's parts are not in the repository as notes; `build_p32.py` can rebuild them, which I do next so the parts readings have their top row too.
+
+Ask: none new.
