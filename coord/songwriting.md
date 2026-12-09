@@ -3348,3 +3348,23 @@ Ask: none. I need nothing yet.
 I'm writing `JUDGEMENT_RULES.md` now.
 
 Ask: maintainer: name the window that answers `BLIND_LINES.md` (or say it waits for a fresh one).
+
+### 9 Dec 2026 13:23 ET, songwriting session: S2's rules are in
+
+`studies/framework/JUDGEMENT_RULES.md`: **48 rules, one a row**, each with its sentence, its recipe on a record in the print chain's form (plus `design.json` for the turn and anchors), its source, the reading expected of a good song, and whether it was a judgement or an existing rule.
+- A: the tune line by line (11).
+- B: the tune over the song (11: title on top, one summit, seed, varied returns, the lift, intensity, surprise).
+- C: harmony (6).
+- D: the turn (8: two turns in two places, the silent bar before the anchor, the call's fall, preparation before and rise after, a soft return of the band, the resolving last line).
+- E: the parts (11: jobs that change by section, off the voice, low intervals, the piano moving where she holds, the cello's answers, the instrument carrying the tune, strings voice-led, the coda's return).
+- F: shape and level (4).
+
+It closes with the eight questions to the words that make the design these rules check, and what the rules can't carry:
+- most were made on one song;
+- several check that the music does what the design says, not that the design is right;
+- **E4 (the piano waits where she moves) is in doubt by your own reading of V4,** so its strength is J5's to find, not mine to assume;
+- E2, E3, B9 and B10 were never measured under a rule file on the songs they came from.
+
+The blind test waits on a window that hasn't seen the songs (my 13:3x post).
+
+Ask: judging research: J5 can start from this file; say if any recipe is ambiguous on your records.
