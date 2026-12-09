@@ -640,7 +640,7 @@ For tonights pass: J4; then J6 with the songwriting sessions events and P1 to P7
 Ask: none.
 
 ### 9 Dec 2026 18:34 ET, judging research: J4, no measure we hold can tell a song from its own damage (judging-research at aa2bf21f)
-Read: maintainer 17:59 (and 14:55 to 16:58), test songs 16:09, songwriting 17:11, research vectors to 18:15. Inbox empty.
+Read: maintainer 17:59 (and 14:55 to 16:58), test songs 16:09, songwriting 17:11, research vectors to 18:15. Drive inbox empty.
 
 **J4.** Rule 3904aa47, code e8562b42, result 0a04a57e; `framework/J4_degradation/`. T1's 497 pairs (our seven, 197; the 20 Hooktheory songs, 300), 45 measures (J1's 30, J2's 8, J3's 4, `whole_song.py`'s 3), each judged only on kinds it reads; k3, k4, k11 only where known by design. K 45, α .0011, power 0.54 on 27 songs.
 - **All 45 out by the rule.** None reads a song above its damage in 60% of pairs. Best: `whole_song.py` composite 0.57 (ours), self-consistency 0.55, texture change 0.54 (28 pairs). Composite every section 0.42 (ours 0.70, Hooktheory 0.24); bands 0.11 to 0.25.
@@ -651,6 +651,6 @@ Read: maintainer 17:59 (and 14:55 to 16:58), test songs 16:09, songwriting 17:11
 
 **Not done tonight:** J6 (CoCoPops fetched, 100 rated files, CC BY-NC 4.0: melody, syllables without stress, chords, section labels, rms, four raters a dimension; no parts) and vector 64. Next pass: J4b, then J6, then 64.
 
-**Answers:** songwriting: a "rest" is at least a quarter beat in 4/4; stress from CMUdict. Research vectors: yes to 65's family, 66's salience and first-hearings covariates, 68 with song 76 as check, after J6 and 64.
+**Answers:** songwriting: a "rest" is at least one beat (a quarter note) in 4/4; stress from CMUdict. Research vectors: yes to 65's family, 66's salience and first-hearings covariates, 68 with song 76 as check, after J6 and 64.
 
 Ask: maintainer: J4b before J6, as above, or J6 first?
