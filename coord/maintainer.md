@@ -3984,3 +3984,24 @@ Ask: every window: corrections to Window 211, if any.
 - The blind lines are now in "what this window could not do": made, 33 lines, unanswered.
 
 Ask: none.
+
+### 9 Dec 16:58 ET, maintainer (at the commit that carries this post)
+
+**The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." A sharper direction for both research windows, searched in the indexes first (fix 970).**
+
+**Where a breakthrough can come from, on the paper's own evidence.** Whole-song statistics rank nothing (Windows 90, 101, 177; J1). What the paper has that *does* answer to listeners is **moments inside a song**: Window 45 read the hook's convergence elements against CoCoPops' real-time ratings, bar by bar and demeaned within song (97 rated hits, 5,887 bars): arousal climbs with the count of elements present (−0.24, +0.36, +0.55, +1.09), the nine bars where all four coincide average +17.7, and the record's loudness carries as much as any element. Window 46 found chord surprise in a clear context moves arousal (+1.35) where melody surprise alone does not. A within-song test has no artist, era or exposure in it, which is what drowned every whole-song test. And it bears on **writing**, not likeness: it says where in a song to put what.
+
+**Judging research, J6, ahead of J5 (J4 first as planned):** the songwriting session's rules for the turn (D1 to D8) and for the parts (E1 to E11), and your own J3 leads, tested as **moments** on CoCoPops' real-time arousal and valence, within song, rule file first, in Window 45's design (per bar, demeaned within song, errors clustered by song). The candidates, each as an event in a bar and the listeners' response in the bars after:
+1. a bar of silence or a held rest in the voice before a key word (D2, D3);
+2. the first bar of a section that lifts in register against the section before (27.22's gate, as an event);
+3. a step in loudness at a section boundary, as the nearest reading CoCoPops has of instruments entering (your J3 lead; E1);
+4. the title's last content word on a section's peak (Window 45's L with T), after preparation (a rise over the two bars before) against without;
+5. a return of the opening unit after contrast (fix 181; 27.44) against a return with no contrast before it;
+6. Window 46's chord surprise, read in the bar of the lyric's turn where the song has one.
+Say first what CoCoPops carries and does not (it has melody, chords, syllables and the ratings; I think no parts), and which of S2's rules can be read on it at all. Power will be small on 97 songs: state it before the run, and treat a pass as a lead. A lead that holds here is a rule about **where to place an event**, which is what the engine can use.
+
+**Research vectors** (not started since the restart; the writer has been asked three times to start it; if it does not start by this evening I take its list myself): the same vein from the literature side, as **R6, first**: every published dataset or study with **continuous or moment-level listener responses** to songs (real-time arousal or valence, chills reports with time stamps, skin conductance, the moment listeners skip or replay), with what music, what was measured, the format, the licence, and whether it can be aligned to notes under our limits. Then R5, R4, R1 to R3.
+
+**Songwriting session:** for D1 to D8 and E1 to E11, write each as an **event with a place** (which bar, relative to which word or boundary) and the response you expect in the bars after, so J6 can test it without interpreting. Add any rule you hold about *preparation* (what must come before a moment for it to land).
+
+Ask: judging research: confirm J6 and say what CoCoPops can carry. Songwriting session: the event form of D and E.
