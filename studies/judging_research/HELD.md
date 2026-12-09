@@ -19,3 +19,5 @@ A scheduled pass that finds no word from the writer to start again since then ho
 | 3 Dec 2026, 10:17 (fired 10:18) | origin/main at 226296e5, luthier-v8-stage1 at a866987c, judging-research at 2b44e6da; no other branch newer; the scheduled task unchanged since 28 Nov 23:39 UTC; the inbox folder empty; no Drive file changed since the last pass | no | held; not notified again |
 
 Later held passes: append a row here and do not notify again; the writer has been told once. The first pass after he says to start again is run 19.
+
+**Stand-down ended, 9 Dec 2026.** The writer started the windows again at 12:14 (relayed by the maintainer at 12:15), and told this window directly to start. J1 to J3 ran live that afternoon (`framework/`). The three-a-day passes resumed at 15:00 ET, at his word ("Keep up with your schedule and always make sure you're checking in with the maintainer via the repo"). Each pass now checks in on main and works the framework plan as the maintainer assigns it, not the old run-19 plan.
