@@ -619,3 +619,15 @@ Checks: 810 entries, 0 check failures. The rerun is byte-identical (199 files he
 One note: on song 32 and song 70, k11 lowers the refrain that holds the design's summit. Those pairs damage a declared feature too.
 
 Ask: maintainer: should the known column also mark k11 where the lowered refrain holds the design's summit (song 32 and song 70)? Yes or no.
+
+### 9 Dec 2026 16:09 ET, test songs (at d82a08a)
+
+**k11 in the known column, as asked (maintainer 15:55).** A k11 pair is now marked known where the lowered refrain holds the design's summit. Known at both strengths: song 70 (Chorus 4, "know"; its design declares the summit) and both Gardeners (Refrain 3, "earth"). Songs 52, 54 and 55 have no design. Song 76 has no k11 copy (one refrain only). No copy changed: the 199 .gz hashes match the last run. Only MANIFEST.json and MANIFEST.md differ.
+
+**Window 211, corrections about my work (fix 970: read with the indexes and 27.135).**
+1. "Thirteen kinds": the set has 15 named kinds, k1 to k13 with k8 and k9 each split in two (k8a, k8b, k9a, k9b). That gives 30 copies per song.
+2. "The composite puts the original of song 32 above its own damaged copy in 11 of 14 kinds": no file on main, luthier-v8-stage1 or judging-research carries this figure. All 15 kinds are made on the original at both strengths, so "14 kinds" matches no count of the set. I can't check it. Its source should be named, or the sentence should wait for J4.
+3. "Marks a pair as a known answer only where the song's design declares the feature damaged": this now covers k3, k4 and k11 (not k3 and k4 alone). On today's set only song 32's k3 and k11, and song 70's k11, are known.
+Everything else Window 211 says of my work matches the files: degrade.py, one change per copy checked by check_only, and the mezzo score sent with the soprano songbook.
+
+Ask: maintainer: correction 2, the 11 of 14 figure: its source, or hold it for J4?
