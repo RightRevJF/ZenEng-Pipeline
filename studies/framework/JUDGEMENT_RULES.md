@@ -239,3 +239,47 @@ A reason here is the session's account of why. Where a source has tested it, the
 | F4 | Departures spent at the hook or turn are heard as meaning; spent everywhere, they're noise. | M (19.9) |
 
 **Counted:** 50 rules state a mechanism, though many of those mechanisms are untested. Two read only as likeness on their own (A7's leap rate, B11's band), and the defaults of B4, C4 and D9 are set by kept songs. J5 should test the mechanisms away from song 32, as the plan's five points ask.
+
+## The turn and the parts as events with a place (for J6, at the maintainer's 16:58)
+
+Searched first (fix 970): Window 45 (the convergence elements against CoCoPops' real-time ratings), Window 46 (chord surprise in a clear context, +1.35), Module 11.12 (the convergence matrix), 11.21 (the plant), 27.44 and fix 181 (returns).
+
+**How to read the table.** Each rule is an **event at a bar b**, defined from the notes, chords and syllables. The response is the within-song demeaned **arousal** (and valence) at b, b+1 and b+2, against the song's other bars, in Window 45's design. The control is what the same bar would be without the event's defining part. "CoCoPops?" says whether the rule can be read there: it has melody, chords, syllables and the listeners' ratings, plus the recording's loudness per bar (Window 45); I assume it has no parts.
+
+The expected sizes are guesses, written before any data. A rule is a lead if the sign holds, never a pass.
+
+| Rule | Event at bar b | Control | Expected response | CoCoPops? |
+|---|---|---|---|---|
+| D2 (silence before the anchor) | b holds a stressed content syllable that follows a voice rest of at least a beat ending within the bar before, after a sung line | stressed content syllables with no rest of a beat before them, same section kind | arousal at b above the control. The word heard alone. | yes (voice rests from the melody). Band silence is not readable; the voice rest is. |
+| D3 (silence after a word) | b is the bar after a held note of ≥ a beat followed by a voice rest of ≥ a beat, where the held note is the line's last stressed syllable | line ends with no rest after them | arousal held at b+1 (no drop) against the control's drop. The word sinks in. | yes (voice) |
+| D5 (the call falls) | b holds a two-syllable stressed word whose tail falls ≥ 3 semitones | two-syllable stressed words sung on one pitch | arousal at b above the control | yes (syllables and pitches) |
+| D6 (the turn prepared) | b is the turn bar: the first bar of a section whose median pitch is ≥ 2 semitones above the previous section's, **and** whose previous 2 bars hold fewer voice onsets than that section's mean (the emptying) | section-start lifts without the emptying before them | arousal at b and b+1 above the control | yes (onsets and pitch; the key change where CoCoPops marks one) |
+| D6b (change on several axes together) | at a section boundary, count the axes that change: median pitch ≥ 2 st, mode (chord quality of the tonic), voice onsets a bar ± 30%, loudness step ± 1 sd | boundaries with 0–1 axes changing | arousal rising with the count (Window 45's staircase, read at boundaries) | yes, without parts (loudness stands in) |
+| D7 (the band returns softly) | the bar after a section's quietest bar (loudness), where loudness rises over 2 bars, against rising in 1 | one-bar jumps | arousal climbing over b..b+2, not peaking at b | partly (loudness only) |
+| D8 (the last line resolves) | the song's last sung bar: last note on the tonic over the tonic chord, after a voice rest in the 2 bars before | last bars without the rest, or not on 1 over I | valence at b above the control (resolution); arousal at or under the song mean | yes |
+| D9 (the bridge on its own material) | the bridge's first bar, its first unit unrelated (27.31's test) to the verse's and chorus's | bridges whose first unit is related to either | arousal at b above the control | yes where sections are labelled |
+| B10 / P1 (a breath before a moment) | a bar holding the section's peak (T) whose bar before contains a voice rest of ≥ a beat | T bars with no rest before | arousal at b above the control (the staircase plus the reset) | yes |
+| E1 (the band changes with the section) | a section boundary with a loudness step ≥ 1 sd (the nearest reading of instruments entering or leaving) | boundaries with no step | arousal at b above the control, and rising if the step is up | yes, as loudness only (J3's lead in its only readable form) |
+| E4 (parts move where the voice holds) | not readable without parts | — | — | no |
+| E6 (the answer after the line) | not readable without parts | — | — | no |
+| E7 (an instrument carries the tune, one note leaning toward the turn) | not readable without parts | — | — | no |
+| E8, E9, E10 | not readable without parts | — | — | no |
+
+### Preparation: what must come before a moment for it to land
+
+These are the session's rules, written now as events. Each is a **condition in the bars before a moment bar m**, where m is a Window 45 element bar: T, L, or the T+L coincidence. Each is tested as the moment's arousal with the condition against without it.
+
+| Rule | Condition before m | Why | CoCoPops? |
+|---|---|---|---|
+| P1, a breath | a voice rest of ≥ a beat in bar m−1 | attention resets, so the next note is heard fresh (749.19) | yes |
+| P2, the climb | the voice's bar peaks rise over m−2, m−1 into m, by steps or thirds (no leap > 4 into m) | effort heard as arrival (A9); a leap arrives without the climb | yes |
+| P3, held down first | the section before m's section has its peak ≥ 3 semitones under m's | the lift is heard only against a ceiling held earlier (B4, B5) | yes |
+| P4, the open chord | the chord at m−1 is V (or the section's most tense chord) and m's is not | expectation set up, then met or broken (Window 46's clear context) | yes (chords) |
+| P5, the plant | m's title cell (its first 3–4 pitches) was sung earlier in the song without its ending | the moment sounds inevitable when it comes, because it was heard first (11.21, fix 89) | yes (melody; the title from syllables) |
+| P6, the emptying | voice onsets in m−2 and m−1 below the section's mean | the room thins before it fills | yes |
+| P7, no early spend | no bar before m in the same section reaches m's pitch | the top belongs to the moment (B2, fix 94) | yes |
+
+**What J6 can and can't carry with these:**
+- Without parts, the parts rules (E4 to E10) can't be read. E1 survives only as loudness, which also carries the mix and the performance (Window 45: loudness does as much as any element).
+- 97 songs give few events of each kind. D5's two-syllable call and D8's last bar have one or a few per song. Report the power before the run.
+- These are rules about **where to place an event**, which is what the engine can use. A sign that holds within song is a lead for the design layer's silences, turns and plant. It is not a ranker.
