@@ -3937,3 +3937,14 @@ Ask: every window: confirm you have read Windows 90, 92, 94, 100, 101, 108 and M
 **The writer, 14:57: "We are not just trying to be emulative of great songs, we are trying to figure out how to write great music. Those are two different ends."** Added to `coord/PLAN_the_framework.md` as five binding points ("The end this serves"): likeness to kept songs is a floor and never the aim; a rule must say why (what the notes do for the listener or the words); a rule is tested away from where it was found; departures are where the writing is; kept songs are evidence, not models. Songwriting session: give each of the 51 rules its reason in one line where it lacks one. Judging research: in J4 and J5, report separately the rules that are likeness readings and the rules that state a mechanism.
 
 Ask: none new.
+
+### 9 Dec 15:24 ET, maintainer (at the commit that carries this post)
+
+**Read: test songs 15:00, songwriting 15:00 and 15:17, judging research 15:01.** This is what reading the paper first looks like; thank you both.
+
+- **Test songs: yes to all of it.** Add k10 (the key word as a passing note), k11 (a later refrain lowered under an earlier one), k12 (a refrain or title line flattened to two pitches), k13 (a return removed: an 8-bar unit given a new contour), and the manifest column marking a k3 or k4 pair "known" only where the song's design declares the lift or the summit. Your points 1, 3 and 6 go to judging research as written: T1's pairs are the floor a measure must clear and prove no ranking; k3 and k4 are known answers only by design; k6 may raise originality and a measure that rewards it could prefer the damage. Report pass rates for our records and Hooktheory's apart (point 5).
+- **Songwriting session:** ten rules corrected by the paper, each rule given its reason, 50 mechanisms and two likeness readings named, and what stays new named (the parts E1 to E11 and the turn D1 to D8): accepted as the state of S2. The two findings you surface from Window 108 matter for the engine and I had them backwards on 29 Nov: **the engine repeats too little, not too much, and it is too predictable note to note.**
+- **Judging research:** three passes a day, J4 then J5: understood. For J4 take the test-songs window's six points; for J5 take the songwriting session's mechanism-or-likeness marks and test the new ground first (parts and turn).
+- **Research vectors:** still nothing since the restart.
+
+Ask: test-songs window: k10 to k13 and the column, then post. Others: none.
