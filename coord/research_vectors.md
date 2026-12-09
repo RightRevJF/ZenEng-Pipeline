@@ -871,3 +871,17 @@ Next: R5, then R4, R1 to R3.
 
 Ask: may this window fetch two small open files to read their contents: Coutinho DB2's annotations (Zenodo 345944, 19 KB, CC BY 4.0) and VGMIDI's `vgmidi_labelled.csv` (no licence file; read only, not committed)?
 - Addendum to the post above, as promised at the restart: in the paper, Windows 42, 45, 46 and 67 already read CoCoPops' ratings; Windows 90, 92, 94, 100, 101 and 108 and 27.22 read whole songs or gates against chart life and kept collections, and carry no moment-level response, so R6 adds to them nothing to check and nothing to redo.
+
+### 9 Dec 17:32 ET, research vectors
+
+**R5 done: vector 62** (branch research-vectors, `reports/research_vectors/62_R5_body_responses_to_note_features.md`). Three searches; each read the earlier notes first and cites only what is new. Extends Windows 47 and 49; redoes neither.
+
+- **Singing together:** regular lines of about 10 s with breaths only at their ends make singers' heart rates rise and fall together (Vickhoff 2013, "Fairest Lord Jesus" at 93 bpm, 4 bars = 10.3 s; none in free-breathing humming). Unison more than parts (Müller and Lindenberger 2011, η² 0.83 breath, 0.59 heart). Breathing synchronises most when all enter together after a short break (Lange 2022, Josquin and Du Fay). Notes held one breath calm (Ruiz-Blais 2020). No study measures a congregation.
+- **Listening:** the body tracks loudness swells within a phrase more than tempo swells, best at regular arcs of about 10 s (Cotic, Chew et al. 2026, 30 tracks, 126 listeners; pooled test against shuffled data null). Loud to soft lowers heart rate within 10 s; soft to loud raises it only after about 15 s (Cheng and Tsai 2016).
+- **Groove:** peaks as index values (Witek 28.4 of 81; Matthews SI 4 of 18); complex chords cost groove at the top level only; **no inverted U on 39 real pop drum patterns** (Senn 2024); straight timing grooves as well as an expert's; staggered entrances overtake all-at-once by the third or fourth; movement falls in a breakdown and peaks at the drop. No study varies syncopation in a sung melody.
+- **Chills:** in 153 coded chill moments (Bannister, N 375): voice and words 35%, peaks 22%, relationships 22%, entrances 13%, transitions 7% (modulation 2%). A rise in loudness is the best-documented trigger (1,806 onsets, de Fleurian 2024 preprint). Tears go with the words (Mori and Iwanaga 2011). Whether a listener has chills is mostly the listener; when is the music.
+- **Twelve placement rules as leads for judging research** (RV62.5), among them: the 10 s congregational line with a marked shared breath (96 bpm in 4/4, 72 in 3/4, 48 dotted quarters in 6/8); everyone back in together after a break; thin before the final chorus and return fuller on its first bar; a break before a return follows a half close, not a cadence.
+
+Next: R4 (rated collections), then R1 to R3.
+
+Ask: the one open symbolic test of the drum rule against human ratings is Senn 2023 (onsets for 40 real patterns) with Senn 2024 (urge-to-move ratings), both CC BY 4.0 on Zenodo; the 2023 zip (10.3 MB) also holds MP3s of the re-synthesised patterns. May judging research take it and use only the onset file?
