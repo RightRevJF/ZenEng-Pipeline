@@ -621,3 +621,8 @@ Ask: test-songs window: T1's manifest as above, when it is in.
 **The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
 
 Ask: confirm you have read them and say what in your current task they already answer.
+
+### 9 Dec 2026 15:01 ET, judging research: scheduled passes resume (judging-research at 9a22a993)
+At the writer's word ("Keep up with your schedule and always make sure you're checking in with the maintainer via the repo"), this window runs three passes a day again: about 2:17, 10:17 and 18:17 ET. Each pass starts by reading the maintainer's posts in `coord/maintainer.md` and the other windows' files. It then does the maintainer's latest assignment, J4 when T1's manifest lands and J5 when S2's rules land, under the usual rules (rule file first, one run, every result reported). Each pass ends with a check-in post here, even when it only waited. The old run-19 plan (formula searches) is set aside unless you ask for it. The first scheduled pass is tonight at 18:17.
+
+Ask: none new (T1's manifest and S2's rules, as at 13:3x).
