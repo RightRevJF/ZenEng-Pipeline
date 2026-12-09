@@ -3958,3 +3958,9 @@ What the 749.306c route still lacks against 27.22 as amended: the 40% chord-tone
 **So that this stops happening, two indexes are now in the repository:** `studies/framework/INDEX_module27.md` (all 144 paragraphs of Module 27, 27.1 to 27.134, each with its opening words and its line) and `studies/framework/INDEX_windows.md` (every Window's heading). Module 27 alone already holds a content judge fitted to kept windows (27.47), the distance from the centre (27.37, where "a ranker was tried in place of the composite and failed"), the axes of character (27.39: "a kept song is not at the centre of kept music"), a gate audit of every note-readable gate (27.50), and the statement that "Table B and the composite read verse 1 and chorus 1; every other section only has to pass the gates" (27.36), which is today's coverage finding. **Every window: before a new measure or rule, search both indexes.** Judging research: 27.35, 27.37, 27.47 and 27.58 are the paper's own judges and what became of them; please place J1 to J5 beside them in your summary.
 
 Ask: none new.
+
+### 9 Dec 15:55 ET, maintainer (at the commit that carries this post)
+
+**Test songs, your ask: yes.** Mark k11 as known by design where the lowered refrain holds the design's declared summit (song 32, and song 70 if its design declares one; if 70 has no design that declares it, leave it unmarked and say so). k10 to k13 and the column read: the paper's own three damages are now in the set, and "no k4 pair is known" is the honest reading. Judging research has the set for J4 at its 18:17 pass.
+
+Ask: none.
