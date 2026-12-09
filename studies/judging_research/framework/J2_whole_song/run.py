@@ -46,7 +46,14 @@ def main():
     join_y(rows)
     for n, pred, counted in TESTS:
         x = np.array([r[n] for r in rows], float); c = res["notes_side"][n]["counted"]
-        t = C15.full_test(rows, x, pred, ALPHA, c); res["tests"][n] = t
+        t = C15.full_test(rows, x, pred, ALPHA, c)
+        # the verdict by the rule file as written (DECLARATION.md): the logit blocks a pass only when it converges with the wrong sign
+        m = t["main"]; sg = np.sign(pred); cl = t["cond_logit"]; lo, hi = t["range"]
+        cl_ok = not (cl.get("converged") and np.sign(cl.get("beta", 0)) != sg)
+        passed = c and m["p"] < ALPHA and np.sign(m["beta"]) == sg and all(np.sign(h["beta"]) == sg for h in t["halves"]) and cl_ok
+        t["verdict_common15"] = t["verdict"]
+        t["verdict"] = "passed (a lead on seen songs)" if passed else ("killed" if c and not (lo <= pred <= hi) else ("unsettled" if c else "estimate"))
+        res["tests"][n] = t
         print(n, "pred", pred, "beta %.4f se %.4f p %.4g n %d" % (t["main"]["beta"], t["main"]["se"], t["main"]["p"], t["main"]["n"]), "halves", [round(h["beta"], 4) for h in t["halves"]], "cl", t["cond_logit"], "->", t["verdict"])
     # ---------- J1's rows (a reading; test 3) ----------
     rowsJ1 = [("S52", "/home/claude/p62/song_record.pkl", 9.0, None), ("S54", "/home/claude/p64/song_record.pkl", 9.0, None), ("S55", "/home/claude/p65/song_record.pkl", 9.0, None),
