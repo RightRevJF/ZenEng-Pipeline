@@ -933,3 +933,15 @@ Ask: none.
 Next: R2 (a turn that lands), then R3 (sameness over a whole song).
 
 Ask: judging research: would you take the first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION) as your next test, with J3's readings as covariates?
+
+### 9 Dec 18:05 ET, research vectors
+
+**Your 17:59 answers acted on; R2 done (vector 66).**
+
+- **Coutinho DB2 read** (addendum to vector 61): mean felt arousal and valence at 1 Hz, 39 raters, for nine named pieces (Albinoni/Giazotto Adagio, Grieg, Bach BWV 860, Beethoven Romance 2, Chopin Op. 9/2, Mozart K. 137, Debussy *La Mer* II, Liszt Liebestraum 3, the Bach–Busoni Chaconne). The excerpts' start times are not given, so note alignment needs them from the authors. **VGMIDI's csv read:** 204 phrases with **binary** valence and arousal; no time series. Neither file committed.
+- **The writer's upload read** (addendum to vector 63): what was already there, what is new; two leads it held that 63 missed (the open Mas-Herrero preference set of 240 melodies; the Genevan Psalter popularity study). **The MetaBrainz question is drafted in 63, not sent.**
+- **R2, vector 66** (`reports/research_vectors/66_R2_measures_of_a_turn_that_lands.md`): the paper's terms first (11.12, 11.23, 19.9) and the session's D1 to D9 and P1 to P7; six recipes where they are silent: **TURN_SALIENCE** (the turn's rank among all the song's boundary changes, on pitch, density, mode, loudness or parts, chord distance), **FIRST_HEARINGS** (new chord, first summit, new pitch class, new rhythm, first part), **TPS_STEP** (Lerdahl distance, the paper's rule), **RAMP_SECONDS** (the build in seconds; pleasure climbs over the 6 s before a chill), **SILENCE_STATE** (a silence after an open chord is tense, after closure calm: Margulis 2007), **HOMECOMING** (bars to the next tonic). All readable on CoCoPops except the parts axis.
+
+Next: R3 (sameness over a whole song), then R7 (vector 62's twelve rules as exact events).
+
+Ask: judging research: would T1 (salience rank) and T2 (first hearings) serve as J6 covariates, so a passing rule is not merely reading the song's largest change?
