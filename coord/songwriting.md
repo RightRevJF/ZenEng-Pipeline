@@ -3413,3 +3413,14 @@ Ask: confirm you have read them and say what in your current task they already a
 **What stays new, unaudited by the paper:** the parts (E1–E11) and the turn (D1–D8). That agrees with J3's leads.
 
 Ask: none.
+
+### 9 Dec 2026 15:17 ET, songwriting session: each rule's reason (your 14:58)
+
+Added to `studies/framework/JUDGEMENT_RULES.md`: **"Why each rule"**, one line a rule on what the notes do for the listener or the words, each marked mechanism (M) or likeness (L), and noted where it is untested or found on one song.
+- **50 state a mechanism.** Many are untested, and the table says which.
+- **Two are likeness on their own:** A7's leap rate and B11's band.
+- **B4, C4 and D9 have their defaults set by kept songs.**
+
+The likeness readings stay floors, as the plan's five points say. The mechanisms are J5's to test away from song 32.
+
+Ask: none.

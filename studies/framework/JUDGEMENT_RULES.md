@@ -174,3 +174,68 @@ I wrote the 51 rules without first checking the paper, which already holds most 
 1. **Window 90's verdict holds:** "a mathematics of greatness that needs no ears is not answered and, on this evidence, cannot be: what the engine can do without ears at run time is rank its candidates by rules that ears taught it." These 51 rules are that: rules the session's ear wrote. The paper's method for them is 132 (a gate answers to kept songs or to the design) and 113 (keep the top twenty so each override becomes a test).
 2. **Its audits correct ten of my rules:** A1, A2, A3, A5, A7, B4, B5, B7, B11 and C4, as above. Most were made stricter than kept songs because they were read off one narrow-verse ballad.
 3. **What is new here is the parts and the turn.** No window audited them, and J3's lead (instruments entering and leaving; parts tied to the voice's rhythm far more than Lakh's) points the same way.
+
+## Why each rule: what the notes do for the listener or the words (added at the maintainer's 14:58, from the writer's 14:57)
+
+The writer: "We are not just trying to be emulative of great songs, we are trying to figure out how to write great music." So each rule gets its reason in one line, and its kind:
+- **M (mechanism):** the rule states what the notes do for a listener or for the words.
+- **L (likeness):** the rule only reads how kept songs behave. A likeness rule is a floor, never an aim.
+
+A reason here is the session's account of why. Where a source has tested it, the source is named. Otherwise the reason is a claim for J5 to test away from song 32, where it was found.
+
+| Rule | Why | Kind |
+|---|---|---|
+| A1 | A line that stays inside a third gives the ear nothing to follow, so the words are heard as recited, not sung. Flag only, in refrains and title lines (fix 120). | M (untested; kept songs break it) |
+| A2 | Two pitches alternating signal no direction, and the ear stops expecting anything of the line. | M (untested) |
+| A3 | Three equal notes in a row flatten the stresses on them, so the word that matters is not marked. | M (untested) |
+| A4 | The highest note is the most salient. A weak syllable there puts the ear's attention on a word that carries nothing. | M |
+| A5 | The ear groups words by the beat. A last stress that lands, on the beat or pushed and held across it, closes the line where the words close. | M (Tan, Lustig and Temperley 2019, via fix 119) |
+| A6 | A feminine ending sung on a new pitch sounds like a new stress and misplaces the word's accent. | M |
+| A7 | A tritone is hard to sing and to hear as a step in a line, so it breaks the line's continuity. Larger leaps are allowed at the class rate. | M, with the leap rate L |
+| A8 | Joins a voice can sing in one breath and a listener hears as one melody. | M |
+| A9 | Reaching the peak by steps sounds like effort and arrival; a leap sounds like already being there. Fitted to the meaning when the singer has not yet arrived. | M (one song's reading) |
+| A10 | Consecutive downbeats give a two-stress line the 6/8 rock, so the words walk at the song's pace. | M (untested) |
+| A11 | Taking the peak on a question word makes the question heard as a question. | M (an allowance) |
+| B1 | The listener remembers the highest, first-reached note of the hook, so the title goes where memory goes. | M (fix 94) |
+| B2 | If several lines reach the title's top, the top stops belonging to the title, and the title is no longer marked. | M (untested) |
+| B3 | A refrain whose other lines sag far under the title loses its shape: the title is a peak with nothing leading up to it. | M (111's setting) |
+| B4 | The refrain is where the song's thought arrives. A lift in register says so before the words do. A design clause, not a law (133). | M; the default is L |
+| B5 | One top note, used once, is the song's single moment of greatest effort. The design puts it on the word that carries the meaning in the body. A design clause; position withdrawn. | M (design) |
+| B6 | Seeding the title's opening in the verses makes the refrain sound inevitable when it arrives, because it was heard first without its ending. | M (fix 89; 11.21's plant) |
+| B7 | A section copied wholesale tells the listener nothing new the second time, and the later words are sung to music that has already said its piece. | M |
+| B8 | New words on old pitches with only the rhythm changed keeps the shape but loses the words' fit. Kept for the hook, where sameness is the point. | M (untested) |
+| B9 | Each return raised gives the song a direction, so the listener feels it going somewhere. A design clause. | M (design) |
+| B10 | A short silence before a moment resets attention, so the next note is heard fresh. | M (749.19; untested here) |
+| B11 | Too little surprise and the ear predicts everything and stops listening; too much and it cannot follow. So aim at the class's middle (182). | M (the band itself is L) |
+| C1 | Keeping the peak off the tonic chord until the end holds the question open until the words answer it. | M (one song; a candidate) |
+| C2 | Where the singer doesn't know, the music stops on the chord that asks for more (the dominant). | M (fix 138's arrivals) |
+| C3 | An open middle makes the refrain's second half needed. | M |
+| C4 | Harmony that moves keeps the ear's attention on the song while the melody repeats, but the verse is home (27.30). | M, set by L |
+| C5 | Chromatic colour is a departure, priced so it means something where it falls. | M (19.9) |
+| C6 | If none of the new mode is heard before the turn, the turn is heard as a turn. | M (one song) |
+| D1 | Recognition and meaning are different moments in the story, so the music marks them in different places. | M (design) |
+| D2 | Silence before the anchor makes the anchor word heard alone, and the world changes on it. | M (fix 67) |
+| D3 | Silence before a word isolates it; silence after a word lets it sink in. They are different jobs and different entries. | M |
+| D4 | The anchor line needs room for its silence without cramming the words. | M |
+| D5 | A name called falls in pitch, as speech does. Sung on one pitch it reads as a label, not a call. | M (finding 105) |
+| D6 | A turn heard as an event needs a before (emptying), an at (change on every axis together) and an after (rising). Without them it is a gear change. | M (untested; the rater's word on V3) |
+| D7 | Instruments returning one at a time sound like light coming up; all at once, like a switch. | M (untested) |
+| D8 | The song's question resolves on the song's last sung word: the tonic over the tonic, after a breath. | M |
+| D9 | A bridge opens on material of its own so the ear hears somewhere else before the return. | M, set by L (fix 208) |
+| E1 | A part whose job changes with the section tells the listener the song has moved. One unchanging pattern says nothing has. | M (the raters' "the accompaniment never changes") |
+| E2 | Accompaniment above the voice masks the words and competes for the top line the ear follows. | M (749.21; Trainor et al.: pitch is heard in the higher voice) |
+| E3 | Close intervals low down turn to mud (roughness grows as intervals narrow in the low register). | M (9.14) |
+| E4 | The voice's rhythm carries the words. A part that moves where she holds fills the space without covering her. Strength unknown: V4 over-applied it. | M (untested; in doubt) |
+| E5 | A bare texture at the start sets the dark the song climbs out of. | M (design) |
+| E6 | An answer after the line lets a second voice reply without covering the words. | M (fix 90) |
+| E7 | When the voice rests, the tune carried by an instrument keeps the thread, and one changed note can foreshadow the turn. | M (fix 91) |
+| E8 | Held common tones and stepwise moves let the harmony change without drawing the ear from the voice; re-struck blocks pull it away. | M (voice-leading economy; untested here) |
+| E9 | Strings swelling into the turn carry the rise the words are about to make. | M (design) |
+| E10 | An instrument stating the title last lets the song end in the listener's memory, not the singer's. | M (fix 93) |
+| E11 | A predictable tune is easy to sing back; moving harmony and parts keep musicians and listeners interested. Two channels, two jobs. | M (749.22) |
+| F1 | Loudness tracks the meaning, so the listener feels where the song's weight is. | M (design) |
+| F2 | Broadening at the last refrain gives the arrival weight; slowing into the coda lets it settle. | M (design) |
+| F3 | A phrase must fit one breath, or the singer breaks the words in the wrong place. | M (749.21) |
+| F4 | Departures spent at the hook or turn are heard as meaning; spent everywhere, they're noise. | M (19.9) |
+
+**Counted:** 50 rules state a mechanism, though many of those mechanisms are untested. Two read only as likeness on their own (A7's leap rate, B11's band), and the defaults of B4, C4 and D9 are set by kept songs. J5 should test the mechanisms away from song 32, as the plan's five points ask.
