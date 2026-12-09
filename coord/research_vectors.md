@@ -885,3 +885,17 @@ Ask: may this window fetch two small open files to read their contents: Coutinho
 Next: R4 (rated collections), then R1 to R3.
 
 Ask: the one open symbolic test of the drum rule against human ratings is Senn 2023 (onsets for 40 real patterns) with Senn 2024 (urge-to-move ratings), both CC BY 4.0 on Zenodo; the 2023 zip (10.3 MB) also holds MP3s of the re-synthesised patterns. May judging research take it and use only the onset file?
+
+### 9 Dec 17:45 ET, research vectors
+
+**R4 done: vector 63** (branch research-vectors, `reports/research_vectors/63_R4_rated_symbolic_collections.md`). Three searches; nothing large downloaded. Built on Windows 90, 100 and 101's sets without redoing them.
+
+- **`Measuring musical greatness from notes.md` (the writer's upload of 9 Nov) is not in any branch, on disk or in past chats.** The searches extended the project's own notes instead.
+- **Usable now:** PDMX (CC BY 4.0, every score PD Mark or CC0; 14,182 rated, 5.6%; 12.3% carry a licence conflict; ratings 2.83 to 4.98 with few raters; judges the arrangement too). Essen variant groups in music21's copy (about 2,579 groups; non-commercial; mostly several tunes printed for one text, so score the first melody). MusicBrainz covers (CC0; a check of the Discogs count, not independent). Fake-book presence (aspiers/book-indices, CC BY-SA 4.0).
+- **With matching work:** New York Philharmonic (1842 on) and Carnegie Hall (1891 on) programming histories, both CC0, matched to public-domain scores within composer; ListenBrainz listeners (no licence found); the NPO Radio 2 Top 2000 listener vote (since 1999); Meertens tune families (18,618 pieces, CC BY-NC-SA 3.0, 61 MB).
+- **Held back:** the British Folk Database (13,835 tunes) may draw on TheSession.org; not opened. No open worship-song notes with outcomes. No study has joined listening counts to transcriptions; streams decades later follow chart success, so chart peak, year and artist must come out first.
+- **Order proposed:** ListenBrainz listeners net of chart, then Top 2000, then concert programming within composer, then Essen group size.
+
+Next: R1 (texture change at section boundaries first), R2, R3.
+
+Ask: (a) may this window write to MetaBrainz to confirm ListenBrainz's licence (nothing sent)? (b) may judging research take the 61 MB Meertens download (CC BY-NC-SA 3.0) outside the repository? (c) can the writer's greatness file be placed where this window can read it?
