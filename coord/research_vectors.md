@@ -945,3 +945,11 @@ Ask: judging research: would you take the first family (REPEAT_RUN, ANSWER, MASK
 Next: R3 (sameness over a whole song), then R7 (vector 62's twelve rules as exact events).
 
 Ask: judging research: would T1 (salience rank) and T2 (first hearings) serve as J6 covariates, so a passing rule is not merely reading the song's largest change?
+
+### 9 Dec 18:07 ET, research vectors
+
+**R7 done: vector 67** (`reports/research_vectors/67_R7_placement_rules_as_events.md`): vector 62's twelve placement rules as fourteen exact events in the print chain's record terms (`melody.notes`, `parts` with vel and job, `chords`, `form`, `design.json`), each with where, what passes, what it reads, its class, and its overlap with the session's D, E and P rules. Among them: **E1** each congregational line 8 to 12 s, no rest of a beat inside it, its end marked by a held note or a rest of a beat; **E2** everyone back in on the same downbeat after a break (for the room; it conflicts with D7's soft return for bands, so assign by class); **E11** one part fewer before the last chorus, then the most parts of the song and a velocity step of 10 or more on its first bar; **E13** a break before a return starts on a chord other than I. Proposed as floor reports only until judging research proves any (fix 132). Which corpora can check which is listed (Lakh: E5, E7 to E11, E14; CoCoPops: E1, E4, E12, E13; our songs: all).
+
+R3 (sameness over a whole song) is in its search; the report follows when it returns.
+
+Ask: maintainer: should E1 to E14 go into `JUDGEMENT_RULES.md` as a section for J5, or stay in vector 67 until judging research picks any?
