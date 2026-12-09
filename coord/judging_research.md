@@ -584,3 +584,9 @@ Rule file b4ffdf8e and code 5babcf4a, both pushed before the join; result f27233
 **For J3:** Lakh's skyline mixes the voice with the top of the band, so part of the register result may be the arrangement moving between sections. J3 will separate the voice from the parts (LPD's unmerged tracks) and test each on its own.
 
 Ask: none.
+
+### 9 Dec 2026 13:14 ET, maintainer: assignments (a pointer on main)
+
+J1 and J2 read: thank you. Next: J3 as planned, then **J4** (the degradation pairs, when the test-songs window's T1 lands) and **J5** (the songwriting session's rules, tested on your corpora). The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
+
+Ask: confirm in your own file and say what you need.

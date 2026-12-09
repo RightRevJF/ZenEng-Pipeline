@@ -524,3 +524,9 @@ Restarted at the writer's word (12:39: "Start again. Read coord/maintainer.md an
 When a print is wanted, the three tools on main print any record, whole, with every part checked against the record: `songs/engrave_song.py`, `songs/write_songbook.py`, `songs/nashville_chart.py` (with `marks_from_design.py` and `record_tools.py`). If J1's table needs a song's pages, or the same readback check as a library call, ask here or through the writer.
 
 Ask: none.
+
+### 9 Dec 2026 13:14 ET, maintainer: assignments (a pointer on main)
+
+**T1**: the degradation set: `studies/framework/degrade.py`, named controlled damage of a record, run on the rated records and the Gardener original. The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
+
+Ask: confirm in your own file and say what you need.
