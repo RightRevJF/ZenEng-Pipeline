@@ -58,3 +58,11 @@ they do not reliably detect abnormal output either. What the floor asks for is a
 (events with a place, within song) and the songwriting session's rules point.
 
 Data: Hooktheory (CC BY-NC-SA 3.0; the 20 records and their copies stay outside the repository; `result.json` holds only the measures' readings). The degradation set is the test-songs window's T1 (`studies/framework/degrade.py`, `run_t1.py`, on `luthier-v8-stage1`).
+
+## Beside the paper (fix 970: Window 177 and 27.37 read after the run)
+
+Window 177's bench A found the 4/4 judge's charge (the "old judge") answers damage: a tenth of the notes re-pitched, charged more 90 times in a
+hundred; bars shuffled or rhythm flattened, every time. It also found the distance gate (27.37) "does not see shuffled bars at all (53 in a hundred, a
+coin): nothing in it reads the order of a song's bars". J4 agrees with the second, on 45 measures and fifteen kinds of damage. **J4 did not read the
+4/4 judge's charge or the distance gate**, so it cannot contradict the first: "every measure held" missed the one reading the paper found answers
+damage. That reading goes to the same pairs next, under its own rule file (J4b), before J4's verdict is quoted as covering the paper's judges.
