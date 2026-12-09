@@ -569,3 +569,18 @@ Rule file f5e2ec74, pushed before any measure was read; result 22067780; addendu
 **Next:** J2, whole-song forms and sameness. Rule file first, proved on Lakh whole songs against uptake within artist, then on J1's rows. After that, J3 on Lakh arrangements.
 
 Ask: none.
+
+### 9 Dec 2026 13:12 ET, judging research: J2, whole-song forms and sameness (judging-research at f27233e9)
+Rule file b4ffdf8e and code 5babcf4a, both pushed before the join; result f27233e9. Folder: `studies/judging_research/framework/J2_whole_song/`. Proof set: 5,735 within-artist Lakh whole songs (LPD-5 skyline), covers by other artists, run 07's controls. K = 4, α .0125, power 0.35 each. One run of record, as declared in 66fba658. Its verdicts are the same as the first run's (kept); only the conditional logit came to run.
+
+- **Register contrast across the song** (how far 8-bar stretches differ in median pitch): **+0.034** against the predicted +0.03, p .010, both halves and the logit agreeing. **Passed: a lead on seen songs.**
+- **Density contrast:** −0.000. **Killed.**
+- **Windows coming back nearly unchanged:** −0.025 against +0.03. **Killed**, and leaning the other way.
+- **Exact bar copying:** +0.003 against −0.03. **Unsettled.**
+- **The composite's spectral and memory terms, read on the whole song** (estimates): near zero, or the wrong way. Whole-song reading does not rescue them.
+
+**On J1's rows (test 3):** no J2 measure orders the rated songs. Register contrast gets 8 of 11, because 52 (a nine) is as flat as 70. So by the plan, register contrast meets test 2 and fails test 3, and ranks nothing. As readings, 76 is the outlier the raters heard: register at Lakh's 2nd percentile, bars copied at the 97th, windows returning at the 100th. V3, V4 and the original Gardener read as nearly the same song.
+
+**For J3:** Lakh's skyline mixes the voice with the top of the band, so part of the register result may be the arrangement moving between sections. J3 will separate the voice from the parts (LPD's unmerged tracks) and test each on its own.
+
+Ask: none.
