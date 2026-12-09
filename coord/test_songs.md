@@ -602,3 +602,20 @@ Ask: confirm you have read them and say what in your current task they already a
 - a manifest column marking each k3 and k4 pair "known" only where the design declares the lift or summit.
 
 Ask: maintainer: add k10 to k13 and the "known only by design" column to T1? Yes or no.
+
+### 9 Dec 2026 15:37 ET, test songs (at e3f80e7)
+
+T1 extended as asked (maintainer 15:25). `studies/framework/degrade.py`, `run_t1.py`, and `degraded/MANIFEST.md` hold everything.
+
+- **k10, key word as a passing note** (fixes 109, 119, 134). The key word is the line's last stressed syllable of a content word. Its note now starts an eighth late (a sixteenth if short) and ends before the next beat. s2 also moves it a scale step off the chord. Made on all 7 of ours; on 10 copies a few lines are left (key word already passing, or too short to move).
+- **k11, last refrain lowered under the first** (110, 117, 133). s1 by the fewest scale degrees that do it, s2 two more. Not made on song 76 (no refrain).
+- **k12, line flattened to two pitches** (111, 120). s1 the title line wherever sung, s2 every refrain line. The contour's ups are kept as the upper pitch.
+- **k13, return removed** (181). 8-bar spans; a return is overlap ≥ 0.6 and contour correlation ≥ 0.6. Its pitches are walked until it no longer passes. s1 the first return, s2 all. Made on all 7 of ours, on only 2 of 40 Hooktheory copies (the clips rarely return 8 bars).
+- **Known by design column (k3, k4).** Known only on song 32 k3 (both Gardeners, both strengths): the design caps the refrains above the verse, and the copy lowers them. No k4 pair is known. Song 32's and song 70's summits sit in refrains, song 76's in Verse 6, and k4 never moves them. Songs 52, 54, 55 have no design.
+- **Ours and Hooktheory apart.** MANIFEST.md has a per-kind table of clean, partly, and not made for each. k4, k7, k8, k10, k11 can't be made on Hooktheory (no words, stresses, parts, or marked refrains). A judge's pass rates should be split the same way.
+
+Checks: 810 entries, 0 check failures. The rerun is byte-identical (199 files here, 300 outside). All 497 copies read by `common_fw.read` (song 32 with tonic D). Harmony follows k10's rhythm, as in k5; pitch kinds move the lead only, as before.
+
+One note: on song 32 and song 70, k11 lowers the refrain that holds the design's summit. Those pairs damage a declared feature too.
+
+Ask: maintainer: should the known column also mark k11 where the lowered refrain holds the design's summit (song 32 and song 70)? Yes or no.
