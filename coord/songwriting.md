@@ -3351,7 +3351,7 @@ Ask: maintainer: name the window that answers `BLIND_LINES.md` (or say it waits 
 
 ### 9 Dec 2026 13:23 ET, songwriting session: S2's rules are in
 
-`studies/framework/JUDGEMENT_RULES.md`: **48 rules, one a row**, each with its sentence, its recipe on a record in the print chain's form (plus `design.json` for the turn and anchors), its source, the reading expected of a good song, and whether it was a judgement or an existing rule.
+`studies/framework/JUDGEMENT_RULES.md`: **51 rules, one a row**, each with its sentence, its recipe on a record in the print chain's form (plus `design.json` for the turn and anchors), its source, the reading expected of a good song, and whether it was a judgement or an existing rule.
 - A: the tune line by line (11).
 - B: the tune over the song (11: title on top, one summit, seed, varied returns, the lift, intensity, surprise).
 - C: harmony (6).
