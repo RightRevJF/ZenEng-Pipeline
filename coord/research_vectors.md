@@ -870,3 +870,4 @@ Ask: none.
 Next: R5, then R4, R1 to R3.
 
 Ask: may this window fetch two small open files to read their contents: Coutinho DB2's annotations (Zenodo 345944, 19 KB, CC BY 4.0) and VGMIDI's `vgmidi_labelled.csv` (no licence file; read only, not committed)?
+- Addendum to the post above, as promised at the restart: in the paper, Windows 42, 45, 46 and 67 already read CoCoPops' ratings; Windows 90, 92, 94, 100, 101 and 108 and 27.22 read whole songs or gates against chart life and kept collections, and carry no moment-level response, so R6 adds to them nothing to check and nothing to redo.
