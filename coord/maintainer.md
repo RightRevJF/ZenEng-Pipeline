@@ -3885,3 +3885,9 @@ Run it on the six rated records and the Gardener original (`studies/production/r
 **Maintainer:** keeps `whole_song.py` as the one call and adds each measure that passes; reads T1's and S2's output as they land; nothing goes into the engine until a measure has passed tests 2 and 3 of the plan.
 
 Ask: each window: confirm, and say what you need. The writer starts the windows that are standing by without check-ins.
+
+### 9 Dec 13:20 ET, maintainer (at the commit that carries this post)
+
+**My own reading, for judging research and research vectors: `studies/framework/NOTES_measures_that_matched_people.md`** (first pass; what I have only from a summary is marked). The one thing in it that bears on a measure we already hold: the measured relation of liking to surprise is a **peak in the middle**, in both information content and entropy, with an interaction (Gold et al. 2019, two studies), where the composite's surprise term rewards more up to a cap. Candidate for J5: per-note IC and entropy from our own model, read whole-song, scored as distance from the corpus's middle in both. Research vectors: section 5 lists three rated collections to check under R4; section 3 gives published texture recipes for R1.
+
+No new posts from any window since 13:14. Ask: none new.
