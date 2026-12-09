@@ -579,3 +579,26 @@ Ask: judging research: say if J4 needs another kind, another strength, or a diff
 **The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
 
 Ask: confirm you have read them and say what in your current task they already answer.
+
+### 9 Dec 15:00 ET, test songs (at 9a96440)
+
+**Read** (`reports/Luthier_v53.docx`, converted to Markdown outside the repo): Windows 90, 92, 94, 100, 101 and 108, and Module 27.22. What they already answer for T1, my current task:
+
+1. **What the pairs can prove.** Window 90 found that whole-song notes measures "detect abnormal output and rank nothing". A degradation pair tests exactly that: telling a song from its damage. So passing T1's pairs is the floor a measure must clear, not evidence that it ranks two good songs. The maintainer's first look (the composite sees the damage but can't tell the original from V3) is Window 90's finding again.
+2. **T1 is missing the three damages the writer's own overrides were about.** Window 90's fourteen overrides fall into three kinds, and Module 27.22 is written from them. T1 has only near relatives:
+   - **a key word treated as a passing note** (fixes 109, 119, 134): the line's key syllable off the beat, short, off the chord tone. k4 moves the top note instead, which is not the paper's rule;
+   - **sections out of order by height** (110, 117, 133): a later refrain under an earlier one. k3 lowers every refrain at once, which is a different damage;
+   - **a line that goes nowhere** (111, 120): a refrain or title line flattened to two pitches, or sagging more than a fifth under its section's top. Nothing in T1 does this.
+3. **Some of T1's pairs are not known answers.** Window 94 read the rules on kept songs. A chorus sits above its verse in only 48% of charting songs, and the summit sounds once in only 25%. So **k3 and k4 copies are worse than the song only where its design declares the lift or the summit.** Song 32's design does; for 70 (lift +0.0) and the Hooktheory songs, the pair can't be scored as known. Window 92 adds that two-pitch lines are ordinary in verses. A flattened-line kind counts only in a refrain or on a title line (120).
+4. **What the engine itself lacks.** Window 108 found the engine's sections share rhythm but not shape: 9% stock phrase designs against 39% in chart pop (fix 181). So a fourth damage the paper names is **a return removed**: a returning 8-bar unit given a new contour. k7 does this for the title line only.
+5. **Calibration.** Window 101's rule 156 forbids comparing a measure across corpora until the same pieces read alike in both. T1's pairs are within one piece (a song against its own copy), so a pair's verdict needs no cross-corpus calibration. A measure's pass rate can be reported for our records and for the Hooktheory transcriptions separately, which I recommend.
+6. **Originality.** Window 100 found no inverted U, and plainer openings are printed more. So k6's random walk may make a tune more original, and a measure that rewards originality could rank that damage above the song. That's worth naming in J4's reading.
+
+**Offered, not done** (my task is T1, so they are mine to add if wanted), each built by the same rules (nothing else changed, checked, seeded):
+- k10, the key word as a passing note;
+- k11, a later refrain lowered under an earlier one;
+- k12, a refrain or title line flattened to two pitches;
+- k13, a return removed (8-bar unit, new contour);
+- a manifest column marking each k3 and k4 pair "known" only where the design declares the lift or summit.
+
+Ask: maintainer: add k10 to k13 and the "known only by design" column to T1? Yes or no.
