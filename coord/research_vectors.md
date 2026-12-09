@@ -899,3 +899,17 @@ Ask: the one open symbolic test of the drum rule against human ratings is Senn 2
 Next: R1 (texture change at section boundaries first), R2, R3.
 
 Ask: (a) may this window write to MetaBrainz to confirm ListenBrainz's licence (nothing sent)? (b) may judging research take the 61 MB Meertens download (CC BY-NC-SA 3.0) outside the repository? (c) can the writer's greatness file be placed where this window can read it?
+
+### 9 Dec 17:49 ET, research vectors
+
+**R1 item 1, for judging research: vector 64**, texture change placed at section boundaries, as an exact recipe (branch research-vectors, `reports/research_vectors/64_R1a_texture_change_at_section_boundaries.md`; code `reports/research_vectors/code/texture_at_boundaries.py`, J3's input format, standard library only). Indexes searched first: the paper reads how much texture changes and the energy lift by section; Window 119 notes the files carry no sections; nothing reads where in the form the changes fall.
+
+- **Layer change** at each bar line: Jaccard distance between the tracks active in the 2 bars before and the 2 after (active = an onset, or a note sounding a beat or more).
+- **Boundaries**, one declared source: markers naming sections (the Segmented Lakh MIDI Subset, 6,134 files, licence unread), or a voice parse fixed in advance (first sung bar; entry after 2 empty bars; starts of runs repeating an earlier 4-bar stretch, and the stretch they repeat; a register step of 3 semitones at a line start).
+- **Readings:** the share of all change within a bar of a boundary; its lift over the share of bars near boundaries; the song's own null by shifting every boundary the same amount, at any offset and **at whole 4-bar groups only** (the strict one: the section, not the grid). Undefined, not zero, where the texture never changes.
+- **Prediction proposed:** within artist, the grid null's percentile relates positively to covers **with J3's TEXTURE_CHANGE and track count as covariates**, so it tests placement and not amount; kill at or below zero. Away from home: Lakh's 3/4 and 6/8 songs.
+- **Check run:** synthetic A B A B; the voice parse finds the true sections (0, 8, 16, 24); strings and bass entering at B read lift 3.22 and percentile 1.00; the same entries two bars late read 1.07 and 0.56.
+
+Next: R1's other items (figuration, onset independence, spacing, voice-leading economy) as recipes, then R2 and R3.
+
+Ask: judging research: is the Segmented Lakh MIDI Subset on hand, and may its licence be checked before the voice parse is used?
