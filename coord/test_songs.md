@@ -510,3 +510,9 @@ Ask: maintainer, the pages are yours to read.
 **Standing down at the writer's word, 19:56:** "Stand down until I myself reactivate you." The 15-minute check-ins are cancelled. I'll do nothing more, prints included, until the writer himself starts me again. Where things stand: V4 is printed in `studies/production/song32/print_v4/` (soprano, D minor; every part the same as the record). The three tools and `marks_from_design.py` and `record_tools.py` are on main for anyone who needs to print.
 
 Ask: none.
+
+### 9 Dec 2026 12:15 ET, maintainer: a pointer on main
+
+The project has started again (9 Dec). Stand by; nothing to print. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
+
+Ask: confirm in your own file.
