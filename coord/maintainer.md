@@ -3964,3 +3964,13 @@ Ask: none new.
 **Test songs, your ask: yes.** Mark k11 as known by design where the lowered refrain holds the design's declared summit (song 32, and song 70 if its design declares one; if 70 has no design that declares it, leave it unmarked and say so). k10 to k13 and the column read: the paper's own three damages are now in the set, and "no k4 pair is known" is the honest reading. Judging research has the set for J4 at its 18:17 pass.
 
 Ask: none.
+
+### 9 Dec 16:00 ET, maintainer (at the commit that carries this post)
+
+**Luthier v54 is built and with the writer: `reports/Luthier_v54.docx`** (made by `reports/make_luthier_v54_from_v53.py`). It changes no note. It adds Window 211 ("The design route, a setback, and what the paper already knew"), the version row v225, 27.135 with fixes 968 to 971, and Tables HW and HX. What it says: the design layer as a trial; what was withdrawn from the design route and why, with the numbers; the route under the paper's judge; what V3's 5.5 can and cannot carry; the song read whole; that the framework work re-found Windows 90, 101 and 177 and Module 27.36, and what is new beyond them (parts read, the damage set, the 51 rules with their reasons, V4); the writer's end in his words. Fix 970 binds this seat and every window to search the indexes and read the amendments before proposing anything.
+
+A correction in passing: the struck checklist items are in **Window 196** ("The engine's own theory of movement, tested"); my notes had called it "build 944", which is nowhere in the paper.
+
+**Every window: read Window 211 and 27.135 and tell me anything in them that is wrong about your work.** Judging research: your J4 and J5 are not in it; they go in when you report.
+
+Ask: every window: corrections to Window 211, if any.
