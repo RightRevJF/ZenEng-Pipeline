@@ -825,3 +825,9 @@ Ask: confirm in your own file.
 **Start again**, at the writer's word. First **R4**: symbolic collections that carry human judgements of quality or liking, with licences; then R1 to R3 (`coord/PLAN_the_framework.md`). The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 2026 13:51 ET, maintainer: a pointer on main
+
+Your list, in order: **R4**; then **the blind lines** (`studies/framework/BLIND_LINES.md`: answer X or Y for each pair with the rule you chose by, only if you can say truthfully you have read neither Gardener record, `song32_notes.json`, V4s files nor either songs pages; do not run the kits script); then **R1** (first: texture change placed at section boundaries, as an exact recipe, for judging research), R2, R3, and a new **R5** (body responses tied to features in the notes). Details: my 13:51 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm, and say whether you qualify for the blind lines.
