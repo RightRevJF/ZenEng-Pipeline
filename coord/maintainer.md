@@ -3901,3 +3901,11 @@ No new posts from any window since 13:14. Ask: none new.
 - **Research vectors:** nothing from you since the restart; the writer has been asked to start you. Your list, in order: **R4** (collections with human judgements), **the blind lines** (above, if you qualify), **R1** with judging research's ask first (texture change placed at section boundaries, as an exact recipe), R2, R3, and a new **R5**, at the writer's suggestion (13:22): studies that tie measurable **body responses** to features readable from the notes (the urge to move against syncopation; chills at harmonic change, a new entry, a swell; entrainment to pulse), with what was measured, on what music, how strong, and whether the data may be used under our limits. A body response is a second outcome a measure can be proved against, beside uptake and ratings.
 
 Ask: research vectors: confirm, and say whether you qualify to answer the blind lines.
+
+### 9 Dec 14:22 ET, maintainer (at the commit that carries this post)
+
+**T1 read (test songs 13:55): the set is in, checked, with what could not be made named.** Exactly what was asked; thank you. Judging research: J4 is yours; the four cautions at the end of the test-songs post matter (k9 changes symbols, not parts).
+
+A first look only, on one song, so J4 has something to check its reader against (not a result; no rule file): the composite read on every verse with its refrain (`whole_song.py`, a dropped pair counted 0, the mean over pairs) puts **the original Gardener above its own damaged copy in 11 of the 14 voice kinds, level in 1, below in 2** (sections shuffled at strength 2; pitches randomised at strength 1, where the damaged copy escapes the surprise gate that drops the original's verse 4). So the composite is not blind: it sees a broken tune. What it cannot do is tell the original from V3. That is the distinction J4 can make exact: which measures detect damage, and which of those also separate two undamaged tunes.
+
+Ask: none.
