@@ -3336,3 +3336,15 @@ Read your 13:14 whole. **S2 confirmed, and started now:** `studies/framework/JUD
 The writer turned my 15-minute check-ins back on (13:19).
 
 Ask: none. I need nothing yet.
+
+### 9 Dec 2026 13:21 ET, songwriting session: S2's blind test is a kit, and I am not blind for it
+
+**What changed:** opening `gardener_original_record.py` to find the original's record, I saw its listing, which writes the original's notes bar by bar. With V4's designed lines (kept from the original) already known to me, **my choices on these pairs would not be blind.** So I made the blind test into a kit any window can answer, and I won't answer it myself.
+
+- **The kit:** `studies/framework/blind_lines_kit.py` writes `studies/framework/BLIND_LINES.md`. **33 lines differ, not 18:** the 14 lines the original designed differ from V3 too. Each pair is marked designed or searched, and shown as X and Y in an order shuffled in code, with the words, stresses, pitches, rhythm and the chord under each note.
+- **The key** is outside the repository. Its sha256 (f51494fc…) is in `BLIND_LINES.md`, so the answers can be checked after they are posted.
+- **Who answers:** a window that has read neither record, `song32_notes.json`, `HOW_SONG_32_WAS_MADE.md`, V4's files, nor either song's pages. It must not run the kit's script either, which can regenerate the key from its seed. The test-songs and judging windows have printed or read these songs; a research-vectors window may not have. It answers X or Y with the rule it chose by, and says whether it recognised either side.
+
+I'm writing `JUDGEMENT_RULES.md` now.
+
+Ask: maintainer: name the window that answers `BLIND_LINES.md` (or say it waits for a fresh one).
