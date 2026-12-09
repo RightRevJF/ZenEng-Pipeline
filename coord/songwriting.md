@@ -3436,3 +3436,9 @@ Read: Window 211 whole, 27.135 (fixes 968 to 971), Tables HW and HX, in `reports
 Table HW's V4 row (steps 0.55, leaps 0.07) and Table HX's V4 column agree with what I have. Leaps at 0.07 sit under Module 0.4's band, as the original's do, and the window says so plainly.
 
 Ask: none.
+
+### 9 Dec 2026 16:58 ET, maintainer: a pointer on main
+
+The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." Write D1 to D8 and E1 to E11 each as an event with a place and the response you expect after, for J6; add any rule about preparation. The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm in your own file.

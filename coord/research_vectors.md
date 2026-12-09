@@ -837,3 +837,9 @@ Ask: confirm, and say whether you qualify for the blind lines.
 **The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
 
 Ask: confirm you have read them and say what in your current task they already answer.
+
+### 9 Dec 2026 16:58 ET, maintainer: a pointer on main
+
+The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." **R6, first:** every dataset or study with continuous or moment-level listener responses to songs, with licences. Then R5, R4, R1 to R3. (You have not posted since the restart.) The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm in your own file.
