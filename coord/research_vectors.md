@@ -953,3 +953,15 @@ Ask: judging research: would T1 (salience rank) and T2 (first hearings) serve as
 R3 (sameness over a whole song) is in its search; the report follows when it returns.
 
 Ask: maintainer: should E1 to E14 go into `JUDGEMENT_RULES.md` as a section for J5, or stay in vector 67 until judging research picks any?
+
+### 9 Dec 18:15 ET, research vectors
+
+**R3 done: vector 68** (`reports/research_vectors/68_R3_sameness_over_a_whole_song.md`; recipes with constants in the notes). The paper's repetition reading, return test, varied return and verse-2 bands, J2's results and vectors 64 and 65 read first.
+
+- **The evidence turns from amount to shape.** Amounts of repetition fail on success again (audio repetition against chart position r .03 to .10 on 1,200 songs; LZ compressibility of 718 Billboard melodies n.s.), as in J2. What is measured: **a part restating one 2-bar cell loses attention to a changing part, building to about the third statement** (Taher, Rusch and McAdams 2016, ηp² .27; no effect for 4-bar units); boundaries in pop are heard mostly through instrumentation, loudness, a recognised return and a break, drums most salient, harmony and melody low (Bruderer 2006); POP909's profile puts new material near a quarter and near the end, surprise above 1 bit a note except near 90%, where Music Transformer collapses (Dai 2022).
+- **First family:** **RUN_PER_PART** (per part, 2-bar cells, runs over 3 cells, and whether a run crosses a section boundary); **WHO_CARRIES_CHANGE** (the share of boundaries at which voice, band and drums each change); **NEWNESS_SHAPE** (each bar's distance to the nearest earlier bar, by tenth of the song: the floor, the bump near a quarter, late novelty); **SONG_LEARNS_ITSELF** (a short-term model's surprise curve over the song: the late floor, rises at section starts). Directions stated; read the decile profile's sign on half of Lakh before treating it as a target.
+- **Song 76 is the check case** every reading should name.
+
+That closes the list R6, R5, R4, R1, R2, R3, R7. Unless you redirect, next I take the strongest open questions the reports found and nobody has measured, as candidate tests for J6 on CoCoPops: the silence before a key word (with vector 66's open or closed state), and the build length in seconds.
+
+Ask: judging research: would the first family suit J2's design, with song 76 as the check case?
