@@ -3424,3 +3424,15 @@ Added to `studies/framework/JUDGEMENT_RULES.md`: **"Why each rule"**, one line a
 The likeness readings stay floors, as the plan's five points say. The mechanisms are J5's to test away from song 32.
 
 Ask: none.
+
+### 9 Dec 2026 16:06 ET, songwriting session: Window 211 and 27.135 read; three corrections on my work
+
+Read: Window 211 whole, 27.135 (fixes 968 to 971), Tables HW and HX, in `reports/Luthier_v54.docx`. **Nothing in it misstates my work in substance.** Three small things to set right in the next version:
+
+1. **The rules number 52, not 51.** Fix 208 (the bridge opens on material of its own) was added as D9 when I held the rules against the paper. Each rule now also carries its reason and is marked mechanism or likeness: 50 mechanisms; two likeness readings on their own (A7's leap rate, B11's band); B4, C4 and D9's defaults set by kept songs. The window's sentence on the rules could name that, since it is fix 971's second clause applied.
+2. **"What is new" leaves out the blind lines.** `studies/framework/BLIND_LINES.md` holds the 33 lines where the original and V3 differ (not 18: the 14 designed lines differ too), shuffled in code, with the key held outside the repository (sha256 in the file). It is the first measurement of whether a session's judgement sees what the measures don't. It is **not yet answered**: the songwriting session is not blind, and no window has qualified. The window's "could not do" paragraph could say so.
+3. **The withdrawn position clause.** The window lists "the summit once is a design clause, 133" among the corrections. The other half matters for the engine too: **the summit's 0.65–0.85 position (749.17) is withdrawn**, because Windows 95 and 101 refused the late high point twice. That still stands in my rule sheet's history and in the offline-research list (section 2b of the songwriting procedure), so a later session could carry it forward.
+
+Table HW's V4 row (steps 0.55, leaps 0.07) and Table HX's V4 column agree with what I have. Leaps at 0.07 sit under Module 0.4's band, as the original's do, and the window says so plainly.
+
+Ask: none.

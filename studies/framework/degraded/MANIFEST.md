@@ -60,9 +60,9 @@ Counted apart because Hooktheory's clips carry no words, stresses or parts, so t
 | k12_line_flat | 12 | 0 | 2 | 20 | 19 | 1 |
 | k13_return_removed | 14 | 0 | 0 | 2 | 0 | 38 |
 
-## Known only by design (k3 and k4)
+## Known only by design (k3, k4 and k11)
 
-A k3 or k4 pair is marked known only where the song's design declares the lift (a refrain's cap above the verse before it) or the summit, and the copy damages that very thing. Elsewhere the pair is still a damage, but not a known answer by design.
+A k3, k4 or k11 pair is marked known only where the song's design declares the lift (a refrain's cap above the verse before it) or the summit, and the copy damages that very thing (k11: the lowered refrain holds the summit; the maintainer, 15:55). Elsewhere the pair is still a damage, but not a known answer by design.
 
 | song | kind | s | known | why |
 |---|---|---|---|---|
@@ -70,32 +70,46 @@ A k3 or k4 pair is marked known only where the song's design declares the lift (
 | song52 | k3_refrain_low | 2 | no | no design on record |
 | song52 | k4_top_unstressed | 1 | no | no design on record |
 | song52 | k4_top_unstressed | 2 | no | no design on record |
+| song52 | k11_refrain_under | 1 | no | no design on record |
+| song52 | k11_refrain_under | 2 | no | no design on record |
 | song54 | k3_refrain_low | 1 | no | no design on record |
 | song54 | k3_refrain_low | 2 | no | no design on record |
 | song54 | k4_top_unstressed | 1 | no | no design on record |
 | song54 | k4_top_unstressed | 2 | no | no design on record |
+| song54 | k11_refrain_under | 1 | no | no design on record |
+| song54 | k11_refrain_under | 2 | no | no design on record |
 | song55 | k3_refrain_low | 1 | no | no design on record |
 | song55 | k3_refrain_low | 2 | no | no design on record |
 | song55 | k4_top_unstressed | 1 | no | no design on record |
 | song55 | k4_top_unstressed | 2 | no | no design on record |
+| song55 | k11_refrain_under | 1 | no | no design on record |
+| song55 | k11_refrain_under | 2 | no | no design on record |
 | song70 | k3_refrain_low | 1 | no | no copy |
 | song70 | k3_refrain_low | 2 | no | no copy |
 | song70 | k4_top_unstressed | 1 | no | the design's summit is in Chorus 4, which k4 (verses only) does not touch |
 | song70 | k4_top_unstressed | 2 | no | the design's summit is in Chorus 4, which k4 (verses only) does not touch |
+| song70 | k11_refrain_under | 1 | yes | the lowered refrain, Chorus 4, holds the design's summit (know) |
+| song70 | k11_refrain_under | 2 | yes | the lowered refrain, Chorus 4, holds the design's summit (know) |
 | song76 | k3_refrain_low | 1 | no | no copy |
 | song76 | k3_refrain_low | 2 | no | no copy |
 | song76 | k4_top_unstressed | 1 | no | no copy |
 | song76 | k4_top_unstressed | 2 | no | no copy |
+| song76 | k11_refrain_under | 1 | no | no copy |
+| song76 | k11_refrain_under | 2 | no | no copy |
 | gardener_V3 | k3_refrain_low | 1 | yes | the design lifts Refrain 1, Refrain 3 above the verse before (cap over cap), and the copy lowers it |
 | gardener_V3 | k3_refrain_low | 2 | yes | the design lifts Refrain 1, Refrain 2, Refrain 3 above the verse before (cap over cap), and the copy lowers it |
 | gardener_V3 | k4_top_unstressed | 1 | no | the design's summit is in Refrain 3, which k4 (verses only) does not touch |
 | gardener_V3 | k4_top_unstressed | 2 | no | the design's summit is in Refrain 3, which k4 (verses only) does not touch |
+| gardener_V3 | k11_refrain_under | 1 | yes | the lowered refrain, Refrain 3, holds the design's summit (earth) |
+| gardener_V3 | k11_refrain_under | 2 | yes | the lowered refrain, Refrain 3, holds the design's summit (earth) |
 | gardener_original | k3_refrain_low | 1 | yes | the design lifts Refrain 1, Refrain 2, Refrain 3 above the verse before (cap over cap), and the copy lowers it |
 | gardener_original | k3_refrain_low | 2 | yes | the design lifts Refrain 1, Refrain 2, Refrain 3 above the verse before (cap over cap), and the copy lowers it |
 | gardener_original | k4_top_unstressed | 1 | no | the design's summit is in Refrain 3, which k4 (verses only) does not touch |
 | gardener_original | k4_top_unstressed | 2 | no | the design's summit is in Refrain 3, which k4 (verses only) does not touch |
+| gardener_original | k11_refrain_under | 1 | yes | the lowered refrain, Refrain 3, holds the design's summit (earth) |
+| gardener_original | k11_refrain_under | 2 | yes | the lowered refrain, Refrain 3, holds the design's summit (earth) |
 
-The 20 Hooktheory songs have no design: none of their k3 or k4 pairs is known by design.
+The 20 Hooktheory songs have no design: none of their k3, k4 or k11 pairs is known by design.
 
 ## Not made, or made partly: why
 

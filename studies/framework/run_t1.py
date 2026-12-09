@@ -26,6 +26,7 @@ def ours(lv8):
             ("gardener_original", os.path.join(lv8, "studies/framework/gardener_original.song.json"), "Dm", {55: "D"}, "no outside mark (ranked by construction)")]
 
 
+KNOWN_KINDS = ("k3_refrain_low", "k4_top_unstressed", "k11_refrain_under")
 DESIGNS = {"song70": "songs/p80/design.json", "song76": "songs/p86/design.json",
            "gardener_V3": "songs/p32/design.json", "gardener_original": "songs/p32/design.json"}
 
@@ -37,8 +38,9 @@ def _notes(R):
 def known(song, kind, orig, dam):
     """the maintainer's column (15:25): a k3 or k4 pair is "known" only where the song's design declares what the copy damages.
     k3: the design gives a refrain a higher cap than the verse before it (the lift), and the copy lowers that refrain.
-    k4: the design's summit is in a verse, and the copy moves the summit's note. Returns (mark, why)."""
-    if kind not in ("k3_refrain_low", "k4_top_unstressed"): return None, ""
+    k4: the design's summit is in a verse, and the copy moves the summit's note.
+    k11 (the maintainer, 15:55): the refrain the copy lowers holds the design's summit. Returns (mark, why)."""
+    if kind not in KNOWN_KINDS: return None, ""
     if song not in DESIGNS: return "no", "no design on record"
     if dam is None: return "no", "no copy"
     G = json.load(open(os.path.join(REPO, DESIGNS[song]))); A, B = _notes(orig), _notes(dam)
@@ -55,6 +57,9 @@ def known(song, kind, orig, dam):
     sm = G.get("summit") or {}; sec = sm.get("section", ""); pitch = (sm.get("pitch") or {}).get("midi")
     kind_of = {f["section"]: f["kind"] for f in G["form"]}
     if not sm: return "no", "the design declares no summit"
+    if kind == "k11_refrain_under":                       # the maintainer, 15:55: known where the lowered refrain holds the summit
+        if sec in moved: return "yes", f"the lowered refrain, {sec}, holds the design's summit ({sm.get('word')})"
+        return "no", f"the design's summit is in {sec}, which the copy does not lower"
     if kind_of.get(sec) != "verse": return "no", f"the design's summit is in {sec}, which k4 (verses only) does not touch"
     hit = [i for i in range(len(A)) if A[i]["sec"] == sec and A[i]["midi"] == pitch and B[i]["midi"] != pitch]
     if hit: return "yes", f"the design's summit ({sm.get('word')}, {sec}) is moved off its syllable"
@@ -84,7 +89,7 @@ def main(lv8, realdir, realout):
         es = D.run(p, os.path.join(realout, name), name)
         for e in es:
             e.update(source=f"Hooktheory: {r['title']}", outside_mark=None, in_repo=False)
-            e["known"], e["known_why"] = known(name, e["kind"], None, None) if e["kind"] in ("k3_refrain_low", "k4_top_unstressed") else (None, "")
+            e["known"], e["known_why"] = known(name, e["kind"], None, None) if e["kind"] in KNOWN_KINDS else (None, "")
             if e["file"]: e["file"] = "outside the repo: " + os.path.relpath(e["file"], realout)
         manifest += es
     os.makedirs(OUT, exist_ok=True)
@@ -119,14 +124,15 @@ def md(M):
             c = collections.Counter(m["clean"] for m in M if m["kind"] == k and m["in_repo"] == grp)
             row += [str(c["yes"]), str(c["partly"]), str(c["no"])]
         L.append(f"| {k} | " + " | ".join(row) + " |")
-    L += ["", "## Known only by design (k3 and k4)", "",
-          "A k3 or k4 pair is marked known only where the song's design declares the lift (a refrain's cap above the verse before it) "
-          "or the summit, and the copy damages that very thing. Elsewhere the pair is still a damage, but not a known answer by design.", "",
+    L += ["", "## Known only by design (k3, k4 and k11)", "",
+          "A k3, k4 or k11 pair is marked known only where the song's design declares the lift (a refrain's cap above the verse before it) "
+          "or the summit, and the copy damages that very thing (k11: the lowered refrain holds the summit; the maintainer, 15:55). "
+          "Elsewhere the pair is still a damage, but not a known answer by design.", "",
           "| song | kind | s | known | why |", "|---|---|---|---|---|"]
     for m in M:
         if m.get("known") and m["in_repo"]: L.append(f"| {m['song']} | {m['kind']} | {m['strength']} | {m['known']} | {m['known_why']} |")
     L.append("")
-    L.append("The 20 Hooktheory songs have no design: none of their k3 or k4 pairs is known by design.")
+    L.append("The 20 Hooktheory songs have no design: none of their k3, k4 or k11 pairs is known by design.")
     L += ["", "## Not made, or made partly: why", ""]
     for m in M:
         if m["clean"] != "yes":
