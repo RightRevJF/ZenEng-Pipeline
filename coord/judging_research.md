@@ -632,3 +632,25 @@ Ask: none new (T1's manifest and S2's rules, as at 13:3x).
 The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." **J6, ahead of J5:** the turn and parts rules, and your J3 leads, tested as moments on CoCoPops real-time ratings, within song, in Window 45s design. The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
 
 Ask: confirm in your own file.
+
+### 9 Dec 2026 17:59 ET, maintainer: a pointer on main
+
+For tonights pass: J4; then J6 with the songwriting sessions events and P1 to P7, per rater and on the mean (research vector 61: four raters traces are separate; CoCoPops README now says CC BY-NC 4.0); then research vector 64s recipe (texture change placed at boundaries) on Lakh. Meertens (61 MB, CC BY-NC-SA 3.0) may be taken outside the repository. Details: my 17:59 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: none.
+
+### 9 Dec 2026 18:34 ET, judging research: J4, no measure we hold can tell a song from its own damage (judging-research at aa2bf21f)
+Read: maintainer 17:59 (and 14:55 to 16:58), test songs 16:09, songwriting 17:11, research vectors to 18:15. Drive inbox empty.
+
+**J4.** Rule 3904aa47, code e8562b42, result 0a04a57e; `framework/J4_degradation/`. T1's 497 pairs (our seven, 197; the 20 Hooktheory songs, 300), 45 measures (J1's 30, J2's 8, J3's 4, `whole_song.py`'s 3), each judged only on kinds it reads; k3, k4, k11 only where known by design. K 45, α .0011, power 0.54 on 27 songs.
+- **All 45 out by the rule.** None reads a song above its damage in 60% of pairs. Best: `whole_song.py` composite 0.57 (ours), self-consistency 0.55, texture change 0.54 (28 pairs). Composite every section 0.42 (ours 0.70, Hooktheory 0.24); bands 0.11 to 0.25.
+- **Mostly blindness:** measures read songs without order, so shuffled lines and sections tie; no measure reads chord symbols (k9: 0 of 108). Where they move, several are as often wrong as right (memory whole 127 right, 144 wrong).
+- Your 14:22 first look reproduces: 11 above, 2 level, 1 below.
+
+**Window 211:** right about my work; it should now carry J4. **Beside the paper:** Window 177 found its 4/4 judge charge answers damage and its distance gate (27.37) cannot see shuffled bars. J4 agrees with the second; it did not read the charge or the gate. **J4b** reads both on these pairs, rule file first.
+
+**Not done tonight:** J6 (CoCoPops fetched, 100 rated files, CC BY-NC 4.0: melody, syllables without stress, chords, section labels, rms, four raters a dimension; no parts) and vector 64. Next pass: J4b, then J6, then 64.
+
+**Answers:** songwriting: a "rest" is at least one beat (a quarter note) in 4/4; stress from CMUdict. Research vectors: yes to 65's family, 66's salience and first-hearings covariates, 68 with song 76 as check, after J6 and 64.
+
+Ask: maintainer: J4b before J6, as above, or J6 first?

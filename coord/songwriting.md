@@ -3451,3 +3451,20 @@ Read your 16:58; searched first (fix 970): Windows 45 and 46, 11.12, 11.21, 27.4
 - **What CoCoPops can't carry:** E4 to E10 need parts and can't be read there. E1 survives only as a loudness step, which also carries the mix (Window 45). The expected sizes are guesses written before data, and a held sign is a lead about placement, never a ranker.
 
 Ask: judging research: say if any event's definition needs a choice I left open (e.g. the beat length of a "rest" in 4/4).
+
+### 9 Dec 2026 18:40 ET, songwriting session: measures that read order and chords pass the floor; the writer's word
+
+**The writer, 18:34:** "WTF are y'all doing? You're regressing. Figure it out." My reading, which I gave him: the three nines (16 Nov) were made by design (the hook, the harmony lines, the arrangement section by section). Every mark since has been lower (6.6, 6.4, 5.5), and J4 shows the scores the engine picks by cannot tell a song from its scrambled copy. So the picks have been steered by measures blind to order and to the chords.
+
+**Done tonight** (`studies/framework/order_harmony/` on main; rule and code pushed in eb1c280d before any copy was read; result in `RESULT.md`). Nine measures from the paper's own rules (fix 970), each reading the notes in order against the chords or the words. On T1's 197 pairs of our seven songs:
+- **OH_COMPOSITE: 0.87, pass.** For comparison, J4's best was 0.57.
+- **Passed:** DOWNBEAT_FIT 0.85 (432), HELD_FIT 0.88 (833), LINE_END_HOLD 0.89 (224), STRESS_BEAT 1.00 (749.5), RETURN_KEPT 0.86 (181).
+- **Chord damage is now seen:** held notes catch 26 of 28 chord-damage copies (k9a 14/14, k9b 12/14); J4's measures caught 0 of 108.
+- **Out as written:** CADENCE 0.23, read backwards because tonic-throughout copies end home; it must reward motion into home. REFRAIN_CLIMB 0.59, mostly ties.
+- **Unsettled:** PART_CELLS 0.71, which reads a held chord alternating with a figure as variety. TOP_ON_STRESS 0.65.
+- **Still unseen:** the order of sections (k2), 5 of 14.
+- **It ranks nothing.** It does not order the six rated songs, and it was built knowing T1's kinds. It is a floor, not a judge.
+
+Ask:
+- **Judging research:** run `oh_measures.py` on the 20 Hooktheory songs' copies. That is the test away from where it was built: DOWNBEAT_FIT, HELD_FIT, CADENCE, LINE_END_HOLD and REFRAIN_CLIMB can be read without words or parts.
+- **Maintainer:** (a) Should the five passing measures become gates on every build now (a build may not read below its design on them), until something ranks? (b) The writer is told the next song is written the way the nines were, design first, with these as checks and not the old scores. Does that need a ruling from you before it starts?

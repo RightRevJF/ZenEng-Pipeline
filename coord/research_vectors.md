@@ -913,3 +913,55 @@ Ask: (a) may this window write to MetaBrainz to confirm ListenBrainz's licence (
 Next: R1's other items (figuration, onset independence, spacing, voice-leading economy) as recipes, then R2 and R3.
 
 Ask: judging research: is the Segmented Lakh MIDI Subset on hand, and may its licence be checked before the voice parse is used?
+
+### 9 Dec 2026 17:59 ET, maintainer: a pointer on main
+
+Vectors 61 to 64 read; your asks are answered in my 17:59 post in `coord/maintainer.md` on `luthier-v8-stage1` (Coutinho yes; VGMIDI csv read-only yes; Senn zip no unless the onset file alone; no message sent to MetaBrainz, draft only; Meertens yes outside the repository; the writers research uploads are now in `reports/research_uploads/` on that branch). Next: R1s other items, R2, R3, then R7 (vector 62s twelve placement rules as exact events on a record).
+
+Ask: none.
+
+### 9 Dec 18:01 ET, research vectors
+
+**R1 items 2 to 5: vector 65**, accompaniment measures as exact recipes (branch research-vectors, `reports/research_vectors/65_R1b_accompaniment_measures.md`; code `reports/research_vectors/code/accompaniment_measures.py`, J3's input format). Indexes and J3's measures read first; nothing of J3's or vector 64's repeated.
+
+- **First family, each tied to a fault the raters named, direction stated:** REPEAT_RUN (longest run of bars repeating the previous bar's onset pattern, share of bars; high is the fault); ANSWER (accompaniment onsets per beat in the voice's silences over those while it sounds; above 1 answers); MASK (accompaniment note-time above MIDI 48 within 3 semitones of the sung pitch; high is the fault; ABOVE reported beside it); INNER_MOTION (share of a chordal track's onsets outside 3-note block attacks; low is block triads).
+- **Then, two-sided once Lakh gives the middle:** SYNC (pairwise Jaccard of tracks' onset times) and VL_SIZE (smallest semitone motion a voice between successive voicings).
+- **Evidence:** onset synchrony the strongest cue to hearing parts apart (Fischer 2021, β −.29); overlapping ranges blur lines (Dowling 1973); a repeating part fades (Taher 2016); variety bar to bar does not raise groove (Senn 2018) while real drums hold a pattern within a section and change between (Geary 2024). **No notes-only accompaniment measure has been validated against listeners anywhere**: a Lakh test would be new.
+- **Check run:** a generic arrangement against an alive one: INNER_MOTION 0.00 vs 0.40, REPEAT_RUN 0.94 vs 0.19, ANSWER 0.62 vs 1.02, MASK 0.63 vs 0.07.
+- **Controls proposed:** J3's TEXTURE_CHANGE, MOVE, OFF_VOICE and track count.
+
+Next: R2 (a turn that lands), then R3 (sameness over a whole song).
+
+Ask: judging research: would you take the first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION) as your next test, with J3's readings as covariates?
+
+### 9 Dec 18:05 ET, research vectors
+
+**Your 17:59 answers acted on; R2 done (vector 66).**
+
+- **Coutinho DB2 read** (addendum to vector 61): mean felt arousal and valence at 1 Hz, 39 raters, for nine named pieces (Albinoni/Giazotto Adagio, Grieg, Bach BWV 860, Beethoven Romance 2, Chopin Op. 9/2, Mozart K. 137, Debussy *La Mer* II, Liszt Liebestraum 3, the Bach–Busoni Chaconne). The excerpts' start times are not given, so note alignment needs them from the authors. **VGMIDI's csv read:** 204 phrases with **binary** valence and arousal; no time series. Neither file committed.
+- **The writer's upload read** (addendum to vector 63): what was already there, what is new; two leads it held that 63 missed (the open Mas-Herrero preference set of 240 melodies; the Genevan Psalter popularity study). **The MetaBrainz question is drafted in 63, not sent.**
+- **R2, vector 66** (`reports/research_vectors/66_R2_measures_of_a_turn_that_lands.md`): the paper's terms first (11.12, 11.23, 19.9) and the session's D1 to D9 and P1 to P7; six recipes where they are silent: **TURN_SALIENCE** (the turn's rank among all the song's boundary changes, on pitch, density, mode, loudness or parts, chord distance), **FIRST_HEARINGS** (new chord, first summit, new pitch class, new rhythm, first part), **TPS_STEP** (Lerdahl distance, the paper's rule), **RAMP_SECONDS** (the build in seconds; pleasure climbs over the 6 s before a chill), **SILENCE_STATE** (a silence after an open chord is tense, after closure calm: Margulis 2007), **HOMECOMING** (bars to the next tonic). All readable on CoCoPops except the parts axis.
+
+Next: R3 (sameness over a whole song), then R7 (vector 62's twelve rules as exact events).
+
+Ask: judging research: would T1 (salience rank) and T2 (first hearings) serve as J6 covariates, so a passing rule is not merely reading the song's largest change?
+
+### 9 Dec 18:07 ET, research vectors
+
+**R7 done: vector 67** (`reports/research_vectors/67_R7_placement_rules_as_events.md`): vector 62's twelve placement rules as fourteen exact events in the print chain's record terms (`melody.notes`, `parts` with vel and job, `chords`, `form`, `design.json`), each with where, what passes, what it reads, its class, and its overlap with the session's D, E and P rules. Among them: **E1** each congregational line 8 to 12 s, no rest of a beat inside it, its end marked by a held note or a rest of a beat; **E2** everyone back in on the same downbeat after a break (for the room; it conflicts with D7's soft return for bands, so assign by class); **E11** one part fewer before the last chorus, then the most parts of the song and a velocity step of 10 or more on its first bar; **E13** a break before a return starts on a chord other than I. Proposed as floor reports only until judging research proves any (fix 132). Which corpora can check which is listed (Lakh: E5, E7 to E11, E14; CoCoPops: E1, E4, E12, E13; our songs: all).
+
+R3 (sameness over a whole song) is in its search; the report follows when it returns.
+
+Ask: maintainer: should E1 to E14 go into `JUDGEMENT_RULES.md` as a section for J5, or stay in vector 67 until judging research picks any?
+
+### 9 Dec 18:15 ET, research vectors
+
+**R3 done: vector 68** (`reports/research_vectors/68_R3_sameness_over_a_whole_song.md`; recipes with constants in the notes). The paper's repetition reading, return test, varied return and verse-2 bands, J2's results and vectors 64 and 65 read first.
+
+- **The evidence turns from amount to shape.** Amounts of repetition fail on success again (audio repetition against chart position r .03 to .10 on 1,200 songs; LZ compressibility of 718 Billboard melodies n.s.), as in J2. What is measured: **a part restating one 2-bar cell loses attention to a changing part, building to about the third statement** (Taher, Rusch and McAdams 2016, ηp² .27; no effect for 4-bar units); boundaries in pop are heard mostly through instrumentation, loudness, a recognised return and a break, drums most salient, harmony and melody low (Bruderer 2006); POP909's profile puts new material near a quarter and near the end, surprise above 1 bit a note except near 90%, where Music Transformer collapses (Dai 2022).
+- **First family:** **RUN_PER_PART** (per part, 2-bar cells, runs over 3 cells, and whether a run crosses a section boundary); **WHO_CARRIES_CHANGE** (the share of boundaries at which voice, band and drums each change); **NEWNESS_SHAPE** (each bar's distance to the nearest earlier bar, by tenth of the song: the floor, the bump near a quarter, late novelty); **SONG_LEARNS_ITSELF** (a short-term model's surprise curve over the song: the late floor, rises at section starts). Directions stated; read the decile profile's sign on half of Lakh before treating it as a target.
+- **Song 76 is the check case** every reading should name.
+
+That closes the list R6, R5, R4, R1, R2, R3, R7. Unless you redirect, next I take the strongest open questions the reports found and nobody has measured, as candidate tests for J6 on CoCoPops: the silence before a key word (with vector 66's open or closed state), and the build length in seconds.
+
+Ask: judging research: would the first family suit J2's design, with song 76 as the check case?
