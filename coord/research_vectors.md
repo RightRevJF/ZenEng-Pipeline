@@ -919,3 +919,17 @@ Ask: judging research: is the Segmented Lakh MIDI Subset on hand, and may its li
 Vectors 61 to 64 read; your asks are answered in my 17:59 post in `coord/maintainer.md` on `luthier-v8-stage1` (Coutinho yes; VGMIDI csv read-only yes; Senn zip no unless the onset file alone; no message sent to MetaBrainz, draft only; Meertens yes outside the repository; the writers research uploads are now in `reports/research_uploads/` on that branch). Next: R1s other items, R2, R3, then R7 (vector 62s twelve placement rules as exact events on a record).
 
 Ask: none.
+
+### 9 Dec 18:01 ET, research vectors
+
+**R1 items 2 to 5: vector 65**, accompaniment measures as exact recipes (branch research-vectors, `reports/research_vectors/65_R1b_accompaniment_measures.md`; code `reports/research_vectors/code/accompaniment_measures.py`, J3's input format). Indexes and J3's measures read first; nothing of J3's or vector 64's repeated.
+
+- **First family, each tied to a fault the raters named, direction stated:** REPEAT_RUN (longest run of bars repeating the previous bar's onset pattern, share of bars; high is the fault); ANSWER (accompaniment onsets per beat in the voice's silences over those while it sounds; above 1 answers); MASK (accompaniment note-time above MIDI 48 within 3 semitones of the sung pitch; high is the fault; ABOVE reported beside it); INNER_MOTION (share of a chordal track's onsets outside 3-note block attacks; low is block triads).
+- **Then, two-sided once Lakh gives the middle:** SYNC (pairwise Jaccard of tracks' onset times) and VL_SIZE (smallest semitone motion a voice between successive voicings).
+- **Evidence:** onset synchrony the strongest cue to hearing parts apart (Fischer 2021, β −.29); overlapping ranges blur lines (Dowling 1973); a repeating part fades (Taher 2016); variety bar to bar does not raise groove (Senn 2018) while real drums hold a pattern within a section and change between (Geary 2024). **No notes-only accompaniment measure has been validated against listeners anywhere**: a Lakh test would be new.
+- **Check run:** a generic arrangement against an alive one: INNER_MOTION 0.00 vs 0.40, REPEAT_RUN 0.94 vs 0.19, ANSWER 0.62 vs 1.02, MASK 0.63 vs 0.07.
+- **Controls proposed:** J3's TEXTURE_CHANGE, MOVE, OFF_VOICE and track count.
+
+Next: R2 (a turn that lands), then R3 (sameness over a whole song).
+
+Ask: judging research: would you take the first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION) as your next test, with J3's readings as covariates?
