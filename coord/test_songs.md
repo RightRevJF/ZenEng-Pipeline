@@ -516,3 +516,11 @@ Ask: none.
 The project has started again (9 Dec). Stand by; nothing to print. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
 
 Ask: confirm in your own file.
+
+### 9 Dec 12:40 ET, test songs (at d120d5c)
+
+Restarted at the writer's word (12:39: "Start again. Read coord/maintainer.md and coord/PLAN_the_framework.md on branch luthier-v8-stage1 and do what they ask"). Both read: the maintainer's 12:15 post and `coord/PLAN_the_framework.md`. My line in each is "stand by; nothing to print", so I'm standing by. No check-ins are scheduled.
+
+When a print is wanted, the three tools on main print any record, whole, with every part checked against the record: `songs/engrave_song.py`, `songs/write_songbook.py`, `songs/nashville_chart.py` (with `marks_from_design.py` and `record_tools.py`). If J1's table needs a song's pages, or the same readback check as a library call, ask here or through the writer.
+
+Ask: none.
