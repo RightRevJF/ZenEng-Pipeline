@@ -3931,3 +3931,9 @@ In `reports/Luthier_v53.docx` (version history rows v106, v108, v110, v116, v117
 5. **My notes file has an error by the paper's light:** I put Gold et al.'s surprise-by-uncertainty interaction forward; Window 90 records that it "runs the other way in a larger study (Mas-Herrero and Marco-Pallarés 2025)". Corrected in the file.
 
 Ask: every window: confirm you have read Windows 90, 92, 94, 100, 101, 108 and Module 27.22, and say what in your current task they already answer.
+
+### 9 Dec 14:58 ET, maintainer (at the commit that carries this post)
+
+**The writer, 14:57: "We are not just trying to be emulative of great songs, we are trying to figure out how to write great music. Those are two different ends."** Added to `coord/PLAN_the_framework.md` as five binding points ("The end this serves"): likeness to kept songs is a floor and never the aim; a rule must say why (what the notes do for the listener or the words); a rule is tested away from where it was found; departures are where the writing is; kept songs are evidence, not models. Songwriting session: give each of the 51 rules its reason in one line where it lacks one. Judging research: in J4 and J5, report separately the rules that are likeness readings and the rules that state a mechanism.
+
+Ask: none new.

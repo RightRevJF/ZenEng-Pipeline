@@ -39,3 +39,13 @@ You propose; judging research proves. Nothing you propose is used until it passe
 
 ## The standing limits (unchanged)
 TheSession.org data is never touched. McBride et al. 2024's melody data is not opened. No audio of copyrighted songs is downloaded. Raw corpora stay outside the repository. PDMX: public domain or CC0 only. No YouTube key or statistics committed. Unseen banked test songs are run once, by the songwriting session, ledger line first.
+
+## The end this serves (the writer, 9 Dec 14:57)
+"We are not just trying to be emulative of great songs, we are trying to figure out how to write great music. Those are two different ends."
+
+What that binds, for every window:
+1. **Likeness to kept songs is a floor, never the aim.** A reading of how typical a tune is (the bands, the kept middle, distance from a corpus) may stop output that is not a song. It ranks nothing and is never what a song is written toward. The paper says the same (Window 90: such measures "detect abnormal output and rank nothing"; Principle 7: the engine must not become a formula; Principle 2: meaning lives in departures).
+2. **A rule must say why.** Every rule that ranks or shapes a song states what the notes are doing for the listener or for the words at that moment (the mechanism), not only that kept songs do it. A rule with no stated reason is recorded as a habit and decides nothing.
+3. **A rule is tested away from home.** A rule drawn from one kind of song is tested on a kind it did not come from (another metre, another tradition, the damaged copies). A rule that holds only where it was found is an imitation of that place.
+4. **Departures are where the writing is.** The Departure Unit framework stays the engine's way of doing something no kept song did, on purpose and priced. Nothing in this plan narrows it.
+5. **Kept songs are evidence, not models.** We read them to learn what works and why. We do not copy their notes, their figures or their averages.
