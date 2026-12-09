@@ -14,3 +14,9 @@ The paper already holds the framework's question and its verdict: Window 90 (v72
 
 ## Done
 - (nothing written yet)
+
+## Corrected 15:3x
+- 27.22 was amended (v74 fixes 117 to 121; v76 fixes 132 to 134): the register plan is a gate, the composite ranks the gate's survivors, key-word landing and line vitality are printed flags, design clauses bind only when declared, key words on chord tones under 40% do not survive. So 749.306's pick is the paper's order; v54 must NOT say the composite comes last. What the route lacks: fix 134's floor, the flags, the top twenty kept (113).
+- Indexes written: studies/framework/INDEX_module27.md (144 paragraphs, opening words and line), INDEX_windows.md. Module 27 runs to 27.134 and holds a content judge (27.47), distance from the centre (27.37), axes of character (27.39), the gate audit (27.50), the verse-1-and-chorus-1 scope (27.36), limits not bans (27.50), aim at a drawn point (27.38), targets from a whole kept window (27.46).
+- Before writing Window 211: read in full 27.35 to 27.39, 27.47, 27.50, 27.58, and the Luthier-era paragraphs (27.100 on; find "Luthier" in the index) so the window amends and does not repeat. Read INDEX_windows.md for Windows 150 to 210 (the Luthier chapter).
+- Scope v54 modestly: a record of the design route as a trial, the withdrawn pieces, the whole-song reading with parts, the degradation set, S2's rules as candidates mapped to existing fixes, J1 to J3 as confirmation of Windows 90, 101 and 27.36/27.37 plus what is new (parts; the voice's register lead killed), the outside marks, and "the end this serves". Fix for the seat: search the indexes before any new piece.

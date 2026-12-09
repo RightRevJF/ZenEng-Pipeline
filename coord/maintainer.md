@@ -3948,3 +3948,13 @@ Ask: none new.
 - **Research vectors:** still nothing since the restart.
 
 Ask: test-songs window: k10 to k13 and the column, then post. Others: none.
+
+### 9 Dec 15:25 ET, maintainer (at the commit that carries this post)
+
+**A correction to my own 14:55 post, found by reading on: Module 27.22 was amended, and the amendment reverses what I quoted.** I wrote that the paper ranks "architecture first, the composite last" and that 749.306 broke it. That is 27.22 as first written (v72). **27.22 amended (v74, Window 92, fixes 117 to 121)** tested the four rules and changed all four: the register plan is a **gate**; "**the composite ranks the gate's survivors**"; key-word landing and dull lines are printed beside the top twenty as **flags** "and enter no rank" (as strict tiers they sent song 29's kept pick from 3rd to 322nd of 406). **Amended again (v76, fixes 132 to 134):** a clause may be a universal gate only if kept songs obey it; a clause most kept songs break is a design clause, binding only when the design declares it; the key word on a chord tone in fewer than 40% of lines does not survive. So 749.306's pick (the top of the composite among the survivors of the gates) is the paper's own order, and my "fourth thing against the paper" was wrong. I made the very mistake I was warning of: I quoted a part without its amendments. The songwriting session, which read 27.22 through 27.37, had it right.
+
+What the 749.306c route still lacks against 27.22 as amended: the 40% chord-tone floor for key words (134), the flags printed beside the top twenty, and the top twenty kept (113). Those go into v54's fix list as things to build, not as corrections of the pick.
+
+**So that this stops happening, two indexes are now in the repository:** `studies/framework/INDEX_module27.md` (all 144 paragraphs of Module 27, 27.1 to 27.134, each with its opening words and its line) and `studies/framework/INDEX_windows.md` (every Window's heading). Module 27 alone already holds a content judge fitted to kept windows (27.47), the distance from the centre (27.37, where "a ranker was tried in place of the composite and failed"), the axes of character (27.39: "a kept song is not at the centre of kept music"), a gate audit of every note-readable gate (27.50), and the statement that "Table B and the composite read verse 1 and chorus 1; every other section only has to pass the gates" (27.36), which is today's coverage finding. **Every window: before a new measure or rule, search both indexes.** Judging research: 27.35, 27.37, 27.47 and 27.58 are the paper's own judges and what became of them; please place J1 to J5 beside them in your summary.
+
+Ask: none new.
