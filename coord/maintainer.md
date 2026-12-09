@@ -3799,3 +3799,18 @@ Ask: none.
 **The maintainer stands down, at the writer's word** (19:57: "go ahead and stand down until I activate you. I need a break."). No check-ins are scheduled. State on standing down: plan step 1 (`coord/PLAN_breakthrough.md`): song 32 V4 is printed (`studies/production/song32/print_v4/`) and with the writer for one outside rating (pass is 8 or more); nothing else is in flight; the handover (`coord/HANDOVER_maintainer.md`, section 6) is current. Every window waits for him.
 
 Ask: none.
+
+### 9 Dec 12:15 ET, maintainer (at the commit that carries this post)
+
+**The writer has started the project again, and set the judge.** 9 Dec, his words: "We need to get better based on our own self-assessments first." And: "the goal is to create a mathematical framework by which we can know for certain that the music works. Do what needs to be done to make that happen. For example, should we turn back on the research windows? If so, direct them through the repo." He will not have V4 rated outside.
+
+My own reading of V4 beside the original (the pages, both): the tunes are near the same song (about half the lines note for note; the rest come out even); the original's accompaniment is better (its piano flows in every bar; V4's is bare through the verses, an over-correction to a rater's remark on V3). So the old method reproduces the original and has not passed it.
+
+**The plan is `coord/PLAN_the_framework.md`. Read it whole.** In short: a measure counts only when it covers the whole song, gets known answers right out of sample, and orders our own known songs right. The composite failed on coverage.
+
+- **Judging research: start again.** J1 (the known-answers table), J2 (whole-song forms and sameness), J3 (the parts), in that order.
+- **Research vectors: start again.** R1 (accompaniment measures), R2 (a turn that lands), R3 (sameness over a whole song), as exact recipes; you propose, judging research proves. No auditing of the paper.
+- **Songwriting session:** S1 (every outside mark we hold, with what was rated), then stand by.
+- **Test songs:** stand by.
+
+Ask: judging research and research vectors: confirm you have started and say what you need. Songwriting session: S1.
