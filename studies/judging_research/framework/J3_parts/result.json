@@ -1,0 +1,517 @@
+{
+ "rule": "PREDICTION.md (41cfbb69)",
+ "n_rows": 4010,
+ "how": {
+  "name": 1239,
+  "monophonic": 2928,
+  "no voice": 1986
+ },
+ "files": 6153,
+ "K": 4,
+ "alpha": 0.0125,
+ "notes_side": {
+  "OFF_VOICE": {
+   "n": 4010,
+   "n_within": 3604,
+   "median": 0.7212169003115265,
+   "p10": 0.5014681516936672,
+   "p90": 0.8634967421656841,
+   "skeptic_spearman": {
+    "ln_bars": 0.12827891506475858,
+    "LNEV": 0.04614360616670415,
+    "NPB": 0.05331338043570769,
+    "ACT": 0.06728394710839868,
+    "ch_rep": -0.036942482555032206
+   },
+   "flagged": [],
+   "power": 0.20452342041014843,
+   "counted": true
+  },
+  "TEXTURE_CHANGE": {
+   "n": 4006,
+   "n_within": 3599,
+   "median": 0.9808882015876186,
+   "p10": 0.3499271061118826,
+   "p90": 1.827250112931071,
+   "skeptic_spearman": {
+    "ln_bars": 0.2061523838540306,
+    "LNEV": 0.13166334663144816,
+    "NPB": 0.142994971902377,
+    "ACT": 0.19852891007109746,
+    "ch_rep": -0.017487531265552695
+   },
+   "flagged": [],
+   "power": 0.2041944612525264,
+   "counted": true
+  },
+  "ACC_REGISTER_CHANGE": {
+   "n": 4006,
+   "n_within": 3599,
+   "median": 2.1779413667244167,
+   "p10": 0.8660254037844386,
+   "p90": 6.760938092116815,
+   "skeptic_spearman": {
+    "ln_bars": 0.29140944971477767,
+    "LNEV": 0.19132852830022656,
+    "NPB": -0.24315994370734717,
+    "ACT": -0.11235903342404636,
+    "ch_rep": -0.10444154103824965
+   },
+   "flagged": [],
+   "power": 0.2041944612525264,
+   "counted": true
+  },
+  "VOICE_REGISTER_CHANGE": {
+   "n": 3998,
+   "n_within": 3589,
+   "median": 1.875455639913961,
+   "p10": 0.48887984061280104,
+   "p90": 4.310010972778379,
+   "skeptic_spearman": {
+    "ln_bars": 0.07921229380946153,
+    "LNEV": 0.03735722113268671,
+    "NPB": 0.04920077670300254,
+    "ACT": 0.02328587064457303,
+    "ch_rep": -0.13452018085482043
+   },
+   "flagged": [],
+   "power": 0.20353680610601216,
+   "counted": true
+  },
+  "MOVE": {
+   "n": 4010,
+   "n_within": 3604,
+   "median": 2.239003292478591,
+   "p10": 1.527244025582717,
+   "p90": 3.6791762325538873,
+   "skeptic_spearman": {
+    "ln_bars": -0.17699892599587114,
+    "LNEV": 0.02518861344059035,
+    "NPB": 0.23373537127783575,
+    "ACT": 0.1364125099177978,
+    "ch_rep": 0.08000082283677894
+   },
+   "flagged": [],
+   "power": 0.20452342041014843,
+   "counted": false
+  }
+ },
+ "tests": {
+  "OFF_VOICE": {
+   "prediction": 0.03,
+   "counted": true,
+   "main": {
+    "beta": 0.006103099111577981,
+    "se": 0.01774309924833776,
+    "p": 0.730868624471836,
+    "n": 3604,
+    "artists": 1129,
+    "n_H": 0,
+    "n_L": 3604
+   },
+   "range": [
+    -0.028673375415164026,
+    0.04087957363831999
+   ],
+   "halves": [
+    {
+     "beta": -0.006338286661158571,
+     "se": 0.023512801735426095,
+     "p": 0.7874930232613353,
+     "n": 1828,
+     "artists": 560,
+     "n_H": 0,
+     "n_L": 1828
+    },
+    {
+     "beta": 0.023208910267714915,
+     "se": 0.026317434842094957,
+     "p": 0.377839837049988,
+     "n": 1776,
+     "artists": 569,
+     "n_H": 0,
+     "n_L": 1776
+    }
+   ],
+   "cond_logit": {
+    "beta": 0.01932074756465953,
+    "se": 0.05377800906055309,
+    "converged": true
+   },
+   "by_source": {
+    "L": {
+     "beta": 0.006103099111577981,
+     "se": 0.01774309924833776,
+     "p": 0.730868624471836,
+     "n": 3604,
+     "artists": 1129,
+     "n_H": 0,
+     "n_L": 3604
+    }
+   },
+   "verdict": "unsettled",
+   "verdict_common15": "unsettled"
+  },
+  "TEXTURE_CHANGE": {
+   "prediction": 0.03,
+   "counted": true,
+   "main": {
+    "beta": 0.012733568892500522,
+    "se": 0.017627615228839072,
+    "p": 0.4700702174393093,
+    "n": 3599,
+    "artists": 1128,
+    "n_H": 0,
+    "n_L": 3599
+   },
+   "range": [
+    -0.021816556956024056,
+    0.047283694741025104
+   ],
+   "halves": [
+    {
+     "beta": 0.028341115006847342,
+     "se": 0.025939275330541217,
+     "p": 0.2745717863951458,
+     "n": 1823,
+     "artists": 559,
+     "n_H": 0,
+     "n_L": 1823
+    },
+    {
+     "beta": -0.0001830349579030723,
+     "se": 0.024061966677979486,
+     "p": 0.993930697330105,
+     "n": 1776,
+     "artists": 569,
+     "n_H": 0,
+     "n_L": 1776
+    }
+   ],
+   "cond_logit": {
+    "error": "need covariance of parameters for computing (unnormalized) covariances"
+   },
+   "by_source": {
+    "L": {
+     "beta": 0.012733568892500522,
+     "se": 0.017627615228839072,
+     "p": 0.4700702174393093,
+     "n": 3599,
+     "artists": 1128,
+     "n_H": 0,
+     "n_L": 3599
+    }
+   },
+   "verdict": "unsettled",
+   "verdict_common15": "unsettled"
+  },
+  "ACC_REGISTER_CHANGE": {
+   "prediction": 0.03,
+   "counted": true,
+   "main": {
+    "beta": 0.013141184513876516,
+    "se": 0.018906249001287134,
+    "p": 0.4870108370500026,
+    "n": 3599,
+    "artists": 1128,
+    "n_H": 0,
+    "n_L": 3599
+   },
+   "range": [
+    -0.023915063528646266,
+    0.0501974325563993
+   ],
+   "halves": [
+    {
+     "beta": 0.019034011978346973,
+     "se": 0.0252694318983705,
+     "p": 0.4513041588846476,
+     "n": 1823,
+     "artists": 559,
+     "n_H": 0,
+     "n_L": 1823
+    },
+    {
+     "beta": 0.009705685164181362,
+     "se": 0.02993940725837736,
+     "p": 0.7458035804151562,
+     "n": 1776,
+     "artists": 569,
+     "n_H": 0,
+     "n_L": 1776
+    }
+   ],
+   "cond_logit": {
+    "beta": 0.04963819416119571,
+    "se": 0.056079054521980636,
+    "converged": true
+   },
+   "by_source": {
+    "L": {
+     "beta": 0.013141184513876516,
+     "se": 0.018906249001287134,
+     "p": 0.4870108370500026,
+     "n": 3599,
+     "artists": 1128,
+     "n_H": 0,
+     "n_L": 3599
+    }
+   },
+   "verdict": "unsettled",
+   "verdict_common15": "unsettled"
+  },
+  "VOICE_REGISTER_CHANGE": {
+   "prediction": 0.03,
+   "counted": true,
+   "main": {
+    "beta": -0.01526312552259158,
+    "se": 0.01685258113284498,
+    "p": 0.3651027430374367,
+    "n": 3589,
+    "artists": 1125,
+    "n_H": 0,
+    "n_L": 3589
+   },
+   "range": [
+    -0.048294184542967744,
+    0.01776793349778458
+   ],
+   "halves": [
+    {
+     "beta": 0.017914869757354037,
+     "se": 0.02371797487399253,
+     "p": 0.45005171590484394,
+     "n": 1819,
+     "artists": 558,
+     "n_H": 0,
+     "n_L": 1819
+    },
+    {
+     "beta": -0.05188980817364957,
+     "se": 0.02219927027258779,
+     "p": 0.019415508044296783,
+     "n": 1770,
+     "artists": 567,
+     "n_H": 0,
+     "n_L": 1770
+    }
+   ],
+   "cond_logit": {
+    "beta": -0.04702818797525948,
+    "se": 0.05263388892685721,
+    "converged": true
+   },
+   "by_source": {
+    "L": {
+     "beta": -0.01526312552259158,
+     "se": 0.01685258113284498,
+     "p": 0.3651027430374367,
+     "n": 3589,
+     "artists": 1125,
+     "n_H": 0,
+     "n_L": 3589
+    }
+   },
+   "verdict": "killed",
+   "verdict_common15": "killed"
+  },
+  "MOVE": {
+   "prediction": 0.0,
+   "counted": false,
+   "main": {
+    "beta": 0.009356998067070198,
+    "se": 0.018385024568944197,
+    "p": 0.6107895663396865,
+    "n": 3604,
+    "artists": 1129,
+    "n_H": 0,
+    "n_L": 3604
+   },
+   "range": [
+    -0.026677650088060428,
+    0.04539164622220082
+   ],
+   "halves": [
+    {
+     "beta": -0.0018398087032262308,
+     "se": 0.02406624184787023,
+     "p": 0.9390629259149952,
+     "n": 1828,
+     "artists": 560,
+     "n_H": 0,
+     "n_L": 1828
+    },
+    {
+     "beta": 0.020680994352279235,
+     "se": 0.02803310199872807,
+     "p": 0.4606756323855692,
+     "n": 1776,
+     "artists": 569,
+     "n_H": 0,
+     "n_L": 1776
+    }
+   ],
+   "cond_logit": {
+    "error": "need covariance of parameters for computing (unnormalized) covariances"
+   },
+   "by_source": {
+    "L": {
+     "beta": 0.009356998067070198,
+     "se": 0.018385024568944197,
+     "p": 0.6107895663396865,
+     "n": 3604,
+     "artists": 1129,
+     "n_H": 0,
+     "n_L": 3604
+    }
+   },
+   "verdict": "estimate",
+   "verdict_common15": "estimate"
+  }
+ },
+ "songs_with_a_named_voice_file": 1209,
+ "J1_rows": {
+  "S52": {
+   "OFF_VOICE": 0.2827102803738318,
+   "MOVE": 1.852813852813853,
+   "TEXTURE_CHANGE": 1.2806248474865698,
+   "ACC_REGISTER_CHANGE": 1.8138357147217055,
+   "VOICE_REGISTER_CHANGE": 1.9209372712298547,
+   "n_windows": 10,
+   "n_acc_tracks": 5,
+   "mark": 9.0,
+   "OFF_VOICE_lakh_pct": 1.970074812967581,
+   "TEXTURE_CHANGE_lakh_pct": 67.99800299550674,
+   "ACC_REGISTER_CHANGE_lakh_pct": 39.64053919121318,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 51.325662831415706,
+   "MOVE_lakh_pct": 24.33915211970075
+  },
+  "S54": {
+   "OFF_VOICE": 0.5747767857142857,
+   "MOVE": 1.8725182863113898,
+   "TEXTURE_CHANGE": 1.1234866364235145,
+   "ACC_REGISTER_CHANGE": 1.3888444437333105,
+   "VOICE_REGISTER_CHANGE": 5.289822513300633,
+   "n_windows": 15,
+   "n_acc_tracks": 6,
+   "mark": 9.0,
+   "OFF_VOICE_lakh_pct": 17.805486284289277,
+   "TEXTURE_CHANGE_lakh_pct": 59.26110833749376,
+   "ACC_REGISTER_CHANGE_lakh_pct": 26.460309535696457,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 94.42221110555278,
+   "MOVE_lakh_pct": 25.286783042394017
+  },
+  "S55": {
+   "OFF_VOICE": 0.6027777777777777,
+   "MOVE": 1.875,
+   "TEXTURE_CHANGE": 1.2133516482134197,
+   "ACC_REGISTER_CHANGE": 0.4714045207910316,
+   "VOICE_REGISTER_CHANGE": 3.3541019662496847,
+   "n_windows": 12,
+   "n_acc_tracks": 6,
+   "mark": 9.0,
+   "OFF_VOICE_lakh_pct": 22.34413965087282,
+   "TEXTURE_CHANGE_lakh_pct": 64.27858212680978,
+   "ACC_REGISTER_CHANGE_lakh_pct": 3.9191213180229654,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 81.01550775387693,
+   "MOVE_lakh_pct": 25.43640897755611
+  },
+  "S70": {
+   "OFF_VOICE": 0.44242424242424244,
+   "MOVE": 1.489841986455982,
+   "TEXTURE_CHANGE": 0.36464227527765836,
+   "ACC_REGISTER_CHANGE": 1.5163010832513613,
+   "VOICE_REGISTER_CHANGE": 1.899480110808751,
+   "n_windows": 19,
+   "n_acc_tracks": 4,
+   "mark": 6.6,
+   "OFF_VOICE_lakh_pct": 5.960099750623441,
+   "TEXTURE_CHANGE_lakh_pct": 10.559161258112832,
+   "ACC_REGISTER_CHANGE_lakh_pct": 30.579131303045433,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 50.82541270635318,
+   "MOVE_lakh_pct": 8.85286783042394
+  },
+  "S76": {
+   "OFF_VOICE": 0.0051813471502590676,
+   "MOVE": 0.6689774696707106,
+   "TEXTURE_CHANGE": 0.0,
+   "ACC_REGISTER_CHANGE": 0.27638539919628335,
+   "VOICE_REGISTER_CHANGE": 0.5,
+   "n_windows": 12,
+   "n_acc_tracks": 2,
+   "mark": 6.4,
+   "OFF_VOICE_lakh_pct": 0.24937655860349126,
+   "TEXTURE_CHANGE_lakh_pct": 0.0,
+   "ACC_REGISTER_CHANGE_lakh_pct": 2.2965551672491267,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 10.580290145072537,
+   "MOVE_lakh_pct": 0.29925187032418954
+  },
+  "V3": {
+   "OFF_VOICE": 0.4166666666666667,
+   "MOVE": 1.7181208053691275,
+   "TEXTURE_CHANGE": 0.6403124237432849,
+   "ACC_REGISTER_CHANGE": 4.82933742867487,
+   "VOICE_REGISTER_CHANGE": 2.528845928164676,
+   "n_windows": 10,
+   "n_acc_tracks": 3,
+   "mark": 5.5,
+   "OFF_VOICE_lakh_pct": 4.738154613466334,
+   "TEXTURE_CHANGE_lakh_pct": 26.809785322016978,
+   "ACC_REGISTER_CHANGE_lakh_pct": 81.82725911133299,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 66.53326663331666,
+   "MOVE_lakh_pct": 17.356608478802993
+  },
+  "V4": {
+   "OFF_VOICE": 0.38461538461538464,
+   "MOVE": 1.1101123595505618,
+   "TEXTURE_CHANGE": 0.6403124237432849,
+   "ACC_REGISTER_CHANGE": 4.2734646365683195,
+   "VOICE_REGISTER_CHANGE": 2.6782157318208775,
+   "n_windows": 10,
+   "n_acc_tracks": 3,
+   "mark": null,
+   "OFF_VOICE_lakh_pct": 3.865336658354115,
+   "TEXTURE_CHANGE_lakh_pct": 26.809785322016978,
+   "ACC_REGISTER_CHANGE_lakh_pct": 78.1328007988018,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 69.6848424212106,
+   "MOVE_lakh_pct": 2.4438902743142146
+  },
+  "G32": {
+   "OFF_VOICE": 0.43717277486910994,
+   "MOVE": 1.7168539325842698,
+   "TEXTURE_CHANGE": 0.6403124237432849,
+   "ACC_REGISTER_CHANGE": 4.823121395942673,
+   "VOICE_REGISTER_CHANGE": 2.8131086447049247,
+   "n_windows": 10,
+   "n_acc_tracks": 3,
+   "mark": null,
+   "OFF_VOICE_lakh_pct": 5.71072319201995,
+   "TEXTURE_CHANGE_lakh_pct": 26.809785322016978,
+   "ACC_REGISTER_CHANGE_lakh_pct": 81.82725911133299,
+   "VOICE_REGISTER_CHANGE_lakh_pct": 71.8359179589795,
+   "MOVE_lakh_pct": 17.306733167082296
+  }
+ },
+ "J1_verdicts": {
+  "OFF_VOICE": {
+   "right": 8,
+   "of": 11,
+   "verdict": "does not"
+  },
+  "TEXTURE_CHANGE": {
+   "right": 9,
+   "of": 11,
+   "verdict": "mostly"
+  },
+  "ACC_REGISTER_CHANGE": {
+   "right": 4,
+   "of": 11,
+   "verdict": "does not"
+  },
+  "VOICE_REGISTER_CHANGE": {
+   "right": 8,
+   "of": 11,
+   "verdict": "does not"
+  }
+ }
+}
