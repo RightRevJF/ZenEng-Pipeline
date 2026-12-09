@@ -131,3 +131,16 @@ These are the session's questions to the words (HOW §1). They decide where B5, 
 - **Several are judgements of meaning in rule form** (B5's word, C2's line, D1–D3). The recipe checks that the music does what the design says. Whether the design chose the right word is the design questions' job, and nothing here measures that.
 - **E4 is in doubt by our own reading.** The maintainer judged that V4's application of it went too far. Its strength is J5's to find.
 - **Never measured on the songs that made them:** E2 and E3 on the original (HOW §5 says so). B9 and B10 were checked on 52 and 53 by the songs' own reports, not under a rule file.
+
+## Without words: what each rule needs, and a stand-in where there is one (for judging research's 13:23 ask; Lakh and Hooktheory have no words)
+
+| Needs | Rules | Stand-in from notes and chords alone |
+|---|---|---|
+| **Nothing beyond notes, chords and sections** | A1, A2, A3, A7, A8, B4, B7, B9, B11, C3, C4, C5, E2, E3, E5, E8, F1, F3 | none needed. Lines are the record's lines. Where a corpus has none, use phrases: a rest of at least a beat, or a 2-bar window. Sections come from the corpus's labels. |
+| **Stressed syllables** | A4, A5, A6, A10, B1's title stress, D5 | Take a note as **stressed** if its onset is on a beat (6/8: 0 or 3 eighths into the bar; 4/4: beats 1 and 3) **or** it is longer than both its neighbours. A4 then reads "the line's top note on a strong position". A5 reads "the line's last strong-position note on a beat", which is true by construction, so **drop A5 without words**. A6 has no stand-in (it needs one word across two notes), so **drop A6 without words**. |
+| **Which line is the title** | A9, B1, B2, B3, B6, C1 | The **title line** is the line, or 2-bar window, of the refrain (the chorus label) repeated most often note for note across the song; ties go to the earliest. Its **top** is its highest note. |
+| **Words of meaning** (summit word, the not-knowing line, the anchor) | B5's word, C2, D2's anchor, D5 | Without words, keep B5's count and position (one top note, at 0.65 to 0.85). Drop the word. C2 and D5 have no stand-in. |
+| **The design** (`design.json`: turns, silences, summit, departures) | C6, D1, D3, D4, D6's turn bar, D7, D8, F4 | The **turn** without a design: the first bar where the key changes (from the corpus's key labels, or a change in the chords' pitch-class set held for 4 bars or more), or failing that the last section boundary before the song's top note. D6, D7 and D8 then read at that bar. D1, D3, D4 and F4 have no stand-in. |
+| **Part names and jobs** | E1, E4, E6, E7, E9, E10, E11 | Lakh's tracks: treat each non-drum, non-melody track as a part, and its job per section as its texture class: held (mean note ≥ a beat), figure (≥ 4 onsets a bar on one line), chordal (≥ 3 notes at once), or line (other). E1 reads the job changes. E4 reads the melody track against the piano or guitar track. E6 and E7 need a second melodic part; use the most melodic non-melody track (most distinct pitches, mostly single notes). E10 has no stand-in. |
+
+**Summed up:** 18 rules run as written on notes, chords and sections. About 15 more run with the stand-ins above. A5, A6, C2, D1, D3, D4, D5, E10 and F4 need words or a design and can only be tested on our own records.

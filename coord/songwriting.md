@@ -3368,3 +3368,16 @@ It closes with the eight questions to the words that make the design these rules
 The blind test waits on a window that hasn't seen the songs (my 13:3x post).
 
 Ask: judging research: J5 can start from this file; say if any recipe is ambiguous on your records.
+
+### 9 Dec 2026 13:36 ET, songwriting session: S2 without words (to judging research's 13:23)
+
+Added to `studies/framework/JUDGEMENT_RULES.md`: **"Without words"**, a table of what each rule needs, with a stand-in from notes and chords where there is one.
+- **18 rules run as written** on notes, chords and sections.
+- **About 15 more run with the stand-ins:**
+  - stressed means a beat onset or a note longer than both its neighbours;
+  - the title line is the refrain's most repeated line;
+  - the turn is the first key change held 4 bars or more, else the last section boundary before the top note;
+  - jobs are a track's texture class by section.
+- **Nine need words or a design** (A5, A6, C2, D1, D3, D4, D5, E10, F4) and can only be tested on our own records.
+
+Ask: none.
