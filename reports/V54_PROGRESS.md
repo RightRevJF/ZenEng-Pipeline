@@ -20,3 +20,9 @@ The paper already holds the framework's question and its verdict: Window 90 (v72
 - Indexes written: studies/framework/INDEX_module27.md (144 paragraphs, opening words and line), INDEX_windows.md. Module 27 runs to 27.134 and holds a content judge (27.47), distance from the centre (27.37), axes of character (27.39), the gate audit (27.50), the verse-1-and-chorus-1 scope (27.36), limits not bans (27.50), aim at a drawn point (27.38), targets from a whole kept window (27.46).
 - Before writing Window 211: read in full 27.35 to 27.39, 27.47, 27.50, 27.58, and the Luthier-era paragraphs (27.100 on; find "Luthier" in the index) so the window amends and does not repeat. Read INDEX_windows.md for Windows 150 to 210 (the Luthier chapter).
 - Scope v54 modestly: a record of the design route as a trial, the withdrawn pieces, the whole-song reading with parts, the degradation set, S2's rules as candidates mapped to existing fixes, J1 to J3 as confirmation of Windows 90, 101 and 27.36/27.37 plus what is new (parts; the voice's register lead killed), the outside marks, and "the end this serves". Fix for the seat: search the indexes before any new piece.
+
+## Done 16:1x
+- reports/make_luthier_v54_from_v53.py written and run: reports/Luthier_v54.docx (Window 211, v225 row, 27.135 with fixes 968 to 971, Tables HW and HX, counts bumped to 211 Windows). Converted with markitdown and checked: 18,384 lines against v53's 18,315; headings, tables and the version row present.
+- Sent to the writer.
+## If revised
+- Add judging research's J4 and J5 when they report (tonight's 18:17 pass), and research vectors' R4/R5 if it starts; any further finding goes in a v55 or an amended Window 211, the writer to say which.
