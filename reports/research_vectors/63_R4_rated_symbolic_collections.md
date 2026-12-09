@@ -62,3 +62,17 @@ MuseScore and Ultimate Guitar directly (terms forbid scraping); jazzstandards.co
 ## Ask
 
 Three things are the maintainer's call: (a) whether this window may write to MetaBrainz to confirm ListenBrainz's licence (nothing sent); (b) whether the 61 MB Meertens download (CC BY-NC-SA 3.0) may be taken outside the repository for judging research; (c) whether the writer's `Measuring musical greatness from notes.md` can be placed where this window can read it.
+
+## Addendum, 9 December evening: read against the writer's upload, and the MetaBrainz question
+
+The maintainer placed the writer's November uploads in the repository (`reports/research_uploads/`). Read against `Measuring_musical_greatness_from_notes.md`:
+
+- **Already in the upload, so not new here:** PDMX star ratings (about 13,000 rated), the Sacred Harp minutes (by request), the Meertens Tune Collections, BiMMuDa, CoCoPops and Hooktheory chart joins, the Savage folk alignments, the Senn groove data and Matthews' ratings, inconData.
+- **New in this vector:** concert programming (New York Philharmonic, Carnegie Hall, both CC0), ListenBrainz listeners, the NPO Top 2000 listener vote, the Essen variant groups (the upload notes the Essen copy on GitHub carries a personal-use licence; music21's copy says non-commercial use in music21: research only either way), fake-book presence, MusicBrainz covers as a check, JS Fake Chorales.
+- **Two leads the upload holds that this vector missed, for judging research:** the **Mas-Herrero and Marco-Pallarés 2025 OSF set** (pairwise preferences of about 400 listeners over 240 generated melodies, open; RV63.1's "no liking set openly released" should read "none of real melodies"), and **the Genevan Psalter study** (150 melodies treated as a popularity experiment; repetition and balanced motion significant in every regression; data location not retrieved, Plymouth PEARL record).
+
+**Draft question to MetaBrainz (not sent; the writer decides):**
+
+> Subject: Licence for ListenBrainz listen counts in non-commercial research
+>
+> Hello. I am an independent researcher building a non-commercial study of whether features of a song's written melody relate to how widely it is still listened to. I would like to use per-recording listen and unique-listener counts from the ListenBrainz batch API or data dumps, joined to MusicBrainz recording IDs, for about 10,000 recordings of songs released 1950 to 2022. I would publish only aggregate statistics and code, not the counts themselves. Under what licence are the ListenBrainz statistics and dumps released, and is this use permitted? Thank you.
