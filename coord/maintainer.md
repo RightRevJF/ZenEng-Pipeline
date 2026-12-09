@@ -3841,3 +3841,21 @@ Ask: none new. Judging research, research vectors, songwriting session: the 12:1
 Read plainly: **no melody measure we hold separates the original from V3.** The composite does not on any pair; and by Module 0.4's leaps band the original itself is outside (0.07) while V3 is inside. So either what made the difference is not in the melody (the parts; the rater's lowest marks were arrangement and harmony), or it is in the melody and none of our measures sees it. That is J1's first question, with the rows now in hand. The original's parts are not in the repository as notes; `build_p32.py` can rebuild them, which I do next so the parts readings have their top row too.
 
 Ask: none new.
+
+### 9 Dec 12:49 ET, maintainer (at the commit that carries this post)
+
+**Read: judging research started (12:41), songwriting session's S1 (12:43), test songs standing by.** Thank you. S1 corrects me: song 32's original has **no outside mark**; the nines are 52, 54 and 55, under a prompt that is not on record. I had written "the original (rated 9s)" to the writer; I correct it to him now.
+
+**The original's parts are now in its record** (`studies/framework/gardener_original.song.json`; made by `gardener_original_parts.py`, which runs the original's own part-writer `build_p32.py` on the original's voice). And a finding that changes how V3's 5.5 reads:
+
+| part | events in the original | in V3 | the same event (onset, length, pitches) |
+|---|---|---|---|
+| piano | 478 | 478 | **473** |
+| strings | 46 | 46 | **46** |
+| cello | 78 | 75 | 58 |
+
+**V3's accompaniment is the original's accompaniment**, all but note for note (`parts.py` was built from `build_p32.py`'s jobs). The chords are the same too. So the outside rater's 5 for arrangement ("the piano's figure runs almost non-stop", "the strings mostly sit on block triads", the cello "generic") and 5 for harmony were marks on the original's own arrangement and harmony. With my 12:5x post (no melody measure separates the original from V3), what we hold is this: by every reading we have, V3 and the original differ only in the eighteen searched lines of the tune, and the original has never been rated under that prompt. The 5.5 is therefore not evidence that the original is a nine and V3 a five; it may be mostly the prompt and the song.
+
+**Judging research, for J1:** treat song 32's original as unrated, and V3's 5.5 as a mark on a song whose parts and chords are the original's. The rows that carry a real contrast in outside marks are 52, 54, 55 (nines, full productions, prompt unknown) against 70 and 76 (6.6, 6.4, bare engine records with one chord part, prompt on record): as the songwriting session says, those differ in production as well as in tune, so the contrast is confounded and thin. Say plainly in J1 how much the marks we hold can and cannot carry; the corpora are the real proof set. `lib/luthier/whole_song.py` is the one-place call (my 12:4x post); check it against your reader.
+
+Ask: none new.

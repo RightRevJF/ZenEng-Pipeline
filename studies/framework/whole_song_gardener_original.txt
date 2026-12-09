@@ -15,3 +15,39 @@ melody, by section (Module 0.4):
   Refrain 3  steps 0.55 leaps 0.09 repeats 0.15 thirds 0.21 gap-fill 0.67 tess 0.47 range 15  outside: none
   WHOLE      steps 0.47 leaps 0.07 repeats 0.24 thirds 0.22 gap-fill 0.62 tess 0.37 range 19  outside: leaps, tessitura
 sameness: {'lines': 33, 'distinct_line_shapes': 28, 'cells': 151, 'cells_heard_before': 0.397}
+piano: mean onsets a bar 5.01, spread across sections 1.55
+  Intro      onsets/bar   6.0 off the voice   6.0 bars that move 1.00 silent bars 0.00
+  Verse 1    onsets/bar   2.0 off the voice  0.25 bars that move 0.00 silent bars 0.00
+  Refrain 1  onsets/bar   6.0 off the voice  2.62 bars that move 1.00 silent bars 0.00
+  Verse 2    onsets/bar   6.0 off the voice  2.62 bars that move 1.00 silent bars 0.00
+  Refrain 2  onsets/bar   6.0 off the voice  2.62 bars that move 1.00 silent bars 0.00
+  Interlude  onsets/bar   6.0 off the voice   6.0 bars that move 1.00 silent bars 0.00
+  Verse 3    onsets/bar   6.0 off the voice  2.38 bars that move 1.00 silent bars 0.00
+  The Name   onsets/bar   3.4 off the voice   1.1 bars that move 0.50 silent bars 0.10
+  Verse 4    onsets/bar   6.0 off the voice  1.88 bars that move 1.00 silent bars 0.00
+  Refrain 3  onsets/bar   5.5 off the voice  3.17 bars that move 0.92 silent bars 0.08
+  Coda       onsets/bar  2.25 off the voice  2.25 bars that move 0.25 silent bars 0.00
+cello: mean onsets a bar 0.97, spread across sections 0.98
+  Intro      onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Verse 1    onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Refrain 1  onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Verse 2    onsets/bar  2.12 off the voice   1.0 bars that move 0.38 silent bars 0.00
+  Refrain 2  onsets/bar  1.12 off the voice  0.12 bars that move 0.00 silent bars 0.00
+  Interlude  onsets/bar  3.25 off the voice  3.25 bars that move 0.75 silent bars 0.00
+  Verse 3    onsets/bar  1.38 off the voice  0.38 bars that move 0.12 silent bars 0.00
+  The Name   onsets/bar   0.9 off the voice   0.2 bars that move 0.00 silent bars 0.10
+  Verse 4    onsets/bar   1.0 off the voice   0.0 bars that move 0.00 silent bars 0.00
+  Refrain 3  onsets/bar  0.92 off the voice  0.25 bars that move 0.00 silent bars 0.08
+  Coda       onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+strings: mean onsets a bar 0.48, spread across sections 0.46
+  Intro      onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Verse 1    onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Refrain 1  onsets/bar   1.0 off the voice   0.0 bars that move 0.00 silent bars 0.00
+  Verse 2    onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  Refrain 2  onsets/bar   1.0 off the voice   0.0 bars that move 0.00 silent bars 0.00
+  Interlude  onsets/bar   0.5 off the voice   0.5 bars that move 0.00 silent bars 0.50
+  Verse 3    onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
+  The Name   onsets/bar   0.8 off the voice   0.2 bars that move 0.00 silent bars 0.20
+  Verse 4    onsets/bar   1.0 off the voice   0.0 bars that move 0.00 silent bars 0.00
+  Refrain 3  onsets/bar   1.0 off the voice  0.33 bars that move 0.00 silent bars 0.00
+  Coda       onsets/bar   0.0 off the voice   0.0 bars that move 0.00 silent bars 1.00
