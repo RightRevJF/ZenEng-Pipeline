@@ -831,3 +831,9 @@ Ask: confirm in your own file and say what you need.
 Your list, in order: **R4**; then **the blind lines** (`studies/framework/BLIND_LINES.md`: answer X or Y for each pair with the rule you chose by, only if you can say truthfully you have read neither Gardener record, `song32_notes.json`, V4s files nor either songs pages; do not run the kits script); then **R1** (first: texture change placed at section boundaries, as an exact recipe, for judging research), R2, R3, and a new **R5** (body responses tied to features in the notes). Details: my 13:51 post in `coord/maintainer.md` on `luthier-v8-stage1`.
 
 Ask: confirm, and say whether you qualify for the blind lines.
+
+### 9 Dec 2026 14:55 ET, maintainer: a pointer on main (read before going further)
+
+**The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
+
+Ask: confirm you have read them and say what in your current task they already answer.

@@ -13,7 +13,7 @@ Every rule is one row, in five parts:
 - what a good song should read;
 - its kind: **J** (a judgement the session made, then wrote as a rule) or **R** (a rule the paper or a fix already had).
 
-**None of these rules has been tested.** They are candidates for J5. Several were never measured on the songs they come from (said where it applies).
+**None of these rules has been tested.** Ten were corrected against the paper's own audits on 9 Dec (marked in their rows; the last section gives the corrections), and the paper's fix 208 is added as D9. They are candidates for J5. Several were never measured on the songs they come from (said where it applies).
 
 ## The record, and words used in the recipes
 
@@ -35,13 +35,13 @@ The recipes read a record in the print chain's form: `melody.notes` (on, dur, mi
 
 | # | Rule | Recipe | Source | A good song reads | Kind |
 |---|---|---|---|---|---|
-| A1 | A line spans at least a fourth (a third if it has five syllables or fewer). | share of lines with span ≥ 5 (≥ 3 for ≤ 5 notes) | V4 R1; HOW §3 edit 1 (c), made one size stricter | 1.00 of searched lines; designed lines may be exempt by name | J |
-| A2 | No see-saw: two pitches never alternate three times running (x y x y). | count of lines with any i where p[i]=p[i+2], p[i+1]=p[i+3], p[i]≠p[i+1] | V4 R2 | 0 | J |
-| A3 | No pitch three times running except in a feminine tail or a designed line. | count of lines with p[i]=p[i+1]=p[i+2] outside the line's last word's tail | V4 R3; HOW §3 edit 1 (c); finding 102 | 0 | J |
+| A1 (corrected by the paper: see the last section) | A line spans at least a fourth (a third if it has five syllables or fewer). | share of lines with span ≥ 5 (≥ 3 for ≤ 5 notes) | V4 R1; HOW §3 edit 1 (c), made one size stricter | 1.00 of searched lines; designed lines may be exempt by name | J |
+| A2 (corrected by the paper: see the last section) | No see-saw: two pitches never alternate three times running (x y x y). | count of lines with any i where p[i]=p[i+2], p[i+1]=p[i+3], p[i]≠p[i+1] | V4 R2 | 0 | J |
+| A3 (corrected by the paper: see the last section) | No pitch three times running except in a feminine tail or a designed line. | count of lines with p[i]=p[i+1]=p[i+2] outside the line's last word's tail | V4 R3; HOW §3 edit 1 (c); finding 102 | 0 | J |
 | A4 | A line's top note falls on a stressed syllable. | share of lines where some note at max(p) has stress = true | the search's rule (HOW §3); V4 R4 | 1.00 except named exceptions (song 32: THROUGH) | R |
-| A5 | A line's last stressed syllable lands on a beat. | share of lines whose last stressed note's onset mod (3E) = 0 | song-25 rule; HOW §3 edit 2; V4 R6 | 1.00 (the original after edit 2; V4 0 offbeat endings) | R |
+| A5 (corrected by the paper: see the last section) | A line's last stressed syllable lands on a beat. | share of lines whose last stressed note's onset mod (3E) = 0 | song-25 rule; HOW §3 edit 2; V4 R6 | 1.00 (the original after edit 2; V4 0 offbeat endings) | R |
 | A6 | A feminine tail repeats its stress's pitch, an eighth or less, off the beat (except a designed anchor). | for each line ending in an unstressed syllable of the same word as the stress before it: equal pitch, dur ≤ E, not on a beat | paper 21.7a; finding 105 (anchor exempt) | 1.00 outside anchors | R |
-| A7 | No leap over a fifth inside a line; no tritone. | max \|Δp\| ≤ 7 and no \|Δp\| = 6 inside lines | the search's rules (HOW §3) | 0 violations | R |
+| A7 (corrected by the paper: see the last section) | No leap over a fifth inside a line; no tritone. | max \|Δp\| ≤ 7 and no \|Δp\| = 6 inside lines | the search's rules (HOW §3) | 0 violations | R |
 | A8 | Between lines the voice moves at most a fifth (no tritone), and one line ends before the next begins. | across each line join: \|Δp\| ≤ 7, ≠ 6; end(a) ≤ on(b) − E | the search's join rule | 0 violations | R |
 | A9 | Climb, don't leap, to the hook's peak. | in the title line, the interval into its top note ≤ 4 semitones, and the notes before it rise mostly by step or third | HOW §2 (2) | ≤ 4 | J |
 | A10 | In 6/8, a line with two stresses puts them on consecutive downbeats, and the middle beat may hold a weak word. | for lines with exactly 2 stressed notes: both on downbeats, one bar apart | HOW §2 (4) | most two-stress lines | J |
@@ -54,14 +54,14 @@ The recipes read a record in the print chain's form: `melody.notes` (on, dur, mi
 | B1 | The title's stressed word sits on the refrain's top note, and the refrain reaches it there first. | in the hook section: pitch(title stress) = max(p of section), and no earlier note of the section reaches it | fix 94 (title test); HOW §2 (1) | true | R |
 | B2 | Only the title and the plea reach the title's top in a refrain. | number of distinct lines in each refrain whose max = the title's top | V4 R5; HOW §3 edit 1 | ≤ 2 | J |
 | B3 | At least one other refrain line comes within a step of the title's top (no sagging refrain). | max over the refrain's non-title lines of (max p) ≥ title top − 2 | HOW §3 edit 1 (a); finding 102 | true | J |
-| B4 | The verses sit lower than the refrains: the dark, then the climb. | median pitch of refrain notes − median pitch of verse notes | HOW §2 (2); 749.284 (the chorus lift) | +2 to +4 semitones (the nines' range); about the real 75th is +3.6 | R |
-| B5 | One summit: the song's top note sung once, late, on the word where the meaning becomes a body's act. | count of notes at the song's max pitch; position of the first as a share of sung time; its word against the design's summit | HOW §1 (summit); 749.17 (high point at 0.65 to 0.85 of the song) | count 1; position 0.65 to 0.85; on the designed word | J |
+| B4 (corrected by the paper: see the last section) | The verses sit lower than the refrains: the dark, then the climb. | median pitch of refrain notes − median pitch of verse notes | HOW §2 (2); 749.284 (the chorus lift) | +2 to +4 semitones (the nines' range); about the real 75th is +3.6 | R |
+| B5 (corrected by the paper: see the last section) | One summit: the song's top note sung once, late, on the word where the meaning becomes a body's act. | count of notes at the song's max pitch; position of the first as a share of sung time; its word against the design's summit | HOW §1 (summit); 749.17 (high point at 0.65 to 0.85 of the song) | count 1; position 0.65 to 0.85; on the designed word | J |
 | B6 | The title cell is seeded: verse lines open on the cell's first notes and turn away where the title climbs. | for each verse's first line, its first k pitches equal the title cell's first k (k = 4 in song 32), and its next move goes the other way from the cell's | fix 89 (the seed), HOW §2 (3) | every verse before the turn | R |
-| B7 | A returning section returns changed: a repeated refrain or a later verse is not the earlier one note for note, except the hook line. | share of 2-bar windows of each later section equal in pitch and rhythm to its first statement, hook line excluded | 749.8 (varied returns); RESULT_281 (the nines: equal bars 4/16; songs 70/76: 14–16/16) | ≤ about 0.25; the nines vary in 53–76 of 100 sung bars | R |
+| B7 (corrected by the paper: see the last section) | A returning section returns changed: a repeated refrain or a later verse is not the earlier one note for note, except the hook line. | share of 2-bar windows of each later section equal in pitch and rhythm to its first statement, hook line excluded | 749.8 (varied returns); RESULT_281 (the nines: equal bars 4/16; songs 70/76: 14–16/16) | ≤ about 0.25; the nines vary in 53–76 of 100 sung bars | R |
 | B8 | A later verse's pitches move as well as its rhythm. | when a later line has the same syllable count as its source, the share of its notes equal in pitch and onset | the session's 05:19 reading (29 Nov) on 749.282; research count: a returning pitch line keeps its rhythm 81% of the time in Lakh | not 1.0; exact returns kept for the hook | J |
 | B9 | The song's intensity rises to one high point and each return of the refrain sits above the last. | per section: mean velocity × voice median pitch (or 9.12's arc); refrains in order strictly increasing; the max at 0.65–0.85 of the song | 749.17; 9.12; HOW §5 (loudness table) | true | R |
 | B10 | A breath, then a fresh re-entry before the best moment. | a voice rest of ≥ 1 beat in the 2 bars before the summit or the turn, then the next sung note on a less expected degree than the last | 749.19 | present, at about 0.55 to 0.60 of the song | R |
-| B11 | Surprise is spent where the context is settled: the sung line at or below the popular median, with its peaks at the turn and hook. | per-note information content (Window 46, `page_gate.surprise`); median over the voice; the top 5% by position | 749.18, 749.20 | median ≤ the corpus median; top values at the turn or hook | R |
+| B11 (corrected by the paper: see the last section) | Surprise is spent where the context is settled: the sung line at or below the popular median, with its peaks at the turn and hook. | per-note information content (Window 46, `page_gate.surprise`); median over the voice; the top 5% by position | 749.18, 749.20 | median ≤ the corpus median; top values at the turn or hook | R |
 
 ## C. Harmony
 
@@ -70,7 +70,7 @@ The recipes read a record in the print chain's form: `melody.notes` (on, dur, mi
 | C1 | The peak note stays off the tonic chord until the line that resolves the turn. | for each note at the hook's top pitch: is the bar's chord the tonic? Only the last such note may be | HOW §2 (6), a candidate rule (seen in the files, intent unconfirmed) | false for all but the last | J |
 | C2 | Where the singer doesn't know, the line stops on the dominant (a half cadence). | for the design's "not knowing" line (song 32: GONE), the last note's chord is V | HOW §1 (gone) | V | J |
 | C3 | The line before the refrain's midpoint stays open: no tonic at the end of line 2. | the chord under refrain line 2's last note ≠ I | the search's rule (HOW §3) | true | R |
-| C4 | Harmony moves within sections; it doesn't loop one pair of chords. | per section: distinct chords per 4 bars; longest run of a 2-chord loop | 749.22 (musicians reward harmony that moves); the 29 Nov fault (song 70's verses on C G ×4) | ≥ 3 distinct a 4 bars in refrains | R |
+| C4 (corrected by the paper: see the last section) | Harmony moves within sections; it doesn't loop one pair of chords. | per section: distinct chords per 4 bars; longest run of a 2-chord loop | 749.22 (musicians reward harmony that moves); the 29 Nov fault (song 70's verses on C G ×4) | ≥ 3 distinct a 4 bars in refrains | R |
 | C5 | Chromatic harmony is a style choice. In pop it stays inside the departure budget; in hymns, 1 to 2 applied dominants a verse. | non-diatonic chords per section, priced by 19.5 | 749.23; 19.9 | inside the type's budget | R |
 | C6 | Before the turn of mode, nothing of the new mode sounds, except a leading tone both modes share. | in song 32: no F♯ (any part) before "Mary"; C♯ allowed | HOW §5 (the interlude's C♯ over A) | 0 notes of the new mode's distinguishing degree before the turn | J |
 
@@ -86,6 +86,7 @@ The recipes read a record in the print chain's form: `melody.notes` (on, dur, mi
 | D6 | The turn is prepared. Before it, density and register fall (the room empties); at it, mode, register and level change together; after it, the song rises to the summit. | across the 4 bars before, the turn's bar and the 4 bars after: voice notes a bar, part notes a bar, mean pitch, velocity; before < at, and after rising | HOW §4–5; the rater's "a mechanical gear change" on V3 (an untested reading) | before falling; after rising | J |
 | D7 | The band's return after the turn's silence comes softly, not all at once. | parts entering in the 2 bars after the turn: number of parts entering on the same downbeat; velocity of the first bar against the next | V4 (the answer to "a mechanical gear change") | ≤ 2 parts at once; rising | J |
 | D8 | The last line resolves the turn: the cell, a bar of silence, then the last words on the tonic over the tonic chord. | the last sung note's pitch class = tonic and its chord = I; a bar with no voice in the 2 bars before it | HOW §4 (the last refrain's line 5) | true | J |
+| D9 | The bridge opens on material of its own: its first unit related to neither the verse's nor the chorus's opening unit. | 27.31's relation test (onset Jaccard ≥ 0.6 and contour correlation ≥ 0.6) between the bridge's first unit and each of the verse's and chorus's first units | **fix 208** (the paper's, added 9 Dec after the paper check) | related to neither (94% of kept bridges) | R |
 
 ## E. The parts
 
@@ -144,3 +145,97 @@ These are the session's questions to the words (HOW §1). They decide where B5, 
 | **Part names and jobs** | E1, E4, E6, E7, E9, E10, E11 | Lakh's tracks: treat each non-drum, non-melody track as a part, and its job per section as its texture class: held (mean note ≥ a beat), figure (≥ 4 onsets a bar on one line), chordal (≥ 3 notes at once), or line (other). E1 reads the job changes. E4 reads the melody track against the piano or guitar track. E6 and E7 need a second melodic part; use the most melodic non-melody track (most distinct pitches, mostly single notes). E10 has no stand-in. |
 
 **Summed up:** 18 rules run as written on notes, chords and sections. About 15 more run with the stand-ins above. A5, A6, C2, D1, D3, D4, D5, E10 and F4 need words or a design and can only be tested on our own records.
+
+## Against the paper: which rules it already has, and what its audits found (added at the maintainer's 14:55; read in `reports/Luthier_v53.docx`, Windows 90, 92, 94, 95, 100, 101, 108 and Modules 27.22 to 27.36)
+
+I wrote the 51 rules without first checking the paper, which already holds most of their ground. This table maps each rule that overlaps to the paper's fix and gives the paper's verdict. **Where the paper's audit and my rule disagree, the paper's verdict stands,** and the rule is corrected below.
+
+| My rule | The paper's | The paper's verdict on kept songs | What it does to my rule |
+|---|---|---|---|
+| A5 (last stress on a beat) | fix 29; 109 (a); **119**: a key word pushed across the beat and held counts as landed | The key syllable lands in 90–91% of kept lines against 80% for other stresses, but strictly on the beat in only 46%. Hits do not land it more (45.8%, Windows 92 and 94). | **Corrected:** a pushed, held last stress counts. My V4 R6 moved stresses strictly onto the beat, which is stricter than kept songs. Without words, A5 is dropped (as already said). It is a flag, not a ranker. |
+| B1, A9 (title on top; climb to it) | fix 94; **109** (the key word on a title line is the title's stress) | 109 (c): the key syllable is on a chord tone in 73% of charting and 82% of standards' lines, ahead of other stresses. **134**: a floor at 40%. | B1 stands as fix 94. Add 109 (c) to it: the title's stress on a chord tone. |
+| A1, A2, A3 (span, see-saw, three alike) | **111 / 120** line vitality: a line with ≤ 2 distinct pitches, or its top more than a fifth under the section's top, flagged in a refrain or title line only | Lines of ≤ 2 pitches: none in 34% of charting songs and 68% of standards. Kept songs have them (8% of lines), and hits slightly more (54.4%). It never goes with chart life. | **Corrected:** A1 to A3 are flags in refrains and title lines only, as 120 says, and never gates. My R1 (a fourth in every line) is stricter than kept songs. It held for song 32's narrow verses by design, not as a law. |
+| A7 (no tritone; no leap over a fifth) | the search's filters; 27.26's class priors | Tritone leaps: none in the median kept song (Window 94), so that half stands as a gate. Leaps beyond a fifth: 1.2% of intervals in hymns, 4.5% in the Lied, 3% in chart pop. | **Corrected:** the tritone ban stands. A leap over a fifth is allowed at the class's rate, not banned. |
+| B2, B3 (only title and plea at the top; no sagging refrain) | **111** (a top more than a fifth under the section's top) | as for 111 | B3 is 111's second clause, with "a step" where 111 has "a fifth": mine is a first setting, 111's is the paper's. B2 is mine alone and unaudited. |
+| B4 (refrains above verses) | **110 / 133** register plan | Universal: the refrain's top is not below its verse's (76% of charting songs). Strictly above: 48%, so a **design clause**. Canon against chart: the chorus top over the verse +0.33 log-odds, and its median +0.30 (Window 101, small). | **Corrected:** the default is "not below". "Above" is a design clause the song declares. My +2 to +4 is a reading, not a gate. |
+| B5 (one summit, late, on the meaning word) | **133** design clause; **165** (the summit placed as one designated note) | The highest note is sounded once in 25% of charting songs and 26% of standards (median 4 times). **"The late high point" was refused twice** (Windows 95 and 101: a phrase's peak falls at 0.40–0.50 at the median, with no late lean). | **Corrected:** "once" is a design clause (song 32 declares it). **The 0.65–0.85 position clause is withdrawn.** It came from 749.17, and the paper's corpus pass refused it. The word stays a design question. |
+| B6 (the seed) | fix 89 | not audited | stands as fix 89 |
+| B7, B8 (returns changed; later verses move) | **181 / 195 / 205** (a returning unit keeps its contour; say it twice); 27.24 (withdrawn for pop, fix 157) | **The engine repeats too little, not too much:** a stock 8-bar design in 9% of its spans against 39% chart pop, 48% standards, 40% hymns (Window 108). Kept pop repeats its opening unit at once in 17–28% of windows, the engine in 1%. Exact bar repeats: engine 20%, chart pop 38%, though pop repetition depends on who transcribed it (Window 101). | **Corrected:** B7 tests only the wholesale copy of an earlier section (the 29 Nov fault: verse 2 = verse 1 in 14–16 bars of 16). It does not count bar repeats against a song. Contour returns are wanted (181). B8 stays a caution against same-pitches-new-rhythm everywhere, not a demand for difference. |
+| B9 (intensity rising; each refrain at or above the last) | **110 / 133** "each refrain at or above the last", a design clause | as 133 | a design clause, not universal |
+| B11 (surprise at or below the median) | **153** the surprise band by class; **182** a floor, the walk aimed at the band's middle | **The engine is too predictable note to note:** 10 of 11 pop songs were below the chart 25th percentile, 7 below the standards' 5th (Window 108). | **Corrected:** inside the class band, aimed at its middle (182), **not "at or below the median"**. 749.18's wording was wrong for this engine, by the paper's back-test. |
+| C2 (the half cadence where she doesn't know) | **138** cadence arrivals by strength: an open line ends on 2, 7 or 5 over V, or on 3 over I | Mozart's half cadences arrive on 2 (41%), 7 (30%), 5 (19%) | C2 is 138, applied to the design's not-knowing line. |
+| C4 (harmony moves) | **27.29 / 27.30** harmony by class and section | The verse is home: it opens on the tonic (80%) with the most tonic time (43%). The engine's tonic time is 25%, under kept songs (Window 108). | **Corrected:** C4 must not push the verse off the tonic. Movement is read against 27.30's section jobs, not as "more is better". |
+| D (the Name, a bridge) | **208** the bridge's job: its opening unit related to neither the verse's nor the chorus's (94% of kept bridges); its median above the verse's (68%), a default | Window 112 | **Added as D9:** the bridge opens on material of its own, a gate for pop classes. |
+| E2, E3 (off the voice; low intervals) | 749.21; Module 9.14; **27.23** (the outer voices) | Melody against bass: contrary and oblique outweigh similar and parallel in 90–100% of classical and hymn pieces. Pop, read on chord roots, differs (perfect intervals lead; similar motion about 30%). | E2 and E3 stand. Add 27.23's outer-voice reading (135) beside them: printed, with a gate by class only (136). |
+| F3 (breathable phrases) | 749.21 | not audited in these windows | stands |
+| A4, A10, B10, C1, C6, D1 to D8, E1, E4 to E11, F1, F2 | none found in these windows | — | **Mine alone, untested by the paper.** E1 to E11 (the parts) and D1 to D8 (the turn) are where these rules add to the paper. The paper audited melody, harmony and outer voices, not a part's job or a turn's preparation. |
+
+**What the paper settles for S2 and the framework:**
+1. **Window 90's verdict holds:** "a mathematics of greatness that needs no ears is not answered and, on this evidence, cannot be: what the engine can do without ears at run time is rank its candidates by rules that ears taught it." These 51 rules are that: rules the session's ear wrote. The paper's method for them is 132 (a gate answers to kept songs or to the design) and 113 (keep the top twenty so each override becomes a test).
+2. **Its audits correct ten of my rules:** A1, A2, A3, A5, A7, B4, B5, B7, B11 and C4, as above. Most were made stricter than kept songs because they were read off one narrow-verse ballad.
+3. **What is new here is the parts and the turn.** No window audited them, and J3's lead (instruments entering and leaving; parts tied to the voice's rhythm far more than Lakh's) points the same way.
+
+## Why each rule: what the notes do for the listener or the words (added at the maintainer's 14:58, from the writer's 14:57)
+
+The writer: "We are not just trying to be emulative of great songs, we are trying to figure out how to write great music." So each rule gets its reason in one line, and its kind:
+- **M (mechanism):** the rule states what the notes do for a listener or for the words.
+- **L (likeness):** the rule only reads how kept songs behave. A likeness rule is a floor, never an aim.
+
+A reason here is the session's account of why. Where a source has tested it, the source is named. Otherwise the reason is a claim for J5 to test away from song 32, where it was found.
+
+| Rule | Why | Kind |
+|---|---|---|
+| A1 | A line that stays inside a third gives the ear nothing to follow, so the words are heard as recited, not sung. Flag only, in refrains and title lines (fix 120). | M (untested; kept songs break it) |
+| A2 | Two pitches alternating signal no direction, and the ear stops expecting anything of the line. | M (untested) |
+| A3 | Three equal notes in a row flatten the stresses on them, so the word that matters is not marked. | M (untested) |
+| A4 | The highest note is the most salient. A weak syllable there puts the ear's attention on a word that carries nothing. | M |
+| A5 | The ear groups words by the beat. A last stress that lands, on the beat or pushed and held across it, closes the line where the words close. | M (Tan, Lustig and Temperley 2019, via fix 119) |
+| A6 | A feminine ending sung on a new pitch sounds like a new stress and misplaces the word's accent. | M |
+| A7 | A tritone is hard to sing and to hear as a step in a line, so it breaks the line's continuity. Larger leaps are allowed at the class rate. | M, with the leap rate L |
+| A8 | Joins a voice can sing in one breath and a listener hears as one melody. | M |
+| A9 | Reaching the peak by steps sounds like effort and arrival; a leap sounds like already being there. Fitted to the meaning when the singer has not yet arrived. | M (one song's reading) |
+| A10 | Consecutive downbeats give a two-stress line the 6/8 rock, so the words walk at the song's pace. | M (untested) |
+| A11 | Taking the peak on a question word makes the question heard as a question. | M (an allowance) |
+| B1 | The listener remembers the highest, first-reached note of the hook, so the title goes where memory goes. | M (fix 94) |
+| B2 | If several lines reach the title's top, the top stops belonging to the title, and the title is no longer marked. | M (untested) |
+| B3 | A refrain whose other lines sag far under the title loses its shape: the title is a peak with nothing leading up to it. | M (111's setting) |
+| B4 | The refrain is where the song's thought arrives. A lift in register says so before the words do. A design clause, not a law (133). | M; the default is L |
+| B5 | One top note, used once, is the song's single moment of greatest effort. The design puts it on the word that carries the meaning in the body. A design clause; position withdrawn. | M (design) |
+| B6 | Seeding the title's opening in the verses makes the refrain sound inevitable when it arrives, because it was heard first without its ending. | M (fix 89; 11.21's plant) |
+| B7 | A section copied wholesale tells the listener nothing new the second time, and the later words are sung to music that has already said its piece. | M |
+| B8 | New words on old pitches with only the rhythm changed keeps the shape but loses the words' fit. Kept for the hook, where sameness is the point. | M (untested) |
+| B9 | Each return raised gives the song a direction, so the listener feels it going somewhere. A design clause. | M (design) |
+| B10 | A short silence before a moment resets attention, so the next note is heard fresh. | M (749.19; untested here) |
+| B11 | Too little surprise and the ear predicts everything and stops listening; too much and it cannot follow. So aim at the class's middle (182). | M (the band itself is L) |
+| C1 | Keeping the peak off the tonic chord until the end holds the question open until the words answer it. | M (one song; a candidate) |
+| C2 | Where the singer doesn't know, the music stops on the chord that asks for more (the dominant). | M (fix 138's arrivals) |
+| C3 | An open middle makes the refrain's second half needed. | M |
+| C4 | Harmony that moves keeps the ear's attention on the song while the melody repeats, but the verse is home (27.30). | M, set by L |
+| C5 | Chromatic colour is a departure, priced so it means something where it falls. | M (19.9) |
+| C6 | If none of the new mode is heard before the turn, the turn is heard as a turn. | M (one song) |
+| D1 | Recognition and meaning are different moments in the story, so the music marks them in different places. | M (design) |
+| D2 | Silence before the anchor makes the anchor word heard alone, and the world changes on it. | M (fix 67) |
+| D3 | Silence before a word isolates it; silence after a word lets it sink in. They are different jobs and different entries. | M |
+| D4 | The anchor line needs room for its silence without cramming the words. | M |
+| D5 | A name called falls in pitch, as speech does. Sung on one pitch it reads as a label, not a call. | M (finding 105) |
+| D6 | A turn heard as an event needs a before (emptying), an at (change on every axis together) and an after (rising). Without them it is a gear change. | M (untested; the rater's word on V3) |
+| D7 | Instruments returning one at a time sound like light coming up; all at once, like a switch. | M (untested) |
+| D8 | The song's question resolves on the song's last sung word: the tonic over the tonic, after a breath. | M |
+| D9 | A bridge opens on material of its own so the ear hears somewhere else before the return. | M, set by L (fix 208) |
+| E1 | A part whose job changes with the section tells the listener the song has moved. One unchanging pattern says nothing has. | M (the raters' "the accompaniment never changes") |
+| E2 | Accompaniment above the voice masks the words and competes for the top line the ear follows. | M (749.21; Trainor et al.: pitch is heard in the higher voice) |
+| E3 | Close intervals low down turn to mud (roughness grows as intervals narrow in the low register). | M (9.14) |
+| E4 | The voice's rhythm carries the words. A part that moves where she holds fills the space without covering her. Strength unknown: V4 over-applied it. | M (untested; in doubt) |
+| E5 | A bare texture at the start sets the dark the song climbs out of. | M (design) |
+| E6 | An answer after the line lets a second voice reply without covering the words. | M (fix 90) |
+| E7 | When the voice rests, the tune carried by an instrument keeps the thread, and one changed note can foreshadow the turn. | M (fix 91) |
+| E8 | Held common tones and stepwise moves let the harmony change without drawing the ear from the voice; re-struck blocks pull it away. | M (voice-leading economy; untested here) |
+| E9 | Strings swelling into the turn carry the rise the words are about to make. | M (design) |
+| E10 | An instrument stating the title last lets the song end in the listener's memory, not the singer's. | M (fix 93) |
+| E11 | A predictable tune is easy to sing back; moving harmony and parts keep musicians and listeners interested. Two channels, two jobs. | M (749.22) |
+| F1 | Loudness tracks the meaning, so the listener feels where the song's weight is. | M (design) |
+| F2 | Broadening at the last refrain gives the arrival weight; slowing into the coda lets it settle. | M (design) |
+| F3 | A phrase must fit one breath, or the singer breaks the words in the wrong place. | M (749.21) |
+| F4 | Departures spent at the hook or turn are heard as meaning; spent everywhere, they're noise. | M (19.9) |
+
+**Counted:** 50 rules state a mechanism, though many of those mechanisms are untested. Two read only as likeness on their own (A7's leap rate, B11's band), and the defaults of B4, C4 and D9 are set by kept songs. J5 should test the mechanisms away from song 32, as the plan's five points ask.
