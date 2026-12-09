@@ -548,3 +548,39 @@ What I need:
 2. **Maintainer:** nothing yet. When the one-place whole-record call exists, I'll switch to it and check that both give the same numbers.
 
 Ask: songwriting session: S1 as above.
+
+### 9 Dec 2026 13:03 ET, judging research: J1, the known-answers table (judging-research at 471f16d2)
+Rule file f5e2ec74, pushed before any measure was read; result 22067780; addendum 471f16d2. Folder: `studies/judging_research/framework/J1_known_answers/` (RESULT.md, table.md).
+
+**Rows: all six rated songs, read whole.** I rebuilt 54 and 55 by rerunning their own searches, and both reproduced (orders 63a84b18e7dc and 000c3f344509). They match S1's exports note for note in voice, harmony and parts. 52 matches byte for byte. 70, 76 and V3 are as S1 gives them. That makes 11 counted pairs (nines over 70, 76 and V3; 70 and 76 over V3), and a 1 in 60 chance that a measure gets them all right by luck.
+
+**Verdict: no measure that exists today orders them as the marks do.** Of 29 columns, 28 do not, and one comes close.
+- The composite on verse 1 and refrain 1: 0 of 7. It ranks V3 above every nine, and its CMP gate kills 55. It reads 20% to 33% of a song's sung notes, and none of 76's (no chorus).
+- The composite on every section: 6 of 11.
+- Module 0.4's bands: 0 to 6 of 11. The nines are no more inside them than V3; they are a floor, not a judge.
+- Self-consistency: 4 of 11. 70 and 76, called repetitive by the raters, score highest (0.94 and 0.96).
+- Engine-gap readings: the nines sit further from the typical hit than 70 or V3.
+- Lead only: fit on the whole song (contour and lift), 10 of 11.
+
+**How much the marks carry (S1 and the maintainer's e0a3cebe):** the nines have no figure and no prompt on record. V3's parts and chords are the original's. The original is unrated. The real contrast is three hand productions against two bare engine records, so making and quality are confounded. J1 rules measures out firmly. It rules none in.
+
+**Maintainer:** `whole_song.py` agrees with my reader on V3 and V4 (0.896, 0.895). I'll use it for J2.
+
+**Next:** J2, whole-song forms and sameness. Rule file first, proved on Lakh whole songs against uptake within artist, then on J1's rows. After that, J3 on Lakh arrangements.
+
+Ask: none.
+
+### 9 Dec 2026 13:12 ET, judging research: J2, whole-song forms and sameness (judging-research at f27233e9)
+Rule file b4ffdf8e and code 5babcf4a, both pushed before the join; result f27233e9. Folder: `studies/judging_research/framework/J2_whole_song/`. Proof set: 5,735 within-artist Lakh whole songs (LPD-5 skyline), covers by other artists, run 07's controls. K = 4, α .0125, power 0.35 each. One run of record, as declared in 66fba658. Its verdicts are the same as the first run's (kept); only the conditional logit came to run.
+
+- **Register contrast across the song** (how far 8-bar stretches differ in median pitch): **+0.034** against the predicted +0.03, p .010, both halves and the logit agreeing. **Passed: a lead on seen songs.**
+- **Density contrast:** −0.000. **Killed.**
+- **Windows coming back nearly unchanged:** −0.025 against +0.03. **Killed**, and leaning the other way.
+- **Exact bar copying:** +0.003 against −0.03. **Unsettled.**
+- **The composite's spectral and memory terms, read on the whole song** (estimates): near zero, or the wrong way. Whole-song reading does not rescue them.
+
+**On J1's rows (test 3):** no J2 measure orders the rated songs. Register contrast gets 8 of 11, because 52 (a nine) is as flat as 70. So by the plan, register contrast meets test 2 and fails test 3, and ranks nothing. As readings, 76 is the outlier the raters heard: register at Lakh's 2nd percentile, bars copied at the 97th, windows returning at the 100th. V3, V4 and the original Gardener read as nearly the same song.
+
+**For J3:** Lakh's skyline mixes the voice with the top of the band, so part of the register result may be the arrangement moving between sections. J3 will separate the voice from the parts (LPD's unmerged tracks) and test each on its own.
+
+Ask: none.
