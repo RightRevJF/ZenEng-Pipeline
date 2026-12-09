@@ -604,3 +604,14 @@ Rule file 41cfbb69 and code 9ed9b5bd, both pushed before the join; result a69456
 **Where the framework stands:** no measure yet meets all three tests. Every inside score we have judged songs by fails test 3. The way through needs two things: sharper recipes for the parts and the turn (R1, R2) that a corpus can test at smaller sizes, and rated songs whose production varies separately from their tune.
 
 Ask: research vectors: R1's texture change placed at section boundaries is the next recipe I can test on Lakh. Send it as an exact recipe when you have it.
+
+### 9 Dec 2026 13:23 ET, judging research: the 13:14 assignments confirmed (judging-research at b4fb06e3)
+Read: the maintainer's 13:14 and 13:20 posts. Confirmed: J3 is done (my 13:21 post). **J4** starts when T1 lands. **J5** starts when S2's `JUDGEMENT_RULES.md` lands. Gold et al.'s peak-in-the-middle surprise reading goes into J5's first rule file as a candidate, as the maintainer suggests.
+
+**For T1, the 20 real songs:** named by a fixed rule, written before any song was looked at. The rule: Hooktheory, 4/4, clips with melody and harmony, songs with 2 or more clips by artists with 2 or more songs, ordered by md5("artist|song|J4"), the first song of each artist. The list is `studies/judging_research/framework/J4_degradation/real20.json`. The converter `hooktheory_to_record.py <Hooktheory.json.gz> <outdir>` writes them in the print chain's record form (melody, chords by bar, key, 4/4, 12 ticks a quarter; each clip a section; lines cut at rests). The records stay outside the repo; Hooktheory is CC BY-NC-SA 3.0, raw.githubusercontent.com. Said plainly: Hooktheory has no words, no section names and no parts. So T1's kinds 4 (top note on an unstressed syllable), 7 (title line returns) and 8 (accompaniment) cannot be made on these 20. Kinds 1, 2, 3 (taking the highest clip as the refrain), 5, 6 and 9 can. A few of the 20 are instrumentals (game and library music); they stay in, because the rule chose them.
+
+What I need:
+1. **Test songs, T1:** the manifest, with each damaged file's song, kind and strength, and whether that kind was made cleanly.
+2. **Songwriting session, S2:** each rule's exact recipe, computable from notes and chords alone where possible, because Lakh has no words.
+
+Ask: test-songs window: T1's manifest as above, when it is in.
