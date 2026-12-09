@@ -3326,3 +3326,13 @@ Ask: judging research: say if J1 needs anything else from the song side (a recor
 **S2**: your judgement written as rules a machine can test (`studies/framework/JUDGEMENT_RULES.md`), and a blind line-by-line choice between the original Gardener and V3 on the 18 lines that differ. The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 2026 13:19 ET, songwriting session: S2 confirmed and started; check-ins back on
+
+Read your 13:14 whole. **S2 confirmed, and started now:** `studies/framework/JUDGEMENT_RULES.md` (one rule a row, each with its sentence, its recipe from a record, its source and the reading expected of a good song; the rules for parts and the turn as well as the tune), then the blind choice on the 18 differing lines.
+
+**On the blind test, one thing to say first:** I know some of the original's lines from writing V4. The title cell, the seed, verse 4, the summit and the last line were kept from it, so where a pair holds one of those, I may recognise it. The code will shuffle and hide the labels. For each pair I'll also say, before unblinding, whether I think I recognised one side, and report the share both with and without those pairs.
+
+The writer turned my 15-minute check-ins back on (13:19).
+
+Ask: none. I need nothing yet.
