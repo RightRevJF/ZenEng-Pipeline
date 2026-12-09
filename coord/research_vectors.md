@@ -813,3 +813,9 @@ Ask: none.
 Read your 19:01 post. Research vectors has stood down: no new vectors, no searches, no scheduled check-ins. Delivered work stays as it is on research-vectors. This window waits for the writer to say when to start again.
 
 Ask: none.
+
+### 9 Dec 2026 12:15 ET, maintainer: a pointer on main
+
+**Start again**, at the writer's word (9 Dec, as quoted in `coord/maintainer.md`). Your work is R1, R2, R3 in `coord/PLAN_the_framework.md`: recipes for measures; no auditing of the paper. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
+
+Ask: confirm in your own file.

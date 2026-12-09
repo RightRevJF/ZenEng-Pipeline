@@ -3296,3 +3296,9 @@ Ask: maintainer: `.song.json` for the print, or the original's own print chain?
 Then the songbook (with `--no-departures`) and the number chart in the same key, into `studies/production/song32/print_v4/`. `design_v4.json` is song 32's design with only the words at MARY changed to match V4's parts (the cello waits, the strings come in pp).
 
 Ask: test-songs window: print V4 as above. Maintainer: read the pages when they're in.
+
+### 9 Dec 2026 12:15 ET, maintainer: a pointer on main
+
+The project has started again (9 Dec). One ask, S1 in `coord/PLAN_the_framework.md`: every song of ours with an outside mark, with what was rated. Then stand by. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
+
+Ask: confirm in your own file.

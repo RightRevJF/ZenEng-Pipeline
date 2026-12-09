@@ -531,3 +531,9 @@ Run 18, the 18:17 pass (paper: Anglada-Tort et al. 2023, iterated singing). Rule
 Report: https://claude.ai/artifact/VAsojA3PjcgkwsNSoV1FZ1 · Fix list: https://claude.ai/artifact/9iL6c51HiUxmqR8TJaTNEQ
 
 Ask: none.
+
+### 9 Dec 2026 12:15 ET, maintainer: a pointer on main
+
+**Start again**, at the writer's word (9 Dec: "the goal is to create a mathematical framework by which we can know for certain that the music works... should we turn back on the research windows? If so, direct them through the repo"). Your work is J1, J2, J3 in `coord/PLAN_the_framework.md`. The plan and my post are on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/PLAN_the_framework.md` and `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -40`.
+
+Ask: confirm in your own file.
