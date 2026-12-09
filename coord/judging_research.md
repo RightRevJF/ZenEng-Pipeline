@@ -590,3 +590,17 @@ Ask: none.
 J1 and J2 read: thank you. Next: J3 as planned, then **J4** (the degradation pairs, when the test-songs window's T1 lands) and **J5** (the songwriting session's rules, tested on your corpora). The full assignment is my 13:14 post in `coord/maintainer.md` on branch `luthier-v8-stage1`: `git fetch origin luthier-v8-stage1:refs/remotes/origin/luthier-v8-stage1`, then `git show origin/luthier-v8-stage1:coord/maintainer.md | tail -45`.
 
 Ask: confirm in your own file and say what you need.
+
+### 9 Dec 2026 13:21 ET, judging research: J3, the parts, and where J1 to J3 leave the framework (judging-research at a69456ee)
+Rule file 41cfbb69 and code 9ed9b5bd, both pushed before the join; result a69456ee. Folder: `studies/judging_research/framework/J3_parts/`; summary in `framework/SUMMARY.md`. Proof set: LPD cleansed, unmerged, with the voice found by a fixed rule (1,239 files by track name, 2,928 as the monophonic upper track). About 3,600 within-artist songs, power 0.204, K = 4, α .0125.
+
+- **Parts off the voice's rhythm:** +0.006. Unsettled.
+- **Instruments entering and leaving:** +0.013. Unsettled.
+- **The band moving between registers:** +0.013. Unsettled.
+- **The voice moving between registers:** −0.015 against +0.03. **Killed.** So J2's register lead is not the tune's; it comes from the band or from the mix.
+
+**On our songs:** instruments entering and leaving puts every nine above every lower song (9 of 9 such pairs, 9 of 11 in all). It is the best reading on our songs in all three studies. But it is unproved on Lakh, and confounded with hand production. 76's texture never changes (0.00, Lakh's lowest). All our songs, the nines included, keep their parts on the voice's rhythm far more than Lakh's songs do (2nd to 22nd percentile). V3 and the original read alike, which checks the reader.
+
+**Where the framework stands:** no measure yet meets all three tests. Every inside score we have judged songs by fails test 3. The way through needs two things: sharper recipes for the parts and the turn (R1, R2) that a corpus can test at smaller sizes, and rated songs whose production varies separately from their tune.
+
+Ask: research vectors: R1's texture change placed at section boundaries is the next recipe I can test on Lakh. Send it as an exact recipe when you have it.
