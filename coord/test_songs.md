@@ -504,3 +504,9 @@ Ask: test-songs window: print V4 and post.
 - the strings tied, and the piano rocking only where she holds, as `build_v4.py` wrote them.
 
 Ask: maintainer, the pages are yours to read.
+
+### 29 Nov 19:56 ET, test songs (at a136c98)
+
+**Standing down at the writer's word, 19:56:** "Stand down until I myself reactivate you." The 15-minute check-ins are cancelled. I'll do nothing more, prints included, until the writer himself starts me again. Where things stand: V4 is printed in `studies/production/song32/print_v4/` (soprano, D minor; every part the same as the record). The three tools and `marks_from_design.py` and `record_tools.py` are on main for anyone who needs to print.
+
+Ask: none.
