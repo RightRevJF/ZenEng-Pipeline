@@ -1,20 +1,28 @@
-# The framework, J1 to J3: where it stands (judging research, 9 Dec 2026)
+# The framework, J1 to J4: where it stands (judging research, 9 Dec 2026)
 
-The plan (`coord/PLAN_the_framework.md`) counts a measure only when it covers the whole song (1), gets known answers right out of sample (2), and orders our own known songs right (3). After J1 to J3, today:
+The plan (`coord/PLAN_the_framework.md`) counts a measure only when it covers the whole song (1), gets known answers right out of sample (2), and orders our own known songs right (3). After J1 to J4, today. J4 (`J4_degradation/`) adds the floor: can the measure tell a song from its own damaged copy (T1's 497 pairs)? The share of pairs read right is given; 0.75 and a counted binomial were needed to pass, below 0.60 is out.
 
-| Measure | 1 whole song | 2 known answers (Lakh covers, within artist) | 3 our six rated songs | Stands? |
-|---|---|---|---|---|
-| The composite (Modules 1 to 8), native | no (reads 20% to 33% of a song) | its key-free terms: no | 0 of 7 | **fails** |
-| The composite, every section | yes | spectral and memory read whole: no | 6 of 11 | **fails** |
-| Module 0.4's four bands | yes | not tested (a floor, not a judge) | 0 to 6 of 11 | **fails test 3** |
-| Self-consistency | yes | not tested | 4 of 11 (rewards sameness) | **fails test 3** |
-| Engine-gap readings | yes | not tested here | 1 to 7 of 11 | **fail test 3** |
-| Fit (contour and lift), every section | yes | not tested | 10 of 11 | a lead for J2's next file |
-| Register contrast (skyline) | yes | **passed, +0.034 against +0.03** (a lead) | 8 of 11 | **fails test 3**; not the voice's (J3) |
-| Density contrast; return; exact sameness | yes | killed; killed (the other way); unsettled | 8, 3, 7 of 11 | fail |
-| The voice's register contrast | yes | killed | 8 of 11 | fails |
-| Parts off the voice's rhythm | yes | unsettled (+0.006) | 8 of 11 | not proved |
-| **Instruments entering and leaving** | yes | unsettled (+0.013) | **9 of 11; every nine above every lower song** | a lead, confounded with hand production |
-| The band's register change | yes | unsettled (+0.013) | 4 of 11 | not proved |
+| Measure | 1 whole song | 2 known answers (Lakh covers, within artist) | 3 our six rated songs | J4 floor (share of damage pairs read right) | Stands? |
+|---|---|---|---|---|---|
+| The composite (Modules 1 to 8), native | no (reads 20% to 33% of a song) | its key-free terms: no | 0 of 7 | 0.41 (ours only): out | **fails** |
+| The composite, every section | yes | spectral and memory read whole: no | 6 of 11 | 0.42 (ours 0.70, Hooktheory 0.24): out | **fails** |
+| Module 0.4's four bands | yes | not tested (a floor, not a judge) | 0 to 6 of 11 | 0.11 to 0.25: out | **fails test 3** |
+| Self-consistency | yes | not tested | 4 of 11 (rewards sameness) | 0.55: out | **fails test 3** |
+| Engine-gap readings | yes | not tested here | 1 to 7 of 11 | 0.02 to 0.48: out | **fail test 3** |
+| Fit (contour and lift), every section | yes | not tested | 10 of 11 | 0.38: out | **fails J4's floor** |
+| Register contrast (skyline) | yes | **passed, +0.034 against +0.03** (a lead) | 8 of 11 | 0.37 (on the voice): out | **fails test 3**; not the voice's (J3) |
+| Density contrast; return; exact sameness | yes | killed; killed (the other way); unsettled | 8, 3, 7 of 11 | 0.13; 0.14; 0.05: out | fail |
+| The voice's register contrast | yes | killed | 8 of 11 | 0.37: out | fails |
+| Parts off the voice's rhythm | yes | unsettled (+0.006) | 8 of 11 | 0.26: out | not proved |
+| **Instruments entering and leaving** | yes | unsettled (+0.013) | **9 of 11; every nine above every lower song** | 0.54 (28 pairs, ours): out | out by J4's floor; a lead only for its reading on our songs |
+| The band's register change | yes | unsettled (+0.013) | 4 of 11 | 0.64 (28 pairs, ours; 3 of 7 songs tell): out | out by J4's floor |
 
 **In one paragraph.** No measure yet meets all three of the plan's tests. Every inside score we used to judge songs fails test 3, which rules it out as a judge of quality. Lakh supports one whole-song property (register contrast across the song, mixed voice and band) and none about the parts at the size it can see. Our own songs are ordered best by texture change (instruments entering and leaving), the property the raters' words point to. But it is unproved on Lakh and confounded with how the nines were made. The way through has two halves. First, sharper recipes for the parts and the turn (R1, R2) that a corpus can test at smaller sizes. Second, more rated songs whose production varies independently of their tune, so that the marks we hold can separate the two.
+
+**J4, the floor (9 Dec, evening).** Every one of the 45 measures we hold is out: none reads a song above its own damaged copy in 60% of its pairs,
+and none tells more than half of 27 songs from their copies. Most of it is blindness (measures read a song without its order, so shuffled lines and
+sections read the same; no measure reads chord symbols, so the tonic-throughout and shuffled-chords copies read as identical in 108 of 108 pairs),
+and where the measures move they are often wrong (memory read whole: right 127, wrong 144). The few that point the right way when they move
+(distinct line shapes, return, cells heard before, fit) seldom move. Also added by J4: `whole_song.py`'s three readings (composite on each verse with
+its refrain 0.57 on our six songs; cells heard before 0.50; distinct line shapes 0.19), all out. **What the framework now needs is a measure that
+reads order, place and harmony**: events at a place inside a song (J6) and the songwriting session's rules (J5), held to the same floor first.

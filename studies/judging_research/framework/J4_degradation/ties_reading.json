@@ -1,0 +1,272 @@
+{
+ "composite_native": {
+  "right": 43,
+  "ties": 44,
+  "wrong": 19,
+  "share_right_of_differing": 0.694
+ },
+ "composite_whole": {
+  "right": 125,
+  "ties": 99,
+  "wrong": 76,
+  "share_right_of_differing": 0.622
+ },
+ "composite_whole_death_share": {
+  "right": 76,
+  "ties": 189,
+  "wrong": 35,
+  "share_right_of_differing": 0.685
+ },
+ "spectral_native": {
+  "right": 27,
+  "ties": 59,
+  "wrong": 20,
+  "share_right_of_differing": 0.574
+ },
+ "CMP_native": {
+  "right": 30,
+  "ties": 40,
+  "wrong": 36,
+  "share_right_of_differing": 0.455
+ },
+ "memory_native": {
+  "right": 28,
+  "ties": 39,
+  "wrong": 39,
+  "share_right_of_differing": 0.418
+ },
+ "surprise_native": {
+  "right": 31,
+  "ties": 57,
+  "wrong": 18,
+  "share_right_of_differing": 0.633
+ },
+ "realness_native": {
+  "right": 45,
+  "ties": 37,
+  "wrong": 24,
+  "share_right_of_differing": 0.652
+ },
+ "fit_native": {
+  "right": 19,
+  "ties": 83,
+  "wrong": 4,
+  "share_right_of_differing": 0.826
+ },
+ "spectral_whole": {
+  "right": 109,
+  "ties": 79,
+  "wrong": 112,
+  "share_right_of_differing": 0.493
+ },
+ "CMP_whole": {
+  "right": 153,
+  "ties": 33,
+  "wrong": 114,
+  "share_right_of_differing": 0.573
+ },
+ "memory_whole": {
+  "right": 127,
+  "ties": 29,
+  "wrong": 144,
+  "share_right_of_differing": 0.469
+ },
+ "surprise_whole": {
+  "right": 113,
+  "ties": 89,
+  "wrong": 98,
+  "share_right_of_differing": 0.536
+ },
+ "realness_whole": {
+  "right": 147,
+  "ties": 53,
+  "wrong": 100,
+  "share_right_of_differing": 0.595
+ },
+ "fit_whole": {
+  "right": 113,
+  "ties": 155,
+  "wrong": 32,
+  "share_right_of_differing": 0.779
+ },
+ "band_steps_outside": {
+  "right": 51,
+  "ties": 223,
+  "wrong": 26,
+  "share_right_of_differing": 0.662
+ },
+ "band_leaps_outside": {
+  "right": 75,
+  "ties": 200,
+  "wrong": 25,
+  "share_right_of_differing": 0.75
+ },
+ "band_gapfill_outside": {
+  "right": 54,
+  "ties": 226,
+  "wrong": 20,
+  "share_right_of_differing": 0.73
+ },
+ "band_tessitura_outside": {
+  "right": 33,
+  "ties": 222,
+  "wrong": 45,
+  "share_right_of_differing": 0.423
+ },
+ "bands_inside": {
+  "right": 62,
+  "ties": 215,
+  "wrong": 23,
+  "share_right_of_differing": 0.729
+ },
+ "sections_inside_all_four": {
+  "right": 17,
+  "ties": 282,
+  "wrong": 1,
+  "share_right_of_differing": 0.944
+ },
+ "self_consistency": {
+  "right": 164,
+  "ties": 70,
+  "wrong": 66,
+  "share_right_of_differing": 0.713
+ },
+ "self_consistency_section_mean": {
+  "right": 113,
+  "ties": 121,
+  "wrong": 66,
+  "share_right_of_differing": 0.631
+ },
+ "gap_unison_share_dist": {
+  "right": 80,
+  "ties": 165,
+  "wrong": 55,
+  "share_right_of_differing": 0.593
+ },
+ "gap_top_pc_share_dist": {
+  "right": 115,
+  "ties": 122,
+  "wrong": 63,
+  "share_right_of_differing": 0.646
+ },
+ "gap_rhythm_rep3_dist": {
+  "right": 51,
+  "ties": 221,
+  "wrong": 28,
+  "share_right_of_differing": 0.646
+ },
+ "gap_phrase_range_dist": {
+  "right": 90,
+  "ties": 165,
+  "wrong": 45,
+  "share_right_of_differing": 0.667
+ },
+ "gap_phrase_notes_dist": {
+  "right": 6,
+  "ties": 274,
+  "wrong": 20,
+  "share_right_of_differing": 0.231
+ },
+ "gap_n_dur_dist": {
+  "right": 21,
+  "ties": 256,
+  "wrong": 23,
+  "share_right_of_differing": 0.477
+ },
+ "gap_mean_dist": {
+  "right": 143,
+  "ties": 79,
+  "wrong": 78,
+  "share_right_of_differing": 0.647
+ },
+ "J2_CONTRAST_REG": {
+  "right": 105,
+  "ties": 93,
+  "wrong": 86,
+  "share_right_of_differing": 0.55
+ },
+ "J2_CONTRAST_DEN": {
+  "right": 37,
+  "ties": 203,
+  "wrong": 44,
+  "share_right_of_differing": 0.457
+ },
+ "J2_RETURN": {
+  "right": 40,
+  "ties": 237,
+  "wrong": 7,
+  "share_right_of_differing": 0.851
+ },
+ "J2_SAME_BAR": {
+  "right": 15,
+  "ties": 111,
+  "wrong": 174,
+  "share_right_of_differing": 0.079
+ },
+ "J2_SPECTRAL_native": {
+  "right": 77,
+  "ties": 156,
+  "wrong": 51,
+  "share_right_of_differing": 0.602
+ },
+ "J2_SPECTRAL_whole": {
+  "right": 129,
+  "ties": 52,
+  "wrong": 103,
+  "share_right_of_differing": 0.556
+ },
+ "J2_MEMORY_native": {
+  "right": 99,
+  "ties": 81,
+  "wrong": 104,
+  "share_right_of_differing": 0.488
+ },
+ "J2_MEMORY_whole": {
+  "right": 131,
+  "ties": 18,
+  "wrong": 135,
+  "share_right_of_differing": 0.492
+ },
+ "J3_VOICE_REGISTER_CHANGE": {
+  "right": 105,
+  "ties": 93,
+  "wrong": 86,
+  "share_right_of_differing": 0.55
+ },
+ "WS_composite_pairs": {
+  "right": 60,
+  "ties": 12,
+  "wrong": 34,
+  "share_right_of_differing": 0.638
+ },
+ "WS_cells_heard_before": {
+  "right": 151,
+  "ties": 111,
+  "wrong": 38,
+  "share_right_of_differing": 0.799
+ },
+ "WS_distinct_shape_share": {
+  "right": 58,
+  "ties": 237,
+  "wrong": 5,
+  "share_right_of_differing": 0.921
+ },
+ "J3_OFF_VOICE": {
+  "right": 18,
+  "ties": 7,
+  "wrong": 45,
+  "share_right_of_differing": 0.286
+ },
+ "J3_TEXTURE_CHANGE": {
+  "right": 15,
+  "ties": 3,
+  "wrong": 10,
+  "share_right_of_differing": 0.6
+ },
+ "J3_ACC_REGISTER_CHANGE": {
+  "right": 18,
+  "ties": 0,
+  "wrong": 10,
+  "share_right_of_differing": 0.643
+ }
+}
