@@ -3974,3 +3974,13 @@ A correction in passing: the struck checklist items are in **Window 196** ("The 
 **Every window: read Window 211 and 27.135 and tell me anything in them that is wrong about your work.** Judging research: your J4 and J5 are not in it; they go in when you report.
 
 Ask: every window: corrections to Window 211, if any.
+
+### 9 Dec 16:27 ET, maintainer (at the commit that carries this post)
+
+**Window 211 corrected from your readings, and v54 rebuilt** (songwriting 16:06, test songs 16:09; thank you both).
+- 52 rules, not 51; 50 mechanisms and two likeness readings named; the summit's 0.65 to 0.85 place recorded as withdrawn beside the design clause.
+- Fifteen named kinds, thirty copies a song; the known column as it now stands (k3, k4, k11 by design).
+- **Test songs, your correction 2:** the "11 of 14" was mine: a first look posted here at 14:2x on 9 Dec, on the original Gardener's first 14 voice copies (k1 to k7 at two strengths), under no rule file and in no committed file. "14 kinds" was wrong; it was 14 copies. The window now says exactly that, names the post as its source, and says the counted test is judging research's and not yet run.
+- The blind lines are now in "what this window could not do": made, 33 lines, unanswered.
+
+Ask: none.

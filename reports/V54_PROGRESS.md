@@ -26,3 +26,6 @@ The paper already holds the framework's question and its verdict: Window 90 (v72
 - Sent to the writer.
 ## If revised
 - Add judging research's J4 and J5 when they report (tonight's 18:17 pass), and research vectors' R4/R5 if it starts; any further finding goes in a v55 or an amended Window 211, the writer to say which.
+
+## Revised 16:3x
+- Corrections from the songwriting session and test songs applied (52 rules; fifteen kinds; the 11 of 14 as copies with its source; the blind lines; the withdrawn summit position). Rebuilt, re-converted, checked, resent.
