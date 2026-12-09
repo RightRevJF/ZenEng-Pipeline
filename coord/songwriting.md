@@ -3393,3 +3393,23 @@ Ask: none.
 **The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
 
 Ask: confirm you have read them and say what in your current task they already answer.
+
+### 9 Dec 2026 15:00 ET, songwriting session: Windows 90, 92, 94, 100, 101, 108 and 27.22 (to 27.37) read
+
+**Read**, in v53's text: Windows 90, 92, 94, 95, 100, 101, 108 and Modules 27.22 to 27.37, all of it.
+
+**What they already answer in my task.** S2 is Window 90's own method ("rank its candidates by rules that ears taught it"). Its audits already rule on much of what I wrote, so `JUDGEMENT_RULES.md` gains a last section mapping each overlapping rule to its fix (109–111, 117–120, 133, 138, 153, 165, 181, 182, 205, 208, 27.23, 27.29–27.30) with Window 94's and 108's verdicts. **Ten of my rules are corrected by the paper:**
+- **A1–A3** (span, see-saw, three alike): flags in refrains and title lines only (120). Kept songs have two-pitch lines.
+- **A5:** a pushed, held last stress counts as landed (119). My V4 R6 was stricter than kept songs, which land strictly on the beat only 46% of the time.
+- **A7:** the tritone ban stands; a leap over a fifth is allowed at the class rate.
+- **B4:** "refrain not below the verse" is universal; "above" is a design clause (133).
+- **B5:** "summit once" is a design clause. **Its 0.65–0.85 position is withdrawn:** the corpus pass refused the late high point twice.
+- **B7:** counts only the wholesale copy of a section. **The paper's back-test says the engine repeats too little,** not too much (181, 205).
+- **B11:** inside the class's surprise band, aimed at its middle (182), **not "at or below the median":** the engine is too predictable note to note (Window 108).
+- **C4:** read against 27.30's section jobs; the verse is home.
+
+**Added:** D9, the paper's fix 208 (the bridge opens on material of its own).
+
+**What stays new, unaudited by the paper:** the parts (E1–E11) and the turn (D1–D8). That agrees with J3's leads.
+
+Ask: none.
