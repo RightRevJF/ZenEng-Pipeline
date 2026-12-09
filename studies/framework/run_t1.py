@@ -26,6 +26,41 @@ def ours(lv8):
             ("gardener_original", os.path.join(lv8, "studies/framework/gardener_original.song.json"), "Dm", {55: "D"}, "no outside mark (ranked by construction)")]
 
 
+DESIGNS = {"song70": "songs/p80/design.json", "song76": "songs/p86/design.json",
+           "gardener_V3": "songs/p32/design.json", "gardener_original": "songs/p32/design.json"}
+
+
+def _notes(R):
+    return R["lead"] if "lead" in R else R["melody"]["notes"]
+
+
+def known(song, kind, orig, dam):
+    """the maintainer's column (15:25): a k3 or k4 pair is "known" only where the song's design declares what the copy damages.
+    k3: the design gives a refrain a higher cap than the verse before it (the lift), and the copy lowers that refrain.
+    k4: the design's summit is in a verse, and the copy moves the summit's note. Returns (mark, why)."""
+    if kind not in ("k3_refrain_low", "k4_top_unstressed"): return None, ""
+    if song not in DESIGNS: return "no", "no design on record"
+    if dam is None: return "no", "no copy"
+    G = json.load(open(os.path.join(REPO, DESIGNS[song]))); A, B = _notes(orig), _notes(dam)
+    moved = {A[i]["sec"] for i in range(len(A)) if A[i]["midi"] != B[i]["midi"]}
+    if kind == "k3_refrain_low":
+        lifted, verse = [], None
+        for f in G["form"]:
+            cap = (f.get("range") or {}).get("cap", {}).get("midi")
+            if f["kind"] == "verse": verse = (f["section"], cap)
+            elif f["kind"] in ("refrain", "chorus") and verse and cap and verse[1] and cap > verse[1]: lifted.append(f["section"])
+        hit = [x for x in lifted if x in moved]
+        if hit: return "yes", f"the design lifts {', '.join(hit)} above the verse before (cap over cap), and the copy lowers it"
+        return "no", ("the design declares no lift" if not lifted else f"the design lifts {', '.join(lifted)}, which the copy does not lower")
+    sm = G.get("summit") or {}; sec = sm.get("section", ""); pitch = (sm.get("pitch") or {}).get("midi")
+    kind_of = {f["section"]: f["kind"] for f in G["form"]}
+    if not sm: return "no", "the design declares no summit"
+    if kind_of.get(sec) != "verse": return "no", f"the design's summit is in {sec}, which k4 (verses only) does not touch"
+    hit = [i for i in range(len(A)) if A[i]["sec"] == sec and A[i]["midi"] == pitch and B[i]["midi"] != pitch]
+    if hit: return "yes", f"the design's summit ({sm.get('word')}, {sec}) is moved off its syllable"
+    return "no", f"the design's summit ({sm.get('word')}, {sec}) is not moved by this strength"
+
+
 def write_gz(entries, srcdir, dstdir):
     os.makedirs(dstdir, exist_ok=True)
     for m in entries:
@@ -38,7 +73,8 @@ def write_gz(entries, srcdir, dstdir):
 def main(lv8, realdir, realout):
     tmp = os.path.join(realout, "_ours_tmp"); manifest = []
     for name, path, key, turns, mark in ours(lv8):
-        es = D.run(path, os.path.join(tmp, name), name, key, turns)
+        es = D.run(path, os.path.join(tmp, name), name, key, turns); R0 = json.load(open(path))
+        for e in es: e["known"], e["known_why"] = known(name, e["kind"], R0, json.load(open(e["file"])) if e["file"] else None)
         write_gz(es, tmp, os.path.join(OUT, name))
         src = os.path.relpath(path, REPO) if path.startswith(REPO) else "luthier-v8-stage1:" + os.path.relpath(path, lv8)
         for e in es: e.update(source=src, outside_mark=mark, in_repo=True)
@@ -48,6 +84,7 @@ def main(lv8, realdir, realout):
         es = D.run(p, os.path.join(realout, name), name)
         for e in es:
             e.update(source=f"Hooktheory: {r['title']}", outside_mark=None, in_repo=False)
+            e["known"], e["known_why"] = known(name, e["kind"], None, None) if e["kind"] in ("k3_refrain_low", "k4_top_unstressed") else (None, "")
             if e["file"]: e["file"] = "outside the repo: " + os.path.relpath(e["file"], realout)
         manifest += es
     os.makedirs(OUT, exist_ok=True)
@@ -72,6 +109,24 @@ def md(M):
     L += ["", "Kinds: " + "; ".join(f"{k.split('_', 1)[0]} {k.split('_', 1)[1].replace('_', ' ')}" for k in kinds) + ".", ""]
     tot = collections.Counter(m["clean"] for m in M)
     L.append(f"**Copies:** {tot['yes']} clean, {tot['partly']} partly, {tot['no']} not made, of {len(M)}.")
+    L += ["", "## Made, by kind: our records and Hooktheory's apart", "",
+          "Counted apart because Hooktheory's clips carry no words, stresses or parts, so the kinds that need them cannot be made there "
+          "(the maintainer, 15:25, point 5). A judge's pass rate on these pairs should be reported apart the same way.", "",
+          "| kind | ours: clean | ours: partly | ours: not made | Hooktheory: clean | Hooktheory: partly | Hooktheory: not made |", "|---|---|---|---|---|---|---|"]
+    for k in kinds:
+        row = []
+        for grp in (True, False):
+            c = collections.Counter(m["clean"] for m in M if m["kind"] == k and m["in_repo"] == grp)
+            row += [str(c["yes"]), str(c["partly"]), str(c["no"])]
+        L.append(f"| {k} | " + " | ".join(row) + " |")
+    L += ["", "## Known only by design (k3 and k4)", "",
+          "A k3 or k4 pair is marked known only where the song's design declares the lift (a refrain's cap above the verse before it) "
+          "or the summit, and the copy damages that very thing. Elsewhere the pair is still a damage, but not a known answer by design.", "",
+          "| song | kind | s | known | why |", "|---|---|---|---|---|"]
+    for m in M:
+        if m.get("known") and m["in_repo"]: L.append(f"| {m['song']} | {m['kind']} | {m['strength']} | {m['known']} | {m['known_why']} |")
+    L.append("")
+    L.append("The 20 Hooktheory songs have no design: none of their k3 or k4 pairs is known by design.")
     L += ["", "## Not made, or made partly: why", ""]
     for m in M:
         if m["clean"] != "yes":

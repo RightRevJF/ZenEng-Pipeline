@@ -34,6 +34,22 @@ The kinds (strength 1 is the lighter, strength 2 the full):
                     section. The parts are not changed.
   k9b_chords_shuf   each section's chords shuffled among its bars. s1: one pair of different bars swapped in each section; s2: a
                     derangement. The parts are not changed.
+  The four below are the paper's own damages (Window 90's overrides; Module 27.22; Window 108), added at the maintainer's 15:25:
+  k10_keyword_passing the line's key word treated as a passing note (fixes 109, 119, 134). Key word: the last stressed syllable of a
+                    content word in the line. Its note made to start an eighth (or a sixteenth) late, off the beat, and to end
+                    before the next beat, shorter than the line's median note: no longer on a beat, pushed and held, or long.
+                    s1: that rhythm only; s2: also moved a scale step onto a pitch outside the bar's chord. Every line with words.
+  k11_refrain_under the last refrain lowered under the first (110, 117, 133: each refrain peaks at or above the one before). s1: by
+                    the fewest scale degrees that put its top under the first refrain's top; s2: two degrees more.
+  k12_line_flat     a refrain or title line flattened to two pitches, its first and the scale step above, the contour's ups kept as
+                    the upper (111, 120; song 32's G G G A G A). s1: the title line, every statement (without words: the
+                    highest clip's first line); s2: every line of every refrain.
+  k13_return_removed  a returning 8-bar unit given a new contour (181; Window 108). Spans of 8 bars from each section's start; a later
+                    span returns an earlier one when their onsets overlap 0.6 or more and their contours correlate 0.6 or more
+                    (27.31). The return's pitches walked in the scale, rhythm kept, until it no longer passes. s1: the first return;
+                    s2: every return.
+  As in k3, k4, k6 and k7, a pitch change moves the lead only (harmony voices are left as written); k10's rhythm change moves the
+  harmony's note of the same syllable with it, as k5 does.
 
 A random choice is seeded from md5(name|kind|strength), so a copy is reproduced exactly. Every copy is checked against the original:
 only the fields its kind names may differ (check_only()). Fields that are derived from the chords (an engine record's roman,
@@ -45,7 +61,8 @@ SHARPS = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"]
 FLATS = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"]
 MAJOR, MINOR = [0, 2, 4, 5, 7, 9, 11], [0, 2, 3, 5, 7, 8, 10]
 KIND_NAMES = ["k1_lines", "k2_sections", "k3_refrain_low", "k4_top_unstressed", "k5_even_rhythm", "k6_random_pitch",
-              "k7_title_returns", "k8a_held_chord", "k8b_same_figure", "k9a_tonic", "k9b_chords_shuf"]
+              "k7_title_returns", "k8a_held_chord", "k8b_same_figure", "k9a_tonic", "k9b_chords_shuf",
+              "k10_keyword_passing", "k11_refrain_under", "k12_line_flat", "k13_return_removed"]
 
 
 def _pc(name):
@@ -496,10 +513,179 @@ def k9b_chords_shuf(V, s, rng):
     return done, ([f"LEFT: unshuffled: {', '.join(skipped)}"] if skipped else []) + ["the parts still play the old harmony"]
 
 
+
+# ------------------------------------------------------------------------- the paper's own damages (k10 to k13)
+FUNCTION = set("""a an the and but or nor of to in on at for with by from up down out off over into onto as is was were be been being am are
+i you he she it we they me him her us them my your his its our their mine yours that this these those so if then than there here not no
+do did does have has had will would can could shall should may might must just oh ah la na yeah ooh o who what when where why how all
+some any each own very too""".split())
+
+
+def words_of(ns):
+    """the line's notes grouped into words: [[note, ...], ...] (melisma notes with no text stay with their syllable)"""
+    out, cur = [], []
+    for i, n in enumerate(ns):
+        t = str(n.get("text") or "")
+        if not t:
+            if cur: cur.append(n)
+            continue
+        new = True
+        if cur:
+            p = cur[-1] if cur[-1].get("text") else next((x for x in reversed(cur) if x.get("text")), cur[-1])
+            if "word_start" in n: new = bool(n["word_start"])
+            elif "hyph" in p: new = not p["hyph"]
+            elif str(p.get("text") or "").endswith("-") or t.startswith("-"): new = False
+        if new and cur: out.append(cur); cur = []
+        cur.append(n)
+    if cur: out.append(cur)
+    return out
+
+
+def key_note(ns):
+    """the line's key word's syllable note: the last stressed syllable of a content word (27.22, fix 109)"""
+    for w in reversed(words_of(ns)):
+        word = re.sub(r"[^a-z']", "", "".join(str(x.get("text") or "") for x in w).lower())
+        if not word or word in FUNCTION: continue
+        st = [x for x in w if x.get("text") and x.get("stress") is True]
+        if st: return st[-1]
+        if len([x for x in w if x.get("text")]) == 1: return w[0]
+    return None
+
+
+def beat_of(V):
+    m = V.R.get("metre") or (V.R["bars"][0].get("meter") if V.prod else "4/4")
+    return 18 if m in ("6/8", "9/8", "12/8") else 12
+
+
+def k10_keyword_passing(V, s, rng):
+    if not any(n.get("text") for n in V.notes) or not any("stress" in n for n in V.notes): return 0, ["no words or stresses in the record"]
+    beat = beat_of(V); done, left = 0, 0
+    hmap = collections.defaultdict(list)
+    for h in V.harm(): hmap[(h["sec"], h["line"], h.get("syl"))].append(h)
+    for sec, li, ns in _lines_all(V):
+        if not any(n.get("text") for n in ns): continue
+        k = key_note(ns)
+        if k is None: left += 1; continue
+        S = next(x for x in V.secs if x["name"] == sec); rel = lambda t: (t - S["start"]) % beat
+        med = statistics.median([n["dur"] for n in ns])
+        held = rel(k["on"]) != 0 and k["on"] + k["dur"] > k["on"] - rel(k["on"]) + beat
+        if rel(k["on"]) != 0 and not held and k["dur"] < med: left += 1; continue      # already a passing note
+        off = 6 if k["dur"] > 6 else 3 if k["dur"] > 3 else 0
+        if not off: left += 1; continue
+        nb = k["on"] + off; nb += 3 if rel(nb) == 0 else 0
+        nxt = nb - rel(nb) + beat
+        nd = min(6 if med > 6 else 3, k["dur"] - (nb - k["on"]), nxt - nb)
+        if nd <= 0 or nd >= med and med > 3: nd = min(3, nxt - nb, k["dur"] - (nb - k["on"]))
+        if nd <= 0: left += 1; continue
+        for h in hmap.get((sec, li, k.get("syl")), []) if k.get("syl") is not None else []:
+            if h["on"] == k["on"]: h["on"], h["dur"] = nb, nd                    # the harmony's note of that syllable follows (as k5)
+        k["on"], k["dur"] = nb, nd
+        if s == 2:
+            ct = chord_tones(V.chord(nb // V.bar))
+            if ct:
+                r, iv = ct; tones = {(r + i) % 12 for i in iv}; sc = V.scale(nb // V.bar)
+                for st in (1, -1, 2, -2):
+                    q = scale_step(k["midi"], st, sc)
+                    if q % 12 not in tones: k["midi"] = q; break
+        done += 1
+    return done, ([f"LEFT: {left} line(s) whose key word was already a passing note, or too short to move"] if left else []) + [f"{done} key words made passing notes"]
+
+
+def k11_refrain_under(V, s, rng):
+    ref = [S for S in V.secs if S["kind"] == "chorus"]
+    if len(ref) < 2: return 0, ["fewer than two refrains"]
+    first, last = ref[0], ref[-1]
+    top1 = max(n["midi"] for n in V.notes if n["sec"] == first["name"]); ln = [n for n in V.notes if n["sec"] == last["name"]]
+    if not ln: return 0, ["the last refrain has no sung notes"]
+    k = 0
+    while k < 14 and max(scale_step(n["midi"], -k, V.scale(n["on"] // V.bar)) for n in ln) >= top1: k += 1
+    if k == 0: return 0, ["the last refrain already peaks under the first"]
+    k += 0 if s == 1 else 2
+    for n in ln: n["midi"] = scale_step(n["midi"], -k, V.scale(n["on"] // V.bar))
+    return 1, [f"{last['name']} lowered {k} scale degrees, under {first['name']}'s top"]
+
+
+def _flatten(ns, sc):
+    p0 = ns[0]["midi"]; hi = scale_step(p0, 1, sc); out = [p0]
+    for a, b in zip(ns, ns[1:]): out.append(hi if b["midi"] > a["midi"] else (p0 if b["midi"] < a["midi"] else out[-1]))
+    return out
+
+
+def k12_line_flat(V, s, rng):
+    ref, ver, note = _refrains_and_verses(V)
+    if not ref: return 0, ["no refrain"]
+    L = _lines_all(V); targets, notes_ = [], ([note] if note else [])
+    if s == 1:
+        title = re.sub(r"[^a-z]", "", re.sub(r"\(.*?\)|\[.*?\]", "", str(V.R.get("title", ""))).lower()); title = re.sub(r"v\d+$", "", title)
+        if title and any(n.get("text") for n in V.notes):
+            targets = [ns for sec, li, ns in L if title in _letters(ns)]
+        if not targets:
+            first = next(((sec, li, ns) for sec, li, ns in L if sec == ref[0]["name"] and len(ns) >= 3), None)
+            if first: targets = [first[2]]; notes_.append("FALLBACK: no title line sung: the first refrain's first line used")
+    else:
+        targets = [ns for sec, li, ns in L if sec in {S["name"] for S in ref}]
+    done = 0
+    for ns in targets:
+        if len({n["midi"] for n in ns}) <= 2: continue
+        for n, p in zip(ns, _flatten(ns, V.scale(ns[0]["on"] // V.bar))): n["midi"] = p
+        done += 1
+    return done, notes_ + [f"{done} line(s) flattened to two pitches"]
+
+
+def _spans(V):
+    out = []
+    for S in V.secs:
+        t = S["start"]
+        while t + 8 * V.bar <= S["end"]:
+            ns = sorted([n for n in V.notes if t <= n["on"] < t + 8 * V.bar], key=lambda n: n["on"])
+            if len(ns) >= 4: out.append((t, ns))
+            t += 8 * V.bar
+    return out
+
+
+def _related(a, b, t_a, t_b):
+    A = {n["on"] - t_a for n in a}; B = {n["on"] - t_b for n in b}
+    if len(A | B) == 0 or len(A & B) / len(A | B) < 0.6: return False
+    U = sorted(A | B)
+    def samp(ns, t0):
+        out, j, cur = [], 0, ns[0]["midi"]
+        for u in U:
+            while j < len(ns) and ns[j]["on"] - t0 <= u: cur = ns[j]["midi"]; j += 1
+            out.append(cur)
+        return out
+    x, y = samp(a, t_a), samp(b, t_b)
+    if statistics.pstdev(x) == 0 or statistics.pstdev(y) == 0: return statistics.pstdev(x) == statistics.pstdev(y)
+    mx, my = statistics.mean(x), statistics.mean(y)
+    r = sum((p - mx) * (q - my) for p, q in zip(x, y)) / (len(x) * statistics.pstdev(x) * statistics.pstdev(y))
+    return r >= 0.6
+
+
+def k13_return_removed(V, s, rng):
+    sp = _spans(V); orig = {t: [dict(n) for n in ns] for t, ns in sp}
+    rets = [(tb, nb, ta) for i, (tb, nb) in enumerate(sp) for (ta, na) in sp[:i] if _related(orig[ta], orig[tb], ta, tb)]
+    seen, R = set(), []
+    for tb, nb, ta in rets:
+        if tb not in seen: seen.add(tb); R.append((tb, nb))
+    if not R: return 0, ["no 8-bar return in the song (fix 181's finding for the engine's songs)"]
+    lo = min(n["midi"] for n in V.notes); hi = max(n["midi"] for n in V.notes); done = 0
+    for tb, nb in (R[:1] if s == 1 else R):
+        sources = [ta for t2, _, ta in rets if t2 == tb]
+        for _ in range(60):
+            new = walk(nb[0]["midi"], len(nb), V.scale(tb // V.bar), lo, hi, rng)
+            trial = [dict(n, midi=p) for n, p in zip(nb, new)]
+            if not any(_related(orig[ta], trial, ta, tb) for ta in sources): break
+        for n, p in zip(nb, new): n["midi"] = p
+        done += 1
+    remain = len(R) - done
+    return done, [f"{len(R)} 8-bar return(s) found; {done} given a new contour; {remain} left"]
+
 KINDS = dict(k1_lines=k1_lines, k2_sections=k2_sections, k3_refrain_low=k3_refrain_low, k4_top_unstressed=k4_top_unstressed,
              k5_even_rhythm=k5_even_rhythm, k6_random_pitch=k6_random_pitch, k7_title_returns=k7_title_returns,
-             k8a_held_chord=k8a_held_chord, k8b_same_figure=k8b_same_figure, k9a_tonic=k9a_tonic, k9b_chords_shuf=k9b_chords_shuf)
-VOICE_KINDS = {"k1_lines", "k3_refrain_low", "k4_top_unstressed", "k5_even_rhythm", "k6_random_pitch", "k7_title_returns"}
+             k8a_held_chord=k8a_held_chord, k8b_same_figure=k8b_same_figure, k9a_tonic=k9a_tonic, k9b_chords_shuf=k9b_chords_shuf,
+             k10_keyword_passing=k10_keyword_passing, k11_refrain_under=k11_refrain_under, k12_line_flat=k12_line_flat,
+             k13_return_removed=k13_return_removed)
+VOICE_KINDS = {"k1_lines", "k3_refrain_low", "k4_top_unstressed", "k5_even_rhythm", "k6_random_pitch", "k7_title_returns",
+               "k10_keyword_passing", "k11_refrain_under", "k12_line_flat", "k13_return_removed"}
 
 
 # ---------------------------------------------------------------------------------------------------------------- the check
