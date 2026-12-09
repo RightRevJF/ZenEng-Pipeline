@@ -1,0 +1,3492 @@
+{
+ "result": {
+  "TURN_SALIENCE [k2]": {
+   "n": 11,
+   "right": 5,
+   "wrong": 3,
+   "tie": 3,
+   "share": 0.45454545454545453,
+   "p": 0.7255859375,
+   "verdict": "out",
+   "pairs": [
+    "song52 s1: 0.33 vs 0.25",
+    "song54 s1: 1.00 vs 1.00",
+    "song54 s2: 1.00 vs 0.33",
+    "song55 s1: 1.00 vs 1.00",
+    "song55 s2: 1.00 vs 0.17",
+    "song70 s1: 0.33 vs 0.33",
+    "song70 s2: 0.33 vs 0.20",
+    "gardener_V3 s1: 0.50 vs 1.00",
+    "gardener_V3 s2: 0.50 vs 1.00",
+    "gardener_original s1: 0.25 vs 0.17",
+    "gardener_original s2: 0.25 vs 0.33"
+   ]
+  },
+  "TURN_SALIENCE [other]": {
+   "n": 165,
+   "right": 33,
+   "wrong": 38,
+   "tie": 94,
+   "share": 0.2,
+   "p": 0.9999999999999997,
+   "verdict": "reading",
+   "pairs": []
+  },
+  "LATE_NOVELTY [k2]": {
+   "n": 14,
+   "right": 7,
+   "wrong": 6,
+   "tie": 1,
+   "share": 0.5,
+   "p": 0.604736328125,
+   "verdict": "out",
+   "pairs": [
+    "song52 s1: 0.76 vs 0.72",
+    "song52 s2: 0.76 vs 0.52",
+    "song54 s1: 0.50 vs 0.50",
+    "song54 s2: 0.50 vs 0.44",
+    "song55 s1: 0.51 vs 0.51",
+    "song55 s2: 0.51 vs 0.47",
+    "song70 s1: 0.18 vs 0.25",
+    "song70 s2: 0.18 vs 0.15",
+    "song76 s1: 0.00 vs 0.01",
+    "song76 s2: 0.00 vs 0.03",
+    "gardener_V3 s1: 0.68 vs 0.68",
+    "gardener_V3 s2: 0.68 vs 0.69",
+    "gardener_original s1: 0.66 vs 0.44",
+    "gardener_original s2: 0.66 vs 0.62"
+   ]
+  },
+  "LATE_NOVELTY [other]": {
+   "n": 183,
+   "right": 27,
+   "wrong": 68,
+   "tie": 88,
+   "share": 0.14754098360655737,
+   "p": 1.0,
+   "verdict": "reading",
+   "pairs": []
+  },
+  "FLOOR [k2]": {
+   "n": 14,
+   "right": 6,
+   "wrong": 8,
+   "tie": 0,
+   "share": 0.42857142857142855,
+   "p": 0.78802490234375,
+   "verdict": "reading",
+   "pairs": [
+    "song52 s1: 0.46 vs 0.47",
+    "song52 s2: 0.46 vs 0.42",
+    "song54 s1: 0.43 vs 0.44",
+    "song54 s2: 0.43 vs 0.42",
+    "song55 s1: 0.46 vs 0.46",
+    "song55 s2: 0.46 vs 0.36",
+    "song70 s1: 0.04 vs 0.09",
+    "song70 s2: 0.04 vs 0.15",
+    "song76 s1: 0.05 vs 0.04",
+    "song76 s2: 0.05 vs 0.05",
+    "gardener_V3 s1: 0.54 vs 0.54",
+    "gardener_V3 s2: 0.54 vs 0.56",
+    "gardener_original s1: 0.53 vs 0.55",
+    "gardener_original s2: 0.53 vs 0.49"
+   ]
+  },
+  "FLOOR [other]": {
+   "n": 183,
+   "right": 28,
+   "wrong": 109,
+   "tie": 46,
+   "share": 0.15300546448087432,
+   "p": 1.0,
+   "verdict": "reading",
+   "pairs": []
+  },
+  "EARLY_REPEAT [k2]": {
+   "n": 14,
+   "right": 7,
+   "wrong": 6,
+   "tie": 1,
+   "share": 0.5,
+   "p": 0.604736328125,
+   "verdict": "reading",
+   "pairs": [
+    "song52 s1: -0.06 vs -0.09",
+    "song52 s2: -0.06 vs 0.18",
+    "song54 s1: 0.02 vs 0.01",
+    "song54 s2: 0.02 vs 0.10",
+    "song55 s1: 0.01 vs 0.05",
+    "song55 s2: 0.01 vs 0.14",
+    "song70 s1: 0.10 vs 0.06",
+    "song70 s2: 0.10 vs 0.07",
+    "song76 s1: 0.13 vs 0.13",
+    "song76 s2: 0.13 vs 0.12",
+    "gardener_V3 s1: 0.02 vs 0.00",
+    "gardener_V3 s2: 0.02 vs -0.04",
+    "gardener_original s1: 0.02 vs 0.04",
+    "gardener_original s2: 0.02 vs 0.05"
+   ]
+  },
+  "EARLY_REPEAT [other]": {
+   "n": 183,
+   "right": 79,
+   "wrong": 73,
+   "tie": 31,
+   "share": 0.43169398907103823,
+   "p": 0.9728443634564843,
+   "verdict": "reading",
+   "pairs": []
+  }
+ },
+ "pairs": [
+  {
+   "song": "song52",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7772918258212376,
+    "FLOOR": 0.48119477028325236,
+    "EARLY_REPEAT": -0.07520747626469299
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7704680735930736,
+    "FLOOR": 0.48119477028325236,
+    "EARLY_REPEAT": -0.07228022581906018
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.5091574958077291,
+    "EARLY_REPEAT": -0.09127981809835017
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.5118948129568109,
+    "EARLY_REPEAT": -0.0929222083877993
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7648586707410236,
+    "FLOOR": 0.4618473637981647,
+    "EARLY_REPEAT": -0.06426127454323549
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7493682889822596,
+    "FLOOR": 0.4533601186013467,
+    "EARLY_REPEAT": -0.057899612081643625
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.46478821740869125,
+    "EARLY_REPEAT": -0.013683558000045726
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.7776289682539683,
+    "FLOOR": 0.49305021323630827,
+    "EARLY_REPEAT": 0.04523363795717639
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.8046641100772293,
+    "FLOOR": 0.4638799777031986,
+    "EARLY_REPEAT": 0.017131070036238927
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.768414823933526,
+    "FLOOR": 0.5183732913050079,
+    "EARLY_REPEAT": -0.051499184060738945
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7243156353450472,
+    "FLOOR": 0.4664901847453335,
+    "EARLY_REPEAT": -0.08529718639116773
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.5208549126312284,
+    "FLOOR": 0.41559307918699046,
+    "EARLY_REPEAT": 0.17976888019860954
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k3_refrain_low_s1",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7530696937866055,
+    "FLOOR": 0.46481813021286705,
+    "EARLY_REPEAT": -0.06336207536480964
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k3_refrain_low_s2",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7668477049910873,
+    "FLOOR": 0.4618074834044906,
+    "EARLY_REPEAT": -0.06596848649037707
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k4_top_unstressed_s1",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.05581666179164163
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4788595476951918,
+    "EARLY_REPEAT": -0.06789436421764128
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7820001254783864,
+    "FLOOR": 0.47694420871385024,
+    "EARLY_REPEAT": 0.03607321710027045
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.781731093553849,
+    "FLOOR": 0.49105963745551845,
+    "EARLY_REPEAT": -0.06870279657805733
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7651077578467285,
+    "FLOOR": 0.4794956809396281,
+    "EARLY_REPEAT": 0.04191792491788282
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7813508569603771,
+    "FLOOR": 0.5175430343150034,
+    "EARLY_REPEAT": 0.01165789602606182
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7598675833969952,
+    "FLOOR": 0.4565292921757453,
+    "EARLY_REPEAT": -0.05371256497817106
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7526123386417504,
+    "FLOOR": 0.46509227709742584,
+    "EARLY_REPEAT": -0.052042164122987566
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.743588356088356,
+    "FLOOR": 0.6325128620471758,
+    "EARLY_REPEAT": -0.14855628205326177
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7328530844155844,
+    "FLOOR": 0.527892298031187,
+    "EARLY_REPEAT": -0.04777349443403367
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5101547349709115,
+    "FLOOR": 0.4063875040663289,
+    "EARLY_REPEAT": -0.006383800196475831
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.4689346284490808,
+    "FLOOR": 0.2541599117754196,
+    "EARLY_REPEAT": 0.006005417044150307
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   }
+  },
+  {
+   "song": "song52",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7580209924879042,
+    "FLOOR": 0.4649028831580319,
+    "EARLY_REPEAT": -0.06472705050853189
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.43187751971976546,
+    "EARLY_REPEAT": 0.019964126008349847
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.430471398958806,
+    "EARLY_REPEAT": 0.019151194982764186
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.43910873775545217,
+    "EARLY_REPEAT": 0.014482547142323943
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.43910873775545217,
+    "EARLY_REPEAT": 0.014482547142323943
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4336530571006323,
+    "EARLY_REPEAT": 0.019794088342579452
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.49320582343620994,
+    "FLOOR": 0.4316281878826814,
+    "EARLY_REPEAT": 0.017772608819915436
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.43625373005439366,
+    "EARLY_REPEAT": 0.018516433346563055
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5276239135456464,
+    "FLOOR": 0.46173799674538396,
+    "EARLY_REPEAT": 0.0027527429048357366
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.519167463807147,
+    "FLOOR": 0.45326449631621046,
+    "EARLY_REPEAT": 0.02136239350671265
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5391231104117704,
+    "FLOOR": 0.4699831838099607,
+    "EARLY_REPEAT": 0.005908074115006101
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.49529671500078576,
+    "FLOOR": 0.43815555916210513,
+    "EARLY_REPEAT": 0.010523715228877129
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.43805210382050536,
+    "FLOOR": 0.4225887519305512,
+    "EARLY_REPEAT": 0.1040291189079326
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k3_refrain_low_s1",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4337393226861239,
+    "EARLY_REPEAT": 0.017704196183920884
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k3_refrain_low_s2",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4337393226861239,
+    "EARLY_REPEAT": 0.017249640387750176
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.02154681062847119
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4975392504515763,
+    "FLOOR": 0.4425212906858292,
+    "EARLY_REPEAT": 0.023675844102973187
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4967607012835622,
+    "FLOOR": 0.456304549676365,
+    "EARLY_REPEAT": 0.02151989329615317
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4965293717946154,
+    "FLOOR": 0.4419661958392748,
+    "EARLY_REPEAT": 0.00808552119412248
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5221817911566616,
+    "FLOOR": 0.4612979431862135,
+    "EARLY_REPEAT": 0.013316514837209525
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4989824601499455,
+    "FLOOR": 0.4345317723756324,
+    "EARLY_REPEAT": 0.016478257327063817
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4989824601499455,
+    "FLOOR": 0.4377425561294026,
+    "EARLY_REPEAT": 0.014551787074801703
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5195361158612811,
+    "FLOOR": 0.48191414626554874,
+    "EARLY_REPEAT": 0.1178190283491451
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.2676767676767677,
+    "FLOOR": 0.240996040996041,
+    "EARLY_REPEAT": 0.2898177748177748
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.45793407763814836,
+    "FLOOR": 0.29372472705840263,
+    "EARLY_REPEAT": 0.02709017829896815
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.04751525093081071,
+    "FLOOR": 0.04208809895417306,
+    "EARLY_REPEAT": 0.09480093942343923
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   }
+  },
+  {
+   "song": "song54",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.4952301149341857,
+    "FLOOR": 0.4289035152187375,
+    "EARLY_REPEAT": 0.020605680664352755
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5125707260170677,
+    "FLOOR": 0.4661094878854003,
+    "EARLY_REPEAT": 0.008251420523937958
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5125707260170677,
+    "FLOOR": 0.4661094878854003,
+    "EARLY_REPEAT": 0.008251420523937958
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5374140662517123,
+    "FLOOR": 0.4793099243980898,
+    "EARLY_REPEAT": 0.0009019264454837028
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5374140662517123,
+    "FLOOR": 0.4793099243980898,
+    "EARLY_REPEAT": 0.0009019264454837028
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.4630764152871103,
+    "EARLY_REPEAT": 0.009142031912071413
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5046613828163277,
+    "FLOOR": 0.46758734645910904,
+    "EARLY_REPEAT": 0.009702454765327384
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.01442895791658766
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5305343960336961,
+    "FLOOR": 0.48579209647303223,
+    "EARLY_REPEAT": -0.003454064167508597
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5206065251802683,
+    "FLOOR": 0.4791917578253225,
+    "EARLY_REPEAT": -0.0015088074254908102
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.539866044145998,
+    "FLOOR": 0.4896293688152555,
+    "EARLY_REPEAT": 0.006787409520375487
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46461521337763256,
+    "EARLY_REPEAT": 0.04756166485367114
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.4701718057464439,
+    "FLOOR": 0.3624055971848745,
+    "EARLY_REPEAT": 0.13664513693819186
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k3_refrain_low_s1",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.4659944848718466,
+    "EARLY_REPEAT": 0.008891190161229634
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k3_refrain_low_s2",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46733673621409794,
+    "EARLY_REPEAT": 0.00808583935587881
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k4_top_unstressed_s1",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.4663070081728756,
+    "EARLY_REPEAT": 0.013098358938931298
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.014231363865039703
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46974923258025914,
+    "EARLY_REPEAT": 0.01458086984965945
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5104855441182212,
+    "FLOOR": 0.4723567353935116,
+    "EARLY_REPEAT": 0.01783861212084359
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5096161183141762,
+    "FLOOR": 0.4703938875215541,
+    "EARLY_REPEAT": 0.012501948358519255
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.5290990863730678,
+    "FLOOR": 0.4857642845235853,
+    "EARLY_REPEAT": 0.0004716648578007576
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5107651503995608,
+    "FLOOR": 0.4683372451523867,
+    "EARLY_REPEAT": 0.008486410883251083
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5168633416140311,
+    "FLOOR": 0.47241048962118465,
+    "EARLY_REPEAT": 0.004364211082542757
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.7420241685510285,
+    "FLOOR": 0.5333306350216294,
+    "EARLY_REPEAT": 0.05491681918160185
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.375,
+    "FLOOR": 0.2989302112029385,
+    "EARLY_REPEAT": 0.263703922340286
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.4854180461825322,
+    "FLOOR": 0.333241190809229,
+    "EARLY_REPEAT": -0.010593190042291645
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.07380139755139754,
+    "FLOOR": 0.058085783488146775,
+    "EARLY_REPEAT": 0.11388564993310807
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   }
+  },
+  {
+   "song": "song55",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5074982622489518,
+    "FLOOR": 0.46441866662936165,
+    "EARLY_REPEAT": 0.00983668110672059
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03985757357638618,
+    "EARLY_REPEAT": 0.10396409613923055
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03985757357638618,
+    "EARLY_REPEAT": 0.10396409613923055
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.11554442407949729,
+    "EARLY_REPEAT": 0.05693721361268454
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.11639693899850836,
+    "EARLY_REPEAT": 0.05642570466127789
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.040220810196184925,
+    "EARLY_REPEAT": 0.10465785991672027
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1792992083157809,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10797796889320964
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.12473338251969886
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.21578678444541952,
+    "FLOOR": 0.15880638631373034,
+    "EARLY_REPEAT": 0.07745743361630772
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.2109648846873396,
+    "FLOOR": 0.067954767658235,
+    "EARLY_REPEAT": 0.09943314290905693
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.1857762722313806,
+    "FLOOR": 0.09531956392570204,
+    "EARLY_REPEAT": 0.07802461699769547
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.2548935871415344,
+    "FLOOR": 0.08842473665963488,
+    "EARLY_REPEAT": 0.05539786396591105
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.15476969075703764,
+    "FLOOR": 0.14797973349421173,
+    "EARLY_REPEAT": 0.06670998903108832
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k4_top_unstressed_s1",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.104750307773874
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10688934520702907
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1775220530092138,
+    "FLOOR": 0.043702198999008804,
+    "EARLY_REPEAT": 0.11606976616086187
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.18040555935292776,
+    "FLOOR": 0.04932030922069958,
+    "EARLY_REPEAT": 0.11396717510016745
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1845694225643233,
+    "FLOOR": 0.10816353669389862,
+    "EARLY_REPEAT": 0.09144973305700047
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.22514379997890563,
+    "FLOOR": 0.17194391800624925,
+    "EARLY_REPEAT": 0.08842859536958875
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.08681668945191072,
+    "EARLY_REPEAT": 0.07074349185960925
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.09348461090244087,
+    "EARLY_REPEAT": 0.06891859186734992
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.46176768906947935,
+    "FLOOR": 0.19791837477530008,
+    "EARLY_REPEAT": 0.050749030760010194
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.33011204481792716,
+    "FLOOR": 0.0746031746031746,
+    "EARLY_REPEAT": 0.13163690476190476
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.27553459669794883,
+    "FLOOR": 0.13584067731812324,
+    "EARLY_REPEAT": 0.028519470870937633
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1074263220265374,
+    "FLOOR": 0.017133885446934803,
+    "EARLY_REPEAT": 0.05941064855442231
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   }
+  },
+  {
+   "song": "song70",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.1802464471146821,
+    "FLOOR": 0.03867078307071023,
+    "EARLY_REPEAT": 0.10306139821795678
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0404040404040404,
+    "FLOOR": 0.060887505740446914,
+    "EARLY_REPEAT": 0.11908121891868023
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0404040404040404,
+    "FLOOR": 0.060887505740446914,
+    "EARLY_REPEAT": 0.12030121104776326
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.17039221395610363
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.25310301153954406,
+    "FLOOR": 0.2180614119855606,
+    "EARLY_REPEAT": 0.10041397066516683
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0202020202020202,
+    "FLOOR": 0.05966201554436848,
+    "EARLY_REPEAT": 0.17365968521893094
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.1627693342089627,
+    "FLOOR": 0.15814947006897473,
+    "EARLY_REPEAT": 0.12094055755046468
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.011363636363636364,
+    "FLOOR": 0.04363161348455466,
+    "EARLY_REPEAT": 0.12811463944942694
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.03156565656565657,
+    "FLOOR": 0.04719667587314646,
+    "EARLY_REPEAT": 0.1152693801335794
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.04808794147029441,
+    "EARLY_REPEAT": 0.13560269194170124
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.06544533897475073,
+    "EARLY_REPEAT": 0.12301220359009858
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.14067142008318478,
+    "FLOOR": 0.1357006526898168,
+    "EARLY_REPEAT": 0.09303030732597298
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.21841479813616038,
+    "FLOOR": 0.21510902954401406,
+    "EARLY_REPEAT": 0.08950192714687508
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.08712121212121211,
+    "EARLY_REPEAT": 0.3318846439547256
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.0803030303030303,
+    "EARLY_REPEAT": 0.1978932178932179
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.024300699300699294,
+    "EARLY_REPEAT": 0.2079255861566585
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.024300699300699294,
+    "EARLY_REPEAT": 0.10866862021238605
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   }
+  },
+  {
+   "song": "song76",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   },
+   "dam": {
+    "TURN_SALIENCE": null,
+    "LATE_NOVELTY": 0.0,
+    "FLOOR": 0.047419492272433444,
+    "EARLY_REPEAT": 0.12811463944942694
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.0130517461840991
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.5349172192186898,
+    "EARLY_REPEAT": 0.01614698427933714
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.5358333166518151,
+    "EARLY_REPEAT": 0.019307643279779407
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.5448406695929916,
+    "EARLY_REPEAT": 0.010735810700593929
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6849626170398229,
+    "FLOOR": 0.560196159010981,
+    "EARLY_REPEAT": -0.0005310543787711008
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.07237147941927358
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.07449216102524925
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6572609681984682,
+    "FLOOR": 0.5549477344884982,
+    "EARLY_REPEAT": 0.06430608356498446
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6774151602324977,
+    "FLOOR": 0.5471649874916774,
+    "EARLY_REPEAT": 0.05241710520445042
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6828941646588705,
+    "FLOOR": 0.542361299058603,
+    "EARLY_REPEAT": 0.0027258452331981875
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6915384615384615,
+    "FLOOR": 0.5586318463973693,
+    "EARLY_REPEAT": -0.03745994083268328
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k3_refrain_low_s1",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6782318478090537,
+    "FLOOR": 0.5400804533157474,
+    "EARLY_REPEAT": 0.07902268755209929
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k3_refrain_low_s2",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6849626170398229,
+    "FLOOR": 0.5423240430593371,
+    "EARLY_REPEAT": 0.00985473404591053
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k4_top_unstressed_s1",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.006314594446947264
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6790859936631995,
+    "FLOOR": 0.5804437231704389,
+    "EARLY_REPEAT": -0.0026825147891323953
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6850505042987628,
+    "FLOOR": 0.5900457844552917,
+    "EARLY_REPEAT": -0.007125726655525466
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.683039540116746,
+    "FLOOR": 0.5776571524426917,
+    "EARLY_REPEAT": 0.040652528979734925
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6692040749105966,
+    "FLOOR": 0.5719560060885722,
+    "EARLY_REPEAT": 0.03205031390533308
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.5632139448290119,
+    "EARLY_REPEAT": 0.020006434548423768
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.5584492246134403,
+    "EARLY_REPEAT": 0.020127171439671354
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.761904761904762,
+    "FLOOR": 0.6434086749490301,
+    "EARLY_REPEAT": -0.05162212351202289
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.7870355339105339,
+    "FLOOR": 0.5522481762065096,
+    "EARLY_REPEAT": -0.06750962000962002
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6117803826075885,
+    "FLOOR": 0.5335479892842508,
+    "EARLY_REPEAT": 0.011714818744875566
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.5778536414565827,
+    "FLOOR": 0.36251793927447523,
+    "EARLY_REPEAT": 0.02491819636427478
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6774626170398229,
+    "FLOOR": 0.54007594937742,
+    "EARLY_REPEAT": 0.01676206364441657
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k10_keyword_passing_s1",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5365399532695069,
+    "EARLY_REPEAT": 0.015069759388644854
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k10_keyword_passing_s2",
+   "k": "k10",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5365399532695069,
+    "EARLY_REPEAT": 0.015069759388644854
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k11_refrain_under_s1",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5283111841790248,
+    "EARLY_REPEAT": 0.023016788852702197
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k11_refrain_under_s2",
+   "k": "k11",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k12_line_flat_s1",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5523859350995359,
+    "EARLY_REPEAT": 0.008194191047648292
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k12_line_flat_s2",
+   "k": "k12",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5574454589090597,
+    "EARLY_REPEAT": 0.00745014342860062
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k13_return_removed_s1",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.07753654673643062
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k13_return_removed_s2",
+   "k": "k13",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6615612549000707,
+    "FLOOR": 0.5293583124320353,
+    "EARLY_REPEAT": 0.07625203399971203
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k1_lines_s1",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6725441821465428,
+    "FLOOR": 0.5510259762549494,
+    "EARLY_REPEAT": 0.0655231833392308
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k1_lines_s2",
+   "k": "k1",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.6856859520123839,
+    "FLOOR": 0.5343960305857236,
+    "EARLY_REPEAT": 0.043035037037552515
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k2_sections_s1",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.44464422746156496,
+    "FLOOR": 0.547681430769666,
+    "EARLY_REPEAT": 0.037841971517474704
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k2_sections_s2",
+   "k": "k2",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6240975935828877,
+    "FLOOR": 0.4906220515595516,
+    "EARLY_REPEAT": 0.05251777611936281
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k3_refrain_low_s1",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5299803130878982,
+    "EARLY_REPEAT": 0.021652445207011817
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k3_refrain_low_s2",
+   "k": "k3",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5309417393250597,
+    "EARLY_REPEAT": 0.031039700108972612
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k4_top_unstressed_s1",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.024619475381859268
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k4_top_unstressed_s2",
+   "k": "k4",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6727848266499582,
+    "FLOOR": 0.5306485226231743,
+    "EARLY_REPEAT": 0.024379537301363885
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k5_even_rhythm_s1",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6790056483119563,
+    "FLOOR": 0.5773389675570832,
+    "EARLY_REPEAT": -0.0009869384953233862
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k5_even_rhythm_s2",
+   "k": "k5",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6868181483119563,
+    "FLOOR": 0.589664757040918,
+    "EARLY_REPEAT": -0.017855654586498293
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k6_random_pitch_s1",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.16666666666666666,
+    "LATE_NOVELTY": 0.6753563596491228,
+    "FLOOR": 0.5668545059911804,
+    "EARLY_REPEAT": 0.03050884601581194
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k6_random_pitch_s2",
+   "k": "k6",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6760610095314042,
+    "FLOOR": 0.5611731347380212,
+    "EARLY_REPEAT": 0.060734925584964294
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k7_title_returns_s1",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.5,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5602980993154497,
+    "EARLY_REPEAT": 0.012106462115169525
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k7_title_returns_s2",
+   "k": "k7",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6615612549000707,
+    "FLOOR": 0.552392016654465,
+    "EARLY_REPEAT": 0.02719809705974563
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k8a_held_chord_s1",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.2,
+    "LATE_NOVELTY": 0.7470238095238095,
+    "FLOOR": 0.6534749556405258,
+    "EARLY_REPEAT": -0.03343002879187096
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k8a_held_chord_s2",
+   "k": "k8a",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.7546130952380953,
+    "FLOOR": 0.5635085978835979,
+    "EARLY_REPEAT": -0.05994378306878312
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k8b_same_figure_s1",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6305281432748537,
+    "FLOOR": 0.5248621910902612,
+    "EARLY_REPEAT": 0.04041167348733138
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k8b_same_figure_s2",
+   "k": "k8b",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.5943700396825397,
+    "FLOOR": 0.35815621492704824,
+    "EARLY_REPEAT": 0.028105609668109655
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9a_tonic_s1",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 1.0,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9a_tonic_s2",
+   "k": "k9a",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9b_chords_shuf_s1",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   }
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9b_chords_shuf_s2",
+   "k": "k9b",
+   "orig": {
+    "TURN_SALIENCE": 0.25,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   },
+   "dam": {
+    "TURN_SALIENCE": 0.3333333333333333,
+    "LATE_NOVELTY": 0.6642321950710108,
+    "FLOOR": 0.5302486258223488,
+    "EARLY_REPEAT": 0.021854323866707825
+   }
+  }
+ ]
+}

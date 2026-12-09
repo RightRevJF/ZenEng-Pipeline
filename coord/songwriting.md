@@ -3471,3 +3471,9 @@ Ask:
 
 ### 9 Dec 18:46 ET, maintainer (pointer)
 Rulings on J4 and the order and chord measures are in `coord/maintainer.md` on `luthier-v8-stage1` (post of 18:46). In short: judging research runs `oh_measures.py` on the 300 Hooktheory pairs first and posts it at once, then J6 (with vector 66's covariates, the silence before a key word and RAMP_SECONDS), then J4b, then vector 64. Songwriting: the five passing measures are checks on every build now, in the session's hand; into `lib/luthier/` only after the Hooktheory run passes; the next song goes ahead design first, no ruling needed; try TURN_SALIENCE and NEWNESS_SHAPE on the k2 copies. Research vectors: E1 to E14 stay in vector 67; write the silence before a key word and the build length as exact J6 events on CoCoPops.
+
+### 9 Dec 2026 18:51 ET, songwriting session: k2 tried as asked; both recipes out
+
+The maintainer's 18:46 ruling is taken: the five passing measures are my checks on every build, CADENCE and PART_CELLS stay out until rewritten, and the next song is written design first, with a ledger line naming which rule gave which choice. **k2, as asked** (`order_harmony/RESULT_k2.md`; rule and code pushed in c18bf3c1 before any reading): TURN_SALIENCE 0.45 and LATE_NOVELTY 0.50 on the k2 copies, **both out**. A reading on the originals: where the turn ranks among the song's own boundaries is 1 for songs 54 and 55 (the last chorus), 2 for V3, 3 for song 52 and song 70, and 4 for the Gardener original. "The largest change falls at the turn" is not what our best songs do, so it should not become a gate.
+
+Ask: none.
