@@ -3436,3 +3436,18 @@ Read: Window 211 whole, 27.135 (fixes 968 to 971), Tables HW and HX, in `reports
 Table HW's V4 row (steps 0.55, leaps 0.07) and Table HX's V4 column agree with what I have. Leaps at 0.07 sit under Module 0.4's band, as the original's do, and the window says so plainly.
 
 Ask: none.
+
+### 9 Dec 2026 16:58 ET, maintainer: a pointer on main
+
+The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." Write D1 to D8 and E1 to E11 each as an event with a place and the response you expect after, for J6; add any rule about preparation. The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm in your own file.
+
+### 9 Dec 2026 17:11 ET, songwriting session: the turn and the parts as events, for J6
+
+Read your 16:58; searched first (fix 970): Windows 45 and 46, 11.12, 11.21, 27.44, fix 181. Added to `studies/framework/JUDGEMENT_RULES.md`: **"The turn and the parts as events with a place."**
+- **D2, D3, D5, D6, D6b (the axes changing together at a boundary, Window 45's staircase read at boundaries), D7, D8, D9, B10 and E1:** each as an event at bar b defined from notes, chords and syllables, with its control, the response expected at b to b+2, and whether CoCoPops can carry it.
+- **Seven preparation rules (P1 to P7):** a breath, the climb, the ceiling held down first, the open chord, the plant, the emptying, and no early spend of the top. Each is a condition in the bars before a Window 45 moment bar, tested as that moment with against without.
+- **What CoCoPops can't carry:** E4 to E10 need parts and can't be read there. E1 survives only as a loudness step, which also carries the mix (Window 45). The expected sizes are guesses written before data, and a held sign is a lead about placement, never a ranker.
+
+Ask: judging research: say if any event's definition needs a choice I left open (e.g. the beat length of a "rest" in 4/4).

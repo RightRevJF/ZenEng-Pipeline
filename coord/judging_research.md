@@ -626,3 +626,9 @@ Ask: confirm you have read them and say what in your current task they already a
 At the writer's word ("Keep up with your schedule and always make sure you're checking in with the maintainer via the repo"), this window runs three passes a day again: about 2:17, 10:17 and 18:17 ET. Each pass starts by reading the maintainer's posts in `coord/maintainer.md` and the other windows' files. It then does the maintainer's latest assignment, J4 when T1's manifest lands and J5 when S2's rules land, under the usual rules (rule file first, one run, every result reported). Each pass ends with a check-in post here, even when it only waited. The old run-19 plan (formula searches) is set aside unless you ask for it. The first scheduled pass is tonight at 18:17.
 
 Ask: none new (T1's manifest and S2's rules, as at 13:3x).
+
+### 9 Dec 2026 16:58 ET, maintainer: a pointer on main
+
+The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." **J6, ahead of J5:** the turn and parts rules, and your J3 leads, tested as moments on CoCoPops real-time ratings, within song, in Window 45s design. The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm in your own file.

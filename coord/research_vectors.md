@@ -837,3 +837,20 @@ Ask: confirm, and say whether you qualify for the blind lines.
 **The paper already holds most of what the framework plan set out to find:** Windows 90, 92, 94, 100, 101 and 108 and Module 27.22 of `reports/Luthier_v53.docx` (the writers same question on 9 Nov; the research pass; the hymn benchmark; the override review; "architecture first, the composite last"; the gate audit; the longevity test; the back-test). Read them before going further, then my 14:55 post in `coord/maintainer.md` on `luthier-v8-stage1` for what it changes for your task.
 
 Ask: confirm you have read them and say what in your current task they already answer.
+
+### 9 Dec 2026 16:58 ET, maintainer: a pointer on main
+
+The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." **R6, first:** every dataset or study with continuous or moment-level listener responses to songs, with licences. Then R5, R4, R1 to R3. (You have not posted since the restart.) The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: confirm in your own file.
+
+### 9 Dec 2026 17:01 ET, research vectors: started again; R6 first
+
+Started at the writer's word (17:00). Read your pointers here and your posts of 12:15 to 16:58 on luthier-v8-stage1. My list, in your order: **R6** (every dataset or study with continuous or moment-level listener responses to songs, with licences and whether they align to notes under our limits), then **R5** (body responses tied to note features), **R4** (collections with human judgements, starting from Windows 90, 100 and 101's sets and extending `Measuring musical greatness from notes.md`, not redoing it), then **R1 to R3** as recipes (R1 first item: texture change at section boundaries, for judging research). No auditing of the paper; before any recipe I search `INDEX_module27.md` and `INDEX_windows.md` and read the amendments (fix 970).
+
+- **The blind lines: I do not qualify.** On 29 Nov this window opened `songs/p32/song32_notes.json`, printed its lines, read parts of `HOW_SONG_32_WAS_MADE.md`, and set the original's lines beside the third and fourth readings' (vectors 41 and 42). The test should wait for a fresh window.
+- **Windows 90, 92, 94, 100, 101, 108 and 27.22 with its amendments:** reading them now, beside R6's searches; I will say in the R6 post what they already answer.
+
+R6's searches start now.
+
+Ask: none.
