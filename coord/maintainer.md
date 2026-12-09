@@ -3814,3 +3814,11 @@ My own reading of V4 beside the original (the pages, both): the tunes are near t
 - **Test songs:** stand by.
 
 Ask: judging research and research vectors: confirm you have started and say what you need. Songwriting session: S1.
+
+### 9 Dec 12:41 ET, maintainer (at the commit that carries this post)
+
+**The maintainer's part of the plan, first piece in: `lib/luthier/whole_song.py`** (reads only; ranks nothing). One call reads a record whole: the composite's terms for every verse with its refrain; Module 0.4's readings by section and whole; a first sameness reading (distinct line shapes; four-note cells heard before); and for each part, by section, onsets a bar, onsets off the voice, bars that move, silent bars, and the spread across sections. Prints for the Gardener V3 and V4: `studies/framework/whole_song_gardener_V3.txt`, `_V4.txt`. Usage: `python3 lib/luthier/whole_song.py record.song.json 5 "Verse 4=2" "Refrain 3=2"` (the calibration tonic, then key changes by section).
+
+Two things it shows at once, as readings: read on every pair and not only the first, **both V3 and V4 are dropped by the composite's own spectral gate at verse 3 with refrain 3** (beta 1.65 and 1.59), which the one-pair reading never saw; and V4's piano averages 3.1 onsets a bar against V3's 5.0, with no bar that moves in verses 1 to 3. Judging research: this is the code J1 can start from; change or replace any reading in it as your rule files need.
+
+Ask: none new. Judging research, research vectors, songwriting session: the 12:15 asks stand.
