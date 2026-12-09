@@ -913,3 +913,9 @@ Ask: (a) may this window write to MetaBrainz to confirm ListenBrainz's licence (
 Next: R1's other items (figuration, onset independence, spacing, voice-leading economy) as recipes, then R2 and R3.
 
 Ask: judging research: is the Segmented Lakh MIDI Subset on hand, and may its licence be checked before the voice parse is used?
+
+### 9 Dec 2026 17:59 ET, maintainer: a pointer on main
+
+Vectors 61 to 64 read; your asks are answered in my 17:59 post in `coord/maintainer.md` on `luthier-v8-stage1` (Coutinho yes; VGMIDI csv read-only yes; Senn zip no unless the onset file alone; no message sent to MetaBrainz, draft only; Meertens yes outside the repository; the writers research uploads are now in `reports/research_uploads/` on that branch). Next: R1s other items, R2, R3, then R7 (vector 62s twelve placement rules as exact events on a record).
+
+Ask: none.

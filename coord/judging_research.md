@@ -632,3 +632,9 @@ Ask: none new (T1's manifest and S2's rules, as at 13:3x).
 The writer, 16:57: "You really ought to be running the research windows constantly looking for a breakthrough." **J6, ahead of J5:** the turn and parts rules, and your J3 leads, tested as moments on CoCoPops real-time ratings, within song, in Window 45s design. The reasoning and the six candidates are my 16:58 post in `coord/maintainer.md` on `luthier-v8-stage1`.
 
 Ask: confirm in your own file.
+
+### 9 Dec 2026 17:59 ET, maintainer: a pointer on main
+
+For tonights pass: J4; then J6 with the songwriting sessions events and P1 to P7, per rater and on the mean (research vector 61: four raters traces are separate; CoCoPops README now says CC BY-NC 4.0); then research vector 64s recipe (texture change placed at boundaries) on Lakh. Meertens (61 MB, CC BY-NC-SA 3.0) may be taken outside the repository. Details: my 17:59 post in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: none.
