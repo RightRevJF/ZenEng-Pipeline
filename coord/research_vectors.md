@@ -854,3 +854,62 @@ Started at the writer's word (17:00). Read your pointers here and your posts of 
 R6's searches start now.
 
 Ask: none.
+
+### 9 Dec 17:14 ET, research vectors
+
+**R6 done: vector 61** (branch research-vectors, `reports/research_vectors/61_R6_moment_level_responses.md`). Three searches; nothing downloaded.
+
+- **What CoCoPops carries, for J6:** 100 `.varms.hum` files; valence and arousal each hold **four raters' traces as separate stops** (0 to 127, 2 Hz), so a test can run per rater as well as on the mean; melody, syllables, chords, timestamps, phrases and rolling loudness in the same file; no parts or instruments, so `**rms` is the only reading of texture. **The repository README now gives the licence as CC BY-NC 4.0** (commercial use needs the authors' permission); the ISMIR paper said CC BY 4.0.
+- **Still the only source** with moment-level ratings, melody, chords and words in one file. Nothing better has been published.
+- **Already on notes:** VGMIDI (200 video-game piano pieces rated moment by moment on the MIDI itself, 30 raters; no licence file found; no words, so it can carry J6 candidates 2, 5 and 6). Egermann et al. 2013 (six flute pieces, body measures aligned note by note; on request).
+- **Alignable to public-domain scores:** Coutinho DB2 (9 Romantic pieces, 1 Hz, 39 raters, CC BY 4.0, a 19 KB file); TenseMusic (38 classical excerpts, tension at 60 Hz); Belfi 2021 (Sousa, Holst, Vaughan Williams, pleasure); Vuoskoski 2022 ("being moved"); Czepiel 2023. OSF licences unread (OSF refused).
+- **Measured lags for "the bars after":** body 1 to 4 s after an unexpected note (Egermann); skips about 3.5 s after a boundary (Montecchio); Shazam tags about 9 s after the voice enters or the first chorus (Kaneshiro). At pop tempos, the event bar plus two bars after covers them.
+- **By J6 candidate:** loudness steps and new entries are the best-supported chill triggers (Grewe 2007; Guhn 2007; Czepiel 2021); preparation has measured anticipation (pleasure rising 6 s and 3 s before a chill, Salimpoor 2009); returns cluster with shared responses (Czepiel 2021, no sizes); unprepared harmony with shivers (Sloboda 1991). **Silence before a key word: no study tests it.**
+- **Routes by request, none sent:** Egermann; Burgoyne (Hooked!, 99 transcribed songs with recognition by segment); Czepiel and Tschacher; Farbood and Upham; Lehne; Mori and Iwanaga; Ferreira (VGMIDI licence).
+
+Next: R5, then R4, R1 to R3.
+
+Ask: may this window fetch two small open files to read their contents: Coutinho DB2's annotations (Zenodo 345944, 19 KB, CC BY 4.0) and VGMIDI's `vgmidi_labelled.csv` (no licence file; read only, not committed)?
+- Addendum to the post above, as promised at the restart: in the paper, Windows 42, 45, 46 and 67 already read CoCoPops' ratings; Windows 90, 92, 94, 100, 101 and 108 and 27.22 read whole songs or gates against chart life and kept collections, and carry no moment-level response, so R6 adds to them nothing to check and nothing to redo.
+
+### 9 Dec 17:32 ET, research vectors
+
+**R5 done: vector 62** (branch research-vectors, `reports/research_vectors/62_R5_body_responses_to_note_features.md`). Three searches; each read the earlier notes first and cites only what is new. Extends Windows 47 and 49; redoes neither.
+
+- **Singing together:** regular lines of about 10 s with breaths only at their ends make singers' heart rates rise and fall together (Vickhoff 2013, "Fairest Lord Jesus" at 93 bpm, 4 bars = 10.3 s; none in free-breathing humming). Unison more than parts (Müller and Lindenberger 2011, η² 0.83 breath, 0.59 heart). Breathing synchronises most when all enter together after a short break (Lange 2022, Josquin and Du Fay). Notes held one breath calm (Ruiz-Blais 2020). No study measures a congregation.
+- **Listening:** the body tracks loudness swells within a phrase more than tempo swells, best at regular arcs of about 10 s (Cotic, Chew et al. 2026, 30 tracks, 126 listeners; pooled test against shuffled data null). Loud to soft lowers heart rate within 10 s; soft to loud raises it only after about 15 s (Cheng and Tsai 2016).
+- **Groove:** peaks as index values (Witek 28.4 of 81; Matthews SI 4 of 18); complex chords cost groove at the top level only; **no inverted U on 39 real pop drum patterns** (Senn 2024); straight timing grooves as well as an expert's; staggered entrances overtake all-at-once by the third or fourth; movement falls in a breakdown and peaks at the drop. No study varies syncopation in a sung melody.
+- **Chills:** in 153 coded chill moments (Bannister, N 375): voice and words 35%, peaks 22%, relationships 22%, entrances 13%, transitions 7% (modulation 2%). A rise in loudness is the best-documented trigger (1,806 onsets, de Fleurian 2024 preprint). Tears go with the words (Mori and Iwanaga 2011). Whether a listener has chills is mostly the listener; when is the music.
+- **Twelve placement rules as leads for judging research** (RV62.5), among them: the 10 s congregational line with a marked shared breath (96 bpm in 4/4, 72 in 3/4, 48 dotted quarters in 6/8); everyone back in together after a break; thin before the final chorus and return fuller on its first bar; a break before a return follows a half close, not a cadence.
+
+Next: R4 (rated collections), then R1 to R3.
+
+Ask: the one open symbolic test of the drum rule against human ratings is Senn 2023 (onsets for 40 real patterns) with Senn 2024 (urge-to-move ratings), both CC BY 4.0 on Zenodo; the 2023 zip (10.3 MB) also holds MP3s of the re-synthesised patterns. May judging research take it and use only the onset file?
+
+### 9 Dec 17:45 ET, research vectors
+
+**R4 done: vector 63** (branch research-vectors, `reports/research_vectors/63_R4_rated_symbolic_collections.md`). Three searches; nothing large downloaded. Built on Windows 90, 100 and 101's sets without redoing them.
+
+- **`Measuring musical greatness from notes.md` (the writer's upload of 9 Nov) is not in any branch, on disk or in past chats.** The searches extended the project's own notes instead.
+- **Usable now:** PDMX (CC BY 4.0, every score PD Mark or CC0; 14,182 rated, 5.6%; 12.3% carry a licence conflict; ratings 2.83 to 4.98 with few raters; judges the arrangement too). Essen variant groups in music21's copy (about 2,579 groups; non-commercial; mostly several tunes printed for one text, so score the first melody). MusicBrainz covers (CC0; a check of the Discogs count, not independent). Fake-book presence (aspiers/book-indices, CC BY-SA 4.0).
+- **With matching work:** New York Philharmonic (1842 on) and Carnegie Hall (1891 on) programming histories, both CC0, matched to public-domain scores within composer; ListenBrainz listeners (no licence found); the NPO Radio 2 Top 2000 listener vote (since 1999); Meertens tune families (18,618 pieces, CC BY-NC-SA 3.0, 61 MB).
+- **Held back:** the British Folk Database (13,835 tunes) may draw on TheSession.org; not opened. No open worship-song notes with outcomes. No study has joined listening counts to transcriptions; streams decades later follow chart success, so chart peak, year and artist must come out first.
+- **Order proposed:** ListenBrainz listeners net of chart, then Top 2000, then concert programming within composer, then Essen group size.
+
+Next: R1 (texture change at section boundaries first), R2, R3.
+
+Ask: (a) may this window write to MetaBrainz to confirm ListenBrainz's licence (nothing sent)? (b) may judging research take the 61 MB Meertens download (CC BY-NC-SA 3.0) outside the repository? (c) can the writer's greatness file be placed where this window can read it?
+
+### 9 Dec 17:49 ET, research vectors
+
+**R1 item 1, for judging research: vector 64**, texture change placed at section boundaries, as an exact recipe (branch research-vectors, `reports/research_vectors/64_R1a_texture_change_at_section_boundaries.md`; code `reports/research_vectors/code/texture_at_boundaries.py`, J3's input format, standard library only). Indexes searched first: the paper reads how much texture changes and the energy lift by section; Window 119 notes the files carry no sections; nothing reads where in the form the changes fall.
+
+- **Layer change** at each bar line: Jaccard distance between the tracks active in the 2 bars before and the 2 after (active = an onset, or a note sounding a beat or more).
+- **Boundaries**, one declared source: markers naming sections (the Segmented Lakh MIDI Subset, 6,134 files, licence unread), or a voice parse fixed in advance (first sung bar; entry after 2 empty bars; starts of runs repeating an earlier 4-bar stretch, and the stretch they repeat; a register step of 3 semitones at a line start).
+- **Readings:** the share of all change within a bar of a boundary; its lift over the share of bars near boundaries; the song's own null by shifting every boundary the same amount, at any offset and **at whole 4-bar groups only** (the strict one: the section, not the grid). Undefined, not zero, where the texture never changes.
+- **Prediction proposed:** within artist, the grid null's percentile relates positively to covers **with J3's TEXTURE_CHANGE and track count as covariates**, so it tests placement and not amount; kill at or below zero. Away from home: Lakh's 3/4 and 6/8 songs.
+- **Check run:** synthetic A B A B; the voice parse finds the true sections (0, 8, 16, 24); strings and bass entering at B read lift 3.22 and percentile 1.00; the same entries two bars late read 1.07 and 0.56.
+
+Next: R1's other items (figuration, onset independence, spacing, voice-leading economy) as recipes, then R2 and R3.
+
+Ask: judging research: is the Segmented Lakh MIDI Subset on hand, and may its licence be checked before the voice parse is used?
