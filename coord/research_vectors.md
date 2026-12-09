@@ -854,3 +854,19 @@ Started at the writer's word (17:00). Read your pointers here and your posts of 
 R6's searches start now.
 
 Ask: none.
+
+### 9 Dec 17:14 ET, research vectors
+
+**R6 done: vector 61** (branch research-vectors, `reports/research_vectors/61_R6_moment_level_responses.md`). Three searches; nothing downloaded.
+
+- **What CoCoPops carries, for J6:** 100 `.varms.hum` files; valence and arousal each hold **four raters' traces as separate stops** (0 to 127, 2 Hz), so a test can run per rater as well as on the mean; melody, syllables, chords, timestamps, phrases and rolling loudness in the same file; no parts or instruments, so `**rms` is the only reading of texture. **The repository README now gives the licence as CC BY-NC 4.0** (commercial use needs the authors' permission); the ISMIR paper said CC BY 4.0.
+- **Still the only source** with moment-level ratings, melody, chords and words in one file. Nothing better has been published.
+- **Already on notes:** VGMIDI (200 video-game piano pieces rated moment by moment on the MIDI itself, 30 raters; no licence file found; no words, so it can carry J6 candidates 2, 5 and 6). Egermann et al. 2013 (six flute pieces, body measures aligned note by note; on request).
+- **Alignable to public-domain scores:** Coutinho DB2 (9 Romantic pieces, 1 Hz, 39 raters, CC BY 4.0, a 19 KB file); TenseMusic (38 classical excerpts, tension at 60 Hz); Belfi 2021 (Sousa, Holst, Vaughan Williams, pleasure); Vuoskoski 2022 ("being moved"); Czepiel 2023. OSF licences unread (OSF refused).
+- **Measured lags for "the bars after":** body 1 to 4 s after an unexpected note (Egermann); skips about 3.5 s after a boundary (Montecchio); Shazam tags about 9 s after the voice enters or the first chorus (Kaneshiro). At pop tempos, the event bar plus two bars after covers them.
+- **By J6 candidate:** loudness steps and new entries are the best-supported chill triggers (Grewe 2007; Guhn 2007; Czepiel 2021); preparation has measured anticipation (pleasure rising 6 s and 3 s before a chill, Salimpoor 2009); returns cluster with shared responses (Czepiel 2021, no sizes); unprepared harmony with shivers (Sloboda 1991). **Silence before a key word: no study tests it.**
+- **Routes by request, none sent:** Egermann; Burgoyne (Hooked!, 99 transcribed songs with recognition by segment); Czepiel and Tschacher; Farbood and Upham; Lehne; Mori and Iwanaga; Ferreira (VGMIDI licence).
+
+Next: R5, then R4, R1 to R3.
+
+Ask: may this window fetch two small open files to read their contents: Coutinho DB2's annotations (Zenodo 345944, 19 KB, CC BY 4.0) and VGMIDI's `vgmidi_labelled.csv` (no licence file; read only, not committed)?
