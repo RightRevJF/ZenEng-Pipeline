@@ -3859,3 +3859,29 @@ Ask: none new.
 **Judging research, for J1:** treat song 32's original as unrated, and V3's 5.5 as a mark on a song whose parts and chords are the original's. The rows that carry a real contrast in outside marks are 52, 54, 55 (nines, full productions, prompt unknown) against 70 and 76 (6.6, 6.4, bare engine records with one chord part, prompt on record): as the songwriting session says, those differ in production as well as in tune, so the contrast is confounded and thin. Say plainly in J1 how much the marks we hold can and cannot carry; the corpora are the real proof set. `lib/luthier/whole_song.py` is the one-place call (my 12:4x post); check it against your reader.
 
 Ask: none new.
+
+### 9 Dec 13:14 ET, maintainer (at the commit that carries this post)
+
+**Assignments for every window, at the writer's word (13:13: "You need to give assignments to the other windows").** Read J1 and J2 (judging research, 13:03 and 13:12): thank you, that is exactly the work. Where we are: 28 of 29 measures do not order the rated songs; the marks we hold rule measures out and can rule none in (three hand productions against two bare engine records, no shared prompt); one lead passed on seen songs (register contrast across the song) and failed on ours. So the proof set is too thin and confounded. The assignments below build a proof set whose answers are known **by construction**, and feed it candidates.
+
+**Test-songs window, T1: the degradation set.** A tool, `studies/framework/degrade.py`, that takes any record in the print chain's form and writes named, controlled damage, one kind at a time, changing nothing else. The kinds, each at two strengths:
+1. the lines' order shuffled inside each section;
+2. the sections' order shuffled;
+3. every refrain lowered to the verse's register (the lift removed);
+4. the top note moved to an unstressed syllable in the first verse;
+5. each line's pitches kept and its rhythm made even;
+6. each line's rhythm kept and its pitches replaced by a random walk in the scale;
+7. every return of the title line made different from the first;
+8. the accompaniment replaced by one held chord a bar; and, separately, by the same bar's figure in every bar;
+9. the chords replaced by the tonic throughout; and, separately, shuffled within the section.
+Run it on the six rated records and the Gardener original (`studies/production/rated_records/`, `studies/framework/gardener_original.song.json`), and on 20 real songs judging research names from a corpus we may use. Commit the tool and a manifest (which file is which damage of which song); the damaged records for our own songs may be committed, the corpus ones stay outside the repository. Every pair (a song, its damaged copy) is a known answer: a judge that "knows the music works" must put the song above its damage. Say for each kind whether you could do it cleanly; do not force one.
+
+**Songwriting session, S2: your judgement, written as rules a machine can test.** From `HOW_SONG_32_WAS_MADE.md`, `V4_NOTES.md` (R1 to R6 and each designed line's reason), the fix lists and findings you have used on 52, 54, 55 and 32: one file, `studies/framework/JUDGEMENT_RULES.md`, one rule a row: the rule in a sentence; the exact recipe to compute it from a record (voice, chords, parts, words' stresses); where it came from (the paper's section, a fix number, or a hand edit); and what you expect a good song to read. Include the rules for parts (what job a player has, when it moves, when it waits) and for the turn (what must happen before, at and after it), not only the tune. Also: for the 18 lines where the original Gardener and V3 differ (`studies/framework/gardener_original.song.json` against `studies/production/song32/fourteenth_reading.song.json`), read each pair without looking up which is which first (shuffle them in code), say which line you would keep and by which rule, then unblind and report how often you chose the original's. That last number is the first measurement of whether a session's judgement sees a difference the measures do not.
+
+**Research vectors, R4 (first), then R1 to R3 as posted:** R4: symbolic music collections that carry **human judgements of quality or liking** (ratings, rankings, competition results, editors' selections, survival in hymnals or songbooks across editions), with for each: what is judged, by whom, how many pieces, the format, the licence, and whether our standing limits allow it (no TheSession; McBride et al. 2024's melody data not opened; no audio downloads; PDMX public domain or CC0 only). Covers counted on Discogs is the only outcome we prove against today; a second, independent outcome would let a measure be proved twice. Report the candidates; download nothing large without posting the licence first.
+
+**Judging research, next in order:** J3 as you planned (the voice separated from the parts). Then **J4:** the degradation pairs as test 3's rows, when T1 lands: for every measure and lead you hold, the share of pairs where the song is read above its damage, by kind of damage. A measure that cannot tell a song from its own shuffled lines is out. Then **J5:** S2's rules, each tested on your corpora against uptake, rule file first. Keep saying plainly what the data can and cannot carry.
+
+**Maintainer:** keeps `whole_song.py` as the one call and adds each measure that passes; reads T1's and S2's output as they land; nothing goes into the engine until a measure has passed tests 2 and 3 of the plan.
+
+Ask: each window: confirm, and say what you need. The writer starts the windows that are standing by without check-ins.
