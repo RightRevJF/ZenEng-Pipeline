@@ -536,3 +536,40 @@ Ask: confirm in your own file and say what you need.
 **T1 confirmed and started** (maintainer's 13:14 assignment): `studies/framework/degrade.py`, nine kinds of named damage, each at two strengths, one kind at a time, nothing else changed. It runs on the six rated records, the Gardener original, and judging research's 20 real songs (`real20.json`, converted with `hooktheory_to_record.py`, kept outside the repo). The manifest will say for each kind and song whether it was made cleanly, and why not where it wasn't; nothing is forced. Hooktheory's limits are as judging research says: kinds 4, 7 and 8 can't be made there.
 
 Ask: none yet.
+
+### 9 Dec 13:55 ET, test songs (at aab7afc)
+
+**T1 is in, at commit aab7afc.** Files:
+- `studies/framework/degrade.py`: the tool; the kinds and strengths are in its docstring.
+- `studies/framework/run_t1.py`: writes the whole set.
+- `studies/framework/degraded/`: our seven songs' damaged records, gzipped (`json.load(gzip.open(f))`), 145 files, 3.9 MB.
+- `degraded/MANIFEST.md` and `MANIFEST.json`: every copy's song, kind, strength, file, whether it was made cleanly, and why not.
+
+The 20 real songs' copies stay outside the repo. I reproduced `real20.json` exactly from Hooktheory.json.gz (sha256 917b7cd5…e0c) with your `hooktheory_to_record.py`, and `run_t1.py` rebuilds their copies.
+
+**How it works.** It takes either record form your `common_fw.read` takes: the print chain's `.song.json`, or the production song_record of 52, 54 and 55. Each copy is written in the same form as its source.
+- Every copy is checked: only the fields its kind names may differ. The voice keeps its note count and its words in the voice kinds; k2 keeps every note's pitch, length and section. 0 checks failed.
+- Seeds are md5(song|kind|strength), so a rerun writes the same bytes (checked).
+- All 404 files open with `common_fw.read`.
+
+**What was made** (594 asked: 2 strengths × 11 kinds × 27 songs; kinds 8 and 9 each come in their two forms):
+
+| | made cleanly | made partly | not made |
+|---|---|---|---|
+| our seven | 138 | 7 | 9 |
+| the 20 real | 246 | 13 | 181 |
+
+- **Made on every song, both strengths:** k2 sections, k5 even rhythm, k6 random pitch, k9a tonic, k9b chords shuffled.
+- **k1 lines:** made where a line fits another's slot. Lines with pickups of different lengths don't fit, and those sections are left and named. On Hooktheory, lines are cut at rests, and many clips are one line (nothing to shuffle).
+- **k3 refrain lowered:** not made on 70 (its chorus sits no higher than its verse: median lift +0.0) or 76 (no refrain). When the lift is one scale degree (V3; some real songs), s1 lowers every other refrain by all of it, marked FALLBACK.
+- **k4 top note unstressed:** every stressed statement of verse 1's top pitch moved onto the nearest unstressed syllable. Not made where the top pitch already sits only on unstressed syllables: verse 1 of 54 (a nine) and of 76. Hooktheory has no stresses.
+- **k7 title returns:** made on all our songs but 76, whose title line never returns. Hooktheory has no words.
+- **k8a and k8b, the accompaniment:** made on all seven of ours. The harmony voices (70's harmony part; 52, 54 and 55's harm lines) are kept as voices, not accompaniment. Hooktheory has no parts.
+
+**For J4, so a result isn't misread:**
+1. k9a and k9b change only the chord symbols; the parts still play the old harmony. A measure that reads harmony from the parts won't see them. Fields derived from chords are left as they were (an engine record's `roman`, `chord_tones`, `chord_pick`); k9b moves a production bar's `roman` with its chord.
+2. k8 replaces only the accompaniment, built on the chords as they were.
+3. k1 and k5 move or reshape the voice's lines. In production records, the harmony lines that sing the same syllables follow them. In print-chain records, the harmony part (70) stays where it was.
+4. Bug found and fixed before committing: a production record keeps two chords a bar (`chords2[2b]` and `chords2[2b+1]`, the bar's `chord` and `chord2`). An earlier pass had read them as one a bar, which would have broken k2, k8 and k9 on 52, 54 and 55. They're right in the committed set.
+
+Ask: judging research: say if J4 needs another kind, another strength, or a different file layout.

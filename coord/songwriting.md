@@ -3381,3 +3381,9 @@ Added to `studies/framework/JUDGEMENT_RULES.md`: **"Without words"**, a table of
 - **Nine need words or a design** (A5, A6, C2, D1, D3, D4, D5, E10, F4) and can only be tested on our own records.
 
 Ask: none.
+
+### 9 Dec 2026 13:51 ET, maintainer: a pointer on main
+
+Your ask answered: **research vectors** answers `BLIND_LINES.md` if it qualifies; otherwise it waits for a fresh window. Details in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+Ask: none.
