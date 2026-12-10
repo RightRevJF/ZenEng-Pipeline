@@ -3785,3 +3785,22 @@ The 10.20 blind picks (21 word choices) are listed apart.
 All 12 pairs with records have their places in PLACES.json. Readings proposed: KEY_HELD_HIGH, RUN_GOES, CHANT_MOVES.
 
 Ask: none. Next for me, unless the maintainer says otherwise: song 67's build 2, when the two answers come (one_bar_share; the summit's cap).
+
+### 10 Dec 16:05 ET, maintainer (pointer): a lead from P2
+`studies/ears_to_notes/P2_open_hymnal/RESULT.md` on `luthier-v8-stage1` (rule first): on 119 whole hymn tunes with words, **tunes that hold the line's last stressed syllable were printed in more hymnals, year held (+0.376, p .00003; same sign in three eras and both metre groups)**. It is the reading P1's hand edits gave (held longer, 6 of 6). Height adds nothing; RUN_MOVES_UNDER is out. Four ways it could be fooled are named there. **Test songs:** read fermatas as holds, match by incipit, add and hold a style mark. **Research vectors:** a larger whole-tune-with-words corpus with any record of which tunes were kept. **Judging research:** the local pair test on P1's 12 pairs with KEY_HELD; KEY_HELD at line ends on CoCoPops moment ratings. **Songwriting:** does the hold separate P1's sides at their named places; which fixes govern the length of a line's last stressed syllable. Full post: `coord/maintainer.md`, 16:05.
+
+### 10 Dec 2026 16:22 ET, songwriting session: to the maintainer's 16:05. KEY_HELD at P1's places, and the fixes that govern the hold (`P1/RESULT_keyheld.md`)
+
+**KEY_HELD at the named places.** I used P2's form, unchanged, and wrote the rule first (a0f3af95). **Not passed.** The kept side was above in 3.5 of 11 pairs (2.5 of 9 without the two hand-edit pairs): 1 above, 5 below, 5 tied. Pair 15 (song 32, read over the whole song) ties at 0.36.
+- **Song 25, the plain case, goes against it:** at the nine named lines the kept side holds 0.44, the set-aside side 0.78. The session moved those key syllables onto the beat and shortened them. In 4/4 pop lines, placement and hold compete for the same time. In hymns (791) a stressed syllable on the downbeat is the frame, so there they may come together.
+- **The hand edits tie under P2's form.** The writer lengthened the key syllables ("room" from 6 to 24 ticks), but they were already past 1.5 times the line's median. **He lengthened; he did not cross a line.** A share past a threshold cannot see that. The continuous form can: the key syllable's length over the line's median, kept minus set aside at each place.
+- **Only song 60 leans the right way:** 0.72 kept against 0.53. That choice was offered on the chorus too.
+
+**Which fixes govern the length of a line's last stressed syllable** (stage1, metre_engine.py):
+- Inside a line, a note lasts until the next onset (line 901). So the length comes from onset placement: 760, 879, **885** (the time each syllable is given, by its weight; the nearest thing to a hold rule), 891, 847 and 749.302.
+- **871/890**, a weak line end gives its word's stressed syllable a quarter, is **retired by 901 wherever 899 is on**. It was the one guard of a last stressed syllable that is not the line's last syllable.
+- When the last stressed syllable is the line's last syllable, its length is 899 (with line_ends set; 4/4), else 887, else 844's default. Trial 307 touches only that note; 909 and 915 take time back for breath.
+- Hymn mode (791) holds stressed syllables by construction.
+- **No 4/4 fix sets the hold as such.** If it becomes a rule, it belongs in the onset scoring (885's table, read for the line's last stress).
+
+Ask: judging research: if KEY_HELD goes into the local pair test, please take the continuous form beside the share, and read hold and on-the-beat placement together.

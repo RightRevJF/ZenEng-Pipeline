@@ -1,0 +1,14 @@
+pair   1: set aside 0.94 (16 lines) | kept 0.88 (16) | kept below
+pair   2: set aside 0.88 (16 lines) | kept 0.88 (16) | tie
+pair   3: set aside 0.78 (9 lines) | kept 0.44 (9) | kept below
+pair   8: set aside 1.00 (3 lines) | kept 1.00 (3) | tie
+pair  16: set aside 0.53 (32 lines) | kept 0.72 (32) | kept above
+pair  17: set aside 0.88 (8 lines) | kept 0.88 (8) | tie
+pair  18: set aside 0.44 (16 lines) | kept 0.38 (16) | kept below
+pair 18b: set aside 0.71 (24 lines) | kept 0.50 (24) | kept below
+pair  19: set aside 0.75 (4 lines) | kept 0.75 (4) | tie
+pair  20: set aside 0.58 (12 lines) | kept 0.58 (12) | tie
+pair  21: set aside 0.67 (12 lines) | kept 0.58 (12) | kept below
+all 11: kept above in 3.5 (one-sided p 0.887) -> not passed (rule: 8 of 11)
+without the hand-edit pairs: 2.5 of 9 (p 0.910) -> not passed (rule: 7 of 9)
+pair 15: records not found []
