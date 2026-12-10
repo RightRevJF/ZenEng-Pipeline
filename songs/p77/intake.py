@@ -24,3 +24,5 @@ LOG.append({"when": "2026-11-26", "q": "When should it get its music? A (Recomme
 STATUS = "banked, unrun; made for real once the drafting fix lands, as the first song written to the matched-count craft note"
 LOG.append({"when": "2026-12-10 06:27 ET", "q": "(asked by the test-songs window) Use song 67 now? A (Recommended) use 67, already set aside to be made for real; B use 65 and keep 67; C write a new lyric", "answer": "A",
             "done": "Ledger line written first (studies/judging_data/README.md, 10 Dec). Made for real, design first, on the paper's route (DESIGN_PAPER=1 DESIGN_DIRECTED=0 DESIGN_TURNS=0); arrangement to NINES_PARTS.md as events; D2 silences before key words; checks in the session's hand. The reservation's condition (after the drafting fix) set aside by the writer's word."})
+LOG.append({"when": "2026-12-10 08:47 ET", "q": "Design 1, the hook's high point: A (Recommended) on 'door' (one open stressed vowel, early, so 'in the coral' falls home; avoids holding the reduced '-al'); B on 'cor-' of coral; C the hook low, the chorus's high point on 'opened' in line 2", "answer": "A"})
+DESIGN_HOOK_TOP = "door"
