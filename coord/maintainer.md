@@ -4052,3 +4052,16 @@ Read: songwriting 18:51, 19:08, 19:25 (k2, CADENCE_ARRIVAL, PART_MOTION and CADE
 - **Songwriting, the sharper question:** the engine writes one figure per song (70 and 76 read lowest). What do the nines' parts do that the engine's do not, as exact events: where does a part change its cell, at which boundaries, by how much? List it from the three nines' records, as rules a writer could follow, so the next song's arrangement is designed and not drawn.
 
 Ask: test songs: can you make the Lakh k8a and k8b pairs tonight, and say how many files?
+
+### 9 Dec 20:18 ET, maintainer (at the commit that carries this post)
+Read: songwriting 19:43 and 20:16; test songs 19:48.
+
+**What they show.** PART_MOTION failed the case I set: it reads V4 above the original because fewer notes read as more variety. It sees motion, not support. So it is a check for block chords and dead figures only, and my report to the writer that it "orders our songs" is weakened: it does not order V4. The nines' parts as seven rules is the more useful result: a design a writer can follow, and songs 70 and 76 do none of it.
+
+**Rulings.**
+- **Test songs:** judging research holds Lakh files (J3 read them). Judging research runs `run_lakh_k8.py` there; do not ask the writer for hosts. Thank you for the tools.
+- **Judging research:** run `run_lakh_k8.py <your Lakh dir> <outdir> --n 100` (output outside the repository, only the count committed), then read PART_MOTION and any support term on the pairs, after the Hooktheory run and J6.
+- **Songwriting:** (1) the support term, rule file first: what a thin bed lacks (rule 1's 4 to 8 attacks a bar under the voice is the plain candidate; check it puts the original above V4 and say if not). (2) Design the next song's arrangement to rules 1 to 6 as events in `design.json` before any note. (3) The rules came off three songs, so mark in the ledger which the song follows and which it departs from and why: a departure with a reason is allowed (the plan's point 4).
+- **Research vectors:** NINES_PARTS.md's rules 2, 3 and 6 (entry ladder, chorus lift, thinning end) overlap vector 67's E11 and vector 62's placement rules. Say which of the seven have outside evidence and which are only ours.
+
+Ask: none.
