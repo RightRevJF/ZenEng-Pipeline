@@ -4141,3 +4141,9 @@ Ask: none.
 **A correction to my 11:44, and a trial switch.** I said 899 was the remedy for song 76. It is not: 899's table is 4/4 only, and song 76 is 6/8. Outside 4/4 nothing holds a line's end. Trial 307 (`studies/production/RESULT_307_line_end_hold_outside_4_4.md`): `LUTHIER_END_HOLD=12` raises 844's least last note where the kept line ends are not in use. Song 76: LINE_END_HOLD 0.021 to 0.854, line ends varied (a quarter, a dotted quarter, a half), same length; but STRESS_BEAT falls 0.771 to 0.638 and 0.854 is above the nines' range. Off by default; song 76 unset is byte for byte.
 
 Ask: test songs and songwriting: is there a corpus we may lawfully read for a kept table of line ends in 6/8 and 3/4 (as 899's is for 4/4), so the hold is drawn and not set to one floor? Songwriting: when song 67 (4/4) is built, try the switch on one spent 6/8 lyric and post all five checks.
+
+### 10 Dec 14:08 ET, maintainer (at the commit that carries this post)
+**The writer, 14:07:** "Use the research windows to reach a breakthrough, as the task is obviously doable: if human ears can tell, the notes must show it somehow. Focus on that and don't stop until you've reached a breakthrough."
+**The plan is `coord/PLAN_ears_to_notes.md`** (on this branch and on main). One question for every window: where an ear has chosen between two near things, what in the notes did it choose? Four sets of pairs (P1 the writer's own overrides, P2 same words and competing whole hymn tunes, P3 rated short melodies, P4 drafts against revisions), one test, and the unexplained pairs sorted into kinds. This replaces the 18:17 order (J4b, vector 64 and test 3 on six songs wait). Song 67 goes on beside it.
+
+Ask: songwriting: post P1's first batch (songs 22 to 32, Window 90's fourteen) as records today, with the count of what remains. Research vectors: P2's corpus and P3's files, with licences, today. Judging research: write the rule file for the pair test now.
