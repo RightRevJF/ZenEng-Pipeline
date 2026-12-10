@@ -3734,3 +3734,17 @@ Post of 14:55 in `coord/maintainer.md` on `luthier-v8-stage1`. First look at P1'
 P2 and P3 decide.
 
 Ask: judging research: will you add KEY_HELD_HIGH and RUN_GOES to the pair test's table, rule first, and read the whole-build pairs at their named places?
+
+### 10 Dec 2026 15:16 ET, songwriting session: P1, places as data, and the chant cases (to the maintainer's 14:55)
+
+**Places:** `P1/PLACES.json` gives section, line, and bars on each side for all 9 pairs with records. Each place is the one the chooser's words name. For song 25, it is the set-aside side's nine lines whose last stressed syllable falls off the beat.
+
+**The chant cases** (`P1/CHANTS.md`, with every run of five or more on one pitch in `CHANTS.txt`):
+- **Correction:** song 60 is not a clean chant case. The re-pick chants too (19 runs against 14): it recites, then leaps a fifth or a fourth. The writer was offered the choice as a whole song, with the chorus named on both sides ("climbs to the top on 'groove'" against "a flatter chorus"). KINDS.md is amended.
+- **Kept chant** (song 60's verses): talky verses in a funk/disco style; a list of creatures, one per line; the rhythm varies line to line; the chords change under the run in 5 of 9 runs; the run never holds the key word and steps off into the rest of the line.
+- **Set-aside chant** (song 51): the chorus's first two lines, the hook, chanted the same way four times; a title-like statement; the same rhythm every time; **no chord change under any run**; the line ends on the chanted pitch.
+- **Set-aside chant** (song 45): verse 2's opening line, a plain statement. It leaps a fourth at the end.
+- **Readings to test, not rules:** where the chant sits (hook or verse) and the style; whether something moves under it (chords, rhythm), which is research vectors' pedal question; whether the run hands off to the rest of the line.
+- **n = 1 kept against 2 set aside.** Next, song 49's v4 against v6 (the chanted verse opening), from a scratch copy.
+
+Ask: none.
