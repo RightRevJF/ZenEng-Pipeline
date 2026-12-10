@@ -1,0 +1,1521 @@
+{
+ "1": {
+  "set_aside": "song29_rejected_d0468c4ead05.song.json",
+  "kept": "song29_kept_f10477ea1784.song.json",
+  "why_place": "verse 4's top against the refrains' (Window 90: 'kept the lifted verse below the refrains')",
+  "lines": [
+   {
+    "section": "Refrain 1",
+    "line": 1,
+    "bars_set_aside": [
+     12,
+     14
+    ],
+    "bars_kept": [
+     12,
+     14
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 2,
+    "bars_set_aside": [
+     14,
+     16
+    ],
+    "bars_kept": [
+     14,
+     16
+    ],
+    "words": "is sleeping on her chest"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 3,
+    "bars_set_aside": [
+     16,
+     18
+    ],
+    "bars_kept": [
+     16,
+     18
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 4,
+    "bars_set_aside": [
+     19,
+     20
+    ],
+    "bars_kept": [
+     19,
+     20
+    ],
+    "words": "goes in and out rests"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 1,
+    "bars_set_aside": [
+     28,
+     30
+    ],
+    "bars_kept": [
+     28,
+     30
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 2,
+    "bars_set_aside": [
+     30,
+     32
+    ],
+    "bars_kept": [
+     30,
+     32
+    ],
+    "words": "is sleeping on her chest"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 3,
+    "bars_set_aside": [
+     32,
+     34
+    ],
+    "bars_kept": [
+     32,
+     34
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 4,
+    "bars_set_aside": [
+     35,
+     36
+    ],
+    "bars_kept": [
+     35,
+     36
+    ],
+    "words": "goes in and out rests"
+   },
+   {
+    "section": "Verse 4",
+    "line": 1,
+    "bars_set_aside": [
+     60,
+     62
+    ],
+    "bars_kept": [
+     60,
+     62
+    ],
+    "words": "he cries red faced and shakes with it"
+   },
+   {
+    "section": "Verse 4",
+    "line": 2,
+    "bars_set_aside": [
+     62,
+     64
+    ],
+    "bars_kept": [
+     62,
+     64
+    ],
+    "words": "a thin cry hoarse against her ear"
+   },
+   {
+    "section": "Verse 4",
+    "line": 3,
+    "bars_set_aside": [
+     64,
+     66
+    ],
+    "bars_kept": [
+     64,
+     66
+    ],
+    "words": "now all that god has left to say"
+   },
+   {
+    "section": "Verse 4",
+    "line": 4,
+    "bars_set_aside": [
+     66,
+     68
+    ],
+    "bars_kept": [
+     66,
+     68
+    ],
+    "words": "is crying and his mother hears"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 1,
+    "bars_set_aside": [
+     68,
+     70
+    ],
+    "bars_kept": [
+     68,
+     70
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 2,
+    "bars_set_aside": [
+     71,
+     72
+    ],
+    "bars_kept": [
+     70,
+     72
+    ],
+    "words": "is what god meant to say"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 3,
+    "bars_set_aside": [
+     72,
+     74
+    ],
+    "bars_kept": [
+     72,
+     74
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 4,
+    "bars_set_aside": [
+     74,
+     76
+    ],
+    "bars_kept": [
+     74,
+     76
+    ],
+    "words": "goes in and out"
+   }
+  ]
+ },
+ "2": {
+  "set_aside": "song29_rejected_f9f381fbf3e0.song.json",
+  "kept": "song29_kept_f10477ea1784.song.json",
+  "why_place": "as pair 1",
+  "lines": [
+   {
+    "section": "Refrain 1",
+    "line": 1,
+    "bars_set_aside": [
+     12,
+     14
+    ],
+    "bars_kept": [
+     12,
+     14
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 2,
+    "bars_set_aside": [
+     14,
+     15
+    ],
+    "bars_kept": [
+     14,
+     16
+    ],
+    "words": "is sleeping on her chest"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 3,
+    "bars_set_aside": [
+     16,
+     18
+    ],
+    "bars_kept": [
+     16,
+     18
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 1",
+    "line": 4,
+    "bars_set_aside": [
+     19,
+     20
+    ],
+    "bars_kept": [
+     19,
+     20
+    ],
+    "words": "goes in and out rests"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 1,
+    "bars_set_aside": [
+     28,
+     30
+    ],
+    "bars_kept": [
+     28,
+     30
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 2,
+    "bars_set_aside": [
+     30,
+     31
+    ],
+    "bars_kept": [
+     30,
+     32
+    ],
+    "words": "is sleeping on her chest"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 3,
+    "bars_set_aside": [
+     32,
+     34
+    ],
+    "bars_kept": [
+     32,
+     34
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 2",
+    "line": 4,
+    "bars_set_aside": [
+     35,
+     36
+    ],
+    "bars_kept": [
+     35,
+     36
+    ],
+    "words": "goes in and out rests"
+   },
+   {
+    "section": "Verse 4",
+    "line": 1,
+    "bars_set_aside": [
+     60,
+     62
+    ],
+    "bars_kept": [
+     60,
+     62
+    ],
+    "words": "he cries red faced and shakes with it"
+   },
+   {
+    "section": "Verse 4",
+    "line": 2,
+    "bars_set_aside": [
+     62,
+     64
+    ],
+    "bars_kept": [
+     62,
+     64
+    ],
+    "words": "a thin cry hoarse against her ear"
+   },
+   {
+    "section": "Verse 4",
+    "line": 3,
+    "bars_set_aside": [
+     64,
+     65
+    ],
+    "bars_kept": [
+     64,
+     66
+    ],
+    "words": "now all that god has left to say"
+   },
+   {
+    "section": "Verse 4",
+    "line": 4,
+    "bars_set_aside": [
+     66,
+     68
+    ],
+    "bars_kept": [
+     66,
+     68
+    ],
+    "words": "is crying and his mother hears"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 1,
+    "bars_set_aside": [
+     68,
+     70
+    ],
+    "bars_kept": [
+     68,
+     70
+    ],
+    "words": "the word without a"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 2,
+    "bars_set_aside": [
+     70,
+     72
+    ],
+    "bars_kept": [
+     70,
+     72
+    ],
+    "words": "is what god meant to say"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 3,
+    "bars_set_aside": [
+     72,
+     74
+    ],
+    "bars_kept": [
+     72,
+     74
+    ],
+    "words": "the breath that made world"
+   },
+   {
+    "section": "Refrain 3",
+    "line": 4,
+    "bars_set_aside": [
+     74,
+     76
+    ],
+    "bars_kept": [
+     74,
+     76
+    ],
+    "words": "goes in and out"
+   }
+  ]
+ },
+ "3": {
+  "set_aside": "song25_rejected_290f374a7d5d.song.json",
+  "kept": "song25_kept_255b01910113.song.json",
+  "why_place": "the set-aside side's lines whose last stressed syllable is off the beat ('nine lines')",
+  "lines": [
+   {
+    "section": "Verse 2",
+    "line": 3,
+    "bars_set_aside": [
+     30,
+     32
+    ],
+    "bars_kept": [
+     30,
+     32
+    ],
+    "words": "she never meant to love the thing"
+   },
+   {
+    "section": "Verse 2",
+    "line": 6,
+    "bars_set_aside": [
+     37,
+     38
+    ],
+    "bars_kept": [
+     37,
+     38
+    ],
+    "words": "she'd climb up in the dark and sit"
+   },
+   {
+    "section": "Verse 2",
+    "line": 7,
+    "bars_set_aside": [
+     38,
+     40
+    ],
+    "bars_kept": [
+     38,
+     40
+    ],
+    "words": "her palm flat on the cold green bronze"
+   },
+   {
+    "section": "Bridge",
+    "line": 1,
+    "bars_set_aside": [
+     52,
+     54
+    ],
+    "bars_kept": [
+     52,
+     54
+    ],
+    "words": "one winter night the valley bell fell still"
+   },
+   {
+    "section": "Bridge",
+    "line": 2,
+    "bars_set_aside": [
+     54,
+     55
+    ],
+    "bars_kept": [
+     54,
+     56
+    ],
+    "words": "and the need came down like snow"
+   },
+   {
+    "section": "Bridge",
+    "line": 3,
+    "bars_set_aside": [
+     56,
+     57
+    ],
+    "bars_kept": [
+     56,
+     58
+    ],
+    "words": "the wrong bell was only"
+   },
+   {
+    "section": "Bridge",
+    "line": 5,
+    "bars_set_aside": [
+     60,
+     62
+    ],
+    "bars_kept": [
+     60,
+     62
+    ],
+    "words": "again the split note went"
+   },
+   {
+    "section": "Bridge",
+    "line": 6,
+    "bars_set_aside": [
+     63,
+     64
+    ],
+    "bars_kept": [
+     62,
+     64
+    ],
+    "words": "out over roofs and frozen fields"
+   },
+   {
+    "section": "Tag",
+    "line": 2,
+    "bars_set_aside": [
+     81,
+     81
+    ],
+    "bars_kept": [
+     81,
+     82
+    ],
+    "words": "the bell rings"
+   }
+  ]
+ },
+ "8": {
+  "set_aside": "song29seed_rejected_f10477ea1784.song.json",
+  "kept": "song29seed_kept_revision1.song.json",
+  "why_place": "line 1 of verses 1 to 3 (the revisions table)",
+  "lines": [
+   {
+    "section": "Verse 1",
+    "line": 1,
+    "bars_set_aside": [
+     4,
+     6
+    ],
+    "bars_kept": [
+     4,
+     6
+    ],
+    "words": "the voice that said let there be light"
+   },
+   {
+    "section": "Verse 2",
+    "line": 1,
+    "bars_set_aside": [
+     20,
+     22
+    ],
+    "bars_kept": [
+     20,
+     22
+    ],
+    "words": "she'll soften bread and say it"
+   },
+   {
+    "section": "Verse 3",
+    "line": 1,
+    "bars_set_aside": [
+     44,
+     46
+    ],
+    "bars_kept": [
+     44,
+     46
+    ],
+    "words": "the tongue that thundered on mount"
+   }
+  ]
+ },
+ "16": {
+  "set_aside": "/home/claude/zeneng-pipeline/songs/p70/lyric60.nochant.song.json",
+  "kept": "/home/claude/zeneng-pipeline/songs/p70/lyric60.song.json",
+  "why_place": "both places the options name: the verses (talky, on one note, against verses that move) and the chorus (climbs to the top on 'groove', against a flatter chorus)",
+  "lines": [
+   {
+    "section": "Verse 1",
+    "line": 1,
+    "bars_set_aside": [
+     7,
+     8
+    ],
+    "bars_kept": [
+     7,
+     8
+    ],
+    "words": "nightingale at midnight she don't need a band"
+   },
+   {
+    "section": "Verse 1",
+    "line": 2,
+    "bars_set_aside": [
+     9,
+     10
+    ],
+    "bars_kept": [
+     10,
+     10
+    ],
+    "words": "whale down in the deep end got low hand "
+   },
+   {
+    "section": "Verse 1",
+    "line": 3,
+    "bars_set_aside": [
+     11,
+     12
+    ],
+    "bars_kept": [
+     11,
+     12
+    ],
+    "words": "spring peeper in the ditch with his throat blown wide"
+   },
+   {
+    "section": "Verse 1",
+    "line": 4,
+    "bars_set_aside": [
+     13,
+     14
+    ],
+    "bars_kept": [
+     14,
+     14
+    ],
+    "words": "cricket working his wings by the porch light"
+   },
+   {
+    "section": "Verse 1",
+    "line": 5,
+    "bars_set_aside": [
+     15,
+     16
+    ],
+    "bars_kept": [
+     15,
+     16
+    ],
+    "words": "never met each other learned a part"
+   },
+   {
+    "section": "Verse 1",
+    "line": 6,
+    "bars_set_aside": [
+     17,
+     18
+    ],
+    "bars_kept": [
+     17,
+     18
+    ],
+    "words": "half  a billion years and world apart"
+   },
+   {
+    "section": "Verse 1",
+    "line": 7,
+    "bars_set_aside": [
+     19,
+     20
+    ],
+    "bars_kept": [
+     19,
+     20
+    ],
+    "words": "but lean in close  and listen through the night"
+   },
+   {
+    "section": "Verse 1",
+    "line": 8,
+    "bars_set_aside": [
+     21,
+     22
+    ],
+    "bars_kept": [
+     21,
+     22
+    ],
+    "words": "they're all keeping time and it right "
+   },
+   {
+    "section": "Chorus 1",
+    "line": 1,
+    "bars_set_aside": [
+     23,
+     23
+    ],
+    "bars_kept": [
+     22,
+     23
+    ],
+    "words": "everything that moves"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     24,
+     25
+    ],
+    "bars_kept": [
+     23,
+     25
+    ],
+    "words": "everything that moves  got the groove"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 3,
+    "bars_set_aside": [
+     26,
+     27
+    ],
+    "bars_kept": [
+     25,
+     27
+    ],
+    "words": "from the treetops to sea floor they're shaking it loose"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 4,
+    "bars_set_aside": [
+     29,
+     29
+    ],
+    "bars_kept": [
+     28,
+     29
+    ],
+    "words": "even the worms in dirt "
+   },
+   {
+    "section": "Chorus 1",
+    "line": 5,
+    "bars_set_aside": [
+     30,
+     32
+    ],
+    "bars_kept": [
+     30,
+     31
+    ],
+    "words": "even the worms in dirt got groove"
+   },
+   {
+    "section": "Verse 2",
+    "line": 1,
+    "bars_set_aside": [
+     37,
+     38
+    ],
+    "bars_kept": [
+     37,
+     38
+    ],
+    "words": "mole cricket  digs himself a horn in the ground"
+   },
+   {
+    "section": "Verse 2",
+    "line": 2,
+    "bars_set_aside": [
+     39,
+     40
+    ],
+    "bars_kept": [
+     40,
+     40
+    ],
+    "words": "sits down in the doorway and he throws that sound"
+   },
+   {
+    "section": "Verse 2",
+    "line": 3,
+    "bars_set_aside": [
+     41,
+     42
+    ],
+    "bars_kept": [
+     41,
+     42
+    ],
+    "words": "earthworm in the garden  he don't hear a thing"
+   },
+   {
+    "section": "Verse 2",
+    "line": 4,
+    "bars_set_aside": [
+     43,
+     44
+    ],
+    "bars_kept": [
+     44,
+     44
+    ],
+    "words": "every bend of his body's got a little swing"
+   },
+   {
+    "section": "Verse 2",
+    "line": 5,
+    "bars_set_aside": [
+     45,
+     46
+    ],
+    "bars_kept": [
+     45,
+     46
+    ],
+    "words": "hundred frogs  in the marsh and not a one line"
+   },
+   {
+    "section": "Verse 2",
+    "line": 6,
+    "bars_set_aside": [
+     47,
+     48
+    ],
+    "bars_kept": [
+     47,
+     48
+    ],
+    "words": "come the middle of night they're all in time"
+   },
+   {
+    "section": "Verse 2",
+    "line": 7,
+    "bars_set_aside": [
+     49,
+     50
+    ],
+    "bars_kept": [
+     49,
+     50
+    ],
+    "words": "down where the roots go and light don't reach"
+   },
+   {
+    "section": "Verse 2",
+    "line": 8,
+    "bars_set_aside": [
+     51,
+     52
+    ],
+    "bars_kept": [
+     51,
+     52
+    ],
+    "words": "something's got a rhythm underneath your feet "
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "bars_set_aside": [
+     53,
+     53
+    ],
+    "bars_kept": [
+     52,
+     53
+    ],
+    "words": "everything that moves"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     54,
+     55
+    ],
+    "bars_kept": [
+     53,
+     55
+    ],
+    "words": "everything that moves  got the groove"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 3,
+    "bars_set_aside": [
+     56,
+     57
+    ],
+    "bars_kept": [
+     55,
+     57
+    ],
+    "words": "from the treetops to sea floor they're shaking it loose"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 4,
+    "bars_set_aside": [
+     59,
+     59
+    ],
+    "bars_kept": [
+     58,
+     59
+    ],
+    "words": "even the worms in dirt "
+   },
+   {
+    "section": "Chorus 2",
+    "line": 5,
+    "bars_set_aside": [
+     60,
+     62
+    ],
+    "bars_kept": [
+     60,
+     61
+    ],
+    "words": "even the worms in dirt got groove"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 1,
+    "bars_set_aside": [
+     85,
+     85
+    ],
+    "bars_kept": [
+     84,
+     85
+    ],
+    "words": "everything that moves"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     86,
+     87
+    ],
+    "bars_kept": [
+     85,
+     87
+    ],
+    "words": "everything that moves  got the groove"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 3,
+    "bars_set_aside": [
+     88,
+     89
+    ],
+    "bars_kept": [
+     87,
+     89
+    ],
+    "words": "from the treetops to sea floor they're shaking it loose"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 4,
+    "bars_set_aside": [
+     91,
+     91
+    ],
+    "bars_kept": [
+     90,
+     91
+    ],
+    "words": "even you me"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 5,
+    "bars_set_aside": [
+     93,
+     93
+    ],
+    "bars_kept": [
+     92,
+     93
+    ],
+    "words": "even the worms in dirt "
+   },
+   {
+    "section": "Last Chorus",
+    "line": 6,
+    "bars_set_aside": [
+     94,
+     96
+    ],
+    "bars_kept": [
+     94,
+     95
+    ],
+    "words": "even the worms in dirt got groove"
+   }
+  ]
+ },
+ "17": {
+  "set_aside": "song51_rejected_b121d283f86f.song.json",
+  "kept": "song51_kept_89e71513033a.song.json",
+  "why_place": "the chorus's first two lines (A3 six times each in the set-aside side)",
+  "lines": [
+   {
+    "section": "Chorus 1",
+    "line": 1,
+    "bars_set_aside": [
+     25,
+     26
+    ],
+    "bars_kept": [
+     25,
+     26
+    ],
+    "words": "every hour is a wire"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     27,
+     28
+    ],
+    "bars_kept": [
+     27,
+     27
+    ],
+    "words": "run from the cradle to stone"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "bars_set_aside": [
+     65,
+     66
+    ],
+    "bars_kept": [
+     65,
+     66
+    ],
+    "words": "every hour is a wire"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     67,
+     68
+    ],
+    "bars_kept": [
+     67,
+     67
+    ],
+    "words": "run from the cradle to stone"
+   },
+   {
+    "section": "Chorus 3",
+    "line": 1,
+    "bars_set_aside": [
+     105,
+     106
+    ],
+    "bars_kept": [
+     105,
+     106
+    ],
+    "words": "every hour is a wire"
+   },
+   {
+    "section": "Chorus 3",
+    "line": 2,
+    "bars_set_aside": [
+     107,
+     108
+    ],
+    "bars_kept": [
+     107,
+     107
+    ],
+    "words": "run from the cradle to stone"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 1,
+    "bars_set_aside": [
+     165,
+     166
+    ],
+    "bars_kept": [
+     165,
+     166
+    ],
+    "words": "every hour is a wire"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     167,
+     168
+    ],
+    "bars_kept": [
+     167,
+     167
+    ],
+    "words": "run from the cradle to stone"
+   }
+  ]
+ },
+ "19": {
+  "set_aside": "song45_rejected_10c3fce99da2.song.json",
+  "kept": "song45_kept_10c3fce99da2_edited.song.json",
+  "why_place": "the two hand edits: verse 2's opening line, and 'you're only in the next room' in each chorus",
+  "lines": [
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     15,
+     15
+    ],
+    "bars_kept": [
+     15,
+     16
+    ],
+    "words": "you're only in the next room"
+   },
+   {
+    "section": "Verse 2",
+    "line": 1,
+    "bars_set_aside": [
+     21,
+     22
+    ],
+    "bars_kept": [
+     21,
+     22
+    ],
+    "words": "i knew the room before they let us in"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     31,
+     31
+    ],
+    "bars_kept": [
+     31,
+     32
+    ],
+    "words": "you're only in the next room"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     47,
+     47
+    ],
+    "bars_kept": [
+     47,
+     48
+    ],
+    "words": "you were only in the next room"
+   }
+  ]
+ },
+ "20": {
+  "set_aside": "song43_rejected_840d7b4af214.song.json",
+  "kept": "song43_kept_dc24946f27cb.song.json",
+  "why_place": "the chorus figure (the judge's first, from G4); the set-aside side's fault, repeats of 51% and 48% of moves, is song-wide",
+  "lines": [
+   {
+    "section": "Chorus 1",
+    "line": 1,
+    "bars_set_aside": [
+     21,
+     22
+    ],
+    "bars_kept": [
+     21,
+     22
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     23,
+     24
+    ],
+    "bars_kept": [
+     23,
+     24
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 3,
+    "bars_set_aside": [
+     25,
+     26
+    ],
+    "bars_kept": [
+     25,
+     26
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 4,
+    "bars_set_aside": [
+     27,
+     28
+    ],
+    "bars_kept": [
+     27,
+     28
+    ],
+    "words": "starring nobody but you"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "bars_set_aside": [
+     45,
+     46
+    ],
+    "bars_kept": [
+     45,
+     46
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     47,
+     48
+    ],
+    "bars_kept": [
+     47,
+     48
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 3,
+    "bars_set_aside": [
+     49,
+     50
+    ],
+    "bars_kept": [
+     49,
+     50
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 4,
+    "bars_set_aside": [
+     51,
+     52
+    ],
+    "bars_kept": [
+     51,
+     52
+    ],
+    "words": "starring nobody but you"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 1,
+    "bars_set_aside": [
+     65,
+     66
+    ],
+    "bars_kept": [
+     65,
+     66
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     67,
+     68
+    ],
+    "bars_kept": [
+     67,
+     68
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 3,
+    "bars_set_aside": [
+     69,
+     70
+    ],
+    "bars_kept": [
+     69,
+     70
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 4,
+    "bars_set_aside": [
+     71,
+     72
+    ],
+    "bars_kept": [
+     71,
+     72
+    ],
+    "words": "starring only me and you"
+   }
+  ]
+ },
+ "21": {
+  "set_aside": "song43_rejected_8c54529c4c9d.song.json",
+  "kept": "song43_kept_dc24946f27cb.song.json",
+  "why_place": "as pair 20",
+  "lines": [
+   {
+    "section": "Chorus 1",
+    "line": 1,
+    "bars_set_aside": [
+     21,
+     22
+    ],
+    "bars_kept": [
+     21,
+     22
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     23,
+     24
+    ],
+    "bars_kept": [
+     23,
+     24
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 3,
+    "bars_set_aside": [
+     25,
+     26
+    ],
+    "bars_kept": [
+     25,
+     26
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 4,
+    "bars_set_aside": [
+     27,
+     28
+    ],
+    "bars_kept": [
+     27,
+     28
+    ],
+    "words": "starring nobody but you"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "bars_set_aside": [
+     45,
+     46
+    ],
+    "bars_kept": [
+     45,
+     46
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     47,
+     48
+    ],
+    "bars_kept": [
+     47,
+     48
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 3,
+    "bars_set_aside": [
+     49,
+     50
+    ],
+    "bars_kept": [
+     49,
+     50
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 4,
+    "bars_set_aside": [
+     51,
+     52
+    ],
+    "bars_kept": [
+     51,
+     52
+    ],
+    "words": "starring nobody but you"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 1,
+    "bars_set_aside": [
+     65,
+     66
+    ],
+    "bars_kept": [
+     65,
+     66
+    ],
+    "words": "let them have the screen we've got seats"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     67,
+     68
+    ],
+    "bars_kept": [
+     67,
+     68
+    ],
+    "words": "let them fake it we don't have to"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 3,
+    "bars_set_aside": [
+     69,
+     70
+    ],
+    "bars_kept": [
+     69,
+     70
+    ],
+    "words": "blue movie"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 4,
+    "bars_set_aside": [
+     71,
+     72
+    ],
+    "bars_kept": [
+     71,
+     72
+    ],
+    "words": "starring only me and you"
+   }
+  ]
+ }
+}

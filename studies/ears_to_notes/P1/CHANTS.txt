@@ -1,0 +1,87 @@
+== song25_kept_255b01910113: 0 runs of 5+
+== song25_rejected_290f374a7d5d: 0 runs of 5+
+== song29_kept_f10477ea1784: 1 runs of 5+
+  Refrain 3 2 (bar 70): 5 of 6 on 70 | lengths [6, 18] | 2 on beats | chord changes under it 1 | key word in run False | after: +2 to 'say' (stressed), on a beat | is what god meant to say
+== song29_rejected_d0468c4ead05: 0 runs of 5+
+== song29_rejected_f9f381fbf3e0: 0 runs of 5+
+== song29seed_kept_revision1: 4 runs of 5+
+  Verse 1 1 (bar 4): 5 of 8 on 65 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run False | after: -2 to 'there', on a beat | the voice that said let there be light
+  Verse 2 1 (bar 20): 5 of 8 on 65 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run False | after: -2 to 'say' (stressed), on a beat | she'll soften bread and say it
+  Verse 3 1 (bar 44): 5 of 8 on 65 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run False | after: -2 to 'on', on a beat | the tongue that thundered on mount
+  Refrain 3 2 (bar 70): 5 of 6 on 70 | lengths [6, 18] | 2 on beats | chord changes under it 1 | key word in run False | after: +2 to 'say' (stressed), on a beat | is what god meant to say
+== song29seed_rejected_f10477ea1784: 1 runs of 5+
+  Refrain 3 2 (bar 70): 5 of 6 on 70 | lengths [6, 18] | 2 on beats | chord changes under it 1 | key word in run False | after: +2 to 'say' (stressed), on a beat | is what god meant to say
+== song43_kept_dc24946f27cb: 6 runs of 5+
+  Post 1 2 (bar 31): 5 of 8 on 64 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: +1 to 'blue' (stressed), on a beat | no one else in the blue movie
+  Post 2 2 (bar 55): 5 of 8 on 64 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: +1 to 'blue' (stressed), on a beat | no one else in the blue movie
+  Bridge 1 (bar 57): 5 of 8 on 57 | lengths [6, 12] | 2 on beats | chord changes under it 0 | key word in run False | after: +3 to 'come' (stressed), on a beat | don't let the house lights come up yet
+  Bridge 2 (bar 59): 5 of 8 on 60 | lengths [3, 6] | 2 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | don't let the credits start to roll
+  Bridge 4 (bar 63): 5 of 8 on 57 | lengths [6, 12] | 2 on beats | chord changes under it 0 | key word in run False | after: +3 to 'of', on a beat | the empty socket of a tooth
+  Post 3 1 (bar 73): 6 of 10 on 60 | lengths [6, 12] | 4 on beats | chord changes under it 1 | key word in run False | after: +5 to 'isn't' | the film still loops there isn't any screen
+== song43_rejected_840d7b4af214: 11 runs of 5+
+  Verse 1 1 (bar 9): 8 of 10 on 60 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | we paid cash kept our heads down past the sign
+  Verse 1 2 (bar 11): 8 of 10 on 60 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | you read the rules out loud and laughed at each
+  Pre 1 2 (bar 19): 8 of 10 on 60 | lengths [3, 6, 12] | 5 on beats | chord changes under it 1 | key word in run False | after: -5 to 'the' | your mouth a red pen crossing out the rest
+  Chorus 1 2 (bar 23): 7 of 8 on 60 | lengths [6, 12] | 5 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | let them fake it we don't have to
+  Post 1 2 (bar 31): 5 of 8 on 62 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: +2 to 'blue' (stressed), on a beat | no one else in the blue movie
+  Verse 2 1 (bar 33): 8 of 8 on 60 | lengths [3, 6, 12] | 2 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | black pleather sweating cold to heat
+  Verse 2 2 (bar 35): 8 of 8 on 60 | lengths [3, 6] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | you climb me while the speakers moan
+  Pre 2 2 (bar 43): 5 of 8 on 60 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -1 to 'laugh' (stressed), on a beat | you bite my shoulder laugh and climb
+  Chorus 2 2 (bar 47): 7 of 8 on 60 | lengths [6, 12, 18] | 5 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | let them fake it we don't have to
+  Post 2 2 (bar 55): 5 of 8 on 62 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: +2 to 'blue' (stressed), on a beat | no one else in the blue movie
+  Last Chorus 2 (bar 67): 7 of 8 on 60 | lengths [6, 12] | 5 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | let them fake it we don't have to
+== song43_rejected_8c54529c4c9d: 4 runs of 5+
+  Post 1 2 (bar 31): 5 of 8 on 64 | lengths [6, 24] | 3 on beats | chord changes under it 0 | key word in run False | after: +1 to 'blue' (stressed), on a beat | no one else in the blue movie
+  Verse 2 2 (bar 35): 5 of 8 on 55 | lengths [6] | 3 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | you climb me while the speakers moan
+  Verse 2 4 (bar 39): 5 of 8 on 55 | lengths [6] | 3 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | the blonde up there is on her own
+  Post 2 2 (bar 55): 5 of 8 on 64 | lengths [6, 24] | 3 on beats | chord changes under it 0 | key word in run False | after: +1 to 'blue' (stressed), on a beat | no one else in the blue movie
+== song45_kept_10c3fce99da2_edited: 0 runs of 5+
+== song45_rejected_10c3fce99da2: 1 runs of 5+
+  Verse 2 1 (bar 21): 8 of 10 on 52 | lengths [3, 6, 12, 18] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'us' | i knew the room before they let us in
+== song51_kept_89e71513033a: 0 runs of 5+
+== song51_rejected_b121d283f86f: 10 runs of 5+
+  Chorus 1 1 (bar 25): 6 of 7 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | every hour is a wire
+  Chorus 1 2 (bar 27): 6 of 8 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -1 to 'stone' (stressed), on a beat | run from the cradle to stone
+  Chorus 2 1 (bar 65): 6 of 7 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | every hour is a wire
+  Chorus 2 2 (bar 67): 6 of 8 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -1 to 'stone' (stressed), on a beat | run from the cradle to stone
+  Chorus 3 1 (bar 105): 6 of 7 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | every hour is a wire
+  Chorus 3 2 (bar 107): 6 of 8 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -1 to 'stone' (stressed), on a beat | run from the cradle to stone
+  Bridge 8 (bar 155): 6 of 7 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | and none of it was wasted
+  Last Chorus 1 (bar 165): 6 of 7 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | every hour is a wire
+  Last Chorus 2 (bar 167): 6 of 8 on 57 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -1 to 'stone' (stressed), on a beat | run from the cradle to stone
+  Last Chorus 5 (bar 173): 5 of 7 on 54 | lengths [3, 6] | 2 on beats | chord changes under it 0 | key word in run False | after: -5 to 'every' | i have carried every one
+== song60_kept_chanting: 14 runs of 5+
+  Verse 1 1 (bar 7): 7 of 11 on 52 | lengths [6, 12, 24] | 4 on beats | chord changes under it 1 | key word in run False | after: -2 to 'don't' (stressed) | nightingale at midnight she don't need a band
+  Verse 1 2 (bar 10): 7 of 13 on 52 | lengths [3] | 2 on beats | chord changes under it 0 | key word in run False | after: -2 to 'the' | whale down in the deep end got low hand 
+  Verse 1 3 (bar 11): 6 of 11 on 52 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: -2 to 'his' | spring peeper in the ditch with his throat blown w
+  Verse 1 4 (bar 14): 5 of 10 on 52 | lengths [3, 6] | 1 on beats | chord changes under it 0 | key word in run False | after: -2 to 'wings' (stressed) | cricket working his wings by the porch light
+  Verse 1 5 (bar 15): 5 of 11 on 52 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run False | after: -2 to 'never' (stressed), on a beat | never met each other learned a part
+  Chorus 1 1 (bar 22): 5 of 5 on 52 | lengths [6, 12] | 2 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | everything that moves
+  Verse 2 2 (bar 40): 7 of 11 on 52 | lengths [3] | 2 on beats | chord changes under it 0 | key word in run False | after: -2 to 'he' | sits down in the doorway and he throws that sound
+  Verse 2 3 (bar 41): 6 of 12 on 52 | lengths [3, 6, 12, 24] | 3 on beats | chord changes under it 1 | key word in run False | after: -2 to '' | earthworm in the garden  he don't hear a thing
+  Verse 2 4 (bar 44): 6 of 12 on 52 | lengths [3, 6] | 2 on beats | chord changes under it 0 | key word in run False | after: -2 to 'body's' | every bend of his body's got a little swing
+  Verse 2 7 (bar 49): 5 of 10 on 52 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run False | after: -2 to 'and', on a beat | down where the roots go and light don't reach
+  Chorus 2 1 (bar 52): 5 of 5 on 52 | lengths [6, 18] | 2 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | everything that moves
+  Bridge 2 (bar 73): 5 of 6 on 54 | lengths [3, 6, 12, 54] | 3 on beats | chord changes under it 0 | key word in run True | after: +3 to 'there' | feel it knocking in there
+  Bridge 5 (bar 79): 5 of 5 on 56 | lengths [6, 12] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | older than the hills
+  Last Chorus 1 (bar 84): 5 of 5 on 52 | lengths [6, 12] | 2 on beats | chord changes under it 1 | key word in run True | after: ends the line on the pitch | everything that moves
+== song60_rejected_nochant: 19 runs of 5+
+  Verse 1 1 (bar 7): 5 of 11 on 54 | lengths [3, 6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -7 to 'midnight' (stressed) | nightingale at midnight she don't need a band
+  Verse 1 2 (bar 9): 5 of 13 on 54 | lengths [3, 6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -7 to 'end' (stressed) | whale down in the deep end got low hand 
+  Verse 1 3 (bar 11): 5 of 12 on 54 | lengths [3, 6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -7 to 'ditch' (stressed) | spring peeper in the ditch with his throat  blown 
+  Verse 1 5 (bar 15): 5 of 11 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'part' (stressed) | never met each other learned a part
+  Verse 1 6 (bar 17): 5 of 11 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'apart' | half  a billion years and world apart
+  Verse 1 7 (bar 19): 5 of 10 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'night' (stressed) | but lean in close and listen through the night
+  Verse 1 8 (bar 21): 5 of 12 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'keeping' | they're  all keeping time and it right
+  Chorus 1 1 (bar 23): 5 of 5 on 51 | lengths [6, 12, 18] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | everything that moves
+  Chorus 1 4 (bar 29): 6 of 8 on 51 | lengths [6] | 3 on beats | chord changes under it 0 | key word in run False | after: -2 to 'dirt' (stressed), on a beat | even the worms in dirt 
+  Verse 2 1 (bar 37): 5 of 12 on 54 | lengths [3, 6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -7 to 'himself' (stressed) | mole cricket digs himself  a horn in the ground
+  Verse 2 3 (bar 41): 5 of 11 on 54 | lengths [3, 6, 12] | 3 on beats | chord changes under it 0 | key word in run False | after: -7 to 'garden' | earthworm in the garden he don't hear a thing
+  Verse 2 5 (bar 45): 5 of 12 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'line' (stressed) | hundred frogs in the marsh and not a one line
+  Verse 2 6 (bar 47): 6 of 11 on 47 | lengths [3, 6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'in' | come the middle of night they're all in time
+  Verse 2 7 (bar 49): 5 of 11 on 47 | lengths [6, 12] | 3 on beats | chord changes under it 1 | key word in run False | after: +5 to 'reach' (stressed) | down where the roots go and light don't reach 
+  Chorus 2 1 (bar 53): 5 of 5 on 51 | lengths [6, 18] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | everything that moves
+  Chorus 2 4 (bar 59): 6 of 8 on 51 | lengths [6] | 3 on beats | chord changes under it 0 | key word in run False | after: -2 to 'dirt' (stressed), on a beat | even the worms in dirt 
+  Bridge 7 (bar 81): 5 of 5 on 59 | lengths [6] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | so get on up now
+  Last Chorus 1 (bar 85): 5 of 5 on 51 | lengths [6, 18] | 3 on beats | chord changes under it 0 | key word in run True | after: ends the line on the pitch | everything that moves
+  Last Chorus 5 (bar 93): 6 of 8 on 51 | lengths [6] | 3 on beats | chord changes under it 0 | key word in run False | after: -2 to 'dirt' (stressed), on a beat | even the worms in dirt 

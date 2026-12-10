@@ -21,7 +21,7 @@
 
 **The repetition reading cuts both ways, and the reason is plain in the notes.** Song 45's verse 2 line sat on one pitch from start to end, and the writer broke it up. Song 29's seed sits on one pitch *in order to leap*: a recited run that ends on the key word, on the downbeat, at the line's top. So "how many repeated notes" is the wrong measure. **"Does a repeated run go somewhere" is the reading:** a run that ends in a step or leap to the stressed key word, against a run that ends where it began. That matches Window 90's third kind, "a line that goes nowhere", and its "dull line" (fix 120), read with a direction.
 
-**The one choice that went the other way, song 60** (the chanting pick kept over the re-pick that moves): its kept side puts the line's top on the key word in 29 of 40 lines, against 8 in the re-pick, and holds the key syllable longer in 21 lines against 9. So the writer kept the chanting build where the chant lands on the key words. That fits the same two readings: key word given time and height, and a run that goes somewhere.
+**Song 60, the one choice that went the other way** (the chanting pick kept over the re-pick): its kept side puts the line's top on the key word in 29 of 40 lines, against 8 in the re-pick, and holds the key syllable longer in 21 lines against 9. **Amended 10 Dec, see `CHANTS.md`:** the re-pick chants too (19 runs of five or more, against 14). The choice was offered as a whole song, with the chorus named on both sides ("climbs to the top on 'groove'" against "a flatter chorus"). So song 60 cannot be read for the chant alone.
 
 ## For judging research
 
