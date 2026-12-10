@@ -327,3 +327,49 @@ def cadence_arrival(R):
                 j -= 1
         out.append(ok)
     return share(out)
+
+
+def cadence_in(R):
+    """CADENCE_IN: CADENCE_ARRIVAL with the approach chord inside the same sung section as the arrival (RESULT_cadence.md: a tonic
+    section after an untouched section's V was counted across the boundary)."""
+    first = {}
+    for sec, ns in R.sections(): first[sec] = R.bstarts[R.bar_of(ns[0]["on"])]
+    out = []
+    for (sec, _), ns in R.lines():
+        n = ns[-1]; b = R.bar_of(n["on"]); ton, minor = R.barkey[b]
+        home = {ton, (ton + (3 if minor else 4)) % 12, (ton + 7) % 12}
+        c = R.chord_at(n["on"]); i = R.chord_idx(n["on"]); ok = False
+        if c and c[0] == ton and n["midi"] % 12 in home and i is not None:
+            j = i - 1; lim = max(R.bstarts[max(0, b - 2)], first[sec])
+            while j >= 0 and R.chords[j][1] > lim:
+                p = parse_chord(R.chords[j][2])
+                if p and p[0] != ton:
+                    ok = R.chords[j][0] >= first[sec] and (p[0] - ton) % 12 in (5, 7, 10, 11); break
+                j -= 1
+        out.append(ok)
+    return share(out)
+
+
+def part_motion(R):
+    """PART_MOTION (rewrite of PART_CELLS, maintainer 18:46: vector 65's INNER_MOTION as a floor inside a section). For each sung
+    section and each pitched part with 4 or more attacks in it: the mean of (a) distinct one-bar cells over the part's bars with notes
+    in the section and (b) INNER_MOTION, the share of its attacks that are not block chords of 3 or more notes. Averaged over parts,
+    then over sections. The boundary term is dropped: a lurch between a figure and a held chord is not variety (RESULT.md). Why: the
+    raters' named faults (an 'almost non-stop' figure, 'block triads'; V3, 29 Nov) and vector 65."""
+    pitched = {k: v for k, v in R.parts.items() if isinstance(v, list) and v and k not in ("drums", "perc", "percussion")}
+    if not pitched: return None
+    secs = R.sections(); starts = [ns[0]["on"] for _, ns in secs] + [10 ** 9]
+    sc = []
+    for i in range(len(secs)):
+        a, z = starts[i], starts[i + 1]; ps = []
+        for name, evs in pitched.items():
+            ev = [e for e in evs if a <= e["on"] < z and e.get("dur", 0) > 0 and e.get("p")]
+            if len(ev) < 4: continue
+            cells = collections.defaultdict(list)
+            for e in ev:
+                b = R.bar_of(e["on"]); cells[b].append((e["on"] - R.bstarts[b], len(e["p"])))
+            var = len({tuple(sorted(v)) for v in cells.values()}) / len(cells)
+            inner = sum(1 for e in ev if len(e["p"]) < 3) / len(ev)
+            ps.append((var + inner) / 2)
+        if ps: sc.append(sum(ps) / len(ps))
+    return share(sc) if sc else None
