@@ -28,3 +28,5 @@ LOG.append({"when": "2026-12-10 08:47 ET", "q": "Design 1, the hook's high point
 DESIGN_HOOK_TOP = "door"
 LOG.append({"when": "2026-12-10 09:19 ET", "q": "Design 2, verse register and chorus lift: A (Recommended) verses low and close (about A2 to E3), the chorus lifts about a fifth, 'door' near C4 or D4, room left above for the bridge; B both low, a lift of a third, the band carries it; C an octave leap into the chorus", "answer": "A"})
 DESIGN_VERSE_REGISTER = (45, 52); DESIGN_DOOR_PITCH = (60, 62)
+LOG.append({"when": "2026-12-10 12:06 ET", "q": "Design 3, rhythm feel at 70: A (Recommended) a slow steady pulse, soft kick on 1 and 3, eighths on hats or brushes, the voice in eighths and quarters a touch behind the beat, lines starting just after the downbeat; B a half-time float, snare on 3, longer notes; C a sixteenth pulse under a still voice", "answer": "A"})
+DESIGN_FEEL = "steady eighth pulse, kick 1 and 3, voice eighths and quarters, lines enter after the downbeat"
