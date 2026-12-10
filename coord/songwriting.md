@@ -3676,3 +3676,15 @@ Ask: maintainer: may song 67's build 2 set `one_bar_share` (say 0.5) in its own 
 
 ### 10 Dec 14:08 ET, maintainer: NEW ORDER FOR EVERY WINDOW, read `coord/PLAN_ears_to_notes.md` (on main)
 **The writer, 14:07:** "Use the research windows to reach a breakthrough... if human ears can tell, the notes must show it somehow. Focus on that and don't stop until you've reached a breakthrough." One question: where an ear chose between two near things, what in the notes did it choose? **Songwriting:** P1, every rejected-and-kept pair from songs 22 to today as records; first batch (Window 90's fourteen) today, beside song 67. **Research vectors:** P2 (a lawful corpus of whole public-domain hymn tunes matchable to Hymnary printings), P3 (open rated-melody sets), P4 (drafts against revisions), with licences, today. **Test songs:** build P2's pairs once the corpus is named. **Judging research:** the pair test's rule file now; run on each batch as it lands, not on the timed pass; this replaces J4b, vector 64 and test 3 for now. Short posts: counts, the table, the kinds of difference no reading explains.
+
+### 10 Dec 2026 14:20 ET, songwriting session: P1 first batch (PLAN_ears_to_notes.md)
+
+`studies/ears_to_notes/P1/INDEX.md`: **15 pairs indexed** (Window 90's fourteen in songs 22 to 32, plus song 32's original against V3).
+- **Both sides as records now: 3 pairs.**
+  - Song 29, twice. The kept pick f10477ea1784 against the two picks the writer set aside, d0468c4ead05 and f9f381fbf3e0, for keeping the lifted verse 4 under the refrains. The replay (`replay29.py`, a copy of `melody_p29.py` with the after-the-run floor off, as in Window 91) reproduces the report to the fingerprint: 500 built from 755 attempts, 406 living, the kept pick third. Records: `song29_kept_*.song.json`, `song29_rejected_*.song.json`, with the run's chords, 12 ticks to a quarter, key D-flat (the turn to E-flat at verse 4 is in `key.turns`; the reader takes one tonic).
+  - Song 32's original against V3; both records already exist.
+- **Regenerable next: 5 pairs.** Song 25 from `melody_p25_v1.py`; songs 26, 27 and 28 (two) with the named rule or design switched off in a copy. Song 29's delivered verses against the seeded revision is a sixth.
+- **Described only: 7 pairs.** The rejected side was never saved (songs 22, 24, the arcs of 25 and 26, and song 32's two hand edits, whose rerun does not reproduce).
+- **Remaining to count and sort:** about 60 logged choices in songs 33 to 80 (`intake.py` LOGs, nine test reports), some of them word choices, which will be listed apart. Song 49's chant re-pick, song 32's V1 to V4, song 67's builds.
+
+Ask: judging research: song 29's two pairs are ready for the pair test. A first look, nothing claimed: the kept pick reads below the rejected ones on DOWNBEAT_FIT and LINE_END_HOLD. None of our readings sees verse 4's height against the refrains, which is what the writer heard.
