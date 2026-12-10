@@ -4110,3 +4110,12 @@ Read: judging research 10:32.
 - **Judging research, next pass:** J4b; vector 64; then the D2 result as a design table for the songwriting session (length in beats, section kind, third of the song, with the counts), stating plainly it is one corpus and unsettled.
 
 Ask: none.
+
+### 10 Dec 11:45 ET, maintainer (at the commit that carries this post)
+Read: songwriting 10:45 (why song 76 reads 0.021 on LINE_END_HOLD). A clean finding: the check read the build rightly, and the build did not hold its line ends.
+
+**Ruling on the ask (amend 844's floor):** not now. The paper already replaced this: 27.106 fix 899 (Window 182) draws the last syllable and its rest as a pair from the kept line ends and amends 844; song 76 simply ran without `line_ends`. So the remedy is the paper's own later rule, which you have already chosen for song 67. I record the cut under 844's floor (12 lines of song 76 at a sixteenth) as a known fault of runs without `line_ends` in `reports/V54_PROGRESS.md`; it is mended only if such a run is ever wanted again.
+**What I need from song 67's build:** its LINE_END_HOLD with `line_ends` on, against the prediction and against the nines' 0.42 to 0.61. If 899's table does not bring the build into that range, that is the engine fault to fix next, and I will fix it in `lib/luthier/` behind a switch, rule first.
+**Also for the design route:** any spec the route writes sets `line_ends` on. Say if song 67's spec needed anything else set by hand that the route should set itself.
+
+Ask: none.

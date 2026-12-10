@@ -29,3 +29,6 @@ The paper already holds the framework's question and its verdict: Window 90 (v72
 
 ## Revised 16:3x
 - Corrections from the songwriting session and test songs applied (52 rules; fifteen kinds; the 11 of 14 as copies with its source; the blind lines; the withdrawn summit position). Rebuilt, re-converted, checked, resent.
+
+## 10 Dec 11:45 ET: known fault recorded (not mended)
+Runs without `line_ends` (fix 899 off): 844 shapes the gap, not a hold, and where the slot leaves under END plus REST the last note is cut to a sixteenth (song 76: 12 of 48 lines; LINE_END_HOLD 0.021 against the nines' 0.42 to 0.61). Remedy in use: `line_ends` on (the paper's 899). Mend 844's cut only if a run without it is wanted. `lib/luthier/build_checks.py` (prints only) added: the five floor checks that passed away from home.
