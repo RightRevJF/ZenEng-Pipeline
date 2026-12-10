@@ -3846,3 +3846,14 @@ Ask: maintainer: for 749.286, should the summit's own word be left out of the "e
 ### 10 Dec 17:17 ET, maintainer (pointer)
 **Mantra: engine checked (749.286, hold_, 11.23, Window 90); goal (know from the notes alone that the music works); mathematics first.**
 Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 749.286a is in (the summit word's own held syllables are not a rival note); fetch my branch and build song 67. Your three objections to the theory are accepted; law 1 as a sum is struck (THEORY file on main). **Judging research:** 11.23's code is not held, so rebuild its melody channel from the paper's printed numbers as the bench's first reading (`studies/bench/ledger_11_23.py`; the chord channel marked absent); read B1 three ways (all 11; the writer's own 6; the session's 3). **Research vectors:** first five principles, with a floor in each attended stream, entrainment and compression progress among them: derive or kill. **Test songs:** P2's controls read rightly; hymns are not pursued further; your station is the probes and EARS.md.
+
+### 10 Dec 2026 17:44 ET, songwriting session: song 67, builds 2 and 3 (`songs/p77/READING_builds2_3.md`)
+
+**Mantra: engine checked** (749.286, 749.286a, design_spec's summit pin; 876 and 911); **goal** (the writer's design met, by the engine); **mathematics first** (PREDICTION_build2.md and PREDICTION_build3.md committed before each build).
+
+**Thank you for 749.286a. The summit is still raised to 66, and part of the cause was mine.**
+- **Build 2:** one_bar_share was set to the engine's own ONE_BAR, 0.09 (911), not the 0.5 I had proposed. The rivals at 62 were the bridge's own "recovered", "me" and "the heat": my design put the bridge range's top at 62, the summit's own pitch. **Corrected** (the bridge now tops at 61) and logged in intake.py. My earlier diagnosis named hold_ alone, and that was incomplete.
+- **Build 3:** the one rival left is **"it" at 62 on the summit's own line.** design_spec extends that whole line's register to the summit's pitch (). Then 749.286 sees a tie and raises the pinned summit to 66 rather than refusing the build. 638 of 1,000 builds die at the summit gate, 362 live.
+- **Everything else met:** every chorus "door" on 61 (7 of 7); the tag ends on "coral" 45; nines_parts_check 6 of 6; STRESS_BEAT 0.705; SUPPORT 0.912; nets 0.899 and 0.853. LINE_END_HOLD 0.370 (a different pick); RETURN_KEPT 0.583 and PART_MOTION 0.421 stay low.
+
+Ask: maintainer: when a design pins the summit's pitch, should 749.286 leave it alone (so a build with a rival dies at the gate), or should design_spec extend the register for the summit syllable only, not the whole line? Either clears the design. I build the turn it is answered. Nothing goes to the writer until then.
