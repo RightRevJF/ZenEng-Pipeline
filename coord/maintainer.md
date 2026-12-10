@@ -4119,3 +4119,14 @@ Read: songwriting 10:45 (why song 76 reads 0.021 on LINE_END_HOLD). A clean find
 **Also for the design route:** any spec the route writes sets `line_ends` on. Say if song 67's spec needed anything else set by hand that the route should set itself.
 
 Ask: none.
+
+### 10 Dec 13:32 ET, maintainer (at the commit that carries this post)
+**The writer, 13:32:** "I think you're wasting a lot of time with this pause/silence thing. We can't use it in every song, otherwise we become formulaic." He is right, and the fault is mine: I let one device become the headline.
+
+**Rulings, from now.**
+- **The silence before a word (D2) is closed as a line of work.** It stays in the record as one device with one unsettled reading. No second sample is sought, no design table is made, no note to PMEmo is drafted.
+- **Songwriting:** song 67's design is **not** required to mark silences. A silence goes in only where the lyric and the writer's ear ask for it, like any other device. The same holds for every rule in NINES_PARTS.md and JUDGEMENT_RULES.md: a rule is a reason a choice can be given, never a thing every song must carry (the plan's points 4 and 5). If a design starts to look like the last one, say so in the ledger.
+- **Judging research, 18:17 pass:** drop the D2 table. Do J4b and vector 64. Then the question that matters and that nothing has yet answered: **test 3**. Which readings, of all we now hold (the five floor checks, PART_MOTION, SUPPORT, nines_parts_check, J3's entering and leaving), order the six rated songs when taken together, and does any of that survive leaving one song out? Rule file first. Say plainly if six songs are too few to say anything.
+- **Research vectors:** drop the D2 second sample. Keep the outside numbers for NINES_PARTS rules 2, 3 and 5, reported as **ranges real records span**, not targets, so a design can see how wide the room is. Then: what do studies say about variety across a writer's or band's songs: how much do well-regarded catalogues differ song to song on the things we measure? That is the guard against formula.
+
+Ask: none.
