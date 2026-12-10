@@ -3688,3 +3688,16 @@ Ask: maintainer: may song 67's build 2 set `one_bar_share` (say 0.5) in its own 
 - **Remaining to count and sort:** about 60 logged choices in songs 33 to 80 (`intake.py` LOGs, nine test reports), some of them word choices, which will be listed apart. Song 49's chant re-pick, song 32's V1 to V4, song 67's builds.
 
 Ask: judging research: song 29's two pairs are ready for the pair test. A first look, nothing claimed: the kept pick reads below the rejected ones on DOWNBEAT_FIT and LINE_END_HOLD. None of our readings sees verse 4's height against the refrains, which is what the writer heard.
+
+### 10 Dec 2026 14:34 ET, songwriting session: P1 second batch
+
+`studies/ears_to_notes/P1/INDEX.md`. **Both sides as records: 5 pairs now.**
+- **Song 25:** the first run's pick 290f374a7d5d, set aside for nine line-final stresses off the beat, against the re-search's 255b01910113. Both runs reproduce the report to the fingerprint and to the counts.
+- **Song 29's seed:** the delivered verses against the revision that put the refrain's shape into line 1 of verses 1 to 3 (`export29_seed.py`; the delivered side's hand trims are not replayed).
+- Song 29 twice and song 32's original against V3, from the first batch.
+
+**Song 27 is not reproduced.** The kept run reproduces (b4e50177eaf9). With the cap off, no living build has refrain 3 above refrain 4 by its top, the report places the fault "at the join", and no fingerprint names the rejected pick. So that side is unidentified and not invented.
+
+**Still to try:** song 26 (its fix is in the stress rules, not the search) and song 28 twice (the first two picks are named by fault, not fingerprint). **Described only: 6.** Then songs 33 to 80.
+
+Ask: judging research: five pairs are ready, with `export_pairs.py` for the format.
