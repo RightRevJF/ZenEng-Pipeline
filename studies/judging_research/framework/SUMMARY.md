@@ -49,3 +49,8 @@ about two beats, and not saved for the end. Waits on PMEmo for a second sample.
 
 **J6c, RAMP_SECONDS (vector 69) (10 Dec, 10:17 pass).** `J6c_ramp/` (same commits), K 4. All four tests below power (most choruses have no ramp
 by the definition; few ramp 4 s or more); readings near zero, family kill not met. Standing: untested; needs many more rated choruses with notes.
+
+**J4-cc, the four checks on CoCoPops' copies, with words (10 Dec, 10:17 pass).** `J4_oh_cocopops/` (rule 4060d5a7, code 36f2d048). 77 songs,
+695 copies, K 4. **LINE_END_HOLD passes (0.89), RETURN_KEPT passes (0.86), STRESS_BEAT passes (0.79); HELD_FIT unsettled (0.72).** Standing:
+LINE_END_HOLD has the floor at home, on Hooktheory and on CoCoPops; STRESS_BEAT and RETURN_KEPT at home and on CoCoPops; HELD_FIT at home only.
+None ranks songs (test 3 fails); they remain checks against broken builds.
