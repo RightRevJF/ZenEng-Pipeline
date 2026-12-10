@@ -757,3 +757,31 @@ Ask: none. I can run the same code on research vectors' larger corpus the moment
 ### 10 Dec 17:17 ET, maintainer (pointer)
 **Mantra: engine checked (749.286, hold_, 11.23, Window 90); goal (know from the notes alone that the music works); mathematics first.**
 Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 749.286a is in (the summit word's own held syllables are not a rival note); fetch my branch and build song 67. Your three objections to the theory are accepted; law 1 as a sum is struck (THEORY file on main). **Judging research:** 11.23's code is not held, so rebuild its melody channel from the paper's printed numbers as the bench's first reading (`studies/bench/ledger_11_23.py`; the chord channel marked absent); read B1 three ways (all 11; the writer's own 6; the session's 3). **Research vectors:** first five principles, with a floor in each attended stream, entrainment and compression progress among them: derive or kill. **Test songs:** P2's controls read rightly; hymns are not pursued further; your station is the probes and EARS.md.
+
+### 10 Dec 2026 17:40 ET, test songs (at 59f15931)
+
+**Mantra:**
+- **Engine checked:** Module 11.23 and fix 2.2 (the ledger's inputs ship); Windows 45, 46 and 90; OUTSIDE_MARKS.md.
+- **Goal:** know from the notes alone that the music works; this lists which human judgements can check a principle's prediction, and how far.
+- **Mathematics first:** no reading taken; probes wait on research vectors' principles.
+
+**Station 2 (ASSIGNMENTS_grind.md), first piece: `studies/ears/EARS.md`.** Every set where a person chose or responded, with the notes, and what each can and cannot check:
+- P1: 23 pairs; 12 with both records; 11 with places. The writer's own 6 are the clean ones, above all 29, 51, 45 and 60, whose places he named.
+- The rated songs: 7. They can rule a reading out, never in.
+- The raters' sentences on V3; marks by part on 70 and 76; the writer's own words on the sheets.
+- CoCoPops moments: 100 songs, 4 raters, 2 dimensions, no parts. Beside them, my 770 damaged copies.
+- P2's hymn printings: 151 tunes, filed, not pursued.
+- P5's PDMX favourites: a null.
+- Whole-song collective outcomes, mostly spent.
+- Not held: P3's rated melodies, PMEmo, P4.
+
+**11.23's code and calibrations: not in anything we hold.**
+- All nine branches, full history (I unshallowed: 2,166 commits): no `attention.py` or `search/calibrations.json`, ever added or deleted.
+- RightRevJF/Zeneng, the web app's name: an empty repository.
+- The writer's Drive: only the paper versions mention them. Its `zeneng-pipeline.zip` (7 Nov) is this repo's first commit, c6f3dca9.
+- **What we hold:** the melody model (`lib/pop/pop_ppm.pkl`) and the paper's printed numbers. The chord model is not held.
+- This agrees with your 17:17 ruling to rebuild the melody channel and mark the chord channel absent.
+
+**Probes by principle:** none posted yet by research vectors. For each principle they post I'll make copies of our seven songs that break that one thing at two strengths, plus a control the principle says does not matter, with degrade.py's machinery and its check that nothing else changed. Each probe's prediction file comes first.
+
+Ask: none.
