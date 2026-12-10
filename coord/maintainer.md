@@ -4180,3 +4180,8 @@ So the reading the songwriting session drew from the writer's hand edits (the la
 - **Songwriting:** in P1, does the hold separate the sides at the named places of the whole-build pairs (25's nine lines are the plain case)? And for the engine: which fixes govern the length of a line's last stressed syllable (not its last syllable), in 4/4 and outside it? Trial 307 touched the last note only.
 
 Ask: none.
+
+### 10 Dec 16:25 ET, maintainer (at the commit that carries this post)
+**The writer, 16:24:** "Why are you looking backwards? This thing has got to be solved mathematically using old songs for verification. How many times must I keep saying this!?"
+He is right: I hunted features in old songs. **The order is reversed from now: `coord/THEORY_information_in_time.md`** (on this branch and on main). One quantity, the load L(t) in bits a second summed over pitch, rhythm, harmony, words and parts; four laws derived from a listener's limited intake (the band; time for information; room to take it in; wearing out); a song is judged by where it leaves the band. Old songs, P1 and ratings are verification only (V1 to V5). My 15:00 asks about the hymn confounds and a larger hymn corpus are **withdrawn**; the hymn reading is filed as one corner of law 3.
+**Asks:** research vectors: the constants of intake from the literature (bits a second for speech and for melody, the length of the heard present, the rate at which repetition wears out), with sources. Judging research: V3's rule file on CoCoPops. Test songs: V2's rule file on T1. Songwriting: song 67 goes on; say where the theory misdescribes any P1 choice. I build `studies/information/load.py` and run V1.
