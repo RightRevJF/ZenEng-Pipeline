@@ -1,0 +1,54 @@
+{
+ "tunes": 168,
+ "matched": {
+  "incipit": 129,
+  "title only": 39
+ },
+ "analyses": {
+  "A. reproduction: KEY_HELD, title printings": {
+   "n": 122,
+   "rho": 0.356,
+   "p": 6e-05
+  },
+  "B. fermatas: KEY_HELD_F, title printings": {
+   "n": 122,
+   "rho": 0.294,
+   "p": 0.00103
+  },
+  "C. incipit: KEY_HELD, incipit printings": {
+   "n": 151,
+   "rho": 0.215,
+   "p": 0.00799
+  },
+  "D. style held: KEY_HELD, title printings": {
+   "n": 122,
+   "rho": 0.372,
+   "p": 2e-05
+  },
+  "E. all three: KEY_HELD_F, incipit printings, style held (DECIDES)": {
+   "n": 151,
+   "rho": 0.229,
+   "p": 0.00468
+  },
+  "E2. KEY_HELD_HIGH_F, as E": {
+   "n": 151,
+   "rho": 0.243,
+   "p": 0.0026
+  },
+  "style chorale": {
+   "n": 53,
+   "rho": 0.075,
+   "p": 0.5946
+  },
+  "style English hymn": {
+   "n": 81,
+   "rho": 0.244,
+   "p": 0.0281
+  },
+  "style American gospel": {
+   "n": 13,
+   "rho": 0.112,
+   "p": 0.7152
+  }
+ }
+}
