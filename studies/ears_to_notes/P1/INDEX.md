@@ -27,6 +27,17 @@ Each row is a choice between two near things: what was set aside, what was kept,
 |---|---|---|---|---|---|
 | 15 | 32 | V3, the automatic fourteenth reading (outside rater 5.5: "square and repetitive", "block triads") | the original of 9 November (the writer: "This is the level you need to get to") | the writer and an outside rater | both records exist (`studies/framework/gardener_original.song.json`; `studies/production/song32/fourteenth_reading.song.json`, stage1) |
 
+## Later songs, found so far (the writer's own choices between two sets of notes)
+
+| # | Song | Rejected | Kept | Chose | Reason | Kind | Status |
+|---|---|---|---|---|---|---|---|
+| 16 | 60 (`songs/p70`) | the re-pick without the chant (`lyric60.nochant.song.json`: "verses that move, a flatter chorus") | **the engine's pick 02d0629cc008** (`lyric60.song.json`), kept as drawn | the writer ("A") | the writer chose the pick that chants over the re-pick that moves (intake LOG) | (against the session's own chant rule) | **both records exist** |
+| 17 | 51 (`songs/p61`) | b121d283f86f, the judge's pick (the chorus's first lines chant: A3 six times each) | **89e71513033a**, "the one that moves" | the writer ("A") | intake LOG | a line that goes nowhere | the pick of record exists; the judge's pick to be regenerated from its run |
+| 18 | 49 (`songs/p59`) | v4 as delivered | v6 re-picked (e2b80cdc3a1c) | the session (the writer: "What's your preference. It's really your song") | intake LOG | a line that goes nowhere (the chanted verse opening) | to be read from p59's records |
+| 19 | 49 (`songs/p49`) | the pick's two chanting lines | the two lines hand-edited | the writer ("A") | intake LOG question 16 | a line that goes nowhere | to be read from p49's records |
+
+The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 64 and others) are choices among words, not notes. They are left out of P1's note pairs and listed apart when the count is finished.
+
 ## What remains (to count and sort, next batches)
 
 - **Songs 33 to 80:**
