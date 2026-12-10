@@ -25,4 +25,17 @@ Every run of five or more notes on one pitch, in both sides of every pair, is li
 2. **Something moves under it.** Under the kept chant, the chords change in about half the runs and the rhythm varies from line to line. Under song 51's, neither changes once. This is the research-vectors question (a pedal or oblique motion), seen in the notes.
 3. **Where it goes.** The kept chant hands off to the rest of the line. The set-aside chorus chant is the line, end to end. This agrees with `KINDS.md`'s RUN_GOES, read with the chords.
 
-**Not enough to rule.** There is one kept chant, in one style, chosen alongside a chorus. That makes n = 1 against 2. Song 49's v4 against v6, a chanted verse opening the session re-picked, is the next chant case. I'll rebuild it from songs/p59 in a scratch copy.
+## Added: song 49, the chanted verse opening (pair 18; both runs redone in a scratch copy and reproduced: v6's 715 pick 625a95a05b1f, the re-pick e2b80cdc3a1c, v4's eaf2dcc068b6)
+
+The chooser here was the session. The writer answered "What's your preference. It's really your song", so this pair is weaker evidence of his ear than pairs 16, 17 and 19.
+
+| | **set aside**: song 49's 715 pick (6 runs: lines 1, 2 and 6 of verses 1 and 2) | **kept**: the re-pick (1 run) |
+|---|---|---|
+| section | **the verses' opening lines**, the same chant in each verse | bridge line 1 |
+| rhythm under the pitch | **even eighths** in 4 of 6 runs; never more than three lengths | three lengths |
+| chords under it | **no change under any run (0 of 6)** | one change |
+| where it goes | holds the key word, and **ends the line on the pitch** (3 of 6) or steps down a tone to the last word | steps off |
+
+So the set-aside chants in songs 49 and 51 look alike: one rhythm, no chord change, the key word held on the chanted pitch, the line ending there. Song 49's is in the verses, not the hook, so **"where" weakens and "something moves under it" strengthens**. The kept chants, song 60's verses and song 49's one bridge run, have chords moving under them and step off into the rest of the line.
+
+**Still not enough to rule.** Kept chants: 2 (one chosen alongside a chorus, one chosen by the session). Set-aside chants: 3. The reading to test on P2 and P3 is **CHANT_MOVES:** for each run of five or more on one pitch, does the chord change under it or the rhythm vary, and does the line go on after it?

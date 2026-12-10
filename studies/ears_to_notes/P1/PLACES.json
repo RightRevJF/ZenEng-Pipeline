@@ -1133,6 +1133,540 @@
    }
   ]
  },
+ "18": {
+  "set_aside": "song49_rejected_625a95a05b1f.song.json",
+  "kept": "song49_kept_e2b80cdc3a1c.song.json",
+  "why_place": "the verse windows (each verse's first eight bars; 713's ceiling): the set-aside side chants lines 1, 2 and 6 of each verse",
+  "lines": [
+   {
+    "section": "Verse 1",
+    "line": 1,
+    "bars_set_aside": [
+     5,
+     6
+    ],
+    "bars_kept": [
+     4,
+     5
+    ],
+    "words": "there's a door in my father's house"
+   },
+   {
+    "section": "Verse 1",
+    "line": 2,
+    "bars_set_aside": [
+     7,
+     7
+    ],
+    "bars_kept": [
+     7,
+     8
+    ],
+    "words": "painted shut before i was born"
+   },
+   {
+    "section": "Verse 1",
+    "line": 3,
+    "bars_set_aside": [
+     9,
+     10
+    ],
+    "bars_kept": [
+     9,
+     10
+    ],
+    "words": "we hung our coats across the seam"
+   },
+   {
+    "section": "Verse 1",
+    "line": 4,
+    "bars_set_aside": [
+     11,
+     11
+    ],
+    "bars_kept": [
+     11,
+     11
+    ],
+    "words": "and never asked what it was for"
+   },
+   {
+    "section": "Verse 1",
+    "line": 5,
+    "bars_set_aside": [
+     13,
+     14
+    ],
+    "bars_kept": [
+     12,
+     13
+    ],
+    "words": "i grew up trusting what could touch"
+   },
+   {
+    "section": "Verse 1",
+    "line": 6,
+    "bars_set_aside": [
+     15,
+     15
+    ],
+    "bars_kept": [
+     15,
+     16
+    ],
+    "words": "the nail bread roof of tin"
+   },
+   {
+    "section": "Verse 1",
+    "line": 7,
+    "bars_set_aside": [
+     17,
+     18
+    ],
+    "bars_kept": [
+     17,
+     18
+    ],
+    "words": "and if i heard a knock at night"
+   },
+   {
+    "section": "Verse 1",
+    "line": 8,
+    "bars_set_aside": [
+     19,
+     19
+    ],
+    "bars_kept": [
+     18,
+     19
+    ],
+    "words": "i told myself it was the wind"
+   },
+   {
+    "section": "Verse 2",
+    "line": 1,
+    "bars_set_aside": [
+     37,
+     38
+    ],
+    "bars_kept": [
+     36,
+     37
+    ],
+    "words": "three strangers working far apart"
+   },
+   {
+    "section": "Verse 2",
+    "line": 2,
+    "bars_set_aside": [
+     39,
+     39
+    ],
+    "bars_kept": [
+     39,
+     39
+    ],
+    "words": "who never knew each other's names"
+   },
+   {
+    "section": "Verse 2",
+    "line": 3,
+    "bars_set_aside": [
+     41,
+     42
+    ],
+    "bars_kept": [
+     41,
+     42
+    ],
+    "words": "one counted beats inside a heart"
+   },
+   {
+    "section": "Verse 2",
+    "line": 4,
+    "bars_set_aside": [
+     43,
+     43
+    ],
+    "bars_kept": [
+     43,
+     43
+    ],
+    "words": "another chased the oldest flame"
+   },
+   {
+    "section": "Verse 2",
+    "line": 5,
+    "bars_set_aside": [
+     44,
+     45
+    ],
+    "bars_kept": [
+     44,
+     45
+    ],
+    "words": "the third heard something like a hum"
+   },
+   {
+    "section": "Verse 2",
+    "line": 6,
+    "bars_set_aside": [
+     47,
+     47
+    ],
+    "bars_kept": [
+     47,
+     48
+    ],
+    "words": "where nothing ought to make a sound"
+   },
+   {
+    "section": "Verse 2",
+    "line": 7,
+    "bars_set_aside": [
+     48,
+     49
+    ],
+    "bars_kept": [
+     49,
+     49
+    ],
+    "words": "and all of them found every one"
+   },
+   {
+    "section": "Verse 2",
+    "line": 8,
+    "bars_set_aside": [
+     51,
+     51
+    ],
+    "bars_kept": [
+     50,
+     51
+    ],
+    "words": "the same small circle coming round"
+   }
+  ]
+ },
+ "18b": {
+  "set_aside": "song49v4_rejected_eaf2dcc068b6.song.json",
+  "kept": "song49v4_kept_e2b80cdc3a1c.song.json",
+  "why_place": "the chorus (option A's words: 'the chorus lift is worth the chanted verse opening'); different engines, so the whole song differs",
+  "lines": [
+   {
+    "section": "Chorus 1",
+    "line": 1,
+    "bars_set_aside": [
+     21,
+     21
+    ],
+    "bars_kept": [
+     21,
+     21
+    ],
+    "words": "but the world is asking"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 2,
+    "bars_set_aside": [
+     23,
+     23
+    ],
+    "bars_kept": [
+     23,
+     24
+    ],
+    "words": "in the hum beneath small"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 3,
+    "bars_set_aside": [
+     25,
+     26
+    ],
+    "bars_kept": [
+     25,
+     26
+    ],
+    "words": "in the stutter of my heart"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 4,
+    "bars_set_aside": [
+     27,
+     27
+    ],
+    "bars_kept": [
+     27,
+     27
+    ],
+    "words": "in the first light of it all"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 5,
+    "bars_set_aside": [
+     29,
+     30
+    ],
+    "bars_kept": [
+     28,
+     30
+    ],
+    "words": "it's the knock behind wall"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 6,
+    "bars_set_aside": [
+     31,
+     31
+    ],
+    "bars_kept": [
+     31,
+     32
+    ],
+    "words": "i was taught to call the wind"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 7,
+    "bars_set_aside": [
+     33,
+     33
+    ],
+    "bars_kept": [
+     33,
+     33
+    ],
+    "words": "the world is asking"
+   },
+   {
+    "section": "Chorus 1",
+    "line": 8,
+    "bars_set_aside": [
+     35,
+     36
+    ],
+    "bars_kept": [
+     35,
+     36
+    ],
+    "words": "will i let the question in"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 1,
+    "bars_set_aside": [
+     53,
+     53
+    ],
+    "bars_kept": [
+     53,
+     53
+    ],
+    "words": "but the world is asking"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 2,
+    "bars_set_aside": [
+     55,
+     55
+    ],
+    "bars_kept": [
+     55,
+     56
+    ],
+    "words": "in the hum beneath small"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 3,
+    "bars_set_aside": [
+     57,
+     58
+    ],
+    "bars_kept": [
+     57,
+     58
+    ],
+    "words": "in the stutter of my heart"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 4,
+    "bars_set_aside": [
+     59,
+     59
+    ],
+    "bars_kept": [
+     59,
+     59
+    ],
+    "words": "in the first light of it all"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 5,
+    "bars_set_aside": [
+     61,
+     62
+    ],
+    "bars_kept": [
+     60,
+     62
+    ],
+    "words": "it's the knock behind wall"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 6,
+    "bars_set_aside": [
+     63,
+     63
+    ],
+    "bars_kept": [
+     63,
+     64
+    ],
+    "words": "i was taught to call the wind"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 7,
+    "bars_set_aside": [
+     65,
+     65
+    ],
+    "bars_kept": [
+     65,
+     65
+    ],
+    "words": "the world is asking"
+   },
+   {
+    "section": "Chorus 2",
+    "line": 8,
+    "bars_set_aside": [
+     67,
+     68
+    ],
+    "bars_kept": [
+     67,
+     68
+    ],
+    "words": "will i let the question in"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 1,
+    "bars_set_aside": [
+     81,
+     81
+    ],
+    "bars_kept": [
+     81,
+     81
+    ],
+    "words": "and the world is asking"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 2,
+    "bars_set_aside": [
+     83,
+     83
+    ],
+    "bars_kept": [
+     83,
+     84
+    ],
+    "words": "in the hum beneath small"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 3,
+    "bars_set_aside": [
+     85,
+     86
+    ],
+    "bars_kept": [
+     85,
+     86
+    ],
+    "words": "in the stutter of my heart"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 4,
+    "bars_set_aside": [
+     87,
+     87
+    ],
+    "bars_kept": [
+     87,
+     87
+    ],
+    "words": "in the first light of it all"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 5,
+    "bars_set_aside": [
+     89,
+     90
+    ],
+    "bars_kept": [
+     88,
+     90
+    ],
+    "words": "it's the knock behind wall"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 6,
+    "bars_set_aside": [
+     91,
+     91
+    ],
+    "bars_kept": [
+     91,
+     92
+    ],
+    "words": "and i won't call it the wind"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 7,
+    "bars_set_aside": [
+     93,
+     93
+    ],
+    "bars_kept": [
+     93,
+     93
+    ],
+    "words": "here i am"
+   },
+   {
+    "section": "Last Chorus",
+    "line": 8,
+    "bars_set_aside": [
+     95,
+     96
+    ],
+    "bars_kept": [
+     95,
+     96
+    ],
+    "words": "speak i'm listening"
+   }
+  ]
+ },
  "19": {
   "set_aside": "song45_rejected_10c3fce99da2.song.json",
   "kept": "song45_kept_10c3fce99da2_edited.song.json",

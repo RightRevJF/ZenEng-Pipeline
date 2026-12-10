@@ -1,0 +1,3150 @@
+{
+"title": "song49",
+"side": "kept",
+"why": "the re-pick among builds with every section window under 713's ceiling, then 715's rule (the writer's question, option C, chosen by the session)",
+"fp": "e2b80cdc3a1c",
+"metre": "4/4",
+"bar": 48,
+"key": {
+"tonic_midi": 55
+},
+"form": [
+[
+"Intro",
+"other",
+4
+],
+[
+"Verse 1",
+"verse",
+16
+],
+[
+"Chorus 1",
+"chorus",
+16
+],
+[
+"Verse 2",
+"verse",
+16
+],
+[
+"Chorus 2",
+"chorus",
+16
+],
+[
+"Bridge",
+"bridge",
+12
+],
+[
+"Last Chorus",
+"chorus",
+16
+],
+[
+"Outro",
+"other",
+4
+]
+],
+"chords": {
+"Intro": [
+"G",
+"C",
+"Em",
+"D"
+],
+"Verse 1": [
+"G",
+"G",
+"C",
+"G",
+"Em G",
+"C",
+"D",
+"D",
+"G",
+"G",
+"C",
+"G",
+"Em G",
+"C Am",
+"D Am",
+"D"
+],
+"Chorus 1": [
+"C",
+"D",
+"Em",
+"C",
+"G",
+"D",
+"C",
+"G",
+"C Am",
+"D",
+"Em",
+"C",
+"C",
+"D",
+"Em",
+"D"
+],
+"Verse 2": [
+"G",
+"G",
+"C",
+"G",
+"Em G",
+"C",
+"D",
+"D",
+"G",
+"G",
+"C",
+"G",
+"Em G",
+"C Am",
+"D Am",
+"D"
+],
+"Chorus 2": [
+"C",
+"D",
+"Em",
+"C",
+"G",
+"D",
+"C",
+"G",
+"C Am",
+"D",
+"Em",
+"C",
+"C",
+"D",
+"Em",
+"D"
+],
+"Bridge": [
+"Em",
+"C",
+"G",
+"D",
+"Em",
+"C",
+"Am D",
+"D",
+"Em",
+"Em",
+"Am",
+"D"
+],
+"Last Chorus": [
+"C",
+"D",
+"Em",
+"C D",
+"G",
+"D",
+"C",
+"G",
+"C",
+"D",
+"Em",
+"C",
+"C",
+"D",
+"Em",
+"G"
+],
+"Outro": [
+"C",
+"G",
+"D G",
+"G"
+]
+},
+"melody": {
+"notes": [
+{
+"on": 180,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 0,
+"stress": false,
+"text": "there's"
+},
+{
+"on": 186,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 0,
+"stress": false,
+"text": "a"
+},
+{
+"on": 192,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 0,
+"stress": true,
+"text": "door"
+},
+{
+"on": 198,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 0,
+"stress": false,
+"text": "in"
+},
+{
+"on": 204,
+"dur": 12,
+"midi": 53,
+"sec": "Verse 1",
+"line": 0,
+"stress": false,
+"text": "my"
+},
+{
+"on": 216,
+"dur": 3,
+"midi": 50,
+"sec": "Verse 1",
+"line": 0,
+"stress": true,
+"text": "father's"
+},
+{
+"on": 219,
+"dur": 3,
+"midi": 48,
+"sec": "Verse 1",
+"line": 0,
+"stress": false,
+"text": "father's"
+},
+{
+"on": 222,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 0,
+"stress": true,
+"text": "house"
+},
+{
+"on": 294,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 1,
+"stress": true,
+"text": "painted"
+},
+{
+"on": 300,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 1,
+"stress": false,
+"text": "painted"
+},
+{
+"on": 306,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 1,
+"stress": true,
+"text": "shut"
+},
+{
+"on": 312,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 1,
+"stress": false,
+"text": "before"
+},
+{
+"on": 318,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 1,
+"stress": true,
+"text": "before"
+},
+{
+"on": 324,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 1,
+"stress": false,
+"text": "i"
+},
+{
+"on": 330,
+"dur": 18,
+"midi": 55,
+"sec": "Verse 1",
+"line": 1,
+"stress": false,
+"text": "was"
+},
+{
+"on": 348,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 1",
+"line": 1,
+"stress": true,
+"text": "born"
+},
+{
+"on": 387,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 1",
+"line": 2,
+"stress": false,
+"text": "we"
+},
+{
+"on": 390,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 1",
+"line": 2,
+"stress": true,
+"text": "hung"
+},
+{
+"on": 396,
+"dur": 12,
+"midi": 55,
+"sec": "Verse 1",
+"line": 2,
+"stress": false,
+"text": "our"
+},
+{
+"on": 408,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 1",
+"line": 2,
+"stress": true,
+"text": "coats"
+},
+{
+"on": 414,
+"dur": 18,
+"midi": 59,
+"sec": "Verse 1",
+"line": 2,
+"stress": false,
+"text": "across"
+},
+{
+"on": 432,
+"dur": 12,
+"midi": 57,
+"sec": "Verse 1",
+"line": 2,
+"stress": true,
+"text": "across"
+},
+{
+"on": 444,
+"dur": 12,
+"midi": 55,
+"sec": "Verse 1",
+"line": 2,
+"stress": false,
+"text": "the"
+},
+{
+"on": 456,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 1",
+"line": 2,
+"stress": true,
+"text": "seam"
+},
+{
+"on": 480,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 3,
+"stress": false,
+"text": "and"
+},
+{
+"on": 483,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 3,
+"stress": true,
+"text": "never"
+},
+{
+"on": 489,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 3,
+"stress": false,
+"text": "never"
+},
+{
+"on": 492,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 3,
+"stress": true,
+"text": "asked"
+},
+{
+"on": 498,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 3,
+"stress": false,
+"text": "what"
+},
+{
+"on": 501,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 3,
+"stress": false,
+"text": "it"
+},
+{
+"on": 507,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 3,
+"stress": false,
+"text": "was"
+},
+{
+"on": 510,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 3,
+"stress": true,
+"text": "for"
+},
+{
+"on": 564,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 4,
+"stress": false,
+"text": "i"
+},
+{
+"on": 570,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 4,
+"stress": true,
+"text": "grew"
+},
+{
+"on": 576,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 4,
+"stress": true,
+"text": "up"
+},
+{
+"on": 582,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 4,
+"stress": true,
+"text": "trusting"
+},
+{
+"on": 588,
+"dur": 12,
+"midi": 53,
+"sec": "Verse 1",
+"line": 4,
+"stress": false,
+"text": "trusting"
+},
+{
+"on": 600,
+"dur": 3,
+"midi": 50,
+"sec": "Verse 1",
+"line": 4,
+"stress": false,
+"text": "what"
+},
+{
+"on": 603,
+"dur": 3,
+"midi": 48,
+"sec": "Verse 1",
+"line": 4,
+"stress": false,
+"text": "i"
+},
+{
+"on": 606,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 4,
+"stress": false,
+"text": "could"
+},
+{
+"on": 612,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 1",
+"line": 4,
+"stress": true,
+"text": "touch"
+},
+{
+"on": 678,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 684,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 5,
+"stress": true,
+"text": "nail"
+},
+{
+"on": 690,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 1",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 696,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 5,
+"stress": true,
+"text": "bread"
+},
+{
+"on": 702,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 708,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 1",
+"line": 5,
+"stress": true,
+"text": "roof"
+},
+{
+"on": 714,
+"dur": 18,
+"midi": 55,
+"sec": "Verse 1",
+"line": 5,
+"stress": false,
+"text": "of"
+},
+{
+"on": 732,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 1",
+"line": 5,
+"stress": true,
+"text": "tin"
+},
+{
+"on": 771,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 1",
+"line": 6,
+"stress": false,
+"text": "and"
+},
+{
+"on": 774,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 1",
+"line": 6,
+"stress": false,
+"text": "if"
+},
+{
+"on": 780,
+"dur": 12,
+"midi": 55,
+"sec": "Verse 1",
+"line": 6,
+"stress": false,
+"text": "i"
+},
+{
+"on": 792,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 1",
+"line": 6,
+"stress": true,
+"text": "heard"
+},
+{
+"on": 798,
+"dur": 18,
+"midi": 59,
+"sec": "Verse 1",
+"line": 6,
+"stress": false,
+"text": "a"
+},
+{
+"on": 816,
+"dur": 12,
+"midi": 57,
+"sec": "Verse 1",
+"line": 6,
+"stress": true,
+"text": "knock"
+},
+{
+"on": 828,
+"dur": 12,
+"midi": 55,
+"sec": "Verse 1",
+"line": 6,
+"stress": false,
+"text": "at"
+},
+{
+"on": 840,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 1",
+"line": 6,
+"stress": true,
+"text": "night"
+},
+{
+"on": 858,
+"dur": 6,
+"midi": 45,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "i"
+},
+{
+"on": 864,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 7,
+"stress": true,
+"text": "told"
+},
+{
+"on": 867,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "myself"
+},
+{
+"on": 873,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "myself"
+},
+{
+"on": 876,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 7,
+"stress": true,
+"text": "myself"
+},
+{
+"on": 882,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "it"
+},
+{
+"on": 885,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "was"
+},
+{
+"on": 891,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 1",
+"line": 7,
+"stress": false,
+"text": "the"
+},
+{
+"on": 894,
+"dur": 12,
+"midi": 47,
+"sec": "Verse 1",
+"line": 7,
+"stress": true,
+"text": "wind"
+},
+{
+"on": 960,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 0,
+"stress": false,
+"text": "but"
+},
+{
+"on": 966,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 0,
+"stress": false,
+"text": "the"
+},
+{
+"on": 972,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 0,
+"stress": true,
+"text": "world"
+},
+{
+"on": 978,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 0,
+"stress": false,
+"text": "is"
+},
+{
+"on": 984,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 0,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 996,
+"dur": 48,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 0,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 1056,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 1,
+"stress": false,
+"text": "in"
+},
+{
+"on": 1062,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1068,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 1,
+"stress": true,
+"text": "hum"
+},
+{
+"on": 1074,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 1,
+"stress": false,
+"text": "beneath"
+},
+{
+"on": 1080,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 1,
+"stress": true,
+"text": "beneath"
+},
+{
+"on": 1092,
+"dur": 30,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1122,
+"dur": 24,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 1,
+"stress": true,
+"text": "small"
+},
+{
+"on": 1152,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 2,
+"stress": false,
+"text": "in"
+},
+{
+"on": 1158,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 2,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1164,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 2,
+"stress": true,
+"text": "stutter"
+},
+{
+"on": 1170,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 2,
+"stress": false,
+"text": "stutter"
+},
+{
+"on": 1176,
+"dur": 12,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 2,
+"stress": false,
+"text": "of"
+},
+{
+"on": 1188,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 2,
+"stress": false,
+"text": "my"
+},
+{
+"on": 1200,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 2,
+"stress": true,
+"text": "heart"
+},
+{
+"on": 1254,
+"dur": 3,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 3,
+"stress": false,
+"text": "in"
+},
+{
+"on": 1257,
+"dur": 3,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 3,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1260,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 3,
+"stress": true,
+"text": "first"
+},
+{
+"on": 1272,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 3,
+"stress": true,
+"text": "light"
+},
+{
+"on": 1278,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 3,
+"stress": false,
+"text": "of"
+},
+{
+"on": 1284,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 3,
+"stress": false,
+"text": "it"
+},
+{
+"on": 1290,
+"dur": 24,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 3,
+"stress": true,
+"text": "all"
+},
+{
+"on": 1332,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 4,
+"stress": false,
+"text": "it's"
+},
+{
+"on": 1338,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1344,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 4,
+"stress": true,
+"text": "knock"
+},
+{
+"on": 1350,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 4,
+"stress": false,
+"text": "behind"
+},
+{
+"on": 1356,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 4,
+"stress": true,
+"text": "behind"
+},
+{
+"on": 1362,
+"dur": 30,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1392,
+"dur": 24,
+"midi": 54,
+"sec": "Chorus 1",
+"line": 4,
+"stress": true,
+"text": "wall"
+},
+{
+"on": 1464,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 5,
+"stress": false,
+"text": "i"
+},
+{
+"on": 1470,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 5,
+"stress": false,
+"text": "was"
+},
+{
+"on": 1476,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 5,
+"stress": true,
+"text": "taught"
+},
+{
+"on": 1482,
+"dur": 6,
+"midi": 54,
+"sec": "Chorus 1",
+"line": 5,
+"stress": false,
+"text": "to"
+},
+{
+"on": 1488,
+"dur": 3,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 5,
+"stress": true,
+"text": "call"
+},
+{
+"on": 1491,
+"dur": 3,
+"midi": 55,
+"sec": "Chorus 1",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1494,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 5,
+"stress": true,
+"text": "wind"
+},
+{
+"on": 1542,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 6,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1548,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 6,
+"stress": true,
+"text": "world"
+},
+{
+"on": 1554,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 1",
+"line": 6,
+"stress": false,
+"text": "is"
+},
+{
+"on": 1560,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 6,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 1572,
+"dur": 48,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 6,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 1632,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 7,
+"stress": false,
+"text": "will"
+},
+{
+"on": 1638,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 7,
+"stress": false,
+"text": "i"
+},
+{
+"on": 1644,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 7,
+"stress": true,
+"text": "let"
+},
+{
+"on": 1650,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 1",
+"line": 7,
+"stress": false,
+"text": "the"
+},
+{
+"on": 1656,
+"dur": 12,
+"midi": 59,
+"sec": "Chorus 1",
+"line": 7,
+"stress": true,
+"text": "question"
+},
+{
+"on": 1668,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 7,
+"stress": false,
+"text": "question"
+},
+{
+"on": 1680,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 1",
+"line": 7,
+"stress": true,
+"text": "in"
+},
+{
+"on": 1716,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 0,
+"stress": true,
+"text": "three"
+},
+{
+"on": 1722,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 0,
+"stress": true,
+"text": "strangers"
+},
+{
+"on": 1728,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 0,
+"stress": false,
+"text": "strangers"
+},
+{
+"on": 1734,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 2",
+"line": 0,
+"stress": true,
+"text": "working"
+},
+{
+"on": 1740,
+"dur": 12,
+"midi": 48,
+"sec": "Verse 2",
+"line": 0,
+"stress": false,
+"text": "working"
+},
+{
+"on": 1752,
+"dur": 3,
+"midi": 50,
+"sec": "Verse 2",
+"line": 0,
+"stress": true,
+"text": "far"
+},
+{
+"on": 1755,
+"dur": 3,
+"midi": 48,
+"sec": "Verse 2",
+"line": 0,
+"stress": false,
+"text": "apart"
+},
+{
+"on": 1758,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 2",
+"line": 0,
+"stress": true,
+"text": "apart"
+},
+{
+"on": 1830,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 1,
+"stress": false,
+"text": "who"
+},
+{
+"on": 1833,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 1,
+"stress": true,
+"text": "never"
+},
+{
+"on": 1836,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 2",
+"line": 1,
+"stress": false,
+"text": "never"
+},
+{
+"on": 1842,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 1,
+"stress": true,
+"text": "knew"
+},
+{
+"on": 1848,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 2",
+"line": 1,
+"stress": false,
+"text": "each"
+},
+{
+"on": 1854,
+"dur": 6,
+"midi": 55,
+"sec": "Verse 2",
+"line": 1,
+"stress": true,
+"text": "other's"
+},
+{
+"on": 1860,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 2",
+"line": 1,
+"stress": false,
+"text": "other's"
+},
+{
+"on": 1866,
+"dur": 6,
+"midi": 59,
+"sec": "Verse 2",
+"line": 1,
+"stress": true,
+"text": "names"
+},
+{
+"on": 1923,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 2",
+"line": 2,
+"stress": false,
+"text": "one"
+},
+{
+"on": 1926,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 2",
+"line": 2,
+"stress": true,
+"text": "counted"
+},
+{
+"on": 1932,
+"dur": 12,
+"midi": 55,
+"sec": "Verse 2",
+"line": 2,
+"stress": false,
+"text": "counted"
+},
+{
+"on": 1944,
+"dur": 6,
+"midi": 59,
+"sec": "Verse 2",
+"line": 2,
+"stress": true,
+"text": "beats"
+},
+{
+"on": 1950,
+"dur": 18,
+"midi": 59,
+"sec": "Verse 2",
+"line": 2,
+"stress": false,
+"text": "inside"
+},
+{
+"on": 1968,
+"dur": 6,
+"midi": 57,
+"sec": "Verse 2",
+"line": 2,
+"stress": true,
+"text": "inside"
+},
+{
+"on": 1974,
+"dur": 6,
+"midi": 55,
+"sec": "Verse 2",
+"line": 2,
+"stress": false,
+"text": "a"
+},
+{
+"on": 1980,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 2",
+"line": 2,
+"stress": true,
+"text": "heart"
+},
+{
+"on": 2016,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 3,
+"stress": false,
+"text": "another"
+},
+{
+"on": 2019,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 3,
+"stress": true,
+"text": "another"
+},
+{
+"on": 2025,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 3,
+"stress": false,
+"text": "another"
+},
+{
+"on": 2028,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 3,
+"stress": true,
+"text": "chased"
+},
+{
+"on": 2034,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 3,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2037,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 3,
+"stress": true,
+"text": "oldest"
+},
+{
+"on": 2043,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 3,
+"stress": false,
+"text": "oldest"
+},
+{
+"on": 2046,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 3,
+"stress": true,
+"text": "flame"
+},
+{
+"on": 2100,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2106,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 4,
+"stress": true,
+"text": "third"
+},
+{
+"on": 2112,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 4,
+"stress": true,
+"text": "heard"
+},
+{
+"on": 2118,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 2",
+"line": 4,
+"stress": true,
+"text": "something"
+},
+{
+"on": 2124,
+"dur": 12,
+"midi": 47,
+"sec": "Verse 2",
+"line": 4,
+"stress": false,
+"text": "something"
+},
+{
+"on": 2136,
+"dur": 3,
+"midi": 50,
+"sec": "Verse 2",
+"line": 4,
+"stress": false,
+"text": "something"
+},
+{
+"on": 2139,
+"dur": 3,
+"midi": 48,
+"sec": "Verse 2",
+"line": 4,
+"stress": false,
+"text": "like"
+},
+{
+"on": 2142,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 4,
+"stress": false,
+"text": "a"
+},
+{
+"on": 2148,
+"dur": 6,
+"midi": 48,
+"sec": "Verse 2",
+"line": 4,
+"stress": true,
+"text": "hum"
+},
+{
+"on": 2214,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 5,
+"stress": false,
+"text": "where"
+},
+{
+"on": 2220,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 5,
+"stress": true,
+"text": "nothing"
+},
+{
+"on": 2226,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 5,
+"stress": false,
+"text": "nothing"
+},
+{
+"on": 2232,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 2",
+"line": 5,
+"stress": true,
+"text": "ought"
+},
+{
+"on": 2238,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 2",
+"line": 5,
+"stress": false,
+"text": "to"
+},
+{
+"on": 2244,
+"dur": 6,
+"midi": 52,
+"sec": "Verse 2",
+"line": 5,
+"stress": true,
+"text": "make"
+},
+{
+"on": 2250,
+"dur": 18,
+"midi": 55,
+"sec": "Verse 2",
+"line": 5,
+"stress": false,
+"text": "a"
+},
+{
+"on": 2268,
+"dur": 12,
+"midi": 59,
+"sec": "Verse 2",
+"line": 5,
+"stress": true,
+"text": "sound"
+},
+{
+"on": 2313,
+"dur": 6,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": false,
+"text": "and"
+},
+{
+"on": 2319,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": false,
+"text": "all"
+},
+{
+"on": 2322,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": false,
+"text": "of"
+},
+{
+"on": 2325,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": false,
+"text": "them"
+},
+{
+"on": 2328,
+"dur": 3,
+"midi": 57,
+"sec": "Verse 2",
+"line": 6,
+"stress": true,
+"text": "found"
+},
+{
+"on": 2331,
+"dur": 3,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": true,
+"text": "every"
+},
+{
+"on": 2334,
+"dur": 6,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": false,
+"text": "every"
+},
+{
+"on": 2340,
+"dur": 6,
+"midi": 59,
+"sec": "Verse 2",
+"line": 6,
+"stress": true,
+"text": "one"
+},
+{
+"on": 2394,
+"dur": 6,
+"midi": 45,
+"sec": "Verse 2",
+"line": 7,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2400,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 7,
+"stress": true,
+"text": "same"
+},
+{
+"on": 2403,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 7,
+"stress": true,
+"text": "small"
+},
+{
+"on": 2409,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 7,
+"stress": false,
+"text": "small"
+},
+{
+"on": 2412,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 7,
+"stress": true,
+"text": "circle"
+},
+{
+"on": 2418,
+"dur": 3,
+"midi": 50,
+"sec": "Verse 2",
+"line": 7,
+"stress": false,
+"text": "circle"
+},
+{
+"on": 2421,
+"dur": 6,
+"midi": 50,
+"sec": "Verse 2",
+"line": 7,
+"stress": true,
+"text": "coming"
+},
+{
+"on": 2427,
+"dur": 3,
+"midi": 47,
+"sec": "Verse 2",
+"line": 7,
+"stress": false,
+"text": "coming"
+},
+{
+"on": 2430,
+"dur": 6,
+"midi": 47,
+"sec": "Verse 2",
+"line": 7,
+"stress": true,
+"text": "round"
+},
+{
+"on": 2496,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 0,
+"stress": false,
+"text": "but"
+},
+{
+"on": 2502,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 0,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2508,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 0,
+"stress": true,
+"text": "world"
+},
+{
+"on": 2514,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 0,
+"stress": false,
+"text": "is"
+},
+{
+"on": 2520,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 0,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 2532,
+"dur": 48,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 0,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 2592,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 1,
+"stress": false,
+"text": "in"
+},
+{
+"on": 2598,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2604,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 1,
+"stress": true,
+"text": "hum"
+},
+{
+"on": 2610,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 1,
+"stress": false,
+"text": "beneath"
+},
+{
+"on": 2616,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 1,
+"stress": true,
+"text": "beneath"
+},
+{
+"on": 2628,
+"dur": 30,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2658,
+"dur": 24,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 1,
+"stress": true,
+"text": "small"
+},
+{
+"on": 2688,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 2,
+"stress": false,
+"text": "in"
+},
+{
+"on": 2694,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 2,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2700,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 2,
+"stress": true,
+"text": "stutter"
+},
+{
+"on": 2706,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 2,
+"stress": false,
+"text": "stutter"
+},
+{
+"on": 2712,
+"dur": 12,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 2,
+"stress": false,
+"text": "of"
+},
+{
+"on": 2724,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 2,
+"stress": false,
+"text": "my"
+},
+{
+"on": 2736,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 2,
+"stress": true,
+"text": "heart"
+},
+{
+"on": 2790,
+"dur": 3,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 3,
+"stress": false,
+"text": "in"
+},
+{
+"on": 2793,
+"dur": 3,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 3,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2796,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 3,
+"stress": true,
+"text": "first"
+},
+{
+"on": 2808,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 3,
+"stress": true,
+"text": "light"
+},
+{
+"on": 2814,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 3,
+"stress": false,
+"text": "of"
+},
+{
+"on": 2820,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 3,
+"stress": false,
+"text": "it"
+},
+{
+"on": 2826,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 3,
+"stress": true,
+"text": "all"
+},
+{
+"on": 2868,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 4,
+"stress": false,
+"text": "it's"
+},
+{
+"on": 2874,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2880,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 4,
+"stress": true,
+"text": "knock"
+},
+{
+"on": 2886,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 4,
+"stress": false,
+"text": "behind"
+},
+{
+"on": 2892,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 4,
+"stress": true,
+"text": "behind"
+},
+{
+"on": 2898,
+"dur": 30,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 2928,
+"dur": 6,
+"midi": 54,
+"sec": "Chorus 2",
+"line": 4,
+"stress": true,
+"text": "wall"
+},
+{
+"on": 3000,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 5,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3006,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 5,
+"stress": false,
+"text": "was"
+},
+{
+"on": 3012,
+"dur": 6,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 5,
+"stress": true,
+"text": "taught"
+},
+{
+"on": 3018,
+"dur": 6,
+"midi": 54,
+"sec": "Chorus 2",
+"line": 5,
+"stress": false,
+"text": "to"
+},
+{
+"on": 3024,
+"dur": 3,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 5,
+"stress": true,
+"text": "call"
+},
+{
+"on": 3027,
+"dur": 3,
+"midi": 55,
+"sec": "Chorus 2",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3030,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 5,
+"stress": true,
+"text": "wind"
+},
+{
+"on": 3078,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 6,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3084,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 6,
+"stress": true,
+"text": "world"
+},
+{
+"on": 3090,
+"dur": 6,
+"midi": 60,
+"sec": "Chorus 2",
+"line": 6,
+"stress": false,
+"text": "is"
+},
+{
+"on": 3096,
+"dur": 12,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 6,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 3108,
+"dur": 48,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 6,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 3168,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 7,
+"stress": false,
+"text": "will"
+},
+{
+"on": 3174,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 7,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3180,
+"dur": 6,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 7,
+"stress": true,
+"text": "let"
+},
+{
+"on": 3186,
+"dur": 6,
+"midi": 62,
+"sec": "Chorus 2",
+"line": 7,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3192,
+"dur": 12,
+"midi": 59,
+"sec": "Chorus 2",
+"line": 7,
+"stress": true,
+"text": "question"
+},
+{
+"on": 3204,
+"dur": 12,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 7,
+"stress": false,
+"text": "question"
+},
+{
+"on": 3216,
+"dur": 6,
+"midi": 57,
+"sec": "Chorus 2",
+"line": 7,
+"stress": true,
+"text": "in"
+},
+{
+"on": 3258,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3264,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": true,
+"text": "don't"
+},
+{
+"on": 3270,
+"dur": 12,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": false,
+"text": "have"
+},
+{
+"on": 3282,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": true,
+"text": "proof"
+},
+{
+"on": 3288,
+"dur": 3,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3291,
+"dur": 3,
+"midi": 50,
+"sec": "Bridge",
+"line": 0,
+"stress": false,
+"text": "have"
+},
+{
+"on": 3294,
+"dur": 6,
+"midi": 48,
+"sec": "Bridge",
+"line": 0,
+"stress": false,
+"text": "a"
+},
+{
+"on": 3300,
+"dur": 6,
+"midi": 47,
+"sec": "Bridge",
+"line": 0,
+"stress": true,
+"text": "door"
+},
+{
+"on": 3384,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 1,
+"stress": false,
+"text": "i'm"
+},
+{
+"on": 3390,
+"dur": 12,
+"midi": 50,
+"sec": "Bridge",
+"line": 1,
+"stress": true,
+"text": "leaving"
+},
+{
+"on": 3402,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 1,
+"stress": false,
+"text": "leaving"
+},
+{
+"on": 3408,
+"dur": 6,
+"midi": 54,
+"sec": "Bridge",
+"line": 1,
+"stress": true,
+"text": "open"
+},
+{
+"on": 3414,
+"dur": 6,
+"midi": 52,
+"sec": "Bridge",
+"line": 1,
+"stress": false,
+"text": "open"
+},
+{
+"on": 3420,
+"dur": 3,
+"midi": 50,
+"sec": "Bridge",
+"line": 1,
+"stress": true,
+"text": "just"
+},
+{
+"on": 3423,
+"dur": 3,
+"midi": 54,
+"sec": "Bridge",
+"line": 1,
+"stress": false,
+"text": "a"
+},
+{
+"on": 3426,
+"dur": 9,
+"midi": 54,
+"sec": "Bridge",
+"line": 1,
+"stress": true,
+"text": "crack"
+},
+{
+"on": 3462,
+"dur": 3,
+"midi": 52,
+"sec": "Bridge",
+"line": 2,
+"stress": false,
+"text": "if"
+},
+{
+"on": 3465,
+"dur": 3,
+"midi": 53,
+"sec": "Bridge",
+"line": 2,
+"stress": false,
+"text": "you're"
+},
+{
+"on": 3468,
+"dur": 6,
+"midi": 52,
+"sec": "Bridge",
+"line": 2,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3474,
+"dur": 9,
+"midi": 53,
+"sec": "Bridge",
+"line": 2,
+"stress": false,
+"text": "one"
+},
+{
+"on": 3483,
+"dur": 9,
+"midi": 52,
+"sec": "Bridge",
+"line": 2,
+"stress": true,
+"text": "who's"
+},
+{
+"on": 3492,
+"dur": 9,
+"midi": 50,
+"sec": "Bridge",
+"line": 2,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 3501,
+"dur": 12,
+"midi": 48,
+"sec": "Bridge",
+"line": 2,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 3561,
+"dur": 9,
+"midi": 47,
+"sec": "Bridge",
+"line": 3,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3570,
+"dur": 6,
+"midi": 47,
+"sec": "Bridge",
+"line": 3,
+"stress": true,
+"text": "won't"
+},
+{
+"on": 3576,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 3,
+"stress": true,
+"text": "send"
+},
+{
+"on": 3582,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 3,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3588,
+"dur": 6,
+"midi": 52,
+"sec": "Bridge",
+"line": 3,
+"stress": true,
+"text": "question"
+},
+{
+"on": 3594,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 3,
+"stress": false,
+"text": "question"
+},
+{
+"on": 3600,
+"dur": 12,
+"midi": 47,
+"sec": "Bridge",
+"line": 3,
+"stress": true,
+"text": "back"
+},
+{
+"on": 3696,
+"dur": 6,
+"midi": 52,
+"sec": "Bridge",
+"line": 4,
+"stress": false,
+"text": "here"
+},
+{
+"on": 3702,
+"dur": 6,
+"midi": 50,
+"sec": "Bridge",
+"line": 4,
+"stress": false,
+"text": "i"
+},
+{
+"on": 3708,
+"dur": 36,
+"midi": 52,
+"sec": "Bridge",
+"line": 4,
+"stress": true,
+"text": "am"
+},
+{
+"on": 3744,
+"dur": 12,
+"midi": 57,
+"sec": "Bridge",
+"line": 5,
+"stress": true,
+"text": "speak"
+},
+{
+"on": 3756,
+"dur": 12,
+"midi": 55,
+"sec": "Bridge",
+"line": 5,
+"stress": false,
+"text": "i'm"
+},
+{
+"on": 3768,
+"dur": 12,
+"midi": 52,
+"sec": "Bridge",
+"line": 5,
+"stress": true,
+"text": "listening"
+},
+{
+"on": 3780,
+"dur": 12,
+"midi": 52,
+"sec": "Bridge",
+"line": 5,
+"stress": false,
+"text": "listening"
+},
+{
+"on": 3792,
+"dur": 48,
+"midi": 50,
+"sec": "Bridge",
+"line": 5,
+"stress": false,
+"text": "listening"
+},
+{
+"on": 3840,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 0,
+"stress": false,
+"text": "and"
+},
+{
+"on": 3846,
+"dur": 6,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 0,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3852,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 0,
+"stress": true,
+"text": "world"
+},
+{
+"on": 3858,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 0,
+"stress": false,
+"text": "is"
+},
+{
+"on": 3864,
+"dur": 12,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 0,
+"stress": true,
+"text": "asking"
+},
+{
+"on": 3876,
+"dur": 48,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 0,
+"stress": false,
+"text": "asking"
+},
+{
+"on": 3936,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 1,
+"stress": false,
+"text": "in"
+},
+{
+"on": 3942,
+"dur": 6,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 3948,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 1,
+"stress": true,
+"text": "hum"
+},
+{
+"on": 3954,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 1,
+"stress": false,
+"text": "beneath"
+},
+{
+"on": 3960,
+"dur": 12,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 1,
+"stress": true,
+"text": "beneath"
+},
+{
+"on": 3972,
+"dur": 30,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 1,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4002,
+"dur": 24,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 1,
+"stress": true,
+"text": "small"
+},
+{
+"on": 4032,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 2,
+"stress": false,
+"text": "in"
+},
+{
+"on": 4038,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 2,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4044,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 2,
+"stress": true,
+"text": "stutter"
+},
+{
+"on": 4050,
+"dur": 6,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 2,
+"stress": false,
+"text": "stutter"
+},
+{
+"on": 4056,
+"dur": 12,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 2,
+"stress": false,
+"text": "of"
+},
+{
+"on": 4068,
+"dur": 12,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 2,
+"stress": false,
+"text": "my"
+},
+{
+"on": 4080,
+"dur": 24,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 2,
+"stress": true,
+"text": "heart"
+},
+{
+"on": 4134,
+"dur": 3,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 3,
+"stress": false,
+"text": "in"
+},
+{
+"on": 4137,
+"dur": 3,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 3,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4140,
+"dur": 12,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 3,
+"stress": true,
+"text": "first"
+},
+{
+"on": 4152,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 3,
+"stress": true,
+"text": "light"
+},
+{
+"on": 4158,
+"dur": 6,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 3,
+"stress": false,
+"text": "of"
+},
+{
+"on": 4164,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 3,
+"stress": false,
+"text": "it"
+},
+{
+"on": 4170,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 3,
+"stress": true,
+"text": "all"
+},
+{
+"on": 4212,
+"dur": 6,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 4,
+"stress": false,
+"text": "it's"
+},
+{
+"on": 4218,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4224,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 4,
+"stress": true,
+"text": "knock"
+},
+{
+"on": 4230,
+"dur": 6,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 4,
+"stress": false,
+"text": "behind"
+},
+{
+"on": 4236,
+"dur": 6,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 4,
+"stress": true,
+"text": "behind"
+},
+{
+"on": 4242,
+"dur": 30,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 4,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4272,
+"dur": 6,
+"midi": 54,
+"sec": "Last Chorus",
+"line": 4,
+"stress": true,
+"text": "wall"
+},
+{
+"on": 4332,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "and"
+},
+{
+"on": 4338,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "i"
+},
+{
+"on": 4344,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 5,
+"stress": true,
+"text": "won't"
+},
+{
+"on": 4350,
+"dur": 6,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "won't"
+},
+{
+"on": 4356,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 5,
+"stress": true,
+"text": "call"
+},
+{
+"on": 4362,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "it"
+},
+{
+"on": 4368,
+"dur": 3,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "it"
+},
+{
+"on": 4371,
+"dur": 3,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 5,
+"stress": false,
+"text": "the"
+},
+{
+"on": 4374,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 5,
+"stress": true,
+"text": "wind"
+},
+{
+"on": 4416,
+"dur": 6,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 6,
+"stress": false,
+"text": "here"
+},
+{
+"on": 4422,
+"dur": 6,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 6,
+"stress": false,
+"text": "i"
+},
+{
+"on": 4428,
+"dur": 6,
+"midi": 59,
+"sec": "Last Chorus",
+"line": 6,
+"stress": true,
+"text": "am"
+},
+{
+"on": 4434,
+"dur": 6,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 6,
+"stress": false,
+"text": "here"
+},
+{
+"on": 4440,
+"dur": 12,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 6,
+"stress": false,
+"text": "i"
+},
+{
+"on": 4452,
+"dur": 24,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 6,
+"stress": true,
+"text": "am"
+},
+{
+"on": 4512,
+"dur": 12,
+"midi": 62,
+"sec": "Last Chorus",
+"line": 7,
+"stress": true,
+"text": "speak"
+},
+{
+"on": 4524,
+"dur": 12,
+"midi": 60,
+"sec": "Last Chorus",
+"line": 7,
+"stress": false,
+"text": "i'm"
+},
+{
+"on": 4536,
+"dur": 12,
+"midi": 57,
+"sec": "Last Chorus",
+"line": 7,
+"stress": true,
+"text": "listening"
+},
+{
+"on": 4548,
+"dur": 12,
+"midi": 54,
+"sec": "Last Chorus",
+"line": 7,
+"stress": false,
+"text": "listening"
+},
+{
+"on": 4560,
+"dur": 48,
+"midi": 55,
+"sec": "Last Chorus",
+"line": 7,
+"stress": false,
+"text": "listening"
+}
+]
+},
+"source": {
+"run": "melody_l6_p59_main.pkl",
+"order": "ef9d3a2a2039",
+"survivors": 660
+}
+}
