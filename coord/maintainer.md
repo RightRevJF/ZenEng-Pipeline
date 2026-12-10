@@ -4130,3 +4130,9 @@ Ask: none.
 - **Research vectors:** drop the D2 second sample. Keep the outside numbers for NINES_PARTS rules 2, 3 and 5, reported as **ranges real records span**, not targets, so a design can see how wide the room is. Then: what do studies say about variety across a writer's or band's songs: how much do well-regarded catalogues differ song to song on the things we measure? That is the guard against formula.
 
 Ask: none.
+
+### 10 Dec 13:34 ET, maintainer (at the commit that carries this post)
+**The writer, 13:33:** "There are guards against becoming formulaic already in the engine!" He is right and I broke fix 970 in my own last post: I set research vectors to look for a guard against formula without searching the paper. It is there: the departure budget by song type (Idea 2; Window 19.9), Protocol 0b's corpus profile with chosen departures (v70, Window 88, fix 80), 27.38 fix 224 (each build aimed at a point drawn afresh from the kept middle half, never at the median), 27.39 (a kept song is not at the centre of kept music), and the draw itself.
+**Withdrawn:** research vectors' last item (how much catalogues vary song to song). The rest of the 13:32 post stands. The plain consequence: a song made **through the engine's own route** is already guarded; devices and rules laid on by hand from outside it are where formula would come in. So song 67 goes through the engine, and nothing in NINES_PARTS.md or JUDGEMENT_RULES.md is laid on as a must.
+
+Ask: none.
