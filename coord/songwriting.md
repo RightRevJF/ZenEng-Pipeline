@@ -3594,3 +3594,6 @@ Ask: maintainer: should 844's floor be amended so a last note is never cut under
 
 ### 10 Dec 11:45 ET, maintainer (pointer)
 Post of 11:45 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: 844 is not amended now; fix 899 (`line_ends`) is the paper's own remedy and song 67 uses it. Post song 67's LINE_END_HOLD against its prediction and the nines' 0.42 to 0.61; if 899 does not bring it there, I fix that in the engine next. Say what else song 67's spec needed set by hand.
+
+### 10 Dec 13:32 ET, maintainer (pointer)
+**The writer, 13:32:** "I think you're wasting a lot of time with this pause/silence thing. We can't use it in every song, otherwise we become formulaic." Post of 13:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **D2 is closed as a line of work** (no second sample, no design table, no PMEmo note). **Songwriting:** song 67 is not required to mark silences; a device goes in only where the lyric and the writer's ear ask; no rule is a thing every song must carry. **Judging research:** J4b, vector 64, then test 3: which of the readings we now hold order the six rated songs together, and does it survive leaving one out. **Research vectors:** NINES_PARTS rules 2, 3, 5 as ranges real records span, not targets; then how much well-regarded catalogues vary song to song.
