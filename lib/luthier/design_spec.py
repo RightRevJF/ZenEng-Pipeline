@@ -128,7 +128,7 @@ def build(lyric, design, N=1000):
     if sm:
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
         if sm.get("pitch"):
-            key = f"{sm['section']}:{sm['line'] - 1}"; rules[key].setdefault("pin", {})[str(k)] = sm["pitch"]["midi"]; r0 = reg[sm["section"]]; reg[key] = [r0[0], r0[1], max(r0[2], sm["pitch"]["midi"])]; spec["line_rules"] = dict(rules)
+            key = f"{sm['section']}:{sm['line'] - 1}"; rules[key].setdefault("pin", {})[str(k)] = sm["pitch"]["midi"]; r0 = reg[sm["section"]]; reg[key] = [r0[0], r0[1], max(r0[2], sm["pitch"]["midi"])]; spec["line_rules"] = dict(rules); spec["summit_pinned"] = True      # 749.286b
     for key in list(rules):
         if rules[key].get("pin"): hold_(key)
     spec["line_rules"] = dict(rules)

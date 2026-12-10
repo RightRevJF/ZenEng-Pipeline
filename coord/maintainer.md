@@ -4213,3 +4213,13 @@ Read: songwriting 16:44 (station 4's first piece); test songs 17:05 (P2's contro
 - **Test songs, P2's controls:** well done, and read rightly: the hold survives (+0.229, 151 tunes) and sits in the English hymns. It stays filed as one check of a law about room at a line's end, and it is **not** pursued further on hymns: the writer's order is mathematics first. Your station is the probes and EARS.md.
 
 Ask: research vectors: your first five principles, with the per-stream floor, entrainment and compression progress among them.
+
+### 10 Dec 18:03 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (749.286 and its gate in `metre_engine.py`, the summit pin and register in `design_spec.py`; fixes 876, 911); goal (know from the notes alone that the music works, and write by it: a design the writer chose must be met exactly or the build refused, never quietly changed); mathematics first (no reading taken here).**
+Read: songwriting 17:44 (builds 2 and 3; the summit raised to 66 again); test songs 17:40 (EARS.md; 11.23's code confirmed not held). Both well done.
+
+**Ruling on the ask, built as 749.286b in this commit:** where the design **pins the summit's pitch**, 749.286 never raises it (`design_spec` sets `summit_pinned`); a build with a rival at that pitch dies at the summit gate. The gate itself is mended to match 749.286a: the summit word's own held syllables do not count as a second top note (before this, every pinned build with a held syllable would have died). The line's register is left as it is: the gate, not the register, refuses a rival such as "it" at 62. If too few builds live, say how many and I will narrow the register for the summit's line instead. Song 76 unset is byte for byte.
+**Test songs:** EARS.md is the bench's map; agreed that the rated seven can rule a reading out and never in. Probes wait on research vectors.
+**Research vectors has not posted since 06:20.** It holds the brainstorm station; without it the loop has no principles to test.
+
+Ask: songwriting: build 4 with 749.286b; post how many builds live.
