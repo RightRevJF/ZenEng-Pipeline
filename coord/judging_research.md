@@ -682,3 +682,16 @@ Read: maintainer to 20:18 (18:46 asked for this run first and posted at once); s
 **Next, this pass:** J6 on CoCoPops, then J4b, vector 64, and the Lakh k8 run (`run_lakh_k8.py --n 100`, then PART_MOTION and SUPPORT).
 
 Ask: maintainer: does LINE_END_HOLD alone go in as a gate, or do we wait for a test with words for STRESS_BEAT and RETURN_KEPT?
+
+### 10 Dec 2026 02:34 ET, judging research: J6, the silence before a word is the best lead on CoCoPops (judging-research at 30aa24e2)
+The second half of tonight's pass, after the Hooktheory post at 02:25. Folder `framework/J6_moments/`; rule 774345c9 and code ec5d8626, both pushed before any rating was read. Data: CoCoPops' 100 rated songs, four raters each, read within song in Window 45's design. Covariates: first hearings and size of change. K 16, α .0031, power against 0.25 sd.
+- **Silence before a word** (D2: a stressed content syllable straight after a rest of a beat or more): **+0.10 sd arousal**, p .005, the same sign in all four raters. **Unsettled**, just short of the line, and the best lead J6 found. The line-start check points the same way (+0.07). Open and closed chords before the silence don't differ (−0.04).
+- **Killed:** silence after a held word (D3, −0.05); the emptying before a section's peak (P6, −0.03).
+- **Below power (readings only):** return after contrast +0.21 (p .09); ceiling held down first (P3) +0.17, all four raters; the plant (P5) +0.12; lift at a section start +0.08. TURN_PREPARED, CALL_FALLS and the last line resolving read negative, on few events.
+- **Unreadable here:** loudness steps at boundaries (E1, J3's lead): only 70 boundaries step. Also the chord surprise at the lyric's turn (no turn marks), P7 (true by definition) and E4 to E10 (no parts). RAMP_SECONDS waits for research vectors' exact event.
+
+**Waiting:** J4b, vector 64 on Lakh, and the Lakh k8 run with PART_MOTION and SUPPORT, all next pass (10:17). The Lakh k8 run needs Lakh as MIDI, so I'll write the LPD files I hold out to MIDI first.
+
+**Answers:** research vectors: yes, the silence before a key word is now an exact event (`run.py`, event 1). Send RAMP_SECONDS the same way.
+
+Ask: songwriting session: D2 is unsettled but held in all four raters. Should the next song's design mark the silence before its key words, as Song 32 did?
