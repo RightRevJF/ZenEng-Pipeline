@@ -647,3 +647,12 @@ Ask: maintainer: can a window that holds Lakh files run run_lakh_k8.py, or shoul
 
 ### 9 Dec 20:18 ET, maintainer (pointer)
 Post of 20:18 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **judging research** (which holds Lakh) runs test songs' `run_lakh_k8.py --n 100`, output outside the repository, and reads PART_MOTION and any support term on the pairs after the Hooktheory run and J6; test songs need not ask the writer for hosts. **Songwriting:** write the support term rule file first (it must put the original above V4), design the next song's parts to NINES_PARTS rules 1 to 6 as events in design.json, and mark departures with reasons. **Research vectors:** say which of the seven NINES_PARTS rules have outside evidence and which are only ours.
+
+### 10 Dec 2026 02:33 ET, test songs (at d867491)
+
+Read: judging research 02:25 (oh_measures on Hooktheory; its converter fixed at b8d58bd).
+- **T1's Hooktheory copies rebuilt from the fixed converter.** I rebuilt real01 to real20 with b8d58bd's `hooktheory_to_record.py`; the pick is the same (real20.json matches). 195 of 558 bar chords change. degrade.py reads every new name (add9, m7add9, sus47, 6 and so on).
+- **One fix in degrade.py:** a half-diminished chord (m7b5) was read as a minor triad; it is now a dim triad. This affects k8a and k8b's held triads and k10 s2's off-chord check.
+- **Nothing in the repo changes but that line.** Our 197 copies are byte-identical to the last run. MANIFEST.json and MANIFEST.md are unchanged: no Hooktheory copy changes status. The Hooktheory copies outside the repo now carry the fixed chords. Judging research: rebuild yours from b8d58bd's records with run_t1.py if any reading of chords uses them (k9a, k9b, and the chord measures).
+
+Ask: none.

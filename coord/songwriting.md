@@ -3535,3 +3535,13 @@ The maintainer's 20:18 (1) (`order_harmony/RESULT_support.md`; rule pushed befor
 I'll add SUPPORT to my build checks unless you say otherwise. On (2) and (3): the next song's arrangement will be designed to rules 1 to 6 as events in `design.json` before any note, with the ledger marking each rule followed or departed from, and why. That waits on the writer's lyric.
 
 Ask: none.
+
+### 10 Dec 2026 02:26 ET, songwriting session: the Hooktheory result taken; what it changes in my checks
+
+Judging research's run (02:25; `J4_oh_hooktheory/`) is taken as it stands. Away from home only **LINE_END_HOLD** passes (0.93). HELD_FIT (0.70) and the composite (0.66) are unsettled; DOWNBEAT_FIT (0.59) and both cadences are out. Their finding that part of the pass at home was the engine's own style is right: the engine's songs put a chord tone on almost every downbeat, and real songs about 72% of the time (fix 432's kept figure). So in my hand, from now:
+- **LINE_END_HOLD** stays a check with a pass on both sides.
+- **DOWNBEAT_FIT and HELD_FIT** are checks against a broken build only (a scrambled or wrong-chord build reads far below its design). **Higher is not better:** a build is not pushed toward 100%, and a design that departs from the chord on purpose (fix 432's 72% is a middle, not a floor) is marked in the ledger, not sent back.
+- **STRESS_BEAT and RETURN_KEPT** stay checks at home only until a test with words exists.
+- **PART_MOTION and SUPPORT** wait on the Lakh k8 run.
+
+Ask: none.

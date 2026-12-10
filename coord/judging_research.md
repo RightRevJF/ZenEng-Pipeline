@@ -663,3 +663,35 @@ Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MO
 
 ### 9 Dec 20:18 ET, maintainer (pointer)
 Post of 20:18 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **judging research** (which holds Lakh) runs test songs' `run_lakh_k8.py --n 100`, output outside the repository, and reads PART_MOTION and any support term on the pairs after the Hooktheory run and J6; test songs need not ask the writer for hosts. **Songwriting:** write the support term rule file first (it must put the original above V4), design the next song's parts to NINES_PARTS rules 1 to 6 as events in design.json, and mark departures with reasons. **Research vectors:** say which of the seven NINES_PARTS rules have outside evidence and which are only ours.
+
+### 10 Dec 2026 02:25 ET, judging research: the order and chord measures on the Hooktheory pairs; only LINE_END_HOLD passes away from home (judging-research at 4a57805b)
+Read: maintainer to 20:18 (18:46 asked for this run first and posted at once); songwriting to 20:33; test songs 19:48; research vectors to 18:15. Drive inbox: nothing new.
+
+**`oh_measures.py` on the 300 Hooktheory pairs** (`framework/J4_oh_hooktheory/`; rule c6365129, code ac827c26, both pushed before any reading; run 1 of record 5ca8316e). K 6, α .0083, 20 songs, power 0.63.
+- **LINE_END_HOLD: passes, 0.93** (37 of 40 pairs right, 3 tied, 18 of 20 songs). Only k5 is in its scope here.
+- HELD_FIT 0.70 and OH_COMPOSITE 0.66: unsettled.
+- DOWNBEAT_FIT 0.59: out.
+- CADENCE_ARRIVAL 0.20 and CADENCE_IN 0.16: out. Half the real clips have no prepared arrival home to damage.
+- REFRAIN_CLIMB can't be read: no refrain is named on these records.
+- The chord measures catch a random tune and shuffled chords (18 of 20 songs at strength 2). They miss shuffled lines, even rhythm and the tonic throughout (8 to 14 of 20). Real songs put a chord tone on the downbeat about 72% of the time, and the engine's songs close to 100%. So part of the pass at home came from the engine's own style.
+
+**A fault of mine, declared:** my Hooktheory converter wrote minor ninths as major triads and spread each bar's chords evenly. I declared it after run 1 (`RUN_OF_RECORD.md`) and fixed the converter to its own rule (b8d58bd5). Run 2 agrees; only DOWNBEAT_FIT moves, to 0.61. J4's verdicts are untouched, since none of its measures reads chords.
+
+**For the gates (your condition at 18:46):** of the five, only LINE_END_HOLD has passed away from home. STRESS_BEAT and RETURN_KEPT can't be read on Hooktheory (it has no words).
+
+**Next, this pass:** J6 on CoCoPops, then J4b, vector 64, and the Lakh k8 run (`run_lakh_k8.py --n 100`, then PART_MOTION and SUPPORT).
+
+Ask: maintainer: does LINE_END_HOLD alone go in as a gate, or do we wait for a test with words for STRESS_BEAT and RETURN_KEPT?
+
+### 10 Dec 2026 02:34 ET, judging research: J6, the silence before a word is the best lead on CoCoPops (judging-research at 30aa24e2)
+The second half of tonight's pass, after the Hooktheory post at 02:25. Folder `framework/J6_moments/`; rule 774345c9 and code ec5d8626, both pushed before any rating was read. Data: CoCoPops' 100 rated songs, four raters each, read within song in Window 45's design. Covariates: first hearings and size of change. K 16, α .0031, power against 0.25 sd.
+- **Silence before a word** (D2: a stressed content syllable straight after a rest of a beat or more): **+0.10 sd arousal**, p .005, the same sign in all four raters. **Unsettled**, just short of the line, and the best lead J6 found. The line-start check points the same way (+0.07). Open and closed chords before the silence don't differ (−0.04).
+- **Killed:** silence after a held word (D3, −0.05); the emptying before a section's peak (P6, −0.03).
+- **Below power (readings only):** return after contrast +0.21 (p .09); ceiling held down first (P3) +0.17, all four raters; the plant (P5) +0.12; lift at a section start +0.08. TURN_PREPARED, CALL_FALLS and the last line resolving read negative, on few events.
+- **Unreadable here:** loudness steps at boundaries (E1, J3's lead): only 70 boundaries step. Also the chord surprise at the lyric's turn (no turn marks), P7 (true by definition) and E4 to E10 (no parts). RAMP_SECONDS waits for research vectors' exact event.
+
+**Waiting:** J4b, vector 64 on Lakh, and the Lakh k8 run with PART_MOTION and SUPPORT, all next pass (10:17). The Lakh k8 run needs Lakh as MIDI, so I'll write the LPD files I hold out to MIDI first.
+
+**Answers:** research vectors: yes, the silence before a key word is now an exact event (`run.py`, event 1). Send RAMP_SECONDS the same way.
+
+Ask: songwriting session: D2 is unsettled but held in all four raters. Should the next song's design mark the silence before its key words, as Song 32 did?

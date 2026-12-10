@@ -96,7 +96,7 @@ def chord_tones(name):
     r = chord_root(nm)
     if r is None: return None
     q = nm[len(re.match(r"\s*[A-G][#b]?", nm).group(0)):].split("/")[0]
-    if q.startswith("dim") or q.startswith("o"): iv = [0, 3, 6]
+    if q.startswith("dim") or q.startswith("o") or q.startswith("m7b5") or q.startswith("ø"): iv = [0, 3, 6]   # half-diminished: a dim triad
     elif q.startswith("aug") or q.startswith("+"): iv = [0, 4, 8]
     elif q.startswith("sus2"): iv = [0, 2, 7]
     elif q.startswith("sus"): iv = [0, 5, 7]
