@@ -19,10 +19,20 @@ def _j(x):
     return json.loads(x) if isinstance(x, str) else x
 
 
+FULL = {(4, 3): "", (3, 4): "m", (3, 3): "dim", (4, 4): "aug", (5, 2): "sus4", (2, 5): "sus2",
+        (4, 3, 3): "7", (4, 3, 4): "maj7", (3, 4, 3): "m7", (3, 3, 4): "m7b5", (3, 3, 3): "dim7", (5, 2, 3): "sus47",
+        (3, 4, 3, 4): "m7add9", (4, 3, 3, 4): "7add9", (4, 3, 4, 3): "maj7add9", (4, 3, 3, 4, 3): "7add9", (3, 3, 3, 4, 3): "dim7add9",
+        (4, 3, 7): "add9", (3, 4, 7): "madd9", (4, 3, 14): "6"}
+TRIAD = {(4, 3): "", (3, 4): "m", (3, 3): "dim", (4, 4): "aug", (5, 2): "sus4", (2, 5): "sus2"}
+
+
 def chord_name(h):
+    """the chord's root and its full Hooktheory quality, in names oh_measures.parse_chord and degrade.chord_tones both read right
+    (fixed 10 Dec 2026, RUN_OF_RECORD.md in J4_oh_hooktheory: the first version wrote every unlisted set, minor ninths among them, as a
+    major triad). A set not listed falls back to its triad (first two intervals), never to a wrong third."""
     root = NAMES[h["root_pitch_class"] % 12]; iv = tuple(h["root_position_intervals"])
-    q = {(4, 3): "", (3, 4): "m", (3, 3): "dim", (4, 4): "aug", (4, 3, 3): "7", (4, 3, 4): "maj7", (3, 4, 3): "m7", (2, 5): "sus2", (5, 2): "sus4"}.get(iv, "")
-    return root + q
+    if iv in FULL: return root + FULL[iv]
+    return root + TRIAD.get(iv[:2], "")
 
 
 def pick(d):
@@ -53,10 +63,15 @@ def record(d, p):
             if last_end is not None and n["onset"] - last_end >= 1: line += 1
             notes.append(dict(on=int(round((t0 + n["onset"]) * 12)), dur=int(round((n["offset"] - n["onset"]) * 12)), midi=60 + 12 * n["octave"] + n["pitch_class"],
                               sec=sec, line=line)); last_end = n["offset"]
-        per_bar = []
-        for b in range(bars):
-            hs = [h for h in _j(a["harmony"]) if h["onset"] < 4 * (b + 1) and h["offset"] > 4 * b]
-            per_bar.append(" ".join(chord_name(h) for h in hs) or "N.C.")
+        per_bar = []; H = _j(a["harmony"])
+        for b in range(bars):                                    # the chord sounding at each of the bar's four beats (fixed 10 Dec 2026)
+            bt = []
+            for q in range(4):
+                hs = [h for h in H if h["onset"] <= 4 * b + q < h["offset"]]
+                bt.append(chord_name(hs[0]) if hs else "N.C.")
+            if len(set(bt)) == 1: per_bar.append(bt[0])
+            elif bt[0] == bt[1] and bt[2] == bt[3]: per_bar.append(f"{bt[0]} {bt[2]}")
+            else: per_bar.append(" ".join(bt))
         chords[sec] = per_bar; form.append([sec, "section", bars]); t0 += bars * 4
     return dict(title=f"{p['artist']} / {p['song']}", source="Hooktheory (CC BY-NC-SA 3.0) via Sheet Sage", clips=p["clips"], metre="4/4", bar=48, beats=[0, 12, 24, 36],
                 form=form, chords=chords, keys=keys, key=dict(tonic_midi=60 + keys[0]["tonic_pc"]), melody=dict(notes=notes), parts={})
