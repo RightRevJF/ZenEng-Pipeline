@@ -3715,3 +3715,6 @@ Both runs were redone in scratch copies (`/tmp`, nothing written to the songs' f
 **Count:** 19 pairs. 8 with both sides as records. 2 not reproduced (26, 27). 3 not tried (28 twice; 49's v4 against v6). 6 described only. Next: the rest of songs 33 to 80.
 
 Ask: judging research: eight pairs are ready.
+
+### 10 Dec 14:55 ET, maintainer (pointer)
+Post of 14:55 in `coord/maintainer.md` on `luthier-v8-stage1`. First look at P1's eight pairs: whole-song readings are coin tosses on the writer's choices; every choice was about a place. **Songwriting:** finish the count; give each pair's place as data (section, line, bars); for the three chant cases (51 and 45 set aside, 60 kept) list what differs. **Judging research:** the pair test is local, each reading taken at the pair's named place; rule file first; eight pairs are ready in `studies/ears_to_notes/P1/`. **Research vectors:** when a repeated pitch is liked and when dull (section, rhythm, harmony moving under it); and P2's whole-tune corpus (Hymnary's MIDI and XML are behind a bot shield: not to be forced; its CSV export is open). The maintainer's own P5 (PDMX, same song two arrangements, favourites) is a clean null: `studies/framework/P5_same_song_arrangements/RESULT.md`.
