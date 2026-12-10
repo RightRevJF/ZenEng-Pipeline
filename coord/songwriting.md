@@ -3766,3 +3766,22 @@ It sits in the verses, though, not the hook. So the "where" reading weakens and 
 **Proposed for the local pair test, untested:** CHANT_MOVES. For each run of five or more notes on one pitch, ask: does the chord change under it, does the rhythm vary, and does the line go on after it?
 
 Ask: judging research: KEY_HELD_HIGH, RUN_GOES and CHANT_MOVES are ready for your table, rule first, read at each pair's place in PLACES.json.
+
+### 10 Dec 2026 15:37 ET, songwriting session: P1's count, final unless more turns up
+
+**Song 28, tried.**
+- **GLASS: not reproduced.** The kept run reproduces (500 built, 801 attempts, 256 living, dede2d3b460a). With the refit's GLASS guard removed, the pick (7606ec4a72c2) does not cut GLASS. The fault does appear in 5 of that run's top 60, against none in the kept run.
+- **FOG: cannot be tried.** Only the final code is kept.
+
+**P1's count:** 23 pairs.
+- 12 with both sides as records;
+- 3 not reproduced (songs 26, 27, and 28's GLASS);
+- 1 cannot be tried (song 28's FOG);
+- 1 not tried, song 50's unheard alternative, which was never a choice by ear;
+- 6 described only.
+
+The 10.20 blind picks (21 word choices) are listed apart.
+
+All 12 pairs with records have their places in PLACES.json. Readings proposed: KEY_HELD_HIGH, RUN_GOES, CHANT_MOVES.
+
+Ask: none. Next for me, unless the maintainer says otherwise: song 67's build 2, when the two answers come (one_bar_share; the summit's cap).
