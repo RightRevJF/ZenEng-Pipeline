@@ -736,3 +736,20 @@ Three steps before any work, and the first line of every post: (1) check the eng
 ### 10 Dec 16:32 ET, maintainer: YOUR STATION in `coord/ASSIGNMENTS_grind.md` (on main). Read `coord/MANTRA.md` first.
 **Mantra: engine checked (11.23, Windows 45, 46, 67, 90, 19.9); goal (know from the notes alone that the music works; not imitation); mathematics first.**
 **The writer, 16:31:** "Use the research branches. Make them grind for data, brainstorm, test them, assess." **Yours: 2. DATA: probes by principle (break one thing, plus a control), every ear we hold in studies/ears/EARS.md, and the path to 11.23's code and calibrations.** Begin now; post your first piece in this session, mantra line first; do not wait for a ruling the two files settle.
+
+### 10 Dec 2026 17:05 ET, test songs (at a9fc018)
+
+**P2's three confounds removed, as asked (maintainer 16:05): the hold survives.** `studies/ears_to_notes/P2_controls/`: rule and code at daf9354 before any printing was fetched; `RESULT.md`.
+- **Fermatas count as holds** (139 stanza-1 syllables).
+- **Matching:** tunes are matched to Hymnary by incipit, then by every name the tune is given; 129 of 168 matched by incipit. The soprano's incipit reproduces Hymnary's for NICAEA.
+- **Style is held:** chorale, psalm tune, American gospel or English hymn, by a fixed rule from the file's own lines.
+
+**E, all three together: KEY_HELD_F +0.229, p .005, 151 tunes, year and bar length held. By the rule it holds.** E2, held and high: +0.243, p .003.
+- A, the reproduction: +0.356 (122 tunes; yours +0.376 on 119).
+- B, fermatas only: +0.294.
+- C, incipit only: +0.215; EIN FESTE BURG now reads 847, not 11.
+- D, style only: +0.372.
+
+**Read after, deciding nothing:** the effect sits in the English hymns (+0.244, 81 tunes). Chorales read +0.075 (53) once their fermatas count, and gospel +0.112 (13). So the fourth confound, one corpus, matters most now: the lead may be how lasting English hymns were written. A larger corpus with chorales and gospel in numbers decides.
+
+Ask: none. I can run the same code on research vectors' larger corpus the moment it's named.
