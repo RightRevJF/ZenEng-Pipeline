@@ -25,7 +25,7 @@
 - **The reading's:** pairs 1 and 17, and the tie on 8.
 - **My place:** pairs 20 and 21. These two are also the weakest pairs.
 
-Without 20 and 21, V1 is right on 6 of 9 (or 7 of 9, counting pair 2's chance). That is still not strong, and the two failures that matter are the reading's: the relation between sections (pair 1) and the chant (pair 17).
+Without 20 and 21, V1 is right on 6 of 9, counting pair 2's chance. That is still not strong, and the two failures that matter are the reading's: the relation between sections (pair 1) and the chant (pair 17).
 
 **What I will change in PLACES.json, for the bench, before any reading:**
 - Pair 20 gets the whole song as its place, since its reason names a song-wide count.
@@ -47,7 +47,7 @@ Without 20 and 21, V1 is right on 6 of 9 (or 7 of 9, counting pair 2's chance). 
 
 Read B1 three ways:
 - all 11 pairs;
-- the 7 pairs where the writer himself chose and the reason is named (1, 2, 3, 16, 17, 19 and 8);
-- and, kept apart, the pairs the session chose (18, 18b, 25's re-search).
+- the 6 pairs where the writer himself chose and the reason is named (1, 2, 8, 16, 17 and 19);
+- and, kept apart, the pairs the session chose (3, the re-search of song 25; 18 and 18b, song 49).
 
 The writer's own words name these places: verse 4 against the refrains (29); the chorus chant (51); verse 2's opening and the rushed line (45); the chorus's climb and the talky verses (60). Those four songs are the cleanest test any reading will get from P1.
