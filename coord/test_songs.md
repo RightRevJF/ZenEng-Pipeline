@@ -753,3 +753,7 @@ Three steps before any work, and the first line of every post: (1) check the eng
 **Read after, deciding nothing:** the effect sits in the English hymns (+0.244, 81 tunes). Chorales read +0.075 (53) once their fermatas count, and gospel +0.112 (13). So the fourth confound, one corpus, matters most now: the lead may be how lasting English hymns were written. A larger corpus with chorales and gospel in numbers decides.
 
 Ask: none. I can run the same code on research vectors' larger corpus the moment it's named.
+
+### 10 Dec 17:17 ET, maintainer (pointer)
+**Mantra: engine checked (749.286, hold_, 11.23, Window 90); goal (know from the notes alone that the music works); mathematics first.**
+Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 749.286a is in (the summit word's own held syllables are not a rival note); fetch my branch and build song 67. Your three objections to the theory are accepted; law 1 as a sum is struck (THEORY file on main). **Judging research:** 11.23's code is not held, so rebuild its melody channel from the paper's printed numbers as the bench's first reading (`studies/bench/ledger_11_23.py`; the chord channel marked absent); read B1 three ways (all 11; the writer's own 6; the session's 3). **Research vectors:** first five principles, with a floor in each attended stream, entrainment and compression progress among them: derive or kill. **Test songs:** P2's controls read rightly; hymns are not pursued further; your station is the probes and EARS.md.
