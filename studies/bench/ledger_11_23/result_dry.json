@@ -1,0 +1,258 @@
+{
+ "reading": "ledger_11_23",
+ "dry": true,
+ "pin": "b8ccd9aa",
+ "K": 4,
+ "alpha": 0.0125,
+ "calibration": {
+  "songs": 100,
+  "bars": 7105,
+  "recomputed": {
+   "te_p10": 1.856,
+   "te_p90": 2.547,
+   "ic_p75": 10.946,
+   "ic_p90": 18.928,
+   "wasted": 0.515,
+   "ceiling": 13.409
+  },
+  "printed": {
+   "te_p10": 1.549,
+   "te_p90": 2.067,
+   "ic_p75": 7.248,
+   "ic_p90": 9.005,
+   "wasted": 0.543,
+   "ceiling": 6.913
+  },
+  "shares_past_printed": {
+   "te_below_p10": 0.015,
+   "te_above_p90": 0.754,
+   "ic_at_p75": 0.374,
+   "ic_at_p90": 0.311,
+   "wasted_precision": 0.853,
+   "ceiling_rs": 0.169
+  },
+  "paper_shares": {
+   "te_below_p10": 0.1,
+   "te_above_p90": 0.1,
+   "ic_at_p75": 0.25,
+   "ic_at_p90": 0.1,
+   "wasted_precision": 0.25,
+   "ceiling_rs": 0.1
+  }
+ },
+ "B1": {
+  "1": {
+   "set_aside": {
+    "n_read": 35,
+    "n_place": 35
+   },
+   "kept": {
+    "n_read": 35,
+    "n_place": 35
+   }
+  },
+  "2": {
+   "set_aside": {
+    "n_read": 35,
+    "n_place": 35
+   },
+   "kept": {
+    "n_read": 35,
+    "n_place": 35
+   }
+  },
+  "3": {
+   "set_aside": {
+    "n_read": 19,
+    "n_place": 19
+   },
+   "kept": {
+    "n_read": 21,
+    "n_place": 21
+   }
+  },
+  "8": {
+   "set_aside": {
+    "n_read": 8,
+    "n_place": 9
+   },
+   "kept": {
+    "n_read": 8,
+    "n_place": 9
+   }
+  },
+  "16": {
+   "set_aside": {
+    "n_read": 59,
+    "n_place": 60
+   },
+   "kept": {
+    "n_read": 57,
+    "n_place": 58
+   }
+  },
+  "17": {
+   "set_aside": {
+    "n_read": 16,
+    "n_place": 16
+   },
+   "kept": {
+    "n_read": 12,
+    "n_place": 12
+   }
+  },
+  "18": {
+   "set_aside": {
+    "n_read": 23,
+    "n_place": 24
+   },
+   "kept": {
+    "n_read": 26,
+    "n_place": 27
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "n_read": 33,
+    "n_place": 33
+   },
+   "kept": {
+    "n_read": 42,
+    "n_place": 42
+   }
+  },
+  "19": {
+   "set_aside": {
+    "n_read": 5,
+    "n_place": 5
+   },
+   "kept": {
+    "n_read": 8,
+    "n_place": 8
+   }
+  },
+  "20": {
+   "set_aside": {
+    "n_read": 24,
+    "n_place": 24
+   },
+   "kept": {
+    "n_read": 24,
+    "n_place": 24
+   }
+  },
+  "21": {
+   "set_aside": {
+    "n_read": 24,
+    "n_place": 24
+   },
+   "kept": {
+    "n_read": 24,
+    "n_place": 24
+   }
+  }
+ },
+ "B2": {
+  "pairs": 108,
+  "readable": 108,
+  "songs": 7
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": 7
+ },
+ "B3": {
+  "LEDGER RS": {
+   "mean": {
+    "beta": 0.0049841831994761505,
+    "se": 0.006280079008495838,
+    "t": 0.7936497602551545,
+    "df": 96,
+    "G": 97,
+    "n": 6705,
+    "rows": 6705,
+    "power": 0.549,
+    "p_one_sided": 0.21467834743229894
+   },
+   "raters": [
+    0.001,
+    0.0001,
+    0.015,
+    -0.0075
+   ],
+   "raters_same_sign": 3,
+   "verdict": "dry (noise ratings)"
+  },
+  "LEDGER raw_IC": {
+   "mean": {
+    "beta": 0.005193631318243564,
+    "se": 0.005959124430809937,
+    "t": 0.871542686940952,
+    "df": 96,
+    "G": 97,
+    "n": 6705,
+    "rows": 6705,
+    "power": 0.549,
+    "p_one_sided": 0.19281616002315152
+   },
+   "raters": [
+    0.0014,
+    0.0005,
+    0.012,
+    -0.0046
+   ],
+   "raters_same_sign": 3,
+   "verdict": "(not counted) dry (noise ratings)"
+  },
+  "LEDGER_PRINTED RS": {
+   "mean": {
+    "beta": 0.003541213340773153,
+    "se": 0.005973574752989771,
+    "t": 0.5928130955422928,
+    "df": 96,
+    "G": 97,
+    "n": 6705,
+    "rows": 6705,
+    "power": 0.549,
+    "p_one_sided": 0.27735007813761436
+   },
+   "raters": [
+    -0.0012,
+    0.0013,
+    0.0159,
+    -0.0098
+   ],
+   "raters_same_sign": 2,
+   "verdict": "dry (noise ratings)"
+  },
+  "LEDGER_PRINTED raw_IC": {
+   "mean": {
+    "beta": 0.005193631318243564,
+    "se": 0.005959124430809937,
+    "t": 0.871542686940952,
+    "df": 96,
+    "G": 97,
+    "n": 6705,
+    "rows": 6705,
+    "power": 0.549,
+    "p_one_sided": 0.19281616002315152
+   },
+   "raters": [
+    0.0014,
+    0.0005,
+    0.012,
+    -0.0046
+   ],
+   "raters_same_sign": 3,
+   "verdict": "(not counted) dry (noise ratings)"
+  }
+ }
+}
