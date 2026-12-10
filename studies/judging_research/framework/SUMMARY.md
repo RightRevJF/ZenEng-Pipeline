@@ -54,3 +54,7 @@ by the definition; few ramp 4 s or more); readings near zero, family kill not me
 695 copies, K 4. **LINE_END_HOLD passes (0.89), RETURN_KEPT passes (0.86), STRESS_BEAT passes (0.79); HELD_FIT unsettled (0.72).** Standing:
 LINE_END_HOLD has the floor at home, on Hooktheory and on CoCoPops; STRESS_BEAT and RETURN_KEPT at home and on CoCoPops; HELD_FIT at home only.
 None ranks songs (test 3 fails); they remain checks against broken builds.
+
+**J4-k8, PART_MOTION and SUPPORT on Lakh's damaged parts (10 Dec, 10:17 pass).** `J4_k8_lakh/` (rule ac91de0d and 37da8915, code ba80da6c).
+100 LPD files, 400 copies, K 2. **PART_MOTION passes (0.96, 96 of 100 songs); SUPPORT passes on k8a (0.98)**, though SUPPORT reads 0.97 on the
+originals, near its ceiling. Standing: both have the floor at home and on Lakh; neither ranks songs.

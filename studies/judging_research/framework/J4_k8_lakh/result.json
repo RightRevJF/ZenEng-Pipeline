@@ -1,0 +1,4890 @@
+{
+ "refused": 2,
+ "files_seen": 102,
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 2,
+ "alpha": 0.025,
+ "oh_blob": "cf55fd6215a91871625c532f13a1599d32d23833",
+ "originals": {
+  "lakh_0003ad683a": {
+   "PART_MOTION": 0.7851653050657065,
+   "SUPPORT": 1.0
+  },
+  "lakh_0003ce53c3": {
+   "PART_MOTION": 0.7531819295133114,
+   "SUPPORT": 1.0
+  },
+  "lakh_0005de1b0b": {
+   "PART_MOTION": 0.708848695401068,
+   "SUPPORT": 0.9833333333333333
+  },
+  "lakh_00075e4c30": {
+   "PART_MOTION": 0.6995981157847219,
+   "SUPPORT": 1.0
+  },
+  "lakh_000d7214c6": {
+   "PART_MOTION": 0.7249323724499578,
+   "SUPPORT": 0.9482758620689655
+  },
+  "lakh_00137d371f": {
+   "PART_MOTION": 0.7981209430229036,
+   "SUPPORT": 1.0
+  },
+  "lakh_0014f2f55d": {
+   "PART_MOTION": 0.8697659452791657,
+   "SUPPORT": 1.0
+  },
+  "lakh_001b414ce5": {
+   "PART_MOTION": 0.5960175736961452,
+   "SUPPORT": 1.0
+  },
+  "lakh_002485167a": {
+   "PART_MOTION": 0.8818179020289186,
+   "SUPPORT": 1.0
+  },
+  "lakh_0030ad223f": {
+   "PART_MOTION": 0.669565059199103,
+   "SUPPORT": 1.0
+  },
+  "lakh_00418ae682": {
+   "PART_MOTION": 0.7660934314582963,
+   "SUPPORT": 1.0
+  },
+  "lakh_00432013d9": {
+   "PART_MOTION": 0.7558115550152532,
+   "SUPPORT": 1.0
+  },
+  "lakh_004326dec9": {
+   "PART_MOTION": 0.8740383298231683,
+   "SUPPORT": 1.0
+  },
+  "lakh_0047430259": {
+   "PART_MOTION": 0.5002283338619441,
+   "SUPPORT": 0.5
+  },
+  "lakh_004877dfac": {
+   "PART_MOTION": 0.8407319440535554,
+   "SUPPORT": 1.0
+  },
+  "lakh_0049aa568c": {
+   "PART_MOTION": 0.7848752092739245,
+   "SUPPORT": 1.0
+  },
+  "lakh_004cf15a45": {
+   "PART_MOTION": 0.719698988317891,
+   "SUPPORT": 1.0
+  },
+  "lakh_00518835d6": {
+   "PART_MOTION": 0.5837064953070382,
+   "SUPPORT": 0.911504424778761
+  },
+  "lakh_005506e963": {
+   "PART_MOTION": 0.8335644230380006,
+   "SUPPORT": 0.9951456310679612
+  },
+  "lakh_00555bdb19": {
+   "PART_MOTION": 0.8112150008957607,
+   "SUPPORT": 1.0
+  },
+  "lakh_0058ddd128": {
+   "PART_MOTION": 0.39847056878306875,
+   "SUPPORT": 1.0
+  },
+  "lakh_005de9cb0a": {
+   "PART_MOTION": 0.7435643493190827,
+   "SUPPORT": 1.0
+  },
+  "lakh_006fd55423": {
+   "PART_MOTION": 0.5709901619848888,
+   "SUPPORT": 1.0
+  },
+  "lakh_007425c69f": {
+   "PART_MOTION": 0.8024926721040203,
+   "SUPPORT": 1.0
+  },
+  "lakh_007ae73d2e": {
+   "PART_MOTION": 0.7196992059262372,
+   "SUPPORT": 0.9252336448598131
+  },
+  "lakh_007c6f01a0": {
+   "PART_MOTION": 0.6661391417515539,
+   "SUPPORT": 1.0
+  },
+  "lakh_007ecb4cff": {
+   "PART_MOTION": 0.906747931999677,
+   "SUPPORT": 1.0
+  },
+  "lakh_0087f786c0": {
+   "PART_MOTION": 0.9123105637919124,
+   "SUPPORT": 1.0
+  },
+  "lakh_008afad3d1": {
+   "PART_MOTION": 0.8670192204574185,
+   "SUPPORT": 0.9857142857142858
+  },
+  "lakh_008e5695d8": {
+   "PART_MOTION": 0.729897738992289,
+   "SUPPORT": 1.0
+  },
+  "lakh_0097b88f19": {
+   "PART_MOTION": 0.8364656417668836,
+   "SUPPORT": 0.9830508474576272
+  },
+  "lakh_00988c8ade": {
+   "PART_MOTION": 0.8554482323232323,
+   "SUPPORT": 1.0
+  },
+  "lakh_00a2d6b9cf": {
+   "PART_MOTION": 0.730051405312413,
+   "SUPPORT": 1.0
+  },
+  "lakh_00a2e84aad": {
+   "PART_MOTION": 0.7326665576355796,
+   "SUPPORT": 1.0
+  },
+  "lakh_00abb06ed1": {
+   "PART_MOTION": 0.8277212705658342,
+   "SUPPORT": 1.0
+  },
+  "lakh_00ad131466": {
+   "PART_MOTION": 0.7363856053239491,
+   "SUPPORT": 1.0
+  },
+  "lakh_00b1a568ed": {
+   "PART_MOTION": 0.6281753868643254,
+   "SUPPORT": 1.0
+  },
+  "lakh_00b2d00ba1": {
+   "PART_MOTION": 0.8287923472464348,
+   "SUPPORT": 1.0
+  },
+  "lakh_00b3f6aee0": {
+   "PART_MOTION": 0.7195714937279527,
+   "SUPPORT": 1.0
+  },
+  "lakh_00b8f4618d": {
+   "PART_MOTION": 0.8054750470260152,
+   "SUPPORT": 1.0
+  },
+  "lakh_00b951feac": {
+   "PART_MOTION": 0.8065175791611825,
+   "SUPPORT": 1.0
+  },
+  "lakh_00bae7f613": {
+   "PART_MOTION": 0.8665402347975547,
+   "SUPPORT": 1.0
+  },
+  "lakh_00bb3d9bf6": {
+   "PART_MOTION": 0.7494022292534513,
+   "SUPPORT": 1.0
+  },
+  "lakh_00cb402127": {
+   "PART_MOTION": 0.7068014057656382,
+   "SUPPORT": 1.0
+  },
+  "lakh_00ce0459e4": {
+   "PART_MOTION": 0.7090094974847196,
+   "SUPPORT": 0.9622641509433962
+  },
+  "lakh_00d070e110": {
+   "PART_MOTION": 0.530919672947945,
+   "SUPPORT": 1.0
+  },
+  "lakh_00d15c3101": {
+   "PART_MOTION": 0.7514193062721051,
+   "SUPPORT": 1.0
+  },
+  "lakh_00d56088b5": {
+   "PART_MOTION": 0.8344727913154101,
+   "SUPPORT": 1.0
+  },
+  "lakh_00dbcaba17": {
+   "PART_MOTION": 0.8273805090929888,
+   "SUPPORT": 1.0
+  },
+  "lakh_00dfd393e6": {
+   "PART_MOTION": 0.8095616190624061,
+   "SUPPORT": 1.0
+  },
+  "lakh_00e66d5d1e": {
+   "PART_MOTION": 0.7216891852765076,
+   "SUPPORT": 0.6363636363636364
+  },
+  "lakh_00e7eafd66": {
+   "PART_MOTION": 0.785993027656334,
+   "SUPPORT": 1.0
+  },
+  "lakh_00e974078a": {
+   "PART_MOTION": 0.8214061276107959,
+   "SUPPORT": 1.0
+  },
+  "lakh_00ee9128cf": {
+   "PART_MOTION": 0.8326972166473108,
+   "SUPPORT": 1.0
+  },
+  "lakh_00f091b192": {
+   "PART_MOTION": 0.8210091447859497,
+   "SUPPORT": 1.0
+  },
+  "lakh_00f8c0b024": {
+   "PART_MOTION": 0.7710813492063492,
+   "SUPPORT": 0.5
+  },
+  "lakh_00fbe13a96": {
+   "PART_MOTION": 0.4487756398664226,
+   "SUPPORT": 0.7916666666666666
+  },
+  "lakh_010367a444": {
+   "PART_MOTION": 0.8343401806935237,
+   "SUPPORT": 1.0
+  },
+  "lakh_0103b525ef": {
+   "PART_MOTION": 0.7676737781876303,
+   "SUPPORT": 1.0
+  },
+  "lakh_0117b914c7": {
+   "PART_MOTION": 0.6029095048938988,
+   "SUPPORT": 1.0
+  },
+  "lakh_011aaff706": {
+   "PART_MOTION": 0.4751596585003365,
+   "SUPPORT": 1.0
+  },
+  "lakh_011caf3218": {
+   "PART_MOTION": 0.7603823090496786,
+   "SUPPORT": 1.0
+  },
+  "lakh_011e8c5145": {
+   "PART_MOTION": 0.8547247366242713,
+   "SUPPORT": 0.9827586206896551
+  },
+  "lakh_01205678e3": {
+   "PART_MOTION": 0.40325372397020826,
+   "SUPPORT": 1.0
+  },
+  "lakh_0124afd2c2": {
+   "PART_MOTION": 0.7165778073746398,
+   "SUPPORT": 1.0
+  },
+  "lakh_0127fa1a2a": {
+   "PART_MOTION": 0.8339108814513218,
+   "SUPPORT": 0.9811320754716981
+  },
+  "lakh_012c220120": {
+   "PART_MOTION": 0.7266849315021745,
+   "SUPPORT": 1.0
+  },
+  "lakh_012c735ba1": {
+   "PART_MOTION": 0.7771380194093478,
+   "SUPPORT": 1.0
+  },
+  "lakh_013961d7a4": {
+   "PART_MOTION": 0.6138376824473262,
+   "SUPPORT": 1.0
+  },
+  "lakh_013ae5520f": {
+   "PART_MOTION": 0.7488095238095238,
+   "SUPPORT": 1.0
+  },
+  "lakh_013d98e52f": {
+   "PART_MOTION": 0.6327134149612237,
+   "SUPPORT": 1.0
+  },
+  "lakh_014dc3504e": {
+   "PART_MOTION": 0.7245542834195214,
+   "SUPPORT": 1.0
+  },
+  "lakh_014dfc6fc6": {
+   "PART_MOTION": 0.7110042456909759,
+   "SUPPORT": 0.9875
+  },
+  "lakh_014f3be54e": {
+   "PART_MOTION": 0.738892451214154,
+   "SUPPORT": 1.0
+  },
+  "lakh_015732d5fe": {
+   "PART_MOTION": 0.9375055114638448,
+   "SUPPORT": 0.9876543209876543
+  },
+  "lakh_015b94e29d": {
+   "PART_MOTION": 0.7396246778481993,
+   "SUPPORT": 1.0
+  },
+  "lakh_015cb85a58": {
+   "PART_MOTION": 0.758011275064054,
+   "SUPPORT": 1.0
+  },
+  "lakh_0163e0d179": {
+   "PART_MOTION": 0.8233313852276777,
+   "SUPPORT": 1.0
+  },
+  "lakh_0165394a8b": {
+   "PART_MOTION": 0.8121462774642406,
+   "SUPPORT": 0.9863013698630136
+  },
+  "lakh_016c445b7f": {
+   "PART_MOTION": 0.8519036276584587,
+   "SUPPORT": 1.0
+  },
+  "lakh_016d6a8eef": {
+   "PART_MOTION": 0.8970276024624132,
+   "SUPPORT": 1.0
+  },
+  "lakh_0173d11bde": {
+   "PART_MOTION": 0.8644661192498072,
+   "SUPPORT": 0.0
+  },
+  "lakh_017deea0c5": {
+   "PART_MOTION": 0.776767702553165,
+   "SUPPORT": 0.9861111111111112
+  },
+  "lakh_01951ffa46": {
+   "PART_MOTION": 0.6955184810911975,
+   "SUPPORT": 1.0
+  },
+  "lakh_019c71cb83": {
+   "PART_MOTION": 0.6753346861875973,
+   "SUPPORT": 1.0
+  },
+  "lakh_01a25c5c78": {
+   "PART_MOTION": 0.8209800428968244,
+   "SUPPORT": 1.0
+  },
+  "lakh_01a2b9287c": {
+   "PART_MOTION": 0.9054328850032226,
+   "SUPPORT": 1.0
+  },
+  "lakh_01a5bcb863": {
+   "PART_MOTION": 0.6293014848930185,
+   "SUPPORT": 0.9166666666666666
+  },
+  "lakh_01a600cf7a": {
+   "PART_MOTION": 0.7215510028399983,
+   "SUPPORT": 1.0
+  },
+  "lakh_01aba82ada": {
+   "PART_MOTION": 0.6436885011585805,
+   "SUPPORT": 1.0
+  },
+  "lakh_01ad0dc6fa": {
+   "PART_MOTION": 0.8986615110679936,
+   "SUPPORT": 1.0
+  },
+  "lakh_01b9c57dcb": {
+   "PART_MOTION": 0.7272400660806327,
+   "SUPPORT": 1.0
+  },
+  "lakh_01c514f60f": {
+   "PART_MOTION": 0.5914431007433748,
+   "SUPPORT": 1.0
+  },
+  "lakh_01c9c50fa8": {
+   "PART_MOTION": 0.7121648837992328,
+   "SUPPORT": 0.991304347826087
+  },
+  "lakh_01ca575f5d": {
+   "PART_MOTION": 0.6954253317425425,
+   "SUPPORT": 1.0
+  },
+  "lakh_01ce73b2bb": {
+   "PART_MOTION": 0.8195419519086242,
+   "SUPPORT": 1.0
+  },
+  "lakh_01d4ae178a": {
+   "PART_MOTION": 0.6247443064603297,
+   "SUPPORT": 1.0
+  },
+  "lakh_01d6eb8e36": {
+   "PART_MOTION": 0.7393292837361063,
+   "SUPPORT": 1.0
+  },
+  "lakh_01e0d570d8": {
+   "PART_MOTION": 0.9690652439127054,
+   "SUPPORT": 1.0
+  },
+  "lakh_01e30fab78": {
+   "PART_MOTION": 0.8062233773136444,
+   "SUPPORT": 1.0
+  }
+ },
+ "pairs": [
+  {
+   "song": "lakh_0003ad683a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6237652625152625,
+    "SUPPORT": 0.21739130434782608
+   }
+  },
+  {
+   "song": "lakh_0003ad683a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06353603603603604,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0003ad683a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7174113160417918,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0003ad683a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6434470184470185,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0003ce53c3",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5966848946293728,
+    "SUPPORT": 0.4943820224719101
+   }
+  },
+  {
+   "song": "lakh_0003ce53c3",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0625,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0003ce53c3",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7166730928337951,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0003ce53c3",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6453510802469135,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0005de1b0b",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.3938782514418035,
+    "SUPPORT": 0.55
+   }
+  },
+  {
+   "song": "lakh_0005de1b0b",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06723985890652556,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0005de1b0b",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5661339945112324,
+    "SUPPORT": 0.9833333333333333
+   }
+  },
+  {
+   "song": "lakh_0005de1b0b",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.42930629041740154,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00075e4c30",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5226143066485758,
+    "SUPPORT": 0.4444444444444444
+   }
+  },
+  {
+   "song": "lakh_00075e4c30",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.058642002982482636,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00075e4c30",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5855495057554891,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00075e4c30",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5170138278803726,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_000d7214c6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5374122180087175,
+    "SUPPORT": 0.49137931034482757
+   }
+  },
+  {
+   "song": "lakh_000d7214c6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06366713352007469,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_000d7214c6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6442502896923468,
+    "SUPPORT": 0.9655172413793104
+   }
+  },
+  {
+   "song": "lakh_000d7214c6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5480419283927577,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00137d371f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5165909922254804,
+    "SUPPORT": 0.49606299212598426
+   }
+  },
+  {
+   "song": "lakh_00137d371f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06260442773600668,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00137d371f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6303711491907898,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00137d371f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.48173311984085715,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0014f2f55d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6325152059874282,
+    "SUPPORT": 0.5441176470588235
+   }
+  },
+  {
+   "song": "lakh_0014f2f55d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0640432098765432,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0014f2f55d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7449476043831836,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0014f2f55d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5838923532375913,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_001b414ce5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4820856227106227,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_001b414ce5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.023809523809523808,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_001b414ce5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.44504461703709824,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_001b414ce5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4077380952380953,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_002485167a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5649996728616639,
+    "SUPPORT": 0.4339622641509434
+   }
+  },
+  {
+   "song": "lakh_002485167a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.061039462081128745,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_002485167a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7137051411041463,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_002485167a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5484853495270161,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0030ad223f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7539276392570966,
+    "SUPPORT": 0.5217391304347826
+   }
+  },
+  {
+   "song": "lakh_0030ad223f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0655952380952381,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0030ad223f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6417772351105684,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0030ad223f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5876481481481481,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00418ae682",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.44142353807734175,
+    "SUPPORT": 0.4909090909090909
+   }
+  },
+  {
+   "song": "lakh_00418ae682",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06696428571428571,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00418ae682",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.656074954199346,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00418ae682",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5387527233115469,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00432013d9",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.41607319908738266,
+    "SUPPORT": 0.375
+   }
+  },
+  {
+   "song": "lakh_00432013d9",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.059120370370370365,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00432013d9",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5270555617168207,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00432013d9",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46217710823741553,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004326dec9",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7065612166240564,
+    "SUPPORT": 0.47058823529411764
+   }
+  },
+  {
+   "song": "lakh_004326dec9",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06888640873015872,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_004326dec9",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7068298722927766,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004326dec9",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6048750483761118,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0047430259",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5432223643176635,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_0047430259",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0175,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0047430259",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5366837563872292,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_0047430259",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5203823529411765,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004877dfac",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5039337144610158,
+    "SUPPORT": 0.5384615384615384
+   }
+  },
+  {
+   "song": "lakh_004877dfac",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06842403628117913,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_004877dfac",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.731181876977763,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004877dfac",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5922483766233766,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0049aa568c",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4666586162426118,
+    "SUPPORT": 0.4230769230769231
+   }
+  },
+  {
+   "song": "lakh_0049aa568c",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05269607843137255,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0049aa568c",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5934053610240947,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0049aa568c",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4485294117647059,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004cf15a45",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.43947816650746735,
+    "SUPPORT": 0.5245901639344263
+   }
+  },
+  {
+   "song": "lakh_004cf15a45",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07269841269841269,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_004cf15a45",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5643441317929163,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_004cf15a45",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.43945597353444066,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00518835d6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.3888873639705016,
+    "SUPPORT": 0.504424778761062
+   }
+  },
+  {
+   "song": "lakh_00518835d6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06457749766573297,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00518835d6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5452306526775298,
+    "SUPPORT": 0.9557522123893806
+   }
+  },
+  {
+   "song": "lakh_00518835d6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5161686665406903,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_005506e963",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46255880611481764,
+    "SUPPORT": 0.49029126213592233
+   }
+  },
+  {
+   "song": "lakh_005506e963",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0639423076923077,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_005506e963",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6901682337242453,
+    "SUPPORT": 0.9951456310679612
+   }
+  },
+  {
+   "song": "lakh_005506e963",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5522867564534232,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00555bdb19",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4407010394519253,
+    "SUPPORT": 0.42857142857142855
+   }
+  },
+  {
+   "song": "lakh_00555bdb19",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05654761904761904,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00555bdb19",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6758433109179378,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00555bdb19",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5565476190476191,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0058ddd128",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.32553323412698415,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_0058ddd128",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06357473544973545,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0058ddd128",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.35776703042328045,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0058ddd128",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.31283068783068785,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_005de9cb0a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46403869487322713,
+    "SUPPORT": 0.5051546391752577
+   }
+  },
+  {
+   "song": "lakh_005de9cb0a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07027116402116401,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_005de9cb0a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6192464853212943,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_005de9cb0a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5190905497636267,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_006fd55423",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.3848253281920735,
+    "SUPPORT": 0.4861111111111111
+   }
+  },
+  {
+   "song": "lakh_006fd55423",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06352977830250557,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_006fd55423",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5960114903691719,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_006fd55423",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6161400462962963,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007425c69f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7920864025657942,
+    "SUPPORT": 0.42857142857142855
+   }
+  },
+  {
+   "song": "lakh_007425c69f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0605531686358754,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_007425c69f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7461836353875817,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007425c69f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.666584250311367,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007ae73d2e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5242412742764767,
+    "SUPPORT": 0.4392523364485981
+   }
+  },
+  {
+   "song": "lakh_007ae73d2e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0608068783068783,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_007ae73d2e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6341139563404169,
+    "SUPPORT": 0.9439252336448598
+   }
+  },
+  {
+   "song": "lakh_007ae73d2e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5795473994997143,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007c6f01a0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.49213149859471866,
+    "SUPPORT": 0.45918367346938777
+   }
+  },
+  {
+   "song": "lakh_007c6f01a0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05641858141858142,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_007c6f01a0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5795946221297883,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007c6f01a0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46741426108780787,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007ecb4cff",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.8453253947523213,
+    "SUPPORT": 0.494949494949495
+   }
+  },
+  {
+   "song": "lakh_007ecb4cff",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06259920634920635,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_007ecb4cff",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7587807182662317,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_007ecb4cff",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.579883225526798,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0087f786c0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6668162827461609,
+    "SUPPORT": 0.42857142857142855
+   }
+  },
+  {
+   "song": "lakh_0087f786c0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.10416666666666666,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0087f786c0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7953816309284445,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0087f786c0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.666220771462707,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_008afad3d1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.572301145411808,
+    "SUPPORT": 0.4857142857142857
+   }
+  },
+  {
+   "song": "lakh_008afad3d1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.059776334776334775,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_008afad3d1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6664370591302294,
+    "SUPPORT": 0.9857142857142858
+   }
+  },
+  {
+   "song": "lakh_008afad3d1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4985946954846641,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_008e5695d8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.535289840302675,
+    "SUPPORT": 0.5454545454545454
+   }
+  },
+  {
+   "song": "lakh_008e5695d8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05185653620962176,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_008e5695d8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6611993493449092,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_008e5695d8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5609224621517146,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0097b88f19",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4855911476266981,
+    "SUPPORT": 0.5084745762711864
+   }
+  },
+  {
+   "song": "lakh_0097b88f19",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07181727466815185,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0097b88f19",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6725902422218365,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0097b88f19",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5697634134197708,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00988c8ade",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4699962797619048,
+    "SUPPORT": 0.49122807017543857
+   }
+  },
+  {
+   "song": "lakh_00988c8ade",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07428075396825397,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00988c8ade",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7246718862734488,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00988c8ade",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6235479797979798,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00a2d6b9cf",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6319797234907142,
+    "SUPPORT": 0.3888888888888889
+   }
+  },
+  {
+   "song": "lakh_00a2d6b9cf",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.20153430937592426,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00a2d6b9cf",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6508096895045042,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00a2d6b9cf",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6172517924701543,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00a2e84aad",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6916061920494693,
+    "SUPPORT": 0.5806451612903226
+   }
+  },
+  {
+   "song": "lakh_00a2e84aad",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06944444444444445,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00a2e84aad",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6825116127866538,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00a2e84aad",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6005377008353199,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00abb06ed1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6556793338090312,
+    "SUPPORT": 0.4927536231884058
+   }
+  },
+  {
+   "song": "lakh_00abb06ed1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.055647382920110185,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00abb06ed1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7269429970164902,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00abb06ed1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6191019361512573,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00ad131466",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6867678948036091,
+    "SUPPORT": 0.7777777777777778
+   }
+  },
+  {
+   "song": "lakh_00ad131466",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05253623188405797,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00ad131466",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6208758972842949,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00ad131466",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5099538143016404,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b1a568ed",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4937776858607642,
+    "SUPPORT": 0.3877551020408163
+   }
+  },
+  {
+   "song": "lakh_00b1a568ed",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.052148033126294,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00b1a568ed",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5183439090327122,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b1a568ed",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4818746410594237,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b2d00ba1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6882263815111371,
+    "SUPPORT": 0.425
+   }
+  },
+  {
+   "song": "lakh_00b2d00ba1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06470734126984126,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00b2d00ba1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7405982058828672,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b2d00ba1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6077024423638142,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b3f6aee0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6013320626906714,
+    "SUPPORT": 0.4642857142857143
+   }
+  },
+  {
+   "song": "lakh_00b3f6aee0",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.060895453752596605,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00b3f6aee0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6557100268066743,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b3f6aee0",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5938435483231375,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b8f4618d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4971517176942825,
+    "SUPPORT": 0.5471698113207547
+   }
+  },
+  {
+   "song": "lakh_00b8f4618d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06675170068027211,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00b8f4618d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7114374319799969,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b8f4618d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5667517006802721,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b951feac",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5409311695242347,
+    "SUPPORT": 0.4426229508196721
+   }
+  },
+  {
+   "song": "lakh_00b951feac",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.056711084054834056,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00b951feac",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7373514783722389,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00b951feac",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6628633271490414,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00bae7f613",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6215552227351991,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_00bae7f613",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06691609977324263,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00bae7f613",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7219208560049307,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00bae7f613",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5339935131575698,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00bb3d9bf6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.567832991166233,
+    "SUPPORT": 0.5256410256410257
+   }
+  },
+  {
+   "song": "lakh_00bb3d9bf6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06760658323158324,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00bb3d9bf6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.651048957120587,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00bb3d9bf6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5776653530001744,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00cb402127",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5312319939876331,
+    "SUPPORT": 0.5238095238095238
+   }
+  },
+  {
+   "song": "lakh_00cb402127",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0651984126984127,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00cb402127",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6277559137130193,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00cb402127",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5187723214285714,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00ce0459e4",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5820093557285387,
+    "SUPPORT": 0.4528301886792453
+   }
+  },
+  {
+   "song": "lakh_00ce0459e4",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06764880952380953,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00ce0459e4",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6708470910908687,
+    "SUPPORT": 0.9905660377358491
+   }
+  },
+  {
+   "song": "lakh_00ce0459e4",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5638869211596484,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d070e110",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4535413246399513,
+    "SUPPORT": 0.35714285714285715
+   }
+  },
+  {
+   "song": "lakh_00d070e110",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.04899691358024691,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00d070e110",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.49806179737565703,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d070e110",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46566358024691357,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d15c3101",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5100950069418344,
+    "SUPPORT": 0.4927536231884058
+   }
+  },
+  {
+   "song": "lakh_00d15c3101",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07001984126984126,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00d15c3101",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6093444417674152,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d15c3101",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4801537698412698,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d56088b5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6896367417611283,
+    "SUPPORT": 0.559322033898305
+   }
+  },
+  {
+   "song": "lakh_00d56088b5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0659035409035409,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00d56088b5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7308237283927436,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00d56088b5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6115645669732208,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00dbcaba17",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4663968328331166,
+    "SUPPORT": 0.4444444444444444
+   }
+  },
+  {
+   "song": "lakh_00dbcaba17",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.061177248677248684,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00dbcaba17",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6964381419821126,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00dbcaba17",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5737493987493987,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00dfd393e6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5405208328036023,
+    "SUPPORT": 0.45098039215686275
+   }
+  },
+  {
+   "song": "lakh_00dfd393e6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.050158856737804104,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00dfd393e6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6697851832783797,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00dfd393e6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5316480416081458,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00e66d5d1e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5403035851319256,
+    "SUPPORT": 0.3181818181818182
+   }
+  },
+  {
+   "song": "lakh_00e66d5d1e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07668650793650793,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00e66d5d1e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7054052975609307,
+    "SUPPORT": 0.8181818181818182
+   }
+  },
+  {
+   "song": "lakh_00e66d5d1e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6344029812779813,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00e7eafd66",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5256319458443973,
+    "SUPPORT": 0.5087719298245614
+   }
+  },
+  {
+   "song": "lakh_00e7eafd66",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07289186507936508,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00e7eafd66",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6722684090710553,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00e7eafd66",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5295682198459976,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00e974078a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.586704239388372,
+    "SUPPORT": 0.5423728813559322
+   }
+  },
+  {
+   "song": "lakh_00e974078a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06283068783068783,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00e974078a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7362454078161559,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00e974078a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6510912698412697,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00ee9128cf",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7910211163345265,
+    "SUPPORT": 0.4
+   }
+  },
+  {
+   "song": "lakh_00ee9128cf",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06150793650793651,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00ee9128cf",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7420278660236493,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00ee9128cf",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6527071923636251,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00f091b192",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4570123610522575,
+    "SUPPORT": 0.5384615384615384
+   }
+  },
+  {
+   "song": "lakh_00f091b192",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06599650349650349,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00f091b192",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6576979590776532,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00f091b192",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.546607905982906,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00f8c0b024",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5498511904761905,
+    "SUPPORT": 0.4166666666666667
+   }
+  },
+  {
+   "song": "lakh_00f8c0b024",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0625,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00f8c0b024",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7145370370370371,
+    "SUPPORT": 0.75
+   }
+  },
+  {
+   "song": "lakh_00f8c0b024",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5791666666666666,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_00fbe13a96",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.3748635768213084,
+    "SUPPORT": 0.5138888888888888
+   }
+  },
+  {
+   "song": "lakh_00fbe13a96",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.04220272904483431,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_00fbe13a96",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4673534815201353,
+    "SUPPORT": 0.9305555555555556
+   }
+  },
+  {
+   "song": "lakh_00fbe13a96",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4361967418546365,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_010367a444",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.644668330734864,
+    "SUPPORT": 0.5675675675675675
+   }
+  },
+  {
+   "song": "lakh_010367a444",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0625,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_010367a444",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7939730012621022,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_010367a444",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6743758267195767,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0103b525ef",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5599974741513968,
+    "SUPPORT": 0.43010752688172044
+   }
+  },
+  {
+   "song": "lakh_0103b525ef",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06354843725614402,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0103b525ef",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6745123408342188,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0103b525ef",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5750780489196918,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0117b914c7",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6196316019340335,
+    "SUPPORT": 0.5227272727272727
+   }
+  },
+  {
+   "song": "lakh_0117b914c7",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.057506613756613756,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0117b914c7",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5747120169085177,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0117b914c7",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5152509321036106,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_011aaff706",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.29788364822182467,
+    "SUPPORT": 0.5625
+   }
+  },
+  {
+   "song": "lakh_011aaff706",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06174914410208528,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_011aaff706",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.44089503944157266,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_011aaff706",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4224731559290383,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_011caf3218",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.47607374049368195,
+    "SUPPORT": 0.45652173913043476
+   }
+  },
+  {
+   "song": "lakh_011caf3218",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06457570207570208,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_011caf3218",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6314872146862196,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_011caf3218",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.49991033272283275,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_011e8c5145",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.541871182853178,
+    "SUPPORT": 0.4827586206896552
+   }
+  },
+  {
+   "song": "lakh_011e8c5145",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06560019841269842,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_011e8c5145",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7023092799684328,
+    "SUPPORT": 0.9827586206896551
+   }
+  },
+  {
+   "song": "lakh_011e8c5145",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5618954405409532,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01205678e3",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.49724740537240536,
+    "SUPPORT": 0.5151515151515151
+   }
+  },
+  {
+   "song": "lakh_01205678e3",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05625,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01205678e3",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4368659655220113,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01205678e3",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4191380718954248,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0124afd2c2",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.42505547894054674,
+    "SUPPORT": 0.6428571428571429
+   }
+  },
+  {
+   "song": "lakh_0124afd2c2",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06944444444444445,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0124afd2c2",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6440916511017188,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0124afd2c2",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5694444444444444,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0127fa1a2a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.44972398502287053,
+    "SUPPORT": 0.5094339622641509
+   }
+  },
+  {
+   "song": "lakh_0127fa1a2a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06490575396825396,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0127fa1a2a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6470113717092418,
+    "SUPPORT": 0.9811320754716981
+   }
+  },
+  {
+   "song": "lakh_0127fa1a2a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.49420215201465206,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_012c220120",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4587157716605771,
+    "SUPPORT": 0.5223880597014925
+   }
+  },
+  {
+   "song": "lakh_012c220120",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06238977072310406,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_012c220120",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6137909644619393,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_012c220120",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5027147292278871,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_012c735ba1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6422446630737461,
+    "SUPPORT": 0.55
+   }
+  },
+  {
+   "song": "lakh_012c735ba1",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05562169312169312,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_012c735ba1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6746851277960907,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_012c735ba1",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5635803629360694,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013961d7a4",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.48639640984834076,
+    "SUPPORT": 0.4948453608247423
+   }
+  },
+  {
+   "song": "lakh_013961d7a4",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06425518925518926,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_013961d7a4",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6153803066783753,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013961d7a4",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5541962509531195,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013ae5520f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4460875496031746,
+    "SUPPORT": 0.5172413793103449
+   }
+  },
+  {
+   "song": "lakh_013ae5520f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06653025793650794,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_013ae5520f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6805989583333333,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013ae5520f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6175099206349206,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013d98e52f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.42711200292082646,
+    "SUPPORT": 0.5652173913043478
+   }
+  },
+  {
+   "song": "lakh_013d98e52f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05848765432098765,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_013d98e52f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5799256909448104,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_013d98e52f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5208207070707072,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_014dc3504e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5631725791342324,
+    "SUPPORT": 0.5204081632653061
+   }
+  },
+  {
+   "song": "lakh_014dc3504e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05962430426716141,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_014dc3504e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.646624656526982,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_014dc3504e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5534722939917475,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_014dfc6fc6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.45664666782931496,
+    "SUPPORT": 0.525
+   }
+  },
+  {
+   "song": "lakh_014dfc6fc6",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.060590396445659604,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_014dfc6fc6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6395261121692251,
+    "SUPPORT": 0.9875
+   }
+  },
+  {
+   "song": "lakh_014dfc6fc6",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5491093184349763,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_014f3be54e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4765398331407014,
+    "SUPPORT": 0.5348837209302325
+   }
+  },
+  {
+   "song": "lakh_014f3be54e",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06736111111111111,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_014f3be54e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.632927576441045,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_014f3be54e",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5955172108883594,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015732d5fe",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5468434343434343,
+    "SUPPORT": 0.5185185185185185
+   }
+  },
+  {
+   "song": "lakh_015732d5fe",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0626984126984127,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_015732d5fe",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7761574074074074,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015732d5fe",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6030092592592592,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015b94e29d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4921368835137565,
+    "SUPPORT": 0.48598130841121495
+   }
+  },
+  {
+   "song": "lakh_015b94e29d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05600649350649351,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_015b94e29d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6941452569109312,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015b94e29d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6380338411588411,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015cb85a58",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7053456892713099,
+    "SUPPORT": 0.6571428571428571
+   }
+  },
+  {
+   "song": "lakh_015cb85a58",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05253571428571428,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_015cb85a58",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6606809379504245,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_015cb85a58",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5476140784073477,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0163e0d179",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6011814574314573,
+    "SUPPORT": 0.5185185185185185
+   }
+  },
+  {
+   "song": "lakh_0163e0d179",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06238354037267081,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0163e0d179",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.742349065984799,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0163e0d179",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6353196169772256,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0165394a8b",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7181108898057329,
+    "SUPPORT": 0.4931506849315068
+   }
+  },
+  {
+   "song": "lakh_0165394a8b",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07020202020202021,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0165394a8b",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6825473045812109,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0165394a8b",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5471912589073339,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_016c445b7f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5002431906475201,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_016c445b7f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06984126984126984,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_016c445b7f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7445768466176329,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_016c445b7f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6232007575757575,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_016d6a8eef",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4756930017279599,
+    "SUPPORT": 0.5194805194805194
+   }
+  },
+  {
+   "song": "lakh_016d6a8eef",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06669973544973545,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_016d6a8eef",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7034286777908084,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_016d6a8eef",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5193011463844798,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_0173d11bde",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5523806460821212,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0173d11bde",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.04693200663349917,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_0173d11bde",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6056807262740987,
+    "SUPPORT": 0.3157894736842105
+   }
+  },
+  {
+   "song": "lakh_0173d11bde",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5502107512686968,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_017deea0c5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6060765565805472,
+    "SUPPORT": 0.4583333333333333
+   }
+  },
+  {
+   "song": "lakh_017deea0c5",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07083333333333333,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_017deea0c5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6916072104067063,
+    "SUPPORT": 0.9861111111111112
+   }
+  },
+  {
+   "song": "lakh_017deea0c5",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.599136820164902,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01951ffa46",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46391828113635564,
+    "SUPPORT": 0.4444444444444444
+   }
+  },
+  {
+   "song": "lakh_01951ffa46",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.0633116883116883,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01951ffa46",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6355609058599363,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01951ffa46",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5946115535483307,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_019c71cb83",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.46397366631490566,
+    "SUPPORT": 0.4794520547945205
+   }
+  },
+  {
+   "song": "lakh_019c71cb83",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06043253968253968,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_019c71cb83",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6170936676526284,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_019c71cb83",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5452919823276503,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a25c5c78",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4871732644113159,
+    "SUPPORT": 0.4794520547945205
+   }
+  },
+  {
+   "song": "lakh_01a25c5c78",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06079545454545454,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01a25c5c78",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6762536437400564,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a25c5c78",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5359504132231405,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a2b9287c",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.841309121941337,
+    "SUPPORT": 0.5454545454545454
+   }
+  },
+  {
+   "song": "lakh_01a2b9287c",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05942460317460318,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01a2b9287c",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.726324002983664,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a2b9287c",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6055884712521938,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a5bcb863",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.361547061628761,
+    "SUPPORT": 0.43333333333333335
+   }
+  },
+  {
+   "song": "lakh_01a5bcb863",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.061948853615520286,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01a5bcb863",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6148142678717506,
+    "SUPPORT": 0.9333333333333333
+   }
+  },
+  {
+   "song": "lakh_01a5bcb863",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6183776238658958,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a600cf7a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4683643472123806,
+    "SUPPORT": 0.5138888888888888
+   }
+  },
+  {
+   "song": "lakh_01a600cf7a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05433344835518748,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01a600cf7a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6666643826865054,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01a600cf7a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6122390813371674,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01aba82ada",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5693102058571661,
+    "SUPPORT": 0.5070422535211268
+   }
+  },
+  {
+   "song": "lakh_01aba82ada",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.05969638000888001,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01aba82ada",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5517051198823264,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01aba82ada",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.47618525820923413,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ad0dc6fa",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6121237222358155,
+    "SUPPORT": 0.6153846153846154
+   }
+  },
+  {
+   "song": "lakh_01ad0dc6fa",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.060119047619047614,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01ad0dc6fa",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.726241964773913,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ad0dc6fa",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6296275908024028,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01b9c57dcb",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7496857717445953,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01b9c57dcb",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.01020408163265306,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01b9c57dcb",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.528949666269942,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01b9c57dcb",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.47789115646258506,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01c514f60f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.47106826601608387,
+    "SUPPORT": 0.38461538461538464
+   }
+  },
+  {
+   "song": "lakh_01c514f60f",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07142857142857142,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01c514f60f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5466346165979376,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01c514f60f",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4285499682713538,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01c9c50fa8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5253149508123532,
+    "SUPPORT": 0.5217391304347826
+   }
+  },
+  {
+   "song": "lakh_01c9c50fa8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.059782608695652176,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01c9c50fa8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5879654317756431,
+    "SUPPORT": 0.991304347826087
+   }
+  },
+  {
+   "song": "lakh_01c9c50fa8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.4706849115167531,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ca575f5d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7390512911357499,
+    "SUPPORT": 0.4
+   }
+  },
+  {
+   "song": "lakh_01ca575f5d",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06614583333333333,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01ca575f5d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6975073695967728,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ca575f5d",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5824550441928211,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ce73b2bb",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.80572111361581,
+    "SUPPORT": 0.5333333333333333
+   }
+  },
+  {
+   "song": "lakh_01ce73b2bb",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.07265567765567765,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01ce73b2bb",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.719998640702404,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01ce73b2bb",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5798663089355117,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01d4ae178a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.3820407734342161,
+    "SUPPORT": 0.6666666666666666
+   }
+  },
+  {
+   "song": "lakh_01d4ae178a",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.09375,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01d4ae178a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5838264877199304,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01d4ae178a",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5098214285714285,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01d6eb8e36",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.448343836710114,
+    "SUPPORT": 0.5285714285714286
+   }
+  },
+  {
+   "song": "lakh_01d6eb8e36",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06479854940381256,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01d6eb8e36",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6580716940037251,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01d6eb8e36",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5888865517038762,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01e0d570d8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7121238646973941,
+    "SUPPORT": 0.3076923076923077
+   }
+  },
+  {
+   "song": "lakh_01e0d570d8",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06555555555555556,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01e0d570d8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.7619096035543403,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01e0d570d8",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5761447811447812,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01e30fab78",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5128925321708875,
+    "SUPPORT": 0.5
+   }
+  },
+  {
+   "song": "lakh_01e30fab78",
+   "kind": "k8a_held_chord",
+   "k": "k8a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.06547619047619048,
+    "SUPPORT": 0.0
+   }
+  },
+  {
+   "song": "lakh_01e30fab78",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.6635923739346122,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "song": "lakh_01e30fab78",
+   "kind": "k8b_same_figure",
+   "k": "k8b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "PART_MOTION": 0.5131172839506172,
+    "SUPPORT": 1.0
+   }
+  }
+ ],
+ "verdicts": {
+  "PART_MOTION": {
+   "scope": [
+    "k8a",
+    "k8b"
+   ],
+   "N_songs": 100,
+   "tells": 96,
+   "k_crit": 61,
+   "power": 1.0,
+   "p_songs": 3.224844447881771e-24,
+   "pairs": 400,
+   "right": 385,
+   "wrong": 15,
+   "ties": 0,
+   "left_out": 0,
+   "share": 0.963,
+   "p_pairs": 2.536070482479593e-94,
+   "verdict": "passes the floor",
+   "originals_defined": 100,
+   "originals_mean": 0.748,
+   "by_kind": {
+    "k8a s1": {
+     "right": 94,
+     "n": 100,
+     "ties": 0
+    },
+    "k8a s2": {
+     "right": 100,
+     "n": 100,
+     "ties": 0
+    },
+    "k8b s1": {
+     "right": 94,
+     "n": 100,
+     "ties": 0
+    },
+    "k8b s2": {
+     "right": 97,
+     "n": 100,
+     "ties": 0
+    }
+   }
+  },
+  "SUPPORT": {
+   "scope": [
+    "k8a"
+   ],
+   "N_songs": 100,
+   "tells": 97,
+   "k_crit": 61,
+   "power": 1.0,
+   "p_songs": 1.3154334480650894e-25,
+   "pairs": 200,
+   "right": 196,
+   "wrong": 0,
+   "ties": 4,
+   "left_out": 0,
+   "share": 0.98,
+   "p_pairs": 4.1083382919372717e-53,
+   "verdict": "passes the floor",
+   "originals_defined": 100,
+   "originals_mean": 0.969,
+   "by_kind": {
+    "k8a s1": {
+     "right": 97,
+     "n": 100,
+     "ties": 3
+    },
+    "k8a s2": {
+     "right": 99,
+     "n": 100,
+     "ties": 1
+    }
+   }
+  }
+ }
+}
