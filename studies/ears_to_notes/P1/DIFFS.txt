@@ -1,0 +1,1096 @@
+== song29 (d0468c4ead05 set aside, f10477ea1784 kept): 30 of 32 lines differ; section tops changed: Verse 1 70->68, Verse 3 68->70, Verse 4 72->75
+  Verse 1 1: the voice that said let there be light
+     set aside: top 70 on 'voice' (stressed), range 5, pitches 4, run 3, end 24, key 'light' on the beat 24
+     kept:      top 68 on 'said' (stressed), range 7, pitches 4, run 3, end 12, key 'light' on the beat 12
+     kinds: top down, wider, line end shorter
+  Verse 1 2: and light came running at the call
+     set aside: top 65 on 'running' (stressed), range 4, pitches 3, run 2, end 18, key 'call' on the beat 18
+     kept:      top 66 on 'came' (stressed), range 5, pitches 4, run 1, end 24, key 'call' on the beat 24
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Verse 1 3: is lying in a feeding trough
+     set aside: top 65 on 'lying' (stressed), range 4, pitches 3, run 3, end 12, key 'trough' on the beat 12
+     kept:      top 68 on 'feeding' (stressed), range 5, pitches 3, run 2, end 6, key 'trough' on the beat 6
+     kinds: top up, shorter repeated run, wider, line end shorter, rhythm changed
+  Verse 1 4: with not a single word at all
+     set aside: top 66 on 'not' (stressed), range 3, pitches 3, run 3, end 12, key 'all' on the beat 12
+     kept:      top 65 on 'single' (stressed), range 4, pitches 3, run 2, end 12, key 'all' on the beat 12
+     kinds: top down, shorter repeated run, wider, rhythm changed
+  Refrain 1 1: the word without a
+     set aside: top 75 on 'word' (stressed), range 7, pitches 3, run 2, end 24, key 'word' on the beat 24
+     kept:      top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Refrain 1 2: is sleeping on her chest
+     set aside: top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kept:      top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kinds: rhythm changed
+  Refrain 1 3: the breath that made world
+     set aside: top 73 on 'world' (stressed), range 5, pitches 3, run 2, end 30, key 'world' on the beat 30
+     kept:      top 73 on 'world' (stressed), range 5, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kinds: longer repeated run, rhythm changed
+  Refrain 1 4: goes in and out rests
+     set aside: top 70 on 'goes' (stressed), range 2, pitches 2, run 3, end 24, key 'rests' on the beat 24
+     kept:      top 70 on 'goes' (stressed), range 5, pitches 3, run 2, end 12, key 'rests' on the beat 12
+     kinds: shorter repeated run, more pitches, wider, line end shorter
+  Verse 2 1: she'll soften bread and say it
+     set aside: top 68 on 'bread' (stressed), range 5, pitches 4, run 2, end 6, key 'bread' on the beat 6
+     kept:      top 68 on 'say' (stressed), range 5, pitches 4, run 2, end 12, key 'bread' on the beat 12
+     kinds: key syllable longer, line end longer, rhythm changed
+  Verse 2 2: and set a crumb against his tongue
+     set aside: top 70 on 'set' (stressed), range 7, pitches 4, run 1, end 12, key 'tongue' on the beat 12
+     kept:      top 70 on 'against' (stressed), range 5, pitches 4, run 2, end 12, key 'tongue' on the beat 12
+     kinds: longer repeated run, narrower, rhythm changed
+  Verse 2 3: she'll cup his hand to catch the rain
+     set aside: top 70 on 'hand' (stressed), range 5, pitches 3, run 3, end 12, key 'rain' on the beat 12
+     kept:      top 68 on 'cup' (stressed), range 3, pitches 3, run 3, end 24, key 'rain' on the beat 24
+     kinds: top down, narrower, key syllable longer, line end longer, rhythm changed
+  Verse 2 4: then lift him up where stars are hung
+     set aside: top 70 on 'up' (stressed), range 5, pitches 4, run 3, end 12, key 'hung' on the beat 12
+     kept:      top 68 on 'lift' (stressed), range 3, pitches 3, run 2, end 12, key 'hung' on the beat 12
+     kinds: top down, shorter repeated run, fewer pitches, narrower, rhythm changed
+  Refrain 2 1: the word without a
+     set aside: top 75 on 'word' (stressed), range 7, pitches 3, run 2, end 24, key 'word' on the beat 24
+     kept:      top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Refrain 2 2: is sleeping on her chest
+     set aside: top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kept:      top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kinds: rhythm changed
+  Refrain 2 3: the breath that made world
+     set aside: top 73 on 'world' (stressed), range 5, pitches 3, run 2, end 30, key 'world' on the beat 30
+     kept:      top 73 on 'world' (stressed), range 5, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kinds: longer repeated run, rhythm changed
+  Refrain 2 4: goes in and out rests
+     set aside: top 70 on 'goes' (stressed), range 2, pitches 2, run 3, end 30, key 'rests' on the beat 30
+     kept:      top 70 on 'goes' (stressed), range 5, pitches 3, run 2, end 30, key 'rests' on the beat 30
+     kinds: shorter repeated run, more pitches, wider
+  Verse 3 1: the tongue that thundered on mount
+     set aside: top 68 on 'thundered' (stressed), range 5, pitches 4, run 3, end 36, key 'mount' on the beat 36
+     kept:      top 70 on 'tongue' (stressed), range 9, pitches 5, run 3, end 12, key 'mount' on the beat 12
+     kinds: top up, more pitches, wider, line end shorter, rhythm changed
+  Verse 3 2: is milk and spit half a sound
+     set aside: top 65 on 'sound' (stressed), range 5, pitches 4, run 3, end 12, key 'sound' on the beat 12
+     kept:      top 70 on 'milk' (stressed), range 5, pitches 3, run 2, end 24, key 'sound' on the beat 24
+     kinds: top up, shorter repeated run, fewer pitches, key syllable longer, line end longer, rhythm changed
+  Verse 3 3: he loses it and tries again
+     set aside: top 68 on 'tries' (stressed), range 5, pitches 3, run 3, end 12, key 'again' on the beat 12
+     kept:      top 70 on 'tries' (stressed), range 5, pitches 3, run 3, end 12, key 'again' on the beat 12
+     kinds: top up
+  Verse 3 4: and she says ma until it's found
+     set aside: top 68 on 'found' (stressed), range 7, pitches 4, run 3, end 6, key 'found' off the beat 6
+     kept:      top 70 on 'ma' (stressed), range 5, pitches 3, run 3, end 6, key 'found' off the beat 6
+     kinds: top up, fewer pitches, narrower
+  Bridge 1: and when he gets a whole word out
+     set aside: top 73 on 'out' (stressed), range 8, pitches 4, run 3, end 24, key 'out' on the beat 24
+     kept:      top 73 on 'gets' (stressed), range 5, pitches 4, run 3, end 24, key 'out' on the beat 24
+     kinds: narrower, rhythm changed
+  Bridge 2: it's not a word he had to learn
+     set aside: top 73 on 'word' (stressed), range 3, pitches 3, run 3, end 24, key 'learn' on the beat 24
+     kept:      top 70 on 'word' (stressed), range 5, pitches 3, run 3, end 30, key 'learn' on the beat 30
+     kinds: top down, wider, key syllable longer, line end longer
+  Bridge 3: he reaches up past both of them
+     set aside: top 73 on 'both' (stressed), range 5, pitches 4, run 3, end 12, key 'both' on the beat 12
+     kept:      top 73 on 'up' (stressed), range 10, pitches 5, run 2, end 12, key 'both' on the beat 6
+     kinds: shorter repeated run, more pitches, wider, rhythm changed
+  Verse 4 1: he cries red faced and shakes with it
+     set aside: top 72 on 'shakes' (stressed), range 4, pitches 3, run 3, end 6, key 'shakes' on the beat 6
+     kept:      top 75 on 'shakes' (stressed), range 5, pitches 4, run 3, end 6, key 'shakes' on the beat 6
+     kinds: top up, more pitches, wider
+  Verse 4 2: a thin cry hoarse against her ear
+     set aside: top 70 on 'thin' (stressed), range 5, pitches 3, run 3, end 12, key 'ear' on the beat 12
+     kept:      top 72 on 'cry' (stressed), range 5, pitches 4, run 2, end 12, key 'ear' on the beat 12
+     kinds: top up, shorter repeated run, more pitches
+  Verse 4 3: now all that god has left to say
+     set aside: top 72 on 'left' (stressed), range 4, pitches 3, run 3, end 18, key 'say' on the beat 18
+     kept:      top 72 on 'god' (stressed), range 4, pitches 3, run 3, end 6, key 'say' on the beat 6
+     kinds: line end shorter, rhythm changed
+  Verse 4 4: is crying and his mother hears
+     set aside: top 72 on 'crying' (stressed), range 4, pitches 3, run 2, end 12, key 'hears' on the beat 12
+     kept:      top 72 on 'crying' (stressed), range 7, pitches 4, run 3, end 12, key 'hears' on the beat 12
+     kinds: longer repeated run, more pitches, wider, rhythm changed
+  Refrain 3 1: the word without a
+     set aside: top 77 on 'word' (stressed), range 7, pitches 3, run 2, end 24, key 'word' on the beat 24
+     kept:      top 77 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Refrain 3 2: is what god meant to say
+     set aside: top 72 on 'say' (stressed), range 5, pitches 3, run 4, end 24, key 'say' on the beat 24
+     kept:      top 72 on 'say' (stressed), range 2, pitches 2, run 5, end 24, key 'say' on the beat 24
+     kinds: longer repeated run, fewer pitches, narrower, rhythm changed
+  Refrain 3 3: the breath that made world
+     set aside: top 82 on 'world' (stressed), range 12, pitches 6, run 1, end 24, key 'world' on the beat 24
+     kept:      top 82 on 'world' (stressed), range 12, pitches 6, run 1, end 24, key 'world' on the beat 24
+     kinds: rhythm changed
+  tally: rhythm changed 22, wider 11, shorter repeated run 9, top up 8, more pitches 8, longer repeated run 8, narrower 6, top down 5, line end shorter 5, key syllable longer 5, line end longer 5, fewer pitches 4
+== song29 (f9f381fbf3e0 set aside, f10477ea1784 kept): 30 of 32 lines differ; section tops changed: Verse 2 68->70, Verse 4 74->75
+  Verse 1 1: the voice that said let there be light
+     set aside: top 66 on 'let' (stressed), range 3, pitches 3, run 1, end 12, key 'light' on the beat 12
+     kept:      top 68 on 'said' (stressed), range 7, pitches 4, run 3, end 12, key 'light' on the beat 12
+     kinds: top up, longer repeated run, more pitches, wider, rhythm changed
+  Verse 1 2: and light came running at the call
+     set aside: top 68 on 'light' (stressed), range 5, pitches 4, run 3, end 12, key 'call' on the beat 12
+     kept:      top 66 on 'came' (stressed), range 5, pitches 4, run 1, end 24, key 'call' on the beat 24
+     kinds: top down, shorter repeated run, key syllable longer, line end longer
+  Verse 1 3: is lying in a feeding trough
+     set aside: top 68 on 'lying' (stressed), range 3, pitches 3, run 3, end 12, key 'trough' on the beat 12
+     kept:      top 68 on 'feeding' (stressed), range 5, pitches 3, run 2, end 6, key 'trough' on the beat 6
+     kinds: shorter repeated run, wider, line end shorter
+  Verse 1 4: with not a single word at all
+     set aside: top 68 on 'word' (stressed), range 5, pitches 3, run 2, end 30, key 'all' on the beat 30
+     kept:      top 65 on 'single' (stressed), range 4, pitches 3, run 2, end 12, key 'all' on the beat 12
+     kinds: top down, narrower, line end shorter, rhythm changed
+  Refrain 1 1: the word without a
+     set aside: top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kept:      top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: rhythm changed
+  Refrain 1 2: is sleeping on her chest
+     set aside: top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 30, key 'chest' on the beat 30
+     kept:      top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kinds: line end shorter, rhythm changed
+  Refrain 1 3: the breath that made world
+     set aside: top 72 on 'made' (stressed), range 4, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kept:      top 73 on 'world' (stressed), range 5, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kinds: top up, wider, rhythm changed
+  Refrain 1 4: goes in and out rests
+     set aside: top 70 on 'goes' (stressed), range 2, pitches 2, run 3, end 12, key 'rests' on the beat 12
+     kept:      top 70 on 'goes' (stressed), range 5, pitches 3, run 2, end 12, key 'rests' on the beat 12
+     kinds: shorter repeated run, more pitches, wider
+  Verse 2 1: she'll soften bread and say it
+     set aside: top 68 on 'bread' (stressed), range 7, pitches 4, run 3, end 12, key 'bread' on the beat 12
+     kept:      top 68 on 'say' (stressed), range 5, pitches 4, run 2, end 12, key 'bread' on the beat 12
+     kinds: shorter repeated run, narrower
+  Verse 2 2: and set a crumb against his tongue
+     set aside: top 66 on 'crumb' (stressed), range 3, pitches 3, run 2, end 12, key 'tongue' on the beat 12
+     kept:      top 70 on 'against' (stressed), range 5, pitches 4, run 2, end 12, key 'tongue' on the beat 12
+     kinds: top up, more pitches, wider
+  Verse 2 3: she'll cup his hand to catch the rain
+     set aside: top 68 on 'rain' (stressed), range 5, pitches 4, run 3, end 24, key 'rain' on the beat 24
+     kept:      top 68 on 'cup' (stressed), range 3, pitches 3, run 3, end 24, key 'rain' on the beat 24
+     kinds: fewer pitches, narrower
+  Verse 2 4: then lift him up where stars are hung
+     set aside: top 68 on 'stars' (stressed), range 5, pitches 4, run 3, end 6, key 'hung' on the beat 6
+     kept:      top 68 on 'lift' (stressed), range 3, pitches 3, run 2, end 12, key 'hung' on the beat 12
+     kinds: shorter repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Refrain 2 1: the word without a
+     set aside: top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kept:      top 75 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: rhythm changed
+  Refrain 2 2: is sleeping on her chest
+     set aside: top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 30, key 'chest' on the beat 30
+     kept:      top 70 on 'chest' (stressed), range 5, pitches 3, run 3, end 24, key 'chest' on the beat 24
+     kinds: line end shorter, rhythm changed
+  Refrain 2 3: the breath that made world
+     set aside: top 72 on 'made' (stressed), range 4, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kept:      top 73 on 'world' (stressed), range 5, pitches 3, run 3, end 30, key 'world' on the beat 30
+     kinds: top up, wider, rhythm changed
+  Refrain 2 4: goes in and out rests
+     set aside: top 70 on 'goes' (stressed), range 2, pitches 2, run 3, end 30, key 'rests' on the beat 30
+     kept:      top 70 on 'goes' (stressed), range 5, pitches 3, run 2, end 30, key 'rests' on the beat 30
+     kinds: shorter repeated run, more pitches, wider
+  Verse 3 1: the tongue that thundered on mount
+     set aside: top 68 on 'thundered' (stressed), range 5, pitches 3, run 3, end 24, key 'mount' on the beat 24
+     kept:      top 70 on 'tongue' (stressed), range 9, pitches 5, run 3, end 12, key 'mount' on the beat 12
+     kinds: top up, more pitches, wider, line end shorter, rhythm changed
+  Verse 3 2: is milk and spit half a sound
+     set aside: top 70 on 'sound' (stressed), range 5, pitches 4, run 2, end 12, key 'sound' on the beat 12
+     kept:      top 70 on 'milk' (stressed), range 5, pitches 3, run 2, end 24, key 'sound' on the beat 24
+     kinds: fewer pitches, key syllable longer, line end longer, rhythm changed
+  Verse 3 3: he loses it and tries again
+     set aside: top 68 on 'loses' (stressed), range 3, pitches 3, run 3, end 12, key 'again' on the beat 12
+     kept:      top 70 on 'tries' (stressed), range 5, pitches 3, run 3, end 12, key 'again' on the beat 12
+     kinds: top up, wider
+  Verse 3 4: and she says ma until it's found
+     set aside: top 66 on 'ma' (stressed), range 5, pitches 4, run 2, end 6, key 'found' off the beat 6
+     kept:      top 70 on 'ma' (stressed), range 5, pitches 3, run 3, end 6, key 'found' off the beat 6
+     kinds: top up, longer repeated run, fewer pitches
+  Bridge 1: and when he gets a whole word out
+     set aside: top 73 on 'out' (stressed), range 5, pitches 4, run 3, end 24, key 'out' on the beat 24
+     kept:      top 73 on 'gets' (stressed), range 5, pitches 4, run 3, end 24, key 'out' on the beat 24
+     kinds: rhythm changed
+  Bridge 2: it's not a word he had to learn
+     set aside: top 73 on 'word' (stressed), range 5, pitches 4, run 3, end 24, key 'learn' on the beat 24
+     kept:      top 70 on 'word' (stressed), range 5, pitches 3, run 3, end 30, key 'learn' on the beat 30
+     kinds: top down, fewer pitches, key syllable longer, line end longer
+  Bridge 3: he reaches up past both of them
+     set aside: top 73 on 'past' (stressed), range 5, pitches 3, run 3, end 12, key 'both' on the beat 6
+     kept:      top 73 on 'up' (stressed), range 10, pitches 5, run 2, end 12, key 'both' on the beat 6
+     kinds: shorter repeated run, more pitches, wider, rhythm changed
+  Verse 4 1: he cries red faced and shakes with it
+     set aside: top 72 on 'faced' (stressed), range 4, pitches 3, run 3, end 6, key 'shakes' on the beat 6
+     kept:      top 75 on 'shakes' (stressed), range 5, pitches 4, run 3, end 6, key 'shakes' on the beat 6
+     kinds: top up, more pitches, wider
+  Verse 4 2: a thin cry hoarse against her ear
+     set aside: top 72 on 'against' (stressed), range 4, pitches 3, run 2, end 12, key 'ear' on the beat 12
+     kept:      top 72 on 'cry' (stressed), range 5, pitches 4, run 2, end 12, key 'ear' on the beat 12
+     kinds: more pitches, wider
+  Verse 4 3: now all that god has left to say
+     set aside: top 72 on 'say' (stressed), range 4, pitches 3, run 3, end 36, key 'say' on the beat 36
+     kept:      top 72 on 'god' (stressed), range 4, pitches 3, run 3, end 6, key 'say' on the beat 6
+     kinds: line end shorter, rhythm changed
+  Verse 4 4: is crying and his mother hears
+     set aside: top 74 on 'mother' (stressed), range 4, pitches 3, run 3, end 6, key 'hears' on the beat 6
+     kept:      top 72 on 'crying' (stressed), range 7, pitches 4, run 3, end 12, key 'hears' on the beat 12
+     kinds: top down, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Refrain 3 1: the word without a
+     set aside: top 77 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kept:      top 77 on 'word' (stressed), range 7, pitches 3, run 3, end 24, key 'word' on the beat 24
+     kinds: rhythm changed
+  Refrain 3 2: is what god meant to say
+     set aside: top 72 on 'to', range 5, pitches 3, run 2, end 18, key 'say' on the beat 18
+     kept:      top 72 on 'say' (stressed), range 2, pitches 2, run 5, end 24, key 'say' on the beat 24
+     kinds: top onto a stress, longer repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Refrain 3 3: the breath that made world
+     set aside: top 82 on 'world' (stressed), range 12, pitches 6, run 1, end 24, key 'world' on the beat 24
+     kept:      top 82 on 'world' (stressed), range 12, pitches 6, run 1, end 24, key 'world' on the beat 24
+     kinds: rhythm changed
+  tally: rhythm changed 18, wider 13, more pitches 9, top up 8, shorter repeated run 7, key syllable longer 6, line end longer 6, line end shorter 6, fewer pitches 6, narrower 5, top down 4, longer repeated run 3, top onto a stress 1
+== song25 (290f374a7d5d set aside, 255b01910113 kept): 36 of 37 lines differ; section tops changed: Verse 2 65->64
+  Verse 1 1: high in the tower over town
+     set aside: top 60 on 'tower' (stressed), range 3, pitches 3, run 3, end 6, key 'town' on the beat 6
+     kept:      top 64 on 'tower' (stressed), range 7, pitches 4, run 3, end 6, key 'town' on the beat 6
+     kinds: top up, more pitches, wider
+  Verse 1 2: a bell too big for place this small
+     set aside: top 62 on 'place' (stressed), range 5, pitches 4, run 2, end 12, key 'small' on the beat 12
+     kept:      top 62 on 'small' (stressed), range 3, pitches 3, run 3, end 12, key 'small' on the beat 12
+     kinds: longer repeated run, fewer pitches, narrower, rhythm changed
+  Verse 1 3: green as moss with a crack up the side
+     set aside: top 60 on 'green' (stressed), range 3, pitches 3, run 3, end 12, key 'side' on the beat 12
+     kept:      top 62 on 'moss' (stressed), range 5, pitches 4, run 3, end 12, key 'side' on the beat 12
+     kinds: top up, more pitches, wider
+  Verse 1 4: wide enough to hold a thumbnail
+     set aside: top 64 on 'thumbnail' (stressed), range 7, pitches 4, run 3, end 12, key 'thumbnail' on the beat 12
+     kept:      top 64 on 'hold' (stressed), range 5, pitches 4, run 3, end 12, key 'thumbnail' on the beat 12
+     kinds: narrower, rhythm changed
+  Verse 1 5: close to the note it was made sing
+     set aside: top 64 on 'close' (stressed), range 7, pitches 4, run 3, end 12, key 'sing' on the beat 12
+     kept:      top 62 on 'made' (stressed), range 5, pitches 3, run 3, end 12, key 'sing' on the beat 12
+     kinds: top down, fewer pitches, narrower, rhythm changed
+  Verse 1 6: never quite the note at all
+     set aside: top 64 on 'quite' (stressed), range 7, pitches 4, run 3, end 6, key 'note' on the beat 6
+     kept:      top 62 on 'never' (stressed), range 3, pitches 3, run 3, end 6, key 'note' on the beat 6
+     kinds: top down, fewer pitches, narrower, rhythm changed
+  Chorus 1 1: close enough to know the tune
+     set aside: top 64 on 'know' (stressed), range 4, pitches 3, run 2, end 24, key 'tune' on the beat 24
+     kept:      top 64 on 'close' (stressed), range 4, pitches 3, run 3, end 24, key 'tune' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Chorus 1 2: not close enough to call it true
+     set aside: top 69 on 'true' (stressed), range 9, pitches 4, run 2, end 12, key 'true' on the beat 12
+     kept:      top 69 on 'true' (stressed), range 9, pitches 4, run 3, end 12, key 'true' on the beat 12
+     kinds: longer repeated run
+  Chorus 1 3: like your name in a stranger's mouth
+     set aside: top 67 on 'like' (stressed), range 5, pitches 3, run 2, end 6, key 'mouth' on the beat 6
+     kept:      top 67 on 'like' (stressed), range 5, pitches 3, run 1, end 6, key 'mouth' on the beat 6
+     kinds: shorter repeated run, rhythm changed
+  Chorus 1 4: and every hour she rings it through
+     set aside: top 67 on 'through', range 7, pitches 5, run 1, end 12, key 'rings' on the beat 12
+     kept:      top 67 on 'through', range 7, pitches 4, run 1, end 12, key 'rings' on the beat 12
+     kinds: fewer pitches
+  Verse 2 1: she was never made for brilliance
+     set aside: top 65 on 'brilliance' (stressed), range 5, pitches 4, run 2, end 6, key 'brilliance' on the beat 24
+     kept:      top 62 on 'made' (stressed), range 3, pitches 3, run 3, end 6, key 'brilliance' on the beat 24
+     kinds: top down, longer repeated run, fewer pitches, narrower, rhythm changed
+  Verse 2 2: she was made for oil and rope
+     set aside: top 64 on 'made' (stressed), range 4, pitches 3, run 3, end 6, key 'rope' on the beat 6
+     kept:      top 62 on 'oil' (stressed), range 5, pitches 3, run 3, end 6, key 'rope' on the beat 6
+     kinds: top down, wider, rhythm changed
+  Verse 2 3: she never meant to love the thing
+     set aside: top 64 on 'meant' (stressed), range 5, pitches 4, run 3, end 12, key 'thing' off the beat 12
+     kept:      top 60 on 'never' (stressed), range 3, pitches 3, run 3, end 6, key 'thing' on the beat 6
+     kinds: top down, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 4: it found her year by at the wheel
+     set aside: top 64 on 'year' (stressed), range 4, pitches 3, run 3, end 6, key 'wheel' on the beat 6
+     kept:      top 64 on 'year' (stressed), range 7, pitches 5, run 3, end 6, key 'wheel' on the beat 6
+     kinds: more pitches, wider
+  Verse 2 5: some nights she couldn't find her sleep
+     set aside: top 64 on 'nights' (stressed), range 7, pitches 4, run 3, end 12, key 'sleep' on the beat 12
+     kept:      top 60 on 'nights' (stressed), range 3, pitches 3, run 3, end 12, key 'sleep' on the beat 12
+     kinds: top down, fewer pitches, narrower, rhythm changed
+  Verse 2 6: she'd climb up in the dark and sit
+     set aside: top 62 on 'climb' (stressed), range 3, pitches 3, run 3, end 12, key 'sit' off the beat 12
+     kept:      top 64 on 'climb' (stressed), range 5, pitches 4, run 3, end 6, key 'sit' on the beat 6
+     kinds: top up, more pitches, wider, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 7: her palm flat on the cold green bronze
+     set aside: top 64 on 'flat' (stressed), range 5, pitches 4, run 2, end 12, key 'bronze' off the beat 12
+     kept:      top 62 on 'green' (stressed), range 3, pitches 3, run 3, end 6, key 'bronze' on the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 8: she thought the note is still in it
+     set aside: top 62 on 'thought' (stressed), range 5, pitches 3, run 3, end 6, key 'still' on the beat 6
+     kept:      top 62 on 'note' (stressed), range 5, pitches 3, run 3, end 6, key 'still' on the beat 6
+     kinds: (only the rhythm of unstressed notes)
+  Chorus 2 1: close enough to know the tune
+     set aside: top 64 on 'know' (stressed), range 4, pitches 3, run 2, end 24, key 'tune' on the beat 24
+     kept:      top 64 on 'close' (stressed), range 4, pitches 3, run 3, end 24, key 'tune' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Chorus 2 2: not close enough to call it true
+     set aside: top 69 on 'true' (stressed), range 9, pitches 4, run 2, end 12, key 'true' on the beat 12
+     kept:      top 69 on 'true' (stressed), range 9, pitches 4, run 3, end 12, key 'true' on the beat 12
+     kinds: longer repeated run
+  Chorus 2 3: like your name in a stranger's mouth
+     set aside: top 67 on 'like' (stressed), range 5, pitches 3, run 2, end 6, key 'mouth' on the beat 6
+     kept:      top 67 on 'like' (stressed), range 5, pitches 3, run 1, end 6, key 'mouth' on the beat 6
+     kinds: shorter repeated run, rhythm changed
+  Chorus 2 4: and every hour she rings it through
+     set aside: top 67 on 'through', range 7, pitches 5, run 1, end 12, key 'rings' on the beat 12
+     kept:      top 67 on 'through', range 7, pitches 4, run 1, end 12, key 'rings' on the beat 12
+     kinds: fewer pitches
+  Bridge 1: one winter night the valley bell fell still
+     set aside: top 64 on 'night' (stressed), range 7, pitches 4, run 3, end 6, key 'still' off the beat 6
+     kept:      top 64 on 'valley' (stressed), range 7, pitches 4, run 3, end 6, key 'still' off the beat 6
+     kinds: rhythm changed
+  Bridge 2: and the need came down like snow
+     set aside: top 64 on 'came' (stressed), range 4, pitches 3, run 3, end 30, key 'snow' off the beat 30
+     kept:      top 64 on 'down' (stressed), range 4, pitches 3, run 3, end 18, key 'snow' on the beat 18
+     kinds: key syllable onto the beat, line end shorter, rhythm changed
+  Bridge 3: the wrong bell was only
+     set aside: top 64 on 'wrong' (stressed), range 5, pitches 3, run 3, end 24, key 'bell' off the beat 24
+     kept:      top 65 on 'bell' (stressed), range 5, pitches 4, run 3, end 18, key 'bell' on the beat 18
+     kinds: top up, more pitches, key syllable onto the beat, line end shorter, rhythm changed
+  Bridge 4: she took the rope in both her hands
+     set aside: top 62 on 'took' (stressed), range 3, pitches 3, run 3, end 6, key 'hands' on the beat 6
+     kept:      top 67 on 'rope' (stressed), range 5, pitches 4, run 3, end 18, key 'hands' on the beat 18
+     kinds: top up, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Bridge 5: again the split note went
+     set aside: top 69 on 'again' (stressed), range 7, pitches 4, run 2, end 18, key 'went' off the beat 18
+     kept:      top 67 on 'note' (stressed), range 3, pitches 3, run 3, end 6, key 'went' off the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, line end shorter
+  Bridge 6: out over roofs and frozen fields
+     set aside: top 67 on 'over' (stressed), range 3, pitches 3, run 3, end 6, key 'fields' off the beat 6
+     kept:      top 67 on 'over' (stressed), range 5, pitches 4, run 3, end 18, key 'fields' on the beat 18
+     kinds: more pitches, wider, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Bridge 7: and doors came open down the valley
+     set aside: top 69 on 'down' (stressed), range 7, pitches 5, run 3, end 6, key 'valley' on the beat 6
+     kept:      top 69 on 'doors' (stressed), range 5, pitches 3, run 2, end 6, key 'valley' on the beat 6
+     kinds: shorter repeated run, fewer pitches, narrower, rhythm changed
+  Bridge 8: farther out than it had ever reached
+     set aside: top 71 on 'reached' (stressed), range 6, pitches 4, run 3, end 18, key 'reached' on the beat 18
+     kept:      top 71 on 'reached' (stressed), range 9, pitches 6, run 2, end 18, key 'reached' on the beat 18
+     kinds: shorter repeated run, more pitches, wider
+  Chorus 3 1: close enough to know the tune
+     set aside: top 64 on 'know' (stressed), range 4, pitches 3, run 2, end 24, key 'tune' on the beat 24
+     kept:      top 64 on 'close' (stressed), range 4, pitches 3, run 3, end 24, key 'tune' on the beat 24
+     kinds: longer repeated run, rhythm changed
+  Chorus 3 2: not close enough to call it true
+     set aside: top 69 on 'true' (stressed), range 9, pitches 4, run 2, end 6, key 'true' on the beat 6
+     kept:      top 69 on 'true' (stressed), range 9, pitches 4, run 3, end 6, key 'true' on the beat 6
+     kinds: longer repeated run
+  Chorus 3 3: it never rang in spite of the crack
+     set aside: top 67 on 'crack' (stressed), range 5, pitches 3, run 3, end 12, key 'crack' on the beat 12
+     kept:      top 65 on 'crack' (stressed), range 3, pitches 3, run 2, end 12, key 'crack' on the beat 12
+     kinds: top down, shorter repeated run, narrower, rhythm changed
+  Chorus 3 4: it rang through its breaking
+     set aside: top 72 on 'through', range 8, pitches 3, run 2, end 6, key 'breaking' on the beat 24
+     kept:      top 72 on 'through', range 8, pitches 3, run 2, end 6, key 'breaking' on the beat 24
+     kinds: rhythm changed
+  Tag 1: the crack runs up bronze
+     set aside: top 62 on 'runs' (stressed), range 5, pitches 3, run 2, end 12, key 'bronze' on the beat 12
+     kept:      top 62 on 'runs' (stressed), range 2, pitches 2, run 3, end 12, key 'bronze' on the beat 12
+     kinds: longer repeated run, fewer pitches, narrower, rhythm changed
+  Tag 2: the bell rings
+     set aside: top 62 on 'rings' (stressed), range 2, pitches 2, run 2, end 42, key 'rings' off the beat 42
+     kept:      top 62 on 'bell' (stressed), range 2, pitches 2, run 1, end 30, key 'rings' on the beat 30
+     kinds: shorter repeated run, key syllable onto the beat, line end shorter, rhythm changed
+  tally: rhythm changed 25, fewer pitches 12, narrower 12, longer repeated run 11, top down 9, more pitches 8, wider 8, key syllable onto the beat 7, line end shorter 7, shorter repeated run 6, top up 5, key syllable longer 2, line end longer 2
+== song29seed (f10477ea1784 set aside, revision1 kept): 3 of 32 lines differ; section tops changed: Verse 1 68->70
+  Verse 1 1: the voice that said let there be light
+     set aside: top 68 on 'said' (stressed), range 7, pitches 4, run 3, end 12, key 'light' on the beat 12
+     kept:      top 70 on 'light' (stressed), range 7, pitches 3, run 5, end 18, key 'light' on the beat 18
+     kinds: top up, longer repeated run, fewer pitches, key syllable longer, line end longer, rhythm changed
+  Verse 2 1: she'll soften bread and say it
+     set aside: top 68 on 'say' (stressed), range 5, pitches 4, run 2, end 12, key 'bread' on the beat 12
+     kept:      top 70 on 'bread' (stressed), range 7, pitches 3, run 5, end 18, key 'bread' on the beat 18
+     kinds: top up, longer repeated run, fewer pitches, wider, key syllable longer, line end longer, rhythm changed
+  Verse 3 1: the tongue that thundered on mount
+     set aside: top 70 on 'tongue' (stressed), range 9, pitches 5, run 3, end 12, key 'mount' on the beat 12
+     kept:      top 70 on 'mount' (stressed), range 7, pitches 3, run 5, end 18, key 'mount' on the beat 18
+     kinds: longer repeated run, fewer pitches, narrower, key syllable longer, line end longer
+  tally: longer repeated run 3, fewer pitches 3, key syllable longer 3, line end longer 3, top up 2, rhythm changed 2, wider 1, narrower 1
+== song51 (b121d283f86f set aside, 89e71513033a kept): 58 of 64 lines differ; section tops changed: Verse 1 59->57, Pre 1 61->57, Pre 2 61->59, Pre 3 61->59, Tag 59->54
+  Verse 1 1: there's a chair in the waiting room white under light
+     set aside: top 59 on 'waiting' (stressed), range 10, pitches 6, run 3, end 9, key 'light' off the beat 9
+     kept:      top 54 on 'there's', range 7, pitches 5, run 3, end 12, key 'light' on the beat 12
+     kinds: top down, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 2: where the clock on wall forgets how to move
+     set aside: top 57 on 'where', range 10, pitches 5, run 3, end 9, key 'move' on the beat 9
+     kept:      top 57 on 'where', range 7, pitches 5, run 2, end 12, key 'move' on the beat 12
+     kinds: shorter repeated run, narrower, key syllable longer, line end longer, rhythm changed
+  Verse 1 3: a second stretched thin like wire pulled tight
+     set aside: top 54 on 'wire' (stressed), range 7, pitches 5, run 4, end 9, key 'tight' off the beat 9
+     kept:      top 54 on 'a', range 5, pitches 4, run 4, end 12, key 'tight' on the beat 12
+     kinds: fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 4: the tv on mute with somebody's news
+     set aside: top 54 on 'with', range 7, pitches 5, run 2, end 6, key 'news' off the beat 6
+     kept:      top 57 on 'the', range 10, pitches 6, run 2, end 12, key 'news' off the beat 12
+     kinds: top up, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Pre 1 1: the coffee's gone cold in paper cup
+     set aside: top 61 on 'in', range 12, pitches 5, run 3, end 12, key 'cup' on the beat 12
+     kept:      top 57 on 'the', range 3, pitches 3, run 2, end 12, key 'cup' on the beat 12
+     kinds: top down, shorter repeated run, fewer pitches, narrower, rhythm changed
+  Pre 1 2: and nobody's called my name
+     set aside: top 59 on 'and', range 7, pitches 5, run 1, end 12, key 'name' on the beat 12
+     kept:      top 57 on 'and', range 3, pitches 3, run 2, end 6, key 'name' on the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Chorus 1 1: every hour is a wire
+     set aside: top 59 on 'every' (stressed), range 2, pitches 2, run 6, end 12, key 'wire' on the beat 12
+     kept:      top 61 on 'is', range 7, pitches 3, run 3, end 9, key 'wire' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, line end shorter
+  Chorus 1 2: run from the cradle to stone
+     set aside: top 59 on 'run' (stressed), range 3, pitches 3, run 6, end 12, key 'stone' on the beat 12
+     kept:      top 61 on 'run' (stressed), range 5, pitches 4, run 1, end 9, key 'stone' off the beat 9
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 1 3: it hums in the dark of house
+     set aside: top 59 on 'the', range 7, pitches 3, run 2, end 12, key 'house' off the beat 12
+     kept:      top 57 on 'it', range 5, pitches 3, run 2, end 6, key 'house' on the beat 6
+     kinds: top down, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Chorus 1 4: it rings with every voice you've known
+     set aside: top 59 on 'it', range 2, pitches 2, run 1, end 12, key 'known' on the beat 12
+     kept:      top 61 on 'rings' (stressed), range 9, pitches 4, run 3, end 9, key 'known' off the beat 9
+     kinds: top up, top onto a stress, longer repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 1 5: i have felt every one
+     set aside: top 54 on 'i', range 2, pitches 2, run 1, end 12, key 'one' on the beat 12
+     kept:      top 57 on 'have', range 7, pitches 4, run 1, end 6, key 'one' off the beat 6
+     kinds: top up, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 1 6: the long ones in that white walled room
+     set aside: top 59 on 'in', range 7, pitches 3, run 2, end 6, key 'room' off the beat 6
+     kept:      top 61 on 'long' (stressed), range 9, pitches 4, run 3, end 9, key 'room' off the beat 9
+     kinds: top up, top onto a stress, longer repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Chorus 1 7: and somewhere in the stillness
+     set aside: top 61 on 'somewhere', range 4, pitches 3, run 2, end 12, key 'stillness' on the beat 12
+     kept:      top 59 on 'stillness' (stressed), range 5, pitches 3, run 3, end 9, key 'stillness' on the beat 6
+     kinds: top down, top onto a stress, longer repeated run, wider, line end shorter, rhythm changed
+  Verse 2 1: there's a laugh at table on warm afternoon
+     set aside: top 59 on 'table' (stressed), range 10, pitches 6, run 3, end 9, key 'afternoon' off the beat 9
+     kept:      top 54 on 'there's', range 7, pitches 5, run 4, end 12, key 'afternoon' on the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 2: where the hours slip by like water through hands
+     set aside: top 57 on 'where', range 10, pitches 6, run 3, end 9, key 'hands' on the beat 9
+     kept:      top 57 on 'where', range 3, pitches 3, run 2, end 12, key 'hands' on the beat 12
+     kinds: shorter repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Verse 2 3: you look up and the light's gone halfway round room
+     set aside: top 54 on 'halfway', range 7, pitches 5, run 3, end 6, key 'room' off the beat 6
+     kept:      top 54 on 'you', range 7, pitches 5, run 2, end 12, key 'room' on the beat 12
+     kinds: shorter repeated run, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 4: and nobody noticed planned
+     set aside: top 54 on 'and', range 7, pitches 5, run 2, end 9, key 'planned' off the beat 9
+     kept:      top 59 on 'nobody' (stressed), range 12, pitches 7, run 2, end 9, key 'planned' off the beat 9
+     kinds: top up, top onto a stress, more pitches, wider, rhythm changed
+  Pre 2 1: the ice is all water in glasses
+     set aside: top 61 on 'water', range 12, pitches 6, run 3, end 12, key 'glasses' off the beat 6
+     kept:      top 59 on 'ice' (stressed), range 7, pitches 5, run 2, end 9, key 'glasses' off the beat 3
+     kinds: top down, top onto a stress, shorter repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Pre 2 2: and nobody wants to go
+     set aside: top 59 on 'and', range 7, pitches 4, run 1, end 12, key 'go' off the beat 12
+     kept:      top 59 on 'nobody' (stressed), range 5, pitches 3, run 3, end 6, key 'go' on the beat 6
+     kinds: top onto a stress, longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Chorus 2 1: every hour is a wire
+     set aside: top 59 on 'every' (stressed), range 2, pitches 2, run 6, end 12, key 'wire' on the beat 12
+     kept:      top 61 on 'is', range 7, pitches 3, run 3, end 9, key 'wire' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, line end shorter
+  Chorus 2 2: run from the cradle to stone
+     set aside: top 59 on 'run' (stressed), range 3, pitches 3, run 6, end 6, key 'stone' on the beat 6
+     kept:      top 61 on 'run' (stressed), range 5, pitches 4, run 1, end 9, key 'stone' off the beat 9
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 3: it hums in the dark of house
+     set aside: top 59 on 'the', range 7, pitches 3, run 2, end 6, key 'house' off the beat 6
+     kept:      top 57 on 'it', range 5, pitches 3, run 2, end 9, key 'house' on the beat 9
+     kinds: top down, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 4: it rings with every voice you've known
+     set aside: top 59 on 'it', range 2, pitches 2, run 1, end 12, key 'known' on the beat 12
+     kept:      top 61 on 'rings' (stressed), range 9, pitches 4, run 3, end 6, key 'known' off the beat 6
+     kinds: top up, top onto a stress, longer repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 2 5: i have lived every one
+     set aside: top 57 on 'every' (stressed), range 7, pitches 4, run 2, end 12, key 'one' off the beat 12
+     kept:      top 57 on 'have', range 7, pitches 4, run 2, end 6, key 'one' off the beat 6
+     kinds: line end shorter, rhythm changed
+  Chorus 2 6: the ones that went like afternoon
+     set aside: top 59 on 'went' (stressed), range 7, pitches 3, run 2, end 12, key 'afternoon' off the beat 12
+     kept:      top 61 on 'that', range 9, pitches 4, run 3, end 6, key 'afternoon' off the beat 6
+     kinds: top up, longer repeated run, more pitches, wider, line end shorter, rhythm changed
+  Chorus 2 7: and somewhere in the stillness
+     set aside: top 61 on 'somewhere', range 4, pitches 3, run 2, end 12, key 'stillness' on the beat 12
+     kept:      top 59 on 'stillness' (stressed), range 5, pitches 3, run 3, end 9, key 'stillness' on the beat 6
+     kinds: top down, top onto a stress, longer repeated run, wider, line end shorter, rhythm changed
+  Verse 3 1: there's a roar that hits before you know it's real
+     set aside: top 59 on 'you', range 12, pitches 6, run 2, end 9, key 'real' off the beat 9
+     kept:      top 54 on 'there's', range 7, pitches 5, run 3, end 6, key 'real' on the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 3 2: sixty thousand strangers and your feet leave the ground
+     set aside: top 57 on 'sixty' (stressed), range 10, pitches 5, run 3, end 9, key 'ground' on the beat 9
+     kept:      top 59 on 'sixty', range 9, pitches 6, run 1, end 9, key 'ground' on the beat 9
+     kinds: top up, shorter repeated run, more pitches, narrower, rhythm changed
+  Verse 3 3: your hands find before heart can feel
+     set aside: top 54 on 'heart' (stressed), range 7, pitches 5, run 2, end 9, key 'feel' off the beat 9
+     kept:      top 54 on 'your', range 5, pitches 4, run 4, end 12, key 'feel' on the beat 12
+     kinds: longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 3 4: and for one held breath the clock makes no sound
+     set aside: top 52 on 'breath' (stressed), range 3, pitches 3, run 4, end 9, key 'sound' off the beat 9
+     kept:      top 57 on 'and', range 10, pitches 6, run 2, end 12, key 'sound' off the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Pre 3 1: the bleachers shake under stamping
+     set aside: top 61 on 'under', range 12, pitches 5, run 3, end 12, key 'stamping' off the beat 6
+     kept:      top 59 on 'bleachers' (stressed), range 5, pitches 4, run 2, end 9, key 'stamping' off the beat 3
+     kinds: top down, top onto a stress, shorter repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Pre 3 2: and the lights come up like day
+     set aside: top 59 on 'and', range 7, pitches 4, run 3, end 12, key 'day' on the beat 12
+     kept:      top 59 on 'lights' (stressed), range 7, pitches 5, run 2, end 9, key 'day' off the beat 9
+     kinds: top onto a stress, shorter repeated run, more pitches, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 3 1: every hour is a wire
+     set aside: top 59 on 'every' (stressed), range 2, pitches 2, run 6, end 12, key 'wire' on the beat 12
+     kept:      top 61 on 'is', range 7, pitches 3, run 3, end 9, key 'wire' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, line end shorter
+  Chorus 3 2: run from the cradle to stone
+     set aside: top 59 on 'run' (stressed), range 3, pitches 3, run 6, end 12, key 'stone' on the beat 12
+     kept:      top 61 on 'run' (stressed), range 5, pitches 4, run 1, end 6, key 'stone' off the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 3 3: it hums in the dark of house
+     set aside: top 59 on 'the', range 7, pitches 3, run 2, end 6, key 'house' off the beat 6
+     kept:      top 57 on 'it', range 5, pitches 3, run 2, end 9, key 'house' on the beat 9
+     kinds: top down, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 3 4: it rings with every voice you've known
+     set aside: top 59 on 'it', range 2, pitches 2, run 1, end 12, key 'known' on the beat 12
+     kept:      top 61 on 'rings' (stressed), range 9, pitches 4, run 3, end 9, key 'known' off the beat 9
+     kinds: top up, top onto a stress, longer repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 3 5: i have carried every one
+     set aside: top 57 on 'carried' (stressed), range 5, pitches 3, run 2, end 6, key 'one' on the beat 6
+     kept:      top 57 on 'have', range 7, pitches 4, run 2, end 3, key 'one' off the beat 3
+     kinds: more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Chorus 3 6: the ones where strangers sang in tune
+     set aside: top 59 on 'in', range 7, pitches 4, run 2, end 6, key 'tune' off the beat 6
+     kept:      top 59 on 'the', range 7, pitches 4, run 2, end 6, key 'tune' off the beat 6
+     kinds: rhythm changed
+  Chorus 3 7: and somewhere in the stillness
+     set aside: top 61 on 'somewhere', range 4, pitches 3, run 2, end 6, key 'stillness' on the beat 12
+     kept:      top 59 on 'stillness' (stressed), range 5, pitches 3, run 3, end 9, key 'stillness' on the beat 6
+     kinds: top down, top onto a stress, longer repeated run, wider, line end longer, rhythm changed
+  Verse 4 1: then in a single second something gave way
+     set aside: top 59 on 'second' (stressed), range 12, pitches 6, run 1, end 9, key 'way' on the beat 9
+     kept:      top 57 on 'single' (stressed), range 10, pitches 5, run 2, end 12, key 'way' off the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Verse 4 2: the way a fever breaks at three ayem
+     set aside: top 57 on 'the', range 10, pitches 5, run 2, end 9, key 'ayem' on the beat 9
+     kept:      top 59 on 'fever' (stressed), range 7, pitches 4, run 2, end 9, key 'ayem' on the beat 9
+     kinds: top up, top onto a stress, fewer pitches, narrower, rhythm changed
+  Verse 4 3: the sheets gone cold and window going gray
+     set aside: top 54 on 'window', range 7, pitches 5, run 2, end 9, key 'gray' off the beat 9
+     kept:      top 54 on 'the', range 7, pitches 5, run 2, end 12, key 'gray' on the beat 12
+     kinds: key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 4 4: and i could hear the birds again
+     set aside: top 54 on 'birds' (stressed), range 7, pitches 5, run 2, end 9, key 'again' off the beat 9
+     kept:      top 57 on 'and', range 10, pitches 5, run 2, end 12, key 'again' off the beat 12
+     kinds: top up, wider, key syllable longer, line end longer, rhythm changed
+  Bridge 1: the light came in all at once
+     set aside: top 52 on 'all', range 2, pitches 2, run 4, end 12, key 'once' on the beat 12
+     kept:      top 54 on 'all', range 5, pitches 3, run 3, end 12, key 'once' off the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, rhythm changed
+  Bridge 2: and i put the clock down
+     set aside: top 54 on 'down' (stressed), range 4, pitches 3, run 4, end 12, key 'down' on the beat 12
+     kept:      top 54 on 'down' (stressed), range 5, pitches 4, run 2, end 6, key 'down' off the beat 6
+     kinds: shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Bridge 3: every wall i'd built against the waiting
+     set aside: top 54 on 'every', range 9, pitches 5, run 1, end 6, key 'waiting' off the beat 6
+     kept:      top 54 on 'i'd', range 5, pitches 4, run 3, end 12, key 'waiting' on the beat 6
+     kinds: longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end longer, rhythm changed
+  Bridge 4: came apart and let me out
+     set aside: top 57 on 'came' (stressed), range 10, pitches 5, run 1, end 6, key 'out' off the beat 6
+     kept:      top 57 on 'came' (stressed), range 12, pitches 4, run 3, end 6, key 'out' on the beat 6
+     kinds: longer repeated run, fewer pitches, wider, key syllable onto the beat, rhythm changed
+  Bridge 5: the clock still ticking in dark
+     set aside: top 52 on 'in', range 3, pitches 3, run 4, end 24, key 'dark' on the beat 24
+     kept:      top 54 on 'ticking', range 5, pitches 3, run 3, end 12, key 'dark' on the beat 12
+     kinds: top up, shorter repeated run, wider, line end shorter, rhythm changed
+  Bridge 6: i can hear it and not count
+     set aside: top 54 on 'and', range 2, pitches 2, run 4, end 12, key 'count' on the beat 12
+     kept:      top 54 on 'count' (stressed), range 8, pitches 5, run 2, end 12, key 'count' off the beat 12
+     kinds: top onto a stress, shorter repeated run, more pitches, wider, key syllable off the beat, rhythm changed
+  Bridge 8: and none of it was wasted
+     set aside: top 50 on 'and', range 3, pitches 2, run 6, end 12, key 'wasted' on the beat 6
+     kept:      top 55 on 'and', range 5, pitches 3, run 1, end 12, key 'wasted' off the beat 18
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, rhythm changed
+  Last Chorus 1: every hour is a wire
+     set aside: top 59 on 'every' (stressed), range 2, pitches 2, run 6, end 6, key 'wire' on the beat 12
+     kept:      top 61 on 'is', range 7, pitches 3, run 3, end 9, key 'wire' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, line end longer
+  Last Chorus 2: run from the cradle to stone
+     set aside: top 59 on 'run' (stressed), range 3, pitches 3, run 6, end 12, key 'stone' on the beat 12
+     kept:      top 61 on 'run' (stressed), range 5, pitches 4, run 1, end 9, key 'stone' off the beat 9
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Last Chorus 3: it hums in the dark of house
+     set aside: top 59 on 'the', range 7, pitches 3, run 2, end 12, key 'house' off the beat 12
+     kept:      top 57 on 'it', range 5, pitches 3, run 2, end 6, key 'house' on the beat 6
+     kinds: top down, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Last Chorus 4: it rings with every voice you've known
+     set aside: top 59 on 'it', range 2, pitches 2, run 1, end 12, key 'known' on the beat 12
+     kept:      top 61 on 'rings' (stressed), range 9, pitches 4, run 3, end 9, key 'known' off the beat 9
+     kinds: top up, top onto a stress, longer repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Last Chorus 5: i have carried every one
+     set aside: top 54 on 'i', range 5, pitches 3, run 5, end 12, key 'one' on the beat 12
+     kept:      top 57 on 'carried' (stressed), range 7, pitches 4, run 2, end 9, key 'one' off the beat 9
+     kinds: top up, top onto a stress, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Last Chorus 6: and every one i thought i'd lose
+     set aside: top 59 on 'one', range 10, pitches 4, run 2, end 6, key 'lose' off the beat 6
+     kept:      top 61 on 'every' (stressed), range 9, pitches 5, run 3, end 9, key 'lose' off the beat 9
+     kinds: top up, top onto a stress, longer repeated run, more pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Last Chorus 7: and somewhere in the stillness
+     set aside: top 62 on 'somewhere', range 5, pitches 3, run 2, end 12, key 'stillness' on the beat 12
+     kept:      top 59 on 'stillness' (stressed), range 4, pitches 3, run 3, end 9, key 'stillness' on the beat 6
+     kinds: top down, top onto a stress, longer repeated run, narrower, line end shorter, rhythm changed
+  Tag 1: there's a chair in the waiting room white under light
+     set aside: top 59 on 'waiting' (stressed), range 10, pitches 6, run 3, end 6, key 'light' off the beat 6
+     kept:      top 54 on 'there's', range 7, pitches 5, run 3, end 12, key 'light' on the beat 12
+     kinds: top down, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  tally: rhythm changed 54, wider 30, line end shorter 28, more pitches 27, top up 26, narrower 23, shorter repeated run 23, line end longer 21, key syllable longer 19, longer repeated run 19, top onto a stress 18, top down 17, key syllable off the beat 17, fewer pitches 16, key syllable onto the beat 15
+== song45 (10c3fce99da2 set aside, 10c3fce99da2_edited kept): 4 of 26 lines differ; section tops changed: none
+  Chorus 1 2: you're only in the next room
+     set aside: top 60 on 'you're', range 8, pitches 5, run 1, end 6, key 'room' on the beat 6
+     kept:      top 62 on 'you're', range 10, pitches 5, run 1, end 24, key 'room' on the beat 24
+     kinds: top up, wider, key syllable longer, line end longer, rhythm changed
+  Verse 2 1: i knew the room before they let us in
+     set aside: top 57 on 'us', range 5, pitches 3, run 8, end 6, key 'in' off the beat 6
+     kept:      top 57 on 'us', range 7, pitches 5, run 2, end 6, key 'in' off the beat 6
+     kinds: shorter repeated run, more pitches, wider
+  Chorus 2 2: you're only in the next room
+     set aside: top 60 on 'you're', range 8, pitches 5, run 1, end 6, key 'room' on the beat 6
+     kept:      top 62 on 'you're', range 10, pitches 5, run 1, end 24, key 'room' on the beat 24
+     kinds: top up, wider, key syllable longer, line end longer, rhythm changed
+  Last Chorus 2: you were only in the next room
+     set aside: top 60 on 'you', range 8, pitches 5, run 1, end 6, key 'room' off the beat 6
+     kept:      top 62 on 'you', range 10, pitches 6, run 1, end 24, key 'room' on the beat 24
+     kinds: top up, more pitches, wider, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  tally: wider 4, top up 3, key syllable longer 3, line end longer 3, rhythm changed 3, more pitches 2, shorter repeated run 1, key syllable onto the beat 1
+== song43 (840d7b4af214 set aside, dc24946f27cb kept): 34 of 34 lines differ; section tops changed: Verse 1 60->64, Pre 1 60->64, Chorus 1 65->67, Post 1 65->67, Verse 2 60->64, Pre 2 60->65, Chorus 2 65->67, Post 2 65->67, Bridge 62->65, Last Chorus 65->67, Post 3 62->65
+  Verse 1 1: we paid cash kept our heads down past the sign
+     set aside: top 60 on 'we', range 1, pitches 2, run 8, end 12, key 'sign' on the beat 12
+     kept:      top 64 on 'the', range 14, pitches 7, run 2, end 6, key 'sign' off the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Verse 1 2: you read the rules out loud and laughed at each
+     set aside: top 60 on 'you', range 1, pitches 2, run 8, end 12, key 'each' on the beat 12
+     kept:      top 64 on 'at', range 14, pitches 7, run 2, end 6, key 'each' off the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Verse 1 3: you snapped a picture said it's mine
+     set aside: top 60 on 'mine' (stressed), range 10, pitches 5, run 3, end 6, key 'mine' off the beat 6
+     kept:      top 64 on 'you', range 4, pitches 3, run 2, end 6, key 'mine' off the beat 6
+     kinds: top up, shorter repeated run, fewer pitches, narrower, rhythm changed
+  Verse 1 4: like you'd need proof of every breach
+     set aside: top 60 on 'breach' (stressed), range 10, pitches 5, run 3, end 12, key 'breach' off the beat 12
+     kept:      top 64 on 'you'd', range 5, pitches 4, run 2, end 6, key 'breach' on the beat 6
+     kinds: top up, shorter repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Pre 1 1: you pulled my mask down broke the first
+     set aside: top 60 on 'my', range 7, pitches 4, run 3, end 12, key 'first' off the beat 6
+     kept:      top 64 on 'down' (stressed), range 9, pitches 5, run 2, end 24, key 'first' on the beat 24
+     kinds: top up, top onto a stress, shorter repeated run, more pitches, wider, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Pre 1 2: your mouth a red pen crossing out the rest
+     set aside: top 60 on 'your', range 5, pitches 2, run 8, end 6, key 'rest' off the beat 6
+     kept:      top 64 on 'pen' (stressed), range 9, pitches 5, run 2, end 6, key 'rest' on the beat 6
+     kinds: top up, top onto a stress, shorter repeated run, more pitches, wider, key syllable onto the beat, rhythm changed
+  Chorus 1 1: let them have the screen we've got seats
+     set aside: top 60 on 'let' (stressed), range 7, pitches 3, run 4, end 12, key 'seats' off the beat 12
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 12, key 'seats' on the beat 12
+     kinds: top up, shorter repeated run, narrower, key syllable onto the beat, rhythm changed
+  Chorus 1 2: let them fake it we don't have to
+     set aside: top 60 on 'them', range 5, pitches 2, run 7, end 12, key 'to' on the beat 12
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 6, key 'to' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, narrower, line end shorter, rhythm changed
+  Chorus 1 3: blue movie
+     set aside: top 65 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: top up, line end shorter
+  Chorus 1 4: starring nobody but you
+     set aside: top 65 on 'starring' (stressed), range 8, pitches 3, run 3, end 18, key 'you' off the beat 18
+     kept:      top 67 on 'nobody' (stressed), range 8, pitches 4, run 2, end 12, key 'you' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, key syllable onto the beat, line end shorter, rhythm changed
+  Post 1 1: blue movie
+     set aside: top 65 on 'blue' (stressed), range 3, pitches 3, run 3, end 12, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 24, key 'movie' on the beat 6
+     kinds: top up, line end longer
+  Post 1 2: no one else in the blue movie
+     set aside: top 64 on 'blue' (stressed), range 4, pitches 3, run 5, end 12, key 'movie' on the beat 6
+     kept:      top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 9, key 'movie' on the beat 6
+     kinds: top up, narrower, line end shorter
+  Verse 2 1: black pleather sweating cold to heat
+     set aside: top 60 on 'black' (stressed), range 0, pitches 1, run 8, end 6, key 'heat' off the beat 6
+     kept:      top 64 on 'to', range 12, pitches 5, run 3, end 6, key 'heat' off the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, rhythm changed
+  Verse 2 2: you climb me while the speakers moan
+     set aside: top 60 on 'you', range 0, pitches 1, run 8, end 6, key 'moan' on the beat 6
+     kept:      top 62 on 'you', range 12, pitches 5, run 1, end 12, key 'moan' off the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 3: the blue light licks you beat by
+     set aside: top 60 on 'beat' (stressed), range 10, pitches 5, run 2, end 12, key 'beat' off the beat 12
+     kept:      top 64 on 'the', range 4, pitches 3, run 3, end 12, key 'beat' off the beat 6
+     kinds: top up, longer repeated run, fewer pitches, narrower, rhythm changed
+  Verse 2 4: the blonde up there is on her own
+     set aside: top 60 on 'own' (stressed), range 10, pitches 6, run 1, end 12, key 'own' off the beat 12
+     kept:      top 64 on 'blonde' (stressed), range 4, pitches 3, run 3, end 12, key 'own' on the beat 12
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable onto the beat, rhythm changed
+  Pre 2 1: somebody shifts two rows behind
+     set aside: top 60 on 'somebody', range 7, pitches 3, run 4, end 12, key 'behind' on the beat 12
+     kept:      top 62 on 'somebody', range 7, pitches 3, run 2, end 6, key 'behind' off the beat 6
+     kinds: top up, shorter repeated run, key syllable off the beat, line end shorter, rhythm changed
+  Pre 2 2: you bite my shoulder laugh and climb
+     set aside: top 60 on 'you', range 5, pitches 3, run 5, end 12, key 'climb' on the beat 12
+     kept:      top 65 on 'laugh' (stressed), range 12, pitches 7, run 1, end 24, key 'climb' off the beat 24
+     kinds: top up, top onto a stress, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 1: let them have the screen we've got seats
+     set aside: top 60 on 'let' (stressed), range 7, pitches 3, run 4, end 12, key 'seats' off the beat 12
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 9, key 'seats' on the beat 9
+     kinds: top up, shorter repeated run, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Chorus 2 2: let them fake it we don't have to
+     set aside: top 60 on 'them', range 5, pitches 2, run 7, end 18, key 'to' on the beat 18
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 12, key 'to' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, narrower, line end shorter, rhythm changed
+  Chorus 2 3: blue movie
+     set aside: top 65 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: top up, line end shorter
+  Chorus 2 4: starring nobody but you
+     set aside: top 65 on 'starring' (stressed), range 8, pitches 3, run 3, end 6, key 'you' off the beat 6
+     kept:      top 67 on 'nobody' (stressed), range 8, pitches 4, run 2, end 24, key 'you' on the beat 24
+     kinds: top up, shorter repeated run, more pitches, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Post 2 1: blue movie
+     set aside: top 65 on 'blue' (stressed), range 3, pitches 3, run 3, end 12, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 24, key 'movie' on the beat 6
+     kinds: top up, line end longer
+  Post 2 2: no one else in the blue movie
+     set aside: top 64 on 'blue' (stressed), range 4, pitches 3, run 5, end 12, key 'movie' on the beat 6
+     kept:      top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 9, key 'movie' on the beat 6
+     kinds: top up, narrower, line end shorter
+  Bridge 1: don't let the house lights come up yet
+     set aside: top 60 on 'don't' (stressed), range 10, pitches 4, run 2, end 9, key 'yet' on the beat 9
+     kept:      top 64 on 'up' (stressed), range 7, pitches 3, run 5, end 12, key 'yet' off the beat 12
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Bridge 2: don't let the credits start to roll
+     set aside: top 62 on 'roll', range 5, pitches 3, run 4, end 9, key 'roll' off the beat 6
+     kept:      top 65 on 'don't' (stressed), range 5, pitches 3, run 5, end 6, key 'roll' on the beat 6
+     kinds: top up, top onto a stress, longer repeated run, key syllable onto the beat, line end shorter, rhythm changed
+  Bridge 3: i'll know you like a tongue still knows
+     set aside: top 62 on 'like', range 10, pitches 5, run 2, end 12, key 'knows' on the beat 12
+     kept:      top 65 on 'i'll', range 5, pitches 4, run 2, end 12, key 'knows' on the beat 12
+     kinds: top up, fewer pitches, narrower, rhythm changed
+  Bridge 4: the empty socket of a tooth
+     set aside: top 60 on 'the', range 10, pitches 4, run 2, end 6, key 'tooth' on the beat 6
+     kept:      top 64 on 'a', range 7, pitches 3, run 5, end 12, key 'tooth' off the beat 12
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Last Chorus 1: let them have the screen we've got seats
+     set aside: top 60 on 'let' (stressed), range 7, pitches 3, run 4, end 12, key 'seats' off the beat 12
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 24, key 'seats' on the beat 24
+     kinds: top up, shorter repeated run, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Last Chorus 2: let them fake it we don't have to
+     set aside: top 60 on 'them', range 5, pitches 2, run 7, end 6, key 'to' on the beat 6
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 6, key 'to' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, narrower, rhythm changed
+  Last Chorus 3: blue movie
+     set aside: top 65 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: top up, line end shorter
+  Last Chorus 4: starring only me and you
+     set aside: top 65 on 'starring' (stressed), range 8, pitches 3, run 3, end 18, key 'you' off the beat 18
+     kept:      top 67 on 'only' (stressed), range 8, pitches 4, run 2, end 9, key 'you' on the beat 9
+     kinds: top up, shorter repeated run, more pitches, key syllable onto the beat, line end shorter, rhythm changed
+  Post 3 1: the film still loops there isn't any screen
+     set aside: top 62 on 'loops' (stressed), range 5, pitches 4, run 2, end 6, key 'screen' off the beat 6
+     kept:      top 65 on 'isn't', range 5, pitches 2, run 6, end 9, key 'screen' on the beat 9
+     kinds: top up, longer repeated run, fewer pitches, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Post 3 2: you climb me still scene after
+     set aside: top 60 on 'you', range 3, pitches 2, run 3, end 24, key 'scene' off the beat 24
+     kept:      top 64 on 'me', range 7, pitches 5, run 2, end 24, key 'scene' on the beat 24
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable onto the beat, rhythm changed
+  tally: top up 34, rhythm changed 27, shorter repeated run 20, line end shorter 15, narrower 15, more pitches 14, key syllable onto the beat 13, line end longer 10, wider 8, fewer pitches 8, key syllable longer 8, key syllable off the beat 7, longer repeated run 6, top onto a stress 4
+== song43 (8c54529c4c9d set aside, dc24946f27cb kept): 34 of 34 lines differ; section tops changed: Verse 1 60->64, Pre 1 60->64, Verse 2 60->64, Pre 2 60->65, Bridge 67->65, Post 3 60->65
+  Verse 1 1: we paid cash kept our heads down past the sign
+     set aside: top 60 on 'paid' (stressed), range 7, pitches 4, run 1, end 18, key 'sign' on the beat 18
+     kept:      top 64 on 'the', range 14, pitches 7, run 2, end 6, key 'sign' off the beat 6
+     kinds: top up, longer repeated run, more pitches, wider, key syllable off the beat, line end shorter, rhythm changed
+  Verse 1 2: you read the rules out loud and laughed at each
+     set aside: top 60 on 'rules' (stressed), range 7, pitches 4, run 3, end 6, key 'each' on the beat 6
+     kept:      top 64 on 'at', range 14, pitches 7, run 2, end 6, key 'each' off the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, rhythm changed
+  Verse 1 3: you snapped a picture said it's mine
+     set aside: top 60 on 'you', range 5, pitches 3, run 1, end 6, key 'mine' on the beat 6
+     kept:      top 64 on 'you', range 4, pitches 3, run 2, end 6, key 'mine' off the beat 6
+     kinds: top up, longer repeated run, narrower, key syllable off the beat, rhythm changed
+  Verse 1 4: like you'd need proof of every breach
+     set aside: top 60 on 'need' (stressed), range 7, pitches 4, run 3, end 6, key 'breach' on the beat 6
+     kept:      top 64 on 'you'd', range 5, pitches 4, run 2, end 6, key 'breach' on the beat 6
+     kinds: top up, shorter repeated run, narrower, rhythm changed
+  Pre 1 1: you pulled my mask down broke the first
+     set aside: top 60 on 'you', range 10, pitches 4, run 2, end 12, key 'first' off the beat 12
+     kept:      top 64 on 'down' (stressed), range 9, pitches 5, run 2, end 24, key 'first' on the beat 24
+     kinds: top up, top onto a stress, more pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Pre 1 2: your mouth a red pen crossing out the rest
+     set aside: top 60 on 'your', range 10, pitches 5, run 2, end 6, key 'rest' on the beat 6
+     kept:      top 64 on 'pen' (stressed), range 9, pitches 5, run 2, end 6, key 'rest' on the beat 6
+     kinds: top up, top onto a stress, narrower
+  Chorus 1 1: let them have the screen we've got seats
+     set aside: top 64 on 'the', range 12, pitches 5, run 2, end 6, key 'seats' on the beat 6
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 12, key 'seats' on the beat 12
+     kinds: top up, top onto a stress, longer repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Chorus 1 2: let them fake it we don't have to
+     set aside: top 62 on 'them', range 10, pitches 5, run 2, end 12, key 'to' on the beat 12
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 6, key 'to' on the beat 6
+     kinds: top up, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Chorus 1 3: blue movie
+     set aside: top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: line end shorter, rhythm changed
+  Chorus 1 4: starring nobody but you
+     set aside: top 67 on 'nobody' (stressed), range 12, pitches 5, run 2, end 12, key 'you' on the beat 12
+     kept:      top 67 on 'nobody' (stressed), range 8, pitches 4, run 2, end 12, key 'you' on the beat 12
+     kinds: fewer pitches, narrower, rhythm changed
+  Post 1 1: blue movie
+     set aside: top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 6, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 24, key 'movie' on the beat 6
+     kinds: line end longer, rhythm changed
+  Post 1 2: no one else in the blue movie
+     set aside: top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 6, key 'movie' on the beat 6
+     kept:      top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 9, key 'movie' on the beat 6
+     kinds: line end longer, rhythm changed
+  Verse 2 1: black pleather sweating cold to heat
+     set aside: top 60 on 'pleather' (stressed), range 7, pitches 4, run 2, end 6, key 'heat' off the beat 6
+     kept:      top 64 on 'to', range 12, pitches 5, run 3, end 6, key 'heat' off the beat 6
+     kinds: top up, longer repeated run, more pitches, wider, rhythm changed
+  Verse 2 2: you climb me while the speakers moan
+     set aside: top 60 on 'me', range 5, pitches 2, run 5, end 6, key 'moan' on the beat 6
+     kept:      top 62 on 'you', range 12, pitches 5, run 1, end 12, key 'moan' off the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 3: the blue light licks you beat by
+     set aside: top 60 on 'the', range 5, pitches 3, run 1, end 6, key 'beat' on the beat 6
+     kept:      top 64 on 'the', range 4, pitches 3, run 3, end 12, key 'beat' off the beat 6
+     kinds: top up, longer repeated run, narrower, key syllable off the beat, line end longer, rhythm changed
+  Verse 2 4: the blonde up there is on her own
+     set aside: top 60 on 'up' (stressed), range 5, pitches 2, run 5, end 6, key 'own' on the beat 6
+     kept:      top 64 on 'blonde' (stressed), range 4, pitches 3, run 3, end 12, key 'own' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Pre 2 1: somebody shifts two rows behind
+     set aside: top 60 on 'somebody' (stressed), range 10, pitches 5, run 2, end 6, key 'behind' on the beat 6
+     kept:      top 62 on 'somebody', range 7, pitches 3, run 2, end 6, key 'behind' off the beat 6
+     kinds: top up, fewer pitches, narrower, key syllable off the beat, rhythm changed
+  Pre 2 2: you bite my shoulder laugh and climb
+     set aside: top 60 on 'you', range 10, pitches 4, run 3, end 12, key 'climb' on the beat 12
+     kept:      top 65 on 'laugh' (stressed), range 12, pitches 7, run 1, end 24, key 'climb' off the beat 24
+     kinds: top up, top onto a stress, shorter repeated run, more pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 1: let them have the screen we've got seats
+     set aside: top 64 on 'the', range 12, pitches 5, run 2, end 12, key 'seats' on the beat 12
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 9, key 'seats' on the beat 9
+     kinds: top up, top onto a stress, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Chorus 2 2: let them fake it we don't have to
+     set aside: top 62 on 'them', range 10, pitches 5, run 2, end 18, key 'to' on the beat 18
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 12, key 'to' on the beat 12
+     kinds: top up, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Chorus 2 3: blue movie
+     set aside: top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: line end shorter, rhythm changed
+  Chorus 2 4: starring nobody but you
+     set aside: top 67 on 'nobody' (stressed), range 12, pitches 5, run 2, end 12, key 'you' on the beat 12
+     kept:      top 67 on 'nobody' (stressed), range 8, pitches 4, run 2, end 24, key 'you' on the beat 24
+     kinds: fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Post 2 1: blue movie
+     set aside: top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 6, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 3, pitches 3, run 3, end 24, key 'movie' on the beat 6
+     kinds: line end longer, rhythm changed
+  Post 2 2: no one else in the blue movie
+     set aside: top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 6, key 'movie' on the beat 6
+     kept:      top 65 on 'blue' (stressed), range 3, pitches 3, run 5, end 9, key 'movie' on the beat 6
+     kinds: line end longer, rhythm changed
+  Bridge 1: don't let the house lights come up yet
+     set aside: top 67 on 'house' (stressed), range 8, pitches 6, run 3, end 9, key 'yet' on the beat 6
+     kept:      top 64 on 'up' (stressed), range 7, pitches 3, run 5, end 12, key 'yet' off the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Bridge 2: don't let the credits start to roll
+     set aside: top 64 on 'credits', range 14, pitches 5, run 4, end 9, key 'roll' on the beat 9
+     kept:      top 65 on 'don't' (stressed), range 5, pitches 3, run 5, end 6, key 'roll' on the beat 6
+     kinds: top up, top onto a stress, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Bridge 3: i'll know you like a tongue still knows
+     set aside: top 64 on 'i'll', range 4, pitches 3, run 2, end 12, key 'knows' on the beat 12
+     kept:      top 65 on 'i'll', range 5, pitches 4, run 2, end 12, key 'knows' on the beat 12
+     kinds: top up, more pitches, wider, rhythm changed
+  Bridge 4: the empty socket of a tooth
+     set aside: top 64 on 'empty', range 5, pitches 4, run 3, end 6, key 'tooth' on the beat 6
+     kept:      top 64 on 'a', range 7, pitches 3, run 5, end 12, key 'tooth' off the beat 12
+     kinds: longer repeated run, fewer pitches, wider, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Last Chorus 1: let them have the screen we've got seats
+     set aside: top 64 on 'the', range 12, pitches 5, run 2, end 12, key 'seats' on the beat 12
+     kept:      top 65 on 'let' (stressed), range 6, pitches 3, run 3, end 24, key 'seats' on the beat 24
+     kinds: top up, top onto a stress, longer repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Last Chorus 2: let them fake it we don't have to
+     set aside: top 62 on 'them', range 10, pitches 5, run 2, end 12, key 'to' on the beat 12
+     kept:      top 64 on 'it', range 4, pitches 3, run 4, end 6, key 'to' on the beat 6
+     kinds: top up, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Last Chorus 3: blue movie
+     set aside: top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 18, key 'movie' on the beat 6
+     kept:      top 67 on 'blue' (stressed), range 5, pitches 4, run 1, end 12, key 'movie' on the beat 6
+     kinds: line end shorter, rhythm changed
+  Last Chorus 4: starring only me and you
+     set aside: top 67 on 'only' (stressed), range 12, pitches 5, run 2, end 12, key 'you' on the beat 12
+     kept:      top 67 on 'only' (stressed), range 8, pitches 4, run 2, end 9, key 'you' on the beat 9
+     kinds: fewer pitches, narrower, line end shorter, rhythm changed
+  Post 3 1: the film still loops there isn't any screen
+     set aside: top 60 on 'the', range 7, pitches 4, run 2, end 6, key 'screen' on the beat 6
+     kept:      top 65 on 'isn't', range 5, pitches 2, run 6, end 9, key 'screen' on the beat 9
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Post 3 2: you climb me still scene after
+     set aside: top 60 on 'you', range 7, pitches 4, run 2, end 24, key 'scene' off the beat 24
+     kept:      top 64 on 'me', range 7, pitches 5, run 2, end 24, key 'scene' on the beat 24
+     kinds: top up, more pitches, key syllable onto the beat, rhythm changed
+  tally: rhythm changed 33, top up 22, narrower 19, line end longer 15, longer repeated run 14, fewer pitches 14, line end shorter 10, key syllable longer 10, more pitches 9, key syllable off the beat 9, wider 7, top onto a stress 7, shorter repeated run 5, key syllable onto the beat 2, top down 1
+== song60 (the re-pick without chant set aside; the chanting pick kept): 40 of 40 lines differ; section tops changed: Chorus 1 54->57, Chorus 2 54->57, Bridge 64->59, Last Chorus 54->57
+  Verse 1 1: nightingale at midnight she don't need a band
+     set aside: top 54 on 'nightingale' (stressed), range 7, pitches 4, run 5, end 18, key 'band' off the beat 18
+     kept:      top 52 on 'nightingale' (stressed), range 2, pitches 2, run 7, end 24, key 'band' on the beat 24
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 2: whale down in the deep end got low hand 
+     set aside: top 54 on 'whale' (stressed), range 7, pitches 5, run 5, end 3, key 'hand' off the beat 3
+     kept:      top 52 on 'whale' (stressed), range 2, pitches 2, run 7, end 6, key 'hand' on the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 3: spring peeper in the ditch with his throat blown wide
+     set aside: top 54 on 'spring' (stressed), range 7, pitches 4, run 5, end 18, key 'wide' off the beat 18
+     kept:      top 54 on 'spring' (stressed), range 4, pitches 3, run 6, end 18, key 'wide' on the beat 18
+     kinds: longer repeated run, fewer pitches, narrower, key syllable onto the beat, rhythm changed
+  Verse 1 4: cricket working his wings by the porch light
+     set aside: top 54 on 'cricket' (stressed), range 7, pitches 5, run 3, end 6, key 'light' off the beat 6
+     kept:      top 52 on 'cricket' (stressed), range 2, pitches 2, run 5, end 12, key 'light' on the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 5: never met each other learned a part
+     set aside: top 54 on 'met' (stressed), range 7, pitches 3, run 5, end 9, key 'part' off the beat 9
+     kept:      top 54 on 'never' (stressed), range 4, pitches 3, run 5, end 12, key 'part' on the beat 12
+     kinds: narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 6: half  a billion years and world apart
+     set aside: top 54 on 'a', range 7, pitches 4, run 5, end 12, key 'apart' off the beat 12
+     kept:      top 52 on 'half' (stressed), range 5, pitches 3, run 4, end 12, key 'apart' off the beat 12
+     kinds: top down, top onto a stress, shorter repeated run, fewer pitches, narrower, rhythm changed
+  Verse 1 7: but lean in close  and listen through the night
+     set aside: top 54 on 'in', range 7, pitches 3, run 5, end 6, key 'night' off the beat 6
+     kept:      top 52 on 'but', range 2, pitches 2, run 4, end 30, key 'night' on the beat 30
+     kinds: top down, shorter repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 1 8: they're all keeping time and it right 
+     set aside: top 54 on 'all', range 7, pitches 4, run 5, end 9, key 'right' off the beat 9
+     kept:      top 52 on 'they're' (stressed), range 7, pitches 5, run 3, end 6, key 'right' off the beat 6
+     kinds: top down, top onto a stress, shorter repeated run, more pitches, line end shorter, rhythm changed
+  Chorus 1 1: everything that moves
+     set aside: top 51 on 'everything' (stressed), range 0, pitches 1, run 5, end 12, key 'moves' on the beat 12
+     kept:      top 52 on 'everything' (stressed), range 0, pitches 1, run 5, end 12, key 'moves' off the beat 12
+     kinds: top up, key syllable off the beat, rhythm changed
+  Chorus 1 2: everything that moves  got the groove
+     set aside: top 52 on 'everything' (stressed), range 1, pitches 2, run 3, end 6, key 'groove' off the beat 6
+     kept:      top 57 on 'groove' (stressed), range 8, pitches 5, run 1, end 6, key 'groove' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable onto the beat, rhythm changed
+  Chorus 1 3: from the treetops to sea floor they're shaking it loose
+     set aside: top 52 on 'from', range 1, pitches 2, run 3, end 6, key 'loose' off the beat 6
+     kept:      top 57 on 'shaking', range 7, pitches 5, run 4, end 6, key 'loose' on the beat 6
+     kinds: top up, longer repeated run, more pitches, wider, key syllable onto the beat, rhythm changed
+  Chorus 1 4: even the worms in dirt 
+     set aside: top 51 on 'even' (stressed), range 4, pitches 3, run 6, end 3, key 'dirt' on the beat 3
+     kept:      top 56 on 'the', range 6, pitches 4, run 2, end 6, key 'dirt' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Chorus 1 5: even the worms in dirt got groove
+     set aside: top 54 on 'even' (stressed), range 5, pitches 4, run 3, end 18, key 'groove' off the beat 18
+     kept:      top 56 on 'got' (stressed), range 4, pitches 3, run 4, end 60, key 'groove' on the beat 60
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 1: mole cricket  digs himself a horn in the ground
+     set aside: top 54 on 'mole' (stressed), range 8, pitches 5, run 5, end 18, key 'ground' off the beat 18
+     kept:      top 52 on 'mole' (stressed), range 2, pitches 2, run 4, end 12, key 'ground' on the beat 12
+     kinds: top down, shorter repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 2: sits down in the doorway and he throws that sound
+     set aside: top 54 on 'sits' (stressed), range 7, pitches 5, run 4, end 12, key 'sound' off the beat 12
+     kept:      top 52 on 'sits' (stressed), range 2, pitches 2, run 7, end 6, key 'sound' on the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 3: earthworm in the garden  he don't hear a thing
+     set aside: top 54 on 'earthworm' (stressed), range 7, pitches 4, run 5, end 24, key 'thing' off the beat 24
+     kept:      top 52 on 'earthworm' (stressed), range 2, pitches 2, run 6, end 12, key 'thing' on the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 4: every bend of his body's got a little swing
+     set aside: top 54 on 'every' (stressed), range 7, pitches 5, run 4, end 6, key 'swing' on the beat 6
+     kept:      top 54 on 'swing' (stressed), range 4, pitches 3, run 6, end 18, key 'swing' off the beat 18
+     kinds: longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 5: hundred frogs  in the marsh and not a one line
+     set aside: top 54 on 'in', range 7, pitches 4, run 5, end 18, key 'line' off the beat 18
+     kept:      top 54 on 'the', range 5, pitches 4, run 3, end 36, key 'line' on the beat 36
+     kinds: shorter repeated run, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Verse 2 6: come the middle of night they're all in time
+     set aside: top 54 on 'the', range 7, pitches 4, run 6, end 12, key 'time' off the beat 12
+     kept:      top 52 on 'come' (stressed), range 5, pitches 4, run 3, end 18, key 'time' off the beat 18
+     kinds: top down, top onto a stress, shorter repeated run, narrower, key syllable longer, line end longer, rhythm changed
+  Verse 2 7: down where the roots go and light don't reach
+     set aside: top 54 on 'the', range 7, pitches 4, run 5, end 12, key 'reach' off the beat 12
+     kept:      top 52 on 'down' (stressed), range 2, pitches 2, run 5, end 6, key 'reach' on the beat 6
+     kinds: top down, top onto a stress, fewer pitches, narrower, key syllable onto the beat, line end shorter, rhythm changed
+  Verse 2 8: something's got a rhythm underneath your feet 
+     set aside: top 54 on 'something's', range 8, pitches 5, run 3, end 6, key 'feet' off the beat 6
+     kept:      top 54 on 'underneath' (stressed), range 4, pitches 3, run 3, end 9, key 'feet' off the beat 9
+     kinds: top onto a stress, fewer pitches, narrower, key syllable longer, line end longer, rhythm changed
+  Chorus 2 1: everything that moves
+     set aside: top 51 on 'everything' (stressed), range 0, pitches 1, run 5, end 6, key 'moves' on the beat 6
+     kept:      top 52 on 'everything' (stressed), range 0, pitches 1, run 5, end 18, key 'moves' off the beat 18
+     kinds: top up, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 2: everything that moves  got the groove
+     set aside: top 52 on 'everything' (stressed), range 1, pitches 2, run 3, end 3, key 'groove' off the beat 3
+     kept:      top 57 on 'groove' (stressed), range 8, pitches 5, run 1, end 12, key 'groove' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Chorus 2 3: from the treetops to sea floor they're shaking it loose
+     set aside: top 52 on 'from', range 1, pitches 2, run 3, end 18, key 'loose' off the beat 18
+     kept:      top 57 on 'shaking', range 7, pitches 5, run 4, end 3, key 'loose' on the beat 3
+     kinds: top up, longer repeated run, more pitches, wider, key syllable onto the beat, line end shorter, rhythm changed
+  Chorus 2 4: even the worms in dirt 
+     set aside: top 51 on 'even' (stressed), range 4, pitches 3, run 6, end 6, key 'dirt' on the beat 3
+     kept:      top 56 on 'the', range 6, pitches 4, run 2, end 6, key 'dirt' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable longer, rhythm changed
+  Chorus 2 5: even the worms in dirt got groove
+     set aside: top 54 on 'even' (stressed), range 5, pitches 4, run 3, end 48, key 'groove' off the beat 48
+     kept:      top 56 on 'dirt' (stressed), range 4, pitches 3, run 4, end 48, key 'groove' on the beat 48
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable onto the beat, rhythm changed
+  Bridge 1: put  your hand on chest
+     set aside: top 63 on 'chest' (stressed), range 9, pitches 4, run 2, end 12, key 'chest' off the beat 12
+     kept:      top 57 on 'chest' (stressed), range 5, pitches 3, run 4, end 6, key 'chest' off the beat 6
+     kinds: top down, longer repeated run, fewer pitches, narrower, line end shorter, rhythm changed
+  Bridge 2: feel it knocking in there
+     set aside: top 63 on 'there', range 11, pitches 4, run 4, end 12, key 'knocking' on the beat 12
+     kept:      top 57 on 'there', range 3, pitches 2, run 5, end 30, key 'knocking' on the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, line end longer, rhythm changed
+  Bridge 3: been keeping the time since before you were aware
+     set aside: top 64 on 'aware' (stressed), range 10, pitches 6, run 3, end 6, key 'aware' on the beat 6
+     kept:      top 59 on 'before' (stressed), range 5, pitches 3, run 4, end 12, key 'aware' off the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Bridge 4: same as the whale and cricket  in yard
+     set aside: top 63 on 'the', range 11, pitches 7, run 3, end 12, key 'yard' on the beat 12
+     kept:      top 57 on 'the', range 7, pitches 5, run 3, end 12, key 'yard' off the beat 12
+     kinds: top down, fewer pitches, narrower, key syllable off the beat, rhythm changed
+  Bridge 5: older than the hills
+     set aside: top 61 on 'older' (stressed), range 2, pitches 2, run 1, end 18, key 'hills' on the beat 18
+     kept:      top 56 on 'older' (stressed), range 0, pitches 1, run 5, end 12, key 'hills' on the beat 12
+     kinds: top down, longer repeated run, fewer pitches, narrower, line end shorter
+  Bridge 6: older than the hills
+     set aside: top 61 on 'older' (stressed), range 2, pitches 2, run 1, end 12, key 'hills' on the beat 12
+     kept:      top 56 on 'older', range 2, pitches 2, run 4, end 12, key 'hills' on the beat 12
+     kinds: top down, longer repeated run
+  Bridge 7: so get on up now
+     set aside: top 59 on 'so', range 0, pitches 1, run 5, end 6, key 'up' off the beat 6
+     kept:      top 57 on 'so', range 1, pitches 2, run 1, end 6, key 'up' off the beat 6
+     kinds: top down, shorter repeated run, more pitches, wider
+  Bridge 8: you already  know the part
+     set aside: top 61 on 'know' (stressed), range 2, pitches 2, run 4, end 36, key 'part' on the beat 36
+     kept:      top 57 on 'part' (stressed), range 5, pitches 4, run 2, end 48, key 'part' on the beat 48
+     kinds: top down, shorter repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Last Chorus 1: everything that moves
+     set aside: top 51 on 'everything' (stressed), range 0, pitches 1, run 5, end 6, key 'moves' on the beat 6
+     kept:      top 52 on 'everything' (stressed), range 0, pitches 1, run 5, end 12, key 'moves' off the beat 12
+     kinds: top up, key syllable off the beat, key syllable longer, line end longer, rhythm changed
+  Last Chorus 2: everything that moves  got the groove
+     set aside: top 52 on 'everything' (stressed), range 1, pitches 2, run 3, end 3, key 'groove' off the beat 3
+     kept:      top 57 on 'groove' (stressed), range 8, pitches 5, run 1, end 12, key 'groove' on the beat 12
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  Last Chorus 3: from the treetops to sea floor they're shaking it loose
+     set aside: top 52 on 'from', range 1, pitches 2, run 3, end 12, key 'loose' off the beat 12
+     kept:      top 57 on 'shaking', range 7, pitches 5, run 4, end 6, key 'loose' on the beat 6
+     kinds: top up, longer repeated run, more pitches, wider, key syllable onto the beat, line end shorter, rhythm changed
+  Last Chorus 4: even you me
+     set aside: top 51 on 'you', range 2, pitches 2, run 2, end 24, key 'even' on the beat 6
+     kept:      top 56 on 'even', range 6, pitches 3, run 2, end 18, key 'even' off the beat 45
+     kinds: top up, more pitches, wider, key syllable off the beat, key syllable longer, line end shorter, rhythm changed
+  Last Chorus 5: even the worms in dirt 
+     set aside: top 51 on 'even' (stressed), range 4, pitches 3, run 6, end 3, key 'dirt' on the beat 3
+     kept:      top 56 on 'the', range 6, pitches 4, run 2, end 6, key 'dirt' on the beat 6
+     kinds: top up, shorter repeated run, more pitches, wider, key syllable longer, line end longer, rhythm changed
+  Last Chorus 6: even the worms in dirt got groove
+     set aside: top 54 on 'even' (stressed), range 5, pitches 4, run 3, end 24, key 'groove' off the beat 24
+     kept:      top 56 on 'got' (stressed), range 4, pitches 3, run 4, end 72, key 'groove' on the beat 72
+     kinds: top up, longer repeated run, fewer pitches, narrower, key syllable onto the beat, key syllable longer, line end longer, rhythm changed
+  tally: rhythm changed 37, narrower 23, key syllable longer 21, fewer pitches 20, key syllable onto the beat 20, line end longer 20, top down 19, longer repeated run 18, top up 16, shorter repeated run 14, more pitches 13, wider 12, line end shorter 10, key syllable off the beat 7, top onto a stress 5
+
+== every pair but song 60 (whose choice went the other way), changed lines by kind: rhythm changed 184, top up 108, wider 82, narrower 81, more pitches 77, line end shorter 71, shorter repeated run 71, line end longer 65, longer repeated run 64, fewer pitches 63, key syllable longer 56, key syllable onto the beat 38, top down 36, key syllable off the beat 33, top onto a stress 30
