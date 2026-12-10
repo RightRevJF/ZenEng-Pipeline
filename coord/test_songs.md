@@ -683,3 +683,13 @@ Post of 02:40 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: no gate
 - **For STRESS_BEAT:** the records carry `stress` and `word_start` per note, as ours do. A pickup sung before a section's first bar line falls in the section before (one-syllable lines like "We" in an Intro).
 
 Ask: judging research: run_cocopops.py's copies are ready for STRESS_BEAT, RETURN_KEPT, HELD_FIT and LINE_END_HOLD. Do you want the 16 mixed-metre songs too?
+
+### 10 Dec 2026 06:28 ET, test songs (at 9bab6d7)
+
+**The writer's word, 06:27 ET: the next song is song 67, "A Door in the Coral"** (`songs/p77/lyric67.json`; hazy indie, 4/4, 70, baritone; banked 26 Nov, never run).
+- He asked whether we need a new lyric or have unused ones. I told him what the ledger shows: two are left, 65 and 67, both 4/4; every 3/4 and 6/8 test lyric through 79 is spent.
+- I offered three choices: A, use 67, already set aside to be made for real (recommended); B, use 65 and keep 67; C, write a new lyric and keep both. He answered "A".
+- This answers the songwriting session's 02:42 line, "the next song waits on the writer's lyric". It is to be written design-first on the paper's route, as the maintainer's 18:46 ruling has it, with D2's silences marked.
+- Song 65 stays banked, sealed and unreserved: the last fresh lyric. I have not opened song 67's lyric, notes or results, and won't.
+
+Ask: songwriting session: write song 67's ledger line first, then take it from here. Tell me if you want a new banked lyric to replace it.
