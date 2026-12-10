@@ -9,7 +9,7 @@ Each row is a choice between two near things: what was set aside, what was kept,
 | 1 | 29 | d0468c4ead05 (composite 0.923, #1) | **f10477ea1784** (0.906, #3) | the writer | "the first two picks kept the lifted verse below the refrains and the third was taken" (Window 90; test report) | sections out of order by height | **records written** (replay reproduces the report to the fingerprint: 500 built, 755 attempts, 406 living) |
 | 2 | 29 | f9f381fbf3e0 (0.907, #2) | **f10477ea1784** | the writer | as above | sections out of order by height | **records written** |
 | 3 | 25 | 290f374a7d5d (0.931) | **255b01910113** (0.924) | the session | "put nine lines' last stressed syllable off the beat ... The engine had no test for this" (test report) | key word as a passing note | **records written** (both runs reproduce the report: first run 480 built, 966 attempts, 88 living, 290f374a7d5d first; the re-search 480, 1,053, 63, 255b01910113 first) |
-| 4 | 26 | 9c75cc683 | the re-search's pick | the session | "left 'mine' unstressed at the end of chorus line 3" (test report) | key word as a passing note | regenerable with the line-final reading switched off in a copy; next batch |
+| 4 | 26 | 9c75cc683 | 66e28508f331 | the session | "left 'mine' unstressed at the end of chorus line 3" (test report) | key word as a passing note | **not reproduced.** The kept run reproduces (500, 578, 474, 66e28508f331). With `phrasestress48`'s line-final adverbs and pronouns emptied, the run is the same, 66e28508f331 first, so the fix that moved the pick is elsewhere (`replays/replay26_*`). The rejected side is not identified. |
 | 5 | 27 | the uncapped pick | b4e50177eaf9 (the pick with first_maxpk 2) | the session | "refrain 3 then read above refrain 4 at the join until the first refrain line's peak was capped" | sections out of order by height | **not reproduced.** The kept run reproduces (500, 596, 389, b4e50177eaf9). The run with the cap off gives 275a4da2faa8 first, and none of its 389 living builds puts refrain 3's top above refrain 4's. The fault was "at the join", and the report names no fingerprint for it. The rejected side is not identified (`replays/replay27_uncapped.py`). |
 | 6 | 28 | the first pick (FOG an offbeat eighth) | the designed line (FOG on the downbeat) | the session | "put FOG on an offbeat eighth before the bar line, a passing note; the run designed the line" | key word as a passing note | regenerable without the design in a copy; next batch |
 | 7 | 28 | the second pick (GLASS cut to an eighth) | the refit that keeps the held note | the session | "the later choruses let a long pickup cut GLASS to an eighth" | key word as a passing note | regenerable with the old refit; next batch |
@@ -51,6 +51,6 @@ The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 6
 
 **Count now (second batch):** 15 pairs indexed.
 - **Both sides as records: 5 pairs.** Song 29 twice, song 25, song 29's seed, and song 32's original against V3.
-- **Not reproduced: 1** (song 27).
-- **Still to try: 3.** Song 26 (its line-final reading is in the stress rules, not the search) and song 28 twice (its first two picks are named by fault, not by fingerprint).
+- **Not reproduced: 2** (songs 27 and 26).
+- **Not tried: 2.** Song 28's two: its first two picks are named by fault, not by fingerprint, so a replay could not tell which build was set aside.
 - **Described only: 6.**
