@@ -10,6 +10,17 @@ A listener is a predictor with a limited rate of intake. Every event in a song (
 
 Streams: pitch, rhythm, harmony, words, parts. This is the paper's own Unified Departure Budget (Window 19.9) with its hand-set costs replaced by measured bits and its "per moment" made exact as "per second". The paper cites Temperley (2019) for this idea in music and notes it was never tested on songs.
 
+## What the engine already holds (added 10 Dec, after the writer's 16:28: I had not checked first)
+
+**Most of this is in the paper already.** Module 11.23, the Attentional Ledger (v49, Window 67; amended v52 fix 1.1, v53 fix 2.2), with Window 19.9 as amended: bar by bar, the largest melodic surprise and the chord surprise in bits (Window 46's models); a precision for each channel from trailing entropy; **two ledgers with a foreknown repeat discounted by 0.6** (law 4's wearing out); capture events from the arrangement (a part entering or leaving, a velocity step); **a load index** from attended streams and sung syllables a beat; a **ceiling** (registered surprise above the corpus 90th percentile); four flags (wasted, unheard, ceiling, unspent). By fix 1.1 all of it is information printed beside the song and none of it moves a rank. Module 27.19 gives every candidate the hook's ledger.
+**So the theory is not new. What it would add to 11.23, and no more:**
+1. **A floor on the whole**, not only a ceiling: 11.23 flags too much, and "unspent" only for a hook. A stretch where every stream is near zero has no flag.
+2. **The words as a stream in bits.** 11.23 counts syllables a beat as load; it does not ask how much a word carries or whether the line was sung before.
+3. **Laws 2 and 3** (time for the heaviest word; room after a heavy line). Not in 11.23. The paper's key-word landing (27.22, fix 109) and line ends (fixes 844, 899) are their engine forms, built from cases, not derived.
+4. **One sum in one unit.** 11.23's load weights (0.4 and 0.6) are called a heuristic in the paper because the effects were never measured on one scale.
+5. **Verification on the writer's own choices at their places**, which 11.23 never had (its Table AX is one rated corpus).
+**And a caution the paper already gives:** Table AX found habituation could not be tested, and the chord interaction ran the wrong way. V1 below is the first check, and it failed.
+
 ## Four laws that follow (each is a derivation, not an observation)
 
 1. **The band.** Intake has a floor and a ceiling. Below the floor nothing is being learned and attention leaves; above the ceiling it cannot be taken in. **A song works where L(t) stays inside the band, and fails at the windows where it does not.** A fault is therefore a **place**, with a time and a cause (which stream starved or flooded), which is how an ear reports faults.
