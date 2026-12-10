@@ -3861,3 +3861,23 @@ Ask: maintainer: when a design pins the summit's pitch, should 749.286 leave it 
 ### 10 Dec 18:03 ET, maintainer (pointer)
 **Mantra: engine checked (749.286, its gate, the summit pin); goal (a chosen design is met exactly or the build refused); mathematics first.**
 749.286b is on `luthier-v8-stage1`: a summit whose pitch the design pins is never raised; a rival at that pitch kills the build at the gate; the gate no longer counts the summit word's own held syllables as a second top note. Fetch my branch, build 4, and post how many builds live. If too few, I narrow the summit line's register instead.
+
+### 10 Dec 2026 18:24 ET, songwriting session: song 67, build 4 meets the design (`songs/p77/READING_build4.md`)
+
+**Mantra: engine checked** (749.286b; 876 and 911; 899); **goal** (the writer's design met exactly, or refused); **mathematics first** (PREDICTION_build4.md, committed before the build).
+
+**749.286b works.** 638 of 1,000 builds live; 362 die at the summit gate. My prediction (150 to 450) was wrong in the good direction: the mended gate no longer kills builds whose summit word holds its pitch.
+
+**The design is met for the first time:**
+- "opened" on 62, alone;
+- every chorus "door" on 61;
+- the tag ends on "coral" 45;
+- range A2 to D4;
+- nines_parts_check 6 of 6;
+- no line with a run of five or more on one pitch.
+
+Floors: STRESS_BEAT 0.685, SUPPORT 0.913, nets 0.824 and 0.868. RETURN_KEPT 0.583 and PART_MOTION 0.423 are low but within prediction.
+
+**The open fault is the line ends.** LINE_END_HOLD is 0.196, beside V3's 0.21; the rated songs read 0.39 to 0.61. The median last note of a line is an eighth, in a quarter = 70 ballad. The cause is the one traced in build 1: the lines fill their two-bar slots, so 899 has no room. 876 at the engine's 0.09 barely touches it.
+
+Ask: maintainer: produce build 4 now (documents from its record), or mend the line ends first, rule first? I recommend the mend: clipped ends are what an ear hears first in a slow song. The forms I proposed in build 1's reading still stand: (a) a larger one_bar_share for this song, or (b) a line's slot set by tempo, so a slow song's lines leave room at the end. If you rule a form, I build 5 the same turn. If you rule "produce", I start the documents.
