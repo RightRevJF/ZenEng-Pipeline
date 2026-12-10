@@ -1,0 +1,374 @@
+{
+ "n": 56,
+ "right": 40,
+ "wrong": 6,
+ "tie": 10,
+ "share": 0.7142857142857143,
+ "p": 0.000920777394246272,
+ "verdict": "unsettled",
+ "by_kind": {
+  "k1": [
+   8,
+   14
+  ],
+  "k6": [
+   12,
+   14
+  ],
+  "k9a": [
+   11,
+   14
+  ],
+  "k9b": [
+   9,
+   14
+  ]
+ },
+ "originals": {
+  "song52": 0.1388888888888889,
+  "song54": 0.3793103448275862,
+  "song55": 0.32142857142857145,
+  "song70": 0.10714285714285714,
+  "song76": 0.3541666666666667,
+  "gardener_V3": 0.09090909090909091,
+  "gardener_original": 0.06060606060606061
+ },
+ "pairs": [
+  {
+   "song": "song52",
+   "copy": "k1_lines_s1",
+   "orig": 0.1388888888888889,
+   "dam": 0.1388888888888889
+  },
+  {
+   "song": "song52",
+   "copy": "k1_lines_s2",
+   "orig": 0.1388888888888889,
+   "dam": 0.1388888888888889
+  },
+  {
+   "song": "song52",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.1388888888888889,
+   "dam": 0.1388888888888889
+  },
+  {
+   "song": "song52",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.1388888888888889,
+   "dam": 0.08333333333333333
+  },
+  {
+   "song": "song52",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.1388888888888889,
+   "dam": 0.16666666666666666
+  },
+  {
+   "song": "song52",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.1388888888888889,
+   "dam": 0.0
+  },
+  {
+   "song": "song52",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.1388888888888889,
+   "dam": 0.027777777777777776
+  },
+  {
+   "song": "song52",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.1388888888888889,
+   "dam": 0.0
+  },
+  {
+   "song": "song54",
+   "copy": "k1_lines_s1",
+   "orig": 0.3793103448275862,
+   "dam": 0.3275862068965517
+  },
+  {
+   "song": "song54",
+   "copy": "k1_lines_s2",
+   "orig": 0.3793103448275862,
+   "dam": 0.25862068965517243
+  },
+  {
+   "song": "song54",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.3793103448275862,
+   "dam": 0.1724137931034483
+  },
+  {
+   "song": "song54",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.3793103448275862,
+   "dam": 0.1724137931034483
+  },
+  {
+   "song": "song54",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.3793103448275862,
+   "dam": 0.1724137931034483
+  },
+  {
+   "song": "song54",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.3793103448275862,
+   "dam": 0.0
+  },
+  {
+   "song": "song54",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.3793103448275862,
+   "dam": 0.3620689655172414
+  },
+  {
+   "song": "song54",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.3793103448275862,
+   "dam": 0.15517241379310345
+  },
+  {
+   "song": "song55",
+   "copy": "k1_lines_s1",
+   "orig": 0.32142857142857145,
+   "dam": 0.2857142857142857
+  },
+  {
+   "song": "song55",
+   "copy": "k1_lines_s2",
+   "orig": 0.32142857142857145,
+   "dam": 0.23214285714285715
+  },
+  {
+   "song": "song55",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.32142857142857145,
+   "dam": 0.17857142857142858
+  },
+  {
+   "song": "song55",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.32142857142857145,
+   "dam": 0.23214285714285715
+  },
+  {
+   "song": "song55",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.32142857142857145,
+   "dam": 0.21428571428571427
+  },
+  {
+   "song": "song55",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.32142857142857145,
+   "dam": 0.0
+  },
+  {
+   "song": "song55",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.32142857142857145,
+   "dam": 0.26785714285714285
+  },
+  {
+   "song": "song55",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.32142857142857145,
+   "dam": 0.08928571428571429
+  },
+  {
+   "song": "song70",
+   "copy": "k1_lines_s1",
+   "orig": 0.10714285714285714,
+   "dam": 0.08928571428571429
+  },
+  {
+   "song": "song70",
+   "copy": "k1_lines_s2",
+   "orig": 0.10714285714285714,
+   "dam": 0.03571428571428571
+  },
+  {
+   "song": "song70",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.10714285714285714,
+   "dam": 0.07142857142857142
+  },
+  {
+   "song": "song70",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.10714285714285714,
+   "dam": 0.05357142857142857
+  },
+  {
+   "song": "song70",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.10714285714285714,
+   "dam": 0.08928571428571429
+  },
+  {
+   "song": "song70",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.10714285714285714,
+   "dam": 0.0
+  },
+  {
+   "song": "song70",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.10714285714285714,
+   "dam": 0.08928571428571429
+  },
+  {
+   "song": "song70",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.10714285714285714,
+   "dam": 0.125
+  },
+  {
+   "song": "song76",
+   "copy": "k1_lines_s1",
+   "orig": 0.3541666666666667,
+   "dam": 0.3541666666666667
+  },
+  {
+   "song": "song76",
+   "copy": "k1_lines_s2",
+   "orig": 0.3541666666666667,
+   "dam": 0.3125
+  },
+  {
+   "song": "song76",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.3541666666666667,
+   "dam": 0.20833333333333334
+  },
+  {
+   "song": "song76",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.3541666666666667,
+   "dam": 0.16666666666666666
+  },
+  {
+   "song": "song76",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.3541666666666667,
+   "dam": 0.16666666666666666
+  },
+  {
+   "song": "song76",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.3541666666666667,
+   "dam": 0.0
+  },
+  {
+   "song": "song76",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.3541666666666667,
+   "dam": 0.2916666666666667
+  },
+  {
+   "song": "song76",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.3541666666666667,
+   "dam": 0.0625
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k1_lines_s1",
+   "orig": 0.09090909090909091,
+   "dam": 0.12121212121212122
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k1_lines_s2",
+   "orig": 0.09090909090909091,
+   "dam": 0.12121212121212122
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.09090909090909091,
+   "dam": 0.030303030303030304
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.09090909090909091,
+   "dam": 0.06060606060606061
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.09090909090909091,
+   "dam": 0.09090909090909091
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.09090909090909091,
+   "dam": 0.0
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.09090909090909091,
+   "dam": 0.09090909090909091
+  },
+  {
+   "song": "gardener_V3",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.09090909090909091,
+   "dam": 0.09090909090909091
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k1_lines_s1",
+   "orig": 0.06060606060606061,
+   "dam": 0.0
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k1_lines_s2",
+   "orig": 0.06060606060606061,
+   "dam": 0.06060606060606061
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k6_random_pitch_s1",
+   "orig": 0.06060606060606061,
+   "dam": 0.06060606060606061
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k6_random_pitch_s2",
+   "orig": 0.06060606060606061,
+   "dam": 0.030303030303030304
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9a_tonic_s1",
+   "orig": 0.06060606060606061,
+   "dam": 0.12121212121212122
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9a_tonic_s2",
+   "orig": 0.06060606060606061,
+   "dam": 0.0
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9b_chords_shuf_s1",
+   "orig": 0.06060606060606061,
+   "dam": 0.06060606060606061
+  },
+  {
+   "song": "gardener_original",
+   "copy": "k9b_chords_shuf_s2",
+   "orig": 0.06060606060606061,
+   "dam": 0.12121212121212122
+  }
+ ]
+}
