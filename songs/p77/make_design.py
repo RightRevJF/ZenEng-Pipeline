@@ -10,7 +10,7 @@ CHORUS = [["F#m", "A"], ["D", "A"], ["D", "D"], ["Bm", "E"], ["F#m", "A"]]
 FINAL = [["F#m", "A"], ["D", "A"], ["D", "D"], ["Bm", "E"], ["D", "F#m"], ["F#m", "A"]]
 BRIDGE = [["Bm", "Bm"], ["F#m", "E"], ["D", "D"], ["Bm", "E"]]
 TAG = [["F#m", "D"], ["E", "A"]]
-VR, CR, BR, TR = R(45, 52), R(52, 61), R(50, 62), R(45, 57)     # design 2 (verses A2 to E3, the chorus lifts a fifth to 'door'); design 4 (the bridge to D4); design 4 (the tag low)
+VR, CR, BR, TR = R(45, 52), R(52, 61), R(50, 61), R(45, 57)     # design 2 (verses A2 to E3, the chorus lifts a fifth to 'door'); design 4 (the bridge under its summit: D4 belongs to 'opened' alone; the route extends the summit line to 62; build 3, 10 Dec); design 4 (the tag low)
 
 form = [dict(section="Intro", kind="instrumental", scale="A major", chords_by_bar=["A", "F#m", "D", "A"]),
         dict(section="Verse 1", kind="verse", scale="A major", lines=8, chords_by_line=VERSE, range=VR),

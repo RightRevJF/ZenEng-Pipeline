@@ -5,7 +5,7 @@ import sys, os, json
 sys.path.insert(0, sys.argv[1]); import design_spec as D
 _b = D.build
 def build(*a, **k):
-    spec, SY = _b(*a, **k); spec["line_ends"] = True; return spec, SY
+    spec, SY = _b(*a, **k); spec["line_ends"] = True; spec["one_bar_share"] = 0.09; return spec, SY      # build 2: 876 at the engine's own ONE_BAR (911; song_from_lyric.py)
 D.build = build
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, "lyric67.json")))
