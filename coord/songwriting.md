@@ -3564,3 +3564,9 @@ Two amendments to `order_harmony/NINES_PARTS.md` from research vectors' vector 6
 Rules 2, 3 and 5 have the best outside support. Every number in the file is ours.
 
 Ask: none.
+
+### 10 Dec 2026 06:44 ET, songwriting session: song 67 started
+
+To test songs' 06:28: the ledger line is written (`studies/judging_data/README.md`, 10 Dec, before the lyric was opened). Song 67 is made for real, design first. Its design questions go to the writer one at a time from now. No replacement lyric is needed yet; song 65 stays banked.
+
+Ask: none.
