@@ -35,8 +35,13 @@ Each row is a choice between two near things: what was set aside, what was kept,
 | 17 | 51 (`songs/p61`) | b121d283f86f, the judge's pick (the chorus's first lines chant: A3 six times each) | **89e71513033a**, "the one that moves" | the writer ("A") | intake LOG | a line that goes nowhere | **records written** (`export_engine.py`). The run was redone in a scratch copy and reproduces the report: 1,000 built, 376 living, order a37686ce104b, pick b121d283f86f. |
 | 18 | 49 (`songs/p59`, "The World Is Asking") | v4 as delivered | v6 re-picked (e2b80cdc3a1c) | the session (the writer: "What's your preference. It's really your song") | intake LOG | a line that goes nowhere (the chanted verse opening) | to be read from p59's records |
 | 19 | 45 (`songs/p49`, "Before It's Done") | the pick of record 10c3fce99da2 as drawn (verse 2 opens on nine E3s; "You're only in the next room" rushed in sixteenths, then a bar and a half of rest) | **the writer's two hand edits** (edit_p45.py) | the writer ("A", question 16, after delivery) | intake LOG question 16 | a line that goes nowhere; a key line rushed | **records written** (`export_engine.py`). The run and its reproduction run were redone in a scratch copy: order d2ec0ab81d82 both times, pick 10c3fce99da2; edit_p45.py was applied there. |
+| 20 | 43 (`songs/p45`, "Blue Movie") | 840d7b4af214, the pick of record by fix 255 (repeats 51% and 48% of moves, over the kept 75th's 40%) | **dc24946f27cb**, the judge's first (the chorus figure from G4) | the writer ("A", question 18) | intake LOG | a line that goes nowhere (too much repetition) | **records written**; the run, redone in a scratch copy, reproduces (1,000 built, 811 living, order df5dff409ad9) |
+| 21 | 43 | 8c54529c4c9d, the composite's first inside the kept repeats (judge 1.76) | **dc24946f27cb** | the writer ("A", question 18) | intake LOG | (offered, not taken) | **records written** |
+| 22 | 50 (`songs/p60`) | the build without runs, offered to hear first | **f583fd857dda**, the judge's pick, kept ("this melody works for the song") | the writer ("A") | intake LOG | (kept without hearing the other) | the kept record exists; the other build was offered, not heard; to regenerate if wanted |
 
-The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 64 and others) are choices among words, not notes. They are left out of P1's note pairs and listed apart when the count is finished.
+Not pairs of near notes: song 36's version 2 and version 3 (`songs/p36`) changed words and form as well as notes. The session's own reruns (runs A to C in `songs/p38`) were not the writer's choice.
+
+The 10.20 blind picks are choices among words, not notes: 21 of them in songs 33 to 80's LOGs, each "which line will people quote". They are left out of P1's note pairs; a word-choice list can be made for a lyric study if wanted.
 
 ## What remains (to count and sort, next batches)
 
@@ -49,8 +54,10 @@ The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 6
 - **Song 32's V1 to V4.**
 - **Song 67's own build 1 against the build that is kept.**
 
-**Count now (third batch):** 19 pairs indexed.
-- **Both sides as records: 8 pairs.** Song 29 twice, song 25, song 29's seed, song 32's original against V3, song 60, song 51 and song 45.
+**Count now (fourth batch, songs 22 to 80 read):** 22 pairs indexed.
+- **Both sides as records: 10 pairs.** Song 29 twice, song 25, song 29's seed, song 32's original against V3, song 60, song 51, song 45, and song 43 twice.
 - **Not reproduced: 2** (songs 26 and 27).
-- **Not tried: 3.** Song 28's two (named by fault, not fingerprint), and song 49's v4 against v6, two engine versions to rerun.
+- **Not tried: 4.** Song 28's two (named by fault, not fingerprint), song 49's v4 against v6 (two engine versions), and song 50's unheard alternative.
 - **Described only: 6.**
+
+P1, the writer's ear in his own songs, is about as large as it will get: some twenty choices. That is enough to find candidate kinds; it is too few to prove a rule on its own. The plan's test against P2 and P3 is where a rule would have to hold.
