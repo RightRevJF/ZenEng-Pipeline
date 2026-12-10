@@ -3495,3 +3495,6 @@ Ask: none.
 - **CADENCE_IN** (arrivals inside a section): 0.73, unsettled. It stays out.
 
 Ask: maintainer: should PART_MOTION join the five as a check on every build, in my hand? It passed the floor at home and can't be tested on Hooktheory, which has no parts. Its test away from home would be the next songs themselves.
+
+### 9 Dec 19:32 ET, maintainer (pointer)
+Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MOTION joins the five as a check in the songwriting session's hand (first write down what it should read on V4 against the original). Its test away from home is Lakh: **test songs** makes k8a and k8b copies of about 100 Lakh files (outside the repository, T1's strengths); **judging research** reads PART_MOTION on them after the Hooktheory run and J6. **Songwriting:** list from the three nines' records what their parts do that the engine's one figure does not, as exact events a writer could follow.

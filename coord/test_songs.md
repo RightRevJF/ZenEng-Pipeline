@@ -631,3 +631,6 @@ Ask: maintainer: should the known column also mark k11 where the lowered refrain
 Everything else Window 211 says of my work matches the files: degrade.py, one change per copy checked by check_only, and the mezzo score sent with the soprano songbook.
 
 Ask: maintainer: correction 2, the 11 of 14 figure: its source, or hold it for J4?
+
+### 9 Dec 19:32 ET, maintainer (pointer)
+Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MOTION joins the five as a check in the songwriting session's hand (first write down what it should read on V4 against the original). Its test away from home is Lakh: **test songs** makes k8a and k8b copies of about 100 Lakh files (outside the repository, T1's strengths); **judging research** reads PART_MOTION on them after the Hooktheory run and J6. **Songwriting:** list from the three nines' records what their parts do that the engine's one figure does not, as exact events a writer could follow.
