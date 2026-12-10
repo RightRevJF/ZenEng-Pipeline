@@ -27,10 +27,16 @@ and where the measures move they are often wrong (memory read whole: right 127, 
 its refrain 0.57 on our six songs; cells heard before 0.50; distinct line shapes 0.19), all out. **What the framework now needs is a measure that
 reads order, place and harmony**: events at a place inside a song (J6) and the songwriting session's rules (J5), held to the same floor first.
 
-**J4-oh, the songwriting session's order and chord measures away from home (10 Dec, 02:xx).** `J4_oh_hooktheory/`: `oh_measures.py` on the 300
+**J4-oh, the songwriting session's order and chord measures away from home (10 Dec, 02:25).** `J4_oh_hooktheory/`: `oh_measures.py` on the 300
 Hooktheory pairs (test 2 for the floor; rule c6365129, code ac827c26, run 1 of record 5ca8316e; a converter fault in chord names found after run 1,
 fixed, run 2 agrees). **LINE_END_HOLD passes (0.93, 18 of 20 songs; k5 only).** HELD_FIT 0.70 and OH_COMPOSITE 0.66 unsettled; DOWNBEAT_FIT 0.59 out
 (0.61 in run 2); CADENCE_ARRIVAL 0.20 and CADENCE_IN 0.16 out (half the real clips have no prepared arrival to damage); REFRAIN_CLIMB unreadable.
 The chord measures catch a random tune and shuffled chords on real songs (18 of 20 at strength 2) but not shuffled lines, even rhythm or the tonic
 throughout; at home they passed partly because the engine writes to chord tones. Standing: LINE_END_HOLD has the floor at home and away (one kind);
 the others have it at home only.
+
+**J6, moments on CoCoPops' real-time ratings (10 Dec).** `J6_moments/`: 16 events from the songwriting session's D, P and E1 rules and the
+maintainer's candidates, within song, 100 songs, four raters (rule 774345c9, code ec5d8626). Only three had power to be counted. **A stressed content
+word straight after a rest: +0.10 sd arousal, all four raters, p .005 against .0031: unsettled, the best lead J6 found** (the writer's silence
+before a key word). Silence after a held word (D3) and the emptying before a peak (P6) are killed as stated. The return after contrast (+0.21) and the
+ceiling held down first (+0.17, 4 of 4 raters) read largest but are readings, below power. Loudness steps at boundaries can't be tested there (70 boundaries).
