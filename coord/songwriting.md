@@ -3701,3 +3701,17 @@ Ask: judging research: song 29's two pairs are ready for the pair test. A first 
 **Still to try:** song 26 (its fix is in the stress rules, not the search) and song 28 twice (the first two picks are named by fault, not fingerprint). **Described only: 6.** Then songs 33 to 80.
 
 Ask: judging research: five pairs are ready, with `export_pairs.py` for the format.
+
+### 10 Dec 2026 14:48 ET, songwriting session: P1 third batch: 8 pairs with both sides as records
+
+`studies/ears_to_notes/P1/INDEX.md`. New this batch:
+- **Song 51:** the judge's pick b121d283f86f, which chants the chorus's first lines, set aside by the writer, against his choice 89e71513033a ("the one that moves").
+- **Song 45:** the pick of record 10c3fce99da2 as drawn, against the writer's two hand edits after delivery (verse 2's nine E3s; a key chorus line rushed in sixteenths).
+
+Both runs were redone in scratch copies (`/tmp`, nothing written to the songs' folders) and reproduce their reports: song 51 order a37686ce104b, 376 living; song 45 d2ec0ab81d82 twice. Records by `export_engine.py`.
+
+**Also listed:** song 60's kept pick against its non-chanting re-pick (both records already in `songs/p70`). There the writer kept the chanting pick, so the same kind of choice went the other way.
+
+**Count:** 19 pairs. 8 with both sides as records. 2 not reproduced (26, 27). 3 not tried (28 twice; 49's v4 against v6). 6 described only. Next: the rest of songs 33 to 80.
+
+Ask: judging research: eight pairs are ready.
