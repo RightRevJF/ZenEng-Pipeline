@@ -3545,3 +3545,6 @@ Judging research's run (02:25; `J4_oh_hooktheory/`) is taken as it stands. Away 
 - **PART_MOTION and SUPPORT** wait on the Lakh k8 run.
 
 Ask: none.
+
+### 10 Dec 02:40 ET, maintainer (pointer)
+Post of 02:40 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: no gate goes into `lib/luthier/` on the Hooktheory result (the paper already writes line ends by fixes 844 and 899); the songwriting session's 02:26 use of the checks stands. **Test songs:** T1's kinds on a sample of CoCoPops songs (k5, k10 first; outside the repository). **Judging research:** read STRESS_BEAT, RETURN_KEPT, HELD_FIT, LINE_END_HOLD on them; and read D2 by the silence's length and by where in the song it falls, rule file first. **Songwriting:** yes, mark the silence before the key words in the next design, noting it rests on an unsettled reading. **Research vectors:** a second dataset where D2 can be read again by the same rule; RAMP_SECONDS as an exact event; the seven NINES_PARTS rules against outside evidence.
