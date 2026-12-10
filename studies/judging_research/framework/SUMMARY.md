@@ -40,3 +40,12 @@ maintainer's candidates, within song, 100 songs, four raters (rule 774345c9, cod
 word straight after a rest: +0.10 sd arousal, all four raters, p .005 against .0031: unsettled, the best lead J6 found** (the writer's silence
 before a key word). Silence after a held word (D3) and the emptying before a peak (P6) are killed as stated. The return after contrast (+0.21) and the
 ceiling held down first (+0.17, 4 of 4 raters) read largest but are readings, below power. Loudness steps at boundaries can't be tested there (70 boundaries).
+
+**J6b, D2 by length and place (10 Dec, 10:17 pass).** `J6b_silence_size_place/` (rule 40bdb0e2, code 04f7a150). Splits of J6's D2 on the same rows,
+K 7. **A silence of two beats to under a bar: +0.145 sd, all four raters, p .009 against .0071: unsettled, the strongest split.** One beat +0.08,
+a bar or more +0.06 (two bars or more +0.01), both unsettled; **longer is not higher (the dose is killed)**. No place differs by the rule;
+D2 reads smaller in the last third (−0.22, 4 of 4 raters, p .049 two-sided) and in the chorus (−0.08). Standing: D2 stays a lead. For designs:
+about two beats, and not saved for the end. Waits on PMEmo for a second sample.
+
+**J6c, RAMP_SECONDS (vector 69) (10 Dec, 10:17 pass).** `J6c_ramp/` (same commits), K 4. All four tests below power (most choruses have no ramp
+by the definition; few ramp 4 s or more); readings near zero, family kill not met. Standing: untested; needs many more rated choruses with notes.

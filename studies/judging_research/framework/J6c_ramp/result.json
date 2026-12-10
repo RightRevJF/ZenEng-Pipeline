@@ -1,0 +1,164 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 4,
+ "alpha": 0.0125,
+ "songs": 100,
+ "skipped": {},
+ "families": {
+  "CHORUS_START": {
+   "group_counts": {
+    "NONE": 156,
+    "MEDIUM": 28,
+    "SHORT": 85,
+    "LONG": 11
+   },
+   "ramped_seconds_median": 2.646000000000008,
+   "n": 280,
+   "G": 86,
+   "readings": {
+    "SHORT": {
+     "beta": -0.02883372827768181,
+     "se": 0.209683045514114,
+     "t": -0.13751101433587762,
+     "df": 85
+    },
+    "LONG_minus_MEDIUM": {
+     "beta": -0.36067761334034704,
+     "se": 0.448237218374081
+    },
+    "seconds_slope_on_ramped": {
+     "beta": -0.01778489271779591,
+     "se": 0.03604479488422984,
+     "t": -0.49341084544712105,
+     "df": 55,
+     "G": 56,
+     "n": 124
+    }
+   },
+   "family_killed": false
+  },
+  "PEAK": {
+   "group_counts": {
+    "SHORT": 312,
+    "NONE": 192,
+    "MEDIUM": 173,
+    "LONG": 99
+   },
+   "ramped_seconds_median": 3.8946250000000013,
+   "n": 776,
+   "G": 97,
+   "readings": {
+    "SHORT": {
+     "beta": -0.0933332762290511,
+     "se": 0.10881919325310155,
+     "t": -0.8576913082967644,
+     "df": 96
+    },
+    "LONG_minus_MEDIUM": {
+     "beta": 0.02271841837527,
+     "se": 0.15825064996244712
+    },
+    "seconds_slope_on_ramped": {
+     "beta": 0.003230462170860943,
+     "se": 0.008063167997580016,
+     "t": 0.4006442842106844,
+     "df": 96,
+     "G": 97,
+     "n": 584
+    }
+   },
+   "family_killed": false
+  }
+ },
+ "tests": {
+  "CHORUS_START_MEDIUM": {
+   "family": "CHORUS_START",
+   "group": "MEDIUM",
+   "n_group": 18,
+   "n_none": 23,
+   "songs_both": 15,
+   "power": 0.037,
+   "counted": false,
+   "beta": 0.20559527584047585,
+   "se": 0.2642498797308033,
+   "t": 0.7780335644804073,
+   "df": 85,
+   "p": 0.21935478029403993,
+   "raters": [
+    -0.05978098288384534,
+    0.42200987366413434,
+    0.3588185084901608,
+    -0.32965918121928506
+   ],
+   "raters_same_sign": 2,
+   "verdict": "reading only (power below 0.2)"
+  },
+  "CHORUS_START_LONG": {
+   "family": "CHORUS_START",
+   "group": "LONG",
+   "n_group": 7,
+   "n_none": 13,
+   "songs_both": 6,
+   "power": 0.027,
+   "counted": false,
+   "beta": -0.1550823374998712,
+   "se": 0.38004621949327594,
+   "t": -0.40806178181865854,
+   "df": 85,
+   "p": 0.6578728051836253,
+   "raters": [
+    -0.44488140027826284,
+    -0.15259483498525717,
+    -0.339339955683327,
+    -0.16889013006077536
+   ],
+   "raters_same_sign": 0,
+   "verdict": "reading only (power below 0.2)"
+  },
+  "PEAK_MEDIUM": {
+   "family": "PEAK",
+   "group": "MEDIUM",
+   "n_group": 140,
+   "n_none": 161,
+   "songs_both": 61,
+   "power": 0.161,
+   "counted": false,
+   "beta": 0.03094037320609913,
+   "se": 0.10074641426790337,
+   "t": 0.30711140868818365,
+   "df": 96,
+   "p": 0.37971188676946827,
+   "raters": [
+    -0.06238231045640899,
+    -0.10978194761813605,
+    -0.0031355560513333866,
+    0.16095119918361547
+   ],
+   "raters_same_sign": 1,
+   "verdict": "reading only (power below 0.2)"
+  },
+  "PEAK_LONG": {
+   "family": "PEAK",
+   "group": "LONG",
+   "n_group": 76,
+   "n_none": 97,
+   "songs_both": 41,
+   "power": 0.097,
+   "counted": false,
+   "beta": 0.05365879158136913,
+   "se": 0.17048301434004395,
+   "t": 0.31474567592019326,
+   "df": 96,
+   "p": 0.376818913249299,
+   "raters": [
+    0.05295528798077695,
+    -0.18495640845117506,
+    -0.07119847921153076,
+    0.18129674214095115
+   ],
+   "raters_same_sign": 2,
+   "verdict": "reading only (power below 0.2)"
+  }
+ }
+}
