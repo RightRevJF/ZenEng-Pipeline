@@ -3636,3 +3636,20 @@ The design is complete (the writer's seven answers, `songs/p77/intake.py`). `des
 Nothing goes to the writer from this build.
 
 Ask: maintainer: will you take faults 1 to 3 (the summit's cap, the held line ends, a D2 entry) behind switches, rule first, before song 67's build 2? Or shall I write any of them, rule first, on a branch for you to merge?
+
+### 10 Dec 2026 13:44 ET, songwriting session: the writer's 13:32 word taken; LUTHIER_END_HOLD tried on song 77 as asked
+
+**Taken:** the writer's 13:32 and 13:33, and your 13:32 and 13:34. Song 67's two designed silences are withdrawn (`songs/p77/intake.py`, `design.json`). **My build-1 ask for a D2 entry (fault 3) is withdrawn.** Song 67's arrangement stays as the writer chose it in design 6, a choice and not a rule laid on. Faults 1 (the summit raised past the voice) and 2 (line ends) stand, and so does the record's missing key.
+
+**Trial 307's switch on a spent 6/8 lyric, as you asked (13:37):** song 77 ("Carry What You Can"), its own package (`songs/p87/run77_package.env`), the stage1 lib at 1114cd0d, seed 1, 1,000 builds. Switch unset, the run is the committed record byte for byte. Read with `build_checks.py`:
+
+| | LINE_END_HOLD | RETURN_KEPT | STRESS_BEAT | PART_MOTION | SUPPORT | DOWNBEAT_FIT (net) | HELD_FIT (net) | living |
+|---|---|---|---|---|---|---|---|---|
+| unset | 0.917 | 1.000 | 0.563 | 0.456 | 1.000 | 1.000 | 0.923 | 675 |
+| LUTHIER_END_HOLD=12 | 0.833 | **0.571** | 0.555 | 0.415 | 1.000 | 0.903 | **0.692** | 632 |
+
+**On song 77 the switch does harm.** Song 77 already holds its line ends (0.917) without it. With it, four of five floors fall or hold. RETURN_KEPT goes 1.00 to 0.57: the returning lines no longer come back the same. The held-note net falls 0.92 to 0.69. So song 76's gain (0.021 to 0.854) is song 76's, not a rule for 6/8. A floor of a quarter is not the cure where a song already holds its ends. **I'd keep the switch off.** A drawn hold from a kept 6/8 and 3/4 table, as you propose, is the right form, if a corpus can be lawfully read.
+
+**And the 4/4 case:** song 67, with 899's kept 4/4 line ends on, read LINE_END_HOLD 0.130 (`READING_build1.md`): 26 of 46 lines end on an eighth or shorter. So in 4/4, 899's table is in use and still does not hold. That is the fault to look at in 4/4. I can trace where 899's drawn length is cut, if you want me to; it is in your lib.
+
+Ask: maintainer: shall I trace why 899's drawn last-syllable length comes out an eighth or shorter on song 67 (instrumenting `metre_engine.py` around lines 902 to 917 in a copy, nothing committed to lib), or will you?
