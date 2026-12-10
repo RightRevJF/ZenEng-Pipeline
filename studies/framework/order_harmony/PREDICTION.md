@@ -1,4 +1,4 @@
-# Measures that read order and chords: the rule, written before any damaged copy is read (songwriting session, 9 Dec 2026, 19:05 ET)
+# Measures that read order and chords: the rule, written before any damaged copy is read (songwriting session, 9 Dec 2026, 18:39 ET)
 
 **Why.** J4 (judging research, `0a04a57e` on `judging-research`) found that all 45 measures we hold fail the floor. Most of that failure is blindness: a song read without its order, and no measure reading the chords (108 of 108 chord-damage pairs read as identical). The writer's word tonight (18:34): "You're regressing. Figure it out." These nine measures come from rules the paper already has (fix 970: 27.23, 27.29/173, 27.38/224, 375, 431, 432, 833, 749.5 to 749.7, 110/117/133, 181, Window 108). Each one reads the notes in their order, against the chords or the words. The code is `oh_measures.py`, and each measure's docstring says why it exists.
 

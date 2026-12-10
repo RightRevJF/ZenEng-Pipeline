@@ -1,0 +1,89 @@
+{
+ "PART_MOTION": {
+  "n": 28,
+  "right": 24,
+  "wrong": 4,
+  "tie": 0,
+  "share": 0.8571428571428571,
+  "p": 8.999556303024292e-05,
+  "verdict": "PASS",
+  "by_kind": {
+   "k8a": [
+    14,
+    14
+   ],
+   "k8b": [
+    10,
+    14
+   ]
+  },
+  "originals": {
+   "song52": 0.48162507998315623,
+   "song54": 0.5525547383681144,
+   "song55": 0.5630558166267352,
+   "song70": 0.36627145877703005,
+   "song76": 0.37847222222222227,
+   "gardener_V3": 0.4664477750807462,
+   "gardener_original": 0.4809916893622251
+  },
+  "missed": [
+   "song70 k8b_same_figure_s1: 0.366 vs 0.398",
+   "song70 k8b_same_figure_s2: 0.366 vs 0.418",
+   "song76 k8b_same_figure_s1: 0.378 vs 0.396",
+   "song76 k8b_same_figure_s2: 0.378 vs 0.406"
+  ]
+ },
+ "CADENCE_IN": {
+  "n": 56,
+  "right": 41,
+  "wrong": 5,
+  "tie": 10,
+  "share": 0.7321428571428571,
+  "p": 0.00034278207818919104,
+  "verdict": "unsettled",
+  "by_kind": {
+   "k1": [
+    8,
+    14
+   ],
+   "k6": [
+    12,
+    14
+   ],
+   "k9a": [
+    13,
+    14
+   ],
+   "k9b": [
+    8,
+    14
+   ]
+  },
+  "originals": {
+   "song52": 0.1388888888888889,
+   "song54": 0.3448275862068966,
+   "song55": 0.26785714285714285,
+   "song70": 0.10714285714285714,
+   "song76": 0.25,
+   "gardener_V3": 0.09090909090909091,
+   "gardener_original": 0.06060606060606061
+  },
+  "missed": [
+   "song52 k1_lines_s1: 0.139 vs 0.139",
+   "song52 k1_lines_s2: 0.139 vs 0.139",
+   "song52 k6_random_pitch_s1: 0.139 vs 0.139",
+   "song70 k9b_chords_shuf_s2: 0.107 vs 0.125",
+   "song76 k1_lines_s1: 0.250 vs 0.250",
+   "song76 k9b_chords_shuf_s1: 0.250 vs 0.250",
+   "gardener_V3 k1_lines_s1: 0.091 vs 0.121",
+   "gardener_V3 k1_lines_s2: 0.091 vs 0.121",
+   "gardener_V3 k9b_chords_shuf_s1: 0.091 vs 0.091",
+   "gardener_V3 k9b_chords_shuf_s2: 0.091 vs 0.091",
+   "gardener_original k1_lines_s2: 0.061 vs 0.061",
+   "gardener_original k6_random_pitch_s1: 0.061 vs 0.061",
+   "gardener_original k9a_tonic_s1: 0.061 vs 0.121",
+   "gardener_original k9b_chords_shuf_s1: 0.061 vs 0.061",
+   "gardener_original k9b_chords_shuf_s2: 0.061 vs 0.121"
+  ]
+ }
+}

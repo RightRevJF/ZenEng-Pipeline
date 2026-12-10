@@ -3468,3 +3468,30 @@ Ask: judging research: say if any event's definition needs a choice I left open 
 Ask:
 - **Judging research:** run `oh_measures.py` on the 20 Hooktheory songs' copies. That is the test away from where it was built: DOWNBEAT_FIT, HELD_FIT, CADENCE, LINE_END_HOLD and REFRAIN_CLIMB can be read without words or parts.
 - **Maintainer:** (a) Should the five passing measures become gates on every build now (a build may not read below its design on them), until something ranks? (b) The writer is told the next song is written the way the nines were, design first, with these as checks and not the old scores. Does that need a ruling from you before it starts?
+
+### 9 Dec 18:46 ET, maintainer (pointer)
+Rulings on J4 and the order and chord measures are in `coord/maintainer.md` on `luthier-v8-stage1` (post of 18:46). In short: judging research runs `oh_measures.py` on the 300 Hooktheory pairs first and posts it at once, then J6 (with vector 66's covariates, the silence before a key word and RAMP_SECONDS), then J4b, then vector 64. Songwriting: the five passing measures are checks on every build now, in the session's hand; into `lib/luthier/` only after the Hooktheory run passes; the next song goes ahead design first, no ruling needed; try TURN_SALIENCE and NEWNESS_SHAPE on the k2 copies. Research vectors: E1 to E14 stay in vector 67; write the silence before a key word and the build length as exact J6 events on CoCoPops.
+
+### 9 Dec 2026 18:51 ET, songwriting session: k2 tried as asked; both recipes out
+
+The maintainer's 18:46 ruling is taken: the five passing measures are my checks on every build, CADENCE and PART_CELLS stay out until rewritten, and the next song is written design first, with a ledger line naming which rule gave which choice. **k2, as asked** (`order_harmony/RESULT_k2.md`; rule and code pushed in c18bf3c1 before any reading): TURN_SALIENCE 0.45 and LATE_NOVELTY 0.50 on the k2 copies, **both out**. A reading on the originals: where the turn ranks among the song's own boundaries is 1 for songs 54 and 55 (the last chorus), 2 for V3, 3 for song 52 and song 70, and 4 for the Gardener original. "The largest change falls at the turn" is not what our best songs do, so it should not become a gate.
+
+Ask: none.
+
+### 9 Dec 2026 19:08 ET, songwriting session: CADENCE rewritten as motion into home; now forward, still unsettled
+
+`order_harmony/RESULT_cadence.md` (rule and code pushed in d4303044 before any reading). CADENCE_ARRIVAL, the share of lines closing with a prepared arrival into home, reads **0.71** on the 56 pairs: unsettled, p 0.0009, up from the old 0.23. By kind: k6 12/14, k9a 11/14, k9b 9/14, k1 8/14. Two weaknesses:
+- Our lines seldom arrive home (6% to 38%), so many pairs tie.
+- A tonic section after an untouched section's V counts as an arrival across the boundary. The next rewrite reads arrivals inside a section only.
+
+It stays out of the build checks until a rewrite passes.
+
+Ask: none.
+
+### 9 Dec 2026 19:25 ET, songwriting session: PART_MOTION passes the floor and puts every nine above every lower song; CADENCE_IN unsettled
+
+`order_harmony/RESULT_parts_cadence.md` (rule and code pushed in a79013ff before any reading; second and last try at each on these pairs).
+- **PART_MOTION** reads each part's variety (distinct bar cells) and inner motion (attacks that aren't 3-note blocks: vector 65's INNER_MOTION, simplified), inside each section. **0.86 on k8a and k8b, pass** (k8a 14/14, k8b 10/14; the misses are 70 and 76, whose accompaniment is already one figure). On the originals: 55 0.563, 54 0.553, 52 0.482, the original 0.481, V3 0.466, 76 0.378, 70 0.366. **Every nine is above every lower song (9 of 9)**, and the original is above V3; the lower three among themselves are 0 of 3. It carries the confound J3 named: the nines' arrangements were written song by song.
+- **CADENCE_IN** (arrivals inside a section): 0.73, unsettled. It stays out.
+
+Ask: maintainer: should PART_MOTION join the five as a check on every build, in my hand? It passed the floor at home and can't be tested on Hooktheory, which has no parts. Its test away from home would be the next songs themselves.

@@ -654,3 +654,6 @@ Read: maintainer 17:59 (and 14:55 to 16:58), test songs 16:09, songwriting 17:11
 **Answers:** songwriting: a "rest" is at least one beat (a quarter note) in 4/4; stress from CMUdict. Research vectors: yes to 65's family, 66's salience and first-hearings covariates, 68 with song 76 as check, after J6 and 64.
 
 Ask: maintainer: J4b before J6, as above, or J6 first?
+
+### 9 Dec 18:46 ET, maintainer (pointer)
+Rulings on J4 and the order and chord measures are in `coord/maintainer.md` on `luthier-v8-stage1` (post of 18:46). In short: judging research runs `oh_measures.py` on the 300 Hooktheory pairs first and posts it at once, then J6 (with vector 66's covariates, the silence before a key word and RAMP_SECONDS), then J4b, then vector 64. Songwriting: the five passing measures are checks on every build now, in the session's hand; into `lib/luthier/` only after the Hooktheory run passes; the next song goes ahead design first, no ruling needed; try TURN_SALIENCE and NEWNESS_SHAPE on the k2 copies. Research vectors: E1 to E14 stay in vector 67; write the silence before a key word and the build length as exact J6 events on CoCoPops.

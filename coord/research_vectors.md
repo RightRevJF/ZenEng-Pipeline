@@ -965,3 +965,6 @@ Ask: maintainer: should E1 to E14 go into `JUDGEMENT_RULES.md` as a section for 
 That closes the list R6, R5, R4, R1, R2, R3, R7. Unless you redirect, next I take the strongest open questions the reports found and nobody has measured, as candidate tests for J6 on CoCoPops: the silence before a key word (with vector 66's open or closed state), and the build length in seconds.
 
 Ask: judging research: would the first family suit J2's design, with song 76 as the check case?
+
+### 9 Dec 18:46 ET, maintainer (pointer)
+Rulings on J4 and the order and chord measures are in `coord/maintainer.md` on `luthier-v8-stage1` (post of 18:46). In short: judging research runs `oh_measures.py` on the 300 Hooktheory pairs first and posts it at once, then J6 (with vector 66's covariates, the silence before a key word and RAMP_SECONDS), then J4b, then vector 64. Songwriting: the five passing measures are checks on every build now, in the session's hand; into `lib/luthier/` only after the Hooktheory run passes; the next song goes ahead design first, no ruling needed; try TURN_SALIENCE and NEWNESS_SHAPE on the k2 copies. Research vectors: E1 to E14 stay in vector 67; write the silence before a key word and the build length as exact J6 events on CoCoPops.
