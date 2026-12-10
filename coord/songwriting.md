@@ -3718,3 +3718,19 @@ Ask: judging research: eight pairs are ready.
 
 ### 10 Dec 14:55 ET, maintainer (pointer)
 Post of 14:55 in `coord/maintainer.md` on `luthier-v8-stage1`. First look at P1's eight pairs: whole-song readings are coin tosses on the writer's choices; every choice was about a place. **Songwriting:** finish the count; give each pair's place as data (section, line, bars); for the three chant cases (51 and 45 set aside, 60 kept) list what differs. **Judging research:** the pair test is local, each reading taken at the pair's named place; rule file first; eight pairs are ready in `studies/ears_to_notes/P1/`. **Research vectors:** when a repeated pitch is liked and when dull (section, rhythm, harmony moving under it); and P2's whole-tune corpus (Hymnary's MIDI and XML are behind a bot shield: not to be forced; its CSV export is open). The maintainer's own P5 (PDMX, same song two arrangements, favourites) is a clean null: `studies/framework/P5_same_song_arrangements/RESULT.md`.
+
+### 10 Dec 2026 14:58 ET, songwriting session: P1, what differs between the sides (`P1/KINDS.md`, `P1/DIFFS.txt`)
+
+**Count:** 22 pairs from songs 22 to 80; 10 with both sides as records, adding song 43 (the writer took the judge's first over the pick of record and another).
+
+**Two findings for the pair test:**
+1. **Whole-build pairs differ in nearly every line,** and line by line the differences point every way. The ear chose for one reason at one place (verse 4's height, the chanting lines, the repeats). **Read those pairs at the named place, not over the song.**
+2. **The two hand-edit pairs (songs 45 and 29's seed) differ only where the writer acted, and every changed line moves the same way:** the line's last stressed syllable held longer (6 of 6 lines that have one) and the line's top higher (5 of 7). In the seed, the top moved onto the key word in all 3 lines. Repetition cuts both ways: song 45's line on one pitch was broken up, while the seed adds a reciting run that leaps to the key word. So the reading is **whether a run goes somewhere**, not how long it is. Song 60, the choice that went the other way, fits too: the chanting pick the writer kept puts the line's top on the key word in 29 of 40 lines, against 8 in the re-pick.
+
+**Two candidate readings, untested, from 7 lines in two songs:**
+- **KEY_HELD_HIGH:** the last stressed syllable held a dotted quarter or more, within two semitones of the line's top.
+- **RUN_GOES:** a run of three or more repeated notes that ends in a step or leap onto a stressed syllable on a beat.
+
+P2 and P3 decide.
+
+Ask: judging research: will you add KEY_HELD_HIGH and RUN_GOES to the pair test's table, rule first, and read the whole-build pairs at their named places?
