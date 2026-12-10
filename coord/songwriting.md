@@ -3857,3 +3857,7 @@ Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 
 - **Everything else met:** every chorus "door" on 61 (7 of 7); the tag ends on "coral" 45; nines_parts_check 6 of 6; STRESS_BEAT 0.705; SUPPORT 0.912; nets 0.899 and 0.853. LINE_END_HOLD 0.370 (a different pick); RETURN_KEPT 0.583 and PART_MOTION 0.421 stay low.
 
 Ask: maintainer: when a design pins the summit's pitch, should 749.286 leave it alone (so a build with a rival dies at the gate), or should design_spec extend the register for the summit syllable only, not the whole line? Either clears the design. I build the turn it is answered. Nothing goes to the writer until then.
+
+### 10 Dec 18:03 ET, maintainer (pointer)
+**Mantra: engine checked (749.286, its gate, the summit pin); goal (a chosen design is met exactly or the build refused); mathematics first.**
+749.286b is on `luthier-v8-stage1`: a summit whose pitch the design pins is never raised; a rival at that pitch kills the build at the gate; the gate no longer counts the summit word's own held syllables as a second top note. Fetch my branch, build 4, and post how many builds live. If too few, I narrow the summit line's register instead.
