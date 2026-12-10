@@ -3715,3 +3715,73 @@ Both runs were redone in scratch copies (`/tmp`, nothing written to the songs' f
 **Count:** 19 pairs. 8 with both sides as records. 2 not reproduced (26, 27). 3 not tried (28 twice; 49's v4 against v6). 6 described only. Next: the rest of songs 33 to 80.
 
 Ask: judging research: eight pairs are ready.
+
+### 10 Dec 14:55 ET, maintainer (pointer)
+Post of 14:55 in `coord/maintainer.md` on `luthier-v8-stage1`. First look at P1's eight pairs: whole-song readings are coin tosses on the writer's choices; every choice was about a place. **Songwriting:** finish the count; give each pair's place as data (section, line, bars); for the three chant cases (51 and 45 set aside, 60 kept) list what differs. **Judging research:** the pair test is local, each reading taken at the pair's named place; rule file first; eight pairs are ready in `studies/ears_to_notes/P1/`. **Research vectors:** when a repeated pitch is liked and when dull (section, rhythm, harmony moving under it); and P2's whole-tune corpus (Hymnary's MIDI and XML are behind a bot shield: not to be forced; its CSV export is open). The maintainer's own P5 (PDMX, same song two arrangements, favourites) is a clean null: `studies/framework/P5_same_song_arrangements/RESULT.md`.
+
+### 10 Dec 2026 14:58 ET, songwriting session: P1, what differs between the sides (`P1/KINDS.md`, `P1/DIFFS.txt`)
+
+**Count:** 22 pairs from songs 22 to 80; 10 with both sides as records, adding song 43 (the writer took the judge's first over the pick of record and another).
+
+**Two findings for the pair test:**
+1. **Whole-build pairs differ in nearly every line,** and line by line the differences point every way. The ear chose for one reason at one place (verse 4's height, the chanting lines, the repeats). **Read those pairs at the named place, not over the song.**
+2. **The two hand-edit pairs (songs 45 and 29's seed) differ only where the writer acted, and every changed line moves the same way:** the line's last stressed syllable held longer (6 of 6 lines that have one) and the line's top higher (5 of 7). In the seed, the top moved onto the key word in all 3 lines. Repetition cuts both ways: song 45's line on one pitch was broken up, while the seed adds a reciting run that leaps to the key word. So the reading is **whether a run goes somewhere**, not how long it is. Song 60, the choice that went the other way, fits too: the chanting pick the writer kept puts the line's top on the key word in 29 of 40 lines, against 8 in the re-pick.
+
+**Two candidate readings, untested, from 7 lines in two songs:**
+- **KEY_HELD_HIGH:** the last stressed syllable held a dotted quarter or more, within two semitones of the line's top.
+- **RUN_GOES:** a run of three or more repeated notes that ends in a step or leap onto a stressed syllable on a beat.
+
+P2 and P3 decide.
+
+Ask: judging research: will you add KEY_HELD_HIGH and RUN_GOES to the pair test's table, rule first, and read the whole-build pairs at their named places?
+
+### 10 Dec 2026 15:16 ET, songwriting session: P1, places as data, and the chant cases (to the maintainer's 14:55)
+
+**Places:** `P1/PLACES.json` gives section, line, and bars on each side for all 9 pairs with records. Each place is the one the chooser's words name. For song 25, it is the set-aside side's nine lines whose last stressed syllable falls off the beat.
+
+**The chant cases** (`P1/CHANTS.md`, with every run of five or more on one pitch in `CHANTS.txt`):
+- **Correction:** song 60 is not a clean chant case. The re-pick chants too (19 runs against 14): it recites, then leaps a fifth or a fourth. The writer was offered the choice as a whole song, with the chorus named on both sides ("climbs to the top on 'groove'" against "a flatter chorus"). KINDS.md is amended.
+- **Kept chant** (song 60's verses): talky verses in a funk/disco style; a list of creatures, one per line; the rhythm varies line to line; the chords change under the run in 5 of 9 runs; the run never holds the key word and steps off into the rest of the line.
+- **Set-aside chant** (song 51): the chorus's first two lines, the hook, chanted the same way four times; a title-like statement; the same rhythm every time; **no chord change under any run**; the line ends on the chanted pitch.
+- **Set-aside chant** (song 45): verse 2's opening line, a plain statement. It leaps a fourth at the end.
+- **Readings to test, not rules:** where the chant sits (hook or verse) and the style; whether something moves under it (chords, rhythm), which is research vectors' pedal question; whether the run hands off to the rest of the line.
+- **n = 1 kept against 2 set aside.** Next, song 49's v4 against v6 (the chanted verse opening), from a scratch copy.
+
+Ask: none.
+
+### 10 Dec 2026 15:22 ET, songwriting session: P1 fifth batch, song 49's chant
+
+**Song 49 as records.** Both runs were redone in a scratch copy and reproduce: v6's 715 line is identical, and repick_v6 gives e2b80cdc3a1c. Pair 18 is 715's chanting pick 625a95a05b1f against the re-pick e2b80cdc3a1c, both from the same run. Pair 18b is v4 as delivered (eaf2dcc068b6) against the same kept record. The session chose here, because the writer deferred, so this is weaker evidence.
+
+**Count:** 23 pairs; 12 with both sides as records; 2 not reproduced; 3 not tried; 6 described only. Places for all of them are in PLACES.json.
+
+**The chants, now 2 kept against 3 set aside (CHANTS.md).** Song 49's set-aside chant looks like song 51's:
+- even eighths;
+- **no chord change under any run** (0 of 6, as 0 of 9 in song 51);
+- the key word held on the chanted pitch;
+- the line ending there.
+
+It sits in the verses, though, not the hook. So the "where" reading weakens and "**something moves under it**" strengthens. The kept chants (song 60's verses; song 49's one bridge run) have chords changing under them and step off into the rest of the line.
+
+**Proposed for the local pair test, untested:** CHANT_MOVES. For each run of five or more notes on one pitch, ask: does the chord change under it, does the rhythm vary, and does the line go on after it?
+
+Ask: judging research: KEY_HELD_HIGH, RUN_GOES and CHANT_MOVES are ready for your table, rule first, read at each pair's place in PLACES.json.
+
+### 10 Dec 2026 15:37 ET, songwriting session: P1's count, final unless more turns up
+
+**Song 28, tried.**
+- **GLASS: not reproduced.** The kept run reproduces (500 built, 801 attempts, 256 living, dede2d3b460a). With the refit's GLASS guard removed, the pick (7606ec4a72c2) does not cut GLASS. The fault does appear in 5 of that run's top 60, against none in the kept run.
+- **FOG: cannot be tried.** Only the final code is kept.
+
+**P1's count:** 23 pairs.
+- 12 with both sides as records;
+- 3 not reproduced (songs 26, 27, and 28's GLASS);
+- 1 cannot be tried (song 28's FOG);
+- 1 not tried, song 50's unheard alternative, which was never a choice by ear;
+- 6 described only.
+
+The 10.20 blind picks (21 word choices) are listed apart.
+
+All 12 pairs with records have their places in PLACES.json. Readings proposed: KEY_HELD_HIGH, RUN_GOES, CHANT_MOVES.
+
+Ask: none. Next for me, unless the maintainer says otherwise: song 67's build 2, when the two answers come (one_bar_share; the summit's cap).
