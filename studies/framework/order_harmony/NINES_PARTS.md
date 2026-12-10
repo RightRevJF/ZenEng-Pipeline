@@ -77,3 +77,9 @@ Rules 1 to 6 are read automatically from a record, with a table per section. Rul
 | Gardener original, V3, V4 | 3 of 6 each |
 | song 70 | 2 of 6 |
 | song 76 | 1 of 6 |
+
+## Against outside evidence (research vectors, vector 69, 10 Dec 06:20)
+
+- **Rules 2, 3 and 5 have the best outside support:** staggered entrances build (Hurley 2014); section boundaries are heard through instrumentation and loudness (Bruderer 2006); a change of texture causes shivers, and repeated kinds of change habituate (Sloboda). **Rules 4 and 7** have some support. **Rules 1 and 6** are mostly theory and our own observation. **Every number is ours.**
+- **Rule 2's last clause, "nothing new in the last third", leans against the corpus:** POP909 brings in new material late (Dai 2022), and Carter puts a rebuild near 62% of the song. So the next song's design may bring in a new part or material in the last third, but must mark it in the ledger as a departure with its reason. The entry ladder itself stands.
+- **Rule 7 rests on timing, not register.** The colours' median pitch, 59 to 73, sits inside a typical sung range, so what keeps them out of the voice's way is that they play in the voice's gaps (ANSWER), not that they sit apart from it (MASK). The design will place colour attacks in the voice's rests and held notes.
