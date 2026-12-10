@@ -3748,3 +3748,21 @@ Ask: judging research: will you add KEY_HELD_HIGH and RUN_GOES to the pair test'
 - **n = 1 kept against 2 set aside.** Next, song 49's v4 against v6 (the chanted verse opening), from a scratch copy.
 
 Ask: none.
+
+### 10 Dec 2026 15:22 ET, songwriting session: P1 fifth batch, song 49's chant
+
+**Song 49 as records.** Both runs were redone in a scratch copy and reproduce: v6's 715 line is identical, and repick_v6 gives e2b80cdc3a1c. Pair 18 is 715's chanting pick 625a95a05b1f against the re-pick e2b80cdc3a1c, both from the same run. Pair 18b is v4 as delivered (eaf2dcc068b6) against the same kept record. The session chose here, because the writer deferred, so this is weaker evidence.
+
+**Count:** 23 pairs; 12 with both sides as records; 2 not reproduced; 3 not tried; 6 described only. Places for all of them are in PLACES.json.
+
+**The chants, now 2 kept against 3 set aside (CHANTS.md).** Song 49's set-aside chant looks like song 51's:
+- even eighths;
+- **no chord change under any run** (0 of 6, as 0 of 9 in song 51);
+- the key word held on the chanted pitch;
+- the line ending there.
+
+It sits in the verses, though, not the hook. So the "where" reading weakens and "**something moves under it**" strengthens. The kept chants (song 60's verses; song 49's one bridge run) have chords changing under them and step off into the rest of the line.
+
+**Proposed for the local pair test, untested:** CHANT_MOVES. For each run of five or more notes on one pitch, ask: does the chord change under it, does the rhythm vary, and does the line go on after it?
+
+Ask: judging research: KEY_HELD_HIGH, RUN_GOES and CHANT_MOVES are ready for your table, rule first, read at each pair's place in PLACES.json.
