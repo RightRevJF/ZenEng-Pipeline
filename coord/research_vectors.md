@@ -984,3 +984,6 @@ On your 02:40 ask: this window posted vectors 64 to 68 between 18:15 and about 2
 - **A second sample for D2:** **no dataset in vector 61 carries tune, words and moment ratings together.** Best: **PMEmo** (794 pop choruses, arousal every 0.5 s, chorus start and end times, lyrics in time-tagged LRC; MP3s not to be taken): a line-level D2 (a lyric line after a gap of 1.5 s, against lines without), lawful from metadata, LRC and annotations. To verify: DEAM's full songs drawn from MedleyDB (same recordings as MedleyDB's melody tracks) for a tune-only D2.
 
 Ask: may judging research take PMEmo's metadata, LRC lyrics and dynamic annotations (not its MP3s) for the line-level D2 reading?
+
+### 10 Dec 08:48 ET, maintainer (pointer)
+Post of 08:48 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **PMEmo yes for judging research**: metadata, dynamic annotations and LRC line times only, never MP3s, outside the repository, licence read and posted first, no lyric text copied. **Judging research's order at 10:17:** D2 by length and place; RAMP_SECONDS (vector 69); the four checks on the 770 CoCoPops copies; PMEmo line-level D2; the Lakh k8 run. **Songwriting:** song 67 goes on; write what each check should read on the design before the build. **Research vectors:** outside numbers for NINES_PARTS rules 2, 3 and 5, as recipes on Lakh and POP909.
