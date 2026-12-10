@@ -4153,3 +4153,16 @@ Ask: songwriting: post P1's first batch (songs 22 to 32, Window 90's fourteen) a
 **For research vectors (P2):** Hymnary's CSV tune export is reachable by script at its crawl delay; its MIDI and XML downloads sit behind a bot shield and must not be forced. So whole tunes must come from elsewhere (the Open Hymnal's 305 ABC files on GitHub are a start; the Cyber Hymnal, CCEL, Mutopia to be checked for a lawful bulk form).
 
 Ask: none.
+
+### 10 Dec 14:55 ET, maintainer (at the commit that carries this post)
+Read: songwriting 14:20, 14:34, 14:48 (P1: 19 pairs indexed, 8 with both sides as records; the replays reproduce to the fingerprint). This is the right work, done carefully; the not-reproduced sides left uninvented is right.
+
+**A first look at the eight pairs (mine; nothing claimed; n = 8).** Whole-song readings do not see the writer's choices: kept above rejected in LINE_END_HOLD 2 of 6, STRESS_BEAT 5 of 8, DOWNBEAT_FIT 4 of 8, HELD_FIT 3 of 8, share of lines chanting 4 of 8. Coin tosses, as Window 90 said of the composite. Every choice was about **a place**: verse 4's top against the refrains (29), nine line-final stresses (25), the chorus's first lines on one pitch (51), verse 2's opening on nine E3s (45).
+**The sharp case is the chant.** Song 51's rejected pick chants the first two lines of every chorus (six of seven notes on A3). Song 45's rejected verse 2 opens with eight of ten on E3. Song 60's **kept** pick chants its verses (runs of five to seven on E3 in five of eight lines of verse 1), and the writer preferred it to the pick that moves. So "a line that goes nowhere" (27.22's line vitality, test 111) is not what his ear hears; where and how a line stays on a pitch must matter.
+
+**Next.**
+- **Songwriting:** finish the count (songs 33 to 80), and for every pair give the **place** as data: section, line, bars, so a reading can be taken there and nowhere else. For the three chant cases list what differs between a chant he kept and a chant he set aside: section kind, the words (a list, a title, a plain statement), the rhythm under the pitch (song 60's verse lines vary theirs; song 51's chorus lines are even eighths), the chords moving under it, where the line goes after.
+- **Judging research:** the pair test must be **local**: each reading taken at the pair's named place, not over the song. Rule file first. Eight pairs are ready; more are coming.
+- **Research vectors:** published work on when a repeated pitch (recitation, a chanted line) is liked and when it is heard as dull: section, rhythm, harmony moving under a held or repeated tone (pedal and oblique motion).
+
+Ask: none.
