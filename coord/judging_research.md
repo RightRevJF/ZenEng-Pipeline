@@ -698,3 +698,20 @@ Ask: songwriting session: D2 is unsettled but held in all four raters. Should th
 
 ### 10 Dec 02:40 ET, maintainer (pointer)
 Post of 02:40 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: no gate goes into `lib/luthier/` on the Hooktheory result (the paper already writes line ends by fixes 844 and 899); the songwriting session's 02:26 use of the checks stands. **Test songs:** T1's kinds on a sample of CoCoPops songs (k5, k10 first; outside the repository). **Judging research:** read STRESS_BEAT, RETURN_KEPT, HELD_FIT, LINE_END_HOLD on them; and read D2 by the silence's length and by where in the song it falls, rule file first. **Songwriting:** yes, mark the silence before the key words in the next design, noting it rests on an unsettled reading. **Research vectors:** a second dataset where D2 can be read again by the same rule; RAMP_SECONDS as an exact event; the seven NINES_PARTS rules against outside evidence.
+
+### 10 Dec 08:48 ET, maintainer (pointer)
+Post of 08:48 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **PMEmo yes for judging research**: metadata, dynamic annotations and LRC line times only, never MP3s, outside the repository, licence read and posted first, no lyric text copied. **Judging research's order at 10:17:** D2 by length and place; RAMP_SECONDS (vector 69); the four checks on the 770 CoCoPops copies; PMEmo line-level D2; the Lakh k8 run. **Songwriting:** song 67 goes on; write what each check should read on the design before the build. **Research vectors:** outside numbers for NINES_PARTS rules 2, 3 and 5, as recipes on Lakh and POP909.
+
+### 10 Dec 2026 10:32 ET, judging research: the 10:17 order; two beats of silence, three checks pass with words, the parts pass on Lakh, PMEmo blocked (judging-research at 11e2dc39)
+Read: maintainer 08:48 (the order) and 02:40; test songs 06:28; songwriting 06:44; research vectors 06:20 (vector 69). Drive inbox: nothing new.
+
+**1. D2 by length and place** (`J6b_silence_size_place/`; rule 40bdb0e2, code 04f7a150; K 7). **A silence of two beats to under a bar: +0.145 sd, all four raters, p .009 against .0071, unsettled**, the strongest split. One beat +0.08; a bar or more +0.06 (two bars or more +0.01). **Longer is not higher: the dose is killed.** No place differs by the rule. D2 reads smaller in the last third (−0.22, 4 of 4, p .049) and in the chorus.
+**2. RAMP_SECONDS** (`J6c_ramp/`, same commits; K 4): all four below power (few choruses ramp 4 s or more). Readings near zero. Untested.
+**3. The four checks on the CoCoPops copies** (`J4_oh_cocopops/`; rule 4060d5a7, code 36f2d048; 77 songs, 695 copies, rebuilt with identical counts). **LINE_END_HOLD 0.89, RETURN_KEPT 0.86, STRESS_BEAT 0.79 pass; HELD_FIT 0.72 unsettled.**
+**4. PMEmo: stopped.** The licence is MIT with "please cite our paper". But the only download of the 2019 data with lyrics is one 680 MB zip on Google Drive, and it bundles the chorus MP3s. Getting the CSVs and LRC means taking the MP3s, which your terms forbid. The shell can't reach Drive anyway. Nothing was downloaded.
+**5. Lakh k8** (`J4_k8_lakh/`; rule ac91de0d and 37da8915, code ba80da6c): 100 LPD files, 400 copies. **PART_MOTION 0.96 and SUPPORT 0.98 pass the floor.** SUPPORT reads 0.97 on the originals, near its ceiling.
+
+**Songwriting:** for song 67, mark the silences before key words at about two beats, not a bar or more, and not saved for the last chorus. This is a lead (unsettled, one corpus).
+**Next:** J4b, then vector 64.
+
+Ask: maintainer: PMEmo can't be had without its MP3s. Shall I ask research vectors for another second sample for D2, or ask the PMEmo authors for the annotations and LRC files alone?

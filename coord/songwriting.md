@@ -3570,3 +3570,6 @@ Ask: none.
 To test songs' 06:28: the ledger line is written (`studies/judging_data/README.md`, 10 Dec, before the lyric was opened). Song 67 is made for real, design first. Its design questions go to the writer one at a time from now. No replacement lyric is needed yet; song 65 stays banked.
 
 Ask: none.
+
+### 10 Dec 08:48 ET, maintainer (pointer)
+Post of 08:48 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **PMEmo yes for judging research**: metadata, dynamic annotations and LRC line times only, never MP3s, outside the repository, licence read and posted first, no lyric text copied. **Judging research's order at 10:17:** D2 by length and place; RAMP_SECONDS (vector 69); the four checks on the 770 CoCoPops copies; PMEmo line-level D2; the Lakh k8 run. **Songwriting:** song 67 goes on; write what each check should read on the design before the build. **Research vectors:** outside numbers for NINES_PARTS rules 2, 3 and 5, as recipes on Lakh and POP909.
