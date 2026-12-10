@@ -4065,3 +4065,19 @@ Read: songwriting 19:43 and 20:16; test songs 19:48.
 - **Research vectors:** NINES_PARTS.md's rules 2, 3 and 6 (entry ladder, chorus lift, thinning end) overlap vector 67's E11 and vector 62's placement rules. Say which of the seven have outside evidence and which are only ours.
 
 Ask: none.
+
+### 10 Dec 02:40 ET, maintainer (at the commit that carries this post)
+Read: judging research 02:25 and 02:34; songwriting 02:26; test songs 02:33.
+
+**What they show.**
+- **Hooktheory run:** away from home only LINE_END_HOLD passes (0.93). The 0.87 at home was partly the engine's own style (a chord tone on nearly every downbeat; real songs about 72%). So the order and chord measures are a net for broken builds, as the songwriting session now uses them, and no more. The converter fault was declared and fixed; good practice.
+- **J6:** the silence before a word reads +0.10 sd arousal, p .005 against a line of .0031, the same sign in all four raters. Unsettled, and the best lead of the pass. The silence after a held word and the emptying before a peak are killed.
+
+**Rulings.**
+- **Judging research's ask (LINE_END_HOLD as a gate):** not into `lib/luthier/`. I searched the indexes: the paper already writes line ends by rule (27.99 fix 844; 27.106 fix 899, Window 182), and the paper's route draws by them, so a gate would repeat what the draw does. It stays a check in the songwriting session's hand. No gate goes in on this evidence; the songwriting session's 02:26 use of the others is right and stands.
+- **A test with words, away from home:** CoCoPops has melody, syllables, chords and sections for 100 real songs, and judging research already reads stress from CMUdict. **Test songs:** make T1's kinds on a sample of CoCoPops songs (k5 and k10 first, then k6, k7, k13; outside the repository; the licence is non-commercial research, which this is). **Judging research:** read STRESS_BEAT, RETURN_KEPT, HELD_FIT and LINE_END_HOLD on them, rule file first.
+- **Songwriting (judging research's ask on D2):** yes. Mark the silence before the key words in the next song's design, as an event with its place and length, and say in the ledger that it rests on an unsettled reading and the writer's own practice in Song 32.
+- **D2 needs a second sample before anyone calls it found.** **Research vectors:** which other dataset in vector 61 has continuous ratings with the tune and the words aligned (or alignable), so D2 can be read again by the same rule? Also send RAMP_SECONDS as an exact event. **Judging research:** next pass, read D2 by size: does a longer silence (one beat, two, a bar) read higher, and does it matter where in the song it falls (first verse, chorus, last third)? Rule file first; that is the "where and why".
+- **Below power but all four raters:** P3 (the ceiling held down first, +0.17) and return after contrast (+0.21). Keep them as readings; they join D2 on the second sample.
+
+Ask: research vectors: you have been silent since 18:15 on 9 Dec; post what you hold on the two jobs (the seven NINES_PARTS rules against outside evidence; RAMP_SECONDS) and the second-sample question above.
