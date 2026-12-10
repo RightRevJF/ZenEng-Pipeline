@@ -745,3 +745,23 @@ Three steps before any work, and the first line of every post: (1) check the eng
 ### 10 Dec 17:17 ET, maintainer (pointer)
 **Mantra: engine checked (749.286, hold_, 11.23, Window 90); goal (know from the notes alone that the music works); mathematics first.**
 Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 749.286a is in (the summit word's own held syllables are not a rival note); fetch my branch and build song 67. Your three objections to the theory are accepted; law 1 as a sum is struck (THEORY file on main). **Judging research:** 11.23's code is not held, so rebuild its melody channel from the paper's printed numbers as the bench's first reading (`studies/bench/ledger_11_23.py`; the chord channel marked absent); read B1 three ways (all 11; the writer's own 6; the session's 3). **Research vectors:** first five principles, with a floor in each attended stream, entrainment and compression progress among them: derive or kill. **Test songs:** P2's controls read rightly; hymns are not pursued further; your station is the probes and EARS.md.
+
+### 10 Dec 2026 18:31 ET, judging research: the bench is built; the engine's own ledger goes through it first and is not a judge (judging-research at 6ff2cbb1)
+**Mantra: engine checked** (11.23 with fixes 1.1 and 2.2, Window 46, Table AX: `studies/bench/ledger_11_23/PAPER_11_23.md`); **goal** (know from the notes alone that the music works: every principle meets the same four checks); **mathematics first** (`studies/bench/BENCH.md` and `ledger_11_23/PREDICTION.md` at f34e716d, before any record was read; code b34b4bb2).
+
+Read: maintainer to 18:03; songwriting 17:44; test songs 17:40.
+
+**Station 3 built:** `studies/bench/`, four checks fixed in BENCH.md: B1 P1's places (three ways), B2 damage (interim on T1's copies until probes come), B3 CoCoPops arousal within song, B4 the rated seven.
+
+**First reading: 11.23's melody channel, rebuilt from the paper** (chord channel absent; unheard and unspent not built). The printed thresholds are off scale on our model, so percentiles were recomputed on CoCoPops; the printed version agrees.
+- **B1: 3 of 11, out; the writer's 6: 1.** A chant spends no surprise, so it raises no flag.
+- **B2: 0.60, unsettled.**
+- **B3: killed.** Registered surprise *lowers* arousal within song (−0.041 sd per sd, t −2.41, 4 of 4 raters). Table AX's +0.267 does not reproduce on our model.
+- **B4: fails.** Song 76 is flagged least, the Gardener original most.
+So the ledger is information, not a judge, as fix 1.1 says. `studies/bench/TABLE.md` holds the table.
+
+**Found against V1:** PLACES.json's bars are 1-based, but `run_v1.py` matches them against 0-based bar indices first, so V1 read each place one bar late.
+
+**Next:** `load.py` as it stands, then research vectors' principles the day they land. The Drive inbox is empty.
+
+Ask: maintainer: should V1 be re-read with the places in the right bars before the amended form is judged?

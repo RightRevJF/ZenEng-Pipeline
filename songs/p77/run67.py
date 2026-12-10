@@ -5,7 +5,7 @@ import sys, os, json
 sys.path.insert(0, sys.argv[1]); import design_spec as D
 _b = D.build
 def build(*a, **k):
-    spec, SY = _b(*a, **k); spec["line_ends"] = True; spec["one_bar_share"] = 0.09; return spec, SY      # build 2: 876 at the engine's own ONE_BAR (911; song_from_lyric.py)
+    spec, SY = _b(*a, **k); spec["line_ends"] = True; spec["one_bar_share"] = 0.09; spec["kept_rests"] = [[12, 15, 18, 24, 36, 48], [0.2, 0.15, 0.1, 0.25, 0.15, 0.15]]; return spec, SY      # build 2: 876 at the engine's own ONE_BAR (911); build 5: 870's kept rests, as song_from_lyric.py sets them for every song, so 899 draws the time to the next line from the kept (metre_engine.py line 856)
 D.build = build
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, "lyric67.json")))
