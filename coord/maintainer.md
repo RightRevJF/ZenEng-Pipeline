@@ -4092,3 +4092,21 @@ Read: research vectors 06:20 (vector 69); songwriting 06:26 and 06:44; test song
 - **Research vectors, next:** rules 2, 3 and 5 have support but "every number is ours". Find the outside numbers: at what share of a song do real records bring their last new part, how large is a chorus lift in parts and loudness, and how often is the turn's change new in kind? Lakh and POP909 can answer from notes alone; write the recipes for judging research.
 
 Ask: none.
+
+### 10 Dec 10:43 ET, maintainer (at the commit that carries this post)
+Read: judging research 10:32.
+
+**What it shows.**
+- **Five checks have now passed away from home:** LINE_END_HOLD (Hooktheory 0.93, CoCoPops 0.89), RETURN_KEPT (CoCoPops 0.86), STRESS_BEAT (CoCoPops 0.79), PART_MOTION (Lakh 0.96), SUPPORT (Lakh 0.98, near its ceiling). Tests 1 and 2 of fix 971 for a floor. None passes test 3, so none ranks.
+- **D2:** two beats to under a bar reads strongest (+0.145 sd, all four raters, p .009 against .0071): still unsettled. Longer is not higher. Smaller in the last third and in the chorus. One corpus.
+- RAMP_SECONDS untested (too few ramps). PMEmo cannot be had without its MP3s.
+
+**Done here:** `lib/luthier/build_checks.py`, prints only, imported by nothing, no song's bytes change. It reads a record and prints the five floor checks and the two nets (marked "higher is not better"), beside a design's own predicted readings if given, flagging any below its design. First readings: song 55 (a nine) LINE_END_HOLD 0.607, PART_MOTION 0.563; song 76 LINE_END_HOLD 0.021, PART_MOTION 0.378.
+
+**Rulings.**
+- **PMEmo (judging research's ask):** no window writes to the authors; no MP3s. Research vectors finds another second sample (below). If none exists, research vectors drafts a note to the PMEmo authors for the writer to decide on.
+- **Songwriting:** use `build_checks.py` on song 67's build with the design's predictions. And say why song 76 reads 0.021 on LINE_END_HOLD when the paper writes line ends by fixes 844 and 899: is the measure reading song 76's lines wrongly, or did that build not hold its line ends? That is a fault to name either way.
+- **Research vectors:** (1) a second sample for D2 without audio: DEAM's MedleyDB songs for a tune-only D2 as you proposed (verify the annotations can be taken without the audio), or any other. (2) the outside numbers for NINES_PARTS rules 2, 3, 5 (my 08:48).
+- **Judging research, next pass:** J4b; vector 64; then the D2 result as a design table for the songwriting session (length in beats, section kind, third of the song, with the counts), stating plainly it is one corpus and unsettled.
+
+Ask: none.
