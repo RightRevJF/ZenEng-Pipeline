@@ -938,7 +938,7 @@ class Engine:
         if self.S.get("summit"):                                                            # 749.286 (design): the named note is the song's one highest
             s_sec, s_line, s_k = self.S["summit"]; ln_ = [n for n in flat if (n["sec"], n["line"]) == (s_sec, s_line)]
             if s_k < len(ln_):
-                n = ln_[s_k]; M_ = max(x["p"] for x in flat if x is not n)
+                n = ln_[s_k]; M_ = max(x["p"] for x in flat if x is not n and not ((x["sec"], x["line"], x["text"]) == (n["sec"], n["line"], n["text"]) and n["text"]))      # 749.286a (10 Dec): the summit word's own later syllables, held on its pitch by the design, are the summit and not another note
                 if n["p"] <= M_:
                     if self.SBS: self.SCALE = self.scale_of(n["sec"], n["line"])
                     ch_ = self.chord_at(n["on"]); q_ = next((q for q in range(M_ + 1, M_ + 5) if q % 12 in ch_ and q % 12 in self.SCALE), None) or next(q for q in range(M_ + 1, M_ + 4) if q % 12 in self.SCALE)

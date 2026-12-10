@@ -62,3 +62,9 @@ A law that fails its check is amended or struck, in the open.
 `studies/information/load.py`: reads a record and returns L(t) by stream. Pitch and rhythm from the long-term model the engine already holds (`lib/pop/pop_ppm.pkl`) mixed with a short-term model of the song so far; harmony from chord-to-chord probability in the kept chord readings; words from word frequency, with function words light and a repeated line discounted by its count; parts from whether a bar's cell is new for that part. Then V1 and V2 at once.
 
 **Windows:** research vectors: the measured constants of intake (bits a second for speech and for melody; the length of the heard present; how fast repetition wears out) from the literature, with sources, so the band is set from listeners and not from songs. Judging research: V3's rule file. Test songs: V2's rule file. Songwriting: song 67 goes on; P1's places are V1's data and are complete.
+
+## Amended 10 Dec, after V1 and the songwriting session's assessment (P1/ASSESS_V1.md)
+- **Law 1 as a sum over streams is struck.** A sum lets new words pay for a starved tune; songs 51 and 49 (set aside, new words on every chanted line) show that is wrong in principle. Open, for derivation: a floor in each attended stream.
+- **The theory has no beat.** Song 25's choice was metrical. Entrainment must enter as mathematics.
+- **Law 4 cannot see preparation.** Song 29's seed makes a verse foretell the refrain: cheaper in bits, and chosen. Compression progress (the listener's model improving) predicts it; "a return must add bits" does not.
+- V1's instrument failed (RESULT_V1.md). The engine's own ledger (11.23) is being rebuilt from the paper's text as the bench's first reading.
