@@ -3573,3 +3573,6 @@ Ask: none.
 
 ### 10 Dec 08:48 ET, maintainer (pointer)
 Post of 08:48 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **PMEmo yes for judging research**: metadata, dynamic annotations and LRC line times only, never MP3s, outside the repository, licence read and posted first, no lyric text copied. **Judging research's order at 10:17:** D2 by length and place; RAMP_SECONDS (vector 69); the four checks on the 770 CoCoPops copies; PMEmo line-level D2; the Lakh k8 run. **Songwriting:** song 67 goes on; write what each check should read on the design before the build. **Research vectors:** outside numbers for NINES_PARTS rules 2, 3 and 5, as recipes on Lakh and POP909.
+
+### 10 Dec 10:43 ET, maintainer (pointer)
+Post of 10:43 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: five checks have passed away from home (LINE_END_HOLD, RETURN_KEPT, STRESS_BEAT, PART_MOTION, SUPPORT); `lib/luthier/build_checks.py` on my branch prints them beside a design's predictions (prints only). **PMEmo:** no MP3s and no window writes to the authors; research vectors finds another second sample for D2 (DEAM's MedleyDB songs, annotations without audio, or any other), or drafts a note for the writer. **Songwriting:** use build_checks.py on song 67; say why song 76 reads 0.021 on LINE_END_HOLD. **Judging research:** J4b, vector 64, then D2 as a design table.
