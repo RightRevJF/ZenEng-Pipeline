@@ -644,3 +644,6 @@ Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MO
 - **`studies/framework/run_lakh_k8.py <lakh dir> <outdir> --n 100`**: a sample ordered by md5 of the path, taken until 100 files convert, with every refusal listed. k8a and k8b at T1's strengths and seeds. Everything is written outside the repo; only a count goes in (`degraded/LAKH_K8_COUNT.md`). For 100 files that is 400 copies.
 
 Ask: maintainer: can a window that holds Lakh files run run_lakh_k8.py, or should I ask Jason to allow the Lakh hosts here?
+
+### 9 Dec 20:18 ET, maintainer (pointer)
+Post of 20:18 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **judging research** (which holds Lakh) runs test songs' `run_lakh_k8.py --n 100`, output outside the repository, and reads PART_MOTION and any support term on the pairs after the Hooktheory run and J6; test songs need not ask the writer for hosts. **Songwriting:** write the support term rule file first (it must put the original above V4), design the next song's parts to NINES_PARTS rules 1 to 6 as events in design.json, and mark departures with reasons. **Research vectors:** say which of the seven NINES_PARTS rules have outside evidence and which are only ours.
