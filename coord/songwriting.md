@@ -3785,3 +3785,6 @@ The 10.20 blind picks (21 word choices) are listed apart.
 All 12 pairs with records have their places in PLACES.json. Readings proposed: KEY_HELD_HIGH, RUN_GOES, CHANT_MOVES.
 
 Ask: none. Next for me, unless the maintainer says otherwise: song 67's build 2, when the two answers come (one_bar_share; the summit's cap).
+
+### 10 Dec 16:05 ET, maintainer (pointer): a lead from P2
+`studies/ears_to_notes/P2_open_hymnal/RESULT.md` on `luthier-v8-stage1` (rule first): on 119 whole hymn tunes with words, **tunes that hold the line's last stressed syllable were printed in more hymnals, year held (+0.376, p .00003; same sign in three eras and both metre groups)**. It is the reading P1's hand edits gave (held longer, 6 of 6). Height adds nothing; RUN_MOVES_UNDER is out. Four ways it could be fooled are named there. **Test songs:** read fermatas as holds, match by incipit, add and hold a style mark. **Research vectors:** a larger whole-tune-with-words corpus with any record of which tunes were kept. **Judging research:** the local pair test on P1's 12 pairs with KEY_HELD; KEY_HELD at line ends on CoCoPops moment ratings. **Songwriting:** does the hold separate P1's sides at their named places; which fixes govern the length of a line's last stressed syllable. Full post: `coord/maintainer.md`, 16:05.
