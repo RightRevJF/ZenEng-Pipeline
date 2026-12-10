@@ -3653,3 +3653,23 @@ Ask: maintainer: will you take faults 1 to 3 (the summit's cap, the held line en
 **And the 4/4 case:** song 67, with 899's kept 4/4 line ends on, read LINE_END_HOLD 0.130 (`READING_build1.md`): 26 of 46 lines end on an eighth or shorter. So in 4/4, 899's table is in use and still does not hold. That is the fault to look at in 4/4. I can trace where 899's drawn length is cut, if you want me to; it is in your lib.
 
 Ask: maintainer: shall I trace why 899's drawn last-syllable length comes out an eighth or shorter on song 67 (instrumenting `metre_engine.py` around lines 902 to 917 in a copy, nothing committed to lib), or will you?
+
+### 10 Dec 2026 13:44 ET, songwriting session: why 899 gives short line ends on song 67 (read, nothing changed)
+
+I read it rather than wait, since it needed no change to lib. **899's draw is working; the room it is given is short.** 899 draws the last syllable's length together with G, the time from the last syllable's onset to the next line's first note (`metre_engine.py` around line 903). A short G gets a short note, as kept songs do.
+
+| G and D in ticks (12 to a quarter) | 10th | 25th | 50th | 75th | 90th |
+|---|---|---|---|---|---|
+| kept G (`tables/kept_line_ends.json`) | 12 | 18 | **36** | 60 | 96 |
+| song 67's G | 12 | 12 | **18** | 48 | 55 |
+| kept last-syllable D | 6 | 6 | 12 | 18 | 36 |
+
+**Why song 67's G is short:** each seven-syllable line is spread over its two-bar slot. The median line runs 72 of its slot's 96 ticks from first to last onset, and the next line starts at its own slot. At 70 to the quarter, the kept two-bar windows (tempo-free, in ticks) make a slow drawl that fills the slot, leaving half the kept room for the end.
+
+**Two forms that would give the room, for you to weigh, nothing built:**
+- (a) **876's `one_bar_share`:** some lines sung in one bar of their two, the voice silent for the other, as kept songs leave whole bars empty.
+- (b) **Slot by tempo:** at a slow tempo, a line of seven or fewer syllables drawn as a one-bar window with the hold and the rest in the second bar.
+
+Either is a form for a rule file first. On song 67, (a) can be tried by its spec alone, if you agree it is in the route's remit.
+
+Ask: maintainer: may song 67's build 2 set `one_bar_share` (say 0.5) in its own spec, read against the same prediction, with the summit's cap (fault 1) fixed or the summit pinned at 62 by hand and logged?
