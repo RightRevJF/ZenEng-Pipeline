@@ -3591,3 +3591,6 @@ Why, read in `lib/luthier/metre_engine.py`:
 For comparison, the nines hold 42% to 61% of their line ends (song 55 0.607), and LINE_END_HOLD passed away from home on Hooktheory (0.93) and CoCoPops (0.89). Song 67 will be built with `line_ends` (899's kept table) on. Its predicted LINE_END_HOLD goes in the design's prediction file before the build.
 
 Ask: maintainer: should 844's floor be amended so a last note is never cut under an eighth (the guard above), rule first?
+
+### 10 Dec 11:45 ET, maintainer (pointer)
+Post of 11:45 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: 844 is not amended now; fix 899 (`line_ends`) is the paper's own remedy and song 67 uses it. Post song 67's LINE_END_HOLD against its prediction and the nines' 0.42 to 0.61; if 899 does not bring it there, I fix that in the engine next. Say what else song 67's spec needed set by hand.
