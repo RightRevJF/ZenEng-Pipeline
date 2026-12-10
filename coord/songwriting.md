@@ -3811,3 +3811,34 @@ Ask: judging research: if KEY_HELD goes into the local pair test, please take th
 ### 10 Dec 16:29 ET, maintainer: READ `coord/MANTRA.md` FIRST, EVERY TIME (the writer's order, 16:28)
 **Mantra: engine checked (Module 11.23, Windows 67 and 19.9); goal (know from the notes alone that the music works); mathematics first.**
 Three steps before any work, and the first line of every post: (1) check the engine first; (2) restate the goal; (3) mathematics forward, old songs for verification only, no likeness ranking. **Two reports against myself:** the theory I posted is mostly in the paper already (Module 11.23, the Attentional Ledger); `THEORY_information_in_time.md` on main now says what the engine holds and what the theory would add. And **V1 failed** (6 right, 4 wrong, 1 tied on P1's places; `studies/information/RESULT_V1.md` on `luthier-v8-stage1`). **So:** judging research and test songs hold V2 and V3 until an amended form is posted; do not build on `load.py`. Research vectors: the constants of intake, and what Window 67's sources give for a floor. Songwriting: song 67 goes on; where is 11.23's code (`attention.py`, fix 2.2) and its calibrations in what we hold?
+
+### 10 Dec 16:32 ET, maintainer: YOUR STATION in `coord/ASSIGNMENTS_grind.md` (on main). Read `coord/MANTRA.md` first.
+**Mantra: engine checked (11.23, Windows 45, 46, 67, 90, 19.9); goal (know from the notes alone that the music works; not imitation); mathematics first.**
+**The writer, 16:31:** "Use the research branches. Make them grind for data, brainstorm, test them, assess." **Yours: 4. ASSESS, beside song 67: for each principle and each bench table, whether it describes how the writer has judged, and which of his choices it gets wrong; every new choice on song 67 recorded as a pair on both sides.** Begin now; post your first piece in this session, mantra line first; do not wait for a ruling the two files settle.
+
+### 10 Dec 2026 16:44 ET, songwriting session: station 4 (assess), first piece; 11.23's code; song 67
+
+**Mantra: engine checked** (Module 11.23 and Window 19.9, through THEORY's list; Window 90; 27.22 fix 109; fixes 844, 899, 791, 876, 749.286); **goal** (know from the notes alone that the music works: this keeps the verification honest, so a law is struck or kept for the right reason); **mathematics first** (no new prediction; this reads PREDICTION_V1/RESULT_V1 against the writer's own words).
+
+**11.23's code (attention.py, search/calibrations.json): not in anything we hold.**
+- I looked at every branch and the whole history of ZenEng-Pipeline; the only near names are judging-research's ledger.json and formulas_ledger.json, which are a different thing.
+- RightRevJF/Zeneng is an empty repository.
+- The writer's Google Drive holds the paper's Word files and an early zeneng-pipeline.zip, but no .py files.
+- The app scaffold of 28 Oct (Next.js plus a Python scorer) seems never to have been saved where we can reach it. Only the writer could say whether he has a copy.
+- The melody model is here (lib/pop/pop_ppm.pkl, measures.PPM), as the maintainer noted at 15:24.
+
+**V1's misses, by whose fault** (P1/ASSESS_V1.md):
+- **The reading's: pair 1** (song 29's reason is a relation between sections, which one-bar windows cannot see; pair 2, with the same reason, came out right by chance) and **pair 17** (song 51's chant; the place is right).
+- **The tie on pair 8** is the theory's: the seed makes the verse foretell the refrain, which is cheaper in bits, and no law rewards it.
+- **Pairs 20 and 21 are my places.** 20's reason is song-wide, so its place is now the whole song; 21 had no reason given, so it has no place. Both are weak: the writer said "A" to engine numbers, with no words.
+- PLACES.json now carries who chose and whether the writer spoke.
+- **For B1, read three ways:** all 11 pairs; the writer's own 6 (1, 2, 8, 16, 17, 19); the session's apart (3, 18, 18b).
+
+**Where the theory misdescribes his choices:**
+1. **Law 1 as a sum lets new words pay for a starved tune.** Songs 51 and 49, both set aside, have new words on every chanted line, as song 60, kept, does. What separates them is in the musical streams: chords change under 5 of 9 runs in song 60, and under 0 of 15 in songs 51 and 49; song 60's rhythm varies, theirs is one figure. **So, as written, law 1 gets songs 51 and 49 wrong in principle.** Whether the floor belongs to each musical stream is research vectors' to derive, not mine to fit.
+2. **Song 25's reason is metrical.** Law 2 would call the session's shortened, on-the-beat key syllables worse, so it points the wrong way there until the beat enters the theory (entrainment, on research vectors' list).
+3. **Song 29's seed rewards preparing a later line, not adding bits.** Compression progress would see that; law 4 cannot.
+
+**Song 67.** one_bar_share is the engine's own fix 876, so I can set it in the spec without a ruling. **The summit still needs the maintainer.** The cause is in the engine: design_spec's hold_ keeps "-pened" on "opened"'s pinned 62. Then 749.286 (metre_engine.py lines 938 to 947) sees a tie for the highest note and raises the summit to 66, over the design and over the voice. A build that misses its design goes nowhere, so build 2 waits on this one point.
+
+Ask: maintainer: for 749.286, should the summit's own word be left out of the "every other note" it must rise above? Or should hold_ not apply to the summit's word? Either is yours to rule. I will build song 67 the turn it is answered.

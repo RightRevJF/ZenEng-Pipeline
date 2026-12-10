@@ -212,7 +212,8 @@
     ],
     "words": "goes in and out"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "2": {
   "set_aside": "song29_rejected_f9f381fbf3e0.song.json",
@@ -427,7 +428,8 @@
     ],
     "words": "goes in and out"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "3": {
   "set_aside": "song25_rejected_290f374a7d5d.song.json",
@@ -551,7 +553,9 @@
     ],
     "words": "the bell rings"
    }
-  ]
+  ],
+  "writer_spoke": false,
+  "chooser": "the session"
  },
  "8": {
   "set_aside": "song29seed_rejected_f10477ea1784.song.json",
@@ -597,7 +601,8 @@
     ],
     "words": "the tongue that thundered on mount"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "16": {
   "set_aside": "/home/claude/zeneng-pipeline/songs/p70/lyric60.nochant.song.json",
@@ -1020,7 +1025,8 @@
     ],
     "words": "even the worms in dirt got groove"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "17": {
   "set_aside": "song51_rejected_b121d283f86f.song.json",
@@ -1131,7 +1137,8 @@
     ],
     "words": "run from the cradle to stone"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "18": {
   "set_aside": "song49_rejected_625a95a05b1f.song.json",
@@ -1346,7 +1353,9 @@
     ],
     "words": "the same small circle coming round"
    }
-  ]
+  ],
+  "writer_spoke": false,
+  "chooser": "the session (the writer deferred)"
  },
  "18b": {
   "set_aside": "song49v4_rejected_eaf2dcc068b6.song.json",
@@ -1665,7 +1674,9 @@
     ],
     "words": "speak i'm listening"
    }
-  ]
+  ],
+  "writer_spoke": false,
+  "chooser": "the session (the writer deferred)"
  },
  "19": {
   "set_aside": "song45_rejected_10c3fce99da2.song.json",
@@ -1724,12 +1735,13 @@
     ],
     "words": "you were only in the next room"
    }
-  ]
+  ],
+  "writer_spoke": true
  },
  "20": {
   "set_aside": "song43_rejected_840d7b4af214.song.json",
   "kept": "song43_kept_dc24946f27cb.song.json",
-  "why_place": "the chorus figure (the judge's first, from G4); the set-aside side's fault, repeats of 51% and 48% of moves, is song-wide",
+  "why_place": "the chorus figure (the judge's first, from G4); the set-aside side's fault, repeats of 51% and 48% of moves, is song-wide | AMENDED 10 Dec (ASSESS_V1.md): the set-aside side's fault, repeats of 51%/48% of moves, is song-wide, so the place for B1 is the whole song; the writer took the recommended 'A' with no words",
   "lines": [
    {
     "section": "Chorus 1",
@@ -1887,12 +1899,14 @@
     ],
     "words": "starring only me and you"
    }
-  ]
+  ],
+  "place_for_bench": "whole song",
+  "writer_spoke": false
  },
  "21": {
   "set_aside": "song43_rejected_8c54529c4c9d.song.json",
   "kept": "song43_kept_dc24946f27cb.song.json",
-  "why_place": "as pair 20",
+  "why_place": "as pair 20 | AMENDED 10 Dec (ASSESS_V1.md): no reason was given for setting 8c54529c4c9d aside, so there is no true place; the writer took the recommended 'A' with no words",
   "lines": [
    {
     "section": "Chorus 1",
@@ -2050,6 +2064,8 @@
     ],
     "words": "starring only me and you"
    }
-  ]
+  ],
+  "place_for_bench": "none (no reason given)",
+  "writer_spoke": false
  }
 }
