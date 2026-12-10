@@ -8,7 +8,9 @@ def build(*a, **k):
     spec, SY = _b(*a, **k); spec["line_ends"] = True; return spec, SY
 D.build = build
 HERE = os.path.dirname(os.path.abspath(__file__))
-L = json.load(open(os.path.join(HERE, "lyric67.json"))); DS = json.load(open(os.path.join(HERE, "design.json")))
+L = json.load(open(os.path.join(HERE, "lyric67.json")))
+SUNG = {"on I-85 at night": "on I eighty-five at night"}   # the writer's words spelled as sung (the lexicon reads "I-85" as one syllable; build 1)
+L["sections"] = [[n, [SUNG.get(x, x) for x in ls]] for n, ls in L["sections"]]; DS = json.load(open(os.path.join(HERE, "design.json")))
 N = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
 rec = D.run(L, DS, N, judge=os.environ.get("DESIGN_JUDGE", "1") != "0", keep=False); rec.pop("pool", None)
 json.dump(rec, open(sys.argv[2], "w"), indent=1, default=float)

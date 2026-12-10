@@ -524,19 +524,15 @@
        "root",
        "fifth",
        "octave",
-       "tenth",
-       "octave",
-       "fifth",
-       "octave",
-       "fifth"
+       "tenth"
       ],
-      "step_len": 1,
+      "step_len": 2,
       "register": [
        40,
        52
       ]
      },
-     "note": "reverb guitar, picked eighths: the bed (rule 1)"
+     "note": "reverb guitar, picked quarters: the bed (rule 1); quarters so the chorus strum lifts by density (rule 3; build 1 had the verse at 8 a bar, over the strum's 6)"
     },
     {
      "job": "chord_on_beats",

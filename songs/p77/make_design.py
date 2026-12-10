@@ -33,8 +33,8 @@ ALL = ["Intro", "Verse 1", "Chorus 1", "Verse 2", "Chorus 2", "Bridge", "Verse 3
 VERSES = ["Verse 1", "Verse 2", "Verse 3"]; CHORUSES = ["Chorus 1", "Chorus 2", "Chorus 3"]
 players = [   # design 6 (A): NINES_PARTS.md rules 1 to 7 as events
     dict(name="guitar", jobs=[
-        dict(job="figure", sections=["Intro", "Verse 1", "Verse 2", "Verse 3", "Tag", "Outro"], options=dict(steps=["root", "fifth", "octave", "tenth", "octave", "fifth", "octave", "fifth"], step_len=1, register=[40, 52]),
-             note="reverb guitar, picked eighths: the bed (rule 1)"),
+        dict(job="figure", sections=["Intro", "Verse 1", "Verse 2", "Verse 3", "Tag", "Outro"], options=dict(steps=["root", "fifth", "octave", "tenth"], step_len=2, register=[40, 52]),
+             note="reverb guitar, picked quarters: the bed (rule 1); quarters so the chorus strum lifts by density (rule 3; build 1 had the verse at 8 a bar, over the strum's 6)"),
         dict(job="chord_on_beats", sections=["Chorus 1", "Chorus 2"], options=dict(beats=[0, 2, 3, 4, 6, 7], low=52, n=4),
              note="strummed in the choruses: more attacks a bar than the verse's figure (rule 3, the lift by density)"),
         dict(job="chord_on_beats", sections=["Chorus 3"], options=dict(beats=[0, 1, 2, 3, 4, 5, 6, 7], low=52, n=4),
