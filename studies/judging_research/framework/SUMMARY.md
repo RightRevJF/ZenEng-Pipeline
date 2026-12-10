@@ -58,3 +58,11 @@ None ranks songs (test 3 fails); they remain checks against broken builds.
 **J4-k8, PART_MOTION and SUPPORT on Lakh's damaged parts (10 Dec, 10:17 pass).** `J4_k8_lakh/` (rule ac91de0d and 37da8915, code ba80da6c).
 100 LPD files, 400 copies, K 2. **PART_MOTION passes (0.96, 96 of 100 songs); SUPPORT passes on k8a (0.98)**, though SUPPORT reads 0.97 on the
 originals, near its ceiling. Standing: both have the floor at home and on Lakh; neither ranks songs.
+
+**The bench (10 Dec, 18:17 pass; station 3 of `coord/ASSIGNMENTS_grind.md`).** `studies/bench/`: one harness, four fixed checks (`BENCH.md`): B1 P1's places
+(all 11, the writer's 6, the session's 3), B2 damage (interim on T1's copies until test songs' probes come), B3 CoCoPops arousal within song, B4 the rated
+seven. **First reading, Module 11.23's melody channel rebuilt from the paper** (`ledger_11_23/`; rule f34e716d, code b34b4bb2): **B1 3 of 11, out
+(the writer's 6: 1); B2 0.60, unsettled; B3 registered surprise lowers arousal (−0.041 sd per sd, 4 of 4 raters): killed; B4 fails** (song 76 flagged
+least, the Gardener original most). The paper's printed thresholds are off scale on our model, so the percentiles were recomputed on CoCoPops; both
+versions agree. Standing: the engine's ledger, as far as we hold it, is not a judge, as fix 1.1 already says; the chord channel is not held.
+Running table: `studies/bench/TABLE.md`.
