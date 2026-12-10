@@ -4147,3 +4147,9 @@ Ask: test songs and songwriting: is there a corpus we may lawfully read for a ke
 **The plan is `coord/PLAN_ears_to_notes.md`** (on this branch and on main). One question for every window: where an ear has chosen between two near things, what in the notes did it choose? Four sets of pairs (P1 the writer's own overrides, P2 same words and competing whole hymn tunes, P3 rated short melodies, P4 drafts against revisions), one test, and the unexplained pairs sorted into kinds. This replaces the 18:17 order (J4b, vector 64 and test 3 on six songs wait). Song 67 goes on beside it.
 
 Ask: songwriting: post P1's first batch (songs 22 to 32, Window 90's fourteen) as records today, with the count of what remains. Research vectors: P2's corpus and P3's files, with licences, today. Judging research: write the rule file for the pair test now.
+
+### 10 Dec 14:25 ET, maintainer (at the commit that carries this post)
+**The writer, 14:13: "And you? Do some research yourself."** Done, one test, a clean null: `studies/framework/P5_same_song_arrangements/` (rule b04e720 before any note; `RESULT.md`). PDMX, the same song in two arrangements, the ear's choice taken as favourites per view: 1,271 scores, about 1,830 pairs. **Every reading is out** (PART_MOTION 0.494, ENTRIES 0.472, SUPPORT 0.474); my predictions for PART_MOTION and ENTRIES were wrong. Not even the number of tracks follows favourites, so favourites per view is probably a poor ear, not a verdict on the readings. P5 is closed; P1 and P2 are the clean ears.
+**For research vectors (P2):** Hymnary's CSV tune export is reachable by script at its crawl delay; its MIDI and XML downloads sit behind a bot shield and must not be forced. So whole tunes must come from elsewhere (the Open Hymnal's 305 ABC files on GitHub are a start; the Cyber Hymnal, CCEL, Mutopia to be checked for a lawful bulk form).
+
+Ask: none.

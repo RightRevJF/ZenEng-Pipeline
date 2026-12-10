@@ -28,7 +28,7 @@ def main(D):
         try:
             rec = M.convert(os.path.join(D, r.mid.lstrip("./")))
             if isinstance(rec, tuple): rec = rec[0]
-            R = O.Rec(rec, None, None); d = plain(rec); d["PART_MOTION"] = O.part_motion(R); d["SUPPORT"] = O.support(R)
+            R = O.Rec(rec, "C", None); d = plain(rec); d["PART_MOTION"] = O.part_motion(R); d["SUPPORT"] = O.support(R)      # the two part readings do not use the key; MIDI carries none
             out[r.path] = d
         except SystemExit as e: refused[str(e)[:40]] += 1; out[r.path] = None
         except Exception as e: refused[type(e).__name__ + ": " + str(e)[:40]] += 1; out[r.path] = None
@@ -58,7 +58,7 @@ def main(D):
     print("| reading | same tracks only | A: titles right/wrong, share | B: titles right/wrong, share, p | pairs share A / B (pairs) |"); print("|---|---|---|---|---|")
     for (k, same), v in res.items():
         a, b = v["A"], v["B"]
-        print(f"| {k} | {'yes' if same else 'no'} | {a['titles_right']}/{a['titles_wrong']}, {a['share']} | {b['titles_right']}/{b['titles_wrong']}, {b['share']}, p {b['p']:.3g} | {a['pairs_share']} / {b['pairs_share']} ({a['pairs']}, {b['pairs']}) |")
+        print(f"| {k} | {'yes' if same else 'no'} | {a['titles_right']}/{a['titles_wrong']}, {a['share']} | {b['titles_right']}/{b['titles_wrong']}, {b['share']}, p {b['p'] if b['p'] is None else round(b['p'],4)} | {a['pairs_share']} / {b['pairs_share']} ({a['pairs']}, {b['pairs']}) |")
     json.dump({f"{k}|{s}": v for (k, s), v in res.items()}, open(os.path.join(HERE, "result.json"), "w"), indent=1)
 
 
