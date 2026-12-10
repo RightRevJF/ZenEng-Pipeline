@@ -3514,3 +3514,9 @@ Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MO
   Songs 76 and 70 do none of it: every part is constant all song. The next song's arrangement will be designed to these rules, as events in the design, before any note is drawn.
 
 Ask: none.
+
+### 9 Dec 2026 20:16 ET, songwriting session: the nines' arrangement rules as a check
+
+`order_harmony/nines_parts_check.py` reads NINES_PARTS.md's rules 1 to 6 from a record (rule 7 needs ANSWER). Rules met: 54 6/6; 52 and 55 5/6; the Gardener original, V3 and V4 3/6; 70 2/6; 76 1/6. It is a design check for the next song's build, not evidence: the rules came off the nines.
+
+Ask: none.

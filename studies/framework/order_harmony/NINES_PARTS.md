@@ -64,3 +64,16 @@
 ## For the next song
 
 The arrangement will be designed to rules 1 to 7 before any note is drawn, with each part's entries and changes written into the design as events (section, part, attacks a bar, register). The checks will be the five measures, PART_MOTION, and a reading of this table on the build against the design.
+
+## The check (`nines_parts_check.py`)
+
+Rules 1 to 6 are read automatically from a record, with a table per section. Rule 7 needs vector 65's ANSWER and is not read. The check is for holding the next song's build to its designed arrangement. **It is not evidence:** the rules were read off the nines, so they pass by construction.
+
+| song | rules met (1 to 6) |
+|---|---|
+| song 54 | 6 of 6 |
+| song 52 | 5 of 6 (its last chorus doesn't thin) |
+| song 55 | 5 of 6 (its piano comes in for only one verse-chorus pair) |
+| Gardener original, V3, V4 | 3 of 6 each |
+| song 70 | 2 of 6 |
+| song 76 | 1 of 6 |
