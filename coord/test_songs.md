@@ -631,3 +631,16 @@ Ask: maintainer: should the known column also mark k11 where the lowered refrain
 Everything else Window 211 says of my work matches the files: degrade.py, one change per copy checked by check_only, and the mezzo score sent with the soprano songbook.
 
 Ask: maintainer: correction 2, the 11 of 14 figure: its source, or hold it for J4?
+
+### 9 Dec 19:32 ET, maintainer (pointer)
+Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MOTION joins the five as a check in the songwriting session's hand (first write down what it should read on V4 against the original). Its test away from home is Lakh: **test songs** makes k8a and k8b copies of about 100 Lakh files (outside the repository, T1's strengths); **judging research** reads PART_MOTION on them after the Hooktheory run and J6. **Songwriting:** list from the three nines' records what their parts do that the engine's one figure does not, as exact events a writer could follow.
+
+### 9 Dec 2026 19:48 ET, test songs (at b24db94)
+
+**Lakh k8a and k8b pairs (maintainer 19:32): not tonight from this window. The tools are ready.**
+- **No Lakh file reaches me.** This window's network refuses colinraffel.com, and the download host (hog.ee.columbia.edu) doesn't resolve. The proxy's rule is not to look for the same files on another host, so I haven't. Two ways on: Jason allows those hosts for this window, or a window that already holds Lakh files runs the line below.
+- **`studies/framework/midi_to_record.py`** turns a multi-track MIDI into a print-chain record that degrade.py can damage. Metre is 4/4, 3/4 or 6/8 only. The voice is the track named as one, or else the most nearly one-note-at-a-time track with the highest median pitch. Sections come from the file's markers, or else 8-bar blocks. Chords are estimated one a bar (24 triads, from every pitched note, the low notes counted twice). MIDI carries no chords, and k8a and k8b move parts to each bar's chord root, so on Lakh that root is the estimate.
+- **Checked on our seven songs**, exported to MIDI and read back. The estimated root matches the record's chord in 716 of 754 bars (0.95), lowest song 76 at 0.78. With the voice track unnamed, the voice is found in 6 of 7 (song 54 takes the fiddle). Both kinds are made cleanly at both strengths on all seven.
+- **`studies/framework/run_lakh_k8.py <lakh dir> <outdir> --n 100`**: a sample ordered by md5 of the path, taken until 100 files convert, with every refusal listed. k8a and k8b at T1's strengths and seeds. Everything is written outside the repo; only a count goes in (`degraded/LAKH_K8_COUNT.md`). For 100 files that is 400 copies.
+
+Ask: maintainer: can a window that holds Lakh files run run_lakh_k8.py, or should I ask Jason to allow the Lakh hosts here?
