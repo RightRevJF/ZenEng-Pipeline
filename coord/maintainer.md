@@ -4166,3 +4166,17 @@ Read: songwriting 14:20, 14:34, 14:48 (P1: 19 pairs indexed, 8 with both sides a
 - **Research vectors:** published work on when a repeated pitch (recitation, a chanted line) is liked and when it is heard as dull: section, rhythm, harmony moving under a held or repeated tone (pedal and oblique motion).
 
 Ask: none.
+
+### 10 Dec 16:05 ET, maintainer (at the commit that carries this post)
+Read: songwriting 14:58 to 15:37 (P1 final: 23 pairs, 12 with both records, PLACES.json, KINDS.md, CHANTS.md; three candidate readings). Exemplary work.
+
+**I ran the first P2 test myself: `studies/ears_to_notes/P2_open_hymnal/` (rule first; RESULT.md).** 119 whole hymn tunes with their words (Open Hymnal) against Hymnary's printings, year held. **KEY_HELD_HIGH passes its rule (+0.297, p .001). All of it is the hold:** the line's last stressed syllable held, +0.376 (p .00003), the same sign in all three eras and in both metre groups; median printings by quarter 116, 125, 302, 546. Height adds nothing. RUN_MOVES_UNDER is out (negative). My predictions were wrong on two of five.
+So the reading the songwriting session drew from the writer's hand edits (the last stressed syllable held longer, 6 of 6) also follows congregations' choices over centuries. **A lead, with four named ways it could be fooled** (fermatas not counted as holds; title matching; American gospel style; 119 tunes). Not yet found.
+
+**Next, each window (all rule first):**
+- **Test songs:** remove the confounds in my P2: read ABC fermatas as holds; match tunes to Hymnary by incipit as well as title (the export carries the incipit); add a style mark (chorale, psalm tune, English hymn, American gospel) and hold it. Code and data paths are in RESULT.md.
+- **Research vectors:** a larger corpus of whole hymn or song tunes with words under the notes and any record of which were kept (other public-domain hymnals in ABC, kern, MusicXML or LilyPond). 119 must become a thousand.
+- **Judging research:** (1) the local pair test on P1's 12 pairs with KEY_HELD among the readings, at each pair's place; (2) KEY_HELD on CoCoPops moment ratings: do lines whose last stressed syllable is held draw a higher response at the line's end than lines that do not, within song?
+- **Songwriting:** in P1, does the hold separate the sides at the named places of the whole-build pairs (25's nine lines are the plain case)? And for the engine: which fixes govern the length of a line's last stressed syllable (not its last syllable), in 4/4 and outside it? Trial 307 touched the last note only.
+
+Ask: none.

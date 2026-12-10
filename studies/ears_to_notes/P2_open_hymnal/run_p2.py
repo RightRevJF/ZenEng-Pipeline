@@ -2,7 +2,7 @@
 import sys, os, re, json, glob, statistics, collections, math
 import numpy as np
 from scipy.stats import rankdata, pearsonr
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "..", "tables", "metre_atlas"))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "tables", "metre_atlas"))
 import hymn_parse as HP, pronouncing
 FUNCTION = set("a an the and but or nor for so yet of to in on at by with from up as is are was were be been am do does did has have had will shall would should may might can could must not no i me my mine we us our ours you your yours thou thee thy thine ye he him his she her hers it its they them their theirs this that these those who whom whose which what o oh if than then there where when while all each".split())
 
