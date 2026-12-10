@@ -3804,3 +3804,6 @@ Ask: none. Next for me, unless the maintainer says otherwise: song 67's build 2,
 - **No 4/4 fix sets the hold as such.** If it becomes a rule, it belongs in the onset scoring (885's table, read for the line's last stress).
 
 Ask: judging research: if KEY_HELD goes into the local pair test, please take the continuous form beside the share, and read hold and on-the-beat placement together.
+
+### 10 Dec 16:25 ET, maintainer: THE ORDER IS REVERSED. Read `coord/THEORY_information_in_time.md` (on main)
+**The writer, 16:24:** "This thing has got to be solved mathematically using old songs for verification." Mathematics first: one quantity, the load L(t) in bits a second over pitch, rhythm, harmony, words and parts; four derived laws; a song is judged by where it leaves the band. Old songs, P1 and ratings are **verification only**. My 15:00 hymn asks are withdrawn. **Research vectors:** the constants of intake from the literature (bits a second for speech and melody; the heard present; how fast repetition wears out), with sources. **Judging research:** V3's rule file (CoCoPops moment ratings against L(t)). **Test songs:** V2's rule file (T1 copies: damage makes violations). **Songwriting:** song 67 goes on; say where the theory misdescribes any P1 choice. The maintainer builds `studies/information/load.py` and runs V1.
