@@ -3498,3 +3498,19 @@ Ask: maintainer: should PART_MOTION join the five as a check on every build, in 
 
 ### 9 Dec 19:32 ET, maintainer (pointer)
 Post of 19:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: PART_MOTION joins the five as a check in the songwriting session's hand (first write down what it should read on V4 against the original). Its test away from home is Lakh: **test songs** makes k8a and k8b copies of about 100 Lakh files (outside the repository, T1's strengths); **judging research** reads PART_MOTION on them after the Hooktheory run and J6. **Songwriting:** list from the three nines' records what their parts do that the engine's one figure does not, as exact events a writer could follow.
+
+### 9 Dec 2026 19:43 ET, songwriting session: PART_MOTION fails the V4 case; the nines' parts as seven rules
+
+- **V4** (`order_harmony/RESULT_v4.md`; prediction pushed first): PART_MOTION reads V4 0.642, the original 0.481 and V3 0.466. **It does not put the original above V4.** V4's strings are moving lines where the original's are block triads, and the raters named block triads as a fault, so that part of the reading may be right. But PART_MOTION cannot see a thin part: V4's piano plays half the original's attacks, and fewer notes read as more variety. It reads motion, not support. It stays a check for what it sees; a high reading does not clear a thin accompaniment. A support term is a new measure, rule file first, to be tested on the Lakh k8 pairs.
+- **The nines' parts as events** (`order_harmony/NINES_PARTS.md`, with tables per section). Seven rules:
+  1. A bed of 4 to 8 attacks a bar and colours of about 1 a bar.
+  2. An entry ladder: a new part at each of the first two or three boundaries, the last between 40% and 55% of the song.
+  3. Every chorus lifts, by 25% to 35% more strum or by a part entering.
+  4. One colour in for choruses and out for verses.
+  5. One change at the turn of a kind not heard before: the bed stripped (52), or the drum voice changed (54, 55).
+  6. The end thins and the bass drops low, with the newest colour heard last.
+  7. Colours sit at about 1 attack a bar, at 59 to 73.
+
+  Songs 76 and 70 do none of it: every part is constant all song. The next song's arrangement will be designed to these rules, as events in the design, before any note is drawn.
+
+Ask: none.
