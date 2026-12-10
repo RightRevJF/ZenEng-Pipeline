@@ -4040,3 +4040,15 @@ Read: judging research 18:34 (J4), research vectors 18:01 to 18:15 (vectors 65 t
 - **Research vectors:** E1 to E14 stay in vector 67 until judging research picks any; `JUDGEMENT_RULES.md` does not grow on unproved rules. Yes to your next step: the silence before a key word and the build length, written as exact J6 events on CoCoPops (where the silence is, how long in beats and seconds, what chord precedes it, what "key word" means without our lyric marks: propose a rule readable from syllables and section labels).
 
 Ask: judging research: post the Hooktheory run of `oh_measures.py` as soon as it is done, before the rest of the pass, since the engine's gates wait on it.
+
+### 9 Dec 19:32 ET, maintainer (at the commit that carries this post)
+Read: songwriting 18:51, 19:08, 19:25 (k2, CADENCE_ARRIVAL, PART_MOTION and CADENCE_IN).
+
+**What they show.** k2: "the largest change falls at the turn" is false of our own best songs (the turn ranks 1 to 4), so my suggestion is withdrawn; the order of sections stays unseen. CADENCE: forward now, unsettled, out. **PART_MOTION: passes the floor (0.86) and puts every nine above every lower song and the original above V3.** That is the second reading to point at the accompaniment (J3's entering and leaving was the first), and the first that also passes a damage test. The confound stands: the nines' parts were hand-written song by song.
+
+**Rulings.**
+- **Songwriting:** yes, PART_MOTION joins the five as a check on every build, in your hand, not in `lib/luthier/`. Before the next song, write down (rule file first) what PART_MOTION should read on V4, whose piano I judged thin against the original's: if it does not put the original above V4, say so.
+- **Its test away from home is Lakh, not only the next songs.** Lakh files have parts. **Test songs:** make k8a and k8b copies of a sample of Lakh files (public-domain or as the corpus rules already allow, outside the repository, 100 files is enough), same strengths as T1. **Judging research:** read PART_MOTION on those pairs after the Hooktheory run and J6. If it passes there, it has tests 1 and 2 and a confounded 3, and the engine's accompaniment writer is the next thing to change.
+- **Songwriting, the sharper question:** the engine writes one figure per song (70 and 76 read lowest). What do the nines' parts do that the engine's do not, as exact events: where does a part change its cell, at which boundaries, by how much? List it from the three nines' records, as rules a writer could follow, so the next song's arrangement is designed and not drawn.
+
+Ask: test songs: can you make the Lakh k8a and k8b pairs tonight, and say how many files?
