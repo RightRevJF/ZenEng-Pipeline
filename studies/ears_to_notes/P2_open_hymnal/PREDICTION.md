@@ -1,0 +1,12 @@
+# P2 (small, first): the writer's-ear readings on whole hymn tunes, against how often the tune was printed (maintainer, 10 Dec 2026, 15:41 ET). RULE FIRST.
+
+**Why.** P1 gave three candidate readings from the writer's own choices (songwriting session, `P1/KINDS.md`, `CHANTS.md`): the key syllable held and high; a repeated run that goes somewhere; something moving under a chant. P2 asks whether other ears, congregations and hymnal editors over centuries, kept tunes that do the same.
+**The tunes.** The Open Hymnal's ABC files (public domain; cloned outside the repository), read by `tables/metre_atlas/hymn_parse.py`: the hymns with stanza 1 aligned (16 syllables or more), four voices, a tune name and a year in the "Music:" line. About 183 distinct tunes (counted before any reading). **The ear's choice:** Hymnary.org's count of printings for the tune of that name (its CSV export, one request every six seconds; the largest count among tunes of exactly that title). **Age** is the known confound (Window 90: the older tune is printed more 65.8% of the time), so the tune's year is held in every result.
+
+**Readings, on stanza 1's soprano (fixed now).** Lines are split where a syllable begins with a capital letter after the first, as hymn texts are printed. Stress from the CMU dictionary as `hymn_atlas.word_stresses` reads it.
+- **KEY_HELD_HIGH:** share of lines whose last stressed syllable is held half again the line's median note or more **and** lies within two semitones of the line's top. (The session's form says "a dotted quarter"; hymns move in quarters and halves, so the hold is taken against the line's own median, as LINE_END_HOLD does.)
+- **KEY_HIGH** and **KEY_HELD**, its two halves, reported apart.
+- **RUN_GOES:** of runs of three or more repeated pitches, the share that end by moving onto a stressed syllable on a beat. Tunes with no run are left out.
+- **RUN_MOVES_UNDER:** of those runs, the share under which the bass changes pitch class.
+**The rule.** Spearman's partial correlation of each reading with the log of printings, the tune's year and the bar length held. K = 5: a reading **passes** at p < 0.01 with a positive sign; **out** if negative or |rho| < 0.05; else unsettled. **Power, said now:** with about 180 tunes only a rho of about 0.2 can pass. A null here closes nothing; a pass would be worth a larger corpus.
+**Predictions.** KEY_HELD_HIGH positive, about +0.1 (unsettled at this size). KEY_HELD alone near zero (nearly every hymn line ends on a long note). RUN_MOVES_UNDER positive. RUN_GOES: I do not know.
