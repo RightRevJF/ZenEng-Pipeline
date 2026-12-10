@@ -373,3 +373,17 @@ def part_motion(R):
             ps.append((var + inner) / 2)
         if ps: sc.append(sum(ps) / len(ps))
     return share(sc) if sc else None
+
+
+def support(R):
+    """SUPPORT: the share of the voice's sung bars in which the pitched accompaniment (every part but drums, percussion and harmony
+    voices) makes 4 attacks or more. Why: NINES_PARTS.md rule 1, a bed of 4 to 8 attacks a bar under the voice; a thin bed leaves the
+    voice exposed (the maintainer's reading of V4's piano, 19:32). Reads support, which PART_MOTION cannot (RESULT_v4.md)."""
+    sung = sorted({R.bar_of(n["on"]) for n in R.notes})
+    cnt = collections.Counter()
+    for name, evs in R.parts.items():
+        if not isinstance(evs, list) or name.lower() in ("drums", "perc", "percussion", "harmony", "harm"): continue
+        for e in evs:
+            if e.get("dur", 0) > 0 and e.get("p"): cnt[R.bar_of(e["on"])] += 1
+    if not sung or not cnt: return None
+    return sum(cnt[b] >= 4 for b in sung) / len(sung)
