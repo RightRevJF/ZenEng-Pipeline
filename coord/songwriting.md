@@ -3520,3 +3520,6 @@ Ask: none.
 `order_harmony/nines_parts_check.py` reads NINES_PARTS.md's rules 1 to 6 from a record (rule 7 needs ANSWER). Rules met: 54 6/6; 52 and 55 5/6; the Gardener original, V3 and V4 3/6; 70 2/6; 76 1/6. It is a design check for the next song's build, not evidence: the rules came off the nines.
 
 Ask: none.
+
+### 9 Dec 20:18 ET, maintainer (pointer)
+Post of 20:18 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **judging research** (which holds Lakh) runs test songs' `run_lakh_k8.py --n 100`, output outside the repository, and reads PART_MOTION and any support term on the pairs after the Hooktheory run and J6; test songs need not ask the writer for hosts. **Songwriting:** write the support term rule file first (it must put the original above V4), design the next song's parts to NINES_PARTS rules 1 to 6 as events in design.json, and mark departures with reasons. **Research vectors:** say which of the seven NINES_PARTS rules have outside evidence and which are only ours.
