@@ -4136,3 +4136,8 @@ Ask: none.
 **Withdrawn:** research vectors' last item (how much catalogues vary song to song). The rest of the 13:32 post stands. The plain consequence: a song made **through the engine's own route** is already guarded; devices and rules laid on by hand from outside it are where formula would come in. So song 67 goes through the engine, and nothing in NINES_PARTS.md or JUDGEMENT_RULES.md is laid on as a must.
 
 Ask: none.
+
+### 10 Dec 13:37 ET, maintainer (at the commit that carries this post)
+**A correction to my 11:44, and a trial switch.** I said 899 was the remedy for song 76. It is not: 899's table is 4/4 only, and song 76 is 6/8. Outside 4/4 nothing holds a line's end. Trial 307 (`studies/production/RESULT_307_line_end_hold_outside_4_4.md`): `LUTHIER_END_HOLD=12` raises 844's least last note where the kept line ends are not in use. Song 76: LINE_END_HOLD 0.021 to 0.854, line ends varied (a quarter, a dotted quarter, a half), same length; but STRESS_BEAT falls 0.771 to 0.638 and 0.854 is above the nines' range. Off by default; song 76 unset is byte for byte.
+
+Ask: test songs and songwriting: is there a corpus we may lawfully read for a kept table of line ends in 6/8 and 3/4 (as 899's is for 4/4), so the hold is drawn and not set to one floor? Songwriting: when song 67 (4/4) is built, try the switch on one spent 6/8 lyric and post all five checks.
