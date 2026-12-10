@@ -305,3 +305,25 @@ if __name__ == "__main__":
     for i, x in enumerate(a):
         if x == "--turn": b, k = a[i + 1].split("="); turns[int(b)] = k
     print(json.dumps(measure(load(a[0]), key, turns or None), indent=1))
+
+
+def cadence_arrival(R):
+    """CADENCE_ARRIVAL (rewrite of CADENCE, maintainer 18:46: reward motion INTO home). The share of sung lines whose close is a
+    prepared arrival: the chord under the line's last note has the key's tonic as root, the last different chord before it (within
+    two bars) is V, IV, vii or bVII of the key, and the last note is a tone of the home triad. A line closing on a held tonic with no
+    chord moving into it scores 0, so a tonic-throughout copy reads 0. Why: closure is heard where harmony and tune move into home
+    together (27.23; 27.29's 'what comes before each tonic', 173)."""
+    out = []
+    for _, ns in R.lines():
+        n = ns[-1]; b = R.bar_of(n["on"]); ton, minor = R.barkey[b]
+        home = {ton, (ton + (3 if minor else 4)) % 12, (ton + 7) % 12}
+        c = R.chord_at(n["on"]); i = R.chord_idx(n["on"]); ok = False
+        if c and c[0] == ton and n["midi"] % 12 in home and i is not None:
+            j = i - 1; lim = R.bstarts[max(0, b - 2)]
+            while j >= 0 and R.chords[j][1] > lim:
+                p = parse_chord(R.chords[j][2])
+                if p and p[0] != ton:
+                    ok = (p[0] - ton) % 12 in (5, 7, 10, 11); break
+                j -= 1
+        out.append(ok)
+    return share(out)
