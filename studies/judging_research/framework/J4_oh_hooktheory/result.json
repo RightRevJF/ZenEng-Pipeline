@@ -1,0 +1,7228 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 6,
+ "alpha": 0.008333333333333333,
+ "oh_blob": "cf55fd6215a91871625c532f13a1599d32d23833",
+ "originals": {
+  "real01": {
+   "DOWNBEAT_FIT": 0.8,
+   "HELD_FIT": 0.6,
+   "CADENCE": 0.3333333333333333,
+   "LINE_END_HOLD": 0.8333333333333334,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.6416666666666667,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real02": {
+   "DOWNBEAT_FIT": 0.7142857142857143,
+   "HELD_FIT": 0.625,
+   "CADENCE": 0.5555555555555555,
+   "LINE_END_HOLD": 0.8461538461538461,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.685248778998779,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real03": {
+   "DOWNBEAT_FIT": 0.25,
+   "HELD_FIT": 0.2631578947368421,
+   "CADENCE": 0.16666666666666666,
+   "LINE_END_HOLD": 0.8,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.3699561403508772,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real04": {
+   "DOWNBEAT_FIT": 0.7037037037037037,
+   "HELD_FIT": 0.7272727272727273,
+   "CADENCE": 0.3333333333333333,
+   "LINE_END_HOLD": 0.5,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.5660774410774411,
+   "CADENCE_ARRIVAL": 0.125,
+   "CADENCE_IN": 0.0
+  },
+  "real05": {
+   "DOWNBEAT_FIT": 1.0,
+   "HELD_FIT": 0.9333333333333333,
+   "CADENCE": 0.3333333333333333,
+   "LINE_END_HOLD": 0.5,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.6916666666666667,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real06": {
+   "DOWNBEAT_FIT": 0.6,
+   "HELD_FIT": 0.5925925925925926,
+   "CADENCE": 0.6666666666666666,
+   "LINE_END_HOLD": 1.0,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7148148148148148,
+   "CADENCE_ARRIVAL": 0.2,
+   "CADENCE_IN": 0.2
+  },
+  "real07": {
+   "DOWNBEAT_FIT": 0.5416666666666666,
+   "HELD_FIT": 0.547945205479452,
+   "CADENCE": 0.25,
+   "LINE_END_HOLD": 0.8333333333333334,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.543236301369863,
+   "CADENCE_ARRIVAL": 0.08333333333333333,
+   "CADENCE_IN": 0.08333333333333333
+  },
+  "real08": {
+   "DOWNBEAT_FIT": 0.625,
+   "HELD_FIT": 0.6,
+   "CADENCE": 0.3333333333333333,
+   "LINE_END_HOLD": 0.5,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.5145833333333333,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real09": {
+   "DOWNBEAT_FIT": 0.8,
+   "HELD_FIT": 0.6774193548387096,
+   "CADENCE": 0.6666666666666666,
+   "LINE_END_HOLD": 0.3333333333333333,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.6193548387096774,
+   "CADENCE_ARRIVAL": 0.6666666666666666,
+   "CADENCE_IN": 0.6666666666666666
+  },
+  "real10": {
+   "DOWNBEAT_FIT": 0.8571428571428571,
+   "HELD_FIT": 0.9090909090909091,
+   "CADENCE": 0.5,
+   "LINE_END_HOLD": 0.75,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7540584415584415,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real11": {
+   "DOWNBEAT_FIT": 0.8571428571428571,
+   "HELD_FIT": 0.9069767441860465,
+   "CADENCE": 0.16666666666666666,
+   "LINE_END_HOLD": 1.0,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7326965669988925,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real12": {
+   "DOWNBEAT_FIT": 0.7619047619047619,
+   "HELD_FIT": 0.6666666666666666,
+   "CADENCE": 0.7777777777777777,
+   "LINE_END_HOLD": 0.5454545454545454,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.6879509379509379,
+   "CADENCE_ARRIVAL": 0.07692307692307693,
+   "CADENCE_IN": 0.07692307692307693
+  },
+  "real13": {
+   "DOWNBEAT_FIT": 0.42857142857142855,
+   "HELD_FIT": 0.7631578947368421,
+   "CADENCE": 0.1111111111111111,
+   "LINE_END_HOLD": 0.6363636363636364,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.48480101769575457,
+   "CADENCE_ARRIVAL": 0.18181818181818182,
+   "CADENCE_IN": 0.0
+  },
+  "real14": {
+   "DOWNBEAT_FIT": 0.9375,
+   "HELD_FIT": 0.6071428571428571,
+   "CADENCE": 0.5555555555555555,
+   "LINE_END_HOLD": 1.0,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7750496031746031,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real15": {
+   "DOWNBEAT_FIT": 0.6842105263157895,
+   "HELD_FIT": 0.43333333333333335,
+   "CADENCE": 0.3333333333333333,
+   "LINE_END_HOLD": 0.2,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.41271929824561404,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real16": {
+   "DOWNBEAT_FIT": 0.125,
+   "HELD_FIT": 0.5862068965517241,
+   "CADENCE": 0.2222222222222222,
+   "LINE_END_HOLD": 0.75,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.4208572796934866,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real17": {
+   "DOWNBEAT_FIT": 0.7714285714285715,
+   "HELD_FIT": 0.9285714285714286,
+   "CADENCE": 0.8333333333333333,
+   "LINE_END_HOLD": 0.0,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.6333333333333333,
+   "CADENCE_ARRIVAL": 0.5,
+   "CADENCE_IN": 0.5
+  },
+  "real18": {
+   "DOWNBEAT_FIT": 0.75,
+   "HELD_FIT": 0.5833333333333334,
+   "CADENCE": 0.6666666666666666,
+   "LINE_END_HOLD": 0.8,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  },
+  "real19": {
+   "DOWNBEAT_FIT": 0.972972972972973,
+   "HELD_FIT": 1.0,
+   "CADENCE": 0.41666666666666663,
+   "LINE_END_HOLD": 0.625,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.7536599099099099,
+   "CADENCE_ARRIVAL": 0.25,
+   "CADENCE_IN": 0.25
+  },
+  "real20": {
+   "DOWNBEAT_FIT": 0.7142857142857143,
+   "HELD_FIT": 0.6190476190476191,
+   "CADENCE": 0.1111111111111111,
+   "LINE_END_HOLD": 0.8,
+   "STRESS_BEAT": null,
+   "TOP_ON_STRESS": null,
+   "RETURN_KEPT": null,
+   "REFRAIN_CLIMB": null,
+   "PART_CELLS": null,
+   "OH_COMPOSITE": 0.5611111111111111,
+   "CADENCE_ARRIVAL": 0.0,
+   "CADENCE_IN": 0.0
+  }
+ },
+ "pairs": [
+  {
+   "song": "real01",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6416666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6416666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6416666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5833333333333334,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6416666666666666,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3988095238095238,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4,
+    "HELD_FIT": 0.6153846153846154,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3371794871794872,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.4666666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.575,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.3,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7,
+    "HELD_FIT": 0.4666666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.625,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5833333333333334,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.7333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.625,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.26666666666666666,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5666666666666667,
+    "CADENCE_ARRIVAL": 0.16666666666666666,
+    "CADENCE_IN": 0.16666666666666666
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6666666666666666,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real01",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.625,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.575,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6548916361416361,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.07142857142857142
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6495344932844933,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.685248778998779,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.685248778998779,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.525,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5610424297924298,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.675,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6521138583638584,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 0.58,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.46153846153846156,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5659401709401709,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.07142857142857142
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5111111111111111,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3916666666666666,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.07142857142857142
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7857142857142857,
+    "HELD_FIT": 0.55,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6843559218559219,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.502014652014652,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7130265567765568,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.7,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7317765567765567,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7857142857142857,
+    "HELD_FIT": 0.575,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6906059218559218,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.425,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5717567155067155,
+    "CADENCE_ARRIVAL": 0.07142857142857142,
+    "CADENCE_IN": 0.07142857142857142
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.725,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.710248778998779,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real02",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.675,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.8461538461538461,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6521138583638584,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.2631578947368421,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3699561403508772,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.2631578947368421,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3699561403508772,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.2631578947368421,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3699561403508772,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.3684210526315789,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.44835526315789476,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.47368421052631576,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.44342105263157894,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.0,
+    "HELD_FIT": 0.3448275862068966,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.4,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.2278735632183908,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.0,
+    "HELD_FIT": 0.32432432432432434,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.12274774774774774,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.0,
+    "HELD_FIT": 0.15789473684210525,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.28114035087719297,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.2631578947368421,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4012061403508772,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.42105263157894735,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.45109649122807016,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.42105263157894735,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.49276315789473685,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.21052631578947367,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3567982456140351,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.3684210526315789,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4275219298245614,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real03",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.3157894736842105,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4768640350877193,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5687229437229437,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7037037037037037,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5660774410774411,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7037037037037037,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5660774410774411,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25925925925925924,
+    "HELD_FIT": 0.4393939393939394,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3413299663299663,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25925925925925924,
+    "HELD_FIT": 0.4393939393939394,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3413299663299663,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8095238095238095,
+    "HELD_FIT": 0.6527777777777778,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.25,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5114087301587301,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6923076923076923,
+    "HELD_FIT": 0.5633802816901409,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.39725532683279163,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7037037037037037,
+    "HELD_FIT": 0.6060606060606061,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5357744107744108,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5925925925925926,
+    "HELD_FIT": 0.5303030303030303,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.489057239057239,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7037037037037037,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6494107744107744,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8148148148148148,
+    "HELD_FIT": 0.8235294117647058,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7012527233115469,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 0.6818181818181818,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5454545454545454,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7407407407407407,
+    "HELD_FIT": 0.6567164179104478,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5993642896627971,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7037037037037037,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5660774410774411,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real04",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.37037037037037035,
+    "HELD_FIT": 0.5757575757575758,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4031986531986532,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.9333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6916666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.9333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6916666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8181818181818182,
+    "HELD_FIT": 0.7333333333333333,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5545454545454546,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9090909090909091,
+    "HELD_FIT": 0.8,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6356060606060606,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.875,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6770833333333334,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5151515151515151,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8181818181818182,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5462121212121213,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.45454545454545453,
+    "HELD_FIT": 0.4666666666666667,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4386363636363636,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9090909090909091,
+    "HELD_FIT": 0.8,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6772727272727272,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5454545454545454,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5196969696969697,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8181818181818182,
+    "HELD_FIT": 0.8666666666666667,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6295454545454545,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.36363636363636365,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.39924242424242423,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9090909090909091,
+    "HELD_FIT": 0.7333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6189393939393939,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real05",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9090909090909091,
+    "HELD_FIT": 0.7333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6189393939393939,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6314814814814814,
+    "CADENCE_ARRIVAL": 0.2,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6314814814814814,
+    "CADENCE_ARRIVAL": 0.2,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7148148148148148,
+    "CADENCE_ARRIVAL": 0.4,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7148148148148148,
+    "CADENCE_ARRIVAL": 0.4,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6481481481481481,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.7037037037037037,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7925925925925926,
+    "CADENCE_ARRIVAL": 0.2,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 1.0,
+    "LINE_END_HOLD": 0.4,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6491071428571429,
+    "CADENCE_ARRIVAL": 0.4,
+    "CADENCE_IN": 0.4
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.5666666666666667,
+    "CADENCE": 1.0,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5345238095238095,
+    "CADENCE_ARRIVAL": 0.6,
+    "CADENCE_IN": 0.6
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2,
+    "HELD_FIT": 0.4074074074074074,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.48518518518518516,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.3,
+    "HELD_FIT": 0.25925925925925924,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.47314814814814815,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5555555555555556,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7055555555555555,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5555555555555556,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7055555555555555,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5925925925925926,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7148148148148148,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.48148148148148145,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6453703703703704,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5555555555555556,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6805555555555556,
+    "CADENCE_ARRIVAL": 0.2,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real06",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.3,
+    "HELD_FIT": 0.48148148148148145,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5703703703703704,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5342465753424658,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5710616438356164,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5416666666666666,
+    "HELD_FIT": 0.547945205479452,
+    "CADENCE": 0.25,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.543236301369863,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5416666666666666,
+    "HELD_FIT": 0.547945205479452,
+    "CADENCE": 0.25,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.543236301369863,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5416666666666666,
+    "HELD_FIT": 0.5205479452054794,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5572203196347032,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5416666666666666,
+    "HELD_FIT": 0.5205479452054794,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5572203196347032,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5294117647058824,
+    "HELD_FIT": 0.5125,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.42714460784313724,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.21428571428571427,
+    "HELD_FIT": 0.45454545454545453,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.2713744588744589,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.547945205479452,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5536529680365296,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4583333333333333,
+    "HELD_FIT": 0.410958904109589,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5089897260273972,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.589041095890411,
+    "CADENCE": 0.5833333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6264269406392694,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.6712328767123288,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5740582191780822,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4583333333333333,
+    "HELD_FIT": 0.5205479452054794,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5363869863013698,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2916666666666667,
+    "HELD_FIT": 0.5068493150684932,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4912956621004566,
+    "CADENCE_ARRIVAL": 0.16666666666666666,
+    "CADENCE_IN": 0.16666666666666666
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5833333333333334,
+    "HELD_FIT": 0.5753424657534246,
+    "CADENCE": 0.25,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5605022831050228,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real07",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5833333333333334,
+    "HELD_FIT": 0.5753424657534246,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.8333333333333334,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5813356164383562,
+    "CADENCE_ARRIVAL": 0.08333333333333333,
+    "CADENCE_IN": 0.08333333333333333
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5145833333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5145833333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4583333333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5083333333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 0.6,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.39999999999999997,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.5333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4979166666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5625,
+    "HELD_FIT": 0.4666666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5072916666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.8333333333333334,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6145833333333334,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8125,
+    "HELD_FIT": 0.8666666666666667,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.628125,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5625,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4739583333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5625,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.390625,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.5666666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5479166666666666,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real08",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.5666666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5479166666666666,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.6774193548387096,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6193548387096774,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.6774193548387096,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6193548387096774,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7,
+    "HELD_FIT": 0.5806451612903226,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5284946236559139,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.5806451612903226,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5951612903225807,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5833333333333333,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5833333333333333,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7,
+    "HELD_FIT": 0.45161290322580644,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4962365591397849,
+    "CADENCE_ARRIVAL": 0.3333333333333333,
+    "CADENCE_IN": 0.3333333333333333
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4,
+    "HELD_FIT": 0.41935483870967744,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.37150537634408604,
+    "CADENCE_ARRIVAL": 0.3333333333333333,
+    "CADENCE_IN": 0.3333333333333333
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.5161290322580645,
+    "CADENCE": 1.0,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6623655913978495,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5161290322580645,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5290322580645161,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.5806451612903226,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5451612903225806,
+    "CADENCE_ARRIVAL": 0.3333333333333333,
+    "CADENCE_IN": 0.3333333333333333
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.1,
+    "HELD_FIT": 0.5806451612903226,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.33682795698924733,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.5483870967741935,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5454301075268817,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real09",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8,
+    "HELD_FIT": 0.5483870967741935,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.3333333333333333,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5454301075268817,
+    "CADENCE_ARRIVAL": 0.6666666666666666,
+    "CADENCE_IN": 0.6666666666666666
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.21428571428571427,
+    "HELD_FIT": 0.36363636363636365,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4569805194805195,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.21428571428571427,
+    "HELD_FIT": 0.36363636363636365,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4569805194805195,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.9090909090909091,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7540584415584415,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.9090909090909091,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7540584415584415,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.45454545454545453,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6106601731601732,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.42424242424242425,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5435606060606061,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8461538461538461,
+    "HELD_FIT": 0.7441860465116279,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.25,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5850849731663685,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.6595744680851063,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5086436170212766,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7857142857142857,
+    "HELD_FIT": 0.7272727272727273,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6907467532467533,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.42424242424242425,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5435606060606061,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.6060606060606061,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5890151515151515,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.14285714285714285,
+    "HELD_FIT": 0.12121212121212122,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.37851731601731603,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5565476190476191,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.21428571428571427,
+    "HELD_FIT": 0.2727272727272727,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3925865800865801,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.8787878787878788,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7464826839826839,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real10",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.696969696969697,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6653138528138528,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.9069767441860465,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7326965669988925,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.9069767441860465,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7326965669988925,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6071428571428571,
+    "HELD_FIT": 0.5581395348837209,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5829872646733112,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.6976744186046512,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6535852713178295,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6875,
+    "HELD_FIT": 0.85,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.5,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5510416666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.46153846153846156,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.40705128205128205,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.6511627906976745,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5735049833887044,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.39285714285714285,
+    "HELD_FIT": 0.4883720930232558,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5119739756367663,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.813953488372093,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7555717054263565,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.6511627906976745,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7982073643410853,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.8780487804878049,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6986788617886179,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5357142857142857,
+    "HELD_FIT": 0.42857142857142855,
+    "CADENCE": 0.16666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5327380952380952,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6785714285714286,
+    "HELD_FIT": 0.7674418604651163,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6948366555924695,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real11",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6785714285714286,
+    "HELD_FIT": 0.7674418604651163,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6948366555924695,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.676046176046176,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7619047619047619,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6879509379509379,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7619047619047619,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6879509379509379,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6428571428571429,
+    "HELD_FIT": 0.4857142857142857,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.2727272727272727,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5447691197691198,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5454545454545454,
+    "HELD_FIT": 0.47368421052631576,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4492291334396597,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 1.0,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6393398268398268,
+    "CADENCE_ARRIVAL": 0.3076923076923077,
+    "CADENCE_IN": 0.3076923076923077
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.47619047619047616,
+    "HELD_FIT": 0.5416666666666666,
+    "CADENCE": 0.8888888888888888,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6130501443001443,
+    "CADENCE_ARRIVAL": 0.23076923076923078,
+    "CADENCE_IN": 0.23076923076923078
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7619047619047619,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6775342712842712,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.47619047619047616,
+    "HELD_FIT": 0.4583333333333333,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.48110569985569984,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5996572871572872,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.3333333333333333,
+    "HELD_FIT": 0.3333333333333333,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.35858585858585856,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6537247474747474,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real12",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6666666666666666,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.7777777777777777,
+    "LINE_END_HOLD": 0.5454545454545454,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6537247474747474,
+    "CADENCE_ARRIVAL": 0.07692307692307693,
+    "CADENCE_IN": 0.07692307692307693
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.6578947368421053,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.45848522822207033,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.7631578947368421,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4570232399179768,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.7631578947368421,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.48480101769575457,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.7631578947368421,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.48480101769575457,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2857142857142857,
+    "HELD_FIT": 0.7368421052631579,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.44250778461304774,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2857142857142857,
+    "HELD_FIT": 0.6052631578947368,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4373908255487203,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7272727272727273,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.2727272727272727,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4444444444444444,
+    "CADENCE_ARRIVAL": 0.2727272727272727,
+    "CADENCE_IN": 0.09090909090909091
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7777777777777778,
+    "HELD_FIT": 0.64,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.38222222222222224,
+    "CADENCE_ARRIVAL": 0.2727272727272727,
+    "CADENCE_IN": 0.09090909090909091
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2857142857142857,
+    "HELD_FIT": 0.47368421052631576,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.404496088706615,
+    "CADENCE_ARRIVAL": 0.2727272727272727,
+    "CADENCE_IN": 0.09090909090909091
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.4473684210526316,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4058536492747019,
+    "CADENCE_ARRIVAL": 0.2727272727272727,
+    "CADENCE_IN": 0.09090909090909091
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.7631578947368421,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5582137161084529,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2857142857142857,
+    "HELD_FIT": 0.5526315789473685,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.47978848636743376,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2857142857142857,
+    "HELD_FIT": 0.7105263157894737,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4359288372446267,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.35714285714285715,
+    "HELD_FIT": 0.631578947368421,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5173824713298397,
+    "CADENCE_ARRIVAL": 0.09090909090909091,
+    "CADENCE_IN": 0.09090909090909091
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.6578947368421053,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.504120148856991,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real13",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.6578947368421053,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.6363636363636364,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.504120148856991,
+    "CADENCE_ARRIVAL": 0.18181818181818182,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8666666666666667,
+    "HELD_FIT": 0.5357142857142857,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7117063492063492,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8666666666666667,
+    "HELD_FIT": 0.5357142857142857,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7117063492063492,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.6071428571428571,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7750496031746031,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.6071428571428571,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7750496031746031,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7661210317460317,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.5357142857142857,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7137896825396826,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9,
+    "HELD_FIT": 0.5789473684210527,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.42857142857142855,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6157685881370092,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 1.0,
+    "HELD_FIT": 0.7333333333333333,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7326388888888888,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6875,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6202876984126984,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7938988095238095,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5294117647058824,
+    "HELD_FIT": 0.7419354838709677,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7345034788108792,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8125,
+    "HELD_FIT": 0.6071428571428571,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7437996031746031,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4375,
+    "HELD_FIT": 0.5517241379310345,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6084171455938697,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7482638888888888,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real14",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.9375,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 1.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7482638888888888,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.42521929824561405,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.43355263157894736,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.41271929824561404,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.41271929824561404,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.4666666666666667,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.42105263157894735,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.41271929824561404,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.4594594594594595,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3692508297771456,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.48484848484848486,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.36079545454545453,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.631578947368421,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3995614035087719,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.47368421052631576,
+    "HELD_FIT": 0.43333333333333335,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3600877192982456,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5789473684210527,
+    "HELD_FIT": 0.5666666666666667,
+    "CADENCE": 0.25,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3989035087719298,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5789473684210527,
+    "HELD_FIT": 0.6333333333333333,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4364035087719298,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7368421052631579,
+    "HELD_FIT": 0.5666666666666667,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.45921052631578946,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42105263157894735,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.25,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3427631578947368,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.40438596491228074,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real15",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6842105263157895,
+    "HELD_FIT": 0.4,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.2,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.40438596491228074,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.125,
+    "HELD_FIT": 0.5862068965517241,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4208572796934866,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.125,
+    "HELD_FIT": 0.5862068965517241,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4208572796934866,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2916666666666667,
+    "HELD_FIT": 0.4827586206896552,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4644396551724138,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2916666666666667,
+    "HELD_FIT": 0.4827586206896552,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4644396551724138,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.23529411764705882,
+    "HELD_FIT": 0.5384615384615384,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.25,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3114944695827049,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2727272727272727,
+    "HELD_FIT": 0.48148148148148145,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.2441077441077441,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.20833333333333334,
+    "HELD_FIT": 0.4482758620689655,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3516522988505747,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4583333333333333,
+    "HELD_FIT": 0.43103448275862066,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4376197318007663,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.2916666666666667,
+    "HELD_FIT": 0.5862068965517241,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5180795019157088,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5344827586206896,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5850095785440612,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.5344827586206896,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.46695402298850575,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.3793103448275862,
+    "CADENCE": 0.4444444444444444,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5184386973180076,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.5862068965517241,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4521072796934866,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real16",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.5862068965517241,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.75,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4521072796934866,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7714285714285715,
+    "HELD_FIT": 0.9285714285714286,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6333333333333333,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7714285714285715,
+    "HELD_FIT": 0.9285714285714286,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6333333333333333,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6857142857142857,
+    "HELD_FIT": 0.8333333333333334,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5464285714285715,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4714285714285714,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6086956521739131,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6105072463768115,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6086956521739131,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6105072463768115,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.42857142857142855,
+    "HELD_FIT": 0.42857142857142855,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.42261904761904756,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5428571428571428,
+    "HELD_FIT": 0.47619047619047616,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.37976190476190474,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6,
+    "HELD_FIT": 0.7380952380952381,
+    "CADENCE": 1.0,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5845238095238096,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5142857142857142,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4202380952380952,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.7380952380952381,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5714285714285714,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.3333333333333333,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.39285714285714285,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.34285714285714286,
+    "HELD_FIT": 0.5952380952380952,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.44285714285714284,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.34285714285714286,
+    "HELD_FIT": 0.5952380952380952,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.44285714285714284,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k13_return_removed",
+   "k": "k13",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6857142857142857,
+    "HELD_FIT": 0.8095238095238095,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5404761904761904,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real17",
+   "kind": "k13_return_removed",
+   "k": "k13",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.8095238095238095,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5476190476190477,
+    "CADENCE_ARRIVAL": 0.5,
+    "CADENCE_IN": 0.5
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6791666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.4166666666666667,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6166666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.25,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5333333333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.60625,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.4,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5583333333333333,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5294117647058824,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.42401960784313725,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.875,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.66875,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6791666666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6479166666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.375,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5854166666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.75,
+    "HELD_FIT": 0.5,
+    "CADENCE": 0.8333333333333333,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7208333333333333,
+    "CADENCE_ARRIVAL": 0.2,
+    "CADENCE_IN": 0.2
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5,
+    "HELD_FIT": 0.5833333333333334,
+    "CADENCE": 0.6666666666666666,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6375,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6479166666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real18",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.625,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6479166666666667,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8918918918918919,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7333896396396397,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.972972972972973,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7536599099099099,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.972972972972973,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7536599099099099,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6486486486486487,
+    "HELD_FIT": 0.9142857142857143,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6303169240669241,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6486486486486487,
+    "HELD_FIT": 0.9142857142857143,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6303169240669241,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.25,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6309523809523809,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6818181818181818,
+    "HELD_FIT": 0.9166666666666666,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5037878787878788,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6756756756756757,
+    "HELD_FIT": 0.8285714285714286,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6364784427284427,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.40540540540540543,
+    "HELD_FIT": 0.42857142857142855,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4897442084942085,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.125
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7297297297297297,
+    "HELD_FIT": 0.8571428571428571,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6571348133848134,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.4594594594594595,
+    "HELD_FIT": 0.7714285714285715,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5889720077220078,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7567567567567568,
+    "HELD_FIT": 0.8,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6496058558558558,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.13513513513513514,
+    "HELD_FIT": 0.3142857142857143,
+    "CADENCE": 0.5,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.39360521235521234,
+    "CADENCE_ARRIVAL": 0.125,
+    "CADENCE_IN": 0.125
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.972972972972973,
+    "HELD_FIT": 1.0,
+    "CADENCE": 0.41666666666666663,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.7536599099099099,
+    "CADENCE_ARRIVAL": 0.25,
+    "CADENCE_IN": 0.25
+   }
+  },
+  {
+   "song": "real19",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8648648648648649,
+    "HELD_FIT": 0.9428571428571428,
+    "CADENCE": 0.3333333333333333,
+    "LINE_END_HOLD": 0.625,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6915138352638353,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k1_lines",
+   "k": "k1",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5611111111111111,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5611111111111111,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k2_sections",
+   "k": "k2",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5611111111111111,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5531746031746032,
+    "CADENCE_ARRIVAL": 0.16666666666666666,
+    "CADENCE_IN": 0.16666666666666666
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k3_refrain_low",
+   "k": "k3",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.6190476190476191,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5531746031746032,
+    "CADENCE_ARRIVAL": 0.16666666666666666,
+    "CADENCE_IN": 0.16666666666666666
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7272727272727273,
+    "HELD_FIT": 0.6666666666666666,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.6,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5262626262626262,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k5_even_rhythm",
+   "k": "k5",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.6153846153846154,
+    "HELD_FIT": 0.625,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.0,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.33787393162393164,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4857142857142857,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k6_random_pitch",
+   "k": "k6",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.5714285714285714,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.0,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.4857142857142857,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.47619047619047616,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5531746031746032,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k9a_tonic",
+   "k": "k9a",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.8571428571428571,
+    "HELD_FIT": 0.2857142857142857,
+    "CADENCE": 0.5555555555555555,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.6246031746031746,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 1,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.5238095238095238,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5373015873015873,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k9b_chords_shuf",
+   "k": "k9b",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.14285714285714285,
+    "HELD_FIT": 0.38095238095238093,
+    "CADENCE": 0.2222222222222222,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.3865079365079365,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 1,
+   "clean": "partly",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.5714285714285714,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5492063492063493,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  },
+  {
+   "song": "real20",
+   "kind": "k12_line_flat",
+   "k": "k12",
+   "strength": 2,
+   "clean": "yes",
+   "copy": {
+    "DOWNBEAT_FIT": 0.7142857142857143,
+    "HELD_FIT": 0.5238095238095238,
+    "CADENCE": 0.1111111111111111,
+    "LINE_END_HOLD": 0.8,
+    "STRESS_BEAT": null,
+    "TOP_ON_STRESS": null,
+    "RETURN_KEPT": null,
+    "REFRAIN_CLIMB": null,
+    "PART_CELLS": null,
+    "OH_COMPOSITE": 0.5373015873015873,
+    "CADENCE_ARRIVAL": 0.0,
+    "CADENCE_IN": 0.0
+   }
+  }
+ ],
+ "verdicts": {
+  "DOWNBEAT_FIT": {
+   "scope": [
+    "k1",
+    "k5",
+    "k6",
+    "k9a",
+    "k9b",
+    "k12",
+    "k13"
+   ],
+   "N_songs": 20,
+   "tells": 11,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.41190147399902344,
+   "pairs": 222,
+   "right": 131,
+   "wrong": 41,
+   "ties": 50,
+   "left_out": 0,
+   "share": 0.59,
+   "p_pairs": 0.004353874700597758,
+   "verdict": "out",
+   "originals_defined": 20,
+   "originals_mean": 0.695,
+   "originals_zero": 0,
+   "by_kind": {
+    "k1 s1": {
+     "right": 6,
+     "n": 14,
+     "ties": 7
+    },
+    "k1 s2": {
+     "right": 3,
+     "n": 7,
+     "ties": 4
+    },
+    "k5 s1": {
+     "right": 11,
+     "n": 20,
+     "ties": 2
+    },
+    "k5 s2": {
+     "right": 13,
+     "n": 20,
+     "ties": 1
+    },
+    "k6 s1": {
+     "right": 15,
+     "n": 20,
+     "ties": 2
+    },
+    "k6 s2": {
+     "right": 16,
+     "n": 20,
+     "ties": 2
+    },
+    "k9a s1": {
+     "right": 8,
+     "n": 20,
+     "ties": 9
+    },
+    "k9a s2": {
+     "right": 12,
+     "n": 20,
+     "ties": 3
+    },
+    "k9b s1": {
+     "right": 13,
+     "n": 20,
+     "ties": 4
+    },
+    "k9b s2": {
+     "right": 16,
+     "n": 20,
+     "ties": 1
+    },
+    "k12 s1": {
+     "right": 6,
+     "n": 19,
+     "ties": 9
+    },
+    "k12 s2": {
+     "right": 10,
+     "n": 20,
+     "ties": 6
+    },
+    "k13 s1": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    },
+    "k13 s2": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    }
+   }
+  },
+  "HELD_FIT": {
+   "scope": [
+    "k1",
+    "k5",
+    "k6",
+    "k9a",
+    "k9b",
+    "k12",
+    "k13"
+   ],
+   "N_songs": 20,
+   "tells": 17,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.0012884140014648438,
+   "pairs": 222,
+   "right": 156,
+   "wrong": 36,
+   "ties": 30,
+   "left_out": 0,
+   "share": 0.703,
+   "p_pairs": 6.97862022796843e-10,
+   "verdict": "unsettled",
+   "originals_defined": 20,
+   "originals_mean": 0.679,
+   "originals_zero": 0,
+   "by_kind": {
+    "k1 s1": {
+     "right": 7,
+     "n": 14,
+     "ties": 7
+    },
+    "k1 s2": {
+     "right": 3,
+     "n": 7,
+     "ties": 4
+    },
+    "k5 s1": {
+     "right": 13,
+     "n": 20,
+     "ties": 2
+    },
+    "k5 s2": {
+     "right": 12,
+     "n": 20,
+     "ties": 0
+    },
+    "k6 s1": {
+     "right": 18,
+     "n": 20,
+     "ties": 2
+    },
+    "k6 s2": {
+     "right": 17,
+     "n": 20,
+     "ties": 2
+    },
+    "k9a s1": {
+     "right": 11,
+     "n": 20,
+     "ties": 5
+    },
+    "k9a s2": {
+     "right": 13,
+     "n": 20,
+     "ties": 0
+    },
+    "k9b s1": {
+     "right": 16,
+     "n": 20,
+     "ties": 2
+    },
+    "k9b s2": {
+     "right": 17,
+     "n": 20,
+     "ties": 1
+    },
+    "k12 s1": {
+     "right": 12,
+     "n": 19,
+     "ties": 4
+    },
+    "k12 s2": {
+     "right": 15,
+     "n": 20,
+     "ties": 1
+    },
+    "k13 s1": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    },
+    "k13 s2": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    }
+   }
+  },
+  "LINE_END_HOLD": {
+   "scope": [
+    "k5"
+   ],
+   "N_songs": 20,
+   "tells": 18,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.00020122528076171875,
+   "pairs": 40,
+   "right": 37,
+   "wrong": 0,
+   "ties": 3,
+   "left_out": 0,
+   "share": 0.925,
+   "p_pairs": 9.732502803672105e-09,
+   "verdict": "passes the floor",
+   "originals_defined": 20,
+   "originals_mean": 0.663,
+   "originals_zero": 1,
+   "by_kind": {
+    "k5 s1": {
+     "right": 18,
+     "n": 20,
+     "ties": 2
+    },
+    "k5 s2": {
+     "right": 19,
+     "n": 20,
+     "ties": 1
+    }
+   }
+  },
+  "CADENCE_ARRIVAL": {
+   "scope": [
+    "k1",
+    "k6",
+    "k9a",
+    "k9b"
+   ],
+   "N_songs": 20,
+   "tells": 3,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.9997987747192383,
+   "pairs": 141,
+   "right": 28,
+   "wrong": 10,
+   "ties": 103,
+   "left_out": 0,
+   "share": 0.199,
+   "p_pairs": 0.999999999999968,
+   "verdict": "out",
+   "originals_defined": 20,
+   "originals_mean": 0.104,
+   "originals_zero": 12,
+   "by_kind": {
+    "k1 s1": {
+     "right": 1,
+     "n": 14,
+     "ties": 12
+    },
+    "k1 s2": {
+     "right": 0,
+     "n": 7,
+     "ties": 6
+    },
+    "k6 s1": {
+     "right": 3,
+     "n": 20,
+     "ties": 15
+    },
+    "k6 s2": {
+     "right": 5,
+     "n": 20,
+     "ties": 13
+    },
+    "k9a s1": {
+     "right": 3,
+     "n": 20,
+     "ties": 17
+    },
+    "k9a s2": {
+     "right": 8,
+     "n": 20,
+     "ties": 12
+    },
+    "k9b s1": {
+     "right": 3,
+     "n": 20,
+     "ties": 16
+    },
+    "k9b s2": {
+     "right": 5,
+     "n": 20,
+     "ties": 12
+    }
+   }
+  },
+  "CADENCE_IN": {
+   "scope": [
+    "k1",
+    "k6",
+    "k9a",
+    "k9b"
+   ],
+   "N_songs": 20,
+   "tells": 3,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.9997987747192383,
+   "pairs": 141,
+   "right": 22,
+   "wrong": 10,
+   "ties": 109,
+   "left_out": 0,
+   "share": 0.156,
+   "p_pairs": 1.0,
+   "verdict": "out",
+   "originals_defined": 20,
+   "originals_mean": 0.089,
+   "originals_zero": 14,
+   "by_kind": {
+    "k1 s1": {
+     "right": 0,
+     "n": 14,
+     "ties": 13
+    },
+    "k1 s2": {
+     "right": 0,
+     "n": 7,
+     "ties": 7
+    },
+    "k6 s1": {
+     "right": 3,
+     "n": 20,
+     "ties": 15
+    },
+    "k6 s2": {
+     "right": 4,
+     "n": 20,
+     "ties": 14
+    },
+    "k9a s1": {
+     "right": 3,
+     "n": 20,
+     "ties": 17
+    },
+    "k9a s2": {
+     "right": 6,
+     "n": 20,
+     "ties": 14
+    },
+    "k9b s1": {
+     "right": 2,
+     "n": 20,
+     "ties": 17
+    },
+    "k9b s2": {
+     "right": 4,
+     "n": 20,
+     "ties": 12
+    }
+   }
+  },
+  "OH_COMPOSITE": {
+   "scope": [
+    "k1",
+    "k2",
+    "k3",
+    "k5",
+    "k6",
+    "k9a",
+    "k9b",
+    "k12",
+    "k13"
+   ],
+   "N_songs": 20,
+   "tells": 16,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 0.005908966064453125,
+   "pairs": 300,
+   "right": 199,
+   "wrong": 53,
+   "ties": 48,
+   "left_out": 0,
+   "share": 0.663,
+   "p_pairs": 8.049664357843097e-09,
+   "verdict": "unsettled",
+   "originals_defined": 20,
+   "originals_mean": 0.613,
+   "originals_zero": 0,
+   "by_kind": {
+    "k1 s1": {
+     "right": 8,
+     "n": 14,
+     "ties": 3
+    },
+    "k1 s2": {
+     "right": 6,
+     "n": 7,
+     "ties": 0
+    },
+    "k2 s1": {
+     "right": 0,
+     "n": 20,
+     "ties": 20
+    },
+    "k2 s2": {
+     "right": 0,
+     "n": 20,
+     "ties": 20
+    },
+    "k3 s1": {
+     "right": 15,
+     "n": 19,
+     "ties": 0
+    },
+    "k3 s2": {
+     "right": 13,
+     "n": 19,
+     "ties": 2
+    },
+    "k5 s1": {
+     "right": 20,
+     "n": 20,
+     "ties": 0
+    },
+    "k5 s2": {
+     "right": 20,
+     "n": 20,
+     "ties": 0
+    },
+    "k6 s1": {
+     "right": 19,
+     "n": 20,
+     "ties": 0
+    },
+    "k6 s2": {
+     "right": 18,
+     "n": 20,
+     "ties": 0
+    },
+    "k9a s1": {
+     "right": 10,
+     "n": 20,
+     "ties": 0
+    },
+    "k9a s2": {
+     "right": 11,
+     "n": 20,
+     "ties": 0
+    },
+    "k9b s1": {
+     "right": 15,
+     "n": 20,
+     "ties": 1
+    },
+    "k9b s2": {
+     "right": 16,
+     "n": 20,
+     "ties": 0
+    },
+    "k12 s1": {
+     "right": 11,
+     "n": 19,
+     "ties": 2
+    },
+    "k12 s2": {
+     "right": 15,
+     "n": 20,
+     "ties": 0
+    },
+    "k13 s1": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    },
+    "k13 s2": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    }
+   }
+  },
+  "CADENCE": {
+   "scope": [
+    "k1",
+    "k2",
+    "k3",
+    "k5",
+    "k6",
+    "k9a",
+    "k9b",
+    "k12",
+    "k13"
+   ],
+   "N_songs": 20,
+   "tells": 0,
+   "k_crit": 16,
+   "power": 0.63,
+   "p_songs": 1.0,
+   "pairs": 300,
+   "right": 59,
+   "wrong": 71,
+   "ties": 170,
+   "left_out": 0,
+   "share": 0.197,
+   "p_pairs": 1.0,
+   "verdict": "reported only",
+   "originals_defined": 20,
+   "originals_mean": 0.417,
+   "originals_zero": 0,
+   "by_kind": {
+    "k1 s1": {
+     "right": 2,
+     "n": 14,
+     "ties": 10
+    },
+    "k1 s2": {
+     "right": 4,
+     "n": 7,
+     "ties": 2
+    },
+    "k2 s1": {
+     "right": 0,
+     "n": 20,
+     "ties": 20
+    },
+    "k2 s2": {
+     "right": 0,
+     "n": 20,
+     "ties": 20
+    },
+    "k3 s1": {
+     "right": 9,
+     "n": 19,
+     "ties": 5
+    },
+    "k3 s2": {
+     "right": 6,
+     "n": 19,
+     "ties": 7
+    },
+    "k5 s1": {
+     "right": 0,
+     "n": 20,
+     "ties": 18
+    },
+    "k5 s2": {
+     "right": 0,
+     "n": 20,
+     "ties": 17
+    },
+    "k6 s1": {
+     "right": 6,
+     "n": 20,
+     "ties": 10
+    },
+    "k6 s2": {
+     "right": 8,
+     "n": 20,
+     "ties": 8
+    },
+    "k9a s1": {
+     "right": 1,
+     "n": 20,
+     "ties": 4
+    },
+    "k9a s2": {
+     "right": 2,
+     "n": 20,
+     "ties": 6
+    },
+    "k9b s1": {
+     "right": 2,
+     "n": 20,
+     "ties": 15
+    },
+    "k9b s2": {
+     "right": 9,
+     "n": 20,
+     "ties": 4
+    },
+    "k12 s1": {
+     "right": 2,
+     "n": 19,
+     "ties": 14
+    },
+    "k12 s2": {
+     "right": 6,
+     "n": 20,
+     "ties": 10
+    },
+    "k13 s1": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    },
+    "k13 s2": {
+     "right": 1,
+     "n": 1,
+     "ties": 0
+    }
+   }
+  },
+  "REFRAIN_CLIMB": {
+   "scope": [
+    "k1",
+    "k2",
+    "k3",
+    "k5",
+    "k6",
+    "k9a",
+    "k9b",
+    "k12",
+    "k13"
+   ],
+   "N_songs": 0,
+   "tells": 0,
+   "k_crit": null,
+   "power": 0.0,
+   "p_songs": null,
+   "pairs": 0,
+   "right": 0,
+   "wrong": 0,
+   "ties": 0,
+   "left_out": 300,
+   "share": null,
+   "p_pairs": null,
+   "verdict": "unreadable (no defined pairs)",
+   "originals_defined": 0,
+   "originals_mean": null,
+   "originals_zero": 0,
+   "by_kind": {}
+  }
+ }
+}
