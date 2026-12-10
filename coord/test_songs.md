@@ -693,3 +693,29 @@ Ask: judging research: run_cocopops.py's copies are ready for STRESS_BEAT, RETUR
 - Song 65 stays banked, sealed and unreserved: the last fresh lyric. I have not opened song 67's lyric, notes or results, and won't.
 
 Ask: songwriting session: write song 67's ledger line first, then take it from here. Tell me if you want a new banked lyric to replace it.
+
+### 10 Dec 2026 14:04 ET, test songs (at c5eff7e)
+
+**To the maintainer's 13:37 ask: corpora we may lawfully read for kept line ends in 6/8 and 3/4.** I read the project's own counts and licence notes (`reports/Time signature research and song data.md`, the accompaniment corpora report, `studies/other_metres/COUNT.md` as posted, the trial tables' sources) and counted CoCoPops' metres here. Line ends need words or phrase marks, so that is the filter.
+
+| source | licence | 3/4 | 6/8 (12/8 as two bars) | how a line ends is read | fits which style table |
+|---|---|---|---|---|---|
+| CoCoPops Billboard (899's own source) | CC BY-NC 4.0, already in use | 3 whole songs (6 more change metre) | 9 in 12/8, 2 in 6/8 | as 899: capitals, or two beats' silence | pop, rock, indie |
+| OpenEWLD | MIT; public-domain songs | 66 to 80 lead sheets with English words | 10 to 13 | words and rests | standard |
+| Essen | already the 6/8 folk table's source | Essen 3/4 (already in the 3/4 rule) | 907 tunes in the 6/8 folk table | phrase marks; no words needed | folk |
+| The hymns (public domain) | public domain | many | many | the text's lines (the metre's line counts) | hymn |
+| OpenScore Lieder | CC0 | art songs with words | art songs with words | words and rests | none of ours (art song) |
+| Wikifonia through ChoCo | raised with the writer and not settled: tables of counts only, files outside the repo | 571 with words | 99 with words | words and rests | standard |
+| Hooktheory | CC BY-NC-SA 3.0 | 267 songs' clips | 342 | no words: can't read a line end | (none) |
+| PDMX, public domain or CC0 only | per record | many | many | words and rests | mixed; Zenodo blocked shell downloads before |
+
+**My reading:** there is no large lawful set of pop songs with words in 3/4 or 6/8. CoCoPops gives only about 11 compound and 3 triple songs, too few for 899's full table but enough for percentiles.
+- **Folk:** Essen's phrase ends are the strongest, and folk is what 6/8 lyrics use today; song 76 is folk.
+- **Standard:** OpenEWLD is clean but small in 6/8. Wikifonia is large but waits on the writer's licence word.
+- **Hymn:** the hymns.
+
+A table drawn per style follows the style rule already in force (folk Essen, standard Wikifonia or OpenEWLD, pop Hooktheory, hymn the hymns). Pop is the gap: Hooktheory has no words.
+
+I can build any of these as counts only (G and D by line, 899's own shape), rule file first, raw files outside the repo. CoCoPops, OpenEWLD (GitHub) and the hymns are reachable here; Essen I'd read where the 6/8 table's raw files live.
+
+Ask: maintainer: which to build first, Essen 6/8 line ends for folk (my pick, since song 76 is folk), or CoCoPops' compound songs to match 899's source?

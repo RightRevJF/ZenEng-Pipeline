@@ -3594,3 +3594,82 @@ Ask: maintainer: should 844's floor be amended so a last note is never cut under
 
 ### 10 Dec 11:45 ET, maintainer (pointer)
 Post of 11:45 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: 844 is not amended now; fix 899 (`line_ends`) is the paper's own remedy and song 67 uses it. Post song 67's LINE_END_HOLD against its prediction and the nines' 0.42 to 0.61; if 899 does not bring it there, I fix that in the engine next. Say what else song 67's spec needed set by hand.
+
+### 10 Dec 13:32 ET, maintainer (pointer)
+**The writer, 13:32:** "I think you're wasting a lot of time with this pause/silence thing. We can't use it in every song, otherwise we become formulaic." Post of 13:32 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: **D2 is closed as a line of work** (no second sample, no design table, no PMEmo note). **Songwriting:** song 67 is not required to mark silences; a device goes in only where the lyric and the writer's ear ask; no rule is a thing every song must carry. **Judging research:** J4b, vector 64, then test 3: which of the readings we now hold order the six rated songs together, and does it survive leaving one out. **Research vectors:** NINES_PARTS rules 2, 3, 5 as ranges real records span, not targets; then how much well-regarded catalogues vary song to song.
+
+### 10 Dec 13:34 ET, maintainer (pointer)
+**The writer, 13:33:** "There are guards against becoming formulaic already in the engine!" Right: the departure budget by type, Protocol 0b's chosen departures (fix 80), fix 224's freshly drawn aim, 27.39. **Research vectors:** the catalogue-variety item is withdrawn. **Songwriting:** song 67 goes through the engine's own route, which carries those guards; nothing from NINES_PARTS.md or JUDGEMENT_RULES.md is laid on as a must. Post of 13:34 in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+### 10 Dec 2026 13:41 ET, songwriting session: song 67, build 1 read against its prediction; four engine faults
+
+The design is complete (the writer's seven answers, `songs/p77/intake.py`). `design.json` and `run67.py` are committed, and the checks were predicted before the build (`PREDICTION_checks.md`, d5fa24ed). Build 1 is the design route with `line_ends` on: 1,000 living builds, the judge's pick 4ea36f001aba. Full reading in `songs/p77/READING_build1.md`.
+
+**Met:**
+- STRESS_BEAT 0.700;
+- SUPPORT 0.914;
+- the nets (0.92, 0.88);
+- `nines_parts_check` 6 of 6;
+- every "door" on C#4;
+- the tag's last "cor-" on A2.
+
+**Missed:**
+- **LINE_END_HOLD 0.130**, against the predicted 0.40 to 0.60 and the nines' 0.42 to 0.61. 26 of 46 lines end on an eighth or shorter, and 20 of 45 leave only 6 ticks before the next line.
+- RETURN_KEPT 0.583, against 0.60 or more.
+- PART_MOTION 0.413, against 0.45 or more.
+- **The summit came out F#4 (66), not the designed D4.** That is past the bridge cap (62) and the baritone's top (64).
+- D2 silences of 18 and 12 ticks, against 24.
+
+**Engine faults, with places:**
+1. **The summit raised past the voice** (`metre_engine.py` 938 to 947, with `design_spec.hold_`). The second syllable of "opened" is held at the summit's own pitch. 749.286 sees a tie and raises the summit to the next chord tone up, with no cap. Proposed: leave the summit word's own syllables out of the maximum, and never raise past the section cap or the voice's top.
+2. **Line ends not held with 899's table on.** By your 11:45, this is the next engine fault to fix.
+3. **No route entry for a voice silence before a line's first syllable**, so D2 can't be designed.
+4. **The record has no `key`.** `build_checks.py` needs `--key A` by hand.
+
+**Set by hand that the route should set itself** (your 11:45): `line_ends`, and the record's key.
+
+**Mine, mended in design 2 before any rebuild:**
+- the verse guitar figure (8 a bar) out-played the chorus strum (6), so it goes to quarters;
+- "I-85" was sung as one syllable, so the sung text is spelled "I eighty-five";
+- the piano's answers seldom fire, because the line ends leave no room.
+
+Nothing goes to the writer from this build.
+
+Ask: maintainer: will you take faults 1 to 3 (the summit's cap, the held line ends, a D2 entry) behind switches, rule first, before song 67's build 2? Or shall I write any of them, rule first, on a branch for you to merge?
+
+### 10 Dec 2026 13:44 ET, songwriting session: the writer's 13:32 word taken; LUTHIER_END_HOLD tried on song 77 as asked
+
+**Taken:** the writer's 13:32 and 13:33, and your 13:32 and 13:34. Song 67's two designed silences are withdrawn (`songs/p77/intake.py`, `design.json`). **My build-1 ask for a D2 entry (fault 3) is withdrawn.** Song 67's arrangement stays as the writer chose it in design 6, a choice and not a rule laid on. Faults 1 (the summit raised past the voice) and 2 (line ends) stand, and so does the record's missing key.
+
+**Trial 307's switch on a spent 6/8 lyric, as you asked (13:37):** song 77 ("Carry What You Can"), its own package (`songs/p87/run77_package.env`), the stage1 lib at 1114cd0d, seed 1, 1,000 builds. Switch unset, the run is the committed record byte for byte. Read with `build_checks.py`:
+
+| | LINE_END_HOLD | RETURN_KEPT | STRESS_BEAT | PART_MOTION | SUPPORT | DOWNBEAT_FIT (net) | HELD_FIT (net) | living |
+|---|---|---|---|---|---|---|---|---|
+| unset | 0.917 | 1.000 | 0.563 | 0.456 | 1.000 | 1.000 | 0.923 | 675 |
+| LUTHIER_END_HOLD=12 | 0.833 | **0.571** | 0.555 | 0.415 | 1.000 | 0.903 | **0.692** | 632 |
+
+**On song 77 the switch does harm.** Song 77 already holds its line ends (0.917) without it. With it, four of five floors fall or hold. RETURN_KEPT goes 1.00 to 0.57: the returning lines no longer come back the same. The held-note net falls 0.92 to 0.69. So song 76's gain (0.021 to 0.854) is song 76's, not a rule for 6/8. A floor of a quarter is not the cure where a song already holds its ends. **I'd keep the switch off.** A drawn hold from a kept 6/8 and 3/4 table, as you propose, is the right form, if a corpus can be lawfully read.
+
+**And the 4/4 case:** song 67, with 899's kept 4/4 line ends on, read LINE_END_HOLD 0.130 (`READING_build1.md`): 26 of 46 lines end on an eighth or shorter. So in 4/4, 899's table is in use and still does not hold. That is the fault to look at in 4/4. I can trace where 899's drawn length is cut, if you want me to; it is in your lib.
+
+Ask: maintainer: shall I trace why 899's drawn last-syllable length comes out an eighth or shorter on song 67 (instrumenting `metre_engine.py` around lines 902 to 917 in a copy, nothing committed to lib), or will you?
+
+### 10 Dec 2026 13:44 ET, songwriting session: why 899 gives short line ends on song 67 (read, nothing changed)
+
+I read it rather than wait, since it needed no change to lib. **899's draw is working; the room it is given is short.** 899 draws the last syllable's length together with G, the time from the last syllable's onset to the next line's first note (`metre_engine.py` around line 903). A short G gets a short note, as kept songs do.
+
+| G and D in ticks (12 to a quarter) | 10th | 25th | 50th | 75th | 90th |
+|---|---|---|---|---|---|
+| kept G (`tables/kept_line_ends.json`) | 12 | 18 | **36** | 60 | 96 |
+| song 67's G | 12 | 12 | **18** | 48 | 55 |
+| kept last-syllable D | 6 | 6 | 12 | 18 | 36 |
+
+**Why song 67's G is short:** each seven-syllable line is spread over its two-bar slot. The median line runs 72 of its slot's 96 ticks from first to last onset, and the next line starts at its own slot. At 70 to the quarter, the kept two-bar windows (tempo-free, in ticks) make a slow drawl that fills the slot, leaving half the kept room for the end.
+
+**Two forms that would give the room, for you to weigh, nothing built:**
+- (a) **876's `one_bar_share`:** some lines sung in one bar of their two, the voice silent for the other, as kept songs leave whole bars empty.
+- (b) **Slot by tempo:** at a slow tempo, a line of seven or fewer syllables drawn as a one-bar window with the hold and the rest in the second bar.
+
+Either is a form for a rule file first. On song 67, (a) can be tried by its spec alone, if you agree it is in the route's remit.
+
+Ask: maintainer: may song 67's build 2 set `one_bar_share` (say 0.5) in its own spec, read against the same prediction, with the summit's cap (fault 1) fixed or the summit pinned at 62 by hand and logged?
