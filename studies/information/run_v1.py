@@ -21,8 +21,8 @@ for pid, p in PL.items():
         W = LD.windows(R, ev); bars = set()
         for ln in p["lines"]:
             b = ln.get(bk)
-            if b: bars |= set(range(b[0], b[1] + 1))
-        w = [x for x in W if x[1] in bars] or [x for x in W if (x[1] + 1) in bars]
+            if b: bars |= set(range(b[0] - 1, b[1]))      # PLACES.json counts bars from 1; the windows from 0 (judging research, 10 Dec 18:31: the first run read each place a bar late)
+        w = [x for x in W if x[1] in bars]
         oob = statistics.mean(max(lo - x[3], 0) + max(x[3] - hi, 0) for x in w) if w else None
         want = {(ln["section"], ln["line"]) for ln in p["lines"]}; tw = []
         byline = {}

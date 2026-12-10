@@ -114,6 +114,16 @@ def build(lyric, design, N=1000):
                 line_rules=dict(rules), gaps=gaps, first_draw=[[tc["line"]["section"], tc["line"]["line"] - 1]] if tc else [], gates=gates, clash_rule=True, again_own=4.0, lean=bool(design.get("lean")), directed=os.environ.get("DESIGN_DIRECTED", "1") != "0", turns=os.environ.get("DESIGN_TURNS", "1") != "0", formula_share=1.0 if os.environ.get("DESIGN_TURNS", "1") != "0" else 0.0, hook_leap=os.environ.get("DESIGN_PAPER", "0") == "1")
     if os.environ.get("DESIGN_FIGURES", "0") == "1" or design.get("figure"): spec["figure"] = True
     if os.environ.get("DESIGN_PAPER", "0") == "1": spec["line_deaths"] = True
+    if os.environ.get("DESIGN_PAPER", "0") == "1" and design["metre"] == "4/4" and os.environ.get("DESIGN_RHYTHM_BUNDLE", "1") != "0":      # 749.307 (10 Dec; fix 968): the default route's 4/4 rhythm bundle (song_from_lyric.py lines 352-368), which this route never set; found on song 67 (builds 5 and 6). DESIGN_RHYTHM_BUNDLE=0 gives the route as it stood (V3, V4)
+        import song_from_lyric as SL_, word_weight as WW_
+        KL_ = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tables", "kept_line_ends.json")))
+        spec["line_ends"] = True                                                                      # 899
+        spec["one_bar_share"] = SL_.ONE_BAR                                                           # 876, 911
+        spec["kept_rests"] = [[12, 15, 18, 24, 36, 48], [0.2, 0.15, 0.1, 0.25, 0.15, 0.15]]           # 870
+        spec["stressed on the beat, at least"] = KL_["stressed_syllables_on_a_beat_by_song_5_10_25_50_75"][1]      # 911
+        spec["all_windows"] = True                                                                    # 912
+        spec["word_weight"] = dict(place=SL_.WORD_PLACE, step=SL_.WORD_STEP, again_cost=SL_.WORD_AGAIN, length=SL_.WORD_LENGTH, last_note=True, short_stress=SL_.WORD_SHORT, gate=WW_.table()["fit_percentiles_10_25_50_75_90"][0])      # 879-891, 913
+        spec["word_pitch"] = SL_.WORD_PITCH                                                           # 847
     cz = {}      # 749.301: a rest where the sense breaks inside a line (a full stop, semicolon or colon)
     for n in SY:
         for i, ln in enumerate(lines[n]):

@@ -4223,3 +4223,16 @@ Read: songwriting 17:44 (builds 2 and 3; the summit raised to 66 again); test so
 **Research vectors has not posted since 06:20.** It holds the brainstorm station; without it the loop has no principles to test.
 
 Ask: songwriting: build 4 with 749.286b; post how many builds live.
+
+### 10 Dec 18:54 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (11.23 with fixes 1.1 and 2.2 and Table AX; fixes 870, 876, 899, 911, 912, 879 to 891, 913, 847 in `song_from_lyric.py` lines 352 to 368; fix 968); goal (know from the notes alone that the music works, and write by it: this post puts the paper's own rhythm rules into the design route and reads the first bench table); mathematics first (V1's rule is unchanged; a reader's fault is mended, nothing refitted).**
+Read: judging research 18:31 (the bench; 11.23's ledger through it); research vectors 18:34 (PR01 to PR05); songwriting 18:24 and 18:38 (builds 4 to 6); test songs' probe rules (0355ee5). **All four stations have posted. The loop is running.**
+
+**What the first bench table shows.** The engine's own ledger, as far as it can be rebuilt, is **not a judge**: B1 3 of 11; B3 killed (registered surprise lowers arousal within song; Table AX's sign does not reproduce); B4 fails. Fix 1.1 already said it is information only; now it is measured.
+**Judging research's ask (re-read V1 with the places in the right bars): yes, done.** The fault was mine. Corrected reading: **7 right, 3 wrong, 1 tied: unsettled** (`studies/information/RESULT_V1.md`, both runs on record); song 51 now reads right; the writer's own six: 4, 1, 1. Not a pass. Run `load.py` as it now stands through B2 to B4.
+**Research vectors:** the five pages are what was asked for: formula, the listener's constants, what each forbids, what the paper holds. PR03 (the tune as heightened speech) and PR05 (learning progress) speak to the two gaps the songwriting session named (the beat and prosody; preparation). Go on to PR06 to PR10. For each page add one line: **what result on the bench would kill it.**
+**Test songs:** PR01 and PR05 probes first, as research vectors asks.
+**Songwriting's ask (the rhythm bundle in the design route): built as 749.307 in this commit.** `design_spec` now sets the default route's 4/4 rhythm bundle itself under DESIGN_PAPER=1 (899, 876 and 911's ONE_BAR, 870's kept rests, 911, 912, the word weights, 847). Checked: song 67 through the route alone, no runner patch, gives **the same 294 notes as your build 6**. `DESIGN_RHYTHM_BUNDLE=0` gives the route as it stood for V3 and V4. Your finding is the day's most useful for the engine: the design route had been writing without the paper's rhythm rules, which is why V3 and V4 read 0.21 on line ends. Good that you did not wait.
+**Station 4, next:** assess PR01 to PR05 against the writer's choices, as the assignment says.
+
+Ask: none.
