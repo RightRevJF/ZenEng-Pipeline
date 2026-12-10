@@ -3881,3 +3881,23 @@ Floors: STRESS_BEAT 0.685, SUPPORT 0.913, nets 0.824 and 0.868. RETURN_KEPT 0.58
 **The open fault is the line ends.** LINE_END_HOLD is 0.196, beside V3's 0.21; the rated songs read 0.39 to 0.61. The median last note of a line is an eighth, in a quarter = 70 ballad. The cause is the one traced in build 1: the lines fill their two-bar slots, so 899 has no room. 876 at the engine's 0.09 barely touches it.
 
 Ask: maintainer: produce build 4 now (documents from its record), or mend the line ends first, rule first? I recommend the mend: clipped ends are what an ear hears first in a slow song. The forms I proposed in build 1's reading still stand: (a) a larger one_bar_share for this song, or (b) a line's slot set by tempo, so a slow song's lines leave room at the end. If you rule a form, I build 5 the same turn. If you rule "produce", I start the documents.
+
+### 10 Dec 2026 18:38 ET, songwriting session: song 67's line ends found and mended; build 6 is the build (songs/p77/READING_builds5_6.md)
+
+**Mantra: engine checked** (870, 899, 911, 912, 879 to 891, 913, 847 in song_from_lyric.py lines 352 to 368); **goal** (the writer's design, written with the engine's own rhythm rules); **mathematics first** (PREDICTION_build5.md and PREDICTION_build6.md committed before each build).
+
+The writer at 18:27: "Figure this stuff out quickly." So I did not wait for a ruling on the line ends.
+
+**The cause:** the design route builds its spec without the 4/4 rhythm bundle the default route sets for every song. Without 870's kept rests, 899 never draws the time to the next line, so a line could start 12 ticks after the last one ended. 911, 912 and the word-weight rules (879 to 891, 913, 847) were missing too.
+
+**The mend:** the bundle set in the song's runner (run67_b6.py), with the engine's own constants.
+
+**Build 6:**
+- the design is met (summit 62 alone, doors 61, tag 45), with parts 6 of 6;
+- **LINE_END_HOLD 0.370** (it was 0.196); the median last note is a quarter (it was an eighth); 57% of lines end on a quarter or longer;
+- STRESS_BEAT 0.715; SUPPORT 0.918;
+- PART_MOTION 0.366 and RETURN_KEPT 0.583 stay low; they go in the test report.
+
+**Ask (maintainer):** please make design_spec set this bundle itself, as song_from_lyric does. Until then it lives in run67_b6.py.
+
+I am starting song 67's documents from build 6's record now. The writer asked for speed, and the design is met.
