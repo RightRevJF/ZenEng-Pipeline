@@ -34,3 +34,5 @@ LOG.append({"when": "2026-12-10 12:07 ET", "q": "Design 4, the song's peak and t
 DESIGN_PEAK = "bridge, 'opened' in 'because it opened me', one scale step above 'door'"; DESIGN_ENDING = "tag low and quiet, home on 'coral' over the tonic"
 LOG.append({"when": "2026-12-10 12:10 ET", "q": "Design 5, key and tempo: A (Recommended) A major at 70 (verses on A2 to E3, 'door' on C#4, the bridge peak E4, the tag ending on A2; open guitar strings); B G major at 70 (a step darker; the tag's G2 at the voice's floor); C D major at 66 ('door' on the home note D4)", "answer": "A"})
 KEY = "A major"; BPM = 70; DESIGN_DOOR_PITCH = (61,); DESIGN_PEAK_PITCH = 64; DESIGN_TAG_LAST = 45
+LOG.append({"when": "2026-12-10 12:12 ET", "what": "a slip of mine, said to the writer", "done": "Design 4 put the bridge peak one scale step above 'door'; design 5's text gave it as E4, which is a third above C#4. Design 4 is the one the writer chose for the peak, so the peak is D4 (62), one step above 'door' (C#4), over D (IV). E4 if he says so."})
+DESIGN_PEAK_PITCH = 62
