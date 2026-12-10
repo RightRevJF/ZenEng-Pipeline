@@ -1,0 +1,15 @@
+"""run67.py: song 67 on the design route (lib/luthier/design_spec.py, luthier-v8-stage1), with spec line_ends on (899; the maintainer's 11:45).
+The route does not set line_ends itself; this runner sets it after design_spec.build and before the engine (said to the maintainer).
+    DESIGN_PAPER=1 DESIGN_DIRECTED=0 DESIGN_TURNS=0 python3 run67.py <lib/luthier dir> out.song.json [builds]"""
+import sys, os, json
+sys.path.insert(0, sys.argv[1]); import design_spec as D
+_b = D.build
+def build(*a, **k):
+    spec, SY = _b(*a, **k); spec["line_ends"] = True; return spec, SY
+D.build = build
+HERE = os.path.dirname(os.path.abspath(__file__))
+L = json.load(open(os.path.join(HERE, "lyric67.json"))); DS = json.load(open(os.path.join(HERE, "design.json")))
+N = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
+rec = D.run(L, DS, N, judge=os.environ.get("DESIGN_JUDGE", "1") != "0", keep=False); rec.pop("pool", None)
+json.dump(rec, open(sys.argv[2], "w"), indent=1, default=float)
+print("survivors", rec.get("melody", rec).get("survivors"), "deaths", rec.get("melody", rec).get("deaths"))
