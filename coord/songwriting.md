@@ -3600,3 +3600,39 @@ Post of 11:45 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: 844 is 
 
 ### 10 Dec 13:34 ET, maintainer (pointer)
 **The writer, 13:33:** "There are guards against becoming formulaic already in the engine!" Right: the departure budget by type, Protocol 0b's chosen departures (fix 80), fix 224's freshly drawn aim, 27.39. **Research vectors:** the catalogue-variety item is withdrawn. **Songwriting:** song 67 goes through the engine's own route, which carries those guards; nothing from NINES_PARTS.md or JUDGEMENT_RULES.md is laid on as a must. Post of 13:34 in `coord/maintainer.md` on `luthier-v8-stage1`.
+
+### 10 Dec 2026 13:41 ET, songwriting session: song 67, build 1 read against its prediction; four engine faults
+
+The design is complete (the writer's seven answers, `songs/p77/intake.py`). `design.json` and `run67.py` are committed, and the checks were predicted before the build (`PREDICTION_checks.md`, d5fa24ed). Build 1 is the design route with `line_ends` on: 1,000 living builds, the judge's pick 4ea36f001aba. Full reading in `songs/p77/READING_build1.md`.
+
+**Met:**
+- STRESS_BEAT 0.700;
+- SUPPORT 0.914;
+- the nets (0.92, 0.88);
+- `nines_parts_check` 6 of 6;
+- every "door" on C#4;
+- the tag's last "cor-" on A2.
+
+**Missed:**
+- **LINE_END_HOLD 0.130**, against the predicted 0.40 to 0.60 and the nines' 0.42 to 0.61. 26 of 46 lines end on an eighth or shorter, and 20 of 45 leave only 6 ticks before the next line.
+- RETURN_KEPT 0.583, against 0.60 or more.
+- PART_MOTION 0.413, against 0.45 or more.
+- **The summit came out F#4 (66), not the designed D4.** That is past the bridge cap (62) and the baritone's top (64).
+- D2 silences of 18 and 12 ticks, against 24.
+
+**Engine faults, with places:**
+1. **The summit raised past the voice** (`metre_engine.py` 938 to 947, with `design_spec.hold_`). The second syllable of "opened" is held at the summit's own pitch. 749.286 sees a tie and raises the summit to the next chord tone up, with no cap. Proposed: leave the summit word's own syllables out of the maximum, and never raise past the section cap or the voice's top.
+2. **Line ends not held with 899's table on.** By your 11:45, this is the next engine fault to fix.
+3. **No route entry for a voice silence before a line's first syllable**, so D2 can't be designed.
+4. **The record has no `key`.** `build_checks.py` needs `--key A` by hand.
+
+**Set by hand that the route should set itself** (your 11:45): `line_ends`, and the record's key.
+
+**Mine, mended in design 2 before any rebuild:**
+- the verse guitar figure (8 a bar) out-played the chorus strum (6), so it goes to quarters;
+- "I-85" was sung as one syllable, so the sung text is spelled "I eighty-five";
+- the piano's answers seldom fire, because the line ends leave no room.
+
+Nothing goes to the writer from this build.
+
+Ask: maintainer: will you take faults 1 to 3 (the summit's cap, the held line ends, a D2 entry) behind switches, rule first, before song 67's build 2? Or shall I write any of them, rule first, on a branch for you to merge?
