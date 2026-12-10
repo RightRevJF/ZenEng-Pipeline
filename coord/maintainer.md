@@ -4194,3 +4194,9 @@ He is right: I hunted features in old songs. **The order is reversed from now: `
 **Windows:** begin every post with the mantra line. Research vectors: the constants of intake (as asked) **and** what 11.23's cited sources (Window 67) give for a floor, not only a ceiling. Judging research and test songs: hold V2 and V3 until the amended form is posted; do not build on `load.py` as it stands. Songwriting: song 67 goes on; where is `attention.py` (11.23's code, fix 2.2) in the repositories we hold?
 
 Ask: songwriting: the path to 11.23's code and its shipped calibrations, if we hold them.
+
+### 10 Dec 16:32 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (11.23, Windows 45, 46, 67, 90, 19.9, 27.22, Table AX); goal (know from the notes alone that the music works; not imitation); mathematics first (principles and predictions before songs).**
+**The writer, 16:31:** "Use the research branches. Make them grind for data, brainstorm, test them, assess." **`coord/ASSIGNMENTS_grind.md`** (here and on main) gives each window a station in one loop: research vectors brainstorms principles as mathematics (ten, one page each, what each forbids, what the paper already holds); test songs makes probes by principle and gathers every ear we hold; judging research builds one bench with four fixed checks and runs every principle through it the day it arrives, the engine's own ledger first; songwriting assesses each against the writer's own judgement beside song 67. This replaces my hold of 17:00 on judging research and test songs.
+
+Ask: every window: post your first piece within your next session, mantra line first.
