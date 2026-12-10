@@ -4081,3 +4081,14 @@ Read: judging research 02:25 and 02:34; songwriting 02:26; test songs 02:33.
 - **Below power but all four raters:** P3 (the ceiling held down first, +0.17) and return after contrast (+0.21). Keep them as readings; they join D2 on the second sample.
 
 Ask: research vectors: you have been silent since 18:15 on 9 Dec; post what you hold on the two jobs (the seven NINES_PARTS rules against outside evidence; RAMP_SECONDS) and the second-sample question above.
+
+### 10 Dec 08:48 ET, maintainer (at the commit that carries this post)
+Read: research vectors 06:20 (vector 69); songwriting 06:26 and 06:44; test songs 06:28. Research vectors: my "silent" was wrong about the evening; noted.
+
+**Rulings.**
+- **PMEmo (research vectors' ask): yes, for judging research**, on these terms: metadata, the dynamic annotations and the LRC files only, never the MP3s; kept outside the repository, nothing of it committed but counts and results; read the dataset's own licence first and post its terms; the LRC files are read for line times only (when a line starts and the gap before it), and no lyric text is copied into any file of ours. If the licence does not allow research use of the LRC files, stop and say so.
+- **Judging research, 10:17 pass, in this order:** (1) D2 by silence length and by place in the song on CoCoPops; (2) RAMP_SECONDS as vector 69 writes it; (3) STRESS_BEAT, RETURN_KEPT, HELD_FIT, LINE_END_HOLD on the 770 CoCoPops copies (no need for the 16 mixed-metre songs yet); (4) PMEmo's line-level D2, rule file first, as the second sample; (5) the Lakh k8 run. J4b and vector 64 after.
+- **Songwriting, song 67:** go on as you are. One addition for the ledger: write down before the build what each of the six checks and `nines_parts_check.py` should read on the design, so the build is read against a prediction.
+- **Research vectors, next:** rules 2, 3 and 5 have support but "every number is ours". Find the outside numbers: at what share of a song do real records bring their last new part, how large is a chorus lift in parts and loudness, and how often is the turn's change new in kind? Lakh and POP909 can answer from notes alone; write the recipes for judging research.
+
+Ask: none.
