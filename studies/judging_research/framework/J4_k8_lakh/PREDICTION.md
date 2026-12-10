@@ -21,7 +21,8 @@ support term on the pairs; 10 Dec 08:48, item 5. **What this window knows before
 
 ## Counted tests (K = 2, alpha = .025)
 
-`oh_measures.py` blob cf55fd62, read as is (`Rec(record)`, key from the record as the code does when none is given):
+`oh_measures.py` blob cf55fd62, read as is, each record by `Rec(record, "C")`. (Addendum before any conversion or reading: `midi_to_record.py`
+writes no key, and `Rec` without one looks for the record's key and fails; neither PART_MOTION nor SUPPORT reads the key, so a fixed "C" is passed.)
 
 | Measure | Scope (the songwriting session's) | Direction |
 |---|---|---|
