@@ -32,9 +32,9 @@ Each row is a choice between two near things: what was set aside, what was kept,
 | # | Song | Rejected | Kept | Chose | Reason | Kind | Status |
 |---|---|---|---|---|---|---|---|
 | 16 | 60 (`songs/p70`) | the re-pick without the chant (`lyric60.nochant.song.json`: "verses that move, a flatter chorus") | **the engine's pick 02d0629cc008** (`lyric60.song.json`), kept as drawn | the writer ("A") | the writer chose the pick that chants over the re-pick that moves (intake LOG) | (against the session's own chant rule) | **both records exist** |
-| 17 | 51 (`songs/p61`) | b121d283f86f, the judge's pick (the chorus's first lines chant: A3 six times each) | **89e71513033a**, "the one that moves" | the writer ("A") | intake LOG | a line that goes nowhere | the pick of record exists; the judge's pick to be regenerated from its run |
-| 18 | 49 (`songs/p59`) | v4 as delivered | v6 re-picked (e2b80cdc3a1c) | the session (the writer: "What's your preference. It's really your song") | intake LOG | a line that goes nowhere (the chanted verse opening) | to be read from p59's records |
-| 19 | 49 (`songs/p49`) | the pick's two chanting lines | the two lines hand-edited | the writer ("A") | intake LOG question 16 | a line that goes nowhere | to be read from p49's records |
+| 17 | 51 (`songs/p61`) | b121d283f86f, the judge's pick (the chorus's first lines chant: A3 six times each) | **89e71513033a**, "the one that moves" | the writer ("A") | intake LOG | a line that goes nowhere | **records written** (`export_engine.py`). The run was redone in a scratch copy and reproduces the report: 1,000 built, 376 living, order a37686ce104b, pick b121d283f86f. |
+| 18 | 49 (`songs/p59`, "The World Is Asking") | v4 as delivered | v6 re-picked (e2b80cdc3a1c) | the session (the writer: "What's your preference. It's really your song") | intake LOG | a line that goes nowhere (the chanted verse opening) | to be read from p59's records |
+| 19 | 45 (`songs/p49`, "Before It's Done") | the pick of record 10c3fce99da2 as drawn (verse 2 opens on nine E3s; "You're only in the next room" rushed in sixteenths, then a bar and a half of rest) | **the writer's two hand edits** (edit_p45.py) | the writer ("A", question 16, after delivery) | intake LOG question 16 | a line that goes nowhere; a key line rushed | **records written** (`export_engine.py`). The run and its reproduction run were redone in a scratch copy: order d2ec0ab81d82 both times, pick 10c3fce99da2; edit_p45.py was applied there. |
 
 The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 64 and others) are choices among words, not notes. They are left out of P1's note pairs and listed apart when the count is finished.
 
@@ -49,8 +49,8 @@ The 10.20 blind picks (which line people will quote: songs 33, 36, 38, 59, 61, 6
 - **Song 32's V1 to V4.**
 - **Song 67's own build 1 against the build that is kept.**
 
-**Count now (second batch):** 15 pairs indexed.
-- **Both sides as records: 5 pairs.** Song 29 twice, song 25, song 29's seed, and song 32's original against V3.
-- **Not reproduced: 2** (songs 27 and 26).
-- **Not tried: 2.** Song 28's two: its first two picks are named by fault, not by fingerprint, so a replay could not tell which build was set aside.
+**Count now (third batch):** 19 pairs indexed.
+- **Both sides as records: 8 pairs.** Song 29 twice, song 25, song 29's seed, song 32's original against V3, song 60, song 51 and song 45.
+- **Not reproduced: 2** (songs 26 and 27).
+- **Not tried: 3.** Song 28's two (named by fault, not fingerprint), and song 49's v4 against v6, two engine versions to rerun.
 - **Described only: 6.**
