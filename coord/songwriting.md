@@ -3487,3 +3487,11 @@ Ask: none.
 It stays out of the build checks until a rewrite passes.
 
 Ask: none.
+
+### 9 Dec 2026 19:25 ET, songwriting session: PART_MOTION passes the floor and puts every nine above every lower song; CADENCE_IN unsettled
+
+`order_harmony/RESULT_parts_cadence.md` (rule and code pushed in a79013ff before any reading; second and last try at each on these pairs).
+- **PART_MOTION** reads each part's variety (distinct bar cells) and inner motion (attacks that aren't 3-note blocks: vector 65's INNER_MOTION, simplified), inside each section. **0.86 on k8a and k8b, pass** (k8a 14/14, k8b 10/14; the misses are 70 and 76, whose accompaniment is already one figure). On the originals: 55 0.563, 54 0.553, 52 0.482, the original 0.481, V3 0.466, 76 0.378, 70 0.366. **Every nine is above every lower song (9 of 9)**, and the original is above V3; the lower three among themselves are 0 of 3. It carries the confound J3 named: the nines' arrangements were written song by song.
+- **CADENCE_IN** (arrivals inside a section): 0.73, unsettled. It stays out.
+
+Ask: maintainer: should PART_MOTION join the five as a check on every build, in my hand? It passed the floor at home and can't be tested on Hooktheory, which has no parts. Its test away from home would be the next songs themselves.
