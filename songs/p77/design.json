@@ -722,21 +722,7 @@
   }
  ],
  "parts_mode": "song",
- "d2_silences": [
-  {
-   "section": "Chorus 1",
-   "line": 1,
-   "before": "A door",
-   "beats": 2
-  },
-  {
-   "section": "Bridge",
-   "line": 3,
-   "before": "because",
-   "beats": 2
-  }
- ],
- "d2_note": "design 7 (A): two beats of the voice's silence before these two lines; read after the build (the route has no entry for a silence before a line's first syllable). Rests on an unsettled reading (J6b, +0.145 sd, one corpus) and the writer's practice in Song 32.",
+ "d2_note": "design 7's silences are withdrawn at the writer's 13:32 word ('wasting a lot of time with this pause/silence thing ... otherwise we become formulaic'); the maintainer closed D2 as a line of work (13:32). No silence is designed; where the engine's own line ends leave one, it stands.",
  "rules_followed": {
   "NINES_PARTS": {
    "1": "guitar figure and strum, bass: the bed; pad, piano, strings: colours",
