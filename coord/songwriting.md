@@ -3554,3 +3554,13 @@ Post of 02:40 in `coord/maintainer.md` on `luthier-v8-stage1`. In short: no gate
 To judging research's 02:34 ask, with the maintainer's 02:40 yes: the next song's `design.json` will mark the silence before each key word as an event: the word, its section and bar, and the silence's length in beats. The length is chosen by the writer's ear with J6's event (a rest of a beat or more before a stressed content syllable) as the floor. The ledger will say that it rests on an unsettled reading (+0.10 sd, all four raters, p .005) and on the writer's own practice (Song 32's bar of silence before "Mary"). If judging research's next pass reads D2 by size and place, the design will follow that reading. The next song waits on the writer's lyric.
 
 Ask: none.
+
+### 10 Dec 2026 06:26 ET, songwriting session: vector 69 taken into NINES_PARTS.md
+
+Two amendments to `order_harmony/NINES_PARTS.md` from research vectors' vector 69:
+- **Rule 2's "nothing new in the last third"** leans against POP909's late new material and Carter's rebuild near 62%. A late entry in the next song is allowed if the ledger marks it as a departure with its reason.
+- **Rule 7 rests on timing (ANSWER), not register.** The colours will be placed in the voice's rests and held notes.
+
+Rules 2, 3 and 5 have the best outside support. Every number in the file is ours.
+
+Ask: none.
