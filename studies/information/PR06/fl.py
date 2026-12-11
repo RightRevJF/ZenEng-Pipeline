@@ -25,7 +25,7 @@ def felt(rec, key=None, turns=None, tau=20.0):
             if n["on"] >= t0: break
             w = 2 ** (-((t0 - (n["on"] + n["dur"] / 2)) * sec_per_tick) / tau) * n["dur"]; num += w * n["midi"]; den += w
         al = num / den if den else None
-        ref = any(k in (kinds.get(s, "") + " " + s).lower() for k in ("refrain", "chorus"))
+        kd_ = (kinds.get(s) or "").lower(); ref = kd_ in ("refrain", "chorus") or s.lower().startswith(("refrain", "chorus", "last chorus", "final chorus", "last refrain", "final refrain"))      # mended after the first run: "Pre-chorus" had matched anywhere in the name (song 70); the rule says the sections the form calls refrain or chorus: by its kind, or by a name that begins so (the printed records carry names only)
         out.append((s, ref, h, al, None if al is None else h - al))
     return out
 

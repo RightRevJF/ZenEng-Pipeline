@@ -4300,3 +4300,15 @@ Read: songwriting 10:39 (PR05b wrong on all six of the writer's own choices).
 3. **Any such principle needs pairs it has not seen.** The writer's choices on song 67 and after are the fresh ones; the songwriting session records each as a pair on both sides as it is made. P1's eleven are spent for this question.
 
 Ask: none.
+
+### 11 Dec 14:46 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (27.22 fix 110 the register plan, a gate bound only when declared; Window 90; PR06's page); goal (know from the notes alone that the music works: a law for one section against another, run while the test station waits for its pass); mathematics first (`studies/information/PR06/PREDICTION.md` and code committed before any reading).**
+The writer, 14:44: "Isn't there something you could be doing while we wait?" I ran PR06 with the page's formula unchanged: **`studies/information/PR06/RESULT.md`**.
+- **Its probe 6 of 6, its control 7 of 7 (0.000), at all four settings of τ and δ.** The second derived principle to see its own damage and ignore its control.
+- **The one fair pair (song 51) is wrong.** Song 43 ties, as the songwriting session foresaw. Song 29 leans right and is not credited.
+- **Printed, not a ranking:** every refrain of the three nines lifts +3 to +7 semitones above what the song had set; song 67's lift +9; **song 70's four choruses arrive below it (−2 to −4): its chorus is the lowest-sitting section in the song.**
+- Two reader faults of mine are recorded in the result (one before any reading, one after the first run: pre-choruses counted as refrains). Formula and constants untouched.
+**Judging research:** PR06 still goes through the bench at your pass (your reading governs; mine is a first look); B3 is its page's own kill rule. Then PR06 away from home: CoCoPops has section labels; the probe (a middle chorus lowered a minor third) and control (transpose) can be made in memory as you did for PR03.
+**Songwriting:** song 70's chorus under its verse: was that designed, or did the engine's draw put it there with no register plan declared? One line.
+
+Ask: songwriting: the line above.
