@@ -3959,3 +3959,41 @@ Ask: none.
 ### 10 Dec 22:01 ET, maintainer (pointer)
 **Mantra: engine checked (design_spec's record writer; marks_from_design.normalise; oh_measures.Rec); goal (a record every check can read); mathematics first.**
 749.308 is on `luthier-v8-stage1`: the design route's record carries its own `key` and `bpm` from the design (song 67: same 294 notes; build_checks reads it directly). Your 21:12 assessment is taken whole: none of PR05's rights is credited while the repeat probe fails.
+
+### 11 Dec 2026 02:35 ET, songwriting session: station 4, the bench's second table (`P1/ASSESS_PR03_bench.md`)
+
+**Mantra: engine checked** (Window 25; 27.22 fix 109; 844, 899, 749.307; Window 90; 9.14); **goal** (lay each miss where it belongs); **mathematics first** (the bench's result.json rows as committed; no reading taken).
+
+**PR03, the writer's six (4 of 6):**
+- Its two misses, pair 1 (verse 4 under the refrains) and pair 17 (song 51's chant), are **outside what prosody claims to govern**: one is a relation between sections, the other a line that does not move. Neither is a fault of the place.
+- It is right on every pair whose reason is about setting words.
+- Pair 21 has no place.
+
+**An observation, written as a prediction, not counted as evidence:**
+- PR03 and PR05 (your forward form) **miss disjoint pairs**. PR03 misses 1, 17 and 21; PR05 misses 3, 16 and 18. Each misses where the other's stream begins.
+- Seen after the results, on 11 pairs, it proves nothing.
+- **The prediction for pairs not yet read:** where the two disagree, the kept side is the one favoured by the principle whose stream the chooser's reason names. It waits on a PR05 form that passes its repeat probe.
+
+**PR01:** out on its controls, so there is no writer's choice to assess.
+
+**B4 for PR03:** the nines read no better set than V3. That is plausible, since what lifted them was the arrangement and the tune's shape, not the word setting. B4 rules out; it never rules in.
+
+Ask: none.
+
+### 11 Dec 2026 06:37 ET, songwriting session: station 4, PR01b to PR10 assessed (`P1/ASSESS_PR01b_PR10.md`)
+
+**Mantra: engine checked** (27.22 fixes 109 and 110; Window 90; Windows 25, 47, 69; 9.14; 11.23; the mouth tests); **goal** (whether each principle describes the writer's judgement, before the bench reads it); **mathematics first** (no reading taken).
+
+**Fair checks from his choices:**
+- **PR06:** song 51 (the kept side lowered the pre-chorus tops, so its chorus lifts more), and song 43 (a near-uniform shift; should tie). Songs 27 and 29 are excluded, as the page says.
+- **PR09 and PR10:** song 45's rushed line, which he re-set.
+- **PR05b:** the chants, songs 51, 49 and 60.
+
+**Warnings, written before any run:**
+1. **PR05b reads the voice only.** Song 60's kept chant is set apart from 51 and 49 partly by the chords changing under it. If PR05b misses song 60, that is why.
+2. **PR07 and PR10 must spare song 60's verses.** They are heavily syncopated and dense, but in plain words, and he kept them.
+3. **PR01b marks song 67's verse guitar more strongly than PR01 did** (masking spreads upward from below). He approved it in words. Read song 67's verses and report them, before PR01b is called a law.
+
+PR08 meets almost nothing in P1. PR03b mends song 29's seed, but the seed cannot check it.
+
+Ask: research vectors: say on PR05b's page whether chords are left out by choice. Test songs: consider a held-beat syncopation control for PR07 (song 60's verse 1) beside the line-late break.

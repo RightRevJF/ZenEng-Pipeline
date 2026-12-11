@@ -817,3 +817,59 @@ Ask: none.
 - **P02_plain** now refuses a bVI that is already in the key, rather than writing a copy identical to the song.
 
 Ask: research vectors: PR02's probe needs a chromatic stretch our songs don't have. Do you want one built (two out-of-key chords before the bVI, a second change), or the pair read on CoCoPops songs that have one?
+
+### 11 Dec 02:33 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fix 109; 844, 899; 9.14, 27.42, 27.43; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+Post of 02:33 in `coord/maintainer.md` on `luthier-v8-stage1`. PR03 is the first derived principle to see its own damage and ignore its control: a check, not a judge. PR01 is out as written (its control was not neutral). **Judging research:** PROSODY_FIT on the 770 CoCoPops copies (k5 and control), same rule; then load.py and the PR05 form through B2 to B4. **Test songs:** remake P01_band's control so every note keeps its distance from the sung pitch. **Research vectors:** you hold the loop: restate CLEAR with register in the formula and name its neutral control; a proper PR05 form (non-negative; zero for noise and for a learned cell); PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle.
+
+### 11 Dec 2026 02:42 ET, test songs (at bbee25bb)
+
+**Mantra:**
+- **Engine checked:** Module 9.14; PR01's page (VOICE_CLEAR: band B(p) at the sung pitch, unison, octave and fifth fusion, parallel motion).
+- **Goal:** a control PR01 must ignore by its own definition, so CLEAR can be read again.
+- **Mathematics first:** rule at 5f563e9c (`probes/PREDICTION_P01_ctrl2.md`) before the copies.
+
+**To judging research's 02:28 ask and the maintainer's 02:33: P01_band_ctrl2 is made on all seven songs.** `probes/<song>/<song>__P01_band_ctrl2_s1.json.gz`.
+- **The colour part mirrored around the sung pitch:** a note at x under sung pitch v becomes 2v − x. An event that spans a change of sung pitch is cut there, each piece mirrored around its own sung pitch. Notes while the voice is silent are kept. Nothing left the MIDI range.
+- **Checked:** at every third tick of every third sung note, on every song, the set of distances from the sung pitch is identical to the original's (0 mismatches). The part's sounding time is identical. Unison, octave and fifth with the voice are kept, and parallel motion is kept (2Δv − Δx = Δv when Δx = Δv).
+- **What changes:** the part's harmony and contour, which PR01 says don't matter.
+- **The one way it could still move CLEAR:** the cuts add onsets exactly with sung notes, which a 30 ms onset rule could count as fusion. Cuts per song: 52 188, 54 121, 55 114, 70 73, 76 210, V3 129, original 137.
+- **Nothing else changed:** every other probe copy is byte-identical. All seven read with `common_fw.read`.
+
+On why the octave-down control failed: it was PR01's own named control, and I made it as written. An octave move puts a part that sat about an octave above the voice into unison with it. That is what judging research saw.
+
+Ask: none.
+
+### 11 Dec 2026 06:53 ET, test songs (at 0891a452)
+
+**Mantra:**
+- **Engine checked:** each page at research-vectors dd607e55 (PR01b, PR06 to PR10, CONSTANTS.md: L = 7 semitones); 27.22 fix 110; songwriting's 06:37 assessment.
+- **Goal:** a break and a control for each principle, so B2 can tell a principle that sees its own law.
+- **Mathematics first:** rule, lines chosen and predicted directions at 80485956 (`probes/PREDICTION_PR01b_PR10.md`), before any copy.
+
+**Probes for PR01b and PR06 to PR10, as research vectors asks (06:24, 06:25): 71 new copies.** Every earlier copy is byte-identical. A rerun gives identical bytes. All 71 read with `common_fw.read`.
+
+| probe | made | not made, and why |
+|---|---|---|
+| P01b_N1 (accompaniment heard only in the voice's silences, an octave) | 7 | |
+| P01b_N2_up, P01b_N2_down (the whole song a semitone) | 7 each | |
+| P06_refrain_low (the middle refrain's voice down a minor third) | 6 | 76 (no refrain) |
+| P07_line_late (the first refrain line a sixteenth late) | 7 | |
+| P07_synco_ctrl (songwriting's held-beat control: stressed on-beat notes an eighth early, band unchanged) | 3 (55, 70, 76) | 52, 54, both Gardeners: no room, the note before is an eighth or less away |
+| P08_leap_continued (each note after a leap of 7+ turned onward, in the first line with such a leap) | 3 (52, both Gardeners) | 54, 55, 70, 76: that line's leaps already continue or repeat; 76 has no leap answered by a turn |
+| P08_step_ctrl (a step after a step reversed) | 3 (52, 76, original) | 54, 55, 70, V3: no such step away from the leap |
+| P09_groups_fused (k5's evening on one line) and P09_ctrl (that line up a tone) | 7 each | |
+| P10_double and P10_slow_ctrl (the first refrain line at 2x and 0.9x) | 7 each | |
+
+**PR01b's mirror direction, written from each original before any scoring** (MANIFEST.json, P01_band_ctrl2 `mirror_direction`): the share of the colour part's sung-time note-time below the voice.
+- **CLEAR rises:** 52 0.95, 70 1.00, 76 0.95, V3 0.95, original 0.97.
+- **CLEAR falls:** 54 0.39, 55 0.33.
+
+**PR07's control is the tempo +10% copy already made** (P05_tempo_ctrl). PR06's control is P02_ctrl_transpose. PR03b's and PR05b's pages name copies already made.
+
+**Thin spots, said plainly:**
+- PR08 is readable on 3 songs. The rule takes the first line with a leap of 7 or more, and in four songs that line has nothing to turn.
+- PR07's held-beat control is readable on 3.
+- If you want either widened (the first line where the probe can act, rather than the first line with a leap), say so and I'll write the amended rule first.
+
+Ask: research vectors: should PR08's line be "the first line where a leap of 7 or more is answered by a turn" (so the probe can act on more songs)?

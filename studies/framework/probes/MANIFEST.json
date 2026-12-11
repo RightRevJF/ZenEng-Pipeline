@@ -38,6 +38,24 @@
  {
   "song": "song52",
   "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'piano': 244 piece(s) mirrored around the sung pitch; 188 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'piano' below the voice 0.95: CLEAR rises"
+  ],
+  "mirror_direction": {
+   "part": "piano",
+   "share_below": 0.95,
+   "predicted": "CLEAR rises"
+  }
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
   "probe": "P01_fourth",
   "strength": 1,
   "control": false,
@@ -217,6 +235,150 @@
   ]
  },
  {
+  "song": "song52",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01b_N1_s1.json.gz",
+  "notes": [
+   "114 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Chorus 2 (refrain 2 of 3): 57 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (11 notes, from tick 429); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (11 notes, from tick 426); 0 stressed on-beat notes anticipated an eighth; 3 skipped (no room)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P08_leap_continued_s1.json.gz",
+  "notes": [
+   "Verse 1, line 2 (13 notes, from tick 282): 1 note(s) after a leap turned to continue it"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P08_step_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 1, line 2 (13 notes, from tick 282): the step after note 2 reversed"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Chorus 1, line 4 (6 notes, from tick 726); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Chorus 1, line 4 (6 notes, from tick 726) up a whole tone"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (11 notes, from tick 426) at twice the speed"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (11 notes, from tick 426) 10% slower"
+  ]
+ },
+ {
   "song": "song54",
   "principle": "PR01",
   "probe": "P01_band",
@@ -251,6 +413,24 @@
   "notes": [
    "part 'acoustic' an octave down"
   ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 595 piece(s) mirrored around the sung pitch; 121 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'acoustic' below the voice 0.393: CLEAR falls"
+  ],
+  "mirror_direction": {
+   "part": "acoustic",
+   "share_below": 0.393,
+   "predicted": "CLEAR falls"
+  }
  },
  {
   "song": "song54",
@@ -434,6 +614,150 @@
   ]
  },
  {
+  "song": "song54",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01b_N1_s1.json.gz",
+  "notes": [
+   "846 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Chorus 3 (refrain 3 of 4): 75 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 981); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 978); 0 stressed on-beat notes anticipated an eighth; 1 skipped (no room)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Chorus 1, line 3 (8 notes, from tick 1254): every leap already continues or repeats"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Chorus 1, line 3 (8 notes, from tick 1254): no step after a step away from a leap"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (9 notes, from tick 210); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (9 notes, from tick 210) up a whole tone"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 978) at twice the speed"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 978) 10% slower"
+  ]
+ },
+ {
   "song": "song55",
   "principle": "PR01",
   "probe": "P01_band",
@@ -468,6 +792,24 @@
   "notes": [
    "part 'acoustic' an octave down"
   ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 487 piece(s) mirrored around the sung pitch; 114 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'acoustic' below the voice 0.329: CLEAR falls"
+  ],
+  "mirror_direction": {
+   "part": "acoustic",
+   "share_below": 0.329,
+   "predicted": "CLEAR falls"
+  }
  },
  {
   "song": "song55",
@@ -651,6 +993,150 @@
   ]
  },
  {
+  "song": "song55",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01b_N1_s1.json.gz",
+  "notes": [
+   "590 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Chorus 2 (refrain 2 of 3): 69 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 975); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P07_synco_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 972); 1 stressed on-beat notes anticipated an eighth; 1 skipped (no room)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 1, line 3 (7 notes, from tick 486): every leap already continues or repeats"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 1, line 3 (7 notes, from tick 486): no step after a step away from a leap"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (8 notes, from tick 192); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (8 notes, from tick 192) up a whole tone"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 972) at twice the speed"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 972) 10% slower"
+  ]
+ },
+ {
   "song": "song70",
   "principle": "PR01",
   "probe": "P01_band",
@@ -685,6 +1171,24 @@
   "notes": [
    "part 'chords' an octave down"
   ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'chords': 459 piece(s) mirrored around the sung pitch; 73 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'chords' below the voice 1.0: CLEAR rises"
+  ],
+  "mirror_direction": {
+   "part": "chords",
+   "share_below": 1.0,
+   "predicted": "CLEAR rises"
+  }
  },
  {
   "song": "song70",
@@ -868,6 +1372,150 @@
   ]
  },
  {
+  "song": "song70",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01b_N1_s1.json.gz",
+  "notes": [
+   "537 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Chorus 3 (refrain 3 of 4): 53 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1287); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P07_synco_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1284); 2 stressed on-beat notes anticipated an eighth; 1 skipped (no room)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 1, line 0 (7 notes, from tick 432): every leap already continues or repeats"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 1, line 0 (7 notes, from tick 432): no step after a step away from a leap"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 432); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 432) up a whole tone"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1284) at twice the speed"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1284) 10% slower"
+  ]
+ },
+ {
   "song": "song76",
   "principle": "PR01",
   "probe": "P01_band",
@@ -902,6 +1550,24 @@
   "notes": [
    "part 'chords' an octave down"
   ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'chords': 355 piece(s) mirrored around the sung pitch; 210 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'chords' below the voice 0.954: CLEAR rises"
+  ],
+  "mirror_direction": {
+   "part": "chords",
+   "share_below": 0.954,
+   "predicted": "CLEAR rises"
+  }
  },
  {
   "song": "song76",
@@ -1085,6 +1751,150 @@
   ]
  },
  {
+  "song": "song76",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01b_N1_s1.json.gz",
+  "notes": [
+   "83 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "0 refrain(s): no middle refrain"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 219); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P07_synco_ctrl_s1.json.gz",
+  "notes": [
+   "the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 210); 1 stressed on-beat notes anticipated an eighth; 2 skipped (no room)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 1, line 4 (8 notes, from tick 504): every leap already continues or repeats"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P08_step_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 1, line 4 (8 notes, from tick 504): the step after note 5 reversed"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 216); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 216) up a whole tone"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P10_double_s1.json.gz",
+  "notes": [
+   "the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 216) at twice the speed"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 216) 10% slower"
+  ]
+ },
+ {
   "song": "gardener_V3",
   "principle": "PR01",
   "probe": "P01_band",
@@ -1119,6 +1929,24 @@
   "notes": [
    "part 'strings' an octave down"
   ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'strings': 151 piece(s) mirrored around the sung pitch; 129 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'strings' below the voice 0.948: CLEAR rises"
+  ],
+  "mirror_direction": {
+   "part": "strings",
+   "share_below": 0.948,
+   "predicted": "CLEAR rises"
+  }
  },
  {
   "song": "gardener_V3",
@@ -1190,6 +2018,7 @@
   "file": "studies/framework/probes/gardener_V3/gardener_V3__P02_ctrl_transpose_s1.json.gz",
   "notes": [
    "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by",
    "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
   ]
  },
@@ -1302,6 +2131,152 @@
   ]
  },
  {
+  "song": "gardener_V3",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01b_N1_s1.json.gz",
+  "notes": [
+   "128 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Refrain 2 (refrain 2 of 3): 28 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 429); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426); 0 stressed on-beat notes anticipated an eighth; 2 skipped (no room)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P08_leap_continued_s1.json.gz",
+  "notes": [
+   "Verse 4, line 1 (8 notes, from tick 2160): 1 note(s) after a leap turned to continue it"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "Verse 4, line 1 (8 notes, from tick 2160): no step after a step away from a leap"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Verse 1, line 0 (9 notes, from tick 132); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Verse 1, line 0 (9 notes, from tick 132) up a whole tone"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426) at twice the speed"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426) 10% slower"
+  ]
+ },
+ {
   "song": "gardener_original",
   "principle": "PR01",
   "probe": "P01_band",
@@ -1336,6 +2311,24 @@
   "notes": [
    "part 'strings' an octave down"
   ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'strings': 145 piece(s) mirrored around the sung pitch; 137 cut(s) where the sung pitch changes; 0 left (out of range)",
+   "PR01b direction, written from the original before scoring: share of 'strings' below the voice 0.967: CLEAR rises"
+  ],
+  "mirror_direction": {
+   "part": "strings",
+   "share_below": 0.967,
+   "predicted": "CLEAR rises"
+  }
  },
  {
   "song": "gardener_original",
@@ -1407,6 +2400,7 @@
   "file": "studies/framework/probes/gardener_original/gardener_original__P02_ctrl_transpose_s1.json.gz",
   "notes": [
    "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by",
    "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
   ]
  },
@@ -1516,6 +2510,152 @@
   "file": "studies/framework/probes/gardener_original/gardener_original__P05_tempo_ctrl_s1.json.gz",
   "notes": [
    "every tempo mark raised 10%"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01b",
+  "probe": "P01b_N1",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01b_N1_s1.json.gz",
+  "notes": [
+   "139 accompaniment events heard only in the voice's silences re-pitched an octave"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01b",
+  "probe": "P01b_N2_up",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01b_N2_up_s1.json.gz",
+  "notes": [
+   "the whole song up 1 semitone (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01b",
+  "probe": "P01b_N2_down",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01b_N2_down_s1.json.gz",
+  "notes": [
+   "the whole song down 1 semitone (voice, harmony voices, parts, bass, chords, key)",
+   "the Gardener's key comes from outside the record: read the copy with its tonic moved by probe_transposed_by"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR06",
+  "probe": "P06_refrain_low",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P06_refrain_low_s1.json.gz",
+  "notes": [
+   "Refrain 2 (refrain 2 of 3): 28 sung notes down 3 semitones"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR07",
+  "probe": "P07_line_late",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P07_line_late_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 429); every onset 3 ticks late"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR07",
+  "probe": "P07_synco_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426); 0 stressed on-beat notes anticipated an eighth; 2 skipped (no room)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR08",
+  "probe": "P08_leap_continued",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P08_leap_continued_s1.json.gz",
+  "notes": [
+   "Verse 1, line 2 (8 notes, from tick 282): 1 note(s) after a leap turned to continue it"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR08",
+  "probe": "P08_step_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P08_step_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 1, line 2 (8 notes, from tick 282): the step after note 7 reversed"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR09",
+  "probe": "P09_groups_fused",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P09_groups_fused_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Verse 1, line 0 (9 notes, from tick 132); rests removed, lengths evened"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR09",
+  "probe": "P09_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P09_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 notes with a rest inside: Verse 1, line 0 (9 notes, from tick 132) up a whole tone"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR10",
+  "probe": "P10_double",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P10_double_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426) at twice the speed"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR10",
+  "probe": "P10_slow_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P10_slow_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of the first refrain: Refrain 1, line 0 (8 notes, from tick 426) 10% slower"
   ]
  }
 ]
