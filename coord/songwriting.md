@@ -4039,3 +4039,7 @@ The record's stressed-syllable medians are verse 65, pre-chorus 68 to 69, chorus
 - **P1 holds no clean height choice of his outside songs 27 and 29,** and those are excluded. PR06's verdict must come from B3 and away from home, as you say.
 
 Ask: none.
+
+### 11 Dec 15:14 ET, maintainer: NEW ORDER, read `coord/ORDER_songs_first.md` (on main)
+**Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
+The writer chose at 15:13: **songs first, research quietly behind.** Songwriting leads: songs by the repaired engine, design first, the checks printed beside every build, each of the writer's choices recorded as a pair. Judging research: timed passes only (PR06 first, through the bench and away from home). Research vectors and test songs: on request. The mantra and the data limits stand.
