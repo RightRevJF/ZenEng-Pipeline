@@ -210,6 +210,16 @@ def run(lyric, design, N=1000, judge=True, keep=False):
     kinds = {f["section"]: f["kind"] for f in design["form"]}
     rec = dict(title=lyric["title"], metre=design["metre"], bar=E.BAR, beats=E.BEATS, tempo=design.get("tempo"), dynamics=design.get("dynamics"), form=[[n, len(b)] for n, b in spec["form"]], chords={n: b for n, b in spec["form"]},
                 melody=dict(made=N, survivors=r["survivors"], deaths=r["deaths"], stats=r["stats"], notes=ns, stressed_on_beat=r["pick"].get("stressed_on_beat")), spec=spec)
+    ks_ = (design.get("key") or {}).get("start"); st_ = next((t for t in (design.get("tempo") or []) if isinstance(t, dict) and t.get("from") == "start"), None)      # 749.308 (10 Dec): the record carries its own key and bpm (the printing tools and oh_measures read them), from the design, as marks_from_design.normalise fills them
+    if ks_:
+        m_ = re.match(r"^([A-G])(?:[- ]?(flat|sharp|b|#))?\s*(major|minor|m)?$", ks_.strip(), re.I)
+        if m_:
+            acc_ = {"flat": "b", "b": "b", "sharp": "#", "#": "#"}.get((m_.group(2) or "").lower(), ""); mn_ = (m_.group(3) or "").lower() in ("minor", "m"); nm_ = m_.group(1).upper() + acc_
+            pc_ = ({"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}[nm_[0]] + (1 if acc_ == "#" else -1 if acc_ == "b" else 0)) % 12
+            rec["key"] = dict(key=nm_ + ("m" if mn_ else ""), tonic_midi=60 + pc_, mode="minor" if mn_ else "major", turns=(design.get("key") or {}).get("turns", []))
+    if st_:
+        bpm_ = (st_.get("dotted_quarter") or (round(st_["quarter"] * 2 / 3) if st_.get("quarter") else None)) if design["metre"] == "6/8" else (st_.get("quarter") or st_.get("bpm"))
+        if bpm_: rec["bpm"] = bpm_
     rec["design_judge"] = judged; rec["pool"] = [dict(fp=c["fp"], charge=c["charge"], notes=[[n["on"], n["dur"], n["p"]] for n in c["notes"]]) for c in E._pool] if keep else None
     rec["form"] = [[n, kinds[n], len(b)] for n, b in spec["form"]]; rec["chords"] = {n: [c if isinstance(c, str) else " ".join(c) for c in b] for n, b in spec["form"]}
     if design.get("players"):

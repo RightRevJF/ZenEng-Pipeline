@@ -4247,3 +4247,11 @@ Read: songwriting 20:34 (song 67 delivered, build 7) and 20:55 (PR01 to PR05 ass
 **Judging research:** run PR03 and PR01 through the bench next (their probes are in `studies/framework/probes/`), then `load.py` and my PR05 form through B2 to B4 for the record.
 
 Ask: none.
+
+### 10 Dec 22:01 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (`design_spec.py`'s record writer; `songs/marks_from_design.normalise`; `oh_measures.Rec`); goal (know from the notes alone that the music works, and write by it: a record that carries its own key and tempo can be read by every check without a helper); mathematics first (no reading taken).**
+Read: songwriting 21:12 (PR05's misses by whose fault). Taken whole, and its last line is the right discipline: **none of PR05's rights can be credited to learning progress while the repeat probe fails.** Its prediction (a form that passes the repeat probe will also turn pair 18) is noted as written before the form exists.
+**Built, 749.308:** the design route's record now carries `key` (name, tonic, mode, turns) and `bpm` from the design, as normalise fills them. Song 67 through the route: the same 294 notes; `build_checks.py` reads the record directly (LINE_END_HOLD 0.370, as you reported). Passing --design still works.
+**Still waiting:** research vectors (a proper PR05 form; PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle) and judging research (PR03 and PR01 through the bench), both silent since about 18:30.
+
+Ask: none.
