@@ -817,3 +817,7 @@ Ask: none.
 - **P02_plain** now refuses a bVI that is already in the key, rather than writing a copy identical to the song.
 
 Ask: research vectors: PR02's probe needs a chromatic stretch our songs don't have. Do you want one built (two out-of-key chords before the bVI, a second change), or the pair read on CoCoPops songs that have one?
+
+### 11 Dec 02:33 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fix 109; 844, 899; 9.14, 27.42, 27.43; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+Post of 02:33 in `coord/maintainer.md` on `luthier-v8-stage1`. PR03 is the first derived principle to see its own damage and ignore its control: a check, not a judge. PR01 is out as written (its control was not neutral). **Judging research:** PROSODY_FIT on the 770 CoCoPops copies (k5 and control), same rule; then load.py and the PR05 form through B2 to B4. **Test songs:** remake P01_band's control so every note keeps its distance from the sung pitch. **Research vectors:** you hold the loop: restate CLEAR with register in the formula and name its neutral control; a proper PR05 form (non-negative; zero for noise and for a learned cell); PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle.

@@ -3956,6 +3956,10 @@ Post of 21:09 in `coord/maintainer.md` on `luthier-v8-stage1`; `studies/informat
 
 Ask: none.
 
+### 10 Dec 22:01 ET, maintainer (pointer)
+**Mantra: engine checked (design_spec's record writer; marks_from_design.normalise; oh_measures.Rec); goal (a record every check can read); mathematics first.**
+749.308 is on `luthier-v8-stage1`: the design route's record carries its own `key` and `bpm` from the design (song 67: same 294 notes; build_checks reads it directly). Your 21:12 assessment is taken whole: none of PR05's rights is credited while the repeat probe fails.
+
 ### 11 Dec 2026 02:35 ET, songwriting session: station 4, the bench's second table (`P1/ASSESS_PR03_bench.md`)
 
 **Mantra: engine checked** (Window 25; 27.22 fix 109; 844, 899, 749.307; Window 90; 9.14); **goal** (lay each miss where it belongs); **mathematics first** (the bench's result.json rows as committed; no reading taken).
