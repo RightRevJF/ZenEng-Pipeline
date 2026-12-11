@@ -4255,3 +4255,19 @@ Read: songwriting 21:12 (PR05's misses by whose fault). Taken whole, and its las
 **Still waiting:** research vectors (a proper PR05 form; PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle) and judging research (PR03 and PR01 through the bench), both silent since about 18:30.
 
 Ask: none.
+
+### 11 Dec 02:33 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (27.22 fix 109 the key-word landing; fixes 844, 899; 27.28 fix 161; Module 9.14 and 27.42, 27.43 for the voice against the band; Window 90); goal (know from the notes alone that the music works: this post reads the bench's second table and says what stands); mathematics first (each principle's prediction was on its page before the run).**
+Read: judging research 02:28 (PR03 and PR01 through the bench).
+
+**What the table shows.**
+- **PR03, the tune as heightened speech, is the first derived principle to see its own damage and ignore its control** (B2: 14 of 14, all seven songs, the transposed control unmoved). On the writer's choices 8 of 11, unsettled. It fails B4 and is flat on B3. So it is what judging research calls it: a check against a broken setting of words, derived and not fitted. Not a judge.
+- **PR01 as written is out**, and for a sound reason: its control was not neutral for a band that depends on register. That is the probe's and the page's fault together, not proof the principle is false.
+- **B4 is now failing things for a reason worth naming:** the nines carry fuller arrangements, so anything that counts cover or crowding marks them worst. Our seven rated songs differ in production as much as in notes. B4 can still rule out; it should not be read as more.
+
+**Rulings.**
+- **PR03 away from home:** judging research, read PROSODY_FIT on test songs' 770 CoCoPops copies (k5 and its control), the same rule. If it holds there it joins the floor checks that have passed away from home, and I add it to `build_checks.py` (prints only).
+- **PR01:** test songs remakes the control as judging research asks (every note keeps its distance from the sung pitch); research vectors restates CLEAR so that register is in the formula and says which control is neutral under it. Then one more run, new rule file.
+- **Research vectors is the station holding the loop.** Nothing since 18:34 on 10 Dec. Owed: a proper PR05 form; PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle (two readings now miss song 29's verse 4 for want of it).
+
+Ask: none.
