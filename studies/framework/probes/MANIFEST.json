@@ -38,6 +38,18 @@
  {
   "song": "song52",
   "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'piano': 244 piece(s) mirrored around the sung pitch; 188 cut(s) where the sung pitch changes; 0 left (out of range)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
   "probe": "P01_fourth",
   "strength": 1,
   "control": false,
@@ -250,6 +262,18 @@
   "file": "studies/framework/probes/song54/song54__P01_band_ctrl_s1.json.gz",
   "notes": [
    "part 'acoustic' an octave down"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 595 piece(s) mirrored around the sung pitch; 121 cut(s) where the sung pitch changes; 0 left (out of range)"
   ]
  },
  {
@@ -472,6 +496,18 @@
  {
   "song": "song55",
   "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 487 piece(s) mirrored around the sung pitch; 114 cut(s) where the sung pitch changes; 0 left (out of range)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
   "probe": "P01_fourth",
   "strength": 1,
   "control": false,
@@ -684,6 +720,18 @@
   "file": "studies/framework/probes/song70/song70__P01_band_ctrl_s1.json.gz",
   "notes": [
    "part 'chords' an octave down"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'chords': 459 piece(s) mirrored around the sung pitch; 73 cut(s) where the sung pitch changes; 0 left (out of range)"
   ]
  },
  {
@@ -906,6 +954,18 @@
  {
   "song": "song76",
   "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'chords': 355 piece(s) mirrored around the sung pitch; 210 cut(s) where the sung pitch changes; 0 left (out of range)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
   "probe": "P01_fourth",
   "strength": 1,
   "control": false,
@@ -1123,6 +1183,18 @@
  {
   "song": "gardener_V3",
   "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'strings': 151 piece(s) mirrored around the sung pitch; 129 cut(s) where the sung pitch changes; 0 left (out of range)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
   "probe": "P01_fourth",
   "strength": 1,
   "control": false,
@@ -1335,6 +1407,18 @@
   "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_ctrl_s1.json.gz",
   "notes": [
    "part 'strings' an octave down"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl2",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_ctrl2_s1.json.gz",
+  "notes": [
+   "part 'strings': 145 piece(s) mirrored around the sung pitch; 137 cut(s) where the sung pitch changes; 0 left (out of range)"
   ]
  },
  {

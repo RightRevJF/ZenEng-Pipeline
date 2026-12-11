@@ -66,6 +66,30 @@ def p01_band_ctrl(V, s, rng):
     return len(V.R["parts"][nm]), [f"part '{nm}' an octave down"]
 
 
+def p01_band_ctrl2(V, s, rng):
+    """PREDICTION_P01_ctrl2.md: the colour part mirrored around the sung pitch at every instant (2v - x), events cut where the sung
+    pitch changes; notes while the voice is silent kept"""
+    nm = colour_part(V)
+    if not nm: return 0, ["no colour part"]
+    sung = sorted(((n["on"], n["on"] + n["dur"], n["midi"]) for n in V.notes))
+    out, cut, mirrored, left = [], 0, 0, 0
+    for e in V.R["parts"][nm]:
+        a, z = e["on"], e["on"] + e["dur"]
+        marks = sorted({a, z} | {t for on, off, _ in sung for t in (on, off) if a < t < z})
+        pieces = [(marks[i], marks[i + 1]) for i in range(len(marks) - 1) if marks[i + 1] > marks[i]]
+        if len(pieces) > 1: cut += len(pieces) - 1
+        for x0, x1 in pieces:
+            v = next((m for on, off, m in sung if on <= x0 < off), None)
+            piece = dict(e, on=x0, dur=x1 - x0)
+            if v is not None:
+                q = [2 * v - p for p in e["p"]]
+                if all(0 <= p <= 127 for p in q): piece["p"] = q; mirrored += 1
+                else: left += 1
+            out.append(piece)
+    V.R["parts"][nm] = out
+    return mirrored, [f"part '{nm}': {mirrored} piece(s) mirrored around the sung pitch; {cut} cut(s) where the sung pitch changes; {left} left (out of range)"]
+
+
 def p01_fourth(V, s, rng):
     secs = chosen_secs(V, s); new = []; sixteenth = 3; step = 9
     for S in secs:
@@ -289,6 +313,7 @@ def p05_tempo_ctrl(V, s, rng):
 
 
 PROBES = [("PR01", "P01_band", p01_band, (1, 2), {"parts"}), ("PR01", "P01_band_ctrl", p01_band_ctrl, (1,), {"parts"}),
+          ("PR01", "P01_band_ctrl2", p01_band_ctrl2, (1,), {"parts"}),
           ("PR01", "P01_fourth", p01_fourth, (1, 2), {"parts"}), ("PR01", "P01_fourth_ctrl", p01_fourth_ctrl, (1,), {"parts"}),
           ("PR02", "P02_plain", p02_plain, (1,), {"parts", "bass", "chords", "bars", "chords2"}),
           ("PR02", "P02_chromatic", p02_chromatic, (1,), {"parts", "bass", "chords", "bars", "chords2"}),
