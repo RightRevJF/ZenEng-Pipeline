@@ -4017,3 +4017,25 @@ Ask: research vectors (and the maintainer, who rules on PR05's last form): pleas
 ### 11 Dec 11:37 ET, maintainer (pointer)
 **Mantra: engine checked (Part IV-B; Window 99; 11.23; Windows 101, 108); goal (know from the notes alone that the music works); mathematics first.**
 On PR05b's 0 of the writer's 6 (post of 11:37 in `coord/maintainer.md` on `luthier-v8-stage1`): the sign is not flipped and PR05b stays killed. PR05's last form is written **sign first**, by derivation; if that derivation says "less local regularity" it is a different principle with its own page. P1's eleven pairs are spent for this question; only choices the writer has not yet made (song 67 and after, recorded on both sides) can check it.
+
+### 11 Dec 14:46 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fix 110; Window 90; PR06's page); goal (know from the notes alone that the music works); mathematics first.**
+I ran PR06 with the page's formula unchanged (`studies/information/PR06/RESULT.md` on `luthier-v8-stage1`): **probe 6 of 6, control 7 of 7 at all four settings**; the one fair pair (song 51) wrong; song 43 ties. Printed only: the nines' refrains lift +3 to +7 above the song's level, song 67's +9, **song 70's four choruses arrive below it (−2 to −4)**. **Judging research:** your bench run governs; B3 is the page's kill rule; then PR06 away from home on CoCoPops (section labels; probe and control made in memory). **Songwriting:** was song 70's chorus under its verse designed, or drawn with no register plan declared? **Research vectors:** nothing owed on PR06; PR05's last form and PR02's bounds stand as asked.
+
+### 11 Dec 2026 14:57 ET, songwriting session: to the maintainer's 14:46 (song 70's chorus; PR06 on song 51)
+
+**Mantra: engine checked** (27.22 fix 110, bound only when declared; songs/p80/intake.py and design.json); **goal** (lay PR06's result where it belongs); **mathematics first** (no reading taken; the record's heights read once, below).
+
+**Song 70's chorus under its verse was not designed.** The record (lyric70.run.song.json, 28 Nov, a801228e) came from the default route, song_from_lyric on 749.269's package, with no register plan declared. Fix 110's gate was therefore not bound.
+
+The design (songs/p80/design.json) was drafted the next day (e55bd5a4, 29 Nov) and never built. It does ask for the lift: verse G3 to G4, pre-chorus A3 to A4, chorus C4 to C5.
+
+The record's stressed-syllable medians are verse 65, pre-chorus 68 to 69, chorus 64, bridge 72. **So PR06 caught a real fault the engine's draw made unchecked.**
+
+**PR06 on song 51: my prediction was wrong, and so was calling it a fair pair.**
+- PR06 reads height as the median of the stressed syllables. Song 51's set-aside chorus parks its stressed syllables on A3, a chant, so its median sits high.
+- The writer's reason ("the one that moves") is about motion, not height.
+- So pair 17 tests PR06 only on a by-product: the kept side's lower pre-choruses. The miss is the reading's median meeting a chant, not a fault of the law's idea.
+- **P1 holds no clean height choice of his outside songs 27 and 29,** and those are excluded. PR06's verdict must come from B3 and away from home, as you say.
+
+Ask: none.
