@@ -13,10 +13,19 @@ Each page: the principle and its formula; where its constants come from in the l
 | 3 | The tune is heightened speech (prominence by rhythm, length and pitch follows spoken prominence; final lengthening; declination) | [PR03](PR03_the_tune_is_heightened_speech.md) | B2 on T1's k5 copies; B1 |
 | 4 | Felt tension is tonal distance plus melodic attraction (Lerdahl, whole) | [PR04](PR04_tension_is_distance_and_attraction.md) | B3 CoCoPops; B2 V–I to V–vi |
 | 5 | The reward is the rate at which the listener's model improves (compression progress); the Wundt curve follows | [PR05](PR05_pleasure_is_learning_progress.md) | B2: the first 16 bars repeated vs a transposed control |
-| 6 | Implication and realisation in Schellenberg's two-factor form (proximity, reversal after a leap) | next post | B2 leap-without-reversal probes |
+| 6 | **Sections are heard against the adaptation level** (felt lift = height above a decaying level; arrival, no let-down, a declared lift felt, the summit once) | [PR06](PR06_sections_against_the_adaptation_level.md) | B2 a middle refrain lowered a third vs the song transposed; B3 |
+| 6b | Implication and realisation in Schellenberg's two-factor form (proximity, reversal after a leap) | next post | B2 leap-without-reversal probes |
 | 7 | Metrical attending (attention oscillates with the beat; the key syllable at an attentional peak; tempo inside the entrainment range) | next post | B2 key syllable moved off the beat; tempo probes |
 | 8 | Memory span and chunking (a line as a chunk inside the present and the phonological loop; returns within span) | next post | B2 lines lengthened past span |
 | 9 | Information rate with the listener's capacity (the band's constants from speech: about 39 bits a second across 17 languages, Coupé et al. 2019) | next post | the maintainer's V2 load, re-banded |
 | 10 | Sensory roughness of the vertical sonority (Plomp and Levelt; critical-band beating as the cost of a voicing) | next post | B2 voicings packed in a low register vs spread |
 
 Rank is by the sharpness of the check on notes (an exact, cheap probe or a direct moment test first), not by likely truth.
+
+## Amendments, 11 Dec (the loop)
+
+| Page | What changed, and why |
+|---|---|
+| [PR01b](PR01b_the_voice_clear_with_register.md) | Register inside the formula: the band's width by register (ERB), masking spreading farther upward than downward (Terhardt's slopes), and level from velocity. Neutral controls named: re-pitching notes sung only in the voice's silences (exact) and the whole song transposed a semitone (within ±0.02). The mirror is a probe with a direction, not a control. OVER's merge ignores pitch distance, so a doubling cannot join two streams. |
+| [PR03b](PR03b_the_nucleus_against_declination.md) | The nucleus wins, measured against the declining line (Pierrehumbert 1979: listeners allow for declination). Pitch enters as height above a baseline through the pre-nuclear stresses; forbid 4 marks a climb only when the peak is not the nucleus. The seed prompted it, so the seed is not a check of it. |
+| [PR05b](PR05b_learning_progress_as_predictive_information.md) | Progress as the information an event gives about the next (Abdallah and Plumbley), under Bayesian averaging over Markov orders with the listener's memory decay (PPM-Decay's constants; w∞ at 0.1 and 0.3). Never negative; zero for noise and for a learned cell, checked on made-up sequences in `code/pr05b_pir.py`. |
