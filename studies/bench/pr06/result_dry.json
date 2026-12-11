@@ -1,0 +1,175 @@
+{
+ "reading": "pr06",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "FL"
+ ],
+ "of_record": "FL",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "2": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "3": {
+   "set_aside": {
+    "FL": false
+   },
+   "kept": {
+    "FL": false
+   }
+  },
+  "8": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "16": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "18": {
+   "set_aside": {
+    "FL": false
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "19": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "20": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  },
+  "21": {
+   "set_aside": {
+    "FL": true
+   },
+   "kept": {
+    "FL": true
+   }
+  }
+ },
+ "extra": {},
+ "B2": {
+  "FL": {
+   "pairs": 6,
+   "readable": 6,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "FL": true
+   },
+   "song54": {
+    "FL": true
+   },
+   "song55": {
+    "FL": true
+   },
+   "song70": {
+    "FL": true
+   },
+   "song76": {
+    "FL": true
+   },
+   "gardener_V3": {
+    "FL": true
+   },
+   "gardener_original": {
+    "FL": true
+   }
+  }
+ },
+ "B3": {
+  "mean": {
+   "beta": 0.028112567778148606,
+   "se": 0.026340547794385334,
+   "t": 1.0672734674159279,
+   "df": 84,
+   "G": 85,
+   "n": 550,
+   "rows": 550,
+   "songs": 85,
+   "power": 0.1,
+   "p_one_sided": 0.14445307777482527
+  },
+  "raters": [
+   0.0367,
+   0.0115,
+   0.0125,
+   -0.004
+  ],
+  "raters_same_sign": 3,
+  "verdict": "dry (noise ratings)",
+  "songs_read": 100,
+  "bars_valued": 584
+ }
+}

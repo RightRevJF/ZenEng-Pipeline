@@ -1,0 +1,212 @@
+{
+ "reading": "pr06",
+ "dry": false,
+ "pin": "803a4bb6",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "FL"
+ ],
+ "of_record": "FL",
+ "B1": {
+  "FL": {
+   "pairs": {
+    "1": {
+     "set_aside": 1.580929878159722,
+     "kept": 2.3203077656705204,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "2": {
+     "set_aside": 0.049908862760986494,
+     "kept": 2.3203077656705204,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "3": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "8": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false,
+     "tie": true,
+     "readable": true
+    },
+    "16": {
+     "set_aside": 11.775066515698704,
+     "kept": 6.723764237778759,
+     "right": true,
+     "tie": false,
+     "readable": true
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false,
+     "tie": true,
+     "readable": true
+    },
+    "18": {
+     "set_aside": null,
+     "kept": 0.0,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18b": {
+     "set_aside": 0.773626081363183,
+     "kept": 0.0,
+     "right": true,
+     "tie": false,
+     "readable": true
+    },
+    "19": {
+     "set_aside": 0.21553046951464694,
+     "kept": 0.4088187812243831,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "20": {
+     "set_aside": 0.7377383749490747,
+     "kept": 2.26690751247358,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "21": {
+     "set_aside": 5.886353905328335,
+     "kept": 2.26690751247358,
+     "right": true,
+     "tie": false,
+     "readable": true
+    }
+   },
+   "all": "3 of 11",
+   "writer6": "1 of 6",
+   "session3": "1 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 2,
+   "readable": 9,
+   "right_of_readable": "3 of 9"
+  },
+  "any channel (reported)": {
+   "all": "3 of 11",
+   "writer6": "1 of 6",
+   "right": [
+    "16",
+    "18b",
+    "21"
+   ]
+  }
+ },
+ "extra": {},
+ "B2": {
+  "FL": {
+   "N_songs": 6,
+   "tells": 6,
+   "k_crit": 6,
+   "power": 0.262,
+   "p_songs": 0.015625,
+   "pairs": 6,
+   "right": 6,
+   "wrong": 0,
+   "ties": 0,
+   "share": 1.0,
+   "breaks_verdict": "passes",
+   "control": {
+    "n": 7,
+    "moved": 0,
+    "tol": 0.01,
+    "moves": {
+     "song52": 0.0,
+     "song54": 0.0,
+     "song55": -0.0,
+     "song70": -0.0,
+     "song76": 0.0,
+     "gardener_V3": 0.0,
+     "gardener_original": 0.0
+    }
+   },
+   "verdict": "passes",
+   "by_kind": {
+    "P06_refrain_low s1": {
+     "right": 6,
+     "n": 6,
+     "ties": 0
+    }
+   },
+   "by_song": {
+    "song52": "1 of 1",
+    "song54": "1 of 1",
+    "song55": "1 of 1",
+    "song70": "1 of 1",
+    "gardener_V3": "1 of 1",
+    "gardener_original": "1 of 1"
+   },
+   "deltas": {
+    "song52 P06_refrain_low s1": 3.692,
+    "song54 P06_refrain_low s1": 2.7022,
+    "song55 P06_refrain_low s1": 3.0,
+    "song70 P06_refrain_low s1": 4.2783,
+    "gardener_V3 P06_refrain_low s1": 5.597,
+    "gardener_original P06_refrain_low s1": 3.5636
+   }
+  }
+ },
+ "B4": {
+  "FL": {
+   "costs": {
+    "song52": 0.5217,
+    "song54": 0.0,
+    "song55": 0.7328,
+    "song70": 16.063,
+    "song76": 0.0,
+    "gardener_V3": 0.2122,
+    "gardener_original": 0.0
+   },
+   "verdict": "fails",
+   "relations": "6 of 12",
+   "held": [
+    "song52<song70",
+    "song54<song70",
+    "song54<gardener_V3",
+    "song55<song70",
+    "song76<gardener_V3",
+    "gardener_original<gardener_V3"
+   ]
+  }
+ },
+ "B3": {
+  "mean": {
+   "beta": 0.07429099030761344,
+   "se": 0.05610058509503871,
+   "t": 1.3242462655560328,
+   "df": 84,
+   "G": 85,
+   "n": 550,
+   "rows": 550,
+   "songs": 85,
+   "power": 0.1,
+   "p_one_sided": 0.09450662960171052
+  },
+  "raters": [
+   0.0702,
+   0.0369,
+   0.0037,
+   -0.0379
+  ],
+  "raters_same_sign": 3,
+  "verdict": "below power (a reading)",
+  "songs_read": 100,
+  "bars_valued": 584
+ }
+}

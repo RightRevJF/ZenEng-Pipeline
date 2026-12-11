@@ -1,0 +1,927 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "blobs": {
+  "studies/information/PR06/fl.py": "e82231c82384b7eaf4f0c8b71322fc8a0ae826c9",
+  "studies/framework/probes/probes.py": "6e9cbe652186aac8a418a8aad35ebfa74b4e9e65",
+  "studies/framework/degrade.py": "e46fc2f37f287bdc70b4ad45d413cb66e967d338",
+  "studies/framework/order_harmony/oh_measures.py": "cf55fd6215a91871625c532f13a1599d32d23833",
+  "studies/framework/cocopops_to_record.py": "fc8b4c5027bc1d2a79a1d880e833f036be15a469"
+ },
+ "refused": [
+  {
+   "file": "ABBA_Chiquitita_1979.varms.hum",
+   "why": "the metre changes (4/4, 5/4)"
+  },
+  {
+   "file": "AndyGibb_ShadowDancing_1978.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "BillyIdol_RebelYell_1984.varms.hum",
+   "why": "no key token"
+  },
+  {
+   "file": "BingCrosby_WhiteChristmas_1962.varms.hum",
+   "why": "the metre changes (3/4, 4/4)"
+  },
+  {
+   "file": "BrendaLee_SweetNothins_1960.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "CyndiLauper_TrueColors_1986.varms.hum",
+   "why": "the metre changes (3/8, 4/4)"
+  },
+  {
+   "file": "GenePitney_TownWithoutPity_1961.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "Genesis_Abacab_1982.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "GratefulDead_SugarMagnolia_1973.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "HankSnow_IveBeenEverywhere_1962.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "Heart_MagicMan_1976.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "JimmyClanton_JustADream_1958.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "JohnDenver_SeasonsOfTheHeart_1982.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "LaVernBaker_ICriedATear_1959.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "LedZeppelin_OverTheHillsAndFarAway_1973.varms.hum",
+   "why": "the metre changes (2/4, 3/4, 4/4)"
+  },
+  {
+   "file": "Madonna_OhFather_1990.varms.hum",
+   "why": "the metre changes (12/8, 4/4, 6/4)"
+  },
+  {
+   "file": "MilliVanilli_BabyDontForgetMyNumber_1989.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "RogerMiller_YouCantRollerSkateInABuffaloHerd_1966.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "Roxette_TheLook_1989.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "SimonAndGarfunkel_TheSoundsOfSilence_1965.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  },
+  {
+   "file": "TheBeachBoys_InMyRoom_1963.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "TheRighteousBrothers_UnchainedMelody_1965.varms.hum",
+   "why": "metre 12/8 not handled"
+  },
+  {
+   "file": "TomJones_ShesALady_1971.varms.hum",
+   "why": "the metre changes (2/4, 4/4)"
+  }
+ ],
+ "songs": {
+  "cc_AnitaBaker_CaughtUpInTheRapture_1987": {
+   "cost": 2.9183277254009283,
+   "refrains": [
+    -0.564,
+    -0.355
+   ],
+   "probe_cost": 7.7094655548765445,
+   "control_cost": 2.9183277254009568
+  },
+  "cc_AnneMurray_LoveSong_1974": {
+   "cost": 5.380809594840208,
+   "refrains": [
+    -1.51,
+    -1.871,
+    1.893
+   ],
+   "probe_cost": 10.742377246991154,
+   "control_cost": 5.380809594840187
+  },
+  "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975": {
+   "cost": 2.1719436558450553,
+   "refrains": [
+    3.691,
+    3.446,
+    0.778,
+    0.717
+   ],
+   "probe_cost": 7.888927288725583,
+   "control_cost": 2.1719436558450127
+  },
+  "cc_BillyIdol_WhiteWedding_1983": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_BobSeger_LikeARock_1986": {
+   "cost": 2.7874976162776974,
+   "refrains": [
+    0.698,
+    5.888,
+    2.402
+   ],
+   "probe_cost": 0.30224612160274944,
+   "control_cost": 2.7874976162776974
+  },
+  "cc_BruceSpringsteen_MyHometown_1985": {
+   "cost": 0.7991015864918509,
+   "refrains": [
+    0.562,
+    0.639,
+    1.839
+   ],
+   "probe_cost": 5.722872898365367,
+   "control_cost": 0.7991015864918793
+  },
+  "cc_Chicago_25Or6To4_1970": {
+   "cost": 1.5677016822624807,
+   "refrains": [
+    0.491,
+    1.128,
+    0.035
+   ],
+   "probe_cost": 5.681282988526476,
+   "control_cost": 1.5677016822625518
+  },
+  "cc_CliffRichard_WeDontTalkAnymore_1979": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_Commodores_Nightshift_1985": {
+   "cost": 0.0,
+   "refrains": [],
+   "probe_cost": 0.0,
+   "control_cost": 0.0
+  },
+  "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": {
+   "cost": 1.7674294931965946,
+   "refrains": [
+    4.548,
+    1.781,
+    3.86
+   ],
+   "probe_cost": 6.9868599184802775,
+   "control_cost": 1.767429493196559
+  },
+  "cc_Cream_SunshineOfYourLove_1968": {
+   "cost": 10.121516085005588,
+   "refrains": [
+    -0.026,
+    -0.295,
+    -4.048
+   ],
+   "probe_cost": 12.518908754134102,
+   "control_cost": 10.121516085005553
+  },
+  "cc_CreedenceClearwaterRevival_BadMoonRising_1969": {
+   "cost": 3.9321837497720793,
+   "refrains": [
+    0.078,
+    -0.912,
+    -0.099
+   ],
+   "control_cost": 3.932183749772051
+  },
+  "cc_CultureClub_KarmaChameleon_1984": {
+   "cost": 2.051067271524971,
+   "refrains": [
+    1.109,
+    0.969,
+    0.179,
+    0.36,
+    0.44
+   ],
+   "probe_cost": 6.642240328848885,
+   "control_cost": 2.051067271525099
+  },
+  "cc_CyndiLauper_TheGooniesRGoodEnough_1985": {
+   "cost": 3.060189859516413,
+   "refrains": [
+    2.231,
+    3.811,
+    2.499,
+    2.691,
+    1.622,
+    -0.529
+   ],
+   "probe_cost": 5.991147916993327,
+   "control_cost": 3.06018985951647
+  },
+  "cc_DarylHallAndJohnOates_KissOnMyList_1981": {
+   "cost": 6.580342574040749,
+   "refrains": [
+    -2.672,
+    0.022,
+    -0.93
+   ],
+   "probe_cost": 8.791302763851867,
+   "control_cost": 6.580342574040728
+  },
+  "cc_DepecheMode_WorldInMyEyes_1990": {
+   "cost": 0.0,
+   "refrains": [
+    1.804,
+    1.906
+   ],
+   "probe_cost": 3.992662684090668,
+   "control_cost": 0.0
+  },
+  "cc_DonnaSummer_LastDance_1978": {
+   "cost": 7.579519104930611,
+   "refrains": [
+    -0.415,
+    3.73,
+    -1.217
+   ],
+   "probe_cost": 3.6194887016524078,
+   "control_cost": 7.579519104930611
+  },
+  "cc_Donovan_SunshineSuperman_1966": {
+   "cost": 0.0,
+   "refrains": [
+    3.545,
+    3.545,
+    3.545,
+    3.545
+   ],
+   "probe_cost": 2.9326705854915645,
+   "control_cost": 0.0
+  },
+  "cc_DuranDuran_IsThereSomethingIShouldKnow_1983": {
+   "cost": 0.0,
+   "refrains": [
+    1.993,
+    1.944
+   ],
+   "probe_cost": 4.104378763886579,
+   "control_cost": 0.0
+  },
+  "cc_EricClapton_LayDownSally_1978": {
+   "cost": 4.933902251871643,
+   "refrains": [
+    0.137,
+    -0.287,
+    -0.033,
+    -0.752
+   ],
+   "probe_cost": 7.928266297565507,
+   "control_cost": 4.933902251871608
+  },
+  "cc_EricClapton_LetItRain_1972": {
+   "cost": 3.549018896435797,
+   "refrains": [
+    -0.132,
+    0.649,
+    -0.383,
+    0.348
+   ],
+   "probe_cost": 8.897046982767861,
+   "control_cost": 3.549018896435726
+  },
+  "cc_GeorgeHarrison_CrackerboxPalace_1977": {
+   "cost": 2.8757914296537876,
+   "refrains": [
+    0.725,
+    0.269,
+    0.071,
+    0.224,
+    0.835,
+    1.414
+   ],
+   "probe_cost": 7.558364076115559,
+   "control_cost": 2.875791429653745
+  },
+  "cc_GeorgeHarrison_GotMyMindSetOnYou_1988": {
+   "cost": 20.523674717649477,
+   "refrains": [
+    -2.007,
+    -2.78,
+    6.039,
+    -3.849,
+    5.394
+   ],
+   "probe_cost": 16.74737766769757,
+   "control_cost": 20.52367471764949
+  },
+  "cc_GloriaGaynor_NeverCanSayGoodbye_1975": {
+   "cost": 0.26172995040656133,
+   "refrains": [
+    4.177,
+    3.241,
+    2.349,
+    1.088
+   ],
+   "probe_cost": 4.54239252705689,
+   "control_cost": 0.2617299504065187
+  },
+  "cc_HarryChapin_SundayMorningSunshine_1972": {
+   "cost": 1.1089890569829493,
+   "refrains": [
+    -0.109
+   ],
+   "probe_cost": 0.0,
+   "control_cost": 1.1089890569829493
+  },
+  "cc_Heart_WhoWillYouRunTo_1987": {
+   "cost": 4.175247101422485,
+   "refrains": [
+    5.593,
+    4.927,
+    0.376
+   ],
+   "probe_cost": 2.6654888037980413,
+   "control_cost": 4.175247101422528
+  },
+  "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964": {
+   "cost": 0.019010314319416466,
+   "refrains": [
+    4.0,
+    9.143,
+    8.124
+   ],
+   "probe_cost": 0.0,
+   "control_cost": 0.019010314319437782
+  },
+  "cc_JamesBrown_ColdSweatPart1_1967": {
+   "cost": 0.0,
+   "refrains": [
+    5.512,
+    5.312
+   ],
+   "probe_cost": 2.1994875395199216,
+   "control_cost": 0.0
+  },
+  "cc_JimmyReed_BabyWhatYouWantMeToDo_1960": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_JohnnyCash_IGotStripes_1959": {
+   "cost": 0.15469976019818432,
+   "refrains": [
+    1.537,
+    0.845,
+    2.498
+   ],
+   "probe_cost": 5.846681379294864,
+   "control_cost": 0.15469976019822695
+  },
+  "cc_JohnnyHorton_JohnnyReb_1959": {
+   "cost": 3.3497344616225817,
+   "refrains": [
+    4.0,
+    0.688,
+    0.896,
+    0.757,
+    0.621
+   ],
+   "probe_cost": 7.75143642806615,
+   "control_cost": 3.349734461622546
+  },
+  "cc_JuiceNewton_QueenOfHearts_1981": {
+   "cost": 0.0,
+   "refrains": [
+    1.873,
+    1.692,
+    2.084,
+    3.692
+   ],
+   "probe_cost": 3.522974026980066,
+   "control_cost": 0.0
+  },
+  "cc_LesleyGore_CaliforniaNights_1967": {
+   "cost": 0.8235231924244886,
+   "refrains": [
+    0.176,
+    3.285
+   ],
+   "probe_cost": 3.8235231924244886,
+   "control_cost": 0.8235231924245028
+  },
+  "cc_Level42_SomethingAboutYou_1986": {
+   "cost": 7.596608220080427,
+   "refrains": [
+    1.923,
+    -2.837
+   ],
+   "probe_cost": 13.596608220080427,
+   "control_cost": 7.596608220080469
+  },
+  "cc_LindaRonstadt_WhenWillIBeLoved_1975": {
+   "cost": 5.170622041360794,
+   "refrains": [
+    -1.242,
+    -1.929
+   ],
+   "probe_cost": 7.3527885556783446,
+   "control_cost": 5.170622041360765
+  },
+  "cc_LynyrdSkynyrd_SweetHomeAlabama_1974": {
+   "cost": 3.429226549202518,
+   "refrains": [
+    0.716,
+    -0.17,
+    1.054,
+    -0.461
+   ],
+   "probe_cost": 5.176180573420218,
+   "control_cost": 3.429226549202525
+  },
+  "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983": {
+   "cost": 0.07445204982850129,
+   "refrains": [
+    8.124,
+    7.05,
+    7.549
+   ],
+   "probe_cost": 3.0744520498285013,
+   "control_cost": 0.07445204982847287
+  },
+  "cc_Oliver_GoodMorningStarshine_1969": {
+   "cost": 9.573621321329988,
+   "refrains": [
+    -4.386,
+    -3.188,
+    2.905
+   ],
+   "probe_cost": 13.375181654875618,
+   "control_cost": 9.573621321329995
+  },
+  "cc_OtisRedding_TheDockOfTheBay_1968": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_PatBenatar_Heartbreaker_1980": {
+   "cost": 7.538027369459229,
+   "refrains": [
+    1.352,
+    -3.093
+   ],
+   "probe_cost": 5.955811106386662,
+   "control_cost": 7.538027369459172
+  },
+  "cc_PaulMcCartneyAndWings_MyLove_1973": {
+   "cost": 23.62051362146361,
+   "refrains": [
+    2.358,
+    -4.589,
+    3.028,
+    -4.528
+   ],
+   "probe_cost": 20.54914593186497,
+   "control_cost": 23.620513621463672
+  },
+  "cc_PaulMcCartney_MaybeImAmazed_1977": {
+   "cost": 0.9386740815768775,
+   "refrains": [
+    4.406,
+    2.467
+   ],
+   "probe_cost": 5.471360627931787,
+   "control_cost": 0.9386740815768491
+  },
+  "cc_PeggyLee_Fever_1958": {
+   "cost": 0.0,
+   "refrains": [
+    2.455,
+    1.831,
+    2.991,
+    2.971,
+    2.423
+   ],
+   "probe_cost": 1.849391819514885,
+   "control_cost": 0.0
+  },
+  "cc_PetShopBoys_AlwaysOnMyMind_1988": {
+   "cost": 0.0,
+   "refrains": [
+    2.735,
+    2.341,
+    1.614,
+    1.611
+   ],
+   "probe_cost": 5.1117830087220995,
+   "control_cost": 0.0
+  },
+  "cc_PeterGabriel_ShockTheMonkey_1982": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_PhilCollins_TwoHearts_1989": {
+   "cost": 16.94724134486283,
+   "refrains": [
+    -2.018,
+    -1.756,
+    -1.249,
+    4.776,
+    3.376,
+    -2.574
+   ],
+   "probe_cost": 16.247245773332082,
+   "control_cost": 16.947241344862768
+  },
+  "cc_PinkFloyd_AnotherBrickInTheWall_1980": {
+   "cost": 1.4295947537920028,
+   "refrains": [
+    -0.43,
+    1.698
+   ],
+   "probe_cost": 3.732079525911068,
+   "control_cost": 1.429594753792017
+  },
+  "cc_RickJames_SuperFreak_1981": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966": {
+   "cost": 2.583353170229998,
+   "refrains": [
+    3.272,
+    1.381,
+    -0.156,
+    1.018
+   ],
+   "probe_cost": 8.583353170229998,
+   "control_cost": 2.5833531702299695
+  },
+  "cc_SimonAndGarfunkel_MrsRobinson_1968": {
+   "cost": 0.28337652947942615,
+   "refrains": [
+    0.717,
+    2.511,
+    3.583,
+    2.939
+   ],
+   "probe_cost": 1.6293885252351927,
+   "control_cost": 0.28337652947942615
+  },
+  "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980": {
+   "cost": 9.089555420597932,
+   "refrains": [
+    -4.075,
+    -3.014
+   ],
+   "probe_cost": 13.02873306170244,
+   "control_cost": 9.089555420597904
+  },
+  "cc_SteveMillerBand_RocknMe_1976": {
+   "cost": 14.973655639345651,
+   "refrains": [
+    -3.519,
+    -2.486,
+    -3.177,
+    -1.791
+   ],
+   "probe_cost": 19.444007740161844,
+   "control_cost": 14.973655639345516
+  },
+  "cc_StevieB_BecauseILoveYou_1991": {
+   "cost": 0.14285430290800605,
+   "refrains": [
+    0.857,
+    4.035,
+    4.206
+   ],
+   "probe_cost": 0.14285430290800605,
+   "control_cost": 0.14285430290798473
+  },
+  "cc_The5thDimension_IfICouldReachYou_1972": {
+   "cost": 0.0,
+   "refrains": [
+    1.817,
+    1.419
+   ],
+   "probe_cost": 4.978505465030523,
+   "control_cost": 0.0
+  },
+  "cc_TheBeatles_AHardDaysNight_1964": {
+   "cost": 0.3478106080357861,
+   "refrains": [
+    0.826,
+    0.826
+   ],
+   "probe_cost": 3.173905304017893,
+   "control_cost": 0.3478106080357719
+  },
+  "cc_TheBeatles_ComeTogether_1969": {
+   "cost": 6.543140381584365,
+   "refrains": [
+    -2.132,
+    -0.394,
+    -1.016
+   ],
+   "probe_cost": 9.772675344094111,
+   "control_cost": 6.543140381584351
+  },
+  "cc_TheBeatles_Help_1965": {
+   "cost": 1.3830097269717356,
+   "refrains": [
+    -0.383,
+    2.384,
+    2.532
+   ],
+   "probe_cost": 2.9993136425652267,
+   "control_cost": 1.3830097269717356
+  },
+  "cc_TheBeatles_ObLaDiObLaDa_1976": {
+   "cost": 0.0,
+   "refrains": [
+    4.045,
+    3.296
+   ],
+   "probe_cost": 0.0,
+   "control_cost": 0.0
+  },
+  "cc_TheChiffons_HesSoFine_1963": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_TheCrystals_HesARebel_1962": {
+   "cost": 2.3910990289846055,
+   "refrains": [
+    7.84,
+    4.449
+   ],
+   "probe_cost": 5.3910990289846055,
+   "control_cost": 2.391099028984584
+  },
+  "cc_TheEagles_AlreadyGone_1974": {
+   "cost": 23.105534976645302,
+   "refrains": [
+    -3.76,
+    -4.607,
+    -6.911,
+    -2.524
+   ],
+   "probe_cost": 26.829776677954854,
+   "control_cost": 23.10553497664536
+  },
+  "cc_TheEverlyBrothers_BirdDog_1958": {
+   "cost": 0.0,
+   "refrains": [
+    1.352,
+    1.182
+   ],
+   "probe_cost": 4.9887806781169814,
+   "control_cost": 0.0
+  },
+  "cc_TheEverlyBrothers_WalkRightBack_1961": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_TheHollies_CarrieAnne_1967": {
+   "cost": 13.587388852567976,
+   "refrains": [
+    -5.566,
+    -0.66,
+    -2.188,
+    -0.646
+   ],
+   "probe_cost": 17.941332767890998,
+   "control_cost": 13.587388852567948
+  },
+  "cc_TheKendalls_HeavensJustASinAway_1977": {
+   "cost": 3.728838719786978,
+   "refrains": [
+    -0.37,
+    -0.502,
+    0.143
+   ],
+   "probe_cost": 8.004938519284437,
+   "control_cost": 3.728838719786978
+  },
+  "cc_TheLas_ThereSheGoes_1991": {
+   "cost": 7.686428582856607,
+   "refrains": [
+    -6.686,
+    3.253,
+    3.0
+   ],
+   "control_cost": 7.686428582856621
+  },
+  "cc_TheMeters_LookKaPyPy_1970": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  },
+  "cc_TheRembrandts_Someone_1991": {
+   "cost": 1.0,
+   "refrains": [
+    0.0
+   ],
+   "probe_cost": 0.0,
+   "control_cost": 0.9999999999999858
+  },
+  "cc_TheRollingStones_WildHorses_1971": {
+   "cost": 6.5243895782724195,
+   "refrains": [
+    -0.884,
+    -0.819,
+    -0.846,
+    0.025
+   ],
+   "probe_cost": 10.57618592450072,
+   "control_cost": 6.524389578272441
+  },
+  "cc_TheRonettes_BeMyBaby_1963": {
+   "cost": 4.486449944313449,
+   "refrains": [
+    -0.122,
+    -0.122,
+    -0.122,
+    -0.122
+   ],
+   "probe_cost": 7.663796445004358,
+   "control_cost": 4.486449944313421
+  },
+  "cc_TheShirelles_WillYouLoveMeTomorrow_1961": {
+   "cost": 2.367414064524894,
+   "refrains": [
+    0.271,
+    0.105,
+    0.257
+   ],
+   "probe_cost": 6.790597437524397,
+   "control_cost": 2.3674140645249295
+  },
+  "cc_TheTurtles_HappyTogether_1967": {
+   "cost": 0.6120491274848874,
+   "refrains": [
+    5.81,
+    4.198
+   ],
+   "probe_cost": 3.6120491274848874,
+   "control_cost": 0.6120491274848945
+  },
+  "cc_UB40_RedRedWine_1984": {
+   "cost": 6.517503879340772,
+   "refrains": [
+    -5.518,
+    2.003,
+    2.01,
+    1.032
+   ],
+   "probe_cost": 8.746898682951596,
+   "control_cost": 6.517503879340779
+  },
+  "cc_VanHalen_WhenItsLove_1988": {
+   "cost": 8.027441639326952,
+   "refrains": [
+    0.038,
+    -3.514
+   ],
+   "probe_cost": 8.148424079113752,
+   "control_cost": 8.027441639326952
+  },
+  "cc_VillagePeople_InTheNavy_1979": {
+   "cost": 5.423979068136724,
+   "refrains": [
+    -2.497,
+    0.077,
+    -0.004
+   ],
+   "probe_cost": 7.419917231657109,
+   "control_cost": 5.423979068136731
+  },
+  "cc_Whitesnake_HereIGoAgain_1987": {
+   "cost": 0.0,
+   "refrains": [
+    1.143,
+    2.143,
+    1.804
+   ],
+   "probe_cost": 2.8572905955527546,
+   "control_cost": 0.0
+  },
+  "cc_WilsonPhillips_HoldOn_1990": {
+   "cost": 0.0,
+   "refrains": [],
+   "control_cost": 0.0
+  }
+ },
+ "away": {
+  "tau20": {
+   "probe": {
+    "N_songs": 65,
+    "tells": 52,
+    "k_crit": 40,
+    "power": 1.0,
+    "p_songs": 5.844058066184854e-07,
+    "pairs": 65,
+    "right": 52,
+    "wrong": 10,
+    "ties": 3,
+    "left_out": 0,
+    "share": 0.8
+   },
+   "control": {
+    "read": 77,
+    "moved": 0,
+    "tol": 0.01,
+    "rule_met": true,
+    "max_dFL": 7.105427357601002e-14
+   },
+   "verdict": "passes the floor"
+  },
+  "tau60": {
+   "probe": {
+    "N_songs": 65,
+    "tells": 53,
+    "k_crit": 40,
+    "power": 1.0,
+    "p_songs": 1.3931171712321672e-07,
+    "pairs": 65,
+    "right": 53,
+    "wrong": 9,
+    "ties": 3,
+    "left_out": 0,
+    "share": 0.815
+   },
+   "control": {
+    "read": 77,
+    "moved": 0,
+    "tol": 0.01,
+    "rule_met": true,
+    "max_dFL": 7.815970093361102e-14
+   },
+   "verdict": "passes the floor"
+  }
+ },
+ "B3_with_controls_reported": {
+  "tau20": {
+   "bench_form": {
+    "beta": 0.07429099030761344,
+    "se": 0.05610058509503871,
+    "t": 1.3242462655560328,
+    "df": 84,
+    "G": 85,
+    "n": 550,
+    "rows": 550,
+    "p_one_sided": 0.09450662960171052
+   },
+   "with_controls": {
+    "beta": 0.08787362557453667,
+    "se": 0.054656986824446654,
+    "t": 1.6077290513064484,
+    "df": 84,
+    "G": 85,
+    "n": 550,
+    "rows": 550,
+    "p_one_sided": 0.05582352245558625
+   }
+  },
+  "tau60": {
+   "bench_form": {
+    "beta": 0.1025178671623355,
+    "se": 0.055017267527293266,
+    "t": 1.8633762047793065,
+    "df": 84,
+    "G": 85,
+    "n": 550,
+    "rows": 550,
+    "p_one_sided": 0.0329519276112883
+   },
+   "with_controls": {
+    "beta": 0.11269234885129954,
+    "se": 0.05381050890980167,
+    "t": 2.0942442495795177,
+    "df": 84,
+    "G": 85,
+    "n": 550,
+    "rows": 550,
+    "p_one_sided": 0.019625944052342685
+   }
+  }
+ }
+}
