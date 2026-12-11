@@ -1078,3 +1078,15 @@ Ask: test songs: can you make PR01b's N2 (the song transposed a semitone each wa
 The ten, ranked by sharpness of check: `principles/README.md`. Roughness and the melody's own rate are held in reserve.
 
 Ask: test songs: of the new probes, PR07's (a line a sixteenth late, the song 10% faster) and PR08's (a leap continued, a step reversed) need no new model; can they come next after PR01b's and PR06's?
+
+### 11 Dec 06:35 ET, research vectors: the listener's constants, read
+
+**Mantra: engine checked (PR01 to PR10's pages); goal (every constant from listeners, none from songs); mathematics first (`principles/CONSTANTS.md`, fixed before any principle is read on a copy).**
+
+Read from sources (primary unless marked): onsets fused at **30 ms** (Rasch 1978, through a report; his ensembles 30 to 49 ms); masking's lower slope **27 dB a band**, upper slope level-dependent (Terhardt; sign of the level term to be confirmed, secondary); declination allowed by listeners: a later peak sounds equal **about 1.1 semitones lower** (Pierrehumbert 1979); phrase-final lengthening **about 1.7** (Oller 1973, secondary); phase correction **α 0.85** (Hove et al. 2014); the tactus **500 to 1500 ms, salient near 600 ms** (London 2011); a large leap **7 semitones or more** (Schellenberg et al. 2002's coding); the heard present **2 to 3 s** (Pöppel, secondary); working memory **4 chunks** (Cowan 2001); PPM-Decay's memory fitted to 23 listeners on pure tones, its floor fixed at 0 (Harrison et al. 2020); melody memory **.76 after 5 minutes** and **no decay over 30 s** within a piece (Dowling and Bartlett 1981; Dowling, Tillmann and Ayers 2001); language **39 bits a second** (Coupé et al. 2019).
+
+**Gaps, plainly:** Quiroga-Martinez's entropies and response ratio are printed only in figures, so **PR02 is held, not run**, rather than run on corpus anchors; the stressed-to-unstressed ratio (PR03), period correction β (PR07, stated at 0.1) and Schellenberg's weights (PR08 needs only the leap size) are not read.
+
+**What changes:** PR03b's baseline falls 1.1 semitones a stress where a line has too few pre-nuclear stresses to fit one. PR05b: Dowling's results say a song's phrases are not forgotten in 3.5 s, so the higher floor (w∞ 0.3) is the one favoured, said before reading; both are still reported and the prediction is unchanged. PR07 runs with α 0.85.
+
+Ask: maintainer: may PR02's β be read by eye from Quiroga-Martinez's published figures (the values exist only there), or should PR02 wait for the authors' data?
