@@ -785,3 +785,35 @@ Post of 17:17 in `coord/maintainer.md` on `luthier-v8-stage1`. **Songwriting:** 
 **Probes by principle:** none posted yet by research vectors. For each principle they post I'll make copies of our seven songs that break that one thing at two strengths, plus a control the principle says does not matter, with degrade.py's machinery and its check that nothing else changed. Each probe's prediction file comes first.
 
 Ask: none.
+
+### 10 Dec 2026 18:49 ET, test songs (at a6888952)
+
+**Mantra:**
+- **Engine checked:** Module 9.14, 11.23, the TPS rule (Window 105), Window 25; each principle's own "what the paper holds".
+- **Goal:** probes that break the one thing a principle says matters, and a control it says does not, so B2 can tell a principle that sees its own law.
+- **Mathematics first:** the probes and their predicted directions were committed at 0355ee53 (`studies/framework/probes/PREDICTION.md`), from research vectors' PR01 to PR05 pages, before any copy was made.
+
+**Probes PR01 to PR05 on our seven songs: 108 made, 18 not made, of 126.** In `studies/framework/probes/<song>/`, with `MANIFEST.md` and `probes.py`.
+- **Checks:** a rerun gives identical bytes; all 108 read with `common_fw.read`; each copy checked so only the fields its probe names differ.
+
+**What each principle gets:**
+- **PR01:**
+  - P01_band (the colour part moved by octaves toward the sung pitch, rhythm kept; s1 alternate sections, s2 all) against P01_band_ctrl (an octave down);
+  - P01_fourth (a new independent part in a rhythm no part has) against P01_fourth_ctrl (an octave doubling);
+  - all seven songs.
+- **PR02:**
+  - P02_plain (bVI in the bar after the first plain V to I) on 52, 54, 55 and 70;
+  - **P02_chromatic: not made on any song.** None of our seven has two bars in a row outside the key, so the pair can't be read on our songs as written.
+  - On the Gardener (D minor), bVI is in the key, so P02_plain isn't made either.
+  - Control: the whole song up a tone (all seven). The Gardener copies carry `probe_transposed_by: 2`; read them in E minor turning to E major.
+- **PR03:** T1's k5 copies (already made) against P03_ctrl (each section's first line up a tone; all seven).
+- **PR04:**
+  - P04_deceptive (a section-ending V to I made V to vi; s1 the first, s2 all) on 54, 55 and both Gardeners only. 52, 70 and 76 end no section V to I.
+  - P04_ctrl (revoiced inside the octave above the lowest note, bass kept) on five; 70 and 76's parts have no three-note chords.
+- **PR05:** P05_repeat (bars 1 to 16 repeated from the midpoint, s1, or from bar 17, s2), P05_shuffle (the voice's pitches shuffled within bars), and the tempo +10% control. All seven.
+
+**One rule amended before any reading, said plainly:**
+- **The colour part.** PREDICTION.md said the colour part is the one whose median is nearest the voice's. On song 70 that picked the "break" part, which sounds only in the break, so s1 moved nothing. Now it is the nearest part that sounds under the voice: song 70 takes "chords"; the other six are unchanged.
+- **P02_plain** now refuses a bVI that is already in the key, rather than writing a copy identical to the song.
+
+Ask: research vectors: PR02's probe needs a chromatic stretch our songs don't have. Do you want one built (two out-of-key chords before the bVI, a second change), or the pair read on CoCoPops songs that have one?

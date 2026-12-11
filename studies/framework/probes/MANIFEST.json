@@ -1,0 +1,1521 @@
+[
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_band_s1.json.gz",
+  "notes": [
+   "part 'piano': 31 events moved by octaves toward the sung pitch in 5 section(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_band_s2.json.gz",
+  "notes": [
+   "part 'piano': 64 events moved by octaves toward the sung pitch in 11 section(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'piano' an octave down"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 120 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 252 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'piano'"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P02_plain_s1.json.gz",
+  "notes": [
+   "bar 62: Gmaj7 replaced by Bb (bVI), 9 accompaniment notes moved"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 8 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P04_ctrl_s1.json.gz",
+  "notes": [
+   "1 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 43 to 84 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 84 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 36 bar(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 72 bar(s)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "qbpm raised 10%"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_band_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 291 events moved by octaves toward the sung pitch in 6 section(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_band_s2.json.gz",
+  "notes": [
+   "part 'acoustic': 485 events moved by octaves toward the sung pitch in 12 section(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'acoustic' an octave down"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 330 notes, dotted-eighth pulses offset a sixteenth, in 6 section(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 630 notes, dotted-eighth pulses offset a sixteenth, in 12 section(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'acoustic'"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P02_plain_s1.json.gz",
+  "notes": [
+   "bar 5: G replaced by Eb (bVI), 10 accompaniment notes moved"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 9 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P04_deceptive_s1.json.gz",
+  "notes": [
+   "bar 4: G to Em"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P04_deceptive_s2.json.gz",
+  "notes": [
+   "bar 4: G to Em"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P04_ctrl_s1.json.gz",
+  "notes": [
+   "203 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 64 to 126 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 126 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 54 bar(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 88 bar(s)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "qbpm raised 10%"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_band_s1.json.gz",
+  "notes": [
+   "part 'acoustic': 227 events moved by octaves toward the sung pitch in 5 section(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_band_s2.json.gz",
+  "notes": [
+   "part 'acoustic': 375 events moved by octaves toward the sung pitch in 10 section(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'acoustic' an octave down"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 260 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 510 notes, dotted-eighth pulses offset a sixteenth, in 10 section(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'acoustic'"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P02_plain_s1.json.gz",
+  "notes": [
+   "bar 5: A replaced by F (bVI), 11 accompaniment notes moved"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 7 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P04_deceptive_s1.json.gz",
+  "notes": [
+   "bar 4: A to Gbm"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P04_deceptive_s2.json.gz",
+  "notes": [
+   "bar 4: A to Gbm"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P04_ctrl_s1.json.gz",
+  "notes": [
+   "210 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 52 to 102 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 102 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 41 bar(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 70 bar(s)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "qbpm raised 10%"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_band_s1.json.gz",
+  "notes": [
+   "part 'chords': 267 events moved by octaves toward the sung pitch in 6 section(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_band_s2.json.gz",
+  "notes": [
+   "part 'chords': 412 events moved by octaves toward the sung pitch in 13 section(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'chords' an octave down"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 306 notes, dotted-eighth pulses offset a sixteenth, in 6 section(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 504 notes, dotted-eighth pulses offset a sixteenth, in 13 section(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'chords'"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P02_plain_s1.json.gz",
+  "notes": [
+   "bar 16: G replaced by Ab (bVI), 9 accompaniment notes moved"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 9 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "0 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 85 to 168 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 168 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 68 bar(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 116 bar(s)"
+  ]
+ },
+ {
+  "song": "song70",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "bpm raised 10%"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_band_s1.json.gz",
+  "notes": [
+   "part 'chords': 67 events moved by octaves toward the sung pitch in 4 section(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_band_s2.json.gz",
+  "notes": [
+   "part 'chords': 133 events moved by octaves toward the sung pitch in 8 section(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'chords' an octave down"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 168 notes, dotted-eighth pulses offset a sixteenth, in 4 section(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 330 notes, dotted-eighth pulses offset a sixteenth, in 8 section(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'chords'"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no plain V to I cadence"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 6 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section ends V to I"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "0 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 56 to 110 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 110 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 42 bar(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 90 bar(s)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "bpm raised 10%"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_band_s1.json.gz",
+  "notes": [
+   "part 'strings': 17 events moved by octaves toward the sung pitch in 5 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_band_s2.json.gz",
+  "notes": [
+   "part 'strings': 32 events moved by octaves toward the sung pitch in 11 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'strings' an octave down"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 126 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 246 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'strings'"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "bVI (Bb) is inside the key here (a minor key): no out-of-key chord by this rule"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 8 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P04_deceptive_s1.json.gz",
+  "notes": [
+   "bar 78: D to Bm"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P04_deceptive_s2.json.gz",
+  "notes": [
+   "bar 78: D to Bm"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P04_ctrl_s1.json.gz",
+  "notes": [
+   "14 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 42 to 82 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 82 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 33 bar(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 58 bar(s)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "every tempo mark raised 10%"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_s1.json.gz",
+  "notes": [
+   "part 'strings': 18 events moved by octaves toward the sung pitch in 5 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_band",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_s2.json.gz",
+  "notes": [
+   "part 'strings': 39 events moved by octaves toward the sung pitch in 11 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_band_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_band_ctrl_s1.json.gz",
+  "notes": [
+   "part 'strings' an octave down"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_fourth_s1.json.gz",
+  "notes": [
+   "a new part of 126 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_fourth",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_fourth_s2.json.gz",
+  "notes": [
+   "a new part of 246 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR01",
+  "probe": "P01_fourth_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P01_fourth_ctrl_s1.json.gz",
+  "notes": [
+   "an octave doubling of 'strings'"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR02",
+  "probe": "P02_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "bVI (Bb) is inside the key here (a minor key): no out-of-key chord by this rule"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR02",
+  "probe": "P02_chromatic",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two bars in a row outside the key: no chromatic stretch"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR02 PR05",
+  "probe": "P02_ctrl_transpose",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P02_ctrl_transpose_s1.json.gz",
+  "notes": [
+   "the whole song up 2 semitones (voice, harmony voices, parts, bass, chords, key)",
+   "records whose key comes from outside (the Gardener) carry probe_transposed_by: 2; read them in E minor turning to E major"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR03",
+  "probe": "P03_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P03_ctrl_s1.json.gz",
+  "notes": [
+   "the first line of 8 section(s) up a whole tone"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P04_deceptive_s1.json.gz",
+  "notes": [
+   "bar 78: D to Bm"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR04",
+  "probe": "P04_deceptive",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P04_deceptive_s2.json.gz",
+  "notes": [
+   "bar 78: D to Bm"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR04",
+  "probe": "P04_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P04_ctrl_s1.json.gz",
+  "notes": [
+   "14 events of three or more notes revoiced inside the octave above their lowest note"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P05_repeat_s1.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 42 to 82 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR05",
+  "probe": "P05_repeat",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P05_repeat_s2.json.gz",
+  "notes": [
+   "bars 1 to 16 repeated over bars 17 to 82 (voice, harmony voices cut there, parts, bass, chords)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P05_shuffle_s1.json.gz",
+  "notes": [
+   "pitches shuffled within 33 bar(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR05",
+  "probe": "P05_shuffle",
+  "strength": 2,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P05_shuffle_s2.json.gz",
+  "notes": [
+   "pitches shuffled within 58 bar(s)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "PR05",
+  "probe": "P05_tempo_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P05_tempo_ctrl_s1.json.gz",
+  "notes": [
+   "every tempo mark raised 10%"
+  ]
+ }
+]
