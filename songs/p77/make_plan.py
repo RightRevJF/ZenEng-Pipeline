@@ -8,7 +8,7 @@ G_PICK = "picked quarter notes through each chord (root, fifth, octave, tenth), 
 G_STRUM = "strummed, a little more each chorus"; G_FULL = "strummed on every eighth: the fullest the guitar gets"
 PAD = "a faint synth pad holding the chord, under everything"
 B_HELD = "held roots, a whole note or half note at a time"; B_LOW = "held roots, down in the low octave"
-P_ANS = "sparse answers, only in the gaps the voice leaves"; P_CH = "soft chords on the beats"
+P_ANS = "soft chords on beats 1 and 3, under the voice's held line ends"; P_CH = "soft chords on the beats"
 S_PAD = "soft sustained chords, choruses only"; S_LAST = "sustained, the last thing heard"
 D_IN = "brushes or soft sticks: kick, snare, eighth-note hats"; D_LIGHT = "back in, lighter: snare softer"; D_FULL = "the fullest groove of the song"
 P = {
