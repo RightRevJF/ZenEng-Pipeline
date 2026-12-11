@@ -27,3 +27,10 @@ Each reading's rule file counts its alpha-tests (B2 and B3; B1 and B4 are count 
 ## Inputs (read-only)
 
 `/home/claude/lv8` = `origin/luthier-v8-stage1` at **b8ccd9aa** (P1's records and places, T1's copies, the rated records, `oh_measures.Rec`, `lib/carol/measures.py`, `lib/pop/pop_ppm.pkl`). `/home/claude/corp/CoCoPops` (shallow clone of Computational-Cognitive-Musicology-Lab/CoCoPops, 10 Dec 2026). Nothing from either is copied into the repository.
+
+## Amendment, 11 Dec 2026 (before PR01 or PR03 is read; nothing here changes a verdict rule already applied)
+
+- **B2 with probes.** Test songs' probes by principle with controls are posted (`studies/framework/probes/`, rule 0355ee53, 108 copies). From PR01 on, B2 is read on each reading's own breaks and its declared control, as this file always said it would be. **The control rule made exact:** a control pair "differs" when the reading's song cost moves by more than the tolerance its rule file states (from the principle's page); a reading whose breaks pass but which differs on more than a quarter of its control pairs is **out** on B2 (it reacts to what its own law says does not matter).
+- **Several channels.** A reading may declare more than one channel; its rule file names the one of record for B1 and B4, and each B2 or B3 test it counts in K.
+- **The general harness** is `bench2.py`: the same four checks, the same guard and the same count rules as `bench.py`, for any reading module that declares its channels; `bench.py` stays as it ran for the ledger.
+- **The pin moves to b89fa0af** (`origin/luthier-v8-stage1`, 10 Dec 22:01, the first commit holding the probes beside P1 and T1). PLACES.json is the same 11 pairs as at b8ccd9aa; the bench reads their lines' bars as before.
