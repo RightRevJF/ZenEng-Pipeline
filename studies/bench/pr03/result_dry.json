@@ -1,0 +1,216 @@
+{
+ "reading": "pr03",
+ "dry": true,
+ "pin": "b89fa0af",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "FIT",
+  "FORBIDS"
+ ],
+ "of_record": "FIT",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "2": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "3": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "8": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "16": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "18": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "19": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "20": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  },
+  "21": {
+   "set_aside": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "kept": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  }
+ },
+ "extra": {
+  "final_length_median_by_song": {
+   "song52": 1.0,
+   "song54": 1.3333333333333333,
+   "song55": 1.1666666666666665,
+   "song70": 2.0,
+   "song76": 0.5,
+   "gardener_V3": 1.0,
+   "gardener_original": 1.0
+  }
+ },
+ "B2": {
+  "FIT": {
+   "pairs": 14,
+   "readable": 14,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70",
+    "song76"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "song54": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "song55": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "song70": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "song76": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "gardener_V3": {
+    "FIT": true,
+    "FORBIDS": true
+   },
+   "gardener_original": {
+    "FIT": true,
+    "FORBIDS": true
+   }
+  }
+ },
+ "B3": {
+  "mean": {
+   "beta": 0.0064479629993907765,
+   "se": 0.009869125784713164,
+   "t": 0.65334692657159,
+   "df": 89,
+   "G": 90,
+   "n": 2572,
+   "rows": 2572,
+   "songs": 90,
+   "power": 0.31,
+   "p_one_sided": 0.25760850747584585
+  },
+  "raters": [
+   -0.0032,
+   0.0099,
+   -0.0091,
+   0.0158
+  ],
+  "raters_same_sign": 2,
+  "verdict": "dry (noise ratings)",
+  "songs_read": 100,
+  "bars_valued": 2850
+ }
+}
