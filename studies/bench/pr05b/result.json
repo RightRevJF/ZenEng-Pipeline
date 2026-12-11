@@ -1,0 +1,386 @@
+{
+ "reading": "pr05b",
+ "dry": false,
+ "pin": "b89fa0af",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "LP",
+  "LATE"
+ ],
+ "of_record": "LP",
+ "B1": {
+  "LP": {
+   "pairs": {
+    "1": {
+     "set_aside": -0.5143292038886695,
+     "kept": -0.17728230104481563,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "2": {
+     "set_aside": -0.294499097462265,
+     "kept": -0.17728230104481563,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "3": {
+     "set_aside": -0.18436463213545315,
+     "kept": -0.49142002721721956,
+     "right": true,
+     "tie": false,
+     "readable": true
+    },
+    "8": {
+     "set_aside": -0.3616093254867419,
+     "kept": -0.1484231378934549,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "16": {
+     "set_aside": -0.859619731621966,
+     "kept": -0.6725566774942855,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "17": {
+     "set_aside": -0.8446833907555106,
+     "kept": -0.2898563829604264,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "18": {
+     "set_aside": -0.31470366500290164,
+     "kept": -0.8129326784696,
+     "right": true,
+     "tie": false,
+     "readable": true
+    },
+    "18b": {
+     "set_aside": -1.0876573642899152,
+     "kept": -0.752409628066108,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "19": {
+     "set_aside": -0.35572116917008384,
+     "kept": -0.31094583574500256,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "20": {
+     "set_aside": -0.9985119989539221,
+     "kept": -0.38127307394923604,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "21": {
+     "set_aside": -0.8354387387307217,
+     "kept": -0.38127307394923604,
+     "right": false,
+     "tie": false,
+     "readable": true
+    }
+   },
+   "all": "2 of 11",
+   "writer6": "0 of 6",
+   "session3": "2 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 0,
+   "readable": 11,
+   "right_of_readable": "2 of 11"
+  },
+  "LATE": {
+   "pairs": {
+    "1": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "2": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "3": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "8": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "16": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "17": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18b": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "19": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "20": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "21": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    }
+   },
+   "all": "0 of 11",
+   "writer6": "0 of 6",
+   "session3": "0 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 0,
+   "readable": 0,
+   "right_of_readable": "0 of 0"
+  },
+  "any channel (reported)": {
+   "all": "2 of 11",
+   "writer6": "0 of 6",
+   "right": [
+    "3",
+    "18"
+   ]
+  }
+ },
+ "extra": {},
+ "B2": {
+  "LATE": {
+   "N_songs": 7,
+   "tells": 3,
+   "k_crit": 7,
+   "power": 0.21,
+   "p_songs": 0.7734375,
+   "pairs": 14,
+   "right": 7,
+   "wrong": 7,
+   "ties": 0,
+   "share": 0.5,
+   "breaks_verdict": "out",
+   "control": {
+    "n": 7,
+    "moved": 0,
+    "tol": 0.01,
+    "moves": {
+     "song52": 0.0024,
+     "song54": 0.0005,
+     "song55": -0.001,
+     "song70": -0.0005,
+     "song76": 0.0001,
+     "gardener_V3": 0.0,
+     "gardener_original": 0.0024
+    }
+   },
+   "verdict": "out",
+   "by_kind": {
+    "P05_repeat s1": {
+     "right": 3,
+     "n": 7,
+     "ties": 0
+    },
+    "P05_repeat s2": {
+     "right": 4,
+     "n": 7,
+     "ties": 0
+    }
+   },
+   "by_song": {
+    "song52": "0 of 2",
+    "song54": "2 of 2",
+    "song55": "2 of 2",
+    "song70": "2 of 2",
+    "song76": "1 of 2",
+    "gardener_V3": "0 of 2",
+    "gardener_original": "0 of 2"
+   },
+   "deltas": {
+    "song52 P05_repeat s1": -0.2041,
+    "song52 P05_repeat s2": -0.0865,
+    "song54 P05_repeat s1": 0.9508,
+    "song54 P05_repeat s2": 1.294,
+    "song55 P05_repeat s1": 1.0377,
+    "song55 P05_repeat s2": 1.1471,
+    "song70 P05_repeat s1": 0.3898,
+    "song70 P05_repeat s2": 0.4177,
+    "song76 P05_repeat s1": -0.0619,
+    "song76 P05_repeat s2": 0.012,
+    "gardener_V3 P05_repeat s1": -0.3524,
+    "gardener_V3 P05_repeat s2": -0.1982,
+    "gardener_original P05_repeat s1": -0.1871,
+    "gardener_original P05_repeat s2": -0.1189
+   }
+  },
+  "LP": {
+   "N_songs": 7,
+   "tells": 3,
+   "k_crit": 7,
+   "power": 0.21,
+   "p_songs": 0.7734375,
+   "pairs": 14,
+   "right": 6,
+   "wrong": 8,
+   "ties": 0,
+   "share": 0.429,
+   "breaks_verdict": "out",
+   "control": {
+    "n": 7,
+    "moved": 0,
+    "tol": 0.01,
+    "moves": {
+     "song52": 0.0009,
+     "song54": -0.0012,
+     "song55": -0.0011,
+     "song70": -0.0007,
+     "song76": 0.0001,
+     "gardener_V3": -0.0002,
+     "gardener_original": 0.0013
+    }
+   },
+   "verdict": "out",
+   "by_kind": {
+    "P05_shuffle s1": {
+     "right": 3,
+     "n": 7,
+     "ties": 0
+    },
+    "P05_shuffle s2": {
+     "right": 3,
+     "n": 7,
+     "ties": 0
+    }
+   },
+   "by_song": {
+    "song52": "2 of 2",
+    "song54": "2 of 2",
+    "song55": "2 of 2",
+    "song70": "0 of 2",
+    "song76": "0 of 2",
+    "gardener_V3": "0 of 2",
+    "gardener_original": "0 of 2"
+   },
+   "deltas": {
+    "song52 P05_shuffle s1": 0.1546,
+    "song52 P05_shuffle s2": 0.171,
+    "song54 P05_shuffle s1": 0.5953,
+    "song54 P05_shuffle s2": 0.9654,
+    "song55 P05_shuffle s1": 0.1739,
+    "song55 P05_shuffle s2": 0.0722,
+    "song70 P05_shuffle s1": -0.4888,
+    "song70 P05_shuffle s2": -0.8931,
+    "song76 P05_shuffle s1": -0.1038,
+    "song76 P05_shuffle s2": -0.6161,
+    "gardener_V3 P05_shuffle s1": -0.0359,
+    "gardener_V3 P05_shuffle s2": -0.0016,
+    "gardener_original P05_shuffle s1": -0.1239,
+    "gardener_original P05_shuffle s2": -0.3523
+   }
+  }
+ },
+ "B4": {
+  "LP": {
+   "costs": {
+    "song52": -0.1835,
+    "song54": -1.2526,
+    "song55": -1.0642,
+    "song70": -0.3433,
+    "song76": -0.2622,
+    "gardener_V3": -0.0972,
+    "gardener_original": -0.1775
+   },
+   "verdict": "fails",
+   "relations": "10 of 12",
+   "held": [
+    "song52<gardener_V3",
+    "song54<song70",
+    "song54<song76",
+    "song54<gardener_V3",
+    "song55<song70",
+    "song55<song76",
+    "song55<gardener_V3",
+    "song70<gardener_V3",
+    "song76<gardener_V3",
+    "gardener_original<gardener_V3"
+   ]
+  },
+  "LATE": {
+   "costs": {
+    "song52": -0.1087,
+    "song54": -1.4644,
+    "song55": -1.4344,
+    "song70": -0.4786,
+    "song76": -0.2543,
+    "gardener_V3": -0.0,
+    "gardener_original": -0.0891
+   },
+   "verdict": "fails",
+   "relations": "10 of 12",
+   "held": [
+    "song52<gardener_V3",
+    "song54<song70",
+    "song54<song76",
+    "song54<gardener_V3",
+    "song55<song70",
+    "song55<song76",
+    "song55<gardener_V3",
+    "song70<gardener_V3",
+    "song76<gardener_V3",
+    "gardener_original<gardener_V3"
+   ]
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}
