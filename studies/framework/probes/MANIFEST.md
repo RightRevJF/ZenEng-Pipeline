@@ -2,15 +2,15 @@
 
 Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `probes.py`; gzipped JSON, `json.load(gzip.open(f))`; seeds md5(song|probe|strength), so a rerun writes the same bytes. ✓ made · ✗ not made (see notes). PR03's damage is T1's k5 copies in `../degraded/<song>/`.
 
-| song | P01_band s1 | P01_band s2 | P01_band_ctrl s1 | P01_fourth s1 | P01_fourth s2 | P01_fourth_ctrl s1 | P02_plain s1 | P02_chromatic s1 | P02_ctrl_transpose s1 | P03_ctrl s1 | P04_deceptive s1 | P04_deceptive s2 | P04_ctrl s1 | P05_repeat s1 | P05_repeat s2 | P05_shuffle s1 | P05_shuffle s2 | P05_tempo_ctrl s1 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| song52 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| song54 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| song55 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| song70 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| song76 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gardener_V3 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gardener_original | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song | P01_band s1 | P01_band s2 | P01_band_ctrl s1 | P01_band_ctrl2 s1 | P01_fourth s1 | P01_fourth s2 | P01_fourth_ctrl s1 | P02_plain s1 | P02_chromatic s1 | P02_ctrl_transpose s1 | P03_ctrl s1 | P04_deceptive s1 | P04_deceptive s2 | P04_ctrl s1 | P05_repeat s1 | P05_repeat s2 | P05_shuffle s1 | P05_shuffle s2 | P05_tempo_ctrl s1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| song52 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song54 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song55 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song70 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song76 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| gardener_V3 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| gardener_original | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Every copy
 
@@ -19,6 +19,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song52 | PR01 | P01_band | 1 | yes | part 'piano': 31 events moved by octaves toward the sung pitch in 5 section(s) |
 | song52 | PR01 | P01_band | 2 | yes | part 'piano': 64 events moved by octaves toward the sung pitch in 11 section(s) |
 | song52 | PR01 | P01_band_ctrl | 1 | yes | part 'piano' an octave down |
+| song52 | PR01 | P01_band_ctrl2 | 1 | yes | part 'piano': 244 piece(s) mirrored around the sung pitch; 188 cut(s) where the sung pitch changes; 0 left (out of range) |
 | song52 | PR01 | P01_fourth | 1 | yes | a new part of 120 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s) |
 | song52 | PR01 | P01_fourth | 2 | yes | a new part of 252 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s) |
 | song52 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'piano' |
@@ -37,6 +38,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song54 | PR01 | P01_band | 1 | yes | part 'acoustic': 291 events moved by octaves toward the sung pitch in 6 section(s) |
 | song54 | PR01 | P01_band | 2 | yes | part 'acoustic': 485 events moved by octaves toward the sung pitch in 12 section(s) |
 | song54 | PR01 | P01_band_ctrl | 1 | yes | part 'acoustic' an octave down |
+| song54 | PR01 | P01_band_ctrl2 | 1 | yes | part 'acoustic': 595 piece(s) mirrored around the sung pitch; 121 cut(s) where the sung pitch changes; 0 left (out of range) |
 | song54 | PR01 | P01_fourth | 1 | yes | a new part of 330 notes, dotted-eighth pulses offset a sixteenth, in 6 section(s) |
 | song54 | PR01 | P01_fourth | 2 | yes | a new part of 630 notes, dotted-eighth pulses offset a sixteenth, in 12 section(s) |
 | song54 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'acoustic' |
@@ -55,6 +57,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song55 | PR01 | P01_band | 1 | yes | part 'acoustic': 227 events moved by octaves toward the sung pitch in 5 section(s) |
 | song55 | PR01 | P01_band | 2 | yes | part 'acoustic': 375 events moved by octaves toward the sung pitch in 10 section(s) |
 | song55 | PR01 | P01_band_ctrl | 1 | yes | part 'acoustic' an octave down |
+| song55 | PR01 | P01_band_ctrl2 | 1 | yes | part 'acoustic': 487 piece(s) mirrored around the sung pitch; 114 cut(s) where the sung pitch changes; 0 left (out of range) |
 | song55 | PR01 | P01_fourth | 1 | yes | a new part of 260 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s) |
 | song55 | PR01 | P01_fourth | 2 | yes | a new part of 510 notes, dotted-eighth pulses offset a sixteenth, in 10 section(s) |
 | song55 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'acoustic' |
@@ -73,6 +76,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song70 | PR01 | P01_band | 1 | yes | part 'chords': 267 events moved by octaves toward the sung pitch in 6 section(s) |
 | song70 | PR01 | P01_band | 2 | yes | part 'chords': 412 events moved by octaves toward the sung pitch in 13 section(s) |
 | song70 | PR01 | P01_band_ctrl | 1 | yes | part 'chords' an octave down |
+| song70 | PR01 | P01_band_ctrl2 | 1 | yes | part 'chords': 459 piece(s) mirrored around the sung pitch; 73 cut(s) where the sung pitch changes; 0 left (out of range) |
 | song70 | PR01 | P01_fourth | 1 | yes | a new part of 306 notes, dotted-eighth pulses offset a sixteenth, in 6 section(s) |
 | song70 | PR01 | P01_fourth | 2 | yes | a new part of 504 notes, dotted-eighth pulses offset a sixteenth, in 13 section(s) |
 | song70 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'chords' |
@@ -91,6 +95,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song76 | PR01 | P01_band | 1 | yes | part 'chords': 67 events moved by octaves toward the sung pitch in 4 section(s) |
 | song76 | PR01 | P01_band | 2 | yes | part 'chords': 133 events moved by octaves toward the sung pitch in 8 section(s) |
 | song76 | PR01 | P01_band_ctrl | 1 | yes | part 'chords' an octave down |
+| song76 | PR01 | P01_band_ctrl2 | 1 | yes | part 'chords': 355 piece(s) mirrored around the sung pitch; 210 cut(s) where the sung pitch changes; 0 left (out of range) |
 | song76 | PR01 | P01_fourth | 1 | yes | a new part of 168 notes, dotted-eighth pulses offset a sixteenth, in 4 section(s) |
 | song76 | PR01 | P01_fourth | 2 | yes | a new part of 330 notes, dotted-eighth pulses offset a sixteenth, in 8 section(s) |
 | song76 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'chords' |
@@ -109,6 +114,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | gardener_V3 | PR01 | P01_band | 1 | yes | part 'strings': 17 events moved by octaves toward the sung pitch in 5 section(s) |
 | gardener_V3 | PR01 | P01_band | 2 | yes | part 'strings': 32 events moved by octaves toward the sung pitch in 11 section(s) |
 | gardener_V3 | PR01 | P01_band_ctrl | 1 | yes | part 'strings' an octave down |
+| gardener_V3 | PR01 | P01_band_ctrl2 | 1 | yes | part 'strings': 151 piece(s) mirrored around the sung pitch; 129 cut(s) where the sung pitch changes; 0 left (out of range) |
 | gardener_V3 | PR01 | P01_fourth | 1 | yes | a new part of 126 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s) |
 | gardener_V3 | PR01 | P01_fourth | 2 | yes | a new part of 246 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s) |
 | gardener_V3 | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'strings' |
@@ -127,6 +133,7 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | gardener_original | PR01 | P01_band | 1 | yes | part 'strings': 18 events moved by octaves toward the sung pitch in 5 section(s) |
 | gardener_original | PR01 | P01_band | 2 | yes | part 'strings': 39 events moved by octaves toward the sung pitch in 11 section(s) |
 | gardener_original | PR01 | P01_band_ctrl | 1 | yes | part 'strings' an octave down |
+| gardener_original | PR01 | P01_band_ctrl2 | 1 | yes | part 'strings': 145 piece(s) mirrored around the sung pitch; 137 cut(s) where the sung pitch changes; 0 left (out of range) |
 | gardener_original | PR01 | P01_fourth | 1 | yes | a new part of 126 notes, dotted-eighth pulses offset a sixteenth, in 5 section(s) |
 | gardener_original | PR01 | P01_fourth | 2 | yes | a new part of 246 notes, dotted-eighth pulses offset a sixteenth, in 11 section(s) |
 | gardener_original | PR01 | P01_fourth_ctrl | 1 | yes | an octave doubling of 'strings' |
