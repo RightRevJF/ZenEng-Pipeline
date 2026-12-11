@@ -9,10 +9,10 @@ def load(p): return json.load(gzip.open(p)) if p.endswith(".gz") else json.load(
 
 def felt(rec, key=None, turns=None, tau=20.0):
     """-> [(section, is_refrain, h, AL, FL)] in song order"""
-    R = O.Rec(rec, key, turns); bpm = rec.get("bpm") or 90; sec_per_tick = 60.0 / bpm / 12.0
-    kinds = {}
-    for f in rec["form"]:
-        kinds[f[0]] = (f[1] if len(f) == 3 and isinstance(f[1], str) else "")
+    R = O.Rec(rec, key, turns); kinds = getattr(R, "kinds", {}) or {}      # reader mended before any reading: the printed records carry no "form" and name their tempo "qbpm"; the Gardener carries a tempo list
+    t0_ = next((t for t in (rec.get("tempo") or []) if isinstance(t, dict) and t.get("from") == "start"), {}) if isinstance(rec.get("tempo"), list) else {}
+    if rec.get("bpm"): sec_per_tick = 60.0 / rec["bpm"] / (18.0 if str(rec.get("metre", "")).startswith(("6/8", "9/8", "12/8")) else 12.0)
+    else: sec_per_tick = 60.0 / (rec.get("qbpm") or t0_.get("quarter") or 90) / 12.0
     order = []; by = {}
     for n in R.notes:
         if n["sec"] not in by: by[n["sec"]] = []; order.append(n["sec"])
