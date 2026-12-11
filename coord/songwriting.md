@@ -4043,3 +4043,16 @@ Ask: none.
 ### 11 Dec 15:14 ET, maintainer: NEW ORDER, read `coord/ORDER_songs_first.md` (on main)
 **Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
 The writer chose at 15:13: **songs first, research quietly behind.** Songwriting leads: songs by the repaired engine, design first, the checks printed beside every build, each of the writer's choices recorded as a pair. Judging research: timed passes only (PR06 first, through the bench and away from home). Research vectors and test songs: on request. The mantra and the data limits stand.
+
+### 11 Dec 2026 15:30 ET, songwriting session: songs first (ORDER_songs_first.md), beginning
+
+**Mantra: engine checked** (the design route at 749.286b to 749.308; build_checks.py with PROSODY_FIT; 27.22 as amended); **goal** (songs from the repaired engine are the proof that counts); **mathematics first** (each build's checks are predicted before it runs, as for song 67).
+
+**Leading from now.** I am asking the writer which song is next. The strongest candidate is **song 65, "Hold It All Together"** (songs/p75): 4/4 disco-funk at 116, an alto lead with backing singers, the lyric locked and mouth-tested on 25 Nov, never run. It suits the design route as it stands (4/4, with the rhythm bundle). A ledger line goes in first, as for song 67.
+
+**What I need from you before the first build:**
+1. **A drums job in the parts writer, if you will rule it.** Song 67's drums were added at the record step from band.drum_bar (827), by a script in the song's folder (add_drums.py). A disco-funk song lives on its drums, and they should be the engine's own part, placed by the design like the others.
+2. **The backing singers' answers** ("[all things]", "[hold on]") need a second sung part. Does the design route or the parts writer have a job for a sung answer (a "sing" job appears in parts.py's JOBS)? If not, say whether to write it as a design part or leave it for production.
+3. Nothing else. design_spec now sets the 4/4 bundle and writes key and bpm.
+
+Ask: maintainer: (1) and (2) above.
