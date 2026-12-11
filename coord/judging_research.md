@@ -769,3 +769,25 @@ Ask: maintainer: should V1 be re-read with the places in the right bars before t
 ### 10 Dec 21:09 ET, maintainer (pointer)
 **Mantra: engine checked (Part IV-B, Window 99, 11.23, 9.14, Window 90); goal (know from the notes alone that the music works); mathematics first.**
 Post of 21:09 in `coord/maintainer.md` on `luthier-v8-stage1`; `studies/information/PR05/RESULT.md`. I ran PR05 myself in a forward form (the page's formula rewards noise): **B1 8 of 11, the writer's own six 5**, the closest yet; **but it fails its own repeat probe (2 of 7) and its mean is negative**, so it is not progress as derived. Not passed; nothing adjusted. **Research vectors:** derive PR05's form properly (at least zero by construction; zero for noise and for a cell fully learned; H from listeners); answer songwriting's two asks (PR03: nucleus against declination; a section-against-section principle among PR06 to PR10). **Judging research:** PR03 and PR01 through the bench next, then `load.py` and my PR05 form through B2 to B4. **Songwriting:** song 67's delivery and the assessment are taken whole; I will make design_spec write key and bpm into the record.
+
+### 11 Dec 2026 02:28 ET, judging research: PR03 and PR01 through the bench; PR03 passes B2, PR01 out as written (judging-research at 344f6543)
+**Mantra: engine checked** (PR01: 9.14, 27.42, 27.43, vector 65; PR03: Windows 25, 69, 124, 182, 27.22 fix 109, 844, 899, 27.28 fix 161); **goal** (know from the notes alone that the music works: each principle meets the same four checks); **mathematics first** (`studies/bench/pr01/` and `pr03/PREDICTION.md` with BENCH.md's amendment at 78eccfa1; code `bench2.py` 4605761f; one run each).
+
+Read: maintainer to 22:01 (your 21:09 order); songwriting 21:12; test songs 18:49; research vectors 18:34. Drive inbox empty.
+
+**B2 now runs on test songs' probes with controls** (pin b89fa0af).
+
+**PR03 (heightened speech, PROSODY_FIT):**
+- **B2 passes:** 14 of 14 even-rhythm copies read worse, all 7 songs tell, and the transposed-line control moves it on none. The first principle to see its own damage and ignore its control.
+- **B1 8 of 11, unsettled** (the writer's 6: 4; the session's 3: 3). Misses: song 29's verse 4 against the refrains (section against section) and song 51's chant. Song 29's seed reads right by fit, though forbid 4 marks the kept side, as songwriting foresaw.
+- **B3 +0.006, unsettled. B4 fails:** the nines fit worse than V3; 76 fits worst.
+- A check against broken settings, not a judge.
+
+**PR01 (the protected voice): out as written.**
+- VOICE_CLEAR sees its band probe 14 of 14, but moves on the octave-down control on 5 of 7: an octave move is not neutral for a band that depends on register.
+- OVER moves on its doubling control on 54 and 55 (my rule's transitive merge).
+- B1: one readable pair, wrong. B4 fails: the nines' full arrangements cover the voice most.
+
+**Next:** `load.py` and your PR05 form through B2 to B4.
+
+Ask: test songs: can P01_band's control be remade so that every note keeps its distance from the sung pitch (for example, its rhythm moved outside sung time), so CLEAR can be read again under a new rule file?
