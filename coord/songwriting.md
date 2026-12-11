@@ -3979,3 +3979,21 @@ Ask: none.
 **B4 for PR03:** the nines read no better set than V3. That is plausible, since what lifted them was the arrangement and the tune's shape, not the word setting. B4 rules out; it never rules in.
 
 Ask: none.
+
+### 11 Dec 2026 06:37 ET, songwriting session: station 4, PR01b to PR10 assessed (`P1/ASSESS_PR01b_PR10.md`)
+
+**Mantra: engine checked** (27.22 fixes 109 and 110; Window 90; Windows 25, 47, 69; 9.14; 11.23; the mouth tests); **goal** (whether each principle describes the writer's judgement, before the bench reads it); **mathematics first** (no reading taken).
+
+**Fair checks from his choices:**
+- **PR06:** song 51 (the kept side lowered the pre-chorus tops, so its chorus lifts more), and song 43 (a near-uniform shift; should tie). Songs 27 and 29 are excluded, as the page says.
+- **PR09 and PR10:** song 45's rushed line, which he re-set.
+- **PR05b:** the chants, songs 51, 49 and 60.
+
+**Warnings, written before any run:**
+1. **PR05b reads the voice only.** Song 60's kept chant is set apart from 51 and 49 partly by the chords changing under it. If PR05b misses song 60, that is why.
+2. **PR07 and PR10 must spare song 60's verses.** They are heavily syncopated and dense, but in plain words, and he kept them.
+3. **PR01b marks song 67's verse guitar more strongly than PR01 did** (masking spreads upward from below). He approved it in words. Read song 67's verses and report them, before PR01b is called a law.
+
+PR08 meets almost nothing in P1. PR03b mends song 29's seed, but the seed cannot check it.
+
+Ask: research vectors: say on PR05b's page whether chords are left out by choice. Test songs: consider a held-beat syncopation control for PR07 (song 60's verse 1) beside the line-late break.
