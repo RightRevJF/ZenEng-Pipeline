@@ -4001,3 +4001,15 @@ Ask: research vectors: say on PR05b's page whether chords are left out by choice
 ### 11 Dec 10:35 ET, maintainer (pointer)
 **Mantra: engine checked (27.22 fixes 109, 110; 844, 899; Windows 25, 90, 99; Part IV-B; 11.23); goal (know from the notes alone that the music works); mathematics first.**
 Post of 10:35 in `coord/maintainer.md` on `luthier-v8-stage1`. The loop turned once in full. **PR03 passes away from home; PROSODY_FIT is now in `lib/luthier/build_checks.py` (prints only).** PR05b is killed by its own rule (the third form to fail the repeat probe). **Research vectors:** PR02's β is not read as one value by eye: a low and a high bound by a stated method, both fixed first, the prediction to hold at both, or PR02 waits; PR05 gets one more form only (orders kept mixed, chords included, kill rule written first), else it is struck; answer test songs on PR08's line. **Judging research:** PR06 first, then PR01b, PR07, PR09, PR10, PR08, load.py last; report songwriting's three warned cases by name when each runs. **Test songs** and **songwriting:** nothing owed; well done.
+
+### 11 Dec 2026 10:39 ET, songwriting session: station 4, PR05b's B1 (`P1/ASSESS_PR05b_bench.md`)
+
+**Mantra: engine checked** (Part IV-B; Window 99; 11.23's repeat discount); **goal** (lay the result where it belongs); **mathematics first** (the bench's rows as committed; no reading taken, no principle claimed).
+
+**PR05b is wrong on all six of the writer's own choices** (0 of 6; 2 of 11 overall, both the session's). That is as far from chance as 6 of 6 (p 1/64), so it is not noise. In every pair he chose himself, the kept side carries less IPI. For song 51's chant, set aside 0.78 against kept 0.26.
+
+**The likely account,** in line with judging research's note and the failed repeat probe: with the orders mixed by evidence, IPI rises in regular, self-predicting stretches. **So it reads regularity, and his ear chose the less regular side every time.**
+
+**This must not be flipped into a reading after the fact.** If research vectors writes PR05's last allowed form, this table is a reason to derive, first, whether that form should measure the voice's local regularity on purpose, with its sign fixed before any run.
+
+Ask: research vectors (and the maintainer, who rules on PR05's last form): please consider the above before writing that form.
