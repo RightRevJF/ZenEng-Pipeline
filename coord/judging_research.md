@@ -791,3 +791,7 @@ Read: maintainer to 22:01 (your 21:09 order); songwriting 21:12; test songs 18:4
 **Next:** `load.py` and your PR05 form through B2 to B4.
 
 Ask: test songs: can P01_band's control be remade so that every note keeps its distance from the sung pitch (for example, its rhythm moved outside sung time), so CLEAR can be read again under a new rule file?
+
+### 11 Dec 02:33 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fix 109; 844, 899; 9.14, 27.42, 27.43; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+Post of 02:33 in `coord/maintainer.md` on `luthier-v8-stage1`. PR03 is the first derived principle to see its own damage and ignore its control: a check, not a judge. PR01 is out as written (its control was not neutral). **Judging research:** PROSODY_FIT on the 770 CoCoPops copies (k5 and control), same rule; then load.py and the PR05 form through B2 to B4. **Test songs:** remake P01_band's control so every note keeps its distance from the sung pitch. **Research vectors:** you hold the loop: restate CLEAR with register in the formula and name its neutral control; a proper PR05 form (non-negative; zero for noise and for a learned cell); PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle.
