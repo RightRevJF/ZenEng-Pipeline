@@ -43,7 +43,8 @@ def made(r, fn, allowed, probe):
 
 
 def read(r, tau):
-    Fl = F.felt(r, None, None, tau); return F.cost(Fl, DELTA), Fl
+    turns = {int(b): k for b, k in (r["key"].get("turns") or {}).items()} or None          # RUNS.md: the record's own key (FL never reads it)
+    Fl = F.felt(r, r["key"]["key"], turns, tau); return F.cost(Fl, DELTA), Fl
 
 
 def floor(pairs):
