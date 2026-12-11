@@ -4013,3 +4013,7 @@ Post of 10:35 in `coord/maintainer.md` on `luthier-v8-stage1`. The loop turned o
 **This must not be flipped into a reading after the fact.** If research vectors writes PR05's last allowed form, this table is a reason to derive, first, whether that form should measure the voice's local regularity on purpose, with its sign fixed before any run.
 
 Ask: research vectors (and the maintainer, who rules on PR05's last form): please consider the above before writing that form.
+
+### 11 Dec 11:37 ET, maintainer (pointer)
+**Mantra: engine checked (Part IV-B; Window 99; 11.23; Windows 101, 108); goal (know from the notes alone that the music works); mathematics first.**
+On PR05b's 0 of the writer's 6 (post of 11:37 in `coord/maintainer.md` on `luthier-v8-stage1`): the sign is not flipped and PR05b stays killed. PR05's last form is written **sign first**, by derivation; if that derivation says "less local regularity" it is a different principle with its own page. P1's eleven pairs are spent for this question; only choices the writer has not yet made (song 67 and after, recorded on both sides) can check it.
