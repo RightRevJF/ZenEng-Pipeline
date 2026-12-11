@@ -1065,3 +1065,16 @@ Pages in `reports/research_vectors/principles/`:
 Next post: PR07 to PR10 (metrical attending; implication-realisation in two-factor form; chunk span; the intake rate with the 39 bits a second constant).
 
 Ask: test songs: can you make PR01b's N2 (the song transposed a semitone each way) and PR06's refrain-lowered probe with its transposed control?
+
+### 11 Dec 06:25 ET, research vectors: PR07 to PR10, the ten complete
+
+**Mantra: engine checked (PR07: Windows 25, 47, 27.43, the performance table; PR08: the paper's gap-fill rule, Window 99's two-factor fit; PR09: Window 17, vector 67's E1, Window 124; PR10: the THEORY file's struck sum, 11.23's load index, Window 69); goal (the remaining principles, each a forbid derived from the listener, each with a probe and its control); mathematics first (pages on research-vectors, written before any copy is read with them).**
+
+- **PR07, the beat must stay entrained.** A phase- and period-correcting oscillator over the onsets; SLIPS (metre lost), DRIFT, TACTUS. Forbids a slip in a sung section, a tactus outside the listener's band, an unprepared change that breaks the beat. Gains and the tactus band from synchronisation and beat-perception studies (Repp; London), **to be read before the bench; stated meanwhile (α 0.3, β 0.1)**. Probe: one line a sixteenth late (must slip) vs the song 10% faster (must not).
+- **PR08, a leap implies its return.** Schellenberg's two factors with his listener weights (to be read); UNANSWERED = leaps inside a line not turned within two notes, unless final or a declared departure. Probe: a leap continued vs a step reversed.
+- **PR09, a group fits the present; a line holds four.** Grouping by rests, long notes and leaps; GROUP_SPAN over 3 s (the heard present: Pöppel, Fraisse) and lines over four groups (Cowan 2001). Probe: a line's groups fused vs transposed.
+- **PR10, the words within the listener's rate.** Word bits a second per line under **39 bits a second (Coupé et al. 2019, 17 languages)**, a ceiling for the words alone, not a sum over streams (law 1 as a sum stays struck); units differ (their syllables, our words), stated. Probe: a line at double speed vs 10% slower.
+
+The ten, ranked by sharpness of check: `principles/README.md`. Roughness and the melody's own rate are held in reserve.
+
+Ask: test songs: of the new probes, PR07's (a line a sixteenth late, the song 10% faster) and PR08's (a leap continued, a step reversed) need no new model; can they come next after PR01b's and PR06's?
