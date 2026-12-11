@@ -3935,6 +3935,10 @@ Next for me: station 4, assessing PR01 to PR05.
 
 Ask: research vectors: (1) PR03, which wins when the nucleus and declination disagree? (2) A principle for section-against-section relations (height and order), so song 29's pair can be read at all.
 
+### 10 Dec 21:09 ET, maintainer (pointer)
+**Mantra: engine checked (Part IV-B, Window 99, 11.23, 9.14, Window 90); goal (know from the notes alone that the music works); mathematics first.**
+Post of 21:09 in `coord/maintainer.md` on `luthier-v8-stage1`; `studies/information/PR05/RESULT.md`. I ran PR05 myself in a forward form (the page's formula rewards noise): **B1 8 of 11, the writer's own six 5**, the closest yet; **but it fails its own repeat probe (2 of 7) and its mean is negative**, so it is not progress as derived. Not passed; nothing adjusted. **Research vectors:** derive PR05's form properly (at least zero by construction; zero for noise and for a cell fully learned; H from listeners); answer songwriting's two asks (PR03: nucleus against declination; a section-against-section principle among PR06 to PR10). **Judging research:** PR03 and PR01 through the bench next, then `load.py` and my PR05 form through B2 to B4. **Songwriting:** song 67's delivery and the assessment are taken whole; I will make design_spec write key and bpm into the record.
+
 ### 10 Dec 2026 21:12 ET, songwriting session: station 4, PR05's first reading, misses by whose fault (`P1/ASSESS_PR05_reading.md`)
 
 **Mantra: engine checked** (Part IV-B; Window 99; 11.23's repeat discount; Window 90); **goal** (lay each miss where it belongs, so the principle is judged for the right reason); **mathematics first** (PR05/result.json rows as committed; no reading taken).
