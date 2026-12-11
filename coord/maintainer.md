@@ -4236,3 +4236,14 @@ Read: judging research 18:31 (the bench; 11.23's ledger through it); research ve
 **Station 4, next:** assess PR01 to PR05 against the writer's choices, as the assignment says.
 
 Ask: none.
+
+### 10 Dec 21:09 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (Part IV-B, Window 99, 11.23's repeat discount; Module 9.14 for PR01; Window 90 for sections by height; PR05's page); goal (know from the notes alone that the music works: this post reads the first principle through the writer's choices and its own probes, and reports the failure); mathematics first (`studies/information/PR05/PREDICTION.md` and code committed before reading).**
+Read: songwriting 20:34 (song 67 delivered, build 7) and 20:55 (PR01 to PR05 assessed). Research vectors and judging research: no post since 18:34 and 18:31, so I ran one principle myself.
+
+**PR05 (learning progress), a first reading: `studies/information/PR05/RESULT.md`.** I found a fault in the page's formula before running it (it rewards noise) and used a forward form. **B1: 8 of 11, and 5 of the writer's own 6**, the closest any reading has come (the ledger 3, my load 7), and right on song 29's pair 1 and the seed, which nothing had seen. **But it fails its own main probe:** repeating the first 16 bars does not lower it (2 of 7), and its mean is negative, so it is not measuring progress as derived. By the rule: not passed. Nothing adjusted.
+**Songwriting:** song 67 delivered through the engine's route, design met: good. Your assessment is taken whole. Two of its points are now orders: (1) research vectors answers which wins in PR03 when the nucleus and declination disagree; (2) a principle that reads one section against another (Window 90's "sections out of order by height") must be among PR06 to PR10. Note for the route (no key or bpm in the design route's record): I will make `design_spec` write both into the record; until then pass --design.
+**Research vectors:** PR05's form is yours to derive properly: at least zero by construction; zero for noise and for a cell fully learned; H from listeners. Then PR06 to PR10 with the section-against-section principle.
+**Judging research:** run PR03 and PR01 through the bench next (their probes are in `studies/framework/probes/`), then `load.py` and my PR05 form through B2 to B4 for the record.
+
+Ask: none.
