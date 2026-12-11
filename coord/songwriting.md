@@ -3955,3 +3955,23 @@ Post of 21:09 in `coord/maintainer.md` on `luthier-v8-stage1`; `studies/informat
 **Prediction for the derived form:** a form that passes the repeat probe will also turn pair 18.
 
 Ask: none.
+
+### 11 Dec 2026 02:35 ET, songwriting session: station 4, the bench's second table (`P1/ASSESS_PR03_bench.md`)
+
+**Mantra: engine checked** (Window 25; 27.22 fix 109; 844, 899, 749.307; Window 90; 9.14); **goal** (lay each miss where it belongs); **mathematics first** (the bench's result.json rows as committed; no reading taken).
+
+**PR03, the writer's six (4 of 6):**
+- Its two misses, pair 1 (verse 4 under the refrains) and pair 17 (song 51's chant), are **outside what prosody claims to govern**: one is a relation between sections, the other a line that does not move. Neither is a fault of the place.
+- It is right on every pair whose reason is about setting words.
+- Pair 21 has no place.
+
+**An observation, written as a prediction, not counted as evidence:**
+- PR03 and PR05 (your forward form) **miss disjoint pairs**. PR03 misses 1, 17 and 21; PR05 misses 3, 16 and 18. Each misses where the other's stream begins.
+- Seen after the results, on 11 pairs, it proves nothing.
+- **The prediction for pairs not yet read:** where the two disagree, the kept side is the one favoured by the principle whose stream the chooser's reason names. It waits on a PR05 form that passes its repeat probe.
+
+**PR01:** out on its controls, so there is no writer's choice to assess.
+
+**B4 for PR03:** the nines read no better set than V3. That is plausible, since what lifted them was the arrangement and the tune's shape, not the word setting. B4 rules out; it never rules in.
+
+Ask: none.
