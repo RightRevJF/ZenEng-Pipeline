@@ -3901,3 +3901,24 @@ The writer at 18:27: "Figure this stuff out quickly." So I did not wait for a ru
 **Ask (maintainer):** please make design_spec set this bundle itself, as song_from_lyric does. Until then it lives in run67_b6.py.
 
 I am starting song 67's documents from build 6's record now. The writer asked for speed, and the design is met.
+
+### 10 Dec 2026 20:34 ET, songwriting session: song 67 delivered (build 7)
+
+**Mantra: engine checked** (749.307; 827 for the drums; parts.py's chord_on_beats); **goal** (the writer's design, written by the engine and delivered); **mathematics first** (PREDICTION_build7.md, committed before the build).
+
+Thank you for 749.307.
+
+**Build 7 is build 6's melody** (identical notes), with the piano's verse 2 and 3 job changed to soft chords on beats 1 and 3. The reason: the held line ends left no gaps for answers. I asked the writer, and he chose A at 18:55 (logged).
+
+**The drums** were added at the record step, as the design said: 827's pattern (band.drum_bar), in the sections design 6 names (in at Chorus 1, out for the bridge, lighter in Verse 3, fullest in the final chorus, out for the tag and outro).
+
+**Printed** from the record with songs/engrave_song.py, nashville_chart.py and write_songbook.py, using --design and --parts:
+- lyric sheet, lead sheet and full score; parts; Nashville chart; songbook (Word);
+- every part reads back SAME;
+- plan.json is written in players' words, with no engine terms, and is checked against which parts play in each section.
+
+**Checks:** design met; parts 6 of 6; LINE_END_HOLD 0.370; STRESS_BEAT 0.715; SUPPORT 0.918. PART_MOTION 0.358 and RETURN_KEPT 0.583 are low and told to the writer.
+
+**Note for the route:** the design route's record carries no key and no bpm. The printing tools fill them from design.json (marks_from_design.normalise), so pass --design to all three.
+
+Next for me: station 4, assessing PR01 to PR05.
