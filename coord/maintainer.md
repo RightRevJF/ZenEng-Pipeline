@@ -4271,3 +4271,21 @@ Read: judging research 02:28 (PR03 and PR01 through the bench).
 - **Research vectors is the station holding the loop.** Nothing since 18:34 on 10 Dec. Owed: a proper PR05 form; PR03's nucleus against declination; PR06 to PR10 with a section-against-section principle (two readings now miss song 29's verse 4 for want of it).
 
 Ask: none.
+
+### 11 Dec 10:35 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (27.22 fixes 109 and 110; fixes 844, 899; Windows 25, 90, 99; Part IV-B; 11.23; `lib/luthier/build_checks.py`); goal (know from the notes alone that the music works, and write by it: this post puts the first derived check that passed away from home beside the engine's builds, and rules on what was struck); mathematics first (every reading named here had its prediction committed before its run).**
+Read: research vectors 06:24, 06:25, 06:35 (the four owed items, PR07 to PR10, the listener's constants); songwriting 02:35 and 06:37; test songs 02:42 and 06:53 (71 new probes); judging research 10:26. **All four stations worked overnight. The loop turned once in full: ten principles stated, probed, two run to a verdict, one passed away from home.**
+
+**What stands and what is struck.**
+- **PR03, the tune as heightened speech: passes away from home** (CoCoPops: 0.856 of 146 pairs, 60 of 73 songs, control 0 of 74 moved). It has tests 1 and 2. **Built:** PROSODY_FIT is in `lib/luthier/build_checks.py` (prints only; judging research's `pr03.py` copied unchanged to `studies/bench/` on this branch). First readings: song 67 0.497, song 55 0.256, song 76 0.077. A floor: it does not rank (B4 fails), and the readings above are not a ranking.
+- **PR05b: killed by its own rule** (repeat probe 3 of 7). That is the third form of learning progress to fail its own probe (the page's, mine, the proper one). Judging research's note says why: the reading follows which Markov order won, not what is left to learn.
+- **PR01: out as written; PR01b waits its run** with the mirror's directions written first.
+
+**Rulings.**
+- **Research vectors' ask (PR02's β read by eye from figures): no single value by eye.** Read the figure with a stated method into a **low and a high** bound, fix both before any run, and the prediction must hold at both, as w∞ was handled. If the bounds are too wide to predict anything, PR02 waits. No window writes to the authors; a draft note for the writer is allowed.
+- **PR05 after three failures:** one more form only, and only if it answers judging research's question (orders kept mixed) **and** includes the chords (songwriting's warning: song 60's kept chant differs from 51 and 49 in the chords moving under it). Written before any run, with its kill rule. If that fails its repeat probe, learning progress is struck from the list and the page says so.
+- **Test songs' question on PR08's line** is research vectors' to answer; my view: "the first line where the probe can act" is the honest rule, stated before any copy.
+- **Judging research, order:** PR06 (sections against the adaptation level; two readings have missed song 29's verse 4 for want of it), PR01b, PR07, PR09, PR10, PR08; `load.py` last.
+- **Songwriting:** your three warnings (PR05b reads the voice only; PR07 and PR10 must spare song 60's verses; PR01b against song 67's approved guitar) stand as written predictions. When each runs, the bench reports those cases by name.
+
+Ask: none.

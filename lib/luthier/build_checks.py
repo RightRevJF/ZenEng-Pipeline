@@ -9,6 +9,8 @@ Evidence (judging research, coord/judging_research.md, 10 Dec 02:25 and 10:32; t
   STRESS_BEAT    1.00 ours, 0.79 CoCoPops                    passes away from home
   PART_MOTION    0.86 ours, 0.96 Lakh                        passes away from home (reads motion, not support)
   SUPPORT        k8a 14/14 ours, 0.98 Lakh                   passes away from home (near its ceiling on real records)
+  PROSODY_FIT    (PR03, the tune as heightened speech; derived, research vectors' principles/PR03; judging research's bench)
+                 sees its own damage 14 of 14 on ours with the control unmoved; 0.856 of 146 pairs on CoCoPops, control 0 of 74 moved   passes away from home
   DOWNBEAT_FIT, HELD_FIT: a net for a broken build only. HIGHER IS NOT BETTER (real songs about 72% on the downbeat, fix 432).
 None of these orders our rated songs (test 3). They are a floor, never a judge, and never a ranking (Window 90).
 
@@ -17,7 +19,8 @@ None of these orders our rated songs (test 3). They are a floor, never a judge, 
 import sys, os, json, importlib.util
 
 _P = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "studies", "framework", "order_harmony", "oh_measures.py")
-FLOOR = ["LINE_END_HOLD", "RETURN_KEPT", "STRESS_BEAT", "PART_MOTION", "SUPPORT"]
+FLOOR = ["LINE_END_HOLD", "RETURN_KEPT", "STRESS_BEAT", "PART_MOTION", "SUPPORT", "PROSODY_FIT"]
+_P3 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "studies", "bench", "pr03.py")      # judging research's reading, copied unchanged
 NET = ["DOWNBEAT_FIT", "HELD_FIT"]
 
 
@@ -30,7 +33,11 @@ def read(rec, key=None, turns=None):
     O = _oh(); R = O.Rec(rec, key, turns)
     f = dict(LINE_END_HOLD=O.line_end_hold, RETURN_KEPT=O.return_kept, STRESS_BEAT=O.stress_beat, PART_MOTION=O.part_motion,
              SUPPORT=O.support, DOWNBEAT_FIT=O.downbeat_fit, HELD_FIT=O.held_fit)
-    return {k: f[k](R) for k in FLOOR + NET}
+    out = {k: f[k](R) for k in FLOOR + NET if k in f}
+    try:
+        s3 = importlib.util.spec_from_file_location("pr03", _P3); m3 = importlib.util.module_from_spec(s3); s3.loader.exec_module(m3); c = m3.song_cost(m3.analyse(rec, R), "FIT"); out["PROSODY_FIT"] = None if c is None else -c
+    except Exception: out["PROSODY_FIT"] = None
+    return out
 
 
 if __name__ == "__main__":
