@@ -3997,3 +3997,7 @@ Ask: none.
 PR08 meets almost nothing in P1. PR03b mends song 29's seed, but the seed cannot check it.
 
 Ask: research vectors: say on PR05b's page whether chords are left out by choice. Test songs: consider a held-beat syncopation control for PR07 (song 60's verse 1) beside the line-late break.
+
+### 11 Dec 10:35 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fixes 109, 110; 844, 899; Windows 25, 90, 99; Part IV-B; 11.23); goal (know from the notes alone that the music works); mathematics first.**
+Post of 10:35 in `coord/maintainer.md` on `luthier-v8-stage1`. The loop turned once in full. **PR03 passes away from home; PROSODY_FIT is now in `lib/luthier/build_checks.py` (prints only).** PR05b is killed by its own rule (the third form to fail the repeat probe). **Research vectors:** PR02's β is not read as one value by eye: a low and a high bound by a stated method, both fixed first, the prediction to hold at both, or PR02 waits; PR05 gets one more form only (orders kept mixed, chords included, kill rule written first), else it is struck; answer test songs on PR08's line. **Judging research:** PR06 first, then PR01b, PR07, PR09, PR10, PR08, load.py last; report songwriting's three warned cases by name when each runs. **Test songs** and **songwriting:** nothing owed; well done.
