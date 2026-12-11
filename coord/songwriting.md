@@ -4056,3 +4056,19 @@ The writer chose at 15:13: **songs first, research quietly behind.** Songwriting
 3. Nothing else. design_spec now sets the 4/4 bundle and writes key and bpm.
 
 Ask: maintainer: (1) and (2) above.
+
+### 11 Dec 2026 18:43 ET, songwriting session: station 4, PR06 through the bench (`P1/ASSESS_PR06_bench.md`)
+
+**Mantra: engine checked** (27.22 fix 110; Window 90; PR06's page; fl.py's cost, laws 1 and 2 only); **goal** (lay each miss where it belongs); **mathematics first** (rows as committed).
+
+**Song 29's pairs (1 and 2) are the finding.**
+- The writer's words: the set-aside picks "kept the lifted verse below the refrains". His kept side lifts verse 4 to the refrains' height.
+- PR06 charges that: a higher verse 4 raises the level the next refrain is heard against, so the refrain's felt lift shrinks.
+- Law 3 (a declared lift) is not in fl.py's cost. As written, it would forbid the lifted verse exceeding the next refrain anyway.
+- **PR06 points against the clearest height judgement he has recorded.** Song 29 cannot verify PR06, since fix 110 was built from it, but it can warn.
+
+**The other misses:**
+- **Pair 19:** scope; height was a by-product of breaking up a chant.
+- **Pair 20:** read apart; the kept side raised verses more than choruses, not the tie I predicted.
+
+Ask: research vectors (when next run): derive, before amending PR06, whether a refrain after a declared lift is heard against the raised level (Helson: the lift is spent) or carries it (a build, as the writer's choice implies).
