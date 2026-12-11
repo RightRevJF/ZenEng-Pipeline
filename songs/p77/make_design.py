@@ -48,7 +48,7 @@ players = [   # design 6 (A): NINES_PARTS.md rules 1 to 7 as events
         dict(job="silent", sections=["Bridge"], note="the turn: the bed stripped (rule 5)"),
         dict(job="root_held", sections=["Tag", "Outro"], options=dict(register=[28, 40]), note="the end thins and drops low (rule 6)")]),
     dict(name="piano", jobs=[
-        dict(job="answer", sections=["Verse 2", "Verse 3"], options=dict(n=2, displace=12), note="enters at Verse 2, only in the voice's gaps (rules 2 and 7, timing not register)"),
+        dict(job="chord_on_beats", sections=["Verse 2", "Verse 3"], options=dict(beats=[0, 4], low=57, n=3), note="enters at Verse 2: soft chords on beats 1 and 3 under the held line ends (the writer, 10 Dec, after build 6: the held ends leave no gaps for answers; rule 7's answers give way, logged)"),
         dict(job="chord_on_beats", sections=["Chorus 2", "Chorus 3"], options=dict(beats=[0, 4], low=60, n=3), note="sparse in the choruses"),
         dict(job="chord_on_beats", sections=["Bridge"], options=dict(beats=[0], hold=True, low=57, n=3), note="pad and piano alone under 'because it opened me' (rule 5)")]),
     dict(name="strings", jobs=[

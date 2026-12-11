@@ -1,0 +1,277 @@
+{
+ "title": "A Door in the Coral",
+ "genre": "ballad",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    4
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    5,
+    20
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    21,
+    30
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "guitar",
+     "strummed, a little more each chorus"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, a whole note or half note at a time"
+    ],
+    [
+     "drums",
+     "brushes or soft sticks: kick, snare, eighth-note hats"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    31,
+    46
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, a whole note or half note at a time"
+    ],
+    [
+     "piano",
+     "sparse answers, only in the gaps the voice leaves"
+    ],
+    [
+     "drums",
+     "brushes or soft sticks: kick, snare, eighth-note hats"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    47,
+    56
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "guitar",
+     "strummed, a little more each chorus"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, a whole note or half note at a time"
+    ],
+    [
+     "piano",
+     "soft chords on the beats"
+    ],
+    [
+     "strings",
+     "soft sustained chords, choruses only"
+    ],
+    [
+     "drums",
+     "brushes or soft sticks: kick, snare, eighth-note hats"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    57,
+    64
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "piano",
+     "soft chords on the beats"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    65,
+    80
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, a whole note or half note at a time"
+    ],
+    [
+     "piano",
+     "sparse answers, only in the gaps the voice leaves"
+    ],
+    [
+     "drums",
+     "back in, lighter: snare softer"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    81,
+    92
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "guitar",
+     "strummed on every eighth: the fullest the guitar gets"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, a whole note or half note at a time"
+    ],
+    [
+     "piano",
+     "soft chords on the beats"
+    ],
+    [
+     "strings",
+     "soft sustained chords, choruses only"
+    ],
+    [
+     "drums",
+     "the fullest groove of the song"
+    ]
+   ]
+  },
+  {
+   "section": "Tag",
+   "kind": "verse",
+   "bars": [
+    93,
+    96
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, down in the low octave"
+    ],
+    [
+     "strings",
+     "sustained, the last thing heard"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    97,
+    100
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "guitar",
+     "picked quarter notes through each chord (root, fifth, octave, tenth), lots of reverb: the bed"
+    ],
+    [
+     "pad",
+     "a faint synth pad holding the chord, under everything"
+    ],
+    [
+     "bass",
+     "held roots, down in the low octave"
+    ],
+    [
+     "strings",
+     "sustained, the last thing heard"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

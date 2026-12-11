@@ -657,16 +657,20 @@
    "name": "piano",
    "jobs": [
     {
-     "job": "answer",
+     "job": "chord_on_beats",
      "sections": [
       "Verse 2",
       "Verse 3"
      ],
      "options": {
-      "n": 2,
-      "displace": 12
+      "beats": [
+       0,
+       4
+      ],
+      "low": 57,
+      "n": 3
      },
-     "note": "enters at Verse 2, only in the voice's gaps (rules 2 and 7, timing not register)"
+     "note": "enters at Verse 2: soft chords on beats 1 and 3 under the held line ends (the writer, 10 Dec, after build 6: the held ends leave no gaps for answers; rule 7's answers give way, logged)"
     },
     {
      "job": "chord_on_beats",
