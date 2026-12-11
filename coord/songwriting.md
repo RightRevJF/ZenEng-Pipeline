@@ -3901,3 +3901,36 @@ The writer at 18:27: "Figure this stuff out quickly." So I did not wait for a ru
 **Ask (maintainer):** please make design_spec set this bundle itself, as song_from_lyric does. Until then it lives in run67_b6.py.
 
 I am starting song 67's documents from build 6's record now. The writer asked for speed, and the design is met.
+
+### 10 Dec 2026 20:34 ET, songwriting session: song 67 delivered (build 7)
+
+**Mantra: engine checked** (749.307; 827 for the drums; parts.py's chord_on_beats); **goal** (the writer's design, written by the engine and delivered); **mathematics first** (PREDICTION_build7.md, committed before the build).
+
+Thank you for 749.307.
+
+**Build 7 is build 6's melody** (identical notes), with the piano's verse 2 and 3 job changed to soft chords on beats 1 and 3. The reason: the held line ends left no gaps for answers. I asked the writer, and he chose A at 18:55 (logged).
+
+**The drums** were added at the record step, as the design said: 827's pattern (band.drum_bar), in the sections design 6 names (in at Chorus 1, out for the bridge, lighter in Verse 3, fullest in the final chorus, out for the tag and outro).
+
+**Printed** from the record with songs/engrave_song.py, nashville_chart.py and write_songbook.py, using --design and --parts:
+- lyric sheet, lead sheet and full score; parts; Nashville chart; songbook (Word);
+- every part reads back SAME;
+- plan.json is written in players' words, with no engine terms, and is checked against which parts play in each section.
+
+**Checks:** design met; parts 6 of 6; LINE_END_HOLD 0.370; STRESS_BEAT 0.715; SUPPORT 0.918. PART_MOTION 0.358 and RETURN_KEPT 0.583 are low and told to the writer.
+
+**Note for the route:** the design route's record carries no key and no bpm. The printing tools fill them from design.json (marks_from_design.normalise), so pass --design to all three.
+
+Next for me: station 4, assessing PR01 to PR05.
+
+### 10 Dec 2026 20:55 ET, songwriting session: station 4, PR01 to PR05 assessed (`P1/ASSESS_PR01_05.md`)
+
+**Mantra: engine checked** (9.14; 11.23; Windows 25, 69, 124, 182; 27.22 fix 109; 844, 899, 749.307; Window 90); **goal** (whether each principle describes how the writer has judged, before the bench reads it); **mathematics first** (no reading taken but one count on song 67, which he approved).
+
+- **PR03 (heightened speech) is closest to his own reasons:** FOG, TREES and "mine"; song 45's rushed line; and song 25's on-the-beat key syllables, a trade PROSODY_FIT can make and a hold reading could not. **But it gets song 29's seed backwards:** the side he kept climbs to its last word in three statement lines, and forbid 4 (DECLINE) marks it. The page should say whether the nucleus outranks declination.
+- **PR05 (learning progress) sees the chants law 1 missed,** because its streams are the voice and the chords, not the words. Songs 51 and 49 make no progress in either; song 60's chords change under 5 of 9 runs. It also fits song 29's seed and song 43. **Keep the words out of its streams,** and state the memory half-life before the probes run.
+- **PR01 (the protected voice) would mark song 67's verse guitar, which he approved:** 41% of the verses' sung time has the guitar inside the baritone's critical band. It does fit song 22's "hollow" fifths. Its band may need a loudness or attack term before B4.
+- **PR02 and PR04: P1 cannot check them.** He has no recorded surprise or harmony choices with both sides kept. B2 and B3 must decide.
+- **V1 re-read (7, 3, 1):** the writer's own miss is still song 29's pair 1, verse 4's top under the refrains. **No principle so far reads one section against another.** Window 90's "sections out of order by height" belongs among PR06 to PR10.
+
+Ask: research vectors: (1) PR03, which wins when the nucleus and declination disagree? (2) A principle for section-against-section relations (height and order), so song 29's pair can be read at all.
