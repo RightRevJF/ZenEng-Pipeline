@@ -1,0 +1,2866 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "alpha": 0.05,
+ "blobs": {
+  "studies/framework/order_harmony/oh_measures.py": "cf55fd6215a91871625c532f13a1599d32d23833",
+  "studies/framework/probes/probes.py": "7c3e94b73393c7002eda9b535871aa3a22f4f569",
+  "studies/framework/degrade.py": "e46fc2f37f287bdc70b4ad45d413cb66e967d338"
+ },
+ "originals": {
+  "cc_AnitaBaker_CaughtUpInTheRapture_1987": -0.07676608260577698,
+  "cc_AnneMurray_LoveSong_1974": -0.42105093778658464,
+  "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975": -0.45804481564233196,
+  "cc_BillyIdol_WhiteWedding_1983": -0.5353098203597474,
+  "cc_BobSeger_LikeARock_1986": -0.4375483121801678,
+  "cc_BruceSpringsteen_MyHometown_1985": -0.30778364648695145,
+  "cc_Chicago_25Or6To4_1970": -0.3135393925162655,
+  "cc_CliffRichard_WeDontTalkAnymore_1979": -0.0,
+  "cc_Commodores_Nightshift_1985": -0.8660254037844387,
+  "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": -0.3891393951395715,
+  "cc_Cream_SunshineOfYourLove_1968": -0.41097882846383205,
+  "cc_CreedenceClearwaterRevival_BadMoonRising_1969": -0.12379257677214893,
+  "cc_CultureClub_KarmaChameleon_1984": -0.5860277832959817,
+  "cc_CyndiLauper_TheGooniesRGoodEnough_1985": -0.39633873522208657,
+  "cc_DarylHallAndJohnOates_KissOnMyList_1981": -0.5216275255659364,
+  "cc_DepecheMode_WorldInMyEyes_1990": -0.2956082225715739,
+  "cc_DonnaSummer_LastDance_1978": -0.297833592687412,
+  "cc_Donovan_SunshineSuperman_1966": -0.7189639903553129,
+  "cc_DuranDuran_IsThereSomethingIShouldKnow_1983": -0.4871775606111833,
+  "cc_EricClapton_LayDownSally_1978": -0.3834528926997155,
+  "cc_EricClapton_LetItRain_1972": -0.3322776733650714,
+  "cc_GeorgeHarrison_CrackerboxPalace_1977": -0.1213069927146108,
+  "cc_GeorgeHarrison_GotMyMindSetOnYou_1988": -0.49526433348749654,
+  "cc_GloriaGaynor_NeverCanSayGoodbye_1975": -0.30428409440925913,
+  "cc_HarryChapin_SundayMorningSunshine_1972": -0.4505107394990809,
+  "cc_Heart_WhoWillYouRunTo_1987": -0.3524525476285045,
+  "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964": -0.5297720749774129,
+  "cc_JamesBrown_ColdSweatPart1_1967": -0.30290461562674054,
+  "cc_JimmyReed_BabyWhatYouWantMeToDo_1960": 0.026464128700062137,
+  "cc_JohnnyCash_IGotStripes_1959": -0.37512034380299264,
+  "cc_JohnnyHorton_JohnnyReb_1959": -0.5851971677046317,
+  "cc_JuiceNewton_QueenOfHearts_1981": -0.35238676894687715,
+  "cc_LesleyGore_CaliforniaNights_1967": -0.21444274544553468,
+  "cc_Level42_SomethingAboutYou_1986": -0.0701606325679527,
+  "cc_LindaRonstadt_WhenWillIBeLoved_1975": 0.2708634506086733,
+  "cc_LynyrdSkynyrd_SweetHomeAlabama_1974": -0.4744383263391828,
+  "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983": -0.4569040551829879,
+  "cc_Oliver_GoodMorningStarshine_1969": 0.19685778633317555,
+  "cc_OtisRedding_TheDockOfTheBay_1968": null,
+  "cc_PatBenatar_Heartbreaker_1980": -0.662275583650542,
+  "cc_PaulMcCartneyAndWings_MyLove_1973": -0.14446703195392924,
+  "cc_PaulMcCartney_MaybeImAmazed_1977": -0.6911675818735195,
+  "cc_PeggyLee_Fever_1958": -0.25698567478193934,
+  "cc_PetShopBoys_AlwaysOnMyMind_1988": -0.4168481987306624,
+  "cc_PeterGabriel_ShockTheMonkey_1982": null,
+  "cc_PhilCollins_TwoHearts_1989": -0.3761266717914279,
+  "cc_PinkFloyd_AnotherBrickInTheWall_1980": -0.3333068356609585,
+  "cc_RickJames_SuperFreak_1981": null,
+  "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966": -0.4849734744400923,
+  "cc_SimonAndGarfunkel_MrsRobinson_1968": -0.36831138349411996,
+  "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980": 0.10472417611988533,
+  "cc_SteveMillerBand_RocknMe_1976": -0.3731893274958527,
+  "cc_StevieB_BecauseILoveYou_1991": -0.3641106865262904,
+  "cc_The5thDimension_IfICouldReachYou_1972": -0.27093662402317426,
+  "cc_TheBeatles_AHardDaysNight_1964": -0.11607589145747599,
+  "cc_TheBeatles_ComeTogether_1969": -0.5587394493676874,
+  "cc_TheBeatles_Help_1965": -0.7881687798675178,
+  "cc_TheBeatles_ObLaDiObLaDa_1976": 0.2547037595481635,
+  "cc_TheChiffons_HesSoFine_1963": 0.27159299408997667,
+  "cc_TheCrystals_HesARebel_1962": -0.48382105128617126,
+  "cc_TheEagles_AlreadyGone_1974": 0.3395544701000515,
+  "cc_TheEverlyBrothers_BirdDog_1958": -0.603164234509969,
+  "cc_TheEverlyBrothers_WalkRightBack_1961": -0.2674047303321427,
+  "cc_TheHollies_CarrieAnne_1967": -0.3338563785097096,
+  "cc_TheKendalls_HeavensJustASinAway_1977": -0.4787423370284504,
+  "cc_TheLas_ThereSheGoes_1991": -0.5227587515419015,
+  "cc_TheMeters_LookKaPyPy_1970": -0.0,
+  "cc_TheRembrandts_Someone_1991": -0.5573238358246299,
+  "cc_TheRollingStones_WildHorses_1971": -0.36690903032349803,
+  "cc_TheRonettes_BeMyBaby_1963": -0.11838160721823532,
+  "cc_TheShirelles_WillYouLoveMeTomorrow_1961": -0.36237400190778146,
+  "cc_TheTurtles_HappyTogether_1967": -0.45270050445208543,
+  "cc_UB40_RedRedWine_1984": -0.508032180240564,
+  "cc_VanHalen_WhenItsLove_1988": -0.34673135783823883,
+  "cc_VillagePeople_InTheNavy_1979": -0.7698861649797529,
+  "cc_Whitesnake_HereIGoAgain_1987": -0.46504642171802263,
+  "cc_WilsonPhillips_HoldOn_1990": -0.3547602862204349
+ },
+ "k5": [
+  {
+   "song": "cc_AnitaBaker_CaughtUpInTheRapture_1987",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.07676608260577698,
+   "copy": 0.005451606889150836
+  },
+  {
+   "song": "cc_AnitaBaker_CaughtUpInTheRapture_1987",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.07676608260577698,
+   "copy": 0.04312231661826046
+  },
+  {
+   "song": "cc_AnneMurray_LoveSong_1974",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.42105093778658464,
+   "copy": -0.39056757715915463
+  },
+  {
+   "song": "cc_AnneMurray_LoveSong_1974",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.42105093778658464,
+   "copy": -0.1919973168571363
+  },
+  {
+   "song": "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.45804481564233196,
+   "copy": -0.19171286149361755
+  },
+  {
+   "song": "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.45804481564233196,
+   "copy": -0.028173295677360592
+  },
+  {
+   "song": "cc_BillyIdol_WhiteWedding_1983",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5353098203597474,
+   "copy": -0.5353098203597474
+  },
+  {
+   "song": "cc_BillyIdol_WhiteWedding_1983",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5353098203597474,
+   "copy": -0.38235955645093633
+  },
+  {
+   "song": "cc_BobSeger_LikeARock_1986",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4375483121801678,
+   "copy": -0.2919263219541155
+  },
+  {
+   "song": "cc_BobSeger_LikeARock_1986",
+   "kind": "k5 s2",
+   "clean": "partly",
+   "orig": -0.4375483121801678,
+   "copy": -0.28224709237270723
+  },
+  {
+   "song": "cc_BruceSpringsteen_MyHometown_1985",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.30778364648695145,
+   "copy": -0.3278675303848544
+  },
+  {
+   "song": "cc_BruceSpringsteen_MyHometown_1985",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.30778364648695145,
+   "copy": -0.2891067251427365
+  },
+  {
+   "song": "cc_Chicago_25Or6To4_1970",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3135393925162655,
+   "copy": -0.29965758626175953
+  },
+  {
+   "song": "cc_Chicago_25Or6To4_1970",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3135393925162655,
+   "copy": -0.2469353817147454
+  },
+  {
+   "song": "cc_CliffRichard_WeDontTalkAnymore_1979",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.5
+  },
+  {
+   "song": "cc_CliffRichard_WeDontTalkAnymore_1979",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.5
+  },
+  {
+   "song": "cc_Commodores_Nightshift_1985",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.8660254037844387,
+   "copy": -0.0
+  },
+  {
+   "song": "cc_Commodores_Nightshift_1985",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.8660254037844387,
+   "copy": -0.0
+  },
+  {
+   "song": "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3891393951395715,
+   "copy": -0.22362356379574602
+  },
+  {
+   "song": "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3891393951395715,
+   "copy": -0.02582799543662306
+  },
+  {
+   "song": "cc_Cream_SunshineOfYourLove_1968",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.41097882846383205,
+   "copy": -0.3855037836781169
+  },
+  {
+   "song": "cc_Cream_SunshineOfYourLove_1968",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.41097882846383205,
+   "copy": -0.328352514371892
+  },
+  {
+   "song": "cc_CreedenceClearwaterRevival_BadMoonRising_1969",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.12379257677214893,
+   "copy": -0.1567654150958927
+  },
+  {
+   "song": "cc_CreedenceClearwaterRevival_BadMoonRising_1969",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.12379257677214893,
+   "copy": -0.1437432258131786
+  },
+  {
+   "song": "cc_CultureClub_KarmaChameleon_1984",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5860277832959817,
+   "copy": -0.3301153106505609
+  },
+  {
+   "song": "cc_CultureClub_KarmaChameleon_1984",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5860277832959817,
+   "copy": -0.08291118711390157
+  },
+  {
+   "song": "cc_CyndiLauper_TheGooniesRGoodEnough_1985",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.39633873522208657,
+   "copy": -0.15916743062627484
+  },
+  {
+   "song": "cc_CyndiLauper_TheGooniesRGoodEnough_1985",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.39633873522208657,
+   "copy": -0.01792992596321518
+  },
+  {
+   "song": "cc_DarylHallAndJohnOates_KissOnMyList_1981",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5216275255659364,
+   "copy": -0.3463972846573481
+  },
+  {
+   "song": "cc_DarylHallAndJohnOates_KissOnMyList_1981",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5216275255659364,
+   "copy": -0.22772203093712448
+  },
+  {
+   "song": "cc_DepecheMode_WorldInMyEyes_1990",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.2956082225715739,
+   "copy": -0.10545587753358002
+  },
+  {
+   "song": "cc_DepecheMode_WorldInMyEyes_1990",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.2956082225715739,
+   "copy": 0.10223642690334922
+  },
+  {
+   "song": "cc_DonnaSummer_LastDance_1978",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.297833592687412,
+   "copy": -0.319095850232289
+  },
+  {
+   "song": "cc_DonnaSummer_LastDance_1978",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.297833592687412,
+   "copy": -0.37058969112616946
+  },
+  {
+   "song": "cc_Donovan_SunshineSuperman_1966",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.7189639903553129,
+   "copy": -0.3618872001049676
+  },
+  {
+   "song": "cc_Donovan_SunshineSuperman_1966",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.7189639903553129,
+   "copy": -0.1654389154108691
+  },
+  {
+   "song": "cc_DuranDuran_IsThereSomethingIShouldKnow_1983",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4871775606111833,
+   "copy": -0.31237701930033057
+  },
+  {
+   "song": "cc_DuranDuran_IsThereSomethingIShouldKnow_1983",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4871775606111833,
+   "copy": -0.1246859096129642
+  },
+  {
+   "song": "cc_EricClapton_LayDownSally_1978",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3834528926997155,
+   "copy": -0.21800230929162404
+  },
+  {
+   "song": "cc_EricClapton_LayDownSally_1978",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3834528926997155,
+   "copy": -0.0910557128661046
+  },
+  {
+   "song": "cc_EricClapton_LetItRain_1972",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3322776733650714,
+   "copy": -0.3310708246091022
+  },
+  {
+   "song": "cc_EricClapton_LetItRain_1972",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3322776733650714,
+   "copy": -0.3290850454001702
+  },
+  {
+   "song": "cc_GeorgeHarrison_CrackerboxPalace_1977",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.1213069927146108,
+   "copy": -0.04495189758376093
+  },
+  {
+   "song": "cc_GeorgeHarrison_CrackerboxPalace_1977",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.1213069927146108,
+   "copy": -0.029960309763278306
+  },
+  {
+   "song": "cc_GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.49526433348749654,
+   "copy": -0.2981756230778298
+  },
+  {
+   "song": "cc_GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.49526433348749654,
+   "copy": -0.1339593090747835
+  },
+  {
+   "song": "cc_GloriaGaynor_NeverCanSayGoodbye_1975",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.30428409440925913,
+   "copy": -0.13957620887968508
+  },
+  {
+   "song": "cc_GloriaGaynor_NeverCanSayGoodbye_1975",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.30428409440925913,
+   "copy": 0.017945110841831216
+  },
+  {
+   "song": "cc_HarryChapin_SundayMorningSunshine_1972",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4505107394990809,
+   "copy": -0.0761485277718771
+  },
+  {
+   "song": "cc_HarryChapin_SundayMorningSunshine_1972",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4505107394990809,
+   "copy": -0.005783581833342632
+  },
+  {
+   "song": "cc_Heart_WhoWillYouRunTo_1987",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3524525476285045,
+   "copy": -0.27133301619069816
+  },
+  {
+   "song": "cc_Heart_WhoWillYouRunTo_1987",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3524525476285045,
+   "copy": -0.3019568911599375
+  },
+  {
+   "song": "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5297720749774129,
+   "copy": -0.39505835523820915
+  },
+  {
+   "song": "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5297720749774129,
+   "copy": -0.17290243978345535
+  },
+  {
+   "song": "cc_JamesBrown_ColdSweatPart1_1967",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.30290461562674054,
+   "copy": -0.2585438757199406
+  },
+  {
+   "song": "cc_JamesBrown_ColdSweatPart1_1967",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.30290461562674054,
+   "copy": -0.07086480860743623
+  },
+  {
+   "song": "cc_JimmyReed_BabyWhatYouWantMeToDo_1960",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.026464128700062137,
+   "copy": -0.014240259295334066
+  },
+  {
+   "song": "cc_JimmyReed_BabyWhatYouWantMeToDo_1960",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.026464128700062137,
+   "copy": -0.021423408106191037
+  },
+  {
+   "song": "cc_JohnnyCash_IGotStripes_1959",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.37512034380299264,
+   "copy": -0.26153040865145327
+  },
+  {
+   "song": "cc_JohnnyCash_IGotStripes_1959",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.37512034380299264,
+   "copy": -0.2232995381367513
+  },
+  {
+   "song": "cc_JohnnyHorton_JohnnyReb_1959",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5851971677046317,
+   "copy": -0.3127881188645307
+  },
+  {
+   "song": "cc_JohnnyHorton_JohnnyReb_1959",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5851971677046317,
+   "copy": -0.03988192697379272
+  },
+  {
+   "song": "cc_JuiceNewton_QueenOfHearts_1981",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.35238676894687715,
+   "copy": -0.18236561099448007
+  },
+  {
+   "song": "cc_JuiceNewton_QueenOfHearts_1981",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.35238676894687715,
+   "copy": 0.027496248309784803
+  },
+  {
+   "song": "cc_LesleyGore_CaliforniaNights_1967",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.21444274544553468,
+   "copy": -0.10272386186927902
+  },
+  {
+   "song": "cc_LesleyGore_CaliforniaNights_1967",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.21444274544553468,
+   "copy": 0.04782520275290701
+  },
+  {
+   "song": "cc_Level42_SomethingAboutYou_1986",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.0701606325679527,
+   "copy": 0.10500569424902353
+  },
+  {
+   "song": "cc_Level42_SomethingAboutYou_1986",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.0701606325679527,
+   "copy": 0.07085449019179164
+  },
+  {
+   "song": "cc_LindaRonstadt_WhenWillIBeLoved_1975",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.2708634506086733,
+   "copy": 0.27693793060019056
+  },
+  {
+   "song": "cc_LindaRonstadt_WhenWillIBeLoved_1975",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.2708634506086733,
+   "copy": 0.27693793060019056
+  },
+  {
+   "song": "cc_LynyrdSkynyrd_SweetHomeAlabama_1974",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4744383263391828,
+   "copy": -0.27076365018288173
+  },
+  {
+   "song": "cc_LynyrdSkynyrd_SweetHomeAlabama_1974",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4744383263391828,
+   "copy": -0.0005126607801166751
+  },
+  {
+   "song": "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4569040551829879,
+   "copy": -0.39366459363402195
+  },
+  {
+   "song": "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4569040551829879,
+   "copy": -0.2865251915188355
+  },
+  {
+   "song": "cc_Oliver_GoodMorningStarshine_1969",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.19685778633317555,
+   "copy": 0.25348560278574317
+  },
+  {
+   "song": "cc_Oliver_GoodMorningStarshine_1969",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.19685778633317555,
+   "copy": 0.15259443948383938
+  },
+  {
+   "song": "cc_OtisRedding_TheDockOfTheBay_1968",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_OtisRedding_TheDockOfTheBay_1968",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_PatBenatar_Heartbreaker_1980",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.662275583650542,
+   "copy": -0.22670542192227347
+  },
+  {
+   "song": "cc_PatBenatar_Heartbreaker_1980",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.662275583650542,
+   "copy": -0.35965454981079686
+  },
+  {
+   "song": "cc_PaulMcCartneyAndWings_MyLove_1973",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.14446703195392924,
+   "copy": -0.12835357324555058
+  },
+  {
+   "song": "cc_PaulMcCartneyAndWings_MyLove_1973",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.14446703195392924,
+   "copy": -0.10181485327731417
+  },
+  {
+   "song": "cc_PaulMcCartney_MaybeImAmazed_1977",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.6911675818735195,
+   "copy": -0.4173474083817827
+  },
+  {
+   "song": "cc_PaulMcCartney_MaybeImAmazed_1977",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.6911675818735195,
+   "copy": -0.2149721134501789
+  },
+  {
+   "song": "cc_PeggyLee_Fever_1958",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.25698567478193934,
+   "copy": -0.2467728375542835
+  },
+  {
+   "song": "cc_PeggyLee_Fever_1958",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.25698567478193934,
+   "copy": -0.18954430343038728
+  },
+  {
+   "song": "cc_PetShopBoys_AlwaysOnMyMind_1988",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4168481987306624,
+   "copy": -0.26432763881523974
+  },
+  {
+   "song": "cc_PetShopBoys_AlwaysOnMyMind_1988",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4168481987306624,
+   "copy": -0.1875836962131057
+  },
+  {
+   "song": "cc_PeterGabriel_ShockTheMonkey_1982",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_PhilCollins_TwoHearts_1989",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3761266717914279,
+   "copy": -0.20845746033658746
+  },
+  {
+   "song": "cc_PhilCollins_TwoHearts_1989",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3761266717914279,
+   "copy": -0.08866081300724828
+  },
+  {
+   "song": "cc_PinkFloyd_AnotherBrickInTheWall_1980",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3333068356609585,
+   "copy": -0.292778409848421
+  },
+  {
+   "song": "cc_PinkFloyd_AnotherBrickInTheWall_1980",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3333068356609585,
+   "copy": -0.19823665479933827
+  },
+  {
+   "song": "cc_RickJames_SuperFreak_1981",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_RickJames_SuperFreak_1981",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4849734744400923,
+   "copy": -0.2636669405896948
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4849734744400923,
+   "copy": -0.1416123861794859
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_MrsRobinson_1968",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.36831138349411996,
+   "copy": -0.3519637971511707
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_MrsRobinson_1968",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.36831138349411996,
+   "copy": -0.20299243502700098
+  },
+  {
+   "song": "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.10472417611988533,
+   "copy": 0.06131227101714274
+  },
+  {
+   "song": "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.10472417611988533,
+   "copy": 0.25077212362074974
+  },
+  {
+   "song": "cc_SteveMillerBand_RocknMe_1976",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3731893274958527,
+   "copy": -0.33049247403003756
+  },
+  {
+   "song": "cc_SteveMillerBand_RocknMe_1976",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3731893274958527,
+   "copy": -0.23150318850912793
+  },
+  {
+   "song": "cc_StevieB_BecauseILoveYou_1991",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3641106865262904,
+   "copy": -0.2730083134568364
+  },
+  {
+   "song": "cc_StevieB_BecauseILoveYou_1991",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3641106865262904,
+   "copy": -0.2681686810761554
+  },
+  {
+   "song": "cc_The5thDimension_IfICouldReachYou_1972",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.27093662402317426,
+   "copy": -0.23976251236938415
+  },
+  {
+   "song": "cc_The5thDimension_IfICouldReachYou_1972",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.27093662402317426,
+   "copy": -0.07796238495288711
+  },
+  {
+   "song": "cc_TheBeatles_ComeTogether_1969",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5587394493676874,
+   "copy": -0.528816467923374
+  },
+  {
+   "song": "cc_TheBeatles_ComeTogether_1969",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5587394493676874,
+   "copy": -0.5453734094275835
+  },
+  {
+   "song": "cc_TheBeatles_Help_1965",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.7881687798675178,
+   "copy": -0.8233051983138331
+  },
+  {
+   "song": "cc_TheBeatles_Help_1965",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.7881687798675178,
+   "copy": -0.8233051983138331
+  },
+  {
+   "song": "cc_TheBeatles_ObLaDiObLaDa_1976",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.2547037595481635,
+   "copy": 0.3074083872176364
+  },
+  {
+   "song": "cc_TheBeatles_ObLaDiObLaDa_1976",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.2547037595481635,
+   "copy": 0.19364916731037085
+  },
+  {
+   "song": "cc_TheChiffons_HesSoFine_1963",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.27159299408997667,
+   "copy": 0.20819366085664245
+  },
+  {
+   "song": "cc_TheChiffons_HesSoFine_1963",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.27159299408997667,
+   "copy": -0.013795989486272383
+  },
+  {
+   "song": "cc_TheCrystals_HesARebel_1962",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.48382105128617126,
+   "copy": -0.4361109253614791
+  },
+  {
+   "song": "cc_TheCrystals_HesARebel_1962",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.48382105128617126,
+   "copy": -0.3007095158216947
+  },
+  {
+   "song": "cc_TheEagles_AlreadyGone_1974",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": 0.3395544701000515,
+   "copy": 0.3809432331111233
+  },
+  {
+   "song": "cc_TheEagles_AlreadyGone_1974",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": 0.3395544701000515,
+   "copy": 0.5087395237685292
+  },
+  {
+   "song": "cc_TheEverlyBrothers_BirdDog_1958",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.603164234509969,
+   "copy": -0.5391900230888417
+  },
+  {
+   "song": "cc_TheEverlyBrothers_BirdDog_1958",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.603164234509969,
+   "copy": -0.4797298050391341
+  },
+  {
+   "song": "cc_TheEverlyBrothers_WalkRightBack_1961",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.2674047303321427,
+   "copy": -0.2246995787922558
+  },
+  {
+   "song": "cc_TheEverlyBrothers_WalkRightBack_1961",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.2674047303321427,
+   "copy": -0.14254550898683233
+  },
+  {
+   "song": "cc_TheHollies_CarrieAnne_1967",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3338563785097096,
+   "copy": -0.4100346216289134
+  },
+  {
+   "song": "cc_TheHollies_CarrieAnne_1967",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3338563785097096,
+   "copy": -0.4437419480363149
+  },
+  {
+   "song": "cc_TheKendalls_HeavensJustASinAway_1977",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.4787423370284504,
+   "copy": -0.34445531624876297
+  },
+  {
+   "song": "cc_TheKendalls_HeavensJustASinAway_1977",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.4787423370284504,
+   "copy": -0.20417442782126555
+  },
+  {
+   "song": "cc_TheLas_ThereSheGoes_1991",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5227587515419015,
+   "copy": -0.43688872687066366
+  },
+  {
+   "song": "cc_TheLas_ThereSheGoes_1991",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5227587515419015,
+   "copy": -0.3816264417867733
+  },
+  {
+   "song": "cc_TheMeters_LookKaPyPy_1970",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.2016274095299186
+  },
+  {
+   "song": "cc_TheMeters_LookKaPyPy_1970",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.3650099468414452
+  },
+  {
+   "song": "cc_TheRembrandts_Someone_1991",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.5573238358246299,
+   "copy": -0.6414231648774031
+  },
+  {
+   "song": "cc_TheRembrandts_Someone_1991",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.5573238358246299,
+   "copy": -0.6414231648774031
+  },
+  {
+   "song": "cc_TheRollingStones_WildHorses_1971",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.36690903032349803,
+   "copy": -0.36539082797283856
+  },
+  {
+   "song": "cc_TheRollingStones_WildHorses_1971",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.36690903032349803,
+   "copy": -0.32490008874108434
+  },
+  {
+   "song": "cc_TheRonettes_BeMyBaby_1963",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.11838160721823532,
+   "copy": -0.07384688401342464
+  },
+  {
+   "song": "cc_TheRonettes_BeMyBaby_1963",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.11838160721823532,
+   "copy": -0.07696647797457452
+  },
+  {
+   "song": "cc_TheShirelles_WillYouLoveMeTomorrow_1961",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.36237400190778146,
+   "copy": -0.3773166028013577
+  },
+  {
+   "song": "cc_TheShirelles_WillYouLoveMeTomorrow_1961",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.36237400190778146,
+   "copy": -0.3980566611573131
+  },
+  {
+   "song": "cc_TheTurtles_HappyTogether_1967",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.45270050445208543,
+   "copy": -0.29405461563747604
+  },
+  {
+   "song": "cc_TheTurtles_HappyTogether_1967",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.45270050445208543,
+   "copy": 0.003840054157025479
+  },
+  {
+   "song": "cc_UB40_RedRedWine_1984",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.508032180240564,
+   "copy": -0.3021555866836064
+  },
+  {
+   "song": "cc_UB40_RedRedWine_1984",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.508032180240564,
+   "copy": -0.11370477399553214
+  },
+  {
+   "song": "cc_VanHalen_WhenItsLove_1988",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.34673135783823883,
+   "copy": 0.34673135783823883
+  },
+  {
+   "song": "cc_VanHalen_WhenItsLove_1988",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.34673135783823883,
+   "copy": 0.7817361986269525
+  },
+  {
+   "song": "cc_VillagePeople_InTheNavy_1979",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.7698861649797529,
+   "copy": -0.365560761167926
+  },
+  {
+   "song": "cc_VillagePeople_InTheNavy_1979",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.7698861649797529,
+   "copy": -0.0961358327361057
+  },
+  {
+   "song": "cc_Whitesnake_HereIGoAgain_1987",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.46504642171802263,
+   "copy": -0.403706128279979
+  },
+  {
+   "song": "cc_Whitesnake_HereIGoAgain_1987",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.46504642171802263,
+   "copy": -0.43853213110355566
+  },
+  {
+   "song": "cc_WilsonPhillips_HoldOn_1990",
+   "kind": "k5 s1",
+   "clean": "yes",
+   "orig": -0.3547602862204349,
+   "copy": -0.07817789099116042
+  },
+  {
+   "song": "cc_WilsonPhillips_HoldOn_1990",
+   "kind": "k5 s2",
+   "clean": "yes",
+   "orig": -0.3547602862204349,
+   "copy": 0.015755752671612
+  }
+ ],
+ "k10": [
+  {
+   "song": "cc_AnitaBaker_CaughtUpInTheRapture_1987",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.07676608260577698,
+   "copy": 0.0996583735496759
+  },
+  {
+   "song": "cc_AnitaBaker_CaughtUpInTheRapture_1987",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.07676608260577698,
+   "copy": 0.0328964680104394
+  },
+  {
+   "song": "cc_AnneMurray_LoveSong_1974",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.42105093778658464,
+   "copy": -0.03906039604246243
+  },
+  {
+   "song": "cc_AnneMurray_LoveSong_1974",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.42105093778658464,
+   "copy": -0.15231648444915788
+  },
+  {
+   "song": "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.45804481564233196,
+   "copy": 0.3572388039423423
+  },
+  {
+   "song": "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.45804481564233196,
+   "copy": 0.21361369555339657
+  },
+  {
+   "song": "cc_BillyIdol_WhiteWedding_1983",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5353098203597474,
+   "copy": -0.8964214570007953
+  },
+  {
+   "song": "cc_BillyIdol_WhiteWedding_1983",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5353098203597474,
+   "copy": -0.8921830339329121
+  },
+  {
+   "song": "cc_BobSeger_LikeARock_1986",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4375483121801678,
+   "copy": 0.1560197169728249
+  },
+  {
+   "song": "cc_BobSeger_LikeARock_1986",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4375483121801678,
+   "copy": 0.054470137980220726
+  },
+  {
+   "song": "cc_BruceSpringsteen_MyHometown_1985",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.30778364648695145,
+   "copy": 0.07332272923849514
+  },
+  {
+   "song": "cc_BruceSpringsteen_MyHometown_1985",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.30778364648695145,
+   "copy": 0.016829400303434286
+  },
+  {
+   "song": "cc_Chicago_25Or6To4_1970",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3135393925162655,
+   "copy": 0.029563005927550803
+  },
+  {
+   "song": "cc_Chicago_25Or6To4_1970",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3135393925162655,
+   "copy": -0.03516195678007952
+  },
+  {
+   "song": "cc_CliffRichard_WeDontTalkAnymore_1979",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": -0.0
+  },
+  {
+   "song": "cc_CliffRichard_WeDontTalkAnymore_1979",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": -0.0
+  },
+  {
+   "song": "cc_Commodores_Nightshift_1985",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.8660254037844387,
+   "copy": -0.8660254037844387
+  },
+  {
+   "song": "cc_Commodores_Nightshift_1985",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.8660254037844387,
+   "copy": -0.8660254037844387
+  },
+  {
+   "song": "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.3891393951395715,
+   "copy": -0.1462106636191257
+  },
+  {
+   "song": "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.3891393951395715,
+   "copy": -0.34680200014732127
+  },
+  {
+   "song": "cc_Cream_SunshineOfYourLove_1968",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.41097882846383205,
+   "copy": -0.25565966688741193
+  },
+  {
+   "song": "cc_Cream_SunshineOfYourLove_1968",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.41097882846383205,
+   "copy": -0.36214266715729937
+  },
+  {
+   "song": "cc_CreedenceClearwaterRevival_BadMoonRising_1969",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.12379257677214893,
+   "copy": 0.15966803497693308
+  },
+  {
+   "song": "cc_CreedenceClearwaterRevival_BadMoonRising_1969",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.12379257677214893,
+   "copy": -0.006288015471753723
+  },
+  {
+   "song": "cc_CultureClub_KarmaChameleon_1984",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5860277832959817,
+   "copy": 0.08847551801573993
+  },
+  {
+   "song": "cc_CultureClub_KarmaChameleon_1984",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5860277832959817,
+   "copy": 0.008288649556520478
+  },
+  {
+   "song": "cc_CyndiLauper_TheGooniesRGoodEnough_1985",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.39633873522208657,
+   "copy": 0.09555484171576763
+  },
+  {
+   "song": "cc_CyndiLauper_TheGooniesRGoodEnough_1985",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.39633873522208657,
+   "copy": 0.02566224287115934
+  },
+  {
+   "song": "cc_DarylHallAndJohnOates_KissOnMyList_1981",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5216275255659364,
+   "copy": 0.41429235163643463
+  },
+  {
+   "song": "cc_DarylHallAndJohnOates_KissOnMyList_1981",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5216275255659364,
+   "copy": 0.06938075042523321
+  },
+  {
+   "song": "cc_DepecheMode_WorldInMyEyes_1990",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.2956082225715739,
+   "copy": 0.30033461343914186
+  },
+  {
+   "song": "cc_DepecheMode_WorldInMyEyes_1990",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.2956082225715739,
+   "copy": 0.23849470611112855
+  },
+  {
+   "song": "cc_DonnaSummer_LastDance_1978",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.297833592687412,
+   "copy": 0.04329810875169082
+  },
+  {
+   "song": "cc_DonnaSummer_LastDance_1978",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.297833592687412,
+   "copy": -0.0005062392263911752
+  },
+  {
+   "song": "cc_Donovan_SunshineSuperman_1966",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.7189639903553129,
+   "copy": 0.3673645261406302
+  },
+  {
+   "song": "cc_Donovan_SunshineSuperman_1966",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.7189639903553129,
+   "copy": 0.3673645261406302
+  },
+  {
+   "song": "cc_DuranDuran_IsThereSomethingIShouldKnow_1983",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.4871775606111833,
+   "copy": -0.05500353652880201
+  },
+  {
+   "song": "cc_DuranDuran_IsThereSomethingIShouldKnow_1983",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.4871775606111833,
+   "copy": -0.14446189112198607
+  },
+  {
+   "song": "cc_EricClapton_LayDownSally_1978",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3834528926997155,
+   "copy": 0.045321789106510545
+  },
+  {
+   "song": "cc_EricClapton_LayDownSally_1978",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3834528926997155,
+   "copy": 0.002605944476543287
+  },
+  {
+   "song": "cc_EricClapton_LetItRain_1972",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3322776733650714,
+   "copy": 0.08775923788372018
+  },
+  {
+   "song": "cc_EricClapton_LetItRain_1972",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3322776733650714,
+   "copy": 0.0773432235882181
+  },
+  {
+   "song": "cc_GeorgeHarrison_CrackerboxPalace_1977",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.1213069927146108,
+   "copy": 0.23438834500202693
+  },
+  {
+   "song": "cc_GeorgeHarrison_CrackerboxPalace_1977",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.1213069927146108,
+   "copy": 0.13489230749100142
+  },
+  {
+   "song": "cc_GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.49526433348749654,
+   "copy": -0.08332576395412124
+  },
+  {
+   "song": "cc_GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.49526433348749654,
+   "copy": -0.16813196540882375
+  },
+  {
+   "song": "cc_GloriaGaynor_NeverCanSayGoodbye_1975",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.30428409440925913,
+   "copy": -0.14249070125856264
+  },
+  {
+   "song": "cc_GloriaGaynor_NeverCanSayGoodbye_1975",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.30428409440925913,
+   "copy": -0.21751157480324804
+  },
+  {
+   "song": "cc_HarryChapin_SundayMorningSunshine_1972",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4505107394990809,
+   "copy": 0.06451770465565512
+  },
+  {
+   "song": "cc_HarryChapin_SundayMorningSunshine_1972",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4505107394990809,
+   "copy": -0.014886295683876782
+  },
+  {
+   "song": "cc_Heart_WhoWillYouRunTo_1987",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3524525476285045,
+   "copy": -0.030515137638185436
+  },
+  {
+   "song": "cc_Heart_WhoWillYouRunTo_1987",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3524525476285045,
+   "copy": -0.08750522038937851
+  },
+  {
+   "song": "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5297720749774129,
+   "copy": -0.07206809997266284
+  },
+  {
+   "song": "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5297720749774129,
+   "copy": -0.17678693831049286
+  },
+  {
+   "song": "cc_JamesBrown_ColdSweatPart1_1967",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.30290461562674054,
+   "copy": 0.10597962895029663
+  },
+  {
+   "song": "cc_JamesBrown_ColdSweatPart1_1967",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.30290461562674054,
+   "copy": 0.05805814956890164
+  },
+  {
+   "song": "cc_JimmyReed_BabyWhatYouWantMeToDo_1960",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.026464128700062137,
+   "copy": 0.40664071606782337
+  },
+  {
+   "song": "cc_JimmyReed_BabyWhatYouWantMeToDo_1960",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.026464128700062137,
+   "copy": 0.2506193832628781
+  },
+  {
+   "song": "cc_JohnnyCash_IGotStripes_1959",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.37512034380299264,
+   "copy": 0.011614997347915258
+  },
+  {
+   "song": "cc_JohnnyCash_IGotStripes_1959",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.37512034380299264,
+   "copy": -0.08285569921649748
+  },
+  {
+   "song": "cc_JohnnyHorton_JohnnyReb_1959",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5851971677046317,
+   "copy": -0.1819804285628131
+  },
+  {
+   "song": "cc_JohnnyHorton_JohnnyReb_1959",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5851971677046317,
+   "copy": -0.1976739528578392
+  },
+  {
+   "song": "cc_JuiceNewton_QueenOfHearts_1981",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.35238676894687715,
+   "copy": -0.028956511584483157
+  },
+  {
+   "song": "cc_JuiceNewton_QueenOfHearts_1981",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.35238676894687715,
+   "copy": -0.06924258644252788
+  },
+  {
+   "song": "cc_LesleyGore_CaliforniaNights_1967",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.21444274544553468,
+   "copy": -0.012093158957780147
+  },
+  {
+   "song": "cc_LesleyGore_CaliforniaNights_1967",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.21444274544553468,
+   "copy": -0.2107616702731965
+  },
+  {
+   "song": "cc_Level42_SomethingAboutYou_1986",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.0701606325679527,
+   "copy": 0.19939914016097834
+  },
+  {
+   "song": "cc_Level42_SomethingAboutYou_1986",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.0701606325679527,
+   "copy": 0.09407870792896293
+  },
+  {
+   "song": "cc_LindaRonstadt_WhenWillIBeLoved_1975",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": 0.2708634506086733,
+   "copy": 0.6301048860803752
+  },
+  {
+   "song": "cc_LindaRonstadt_WhenWillIBeLoved_1975",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": 0.2708634506086733,
+   "copy": 0.5081686874241932
+  },
+  {
+   "song": "cc_LynyrdSkynyrd_SweetHomeAlabama_1974",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4744383263391828,
+   "copy": -0.18168479616497935
+  },
+  {
+   "song": "cc_LynyrdSkynyrd_SweetHomeAlabama_1974",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4744383263391828,
+   "copy": -0.279633669419193
+  },
+  {
+   "song": "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4569040551829879,
+   "copy": 0.056415505166213735
+  },
+  {
+   "song": "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4569040551829879,
+   "copy": 0.05331267677263922
+  },
+  {
+   "song": "cc_Oliver_GoodMorningStarshine_1969",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.19685778633317555,
+   "copy": 0.5919051959870416
+  },
+  {
+   "song": "cc_Oliver_GoodMorningStarshine_1969",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.19685778633317555,
+   "copy": 0.3838712682656069
+  },
+  {
+   "song": "cc_PatBenatar_Heartbreaker_1980",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.662275583650542,
+   "copy": -0.13125598856473672
+  },
+  {
+   "song": "cc_PatBenatar_Heartbreaker_1980",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.662275583650542,
+   "copy": -0.13125598856473672
+  },
+  {
+   "song": "cc_PaulMcCartneyAndWings_MyLove_1973",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.14446703195392924,
+   "copy": 0.005072580713705928
+  },
+  {
+   "song": "cc_PaulMcCartneyAndWings_MyLove_1973",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.14446703195392924,
+   "copy": -0.009883506534557163
+  },
+  {
+   "song": "cc_PaulMcCartney_MaybeImAmazed_1977",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.6911675818735195,
+   "copy": -0.47999974683026303
+  },
+  {
+   "song": "cc_PaulMcCartney_MaybeImAmazed_1977",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.6911675818735195,
+   "copy": -0.5445500950490922
+  },
+  {
+   "song": "cc_PeggyLee_Fever_1958",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.25698567478193934,
+   "copy": 0.2743883557529182
+  },
+  {
+   "song": "cc_PeggyLee_Fever_1958",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.25698567478193934,
+   "copy": 0.2514563906339514
+  },
+  {
+   "song": "cc_PetShopBoys_AlwaysOnMyMind_1988",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4168481987306624,
+   "copy": 0.10707521268567258
+  },
+  {
+   "song": "cc_PetShopBoys_AlwaysOnMyMind_1988",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4168481987306624,
+   "copy": 0.004783764750235785
+  },
+  {
+   "song": "cc_PeterGabriel_ShockTheMonkey_1982",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_PeterGabriel_ShockTheMonkey_1982",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": null,
+   "copy": null
+  },
+  {
+   "song": "cc_PhilCollins_TwoHearts_1989",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3761266717914279,
+   "copy": 0.12332265065883402
+  },
+  {
+   "song": "cc_PhilCollins_TwoHearts_1989",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3761266717914279,
+   "copy": -0.0022267486873629775
+  },
+  {
+   "song": "cc_PinkFloyd_AnotherBrickInTheWall_1980",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3333068356609585,
+   "copy": 0.16241422618181578
+  },
+  {
+   "song": "cc_PinkFloyd_AnotherBrickInTheWall_1980",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3333068356609585,
+   "copy": 0.00045047134976845815
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.4849734744400923,
+   "copy": 0.1920507927890539
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.4849734744400923,
+   "copy": 0.08198305464720462
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_MrsRobinson_1968",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.36831138349411996,
+   "copy": 0.13936270702150902
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_MrsRobinson_1968",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.36831138349411996,
+   "copy": -0.012581010161061019
+  },
+  {
+   "song": "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.10472417611988533,
+   "copy": 0.27466825660776173
+  },
+  {
+   "song": "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.10472417611988533,
+   "copy": 0.2452187640978648
+  },
+  {
+   "song": "cc_SteveMillerBand_RocknMe_1976",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3731893274958527,
+   "copy": 0.1757804715481559
+  },
+  {
+   "song": "cc_SteveMillerBand_RocknMe_1976",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3731893274958527,
+   "copy": 0.09211683117851625
+  },
+  {
+   "song": "cc_StevieB_BecauseILoveYou_1991",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3641106865262904,
+   "copy": -0.3161406100734594
+  },
+  {
+   "song": "cc_StevieB_BecauseILoveYou_1991",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3641106865262904,
+   "copy": -0.3276224741140673
+  },
+  {
+   "song": "cc_The5thDimension_IfICouldReachYou_1972",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.27093662402317426,
+   "copy": -0.0030381762557085603
+  },
+  {
+   "song": "cc_The5thDimension_IfICouldReachYou_1972",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.27093662402317426,
+   "copy": -0.059343111374343685
+  },
+  {
+   "song": "cc_TheBeatles_AHardDaysNight_1964",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.11607589145747599,
+   "copy": 0.17075898373733184
+  },
+  {
+   "song": "cc_TheBeatles_AHardDaysNight_1964",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.11607589145747599,
+   "copy": 0.11320816215488379
+  },
+  {
+   "song": "cc_TheBeatles_ComeTogether_1969",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5587394493676874,
+   "copy": -0.07496342494584762
+  },
+  {
+   "song": "cc_TheBeatles_ComeTogether_1969",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5587394493676874,
+   "copy": 0.15758402630766033
+  },
+  {
+   "song": "cc_TheBeatles_Help_1965",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.7881687798675178,
+   "copy": 0.3665317585117338
+  },
+  {
+   "song": "cc_TheBeatles_Help_1965",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.7881687798675178,
+   "copy": 0.3665317585117338
+  },
+  {
+   "song": "cc_TheBeatles_ObLaDiObLaDa_1976",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.2547037595481635,
+   "copy": 0.30740838721763647
+  },
+  {
+   "song": "cc_TheBeatles_ObLaDiObLaDa_1976",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.2547037595481635,
+   "copy": 0.30740838721763647
+  },
+  {
+   "song": "cc_TheChiffons_HesSoFine_1963",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.27159299408997667,
+   "copy": 0.27159299408997667
+  },
+  {
+   "song": "cc_TheChiffons_HesSoFine_1963",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.27159299408997667,
+   "copy": 0.27159299408997667
+  },
+  {
+   "song": "cc_TheCrystals_HesARebel_1962",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.48382105128617126,
+   "copy": -0.11617437561224964
+  },
+  {
+   "song": "cc_TheCrystals_HesARebel_1962",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.48382105128617126,
+   "copy": -0.18746679109478223
+  },
+  {
+   "song": "cc_TheEagles_AlreadyGone_1974",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": 0.3395544701000515,
+   "copy": 0.48480549168221965
+  },
+  {
+   "song": "cc_TheEagles_AlreadyGone_1974",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": 0.3395544701000515,
+   "copy": 0.24951480726201022
+  },
+  {
+   "song": "cc_TheEverlyBrothers_BirdDog_1958",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.603164234509969,
+   "copy": -0.036862112069574196
+  },
+  {
+   "song": "cc_TheEverlyBrothers_BirdDog_1958",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.603164234509969,
+   "copy": -0.0899579905697189
+  },
+  {
+   "song": "cc_TheEverlyBrothers_WalkRightBack_1961",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.2674047303321427,
+   "copy": -0.02685384844314734
+  },
+  {
+   "song": "cc_TheEverlyBrothers_WalkRightBack_1961",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.2674047303321427,
+   "copy": -0.04789293358680703
+  },
+  {
+   "song": "cc_TheHollies_CarrieAnne_1967",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3338563785097096,
+   "copy": -0.08037110356646635
+  },
+  {
+   "song": "cc_TheHollies_CarrieAnne_1967",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3338563785097096,
+   "copy": -0.20332253306581766
+  },
+  {
+   "song": "cc_TheKendalls_HeavensJustASinAway_1977",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.4787423370284504,
+   "copy": 0.18696936032721861
+  },
+  {
+   "song": "cc_TheKendalls_HeavensJustASinAway_1977",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.4787423370284504,
+   "copy": -0.02745818877376488
+  },
+  {
+   "song": "cc_TheLas_ThereSheGoes_1991",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.5227587515419015,
+   "copy": 0.25732488392175257
+  },
+  {
+   "song": "cc_TheLas_ThereSheGoes_1991",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.5227587515419015,
+   "copy": 0.22196954486242512
+  },
+  {
+   "song": "cc_TheMeters_LookKaPyPy_1970",
+   "kind": "k10 s1",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.4822487941589342
+  },
+  {
+   "song": "cc_TheMeters_LookKaPyPy_1970",
+   "kind": "k10 s2",
+   "clean": "yes",
+   "orig": -0.0,
+   "copy": 0.4822487941589342
+  },
+  {
+   "song": "cc_TheRollingStones_WildHorses_1971",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.36690903032349803,
+   "copy": -0.0714029899996752
+  },
+  {
+   "song": "cc_TheRollingStones_WildHorses_1971",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.36690903032349803,
+   "copy": -0.11410963407530739
+  },
+  {
+   "song": "cc_TheRonettes_BeMyBaby_1963",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.11838160721823532,
+   "copy": 0.028863249932863457
+  },
+  {
+   "song": "cc_TheRonettes_BeMyBaby_1963",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.11838160721823532,
+   "copy": -0.06960454122142158
+  },
+  {
+   "song": "cc_TheShirelles_WillYouLoveMeTomorrow_1961",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.36237400190778146,
+   "copy": 0.27636325234791215
+  },
+  {
+   "song": "cc_TheShirelles_WillYouLoveMeTomorrow_1961",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.36237400190778146,
+   "copy": 0.1916443954934413
+  },
+  {
+   "song": "cc_TheTurtles_HappyTogether_1967",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.45270050445208543,
+   "copy": 0.06914449023482563
+  },
+  {
+   "song": "cc_TheTurtles_HappyTogether_1967",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.45270050445208543,
+   "copy": -0.13028570570251397
+  },
+  {
+   "song": "cc_UB40_RedRedWine_1984",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.508032180240564,
+   "copy": -0.23773340155268377
+  },
+  {
+   "song": "cc_UB40_RedRedWine_1984",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.508032180240564,
+   "copy": -0.28852579399783373
+  },
+  {
+   "song": "cc_VanHalen_WhenItsLove_1988",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.34673135783823883,
+   "copy": 0.20385060222988785
+  },
+  {
+   "song": "cc_VanHalen_WhenItsLove_1988",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.34673135783823883,
+   "copy": 0.20385060222988785
+  },
+  {
+   "song": "cc_VillagePeople_InTheNavy_1979",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.7698861649797529,
+   "copy": 0.2340179775034721
+  },
+  {
+   "song": "cc_VillagePeople_InTheNavy_1979",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.7698861649797529,
+   "copy": 0.2340179775034721
+  },
+  {
+   "song": "cc_Whitesnake_HereIGoAgain_1987",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.46504642171802263,
+   "copy": -0.36519021265895535
+  },
+  {
+   "song": "cc_Whitesnake_HereIGoAgain_1987",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.46504642171802263,
+   "copy": -0.4022917180424968
+  },
+  {
+   "song": "cc_WilsonPhillips_HoldOn_1990",
+   "kind": "k10 s1",
+   "clean": "partly",
+   "orig": -0.3547602862204349,
+   "copy": -0.23925072634077296
+  },
+  {
+   "song": "cc_WilsonPhillips_HoldOn_1990",
+   "kind": "k10 s2",
+   "clean": "partly",
+   "orig": -0.3547602862204349,
+   "copy": -0.3547602862204349
+  }
+ ],
+ "control": [
+  {
+   "song": "cc_AnitaBaker_CaughtUpInTheRapture_1987",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.07676608260577698,
+   "copy": -0.07676608260577698,
+   "differs": false
+  },
+  {
+   "song": "cc_AnneMurray_LoveSong_1974",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.42105093778658464,
+   "copy": -0.42105093778658464,
+   "differs": false
+  },
+  {
+   "song": "cc_BachmanTurnerOverdrive_RollOnDownTheHighway_1975",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.45804481564233196,
+   "copy": -0.45804481564233196,
+   "differs": false
+  },
+  {
+   "song": "cc_BillyIdol_WhiteWedding_1983",
+   "made": true,
+   "lines_moved": 2,
+   "orig": -0.5353098203597474,
+   "copy": -0.5353098203597474,
+   "differs": false
+  },
+  {
+   "song": "cc_BobSeger_LikeARock_1986",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.4375483121801678,
+   "copy": -0.4375483121801678,
+   "differs": false
+  },
+  {
+   "song": "cc_BruceSpringsteen_MyHometown_1985",
+   "made": true,
+   "lines_moved": 12,
+   "orig": -0.30778364648695145,
+   "copy": -0.30778364648695145,
+   "differs": false
+  },
+  {
+   "song": "cc_Chicago_25Or6To4_1970",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.3135393925162655,
+   "copy": -0.3135393925162655,
+   "differs": false
+  },
+  {
+   "song": "cc_CliffRichard_WeDontTalkAnymore_1979",
+   "made": true,
+   "lines_moved": 1,
+   "orig": -0.0,
+   "copy": -0.0,
+   "differs": false
+  },
+  {
+   "song": "cc_Commodores_Nightshift_1985",
+   "made": true,
+   "lines_moved": 2,
+   "orig": -0.8660254037844387,
+   "copy": -0.8660254037844387,
+   "differs": false
+  },
+  {
+   "song": "cc_CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.3891393951395715,
+   "copy": -0.3891393951395715,
+   "differs": false
+  },
+  {
+   "song": "cc_Cream_SunshineOfYourLove_1968",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.41097882846383205,
+   "copy": -0.41097882846383205,
+   "differs": false
+  },
+  {
+   "song": "cc_CreedenceClearwaterRevival_BadMoonRising_1969",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.12379257677214893,
+   "copy": -0.12379257677214893,
+   "differs": false
+  },
+  {
+   "song": "cc_CultureClub_KarmaChameleon_1984",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.5860277832959817,
+   "copy": -0.5860277832959817,
+   "differs": false
+  },
+  {
+   "song": "cc_CyndiLauper_TheGooniesRGoodEnough_1985",
+   "made": true,
+   "lines_moved": 12,
+   "orig": -0.39633873522208657,
+   "copy": -0.39633873522208657,
+   "differs": false
+  },
+  {
+   "song": "cc_DarylHallAndJohnOates_KissOnMyList_1981",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.5216275255659364,
+   "copy": -0.5216275255659364,
+   "differs": false
+  },
+  {
+   "song": "cc_DepecheMode_WorldInMyEyes_1990",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.2956082225715739,
+   "copy": -0.2956082225715739,
+   "differs": false
+  },
+  {
+   "song": "cc_DonnaSummer_LastDance_1978",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.297833592687412,
+   "copy": -0.297833592687412,
+   "differs": false
+  },
+  {
+   "song": "cc_Donovan_SunshineSuperman_1966",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.7189639903553129,
+   "copy": -0.7189639903553129,
+   "differs": false
+  },
+  {
+   "song": "cc_DuranDuran_IsThereSomethingIShouldKnow_1983",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.4871775606111833,
+   "copy": -0.4871775606111833,
+   "differs": false
+  },
+  {
+   "song": "cc_EricClapton_LayDownSally_1978",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.3834528926997155,
+   "copy": -0.3834528926997155,
+   "differs": false
+  },
+  {
+   "song": "cc_EricClapton_LetItRain_1972",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.3322776733650714,
+   "copy": -0.3322776733650714,
+   "differs": false
+  },
+  {
+   "song": "cc_GeorgeHarrison_CrackerboxPalace_1977",
+   "made": true,
+   "lines_moved": 15,
+   "orig": -0.1213069927146108,
+   "copy": -0.1213069927146108,
+   "differs": false
+  },
+  {
+   "song": "cc_GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "made": true,
+   "lines_moved": 14,
+   "orig": -0.49526433348749654,
+   "copy": -0.49526433348749654,
+   "differs": false
+  },
+  {
+   "song": "cc_GloriaGaynor_NeverCanSayGoodbye_1975",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.30428409440925913,
+   "copy": -0.30428409440925913,
+   "differs": false
+  },
+  {
+   "song": "cc_HarryChapin_SundayMorningSunshine_1972",
+   "made": true,
+   "lines_moved": 3,
+   "orig": -0.4505107394990809,
+   "copy": -0.4505107394990809,
+   "differs": false
+  },
+  {
+   "song": "cc_Heart_WhoWillYouRunTo_1987",
+   "made": true,
+   "lines_moved": 12,
+   "orig": -0.3524525476285045,
+   "copy": -0.3524525476285045,
+   "differs": false
+  },
+  {
+   "song": "cc_JFrankWilsonAndTheCavaliers_LastKiss_1964",
+   "made": true,
+   "lines_moved": 13,
+   "orig": -0.5297720749774129,
+   "copy": -0.5297720749774129,
+   "differs": false
+  },
+  {
+   "song": "cc_JamesBrown_ColdSweatPart1_1967",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.30290461562674054,
+   "copy": -0.30290461562674054,
+   "differs": false
+  },
+  {
+   "song": "cc_JimmyReed_BabyWhatYouWantMeToDo_1960",
+   "made": true,
+   "lines_moved": 5,
+   "orig": 0.026464128700062137,
+   "copy": 0.026464128700062137,
+   "differs": false
+  },
+  {
+   "song": "cc_JohnnyCash_IGotStripes_1959",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.37512034380299264,
+   "copy": -0.37512034380299264,
+   "differs": false
+  },
+  {
+   "song": "cc_JohnnyHorton_JohnnyReb_1959",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.5851971677046317,
+   "copy": -0.5851971677046317,
+   "differs": false
+  },
+  {
+   "song": "cc_JuiceNewton_QueenOfHearts_1981",
+   "made": true,
+   "lines_moved": 9,
+   "orig": -0.35238676894687715,
+   "copy": -0.35238676894687715,
+   "differs": false
+  },
+  {
+   "song": "cc_LesleyGore_CaliforniaNights_1967",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.21444274544553468,
+   "copy": -0.21444274544553468,
+   "differs": false
+  },
+  {
+   "song": "cc_Level42_SomethingAboutYou_1986",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.0701606325679527,
+   "copy": -0.0701606325679527,
+   "differs": false
+  },
+  {
+   "song": "cc_LindaRonstadt_WhenWillIBeLoved_1975",
+   "made": true,
+   "lines_moved": 5,
+   "orig": 0.2708634506086733,
+   "copy": 0.2708634506086733,
+   "differs": false
+  },
+  {
+   "song": "cc_LynyrdSkynyrd_SweetHomeAlabama_1974",
+   "made": true,
+   "lines_moved": 9,
+   "orig": -0.4744383263391828,
+   "copy": -0.4744383263391828,
+   "differs": false
+  },
+  {
+   "song": "cc_NakedEyes_AlwaysSomethingThereToRemindMe_1983",
+   "made": true,
+   "lines_moved": 9,
+   "orig": -0.4569040551829879,
+   "copy": -0.4569040551829879,
+   "differs": false
+  },
+  {
+   "song": "cc_Oliver_GoodMorningStarshine_1969",
+   "made": true,
+   "lines_moved": 8,
+   "orig": 0.19685778633317555,
+   "copy": 0.19685778633317555,
+   "differs": false
+  },
+  {
+   "song": "cc_OtisRedding_TheDockOfTheBay_1968",
+   "made": true,
+   "lines_moved": 3,
+   "orig": null,
+   "copy": null,
+   "differs": null
+  },
+  {
+   "song": "cc_PatBenatar_Heartbreaker_1980",
+   "made": true,
+   "lines_moved": 4,
+   "orig": -0.662275583650542,
+   "copy": -0.662275583650542,
+   "differs": false
+  },
+  {
+   "song": "cc_PaulMcCartneyAndWings_MyLove_1973",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.14446703195392924,
+   "copy": -0.14446703195392924,
+   "differs": false
+  },
+  {
+   "song": "cc_PaulMcCartney_MaybeImAmazed_1977",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.6911675818735195,
+   "copy": -0.6911675818735195,
+   "differs": false
+  },
+  {
+   "song": "cc_PeggyLee_Fever_1958",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.25698567478193934,
+   "copy": -0.25698567478193934,
+   "differs": false
+  },
+  {
+   "song": "cc_PetShopBoys_AlwaysOnMyMind_1988",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.4168481987306624,
+   "copy": -0.4168481987306624,
+   "differs": false
+  },
+  {
+   "song": "cc_PeterGabriel_ShockTheMonkey_1982",
+   "made": true,
+   "lines_moved": 1,
+   "orig": null,
+   "copy": null,
+   "differs": null
+  },
+  {
+   "song": "cc_PhilCollins_TwoHearts_1989",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.3761266717914279,
+   "copy": -0.3761266717914279,
+   "differs": false
+  },
+  {
+   "song": "cc_PinkFloyd_AnotherBrickInTheWall_1980",
+   "made": true,
+   "lines_moved": 4,
+   "orig": -0.3333068356609585,
+   "copy": -0.3333068356609585,
+   "differs": false
+  },
+  {
+   "song": "cc_RickJames_SuperFreak_1981",
+   "made": true,
+   "lines_moved": 1,
+   "orig": null,
+   "copy": null,
+   "differs": null
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_AHazyShadeOfWinter_1966",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.4849734744400923,
+   "copy": -0.4849734744400923,
+   "differs": false
+  },
+  {
+   "song": "cc_SimonAndGarfunkel_MrsRobinson_1968",
+   "made": true,
+   "lines_moved": 9,
+   "orig": -0.36831138349411996,
+   "copy": -0.36831138349411996,
+   "differs": false
+  },
+  {
+   "song": "cc_StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "made": true,
+   "lines_moved": 5,
+   "orig": 0.10472417611988533,
+   "copy": 0.10472417611988533,
+   "differs": false
+  },
+  {
+   "song": "cc_SteveMillerBand_RocknMe_1976",
+   "made": true,
+   "lines_moved": 11,
+   "orig": -0.3731893274958527,
+   "copy": -0.3731893274958527,
+   "differs": false
+  },
+  {
+   "song": "cc_StevieB_BecauseILoveYou_1991",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.3641106865262904,
+   "copy": -0.3641106865262904,
+   "differs": false
+  },
+  {
+   "song": "cc_The5thDimension_IfICouldReachYou_1972",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.27093662402317426,
+   "copy": -0.27093662402317426,
+   "differs": false
+  },
+  {
+   "song": "cc_TheBeatles_AHardDaysNight_1964",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.11607589145747599,
+   "copy": -0.11607589145747599,
+   "differs": false
+  },
+  {
+   "song": "cc_TheBeatles_ComeTogether_1969",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.5587394493676874,
+   "copy": -0.5587394493676874,
+   "differs": false
+  },
+  {
+   "song": "cc_TheBeatles_Help_1965",
+   "made": true,
+   "lines_moved": 4,
+   "orig": -0.7881687798675178,
+   "copy": -0.7881687798675178,
+   "differs": false
+  },
+  {
+   "song": "cc_TheBeatles_ObLaDiObLaDa_1976",
+   "made": true,
+   "lines_moved": 6,
+   "orig": 0.2547037595481635,
+   "copy": 0.2547037595481635,
+   "differs": false
+  },
+  {
+   "song": "cc_TheChiffons_HesSoFine_1963",
+   "made": true,
+   "lines_moved": 6,
+   "orig": 0.27159299408997667,
+   "copy": 0.27159299408997667,
+   "differs": false
+  },
+  {
+   "song": "cc_TheCrystals_HesARebel_1962",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.48382105128617126,
+   "copy": -0.48382105128617126,
+   "differs": false
+  },
+  {
+   "song": "cc_TheEagles_AlreadyGone_1974",
+   "made": true,
+   "lines_moved": 9,
+   "orig": 0.3395544701000515,
+   "copy": 0.3395544701000515,
+   "differs": false
+  },
+  {
+   "song": "cc_TheEverlyBrothers_BirdDog_1958",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.603164234509969,
+   "copy": -0.603164234509969,
+   "differs": false
+  },
+  {
+   "song": "cc_TheEverlyBrothers_WalkRightBack_1961",
+   "made": true,
+   "lines_moved": 4,
+   "orig": -0.2674047303321427,
+   "copy": -0.2674047303321427,
+   "differs": false
+  },
+  {
+   "song": "cc_TheHollies_CarrieAnne_1967",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.3338563785097096,
+   "copy": -0.3338563785097096,
+   "differs": false
+  },
+  {
+   "song": "cc_TheKendalls_HeavensJustASinAway_1977",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.4787423370284504,
+   "copy": -0.4787423370284504,
+   "differs": false
+  },
+  {
+   "song": "cc_TheLas_ThereSheGoes_1991",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.5227587515419015,
+   "copy": -0.5227587515419015,
+   "differs": false
+  },
+  {
+   "song": "cc_TheMeters_LookKaPyPy_1970",
+   "made": true,
+   "lines_moved": 4,
+   "orig": -0.0,
+   "copy": -0.0,
+   "differs": false
+  },
+  {
+   "song": "cc_TheRembrandts_Someone_1991",
+   "made": true,
+   "lines_moved": 2,
+   "orig": -0.5573238358246299,
+   "copy": -0.5573238358246299,
+   "differs": false
+  },
+  {
+   "song": "cc_TheRollingStones_WildHorses_1971",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.36690903032349803,
+   "copy": -0.36690903032349803,
+   "differs": false
+  },
+  {
+   "song": "cc_TheRonettes_BeMyBaby_1963",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.11838160721823532,
+   "copy": -0.11838160721823532,
+   "differs": false
+  },
+  {
+   "song": "cc_TheShirelles_WillYouLoveMeTomorrow_1961",
+   "made": true,
+   "lines_moved": 8,
+   "orig": -0.36237400190778146,
+   "copy": -0.36237400190778146,
+   "differs": false
+  },
+  {
+   "song": "cc_TheTurtles_HappyTogether_1967",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.45270050445208543,
+   "copy": -0.45270050445208543,
+   "differs": false
+  },
+  {
+   "song": "cc_UB40_RedRedWine_1984",
+   "made": true,
+   "lines_moved": 10,
+   "orig": -0.508032180240564,
+   "copy": -0.508032180240564,
+   "differs": false
+  },
+  {
+   "song": "cc_VanHalen_WhenItsLove_1988",
+   "made": true,
+   "lines_moved": 6,
+   "orig": -0.34673135783823883,
+   "copy": -0.34673135783823883,
+   "differs": false
+  },
+  {
+   "song": "cc_VillagePeople_InTheNavy_1979",
+   "made": true,
+   "lines_moved": 7,
+   "orig": -0.7698861649797529,
+   "copy": -0.7698861649797529,
+   "differs": false
+  },
+  {
+   "song": "cc_Whitesnake_HereIGoAgain_1987",
+   "made": true,
+   "lines_moved": 5,
+   "orig": -0.46504642171802263,
+   "copy": -0.46504642171802263,
+   "differs": false
+  },
+  {
+   "song": "cc_WilsonPhillips_HoldOn_1990",
+   "made": true,
+   "lines_moved": 1,
+   "orig": -0.3547602862204349,
+   "copy": -0.3547602862204349,
+   "differs": false
+  }
+ ],
+ "verdict": {
+  "k5": {
+   "N_songs": 73,
+   "tells": 60,
+   "k_crit": 45,
+   "power": 1.0,
+   "p_songs": 1.1535369252621322e-08,
+   "pairs": 146,
+   "right": 125,
+   "wrong": 20,
+   "ties": 1,
+   "left_out": 5,
+   "share": 0.856,
+   "p_pairs": 1.63979380186953e-19,
+   "by_kind": {
+    "k5 s1": {
+     "right": 62,
+     "n": 73,
+     "ties": 1
+    },
+    "k5 s2": {
+     "right": 63,
+     "n": 73,
+     "ties": 0
+    }
+   }
+  },
+  "k10_reported": {
+   "N_songs": 73,
+   "tells": 67,
+   "k_crit": 45,
+   "power": 1.0,
+   "p_songs": 1.9736303257718323e-14,
+   "pairs": 146,
+   "right": 136,
+   "wrong": 3,
+   "ties": 7,
+   "left_out": 2,
+   "share": 0.932,
+   "p_pairs": 1.069454628252886e-29,
+   "by_kind": {
+    "k10 s1": {
+     "right": 69,
+     "n": 73,
+     "ties": 3
+    },
+    "k10 s2": {
+     "right": 67,
+     "n": 73,
+     "ties": 4
+    }
+   }
+  },
+  "control": {
+   "read": 74,
+   "moved": 0,
+   "rule_met": true
+  },
+  "verdict": "passes the floor",
+  "originals_read": 74,
+  "originals_mean_fit": 0.34
+ }
+}

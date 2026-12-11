@@ -7,5 +7,6 @@
 | PR01 the protected voice, CLEAR (`pr01/`, 11 Dec) | 0 (1 readable, wrong): out | 0: out | 0 | 14 of 14; **control moved 5 of 7: out** | not read | fails (54, 55 cover the voice most) | out as written; the octave-down control is not neutral for a register-dependent band |
 | PR01, OVER | 0 (1 readable, tie): out | 0: out | 0 | 10 of 14, 5 of 7 tell; control moved 2 of 7: out | not read | fails | out (my transitive merge) |
 | **PR03 heightened speech, FIT (`pr03/`, 11 Dec)** | **8: unsettled** | 4: unsettled | 3 | **14 of 14; control 0 of 7: passes** | NUCLEUS_PEAK +0.006: unsettled | fails (the nines fit worse than V3) | **a check that sees broken settings; not a judge** |
+| PR03 away from home (`pr03_cocopops/`, 11 Dec): FIT on 77 CoCoPops songs' copies | - | - | - | **k5 0.856, 60 of 73 songs tell; control 0 of 74: passes the floor** (k10 0.932 reported) | - | - | **floor away from home with words: tests 1 and 2** |
 
 B2 for the ledger rows was the interim reading on T1's copies without controls. Next through it: `load.py` as it stands and the maintainer's PR05 form (B2 to B4), then PR02 and PR04 where their probes exist, then PR06 to PR10 as research vectors posts them.
