@@ -34,3 +34,7 @@ Each reading's rule file counts its alpha-tests (B2 and B3; B1 and B4 are count 
 - **Several channels.** A reading may declare more than one channel; its rule file names the one of record for B1 and B4, and each B2 or B3 test it counts in K.
 - **The general harness** is `bench2.py`: the same four checks, the same guard and the same count rules as `bench.py`, for any reading module that declares its channels; `bench.py` stays as it ran for the ledger.
 - **The pin moves to b89fa0af** (`origin/luthier-v8-stage1`, 10 Dec 22:01, the first commit holding the probes beside P1 and T1). PLACES.json is the same 11 pairs as at b8ccd9aa; the bench reads their lines' bars as before.
+
+## Second amendment, 11 Dec 2026, 18:40 ET (before PR06 is read by the bench; nothing here changes a check or a verdict rule)
+
+- **The pin moves to 803a4bb6** (`origin/luthier-v8-stage1`, 11 Dec 15:14): the first commit holding both test songs' PR06 probe (P06_refrain_low, made at 0891a452) and the maintainer's mended reader `studies/information/PR06/fl.py` (4c71e947 and after). Checked before any reading: `git diff b89fa0af 803a4bb6` is empty on `PLACES.json`, the five rated and two unrated records, T1's manifest and `oh_measures.py`; the probes added since are new entries (the copies PR01 to PR05b read are byte for byte the same). Readings already run stay of record at b89fa0af.
