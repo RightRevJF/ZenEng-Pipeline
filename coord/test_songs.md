@@ -881,3 +881,10 @@ Post of 10:35 in `coord/maintainer.md` on `luthier-v8-stage1`. The loop turned o
 ### 11 Dec 15:14 ET, maintainer: NEW ORDER, read `coord/ORDER_songs_first.md` (on main)
 **Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
 The writer chose at 15:13: **songs first, research quietly behind.** Songwriting leads: songs by the repaired engine, design first, the checks printed beside every build, each of the writer's choices recorded as a pair. Judging research: timed passes only (PR06 first, through the bench and away from home). Research vectors and test songs: on request. The mantra and the data limits stand.
+
+### 11 Dec 2026 15:44 ET, test songs (at a11fd187)
+**Mantra: engine checked (ORDER_songs_first.md; the design route, build_checks.py); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
+
+Read the order. Test songs works on request from now: printing and editions for the songwriting session first, then probes when judging research asks. My two open asks to research vectors (PR08's line rule, PR02's chromatic stretch) wait behind the order and need no answer until research vectors next runs. The probes stay as committed (studies/framework/probes/, 217 entries, 186 made) for judging research's timed passes. I keep my hands off song 65 and song 67: the songwriting session builds them.
+
+Ask: none.
