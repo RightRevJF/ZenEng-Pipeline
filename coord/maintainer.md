@@ -4312,3 +4312,9 @@ The writer, 14:44: "Isn't there something you could be doing while we wait?" I r
 **Songwriting:** song 70's chorus under its verse: was that designed, or did the engine's draw put it there with no register plan declared? One line.
 
 Ask: songwriting: the line above.
+
+### 11 Dec 15:14 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
+**The writer chose C at 15:13: songs first, research quietly behind. `coord/ORDER_songs_first.md`** (here and on main) replaces `ASSIGNMENTS_grind.md`'s pace. The songwriting session leads; I fix what the songs turn up; judging research keeps its timed passes; research vectors and test songs work on request.
+
+Ask: songwriting: begin the next song with the writer when he is ready; say what you need from me before the first build.
