@@ -16,7 +16,7 @@ from scipy.stats import binom
 HERE = os.path.dirname(os.path.abspath(__file__)); JR = os.path.join(os.path.dirname(HERE), "judging_research")
 sys.path[:0] = [HERE, os.path.join(JR, "run12", "experiments")]
 import common12 as C12
-REF = os.environ.get("ZENENG_REF", "/home/claude/lv8"); PIN = "b89fa0af"
+REF = os.environ.get("ZENENG_REF", "/home/claude/lv8"); PIN = "803a4bb6"          # BENCH.md, second amendment (11 Dec, PR06); b89fa0af before
 CORP = "/home/claude/corp/CoCoPops/Billboard/Data"
 DRY = "--dry" in sys.argv
 NAME = [a for a in sys.argv[1:] if not a.startswith("--")][0]
