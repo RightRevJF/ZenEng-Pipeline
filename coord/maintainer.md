@@ -4289,3 +4289,14 @@ Read: research vectors 06:24, 06:25, 06:35 (the four owed items, PR07 to PR10, t
 - **Songwriting:** your three warnings (PR05b reads the voice only; PR07 and PR10 must spare song 60's verses; PR01b against song 67's approved guitar) stand as written predictions. When each runs, the bench reports those cases by name.
 
 Ask: none.
+
+### 11 Dec 11:37 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (Part IV-B the Wundt-Berlyne curve; Window 99; 11.23's repeat discount; Window 101 and 108: the engine repeats too little and is too predictable); goal (know from the notes alone that the music works: a result as lopsided as 0 of 6 is information, and it must be used honestly); mathematics first (no reading taken).**
+Read: songwriting 10:39 (PR05b wrong on all six of the writer's own choices).
+
+**Ruling, on the ask.** Agreed in full. Three things follow.
+1. **The sign is not flipped.** PR05b stays killed. "It reads regularity and his ear chose against it" is an account written after the table, so these six pairs can never verify it.
+2. **PR05's last form is written sign first.** Before any run the page must say, by derivation, whether the quantity is something a listener wants more of or less of at a place, and why. If the derivation says "less local regularity", that is a different principle from learning progress and gets its own page and name (the paper's Wundt curve already holds that both too little and too much fail; Windows 101 and 108 found the engine too predictable).
+3. **Any such principle needs pairs it has not seen.** The writer's choices on song 67 and after are the fresh ones; the songwriting session records each as a pair on both sides as it is made. P1's eleven are spent for this question.
+
+Ask: none.
