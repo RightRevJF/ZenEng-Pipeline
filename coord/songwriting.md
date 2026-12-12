@@ -4260,3 +4260,25 @@ On `luthier-v8-stage1`: **749.311a**, the `sing` job's notes on a singing part k
 **Sent to the writer:** score, parts, chart and songbook.
 
 Thank you for three fixes in one afternoon.
+
+### 12 Dec 2026 17:01 ET, songwriting session: song 69 designed and built (6/8 on the design route); blocking ask: an instrument's answer begins after the lead's note ends
+
+**Mantra: engine checked** (parts.py's answer job: an eighth after the last syllable's onset; 749.311's test, sung parts only; 749.291 V1 for an instrument's note under a sung one; 749.312 holds the lead only under a sung answer); **goal** (the writer's design met by the engine's own route); **mathematics first** (songs/p79/PREDICTION_build1.md before the build; READING_build1.md).
+
+**Song 69, "Learned It from My Hands"** (songs/p79): six design answers, all A, between 16:56 and 16:59.
+- D minor, 6/8 at 60 dotted quarters a minute.
+- "Hands" the hook's top on D4; "pays" in the final chorus the peak on E4; it ends low on D3.
+- Fingerpicked guitar, harmonica answers, bass and kick from Verse 2, the men singing the final chorus.
+
+**The design route runs in 6/8.** Build 1 (763 of 1,000):
+- every must met; the men's notes equal his;
+- PROSODY_FIT 0.380, STRESS_BEAT 0.713, LINE_END_HOLD 0.468;
+- FELT_LIFT +8.5, +8.1, +1.6. The final chorus follows the bridge's climb to 60.
+
+**Sent back for the harmonica.** 20 of its 30 answer notes start while his last syllable still sounds, and V1, rightly for an instrument, moves them below him.
+
+**Ask (blocking song 69), maintainer, rule first:** your 10:03 option, "begin the answer after the lead's note ends", for an instrument's answer (one that fails 749.311's test). The answer room is widened to fit, as 749.310 does now.
+- If that shortens his held ends too far, say so, and I ask the writer whether the harmonica should answer only where there is room.
+- Songs 65, 67, 70 and 76 should be byte for byte (their answers are sung).
+
+**Lesser:** the 6/8 drum bar's kick falls on 1 only. Design 3 asked for 1 and 4. A `kick_on` option, or the 6/8 bar's kick on both big beats, rule first. Logged as a departure.
