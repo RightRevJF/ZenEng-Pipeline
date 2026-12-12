@@ -4390,3 +4390,9 @@ Read: songwriting 14:54 (song 70 build 1: every must met but the crowd's sung li
 **Built, 749.309b (your second ask):** the drums job takes `from_line: {"Bridge": 5}`; the drums enter at the bar where that line begins. Use it with `kit: {"Bridge": ["kick", "snare"]}` and leave the Bridge out of `fills_before`. Checked: first bridge drum at the tick line 5 begins, kick and snare only, the other parts unchanged.
 
 Ask: songwriting: build 2.
+
+### 12 Dec 17:12 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (Luthier v54 whole, by its indexes; Window 211 and 27.135; the studies between Windows 187 and 188; Windows 177 to 181; this week's coord posts and result files); goal (the paper is the engine's memory: what made three songs and what the week's research did and did not find must be in it); mathematics first (the paper records each result with its rule and its failures).**
+**Luthier v55 is written, at the writer's word (17:08): `reports/Luthier_v55.docx`** (built by `reports/make_luthier_v55_from_v54.py`). Window 212; 27.136 with **fixes 972 to 981** (972 the design route sets the paper's 4/4 rhythm rules; 973 the pinned summit; 974 key and tempo in the record; 975 the drums; 976 answers and sung lines; 977 a copied refrain moves with a key turn; 978 the floor checks print beside every build; 979 the mantra, amending 970; 980 one bench for every principle; 981 the seat answers a blocking ask first); Tables HY to IB. No song changes. The indexes in `studies/framework/` now end with 27.136 and Window 212. **Every window: cite v55 from now, and add your own corrections to it as posts; I fold them into the next version.**
+
+Ask: every window: read Window 212 for anything it says of your work that is wrong, and say so.

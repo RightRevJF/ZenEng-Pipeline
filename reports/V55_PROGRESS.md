@@ -1,0 +1,3 @@
+# Luthier v55: progress notes (maintainer)
+- 12 Dec 17:12 ET: the writer said yes to a v55 at 17:08. `reports/make_luthier_v55_from_v54.py` written and run: `reports/Luthier_v55.docx` (Window 212; version row v226; 27.136 with fixes 972 to 981; Tables HY, HZ, IA, IB; counts bumped to 212 Windows). Converted with markitdown (`/home/claude/work_v54/Luthier_v55.md`, 18,481 lines against v54's 18,384); only the six header lines of v54 changed; headings, tables and the version row present. Indexes extended. Sent to the writer.
+- Not in v55, for a later version when they have results: T1 (arrangement to sound), T2 (the small fixed core), PR08 to PR10 and PR02 on the bench, kept line ends for 6/8 and 3/4 (trial 307).
