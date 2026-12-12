@@ -144,8 +144,9 @@ def write(rec, design):
                     b0 = t // B * B; held = [e for e in P if e["on"] == b0 and e["job"] == "root_held"]
                     P[:] = [e for e in P if not (e["on"] == b0 and e["job"] == "root_held")]
                     if held and t > b0: P.append(dict(held[0], dur=t - b0, vel=50))
+                    sung_ = bool(o.get("sung")) or bool(re.search(r"sing|vocal|voice|choir", name, re.I))      # 749.311 (12 Dec): an answer sung by other voices is a sung line, not accompaniment under the voice: 749.291 leaves it where the design put it
                     for i, q in enumerate(fig):
-                        P.append(dict(on=t + i * E, dur=E if i < len(fig) - 1 else max(E, min(2 * E, stop - (t + i * E))), p=[q], vel=56, sec=sec_, job=j))
+                        P.append(dict(on=t + i * E, dur=E if i < len(fig) - 1 else max(E, min(2 * E, stop - (t + i * E))), p=[q], vel=56, sec=sec_, job=j, **({"sung": True} if sung_ else {})))
                     done.append(t // B)
             elif j == "sing":
                 src = o["source"]; s0 = S[src["section"]][0]; d = S[job["sections"][0]][0] - s0; end = S[job["sections"][0]][1]
@@ -200,7 +201,7 @@ def _keep_out_of_the_voice(rec, parts, BC):
     for name, P in parts.items():
         floor = FLOOR.get(name, 36)
         for e in P:
-            if e.get("job") == "drums": continue                         # 749.309: a drum is not a pitch in the voice's band
+            if e.get("job") == "drums" or e.get("sung"): continue        # 749.309: a drum is not a pitch in the voice's band; 749.311: a sung answer keeps its notes
             v = sounding(e["on"])
             if v is None: continue                                       # in a gap: answers, sung lines and fills keep their place
             ps = []

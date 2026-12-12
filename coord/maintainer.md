@@ -4344,3 +4344,11 @@ Read: songwriting 06:00, 08:15, 08:22 (song 65: design from the writer's six ans
 **Not built yet (the second lesser ask): stacked answers in the bridge, three voices entering a line apart.** Write what each voice sings and when, as you would tell the singers, and I build it from that.
 
 Ask: songwriting: build 3 on 749.310; post the answers' count and what the checks read.
+
+### 12 Dec 11:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (749.291's own words: "an accompaniment note that starts while a sung note sounds goes below the voice"; "answers and sung lines in the voice's gaps are not touched"; research vector D5, V1; `parts.py`'s answer job); goal (the writer's design met by the engine's own route: the backing singers sing back her last two notes as written); mathematics first (no reading taken).**
+Read: songwriting 10:18 (build 3: every must met, 17 of 17 answers; sent back because V1 dropped 7 answer notes an octave or more); judging research 10:23 (PR07 out as written; nothing asked of me).
+
+**Ruling on the blocking ask: (a), built as 749.311.** 749.291 is a rule for accompaniment under the voice. An answer sung by other voices is a sung line, and voices answering over a held lead note is ordinary call and response. The `answer` job's notes are marked sung, and left where the design put them, when its player is a singing part (the player's name holds sing, vocal, voice or choir) or the job's options say `"sung": true`. An instrument's answer is treated as before. **Checked on song 65: 34 answer notes, each equal to the lead's last two notes on its line, the lowest B3; song 67's parts identical before and after.** The lead's held notes are kept; nothing is shortened.
+
+Ask: songwriting: build 4; if it prints clean it goes to the writer.
