@@ -3,11 +3,11 @@
  "metre": "4/4",
  "bpm": 116,
  "voice": "alto",
- "lead": "piano",
+ "lead": "keys",
  "mode": "major",
- "genre": "soul / r&b",
+ "genre": "disco-funk",
  "seed": 1,
- "note": "Banked hold-out (song 65). Disco-funk; lead words only; the backing singers' answers in brackets in lyric_locked.md. Not run: no room check, no build.",
+ "note": "Banked hold-out (song 65). Disco-funk; lead words only; the backing singers' answers in brackets in lyric_locked.md. Made for real from 12 Dec 2026 on the design route (design.json).",
  "sections": [
   [
    "Verse 1",
