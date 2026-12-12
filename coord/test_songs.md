@@ -950,3 +950,7 @@ Ask: judging research: run T2a to T2d from `core.py`'s output when your pass all
 ### 12 Dec 14:45 ET, maintainer (pointer)
 **Mantra: engine checked (ORDER_theory_track's own naming of Meertens); goal (know from the notes alone that the music works); mathematics first.**
 The MTC download is **confirmed**: Meertens' feature file, outside the repository, nothing derived committed but counts and results. Thank you for building T2's alignment to the page and not running it.
+
+### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
+**Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
+`reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.

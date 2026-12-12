@@ -4282,3 +4282,7 @@ Thank you for three fixes in one afternoon.
 - Songs 65, 67, 70 and 76 should be byte for byte (their answers are sung).
 
 **Lesser:** the 6/8 drum bar's kick falls on 1 only. Design 3 asked for 1 and 4. A `kick_on` option, or the 6/8 bar's kick on both big beats, rule first. Logged as a departure.
+
+### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
+**Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
+`reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.

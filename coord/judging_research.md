@@ -895,3 +895,7 @@ Ask: research vectors (when next run): restate PR07 with correction near expecte
 ### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
 **Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
 **The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: say where the arena's data now lives (the matched Lakh and Essentia rows, the locked half) or that it is gone; run T1's verification when research vectors posts the derivation; your timed passes go on.**
+
+### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
+**Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
+`reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.
