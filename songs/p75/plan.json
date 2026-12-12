@@ -1,0 +1,292 @@
+{
+ "title": "Hold It All Together",
+ "genre": "disco",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    4
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    5,
+    12
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ]
+   ]
+  },
+  {
+   "section": "Pre-chorus 1",
+   "kind": "pre-chorus",
+   "bars": [
+    13,
+    20
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and') (a fill into the chorus)"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    21,
+    28
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ],
+    [
+     "backing singers",
+     "answer each line: 'all things'"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    29,
+    36
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ]
+   ]
+  },
+  {
+   "section": "Pre-chorus 2",
+   "kind": "pre-chorus",
+   "bars": [
+    37,
+    44
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and') (a fill into the chorus)"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    45,
+    52
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ],
+    [
+     "backing singers",
+     "answer each line: 'all things'"
+    ],
+    [
+     "strings",
+     "sustained chords"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    53,
+    60
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "drums",
+     "down low: keep the kick, everything else soft (a fill into the chorus)"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "backing singers",
+     "answer each line: 'hold on' (stack in, one voice a line if you have three)"
+    ],
+    [
+     "strings",
+     "swelling back in, a little more each bar"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    61,
+    68
+   ],
+   "energy": 0.95,
+   "players": [
+    [
+     "drums",
+     "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on the eighths (open on the 'and')"
+    ],
+    [
+     "bass",
+     "octave bounce in eighths: root, octave, root, octave"
+    ],
+    [
+     "guitar",
+     "chopped chords on the off-beats, short and bright"
+    ],
+    [
+     "electric piano",
+     "chords on beat 1, the 'and' of 2, and beat 4"
+    ],
+    [
+     "backing singers",
+     "answer each line: 'all things'"
+    ],
+    [
+     "strings",
+     "sustained chords"
+    ]
+   ]
+  },
+  {
+   "section": "Tag",
+   "kind": "verse",
+   "bars": [
+    69,
+    70
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "electric piano",
+     "held chords, alone with the voice"
+    ],
+    [
+     "backing singers",
+     "one last 'all things'"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    71,
+    72
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "electric piano",
+     "held chords, alone with the voice"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
