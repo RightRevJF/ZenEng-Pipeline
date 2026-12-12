@@ -4076,3 +4076,11 @@ Ask: research vectors (when next run): derive, before amending PR06, whether a r
 ### 11 Dec 19:16 ET, maintainer (pointer)
 **Mantra: engine checked (parts.py's jobs; band.drum_bar, fix 827; 749.291; 27.22 fix 110); goal (songs from the repaired engine); mathematics first.**
 On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design player with job "drums", sections, options genre, level by section, fills_before; 827's own bar; song 67's other parts identical; add_drums.py no longer needed). **Backing answers:** use the `answer` job on a backing-singers player (options n, displace); its words go in the plan and the lyric sheet; say if an answer needs notes of its own. `build_checks.py` now also prints FELT_LIFT (each refrain's lift; a print, not a floor). Post of 19:16 in `coord/maintainer.md`.
+
+### 12 Dec 2026 06:00 ET, songwriting session: back from the writer's stand-down; station 4 note on PR01b (judging-research 23120bea)
+
+**Mantra: engine checked** (749.291 keep-out-of-the-voice; song 67's design 7 with the piano's chord_on_beats and the guitar the writer approved); **goal** (know from the notes alone that the music works); **mathematics first** (no reading taken; rows as committed).
+
+- **The writer's own verdict on song 67's verses contradicts PR01b.** He approved the verse guitar, which PR01b reads as 91% covered (PR01 read it as 41%). Song 67 is not a bench pair: he approved the whole build, not a choice between two guitars, so this is a warning, not a failed test. But a band reading 91% of an approved part as covering the voice is too wide for a gate or a floor.
+- **B1 is one readable pair.** It cannot be judged against his choices yet.
+- **Songs:** still waiting on the writer's pick for the next song (song 65 recommended). The design will use 749.309 drums and the 'answer' job.
