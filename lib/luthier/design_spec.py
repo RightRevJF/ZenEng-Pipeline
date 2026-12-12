@@ -142,14 +142,18 @@ def build(lyric, design, N=1000):
     for key in list(rules):
         if rules[key].get("pin"): hold_(key)
     spec["line_rules"] = dict(rules)
+    ah_ = {}
     ar_ = {}      # 749.310 (12 Dec): a line that a design player answers ends early enough for the answer. parts.py's answer job begins an eighth after the line's last syllable and needs three eighths before the line's two bars end, so the last syllable begins no later than four eighths before that
     eb_ = {"6/8": 6, "3/4": 6, "4/4": 8, "2/4": 4, "12/8": 12, "9/8": 9}.get(design["metre"])
     for pl_ in design.get("players", []):
         for jb_ in pl_.get("jobs", []):
             if jb_.get("job") != "answer" or not eb_: continue
             for sec_ in jb_.get("sections", []):
-                for i_ in range(len(dict((n_, l_) for n_, l_ in lyric["sections"]).get(sec_, []))): ar_[f"{sec_}:{i_}"] = 2 * eb_ * 6 - 4 * 6
+                for i_ in range(len(dict((n_, l_) for n_, l_ in lyric["sections"]).get(sec_, []))):
+                    ar_[f"{sec_}:{i_}"] = 2 * eb_ * 6 - 4 * 6
+                    if (jb_.get("options") or {}).get("sung") or re.search(r"sing|vocal|voice|choir", pl_.get("name", ""), re.I): ah_[f"{sec_}:{i_}"] = True      # 749.312: parts.py's own test for a sung answer (749.311)
     if ar_: spec["answer_room"] = ar_
+    if ah_ and (design.get("answers") or {}).get("lead_holds", True): spec["answer_hold"] = ah_      # design {"answers": {"lead_holds": false}} gives the clipped ends of song 65's build 4
     return spec, SY
 def run(lyric, design, N=1000, judge=True, keep=False):
     spec, SY = build(lyric, design, N); spec["keep_pool"] = True; E = M.Engine(spec); r = E.run(N, spec["seed"])

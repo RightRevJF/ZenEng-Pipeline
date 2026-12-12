@@ -913,6 +913,7 @@ class Engine:
                         if (n["on"] - ph0 > 8 * self.BEAT or ahead_ > 12 * self.BEAT) and G_ >= 12: top = G_ - self.BEAT // 2          # 909 (749.88): a phrase already past eight beats ends in half a beat of rest at the least, so run-ons do not chain
                         ok_ = [(v, x) for v, x in zip(DV, w_) if v <= top and x > 0]
                         n["dur"] = rng.choices([v for v, _ in ok_], [x for _, x in ok_])[0] if ok_ else max(3, min(top, 6))
+                        if f'{n["sec"]}:{n["line"]}' in (self.S.get("answer_hold") or {}): n["dur"] = max(n["dur"], G_ - self.BEAT // 2)      # 749.312 (12 Dec; the writer's choice on song 65): where the answer is sung, the lead holds her last word under it, to half a beat before her next line
                     if j + 1 < len(flat) and flat[j + 1]["on"] - n["on"] - n["dur"] >= self.BEAT // 2: ph0 = flat[j + 1]["on"]      # a breath: the next phrase begins
                     i0 = j + 1
         elif self.WW and self.WW["last"]:                                                     # 887 (amends 832, 844): a line's last note takes a kept length for its syllable's weight, of those that leave the rest; it is no longer held as long as the rest allows
