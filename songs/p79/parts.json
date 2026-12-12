@@ -1,0 +1,18 @@
+{
+ "parts": {},
+ "part_info": {
+  "men singing": {
+   "name": "Men from the line",
+   "note": "The men from the line: sing the final chorus with him, on his notes.",
+   "section_notes": {
+    "Final chorus": "sing with him, his notes"
+   }
+  },
+  "harmonica": {
+   "note": "Answer his chorus lines with his last notes, an octave up, after he has sung them."
+  },
+  "drums": {
+   "staff": "drums"
+  }
+ }
+}
