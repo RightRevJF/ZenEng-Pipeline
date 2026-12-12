@@ -136,8 +136,8 @@
      "name": "B3"
     },
     "cap": {
-     "midi": 69,
-     "name": "A4"
+     "midi": 67,
+     "name": "G4"
     }
    }
   },
@@ -238,8 +238,8 @@
      "name": "B3"
     },
     "cap": {
-     "midi": 69,
-     "name": "A4"
+     "midi": 67,
+     "name": "G4"
     }
    }
   },
@@ -306,8 +306,8 @@
      "name": "B3"
     },
     "cap": {
-     "midi": 69,
-     "name": "A4"
+     "midi": 67,
+     "name": "G4"
     }
    }
   },

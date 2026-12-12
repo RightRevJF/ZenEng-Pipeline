@@ -11,7 +11,7 @@ PRE = [["G", "A"], ["F#m", "Bm"], ["G", "A"], ["Em", "A"]]                 # des
 CHORUS = [["D", "A"], ["Bm", "G"], ["Em", "A"], ["D", "A"]]                 # design 1 and 5: 'hold' on A4, a tone of both D and A
 BRIDGE = [["Bm", "F#m"], ["G", "D"], ["Bm", "F#m"], ["Em", "G"]]           # design 5: 'hand' on B4 over G
 TAG = [["G", "D"]]                                                          # design 4: home
-VR, PR, CR, BR, TR = R(55, 62), R(57, 66), R(59, 69), R(57, 69), R(57, 64)
+VR, PR, CR, BR, TR = R(55, 62), R(57, 66), R(59, 67), R(57, 69), R(57, 64)      # build 2: the chorus cap 67, below the pin on "hold" (build 1: the cap equalled the pin, and "-er", "I'm" and "before" reached 69)
 # design 2: verses G3 to D4, low-middle and close; the pre-chorus climbs by steps (A3 to F#4); the chorus lifts about a fifth to 'hold' on A4, its top;
 # design 4: the bridge under its summit (B4 belongs to 'hand' alone, 749.286b); the tag low and quiet (A3 to E4), home on D4
 
