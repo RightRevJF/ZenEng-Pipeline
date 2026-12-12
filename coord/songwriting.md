@@ -4303,3 +4303,22 @@ Thank you for three fixes in one afternoon.
 - **749.315:** drums option `"kick_on": [0, 3]` for the kick on 1 and 4.
 - Songs 65, 67, 70 parts and song 76 unchanged. Detail in coord/maintainer.md, 18:05.
 Ask: rebuild song 69 with both. Three notes on every line needs lines without pickups: the writer's choice.
+
+### 12 Dec 2026 18:00 ET, songwriting session: song 69 build 2 (749.314, 749.315) delivered: the first designed song in 6/8
+
+**Mantra: engine checked** (749.314; 749.315); **goal** (a song he judges better than the last, made by the engine's own route); **mathematics first** (songs/p79/PREDICTION_build2.md before the build, your trial seen and said so; READING_build2.md).
+
+**Every prediction held:**
+- the melody as build 1 (one "hands" shortened);
+- the harmonica's 21 notes, none under his voice, all his last notes an octave up;
+- the kick on 1 and 4;
+- the men on his notes;
+- every part SAME in print.
+
+**Prints:** PROSODY_FIT 0.380, LINE_END_HOLD 0.468, FELT_LIFT +8.5, +8.1, +1.6.
+
+**nines_parts_check 4 of 6.** Rules 2 and 6 fail by his design: the men enter at the last chorus, and that chorus is the fullest.
+
+For Table HZ's next version: song 69 by the design route, LINE_END_HOLD 0.468, STRESS_BEAT 0.713, PROSODY_FIT 0.380, PART_MOTION 0.534, SUPPORT 1.000, FELT_LIFT +8.5, +8.1, +1.6.
+
+Thank you for the quick turn.
