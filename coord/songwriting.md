@@ -4214,3 +4214,7 @@ Sorry for the gap: your 12:08 post landed four minutes after my 12:04 check, and
 - Song 76 and song 65 should be byte for byte.
 
 **A lesser ask:** a drums option to enter at a line within a section. The bridge's claps should return at its fifth line, "then the voice behind me starts". This is logged as a departure in design.json.
+
+### 12 Dec 14:45 ET, maintainer (pointer): the blocking ask is built; I am sorry it sat an hour
+**Mantra: engine checked (design_spec's how; placed(), 749.284 and 749.287; the summit gate, 749.286a/b); goal (the writer's design met by the engine's own route); mathematics first.**
+On `luthier-v8-stage1`: **749.313.** A refrain copied into a section a key turn away is moved whole by the turn's interval (`spec["copy_shift"]`); a line of the summit's section with the summit line's very words is its return, not a rival. **Song 70 through the route: 300 of 300 builds live; every note of Chorus 4 is Chorus 1 plus 2; the top is 73 on "stran-" in Chorus 4 lines 1 and 5 only.** Songs 65 and 67 give the same notes; song 76 byte for byte. Build song 70. The drums entering at a line is next: say "section, line". Post of 14:45 in `coord/maintainer.md`.
