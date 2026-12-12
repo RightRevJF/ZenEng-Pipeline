@@ -45,11 +45,11 @@ crowd_jobs += [dict(job="sing", sections=["Bridge"], options=dict(source=dict(se
                     note="design 6: the crowd's 'oh-oh' after each chorus line, on her last two notes")]
 players = [   # design 6 (A), NINES_PARTS.md's entry ladder
     dict(name="drums", jobs=[
-        dict(job="drums", sections=[s for s in ALL if s not in ("Bridge", "Break")],
-             options=dict(genre="pop", kit={"Intro": ["kick", "snare"], "Chorus 3": ["kick", "snare"]}, level={"Intro": 0.8, "Verse 1": 0.8, "Verse 2": 0.8},
+        dict(job="drums", sections=[s for s in ALL if s != "Break"],
+             options=dict(genre="pop", kit={"Intro": ["kick", "snare"], "Bridge": ["kick", "snare"], "Chorus 3": ["kick", "snare"]}, from_line={"Bridge": 5}, level={"Intro": 0.8, "Verse 1": 0.8, "Verse 2": 0.8},
                           fills_before=["Chorus 1", "Chorus 2"]),
              note="design 3: the stomp on 1 and the claps on 2 and 3 (the route's 3/4 bar: kick on the first beat, snare on the others); "
-                  "design 6: stomps and claps alone in the intro and in Chorus 3; out for the bridge and the silent bar")]),
+                  "design 6: stomps and claps alone in the intro and in Chorus 3; in the bridge from line 5 ('then the voice behind me starts', 749.309b); out for the silent bar")]),
     dict(name="synth pad", jobs=[
         dict(job="pad", sections=[s for s in ALL if s not in BAND_OUT], options=dict(low=55, n=3), note="design 6: the synth pad from the intro")]),
     dict(name="synth", jobs=[
@@ -84,7 +84,7 @@ design = dict(
                                       "3": "each chorus fuller than its pre-chorus (the crowd, then strings)", "4": "strings in the choruses, out of the verses",
                                       "5": "the bridge strips to her voice, then the crowd joins; Chorus 3 the crowd and claps only; a silent bar; the last chorus everything, a step up",
                                       "6": "the end holds: the crowd and the band on 'anywhere'"},
-                        departures="the claps return at Chorus 3, not at the bridge's fifth line (the drums job places by section, not by line)"),
+                        departures="none (the bridge's claps from line 5 by 749.309b)"),
 )
 json.dump(design, open(os.path.join(HERE, "design.json"), "w"), indent=1)
 print("design.json written:", len(form), "sections,", sum(len(f.get("chords_by_line", [])) * 2 + len(f.get("chords_by_bar", [])) for f in form), "bars")

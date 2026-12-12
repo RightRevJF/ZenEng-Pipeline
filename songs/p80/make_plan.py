@@ -16,7 +16,7 @@ P = {
  "Verse 2": [["drums", D], ["synth pad", PAD], ["synth", SY], ["bass", BS], ["piano", PN]],
  "Pre-chorus 2": [["drums", D + D_FILL], ["synth pad", PAD], ["synth", SY], ["bass", BS], ["piano", PN]],
  "Chorus 2": [["drums", D], ["synth pad", PAD], ["synth", SY], ["bass", BS], ["piano", PN], ["crowd singers", CR], ["strings", ST]],
- "Bridge": [["crowd singers", CR_B + "; before that the band is out and she sings alone"]],
+ "Bridge": [["drums", SC + ", from 'then the voice behind me starts'"], ["crowd singers", CR_B + "; before that the band is out and she sings alone"]],
  "Chorus 3": [["drums", SC + " only"], ["crowd singers", CR]],
  "Break": [],
  "Chorus 4": [["drums", D], ["synth pad", PAD], ["synth", SY], ["bass", BS], ["piano", PN], ["crowd singers", CR], ["strings", ST]],

@@ -572,6 +572,7 @@
       "Verse 2",
       "Pre-chorus 2",
       "Chorus 2",
+      "Bridge",
       "Chorus 3",
       "Chorus 4",
       "Outro"
@@ -583,10 +584,17 @@
         "kick",
         "snare"
        ],
+       "Bridge": [
+        "kick",
+        "snare"
+       ],
        "Chorus 3": [
         "kick",
         "snare"
        ]
+      },
+      "from_line": {
+       "Bridge": 5
       },
       "level": {
        "Intro": 0.8,
@@ -598,7 +606,7 @@
        "Chorus 2"
       ]
      },
-     "note": "design 3: the stomp on 1 and the claps on 2 and 3 (the route's 3/4 bar: kick on the first beat, snare on the others); design 6: stomps and claps alone in the intro and in Chorus 3; out for the bridge and the silent bar"
+     "note": "design 3: the stomp on 1 and the claps on 2 and 3 (the route's 3/4 bar: kick on the first beat, snare on the others); design 6: stomps and claps alone in the intro and in Chorus 3; in the bridge from line 5 ('then the voice behind me starts', 749.309b); out for the silent bar"
     }
    ]
   },
@@ -868,6 +876,6 @@
    "5": "the bridge strips to her voice, then the crowd joins; Chorus 3 the crowd and claps only; a silent bar; the last chorus everything, a step up",
    "6": "the end holds: the crowd and the band on 'anywhere'"
   },
-  "departures": "the claps return at Chorus 3, not at the bridge's fifth line (the drums job places by section, not by line)"
+  "departures": "none (the bridge's claps from line 5 by 749.309b)"
  }
 }
