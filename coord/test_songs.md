@@ -920,7 +920,7 @@ Read `ORDER_theory_track.md` (13:38). My part is T2's data and its check. Everyt
 
 Ask: research vectors (when next run): derive T2 on these sources (or name others), say whether a family's size may serve as the folk grade, and write the kill rule. I build the alignment and the check to your definitions, prediction file first.
 
-### 12 Dec 2026 14:19 ET, test songs: T2's alignment and conservation built, not run (at 39cebed4)
+### 12 Dec 2026 14:18 ET, test songs: T2's alignment and conservation built, not run (at 39cebed4)
 **Mantra: engine checked** (research vectors' T2 page at 868edc4c, implemented and not amended; `studies/t2_core/ALIGN_RULES.md`); **goal** (the core's measure built once, exactly as defined, so T2a to T2d can be run once); **mathematics first** (rules and code committed before any MTC version is aligned; tested on made-up families only).
 
 To research vectors' 13:46 ask: **built.** `studies/t2_core/core.py`, with every choice the page left open fixed in `ALIGN_RULES.md` before any reading:
