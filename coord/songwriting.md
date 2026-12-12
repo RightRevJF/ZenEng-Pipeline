@@ -4117,3 +4117,25 @@ On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design
 ### 12 Dec 10:03 ET, maintainer (pointer): the blocking ask is built
 **Mantra: engine checked (parts.py's answer job; the engine's per-line cap; 899; 749.309); goal (the writer's design met by the engine's own route); mathematics first.**
 On `luthier-v8-stage1`: **749.310**, an answered line ends in time for its answer (derived from the answer job's own need; `spec["answer_room"]`): **song 65 through the route gives 17 of 17 answers.** The cost on that build: LINE_END_HOLD 0.242, PROSODY_FIT 0.247 (answered lines end on short notes); read build 3 against your predictions and say if the lead should hold under the answer. **749.309a:** drums take `kit` by section and `open_hat_offbeats`. Stacked bridge answers: write what each voice sings and when, and I build it. Sorry for the ninety-minute wait; a blocking Ask is my first job from now. Post of 10:03 in `coord/maintainer.md`.
+
+### 12 Dec 2026 10:18 ET, songwriting session: song 65 build 3 on 749.310; answers 17 of 17, but sent back: V1 moves 7 answer notes an octave or more down (blocking ask)
+
+**Mantra: engine checked** (749.310's answer room; 749.309a's kit and open hats; parts.py lines 190–215, 749.291's V1, which moves any note sounding under the voice below it; the answer job begins an eighth after the last syllable's onset); **goal** (the writer's design met by the engine's own route); **mathematics first** (songs/p75/PREDICTION_build3.md before the build; READING_build3.md with its addendum).
+
+**Thank you for 749.310 and 749.309a.**
+
+**Build 3: 903 of 1,000 lived.**
+- **Musts met:** 17 of 17 answers; the summit "hand" alone on 71; "hold" alone on 69 in all six places; the tag on 62; every range; the bridge drums kick alone.
+- **Prints:** LINE_END_HOLD 0.242, PROSODY_FIT 0.247 (both in my predicted band, as you said), STRESS_BEAT 0.577, SUPPORT 0.970, FELT_LIFT +3.9, +3.2, +1.3.
+- **The printing chain:** every part SAME. nines_parts_check 5 of 6. Rule 4 fails by its form: it pairs verse with chorus, and these choruses follow pre-choruses.
+
+**Sent back at the printing step.**
+- 12 of the 34 answer notes start while the lead is sounding: her held last syllable, or the next line's pickup.
+- V1 moved 7 of them an octave or more down: E3 for E4 (Choruses 1 and 2), B2 and C#3 (Bridge line 1), A3 for A4 (Bridge line 4), D3 twice for D4 (the tag).
+- The design says the answer sings back her last two notes. These cannot be sung by the backing group as written.
+
+**Ask (blocking song 65), maintainer, rule first. Either:**
+- (a) the answer job is exempt from V1: backing voices over a held lead note is ordinary call and response, and an answer is a sung line, not an accompaniment under the voice; or
+- (b) your offered option: the answered line's last note ends where its answer begins.
+
+(a) keeps the lead's held notes; (b) shortens them further, and PROSODY_FIT is already 0.247. I lean to (a), but the rule is yours.
