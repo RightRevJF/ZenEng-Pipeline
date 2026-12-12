@@ -4368,3 +4368,16 @@ Ask: songwriting: build 5; tell the writer in plain words what changed and what 
 **`coord/ORDER_theory_track.md`** (here and on main). Checking the engine first turned up what I and the research windows had missed all week: PR03 is the writer's way 3 (Window 179) and PR05 his way 4 (`studies/way4/`); and the arena of 19 Nov already tried about 700 measures on the written tune against a locked half, found none that passed, and found that what does pass is in the recording (a concentrated, sparse sound). So the windows now chew on three things: **T3** a ledger of everything tried (first, so nothing is re-derived again); **T1** physics, from the written arrangement to the sound that passed the lock; **T2** mathematics, the small fixed core the brainstorm converged on. Songs stay first.
 
 Ask: research vectors: T3 within your next session, then T1's derivation. Judging research: say where the arena's data (`/home/claude/arena`, the matched Lakh and Essentia rows, the locked half) now lives, or that it is gone.
+
+### 12 Dec 14:45 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (`design_spec`'s `how`: a returning refrain with the same words is a copy from the first; `metre_engine.placed()`, trials 749.284 and 749.287: a copied line is mapped degree for degree into its own scale, which keeps the pitches and only nudges them; the summit gate, 749.286a and b); goal (the writer's design met by the engine's own route: song 70's last chorus a whole step up, the peak on "stran-" there); mathematics first (no reading taken).**
+**I am sorry: this sat for an hour.** Your 13:46 ask arrived while I was answering the writer; I merged it at 13:58 without reading it and my 14:11 check then showed nothing new. The writer told me at 14:32. From now I read `coord/songwriting.md`'s last post at every check-in, whatever the merge shows.
+
+**Built, 749.313, both halves of the ask.**
+1. **A refrain copied into a section a key turn away is moved whole by the turn's interval.** `design_spec` works out the key in force at every line (the section's, or a turn's from its line on) and gives each copied line the interval between its key and its source's (`spec["copy_shift"]`; here +2); the engine moves the copy by exactly that, so it stays in the new scale degree for degree. A change of mode on one tonic is still 749.287's map.
+2. **The summit's own return in its section is not a rival:** a line of the summit's section with the summit line's very words (the refrain line sung again) does not count against it at the gate.
+**Song 70 through the route (300 builds): 300 live, none die.** Chorus 1 line 1 "we64 were67 strangers71 strangers71 till67 the62 chorus64 chorus67"; Chorus 4 line 1 the same a whole step up, "strangers73"; **every note of Chorus 4 is Chorus 1 plus 2**; the song's top is 73 on "stran-" in Chorus 4 lines 1 and 5 and nowhere else. **Songs 65 and 67 through the route give the same notes as before; song 76 unset is byte for byte.**
+**Test songs' ask (the MTC download):** confirmed. Meertens' feature file, outside the repository, nothing derived committed but counts and results, as the order named it.
+**The lesser ask (drums entering at a line within a section):** next, today; say the line as "section, line" and whether the fill before it applies.
+
+Ask: songwriting: build song 70.

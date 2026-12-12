@@ -96,6 +96,8 @@ class Engine:
         return p + (d if d <= 6 else d - 12)
     def placed(self, r, sec, src_sec, U, i=None, src_i=None):
         """749.284 (trial): a line sung again or copied, moved by the difference of its section's shift and its source's; to a scale tone, and on a beat to a chord tone within two semitones."""
+        cs_ = (self.S.get("copy_shift") or {}).get(f"{sec}:{i}") if i is not None else None      # 749.313 (12 Dec): a refrain copied into a section a key turn away from its source is moved whole by the turn's interval (song 70: the last chorus a whole step up), exactly, so it stays in the new scale degree for degree
+        if cs_: self.stats["749.313: a copied line moved by its key turn"] += 1; return [(t, p + cs_) for t, p in r]
         if self.SBS and i is not None and src_i is not None and self.scale_of(sec, i) != self.scale_of(src_sec, src_i):
             r = [(t, self.mode_map(p, self.scale_of(src_sec, src_i), self.scale_of(sec, i))) for t, p in r]; self.stats["749.287: a line moved into its own scale"] += 1
         PS = self.S.get("place_shift"); d = (PS.get(sec, 0) - PS.get(src_sec, 0)) if PS else 0
@@ -1027,7 +1029,8 @@ class Engine:
         for gte in self.S.get("gates", []):
             if gte["type"] == "summit":                                                       # 749.286
                 ln_ = by[(gte["at"][0], gte["at"][1])]; top_ = max(n["p"] for n in ns)
-                if gte["at"][2] >= len(ln_) or ln_[gte["at"][2]]["p"] != top_ or sum(1 for n in ns if n["p"] == top_ and not ((n["sec"], n["line"], n.get("text")) == (ln_[gte["at"][2]]["sec"], ln_[gte["at"][2]]["line"], ln_[gte["at"][2]].get("text")) and n is not ln_[gte["at"][2]] and n.get("text"))) != 1: return "design: the summit"      # 749.286a: the summit word's own held syllables are the summit
+                sw_ = [x.get("text") for x in ln_]; same_ = {k_[1] for k_, v_ in by.items() if k_[0] == gte["at"][0] and k_[1] != gte["at"][1] and [x.get("text") for x in v_] == sw_}      # 749.313: lines of the summit's own section with the summit line's very words (the refrain line sung again) are its return
+                if gte["at"][2] >= len(ln_) or ln_[gte["at"][2]]["p"] != top_ or sum(1 for n in ns if n["p"] == top_ and not ((n["sec"], n["line"], n.get("text")) == (ln_[gte["at"][2]]["sec"], ln_[gte["at"][2]]["line"], ln_[gte["at"][2]].get("text")) and n is not ln_[gte["at"][2]] and n.get("text")) and not (n["sec"] == gte["at"][0] and n["line"] in same_ and n.get("text") == ln_[gte["at"][2]].get("text"))) != 1: return "design: the summit"      # 749.286a: the summit word's own held syllables are the summit
             if gte["type"] == "median above" and med(gte["a"], gte.get("a_lines")) < med(gte["b"]) + gte["by"]: return "design: " + gte["name"]
             if gte["type"] == "top only in" and (max(n["p"] for n in ns) != gte["pitch"] or any(n["p"] >= gte["pitch"] and [n["sec"], n["line"]] not in gte["lines"] for n in ns)): return "design: " + gte["name"]
             if gte["type"] == "plan lift":                                                    # 838: the chorus's median over the verse's within two semitones of the song's plan

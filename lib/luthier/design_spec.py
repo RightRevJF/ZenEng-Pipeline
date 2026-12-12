@@ -152,6 +152,20 @@ def build(lyric, design, N=1000):
                 for i_ in range(len(dict((n_, l_) for n_, l_ in lyric["sections"]).get(sec_, []))):
                     ar_[f"{sec_}:{i_}"] = 2 * eb_ * 6 - 4 * 6
                     if (jb_.get("options") or {}).get("sung") or re.search(r"sing|vocal|voice|choir", pl_.get("name", ""), re.I): ah_[f"{sec_}:{i_}"] = True      # 749.312: parts.py's own test for a sung answer (749.311)
+    kn_ = {}      # 749.313: the key in force at each line (the section's, or a turn's from its line on), to move a copied refrain by its turn
+    for f_ in F:
+        if f_.get("lines"):
+            for i_ in range(len(lines[f_["section"]])): kn_[f"{f_['section']}:{i_}"] = f_["scale"]
+    for t_ in design["key"].get("turns", []):
+        for i_ in range(t_["at"]["line"] - 1, len(lines[t_["at"]["section"]])): kn_[f"{t_['at']['section']}:{i_}"] = t_["to"]
+    cs_ = {}
+    for k_, h_ in how.items():
+        if h_[0] != "copy" or k_ not in kn_ or f"{h_[1]}:{h_[2]}" not in kn_: continue
+        a_, b_ = kn_[f"{h_[1]}:{h_[2]}"].split(), kn_[k_].split()
+        if a_[1:] != b_[1:]: continue      # a change of mode is 749.287's degree-for-degree map, not a move
+        d_ = (pc(b_[0]) - pc(a_[0])) % 12; d_ = d_ - 12 if d_ > 6 else d_
+        if d_: cs_[k_] = d_
+    if cs_: spec["copy_shift"] = cs_
     if ar_: spec["answer_room"] = ar_
     if ah_ and (design.get("answers") or {}).get("lead_holds", True): spec["answer_hold"] = ah_      # design {"answers": {"lead_holds": false}} gives the clipped ends of song 65's build 4
     return spec, SY
