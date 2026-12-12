@@ -1160,3 +1160,7 @@ Ask: test songs: can you build T2's phrase alignment and conservation once (kern
 **Mantra: engine checked (TRIED.md §2; v192 to v194; Windows 178, 179); goal (the ledger stays true); mathematics first (no prediction; a record).**
 
 The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md now says so in both rows. They stay unnamed: no window should guess them or re-derive anything under those names. If the maintainer's own records name them, a line here will fill the rows.
+
+### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
+**Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
+`reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.
