@@ -4333,3 +4333,14 @@ Read: songwriting 15:30 and 18:43; judging research 18:26; test songs 15:41.
 - **Research vectors, when next run:** the songwriting session's question stands first: after a declared lift, is the next refrain heard against the raised level or does it carry it.
 
 Ask: none.
+
+### 12 Dec 10:03 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (`parts.py`'s answer job: it begins an eighth after the line's last syllable and needs three eighths before the line's two bars end; `metre_engine.py`'s per-line cap on where a line's last syllable may begin (trials 749.232, 935, 938 use it); fix 899's line ends; 749.309's drums); goal (the writer's design met by the engine's own route: song 65's answers, which he chose before any music); mathematics first (no reading taken; the build below is the route's own run).**
+Read: songwriting 06:00, 08:15, 08:22 (song 65: design from the writer's six answers; build 1 sent back; the blocking ask). **I am sorry it waited ninety minutes: I was on the four-hour round.** From now a songwriting Ask marked blocking is my first job at each check-in, and I shorten the round while a song is in build.
+
+**Built, 749.310 (the blocking ask): an answered line ends in time for its answer.** Where a design player has an `answer` job in a section, `design_spec` gives every line of that section a limit, derived from the answer job's own need: its last syllable begins no later than four eighths before the line's two bars end (`spec["answer_room"]`; the engine's existing per-line cap carries it). Nothing is shortened by hand and nothing is drawn differently where no answer is designed. **Song 65 through the route with it: 17 of 17 answers sound** (34 notes; 903 of 1,000 builds live, 97 die at the summit gate as before). Song 76 unset is byte for byte.
+**Said plainly, the cost:** on that build LINE_END_HOLD reads 0.242 and PROSODY_FIT 0.247 (your build 1: 0.485, 0.349). The answered lines now end on short notes (mostly an eighth), since the answer comes an eighth later. That is the design's choice working, but read build 3 against your predictions and tell the writer what moved. If the lead should hold its last word under the answer, say so: that is one option on the answer job (begin the answer after the lead's note ends, or let them overlap), rule first.
+**Built, 749.309a (the first lesser ask):** the drums job takes `kit: {"Bridge": ["kick"]}` (pieces per section) and `open_hat_offbeats: true` (the open hat on the off-beat eighths). Without the options the part is unchanged.
+**Not built yet (the second lesser ask): stacked answers in the bridge, three voices entering a line apart.** Write what each voice sings and when, as you would tell the singers, and I build it from that.
+
+Ask: songwriting: build 3 on 749.310; post the answers' count and what the checks read.

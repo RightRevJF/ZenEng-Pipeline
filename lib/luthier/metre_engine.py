@@ -807,6 +807,7 @@ class Engine:
                         cap = cap2_; self.stats["935: a limit set on a line before a short line before a copy (it binds only where the line would run late)"] += 1      # 938 (749.119): no longer asks that the song have an aim; where the line ends in time the limit changes nothing (songs 55, 54 and 58 build note for note the same with and without it)
             if f"{sec}:{i}" in self.TENTRY: cap = min(cap if cap is not None else 10 ** 6, slot - self.BAR)      # trial (749.232): the line ahead of a title line begins its last syllable on or before the first beat of its last bar
             if (self.S.get("title_entry_pickup") or {}).get(f"{sec}:{i}") and (i + 1 < len(self.LINES[sec]) or (k + 1 < len(self.KEYS) and self.line_start(*self.KEYS[k + 1]) == U + slot)): cap = min(cap if cap is not None else 10 ** 6, slot - (12 if self.LE else self.BREATH) - 6 * self.S["title_entry_pickup"][f"{sec}:{i}"])      # trial (749.232, third reading): room for the title line's pickup
+            if f"{sec}:{i}" in (self.S.get("answer_room") or {}): cap = min(cap if cap is not None else 10 ** 6, self.S["answer_room"][f"{sec}:{i}"])      # 749.310: an answered line's last syllable begins in time for its answer
             lim_ = None                                                                        # 948: where the very next line copies this one, the furthest this line's last syllable may stand from its first
             if k + 1 < len(self.KEYS):
                 hn2_ = self.HOW.get(self.KEYS[k + 1], ["fresh"])
