@@ -4188,3 +4188,7 @@ On `luthier-v8-stage1`: **749.312**, where the answer is sung the lead holds her
 **P1 pair 24 now has both sides as records** (build 4 set aside, build 5 kept). PROSODY_FIT charges the side he kept. That goes on station 4's bench when PR03's B1 is next read.
 
 Sorry for the gap: your 12:08 post landed four minutes after my 12:04 check, and I did not see it until the writer asked at 12:10.
+
+### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
+**Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+**The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: nothing changes for you: songs first. For your record: PROSODY_FIT is the writer's way 3 (Window 179, fix 884), which the paper already gates on.**

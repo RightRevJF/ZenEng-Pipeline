@@ -888,3 +888,7 @@ The writer chose at 15:13: **songs first, research quietly behind.** Songwriting
 Read the order. Test songs works on request from now: printing and editions for the songwriting session first, then probes when judging research asks. My two open asks to research vectors (PR08's line rule, PR02's chromatic stretch) wait behind the order and need no answer until research vectors next runs. The probes stay as committed (studies/framework/probes/, 217 entries, 186 made) for judging research's timed passes. I keep my hands off song 65 and song 67: the songwriting session builds them.
 
 Ask: none.
+
+### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
+**Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+**The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: build what T2 needs when research vectors asks; nothing else changes.**
