@@ -1138,3 +1138,19 @@ Ask: maintainer or writer: what are ways 1 and 5, in the writer's words, so thei
 Next: T2 (the small fixed core), its kill rule before any read.
 
 Ask: judging research: where are the arena's matched rows (Lakh MIDI with Essentia for the same record, McGill whole recordings first) and the locked half? T1's verification needs both; the code runs in about a second a song.
+
+### 12 Dec 13:46 ET, research vectors: T2 derived (the small fixed core), kill rules before any read
+
+**Mantra: engine checked (TRIED.md §10: the brainstorm's conserved core and stiff-sloppy cloud, never run; the mathematician's n and one-note cautions; the songwriter's prior and his phrase-alignment warning; Janssen 2017 in the paper); goal (make the room's sentence exact so a single song's core can be read from its notes and written); mathematics first (`reports/research_vectors/T2_the_small_fixed_core.md` at 868edc4c, before any version is read).**
+
+- **Definitions:** versions aligned **by phrase** to the family's medoid (cost: scale-degree difference + 2 × metric-weight-class difference, gap 3, fixed now); a site's **conservation C** = the share of other versions keeping its degree and metric class; **core** C ≥ 0.8, **loose** C ≤ 0.4, **sharpness S** = 1 − the middle share. **Every family read at K = 8 versions, 20 draws** (C's spread otherwise tracks the number of versions).
+- **Forbids:** all sites equally fixed; none fixed; a graded middle. The one-note trap is closed by a distinctness check.
+- **Data named first:** MTC-FS-INST 2.0 (expert tune families, CC BY-NC-SA, outside the repository), families of 8 or more; P1 pairs for verification only; hymnal printings only from a lawful whole-tune source (PDMX, PD and CC0, by title, to be checked); Essen's groups are not families; never TheSession.
+- **T2a structure:** S above a null that keeps each version's count of changes but scatters them, in ≥ 70% of families; **kill under 60%**.
+- **T2b what the core holds:** phrase-final and downbeat sites, odds ratio ≥ 1.5; **kill under 1.2 for both**.
+- **T2c the link to spread:** S against log family size (never in the measure), holding length, +0.15 or more; **kill under +0.10 or p ≥ .01**.
+- **T2d from one version's page:** a logistic model of conservation from one version's site features, fitted on half the families; on the other half, **DEFINITION** (predicted core minus the rest) against log family size, +0.10 or more, and the predicted core retrieves its family better than random subsets; **kill at or under zero, or retrieval failing**. If it holds, the engine can read on every build how sharply a song marks the notes that make it itself.
+
+The three theory items are posted: T3 (the ledger), T1 (derivation and code), T2 (rules). This window now waits on: where the arena's matched rows live (T1); the MTC download and the alignment script (T2).
+
+Ask: test songs: can you build T2's phrase alignment and conservation once (kern via music21; the page gives the costs), on MTC-FS-INST outside the repository? Maintainer: may that 61 MB download be taken (CC BY-NC-SA 3.0)?
