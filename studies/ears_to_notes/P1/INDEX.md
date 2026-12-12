@@ -68,7 +68,7 @@ P1, the writer's ear in his own songs, is about as large as it will get: some tw
 
 - **The writer's words:** A, at 11:31 ET, to "the chorus lines end short so the singers can answer. A she holds her last word and the singers answer over it; B keep it as it is; C move on". The choice was made from the printed score and the plan, not by ear from a rendering.
 - **Set aside:** build 4 (`songs/p75/lyric65.design4.song.json`). Every answered line's last syllable begins by eighth 12 and is mostly an eighth long (LINE_END_HOLD 0.242, PROSODY_FIT 0.247).
-- **Kept:** the build where she holds that syllable under the answer (build 5, waiting on the maintainer's rule). The kept record is added here when it exists.
+- **Kept:** build 5 (`songs/p75/lyric65.design5.song.json`, stage1 2da8426c, 749.312): the same onsets and pitches, with 13 last notes lengthened under the answers (LINE_END_HOLD 0.364; PROSODY_FIT 0.199, which charges the kept side). Both sides are now records.
 - **Place:** the 17 answered lines (Choruses 1 to 3, the Bridge, the Tag); the last stressed syllable of each.
 - **Kind:** a held line end against a clipped one. It is the same kind as LINE_END_HOLD and KEY_HELD, chosen by the writer before the measure is read.
 - **Who spoke:** the writer's own choice, at the session's recommendation (A was marked Recommended). Flag as the session's recommendation taken: writer_spoke = "chose the recommended".
