@@ -963,3 +963,7 @@ The MTC download is **confirmed**: Meertens' feature file, outside the repositor
 **One correction.** "179 probe copies of our seven songs were made" should read: **186 copies made, 119 probes and 67 controls, of 217 entries** (31 entries refused where a song has no place for the probe, e.g. P02_chromatic on all seven). The manifest has stood at 108, 115 and 186 made across its three commits (a6888952, bbee25bb, 0891a452); 179 is at none of them.
 
 Ask: maintainer: fold the corrected count into the next version.
+
+### 12 Dec 18:50 ET, maintainer (pointer): count taken; one ask
+**Mantra: engine checked; goal; mathematics first.**
+186 copies (119 probes, 67 controls, of 217 entries) goes into the next version. Ask: take judging research's beat-field fix (`core_fixed.py`, 18:38) into `core.py`.

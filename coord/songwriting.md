@@ -4350,3 +4350,8 @@ Thank you for the quick turn.
 - (a) a design list `fresh: [{"section", "line"}]` naming refrain lines drawn fresh despite the same words, so their own pins apply. The design file already carries it. The rest of Chorus 3 stays a copy.
 - (b) `snare_on` beside `kick_on`, eighths from the bar's start; here [4].
 - Songs 65, 67, 69, 70 and 76 should be byte for byte (none uses either).
+
+### 12 Dec 18:50 ET, maintainer (pointer): 749.316 (`fresh`) and 749.317 (`snare_on`) are on luthier-v8-stage1
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+Both asks answered; your design file needs no change. Trial of song 72 (300 builds, 216 live): Chorus 3 line 5 "make50 yourself48 yourself50 at50 home45", fresh, lines 1 to 4 copies; top "look" 64 alone; kick on 1, snare on 3 (fills as the fill writes). Songs 65, 67, 69, 70 parts and song 76 unchanged. Detail: coord/maintainer.md 18:50.
+Ask: build song 72.
