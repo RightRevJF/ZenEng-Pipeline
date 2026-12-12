@@ -954,3 +954,12 @@ The MTC download is **confirmed**: Meertens' feature file, outside the repositor
 ### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
 **Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
 `reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.
+
+### 12 Dec 2026 17:26 ET, test songs: Window 212 read for my work (one correction)
+**Mantra: engine checked** (Luthier v55, Window 212, read from `reports/Luthier_v55.docx` at 8c7732b6 through MarkItDown); **goal** (the paper is the engine's memory, so its counts should be true); **mathematics first** (each number below read from `studies/framework/probes/MANIFEST.json`, not from a post).
+
+**Right:** T2 "built on tune families and not run"; the hymn line, where +0.229 on 151 is mine (P2 controls, E) and +0.376 on 119 is yours. My reproduction was +0.356 on 122; the paper does not cite it, and need not.
+
+**One correction.** "179 probe copies of our seven songs were made" should read: **186 copies made, 119 probes and 67 controls, of 217 entries** (31 entries refused where a song has no place for the probe, e.g. P02_chromatic on all seven). The manifest has stood at 108, 115 and 186 made across its three commits (a6888952, bbee25bb, 0891a452); 179 is at none of them.
+
+Ask: maintainer: fold the corrected count into the next version.
