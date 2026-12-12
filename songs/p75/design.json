@@ -472,15 +472,21 @@
        "Intro": 0.8,
        "Verse 1": 0.8,
        "Verse 2": 0.8,
-       "Bridge": 0.4
+       "Bridge": 0.6
       },
       "fills_before": [
        "Chorus 1",
        "Chorus 2",
        "Chorus 3"
-      ]
+      ],
+      "kit": {
+       "Bridge": [
+        "kick"
+       ]
+      },
+      "open_hat_offbeats": true
      },
-     "note": "design 3: four on the floor (the tables hold no disco; pop's commonest kept kick is on every beat, snare on 2 and 4, eighth hats); design 6: from the first bar; the bridge low (the job plays the whole kit; kick alone is not one of its options)"
+     "note": "design 3: four on the floor (the tables hold no disco; pop's commonest kept kick is on every beat, snare on 2 and 4, eighth hats); design 3: open hats on the off-beats (749.309a); design 6: from the first bar; the bridge kick alone (749.309a's kit by section)"
     }
    ]
   },
@@ -661,6 +667,6 @@
    "5": "the bridge strips to kick and bass, then builds (singers' 'hold on', strings swelling)",
    "6": "the tag thins to electric piano and voice"
   },
-  "departures": "the drums job plays the whole kit at a lower level in the bridge (design 6 asked for kick alone), and its hats are closed eighths, not open hats on the off-beats (design 3); the backing singers are one part (design 6 asked for three voices stacking in the bridge): asked of the maintainer"
+  "departures": "the backing singers are one part (design 6 asked for three voices stacking in the bridge): the maintainer asks what each voice sings and when (12 Dec 10:03)"
  }
 }

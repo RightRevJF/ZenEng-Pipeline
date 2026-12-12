@@ -8,9 +8,9 @@ D = "four on the floor: kick on every beat, claps or snare on 2 and 4, hats on t
 D_LOW = "down low: keep the kick, everything else soft"; D_FILL = " (a fill into the chorus)"
 BS = "octave bounce in eighths: root, octave, root, octave"
 GT = "chopped chords on the off-beats, short and bright"
-EP = "electric piano chords on beat 1 and the 'and' of 2 and of 3"; EP_TAG = "electric piano, held chords, alone with the voice"
+EP = "chords on beat 1, the 'and' of 2, and beat 4"; EP_TAG = "held chords, alone with the voice"
 BV_C = "answer each line: 'all things'"; BV_B = "answer each line: 'hold on' (stack in, one voice a line if you have three)"; BV_T = "one last 'all things'"
-ST = "strings, sustained chords"; ST_SW = "strings swell back in, a little more each bar"
+ST = "sustained chords"; ST_SW = "swelling back in, a little more each bar"
 P = {
  "Intro": [["drums", D], ["bass", BS]],
  "Verse 1": [["drums", D], ["bass", BS], ["guitar", GT]],
