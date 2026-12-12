@@ -94,13 +94,16 @@ Yardstick G: Spotify popularity in 2021 within era, and SecondHandSongs covers w
 
 ## 9. This window's recipes proposed and not yet run
 
+T1 (`T1_from_the_page_to_the_sound.md`, the arrangement's computed spectrum, kill rules written 12 Dec) awaits the matched rows.
+
+
 Vector 64 (texture change at section boundaries); vector 65's first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION); vector 66's T1 to T6 (T1 salience rank, T2 first hearings, as J6 covariates); vector 67's events E1 to E14; vector 68's family (RUN_PER_PART, WHO_CARRIES_CHANGE, NEWNESS_SHAPE, SONG_LEARNS_ITSELF: the last is way 4's family and should not be run as new).
 
 ## 10. The brainstorm's proposals voted for and never run (19 Nov)
 
 | Proposal | Why not run | Now |
 |---|---|---|
-| **The conserved core: stiff and sloppy directions of a cloud of versions, with the predictive step** (physicist 1, evolutionist 3; the songwriter's prior: covers keep the title line's rhythm and contour, the pickup, phrase arrivals, the chord under the hook) | no cover data with notes | **The theory track's T2** |
+| **The conserved core: stiff and sloppy directions of a cloud of versions, with the predictive step** (physicist 1, evolutionist 3; the songwriter's prior: covers keep the title line's rhythm and contour, the pickup, phrase arrivals, the chord under the hook) | no cover data with notes | **The theory track's T2** (`T2_the_small_fixed_core.md`, rules written 12 Dec) |
 | The crossed hymn table, tune by text by hymnal, with edition-to-edition survival (sceptic 1; evolutionist's hazard) | needed Hymnary.org | **Off limits** (Hymnary is barred); hymnal printings must come from elsewhere |
 | The promoted part: a riff, bass line or intro kept by later versions as if it were melody (producer) | Da-TACOS not fetched | open |
 | The sound features decomposed across versions of one work (work share of sparseness) (sceptic) | data | open; the same-work ICC was run, this was not |
