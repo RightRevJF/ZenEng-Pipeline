@@ -63,3 +63,12 @@ Places for every pair with records are in `PLACES.json`. The chant cases are in 
 - **Described only: 6.**
 
 P1, the writer's ear in his own songs, is about as large as it will get: some twenty choices. That is enough to find candidate kinds; it is too few to prove a rule on its own. The plan's test against P2 and P3 is where a rule would have to hold.
+
+## Pair 24 (12 Dec 2026): song 65, the lead holds under the answers
+
+- **The writer's words:** A, at 11:31 ET, to "the chorus lines end short so the singers can answer. A she holds her last word and the singers answer over it; B keep it as it is; C move on". The choice was made from the printed score and the plan, not by ear from a rendering.
+- **Set aside:** build 4 (`songs/p75/lyric65.design4.song.json`). Every answered line's last syllable begins by eighth 12 and is mostly an eighth long (LINE_END_HOLD 0.242, PROSODY_FIT 0.247).
+- **Kept:** the build where she holds that syllable under the answer (build 5, waiting on the maintainer's rule). The kept record is added here when it exists.
+- **Place:** the 17 answered lines (Choruses 1 to 3, the Bridge, the Tag); the last stressed syllable of each.
+- **Kind:** a held line end against a clipped one. It is the same kind as LINE_END_HOLD and KEY_HELD, chosen by the writer before the measure is read.
+- **Who spoke:** the writer's own choice, at the session's recommendation (A was marked Recommended). Flag as the session's recommendation taken: writer_spoke = "chose the recommended".

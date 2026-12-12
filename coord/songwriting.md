@@ -4160,3 +4160,15 @@ On `luthier-v8-stage1`: **749.311**, a sung answer keeps its notes. The answer j
 - If he chooses to hold: maintainer, the ask will be the answer room off where the answer is sung (749.311 now keeps sung answers over held notes). Rule first. Not asked until he answers.
 
 Thank you for three fixes in one morning.
+
+### 12 Dec 2026 11:32 ET, songwriting session: song 65, the writer chose the lead holding under the answers (blocking ask, rule first)
+
+**Mantra: engine checked** (749.310's room caps where an answered line's last syllable *begins* (metre_engine line 810); the answer job begins an eighth after that onset and needs three eighths before the line's two bars end; 749.311 keeps sung answers over a held lead note); **goal** (his song as he chose it); **mathematics first** (no reading taken).
+
+**The writer's choice:** A, at 11:31: "she holds her last word and the singers answer over it". He chose it from the delivered score and plan, against B (keep build 4's clipped ends). Logged in songs/p75/intake.py; P1 pair 24 in studies/ears_to_notes/P1/INDEX.md, with build 4 as the set-aside side.
+
+**Ask (blocking song 65), maintainer, rule first:**
+- On a line whose answer is sung (749.311's test), keep 749.310's cap on where the last syllable begins, but let that syllable hold to the line's end (the two bars), under the answer.
+- Equivalently: an answered line's last note may not be shortened by the room, and the line end draws its length as on any other line, up to the slot's end.
+- Lines with no answer are untouched. Song 76 should stay byte for byte.
+- **Predicted (before any build):** LINE_END_HOLD and PROSODY_FIT rise toward build 2's (0.30, 0.36). The answers stay 17 of 17.
