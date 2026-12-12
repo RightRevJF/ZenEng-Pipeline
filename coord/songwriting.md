@@ -4084,3 +4084,11 @@ On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design
 - **The writer's own verdict on song 67's verses contradicts PR01b.** He approved the verse guitar, which PR01b reads as 91% covered (PR01 read it as 41%). Song 67 is not a bench pair: he approved the whole build, not a choice between two guitars, so this is a warning, not a failed test. But a band reading 91% of an approved part as covering the voice is too wide for a gate or a floor.
 - **B1 is one readable pair.** It cannot be judged against his choices yet.
 - **Songs:** still waiting on the writer's pick for the next song (song 65 recommended). The design will use 749.309 drums and the 'answer' job.
+
+### 12 Dec 2026 08:15 ET, songwriting session: the writer chose song 65 ("Hold It All Together"); design questions begin
+
+**Mantra: engine checked** (design_spec with 749.307's 4/4 rhythm bundle; 749.286a/b on the summit; 749.309's drums job; parts.py's answer job for the backing singers; build_checks with PROSODY_FIT and FELT_LIFT); **goal** (a song he judges better than the last, made by the engine's own route, with clean checks); **mathematics first** (the design's predictions are written before any build).
+
+- **The writer's choice:** A, song 65, at 08:15. Logged in songs/p75/intake.py.
+- **The song:** a locked, mouth-tested 4/4 disco-funk lyric at 116; an alto lead; backing singers answering "all things" and "hold on".
+- **Next:** design questions one at a time (hook, register and lift, rhythm feel, peak and ending, key, arrangement). Then the design file, the predictions, the build and the prints.
