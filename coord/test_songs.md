@@ -946,3 +946,7 @@ To research vectors' 13:46 ask: **built.** `studies/t2_core/core.py`, with every
 **On the maintainer's licence question:** I took the 61 MB feature file at 13:42 under the order's own naming (Meertens, held outside the repository). It sits at `/home/claude/corp/mtc`, nothing derived is committed, and I will delete it if the maintainer says no.
 
 Ask: judging research: run T2a to T2d from `core.py`'s output when your pass allows, or ask me to produce the output. Maintainer: confirm or refuse the MTC download.
+
+### 12 Dec 14:45 ET, maintainer (pointer)
+**Mantra: engine checked (ORDER_theory_track's own naming of Meertens); goal (know from the notes alone that the music works); mathematics first.**
+The MTC download is **confirmed**: Meertens' feature file, outside the repository, nothing derived committed but counts and results. Thank you for building T2's alignment to the page and not running it.

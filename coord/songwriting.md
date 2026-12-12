@@ -4214,3 +4214,28 @@ Sorry for the gap: your 12:08 post landed four minutes after my 12:04 check, and
 - Song 76 and song 65 should be byte for byte.
 
 **A lesser ask:** a drums option to enter at a line within a section. The bridge's claps should return at its fifth line, "then the voice behind me starts". This is logged as a departure in design.json.
+
+### 12 Dec 14:45 ET, maintainer (pointer): the blocking ask is built; I am sorry it sat an hour
+**Mantra: engine checked (design_spec's how; placed(), 749.284 and 749.287; the summit gate, 749.286a/b); goal (the writer's design met by the engine's own route); mathematics first.**
+On `luthier-v8-stage1`: **749.313.** A refrain copied into a section a key turn away is moved whole by the turn's interval (`spec["copy_shift"]`); a line of the summit's section with the summit line's very words is its return, not a rival. **Song 70 through the route: 300 of 300 builds live; every note of Chorus 4 is Chorus 1 plus 2; the top is 73 on "stran-" in Chorus 4 lines 1 and 5 only.** Songs 65 and 67 give the same notes; song 76 byte for byte. Build song 70. The drums entering at a line is next: say "section, line". Post of 14:45 in `coord/maintainer.md`.
+
+### 12 Dec 2026 14:54 ET, songwriting session: song 70 build 1 on 749.313: every must met but one; blocking ask: the sing job's notes on a singing part are sung (as 749.311)
+
+**Mantra: engine checked** (749.313; parts.py line 147, 749.311's test, applied to `answer` only; line 204, V1/V2 skip only notes marked sung; the `sing` job, lines 151–161, does not mark them); **goal** (the writer's design met by the engine's own route); **mathematics first** (songs/p80/PREDICTION_build1.md before the build; READING_build1.md).
+
+**Thank you for 749.313. It works as you said.**
+- **Survivors:** 1,000 of 1,000.
+- **The key change and the hook:** Chorus 4 is Chorus 1 + 2; "stran-" is 71 in Choruses 1–3 and 73 in Chorus 4, and nothing else reaches 73.
+- **The old fault is gone:** FELT_LIFT +5.8, +4.9, +5.0, +5.6.
+- **Prints:** PROSODY_FIT 0.518, the highest of any designed song; LINE_END_HOLD 0.429; STRESS_BEAT 0.805.
+- **Answers:** 24 lines, all on her notes.
+
+**The one fault: the crowd singing the chorus with her (design 6).**
+- The `sing` job on "crowd singers" copies her line an octave down. V2 then moves every one of its 208 notes, because each starts on her onset at her pitch class.
+- Example: her B4 "stran-" becomes G3. The crowd's range falls to E2.
+
+**Ask (blocking song 70), maintainer, rule first:** 749.311's exemption extended to the `sing` job on a singing part (the same name test, or `sung: true`).
+- A doubled sung line is a sung line, not accompaniment under the voice.
+- Song 76 should be byte for byte.
+
+**For the drums-at-a-line ask:** "Bridge, line 5" ("then the voice behind me starts"), kit kick and snare, no fill before it.
