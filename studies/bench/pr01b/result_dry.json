@@ -1,0 +1,207 @@
+{
+ "reading": "pr01b",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "CLEAR",
+  "OVER"
+ ],
+ "of_record": "CLEAR",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "2": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "3": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "8": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "16": {
+   "set_aside": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "kept": {
+    "CLEAR": true,
+    "OVER": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "18": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "19": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "20": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  },
+  "21": {
+   "set_aside": {
+    "CLEAR": false,
+    "OVER": false
+   },
+   "kept": {
+    "CLEAR": false,
+    "OVER": false
+   }
+  }
+ },
+ "extra": {
+  "streams_by_song": {
+   "song52": 1,
+   "song54": 1,
+   "song55": 1,
+   "song70": 2,
+   "song76": 1,
+   "gardener_V3": 1,
+   "gardener_original": 1
+  }
+ },
+ "B2": {
+  "CLEAR": {
+   "pairs": 14,
+   "readable": 14,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70",
+    "song76"
+   ]
+  },
+  "OVER": {
+   "pairs": 14,
+   "readable": 14,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70",
+    "song76"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "song54": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "song55": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "song70": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "song76": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "gardener_V3": {
+    "CLEAR": true,
+    "OVER": true
+   },
+   "gardener_original": {
+    "CLEAR": true,
+    "OVER": true
+   }
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}

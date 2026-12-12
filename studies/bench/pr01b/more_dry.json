@@ -1,0 +1,41 @@
+{
+ "pin": "803a4bb6",
+ "dry": true,
+ "coverage": {
+  "song52": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "song54": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "song55": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "song70": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "song76": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "gardener_V3": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  },
+  "gardener_original": {
+   "P01b_N2_down": true,
+   "P01b_N1": true,
+   "P01_band_ctrl2": true
+  }
+ }
+}
