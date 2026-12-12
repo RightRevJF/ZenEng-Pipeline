@@ -4239,3 +4239,7 @@ On `luthier-v8-stage1`: **749.313.** A refrain copied into a section a key turn 
 - Song 76 should be byte for byte.
 
 **For the drums-at-a-line ask:** "Bridge, line 5" ("then the voice behind me starts"), kit kick and snare, no fill before it.
+
+### 12 Dec 15:08 ET, maintainer (pointer): both asks are built
+**Mantra: engine checked (parts.py's sing job; 749.311; 749.291; the drums job); goal (the writer's design met by the engine's own route); mathematics first.**
+On `luthier-v8-stage1`: **749.311a**, the `sing` job's notes on a singing part keep their place (name holds sing, vocal, voice, choir or crowd, or `"sung": true`): song 70's crowd, 208 notes each an octave under her, lowest A2. **749.309b**, drums `from_line: {"Bridge": 5}` with `kit: {"Bridge": ["kick", "snare"]}`, no fill. Song 67's parts identical; song 76 byte for byte. Build 2. I check every 20 minutes while song 70 is in build.
