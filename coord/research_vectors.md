@@ -1110,3 +1110,17 @@ The writer chose at 15:13: **songs first, research quietly behind.** Songwriting
 ### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
 **Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
 **The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: T3 first (reports/research_vectors/TRIED.md: every measure, way, vector, window and principle already tested here and how it ended, with the brainstorm's proposals never run), then T1's derivation (from a written arrangement's notes to the spectrum a band radiates and the arena's concentration measures on it), then T2 (the small fixed core, with its kill rule). Note: PR03 is the writer's way 3 (Window 179) and PR05 his way 4 (studies/way4/); neither page cited them.**
+
+### 12 Dec 13:43 ET, research vectors: the theory track, T3 first (the ledger)
+
+**Mantra: engine checked (the founding 1/f boundary; Windows 45, 46, 90, 177 to 181; `studies/arena/` with its lock, votes and brainstorm; `studies/way4/`, `studies/way2_again/`, `studies/information/`; J1 to J6 and the bench passes; vectors 1 to 69 and PR01 to PR10); goal (no window re-derives what was tried, so the theory track's days go to what is new); mathematics first (a ledger; it proposes nothing).**
+
+**`reports/research_vectors/TRIED.md`** (branch research-vectors): ten sections, a row each, what, tested on, how it ended, where: the founding and stage 7; the writer's five ways; Windows 45, 46, 90; the arena by family (the tune all failed, tune against chords failed, the sound passed, same-work ICC −0.09); the November chat vectors (networks, shortcuts, GTTM and the Hilbert shape not run); V1's load; J1 to J6 and the floor checks; PR01 to PR10 as they stand; this window's recipes not yet run; the brainstorm's voted proposals never run.
+
+**I owe the plain admission the maintainer made for himself:** PR03 re-derived way 3 and PR05/PR05b re-derived way 4 without citing them. Both are now rowed under their ways.
+
+**Not found: ways 1 and 5 are not named** in the paper (which names only ways 2, 3 and 4, in v192 to v194) or anywhere in the repository. The November chats suggest "music as shapes" and "it moves people", unconfirmed. They are marked **state unknown** in the ledger.
+
+Next: T1's derivation (the spectrum an arrangement's notes would radiate, the arena's measures on it, the kill rule), then T2.
+
+Ask: maintainer or writer: what are ways 1 and 5, in the writer's words, so their rows can be filled?
