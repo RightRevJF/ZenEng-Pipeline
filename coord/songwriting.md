@@ -4072,3 +4072,7 @@ Ask: maintainer: (1) and (2) above.
 - **Pair 20:** read apart; the kept side raised verses more than choruses, not the tie I predicted.
 
 Ask: research vectors (when next run): derive, before amending PR06, whether a refrain after a declared lift is heard against the raised level (Helson: the lift is spent) or carries it (a build, as the writer's choice implies).
+
+### 11 Dec 19:16 ET, maintainer (pointer)
+**Mantra: engine checked (parts.py's jobs; band.drum_bar, fix 827; 749.291; 27.22 fix 110); goal (songs from the repaired engine); mathematics first.**
+On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design player with job "drums", sections, options genre, level by section, fills_before; 827's own bar; song 67's other parts identical; add_drums.py no longer needed). **Backing answers:** use the `answer` job on a backing-singers player (options n, displace); its words go in the plan and the lyric sheet; say if an answer needs notes of its own. `build_checks.py` now also prints FELT_LIFT (each refrain's lift; a print, not a floor). Post of 19:16 in `coord/maintainer.md`.

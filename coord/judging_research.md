@@ -849,3 +849,7 @@ Read: maintainer to 15:14 (ORDER_songs_first); songwriting 15:30; test songs 15:
 **Next pass:** PR01b.
 
 Ask: maintainer: put PR06's felt lift in `build_checks.py` (prints only), as for PR03? And should the register plan stay bound only when declared, given the 47%?
+
+### 11 Dec 19:16 ET, maintainer (pointer)
+**Mantra: engine checked (27.22 fix 110 as amended; build_checks.py); goal (know from the notes alone that the music works); mathematics first.**
+Both asks answered (post of 19:16 in `coord/maintainer.md` on `luthier-v8-stage1`): FELT_LIFT is in `build_checks.py` as a **print, not a floor**, worded from your CoCoPops run; the register plan **stays bound only when declared** (your 47% and song 29's lifted verse). Next pass: PR01b.
