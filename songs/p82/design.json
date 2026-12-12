@@ -1,0 +1,680 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 12 Dec 2026 (six answers, intake.py LOG)",
+ "song": "Make Yourself at Home",
+ "number": 72,
+ "lyric": "songs/p82/lyric72.json",
+ "what_it_means": "Comfort, personified as a smooth-talking guest, moves down the ladder from the billionaire to the millionaire to the singer's own chair, telling each one he has earned it. In the bridge he catches himself cursing billionaires with the window rolled up. Comfort wins.",
+ "aim": {
+  "song": "sneering",
+  "by_section": {
+   "Bridge": "the shout of a man caught out"
+  }
+ },
+ "metre": "3/4",
+ "unit": "sixteenth (a bar = 36 ticks, 12 to a quarter)",
+ "voice": {
+  "singer": "a gritty baritone with a sneer, half preacher, half barroom",
+  "type": "baritone",
+  "range": {
+   "low": {
+    "midi": 43,
+    "name": "G2"
+   },
+   "top": {
+    "midi": 64,
+    "name": "E4"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "A minor",
+   "chords_by_bar": [
+    "Am",
+    "C",
+    "D",
+    "Am"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 45,
+     "name": "A2"
+    },
+    "cap": {
+     "midi": 52,
+     "name": "E3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "refrain",
+   "scale": "A minor",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "Am",
+     "Dm"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "E"
+    ],
+    [
+     "Am",
+     "Dm"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 60,
+     "name": "C4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 45,
+     "name": "A2"
+    },
+    "cap": {
+     "midi": 52,
+     "name": "E3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "refrain",
+   "scale": "A minor",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "Am",
+     "Dm"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "E"
+    ],
+    [
+     "Am",
+     "Dm"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 60,
+     "name": "C4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "D",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 45,
+     "name": "A2"
+    },
+    "cap": {
+     "midi": 52,
+     "name": "E3"
+    }
+   }
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "F",
+     "G"
+    ],
+    [
+     "Am",
+     "Am"
+    ],
+    [
+     "F",
+     "G"
+    ],
+    [
+     "Am",
+     "E"
+    ],
+    [
+     "F",
+     "G"
+    ],
+    [
+     "Am",
+     "Am"
+    ],
+    [
+     "Dm",
+     "F"
+    ],
+    [
+     "F",
+     "E"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 48,
+     "name": "C3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "refrain",
+   "scale": "A minor",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "Am",
+     "Dm"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "E"
+    ],
+    [
+     "Dm",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 45,
+     "name": "A2"
+    },
+    "cap": {
+     "midi": 60,
+     "name": "C4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "A minor",
+   "chords_by_bar": [
+    "Am",
+    "Am"
+   ]
+  }
+ ],
+ "key": {
+  "start": "A minor",
+  "turns": [],
+  "note": "design 5: A minor"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 132
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "mf"
+  },
+  {
+   "section": "Chorus 1",
+   "mark": "f"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mf"
+  },
+  {
+   "section": "Chorus 2",
+   "mark": "f"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp"
+  },
+  {
+   "section": "Bridge",
+   "mark": "f"
+  },
+  {
+   "section": "Chorus 3",
+   "mark": "ff"
+  },
+  {
+   "section": "Outro",
+   "mark": "mp"
+  }
+ ],
+ "summit": {
+  "section": "Bridge",
+  "line": 8,
+  "word": "look",
+  "pitch": {
+   "midi": 64,
+   "name": "E4"
+  },
+  "once": true,
+  "why": "design 4: the shout on 'look' in 'just enough to look away', one step above 'home' (E4 over E)"
+ },
+ "aimed": [
+  {
+   "section": "Chorus 1",
+   "line": 1,
+   "word": "home",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "Dm",
+   "where": "the line's top",
+   "why": "design 1: the hook's top on 'home'; design 2 and 5: D4 over Dm"
+  },
+  {
+   "section": "Chorus 1",
+   "line": 5,
+   "word": "home",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "Dm",
+   "where": "the line's top",
+   "why": "design 1: the hook's top on 'home' where it returns"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 5,
+   "word": "home",
+   "lands": {
+    "midi": 45,
+    "name": "A2"
+   },
+   "over": "Am",
+   "where": "the song's last syllable",
+   "why": "design 4: the very last 'make yourself at home' low and quiet, home on A2"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Chorus 3",
+   "line": 5,
+   "why": "design 4: the last line is sung differently from the hook it repeats (low and quiet); drawn fresh, not copied"
+  }
+ ],
+ "players": [
+  {
+   "name": "electric guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Bridge",
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "root",
+       "fifth",
+       "octave",
+       "fifth",
+       "root"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "design 6: the dirty riff, alone in the intro and at the very end"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Chorus 1",
+      "Chorus 2",
+      "Chorus 3"
+     ],
+     "options": {
+      "beats": [
+       0,
+       2,
+       4
+      ],
+      "low": 52,
+      "n": 4
+     },
+     "note": "design 6: in each chorus the guitar opens into big chords"
+    }
+   ]
+  },
+  {
+   "name": "bass",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Verse 1",
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Bridge",
+      "Chorus 3"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "root",
+       "fifth",
+       "octave",
+       "fifth",
+       "root"
+      ],
+      "step_len": 1,
+      "register": [
+       28,
+       40
+      ]
+     },
+     "note": "design 6: the bass doubles the riff from Verse 1; out for Verse 3 (riff and drums)"
+    }
+   ]
+  },
+  {
+   "name": "drums",
+   "jobs": [
+    {
+     "job": "drums",
+     "sections": [
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Chorus 1",
+      "Chorus 2",
+      "Chorus 3",
+      "Bridge"
+     ],
+     "options": {
+      "genre": "rock",
+      "kit": {
+       "Verse 1": [
+        "kick",
+        "snare"
+       ],
+       "Verse 2": [
+        "kick",
+        "snare"
+       ],
+       "Verse 3": [
+        "kick",
+        "snare"
+       ],
+       "Chorus 1": [
+        "kick",
+        "snare"
+       ],
+       "Chorus 2": [
+        "kick",
+        "snare"
+       ],
+       "Chorus 3": [
+        "kick",
+        "snare"
+       ],
+       "Bridge": [
+        "kick",
+        "snare"
+       ]
+      },
+      "kick_on": [
+       0
+      ],
+      "snare_on": [
+       4
+      ],
+      "fills_before": [
+       "Chorus 1",
+       "Chorus 2",
+       "Chorus 3"
+      ]
+     },
+     "note": "design 3: the lurch, kick on 1 and snare on 3 (snare_on asked of the maintainer)"
+    }
+   ]
+  },
+  {
+   "name": "organ",
+   "jobs": [
+    {
+     "job": "pad",
+     "sections": [
+      "Chorus 1",
+      "Chorus 2",
+      "Chorus 3"
+     ],
+     "options": {
+      "low": 55,
+      "n": 3
+     },
+     "note": "design 6: the Hammond holding the chords in each chorus, the preacher"
+    },
+    {
+     "job": "swell",
+     "sections": [
+      "Bridge"
+     ],
+     "options": {
+      "low": 55,
+      "n": 3,
+      "step": 4
+     },
+     "note": "design 6: the organ builds through the bridge"
+    }
+   ]
+  },
+  {
+   "name": "rhythm guitar",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Bridge",
+      "Chorus 3"
+     ],
+     "options": {
+      "beats": [
+       0,
+       4
+      ],
+      "low": 50,
+      "n": 4
+     },
+     "note": "design 6: the second guitar in the bridge and the last chorus"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "riff and bass the bed; kick and snare the floor; organ and the second guitar the colours",
+   "2": "riff at the intro; bass and drums at V1; organ at C1; the second guitar at the bridge",
+   "3": "each chorus fuller than its verse (organ, big chords)",
+   "4": "the organ in the choruses, out of the verses",
+   "5": "Verse 3 strips to riff and drums before the bridge builds",
+   "6": "the end: the last line low, then the riff alone"
+  },
+  "departures": "the band under the last chorus's last line is the full band; the riff plays alone only in the outro after it"
+ }
+}
