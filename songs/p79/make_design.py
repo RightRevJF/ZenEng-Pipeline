@@ -36,15 +36,15 @@ players = [   # design 6 (A), NINES_PARTS.md's entry ladder
         dict(job="figure", sections=ALL, options=dict(steps=["root", "fifth", "octave", "tenth", "octave", "fifth"], step_len=1, register=[38, 50]),
              note="design 3 and 6: fingerpicked eighths, one-two-three four-five-six, from the first bar to the last; the guitar alone at the end")]),
     dict(name="harmonica", jobs=[
-        dict(job="answer", sections=["Chorus 1", "Chorus 2"], options=dict(n=3, displace=12),
-             note="design 6: the harmonica answers after his chorus lines, his last notes an octave up")]),
+        dict(job="answer", sections=["Chorus 1", "Chorus 2"], options=dict(n=3, displace=12, after_lead=True),
+             note="design 6: the harmonica answers after his chorus lines, his last notes an octave up, once his note has ended (749.314)")]),
     dict(name="upright bass", jobs=[
         dict(job="root_held", sections=["Verse 2", "Chorus 2", "Verse 3", "Bridge", "Final chorus"], options=dict(register=[33, 45]),
              note="design 6: from Verse 2")]),
     dict(name="drums", jobs=[
         dict(job="drums", sections=["Verse 2", "Chorus 2", "Bridge", "Final chorus"], options=dict(genre="folk", kit={s: ["kick"] for s in ["Verse 2", "Chorus 2", "Bridge", "Final chorus"]},
-                                                                                              level={"Verse 2": 0.5, "Chorus 2": 0.6, "Bridge": 0.7, "Final chorus": 0.8}),
-             note="design 3 and 6: the soft kick from Verse 2, out for Verse 3, building through the bridge")]),
+                                                                                              level={"Verse 2": 0.5, "Chorus 2": 0.6, "Bridge": 0.7, "Final chorus": 0.8}, kick_on=[0, 3]),
+             note="design 3 and 6: the soft kick on 1 and 4 (749.315) from Verse 2, out for Verse 3, building through the bridge")]),
     dict(name="strummed guitar", jobs=[
         dict(job="chord_on_beats", sections=["Chorus 2", "Bridge", "Final chorus"], options=dict(beats=[0, 3], low=50, n=4),
              note="design 6: a second guitar strummed on the big beats from Chorus 2")]),
@@ -68,7 +68,7 @@ design = dict(
                                       "2": "guitar from bar 1; harmonica at C1; bass and kick at V2; strummed guitar at C2; the men at the final chorus",
                                       "3": "each chorus fuller than its verse", "4": "the harmonica in the choruses, out of the verses",
                                       "5": "Verse 3 drops back to guitar and bass before the bridge builds", "6": "the end thins to the guitar alone"},
-                        departures="the kick falls on 1 only, not on 1 and 4 (the drums job's 6/8 bar has the kick on the first beat); the guitar is alone in the outro, after the final chorus's last line, not under it"),
+                        departures="the guitar is alone in the outro, after the final chorus's last line, not under it"),
 )
 json.dump(design, open(os.path.join(HERE, "design.json"), "w"), indent=1)
 print("design.json written:", len(form), "sections,", sum(len(f.get("chords_by_line", [])) * 2 + len(f.get("chords_by_bar", [])) for f in form), "bars")
