@@ -1,0 +1,130 @@
+{
+ "pin": "803a4bb6",
+ "dry": false,
+ "N2_down": {
+  "moves": {
+   "song52": 0.01,
+   "song54": 0.0162,
+   "song55": 0.0099,
+   "song70": 0.0029,
+   "song76": 0.0,
+   "gardener_V3": 0.0,
+   "gardener_original": 0.0
+  },
+  "moved": 0,
+  "n": 7,
+  "tol": 0.02
+ },
+ "N1": {
+  "moves": {
+   "song52": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "song54": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "song55": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "song70": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "song76": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "gardener_V3": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   },
+   "gardener_original": {
+    "CLEAR": 0.0,
+    "OVER": 0.0
+   }
+  },
+  "code_fault_on": [],
+  "verdict": "code reads as written"
+ },
+ "mirror": {
+  "songs": {
+   "song52": {
+    "predicted": "CLEAR rises",
+    "share_below": 0.95,
+    "cost_move": -0.092,
+    "right": true
+   },
+   "song54": {
+    "predicted": "CLEAR falls",
+    "share_below": 0.393,
+    "cost_move": -0.0459,
+    "right": false
+   },
+   "song55": {
+    "predicted": "CLEAR falls",
+    "share_below": 0.329,
+    "cost_move": 0.033,
+    "right": true
+   },
+   "song70": {
+    "predicted": "CLEAR rises",
+    "share_below": 1.0,
+    "cost_move": -0.3695,
+    "right": true
+   },
+   "song76": {
+    "predicted": "CLEAR rises",
+    "share_below": 0.954,
+    "cost_move": -0.4337,
+    "right": true
+   },
+   "gardener_V3": {
+    "predicted": "CLEAR rises",
+    "share_below": 0.948,
+    "cost_move": -0.0029,
+    "right": true
+   },
+   "gardener_original": {
+    "predicted": "CLEAR rises",
+    "share_below": 0.967,
+    "cost_move": 0.0028,
+    "right": false
+   }
+  },
+  "right": "5 of 7",
+  "verdict": "fails"
+ },
+ "song67_design6_verses": {
+  "sung_notes": 168,
+  "parts": [
+   "bass",
+   "guitar",
+   "pad",
+   "piano",
+   "strings"
+  ],
+  "streams": [
+   [
+    "bass",
+    "guitar",
+    "pad",
+    "piano",
+    "strings"
+   ]
+  ],
+  "PR01b_all_parts": 0.9449,
+  "PR01b_guitar_alone": 0.9061,
+  "PR01_guitar_alone": 0.4143,
+  "PR01b_by_part": {
+   "bass": 0.4486,
+   "guitar": 0.9061,
+   "pad": 0.8331,
+   "piano": 0.0089,
+   "strings": 0.0089
+  },
+  "PR01b_song": 0.9634
+ }
+}
