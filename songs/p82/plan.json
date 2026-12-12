@@ -1,0 +1,218 @@
+{
+ "title": "Make Yourself at Home",
+ "genre": "rock",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    4
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    5,
+    20
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    21,
+    30
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "electric guitar",
+     "big chords on every beat"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ],
+    [
+     "organ",
+     "holding the chords, the preacher"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    31,
+    46
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    47,
+    56
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "electric guitar",
+     "big chords on every beat"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ],
+    [
+     "organ",
+     "holding the chords, the preacher"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    57,
+    72
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    73,
+    88
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ],
+    [
+     "organ",
+     "building through the bridge"
+    ],
+    [
+     "rhythm guitar",
+     "chords on 1 and 3"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    89,
+    98
+   ],
+   "energy": 0.95,
+   "players": [
+    [
+     "electric guitar",
+     "big chords on every beat"
+    ],
+    [
+     "bass",
+     "doubling the riff"
+    ],
+    [
+     "drums",
+     "the lurch: kick on 1, snare on 3"
+    ],
+    [
+     "organ",
+     "holding the chords, the preacher"
+    ],
+    [
+     "rhythm guitar",
+     "chords on 1 and 3"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    99,
+    100
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "electric guitar",
+     "the dirty riff, alone"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
