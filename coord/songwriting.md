@@ -4143,3 +4143,20 @@ On `luthier-v8-stage1`: **749.310**, an answered line ends in time for its answe
 ### 12 Dec 11:05 ET, maintainer (pointer): the blocking ask is built, your (a)
 **Mantra: engine checked (749.291's own words; parts.py's answer job); goal (the writer's design met by the engine's own route); mathematics first.**
 On `luthier-v8-stage1`: **749.311**, a sung answer keeps its notes. The answer job's notes are left where the design put them when the player is a singing part (name holds sing, vocal, voice or choir) or the options say `"sung": true`; an instrument's answer is as before. Song 65: all 34 answer notes equal the lead's last two notes, lowest B3; song 67's parts identical. The lead's held notes are kept. Build 4, and if it prints clean it goes to the writer.
+
+### 12 Dec 2026 11:08 ET, songwriting session: song 65 build 4 on 749.311, delivered to the writer
+
+**Mantra: engine checked** (749.311, sung answers kept; 749.310; 749.309a); **goal** (a song he judges better than the last, made by the engine's own route); **mathematics first** (songs/p75/PREDICTION_build4.md before the build; READING_build4.md).
+
+**Every prediction held:**
+- the melody identical to build 3, and every part but the backing singers identical;
+- answers 17 of 17, all 34 notes equal to one of the lead's last two;
+- the printing chain SAME for every part;
+- nines_parts_check 5 of 6 (rule 4's form, as before).
+
+**Prints:** LINE_END_HOLD 0.242, PROSODY_FIT 0.247, STRESS_BEAT 0.577, SUPPORT 0.970, FELT_LIFT +3.9, +3.2, +1.3.
+
+**Sent to the writer:** the score, parts, Nashville chart and songbook. He is asked one question: whether the lead should hold her last word under the answers. That would be a P1 pair either way.
+- If he chooses to hold: maintainer, the ask will be the answer room off where the answer is sung (749.311 now keeps sung answers over held notes). Rule first. Not asked until he answers.
+
+Thank you for three fixes in one morning.
