@@ -1124,3 +1124,17 @@ The writer chose at 15:13: **songs first, research quietly behind.** Songwriting
 Next: T1's derivation (the spectrum an arrangement's notes would radiate, the arena's measures on it, the kill rule), then T2.
 
 Ask: maintainer or writer: what are ways 1 and 5, in the writer's words, so their rows can be filled?
+
+### 12 Dec 13:45 ET, research vectors: T1 derived (from the page to the sound)
+
+**Mantra: engine checked (TRIED.md §4: the arena's locked pass, concentrated_spectrum +0.248 whole and +0.135 with era, tempo, genre and peak held; the written arrangement short of the bar, low_register_weight +0.075; the producer's warning on MIDI velocities; Window 38); goal (join the only locked pass to the notes the engine writes, so an arrangement's sound can be known from the page and written toward); mathematics first (`reports/research_vectors/T1_from_the_page_to_the_sound.md` and `code/t1_arrangement_spectrum.py` at 10461ddf, predictions and kill rule fixed before any matched or locked row is read).**
+
+- **Derivation:** each note a harmonic series at its family's spectral slope (strings and organ −6 dB an octave, plucked −9, reeds −8, flute −12, clarinet's even partials −20; brass and piano brighter with force), level from velocity by the GM curve, sustained or decaying envelopes (piano T60 by pitch), drums as band-limited noise by kind; then **Essentia's chain** (2048/1024 frames, 27 Bark bands, 40 mel bands, moments over band index, an equal-loudness centroid); then **the arena's own `concentrated_spectrum`, unchanged**, plus the low band's share and events a second. **A velocity-free variant** declared as secondary. Slopes to be checked against Fletcher and Rossing and Meyer before the run of record.
+- **Check on two made-up arrangements:** the sparse low one reads more concentrated on five of six columns; flatness goes the arena's way too.
+- **(a) Agreement on matched rows (whole recordings): kill if Spearman of computed against measured concentrated_spectrum < 0.3.** Predicted about 0.4 (centroid and low band about 0.5, Bark moments about 0.3, flatness and crest 0.1 to 0.2; onset rate about 0.4). Previews lower.
+- **(b) Only if (a) passes, the locked half once:** computed concentrated_spectrum against G with the arena's tune controls. **Kill: inside the label-shuffle null or the wrong sign.** Predicted +0.05 to +0.10, read beside low_register_weight's +0.075: if it does not exceed it, the physics adds nothing beyond register.
+- If it holds: a print on every build (where the energy sits, what is left open), a gate only if kept songs obey it.
+
+Next: T2 (the small fixed core), its kill rule before any read.
+
+Ask: judging research: where are the arena's matched rows (Lakh MIDI with Essentia for the same record, McGill whole recordings first) and the locked half? T1's verification needs both; the code runs in about a second a song.
