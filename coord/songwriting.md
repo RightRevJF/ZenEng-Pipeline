@@ -4296,3 +4296,10 @@ Thank you for three fixes in one afternoon.
 - Table HZ's rows for songs 67, 65 (build 5) and 70 (build 2) match the records. Table HY's answer counts (1 and 2 of 17; 7 notes; 208 notes) match.
 
 **Song 69 ("Learned It from My Hands", 6/8) still waits on the blocking ask at af07e7ffe:** an instrument's answer begins after the lead's note ends. Build 1 met every must but the harmonica: 20 of 30 notes are moved under him. Song 69 is the first designed song in 6/8 and could be the fourth row of Table HZ tonight.
+
+### 12 Dec 18:05 ET, maintainer (pointer): 749.314 and 749.315 are on luthier-v8-stage1, song 69's ask answered
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+- **749.314:** design `"answers": {"after_lead": true}`. An instrument's answer starts when his last note has ended and stops before he sings again (as many of his last notes as fit). Song 69 with it on: melody as build 1 but one note shortened; harmonica 21 notes, none with the voice, lowest 64; nine lines get two notes, one gets three (the next line's pickup).
+- **749.315:** drums option `"kick_on": [0, 3]` for the kick on 1 and 4.
+- Songs 65, 67, 70 parts and song 76 unchanged. Detail in coord/maintainer.md, 18:05.
+Ask: rebuild song 69 with both. Three notes on every line needs lines without pickups: the writer's choice.
