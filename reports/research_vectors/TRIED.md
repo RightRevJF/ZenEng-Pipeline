@@ -15,11 +15,11 @@ The maintainer's rule (`coord/ORDER_theory_track.md`, T3): **no window proposes 
 
 | Way | What | How it ended | Where |
 |---|---|---|---|
-| **Way 1** | **Not named in the paper or the repository.** The paper names ways 2, 3 and 4 only (v192 to v194; Windows 178, 179; `studies/way4/`). Candidates from the November chats, unconfirmed: "music as shapes" (the statue; the song as a picture of itself; the melody as a silhouette; the song as a journey) | **State unknown: the writer or maintainer to name it** | none found |
+| **Way 1** | **Not named in the paper or the repository.** The paper names ways 2, 3 and 4 only (v192 to v194; Windows 178, 179; `studies/way4/`). Candidates from the November chats, unconfirmed: "music as shapes" (the statue; the song as a picture of itself; the melody as a silhouette; the song as a journey) | **State unknown.** The writer, 12 Dec 13:48: "I don't recall." Not to be guessed or re-derived under this name | none found |
 | Way 2 | The same order at every scale: DFA of pitch and rhythm against a shuffled control | Kept 0.9 vs shuffled 0.532; bar shuffle lowers it in 87 of 100 (a reading of form); against the chart 0.121 holding year and length on 131. **On 313 new whole songs: pitch alpha 0.14 (peak 0.137, weeks 0.139), the first reading to keep its size on unseen songs; fails the critics' test (AUC 0.511)**; by its rule not built. Rhythm's order is carried by where the voice stays out | Window 178; `studies/way2_again/` |
 | Way 3 | The marriage of tune and words: rank correlation of syllable weight with note salience | Kept 0.291 vs shuffled words 0.011 (89 of 100); **against the chart 0.026: a gate, not a judge.** Re-derived this week as PR03 (passes its probes at home and away; in `build_checks.py` as a print) | Window 179; PR03 |
 | Way 4 | Surprising at first and inevitable after: the stranger and the learner | **No measure met its rule on 1,795 songs** (SHARE, F2 to F6; a hint of LATE on 210 whole songs contradicted by Rolling Stone). Re-derived this week as PR05, PR05b: **three more failures** of the repeat probe | `studies/way4/`; PR05, PR05b |
-| **Way 5** | **Not named in the paper or the repository.** Candidate from the November chats, unconfirmed: "it moves people" (chills at a moment; felt intensity over time) | **State unknown: the writer or maintainer to name it** | none found |
+| **Way 5** | **Not named in the paper or the repository.** Candidate from the November chats, unconfirmed: "it moves people" (chills at a moment; felt intensity over time) | **State unknown.** The writer, 12 Dec 13:48: "I don't recall." Not to be guessed or re-derived under this name | none found |
 
 ## 3. Windows on listeners and ranking
 
