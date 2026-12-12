@@ -38,10 +38,10 @@ BAND = ["Intro", "Verse 1", "Pre-chorus 1", "Chorus 1", "Verse 2", "Pre-chorus 2
 CHORUSES = ["Chorus 1", "Chorus 2", "Chorus 3"]
 players = [   # design 6 (A), as NINES_PARTS.md's entry ladder
     dict(name="drums", jobs=[
-        dict(job="drums", sections=BAND, options=dict(genre="pop", level={"Intro": 0.8, "Verse 1": 0.8, "Verse 2": 0.8, "Bridge": 0.4},
-                                                          fills_before=["Chorus 1", "Chorus 2", "Chorus 3"]),
+        dict(job="drums", sections=BAND, options=dict(genre="pop", level={"Intro": 0.8, "Verse 1": 0.8, "Verse 2": 0.8, "Bridge": 0.6},
+                                                          fills_before=["Chorus 1", "Chorus 2", "Chorus 3"], kit={"Bridge": ["kick"]}, open_hat_offbeats=True),
              note="design 3: four on the floor (the tables hold no disco; pop's commonest kept kick is on every beat, snare on 2 and 4, eighth hats); "
-                  "design 6: from the first bar; the bridge low (the job plays the whole kit; kick alone is not one of its options)")]),
+                  "design 3: open hats on the off-beats (749.309a); design 6: from the first bar; the bridge kick alone (749.309a's kit by section)")]),
     dict(name="bass", jobs=[
         dict(job="figure", sections=BAND, options=dict(steps=["root", "octave"] * 4, step_len=1, register=[38, 50]),
              note="design 3: the octave-bouncing bass in eighths; design 6: from the first bar, and with the kick through the bridge")]),
@@ -79,8 +79,7 @@ design = dict(
                                       "2": "drums and bass at the intro; guitar at V1; electric piano at PC1; singers at C1; strings at C2 (the last new part, near halfway)",
                                       "3": "each chorus fuller than its verse (singers, then strings)", "4": "strings in the choruses and the bridge, out of the verses",
                                       "5": "the bridge strips to kick and bass, then builds (singers' 'hold on', strings swelling)", "6": "the tag thins to electric piano and voice"},
-                        departures="the drums job plays the whole kit at a lower level in the bridge (design 6 asked for kick alone), and its hats are closed eighths, not open hats on the off-beats (design 3); "
-                                   "the backing singers are one part (design 6 asked for three voices stacking in the bridge): asked of the maintainer"),
+                        departures="the backing singers are one part (design 6 asked for three voices stacking in the bridge): the maintainer asks what each voice sings and when (12 Dec 10:03)"),
 )
 json.dump(design, open(os.path.join(HERE, "design.json"), "w"), indent=1)
 print("design.json written:", len(form), "sections,", sum(len(f.get("chords_by_line", [])) * 2 + len(f.get("chords_by_bar", [])) for f in form), "bars")
