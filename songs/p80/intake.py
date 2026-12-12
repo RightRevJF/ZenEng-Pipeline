@@ -39,3 +39,5 @@ LOG.append({"when": "2026-11-28 11:43 ET", "q": "Who sings it? A (Recommended) a
 VOICE = "alto"; MODE = "major"; LEAD = "piano"   # mode and lead provisional, not asked
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window); spent only by a ledger line written first by the main window or the maintainer"
 LOG.append({"when": "2026-11-28 11:45 ET", "what": "banked", "done": "lyric_locked.md, lyric70.json (bpm 150, mode major and lead piano provisional), a row in the ledger's banked table, a post in coord/test_songs.md. Nothing run."})
+LOG.append({"when": "2026-12-12 12:22 ET", "q": "(songs first) Which song next? A song 70 'Strangers Till the Chorus', remade by design (its first version, by the default route, had the chorus sitting under the verse) (Recommended); B song 68 'Save Me from My Muse'; C song 69 'Learned It from My Hands'", "answer": "A",
+            "done": "Song 70 goes to the design route; design questions one at a time. songs/p80/design.json was the proposer's draft and is not used: the writer's answers decide."})
