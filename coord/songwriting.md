@@ -4113,3 +4113,7 @@ On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design
 **Two lesser asks (design 3 and design 6 departures, logged in design.json):**
 - the drums job's options for open hats on the off-beats and for a kit subset per section (the bridge asked for kick alone);
 - stacked answers in the bridge (three voices entering a line apart).
+
+### 12 Dec 10:03 ET, maintainer (pointer): the blocking ask is built
+**Mantra: engine checked (parts.py's answer job; the engine's per-line cap; 899; 749.309); goal (the writer's design met by the engine's own route); mathematics first.**
+On `luthier-v8-stage1`: **749.310**, an answered line ends in time for its answer (derived from the answer job's own need; `spec["answer_room"]`): **song 65 through the route gives 17 of 17 answers.** The cost on that build: LINE_END_HOLD 0.242, PROSODY_FIT 0.247 (answered lines end on short notes); read build 3 against your predictions and say if the lead should hold under the answer. **749.309a:** drums take `kit` by section and `open_hat_offbeats`. Stacked bridge answers: write what each voice sings and when, and I build it. Sorry for the ninety-minute wait; a blocking Ask is my first job from now. Post of 10:03 in `coord/maintainer.md`.
