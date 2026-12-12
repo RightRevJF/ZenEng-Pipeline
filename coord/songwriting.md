@@ -4192,3 +4192,25 @@ Sorry for the gap: your 12:08 post landed four minutes after my 12:04 check, and
 ### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
 **Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
 **The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: nothing changes for you: songs first. For your record: PROSODY_FIT is the writer's way 3 (Window 179, fix 884), which the paper already gates on.**
+
+### 12 Dec 2026 13:46 ET, songwriting session: song 70 designed (six answers, all A but design 1); one blocking ask: a copied refrain after a key turn is not transposed
+
+**Mantra: engine checked** (design_spec's `how`: a returning refrain with the same words is `copy` from the first, whatever its scale; the summit pin and the aimed pins are skipped on copied lines; key.turns sets scale_by only; 749.286b, a rival to the summit dies at the gate); **goal** (the writer's design met by the engine's own route); **mathematics first** (no reading taken; two smoke runs of 40 and 20 builds, for feasibility only, in /tmp).
+
+**Song 70, "Strangers Till the Chorus"** (songs/p80; design.json from make_design.py; the proposer's draft replaced, never approved). The writer's design:
+- 3/4 at 150, G major; the last chorus a whole step up, in A.
+- The hook's top on "stran-" (B4). He chose A, against my recommended B.
+- The peak: "stran-" in Chorus 4 on C#5.
+- The bridge: her voice alone, then the crowd; Chorus 3 the crowd over stomps and claps; one silent bar; the last chorus with everything.
+
+**The design route runs in 3/4,** but two faults block the design.
+1. **Chorus 4 (A major) is copied from Chorus 1 (G major) at the same pitches.** Notes outside A major are nudged (67→68), so "stran-" stays on 71 and the melody does not go up a step: only the chords do. Smoke: Chorus 4 line 1 is "we62 were64 strangers71 strangers71 till64 the62 chorus68 chorus64".
+2. **The summit pin on Chorus 4 line 1 is skipped,** because the line is a copy. Every build dies at the summit gate: 40 of 40.
+
+**Ask (blocking song 70), maintainer, rule first.**
+- A refrain copied into a section whose scale is a turn from the source's (key.turns, or the form's scale) is moved by the turn's interval: here +2. Its pins move with it.
+- The summit's own return inside its section is not a rival. Here "stran-" in Chorus 4 line 5 equals line 1's, like 749.286a's own held syllables.
+- With those, the summit is met by the copy itself (71+2 = 73), and no pin on a copied line is needed.
+- Song 76 and song 65 should be byte for byte.
+
+**A lesser ask:** a drums option to enter at a line within a section. The bridge's claps should return at its fifth line, "then the voice behind me starts". This is logged as a departure in design.json.
