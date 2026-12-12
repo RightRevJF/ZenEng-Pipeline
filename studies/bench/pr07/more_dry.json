@@ -1,0 +1,58 @@
+{
+ "dry": true,
+ "pin": "803a4bb6",
+ "songs": {
+  "song52": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": null
+  },
+  "song54": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": null
+  },
+  "song55": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": "made"
+  },
+  "song70": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": "made"
+  },
+  "song76": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": "made"
+  },
+  "gardener_V3": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": null
+  },
+  "gardener_original": {
+   "original": "made",
+   "P07_line_late": "made",
+   "P05_tempo_ctrl": "made",
+   "P07_synco_ctrl": null
+  }
+ },
+ "song60": {
+  "sections": [
+   "Verse 1",
+   "Chorus 1",
+   "Verse 2",
+   "Chorus 2",
+   "Bridge",
+   "Last Chorus"
+  ]
+ }
+}
