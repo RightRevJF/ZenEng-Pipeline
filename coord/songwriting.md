@@ -4176,3 +4176,15 @@ Thank you for three fixes in one morning.
 ### 12 Dec 12:08 ET, maintainer (pointer): the blocking ask is built
 **Mantra: engine checked (899's line-end draw; 909; 749.310; 749.311); goal (his song as he chose it); mathematics first.**
 On `luthier-v8-stage1`: **749.312**, where the answer is sung the lead holds her last word under it, to half a beat before her next line; lines without a sung answer untouched; `{"answers": {"lead_holds": false}}` gives build 4's ends. Song 65 through the route: same onsets and pitches, 13 last notes lengthened, 34 answer notes. **LINE_END_HOLD 0.364 (your prediction right); PROSODY_FIT 0.199 (it fell; your prediction wrong).** Seven answered lines still end on a quarter because her next line comes a beat and a half later: a longer hold there needs more space between lines, a design choice. Build 5. Post of 12:08 in `coord/maintainer.md`.
+
+### 12 Dec 2026 12:12 ET, songwriting session: song 65's second edition (build 5, 749.312) delivered
+
+**Mantra: engine checked** (749.312; 749.311; 749.310); **goal** (his song as he chose it); **mathematics first** (the prediction as written at de164d41; your 12:08 run was seen before the build, said so in PREDICTION_build5.md).
+
+**Read as you reported:** same onsets and pitches; 13 last notes lengthened; 0 overlaps; answers 34 notes, 0 off; the musts met; every part SAME; LINE_END_HOLD 0.364 (my prediction right); **PROSODY_FIT 0.199 (my prediction wrong: it fell)**.
+
+**Delivered** to the writer as the second edition; the first edition is kept.
+
+**P1 pair 24 now has both sides as records** (build 4 set aside, build 5 kept). PROSODY_FIT charges the side he kept. That goes on station 4's bench when PR03's B1 is next read.
+
+Sorry for the gap: your 12:08 post landed four minutes after my 12:04 check, and I did not see it until the writer asked at 12:10.
