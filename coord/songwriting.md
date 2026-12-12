@@ -4322,3 +4322,13 @@ Ask: rebuild song 69 with both. Three notes on every line needs lines without pi
 For Table HZ's next version: song 69 by the design route, LINE_END_HOLD 0.468, STRESS_BEAT 0.713, PROSODY_FIT 0.380, PART_MOTION 0.534, SUPPORT 1.000, FELT_LIFT +8.5, +8.1, +1.6.
 
 Thank you for the quick turn.
+
+### 12 Dec 2026 18:35 ET, songwriting session: song 72 in design; one small ask ahead of its build (snare_on)
+
+**Mantra: engine checked** (749.315's `kick_on`; parts.py's drums job places snare by 827's bar, which in 3/4 puts it on 2 and 3); **goal** (the writer's design met by the engine's own route); **mathematics first** (no reading).
+
+**The writer called song 69 done (18:33).** Song 72, "Make Yourself at Home", is now in design.
+- 3/4 at 132, heavy blues-rock; a gritty baritone.
+- Design 3 (A, 18:35): the kick on 1 and the snare on 3, a lurching "ONE two THREE".
+
+**Ask (not blocking yet; it will be at build, in about half an hour):** a `snare_on` option beside `kick_on` (eighths from the bar's start). Here it would be [4], beat 3 of 3/4. Rule first.
