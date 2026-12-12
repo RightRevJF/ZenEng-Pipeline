@@ -1,0 +1,628 @@
+{
+ "dry": false,
+ "pin": "803a4bb6",
+ "songs": {
+  "song52": {
+   "original": {
+    "sung_minutes": 2.679,
+    "tactus_s": 1.111,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.442,
+     "onsets": 543
+    },
+    "SLIPS_V": {
+     "slips": 1.0,
+     "per_minute": 0.373,
+     "drift": 0.458,
+     "onsets": 385
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 8.0,
+    "SLIPS_V": 12.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 2.676,
+    "tactus_s": 1.111,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.471,
+     "onsets": 552
+    },
+    "SLIPS_V": {
+     "slips": 1.0,
+     "per_minute": 0.374,
+     "drift": 0.458,
+     "onsets": 385
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 3.0,
+    "SLIPS_V": 11.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 2.435,
+    "tactus_s": 1.01,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.442,
+     "onsets": 543
+    },
+    "SLIPS_V": {
+     "slips": 1.0,
+     "per_minute": 0.411,
+     "drift": 0.458,
+     "onsets": 385
+    }
+   },
+   "P07_synco_ctrl": null
+  },
+  "song54": {
+   "original": {
+    "sung_minutes": 3.654,
+    "tactus_s": 0.5,
+    "SLIPS": {
+     "slips": 1.0,
+     "per_minute": 0.274,
+     "drift": 0.456,
+     "onsets": 1080
+    },
+    "SLIPS_V": {
+     "slips": 8.0,
+     "per_minute": 2.189,
+     "drift": 0.499,
+     "onsets": 471
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 56.0,
+    "SLIPS_V": 42.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 3.652,
+    "tactus_s": 0.5,
+    "SLIPS": {
+     "slips": 1.0,
+     "per_minute": 0.274,
+     "drift": 0.456,
+     "onsets": 1084
+    },
+    "SLIPS_V": {
+     "slips": 8.0,
+     "per_minute": 2.191,
+     "drift": 0.499,
+     "onsets": 471
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 54.0,
+    "SLIPS_V": 35.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 3.322,
+    "tactus_s": 0.455,
+    "SLIPS": {
+     "slips": 1.0,
+     "per_minute": 0.301,
+     "drift": 0.456,
+     "onsets": 1080
+    },
+    "SLIPS_V": {
+     "slips": 8.0,
+     "per_minute": 2.408,
+     "drift": 0.499,
+     "onsets": 471
+    }
+   },
+   "P07_synco_ctrl": null
+  },
+  "song55": {
+   "original": {
+    "sung_minutes": 2.992,
+    "tactus_s": 0.5,
+    "SLIPS": {
+     "slips": 7.0,
+     "per_minute": 2.34,
+     "drift": 0.458,
+     "onsets": 869
+    },
+    "SLIPS_V": {
+     "slips": 14.0,
+     "per_minute": 4.68,
+     "drift": 0.499,
+     "onsets": 361
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 40.0,
+    "SLIPS_V": 30.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 2.99,
+    "tactus_s": 0.5,
+    "SLIPS": {
+     "slips": 6.0,
+     "per_minute": 2.007,
+     "drift": 0.458,
+     "onsets": 873
+    },
+    "SLIPS_V": {
+     "slips": 14.0,
+     "per_minute": 4.683,
+     "drift": 0.5,
+     "onsets": 361
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 40.0,
+    "SLIPS_V": 34.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 2.72,
+    "tactus_s": 0.455,
+    "SLIPS": {
+     "slips": 7.0,
+     "per_minute": 2.574,
+     "drift": 0.458,
+     "onsets": 869
+    },
+    "SLIPS_V": {
+     "slips": 14.0,
+     "per_minute": 5.148,
+     "drift": 0.499,
+     "onsets": 361
+    }
+   },
+   "P07_synco_ctrl": {
+    "sung_minutes": 2.992,
+    "tactus_s": 0.5,
+    "SLIPS": {
+     "slips": 7.0,
+     "per_minute": 2.34,
+     "drift": 0.458,
+     "onsets": 869
+    },
+    "SLIPS_V": {
+     "slips": 14.0,
+     "per_minute": 4.68,
+     "drift": 0.499,
+     "onsets": 361
+    }
+   }
+  },
+  "song70": {
+   "original": {
+    "sung_minutes": 2.667,
+    "tactus_s": 0.4,
+    "SLIPS": {
+     "slips": 3.0,
+     "per_minute": 1.125,
+     "drift": 0.459,
+     "onsets": 1012
+    },
+    "SLIPS_V": {
+     "slips": 27.0,
+     "per_minute": 10.125,
+     "drift": 0.499,
+     "onsets": 440
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 7.0,
+    "SLIPS_V": 39.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 2.665,
+    "tactus_s": 0.4,
+    "SLIPS": {
+     "slips": 3.0,
+     "per_minute": 1.126,
+     "drift": 0.458,
+     "onsets": 1022
+    },
+    "SLIPS_V": {
+     "slips": 27.0,
+     "per_minute": 10.131,
+     "drift": 0.499,
+     "onsets": 440
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 12.0,
+    "SLIPS_V": 39.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 2.424,
+    "tactus_s": 0.364,
+    "SLIPS": {
+     "slips": 3.0,
+     "per_minute": 1.238,
+     "drift": 0.459,
+     "onsets": 1012
+    },
+    "SLIPS_V": {
+     "slips": 27.0,
+     "per_minute": 11.137,
+     "drift": 0.499,
+     "onsets": 440
+    }
+   },
+   "P07_synco_ctrl": {
+    "sung_minutes": 2.667,
+    "tactus_s": 0.4,
+    "SLIPS": {
+     "slips": 3.0,
+     "per_minute": 1.125,
+     "drift": 0.459,
+     "onsets": 1012
+    },
+    "SLIPS_V": {
+     "slips": 25.0,
+     "per_minute": 9.375,
+     "drift": 0.499,
+     "onsets": 440
+    }
+   }
+  },
+  "song76": {
+   "original": {
+    "sung_minutes": 4.725,
+    "tactus_s": 1.5,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.466,
+     "onsets": 681
+    },
+    "SLIPS_V": {
+     "slips": 32.0,
+     "per_minute": 6.772,
+     "drift": 0.432,
+     "onsets": 354
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 14.0,
+    "SLIPS_V": 0.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 4.721,
+    "tactus_s": 1.5,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.466,
+     "onsets": 688
+    },
+    "SLIPS_V": {
+     "slips": 32.0,
+     "per_minute": 6.778,
+     "drift": 0.432,
+     "onsets": 354
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 14.0,
+    "SLIPS_V": 0.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 4.295,
+    "tactus_s": 1.364,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.466,
+     "onsets": 681
+    },
+    "SLIPS_V": {
+     "slips": 32.0,
+     "per_minute": 7.45,
+     "drift": 0.432,
+     "onsets": 354
+    }
+   },
+   "P07_synco_ctrl": {
+    "sung_minutes": 4.733,
+    "tactus_s": 1.5,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.466,
+     "onsets": 681
+    },
+    "SLIPS_V": {
+     "slips": 33.0,
+     "per_minute": 6.972,
+     "drift": 0.432,
+     "onsets": 354
+    }
+   }
+  },
+  "gardener_V3": {
+   "original": {
+    "sung_minutes": 2.641,
+    "tactus_s": 1.154,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.457,
+     "onsets": 440
+    },
+    "SLIPS_V": {
+     "slips": 7.0,
+     "per_minute": 2.65,
+     "drift": 0.46,
+     "onsets": 250
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 1.0,
+    "SLIPS_V": 1.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 2.638,
+    "tactus_s": 1.154,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.457,
+     "onsets": 447
+    },
+    "SLIPS_V": {
+     "slips": 6.0,
+     "per_minute": 2.275,
+     "drift": 0.46,
+     "onsets": 250
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 1.0,
+    "SLIPS_V": 1.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 2.401,
+    "tactus_s": 1.049,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.457,
+     "onsets": 440
+    },
+    "SLIPS_V": {
+     "slips": 7.0,
+     "per_minute": 2.916,
+     "drift": 0.46,
+     "onsets": 250
+    }
+   },
+   "P07_synco_ctrl": null
+  },
+  "gardener_original": {
+   "original": {
+    "sung_minutes": 2.654,
+    "tactus_s": 1.154,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.5,
+     "onsets": 442
+    },
+    "SLIPS_V": {
+     "slips": 9.0,
+     "per_minute": 3.391,
+     "drift": 0.5,
+     "onsets": 243
+    }
+   },
+   "original alpha 0.3": {
+    "SLIPS": 1.0,
+    "SLIPS_V": 13.0
+   },
+   "P07_line_late": {
+    "sung_minutes": 2.651,
+    "tactus_s": 1.154,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.5,
+     "onsets": 449
+    },
+    "SLIPS_V": {
+     "slips": 9.0,
+     "per_minute": 3.395,
+     "drift": 0.5,
+     "onsets": 243
+    }
+   },
+   "P07_line_late alpha 0.3": {
+    "SLIPS": 5.0,
+    "SLIPS_V": 10.0
+   },
+   "P05_tempo_ctrl": {
+    "sung_minutes": 2.413,
+    "tactus_s": 1.049,
+    "SLIPS": {
+     "slips": 0.0,
+     "per_minute": 0.0,
+     "drift": 0.5,
+     "onsets": 442
+    },
+    "SLIPS_V": {
+     "slips": 9.0,
+     "per_minute": 3.73,
+     "drift": 0.5,
+     "onsets": 243
+    }
+   },
+   "P07_synco_ctrl": null
+  }
+ },
+ "compare": {
+  "SLIPS": {
+   "synco_ctrl": {
+    "pairs": {
+     "song55": [
+      7.0,
+      7.0
+     ],
+     "song70": [
+      3.0,
+      3.0
+     ],
+     "song76": [
+      0.0,
+      0.0
+     ]
+    },
+    "moved": 0,
+    "n": 3
+   },
+   "alpha03_line_late": {
+    "pairs": {
+     "song52": [
+      8.0,
+      3.0
+     ],
+     "song54": [
+      56.0,
+      54.0
+     ],
+     "song55": [
+      40.0,
+      40.0
+     ],
+     "song70": [
+      7.0,
+      12.0
+     ],
+     "song76": [
+      14.0,
+      14.0
+     ],
+     "gardener_V3": [
+      1.0,
+      1.0
+     ],
+     "gardener_original": [
+      1.0,
+      5.0
+     ]
+    },
+    "right": 2,
+    "ties": 3
+   },
+   "rate_per_minute": {
+    "song52": 0.0,
+    "song54": 0.274,
+    "song55": 2.34,
+    "song70": 1.125,
+    "song76": 0.0,
+    "gardener_V3": 0.0,
+    "gardener_original": 0.0
+   }
+  },
+  "SLIPS_V": {
+   "synco_ctrl": {
+    "pairs": {
+     "song55": [
+      14.0,
+      14.0
+     ],
+     "song70": [
+      27.0,
+      25.0
+     ],
+     "song76": [
+      32.0,
+      33.0
+     ]
+    },
+    "moved": 2,
+    "n": 3
+   },
+   "alpha03_line_late": {
+    "pairs": {
+     "song52": [
+      12.0,
+      11.0
+     ],
+     "song54": [
+      42.0,
+      35.0
+     ],
+     "song55": [
+      30.0,
+      34.0
+     ],
+     "song70": [
+      39.0,
+      39.0
+     ],
+     "song76": [
+      0.0,
+      0.0
+     ],
+     "gardener_V3": [
+      1.0,
+      1.0
+     ],
+     "gardener_original": [
+      13.0,
+      10.0
+     ]
+    },
+    "right": 1,
+    "ties": 3
+   },
+   "rate_per_minute": {
+    "song52": 0.373,
+    "song54": 2.189,
+    "song55": 4.68,
+    "song70": 10.125,
+    "song76": 6.772,
+    "gardener_V3": 2.65,
+    "gardener_original": 3.391
+   }
+  }
+ },
+ "song60": {
+  "whole": {
+   "sung_minutes": 2.636,
+   "tactus_s": 0.517,
+   "SLIPS": {
+    "slips": 2.0,
+    "per_minute": 0.759,
+    "drift": 0.458,
+    "onsets": 925
+   },
+   "SLIPS_V": {
+    "slips": 6.0,
+    "per_minute": 2.276,
+    "drift": 0.497,
+    "onsets": 389
+   }
+  },
+  "verses": [
+   "Verse 1",
+   "Verse 2"
+  ],
+  "SLIPS": {
+   "verse_slips": 2,
+   "verse_minutes": 1.088,
+   "verse_per_minute": 1.838,
+   "rest_slips": 0,
+   "rest_per_minute": 0.0
+  },
+  "SLIPS_V": {
+   "verse_slips": 5,
+   "verse_minutes": 1.088,
+   "verse_per_minute": 4.594,
+   "rest_slips": 1,
+   "rest_per_minute": 0.646
+  }
+ }
+}
