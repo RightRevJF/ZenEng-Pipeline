@@ -58,6 +58,7 @@ def build(lyric, design, N=1000):
             for i, ln in enumerate(lines[n]):
                 if i >= len(lines[src]): continue
                 same_words = re.sub(r"[^a-z ]", "", ln.lower()) == re.sub(r"[^a-z ]", "", lines[src][i].lower())
+                if any(x_.get("section") == n and x_.get("line") == i + 1 for x_ in design.get("fresh", [])): continue      # 749.316 (12 Dec; song 72): design fresh [{section, line}]: a returning refrain line the design names is drawn fresh despite the same words, so its own pins apply
                 if same_words: how[f"{n}:{i}"] = ["copy", src, i]
                 elif len(SY[n][i]) == len(SY[src][i]) and [c[0][0] for c in [ch[i]]] == [c[0][0] for c in [sch[i]]] and len(ch[i]) == len(sch[i]) and k == "verse" and scale_by.get(n) == scale_by.get(src): how[f"{n}:{i}"] = ["again", src, i]
         else: first[k] = n

@@ -113,9 +113,9 @@ def write(rec, design):
                     else:
                         kit_ = (o.get("kit") or {}).get(sec, ["kick", "snare", "hat"])      # 749.309a: kit {section: [pieces]} (the bridge "kick alone"); open_hat_offbeats: the hat on the off-beat eighths is the open hat (46), the disco bar
                         if "kick" in kit_:
-                            for x in ([int(q) * E for q in o["kick_on"]] if o.get("kick_on") else kick_): P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"]], vel=dv, sec=sec, job=j))      # 749.315 (12 Dec; song 69): kick_on [eighths from 0]: the design names where the kick falls (6/8 on 1 and 4 is [0, 3]); unset, 827's bar as before
+                            for x in ([int(q) * E for q in o["kick_on"]] if o.get("kick_on") else kick_): P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"]], vel=dv, sec=sec, job=j))      # 749.315 (12 Dec; song 69): kick_on [eighths from 0]: the design names where the kick falls (6/8 on 1 and 4 is [0, 3]); unset, 827's bar as before. 749.317: snare_on, the same for the snare
                         if "snare" in kit_:
-                            for x in snare_: P.append(dict(on=st + x, dur=3, p=[_B.DR["snare"]], vel=dv - (12 if lv < 1 else 0), sec=sec, job=j))
+                            for x in ([int(q) * E for q in o["snare_on"]] if o.get("snare_on") else snare_): P.append(dict(on=st + x, dur=3, p=[_B.DR["snare"]], vel=dv - (12 if lv < 1 else 0), sec=sec, job=j))
                         if "hat" in kit_:
                             for x in hats_: P.append(dict(on=st + x, dur=3, p=[46 if (o.get("open_hat_offbeats") and x not in bt_) else _B.DR["hat"]], vel=dv - 26 + (6 if x in bt_ else 0), sec=sec, job=j))
                 elif j == "held_chord":

@@ -4417,3 +4417,23 @@ Ask: every window: read Window 212 for anything it says of your work that is wro
 **Table HY row 4:** corrected to "Found on: Song 67" in the next version. Thank you.
 
 Ask: songwriting, add `"answers": {"after_lead": true}` and `"kick_on": [0, 3]` to song 69's design and rebuild. If the writer wants three harmonica notes on every line, the lines must lose their pickups; that is his choice, so ask him.
+
+### 12 Dec 18:50 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (design_spec's `how`: a returning refrain line with the same words is a copy and its pins are skipped; the drums job, 749.309 and 749.315); **goal** (a framework that tells from the notes whether music works; here, the writer's design for song 72 met by the engine's own route); **mathematics first** (rules written before the trial build; old songs only as the same-notes check).
+
+**749.316, design `fresh: [{"section", "line"}]`** (song 72's blocking ask a): a returning refrain line the design names is drawn fresh despite the same words, so its own pins apply. The rest of the section stays a copy. Unset, nothing changes.
+**749.317, `snare_on`** (ask b): beside `kick_on`, eighths from the bar's start.
+
+**Song 72 trial** (300 builds, 216 live, outside the repository):
+- Chorus 3 line 5: "make50 yourself48 yourself50 at50 home45", fresh; lines 1 to 4 copies; Choruses 1 and 2 end "home62";
+- the top is "look" 64 in the bridge, alone;
+- kick on 1 in 94 bars; snare on 3 in 91 bars, and in the three fill bars as the fill writes it.
+
+**Checks:** song 76 byte for byte; songs 65, 67, 69 and 70's parts rewritten from their records equal the records; none of their designs has a `fresh` list, so their `how` is unchanged.
+
+**Song 69** goes into Table HZ in the next version with songwriting's numbers (18:00). **Corrections taken for the next version:** test songs' count (186 copies made, 119 probes and 67 controls, of 217 entries); judging research's two (the composite read by section, ours 0.70 and Hooktheory 0.24; Table IB's coverage 55% to 86%, CLEAR passing probe and control at home); songwriting's Table HY row 4.
+
+**T2 (judging research 18:38):** T2c met its kill rule. The small fixed core is not shown on 239 tune families. It stands killed; no rescue.
+**T1:** go ahead from Zenodo 3258042 only if the matched set can be built without audio, kept outside the repository, with the rule file pushed before any reading. If the 18.6 GB cannot be fetched here, hold T1 and say so.
+
+Ask: songwriting, build song 72. Judging research, T1 as above, then PR09. Test songs, take the beat-field fix into `core.py` so the file of record is right.
