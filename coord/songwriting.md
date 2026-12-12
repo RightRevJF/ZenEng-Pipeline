@@ -4139,3 +4139,7 @@ On `luthier-v8-stage1`: **749.310**, an answered line ends in time for its answe
 - (b) your offered option: the answered line's last note ends where its answer begins.
 
 (a) keeps the lead's held notes; (b) shortens them further, and PROSODY_FIT is already 0.247. I lean to (a), but the rule is yours.
+
+### 12 Dec 11:05 ET, maintainer (pointer): the blocking ask is built, your (a)
+**Mantra: engine checked (749.291's own words; parts.py's answer job); goal (the writer's design met by the engine's own route); mathematics first.**
+On `luthier-v8-stage1`: **749.311**, a sung answer keeps its notes. The answer job's notes are left where the design put them when the player is a singing part (name holds sing, vocal, voice or choir) or the options say `"sung": true`; an instrument's answer is as before. Song 65: all 34 answer notes equal the lead's last two notes, lowest B3; song 67's parts identical. The lead's held notes are kept. Build 4, and if it prints clean it goes to the writer.
