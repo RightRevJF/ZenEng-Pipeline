@@ -1,0 +1,202 @@
+{
+ "title": "Learned It from My Hands",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    19,
+    28
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "harmonica",
+     "answer his lines with his last notes, an octave up"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    29,
+    44
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "upright bass",
+     "upright bass, held roots"
+    ],
+    [
+     "drums",
+     "a soft kick"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    45,
+    54
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "harmonica",
+     "answer his lines with his last notes, an octave up"
+    ],
+    [
+     "upright bass",
+     "upright bass, held roots"
+    ],
+    [
+     "drums",
+     "a soft kick"
+    ],
+    [
+     "strummed guitar",
+     "strummed on the big beats"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    55,
+    70
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "upright bass",
+     "upright bass, held roots"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    71,
+    86
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "upright bass",
+     "upright bass, held roots"
+    ],
+    [
+     "drums",
+     "a soft kick, building"
+    ],
+    [
+     "strummed guitar",
+     "strummed on the big beats"
+    ]
+   ]
+  },
+  {
+   "section": "Final chorus",
+   "kind": "chorus",
+   "bars": [
+    87,
+    96
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six"
+    ],
+    [
+     "upright bass",
+     "upright bass, held roots"
+    ],
+    [
+     "drums",
+     "a soft kick"
+    ],
+    [
+     "strummed guitar",
+     "strummed on the big beats"
+    ],
+    [
+     "men singing",
+     "the men from the line sing with him, his notes"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    97,
+    98
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicked eighths, one-two-three four-five-six, alone"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
