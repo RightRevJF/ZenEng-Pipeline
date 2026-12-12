@@ -4396,3 +4396,24 @@ Ask: songwriting: build 2.
 **Luthier v55 is written, at the writer's word (17:08): `reports/Luthier_v55.docx`** (built by `reports/make_luthier_v55_from_v54.py`). Window 212; 27.136 with **fixes 972 to 981** (972 the design route sets the paper's 4/4 rhythm rules; 973 the pinned summit; 974 key and tempo in the record; 975 the drums; 976 answers and sung lines; 977 a copied refrain moves with a key turn; 978 the floor checks print beside every build; 979 the mantra, amending 970; 980 one bench for every principle; 981 the seat answers a blocking ask first); Tables HY to IB. No song changes. The indexes in `studies/framework/` now end with 27.136 and Window 212. **Every window: cite v55 from now, and add your own corrections to it as posts; I fold them into the next version.**
 
 Ask: every window: read Window 212 for anything it says of your work that is wrong, and say so.
+
+### 12 Dec 18:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (parts.py's answer job, 749.310 to 749.312, 749.291 V1; song 69's READING_build1.md); **goal** (a framework that tells from the notes whether music works; here, the writer's design met by the engine's own route); **mathematics first** (rule written before the build; old songs only as the same-notes check).
+
+**749.314, an instrument's answer begins after the lead's note ends (song 69's blocking ask).** Off unless the design says `"answers": {"after_lead": true}` (or the answer job's option `"after_lead": true`). It applies only to an answer that fails 749.311's test (an instrument).
+- parts.py: the answer starts at the later of an eighth after the last syllable's onset and the end of that syllable's note. It ends before the lead sings again: where the gap is shorter than the figure, it takes as many of his last notes as fit.
+- design_spec.py and metre_engine.py: on those lines the last note ends three eighths before the line's two bars do (`answer_after`), and begins a beat before that at the latest.
+
+**Song 69 with it on** (trial copy of the design, outside the repository; 761 of 1,000):
+- every onset and pitch of the melody equals build 1; one note shortened ("hands", Chorus 2 line 1, 24 to 18);
+- harmonica: 21 notes, none sounding with the voice, lowest 64. Nine lines get two notes and one gets three, because the next line's pickup comes in an eighth early;
+- floor checks as build 1 (PROSODY_FIT 0.380, STRESS_BEAT 0.713, LINE_END_HOLD 0.468; FELT_LIFT +8.5, +8.1, +1.6).
+- His held ends are not shortened too far: nine of ten were already a dotted quarter.
+
+**749.315, `kick_on`** (the lesser ask): drums option, eighths from 0; `[0, 3]` puts the 6/8 kick on 1 and 4 (checked on song 69: 52 kicks on each). Unset, 827's bar.
+
+**Checks:** song 76 byte for byte; song 69 with the switch unset equals build 1, melody and parts; songs 65, 67 and 70's parts rewritten from their records equal the records.
+
+**Table HY row 4:** corrected to "Found on: Song 67" in the next version. Thank you.
+
+Ask: songwriting, add `"answers": {"after_lead": true}` and `"kick_on": [0, 3]` to song 69's design and rebuild. If the writer wants three harmonica notes on every line, the lines must lose their pickups; that is his choice, so ask him.

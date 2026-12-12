@@ -143,6 +143,7 @@ def build(lyric, design, N=1000):
         if rules[key].get("pin"): hold_(key)
     spec["line_rules"] = dict(rules)
     ah_ = {}
+    aa_ = {}
     ar_ = {}      # 749.310 (12 Dec): a line that a design player answers ends early enough for the answer. parts.py's answer job begins an eighth after the line's last syllable and needs three eighths before the line's two bars end, so the last syllable begins no later than four eighths before that
     eb_ = {"6/8": 6, "3/4": 6, "4/4": 8, "2/4": 4, "12/8": 12, "9/8": 9}.get(design["metre"])
     for pl_ in design.get("players", []):
@@ -151,6 +152,8 @@ def build(lyric, design, N=1000):
             for sec_ in jb_.get("sections", []):
                 for i_ in range(len(dict((n_, l_) for n_, l_ in lyric["sections"]).get(sec_, []))):
                     ar_[f"{sec_}:{i_}"] = 2 * eb_ * 6 - 4 * 6
+                    if ((jb_.get("options") or {}).get("after_lead") or (design.get("answers") or {}).get("after_lead")) and not ((jb_.get("options") or {}).get("sung") or re.search(r"sing|vocal|voice|choir|crowd", pl_.get("name", ""), re.I)):      # 749.314 (12 Dec; song 69): an instrument's answer begins when the lead's last note has ended, so that note ends three eighths before the line's two bars do, and begins a beat before that at the latest
+                        aa_[f"{sec_}:{i_}"] = 2 * eb_ * 6 - 3 * 6; ar_[f"{sec_}:{i_}"] = aa_[f"{sec_}:{i_}"] - (18 if design["metre"] in ("6/8", "9/8", "12/8") else 12)
                     if (jb_.get("options") or {}).get("sung") or re.search(r"sing|vocal|voice|choir", pl_.get("name", ""), re.I): ah_[f"{sec_}:{i_}"] = True      # 749.312: parts.py's own test for a sung answer (749.311)
     kn_ = {}      # 749.313: the key in force at each line (the section's, or a turn's from its line on), to move a copied refrain by its turn
     for f_ in F:
@@ -167,6 +170,7 @@ def build(lyric, design, N=1000):
         if d_: cs_[k_] = d_
     if cs_: spec["copy_shift"] = cs_
     if ar_: spec["answer_room"] = ar_
+    if aa_: spec["answer_after"] = aa_
     if ah_ and (design.get("answers") or {}).get("lead_holds", True): spec["answer_hold"] = ah_      # design {"answers": {"lead_holds": false}} gives the clipped ends of song 65's build 4
     return spec, SY
 def run(lyric, design, N=1000, judge=True, keep=False):

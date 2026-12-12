@@ -931,6 +931,9 @@ class Engine:
             # trial (749.226): a line of three sung bars holds its last note through the padded bar at the kept table's held-bar share; otherwise the bar rests
             for j, n in enumerate(flat):
                 if (j + 1 == len(flat) or (flat[j + 1]["sec"], flat[j + 1]["line"]) != (n["sec"], n["line"])) and self.SUNGB.get(id(self.LINES[n["sec"]][n["line"]])) == 3 and self.SLOTS[n["sec"]][n["line"]] == 4 and rng.random() < self.S.get("held_bar_share", 0): n["dur"] = max(n["dur"], self.line_start(n["sec"], n["line"]) + 4 * self.BAR - self.BEAT - n["on"])
+        for k_, e_ in (self.S.get("answer_after") or {}).items():                           # 749.314 (design; song 69): where an instrument answers after the lead, the line's last note ends in time for the answer
+            gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
+            if ln_ and self.HOW.get((gs_, int(gi_)), ["fresh"])[0] != "design": ln_[-1]["dur"] = max(self.END, min(ln_[-1]["dur"], self.line_start(gs_, int(gi_)) + e_ - ln_[-1]["on"]))
         for k_, js_ in (self.S.get("caesura") or {}).items():                              # 749.301 (design): a rest where the sense breaks inside a line
             gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
             for j_ in js_:

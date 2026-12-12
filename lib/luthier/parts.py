@@ -113,7 +113,7 @@ def write(rec, design):
                     else:
                         kit_ = (o.get("kit") or {}).get(sec, ["kick", "snare", "hat"])      # 749.309a: kit {section: [pieces]} (the bridge "kick alone"); open_hat_offbeats: the hat on the off-beat eighths is the open hat (46), the disco bar
                         if "kick" in kit_:
-                            for x in kick_: P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"]], vel=dv, sec=sec, job=j))
+                            for x in ([int(q) * E for q in o["kick_on"]] if o.get("kick_on") else kick_): P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"]], vel=dv, sec=sec, job=j))      # 749.315 (12 Dec; song 69): kick_on [eighths from 0]: the design names where the kick falls (6/8 on 1 and 4 is [0, 3]); unset, 827's bar as before
                         if "snare" in kit_:
                             for x in snare_: P.append(dict(on=st + x, dur=3, p=[_B.DR["snare"]], vel=dv - (12 if lv < 1 else 0), sec=sec, job=j))
                         if "hat" in kit_:
@@ -140,12 +140,16 @@ def write(rec, design):
                 for (sec_, li), ns in lines.items():
                     if sec_ not in job.get("sections", []): continue
                     t = ns[-1]["on"] + E; stop = line_starts(rec, sec_)[li] + 2 * B
+                    sung_ = bool(o.get("sung")) or bool(re.search(r"sing|vocal|voice|choir|crowd", name, re.I))      # 749.311 (12 Dec): an answer sung by other voices is a sung line, not accompaniment under the voice: 749.291 leaves it where the design put it
+                    after_ = not sung_ and (o.get("after_lead") or (design.get("answers") or {}).get("after_lead"))
+                    if after_:      # 749.314 (12 Dec; song 69): an instrument's answer begins when the lead's last note has ended, and ends before the lead sings again; where the gap is short it takes as many of his last notes as fit
+                        t = max(t, ns[-1]["on"] + ns[-1]["dur"]); stop = min([stop] + [x["on"] for x in rec["melody"]["notes"] if x["on"] > ns[-1]["on"]])
                     fig = [x["midi"] + o.get("displace", -12) for x in ns[-o.get("n", 3):]]
-                    if t + 3 * E > stop: continue
+                    if after_: fig = fig[len(fig) - min(len(fig), (stop - t) // E):] if stop - t >= E else []
+                    if (not fig) if after_ else (t + 3 * E > stop): continue
                     b0 = t // B * B; held = [e for e in P if e["on"] == b0 and e["job"] == "root_held"]
                     P[:] = [e for e in P if not (e["on"] == b0 and e["job"] == "root_held")]
                     if held and t > b0: P.append(dict(held[0], dur=t - b0, vel=50))
-                    sung_ = bool(o.get("sung")) or bool(re.search(r"sing|vocal|voice|choir|crowd", name, re.I))      # 749.311 (12 Dec): an answer sung by other voices is a sung line, not accompaniment under the voice: 749.291 leaves it where the design put it
                     for i, q in enumerate(fig):
                         P.append(dict(on=t + i * E, dur=E if i < len(fig) - 1 else max(E, min(2 * E, stop - (t + i * E))), p=[q], vel=56, sec=sec_, job=j, **({"sung": True} if sung_ else {})))
                     done.append(t // B)
