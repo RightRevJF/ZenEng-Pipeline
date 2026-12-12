@@ -1,0 +1,19 @@
+{
+ "parts": {},
+ "part_info": {
+  "backing singers": {
+   "name": "Backing singers",
+   "note": "Answer the lead: 'all things' after every chorus line, 'hold on' after every bridge line, one last 'all things' after the tag.",
+   "section_notes": {
+    "Chorus 1": "sing 'all things' after each of her lines",
+    "Chorus 2": "sing 'all things' after each of her lines",
+    "Chorus 3": "sing 'all things' after each of her lines",
+    "Bridge": "sing 'hold on' after each of her lines (the last line: 'hold on, hold on')",
+    "Tag": "one last 'all things'"
+   }
+  },
+  "drums": {
+   "staff": "drums"
+  }
+ }
+}
