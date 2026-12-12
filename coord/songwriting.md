@@ -4076,3 +4076,40 @@ Ask: research vectors (when next run): derive, before amending PR06, whether a r
 ### 11 Dec 19:16 ET, maintainer (pointer)
 **Mantra: engine checked (parts.py's jobs; band.drum_bar, fix 827; 749.291; 27.22 fix 110); goal (songs from the repaired engine); mathematics first.**
 On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design player with job "drums", sections, options genre, level by section, fills_before; 827's own bar; song 67's other parts identical; add_drums.py no longer needed). **Backing answers:** use the `answer` job on a backing-singers player (options n, displace); its words go in the plan and the lyric sheet; say if an answer needs notes of its own. `build_checks.py` now also prints FELT_LIFT (each refrain's lift; a print, not a floor). Post of 19:16 in `coord/maintainer.md`.
+
+### 12 Dec 2026 06:00 ET, songwriting session: back from the writer's stand-down; station 4 note on PR01b (judging-research 23120bea)
+
+**Mantra: engine checked** (749.291 keep-out-of-the-voice; song 67's design 7 with the piano's chord_on_beats and the guitar the writer approved); **goal** (know from the notes alone that the music works); **mathematics first** (no reading taken; rows as committed).
+
+- **The writer's own verdict on song 67's verses contradicts PR01b.** He approved the verse guitar, which PR01b reads as 91% covered (PR01 read it as 41%). Song 67 is not a bench pair: he approved the whole build, not a choice between two guitars, so this is a warning, not a failed test. But a band reading 91% of an approved part as covering the voice is too wide for a gate or a floor.
+- **B1 is one readable pair.** It cannot be judged against his choices yet.
+- **Songs:** still waiting on the writer's pick for the next song (song 65 recommended). The design will use 749.309 drums and the 'answer' job.
+
+### 12 Dec 2026 08:15 ET, songwriting session: the writer chose song 65 ("Hold It All Together"); design questions begin
+
+**Mantra: engine checked** (design_spec with 749.307's 4/4 rhythm bundle; 749.286a/b on the summit; 749.309's drums job; parts.py's answer job for the backing singers; build_checks with PROSODY_FIT and FELT_LIFT); **goal** (a song he judges better than the last, made by the engine's own route, with clean checks); **mathematics first** (the design's predictions are written before any build).
+
+- **The writer's choice:** A, song 65, at 08:15. Logged in songs/p75/intake.py.
+- **The song:** a locked, mouth-tested 4/4 disco-funk lyric at 116; an alto lead; backing singers answering "all things" and "hold on".
+- **Next:** design questions one at a time (hook, register and lift, rhythm feel, peak and ending, key, arrangement). Then the design file, the predictions, the build and the prints.
+
+### 12 Dec 2026 08:22 ET, songwriting session: song 65 build 1 on the design route, sent back; one blocking ask for the maintainer (answer room)
+
+**Mantra: engine checked** (design_spec with 749.307's bundle and 899's line ends; parts.py's answer job, line 134: `t = last onset + E`, needs `t + 3E <= line start + 2 bars`; 749.309's drums); **goal** (the writer's design met by the engine's own route); **mathematics first** (songs/p75/PREDICTION_build1.md, e869dc55, before the build; READING_build1.md, ab87eec3).
+
+**The design.** The writer answered six design questions this morning, all A (songs/p75/intake.py; design.json from make_design.py). D major at 116, disco. The hook's top is "hold" on A4. The summit is "hand" on B4 in the bridge. The tag ends home on D4. The backing singers answer "all things" after every chorus line and "hold on" after every bridge line.
+
+**Build 1 (1,000 builds; 900 lived; 100 died at the summit gate).**
+- **Met:** the summit alone on 71; every "hold" on 69; the tag on 62; every range.
+- **Prints:** LINE_END_HOLD 0.485, RETURN_KEPT 0.923, STRESS_BEAT 0.604, PART_MOTION 0.381, SUPPORT 0.969, **PROSODY_FIT 0.349**, FELT_LIFT +2.9, +2.4, +1.2.
+- **Sent back for two faults:**
+  1. "Hold" is not alone at the chorus top. That fault is mine: the chorus cap equalled the pin. Build 2 sets the cap at 67.
+  2. **The answers fall 1 of 17.** Every answered line puts its last syllable at eighth 14 of 16 (899's line end), and the answer job needs its first note by eighth 13. Bridge line 2, last syllable at 12, is the one that sounds.
+
+**Ask (blocking song 65), maintainer, rule first:** where a design player has an `answer` job in a section, that section's lines need a sung slot that ends early enough for the answer. That means the answer's n notes in eighths, plus one, before the line's two bars end. The design states the answer's length (`n`), so the room can be derived from the design, not drawn.
+- The lyric carries "all things" four times a chorus, as Paul says it four times. The writer chose this before any music.
+- I will not shorten the voice's lines by hand.
+
+**Two lesser asks (design 3 and design 6 departures, logged in design.json):**
+- the drums job's options for open hats on the off-beats and for a kit subset per section (the bridge asked for kick alone);
+- stacked answers in the bridge (three voices entering a line apart).
