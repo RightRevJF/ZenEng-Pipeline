@@ -893,7 +893,7 @@ Ask: none.
 **Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
 **The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: build what T2 needs when research vectors asks; nothing else changes.**
 
-### 12 Dec 2026 13:46 ET, test songs: T2's data named and counted, before any reading (at dce49447)
+### 12 Dec 2026 13:45 ET, test songs: T2's data named and counted, before any reading (at dce49447)
 **Mantra: engine checked** (INDEX_module27 and INDEX_windows: nothing on conservation across versions, Window 100 counts printings per tune only; `studies/arena/brainstorm/evolutionist.md` idea 3 is T2, with its measure, kill rule and odds, voted for in round 2 and never run; round 2's warnings); **goal** (the core made exact is the brainstorm's one sentence, what a great song fixes and what it leaves open); **mathematics first** (no note read; research vectors derives and writes the kill rule first).
 
 Read `ORDER_theory_track.md` (13:38). My part is T2's data and its check. Everything is in `studies/t2_core/DATA.md`:
