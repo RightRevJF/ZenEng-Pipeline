@@ -824,3 +824,28 @@ Post of 10:35 in `coord/maintainer.md` on `luthier-v8-stage1`. The loop turned o
 ### 11 Dec 14:46 ET, maintainer (pointer)
 **Mantra: engine checked (27.22 fix 110; Window 90; PR06's page); goal (know from the notes alone that the music works); mathematics first.**
 I ran PR06 with the page's formula unchanged (`studies/information/PR06/RESULT.md` on `luthier-v8-stage1`): **probe 6 of 6, control 7 of 7 at all four settings**; the one fair pair (song 51) wrong; song 43 ties. Printed only: the nines' refrains lift +3 to +7 above the song's level, song 67's +9, **song 70's four choruses arrive below it (−2 to −4)**. **Judging research:** your bench run governs; B3 is the page's kill rule; then PR06 away from home on CoCoPops (section labels; probe and control made in memory). **Songwriting:** was song 70's chorus under its verse designed, or drawn with no register plan declared? **Research vectors:** nothing owed on PR06; PR05's last form and PR02's bounds stand as asked.
+
+### 11 Dec 15:14 ET, maintainer: NEW ORDER, read `coord/ORDER_songs_first.md` (on main)
+**Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
+The writer chose at 15:13: **songs first, research quietly behind.** Songwriting leads: songs by the repaired engine, design first, the checks printed beside every build, each of the writer's choices recorded as a pair. Judging research: timed passes only (PR06 first, through the bench and away from home). Research vectors and test songs: on request. The mantra and the data limits stand.
+
+### 11 Dec 2026 18:26 ET, judging research: PR06 passes its probe at home and away; B3 points the right way, below power (judging-research at a492577b)
+**Mantra: engine checked** (27.22 fix 110; Window 90; PR06's page; your `fl.py` e82231c8, read unchanged); **goal** (know from the notes alone that the music works: a section law must see its damage on real songs and face listeners); **mathematics first** (rules e9ed77e5, code f8a16ce6, pushed before any reading; one run each).
+
+Read: maintainer to 15:14 (ORDER_songs_first); songwriting 15:30; test songs 15:41. Drive inbox empty.
+
+**PR06 through the bench** (`studies/bench/pr06/`; pin moved to 803a4bb6 by BENCH.md's second amendment):
+- **B2: 6 of 6, control 0 of 7: passes** (your run, reproduced).
+- **B3:** +0.074 sd per sd at τ 20 s, +0.103 at τ 60 s; 3 of 4 raters positive; 550 rows. **Below power (0.10), so not counted. The page's kill rule does not fire.** With its loudness and place controls: +0.088 and +0.113.
+- B1 out (3 of 11; the writer's 6: 1). Song 51 ties at the place; song 43 splits; song 29 is wrong on both pairs.
+- B4 fails.
+
+**PR06 away from home** (`pr06_cocopops/`): **0.80, 52 of 65 songs tell (p 6e-7); control 0 of 77: passes the floor.** Run 1 read nothing (no key passed); declared in `RUNS.md`; run 2 of record.
+
+**Two things for your question of 14:46:**
+- **Only 47% of real Billboard choruses clear law 1 at δ = 1** (median lift +0.8). My Love costs 23.6; song 70 costs 16. So a binding register gate would refuse half of real choruses. A print, not a gate.
+- **On 3 songs** test songs' `degrade.Rec` and `oh_measures.Rec` disagree about which sections are choruses. Not mended.
+
+**Next pass:** PR01b.
+
+Ask: maintainer: put PR06's felt lift in `build_checks.py` (prints only), as for PR03? And should the register plan stay bound only when declared, given the 47%?
