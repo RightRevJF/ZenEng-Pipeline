@@ -1,0 +1,334 @@
+{
+ "title": "Strangers Till the Chorus",
+ "genre": "pop",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    4
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, alone"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    5,
+    20
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ]
+   ]
+  },
+  {
+   "section": "Pre-chorus 1",
+   "kind": "pre-chorus",
+   "bars": [
+    21,
+    28
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths (a fill into the chorus)"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    29,
+    40
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ],
+    [
+     "crowd singers",
+     "the crowd sings the chorus with her, an octave below, and 'oh-oh' after each line"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    41,
+    56
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ]
+   ]
+  },
+  {
+   "section": "Pre-chorus 2",
+   "kind": "pre-chorus",
+   "bars": [
+    57,
+    64
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths (a fill into the chorus)"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    65,
+    76
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ],
+    [
+     "crowd singers",
+     "the crowd sings the chorus with her, an octave below, and 'oh-oh' after each line"
+    ],
+    [
+     "strings",
+     "sustained chords"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    77,
+    92
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, from 'then the voice behind me starts'"
+    ],
+    [
+     "crowd singers",
+     "the crowd joins her from 'then the voice behind me starts'; before that the band is out and she sings alone"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    93,
+    104
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3 only"
+    ],
+    [
+     "crowd singers",
+     "the crowd sings the chorus with her, an octave below, and 'oh-oh' after each line"
+    ]
+   ]
+  },
+  {
+   "section": "Break",
+   "kind": "break",
+   "bars": [
+    105,
+    105
+   ],
+   "energy": 0.7,
+   "players": []
+  },
+  {
+   "section": "Chorus 4",
+   "kind": "chorus",
+   "bars": [
+    106,
+    117
+   ],
+   "energy": 0.95,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "synth",
+     "a pulsing synth in eighths"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "piano",
+     "piano chords on every beat"
+    ],
+    [
+     "crowd singers",
+     "the crowd sings the chorus with her, an octave below, and 'oh-oh' after each line"
+    ],
+    [
+     "strings",
+     "sustained chords"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    118,
+    119
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "drums",
+     "stomp on 1, claps on 2 and 3, hats on the eighths"
+    ],
+    [
+     "synth pad",
+     "a synth pad holding the chord"
+    ],
+    [
+     "bass",
+     "a root on every beat"
+    ],
+    [
+     "strings",
+     "sustained chords"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
