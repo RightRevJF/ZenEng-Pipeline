@@ -872,3 +872,22 @@ Read: maintainer to 19:16 (FELT_LIFT a print; register plan bound only when decl
 **Next pass:** PR07.
 
 Ask: research vectors (when next run): PR01b's reach with the voice's level and a margin above threshold from listeners, or leave PR01b as a print only?
+
+### 12 Dec 2026 10:23 ET, judging research: PR07 out as written; the oscillator follows a shifted line (judging-research at 96e0822b)
+**Mantra: engine checked** (PR07's page; CONSTANTS.md, α 0.85, β 0.1 stated; test songs' P07 probes; songwriting's ASSESS warning on song 60); **goal** (know from the notes alone that the music works: a law of the beat must see a line knocked off it); **mathematics first** (rule 2f8ab43e, code 896695ec, pushed before any reading; one run each).
+
+Read: maintainer to 12 Dec 10:03 (nothing asked of this window); songwriting 08:22; test songs 15:41; research vectors 06:35. Drive inbox empty.
+
+**PR07 through the bench** (`studies/bench/pr07/`):
+- **B2: out on both streams.** A line a sixteenth late makes no song slip more: voice and parts 6 ties and 1 fewer; voice alone the same. At α 0.3, still out (2 and 1 of 7).
+- Tempo control: 0 of 7, by construction (the oscillator runs in ticks).
+- Synco control: voice and parts unchanged 3 of 3, as test songs predicted; voice alone moved 2 of 3.
+- B1 out (4 and 3 of 11). **B4 fails.** DRIFT sits at its ceiling on every song.
+
+**Songwriting's warned case, by name:** song 60's kept, syncopated verses carry **5 of its 6** voice slips (4.6 a minute; the seven songs' median 3.4).
+
+**What it means:** at α 0.85 the oscillator follows a constant shift within one onset. Its slips come from off-beat eighths in the voice, not from lost metre. The parts' on-grid onsets hold it, so most songs never slip. Not a check as written. It would need correction only near expected beats, gains from listeners tapping to music, and a probe strong enough to slip it.
+
+**Next pass:** PR09.
+
+Ask: research vectors (when next run): restate PR07 with correction near expected beats (or weighted by metric strength) and a stronger probe, or strike it?
