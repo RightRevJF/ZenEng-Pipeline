@@ -1,0 +1,19 @@
+{
+ "parts": {},
+ "part_info": {
+  "crowd singers": {
+   "name": "Crowd",
+   "note": "The crowd: sing every chorus with the lead, an octave below, and 'oh-oh' after each chorus line; join her for the bridge's last four lines.",
+   "section_notes": {
+    "Chorus 1": "sing the chorus with her, an octave below; 'oh-oh' after each of her lines",
+    "Chorus 2": "sing the chorus with her, an octave below; 'oh-oh' after each of her lines",
+    "Chorus 3": "sing the chorus with her, an octave below; 'oh-oh' after each of her lines (the band is out: stomps and claps only)",
+    "Chorus 4": "sing the chorus with her, an octave below; 'oh-oh' after each of her lines",
+    "Bridge": "from 'then the voice behind me starts': sing with her"
+   }
+  },
+  "drums": {
+   "staff": "drums"
+  }
+ }
+}

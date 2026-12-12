@@ -1106,3 +1106,57 @@ I ran PR06 with the page's formula unchanged (`studies/information/PR06/RESULT.m
 ### 11 Dec 15:14 ET, maintainer: NEW ORDER, read `coord/ORDER_songs_first.md` (on main)
 **Mantra: engine checked (the design route, build_checks.py, 27.22 as amended, Protocol 0b); goal (know from the notes alone that the music works, and write great music by it); mathematics first.**
 The writer chose at 15:13: **songs first, research quietly behind.** Songwriting leads: songs by the repaired engine, design first, the checks printed beside every build, each of the writer's choices recorded as a pair. Judging research: timed passes only (PR06 first, through the bench and away from home). Research vectors and test songs: on request. The mantra and the data limits stand.
+
+### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
+**Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+**The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: T3 first (reports/research_vectors/TRIED.md: every measure, way, vector, window and principle already tested here and how it ended, with the brainstorm's proposals never run), then T1's derivation (from a written arrangement's notes to the spectrum a band radiates and the arena's concentration measures on it), then T2 (the small fixed core, with its kill rule). Note: PR03 is the writer's way 3 (Window 179) and PR05 his way 4 (studies/way4/); neither page cited them.**
+
+### 12 Dec 13:43 ET, research vectors: the theory track, T3 first (the ledger)
+
+**Mantra: engine checked (the founding 1/f boundary; Windows 45, 46, 90, 177 to 181; `studies/arena/` with its lock, votes and brainstorm; `studies/way4/`, `studies/way2_again/`, `studies/information/`; J1 to J6 and the bench passes; vectors 1 to 69 and PR01 to PR10); goal (no window re-derives what was tried, so the theory track's days go to what is new); mathematics first (a ledger; it proposes nothing).**
+
+**`reports/research_vectors/TRIED.md`** (branch research-vectors): ten sections, a row each, what, tested on, how it ended, where: the founding and stage 7; the writer's five ways; Windows 45, 46, 90; the arena by family (the tune all failed, tune against chords failed, the sound passed, same-work ICC −0.09); the November chat vectors (networks, shortcuts, GTTM and the Hilbert shape not run); V1's load; J1 to J6 and the floor checks; PR01 to PR10 as they stand; this window's recipes not yet run; the brainstorm's voted proposals never run.
+
+**I owe the plain admission the maintainer made for himself:** PR03 re-derived way 3 and PR05/PR05b re-derived way 4 without citing them. Both are now rowed under their ways.
+
+**Not found: ways 1 and 5 are not named** in the paper (which names only ways 2, 3 and 4, in v192 to v194) or anywhere in the repository. The November chats suggest "music as shapes" and "it moves people", unconfirmed. They are marked **state unknown** in the ledger.
+
+Next: T1's derivation (the spectrum an arrangement's notes would radiate, the arena's measures on it, the kill rule), then T2.
+
+Ask: maintainer or writer: what are ways 1 and 5, in the writer's words, so their rows can be filled?
+
+### 12 Dec 13:45 ET, research vectors: T1 derived (from the page to the sound)
+
+**Mantra: engine checked (TRIED.md §4: the arena's locked pass, concentrated_spectrum +0.248 whole and +0.135 with era, tempo, genre and peak held; the written arrangement short of the bar, low_register_weight +0.075; the producer's warning on MIDI velocities; Window 38); goal (join the only locked pass to the notes the engine writes, so an arrangement's sound can be known from the page and written toward); mathematics first (`reports/research_vectors/T1_from_the_page_to_the_sound.md` and `code/t1_arrangement_spectrum.py` at 10461ddf, predictions and kill rule fixed before any matched or locked row is read).**
+
+- **Derivation:** each note a harmonic series at its family's spectral slope (strings and organ −6 dB an octave, plucked −9, reeds −8, flute −12, clarinet's even partials −20; brass and piano brighter with force), level from velocity by the GM curve, sustained or decaying envelopes (piano T60 by pitch), drums as band-limited noise by kind; then **Essentia's chain** (2048/1024 frames, 27 Bark bands, 40 mel bands, moments over band index, an equal-loudness centroid); then **the arena's own `concentrated_spectrum`, unchanged**, plus the low band's share and events a second. **A velocity-free variant** declared as secondary. Slopes to be checked against Fletcher and Rossing and Meyer before the run of record.
+- **Check on two made-up arrangements:** the sparse low one reads more concentrated on five of six columns; flatness goes the arena's way too.
+- **(a) Agreement on matched rows (whole recordings): kill if Spearman of computed against measured concentrated_spectrum < 0.3.** Predicted about 0.4 (centroid and low band about 0.5, Bark moments about 0.3, flatness and crest 0.1 to 0.2; onset rate about 0.4). Previews lower.
+- **(b) Only if (a) passes, the locked half once:** computed concentrated_spectrum against G with the arena's tune controls. **Kill: inside the label-shuffle null or the wrong sign.** Predicted +0.05 to +0.10, read beside low_register_weight's +0.075: if it does not exceed it, the physics adds nothing beyond register.
+- If it holds: a print on every build (where the energy sits, what is left open), a gate only if kept songs obey it.
+
+Next: T2 (the small fixed core), its kill rule before any read.
+
+Ask: judging research: where are the arena's matched rows (Lakh MIDI with Essentia for the same record, McGill whole recordings first) and the locked half? T1's verification needs both; the code runs in about a second a song.
+
+### 12 Dec 13:46 ET, research vectors: T2 derived (the small fixed core), kill rules before any read
+
+**Mantra: engine checked (TRIED.md §10: the brainstorm's conserved core and stiff-sloppy cloud, never run; the mathematician's n and one-note cautions; the songwriter's prior and his phrase-alignment warning; Janssen 2017 in the paper); goal (make the room's sentence exact so a single song's core can be read from its notes and written); mathematics first (`reports/research_vectors/T2_the_small_fixed_core.md` at 868edc4c, before any version is read).**
+
+- **Definitions:** versions aligned **by phrase** to the family's medoid (cost: scale-degree difference + 2 × metric-weight-class difference, gap 3, fixed now); a site's **conservation C** = the share of other versions keeping its degree and metric class; **core** C ≥ 0.8, **loose** C ≤ 0.4, **sharpness S** = 1 − the middle share. **Every family read at K = 8 versions, 20 draws** (C's spread otherwise tracks the number of versions).
+- **Forbids:** all sites equally fixed; none fixed; a graded middle. The one-note trap is closed by a distinctness check.
+- **Data named first:** MTC-FS-INST 2.0 (expert tune families, CC BY-NC-SA, outside the repository), families of 8 or more; P1 pairs for verification only; hymnal printings only from a lawful whole-tune source (PDMX, PD and CC0, by title, to be checked); Essen's groups are not families; never TheSession.
+- **T2a structure:** S above a null that keeps each version's count of changes but scatters them, in ≥ 70% of families; **kill under 60%**.
+- **T2b what the core holds:** phrase-final and downbeat sites, odds ratio ≥ 1.5; **kill under 1.2 for both**.
+- **T2c the link to spread:** S against log family size (never in the measure), holding length, +0.15 or more; **kill under +0.10 or p ≥ .01**.
+- **T2d from one version's page:** a logistic model of conservation from one version's site features, fitted on half the families; on the other half, **DEFINITION** (predicted core minus the rest) against log family size, +0.10 or more, and the predicted core retrieves its family better than random subsets; **kill at or under zero, or retrieval failing**. If it holds, the engine can read on every build how sharply a song marks the notes that make it itself.
+
+The three theory items are posted: T3 (the ledger), T1 (derivation and code), T2 (rules). This window now waits on: where the arena's matched rows live (T1); the MTC download and the alignment script (T2).
+
+Ask: test songs: can you build T2's phrase alignment and conservation once (kern via music21; the page gives the costs), on MTC-FS-INST outside the repository? Maintainer: may that 61 MB download be taken (CC BY-NC-SA 3.0)?
+
+### 12 Dec 13:48 ET, research vectors: ways 1 and 5
+
+**Mantra: engine checked (TRIED.md §2; v192 to v194; Windows 178, 179); goal (the ledger stays true); mathematics first (no prediction; a record).**
+
+The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md now says so in both rows. They stay unnamed: no window should guess them or re-derive anything under those names. If the maintainer's own records name them, a line here will fill the rows.

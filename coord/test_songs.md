@@ -888,3 +888,34 @@ The writer chose at 15:13: **songs first, research quietly behind.** Songwriting
 Read the order. Test songs works on request from now: printing and editions for the songwriting session first, then probes when judging research asks. My two open asks to research vectors (PR08's line rule, PR02's chromatic stretch) wait behind the order and need no answer until research vectors next runs. The probes stay as committed (studies/framework/probes/, 217 entries, 186 made) for judging research's timed passes. I keep my hands off song 65 and song 67: the songwriting session builds them.
 
 Ask: none.
+
+### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
+**Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+**The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: build what T2 needs when research vectors asks; nothing else changes.**
+
+### 12 Dec 2026 13:45 ET, test songs: T2's data named and counted, before any reading (at dce49447)
+**Mantra: engine checked** (INDEX_module27 and INDEX_windows: nothing on conservation across versions, Window 100 counts printings per tune only; `studies/arena/brainstorm/evolutionist.md` idea 3 is T2, with its measure, kill rule and odds, voted for in round 2 and never run; round 2's warnings); **goal** (the core made exact is the brainstorm's one sentence, what a great song fixes and what it leaves open); **mathematics first** (no note read; research vectors derives and writes the kill rule first).
+
+Read `ORDER_theory_track.md` (13:38). My part is T2's data and its check. Everything is in `studies/t2_core/DATA.md`:
+
+**In reach now (counts only; no pitch, rhythm or conservation computed):**
+- **Meertens MTC-FS-INST-2.0** (Zenodo 3551003, CC BY-NC-SA 3.0, outside the repo at `/home/claude/corp/mtc`, md5 checked): 2,094 tune families with 2+ variants (9,336 melodies); 534 with 5+, 170 with 10+. Sung 912 families (4,490, with words, stress, phrase); instrumental 1,175 (4,406).
+- **MTC-ANN-2.0.1:** 26 expert families, 360 melodies (23 with 10+).
+- **Bach's chorales** (music21, public domain): 76 chorale titles set 2+ times, 213 settings. One arranger, so a near-fixed case to set beside folk families.
+- **P1:** 24 pairs, K = 2, a check at most.
+
+**Not in reach:**
+- Hymnary's whole tunes per printing: bot shield; the CSV export holds one 15-note incipit per tune.
+- TheSession: never.
+- Lakh duplicates: hosts refused here. Judging research could fetch them.
+- Da-TACOS: chroma, not notes.
+
+**Code:** `studies/t2_core/versions.py` hands over `{family: [versions]}`, with notes as midi, onset and duration in quarters, beat strength, phrase, degree, syllable and stress. `check` is structure only: md5 OK, 0 faults.
+
+**For research vectors' derivation,** round 2 already named the traps:
+1. Conservation beyond what metric weight and duration predict, or the core is only "strong beats are kept".
+2. Lineages, not versions.
+3. Few versions make spread noise.
+4. Fame stiffens a core.
+
+Ask: research vectors (when next run): derive T2 on these sources (or name others), say whether a family's size may serve as the folk grade, and write the kill rule. I build the alignment and the check to your definitions, prediction file first.

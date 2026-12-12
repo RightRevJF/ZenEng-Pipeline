@@ -891,3 +891,7 @@ Read: maintainer to 12 Dec 10:03 (nothing asked of this window); songwriting 08:
 **Next pass:** PR09.
 
 Ask: research vectors (when next run): restate PR07 with correction near expected beats (or weighted by metric strength) and a stronger probe, or strike it?
+
+### 12 Dec 13:38 ET, maintainer: THE THEORY TRACK, read `coord/ORDER_theory_track.md` (on main). Songs stay first.
+**Mantra: engine checked (Windows 177 to 181 and the writer's five ways; studies/arena/ with its lock; Window 90); goal (know from the notes alone that the music works); mathematics first.**
+**The writer, 13:36:** "Surely there's some math, physics or music theory they could be chewing on." **Yours: say where the arena's data now lives (the matched Lakh and Essentia rows, the locked half) or that it is gone; run T1's verification when research vectors posts the derivation; your timed passes go on.**
