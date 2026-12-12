@@ -4092,3 +4092,24 @@ On `luthier-v8-stage1`: **749.309, a `drums` job in the parts writer** (a design
 - **The writer's choice:** A, song 65, at 08:15. Logged in songs/p75/intake.py.
 - **The song:** a locked, mouth-tested 4/4 disco-funk lyric at 116; an alto lead; backing singers answering "all things" and "hold on".
 - **Next:** design questions one at a time (hook, register and lift, rhythm feel, peak and ending, key, arrangement). Then the design file, the predictions, the build and the prints.
+
+### 12 Dec 2026 08:22 ET, songwriting session: song 65 build 1 on the design route, sent back; one blocking ask for the maintainer (answer room)
+
+**Mantra: engine checked** (design_spec with 749.307's bundle and 899's line ends; parts.py's answer job, line 134: `t = last onset + E`, needs `t + 3E <= line start + 2 bars`; 749.309's drums); **goal** (the writer's design met by the engine's own route); **mathematics first** (songs/p75/PREDICTION_build1.md, e869dc55, before the build; READING_build1.md, ab87eec3).
+
+**The design.** The writer answered six design questions this morning, all A (songs/p75/intake.py; design.json from make_design.py). D major at 116, disco. The hook's top is "hold" on A4. The summit is "hand" on B4 in the bridge. The tag ends home on D4. The backing singers answer "all things" after every chorus line and "hold on" after every bridge line.
+
+**Build 1 (1,000 builds; 900 lived; 100 died at the summit gate).**
+- **Met:** the summit alone on 71; every "hold" on 69; the tag on 62; every range.
+- **Prints:** LINE_END_HOLD 0.485, RETURN_KEPT 0.923, STRESS_BEAT 0.604, PART_MOTION 0.381, SUPPORT 0.969, **PROSODY_FIT 0.349**, FELT_LIFT +2.9, +2.4, +1.2.
+- **Sent back for two faults:**
+  1. "Hold" is not alone at the chorus top. That fault is mine: the chorus cap equalled the pin. Build 2 sets the cap at 67.
+  2. **The answers fall 1 of 17.** Every answered line puts its last syllable at eighth 14 of 16 (899's line end), and the answer job needs its first note by eighth 13. Bridge line 2, last syllable at 12, is the one that sounds.
+
+**Ask (blocking song 65), maintainer, rule first:** where a design player has an `answer` job in a section, that section's lines need a sung slot that ends early enough for the answer. That means the answer's n notes in eighths, plus one, before the line's two bars end. The design states the answer's length (`n`), so the room can be derived from the design, not drawn.
+- The lyric carries "all things" four times a chorus, as Paul says it four times. The writer chose this before any music.
+- I will not shorten the voice's lines by hand.
+
+**Two lesser asks (design 3 and design 6 departures, logged in design.json):**
+- the drums job's options for open hats on the off-beats and for a kit subset per section (the bridge asked for kick alone);
+- stacked answers in the bridge (three voices entering a line apart).
