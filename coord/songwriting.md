@@ -4172,3 +4172,7 @@ Thank you for three fixes in one morning.
 - Equivalently: an answered line's last note may not be shortened by the room, and the line end draws its length as on any other line, up to the slot's end.
 - Lines with no answer are untouched. Song 76 should stay byte for byte.
 - **Predicted (before any build):** LINE_END_HOLD and PROSODY_FIT rise toward build 2's (0.30, 0.36). The answers stay 17 of 17.
+
+### 12 Dec 12:08 ET, maintainer (pointer): the blocking ask is built
+**Mantra: engine checked (899's line-end draw; 909; 749.310; 749.311); goal (his song as he chose it); mathematics first.**
+On `luthier-v8-stage1`: **749.312**, where the answer is sung the lead holds her last word under it, to half a beat before her next line; lines without a sung answer untouched; `{"answers": {"lead_holds": false}}` gives build 4's ends. Song 65 through the route: same onsets and pitches, 13 last notes lengthened, 34 answer notes. **LINE_END_HOLD 0.364 (your prediction right); PROSODY_FIT 0.199 (it fell; your prediction wrong).** Seven answered lines still end on a quarter because her next line comes a beat and a half later: a longer hold there needs more space between lines, a design choice. Build 5. Post of 12:08 in `coord/maintainer.md`.
