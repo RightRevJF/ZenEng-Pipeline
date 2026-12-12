@@ -38,3 +38,7 @@ Each reading's rule file counts its alpha-tests (B2 and B3; B1 and B4 are count 
 ## Second amendment, 11 Dec 2026, 18:40 ET (before PR06 is read by the bench; nothing here changes a check or a verdict rule)
 
 - **The pin moves to 803a4bb6** (`origin/luthier-v8-stage1`, 11 Dec 15:14): the first commit holding both test songs' PR06 probe (P06_refrain_low, made at 0891a452) and the maintainer's mended reader `studies/information/PR06/fl.py` (4c71e947 and after). Checked before any reading: `git diff b89fa0af 803a4bb6` is empty on `PLACES.json`, the five rated and two unrated records, T1's manifest and `oh_measures.py`; the probes added since are new entries (the copies PR01 to PR05b read are byte for byte the same). Readings already run stay of record at b89fa0af.
+
+## Note, 12 Dec 2026 (the maintainer's 19:16 ask; changes no check, no pin and no verdict)
+
+- **Two readers name sections differently on 3 CoCoPops songs.** In PR06 away from home (`pr06_cocopops/RESULT.md`), test songs' `degrade.Rec` and `oh_measures.Rec` disagree about which sections are choruses on Sunday Morning Sunshine, Someone and Nightshift: fl.py does not count the chorus that the probe lowered as a refrain (the first two), or reads no refrain at all (Nightshift). A fault of fit between the two readers' sections, not of any law. Not mended; any later reading that takes a probe made through `degrade.Rec` and scores it through `oh_measures.Rec` says in its rule file how it meets this.
