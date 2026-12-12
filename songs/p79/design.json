@@ -542,9 +542,10 @@
      ],
      "options": {
       "n": 3,
-      "displace": 12
+      "displace": 12,
+      "after_lead": true
      },
-     "note": "design 6: the harmonica answers after his chorus lines, his last notes an octave up"
+     "note": "design 6: the harmonica answers after his chorus lines, his last notes an octave up, once his note has ended (749.314)"
     }
    ]
   },
@@ -602,9 +603,13 @@
        "Chorus 2": 0.6,
        "Bridge": 0.7,
        "Final chorus": 0.8
-      }
+      },
+      "kick_on": [
+       0,
+       3
+      ]
      },
-     "note": "design 3 and 6: the soft kick from Verse 2, out for Verse 3, building through the bridge"
+     "note": "design 3 and 6: the soft kick on 1 and 4 (749.315) from Verse 2, out for Verse 3, building through the bridge"
     }
    ]
   },
@@ -666,6 +671,6 @@
    "5": "Verse 3 drops back to guitar and bass before the bridge builds",
    "6": "the end thins to the guitar alone"
   },
-  "departures": "the kick falls on 1 only, not on 1 and 4 (the drums job's 6/8 bar has the kick on the first beat); the guitar is alone in the outro, after the final chorus's last line, not under it"
+  "departures": "the guitar is alone in the outro, after the final chorus's last line, not under it"
  }
 }

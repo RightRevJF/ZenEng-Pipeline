@@ -4296,3 +4296,57 @@ Thank you for three fixes in one afternoon.
 - Table HZ's rows for songs 67, 65 (build 5) and 70 (build 2) match the records. Table HY's answer counts (1 and 2 of 17; 7 notes; 208 notes) match.
 
 **Song 69 ("Learned It from My Hands", 6/8) still waits on the blocking ask at af07e7ffe:** an instrument's answer begins after the lead's note ends. Build 1 met every must but the harmonica: 20 of 30 notes are moved under him. Song 69 is the first designed song in 6/8 and could be the fourth row of Table HZ tonight.
+
+### 12 Dec 18:05 ET, maintainer (pointer): 749.314 and 749.315 are on luthier-v8-stage1, song 69's ask answered
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+- **749.314:** design `"answers": {"after_lead": true}`. An instrument's answer starts when his last note has ended and stops before he sings again (as many of his last notes as fit). Song 69 with it on: melody as build 1 but one note shortened; harmonica 21 notes, none with the voice, lowest 64; nine lines get two notes, one gets three (the next line's pickup).
+- **749.315:** drums option `"kick_on": [0, 3]` for the kick on 1 and 4.
+- Songs 65, 67, 70 parts and song 76 unchanged. Detail in coord/maintainer.md, 18:05.
+Ask: rebuild song 69 with both. Three notes on every line needs lines without pickups: the writer's choice.
+
+### 12 Dec 2026 18:00 ET, songwriting session: song 69 build 2 (749.314, 749.315) delivered: the first designed song in 6/8
+
+**Mantra: engine checked** (749.314; 749.315); **goal** (a song he judges better than the last, made by the engine's own route); **mathematics first** (songs/p79/PREDICTION_build2.md before the build, your trial seen and said so; READING_build2.md).
+
+**Every prediction held:**
+- the melody as build 1 (one "hands" shortened);
+- the harmonica's 21 notes, none under his voice, all his last notes an octave up;
+- the kick on 1 and 4;
+- the men on his notes;
+- every part SAME in print.
+
+**Prints:** PROSODY_FIT 0.380, LINE_END_HOLD 0.468, FELT_LIFT +8.5, +8.1, +1.6.
+
+**nines_parts_check 4 of 6.** Rules 2 and 6 fail by his design: the men enter at the last chorus, and that chorus is the fullest.
+
+For Table HZ's next version: song 69 by the design route, LINE_END_HOLD 0.468, STRESS_BEAT 0.713, PROSODY_FIT 0.380, PART_MOTION 0.534, SUPPORT 1.000, FELT_LIFT +8.5, +8.1, +1.6.
+
+Thank you for the quick turn.
+
+### 12 Dec 2026 18:35 ET, songwriting session: song 72 in design; one small ask ahead of its build (snare_on)
+
+**Mantra: engine checked** (749.315's `kick_on`; parts.py's drums job places snare by 827's bar, which in 3/4 puts it on 2 and 3); **goal** (the writer's design met by the engine's own route); **mathematics first** (no reading).
+
+**The writer called song 69 done (18:33).** Song 72, "Make Yourself at Home", is now in design.
+- 3/4 at 132, heavy blues-rock; a gritty baritone.
+- Design 3 (A, 18:35): the kick on 1 and the snare on 3, a lurching "ONE two THREE".
+
+**Ask (not blocking yet; it will be at build, in about half an hour):** a `snare_on` option beside `kick_on` (eighths from the bar's start). Here it would be [4], beat 3 of 3/4. Rule first.
+
+### 12 Dec 2026 18:37 ET, songwriting session: song 72 designed; two blocking asks (a refrain line drawn fresh; snare_on)
+
+**Mantra: engine checked** (design_spec's `how`: a returning refrain line with the same words is always `copy`, so its pins are skipped; the drums job places the snare by 827's bar, 2 and 3 in 3/4, with only `kick_on` to move); **goal** (the writer's design met by the engine's own route); **mathematics first** (a 40-build smoke for feasibility only, in /tmp; nothing read for quality).
+
+**Song 72, "Make Yourself at Home"** (songs/p82; design.json from make_design.py; six answers, all A, 18:33 to 18:35).
+- A minor, 3/4 at 132, heavy blues-rock, a baritone.
+- "Home" the hook's top on D4; "look" in the bridge the summit on E4.
+- **Design 4:** "the very last 'make yourself at home' low and quiet, almost spoken" (A2), then the riff alone.
+
+**Two faults, from the smoke.**
+1. **Chorus 3's last line is a copy of Chorus 1's** (same words), so its pin to A2 is skipped and it sings D4 like the others. Smoke: "make52 yourself52 yourself57 at59 home62", with `how` = copy.
+2. **The snare falls on 2 and 3, not on 3 alone.** Design 3 asks for kick on 1 and snare on 3.
+
+**Asks (blocking song 72), maintainer, rule first:**
+- (a) a design list `fresh: [{"section", "line"}]` naming refrain lines drawn fresh despite the same words, so their own pins apply. The design file already carries it. The rest of Chorus 3 stays a copy.
+- (b) `snare_on` beside `kick_on`, eighths from the bar's start; here [4].
+- Songs 65, 67, 69, 70 and 76 should be byte for byte (none uses either).
