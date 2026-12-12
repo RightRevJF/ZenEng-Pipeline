@@ -61,7 +61,7 @@ def eighth_ticks(rec, design):
     e, r = divmod(rec["bar"], EIGHTHS_A_BAR[m])
     if r: raise DesignError(f"a bar of {rec['bar']} ticks does not divide into {EIGHTHS_A_BAR[m]} eighths")
     return e
-JOBS = ("figure", "bare", "chord_on_beats", "held_chord", "root_held", "answer", "sing", "pad", "swell", "build", "state_cell", "silent", "hold")
+JOBS = ("figure", "bare", "chord_on_beats", "held_chord", "root_held", "answer", "sing", "pad", "swell", "build", "state_cell", "silent", "hold", "drums")
 def write(rec, design):
     B = rec["bar"]; BC = bar_chords(rec); S = section_starts(rec); E = eighth_ticks(rec, design)
     sec_of = []
@@ -98,6 +98,21 @@ def write(rec, design):
                     for e in beats:
                         dur = (B - e if o.get("hold") else (beats[beats.index(e) + 1] - e if beats.index(e) + 1 < len(beats) else B - e)) if not (last and "last_line_n" in o) else B // 2
                         P.append(dict(on=st + e, dur=dur, p=voicing(c, o.get("low", 62), n_), vel=v - 6 - (14 if last and "last_line_n" in o else 0) - (4 if e else 0), sec=sec, job=j))
+                elif j == "drums":      # 749.309 (11 Dec): the drums as a part placed by the design, with 827's own bar (band.drum_bar: the genre's commonest kept kick and snare, eighth-note hats); options: genre, level {section: 0..1}, fills_before [sections]
+                    import band as _B
+                    if "_dr" not in o:
+                        g_, _w = _B.band_genre(o.get("genre", "pop")); o["_dr"] = _B.drum_bar(rec["metre"], g_, B, rec.get("beats") or list(range(0, B, 12)))
+                    kick_, snare_, hats_, _src = o["_dr"]; lv = (o.get("level") or {}).get(sec, 1.0); dv = max(30, v - int(14 * (1 - lv))); bt_ = set(rec.get("beats") or [])
+                    nxt_ = sec_of[b + 1] if b + 1 < len(sec_of) else None
+                    if nxt_ != sec and nxt_ in o.get("fills_before", []):
+                        half = B // 2
+                        for x in sorted(set(kick_) | set(snare_) | set(hats_)):
+                            if x < half: P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"] if x in kick_ else _B.DR["snare"] if x in snare_ else _B.DR["hat"]], vel=dv, sec=sec, job=j))
+                        for i_, x in enumerate(range(half, B, 6)): P.append(dict(on=st + x, dur=3, p=[_B.DR[["snare", "tom_hi", "tom_mid", "tom_lo"][min(3, i_)]]], vel=dv + i_, sec=sec, job=j))
+                    else:
+                        for x in kick_: P.append(dict(on=st + x, dur=3, p=[_B.DR["kick"]], vel=dv, sec=sec, job=j))
+                        for x in snare_: P.append(dict(on=st + x, dur=3, p=[_B.DR["snare"]], vel=dv - (12 if lv < 1 else 0), sec=sec, job=j))
+                        for x in hats_: P.append(dict(on=st + x, dur=3, p=[_B.DR["hat"]], vel=dv - 26 + (6 if x in bt_ else 0), sec=sec, job=j))
                 elif j == "held_chord":
                     r, t = roots(b, [36, 47]); left = [STEP[s](r, t) for s in o.get("left", ["root", "fifth"])]
                     right = o.get("right") or voicing(c, o.get("right_low", 62), o.get("n", 3))
@@ -181,6 +196,7 @@ def _keep_out_of_the_voice(rec, parts, BC):
     for name, P in parts.items():
         floor = FLOOR.get(name, 36)
         for e in P:
+            if e.get("job") == "drums": continue                         # 749.309: a drum is not a pitch in the voice's band
             v = sounding(e["on"])
             if v is None: continue                                       # in a gap: answers, sung lines and fills keep their place
             ps = []

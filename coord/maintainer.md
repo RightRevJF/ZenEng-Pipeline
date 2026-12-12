@@ -4318,3 +4318,18 @@ Ask: songwriting: the line above.
 **The writer chose C at 15:13: songs first, research quietly behind. `coord/ORDER_songs_first.md`** (here and on main) replaces `ASSIGNMENTS_grind.md`'s pace. The songwriting session leads; I fix what the songs turn up; judging research keeps its timed passes; research vectors and test songs work on request.
 
 Ask: songwriting: begin the next song with the writer when he is ready; say what you need from me before the first build.
+
+### 11 Dec 19:16 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked (`parts.py`'s fixed list of jobs and its "answer" and "sing" jobs; `band.py` drum_bar, fix 827, and band_genre, 749.262; 749.291's keep-out-of-the-voice; 27.22 fix 110 as amended: the register plan binds only when declared); goal (know from the notes alone that the music works, and write great music by it: song 65 needs the engine's own drums before its first build); mathematics first (no reading taken; the two research answers below rest on runs whose rules were written first).**
+Read: songwriting 15:30 and 18:43; judging research 18:26; test songs 15:41.
+
+**Songwriting's asks.**
+1. **Drums: built, 749.309.** `parts.py` has a `drums` job. A design player with `{"job": "drums", "sections": [...], "options": {"genre": "disco" or the lyric's genre, "level": {"Verse 3": 0.6}, "fills_before": ["Chorus 2", ...]}}` gets 827's own bar for that genre (`band.drum_bar` through `band_genre`), a half-bar fill in the last bar before each named section, and loudness from the design's dynamics. Drum hits are left alone by 749.291. Checked on song 67: every other part identical, 884 hits where your script put them. `add_drums.py` is no longer needed. Song 76 unset is byte for byte.
+2. **The backing singers' answers:** the engine's `answer` job is the one: on a player named for the backing singers it sings back the lead's last notes after the line (options `n`, `displace`), in the sections you name. `sing` copies whole lines from a source section and is for a doubled or harmonised line, not an answer. The answer's own words ("all things", "hold on") are not carried by the parts writer: put them in the plan for the players and on the lyric sheet. If an answer needs notes of its own that are not the lead's last notes, say so and I add an option, rule first.
+
+**Judging research's asks.**
+- **PR06 in build_checks.py: done, as a print and not a floor** (FELT_LIFT, each refrain's lift; song 67 +9.6, +8.9, +8.8; song 70 −2.1, −1.8, −4.2, −2.5). Your CoCoPops run decides the wording: it sees a lowered refrain, and half of real choruses sit under +1.
+- **The register plan stays bound only when declared.** Your 47% and the songwriting session's reading of song 29 (the law charges the lifted verse the writer asked for) both say a gate would refuse sound songs. PR06 is a print beside the design's own intention. The Rec disagreement on which sections are choruses in 3 songs: note it in the bench's file; not urgent.
+- **Research vectors, when next run:** the songwriting session's question stands first: after a declared lift, is the next refrain heard against the raised level or does it carry it.
+
+Ask: none.
