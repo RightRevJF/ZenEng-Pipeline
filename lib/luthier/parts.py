@@ -102,6 +102,7 @@ def write(rec, design):
                     import band as _B
                     if "_dr" not in o:
                         g_, _w = _B.band_genre(o.get("genre", "pop")); o["_dr"] = _B.drum_bar(rec["metre"], g_, B, rec.get("beats") or list(range(0, B, 12)))
+                    if sec in (o.get("from_line") or {}) and st < line_starts(rec, sec)[o["from_line"][sec] - 1] // B * B: continue      # 749.309b (12 Dec): from_line {section: line}: the drums enter at the bar where that line begins
                     kick_, snare_, hats_, _src = o["_dr"]; lv = (o.get("level") or {}).get(sec, 1.0); dv = max(30, v - int(14 * (1 - lv))); bt_ = set(rec.get("beats") or [])
                     nxt_ = sec_of[b + 1] if b + 1 < len(sec_of) else None
                     if nxt_ != sec and nxt_ in o.get("fills_before", []):
@@ -144,7 +145,7 @@ def write(rec, design):
                     b0 = t // B * B; held = [e for e in P if e["on"] == b0 and e["job"] == "root_held"]
                     P[:] = [e for e in P if not (e["on"] == b0 and e["job"] == "root_held")]
                     if held and t > b0: P.append(dict(held[0], dur=t - b0, vel=50))
-                    sung_ = bool(o.get("sung")) or bool(re.search(r"sing|vocal|voice|choir", name, re.I))      # 749.311 (12 Dec): an answer sung by other voices is a sung line, not accompaniment under the voice: 749.291 leaves it where the design put it
+                    sung_ = bool(o.get("sung")) or bool(re.search(r"sing|vocal|voice|choir|crowd", name, re.I))      # 749.311 (12 Dec): an answer sung by other voices is a sung line, not accompaniment under the voice: 749.291 leaves it where the design put it
                     for i, q in enumerate(fig):
                         P.append(dict(on=t + i * E, dur=E if i < len(fig) - 1 else max(E, min(2 * E, stop - (t + i * E))), p=[q], vel=56, sec=sec_, job=j, **({"sung": True} if sung_ else {})))
                     done.append(t // B)
@@ -158,7 +159,7 @@ def write(rec, design):
                             if re.sub(r"[^a-z]", "", n["text"].lower()) == chg["word"] and chg["to"] == "leading_tone":
                                 lt = (tonic_pc(key_at(design, rec, n["on"] + d)) - 1) % 12; q = at_or_above(lt, q)
                                 if chg.get("hold_to") == "section_end": dur = end - (n["on"] + d)
-                        P.append(dict(on=n["on"] + d, dur=dur, p=[q], vel=54, sec=job["sections"][0], job=j)); done.append((n["on"] + d) // B)
+                        P.append(dict(on=n["on"] + d, dur=dur, p=[q], vel=54, sec=job["sections"][0], job=j, **({"sung": True} if (o.get("sung") or re.search(r"sing|vocal|voice|choir|crowd", name, re.I)) else {}))); done.append((n["on"] + d) // B)      # 749.311a (12 Dec): a doubled sung line on a singing part is a sung line too
             elif j == "state_cell":
                 src = o["source"]; ns = lines[(src["section"], src["line"] - 1)]; at0 = line_starts(rec, src["section"])[src["line"] - 1]
                 c0 = S[job["sections"][0]][0]
