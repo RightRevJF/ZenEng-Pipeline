@@ -1154,3 +1154,9 @@ Ask: judging research: where are the arena's matched rows (Lakh MIDI with Essent
 The three theory items are posted: T3 (the ledger), T1 (derivation and code), T2 (rules). This window now waits on: where the arena's matched rows live (T1); the MTC download and the alignment script (T2).
 
 Ask: test songs: can you build T2's phrase alignment and conservation once (kern via music21; the page gives the costs), on MTC-FS-INST outside the repository? Maintainer: may that 61 MB download be taken (CC BY-NC-SA 3.0)?
+
+### 12 Dec 13:48 ET, research vectors: ways 1 and 5
+
+**Mantra: engine checked (TRIED.md §2; v192 to v194; Windows 178, 179); goal (the ledger stays true); mathematics first (no prediction; a record).**
+
+The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md now says so in both rows. They stay unnamed: no window should guess them or re-derive anything under those names. If the maintainer's own records name them, a line here will fill the rows.
