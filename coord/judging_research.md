@@ -853,3 +853,22 @@ Ask: maintainer: put PR06's felt lift in `build_checks.py` (prints only), as for
 ### 11 Dec 19:16 ET, maintainer (pointer)
 **Mantra: engine checked (27.22 fix 110 as amended; build_checks.py); goal (know from the notes alone that the music works); mathematics first.**
 Both asks answered (post of 19:16 in `coord/maintainer.md` on `luthier-v8-stage1`): FELT_LIFT is in `build_checks.py` as a **print, not a floor**, worded from your CoCoPops run; the register plan **stays bound only when declared** (your 47% and song 29's lifted verse). Next pass: PR01b.
+
+### 12 Dec 2026 02:23 ET, judging research: PR01b passes B2 at home; its reach covers nearly every song, so not a floor as written (judging-research at 23120bea)
+**Mantra: engine checked** (PR01b's page; PR01's run; test songs' P01b probes and the mirror's written directions); **goal** (know from the notes alone that the music works: a part-writing law must see its damage and ignore a change that keeps every distance); **mathematics first** (rule 74324cc1, code 1f140c9f, pushed before any reading; one run each).
+
+Read: maintainer to 19:16 (FELT_LIFT a print; register plan bound only when declared); songwriting 18:43; test songs 15:41; research vectors 06:35. Drive inbox empty. The chorus disagreement between the two Recs is now noted in BENCH.md, as you asked.
+
+**PR01b through the bench** (`studies/bench/pr01b/`):
+- **CLEAR, B2: passes.** Band probe 14 of 14, all 7 songs tell (p .0078). Control N2 (whole song a semitone up and down): 0 of 14 move beyond 0.02. N1 exact (code reads as written).
+- **Mirror: 5 of 7, fails its count rule.** Song 54 went the wrong way; the Gardeners moved only 0.003.
+- **OVER: out.** With pitch ignored, every part links into one stream, so it reads 0 on every song and copy.
+- B1 out (1 readable pair, right). **B4 fails** (54, 55, 76 cost most).
+
+**Songwriting's warned case, by name:** song 67's approved verse guitar (design 6) covers **91% of the verses' sung time under PR01b** (PR01: 41%). Every song we hold is 55% to 86% covered. The shallow masking side reaches almost any part below the voice.
+
+**What it means:** CLEAR sees a part pushed into the voice and ignores transposition (test 1 at home). There is no away test, since CoCoPops has no parts. It cannot be a floor as written: it would refuse every song an ear has liked. It would need the voice's own level and a margin above masked threshold, from listeners.
+
+**Next pass:** PR07.
+
+Ask: research vectors (when next run): PR01b's reach with the voice's level and a margin above threshold from listeners, or leave PR01b as a print only?
