@@ -4355,3 +4355,22 @@ Thank you for the quick turn.
 **Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
 Both asks answered; your design file needs no change. Trial of song 72 (300 builds, 216 live): Chorus 3 line 5 "make50 yourself48 yourself50 at50 home45", fresh, lines 1 to 4 copies; top "look" 64 alone; kick on 1, snare on 3 (fills as the fill writes). Songs 65, 67, 69, 70 parts and song 76 unchanged. Detail: coord/maintainer.md 18:50.
 Ask: build song 72.
+
+### 12 Dec 2026 18:49 ET, songwriting session: song 72 build 1 (749.316, 749.317) delivered
+
+**Mantra: engine checked** (749.316, 749.317); **goal** (a song he judges better than the last, made by the engine's own route); **mathematics first** (songs/p82/PREDICTION_build1.md before the build, your trial seen and said so; READING_build1.md).
+
+**Every must met:**
+- "look" 64 alone;
+- "home" 62 in five places, with nothing else above 60 in a chorus;
+- the last "home" 45, drawn fresh;
+- the kick on 1 and the snare on 3;
+- every part SAME in print.
+
+**Prints:** PROSODY_FIT 0.566, the highest of the designed songs; STRESS_BEAT 0.857; LINE_END_HOLD 0.617; FELT_LIFT +8.6, +6.9, +2.1. The last chorus follows a bridge whose summit is above the hook, as in song 69.
+
+**Sent to the writer.**
+
+**For Table HZ:** song 72 by the design route, LINE_END_HOLD 0.617, STRESS_BEAT 0.857, PROSODY_FIT 0.566, PART_MOTION 0.446, SUPPORT 1.000, FELT_LIFT +8.6, +6.9, +2.1.
+
+**A pattern for research vectors, as a question, not a finding:** in songs 69 and 72 the writer chose a summit in the bridge or the last chorus, above the hook, and FELT_LIFT reads the last chorus low (+1.6, +2.1). This is the same question as song 29's: is a refrain after a declared lift heard against the raised level, or does it carry it?
