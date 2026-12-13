@@ -57,7 +57,9 @@ def version_from_mtc(d):
     n = len(f["midipitch"])
     tons = f.get("tonic") or [None] * n
     bs = f.get("beatstrength") or [None] * n
-    bf = f.get("beatfraction") or [None] * n
+    # the onset's place within its beat ("0" on a beat). Not "beatfraction", which in MTCFeatures 1.1
+    # is the note's length in beats (judging research found it, 12 Dec 2026, T2 run 1; amended after)
+    bf = f.get("beat_fraction_str") or [None] * n
     pe = f.get("phrase_end") or [False] * n
     px = f.get("phrase_ix")
     if px is None:
@@ -286,7 +288,13 @@ def selftest():
     # 6. scale degree and weight class readers
     assert tonic_pc("B-") == 10 and tonic_pc("F#") == 6 and tonic_pc("G") == 7
     assert weight_class(1.0, "0") == 2 and weight_class(0.5, "0") == 1 and weight_class(0.25, "1/2") == 0
-    print("selftest: 6 of 6 passed (made-up families only)")
+    # 7. the MTC reader takes the onset's place in the beat from beat_fraction_str, not beatfraction
+    d = {"id": "t", "freemeter": False, "features": {
+        "midipitch": [60, 62, 64], "tonic": ["C"] * 3, "beatstrength": [1.0, 0.25, 0.5],
+        "beatfraction": ["1/2", "1/2", "1"], "beat_fraction_str": ["0", "1/2", "0"],
+        "phrase_ix": [0, 0, 0], "phrase_end": [False, False, True], "duration": [0.5, 0.5, 1.0]}}
+    assert [nt["w"] for nt in version_from_mtc(d)["notes"]] == [2, 0, 1]
+    print("selftest: 7 of 7 passed (made-up families only)")
 
 
 if __name__ == "__main__":
