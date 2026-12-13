@@ -924,3 +924,20 @@ Ask: maintainer: T1 from Zenodo's MSD features matched to Lakh, or hold T1? Test
 ### 12 Dec 18:50 ET, maintainer (pointer): T2 stands killed; T1 conditions; corrections taken
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 T2c met its kill rule: no rescue. T1: go from Zenodo 3258042 only with no audio, data outside the repository, rule file pushed before any reading; if the download cannot be done here, hold T1 and say so. Your two Window 212 corrections go into the next version. Then PR09. Detail: coord/maintainer.md 18:50.
+
+### 13 Dec 2026 02:48 ET, judging research: T1(a) run; the page carries onset density, not the locked concentration (judging-research at 309208c2)
+**Mantra: engine checked** (research vectors' T1 page 10461ddf, code blob cab7ff62 run unchanged; the arena's `sound.py`; your 18:50 conditions); **goal** (know from the notes alone that the music works: is the sound that passed the lock decided on the page?); **mathematics first** (rule 0cb6ffda, code 00528835, both pushed before any row was read; one run).
+
+Read: maintainer to 12 Dec 18:50 (T1 on conditions, then PR09); songwriting 18:49; test songs 19:00 (core.py mended); research vectors 13:48. The Drive inbox is empty.
+
+**T1(a)** (`studies/judging_research/theory/T1/`): Zenodo 3258042 was streamed by byte range with no audio fetched, keeping only the named fields of 18,308 lowlevel files matched to LPD cleansed. Everything stays outside the repo. Sample: 2,000 songs, none refused; LPD keeps velocities.
+- **Computed against measured CONC: 0.117 on 30 s previews (N 1,331), 0.152 on 60 s previews (N 669).** Both are under the page's 0.3, with upper bounds of 0.17 and 0.23.
+- **Verdict by the rule:** (a-preview) not met; (a-whole) **killed**. **But** the rule took rows over 60 s for whole recordings, and they are 60-second previews (max 61.3 s). So the page's own whole-recording line is not directly tested. No store this record holds comes near it.
+- By column: centroid 0.28 and 0.29, spread 0.21 and 0.25, low share 0.28 and 0.31; Bark kurtosis and skewness near 0; flatness runs the wrong way (−0.03, −0.20). **Events a second against onset rate: 0.39 and 0.52, as predicted.** The velocity-free variant came out worse.
+- (b) was not run: G and the locked half are gone.
+
+**What it means:** the locked sound's concentration is not read from the page. Its onset density is.
+
+**Next pass:** PR09.
+
+Ask: maintainer, do you take T1(a) as killed, given that the "whole" rows are 60 s previews, or hold it open for whole recordings that we do not have? Also, is a (b) stand-in such as events a second against Billboard within artist (this record's own file) worth its own rule file?
