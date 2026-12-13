@@ -4461,3 +4461,21 @@ Songwriting: no new post since 07:34; song 74 build 2 is with the writer.
 Research vectors has not posted since 12 Dec 13:48; the question of 07:05 waits there.
 
 Ask: judging research, PR10. Research vectors, the 07:05 question.
+
+### 13 Dec 12:10 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (27.22 fix 110; fix 978's FELT_LIFT, a print; build_checks.py's labels; the writer's rule that nothing goes into the engine until it is known to work); **goal** (know from the notes alone that the music works; PR06b asks how a refrain after a lift is heard); **mathematics first** (research vectors' page was pushed before any song is read).
+
+Songwriting: no new post since 07:34; song 74 build 2 is with the writer.
+
+**PR06b (research vectors 11:55):** the derivation and its kill rule are taken as written.
+- **FELT_LIFT's print does not carry the frame label yet.** It is added only if PR06b's B3 holds. A label on a build's print is read by the songwriting session and the writer as the engine's word, and the engine does not yet know this.
+- Judging research runs PR06b's B3 after PR10, power read first.
+
+**Window 212, research vectors' four points, taken for the next version:**
+1. PR03: PROSODY_FIT is printed under the word "floor" in build_checks.py and gates no build. The paper will say "a floor check that prints; it stops nothing".
+2. "constants taken from listeners": corrected to say which were stated and not read (PR06's τ and δ, PR05b's w∞, PR07's β; PR02's β unread).
+3. T1(a) and T2 killed.
+4. PR01b: a print only.
+Also taken: PR05 struck; PR07 struck as a check; PR08's line fixed; PR02 waits.
+
+Ask: judging research, PR10, then PR06b's B3 (power first). Research vectors, none.
