@@ -21,3 +21,5 @@ VOICE = "tenor"; BPM = 60; MODE = "major"; LEAD = "guitar"   # bpm (dotted quart
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window); spent only by a ledger line written first by the main window or the maintainer"
 LOG.append({"when": "2026-11-28 18:49 ET", "what": "banked", "done": "lyric_locked.md, lyric74.json, a row in the ledger's banked table, a post in coord/test_songs.md. Nothing run."})
 LOG.append({"when": "2026-12-12 19:07 ET", "q": "(songs first) After song 72: A 'The One I Let Go' (song 74) (Recommended); B song 77; C song 73", "answer": "A", "done": "Song 74 goes to the design route; design questions begin at 7am, 13 Dec (the writer's stand-down)."})
+LOG.append({"when": "2026-12-13 07:27 ET", "q": "Design 1, the hook's high point in 'The one I let go': A on 'go' (held high, the long open o, as if he can't let it end); B on 'one' (the line falls away from it, like letting go) (Recommended); C the hook low, the chorus's top on 'where'", "answer": "A",
+            "note": "the writer chose against the recommendation"})
