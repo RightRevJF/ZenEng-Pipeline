@@ -1,0 +1,395 @@
+{
+ "reading": "pr10",
+ "dry": false,
+ "pin": "803a4bb6",
+ "K": 1,
+ "alpha": 0.05,
+ "channels": [
+  "OVER_RATE",
+  "MEAN_RATE",
+  "MAX_RATE"
+ ],
+ "of_record": "OVER_RATE",
+ "B1": {
+  "OVER_RATE": {
+   "pairs": {
+    "1": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "2": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "3": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "8": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "16": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false,
+     "tie": true,
+     "readable": true
+    },
+    "17": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18b": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "19": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "20": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "21": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    }
+   },
+   "all": "0 of 11",
+   "writer6": "0 of 6",
+   "session3": "0 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 1,
+   "readable": 1,
+   "right_of_readable": "0 of 1"
+  },
+  "MEAN_RATE": {
+   "pairs": {
+    "1": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "2": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "3": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "8": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "16": {
+     "set_aside": 13.147968310811526,
+     "kept": 14.41750947684558,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "17": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18b": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "19": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "20": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "21": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    }
+   },
+   "all": "0 of 11",
+   "writer6": "0 of 6",
+   "session3": "0 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 0,
+   "readable": 1,
+   "right_of_readable": "0 of 1"
+  },
+  "MAX_RATE": {
+   "pairs": {
+    "1": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "2": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "3": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "8": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "16": {
+     "set_aside": 21.447752066775955,
+     "kept": 37.68590544343092,
+     "right": false,
+     "tie": false,
+     "readable": true
+    },
+    "17": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "18b": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "19": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "20": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    },
+    "21": {
+     "set_aside": null,
+     "kept": null,
+     "right": false,
+     "tie": false,
+     "readable": false
+    }
+   },
+   "all": "0 of 11",
+   "writer6": "0 of 6",
+   "session3": "0 of 3",
+   "verdict_all": "out",
+   "verdict_writer6": "out",
+   "ties": 0,
+   "readable": 1,
+   "right_of_readable": "0 of 1"
+  },
+  "any channel (reported)": {
+   "all": "0 of 11",
+   "writer6": "0 of 6",
+   "right": []
+  }
+ },
+ "extra": {},
+ "B2": {
+  "OVER_RATE": {
+   "N_songs": 7,
+   "tells": 2,
+   "k_crit": 7,
+   "power": 0.21,
+   "p_songs": 0.9375,
+   "pairs": 7,
+   "right": 2,
+   "wrong": 0,
+   "ties": 5,
+   "share": 0.286,
+   "breaks_verdict": "out",
+   "control": {
+    "n": 7,
+    "moved": 0,
+    "tol": 1e-09,
+    "moves": {
+     "song52": 0.0,
+     "song54": 0.0,
+     "song55": 0.0,
+     "song70": 0.0,
+     "song76": 0.0,
+     "gardener_V3": 0.0,
+     "gardener_original": 0.0
+    }
+   },
+   "verdict": "out",
+   "by_kind": {
+    "P10_double s1": {
+     "right": 2,
+     "n": 7,
+     "ties": 5
+    }
+   },
+   "by_song": {
+    "song52": "0 of 1",
+    "song54": "1 of 1",
+    "song55": "1 of 1",
+    "song70": "0 of 1",
+    "song76": "0 of 1",
+    "gardener_V3": "0 of 1",
+    "gardener_original": "0 of 1"
+   },
+   "deltas": {
+    "song52 P10_double s1": 0.0,
+    "song54 P10_double s1": 0.0172,
+    "song55 P10_double s1": 0.0179,
+    "song70 P10_double s1": 0.0,
+    "song76 P10_double s1": 0.0,
+    "gardener_V3 P10_double s1": 0.0,
+    "gardener_original P10_double s1": 0.0
+   }
+  }
+ },
+ "B4": {
+  "OVER_RATE": {
+   "costs": {
+    "song52": 0.0,
+    "song54": 0.0,
+    "song55": 0.0357,
+    "song70": 0.0,
+    "song76": 0.0,
+    "gardener_V3": 0.0,
+    "gardener_original": 0.0
+   },
+   "verdict": "fails",
+   "relations": "0 of 12",
+   "held": []
+  },
+  "MEAN_RATE": {
+   "costs": {
+    "song52": 14.4028,
+    "song54": 19.9127,
+    "song55": 18.988,
+    "song70": 16.5218,
+    "song76": 12.5495,
+    "gardener_V3": 10.2259,
+    "gardener_original": 9.4077
+   },
+   "verdict": "fails",
+   "relations": "2 of 12",
+   "held": [
+    "song52<song70",
+    "gardener_original<gardener_V3"
+   ]
+  },
+  "MAX_RATE": {
+   "costs": {
+    "song52": 22.931,
+    "song54": 35.7597,
+    "song55": 42.9909,
+    "song70": 37.9336,
+    "song76": 17.3815,
+    "gardener_V3": 14.9763,
+    "gardener_original": 14.5783
+   },
+   "verdict": "fails",
+   "relations": "3 of 12",
+   "held": [
+    "song52<song70",
+    "song54<song70",
+    "gardener_original<gardener_V3"
+   ]
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}
