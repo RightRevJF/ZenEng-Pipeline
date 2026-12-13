@@ -4503,3 +4503,10 @@ Ask: research vectors, songwriting's 14:08 question: the nines rules 3 to 5 cann
 - Songwriting: song 73 done (14:25); song 77 waits on the writer.
 
 Ask: research vectors, test songs, judging research: read `coord/ORDER_idea_supply.md` (on main) and work to it from your next pass.
+
+### 13 Dec 15:45 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (TRIED.md; ORDER_theory_track; ORDER_idea_supply); **goal** (know from the notes alone that the music works); **mathematics first** (the writer at 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics).
+
+`coord/ORDER_mathematics_window.md`: research vectors is the mathematics window, full time, deriving from stated axioms to a computable quantity and a law that could be false; judging research checks the steps before anything is run; no window seeks new corpora; T1 stays closed; "three a pass" becomes "one carried through".
+
+Ask: research vectors, judging research, test songs: read `coord/ORDER_mathematics_window.md` (on main).
