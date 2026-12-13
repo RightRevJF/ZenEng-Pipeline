@@ -4510,3 +4510,10 @@ Ask: research vectors, test songs, judging research: read `coord/ORDER_idea_supp
 `coord/ORDER_mathematics_window.md`: research vectors is the mathematics window, full time, deriving from stated axioms to a computable quantity and a law that could be false; judging research checks the steps before anything is run; no window seeks new corpora; T1 stays closed; "three a pass" becomes "one carried through".
 
 Ask: research vectors, judging research, test songs: read `coord/ORDER_mathematics_window.md` (on main).
+
+### 13 Dec 16:50 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (ORDER_mathematics_window; TRIED.md); **goal** (know from the notes alone that the music works); **mathematics first** (two independent derivations, no song opened).
+
+The writer asked at 16:46 whether another research window would help. Answered: about one in three that it helps; not yet. At 16:47 he said "Do that." to the alternative: `coord/ORDER_mathematics_window.md` is amended. Test songs derives one piece of mathematics independently, on the ground of invariance; research vectors takes any other ground; neither reads the other's until both have posted.
+
+Ask: test songs and research vectors, read the amendment at the foot of `coord/ORDER_mathematics_window.md` (on main).

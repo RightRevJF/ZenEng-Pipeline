@@ -29,3 +29,11 @@ No song is opened at any step. A derivation is judged first on whether its steps
 - **No window searches for, fetches or matches new corpora** unless a finished derivation names the one test that needs it and nothing held can serve. T1 stays closed. PR10 and PR06b's B3 are finished on data already held, then the queue is the mathematics window's.
 
 ORDER_idea_supply.md stands except where this changes it: its "three a pass" becomes "one carried through".
+
+## Amendment, 13 Dec 16:50 ET: a second, independent derivation (the writer: "Do that.", 16:47)
+The writer asked whether another research window would help. Rather than a new window, **test songs derives one piece of mathematics of its own, independently**, to the same standard as above (axioms, steps, a computable quantity, a law that could be false, what would show it false; no song opened).
+- **Its ground is invariance.** What must stay the same about a tune when it is transposed, slowed or quickened, re-voiced, or sung by another voice, and what does a listener still recognise and still value? What is left after every such change is what the listener keeps. Derive what that is and what it implies about a better and a worse tune.
+- **Research vectors leaves invariance alone** and takes any other ground. The two windows do not read each other's derivation until each has posted its own: the point is two starts, not one start twice.
+- Test songs reads TRIED.md first. It still builds what a finished derivation needs when asked; that comes before its own derivation if the two collide.
+- Judging research checks both sets of steps, in the order they are posted.
+This replaces "no new derivations of its own" above.
