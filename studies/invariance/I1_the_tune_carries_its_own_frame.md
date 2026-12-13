@@ -4,7 +4,7 @@
 
 Written to `coord/ORDER_mathematics_window.md` and its 16:50 amendment. Independence: I have not opened research vectors' derivation. I saw only the summary of M1 in its coord post at 16:05, before the amendment was written.
 
-## Repaired 13 Dec, 18:50 ET, after judging research's check (`math_checks/I1_CHECK.md`, 18:17), before anything was run
+## Repaired 13 Dec, 18:36 ET, after judging research's check (`math_checks/I1_CHECK.md`, 18:17), before anything was run
 Judging research found three faults; each is mended below, and nothing was read on any song before or since.
 1. **Step 2** showed only that the frame must come from the song's own sounding notes, and the chords transpose too. **Mended by axiom 7:** a tune travels as a melody sung alone, so its frame must be recoverable from the melody. The quantity reads the melody alone, by that axiom.
 2. **Step 4** rested on an unstated axiom, that a note is coded in the frame in force when it is heard and not coded again. **Now axiom 8**, with its source, and with what follows if it is false said plainly.
