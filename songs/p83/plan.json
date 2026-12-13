@@ -1,0 +1,144 @@
+{
+ "title": "The Snow Remembers",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    19,
+    34
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    35,
+    50
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "bars": [
+    51,
+    66
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ],
+    [
+     "fiddle",
+     "answering her lines, an octave up, once she has finished each one"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "bars": [
+    67,
+    84
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk"
+    ],
+    [
+     "cello",
+     "swelling slowly under the rise to 'names'"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    85,
+    86
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, a slow walk, alone to the end"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

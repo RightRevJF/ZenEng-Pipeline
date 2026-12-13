@@ -1,0 +1,32 @@
+{
+ "style": "a slow folk ballad, 6/8",
+ "feel": "a slow, steady 6/8 at about 50 dotted quarters (quarter = 75), like a walking vigil: the guitar picks the six eighths; each line is given room before the next; the voice plain and clear",
+ "about": "A ballad for Renee Good and Alex Pretti, killed in Minneapolis in January 2026, told through the city in winter: the poet's half-finished poem, the nurse's phone held up like a candle, the official story against what the neighbors' phones saw. Each verse ends on the snow as witness. The last verse carries their names downstream with the thaw, past every courthouse door.",
+ "target": "Grief held steady, like names read at a vigil, with anger under it that never shouts. The song rises once, on 'names' in the last verse, and goes home low and quiet.",
+ "references": [
+  {
+   "who": "Gordon Lightfoot",
+   "title": "The Wreck of the Edmund Fitzgerald",
+   "detail": "Summertime Dream, 1976",
+   "take": "the model: a long true ballad, verse after verse with no chorus, carried by a steady acoustic guitar"
+  },
+  {
+   "who": "Bob Dylan",
+   "title": "The Lonesome Death of Hattie Carroll",
+   "detail": "The Times They Are a-Changin', 1964",
+   "take": "a factual account of a killing and the justice that did not follow, sung plainly and let the facts carry it"
+  },
+  {
+   "who": "Billie Holiday",
+   "title": "Strange Fruit",
+   "detail": "1939 (written by Abel Meeropol)",
+   "take": "a woman's voice bearing witness, slow and controlled, the restraint doing the work"
+  }
+ ],
+ "checked": [
+  "Gordon Lightfoot, \"The Wreck of the Edmund Fitzgerald\", from Summertime Dream (Reprise, 1976), released as a single in August 1976; a ballad of many verses with no hook, on 12-string acoustic guitar; No. 2 on the Billboard Hot 100 (checked by search, 13 Dec 2026).",
+  "Bob Dylan, \"The Lonesome Death of Hattie Carroll\", recorded 23 October 1963, on The Times They Are a-Changin' (Columbia, 1964); a topical song giving a generally factual account of the killing of Hattie Carroll (checked by search).",
+  "Billie Holiday, \"Strange Fruit\", written by Abel Meeropol (as Lewis Allan), recorded 20 April 1939 for Commodore; a protest song against lynching that became her best-selling record (checked by search)."
+ ],
+ "voice": "Alto"
+}

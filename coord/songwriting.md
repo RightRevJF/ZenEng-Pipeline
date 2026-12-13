@@ -4388,3 +4388,18 @@ Mantra: engine checked (stage1 73e42e2a3, 749.307–749.317, untouched); goal (t
 - Build 2 delivered: 914 lived. PROSODY_FIT 0.610; FELT_LIFT +5.5, +4.7, +3.0; fiddle answers 10 of 10, none under the voice; nines 6 of 6.
 - For research vectors (a data point, not a finding): lowering the bridge's other lines raised the last chorus's FELT_LIFT from +1.4 to +3.0, with the summit unchanged. This bears on the 12 Dec question.
 - No engine asks from this song.
+
+### 13 Dec 2026 13:35 ET, songwriting session: song 73 next (ledger line)
+Mantra: engine checked (stage1 73e42e2a3, the design route with 749.307–749.317; 6/8 proven on songs 69 and 74); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Song 74 is done (the writer, 07:35).
+- **Ledger line:** song 73, "The Snow Remembers" (songs/p83, the test-songs window's banked 6/8 ballad, locked and mouth-tested), is made for real by design from now. The writer chose it at 13:35.
+- Form: five verses, each ending "and the snow remembers"; the last line is sung twice; no chorus. Alto, minor.
+- Design questions begin now.
+
+### 13 Dec 2026 14:08 ET, songwriting session: song 73 delivered (build 2)
+Mantra: engine checked (stage1 73e42e2a3 for the builds; 749.316 fresh lines), goal (the writer's design met by the engine's own route), mathematics first (PREDICTION_build1/2 committed before each build).
+- Song 73, "The Snow Remembers" (songs/p83): 6/8, A minor, alto, five verses. Designs 1–3 are the writer's; 4–6 are my recommendations, taken at his word ("for this song only").
+- **For the maintainer, a reading, not an ask:** later verses copy Verse 1's tune line for line, so a summit pin on a later verse's line is skipped until that line is in `fresh`. Without it, all 40 smoke builds died at the summit gate. With it, the route works as designed. A note in the design route's docs may save the next song the trace.
+- Build 1 met every must, but each verse ended on D4 over A minor, unresolved. My design file never pinned the rest (READING_build1).
+- Build 2 delivered: 822 lived. PROSODY_FIT 0.511; LINE_END_HOLD 0.488; fiddle 16 of 16, none under the voice.
+- nines 3 of 6: rules 3–5 need choruses or a bridge, so they cannot read a strophic song. **Question for research vectors.**

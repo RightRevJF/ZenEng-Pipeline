@@ -1,0 +1,572 @@
+{
+ "design_version": 1,
+ "status": "designs 1-3 the writer's answers; 4-6 the recommendations by his word, 13 Dec 2026 (intake.py LOG)",
+ "song": "The Snow Remembers",
+ "number": 73,
+ "lyric": "songs/p83/lyric73.json",
+ "what_it_means": "A ballad for Renee Good and Alex Pretti, killed in Minneapolis in January 2026, told through the city in winter. Five verses, each ending on the snow as witness; the last carries their names downstream with the thaw.",
+ "aim": {
+  "song": "grieving, steady, a vigil",
+  "by_section": {
+   "Verse 5": "the one rise, then home"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a woman's voice, clear and grieving",
+  "type": "alto",
+  "range": {
+   "low": {
+    "midi": 55,
+    "name": "G3"
+   },
+   "top": {
+    "midi": 72,
+    "name": "C5"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "A minor",
+   "chords_by_bar": [
+    "Am",
+    "Am"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Em"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "Em",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 64,
+     "name": "E4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Em"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "Em",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 64,
+     "name": "E4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Em"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "Em",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 64,
+     "name": "E4"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Em"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "Em",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 64,
+     "name": "E4"
+    }
+   }
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "scale": "A minor",
+   "lines": 9,
+   "chords_by_line": [
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "Am",
+     "C"
+    ],
+    [
+     "G",
+     "Em"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "G",
+     "Am"
+    ],
+    [
+     "F",
+     "C"
+    ],
+    [
+     "Em",
+     "Am"
+    ],
+    [
+     "Dm",
+     "Am"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 64,
+     "name": "E4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "A minor",
+   "chords_by_bar": [
+    "Am",
+    "Am"
+   ]
+  }
+ ],
+ "key": {
+  "start": "A minor",
+  "turns": [],
+  "note": "design 5: A minor"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 75
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 4",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 5",
+   "mark": "mf"
+  },
+  {
+   "section": "Outro",
+   "mark": "pp"
+  }
+ ],
+ "summit": {
+  "section": "Verse 5",
+  "line": 5,
+  "word": "names",
+  "pitch": {
+   "midi": 69,
+   "name": "A4"
+  },
+  "once": true,
+  "why": "design 4: the one peak on 'names' in 'the thaw will carry their names downstream', A4, one step above 'snow'"
+ },
+ "aimed": [
+  {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "snow",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "",
+   "where": "the line's top",
+   "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
+  },
+  {
+   "section": "Verse 2",
+   "line": 8,
+   "word": "snow",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "",
+   "where": "the line's top",
+   "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
+  },
+  {
+   "section": "Verse 3",
+   "line": 8,
+   "word": "snow",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "",
+   "where": "the line's top",
+   "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
+  },
+  {
+   "section": "Verse 4",
+   "line": 8,
+   "word": "snow",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "",
+   "where": "the line's top",
+   "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
+  },
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "word": "snow",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "",
+   "where": "the line's top",
+   "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
+  },
+  {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "remembers",
+   "lands": {
+    "midi": 60,
+    "name": "C4"
+   },
+   "over": "Am",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "design 1: 'remembers' falls away from 'snow' to rest, C4 over A minor, a fifth down (build 2; build 1 ended each verse on D4, unresolved). Verses 2-5 copy Verse 1's tune"
+  },
+  {
+   "section": "Verse 5",
+   "line": 9,
+   "word": "remembers",
+   "lands": {
+    "midi": 57,
+    "name": "A3"
+   },
+   "over": "Am",
+   "where": "the song's last word (its stress, the rest held)",
+   "why": "design 4: the last line low and quiet, home on A3"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Verse 5",
+   "line": 5,
+   "why": "design 4: the peak's line; later verses copy Verse 1's tune line for line, so this line is drawn fresh for its pin to apply (749.316)"
+  },
+  {
+   "section": "Verse 5",
+   "line": 9,
+   "why": "design 4: the closing line is new words; drawn fresh so its pin applies"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 4",
+      "Verse 5",
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "design 3 and 6: fingerpicked eighths, a slow walk in six, from the first bar to the last; alone in Verse 1 and at the end"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Verse 3",
+      "Verse 4"
+     ],
+     "options": {
+      "register": [
+       36,
+       48
+      ]
+     },
+     "note": "design 6: long low notes from Verse 2"
+    },
+    {
+     "job": "swell",
+     "sections": [
+      "Verse 5"
+     ],
+     "options": {
+      "low": 45,
+      "n": 1,
+      "step": 4
+     },
+     "note": "design 6: the cello swells through Verse 5 under the peak"
+    }
+   ]
+  },
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 3",
+      "Verse 4",
+      "Verse 5"
+     ],
+     "options": {
+      "beats": [
+       0,
+       3
+      ],
+      "low": 55,
+      "n": 3
+     },
+     "note": "design 6: soft piano on the big beats from Verse 3"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Verse 4"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6: the fiddle answers her lines in Verse 4, after her note has ended (749.314)"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the fingerpicked guitar the bed; cello and piano the floor and colour; the fiddle the answer",
+   "2": "guitar from bar 1; cello at V2; piano at V3; fiddle at V4",
+   "3": "each verse fuller than the one before, to Verse 4",
+   "4": "the fiddle in Verse 4 alone",
+   "5": "Verse 5 drops the fiddle, the cello turning to a swell",
+   "6": "the guitar alone at the end"
+  },
+  "departures": "no chorus: the build is carried by texture and dynamics verse to verse, as the lyric's note asks"
+ }
+}
