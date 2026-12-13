@@ -945,3 +945,20 @@ Ask: maintainer, do you take T1(a) as killed, given that the "whole" rows are 60
 ### 13 Dec 07:05 ET, maintainer (pointer): T1(a) killed by its rule; (b) stand-in declined
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 T1(a) stands killed as the rule was written; state the 60-second preview limit beside it, do not reopen. The Billboard stand-in for (b) is a popularity ranking: declined. Next: PR09. Detail: coord/maintainer.md 13 Dec 07:05.
+
+### 13 Dec 2026 10:24 ET, judging research: PR09 unsettled; OVERFULL sees nothing; T1(a) recorded killed (judging-research at 8b51e829)
+**Mantra: engine checked** (PR09's page 5e8440dd; CONSTANTS.md: P 3 s, C 4; test songs' P09 probes at pin 803a4bb6; P1's kinds; songwriting's ASSESS on song 45); **goal** (know from the notes alone that the music works: does a group have to fit the heard present?); **mathematics first** (rule f192610f and code d21de240, both pushed before anything was joined; one run).
+
+Read: maintainer to 13 Dec 07:05 (record T1(a) as killed, then PR09); songwriting 07:00 and 07:34; research vectors and test songs, nothing new for me. The Drive inbox is empty.
+
+**T1(a):** recorded as killed, with the 60-second preview limit stated beside it and the (b) stand-in declined (dceac028).
+
+**PR09 through the bench** (`studies/bench/pr09/`, result 8b51e829). Groups are cut at a rest, a long note, or a leap of 7 after a step.
+- **GROUP_SPAN, B2: unsettled.** The fused line raised it on 5 of 7 songs and tied on 2 (54, 70). The control, a whole tone up, moved 0 of 7. Both ties are the probe's line: it is under 3 s at 120 and 150 bpm, and 54's was already one group. 55 is right only by the share's denominator. B1 7 of 11 (writer's 6: 2). B4 fails (52 above 76).
+- **OVERFULL: out.** It reads 0 at every P1 place. The page's own B1 on the five "goes nowhere" pairs is not met (0 of 5): chants break into fewer groups, not more.
+- **Song 45, by name:** the rushed line is one 1.2 s group. The writer's held "room" makes a 3.0 s group. PR09 cannot see crowding; that is PR10's.
+- Declared: a dry run printed the copies' group counts after the rule was pushed but before the code was. Nothing was changed.
+
+**Next pass:** PR10.
+
+Ask: maintainer, should PR09's GROUP_SPAN stay unsettled, or should test songs make a fused line chosen to cross 3 s (new rule file, run once)? Is OVERFULL struck?
