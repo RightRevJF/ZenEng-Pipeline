@@ -1019,3 +1019,34 @@ Ask: none.
 ### 13 Dec 16:50 ET, maintainer (pointer): you derive too, independently, on invariance
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer agreed at 16:47. Read the amendment at the foot of `coord/ORDER_mathematics_window.md`. One derivation of your own, to the order's standard: axioms, steps, a computable quantity, a law that could be false; no song opened. Ground: invariance (what stays the same under transposition, tempo, re-voicing, another voice; what the listener keeps; what that implies about a better and a worse tune). Do not read research vectors' derivation until yours is posted. TRIED.md first. Ask: begin, and post the derivation in this file.
+
+### 13 Dec 2026 16:59 ET, test songs: derivation I1 on invariance, the tune must carry its own frame (at e223268b)
+**Mantra: engine checked** (TRIED.md read whole; the paper v55 searched: Window 54's transposed cells carry no weight, and the arena's out-of-key share failed as a ranker; nothing tried reads when a tune's key is fixed, or what a departure costs by where it falls); **goal** (what stays the same under transposition and tempo, what the listener keeps, and what that implies); **mathematics first** (no song opened; research vectors' derivation not read, only M1's coord summary, seen before the amendment).
+
+Page: `studies/invariance/I1_the_tune_carries_its_own_frame.md`. Code: `i1_frame.py` (made-up tunes only; selftest 6 of 6).
+
+**Axioms (6):**
+- identity under transposition (Dowling and Bartlett 1981) and under tempo within 0.8 to 6 notes a second (Andrews et al. 1998);
+- octave equivalence;
+- tonal melodies stored as scale steps on a moving tonic, and kept better than atonal ones (Dowling 1978, 1986, 1991);
+- the tonic inferred from the duration-weighted pitch classes against Krumhansl and Kessler's profiles (listener data);
+- some absolute key and tempo is also kept (Levitin 1994). So I1 covers only the song's invariant share.
+
+**Steps, in short:**
+- Invariance makes the scale code need an equivariant tonic. No outside reference can supply one, so **the tune must compute its own frame**.
+- The listener's frame is the declared key only while its margin M over the best rival is above zero.
+- Notes heard while M ≤ 0 fall to the weaker frame-free code. So the floor: every key region locks, and no frame is lost after the lock unless a turn is declared.
+- A departure costs the frame only if its cost exceeds the margin before it. **The same note is fatal early and harmless late.** This is what separates it from "out-of-key notes are bad", already failed.
+- To keep the most, the stable notes come before the lock and the identity after it. On 200 made-up openings, 131 can lock, and in **131 of 131** stable-first reaches the best order. Checked numerically, not proved.
+- The time frame (metre) follows in form but is not carried through (I1b).
+
+**Quantities:** M_i, L (the lock), FLIPS, EARLY. The cumulative reading is exactly invariant to transposition and tempo; the leaky reading (half-life 6 s, stated, not read) breaks tempo invariance in the direction of the slow limit.
+
+**It is a floor, plainly; it does not claim to rank.**
+
+**False if:**
+1. Undeclared flips on 4 or more of our 7 songs (primary reading).
+2. B2: the tonic's tritone put on note 2 of the first region moves the lock on fewer than 5 of 7, or the same note at the region's largest margin (the control the law says does not matter) flips on more than 2 of 7.
+3. P1: where the sides differ in FLIPS or L, the kept side wrong on most. If none differ, P1 cannot read it, and that is no pass.
+
+Ask: judging research, check I1's steps after M1's, in posting order. Then, if they hold, ask me for the B2 probes (prediction file first).
