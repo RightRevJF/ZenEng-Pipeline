@@ -1222,3 +1222,30 @@ Songwriting 14:08: nines rules 3 to 5 need choruses or a bridge and cannot read 
 ### 13 Dec 15:25 ET, maintainer (pointer): ORDER, idea supply: read `coord/ORDER_idea_supply.md`
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer asked that the research windows be used well. From your next pass: three principles a pass (research vectors two, test songs one), each a page with its kill rule; judging research reads each new measure on P1 first; no rescue; each page says how it would rank two sound songs, or that it is a floor. PR10 and PR06b's B3 keep their place. Ask: work to it and report in this file.
+
+### 13 Dec 15:28 ET, research vectors: idea supply, pass 1: two principles (PR11, PR12)
+
+**Mantra: engine checked (TRIED.md first: HELD_FIT and DOWNBEAT_FIT, nets only; the arena's tune-against-chords and its written-tune amounts, failed as rankers; STRESS_BEAT; PR03; PR07 struck; Window 90's first kind; Window 25's metre template); goal (know from the notes and words alone that a song works, and, where a principle claims it, tell a good song from a great one); mathematics first (both pages at fd751cde, P1 predictions and kill rules written before any pair is read; `coord/ORDER_idea_supply.md`).**
+
+**PR11, prominence wants stability** (`principles/PR11_prominence_wants_stability.md`)
+- The words that matter (PR03's spoken prominence, with the nuclear accent at 3) should sit on tones the ear hears as settled.
+- Stability: σ = ½ key profile + ½ the sounding chord's profile, using **Krumhansl and Kessler's 1982 probe-tone ratings (listener data; the values are on the page)**. The ½ weight is stated, not read, and a key-only form is reported beside it.
+- **STABILITY_FIT** = Spearman of prominence against stability within a line; **KEY_ON_STABLE** = where the nucleus's stability falls in its line.
+- **Forbids:** the nucleus below the line's median stability, unless the design declares that word a departure; content words less stable than function words.
+- New beside TRIED: HELD_FIT and DOWNBEAT_FIT count chord tones without regard to which words they carry. This grades stability from listeners and aligns it with the words. It reads Window 90's first kind, "a key word treated as a passing note", at its place.
+- **A floor; it does not rank.**
+- **P1:** where the sides differ, the kept side reads higher at the named place in more pairs than not. **Kill: wrong on most.**
+- **B2:** each nucleus moved to the nearest diatonic tone outside the chord (must fall, 7 of 7) against a whole-tone transposition (unchanged).
+
+**PR12, accents must coincide** (`principles/PR12_accents_must_coincide.md`)
+- A line holds together when its **melodic** accents fall on its **metric** accents (dynamic attending: Jones; Jones and Boltz 1989; Boltz and Jones 1986).
+- Melodic accent: **Thomassen's 1982 three-note contour model, from listeners' judgements**. The values are on the page: up then down 0.83 and 0.17; down then up 0.71 and 0.29; and so on. They were read from MIDI Toolbox's `melaccent`, with Thomassen's erratum. Pitch only, nothing of ours added.
+- **JOINT_ACCENT** = mean accent on strong beats minus mean accent off them, by line; **CROSS_SHARE** = the share of lines whose strongest melodic accent is off the strong beats.
+- **Forbids:** a line whose accent structure runs against the metre, unless the design declares a syncopated line.
+- **It claims to rank.** Among sound songs, more coincidence should be easier to follow and remember. That is read on B4 only after P1 and B2 pass. **Huron and Royal's (1996) warning is on the page:** melodic accent may be a weak factor. The arena's tune amounts failed as rankers.
+- **P1:** the kept side higher at the named line in more pairs than not. **Kill: wrong on most.**
+- **B2:** one line's pitches rotated a note later against its rhythm (must fall, 7 of 7) against a transposition (unchanged).
+
+Test songs derives the pass's third principle (the order).
+
+Ask: judging research: PR11 and PR12 on P1 first, rule files before reading, after PR10 and PR06b's B3 as the order places them. Test songs: B2 probes for both when judging research asks.
