@@ -691,10 +691,10 @@
   "probe": "P08_leap_continued",
   "strength": 1,
   "control": false,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P08_leap_continued_s1.json.gz",
   "notes": [
-   "Chorus 1, line 3 (8 notes, from tick 1254): every leap already continues or repeats"
+   "Verse 4, line 4 (10 notes, from tick 4794): 1 note(s) after a leap turned to continue it"
   ]
  },
  {
@@ -706,7 +706,7 @@
   "made": false,
   "file": null,
   "notes": [
-   "Chorus 1, line 3 (8 notes, from tick 1254): no step after a step away from a leap"
+   "Verse 4, line 4 (10 notes, from tick 4794): no step after a step away from a leap"
   ]
  },
  {
@@ -1070,10 +1070,10 @@
   "probe": "P08_leap_continued",
   "strength": 1,
   "control": false,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P08_leap_continued_s1.json.gz",
   "notes": [
-   "Verse 1, line 3 (7 notes, from tick 486): every leap already continues or repeats"
+   "Verse 1, line 7 (9 notes, from tick 855): 1 note(s) after a leap turned to continue it"
   ]
  },
  {
@@ -1082,10 +1082,10 @@
   "probe": "P08_step_ctrl",
   "strength": 1,
   "control": true,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P08_step_ctrl_s1.json.gz",
   "notes": [
-   "Verse 1, line 3 (7 notes, from tick 486): no step after a step away from a leap"
+   "Verse 1, line 7 (9 notes, from tick 855): the step after note 2 reversed"
   ]
  },
  {
@@ -1449,10 +1449,10 @@
   "probe": "P08_leap_continued",
   "strength": 1,
   "control": false,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P08_leap_continued_s1.json.gz",
   "notes": [
-   "Verse 1, line 0 (7 notes, from tick 432): every leap already continues or repeats"
+   "Verse 1, line 4 (7 notes, from tick 720): 1 note(s) after a leap turned to continue it"
   ]
  },
  {
@@ -1461,10 +1461,10 @@
   "probe": "P08_step_ctrl",
   "strength": 1,
   "control": true,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song70/song70__P08_step_ctrl_s1.json.gz",
   "notes": [
-   "Verse 1, line 0 (7 notes, from tick 432): no step after a step away from a leap"
+   "Verse 1, line 4 (7 notes, from tick 720): the step after note 2 reversed"
   ]
  },
  {
@@ -1828,10 +1828,10 @@
   "probe": "P08_leap_continued",
   "strength": 1,
   "control": false,
-  "made": false,
-  "file": null,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P08_leap_continued_s1.json.gz",
   "notes": [
-   "Verse 1, line 4 (8 notes, from tick 504): every leap already continues or repeats"
+   "Verse 1, line 7 (7 notes, from tick 720): 2 note(s) after a leap turned to continue it"
   ]
  },
  {
@@ -1840,10 +1840,10 @@
   "probe": "P08_step_ctrl",
   "strength": 1,
   "control": true,
-  "made": true,
-  "file": "studies/framework/probes/song76/song76__P08_step_ctrl_s1.json.gz",
+  "made": false,
+  "file": null,
   "notes": [
-   "Verse 1, line 4 (8 notes, from tick 504): the step after note 5 reversed"
+   "Verse 1, line 7 (7 notes, from tick 720): no step after a step away from a leap"
   ]
  },
  {

@@ -404,8 +404,13 @@ def p07_synco_ctrl(V, s, rng):
 
 
 def p08_line(V):
+    """PREDICTION_P08_amended.md (13 Dec): the first line with a leap of 7+ inside it (not its last
+    interval) whose next interval turns back against it, so the probe breaks an answered leap."""
     for sec, li, ns in lines_order(V):
-        if any(abs(ns[i + 1]["midi"] - ns[i]["midi"]) >= 7 for i in range(len(ns) - 2)): return sec, li, ns
+        m = [x["midi"] for x in ns]
+        for i in range(len(m) - 2):
+            leap, nxt = m[i + 1] - m[i], m[i + 2] - m[i + 1]
+            if abs(leap) >= 7 and nxt != 0 and (nxt > 0) != (leap > 0): return sec, li, ns
     return None
 
 
