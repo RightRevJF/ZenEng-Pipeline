@@ -34,3 +34,5 @@ Rank is by the sharpness of the check on notes (an exact, cheap probe or a direc
 **The listener's constants, read 11 Dec:** [CONSTANTS.md](CONSTANTS.md). Gaps: PR02's β (figures only), PR03's stressed-to-unstressed ratio, PR07's β, PR08's weights. PR02 is held, not run, until its β is read.
 
 **13 Dec:** [PR06b](PR06b_a_refrain_after_a_lift.md), a refrain after a declared lift: carried after a lift that departs (read against earlier refrains, its arrival the release), spent after a lift that arrives (a coda, no height law). Prediction on CoCoPops with its kill, before any song is read.
+
+**13 Dec, idea supply (ORDER_idea_supply.md), pass 1:** [PR11](PR11_prominence_wants_stability.md), prominence wants stability (probe-tone profiles at the words that matter; a floor) and [PR12](PR12_accents_must_coincide.md), accents must coincide (Thomassen's contour accents on the metre's strong beats; claims to rank). Each P1 first, with its kill rule.
