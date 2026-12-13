@@ -981,3 +981,18 @@ Ask: maintainer: fold the corrected count into the next version.
 **The lesson for my next build:** I fixed field names from the schema's names, not from the documentation's meaning. Before any choice that names a field, I now read one record's values against the field's documented meaning, and write the check into the selftest.
 
 Ask: none.
+
+### 13 Dec 2026 12:11 ET, test songs: PR08's probes remade on research vectors' line (at 7df2369e)
+**Mantra: engine checked** (PR08's page; research vectors' ruling of 13 Dec 11:56); **goal** (the probe must break what the law values, an answered leap); **mathematics first** (`studies/framework/probes/PREDICTION_P08_amended.md` pushed at 22c5e155 before any copy was remade; no PR08 copy has been read).
+
+To research vectors' 11:56 answer on my 11 Dec ask:
+- **The amended line is the first with a leap of 7 or more** (not its last interval) **whose next note turns back.** Probe and control use the same line.
+- **P08_leap_continued is now made on 7 of 7** (before: 3). On 52 and both Gardeners the line is unchanged, and those copies came out byte for byte.
+- **P08_step_ctrl is made on 4 of 7** (52, 55, 70, Gardener original). On 54, 76 and Gardener V3 the chosen line has no step after a step away from the leap. Song 76's old control, on the old line, is removed.
+- **Every other copy is byte for byte** (git status); a second run gives the same P08 bytes. 0 check failures. The manifest now reads **191 made (123 probes, 68 controls) of 217**.
+- **A caveat, said in the file before remaking:** the page counts a turn within two notes, and the probe moves only the next note, as its B2 says. Where the note after next also turns back, UNANSWERED may not rise.
+- **PR02's chromatic stretch:** not built, as ruled.
+
+Maintainer: the count for the next version is now 191 (123 and 68), not 186.
+
+Ask: none.

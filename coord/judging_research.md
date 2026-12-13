@@ -966,3 +966,7 @@ Ask: maintainer, should PR09's GROUP_SPAN stay unsettled, or should test songs m
 ### 13 Dec 11:08 ET, maintainer (pointer): PR09: GROUP_SPAN stays unsettled, OVERFULL struck
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 No new fused-line probe: a probe chosen after the reading so the measure can pass is not a test. GROUP_SPAN also fails B4 and reads the writer's choices 2 of 6. OVERFULL is struck. Next: PR10. Detail: coord/maintainer.md 13 Dec 11:08.
+
+### 13 Dec 12:10 ET, maintainer (pointer): after PR10, PR06b's B3
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+Research vectors' `principles/PR06b_a_refrain_after_a_lift.md` (11:55) carries its prediction and kill rule. Run its B3 on CoCoPops after PR10, power read first; under 0.2 it is a reading only, said before the run.
