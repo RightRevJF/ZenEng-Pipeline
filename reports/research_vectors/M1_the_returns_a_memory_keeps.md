@@ -18,21 +18,24 @@ A song that lasts is one the listener still holds when they meet it again. What 
 2. For R of days, every age is dominated by the same term h·R·86 400 (about 45 minutes at one day and 5 hours at seven), so m(R) ≈ ln Σᵢ (h·R·86 400)^(−dᵢ). **Long-term retention is then decided by the decay rates dᵢ, not by how recent the presentations were.**
 3. By A3, dᵢ is larger the more active the unit is at presentation i. Activation at presentation i is high when the previous presentation was recent. So **a presentation given soon after another decays fast and adds little to what lasts.** This is the spacing effect, derived and not assumed.
 4. With n fixed, retention is greatest when every presentation comes as late after its predecessor as the song allows: the returns must spread over the whole song (steps 2 and 3).
-5. They should not spread evenly, though. A power-law trace falls fastest just after a presentation and slowly later. So an early gap buys a larger fall in activation, and a lower decay rate, per second than a late gap does. The optimum spends long gaps early and shorter ones late: **the gaps contract.** (Shown numerically below for both parameter sets; not proved in closed form. The optimiser is a local search and at one count, n = 7 at one day, it lands a hair below even spacing; the checker should rerun it from more starts.)
+5. They should not spread evenly, though. A power-law trace falls fastest just after a presentation and slowly later. So an early gap buys a larger fall in activation, and a lower decay rate, per second than a late gap does. The optimum spends long gaps early and shorter ones late: **the gaps contract.** (Shown numerically below, at both fitted sets and across a sweep of the constants; not proved in closed form.)
 6. With D fixed, adding a presentation adds a term but shortens the gaps, which raises every later dᵢ (step 3). So retention against n rises, flattens and, at long R, falls. **There is an optimum count n\***, and it is a balance between number and spacing.
 
 ## The model's numbers (no song; D and L chosen as round values)
+Corrected 13 Dec 16:58 (see "Correction" at the foot): the first optimiser could stall, and the table it made is replaced.
+
 Seven days after a 180 s song with an 8 s unit:
 
-| Parameter set | n = 4, spread at the optimum | n = 4, massed back to back | optimum count n* | gaps at n* (s) |
-|---|---|---|---|---|
-| Pavlik and Anderson | p 0.121 | 0.058 | 9 (even spacing: 7) | 38, 38, 36, 26, 8, 8, 10, 8 |
-| Glenberg refit | p 0.376 | 0.328 | 6 (even spacing: 5) | 60, 52, 33, 19, 8 |
+| Parameter set | n = 4, spread at the optimum | n = 4, evenly spread | n = 4, massed back to back | optimum count n* | gaps at n* (s) |
+|---|---|---|---|---|---|
+| Pavlik and Anderson | p 0.121 | 0.120 | 0.058 | 8 (even spacing: 7) | 42, 40, 31, 23, 17, 11, 8 |
+| Glenberg refit | p 0.376 | 0.375 | 0.328 | 6 (even spacing: 5) | 56, 51, 34, 21, 10 |
 
-Across songs of 150 and 210 s and units of 4, 8 and 16 s, at seven days:
-- **The first gap at the optimum is 2 to 13 times the last, at both parameter sets.**
-- **In the 180 s song at n = 4, massed presentation holds half (first set) to seven-eighths (second set) of what spaced presentation holds.**
-- **n\* runs from 5 to 12 and depends on the parameter set:** the count is not a robust prediction, and is not claimed.
+Across 108 settings of the constants (a 0.10 to 0.25; c 0.1 to 0.5; h 0.01 to 0.1; n 4, 6, 8; same song and unit):
+- **The optimum's gaps contract at every one of the 108** (first gap 1.2 to 10.7 times the last; none expands).
+- **Massing costs 3 to 25% of the unit's strength** (median 15%).
+- **The best spread beats even spreading by only 0.1 to 3.8%** (median under 1%).
+- **n\* depends on the constants** (6 or 8 above) and is not claimed.
 
 ## The quantity, exactly enough to code
 For a song: the unit U is the 2-bar stretch of the voice (intervals and durations, so transposed and re-tempoed returns count, by A1) with the most occurrences; ties go to the earliest. tᵢ are its onsets in seconds; D is the song's length; L is U's duration.
@@ -41,7 +44,7 @@ For a song: the unit U is the 2-bar stretch of the voice (intervals and duration
 - **CONTRACT** = log(first gap ÷ last gap).
 
 ## The law (a balance, not "higher is better")
-For a fixed length and count, the listener's memory keeps most of a unit whose returns are **spread over the whole song, with gaps that contract**. A return massed onto the one before it, such as a refrain sung twice running or a tag repeating the hook, adds little to what lasts. And past an optimum, more returns cost more in spacing than they add in number. Of two sound songs of like length, **the one whose recurring unit is placed nearer its optimum (higher PLACEMENT, and so higher RETAIN7 for its count) is the one better kept.**
+For a fixed length and count, the listener's memory keeps most of a unit whose returns are **spread over the whole song, with gaps that contract**. The two parts differ greatly in size: spreading against massing is worth about a sixth of the unit's strength, while contracting against even spreading is worth about one part in a hundred. A return massed onto the one before it, such as a refrain sung twice running or a tag repeating the hook, adds little to what lasts. And past an optimum, more returns cost more in spacing than they add in number. Of two sound songs of like length, **the one whose recurring unit is placed nearer its optimum (higher PLACEMENT, and so higher RETAIN7 for its count) is the one better kept.**
 
 ## What would show it false
 - **The steps:** A3's spacing mechanism does not hold for melodic units (a memory experiment could show it; none of ours can). Or step 5 reverses under another fitted parameter set, in which case CONTRACT is dropped and only spreading stands.
@@ -52,3 +55,8 @@ For a fixed length and count, the listener's memory keeps most of a unit whose r
 
 ## Relation to what is held
 Huron's "rondo" claim, that gaps between returns shorten through a piece (vector 68's RETURN_SPACING, THEORY, never run), is here a **consequence** of memory's dynamics, with its size given. The derivation uses no surprise, no heard present and no corpus.
+
+## Correction, 13 Dec 16:58 ET (the steps unchanged; the numbers redone)
+- **What was wrong.** The first optimiser fitted gaps and then rescaled them to fit the song, which could stall. At some counts it returned schedules worse than even spacing; the first table's ragged gaps were its work. It now shares the free time by a softmax, from nine starts, with the last return at the song's end. The code is corrected in place, and the numbers above are the new ones.
+- **What it changes.** Step 5 now holds without exception across the sweep. But its size is small. **So the strong, testable part of M1 is "spread, not massed". PLACEMENT among songs that already spread their returns will barely vary.** A test on it is likely to have little power, and that is said before any run. The tests that keep their power are the massed-against-spread ones: a refrain or hook that comes back to back, against one that is spaced.
+- **Sharpened falsifier.** Where P1's pairs differ in massing (back-to-back returns of the unit on one side, not the other), the kept side is the less massed. Kill: wrong on most such pairs. CONTRACT is a reading only, unless judging research finds real spread in PLACEMENT on held songs before the test.

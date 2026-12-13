@@ -35,32 +35,27 @@ def recall(m, P):
     return 1.0 / (1.0 + math.exp((P["tau"] - m) / P["s"]))
 
 
-def best_schedule(n, D, L, R_days, P):
-    """Best onsets for n presentations of a unit of length L inside [0, D - L], gaps >= L. Returns (m, times)."""
+def best_schedule(n, D, L, R_days, P, seed=1):
+    """Best onsets for n presentations of a unit of length L: first at 0, last at D - L (the whole song used),
+    every gap >= L, the free time shared by a softmax (corrected 13 Dec 16:58; the first form rescaled and could stall).
+    Multi-start Nelder-Mead. Returns (m, times)."""
     if n * L > D:
         return None, None
-    span = D - L
-
-    def times_from(x):
-        g = L + np.log1p(np.exp(x))  # each gap >= L
-        t = np.concatenate([[0.0], np.cumsum(g)])
-        t = t * min(1.0, span / t[-1]) if t[-1] > 0 else t  # fit inside the song
-        return t
-
-    def neg(x):
-        t = times_from(x)
-        if n > 1 and np.min(np.diff(t)) < L - 1e-6:
-            return 1e6
-        return -activation_after(list(t), D, R_days, P)
-
     if n == 1:
         return activation_after([0.0], D, R_days, P), [0.0]
-    best = None
-    for init in (0.0, 2.0, 4.0):
-        x0 = np.full(n - 1, init)
-        r = minimize(neg, x0, method="Nelder-Mead", options=dict(maxiter=4000, xatol=1e-4, fatol=1e-7))
-        if best is None or r.fun < best.fun:
-            best = r
+    free = (D - L) - (n - 1) * L
+
+    def times_from(x):
+        z = np.concatenate([[0.0], x]); w = np.exp(z - z.max()); w /= w.sum()
+        return np.concatenate([[0.0], np.cumsum(L + free * w)])
+
+    if n == 2:
+        t = times_from(np.zeros(0)); return activation_after(list(t), D, R_days, P), list(t)
+    rng = np.random.default_rng(seed)
+    f = lambda x: -activation_after(list(times_from(x)), D, R_days, P)
+    starts = [np.zeros(n - 2), np.linspace(0, -2, n - 1)[1:], np.linspace(0, 2, n - 1)[1:]] + [rng.normal(0, 1, n - 2) for _ in range(6)]
+    best = min((minimize(f, x0, method="Nelder-Mead", options=dict(maxiter=4000, xatol=1e-6, fatol=1e-10)) for x0 in starts),
+               key=lambda r: r.fun)
     return -best.fun, list(times_from(best.x))
 
 
@@ -71,7 +66,7 @@ def even(n, D, L):
 if __name__ == "__main__":
     D, L = 180.0, 8.0
     for name, P in SETS.items():
-        for R in (1, 7):
+        for R in (7,):
             print(f"== {name}, next meeting after {R} day(s); song {D:.0f} s, unit {L:.0f} s")
             rows = []
             for n in range(1, 13):
