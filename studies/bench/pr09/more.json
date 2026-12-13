@@ -1,0 +1,1612 @@
+{
+ "songs": {
+  "song52": {
+   "original": {
+    "bpm": 81.0,
+    "voice_notes": 385,
+    "boundaries": {
+     "rest": 37,
+     "long": 54,
+     "leap": 6
+    },
+    "groups": 86,
+    "over_2s": 27,
+    "over_3s": 5,
+    "median_span": 1.48,
+    "longest": 4.07,
+    "line_groups": {
+     "1": 4,
+     "2": 19,
+     "3": 8,
+     "4": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0581,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.314,
+     "OVERFULL_C3": 0.1389,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 81.0,
+    "voice_notes": 385,
+    "boundaries": {
+     "rest": 36,
+     "long": 52,
+     "leap": 6
+    },
+    "groups": 83,
+    "over_2s": 28,
+    "over_3s": 6,
+    "median_span": 1.48,
+    "longest": 5.93,
+    "line_groups": {
+     "1": 5,
+     "2": 19,
+     "3": 7,
+     "4": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0723,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.3373,
+     "OVERFULL_C3": 0.1389,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Chorus 1",
+        4
+       ],
+       "notes": 6,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.85
+        },
+        {
+         "n": 2,
+         "span": 0.74
+        },
+        {
+         "n": 1,
+         "span": 1.11
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Chorus 1",
+        4
+       ],
+       "notes": 6,
+       "groups": [
+        {
+         "n": 10,
+         "span": 5.93
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0141
+   },
+   "P09_ctrl": {
+    "bpm": 81.0,
+    "voice_notes": 385,
+    "boundaries": {
+     "rest": 37,
+     "long": 54,
+     "leap": 6
+    },
+    "groups": 86,
+    "over_2s": 27,
+    "over_3s": 5,
+    "median_span": 1.48,
+    "longest": 4.07,
+    "line_groups": {
+     "1": 4,
+     "2": 19,
+     "3": 8,
+     "4": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0581,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.314,
+     "OVERFULL_C3": 0.1389,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Chorus 1",
+        4
+       ],
+       "notes": 6,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.85
+        },
+        {
+         "n": 2,
+         "span": 0.74
+        },
+        {
+         "n": 1,
+         "span": 1.11
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Chorus 1",
+        4
+       ],
+       "notes": 6,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.85
+        },
+        {
+         "n": 2,
+         "span": 0.74
+        },
+        {
+         "n": 1,
+         "span": 1.11
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "song54": {
+   "original": {
+    "bpm": 120.0,
+    "voice_notes": 471,
+    "boundaries": {
+     "rest": 56,
+     "long": 65,
+     "leap": 7
+    },
+    "groups": 101,
+    "over_2s": 14,
+    "over_3s": 0,
+    "median_span": 1.25,
+    "longest": 3.0,
+    "line_groups": {
+     "1": 20,
+     "2": 33,
+     "3": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1386,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 120.0,
+    "voice_notes": 471,
+    "boundaries": {
+     "rest": 56,
+     "long": 65,
+     "leap": 7
+    },
+    "groups": 101,
+    "over_2s": 14,
+    "over_3s": 0,
+    "median_span": 1.25,
+    "longest": 3.0,
+    "line_groups": {
+     "1": 20,
+     "2": 33,
+     "3": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1386,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 2.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 2.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   },
+   "P09_ctrl": {
+    "bpm": 120.0,
+    "voice_notes": 471,
+    "boundaries": {
+     "rest": 56,
+     "long": 65,
+     "leap": 7
+    },
+    "groups": 101,
+    "over_2s": 14,
+    "over_3s": 0,
+    "median_span": 1.25,
+    "longest": 3.0,
+    "line_groups": {
+     "1": 20,
+     "2": 33,
+     "3": 5
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1386,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 2.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 2.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "song55": {
+   "original": {
+    "bpm": 120.0,
+    "voice_notes": 361,
+    "boundaries": {
+     "rest": 55,
+     "long": 64,
+     "leap": 5
+    },
+    "groups": 98,
+    "over_2s": 6,
+    "over_3s": 3,
+    "median_span": 1.12,
+    "longest": 3.12,
+    "line_groups": {
+     "1": 24,
+     "2": 25,
+     "3": 4,
+     "4": 3
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0306,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.0612,
+     "OVERFULL_C3": 0.0536,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 120.0,
+    "voice_notes": 361,
+    "boundaries": {
+     "rest": 55,
+     "long": 62,
+     "leap": 5
+    },
+    "groups": 96,
+    "over_2s": 7,
+    "over_3s": 3,
+    "median_span": 1.12,
+    "longest": 3.12,
+    "line_groups": {
+     "1": 25,
+     "2": 25,
+     "3": 3,
+     "4": 3
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0312,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.0729,
+     "OVERFULL_C3": 0.0536,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 8,
+       "groups": [
+        {
+         "n": 2,
+         "span": 0.75
+        },
+        {
+         "n": 3,
+         "span": 1.25
+        },
+        {
+         "n": 3,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 8,
+       "groups": [
+        {
+         "n": 8,
+         "span": 3.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0006
+   },
+   "P09_ctrl": {
+    "bpm": 120.0,
+    "voice_notes": 361,
+    "boundaries": {
+     "rest": 55,
+     "long": 64,
+     "leap": 5
+    },
+    "groups": 98,
+    "over_2s": 6,
+    "over_3s": 3,
+    "median_span": 1.12,
+    "longest": 3.12,
+    "line_groups": {
+     "1": 24,
+     "2": 25,
+     "3": 4,
+     "4": 3
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0306,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.0612,
+     "OVERFULL_C3": 0.0536,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 8,
+       "groups": [
+        {
+         "n": 2,
+         "span": 0.75
+        },
+        {
+         "n": 3,
+         "span": 1.25
+        },
+        {
+         "n": 3,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 8,
+       "groups": [
+        {
+         "n": 2,
+         "span": 0.75
+        },
+        {
+         "n": 3,
+         "span": 1.25
+        },
+        {
+         "n": 3,
+         "span": 1.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "song70": {
+   "original": {
+    "bpm": 150.0,
+    "voice_notes": 440,
+    "boundaries": {
+     "rest": 55,
+     "long": 45,
+     "leap": 25
+    },
+    "groups": 93,
+    "over_2s": 15,
+    "over_3s": 8,
+    "median_span": 1.0,
+    "longest": 4.0,
+    "line_groups": {
+     "1": 20,
+     "2": 35,
+     "3": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.086,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1613,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 150.0,
+    "voice_notes": 440,
+    "boundaries": {
+     "rest": 55,
+     "long": 44,
+     "leap": 25
+    },
+    "groups": 93,
+    "over_2s": 15,
+    "over_3s": 8,
+    "median_span": 1.0,
+    "longest": 4.0,
+    "line_groups": {
+     "1": 20,
+     "2": 35,
+     "3": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.086,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1613,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 5,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 5,
+         "span": 1.4
+        },
+        {
+         "n": 2,
+         "span": 0.6
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   },
+   "P09_ctrl": {
+    "bpm": 150.0,
+    "voice_notes": 440,
+    "boundaries": {
+     "rest": 55,
+     "long": 45,
+     "leap": 25
+    },
+    "groups": 93,
+    "over_2s": 15,
+    "over_3s": 8,
+    "median_span": 1.0,
+    "longest": 4.0,
+    "line_groups": {
+     "1": 20,
+     "2": 35,
+     "3": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.086,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.1613,
+     "OVERFULL_C3": 0.0,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 5,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 5,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "song76": {
+   "original": {
+    "bpm": 60.0,
+    "voice_notes": 354,
+    "boundaries": {
+     "rest": 47,
+     "long": 96,
+     "leap": 12
+    },
+    "groups": 156,
+    "over_2s": 37,
+    "over_3s": 6,
+    "median_span": 1.5,
+    "longest": 3.5,
+    "line_groups": {
+     "2": 6,
+     "3": 30,
+     "4": 6,
+     "5": 6
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0385,
+     "OVERFULL": 0.125,
+     "GROUP_SPAN_P2": 0.2372,
+     "OVERFULL_C3": 0.25,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 60.0,
+    "voice_notes": 354,
+    "boundaries": {
+     "rest": 47,
+     "long": 92,
+     "leap": 12
+    },
+    "groups": 152,
+    "over_2s": 38,
+    "over_3s": 8,
+    "median_span": 1.5,
+    "longest": 5.0,
+    "line_groups": {
+     "1": 1,
+     "2": 7,
+     "3": 29,
+     "4": 5,
+     "5": 6
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0526,
+     "OVERFULL": 0.125,
+     "GROUP_SPAN_P2": 0.25,
+     "OVERFULL_C3": 0.2292,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 1,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 7,
+         "span": 5.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0142
+   },
+   "P09_ctrl": {
+    "bpm": 60.0,
+    "voice_notes": 354,
+    "boundaries": {
+     "rest": 47,
+     "long": 96,
+     "leap": 12
+    },
+    "groups": 156,
+    "over_2s": 37,
+    "over_3s": 6,
+    "median_span": 1.5,
+    "longest": 3.5,
+    "line_groups": {
+     "2": 6,
+     "3": 30,
+     "4": 6,
+     "5": 6
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0385,
+     "OVERFULL": 0.125,
+     "GROUP_SPAN_P2": 0.2372,
+     "OVERFULL_C3": 0.25,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 1,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 7,
+       "groups": [
+        {
+         "n": 1,
+         "span": 1.0
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.5
+        },
+        {
+         "n": 2,
+         "span": 1.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "gardener_V3": {
+   "original": {
+    "bpm": 78.0,
+    "voice_notes": 250,
+    "boundaries": {
+     "rest": 36,
+     "long": 63,
+     "leap": 0
+    },
+    "groups": 93,
+    "over_2s": 17,
+    "over_3s": 9,
+    "median_span": 1.15,
+    "longest": 3.85,
+    "line_groups": {
+     "1": 4,
+     "2": 8,
+     "3": 12,
+     "4": 8,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0968,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.1828,
+     "OVERFULL_C3": 0.2727,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 78.0,
+    "voice_notes": 250,
+    "boundaries": {
+     "rest": 35,
+     "long": 61,
+     "leap": 0
+    },
+    "groups": 90,
+    "over_2s": 18,
+    "over_3s": 10,
+    "median_span": 1.15,
+    "longest": 4.62,
+    "line_groups": {
+     "1": 5,
+     "2": 8,
+     "3": 12,
+     "4": 7,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.1111,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.2,
+     "OVERFULL_C3": 0.2424,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 5,
+         "span": 1.92
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 4.62
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0143
+   },
+   "P09_ctrl": {
+    "bpm": 78.0,
+    "voice_notes": 250,
+    "boundaries": {
+     "rest": 36,
+     "long": 63,
+     "leap": 0
+    },
+    "groups": 93,
+    "over_2s": 17,
+    "over_3s": 9,
+    "median_span": 1.15,
+    "longest": 3.85,
+    "line_groups": {
+     "1": 4,
+     "2": 8,
+     "3": 12,
+     "4": 8,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0968,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.1828,
+     "OVERFULL_C3": 0.2727,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 5,
+         "span": 1.92
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 5,
+         "span": 1.92
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  },
+  "gardener_original": {
+   "original": {
+    "bpm": 78.0,
+    "voice_notes": 243,
+    "boundaries": {
+     "rest": 47,
+     "long": 58,
+     "leap": 3
+    },
+    "groups": 94,
+    "over_2s": 18,
+    "over_3s": 2,
+    "median_span": 1.15,
+    "longest": 4.62,
+    "line_groups": {
+     "1": 1,
+     "2": 10,
+     "3": 12,
+     "4": 9,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0213,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.1915,
+     "OVERFULL_C3": 0.303,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "P09_groups_fused": {
+    "bpm": 78.0,
+    "voice_notes": 243,
+    "boundaries": {
+     "rest": 46,
+     "long": 55,
+     "leap": 3
+    },
+    "groups": 91,
+    "over_2s": 19,
+    "over_3s": 3,
+    "median_span": 1.15,
+    "longest": 5.0,
+    "line_groups": {
+     "1": 2,
+     "2": 10,
+     "3": 12,
+     "4": 8,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.033,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.2088,
+     "OVERFULL_C3": 0.2727,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 2,
+         "span": 1.15
+        },
+        {
+         "n": 3,
+         "span": 1.15
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 9,
+         "span": 5.0
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0117
+   },
+   "P09_ctrl": {
+    "bpm": 78.0,
+    "voice_notes": 243,
+    "boundaries": {
+     "rest": 47,
+     "long": 58,
+     "leap": 3
+    },
+    "groups": 94,
+    "over_2s": 18,
+    "over_3s": 2,
+    "median_span": 1.15,
+    "longest": 4.62,
+    "line_groups": {
+     "1": 1,
+     "2": 10,
+     "3": 12,
+     "4": 9,
+     "5": 1
+    },
+    "costs": {
+     "GROUP_SPAN": 0.0213,
+     "OVERFULL": 0.0303,
+     "GROUP_SPAN_P2": 0.1915,
+     "OVERFULL_C3": 0.303,
+     "OVERFULL_C5": 0.0
+    },
+    "changed_lines": [
+     {
+      "before": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 2,
+         "span": 1.15
+        },
+        {
+         "n": 3,
+         "span": 1.15
+        }
+       ]
+      },
+      "after": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "notes": 9,
+       "groups": [
+        {
+         "n": 3,
+         "span": 1.92
+        },
+        {
+         "n": 1,
+         "span": 0.38
+        },
+        {
+         "n": 2,
+         "span": 1.15
+        },
+        {
+         "n": 3,
+         "span": 1.15
+        }
+       ]
+      }
+     }
+    ],
+    "overfull_move": 0.0,
+    "group_span_move": 0.0
+   }
+  }
+ },
+ "song45_pair19": {
+  "set_aside": {
+   "song": {
+    "bpm": 100.0,
+    "voice_notes": 278,
+    "boundaries": {
+     "rest": 25,
+     "long": 26,
+     "leap": 4
+    },
+    "groups": 48,
+    "over_2s": 24,
+    "over_3s": 7,
+    "median_span": 1.95,
+    "longest": 3.6,
+    "line_groups": {
+     "1": 9,
+     "2": 14,
+     "3": 1,
+     "4": 2
+    },
+    "costs": {
+     "GROUP_SPAN": 0.1458,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.5,
+     "OVERFULL_C3": 0.0769,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "places": [
+    {
+     "bars": [
+      15,
+      15
+     ],
+     "what": {
+      "section": "Chorus 1",
+      "line": 2,
+      "words": "you're only in the next room"
+     },
+     "groups": [
+      {
+       "n": 7,
+       "span": 1.2
+      }
+     ],
+     "line_groups": [
+      1
+     ]
+    },
+    {
+     "bars": [
+      21,
+      22
+     ],
+     "what": {
+      "section": "Verse 2",
+      "line": 1,
+      "words": "i knew the room before they let us in"
+     },
+     "groups": [
+      {
+       "n": 2,
+       "span": 0.9
+      },
+      {
+       "n": 2,
+       "span": 1.2
+      },
+      {
+       "n": 4,
+       "span": 1.05
+      },
+      {
+       "n": 2,
+       "span": 0.45
+      }
+     ],
+     "line_groups": [
+      4
+     ]
+    },
+    {
+     "bars": [
+      31,
+      31
+     ],
+     "what": {
+      "section": "Chorus 2",
+      "line": 2,
+      "words": "you're only in the next room"
+     },
+     "groups": [
+      {
+       "n": 7,
+       "span": 1.2
+      }
+     ],
+     "line_groups": [
+      1
+     ]
+    },
+    {
+     "bars": [
+      47,
+      47
+     ],
+     "what": {
+      "section": "Last Chorus",
+      "line": 2,
+      "words": "you were only in the next room"
+     },
+     "groups": [
+      {
+       "n": 8,
+       "span": 1.5
+      }
+     ],
+     "line_groups": [
+      1
+     ]
+    }
+   ]
+  },
+  "kept": {
+   "song": {
+    "bpm": 100.0,
+    "voice_notes": 278,
+    "boundaries": {
+     "rest": 25,
+     "long": 32,
+     "leap": 4
+    },
+    "groups": 51,
+    "over_2s": 27,
+    "over_3s": 7,
+    "median_span": 2.1,
+    "longest": 3.6,
+    "line_groups": {
+     "1": 6,
+     "2": 17,
+     "3": 1,
+     "4": 2
+    },
+    "costs": {
+     "GROUP_SPAN": 0.1373,
+     "OVERFULL": 0.0,
+     "GROUP_SPAN_P2": 0.5294,
+     "OVERFULL_C3": 0.0769,
+     "OVERFULL_C5": 0.0
+    }
+   },
+   "places": [
+    {
+     "bars": [
+      15,
+      16
+     ],
+     "what": {
+      "section": "Chorus 1",
+      "line": 2,
+      "words": "you're only in the next room"
+     },
+     "groups": [
+      {
+       "n": 2,
+       "span": 0.9
+      },
+      {
+       "n": 5,
+       "span": 3.0
+      }
+     ],
+     "line_groups": [
+      2
+     ]
+    },
+    {
+     "bars": [
+      21,
+      22
+     ],
+     "what": {
+      "section": "Verse 2",
+      "line": 1,
+      "words": "i knew the room before they let us in"
+     },
+     "groups": [
+      {
+       "n": 2,
+       "span": 0.9
+      },
+      {
+       "n": 2,
+       "span": 1.2
+      },
+      {
+       "n": 4,
+       "span": 1.05
+      },
+      {
+       "n": 2,
+       "span": 0.45
+      }
+     ],
+     "line_groups": [
+      4
+     ]
+    },
+    {
+     "bars": [
+      31,
+      32
+     ],
+     "what": {
+      "section": "Chorus 2",
+      "line": 2,
+      "words": "you're only in the next room"
+     },
+     "groups": [
+      {
+       "n": 2,
+       "span": 0.9
+      },
+      {
+       "n": 5,
+       "span": 3.0
+      }
+     ],
+     "line_groups": [
+      2
+     ]
+    },
+    {
+     "bars": [
+      47,
+      48
+     ],
+     "what": {
+      "section": "Last Chorus",
+      "line": 2,
+      "words": "you were only in the next room"
+     },
+     "groups": [
+      {
+       "n": 3,
+       "span": 0.9
+      },
+      {
+       "n": 5,
+       "span": 3.0
+      }
+     ],
+     "line_groups": [
+      2
+     ]
+    }
+   ]
+  }
+ },
+ "goes_nowhere": {
+  "GROUP_SPAN": {
+   "right": "2 of 5",
+   "ties": 2,
+   "pairs": {
+    "8": {
+     "set_aside": 0.18181818181818182,
+     "kept": 0.2,
+     "right": false
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "18": {
+     "set_aside": 0.09523809523809523,
+     "kept": 0.0,
+     "right": true
+    },
+    "19": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "20": {
+     "set_aside": 0.19047619047619047,
+     "kept": 0.037037037037037035,
+     "right": true
+    }
+   }
+  },
+  "OVERFULL": {
+   "right": "0 of 5",
+   "ties": 5,
+   "pairs": {
+    "8": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "18": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "19": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "20": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    }
+   }
+  },
+  "GROUP_SPAN_P2": {
+   "right": "4 of 5",
+   "ties": 0,
+   "pairs": {
+    "8": {
+     "set_aside": 0.2727272727272727,
+     "kept": 0.2,
+     "right": true
+    },
+    "17": {
+     "set_aside": 0.2857142857142857,
+     "kept": 0.0,
+     "right": true
+    },
+    "18": {
+     "set_aside": 0.6190476190476191,
+     "kept": 0.11904761904761904,
+     "right": true
+    },
+    "19": {
+     "set_aside": 0.0,
+     "kept": 0.3,
+     "right": false
+    },
+    "20": {
+     "set_aside": 0.5714285714285714,
+     "kept": 0.25925925925925924,
+     "right": true
+    }
+   }
+  },
+  "OVERFULL_C3": {
+   "right": "0 of 5",
+   "ties": 4,
+   "pairs": {
+    "8": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "18": {
+     "set_aside": 0.0,
+     "kept": 0.23529411764705882,
+     "right": false
+    },
+    "19": {
+     "set_aside": 0.25,
+     "kept": 0.25,
+     "right": false
+    },
+    "20": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    }
+   }
+  },
+  "OVERFULL_C5": {
+   "right": "0 of 5",
+   "ties": 5,
+   "pairs": {
+    "8": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "18": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "19": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    },
+    "20": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false
+    }
+   }
+  },
+  "page_B1_on_OVERFULL": "not met"
+ }
+}
