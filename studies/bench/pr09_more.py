@@ -42,7 +42,7 @@ def ref_path(p):
 
 
 def summ(A):
-    sp = [g["span"] for g in A["groups"]]
+    sp = [g["span"] for g in A["groups"] if g["span"] is not None]
     return dict(bpm=A["bpm"], voice_notes=A["n_voice"], boundaries=A["kinds"], groups=len(sp),
                 over_2s=sum(s > 2 for s in sp), over_3s=sum(s > 3 for s in sp),
                 median_span=round(statistics.median(sp), 2) if sp else None, longest=round(max(sp), 2) if sp else None,
@@ -54,7 +54,7 @@ def line_groups(A, R, key):
     ns = [n for (k, ns) in R.lines() if k == key for n in ns]
     bars = {R.bar_of(n["on"]) for n in ns}; lo = min(n["on"] for n in ns); hi = max(n["on"] + n["dur"] for n in ns)
     gs = [g for g in A["groups"] if g["end"] > lo and g["first"] < hi]
-    return dict(line=list(key), notes=len(ns), groups=[dict(n=g["n"], span=round(g["span"], 2)) for g in gs])
+    return dict(line=list(key), notes=len(ns), groups=[dict(n=g["n"], span=None if g["span"] is None else round(g["span"], 2)) for g in gs])
 
 
 def main():
@@ -78,7 +78,7 @@ def main():
             changed = [k for k in c if [(n["on"], n["dur"], n["midi"]) for n in c[k]] != [(n["on"], n["dur"], n["midi"]) for n in o.get(k, [])]]
             row[kind] = dict(summ(Ac), changed_lines=[dict(before=line_groups(A, R, k), after=line_groups(Ac, Rc, k)) for k in changed],
                              overfull_move=None if P.song_cost(A, "OVERFULL") is None else round(P.song_cost(Ac, "OVERFULL") - P.song_cost(A, "OVERFULL"), 4),
-                             group_span_move=round(P.song_cost(Ac, "GROUP_SPAN") - P.song_cost(A, "GROUP_SPAN"), 4))
+                             group_span_move=None if P.song_cost(A, "GROUP_SPAN") is None else round(P.song_cost(Ac, "GROUP_SPAN") - P.song_cost(A, "GROUP_SPAN"), 4))
         songs[s] = row
     out["songs"] = songs
 
@@ -95,7 +95,7 @@ def main():
             if not b: continue
             bars0 = set(range(b[0] - 1, b[1]))
             places.append(dict(bars=b, what={k: v for k, v in ln.items() if not k.startswith("bars")},
-                               groups=[dict(n=g["n"], span=round(g["span"], 2)) for g in A["groups"] if g["bars"] & bars0],
+                               groups=[dict(n=g["n"], span=None if g["span"] is None else round(g["span"], 2)) for g in A["groups"] if g["bars"] & bars0],
                                line_groups=[l["groups"] for l in A["lines"] if l["bars"] & bars0]))
         s45[side] = dict(song=summ(A), places=places)
     out["song45_pair19"] = s45
