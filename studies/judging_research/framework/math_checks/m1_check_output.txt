@@ -1,0 +1,23 @@
+== PA2005
+n  3 p: page 0.10248 60starts 0.10248 DE 0.10248 even 0.10217 freeends 0.10248 lead 0.0 tail -0.0 | gaps60 101 71 | page 101 71
+n  4 p: page 0.12139 60starts 0.12139 DE 0.12139 even 0.12015 freeends 0.12139 lead 0.0 tail 0.0 | gaps60 72 65 36 | page 72 65 36
+n  5 p: page 0.13194 60starts 0.13194 DE 0.13194 even 0.12940 freeends 0.13194 lead 0.0 tail 0.0 | gaps60 58 55 39 21 | page 58 55 39 21
+n  6 p: page 0.13763 60starts 0.13763 DE 0.13763 even 0.13357 freeends 0.13763 lead 0.0 tail 0.0 | gaps60 50 48 36 25 13 | page 50 48 36 25 13
+n  7 p: page 0.14050 60starts 0.14050 DE 0.14050 even 0.13473 freeends 0.14050 lead 0.0 tail 0.0 | gaps60 45 43 34 24 16 9 | page 45 43 34 24 16 9
+n  8 p: page 0.14160 60starts 0.14160 DE 0.14159 even 0.13410 freeends 0.14160 lead 0.0 tail 0.0 | gaps60 42 40 31 23 17 11 8 | page 42 40 31 23 17 11 8
+n  9 p: page 0.14156 60starts 0.14156 DE 0.14154 even 0.13240 freeends 0.14156 lead 0.0 tail 0.0 | gaps60 40 37 29 22 16 12 8 8 | page 40 37 29 22 16 12 8 8
+n 10 p: page 0.14076 60starts 0.14076 DE 0.14073 even 0.13005 freeends 0.14076 lead 0.0 tail 0.0 | gaps60 38 35 27 21 15 11 8 8 8 | page 38 35 27 21 15 11 8 8 8
+== Glenberg
+n  3 p: page 0.36882 60starts 0.36882 DE 0.36882 even 0.36860 freeends 0.36882 lead 0.0 tail 0.0 | gaps60 101 71 | page 101 71
+n  4 p: page 0.37555 60starts 0.37555 DE 0.37555 even 0.37460 freeends 0.37555 lead 0.0 tail 0.0 | gaps60 74 65 33 | page 74 65 33
+n  5 p: page 0.37810 60starts 0.37810 DE 0.37810 even 0.37621 freeends 0.37810 lead 0.0 tail 0.0 | gaps60 62 56 36 18 | page 62 56 36 18
+n  6 p: page 0.37883 60starts 0.37883 DE 0.37883 even 0.37583 freeends 0.37883 lead 0.0 tail 0.0 | gaps60 56 51 34 21 10 | page 56 51 34 21 10
+n  7 p: page 0.37871 60starts 0.37871 DE 0.37870 even 0.37450 freeends 0.37871 lead 0.0 tail -0.0 | gaps60 52 47 32 21 12 8 | page 52 47 32 21 12 8
+n  8 p: page 0.37809 60starts 0.37809 DE 0.37808 even 0.37269 freeends 0.37809 lead 0.0 tail 0.0 | gaps60 49 45 30 20 12 8 8 | page 49 45 30 20 12 8 8
+n  9 p: page 0.37719 60starts 0.37719 DE 0.37717 even 0.37066 freeends 0.37719 lead 0.0 tail 0.0 | gaps60 47 43 28 19 12 8 8 8 | page 47 43 28 19 12 8 8 8
+n 10 p: page 0.37610 60starts 0.37610 DE 0.37608 even 0.36854 freeends 0.37610 lead 0.0 tail -0.0 | gaps60 45 40 27 17 10 8 8 8 8 | page 45 40 27 17 10 8 8 8 8
+== massing one pair, from even spacing
+PA2005 4 even 0.1202  first pair massed 0.1050 (-12.6%)  last pair massed 0.1164 (-3.1%)  all massed 0.0582 (-51.6%)
+PA2005 6 even 0.1336  first pair massed 0.1225 (-8.3%)  last pair massed 0.1359 (+1.8%)  all massed 0.0665 (-50.2%)
+Glenberg 4 even 0.3746  first pair massed 0.3655 (-2.4%)  last pair massed 0.3730 (-0.4%)  all massed 0.3281 (-12.4%)
+Glenberg 6 even 0.3758  first pair massed 0.3695 (-1.7%)  last pair massed 0.3775 (+0.4%)  all massed 0.3322 (-11.6%)
