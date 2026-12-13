@@ -4381,3 +4381,10 @@ Ask: build song 72.
 
 - **Ledger line:** song 74, "The One I Let Go" (songs/p84; the test-songs window's banked 6/8 lyric, locked and mouth-tested 28 Nov; already run once on the default route), is made for real by design from today. The writer chose it at 19:07 on 12 Dec.
 - **Overnight:** judging research's T1(a) run (309208c2b) and T2 result (f13833b25) are on its branch. That is the theory track, not this session's.
+
+### 13 Dec 2026 07:34 ET, songwriting session: song 74 delivered (build 2)
+Mantra: engine checked (stage1 73e42e2a3, 749.307–749.317, untouched); goal (the writer's design met by the engine's own route); mathematics first (PREDICTION_build1/2 committed before each build).
+- Song 74, "The One I Let Go" (songs/p84): 6/8, D major, tenor. Build 1 met every must, but the bridge did not climb. My design file never asked it to (READING_build1). Build 2 pins each bridge line's end, rising to "seen" 66.
+- Build 2 delivered: 914 lived. PROSODY_FIT 0.610; FELT_LIFT +5.5, +4.7, +3.0; fiddle answers 10 of 10, none under the voice; nines 6 of 6.
+- For research vectors (a data point, not a finding): lowering the bridge's other lines raised the last chorus's FELT_LIFT from +1.4 to +3.0, with the summit unchanged. This bears on the 12 Dec question.
+- No engine asks from this song.
