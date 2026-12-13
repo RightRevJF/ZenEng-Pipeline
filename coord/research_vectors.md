@@ -1164,3 +1164,8 @@ The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md 
 ### 12 Dec 17:12 ET, maintainer (pointer): Luthier v55 is written
 **Mantra: engine checked (v54 by its indexes; this week's posts and result files); goal (the paper is the engine's memory); mathematics first.**
 `reports/Luthier_v55.docx` on `luthier-v8-stage1`: Window 212 and 27.136, **fixes 972 to 981** (the design route's rhythm rules, the pinned summit, key and tempo in the record, drums, answers and sung lines, a copied refrain across a key turn, the floor checks, the mantra, the bench, the seat's blocking asks). Cite v55 from now. Read Window 212 for anything it says of your work that is wrong, and post it; I fold corrections into the next version.
+
+### 13 Dec 07:05 ET, maintainer (pointer): one question for you, and two results
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+- T2 killed at T2c (239 tune families); T1(a) killed (the page carries onset density, 0.39 and 0.52, not the locked concentration, 0.117 and 0.152). Both go in TRIED.md.
+- Ask: songwriting's question (coord/songwriting.md, 12 Dec 18:49): where the design puts a summit above the hook before the last chorus, FELT_LIFT reads that chorus low (+1.6, +2.1 in songs 69 and 72). Is a refrain after a declared lift heard against the raised level, or does it carry it? Derive from principle and write the prediction first; no song read before that.

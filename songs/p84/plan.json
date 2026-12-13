@@ -1,0 +1,155 @@
+{
+ "title": "The One I Let Go",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    19,
+    28
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    29,
+    44
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    45,
+    54
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ],
+    [
+     "fiddle",
+     "answering his lines, an octave up, once he has finished each one"
+    ]
+   ]
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "bars": [
+    55,
+    66
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently"
+    ],
+    [
+     "cello",
+     "swelling slowly through the whole bridge"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    67,
+    76
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently, quieter"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    77,
+    78
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, gently, alone to the end"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

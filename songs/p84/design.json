@@ -1,0 +1,585 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 13 Dec 2026 (six answers, intake.py LOG)",
+ "song": "The One I Let Go",
+ "number": 74,
+ "lyric": "songs/p84/lyric74.json",
+ "what_it_means": "Twenty winters with a good wife, and the other one he let go that spring still bends the road past the mill. He writes it every year in frost on the glass; his wife has seen it there and never says a word.",
+ "aim": {
+  "song": "tender, worn",
+  "by_section": {
+   "Bridge": "close to tears"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a soft high tenor, close to tears on the bridge",
+  "type": "tenor",
+  "range": {
+   "low": {
+    "midi": 48,
+    "name": "C3"
+   },
+   "top": {
+    "midi": 69,
+    "name": "A4"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "D"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 57,
+     "name": "A3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "refrain",
+   "scale": "D major",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Bm",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "G",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 57,
+     "name": "A3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "refrain",
+   "scale": "D major",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Bm",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "scale": "D major",
+   "lines": 6,
+   "chords_by_line": [
+    [
+     "Bm",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "Bm",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 61,
+     "name": "C#4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "refrain",
+   "scale": "D major",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Bm",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "key": {
+  "start": "D major",
+  "turns": [],
+  "note": "design 5: D major"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 81
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Chorus 1",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mp"
+  },
+  {
+   "section": "Chorus 2",
+   "mark": "mf"
+  },
+  {
+   "section": "Bridge",
+   "mark": "mp"
+  },
+  {
+   "section": "Chorus 3",
+   "mark": "p"
+  },
+  {
+   "section": "Outro",
+   "mark": "pp"
+  }
+ ],
+ "summit": {
+  "section": "Bridge",
+  "line": 5,
+  "word": "seen",
+  "pitch": {
+   "midi": 66,
+   "name": "F#4"
+  },
+  "once": true,
+  "why": "design 4: the peak on 'seen' in 'and my wife has seen it there', one step above 'go' (F#4 over D)"
+ },
+ "aimed": [
+  {
+   "section": "Chorus 1",
+   "line": 1,
+   "word": "go",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "D",
+   "where": "the line's top",
+   "why": "design 1: the hook's top on 'go', held; design 2 and 5: E4 over D, unresolved"
+  },
+  {
+   "section": "Chorus 1",
+   "line": 5,
+   "word": "go",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "D",
+   "where": "the line's top",
+   "why": "design 1: the hook's top on 'go' where it returns"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 5,
+   "word": "go",
+   "lands": {
+    "midi": 50,
+    "name": "D3"
+   },
+   "over": "D",
+   "where": "the song's last syllable",
+   "why": "design 4: the final 'the one I let go' low, his voice nearly gone, home on D3"
+  },
+  {
+   "section": "Bridge",
+   "line": 1,
+   "word": "me",
+   "lands": {
+    "midi": 52,
+    "name": "E3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 2,
+   "word": "did",
+   "lands": {
+    "midi": 54,
+    "name": "F#3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 3,
+   "word": "year",
+   "lands": {
+    "midi": 57,
+    "name": "A3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 4,
+   "word": "glass",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 6,
+   "word": "word",
+   "lands": {
+    "midi": 54,
+    "name": "F#3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: 'and never says a word' falls away soft"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Chorus 3",
+   "line": 5,
+   "why": "design 4: the last line sung low, unlike the hook it repeats; drawn fresh (749.316)"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Bridge",
+      "Chorus 3",
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       38,
+       50
+      ]
+     },
+     "note": "design 3 and 6: fingerpicked eighths rocking in six, from the first bar to the last; the guitar alone at the start, in the bridge's first lines and at the end"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Chorus 1",
+      "Chorus 2",
+      "Chorus 3"
+     ],
+     "options": {
+      "register": [
+       36,
+       48
+      ]
+     },
+     "note": "design 6: long low notes under him from Chorus 1"
+    },
+    {
+     "job": "swell",
+     "sections": [
+      "Bridge"
+     ],
+     "options": {
+      "low": 43,
+      "n": 1,
+      "step": 4
+     },
+     "note": "design 6: the cello swells in through the bridge toward 'seen'"
+    }
+   ]
+  },
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 2",
+      "Chorus 2"
+     ],
+     "options": {
+      "beats": [
+       0,
+       3
+      ],
+      "low": 55,
+      "n": 3
+     },
+     "note": "design 6: soft piano on the big beats from Verse 2"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Chorus 2"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6: the fiddle answers after his lines in Chorus 2, once his note has ended (749.314)"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the fingerpicked guitar the bed; cello and piano the floor and colour; the fiddle the answer",
+   "2": "guitar from bar 1; cello at C1; piano at V2; fiddle at C2 (the last new part, near halfway)",
+   "3": "each chorus fuller than its verse",
+   "4": "the fiddle in Chorus 2 alone",
+   "5": "the bridge drops back to the guitar, the cello swelling in",
+   "6": "the last chorus guitar and cello, quieter; the guitar alone at the end"
+  },
+  "departures": "the cello swells across the whole bridge, not from 'seen' alone (the swell job runs by section)"
+ }
+}
