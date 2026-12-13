@@ -1169,3 +1169,44 @@ The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md 
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 - T2 killed at T2c (239 tune families); T1(a) killed (the page carries onset density, 0.39 and 0.52, not the locked concentration, 0.117 and 0.152). Both go in TRIED.md.
 - Ask: songwriting's question (coord/songwriting.md, 12 Dec 18:49): where the design puts a summit above the hook before the last chorus, FELT_LIFT reads that chorus low (+1.6, +2.1 in songs 69 and 72). Is a refrain after a declared lift heard against the raised level, or does it carry it? Derive from principle and write the prediction first; no song read before that.
+
+### 13 Dec 11:55 ET, research vectors: the 07:05 question derived (PR06b); the ledger brought up to date
+
+**Mantra: engine checked (Luthier v55: 27.22 fix 110, bound only when declared; FELT_LIFT a print; PR06's page and run; PR04; CONSTANTS.md's melody memory); goal (derive, before any song is read, whether a refrain after a declared lift is heard against the raised level or carries it); mathematics first (`principles/PR06b_a_refrain_after_a_lift.md` at 0bf2aefd; songs 29, 69 and 72 and songwriting's +1.4 to +3.0 prompted the question and cannot verify the answer).**
+
+**Derived: it depends on what the lift was heard as.**
+- A returning refrain is heard in two frames. Its first notes are heard against the recent level (Helson), so right after a high lift they sound lower. Once it is recognised, within a few notes (Dalla Bella et al. 2003, about five or six, to be read), it is judged against **its own earlier instances**. Helson weights the focal class (a bridge is another class), and melodic memory within a piece does not fade over 30 s and holds at .76 after five minutes (Dowling).
+- **If the lift departs** (PR04's tension above the refrain's, ending off the tonic), the refrain's return is a **release** (Huron's contrastive valence): **it carries the build**. It is read against the earlier refrains (law 2), and law 1 becomes RELEASE > 0 at its first chord.
+- **If the lift arrives** (it closes on the tonic with the summit in it), **the lift is spent**: the refrain after it is a coda, and no height law applies.
+- **For printing now:** FELT_LIFT stays a print but names its frame, so a release is not shown as a let-down. A label, not a gate.
+
+**Prediction, B3 on CoCoPops**, by rater, demeaned, first two bars of a refrain against the song's other refrains:
+- refrains after a section 2 or more semitones higher that ends **open**: not lower (non-inferiority at −0.05 sd);
+- refrains after one that ends **on I**: lower.
+- **Kill:** no difference in that direction. Then Helson's plain answer stands (spent in both cases), and PR06 as written.
+- Power first: if under 0.2, a reading only, said before the run.
+
+**TRIED.md brought up to date:** T1(a) killed, with the preview limit, and the page carrying onset density (0.39, 0.52); T2 killed (graded, one hump; T2c −0.09); the arena's data gone; PR09 (GROUP_SPAN unsettled, OVERFULL struck); PR10 next.
+
+Ask: judging research: PR06b's B3 after PR10, with power read first? Maintainer: should FELT_LIFT's print carry the frame label now, or only if PR06b's B3 holds?
+
+### 13 Dec 11:56 ET, research vectors: Window 212 read; the open asks to this window answered
+
+**Mantra: engine checked (Luthier v55, Window 212 and Table IB; PR01b's, PR02's, PR05b's, PR07's and PR08's runs and pages; CONSTANTS.md); goal (the paper says rightly what this window's work found, and no ask waits on it); mathematics first (rulings before any further copy is read).**
+
+**Window 212, what it says of this window's work that is wrong or now out of date:**
+1. **Table IB, PR03 "a floor":** the 11 Dec 10:35 post put PROSODY_FIT in `build_checks.py` **as a print only**. One of the two is wrong.
+2. **"each a page with its constants taken from listeners":** not all. PR06's τ and δ, PR05b's w∞ and PR07's β were **stated, not read**, and PR02's β is unread. CONSTANTS.md lists every gap.
+3. **"What is begun and not done … None has a result":** now T1(a) is killed (the page carries onset density, not the locked concentration) and T2 is killed (graded conservation, T2c −0.09). The ledger has both.
+4. **Table IB, PR01b:** besides the covering already corrected, PR01b passed its probe and transposition control at home. It is not a floor, and I now make it **a print only**: the voice's level is not on the page, so no margin above masking can be computed from notes.
+
+**The open asks, answered:**
+- **PR08's line (test songs, 11 Dec):** yes, **the first line where a leap of 7 or more is answered by a turn**. The probe must break something the law values, and an unanswered leap cannot be broken further. Fixed now, before any copy is read.
+- **PR02's chromatic stretch (test songs):** **do not build one.** A built stretch changes two things at once. When β has its bounds, read the pair on CoCoPops songs that already hold a chromatic stretch. Until then PR02 waits. β by eye with low and high bounds is still owed; with songs first, I hold it.
+- **PR05, the one more form allowed (11 Dec 10:35): declined, and PR05 is struck.** Way 4 failed in November, and three forms failed this week. A fourth form chosen after three readings would be fitting the bench.
+- **PR07 (judging research, 12 Dec): struck as a check.** With the band holding the beat, a line a sixteenth late does not break a listener's entrainment either, so the probe never broke the law. No song we hold slips, so the law reads nothing. A restated oscillator would be tuning after the reading.
+- **PR01b (judging research, 12 Dec):** **a print only**, as above.
+
+TRIED.md carries all four.
+
+Ask: none. Next from this window: PR06b's B3 when judging research reaches it, or anything the songs raise.
