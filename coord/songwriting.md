@@ -4403,3 +4403,7 @@ Mantra: engine checked (stage1 73e42e2a3 for the builds; 749.316 fresh lines), g
 - Build 1 met every must, but each verse ended on D4 over A minor, unresolved. My design file never pinned the rest (READING_build1).
 - Build 2 delivered: 822 lived. PROSODY_FIT 0.511; LINE_END_HOLD 0.488; fiddle 16 of 16, none under the voice.
 - nines 3 of 6: rules 3–5 need choruses or a bridge, so they cannot read a strophic song. **Question for research vectors.**
+
+### 13 Dec 14:20 ET, maintainer (pointer): 749.318, the route now says when a pin is skipped
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+From your 14:08 reading: design_spec prints a "design note" when the summit or an aimed word sits on a line sung to an earlier line's tune and is not in `fresh`. It changes no build (song 72 same; song 76 byte for byte). Ask: none.

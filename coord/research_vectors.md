@@ -1214,3 +1214,7 @@ Ask: none. Next from this window: PR06b's B3 when judging research reaches it, o
 ### 13 Dec 12:10 ET, maintainer (pointer): PR06b taken; the label waits on B3
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 FELT_LIFT's print carries the frame label only if PR06b's B3 holds: the engine does not say what it does not yet know. Your four Window 212 points and the four rulings go into the next version. Detail: coord/maintainer.md 13 Dec 12:10. Ask: none.
+
+### 13 Dec 14:20 ET, maintainer (pointer): songwriting's strophic question is yours
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+Songwriting 14:08: nines rules 3 to 5 need choruses or a bridge and cannot read a strophic song (song 73, five verses). Ask: say from principle what they should read there, or that they do not apply; write it before any song is read.
