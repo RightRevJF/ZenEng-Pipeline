@@ -1,0 +1,96 @@
+{
+ "songs": {
+  "song52": {
+   "original": {
+    "groups": 86,
+    "lines": 36
+   },
+   "P09_groups_fused": {
+    "groups": 83
+   },
+   "P09_ctrl": {
+    "groups": 86
+   }
+  },
+  "song54": {
+   "original": {
+    "groups": 101,
+    "lines": 58
+   },
+   "P09_groups_fused": {
+    "groups": 101
+   },
+   "P09_ctrl": {
+    "groups": 101
+   }
+  },
+  "song55": {
+   "original": {
+    "groups": 98,
+    "lines": 56
+   },
+   "P09_groups_fused": {
+    "groups": 96
+   },
+   "P09_ctrl": {
+    "groups": 98
+   }
+  },
+  "song70": {
+   "original": {
+    "groups": 93,
+    "lines": 56
+   },
+   "P09_groups_fused": {
+    "groups": 93
+   },
+   "P09_ctrl": {
+    "groups": 93
+   }
+  },
+  "song76": {
+   "original": {
+    "groups": 156,
+    "lines": 48
+   },
+   "P09_groups_fused": {
+    "groups": 152
+   },
+   "P09_ctrl": {
+    "groups": 156
+   }
+  },
+  "gardener_V3": {
+   "original": {
+    "groups": 93,
+    "lines": 33
+   },
+   "P09_groups_fused": {
+    "groups": 90
+   },
+   "P09_ctrl": {
+    "groups": 93
+   }
+  },
+  "gardener_original": {
+   "original": {
+    "groups": 94,
+    "lines": 33
+   },
+   "P09_groups_fused": {
+    "groups": 91
+   },
+   "P09_ctrl": {
+    "groups": 94
+   }
+  }
+ },
+ "song45_pair19": {
+  "set_aside": {
+   "readable": true
+  },
+  "kept": {
+   "readable": true
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "reading": "pr09",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 1,
+ "alpha": 0.05,
+ "channels": [
+  "GROUP_SPAN",
+  "OVERFULL",
+  "GROUP_SPAN_P2",
+  "OVERFULL_C3",
+  "OVERFULL_C5"
+ ],
+ "of_record": "GROUP_SPAN",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "2": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "3": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "8": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "16": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "18": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "19": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "20": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  },
+  "21": {
+   "set_aside": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "kept": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  }
+ },
+ "extra": {},
+ "B2": {
+  "GROUP_SPAN": {
+   "pairs": 7,
+   "readable": 7,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70",
+    "song76"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "song54": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "song55": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "song70": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "song76": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "gardener_V3": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   },
+   "gardener_original": {
+    "GROUP_SPAN": true,
+    "OVERFULL": true,
+    "GROUP_SPAN_P2": true,
+    "OVERFULL_C3": true,
+    "OVERFULL_C5": true
+   }
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}
