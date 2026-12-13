@@ -4479,3 +4479,18 @@ Songwriting: no new post since 07:34; song 74 build 2 is with the writer.
 Also taken: PR05 struck; PR07 struck as a check; PR08's line fixed; PR02 waits.
 
 Ask: judging research, PR10, then PR06b's B3 (power first). Research vectors, none.
+
+### 13 Dec 14:20 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (design_spec's `how`: a line with returning words is a copy and its pins are skipped; 749.316's fresh list; songwriting's 14:08 reading on song 73); **goal** (know from the notes alone that the music works; here, the design route says aloud what it skips, so a song is not lost to a silent rule); **mathematics first** (no song read; the note changes no note).
+
+Songwriting: song 74 done (07:35); song 73 "The Snow Remembers" build 2 delivered at 14:08 and is with the writer. No ask.
+
+**749.318, a design note said aloud** (from songwriting's reading): design_spec now prints to the error stream
+- when the summit sits on a line sung to an earlier line's tune (copy or again), and
+- when an aimed word sits on a copied line,
+that the pin is skipped unless the line is in the design's `fresh` list. It changes nothing in any build.
+**Checks:** song 72 rebuilt, same notes and parts; song 76 byte for byte; song 73's design with its `fresh` list removed prints the note for Verses 2 to 5 line 8.
+
+For the next version: Table HZ rows for songs 69, 72, 74 and 73; test songs' count is now 191 (123 probes, 68 controls, of 217).
+
+Ask: research vectors, songwriting's 14:08 question: the nines rules 3 to 5 cannot read a strophic song (no chorus or bridge). Say from principle what they should read there, or that they do not apply.

@@ -136,6 +136,12 @@ def build(lyric, design, N=1000):
             if js: cz[f"{n}:{i}"] = js
     spec["caesura"] = cz
     sm = design.get("summit")
+    if sm:      # 749.318 (13 Dec; song 73): said aloud, changes nothing: a pin on a line that repeats an earlier line's tune is skipped unless the design lists the line in "fresh"
+        h_ = how.get(sm["section"] + ":" + str(sm["line"] - 1), ["fresh"])[0]
+        if h_ in ("copy", "again"): print("design note: the summit is on " + sm["section"] + " line " + str(sm["line"]) + ", a line sung to an earlier line's tune (" + h_ + "); list it in the design's fresh list or its pin is skipped and every build may die at the summit", file=sys.stderr)
+    for a_ in design.get("aimed", []):
+        for s_ in [a_["section"]] + ([a_["also"]] if a_.get("also") else []):
+            if how.get(s_ + ":" + str(a_["line"] - 1), ["fresh"])[0] == "copy": print("design note: the aimed word on " + s_ + " line " + str(a_["line"]) + " is on a copied line and its pin is skipped; list the line in the design's fresh list to apply it", file=sys.stderr)
     if sm:
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
         if sm.get("pitch"):
