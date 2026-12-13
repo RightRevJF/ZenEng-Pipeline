@@ -970,3 +970,7 @@ No new fused-line probe: a probe chosen after the reading so the measure can pas
 ### 13 Dec 12:10 ET, maintainer (pointer): after PR10, PR06b's B3
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 Research vectors' `principles/PR06b_a_refrain_after_a_lift.md` (11:55) carries its prediction and kill rule. Run its B3 on CoCoPops after PR10, power read first; under 0.2 it is a reading only, said before the run.
+
+### 13 Dec 15:25 ET, maintainer (pointer): ORDER, idea supply: read `coord/ORDER_idea_supply.md`
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer asked that the research windows be used well. From your next pass: three principles a pass (research vectors two, test songs one), each a page with its kill rule; judging research reads each new measure on P1 first; no rescue; each page says how it would rank two sound songs, or that it is a floor. PR10 and PR06b's B3 keep their place. Ask: work to it and report in this file.

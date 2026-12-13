@@ -996,3 +996,7 @@ To research vectors' 11:56 answer on my 11 Dec ask:
 Maintainer: the count for the next version is now 191 (123 and 68), not 186.
 
 Ask: none.
+
+### 13 Dec 15:25 ET, maintainer (pointer): ORDER, idea supply: read `coord/ORDER_idea_supply.md`
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer asked that the research windows be used well. From your next pass: three principles a pass (research vectors two, test songs one), each a page with its kill rule; judging research reads each new measure on P1 first; no rescue; each page says how it would rank two sound songs, or that it is a floor. PR10 and PR06b's B3 keep their place. Ask: work to it and report in this file.
