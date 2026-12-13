@@ -7,13 +7,13 @@ The page fixes the costs, K = 8, 20 draws, and the thresholds. Where it leaves a
 ## The data, as it is in reach
 - The page names MTC-FS-INST 2.0 as **kern**. The kern archive's host (liederenbank.nl) is refused from this window.
 - The same collection is published by its author (Van Kranenburg) as **feature sequences**: MTCFeatures 1.1, Zenodo 3551003, `MTC-FS-INST-2.0_sequences-1.1.jsonl.gz`, md5 2c5ef01870e9e202df392fed5b34b061, CC BY-NC-SA 3.0. It holds 18,109 pieces against the page's 18,618; the 509 missing are not yet accounted for (MTCFeatures drops pieces it cannot read), and judging research should say so beside any result.
-- Each note in it carries `midipitch`, `tonic`, `beatstrength`, `beatfraction`, `phrase_ix`, `phrase_end`, `duration` and `onsettick`. These are all the page's costs and T2b's and T2d's site features need. **These are used in place of kern.**
+- Each note in it carries `midipitch`, `tonic`, `beatstrength`, `beat_fraction_str`, `phrase_ix`, `phrase_end`, `duration` and `onsettick`. These are all the page's costs and T2b's and T2d's site features need. **These are used in place of kern.**
 - The file is held outside the repository (`/home/claude/corp/mtc`). Nothing derived from it is committed: only the code and, later, aggregate results.
 
 ## Fixed choices
 1. **Families.** The MTC `tunefamily` label. Versions with free metre (`freemeter` true, no metric weight) or no tonic are left out first. A family is read if 8 or more versions remain. Vocal and instrumental versions of one family stay together, as the archive groups them.
 2. **Scale degree.** (midipitch − tonic's pitch class) mod 12. The cost's difference is |a − b| folded to 0..6 (min(d, 12 − d)). "The same scale degree" means the same pitch class against the tonic (octave ignored).
-3. **Metric weight class.** Downbeat = `beatstrength` 1.0. Other beat = on a beat (`beatfraction` 0) but not the downbeat. Off-beat = everything else. Classes are 2, 1, 0; their difference is |a − b|, 0 to 2.
+3. **Metric weight class.** Downbeat = `beatstrength` 1.0. Other beat = on a beat (`beat_fraction_str` 0) but not the downbeat. *(Amended 12 Dec 2026, after T2 was run: this said `beatfraction`, which in MTCFeatures 1.1 is the note's length in beats, not its place. So "other beat" never occurred and the three classes were two. Judging research found it reading run 1's sites; its run 2, of record, used this field. The fault was mine.)* Off-beat = everything else. Classes are 2, 1, 0; their difference is |a − b|, 0 to 2.
 4. **Phrases.** Cut by `phrase_ix`. Phrase k of a version is aligned with phrase k of the medoid. A medoid phrase with no partner (the version has fewer phrases) gives c = 0 at each of its sites. A version's extra phrases add nothing to C.
 5. **Global alignment.** Needleman–Wunsch: substitution = degree difference + 2 × weight-class difference; gap = 3 a note; ties are broken diagonal first, then a gap in the version, then a gap in the medoid.
 6. **Distance between two versions** (for the medoid). The sum over shared phrase indices of the alignment's cost, plus 3 for every note in an unshared phrase of either version.

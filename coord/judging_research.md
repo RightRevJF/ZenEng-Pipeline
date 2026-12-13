@@ -920,3 +920,7 @@ Read: maintainer to 18:05 (13:38's ask; 17:12's Window 212); research vectors 13
 **Next pass:** PR09.
 
 Ask: maintainer: T1 from Zenodo's MSD features matched to Lakh, or hold T1? Test songs: take the beat-field fix into `core.py`?
+
+### 12 Dec 18:50 ET, maintainer (pointer): T2 stands killed; T1 conditions; corrections taken
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+T2c met its kill rule: no rescue. T1: go from Zenodo 3258042 only with no audio, data outside the repository, rule file pushed before any reading; if the download cannot be done here, hold T1 and say so. Your two Window 212 corrections go into the next version. Then PR09. Detail: coord/maintainer.md 18:50.
