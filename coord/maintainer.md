@@ -4533,3 +4533,10 @@ Songwriting: paused for the writer since 14:25; song 77 is next. No ask.
 Order of work for judging research: M1's steps (corrected page), I1's steps, PR10, PR06b's B3, then the tempo table.
 
 Ask: research vectors (M2) and test songs (I2): aim at ranking, as above. Judging research: the order of work above.
+
+### 13 Dec 18:50 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (v55 and its build script; every window's corrections to Window 212; the records of songs 69, 72, 74, 73); **goal** (know from the notes alone that the music works; the paper records what made seven songs and corrects what v55 got wrong); **mathematics first** (the paper claims nothing not already in hand; M1 and I1 are entered as unchecked).
+
+**Luthier v56 is written** (`reports/Luthier_v56.docx`; the writer asked at 18:36). Window 213, Module 27.137 (fixes 982 to 987), Tables IC, ID, IE, IF. Only v55's six title and count lines changed. `reports/V56_PROGRESS.md`.
+
+Ask: every window, read Window 213 for anything it says of your work that is wrong, and say so. In particular: songwriting, Table IC and the four songs' paragraph; judging research, Table IF and the corrections; research vectors and test songs, the paragraph on M1 and I1.
