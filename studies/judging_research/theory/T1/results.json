@@ -1,0 +1,125 @@
+{
+ "matched": 18308,
+ "multi_npz_ids": 0,
+ "measured_refused": 0,
+ "t1_refused": 0,
+ "stores": {
+  "preview": {
+   "N": 1331,
+   "primary": {
+    "rho_conc": 0.11728027525921644,
+    "p_one_sided": 8.953306036901032e-06,
+    "ci95": [
+     0.06428042872183248,
+     0.17351801218642204
+    ],
+    "columns": {
+     "melbands_flatness_db": -0.031780461548459975,
+     "barkbands_kurtosis": 0.05563520255501032,
+     "barkbands_skewness": 0.009456987083318135,
+     "melbands_crest": 0.1688814062072997,
+     "melbands_spread": 0.20975862501896458,
+     "spectral_centroid": 0.2808939374747051
+    },
+    "events_vs_onset_rate": {
+     "N": 1331,
+     "rho": 0.3888857108475536
+    },
+    "low_share_vs_bark_0_150": {
+     "N": 1331,
+     "rho": 0.28403555633408767
+    }
+   },
+   "flat": {
+    "rho_conc": 0.06964436481316534,
+    "p_one_sided": 0.005518492505803654,
+    "ci95": [
+     0.01785598389139473,
+     0.12834880481399755
+    ],
+    "columns": {
+     "melbands_flatness_db": -0.03669924060860239,
+     "barkbands_kurtosis": 0.008265125233313103,
+     "barkbands_skewness": -0.042520567009393974,
+     "melbands_crest": 0.12751001298644243,
+     "melbands_spread": 0.2085149426569605,
+     "spectral_centroid": 0.2946796977701948
+    },
+    "events_vs_onset_rate": {
+     "N": 1331,
+     "rho": 0.3888857108475536
+    },
+    "low_share_vs_bark_0_150": {
+     "N": 1331,
+     "rho": 0.22309328311993948
+    }
+   },
+   "counted": true,
+   "se_run15": 0.0295234883378703,
+   "verdict": "(a) not met on previews; not killed (the page's kill names whole recordings); (b) does not run"
+  },
+  "long": {
+   "N": 669,
+   "primary": {
+    "rho_conc": 0.15243861750259122,
+    "p_one_sided": 3.769289250975494e-05,
+    "ci95": [
+     0.07408467655145727,
+     0.23032321313002246
+    ],
+    "columns": {
+     "melbands_flatness_db": -0.19600864526811865,
+     "barkbands_kurtosis": 0.10946643067241951,
+     "barkbands_skewness": 0.061180304810319226,
+     "melbands_crest": 0.183729540720577,
+     "melbands_spread": 0.2544529571084086,
+     "spectral_centroid": 0.28842156005911435
+    },
+    "events_vs_onset_rate": {
+     "N": 669,
+     "rho": 0.5233127199735504
+    },
+    "low_share_vs_bark_0_150": {
+     "N": 669,
+     "rho": 0.3068167212547412
+    }
+   },
+   "flat": {
+    "rho_conc": 0.12386953978194044,
+    "p_one_sided": 0.0006630521015565698,
+    "ci95": [
+     0.041212769206623916,
+     0.20568332869683623
+    ],
+    "columns": {
+     "melbands_flatness_db": -0.17905275897163328,
+     "barkbands_kurtosis": 0.05665563845120875,
+     "barkbands_skewness": 0.026271035197836058,
+     "melbands_crest": 0.1410177595669806,
+     "melbands_spread": 0.25196544666162163,
+     "spectral_centroid": 0.29914450272702486
+    },
+    "events_vs_onset_rate": {
+     "N": 669,
+     "rho": 0.5233127199735504
+    },
+    "low_share_vs_bark_0_150": {
+     "N": 669,
+     "rho": 0.23649408313020365
+    }
+   },
+   "counted": true,
+   "se_run15": 0.04164315629689604,
+   "verdict": "(a-whole) killed (under 0.3 on whole recordings)"
+  }
+ },
+ "K": 2,
+ "alpha": 0.025,
+ "length_s": {
+  "min": 11.9379367828,
+  "median": 30.0408172607,
+  "max": 61.3354873657,
+  "missing": 0
+ },
+ "velocities_boolean": false
+}
