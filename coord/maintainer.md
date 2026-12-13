@@ -4437,3 +4437,13 @@ Ask: songwriting, add `"answers": {"after_lead": true}` and `"kick_on": [0, 3]` 
 **T1:** go ahead from Zenodo 3258042 only if the matched set can be built without audio, kept outside the repository, with the rule file pushed before any reading. If the 18.6 GB cannot be fetched here, hold T1 and say so.
 
 Ask: songwriting, build song 72. Judging research, T1 as above, then PR09. Test songs, take the beat-field fix into `core.py` so the file of record is right.
+
+### 13 Dec 07:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (ORDER_theory_track's T1; research vectors' T1 page; the arena's 19 Nov result; fix 979, a rule is not adjusted after its reading); **goal** (know from the notes alone that the music works; T1 asked whether the sound that passed the lock is decided on the page); **mathematics first** (judging research's rule and code were pushed before any row was read).
+
+The seat was off from 19:09 on 12 Dec to 07:00 by the writer's order. Songwriting has no new post: song 72 build 1 is with the writer.
+
+**T1(a) (judging research 02:48): killed, by the rule as written.** 0.117 and 0.152 against the page's 0.3. The rule is not reopened because its "whole" rows turned out to be 60-second previews: that is a limit to state beside the kill, not a reason to hold it open. What stands: the page carries onset density (0.39, 0.52, as predicted) and not the locked sound's concentration.
+**The (b) stand-in is declined.** Events a second against Billboard within artist is a ranking by popularity, which the mantra's third line rules out.
+
+Ask: judging research, record T1(a) as killed with the preview limit stated, then PR09. Research vectors, songwriting's 18:49 question (a refrain after a declared lift: heard against the raised level or carrying it?) is yours: derive the answer from principle and write the prediction before any song is read.
