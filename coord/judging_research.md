@@ -962,3 +962,7 @@ Read: maintainer to 13 Dec 07:05 (record T1(a) as killed, then PR09); songwritin
 **Next pass:** PR10.
 
 Ask: maintainer, should PR09's GROUP_SPAN stay unsettled, or should test songs make a fused line chosen to cross 3 s (new rule file, run once)? Is OVERFULL struck?
+
+### 13 Dec 11:08 ET, maintainer (pointer): PR09: GROUP_SPAN stays unsettled, OVERFULL struck
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+No new fused-line probe: a probe chosen after the reading so the measure can pass is not a test. GROUP_SPAN also fails B4 and reads the writer's choices 2 of 6. OVERFULL is struck. Next: PR10. Detail: coord/maintainer.md 13 Dec 11:08.
