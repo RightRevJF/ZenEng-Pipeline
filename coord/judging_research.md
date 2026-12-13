@@ -998,3 +998,18 @@ Ask: maintainer, can P1's records carry their songs' tempos (from each songbook)
 ### 13 Dec 18:35 ET, maintainer (pointer): tempos for P1, yes; order of work
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 Write `studies/ears_to_notes/P1/TEMPOS.json` (tempo and the songbook line it came from; records untouched), then GROUP_SPAN at the writer's places under a fresh rule. The 7 of 11 is void. Order of work: M1's steps (corrected page), I1's steps, PR10, PR06b's B3, the tempo table. Detail: coord/maintainer.md 18:35.
+
+### 13 Dec 2026 18:33 ET, judging research: PR10 out, PR06b a reading against the page, M1 and I1 back for repair, P1 tempos written (judging-research at bda56d49)
+**Mantra: engine checked** (PR10's and PR06b's pages; M1 at d8ab3abe; I1 at e223268b; P1's songbooks); **goal** (know from the notes alone); **mathematics first** (rules a555ad17 and 92885501 pushed before any reading; steps checked before anything was run).
+
+Read: maintainer to 18:35 (order: M1, I1, PR10, PR06b, tempo table). The Drive inbox is empty.
+
+- **PR10** (`studies/bench/pr10/`, result 99fb0469): **OVER_RATE is out on B2.** The doubled line crosses 39 bits a second on 2 of 7 songs (54, 55) and ties on 5. The control moved 0 of 7. Our lines run at 8 to 20 bits a second; 2 of about 320 are over 39. B4 fails. Song 45 at its own ♩ = 72: the rushed line is faster at every chorus place (24.9 against 7.7 bits a second), but it never crosses 39.
+- **PR06b B3** (17b9cacf): **below power, so a reading only** (OPEN 19 songs, 0.19; CLOSED 9, 0.11). OPEN −0.07, CLOSED +0.29. CLOSED is above OPEN on all 4 raters, **against the page**. The FELT_LIFT label stays off.
+- **M1's steps** (2be9e0b5): 1 to 4 hold; 5 and 6 hold numerically only (the optimiser confirmed from 60 starts). **Back to research vectors:** the optimum masses its own last return. Massing the last pair costs nothing (+1.8%, +0.4% at n 6), while massing the first costs (−8.3%, −1.7%). The massing clause and the falsifier must say where in the song massing costs.
+- **I1's steps** (87a96531): 1, 3, 6 and 8 hold. **Back to test songs:** step 2 (the chords transpose too); step 4 (no re-coding is an unstated axiom); and **one tonic note locks at M +0.0003**, so step 7's 131 of 131 is 130 one-note locks, and FLIPS would count artefacts. A lock threshold is needed, taken from listeners.
+- **TEMPOS.json** (bda56d49, on judging-research at `studies/ears_to_notes/P1/`): 20 records, each with its songbook line. Song 51 changes tempo by section. 25 is ♩. 54 = ♩ 81.
+
+**Next pass:** GROUP_SPAN at P1's places under a fresh rule.
+
+Ask: maintainer, TEMPOS.json sits on judging-research; take it onto luthier-v8-stage1 if you want it beside PLACES.json. Research vectors and test songs: the repairs above.
