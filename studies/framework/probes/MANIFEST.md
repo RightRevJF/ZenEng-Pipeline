@@ -5,10 +5,10 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song | P01_band s1 | P01_band s2 | P01_band_ctrl s1 | P01_band_ctrl2 s1 | P01_fourth s1 | P01_fourth s2 | P01_fourth_ctrl s1 | P02_plain s1 | P02_chromatic s1 | P02_ctrl_transpose s1 | P03_ctrl s1 | P04_deceptive s1 | P04_deceptive s2 | P04_ctrl s1 | P05_repeat s1 | P05_repeat s2 | P05_shuffle s1 | P05_shuffle s2 | P05_tempo_ctrl s1 | P01b_N1 s1 | P01b_N2_up s1 | P01b_N2_down s1 | P06_refrain_low s1 | P07_line_late s1 | P07_synco_ctrl s1 | P08_leap_continued s1 | P08_step_ctrl s1 | P09_groups_fused s1 | P09_ctrl s1 | P10_double s1 | P10_slow_ctrl s1 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | song52 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| song54 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ |
-| song55 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ |
-| song70 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ |
-| song76 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song54 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| song55 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song70 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| song76 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
 | gardener_V3 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
 | gardener_original | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
@@ -72,8 +72,8 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song54 | PR06 | P06_refrain_low | 1 | yes | Chorus 3 (refrain 3 of 4): 75 sung notes down 3 semitones |
 | song54 | PR07 | P07_line_late | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 981); every onset 3 ticks late |
 | song54 | PR07 | P07_synco_ctrl | 1 | no | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 978); 0 stressed on-beat notes anticipated an eighth; 1 skipped (no room) |
-| song54 | PR08 | P08_leap_continued | 1 | no | Chorus 1, line 3 (8 notes, from tick 1254): every leap already continues or repeats |
-| song54 | PR08 | P08_step_ctrl | 1 | no | Chorus 1, line 3 (8 notes, from tick 1254): no step after a step away from a leap |
+| song54 | PR08 | P08_leap_continued | 1 | yes | Verse 4, line 4 (10 notes, from tick 4794): 1 note(s) after a leap turned to continue it |
+| song54 | PR08 | P08_step_ctrl | 1 | no | Verse 4, line 4 (10 notes, from tick 4794): no step after a step away from a leap |
 | song54 | PR09 | P09_groups_fused | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (9 notes, from tick 210); rests removed, lengths evened |
 | song54 | PR09 | P09_ctrl | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (9 notes, from tick 210) up a whole tone |
 | song54 | PR10 | P10_double | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 978) at twice the speed |
@@ -103,8 +103,8 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song55 | PR06 | P06_refrain_low | 1 | yes | Chorus 2 (refrain 2 of 3): 69 sung notes down 3 semitones |
 | song55 | PR07 | P07_line_late | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 975); every onset 3 ticks late |
 | song55 | PR07 | P07_synco_ctrl | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 972); 1 stressed on-beat notes anticipated an eighth; 1 skipped (no room) |
-| song55 | PR08 | P08_leap_continued | 1 | no | Verse 1, line 3 (7 notes, from tick 486): every leap already continues or repeats |
-| song55 | PR08 | P08_step_ctrl | 1 | no | Verse 1, line 3 (7 notes, from tick 486): no step after a step away from a leap |
+| song55 | PR08 | P08_leap_continued | 1 | yes | Verse 1, line 7 (9 notes, from tick 855): 1 note(s) after a leap turned to continue it |
+| song55 | PR08 | P08_step_ctrl | 1 | yes | Verse 1, line 7 (9 notes, from tick 855): the step after note 2 reversed |
 | song55 | PR09 | P09_groups_fused | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (8 notes, from tick 192); rests removed, lengths evened |
 | song55 | PR09 | P09_ctrl | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (8 notes, from tick 192) up a whole tone |
 | song55 | PR10 | P10_double | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (4 notes, from tick 972) at twice the speed |
@@ -134,8 +134,8 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song70 | PR06 | P06_refrain_low | 1 | yes | Chorus 3 (refrain 3 of 4): 53 sung notes down 3 semitones |
 | song70 | PR07 | P07_line_late | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1287); every onset 3 ticks late |
 | song70 | PR07 | P07_synco_ctrl | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1284); 2 stressed on-beat notes anticipated an eighth; 1 skipped (no room) |
-| song70 | PR08 | P08_leap_continued | 1 | no | Verse 1, line 0 (7 notes, from tick 432): every leap already continues or repeats |
-| song70 | PR08 | P08_step_ctrl | 1 | no | Verse 1, line 0 (7 notes, from tick 432): no step after a step away from a leap |
+| song70 | PR08 | P08_leap_continued | 1 | yes | Verse 1, line 4 (7 notes, from tick 720): 1 note(s) after a leap turned to continue it |
+| song70 | PR08 | P08_step_ctrl | 1 | yes | Verse 1, line 4 (7 notes, from tick 720): the step after note 2 reversed |
 | song70 | PR09 | P09_groups_fused | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 432); rests removed, lengths evened |
 | song70 | PR09 | P09_ctrl | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 432) up a whole tone |
 | song70 | PR10 | P10_double | 1 | yes | the first line of the first refrain: Chorus 1, line 0 (10 notes, from tick 1284) at twice the speed |
@@ -165,8 +165,8 @@ Rule and predictions: `PREDICTION.md` (committed before any copy). Made by `prob
 | song76 | PR06 | P06_refrain_low | 1 | no | 0 refrain(s): no middle refrain |
 | song76 | PR07 | P07_line_late | 1 | yes | the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 219); every onset 3 ticks late |
 | song76 | PR07 | P07_synco_ctrl | 1 | yes | the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 210); 1 stressed on-beat notes anticipated an eighth; 2 skipped (no room) |
-| song76 | PR08 | P08_leap_continued | 1 | no | Verse 1, line 4 (8 notes, from tick 504): every leap already continues or repeats |
-| song76 | PR08 | P08_step_ctrl | 1 | yes | Verse 1, line 4 (8 notes, from tick 504): the step after note 5 reversed |
+| song76 | PR08 | P08_leap_continued | 1 | yes | Verse 1, line 7 (7 notes, from tick 720): 2 note(s) after a leap turned to continue it |
+| song76 | PR08 | P08_step_ctrl | 1 | no | Verse 1, line 7 (7 notes, from tick 720): no step after a step away from a leap |
 | song76 | PR09 | P09_groups_fused | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 216); rests removed, lengths evened |
 | song76 | PR09 | P09_ctrl | 1 | yes | the first line of 6 notes (none has a rest inside): Verse 1, line 0 (7 notes, from tick 216) up a whole tone |
 | song76 | PR10 | P10_double | 1 | yes | the first sung line (no refrain): Verse 1, line 0 (7 notes, from tick 216) at twice the speed |
