@@ -32,3 +32,5 @@ Rank is by the sharpness of the check on notes (an exact, cheap probe or a direc
 | [PR05b](PR05b_learning_progress_as_predictive_information.md) | Progress as the information an event gives about the next (Abdallah and Plumbley), under Bayesian averaging over Markov orders with the listener's memory decay (PPM-Decay's constants; w∞ at 0.1 and 0.3). Never negative; zero for noise and for a learned cell, checked on made-up sequences in `code/pr05b_pir.py`. |
 
 **The listener's constants, read 11 Dec:** [CONSTANTS.md](CONSTANTS.md). Gaps: PR02's β (figures only), PR03's stressed-to-unstressed ratio, PR07's β, PR08's weights. PR02 is held, not run, until its β is read.
+
+**13 Dec:** [PR06b](PR06b_a_refrain_after_a_lift.md), a refrain after a declared lift: carried after a lift that departs (read against earlier refrains, its arrival the release), spent after a lift that arrives (a coda, no height law). Prediction on CoCoPops with its kill, before any song is read.

@@ -90,11 +90,21 @@ Yardstick G: Spotify popularity in 2021 within era, and SecondHandSongs covers w
 | PR05, maintainer's forward form, PR05b (way 4 again) | **Three failures of the repeat probe** (2 of 7; 3 of 7); PR05b's orders collapse onto one within a quarter of a song |
 | PR06 felt lift against the adaptation level | **Passes its probe at home (6 of 6) and away (0.80, 52 of 65; control 0 of 77)**; B3 right way, under power; FELT_LIFT a print |
 | PR07 the beat entrained | **Out as written**: the oscillator follows a shifted line |
-| PR08, PR09, PR10 | **Not yet run** (PR09 next) |
+| PR08 | **Not yet run** |
+| PR09 the present and chunks | **GROUP_SPAN unsettled** (5 of 7, 2 ties; control 0 of 7; B4 fails; writer's choices 2 of 6); no new probe to be made after the reading. **OVERFULL struck** (0 at every P1 place; 0 of 5) |
+| PR10 the words' rate | **Not yet run** (next) |
+| PR06b a refrain after a declared lift | **Derived 13 Dec, not run**: carried after a departing lift, spent after an arriving one; B3 prediction with kill |
+
+## 8b. The theory track (12 to 13 Dec)
+
+| Item | How it ended |
+|---|---|
+| **T1** the spectrum computed from the page | **(a) killed** by its rule: computed against measured concentrated_spectrum 0.117 (30 s previews, 1,331) and 0.152 (60 s previews, 669), under 0.3. Limit stated: no whole recordings were available, the "whole" rows were 60 s previews. By column the centroid, spread and low share carried 0.21 to 0.31; Bark moments near 0; flatness the wrong way. **Events a second against onset rate 0.39 and 0.52, as predicted: the page carries onset density, not the locked concentration.** (b) not run: G and the locked half are gone; the Billboard stand-in declined |
+| **T2** the small fixed core | On 239 MTC families: **T2a met** (88% sharper than the scatter null) **but conservation is graded, one hump**, about half of all sites in the middle; T2b short (downbeats 1.90, phrase ends 1.11; the first downbeat 12.1, not counted); **T2c killed** (sharpness against family size −0.09, p .16); T2d not run. **Killed; no rescue** |
+| The arena's data | **Gone**: it lived only in the 19 Nov container; none was committed |
 
 ## 9. This window's recipes proposed and not yet run
 
-T1 (`T1_from_the_page_to_the_sound.md`, the arrangement's computed spectrum, kill rules written 12 Dec) awaits the matched rows.
 
 
 Vector 64 (texture change at section boundaries); vector 65's first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION); vector 66's T1 to T6 (T1 salience rank, T2 first hearings, as J6 covariates); vector 67's events E1 to E14; vector 68's family (RUN_PER_PART, WHO_CARRIES_CHANGE, NEWNESS_SHAPE, SONG_LEARNS_ITSELF: the last is way 4's family and should not be run as new).
