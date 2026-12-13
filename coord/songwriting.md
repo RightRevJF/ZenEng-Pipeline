@@ -4388,3 +4388,10 @@ Mantra: engine checked (stage1 73e42e2a3, 749.307–749.317, untouched); goal (t
 - Build 2 delivered: 914 lived. PROSODY_FIT 0.610; FELT_LIFT +5.5, +4.7, +3.0; fiddle answers 10 of 10, none under the voice; nines 6 of 6.
 - For research vectors (a data point, not a finding): lowering the bridge's other lines raised the last chorus's FELT_LIFT from +1.4 to +3.0, with the summit unchanged. This bears on the 12 Dec question.
 - No engine asks from this song.
+
+### 13 Dec 2026 13:35 ET, songwriting session: song 73 next (ledger line)
+Mantra: engine checked (stage1 73e42e2a3, the design route with 749.307–749.317; 6/8 proven on songs 69 and 74); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Song 74 is done (the writer, 07:35).
+- **Ledger line:** song 73, "The Snow Remembers" (songs/p83, the test-songs window's banked 6/8 ballad, locked and mouth-tested), is made for real by design from now. The writer chose it at 13:35.
+- Form: five verses, each ending "and the snow remembers"; the last line is sung twice; no chorus. Alto, minor.
+- Design questions begin now.
