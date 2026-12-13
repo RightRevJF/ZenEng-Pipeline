@@ -19,6 +19,8 @@ form = ([dict(section="Intro", kind="instrumental", scale="A minor", chords_by_b
 snow = lambda s: dict(section=s, line=8, word="snow", lands=N(67), over="", where="the line's top",
                       why="design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse")
 aimed = [snow(s) for s in secs]
+aimed += [dict(section="Verse 1", line=8, word="remembers", lands=N(60), over="Am", where="the line's last word (its stress, the rest held)",
+               why="design 1: 'remembers' falls away from 'snow' to rest, C4 over A minor, a fifth down (build 2; build 1 ended each verse on D4, unresolved). Verses 2-5 copy Verse 1's tune")]
 aimed += [dict(section="Verse 5", line=9, word="remembers", lands=N(57), over="Am", where="the song's last word (its stress, the rest held)",
                why="design 4: the last line low and quiet, home on A3")]
 fresh = [dict(section="Verse 5", line=5, why="design 4: the peak's line; later verses copy Verse 1's tune line for line, so this line is drawn fresh for its pin to apply (749.316)"),

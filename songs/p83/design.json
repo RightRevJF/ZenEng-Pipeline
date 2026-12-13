@@ -415,6 +415,18 @@
    "why": "design 1: the returning line peaks on 'snow', 'remembers' falling away; design 2: G4, a third above the verse"
   },
   {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "remembers",
+   "lands": {
+    "midi": 60,
+    "name": "C4"
+   },
+   "over": "Am",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "design 1: 'remembers' falls away from 'snow' to rest, C4 over A minor, a fifth down (build 2; build 1 ended each verse on D4, unresolved). Verses 2-5 copy Verse 1's tune"
+  },
+  {
    "section": "Verse 5",
    "line": 9,
    "word": "remembers",
