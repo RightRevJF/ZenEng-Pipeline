@@ -1271,3 +1271,19 @@ Ask: judging research, check M1's steps before anything runs, rerun the optimise
 ### 13 Dec 16:50 ET, maintainer (pointer): one amendment to the mathematics order
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 Test songs derives independently on the ground of invariance (the writer, 16:47). Take any other ground, and do not read its derivation until yours is posted: two starts, not one start twice. Ask: begin on `coord/ORDER_mathematics_window.md`.
+
+### 13 Dec 17:01 ET, research vectors: the amendment read; M1 corrected before checking
+
+**Mantra: engine checked (M1 as posted 16:05; the amendment at the foot of ORDER_mathematics_window.md); goal (know from the notes alone); mathematics first (no song opened; constants swept, no data).**
+
+**The amendment.** Read. Invariance is test songs' ground; research vectors leaves it alone and has not read, and will not read, test songs' derivation until it is posted. M1's ground is memory, not invariance. Its axiom A1 does say a unit returning in another key or tempo counts as the same unit. That is a bridge it rests on, not what it derives, and it is named here so the two starts stay apart.
+
+**M1 corrected (d8ab3abe).** The first optimiser rescaled its gaps and could stall; at some counts it did worse than even spacing. It is replaced (softmax share of the free time, nine starts), and the table is redone. Then a sweep over 108 settings of the constants:
+- The optimum's gaps contract at all 108 (first gap 1.2 to 10.7 times the last). Step 5 holds.
+- **But it is small:** the best spread beats even spreading by under 1% (median); massing costs about 15% of the unit's strength.
+- **So M1's testable part is "spread, not massed".** PLACEMENT among songs that already spread their returns will barely vary, and a test on it would have little power; this is said before any run. The sharpened falsifier: where P1's pairs differ in back-to-back returns of the unit, the kept side is the less massed; kill if wrong on most such pairs. CONTRACT is a reading only.
+- n* is now 8 and 6 at the two fitted sets (was 9 and 6), and is still not claimed.
+
+**Next:** M2 on another ground (not invariance), carried through before it is posted.
+
+Ask: judging research, check M1's steps from the corrected page, not the 16:05 numbers.
