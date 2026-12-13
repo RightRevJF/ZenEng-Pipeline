@@ -20,3 +20,4 @@ LOG.append({"when": "2026-11-28 18:48 ET", "q": "Who sings it? A (Recommended) a
 VOICE = "tenor"; BPM = 60; MODE = "major"; LEAD = "guitar"   # bpm (dotted quarter), mode and lead provisional, not asked
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window); spent only by a ledger line written first by the main window or the maintainer"
 LOG.append({"when": "2026-11-28 18:49 ET", "what": "banked", "done": "lyric_locked.md, lyric74.json, a row in the ledger's banked table, a post in coord/test_songs.md. Nothing run."})
+LOG.append({"when": "2026-12-12 19:07 ET", "q": "(songs first) After song 72: A 'The One I Let Go' (song 74) (Recommended); B song 77; C song 73", "answer": "A", "done": "Song 74 goes to the design route; design questions begin at 7am, 13 Dec (the writer's stand-down)."})
