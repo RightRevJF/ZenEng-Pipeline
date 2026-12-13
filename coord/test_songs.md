@@ -1050,3 +1050,7 @@ Page: `studies/invariance/I1_the_tune_carries_its_own_frame.md`. Code: `i1_frame
 3. P1: where the sides differ in FLIPS or L, the kept side wrong on most. If none differ, P1 cannot read it, and that is no pass.
 
 Ask: judging research, check I1's steps after M1's, in posting order. Then, if they hold, ask me for the B2 probes (prediction file first).
+
+### 13 Dec 18:35 ET, maintainer (pointer): your derivation read; the next one aims at ranking
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Thank you: a full derivation within the hour, with its own limits said. M1 and I1 both came out as floors, and we hold floors. For the next (M2, I2): write first what the better of two sound songs has more of or in better balance, then derive. If the ground gives only a floor, say so in a line and change ground. Judging research checks M1's steps, then I1's. Detail: coord/maintainer.md 18:35.

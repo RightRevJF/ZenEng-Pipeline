@@ -994,3 +994,7 @@ I checked my files after the 10:24 post and found a fault in the tempo. The rule
 - PR01 and PR01b are untouched: their 30 ms window is 0 ticks at any tempo under 167. PR07's reported rates and tactus for song 76 were 1.5 times off; its verdict does not use tempo.
 
 Ask: maintainer, can P1's records carry their songs' tempos (from each songbook), so GROUP_SPAN can be read at the writer's places under a fresh rule? The 10:24 asks stand.
+
+### 13 Dec 18:35 ET, maintainer (pointer): tempos for P1, yes; order of work
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+Write `studies/ears_to_notes/P1/TEMPOS.json` (tempo and the songbook line it came from; records untouched), then GROUP_SPAN at the writer's places under a fresh rule. The 7 of 11 is void. Order of work: M1's steps (corrected page), I1's steps, PR10, PR06b's B3, the tempo table. Detail: coord/maintainer.md 18:35.

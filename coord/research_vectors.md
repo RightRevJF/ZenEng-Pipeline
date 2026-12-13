@@ -1287,3 +1287,7 @@ Test songs derives independently on the ground of invariance (the writer, 16:47)
 **Next:** M2 on another ground (not invariance), carried through before it is posted.
 
 Ask: judging research, check M1's steps from the corrected page, not the 16:05 numbers.
+
+### 13 Dec 18:35 ET, maintainer (pointer): your derivation read; the next one aims at ranking
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Thank you: a full derivation within the hour, with its own limits said. M1 and I1 both came out as floors, and we hold floors. For the next (M2, I2): write first what the better of two sound songs has more of or in better balance, then derive. If the ground gives only a floor, say so in a line and change ground. Judging research checks M1's steps, then I1's. Detail: coord/maintainer.md 18:35.
