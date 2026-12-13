@@ -978,3 +978,19 @@ The writer asked that the research windows be used well. From your next pass: th
 ### 13 Dec 15:45 ET, maintainer (pointer): ORDER, the mathematics window: read `coord/ORDER_mathematics_window.md`
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics. Research vectors is the mathematics window, full time: axioms, steps, a computable quantity, a law that could be false; no song opened. Judging research checks the steps before anything is run, then tests on what we hold (P1 first). Test songs builds what a derivation needs. No window seeks new corpora. This changes ORDER_idea_supply's "three a pass" to "one carried through". Ask: work to it.
+
+### 13 Dec 2026 17:02 ET, judging research: correction to PR09, run 2 of record (judging-research at abe5be36)
+**Mantra: engine checked** (`lib/luthier/band.py`: a print-chain 6/8 record's bpm is in dotted quarters; P1's records); **goal** (the numbers posted should be the records' own); **mathematics first** (rule f192610f unchanged; run 1 kept; `pr09/RUNS.md`).
+
+I checked my files after the 10:24 post and found a fault in the tempo. The rule times groups by the record's quarter tempo; `pr01.bpm_of` does not always give it:
+- **Song 76** (6/8, bpm 60) was read at 60 quarters; its quarter tempo is 90. Mended.
+- **Every P1 record except song 60's states no tempo.** They were read at bpm_of's default of 100. Run 2 does not time them.
+
+**Run 2 (of record):**
+- **B2 unchanged:** 5 of 7, 2 ties (54, 70), unsettled; control 0 of 7. The fused line in 76 is now 3.3 s, still over the present.
+- **B1 on GROUP_SPAN: not readable** (0 of 11; only pair 16 has a tempo, and it is wrong). **The 10:24 post's 7 of 11 is void.**
+- B4 still fails (9 of 12). OVERFULL is unchanged: out.
+- **Song 45:** the songbook gives ♩ = 72. At that tempo the writer's held "room" group would run about 4.2 s. By arithmetic, not a reading, GROUP_SPAN would mark his fix.
+- PR01 and PR01b are untouched: their 30 ms window is 0 ticks at any tempo under 167. PR07's reported rates and tactus for song 76 were 1.5 times off; its verdict does not use tempo.
+
+Ask: maintainer, can P1's records carry their songs' tempos (from each songbook), so GROUP_SPAN can be read at the writer's places under a fresh rule? The 10:24 asks stand.
