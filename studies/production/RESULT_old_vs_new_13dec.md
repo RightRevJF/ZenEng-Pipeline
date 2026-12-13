@@ -1,0 +1,15 @@
+# Old route against the design route, the same five lyrics (13 Dec 2026)
+
+Asked by the writer at 15:14. build_checks.py (fix 978, unchanged) read on each song's default-route record (`lyricNN.run.song.json`) and its delivered design-route record. Songs 65 and 67 have no default-route record in the repository and are not in the table. The checks tell a sound song from a damaged one; none ranks two sound songs.
+
+| Song | PROSODY_FIT old → new | STRESS_BEAT old → new | PART_MOTION old → new | FELT_LIFT by chorus, old | new |
+|---|---|---|---|---|---|
+| 69 | 0.284 → 0.380 | 0.666 → 0.713 | 0.321 → 0.534 | −1.0, −0.8, −2.8 | +8.5, +8.1, +1.6 |
+| 70 | 0.502 → 0.518 | 0.688 → 0.805 | 0.366 → 0.495 | −2.1, −1.8, −4.2, −2.5 | +5.8, +4.9, +5.0, +5.6 |
+| 72 | 0.498 → 0.566 | 0.679 → 0.857 | 0.368 → 0.446 | +3.1, +6.6, +5.7 | +8.6, +6.9, +2.1 |
+| 73 | 0.286 → 0.511 | 0.609 → 0.730 | 0.387 → 0.459 | no chorus | no chorus |
+| 74 | 0.493 → 0.610 | 0.744 → 0.854 | 0.448 → 0.514 | −0.0, −0.1, +0.1 | +5.5, +4.7, +3.0 |
+
+Also read: LINE_END_HOLD 0.383/0.536/0.660/0.659/0.784 old, 0.468/0.429/0.617/0.488/0.432 new (a net, higher is not better); SUPPORT 1.000 in both but song 70 (0.883 → 0.866); RETURN_KEPT 1.000/0.526/0.273/1.000/0.273 old, 0.000/0.789/0.727/1.000/0.727 new (song 69's design gives each chorus its own words, so the check has nothing to read).
+
+Every one of the three fit checks rose on every song. Three of the four old songs with choruses had choruses at or below the song's level; all four new ones sit above it.
