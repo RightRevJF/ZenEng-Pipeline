@@ -1,0 +1,160 @@
+{
+ "songs": {
+  "song52": {
+   "original": {
+    "lines": 36
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   }
+  },
+  "song54": {
+   "original": {
+    "lines": 58
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   }
+  },
+  "song55": {
+   "original": {
+    "lines": 56
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   }
+  },
+  "song70": {
+   "original": {
+    "lines": 56
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Chorus 1",
+      0
+     ]
+    ]
+   }
+  },
+  "song76": {
+   "original": {
+    "lines": 48
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Verse 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Verse 1",
+      0
+     ]
+    ]
+   }
+  },
+  "gardener_V3": {
+   "original": {
+    "lines": 33
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Refrain 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Refrain 1",
+      0
+     ]
+    ]
+   }
+  },
+  "gardener_original": {
+   "original": {
+    "lines": 33
+   },
+   "P10_double": {
+    "changed_lines": [
+     [
+      "Refrain 1",
+      0
+     ]
+    ]
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     [
+      "Refrain 1",
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "song45_pair19": {
+  "bpm": 72,
+  "set_aside": {
+   "readable": true
+  },
+  "kept": {
+   "readable": true
+  }
+ }
+}

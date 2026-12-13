@@ -1,0 +1,213 @@
+{
+ "reading": "pr10",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 1,
+ "alpha": 0.05,
+ "channels": [
+  "OVER_RATE",
+  "MEAN_RATE",
+  "MAX_RATE"
+ ],
+ "of_record": "OVER_RATE",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "2": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "3": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "8": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "16": {
+   "set_aside": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "kept": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "18": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "19": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "20": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  },
+  "21": {
+   "set_aside": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   },
+   "kept": {
+    "OVER_RATE": false,
+    "MEAN_RATE": false,
+    "MAX_RATE": false
+   }
+  }
+ },
+ "extra": {},
+ "B2": {
+  "OVER_RATE": {
+   "pairs": 7,
+   "readable": 7,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70",
+    "song76"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "song54": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "song55": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "song70": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "song76": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "gardener_V3": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   },
+   "gardener_original": {
+    "OVER_RATE": true,
+    "MEAN_RATE": true,
+    "MAX_RATE": true
+   }
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}
