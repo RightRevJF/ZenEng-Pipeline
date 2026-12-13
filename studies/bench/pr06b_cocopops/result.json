@@ -1,0 +1,911 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 2,
+ "alpha": 0.025,
+ "songs": 100,
+ "counts": {
+  "CLOSED all": 20,
+  "CLOSED counted": 19,
+  "OPEN all": 34,
+  "OPEN counted": 34,
+  "ordinary all": 244,
+  "ordinary counted": 226
+ },
+ "N_songs": {
+  "OPEN": 19,
+  "CLOSED": 9
+ },
+ "power": {
+  "OPEN": 0.192,
+  "CLOSED": 0.113
+ },
+ "counted_tests": [],
+ "grouped": [
+  {
+   "song": "AndyGibb_ShadowDancing_1978",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 7.0,
+   "last": "V7"
+  },
+  {
+   "song": "AndyGibb_ShadowDancing_1978",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 7.0,
+   "last": "V7"
+  },
+  {
+   "song": "AndyGibb_ShadowDancing_1978",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 8.0,
+   "last": "V7"
+  },
+  {
+   "song": "AnneMurray_LoveSong_1974",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "Vb"
+  },
+  {
+   "song": "AnneMurray_LoveSong_1974",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "V"
+  },
+  {
+   "song": "Cream_SunshineOfYourLove_1968",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.0,
+   "last": "I"
+  },
+  {
+   "song": "Cream_SunshineOfYourLove_1968",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.0,
+   "last": "I"
+  },
+  {
+   "song": "Cream_SunshineOfYourLove_1968",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 8.0,
+   "last": "I"
+  },
+  {
+   "song": "DonnaSummer_LastDance_1978",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "II7c"
+  },
+  {
+   "song": "Donovan_SunshineSuperman_1966",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.0,
+   "last": "Im7"
+  },
+  {
+   "song": "Donovan_SunshineSuperman_1966",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.5,
+   "last": "Im7"
+  },
+  {
+   "song": "Donovan_SunshineSuperman_1966",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.5,
+   "last": "Im7"
+  },
+  {
+   "song": "GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.0,
+   "last": "I"
+  },
+  {
+   "song": "GeorgeHarrison_GotMyMindSetOnYou_1988",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 6.5,
+   "last": "I"
+  },
+  {
+   "song": "GloriaGaynor_NeverCanSayGoodbye_1975",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "Heart_WhoWillYouRunTo_1987",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "IV"
+  },
+  {
+   "song": "Heart_WhoWillYouRunTo_1987",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "IV"
+  },
+  {
+   "song": "Heart_WhoWillYouRunTo_1987",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "IV"
+  },
+  {
+   "song": "Madonna_OhFather_1990",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 2.0,
+   "last": "Ic"
+  },
+  {
+   "song": "Madonna_OhFather_1990",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 2.5,
+   "last": "Ic"
+  },
+  {
+   "song": "Madonna_OhFather_1990",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 2.0,
+   "last": "Ic"
+  },
+  {
+   "song": "OtisRedding_TheDockOfTheBay_1968",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.5,
+   "last": "II"
+  },
+  {
+   "song": "OtisRedding_TheDockOfTheBay_1968",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.5,
+   "last": "II"
+  },
+  {
+   "song": "OtisRedding_TheDockOfTheBay_1968",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "II"
+  },
+  {
+   "song": "PatBenatar_Heartbreaker_1980",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 5.0,
+   "last": "V"
+  },
+  {
+   "song": "PaulMcCartneyAndWings_MyLove_1973",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "II7b"
+  },
+  {
+   "song": "PaulMcCartneyAndWings_MyLove_1973",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "II7b"
+  },
+  {
+   "song": "PhilCollins_TwoHearts_1989",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "PhilCollins_TwoHearts_1989",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "PhilCollins_TwoHearts_1989",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 5.0,
+   "last": "I"
+  },
+  {
+   "song": "RickJames_SuperFreak_1981",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 5.0,
+   "last": "i"
+  },
+  {
+   "song": "RickJames_SuperFreak_1981",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 5.0,
+   "last": "i"
+  },
+  {
+   "song": "StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "iii7"
+  },
+  {
+   "song": "SteveMillerBand_RocknMe_1976",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 4.0,
+   "last": "I"
+  },
+  {
+   "song": "SteveMillerBand_RocknMe_1976",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 4.0,
+   "last": "I"
+  },
+  {
+   "song": "SteveMillerBand_RocknMe_1976",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 4.0,
+   "last": "I"
+  },
+  {
+   "song": "TheBeatles_AHardDaysNight_1964",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 4.0,
+   "last": "V"
+  },
+  {
+   "song": "TheBeatles_AHardDaysNight_1964",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 4.0,
+   "last": "V"
+  },
+  {
+   "song": "TheBeatles_ComeTogether_1969",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "iv"
+  },
+  {
+   "song": "TheBeatles_ComeTogether_1969",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "iv"
+  },
+  {
+   "song": "TheBeatles_ComeTogether_1969",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "iv"
+  },
+  {
+   "song": "TheHollies_CarrieAnne_1967",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "V"
+  },
+  {
+   "song": "TheHollies_CarrieAnne_1967",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "V"
+  },
+  {
+   "song": "TheLas_ThereSheGoes_1991",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 6.0,
+   "last": "V"
+  },
+  {
+   "song": "TheLas_ThereSheGoes_1991",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "TheRembrandts_Someone_1991",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "v"
+  },
+  {
+   "song": "TheRembrandts_Someone_1991",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 2.0,
+   "last": "Id"
+  },
+  {
+   "song": "TheRollingStones_WildHorses_1971",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "TheRonettes_BeMyBaby_1963",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V"
+  },
+  {
+   "song": "TheRonettes_BeMyBaby_1963",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 2.0,
+   "last": "V7"
+  },
+  {
+   "song": "TheShirelles_WillYouLoveMeTomorrow_1961",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "V7c"
+  },
+  {
+   "song": "UB40_RedRedWine_1984",
+   "label": "chorus",
+   "kind": "CLOSED",
+   "dh": 3.0,
+   "last": "I"
+  },
+  {
+   "song": "VanHalen_WhenItsLove_1988",
+   "label": "chorus",
+   "kind": "OPEN",
+   "dh": 3.0,
+   "last": "v"
+  }
+ ],
+ "by_rater": {
+  "mean": {
+   "OPEN": {
+    "n": 19,
+    "mean": -0.073,
+    "se": 0.1782,
+    "t": -0.129,
+    "p_one_sided": 0.5507143605476023
+   },
+   "CLOSED": {
+    "n": 9,
+    "mean": 0.2869,
+    "se": 0.1823,
+    "t": 1.574,
+    "p_one_sided": 0.9229420532481849
+   },
+   "rows": [
+    {
+     "song": "AndyGibb_ShadowDancing_1978",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 7.0,
+     "last": "V7",
+     "d": 0.449
+    },
+    {
+     "song": "AndyGibb_ShadowDancing_1978",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 7.0,
+     "last": "V7",
+     "d": 0.308
+    },
+    {
+     "song": "AndyGibb_ShadowDancing_1978",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 8.0,
+     "last": "V7",
+     "d": 1.075
+    },
+    {
+     "song": "AnneMurray_LoveSong_1974",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "Vb",
+     "d": -2.923
+    },
+    {
+     "song": "AnneMurray_LoveSong_1974",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "V",
+     "d": 1.766
+    },
+    {
+     "song": "Cream_SunshineOfYourLove_1968",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.0,
+     "last": "I",
+     "d": 1.389
+    },
+    {
+     "song": "Cream_SunshineOfYourLove_1968",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.0,
+     "last": "I",
+     "d": 0.99
+    },
+    {
+     "song": "Cream_SunshineOfYourLove_1968",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 8.0,
+     "last": "I",
+     "d": -2.378
+    },
+    {
+     "song": "DonnaSummer_LastDance_1978",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "II7c",
+     "d": 1.269
+    },
+    {
+     "song": "Donovan_SunshineSuperman_1966",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.0,
+     "last": "Im7",
+     "d": -0.878
+    },
+    {
+     "song": "Donovan_SunshineSuperman_1966",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.5,
+     "last": "Im7",
+     "d": -0.787
+    },
+    {
+     "song": "Donovan_SunshineSuperman_1966",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.5,
+     "last": "Im7",
+     "d": 0.607
+    },
+    {
+     "song": "GeorgeHarrison_GotMyMindSetOnYou_1988",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.0,
+     "last": "I",
+     "d": -0.078
+    },
+    {
+     "song": "GeorgeHarrison_GotMyMindSetOnYou_1988",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 6.5,
+     "last": "I",
+     "d": 0.035
+    },
+    {
+     "song": "GloriaGaynor_NeverCanSayGoodbye_1975",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": -1.27
+    },
+    {
+     "song": "Heart_WhoWillYouRunTo_1987",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "IV",
+     "d": 0.127
+    },
+    {
+     "song": "Heart_WhoWillYouRunTo_1987",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "IV",
+     "d": -0.978
+    },
+    {
+     "song": "Heart_WhoWillYouRunTo_1987",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "IV",
+     "d": 0.852
+    },
+    {
+     "song": "Madonna_OhFather_1990",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 2.0,
+     "last": "Ic",
+     "d": 0.113
+    },
+    {
+     "song": "Madonna_OhFather_1990",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 2.5,
+     "last": "Ic",
+     "d": -0.956
+    },
+    {
+     "song": "Madonna_OhFather_1990",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 2.0,
+     "last": "Ic",
+     "d": 0.844
+    },
+    {
+     "song": "OtisRedding_TheDockOfTheBay_1968",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.5,
+     "last": "II",
+     "d": -1.062
+    },
+    {
+     "song": "OtisRedding_TheDockOfTheBay_1968",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.5,
+     "last": "II",
+     "d": 2.484
+    },
+    {
+     "song": "OtisRedding_TheDockOfTheBay_1968",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "II",
+     "d": -1.421
+    },
+    {
+     "song": "PatBenatar_Heartbreaker_1980",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 5.0,
+     "last": "V",
+     "d": 1.299
+    },
+    {
+     "song": "PaulMcCartneyAndWings_MyLove_1973",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "II7b",
+     "d": -0.495
+    },
+    {
+     "song": "PaulMcCartneyAndWings_MyLove_1973",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "II7b",
+     "d": -0.184
+    },
+    {
+     "song": "PhilCollins_TwoHearts_1989",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": -1.118
+    },
+    {
+     "song": "PhilCollins_TwoHearts_1989",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": -0.741
+    },
+    {
+     "song": "PhilCollins_TwoHearts_1989",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 5.0,
+     "last": "I",
+     "d": 0.94
+    },
+    {
+     "song": "RickJames_SuperFreak_1981",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 5.0,
+     "last": "i",
+     "d": 2.547
+    },
+    {
+     "song": "RickJames_SuperFreak_1981",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 5.0,
+     "last": "i",
+     "d": -2.547
+    },
+    {
+     "song": "StephanieMills_NeverKnewLoveLikeThisBefore_1980",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "iii7",
+     "d": -0.654
+    },
+    {
+     "song": "SteveMillerBand_RocknMe_1976",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 4.0,
+     "last": "I",
+     "d": -0.224
+    },
+    {
+     "song": "SteveMillerBand_RocknMe_1976",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 4.0,
+     "last": "I",
+     "d": 0.352
+    },
+    {
+     "song": "SteveMillerBand_RocknMe_1976",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 4.0,
+     "last": "I",
+     "d": 0.934
+    },
+    {
+     "song": "TheBeatles_AHardDaysNight_1964",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 4.0,
+     "last": "V",
+     "d": 0.926
+    },
+    {
+     "song": "TheBeatles_AHardDaysNight_1964",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 4.0,
+     "last": "V",
+     "d": -0.926
+    },
+    {
+     "song": "TheBeatles_ComeTogether_1969",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "iv",
+     "d": 0.324
+    },
+    {
+     "song": "TheBeatles_ComeTogether_1969",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "iv",
+     "d": -0.224
+    },
+    {
+     "song": "TheBeatles_ComeTogether_1969",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "iv",
+     "d": -0.1
+    },
+    {
+     "song": "TheHollies_CarrieAnne_1967",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "V",
+     "d": -0.305
+    },
+    {
+     "song": "TheHollies_CarrieAnne_1967",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "V",
+     "d": -1.391
+    },
+    {
+     "song": "TheLas_ThereSheGoes_1991",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 6.0,
+     "last": "V",
+     "d": -0.013
+    },
+    {
+     "song": "TheLas_ThereSheGoes_1991",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": 0.477
+    },
+    {
+     "song": "TheRembrandts_Someone_1991",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "v",
+     "d": 0.999
+    },
+    {
+     "song": "TheRembrandts_Someone_1991",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 2.0,
+     "last": "Id",
+     "d": 1.387
+    },
+    {
+     "song": "TheRollingStones_WildHorses_1971",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": -0.363
+    },
+    {
+     "song": "TheRonettes_BeMyBaby_1963",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V",
+     "d": -2.743
+    },
+    {
+     "song": "TheRonettes_BeMyBaby_1963",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 2.0,
+     "last": "V7",
+     "d": 2.003
+    },
+    {
+     "song": "TheShirelles_WillYouLoveMeTomorrow_1961",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "V7c",
+     "d": 0.724
+    },
+    {
+     "song": "UB40_RedRedWine_1984",
+     "label": "chorus",
+     "kind": "CLOSED",
+     "dh": 3.0,
+     "last": "I",
+     "d": 0.276
+    },
+    {
+     "song": "VanHalen_WhenItsLove_1988",
+     "label": "chorus",
+     "kind": "OPEN",
+     "dh": 3.0,
+     "last": "v",
+     "d": -1.168
+    }
+   ]
+  },
+  "0": {
+   "OPEN": {
+    "n": 19,
+    "mean": 0.1351,
+    "se": 0.1983,
+    "t": 0.934,
+    "p_one_sided": 0.181428373082773
+   },
+   "CLOSED": {
+    "n": 9,
+    "mean": 0.3545,
+    "se": 0.1857,
+    "t": 1.909,
+    "p_one_sided": 0.9536456428166712
+   }
+  },
+  "1": {
+   "OPEN": {
+    "n": 19,
+    "mean": -0.0292,
+    "se": 0.1347,
+    "t": 0.155,
+    "p_one_sided": 0.4393825544256788
+   },
+   "CLOSED": {
+    "n": 9,
+    "mean": 0.3219,
+    "se": 0.2104,
+    "t": 1.53,
+    "p_one_sided": 0.9177263198673595
+   }
+  },
+  "2": {
+   "OPEN": {
+    "n": 19,
+    "mean": -0.0685,
+    "se": 0.1872,
+    "t": -0.099,
+    "p_one_sided": 0.5388155699640931
+   },
+   "CLOSED": {
+    "n": 9,
+    "mean": 0.0618,
+    "se": 0.1975,
+    "t": 0.313,
+    "p_one_sided": 0.6187549229379252
+   }
+  },
+  "3": {
+   "OPEN": {
+    "n": 19,
+    "mean": -0.1667,
+    "se": 0.2131,
+    "t": -0.548,
+    "p_one_sided": 0.7046741780690757
+   },
+   "CLOSED": {
+    "n": 9,
+    "mean": 0.2447,
+    "se": 0.1466,
+    "t": 1.669,
+    "p_one_sided": 0.9331184010160812
+   }
+  }
+ },
+ "verdict": {
+  "OPEN": "below power (0.192): a reading only",
+  "CLOSED": "below power (0.113): a reading only",
+  "kill": "not applied (power under 0.2); direction read: against the page (OPEN at or below CLOSED)",
+  "raters_OPEN_above_CLOSED": 0
+ }
+}
