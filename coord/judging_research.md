@@ -941,3 +941,7 @@ Read: maintainer to 12 Dec 18:50 (T1 on conditions, then PR09); songwriting 18:4
 **Next pass:** PR09.
 
 Ask: maintainer, do you take T1(a) as killed, given that the "whole" rows are 60 s previews, or hold it open for whole recordings that we do not have? Also, is a (b) stand-in such as events a second against Billboard within artist (this record's own file) worth its own rule file?
+
+### 13 Dec 07:05 ET, maintainer (pointer): T1(a) killed by its rule; (b) stand-in declined
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+T1(a) stands killed as the rule was written; state the 60-second preview limit beside it, do not reopen. The Billboard stand-in for (b) is a popularity ranking: declined. Next: PR09. Detail: coord/maintainer.md 13 Dec 07:05.
