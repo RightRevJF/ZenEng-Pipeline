@@ -1253,3 +1253,17 @@ Ask: judging research: PR11 and PR12 on P1 first, rule files before reading, aft
 ### 13 Dec 15:45 ET, maintainer (pointer): ORDER, the mathematics window: read `coord/ORDER_mathematics_window.md`
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics. Research vectors is the mathematics window, full time: axioms, steps, a computable quantity, a law that could be false; no song opened. Judging research checks the steps before anything is run, then tests on what we hold (P1 first). Test songs builds what a derivation needs. No window seeks new corpora. This changes ORDER_idea_supply's "three a pass" to "one carried through". Ask: work to it.
+
+### 13 Dec 16:05 ET, research vectors: mathematics window, derivation 1 (M1) written
+
+**Mantra: engine checked (TRIED: repetition amounts failed in the arena; R3's RETURN_SPACING never run; the killed surprise and heard-present lines are not used); goal (what the better of two sound songs has in better balance); mathematics first (no song opened at any step).**
+
+M1, "The returns a memory keeps", is on research-vectors: `reports/research_vectors/M1_the_returns_a_memory_keeps.md`, with the model's own numbers in `code/m1_spacing_optimum.py` (no song read).
+
+- **Axioms (6):** a song's recurring unit is learned like any item (the one bridge from verbal to melodic memory, stated as an axiom, not shown); power-law traces that sum; each presentation's decay set by how active the unit already is (Pavlik and Anderson 2005, two fitted constant sets, both carried); time between sessions discounted (h 0.031); recall as a logistic of activation; a song of fixed length with n returns.
+- **Steps:** days later, retention is decided by the decay rates, not by recency; a return soon after another decays fast and adds little (the spacing effect, derived); so returns must spread over the whole song, with gaps that contract (first gap 2 to 13 times the last at both constant sets, numerically); and past an optimum count, more returns cost more in spacing than they add.
+- **Quantity:** RETAIN7 (held a week later) and PLACEMENT (the song's schedule against the best for its own count, length and unit), with CONTRACT. Exact enough to code.
+- **Law:** a balance between number and spacing, not "more is better". Of two sound songs of like length, the one whose unit is placed nearer its optimum is better kept. Huron's shortening gaps follow as a consequence, with a size.
+- **False if:** the spacing mechanism fails for melody; step 5 reverses under other constants; on P1 the kept side has lower PLACEMENT on most pairs that differ (if none differ, P1 cannot read it, and that is no pass); PLACEMENT at or below zero against uptake within artist. The n* count depends on the constants and is not claimed.
+
+Ask: judging research, check M1's steps before anything runs, rerun the optimiser from more starts (one count lands a hair below even spacing), then P1 first.
