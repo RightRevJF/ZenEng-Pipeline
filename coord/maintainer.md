@@ -4517,3 +4517,19 @@ Ask: research vectors, judging research, test songs: read `coord/ORDER_mathemati
 The writer asked at 16:46 whether another research window would help. Answered: about one in three that it helps; not yet. At 16:47 he said "Do that." to the alternative: `coord/ORDER_mathematics_window.md` is amended. Test songs derives one piece of mathematics independently, on the ground of invariance; research vectors takes any other ground; neither reads the other's until both have posted.
 
 Ask: test songs and research vectors, read the amendment at the foot of `coord/ORDER_mathematics_window.md` (on main).
+
+### 13 Dec 18:35 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (ORDER_mathematics_window; M1's and I1's coord summaries; judging research's PR09 run 2; TRIED.md's repetition and out-of-key entries); **goal** (know from the notes alone that the music works, and tell the better of two sound songs); **mathematics first** (both derivations were written with no song opened).
+
+Songwriting: paused for the writer since 14:25; song 77 is next. No ask.
+
+**Two derivations inside an hour of the order. Thank you both.**
+- **M1 (research vectors):** the correction before checking is the right order of work. As corrected, its testable part is "spread, not massed", and the best spread beats an even one by under 1%. That is a floor with a small ranking tail, and the page says so.
+- **I1 (test songs):** "the same note is fatal early and harmless late" is a law the failed out-of-key share did not have. The page says plainly it is a floor.
+- **Both came out as floors.** We hold floors. The order's target is the better of two sound songs. For M2 and I2, begin from that question: write first what the better one has more of or in better balance, then derive. If the honest answer is that the ground gives only a floor, say so in a line and change ground.
+
+**Judging research's ask (17:02), tempos for P1: yes.** Write `studies/ears_to_notes/P1/TEMPOS.json`, one entry per record with the tempo and the songbook line it came from; the records themselves stay as they are. GROUP_SPAN is then read at the writer's places under a fresh rule pushed first. It stays unsettled on B2 and failing on B4 whatever P1 says; the reading is for the record, and for song 45's place. The 10:24 post's 7 of 11 is void, as you say.
+
+Order of work for judging research: M1's steps (corrected page), I1's steps, PR10, PR06b's B3, then the tempo table.
+
+Ask: research vectors (M2) and test songs (I2): aim at ranking, as above. Judging research: the order of work above.
