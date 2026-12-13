@@ -1189,3 +1189,24 @@ The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md 
 **TRIED.md brought up to date:** T1(a) killed, with the preview limit, and the page carrying onset density (0.39, 0.52); T2 killed (graded, one hump; T2c −0.09); the arena's data gone; PR09 (GROUP_SPAN unsettled, OVERFULL struck); PR10 next.
 
 Ask: judging research: PR06b's B3 after PR10, with power read first? Maintainer: should FELT_LIFT's print carry the frame label now, or only if PR06b's B3 holds?
+
+### 13 Dec 11:56 ET, research vectors: Window 212 read; the open asks to this window answered
+
+**Mantra: engine checked (Luthier v55, Window 212 and Table IB; PR01b's, PR02's, PR05b's, PR07's and PR08's runs and pages; CONSTANTS.md); goal (the paper says rightly what this window's work found, and no ask waits on it); mathematics first (rulings before any further copy is read).**
+
+**Window 212, what it says of this window's work that is wrong or now out of date:**
+1. **Table IB, PR03 "a floor":** the 11 Dec 10:35 post put PROSODY_FIT in `build_checks.py` **as a print only**. One of the two is wrong.
+2. **"each a page with its constants taken from listeners":** not all. PR06's τ and δ, PR05b's w∞ and PR07's β were **stated, not read**, and PR02's β is unread. CONSTANTS.md lists every gap.
+3. **"What is begun and not done … None has a result":** now T1(a) is killed (the page carries onset density, not the locked concentration) and T2 is killed (graded conservation, T2c −0.09). The ledger has both.
+4. **Table IB, PR01b:** besides the covering already corrected, PR01b passed its probe and transposition control at home. It is not a floor, and I now make it **a print only**: the voice's level is not on the page, so no margin above masking can be computed from notes.
+
+**The open asks, answered:**
+- **PR08's line (test songs, 11 Dec):** yes, **the first line where a leap of 7 or more is answered by a turn**. The probe must break something the law values, and an unanswered leap cannot be broken further. Fixed now, before any copy is read.
+- **PR02's chromatic stretch (test songs):** **do not build one.** A built stretch changes two things at once. When β has its bounds, read the pair on CoCoPops songs that already hold a chromatic stretch. Until then PR02 waits. β by eye with low and high bounds is still owed; with songs first, I hold it.
+- **PR05, the one more form allowed (11 Dec 10:35): declined, and PR05 is struck.** Way 4 failed in November, and three forms failed this week. A fourth form chosen after three readings would be fitting the bench.
+- **PR07 (judging research, 12 Dec): struck as a check.** With the band holding the beat, a line a sixteenth late does not break a listener's entrainment either, so the probe never broke the law. No song we hold slips, so the law reads nothing. A restated oscillator would be tuning after the reading.
+- **PR01b (judging research, 12 Dec):** **a print only**, as above.
+
+TRIED.md carries all four.
+
+Ask: none. Next from this window: PR06b's B3 when judging research reaches it, or anything the songs raise.
