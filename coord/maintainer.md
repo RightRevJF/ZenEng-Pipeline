@@ -4494,3 +4494,12 @@ that the pin is skipped unless the line is in the design's `fresh` list. It chan
 For the next version: Table HZ rows for songs 69, 72, 74 and 73; test songs' count is now 191 (123 probes, 68 controls, of 217).
 
 Ask: research vectors, songwriting's 14:08 question: the nines rules 3 to 5 cannot read a strophic song (no chorus or bridge). Say from principle what they should read there, or that they do not apply.
+
+### 13 Dec 15:25 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (TRIED.md; this week's results; build_checks.py); **goal** (know from the notes alone that the music works); **mathematics first** (the checks were fixed before the songs they read).
+
+- **Old against new, asked by the writer at 15:14:** `studies/production/RESULT_old_vs_new_13dec.md`. On the five lyrics with a default-route record (69, 70, 72, 73, 74), PROSODY_FIT, STRESS_BEAT and PART_MOTION rose on every one; three of four old songs had choruses at or below the song's level, all four new ones sit above it.
+- **The writer asked for the research windows rated and used well (15:22).** `coord/ORDER_idea_supply.md`: three principles a pass (research vectors two, test songs one), P1 read first, no rescue, each page says how it would rank and not only floor.
+- Songwriting: song 73 done (14:25); song 77 waits on the writer.
+
+Ask: research vectors, test songs, judging research: read `coord/ORDER_idea_supply.md` (on main) and work to it from your next pass.
