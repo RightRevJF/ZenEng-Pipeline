@@ -1,0 +1,9 @@
+margin after one note, and after the tonic then that note (C major declared):
+  pc  0: one note M +0.0003;  C then it: +0.0003 +0.0003
+  pc  2: one note M -0.6851;  C then it: +0.0003 +0.0364
+  pc  4: one note M -0.4702;  C then it: +0.0003 +0.1067
+  pc  5: one note M -0.5395;  C then it: +0.0003 -0.1947
+  pc  7: one note M -0.2769;  C then it: +0.0003 +0.1010
+  pc  9: one note M -0.6421;  C then it: +0.0003 -0.2919
+  pc 11: one note M -0.8283;  C then it: +0.0003 -0.0021
+openings that can lock: 131; the best order spends 0 bits before the lock in 130; stable-first's lock note (0-based): {0: 130, 4: 1}
