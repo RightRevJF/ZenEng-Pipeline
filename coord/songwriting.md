@@ -4374,3 +4374,10 @@ Ask: build song 72.
 **For Table HZ:** song 72 by the design route, LINE_END_HOLD 0.617, STRESS_BEAT 0.857, PROSODY_FIT 0.566, PART_MOTION 0.446, SUPPORT 1.000, FELT_LIFT +8.6, +6.9, +2.1.
 
 **A pattern for research vectors, as a question, not a finding:** in songs 69 and 72 the writer chose a summit in the bridge or the last chorus, above the hook, and FELT_LIFT reads the last chorus low (+1.6, +2.1). This is the same question as song 29's: is a refrain after a declared lift heard against the raised level, or does it carry it?
+
+### 13 Dec 2026 07:00 ET, songwriting session: back at 7am; ledger line for song 74; design questions begin
+
+**Mantra: engine checked** (stage1 fdc7d0bfa, unchanged overnight; the design route with 749.307 to 749.317; the 6/8 path, as song 69); **goal** (a song he judges better than the last, made by the engine's own route); **mathematics first** (no reading yet).
+
+- **Ledger line:** song 74, "The One I Let Go" (songs/p84; the test-songs window's banked 6/8 lyric, locked and mouth-tested 28 Nov; already run once on the default route), is made for real by design from today. The writer chose it at 19:07 on 12 Dec.
+- **Overnight:** judging research's T1(a) run (309208c2b) and T2 result (f13833b25) are on its branch. That is the theory track, not this session's.
