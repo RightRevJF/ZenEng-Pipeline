@@ -1,0 +1,1702 @@
+{
+ "songs": {
+  "song52": {
+   "original": {
+    "bpm": 81.0,
+    "lines_with_words": 36,
+    "median_rate": 15.26,
+    "p90_rate": 20.94,
+    "max_rate": 22.93,
+    "over_19_5": 10,
+    "over_39": 0,
+    "median_bits_a_word": 6.21,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 14.4028,
+     "MAX_RATE": 22.931
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "it's",
+         7.07
+        ],
+        [
+         "the",
+         4.45
+        ],
+        [
+         "north",
+         8.3
+        ],
+        [
+         "wall",
+         7.37
+        ],
+        [
+         "love",
+         7.34
+        ],
+        [
+         "but",
+         6.99
+        ],
+        [
+         "it's",
+         6.33
+        ],
+        [
+         "warm",
+         8.48
+        ],
+        [
+         "to",
+         5.73
+        ],
+        [
+         "my",
+         7.13
+        ],
+        [
+         "hand",
+         7.55
+        ]
+       ],
+       "bits": 76.73,
+       "seconds": 4.07,
+       "word_rate": 18.83
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "it's",
+         7.07
+        ],
+        [
+         "the",
+         4.45
+        ],
+        [
+         "north",
+         8.3
+        ],
+        [
+         "wall",
+         7.37
+        ],
+        [
+         "love",
+         7.34
+        ],
+        [
+         "but",
+         6.99
+        ],
+        [
+         "it's",
+         6.33
+        ],
+        [
+         "warm",
+         8.48
+        ],
+        [
+         "to",
+         5.73
+        ],
+        [
+         "my",
+         7.13
+        ],
+        [
+         "hand",
+         7.55
+        ]
+       ],
+       "bits": 76.73,
+       "seconds": 2.04,
+       "word_rate": 37.67
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": 0.523
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "it's",
+         7.07
+        ],
+        [
+         "the",
+         4.45
+        ],
+        [
+         "north",
+         8.3
+        ],
+        [
+         "wall",
+         7.37
+        ],
+        [
+         "love",
+         7.34
+        ],
+        [
+         "but",
+         6.99
+        ],
+        [
+         "it's",
+         6.33
+        ],
+        [
+         "warm",
+         8.48
+        ],
+        [
+         "to",
+         5.73
+        ],
+        [
+         "my",
+         7.13
+        ],
+        [
+         "hand",
+         7.55
+        ]
+       ],
+       "bits": 76.73,
+       "seconds": 4.07,
+       "word_rate": 18.83
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "it's",
+         7.07
+        ],
+        [
+         "the",
+         4.45
+        ],
+        [
+         "north",
+         8.3
+        ],
+        [
+         "wall",
+         7.37
+        ],
+        [
+         "love",
+         7.34
+        ],
+        [
+         "but",
+         6.99
+        ],
+        [
+         "it's",
+         6.33
+        ],
+        [
+         "warm",
+         8.48
+        ],
+        [
+         "to",
+         5.73
+        ],
+        [
+         "my",
+         7.13
+        ],
+        [
+         "hand",
+         7.55
+        ]
+       ],
+       "bits": 76.73,
+       "seconds": 4.44,
+       "word_rate": 17.26
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.044
+   }
+  },
+  "song54": {
+   "original": {
+    "bpm": 120.0,
+    "lines_with_words": 58,
+    "median_rate": 19.71,
+    "p90_rate": 30.47,
+    "max_rate": 35.76,
+    "over_19_5": 30,
+    "over_39": 0,
+    "median_bits_a_word": 6.7,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 19.9127,
+     "MAX_RATE": 35.7597
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "and",
+         5.48
+        ],
+        [
+         "he",
+         6.7
+        ],
+        [
+         "saw",
+         9.23
+        ],
+        [
+         "her",
+         6.61
+        ]
+       ],
+       "bits": 28.02,
+       "seconds": 1.0,
+       "word_rate": 28.02
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "and",
+         5.48
+        ],
+        [
+         "he",
+         6.7
+        ],
+        [
+         "saw",
+         9.23
+        ],
+        [
+         "her",
+         6.61
+        ]
+       ],
+       "bits": 28.02,
+       "seconds": 0.5,
+       "word_rate": 56.04
+      }
+     }
+    ],
+    "over_rate_move": 0.0172,
+    "direction": "rose",
+    "mean_rate_move": 0.483
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "and",
+         5.48
+        ],
+        [
+         "he",
+         6.7
+        ],
+        [
+         "saw",
+         9.23
+        ],
+        [
+         "her",
+         6.61
+        ]
+       ],
+       "bits": 28.02,
+       "seconds": 1.0,
+       "word_rate": 28.02
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "and",
+         5.48
+        ],
+        [
+         "he",
+         6.7
+        ],
+        [
+         "saw",
+         9.23
+        ],
+        [
+         "her",
+         6.61
+        ]
+       ],
+       "bits": 28.02,
+       "seconds": 1.12,
+       "word_rate": 24.91
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.054
+   }
+  },
+  "song55": {
+   "original": {
+    "bpm": 120.0,
+    "lines_with_words": 56,
+    "median_rate": 16.72,
+    "p90_rate": 29.08,
+    "max_rate": 42.99,
+    "over_19_5": 26,
+    "over_39": 2,
+    "median_bits_a_word": 6.92,
+    "costs": {
+     "OVER_RATE": 0.0357,
+     "MEAN_RATE": 18.988,
+     "MAX_RATE": 42.9909
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "i'm",
+         6.49
+        ],
+        [
+         "your",
+         7.19
+        ],
+        [
+         "yard",
+         7.02
+        ],
+        [
+         "man",
+         8.47
+        ]
+       ],
+       "bits": 29.17,
+       "seconds": 1.42,
+       "word_rate": 20.59
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "i'm",
+         6.49
+        ],
+        [
+         "your",
+         7.19
+        ],
+        [
+         "yard",
+         7.02
+        ],
+        [
+         "man",
+         8.47
+        ]
+       ],
+       "bits": 29.17,
+       "seconds": 0.71,
+       "word_rate": 41.19
+      }
+     }
+    ],
+    "over_rate_move": 0.0179,
+    "direction": "rose",
+    "mean_rate_move": 0.368
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "i'm",
+         6.49
+        ],
+        [
+         "your",
+         7.19
+        ],
+        [
+         "yard",
+         7.02
+        ],
+        [
+         "man",
+         8.47
+        ]
+       ],
+       "bits": 29.17,
+       "seconds": 1.42,
+       "word_rate": 20.59
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "i'm",
+         6.49
+        ],
+        [
+         "your",
+         7.19
+        ],
+        [
+         "yard",
+         7.02
+        ],
+        [
+         "man",
+         8.47
+        ]
+       ],
+       "bits": 29.17,
+       "seconds": 1.54,
+       "word_rate": 18.92
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.03
+   }
+  },
+  "song70": {
+   "original": {
+    "bpm": 150.0,
+    "lines_with_words": 56,
+    "median_rate": 19.31,
+    "p90_rate": 26.28,
+    "max_rate": 37.93,
+    "over_19_5": 27,
+    "over_39": 0,
+    "median_bits_a_word": 5.99,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 16.5218,
+     "MAX_RATE": 37.9336
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "we",
+         6.33
+        ],
+        [
+         "were",
+         8.45
+        ],
+        [
+         "strangers",
+         8.17
+        ],
+        [
+         "till",
+         8.18
+        ],
+        [
+         "the",
+         4.4
+        ],
+        [
+         "chorus",
+         9.22
+        ]
+       ],
+       "bits": 44.74,
+       "seconds": 4.0,
+       "word_rate": 11.19
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "we",
+         6.33
+        ],
+        [
+         "were",
+         8.45
+        ],
+        [
+         "strangers",
+         8.17
+        ],
+        [
+         "till",
+         8.18
+        ],
+        [
+         "the",
+         4.4
+        ],
+        [
+         "chorus",
+         9.22
+        ]
+       ],
+       "bits": 44.74,
+       "seconds": 2.0,
+       "word_rate": 22.37
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": 0.2
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "we",
+         6.33
+        ],
+        [
+         "were",
+         8.45
+        ],
+        [
+         "strangers",
+         8.17
+        ],
+        [
+         "till",
+         8.18
+        ],
+        [
+         "the",
+         4.4
+        ],
+        [
+         "chorus",
+         9.22
+        ]
+       ],
+       "bits": 44.74,
+       "seconds": 4.0,
+       "word_rate": 11.19
+      },
+      "copy": {
+       "line": [
+        "Chorus 1",
+        0
+       ],
+       "words": [
+        [
+         "we",
+         6.33
+        ],
+        [
+         "were",
+         8.45
+        ],
+        [
+         "strangers",
+         8.17
+        ],
+        [
+         "till",
+         8.18
+        ],
+        [
+         "the",
+         4.4
+        ],
+        [
+         "chorus",
+         9.22
+        ]
+       ],
+       "bits": 44.74,
+       "seconds": 4.4,
+       "word_rate": 10.17
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.018
+   }
+  },
+  "song76": {
+   "original": {
+    "bpm": 90.0,
+    "lines_with_words": 48,
+    "median_rate": 12.67,
+    "p90_rate": 15.64,
+    "max_rate": 17.38,
+    "over_19_5": 0,
+    "over_39": 0,
+    "median_bits_a_word": 7.44,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 12.5495,
+     "MAX_RATE": 17.3815
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "words": [
+        [
+         "born",
+         12.99
+        ],
+        [
+         "into",
+         2.99
+        ],
+        [
+         "a",
+         3.4
+        ],
+        [
+         "silent",
+         4.0
+        ],
+        [
+         "world",
+         4.31
+        ]
+       ],
+       "bits": 27.69,
+       "seconds": 3.33,
+       "word_rate": 8.31
+      },
+      "copy": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "words": [
+        [
+         "born",
+         12.99
+        ],
+        [
+         "into",
+         2.99
+        ],
+        [
+         "a",
+         3.4
+        ],
+        [
+         "silent",
+         4.0
+        ],
+        [
+         "world",
+         4.31
+        ]
+       ],
+       "bits": 27.69,
+       "seconds": 1.67,
+       "word_rate": 16.61
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": 0.173
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "words": [
+        [
+         "born",
+         12.99
+        ],
+        [
+         "into",
+         2.99
+        ],
+        [
+         "a",
+         3.4
+        ],
+        [
+         "silent",
+         4.0
+        ],
+        [
+         "world",
+         4.31
+        ]
+       ],
+       "bits": 27.69,
+       "seconds": 3.33,
+       "word_rate": 8.31
+      },
+      "copy": {
+       "line": [
+        "Verse 1",
+        0
+       ],
+       "words": [
+        [
+         "born",
+         12.99
+        ],
+        [
+         "into",
+         2.99
+        ],
+        [
+         "a",
+         3.4
+        ],
+        [
+         "silent",
+         4.0
+        ],
+        [
+         "world",
+         4.31
+        ]
+       ],
+       "bits": 27.69,
+       "seconds": 3.67,
+       "word_rate": 7.55
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.016
+   }
+  },
+  "gardener_V3": {
+   "original": {
+    "bpm": 78.0,
+    "lines_with_words": 33,
+    "median_rate": 11.42,
+    "p90_rate": 14.67,
+    "max_rate": 14.98,
+    "over_19_5": 0,
+    "over_39": 0,
+    "median_bits_a_word": 6.32,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 10.2259,
+     "MAX_RATE": 14.9763
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 4.23,
+       "word_rate": 8.18
+      },
+      "copy": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 2.12,
+       "word_rate": 16.36
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": 0.248
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 4.23,
+       "word_rate": 8.18
+      },
+      "copy": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 4.68,
+       "word_rate": 7.4
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.024
+   }
+  },
+  "gardener_original": {
+   "original": {
+    "bpm": 78.0,
+    "lines_with_words": 33,
+    "median_rate": 9.77,
+    "p90_rate": 13.33,
+    "max_rate": 14.58,
+    "over_19_5": 0,
+    "over_39": 0,
+    "median_bits_a_word": 6.32,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 9.4077,
+     "MAX_RATE": 14.5783
+    }
+   },
+   "P10_double": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 3.85,
+       "word_rate": 9.0
+      },
+      "copy": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 1.92,
+       "word_rate": 18.0
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": 0.273
+   },
+   "P10_slow_ctrl": {
+    "changed_lines": [
+     {
+      "song": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 3.85,
+       "word_rate": 9.0
+      },
+      "copy": {
+       "line": [
+        "Refrain 1",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         4.88
+        ],
+        [
+         "took",
+         7.76
+        ],
+        [
+         "him",
+         6.76
+        ],
+        [
+         "for",
+         5.5
+        ],
+        [
+         "the",
+         1.75
+        ],
+        [
+         "gardener",
+         7.96
+        ]
+       ],
+       "bits": 34.61,
+       "seconds": 4.23,
+       "word_rate": 8.18
+      }
+     }
+    ],
+    "over_rate_move": 0.0,
+    "direction": "still",
+    "mean_rate_move": -0.025
+   }
+  }
+ },
+ "song45_pair19": {
+  "bpm": 72,
+  "set_aside": {
+   "song": {
+    "bpm": 72.0,
+    "lines_with_words": 26,
+    "median_rate": 12.37,
+    "p90_rate": 16.05,
+    "max_rate": 24.87,
+    "over_19_5": 1,
+    "over_39": 0,
+    "median_bits_a_word": 6.46,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 11.5354,
+     "MAX_RATE": 24.8743
+    }
+   },
+   "places": [
+    {
+     "bars": [
+      15,
+      15
+     ],
+     "what": "you're only in the next room",
+     "section": "Chorus 1",
+     "lines": [
+      {
+       "line": [
+        "Chorus 1",
+        1
+       ],
+       "words": [
+        [
+         "you're",
+         7.41
+        ],
+        [
+         "only",
+         7.4
+        ],
+        [
+         "in",
+         5.67
+        ],
+        [
+         "the",
+         4.85
+        ],
+        [
+         "next",
+         8.5
+        ],
+        [
+         "room",
+         7.63
+        ]
+       ],
+       "bits": 41.46,
+       "seconds": 1.67,
+       "word_rate": 24.87
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 24.8743,
+      "MAX_RATE": 24.8743
+     }
+    },
+    {
+     "bars": [
+      21,
+      22
+     ],
+     "what": "i knew the room before they let us in",
+     "section": "Verse 2",
+     "lines": [
+      {
+       "line": [
+        "Verse 2",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         5.89
+        ],
+        [
+         "knew",
+         9.09
+        ],
+        [
+         "the",
+         4.38
+        ],
+        [
+         "room",
+         8.12
+        ],
+        [
+         "before",
+         8.01
+        ],
+        [
+         "they",
+         8.25
+        ],
+        [
+         "let",
+         8.14
+        ],
+        [
+         "us",
+         8.02
+        ],
+        [
+         "in",
+         5.7
+        ]
+       ],
+       "bits": 65.61,
+       "seconds": 5.0,
+       "word_rate": 13.12
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 13.1223,
+      "MAX_RATE": 13.1223
+     }
+    },
+    {
+     "bars": [
+      31,
+      31
+     ],
+     "what": "you're only in the next room",
+     "section": "Chorus 2",
+     "lines": [
+      {
+       "line": [
+        "Chorus 2",
+        1
+       ],
+       "words": [
+        [
+         "you're",
+         1.98
+        ],
+        [
+         "only",
+         1.98
+        ],
+        [
+         "in",
+         1.91
+        ],
+        [
+         "the",
+         2.75
+        ],
+        [
+         "next",
+         5.04
+        ],
+        [
+         "room",
+         1.98
+        ]
+       ],
+       "bits": 15.65,
+       "seconds": 1.67,
+       "word_rate": 9.39
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 9.3902,
+      "MAX_RATE": 9.3902
+     }
+    },
+    {
+     "bars": [
+      47,
+      47
+     ],
+     "what": "you were only in the next room",
+     "section": "Last Chorus",
+     "lines": [
+      {
+       "line": [
+        "Last Chorus",
+        1
+       ],
+       "words": [
+        [
+         "you",
+         7.55
+        ],
+        [
+         "were",
+         8.5
+        ],
+        [
+         "only",
+         7.46
+        ],
+        [
+         "in",
+         1.53
+        ],
+        [
+         "the",
+         2.19
+        ],
+        [
+         "next",
+         4.14
+        ],
+        [
+         "room",
+         1.41
+        ]
+       ],
+       "bits": 32.77,
+       "seconds": 2.08,
+       "word_rate": 15.73
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 15.7311,
+      "MAX_RATE": 15.7311
+     }
+    }
+   ]
+  },
+  "kept": {
+   "song": {
+    "bpm": 72.0,
+    "lines_with_words": 26,
+    "median_rate": 9.72,
+    "p90_rate": 15.53,
+    "max_rate": 18.89,
+    "over_19_5": 0,
+    "over_39": 0,
+    "median_bits_a_word": 6.46,
+    "costs": {
+     "OVER_RATE": 0.0,
+     "MEAN_RATE": 10.2507,
+     "MAX_RATE": 18.887
+    }
+   },
+   "places": [
+    {
+     "bars": [
+      15,
+      16
+     ],
+     "what": "you're only in the next room",
+     "section": "Chorus 1",
+     "lines": [
+      {
+       "line": [
+        "Chorus 1",
+        1
+       ],
+       "words": [
+        [
+         "you're",
+         7.41
+        ],
+        [
+         "only",
+         7.4
+        ],
+        [
+         "in",
+         5.67
+        ],
+        [
+         "the",
+         4.85
+        ],
+        [
+         "next",
+         8.5
+        ],
+        [
+         "room",
+         7.63
+        ]
+       ],
+       "bits": 41.46,
+       "seconds": 5.42,
+       "word_rate": 7.65
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 7.6536,
+      "MAX_RATE": 7.6536
+     }
+    },
+    {
+     "bars": [
+      21,
+      22
+     ],
+     "what": "i knew the room before they let us in",
+     "section": "Verse 2",
+     "lines": [
+      {
+       "line": [
+        "Verse 2",
+        0
+       ],
+       "words": [
+        [
+         "i",
+         5.89
+        ],
+        [
+         "knew",
+         9.09
+        ],
+        [
+         "the",
+         4.38
+        ],
+        [
+         "room",
+         8.12
+        ],
+        [
+         "before",
+         8.01
+        ],
+        [
+         "they",
+         8.25
+        ],
+        [
+         "let",
+         8.14
+        ],
+        [
+         "us",
+         8.02
+        ],
+        [
+         "in",
+         5.7
+        ]
+       ],
+       "bits": 65.61,
+       "seconds": 5.0,
+       "word_rate": 13.12
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 13.1223,
+      "MAX_RATE": 13.1223
+     }
+    },
+    {
+     "bars": [
+      31,
+      32
+     ],
+     "what": "you're only in the next room",
+     "section": "Chorus 2",
+     "lines": [
+      {
+       "line": [
+        "Chorus 2",
+        1
+       ],
+       "words": [
+        [
+         "you're",
+         1.98
+        ],
+        [
+         "only",
+         1.98
+        ],
+        [
+         "in",
+         1.91
+        ],
+        [
+         "the",
+         2.75
+        ],
+        [
+         "next",
+         5.04
+        ],
+        [
+         "room",
+         1.98
+        ]
+       ],
+       "bits": 15.65,
+       "seconds": 5.42,
+       "word_rate": 2.89
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 2.8893,
+      "MAX_RATE": 2.8893
+     }
+    },
+    {
+     "bars": [
+      47,
+      48
+     ],
+     "what": "you were only in the next room",
+     "section": "Last Chorus",
+     "lines": [
+      {
+       "line": [
+        "Last Chorus",
+        1
+       ],
+       "words": [
+        [
+         "you",
+         7.55
+        ],
+        [
+         "were",
+         8.5
+        ],
+        [
+         "only",
+         7.46
+        ],
+        [
+         "in",
+         1.53
+        ],
+        [
+         "the",
+         2.19
+        ],
+        [
+         "next",
+         4.14
+        ],
+        [
+         "room",
+         1.41
+        ]
+       ],
+       "bits": 32.77,
+       "seconds": 5.42,
+       "word_rate": 6.05
+      }
+     ],
+     "costs": {
+      "OVER_RATE": 0.0,
+      "MEAN_RATE": 6.0504,
+      "MAX_RATE": 6.0504
+     }
+    }
+   ]
+  }
+ }
+}
