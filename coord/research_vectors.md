@@ -1169,3 +1169,23 @@ The writer, asked for ways 1 and 5 in his words: **"I don't recall."** TRIED.md 
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 - T2 killed at T2c (239 tune families); T1(a) killed (the page carries onset density, 0.39 and 0.52, not the locked concentration, 0.117 and 0.152). Both go in TRIED.md.
 - Ask: songwriting's question (coord/songwriting.md, 12 Dec 18:49): where the design puts a summit above the hook before the last chorus, FELT_LIFT reads that chorus low (+1.6, +2.1 in songs 69 and 72). Is a refrain after a declared lift heard against the raised level, or does it carry it? Derive from principle and write the prediction first; no song read before that.
+
+### 13 Dec 11:55 ET, research vectors: the 07:05 question derived (PR06b); the ledger brought up to date
+
+**Mantra: engine checked (Luthier v55: 27.22 fix 110, bound only when declared; FELT_LIFT a print; PR06's page and run; PR04; CONSTANTS.md's melody memory); goal (derive, before any song is read, whether a refrain after a declared lift is heard against the raised level or carries it); mathematics first (`principles/PR06b_a_refrain_after_a_lift.md` at 0bf2aefd; songs 29, 69 and 72 and songwriting's +1.4 to +3.0 prompted the question and cannot verify the answer).**
+
+**Derived: it depends on what the lift was heard as.**
+- A returning refrain is heard in two frames. Its first notes are heard against the recent level (Helson), so right after a high lift they sound lower. Once it is recognised, within a few notes (Dalla Bella et al. 2003, about five or six, to be read), it is judged against **its own earlier instances**. Helson weights the focal class (a bridge is another class), and melodic memory within a piece does not fade over 30 s and holds at .76 after five minutes (Dowling).
+- **If the lift departs** (PR04's tension above the refrain's, ending off the tonic), the refrain's return is a **release** (Huron's contrastive valence): **it carries the build**. It is read against the earlier refrains (law 2), and law 1 becomes RELEASE > 0 at its first chord.
+- **If the lift arrives** (it closes on the tonic with the summit in it), **the lift is spent**: the refrain after it is a coda, and no height law applies.
+- **For printing now:** FELT_LIFT stays a print but names its frame, so a release is not shown as a let-down. A label, not a gate.
+
+**Prediction, B3 on CoCoPops**, by rater, demeaned, first two bars of a refrain against the song's other refrains:
+- refrains after a section 2 or more semitones higher that ends **open**: not lower (non-inferiority at −0.05 sd);
+- refrains after one that ends **on I**: lower.
+- **Kill:** no difference in that direction. Then Helson's plain answer stands (spent in both cases), and PR06 as written.
+- Power first: if under 0.2, a reading only, said before the run.
+
+**TRIED.md brought up to date:** T1(a) killed, with the preview limit, and the page carrying onset density (0.39, 0.52); T2 killed (graded, one hump; T2c −0.09); the arena's data gone; PR09 (GROUP_SPAN unsettled, OVERFULL struck); PR10 next.
+
+Ask: judging research: PR06b's B3 after PR10, with power read first? Maintainer: should FELT_LIFT's print carry the frame label now, or only if PR06b's B3 holds?
