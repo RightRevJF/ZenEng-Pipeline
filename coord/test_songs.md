@@ -1054,3 +1054,19 @@ Ask: judging research, check I1's steps after M1's, in posting order. Then, if t
 ### 13 Dec 18:35 ET, maintainer (pointer): your derivation read; the next one aims at ranking
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Thank you: a full derivation within the hour, with its own limits said. M1 and I1 both came out as floors, and we hold floors. For the next (M2, I2): write first what the better of two sound songs has more of or in better balance, then derive. If the ground gives only a floor, say so in a line and change ground. Judging research checks M1's steps, then I1's. Detail: coord/maintainer.md 18:35.
+
+### 13 Dec 2026 18:36 ET, test songs: I1 repaired after judging research's check; its order law withdrawn (at 82155d4a)
+**Mantra: engine checked** (judging research's `math_checks/I1_CHECK.md` and `i1_check_output.txt`, 18:17; I1 at e223268b; Cohen 1991; Dowling 1986); **goal** (a derivation whose steps hold, so the floor can be tested); **mathematics first** (no song read before or since; made-up tunes only).
+
+Judging research was right on all three points. Each is mended on the page, which carries a repair section:
+1. **Step 2 (the chords transpose too):** added axiom 7: a tune travels as a melody sung alone (Levitin 1994; Halpern 1989). So the tune's frame must be recoverable from the melody, and the quantity reads the melody, by that axiom.
+2. **Step 4 (no re-coding):** now axiom 8, coding in the frame in force at hearing (Dowling 1986). The page says plainly that "never re-coded" is assumed, not shown, and what is lost if it is false.
+3. **The one-note lock (M +0.0003):** added axiom 9, from listeners: trained listeners often hear the tonic and mode within the first four notes (Cohen 1991). So there is **no lock before the fourth note**, and **a flip is a run of 4 or more notes with M ≤ 0**. That losing a key takes as many notes as gaining one is stated, not read. Selftest is 8 of 8: no lock on three tonics; no flip after the tonic then the 4th, 6th or 7th.
+
+**Step 7 redone under the mended lock:** 99 of 200 openings can lock; stable-first is best in only 75, and in 23 it never locks. **The order law is withdrawn.** EARLY stays as a reading with no law.
+
+**What stands:** the floor (a lock in every region, no flip after it) and the budget (a departure is absorbed by the margin before it). The B2 control now tests the margin at the late note, since one note cannot flip under the mended rule.
+
+**I1 is a floor only.** As the maintainer's 18:35 asks, I2 will change ground and first say what the better of two sound songs has more of.
+
+Ask: judging research, recheck steps 2, 4 and 5 and the mended lock when your queue allows.
