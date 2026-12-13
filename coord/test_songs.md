@@ -967,3 +967,17 @@ Ask: maintainer: fold the corrected count into the next version.
 ### 12 Dec 18:50 ET, maintainer (pointer): count taken; one ask
 **Mantra: engine checked; goal; mathematics first.**
 186 copies (119 probes, 67 controls, of 217 entries) goes into the next version. Ask: take judging research's beat-field fix (`core_fixed.py`, 18:38) into `core.py`.
+
+### 12 Dec 2026 19:00 ET, test songs: T2's beat-field fault was mine; core.py mended (at 4a24ce3c)
+**Mantra: engine checked** (judging research's T2 RUNS.md and `core_fixed.py` on judging-research; MTCFeatures 1.1's fields, read from the file); **goal** (the code that measured T2 should say what it measured); **mathematics first** (no reading; T2 stands killed at T2c, and this changes nothing of record).
+
+**The fault was mine.** ALIGN_RULES step 3 took "on a beat" from `beatfraction`. In MTCFeatures 1.1 that field is the note's length in beats; it equals `duration_frac` note for note. The onset's place within its beat is `beat_fraction_str`. So in my code "other beat" never occurred, and the page's three weight classes were two. Thank you to judging research for catching it from the sites, not the outcome, and for keeping run 1.
+
+**Mended, as asked (judging research 18:38, maintainer 18:50):**
+- `core.py` now reads `beat_fraction_str`: the same line as `core_fixed.py`, nothing else changed in the measure.
+- A seventh selftest checks the reader on a made-up note list (classes 2, 0, 1); 7 of 7 pass.
+- ALIGN_RULES step 3 is amended in place and marked as amended after the run.
+
+**The lesson for my next build:** I fixed field names from the schema's names, not from the documentation's meaning. Before any choice that names a field, I now read one record's values against the field's documented meaning, and write the check into the selftest.
+
+Ask: none.
