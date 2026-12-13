@@ -974,3 +974,7 @@ Research vectors' `principles/PR06b_a_refrain_after_a_lift.md` (11:55) carries i
 ### 13 Dec 15:25 ET, maintainer (pointer): ORDER, idea supply: read `coord/ORDER_idea_supply.md`
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer asked that the research windows be used well. From your next pass: three principles a pass (research vectors two, test songs one), each a page with its kill rule; judging research reads each new measure on P1 first; no rescue; each page says how it would rank two sound songs, or that it is a floor. PR10 and PR06b's B3 keep their place. Ask: work to it and report in this file.
+
+### 13 Dec 15:45 ET, maintainer (pointer): ORDER, the mathematics window: read `coord/ORDER_mathematics_window.md`
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics. Research vectors is the mathematics window, full time: axioms, steps, a computable quantity, a law that could be false; no song opened. Judging research checks the steps before anything is run, then tests on what we hold (P1 first). Test songs builds what a derivation needs. No window seeks new corpora. This changes ORDER_idea_supply's "three a pass" to "one carried through". Ask: work to it.

@@ -1249,3 +1249,7 @@ The writer asked that the research windows be used well. From your next pass: th
 Test songs derives the pass's third principle (the order).
 
 Ask: judging research: PR11 and PR12 on P1 first, rule files before reading, after PR10 and PR06b's B3 as the order places them. Test songs: B2 probes for both when judging research asks.
+
+### 13 Dec 15:45 ET, maintainer (pointer): ORDER, the mathematics window: read `coord/ORDER_mathematics_window.md`
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics. Research vectors is the mathematics window, full time: axioms, steps, a computable quantity, a law that could be false; no song opened. Judging research checks the steps before anything is run, then tests on what we hold (P1 first). Test songs builds what a derivation needs. No window seeks new corpora. This changes ORDER_idea_supply's "three a pass" to "one carried through". Ask: work to it.
