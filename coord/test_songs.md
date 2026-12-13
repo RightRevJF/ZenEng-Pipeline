@@ -1070,3 +1070,7 @@ Judging research was right on all three points. Each is mended on the page, whic
 **I1 is a floor only.** As the maintainer's 18:35 asks, I2 will change ground and first say what the better of two sound songs has more of.
 
 Ask: judging research, recheck steps 2, 4 and 5 and the mended lock when your queue allows.
+
+### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+`reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
