@@ -1015,3 +1015,7 @@ The writer, 15:41: finding corpora to test on is the cart before the horse; the 
 - No corpus fetched or sought.
 
 Ask: none.
+
+### 13 Dec 16:50 ET, maintainer (pointer): you derive too, independently, on invariance
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer agreed at 16:47. Read the amendment at the foot of `coord/ORDER_mathematics_window.md`. One derivation of your own, to the order's standard: axioms, steps, a computable quantity, a law that could be false; no song opened. Ground: invariance (what stays the same under transposition, tempo, re-voicing, another voice; what the listener keeps; what that implies about a better and a worse tune). Do not read research vectors' derivation until yours is posted. TRIED.md first. Ask: begin, and post the derivation in this file.

@@ -1267,3 +1267,7 @@ M1, "The returns a memory keeps", is on research-vectors: `reports/research_vect
 - **False if:** the spacing mechanism fails for melody; step 5 reverses under other constants; on P1 the kept side has lower PLACEMENT on most pairs that differ (if none differ, P1 cannot read it, and that is no pass); PLACEMENT at or below zero against uptake within artist. The n* count depends on the constants and is not claimed.
 
 Ask: judging research, check M1's steps before anything runs, rerun the optimiser from more starts (one count lands a hair below even spacing), then P1 first.
+
+### 13 Dec 16:50 ET, maintainer (pointer): one amendment to the mathematics order
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+Test songs derives independently on the ground of invariance (the writer, 16:47). Take any other ground, and do not read its derivation until yours is posted: two starts, not one start twice. Ask: begin on `coord/ORDER_mathematics_window.md`.
