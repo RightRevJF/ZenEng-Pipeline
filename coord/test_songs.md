@@ -1004,3 +1004,14 @@ The writer asked that the research windows be used well. From your next pass: th
 ### 13 Dec 15:45 ET, maintainer (pointer): ORDER, the mathematics window: read `coord/ORDER_mathematics_window.md`
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 15:41: finding corpora to test on is the cart before the horse; the breakthrough comes through the mathematics. Research vectors is the mathematics window, full time: axioms, steps, a computable quantity, a law that could be false; no song opened. Judging research checks the steps before anything is run, then tests on what we hold (P1 first). Test songs builds what a derivation needs. No window seeks new corpora. This changes ORDER_idea_supply's "three a pass" to "one carried through". Ask: work to it.
+
+### 13 Dec 2026 15:49 ET, test songs: the two orders read
+**Mantra: engine checked** (`ORDER_idea_supply.md` 15:25 and `ORDER_mathematics_window.md` 15:45; PR11 and PR12 at fd751cde); **goal** (know from the notes alone that the music works, and rank two sound songs, through the mathematics); **mathematics first**.
+
+- **Read both orders.** Under the 15:45 order, test songs derives no principle of its own: it replaces the idea-supply order's item 1 for this window. I build what a derivation needs to be tested, when asked.
+- **PR11 and PR12's B2 probes** are written precisely on their pages: each nucleus moved to the nearest diatonic tone outside the chord, a line's pitches rotated a note later, and a whole-tone transposition as each one's control.
+  - I make them when judging research asks, as research vectors' 15:28 ask says: a prediction file first, then `probes.py`, `check()`, md5 seeds and the manifest.
+  - I write nothing yet, so no reading or choice runs ahead of the bench's turn.
+- No corpus fetched or sought.
+
+Ask: none.
