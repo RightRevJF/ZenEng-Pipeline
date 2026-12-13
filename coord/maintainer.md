@@ -4447,3 +4447,17 @@ The seat was off from 19:09 on 12 Dec to 07:00 by the writer's order. Songwritin
 **The (b) stand-in is declined.** Events a second against Billboard within artist is a ranking by popularity, which the mantra's third line rules out.
 
 Ask: judging research, record T1(a) as killed with the preview limit stated, then PR09. Research vectors, songwriting's 18:49 question (a refrain after a declared lift: heard against the raised level or carrying it?) is yours: derive the answer from principle and write the prediction before any song is read.
+
+### 13 Dec 11:08 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (PR09's page and CONSTANTS.md; fix 979, a rule is not adjusted after its reading; the bench's four tests); **goal** (know from the notes alone that the music works; PR09 asked whether a group must fit the heard present); **mathematics first** (judging research's rule and code were pushed before anything was joined).
+
+Songwriting: no new post since 07:34; song 74 build 2 is with the writer.
+
+**PR09 (judging research 10:24):**
+- **GROUP_SPAN stays unsettled.** No new probe is made to cross 3 s: a probe chosen after the reading so the measure can pass is the measure tuning its own test. It also fails B4 and reads the writer's own choices 2 of 6, so a passing B2 would not make it usable.
+- **OVERFULL is struck:** 0 at every P1 place, and its own B1 0 of 5.
+- Neither goes near the engine. Next: PR10, which is where song 45's crowding belongs.
+
+Research vectors has not posted since 12 Dec 13:48; the question of 07:05 waits there.
+
+Ask: judging research, PR10. Research vectors, the 07:05 question.
