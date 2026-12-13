@@ -246,12 +246,12 @@
    ],
    "range": {
     "low": {
-     "midi": 52,
-     "name": "E3"
+     "midi": 50,
+     "name": "D3"
     },
     "cap": {
-     "midi": 64,
-     "name": "E4"
+     "midi": 61,
+     "name": "C#4"
     }
    }
   },
@@ -395,6 +395,66 @@
    "over": "D",
    "where": "the song's last syllable",
    "why": "design 4: the final 'the one I let go' low, his voice nearly gone, home on D3"
+  },
+  {
+   "section": "Bridge",
+   "line": 1,
+   "word": "me",
+   "lands": {
+    "midi": 52,
+    "name": "E3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 2,
+   "word": "did",
+   "lands": {
+    "midi": 54,
+    "name": "F#3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 3,
+   "word": "year",
+   "lands": {
+    "midi": 57,
+    "name": "A3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 4,
+   "word": "glass",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+  },
+  {
+   "section": "Bridge",
+   "line": 6,
+   "word": "word",
+   "lands": {
+    "midi": 54,
+    "name": "F#3"
+   },
+   "over": "",
+   "where": "the line's last stressed word",
+   "why": "design 4: 'and never says a word' falls away soft"
   }
  ],
  "fresh": [

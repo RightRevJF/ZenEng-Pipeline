@@ -9,7 +9,7 @@ R = lambda lo, cap: dict(low=N(lo), cap=N(cap))
 VERSE = [["D", "Bm"], ["G", "A"]] * 4
 CHORUS = [["G", "D"], ["Bm", "A"], ["G", "D"], ["Em", "A"], ["G", "D"]]      # design 1 and 5: 'go' on E4 over D, the ninth, unresolved
 BRIDGE = [["Bm", "G"], ["D", "A"], ["Bm", "G"], ["D", "A"], ["G", "D"], ["Em", "A"]]   # design 4: 'seen' on F#4 over D
-VR, CR, BR, CR3 = R(50, 57), R(55, 62), R(52, 64), R(50, 62)
+VR, CR, BR, CR3 = R(50, 57), R(55, 62), R(50, 61), R(50, 62)     # build 2: the bridge cap 61 (build 1: 64; its first line began on 62)
 # design 2: verses D3 to A3, low-middle and quiet; the chorus lifts about a fifth, 'go' on E4 above its cap (D4);
 # design 4: the bridge climbs line by line to 'seen' F#4, the summit (above its cap, 749.286b); the last 'go' low on D3, drawn fresh (749.316)
 
@@ -26,6 +26,10 @@ go = lambda sec, line, m, why: dict(section=sec, line=line, word="go", lands=N(m
 aimed = [go("Chorus 1", 1, 64, "design 1: the hook's top on 'go', held; design 2 and 5: E4 over D, unresolved"),
          go("Chorus 1", 5, 64, "design 1: the hook's top on 'go' where it returns"),
          go("Chorus 3", 5, 50, "design 4: the final 'the one I let go' low, his voice nearly gone, home on D3")]
+bl = lambda line, word, m, why: dict(section="Bridge", line=line, word=word, lands=N(m), over="", where="the line's last stressed word", why=why)
+CLIMB = "design 4: the bridge climbs a line at a time (build 2; build 1 had no pin for it and began high)"
+aimed += [bl(1, "me", 52, CLIMB), bl(2, "did", 54, CLIMB), bl(3, "year", 57, CLIMB), bl(4, "glass", 59, CLIMB),
+          bl(6, "word", 54, "design 4: 'and never says a word' falls away soft")]
 fresh = [dict(section="Chorus 3", line=5, why="design 4: the last line sung low, unlike the hook it repeats; drawn fresh (749.316)")]
 
 players = [   # design 6 (A), NINES_PARTS.md's entry ladder
