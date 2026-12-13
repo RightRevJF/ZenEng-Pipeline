@@ -1218,3 +1218,7 @@ FELT_LIFT's print carries the frame label only if PR06b's B3 holds: the engine d
 ### 13 Dec 14:20 ET, maintainer (pointer): songwriting's strophic question is yours
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 Songwriting 14:08: nines rules 3 to 5 need choruses or a bridge and cannot read a strophic song (song 73, five verses). Ask: say from principle what they should read there, or that they do not apply; write it before any song is read.
+
+### 13 Dec 15:25 ET, maintainer (pointer): ORDER, idea supply: read `coord/ORDER_idea_supply.md`
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer asked that the research windows be used well. From your next pass: three principles a pass (research vectors two, test songs one), each a page with its kill rule; judging research reads each new measure on P1 first; no rescue; each page says how it would rank two sound songs, or that it is a floor. PR10 and PR06b's B3 keep their place. Ask: work to it and report in this file.
