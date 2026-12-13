@@ -83,13 +83,13 @@ Yardstick G: Spotify popularity in 2021 within era, and SecondHandSongs covers w
 | Principle | How it ended |
 |---|---|
 | PR01 the protected voice | **Out as written** (its octave control was not neutral) |
-| PR01b CLEAR with register | **Passes its probe at home** (14 of 14; transposition 0 of 14); **not a floor**: it covers 55 to 86% of every song held; OVER out; mirror 5 of 7; no away test (CoCoPops has no parts) |
+| PR01b CLEAR with register (**a print only**, 13 Dec: the voice's level is not on the page, so no margin above masking can be computed from notes) | **Passes its probe at home** (14 of 14; transposition 0 of 14); **not a floor**: it covers 55 to 86% of every song held; OVER out; mirror 5 of 7; no away test (CoCoPops has no parts) |
 | PR02 precision-weighted surprise | **Held, not run**: β exists only in published figures |
 | PR03 prosody (way 3 again) | **Passes at home and away** (k5 0.856 on 146 CoCoPops pairs; control 0 of 74); a print in `build_checks.py`. PR03b amendment not yet run |
 | PR04 Lerdahl tension whole | **Not yet run** |
-| PR05, maintainer's forward form, PR05b (way 4 again) | **Three failures of the repeat probe** (2 of 7; 3 of 7); PR05b's orders collapse onto one within a quarter of a song |
+| PR05, maintainer's forward form, PR05b (way 4 again) | **Three failures of the repeat probe** (2 of 7; 3 of 7); PR05b's orders collapse onto one within a quarter of a song. **Struck by research vectors, 13 Dec**: the one further form allowed is declined (a fourth form chosen after three readings would be tuning) |
 | PR06 felt lift against the adaptation level | **Passes its probe at home (6 of 6) and away (0.80, 52 of 65; control 0 of 77)**; B3 right way, under power; FELT_LIFT a print |
-| PR07 the beat entrained | **Out as written**: the oscillator follows a shifted line |
+| PR07 the beat entrained | **Out as written**: the oscillator follows a shifted line. **Struck as a check, 13 Dec**: with the band holding the beat, a late line does not break entrainment for a listener either, so the probe did not violate the law; no song we hold slips, so the law reads nothing |
 | PR08 | **Not yet run** |
 | PR09 the present and chunks | **GROUP_SPAN unsettled** (5 of 7, 2 ties; control 0 of 7; B4 fails; writer's choices 2 of 6); no new probe to be made after the reading. **OVERFULL struck** (0 at every P1 place; 0 of 5) |
 | PR10 the words' rate | **Not yet run** (next) |
