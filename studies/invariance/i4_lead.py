@@ -13,14 +13,19 @@ first syllable. The title is a list of words.
                        ignored), the title's words following on the next word-starts
   approach of onset p  the notes from the first note of the line before p's line (p's own line if
                        it is the first) up to p - 1
-  a note q0 < p KNOWS the arrival at p if, for some context length k with K <= k <= q0 - a,
-                       the k events ending at q0 (all inside the approach) occurred earlier in the
-                       song, ending at some r with r + (p - q0) < p, and EVERY such earlier r was
-                       followed (p - q0) notes later by a title onset
-  lead(p)              p - q0 for the earliest knowing q0 in the approach; 0 if none
-  LEAD(p)              lead(p) / (p - a), the share of the approach in which the title is known
-  LEAD (song)          the mean of LEAD(p) over the title's onsets after its first. The first
-                       arrival is not counted: nothing earlier in the song can tell it.
+  a note q0 in the approach (a <= q0 < p) KNOWS the arrival at p if, for some context length
+                       k >= K, the k events ending at q0 (the context may start before the approach,
+                       mended 14 Dec) occurred earlier in the song, ending at some r with
+                       r + (p - q0) < p, and EVERY such earlier r was followed (p - q0) notes later
+                       by a title onset
+  lead(p)              p - q0 for the earliest knowing q0 in the approach; 0 if none. THE COUNT is
+                       the law's quantity (mended 14 Dec: step 5 counts notes heard knowing)
+  LEAD(p)              lead(p) / (p - a), a print only
+  arrivals             a title onset counts as an arrival only if it is the first title onset of its
+                       section (mended 14 Dec: the title sung twice in one chorus is one arrival);
+                       notes need a 'section' field (falls back to 'line' if absent)
+  song LEAD_N          the mean of lead(p) over the arrivals after the first, a print only; at P1 the
+                       reading is lead(p) at the arrival or arrivals whose approach holds the place
 """
 import re
 import sys
@@ -67,7 +72,7 @@ def lead(notes, p, onsets, e=None):
     onset_set = set(onsets)
     for q0 in range(a, p):
         d = p - q0
-        for k in range(K, q0 - a + 1):
+        for k in range(K, q0 + 1):
             ctx = e[q0 - k + 1:q0 + 1]
             past = [r for r in range(k, p - d) if e[r - k + 1:r + 1] == ctx]
             if past and all(r + d in onset_set for r in past):
@@ -75,14 +80,26 @@ def lead(notes, p, onsets, e=None):
     return 0, a
 
 
+def arrivals(notes, onsets):
+    seen, out = set(), []
+    for p in onsets:
+        sec = notes[p].get("section", notes[p]["line"])
+        if sec not in seen:
+            seen.add(sec)
+            out.append(p)
+    return out
+
+
 def song_lead(notes, title):
     on = title_onsets(notes, title)
+    arr = arrivals(notes, on)
     e = events(notes)
     per = []
-    for p in on[1:]:
+    for p in arr[1:]:
         d, a = lead(notes, p, on, e)
         per.append({"onset": p, "lead": d, "approach": p - a, "LEAD": d / (p - a) if p > a else 0.0})
-    return {"onsets": on, "per": per,
+    return {"onsets": on, "arrivals": arr, "per": per,
+            "LEAD_N": (sum(x["lead"] for x in per) / len(per)) if per else None,
             "LEAD": (sum(x["LEAD"] for x in per) / len(per)) if per else None}
 
 
@@ -108,11 +125,11 @@ def selftest():
     # 1. one returning arrival, told before it arrives, and the first arrival not counted
     assert len(r["onsets"]) == 2 and len(r["per"]) == 1, r
     full = r["per"][0]
-    assert full["lead"] > 0 and r["LEAD"] > 0.5, full
+    assert full["lead"] == full["approach"] and r["LEAD"] == 1.0, full   # verbatim: known from the approach's first note
     # 2. the setup line changed before the return: the title is told later, or not at all
     V2b = ([60, 59, 57, 55, 57, 59, 62, 64], [2, 1, 1, 1, 1, 1, 1, 2], None)
     varied = song_lead(_song([V1, V2, Hk, V1, V2b, Hk], title), title)
-    assert varied["LEAD"] < r["LEAD"], (varied["LEAD"], r["LEAD"])
+    assert varied["LEAD_N"] < r["LEAD_N"], (varied["LEAD_N"], r["LEAD_N"])
     # 3. transposition and tempo: every lead unchanged
     tr = [dict(n, midi=n["midi"] + 5, dur=n["dur"] * 1.7) for n in song]
     assert song_lead(tr, title)["per"] == r["per"], "invariance"
@@ -120,13 +137,24 @@ def selftest():
     #    once led to the title and once to a different line
     O = ([64, 62, 60, 59, 60, 62, 60, 55], [1, 1, 1, 1, 1, 1, 2, 2], None)
     amb = song_lead(_song([V1, V2, Hk, V1, V2, O, V1, V2, Hk], title), title)
-    assert amb["LEAD"] < r["LEAD"], (amb["LEAD"], r["LEAD"])
+    assert amb["LEAD_N"] < r["LEAD_N"], (amb["LEAD_N"], r["LEAD_N"])
     # 5. no return, no reading
     assert song_lead(_song([V1, V2, Hk], title), title)["LEAD"] is None
     # 6. the title onsets are found by words, case and punctuation ignored
     s6 = _song([V1, ([60, 62, 64, 65], [1, 1, 1, 1], ["Hold", "on,", "to", "Me!"])], title)
     assert title_onsets(s6, title) == [8], title_onsets(s6, title)
-    print("selftest: 6 of 6 passed (made-up songs only)")
+    # 7. judging research's C: a longer setup returned verbatim is known for more notes (the count)
+    Vlong = ([60, 62, 64, 62, 60, 64, 67, 65, 64, 62, 60, 64, 67, 69], [1] * 14, None)
+    lng = song_lead(_song([V1, Vlong, Hk, V1, Vlong, Hk], title), title)
+    assert lng["per"][0]["lead"] > full["lead"], (lng["per"][0], full)
+    # 8. judging research's E: the title sung twice in one section is one arrival
+    Hk2 = (Hk[0] + Hk[0], Hk[1] + Hk[1], Hk[2] + Hk[2])
+    twice = _song([V1, V2, Hk2, V1, V2, Hk2], title)
+    for n in twice:
+        n["section"] = n["line"] // 3
+    tw = song_lead(twice, title)
+    assert len(tw["onsets"]) == 4 and len(tw["arrivals"]) == 2 and tw["per"][0]["lead"] == tw["per"][0]["approach"], tw
+    print("selftest: 8 of 8 passed (made-up songs only)")
 
 
 if __name__ == "__main__":

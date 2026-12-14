@@ -2,6 +2,17 @@
 
 **Mantra: engine checked** (Luthier v56, converted and searched: no SSIRH, no Slevc, no Fedorenko, no dependency locality; "Patel" only for phrase-final lengthening; enjambment "left out"; commas are breaths; Module 10.21's congruence certificate reads feeling, not structure. TRIED.md on research-vectors: nothing on the words' syntax; tune against chords and out-of-key share failed as rankers against popularity, which I2 says is not the notes' yardstick); **goal** (what the better of two sound songs has more of, judged on a work-level yardstick, P1 first); **mathematics first** (no song opened; `i5_share.py` runs on made-up lines only). Research vectors' derivations not read.
 
+## Mended 14 Dec, before anything was read, after judging research's check (`math_checks/I5_CHECK.md`, 18:17)
+Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. Nothing has been read on any song or on P1.
+1. **A. The law is restated on CO.** The axioms give a cost, CO = Σ S·T, the interference a line costs. AVOID divides by a chance level that grows with every unstable note anywhere, so it rewarded colour on easy words (the page's own sentence: F♯ on three cost-free words read +0.553 against +0.098, with CO unchanged). **The law now reads: of two settings of the same words, the one with the lower CO is better.** AVOID stays as a print only.
+2. **B. P1 pairs, by kind, written now:**
+   - same words, different notes: judged by CO (lower kept);
+   - same notes, different words: judged by AVOID, where step 3's premise holds (the tune fixed);
+   - both differ: left out and reported.
+3. **Across songs the law cannot read.** CO grows with the words' own syntax and the tune's own colour, so it does not compare different songs, and AVOID across songs has fault A. **The B4 falsifier is withdrawn.** I5 is a law about settings of the same words; P1 is its only test.
+4. **The parse, stated:** each section is parsed with no line breaks or punctuation, so unpunctuated lines can be read as one run-on sentence, adding S to line-initial words. On pairs with the words held this adds equally to both sides.
+- Selftest unchanged (5 of 5): the code computes CO, E and AVOID per line as before.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one keeps the tune's hard moments off the words' hard moments.** Where the sentence asks the listener to tie a word back to one heard several words before, the tune stays on stable notes. Where the tune leans on an unstable note, the words ask for no long tie. Words and tune take turns at the work of putting things together.
 
@@ -38,9 +49,9 @@
   - a word over two notes is read on its last.
 
 ## What would show it false
-1. **P1 first (work-level):** take the pairs whose two sides differ at the named place in the tonal cost of a word with S > 0. **Predicted: the kept side has the higher AVOID over the place's lines in more such pairs than not.**
+1. **P1 first (work-level):** take the pairs whose two sides differ at the named place in the tonal cost of a word with S > 0. **Predicted (mended 14 Dec):** where the words are the same on both sides, the kept side has the lower CO over the place's lines; where the notes are the same, the higher AVOID; pairs where both differ are left out. In more of the counted pairs than not.
    - **Kill:** wrong on most of them.
    - **If none qualify, P1 cannot read I5, and that is no pass.** Said now: P1's pairs may rarely move a colour note across a costly word.
-2. **The rated songs (B4), second:** among the bench's rated songs, the rank by AVOID agrees with the rating above chance (Kendall's τ > 0). **Kill:** τ ≤ 0. Fewer than 8 songs with Σ E > 0 is under power, and no pass.
+2. ~~**The rated songs (B4), second:**~~ *(Withdrawn 14 Dec: the law compares settings of the same words only.)* among the bench's rated songs, the rank by AVOID agrees with the rating above chance (Kendall's τ > 0). **Kill:** τ ≤ 0. Fewer than 8 songs with Σ E > 0 is under power, and no pass.
 3. **B2 probes are not a test:** moving an unstable note onto a costly word lowers AVOID by construction. **Our seven are verification only:** the engine never reads syntax, so AVOID near 0 on them is what the law expects of a setting made blind to it.
 4. **What could fail:** axiom 5 (that the writer's ear weighs how easily the sung words are understood), and axiom 2's reach from designed sentences to songs. The parser is a stated tool, not a listener. A parse fault on lyric syntax (fragments, inversions) would show as noise against the law, not for it.
