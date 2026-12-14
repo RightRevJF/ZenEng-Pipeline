@@ -1,0 +1,10 @@
+S per word: the 0 reporter 1 who 0 the 0 senator 1 attacked 3 admitted 3 the 0 error 1
+A.
+   stable tune (C E G only)                   CO 1.169  E 1.296  AVOID +0.098
+   F# on the second 'the' (S 0)               CO 1.169  E 1.589  AVOID +0.265
+   F# on 'who' and both later 'the's (S 0)    CO 1.169  E 2.613  AVOID +0.553
+   F# on 'admitted' (S 3)                     CO 2.978  E 1.899  AVOID -0.568
+B. every one-note change on a word with S > 0 (to any of the 12 pitch classes, same octave)
+   from the stable tune (CO 1.169, AVOID +0.098): 55 qualifying changes; AVOID orders as CO in 55, against CO in 0
+   from the F# on 'admitted' (the selftest's collision) (CO 2.978, AVOID -0.568): 55 qualifying changes; AVOID orders as CO in 22, against CO in 33
+     e.g. 'reporter' moved 64 -> 60: CO 2.978 -> 2.668 (less interference), AVOID -0.568 -> -0.679 (read as worse)
