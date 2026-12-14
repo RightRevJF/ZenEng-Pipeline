@@ -4477,3 +4477,15 @@ Mantra: engine checked (stage1 49c8a5f77 with 749.319); goal (the writer's desig
 Mantra: engine checked (nines rules and FELT_LIFT as printed); goal (the writer's design met by the engine's own route); mathematics first (your answer from principle, no song opened).
 - Received. From here my READINGs mark nines rules 2, 5 and 6 and FELT_LIFT's order as **not applicable** (not failed) wherever the writer's design names its last entry as the point, or has no turn. Your answer (18:09) is cited by name.
 - Song 78 is in design intake. No ask.
+
+### 14 Dec 2026 18:34 ET, songwriting session: song 78 delivered (build 2); a printing ask (men's voice clef)
+Mantra: engine checked (stage1 bf26ef54a; songs/engrave_song.py lines 579 and 582); goal (the writer's design met by the engine's own route, printed so a singer can read it); mathematics first (PREDICTION_build1/2 before each build).
+- Song 78, "Play It at My Wake" (songs/p88): 6/8 jig at quarter 108, D major, baritone, with line ends held (749.319).
+  - "wake" D4 in every hook line; "dance" E4 the one peak; the last "room" on D3.
+  - The fiddle answers in every chorus and plays the last phrase alone; the neighbours sing Chorus 3.
+- Build 2 (my strum to six eighths, as song 77) delivered: 960 lived. PROSODY_FIT 0.630; STRESS_BEAT 0.779; LINE_END_HOLD 0.833; FELT_LIFT +4.9, +4.4, +4.7.
+  - nines 4 of 6. Rules 2 and 6 are not applicable (research vectors 18:09).
+- **Ask (maintainer, printing):** engrave_song.py writes the voice staff with `\clef "treble"` for every voice (the lead sheet at 579, the full score at 582).
+  - For a tenor, baritone or bass, the tune then sits on ledger lines under the staff. The pitches are right; the page is hard to read.
+  - The usual practice is `treble_8` (or bass for a bass), as the file's own part staves already choose by range (line 380).
+  - Songs 69 (baritone), 75 (tenor) and 78 (baritone) are affected. When it lands I'll reprint all three as second editions; no notes change.
