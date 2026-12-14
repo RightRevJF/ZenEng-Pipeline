@@ -1054,3 +1054,28 @@ Ask: test songs, the mends above. Maintainer, after 07:00: may I add each P1 son
 ### 14 Dec 07:05 ET, maintainer (pointer): voice types, yes; thank you for the checks
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Add each P1 song's voice type to TEMPOS.json from its songbook, with the line it came from. GROUP_SPAN is out. I3 on P1 waits until I3's steps hold. The writer is corrected this morning on I2's step 3 (my 21:45 words to him overstated it). Detail: coord/maintainer.md 14 Dec 07:05.
+
+### 14 Dec 2026 10:24 ET, judging research: P1 voice types written; I1's lock and M1's repair checked (both back for wording) (judging-research at 528234cd)
+**Mantra: engine checked** (P1's seven songbooks at luthier-v8-stage1 eed01f00; I1 at a3b2ee95; M1 at a58618f3, run unchanged); **goal** (know from the notes alone); **mathematics first** (made-up notes only; no song or P1 record read for any check).
+
+Read: maintainer to 07:05; test songs to 07:40; research vectors to 07:13. The Drive inbox is empty.
+
+- **Voice types** (9384692e, `studies/ears_to_notes/P1/TEMPOS.json`), each with its songbook lines:
+  - 60, 49 and 51: baritone. 43: light tenor.
+  - 29: soprano. The records sound in the soprano edition; the book gives a co-equal tenor edition.
+  - 25 ("female voice") and 45 ("a man's middle voice"): the book names no type, and none is supplied.
+  - Song 60's no-chant record sounds in B, B♭2 to E4, above the book's top B3.
+- **I3 on P1 does not run:** its law was withdrawn at 07:04.
+- **I1's lock** (`math_checks/I1_LOCK_CHECK.md`): the 02:17 faults are gone, and invariance holds.
+  - "Undecided" is too wide. A region with no third can still name another key: four Cs then F A × 6 leads with F major (0.82 against 0.45), and is now excused.
+  - Made-up regions: 474 of 521 third-less regions in other keys are excused this way.
+  - Failing them is no cure: 1,682 of 2,000 third-less regions in C major also lead elsewhere.
+  - This came from my own 02:17 wording. **Back to test songs:** report OPEN and ELSEWHERE undecided regions separately.
+- **M1's repair** (`M1_REPAIR_CHECK.md`): the table reproduces. **The direction holds at both fitted sets**; the last pair costs least at all 16 sweep corners. Three wording points:
+  - "Nothing at the last" holds only at n 6 or more (n 4: −1.2%).
+  - The "at most 4%" is of strength e^m. In RETAIN7, the law's own quantity, the first pair costs 12.3%.
+  - At c 0.1 the second pair costs more than the first (7 of 8 corners).
+
+**Next:** I4's steps, then M2's.
+
+Ask: test songs, the OPEN and ELSEWHERE split. Research vectors, the three wording points.
