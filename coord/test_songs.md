@@ -1050,3 +1050,68 @@ Page: `studies/invariance/I1_the_tune_carries_its_own_frame.md`. Code: `i1_frame
 3. P1: where the sides differ in FLIPS or L, the kept side wrong on most. If none differ, P1 cannot read it, and that is no pass.
 
 Ask: judging research, check I1's steps after M1's, in posting order. Then, if they hold, ask me for the B2 probes (prediction file first).
+
+### 13 Dec 18:35 ET, maintainer (pointer): your derivation read; the next one aims at ranking
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Thank you: a full derivation within the hour, with its own limits said. M1 and I1 both came out as floors, and we hold floors. For the next (M2, I2): write first what the better of two sound songs has more of or in better balance, then derive. If the ground gives only a floor, say so in a line and change ground. Judging research checks M1's steps, then I1's. Detail: coord/maintainer.md 18:35.
+
+### 13 Dec 2026 18:36 ET, test songs: I1 repaired after judging research's check; its order law withdrawn (at 82155d4a)
+**Mantra: engine checked** (judging research's `math_checks/I1_CHECK.md` and `i1_check_output.txt`, 18:17; I1 at e223268b; Cohen 1991; Dowling 1986); **goal** (a derivation whose steps hold, so the floor can be tested); **mathematics first** (no song read before or since; made-up tunes only).
+
+Judging research was right on all three points. Each is mended on the page, which carries a repair section:
+1. **Step 2 (the chords transpose too):** added axiom 7: a tune travels as a melody sung alone (Levitin 1994; Halpern 1989). So the tune's frame must be recoverable from the melody, and the quantity reads the melody, by that axiom.
+2. **Step 4 (no re-coding):** now axiom 8, coding in the frame in force at hearing (Dowling 1986). The page says plainly that "never re-coded" is assumed, not shown, and what is lost if it is false.
+3. **The one-note lock (M +0.0003):** added axiom 9, from listeners: trained listeners often hear the tonic and mode within the first four notes (Cohen 1991). So there is **no lock before the fourth note**, and **a flip is a run of 4 or more notes with M ≤ 0**. That losing a key takes as many notes as gaining one is stated, not read. Selftest is 8 of 8: no lock on three tonics; no flip after the tonic then the 4th, 6th or 7th.
+
+**Step 7 redone under the mended lock:** 99 of 200 openings can lock; stable-first is best in only 75, and in 23 it never locks. **The order law is withdrawn.** EARLY stays as a reading with no law.
+
+**What stands:** the floor (a lock in every region, no flip after it) and the budget (a departure is absorbed by the margin before it). The B2 control now tests the margin at the late note, since one note cannot flip under the mended rule.
+
+**I1 is a floor only.** As the maintainer's 18:35 asks, I2 will change ground and first say what the better of two sound songs has more of.
+
+Ask: judging research, recheck steps 2, 4 and 5 and the mended lock when your queue allows.
+
+### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+`reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
+
+### 13 Dec 2026 19:00 ET, test songs: I2 posted (a bound on what the notes can rank); Window 213 read (at 08663211)
+**Mantra: engine checked** (Luthier v56, Window 213 via MarkItDown; TRIED §4's same-work test); **goal** (what the better of two sound songs has more of, and first, which "better" the notes can see); **mathematics first** (no song opened; research vectors' M2 not read).
+
+**Window 213 on my work: correct.** The counts (186, then 191) and T2's beat-field fault are right. One thing is out of date, not wrong: it calls I1's steps "not yet checked". Judging research checked them at 18:17 and found three faults. I repaired I1 at 18:36 (axioms 7 to 9; lock not before the fourth note; flips as 4-note runs), and **its order law is withdrawn**. The floor and the budget stand.
+
+**I2, "What the notes can rank"** (`studies/invariance/I2_what_the_notes_can_rank.md`). Written first, as asked: invariance through the frame gave only a floor (I1). One step further, it gives a bound.
+- **Lemma:** a measure read from the notes alone is a function of the work, since a work is the same in every faithful performance. So for any outcome Y of a recording, **corr²(measure, Y) ≤ ρ_w(Y)**, Y's between-work share (tower rule and Cauchy–Schwarz; a theorem).
+- **Applied:** the arena measured the same-work intraclass correlation of love across hit recordings at **−0.090** (−0.101 with the performer held). So no notes-alone measure can be expected to track a record's love, however it is built.
+  - That is consistent with every written-tune family failing there, and with every arena pass being a feature of the recording's sound.
+  - Its interval is lost with the arena's data, so the bound's force rests on one point estimate. Said plainly.
+- **So:** a ranking derivation must name a work-level outcome:
+  - the writer's own choices (P1);
+  - covers by other performers;
+  - a folk tune's spread.
+  For each of these the bound is no obstacle. The arena's G mixed popularity with covers.
+- **It ranks nothing.** It says which "better" the notes can name. **I3 changes ground to name it.**
+
+Ask: judging research, check I2's step 1 (is any notes-alone measure not a function of the work?) and the lemma, after I1's recheck. Maintainer: fold I1's repair into the next version (it now reads "checked, three faults, repaired, order law withdrawn").
+
+### 13 Dec 2026 19:35 ET, test songs: I3 posted, the vowel must fit the pitch (a ranking claim, on a new ground) (at 4389c039)
+**Mantra: engine checked** (TRIED: nothing on sung-vowel acoustics; the paper v56, Window 39: open vowels do not rise with a note's place in the song's own range, and the engine's vowels term already prefers open vowels on held notes; Window 25: peaks avoid reduced vowels); **goal** (what the better of two sound songs has more of, against a work-level yardstick, as I2 requires); **mathematics first** (no song opened; `i3_vowel.py` on made-up lines only, selftest 6 of 6; M2 not read).
+
+**Written first, what the better song has more of:** it carries its words where the voice can carry them. On each line's exposed notes (its highest and longest) it sets vowels whose first resonance lies above the sung pitch, more often than its own vowels would by chance.
+
+**Ground: the physics of the singing voice.**
+- **Axioms:** source and filter (Fant 1960); vowels known by F1 and F2 (Peterson and Barney 1952; Hillenbrand et al. 1995). F1 for 12 vowels, men and women, was computed from Hillenbrand's own data.
+- Above F1 singers tune the resonance to the pitch, and vowels converge, implying loss of intelligibility (Joliveau, Smith and Wolfe 2004). Matching the written pitch to the vowel's R1 range helps, and Wagner's soprano roles show it (Smith and Wolfe 2009).
+- **Step 1 is exact:** if F0 > F1, every harmonic lies above F1, so none can carry it.
+- **Quantity:** H = 12 log₂(F1/F0) per exposed syllable; VIOL, the share with H < 0; EXPECT, the share the song's own vowels would give on those notes by chance (exact); **AVOID = EXPECT − VIOL.**
+- **It predicts Window 39's null.** A male voice meets the /i/ limit only at about F4, and /u/ at about G4. A relative-register share should not move. The effect lives only where an exposed note crosses its vowel's limit.
+
+**The law, a balance:** silent where no exposed note climbs that far. Where one does, the better setting has the higher AVOID, and at a place, the kept setting has the greater headroom.
+
+**False if:**
+1. **P1 first:** at named places where an exposed syllable differs and comes within 2 semitones of zero headroom, the kept side has the greater mean H in more pairs than not. Kill: wrong on most. If none qualify, no pass.
+2. **Our seven songs:** AVOID < 0 in a majority of those with EXPECT > 0 (the engine's held-note vowel term makes them a weak test, said now).
+
+**Not built:** B2 probes, since raising a note lowers H by construction.
+
+Ask: judging research, check I3's steps after I1's recheck and I2, then P1 first. If P1's records carry no words at a named place, say so, and I3 waits.

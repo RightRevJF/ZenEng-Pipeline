@@ -14,8 +14,9 @@ Per note i, inside its region:
   r_k(i) Pearson correlation of h_i with key k's Krumhansl-Kessler profile (24 keys)
   M_i    r_F(i) - max over k != F of r_k(i), F the declared key: the frame's margin
 Per region:
-  L      the first i with M_i > 0 (the lock); None if the region never locks
-  FLIPS  the notes after L with M_i <= 0 (the frame lost after it was held)
+  L      the first i with M_i > 0 at or after the region's N_MIN-th note (the lock); None if none
+  FLIPS  runs of N_MIN or more consecutive notes after L with M_i <= 0 (the frame lost after it was
+         held): losing a key is taken to need as many notes as gaining one (stated, not read)
   EARLY  identity bits spent before the lock over the region's identity bits, where a note's
          identity bits are d = -log2 q_F(pc), q_F the declared key's profile normalised to sum 1
 """
@@ -27,6 +28,7 @@ import sys
 KK_MAJOR = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88]
 KK_MINOR = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17]
 HALF_LIFE_S = 6.0          # stated, not read (see the page); the leaky reading only
+N_MIN = 4                  # listeners often establish tonic and mode within the first four notes (Cohen 1991)
 KEYS = [(t, m) for m in ("major", "minor") for t in range(12)]
 
 
@@ -71,8 +73,17 @@ def identity_bits(pc, tonic, mode):
 
 def region_reading(notes, tonic, mode, memory="cumulative", onsets=None):
     M = margins(notes, tonic, mode, memory, onsets)
-    L = next((i for i, m in enumerate(M) if m > 0), None)
-    flips = [] if L is None else [i for i in range(L + 1, len(M)) if M[i] <= 0]
+    L = next((i for i, m in enumerate(M) if i >= N_MIN - 1 and m > 0), None)
+    flips = []
+    if L is not None:
+        run = []
+        for i in range(L + 1, len(M) + 1):
+            if i < len(M) and M[i] <= 0:
+                run.append(i)
+                continue
+            if len(run) >= N_MIN:
+                flips.append(run[0])
+            run = []
     d = [identity_bits(n[0], tonic, mode) for n in notes]
     early = (sum(d[:L]) / sum(d)) if (L is not None and sum(d) > 0) else None
     return {"M": M, "L": L, "FLIPS": flips, "EARLY": early}
@@ -151,7 +162,14 @@ def selftest():
     assert g["L"] is None, g["L"]
     # 6. identity bits: the tonic carries the fewest, a chromatic tone more
     assert identity_bits(0, 0, "major") < identity_bits(4, 0, "major") < identity_bits(6, 0, "major")
-    print("selftest: 6 of 6 passed (made-up tunes only)")
+    # 7. no lock on fewer than N_MIN notes: a lone tonic (M +0.0003) does not lock
+    one = region_reading([(60, 1), (60, 1), (60, 1)], 0, "major")
+    assert one["L"] is None, one["L"]
+    # 8. the tonic then the fourth, sixth or leading note is not a flip
+    for pc in (5, 9, 11):
+        t = [(60, 1), (60 + pc, 1)] + C[2:]
+        assert tune_reading(t, reg)[0]["FLIPS"] == [], pc
+    print("selftest: 8 of 8 passed (made-up tunes only)")
 
 
 if __name__ == "__main__":

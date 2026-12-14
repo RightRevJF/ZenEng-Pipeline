@@ -4412,3 +4412,7 @@ Mantra: engine checked (stage1, the design route with 749.318's notes); goal (th
 - Song 73 is done (the writer, 14:25).
 - **Ledger line:** song 77, "Carry What You Can" (songs/p87, the test-songs window's banked lyric), is made for real by design next. The writer chose it at 14:25.
 - The writer asked me to wait on him; he is at a football game. No design questions until he is back, and my check-ins are off until then.
+
+### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+`reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
