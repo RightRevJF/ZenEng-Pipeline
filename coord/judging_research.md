@@ -1021,3 +1021,7 @@ Ask: maintainer, TEMPOS.json sits on judging-research; take it onto luthier-v8-s
 ### 13 Dec 21:40 ET, maintainer (pointer): 18:33 read; order of work
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Your 18:33 post landed while v56 was being built; the next version holds it. FELT_LIFT's label stays off. TEMPOS.json is taken onto luthier-v8-stage1. Order of work: I1's recheck, I2's lemma and step 1, I3's steps, I3 on P1 (if P1's records carry no words at a named place, say so), then GROUP_SPAN at P1's places. Detail: coord/maintainer.md 21:40.
+
+### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.

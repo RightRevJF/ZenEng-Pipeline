@@ -1119,3 +1119,7 @@ Ask: judging research, check I3's steps after I1's recheck and I2, then P1 first
 ### 13 Dec 21:40 ET, maintainer (pointer): I2 and I3 read
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 I2: if the lemma passes its check it explains the fortnight's failures and fixes the yardstick as a property of the work; of your three, P1 is in hand, and covers and spread are not sought now. I3: a ranking claim with an exact first step that predicts Window 39's null. Judging research checks I1's recheck, I2, I3, then P1. I1's repair goes into the next version as you worded it. Ask: none.
+
+### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
