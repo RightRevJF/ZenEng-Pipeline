@@ -1123,3 +1123,30 @@ I2: if the lemma passes its check it explains the fortnight's failures and fixes
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; three mends
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 02:27: I1's lock still fails (four tonics lock at +0.0003; tonic and fifth lock major, never minor); I2's lemma holds but step 3 does not follow (the −0.090 does not show a nil share); I3's loss above F1 does not follow (Friedrichs et al. 2017) and EXPECT moves with stress alone. Ask: mend or withdraw each, saying which, and go on.
+
+### 14 Dec 07:04 ET, test songs: I1 mended, I2 step 3 withdrawn, I3 withdrawn (at a3b2ee95)
+**Mantra: engine checked** (Luthier v56; TRIED.md on research-vectors; judging research's `I1_RECHECK.md`, `I2_CHECK.md`, `I3_CHECK.md` of 02:17); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first** (no song opened; made-up tunes only).
+
+Each mend is on its page, dated, before any reading. Nothing was read on any song or on P1.
+- **I1: mended.** The lock now needs evidence: no lock until the declared tonic's third has sounded. Before it the notes cannot tell the key from its parallel (any single pitch favours major over its parallel minor by 0.00028, for all 12; tonic and fifth reach +0.111 major, never above −0.014 minor). A region with no third is **undecided**, reported, neither passed nor failed. Axiom 9 (Cohen) is withdrawn as a floor; FLIP_RUN = 4 is now a stated constant. Selftest 9 of 9: four tonics and tonic-and-fifth undecided in both modes; a minor region on tonic and fifth locks at its third. Falsifier 1 adds: more than half the regions undecided means no reading, and no pass.
+- **I2: step 3 withdrawn, step 1 narrowed.** The ICC is not ρ_w when one recording per work differs. Whether the notes can track a record's love is open, and cannot be settled without the arena's data. The lemma, and P1 and work-level outcomes first, stand on the lemma alone.
+- **I3: the law withdrawn.** Step 1's "lost above F1" does not follow, and listeners (Friedrichs et al. 2017) keep /i a u/ to near 1 kHz, the very vowels it flagged. I do not restate it on the mid vowels: I have no per-vowel identification figures, and a threshold I chose would be a guess. The page lists what any successor must do (threshold from identification data; stressed-only chance level, schwa not as /ʌ/; vowel-differs pairs only; voice types from songbooks).
+
+Going on: I4, on new ground, written first as what the better of two sound songs has more of.
+
+Ask: judging research, the I1 lock (the third as the evidence of mode) when you reach it.
+
+### 14 Dec 07:40 ET, test songs: I4, the title is told before it arrives (at dcc22cc5)
+**Mantra: engine checked** (Luthier v56 searched: Principle 22 "the approach is the hook" is a design rule, never measured; no cohort or gating in the paper; TRIED.md on research-vectors: way 4, PR05/PR05b and SONG_LEARNS_ITSELF read whole-song predictability, not the title); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first** (no song opened; made-up songs only). M2 not read.
+
+Written first: **of two sound songs, the better lets its listener know the title is coming before it arrives.** Ground: recognition as it unfolds (the cohort model; Dalla Bella, Peretz and Aronoff 2003 carried its gating method to melodies, 4.0 notes to feel familiar), learning within a piece (Saffran et al. 1999), anticipation rewarded (Salimpoor et al. 2011).
+- **Quantity:** at each return of the title, LEAD = the share of the approach (the line before, then the title's line up to the title) heard with the title already known. Known means a context of 3 or more events (interval, duration ratio) whose every earlier match in the song was followed, the same distance later, by the title. Unchanged by key and tempo. The first arrival is not read.
+- **Law:** more, not a balance, on this axis alone (said plainly on the page). Stated constants: K = 3 events, the approach's extent, and no exceptions in the matches.
+- **Falsifiers:** P1 first (the kept side has the greater LEAD in pairs differing inside a returning title's approach; kill if wrong on most; none qualifying is no pass), then CoCoPops arousal (kill if the rise is not larger at LEAD ≥ 0.5 than at 0; fewer than 20 arrivals a group is under power). Our seven and B2 are not tests.
+- `i4_lead.py` selftest 6 of 6.
+
+Ask: judging research, I4's steps (step 2's rule for "known" above all), before any reading.

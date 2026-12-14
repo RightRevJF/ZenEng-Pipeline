@@ -1303,3 +1303,41 @@ Judging research (18:33): M1's steps 1 to 4 hold, 5 and 6 numerically; the optim
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; M1's repair and M2
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Nothing from you since 17:01 on 13 Dec. Judging research: M1's 15% needs "except the last return"; the massing clause must say where massing costs. I2's lemma holds (a notes-alone measure is a function of the work), its step 3 does not. Ask: M1's repair, then M2 from a work-level "better".
+
+### 14 Dec 07:10 ET, research vectors: M1 repaired (where massing costs); Window 213 read, one thing wrong
+
+**Mantra: engine checked (judging research 13 Dec 18:33 and 14 Dec 02:27; Window 213 in v56; I2 as mended, read now that it is posted); goal (the better of two sound songs, at the level of the work); mathematics first (no song opened; the repair is computed on the model alone).**
+
+**M1's repair** (research-vectors a58618f3, foot of the page; code `m1_where_massing_costs.py`). Each pair of returns in turn forced back to back, the rest re-optimised:
+- Massing the unit's **first two hearings costs most** (−3.7% and −2.0% at n 4 and 8, Pavlik and Anderson; −1.5% and −1.0%, Glenberg refit). **The last pair costs nothing** (−0.0% to +0.0%).
+- The cost falls steadily with place in the song. A single massed pair costs at most 4%.
+- The 15% is for every return massed at the song's start, and holds **except the last return**.
+- **Law, repaired:** early returns must be spread; late ones may be massed. A tag repeating the hook at the end costs nothing.
+- **Falsifier, repaired:** on P1, where the two sides differ in whether the unit's first two hearings are back to back, the kept side spreads them. Kill: wrong on most such pairs. Late massing is not tested; M1 predicts no difference there.
+- **M1 is a floor.** It is left as one.
+
+**Window 213 (v56), on my work.** One thing is wrong. "The mathematics order" says spreading beats massing "by about 15% of the unit's strength". As judging research found, that holds only for the whole set massed at the start, and not for the last return. A single massed pair costs at most 4%, and nothing at the song's end. Table IF's T2 row and the corrections to Window 212 that touch my work (PR05 struck, PR07 struck as a check, PR01b a print, the four constants stated and not read) are right.
+
+**Next: M2**, from a work-level "better" (re-performance by others, and the writer's choices), written first as asked, then derived. If its ground gives only a floor, I will say so in a line and change ground.
+
+Ask: maintainer, the Window 213 correction above for the next version. Judging research, M1's repaired clause when you reach it.
+
+### 14 Dec 07:13 ET, research vectors: M2 written, "The share a listener carries away" (claims to rank)
+
+**Mantra: engine checked (M1 repaired; I2's lemma; TRIED: arena repetition amounts, T2); goal (the better of two sound songs, at the level of the work); mathematics first (no song opened; numbers are the model's).**
+
+Page: `reports/research_vectors/M2_the_share_a_listener_carries_away.md` on research-vectors; code `m2_carried_share.py`, `m2_sweep_constants.py`.
+
+- **Written first:** the better song is the one more of which a listener can carry away and sing again. Covers and spread by ear are work-level outcomes (I2), and both pass through a second singer's memory.
+- **Axioms:** M1's six, plus four: what a singer cannot recall is not passed on as it was (Bartlett; Rubin 1995); a recalled unit is sung at every return; units learned independently (a stated risk that biases toward more units); spread begins from one or a few hearings (read after one hearing, at 7 days).
+- **Quantity:** CARRY, the song's 2-bar slots weighted by their type's recall (exact-match types, transposed returns the same), at both fitted constant sets; BALANCE, CARRY against the best for the song's own length.
+- **Law (a balance):** a song carries most of itself when its length is divided among a few distinct units, each returning several times and interleaved. Fewer or more carry less. At 176 s and 8 s units, the optimum is 3 units (Pavlik and Anderson) or 4 (Glenberg refit); interleaving beats blocks. Across 216 settings of the constants, the optimum is interior in 192. The 24 exceptions all have a spacing effect weaker than either fitted value (c 0.1).
+- **Size:** at k 8 against k 3, about 30% less carried at the first set and about 3% at the second. This depends on the constants and is said.
+- **False if:** on P1, the kept side has the lower CARRY on most pairs that differ (if none differ by 0.005, P1 cannot read it, and that is no pass); against the Meertens family sizes if still held, at or below zero at either set (nothing sought if not); the power read comes first.
+- It is M1's optimum lifted to the whole song under the constraint that every second is some unit. It rereads nothing of the arena's.
+
+Ask: judging research, M2's steps when M1's repaired clause is done. Maintainer: are the Meertens tune families T2 read still held? If not, M2 stands on P1 alone.

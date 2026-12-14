@@ -14,9 +14,12 @@ Per note i, inside its region:
   r_k(i) Pearson correlation of h_i with key k's Krumhansl-Kessler profile (24 keys)
   M_i    r_F(i) - max over k != F of r_k(i), F the declared key: the frame's margin
 Per region:
-  L      the first i with M_i > 0 at or after the region's N_MIN-th note (the lock); None if none
-  FLIPS  runs of N_MIN or more consecutive notes after L with M_i <= 0 (the frame lost after it was
-         held): losing a key is taken to need as many notes as gaining one (stated, not read)
+  THIRD  the first i at which the declared tonic's third (minor or major, pc tonic+3 or tonic+4)
+         has sounded; before it the declared key and its parallel are not told apart by the notes
+  L      the lock (mended 14 Dec): the first i >= THIRD with M_i > 0; None if none.
+         A region in which no third sounds is UNDECIDED (not failed, not passed)
+  FLIPS  runs of FLIP_RUN or more consecutive notes after L with M_i <= 0 (the frame lost after it
+         was held); FLIP_RUN = 4 is stated, not read
   EARLY  identity bits spent before the lock over the region's identity bits, where a note's
          identity bits are d = -log2 q_F(pc), q_F the declared key's profile normalised to sum 1
 """
@@ -28,7 +31,7 @@ import sys
 KK_MAJOR = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88]
 KK_MINOR = [6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17]
 HALF_LIFE_S = 6.0          # stated, not read (see the page); the leaky reading only
-N_MIN = 4                  # listeners often establish tonic and mode within the first four notes (Cohen 1991)
+FLIP_RUN = 4               # stated, not read (14 Dec: Cohen 1991 gives no floor; see the page)
 KEYS = [(t, m) for m in ("major", "minor") for t in range(12)]
 
 
@@ -73,7 +76,8 @@ def identity_bits(pc, tonic, mode):
 
 def region_reading(notes, tonic, mode, memory="cumulative", onsets=None):
     M = margins(notes, tonic, mode, memory, onsets)
-    L = next((i for i, m in enumerate(M) if i >= N_MIN - 1 and m > 0), None)
+    third = next((i for i, n in enumerate(notes) if (n[0] - tonic) % 12 in (3, 4)), None)
+    L = None if third is None else next((i for i, m in enumerate(M) if i >= third and m > 0), None)
     flips = []
     if L is not None:
         run = []
@@ -81,12 +85,12 @@ def region_reading(notes, tonic, mode, memory="cumulative", onsets=None):
             if i < len(M) and M[i] <= 0:
                 run.append(i)
                 continue
-            if len(run) >= N_MIN:
+            if len(run) >= FLIP_RUN:
                 flips.append(run[0])
             run = []
     d = [identity_bits(n[0], tonic, mode) for n in notes]
     early = (sum(d[:L]) / sum(d)) if (L is not None and sum(d) > 0) else None
-    return {"M": M, "L": L, "FLIPS": flips, "EARLY": early}
+    return {"M": M, "THIRD": third, "UNDECIDED": third is None, "L": L, "FLIPS": flips, "EARLY": early}
 
 
 def tune_reading(notes, regions, memory="cumulative", onsets=None):
@@ -114,9 +118,12 @@ def exchange_check(trials=200, seed=7, length=6):
             return None
         return sum(identity_bits(pc, 0, "major") for pc in order[:rd["L"]])
 
-    can, hit, never = 0, 0, 0
+    can, hit, never, undecided = 0, 0, 0, 0
     for _ in range(trials):
         ms = [rng.choice(dia) for _ in range(length)]
+        if 4 not in ms:
+            undecided += 1
+            continue
         vals = [s for s in (spent(p) for p in set(itertools.permutations(ms))) if s is not None]
         if not vals:
             never += 1
@@ -125,7 +132,8 @@ def exchange_check(trials=200, seed=7, length=6):
         srt = sorted(ms, key=lambda pc: identity_bits(pc, 0, "major"))
         s = spent(srt)
         hit += s is not None and abs(s - min(vals)) < 1e-9
-    return {"openings": trials, "can_lock": can, "never_lock": never, "stable_first_is_best": hit}
+    return {"openings": trials, "undecided_no_third": undecided, "can_lock": can, "never_lock": never,
+            "stable_first_is_best": hit}
 
 
 def selftest():
@@ -162,14 +170,24 @@ def selftest():
     assert g["L"] is None, g["L"]
     # 6. identity bits: the tonic carries the fewest, a chromatic tone more
     assert identity_bits(0, 0, "major") < identity_bits(4, 0, "major") < identity_bits(6, 0, "major")
-    # 7. no lock on fewer than N_MIN notes: a lone tonic (M +0.0003) does not lock
-    one = region_reading([(60, 1), (60, 1), (60, 1)], 0, "major")
-    assert one["L"] is None, one["L"]
+    # 7. no lock without evidence (judging research, 14 Dec): four tonics (M +0.0003), and tonic and
+    #    fifth alone, are undecided in either mode, not won by major or lost by minor
+    for mode in ("major", "minor"):
+        for t in ([(60, 1)] * 4, [(60, 1), (67, 1)] * 2):
+            rd = region_reading(t, 0, mode)
+            assert rd["L"] is None and rd["UNDECIDED"], (mode, t, rd["L"])
+    #    a minor region on tonic and fifth for eight notes locks when its third sounds, and not before
+    mi = region_reading([(60, 1), (67, 1)] * 4 + [(63, 1), (62, 1), (60, 2)], 0, "minor")
+    assert mi["THIRD"] == 8 and mi["L"] == 8, (mi["THIRD"], mi["L"])
     # 8. the tonic then the fourth, sixth or leading note is not a flip
     for pc in (5, 9, 11):
         t = [(60, 1), (60 + pc, 1)] + C[2:]
         assert tune_reading(t, reg)[0]["FLIPS"] == [], pc
-    print("selftest: 8 of 8 passed (made-up tunes only)")
+    # 9. four tonics, then F A F A F A: a real pull toward F, counted as a flip once C major is
+    #    locked by its third (the case judging research found sensible)
+    fa = region_reading([(60, 1), (64, 1), (67, 1), (60, 1)] + [(65, 1), (69, 1)] * 6, 0, "major")
+    assert fa["L"] is not None and fa["FLIPS"], (fa["L"], fa["FLIPS"])
+    print("selftest: 9 of 9 passed (made-up tunes only)")
 
 
 if __name__ == "__main__":

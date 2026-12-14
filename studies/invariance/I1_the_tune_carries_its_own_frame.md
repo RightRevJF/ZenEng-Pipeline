@@ -11,6 +11,17 @@ Judging research found three faults; each is mended below, and nothing was read 
 3. **One tonic note "locked"** at M = +0.0003, so step 7's 131 of 131 was 130 one-note locks, and FLIPS would have counted artefacts. **Mended with a listener constant:** no lock before the fourth note (Cohen 1991), and a flip is a run of four or more notes with M ≤ 0.
    - Step 7's check was redone under the mended lock. **Stable-first is best in only 75 of 99 openings that can lock, and in 23 it never locks at all. So step 7's order law is withdrawn.** EARLY stays as a reading with no law.
 
+## Mended again 14 Dec, before anything was run, after judging research's recheck (`math_checks/I1_RECHECK.md`, 02:17)
+Steps 2 and 4 were found to hold within their axioms. The lock did not. Nothing has been read on any song before or since.
+1. **The lock was met without evidence.** Four tonics locked at M +0.0003. That number is the same for every pitch class: any one pitch alone favours the major key on it over its parallel minor by 0.00028 (6.35 against 6.33), and by nothing else (`i1_frame.py`, computed over all 12).
+2. **The mode was decided by the profiles where the tune leaves it open.** Tonic and fifth alone can give the major key a margin up to +0.111, and the minor key never more than −0.014, because the profiles weight the fifth more in major.
+3. **Mended by evidence, not a count:** a region can lock only once the declared tonic's **third** has sounded (minor or major; pitch class tonic + 3 or + 4). Before it, the notes cannot tell the key from its parallel, so no margin is counted for or against. A region in which no third sounds is **undecided**: not passed, not failed, and reported as such. After the third, the lock is the first note with M > 0, as before.
+   - Why the third: it is the one degree that tells major from minor in every form of the minor scale (natural, harmonic, melodic). That is music theory, stated, not read from listeners. The sixth and seventh tell them apart only in some forms.
+   - Checked on made-up tunes (`selftest`, 9 of 9): four tonics and tonic-and-fifth are undecided in both modes; a minor region on tonic and fifth for eight notes locks at its ninth note, where the third sounds.
+4. **Axiom 9 is withdrawn.** Cohen 1991's "within the first four notes" is an upper figure, not a floor. N_MIN is gone from the lock. The flip's run of four notes is kept, now listed as a **stated** constant (FLIP_RUN = 4), not a listener constant.
+5. Judging research's case "four tonics, then F A F A F A" is now **undecided**, not a flip: no third of C ever sounds, so the notes never claimed C. With the third heard first (C E G C, then F A × 6) it locks and then flips, as judging research found sensible (`selftest` 9).
+6. Step 7's record under the mended lock: of the 200 made-up openings, 79 never sound a third; of the rest, 73 can lock in some order, stable-first is best in 22, and 48 never lock. The order law stays withdrawn.
+
 ## The question
 A tune is the same tune in any key and at any reasonable speed. So what a listener keeps cannot be the notes as written: it must be what is left after every such change. What is that, and what does it require of the tune?
 
@@ -23,15 +34,16 @@ A tune is the same tune in any key and at any reasonable speed. So what a listen
 6. **The invariant code is not all that is kept.** Listeners also keep some absolute key and tempo of a familiar recording: a pop song is sung within about 2 semitones of the record (Levitin 1994; Halpern 1989; Schellenberg, Stalinski and Marks 2014). I1 concerns only the invariant part, the song's own share. This agrees with the arena's finding that much of lasting love belongs to the record and performer (TRIED §4).
 7. **A tune travels as a melody sung alone.** Another voice carries a familiar song by singing its melody from memory, unaccompanied: people sing familiar pop songs near the recording's key (Levitin 1994), and their sung renditions of familiar folk songs are stable in key across days (Halpern 1989). *(Added in the repair.)*
 8. **A note is coded in the frame in force when it is heard.** Experienced listeners represented brief melodies as scale-step sequences set by the chordal context they were heard in, and a change of context at test changed their recognition (Dowling 1986). *(Added in the repair.)* This shows coding under the context of hearing. **That an early note is never coded again once the key is clear is the stronger claim, and it is assumed here, not shown.** If listeners re-code early notes, step 4 applies only to notes already lost from short-term memory when the lock comes, and its force shrinks.
-9. **A key is heard within a few notes, not one.** Musically trained listeners, asked to sing the scale that came to mind after short excerpts from Bach's Well-Tempered Clavier, often established the designated tonic and mode within the first four notes (Cohen 1991). *(Added in the repair; the constant N_MIN = 4.)*
+9. ~~A key is heard within a few notes, not one (Cohen 1991; N_MIN = 4).~~ **Withdrawn 14 Dec:** Cohen found tonic and mode often established *within* four notes, an upper figure that gives no floor. The lock now needs the third instead (stated below).
 
 **Constants:**
 - **Krumhansl–Kessler profiles, from listeners.** Major: 6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88. Minor: 6.33, 2.68, 3.52, 5.38, 2.60, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17. Read from music21's implementation, which takes them from Humdrum's `keycor`.
-- **N_MIN = 4 notes, from listeners** (axiom 9): the earliest note at which a lock is counted.
-- **Three constants are stated, not read:**
+- **Five constants are stated, not read:**
+  - (14 Dec) **The third as the evidence of mode:** no lock before the declared tonic's third sounds; a region with none is undecided.
+  - (14 Dec) **FLIP_RUN = 4:** a flip is a run of four or more notes with M ≤ 0 after the lock. Not from listeners.
   - The leaky memory's half-life of 6 s, for the secondary reading only. The decay constant of such models is critical and rarely discussed (Martorell, Toiviainen and Gómez 2012). The primary reading needs none.
   - The use of a profile, normalised, as the probability of a scale degree (step 7). This is a modelling choice, not listener data about probabilities.
-  - That losing a key takes as many notes as gaining one, so a flip is a run of N_MIN or more notes with M ≤ 0 (a symmetry assumed, not read).
+  - ~~That losing a key takes as many notes as gaining one~~ (withdrawn with axiom 9; FLIP_RUN above replaces it).
 
 ## Steps
 1. **What must be invariant.** By axioms 1 to 3, the code that carries a tune's identity is unchanged by the group G = (pitch-class shift by k) × (time scaled by a). (Definition from the axioms.)
@@ -46,9 +58,10 @@ A tune is the same tune in any key and at any reasonable speed. So what a listen
 4. **What is lost while the frame is missing.** By axioms 4 and 8, a note heard while the frame is not yet the tune's cannot be written as a scale step of the tune's key, and is not written so later.
    - It is held in the frame-free code (contour, rough intervals), which is the weaker store for transposed recognition.
    - A note heard after the frame is lost again is written in a wrong frame, so a returning phrase's scale steps no longer match its first hearing.
-5. **The bound (a floor).** For a tune to be kept in the scale code, every declared key region must **lock**: some note L, at or after its fourth note (axiom 9), has M_L > 0.
-   - After the lock, the margin must not fall to zero or below for N_MIN notes or more in a row, except where a change of key is declared (axiom 9 and the stated symmetry).
-   - **FLIPS = 0 outside declared turns, and L exists in every region.**
+5. **The bound (a floor).** For a tune to be kept in the scale code, every declared key region whose notes can name its key must **lock**: some note L, at or after the declared tonic's third first sounds, has M_L > 0. *(Mended 14 Dec: the third, not a count of notes.)*
+   - A region with no third is undecided: its notes cannot tell the key from its parallel, so the floor says nothing about it.
+   - After the lock, the margin must not fall to zero or below for FLIP_RUN (4) notes or more in a row, except where a change of key is declared.
+   - **FLIPS = 0 outside declared turns, and L exists in every region that sounds a third.**
 6. **The budget: a departure is affordable by where it falls, not by what it is.**
    - A note j whose pitch class fits a rival key better than the declared one lowers the margin by some ΔM_j. It costs the frame iff ΔM_j ≥ M_{j−1}.
    - Under the cumulative histogram, one note's weight is a shrinking share of h as the region goes on, so the same departure tends to cost less later (not in every case: its cost also depends on which rival it favours).
@@ -65,11 +78,12 @@ A tune is the same tune in any key and at any reasonable speed. So what a listen
 ## The quantity (exact enough to code; coded in `i1_frame.py`)
 - **Input:** a tune is a list of (midi, duration) and the record's declared key regions (first note, tonic, mode).
 - **Per note:** h_i is the duration-weighted pitch-class histogram of the region so far (primary: cumulative; secondary: leaky, half-life 6 s, onsets in seconds). r_k(i) is the Pearson correlation of h_i with key k's profile, over the 24 keys. M_i = r_F(i) − max over k ≠ F of r_k(i), with F the declared key.
-- **Per region** (N_MIN = 4):
-  - L = the first note at or after the fourth with M > 0 (None if none).
-  - FLIPS = runs of 4 or more consecutive notes after L with M ≤ 0.
+- **Per region** (mended 14 Dec):
+  - THIRD = the first note that is the declared tonic's minor or major third. None means the region is undecided.
+  - L = the first note at or after THIRD with M > 0 (None if none).
+  - FLIPS = runs of FLIP_RUN (4) or more consecutive notes after L with M ≤ 0.
   - EARLY = Σ_{i<L} d_i / Σ d_i.
-- **By construction:** shifting the tune and its declared key together leaves every M unchanged. Scaling all durations leaves the cumulative M unchanged. Both are checked in `selftest`, with the mended lock: 8 of 8 on made-up tunes. No lock on three tonics; no flip after the tonic then the fourth, sixth or leading note.
+- **By construction:** shifting the tune and its declared key together leaves every M unchanged. Scaling all durations leaves the cumulative M unchanged. Both are checked in `selftest`: 9 of 9 on made-up tunes after the 14 Dec mend. Four tonics and tonic-and-fifth are undecided in both modes; a minor region locks when its third sounds; no flip after the tonic then the fourth, sixth or leading note.
 
 ## What it predicts, and why this law and no other
 **1. A floor:** FLIPS = 0 outside declared turns, and a lock in every region.
@@ -83,8 +97,9 @@ A tune is the same tune in any key and at any reasonable speed. So what a listen
 **It is a floor, plainly.** Sound songs should all pass it. The derivation gives no reason that a great song locks faster or flips less than a good one. **Invariance as I have taken it gives only this floor, so my next derivation (I2) changes ground**, as the maintainer's 18:35 asks: it will first say what the better of two sound songs has more of, or in better balance.
 
 ## What would show it false
-1. **On our seven songs** (verification of a prediction written now, no song read yet): all seven should show FLIPS = 0 outside their declared turns, on the primary reading, melody alone, with the mended lock and flip.
-   - **Kill:** flips in 4 or more of 7. Then the floor, or axiom 5's model of the listener's key, is false as computed.
+1. **On our seven songs** (verification of a prediction written now, no song read yet): all seven should show FLIPS = 0 outside their declared turns, and a lock in every region that sounds a third, on the primary reading, melody alone, with the 14 Dec lock.
+   - **Kill:** flips, or a region with a third that never locks, in 4 or more of 7. Then the floor, or axiom 5's model of the listener's key, is false as computed.
+   - Undecided regions are counted and reported. **If more than half of all regions are undecided, the floor cannot be read on these songs, and that is no pass.**
 2. **B2 probes (built by test songs when judging research asks, with a prediction file first):**
    - **EARLY_DEPARTURE:** in each song's first region, the pitch of the second note is replaced by the declared tonic's tritone (same octave, rhythm and words kept). **Predicted:** L moves later, or the region never locks, on 7 of 7.
    - **LATE_DEPARTURE (the control the law says does not matter):** the same replacement on the note where the first region's margin is largest after its 16th note. **Predicted:** the margin at that note stays above 0 on 7 of 7. (Under the mended rule one note cannot make a flip, so the test is on the margin itself: the same note that delays the lock early is absorbed late.)

@@ -2,6 +2,19 @@
 
 **Mantra: engine checked** (TRIED.md: nothing on the acoustics of sung vowels; the paper v56, Window 39, "vowels by register": on 1,286 karaoke tracks the open-vowel share does not change with a note's place in the song's own range, 0.50 / 0.50 / 0.51 by thirds; open vowels on held notes go with hits, AUC 0.614, and the engine's vowels term was built on that; Window 25: peaks avoid reduced vowels); **goal** (what the better of two sound songs has more of, against a work-level yardstick, as I2 requires); **mathematics first** (no song opened; `i3_vowel.py` runs on made-up lines only; research vectors' M2 not read).
 
+## Withdrawn 14 Dec, before anything was read, after judging research's check (`math_checks/I3_CHECK.md`, 02:17)
+**The law is withdrawn. Nothing was read on any song or on P1.**
+- **Step 1 does not follow from the axioms.** Above F1 no harmonic sits on the first resonance (that holds), but by axiom 2 a vowel is known by F1 *and F2*, and F2 is still sampled. Whether the vowel is lost is a question for listeners.
+- **Listeners contradict it where it matters most.** Friedrichs, Maurer, Rosen and Dellwo 2017 (JASA) found the point vowels /i a u/ still identified at F0 up to almost 1 kHz, far above their F1, while mid vowels fell to chance. I3's violations are mostly /i/ and /u/, the lowest F1s: the two vowels listeners still recognise. So H = 0 marks the wrong vowels.
+- **Step 3's chance level was confounded with stress.** EXPECT drew from all sung vowels, stressed or not, while exposed notes carry stressed syllables; and every unstressed AH was given /ʌ/'s F1, which is too high for schwa. Judging research's made-up lines moved AVOID from −0.667 to −0.833 by adding schwas alone.
+- **The P1 falsifier would have counted pitch-only pairs as wins for headroom** (the same word a tone lower gains 2 semitones by construction).
+- **"I3 predicts Window 39's null" was too strong.** It was consistent with the null only if few of those tracks climb past their vowels' limits.
+- I do not restate the law on the mid vowels now. Its threshold would have to come from identification by vowel and by F0, and I have no such figures in hand. A threshold I chose would be a guess dressed as a constant.
+
+**What any successor must do** (written now, before any reading): take the threshold from identification data per vowel, not from H = 0; draw the chance level from stressed syllables only, with schwa not mapped to /ʌ/; count only P1 pairs where the vowel on the exposed note differs; and take each P1 song's voice type from its songbook, with sounding octave settled, before any H is read.
+
+The text below is kept as it was, for the record.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one carries its words where the voice can carry them.** On its exposed notes (each line's highest and longest), it sets vowels whose first resonance lies above the sung pitch, so the vowel is heard as itself, more often than the same song's vowels would by chance.
 - The yardstick is work-level (I2): the writer's own choices (P1) first.
