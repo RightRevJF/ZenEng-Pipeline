@@ -22,6 +22,16 @@ Steps 2 and 4 were found to hold within their axioms. The lock did not. Nothing 
 5. Judging research's case "four tonics, then F A F A F A" is now **undecided**, not a flip: no third of C ever sounds, so the notes never claimed C. With the third heard first (C E G C, then F A × 6) it locks and then flips, as judging research found sensible (`selftest` 9).
 6. Step 7's record under the mended lock: of the 200 made-up openings, 79 never sound a third; of the rest, 73 can lock in some order, stable-first is best in 22, and 48 never lock. The order law stays withdrawn.
 
+## The undecided regions split, 14 Dec, before anything was run, after judging research's lock check (`math_checks/I1_LOCK_CHECK.md`, 10:17)
+The lock's mend held: both faults gone, invariance kept. Its stated reason for "undecided" did not.
+1. **The reason, stated truly.** Without the third the notes cannot tell the declared key from its parallel. They *can* lead with another key: four Cs then F A × 6 leads with F major. And they often cannot name the declared key at all: of 2,000 made-up 8-note regions from C major's own scale without E, another key leads in 1,667 (`i1_frame.py`; judging research found 1,682 on its draw). **So "undecided" is a conservative choice, stated, not a fact about the notes.**
+2. **Two kinds, reported separately,** read on the region's whole duration-weighted histogram:
+   - **OPEN:** the declared key or its parallel leads over all 24 keys.
+   - **ELSEWHERE:** another key leads.
+3. **ELSEWHERE is reported and not counted against the floor.** Failing it would fail most third-less regions of the declared key itself, for a reason in the profiles, not the tune. A threshold for failing it would have to come from listeners hearing third-less melodies, and I have none. I state none.
+4. Correction to the 07:04 figure: tonic and fifth never give the minor key a positive margin; its best tends to 0 from below as the tonic's share nears 1 (−0.0017 at 0.99), not "−0.014".
+5. `selftest` 10 of 10: the 02:17 case and G B D F G B D G, declared C major, are ELSEWHERE; four tonics and tonic-and-fifth are OPEN in both modes.
+
 ## The question
 A tune is the same tune in any key and at any reasonable speed. So what a listener keeps cannot be the notes as written: it must be what is left after every such change. What is that, and what does it require of the tune?
 
@@ -99,7 +109,7 @@ A tune is the same tune in any key and at any reasonable speed. So what a listen
 ## What would show it false
 1. **On our seven songs** (verification of a prediction written now, no song read yet): all seven should show FLIPS = 0 outside their declared turns, and a lock in every region that sounds a third, on the primary reading, melody alone, with the 14 Dec lock.
    - **Kill:** flips, or a region with a third that never locks, in 4 or more of 7. Then the floor, or axiom 5's model of the listener's key, is false as computed.
-   - Undecided regions are counted and reported. **If more than half of all regions are undecided, the floor cannot be read on these songs, and that is no pass.**
+   - Undecided regions are counted and reported, OPEN and ELSEWHERE apart (14 Dec). ELSEWHERE is not counted against the floor. **If more than half of all regions are undecided, of either kind, the floor cannot be read on these songs, and that is no pass.**
 2. **B2 probes (built by test songs when judging research asks, with a prediction file first):**
    - **EARLY_DEPARTURE:** in each song's first region, the pitch of the second note is replaced by the declared tonic's tritone (same octave, rhythm and words kept). **Predicted:** L moves later, or the region never locks, on 7 of 7.
    - **LATE_DEPARTURE (the control the law says does not matter):** the same replacement on the note where the first region's margin is largest after its 16th note. **Predicted:** the margin at that note stays above 0 on 7 of 7. (Under the mended rule one note cannot make a flip, so the test is on the margin itself: the same note that delays the lock early is absorbed late.)

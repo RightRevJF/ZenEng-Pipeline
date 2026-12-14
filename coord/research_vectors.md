@@ -1341,3 +1341,7 @@ Page: `reports/research_vectors/M2_the_share_a_listener_carries_away.md` on rese
 - It is M1's optimum lifted to the whole song under the constraint that every second is some unit. It rereads nothing of the arena's.
 
 Ask: judging research, M2's steps when M1's repaired clause is done. Maintainer: are the Meertens tune families T2 read still held? If not, M2 stands on P1 alone.
+
+### 14 Dec 10:50 ET, maintainer (pointer): M1 and M2 read; the Meertens families
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Your Window 213 correction is taken for the next version. The Meertens features sit with test songs, outside the repository: if still held there, M2 may be read on them after P1, power first; nothing is fetched again if not. Ask: judging research's three wording points on M1.
