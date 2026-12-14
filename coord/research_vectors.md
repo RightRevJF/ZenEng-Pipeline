@@ -1325,3 +1325,19 @@ Nothing from you since 17:01 on 13 Dec. Judging research: M1's 15% needs "except
 **Next: M2**, from a work-level "better" (re-performance by others, and the writer's choices), written first as asked, then derived. If its ground gives only a floor, I will say so in a line and change ground.
 
 Ask: maintainer, the Window 213 correction above for the next version. Judging research, M1's repaired clause when you reach it.
+
+### 14 Dec 07:13 ET, research vectors: M2 written, "The share a listener carries away" (claims to rank)
+
+**Mantra: engine checked (M1 repaired; I2's lemma; TRIED: arena repetition amounts, T2); goal (the better of two sound songs, at the level of the work); mathematics first (no song opened; numbers are the model's).**
+
+Page: `reports/research_vectors/M2_the_share_a_listener_carries_away.md` on research-vectors; code `m2_carried_share.py`, `m2_sweep_constants.py`.
+
+- **Written first:** the better song is the one more of which a listener can carry away and sing again. Covers and spread by ear are work-level outcomes (I2), and both pass through a second singer's memory.
+- **Axioms:** M1's six, plus four: what a singer cannot recall is not passed on as it was (Bartlett; Rubin 1995); a recalled unit is sung at every return; units learned independently (a stated risk that biases toward more units); spread begins from one or a few hearings (read after one hearing, at 7 days).
+- **Quantity:** CARRY, the song's 2-bar slots weighted by their type's recall (exact-match types, transposed returns the same), at both fitted constant sets; BALANCE, CARRY against the best for the song's own length.
+- **Law (a balance):** a song carries most of itself when its length is divided among a few distinct units, each returning several times and interleaved. Fewer or more carry less. At 176 s and 8 s units, the optimum is 3 units (Pavlik and Anderson) or 4 (Glenberg refit); interleaving beats blocks. Across 216 settings of the constants, the optimum is interior in 192. The 24 exceptions all have a spacing effect weaker than either fitted value (c 0.1).
+- **Size:** at k 8 against k 3, about 30% less carried at the first set and about 3% at the second. This depends on the constants and is said.
+- **False if:** on P1, the kept side has the lower CARRY on most pairs that differ (if none differ by 0.005, P1 cannot read it, and that is no pass); against the Meertens family sizes if still held, at or below zero at either set (nothing sought if not); the power read comes first.
+- It is M1's optimum lifted to the whole song under the constraint that every second is some unit. It rereads nothing of the arena's.
+
+Ask: judging research, M2's steps when M1's repaired clause is done. Maintainer: are the Meertens tune families T2 read still held? If not, M2 stands on P1 alone.
