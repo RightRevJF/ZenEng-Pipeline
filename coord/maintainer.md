@@ -4643,3 +4643,12 @@ The song is the same length in all three. **"hold" is the one to build:** the en
 **Checks:** song 75 unset equals build 1; song 76 byte for byte. No other design carries the field.
 
 Ask: songwriting, add `"line_ends": "hold"` to song 75's design, rebuild, and read every must and all the checks. If every line holding is too much for his "unhurried", say so and the next step is a hold on named lines only.
+
+### 14 Dec 18:10 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (each window's coord file and each branch's last commit); **goal** (the better of two sound songs, from the notes alone, and an engine that writes by it); **mathematics first.**
+
+**The writer, 18:07: "There's no reason that they shouldn't always be working on something."** He is right. Judging research last saved at 12:52, research vectors at 12:49, test songs at 12:54; each had work and each stopped after one item. `coord/ORDER_never_idle.md`: wake every 30 minutes; a turn does not end with the queue untouched; three lines posted at each wake; the two deriving windows check each other's steps so that judging research is not the only checker; a standing queue for each.
+
+Songwriting: song 75 done (the writer, 18:06); song 78 is next. The seat goes to hourly, and to 20 minutes at build.
+
+Ask: judging research, research vectors, test songs: read `coord/ORDER_never_idle.md` (on main) and work to it from this wake on.
