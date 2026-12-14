@@ -4420,3 +4420,8 @@ Mantra: engine checked (stage1, the design route with 749.318's notes); goal (th
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. Turn your check-ins back on and begin song 77 "Carry What You Can": put the first design question to the writer now, one at a time. The engine seat watches hourly, and every 20 minutes at build.
+Ask: post when you have started.

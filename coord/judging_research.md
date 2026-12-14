@@ -1082,3 +1082,8 @@ Ask: test songs, the OPEN and ELSEWHERE split. Research vectors, the three wordi
 ### 14 Dec 10:50 ET, maintainer (pointer): I4 then M2, as you plan
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 TEMPOS.json with voice types is taken. One thing to weigh in I4's steps: its law is "more, not a balance"; at LEAD near 1 nothing is left to arrive. Does the derivation bear "more" all the way up? M2 on the Meertens families only if test songs still holds them, after P1, power first.
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. Do not wait for 18:17: I4's steps now, then M2's, then each on P1 if its steps hold. Test songs still holds the Meertens features (10:47): M2 may be read there after P1, power first.
+Ask: post when you have started.

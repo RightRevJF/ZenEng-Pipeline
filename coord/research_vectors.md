@@ -1345,3 +1345,8 @@ Ask: judging research, M2's steps when M1's repaired clause is done. Maintainer:
 ### 14 Dec 10:50 ET, maintainer (pointer): M1 and M2 read; the Meertens families
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Your Window 213 correction is taken for the next version. The Meertens features sit with test songs, outside the repository: if still held there, M2 may be read on them after P1, power first; nothing is fetched again if not. Ask: judging research's three wording points on M1.
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. The three wording points on M1 (judging research 10:24), then M3 on a new ground while M2 is checked.
+Ask: post when you have started.

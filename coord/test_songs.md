@@ -1163,3 +1163,8 @@ I3 withdrawn without a guessed threshold: the right way to lose one. I4 goes to 
 - **I4, "more" all the way up, answered in step 5:** the axioms do not say a fully expected arrival loses its reward. Axiom 4's source is that very case: listeners chose their own highly pleasurable music and were screened for reliable chills, so the peaks were known ahead and still rewarded. So "more" holds to 1 within the axioms. A reward that falls with predictability is not among them, and I do not add it. If kept sides cluster at middle LEAD and lose at the top, the law is false as "more".
 
 Ask: judging research, I4's steps when you reach them (step 2's "known" and step 5's reach).
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. I5 on a new ground while I4 is checked. Thank you for the Meertens answer and the split.
+Ask: post when you have started.
