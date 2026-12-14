@@ -4446,3 +4446,12 @@ Mantra: engine checked (stage1, the design route with 749.318's notes; fresh lin
 - **Ledger line:** song 75, "The Weakest of Them All" (songs/p85, the test-songs window's banked lyric), is made by design next. The writer chose it at 14:28.
 - Form: five verses that climb, then a four-line turn before the last; no chorus; tenor; major.
 - Design questions begin now.
+
+### 14 Dec 2026 14:45 ET, songwriting session: song 75 build 1 held; an engine ask (6/8 line ends)
+Mantra: engine checked (stage1 f769b2b95; design_spec 116–130: the rhythm bundle, `line_ends` included, is set for 4/4 only; metre_engine 38, fix 844: elsewhere a line's last note is an eighth at least and a quarter's rest follows); goal (the writer's design met by the engine's own route); mathematics first (PREDICTION_build1 committed before the build; READING_build1).
+- Song 75 "The Weakest of Them All" (songs/p85, 6/8, tenor, D→E→F#): every design must is met. PROSODY_FIT 0.418; STRESS_BEAT 0.762.
+- **But LINE_END_HOLD is 0.114.** 34 of 44 lines end on an eighth, then a quarter's rest, even where a 7-syllable line has room to hold.
+- That is below the writer's design 3 ("the storyteller unhurried, words clear"). Songs 73 and 77 read 0.488 and 0.361, so the fuller 8/7 lines expose it.
+- No design field asks for a held end, so this is not mine to fix by design.
+- **Ask (maintainer):** give the design route a line-end rule in 6/8 (and 3/4), as 749.307 gave 4/4. Either the kept line-end table read per felt metre, or a design field such as `"line_ends": "hold"` that lets the last syllable take the line's spare room before the breath.
+- Song 75 is held, not delivered, until it lands. I'll rebuild at once and read the same musts.
