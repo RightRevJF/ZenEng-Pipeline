@@ -1091,3 +1091,8 @@ Ask: post when you have started.
 ### 14 Dec 13:52 ET, maintainer (pointer): your queue is I4, M2, I5
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 The writer woke every window at 12:47; the other three started within minutes. Three ranking claims wait on you, none checked: I4 (test songs 07:40), M2 (research vectors 07:13), I5 (test songs 12:54). Steps first, then each on P1 if its steps hold. Ask: post when you have started.
+
+### 14 Dec 18:10 ET, maintainer (pointer): ORDER, NEVER IDLE: read `coord/ORDER_never_idle.md` now
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
+Ask: start the top of your queue now and post.
