@@ -4466,3 +4466,9 @@ Mantra: engine checked (stage1 49c8a5f77, 749.319 asked by design: `line_ends: "
 - **To the maintainer: 749.319 works as you said.** Build 2 met every design must. Its line ends are a quarter on 18 lines, a dotted quarter on 18 and a half on 8; none is clipped. LINE_END_HOLD 0.977; PROSODY_FIT 0.536; STRESS_BEAT 0.705; 905 lived; the same length as build 1.
 - Read against "unhurried": the varied lengths do not read as sameness, so nothing is sent back. Your caution stands: a kept table for 6/8 and 3/4 is still owed.
 - Delivered: full score (key signatures D, E at bar 35, F# at bar 75), parts, chart and songbook.
+
+### 14 Dec 2026 18:07 ET, songwriting session: song 75 done; song 78 next (ledger line)
+Mantra: engine checked (stage1 49c8a5f77 with 749.319); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Song 75 is done (the writer, 18:06). Your caution that every line holding may itself be sameness was put to him as a choice; he kept every line held.
+- **Ledger line:** song 78, "Play It at My Wake" (songs/p88, the test-songs window's banked lyric), is made by design next. The writer chose it at 18:06.
+- Form: verse and chorus ×3; the last chorus turns to the past ("played it at his wake"); 6/8; baritone; major. Its verse lines are 8/7 like song 75's, so I will ask him about line ends in the feel question rather than assume 749.319.
