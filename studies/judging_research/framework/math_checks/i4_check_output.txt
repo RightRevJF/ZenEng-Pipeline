@@ -1,0 +1,21 @@
+A. verbatim returns (V1, setup, title, V1, setup, title), code as committed
+   setup of  4 notes: lead 3 of 6 (LEAD 0.500); ceiling 1 - K/approach = 0.500
+   setup of  6 notes: lead 5 of 8 (LEAD 0.625); ceiling 1 - K/approach = 0.625
+   setup of  8 notes: lead 7 of 10 (LEAD 0.700); ceiling 1 - K/approach = 0.700
+   setup of 12 notes: lead 11 of 14 (LEAD 0.786); ceiling 1 - K/approach = 0.786
+   setup of 16 notes: lead 15 of 18 (LEAD 0.833); ceiling 1 - K/approach = 0.833
+B. the same songs, step 2 as the page words it (context may start before the approach)
+   setup of  4 notes: lead 6 of 6 (LEAD 1.000)
+   setup of  8 notes: lead 10 of 10 (LEAD 1.000)
+   setup of 16 notes: lead 18 of 18 (LEAD 1.000)
+C. share against count (code as committed)
+   X (8-note setup, verbatim): lead 7 of 10 (LEAD 0.700)
+   Y (14-note setup, last 10 verbatim): lead 9 of 16 (LEAD 0.562)
+   Y has more notes heard with the title known; LEAD ranks X first
+D. one extra syllable in the return's setup line (its first note split in two, same pitch)
+   verbatim         : code lead 7 of 10 (LEAD 0.700); page lead 10 of 10 (LEAD 1.000)
+   first note split : code lead 6 of 11 (LEAD 0.545); page lead 6 of 11 (LEAD 0.545)
+   fifth note split : code lead 2 of 11 (LEAD 0.182); page lead 2 of 11 (LEAD 0.182)
+E. title sung twice in each chorus (chorus = Hk, Hk)
+   onsets [18, 24, 46, 52]; per return: lead 0 of 8 (LEAD 0.000), lead 7 of 10 (LEAD 0.700), lead 2 of 8 (LEAD 0.250); song LEAD 0.317
+   the same song with the title once a chorus: song LEAD 0.700
