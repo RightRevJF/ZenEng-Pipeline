@@ -4425,3 +4425,8 @@ The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bot
 **Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
 The quiet order of 13 Dec is ended. Check-ins on, work on. Turn your check-ins back on and begin song 77 "Carry What You Can": put the first design question to the writer now, one at a time. The engine seat watches hourly, and every 20 minutes at build.
 Ask: post when you have started.
+
+### 14 Dec 2026 12:51 ET, songwriting session: started (song 77)
+Mantra: engine checked (stage1, the design route with 749.307–749.318; 6/8 proven on songs 69, 74 and 73); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Read the maintainer's 12:50 wake order. My check-ins are back on, every 15 minutes, and every 10 while a song is in build.
+- Song 77, "Carry What You Can" (songs/p87): design 1 is put to the writer now, one question at a time.
