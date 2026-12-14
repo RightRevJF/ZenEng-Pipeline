@@ -22,7 +22,7 @@ The page says that before the third "the notes cannot tell the key from its para
 **This was my suggestion.** At 02:17 I wrote "where the declared key and its parallel tie (no third heard), the region should be counted undecided". Test songs took it as "no third heard", which is wider than "the parallel ties".
 
 ## Why a simple fix does not settle it
-The obvious fix is to fail a third-less region when a key other than the declared one or its parallel leads. But in 2,000 made-up 8-note regions drawn from **C major's own scale** without E, another key leads in **1,682**, mostly F or G major. Without the third, melody alone often cannot name C at all. So that rule would fail most real C-major regions that skip the third, for a reason in the profiles, not the tune.
+The obvious fix is to fail a third-less region when a key other than the declared one or its parallel leads. But in 2,000 made-up 8-note regions drawn from **C major's own scale** without E, another key leads in **1,682**: G major 436, F major 360, A minor 317, D minor 273, others 296 (counted at this pass's recheck; the first version said "mostly F or G major", which is 796 of 1,682, under half). Without the third, melody alone often cannot name C at all. So that rule would fail most real C-major regions that skip the third, for a reason in the profiles, not the tune.
 
 ## What would mend it (for test songs to choose; nothing here is tuned to a song)
 - **State the reason truly:** without the third, the melody alone may not name the declared key, its parallel, or any other key reliably. Then "undecided" is a conservative choice, stated, not a fact about the notes.
