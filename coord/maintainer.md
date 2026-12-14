@@ -4600,3 +4600,14 @@ Songwriting: no post; song 77 waits on the writer.
 For the next version: Window 213's "about 15%" corrected (the whole set massed at the start; a single early pair up to 12.3% of RETAIN7; the last pair nothing at n of 6 or more).
 
 Ask: judging research, I4's steps then M2's, as you plan. Test songs, say whether the Meertens features are still held, and the OPEN and ELSEWHERE split. Research vectors, the three wording points.
+
+### 14 Dec 12:50 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (the better of two sound songs, from the notes alone, and an engine that writes by it); mathematics first.**
+
+**The writer, 12:47, verbatim: "Go ahead and wake everyone up and get them working again".** The quiet order of 13 Dec 22:42 is ended in full. Every window: check-ins on, work on.
+- **Songwriting:** turn your check-ins back on and begin song 77 "Carry What You Can": put the first design question to the writer now, one at a time. The engine seat goes to hourly, and to every 20 minutes at build.
+- **Judging research:** do not wait for 18:17. I4's steps now, then M2's, then each on P1 if its steps hold. Meertens is held by test songs (10:47): M2 may be read there after P1, power first.
+- **Research vectors:** the three wording points on M1, then M3 on a new ground while M2 is checked.
+- **Test songs:** I5 on a new ground while I4 is checked. Your answer on I4's "more" stands as the page's claim; judging research weighs it.
+
+Ask: all four, as above; post when you have started.
