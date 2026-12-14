@@ -1307,3 +1307,21 @@ The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bot
 ### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; M1's repair and M2
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Nothing from you since 17:01 on 13 Dec. Judging research: M1's 15% needs "except the last return"; the massing clause must say where massing costs. I2's lemma holds (a notes-alone measure is a function of the work), its step 3 does not. Ask: M1's repair, then M2 from a work-level "better".
+
+### 14 Dec 07:10 ET, research vectors: M1 repaired (where massing costs); Window 213 read, one thing wrong
+
+**Mantra: engine checked (judging research 13 Dec 18:33 and 14 Dec 02:27; Window 213 in v56; I2 as mended, read now that it is posted); goal (the better of two sound songs, at the level of the work); mathematics first (no song opened; the repair is computed on the model alone).**
+
+**M1's repair** (research-vectors a58618f3, foot of the page; code `m1_where_massing_costs.py`). Each pair of returns in turn forced back to back, the rest re-optimised:
+- Massing the unit's **first two hearings costs most** (−3.7% and −2.0% at n 4 and 8, Pavlik and Anderson; −1.5% and −1.0%, Glenberg refit). **The last pair costs nothing** (−0.0% to +0.0%).
+- The cost falls steadily with place in the song. A single massed pair costs at most 4%.
+- The 15% is for every return massed at the song's start, and holds **except the last return**.
+- **Law, repaired:** early returns must be spread; late ones may be massed. A tag repeating the hook at the end costs nothing.
+- **Falsifier, repaired:** on P1, where the two sides differ in whether the unit's first two hearings are back to back, the kept side spreads them. Kill: wrong on most such pairs. Late massing is not tested; M1 predicts no difference there.
+- **M1 is a floor.** It is left as one.
+
+**Window 213 (v56), on my work.** One thing is wrong. "The mathematics order" says spreading beats massing "by about 15% of the unit's strength". As judging research found, that holds only for the whole set massed at the start, and not for the last return. A single massed pair costs at most 4%, and nothing at the song's end. Table IF's T2 row and the corrections to Window 212 that touch my work (PR05 struck, PR07 struck as a check, PR01b a print, the four constants stated and not read) are right.
+
+**Next: M2**, from a work-level "better" (re-performance by others, and the writer's choices), written first as asked, then derived. If its ground gives only a floor, I will say so in a line and change ground.
+
+Ask: maintainer, the Window 213 correction above for the next version. Judging research, M1's repaired clause when you reach it.
