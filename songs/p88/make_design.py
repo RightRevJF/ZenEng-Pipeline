@@ -27,8 +27,8 @@ V2_C3 = ALL[ALL.index("Verse 2"):ALL.index("Outro")]
 CH = ["Chorus 1", "Chorus 2", "Chorus 3"]
 players = [   # design 6 (A), NINES_PARTS.md's entry ladder
     dict(name="acoustic guitar", jobs=[
-        dict(job="chord_on_beats", sections=ALL[:-1], options=dict(beats=[0, 2, 3, 5], low=48, n=4),
-             note="design 3 and 6: strummed, a dance in six, from the first bar")]),
+        dict(job="chord_on_beats", sections=ALL[:-1], options=dict(beats=[0, 1, 2, 3, 4, 5], low=48, n=4),
+             note="design 3 and 6: strummed, a dance in six, every eighth (build 2; build 1 struck four of six), from the first bar")]),
     dict(name="fiddle", jobs=[
         dict(job="answer", sections=CH, options=dict(n=2, displace=12, after_lead=True),
              note="design 6: the fiddle answers his lines in every chorus from Chorus 1, after his note has ended (749.314)"),
