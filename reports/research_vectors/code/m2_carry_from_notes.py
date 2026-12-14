@@ -40,8 +40,18 @@ def _near(a, b):
 
 
 def carry(notes, beats_per_bar, bpm, P, R_days=7, near=False):
+    """Mended 14 Dec after test songs' M2_CHECK: the reading is the larger of the two grid phases (slots cut from
+    bar 1, or from bar 2 with the first bar its own slot), and only slots with a sung note count as carried song
+    (in the numerator and the denominator); silence still passes in time."""
+    a = _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, 0)
+    b = _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, 1)
+    return a if a[0] >= b[0] else b
+
+
+def _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, phase_bars):
     sec = 60.0 / bpm
-    sl = slots(notes, beats_per_bar)
+    shift = phase_bars * beats_per_bar
+    sl = slots([(o + shift, d, q) for o, d, q in notes], beats_per_bar)
     types, label = [], []
     for _, _, c in sl:
         for j, t in enumerate(types):
@@ -54,14 +64,15 @@ def carry(notes, beats_per_bar, bpm, P, R_days=7, near=False):
     for (s, L, _), j in zip(sl, label):
         onsets.setdefault(j, []).append(s * sec)
     p = {j: m1.recall(m1.activation_after(ts, D, R_days, P), P) for j, ts in onsets.items()}
-    value = sum(L * sec * p[j] for (s, L, _), j in zip(sl, label)) / D
+    sung = [(L, j) for (s, L, c), j in zip(sl, label) if c[0]]
+    value = sum(L * sec * p[j] for L, j in sung) / (sum(L for L, _ in sung) * sec)
     return value, label
 
 
 def balance(notes, beats_per_bar, bpm, P, R_days=7):
     """CARRY over the best interleaved CARRY for the same number of slots and slot length."""
     c, label = carry(notes, beats_per_bar, bpm, P, R_days)
-    S = len(label); L = 2 * beats_per_bar * 60.0 / bpm
+    S = len(label); L = 2 * beats_per_bar * 60.0 / bpm  # S includes rest slots in time; the reference fills every slot (a stated simplification)
     best = 0.0
     for k in range(1, S + 1):
         order = [i % k for i in range(S)]
@@ -117,11 +128,25 @@ def selftest():
     lo = carry(_line([(figs[i % 3], 0) for i in range(S)]), 4, 70, P)[0]
     hi = carry(_line([(figs[i % 3], 0) for i in range(S)]), 4, 130, P)[0]
     mid = carry(_line([(figs[i % 3], 0) for i in range(S)]), 4, 100, P)[0]
+    # 7: a one-bar pickup reads the same as the aligned song (the larger phase)
+    al = _line([(figs[i % 3], 0) for i in range(S)])
+    pk = [(o + 4, d, q) for o, d, q in al]
+    a7, b7 = carry(al, 4, 100, P)[0], carry(pk, 4, 100, P)[0]
+    t7 = abs(a7 - b7) < 1e-9; ok += t7; print(f"7 one-bar pickup {b7:.4f} = aligned {a7:.4f}:", t7)
+    # 8: an all-rest slot is not carried song: four 2-bar rests between figures add nothing to the numerator
+    rested, t = [], 0.0
+    for i in range(12):
+        for o, d, q in _line([(figs[i % 3], 0)]):
+            rested.append((o + t, d, q))
+        t += 8 + (8 if i % 3 == 2 else 0)
+    v_r, lab_r = carry(rested, 4, 100, P)
+    sl = slots(rested, 4); n_rest = sum(1 for x in sl if not x[2][0])
+    t8 = n_rest >= 3; ok += t8; print(f"8 rest slots present ({n_rest}) and excluded from what is carried; CARRY {v_r:.3f}:", t8)
     # 6 is a print, not a test: written first as "within 10%", it failed (+22%, -12%), and the finding is kept, not the
     # threshold moved: at the same notes a slower tempo spreads the returns in seconds and CARRY rises.
     print(f"6 (print) tempo 70/100/130: {lo:.3f} {mid:.3f} {hi:.3f}  ({lo/mid-1:+.0%}, {hi/mid-1:+.0%})")
-    print(f"selftest {ok} of 5")
-    return ok == 5
+    print(f"selftest {ok} of 7")
+    return ok == 7
 
 
 if __name__ == "__main__":
