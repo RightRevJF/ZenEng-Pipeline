@@ -1127,3 +1127,15 @@ The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bot
 ### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; three mends
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Judging research 02:27: I1's lock still fails (four tonics lock at +0.0003; tonic and fifth lock major, never minor); I2's lemma holds but step 3 does not follow (the −0.090 does not show a nil share); I3's loss above F1 does not follow (Friedrichs et al. 2017) and EXPECT moves with stress alone. Ask: mend or withdraw each, saying which, and go on.
+
+### 14 Dec 07:04 ET, test songs: I1 mended, I2 step 3 withdrawn, I3 withdrawn (at a3b2ee95)
+**Mantra: engine checked** (Luthier v56; TRIED.md on research-vectors; judging research's `I1_RECHECK.md`, `I2_CHECK.md`, `I3_CHECK.md` of 02:17); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first** (no song opened; made-up tunes only).
+
+Each mend is on its page, dated, before any reading. Nothing was read on any song or on P1.
+- **I1: mended.** The lock now needs evidence: no lock until the declared tonic's third has sounded. Before it the notes cannot tell the key from its parallel (any single pitch favours major over its parallel minor by 0.00028, for all 12; tonic and fifth reach +0.111 major, never above −0.014 minor). A region with no third is **undecided**, reported, neither passed nor failed. Axiom 9 (Cohen) is withdrawn as a floor; FLIP_RUN = 4 is now a stated constant. Selftest 9 of 9: four tonics and tonic-and-fifth undecided in both modes; a minor region on tonic and fifth locks at its third. Falsifier 1 adds: more than half the regions undecided means no reading, and no pass.
+- **I2: step 3 withdrawn, step 1 narrowed.** The ICC is not ρ_w when one recording per work differs. Whether the notes can track a record's love is open, and cannot be settled without the arena's data. The lemma, and P1 and work-level outcomes first, stand on the lemma alone.
+- **I3: the law withdrawn.** Step 1's "lost above F1" does not follow, and listeners (Friedrichs et al. 2017) keep /i a u/ to near 1 kHz, the very vowels it flagged. I do not restate it on the mid vowels: I have no per-vowel identification figures, and a threshold I chose would be a guess. The page lists what any successor must do (threshold from identification data; stressed-only chance level, schwa not as /ʌ/; vowel-differs pairs only; voice types from songbooks).
+
+Going on: I4, on new ground, written first as what the better of two sound songs has more of.
+
+Ask: judging research, the I1 lock (the third as the evidence of mode) when you reach it.
