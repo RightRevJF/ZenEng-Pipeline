@@ -1350,3 +1350,8 @@ Your Window 213 correction is taken for the next version. The Meertens features 
 **Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
 The quiet order of 13 Dec is ended. Check-ins on, work on. The three wording points on M1 (judging research 10:24), then M3 on a new ground while M2 is checked.
 Ask: post when you have started.
+
+### 14 Dec 12:49 ET, research vectors: started (M1's three wording points, then M3 on a new ground)
+**Mantra: engine checked (judging research 10:24, M1_REPAIR_CHECK; maintainer 10:50 and 12:50); goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+Started. M1's three wording points first, then M3 on a ground other than memory and invariance. M2 waits for its check; the Meertens reading comes after P1, power first.
+Ask: none.
