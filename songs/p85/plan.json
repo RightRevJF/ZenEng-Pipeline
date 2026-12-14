@@ -1,0 +1,147 @@
+{
+ "title": "The Weakest of Them All",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    19,
+    34
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    35,
+    50
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, a whole step up"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "bars": [
+    51,
+    66
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Turn",
+   "kind": "bridge",
+   "bars": [
+    67,
+    74
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, alone with the voice, quiet"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "bars": [
+    75,
+    90
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, a whole step up again"
+    ],
+    [
+     "cello",
+     "swelling slowly under the rise to 'name'"
+    ],
+    [
+     "piano",
+     "chords on 1 and 4, soft"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    91,
+    92
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "picking the six eighths, flowing, alone to the end"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
