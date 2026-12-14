@@ -17,7 +17,7 @@ The page says that before the third "the notes cannot tell the key from its para
 - **The 02:17 case, four Cs then F A × 6, declared C major,** is now **undecided**. Its notes lead with F major (r 0.82 against C major 0.45). That was a real pull toward F. It is no longer counted.
 - D F♯ A C♯ B D F♯ A, declared C major: undecided. The notes name F♯ minor (0.85; C major −0.27).
 - G B D F G B D G, declared C major: undecided. The notes name G major.
-- **In 2,000 made-up 8-note regions in random keys, each declared C major, 521 sound no E or E♭.** In **474** of those, a key other than C major or C minor leads at the end. All 474 are undecided, not failed.
+- **In 2,000 made-up 8-note regions in random keys, each declared C major, 521 sound no E or E♭.** **476** of those were really drawn from another key, and in **442** of them another key leads at the end. All 442 are undecided, not failed. *(Corrected at this pass's own recheck: the first version said 474 of 521. But the random keys included C major and C minor themselves, and 32 of those 474 come from regions really in C. Those 32 belong to the next section's problem, not this one.)*
 
 **This was my suggestion.** At 02:17 I wrote "where the declared key and its parallel tie (no third heard), the region should be counted undecided". Test songs took it as "no third heard", which is wider than "the parallel ties".
 

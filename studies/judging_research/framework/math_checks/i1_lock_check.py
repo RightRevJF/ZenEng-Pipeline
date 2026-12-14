@@ -1,4 +1,4 @@
-"""Judging research, 14 Dec 2026: check of I1's mended lock (the third as the evidence of mode),
+"""Judging research, 14 Dec 2026 (section C split by true key at the 10:17 pass's own recheck): check of I1's mended lock (the third as the evidence of mode),
 test songs a3b2ee95. Made-up notes only; no song, no P1 record is read.
 Run: python3 i1_lock_check.py <path to i1_frame.py at a3b2ee95 or later>"""
 import importlib.util, itertools, random, sys
@@ -44,8 +44,9 @@ for name, notes in cases.items():
 print("C. how often 'no third' hides a region that names a key other than the declared one or its parallel")
 rng = random.Random(14)
 excused, third_less, total = 0, 0, 0
+by_true = {"really C major": [0, 0], "really C minor": [0, 0], "really another key": [0, 0]}
 for _ in range(2000):
-    t, mode = rng.choice(KEYS)                      # the key the tune is really in
+    t, mode = rng.choice(KEYS)                      # the key the tune is really in (C major and C minor included)
     steps = [0, 2, 4, 5, 7, 9, 11] if mode == "major" else [0, 2, 3, 5, 7, 8, 10]
     pcs = [(t + s) % 12 for s in steps]
     notes = [(60 + rng.choice(pcs), rng.choice((1, 2))) for _ in range(8)]
@@ -54,9 +55,15 @@ for _ in range(2000):
     if not rd["UNDECIDED"]: continue
     third_less += 1
     r = rs(hist(notes)); top = max(r, key=r.get)
-    if top not in ((0, "major"), (0, "minor")): excused += 1
+    elsewhere = top not in ((0, "major"), (0, "minor"))
+    excused += elsewhere
+    g = ("really C major" if (t, mode) == (0, "major") else "really C minor" if (t, mode) == (0, "minor")
+         else "really another key")
+    by_true[g][0] += 1; by_true[g][1] += elsewhere
 print(f"  {total} made-up 8-note regions in random keys, each declared C major: {third_less} sound no E or Eb "
       f"and are UNDECIDED; in {excused} of them a key other than C major or C minor leads at the end")
+print("  by the key each region was really drawn from (third-less / another key leads): "
+      + "; ".join(f"{g} {a} / {b}" for g, (a, b) in by_true.items()))
 
 print("D. invariance of the mended lock")
 base = [(60, 1), (67, 1), (64, 2), (65, 1), (62, 1), (60, 2)]

@@ -8,6 +8,7 @@ B. regions with no third of the declared tonic whose notes name another key outr
   F A C F A C Bb A, declared C major: UNDECIDED=True, L=None; at its end the notes' leading key is F major (r 0.799) against C major 0.404, C minor 0.102
 C. how often 'no third' hides a region that names a key other than the declared one or its parallel
   2000 made-up 8-note regions in random keys, each declared C major: 521 sound no E or Eb and are UNDECIDED; in 474 of them a key other than C major or C minor leads at the end
+  by the key each region was really drawn from (third-less / another key leads): really C major 18 / 13; really C minor 27 / 19; really another key 476 / 442
 D. invariance of the mended lock
   THIRD and L unchanged by shifting tune and key together (12 shifts) and by scaling durations: holds
 E. step 7's record under the mend: {'openings': 200, 'undecided_no_third': 79, 'can_lock': 73, 'never_lock': 48, 'stable_first_is_best': 22}
