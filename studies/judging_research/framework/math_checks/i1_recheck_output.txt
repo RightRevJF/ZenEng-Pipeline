@@ -1,0 +1,8 @@
+four tonics, declared C major: L = 3, FLIPS = [], M = [0.0003, 0.0003, 0.0003, 0.0003]
+four tonics, declared C minor: L = None, FLIPS = [], M = [-0.0003, -0.0003, -0.0003, -0.0003]
+C G C G (no third), declared C major: L = 3, FLIPS = [], M = [0.0003, 0.101, 0.0634, 0.101]
+C G C G (no third), declared C minor: L = None, FLIPS = [], M = [-0.0003, -0.101, -0.0634, -0.101]
+C G C G G C G C then Eb, declared C minor: L = 8, FLIPS = [], M = [-0.0003, -0.101, -0.0634, -0.101, -0.1183, -0.101, -0.1139, -0.101, 0.0312]
+four tonics then F A F A, declared C major: L = 3, FLIPS = [], M = [0.0003, 0.0003, 0.0003, 0.0003, 0.0478, 0.098, -0.0333, -0.0698]
+four tonics then F A F A F A, declared C major: L = 3, FLIPS = [6], M = [0.0003, 0.0003, 0.0003, 0.0003, 0.0478, 0.098, -0.0333, -0.0698, -0.1735, -0.194]
+N_MIN = 4

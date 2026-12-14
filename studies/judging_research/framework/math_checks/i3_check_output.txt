@@ -1,0 +1,7 @@
+A. lean (no unstressed syllables): VIOL 1.000, EXPECT 0.333, AVOID -0.667
+A. padded (three schwas a line): VIOL 1.000, EXPECT 0.167, AVOID -0.833
+A. padded, chance taken over stressed syllables only: EXPECT 0.333, AVOID -0.667
+A. F1 used for AH0 (schwa), men: 621 Hz (Hillenbrand /uh/, the stressed vowel of 'cup')
+B. set aside, G4: H = -2.31 semitones
+B. kept, F4: H = -0.31 semitones
+B. any pair whose only difference is the pitch moves H by exactly the interval, so it reads 'lower is kept'
