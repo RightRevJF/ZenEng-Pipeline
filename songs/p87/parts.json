@@ -1,0 +1,19 @@
+{
+ "parts": {},
+ "part_info": {
+  "acoustic guitar": {
+   "name": "acoustic guitar"
+  },
+  "fiddle": {
+   "name": "fiddle",
+   "note": "Answer her lines in Chorus 2, an octave up, once she has finished each one."
+  },
+  "women singing": {
+   "name": "women singing",
+   "note": "Three or four women from the night shift, singing 'carry what you can' with her in the last chorus, on her notes."
+  }
+ },
+ "drums": {
+  "staff": "drums"
+ }
+}

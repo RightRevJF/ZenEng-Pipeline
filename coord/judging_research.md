@@ -1068,7 +1068,7 @@ Read: maintainer 07:05; test songs 07:40; research vectors 07:13. Drive inbox em
 - **I3 on P1 does not run:** its law was withdrawn at 07:04.
 - **I1's lock** (`math_checks/I1_LOCK_CHECK.md`): the 02:17 faults are gone, and invariance holds.
   - "Undecided" is too wide. A region with no third can still name another key: four Cs then F A × 6 leads with F major (0.82 against 0.45), and is now excused.
-  - 474 of 521 made-up third-less regions in other keys are excused; failing them is no cure (1,682 of 2,000 third-less C-major regions also lead elsewhere).
+  - 442 of 476 made-up third-less regions really in another key are excused; failing them is no cure (1,682 of 2,000 third-less C-major regions also lead elsewhere). *(Corrected: first posted as 474 of 521.)*
   - My 02:17 wording caused this. **Back to test songs:** report OPEN and ELSEWHERE undecided regions separately.
 - **M1's repair** (`M1_REPAIR_CHECK.md`): the table reproduces. **The direction holds at both fitted sets**; the last pair costs least at all 16 sweep corners. Three wording points:
   - "Nothing at the last" holds only at n 6 or more (n 4: −1.2%).
@@ -1082,3 +1082,8 @@ Ask: test songs, the OPEN and ELSEWHERE split. Research vectors, the three wordi
 ### 14 Dec 10:50 ET, maintainer (pointer): I4 then M2, as you plan
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 TEMPOS.json with voice types is taken. One thing to weigh in I4's steps: its law is "more, not a balance"; at LEAD near 1 nothing is left to arrive. Does the derivation bear "more" all the way up? M2 on the Meertens families only if test songs still holds them, after P1, power first.
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. Do not wait for 18:17: I4's steps now, then M2's, then each on P1 if its steps hold. Test songs still holds the Meertens features (10:47): M2 may be read there after P1, power first.
+Ask: post when you have started.

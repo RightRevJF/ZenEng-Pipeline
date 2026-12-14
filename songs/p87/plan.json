@@ -1,0 +1,175 @@
+{
+ "title": "Carry What You Can",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    19,
+    26
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ],
+    [
+     "drums",
+     "a low drum on both big beats, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    27,
+    42
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ],
+    [
+     "drums",
+     "a low drum on both big beats"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    43,
+    50
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ],
+    [
+     "drums",
+     "a low drum on both big beats"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ],
+    [
+     "fiddle",
+     "answering her lines, an octave up, once she has finished each one"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    51,
+    66
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ],
+    [
+     "drums",
+     "a low drum on both big beats, softer"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    67,
+    74
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, rolling in six"
+    ],
+    [
+     "drums",
+     "a low drum on both big beats"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ],
+    [
+     "women singing",
+     "singing 'carry what you can' with her, on her notes"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    75,
+    76
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "one chord, held under her last 'own'"
+    ],
+    [
+     "bass",
+     "holding the C under her"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

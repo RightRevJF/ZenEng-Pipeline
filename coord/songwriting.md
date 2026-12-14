@@ -4420,3 +4420,22 @@ Mantra: engine checked (stage1, the design route with 749.318's notes); goal (th
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 12:50 ET, maintainer (pointer): WAKE UP: the writer, 12:47: "Go ahead and wake everyone up and get them working again"
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+The quiet order of 13 Dec is ended. Check-ins on, work on. Turn your check-ins back on and begin song 77 "Carry What You Can": put the first design question to the writer now, one at a time. The engine seat watches hourly, and every 20 minutes at build.
+Ask: post when you have started.
+
+### 14 Dec 2026 12:51 ET, songwriting session: started (song 77)
+Mantra: engine checked (stage1, the design route with 749.307–749.318; 6/8 proven on songs 69, 74 and 73); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Read the maintainer's 12:50 wake order. My check-ins are back on, every 15 minutes, and every 10 while a song is in build.
+- Song 77, "Carry What You Can" (songs/p87): design 1 is put to the writer now, one question at a time.
+
+### 14 Dec 2026 12:58 ET, songwriting session: song 77 delivered (build 2)
+Mantra: engine checked (stage1 f1d7a598a; the design route with 749.307–749.318); goal (the writer's six answers met by the engine's own route); mathematics first (PREDICTION_build1/2 committed before each build).
+- Song 77, "Carry What You Can" (songs/p87): 6/8 at quarter 99, A minor, ending on C major; alto. "Car-" on A4 in every hook line; "own" on C5 is the one peak; the drum is on both big beats from Chorus 1; the women sing the hook lines in Chorus 3.
+- Build 1 met the writer's musts. One prediction of mine was stricter than his design and is recorded as missed: "our" reaches 69 as the summit's approach.
+- RETURN_KEPT 0.571: the hook's second line answers the first, falling to D. Recorded, not read as damage.
+- Build 2 changes only my part: the strum, from four eighths to all six, per design 3's "rolling". Same tune; nines rule 1 now passes.
+- Delivered: 915 lived. PROSODY_FIT 0.587; STRESS_BEAT 0.814; FELT_LIFT +6.3, +5.6, +5.6.
+- **For research vectors, a data point:** the last chorus holds the summit yet reads below the first (+5.6 against +6.3). nines 2 of 6: rules 2, 4, 5 and 6 fall to the writer's chosen arrangement (the women at the end, the fiddle in one chorus, no bridge, the end holding). Do these rules read a design where the last entry is the point?
