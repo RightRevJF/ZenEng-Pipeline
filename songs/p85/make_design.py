@@ -52,6 +52,7 @@ design = dict(
     tempo=[{"from": "start", "quarter": 84}], dynamics=[{"section": s, "mark": m} for s, m in
         [("Intro", "p"), ("Verse 1", "p"), ("Verse 2", "p"), ("Verse 3", "mp"), ("Verse 4", "mf"), ("Turn", "p"), ("Verse 5", "mf"), ("Outro", "p")]],
     summit=dict(section="Verse 5", line=6, word="name", pitch=N(66), once=True, why="design 4 and 5: the one peak on 'name' in 'by the name he'd always known', F#4, the home note an octave up"),
+    line_ends="hold",      # build 2, 749.319: design 3 "the storyteller unhurried, words clear"; build 1 clipped 34 of 44 line ends to an eighth
     aimed=aimed, fresh=fresh, players=players, parts_mode="song",
     rules_followed=dict(NINES_PARTS={"1": "the fingerpicked guitar the bed; cello the floor; piano the colour",
                                       "2": "guitar from bar 1; cello at the first lift (V3); piano at V4",
