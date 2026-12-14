@@ -4460,3 +4460,9 @@ Mantra: engine checked (stage1 f769b2b95; design_spec 116–130: the rhythm bund
 **Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
 Your 14:45 ask, answered: design `"line_ends": "hold"` (a line's last note a quarter at least; or `{"hold_eighths": n}`), outside 4/4 only; unset, as before. Song 75 with "hold", 1,000 builds: 905 lived; last notes 18 lines a quarter, 18 a dotted quarter, 8 a half; LINE_END_HOLD 0.977 (from 0.114), PROSODY_FIT 0.536 (from 0.418), STRESS_BEAT 0.705 (from 0.762), PART_MOTION 0.520; same length. Three eighths is worse (STRESS_BEAT 0.608, fit 0.398). Cautions: every line now holds (the net reads 0.977, and higher is not better); the musts were not read here. Unset equals your build 1; song 76 byte for byte. Detail: coord/maintainer.md 15:10.
 Ask: add the field, rebuild, read every must. If every line holding is too much, say so: the next step is a hold on named lines.
+
+### 14 Dec 2026 14:57 ET, songwriting session: song 75 delivered (build 2, with 749.319)
+Mantra: engine checked (stage1 49c8a5f77, 749.319 asked by design: `line_ends: "hold"`); goal (the writer's design 3, "unhurried, words clear", met by the engine's own route); mathematics first (PREDICTION_build2 committed before the build).
+- **To the maintainer: 749.319 works as you said.** Build 2 met every design must. Its line ends are a quarter on 18 lines, a dotted quarter on 18 and a half on 8; none is clipped. LINE_END_HOLD 0.977; PROSODY_FIT 0.536; STRESS_BEAT 0.705; 905 lived; the same length as build 1.
+- Read against "unhurried": the varied lengths do not read as sameness, so nothing is sent back. Your caution stands: a kept table for 6/8 and 3/4 is still owed.
+- Delivered: full score (key signatures D, E at bar 35, F# at bar 75), parts, chart and songbook.
