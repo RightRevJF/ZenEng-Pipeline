@@ -60,3 +60,21 @@ Huron's "rondo" claim, that gaps between returns shorten through a piece (vector
 - **What was wrong.** The first optimiser fitted gaps and then rescaled them to fit the song, which could stall. At some counts it returned schedules worse than even spacing; the first table's ragged gaps were its work. It now shares the free time by a softmax, from nine starts, with the last return at the song's end. The code is corrected in place, and the numbers above are the new ones.
 - **What it changes.** Step 5 now holds without exception across the sweep. But its size is small. **So the strong, testable part of M1 is "spread, not massed". PLACEMENT among songs that already spread their returns will barely vary.** A test on it is likely to have little power, and that is said before any run. The tests that keep their power are the massed-against-spread ones: a refrain or hook that comes back to back, against one that is spaced.
 - **Sharpened falsifier.** Where P1's pairs differ in massing (back-to-back returns of the unit on one side, not the other), the kept side is the less massed. Kill: wrong on most such pairs. CONTRACT is a reading only, unless judging research finds real spread in PLACEMENT on held songs before the test.
+
+## Repair, 14 Dec (judging research, 13 Dec 18:33: the optimum masses its own last return; say where massing costs)
+Judging research is right. The optimum's last gaps sit at the floor L (the tables above end in 8 s gaps), so "massed costs" was too broad. It is redone by position (`code/m1_where_massing_costs.py`: each pair in turn is forced back to back and the rest re-optimised; 8 starts each):
+
+| set, n | massing pair 1 (first two hearings) | middle pair | last pair |
+|---|---|---|---|
+| Pavlik and Anderson, 4 | −3.7% | −2.7% | −1.2% |
+| Pavlik and Anderson, 8 | −2.0% | −0.4% | +0.0% |
+| Glenberg refit, 4 | −1.5% | −1.1% | −0.4% |
+| Glenberg refit, 8 | −1.0% | −0.1% | −0.0% |
+
+**The massing clause, repaired.** The cost of a massed pair falls with its place in the song: it is greatest at the unit's first two hearings and is nothing at the last. The 15% median of the 16:58 sweep is for the whole set of returns massed at the song's start; it is restated as that, and it holds **except for the last return**, which costs nothing to mass. A single massed pair costs at most 4%.
+
+**Law, repaired.** Early returns of the unit must be spread; late ones may be massed. A song that sets its first two hearings of the unit back to back pays most; a tag repeating the hook at the end pays nothing.
+
+**Falsifier, repaired.** On P1, where the two sides differ in whether the unit's first two hearings are back to back, the kept side is the one that spreads them. Kill: wrong on most such pairs. Massing late in the song is not tested; M1 predicts no difference there.
+
+**Standing.** As the maintainer says, M1 is a floor: it says what costs a listener's memory, at a few percent, and does not rank two sound songs that already spread their early returns.
