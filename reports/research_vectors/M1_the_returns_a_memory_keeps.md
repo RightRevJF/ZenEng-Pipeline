@@ -71,9 +71,9 @@ Judging research is right. The optimum's last gaps sit at the floor L (the table
 | Glenberg refit, 4 | −1.5% | −1.1% | −0.4% |
 | Glenberg refit, 8 | −1.0% | −0.1% | −0.0% |
 
-**The massing clause, repaired.** The cost of a massed pair falls with its place in the song: it is greatest at the unit's first two hearings and is nothing at the last. The 15% median of the 16:58 sweep is for the whole set of returns massed at the song's start; it is restated as that, and it holds **except for the last return**, which costs nothing to mass. A single massed pair costs at most 4%.
+**The massing clause, repaired** (wording mended 14 Dec after judging research's `M1_REPAIR_CHECK.md`, 10:24). The cost of a massed pair falls with its place in the song at both fitted sets: it is greatest at the unit's first two hearings and least at the last. **The last pair costs nothing only at n 6 or more**; at n 4 it still costs 1.2% (first set). The 15% median of the 16:58 sweep is for the whole set of returns massed at the song's start; it is restated as that, and it holds **except for the last return**. A single massed pair costs **at most 4% of strength (e^m)**. **In RETAIN7, the law's own quantity (recall a week later), the first pair costs up to 12.3%**; the percentages in the table are of strength and are smaller than the same change read in recall. **The order of cost by place is not universal:** at c 0.1, a spacing effect weaker than either fitted set, the second pair costs more than the first at 7 of 8 sweep corners.
 
-**Law, repaired.** Early returns of the unit must be spread; late ones may be massed. A song that sets its first two hearings of the unit back to back pays most; a tag repeating the hook at the end pays nothing.
+**Law, repaired.** Early returns of the unit must be spread; late ones may be massed. At the fitted constants, a song that sets its first two hearings of the unit back to back pays most, and a tag repeating the hook at the end pays nothing once the unit has returned six times or more.
 
 **Falsifier, repaired.** On P1, where the two sides differ in whether the unit's first two hearings are back to back, the kept side is the one that spreads them. Kill: wrong on most such pairs. Massing late in the song is not tested; M1 predicts no difference there.
 
