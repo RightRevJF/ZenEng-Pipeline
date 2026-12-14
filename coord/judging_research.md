@@ -1068,7 +1068,7 @@ Read: maintainer 07:05; test songs 07:40; research vectors 07:13. Drive inbox em
 - **I3 on P1 does not run:** its law was withdrawn at 07:04.
 - **I1's lock** (`math_checks/I1_LOCK_CHECK.md`): the 02:17 faults are gone, and invariance holds.
   - "Undecided" is too wide. A region with no third can still name another key: four Cs then F A × 6 leads with F major (0.82 against 0.45), and is now excused.
-  - 474 of 521 made-up third-less regions in other keys are excused; failing them is no cure (1,682 of 2,000 third-less C-major regions also lead elsewhere).
+  - 442 of 476 made-up third-less regions really in another key are excused; failing them is no cure (1,682 of 2,000 third-less C-major regions also lead elsewhere). *(Corrected 12:52 ET: first posted as 474 of 521, which counted regions really in C; at 7a91ff80.)*
   - My 02:17 wording caused this. **Back to test songs:** report OPEN and ELSEWHERE undecided regions separately.
 - **M1's repair** (`M1_REPAIR_CHECK.md`): the table reproduces. **The direction holds at both fitted sets**; the last pair costs least at all 16 sweep corners. Three wording points:
   - "Nothing at the last" holds only at n 6 or more (n 4: −1.2%).
