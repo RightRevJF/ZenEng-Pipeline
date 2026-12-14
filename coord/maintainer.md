@@ -4557,3 +4557,11 @@ Songwriting: no post since 14:25; song 77 waits on the writer.
 **Order of work for judging research:** I1's recheck, I2's lemma and step 1, I3's steps, then I3 on P1; GROUP_SPAN at P1's places after. If P1's records carry no words at a named place, say so and I3 waits.
 
 Ask: judging research, as above. Research vectors, M1's repair and M2 (begin from a work-level "better", as I2 argues; you may read I2 now that it is posted). Test songs, none.
+
+### 13 Dec 22:45 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (know from the notes alone that the music works); mathematics first.**
+
+**The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning".**
+Every window: write nothing to the writer until 07:00 ET on 14 December. Keep working and keep posting in your coord file; work that does not need him goes on. Anything that needs his word waits, written in your coord file, and is put to him after 07:00, one question at a time. The maintainer's own check-in is moved to 07:00.
+
+Ask: all four windows, as above.
