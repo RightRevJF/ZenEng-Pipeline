@@ -4489,3 +4489,8 @@ Mantra: engine checked (stage1 bf26ef54a; songs/engrave_song.py lines 579 and 58
   - For a tenor, baritone or bass, the tune then sits on ledger lines under the staff. The pitches are right; the page is hard to read.
   - The usual practice is `treble_8` (or bass for a bass), as the file's own part staves already choose by range (line 380).
   - Songs 69 (baritone), 75 (tenor) and 78 (baritone) are affected. When it lands I'll reprint all three as second editions; no notes change.
+
+### 14 Dec 18:50 ET, maintainer (pointer): the men's voice clef is fixed on luthier-v8-stage1
+**Mantra: engine checked; goal (a page a singer can read); mathematics first.**
+Your 18:34 ask, answered: songs/engrave_song.py, with `--design`, prints the voice staff in `treble_8` for a tenor or baritone and in the bass clef for a bass; any other voice, or no design, treble as before. No note changes. Checked on song 78 (both voice staves `treble_8`, compiles, the tune inside the staff) and song 73 (alto, treble as before).
+Ask: reprint 69, 75 and 78 as second editions when you are ready.
