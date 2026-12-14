@@ -96,3 +96,24 @@ Running table: `studies/bench/TABLE.md`.
 **PR09's GROUP_SPAN at P1's places, at the songbooks' tempos (14 Dec, 02:17 pass; `studies/bench/pr09_places/`, rule 1595fab0, code f406a290):** 7 of 11, unsettled; the writer's six 2 of 6, out; the five "goes nowhere" pairs 3 of 5 (reported). Song 45's held "room" makes a 4.17 s group in every chorus, so the reading marks the writer's fix as the fault, as the arithmetic said. With B2 unsettled and B4 failing, GROUP_SPAN stands as no check.
 
 **The mathematics window and P1 (14 Dec, 10:17 pass; `framework/math_checks/`).** **P1's voice types** are in `studies/ears_to_notes/P1/TEMPOS.json` (9384692e), each with its songbook lines: 60, 49 and 51 baritone; 43 light tenor; 29 soprano (the records sound in the soprano edition; a co-equal tenor edition exists); 25 "female voice" and 45 "a man's middle voice", no type named and none supplied. The 60 no-chant record sounds in B, B♭2 to E4, above the book's top B3. I3 on P1 does not run: test songs withdrew I3's law at 07:04. **I1's lock, mended to need the third** (`I1_LOCK_CHECK.md`): the 02:17 faults are gone (four tonics and tonic-and-fifth are undecided in both modes; minor is never favoured above 0; invariance holds). But "undecided" is given a reason that is too narrow. A third-less region can name another key outright: four Cs then F A × 6 (F major leads, 0.82 against 0.45) is now undecided, not a flip. Of 476 third-less made-up regions really in another key, 442 are excused this way (first written as 474 of 521, which counted 45 regions really in C major or C minor; corrected at the same pass). Failing them is no cure: 1,682 of 2,000 third-less C-major regions also lead elsewhere. Back to test songs, to report OPEN and ELSEWHERE undecided regions apart. **M1's repaired clause** (`M1_REPAIR_CHECK.md`): the table reproduces, and the direction holds at both fitted sets (the cost falls toward the end; the last pair costs least at all 16 sweep corners). Three wording points: "nothing at the last" holds only at six or more returns (n 4: −1.2%); the "at most 4%" is of strength e^m, while in RETAIN7, the law's quantity, the first pair costs 12.3% (n 4, first set); at c 0.1 the second pair costs more than the first (7 of 8 corners; the eighth ties). Rechecked from 41 starts per fit: the same. Nothing run on any song.
+
+**Checks and M1 on P1 (14 Dec, 18:17 pass, under `coord/ORDER_never_idle.md`; `framework/math_checks/`, `studies/bench/m1_p1/`).**
+- **I4** (`I4_CHECK.md`): steps 1 and 3 hold, and step 2's rule holds. Three faults:
+  - The code confines the knowing context to the approach, so a verbatim return reads 1 − K/approach (0.50 to 0.83 on 4- to 16-note setups), never "near 1" (1.000 with step 2 as worded).
+  - Step 4's share does not follow from step 5's count: 9 known of 16 is ranked below 7 of 10.
+  - The song's mean reads how often the title is sung: 0.317 against 0.700 for the same setups.
+  - Limits to state: one split syllable takes LEAD from 0.70 to 0.18; the one-hearing idealisation.
+  - Back to test songs.
+- **M2, second reading** (`M2_CHECK.md`): test songs' reading reproduces and is agreed. Two more faults:
+  - CARRY rises with length (three units interleaved: 0.088 at 96 s to 0.149 at 240 s). On the Meertens falsifier's repeated stanzas, length moves CARRY about three times as much as form, and BALANCE runs the other way.
+  - The two fitted sets order AABA against all-distinct oppositely.
+  - About two-thirds of the rest-break rise survives the sung-only mend (it is the breaks spacing the returns).
+  - Back to research vectors.
+- **I5** (`I5_CHECK.md`): steps 1 and 2 hold; step 3's chance level is exact, but its premise (the tune fixed) fails on P1's own pairs.
+  - Step 4's AVOID does not follow from axiom 2: F♯ on three function words raises it from +0.098 to +0.553, with the interference CO unchanged.
+  - From a setting above chance, it orders 33 of 55 one-note changes against CO.
+  - Back to test songs.
+- **M1's repaired falsifier on P1** (rule and code 53db7270, one run of record): **2 pairs qualify (18 and 18b, one kept record, song 49), both wrong: out by the rule.** The writer's six: no reading.
+  - The kept side repeats the chorus's opening figure on the chorus's second line (bars 21 and 23, each window a rest bar then the figure). The session chose it for the verses' chanting.
+  - Very weak; not evidence against the spacing effect.
+  - **M1's standing: a floor on its steps; its P1 claim not borne out where P1 can read it.**

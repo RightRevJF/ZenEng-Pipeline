@@ -1,0 +1,375 @@
+{
+ "rule": "PREDICTION.md",
+ "pin": "bf26ef54",
+ "pairs": {
+  "1": {
+   "set_aside": {
+    "count": 2,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     13,
+     29
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     29,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "2": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     29,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     29,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": true,
+   "status": "does not qualify"
+  },
+  "3": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     17,
+     43
+    ],
+    "last_bars": [
+     43,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     17,
+     43
+    ],
+    "last_bars": [
+     43,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "8": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     29,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     13,
+     29
+    ],
+    "last_bars": [
+     29,
+     69
+    ],
+    "L": 72,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": true,
+   "status": "does not qualify"
+  },
+  "16": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     30,
+     60
+    ],
+    "last_bars": [
+     60,
+     94
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 2,
+    "first_bars": [
+     23,
+     85
+    ],
+    "last_bars": [
+     23,
+     85
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "17": {
+   "set_aside": {
+    "count": 4,
+    "first_bars": [
+     30,
+     70
+    ],
+    "last_bars": [
+     110,
+     170
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 4,
+    "first_bars": [
+     25,
+     65
+    ],
+    "last_bars": [
+     105,
+     165
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "18": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     21,
+     53
+    ],
+    "last_bars": [
+     53,
+     81
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 5,
+    "first_bars": [
+     20,
+     22
+    ],
+    "last_bars": [
+     54,
+     82
+    ],
+    "L": 96,
+    "massed_first": true,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "qualifies",
+   "right": false
+  },
+  "18b": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     20,
+     52
+    ],
+    "last_bars": [
+     52,
+     92
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 5,
+    "first_bars": [
+     20,
+     22
+    ],
+    "last_bars": [
+     54,
+     82
+    ],
+    "L": 96,
+    "massed_first": true,
+    "massed_last": false
+   },
+   "same_unit": true,
+   "status": "qualifies",
+   "right": false
+  },
+  "19": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     16,
+     32
+    ],
+    "last_bars": [
+     32,
+     48
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     16,
+     32
+    ],
+    "last_bars": [
+     32,
+     48
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "20": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     21,
+     45
+    ],
+    "last_bars": [
+     45,
+     65
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     25,
+     49
+    ],
+    "last_bars": [
+     49,
+     69
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  },
+  "21": {
+   "set_aside": {
+    "count": 3,
+    "first_bars": [
+     25,
+     49
+    ],
+    "last_bars": [
+     49,
+     69
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "kept": {
+    "count": 3,
+    "first_bars": [
+     25,
+     49
+    ],
+    "last_bars": [
+     49,
+     69
+    ],
+    "L": 96,
+    "massed_first": false,
+    "massed_last": false
+   },
+   "same_unit": false,
+   "status": "does not qualify"
+  }
+ },
+ "all": {
+  "qualifying": [
+   "18",
+   "18b"
+  ],
+  "right": 0,
+  "wrong": 2,
+  "verdict": "out"
+ },
+ "writer6": {
+  "qualifying": [],
+  "right": 0,
+  "wrong": 0,
+  "verdict": "no reading"
+ }
+}
