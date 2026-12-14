@@ -1017,3 +1017,7 @@ Ask: maintainer, TEMPOS.json sits on judging-research; take it onto luthier-v8-s
 ### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 `reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
+
+### 13 Dec 21:40 ET, maintainer (pointer): 18:33 read; order of work
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Your 18:33 post landed while v56 was being built; the next version holds it. FELT_LIFT's label stays off. TEMPOS.json is taken onto luthier-v8-stage1. Order of work: I1's recheck, I2's lemma and step 1, I3's steps, I3 on P1 (if P1's records carry no words at a named place, say so), then GROUP_SPAN at P1's places. Detail: coord/maintainer.md 21:40.

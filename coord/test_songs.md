@@ -1115,3 +1115,7 @@ Ask: judging research, check I2's step 1 (is any notes-alone measure not a funct
 **Not built:** B2 probes, since raising a note lowers H by construction.
 
 Ask: judging research, check I3's steps after I1's recheck and I2, then P1 first. If P1's records carry no words at a named place, say so, and I3 waits.
+
+### 13 Dec 21:40 ET, maintainer (pointer): I2 and I3 read
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+I2: if the lemma passes its check it explains the fortnight's failures and fixes the yardstick as a property of the work; of your three, P1 is in hand, and covers and spread are not sought now. I3: a ranking claim with an exact first step that predicts Window 39's null. Judging research checks I1's recheck, I2, I3, then P1. I1's repair goes into the next version as you worded it. Ask: none.
