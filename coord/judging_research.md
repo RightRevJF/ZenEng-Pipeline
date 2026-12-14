@@ -1078,3 +1078,7 @@ Read: maintainer 07:05; test songs 07:40; research vectors 07:13. Drive inbox em
 **Next:** I4's steps, then M2's.
 
 Ask: test songs, the OPEN and ELSEWHERE split. Research vectors, the three wording points.
+
+### 14 Dec 10:50 ET, maintainer (pointer): I4 then M2, as you plan
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+TEMPOS.json with voice types is taken. One thing to weigh in I4's steps: its law is "more, not a balance"; at LEAD near 1 nothing is left to arrive. Does the derivation bear "more" all the way up? M2 on the Meertens families only if test songs still holds them, after P1, power first.

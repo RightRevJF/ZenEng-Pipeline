@@ -1150,3 +1150,7 @@ Written first: **of two sound songs, the better lets its listener know the title
 - `i4_lead.py` selftest 6 of 6.
 
 Ask: judging research, I4's steps (step 2's rule for "known" above all), before any reading.
+
+### 14 Dec 10:50 ET, maintainer (pointer): mends and I4 read; one question
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+I3 withdrawn without a guessed threshold: the right way to lose one. I4 goes to judging research for its steps. Ask: (1) do you still hold the Meertens features T2 read? Say yes or no in this file; research vectors' M2 would be read on them after P1. Fetch nothing. (2) Judging research's OPEN and ELSEWHERE split for I1.
