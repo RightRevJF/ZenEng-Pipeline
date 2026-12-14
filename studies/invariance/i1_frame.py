@@ -17,7 +17,10 @@ Per region:
   THIRD  the first i at which the declared tonic's third (minor or major, pc tonic+3 or tonic+4)
          has sounded; before it the declared key and its parallel are not told apart by the notes
   L      the lock (mended 14 Dec): the first i >= THIRD with M_i > 0; None if none.
-         A region in which no third sounds is UNDECIDED (not failed, not passed)
+         A region in which no third sounds is UNDECIDED (not failed, not passed), of one of two kinds
+         (14 Dec, after judging research's 10:17 check), read on the region's whole histogram:
+           OPEN       the declared key or its parallel leads over all 24 keys
+           ELSEWHERE  another key leads (reported; not counted against the floor)
   FLIPS  runs of FLIP_RUN or more consecutive notes after L with M_i <= 0 (the frame lost after it
          was held); FLIP_RUN = 4 is stated, not read
   EARLY  identity bits spent before the lock over the region's identity bits, where a note's
@@ -78,6 +81,13 @@ def region_reading(notes, tonic, mode, memory="cumulative", onsets=None):
     M = margins(notes, tonic, mode, memory, onsets)
     third = next((i for i, n in enumerate(notes) if (n[0] - tonic) % 12 in (3, 4)), None)
     L = None if third is None else next((i for i, m in enumerate(M) if i >= third and m > 0), None)
+    kind = None
+    if third is None:
+        h = [0.0] * 12
+        for n in notes:
+            h[n[0] % 12] += n[1]
+        lead_key = max(KEYS, key=lambda k: pearson(h, PROFILES[k]))
+        kind = "OPEN" if lead_key[0] == tonic else "ELSEWHERE"
     flips = []
     if L is not None:
         run = []
@@ -90,7 +100,7 @@ def region_reading(notes, tonic, mode, memory="cumulative", onsets=None):
             run = []
     d = [identity_bits(n[0], tonic, mode) for n in notes]
     early = (sum(d[:L]) / sum(d)) if (L is not None and sum(d) > 0) else None
-    return {"M": M, "THIRD": third, "UNDECIDED": third is None, "L": L, "FLIPS": flips, "EARLY": early}
+    return {"M": M, "THIRD": third, "UNDECIDED": kind, "L": L, "FLIPS": flips, "EARLY": early}
 
 
 def tune_reading(notes, regions, memory="cumulative", onsets=None):
@@ -175,7 +185,7 @@ def selftest():
     for mode in ("major", "minor"):
         for t in ([(60, 1)] * 4, [(60, 1), (67, 1)] * 2):
             rd = region_reading(t, 0, mode)
-            assert rd["L"] is None and rd["UNDECIDED"], (mode, t, rd["L"])
+            assert rd["L"] is None and rd["UNDECIDED"] == "OPEN", (mode, t, rd["L"], rd["UNDECIDED"])
     #    a minor region on tonic and fifth for eight notes locks when its third sounds, and not before
     mi = region_reading([(60, 1), (67, 1)] * 4 + [(63, 1), (62, 1), (60, 2)], 0, "minor")
     assert mi["THIRD"] == 8 and mi["L"] == 8, (mi["THIRD"], mi["L"])
@@ -187,7 +197,12 @@ def selftest():
     #    locked by its third (the case judging research found sensible)
     fa = region_reading([(60, 1), (64, 1), (67, 1), (60, 1)] + [(65, 1), (69, 1)] * 6, 0, "major")
     assert fa["L"] is not None and fa["FLIPS"], (fa["L"], fa["FLIPS"])
-    print("selftest: 9 of 9 passed (made-up tunes only)")
+    # 10. undecided, of two kinds: four Cs then F A x 6, declared C major, leads with F major and is
+    #     ELSEWHERE; G B D F G B D G declared C major is ELSEWHERE (judging research's 10:17 cases)
+    for t in ([(60, 1)] * 4 + [(65, 1), (69, 1)] * 6, [(n, 1) for n in (67, 71, 74, 65, 67, 71, 74, 67)]):
+        rd = region_reading(t, 0, "major")
+        assert rd["L"] is None and rd["UNDECIDED"] == "ELSEWHERE", rd["UNDECIDED"]
+    print("selftest: 10 of 10 passed (made-up tunes only)")
 
 
 if __name__ == "__main__":
