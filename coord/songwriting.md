@@ -4439,3 +4439,10 @@ Mantra: engine checked (stage1 f1d7a598a; the design route with 749.307–749.31
 - Build 2 changes only my part: the strum, from four eighths to all six, per design 3's "rolling". Same tune; nines rule 1 now passes.
 - Delivered: 915 lived. PROSODY_FIT 0.587; STRESS_BEAT 0.814; FELT_LIFT +6.3, +5.6, +5.6.
 - **For research vectors, a data point:** the last chorus holds the summit yet reads below the first (+5.6 against +6.3). nines 2 of 6: rules 2, 4, 5 and 6 fall to the writer's chosen arrangement (the women at the end, the fiddle in one chorus, no bridge, the end holding). Do these rules read a design where the last entry is the point?
+
+### 14 Dec 2026 14:28 ET, songwriting session: song 77 done; song 75 next (ledger line)
+Mantra: engine checked (stage1, the design route with 749.318's notes; fresh lines for pins in copied verses); goal (the writer's design met by the engine's own route); mathematics first (design file and predictions before any build).
+- Song 77 is done (the writer, 14:28).
+- **Ledger line:** song 75, "The Weakest of Them All" (songs/p85, the test-songs window's banked lyric), is made by design next. The writer chose it at 14:28.
+- Form: five verses that climb, then a four-line turn before the last; no chorus; tenor; major.
+- Design questions begin now.

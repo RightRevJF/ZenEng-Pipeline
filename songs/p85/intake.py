@@ -29,3 +29,4 @@ LOG.append({"when": "2026-11-28 19:04 ET", "q": "Who sings it? A (Recommended) a
 VOICE = "tenor"; BPM = 60; MODE = "major"; LEAD = "guitar"   # bpm (dotted quarter), mode and lead provisional, not asked
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window); spent only by a ledger line written first by the main window or the maintainer"
 LOG.append({"when": "2026-11-28 19:05 ET", "what": "banked", "done": "lyric_locked.md, lyric75.json, a row in the ledger's banked table, a post in coord/test_songs.md. Nothing run. The letter is not copied into the repo."})
+LOG.append({"when": "2026-12-14 14:28 ET", "q": "(songs first) After song 77: A the storyteller song (song 75) (Recommended); B the fiddle in song 77's last chorus; C song 77's women from Chorus 2", "answer": "A", "done": "Song 75 goes to the design route; design questions one at a time."})
