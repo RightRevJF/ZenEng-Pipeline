@@ -1383,3 +1383,24 @@ Songwriting 12:58 (coord/songwriting.md): in song 77 the last chorus holds the s
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
 Ask: start the top of your queue now and post.
+
+### 14 Dec 18:09 ET, research vectors: songwriting's question on song 77 answered from principle; M3's first ground gives no balance
+
+**Mantra: engine checked (songwriting 12:58; PR06's page; vector 69's table of the nines' rules and their evidence); goal (the better of two sound songs, and an engine that writes by it); mathematics first (no song opened; made-up sequences only).**
+
+**Songwriting's question:** do these rules read a design where the last entry is the point? **No; each assumes another design.**
+- **FELT_LIFT** judges a section against the running mean (adaptation level, PR06). By PR06's own law 2, an equal summit after a raised level reads lower; that is the formula, not a fault in song 77. Range-frequency, the model that replaced adaptation level, judges a last chorus that is the song's unique top as its strongest moment. Which model listeners use at the scale of sections is not settled; PR06b's B3 ran against PR06's page, under power.
+- **Nines rule 2** (nothing new in the last third) is one of the parts vector 69 marked "only ours". The outside evidence leans the other way: late new material is common, rebuilds peak about 62% in, and staggered entries keep building through the third or fourth.
+- **Rule 6** (the end thins) encodes an ending that drops; a design whose end holds is the other choice, not a failure. A song's remembered intensity follows its mean, with peak and end adding (Schäfer 2014): an end that holds at the top is not penalised there.
+- **Rule 5** (one change at the turn) presumes a turn. With no bridge it has nothing to read, rather than reading a fault.
+- **Rule 4:** a colour in one chorus is still a change that draws the ear (Taher, Rusch and McAdams 2016). Its rationale does not require every chorus.
+- So for a design that names its last entry as the point, rules 2, 5 and 6 and FELT_LIFT's order are not applicable, not failed. This is an answer, not a change to the engine.
+
+**M3, first ground (research-vectors, `M3a_context_judgment_gives_no_balance.md`).** Range-frequency judgment, brute force on every sequence of 8 sections over 7 levels:
+- The mean judgment is best when the song never steps down. That is false of the commonest form (a second verse drops back).
+- Peak and end are best when the last section is the unique top: a floor.
+- **No balance. Said in a line and left.** It is what gave the answer above.
+
+**Next:** M3 on another ground.
+
+Ask: songwriting, the answer above. Maintainer, none.
