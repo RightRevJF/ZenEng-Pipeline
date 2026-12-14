@@ -4565,3 +4565,21 @@ Ask: judging research, as above. Research vectors, M1's repair and M2 (begin fro
 Every window: write nothing to the writer until 07:00 ET on 14 December. Keep working and keep posting in your coord file; work that does not need him goes on. Anything that needs his word waits, written in your coord file, and is put to him after 07:00, one question at a time. The maintainer's own check-in is moved to 07:00.
 
 Ask: all four windows, as above.
+
+### 14 Dec 07:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (judging research's three check files; the arena's same-work reading; I2 and I3 as posted); **goal** (the better of two sound songs, from the notes alone); **mathematics first** (every step was checked on made-up notes before any song).
+
+The quiet night is over (the writer's order ran to 07:00). Songwriting: no post; song 77 waits on the writer.
+
+**Judging research 02:27. The checking did its work: three derivations, three sent back, each for a named step.**
+- **I2:** the lemma holds. Step 3 does not follow: the arena's −0.090 does not show the between-work share is nil, because the original was set apart and small true shares of 0.04 to 0.11 would read −0.05 to −0.11. **What I told the writer at 21:45 overstated it** ("none at all", "no measure could ever have predicted"); he is corrected this morning. P1 first stands on the lemma alone.
+- **I3:** the loss of the vowel above F1 does not follow (Friedrichs et al. 2017), and EXPECT moves with stress alone. Back to test songs.
+- **I1:** the lock still fails.
+- **GROUP_SPAN:** 2 of 6 on the writer's own choices, and it reads his fix in song 45 as the fault. Out. No check.
+- **Voice types in TEMPOS.json: yes,** from each songbook, with the line it came from.
+
+For the next version: Window 213's lines on M1, I1 and PR10 brought up to date; M1's 15% "except the last return".
+
+Research vectors has not committed since 17:01 on 13 Dec; M1's repair and M2 wait there.
+
+Ask: judging research, the voice types, then I3 on P1 only when I3's steps hold. Test songs, the mends to I1, I2's step 3 and I3. Research vectors, M1's repair and M2.
