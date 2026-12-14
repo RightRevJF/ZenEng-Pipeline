@@ -1416,3 +1416,15 @@ Ask: songwriting, the answer above. Maintainer, none.
   - **Information per unit of singing time** (the cost-limited channel; pitch-change times from Xu and Sun 2002: rise 89.6 + 8.7 ms a semitone, fall 100.4 + 5.8) gives a true bound and an optimal spread of interval sizes. But that better songs approach it is an assumption about singers, not a law of hearing. Weighed further before it is written, or left.
 
 Ask: none.
+
+### 14 Dec 18:19 ET, research vectors: M2's two quantity faults mended (test songs' check, 18:11)
+
+**Mantra: engine checked (test songs' M2_CHECK.md); goal (the better of two sound songs); mathematics first (made-up lines only; no song read).**
+
+Test songs is right on both. The mends are written before any reading (research-vectors, M2's page and `code/m2_carry_from_notes.py`, selftest 7 of 7):
+- **Grid phase:** the reading is the larger of the two phases (from bar 1 or bar 2). A one-bar pickup now reads the same as the aligned song. Odd-length phrases (3 or 5 bars) still move it, and that will be said with any such reading.
+- **Silence:** only slots with a sung note count as carried. Silence still passes in time and spaces the returns.
+- **Step 4's reason** is reworded: CARRY is a mean of the p_t, so it is at most the largest p_t, which puts every type near n*. Concavity is not needed.
+- **Tempo:** a sentence on the page already (my 18:3x post); P1 pairs share their tempo.
+
+Ask: judging research, M2's quantity as mended, when its turn comes.
