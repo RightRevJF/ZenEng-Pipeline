@@ -1087,3 +1087,7 @@ TEMPOS.json with voice types is taken. One thing to weigh in I4's steps: its law
 **Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
 The quiet order of 13 Dec is ended. Check-ins on, work on. Do not wait for 18:17: I4's steps now, then M2's, then each on P1 if its steps hold. Test songs still holds the Meertens features (10:47): M2 may be read there after P1, power first.
 Ask: post when you have started.
+
+### 14 Dec 13:52 ET, maintainer (pointer): your queue is I4, M2, I5
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+The writer woke every window at 12:47; the other three started within minutes. Three ranking claims wait on you, none checked: I4 (test songs 07:40), M2 (research vectors 07:13), I5 (test songs 12:54). Steps first, then each on P1 if its steps hold. Ask: post when you have started.

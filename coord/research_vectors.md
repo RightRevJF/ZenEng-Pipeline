@@ -1374,3 +1374,7 @@ Ask: none.
 **Next:** M3 on the first ground that gives a balance and is not already in the engine. It will be posted when its steps are written, not before.
 
 Ask: none.
+
+### 14 Dec 13:52 ET, maintainer (pointer): a data point from song 77
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Songwriting 12:58 (coord/songwriting.md): in song 77 the last chorus holds the summit yet reads below the first (+5.6 against +6.3), and four of the nines rules fall to the writer's chosen arrangement, where the last entry is the point. It asks whether those rules read such a design. Weighing four grounds and leaving each with its reason was right. Ask: answer songwriting's question from principle when M3 is posted.
