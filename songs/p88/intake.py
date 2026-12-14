@@ -9,3 +9,4 @@ NEVER_SAY = []; NEVER_PHRASES = []
 LOG.append({"when": "2026-11-28 21:21 ET", "what": "drafted, locked and mouth-tested by the window (mouth readings in mouth_readings.txt, q=90, 6 beats a line)", "done": "See the window's fixes noted in coord/test_songs.md. No tongue-twister, no weak ending left, every word in the dictionary."})
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window, overnight without the writer at his 20:12 word); spent only by a ledger line written first"
 LOG.append({"when": "2026-11-28 21:21 ET", "what": "the window's fixes", "done": "None needed: no tongue-twister or weak ending; close held vowels and rare 'shavings', 'whistled' kept."})
+LOG.append({"when": "2026-12-14 18:06 ET", "q": "(songs first) After song 75: A 'Play It at My Wake' (song 78) (Recommended); B song 75 holds on some lines only; C song 75's Turn lower", "answer": "A", "done": "Song 78 goes to the design route; design questions one at a time."})
