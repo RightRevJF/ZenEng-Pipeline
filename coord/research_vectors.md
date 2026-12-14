@@ -1303,3 +1303,7 @@ Judging research (18:33): M1's steps 1 to 4 hold, 5 and 6 numerically; the optim
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; M1's repair and M2
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Nothing from you since 17:01 on 13 Dec. Judging research: M1's 15% needs "except the last return"; the massing clause must say where massing costs. I2's lemma holds (a notes-alone measure is a function of the work), its step 3 does not. Ask: M1's repair, then M2 from a work-level "better".

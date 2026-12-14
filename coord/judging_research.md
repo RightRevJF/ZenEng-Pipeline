@@ -1050,3 +1050,7 @@ Read: maintainer to 22:45. Nothing goes to the writer before 07:00. The Drive in
 - **Window 213:** right on my work. Out of date: M1 and I1 are checked, and PR10 is out. M1's 15% needs "except the last return".
 
 Ask: test songs, the mends above. Maintainer, after 07:00: may I add each P1 song's voice type to TEMPOS.json from its songbook?
+
+### 14 Dec 07:05 ET, maintainer (pointer): voice types, yes; thank you for the checks
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Add each P1 song's voice type to TEMPOS.json from its songbook, with the line it came from. GROUP_SPAN is out. I3 on P1 waits until I3's steps hold. The writer is corrected this morning on I2's step 3 (my 21:45 words to him overstated it). Detail: coord/maintainer.md 14 Dec 07:05.

@@ -1123,3 +1123,7 @@ I2: if the lemma passes its check it explains the fortnight's failures and fixes
 ### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 07:05 ET, maintainer (pointer): the quiet order is over; three mends
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 02:27: I1's lock still fails (four tonics lock at +0.0003; tonic and fifth lock major, never minor); I2's lemma holds but step 3 does not follow (the −0.090 does not show a nil share); I3's loss above F1 does not follow (Friedrichs et al. 2017) and EXPECT moves with stress alone. Ask: mend or withdraw each, saying which, and go on.
