@@ -1,5 +1,5 @@
 {
- "_about": "P1's records' tempos from each song's songbook (judging research, 13 Dec 2026, at the maintainer's 18:35 post). The records are untouched. 'quarter' is quarter notes a minute, the unit the bench's seconds use; 'by_section' where the songbook changes tempo. Songbooks read at luthier-v8-stage1 f1dd10a6.",
+ "_about": "P1's records' tempos from each song's songbook (judging research, 13 Dec 2026, at the maintainer's 18:35 post). The records are untouched. 'quarter' is quarter notes a minute, the unit the bench's seconds use; 'by_section' where the songbook changes tempo. Songbooks read at luthier-v8-stage1 f1dd10a6. Voice types added 14 Dec 2026 at the maintainer's 07:05 post, from each songbook (read at luthier-v8-stage1 eed01f00; the seven songbooks are unchanged since f1dd10a6), with the lines they come from; 'record_sounds' is each record's lowest and highest melody note, read for the edition only. Where the songbook names no voice type, that is said, and none is supplied.",
  "records": {
   "lyric60.nochant.song.json": {
    "song": "60",
@@ -14,7 +14,26 @@
      "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
     }
    ],
-   "note": "the record itself states bpm 116, the same"
+   "note": "the record itself states bpm 116, the same",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to B3",
+    "record_sounds": "Bb2 to E4",
+    "source": [
+     {
+      "file": "songs/p70/songbook.md",
+      "line": 9,
+      "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
+     },
+     {
+      "file": "songs/p70/songbook.md",
+      "line": 134,
+      "text": "**Voice.** A baritone, A2 to B3. The verses are half-spoken, funk-style, mostly on E3 (70 notes in 100): ride the groove and let the words bounce, as if telling a good story across the bar. The choruses climb, to A3 on “groove”. Sing the title as written, “Ev-” on beat 4 of the bar before the chorus, the rest of “Everything” on its downbeat: E3 E3 E3 E3 E3. The song’s top note, B3, comes once: on “before” in the bridge (bar 76)."
+     }
+    ],
+    "note": "this record's tonic is B (midi 47), not the songbook's A, and it sounds B♭2 to E4, above the songbook's top B3; the voice type is the songbook's, the record's own range is beside it"
+   }
   },
   "lyric60.song.json": {
    "song": "60",
@@ -29,7 +48,25 @@
      "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
     }
    ],
-   "note": "the record itself states bpm 116, the same"
+   "note": "the record itself states bpm 116, the same",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to B3",
+    "record_sounds": "A2 to B3",
+    "source": [
+     {
+      "file": "songs/p70/songbook.md",
+      "line": 9,
+      "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
+     },
+     {
+      "file": "songs/p70/songbook.md",
+      "line": 134,
+      "text": "**Voice.** A baritone, A2 to B3. The verses are half-spoken, funk-style, mostly on E3 (70 notes in 100): ride the groove and let the words bounce, as if telling a good story across the bar. The choruses climb, to A3 on “groove”. Sing the title as written, “Ev-” on beat 4 of the bar before the chorus, the rest of “Everything” on its downbeat: E3 E3 E3 E3 E3. The song’s top note, B3, comes once: on “before” in the bridge (bar 76)."
+     }
+    ]
+   }
   },
   "song25_kept_255b01910113.song.json": {
    "song": "25",
@@ -49,7 +86,25 @@
      "text": "**Tempo and metre.** 88 bars, about 3:16. 6/8 at ♩. = 54. In a DAW set to 6/8, that's ♩ = 81 (♪ = 162). Use a dotted-quarter click; an eighth-note click will make the feel stiff."
     }
    ],
-   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81"
+   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81",
+   "voice": {
+    "type": "female voice (the songbook names no voice type)",
+    "named_in_songbook": false,
+    "songbook_range": "A3 to B4, C5 once",
+    "record_sounds": "A3 to C5",
+    "source": [
+     {
+      "file": "songs/p25/songbook.md",
+      "line": 20,
+      "text": "| Voice | Female: A3–B4, C5 once (the last \"through\") |"
+     },
+     {
+      "file": "songs/p25/songbook.md",
+      "line": 197,
+      "text": "**Female voice: A3–B4, C5 once.**"
+     }
+    ]
+   }
   },
   "song25_rejected_290f374a7d5d.song.json": {
    "song": "25",
@@ -69,7 +124,25 @@
      "text": "**Tempo and metre.** 88 bars, about 3:16. 6/8 at ♩. = 54. In a DAW set to 6/8, that's ♩ = 81 (♪ = 162). Use a dotted-quarter click; an eighth-note click will make the feel stiff."
     }
    ],
-   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81"
+   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81",
+   "voice": {
+    "type": "female voice (the songbook names no voice type)",
+    "named_in_songbook": false,
+    "songbook_range": "A3 to B4, C5 once",
+    "record_sounds": "A3 to C5",
+    "source": [
+     {
+      "file": "songs/p25/songbook.md",
+      "line": 20,
+      "text": "| Voice | Female: A3–B4, C5 once (the last \"through\") |"
+     },
+     {
+      "file": "songs/p25/songbook.md",
+      "line": 197,
+      "text": "**Female voice: A3–B4, C5 once.**"
+     }
+    ]
+   }
   },
   "song29_kept_f10477ea1784.song.json": {
    "song": "29",
@@ -86,7 +159,25 @@
      "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
     }
    ],
-   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66",
+   "voice": {
+    "type": "soprano (the records sound in the soprano edition; the songbook gives a co-equal tenor edition an octave lower)",
+    "named_in_songbook": true,
+    "songbook_range": "D♭4 to A♭5, one B♭5",
+    "record_sounds": "C#4 to Bb5",
+    "source": [
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 16,
+      "text": "| Voice | Two co-equal editions. Soprano: D♭4–A♭5, with one B♭5 (\"world,\" the last refrain; A♭5 ossia). Tenor: the same an octave lower, B♭4 on \"world\" (A♭4 ossia) |"
+     },
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 167,
+      "text": "**Two co-equal editions: soprano (D♭4–A♭5, one B♭5) and tenor (an octave lower, one B♭4). Each has an A♭ ossia on \"world.\"**"
+     }
+    ]
+   }
   },
   "song29_rejected_d0468c4ead05.song.json": {
    "song": "29",
@@ -103,7 +194,25 @@
      "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
     }
    ],
-   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66",
+   "voice": {
+    "type": "soprano (the records sound in the soprano edition; the songbook gives a co-equal tenor edition an octave lower)",
+    "named_in_songbook": true,
+    "songbook_range": "D♭4 to A♭5, one B♭5",
+    "record_sounds": "C4 to Bb5",
+    "source": [
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 16,
+      "text": "| Voice | Two co-equal editions. Soprano: D♭4–A♭5, with one B♭5 (\"world,\" the last refrain; A♭5 ossia). Tenor: the same an octave lower, B♭4 on \"world\" (A♭4 ossia) |"
+     },
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 167,
+      "text": "**Two co-equal editions: soprano (D♭4–A♭5, one B♭5) and tenor (an octave lower, one B♭4). Each has an A♭ ossia on \"world.\"**"
+     }
+    ]
+   }
   },
   "song29_rejected_f9f381fbf3e0.song.json": {
    "song": "29",
@@ -120,7 +229,25 @@
      "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
     }
    ],
-   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66",
+   "voice": {
+    "type": "soprano (the records sound in the soprano edition; the songbook gives a co-equal tenor edition an octave lower)",
+    "named_in_songbook": true,
+    "songbook_range": "D♭4 to A♭5, one B♭5",
+    "record_sounds": "C#4 to Bb5",
+    "source": [
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 16,
+      "text": "| Voice | Two co-equal editions. Soprano: D♭4–A♭5, with one B♭5 (\"world,\" the last refrain; A♭5 ossia). Tenor: the same an octave lower, B♭4 on \"world\" (A♭4 ossia) |"
+     },
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 167,
+      "text": "**Two co-equal editions: soprano (D♭4–A♭5, one B♭5) and tenor (an octave lower, one B♭4). Each has an A♭ ossia on \"world.\"**"
+     }
+    ]
+   }
   },
   "song29seed_kept_revision1.song.json": {
    "song": "29",
@@ -137,7 +264,25 @@
      "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
     }
    ],
-   "note": "as song 29"
+   "note": "as song 29",
+   "voice": {
+    "type": "soprano (the records sound in the soprano edition; the songbook gives a co-equal tenor edition an octave lower)",
+    "named_in_songbook": true,
+    "songbook_range": "D♭4 to A♭5, one B♭5",
+    "record_sounds": "C#4 to Bb5",
+    "source": [
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 16,
+      "text": "| Voice | Two co-equal editions. Soprano: D♭4–A♭5, with one B♭5 (\"world,\" the last refrain; A♭5 ossia). Tenor: the same an octave lower, B♭4 on \"world\" (A♭4 ossia) |"
+     },
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 167,
+      "text": "**Two co-equal editions: soprano (D♭4–A♭5, one B♭5) and tenor (an octave lower, one B♭4). Each has an A♭ ossia on \"world.\"**"
+     }
+    ]
+   }
   },
   "song29seed_rejected_f10477ea1784.song.json": {
    "song": "29",
@@ -154,7 +299,25 @@
      "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
     }
    ],
-   "note": "as song 29"
+   "note": "as song 29",
+   "voice": {
+    "type": "soprano (the records sound in the soprano edition; the songbook gives a co-equal tenor edition an octave lower)",
+    "named_in_songbook": true,
+    "songbook_range": "D♭4 to A♭5, one B♭5",
+    "record_sounds": "C#4 to Bb5",
+    "source": [
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 16,
+      "text": "| Voice | Two co-equal editions. Soprano: D♭4–A♭5, with one B♭5 (\"world,\" the last refrain; A♭5 ossia). Tenor: the same an octave lower, B♭4 on \"world\" (A♭4 ossia) |"
+     },
+     {
+      "file": "songs/p29/songbook.md",
+      "line": 167,
+      "text": "**Two co-equal editions: soprano (D♭4–A♭5, one B♭5) and tenor (an octave lower, one B♭4). Each has an A♭ ossia on \"world.\"**"
+     }
+    ]
+   }
   },
   "song43_kept_dc24946f27cb.song.json": {
    "song": "43",
@@ -169,7 +332,25 @@
      "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
     }
    ],
-   "note": "one tempo"
+   "note": "one tempo",
+   "voice": {
+    "type": "light tenor",
+    "named_in_songbook": true,
+    "songbook_range": "D3 to G4",
+    "record_sounds": "D3 to G4",
+    "source": [
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 31,
+      "text": "**The singer.** A light tenor, D3 to G4. The verses sit low and talk; the chorus climbs to G4 for the hook and for \"starring nobody but you.\""
+     },
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 142,
+      "text": "**Voice.** Light tenor, D3 to G4. Sing the verses close and rhythmic, nearly spoken. Lean into the chorus: the hook \"blue movie\" wants a clean, bright G4 and an even fall. The post-chorus is a chant, so think group vocal. The last post-chorus is quiet: the night is over and it is still playing."
+     }
+    ]
+   }
   },
   "song43_rejected_840d7b4af214.song.json": {
    "song": "43",
@@ -184,7 +365,25 @@
      "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
     }
    ],
-   "note": "one tempo"
+   "note": "one tempo",
+   "voice": {
+    "type": "light tenor",
+    "named_in_songbook": true,
+    "songbook_range": "D3 to G4",
+    "record_sounds": "D3 to F4",
+    "source": [
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 31,
+      "text": "**The singer.** A light tenor, D3 to G4. The verses sit low and talk; the chorus climbs to G4 for the hook and for \"starring nobody but you.\""
+     },
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 142,
+      "text": "**Voice.** Light tenor, D3 to G4. Sing the verses close and rhythmic, nearly spoken. Lean into the chorus: the hook \"blue movie\" wants a clean, bright G4 and an even fall. The post-chorus is a chant, so think group vocal. The last post-chorus is quiet: the night is over and it is still playing."
+     }
+    ]
+   }
   },
   "song43_rejected_8c54529c4c9d.song.json": {
    "song": "43",
@@ -199,7 +398,25 @@
      "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
     }
    ],
-   "note": "one tempo"
+   "note": "one tempo",
+   "voice": {
+    "type": "light tenor",
+    "named_in_songbook": true,
+    "songbook_range": "D3 to G4",
+    "record_sounds": "D3 to G4",
+    "source": [
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 31,
+      "text": "**The singer.** A light tenor, D3 to G4. The verses sit low and talk; the chorus climbs to G4 for the hook and for \"starring nobody but you.\""
+     },
+     {
+      "file": "songs/p45/songbook.md",
+      "line": 142,
+      "text": "**Voice.** Light tenor, D3 to G4. Sing the verses close and rhythmic, nearly spoken. Lean into the chorus: the hook \"blue movie\" wants a clean, bright G4 and an even fall. The post-chorus is a chant, so think group vocal. The last post-chorus is quiet: the night is over and it is still playing."
+     }
+    ]
+   }
   },
   "song45_kept_10c3fce99da2_edited.song.json": {
    "song": "45",
@@ -219,7 +436,26 @@
      "text": "- **Tempo and click.** ♩ = 72, 4/4. A click is fine for tracking, but the guitar should breathe; a slight push into each chorus is welcome."
     }
    ],
-   "note": "one tempo"
+   "note": "one tempo",
+   "voice": {
+    "type": "a man's middle voice (the songbook names no voice type)",
+    "named_in_songbook": false,
+    "songbook_range": "D3 to E4",
+    "record_sounds": "D3 to D4",
+    "source": [
+     {
+      "file": "songs/p49/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A man's middle voice, D3 to E4. The verses sit low, D3 to A3. The chorus climbs over them to D4, and the last chorus, a step up, reaches E4 on \"You\" in bar 47 and again on \"no one\" in bar 51."
+     },
+     {
+      "file": "songs/p49/songbook.md",
+      "line": 106,
+      "text": "**Voice.** D3 to E4. Sing the verses as if the room is quiet and someone is asleep nearby. Let the chorus open, but keep it tender rather than loud. Hold \"thought\" its full length and let the guitar move under it; hold \"morning\" the same way in the last chorus. Don't resolve the end of the chorus with your voice: A3 on \"done\" is meant to hang. Only the last chorus comes home. The tag is almost spoken; the last B3 can fade."
+     }
+    ],
+    "note": "the records top out at D4; the songbook's E4 is in the last chorus a step up, which these records do not carry"
+   }
   },
   "song45_rejected_10c3fce99da2.song.json": {
    "song": "45",
@@ -239,7 +475,26 @@
      "text": "- **Tempo and click.** ♩ = 72, 4/4. A click is fine for tracking, but the guitar should breathe; a slight push into each chorus is welcome."
     }
    ],
-   "note": "one tempo"
+   "note": "one tempo",
+   "voice": {
+    "type": "a man's middle voice (the songbook names no voice type)",
+    "named_in_songbook": false,
+    "songbook_range": "D3 to E4",
+    "record_sounds": "D3 to D4",
+    "source": [
+     {
+      "file": "songs/p49/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A man's middle voice, D3 to E4. The verses sit low, D3 to A3. The chorus climbs over them to D4, and the last chorus, a step up, reaches E4 on \"You\" in bar 47 and again on \"no one\" in bar 51."
+     },
+     {
+      "file": "songs/p49/songbook.md",
+      "line": 106,
+      "text": "**Voice.** D3 to E4. Sing the verses as if the room is quiet and someone is asleep nearby. Let the chorus open, but keep it tender rather than loud. Hold \"thought\" its full length and let the guitar move under it; hold \"morning\" the same way in the last chorus. Don't resolve the end of the chorus with your voice: A3 on \"done\" is meant to hang. Only the last chorus comes home. The tag is almost spoken; the last B3 can fade."
+     }
+    ],
+    "note": "the records top out at D4; the songbook's E4 is in the last chorus a step up, which these records do not carry"
+   }
   },
   "song49_kept_e2b80cdc3a1c.song.json": {
    "song": "49",
@@ -259,7 +514,25 @@
      "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
     }
    ],
-   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form"
+   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to D4",
+    "record_sounds": "A2 to D4",
+    "source": [
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A baritone, A2 to D4. The verses sit low (around D3); the choruses lift about 9 semitones (around B3); the top, D4, is the hook's held \"asking.\""
+     },
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 119,
+      "text": "**Voice.** A baritone, A2 to D4. Sing the verses as if telling one person a family story: no push. Open up at the chorus, and lean on the held \"asking\"; it should feel unfinished. In the bridge come right down to almost speaking. \"Speak, I'm listening\" twice: the first held open on D, the second, the song's last, landing on G."
+     }
+    ]
+   }
   },
   "song49_rejected_625a95a05b1f.song.json": {
    "song": "49",
@@ -279,7 +552,25 @@
      "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
     }
    ],
-   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form"
+   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to D4",
+    "record_sounds": "B2 to D4",
+    "source": [
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A baritone, A2 to D4. The verses sit low (around D3); the choruses lift about 9 semitones (around B3); the top, D4, is the hook's held \"asking.\""
+     },
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 119,
+      "text": "**Voice.** A baritone, A2 to D4. Sing the verses as if telling one person a family story: no push. Open up at the chorus, and lean on the held \"asking\"; it should feel unfinished. In the bridge come right down to almost speaking. \"Speak, I'm listening\" twice: the first held open on D, the second, the song's last, landing on G."
+     }
+    ]
+   }
   },
   "song49v4_kept_e2b80cdc3a1c.song.json": {
    "song": "49",
@@ -299,7 +590,25 @@
      "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
     }
    ],
-   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's"
+   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to D4",
+    "record_sounds": "A2 to D4",
+    "source": [
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A baritone, A2 to D4. The verses sit low (around D3); the choruses lift about 9 semitones (around B3); the top, D4, is the hook's held \"asking.\""
+     },
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 119,
+      "text": "**Voice.** A baritone, A2 to D4. Sing the verses as if telling one person a family story: no push. Open up at the chorus, and lean on the held \"asking\"; it should feel unfinished. In the bridge come right down to almost speaking. \"Speak, I'm listening\" twice: the first held open on D, the second, the song's last, landing on G."
+     }
+    ]
+   }
   },
   "song49v4_rejected_eaf2dcc068b6.song.json": {
    "song": "49",
@@ -319,7 +628,25 @@
      "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
     }
    ],
-   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's"
+   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to D4",
+    "record_sounds": "A2 to D4",
+    "source": [
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 26,
+      "text": "**The singer.** A baritone, A2 to D4. The verses sit low (around D3); the choruses lift about 9 semitones (around B3); the top, D4, is the hook's held \"asking.\""
+     },
+     {
+      "file": "songs/p59/songbook.md",
+      "line": 119,
+      "text": "**Voice.** A baritone, A2 to D4. Sing the verses as if telling one person a family story: no push. Open up at the chorus, and lean on the held \"asking\"; it should feel unfinished. In the bridge come right down to almost speaking. \"Speak, I'm listening\" twice: the first held open on D, the second, the song's last, landing on G."
+     }
+    ]
+   }
   },
   "song51_kept_89e71513033a.song.json": {
    "song": "51",
@@ -354,7 +681,25 @@
      "text": "| Intro | 1–4 | ♩ = 116 (felt 58) | F♯m7 ×2, Dadd9 ×2 |"
     }
    ],
-   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it"
+   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to E4",
+    "record_sounds": "A2 to E4",
+    "source": [
+     {
+      "file": "songs/p61/songbook.md",
+      "line": 35,
+      "text": "**The singer.** A baritone, A2 to E4. The verses sit low (around E3 to F♯3 on average); the choruses sit about 3.5 semitones higher (around G♯3). The top before the final chorus is C♯4; the bridge reaches D4 once; E4 comes only at the very end."
+     },
+     {
+      "file": "songs/p61/songbook.md",
+      "line": 199,
+      "text": "**Voice.** A baritone, A2 to E4. The verses are testimony: plain, close, unhurried, telling it, not selling it. Lean into the choruses but keep the held C♯4 on \"through\" open and unresolved; it is supposed to feel like waiting. In the bridge come right down, then let the second pass rise to D4. Save everything for the final chorus's E4; it is the one time the song reaches it."
+     }
+    ]
+   }
   },
   "song51_rejected_b121d283f86f.song.json": {
    "song": "51",
@@ -389,7 +734,25 @@
      "text": "| Intro | 1–4 | ♩ = 116 (felt 58) | F♯m7 ×2, Dadd9 ×2 |"
     }
    ],
-   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it"
+   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it",
+   "voice": {
+    "type": "baritone",
+    "named_in_songbook": true,
+    "songbook_range": "A2 to E4",
+    "record_sounds": "A2 to E4",
+    "source": [
+     {
+      "file": "songs/p61/songbook.md",
+      "line": 35,
+      "text": "**The singer.** A baritone, A2 to E4. The verses sit low (around E3 to F♯3 on average); the choruses sit about 3.5 semitones higher (around G♯3). The top before the final chorus is C♯4; the bridge reaches D4 once; E4 comes only at the very end."
+     },
+     {
+      "file": "songs/p61/songbook.md",
+      "line": 199,
+      "text": "**Voice.** A baritone, A2 to E4. The verses are testimony: plain, close, unhurried, telling it, not selling it. Lean into the choruses but keep the held C♯4 on \"through\" open and unresolved; it is supposed to feel like waiting. In the bridge come right down, then let the second pass rise to D4. Save everything for the final chorus's E4; it is the one time the song reaches it."
+     }
+    ]
+   }
   }
  }
 }
