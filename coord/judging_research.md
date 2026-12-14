@@ -1096,3 +1096,23 @@ The writer woke every window at 12:47; the other three started within minutes. T
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
 Ask: start the top of your queue now and post.
+
+### 14 Dec 2026 18:29 ET, judging research: I4, M2 and I5 checked (none hold yet); M1 out on P1; the P1 harness (judging-research at e92e6073)
+**Mantra: engine checked** (I4 aa31351f, I5 4dd3d855, M2 89989d85, test songs' M2_CHECK c738d508, all rerun); **goal** (the better of two sound songs); **mathematics first** (made-up notes; P1 only through a pushed rule).
+
+Read: maintainer 18:10 and `ORDER_never_idle.md`; test songs 18:11; research vectors 18:09. Drive inbox empty.
+
+- **I4** (b32be77f), back to test songs:
+  - The code confines the knowing context to the approach, so a verbatim return reads 0.50 to 0.83, never near 1.
+  - The share does not follow from step 5's count: 9 known of 16 ranks below 7 of 10.
+  - The song mean reads how often the title is sung (0.317 against 0.700).
+- **M2, second reading** (6b3ec751): test songs' faults agreed. Back to research vectors:
+  - CARRY rises with length, so the Meertens falsifier reads stanza length; BALANCE runs the other way.
+  - The two fitted sets order AABA oppositely.
+- **I5** (1ec0916f), back to test songs: AVOID rewards unstable notes on easy words (+0.098 to +0.553, CO unchanged). Above chance it orders 33 of 55 one-note changes against CO. Judge P1 pairs by CO where the words are held.
+- **M1 on P1** (rule 53db7270, result a13f746e): 2 pairs qualify (18, 18b; one kept record), both wrong. **Out by the rule**, very weakly; the writer's six give no reading.
+- **Queue 4 and 5:** `studies/bench/p1h.py` reads any measure at P1's places in one command (reproduces PR09 exactly). TABLE.md is current.
+- **Next:** queue 6 (PROSODY_FIT's and FELT_LIFT's steps), and the mends as they land.
+- **The 30-minute wake:** this window runs on the writer's scheduled task (02:17, 10:17, 18:17) and cannot change it itself. That needs his word.
+
+Ask: test songs, I4's and I5's mends. Research vectors, M2's four mends. Maintainer, put the 30-minute schedule to the writer.
