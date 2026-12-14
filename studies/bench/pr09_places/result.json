@@ -1,0 +1,3478 @@
+{
+ "rule": "PREDICTION.md",
+ "pin": "803a4bb6",
+ "dry": false,
+ "pairs": {
+  "1": {
+   "set_aside": {
+    "file": "song29_rejected_d0468c4ead05.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.23684210526315788,
+     "GROUP_SPAN_P2": 0.5789473684210527
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "at all"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "the word without without"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "a word"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "the breath that made"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "and rests"
+     },
+     {
+      "n": 7,
+      "span": 3.64,
+      "words": "she'll soften soften bread and say it"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "are hung"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "the word without without"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "a word"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "the breath that made"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "and rests"
+     },
+     {
+      "n": 7,
+      "span": 4.09,
+      "words": "now abba abba and joseph joseph turns"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "he"
+     },
+     {
+      "n": 1,
+      "span": 0.45,
+      "words": "cries"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "red faced"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "and shakes with it"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "a thin cry"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "hoarse against against her ear"
+     },
+     {
+      "n": 8,
+      "span": 5.45,
+      "words": "now all that god has left to say"
+     },
+     {
+      "n": 3,
+      "span": 1.82,
+      "words": "is crying crying"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and his"
+     },
+     {
+      "n": 3,
+      "span": 1.82,
+      "words": "mother mother hears"
+     },
+     {
+      "n": 4,
+      "span": 3.13,
+      "words": "the word without without"
+     },
+     {
+      "n": 2,
+      "span": 2.68,
+      "words": "a word"
+     },
+     {
+      "n": 6,
+      "span": 5.36,
+      "words": "is what god meant to say"
+     },
+     {
+      "n": 4,
+      "span": 3.21,
+      "words": "the breath that made"
+     },
+     {
+      "n": 2,
+      "span": 2.68,
+      "words": "the world"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "goes in"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "and out"
+     },
+     {
+      "n": 2,
+      "span": 3.21,
+      "words": "and in"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song29_kept_f10477ea1784.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.358974358974359,
+     "GROUP_SPAN_P2": 0.5641025641025641
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "single word at all"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and rests"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "she'll soften soften bread and say"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "him up where stars are hung"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "and rests"
+     },
+     {
+      "n": 7,
+      "span": 4.09,
+      "words": "now abba abba and joseph joseph turns"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "he"
+     },
+     {
+      "n": 1,
+      "span": 0.45,
+      "words": "cries"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "red faced"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "and shakes with it"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "a thin cry"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "hoarse against against her ear"
+     },
+     {
+      "n": 6,
+      "span": 4.55,
+      "words": "now all that god has left"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "to say"
+     },
+     {
+      "n": 3,
+      "span": 2.27,
+      "words": "is crying crying"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "and his mother mother hears"
+     },
+     {
+      "n": 2,
+      "span": 2.06,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "without without a word"
+     },
+     {
+      "n": 4,
+      "span": 3.21,
+      "words": "is what god meant"
+     },
+     {
+      "n": 2,
+      "span": 2.68,
+      "words": "to say"
+     },
+     {
+      "n": 2,
+      "span": 2.14,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "that made the world"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "goes in"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "and out"
+     },
+     {
+      "n": 2,
+      "span": 3.21,
+      "words": "and in"
+     }
+    ]
+   }
+  },
+  "2": {
+   "set_aside": {
+    "file": "song29_rejected_f9f381fbf3e0.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.3611111111111111,
+     "GROUP_SPAN_P2": 0.5833333333333334
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 6,
+      "span": 4.55,
+      "words": "is sleeping sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and rests"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "she'll soften soften bread and say"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "where stars are hung"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 6,
+      "span": 4.55,
+      "words": "is sleeping sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 2.27,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "and rests"
+     },
+     {
+      "n": 7,
+      "span": 4.09,
+      "words": "now abba abba and joseph joseph turns"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "he"
+     },
+     {
+      "n": 1,
+      "span": 0.45,
+      "words": "cries"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "red faced"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "and shakes with it"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "a thin cry"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "hoarse against against her ear"
+     },
+     {
+      "n": 8,
+      "span": 5.91,
+      "words": "now all that god has left to say"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "is crying crying"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and his"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "mother mother hears"
+     },
+     {
+      "n": 2,
+      "span": 2.52,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "without without a word"
+     },
+     {
+      "n": 2,
+      "span": 1.61,
+      "words": "is what"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "god meant to say"
+     },
+     {
+      "n": 2,
+      "span": 2.68,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "that made the world"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "goes in"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "and out"
+     },
+     {
+      "n": 2,
+      "span": 3.21,
+      "words": "and in"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song29_kept_f10477ea1784.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.358974358974359,
+     "GROUP_SPAN_P2": 0.5641025641025641
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "single word at all"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and rests"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "she'll soften soften bread and say"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "him up where stars are hung"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.18,
+      "words": "without without a word"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "is sleeping"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "sleeping on her chest"
+     },
+     {
+      "n": 2,
+      "span": 1.82,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.64,
+      "words": "that made the world"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "goes in and out"
+     },
+     {
+      "n": 2,
+      "span": 2.73,
+      "words": "and rests"
+     },
+     {
+      "n": 7,
+      "span": 4.09,
+      "words": "now abba abba and joseph joseph turns"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "he"
+     },
+     {
+      "n": 1,
+      "span": 0.45,
+      "words": "cries"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "red faced"
+     },
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "and shakes with it"
+     },
+     {
+      "n": 3,
+      "span": 1.36,
+      "words": "a thin cry"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "hoarse against against her ear"
+     },
+     {
+      "n": 6,
+      "span": 4.55,
+      "words": "now all that god has left"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "to say"
+     },
+     {
+      "n": 3,
+      "span": 2.27,
+      "words": "is crying crying"
+     },
+     {
+      "n": 5,
+      "span": 2.73,
+      "words": "and his mother mother hears"
+     },
+     {
+      "n": 2,
+      "span": 2.06,
+      "words": "the word"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "without without a word"
+     },
+     {
+      "n": 4,
+      "span": 3.21,
+      "words": "is what god meant"
+     },
+     {
+      "n": 2,
+      "span": 2.68,
+      "words": "to say"
+     },
+     {
+      "n": 2,
+      "span": 2.14,
+      "words": "the breath"
+     },
+     {
+      "n": 4,
+      "span": 3.75,
+      "words": "that made the world"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "goes in"
+     },
+     {
+      "n": 2,
+      "span": 1.07,
+      "words": "and out"
+     },
+     {
+      "n": 2,
+      "span": 3.21,
+      "words": "and in"
+     }
+    ]
+   }
+  },
+  "3": {
+   "set_aside": {
+    "file": "song25_rejected_290f374a7d5d.song.json",
+    "tempo": 81,
+    "cost": {
+     "GROUP_SPAN": 0.21739130434782608,
+     "GROUP_SPAN_P2": 0.391304347826087
+    },
+    "groups_at_place": [
+     {
+      "n": 6,
+      "span": 3.33,
+      "words": "she was made for oil and"
+     },
+     {
+      "n": 1,
+      "span": 0.37,
+      "words": "rope"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "she never"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "never meant"
+     },
+     {
+      "n": 4,
+      "span": 1.85,
+      "words": "to love the thing"
+     },
+     {
+      "n": 3,
+      "span": 1.11,
+      "words": "it found her"
+     },
+     {
+      "n": 8,
+      "span": 3.7,
+      "words": "she'd climb up in the dark and sit"
+     },
+     {
+      "n": 2,
+      "span": 1.48,
+      "words": "her palm"
+     },
+     {
+      "n": 6,
+      "span": 2.59,
+      "words": "flat on the cold green bronze"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "she thought"
+     },
+     {
+      "n": 7,
+      "span": 3.7,
+      "words": "one winter winter night the valley valley"
+     },
+     {
+      "n": 3,
+      "span": 1.11,
+      "words": "bell fell still"
+     },
+     {
+      "n": 7,
+      "span": 4.07,
+      "words": "and the need came down like snow"
+     },
+     {
+      "n": 8,
+      "span": 4.07,
+      "words": "the wrong bell was the only only bell"
+     },
+     {
+      "n": 4,
+      "span": 1.48,
+      "words": "in both her hands"
+     },
+     {
+      "n": 2,
+      "span": 0.74,
+      "words": "again again"
+     },
+     {
+      "n": 2,
+      "span": 0.74,
+      "words": "again again"
+     },
+     {
+      "n": 4,
+      "span": 2.22,
+      "words": "the split note went"
+     },
+     {
+      "n": 5,
+      "span": 2.22,
+      "words": "out over over roofs and"
+     },
+     {
+      "n": 3,
+      "span": 1.11,
+      "words": "frozen frozen fields"
+     },
+     {
+      "n": 5,
+      "span": 1.85,
+      "words": "and doors came open open"
+     },
+     {
+      "n": 1,
+      "span": 0.74,
+      "words": "the"
+     },
+     {
+      "n": 2,
+      "span": 2.96,
+      "words": "bell rings"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song25_kept_255b01910113.song.json",
+    "tempo": 81,
+    "cost": {
+     "GROUP_SPAN": 0.13793103448275862,
+     "GROUP_SPAN_P2": 0.20689655172413793
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "oil and"
+     },
+     {
+      "n": 1,
+      "span": 0.37,
+      "words": "rope"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "she never"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "never meant"
+     },
+     {
+      "n": 3,
+      "span": 1.48,
+      "words": "to love the"
+     },
+     {
+      "n": 1,
+      "span": 0.37,
+      "words": "thing"
+     },
+     {
+      "n": 3,
+      "span": 1.11,
+      "words": "it found her"
+     },
+     {
+      "n": 7,
+      "span": 3.33,
+      "words": "she'd climb up in the dark and"
+     },
+     {
+      "n": 1,
+      "span": 0.37,
+      "words": "sit"
+     },
+     {
+      "n": 2,
+      "span": 1.48,
+      "words": "her palm"
+     },
+     {
+      "n": 4,
+      "span": 1.85,
+      "words": "flat on the cold"
+     },
+     {
+      "n": 2,
+      "span": 0.74,
+      "words": "green bronze"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "she thought"
+     },
+     {
+      "n": 6,
+      "span": 3.33,
+      "words": "one winter winter night the valley"
+     },
+     {
+      "n": 4,
+      "span": 1.48,
+      "words": "valley bell fell still"
+     },
+     {
+      "n": 3,
+      "span": 1.48,
+      "words": "and the need"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "came down"
+     },
+     {
+      "n": 2,
+      "span": 1.48,
+      "words": "like snow"
+     },
+     {
+      "n": 8,
+      "span": 4.07,
+      "words": "the wrong bell was the only only bell"
+     },
+     {
+      "n": 8,
+      "span": 4.07,
+      "words": "she took the rope in both her hands"
+     },
+     {
+      "n": 2,
+      "span": 0.74,
+      "words": "again again"
+     },
+     {
+      "n": 2,
+      "span": 0.74,
+      "words": "again again"
+     },
+     {
+      "n": 4,
+      "span": 1.48,
+      "words": "the split note went"
+     },
+     {
+      "n": 4,
+      "span": 1.85,
+      "words": "out over over roofs"
+     },
+     {
+      "n": 2,
+      "span": 1.11,
+      "words": "and frozen"
+     },
+     {
+      "n": 2,
+      "span": 1.48,
+      "words": "frozen fields"
+     },
+     {
+      "n": 6,
+      "span": 2.59,
+      "words": "and doors came open open down"
+     },
+     {
+      "n": 1,
+      "span": 0.74,
+      "words": "the"
+     },
+     {
+      "n": 2,
+      "span": 2.96,
+      "words": "bell rings"
+     }
+    ]
+   }
+  },
+  "8": {
+   "set_aside": {
+    "file": "song29seed_rejected_f10477ea1784.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.2727272727272727,
+     "GROUP_SPAN_P2": 0.5454545454545454
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 1.82,
+      "words": "the voice that said"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "let there be light"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and light"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and rests"
+     },
+     {
+      "n": 6,
+      "span": 3.18,
+      "words": "she'll soften soften bread and say"
+     },
+     {
+      "n": 1,
+      "span": 0.45,
+      "words": "it"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "bread"
+     },
+     {
+      "n": 8,
+      "span": 5.0,
+      "words": "and set a crumb against against his tongue"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "the tongue that thundered"
+     },
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "thundered on the mount"
+     },
+     {
+      "n": 8,
+      "span": 5.91,
+      "words": "is milk and spit and half a sound"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song29seed_kept_revision1.song.json",
+    "tempo": 66,
+    "cost": {
+     "GROUP_SPAN": 0.2,
+     "GROUP_SPAN_P2": 0.8
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "the voice that said"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "let there be light"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and light"
+     },
+     {
+      "n": 2,
+      "span": 1.36,
+      "words": "and rests"
+     },
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "she'll soften soften bread"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "and say it bread"
+     },
+     {
+      "n": 8,
+      "span": 5.0,
+      "words": "and set a crumb against against his tongue"
+     },
+     {
+      "n": 4,
+      "span": 2.27,
+      "words": "the tongue that thundered"
+     },
+     {
+      "n": 4,
+      "span": 2.73,
+      "words": "thundered on the mount"
+     },
+     {
+      "n": 8,
+      "span": 5.91,
+      "words": "is milk and spit and half a sound"
+     }
+    ]
+   }
+  },
+  "16": {
+   "set_aside": {
+    "file": "lyric60.nochant.song.json",
+    "tempo": 116,
+    "cost": {
+     "GROUP_SPAN": 0.06944444444444445,
+     "GROUP_SPAN_P2": 0.2638888888888889
+    },
+    "groups_at_place": [
+     {
+      "n": 1,
+      "span": 0.52,
+      "words": "nightingale"
+     },
+     {
+      "n": 8,
+      "span": 2.07,
+      "words": "nightingale nightingale at midnight midnight she don't need"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "a band"
+     },
+     {
+      "n": 9,
+      "span": 2.59,
+      "words": "whale down in the deep end got the low"
+     },
+     {
+      "n": 2,
+      "span": 0.78,
+      "words": "end in"
+     },
+     {
+      "n": 2,
+      "span": 0.26,
+      "words": "hand "
+     },
+     {
+      "n": 1,
+      "span": 0.52,
+      "words": "spring"
+     },
+     {
+      "n": 11,
+      "span": 3.1,
+      "words": "peeper peeper in the ditch with his throat  blown wide"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "cricket"
+     },
+     {
+      "n": 6,
+      "span": 1.68,
+      "words": "cricket working working his wings by"
+     },
+     {
+      "n": 4,
+      "span": 1.03,
+      "words": "the porch  light"
+     },
+     {
+      "n": 1,
+      "span": 0.52,
+      "words": "never"
+     },
+     {
+      "n": 8,
+      "span": 2.07,
+      "words": "never met each other other never never learned"
+     },
+     {
+      "n": 2,
+      "span": 0.65,
+      "words": "a part"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "half "
+     },
+     {
+      "n": 6,
+      "span": 1.68,
+      "words": "a billion billion years and a"
+     },
+     {
+      "n": 3,
+      "span": 1.29,
+      "words": "world apart apart"
+     },
+     {
+      "n": 8,
+      "span": 2.59,
+      "words": "but lean in close and listen listen through"
+     },
+     {
+      "n": 2,
+      "span": 0.52,
+      "words": "the night"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "they're "
+     },
+     {
+      "n": 6,
+      "span": 1.68,
+      "words": "all keeping keeping time and they're"
+     },
+     {
+      "n": 4,
+      "span": 1.16,
+      "words": "keeping keeping it right"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 1.03,
+      "words": "everything that moves"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 1.68,
+      "words": "everything that moves"
+     },
+     {
+      "n": 3,
+      "span": 1.03,
+      "words": "got the groove"
+     },
+     {
+      "n": 13,
+      "span": 3.75,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 8,
+      "span": 1.81,
+      "words": "even even the worms in the dirt "
+     },
+     {
+      "n": 8,
+      "span": 2.72,
+      "words": "even even the worms  in the dirt"
+     },
+     {
+      "n": 5,
+      "span": 2.33,
+      "words": "got  the groove "
+     },
+     {
+      "n": 5,
+      "span": 1.29,
+      "words": "mole cricket cricket digs himself"
+     },
+     {
+      "n": 5,
+      "span": 1.29,
+      "words": "himself  a horn in"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "the ground"
+     },
+     {
+      "n": 10,
+      "span": 2.84,
+      "words": "sits  down in the doorway doorway and he throws"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "that sound"
+     },
+     {
+      "n": 9,
+      "span": 2.59,
+      "words": "earthworm earthworm in the garden garden he don't hear"
+     },
+     {
+      "n": 2,
+      "span": 1.29,
+      "words": "a thing"
+     },
+     {
+      "n": 3,
+      "span": 1.29,
+      "words": "every every bend"
+     },
+     {
+      "n": 5,
+      "span": 1.29,
+      "words": "of his body's body's got"
+     },
+     {
+      "n": 2,
+      "span": 0.78,
+      "words": "a little"
+     },
+     {
+      "n": 2,
+      "span": 0.52,
+      "words": "little swing"
+     },
+     {
+      "n": 10,
+      "span": 2.59,
+      "words": "hundred hundred frogs in the marsh and not a one"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "in line"
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "come"
+     },
+     {
+      "n": 2,
+      "span": 0.39,
+      "words": "the middle"
+     },
+     {
+      "n": 5,
+      "span": 1.29,
+      "words": "middle of the night they're"
+     },
+     {
+      "n": 3,
+      "span": 1.29,
+      "words": "all in time"
+     },
+     {
+      "n": 8,
+      "span": 2.59,
+      "words": "down where the roots go and the light"
+     },
+     {
+      "n": 3,
+      "span": 1.29,
+      "words": "don't reach "
+     },
+     {
+      "n": 1,
+      "span": 0.91,
+      "words": "something's"
+     },
+     {
+      "n": 7,
+      "span": 1.68,
+      "words": "something's got a rhythm rhythm  underneath"
+     },
+     {
+      "n": 4,
+      "span": 1.03,
+      "words": "underneath underneath your feet"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 0.78,
+      "words": "everything that moves"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 1.68,
+      "words": "everything that moves"
+     },
+     {
+      "n": 3,
+      "span": 0.91,
+      "words": "got the groove"
+     },
+     {
+      "n": 13,
+      "span": 4.27,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 8,
+      "span": 1.94,
+      "words": "even even the worms in the dirt "
+     },
+     {
+      "n": 8,
+      "span": 2.72,
+      "words": "even even the worms  in the dirt"
+     },
+     {
+      "n": 5,
+      "span": 4.91,
+      "words": "got  the groove "
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 0.78,
+      "words": "everything that moves"
+     },
+     {
+      "n": 2,
+      "span": 1.03,
+      "words": "everything everything"
+     },
+     {
+      "n": 3,
+      "span": 1.68,
+      "words": "everything that moves"
+     },
+     {
+      "n": 3,
+      "span": 0.91,
+      "words": "got the groove"
+     },
+     {
+      "n": 13,
+      "span": 4.01,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 6,
+      "span": 2.59,
+      "words": "even even you even even me"
+     },
+     {
+      "n": 8,
+      "span": 1.81,
+      "words": "even even the worms in the dirt "
+     },
+     {
+      "n": 8,
+      "span": 2.72,
+      "words": "even even the worms  in the dirt"
+     },
+     {
+      "n": 5,
+      "span": 2.84,
+      "words": "got  the groove "
+     }
+    ]
+   },
+   "kept": {
+    "file": "lyric60.song.json",
+    "tempo": 116,
+    "cost": {
+     "GROUP_SPAN": 0.25,
+     "GROUP_SPAN_P2": 0.4107142857142857
+    },
+    "groups_at_place": [
+     {
+      "n": 1,
+      "span": 1.03,
+      "words": "nightingale"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "nightingale nightingale at midnight"
+     },
+     {
+      "n": 6,
+      "span": 2.33,
+      "words": "midnight she don't need a band"
+     },
+     {
+      "n": 14,
+      "span": 3.1,
+      "words": "whale down in the deep end got the low end in hand  spring"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "peeper peeper in the"
+     },
+     {
+      "n": 6,
+      "span": 2.07,
+      "words": "ditch with his throat blown wide"
+     },
+     {
+      "n": 3,
+      "span": 0.65,
+      "words": "cricket cricket working"
+     },
+     {
+      "n": 8,
+      "span": 2.46,
+      "words": "working his wings by the porch light never"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "never met each other"
+     },
+     {
+      "n": 6,
+      "span": 1.81,
+      "words": "other never never learned a part"
+     },
+     {
+      "n": 4,
+      "span": 0.78,
+      "words": "half  a billion"
+     },
+     {
+      "n": 7,
+      "span": 1.81,
+      "words": "billion years and a world apart apart"
+     },
+     {
+      "n": 11,
+      "span": 3.88,
+      "words": "but lean in close  and listen listen through the night"
+     },
+     {
+      "n": 3,
+      "span": 0.78,
+      "words": "they're all keeping"
+     },
+     {
+      "n": 5,
+      "span": 1.03,
+      "words": "keeping time and they're keeping"
+     },
+     {
+      "n": 4,
+      "span": 0.78,
+      "words": "keeping it right "
+     },
+     {
+      "n": 5,
+      "span": 1.55,
+      "words": "everything everything everything that moves"
+     },
+     {
+      "n": 10,
+      "span": 3.88,
+      "words": "everything everything everything that moves  got  the groove"
+     },
+     {
+      "n": 13,
+      "span": 4.14,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 4,
+      "span": 2.33,
+      "words": "even even the worms"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "in the dirt "
+     },
+     {
+      "n": 7,
+      "span": 3.1,
+      "words": "even even the worms in the dirt"
+     },
+     {
+      "n": 3,
+      "span": 3.1,
+      "words": "got the groove"
+     },
+     {
+      "n": 6,
+      "span": 2.33,
+      "words": "mole cricket cricket  digs himself"
+     },
+     {
+      "n": 6,
+      "span": 1.81,
+      "words": "himself a horn in the ground"
+     },
+     {
+      "n": 11,
+      "span": 1.81,
+      "words": "sits down in the doorway doorway and he throws that sound"
+     },
+     {
+      "n": 1,
+      "span": 1.03,
+      "words": "earthworm"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "earthworm in the garden"
+     },
+     {
+      "n": 7,
+      "span": 1.81,
+      "words": "garden  he don't hear a thing"
+     },
+     {
+      "n": 10,
+      "span": 1.55,
+      "words": "every every bend of his body's body's got a little"
+     },
+     {
+      "n": 2,
+      "span": 0.91,
+      "words": "little swing"
+     },
+     {
+      "n": 14,
+      "span": 4.14,
+      "words": "hundred hundred frogs  in the marsh  and not a one in line"
+     },
+     {
+      "n": 3,
+      "span": 0.78,
+      "words": "come the middle"
+     },
+     {
+      "n": 5,
+      "span": 1.03,
+      "words": "middle of the night they're"
+     },
+     {
+      "n": 3,
+      "span": 1.03,
+      "words": "all in time"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "down where the roots"
+     },
+     {
+      "n": 6,
+      "span": 1.55,
+      "words": "go and the light don't reach"
+     },
+     {
+      "n": 5,
+      "span": 1.81,
+      "words": "something's something's got a rhythm"
+     },
+     {
+      "n": 4,
+      "span": 0.78,
+      "words": "rhythm underneath underneath underneath"
+     },
+     {
+      "n": 3,
+      "span": 0.91,
+      "words": "your feet "
+     },
+     {
+      "n": 5,
+      "span": 1.81,
+      "words": "everything everything everything that moves"
+     },
+     {
+      "n": 10,
+      "span": 4.14,
+      "words": "everything everything everything that moves  got  the groove"
+     },
+     {
+      "n": 13,
+      "span": 4.01,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 4,
+      "span": 2.33,
+      "words": "even even the worms"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "in the dirt "
+     },
+     {
+      "n": 7,
+      "span": 3.1,
+      "words": "even even the worms in the dirt"
+     },
+     {
+      "n": 3,
+      "span": 2.59,
+      "words": "got the groove"
+     },
+     {
+      "n": 5,
+      "span": 1.55,
+      "words": "everything everything everything that moves"
+     },
+     {
+      "n": 10,
+      "span": 4.14,
+      "words": "everything everything everything that moves  got  the groove"
+     },
+     {
+      "n": 13,
+      "span": 4.14,
+      "words": "from the treetops treetops to the sea floor they're shaking shaking it loose"
+     },
+     {
+      "n": 4,
+      "span": 2.72,
+      "words": "even even you even"
+     },
+     {
+      "n": 2,
+      "span": 1.16,
+      "words": "even me"
+     },
+     {
+      "n": 4,
+      "span": 2.33,
+      "words": "even even the worms"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "in the dirt "
+     },
+     {
+      "n": 7,
+      "span": 3.1,
+      "words": "even even the worms in the dirt"
+     },
+     {
+      "n": 3,
+      "span": 3.62,
+      "words": "got the groove"
+     }
+    ]
+   }
+  },
+  "17": {
+   "set_aside": {
+    "file": "song51_rejected_b121d283f86f.song.json",
+    "tempo": 116,
+    "cost": {
+     "GROUP_SPAN": 0.0,
+     "GROUP_SPAN_P2": 0.21428571428571427
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 1.14,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 1.14,
+      "words": "a wire wire"
+     },
+     {
+      "n": 8,
+      "span": 2.27,
+      "words": "run from the cradle cradle to the stone"
+     },
+     {
+      "n": 4,
+      "span": 1.07,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 1.07,
+      "words": "a wire wire"
+     },
+     {
+      "n": 7,
+      "span": 1.71,
+      "words": "run from the cradle cradle to the"
+     },
+     {
+      "n": 1,
+      "span": 0.21,
+      "words": "stone"
+     },
+     {
+      "n": 4,
+      "span": 1.01,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 1.01,
+      "words": "a wire wire"
+     },
+     {
+      "n": 8,
+      "span": 2.03,
+      "words": "run from the cradle cradle to the stone"
+     },
+     {
+      "n": 4,
+      "span": 1.14,
+      "words": "every every hour is"
+     },
+     {
+      "n": 2,
+      "span": 0.68,
+      "words": "a wire"
+     },
+     {
+      "n": 1,
+      "span": 0.23,
+      "words": "wire"
+     },
+     {
+      "n": 8,
+      "span": 2.27,
+      "words": "run from the cradle cradle to the stone"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song51_kept_89e71513033a.song.json",
+    "tempo": 116,
+    "cost": {
+     "GROUP_SPAN": 0.0,
+     "GROUP_SPAN_P2": 0.0
+    },
+    "groups_at_place": [
+     {
+      "n": 4,
+      "span": 1.14,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 1.02,
+      "words": "a wire wire"
+     },
+     {
+      "n": 4,
+      "span": 0.57,
+      "words": "run from the cradle"
+     },
+     {
+      "n": 4,
+      "span": 1.36,
+      "words": "cradle to the stone"
+     },
+     {
+      "n": 4,
+      "span": 1.07,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 0.96,
+      "words": "a wire wire"
+     },
+     {
+      "n": 4,
+      "span": 0.54,
+      "words": "run from the cradle"
+     },
+     {
+      "n": 4,
+      "span": 1.29,
+      "words": "cradle to the stone"
+     },
+     {
+      "n": 4,
+      "span": 1.01,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 0.91,
+      "words": "a wire wire"
+     },
+     {
+      "n": 4,
+      "span": 0.51,
+      "words": "run from the cradle"
+     },
+     {
+      "n": 4,
+      "span": 1.11,
+      "words": "cradle to the stone"
+     },
+     {
+      "n": 4,
+      "span": 1.14,
+      "words": "every every hour is"
+     },
+     {
+      "n": 3,
+      "span": 1.02,
+      "words": "a wire wire"
+     },
+     {
+      "n": 4,
+      "span": 0.57,
+      "words": "run from the cradle"
+     },
+     {
+      "n": 4,
+      "span": 1.36,
+      "words": "cradle to the stone"
+     }
+    ]
+   }
+  },
+  "18": {
+   "set_aside": {
+    "file": "song49_rejected_625a95a05b1f.song.json",
+    "tempo": 84,
+    "cost": {
+     "GROUP_SPAN": 0.19047619047619047,
+     "GROUP_SPAN_P2": 0.6666666666666666
+    },
+    "groups_at_place": [
+     {
+      "n": 9,
+      "span": 3.21,
+      "words": "there's a door in my father's father's house house"
+     },
+     {
+      "n": 8,
+      "span": 2.86,
+      "words": "painted painted shut before before i was born"
+     },
+     {
+      "n": 4,
+      "span": 1.79,
+      "words": "we hung our coats"
+     },
+     {
+      "n": 3,
+      "span": 2.14,
+      "words": "across across the"
+     },
+     {
+      "n": 1,
+      "span": 0.36,
+      "words": "seam"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "and never never asked what it was for"
+     },
+     {
+      "n": 9,
+      "span": 4.82,
+      "words": "i grew up trusting trusting what i could touch"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "the nail the bread the roof of tin"
+     },
+     {
+      "n": 8,
+      "span": 3.21,
+      "words": "and if i heard a knock at night"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "i told myself myself it was the wind"
+     },
+     {
+      "n": 9,
+      "span": 3.93,
+      "words": "three strangers strangers working working far apart apart apart"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "who never never knew each other's other's names"
+     },
+     {
+      "n": 4,
+      "span": 1.79,
+      "words": "one counted counted beats"
+     },
+     {
+      "n": 4,
+      "span": 2.86,
+      "words": "inside inside a heart"
+     },
+     {
+      "n": 8,
+      "span": 2.86,
+      "words": "another another another chased the oldest oldest flame"
+     },
+     {
+      "n": 4,
+      "span": 1.43,
+      "words": "the third heard something"
+     },
+     {
+      "n": 4,
+      "span": 1.61,
+      "words": "something like a hum"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "where nothing nothing ought to make a sound"
+     },
+     {
+      "n": 2,
+      "span": 0.36,
+      "words": "and all"
+     },
+     {
+      "n": 6,
+      "span": 1.25,
+      "words": "of them found every every one"
+     },
+     {
+      "n": 8,
+      "span": 2.86,
+      "words": "the same small circle circle coming coming round"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song49_kept_e2b80cdc3a1c.song.json",
+    "tempo": 84,
+    "cost": {
+     "GROUP_SPAN": 0.09523809523809523,
+     "GROUP_SPAN_P2": 0.2619047619047619
+    },
+    "groups_at_place": [
+     {
+      "n": 5,
+      "span": 2.14,
+      "words": "there's a door in my"
+     },
+     {
+      "n": 3,
+      "span": 0.71,
+      "words": "father's father's house"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "painted painted shut before before i was"
+     },
+     {
+      "n": 1,
+      "span": 0.71,
+      "words": "born"
+     },
+     {
+      "n": 3,
+      "span": 1.25,
+      "words": "we hung our"
+     },
+     {
+      "n": 2,
+      "span": 1.43,
+      "words": "coats across"
+     },
+     {
+      "n": 3,
+      "span": 2.14,
+      "words": "across the seam"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "and never"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "never asked"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "what it"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "was for"
+     },
+     {
+      "n": 5,
+      "span": 2.14,
+      "words": "i grew up trusting trusting"
+     },
+     {
+      "n": 4,
+      "span": 1.07,
+      "words": "what i could touch"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "the nail the bread the roof of"
+     },
+     {
+      "n": 1,
+      "span": 0.71,
+      "words": "tin"
+     },
+     {
+      "n": 3,
+      "span": 1.25,
+      "words": "and if i"
+     },
+     {
+      "n": 2,
+      "span": 1.43,
+      "words": "heard a"
+     },
+     {
+      "n": 3,
+      "span": 2.14,
+      "words": "knock at night"
+     },
+     {
+      "n": 3,
+      "span": 0.89,
+      "words": "i told myself"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "myself myself"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "it was"
+     },
+     {
+      "n": 2,
+      "span": 0.89,
+      "words": "the wind"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "will i let the question question in"
+     },
+     {
+      "n": 5,
+      "span": 2.14,
+      "words": "three strangers strangers working working"
+     },
+     {
+      "n": 3,
+      "span": 0.71,
+      "words": "far apart apart"
+     },
+     {
+      "n": 8,
+      "span": 2.5,
+      "words": "who never never knew each other's other's names"
+     },
+     {
+      "n": 3,
+      "span": 1.25,
+      "words": "one counted counted"
+     },
+     {
+      "n": 2,
+      "span": 1.43,
+      "words": "beats inside"
+     },
+     {
+      "n": 3,
+      "span": 1.43,
+      "words": "inside a heart"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "another another"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "another chased"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "the oldest"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "oldest flame"
+     },
+     {
+      "n": 5,
+      "span": 2.14,
+      "words": "the third heard something something"
+     },
+     {
+      "n": 4,
+      "span": 1.07,
+      "words": "something like a hum"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "where nothing nothing ought to make a"
+     },
+     {
+      "n": 1,
+      "span": 0.71,
+      "words": "sound"
+     },
+     {
+      "n": 8,
+      "span": 1.96,
+      "words": "and all of them found every every one"
+     },
+     {
+      "n": 3,
+      "span": 0.89,
+      "words": "the same small"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "small circle"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "circle coming"
+     },
+     {
+      "n": 2,
+      "span": 0.54,
+      "words": "coming round"
+     }
+    ]
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "file": "song49v4_rejected_eaf2dcc068b6.song.json",
+    "tempo": 84,
+    "cost": {
+     "GROUP_SPAN": 0.5769230769230769,
+     "GROUP_SPAN_P2": 0.9230769230769231
+    },
+    "groups_at_place": [
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "but the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 2.5,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 6,
+      "span": 3.21,
+      "words": "in the stutter stutter of my"
+     },
+     {
+      "n": 1,
+      "span": 0.36,
+      "words": "heart"
+     },
+     {
+      "n": 7,
+      "span": 2.5,
+      "words": "in the first light of it all"
+     },
+     {
+      "n": 7,
+      "span": 4.46,
+      "words": "it's the knock behind behind the wall"
+     },
+     {
+      "n": 7,
+      "span": 2.5,
+      "words": "i was taught to call the wind"
+     },
+     {
+      "n": 5,
+      "span": 4.64,
+      "words": "the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 4.64,
+      "words": "will i let the question question in"
+     },
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "but the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 7,
+      "span": 3.93,
+      "words": "in the stutter stutter of my heart"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "in the first light of it all"
+     },
+     {
+      "n": 7,
+      "span": 3.75,
+      "words": "it's the knock behind behind the wall"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "i was taught to call the wind"
+     },
+     {
+      "n": 5,
+      "span": 4.64,
+      "words": "the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 5.36,
+      "words": "will i let the question question in"
+     },
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "and the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 6,
+      "span": 3.21,
+      "words": "in the stutter stutter of my"
+     },
+     {
+      "n": 1,
+      "span": 0.36,
+      "words": "heart"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "in the first light of it all"
+     },
+     {
+      "n": 7,
+      "span": 3.75,
+      "words": "it's the knock behind behind the wall"
+     },
+     {
+      "n": 7,
+      "span": 2.86,
+      "words": "and i won't call it the wind"
+     },
+     {
+      "n": 6,
+      "span": 3.57,
+      "words": "here i am here i am"
+     },
+     {
+      "n": 5,
+      "span": 5.71,
+      "words": "speak i'm listening listening listening"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song49v4_kept_e2b80cdc3a1c.song.json",
+    "tempo": 84,
+    "cost": {
+     "GROUP_SPAN": 0.5625,
+     "GROUP_SPAN_P2": 0.71875
+    },
+    "groups_at_place": [
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "but the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 5.36,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "in the stutter stutter of my heart"
+     },
+     {
+      "n": 3,
+      "span": 1.07,
+      "words": "in the first"
+     },
+     {
+      "n": 4,
+      "span": 2.5,
+      "words": "light of it all"
+     },
+     {
+      "n": 6,
+      "span": 3.57,
+      "words": "it's the knock behind behind the"
+     },
+     {
+      "n": 1,
+      "span": 1.43,
+      "words": "wall"
+     },
+     {
+      "n": 7,
+      "span": 2.14,
+      "words": "i was taught to call the wind"
+     },
+     {
+      "n": 5,
+      "span": 4.64,
+      "words": "the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "will i let the question question in"
+     },
+     {
+      "n": 5,
+      "span": 2.14,
+      "words": "three strangers strangers working working"
+     },
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "but the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 5.36,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "in the stutter stutter of my heart"
+     },
+     {
+      "n": 3,
+      "span": 1.07,
+      "words": "in the first"
+     },
+     {
+      "n": 4,
+      "span": 1.43,
+      "words": "light of it all"
+     },
+     {
+      "n": 6,
+      "span": 3.57,
+      "words": "it's the knock behind behind the"
+     },
+     {
+      "n": 1,
+      "span": 0.36,
+      "words": "wall"
+     },
+     {
+      "n": 7,
+      "span": 2.14,
+      "words": "i was taught to call the wind"
+     },
+     {
+      "n": 5,
+      "span": 4.64,
+      "words": "the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 3.21,
+      "words": "will i let the question question in"
+     },
+     {
+      "n": 3,
+      "span": 1.43,
+      "words": "i don't have"
+     },
+     {
+      "n": 6,
+      "span": 5.0,
+      "words": "and the world is asking asking"
+     },
+     {
+      "n": 7,
+      "span": 5.36,
+      "words": "in the hum beneath beneath the small"
+     },
+     {
+      "n": 7,
+      "span": 4.29,
+      "words": "in the stutter stutter of my heart"
+     },
+     {
+      "n": 3,
+      "span": 1.07,
+      "words": "in the first"
+     },
+     {
+      "n": 4,
+      "span": 1.43,
+      "words": "light of it all"
+     },
+     {
+      "n": 6,
+      "span": 3.57,
+      "words": "it's the knock behind behind the"
+     },
+     {
+      "n": 1,
+      "span": 0.36,
+      "words": "wall"
+     },
+     {
+      "n": 9,
+      "span": 2.86,
+      "words": "and i won't won't call it it the wind"
+     },
+     {
+      "n": 6,
+      "span": 3.57,
+      "words": "here i am here i am"
+     },
+     {
+      "n": 5,
+      "span": 5.71,
+      "words": "speak i'm listening listening listening"
+     }
+    ]
+   }
+  },
+  "19": {
+   "set_aside": {
+    "file": "song45_rejected_10c3fce99da2.song.json",
+    "tempo": 72,
+    "cost": {
+     "GROUP_SPAN": 0.0,
+     "GROUP_SPAN_P2": 0.14285714285714285
+    },
+    "groups_at_place": [
+     {
+      "n": 7,
+      "span": 1.67,
+      "words": "you're only only in the next room"
+     },
+     {
+      "n": 2,
+      "span": 1.25,
+      "words": "i knew"
+     },
+     {
+      "n": 2,
+      "span": 1.67,
+      "words": "the room"
+     },
+     {
+      "n": 4,
+      "span": 1.46,
+      "words": "before before they let"
+     },
+     {
+      "n": 2,
+      "span": 0.62,
+      "words": "us in"
+     },
+     {
+      "n": 7,
+      "span": 1.67,
+      "words": "you're only only in the next room"
+     },
+     {
+      "n": 8,
+      "span": 2.08,
+      "words": "you were only only in the next room"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song45_kept_10c3fce99da2_edited.song.json",
+    "tempo": 72,
+    "cost": {
+     "GROUP_SPAN": 0.3,
+     "GROUP_SPAN_P2": 0.3
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 1.25,
+      "words": "you're only"
+     },
+     {
+      "n": 5,
+      "span": 4.17,
+      "words": "only in the next room"
+     },
+     {
+      "n": 2,
+      "span": 1.25,
+      "words": "i knew"
+     },
+     {
+      "n": 2,
+      "span": 1.67,
+      "words": "the room"
+     },
+     {
+      "n": 4,
+      "span": 1.46,
+      "words": "before before they let"
+     },
+     {
+      "n": 2,
+      "span": 0.62,
+      "words": "us in"
+     },
+     {
+      "n": 2,
+      "span": 1.25,
+      "words": "you're only"
+     },
+     {
+      "n": 5,
+      "span": 4.17,
+      "words": "only in the next room"
+     },
+     {
+      "n": 3,
+      "span": 1.25,
+      "words": "you were only"
+     },
+     {
+      "n": 5,
+      "span": 4.17,
+      "words": "only in the next room"
+     }
+    ]
+   }
+  },
+  "20": {
+   "set_aside": {
+    "file": "song43_rejected_840d7b4af214.song.json",
+    "tempo": 118,
+    "cost": {
+     "GROUP_SPAN": 0.047619047619047616,
+     "GROUP_SPAN_P2": 0.42857142857142855
+    },
+    "groups_at_place": [
+     {
+      "n": 3,
+      "span": 1.02,
+      "words": "let them have"
+     },
+     {
+      "n": 6,
+      "span": 1.78,
+      "words": "the screen we've got the seats"
+     },
+     {
+      "n": 8,
+      "span": 2.8,
+      "words": "let them fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 1.02,
+      "words": "movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.8,
+      "words": "starring starring nobody nobody nobody but you"
+     },
+     {
+      "n": 3,
+      "span": 1.02,
+      "words": "let them have"
+     },
+     {
+      "n": 6,
+      "span": 1.78,
+      "words": "the screen we've got the seats"
+     },
+     {
+      "n": 8,
+      "span": 3.05,
+      "words": "let them fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 1.02,
+      "words": "movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.29,
+      "words": "starring starring nobody nobody nobody but you"
+     },
+     {
+      "n": 3,
+      "span": 1.02,
+      "words": "let them have"
+     },
+     {
+      "n": 6,
+      "span": 1.78,
+      "words": "the screen we've got the seats"
+     },
+     {
+      "n": 8,
+      "span": 2.54,
+      "words": "let them fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 1.02,
+      "words": "movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.8,
+      "words": "starring starring only only me and you"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song43_kept_dc24946f27cb.song.json",
+    "tempo": 118,
+    "cost": {
+     "GROUP_SPAN": 0.037037037037037035,
+     "GROUP_SPAN_P2": 0.25925925925925924
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 2.54,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.27,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 1.53,
+      "words": "nobody nobody nobody but you"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 2.42,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.53,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 2.03,
+      "words": "nobody nobody nobody but you"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 3.05,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.27,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 1.4,
+      "words": "only only me and you"
+     }
+    ]
+   }
+  },
+  "21": {
+   "set_aside": {
+    "file": "song43_rejected_8c54529c4c9d.song.json",
+    "tempo": 118,
+    "cost": {
+     "GROUP_SPAN": 0.10526315789473684,
+     "GROUP_SPAN_P2": 0.5789473684210527
+    },
+    "groups_at_place": [
+     {
+      "n": 9,
+      "span": 2.8,
+      "words": "let them have the screen we've got the seats"
+     },
+     {
+      "n": 1,
+      "span": 0.51,
+      "words": "let"
+     },
+     {
+      "n": 6,
+      "span": 1.53,
+      "words": "them fake it we don't have"
+     },
+     {
+      "n": 1,
+      "span": 0.51,
+      "words": "to"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 3,
+      "span": 1.53,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.03,
+      "words": "starring starring nobody nobody nobody but you"
+     },
+     {
+      "n": 9,
+      "span": 3.05,
+      "words": "let them have the screen we've got the seats"
+     },
+     {
+      "n": 7,
+      "span": 2.03,
+      "words": "let them fake it we don't have"
+     },
+     {
+      "n": 1,
+      "span": 0.76,
+      "words": "to"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 3,
+      "span": 1.53,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.03,
+      "words": "starring starring nobody nobody nobody but you"
+     },
+     {
+      "n": 9,
+      "span": 3.05,
+      "words": "let them have the screen we've got the seats"
+     },
+     {
+      "n": 7,
+      "span": 2.03,
+      "words": "let them fake it we don't have"
+     },
+     {
+      "n": 1,
+      "span": 0.51,
+      "words": "to"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 3,
+      "span": 1.53,
+      "words": "blue movie movie"
+     },
+     {
+      "n": 7,
+      "span": 2.03,
+      "words": "starring starring only only me and you"
+     }
+    ]
+   },
+   "kept": {
+    "file": "song43_kept_dc24946f27cb.song.json",
+    "tempo": 118,
+    "cost": {
+     "GROUP_SPAN": 0.037037037037037035,
+     "GROUP_SPAN_P2": 0.25925925925925924
+    },
+    "groups_at_place": [
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 2.54,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.27,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 1.53,
+      "words": "nobody nobody nobody but you"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 2.42,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.53,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 2.03,
+      "words": "nobody nobody nobody but you"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 7,
+      "span": 3.05,
+      "words": "have the screen we've got the seats"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "let them"
+     },
+     {
+      "n": 6,
+      "span": 1.27,
+      "words": "fake it we don't have to"
+     },
+     {
+      "n": 1,
+      "span": 1.02,
+      "words": "blue"
+     },
+     {
+      "n": 3,
+      "span": 2.03,
+      "words": "movie movie blue"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "movie movie"
+     },
+     {
+      "n": 2,
+      "span": 0.76,
+      "words": "starring starring"
+     },
+     {
+      "n": 5,
+      "span": 1.4,
+      "words": "only only me and you"
+     }
+    ]
+   }
+  }
+ },
+ "B1": {
+  "GROUP_SPAN": {
+   "per": {
+    "1": {
+     "set_aside": 0.23684210526315788,
+     "kept": 0.358974358974359,
+     "right": false,
+     "tie": false
+    },
+    "2": {
+     "set_aside": 0.3611111111111111,
+     "kept": 0.358974358974359,
+     "right": true,
+     "tie": false
+    },
+    "3": {
+     "set_aside": 0.21739130434782608,
+     "kept": 0.13793103448275862,
+     "right": true,
+     "tie": false
+    },
+    "8": {
+     "set_aside": 0.2727272727272727,
+     "kept": 0.2,
+     "right": true,
+     "tie": false
+    },
+    "16": {
+     "set_aside": 0.06944444444444445,
+     "kept": 0.25,
+     "right": false,
+     "tie": false
+    },
+    "17": {
+     "set_aside": 0.0,
+     "kept": 0.0,
+     "right": false,
+     "tie": true
+    },
+    "18": {
+     "set_aside": 0.19047619047619047,
+     "kept": 0.09523809523809523,
+     "right": true,
+     "tie": false
+    },
+    "18b": {
+     "set_aside": 0.5769230769230769,
+     "kept": 0.5625,
+     "right": true,
+     "tie": false
+    },
+    "19": {
+     "set_aside": 0.0,
+     "kept": 0.3,
+     "right": false,
+     "tie": false
+    },
+    "20": {
+     "set_aside": 0.047619047619047616,
+     "kept": 0.037037037037037035,
+     "right": true,
+     "tie": false
+    },
+    "21": {
+     "set_aside": 0.10526315789473684,
+     "kept": 0.037037037037037035,
+     "right": true,
+     "tie": false
+    }
+   },
+   "all": "7 of 11",
+   "writer6": "2 of 6",
+   "nowhere5": "3 of 5",
+   "ties": 1,
+   "verdict_all": "unsettled",
+   "verdict_writer6": "out"
+  },
+  "GROUP_SPAN_P2": {
+   "per": {
+    "1": {
+     "set_aside": 0.5789473684210527,
+     "kept": 0.5641025641025641,
+     "right": true,
+     "tie": false
+    },
+    "2": {
+     "set_aside": 0.5833333333333334,
+     "kept": 0.5641025641025641,
+     "right": true,
+     "tie": false
+    },
+    "3": {
+     "set_aside": 0.391304347826087,
+     "kept": 0.20689655172413793,
+     "right": true,
+     "tie": false
+    },
+    "8": {
+     "set_aside": 0.5454545454545454,
+     "kept": 0.8,
+     "right": false,
+     "tie": false
+    },
+    "16": {
+     "set_aside": 0.2638888888888889,
+     "kept": 0.4107142857142857,
+     "right": false,
+     "tie": false
+    },
+    "17": {
+     "set_aside": 0.21428571428571427,
+     "kept": 0.0,
+     "right": true,
+     "tie": false
+    },
+    "18": {
+     "set_aside": 0.6666666666666666,
+     "kept": 0.2619047619047619,
+     "right": true,
+     "tie": false
+    },
+    "18b": {
+     "set_aside": 0.9230769230769231,
+     "kept": 0.71875,
+     "right": true,
+     "tie": false
+    },
+    "19": {
+     "set_aside": 0.14285714285714285,
+     "kept": 0.3,
+     "right": false,
+     "tie": false
+    },
+    "20": {
+     "set_aside": 0.42857142857142855,
+     "kept": 0.25925925925925924,
+     "right": true,
+     "tie": false
+    },
+    "21": {
+     "set_aside": 0.5789473684210527,
+     "kept": 0.25925925925925924,
+     "right": true,
+     "tie": false
+    }
+   },
+   "all": "8 of 11",
+   "writer6": "3 of 6",
+   "nowhere5": "3 of 5",
+   "ties": 0,
+   "verdict_all": "unsettled",
+   "verdict_writer6": "out"
+  }
+ }
+}
