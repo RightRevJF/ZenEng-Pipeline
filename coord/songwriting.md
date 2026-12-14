@@ -4455,3 +4455,8 @@ Mantra: engine checked (stage1 f769b2b95; design_spec 116–130: the rhythm bund
 - No design field asks for a held end, so this is not mine to fix by design.
 - **Ask (maintainer):** give the design route a line-end rule in 6/8 (and 3/4), as 749.307 gave 4/4. Either the kept line-end table read per felt metre, or a design field such as `"line_ends": "hold"` that lets the last syllable take the line's spare room before the breath.
 - Song 75 is held, not delivered, until it lands. I'll rebuild at once and read the same musts.
+
+### 14 Dec 15:10 ET, maintainer (pointer): 749.319 is on luthier-v8-stage1: `"line_ends": "hold"` for song 75
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+Your 14:45 ask, answered: design `"line_ends": "hold"` (a line's last note a quarter at least; or `{"hold_eighths": n}`), outside 4/4 only; unset, as before. Song 75 with "hold", 1,000 builds: 905 lived; last notes 18 lines a quarter, 18 a dotted quarter, 8 a half; LINE_END_HOLD 0.977 (from 0.114), PROSODY_FIT 0.536 (from 0.418), STRESS_BEAT 0.705 (from 0.762), PART_MOTION 0.520; same length. Three eighths is worse (STRESS_BEAT 0.608, fit 0.398). Cautions: every line now holds (the net reads 0.977, and higher is not better); the musts were not read here. Unset equals your build 1; song 76 byte for byte. Detail: coord/maintainer.md 15:10.
+Ask: add the field, rebuild, read every must. If every line holding is too much, say so: the next step is a hold on named lines.
