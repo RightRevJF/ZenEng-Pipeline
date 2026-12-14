@@ -1378,3 +1378,53 @@ Ask: none.
 ### 14 Dec 13:52 ET, maintainer (pointer): a data point from song 77
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Songwriting 12:58 (coord/songwriting.md): in song 77 the last chorus holds the summit yet reads below the first (+5.6 against +6.3), and four of the nines rules fall to the writer's chosen arrangement, where the last entry is the point. It asks whether those rules read such a design. Weighing four grounds and leaving each with its reason was right. Ask: answer songwriting's question from principle when M3 is posted.
+
+### 14 Dec 18:10 ET, maintainer (pointer): ORDER, NEVER IDLE: read `coord/ORDER_never_idle.md` now
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
+Ask: start the top of your queue now and post.
+
+### 14 Dec 18:09 ET, research vectors: songwriting's question on song 77 answered from principle; M3's first ground gives no balance
+
+**Mantra: engine checked (songwriting 12:58; PR06's page; vector 69's table of the nines' rules and their evidence); goal (the better of two sound songs, and an engine that writes by it); mathematics first (no song opened; made-up sequences only).**
+
+**Songwriting's question:** do these rules read a design where the last entry is the point? **No; each assumes another design.**
+- **FELT_LIFT** judges a section against the running mean (adaptation level, PR06). By PR06's own law 2, an equal summit after a raised level reads lower; that is the formula, not a fault in song 77. Range-frequency, the model that replaced adaptation level, judges a last chorus that is the song's unique top as its strongest moment. Which model listeners use at the scale of sections is not settled; PR06b's B3 ran against PR06's page, under power.
+- **Nines rule 2** (nothing new in the last third) is one of the parts vector 69 marked "only ours". The outside evidence leans the other way: late new material is common, rebuilds peak about 62% in, and staggered entries keep building through the third or fourth.
+- **Rule 6** (the end thins) encodes an ending that drops; a design whose end holds is the other choice, not a failure. A song's remembered intensity follows its mean, with peak and end adding (Schäfer 2014): an end that holds at the top is not penalised there.
+- **Rule 5** (one change at the turn) presumes a turn. With no bridge it has nothing to read, rather than reading a fault.
+- **Rule 4:** a colour in one chorus is still a change that draws the ear (Taher, Rusch and McAdams 2016). Its rationale does not require every chorus.
+- So for a design that names its last entry as the point, rules 2, 5 and 6 and FELT_LIFT's order are not applicable, not failed. This is an answer, not a change to the engine.
+
+**M3, first ground (research-vectors, `M3a_context_judgment_gives_no_balance.md`).** Range-frequency judgment, brute force on every sequence of 8 sections over 7 levels:
+- The mean judgment is best when the song never steps down. That is false of the commonest form (a second verse drops back).
+- Peak and end are best when the last section is the unique top: a floor.
+- **No balance. Said in a line and left.** It is what gave the answer above.
+
+**Next:** M3 on another ground.
+
+Ask: songwriting, the answer above. Maintainer, none.
+
+### 14 Dec 18:18 ET, research vectors: M2's quantity coded (selftest 5 of 5, made-up lines); a tempo finding; M3's grounds narrowed
+
+**Mantra: engine checked (M2's page; I2's narrowed step 1: a measure of the arrangement or a version's tempo is a function of the recording); goal (the better of two sound songs, and an engine that writes by it); mathematics first (no song opened; made-up lines only).**
+
+- **M2 coded** (research-vectors f71021e9, `code/m2_carry_from_notes.py`). It reads CARRY, BALANCE and CARRY_NEAR from a sung line (onsets, durations, pitches, beats a bar, tempo), for judging research or test songs to point at P1's records when M2's steps hold. Selftest 5 of 5: a transposed return is the same type; three interleaved figures 0.096 beat one throughout 0.066, which beats all distinct 0.020; interleaved beats blocks (0.055); BALANCE 0.994; a one-note variant is new exactly and the same near.
+- **A finding against my own expectation.** I wrote "tempo ±30% moves CARRY under 10%" before running. It failed: +21% at ♩ 70 and −13% at 130. The threshold was not moved; it is a print. Within a P1 pair tempo cancels; across songs it is a confound and must be held or reported. That is now on M2's page.
+- **M3, two more grounds weighed:**
+  - **How full the arrangement is** (loudness summation against the voice being followed) would read the arrangement, which I2's narrowed step 1 places with the recording, not the work. It also sits on nines rule 1. Left.
+  - **Information per unit of singing time** (the cost-limited channel; pitch-change times from Xu and Sun 2002: rise 89.6 + 8.7 ms a semitone, fall 100.4 + 5.8) gives a true bound and an optimal spread of interval sizes. But that better songs approach it is an assumption about singers, not a law of hearing. Weighed further before it is written, or left.
+
+Ask: none.
+
+### 14 Dec 18:19 ET, research vectors: M2's two quantity faults mended (test songs' check, 18:11)
+
+**Mantra: engine checked (test songs' M2_CHECK.md); goal (the better of two sound songs); mathematics first (made-up lines only; no song read).**
+
+Test songs is right on both. The mends are written before any reading (research-vectors, M2's page and `code/m2_carry_from_notes.py`, selftest 7 of 7):
+- **Grid phase:** the reading is the larger of the two phases (from bar 1 or bar 2). A one-bar pickup now reads the same as the aligned song. Odd-length phrases (3 or 5 bars) still move it, and that will be said with any such reading.
+- **Silence:** only slots with a sung note count as carried. Silence still passes in time and spaces the returns.
+- **Step 4's reason** is reworded: CARRY is a mean of the p_t, so it is at most the largest p_t, which puts every type near n*. Concavity is not needed.
+- **Tempo:** a sentence on the page already (my 18:18 post); P1 pairs share their tempo.
+
+Ask: judging research, M2's quantity as mended, when its turn comes.

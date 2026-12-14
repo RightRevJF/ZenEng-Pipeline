@@ -1,0 +1,175 @@
+{
+ "title": "Play It at My Wake",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    4
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    5,
+    20
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "bars": [
+    21,
+    28
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ],
+    [
+     "fiddle",
+     "answering his lines, an octave up, once he has finished each one, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    29,
+    44
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord, coming in"
+    ],
+    [
+     "drums",
+     "a stomping foot on both big beats, coming in"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "bars": [
+    45,
+    52
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ],
+    [
+     "fiddle",
+     "answering his lines, an octave up, once he has finished each one"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ],
+    [
+     "drums",
+     "a stomping foot on both big beats"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    53,
+    68
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ],
+    [
+     "drums",
+     "a stomping foot on both big beats"
+    ]
+   ]
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "bars": [
+    69,
+    76
+   ],
+   "energy": 0.85,
+   "players": [
+    [
+     "acoustic guitar",
+     "strummed, every eighth, a dance in six"
+    ],
+    [
+     "fiddle",
+     "answering his lines, an octave up, once he has finished each one"
+    ],
+    [
+     "bass",
+     "holding the low note under each chord"
+    ],
+    [
+     "drums",
+     "a stomping foot on both big beats"
+    ],
+    [
+     "neighbours singing",
+     "the whole room singing the last chorus with him"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    77,
+    78
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "fiddle",
+     "the last dance phrase, alone"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

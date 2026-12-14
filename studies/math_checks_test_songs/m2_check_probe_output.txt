@@ -1,0 +1,8 @@
+types aligned 9 offset 14
+aligned {'PA2005': 0.0948, 'Glenberg': 0.3547}
+offset by one bar {'PA2005': 0.0734, 'Glenberg': 0.3406}
+no breaks {'PA2005': 0.0948, 'Glenberg': 0.3547} len 26
+rest breaks {'PA2005': 0.1048, 'Glenberg': 0.3612} len 31
+L 5.6 f1 {'PA2005': 0.0825, 'Glenberg': 0.3465} f2 {'PA2005': 0.0771, 'Glenberg': 0.3399}
+L 8.0 f1 {'PA2005': 0.0948, 'Glenberg': 0.3547} f2 {'PA2005': 0.0889, 'Glenberg': 0.3474}
+L 10.4 f1 {'PA2005': 0.105, 'Glenberg': 0.3612} f2 {'PA2005': 0.0987, 'Glenberg': 0.3534}

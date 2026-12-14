@@ -1,0 +1,603 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 14 Dec 2026 (six answers, intake.py LOG)",
+ "song": "Play It at My Wake",
+ "number": 78,
+ "lyric": "songs/p88/lyric78.json",
+ "what_it_means": "An old fiddle-maker's father raised a barn sixty years ago; the county is tearing it down. He saves one beam and makes his last fiddle from it, with less time left than the varnish needs to cure. His order: play it at my wake, not a hymn, a dancing tune. The last chorus is sung after he's gone, by the neighbours.",
+ "aim": {
+  "song": "a dance with grief under it",
+  "by_section": {
+   "Verse 3": "his last order, the peak",
+   "Chorus 3": "the neighbours, steady, home"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a weathered baritone, an old craftsman telling it plainly",
+  "type": "baritone",
+  "range": {
+   "low": {
+    "midi": 47,
+    "name": "B2"
+   },
+   "top": {
+    "midi": 64,
+    "name": "E4"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "G",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 47,
+     "name": "B2"
+    },
+    "cap": {
+     "midi": 55,
+     "name": "G3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "scale": "D major",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 47,
+     "name": "B2"
+    },
+    "cap": {
+     "midi": 55,
+     "name": "G3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "scale": "D major",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 47,
+     "name": "B2"
+    },
+    "cap": {
+     "midi": 55,
+     "name": "G3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "scale": "D major",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "key": {
+  "start": "D major",
+  "turns": [],
+  "note": "design 5: D major"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 108
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "mp"
+  },
+  {
+   "section": "Chorus 1",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mf"
+  },
+  {
+   "section": "Chorus 2",
+   "mark": "f"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mf"
+  },
+  {
+   "section": "Chorus 3",
+   "mark": "f"
+  },
+  {
+   "section": "Outro",
+   "mark": "mf"
+  }
+ ],
+ "summit": {
+  "section": "Verse 3",
+  "line": 8,
+  "word": "dance",
+  "pitch": {
+   "midi": 64,
+   "name": "E4"
+  },
+  "once": true,
+  "why": "design 4: the one peak on 'dance' in 'let the barn dance on the floor', E4, a step above 'wake'"
+ },
+ "line_ends": "hold",
+ "aimed": [
+  {
+   "section": "Chorus 1",
+   "line": 1,
+   "word": "wake",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'wake' and holds, an order he means kept; design 2 and 5: D4, the home note"
+  },
+  {
+   "section": "Chorus 1",
+   "line": 3,
+   "word": "wake",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'wake' and holds, an order he means kept; design 2 and 5: D4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 1,
+   "word": "wake",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'wake' and holds, an order he means kept; design 2 and 5: D4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 3,
+   "word": "wake",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'wake' and holds, an order he means kept; design 2 and 5: D4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 4,
+   "word": "room",
+   "lands": {
+    "midi": 50,
+    "name": "D3"
+   },
+   "over": "D",
+   "where": "the song's last word",
+   "why": "design 4 and 5: the last chorus comes home steady, 'room' on the home note an octave down, D3"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Verse 3",
+   "line": 8,
+   "why": "design 4: the peak's line; verses sing Verse 1's tune, so it is drawn fresh for its pin (749.316, 749.318)"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "beats": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "low": 48,
+      "n": 4
+     },
+     "note": "design 3 and 6: strummed, a dance in six, every eighth (build 2; build 1 struck four of six), from the first bar"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Chorus 1",
+      "Chorus 2",
+      "Chorus 3"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6: the fiddle answers his lines in every chorus from Chorus 1, after his note has ended (749.314)"
+    },
+    {
+     "job": "figure",
+     "sections": [
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "tenth",
+       "fifth",
+       "octave",
+       "fifth",
+       "tenth"
+      ],
+      "step_len": 1,
+      "register": [
+       62,
+       74
+      ]
+     },
+     "note": "design 6: one last dance phrase, the fiddle alone"
+    }
+   ]
+  },
+  {
+   "name": "bass",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "register": [
+       33,
+       45
+      ]
+     },
+     "note": "design 6: the bass from Verse 2"
+    }
+   ]
+  },
+  {
+   "name": "drums",
+   "jobs": [
+    {
+     "job": "drums",
+     "sections": [
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "genre": "folk",
+      "kit": {
+       "Verse 2": [
+        "kick"
+       ],
+       "Chorus 2": [
+        "kick"
+       ],
+       "Verse 3": [
+        "kick"
+       ],
+       "Chorus 3": [
+        "kick"
+       ]
+      },
+      "level": {
+       "Verse 2": 0.5,
+       "Chorus 2": 0.65,
+       "Verse 3": 0.55,
+       "Chorus 3": 0.75
+      },
+      "kick_on": [
+       0,
+       3
+      ]
+     },
+     "note": "design 6: a stomping foot on both big beats from Verse 2 (749.315)"
+    }
+   ]
+  },
+  {
+   "name": "neighbours singing",
+   "jobs": [
+    {
+     "job": "sing",
+     "sections": [
+      "Chorus 3"
+     ],
+     "options": {
+      "source": {
+       "section": "Chorus 3",
+       "lines": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "displace": 0
+     },
+     "note": "design 6: the neighbours sing the last chorus together, on his notes"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the strummed guitar the bed; bass and foot the floor; the fiddle and the neighbours the colours",
+   "2": "guitar from bar 1; fiddle at C1; bass and foot at V2; the neighbours at C3",
+   "3": "each chorus fuller than its verse (the fiddle's answers)",
+   "4": "the fiddle answers in the choruses",
+   "5": "the last chorus turns to the past and to other voices",
+   "6": "the fiddle alone at the end"
+  },
+  "departures": "the peak is in the last verse, not a chorus; the last chorus is sung by the neighbours"
+ }
+}

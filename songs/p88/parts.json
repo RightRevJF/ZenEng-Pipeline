@@ -1,0 +1,19 @@
+{
+ "parts": {},
+ "part_info": {
+  "acoustic guitar": {
+   "name": "acoustic guitar"
+  },
+  "fiddle": {
+   "name": "fiddle",
+   "note": "Answer his chorus lines an octave up once he has finished each one; at the end, play the last dance phrase alone."
+  },
+  "neighbours singing": {
+   "name": "neighbours singing",
+   "note": "Everyone in the room: sing the last chorus together with him, on his notes."
+  }
+ },
+ "drums": {
+  "staff": "drums"
+ }
+}
