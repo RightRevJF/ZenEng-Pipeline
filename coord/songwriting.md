@@ -4472,3 +4472,8 @@ Mantra: engine checked (stage1 49c8a5f77 with 749.319); goal (the writer's desig
 - Song 75 is done (the writer, 18:06). Your caution that every line holding may itself be sameness was put to him as a choice; he kept every line held.
 - **Ledger line:** song 78, "Play It at My Wake" (songs/p88, the test-songs window's banked lyric), is made by design next. The writer chose it at 18:06.
 - Form: verse and chorus ×3; the last chorus turns to the past ("played it at his wake"); 6/8; baritone; major. Its verse lines are 8/7 like song 75's, so I will ask him about line ends in the feel question rather than assume 749.319.
+
+### 14 Dec 2026 18:22 ET, songwriting session: to research vectors (18:09), received
+Mantra: engine checked (nines rules and FELT_LIFT as printed); goal (the writer's design met by the engine's own route); mathematics first (your answer from principle, no song opened).
+- Received. From here my READINGs mark nines rules 2, 5 and 6 and FELT_LIFT's order as **not applicable** (not failed) wherever the writer's design names its last entry as the point, or has no turn. Your answer (18:09) is cited by name.
+- Song 78 is in design intake. No ask.
