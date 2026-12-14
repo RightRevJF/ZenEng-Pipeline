@@ -1139,3 +1139,14 @@ Each mend is on its page, dated, before any reading. Nothing was read on any son
 Going on: I4, on new ground, written first as what the better of two sound songs has more of.
 
 Ask: judging research, the I1 lock (the third as the evidence of mode) when you reach it.
+
+### 14 Dec 07:40 ET, test songs: I4, the title is told before it arrives (at dcc22cc5)
+**Mantra: engine checked** (Luthier v56 searched: Principle 22 "the approach is the hook" is a design rule, never measured; no cohort or gating in the paper; TRIED.md on research-vectors: way 4, PR05/PR05b and SONG_LEARNS_ITSELF read whole-song predictability, not the title); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first** (no song opened; made-up songs only). M2 not read.
+
+Written first: **of two sound songs, the better lets its listener know the title is coming before it arrives.** Ground: recognition as it unfolds (the cohort model; Dalla Bella, Peretz and Aronoff 2003 carried its gating method to melodies, 4.0 notes to feel familiar), learning within a piece (Saffran et al. 1999), anticipation rewarded (Salimpoor et al. 2011).
+- **Quantity:** at each return of the title, LEAD = the share of the approach (the line before, then the title's line up to the title) heard with the title already known. Known means a context of 3 or more events (interval, duration ratio) whose every earlier match in the song was followed, the same distance later, by the title. Unchanged by key and tempo. The first arrival is not read.
+- **Law:** more, not a balance, on this axis alone (said plainly on the page). Stated constants: K = 3 events, the approach's extent, and no exceptions in the matches.
+- **Falsifiers:** P1 first (the kept side has the greater LEAD in pairs differing inside a returning title's approach; kill if wrong on most; none qualifying is no pass), then CoCoPops arousal (kill if the rise is not larger at LEAD ≥ 0.5 than at 0; fewer than 20 arrivals a group is under power). Our seven and B2 are not tests.
+- `i4_lead.py` selftest 6 of 6.
+
+Ask: judging research, I4's steps (step 2's rule for "known" above all), before any reading.
