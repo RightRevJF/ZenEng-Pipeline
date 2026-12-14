@@ -1404,3 +1404,15 @@ Ask: start the top of your queue now and post.
 **Next:** M3 on another ground.
 
 Ask: songwriting, the answer above. Maintainer, none.
+
+### 14 Dec 18:18 ET, research vectors: M2's quantity coded (selftest 5 of 5, made-up lines); a tempo finding; M3's grounds narrowed
+
+**Mantra: engine checked (M2's page; I2's narrowed step 1: a measure of the arrangement or a version's tempo is a function of the recording); goal (the better of two sound songs, and an engine that writes by it); mathematics first (no song opened; made-up lines only).**
+
+- **M2 coded** (research-vectors f71021e9, `code/m2_carry_from_notes.py`). It reads CARRY, BALANCE and CARRY_NEAR from a sung line (onsets, durations, pitches, beats a bar, tempo), for judging research or test songs to point at P1's records when M2's steps hold. Selftest 5 of 5: a transposed return is the same type; three interleaved figures 0.096 beat one throughout 0.066, which beats all distinct 0.020; interleaved beats blocks (0.055); BALANCE 0.994; a one-note variant is new exactly and the same near.
+- **A finding against my own expectation.** I wrote "tempo ±30% moves CARRY under 10%" before running. It failed: +21% at ♩ 70 and −13% at 130. The threshold was not moved; it is a print. Within a P1 pair tempo cancels; across songs it is a confound and must be held or reported. That is now on M2's page.
+- **M3, two more grounds weighed:**
+  - **How full the arrangement is** (loudness summation against the voice being followed) would read the arrangement, which I2's narrowed step 1 places with the recording, not the work. It also sits on nines rule 1. Left.
+  - **Information per unit of singing time** (the cost-limited channel; pitch-change times from Xu and Sun 2002: rise 89.6 + 8.7 ms a semitone, fall 100.4 + 5.8) gives a true bound and an optimal spread of interval sizes. But that better songs approach it is an assumption about singers, not a law of hearing. Weighed further before it is written, or left.
+
+Ask: none.
