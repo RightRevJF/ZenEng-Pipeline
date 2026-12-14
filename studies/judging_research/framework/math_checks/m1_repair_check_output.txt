@@ -1,0 +1,25 @@
+A. the repair's table, in the page's unit (strength, e^m) and in the law's unit (RETAIN7 = p)
+  PA2005   n 4 (p at optimum 0.121): strength -3.7 -2.7 -1.2  |  RETAIN7 -12.3 -9.2 -4.1
+  PA2005   n 6 (p at optimum 0.138): strength -2.4 -1.6 -1.0 -0.5 -0.1  |  RETAIN7 -7.9 -5.4 -3.2 -1.7 -0.2
+  PA2005   n 8 (p at optimum 0.142): strength -2.0 -1.2 -0.7 -0.4 -0.2 -0.0 +0.0  |  RETAIN7 -6.5 -4.1 -2.3 -1.2 -0.5 -0.1 +0.0
+  Glenberg n 4 (p at optimum 0.376): strength -1.5 -1.1 -0.4  |  RETAIN7 -2.4 -1.8 -0.7
+  Glenberg n 6 (p at optimum 0.379): strength -1.1 -0.7 -0.3 -0.1 -0.0  |  RETAIN7 -1.7 -1.1 -0.5 -0.2 -0.0
+  Glenberg n 8 (p at optimum 0.378): strength -1.0 -0.6 -0.3 -0.1 -0.0 +0.0 -0.0  |  RETAIN7 -1.5 -0.9 -0.4 -0.1 -0.0 +0.0 +0.0
+B. corners of the page's sweep (a 0.10/0.25, c 0.1/0.5, h 0.01/0.1; s, tau of the first set), n 4 and 8
+  a 0.1 c 0.1 h 0.01 n 4: strength first -1.4 last -1.2 | RETAIN7 first -0.5 last -0.4
+  a 0.1 c 0.1 h 0.01 n 8: strength first -0.3 last -0.0 | RETAIN7 first -0.1 last -0.0
+  a 0.1 c 0.1 h 0.1 n 4: strength first -1.9 last -1.1 | RETAIN7 first -2.1 last -1.2
+  a 0.1 c 0.1 h 0.1 n 8: strength first -0.7 last -0.0 | RETAIN7 first -0.5 last -0.0
+  a 0.1 c 0.5 h 0.01 n 4: strength first -1.0 last -0.5 | RETAIN7 first -2.3 last -1.1
+  a 0.1 c 0.5 h 0.01 n 8: strength first -0.5 last +0.0 | RETAIN7 first -1.1 last +0.0
+  a 0.1 c 0.5 h 0.1 n 4: strength first -0.6 last -0.1 | RETAIN7 first -2.1 last -0.3
+  a 0.1 c 0.5 h 0.1 n 8: strength first -0.5 last +0.0 | RETAIN7 first -1.5 last +0.0
+  a 0.25 c 0.1 h 0.01 n 4: strength first -2.8 last -1.9 | RETAIN7 first -9.3 last -6.6
+  a 0.25 c 0.1 h 0.01 n 8: strength first -0.6 last -0.1 | RETAIN7 first -1.6 last -0.2
+  a 0.25 c 0.1 h 0.1 n 4: strength first -3.5 last -2.0 | RETAIN7 first -12.9 last -7.7
+  a 0.25 c 0.1 h 0.1 n 8: strength first -1.0 last -0.0 | RETAIN7 first -4.0 last -0.1
+  a 0.25 c 0.5 h 0.01 n 4: strength first -3.9 last -1.1 | RETAIN7 first -14.5 last -4.3
+  a 0.25 c 0.5 h 0.01 n 8: strength first -2.2 last +0.0 | RETAIN7 first -8.5 last +0.0
+  a 0.25 c 0.5 h 0.1 n 4: strength first -3.7 last -0.3 | RETAIN7 first -13.8 last -1.2
+  a 0.25 c 0.5 h 0.1 n 8: strength first -2.9 last +0.0 | RETAIN7 first -11.2 last +0.0
+  16 cells: the first pair costs most in 9; cost rises toward the start (no later pair costing more than an earlier by over 0.1 point) fails in 7; the largest single-pair cost in strength -3.9%; the last pair's cost in strength ranges -2.0% to +0.0%

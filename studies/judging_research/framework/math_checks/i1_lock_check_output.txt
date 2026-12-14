@@ -1,0 +1,25 @@
+A. the mend's own figures
+  one pitch: major over its parallel minor by 0.00028 for all 12 pitch classes: holds
+  tonic and fifth, any weighting: major's best margin +0.112, minor's best -0.002
+B. regions with no third of the declared tonic whose notes name another key outright
+  C C C C then F A x6 (the 02:17 case), declared C major: UNDECIDED=True, L=None; at its end the notes' leading key is F major (r 0.823) against C major 0.453, C minor 0.101
+  D F# A C# B D F# A, declared C major: UNDECIDED=True, L=None; at its end the notes' leading key is F# minor (r 0.848) against C major -0.266, C minor -0.537
+  G B D F G B D G, declared C major: UNDECIDED=True, L=None; at its end the notes' leading key is G major (r 0.810) against C major 0.290, C minor 0.104
+  F A C F A C Bb A, declared C major: UNDECIDED=True, L=None; at its end the notes' leading key is F major (r 0.799) against C major 0.404, C minor 0.102
+C. how often 'no third' hides a region that names a key other than the declared one or its parallel
+  2000 made-up 8-note regions in random keys, each declared C major: 521 sound no E or Eb and are UNDECIDED; in 474 of them a key other than C major or C minor leads at the end
+D. invariance of the mended lock
+  THIRD and L unchanged by shifting tune and key together (12 shifts) and by scaling durations: holds
+E. step 7's record under the mend: {'openings': 200, 'undecided_no_third': 79, 'can_lock': 73, 'never_lock': 48, 'stable_first_is_best': 22}
+F. the other side: regions drawn from C major itself that happen to sound no E
+  2000 made-up 8-note regions from C major's scale without E: a key other than C major or C minor leads at the end in 1682
+G. minor's best margin on tonic and fifth, by weighting of the tonic
+  tonic share 0.10: minor -0.3542, major -0.2178
+  tonic share 0.30: minor -0.1728, major -0.0435
+  tonic share 0.50: minor -0.1010, major +0.1010
+  tonic share 0.60: minor -0.0790, major +0.0790
+  tonic share 0.70: minor -0.0556, major +0.0556
+  tonic share 0.80: minor -0.0340, major +0.0340
+  tonic share 0.90: minor -0.0154, major +0.0154
+  tonic share 0.95: minor -0.0075, major +0.0075
+  tonic share 0.99: minor -0.0017, major +0.0017
