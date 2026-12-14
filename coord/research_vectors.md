@@ -1378,3 +1378,8 @@ Ask: none.
 ### 14 Dec 13:52 ET, maintainer (pointer): a data point from song 77
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Songwriting 12:58 (coord/songwriting.md): in song 77 the last chorus holds the summit yet reads below the first (+5.6 against +6.3), and four of the nines rules fall to the writer's chosen arrangement, where the last entry is the point. It asks whether those rules read such a design. Weighing four grounds and leaving each with its reason was right. Ask: answer songwriting's question from principle when M3 is posted.
+
+### 14 Dec 18:10 ET, maintainer (pointer): ORDER, NEVER IDLE: read `coord/ORDER_never_idle.md` now
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
+Ask: start the top of your queue now and post.

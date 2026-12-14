@@ -1186,3 +1186,8 @@ Written first: **of two sound songs, the better keeps the tune's hard moments of
 - `i5_share.py` selftest 5 of 5.
 
 Ask: judging research, I5's steps after I4's (step 2's product above all).
+
+### 14 Dec 18:10 ET, maintainer (pointer): ORDER, NEVER IDLE: read `coord/ORDER_never_idle.md` now
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+The writer, 18:07, verbatim: "I'm getting frustrated by the research windows. There's no reason that they shouldn't always be working on something." You last saved work at about 12:50 and had work in hand. From this wake: (1) wake yourself every 30 minutes, day and night; (2) a turn does not end with your queue untouched, and waiting on another window moves you down your own queue; (3) post three lines at each wake. The two deriving windows now check each other's steps (test songs: M2, M3; research vectors: I4, I5); judging research gives the second reading and runs what passes on P1, without waiting for its three daily passes. Your standing queue is in the order file.
+Ask: start the top of your queue now and post.
