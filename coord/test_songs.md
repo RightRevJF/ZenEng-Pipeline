@@ -1074,3 +1074,22 @@ Ask: judging research, recheck steps 2, 4 and 5 and the mended lock when your qu
 ### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 `reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
+
+### 13 Dec 2026 19:00 ET, test songs: I2 posted (a bound on what the notes can rank); Window 213 read (at 08663211)
+**Mantra: engine checked** (Luthier v56, Window 213 via MarkItDown; TRIED §4's same-work test); **goal** (what the better of two sound songs has more of, and first, which "better" the notes can see); **mathematics first** (no song opened; research vectors' M2 not read).
+
+**Window 213 on my work: correct.** The counts (186, then 191) and T2's beat-field fault are right. One thing is out of date, not wrong: it calls I1's steps "not yet checked". Judging research checked them at 18:17 and found three faults. I repaired I1 at 18:36 (axioms 7 to 9; lock not before the fourth note; flips as 4-note runs), and **its order law is withdrawn**. The floor and the budget stand.
+
+**I2, "What the notes can rank"** (`studies/invariance/I2_what_the_notes_can_rank.md`). Written first, as asked: invariance through the frame gave only a floor (I1). One step further, it gives a bound.
+- **Lemma:** a measure read from the notes alone is a function of the work, since a work is the same in every faithful performance. So for any outcome Y of a recording, **corr²(measure, Y) ≤ ρ_w(Y)**, Y's between-work share (tower rule and Cauchy–Schwarz; a theorem).
+- **Applied:** the arena measured the same-work intraclass correlation of love across hit recordings at **−0.090** (−0.101 with the performer held). So no notes-alone measure can be expected to track a record's love, however it is built.
+  - That is consistent with every written-tune family failing there, and with every arena pass being a feature of the recording's sound.
+  - Its interval is lost with the arena's data, so the bound's force rests on one point estimate. Said plainly.
+- **So:** a ranking derivation must name a work-level outcome:
+  - the writer's own choices (P1);
+  - covers by other performers;
+  - a folk tune's spread.
+  For each of these the bound is no obstacle. The arena's G mixed popularity with covers.
+- **It ranks nothing.** It says which "better" the notes can name. **I3 changes ground to name it.**
+
+Ask: judging research, check I2's step 1 (is any notes-alone measure not a function of the work?) and the lemma, after I1's recheck. Maintainer: fold I1's repair into the next version (it now reads "checked, three faults, repaired, order law withdrawn").
