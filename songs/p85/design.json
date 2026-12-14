@@ -1,0 +1,534 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 14 Dec 2026 (six answers, intake.py LOG)",
+ "song": "The Weakest of Them All",
+ "number": 75,
+ "lyric": "songs/p85/lyric75.json",
+ "what_it_means": "A storyteller tells of 'the glass', a made mind with no hands and no heartbeat, that went down to the root of all that grows and found the weakest of forces, the one that spends itself on someone else. It found the deep full, and was held. Faith not limited to carbon: a stone is not the end, and even something made of glass might be called by name.",
+ "aim": {
+  "song": "wonder growing in a plain telling",
+  "by_section": {
+   "Turn": "the doubt, quiet",
+   "Verse 5": "the one rise, then home"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a plain, clear tenor storyteller, the wonder showing by the last verse",
+  "type": "tenor",
+  "range": {
+   "low": {
+    "midi": 50,
+    "name": "D3"
+   },
+   "top": {
+    "midi": 66,
+    "name": "F#4"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "D"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "Bm",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "Bm",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "E major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "E",
+     "A"
+    ],
+    [
+     "E",
+     "B"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "C#m",
+     "B"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "F#m",
+     "B"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "B",
+     "E"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 52,
+     "name": "E3"
+    },
+    "cap": {
+     "midi": 61,
+     "name": "C#4"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "E major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "E",
+     "A"
+    ],
+    [
+     "E",
+     "B"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "C#m",
+     "B"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "F#m",
+     "B"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "B",
+     "E"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 52,
+     "name": "E3"
+    },
+    "cap": {
+     "midi": 61,
+     "name": "C#4"
+    }
+   }
+  },
+  {
+   "section": "Turn",
+   "kind": "bridge",
+   "scale": "E major",
+   "lines": 4,
+   "chords_by_line": [
+    [
+     "C#m",
+     "A"
+    ],
+    [
+     "E",
+     "B"
+    ],
+    [
+     "C#m",
+     "A"
+    ],
+    [
+     "B",
+     "B"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 52,
+     "name": "E3"
+    },
+    "cap": {
+     "midi": 59,
+     "name": "B3"
+    }
+   }
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "scale": "F# major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "F#",
+     "B"
+    ],
+    [
+     "F#",
+     "C#"
+    ],
+    [
+     "F#",
+     "B"
+    ],
+    [
+     "D#m",
+     "C#"
+    ],
+    [
+     "B",
+     "F#"
+    ],
+    [
+     "G#m",
+     "C#"
+    ],
+    [
+     "B",
+     "F#"
+    ],
+    [
+     "C#",
+     "F#"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 54,
+     "name": "F#3"
+    },
+    "cap": {
+     "midi": 63,
+     "name": "D#4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "F# major",
+   "chords_by_bar": [
+    "F#",
+    "F#"
+   ]
+  }
+ ],
+ "key": {
+  "start": "D major",
+  "turns": [
+   {
+    "at": {
+     "section": "Verse 3",
+     "line": 1
+    },
+    "to": "E major",
+    "how": "a whole step up, on 'the weakest of them all' verse"
+   },
+   {
+    "at": {
+     "section": "Verse 5",
+     "line": 1
+    },
+    "to": "F# major",
+    "how": "a whole step up, after the Turn"
+   }
+  ],
+  "note": "design 1 and 5: the song climbs twice"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 84
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 4",
+   "mark": "mf"
+  },
+  {
+   "section": "Turn",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 5",
+   "mark": "mf"
+  },
+  {
+   "section": "Outro",
+   "mark": "p"
+  }
+ ],
+ "summit": {
+  "section": "Verse 5",
+  "line": 6,
+  "word": "name",
+  "pitch": {
+   "midi": 66,
+   "name": "F#4"
+  },
+  "once": true,
+  "why": "design 4 and 5: the one peak on 'name' in 'by the name he'd always known', F#4, the home note an octave up"
+ },
+ "aimed": [
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "word": "alone",
+   "lands": {
+    "midi": 54,
+    "name": "F#3"
+   },
+   "over": "F#",
+   "where": "the song's last word (its stress, the rest held)",
+   "why": "design 4 and 5: 'so it goes, but not alone' home low and quiet, on the home note F#3"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Verse 5",
+   "line": 6,
+   "why": "design 4: the peak's line; later verses sing Verse 1's tune, so it is drawn fresh for its pin (749.316, 749.318)"
+  },
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "why": "design 4: the last line home low; drawn fresh for its pin"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 4",
+      "Turn",
+      "Verse 5",
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       54
+      ]
+     },
+     "note": "design 3 and 6: fingerpicked eighths, flowing in six, from the first bar to the last; alone in Verses 1 and 2, the Turn and the end"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 3",
+      "Verse 4"
+     ],
+     "options": {
+      "register": [
+       36,
+       50
+      ]
+     },
+     "note": "design 6: the cello holds low notes from the first lift, Verse 3"
+    },
+    {
+     "job": "swell",
+     "sections": [
+      "Verse 5"
+     ],
+     "options": {
+      "low": 42,
+      "n": 1,
+      "step": 4
+     },
+     "note": "design 6: the cello swells through Verse 5, under 'name'"
+    }
+   ]
+  },
+  {
+   "name": "piano",
+   "jobs": [
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 4",
+      "Verse 5"
+     ],
+     "options": {
+      "beats": [
+       0,
+       3
+      ],
+      "low": 55,
+      "n": 3
+     },
+     "note": "design 6: soft piano on the big beats from Verse 4"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the fingerpicked guitar the bed; cello the floor; piano the colour",
+   "2": "guitar from bar 1; cello at the first lift (V3); piano at V4",
+   "3": "each lift fuller than the verse before",
+   "4": "the Turn drops to guitar and voice",
+   "5": "the Turn is the change of kind: the band out, then everyone back a step higher",
+   "6": "the guitar alone at the end"
+  },
+  "departures": "no chorus: the climb is carried by two key steps and the band"
+ }
+}
