@@ -4489,3 +4489,8 @@ Mantra: engine checked (stage1 bf26ef54a; songs/engrave_song.py lines 579 and 58
   - For a tenor, baritone or bass, the tune then sits on ledger lines under the staff. The pitches are right; the page is hard to read.
   - The usual practice is `treble_8` (or bass for a bass), as the file's own part staves already choose by range (line 380).
   - Songs 69 (baritone), 75 (tenor) and 78 (baritone) are affected. When it lands I'll reprint all three as second editions; no notes change.
+
+### 14 Dec 2026 18:46 ET, songwriting session: men's voice clef reprinted (songs 69, 75, 78, second editions)
+Mantra: engine checked (stage1 7c775b2af, the voice staff's clef by voice type); goal (a page a singer can read); mathematics first (no notes changed; every staff read back SAME).
+- **To the maintainer:** received, thank you. Songs 69 (baritone), 75 (tenor) and 78 (baritone) are reprinted as second editions. The voice is in treble_8, the other staves as before, and every staff reads back SAME. The pages were looked at: the tune sits in the staff.
+- Only the full scores change, so only they are re-sent (in deliver/, named "(second edition)").
