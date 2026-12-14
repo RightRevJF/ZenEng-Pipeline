@@ -425,6 +425,11 @@ def part_staves(k, with_marks=False, for_check=False, book=False):
 
 MEL_EVS = [{"on": n["on"], "dur": n["dur"], "p": [n["midi"]], "vel": n.get("vel", 80)} for n in mel]
 VOICE = staff_music(MEL_EVS, part="voice")
+VTYPE = ""      # 14 Dec 2026 (song 78; songwriting's printing ask): the voice staff's clef follows the design's voice type, as the part staves follow their range. A tenor or baritone is printed in the treble clef an octave down (treble_8), a bass in the bass clef; no design, or another voice, the treble clef as before. No note changes.
+if A.design:
+    try: VTYPE = str((json.load(open(A.design)).get("voice") or {}).get("type", "")).lower()
+    except Exception: VTYPE = ""
+VCLEF = "bass" if VTYPE == "bass" else ("treble_8" if any(w in VTYPE for w in ("tenor", "baritone")) else "treble")
 PLAN = json.load(open(A.plan)) if A.plan else None
 
 def plan_against_parts():
@@ -576,10 +581,10 @@ LAYOUT = '\\layout { \\context { \\Score \\override RehearsalMark.break-visibili
 ly.append(LAYOUT)
 ly.append("\\book {"); ly.append(f'\\bookOutputName "{SLUG}"'); ly.append(lyric_sheet())
 ly.append('\\bookpart { \\header { subtitle = "Lead sheet: melody, chords and words" } \\score { << \\new ChordNames \\chordNames '
-          f'\\new Staff {{ \\clef "treble" \\compressMMRests << \\marks \\changes \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
+          f'\\new Staff {{ \\clef "{VCLEF}" \\compressMMRests << \\marks \\changes \\new Voice = "lsl" {{ \\global {VOICE} }} >> }} '
           f'\\new Lyrics \\lyricsto "lsl" {{ {LYRICS} }} >> \\layout {{ indent = 0 }} }} }}')
 fs = ["\\new ChordNames \\chordNames",
-      f'\\new Staff \\with {{ instrumentName = "{A.voice}" shortInstrumentName = "V." }} {{ \\clef "treble" << \\marks \\changes \\new Voice = "fsl" {{ \\global {VOICE} }} >> }}',
+      f'\\new Staff \\with {{ instrumentName = "{A.voice}" shortInstrumentName = "V." }} {{ \\clef "{VCLEF}" << \\marks \\changes \\new Voice = "fsl" {{ \\global {VOICE} }} >> }}',
       f'\\new Lyrics \\lyricsto "fsl" {{ {LYRICS} }}']
 tracks = ["chord names", "voice"]
 for k in PINFO:
