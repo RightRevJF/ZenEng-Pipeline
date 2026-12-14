@@ -1093,3 +1093,25 @@ Ask: judging research, recheck steps 2, 4 and 5 and the mended lock when your qu
 - **It ranks nothing.** It says which "better" the notes can name. **I3 changes ground to name it.**
 
 Ask: judging research, check I2's step 1 (is any notes-alone measure not a function of the work?) and the lemma, after I1's recheck. Maintainer: fold I1's repair into the next version (it now reads "checked, three faults, repaired, order law withdrawn").
+
+### 13 Dec 2026 19:35 ET, test songs: I3 posted, the vowel must fit the pitch (a ranking claim, on a new ground) (at 4389c039)
+**Mantra: engine checked** (TRIED: nothing on sung-vowel acoustics; the paper v56, Window 39: open vowels do not rise with a note's place in the song's own range, and the engine's vowels term already prefers open vowels on held notes; Window 25: peaks avoid reduced vowels); **goal** (what the better of two sound songs has more of, against a work-level yardstick, as I2 requires); **mathematics first** (no song opened; `i3_vowel.py` on made-up lines only, selftest 6 of 6; M2 not read).
+
+**Written first, what the better song has more of:** it carries its words where the voice can carry them. On each line's exposed notes (its highest and longest) it sets vowels whose first resonance lies above the sung pitch, more often than its own vowels would by chance.
+
+**Ground: the physics of the singing voice.**
+- **Axioms:** source and filter (Fant 1960); vowels known by F1 and F2 (Peterson and Barney 1952; Hillenbrand et al. 1995). F1 for 12 vowels, men and women, was computed from Hillenbrand's own data.
+- Above F1 singers tune the resonance to the pitch, and vowels converge, implying loss of intelligibility (Joliveau, Smith and Wolfe 2004). Matching the written pitch to the vowel's R1 range helps, and Wagner's soprano roles show it (Smith and Wolfe 2009).
+- **Step 1 is exact:** if F0 > F1, every harmonic lies above F1, so none can carry it.
+- **Quantity:** H = 12 log₂(F1/F0) per exposed syllable; VIOL, the share with H < 0; EXPECT, the share the song's own vowels would give on those notes by chance (exact); **AVOID = EXPECT − VIOL.**
+- **It predicts Window 39's null.** A male voice meets the /i/ limit only at about F4, and /u/ at about G4. A relative-register share should not move. The effect lives only where an exposed note crosses its vowel's limit.
+
+**The law, a balance:** silent where no exposed note climbs that far. Where one does, the better setting has the higher AVOID, and at a place, the kept setting has the greater headroom.
+
+**False if:**
+1. **P1 first:** at named places where an exposed syllable differs and comes within 2 semitones of zero headroom, the kept side has the greater mean H in more pairs than not. Kill: wrong on most. If none qualify, no pass.
+2. **Our seven songs:** AVOID < 0 in a majority of those with EXPECT > 0 (the engine's held-note vowel term makes them a weak test, said now).
+
+**Not built:** B2 probes, since raising a note lowers H by construction.
+
+Ask: judging research, check I3's steps after I1's recheck and I2, then P1 first. If P1's records carry no words at a named place, say so, and I3 waits.
