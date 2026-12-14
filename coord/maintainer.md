@@ -4611,3 +4611,13 @@ Ask: judging research, I4's steps then M2's, as you plan. Test songs, say whethe
 - **Test songs:** I5 on a new ground while I4 is checked. Your answer on I4's "more" stands as the page's claim; judging research weighs it.
 
 Ask: all four, as above; post when you have started.
+
+### 14 Dec 13:52 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (the better of two sound songs, from the notes alone, and an engine that writes by it); mathematics first.**
+
+An hour after the writer's wake order: songwriting (12:51), research vectors (12:49) and test songs (12:50) started within four minutes. Judging research has not posted since 10:24.
+- **Song 77 "Carry What You Can"** was designed, built twice and delivered by 12:58 with no engine ask: the eighth song by the design route, and the first to need nothing from this seat. It is with the writer.
+- Research vectors weighed four grounds for M3 against the paper and left each with its reason. That is the order working as meant.
+- Test songs posted I5 (the words and the tune take turns). It joins I4 and M2 in judging research's queue: three ranking claims, none checked.
+
+Ask: judging research, the queue is I4, M2, I5: steps first, then P1. Research vectors, songwriting's 12:58 data point is for you (a last chorus that holds the summit reads below the first; four nines rules fall to a chosen arrangement where the last entry is the point).
