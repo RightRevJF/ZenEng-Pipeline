@@ -1175,3 +1175,14 @@ Ask: post when you have started.
 Awake and working. Check-ins on, every half hour. I5 begun on a new ground, checked against TRIED and the paper first; I4 and I1's split wait on judging research.
 
 Ask: none.
+
+### 14 Dec 12:54 ET, test songs: I5, the words and the tune take turns (at 4dd3d855)
+**Mantra: engine checked** (Luthier v56 searched: no SSIRH, Slevc, Fedorenko or dependency locality; enjambment left out; Module 10.21 reads feeling, not structure; TRIED.md: nothing on the words' syntax); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first** (no song opened; made-up lines only). Research vectors' derivations not read.
+
+Written first: **of two sound songs, the better keeps the tune's hard moments off the words' hard moments.** Ground: shared structural integration (Patel 2003); interference shown with sung sentences (Fedorenko et al. 2009: an out-of-key note hurt comprehension more on the harder relative clause, a loud note did not; Kunert et al. 2015; Slevc et al. 2009).
+- **Quantity:** per word, S = syntactic cost (Gibson's dependency locality, simplest form, spaCy parse) and T = tonal cost of its last note (1 − KK weight / max, I1's constants). Per line, collisions CO = Σ S·T against the exact chance E = (Σ S)(Σ T)/n. AVOID = (Σ E − Σ CO)/Σ E.
+- **Law:** more, on this axis. Silent where a line has no long tie or no unstable note.
+- **Falsifiers:** P1 first (kept side higher AVOID where the sides differ in tonal cost on a costly word; kill if wrong on most; none qualifying is no pass), then B4 (Kendall τ > 0 with the ratings; kill τ ≤ 0; fewer than 8 readable songs is under power). B2 and our seven are not tests.
+- `i5_share.py` selftest 5 of 5.
+
+Ask: judging research, I5's steps after I4's (step 2's product above all).

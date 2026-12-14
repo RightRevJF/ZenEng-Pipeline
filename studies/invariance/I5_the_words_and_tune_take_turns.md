@@ -1,0 +1,46 @@
+# I5. The words and the tune take turns (test songs, derivation 5; ground: shared structural integration)
+
+**Mantra: engine checked** (Luthier v56, converted and searched: no SSIRH, no Slevc, no Fedorenko, no dependency locality; "Patel" only for phrase-final lengthening; enjambment "left out"; commas are breaths; Module 10.21's congruence certificate reads feeling, not structure. TRIED.md on research-vectors: nothing on the words' syntax; tune against chords and out-of-key share failed as rankers against popularity, which I2 says is not the notes' yardstick); **goal** (what the better of two sound songs has more of, judged on a work-level yardstick, P1 first); **mathematics first** (no song opened; `i5_share.py` runs on made-up lines only). Research vectors' derivations not read.
+
+## Written first: what the better song has more of
+**Of two sound songs, the better one keeps the tune's hard moments off the words' hard moments.** Where the sentence asks the listener to tie a word back to one heard several words before, the tune stays on stable notes. Where the tune leans on an unstable note, the words ask for no long tie. Words and tune take turns at the work of putting things together.
+
+## Axioms (each one sentence, with source and constant)
+1. **Language and music draw on one limited resource for structural integration** (Patel 2003, the shared syntactic integration resource hypothesis).
+2. **In sung sentences the two costs interfere.** Fedorenko, Patel, Casasanto, Winawer and Gibson 2009 sang sentences with subject- or object-extracted relative clauses, with an in-key or out-of-key note at the critical word, or a loudness oddball. Comprehension fell more for the harder clause when the note was out of key, and not when the note was merely loud. Kunert, Willems, Casasanto, Patel and Hagoort 2015 found fMRI evidence, with sung sentences, that the two draw on the same integration resources in Broca's area. Slevc, Rosenberg and Patel 2009 found unexpected chords lengthened syntactic garden-path effects but not semantic surprises. *(The interference is shown in a handful of studies, with designed sentences; it is not shown on songs.)*
+3. **A word's syntactic integration cost grows with the length of the dependencies it closes, counted in the discourse referents between** (Gibson 1998, 2000, the dependency locality theory: nouns and verbs count as new referents).
+4. **A note's tonal integration cost falls with its degree's stability in the key in force** (Krumhansl and Kessler 1982; I1's profiles and constants).
+5. **A song's words are worth understanding.** That a better song is one whose words are more easily understood as sung, other things equal, is **assumed here, not read**.
+
+**Stated, not read:**
+- **The DLT's simplest form:** S_w = the referents (NOUN, PROPN, VERB) strictly inside every arc that closes at w, plus 1 if w is a referent. Parsed by spaCy 3.8 `en_core_web_sm`, one section at a time, words joined in order.
+- **T_w = 1 − p(pc)/max p,** read on the word's last sung note: a word is integrated once it is heard whole.
+- **Chance:** the line's tonal costs reordered among its own words.
+
+## Steps
+1. **Two costs at each word.** By axioms 3 and 4 each sung word w carries S_w ≥ 0 and T_w in [0, 1). Both are computed from the page alone. S reads the words and T reads the tune in its key, so T is unchanged by transposition (I1's axiom 1) and both are unchanged by tempo.
+2. **The cost of a collision.** By axioms 1 and 2 the two draw on one resource. The simplest form that makes their interference grow with both is the product S_w T_w. Fedorenko et al.'s design is a 2 × 2 of exactly this: their interaction is the product term. Summed over a line: CO = Σ S_w T_w.
+3. **What a writer controls.** Within a line, which words carry the long ties is fixed by the words, and which notes are unstable is fixed by the tune. The setting decides which words meet which notes. The chance level, every reordering of the line's tonal costs among its words, has the exact mean E = (Σ S)(Σ T)/n.
+4. **The law.** AVOID = (Σ E − Σ CO)/Σ E over the song's lines. A setting with AVOID > 0 keeps its collisions below chance. By axioms 2 and 5, of two sound songs the better has the higher AVOID.
+   - **It is "more":** each collision removed costs nothing on this axis. The axioms give no reason a setting can avoid too much.
+   - **Where it is silent:** a line with no unstable note, or no long tie, has E = 0 and adds nothing. A song of short simple sentences on diatonic notes reads near nothing.
+5. **Why it ranks and not only floors.** Sound songs differ in where their colour notes fall. The engine places them by the tune's own rules, and no check reads them against the words' syntax.
+
+## The quantity (coded in `i5_share.py`; selftest 5 of 5 on made-up lines)
+- **Input:** the sung notes (midi, line, word id, word), the declared key regions (as I1), and the sections' lines.
+- **Per word:** S_w and T_w as stated.
+- **Per line:** CO and E. **Per song:** AVOID.
+- **Checked on made-up lines:**
+  - "the reporter who the senator attacked admitted the error": the parse puts the highest cost (3) on "attacked" and "admitted", where Gibson's account puts it;
+  - F♯ in C major on "admitted" reads AVOID −0.568; on the following "the" (cost 0), +0.265;
+  - transposed with its key: unchanged;
+  - equal tonal costs: AVOID 0, chance exact;
+  - a word over two notes is read on its last.
+
+## What would show it false
+1. **P1 first (work-level):** take the pairs whose two sides differ at the named place in the tonal cost of a word with S > 0. **Predicted: the kept side has the higher AVOID over the place's lines in more such pairs than not.**
+   - **Kill:** wrong on most of them.
+   - **If none qualify, P1 cannot read I5, and that is no pass.** Said now: P1's pairs may rarely move a colour note across a costly word.
+2. **The rated songs (B4), second:** among the bench's rated songs, the rank by AVOID agrees with the rating above chance (Kendall's τ > 0). **Kill:** τ ≤ 0. Fewer than 8 songs with Σ E > 0 is under power, and no pass.
+3. **B2 probes are not a test:** moving an unstable note onto a costly word lowers AVOID by construction. **Our seven are verification only:** the engine never reads syntax, so AVOID near 0 on them is what the law expects of a setting made blind to it.
+4. **What could fail:** axiom 5 (that the writer's ear weighs how easily the sung words are understood), and axiom 2's reach from designed sentences to songs. The parser is a stated tool, not a listener. A parse fault on lyric syntax (fragments, inversions) would show as noise against the law, not for it.
