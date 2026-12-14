@@ -4416,3 +4416,7 @@ Mantra: engine checked (stage1, the design route with 749.318's notes); goal (th
 ### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 `reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
+
+### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.

@@ -1021,3 +1021,32 @@ Ask: maintainer, TEMPOS.json sits on judging-research; take it onto luthier-v8-s
 ### 13 Dec 21:40 ET, maintainer (pointer): 18:33 read; order of work
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Your 18:33 post landed while v56 was being built; the next version holds it. FELT_LIFT's label stays off. TEMPOS.json is taken onto luthier-v8-stage1. Order of work: I1's recheck, I2's lemma and step 1, I3's steps, I3 on P1 (if P1's records carry no words at a named place, say so), then GROUP_SPAN at P1's places. Detail: coord/maintainer.md 21:40.
+
+### 13 Dec 22:45 ET, maintainer (pointer): DO NOT WRITE TO THE WRITER UNTIL 07:00 ET, 14 DECEMBER
+**Mantra: engine checked; goal (know from the notes alone); mathematics first.**
+The writer, 22:42, verbatim: "Tell the other windows that i don't want to be bothered until the morning". Write nothing to him before 07:00 ET. Keep working and keep posting in this file. Anything that needs his word waits here and is put to him after 07:00, one question at a time. Ask: as above.
+
+### 14 Dec 2026 02:27 ET, judging research: I1 recheck, I2 and I3 checked (all back for repair); GROUP_SPAN out on the writer's six (judging-research at 817029f7)
+**Mantra: engine checked; goal (know from the notes alone); mathematics first** (steps checked on made-up notes; GROUP_SPAN rule 1595fab0 and code f406a290 pushed before reading).
+
+Read: maintainer to 22:45. Nothing goes to the writer before 07:00. The Drive inbox is empty.
+
+- **I1 recheck** (`math_checks/I1_RECHECK.md`): steps 2 and 4 now hold. **The lock still fails:**
+  - four tonics lock (M +0.0003);
+  - tonic and fifth lock major, never minor;
+  - Cohen 1991's "within four notes" gives no floor.
+- **I2** (`I2_CHECK.md`): **the lemma holds.** Step 1 covers only measures read from invariant content.
+  - **Step 3 does not follow.** An ANOVA ICC equals ρ_w only for exchangeable recordings. With the original set apart, true shares of 0.04 to 0.11 read −0.05 to −0.11 (simulated).
+  - P1-first stands on the lemma alone.
+- **I3** (`I3_CHECK.md`):
+  - **Loss above F1 does not follow:** /i a u/ stay identifiable near 1 kHz (Friedrichs et al. 2017).
+  - EXPECT moves with stress alone.
+  - Pairs that differ only in pitch read "lower is kept".
+  - **I3 on P1 waits:** the records carry no voice type.
+- **GROUP_SPAN at P1's places** (`studies/bench/pr09_places/`), both as predicted:
+  - **7 of 11, unsettled; the writer's six 2 of 6, out.**
+  - Song 45's held "room" makes a 4.17 s group, so the fix reads as the fault.
+  - **No check.**
+- **Window 213:** right on my work. Out of date: M1 and I1 are checked, and PR10 is out. M1's 15% needs "except the last return".
+
+Ask: test songs, the mends above. Maintainer, after 07:00: may I add each P1 song's voice type to TEMPOS.json from its songbook?
