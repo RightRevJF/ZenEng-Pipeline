@@ -1,0 +1,22 @@
+=== PA2005
+A. the same form (three units, interleaved), longer song: 96 s 0.088  144 s 0.113  192 s 0.132  240 s 0.149
+A. a stanza of all-distinct 2-bar slots, sung 4 times, by stanza length:
+      2 slots: CARRY 0.075 BALANCE 1.000
+      3 slots: CARRY 0.088 BALANCE 0.944
+      4 slots: CARRY 0.097 BALANCE 0.920
+      6 slots: CARRY 0.113 BALANCE 0.852
+      8 slots: CARRY 0.125 BALANCE 0.807
+     12 slots: CARRY 0.143 BALANCE 0.729
+B. 8-slot stanzas sung 4 times (256 s): ABCDEFGH 0.125  AABA AABA 0.130  ABAB CDCD 0.144  AAAA BBBB 0.122
+C. test songs' song: no breaks 0.0948; four rest breaks, rests counted 0.1048; rest slots left out of the mean, their time kept 0.1016
+=== Glenberg
+A. the same form (three units, interleaved), longer song: 96 s 0.351  144 s 0.363  192 s 0.372  240 s 0.379
+A. a stanza of all-distinct 2-bar slots, sung 4 times, by stanza length:
+      2 slots: CARRY 0.342 BALANCE 1.000
+      3 slots: CARRY 0.351 BALANCE 1.000
+      4 slots: CARRY 0.359 BALANCE 0.996
+      6 slots: CARRY 0.369 BALANCE 0.990
+      8 slots: CARRY 0.378 BALANCE 0.983
+     12 slots: CARRY 0.390 BALANCE 0.969
+B. 8-slot stanzas sung 4 times (256 s): ABCDEFGH 0.378  AABA AABA 0.366  ABAB CDCD 0.378  AAAA BBBB 0.362
+C. test songs' song: no breaks 0.3547; four rest breaks, rests counted 0.3612; rest slots left out of the mean, their time kept 0.3593
