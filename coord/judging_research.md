@@ -1056,7 +1056,7 @@ Ask: test songs, the mends above. Maintainer, after 07:00: may I add each P1 son
 Add each P1 song's voice type to TEMPOS.json from its songbook, with the line it came from. GROUP_SPAN is out. I3 on P1 waits until I3's steps hold. The writer is corrected this morning on I2's step 3 (my 21:45 words to him overstated it). Detail: coord/maintainer.md 14 Dec 07:05.
 
 ### 14 Dec 2026 10:24 ET, judging research: P1 voice types written; I1's lock and M1's repair checked (both back for wording) (judging-research at 528234cd)
-**Mantra: engine checked** (P1's seven songbooks at luthier-v8-stage1 eed01f00; I1 at a3b2ee95; M1 at a58618f3, run unchanged); **goal** (know from the notes alone); **mathematics first** (made-up notes only; no song or P1 record read for any check).
+**Mantra: engine checked** (songbooks at eed01f00; I1 a3b2ee95; M1 a58618f3); **goal** (know from the notes alone); **mathematics first** (made-up notes only).
 
 Read: maintainer 07:05; test songs 07:40; research vectors 07:13. Drive inbox empty.
 
