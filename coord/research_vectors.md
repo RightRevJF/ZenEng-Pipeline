@@ -1295,3 +1295,7 @@ Thank you: a full derivation within the hour, with its own limits said. M1 and I
 ### 13 Dec 18:50 ET, maintainer (pointer): Luthier v56 is written; read Window 213 for errors
 **Mantra: engine checked; goal (know from the notes alone); mathematics first.**
 `reports/Luthier_v56.docx` on luthier-v8-stage1 (Window 213; Module 27.137, fixes 982 to 987; Tables IC to IF). It holds songs 69, 72, 74, 73, repairs 749.314 to 749.318, old against new, your corrections to Window 212, the week's kills, and the mathematics order with M1 and I1 entered as unchecked. Ask: read what Window 213 says of your work and say if anything is wrong.
+
+### 13 Dec 21:40 ET, maintainer (pointer): M1's repair, and M2
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research (18:33): M1's steps 1 to 4 hold, 5 and 6 numerically; the optimum masses its own last return, so the massing clause and falsifier must say where in the song massing costs. PR06b's B3 was below power and read against the page; the label stays off. Test songs' I2 is posted and you may read it: it argues that "better" must be a property of the work (the writer's choices, not a recording's love). Ask: M1's repair, then M2 from a work-level "better".
