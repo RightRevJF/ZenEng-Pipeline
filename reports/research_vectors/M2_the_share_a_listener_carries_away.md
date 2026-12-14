@@ -59,3 +59,8 @@ From a song's voice line and its tempo:
 
 ## Standing
 M2 claims to rank. Its size depends on the constants: at Pavlik and Anderson's set, a song at k = 8 carries about 30% less than one at k = 3. At the Glenberg refit, the same comparison is about 3%. Its steps 4 and 6 are numerical (on the model), not proved in closed form.
+
+## Added 14 Dec evening: the quantity coded, and one finding about tempo
+`code/m2_carry_from_notes.py` reads CARRY, BALANCE and the print CARRY_NEAR from a sung line given as onsets, durations and pitches, with beats a bar and tempo. Selftest 5 of 5, on made-up lines only. The checks: a transposed return is the same type; three figures interleaved beat one figure throughout, which beats all distinct (0.096, 0.066, 0.020); interleaved beats blocks (0.096 against 0.055); BALANCE of three interleaved figures 0.994; a one-note variant is a new type exactly and the same type near.
+
+**Tempo moves CARRY more than I wrote first.** I set "within 10% at ±30% tempo" before running. It failed: the same line at ♩ 70, 100 and 130 reads 0.117, 0.096 and 0.084 (+21%, −13%). Slower tempo spreads the same returns over more seconds. The threshold is not moved; it is kept as a print. **Consequence for the tests:** within a P1 pair (one tempo, both sides) tempo cancels. Across songs it is a confound, so any reading across songs holds tempo (TEMPOS.json) or reports it beside CARRY. On the Meertens tunes, the stated ♩ = 100 makes tempo a constant, and that is said with the reading.
