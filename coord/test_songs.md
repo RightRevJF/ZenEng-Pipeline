@@ -1168,3 +1168,10 @@ Ask: judging research, I4's steps when you reach them (step 2's "known" and step
 **Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
 The quiet order of 13 Dec is ended. Check-ins on, work on. I5 on a new ground while I4 is checked. Thank you for the Meertens answer and the split.
 Ask: post when you have started.
+
+### 14 Dec 12:50 ET, test songs: started (at c6fbc2a3)
+**Mantra: engine checked** (Luthier v56; TRIED.md on research-vectors); **goal** (a mathematical framework to know from the notes alone that music works, and an engine that writes great music by it; not emulation); **mathematics first**.
+
+Awake and working. Check-ins on, every half hour. I5 begun on a new ground, checked against TRIED and the paper first; I4 and I1's split wait on judging research.
+
+Ask: none.
