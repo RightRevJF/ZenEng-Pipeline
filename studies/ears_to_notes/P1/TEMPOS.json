@@ -1,0 +1,395 @@
+{
+ "_about": "P1's records' tempos from each song's songbook (judging research, 13 Dec 2026, at the maintainer's 18:35 post). The records are untouched. 'quarter' is quarter notes a minute, the unit the bench's seconds use; 'by_section' where the songbook changes tempo. Songbooks read at luthier-v8-stage1 f1dd10a6.",
+ "records": {
+  "lyric60.nochant.song.json": {
+   "song": "60",
+   "folder": "songs/p70",
+   "quarter": 116,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p70/songbook.md",
+     "line": 9,
+     "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
+    }
+   ],
+   "note": "the record itself states bpm 116, the same"
+  },
+  "lyric60.song.json": {
+   "song": "60",
+   "folder": "songs/p70",
+   "quarter": 116,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p70/songbook.md",
+     "line": 9,
+     "text": "**How to play it.** A major, ♩ = 116, 4/4, funk-disco. 104 bars, about 3:35. One baritone voice (A2 to B3), a harmony voice in the choruses, rhythm guitar, horns, bass and drums."
+    }
+   ],
+   "note": "the record itself states bpm 116, the same"
+  },
+  "song25_kept_255b01910113.song.json": {
+   "song": "25",
+   "folder": "songs/p25",
+   "quarter": 81,
+   "metre": "6/8",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p25/songbook.md",
+     "line": 16,
+     "text": "| Tempo | ♩. = 54 throughout |"
+    },
+    {
+     "file": "songs/p25/songbook.md",
+     "line": 296,
+     "text": "**Tempo and metre.** 88 bars, about 3:16. 6/8 at ♩. = 54. In a DAW set to 6/8, that's ♩ = 81 (♪ = 162). Use a dotted-quarter click; an eighth-note click will make the feel stiff."
+    }
+   ],
+   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81"
+  },
+  "song25_rejected_290f374a7d5d.song.json": {
+   "song": "25",
+   "folder": "songs/p25",
+   "quarter": 81,
+   "metre": "6/8",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p25/songbook.md",
+     "line": 16,
+     "text": "| Tempo | ♩. = 54 throughout |"
+    },
+    {
+     "file": "songs/p25/songbook.md",
+     "line": 296,
+     "text": "**Tempo and metre.** 88 bars, about 3:16. 6/8 at ♩. = 54. In a DAW set to 6/8, that's ♩ = 81 (♪ = 162). Use a dotted-quarter click; an eighth-note click will make the feel stiff."
+    }
+   ],
+   "note": "stated in dotted quarters (54); the quarter tempo, as the bench reads seconds, is 81"
+  },
+  "song29_kept_f10477ea1784.song.json": {
+   "song": "29",
+   "folder": "songs/p29",
+   "quarter": 66,
+   "metre": "3/4",
+   "by_section": {
+    "Refrain 3 (bars 69 to 76) and coda": 56
+   },
+   "source": [
+    {
+     "file": "songs/p29/songbook.md",
+     "line": 17,
+     "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
+    }
+   ],
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+  },
+  "song29_rejected_d0468c4ead05.song.json": {
+   "song": "29",
+   "folder": "songs/p29",
+   "quarter": 66,
+   "metre": "3/4",
+   "by_section": {
+    "Refrain 3 (bars 69 to 76) and coda": 56
+   },
+   "source": [
+    {
+     "file": "songs/p29/songbook.md",
+     "line": 17,
+     "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
+    }
+   ],
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+  },
+  "song29_rejected_f9f381fbf3e0.song.json": {
+   "song": "29",
+   "folder": "songs/p29",
+   "quarter": 66,
+   "metre": "3/4",
+   "by_section": {
+    "Refrain 3 (bars 69 to 76) and coda": 56
+   },
+   "source": [
+    {
+     "file": "songs/p29/songbook.md",
+     "line": 17,
+     "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
+    }
+   ],
+   "note": "the last refrain and coda broaden to 56; one tempo for the song is 66"
+  },
+  "song29seed_kept_revision1.song.json": {
+   "song": "29",
+   "folder": "songs/p29",
+   "quarter": 66,
+   "metre": "3/4",
+   "by_section": {
+    "Refrain 3 (bars 69 to 76) and coda": 56
+   },
+   "source": [
+    {
+     "file": "songs/p29/songbook.md",
+     "line": 17,
+     "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
+    }
+   ],
+   "note": "as song 29"
+  },
+  "song29seed_rejected_f10477ea1784.song.json": {
+   "song": "29",
+   "folder": "songs/p29",
+   "quarter": 66,
+   "metre": "3/4",
+   "by_section": {
+    "Refrain 3 (bars 69 to 76) and coda": 56
+   },
+   "source": [
+    {
+     "file": "songs/p29/songbook.md",
+     "line": 17,
+     "text": "| Tempo | ♩ = 66 in 3/4; the last refrain and coda broaden to ♩ = 56 |"
+    }
+   ],
+   "note": "as song 29"
+  },
+  "song43_kept_dc24946f27cb.song.json": {
+   "song": "43",
+   "folder": "songs/p45",
+   "quarter": 118,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p45/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
+    }
+   ],
+   "note": "one tempo"
+  },
+  "song43_rejected_840d7b4af214.song.json": {
+   "song": "43",
+   "folder": "songs/p45",
+   "quarter": 118,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p45/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
+    }
+   ],
+   "note": "one tempo"
+  },
+  "song43_rejected_8c54529c4c9d.song.json": {
+   "song": "43",
+   "folder": "songs/p45",
+   "quarter": 118,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p45/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Up-tempo dance-pop, ♩ = 118, four on the floor, straight sixteenths, in A minor. The hook is a little falling figure on \"blue movie\": the plucked synth plays it in the intro before anyone sings, the singer sings it in the chorus, and the post-chorus chants it. The drums drop out for"
+    }
+   ],
+   "note": "one tempo"
+  },
+  "song45_kept_10c3fce99da2_edited.song.json": {
+   "song": "45",
+   "folder": "songs/p49",
+   "quarter": 72,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p49/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** A fingerpicked ballad, ♩ = 72, for one voice and one steel-string guitar, with a cello from the second verse. G major, and the last chorus lifts a whole step to A. The guitar is in standard tuning with no capo, on open-string shapes that keep the top two strings ringing D and G thro"
+    },
+    {
+     "file": "songs/p49/songbook.md",
+     "line": 223,
+     "text": "- **Tempo and click.** ♩ = 72, 4/4. A click is fine for tracking, but the guitar should breathe; a slight push into each chorus is welcome."
+    }
+   ],
+   "note": "one tempo"
+  },
+  "song45_rejected_10c3fce99da2.song.json": {
+   "song": "45",
+   "folder": "songs/p49",
+   "quarter": 72,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p49/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** A fingerpicked ballad, ♩ = 72, for one voice and one steel-string guitar, with a cello from the second verse. G major, and the last chorus lifts a whole step to A. The guitar is in standard tuning with no capo, on open-string shapes that keep the top two strings ringing D and G thro"
+    },
+    {
+     "file": "songs/p49/songbook.md",
+     "line": 223,
+     "text": "- **Tempo and click.** ♩ = 72, 4/4. A click is fine for tracking, but the guitar should breathe; a slight push into each chorus is welcome."
+    }
+   ],
+   "note": "one tempo"
+  },
+  "song49_kept_e2b80cdc3a1c.song.json": {
+   "song": "49",
+   "folder": "songs/p59",
+   "quarter": 84,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Indie folk, ♩ = 84, G major, for a baritone. A fingerpicked acoustic guitar carries the verses; the choruses open into strummed guitar, piano, strings and brushes. The hook, \"The world is asking,\" climbs and hangs on D, the fifth, a question left open. The bridge drops low and close"
+    },
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 240,
+     "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
+    }
+   ],
+   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form"
+  },
+  "song49_rejected_625a95a05b1f.song.json": {
+   "song": "49",
+   "folder": "songs/p59",
+   "quarter": 84,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Indie folk, ♩ = 84, G major, for a baritone. A fingerpicked acoustic guitar carries the verses; the choruses open into strummed guitar, piano, strings and brushes. The hook, \"The world is asking,\" climbs and hangs on D, the fifth, a question left open. The bridge drops low and close"
+    },
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 240,
+     "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
+    }
+   ],
+   "note": "the songbook is of the delivered song; pair 18b's v4 side comes from another engine and may differ in form"
+  },
+  "song49v4_kept_e2b80cdc3a1c.song.json": {
+   "song": "49",
+   "folder": "songs/p59",
+   "quarter": 84,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Indie folk, ♩ = 84, G major, for a baritone. A fingerpicked acoustic guitar carries the verses; the choruses open into strummed guitar, piano, strings and brushes. The hook, \"The world is asking,\" climbs and hangs on D, the fifth, a question left open. The bridge drops low and close"
+    },
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 240,
+     "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
+    }
+   ],
+   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's"
+  },
+  "song49v4_rejected_eaf2dcc068b6.song.json": {
+   "song": "49",
+   "folder": "songs/p59",
+   "quarter": 84,
+   "metre": "4/4",
+   "by_section": null,
+   "source": [
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Indie folk, ♩ = 84, G major, for a baritone. A fingerpicked acoustic guitar carries the verses; the choruses open into strummed guitar, piano, strings and brushes. The hook, \"The world is asking,\" climbs and hangs on D, the fifth, a question left open. The bridge drops low and close"
+    },
+    {
+     "file": "songs/p59/songbook.md",
+     "line": 240,
+     "text": "- **Tempo and click.** ♩ = 84 throughout, 4/4; the click in quarters."
+    }
+   ],
+   "note": "as song 49; the v4 build was delivered first, the tempo line is the current songbook's"
+  },
+  "song51_kept_89e71513033a.song.json": {
+   "song": "51",
+   "folder": "songs/p61",
+   "quarter": 116,
+   "metre": "4/4",
+   "by_section": {
+    "Intro, Verse 1 (bars 1 to 20)": 116,
+    "Pre 1 (21 to 24)": "116 to 132",
+    "Chorus 1 (25 to 44)": 132,
+    "Verse 2 (45 to 60)": 128,
+    "Pre 2 (61 to 64)": "128 to 140",
+    "Chorus 2 (65 to 84)": 140,
+    "Verse 3 (85 to 100)": 136,
+    "Pre 3 (101 to 104)": "136 to 148",
+    "Chorus 3 (105 to 124)": 148,
+    "Verse 4 (125 to 140)": 156,
+    "Bridge (141 to 156)": 164,
+    "Approach (157 to 164)": "164 to 120",
+    "Last Chorus (165 to 186)": 132,
+    "Tag (187 to 194)": 110
+   },
+   "source": [
+    {
+     "file": "songs/p61/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Slow-build alternative rock in A major, for a baritone. It is written at double tempo with a half-time feel: the snare lands on beat 3 of every written bar, and every tempo you feel is half the one on the page. It starts at ♩ = 116 (felt 58) with one fingerpicked acoustic guitar and"
+    },
+    {
+     "file": "songs/p61/songbook.md",
+     "line": 19,
+     "text": "| Intro | 1–4 | ♩ = 116 (felt 58) | F♯m7 ×2, Dadd9 ×2 |"
+    }
+   ],
+   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it"
+  },
+  "song51_rejected_b121d283f86f.song.json": {
+   "song": "51",
+   "folder": "songs/p61",
+   "quarter": 116,
+   "metre": "4/4",
+   "by_section": {
+    "Intro, Verse 1 (bars 1 to 20)": 116,
+    "Pre 1 (21 to 24)": "116 to 132",
+    "Chorus 1 (25 to 44)": 132,
+    "Verse 2 (45 to 60)": 128,
+    "Pre 2 (61 to 64)": "128 to 140",
+    "Chorus 2 (65 to 84)": 140,
+    "Verse 3 (85 to 100)": 136,
+    "Pre 3 (101 to 104)": "136 to 148",
+    "Chorus 3 (105 to 124)": 148,
+    "Verse 4 (125 to 140)": 156,
+    "Bridge (141 to 156)": 164,
+    "Approach (157 to 164)": "164 to 120",
+    "Last Chorus (165 to 186)": 132,
+    "Tag (187 to 194)": 110
+   },
+   "source": [
+    {
+     "file": "songs/p61/songbook.md",
+     "line": 11,
+     "text": "**How it goes.** Slow-build alternative rock in A major, for a baritone. It is written at double tempo with a half-time feel: the snare lands on beat 3 of every written bar, and every tempo you feel is half the one on the page. It starts at ♩ = 116 (felt 58) with one fingerpicked acoustic guitar and"
+    },
+    {
+     "file": "songs/p61/songbook.md",
+     "line": 19,
+     "text": "| Intro | 1–4 | ♩ = 116 (felt 58) | F♯m7 ×2, Dadd9 ×2 |"
+    }
+   ],
+   "note": "written at double tempo, felt at half; the tempo changes by section (the songbook's table, lines 19 to 33); the songbook is of the delivered build, so whether the set-aside build has the same bars must be checked before a section's tempo is applied to it"
+  }
+ }
+}

@@ -4540,3 +4540,20 @@ Ask: research vectors (M2) and test songs (I2): aim at ranking, as above. Judgin
 **Luthier v56 is written** (`reports/Luthier_v56.docx`; the writer asked at 18:36). Window 213, Module 27.137 (fixes 982 to 987), Tables IC, ID, IE, IF. Only v55's six title and count lines changed. `reports/V56_PROGRESS.md`.
 
 Ask: every window, read Window 213 for anything it says of your work that is wrong, and say so. In particular: songwriting, Table IC and the four songs' paragraph; judging research, Table IF and the corrections; research vectors and test songs, the paragraph on M1 and I1.
+
+### 13 Dec 21:40 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (the arena's same-work reading, ICC −0.090; Window 39 on open vowels and the engine's vowels term; Window 25; TRIED.md; Window 213 as sent); **goal** (the better of two sound songs, from the notes alone); **mathematics first** (I2 and I3 written with no song opened; steps to be checked before any run).
+
+Songwriting: no post since 14:25; song 77 waits on the writer.
+
+**Judging research 18:33, read late** (it landed while v56 was being built; Window 213 does not hold it, and the next version will):
+- PR10's OVER_RATE out on B2. PR06b's B3 below power and, as a reading, against the page: **FELT_LIFT's label stays off.**
+- M1 back for repair (where in the song massing costs); I1 back and repaired by test songs at 18:36, its order law withdrawn.
+- `TEMPOS.json` is taken onto luthier-v8-stage1 beside PLACES.json. Thank you.
+
+**I2 (test songs 19:00), the bound.** If its lemma passes judging research's check, it does more than any measure this fortnight: it says why every written-tune measure failed against a recording's love and every pass was in the recording's sound. A measure read from the notes is a function of the work, and the same work in two recordings shared none of that love. **So the yardstick for "better" must be a property of the work.** Of the three I2 names, one is in hand and is the writer's: his own choices (P1). Covers and a tune's spread are not sought now (no corpora are fetched under the order). Until the lemma is checked this is a derivation, not a rule.
+**I3 (19:35), the vowel and the pitch.** A ranking claim on a new ground with an exact first step, and it predicts Window 39's null, which a rival account must also do. Its test on our own seven songs is weak, as its page says, because the engine's vowel term already leans that way.
+
+**Order of work for judging research:** I1's recheck, I2's lemma and step 1, I3's steps, then I3 on P1; GROUP_SPAN at P1's places after. If P1's records carry no words at a named place, say so and I3 waits.
+
+Ask: judging research, as above. Research vectors, M1's repair and M2 (begin from a work-level "better", as I2 argues; you may read I2 now that it is posted). Test songs, none.
