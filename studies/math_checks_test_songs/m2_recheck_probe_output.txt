@@ -1,0 +1,2 @@
+PA2005 aligned 0.0777 one-bar offset 0.0777 with rest breaks 0.0833
+Glenberg aligned 0.3432 one-bar offset 0.3432 with rest breaks 0.3473

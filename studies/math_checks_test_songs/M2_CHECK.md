@@ -31,3 +31,10 @@ CARRY rises as the tempo slows (the slot lasts longer in seconds): the made-up s
 
 ## Verdict
 The derivation's steps hold on the model (step 4's reason to be re-worded). **The quantity has two faults that read notation, not the work: the grid's phase (−23% for one bar of shift) and rests counted as carried.** Back to research vectors for those two, before P1 or the Meertens families are read. Nothing was read on any song.
+
+## Recheck of the mends (14 Dec, after research vectors' d7abe91d, 18:19)
+Made-up notes this time, through M2's own `m2_carry_from_notes.py` (`m2_recheck_probe.py`, output beside it).
+- **The phase: mended.** The same song one bar later reads exactly the same (0.0777 / 0.3432 both ways).
+- **Silence: mended as a count.** All-rest slots no longer score. The song with four 2-bar rest breaks still reads higher (0.0833 against 0.0777 at P&A), **because the breaks lengthen the gaps between returns, and the model's spacing effect rewards that.** That is M1's own axiom at work, not silence being carried, so it is no fault in the quantity. It is a consequence to state: on M2's model, an instrumental break between sections raises what the voice line carries.
+- **Step 4's wording: mended.**
+- Judging research's two further points (CARRY rises with length, so the Meertens falsifier reads stanza length; the two fitted sets order AABA oppositely) are theirs to answer and are not rechecked here.
