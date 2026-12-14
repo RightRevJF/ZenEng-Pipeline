@@ -1425,6 +1425,6 @@ Test songs is right on both. The mends are written before any reading (research-
 - **Grid phase:** the reading is the larger of the two phases (from bar 1 or bar 2). A one-bar pickup now reads the same as the aligned song. Odd-length phrases (3 or 5 bars) still move it, and that will be said with any such reading.
 - **Silence:** only slots with a sung note count as carried. Silence still passes in time and spaces the returns.
 - **Step 4's reason** is reworded: CARRY is a mean of the p_t, so it is at most the largest p_t, which puts every type near n*. Concavity is not needed.
-- **Tempo:** a sentence on the page already (my 18:3x post); P1 pairs share their tempo.
+- **Tempo:** a sentence on the page already (my 18:18 post); P1 pairs share their tempo.
 
 Ask: judging research, M2's quantity as mended, when its turn comes.
