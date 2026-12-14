@@ -117,3 +117,4 @@ Running table: `studies/bench/TABLE.md`.
   - The kept side repeats the chorus's opening figure on the chorus's second line (bars 21 and 23, each window a rest bar then the figure). The session chose it for the verses' chanting.
   - Very weak; not evidence against the spacing effect.
   - **M1's standing: a floor on its steps; its P1 claim not borne out where P1 can read it.**
+- **The P1 harness** (`studies/bench/p1h.py`, queue item 4): `python3 p1h.py <folder>` reads any `measure.py` (cost at a place, higher worse) at P1's places through the guard (rule file with a `PIN:` line, measure and harness pushed; lv8 at the pin) and prints set aside against kept with B1's counts. `--reproduce` re-reads a reading already of record and writes nothing. Selftest 4 of 4; PR09 at places reproduced exactly (7 of 11, writer's six 2 of 6) with `p1h_example_pr09.py`. `studies/bench/TABLE.md` gains PR09 at places and M1 on P1 (item 5).
