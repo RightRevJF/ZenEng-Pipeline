@@ -24,8 +24,8 @@ ALL = [f["section"] for f in form]
 FROM_C1 = ALL[ALL.index("Chorus 1"):ALL.index("Outro")]
 players = [   # design 6 (A), NINES_PARTS.md's entry ladder
     dict(name="acoustic guitar", jobs=[
-        dict(job="chord_on_beats", sections=ALL[:-1], options=dict(beats=[0, 2, 3, 5], low=48, n=4),
-             note="design 3 and 6: strummed, rolling in six, from the first bar; alone in Verse 1"),
+        dict(job="chord_on_beats", sections=ALL[:-1], options=dict(beats=[0, 1, 2, 3, 4, 5], low=48, n=4),
+             note="design 3 and 6: strummed, rolling in six, every eighth (build 2; build 1 struck four of the six), from the first bar; alone in Verse 1"),
         dict(job="chord_on_beats", sections=["Outro"], options=dict(beats=[0], low=48, n=4),
              note="design 6: one chord held under her last 'own'")]),
     dict(name="drums", jobs=[

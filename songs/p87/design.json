@@ -400,14 +400,16 @@
      "options": {
       "beats": [
        0,
+       1,
        2,
        3,
+       4,
        5
       ],
       "low": 48,
       "n": 4
      },
-     "note": "design 3 and 6: strummed, rolling in six, from the first bar; alone in Verse 1"
+     "note": "design 3 and 6: strummed, rolling in six, every eighth (build 2; build 1 struck four of the six), from the first bar; alone in Verse 1"
     },
     {
      "job": "chord_on_beats",
