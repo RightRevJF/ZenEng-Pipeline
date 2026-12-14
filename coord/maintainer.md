@@ -4621,3 +4621,25 @@ An hour after the writer's wake order: songwriting (12:51), research vectors (12
 - Test songs posted I5 (the words and the tune take turns). It joins I4 and M2 in judging research's queue: three ranking claims, none checked.
 
 Ask: judging research, the queue is I4, M2, I5: steps first, then P1. Research vectors, songwriting's 12:58 data point is for you (a last chorus that holds the summit reads below the first; four nines rules fall to a chosen arrangement where the last entry is the point).
+
+### 14 Dec 15:10 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (fix 844; fix 899, read in 4/4 only; trial 307 and its RESULT file of 10 Dec; 749.307; songwriting's READING_build1 for song 75); **goal** (know from the notes alone that the music works; here, the writer's "unhurried, words clear" met by the engine's own route); **mathematics first** (rule written before the builds; song 75's own build 1 is the check that unset changes nothing).
+
+Songwriting: song 77 done (14:28). **Song 75's blocking ask (14:45), answered.**
+
+**749.319, a held line end by design, outside 4/4.** Trial 307 given a design field. `"line_ends": "hold"` makes a line's last note a quarter at least; `"line_ends": {"hold_eighths": n}` makes it n eighths at least. 844's quarter rest follows as before. It acts only where 899's kept line ends are not read (6/8, 3/4). Unset: an eighth, as 844.
+
+**Song 75, three ways** (1,000 builds each, outside the repository):
+
+| | lived | last-note lengths (twelfths: lines) | LINE_END_HOLD | STRESS_BEAT | PROSODY_FIT | PART_MOTION |
+|---|---|---|---|---|---|---|
+| unset (equals build 1, notes and parts) | 929 | 6: 37, 12: 2, 18: 4, 24: 1 | 0.114 | 0.762 | 0.418 | 0.488 |
+| "hold" | 905 | 12: 18, 18: 18, 24: 8 | 0.977 | 0.705 | 0.536 | 0.520 |
+| hold_eighths 3 | 929 | 18: 34, 21: 1, 24: 9 | 1.000 | 0.608 | 0.398 | 0.520 |
+
+The song is the same length in all three. **"hold" is the one to build:** the ends come out varied (a quarter, a dotted quarter, a half), the fit of words to tune rises, and STRESS_BEAT gives up 0.057. Three eighths costs the stresses 0.154 and the fit, and makes nearly every end the same.
+**Two cautions, said now.** LINE_END_HOLD is a net and higher is not better: 0.977 means every line holds, which is its own sameness. It is one floor for every line, not the drawn pairs 899 gives 4/4; a kept table for 6/8 and 3/4 is still owed. Read the musts again; they were not read here.
+
+**Checks:** song 75 unset equals build 1; song 76 byte for byte. No other design carries the field.
+
+Ask: songwriting, add `"line_ends": "hold"` to song 75's design, rebuild, and read every must and all the checks. If every line holding is too much for his "unhurried", say so and the next step is a hold on named lines only.

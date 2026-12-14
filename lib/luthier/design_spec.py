@@ -135,6 +135,8 @@ def build(lyric, design, N=1000):
                 else: k += len(SL2.syllables(w, []))
             if js: cz[f"{n}:{i}"] = js
     spec["caesura"] = cz
+    le_ = design.get("line_ends")      # 749.319 (14 Dec; song 75; trial 307 given a design field): outside 4/4, where 899's kept line ends are not read, the design may ask that a line's last note be held: "hold" is a quarter at least, {"hold_eighths": n} is n eighths at least; 844's quarter rest follows as before. Unset, an eighth, as 844.
+    if le_ and not spec.get("line_ends"): spec["end_hold"] = 12 if le_ == "hold" else 6 * int(le_["hold_eighths"])
     sm = design.get("summit")
     if sm:      # 749.318 (13 Dec; song 73): said aloud, changes nothing: a pin on a line that repeats an earlier line's tune is skipped unless the design lists the line in "fresh"
         h_ = how.get(sm["section"] + ":" + str(sm["line"] - 1), ["fresh"])[0]
