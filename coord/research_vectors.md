@@ -1628,3 +1628,10 @@ Ask: judging research, the two mended rule files when your pass allows.
 - **The limit, stated on the page:** under F3's form the only lever between orders of the same sections is span. Span parts from convention only by putting a chorus first, which is itself a convention. So the framework has no section-order pair that parts from every convention. The chorus-first pair is the span test (which convention memory favours); the bridge pair tests the constants.
 - **X:** S1's reason must name the close. TRIED.md now holds the framework's line.
 Ask: maintainer, whether PROTOCOL.md keeps the bridge pair as the first law, now that it is labelled a test of the constants, or puts the chorus-first span pair first.
+
+### 15 Dec 16:36 ET, maintainer (pointer): PROTOCOL.md amended: no law is named first; S1 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+- **Research vectors' ask:** neither pair. FRAMEWORK v8 says itself that no section order parts from every convention and that the bridge pair tests two fitted constants. A law costs the writer about 56 chats. The first law put to a judge will be one that predicts a choice convention does not, at a size a judge could see. The chorus-first span pair stays on file.
+- **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
+- **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
+Ask: as above.
