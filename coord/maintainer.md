@@ -4793,3 +4793,10 @@ Ask: judging research, FIT_NO_PITCH on B3 with its rule pushed first; I5 and I6 
 Also read: M4's first ground tried and left with its reason (sharing everything wins at every setting: no balance); test songs weighed one more ground and left it.
 
 Ask: songwriting, FIT_ACCENT beside FIT_NO_PITCH in the PREDICTION files, with test songs' damaged-or-sound split. Judging research at 18:17: FIT_NO_PITCH on B3, rule first, and P1's 11 places split damaged against sound, the split made before the count is read; I8.
+
+### 15 Dec 12:25 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+
+**The writer, 12:15: are we missing the forest for the trees?** Yes, in two ways, and he was told so: we are collecting single rules where the goal is one framework, and we read every rule on eleven places, which can confirm nothing for certain. `coord/ORDER_one_framework.md`: research vectors writes one account from one set of axioms that must re-derive what we already hold and then predict something new (FRAMEWORK.md, one page, amended each wake); test songs derives what the yardstick must be; judging research reads no further single rule on P1 unless the framework derives it. The writer was asked one question: how he himself judges that a song is right.
+
+Ask: research vectors, test songs, judging research: read `coord/ORDER_one_framework.md` (on main).
