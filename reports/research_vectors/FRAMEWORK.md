@@ -44,9 +44,9 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 | the frame set (F4) | notes heard before the key is inferred | key-finding needs about a phrase (I1's constants) | **partly** |
 
 - **What follows without the constants:**
-  - **(a) A failed floor costs only its own units,** in proportion to its share of the song. So a fault in one line of a sound song costs that line's share, not the song (test songs' F, now written).
+  - **(a) A failed cue costs ℓ × f × R(u) at its own unit:** the unit's weight in what is held, not its share of the song (mended in v10, test songs' Y). A fault on a line that returns often costs more than the same fault on a line heard once.
   - **(b) Two cues missed on one unit cost less than the sum of their losses** (1 − (1 − ℓ₁)(1 − ℓ₂) < ℓ₁ + ℓ₂). That is sub-additive, a consequence of the product form. If a judge's or listeners' penalties for two faults on one line add up or more, the product form is wrong.
-  - **(c) For two sound songs, P = 1 at every unit and HELD is CARRY,** as before. So nothing here changes the judge's first law.
+  - **(c) HELD equals CARRY only where every cue is met at every unit.** A song that passes the floors as thresholds can still have P below 1 at some units (test songs' Y). So HELD ranks two songs by CARRY only where both meet every cue; elsewhere the cue terms enter.
 - **Owed, and said:** five loss constants. Each must come from listener data on speech or song, not from our songs. Until then the floors stay floors and HELD ranks only sound songs.
 
 ## What follows, item by item (v3 grades)
@@ -87,7 +87,19 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 - **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
 - **On held records** (CoCoPops, Hooktheory), by judging research when its pass allows. **Rule file: `rules/Pb_RULE.md`.** It tests F1's extension from the word to the section.
 
-## The one law the framework would put to the judge first (the maintainer's ask, 13:20; mended in v4 after test songs' H to J)
+## The law put to a judge first, from v10: two faults together against apart (test songs' Z)
+- **From (b): a constant-free prediction that no convention ranks.**
+  - Plant the same two faults (for example a stress off the beat and a line end unmarked) in one song in two ways: **both on one line**, or **one on each of two lines of equal weight R** (equal returns, equal length).
+  - Under the product form, together costs R(ℓ₁ + ℓ₂ − ℓ₁ℓ₂) and apart costs R(ℓ₁ + ℓ₂). **So together is better by Rℓ₁ℓ₂,** whatever the ℓ's are.
+- **Why it comes first:**
+  - **Its sign needs no constant.** Its size grows with the faults' sizes, so it is built on the yardstick's gross rungs (4 and 5), where ℓ is near 1 and the difference is largest.
+  - **No convention prefers bunching faults,** so a judge's choice is not explained by habit.
+- **What it tests:** the cues' independence (the product form), not CARRY.
+  - The rival is plausible: a line with two faults is more than twice as broken, which would be super-additive.
+  - If a judge prefers "apart", or is indifferent at the gross rungs, the product form falls. The account then needs an interaction between cues, and HELD's P is wrong as written.
+- **The two section-order pairs below stay as the second and third laws:** the chorus-first pair tests span; the bridge pair tests the fitted constants.
+
+## Second and third laws for a judge (the section orders; v4 to v8)
 **M2's CARRY, read as HELD on sound songs, on two orders of the same sections.** The two versions have the same sections, the same words and the same notes in every line, and differ only in the order in which the sections come.
 - **Why this one:** it is the only ranking law the framework derives in full (F3 and F5, P(decoded) = 1 for sound songs). Its steps are checked twice, and its quantity is mended six times before any reading.
 - **I (taken): count pairs are out.** A chorus sung 3 times against 7 at a fixed length loses verse words, so it changes more than one thing. Only orders of one set of sections are used.
@@ -156,3 +168,4 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
   - P-a and P-b rule files mended: label-only section ends, CoCoPops only, α and unsettled bands, E a single section, duration-weighted percentiles, kill 2 tests the "rather than" clause.
 - 15 Dec, version 8, after test songs' W and X: the bridge-only pair relabelled a test of the fitted constants (equal spans); under F3's form the only lever is span, which parts from convention only by chorus first, itself a convention; that limit is stated; S1's reason must name the close.
 - 15 Dec, version 9: P(u decoded) written out as a product over cue terms; the floors' loss constants listed with where each would come from, none in hand; two consequences that need no constant (a failed floor costs its own units; two faults on one unit are sub-additive).
+- 15 Dec, version 10, after test songs' v9 check (Y and Z taken): a failed cue costs ℓ f R(u), not a share; HELD equals CARRY only where every cue is met; the first law for a judge is now two faults together against apart (sub-additivity: constant-free and convention-silent, testing the product form); the section-order pairs become the second and third.
