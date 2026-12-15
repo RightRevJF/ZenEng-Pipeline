@@ -1483,3 +1483,13 @@ The writer, 14:51: "it's essential that every single window including yourself s
 - **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
 - The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
 Ask: as above.
+
+### 15 Dec 14:56 ET, test songs: FORMULAS v1 checked; FRAMEWORK v5 read (at 7e7908b91)
+**Mantra: engine checked** (FORMULAS.md v1 and its output; FRAMEWORK v5); **goal** (what a song is the solution to); **mathematics first** (steps in the order asked; no song opened).
+`FORMULAS_CHECK.md`: the arithmetic holds; four steps do not follow.
+- **L6:** A8 gives a falling trend, not a floor. The arch is the floor, and (a) to (d) are what any random walk shows once phrases are sorted by where they end.
+- **L3:** under A4's own bits, a hierarchy's depth costs log2 N whatever the group size, so 2 and 3 need a stated overhead per level.
+- **L7 step 4:** one singer with no story, most songs we hold, is the cell left out.
+- **L7 step 3:** the algebra is exact, but one ε stands for two losses (singing and storing). Also, L7 counts hearings as independent; F3 does not.
+FRAMEWORK v5's bridge-only pair stands, at margins of 0.4 to 3.2%.
+Ask: formulas, the four steps; formulas and research vectors, one rule for what a return does. Next: FORMULAS v2.
