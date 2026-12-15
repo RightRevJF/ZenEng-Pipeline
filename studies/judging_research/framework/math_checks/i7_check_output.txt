@@ -1,0 +1,51 @@
+selftest: 6 of 6 passed (made-up lines only)
+
+A. escaping the felt beat: 4/4, levels quarter and half
+  straight quarters (0.188, 1.0)
+  onsets on 1 and 3 only, everything else off the quarter grid (0.0, 2.0) | at the quarter level alone 0.5
+  tresillo (I7-c) (0.5, 2.0)
+
+B. the run unit is the line's smallest gap: one added eighth note
+  straight quarters                        (0.188, 1.0)
+  one eighth added (3.5)                   (0.0, 1.0)
+  one eighth added (6.5)                   (0.0, 1.0)
+  one dotted rhythm (2, 2.5 -> 2, 2.75)    (0.0, 1.0)
+  two anticipations (I7-b) (0.312, 1.0) | the same with one eighth added at 6.5 (0.312, 1.0)
+
+C. where the line breaks, the rhythm unchanged (even quarters, 16 notes)
+  one line of 16 (0.219, 1.0)
+  two lines of 8 (0.188, 1.0)
+  four lines of 4 (0.125, 1.0)
+
+D. what CE reads: random made-up 4/4 lines, 2 bars on an eighth grid (seed 7, 2000 lines)
+  n = 1986; r(CE, share of quarter beats with no onset) = 0.845
+  r(CE, share of onsets off the beat) = 0.423; r(CE, notes) = -0.571
+
+E. held notes (an onset model)
+  straight quarters                                (0.188, 1.0)
+  a note held three beats (2..5)                   (0.312, 1.0)
+  the same held note split by one syllable at 3    (0.219, 1.0)
+  a ballad line: half, half, whole, held           (0.25, 2.0)
+  the same with the whole note restruck at 6       (0.15, 2.0)
+
+F. one idea in three metres (levels: 4/4 quarter and half; 3/4 quarter; 6/8 dotted quarter)
+  one note a bar:  4/4 (0.5, 2.0)  3/4 (0.65, 1.0)  6/8 (0.5, 1.5)
+  long-short:      4/4 half+half (0.167, 2.0)  3/4 half+quarter (0.375, 1.0)  6/8 quarter+eighth (0.0, 1.5)
+  even beats:      4/4 quarters (0.188, 1.0)  3/4 quarters (0.194, 1.0)  6/8 dotted quarters (0.167, 1.5)
+  6/8 running eighths (12) (0.188, 1.5) | with one quarter among them (0.125, 1.5)
+
+G. the direction: a family of lines, k anticipations (4/4)
+  k = 0: onsets [0, 1, 2, 3, 4, 5, 6, 7] CE (0.188, 1.0)
+  k = 1: onsets [0, 1, 1.5, 3, 4, 5, 6, 7] CE (0.156, 1.0)
+  k = 2: onsets [0, 1, 1.5, 3, 3.5, 5, 6, 7] CE (0.312, 1.0)
+  k = 3: onsets [0, 1, 1.5, 3, 3.5, 5, 5.5, 7] CE (0.469, 1.0)
+  k = 4: onsets [0, 1, 1.5, 2.5, 3.5, 5, 5.5, 7] CE (0.562, 1.0)
+
+H. a probe of mend 1 (not I7's code): the run unit fixed at the eighth for every line, quarter level only
+  straight quarters                        0.0
+  one eighth added (3.5)                   0.0
+  one anticipation                         0.156
+  two anticipations (I7-b)                 0.312
+  tresillo (I7-c)                          0.5
+  off the quarter grid but on 1 and 3      0.5
+  a note held three beats                  0.25

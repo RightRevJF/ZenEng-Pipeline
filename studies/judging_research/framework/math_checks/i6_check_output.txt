@@ -1,0 +1,23 @@
+0. selftest:
+selftest: 5 of 5 passed (made-up songs only)
+
+1. one-note changes (one diatonic step up or down, at one occurrence), 100 made-up 16-line songs
+  first note of a line   n= 2750  moved >= 0.005: 0.79  mean |d| 0.0253  max |d| 0.164
+  last note of a line    n= 2522  moved >= 0.005: 0.81  mean |d| 0.0239  max |d| 0.159
+  inside a line          n=15916  moved >= 0.005: 0.80  mean |d| 0.0162  max |d| 0.161
+
+2. first-note changes: sign of the seam's own surprisal change against the sign of ALIGN's change
+  seam made more surprising and ALIGN rose (or both fell): 1762; opposite: 277  (0.86 agree)
+
+3. one note split in two at the same pitch, inside a line (one occurrence)
+  n=9600  moved >= 0.005: 0.62  ALIGN fell: 0.56  rose: 0.05  mean d -0.0050
+
+4. every line ends on the tonic; next line starts on the 5th (a fixed formula) or on a free degree
+  fixed formula mean ALIGN 0.359; free starts 0.686; fixed below free in 0.91 of 200
+
+5. a breath or a held last note at the seam: ALIGN takes midi and line only, so any such pair reads d = 0 (a tie)
+  same notes, every line's last note held 4x: d = +0.000
+
+6. one-note change applied to every occurrence of the line (a choice in the line's design)
+  seam note  n= 1321  moved >= 0.005: 0.89  mean |d| 0.0603
+  inside     n= 3971  moved >= 0.005: 0.85  mean |d| 0.0362

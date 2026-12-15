@@ -1,0 +1,9 @@
+selftest: 6 of 6 passed (made-up lines only)
+S per word: [('the', 0.0), ('reporter', 1.0), ('who', 0.0), ('the', 0.0), ('senator', 1.0), ('attacked', 3.0), ('admitted', 3.0), ('the', 0.0), ('error', 1.0)]  mean S 1.0
+1. identity CO_C = CO - E: -0.127559 -0.127559
+2. F# added on 'the (2nd)' (S=0.0): CO 1.169 -> 1.169;  CO_C -0.128 -> -0.731  (lower CO_C is kept)
+2. F# added on 'the (3rd)' (S=0.0): CO 1.169 -> 1.169;  CO_C -0.128 -> -0.420  (lower CO_C is kept)
+2. F# added on 'who' (S=0.0): CO 1.169 -> 1.169;  CO_C -0.128 -> -0.548  (lower CO_C is kept)
+3. one-note changes (words held): CO and CO_C agree 31, disagree 0, CO_C moves with CO still 63
+   of 131 changes that ADD tonal cost, CO_C reads the coloured side as better in 59
+4. F# on 'admitted', one line 1.079; the same words and notes broken after 'attacked' 0.939

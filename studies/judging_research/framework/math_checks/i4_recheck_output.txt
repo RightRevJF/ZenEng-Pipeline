@@ -1,0 +1,9 @@
+selftest: 9 of 9 passed (made-up songs only)
+A2. a change BEFORE the approach (the verse line before the setup) moves the reading
+   verse line kept   : [(10, 12.0, 10)]
+   verse line changed: [(7, 8.0, 10)]
+E2. no 'section' on the notes: the fallback to 'line' brings fault E back
+   sections given (verse,verse,ch,ch,...): [(10, 12.0, 10)]
+   sections absent (fallback to line)    : [(0, 0.0, 8), (10, 12.0, 10), (8, 10.0, 8)]
+R. rests: without an 'onset' key, onsets are summed durations, so a rest in the approach is not counted
+   lead_beats summed durations: 12.0  with the record's onsets (a 2-beat rest): 14.0

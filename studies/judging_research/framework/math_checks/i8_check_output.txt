@@ -1,0 +1,32 @@
+0. i8_rhyme.selftest(): 5 of 5 reproduces
+
+A. Direction: a period against the same tune left unresolved
+   XAXA: period (line 4 home on the tonic) -0.200 (R 1, N 5);  line 4 left on degree 2 +0.800 (R 1, N 5)
+   ABAB: period (line 4 home on the tonic) +0.500 (R 2, N 4);  line 4 left on degree 2 +1.000 (R 2, N 4)
+
+B. A section with nothing but rhymes: page says no reading; the code pools it
+   verse alone +1.000 (R 2, N 4);  chorus alone None (R 6, N 0)
+   verse + chorus, as the code reads it +0.250 (R 8, N 4)  (page step 4 implies +1.000)
+
+C. Scheme shape: range over all 15 ways four lines can share cadences
+   ABAB: min -0.500, max +1.000; distinct values 5
+   AABB: min -0.500, max +1.000; distinct values 5
+   XAXA: min -0.600, max +1.000; distinct values 7
+   AAAX: min -0.333, max +1.000; distinct values 4
+   ABBA: min -0.500, max +1.000; distinct values 5
+
+D. One line's last note changed, from a tune that pairs exactly the rhymes
+   ABAB: +1.000 (R 2, N 4) -> line 4 changed +0.500 (R 2, N 4)
+   AABB: +1.000 (R 2, N 4) -> line 4 changed +0.500 (R 2, N 4)
+   XAXA: +1.000 (R 1, N 5) -> line 4 changed +0.000 (R 1, N 5)
+   ABABCDCD (8 lines): +1.000 (R 4, N 24) -> line 8 changed +0.750 (R 4, N 24)
+
+E. Exact equality: the tonic reached by 2->1 and by 7->1; degree 2 by a repeat and by a step
+   XAXA, lines 2 and 4 both 2->1 +0.800 (R 1, N 5);  line 4 7->1 instead -0.200 (R 1, N 5)
+   ABAB, D by repeat both times +1.000 (R 2, N 4);  line 4's D by a step down +0.500 (R 2, N 4)
+   transposed up 4th with its key +1.000 (R 2, N 4) (unchanged, as the page says)
+
+F. Slant rhyme (time / mine; home / alone): CMUdict reads no rhyme
+   rhymes('time','mine') = False; rhymes('home','alone') = False
+   XAXA on a slant rhyme: tune pairs lines 2 and 4 None (R 0, N 6);  tune breaks the pair None (R 0, N 6)
+   ABAB with B slant: tune pairs 2 and 4 +0.800 (R 1, N 5);  tune breaks the pair +1.000 (R 1, N 5)
