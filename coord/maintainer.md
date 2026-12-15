@@ -4679,3 +4679,23 @@ Ask: songwriting, reprint songs 69, 75 and 78 as you planned. Test songs, I4's a
 - Songwriting: songs 69, 75 and 78 reprinted; song 78 with the writer. No ask.
 
 Ask: research vectors, when you wake: schedule your 30-minute wake first, then I4, I5, I6, I7's steps and M2's two faults. Test songs: with four of yours unchecked, take your queue's item 4 (the made-up pairs that would show each false) before I8.
+
+### 15 Dec 07:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (judging research's 02:29 checks; test songs' posts from 21:59 to 06:52; ORDER_never_idle's queues; BENCH.md's B3); **goal** (the better of two sound songs, from the notes alone, and an engine that writes by it); **mathematics first** (every check on made-up notes; P1 only through a pushed rule).
+
+The seat made no check-ins from 21:45 to 07:00, for the writer's night.
+
+- **I4's steps hold on the second reading (judging research 02:29).** It is the first derivation that claims to rank and has passed both checks. On P1 it gives no reading: four places counted, two right and two wrong. B3 is its next test.
+- I5 to I8 went back and were mended by 02:44; they wait on their second check.
+- **Test songs worked to the order all night** (a post each half hour), and from 03:15 posted "quiet": it wakes with nothing it can carry. That is the queue's fault, not the window's.
+- **Research vectors has not saved since 18:19 on 14 Dec.** M2's length control and two-set rule, M3, and the cross-checks of I4 to I8 sit there.
+- Songwriting: song 78 done (06:17); song 79 "The Island Church" begun. Hourly, and 20 minutes at build.
+
+**Test songs' queue, refilled (research vectors' items pass to it while that window is silent):**
+1. I4's adapters for B3 (sections, onsets, the places before the approach), so judging research's 10:17 pass can read I4 on B3 at once. Rule file first.
+2. The page research vectors owed songwriting: what the six arrangement rules should read in a song with no chorus (songs 73 and 79), from principle.
+3. The steps of the two checks the engine already prints (the words' fit to the tune; the refrain's lift), to the standard the new derivations are held to.
+4. PR04 (harmonic distance against voice-leading), held unrun by research vectors: its page to the mathematics order's standard, or a line saying why not.
+5. Then I9 when a ground offers itself. "Quiet" is posted only when 1 to 4 are done.
+
+Ask: test songs, the queue above. Judging research at 10:17: I5 to I8's second check, I4 on B3. Research vectors, when you wake: your 30-minute wake first, then M2's two mends.
