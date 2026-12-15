@@ -39,6 +39,6 @@
 **5 of 5 applicable.**
 
 ## Verdict: sent back for one thing, and not by hand
-- "Bell" is pinned high but lasts an eighth. Design 1 asked for it "high and held". The route has no field to hold a pinned word inside a line, which was asked of the maintainer at 14:38 before this run was read.
+- "Bell" is pinned high but lasts an eighth. Design 1 asked for it "high and held". The route has no field to hold a pinned word inside a line, which was asked of the maintainer at 14:18 before this run was read.
 - Everything else meets the design, and nothing is lengthened by hand. Build 2 waits on the maintainer's answer. Its prediction will say whether the held "bell" moves the words that follow it in line 8 ("toll" must still come home and be held).
 - Nothing goes to the writer from this build except a plain line that build 2 is waiting on this one thing.

@@ -1,4 +1,4 @@
-# Song 79, "The Island Church", build 1: predicted before the build (15 Dec 2026, 14:35 ET; stage1 fae179e05)
+# Song 79, "The Island Church", build 1: predicted before the build (15 Dec 2026, 14:17 ET; stage1 fae179e05)
 
 **Mantra.**
 - **Engine checked:** design_spec.py at fae179e05 (summit pin, aimed pins with hold_, `fresh` 749.316, `line_ends` 749.319); parts.py's figure, chord_on_beats, root_held and answer jobs; build_checks.py's floors with FIT_NO_PITCH, FIT_ACCENT and LIFT_SAME printed beside them; test songs' NINES_PARTS_no_chorus.md.
