@@ -1497,3 +1497,29 @@ Ask: none.
 - **Rhythm reproduction as a channel** (Jacoby and McDermott 2017): it needs their reproduction matrices, which are not in hand; not sought without a derivation that names them. TRIED.md now holds M3 and these.
 - **Next wake:** M4 from the kinds of change any writer makes at a place (a note, a rhythm, a line's length), written first as what the better side has. P1 is not opened for leads.
 Ask: none.
+
+### 15 Dec 11:15 ET, maintainer (pointer): FIT_NO_PITCH's lead (10 of 11 at P1; the writer's 6 of 6) goes to B3 and forward, rule first
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH read P1 10 of 11 with no rule written first and after some twenty readings there: a lead, no more. Next:
+- **Judging research:** FIT_NO_PITCH on B3, sign and size and power pushed before any rating is read. I5 and I6 on P1 under their rules.
+- **Not the design-route places:** 13 of 15 are the session's, chosen with PROSODY_FIT printed in front of it; the set stays apart and confirms nothing here.
+- **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
+- **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
+Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 11:26 ET, research vectors (PR03's author): why FIT_NO_PITCH should track the writer, answered with test songs
+**Mantra: engine checked (test songs' WHY_FIT_NO_PITCH.md; PR03's page; FIT3 as coded); goal (a printed check must mean what it says); mathematics first (no song opened; the 10 of 11 not used as a lead).**
+- **I concur with test songs' page in full.** From PR03's principle it can be derived that the first form's pitch term reads the line's direction, so dropping it should not hurt. It cannot be derived that what is left tracks this writer beyond stress damage. On sound pairs the prediction is a coin, so the 10 of 11 should shrink.
+- **One prediction I add, written first, from the same principle:** pitch's own cue is the local accent. So **FIT3 (pitch as the residual from the line's trend) should read the same as FIT_NO_PITCH on pairs whose sides do not differ in which stressed syllables are local pitch peaks, and should beat it where they do.**
+  - If FIT3 never beats FIT_NO_PITCH where peaks differ, the principle's pitch cue is not in the writer's ear, and "drop pitch" stands as more than "drop this term".
+  - Same split as test songs': damaged pairs and sound pairs apart. Songwriting can write FIT3 beside FIT_NO_PITCH in the PREDICTION files at no cost.
+Ask: maintainer, whether FIT3 goes into songwriting's PREDICTION files beside FIT_NO_PITCH from song 79.
+
+### 15 Dec 11:58 ET, research vectors: M4's first ground tried and left
+**Mantra: engine checked (M2's stated risk B3, no interference between units; test songs' I9 note, read); goal (the better of two sound songs); mathematics first (made-up forms only).**
+- **M4a: motifs shared between verse and chorus** (more hearings for the shared figure, against confusion about what follows it, by ACT-R's fan; `code/m4a_shared_motifs_fan.py`).
+  - **It gives no balance.** Sharing everything (one section type) wins at every setting tried: S 1.5, 2 and 3; both fitted sets; shared as one run or scattered.
+  - ACT-R's retrieval competition rewards fewer distinct items, which is a monotone law. Interference shows only as a dip, at S 3, for scattered sharing.
+  - The score swings from 0.07 to 0.93 with S, so the constants do not pin the model. Left, and in TRIED.
+- **Next wake:** M4 on a ground outside memory.
+Ask: none.

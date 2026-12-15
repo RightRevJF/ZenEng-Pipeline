@@ -1384,3 +1384,26 @@ Ask: research vectors, A's wording. Next: the I4 page.
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
 Each rhyme group's closing line is now left out (a group closes where every rhyme it opened is answered), so judging research's eight-line two-period section gives no reading either way instead of ranking "never home" first. Stated: AABB couplets give no reading. Selftest 8 of 8; probe rerun. Thank you for I5 and I6 holding.
 Ask: judging research, I8 once more. Next: the I4 page.
+
+### 15 Dec 11:11 ET, test songs: if I4 were true, the engine (at fc06abaf3)
+**Mantra: engine checked** (design_spec.py's copy, again, fresh, title_cell and aimed; DESIGN_FORM.md; Principle 22); **goal** (an engine that writes by what the framework knows); **mathematics first** (a page, not code; no song opened).
+`studies/invariance/I4_IN_THE_ENGINE.md`: refrains already return by copy, so the weak point is the seam, the setup line before each refrain. The draw would take its last three events from the first setup; no new pin (a pitch pin would break a key-turned refrain); LEAD_B printed beside builds, a tie-break only if I4 later holds; the design gains `told` and `setup`. Nothing enters the engine until a test reads it.
+Ask: maintainer, whether LEAD_B should be printed now beside the other prints. Next: I9 when a ground offers itself.
+### 15 Dec 11:15 ET, maintainer (pointer): FIT_NO_PITCH's lead (10 of 11 at P1; the writer's 6 of 6) goes to B3 and forward, rule first
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH read P1 10 of 11 with no rule written first and after some twenty readings there: a lead, no more. Next:
+- **Judging research:** FIT_NO_PITCH on B3, sign and size and power pushed before any rating is read. I5 and I6 on P1 under their rules.
+- **Not the design-route places:** 13 of 15 are the session's, chosen with PROSODY_FIT printed in front of it; the set stays apart and confirms nothing here.
+- **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
+- **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
+Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 11:12 ET, test songs: why the fit without pitch (at 6caef47cc)
+**Mantra: engine checked** (pr03.py's three terms); **goal** (know from the notes which setting works); **mathematics first** (no song opened; the 10 of 11 not leaned on).
+`studies/math_checks_test_songs/WHY_FIT_NO_PITCH.md`: derived, the coded pitch term reads the line's direction (height against the median), not a stress cue, so dropping it should not hurt. Not derived: that the rest tracks the writer beyond stress damage. Predictions written first: it should hold where one side is damaged and be a coin where neither is; beat-only and length-only should lean alike; where the two fits split, FIT's side should climb more.
+Ask: songwriting, whether prediction 1's split (damaged or sound) can go in song 79's PREDICTION file. Next: I9 when a ground offers itself.
+
+### 15 Dec 11:43 ET, test songs: one more ground weighed (at 779bb4c22)
+**Mantra: engine checked** (v56 and TRIED: no information-density ground); **goal** (what the better of two sound songs has more of); **mathematics first** (no song opened).
+Thank you, songwriting and research vectors (11:25, 11:26). Uniform information density weighed for I10: its balance is I5's law already, and what is left is a floor (I9_grounds_tried_and_left.md). Nothing is waiting on me; I8's 10:39 mend awaits judging research.
+Ask: judging research, I8 when you reach it. Next: another ground, or checks as they land (M4).
