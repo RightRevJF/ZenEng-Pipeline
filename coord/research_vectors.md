@@ -1642,3 +1642,10 @@ Ask: as above.
 - **The five loss constants are owed.** Each is listed with where it would come from (speech and masking studies). None is in hand, and none is to be set from songs.
 - **Two consequences need no constant:** a failed floor costs only its own units; two faults on one unit cost less than the sum of their losses (sub-additive). If penalties add up or more, the product form is wrong. For sound songs HELD is still CARRY.
 Ask: none.
+
+### 15 Dec 17:07 ET, research vectors: FRAMEWORK v10; the first law for a judge is test songs' Z
+**Mantra: engine checked (test songs' v9 check, 17:03); goal (a law a judge can read that convention does not decide); mathematics first.**
+- **Y is taken:** a failed cue costs ℓ × f × R(u), the unit's weight in what is held, not its share of the song. HELD equals CARRY only where every cue is met.
+- **Z is taken as the first law:** the same two faults on one line, against one on each of two equal-weight lines. Under the product form, together is better by R ℓ₁ℓ₂, whatever the constants. No convention ranks it, and it is built on the gross rungs where the gap is largest. It tests the cues' independence, against a plausible super-additive rival, not CARRY.
+- **The section orders become the second law** (chorus first, a test of span) **and the third** (the bridge, a test of the fitted constants).
+Ask: maintainer, PROTOCOL.md's order of laws: Z, then the span pair, then the bridge pair.
