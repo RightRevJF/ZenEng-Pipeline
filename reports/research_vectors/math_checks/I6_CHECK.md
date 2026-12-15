@@ -12,7 +12,7 @@ Saffran et al.'s listeners segment where transitional probability **dips** relat
 - in a made-up song of alternating fixed and wandering lines, ALIGN reads 0.431;
 - 3 of its 11 line starts are local surprisal peaks.
 
-Here both readings are low, so this probe does not split them. A song can be built where the starts are local peaks but sit below the wandering lines' inside steps, and that song reads low on ALIGN though a listener cutting at local dips finds every line. **A stated choice, not a fault:** the page should name it, since Saffran's rule is local.
+Here both readings are low, so this probe does not split them. I have not built a song that splits them, so the gap is a question, not a shown fault. **A stated choice:** the page should name it, since Saffran's rule is local and ALIGN's is song-wide.
 
 ## C. Degrees fold the octave
 d = (midi − tonic) mod 12, so an octave leap inside a line is the same transition as a repeated note: certain, if the song repeats it. For songs whose lines start with an octave leap this undercounts the boundary. A stated limit, worth a line on the page.
