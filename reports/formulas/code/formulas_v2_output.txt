@@ -1,0 +1,74 @@
+
+==============================================================================
+L3 (v2). What a level costs: the count from the last mark
+==============================================================================
+A place inside a group is held by counting from the group's mark; each count can slip (L2's drift,
+in places instead of pitch). Mean count in a group of g = (g-1)/2. Levels to span N: ln N / ln g.
+Slips per beat, all levels, in units of eta ln N / 2:  (g-1)/ln g
+  g 2: 1.443
+  g 3: 1.820
+  g 4: 2.164
+  g 5: 2.485
+  g 6: 2.791
+  g 7: 3.083
+  g 8: 3.366
+  g 9: 3.641
+Bits would give log2 g x ln N/ln g = log2 N for every g (test songs): the count is not bits.
+A fixed charge a for each level gives a ln N / ln g, which FALLS with g: it favours large groups.
+
+Flat against nested (mean count a beat, summed over the levels used):
+  4 flat                       1.500
+  4 as 2 x 2                   1.000
+  6 flat                       2.500
+  6 as 3 x 2 (two threes)      1.500
+  6 as 2 x 3 (three twos)      1.500
+  9 flat                       4.000
+  9 as 3 x 3                   2.000
+  5 flat                       2.000
+  7 flat                       3.000
+  5 as 2 + 3                   1.400   (but the pulse of groups is uneven: L2's cost, not counted here)
+  7 as 2 + 2 + 3               1.857   (but the pulse of groups is uneven: L2's cost, not counted here)
+
+==============================================================================
+A9. One chance of loss a note: z is not free once eps is
+==============================================================================
+If the chance a note is misplaced is the eps of L5, then eps = 2 Q(z), and N_max = 12 / (2 z sigma):
+  eps 0.03: z 2.17   sigma 0.30 ->  9.2  sigma 0.45 ->  6.1  sigma 0.60 ->  4.6  sigma 0.90 ->  3.1
+  eps 0.05: z 1.96   sigma 0.30 -> 10.2  sigma 0.45 ->  6.8  sigma 0.60 ->  5.1  sigma 0.90 ->  3.4
+  eps 0.08: z 1.75   sigma 0.30 -> 11.4  sigma 0.45 ->  7.6  sigma 0.60 ->  5.7  sigma 0.90 ->  3.8
+  eps 0.12: z 1.55   sigma 0.30 -> 12.9  sigma 0.45 ->  8.6  sigma 0.60 ->  6.4  sigma 0.90 ->  4.3
+
+==============================================================================
+L5 corollary. Where in the line a fault falls
+==============================================================================
+L5 step 1: once the thread is lost, the rest of the line is lost, up to the re-set at its end.
+A fault planted at note j of L therefore costs the notes from j to the end. Carried share, eps = 0.05:
+  L 8: no fault 0.799; j 2 -> 0.119  j 3 -> 0.232  j 4 -> 0.339  j 5 -> 0.441  j 6 -> 0.537  j 7 -> 0.629
+       mirror pair, note 2 against note 7: 0.119 against 0.629   (late keeps  5.3 times as much)
+  L 10: no fault 0.762; j 2 -> 0.095  j 3 -> 0.185  j 4 -> 0.271  j 5 -> 0.352  j 6 -> 0.430  j 7 -> 0.503  j 8 -> 0.573  j 9 -> 0.640
+       mirror pair, note 2 against note 9: 0.095 against 0.640   (late keeps  6.7 times as much)
+
+Two faults, on one line or on two lines of equal weight (L 8, faults at notes 3 and 6):
+  together: lines carry 0.232 and 0.799 (mean 0.515);  apart: 0.232 and 0.537 (mean 0.384)
+  together is better, as FRAMEWORK's product form says; and here the later fault of the two is free:
+  faults at 3 and 6: 0.232;  at 3 and 4: 0.232;  at 3 alone: 0.232
+
+==============================================================================
+L9. Time in proportion to surprise: the extremum's first-order condition
+==============================================================================
+Maximise sum_i s_i phi(E_i / s_i) with sum E_i fixed, phi any one rising, flattening curve.
+  phi = 1 - exp(-x)    : E_i / s_i =  2.40  2.40  2.40  2.40  2.40  2.40
+  phi = x / (1 + x)    : E_i / s_i =  2.40  2.40  2.40  2.40  2.40  2.40
+  phi = sqrt(x) capped : E_i / s_i =  2.40  2.40  2.40  2.40  2.40  2.40
+  The ratio is the same at every note, whatever the curve, so long as it flattens (is concave).
+
+==============================================================================
+L6 as a lemma. How often a plain walk ends on its lowest note
+==============================================================================
+Test songs: the arch is what any walk shows once sorted by where it ends. So the claim with content
+is a rate. Null rates for made-up walks (steps: 0 and +-1 equally likely, then thinning by q = 0.4):
+  L  6 notes: last note is the lowest (ties in) 0.328;  the highest 0.329;  first is the lowest 0.329
+  L  8 notes: last note is the lowest (ties in) 0.280;  the highest 0.282;  first is the lowest 0.282
+  L 10 notes: last note is the lowest (ties in) 0.250;  the highest 0.249;  first is the lowest 0.250
+  L 13 notes: last note is the lowest (ties in) 0.217;  the highest 0.218;  first is the lowest 0.217
+  A walk has no favourite end: all three are equal. 'Lines end low' has content only above these rates.
