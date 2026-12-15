@@ -76,11 +76,24 @@
   - **The pair to put to the judge:** V C V C V C B C (conventional) against C V B C V C V C (CARRY's best). CARRY prefers the second at all four settings, by 0.0033 at the smallest. Convention prefers the first.
   - **What it means if the judge chooses with CARRY:** a preference that convention does not explain. If it chooses with convention, the pair says nothing for or against CARRY, since a judge may simply follow convention.
 - **K (taken): one pair is a template.** The evidence is the same build on about 23 songs, each rerun on that song's own section lengths before its pair is made (THE_YARDSTICK.md).
-- **L (taken): chorus first is itself a convention, so the clean evidence is a pair that differs in the bridge alone.** The verse-chorus order V C V C V C C is fixed, and only the bridge moves:
-  - CARRY (first set full, half; second set full, half): **V C B V C V C C 0.0829, 0.0705, 0.3485, 0.3394**; V C V B C V C C 0.0824 …; V C V C B V C C 0.0821 …; V C V C V B C C 0.0805 …; **V C V C V C B C 0.0803, 0.0691, 0.3463, 0.3379**; V B C V C V C C 0.0798, 0.0674, 0.3462, 0.3371 (lowest at all four);
-  - **the bridge is best right after the first chorus at all four settings, and worst at either end.** That is an interior optimum, a balance: too early and the chorus has not yet been heard to be spaced; late and its returns crowd together;
-  - **the bridge-only pair for the judge: V C V C V C B C against V C B V C V C C,** with CARRY higher for the second by 3.2%, 2.0%, 0.6% and 0.4%. The reason rule names the bridge's place as the one difference.
-- **What I hold back:** the difference is small. At full credit the first set reads 0.0803 against 0.0855 (6% higher) and the second 0.3463 against 0.3503 (1%); the smallest margin across the four settings is 0.0033. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
+- **L (taken): chorus first is itself a convention, so the clean evidence is a pair that differs in the bridge alone.** The verse-chorus order V C V C V C C is fixed and only the bridge moves (`code/fw_bridge_only.py`):
+  - CARRY (first set full, half; second set full, half), all eight placements:
+    - **B first: 0.0778, 0.0666, 0.3445, 0.3361**
+    - V B C V C V C C: 0.0798, 0.0674, 0.3462, 0.3371
+    - **V C B V C V C C: 0.0829, 0.0705, 0.3485, 0.3394**
+    - V C V B C V C C: 0.0824, 0.0702, 0.3482, 0.3391
+    - V C V C B V C C: 0.0821, 0.0699, 0.3479, 0.3389
+    - V C V C V B C C: 0.0805, 0.0693, 0.3466, 0.3382
+    - **V C V C V C B C: 0.0803, 0.0691, 0.3463, 0.3379**
+    - **B last: 0.0777, 0.0665, 0.3445, 0.3361**
+  - **Single-peaked, with the peak right after the first chorus at all four settings,** and the two ends lowest (judging research's O; v5 printed six of eight).
+  - **Why, mended (judging research's P):** the model rewards **(i) the span** from the first chorus to the last, which a bridge at either end shortens, and **(ii) at equal span, the longest gap first.**
+    - (ii) is a property of Pavlik and Anderson's fitted decay at a 7-day retention, which prefers a contracting schedule (as M1 found). **F3's form does not derive it; the fitted constants do.**
+    - v5's "late, its returns crowd together" was backwards: the late bridge spaces the choruses evenly, and CARRY's side ends C C.
+  - **The pair: V C V C V C B C against V C B V C V C C,** CARRY higher for the second by +3.22%, +1.98%, +0.64% and +0.45%. The sign holds at R of 1 and 30 days and with sections of 8 and 32 s (judging research's Q). The reason rule names the bridge's place as the one difference.
+  - **HELD here is summed over hearings,** as M2 counts them (each return counts). Summed over unit types instead, the pair still holds: +3.33%, +1.98%, +0.55%, +0.36% (Q).
+- **The yardstick's S1 is also a CARRY prediction** (V C V C V C C B against V C V C V C B C: +3.3%, +3.9%, +0.5%, +0.5%). CARRY and convention agree there, so S1 calibrates the judge at the law's own fineness and is not evidence (judging research's R).
+- **What I hold back:** the difference is small. For the bridge-only pair the smallest margin across the four settings is 0.0014 (0.45%); for the chorus-first pair, 0.0033. The sizes are the model's and the constants'; the pairs test direction only. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
 
 ## Amendments
 - 15 Dec, version 1: axioms F1 to F5; fourteen items placed; first new prediction (SUPPORT's constant).
@@ -104,3 +117,10 @@
   - the bridge-only pair (L): the bridge is best right after the first chorus at all four settings, an interior optimum; the pair is V C V C V C B C against V C B V C V C C;
   - P-a and P-b written as rule files for judging research (`rules/Pa_RULE.md`, `rules/Pb_RULE.md`).
 - 15 Dec, version 6: the conflict with FORMULAS L7 on what a hearing buys is stated; P-a's rule file prints L5's slope beside its sign test.
+- 15 Dec, version 7, after judging research's FRAMEWORK_V5_CHECK (N to V):
+  - all eight bridge placements printed;
+  - the optimum's reason mended: span, and the fitted constants' contracting schedule, not F3;
+  - HELD summed over hearings;
+  - S1 marked calibration;
+  - the hold-back margin updated;
+  - P-a and P-b rule files mended: label-only section ends, CoCoPops only, α and unsettled bands, E a single section, duration-weighted percentiles, kill 2 tests the "rather than" clause.
