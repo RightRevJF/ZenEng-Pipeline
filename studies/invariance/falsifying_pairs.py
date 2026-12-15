@@ -9,6 +9,7 @@ import i4_lead as i4
 import i5_share as i5
 import i6_align as i6
 import i7_clock as i7
+import i8_rhyme as i8
 
 
 def i4_pairs():
@@ -85,6 +86,21 @@ def i7_pairs():
     ]
 
 
+def i8_pairs():
+    reg = [(0, 0, "major")]
+    A, B = [60, 62, 64, 62], [64, 65, 67, 60]
+    fit = lambda lines: round(i8.rhyme_fit(i8._song(lines), reg)["RHYME_FIT"], 3)
+    w = ["night", "door", "light", "more"]
+    return [
+        ("I8-a", "ABAB rhymes: the third line's cadence like the first line's, or like the second's",
+         ("like the first", fit([(A, w[0]), (B, w[1]), (A, w[2]), (B, w[3])])),
+         ("like the second", fit([(A, w[0]), (B, w[1]), (B, w[2]), (B, w[3])]))),
+        ("I8-b", "the same four cadences (A B A B); the third line's last word rhymes with the first, or does not",
+         ("rhymes", fit([(A, w[0]), (B, w[1]), (A, w[2]), (B, w[3])])),
+         ("does not", fit([(A, w[0]), (B, w[1]), (A, "rain"), (B, w[3])]))),
+    ]
+
+
 if __name__ == "__main__":
-    for name, what, a, b, *rule in i4_pairs() + i5_pairs() + i6_pairs() + i7_pairs():
+    for name, what, a, b, *rule in i4_pairs() + i5_pairs() + i6_pairs() + i7_pairs() + i8_pairs():
         print(f"{name}: {what}\n   {a[0]} {a[1]}   |   {b[0]} {b[1]}   {rule[0] if rule else ''}")

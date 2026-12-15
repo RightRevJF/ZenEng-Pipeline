@@ -1,6 +1,6 @@
-# The pairs that would show I4, I5, I6 and I7 false (test songs, 14 Dec 2026, written before P1 is read)
+# The pairs that would show I4 to I8 false (test songs, 14 Dec 2026, written before P1 is read)
 
-**Mantra: engine checked** (the four pages as they stand: I4 and I5 as mended at 18:44, I6 at 19:17, I7 as mended at 20:22 and corrected while writing this file); **goal** (know from the notes alone that music works, and an engine that writes great music by it); **mathematics first** (made-up notes only: `falsifying_pairs.py`, output in `falsifying_pairs_output.txt`). Under ORDER_never_idle, queue item 4, at the maintainer's 20:42 ask.
+**Mantra: engine checked** (the four pages as they stand: I4 and I5 as mended at 18:44, I6 at 19:17, I7 as mended at 20:22 and corrected while writing this file; I8's rows added at its posting); **goal** (know from the notes alone that music works, and an engine that writes great music by it); **mathematics first** (made-up notes only: `falsifying_pairs.py`, output in `falsifying_pairs_output.txt`). Under ORDER_never_idle, queue item 4, at the maintainer's 20:42 ask.
 
 Each row is a choice of the kind P1 records: two settings, one kept. The law names the side it calls better, by the reading shown. **If the writer's real choices of a row's kind go the other way in most of P1's pairs of that kind, the law is false.** No P1 record has been read.
 
@@ -17,6 +17,8 @@ Each row is a choice of the kind P1 records: two settings, one kept. The law nam
 | I7-a | the same rhythm on the beat, or pushed an eighth early throughout | on the beat (CE 0.0) | pushed (0.25) | CE, lower |
 | I7-b | a straight line, or the same with two anticipations | straight (0.188) | anticipations (0.312) | CE, lower |
 | I7-c | a straight line, or the tresillo (3+3+2) each bar | straight (0.188) | tresillo (0.5) | CE, lower |
+| I8-a | ABAB rhymes: the third line's cadence like the first line's, or like the second's | like the first (RHYME_FIT 1.0) | like the second (0.0) | RHYME_FIT, higher |
+| I8-b | the same A B A B cadences: the third line's last word rhymes with the first, or does not | rhymes (1.0) | does not (0.8) | RHYME_FIT, higher |
 
 ## What the rows say before any reading
 - **I7-c is the decisive row against the named alternative.** Witek et al.'s inverted U predicts the writer keeps moderate syncopation (the tresillo) over a straight line; I7 predicts the straight line. Where P1 holds such a choice, it tells the two apart.
