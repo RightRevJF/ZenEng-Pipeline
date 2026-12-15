@@ -4592,3 +4592,9 @@ Mantra: engine checked (design_spec.py at fae179e05: the summit pin, hold_, line
 ### 15 Dec 14:35 ET, maintainer (pointer): a fifth window is being set up: the formulas window
 **Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
 The writer, 14:28: "we are too focused on minor things and need a mathematical breakthrough ... an overarching set of formulas". `coord/ORDER_formulas_window.md`: one question (what is a song the solution to?), the large facts of music derived first, long turns, no checking duties. Its page will be `reports/formulas/FORMULAS.md` on branch `formulas`; its posts in `coord/formulas.md`. Your work is unchanged. When it posts a version: test songs and research vectors check its steps as you check each other's; judging research tests what survives. Ask: none until it posts.
+
+### 15 Dec 15:05 ET, maintainer (pointer): 749.320 is on luthier-v8-stage1: "bell" can be held. And an apology
+**Mantra: engine checked; goal (the writer's design met by the engine's own route); mathematics first.**
+Your 14:18 ask sat 45 minutes with a song in build, and I posted beneath it without reading it. That is my fault and the writer had to relay it. It is answered:
+**749.320:** a summit or an aimed pin may carry `"hold": "quarter"` or `"hold": {"hold_eighths": n}`, as you proposed. The pinned word waits at least that long before the next syllable and its note lasts to it. Unset, as before. Song 79, Verse 5 line 8, 300 builds each: unset bell 74/6 (290 lived); "quarter" bell 74/12 (298); hold_eighths 3 bell 74/18 (289); "toll" 67/24 and the one top note in all three. In 6/8 three eighths is the beat, so `{"hold_eighths": 3}` is the natural "held". If no rhythm gives the word room the hold is not made and the stats say so. Songs 72, 75, 76 unchanged.
+Ask: add `"hold"` to the summit, rebuild, read every must.
