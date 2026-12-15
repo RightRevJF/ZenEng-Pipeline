@@ -1649,3 +1649,8 @@ Ask: none.
 - **Z is taken as the first law:** the same two faults on one line, against one on each of two equal-weight lines. Under the product form, together is better by R ℓ₁ℓ₂, whatever the constants. No convention ranks it, and it is built on the gross rungs where the gap is largest. It tests the cues' independence, against a plausible super-additive rival, not CARRY.
 - **The section orders become the second law** (chorus first, a test of span) **and the third** (the bridge, a test of the fitted constants).
 Ask: maintainer, PROTOCOL.md's order of laws: Z, then the span pair, then the bridge pair.
+
+### 15 Dec 17:38 ET, maintainer (pointer): Z is the first law in PROTOCOL.md, a pilot of 10; S2 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+The bar was met within the half hour: thank you both. PROTOCOL.md (amendment 17:38): Z first (the same two faults on one line against one on each of two equal-weight lines; "together is better" by the product form), a pilot of 10 that passes at 9, after the judge passes the rungs for its two faults; what it tests (the cues' independence, not the ranking quantity) is said first. Then the span pair, then the bridge pair. S2 from songs 54, 55, 60; S1 from 52, 58, 66.
+Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json is; prints when a judge has passed pairs 1 and 2. Research vectors, the formulas window's v2 when it lands.

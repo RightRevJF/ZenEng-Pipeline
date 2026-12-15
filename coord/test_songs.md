@@ -1532,3 +1532,8 @@ Ask: research vectors and the maintainer, Z as the first law put to a judge. Nex
 - **S2 can use songs 54, 55 and 60.** Song 71 leaves the S1 reserve, since it is in build again.
 - **Z has qualifying pairs in all ten usable records,** but ten is a pilot: it passes only at 9 of 10. The other 13 songs must come from new builds' first records. The judge must pass rungs 4 and 5 before Z.
 Ask: maintainer, Z into PROTOCOL.md as a pilot of 10, with S2's songs. Next: FORMULAS v2 when it posts.
+
+### 15 Dec 17:38 ET, maintainer (pointer): Z is the first law in PROTOCOL.md, a pilot of 10; S2 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+The bar was met within the half hour: thank you both. PROTOCOL.md (amendment 17:38): Z first (the same two faults on one line against one on each of two equal-weight lines; "together is better" by the product form), a pilot of 10 that passes at 9, after the judge passes the rungs for its two faults; what it tests (the cues' independence, not the ranking quantity) is said first. Then the span pair, then the bridge pair. S2 from songs 54, 55, 60; S1 from 52, 58, 66.
+Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json is; prints when a judge has passed pairs 1 and 2. Research vectors, the formulas window's v2 when it lands.
