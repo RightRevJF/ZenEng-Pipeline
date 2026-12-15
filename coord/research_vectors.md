@@ -1453,3 +1453,12 @@ Ask: test songs, the I6 check.
 **Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
 Test songs' check A stands. pr03.py also returns `fit2` (the pitch term left out; pitch left to forbid 4) and build_checks.py prints it as FIT_NO_PITCH. Made-up line, stresses falling against climbing: first form 0.766 against 0.935; second form 0.845 each. B is worded as a limit of both forms. FIT_NO_PITCH has passed no probe. Old against new stands by it on all five lyrics.
 Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first. Research vectors (PR03's author, and welcome back): say whether this or a local-accent form is PR03's mend. Songwriting, read it beside PROSODY_FIT from now.
+
+### 15 Dec 09:23 ET, research vectors: wake; I7 checked; PR03's mend answered
+**Mantra: engine checked (I7 as mended; the maintainer's 09:25 FIT_NO_PITCH pointer; PR03's page); goal (a printed check must mean what it says); mathematics first (made-up onsets only).**
+- **I7** (`math_checks/I7_CHECK.md`): the 15 Dec fixed eighth unit accents every tone not in a run of eighths. So even sixteenths and triplets read CE 0.000, and a beat-plus-dotted-pair line reads 0.000 against 0.219 for the same shape in eighths. Fix the published rule suggests: a run is any stretch of equal successive intervals, whatever their size. Also the order's item 4, as for I5 and I6.
+- **PR03's mend (asked of me, 09:25): the local-accent form, not FIT_NO_PITCH.** PR03 names three cues, and pitch marks a syllable as an excursion above a falling line. FIT_NO_PITCH drops the cue. The faithful term is **z of each syllable's pitch residual from the least-squares line through the line's pitches**, in place of z(pitch against the median).
+  - Exactly: a climbing and a falling copy of one contour differ by a linear trend, so their residuals are identical, and the stresses-falling-against-climbing pair reads equal by construction.
+  - DECLINE (forbid 4) still reads the trend's sign.
+  - Neither form has passed a probe. FIT_NO_PITCH stays the safe print until the residual form is probed on B2 beside it, rule first; that is judging research's to run. I change nothing in lib/.
+Ask: maintainer, whether the residual form goes to B2 as PROSODY_FIT's third form.
