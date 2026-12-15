@@ -1,0 +1,83 @@
+pab.py --dry2: COUNTS ONLY under the mended rule files (PA_RULE2, PB_RULE2). No ratio, D, W, Lo, Hi or percentile is computed.
+bench set: 77 of 100 parsed; skipped {}
+P-a: qualifying 75; lines 3734, kept (>= 3 notes) 2670, final 473 (qualifying songs 470), internal 2120 (qualifying songs 2108)
+P-b: qualifying 63; {'E under 12': 6, 'no refrain': 6, 'ok': 63, 'refrain first (E empty)': 2}; pickup notes moved to F on qualifying songs: 89 in 30 songs
+
+song                                             | P-a kept/final/internal Q | P-b E / F status
+AnitaBaker_CaughtUpInTheRapture_1987             |  37/ 9/ 27 Q       | E  37 F  43 ok
+AnneMurray_LoveSong_1974                         |  28/ 3/ 24 Q       | E  59 F  54 ok
+BachmanTurnerOverdrive_RollOnDownTheHighway_1975 |  52/ 7/ 44 Q       | E  83 F  13 ok
+BillyIdol_WhiteWedding_1983                      |  37/ 3/ 33 Q       | E   0 F   0 no refrain
+BobSeger_LikeARock_1986                          |  56/ 4/ 51 Q       | E  39 F  40 ok
+BruceSpringsteen_MyHometown_1985                 |  36/ 7/ 28 Q       | E  62 F  23 ok
+Chicago_25Or6To4_1970                            |  20/ 5/ 14 Q       | E  33 F  15 ok
+CliffRichard_WeDontTalkAnymore_1979              |  31/10/ 20 Q       | E  40 F  28 ok
+Commodores_Nightshift_1985                       |  63/ 7/ 55 Q       | E  28 F  80 ok
+CorneliusBrothersAndSisterRose_TreatHerLikeALady |  42/ 7/ 34 Q       | E  35 F  43 ok
+Cream_SunshineOfYourLove_1968                    |  26/ 5/ 20 Q       | E  49 F  28 ok
+CreedenceClearwaterRevival_BadMoonRising_1969    |  24/ 5/ 18 Q       | E  31 F  22 ok
+CultureClub_KarmaChameleon_1984                  |  44/ 7/ 36 Q       | E  59 F  54 ok
+CyndiLauper_TheGooniesRGoodEnough_1985           |  42/ 7/ 34 Q       | E  25 F  29 ok
+DarylHallAndJohnOates_KissOnMyList_1981          |  69/ 7/ 61 Q       | E  38 F  43 ok
+DepecheMode_WorldInMyEyes_1990                   |  32/ 5/ 26 Q       | E  54 F  16 ok
+DonnaSummer_LastDance_1978                       |  41/ 6/ 34 Q       | E  71 F  33 ok
+Donovan_SunshineSuperman_1966                    |  35/ 5/ 29 Q       | E  50 F  33 ok
+DuranDuran_IsThereSomethingIShouldKnow_1983      |  32/ 7/ 24 Q       | E  23 F  37 ok
+EricClapton_LayDownSally_1978                    |  28/ 5/ 22 Q       | E  42 F  43 ok
+EricClapton_LetItRain_1972                       |  16/ 6/  9 Q       | E  34 F  30 ok
+GeorgeHarrison_CrackerboxPalace_1977             |  42/ 6/ 35 Q       | E  31 F  41 ok
+GeorgeHarrison_GotMyMindSetOnYou_1988            |  35/13/ 21 Q       | E   0 F  38 E under 12
+GloriaGaynor_NeverCanSayGoodbye_1975             |  17/ 6/ 10 Q       | E  91 F  46 ok
+HarryChapin_SundayMorningSunshine_1972           |  41/ 6/ 34 Q       | E  25 F  40 ok
+Heart_WhoWillYouRunTo_1987                       |  34/ 9/ 24 Q       | E  23 F  41 ok
+JFrankWilsonAndTheCavaliers_LastKiss_1964        |  33/ 6/ 26 Q       | E   0 F  41 E under 12
+JamesBrown_ColdSweatPart1_1967                   |  19/ 4/ 14 Q       | E  51 F  38 ok
+JimmyReed_BabyWhatYouWantMeToDo_1960             |  14/ 2/ 11 Q       | E   0 F   0 no refrain
+JohnnyCash_IGotStripes_1959                      |  17/ 7/  9 Q       | E  41 F  39 ok
+JohnnyHorton_JohnnyReb_1959                      |  29/ 9/ 19 Q       | E   0 F  19 E under 12
+JuiceNewton_QueenOfHearts_1981                   |  45/ 7/ 37 Q       | E  59 F  60 ok
+LesleyGore_CaliforniaNights_1967                 |  25/ 6/ 18 Q       | E  39 F  47 ok
+Level42_SomethingAboutYou_1986                   |  12/ 5/  6 Q       | E  67 F  29 ok
+LindaRonstadt_WhenWillIBeLoved_1975              |  22/ 4/ 17 Q       | E   0 F  35 refrain first (E empty)
+LynyrdSkynyrd_SweetHomeAlabama_1974              |  27/ 5/ 21 Q       | E  40 F  25 ok
+NakedEyes_AlwaysSomethingThereToRemindMe_1983    |  42/ 8/ 33 Q       | E  41 F  22 ok
+Oliver_GoodMorningStarshine_1969                 |  45/ 7/ 37 Q       | E  48 F  59 ok
+OtisRedding_TheDockOfTheBay_1968                 |  31/ 6/ 24 Q       | E  42 F  52 ok
+PatBenatar_Heartbreaker_1980                     |  51/ 5/ 45 Q       | E  66 F  37 ok
+PaulMcCartneyAndWings_MyLove_1973                |  22/ 8/ 13 Q       | E  33 F  16 ok
+PaulMcCartney_MaybeImAmazed_1977                 |  33/ 3/ 29 Q       | E  56 F  71 ok
+PeggyLee_Fever_1958                              |  59/10/ 48 Q       | E  40 F  26 ok
+PetShopBoys_AlwaysOnMyMind_1988                  |  52/ 9/ 42 Q       | E  30 F  32 ok
+PeterGabriel_ShockTheMonkey_1982                 |  46/ 7/ 38 Q       | E  38 F  21 ok
+PhilCollins_TwoHearts_1989                       |  42/ 5/ 36 Q       | E  63 F  23 ok
+PinkFloyd_AnotherBrickInTheWall_1980             |  18/ 3/ 14 Q       | E  39 F  24 ok
+RickJames_SuperFreak_1981                        |  19/ 8/ 10 Q       | E  66 F  29 ok
+SimonAndGarfunkel_AHazyShadeOfWinter_1966        |  44/ 7/ 36 Q       | E  32 F  13 ok
+SimonAndGarfunkel_MrsRobinson_1968               |  30/ 7/ 22 Q       | E  35 F  45 ok
+StephanieMills_NeverKnewLoveLikeThisBefore_1980  |  44/ 4/ 39 Q       | E  85 F  45 ok
+SteveMillerBand_RocknMe_1976                     |  38/ 7/ 30 Q       | E  47 F  35 ok
+StevieB_BecauseILoveYou_1991                     |  20/ 5/ 14 Q       | E  60 F  59 ok
+The5thDimension_IfICouldReachYou_1972            |  20/ 5/ 14 Q       | E  42 F  49 ok
+TheBeatles_AHardDaysNight_1964                   |  45/ 7/ 37 Q       | E   0 F  57 E under 12
+TheBeatles_ComeTogether_1969                     |  28/ 7/ 20 Q       | E   0 F   0 no refrain
+TheBeatles_Help_1965                             |  42/ 6/ 35 Q       | E  55 F  46 ok
+TheBeatles_ObLaDiObLaDa_1976                     |  52/10/ 41 Q       | E  43 F  38 ok
+TheChiffons_HesSoFine_1963                       |  31/ 4/ 26 Q       | E   0 F   0 no refrain
+TheCrystals_HesARebel_1962                       |  58/ 5/ 52 Q       | E  79 F  92 ok
+TheEagles_AlreadyGone_1974                       |  45/ 7/ 37 Q       | E  64 F  36 ok
+TheEverlyBrothers_BirdDog_1958                   |  34/ 3/ 30 Q       | E  40 F  61 ok
+TheEverlyBrothers_WalkRightBack_1961             |  13/ 0/ 12 -       | E   0 F   0 no refrain
+TheHollies_CarrieAnne_1967                       |  29/ 9/ 19 Q       | E  38 F  39 ok
+TheKendalls_HeavensJustASinAway_1977             |  55/ 7/ 47 Q       | E   0 F  66 refrain first (E empty)
+TheLas_ThereSheGoes_1991                         |  15/ 8/  6 Q       | E   5 F  24 E under 12
+TheMeters_LookKaPyPy_1970                        |   4/ 3/  0 -       | E   0 F   0 no refrain
+TheRembrandts_Someone_1991                       |  30/ 6/ 23 Q       | E  41 F  46 ok
+TheRollingStones_WildHorses_1971                 |  22/ 5/ 16 Q       | E  45 F  23 ok
+TheRonettes_BeMyBaby_1963                        |  36/ 7/ 28 Q       | E  30 F  29 ok
+TheShirelles_WillYouLoveMeTomorrow_1961          |  22/ 7/ 14 Q       | E  21 F  20 ok
+TheTurtles_HappyTogether_1967                    |  51/ 8/ 42 Q       | E  39 F  34 ok
+UB40_RedRedWine_1984                             |  24/ 4/ 19 Q       | E   2 F  26 E under 12
+VanHalen_WhenItsLove_1988                        |  26/ 6/ 19 Q       | E  39 F  24 ok
+VillagePeople_InTheNavy_1979                     |  45/ 4/ 40 Q       | E  80 F  60 ok
+Whitesnake_HereIGoAgain_1987                     |  47/ 9/ 37 Q       | E  57 F  51 ok
+WilsonPhillips_HoldOn_1990                       |  57/ 5/ 51 Q       | E  63 F  95 ok

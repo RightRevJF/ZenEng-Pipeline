@@ -33,7 +33,7 @@ ok   e_scope previous_section: E = the last sung section only
 ok   refrain first: E empty, the song drops out
 ok   f_extent run: back-to-back choruses joined in F
 ok   pickup_to E: the 2-note pickup stays in E (14, 12); F: it moves (12, 14)
-ok   percentiles: numpy linear; W, Lo, Hi as defined  [{'W': 3.2, 'Lo': -1.6, 'Hi': 1.6}]
+ok   percentiles: numpy linear; W, Lo, Hi as defined  [{'W': 3.2, 'Lo': -1.6, 'Hi': 1.6, 'Mid': 0.0}]
 ok   pct_method is passed to numpy (nearest differs from linear here)
 ok   weight duration: one long high note moves q90 up; note weighting does not
 ok   ties drop: n = 20; against: n = 30 and a larger p
@@ -42,6 +42,17 @@ ok   parser: J6 parse + lead alignment + sub-label marks  [labels ['intro', 'ver
 ok   parser: the guitar intro (tie into bar 2 joined) is not sung; 7 sung notes, one of them a 'Q' grace read as timed (as parse() reads it)  [10 notes]
 ok   parser: lyric lines 'Hel-lo there.' (with its grace) and 'good bye now.' (the sub-label also cuts)
 ok   bench_ok: 4/4, key token -> accepted
+ok   RULE2 S null (label_next, rest clause kept, cap on rest): D near 0  [median +0.002, share 0.50, songs 2000]
+ok   RULE2 positive control: section-final last note doubled -> D > 0 in most songs (the rest clause dilutes the note cue: the next line still starts on its bar line, so note + rest moves less than the note)  [median +0.468, share 0.83]
+ok   label_next: verse, unsung solo, verse -> the first verse's last line is internal (same label next); verse -> chorus is final; song's last out  [final starts [64]]
+ok   label_next: a line followed by two empty bars inside a section is not final (never by a rest)
+ok   label_next: a 2-note line is dropped first; the verse's 4-note line before it is final
+ok   first_min: a first chorus of 8 notes is passed over; the arrival is the 14-note chorus; E = the verse just before (13)
+ok   previous_nonrefrain: the sung section before the arrival is a (short) chorus -> drops out
+ok   previous_nonrefrain: an unsung section between is passed over
+ok   line_lastbar: the 2-note pickup in bar 3 running into the chorus moves to F (E 12, F 14)  [12, 14]
+ok   run-on line (E's last line has no end mark, bars 2-3): line_lastbar moves only bar 3's 4 notes; line moves all 8; bar moves none  [12, 8, 16]
+ok   Mid: duration-weighted median difference is returned
 ok   classification and selection (the dry path) call no value function
 
 0 failure(s)

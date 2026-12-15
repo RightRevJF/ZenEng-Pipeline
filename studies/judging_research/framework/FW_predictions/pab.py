@@ -44,6 +44,8 @@ PA_OPTS = dict(
     cap_on="rest",               # rest: min(rest, one bar) is added | sum: (note + rest) capped at one bar (never below the note)
     rest_to="next_sung",         # next_sung: rest up to the next sung note | downbeat: if that note is a pickup, up to the new section's downbeat
     final_by="label_or_silence", # label_or_silence: section-final = last line before a label change or before >= one bar with no sung note | label
+                                 # label_next (Pa_RULE mended 15:35): a kept line is section-final iff the NEXT KEPT line lies in a section whose
+                                 #   label text differs (an unsung or dropped section between is passed over; never by a rest)
     silence_def="gap",           # gap: next sung onset - line end >= one bar | empty_bar: a whole bar with no sung note lies between
     drop_short="after",          # after: the section's last sung line is chosen first, then left out if under min_notes (literal reading)
                                  # before: lines under min_notes are dropped first, then the last remaining line is section-final
@@ -55,9 +57,16 @@ PB_OPTS = dict(
     sung="lead_or_syl", graces="keep", line_def="lyric", boundary="instance", sublabels="section",
     refrain="chorus",            # chorus: labels starting "chorus" (the converter's kind chorus) | family: + refrain, hook, postchorus
     arrival="first_label",       # first_label: the first refrain-labelled section | first_sung: the first one with a sung note
+                                 # first_min (Pb_RULE mended): the first one with >= min_notes sung notes (as the converter assigns notes)
     f_extent="instance",         # instance: that one section | run: with refrain-labelled sections that follow it directly
     e_scope="all_before",        # all_before: every sung note before the arrival (as written) | previous_section: the last sung section before it
+                                 # previous_nonrefrain (Pb_RULE mended): the last sung section before it, dropped ("E is a refrain") if its
+                                 #   label is a refrain label
     pickup_to="E",               # E: a pickup into the arrival stays in E (as the converter assigns it) | F
+    pickup_def="bar",            # bar: a line's old part lying wholly in the bar before the new section | line (Pb_RULE mended: "the notes
+                                 #   after E's last line ends"): every note of a line that begins in E and continues into the arrival
+                                 # line_lastbar (of record, RULE_MAP.md): those notes of such a line that lie in the bar just before the
+                                 #   arrival's first bar (a lyric line that runs on from E because its end carries no mark is not a pickup)
     min_notes=12,
     pct_method="linear",         # numpy.percentile method (numpy's default, 'linear' = type 7)
     weight="note",               # note: one value per note (as written) | duration: percentiles weighted by note duration
@@ -69,14 +78,19 @@ PA_AS_WRITTEN = dict(PA_OPTS)
 PA_MENDED = dict(PA_OPTS, final_by="label", rest_clause=False)
 PB_AS_WRITTEN = dict(PB_OPTS)
 PB_MENDED = dict(PB_OPTS, refrain="family", arrival="first_sung")
+# the rule files as mended by research vectors at 15:35 (origin/research-vectors 6d74d99c), every clause mapped in RULE_MAP.md
+PA_RULE2 = dict(PA_OPTS, final_by="label_next", drop_short="before", boundary="instance", rest_clause=True, cap_on="rest",
+                rest_to="next_sung", median_incl_last=True)
+PB_RULE2 = dict(PB_OPTS, refrain="chorus", arrival="first_min", e_scope="previous_nonrefrain", pickup_to="F", pickup_def="line_lastbar",
+                f_extent="instance", weight="duration", ties="drop")
 
 PA_CHOICES = dict(sung=["lead_or_syl", "syl"], graces=["keep", "drop"], line_def=["lyric", "rest"], boundary=["instance", "name"], sublabels=["section", "ignore"],
                   pickup=["own", "merge", "own_new"], rest_clause=[True, False], cap_on=["rest", "sum"], rest_to=["next_sung", "downbeat"],
-                  final_by=["label_or_silence", "label"], silence_def=["gap", "empty_bar"], drop_short=["after", "before"],
+                  final_by=["label_or_silence", "label", "label_next"], silence_def=["gap", "empty_bar"], drop_short=["after", "before"],
                   median_incl_last=[True, False])
 PB_CHOICES = dict(sung=["lead_or_syl", "syl"], graces=["keep", "drop"], line_def=["lyric", "rest"], boundary=["instance", "name"], sublabels=["section", "ignore"],
-                  refrain=["chorus", "family"], arrival=["first_label", "first_sung"], f_extent=["instance", "run"],
-                  e_scope=["all_before", "previous_section"], pickup_to=["E", "F"], weight=["note", "duration"], ties=["drop", "against"])
+                  refrain=["chorus", "family"], arrival=["first_label", "first_sung", "first_min"], f_extent=["instance", "run"],
+                  e_scope=["all_before", "previous_section", "previous_nonrefrain"], pickup_to=["E", "F"], pickup_def=["bar", "line", "line_lastbar"], weight=["note", "duration"], ties=["drop", "against"])
 # options that change only values, never which songs or lines qualify
 PA_VALUE_ONLY = {"rest_clause", "cap_on", "rest_to", "median_incl_last"}
 PB_VALUE_ONLY = {"pct_method", "weight", "ties"}
@@ -257,7 +271,7 @@ def build_lines(S, o):
         for k, (s, ns) in enumerate(pieces):
             nxt = pieces[k + 1][0] if k + 1 < len(pieces) else None
             pick = nxt is not None and all(x["bar"] == first_bar[nxt] - 1 for x in ns)
-            out.append(dict(notes=ns, sec=s, pickup=pick, target=nxt if pick else None))
+            out.append(dict(notes=ns, sec=s, pickup=pick, target=nxt if pick else None, cont=nxt))
         k = 0; done = []
         while k < len(out):
             L = out[k]
@@ -297,10 +311,16 @@ def pa_classify(S, o=None):
     blocks = []
     for i, L in enumerate(lines):
         new = not blocks or L["sec"] != lines[i - 1]["sec"] or (o["final_by"] == "label_or_silence" and lines[i - 1]["silent_after"])
-        if o["final_by"] not in ("label", "label_or_silence"): raise ValueError(o["final_by"])
+        if o["final_by"] not in ("label", "label_or_silence", "label_next"): raise ValueError(o["final_by"])
         if new: blocks.append([])
         blocks[-1].append(L)
     final, internal = [], []
+    if o["final_by"] == "label_next":
+        names = info["names"]; kept = [L for L in lines if L["kept"]] if o["drop_short"] == "before" else None
+        if kept is None: raise ValueError("label_next needs drop_short=before (the rule drops short lines first)")
+        for i, L in enumerate(kept[:-1]):
+            (final if names[kept[i + 1]["sec"]] != names[L["sec"]] else internal).append(L)
+        blocks = []                                  # the song's last kept line is never classed (left out below as well)
     for B in blocks:
         kept = [L for L in B if L["kept"]]
         if o["drop_short"] == "before": f = kept[-1] if kept else None
@@ -381,6 +401,7 @@ def pb_select(S, o=None):
     for n in sung: by[n["_sec"]].append(n)
     cand = [s for s in range(nsec) if _is_refrain(names[s], o)]
     if o["arrival"] == "first_sung": cand = [s for s in cand if by[s]]
+    elif o["arrival"] == "first_min": cand = [s for s in cand if len(by[s]) >= o["min_notes"]]
     elif o["arrival"] != "first_label": raise ValueError(o["arrival"])
     if not cand: return dict(status="no refrain", E=[], F=[], arrival=None)
     a = cand[0]; fs = [a]
@@ -389,10 +410,19 @@ def pb_select(S, o=None):
     elif o["f_extent"] != "instance": raise ValueError(o["f_extent"])
     F = [n for s in fs for n in by[s]]
     if o["e_scope"] == "all_before": E = [n for s in range(a) for n in by[s]]
-    elif o["e_scope"] == "previous_section":
+    elif o["e_scope"] in ("previous_section", "previous_nonrefrain"):
         prev = [s for s in range(a) if by[s]]; E = list(by[prev[-1]]) if prev else []
+        if o["e_scope"] == "previous_nonrefrain" and prev and _is_refrain(names[prev[-1]], o):
+            return dict(status="E is a refrain", E=[], F=[], arrival=names[a])
     else: raise ValueError(o["e_scope"])
-    pick = [n for L in lines if L["pickup"] and L["target"] == a for n in L["notes"]]
+    if o["pickup_def"] == "bar": pick = [n for L in lines if L["pickup"] and L["target"] == a for n in L["notes"]]
+    elif o["pickup_def"] == "line":
+        eids = {id(n) for n in E}
+        pick = [n for L in lines if L.get("cont") == a for n in L["notes"] if id(n) in eids]
+    elif o["pickup_def"] == "line_lastbar":
+        eids = {id(n) for n in E}; fb = info["first_bar"][a]
+        pick = [n for L in lines if L.get("cont") == a for n in L["notes"] if id(n) in eids and n["bar"] == fb - 1]
+    else: raise ValueError(o["pickup_def"])
     if o["pickup_to"] == "F":
         ids = {id(n) for n in pick}; E = [n for n in E if id(n) not in ids]; F = sorted(pick + F, key=lambda n: n["on"])
     elif o["pickup_to"] != "E": raise ValueError(o["pickup_to"])
@@ -419,9 +449,9 @@ def pb_values(sel, o=None):
     def qs(ns):
         x = [n["midi"] for n in ns]; w = [n["dur"] for n in ns] if o["weight"] == "duration" else None
         if o["weight"] not in ("note", "duration"): raise ValueError(o["weight"])
-        return wquant(x, w, 0.10, o["pct_method"]), wquant(x, w, 0.90, o["pct_method"])
-    e10, e90 = qs(sel["E"]); f10, f90 = qs(sel["F"])
-    return dict(W=(f90 - f10) - (e90 - e10), Lo=f10 - e10, Hi=f90 - e90)
+        return wquant(x, w, 0.10, o["pct_method"]), wquant(x, w, 0.90, o["pct_method"]), wquant(x, w, 0.50, o["pct_method"])
+    e10, e90, e50 = qs(sel["E"]); f10, f90, f50 = qs(sel["F"])
+    return dict(W=(f90 - f10) - (e90 - e10), Lo=f10 - e10, Hi=f90 - e90, Mid=f50 - e50)
 
 
 def pb_test(rows, o=None, min_songs=30):
@@ -535,13 +565,110 @@ def run(args):
     print(json.dumps(res, indent=1, default=float))
 
 
+# ----------------------------------------------------------------------------------------------------------------------------------
+# the mended rule files (15:35), run of record: dry2 (counts only) and run2 (the reading, behind the guard)
+# ----------------------------------------------------------------------------------------------------------------------------------
+def pa_l5_step(S, o):
+    """FORMULAS L5's step, printed beside (VALUES): mean log r and mean log2 size in notes, lines (internal) and sections (final)."""
+    c = pa_classify(S, o)
+    if not c["qualifies"]: return None
+    for L in c["final"] + c["internal"]: L["_pick_notes"] = c["info"]["pick_notes"]; L["_down"] = c["info"]["down"]
+    sec_size = collections.Counter(L["sec"] for L in c["lines"] for _ in L["notes"])
+    return dict(r_int=float(np.mean([math.log(pa_r(S, L, o)) for L in c["internal"]])),
+                r_fin=float(np.mean([math.log(pa_r(S, L, o)) for L in c["final"]])),
+                n_line=float(np.mean([math.log2(len(L["notes"])) for L in c["internal"]])),
+                n_sec=float(np.mean([math.log2(sec_size[L["sec"]]) for L in c["final"]])))
+
+
+def dry2(out_path):
+    g = globals()
+    for f in ("pa_r", "pa_D", "pb_values", "wquant", "pa_test", "pb_test", "sign_test", "pa_l5_step"): g[f] = _refuse
+    songs, skipped = load_corpus(); bench = [S for S in songs if S["bench"]]
+    P = []; pr = lambda *a: P.append(" ".join(str(x) for x in a))
+    pr("pab.py --dry2: COUNTS ONLY under the mended rule files (PA_RULE2, PB_RULE2). No ratio, D, W, Lo, Hi or percentile is computed.")
+    pr(f"bench set: {len(bench)} of {len(songs)} parsed; skipped {skipped}")
+    cs = [pa_classify(S, PA_RULE2) for S in bench]
+    pr(f"P-a: qualifying {sum(c['qualifies'] for c in cs)}; lines {sum(c['counts']['lines'] for c in cs)}, kept (>= 3 notes) {sum(c['counts']['kept'] for c in cs)}, "
+       f"final {sum(len(c['final']) for c in cs)} (qualifying songs {sum(len(c['final']) for c in cs if c['qualifies'])}), "
+       f"internal {sum(len(c['internal']) for c in cs)} (qualifying songs {sum(len(c['internal']) for c in cs if c['qualifies'])})")
+    ss = [pb_select(S, PB_RULE2) for S in bench]; st = collections.Counter(x["status"] for x in ss)
+    pr(f"P-b: qualifying {st.get('ok', 0)}; {dict(sorted(st.items()))}; pickup notes moved to F on qualifying songs: "
+       f"{sum(x.get('pickup_notes', 0) for x in ss if x['status'] == 'ok')} in {sum(1 for x in ss if x['status'] == 'ok' and x.get('pickup_notes'))} songs")
+    pr(""); pr(f"{'song':48s} | P-a kept/final/internal Q | P-b E / F status")
+    for S, c, x in zip(bench, cs, ss):
+        pr(f"{os.path.basename(S['path']).replace('.varms.hum', '')[:48]:48s} | {c['counts']['kept']:3d}/{len(c['final']):2d}/{len(c['internal']):3d} "
+           f"{'Q' if c['qualifies'] else '-'}       | E {len(x['E']):3d} F {len(x['F']):3d} {x['status']}")
+    txt = "\n".join(P) + "\n"; open(out_path, "w").write(txt); print(txt)
+
+
+def _pb_beside(bench, o):
+    rows = [r for r in (pb_values(pb_select(S, o), o) for S in bench) if r]
+    W = [r["W"] for r in rows]; Lo = [r["Lo"] for r in rows]
+    return dict(songs=len(rows), median_W=float(np.median(W)) if W else None, W=sign_test(W), median_Lo=float(np.median(Lo)) if Lo else None, Lo=sign_test(Lo))
+
+
+def run2(args):
+    sys.path[:0] = [os.path.join(JR, "run12", "experiments")]
+    import common12 as C12
+    for p in (os.path.abspath(__file__), os.path.abspath(args.rule)):
+        if not C12._pushed_clean(p): raise SystemExit(f"REFUSED: {p} not committed, unmodified and pushed to origin/judging-research")
+    from scipy import stats
+    songs, skipped = load_corpus(); bench = [S for S in songs if S["bench"]]
+    names = [os.path.basename(S["path"]).replace(".varms.hum", "") for S in bench]
+    # P-a
+    D = [pa_D(S, PA_RULE2) for S in bench]
+    Dn = [pa_D(S, dict(PA_RULE2, rest_clause=False)) for S in bench]
+    Ds = [pa_D(S, dict(PA_RULE2, cap_on="sum")) for S in bench]
+    ta = pa_test(D)
+    va = ("UNDER POWER (no pass)" if ta["under_power"] and ta["median"] is not None and ta["median"] > 0 and ta["p"] < 0.05 else
+          "KILL (median D <= 0)" if ta["median"] is None or ta["median"] <= 0 else
+          "PASS" if ta["p"] < 0.05 and not ta["under_power"] else "UNSETTLED")
+    l5 = [x for x in (pa_l5_step(S, PA_RULE2) for S in bench) if x]
+    l5s = dict(songs=len(l5), **{k: float(np.mean([x[k] for x in l5])) for k in ("r_int", "r_fin", "n_line", "n_sec")}) if l5 else None
+    if l5s: l5s["step_per_doubling"] = (l5s["r_fin"] - l5s["r_int"]) / (l5s["n_sec"] - l5s["n_line"])
+    # P-b
+    sel = [pb_select(S, PB_RULE2) for S in bench]
+    rows = [pb_values(x, PB_RULE2) for x in sel]
+    ok = [(n, r) for n, r in zip(names, rows) if r]
+    W = [r["W"] for _, r in ok]; Lo = [r["Lo"] for _, r in ok]
+    t1 = sign_test(W, "drop"); t2 = sign_test(Lo, "drop")
+    mW = float(np.median(W)) if W else None; mLo = float(np.median(Lo)) if Lo else None
+    under = len(ok) < 30
+    v1 = ("KILL 1 (median W <= 0)" if mW is None or mW <= 0 else
+          ("UNDER POWER (no pass)" if under else "PASS") if t1["p"] < 0.05 else "UNSETTLED")
+    v2 = ("UNDER POWER (no kill read)" if under else
+          "KILL 2 (median Lo > 0, p < .05): the 'rather than raising' clause fails" if (mLo is not None and mLo > 0 and t2["p"] < 0.05)
+          else "no kill 2")
+    K = 3; ak = 0.05 / K
+    res = dict(rule=args.rule, corpus="bench", songs=len(bench), skipped=skipped,
+               Pa=dict(opts=PA_RULE2, **ta, verdict=va, at_window_alpha=dict(alpha=ak, p_below=ta["p"] is not None and ta["p"] < ak),
+                       beside_note_alone=pa_test(Dn), beside_cap_on_sum=pa_test(Ds), beside_L5=l5s,
+                       per_song={n: d for n, d in zip(names, D) if d is not None}),
+               Pb=dict(opts=PB_RULE2, songs=len(ok), status=dict(collections.Counter(x["status"] for x in sel)),
+                       W=dict(median=mW, **t1), verdict_1=v1, Lo=dict(median=mLo, **t2), verdict_2=v2,
+                       at_window_alpha=dict(alpha=ak, W_p_below=t1["p"] is not None and t1["p"] < ak, Lo_p_below=t2["p"] is not None and t2["p"] < ak),
+                       beside_pickup_bar=_pb_beside(bench, dict(PB_RULE2, pickup_def="bar")),
+                       beside_pickup_line=_pb_beside(bench, dict(PB_RULE2, pickup_def="line")),
+                       beside_median_Hi=float(np.median([r["Hi"] for _, r in ok])) if ok else None,
+                       beside_median_Mid=float(np.median([r["Mid"] for _, r in ok])) if ok else None,
+                       beside_Hi_pos=sum(1 for _, r in ok if r["Hi"] > 0), beside_Lo_neg=sum(1 for _, r in ok if r["Lo"] < 0),
+                       per_song={n: r for n, r in ok}))
+    txt = json.dumps(res, indent=1, default=float)
+    open(args.out, "w").write(txt); print(txt)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true"); ap.add_argument("--run", action="store_true")
     ap.add_argument("--rule"); ap.add_argument("--pa", default="{}"); ap.add_argument("--pb", default="{}")
     ap.add_argument("--corpus", default="bench", choices=["bench", "all"])
+    ap.add_argument("--dry2", action="store_true"); ap.add_argument("--run2", action="store_true"); ap.add_argument("--out")
     a = ap.parse_args()
-    if a.dry: dry(os.path.join(HERE, "dry_output.txt"))
+    if a.dry2: dry2(os.path.join(HERE, "dry2_output.txt"))
+    elif a.run2:
+        if not (a.rule and a.out): raise SystemExit("--run2 needs --rule PATH and --out PATH")
+        run2(a)
+    elif a.dry: dry(os.path.join(HERE, "dry_output.txt"))
     elif a.run:
         if not a.rule: raise SystemExit("--run needs --rule PATH (the mended rule file, pushed)")
         run(a)

@@ -235,11 +235,50 @@ ls = P.build_lines(S, dict(P.PA_OPTS))[0]
 check("parser: lyric lines 'Hel-lo there.' (with its grace) and 'good bye now.' (the sub-label also cuts)", [len(L["notes"]) for L in ls] == [4, 3])
 check("bench_ok: 4/4, key token -> accepted", P.bench_ok(HUM)[0])
 
+# ---------------------------------------------------------------------------------------------------------------- the mended rules (PA_RULE2, PB_RULE2)
+m, sh, n = summary(P.PA_RULE2)
+check("RULE2 S null (label_next, rest clause kept, cap on rest): D near 0", abs(m) < 0.08 and 0.40 < sh < 0.60, f"median {m:+.3f}, share {sh:.2f}, songs {n}")
+D = [P.pa_D(S, P.PA_RULE2) for S in pos]; D = [d for d in D if d is not None]
+check("RULE2 positive control: section-final last note doubled -> D > 0 in most songs (the rest clause dilutes the note cue: the next line still "
+      "starts on its bar line, so note + rest moves less than the note)", np.mean([d > 0 for d in D]) > 0.75 and np.median(D) > 0.2,
+      f"median {np.median(D):+.3f}, share {np.mean([d > 0 for d in D]):.2f}")
+S = song(line(0, [1] * 4) + line(8, [1] * 4) + line(16, [1] * 4) + line(48, [1] * 4) + line(56, [1] * 4) + line(64, [1] * 4) + line(72, [1] * 4)
+         + line(80, [1] * 4), [(0, "verse"), (6, "solo"), (12, "verse"), (18, "chorus")])
+c = P.pa_classify(S, dict(P.PA_RULE2, min_final=0, min_internal=0))
+fon = sorted(L["notes"][0]["on"] for L in c["final"])
+check("label_next: verse, unsung solo, verse -> the first verse's last line is internal (same label next); verse -> chorus is final; song's last out",
+      fon == [64.0] and len(c["internal"]) == 6, f"final starts {fon}")
+S = song(line(0, [1] * 4) + line(12, [1] * 4) + line(16, [1] * 4) + line(24, [1] * 4), [(0, "verse")])
+c = P.pa_classify(S, dict(P.PA_RULE2, min_final=0, min_internal=0))
+check("label_next: a line followed by two empty bars inside a section is not final (never by a rest)", len(c["final"]) == 0 and len(c["internal"]) == 3)
+S = song(line(0, [1] * 4) + line(8, [1] * 2) + line(16, [1] * 4) + line(24, [1] * 4), [(0, "verse"), (4, "chorus")])
+c = P.pa_classify(S, dict(P.PA_RULE2, min_final=0, min_internal=0))
+check("label_next: a 2-note line is dropped first; the verse's 4-note line before it is final", [L["notes"][0]["on"] for L in c["final"]] == [0.0])
+S = pb_song([("verse", 13, None), ("chorus", 8, None), ("verse", 13, None), ("chorus", 14, None)])
+x = P.pb_select(S, P.PB_RULE2)
+check("first_min: a first chorus of 8 notes is passed over; the arrival is the 14-note chorus; E = the verse just before (13)",
+      x["status"] == "ok" and x["arrival_index"] == 4 and len(x["E"]) == 13 and len(x["F"]) == 14)
+S = pb_song([("verse", 13, None), ("chorus", 8, None), ("chorus", 14, None)])
+check("previous_nonrefrain: the sung section before the arrival is a (short) chorus -> drops out", P.pb_select(S, P.PB_RULE2)["status"] == "E is a refrain")
+S = pb_song([("verse", 13, None), ("solo", 0, None), ("chorus", 14, None)])
+check("previous_nonrefrain: an unsung section between is passed over", P.pb_select(S, P.PB_RULE2)["status"] == "ok")
+notes = line(0, [1] * 12) + line(12, [1] * 2, end_punct=False) + line(16, [1] * 12)
+S = song(notes, [(0, "verse"), (4, "chorus")])
+x = P.pb_select(S, P.PB_RULE2)
+check("line_lastbar: the 2-note pickup in bar 3 running into the chorus moves to F (E 12, F 14)", (len(x["E"]), len(x["F"])) == (12, 14), f"{len(x['E'])}, {len(x['F'])}")
+notes = line(0, [1] * 8) + line(8, [1] * 8, end_punct=False) + line(16, [1] * 12)
+S = song(notes, [(0, "verse"), (4, "chorus")])
+x = P.pb_select(S, P.PB_RULE2); y = P.pb_select(S, dict(P.PB_RULE2, pickup_def="line")); z = P.pb_select(S, dict(P.PB_RULE2, pickup_def="bar"))
+check("run-on line (E's last line has no end mark, bars 2-3): line_lastbar moves only bar 3's 4 notes; line moves all 8; bar moves none",
+      (len(x["E"]), len(y["E"]), len(z["E"])) == (12, 8, 16), f"{len(x['E'])}, {len(y['E'])}, {len(z['E'])}")
+x = [60] * 12 + [72]
+check("Mid: duration-weighted median difference is returned", "Mid" in P.pb_values(P.pb_select(pb_song([("verse", 13, None), ("chorus", 13, None)]), P.PB_RULE2), P.PB_RULE2))
+
 # ---------------------------------------------------------------------------------------------------------------- the dry path cannot reach a value
 saved = {f: getattr(P, f) for f in ("pa_r", "pa_D", "pb_values", "wquant")}
 for f in saved: setattr(P, f, P._refuse)
 try:
-    for S in null[:50] + [S3, S4]: P.pa_classify(S, P.PA_AS_WRITTEN); P.pb_select(S, P.PB_AS_WRITTEN)
+    for S in null[:50] + [S3, S4]: P.pa_classify(S, P.PA_AS_WRITTEN); P.pb_select(S, P.PB_AS_WRITTEN); P.pa_classify(S, P.PA_RULE2); P.pb_select(S, P.PB_RULE2)
     ok = True
 except RuntimeError: ok = False
 for f, g in saved.items(): setattr(P, f, g)
