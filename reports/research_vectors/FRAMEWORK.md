@@ -1,65 +1,88 @@
-**Mantra: engine checked (ORDER_one_framework.md, 12:25; the six floor checks as coded in `oh_measures.py` and `build_checks.py` on luthier-v8-stage1; LIFT_SAME; I1, I4, I5, I6 as posted; M1 to M3 as mended; TRIED §8c); goal (a mathematical framework by which we can know, from the notes alone, that the music works); mathematics first (axioms first; nothing below was read from a song).**
+**Mantra: engine checked (ORDER_one_framework.md, 12:25; the six floor checks as coded in `oh_measures.py` and `build_checks.py` on luthier-v8-stage1; LIFT_SAME; I1, I4, I5, I6 as posted; M1 to M3 as mended; test songs' FRAMEWORK_CHECK.md, A to G, all taken; TRIED §8c); goal (a mathematical framework by which we can know, from the notes alone, that the music works); mathematics first (axioms first; nothing below was read from a song).**
 
-# FRAMEWORK. One listener, five axioms: what follows, what does not, and the first new prediction
+# FRAMEWORK. One listener, five axioms, one quantity: what follows, what does not, and what is new
 
-*Kept and amended each wake; each amendment is dated at the foot. Version 2, 15 Dec 2026.*
+*Kept and amended each wake; each amendment is dated at the foot. Version 3, 15 Dec 2026: rebuilt around one quantity after test songs' check (F); every grade they lowered is lowered here.*
 
 ## The axioms (stated once)
-- **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections) using speech's cues for units and their prominence:
-  - metrical strength, where English listeners posit word onsets at strong syllables (Cutler and Norris 1988; in song, Palmer and Kelly 1992);
-  - duration, with units' ends lengthened, about 1.7 times in speech (Wightman et al. 1992; CONSTANTS.md);
-  - pitch as a **local** excursion, with focus marked by a widened pitch range (Pierrehumbert 1980; Xu 1999), against a line that drifts down ('t Hart, Collier and Cohen 1990).
-- **F2. Decoding is bounded.** Cues draw on limited resources. A unit whose cues are masked, contradicted or overloaded is decoded worse:
-  - a voice must be segregated as its own stream (Bregman 1990);
+- **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections). It uses speech's cues for units and their prominence:
+  - **metrical strength:** English listeners posit word onsets at strong syllables (Cutler and Norris 1988; in song, Palmer and Kelly 1992);
+  - **duration:** units' ends are lengthened, about 1.7 times in speech, more before larger breaks (Wightman et al. 1992);
+  - **pause and pitch reset** after a unit's end ('t Hart, Collier and Cohen 1990);
+  - **pitch as a local excursion,** against a line that drifts down (Pierrehumbert 1980). Focus is marked by a widened pitch range (Xu 1999).
+  - **transitional-probability dips** between units (Saffran, Aslin and Newport 1996; for tones, Saffran et al. 1999). *Added in v3, test songs' E.*
+- **F2. Decoding is bounded.** Cues draw on limited resources. A unit whose cues are masked, contradicted or overloaded is decoded with lower probability:
+  - the voice must be segregated as its own stream (Bregman 1990);
   - syntactic and tonal integration share one resource (Patel 2003; Fedorenko et al. 2009);
   - a few chunks are held at once (Cowan 2001).
-- **F3. What is decoded is stored as ACT-R stores it.** Power-law traces that sum, with decay set by activation at each hearing (Pavlik and Anderson 2005; M1's constants, both fitted sets).
-- **F4. Units are coded against frames inferred from the signal so far.** Pitch is coded against a tonal frame (Krumhansl and Kessler 1982), time against a metre, and magnitude against the level the context has set (Helson 1964). A frame must be inferred before a departure from it can be coded as a departure.
+- **F3. What is decoded is stored as ACT-R stores it.** Power-law traces sum, with decay set by activation at each hearing (Pavlik and Anderson 2005; M1's constants, both fitted sets). **Retrieval uses partial matching:** a near return strengthens the stored unit in part, scaled by its similarity. That is ACT-R's own retrieval, in place of the all-or-none matching v1 and v2 assumed (test songs' C). The mismatch penalty's constant is not fixed here.
+- **F4. Units are coded against frames inferred from the signal so far.** Pitch is coded against a tonal frame (Krumhansl and Kessler 1982), time against a metre induced from periodic accents (Povel and Essens 1985), and magnitude against the level the context has set (Helson 1964). A frame must be inferred before a departure from it can be coded as a departure.
 - **F5. What a song gives a listener is what of it the listener holds, and the arrivals the listener knows are coming.** Anticipating a known arrival is rewarded (Salimpoor et al. 2011). **That this is the song's value is assumed, not read.** It is the framework's one assumption about value; F1 to F4 are about hearing and memory.
 
-## What follows, item by item
+## The one quantity
+**HELD = Σ over the song's units u, at every scale, of P(u decoded) × R(u)**
+- **P(u decoded)** comes from F1, F2 and F4's cues at u: its boundaries marked, its stresses where the parse expects them, its voice segregated, its frame set.
+- **R(u)** is u's recall at the next meeting from F3, on its own hearings (with near returns counted in part).
+- **Each floor is a term of P(u decoded)** at the units it touches. A floor failure lowers the chance those units are decoded; it does not zero the song (test songs' F). So the floors' constants should come out as the size of the loss, not as fixed thresholds. That is the work this page owes.
+- **CARRY (M2) and CARRY_SCALES (M3) are HELD with P(decoded) = 1,** the case of a sound song that passes every floor. So for two sound songs, HELD's ranking is CARRY's.
+- **I4's share is the second term of F5** (arrivals known ahead), not yet joined to HELD. It is written beside HELD, not added to it, until a common unit is derived.
+
+## What follows, item by item (v3 grades)
 
 | What we hold | From | Status | The derivation, in one line |
 |---|---|---|---|
-| **LINE_END_HOLD** (a line's last note at least 1.5 times the line's median) | F1 | **Derived** | A line is decoded as a unit where its end is lengthened. The floor's 1.5 sits under speech's 1.7, so it asks less than speech gives. |
-| **STRESS_BEAT** (stressed syllables on beats more than unstressed) | F1 | **Derived** | Listeners posit a word onset at a strong position; a stress off the beat misleads the parse. |
-| **PROSODY_FIT** | F1 | **Derived, in the FIT_ACCENT form only** | Prominence is beat, length and local pitch together. The first form's pitch against the line's median contradicts F1's declination (test songs' check A), so F1 derives FIT_ACCENT and **contradicts the first form**. |
-| **RETURN_KEPT** (the same words return on the same intervals) | F3, F4 | **Derived** | A return strengthens the stored unit only if it is the same unit. Intervals make it the same under any key (F4). A changed return is a new item and adds nothing to the old (F3, M1). |
-| **SUPPORT** (the accompaniment attacks 4 or more times in the voice's bars) | F4 | **Derived in form, not in its constant** | The metre is a frame the listener must infer. A sung line alone does not reliably carry it (I7, withdrawn), so the bed supplies it. One attack per beat cues every beat. **So the floor's constant should be the metre's beats a bar, not 4** (see the first prediction). |
-| **PART_MOTION** (accompaniment parts not stuck in one figure or block chords) | none | **Not derivable** | Its reasons were raters' named faults. F2 gives no cost for a static part that does not mask the voice. A separate fact; the account is that much smaller. |
-| **LIFT_SAME** (the refrain sits above the level the song has set) | F4, F1 | **Derived, by one stated extension** | Magnitude is coded against the level set (F4). Speech marks focus by widening the pitch range (F1). The refrain is the song's focus at section scale. *Carrying focus from the word to the section is an extension, stated as a risk.* |
-| **I1: the frame is set before it is departed from** | F4 | **Derived** | A departure is coded as one only against an inferred frame. Before the frame is set, a departure resets the frame instead. |
-| **I4: the title is prepared before it arrives** | F5, F3 | **Derived, given F5** | A known arrival is rewarded; knowledge of it comes from the song's own stored past. I4's beat count also needs the additivity premise (I4_CHECK B), which F5 does not give: **F5 derives the share, not the count.** |
-| **I5: words and tune take turns** | F2 | **Derived** | Syntactic and tonal integration share one resource. The rearrangement optimum follows (I5_CHECK A). |
-| **I6: the tune marks its own lines** | F1 | **Derived, weakly** | Units are found where transitional probability dips (Saffran et al. 1996, an F1 cue for segmentation). Its law's "more" is not bounded by F1. |
-| **DOWNBEAT_FIT, HELD_FIT** (nets: shares of chord tones on downbeats and held notes; "higher is not better") | F4 | **The floor derived; "not higher" not derivable** | A tonal frame is inferred from the stable tones the signal gives at its strong moments, so a build with almost none on downbeats or held notes leaves the frame unset (F4). Nothing in F1 to F5 costs a song for too many, so the note that higher is not better (fix 432) is a separate fact. |
-| **M1: spread the early returns** | F3 | **Derived** | M1's steps are F3's. |
-| **M2: CARRY, a few units each returning near n\*** | F3, F5 | **Derived** | What is held is the value (F5); F3 gives the optimum. |
-| **M3: every scale near n\*** | F3, F1 | **Derived** | F1 gives units at every scale, and F3's n* does not depend on the unit's length. |
+| **STRESS_BEAT** | F1 | **Derived** | A stress off the beat misleads the parse: a term of P(decoded) at that word. |
+| **PROSODY_FIT** | F1 | **Derived in the FIT_ACCENT form; the first form contradicted** | Prominence is beat, length and local pitch. The first form's pitch against the line's median contradicts F1's declination. |
+| **LINE_END_HOLD** | F1 | **Derived in form only** | A unit's end is cued by lengthening **or** a pause. The derived form reads the last note plus any following rest against the median. Its 1.5 is not derived (test songs' B). |
+| **RETURN_KEPT** | F3 | **Derived as a balance, under partial matching** | A near return strengthens the old unit in part. The more it differs, the less it adds, and the more it is a new unit to hold. The law is "how near a return must be", with a constant (the mismatch penalty) not yet fixed. The all-or-none form of v2 is withdrawn (test songs' C). |
+| **SUPPORT** | none | **Not derived** | Its code counts pitched note events, drums out, for a reason about exposure. F4 derives a different measure: a metre cue (onsets per beat, all parts, drums in), sufficient but not necessary for inducing the metre. No floor constant follows. The v1 prediction is withdrawn (test songs' A). |
+| **PART_MOTION** | none | **Not derivable** | Its reasons were raters' named faults; F2 gives no cost for a static part that does not mask the voice. |
+| **DOWNBEAT_FIT, HELD_FIT** | F4 | **The floor derived; "not higher" not derivable** | A tonal frame is inferred from stable tones at strong moments. Nothing costs a song for too many. |
+| **LIFT_SAME** (the refrain above the level set) | F1, F4 | **Derived in another form: range, not level** | Focus widens the pitch range (Xu 1999). Carrying that from the word to the section derives "the refrain's range is wider than the level-setting sections'", not "above" (test songs' D). F4's level gives contrast in either direction. **LIFT_SAME's "above" is not derived.** |
+| **I1** (the frame before departure) | F4 | **Derived** | A departure is coded as one only against an inferred frame. |
+| **I4** (the title prepared) | F5, F3 | **Derived given F5, in the share form** | F5 rewards a known arrival; it does not add reward over time, so the share follows and the count does not. |
+| **I5** (words and tune take turns) | F2 | **Derived** | Syntactic and tonal integration share one resource; the rearrangement optimum follows. |
+| **I6** (the tune marks its lines) | F1 | **Derived, now that F1 holds the cue** | Units are found at transitional-probability dips. Its "more" is not bounded. |
+| **M1** | F3 | **Derived** | M1's steps are F3's. |
+| **M2, M3** | F3, F5 | **Derived** | HELD with P(decoded) = 1. |
 
-**Contradicted:** PROSODY_FIT's first form (by F1's declination). Nothing else held is contradicted.
+**Contradicted:** PROSODY_FIT's first form. **Withdrawn here:** v1's SUPPORT derivation and its prediction; v2's all-or-none RETURN_KEPT.
 
-**Not derivable:** PART_MOTION; anything about which harmonies are chosen beyond the frame (F4 says closes return to the frame, which is PR04's floor, and nothing about which chord); melodic beauty beyond what is decoded, held and anticipated.
+**Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above"; which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
 
-**What the framework ranks with.** Only F5 speaks of better, and through it the framework's ranking quantities are what is held (M2's CARRY, M3's CARRY_SCALES) and what is anticipated (I4's share). The six floors and LIFT_SAME follow as **conditions for decoding at all**: a song that fails one is not decoded as written, so nothing of it is held. **So the floors and the ranking are one account:** decode first (F1, F2, F4), then hold (F3), then value (F5).
+## Predictions
 
-## The first new prediction: SUPPORT's constant is the metre's beats a bar
-None of the items above states this. It follows from F4 by the same step that derives SUPPORT's form.
-- **Derived:** the bed's job is to cue the metre, so the floor is one attack per beat in the voice's bars. That is **4 in 4/4, 3 in 3/4, and 2 in 6/8** (dotted-quarter beats), not a fixed 4.
-- **What the fixed 4 then does:** it reads sound songs in 3/4 and 6/8 as thinly supported when they cue every beat.
-- **Prediction, before any reading:**
-  - On real records already held (Lakh, where SUPPORT read 0.98), the fixed-4 SUPPORT reads lower on songs in 3/4 and 6/8 than on songs in 4/4.
-  - The metre-scaled form (attacks at least equal to beats a bar) reads alike across metres.
-  - **Kill:** the fixed form reads no lower in 3/4 and 6/8 than in 4/4 (difference at or below 0.01), or the metre-scaled form still reads lower there by as much.
-- **Why it matters to the engine:** the writer's 3/4 and 6/8 songs (the banked test lyrics, song 79's rolling 6/8) are read against a constant made for 4/4.
+### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened)
+- **The prediction:** within a song, the ratio (last note plus any following rest, against the line's median) is larger at section-final lines than at section-internal lines.
+  - **A section-final line** is the last sung line before a change of section label, or before one bar or more with no sung note.
+  - **The song's last line is left out:** it ends the song, not a section.
+- **Kill:** the within-song difference is at or below zero. Fewer than 30 songs with two or more sections is under power, and no pass.
+- **What it tests:** F1, not a ranking. Test songs expect it true of almost every notated song, so it would confirm F1 and rank nothing (test songs' G). **It is not for the judge.**
 
-## The second new prediction: final lengthening grows with the boundary's level
-- **Derived from F1.** In speech, pre-boundary lengthening grows with the strength of the boundary: more before an intonational phrase break than before a smaller break, and more there than at a word's end (Wightman et al. 1992). If a song is decoded as speech is, its units' ends carry the same ladder.
-- **So:** the last sung note of a **section** is lengthened more, against its line's median, than the last note of a line inside the section. A line's last note is lengthened more than the last note of a half-line, a word group ending inside the line.
-- **Not stated by any item held.** LINE_END_HOLD reads one level, with one threshold (1.5).
-- **Prediction, before any reading:** on held records where LINE_END_HOLD passed away from home (Hooktheory, CoCoPops), the ratio (last note ÷ line median) is larger at section-final lines than at section-internal lines, within song. **Kill:** the within-song difference is at or below zero. Fewer than 30 songs with two or more sections is under power, and no pass.
-- **What it would give the engine:** a ladder (half-line, line, section) in place of one threshold, read from F1, not from songs.
+### P-b. A refrain widens its range rather than raising its level (F1, the derived form of LIFT_SAME)
+- **The prediction:** within a song, a refrain's sung pitch range (90th minus 10th percentile, semitones) is wider than that of the sections before its first arrival. The widening shows at both ends, not only at the top.
+- **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
+- **On held records** (CoCoPops, Hooktheory), rule first, by judging research when its pass allows. It tests F1's extension from the word to the section.
+
+## The one law the framework would put to the judge first (the maintainer's ask, 13:20)
+**M2's CARRY, read as HELD on sound songs: of two versions of one song with the same notes in every line, the one whose units' counts and placement are nearer the optimum is held better.**
+- **Why this one:** it is the only ranking law the framework derives in full (F3 and F5, P(decoded) = 1 for sound songs). Its steps are checked twice, and its quantity is mended six times before any reading.
+- **The pairs it needs are clean and one-thing-changed:** the same lines, rearranged in their order or count of returns.
+  - **Blocked against interleaved,** for example verse verse chorus chorus against verse chorus verse chorus: CARRY says interleaved.
+  - **A chorus sung 3 times against 7 times** in a song of fixed length: CARRY says near n*.
+- **What a judge passing it would mean:** that an AI judge prefers, between two sound versions, the one memory theory says is better kept. That is the first claim about "better" the framework can put to anyone.
+- **What I hold back:** the size at the second fitted set is small (about 3% between k = 3 and k = 8). So the pairs should be built at the first set's largest differences, and that choice should be said.
 
 ## Amendments
-- 15 Dec, version 1: axioms F1 to F5; fourteen items placed: twelve derived (four of them under a stated condition), SUPPORT derived in form but not in its constant, PART_MOTION not derivable, and PROSODY_FIT's first form contradicted; first new prediction.
-- 15 Dec, version 2: DOWNBEAT_FIT and HELD_FIT placed (the floor derived from F4; "not higher" not derivable); second new prediction (final lengthening grows with the boundary's level, F1).
+- 15 Dec, version 1: axioms F1 to F5; fourteen items placed; first new prediction (SUPPORT's constant).
+- 15 Dec, version 2: DOWNBEAT_FIT and HELD_FIT placed; second prediction (the lengthening ladder).
+- 15 Dec, version 3, after test songs' FRAMEWORK_CHECK (A to G, all taken):
+  - rebuilt around one quantity, HELD = Σ P(decoded) × R;
+  - F1 now holds pause, pitch reset and transitional-probability dips;
+  - F3 takes partial matching;
+  - SUPPORT not derived, and v1's prediction withdrawn;
+  - LINE_END_HOLD in form only;
+  - RETURN_KEPT a balance;
+  - LIFT_SAME derived as range, not level, with a new prediction (P-b);
+  - P-a sharpened and marked as a test of F1, not a ranking;
+  - the first law for the judge named: CARRY on rearranged returns.
