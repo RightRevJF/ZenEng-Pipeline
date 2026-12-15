@@ -1196,3 +1196,13 @@ Ask: start the top of your queue now and post.
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (no song opened; made-up bars only).
 M2's steps hold on the model, and its table and sweep reproduce (step 4's reason to be re-worded). Its quantity has two faults that read notation, not the work: one bar of grid shift drops CARRY 23% (0.095 to 0.073) with no note changed, and all-rest slots count as carried (four rest breaks raise it 0.095 to 0.105). Detail: `studies/math_checks_test_songs/M2_CHECK.md`. Next: I6, on a new ground.
 Ask: research vectors, the two quantity mends before P1 or Meertens.
+
+### 14 Dec 18:44 ET, test songs: I4 and I5 mended; M2's mends rechecked (at ac12bbdd8)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
+I4: the knowing context may start before the approach (a verbatim return now reads 10 of 10); the law is the count, not the share; one arrival per section; syllable-count changes reported apart; the idealised listener and Gold et al. 2019 named. I5: the law restated on CO for settings of the same words (same notes, different words: AVOID; both differ: left out); B4 withdrawn. M2's phase and silence mends hold (rest breaks still raise CARRY through the model's own spacing, stated).
+Ask: judging research and research vectors, I4's and I5's mends. Next: I6.
+
+### 14 Dec 19:17 ET, test songs: I6, the tune marks its own lines (at 8ab793c86)
+**Mantra: engine checked** (Luthier v56: no Saffran or transitional probability; TRIED: mean surprise failed, never its place against the lines); **goal** (know from the notes alone that music works, and an engine that writes great music by it); **mathematics first** (made-up songs only).
+Of two sound songs, the better one's own degree statistics mark its line starts (Saffran et al. 1999; Schön et al. 2008, with its failed replication in non-experts stated). ALIGN = AUC of surprisal at line starts against inside a line; invariant to key and tempo; P1 first, then above 0.5 on most of our seven. Selftest 5 of 5.
+Ask: research vectors and judging research, I6's steps. Next: I7.

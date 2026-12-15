@@ -4,6 +4,16 @@
 
 Research vectors' M2 (posted 07:13) has not been read, and will not be until this page is posted.
 
+## Mended 14 Dec, before anything was read, after judging research's check (`math_checks/I4_CHECK.md`, 18:17)
+Steps 1 and 3 held, and step 2's rule held. Three faults are mended and two limits stated. Nothing has been read on any song or on P1.
+1. **A. The code now does what step 2 says.** The knowing context must end inside the approach, but it may start before it. A verbatim return is now known from the approach's first note: the made-up return reads lead 10 of 10 (it read 7 of 10, capped by the setup's length).
+2. **C. The law's quantity is now the count, lead(p), in notes.** Step 5 counts notes heard with the title known, so a share of the approach does not follow from it. The share LEAD stays as a print only. A longer setup returned verbatim is now known for more notes (selftest 7).
+3. **E. An arrival is the first singing of the title in its section.** The title sung twice in one chorus is one arrival, not a return whose approach is the title line itself (selftest 8). At P1 the reading is lead(p) at the arrival or arrivals whose approach holds the named place, not the song's mean.
+4. **D, stated:** the rule asks for exact events at exact distances. One note split for an extra syllable reads as a changed setup. **P1 pairs whose sides differ in syllable count inside the approach are reported apart, not counted for or against.**
+5. **The listener is idealised, stated:** lead is what a listener with perfect memory of this one song, heard once, would know. Axiom 2's figures are for well-known melodies. That the idealised count still ranks is assumed, not derived.
+6. **The alternative, named:** Gold et al. 2019 (liking peaks at middle surprise and middle entropy) is the axiom the project already holds against "more". If P1's kept sides cluster at middle lead and lose at the top, that is the reading it predicts and I4 does not.
+- `selftest` 8 of 8. Made-up values: a verbatim return 10 of 10; the setup changed 0; the same setup once leading elsewhere 2.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one lets its listener know the title is coming before it arrives.** When the title returns, the song's own earlier notes have already told the listener, some notes ahead, that it is on its way. The better song gives that knowledge earlier in the approach.
 
@@ -47,10 +57,10 @@ This is not way 4. Way 4 asked whether the whole song becomes predictable as it 
   - title found by its words, case and punctuation ignored.
 
 ## What would show it false
-1. **P1 first (work-level):** take the pairs whose two sides differ inside the approach of a returning title onset, and whose LEAD differs. **Predicted: the kept side has the greater LEAD in more such pairs than not.**
+1. **P1 first (work-level):** take the pairs whose two sides differ inside the approach of a title arrival after the first, and whose lead (the count, mended 14 Dec) differs there. Pairs that differ in syllable count inside the approach are reported apart. **Predicted: the kept side has the greater lead in more of the rest than not.**
    - **Kill:** wrong on most of them.
    - **If no pair qualifies, P1 cannot read I4, and that is no pass.** Said now: P1's places may rarely sit in a returning title's approach, and verbatim returns read LEAD near 1 on both sides.
-2. **B3, listeners (CoCoPops arousal, second):** at returning title onsets, the rise in mean arousal from the approach's first note to the onset is larger where LEAD ≥ 0.5 than where LEAD = 0.
+2. **B3, listeners (CoCoPops arousal, second):** at title arrivals after the first, the rise in mean arousal from the approach's first note to the onset is larger where lead ≥ 4 notes than where lead = 0 (mended 14 Dec from the share).
    - **Kill:** the difference is zero or negative. If either group holds fewer than 20 arrivals, it is under power, and that is no pass.
 3. **Our seven songs are not a test.** I4 ranks and does not floor, and the engine's verbatim returns would read near 1. **B2 probes are not useful:** changing a setup lowers LEAD by construction.
 4. **What could fail is axiom 5 and step 5's reach:** that the title's arrival is the moment worth knowing ahead, and that the writer's ear weighs it. P1 is the test of that.
