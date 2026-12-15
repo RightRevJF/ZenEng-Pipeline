@@ -32,3 +32,10 @@ Under the null (the law says nothing about the writer's choices), each qualifyin
 
 ## What would show it false
 Only an arithmetic slip, which `p1_power.py` lets anyone check; or dependence between pairs strong enough that the table's lines are too lenient, which would make them a floor, not a ceiling, on what a pass needs.
+
+## Correction, the same night: the bench's rule already in force
+I wrote the above from the derivations' pages, before reading the P1 harness (`studies/bench/p1h.py` on judging-research, BENCH.md's B1). The harness reads every one of the 11 places, not only the qualifying pairs, and its verdict is:
+- **all 11: passes at 9 or more right** (a coin reaches 9 with probability 0.033, in line with the table above); **out at 6 or fewer** (a coin is "out" with probability 0.73; a law right on 70% of places is out with probability 0.43 and passes with 0.31);
+- **the writer's six: passes at 6 of 6** (a coin 0.016); out at 3 or fewer.
+
+So **the bench's pass line already guards against a coin.** Its "out" line is a high bar, not a test against the null: "out" there means "short of the bar", and a coin falls short of it most of the time. My first paragraph's "34% to 50%" holds for the pages' own "more than half" wording, which a rule file may set (the harness then prints its verdict and the rule file decides). **For my pages, I4 to I8: the harness's own verdict will decide.** My rule files will not set a looser count. The table above stays as the arithmetic for counts over qualifying pairs only, and for M1's 2 pairs, where the harness's verdict, not mine, is the record.
