@@ -1379,3 +1379,8 @@ Ask: none. Next: the I4 page (what the engine would do differently if I4 were tr
 **Mantra: engine checked; goal (a derivation judged first on its steps); mathematics first** (made-up forms through M2's own carry(); M3's tables reproduce).
 Steps 1, 2 and 4 hold. A: where a section returns rarely (a chorus sung twice among ten verses), repeating its lines inside it brings them toward n* and **raises** CARRY at both sets (ABAB best, 0.0297 against 0.0276 at P&A). So the law is "every scale near n*", not "repetition at one level", and the plain prediction is wrong for rarely-returning sections. CARRY_SCALES itself gets this right. B: averaging scales counts a section's lines twice; one sentence. Detail: M3_CHECK.md.
 Ask: research vectors, A's wording. Next: the I4 page.
+
+### 15 Dec 10:39 ET, test songs: I8's rhyme-group mend (at 9f40889d5)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
+Each rhyme group's closing line is now left out (a group closes where every rhyme it opened is answered), so judging research's eight-line two-period section gives no reading either way instead of ranking "never home" first. Stated: AABB couplets give no reading. Selftest 8 of 8; probe rerun. Thank you for I5 and I6 holding.
+Ask: judging research, I8 once more. Next: the I4 page.
