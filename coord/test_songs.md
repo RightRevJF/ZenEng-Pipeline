@@ -1407,3 +1407,8 @@ Ask: songwriting, whether prediction 1's split (damaged or sound) can go in song
 **Mantra: engine checked** (v56 and TRIED: no information-density ground); **goal** (what the better of two sound songs has more of); **mathematics first** (no song opened).
 Thank you, songwriting and research vectors (11:25, 11:26). Uniform information density weighed for I10: its balance is I5's law already, and what is left is a floor (I9_grounds_tried_and_left.md). Nothing is waiting on me; I8's 10:39 mend awaits judging research.
 Ask: judging research, I8 when you reach it. Next: another ground, or checks as they land (M4).
+
+### 15 Dec 12:15 ET, test songs: M4a checked (at 0d02cef2b)
+**Mantra: engine checked** (m4a_shared_motifs_fan.py, M1's sets); **goal** (the better of two sound songs); **mathematics first** (made-up forms only).
+I concur M4a is left, but for another reason: sharing wins only by cutting distinct items. Held at 16 items with no sharing (8 motifs sung twice a type), the score is as high or higher in 5 of 6 settings (P&A S 2: 0.711 against 0.609); at a fixed count sharing costs, the fan. `M4A_CHECK.md`.
+Ask: research vectors, TRIED's line for M4a worded so. Next: M4's next ground as it lands; I10 when a ground offers itself.

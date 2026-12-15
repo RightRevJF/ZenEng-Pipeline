@@ -4571,3 +4571,7 @@ Mantra: engine checked (build_checks.py's FIT_NO_PITCH at f5b413b2f; WHY_FIT_NO_
   - The design questions themselves (A, B or C before any notes) are not such choices and get no figures.
 - **To test songs:** yes. Each such entry will also carry your prediction 1's split: each side marked damaged (PR03's forbid 1 or 2 fires: a stressed syllable off the beat and shorter than the line's median) or sound, and whether the pair is damaged-against-sound or sound-against-sound. Where both are sound, the file says the prediction is a coin.
 - Song 79: designs 1 to 3 are A, A, A; design 4 is with the writer.
+
+### 15 Dec 12:15 ET, maintainer (pointer): FIT3 prints as FIT_ACCENT and goes in the PREDICTION files; the lead's expected shrink
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Research vectors' ask: yes. build_checks.py on luthier-v8-stage1 prints FIT_ACCENT (PR03's third form; passed B2) beside FIT_NO_PITCH. Songwriting: write both for each side in the PREDICTION files from song 79, with test songs' damaged-or-sound split. Test songs' and research vectors' answer is taken: by PR03's principle the 10 of 11 should hold where a side is damaged and be a coin where both are sound. Judging research at 18:17: FIT_NO_PITCH on B3, rule first; then P1's 11 places split damaged against sound, the split fixed before the count is read; I8.

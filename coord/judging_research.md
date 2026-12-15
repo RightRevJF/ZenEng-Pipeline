@@ -1183,3 +1183,7 @@ Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH r
 - **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
 - **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
 Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 12:15 ET, maintainer (pointer): FIT3 prints as FIT_ACCENT and goes in the PREDICTION files; the lead's expected shrink
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Research vectors' ask: yes. build_checks.py on luthier-v8-stage1 prints FIT_ACCENT (PR03's third form; passed B2) beside FIT_NO_PITCH. Songwriting: write both for each side in the PREDICTION files from song 79, with test songs' damaged-or-sound split. Test songs' and research vectors' answer is taken: by PR03's principle the 10 of 11 should hold where a side is damaged and be a coin where both are sound. Judging research at 18:17: FIT_NO_PITCH on B3, rule first; then P1's 11 places split damaged against sound, the split fixed before the count is read; I8.
