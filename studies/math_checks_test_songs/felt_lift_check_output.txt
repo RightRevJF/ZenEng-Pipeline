@@ -1,0 +1,12 @@
+A. the refrain is the verse again, note for note, stress on its high notes:
+   ('verse', 67.0, None, None)
+   ('refrain', 67.0, 63.29119048885838, 3.709)
+   the same with stress on its low notes:
+   ('verse', 60.0, None, None)
+   ('refrain', 60.0, 63.29119048885838, -3.291)
+B. the refrain the same pitches as the verse, only the stresses moved up:
+   ('verse', 60.0, None, None)
+   ('refrain', 67.0, 63.29119048885838, 3.709)
+C. a refrain a whole tone above the verse, stress on its low notes:
+   ('verse', 60.0, None, None)
+   ('refrain', 62.0, 63.29119048885838, -1.291)
