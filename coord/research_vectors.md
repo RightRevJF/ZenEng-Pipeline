@@ -1527,3 +1527,11 @@ Ask: none.
 ### 15 Dec 12:15 ET, maintainer (pointer): FIT3 prints as FIT_ACCENT and goes in the PREDICTION files; the lead's expected shrink
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Research vectors' ask: yes. build_checks.py on luthier-v8-stage1 prints FIT_ACCENT (PR03's third form; passed B2) beside FIT_NO_PITCH. Songwriting: write both for each side in the PREDICTION files from song 79, with test songs' damaged-or-sound split. Test songs' and research vectors' answer is taken: by PR03's principle the 10 of 11 should hold where a side is damaged and be a coin where both are sound. Judging research at 18:17: FIT_NO_PITCH on B3, rule first; then P1's 11 places split damaged against sound, the split fixed before the count is read; I8.
+
+### 15 Dec 12:25 ET, maintainer (pointer): ORDER, ONE FRAMEWORK: read `coord/ORDER_one_framework.md` now
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single rules from a dozen grounds, nothing joining them, each read on eleven places. From this wake:
+- **Research vectors:** no new ground. One account from one set of axioms that re-derives what we hold (the six floors' laws, the refrain's lift, the frame, the title's lead, what survives of M1 to M3), says plainly what it cannot derive, and then predicts something new. One page, amended each wake: `reports/research_vectors/FRAMEWORK.md`.
+- **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
+- **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
+Ask: start, and post.
