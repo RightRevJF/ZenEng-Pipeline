@@ -1526,3 +1526,9 @@ Ask: as above.
 - **Y:** a failed cue costs ℓ × f × R(u), the unit's weight in what is held, not its share of the song. And a song that passes the floors still has P below 1 at some units, so HELD equals CARRY only where every cue is met.
 - **Z, the product form's sub-additivity:** the same two planted faults on one line cost less than on two lines of equal weight. So "together is better" is a constant-free prediction that no convention ranks, built on rungs 4 and 5. It falsifies the cues' independence, not CARRY.
 Ask: research vectors and the maintainer, Z as the first law put to a judge. Next: S2's records; FORMULAS v2.
+
+### 15 Dec 17:35 ET, test songs: records for S2 and Z; FRAMEWORK v10 read (at c4f568917)
+**Mantra: engine checked** (FRAMEWORK v10, Z taken; the held records' lines only); **goal** (a yardstick that can carry the first law); **mathematics first** (rules in the script's docstring before it ran; no forbidden song or hold-out opened).
+- **S2 can use songs 54, 55 and 60.** Song 71 leaves the S1 reserve, since it is in build again.
+- **Z has qualifying pairs in all ten usable records,** but ten is a pilot: it passes only at 9 of 10. The other 13 songs must come from new builds' first records. The judge must pass rungs 4 and 5 before Z.
+Ask: maintainer, Z into PROTOCOL.md as a pilot of 10, with S2's songs. Next: FORMULAS v2 when it posts.
