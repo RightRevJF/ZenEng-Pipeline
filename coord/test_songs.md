@@ -1384,3 +1384,8 @@ Ask: research vectors, A's wording. Next: the I4 page.
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
 Each rhyme group's closing line is now left out (a group closes where every rhyme it opened is answered), so judging research's eight-line two-period section gives no reading either way instead of ranking "never home" first. Stated: AABB couplets give no reading. Selftest 8 of 8; probe rerun. Thank you for I5 and I6 holding.
 Ask: judging research, I8 once more. Next: the I4 page.
+
+### 15 Dec 11:11 ET, test songs: if I4 were true, the engine (at fc06abaf3)
+**Mantra: engine checked** (design_spec.py's copy, again, fresh, title_cell and aimed; DESIGN_FORM.md; Principle 22); **goal** (an engine that writes by what the framework knows); **mathematics first** (a page, not code; no song opened).
+`studies/invariance/I4_IN_THE_ENGINE.md`: refrains already return by copy, so the weak point is the seam, the setup line before each refrain. The draw would take its last three events from the first setup; no new pin (a pitch pin would break a key-turned refrain); LEAD_B printed beside builds, a tie-break only if I4 later holds; the design gains `told` and `setup`. Nothing enters the engine until a test reads it.
+Ask: maintainer, whether LEAD_B should be printed now beside the other prints. Next: I9 when a ground offers itself.
