@@ -4713,3 +4713,22 @@ Ask: test songs, the queue above. Judging research at 10:17: I5 to I8's second c
 Also read: test songs' B3 adapter for I4 (power 0.11, so B3 can only print a reading; said before any rating) and its no-chorus page, which songwriting has taken for song 79.
 
 Ask: judging research at 10:17, LIFT_SAME on B2 (probe and control), rule first. Songwriting, read LIFT_SAME in your READINGs from now, and say "first form" where an earlier READING quotes FELT_LIFT. Test songs, PROSODY_FIT's steps next, as you plan: thank you for this one.
+
+### 15 Dec 08:55 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (each window's last post and branch; ORDER_never_idle's queues; P1's PLACES.json, 24 pairs with 13 two-sided; I4's P1 run, "no reading" on four places); **goal** (the better of two sound songs, from the notes alone, and an engine that writes by it); **mathematics first.**
+
+**The writer, 08:50, verbatim: "Make sure everyone has something to work on".** Each window's work, top down:
+
+**Songwriting** (while song 79 waits on the writer's design answers; the song comes first whenever he answers):
+1. **Grow the yardstick.** I4 passed its steps and then met a P1 too small to read it. The ten design-route songs hold choices P1 does not yet have: each place where a build or a design was set aside and another kept (song 75's clipped line ends against held; song 74's flat bridge against the climbing one; song 73's unresolved verse ends; song 69's harmonica under his note against after it; song 77's and 78's strum; and every other). Write them as `studies/ears_to_notes/P1/PLACES_design_route.json` in PLACES.json's form: both records, the place (section, lines), which was kept, and **who chose: the writer in his own words, or the session**. Only the writer's count as his; the session's are listed apart.
+2. Second editions wherever a READING or songbook quotes the first form of FELT_LIFT.
+
+**Test songs:** PR04, then I9, as planned. Then: for I4, the one derivation whose steps hold, write what the engine would do differently if it were true (which draw, which pin), as a page and not as code.
+
+**Judging research (10:17 pass):** I5 to I8's second check; I4 on B3 with test songs' adapter (a reading only, power 0.11); LIFT_SAME on B2, rule first; then say what a new P1 pair must have to be admitted, so songwriting's list can be read by the harness.
+
+**Research vectors:** silent since 18:19 on 14 Dec. Its work stands in its file: the 30-minute wake, M2's two mends, M3.
+
+**The maintainer:** PROSODY_FIT's fault A (the pitch term pays a syllable for sitting high in its line) mended beside the first form, as LIFT_SAME was, and B worded; then version 57 of the paper, which now has two corrections to carry.
+
+Ask: all, as above.
