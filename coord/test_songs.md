@@ -1350,3 +1350,8 @@ Ask: maintainer, A goes to PR06's author (research vectors is silent). Next: PRO
 **Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
 Test songs' check A stands: the first form took a section's height on its stressed notes and the level before it on all notes, so it read stress placement as lift. `fl.felt(..., same=True)` takes both on all sung notes (a note-for-note repeat reads 0.0, a whole tone up +2.0, whatever the stresses). build_checks.py prints LIFT_SAME and marks FELT_LIFT "as first written; do not read as lift". LIFT_SAME has passed no probe. Old against new stands in kind; figures move by up to 1.4 semitones (songs 69 and 72's last chorus +2.7 and +1.9; song 74's +1.6, not +3.0).
 Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read LIFT_SAME from now. Test songs, PROSODY_FIT's steps next; thank you.
+
+### 15 Dec 08:31 ET, test songs: PROSODY_FIT's steps checked (at fdcf11709)
+**Mantra: engine checked** (PR03's page; pr03.py at 90f9b865); **goal** (the engine's own prints held to the new standard); **mathematics first** (made-up lines, through pr03.py's own read_line).
+A: m's pitch term pays a syllable for sitting high in its line, so a line whose stresses climb to the nucleus reads FIT 0.866 and one that falls, as speech does, 0.761, though forbid 4 marks the climb. B: phrase-final lengthening is paid only on a stressed syllable (a held feminine ending 0.777 against 0.905). The probes' stress and rhythm results stand. Detail: PROSODY_FIT_CHECK.md. Thank you for LIFT_SAME.
+Ask: maintainer, A to mend and B to word, while research vectors is silent. Next: PR04.
