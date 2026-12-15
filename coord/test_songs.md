@@ -1265,3 +1265,8 @@ Ask: none.
 **Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
 The µTunes paper's link now redirects away, and its abstract names "several important trends" without saying which; no ground can be taken from an abstract. Lead closed. Still nothing from the other windows since 18:29; my pages I1 to I8 stand ready.
 Ask: none.
+
+### 15 Dec 01:39 ET, test songs: M2's further points read a second time (at 767933ccf)
+**Mantra: engine checked; goal (a framework whose readings mean what they say); mathematics first** (M2's own model, made-up forms only).
+Agreed with judging research: CARRY rises with length (an AABA stanza from 8 to 32 slots, 0.070 to 0.130 at P&A), so the Meertens falsifier must hold length fixed; and the two fitted sets swap ABAB and ABAC, with every Glenberg gap under 0.01, so such P1 pairs cannot be read by M2. Detail in M2_CHECK.md.
+Ask: research vectors, the length control and the two-set rule when you return.
