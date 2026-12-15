@@ -1,0 +1,490 @@
+{
+ "design_version": 1,
+ "status": "designs 1-6 the writer's answers, 15 Dec 2026 (intake.py LOG)",
+ "song": "The Island Church",
+ "number": 79,
+ "lyric": "songs/p89/lyric79.json",
+ "what_it_means": "Mary Bell rows to the island church every Sunday for sixty years. Her husband is buried by its door; the congregation and the preacher leave; she reads the lesson to Tom and the shore. The year her son sells the boat, the lake freezes, and she walks out across the ice and rings the bell.",
+ "aim": {
+  "song": "a storyteller's steady telling, plain and patient, one rise at the very end",
+  "by_section": {
+   "Verse 4": "the winter: thinner",
+   "Verse 5": "the turn: the walk on the ice, the bell"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a woman's voice, plain and warm, telling a story",
+  "type": "alto",
+  "range": {
+   "low": {
+    "midi": 55,
+    "name": "G3"
+   },
+   "top": {
+    "midi": 74,
+    "name": "D5"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "G major",
+   "chords_by_bar": [
+    "G",
+    "G"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "G major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "C"
+    ],
+    [
+     "Am",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "G"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "G major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "C"
+    ],
+    [
+     "Am",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "G"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "G major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "C"
+    ],
+    [
+     "Am",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "G"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "G major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "C"
+    ],
+    [
+     "Am",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "G"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "scale": "G major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "G",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "G",
+     "C"
+    ],
+    [
+     "Am",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "G"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 57,
+     "name": "A3"
+    },
+    "cap": {
+     "midi": 69,
+     "name": "A4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "G major",
+   "chords_by_bar": [
+    "G",
+    "G"
+   ]
+  }
+ ],
+ "key": {
+  "start": "G major",
+  "turns": [],
+  "note": "design 5: G major"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 84
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 4",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 5",
+   "mark": "mf"
+  },
+  {
+   "section": "Outro",
+   "mark": "pp"
+  }
+ ],
+ "summit": {
+  "section": "Verse 5",
+  "line": 8,
+  "word": "bell",
+  "pitch": {
+   "midi": 74,
+   "name": "D5"
+  },
+  "once": true,
+  "why": "designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held"
+ },
+ "line_ends": "hold",
+ "aimed": [
+  {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "now",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "G",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word; Verses 2-4 copy Verse 1's tune (the design file's choice, stated in PREDICTION_build1.md)"
+  },
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "word": "toll",
+   "lands": {
+    "midi": 67,
+    "name": "G4"
+   },
+   "over": "G",
+   "where": "the song's last word (its stress, the rest held)",
+   "why": "design 4: after 'bell' rings high, 'toll' comes home to the key note, held long; design 5: G4"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "why": "designs 1 and 4: the peak's line and the song's ending; later verses copy Verse 1's tune line for line, so this line is drawn fresh for its pins to apply (749.316)"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 4"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       43,
+       55
+      ]
+     },
+     "note": "design 3: fingerpicked, rolling all six eighths of each bar, like an oar's stroke"
+    },
+    {
+     "job": "chord_on_beats",
+     "sections": [
+      "Verse 5",
+      "Outro"
+     ],
+     "options": {
+      "beats": [
+       0
+      ],
+      "low": 48,
+      "n": 4
+     },
+     "note": "design 6, the turn: the guitar stops rolling and strikes one ringing chord at the start of each bar, like a bell; the last chord rings out alone"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Verse 3",
+      "Verse 4",
+      "Verse 5"
+     ],
+     "options": {
+      "register": [
+       36,
+       48
+      ]
+     },
+     "note": "design 6: enters at Verse 2, low and held under her; under the bell chords in Verse 5"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Verse 3"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6: answers her lines in Verse 3 (the last new part, near halfway), after her note has ended; drops out at Verse 4"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "turn": {
+  "section": "Verse 5",
+  "kind": "the guitar's figure becomes struck, ringing chords",
+  "why": "design 4: the turn at Verse 5, one change of a kind not heard at any earlier boundary"
+ },
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the fingerpicked guitar the bed (six eighths a bar) through Verse 4; cello the floor; fiddle the colour",
+   "2": "guitar from bar 1; cello at Verse 2; fiddle at Verse 3, the last entry near 40%",
+   "3": "every verse boundary marked: cello in (V2), fiddle in (V3), fiddle out (V4), the guitar's figure changes (V5)",
+   "4": "not applicable (no chorus, no declared refrain line; NINES_PARTS_no_chorus.md)",
+   "5": "at the named turn, Verse 5: the guitar strikes ringing chords, a kind of change not heard before",
+   "6": "the end thins: the guitar's last chord rings out alone"
+  },
+  "departures": "no chorus: read by test songs' NINES_PARTS_no_chorus.md (k of n applicable). In Verse 5 the bed is one struck chord a bar by the writer's design 6, so rule 1's attack count is not met there by design"
+ }
+}

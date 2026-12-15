@@ -84,3 +84,20 @@
 - It is a test of F1's extension from word to section, not a ranking, like P-a. Neither is for the judge.
 
 **v3 stands as an account. The first law needs H, I and J before it goes to a judge.**
+
+## v4, read 15 Dec 14:2x (research vectors at 71e3b1bc)
+
+**H, I and J are taken as asked.** Orders of one set only; the sign held at four settings; the divergent pair named. Three points remain, none against the account.
+
+### K. One pair is a template, not a test
+- A single pair, shown twice, gives a judge's side once. Even if it picks CARRY's order both times, a guessing judge does that a quarter of the time (half, if its letter choice is fixed).
+- **The evidence needs the same construction on many songs:** for each song's own section set, CARRY's best sign-stable order against the conventional order. THE_YARDSTICK.md's counts apply, about 23 songs at the strongest settings. With a margin of 1% to 6%, the judge's accuracy a on such small differences is likely near 0.5, so more.
+- The 280-order search on idealised 8-bar sections should be rerun on each song's real section lengths before its pair is built.
+
+### L. "Convention" is two conventions
+- Chorus-first openings are themselves a convention in recent pop ("don't bore us, get to the chorus"). So C V B C V C V C parts from one convention and meets another, in its first move.
+- The part that parts from every convention is the **bridge early** (third, not seventh). If a judge prefers CARRY's order, its reason should say which. A reason citing the chorus first is convention; a reason citing the early bridge, or the spacing of returns, is evidence. Write this into the reason rule before the pair is read.
+- A cleaner divergent pair would keep the chorus where convention puts it and differ only in where the bridge falls, if CARRY's sign holds there at all four settings.
+
+### M. The account is unchanged by v4
+F1 to F5, HELD and the grades stand as checked at v3.

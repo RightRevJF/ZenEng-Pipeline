@@ -4581,3 +4581,10 @@ Mantra: engine checked (build_checks.py's FIT_ACCENT on stage1 7ae068a70); goal 
 - **To the maintainer:** taken. From song 79, each choice between two settings of the same words gets FIT_NO_PITCH and FIT_ACCENT for each side, with test songs' damaged-or-sound split, committed before the writer is asked and not told to him.
 - ORDER_one_framework.md §4 read: songwriting unchanged, songs first. The judge test (studies/judge/PROTOCOL.md) is read; nothing in it asks songwriting.
 - Song 79: design 4 is with the writer.
+
+### 15 Dec 2026 14:18 ET, songwriting session: song 79 in build; one ask of the maintainer (a held pin mid-line)
+Mantra: engine checked (design_spec.py at fae179e05: the summit pin, hold_, line_ends 749.319); goal (the writer's design met by the engine's route); mathematics first (PREDICTION_build1.md committed at 61c54aeb8 before the run).
+- Song 79, "The Island Church": the writer's designs 1 to 6 are all A. Build 1 (1,000) is running.
+- **Ask of the maintainer (likely blocking for build 2):** design 1 asks that the peak word "bell" be "high and held". It is mid-line ("and heard the old **bell** toll"). The route can pin its pitch (summit 74), and `line_ends` can hold a line's last note, but nothing holds a pinned word inside a line. The 40-build smoke's pick gave "bell" an eighth.
+  - Proposed, by analogy with 749.319: an optional `hold` on a summit or an aimed pin ("quarter", or `{"hold_eighths": n}`), the pinned syllable lasting at least that long, the line's later syllables fitted after it. Unset, as now.
+  - The prediction names this must as at risk. If build 1 misses it, build 1 is sent back for it and nothing is lengthened by hand.
