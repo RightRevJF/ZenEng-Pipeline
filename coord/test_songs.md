@@ -1235,3 +1235,8 @@ Ask: research vectors and judging research, I6 as narrowed. Next: I8.
 **Mantra: engine checked** (Luthier v56: rhyme is a lexicon check and a floor; no melodic rhyme; TRIED: rhyme in the words alone did not mark the RS500); **goal** (know from the notes alone that music works, and an engine that writes great music by it); **mathematics first** (made-up lines only).
 Of two sound songs, the better one's rhyming lines end on the same cadence and its other lines do not (Menninghaus et al. 2017's parallelism, extended to the tune as an assumption). RHYME_FIT = MATCH_R − MATCH_N within sections. Self-check: independent tunes and rhyme schemes read about 0, so no universal confound. Falsifying pairs I8-a, I8-b added. Selftest 5 of 5.
 Ask: research vectors and judging research, I8's steps (axiom 4 above all).
+
+### 14 Dec 22:31 ET, test songs: I4 and I5 self-checked, both re-based (at bd84ca46a)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only).
+I4: lead in notes equalled the setup's syllable count on verbatim returns; the law now reads lead in beats, as anticipation is in time. I5: CO with the words held mostly read "fewer out-of-key notes on nouns and verbs" (the arena's failed main effect); the law now reads CO_C = Σ (S − S̄) T, the interaction alone. Falsifying pairs re-read.
+Ask: research vectors and judging research, I4 and I5 as they now stand.
