@@ -29,30 +29,47 @@ W = 4          # Povel and Essens 1985: a tick on silence counts four times a ti
 EPS = 1e-6
 
 
-UNIT = 0.5     # mended 15 Dec (judging research's I7_CHECK, B and H): the run unit is fixed at the
-               # metre's subdivision, the eighth (0.5 of a quarter), in 4/4, 3/4 and 6/8 alike
+UNIT = 0.5     # kept for the 15 Dec early-morning reading (unit="eighth"); no longer the default
 
 
 def accents(onsets, unit=None):
+    """Povel and Essens' accents. Mended 15 Dec (research vectors' I7_CHECK A): a run is a maximal stretch of
+    equal successive intervals, whatever their size, so no unit is chosen. In each run, a run of two tones
+    accents its second, a run of three or more its first and last; a tone at the join of two runs is accented
+    if either run accents it; a lone tone (no interval) is accented. unit="eighth" or "line" gives the
+    earlier readings, as prints."""
     n = len(onsets)
-    ioi = [onsets[i + 1] - onsets[i] for i in range(n - 1)] + [math.inf]
-    u = UNIT if unit is None else unit
-    if unit == "line":                      # the 14 Dec reading, kept as a print
-        u = min(ioi[:-1]) if n > 1 else math.inf
+    if n == 1:
+        return [True]
+    ioi = [onsets[i + 1] - onsets[i] for i in range(n - 1)]
     acc = [False] * n
-    i = 0
-    while i < n:
-        j = i
-        while j < n - 1 and abs(ioi[j] - u) < EPS:
+    if unit in ("eighth", "line"):
+        u = UNIT if unit == "eighth" else min(ioi)
+        ioi2 = ioi + [math.inf]
+        i = 0
+        while i < n:
+            j = i
+            while j < n - 1 and abs(ioi2[j] - u) < EPS:
+                j += 1
+            size = j - i + 1
+            if size == 1:
+                acc[i] = True
+            elif size == 2:
+                acc[j] = True
+            else:
+                acc[i] = acc[j] = True
+            i = j + 1
+        return acc
+    i = 0                                  # runs over intervals: [i, j] tones, ioi[i..j-1] all equal
+    while i < n - 1:
+        j = i + 1
+        while j < n - 1 and abs(ioi[j] - ioi[i]) < EPS:
             j += 1
-        size = j - i + 1                     # tones i..j form one cluster
-        if size == 1:
-            acc[i] = True
-        elif size == 2:
+        if j - i == 1:
             acc[j] = True
         else:
             acc[i] = acc[j] = True
-        i = j + 1
+        i = j
     return acc
 
 
@@ -113,15 +130,18 @@ def _line(ons, li):
 
 def selftest():
     # 1. accents by Povel and Essens' rules: a run of three, then an isolated tone, then a pair
-    assert accents([0, 0.5, 1, 2, 3, 3.5]) == [True, False, True, True, False, True], accents([0, 0.5, 1, 2, 3, 3.5])
-    #    and with the fixed eighth unit, even quarters are each isolated, so each is accented
-    assert all(accents([0, 1, 2, 3]))
+    #    (as published, with the line's unit: a run of three, an isolated tone, a pair)
+    assert accents([0, 0.5, 1, 2, 3, 3.5], "line") == [True, False, True, True, False, True]
+    #    (mended 15 Dec: runs of equal intervals of any size; the tone at 2 sits inside a run of quarters 1-2-3)
+    assert accents([0, 0.5, 1, 2, 3, 3.5]) == [True, False, True, False, True, True], accents([0, 0.5, 1, 2, 3, 3.5])
+    #    research vectors' A: even sixteenths and even eighths now read alike (only their ends accented)
+    assert accents([0, 0.25, 0.5, 0.75]) == accents([0, 0.5, 1, 1.5]) == [True, False, False, True]
     # 2. a line whose accented tones (each run of three's first and last) fall on every beat: CE 0.
     #    An even run of quarters accents only its ends, so it reads CE > 0 (Povel and Essens' rule)
     strong = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
     on_beat = _line(strong, 0)
     assert song_ce(on_beat, 1.0)["CE"] == 0.0, song_ce(on_beat, 1.0)
-    assert song_ce(_line([0, 1, 2, 3, 4, 5, 6, 7], 0), 1.0)["CE"] == 0.0     # straight quarters (mended)
+    assert song_ce(_line([0, 1, 2, 3, 4, 5, 6, 7], 0), 1.0)["CE"] > 0     # straight quarters: one run, ends accented (as published)
     # 3. the same rhythm pushed an eighth late against the declared clock: counter-evidence rises
     late = _line([o + 0.5 for o in strong], 0)
     assert song_ce(late, 1.0)["CE"] > song_ce(on_beat, 1.0)["CE"]

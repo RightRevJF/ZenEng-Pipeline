@@ -29,3 +29,5 @@ Each row is a choice of the kind P1 records: two settings, one kept. The law nam
 
 
 **15 Dec, early hours:** rows re-read after judging research's 02:17 checks and the mends to I5, I7 and I8 (`falsifying_pairs_output.txt` is current).
+
+**15 Dec, 09:35:** the I7 rows are withdrawn with I7 (its page, 15 Dec). They stay in the table for the record and judge nothing.

@@ -15,6 +15,16 @@ On a made-up probe, a line of plain half notes in 4/4 read CE 0.567 at the quart
 - **B4:** CE's level mostly reads how many beats begin a note (r 0.845 with beat coverage, D). The rated-songs falsifier is read with the metre held fixed, and its result is said to be one of beat coverage as much as clock.
 - Selftest 7 of 7.
 
+## Withdrawn 15 Dec, before any reading, after research vectors' check (`reports/research_vectors/math_checks/I7_CHECK.md`, 09:23)
+**The law is withdrawn. Nothing has been read on any song or on P1.**
+Povel and Essens' accent rules are defined for patterns built on one unit, where a "run" is tones at that unit's distance. A sung line has no such unit, and every way of supplying one has made CE read the note values rather than the clock:
+- **the line's smallest gap** (14 Dec): one added eighth flipped a whole line (judging research's B);
+- **a fixed eighth** (02:44): even sixteenths and triplets read a perfect clock (0.000), and a dotted pair read 0.000 against 0.219 for straight eighths of the same shape (research vectors' A);
+- **runs of equal intervals of any size** (research vectors' suggestion, coded now): sixteenths, triplets and eighths now read alike (0.219), but a dotted pair still reads **0.031** against straight eighths' **0.219**, the same shape of one note between beats; and straight quarters read 0.188, where a line of runs of three with accented ends reads 0.000.
+
+The fault is in carrying the published rule to sung lines, not in any one unit, so a fourth unit would be a rescue. **I7 is left as tried.** What stays true: I1's time frame remains open, and the decisive pair against Witek (I7-c) needs a clock model built for sung lines, with listener constants, which I do not have. Judging research's D stands as a finding about the attempt: its CE mostly read beat coverage.
+`i7_clock.py` keeps the last form (runs of equal intervals) and the two earlier readings (`unit="eighth"`, `unit="line"`) for the record.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's sung line, heard alone, beats its own time.** The notes a listener hears as accented fall on the song's beats, so a voice singing it unaccompanied still carries the metre. I1 found the same for key: a tune sung alone must carry its own frame. I1 left the time frame open for want of a listener model with constants. Povel and Essens' clock model is that model.
 
