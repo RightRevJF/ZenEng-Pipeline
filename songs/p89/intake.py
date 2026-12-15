@@ -20,3 +20,5 @@ LOG.append({"when": "2026-12-15 14:16 ET", "q": "Design 6, the band: A V1 finger
 STATUS = "design route: designs 1-6 taken (A each); building"
 LOG.append({"when": "2026-12-15 15:03 ET", "what": "builds", "done": "Build 1: every must met but 'bell' held (an eighth); asked of the maintainer (749.320 landed 14:45). Build 2: 'bell' held; Verse 3's line 8, drawn fresh, left its rest on B3 (my design file pinned Verse 1 only). Build 3: every verse ending pinned; every must met; 5 of 5 nines applicable (NINES_PARTS_no_chorus.md). Delivered: full score, parts, Nashville chart, songbook."})
 STATUS = "delivered (build 3 of record); awaiting the writer's word"
+LOG.append({"when": "2026-12-15 15:33 ET", "q": "After build 3: A call it done and pick the next song (Recommended); B the fiddle answering in Verse 5 too; C 'bell' held two beats", "answer": "A", "done": "Song 79 is done."})
+STATUS = "done (design route, build 3 of record)"

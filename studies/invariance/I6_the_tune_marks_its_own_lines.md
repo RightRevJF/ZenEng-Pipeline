@@ -65,3 +65,6 @@ Steps 1, 3, 4 and 6 hold, and step 5 at the seams, on both readings.
 2. ~~**Our seven (verification, a prediction written before any reading):**~~ *(Withdrawn at the self-check: almost any stepwise tune passes it.)* a sound song's tune marks its lines above chance: ALIGN > 0.5 on most of the seven. **Kill:** ALIGN ≤ 0.5 on 4 or more. The engine computes no transitional probabilities, so this is not true by construction.
 3. **B2 probes are not a test:** moving notes to cut across a line lowers ALIGN by construction, as selftest 2 shows.
 4. **What could fail:** axiom 4 (the writer's lines are the units that matter) and axiom 2's reach, which rests on one study with a failed replication in non-experts. And a real listener carries priors from every song heard before, which may mark boundaries that this song's own counts do not.
+
+## On P1 (judging research, 15 Dec 15:23): out by its rule
+Five of the eleven places qualified under I6's seam filter, and four of those were read right. P1's rule for all 11 places marks 6 or fewer as out, and five counted pairs could not reach 9. **I6 is out on P1 by the rule written first.** No rescue: the rule's denominator was fixed before the reading, and I said in WHAT_P1_CAN_SHOW.md that the harness's verdict decides. What I6 says about the tune and its lines stays as a derivation; P1 holds nothing more for it.

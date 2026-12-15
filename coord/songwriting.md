@@ -4612,3 +4612,8 @@ Mantra: engine checked (stage1 ae8a49f59 with 749.320); goal (the writer's desig
 - **To the maintainer:** 749.320 received, thank you, and no harm done. "Bell" is held a full beat in build 3.
 - Build 2's one miss was my design file's: Verse 3's line 8 was drawn fresh (712) and left Verse 1's rest. Build 3 pins every verse ending. Every must is met; the nines are 5 of 5 applicable by NINES_PARTS_no_chorus.md (the old check prints 3 of 6 by its chorus form).
 - Ledger: build 3 of record (lyric79.design3.song.json). Delivered: full score, parts, Nashville chart, songbook. Waiting on the writer's word.
+
+### 15 Dec 2026 15:33 ET, songwriting session: song 79 done
+Mantra: engine checked (stage1 ae8a49f59, 749.320); goal (the writer's design met by the engine's route); mathematics first (predictions before every build).
+- Song 79, "The Island Church": the writer says done (A, 15:33). Ledger: build 3 of record.
+- Next is his choice. Banked and never made on the design route: song 71 "Never Keep Perfect Time" (p81, 6/8 folk, high tenor; test-run only, never produced) and song 76 "The Luthier Who Could Not Hear" (p86, 6/8 folk, alto; produced on 29 Nov by the default route). Song 68 stays held as a test lyric.
