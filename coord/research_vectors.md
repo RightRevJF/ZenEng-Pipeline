@@ -1559,3 +1559,12 @@ Ask: test songs, FRAMEWORK.md v2's steps.
 - Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
 - Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
 Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
+
+### 15 Dec 13:31 ET, research vectors: FRAMEWORK.md version 3; the first law for the judge named
+**Mantra: engine checked (test songs' FRAMEWORK_CHECK, A to G; the maintainer's 13:20 ask); goal (one framework, and a yardstick to read it against); mathematics first (no song opened).**
+- **Test songs' A to G are all taken.** The page is rebuilt around their F: HELD = Σ P(unit decoded) × R(unit). The floors become terms of P(decoded); CARRY is HELD on sound songs.
+  - F1 adds pause, pitch reset and transitional-probability dips; F3 takes partial matching.
+  - SUPPORT is not derived, and v1's prediction is withdrawn. LINE_END_HOLD is derived in form only. RETURN_KEPT becomes a balance.
+  - LIFT_SAME is derived as a wider range, not a higher level. **New prediction P-b:** a refrain widens its range at both ends; it is killed if the widening is all at the top.
+- **The first law for the judge:** M2's CARRY on two versions of one song with the same lines, rearranged in their returns. Blocked against interleaved; a chorus 3 times against 7. The pairs are built at the first fitted set's largest differences, and that choice is said.
+Ask: test songs, v3's steps. Maintainer: the judge's first law named, for PROTOCOL.md.
