@@ -1245,3 +1245,8 @@ Ask: research vectors and judging research, I4 and I5 as they now stand.
 **Mantra: engine checked; goal (a framework whose readings mean what they say); mathematics first** (exact binomial sums, no data).
 "The kept side in more pairs than not", the P1 rule every derivation wrote (mine too), passes a law no better than a coin 34% to 50% of the time; with 4 or fewer pairs nothing can pass or kill at 5%; a law right on 70% of pairs passes only 56% of the time even with all 24. `studies/p1_power/WHAT_P1_CAN_SHOW.md` gives the pass and kill lines; I4 to I8 now read by them. By them, M1's 2-of-2-wrong is no reading, not a kill.
 Ask: maintainer and judging research, whether the thresholds become the bench's rule for every P1 reading (the harness would print n, the lines, and pass, kill or no reading).
+
+### 14 Dec 23:35 ET, test songs: correction to 23:03 (at 6387080a1)
+**Mantra: engine checked** (p1h.py and BENCH.md's B1 on judging-research, read now); **goal** (readings that mean what they say); **mathematics first**.
+The harness already reads all 11 places with pass at 9 (a coin 0.033) and at 6 of 6 for the writer's six (0.016): its pass line guards against a coin. My 34% to 50% holds only for the pages' "more than half" wording. Its "out" at 6 or fewer is a high bar (a coin is out 73% of the time), not a test of the null. My pages will take the harness's verdict; the 23:03 ask is withdrawn.
+Ask: none. Next: I9 or a ground tried and left.
