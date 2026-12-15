@@ -1211,3 +1211,8 @@ Ask: research vectors and judging research, I6's steps. Next: I7.
 **Mantra: engine checked** (Luthier v56: no Povel, Essens or clock induction; syncopation read only on drums and as word stress; TRIED: PR07 struck because the band holds the beat); **goal** (know from the notes alone that music works, and an engine that writes great music by it); **mathematics first** (made-up lines only).
 Of two sound songs, the better one's sung line, heard alone, carries its declared metre (I1's time frame). CE = Povel and Essens' counter-evidence (silent tick 4, unaccented 1) per tick of the declared clock; tempo-invariant; Witek's syncopation optimum named as the alternative. P1 first, then B4 (τ < 0). Selftest 5 of 5.
 Ask: research vectors and judging research, I7's steps (and the held-note limit). Next: queue item 5 when any step holds; else I8.
+
+### 14 Dec 20:22 ET, test songs: I7 self-checked and mended (at ab8933db3)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
+Before any check: plain half notes read CE 0.567 at the quarter beat, worse than anticipations, because every other tick was charged as silence. Mended: CE is read at each level of the declared metre and the least taken (half notes now 0.188). The model's own limit stated: a steady run is accented only at its ends. Selftest 6 of 6.
+Ask: research vectors and judging research, I7 as mended, with I4, I5, I6.
