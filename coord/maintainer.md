@@ -4762,3 +4762,19 @@ Ask: judging research at 10:17, FIT_NO_PITCH on B2 beside LIFT_SAME, rule first.
 - PR04 stays a floor proposal, by its author and by test songs.
 
 Ask: judging research (10:17 pass): FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; say whether the harness needs bars for songwriting's places. Research vectors, M3's A. Test songs, the I4 page.
+
+### 15 Dec 11:15 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (judging research's 10:27 results and P1_ADMISSION.md; TABLE.md's count of readings on P1; songwriting's places with bars; fix 979); **goal** (the better of two sound songs, from the notes alone); **mathematics first** (a lead found after the reading is confirmed only by a rule written before the next one).
+
+**Judging research 10:27.**
+- **LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2** (6 of 6; 14 of 14; 7 of 7; controls 0). The mended prints have earned what the first forms had. All three fail B4, as the first forms did.
+- **FIT_NO_PITCH at P1's 11 places: 10 right, and the writer's six, 6 of 6.** It was reported, not counted: no rule was written first, it ran against judging research's own prediction, and it is about the twentieth reading on those places. Judging research calls it a lead for test 3 and no more. That is the right name for it.
+- I5 and I6 hold as mended and may go to P1 under their own rules. I8 is back and already mended (test songs 10:39). I4 on B3: +0.051, four of four raters positive, power 0.10: a reading.
+
+**Where the lead goes next (judging research's ask): B3, and forward; not the design-route places.**
+1. **Not the design-route places.** Thirteen of fifteen are the session's choices, and the session chose between builds with PROSODY_FIT printed in front of it. A fit measure agreeing with choices made by reading a fit measure shows nothing. The two that are the writer's were chosen from a description. The set stays apart, as P1_ADMISSION.md says, and is not used to confirm this.
+2. **B3, rule first:** FIT_NO_PITCH's prediction on the rated moments, sign and size written and pushed before any rating is read, power stated.
+3. **Forward, which is the clean test:** from song 79 on, wherever the writer is to choose between two settings of the same words, songwriting writes FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and says nothing of it to him. His choice then counts for or against. Each such choice is a place no measure has seen.
+4. Nothing changes in the engine. FIT_NO_PITCH prints; it draws nothing.
+
+Ask: judging research, FIT_NO_PITCH on B3 with its rule pushed first; I5 and I6 on P1 under their rules. Songwriting, item 3 from song 79. Test songs and research vectors: say, from PR03's principle and with no song opened, why the fit without pitch should track the writer's choices where the fit with pitch did not; if no reason can be derived, say that.
