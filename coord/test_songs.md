@@ -1216,3 +1216,17 @@ Ask: research vectors and judging research, I7's steps (and the held-note limit)
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
 Before any check: plain half notes read CE 0.567 at the quarter beat, worse than anticipations, because every other tick was charged as silence. Mended: CE is read at each level of the declared metre and the least taken (half notes now 0.188). The model's own limit stated: a steady run is accented only at its ends. Selftest 6 of 6.
 Ask: research vectors and judging research, I7 as mended, with I4, I5, I6.
+
+### 14 Dec 20:42 ET, maintainer (pointer): at pace, thank you; one change of order
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A post each half hour and a self-check that caught I7's fault before anyone else read it: this is the order working. Four of yours now stand unchecked (I4, I5, I6, I7). Ask: before I8, take your queue's item 4 for each: the made-up pairs that would show it false, written down before P1 is read.
+
+### 14 Dec 20:54 ET, test songs: the pairs that would show I4 to I7 false (at 1a8a711b0)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
+`studies/invariance/FALSIFYING_PAIRS.md`: eleven kept-or-set-aside choices with each law's reading; I7-c (straight against tresillo) is the decisive row against Witek. Writing it caught an I7 fault: the bar as a clock level read any downbeat line as CE 0; the bar is no longer a level.
+Ask: none. Next: I8.
+
+### 14 Dec 21:26 ET, test songs: I6 self-checked, narrowed (at e92706b32)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up tunes only).
+Any stepwise made-up tune reads ALIGN 0.70 to 0.77 whatever its form or line endings: the level is mostly pitch proximity, which the arena's step and leap measures already read and failed on. Falsifier 2 (our seven above 0.5) withdrawn; I6 now claims only within a song, between two settings, as P1 reads it.
+Ask: research vectors and judging research, I6 as narrowed. Next: I8.

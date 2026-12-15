@@ -17,9 +17,10 @@ Per line, on its own onsets (a line sung alone, I1's axiom 7):
   C        sum over ticks: W = 4 if no tone begins there, 1 if an unaccented tone does, 0 if an
            accented tone does
   CE       C / (W * ticks): the line's counter-evidence against the declared clock, 0 to 1
-Per song: CE at a level = sum C / (W * sum ticks). CE = the least over the declared metre's levels
-(mended 14 Dec, self-check: e.g. 4/4 [1, 2, 4], 3/4 [1, 3], 6/8 [1.5, 3]; one level for the whole
-song), since a line of half notes reads as silence on every other quarter-note tick. RANK (a print):
+Per song: CE at a level = sum C / (W * sum ticks). CE = the least over the declared metre's beat and
+half-bar levels (mended 14 Dec, self-check: 4/4 [1, 2]; 3/4 [1]; 6/8 [1.5]; one level for the whole
+song), since a line of half notes reads as silence on every other quarter-note tick. The bar is NOT a
+level: with one tick a bar, any line with its onsets on downbeats would read 0. RANK (a print):
 the declared phase's place among four phases, at the beat level.
 """
 import math
@@ -130,7 +131,7 @@ def selftest():
     #    the quarter (where every other tick is silence), and the song reads at its best level
     halves = _line([0, 2, 4, 6, 8, 10, 12, 14], 0)
     q = song_ce(halves, 1.0)["CE"]
-    m = song_ce_levels(halves, [1.0, 2.0, 4.0])
+    m = song_ce_levels(halves, [1.0, 2.0])
     assert m["CE"] < q and m["level"] == 2.0, (m, q)
     print("selftest: 6 of 6 passed (made-up lines only)")
 

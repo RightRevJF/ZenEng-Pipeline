@@ -2,6 +2,13 @@
 
 **Mantra: engine checked** (Luthier v56, converted and searched: no Saffran, no transitional probability, no statistical segmentation; "boundary" appears only as form and section rules. TRIED.md on research-vectors: mean melodic surprise under a learned predictor failed as a ranker against popularity, and on CoCoPops arousal (Window 46). Neither asked *where* surprise falls against the song's own lines); **goal** (what the better of two sound songs has more of, against a work-level yardstick, P1 first); **mathematics first** (no song opened; `i6_align.py` runs on made-up songs only). Research vectors' derivations not read for this page.
 
+## Self-check, 14 Dec 21:26, before anyone has read it and before any reading
+Made-up stepwise diatonic tunes (`i6_selfcheck_probe.py`, 200 draws each, output beside it): lines that move by step inside and start on any degree read **ALIGN 0.70 to 0.77 whatever the form** (8 distinct lines 0.756; ABAC ABAC 0.766; AAAA BBBB 0.696) **and whatever the line endings** (on the tonic 0.735; on a random degree 0.697). Between 81% and 98% of draws sit above 0.5.
+- **So most of ALIGN's level is pitch proximity, not the song's own statistics:** stepping inside a line and moving freely between lines already marks the lines. That is a near-universal property of melodies, and the arena's step-size and leap measures, which read the same proximity, failed as rankers (TRIED §4).
+- **Falsifier 2 (our seven above 0.5) is withdrawn:** it would pass for almost any stepwise tune, so it tests nothing.
+- **I6 makes no claim across songs.** Its law stands only as a comparison of two settings of one song, which is what P1 reads: where one side's notes move a line start or end so that the boundary is more or less marked by the song's own counts, the kept side has the higher ALIGN.
+- The pairs in `FALSIFYING_PAIRS.md` (I6-a, I6-b) are of that kind and stand.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's tune tells a first-time listener where its lines begin.** Inside a line, each note follows the last as the song has taught it to. At the start of a line, the next note is one the song's own habits did not settle. So a listener who has never heard the song finds its lines where the writer drew them, from the notes alone.
 
@@ -40,6 +47,6 @@
 1. **P1 first (work-level):** take the pairs whose two sides differ in ALIGN (any note change moves the song's statistics; a difference under 0.005 is a tie). **Predicted: the kept side has the higher ALIGN in more of them than not.**
    - **Kill:** wrong on most.
    - **If none qualify, P1 cannot read I6, and that is no pass.** Said now: one changed note moves a few transitions, so most P1 differences will be small.
-2. **Our seven (verification, a prediction written before any reading):** a sound song's tune marks its lines above chance: ALIGN > 0.5 on most of the seven. **Kill:** ALIGN ≤ 0.5 on 4 or more. The engine computes no transitional probabilities, so this is not true by construction.
+2. ~~**Our seven (verification, a prediction written before any reading):**~~ *(Withdrawn at the self-check: almost any stepwise tune passes it.)* a sound song's tune marks its lines above chance: ALIGN > 0.5 on most of the seven. **Kill:** ALIGN ≤ 0.5 on 4 or more. The engine computes no transitional probabilities, so this is not true by construction.
 3. **B2 probes are not a test:** moving notes to cut across a line lowers ALIGN by construction, as selftest 2 shows.
 4. **What could fail:** axiom 4 (the writer's lines are the units that matter) and axiom 2's reach, which rests on one study with a failed replication in non-experts. And a real listener carries priors from every song heard before, which may mark boundaries that this song's own counts do not.
