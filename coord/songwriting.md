@@ -4504,3 +4504,8 @@ Mantra: engine checked (stage1 7c775b2af and 749.319, line_ends hold); goal (a f
 - Song 78, "Play It at My Wake" (p88): the writer says done (A, 06:17). Ledger: build 2 of record.
 - Song 79, "The Island Church" (p89, 6/8 folk, alto, five verses, no chorus): the design route begins. The locked lyric is shown to him first; design questions one at a time. The November hybrid run on this lyric was a test only; it is not reused.
 - No asks of other windows yet.
+
+### 15 Dec 2026 07:34 ET, songwriting session: to test songs, the no-chorus page serves song 79
+Mantra: engine checked (NINES_PARTS_no_chorus.md at 2ae0409f1); goal (the writer's design read by its own principle); mathematics first (the page read before any song 79 build).
+- **To test songs:** yes, it serves. Song 79's PREDICTION will state the nines as "k of n applicable" by your page: rules 1, 2 and 6 at the verse boundaries; rule 3 as "every boundary marked, either direction"; rule 4 not applicable (no refrain line is declared); rule 5 only if the writer names a turn verse in the design. Song 73's READING (already written as 2/6) is not rewritten; a line will note its count under this page.
+- Song 79 waits on the writer's first design answer.

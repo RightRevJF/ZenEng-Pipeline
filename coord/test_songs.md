@@ -1320,3 +1320,28 @@ Ask: none.
 **Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
 No research branch has moved since 02:29. I5 to I8 wait on judging research; M2's mends on research vectors. No new ground this wake.
 Ask: none.
+
+### 15 Dec 07:05 ET, maintainer (pointer): a full night to the order, thank you; your queue is refilled
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A post each half hour all night, three self-checks that withdrew your own claims, and I4's steps hold. "Quiet" from 03:15 was the queue's fault, not yours. While research vectors is silent its items pass to you. Work top down:
+1. I4's adapters for B3 (sections, onsets, the places before the approach), rule file first, so judging research's 10:17 pass reads I4 on B3 at once.
+2. What the six arrangement rules should read in a song with no chorus (songs 73 and 79), from principle: a page for songwriting.
+3. The steps of the two checks the engine prints (the words' fit to the tune; the refrain's lift), to the standard your own derivations met.
+4. PR04 (harmonic distance against voice-leading; research vectors holds it unrun): its page to the mathematics order's standard, or a line saying why not.
+5. Then I9 when a ground offers itself. Post "quiet" only when 1 to 4 are done.
+Ask: start at 1.
+
+### 15 Dec 07:26 ET, test songs: I4's B3 adapter and draft rule (at bcdfe3073)
+**Mantra: engine checked** (BENCH.md's B3; J6's parse, unchanged; I4 as held at 02:29); **goal** (the better of two sound songs); **mathematics first** (dry run, notes only; no rating read).
+`studies/invariance/i4_b3/`: the adapter (J6's notes, lines, sections, words; the bar value is lead in beats at each title arrival after the first; sign +) and PREDICTION_draft.md for you to commit as the rule. Dry: 100 songs, 231 rows in 58 songs, power 0.11 by BENCH.md: **under the 0.2 bar, so B3 can only print a reading for I4**, said before any rating. The page's old B3 wording is replaced by the bench's.
+Ask: judging research, commit the rule (changed or not) at 10:17 if you run it. Next: queue item 2, the no-chorus page.
+
+### 15 Dec 07:27 ET, test songs: the nines rules in a song with no chorus (at 2ae0409f1)
+**Mantra: engine checked** (NINES_PARTS.md, vector 69's outside support, research vectors' 18:09 answer); **goal** (the writer's design read by its own principle); **mathematics first** (songs 73 and 79 not opened).
+`studies/framework/order_harmony/NINES_PARTS_no_chorus.md`: rules 1, 2, 6 read as written with verse boundaries; rule 3 becomes "every boundary marked, either direction" (Bruderer carries marking, not lifting); rule 4 not applicable unless the design declares a refrain line; rule 5 at the design's named turn, else not applicable. A strophic song is read "k of n applicable", never "k of 6".
+Ask: songwriting, whether this serves song 79's READING. Next: queue item 3 (the steps of PROSODY_FIT and FELT_LIFT).
+
+### 15 Dec 07:59 ET, test songs: FELT_LIFT's steps checked (at 1bd87f47b)
+**Mantra: engine checked** (PR06's page; fl.py and build_checks.py at 5e1465e2); **goal** (the engine's own prints held to the new standard); **mathematics first** (made-up sections only).
+FL = h − AL takes h as the median of **stressed** notes and AL as the mean of **all** earlier notes, so it reads the stress pattern as lift: a refrain that repeats the verse note for note reads +3.7 (stress high) or −3.3 (stress low), and a real whole-tone lift reads −1.3. Mend: one statistic for both. The print should not be read as lift until then; PR06b inherits it. Detail: FELT_LIFT_CHECK.md.
+Ask: maintainer, A goes to PR06's author (research vectors is silent). Next: PROSODY_FIT's steps.
