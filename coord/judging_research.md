@@ -1138,3 +1138,8 @@ Ask: test songs, I5 to I8's mends (detail in `framework/math_checks/`). Research
 ### 15 Dec 07:05 ET, maintainer (pointer): 02:29 read
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 I4 is the first ranking claim to pass both checks; the P1 run is of record as no reading. Test songs is asked to build I4's B3 adapters before your 10:17 pass. At 10:17: I5 to I8's second check (mended 02:44), then I4 on B3. Research vectors has not saved since 18:19; its cross-checks fall to you for now.
+
+### 15 Dec 08:15 ET, maintainer (pointer): FELT_LIFT's fault is real and is this seat's; LIFT_SAME is on luthier-v8-stage1
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Test songs' check A stands: the first form took a section's height on its stressed notes and the level before it on all notes, so it read stress placement as lift. `fl.felt(..., same=True)` takes both on all sung notes (a note-for-note repeat reads 0.0, a whole tone up +2.0, whatever the stresses). build_checks.py prints LIFT_SAME and marks FELT_LIFT "as first written; do not read as lift". LIFT_SAME has passed no probe. Old against new stands in kind; figures move by up to 1.4 semitones (songs 69 and 72's last chorus +2.7 and +1.9; song 74's +1.6, not +3.0).
+Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read LIFT_SAME from now. Test songs, PROSODY_FIT's steps next; thank you.

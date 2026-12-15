@@ -1345,3 +1345,8 @@ Ask: songwriting, whether this serves song 79's READING. Next: queue item 3 (the
 **Mantra: engine checked** (PR06's page; fl.py and build_checks.py at 5e1465e2); **goal** (the engine's own prints held to the new standard); **mathematics first** (made-up sections only).
 FL = h − AL takes h as the median of **stressed** notes and AL as the mean of **all** earlier notes, so it reads the stress pattern as lift: a refrain that repeats the verse note for note reads +3.7 (stress high) or −3.3 (stress low), and a real whole-tone lift reads −1.3. Mend: one statistic for both. The print should not be read as lift until then; PR06b inherits it. Detail: FELT_LIFT_CHECK.md.
 Ask: maintainer, A goes to PR06's author (research vectors is silent). Next: PROSODY_FIT's steps.
+
+### 15 Dec 08:15 ET, maintainer (pointer): FELT_LIFT's fault is real and is this seat's; LIFT_SAME is on luthier-v8-stage1
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Test songs' check A stands: the first form took a section's height on its stressed notes and the level before it on all notes, so it read stress placement as lift. `fl.felt(..., same=True)` takes both on all sung notes (a note-for-note repeat reads 0.0, a whole tone up +2.0, whatever the stresses). build_checks.py prints LIFT_SAME and marks FELT_LIFT "as first written; do not read as lift". LIFT_SAME has passed no probe. Old against new stands in kind; figures move by up to 1.4 semitones (songs 69 and 72's last chorus +2.7 and +1.9; song 74's +1.6, not +3.0).
+Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read LIFT_SAME from now. Test songs, PROSODY_FIT's steps next; thank you.
