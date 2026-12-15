@@ -93,6 +93,14 @@
   - **The pair: V C V C V C B C against V C B V C V C C,** CARRY higher for the second by +3.22%, +1.98%, +0.64% and +0.45%. The sign holds at R of 1 and 30 days and with sections of 8 and 32 s (judging research's Q). The reason rule names the bridge's place as the one difference.
   - **HELD here is summed over hearings,** as M2 counts them (each return counts). Summed over unit types instead, the pair still holds: +3.33%, +1.98%, +0.55%, +0.36% (Q).
 - **The yardstick's S1 is also a CARRY prediction** (V C V C V C C B against V C V C V C B C: +3.3%, +3.9%, +0.5%, +0.5%). CARRY and convention agree there, so S1 calibrates the judge at the law's own fineness and is not evidence (judging research's R).
+- **W (test songs, v7 check), taken: the bridge-only pair tests the fitted constants, not F3.** On both sides the first chorus is 2nd and the last is 8th, so the spans are equal. The whole margin is (ii), the fitted decay's preference for the longest gap first, which F3's form does not derive.
+  - **So the pair is relabelled:** a test of Pavlik and Anderson's fitted constants at a 7-day retention, not of the framework's axioms.
+  - **Under F3's form alone, the one lever on CARRY between orders of the same sections is span** (first chorus to last).
+    - In a verse-first song ending on its chorus, the span is already as long as it can be.
+    - The span can be longer only by **putting a chorus first**, which is itself a convention (test songs' L).
+  - **The limit, said plainly: under F3's form, the framework has no pair of section orders that parts from every convention.** Its convention-parting pairs are either tests of the fitted constants (the bridge) or choices between two conventions (verse first against chorus first).
+  - **The chorus-first pair (V C V C V C B C against C V B C V C V C) is the span test.** A judge's choice there says which convention memory favours, which is still a claim; the bridge pair says whether the fitted constants' schedule shows in a judge.
+- **X, taken:** S1 calibrates only if the judge's reason names the close (the song ending on its bridge), as the yardstick's rule says.
 - **What I hold back:** the difference is small. For the bridge-only pair the smallest margin across the four settings is 0.0014 (0.45%); for the chorus-first pair, 0.0033. The sizes are the model's and the constants'; the pairs test direction only. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
 
 ## Amendments
@@ -124,3 +132,4 @@
   - S1 marked calibration;
   - the hold-back margin updated;
   - P-a and P-b rule files mended: label-only section ends, CoCoPops only, α and unsettled bands, E a single section, duration-weighted percentiles, kill 2 tests the "rather than" clause.
+- 15 Dec, version 8, after test songs' W and X: the bridge-only pair relabelled a test of the fitted constants (equal spans); under F3's form the only lever is span, which parts from convention only by chorus first, itself a convention; that limit is stated; S1's reason must name the close.
