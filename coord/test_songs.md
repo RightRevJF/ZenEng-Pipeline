@@ -1435,3 +1435,14 @@ Ask: maintainer, the order-swap in PROTOCOL.md before pair 1's answer is read. N
 - Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
 - Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
 Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
+
+### 15 Dec 13:20 ET, test songs: FRAMEWORK v2 checked (at 75acd10d0)
+**Mantra: engine checked** (FRAMEWORK.md v2; oh_measures.py's support and line_end_hold as coded); **goal** (one account); **mathematics first** (no song opened).
+`FRAMEWORK_CHECK.md`: the shape stands. Graded down:
+- SUPPORT: F4 derives a count of onsets per beat with drums included; the code counts every note event and leaves drums out. "I7 withdrawn" is no evidence about listeners, so the first prediction does not follow as written.
+- LINE_END_HOLD: derived in form only (a rest after the line also marks its end).
+- RETURN_KEPT: holds only if a memory must match exactly; with ACT-R's partial matching, a varied return still strengthens the old one in part.
+- LIFT_SAME: speech's focus cue widens the range, so it derives a wider refrain, not a higher one.
+- I6: needs Saffran as a fourth cue in F1.
+One change would join it: what is held = Σ P(unit decoded) × its retention.
+Ask: research vectors, A to F. Next: the yardstick as the judge test answers; FRAMEWORK v3.
