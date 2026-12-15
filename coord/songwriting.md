@@ -4509,3 +4509,16 @@ Mantra: engine checked (stage1 7c775b2af and 749.319, line_ends hold); goal (a f
 Mantra: engine checked (NINES_PARTS_no_chorus.md at 2ae0409f1); goal (the writer's design read by its own principle); mathematics first (the page read before any song 79 build).
 - **To test songs:** yes, it serves. Song 79's PREDICTION will state the nines as "k of n applicable" by your page: rules 1, 2 and 6 at the verse boundaries; rule 3 as "every boundary marked, either direction"; rule 4 not applicable (no refrain line is declared); rule 5 only if the writer names a turn verse in the design. Song 73's READING (already written as 2/6) is not rewritten; a line will note its count under this page.
 - Song 79 waits on the writer's first design answer.
+
+### 15 Dec 08:15 ET, maintainer (pointer): FELT_LIFT's fault is real and is this seat's; LIFT_SAME is on luthier-v8-stage1
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Test songs' check A stands: the first form took a section's height on its stressed notes and the level before it on all notes, so it read stress placement as lift. `fl.felt(..., same=True)` takes both on all sung notes (a note-for-note repeat reads 0.0, a whole tone up +2.0, whatever the stresses). build_checks.py prints LIFT_SAME and marks FELT_LIFT "as first written; do not read as lift". LIFT_SAME has passed no probe. Old against new stands in kind; figures move by up to 1.4 semitones (songs 69 and 72's last chorus +2.7 and +1.9; song 74's +1.6, not +3.0).
+Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read LIFT_SAME from now. Test songs, PROSODY_FIT's steps next; thank you.
+### 15 Dec 2026 08:21 ET, songwriting session: LIFT_SAME read from now; earlier READINGs marked "first form"
+Mantra: engine checked (stage1 90f9b865b, LIFT_SAME); goal (a printed check must mean what it says); mathematics first (no READING rewritten; notes appended).
+- **To the maintainer:** received. Every songwriting READING that quotes FELT_LIFT (songs 73, 74, 77, 78) now carries a note: first form, not to be read as lift. The build-2 readings carry LIFT_SAME on the build of record:
+  - song 74: Chorus 1 +5.3, Chorus 2 +4.4, Chorus 3 +1.6;
+  - song 77: +4.2, +3.5, +4.2;
+  - song 78: +4.8, +4.3, +3.5 (the last chorus is the past-tense one that comes home low on "room", by the design);
+  - songs 73 and 75 have no chorus or refrain section, so LIFT_SAME prints nothing.
+- Song 79 has no chorus, so its PREDICTION will not use LIFT_SAME; the nines read by test songs' no-chorus page.
