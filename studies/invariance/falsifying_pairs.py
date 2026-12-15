@@ -91,7 +91,9 @@ def i8_pairs():
     reg = [(0, 0, "major")]
     A, B = [60, 62, 64, 62], [64, 65, 67, 60]
     CL = ([60, 62, 60], "home")    # the section's closing line, left out of every pair (mended 15 Dec)
-    fit = lambda lines: round(i8.rhyme_fit(i8._song(lines + [CL]), reg)["RHYME_FIT"], 3)
+    def fit(lines):
+        v = i8.rhyme_fit(i8._song(lines + [CL]), reg)["RHYME_FIT"]
+        return "no reading" if v is None else round(v, 3)
     w = ["night", "door", "light", "more"]
     return [
         ("I8-a", "ABAB rhymes: the third line's cadence like the first line's, or like the second's",

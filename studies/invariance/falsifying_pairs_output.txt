@@ -17,10 +17,10 @@ I6-b: each line ends on its own last note, or reaches for the next line's first 
 I7-a: the same rhythm on the beat or pushed an eighth early throughout
    on the beat 0.0   |   pushed early 0.5   
 I7-b: a straight line, or the same line with two anticipations
-   straight 0.0   |   two anticipations 0.312   
+   straight 0.188   |   two anticipations 0.312   
 I7-c (the decisive pair against Witek): a straight line, or the tresillo (3+3+2) each bar
-   straight 0.0   |   tresillo 0.5   
+   straight 0.188   |   tresillo 0.5   
 I8-a: ABAB rhymes: the third line's cadence like the first line's, or like the second's
-   like the first 1.0   |   like the second 0.0   
+   like the first 1.0   |   like the second -0.5   
 I8-b: the same four cadences (A B A B); the third line's last word rhymes with the first, or does not
-   rhymes 1.0   |   does not 0.8   
+   rhymes 1.0   |   does not no reading   

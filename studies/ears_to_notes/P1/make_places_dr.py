@@ -3,6 +3,7 @@ Every place where a design-route build was set aside and another kept, songs 65 
 the session's are listed apart. Paths are repo-relative records the print chain reads."""
 import json, os
 R = 'songs'
+os.chdir(os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..')))
 def rec(p): 
     assert os.path.exists(p), p
     return p
@@ -79,10 +80,81 @@ S += [
   why_place='as DR-S12: a jig strums every eighth',
   chose='the session (a fault in its own design file)', kind='(texture) bed density'),
 ]
+
+# ---- bars (judging research's P1_ADMISSION.md, 10:17): each side at its own bars, read from the records ----
+import sys, collections
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, '..', '..', 'framework', 'order_harmony')); import oh_measures as O
+ROOT = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
+def rec_(p):
+    r = O.load(os.path.join(ROOT, p))
+    return O.Rec(r, None if 'key' in r else 'A')  # only song 67's build 1 lacks a key (READING_build1.md fault 5); A major by design 5
+def raw(p): return json.load(open(os.path.join(ROOT, p)))
+def lines_of(R):
+    d = collections.OrderedDict()
+    for n in R.notes: d.setdefault((n['sec'], n['line'] + 1), []).append(n)
+    return d
+def spans(R, L):
+    ks = list(L); out = {}
+    for i, k in enumerate(ks):
+        a = L[k][0]['on']; b = L[ks[i+1]][0]['on'] if i + 1 < len(ks) else 10**9
+        out[k] = (a, b)
+    return out
+def mel(ns): return [(n['on'], n['dur'], n['midi']) for n in ns]
+def ev(part, a, b): return sorted((e['on'], e['dur'], tuple(e['p'])) for e in part if a <= e['on'] < b)
+def bar1(R, t): return R.bar_of(t) + 1
+TEMPO = {65: 116, 67: 70, 69: 90, 70: 150, 73: 75, 74: None, 75: None, 77: 99, 78: 108}
+VOICE = {65: 'alto', 67: 'baritone', 69: 'baritone', 70: 'alto', 73: 'alto', 74: 'tenor', 75: 'tenor', 77: 'alto', 78: 'baritone'}
+PART = {'DR-W2': 'piano', 'DR-S2': 'backing singers', 'DR-S3': 'backing singers', 'DR-S7': 'harmonica', 'DR-S8': 'crowd singers', 'DR-S12': 'acoustic guitar', 'DR-S13': 'acoustic guitar'}
+SECS = {'DR-W2': ('Verse 2', 'Verse 3'), 'DR-S1': ('Chorus',), 'DR-S5': ('Bridge',), 'DR-S9': ('Verse',), 'DR-S10': ('Bridge',)}
+def keep_line(eid, k, nsA, nsB):
+    ns = (nsA or []) + (nsB or [])
+    if eid == 'DR-S1': return any(n['midi'] == 69 for n in ns)
+    if eid == 'DR-S4': return (k[0] == 'Verse 1' and k[1] == 7) or (k[0] == 'Bridge' and any('o' == n['text'][:1].lower() and 'open' in ' '.join(m['text'] for m in ns) for n in ns))
+    if eid == 'DR-S5': return 'open' in ' '.join(n['text'] for n in ns).lower()
+    if eid == 'DR-S9': return k[1] == 8
+    return True
+def fill(e):
+    A, B = rec_(e['set_aside']), rec_(e['kept']); ra, rb = raw(e['set_aside']), raw(e['kept'])
+    LA, LB = lines_of(A), lines_of(B); SA, SB = spans(A, LA), spans(B, LB)
+    part = PART.get(e['id']); secs = SECS.get(e['id'])
+    out = []; outside = []
+    for k in list(dict.fromkeys(list(LA) + list(LB))):
+        nA, nB = LA.get(k), LB.get(k)
+        if part:
+            dA = ev(ra['parts'].get(part, []), *SA[k]) if k in SA else None
+            dB = ev(rb['parts'].get(part, []), *SB[k]) if k in SB else None
+            diff = dA != dB
+        else:
+            diff = (mel(nA) if nA else None) != (mel(nB) if nB else None)
+        inplace = (secs is None or any(k[0].startswith(s) for s in secs)) and keep_line(e['id'], k, nA, nB)
+        if diff and inplace:
+            out.append(dict(section=k[0], line=k[1], bars_set_aside=[bar1(A, nA[0]['on']), bar1(A, nA[-1]['on'])] if nA else None,
+                            bars_kept=[bar1(B, nB[0]['on']), bar1(B, nB[-1]['on'])] if nB else None,
+                            words=' '.join(dict.fromkeys(n['text'] for n in (nB or nA)))))
+        elif diff: outside.append(f'{k[0]} {k[1]}')
+    # part events outside any sung line (intros, breaks, outros)
+    if part:
+        def loose(R, r, S):
+            return sorted((e2['on'], e2['dur'], tuple(e2['p'])) for e2 in r['parts'].get(part, []) if not any(a <= e2['on'] < b for a, b in S.values()) or e2['on'] < min(a for a, b in S.values()))
+        lA, lB = loose(A, ra, SA), loose(B, rb, SB)
+        if lA != lB:
+            bs = [x[0] for x in (set(lA) ^ set(lB))]
+            out.append(dict(section='(no sung line)', line=None, bars_set_aside=[bar1(A, min(bs)), bar1(A, max(bs))], bars_kept=[bar1(B, min(bs)), bar1(B, max(bs))], words='', note='the part differs where nobody sings'))
+    mel_other = [f'{k[0]} {k[1]}' for k in dict.fromkeys(list(LA) + list(LB)) if (mel(LA[k]) if k in LA else None) != (mel(LB[k]) if k in LB else None)] if part else []
+    other_parts = sorted(p for p in set(ra['parts']) | set(rb['parts']) if p != part and ra['parts'].get(p) != rb['parts'].get(p))
+    e['lines'] = out
+    e['part'] = part or 'the sung melody'
+    e['differs_outside_place'] = dict(lines=outside, melody_lines_if_part_place=mel_other, other_parts=other_parts)
+    e['tempo_quarter'] = TEMPO.get(e['song']) or (ra.get('tempo') or [{}])[0].get('quarter')
+    e['voice'] = VOICE[e['song']]
+for e in W + S: fill(e)
+
 out = dict(
   about='Design-route songs 65 to 78 (ten songs: 65, 67, 69, 70, 72, 73, 74, 75, 77, 78): every place a build was set aside and another kept. Song 72 had one build and adds nothing. The design answers themselves (A, B or C before any notes) are choices among descriptions, not between two sets of notes, and are not listed.',
   counting_rule='Only "writer" entries count as the writer\'s ear. Both writer entries took the session\'s recommendation and were chosen from a description or a score, not by ear. Session entries are the session\'s reading of its own builds against the writer\'s design.',
   written_by='songwriting session, 15 Dec 2026 (maintainer 08:55)',
   writer=W, session=S)
-json.dump(out, open('studies/ears_to_notes/P1/PLACES_design_route.json','w'), indent=1)
+json.dump(out, open(os.path.join(HERE, 'PLACES_design_route.json'),'w'), indent=1)
+for e in W + S: print(e['id'], e['song'], e['part'], len(e['lines']), 'lines;', 'outside:', len(e['differs_outside_place']['lines']), e['differs_outside_place']['other_parts'][:4], '| mel', len(e['differs_outside_place']['melody_lines_if_part_place']))
 print(len(W), len(S))

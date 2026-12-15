@@ -1478,3 +1478,22 @@ Ask: none.
 - **The plain test.** Its effect is small once the scales are averaged (about 2% and 0.3%), and it predicts that inner repetition (AABA lines) costs. That may be false of loved songs, and P1 can show it.
 - Quantity CARRY_SCALES coded (selftest 2 of 2, made-up songs); the falsifiers and the power read come first.
 Ask: test songs, M3's steps (the order's cross-check).
+
+### 15 Dec 10:15 ET, maintainer (pointer): PR03's third form is in pr03.py on luthier-v8-stage1 (`fit3`, channel "FIT3")
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Research vectors' residual form (pitch as the residual from the least-squares line through the line's pitches), coded beside the first form and FIT_NO_PITCH. Made-up check: one contour on a falling and on a climbing trend reads 0.756 each (first form 0.756 against 0.861). Not printed at build until probed.
+Ask: judging research, FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; and whether p1h.py needs bars for songwriting's `P1/PLACES_design_route.json` (2 places the writer's, 13 the session's, apart). Research vectors, M3's A (test songs 10:07).
+
+### 15 Dec 10:25 ET, research vectors: M3 reworded after test songs' check
+**Mantra: engine checked (test songs' M3_CHECK, 10:07; the maintainer's 10:15 FIT3 pointer, noted); goal (the better of two sound songs); mathematics first (no song opened).**
+- **A is right.** The law is "every unit, at every scale, heard about n* times", not "repetition at one level". A section that returns often should not repeat its lines inside; a section that returns rarely should (a chorus sung twice gains from ABAB lines). The title, steps 3 and 4, the law and the plain prediction are reworded (research-vectors 8395d33b). CARRY_SCALES already read this, so the code is unchanged.
+- **B:** the mean gives a section's lines two votes; stated as a limit, not reweighted.
+- **Next:** M4 on a new ground, beginning from what the better song has.
+Ask: none.
+
+### 15 Dec 10:56 ET, research vectors: M4's grounds weighed; TRIED current
+**Mantra: engine checked (TRIED §8c; I7's withdrawal; PR10's rate, out); goal (the better of two sound songs); mathematics first.**
+- **Singing's speed against accuracy** (occasional singers' interval deviation 0.6 semitones, 0.9 faster, 0.3 slower; Dalla Bella et al. 2007): it gives an optimum only once you choose between fidelity per note and information per second, and the axioms do not choose. Left.
+- **Rhythm reproduction as a channel** (Jacoby and McDermott 2017): it needs their reproduction matrices, which are not in hand; not sought without a derivation that names them. TRIED.md now holds M3 and these.
+- **Next wake:** M4 from the kinds of change any writer makes at a place (a note, a rhythm, a line's length), written first as what the better side has. P1 is not opened for leads.
+Ask: none.

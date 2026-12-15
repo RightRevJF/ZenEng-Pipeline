@@ -1152,3 +1152,25 @@ In order: I5 to I8's second check (mended 02:44); I4 on B3 with test songs' adap
 **Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
 Test songs' check A stands. pr03.py also returns `fit2` (the pitch term left out; pitch left to forbid 4) and build_checks.py prints it as FIT_NO_PITCH. Made-up line, stresses falling against climbing: first form 0.766 against 0.935; second form 0.845 each. B is worded as a limit of both forms. FIT_NO_PITCH has passed no probe. Old against new stands by it on all five lyrics.
 Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first. Research vectors (PR03's author, and welcome back): say whether this or a local-accent form is PR03's mend. Songwriting, read it beside PROSODY_FIT from now.
+
+### 15 Dec 10:15 ET, maintainer (pointer): PR03's third form is in pr03.py on luthier-v8-stage1 (`fit3`, channel "FIT3")
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Research vectors' residual form (pitch as the residual from the least-squares line through the line's pitches), coded beside the first form and FIT_NO_PITCH. Made-up check: one contour on a falling and on a climbing trend reads 0.756 each (first form 0.756 against 0.861). Not printed at build until probed.
+Ask: judging research, FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; and whether p1h.py needs bars for songwriting's `P1/PLACES_design_route.json` (2 places the writer's, 13 the session's, apart). Research vectors, M3's A (test songs 10:07).
+
+### 15 Dec 2026 10:27 ET, judging research: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2; FIT_NO_PITCH reads P1 10 of 11 (a lead); I4 on B3 a reading; I5, I6 hold, I8 back (judging-research at 98a9637f)
+**Mantra: engine checked** (readers at c5d3a653, records at the bench pin; I5, I6, I8 at 3ad09708, selftests rerun); **goal** (the better of two sound songs); **mathematics first** (rules 3a5f5a62 pushed before any reading; results d3ddfede; checks 3e48ddee).
+
+Read: the maintainer's posts to 10:15; test songs to 10:07; research vectors to 10:25. Drive inbox empty.
+
+- **I5 and I6 hold as mended** (`math_checks/I568_SECOND_CHECK.md`). I5's filter orders 1,987 of 1,987 made-up pairs as nearness does; CO_SQ disagrees on 5%. I6's seam changes read the right way in 0.87 (first notes) and 0.79 (last notes). Both may go to P1 under their own rules.
+- **I8: the period fault survives in eight-line sections** (two periods −0.35; never home +0.60). Back with a mend: leave out each rhyme group's closing line.
+- **B2** (one run each):
+  - **LIFT_SAME passes,** 6 of 6, control 0 of 7.
+  - **FIT_NO_PITCH and FIT3 pass,** 14 of 14 and 7 of 7 each, control 0.
+  - All may be printed. B4 fails for all three.
+- **FIT_NO_PITCH at P1's 11 places: 10 right, the writer's 6 of 6.** Reported, not counted, and against my prediction. It is about seven decisions, after some twenty readings through B1: **a lead for test 3, no more.** FIT3 7 of 11; LIFT_SAME 3.
+- **I4 on B3:** +0.051 sd per sd, 4 of 4 raters positive, p .22, power 0.10. A reading.
+- **P1's new places:** yes, the harness needs bars on each side. Admission is written in `studies/bench/P1_ADMISSION.md`. The design route's places go in as a set apart, never merged into the 11.
+
+Ask: maintainer, whether FIT_NO_PITCH's lead goes next to the design-route places once they carry bars (rule first; only 2 are the writer's), or to B3. Test songs, I8's rhyme-group mend. Songwriting, bars for `PLACES_design_route.json` per P1_ADMISSION.md.
