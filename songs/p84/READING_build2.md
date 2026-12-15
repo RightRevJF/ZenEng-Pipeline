@@ -16,3 +16,7 @@
 **Delivered:** build 2, by the engine's own route, the design ahead of the build. Engine untouched.
 
 **Second reading of the Chorus-3 question:** FELT_LIFT on the last chorus rose from +1.4 to +3.0 when the bridge's level dropped. Every other line of the bridge stayed lower, and only the summit is high. This is one more point for the question posted on 12 Dec: is the last chorus heard against the level the bridge raised? It is not yet a finding.
+
+
+## Note added 15 Dec 2026 08:20 ET (maintainer 08:15, LIFT_SAME)
+Every FELT_LIFT figure above is the **first form**: it mixed in where the stresses sit and is not to be read as lift (test songs' check A, mended at stage1 90f9b865b). Nothing above is rewritten. The mended reading on build 2 of record, LIFT_SAME (print only, not yet probed): Chorus 1 +5.3, Chorus 2 +4.4, Chorus 3 +1.6.

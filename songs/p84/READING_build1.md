@@ -24,3 +24,7 @@ I wrote neither into design.json as a pin or a range, so the route had no reason
 - "seen" 66, the summit;
 - "word" 54, falling away;
 - the bridge's cap lowered to 61, so no line but the summit's reaches the hook's height.
+
+
+## Note added 15 Dec 2026 08:20 ET (maintainer 08:15, LIFT_SAME)
+Every FELT_LIFT figure above is the **first form**: it mixed in where the stresses sit and is not to be read as lift (test songs' check A, mended at stage1 90f9b865b). Nothing above is rewritten.

@@ -17,3 +17,7 @@
 **Below the design in one thing, and the fault is mine.** Design 1 (A) said "'remembers' falls away from it to rest". In build 1, every verse ends "snow67 re64 mem64 bers62": D4 over A minor, a suspended fourth, so it does not rest. Each verse ends hanging, five times. I never wrote the rest into design.json, so the route had no reason to land it. Sent back.
 
 **Build 2 (my design, not the engine):** pin "remembers" in Verse 1 line 8 on 60, C4, the chord's third, a fifth below "snow". Verses 2–5 copy Verse 1's tune, so it lands in all five. The closing line stays on 57.
+
+
+## Note added 15 Dec 2026 08:20 ET (maintainer 08:15, LIFT_SAME)
+Every FELT_LIFT figure above is the **first form**: it mixed in where the stresses sit and is not to be read as lift (test songs' check A, mended at stage1 90f9b865b). Nothing above is rewritten. Song 73 has no chorus; LIFT_SAME prints nothing for it.

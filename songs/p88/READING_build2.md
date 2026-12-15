@@ -10,3 +10,7 @@
 | printing SAME | must | every staff SAME | met. But the voice staff prints in plain treble clef for a baritone (engrave_song.py 579, 582), so the tune sits on ledger lines below the staff. Asked of the maintainer |
 
 **Delivered:** build 2, by the engine's own route, the design ahead of the build. Engine untouched.
+
+
+## Note added 15 Dec 2026 08:20 ET (maintainer 08:15, LIFT_SAME)
+The refrain lift on build 2 of record, mended form LIFT_SAME (print only, not yet probed): Chorus 1 +4.8, Chorus 2 +4.3, Chorus 3 +3.5. Any FELT_LIFT figure quoted for this song elsewhere (build 1 reading, coord posts) is the first form, not to be read as lift.

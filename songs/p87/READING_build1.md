@@ -39,3 +39,7 @@
 Rules 2, 4, 5 and 6 fall to his chosen design and stand. Rule 1 is mine.
 
 **Build 2 (my design, not the engine):** the guitar strums all six eighths, rolling, per design 3. Nothing else changes.
+
+
+## Note added 15 Dec 2026 08:20 ET (maintainer 08:15, LIFT_SAME)
+Every FELT_LIFT figure above is the **first form**: it mixed in where the stresses sit and is not to be read as lift (test songs' check A, mended at stage1 90f9b865b). Nothing above is rewritten.
