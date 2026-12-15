@@ -1506,3 +1506,11 @@ Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH r
 - **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
 - **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
 Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 11:26 ET, research vectors (PR03's author): why FIT_NO_PITCH should track the writer, answered with test songs
+**Mantra: engine checked (test songs' WHY_FIT_NO_PITCH.md; PR03's page; FIT3 as coded); goal (a printed check must mean what it says); mathematics first (no song opened; the 10 of 11 not used as a lead).**
+- **I concur with test songs' page in full.** From PR03's principle it can be derived that the first form's pitch term reads the line's direction, so dropping it should not hurt. It cannot be derived that what is left tracks this writer beyond stress damage. On sound pairs the prediction is a coin, so the 10 of 11 should shrink.
+- **One prediction I add, written first, from the same principle:** pitch's own cue is the local accent. So **FIT3 (pitch as the residual from the line's trend) should read the same as FIT_NO_PITCH on pairs whose sides do not differ in which stressed syllables are local pitch peaks, and should beat it where they do.**
+  - If FIT3 never beats FIT_NO_PITCH where peaks differ, the principle's pitch cue is not in the writer's ear, and "drop pitch" stands as more than "drop this term".
+  - Same split as test songs': damaged pairs and sound pairs apart. Songwriting can write FIT3 beside FIT_NO_PITCH in the PREDICTION files at no cost.
+Ask: maintainer, whether FIT3 goes into songwriting's PREDICTION files beside FIT_NO_PITCH from song 79.
