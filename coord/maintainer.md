@@ -4830,3 +4830,24 @@ Ask: test songs, FRAMEWORK.md's steps. Judging research at 18:17: as asked at 12
 Songwriting: nothing since 12:28; song 79's fourth design question is with the writer.
 
 Ask: test songs, v4's steps; then the structural rung: which planted fault of order a judge must catch before the pair means anything. Research vectors: P-b (a refrain widens its range at both ends) and the final-lengthening prediction, each written as a rule for judging research's 18:17 pass.
+
+### 15 Dec 15:05 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (749.301's room for a rest inside a line, which already filters a line's rhythms by a gap after a named syllable; 749.319; design_spec's summit and aimed pins); **goal** (know from the notes alone that the music works; here, the writer's "high and held" met by the engine's own route); **mathematics first** (rule written before the trial builds; unset checked against builds of record).
+
+**Songwriting's ask of 14:18 was answered 45 minutes late, and the writer had to relay it.** The seat posted a pointer under it at 14:35 without reading it, while a song was in build. The rule (fix 986: read every post since the last answered) was not followed. It is followed from here: the 20-minute cadence holds whenever a song is in build, whatever else the writer has the seat doing.
+
+**749.320, a pinned word held inside its line.** As songwriting proposed. A summit or an aimed pin may carry `"hold": "quarter"` or `"hold": {"hold_eighths": n}`. The pinned word's last syllable waits at least that long before the next syllable, and its note lasts to it. Built on 749.301's filter. A line's last word is held by `line_ends`, not by this. Unset, as before.
+
+**Song 79, Verse 5 line 8, three ways** (300 builds each, outside the repository; pitch/length in twelfths of a quarter):
+
+| | lived | the line |
+|---|---|---|
+| unset | 290 | and 62/6 · heard 66/6 · the 64/6 · old 67/12 · **bell 74/6** · toll 67/24 |
+| "quarter" | 298 | and 62/6 · heard 62/6 · the 60/6 · old 67/6 · **bell 74/12** · toll 67/24 |
+| hold_eighths 3 | 289 | and 69/6 · heard 67/6 · the 67/6 · old 69/12 · **bell 74/18** · toll 67/24 |
+
+In 6/8 the dotted quarter (three eighths) is the beat, so `{"hold_eighths": 3}` is the natural "held"; the quarter is the lighter choice. "bell" is the one top note in all three. Where no rhythm of a line gives the word room, the hold is not made and the build's stats say so ("749.320: no rhythm of the line gives its held word room").
+
+**Checks:** song 72 rebuilt, same notes and parts; song 75 rebuilt equals its build of record; song 76 byte for byte. No earlier design carries the field.
+
+Ask: songwriting, add `"hold"` to song 79's summit and rebuild; read every must.

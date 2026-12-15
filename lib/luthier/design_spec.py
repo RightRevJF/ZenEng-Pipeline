@@ -148,6 +148,13 @@ def build(lyric, design, N=1000):
         k = find(SY[sm["section"]][sm["line"] - 1], sm["word"]); spec["summit"] = [sm["section"], sm["line"] - 1, k]; gates.append(dict(type="summit", name="the summit", at=spec["summit"]))
         if sm.get("pitch"):
             key = f"{sm['section']}:{sm['line'] - 1}"; rules[key].setdefault("pin", {})[str(k)] = sm["pitch"]["midi"]; r0 = reg[sm["section"]]; reg[key] = [r0[0], r0[1], max(r0[2], sm["pitch"]["midi"])]; spec["line_rules"] = dict(rules); spec["summit_pinned"] = True      # 749.286b
+    hm_ = {}      # 749.320 (15 Dec; song 79): a summit or an aimed pin may carry "hold" ("quarter", or {"hold_eighths": n}): the pinned syllable lasts at least that long inside its line, the later syllables fitted after it. A line's last word is held by line_ends, not by this. Unset, as before.
+    for p_ in ([sm] if sm else []) + [dict(a_, section=s_) for a_ in design.get("aimed", []) for s_ in [a_["section"]] + ([a_["also"]] if a_.get("also") else [])]:
+        if not p_.get("hold"): continue
+        sy_ = SY[p_["section"]][p_["line"] - 1]; k_ = find(sy_, p_["word"])
+        while k_ + 1 < len(sy_) and sy_[k_ + 1][0] == sy_[k_][0] and not sy_[k_ + 1][1] and (k_ + 1) not in word_heads.get(f"{p_['section']}:{p_['line'] - 1}", ()): k_ += 1      # the word's last syllable is the one that waits
+        if k_ + 1 < len(sy_): hm_.setdefault(f"{p_['section']}:{p_['line'] - 1}", {})[str(k_)] = 12 if p_["hold"] in ("quarter", "hold", True) else 6 * int(p_["hold"]["hold_eighths"])
+    if hm_: spec["hold_mid"] = hm_
     for key in list(rules):
         if rules[key].get("pin"): hold_(key)
     spec["line_rules"] = dict(rules)

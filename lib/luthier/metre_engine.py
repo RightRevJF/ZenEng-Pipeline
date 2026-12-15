@@ -49,7 +49,7 @@ class Engine:
         self.SLOTS = {s: spec.get("slots", {}).get(s, [2] * len(self.LINES[s])) for s in self.SUNG}
         self.SUNGB = {id(self.LINES[s_][i_]): b_ for s_, v_ in (spec.get("sung_bars") or {}).items() for i_, b_ in enumerate(v_)}; self._part = False      # trial (749.226)
         self.TENTRY = set(spec.get("title_entry") or ()); self._made = {}; self.RESTB = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("title_entry_rest") or {}).items()}      # trial (749.232 changed)
-        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.GAP = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in self._gap_spec.items()}; self.CZ = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("caesura") or {}).items()}; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
+        self.KEYS = [(s, i) for s in self.SUNG for i in range(len(self.LINES[s]))]; self.GAP = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in self._gap_spec.items()}; self.CZ = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): v_ for k_, v_ in (spec.get("caesura") or {}).items()}; self.HM = {id(self.LINES[k_.rsplit(":", 1)[0]][int(k_.rsplit(":", 1)[1])]): {int(j_): int(h_) for j_, h_ in v_.items()} for k_, v_ in (spec.get("hold_mid") or {}).items()}; self.HOW = {tuple(k.rsplit(":", 1)): v for k, v in spec.get("how", {}).items()}
         self.HOW = {(s, int(i)): v for (s, i), v in self.HOW.items()}; self.stats = collections.Counter()
         self._runin = None; self.AIM = False; self.RUN = 3; self.RUNP = 2; self.MV = (1.0, 1.0, 50.0, 1.0)                                                # 926, 927
         self.TILT = None; tg = spec.get("target")                                               # 920 (749.94): the song is aimed at one kept song, not at the kept middle
@@ -164,9 +164,15 @@ class Engine:
         return []
     def rhythm(self, rng, sy, tmin, slot, cap=None, hook=False, room=None):
         cz_ = getattr(self, "CZ", {}).get(id(sy)) if not self._part else None      # 749.301 (design): room for a rest where the sense breaks: the next syllable a quarter or more after
-        if cz_ and slot // self.BAR in (1, 2):
-            fo_ = [x_ for x_ in self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, hook) if all(j_ + 1 < len(x_[0]) and x_[0][j_ + 1] - x_[0][j_] >= 12 for j_ in cz_)]
-            if fo_: top_ = max(f_ for _, f_ in fo_); self.stats["749.301: a line with room for its rest"] += 1; return list(rng.choices([o_ for o_, _ in fo_], [math.exp(4.0 * (f_ - top_)) for _, f_ in fo_])[0])
+        hm_ = getattr(self, "HM", {}).get(id(sy)) if not self._part else None      # 749.320 (15 Dec; song 79): a pinned word inside a line is held: the next syllable comes at least its hold after it
+        if (cz_ or hm_) and slot // self.BAR in (1, 2):
+            fo_ = [x_ for x_ in self.formula(sy, tmin, slot - (12 if self.LE else self.BREATH), slot, hook) if all(j_ + 1 < len(x_[0]) and x_[0][j_ + 1] - x_[0][j_] >= 12 for j_ in (cz_ or ())) and all(j_ + 1 < len(x_[0]) and x_[0][j_ + 1] - x_[0][j_] >= h_ for j_, h_ in (hm_ or {}).items())]
+            if fo_:
+                top_ = max(f_ for _, f_ in fo_)
+                if cz_: self.stats["749.301: a line with room for its rest"] += 1
+                if hm_: self.stats["749.320: a line with room for its held word"] += 1
+                return list(rng.choices([o_ for o_, _ in fo_], [math.exp(4.0 * (f_ - top_)) for _, f_ in fo_])[0])
+            if hm_: self.stats["749.320: no rhythm of the line gives its held word room (the hold is not made)"] += 1
         g_ = getattr(self, "GAP", {}).get(id(sy)) if not self._part else None      # 749.288 (design): a silence inside the line
         if g_:
             j_ = g_["after"]; fb_ = g_["first_bars"]; nb_ = g_["bars"]; k4_ = lambda fo: list(rng.choices([o for o, _ in fo], [math.exp(4.0 * (f - max(f2 for _, f2 in fo))) for _, f in fo])[0])
@@ -938,6 +944,11 @@ class Engine:
             gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
             for j_ in js_:
                 if j_ + 1 < len(ln_) and ln_[j_ + 1]["on"] - ln_[j_]["on"] >= 12: ln_[j_]["dur"] = min(ln_[j_]["dur"], ln_[j_ + 1]["on"] - ln_[j_]["on"] - 6)
+        for k_, hj_ in (self.S.get("hold_mid") or {}).items():                             # 749.320 (design; song 79): the held word lasts to the next syllable
+            gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
+            for j_, h_ in hj_.items():
+                j_ = int(j_)
+                if j_ + 1 < len(ln_) and ln_[j_ + 1]["on"] - ln_[j_]["on"] >= int(h_): ln_[j_]["dur"] = ln_[j_ + 1]["on"] - ln_[j_]["on"]
         for k_, g_ in self._gap_spec.items():                                              # 749.288 (design): the note before a silence ends at its bar's end
             gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
             if g_["after"] < len(ln_):
