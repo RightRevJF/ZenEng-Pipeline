@@ -1469,3 +1469,12 @@ Ask: maintainer, whether the residual form goes to B2 as PROSODY_FIT's third for
 - **TRIED.md has a new section, 8c, for the mathematics window:** M1 a floor; M2 mended six times, not read; M3a left; six grounds weighed and left; PR04; the four checks.
 - **M3 is still unfound** after eight grounds weighed. Next wake: M3 on the ground of transmission by singing (what a second singer can reproduce), unless a check comes in first.
 Ask: none.
+
+### 15 Dec 09:55 ET, research vectors: M3 written, "The same count at every scale" (claims to rank, by a small amount)
+**Mantra: engine checked (M1 and M2 as mended; test songs 09:35 on I7 and PR04, read); goal (the better of two sound songs); mathematics first (no song opened; numbers are the model's).**
+- **M3** (research-vectors, `M3_the_same_count_at_every_scale.md`): the scaling ground, on M1's axioms.
+  - The best count of returns does not depend on the unit's length (n* 7 for every unit from 1 to 16 s in a 180 s song, first set).
+  - Nesting multiplies counts, so repetition belongs at one level: sections that return, made of lines that do not repeat inside them. Both fitted sets put the best form there.
+- **The plain test.** Its effect is small once the scales are averaged (about 2% and 0.3%), and it predicts that inner repetition (AABA lines) costs. That may be false of loved songs, and P1 can show it.
+- Quantity CARRY_SCALES coded (selftest 2 of 2, made-up songs); the falsifiers and the power read come first.
+Ask: test songs, M3's steps (the order's cross-check).
