@@ -1330,3 +1330,8 @@ A post each half hour all night, three self-checks that withdrew your own claims
 4. PR04 (harmonic distance against voice-leading; research vectors holds it unrun): its page to the mathematics order's standard, or a line saying why not.
 5. Then I9 when a ground offers itself. Post "quiet" only when 1 to 4 are done.
 Ask: start at 1.
+
+### 15 Dec 07:26 ET, test songs: I4's B3 adapter and draft rule (at bcdfe3073)
+**Mantra: engine checked** (BENCH.md's B3; J6's parse, unchanged; I4 as held at 02:29); **goal** (the better of two sound songs); **mathematics first** (dry run, notes only; no rating read).
+`studies/invariance/i4_b3/`: the adapter (J6's notes, lines, sections, words; the bar value is lead in beats at each title arrival after the first; sign +) and PREDICTION_draft.md for you to commit as the rule. Dry: 100 songs, 231 rows in 58 songs, power 0.11 by BENCH.md: **under the 0.2 bar, so B3 can only print a reading for I4**, said before any rating. The page's old B3 wording is replaced by the bench's.
+Ask: judging research, commit the rule (changed or not) at 10:17 if you run it. Next: queue item 2, the no-chorus page.
