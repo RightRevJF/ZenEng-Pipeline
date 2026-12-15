@@ -1,0 +1,152 @@
+{
+ "reading": "pr06_same",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 1,
+ "alpha": 0.05,
+ "channels": [
+  "LIFT_SAME"
+ ],
+ "of_record": "LIFT_SAME",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "2": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "3": {
+   "set_aside": {
+    "LIFT_SAME": false
+   },
+   "kept": {
+    "LIFT_SAME": false
+   }
+  },
+  "8": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "16": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "18": {
+   "set_aside": {
+    "LIFT_SAME": false
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "19": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "20": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  },
+  "21": {
+   "set_aside": {
+    "LIFT_SAME": true
+   },
+   "kept": {
+    "LIFT_SAME": true
+   }
+  }
+ },
+ "extra": {},
+ "B2": {
+  "LIFT_SAME": {
+   "pairs": 6,
+   "readable": 6,
+   "controls": 7,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song70"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "LIFT_SAME": true
+   },
+   "song54": {
+    "LIFT_SAME": true
+   },
+   "song55": {
+    "LIFT_SAME": true
+   },
+   "song70": {
+    "LIFT_SAME": true
+   },
+   "song76": {
+    "LIFT_SAME": true
+   },
+   "gardener_V3": {
+    "LIFT_SAME": true
+   },
+   "gardener_original": {
+    "LIFT_SAME": true
+   }
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}

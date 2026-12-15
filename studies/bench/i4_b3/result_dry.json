@@ -1,0 +1,19 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": true,
+ "K": 1,
+ "alpha": 0.05,
+ "mainro": "3ad097089b86159d6dc93746359e184437d84372",
+ "B3": {
+  "mean": {
+   "rows": 166,
+   "songs": 35,
+   "power": 0.102
+  },
+  "raters": "dry",
+  "raters_same_sign": 3,
+  "verdict": "dry (noise ratings)",
+  "songs_read": 100,
+  "bars_valued": 249
+ }
+}
