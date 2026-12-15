@@ -74,6 +74,8 @@ def read_line(L, question=False):
     m = z([x["w"] for x in L]) + z([math.log(x["dur"]) for x in L]) + z([x["midi"] - np.median([y["midi"] for y in L]) for x in L])
     if s.std() == 0 or m.std() == 0: return None
     fit = float(stats.spearmanr(s, m)[0])
+    m2 = z([x["w"] for x in L]) + z([math.log(x["dur"]) for x in L])      # 15 Dec 2026 (test songs' check A, PROSODY_FIT_CHECK.md; the maintainer, beside the first form): m's pitch term pays a syllable for sitting high in its line, where the principle asks declination, so FIT preferred what forbid 4 marks. FIT2 leaves pitch to forbid 4 and reads metre and length only.
+    fit2 = float(stats.spearmanr(s, m2)[0]) if m2.std() > 0 else None
     nuc = next((i for i, x in enumerate(L) if x["s"] == 3), None)
     st = [i for i, x in enumerate(L) if x["stress"]]
     f = 0
@@ -86,7 +88,7 @@ def read_line(L, question=False):
     fl = None
     if len(st) >= 2:
         med = np.median([L[i]["dur"] for i in st[:-1]]); fl = L[st[-1]]["dur"] / med if med > 0 else None
-    return dict(fit=fit, forbids=f, peak=peak, final_length=fl, bars={x["bar"] for x in L})
+    return dict(fit=fit, fit2=fit2, forbids=f, peak=peak, final_length=fl, bars={x["bar"] for x in L})
 
 
 def assign_s(L):
@@ -110,6 +112,9 @@ def analyse(rec, R):
 def _cost(ls, ch):
     if not ls: return None
     if ch == "FIT": return -float(np.mean([l["fit"] for l in ls]))
+    if ch == "FIT2":
+        v = [l["fit2"] for l in ls if l.get("fit2") is not None]
+        return -float(np.mean(v)) if v else None
     return float(np.mean([l["forbids"] for l in ls]))
 
 

@@ -25,3 +25,16 @@ Test songs' check (studies/math_checks_test_songs/FELT_LIFT_CHECK.md, A) found t
 | 74 | −0.1, +1.1, +1.3 | +5.3, +4.4, +1.6 |
 
 The reading stands in kind: two of the four old songs set their choruses below the level and a third barely above; all four new ones set them above. The figures move by up to 1.4 semitones. LIFT_SAME has not been through the probes; it is a print.
+
+## Second correction, 15 Dec 2026: the fit column re-read without its pitch term
+Test songs' check (PROSODY_FIT_CHECK.md, A): PROSODY_FIT's pitch term pays a syllable for sitting high in its line, so it prefers a climbing statement line, which its own forbid 4 marks. FIT_NO_PITCH reads metre and length only. On a made-up line the two shapes (stresses falling; stresses climbing) read 0.766 and 0.935 by the first form and 0.845 each by the second.
+
+| Song | old | new |
+|---|---|---|
+| 69 | 0.310 | 0.433 |
+| 70 | 0.555 | 0.561 |
+| 72 | 0.498 | 0.655 |
+| 73 | 0.319 | 0.540 |
+| 74 | 0.569 | 0.625 |
+
+FIT_NO_PITCH has not been through the probes; it is a print. B (phrase-final lengthening is read on a stressed syllable only) is a limit of both forms: PR03 reads length as a cue of stress, and the lengthening of an unstressed last syllable is outside it.
