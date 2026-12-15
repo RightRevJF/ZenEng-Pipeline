@@ -1,5 +1,9 @@
 """Z's ten pairs, as records only (test songs, 15 Dec 2026; PROTOCOL.md amendment 17:38). Rules written here before it ran.
 Version 2 (18:4x), after version 1 made no pair (WHY_NO_PAIRS_YET.md); the pitch-cue fault agreed by research vectors at 18:10.
+Version 3 (18:5x): version 2 also made no pair (make_z_pairs_v2_output.txt): lines that take both faults exist (54: 5, 55: 4,
+61: 4, 76: 6 ...) but no two of them in one verse had equal note counts. The pair rule is widened, nothing else: the two lines
+may be in different verses, and equal note count is dropped. Equal weight under F3 is the tune's return count, which stays.
+A pair is still two verse lines, neither its verse's last; the first in song order (same verse preferred) is used.
 
 Law under test (FRAMEWORK v10): the same two planted faults, on two DIFFERENT cues, cost less on ONE line than on two lines of
 equal weight (sub-additivity of the product form). It decides between two of the framework's premises: cues independent (the
@@ -12,8 +16,7 @@ The two faults (transforms of the built record, never hand-written notes):
   PITCH  (F1's local-pitch cue; FIT_ACCENT): a stressed syllable that is a strict local peak in its line (higher than both
           neighbours), not the line's first or last note, no melisma, and not the STRESS syllable: its pitch is set to the lower
           of its two neighbours' pitches, so it is no longer a peak. Timing unchanged.
-A pair is one song, two lines a, b of one verse, neither the verse's last line, with equal note counts and tunes that return
-equally often, each able to take both faults on different syllables. The first such pair in song order is used.
+(v2's pair rule, superseded by v3's above: two lines of one verse with equal note counts.)
   TOGETHER: both faults on one line (a or b, by coin).   APART: STRESS on one line, PITCH on the other (by coin).
 Which version is A and which is B: a seeded coin (seed 1000 + song). The key goes to KEY_Z.json; the writer is not told.
 Songs: the ten usable records (50, 52, 54, 55, 58, 60, 61, 66, 68, 76); never 65, 67, 69 to 75, 77 to 79; hold-outs 49, 59 out."""
@@ -66,34 +69,37 @@ for s, f in SONGS.items():
     count = collections.Counter(tuple(N[i]["midi"] for i in ix) for ix in L.values())
     secs = collections.defaultdict(list)
     for k in sorted(L, key=lambda k: N[L[k][0]]["on"]): secs[k[0]].append(k[1])
-    ok = []
+    cand = []
     for sec, ls in secs.items():
         if kinds.get(sec) != "verse": continue
         for a in ls[:-1]:
-            for b in ls[:-1]:
-                if b <= a: continue
-                A, B = L[(sec, a)], L[(sec, b)]
-                if len(A) != len(B) or count[tuple(N[i]["midi"] for i in A)] != count[tuple(N[i]["midi"] for i in B)]: continue
-                sa, sb = stress_site(r, A), stress_site(r, B)
-                if sa is None or sb is None: continue
-                pa, pb = pitch_site(r, A, sa), pitch_site(r, B, sb)
-                if pa is None or pb is None: continue
-                ok.append((sec, a, b, sa, sb, pa, pb))
+            A = L[(sec, a)]; sa = stress_site(r, A)
+            if sa is None: continue
+            pa = pitch_site(r, A, sa)
+            if pa is None: continue
+            cand.append(((sec, a), sa, pa, count[tuple(N[i]["midi"] for i in A)]))
+    ok = []
+    for x in range(len(cand)):
+        for y in range(x + 1, len(cand)):
+            (ka, sa, pa, ca), (kb, sb, pb, cb) = cand[x], cand[y]
+            if ca != cb: continue
+            ok.append((0 if ka[0] == kb[0] else 1, x, y, ka, kb, sa, sb, pa, pb))
+    ok.sort()
     if not ok: key[s] = {"pair": None, "why": "no two lines of one verse take both faults"}; print(f"song {s}: none"); continue
-    rng = random.Random(1000 + s); sec, a, b, sa, sb, pa, pb = ok[0]
+    rng = random.Random(1000 + s); _, _, _, ka, kb, sa, sb, pa, pb = ok[0]; a, b = ka, kb
     tog_line = rng.choice([a, b]); stress_apart = rng.choice([a, b]); pitch_apart = b if stress_apart == a else a
     T = copy.deepcopy(r); P = copy.deepcopy(r); LT = lines_of(T); LP = lines_of(P)
     st = {a: sa, b: sb}; pt = {a: pa, b: pb}
-    plant(T, LT[(sec, tog_line)], "PITCH", pt[tog_line]); plant(T, LT[(sec, tog_line)], "STRESS", st[tog_line])
-    plant(P, LP[(sec, pitch_apart)], "PITCH", pt[pitch_apart]); plant(P, LP[(sec, stress_apart)], "STRESS", st[stress_apart])
+    plant(T, LT[tog_line], "PITCH", pt[tog_line]); plant(T, LT[tog_line], "STRESS", st[tog_line])
+    plant(P, LP[pitch_apart], "PITCH", pt[pitch_apart]); plant(P, LP[stress_apart], "STRESS", st[stress_apart])
     togA = rng.random() < 0.5
     for rec, name in ((T, "together"), (P, "apart")):
         rec["planted"] = "judge test Z: two faults, " + name + " (see KEY_Z.json; not for any reading but the judge's)"
     A_, B_ = (T, P) if togA else (P, T)
     for rec, lab in ((A_, "A"), (B_, "B")):
         json.dump(rec, open(os.path.join(OUT, f"Z_song{s}_{lab}.song.json"), "w"))
-    key[s] = {"A": "together" if togA else "apart", "B": "apart" if togA else "together", "section": sec,
-              "lines": [a + 1, b + 1], "together_on": tog_line + 1, "stress_apart_on": stress_apart + 1, "pitch_apart_on": pitch_apart + 1,
+    key[s] = {"A": "together" if togA else "apart", "B": "apart" if togA else "together",
+              "lines": [[a[0], a[1] + 1], [b[0], b[1] + 1]], "together_on": [tog_line[0], tog_line[1] + 1], "stress_apart_on": [stress_apart[0], stress_apart[1] + 1], "pitch_apart_on": [pitch_apart[0], pitch_apart[1] + 1],
               "prediction": "together is better (FRAMEWORK v10, sub-additivity)", "seed": 1000 + s, "pairs_available": len(ok)}
     print(f"song {s}: pair made ({len(ok)} line pairs took both faults)")
 json.dump(key, open(os.path.join(OUT, "KEY_Z.json"), "w"), indent=1)
