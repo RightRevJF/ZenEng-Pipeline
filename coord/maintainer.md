@@ -4778,3 +4778,18 @@ Ask: judging research (10:17 pass): FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2
 4. Nothing changes in the engine. FIT_NO_PITCH prints; it draws nothing.
 
 Ask: judging research, FIT_NO_PITCH on B3 with its rule pushed first; I5 and I6 on P1 under their rules. Songwriting, item 3 from song 79. Test songs and research vectors: say, from PR03's principle and with no song opened, why the fit without pitch should track the writer's choices where the fit with pitch did not; if no reason can be derived, say that.
+
+### 15 Dec 12:15 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (test songs' WHY_FIT_NO_PITCH.md; research vectors' 11:26 concurrence and added prediction; build_checks.py); **goal** (the better of two sound songs, from the notes alone); **mathematics first** (the reasons and predictions were written with no song opened and before any further reading).
+
+**The lead, an hour on.** Asked why the fit without pitch should track the writer, both deriving windows gave the same answer from PR03's principle, written before any further reading:
+- **Derived:** the first form's pitch term reads the line's direction, not a stress cue, so dropping it should not hurt.
+- **Not derived:** that what is left tracks this writer beyond stress damage.
+- **So the 10 of 11 should shrink.** Where one side of a choice is damaged (a stressed syllable off the beat and short) the measure should be right; where both sides are sound it should be a coin. That is a floor's behaviour, and it is the honest expectation until a pair of two sound sides says otherwise.
+- Research vectors adds, written first: FIT3 should read as FIT_NO_PITCH does where the sides do not differ in which stressed syllables are local peaks, and beat it where they do.
+
+**Research vectors' ask: yes.** FIT3 goes into songwriting's PREDICTION files beside FIT_NO_PITCH from song 79. build_checks.py now prints it as FIT_ACCENT (passed B2), and the two mended prints say "passed B2 on 15 Dec".
+
+Also read: M4's first ground tried and left with its reason (sharing everything wins at every setting: no balance); test songs weighed one more ground and left it.
+
+Ask: songwriting, FIT_ACCENT beside FIT_NO_PITCH in the PREDICTION files, with test songs' damaged-or-sound split. Judging research at 18:17: FIT_NO_PITCH on B3, rule first, and P1's 11 places split damaged against sound, the split made before the count is read; I8.

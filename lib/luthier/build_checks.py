@@ -35,7 +35,7 @@ def read(rec, key=None, turns=None):
              SUPPORT=O.support, DOWNBEAT_FIT=O.downbeat_fit, HELD_FIT=O.held_fit)
     out = {k: f[k](R) for k in FLOOR + NET if k in f}
     try:
-        s3 = importlib.util.spec_from_file_location("pr03", _P3); m3 = importlib.util.module_from_spec(s3); s3.loader.exec_module(m3); A3 = m3.analyse(rec, R); c = m3.song_cost(A3, "FIT"); out["PROSODY_FIT"] = None if c is None else -c; c2 = m3.song_cost(A3, "FIT2"); out["FIT_NO_PITCH"] = None if c2 is None else -c2
+        s3 = importlib.util.spec_from_file_location("pr03", _P3); m3 = importlib.util.module_from_spec(s3); s3.loader.exec_module(m3); A3 = m3.analyse(rec, R); c = m3.song_cost(A3, "FIT"); out["PROSODY_FIT"] = None if c is None else -c; c2 = m3.song_cost(A3, "FIT2"); out["FIT_NO_PITCH"] = None if c2 is None else -c2; c3 = m3.song_cost(A3, "FIT3"); out["FIT_ACCENT"] = None if c3 is None else -c3
     except Exception: out["PROSODY_FIT"] = None
     return out
 
@@ -60,8 +60,9 @@ if __name__ == "__main__":
         flag = "" if d is None or v is None else ("   BELOW ITS DESIGN" if v < d - 1e-9 else "")
         print(f"{k:14s} {'-' if v is None else format(v, '.3f')}  {'floor' if k in FLOOR else 'net (higher is not better)'}"
               + (f"  design {d:.3f}" if d is not None else "") + flag)
-        if k == "PROSODY_FIT" and out.get("FIT_NO_PITCH") is not None: print(f"FIT_NO_PITCH   {out['FIT_NO_PITCH']:.3f}  print only: the same fit with the pitch term left out (mended 15 Dec; PROSODY_FIT's pitch term pays a syllable for sitting high; not yet probed)")
+        if k == "PROSODY_FIT" and out.get("FIT_NO_PITCH") is not None: print(f"FIT_NO_PITCH   {out['FIT_NO_PITCH']:.3f}  print only: the same fit with the pitch term left out (mended 15 Dec; PROSODY_FIT's pitch term pays a syllable for sitting high; passed B2 on 15 Dec)")
+        if k == "PROSODY_FIT" and out.get("FIT_ACCENT") is not None: print(f"FIT_ACCENT     {out['FIT_ACCENT']:.3f}  print only: the same fit with pitch read as the residual from the line's trend (PR03's author's form, FIT3; passed B2 on 15 Dec)")
     try:
-        print("LIFT_SAME      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None, same=True)) + "   print only: the refrain's mean height above the level the song has set, both taken on all sung notes (mended 15 Dec; not yet probed; not a floor)")
+        print("LIFT_SAME      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None, same=True)) + "   print only: the refrain's mean height above the level the song has set, both taken on all sung notes (mended 15 Dec; passed B2 on 15 Dec; not a floor)")
         print("FELT_LIFT      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None)) + "   AS FIRST WRITTEN: it mixes in where the stresses sit (test songs' check, 15 Dec); do not read as lift")
     except Exception as e: print("FELT_LIFT      -  (" + str(e)[:60] + ")")
