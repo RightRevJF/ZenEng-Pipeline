@@ -1,17 +1,20 @@
 """Z's ten pairs, as records only (test songs, 15 Dec 2026; PROTOCOL.md amendment 17:38). Rules written here before it ran.
+Version 2 (18:4x), after version 1 made no pair (WHY_NO_PAIRS_YET.md); the pitch-cue fault agreed by research vectors at 18:10.
 
-Law under test (FRAMEWORK v10): the same two planted faults cost less on ONE line than on two lines of equal weight
-(sub-additivity of the product form P = prod(1 - l_k f_k)). It tests the cues' independence, not the ranking quantity.
+Law under test (FRAMEWORK v10): the same two planted faults, on two DIFFERENT cues, cost less on ONE line than on two lines of
+equal weight (sub-additivity of the product form). It decides between two of the framework's premises: cues independent (the
+product form: together is better) against one shared resource (F2: the faults compound, apart is better).
 
-The two faults (rung 5 and rung 4; transforms of the built record, never hand-written notes; pitches never change):
-  STRESS: one stressed syllable on a beat, in the line's first part (not its last two notes), preceded in the same line by a
-          note that ends where it starts: its onset moves an eighth (6 ticks) later and it loses those 6 ticks; the note
-          before gains them. The stressed syllable is now off the beat and shorter.
-  END:    the line's last note, held at least 1.5 times the line's median and followed at once by the next sung note (no
-          rest, so lengthening is the end's only cue): its onset moves later so that it lasts the line's median; the note
-          before gains the time. The end loses its lengthening; the line ends where it did.
-A pair is one song, two lines a, b of one verse (s2_and_z_candidates.py's Z rule) that can each take both faults.
-  TOGETHER: both faults on one line (a or b, by coin).   APART: STRESS on one line, END on the other (by coin).
+The two faults (transforms of the built record, never hand-written notes):
+  STRESS (F1's metrical cue; rung 5): a stressed syllable on a beat, not the line's first note and not in its last two, longer
+          than an eighth, no melisma: its onset moves an eighth (6 ticks) later and it loses those 6 ticks. If the note before
+          ends where it starts, that note gains the 6 ticks; otherwise a short rest opens. Pitch unchanged.
+  PITCH  (F1's local-pitch cue; FIT_ACCENT): a stressed syllable that is a strict local peak in its line (higher than both
+          neighbours), not the line's first or last note, no melisma, and not the STRESS syllable: its pitch is set to the lower
+          of its two neighbours' pitches, so it is no longer a peak. Timing unchanged.
+A pair is one song, two lines a, b of one verse, neither the verse's last line, with equal note counts and tunes that return
+equally often, each able to take both faults on different syllables. The first such pair in song order is used.
+  TOGETHER: both faults on one line (a or b, by coin).   APART: STRESS on one line, PITCH on the other (by coin).
 Which version is A and which is B: a seeded coin (seed 1000 + song). The key goes to KEY_Z.json; the writer is not told.
 Songs: the ten usable records (50, 52, 54, 55, 58, 60, 61, 66, 68, 76); never 65, 67, 69 to 75, 77 to 79; hold-outs 49, 59 out."""
 import json, copy, random, statistics, collections, os, sys
@@ -32,24 +35,28 @@ def lines_of(r):
 def stress_site(r, ix):
     N = r["melody"]["notes"]; bar = r["bar"]; beats = set(r["beats"])
     for j in range(1, len(ix) - 2):
-        n, p = N[ix[j]], N[ix[j - 1]]
-        if n.get("stress") and (n["on"] % bar) in beats and n["dur"] > SH and p["on"] + p["dur"] == n["on"] and not n.get("melisma") and not p.get("melisma"):
+        n = N[ix[j]]
+        if n.get("stress") and (n["on"] % bar) in beats and n["dur"] > SH and not n.get("melisma"):
             return j
     return None
 
-def end_site(r, ix, nxt_on):
-    N = r["melody"]["notes"]; last, pen = N[ix[-1]], N[ix[-2]]
-    med = statistics.median(N[i]["dur"] for i in ix)
-    if last["dur"] >= 1.5 * med and last["on"] + last["dur"] == nxt_on and pen["on"] + pen["dur"] == last["on"] and med < last["dur"] and not last.get("melisma"):
-        return med
+def pitch_site(r, ix, avoid):
+    N = r["melody"]["notes"]
+    for j in range(1, len(ix) - 1):
+        if j == avoid: continue
+        n, p, q = N[ix[j]], N[ix[j - 1]], N[ix[j + 1]]
+        if n.get("stress") and not n.get("melisma") and n["midi"] > p["midi"] and n["midi"] > q["midi"]:
+            return j
     return None
 
-def plant(r, ix, which, med=None, j=None):
+def plant(r, ix, which, j):
     N = r["melody"]["notes"]
     if which == "STRESS":
-        n, p = N[ix[j]], N[ix[j - 1]]; n["on"] += SH; n["dur"] -= SH; p["dur"] += SH
+        n, p = N[ix[j]], N[ix[j - 1]]
+        if p["on"] + p["dur"] == n["on"]: p["dur"] += SH
+        n["on"] += SH; n["dur"] -= SH
     else:
-        last, pen = N[ix[-1]], N[ix[-2]]; cut = last["dur"] - med; last["on"] += cut; last["dur"] = med; pen["dur"] += cut
+        n = N[ix[j]]; n["midi"] = min(N[ix[j - 1]]["midi"], N[ix[j + 1]]["midi"])
 
 key = {}
 for s, f in SONGS.items():
@@ -67,18 +74,18 @@ for s, f in SONGS.items():
                 if b <= a: continue
                 A, B = L[(sec, a)], L[(sec, b)]
                 if len(A) != len(B) or count[tuple(N[i]["midi"] for i in A)] != count[tuple(N[i]["midi"] for i in B)]: continue
-                nA = min(o for o in starts if o > N[A[-1]]["on"]); nB = min(o for o in starts if o > N[B[-1]]["on"])
-                sa, sb = stress_site(r, A), stress_site(r, B); ea, eb = end_site(r, A, nA), end_site(r, B, nB)
-                if None in (sa, sb, ea, eb): continue
-                if sa >= len(A) - 2 or sb >= len(B) - 2: continue
-                ok.append((sec, a, b, sa, sb, ea, eb))
+                sa, sb = stress_site(r, A), stress_site(r, B)
+                if sa is None or sb is None: continue
+                pa, pb = pitch_site(r, A, sa), pitch_site(r, B, sb)
+                if pa is None or pb is None: continue
+                ok.append((sec, a, b, sa, sb, pa, pb))
     if not ok: key[s] = {"pair": None, "why": "no two lines of one verse take both faults"}; print(f"song {s}: none"); continue
-    rng = random.Random(1000 + s); sec, a, b, sa, sb, ea, eb = ok[0]
-    tog_line = rng.choice([a, b]); stress_apart = rng.choice([a, b]); end_apart = b if stress_apart == a else a
+    rng = random.Random(1000 + s); sec, a, b, sa, sb, pa, pb = ok[0]
+    tog_line = rng.choice([a, b]); stress_apart = rng.choice([a, b]); pitch_apart = b if stress_apart == a else a
     T = copy.deepcopy(r); P = copy.deepcopy(r); LT = lines_of(T); LP = lines_of(P)
-    st = {a: sa, b: sb}; en = {a: ea, b: eb}
-    plant(T, LT[(sec, tog_line)], "STRESS", j=st[tog_line]); plant(T, LT[(sec, tog_line)], "END", med=en[tog_line])
-    plant(P, LP[(sec, stress_apart)], "STRESS", j=st[stress_apart]); plant(P, LP[(sec, end_apart)], "END", med=en[end_apart])
+    st = {a: sa, b: sb}; pt = {a: pa, b: pb}
+    plant(T, LT[(sec, tog_line)], "PITCH", pt[tog_line]); plant(T, LT[(sec, tog_line)], "STRESS", st[tog_line])
+    plant(P, LP[(sec, pitch_apart)], "PITCH", pt[pitch_apart]); plant(P, LP[(sec, stress_apart)], "STRESS", st[stress_apart])
     togA = rng.random() < 0.5
     for rec, name in ((T, "together"), (P, "apart")):
         rec["planted"] = "judge test Z: two faults, " + name + " (see KEY_Z.json; not for any reading but the judge's)"
@@ -86,7 +93,7 @@ for s, f in SONGS.items():
     for rec, lab in ((A_, "A"), (B_, "B")):
         json.dump(rec, open(os.path.join(OUT, f"Z_song{s}_{lab}.song.json"), "w"))
     key[s] = {"A": "together" if togA else "apart", "B": "apart" if togA else "together", "section": sec,
-              "lines": [a + 1, b + 1], "together_on": tog_line + 1, "stress_apart_on": stress_apart + 1, "end_apart_on": end_apart + 1,
+              "lines": [a + 1, b + 1], "together_on": tog_line + 1, "stress_apart_on": stress_apart + 1, "pitch_apart_on": pitch_apart + 1,
               "prediction": "together is better (FRAMEWORK v10, sub-additivity)", "seed": 1000 + s, "pairs_available": len(ok)}
     print(f"song {s}: pair made ({len(ok)} line pairs took both faults)")
 json.dump(key, open(os.path.join(OUT, "KEY_Z.json"), "w"), indent=1)
