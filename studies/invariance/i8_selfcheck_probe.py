@@ -19,4 +19,4 @@ for form in ("ABAB", "AABB", "AAAA", "ABCD"):
     for scheme in ("ABAB", "AABB"):
         vals = [m.rhyme_fit(song(rng, form, scheme), reg)["RHYME_FIT"] for _ in range(300)]
         vals = [v for v in vals if v is not None]
-        print(f"melodic form {form}, rhyme scheme {scheme}: mean RHYME_FIT {sum(vals)/len(vals):+.3f} (n {len(vals)})")
+        print(f"melodic form {form}, rhyme scheme {scheme}: " + (f"mean RHYME_FIT {sum(vals)/len(vals):+.3f} (n {len(vals)})" if vals else "no reading (every rhyme pair holds a group close)"))

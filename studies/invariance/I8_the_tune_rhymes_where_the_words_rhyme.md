@@ -9,6 +9,14 @@
 - **D and E, stated:** the law reads exact cadence repetition (the same last degree by the same last interval) and exact rhyme by CMUdict. A slant rhyme reads as no rhyme, and a pair whose rhyme is slant on either side is reported apart at P1.
 - Selftest 7 of 7. The self-check probe, rerun: matched form and scheme +0.145, crossed −0.03 to −0.07, near 0 otherwise.
 
+## Mended 15 Dec, before any reading, after judging research's second check (`math_checks/I568_SECOND_CHECK.md`, 10:27)
+The period fault survived in sections longer than a quatrain: an eight-line section of two periods (XAXA XBXB) read −0.35 with both periods coming home, and +0.60 never home.
+- **Mended: the closing line of every rhyme group is left out,** not only the section's. A group closes at the line where every rhyme opened in it has been answered (XAXA at line 4; ABAB at line 4; AABB at lines 2 and 4). A line with no rhyme partner in the section opens nothing.
+- The eight-line case now gives no reading either way (selftest 8). So the period no longer loses.
+- **Stated: AABB couplets give no reading.** Every rhyme pair there holds a group close. I8 reads only rhyme schemes whose rhymes are answered before a group closes (ABAB's first pair, ABCB's none, AABA's first pair).
+- The self-check probe, rerun: ABAB schemes on matched forms +0.145, crossed −0.03, other forms near 0; AABB schemes give no reading.
+- Falsifying pair I8-b's "does not" side now gives no reading, and judges nothing.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's tune rhymes where its words rhyme.** Lines whose last words rhyme end on the same cadence (the same last note in the key, reached by the same interval), and lines that do not rhyme end differently. The two channels pair the same lines.
 

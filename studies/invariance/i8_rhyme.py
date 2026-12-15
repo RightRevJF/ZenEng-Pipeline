@@ -58,6 +58,28 @@ def cadences(notes, regions):
     return out
 
 
+def _group_closers(lines, cad):
+    """the closing line of each rhyme group: scanning in order, a group closes at the line where every rhyme
+    class opened in it has been answered (a line with no rhyme partner in the section opens nothing)"""
+    cls = {}
+    for i, a in enumerate(lines):
+        for b in lines[:i]:
+            if rhymes(cad[a]["word"], cad[b]["word"]):
+                cls[a] = cls.get(b, b)
+                break
+        else:
+            if any(rhymes(cad[a]["word"], cad[c]["word"]) for c in lines if c != a):
+                cls[a] = a
+    closers, count = set(), {}
+    for li in lines:
+        if li not in cls:
+            continue
+        c = cls[li]; count[c] = count.get(c, 0) + 1
+        if count and all(v >= 2 for v in count.values()):
+            closers.add(li); count = {}
+    return closers
+
+
 def rhyme_fit(notes, regions):
     cad = cadences(notes, regions)
     R = [0, 0]
@@ -66,7 +88,9 @@ def rhyme_fit(notes, regions):
     for li, c in cad.items():
         by_sec.setdefault(c["section"], []).append(li)
     for lines in by_sec.values():
-        inner = sorted(lines)[:-1]          # mended 15 Dec (I8_CHECK A): a section's closing line is left out
+        inner = [li for li in sorted(lines)[:-1] if li not in _group_closers(sorted(lines), cad)]
+        # mended 15 Dec (I8_CHECK A): a section's closing line is left out; and (10:27 second check) the
+        # closing line of every rhyme group too
         r_sec, n_sec = [0, 0], [0, 0]
         for a, b in itertools.combinations(inner, 2):
             r = rhymes(cad[a]["word"], cad[b]["word"])
@@ -122,7 +146,16 @@ def selftest():
     ch = [dict(n, line=n["line"] + 5, section=1) for n in
           _song([(a_end, "day"), (b_end, "away"), ([62, 64, 67, 65], "stay"), ([65, 64, 62, 59], "play"), CL])]
     assert rhyme_fit(v + ch, reg)["RHYME_FIT"] == 1.0
-    print("selftest: 7 of 7 passed (made-up lines only)")
+    # 8. judging research's eight-line section (10:27): two periods, XAXA XBXB, lines 4 and 8 home or never home.
+    #    Each rhyme group's closing line is left out, so neither reading stands against the period: no reading.
+    H, O = [64, 62, 60], [64, 62, 62]
+    xs = ["day", "night", "rain", "light", "road", "door", "sea", "more"]
+    def eight(home):
+        e = H if home else O
+        return _song([(a_end, xs[0]), (b_end, xs[1]), (a_end, xs[2]), (e, xs[3]),
+                      (a_end, xs[4]), (b_end, xs[5]), (a_end, xs[6]), (e, xs[7])])
+    assert rhyme_fit(eight(True), reg)["RHYME_FIT"] is None and rhyme_fit(eight(False), reg)["RHYME_FIT"] is None
+    print("selftest: 8 of 8 passed (made-up lines only)")
 
 
 if __name__ == "__main__":
