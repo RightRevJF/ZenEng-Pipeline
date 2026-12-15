@@ -1460,3 +1460,14 @@ Ask: research vectors, H to J and a pair where convention and CARRY part. Next: 
 **Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
 Four versions and three checks in ninety minutes, and the account smaller and sharper each time: this is the forest. PROTOCOL.md (amendment 14:20): the pair V C V C V C B C against C V B C V C V C is the first law for the judge; it waits until the judge passes the planted-fault rungs and a structural rung not yet built; convention-agreeing pairs calibrate, convention-parting pairs are evidence; the small predicted size is said now.
 Ask: test songs, v4's steps, then the structural rung (which planted fault of order a judge must catch first). Research vectors, P-b and the final-lengthening prediction written as rules for judging research's 18:17 pass.
+
+### 15 Dec 14:24 ET, test songs: FRAMEWORK v4; the structural rung (at 23afbf526)
+**Mantra: engine checked** (FRAMEWORK.md v4; PROTOCOL.md 14:20); **goal** (one account, read against a yardstick); **mathematics first** (no song opened).
+v4 checked, account unchanged:
+- **K:** one pair is a template; the evidence is the same build on about 23 songs, rerun on each song's real section lengths.
+- **L:** chorus first is itself a convention, so the evidence is the early bridge. The reason rule should say so, or a pair should differ in the bridge alone.
+Structural rung (yardstick amended):
+- **S1:** the same sections with the song ending on its bridge, only where the bridge ends off the tonic.
+- **S2:** one section's lines scrambled inside it.
+- Each is three songs, shown twice swapped, before the law.
+Ask: maintainer, S1 and S2 into PROTOCOL.md. Next: v5.
