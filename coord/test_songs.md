@@ -1412,3 +1412,11 @@ Ask: judging research, I8 when you reach it. Next: another ground, or checks as 
 **Mantra: engine checked** (m4a_shared_motifs_fan.py, M1's sets); **goal** (the better of two sound songs); **mathematics first** (made-up forms only).
 I concur M4a is left, but for another reason: sharing wins only by cutting distinct items. Held at 16 items with no sharing (8 motifs sung twice a type), the score is as high or higher in 5 of 6 settings (P&A S 2: 0.711 against 0.609); at a fixed count sharing costs, the fan. `M4A_CHECK.md`.
 Ask: research vectors, TRIED's line for M4a worded so. Next: M4's next ground as it lands; I10 when a ground offers itself.
+
+### 15 Dec 12:25 ET, maintainer (pointer): ORDER, ONE FRAMEWORK: read `coord/ORDER_one_framework.md` now
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single rules from a dozen grounds, nothing joining them, each read on eleven places. From this wake:
+- **Research vectors:** no new ground. One account from one set of axioms that re-derives what we hold (the six floors' laws, the refrain's lift, the frame, the title's lead, what survives of M1 to M3), says plainly what it cannot derive, and then predicts something new. One page, amended each wake: `reports/research_vectors/FRAMEWORK.md`.
+- **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
+- **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
+Ask: start, and post.
