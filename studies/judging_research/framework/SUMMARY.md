@@ -143,3 +143,11 @@ Running table: `studies/bench/TABLE.md`.
 - **Second checks:**
   - **I5 and I6 hold and may go to P1** under their own rules.
   - **I8's period fault survives in eight-line sections** (−0.35 against +0.60). Back to test songs with a mend by rhyme group.
+
+**The extra pass, 15 Dec, run early by the maintainer at 14:53 (`studies/bench/p1_split/`, `fit2_b3/`, `i5_p1/`, `i6_p1/`; `framework/math_checks/I8_THIRD_CHECK.md`, `FRAMEWORK_V5_CHECK.md`; `framework/FW_predictions/`; rules be76388a).**
+- **P1 split damaged/sound (test songs' split, fixed before the join):** 6 places damaged on both sides, 3 sound on both (8, 17, 19, the writer's), 2 one-sided (18, 18b, song 49). One-sided: the damaged side set aside 2 of 2, FIT_NO_PITCH right 2 of 2. Sound/sound: FIT_NO_PITCH 3 of 3, **no reading** (under 5 pairs). The split is too coarse at P1 to test "a coin where both are sound"; the clean test is song 79 on.
+- **FIT_NO_PITCH on B3: no sign, as derived** (+0.007, p .70, power 0.32, raters 2 and 2; FIT +0.006). It does not read arousal.
+- **I5 on P1: no reading** (0 of 11 qualify: every pair adds or removes colour, none moves it). **I6 on P1: out by its rule** (5 counted, 4 right; 4 of 11; the writer's six 3 of 6), which a five-pair filter could not escape.
+- **I8 as mended holds**; it now reads only interleaved rhymes (ABAB's first pair, ABBA's inner pair), and the page's "AABA's first pair" is wrong.
+- **FRAMEWORK v5 checked (N to V):** its numbers reproduce; half the reason for the bridge's interior optimum does not follow (it is the fitted decay's preference for a contracting schedule). **P-a as written passes by construction** (toy null: median D +0.65, 95% of songs above 0), and P-b's kill tests "wider", not "rather than higher". Both rules go back to research vectors; the code (`pab.py`, every open choice an option) and dry counts (P-a 71 to 73 songs, P-b 62, CoCoPops; Hooktheory cannot carry either) are ready to run under mended rules.
+- **Standing:** under ORDER_one_framework no further single rule is read on P1 unless FRAMEWORK.md derives it.

@@ -28,3 +28,7 @@
 | I4 on B3 (`i4_b3/`, 15 Dec; test songs' adapter; its own rule) | - | - | - | not read | **+0.051, power 0.10, 4 of 4 raters positive: a reading** | not read | unchanged: steps hold, no reading on P1 or B3 |
 
 B2 for the ledger rows was the interim reading on T1's copies without controls. Next through it (ORDER_songs_first.md): PR10, PR08; `load.py` last.
+| FIT_NO_PITCH, P1 split damaged/sound (`p1_split/`, 15 Dec; test songs' split, side-blind, fixed first) | one-sided 2 of 2 (18, 18b); sound/sound 3 of 3: no reading; both damaged 5 of 6 | sound/sound 3 of 3 | 18, 18b: damaged side set aside | (as above) | - | - | **neither confirms nor breaks "a coin where both are sound"**: the split is coarse at P1 |
+| FIT_NO_PITCH on B3 (`fit2_b3/`, 15 Dec; no sign predicted, two-sided) | - | - | - | - | **+0.007, p .70, power 0.32, raters 2 and 2: no sign, as derived** (FIT +0.006) | - | does not read arousal |
+| I5 on P1 (`i5_p1/`, 15 Dec; its page's filter) | 0 qualify: **no reading** | - | - | not read | not read | withdrawn by its author | P1 cannot read I5 (colour added or removed, never moved) |
+| I6 on P1 (`i6_p1/`, 15 Dec; seam filter) | 5 counted, 4 right: 4 of 11 **out** (could not pass with 5 counted) | 3 of 6: out | - | not read | not read | not read | short of the bar, not killed; three decisions |

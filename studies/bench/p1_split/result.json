@@ -1,0 +1,87 @@
+{
+ "classes": {
+  "damaged/sound": {
+   "FIT2": {
+    "pairs": [
+     "18",
+     "18b"
+    ],
+    "right": 2,
+    "n": 2,
+    "writer6": "0 of 0",
+    "p_coin_one_sided": 0.25
+   },
+   "FIT3": {
+    "pairs": [
+     "18",
+     "18b"
+    ],
+    "right": 2,
+    "n": 2,
+    "writer6": "0 of 0",
+    "p_coin_one_sided": 0.25
+   }
+  },
+  "sound/sound": {
+   "FIT2": {
+    "pairs": [
+     "8",
+     "17",
+     "19"
+    ],
+    "right": 3,
+    "n": 3,
+    "writer6": "3 of 3",
+    "p_coin_one_sided": 0.125
+   },
+   "FIT3": {
+    "pairs": [
+     "8",
+     "17",
+     "19"
+    ],
+    "right": 2,
+    "n": 3,
+    "writer6": "2 of 3",
+    "p_coin_one_sided": 0.5
+   }
+  },
+  "damaged/damaged": {
+   "FIT2": {
+    "pairs": [
+     "1",
+     "2",
+     "3",
+     "16",
+     "20",
+     "21"
+    ],
+    "right": 5,
+    "n": 6,
+    "writer6": "3 of 3",
+    "p_coin_one_sided": 0.109375
+   },
+   "FIT3": {
+    "pairs": [
+     "1",
+     "2",
+     "3",
+     "16",
+     "20",
+     "21"
+    ],
+    "right": 3,
+    "n": 6,
+    "writer6": "1 of 3",
+    "p_coin_one_sided": 0.65625
+   }
+  }
+ },
+ "damaged_side": {
+  "18": "set aside (the writer kept the sound side)",
+  "18b": "set aside (the writer kept the sound side)"
+ },
+ "verdicts": {
+  "sound/sound, FIT2": "no reading (fewer than 5 pairs: no count can differ from a coin at .05)"
+ }
+}

@@ -1,0 +1,14 @@
+pair   1: counted (seam pair: at the place, a line's first or last note changed (and notes inside); outside the place: a line's first or last note changed (and notes inside)); ALIGN set aside 0.5561 | kept 0.5895; right
+pair   2: counted (seam pair: at the place, a line's first or last note changed (and notes inside); outside the place: a line's first or last note changed (and notes inside)); ALIGN set aside 0.5502 | kept 0.5895; right
+pair   3: counted (seam pair: at the place, a line's first or last note changed (and notes inside); outside the place: a line's first or last note changed (and notes inside)); ALIGN set aside 0.4279 | kept 0.4588; right
+pair   8: counted (seam pair: at the place, a line's first or last note changed (and notes inside); outside the place: same pitches); ALIGN set aside 0.5895 | kept 0.5742; wrong
+pair  16: apart (at the place: note count differs on a line, syllables the same (a melisma note added or removed); outside the place: note count differs on a line, syllables the same (a melisma note added or removed)); ALIGN set aside 0.7101 | kept 0.6140; wrong, printed, not counted
+pair  17: apart (seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide); outside the place: syllable count differs on a line (the page's C)); ALIGN set aside 0.6250 | kept 0.6523; right, printed, not counted
+pair  18: apart (at the place: syllable count differs on a line (the page's C); outside the place: syllable count differs on a line (the page's C)); ALIGN set aside 0.5637 | kept 0.6146; right, printed, not counted
+pair 18b: apart (at the place: syllable count differs on a line (the page's C); outside the place: syllable count differs on a line (the page's C)); ALIGN set aside 0.5575 | kept 0.6146; right, printed, not counted
+pair  19: counted (seam pair: at the place, a line's first or last note changed (and notes inside); outside the place: same pitches); ALIGN set aside 0.7678 | kept 0.7861; right
+pair  20: apart (seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide); outside the place: syllable count differs on a line (the page's C)); ALIGN set aside 0.7041 | kept 0.6508; wrong, printed, not counted
+pair  21: apart (seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide); outside the place: syllable count differs on a line (the page's C)); ALIGN set aside 0.4439 | kept 0.6508; right, printed, not counted
+
+counted pairs (seam, ALIGN differs by 0.005 or more): 5
+VERDICT (B1, a pair not counted is not right): all 11 4 right -> out; writer's six 3 of 6 -> out

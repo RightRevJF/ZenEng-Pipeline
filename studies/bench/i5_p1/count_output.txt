@@ -1,0 +1,25 @@
+pair   1: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 25.606299212598422 | 26.48346456692913  CO_MIN 17.214173228346453 | 17.059842519685034  E 28.51091488563929 | 28.100809898762652  CO_SQ 8.533578027156052 | 9.162152644305285  NEG_AVOID -0.10187732258651228 | -0.05755511452019532
+pair   2: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 31.737007874015745 | 26.48346456692913  CO_MIN 21.080314960629916 | 17.059842519685034  E 32.01627671541057 | 28.100809898762652  CO_SQ 12.629333498666997 | 9.162152644305285  NEG_AVOID -0.0087227145079116 | -0.05755511452019532
+pair   3: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 14.90566854498638 | 12.674717319102886  CO_MIN 8.630331753554504 | 7.85308056872038  E 14.339474893837323 | 13.390225288782032  CO_SQ 5.27472396741309 | 4.2859124090244425  NEG_AVOID 0.03948496408277751 | -0.053435095694661656
+pair   8: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 3.828346456692913 | 4.543307086614172  CO_MIN 2.866141732283464 | 4.146456692913386  E 3.8748593925759276 | 4.493194600674916  CO_SQ 1.3264430528861055 | 1.6336809473618945  NEG_AVOID -0.012003773858770569 | 0.011152974752468767
+pair  16: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 98.11811023622046 | 104.29763779527558  CO_MIN 43.39055118110235 | 61.22677165354329  E 92.42721137130584 | 108.7402882594221  CO_SQ 31.74438340876681 | 37.827518135036264  NEG_AVOID 0.06157168198067439 | -0.040855606834034476
+pair  17: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 7.609448818897637 | 7.225196850393701  CO_MIN 0.0 | 2.4818897637795274  E 3.423172103487064 | 8.274285714285714  CO_SQ 3.6457660115320225 | 2.6898828197656393  NEG_AVOID 1.2229232386961093 | -0.12678905468308171
+pair  18: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 32.41259842519685 | 31.329133858267713  CO_MIN 14.770078740157478 | 16.650393700787397  E 30.46577427821522 | 29.562559055118108  CO_SQ 13.117867195734389 | 10.981318122636242  NEG_AVOID 0.06390200784667788 | 0.05975716783705713
+pair 18b: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 24.15275590551181 | 32.08346456692913  CO_MIN 10.629921259842517 | 16.327559055118105  E 33.83151856017997 | 35.683262092238465  CO_SQ 8.080880401760801 | 10.654867629735257  NEG_AVOID -0.28608714791951906 | -0.10088196297760381
+pair  19: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 2.1181102362204722 | 0.42362204724409447  CO_MIN 0.8472440944881889 | 0.0  E 2.437220347456568 | 1.778577677790276  CO_SQ 0.897278194556389 | 0.1794556389112778  NEG_AVOID -0.13093199044112375 | -0.7618197661344726
+pair  20: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 19.64454976303318 | 26.98104265402844  CO_MIN 12.304897314375992 | 20.044233807266984  E 17.082148499210117 | 24.83886255924171  CO_SQ 6.112134348584566 | 10.063558021308298  NEG_AVOID 0.1500046240636269 | 0.08624308338103405
+pair  21: apart (tonal total differs (colour added or removed: the main effect)); line breaks equal; not counted
+      set aside | kept: CO 22.71563981042654 | 26.98104265402844  CO_MIN 9.361769352290683 | 20.044233807266984  E 21.74773565034229 | 24.83886255924171  CO_SQ 8.914676968921034 | 10.063558021308298  NEG_AVOID 0.04450597412282867 | 0.08624308338103405
+
+counted pairs (right or wrong): 0
+VERDICT: none qualify. P1 cannot read I5, and that is no pass.

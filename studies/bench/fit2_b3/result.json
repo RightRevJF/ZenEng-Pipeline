@@ -1,0 +1,52 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 1,
+ "alpha": 0.05,
+ "pr03_blob": "2ed263c9494abaa308b75821b8fb2a905de6b306",
+ "FIT2": {
+  "mean": {
+   "beta": 0.007357673893460091,
+   "se": 0.019129052633789813,
+   "t": 0.3846334700581773,
+   "df": 95,
+   "G": 96,
+   "n": 2653,
+   "rows": 2653,
+   "songs": 96,
+   "power": 0.318,
+   "p_two_sided": 0.7013686928983393
+  },
+  "raters": [
+   0.0105,
+   -0.0083,
+   0.0158,
+   -0.0063
+  ],
+  "raters_same_sign_as_mean": 2,
+  "verdict": "no sign, as derived"
+ },
+ "FIT_reported": {
+  "mean": {
+   "beta": 0.005851500257268499,
+   "se": 0.019778464046708414,
+   "t": 0.29585210678896584,
+   "df": 95,
+   "G": 96,
+   "n": 2663,
+   "rows": 2663,
+   "songs": 96,
+   "power": 0.319,
+   "p_two_sided": 0.767988751310642
+  },
+  "raters": [
+   0.0068,
+   -0.007,
+   -0.0008,
+   0.0077
+  ],
+  "raters_same_sign_as_mean": 2,
+  "verdict": "no sign, as derived"
+ },
+ "songs_read": 100
+}
