@@ -46,7 +46,7 @@
 | **M1** | F3 | **Derived** | M1's steps are F3's. |
 | **M2, M3** | F3, F5 | **Derived** | HELD with P(decoded) = 1. |
 
-**Contradicted:** PROSODY_FIT's first form. **Withdrawn here:** v1's SUPPORT derivation and its prediction; v2's all-or-none RETURN_KEPT.
+**Contradicted:** PROSODY_FIT's first form. **In conflict with FORMULAS L7:** L7 counts hearings as independent (n = ln δ / ln(1 − r)); F3 makes each hearing's gain depend on its spacing, and gives n* set by time. Both cannot stand; F3 has the measured constants (FORMULAS_CHECK §5). **Withdrawn here:** v1's SUPPORT derivation and its prediction; v2's all-or-none RETURN_KEPT.
 
 **Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above"; which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
 
@@ -103,3 +103,4 @@
   - the pair is a template, read on about 23 songs at their own section lengths (K);
   - the bridge-only pair (L): the bridge is best right after the first chorus at all four settings, an interior optimum; the pair is V C V C V C B C against V C B V C V C C;
   - P-a and P-b written as rule files for judging research (`rules/Pa_RULE.md`, `rules/Pb_RULE.md`).
+- 15 Dec, version 6: the conflict with FORMULAS L7 on what a hearing buys is stated; P-a's rule file prints L5's slope beside its sign test.

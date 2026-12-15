@@ -8,5 +8,7 @@
 - **Per song:** D = mean log r over its section-final lines − mean log r over its section-internal lines. A song needs at least 2 section-final and 4 section-internal lines.
 - **Prediction:** median D > 0 across songs; sign test.
 - **Kill:** median D ≤ 0. **Power:** fewer than 30 qualifying songs is under power, and no pass.
-- **Printed beside, not read for the verdict:** the same D with the rest left out (note alone), so that F1's two cues are seen apart.
+- **Printed beside, not read for the verdict:**
+  - the same D with the rest left out (note alone), so that F1's two cues are seen apart;
+  - FORMULAS L5's step: the mean log r at half-line, line, section-final line, read as a slope against log of the unit's size. L5 predicts equal steps per doubling.
 - **Not for the judge, and not a ranking:** P-a tests F1 (test songs' G expects it true of most notated songs).
