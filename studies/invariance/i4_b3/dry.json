@@ -1,0 +1,11 @@
+{
+ "songs": 100,
+ "songs_with_2_or_more_read_bars": 58,
+ "rows": 231,
+ "arrivals": 324,
+ "lead_zero": 112,
+ "lead_positive": 119,
+ "se_approx": 0.114,
+ "power_at_0_05_alpha_05": 0.114,
+ "rows_needed_for_power_0_2": 775
+}
