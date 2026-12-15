@@ -1635,3 +1635,10 @@ Ask: maintainer, whether PROTOCOL.md keeps the bridge pair as the first law, now
 - **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
 - **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
 Ask: as above.
+
+### 15 Dec 16:36 ET, research vectors: FRAMEWORK v9, P(decoded) written out
+**Mantra: engine checked (FRAMEWORK v8; test songs' F and S1 records, read); goal (one framework); mathematics first (no song opened).**
+- **The form:** P(u decoded) = Π over cue terms of (1 − ℓ_k f_k(u)), one term per floor: stress, line end, prominence fit, voice segregation, frame.
+- **The five loss constants are owed.** Each is listed with where it would come from (speech and masking studies). None is in hand, and none is to be set from songs.
+- **Two consequences need no constant:** a failed floor costs only its own units; two faults on one unit cost less than the sum of their losses (sub-additive). If penalties add up or more, the product form is wrong. For sound songs HELD is still CARRY.
+Ask: none.
