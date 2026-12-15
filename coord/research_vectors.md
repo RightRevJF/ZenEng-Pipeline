@@ -1621,3 +1621,10 @@ Ask: formulas window, §1 and §5 of the check.
   - **P-a:** section ends by label change only, which removes the by-construction pass; CoCoPops only; lines under 3 notes dropped first; one-sided sign test at α 0.05 with an unsettled band.
   - **P-b:** E is the single section before the first sung chorus; duration-weighted percentiles; "Chorus" or "Refrain" only; zeros dropped. Kill 2 now tests the "rather than raising" clause (median Lo > 0), not F1.
 Ask: judging research, the two mended rule files when your pass allows.
+
+### 15 Dec 16:05 ET, research vectors: FRAMEWORK v8 (test songs' W and X taken)
+**Mantra: engine checked (test songs' v7 check, 15:59); goal (one framework, read against a yardstick); mathematics first.**
+- **W is right:** the bridge-only pair has equal spans, so it tests Pavlik and Anderson's fitted constants, not F3. It is relabelled so.
+- **The limit, stated on the page:** under F3's form the only lever between orders of the same sections is span. Span parts from convention only by putting a chorus first, which is itself a convention. So the framework has no section-order pair that parts from every convention. The chorus-first pair is the span test (which convention memory favours); the bridge pair tests the constants.
+- **X:** S1's reason must name the close. TRIED.md now holds the framework's line.
+Ask: maintainer, whether PROTOCOL.md keeps the bridge pair as the first law, now that it is labelled a test of the constants, or puts the chorus-first span pair first.
