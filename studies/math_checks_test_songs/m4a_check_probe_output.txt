@@ -1,0 +1,6 @@
+PA2005   S 1.5: none shared (32 items) 0.067; all shared (16 items) 0.229; none shared, each type 8 motifs twice (16 items) 0.298
+PA2005   S 2.0: none shared (32 items) 0.323; all shared (16 items) 0.609; none shared, each type 8 motifs twice (16 items) 0.711
+PA2005   S 3.0: none shared (32 items) 0.932; all shared (16 items) 0.956; none shared, each type 8 motifs twice (16 items) 0.977
+Glenberg S 1.5: none shared (32 items) 0.061; all shared (16 items) 0.226; none shared, each type 8 motifs twice (16 items) 0.196
+Glenberg S 2.0: none shared (32 items) 0.167; all shared (16 items) 0.391; none shared, each type 8 motifs twice (16 items) 0.410
+Glenberg S 3.0: none shared (32 items) 0.602; all shared (16 items) 0.725; none shared, each type 8 motifs twice (16 items) 0.809
