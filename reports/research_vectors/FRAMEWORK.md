@@ -27,6 +27,28 @@
 - **CARRY (M2) and CARRY_SCALES (M3) are HELD with P(decoded) = 1,** the case of a sound song that passes every floor. So for two sound songs, HELD's ranking is CARRY's.
 - **I4's share is the second term of F5** (arrivals known ahead), not yet joined to HELD. It is written beside HELD, not added to it, until a common unit is derived.
 
+## P(u decoded), written out (v9): the floors' constants as losses, and what is owed
+The page owes the floors' constants as sizes of loss. **What can be written now is the form. The constants are not in hand, and none is set here from songs.**
+- **Form.** P(u decoded) = Π over the cues k that bear on u of (1 − ℓ_k · f_k(u)).
+  - f_k(u) in [0, 1] is how far u misses cue k (0 = met);
+  - ℓ_k is the loss when the cue is missed outright.
+  - **The product assumes the cues fail independently,** a stated choice: the simplest form that keeps P in [0, 1] and lets one cue's failure cost a unit without zeroing the song (test songs' F).
+- **The terms, by floor:**
+
+| cue | f_k(u) at a unit | ℓ_k would come from | in hand? |
+|---|---|---|---|
+| stress on a strong position (STRESS_BEAT; F1) | share of u's stressed syllables off the beat | missegmentation rates when a stressed syllable sits weak (word-spotting, juncture misperception: Cutler and Norris 1988; Cutler and Butterfield 1992) | **no:** those studies give times and error patterns, not a loss per syllable in song |
+| a line's end marked (LINE_END_HOLD; F1) | 1 if neither lengthening nor pause marks the end, else 0 | boundary detection against lengthening and pause in speech (Wightman et al. 1992 give the cue, not the detection rate) | **no** |
+| prominence fit (FIT_ACCENT; F1) | 1 − the line's fit, rescaled | intelligibility of sung words against prosodic mismatch | **no** |
+| the voice segregated (F2) | masking of the voice by parts in its band | masking slopes are in CONSTANTS.md (27 dB a band below); the loss of a word at a given signal-to-masker ratio is standard (articulation index) | **partly:** the physics is in hand; the song's levels are not in the notes |
+| the frame set (F4) | notes heard before the key is inferred | key-finding needs about a phrase (I1's constants) | **partly** |
+
+- **What follows without the constants:**
+  - **(a) A failed floor costs only its own units,** in proportion to its share of the song. So a fault in one line of a sound song costs that line's share, not the song (test songs' F, now written).
+  - **(b) Two cues missed on one unit cost less than the sum of their losses** (1 − (1 − ℓ₁)(1 − ℓ₂) < ℓ₁ + ℓ₂). That is sub-additive, a consequence of the product form. If a judge's or listeners' penalties for two faults on one line add up or more, the product form is wrong.
+  - **(c) For two sound songs, P = 1 at every unit and HELD is CARRY,** as before. So nothing here changes the judge's first law.
+- **Owed, and said:** five loss constants. Each must come from listener data on speech or song, not from our songs. Until then the floors stay floors and HELD ranks only sound songs.
+
 ## What follows, item by item (v3 grades)
 
 | What we hold | From | Status | The derivation, in one line |
@@ -133,3 +155,4 @@
   - the hold-back margin updated;
   - P-a and P-b rule files mended: label-only section ends, CoCoPops only, α and unsettled bands, E a single section, duration-weighted percentiles, kill 2 tests the "rather than" clause.
 - 15 Dec, version 8, after test songs' W and X: the bridge-only pair relabelled a test of the fitted constants (equal spans); under F3's form the only lever is span, which parts from convention only by chorus first, itself a convention; that limit is stated; S1's reason must name the close.
+- 15 Dec, version 9: P(u decoded) written out as a product over cue terms; the floors' loss constants listed with where each would come from, none in hand; two consequences that need no constant (a failed floor costs its own units; two faults on one unit are sub-additive).
