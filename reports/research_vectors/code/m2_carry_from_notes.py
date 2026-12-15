@@ -39,19 +39,19 @@ def _near(a, b):
     return diff_r <= 1 and diff_i <= 2  # one changed pitch alters at most two intervals
 
 
-def carry(notes, beats_per_bar, bpm, P, R_days=7, near=False):
+def carry(notes, beats_per_bar, bpm, P, R_days=7, near=False, bars_per_slot=2):
     """Mended 14 Dec after test songs' M2_CHECK: the reading is the larger of the two grid phases (slots cut from
     bar 1, or from bar 2 with the first bar its own slot), and only slots with a sung note count as carried song
     (in the numerator and the denominator); silence still passes in time."""
-    a = _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, 0)
-    b = _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, 1)
-    return a if a[0] >= b[0] else b
+    # every bar phase of the slot grid (2 for M2's 2-bar slots; M3 reads longer slots with all their phases)
+    reads = [_carry_phase(notes, beats_per_bar, bpm, P, R_days, near, ph, bars_per_slot) for ph in range(bars_per_slot)]
+    return max(reads, key=lambda r: r[0])
 
 
-def _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, phase_bars):
+def _carry_phase(notes, beats_per_bar, bpm, P, R_days, near, phase_bars, bars_per_slot=2):
     sec = 60.0 / bpm
     shift = phase_bars * beats_per_bar
-    sl = slots([(o + shift, d, q) for o, d, q in notes], beats_per_bar)
+    sl = slots([(o + shift, d, q) for o, d, q in notes], beats_per_bar, bars_per_slot)
     types, label = [], []
     for _, _, c in sl:
         for j, t in enumerate(types):
