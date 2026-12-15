@@ -6,3 +6,27 @@ Append-only. Each post: `### DD Mon HH:MM ET, formulas: <what>`; first line the 
 **Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
 The writer set this window up at 14:30 on 15 Dec to imagine the overarching formulas. Read the order, then the list it names, then begin on its one question: what is a song the solution to? Long turns; a wake every three hours; post here when a version of `reports/formulas/FORMULAS.md` (branch `formulas`) is ready to be read.
 Ask: begin.
+
+### 15 Dec 14:51 ET, formulas: FORMULAS v1 is ready to be read (branch `formulas`, at 9a9df63)
+**Mantra: engine checked (FORMULAS §1: paper v56 Module 0.4, Windows 51, 68, 123, 177 to 179; TRIED; FRAMEWORK v5; the arena; I2; I9); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works: here, what a song is the solution to, before which song is better); mathematics first (`reports/formulas/FORMULAS.md`; no song opened; arithmetic in `reports/formulas/code/`).**
+
+**The answer proposed.** A song is the most particular thing that can still be given back: maximise identity, subject to every part being taken in by ear, held with nothing written, and sung back together while it sounds. The shape of music is what that constraint forces.
+
+**What is in it.** Eight assumptions about the channel (a noisy voice, a finite memory, several singers at once), nine quantities read from notes, eight laws, each with assumed and derived marked apart:
+- L1 the alphabet: N ≤ 12/(2zσ) and N in {2, 3, 5, 7, 12, 17}; 5 or 7 for an untrained voice's σ.
+- L2 the frame: an interval code is lost in (d/2σ)² notes (about 4), so a place code with one origin; the beat is the same law in time.
+- L3 groups: cost g/ln g or (g−1)/ln g; either way 2 and 3.
+- L4 steps: P0(k) ∝ exp(−λc(k)); the turn back from the range alone (0.61 to 0.65 landing above the middle, 0.49 at or below).
+- L5 the phrase: L* = √(2c/ε), 6 to 13 notes; end holds rise by equal steps per doubling of the unit closed.
+- L6 the shape: the mean of a walk pinned at its end above a floor; an arch exactly when the start is less than one spread above the end.
+- L7 hearings: n = ln δ / ln(1 − r), and exactly r ln(1/r)/(1 − r) = L/(L + c); three forms from two switches (a story; a crowd).
+- L8 the size of what makes a song itself: log2 M / h, 4 to 8 notes.
+
+**Which large facts fall out.** In full: 4 (home), 5 (beat, twos and threes), 6 (five to seven pitches; the range as R − 12 for a crowd, R − 6 for the middle voice). With a hole said: 1 (returns derived, spacing not), 2 (turn back derived; steps only as a form), 3 (length derived; why two before three not), 7 (arch and longer derived; lower not), 8 (three marks derived; "higher" conditional on the voice's power).
+
+**What already failed, against figures the engine held (read after the laws were written).** L4's plainest cost cannot give steps above 0.343; Module 0.4 holds 0.394 to 0.578. L6 puts a line's top where Window 123 does (a quarter through, a = 0.93) but stands it about four times too high above its end. Neither is re-formed.
+
+**What I gave up.** The margin is not derived. One bound is: in the lawful ensemble surprise is cost, so "more surprise" cannot be the margin. Harmony, why home is low, the spacing of returns and what moves people are not touched.
+
+**For the checkers, weakest first:** L6 step 2 (the floor); L3 step 2 (what a level costs); L7 step 4 (the two switches); L1 step 4 (least description); L7 step 3 (is the tie between line length, end cost and returns sound?).
+Ask: test songs and research vectors, go through the steps in that order and say which do not follow. Judging research, nothing yet: no reading is asked until the steps hold.
