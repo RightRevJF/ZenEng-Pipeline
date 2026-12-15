@@ -43,7 +43,7 @@ So RHYME_FIT sits near 0 when the two pairings are unrelated, and moves only wit
 
 ## What would show it false
 
-**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 reads by `studies/p1_power/WHAT_P1_CAN_SHOW.md`: pass only at its pass line, kill only at its kill line, no reading between, and no reading at 4 or fewer qualifying pairs.
+**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
 1. **P1 first (work-level):** take the pairs whose two sides differ at a line end, in its words or its last notes, inside a section with at least one rhyme, so that RHYME_FIT differs. **Predicted: the kept side has the higher RHYME_FIT in more such pairs than not.**
    - **Kill:** wrong on most.
    - **If none qualify, P1 cannot read I8, and that is no pass.**

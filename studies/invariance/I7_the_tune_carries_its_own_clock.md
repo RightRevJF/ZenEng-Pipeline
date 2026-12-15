@@ -41,7 +41,7 @@ On a made-up probe, a line of plain half notes in 4/4 read CE 0.567 at the quart
 
 ## What would show it false
 
-**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 reads by `studies/p1_power/WHAT_P1_CAN_SHOW.md`: pass only at its pass line, kill only at its kill line, no reading between, and no reading at 4 or fewer qualifying pairs.
+**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
 1. **P1 first (work-level):** take the pairs whose two sides differ in the rhythm of the named place's lines, so that their CE differs by more than 0.005. **Predicted: the kept side has the lower CE in more of them than not.**
    - **Kill:** wrong on most.
    - **If none qualify, P1 cannot read I7, and that is no pass.**

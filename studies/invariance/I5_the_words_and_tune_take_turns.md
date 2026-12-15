@@ -53,7 +53,7 @@ Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. N
 
 ## What would show it false
 
-**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 reads by `studies/p1_power/WHAT_P1_CAN_SHOW.md`: pass only at its pass line, kill only at its kill line, no reading between, and no reading at 4 or fewer qualifying pairs.
+**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
 1. **P1 first (work-level):** take the pairs whose two sides differ at the named place in the tonal cost of a word with S > 0. **Predicted (mended 14 Dec):** where the words are the same on both sides, the kept side has the lower CO over the place's lines; where the notes are the same, the higher AVOID; pairs where both differ are left out. In more of the counted pairs than not.
    - **Kill:** wrong on most of them.
    - **If none qualify, P1 cannot read I5, and that is no pass.** Said now: P1's pairs may rarely move a colour note across a costly word.
