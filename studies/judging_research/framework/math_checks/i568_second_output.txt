@@ -1,0 +1,27 @@
+selftests:
+selftest: 6 of 6 passed (made-up lines only)
+selftest: 5 of 5 passed (made-up songs only)
+selftest: 7 of 7 passed (made-up lines only)
+
+I5. 1. within the filter (the same multiset of tonal costs per line, words held), do CO, CO - E and nearness agree?
+   S: [('the', 0.0), ('reporter', 1.0), ('who', 0.0), ('the', 0.0), ('senator', 1.0), ('attacked', 3.0), ('admitted', 3.0), ('the', 0.0), ('error', 1.0)]
+   1987 untied pairs: CO, CO - E and nearness order alike in 1987; CO_SQ orders 101 the other way (0.05)
+
+I5. 2. the 18:17 and 02:17 faults (colour added on a cost-free word) meet the filter
+   F# on the (3rd) : CO 1.169 -> 1.169; same multiset: False (reported apart, not counted)
+   F# on the (2nd) : CO 1.169 -> 1.169; same multiset: False (reported apart, not counted)
+   F# on who       : CO 1.169 -> 1.169; same multiset: False (reported apart, not counted)
+   F# moved from 'admitted' to 'the': same multiset True; CO 2.978 -> 2.099 (lower kept)
+
+I5. 3. a word's inner notes are not read (T on the last syllable only)
+   F# on the first note of 'admitted': CO 1.169 -> 1.169; multiset same True: a tie, no reading
+
+I6. last-note changes (a seam pair by the 02:44 mend): does ALIGN move the way the seam's own surprisal moves?
+   first-note changes: agree 1658, opposite 245 (0.87 agree)
+   last -note changes: agree 1434, opposite 390 (0.79 agree)
+
+I8. the closing line left out: a section of two periods (eight lines) keeps an inner close
+   XAXA XBXB, lines 4 and 8 home (two periods): -0.35
+   the same, line 4 and 8 left on degree 2 (never home): 0.6
+   the same eight lines as two four-line sections, periods: None
+   ABAB quatrain + closing line (5 lines), cadences ABAB: 1.0
