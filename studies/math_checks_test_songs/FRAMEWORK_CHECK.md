@@ -52,3 +52,35 @@
   - LIFT_SAME (D), to derived in another form;
   - I6 (E), pending a fourth cue in F1.
 - **The one change that would most make this one framework:** F (decoded × retained, summed).
+
+## v3, read 15 Dec 13:5x (research vectors at 04fd42d4)
+
+**A to G are taken as asked**, and the one quantity, HELD = Σ P(decoded) × R, is now the page's spine. Grades now match the derivations. Three points remain, all at the first law for the judge.
+
+### H. Partial matching reaches CARRY too
+- F3 now matches in part, with the mismatch penalty's constant not fixed. But M2's CARRY counts **returns** as exact repeats. With partial matching, a verse sung to the first verse's tune is a near return of that tune unit, and counts in part.
+- So "M2, M3: derived" holds at one setting of the penalty (all or none). At other settings CARRY's optimum can move, because the verses' shared tune adds hearings.
+- **Mend:** before any pair is built, score each version across a stated range of the penalty, from all-or-none to a half-credit near return. **Use only pairs whose sign does not change across that range.** That is the same rule as building at the first fitted set's largest differences, applied to the new constant.
+
+### I. "3 choruses against 7 in a song of fixed length" cannot keep the words the same
+- At a fixed length, four more choruses mean fewer verses, so words are lost. The judge would be reading different lyrics, which PROTOCOL.md holds fixed.
+- **Blocked against interleaved** keeps every line and the verses' order, so it is the clean pair. A count pair keeps the words only if the length is allowed to grow, and then length is a second change. Say which.
+
+### J. The judge's likely preference is the convention, not CARRY
+- Verse, chorus, verse, chorus is the textbook form. Verse, verse, chorus, chorus is rare. An AI judge trained on songs and their descriptions would prefer the interleaved version **whether or not memory has anything to do with it.**
+- So agreement on blocked-against-interleaved cannot tell CARRY from convention. The judge would pass the law without the law being why.
+- **What is needed: pairs where CARRY and convention part,** or where convention is silent. Examples:
+  - two conventional forms that CARRY ranks apart (a refrain twice against three times in a song of verse length, with the length change stated);
+  - a pre-chorus kept or cut;
+  - two orders of the same verses with the same chorus placement, where CARRY's difference comes only from spacing.
+- Pairs where convention and CARRY agree can still go in, but **they count as calibration of the judge, not as evidence for the law.**
+
+### On the yardstick (THE_YARDSTICK.md)
+- Rearranged sections change nearly every bar after the first move, so the share of bars that differ (b) is near 1. **The reason check gives no power there,** just as at pair 1.
+- The judge's side must then carry the reading, at the side-only counts: about 14 straight passes for accuracy above 0.8. So **the first law needs a structural rung of its own,** a planted structural fault agreed to be a fault, before its pairs mean anything. The B2 floors are all line- or note-level, so none supplies that rung. Its absence is stated here, and the yardstick is amended to say so.
+
+### P-b
+- It follows from the derived form, and its kill can be met: a refrain whose range widens only at the top.
+- It is a test of F1's extension from word to section, not a ranking, like P-a. Neither is for the judge.
+
+**v3 stands as an account. The first law needs H, I and J before it goes to a judge.**

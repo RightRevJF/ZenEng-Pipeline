@@ -60,3 +60,8 @@ About 56 chats for one law and one judge. This is the reason **one law at a time
 ## 6. What would show this page wrong
 - If a judge passes rung 5 with reasons but its order-swapped chats disagree often (f above 0.2), section 4's counts roughly double. The page has no way to know f before the judge is run.
 - If b/2 understates guessing (judges name the middle bars, where faults often sit), section 2's chances are too small. Place each fault at a coin-chosen bar to keep them honest.
+
+## Amendment, 15 Dec 13:5x: structural pairs (the framework's first law)
+- Where versions differ by the order or count of sections, nearly every bar after the first move differs (b near 1), so a reason naming bars adds no power. **The side alone must carry the reading:** 14 straight passes for accuracy above 0.8, or 3 of 3 only at a structural rung whose reason can be checked by **section** ("the chorus comes twice in a row") rather than by bar.
+- **No B2 floor is structural,** so no agreed structural fault exists yet to calibrate on. Until one is named, a judge's structural preferences are uncalibrated.
+- **Pairs where the law and convention agree calibrate the judge; only pairs where they part are evidence for the law** (FRAMEWORK_CHECK J).
