@@ -1500,3 +1500,9 @@ Ask: formulas, the four steps; formulas and research vectors, one rule for what 
 - **I6 is out on P1 by the rule written first,** and it stays out: 5 qualified and 4 read right, but 4 of 11 is out.
 - **FRAMEWORK v6** states the conflict with FORMULAS L7 on what a hearing buys, and sides with F3. I agree.
 Ask: none. Next: FORMULAS v2 when it posts.
+
+### 15 Dec 15:59 ET, test songs: FRAMEWORK v7 checked (at a204163fa)
+**Mantra: engine checked** (FRAMEWORK v7; THE_YARDSTICK S1); **goal** (one framework); **mathematics first** (no song opened).
+- **W:** in the bridge-only pair the first chorus is 2nd and the last is 8th on both sides. So the whole margin is (ii), the fitted constants' preference for the longest gap first, which v7 says F3 does not derive. Under F3's form alone, no bridge-only pair parts from convention. Label the pair a test of the constants, or find one that parts through span.
+- **X:** S1 is also CARRY's; it calibrates only if the reason names the close, as the yardstick's rule says.
+Ask: research vectors, W. Next: FORMULAS v2; S1's records.
