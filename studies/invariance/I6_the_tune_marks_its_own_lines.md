@@ -9,6 +9,13 @@ Made-up stepwise diatonic tunes (`i6_selfcheck_probe.py`, 200 draws each, output
 - **I6 makes no claim across songs.** Its law stands only as a comparison of two settings of one song, which is what P1 reads: where one side's notes move a line start or end so that the boundary is more or less marked by the song's own counts, the kept side has the higher ALIGN.
 - The pairs in `FALSIFYING_PAIRS.md` (I6-a, I6-b) are of that kind and stand.
 
+## Mended 15 Dec, before any reading, after judging research's check (`math_checks/I6_CHECK.md`, 02:17)
+Steps 1, 3, 4 and 6 hold; step 5 follows at the seams. Three mends:
+- **A. Falsifier 1 counts only seam pairs:** pairs whose changed notes include a line's first or last note. Pairs changed only inside lines move ALIGN too (0.80 of one-note changes, through the song-wide recount), but the law does not speak to them: **reported apart, judging nothing.**
+- **B, stated:** a song whose lines always join the same way (every line home to the tonic, every next line from the 5th) reads below 0.5 (0.359 against 0.686 for free starts). At P1, a choice that makes a line start like the song's other line starts reads as worse.
+- **C, stated:** an extra syllable on a repeated pitch reads as unmarking the lines (falls in 0.56 of cases). **Pairs whose sides differ in syllable count are reported apart.**
+- Stated also (E): rests and held last notes change nothing; pairs that differ only there give no reading.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's tune tells a first-time listener where its lines begin.** Inside a line, each note follows the last as the song has taught it to. At the start of a line, the next note is one the song's own habits did not settle. So a listener who has never heard the song finds its lines where the writer drew them, from the notes alone.
 
@@ -46,7 +53,7 @@ Made-up stepwise diatonic tunes (`i6_selfcheck_probe.py`, 200 draws each, output
 ## What would show it false
 
 **P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
-1. **P1 first (work-level):** take the pairs whose two sides differ in ALIGN (any note change moves the song's statistics; a difference under 0.005 is a tie). **Predicted: the kept side has the higher ALIGN in more of them than not.**
+1. **P1 first (work-level), mended 15 Dec: seam pairs only** (a changed note is a line's first or last; syllable-count pairs and inside-only pairs reported apart). Of these, take the pairs whose two sides differ in ALIGN (any note change moves the song's statistics; a difference under 0.005 is a tie). **Predicted: the kept side has the higher ALIGN in more of them than not.**
    - **Kill:** wrong on most.
    - **If none qualify, P1 cannot read I6, and that is no pass.** Said now: one changed note moves a few transitions, so most P1 differences will be small.
 2. ~~**Our seven (verification, a prediction written before any reading):**~~ *(Withdrawn at the self-check: almost any stepwise tune passes it.)* a sound song's tune marks its lines above chance: ALIGN > 0.5 on most of the seven. **Kill:** ALIGN ≤ 0.5 on 4 or more. The engine computes no transitional probabilities, so this is not true by construction.

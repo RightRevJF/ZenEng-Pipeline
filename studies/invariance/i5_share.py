@@ -89,7 +89,7 @@ def avoid(notes, regions, sections):
             e = sum(s) * sum(t) / len(idx)
             sbar = sum(s) / len(s)
             coc = sum((a - sbar) * b for a, b in zip(s, t))
-            per_line.append({"line": line, "CO": co, "E": e, "CO_C": coc})
+            per_line.append({"line": line, "CO": co, "E": e, "CO_C": coc, "T_sum": sum(t)})
             CO_tot += co
             E_tot += e
     return {"per_line": per_line, "AVOID": (E_tot - CO_tot) / E_tot if E_tot > 0 else None,

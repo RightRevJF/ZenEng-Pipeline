@@ -7,6 +7,14 @@ On a made-up probe, a line of plain half notes in 4/4 read CE 0.567 at the quart
 - *Corrected at 20:54, writing the falsifying pairs:* the bar was first allowed as a level too. With one tick a bar, any line whose onsets fall on downbeats reads 0, so the bar level made CE nearly blind. It is not a level.
 **A limit, stated:** Povel and Essens' rules accent only the ends of a run of equal intervals, so a long steady run (even quarters) reads middling (0.19 to 0.22) at every level. That is the model as published; a checker may judge whether it bears on sung lines.
 
+## Mended 15 Dec, before any reading, after judging research's check (`math_checks/I7_CHECK.md`, 02:17)
+- **The run unit is fixed at the metre's subdivision** (the eighth, in 4/4, 3/4 and 6/8), the same for both sides of a pair, not each line's smallest gap (B: one eighth flipped a whole line). Povel and Essens' patterns always held their unit; a sung line need not, so the unit is supplied.
+- **CE is read at the declared beat only** (4/4 and 3/4 quarter, 6/8 dotted quarter). The half-bar level of 20:22 is withdrawn: it let a line with onsets between the beats read 0.000 (A), and gave 4/4 two chances where 3/4 and 6/8 had one (F). Half notes now read their silent beats again: the held-note limit stands, stated.
+- **CE now rises with syncopation:** straight 0.000, one anticipation and two read upward, tresillo 0.500 (selftest 7). I7-c is now the clean test against Witek that the page wanted (straight 0.000 against tresillo 0.500).
+- **At P1:** only pairs whose line breaks are the same (C: shorter lines read better); pairs whose sides differ in syllable count on a held note are reported apart (E).
+- **B4:** CE's level mostly reads how many beats begin a note (r 0.845 with beat coverage, D). The rated-songs falsifier is read with the metre held fixed, and its result is said to be one of beat coverage as much as clock.
+- Selftest 7 of 7.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's sung line, heard alone, beats its own time.** The notes a listener hears as accented fall on the song's beats, so a voice singing it unaccompanied still carries the metre. I1 found the same for key: a tune sung alone must carry its own frame. I1 left the time frame open for want of a listener model with constants. Povel and Essens' clock model is that model.
 

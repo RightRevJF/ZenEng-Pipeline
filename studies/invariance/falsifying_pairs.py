@@ -36,15 +36,16 @@ def i5_pairs():
     w = "the reporter who the senator attacked admitted the error".split()
     st = [60, 64, 67, 60, 64, 67, 60, 64, 60]
     reg = [(0, 0, "major")]
-    co = lambda p, words=w: i5.avoid(i5._line(words, p, 0), reg, [[0]])["CO_C"]
+    co = lambda p, words=w: round(sum(x["CO"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"]), 3)
+    tsum = lambda p, words=w: round(sum(x["T_sum"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"]), 3)
     av = lambda p, words=w: i5.avoid(i5._line(words, p, 0), reg, [[0]])["AVOID"]
     w2 = "the reporter who attacked the senator admitted the error".split()
     return [
-        ("I5-a", "same words; the one out-of-key note on 'admitted' (cost 3) or on the next 'the' (cost 0)",
-         ("on 'the'", round(co(st[:7] + [66] + st[8:]), 3)), ("on 'admitted'", round(co(st[:6] + [66] + st[7:]), 3)),
-         "CO_C, lower kept"),
-        ("I5-b", "same words; the out-of-key note on 'admitted', or that note brought into the key",
-         ("in key", round(co(st), 3)), ("out of key", round(co(st[:6] + [66] + st[7:]), 3)), "CO_C, lower kept"),
+        ("I5-a", "same words, the same notes in the line: F# and C swapped between 'admitted' (cost 3) and the next 'the' (cost 0)",
+         ("F# on 'the'", co(st[:6] + [60, 66] + st[8:])), ("F# on 'admitted'", co(st[:6] + [66, 60] + st[8:])),
+         "CO, lower kept (tonal total held: %s and %s)" % (tsum(st[:6] + [60, 66] + st[8:]), tsum(st[:6] + [66, 60] + st[8:]))),
+        ("I5-b (reported apart: colour added, the main effect)", "same words; the out-of-key note on 'admitted', or that note brought into the key",
+         ("in key", co(st)), ("out of key", co(st[:6] + [66] + st[7:])), "not counted: the tonal total differs"),
         ("I5-c", "same notes (F# on the seventh word); the words an object-extracted or a subject-extracted clause",
          ("subject-extracted", round(av(st[:6] + [66] + st[7:], w2), 3)),
          ("object-extracted", round(av(st[:6] + [66] + st[7:], w), 3)), "AVOID, higher kept"),
@@ -73,7 +74,7 @@ def i6_pairs():
 
 def i7_pairs():
     L = lambda o: [{"onset": x, "line": 0} for x in o]
-    lv = [1.0, 2.0]
+    lv = [1.0]                     # the declared beat only (mended 15 Dec)
     ce = lambda o: round(i7.song_ce_levels(L(o), lv)["CE"], 3)
     strong = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
     return [
@@ -89,7 +90,8 @@ def i7_pairs():
 def i8_pairs():
     reg = [(0, 0, "major")]
     A, B = [60, 62, 64, 62], [64, 65, 67, 60]
-    fit = lambda lines: round(i8.rhyme_fit(i8._song(lines), reg)["RHYME_FIT"], 3)
+    CL = ([60, 62, 60], "home")    # the section's closing line, left out of every pair (mended 15 Dec)
+    fit = lambda lines: round(i8.rhyme_fit(i8._song(lines + [CL]), reg)["RHYME_FIT"], 3)
     w = ["night", "door", "light", "more"]
     return [
         ("I8-a", "ABAB rhymes: the third line's cadence like the first line's, or like the second's",

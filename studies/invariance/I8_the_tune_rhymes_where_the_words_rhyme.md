@@ -2,6 +2,13 @@
 
 **Mantra: engine checked** (Luthier v56, converted and searched: rhyme is checked as a lexicon reading and a floor; "Finding 4" holds parallelism within the words; no melodic rhyme, no musical rhyme, nothing that pairs a line's cadence with its rhyme. TRIED.md on research-vectors: rhyme within artist did not mark the Rolling Stone 500 (`studies/lyric_lines`), a test of the words alone against a ranking the notes cannot see (I2)); **goal** (what the better of two sound songs has more of, against a work-level yardstick, P1 first); **mathematics first** (no song opened; `i8_rhyme.py` and the self-check probe run on made-up lines only). Research vectors' derivations not read for this page.
 
+## Mended 15 Dec, before any reading, after judging research's check (`math_checks/I8_CHECK.md`, 02:17)
+- **A. The direction did not follow:** the law ranked a stanza that never comes home above a period, because the closing line's cadence differs from its rhyme partner's on purpose (the contrast Lerdahl and Jackendoff, my own axiom 3, treat as structure). Reading the cadence by function would not mend it (the half cadence and the close still differ). **Mended: a section's closing line is left out of every pair.** I8 now reads only the lines before the close. The period no longer loses; XAXA, whose only rhyme includes the close, now gives no reading (selftest 6).
+- **B. Pooling:** only sections that hold both rhyming and non-rhyming pairs are pooled, as step 4 says (selftest 7).
+- **C, the law is kept within a song:** a rhyme scheme sets the floor and the cost of one note, so songs are not comparable. **The B4 falsifier is withdrawn.**
+- **D and E, stated:** the law reads exact cadence repetition (the same last degree by the same last interval) and exact rhyme by CMUdict. A slant rhyme reads as no rhyme, and a pair whose rhyme is slant on either side is reported apart at P1.
+- Selftest 7 of 7. The self-check probe, rerun: matched form and scheme +0.145, crossed −0.03 to −0.07, near 0 otherwise.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's tune rhymes where its words rhyme.** Lines whose last words rhyme end on the same cadence (the same last note in the key, reached by the same interval), and lines that do not rhyme end differently. The two channels pair the same lines.
 
