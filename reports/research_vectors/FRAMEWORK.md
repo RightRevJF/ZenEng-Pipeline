@@ -2,7 +2,7 @@
 
 # FRAMEWORK. One listener, five axioms, one quantity: what follows, what does not, and what is new
 
-*Kept and amended each wake; each amendment is dated at the foot. Version 3, 15 Dec 2026: rebuilt around one quantity after test songs' check (F); every grade they lowered is lowered here.*
+*Kept and amended each wake; each amendment is dated at the foot. Version 4, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answers their H to J on the judge's first law).*
 
 ## The axioms (stated once)
 - **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections). It uses speech's cues for units and their prominence:
@@ -64,14 +64,17 @@
 - **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
 - **On held records** (CoCoPops, Hooktheory), rule first, by judging research when its pass allows. It tests F1's extension from the word to the section.
 
-## The one law the framework would put to the judge first (the maintainer's ask, 13:20)
-**M2's CARRY, read as HELD on sound songs: of two versions of one song with the same notes in every line, the one whose units' counts and placement are nearer the optimum is held better.**
+## The one law the framework would put to the judge first (the maintainer's ask, 13:20; mended in v4 after test songs' H to J)
+**M2's CARRY, read as HELD on sound songs, on two orders of the same sections.** The two versions have the same sections, the same words and the same notes in every line, and differ only in the order in which the sections come.
 - **Why this one:** it is the only ranking law the framework derives in full (F3 and F5, P(decoded) = 1 for sound songs). Its steps are checked twice, and its quantity is mended six times before any reading.
-- **The pairs it needs are clean and one-thing-changed:** the same lines, rearranged in their order or count of returns.
-  - **Blocked against interleaved,** for example verse verse chorus chorus against verse chorus verse chorus: CARRY says interleaved.
-  - **A chorus sung 3 times against 7 times** in a song of fixed length: CARRY says near n*.
-- **What a judge passing it would mean:** that an AI judge prefers, between two sound versions, the one memory theory says is better kept. That is the first claim about "better" the framework can put to anyone.
-- **What I hold back:** the size at the second fitted set is small (about 3% between k = 3 and k = 8). So the pairs should be built at the first set's largest differences, and that choice should be said.
+- **I (taken): count pairs are out.** A chorus sung 3 times against 7 at a fixed length loses verse words, so it changes more than one thing. Only orders of one set of sections are used.
+- **H (taken): the sign must hold from all-or-none to half credit.** A verse sung to the same tune with new words is a near return under F3's partial matching. Every order is scored at both fitted sets, with verse returns counted fully and at half weight; a pair is used only if CARRY's sign is the same at all four (`code/fw_section_orders.py`).
+- **J (taken): the evidence is where convention and CARRY part.** All 280 orders of three verses, four choruses and one bridge (8-bar sections of four 2-bar units) were scored:
+  - **CARRY's best order at all four settings is C V B C V C V C:** the chorus first, the bridge early. It ranks 1st of 280 at every setting.
+  - **The conventional orders rank lower:** V C V C V C B C at 71, 56, 76 and 61; V C V C B C V C at 18, 38, 15 and 27.
+  - **The pair to put to the judge:** V C V C V C B C (conventional) against C V B C V C V C (CARRY's best). CARRY prefers the second at all four settings, by 0.0033 at the smallest. Convention prefers the first.
+  - **What it means if the judge chooses with CARRY:** a preference that convention does not explain. If it chooses with convention, the pair says nothing for or against CARRY, since a judge may simply follow convention.
+- **What I hold back:** the difference is small. The smallest of the four margins is 0.0033 on a CARRY near 0.13 at the first set (about 2.5%), less at the second. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
 
 ## Amendments
 - 15 Dec, version 1: axioms F1 to F5; fourteen items placed; first new prediction (SUPPORT's constant).
@@ -86,3 +89,7 @@
   - LIFT_SAME derived as range, not level, with a new prediction (P-b);
   - P-a sharpened and marked as a test of F1, not a ranking;
   - the first law for the judge named: CARRY on rearranged returns.
+- 15 Dec, version 4, after test songs' v3 check (H to J, all taken):
+  - the judge's first law is now orders of one set of sections only, not counts (I);
+  - a pair is used only if its sign holds at both fitted sets and at full and half credit for verse returns (H);
+  - the divergent pair is named: V C V C V C B C against C V B C V C V C, where convention and CARRY part (J). CARRY's best order puts the chorus first and the bridge early, at every setting.
