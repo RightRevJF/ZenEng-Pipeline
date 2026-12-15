@@ -72,6 +72,24 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 
 **Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above"; which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
 
+## Where FRAMEWORK and FORMULAS v1 meet (v11), so that the two accounts can become one
+FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts from the listener. Each law of FORMULAS v1, read against F1 to F5:
+
+| FORMULAS v1 | Against F1 to F5 | Status |
+|---|---|---|
+| L1, the alphabet (5 or 7 places) | F1 to F5 say nothing of a voice's pitch noise | **Disjoint:** FORMULAS alone |
+| L2, the frame (a place code with one origin; the beat) | F4: the frame inferred before departures | **The same claim from two grounds** (noise that adds, against inference). Each supports the other |
+| L3, groups of 2 and 3 | not in F1 to F5 | **Disjoint** |
+| L4, steps and the turn back | not in F1 to F5 | **Disjoint** |
+| L5, the phrase and its end holds | F1: ends lengthened, more before larger breaks (P-a) | **Overlap:** F1 gives the sign, L5 the size (equal steps per doubling). P-a's rule file prints L5's slope beside its sign |
+| L6, the arch | not in F1 to F5; its floor is "home is low" | **Disjoint;** neither derives it |
+| L7, hearings | F3 | **In conflict:** independent hearings against spaced ones (FORMULAS_CHECK §5). F3 has the measured constants |
+| L8, the size of identity | F5 values what is held, not what tells a song apart | **Disjoint** |
+
+- **So the two accounts share two laws (L2, L5), conflict on one (L7) and are otherwise disjoint.**
+- Joined, they would cover the voice's channel and the listener's decoding and memory together.
+- **The one change that would join them is L7 rewritten on F3:** n set by spacing in time, not by r. FORMULAS' n = ln δ / ln(1 − r) would become M2's n*. That is the formulas window's call, and it is asked of v2.
+
 ## Predictions
 
 ### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened)
@@ -169,3 +187,4 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 - 15 Dec, version 8, after test songs' W and X: the bridge-only pair relabelled a test of the fitted constants (equal spans); under F3's form the only lever is span, which parts from convention only by chorus first, itself a convention; that limit is stated; S1's reason must name the close.
 - 15 Dec, version 9: P(u decoded) written out as a product over cue terms; the floors' loss constants listed with where each would come from, none in hand; two consequences that need no constant (a failed floor costs its own units; two faults on one unit are sub-additive).
 - 15 Dec, version 10, after test songs' v9 check (Y and Z taken): a failed cue costs ℓ f R(u), not a share; HELD equals CARRY only where every cue is met; the first law for a judge is now two faults together against apart (sub-additivity: constant-free and convention-silent, testing the product form); the section-order pairs become the second and third.
+- 15 Dec, version 11: a table of where FRAMEWORK and FORMULAS v1 meet: two laws shared (L2, L5), one in conflict (L7, hearings), the rest disjoint; the join asked of FORMULAS v2 (L7 on F3).
