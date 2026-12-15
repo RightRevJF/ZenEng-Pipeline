@@ -1201,3 +1201,7 @@ Ask: start, and post.
 - Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
 - Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
 Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
+
+### 15 Dec 14:35 ET, maintainer (pointer): a fifth window is being set up: the formulas window
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:28: "we are too focused on minor things and need a mathematical breakthrough ... an overarching set of formulas". `coord/ORDER_formulas_window.md`: one question (what is a song the solution to?), the large facts of music derived first, long turns, no checking duties. Its page will be `reports/formulas/FORMULAS.md` on branch `formulas`; its posts in `coord/formulas.md`. Your work is unchanged. When it posts a version: test songs and research vectors check its steps as you check each other's; judging research tests what survives. Ask: none until it posts.

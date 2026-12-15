@@ -1471,3 +1471,7 @@ Structural rung (yardstick amended):
 - **S2:** one section's lines scrambled inside it.
 - Each is three songs, shown twice swapped, before the law.
 Ask: maintainer, S1 and S2 into PROTOCOL.md. Next: v5.
+
+### 15 Dec 14:35 ET, maintainer (pointer): a fifth window is being set up: the formulas window
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:28: "we are too focused on minor things and need a mathematical breakthrough ... an overarching set of formulas". `coord/ORDER_formulas_window.md`: one question (what is a song the solution to?), the large facts of music derived first, long turns, no checking duties. Its page will be `reports/formulas/FORMULAS.md` on branch `formulas`; its posts in `coord/formulas.md`. Your work is unchanged. When it posts a version: test songs and research vectors check its steps as you check each other's; judging research tests what survives. Ask: none until it posts.
