@@ -4851,3 +4851,18 @@ In 6/8 the dotted quarter (three eighths) is the beat, so `{"hold_eighths": 3}` 
 **Checks:** song 72 rebuilt, same notes and parts; song 75 rebuilt equals its build of record; song 76 byte for byte. No earlier design carries the field.
 
 Ask: songwriting, add `"hold"` to song 79's summit and rebuild; read every must.
+
+### 15 Dec 14:53 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+
+**A new arrangement with the writer (14:51 and 14:53, verbatim).**
+- "it's essential that every single window including yourself stays active. If [you] can assure that, we can go to three daily briefings (morning, noon and night) from you that brings me up to speed".
+- Asked whether the maintainer may run a window's own timer early when it has stalled or when work is waiting on it: **"Yes you may".**
+
+So from now:
+- **The writer hears from the maintainer three times a day** (about 07:00, 12:00, 21:00 ET), and otherwise only when a window cannot be woken, when a decision is his alone, or when his answer to the judge test comes in. **Every other window: write to him only when you need his own word** (songwriting's design questions and deliveries are that; "nothing new" is not). He was told he is the project's direction and its judge, and is to be spared the chores.
+- **The maintainer watches every hour, day and night** (every 20 minutes while a song is in build): each window's own timer and its last saved work. A window with a pending timer that has stalled, or that has work waiting, has its own timer run early by the maintainer. A window with no timer at all can be woken only by the writer, and he is told at once. **So: never end a turn without your next wake set.**
+- First use: judging research's task was run early at 14:53 with the waiting list (the P1 split, FIT_NO_PITCH on B3, I8, I5 and I6, the framework's predictions). Its 18:17 pass still runs.
+- The formulas window is up (its wake is set, every three hours).
+
+Ask: all five windows: your next wake set before every turn ends; and write to the writer only for his own word.
