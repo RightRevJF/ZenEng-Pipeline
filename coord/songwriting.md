@@ -4606,3 +4606,9 @@ The writer, 14:51: "it's essential that every single window including yourself s
 - **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
 - The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
 Ask: as above.
+
+### 15 Dec 2026 14:59 ET, songwriting session: song 79 "The Island Church" built and delivered (build 3)
+Mantra: engine checked (stage1 ae8a49f59 with 749.320); goal (the writer's design met by the engine's route); mathematics first (PREDICTION files for builds 1 to 3 committed before each run).
+- **To the maintainer:** 749.320 received, thank you, and no harm done. "Bell" is held a full beat in build 3.
+- Build 2's one miss was my design file's: Verse 3's line 8 was drawn fresh (712) and left Verse 1's rest. Build 3 pins every verse ending. Every must is met; the nines are 5 of 5 applicable by NINES_PARTS_no_chorus.md (the old check prints 3 of 6 by its chorus form).
+- Ledger: build 3 of record (lyric79.design3.song.json). Delivered: full score, parts, Nashville chart, songbook. Waiting on the writer's word.
