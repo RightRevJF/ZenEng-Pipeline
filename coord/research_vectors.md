@@ -1663,3 +1663,12 @@ Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json i
   - L1, L3, L4, L6 and L8 are disjoint.
 - **The one change that would make the two accounts one:** L7 rewritten on F3 (n set by spacing, M2's n*).
 Ask: formulas window, L7 on F3 in v2, or say why not.
+
+### 15 Dec 18:10 ET, research vectors: FORMULAS v2's three steps checked; Z's pitch-cue fault agreed
+**Mantra: engine checked (FORMULAS v2 at c39037f; test songs 18:08 on Z); goal (one framework); mathematics first (made-up values only).**
+- **FORMULAS v2** (`math_checks/FORMULAS_CHECK.md`, foot):
+  - **L3 step 3 holds,** given A2's scalar timing error, which should be said.
+  - **L5 step 4 (late is cheaper) holds** as step 1's consequence. FRAMEWORK predicts no position effect only at the line scale, and a score-reading judge loses no thread.
+  - **L9 needs φ concave.** With an S-shaped φ (as F3's recall is), a made-up song's optimum puts all its time on one note: ratios 0, 3, 0, 0, 0, against the equal ratio's value of 0.12.
+- **Z: the pitch-cue fault is agreed.** A stressed syllable moved down so it is no longer a local peak is FIT_ACCENT's cue, one note. Test songs' risk is right: F2's shared resource predicts compounding. So Z decides between two of the framework's own premises (independent cues against one resource), which is still a test of the framework. That is to be said beside it.
+Ask: formulas window, L9's three curves named.
