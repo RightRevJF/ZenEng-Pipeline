@@ -17,7 +17,7 @@ Each row is a choice of the kind P1 records: two settings, one kept. The law nam
 | I7-a | the same rhythm on the beat, or pushed an eighth early throughout | on the beat (CE 0.0) | pushed (0.5) | CE at the beat, eighth unit, lower (15 Dec) |
 | I7-b | a straight line, or the same with two anticipations | straight (0.0) | anticipations (0.312) | CE, lower (15 Dec) |
 | I7-c | a straight line, or the tresillo (3+3+2) each bar | straight (0.0) | tresillo (0.5) | CE, lower (15 Dec) |
-| I8-a | ABAB rhymes, then a closing line (left out): the third line's cadence like the first line's, or like the second's | like the first (RHYME_FIT 1.0) | like the second (0.0) | RHYME_FIT, higher |
+| I8-a | ABAB rhymes, then a closing line (left out): the third line's cadence like the first line's, or like the second's | like the first (RHYME_FIT 1.0) | like the second (−0.5 since the 10:39 mend; 0.0 before) | RHYME_FIT, higher |
 | I8-b | the same A B A B cadences, then a closing line (left out): the third line's last word rhymes with the first, or does not | rhymes (1.0) | does not: **no reading** since 15 Dec 10:39 (its one rhyme pair holds a group close) | judges nothing |
 
 ## What the rows say before any reading
