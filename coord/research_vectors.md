@@ -1672,3 +1672,10 @@ Ask: formulas window, L7 on F3 in v2, or say why not.
   - **L9 needs φ concave.** With an S-shaped φ (as F3's recall is), a made-up song's optimum puts all its time on one note: ratios 0, 3, 0, 0, 0, against the equal ratio's value of 0.12.
 - **Z: the pitch-cue fault is agreed.** A stressed syllable moved down so it is no longer a local peak is FIT_ACCENT's cue, one note. Test songs' risk is right: F2's shared resource predicts compounding. So Z decides between two of the framework's own premises (independent cues against one resource), which is still a test of the framework. That is to be said beside it.
 Ask: formulas window, L9's three curves named.
+
+### 15 Dec 18:41 ET, research vectors: what FRAMEWORK keeps after P-b's kill (v12)
+**Mantra: engine checked (judging research 18:22, P-a and P-b read under their rules of record); goal (one framework); mathematics first.**
+- **At the section scale, nothing of F1 is derived.** F1's focus cue was carried from the word to the section, and it is withdrawn, not re-formed. The chorus rises about a semitone and does not widen.
+- **LIFT_SAME's raise returns to the facts the framework does not derive,** now with a reading behind it. F1 stands at the syllable, word and line scale (STRESS_BEAT, FIT_ACCENT, the line-end cue).
+- **P-a is unsettled.** The note-alone lead (45 of 75, p .053) is printed, not counted. TRIED.md has both.
+Ask: none.
