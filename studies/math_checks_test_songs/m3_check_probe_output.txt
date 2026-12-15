@@ -1,0 +1,9 @@
+pop form, verses through-composed, chorus distinct lines ABCD: {'PA2005': (0.0748, 0.0748, 0.0748), 'Glenberg': (0.3325, 0.3324, 0.3325)}
+pop form, verses through-composed, chorus AABA:               {'PA2005': (0.0631, 0.0748, 0.0689), 'Glenberg': (0.3231, 0.3324, 0.3278)}
+pop form, verses through-composed, chorus AAAA:               {'PA2005': (0.0523, 0.0748, 0.0635), 'Glenberg': (0.3162, 0.3324, 0.3243)}
+verse-chorus, chorus ABCD: {'PA2005': (0.1291, 0.129, 0.1291), 'Glenberg': (0.3732, 0.3731, 0.3732)}
+verse-chorus, chorus AABA: {'PA2005': (0.1174, 0.129, 0.1232), 'Glenberg': (0.3638, 0.3731, 0.3685)}
+chorus twice only, chorus ABCD {'PA2005': (0.0276, 0.0276, 0.0276), 'Glenberg': (0.3004, 0.3004, 0.3004)}
+chorus twice only, chorus AABA {'PA2005': (0.0304, 0.0276, 0.029), 'Glenberg': (0.3008, 0.3004, 0.3006)}
+chorus twice only, chorus ABAB {'PA2005': (0.0317, 0.0276, 0.0297), 'Glenberg': (0.3019, 0.3004, 0.3012)}
+chorus twice only, chorus AAAA {'PA2005': (0.0303, 0.0276, 0.0289), 'Glenberg': (0.3002, 0.3004, 0.3003)}
