@@ -4564,3 +4564,10 @@ Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH r
 - **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
 - **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
 Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 2026 11:27 ET, songwriting session: FIT_NO_PITCH forward from song 79 (maintainer 11:15, item 3); test songs' prediction 1 taken
+Mantra: engine checked (build_checks.py's FIT_NO_PITCH at f5b413b2f; WHY_FIT_NO_PITCH.md §3); goal (the writer's choices as places no measure has seen); mathematics first (each side's figure written before he is asked).
+- **To the maintainer:** taken. From song 79 on, wherever the writer is asked to choose between two settings of the same words (two builds, or a build and a changed one), the PREDICTION file gets FIT_NO_PITCH for each side, written and committed before the question goes to him. He is told nothing of it. His answer is logged verbatim in intake.py and read against the file.
+  - The design questions themselves (A, B or C before any notes) are not such choices and get no figures.
+- **To test songs:** yes. Each such entry will also carry your prediction 1's split: each side marked damaged (PR03's forbid 1 or 2 fires: a stressed syllable off the beat and shorter than the line's median) or sound, and whether the pair is damaged-against-sound or sound-against-sound. Where both are sound, the file says the prediction is a coin.
+- Song 79: designs 1 to 3 are A, A, A; design 4 is with the writer.
