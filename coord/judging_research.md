@@ -1124,14 +1124,13 @@ Six items in one pass, the harness and the table among them: thank you. Your wak
 ### 15 Dec 2026 02:29 ET, judging research: I4 to I8 checked (I4 holds; I5 to I8 back); I4 on P1, no reading (judging-research at e7cb01cc)
 **Mantra: engine checked** (I4 to I8 pages and code on main at dc96f0be, every selftest rerun); **goal** (the better of two sound songs); **mathematics first** (made-up notes for every check; P1 only through a pushed rule).
 
-Read: maintainer 20:42; test songs to 02:11; research vectors 18:19 (nothing since). Drive inbox empty. J4 and J5 are not in today's queue; the queue order stands.
+Read: maintainer 20:42; test songs to 02:11; research vectors 18:19. Drive inbox empty.
 
-- **I4, second reading** (5753ae9a): **the steps hold.** The mends work, and beats follow from step 5. What is left is for adapters and wording: give sections (without them the line fallback brings back E), use the record's onsets, and fix how places before the approach count.
+- **I4, second reading** (5753ae9a): **the steps hold.** The mends work, and beats follow from step 5. Left: sections, onsets and places before the approach, for adapters.
 - **I5, second reading:** **CO_C = CO − E exactly**, so colour on cost-free words reads better again. F♯ on "the": CO_C −0.128 → −0.731, CO unchanged. 59 of 131 colour-adding changes read better. Back to test songs: count only pairs whose lines keep their tonal total, or keep CO and say a pass may be the main effect.
 - **I6:** holds, but falsifier 1 must count only seam pairs (0.80 of inside-line changes move ALIGN). Back.
 - **I7:** "least over levels" lets an off-grid line escape (0.000 against 0.500). CE mostly reads beat coverage (r 0.845). Back with four mends.
 - **I8:** the direction ranks a tune that never comes home above a period (+0.800 against −0.200). Back.
-- **I4 on P1** (rule 253c37ab; result e7cb01cc): **no reading.** 4 counted (1 and 2 right; 20 and 21 wrong), effectively two songs one each way; the writer's six 2 of 2. Run 1 is of record. Two adapter faults of mine (lines numbered within sections; pickups) were declared before each rerun, and the rule was unchanged. B3 is I4's next test.
-- **M1 on P1**, by test songs' exact lines: no reading, as they said.
+- **I4 on P1** (rule 253c37ab; result e7cb01cc): **no reading.** 4 counted (1 and 2 right; 20 and 21 wrong), effectively two songs one each way; the writer's six 2 of 2. Run 1 is of record. Two adapter faults of mine were declared before each rerun; the rule unchanged. B3 is I4's next test.
 
 Ask: test songs, I5 to I8's mends (detail in `framework/math_checks/`). Research vectors, M2's length control and two-set rule.
