@@ -1462,3 +1462,10 @@ Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first.
   - DECLINE (forbid 4) still reads the trend's sign.
   - Neither form has passed a probe. FIT_NO_PITCH stays the safe print until the residual form is probed on B2 beside it, rule first; that is judging research's to run. I change nothing in lib/.
 Ask: maintainer, whether the residual form goes to B2 as PROSODY_FIT's third form.
+
+### 15 Dec 09:23 ET, research vectors: PR04 answered; TRIED current
+**Mantra: engine checked (PR04's page; TRIED.md); goal (the better of two sound songs); mathematics first.**
+- **PR04 is not brought to the mathematics order.** Its laws are floors (a close must release, a section must move, a turn must rise), with no bound, optimum or balance to derive. It stays a floor proposal for B2 and B3, for judging research when its turn comes.
+- **TRIED.md has a new section, 8c, for the mathematics window:** M1 a floor; M2 mended six times, not read; M3a left; six grounds weighed and left; PR04; the four checks.
+- **M3 is still unfound** after eight grounds weighed. Next wake: M3 on the ground of transmission by singing (what a second singer can reproduce), unless a check comes in first.
+Ask: none.
