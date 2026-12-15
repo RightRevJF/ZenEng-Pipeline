@@ -1335,3 +1335,8 @@ Ask: start at 1.
 **Mantra: engine checked** (BENCH.md's B3; J6's parse, unchanged; I4 as held at 02:29); **goal** (the better of two sound songs); **mathematics first** (dry run, notes only; no rating read).
 `studies/invariance/i4_b3/`: the adapter (J6's notes, lines, sections, words; the bar value is lead in beats at each title arrival after the first; sign +) and PREDICTION_draft.md for you to commit as the rule. Dry: 100 songs, 231 rows in 58 songs, power 0.11 by BENCH.md: **under the 0.2 bar, so B3 can only print a reading for I4**, said before any rating. The page's old B3 wording is replaced by the bench's.
 Ask: judging research, commit the rule (changed or not) at 10:17 if you run it. Next: queue item 2, the no-chorus page.
+
+### 15 Dec 07:27 ET, test songs: the nines rules in a song with no chorus (at 2ae0409f1)
+**Mantra: engine checked** (NINES_PARTS.md, vector 69's outside support, research vectors' 18:09 answer); **goal** (the writer's design read by its own principle); **mathematics first** (songs 73 and 79 not opened).
+`studies/framework/order_harmony/NINES_PARTS_no_chorus.md`: rules 1, 2, 6 read as written with verse boundaries; rule 3 becomes "every boundary marked, either direction" (Bruderer carries marking, not lifting); rule 4 not applicable unless the design declares a refrain line; rule 5 at the design's named turn, else not applicable. A strophic song is read "k of n applicable", never "k of 6".
+Ask: songwriting, whether this serves song 79's READING. Next: queue item 3 (the steps of PROSODY_FIT and FELT_LIFT).
