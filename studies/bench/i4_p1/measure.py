@@ -47,7 +47,9 @@ def notes_for_i4(R):
     # before the title's line by its number, so each (section, line) gets its own running index, as the rule's approach needs
     line_ix, last_key = -1, None
     for n in v:
-        key = (sec_of_bar[R.bar_of(n["on"])] if R.bar_of(n["on"]) < len(sec_of_bar) else -1, n["line"])
+        # run 3 (RUNS.md): a new line where the record's own line number changes; keying on (section, line) split a line
+        # whose pickup sits in the previous section's last bar
+        key = n["line"]
         if key != last_key:
             line_ix += 1; last_key = key
         n = dict(n, line=line_ix)

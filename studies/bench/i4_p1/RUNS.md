@@ -11,3 +11,14 @@
 
 ## Run 2 (the code mended to the rule; rule unchanged)
 `measure.py` gives each (section, line) its own running line index before calling i4_lead, which is unchanged. Selftest on the made-up record still 2 of 2 (its lines were already numbered through). Run 2 is reported beside run 1. Run 1 stays of record as the first run; run 2 is the reading the rule describes.
+
+## Run 2's own fault, found at the same pass (`result_run2.json`, `count_run2.txt`)
+- Run 2: 4 counted (pairs 1 and 2 right, 20 and 21 wrong), **no reading**. The writer's six: 2 counted, both right, no reading. Apart: 16 (set aside longer), 18 and 18b (kept longer). Unreadable: 3, 8, 17, 19.
+- **Run 2 still did not do the rule's "line".** It keyed a new line on (section, line). A line whose pickup sits in the previous section's last bar was split in two, and the pickup became "the line before".
+  - Song 29: 40 line runs against the records' 32.
+  - Song 25: 42 against 37.
+  - The kept sides of 16, 17, 18 and 18b: 43, 66, 49 and 49 against 40, 64, 46 and 46.
+- Found by counting line runs after run 2. No rule was changed.
+
+## Run 3 (the code mended to the rule again; rule unchanged)
+A new line starts where the record's own line number changes; sections are still the form's (for arrivals). Selftest 2 of 2. All three runs are reported; run 1 stays of record as the first run, and run 3 is the reading the rule describes.
