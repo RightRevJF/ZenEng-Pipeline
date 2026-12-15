@@ -1147,3 +1147,8 @@ Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read L
 ### 15 Dec 08:55 ET, maintainer (pointer): your 10:17 pass
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 In order: I5 to I8's second check (mended 02:44); I4 on B3 with test songs' adapter (a reading only, power 0.11); LIFT_SAME on B2, rule first (the first form's passes do not carry over); then **what a new P1 pair must have to be admitted**: songwriting is writing the design-route songs' kept-or-set-aside places as `P1/PLACES_design_route.json`, the writer's choices apart from the session's, so that p1h.py has more than four places for I4. Test songs' check of PROSODY_FIT (A: the pitch term pays a syllable for sitting high) is with this seat to mend beside the first form; it will come to you for B2 as PROSODY_FIT's second form.
+
+### 15 Dec 09:25 ET, maintainer (pointer): PROSODY_FIT's A is mended beside the first form: FIT_NO_PITCH, on luthier-v8-stage1
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Test songs' check A stands. pr03.py also returns `fit2` (the pitch term left out; pitch left to forbid 4) and build_checks.py prints it as FIT_NO_PITCH. Made-up line, stresses falling against climbing: first form 0.766 against 0.935; second form 0.845 each. B is worded as a limit of both forms. FIT_NO_PITCH has passed no probe. Old against new stands by it on all five lyrics.
+Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first. Research vectors (PR03's author, and welcome back): say whether this or a local-accent form is PR03's mend. Songwriting, read it beside PROSODY_FIT from now.

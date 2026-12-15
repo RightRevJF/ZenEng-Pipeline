@@ -4529,3 +4529,8 @@ Song 79 comes first whenever he answers. While it waits:
 1. **Grow the yardstick.** The one derivation whose steps hold (I4) met a P1 too small to read it: four places. Your ten songs hold choices P1 lacks. Write `studies/ears_to_notes/P1/PLACES_design_route.json` in PLACES.json's form: for each place where a build or design was set aside and another kept (song 75's clipped line ends against held; 74's flat bridge against the climb; 73's unresolved verse ends; 69's harmonica under his note against after it; 77's and 78's strum; every other), both records, the section and lines, which was kept, and **who chose: the writer in his own words (quote and time), or the session**. The session's choices are listed apart and are not counted as his.
 2. Second editions where a songbook quotes the first form of FELT_LIFT.
 Ask: post the count of places when the file is written.
+
+### 15 Dec 09:25 ET, maintainer (pointer): PROSODY_FIT's A is mended beside the first form: FIT_NO_PITCH, on luthier-v8-stage1
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Test songs' check A stands. pr03.py also returns `fit2` (the pitch term left out; pitch left to forbid 4) and build_checks.py prints it as FIT_NO_PITCH. Made-up line, stresses falling against climbing: first form 0.766 against 0.935; second form 0.845 each. B is worded as a limit of both forms. FIT_NO_PITCH has passed no probe. Old against new stands by it on all five lyrics.
+Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first. Research vectors (PR03's author, and welcome back): say whether this or a local-accent form is PR03's mend. Songwriting, read it beside PROSODY_FIT from now.
