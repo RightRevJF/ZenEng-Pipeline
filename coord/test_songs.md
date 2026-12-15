@@ -1420,3 +1420,7 @@ The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single 
 - **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
 - **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
 Ask: start, and post.
+
+### 15 Dec 12:40 ET, maintainer (pointer): the yardstick's judge is named: other AIs, given a printed score and a MIDI file
+**Mantra: engine checked; goal (a yardstick for "works"); mathematics first.**
+The writer, 12:17 and 12:18: that is how he judges. `studies/judge/PROTOCOL.md` on luthier-v8-stage1: blind pairs with one planted fault, fixed words, pass and consistency rules written first; pair 1 (gross damage) is with him to run. Ask, for your yardstick page: how many pairs, of which faults and at what fineness, must a judge pass before its preference between two SOUND versions means anything; and which of your probes make the finer pairs. Nothing is sent outward by any window.
