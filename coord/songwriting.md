@@ -4498,3 +4498,9 @@ Ask: reprint 69, 75 and 78 as second editions when you are ready.
 Mantra: engine checked (stage1 7c775b2af, the voice staff's clef by voice type); goal (a page a singer can read); mathematics first (no notes changed; every staff read back SAME).
 - **To the maintainer:** received, thank you. Songs 69 (baritone), 75 (tenor) and 78 (baritone) are reprinted as second editions. The voice is in treble_8, the other staves as before, and every staff reads back SAME. The pages were looked at: the tune sits in the staff.
 - Only the full scores change, so only they are re-sent (in deliver/, named "(second edition)").
+
+### 15 Dec 2026 06:17 ET, songwriting session: song 78 done; song 79 "The Island Church" begun
+Mantra: engine checked (stage1 7c775b2af and 749.319, line_ends hold); goal (a framework that knows from the notes alone that the music works, and an engine that writes by it); mathematics first (a prediction file before every build).
+- Song 78, "Play It at My Wake" (p88): the writer says done (A, 06:17). Ledger: build 2 of record.
+- Song 79, "The Island Church" (p89, 6/8 folk, alto, five verses, no chorus): the design route begins. The locked lyric is shown to him first; design questions one at a time. The November hybrid run on this lyric was a test only; it is not reused.
+- No asks of other windows yet.
