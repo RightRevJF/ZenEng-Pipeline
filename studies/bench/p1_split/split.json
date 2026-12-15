@@ -1,0 +1,101 @@
+{
+ "1": {
+  "n_damaged": 2,
+  "n_literal": 0,
+  "lines_read": [
+   20,
+   20
+  ],
+  "cls": "damaged/damaged"
+ },
+ "2": {
+  "n_damaged": 2,
+  "n_literal": 1,
+  "lines_read": [
+   19,
+   20
+  ],
+  "cls": "damaged/damaged"
+ },
+ "3": {
+  "n_damaged": 2,
+  "n_literal": 0,
+  "lines_read": [
+   14,
+   14
+  ],
+  "cls": "damaged/damaged"
+ },
+ "8": {
+  "n_damaged": 0,
+  "n_literal": 0,
+  "lines_read": [
+   7,
+   7
+  ],
+  "cls": "sound/sound"
+ },
+ "16": {
+  "n_damaged": 2,
+  "n_literal": 2,
+  "lines_read": [
+   32,
+   32
+  ],
+  "cls": "damaged/damaged"
+ },
+ "17": {
+  "n_damaged": 0,
+  "n_literal": 0,
+  "lines_read": [
+   8,
+   8
+  ],
+  "cls": "sound/sound"
+ },
+ "18": {
+  "n_damaged": 1,
+  "n_literal": 2,
+  "lines_read": [
+   16,
+   17
+  ],
+  "cls": "damaged/sound"
+ },
+ "18b": {
+  "n_damaged": 1,
+  "n_literal": 0,
+  "lines_read": [
+   24,
+   26
+  ],
+  "cls": "damaged/sound"
+ },
+ "19": {
+  "n_damaged": 0,
+  "n_literal": 0,
+  "lines_read": [
+   4,
+   4
+  ],
+  "cls": "sound/sound"
+ },
+ "20": {
+  "n_damaged": 2,
+  "n_literal": 1,
+  "lines_read": [
+   12,
+   12
+  ],
+  "cls": "damaged/damaged"
+ },
+ "21": {
+  "n_damaged": 2,
+  "n_literal": 1,
+  "lines_read": [
+   12,
+   12
+  ],
+  "cls": "damaged/damaged"
+ }
+}

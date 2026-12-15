@@ -1,0 +1,47 @@
+ok   S null, as written (rest clause; label or >= 1 bar silence): median D clearly > 0, D > 0 in most songs (check S: +0.65, 95%)  [median +0.654, share 0.96, songs 2000]
+ok   S null, label change only (rest clause kept): D near 0  [median +0.002, share 0.50, songs 2000]
+ok   S null, the rule's own classes, note alone: D near 0  [median +0.000, share 0.50, songs 2000]
+ok   S null, mended (label only, note alone): D near 0  [median +0.000, share 0.49, songs 2000]
+ok   positive control: section-final last note doubled -> D > 0 in nearly all songs (mended)  [median +0.635]
+ok   pa_test reads a sign test
+ok   pickup own + drop after: the 2-note fragment is the verse's last line, short, so the verse has no final line (the chorus's is the song's last)  [final 0]
+ok   pickup own + drop before: the line before the fragment is section-final
+ok   pickup own, 3-note fragment: the fragment itself is the verse's section-final line
+ok   pickup merge + drop after: the line before the pickup is the verse's section-final line
+ok   pickup merge + drop before: the line before the pickup is the verse's section-final line
+ok   pickup own_new + drop after: the line before the pickup is the verse's section-final line
+ok   pickup own_new + drop before: the line before the pickup is the verse's section-final line
+ok   pickup merge: the chorus's first line starts with the pickup notes
+ok   pickup own_new: the fragment is its own line, in the chorus
+ok   the song's last line is left out of both classes (final: the 3-note fragment; internal: 3 verse + 3 chorus lines)
+ok   note alone: r = last / median (incl. last)
+ok   rest clause, cap on rest: (1 + min(6, 4)) / 1
+ok   rest clause, cap on sum: min(1 + 6, 4) / 1
+ok   median includes last note: 4 / median(1,1,2,4) = 2.67; excludes: 4 / median(1,1,2) = 4
+ok   rest_to: up to the pickup (22 -> 30.5, capped 4) vs up to the downbeat (same cap here); next_sung counts the pickup
+ok   rest_to downbeat: rest 6 -> 8.5 (to pickup) is 2.5; to the downbeat at 12 is 6, capped 4
+ok   silence gap: a 4-quarter gap ends a block; empty_bar: it does not (no whole bar inside)
+ok   final_by label: silence does not end a section
+ok   boundary instance: Verse, Verse are two sections; name: one
+ok   sub-label section: Chorus >>Fadeout splits; ignore: one section
+ok   line_def lyric joins across a 2-beat rest until punctuation; rest cuts there
+ok   sung: a guitar lead with no syllable is not sung
+ok   graces keep: a 'Q' grace is a sung note; drop: it is left out
+ok   refrain chorus: a 'hook' is not a refrain; family: it is
+ok   arrival first_label: an unsung first chorus -> drops out; first_sung: the next sung chorus, E = both verses
+ok   e_scope previous_section: E = the last sung section only
+ok   refrain first: E empty, the song drops out
+ok   f_extent run: back-to-back choruses joined in F
+ok   pickup_to E: the 2-note pickup stays in E (14, 12); F: it moves (12, 14)
+ok   percentiles: numpy linear; W, Lo, Hi as defined  [{'W': 3.2, 'Lo': -1.6, 'Hi': 1.6}]
+ok   pct_method is passed to numpy (nearest differs from linear here)
+ok   weight duration: one long high note moves q90 up; note weighting does not
+ok   ties drop: n = 20; against: n = 30 and a larger p
+ok   P-b null (same pitch law in E and F): median W near 0  [median W +0.00, share W>0 0.45]
+ok   parser: J6 parse + lead alignment + sub-label marks  [labels ['intro', 'verse', 'fadeout'] sub [False, False, True]]
+ok   parser: the guitar intro (tie into bar 2 joined) is not sung; 7 sung notes, one of them a 'Q' grace read as timed (as parse() reads it)  [10 notes]
+ok   parser: lyric lines 'Hel-lo there.' (with its grace) and 'good bye now.' (the sub-label also cuts)
+ok   bench_ok: 4/4, key token -> accepted
+ok   classification and selection (the dry path) call no value function
+
+0 failure(s)

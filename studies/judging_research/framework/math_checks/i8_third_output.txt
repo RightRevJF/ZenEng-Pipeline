@@ -1,0 +1,19 @@
+i8_rhyme.py blob 65a9af735aceb364fd9f5b5d98fbf9a4815ed787
+selftest: 8 of 8 passed (made-up lines only)
+
+1. the 10:27 fault: XAXA XBXB (eight lines, one section)
+   lines 4 and 8 home (two periods): None
+   lines 4 and 8 on degree 2 (never home): None
+2. ABAB ABAB (eight lines), the A and C rhymes' first lines matched or not
+   rhymes' cadences matched, closes home: 0.6153846153846154
+   rhymes' cadences matched, never home: 0.6153846153846154
+   rhymes' cadences crossed, closes home: -0.23076923076923078
+   rhymes' cadences crossed, never home: -0.23076923076923078
+3. AABA (four lines): the first pair read, the close left out
+   matched: None  crossed: None
+4. AABB (couplets): no reading, as stated: None
+5. a rhyme left unanswered at the section's end (ABCA... ABAC): its group never closes None
+6. ABBA (four lines): the inner B pair is read (the A pair holds the close)
+   B matched: 1.0  B crossed: 0.0
+7. AABA with an unrhymed third line written as the page's example: AA's group closes at line 2, so no rhyme pair is left
+   AAXA: None  AABX: None

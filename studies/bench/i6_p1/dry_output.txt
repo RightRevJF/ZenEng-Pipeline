@@ -1,0 +1,15 @@
+I6 dry pass (structure only; lv8 at 803a4bb6; i6_align blob 1dee4b16fd64)
+pair   1: counted    | seam pair: at the place, a line's first or last note changed (and notes inside) | outside the place: a line's first or last note changed (and notes inside) | place lines = PLACES' named lines on both sides: yes (16 named)
+pair   2: counted    | seam pair: at the place, a line's first or last note changed (and notes inside) | outside the place: a line's first or last note changed (and notes inside) | place lines = PLACES' named lines on both sides: yes (16 named)
+pair   3: counted    | seam pair: at the place, a line's first or last note changed (and notes inside) | outside the place: a line's first or last note changed (and notes inside) | place lines = PLACES' named lines on both sides: yes (9 named)
+pair   8: counted    | seam pair: at the place, a line's first or last note changed (and notes inside) | outside the place: same pitches | place lines = PLACES' named lines on both sides: yes (3 named)
+pair  16: apart      | at the place: note count differs on a line, syllables the same (a melisma note added or removed) | outside the place: note count differs on a line, syllables the same (a melisma note added or removed) | place lines = PLACES' named lines on both sides: yes (32 named)
+pair  17: apart      | seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide) | outside the place: syllable count differs on a line (the page's C) | place lines = PLACES' named lines on both sides: yes (8 named)
+pair  18: apart      | at the place: syllable count differs on a line (the page's C) | outside the place: syllable count differs on a line (the page's C) | place lines = PLACES' named lines on both sides: yes (16 named)
+pair 18b: apart      | at the place: syllable count differs on a line (the page's C) | outside the place: syllable count differs on a line (the page's C) | place lines = PLACES' named lines on both sides: yes (24 named)
+pair  19: counted    | seam pair: at the place, a line's first or last note changed (and notes inside) | outside the place: same pitches | place lines = PLACES' named lines on both sides: yes (4 named)
+pair  20: apart      | seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide) | outside the place: syllable count differs on a line (the page's C) | place lines = PLACES' named lines on both sides: yes (12 named)
+pair  21: apart      | seam pair at the place, but outside it: syllable count differs on a line (the page's C) (ALIGN is song-wide) | outside the place: syllable count differs on a line (the page's C) | place lines = PLACES' named lines on both sides: yes (12 named)
+counts: apart 6, counted 5
+counted (seam pairs, before the 0.005 tie at the run): 5 of 11
+(the place-only filter, not the rule's: 8 of 11 counted)

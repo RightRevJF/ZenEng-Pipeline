@@ -1,0 +1,14 @@
+I5 dry pass (structure only; lv8 at 803a4bb6; i5_share blob 61e76991a632)
+pair   1: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (16 named)
+pair   2: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (16 named)
+pair   3: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (9 named)
+pair   8: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (3 named)
+pair  16: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (32 named)
+pair  17: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (8 named)
+pair  18: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (16 named)
+pair 18b: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (24 named)
+pair  19: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (4 named)
+pair  20: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (12 named)
+pair  21: apart          | tonal total differs (colour added or removed: the main effect) | line breaks equal | place lines = PLACES' named lines on both sides: yes (12 named)
+counts: apart 11
+counted (CO or AVOID): 0 of 11

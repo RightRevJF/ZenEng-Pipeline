@@ -1,0 +1,193 @@
+pab.py --dry: COUNTS ONLY. No D, W, Lo, Hi, range, ratio or pitch percentile is computed on any song.
+Hooktheory: not used. The bench's Hooktheory records have no words and no section names (every clip 'Clip n'; J4-oh), so neither rule runs there as written.
+As written: PA_AS_WRITTEN / PB_AS_WRITTEN in pab.py. Mended: P-a final_by=label, rest_clause=False; P-b refrain=family, arrival=first_sung (other options as written).
+CoCoPops files *.varms.hum: 100; parsed: 100; parse failures: 0 
+bench set (cocopops_to_record accepts): 77; refused: {'metre changes': 16, 'no key token': 1, 'metre 12/8': 6}
+lead spine aligned to parse()'s notes: 97 of 100 (fallback 'has a syllable' on: ['AnitaBaker_CaughtUpInTheRapture_1987.varms.hum', 'Level42_SomethingAboutYou_1986.varms.hum', 'WilsonPhillips_HoldOn_1990.varms.hum'])
+sub-label marks aligned: 100 of 100
+kern 'Q' grace notes read as timed notes by parse() (and by cocopops_to_record): 104 in 11 songs (aligned songs only) [('AndyGibb_ShadowDancing_1978', 14), ('CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971', 6), ('DarylHallAndJohnOates_KissOnMyList_1981', 5), ('DonnaSummer_LastDance_1978', 21), ('GratefulDead_SugarMagnolia_1973', 1), ('JimmyReed_BabyWhatYouWantMeToDo_1960', 2), ('LaVernBaker_ICriedATear_1959', 8), ('Oliver_GoodMorningStarshine_1969', 4), ('StevieB_BecauseILoveYou_1991', 30), ('TheBeatles_ComeTogether_1969', 9), ('TheShirelles_WillYouLoveMeTomorrow_1961', 4)]
+section labels as parse() reads them (lower case), marks over all 100 files [songs having it]:
+  chorus 298 [89], verse 279 [98], intro 92 [90], bridge 53 [40], interlude 52 [34], solo 49 [37], trans 43 [16], outro 41 [42], prechorus 24 [10], instrumental 13 [10], fadeout 8 [39], theme 4 [1], coda 4 [4], preverse 3 [3], transition 2 [1], introa 1 [1], introb 1 [1], modulation 1 [1]
+  sub-labels (*>Label>>x): fadeout 31, interlude 2, outro 1
+  labels in the refrain family other than 'chorus': none
+songs with no sung note: 0 []
+
+===== corpus: bench (77): 77 songs =====
+P-a: qualifying songs (>= 2 section-final and >= 4 section-internal lines of >= 3 notes; song's last line left out)
+  AS WRITTEN                                              qualifying  73; lines kept 2670, final 695, internal 1917, pickups 192
+  MENDED (label change only, note alone)                  qualifying  71; lines kept 2670, final 415, internal 2197, pickups 192
+  as written, sung=syl                                    qualifying  73; lines kept 2670, final 695, internal 1917, pickups 192
+  as written, graces=drop                                 qualifying  73; lines kept 2667, final 695, internal 1914, pickups 192
+  as written, line_def=rest                               qualifying  76; lines kept 2712, final 863, internal 1786, pickups 193
+  as written, boundary=name                               qualifying  73; lines kept 2653, final 671, internal 1924, pickups 176
+  as written, sublabels=ignore                            qualifying  73; lines kept 2662, final 681, internal 1922, pickups 189
+  as written, pickup=merge                                qualifying  73; lines kept 2613, final 721, internal 1832, pickups 192
+  as written, pickup=own_new                              qualifying  73; lines kept 2670, final 714, internal 1898, pickups 192
+  as written, final_by=label                              qualifying  71; lines kept 2670, final 415, internal 2197, pickups 192
+  as written, silence_def=empty_bar                       qualifying  74; lines kept 2670, final 537, internal 2075, pickups 192
+  as written, drop_short=before                           qualifying  74; lines kept 2670, final 836, internal 1757, pickups 192
+  mended, sung=syl                                        qualifying  71; lines kept 2670, final 415, internal 2197, pickups 192
+  mended, graces=drop                                     qualifying  71; lines kept 2667, final 415, internal 2194, pickups 192
+  mended, line_def=rest                                   qualifying  74; lines kept 2712, final 453, internal 2196, pickups 193
+  mended, boundary=name                                   qualifying  71; lines kept 2653, final 380, internal 2215, pickups 176
+  mended, sublabels=ignore                                qualifying  71; lines kept 2662, final 395, internal 2208, pickups 189
+  mended, pickup=merge                                    qualifying  74; lines kept 2613, final 451, internal 2102, pickups 192
+  mended, pickup=own_new                                  qualifying  73; lines kept 2670, final 446, internal 2166, pickups 192
+  mended, final_by=label_or_silence                       qualifying  73; lines kept 2670, final 695, internal 1917, pickups 192
+  mended, silence_def=empty_bar                           qualifying  71; lines kept 2670, final 415, internal 2197, pickups 192
+  mended, drop_short=before                               qualifying  75; lines kept 2670, final 532, internal 2061, pickups 192
+  (options changing values only, not counts: ['cap_on', 'median_incl_last', 'rest_clause', 'rest_to'])
+P-b: qualifying songs (>= 12 notes in E and in F; refrain-first songs drop out)
+  AS WRITTEN                                              qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  MENDED (Chorus family, first sung chorus)               qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, sung=syl                                    qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, graces=drop                                 qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, line_def=rest                               qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, boundary=name                               qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, sublabels=ignore                            qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, refrain=family                              qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, arrival=first_sung                          qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, f_extent=run                                qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, e_scope=previous_section                    qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  as written, pickup_to=F                                 qualifying  64; {'E under 12': 5, 'no refrain': 5, 'ok': 64, 'refrain first (E empty)': 3}
+  mended, sung=syl                                        qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, graces=drop                                     qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, line_def=rest                                   qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, boundary=name                                   qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, sublabels=ignore                                qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, refrain=chorus                                  qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, arrival=first_label                             qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, f_extent=run                                    qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, e_scope=previous_section                        qualifying  62; {'E under 12': 5, 'F under 12': 2, 'no refrain': 5, 'ok': 62, 'refrain first (E empty)': 3}
+  mended, pickup_to=F                                     qualifying  64; {'E under 12': 5, 'no refrain': 5, 'ok': 64, 'refrain first (E empty)': 3}
+  (options changing values only, not counts: ['pct_method', 'ties', 'weight'])
+
+===== corpus: all (100): 100 songs =====
+P-a: qualifying songs (>= 2 section-final and >= 4 section-internal lines of >= 3 notes; song's last line left out)
+  AS WRITTEN                                              qualifying  95; lines kept 3521, final 867, internal 2578, pickups 258
+  MENDED (label change only, note alone)                  qualifying  93; lines kept 3521, final 527, internal 2918, pickups 258
+  as written, sung=syl                                    qualifying  95; lines kept 3521, final 867, internal 2578, pickups 258
+  as written, graces=drop                                 qualifying  95; lines kept 3518, final 867, internal 2575, pickups 258
+  as written, line_def=rest                               qualifying  96; lines kept 3333, final 1073, internal 2179, pickups 248
+  as written, boundary=name                               qualifying  94; lines kept 3501, final 831, internal 2594, pickups 238
+  as written, sublabels=ignore                            qualifying  95; lines kept 3514, final 852, internal 2585, pickups 255
+  as written, pickup=merge                                qualifying  96; lines kept 3468, final 899, internal 2490, pickups 258
+  as written, pickup=own_new                              qualifying  96; lines kept 3521, final 886, internal 2559, pickups 258
+  as written, final_by=label                              qualifying  93; lines kept 3521, final 527, internal 2918, pickups 258
+  as written, silence_def=empty_bar                       qualifying  96; lines kept 3521, final 679, internal 2766, pickups 258
+  as written, drop_short=before                           qualifying  97; lines kept 3521, final 1035, internal 2386, pickups 258
+  mended, sung=syl                                        qualifying  93; lines kept 3521, final 527, internal 2918, pickups 258
+  mended, graces=drop                                     qualifying  93; lines kept 3518, final 527, internal 2915, pickups 258
+  mended, line_def=rest                                   qualifying  93; lines kept 3333, final 578, internal 2674, pickups 248
+  mended, boundary=name                                   qualifying  92; lines kept 3501, final 475, internal 2950, pickups 238
+  mended, sublabels=ignore                                qualifying  93; lines kept 3514, final 505, internal 2932, pickups 255
+  mended, pickup=merge                                    qualifying  97; lines kept 3468, final 575, internal 2814, pickups 258
+  mended, pickup=own_new                                  qualifying  96; lines kept 3521, final 565, internal 2880, pickups 258
+  mended, final_by=label_or_silence                       qualifying  95; lines kept 3521, final 867, internal 2578, pickups 258
+  mended, silence_def=empty_bar                           qualifying  93; lines kept 3521, final 527, internal 2918, pickups 258
+  mended, drop_short=before                               qualifying  98; lines kept 3521, final 670, internal 2751, pickups 258
+  (options changing values only, not counts: ['cap_on', 'median_incl_last', 'rest_clause', 'rest_to'])
+P-b: qualifying songs (>= 12 notes in E and in F; refrain-first songs drop out)
+  AS WRITTEN                                              qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  MENDED (Chorus family, first sung chorus)               qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, sung=syl                                    qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, graces=drop                                 qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, line_def=rest                               qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, boundary=name                               qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, sublabels=ignore                            qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, refrain=family                              qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, arrival=first_sung                          qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, f_extent=run                                qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  as written, e_scope=previous_section                    qualifying  77; {'E under 12': 6, 'F under 12': 3, 'no refrain': 11, 'ok': 77, 'refrain first (E empty)': 3}
+  as written, pickup_to=F                                 qualifying  80; {'E under 12': 5, 'F under 12': 1, 'no refrain': 11, 'ok': 80, 'refrain first (E empty)': 3}
+  mended, sung=syl                                        qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, graces=drop                                     qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, line_def=rest                                   qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, boundary=name                                   qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, sublabels=ignore                                qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, refrain=chorus                                  qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, arrival=first_label                             qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, f_extent=run                                    qualifying  78; {'E under 12': 5, 'F under 12': 3, 'no refrain': 11, 'ok': 78, 'refrain first (E empty)': 3}
+  mended, e_scope=previous_section                        qualifying  77; {'E under 12': 6, 'F under 12': 3, 'no refrain': 11, 'ok': 77, 'refrain first (E empty)': 3}
+  mended, pickup_to=F                                     qualifying  80; {'E under 12': 5, 'F under 12': 1, 'no refrain': 11, 'ok': 80, 'refrain first (E empty)': 3}
+  (options changing values only, not counts: ['pct_method', 'ties', 'weight'])
+
+===== per song, bench set: P-a lines (kept / final / internal / pickup fragments) and P-b notes (E / F, status) =====
+song                                             | Pa as written       | Pa mended           | Pb as written                | Pb mended
+AnitaBaker_CaughtUpInTheRapture_1987             |  37/ 8/ 28/ 4 Q     |  37/ 8/ 28/ 4 Q     | E 105 F  37 Q                | E 105 F  37 Q
+AnneMurray_LoveSong_1974                         |  28/ 7/ 20/ 0 Q     |  28/ 4/ 23/ 0 Q     | E  64 F  49 Q                | E  64 F  49 Q
+BachmanTurnerOverdrive_RollOnDownTheHighway_1975 |  52/19/ 33/ 1 Q     |  52/ 6/ 46/ 1 Q     | E  84 F  13 Q                | E  84 F  13 Q
+BillyIdol_WhiteWedding_1983                      |  37/17/ 19/ 1 Q     |  37/ 3/ 33/ 1 Q     | E   0 F   0 no refrain       | E   0 F   0 no refrain
+BobSeger_LikeARock_1986                          |  56/10/ 46/ 4 Q     |  56/ 6/ 50/ 4 Q     | E 112 F  38 Q                | E 112 F  38 Q
+BruceSpringsteen_MyHometown_1985                 |  36/ 8/ 27/ 7 Q     |  36/ 4/ 31/ 7 Q     | E  66 F  21 Q                | E  66 F  21 Q
+Chicago_25Or6To4_1970                            |  20/17/  3/ 1 -     |  20/ 5/ 15/ 1 Q     | E  33 F  15 Q                | E  33 F  15 Q
+CliffRichard_WeDontTalkAnymore_1979              |  31/14/ 17/ 4 Q     |  31/ 7/ 24/ 4 Q     | E 104 F  28 Q                | E 104 F  28 Q
+Commodores_Nightshift_1985                       |  63/17/ 45/ 5 Q     |  63/ 6/ 56/ 5 Q     | E  88 F  76 Q                | E  88 F  76 Q
+CorneliusBrothersAndSisterRose_TreatHerLikeALady |  42/ 9/ 32/ 6 Q     |  42/ 8/ 33/ 6 Q     | E  38 F  43 Q                | E  38 F  43 Q
+Cream_SunshineOfYourLove_1968                    |  26/ 9/ 16/ 3 Q     |  26/ 4/ 21/ 3 Q     | E  50 F  28 Q                | E  50 F  28 Q
+CreedenceClearwaterRevival_BadMoonRising_1969    |  24/13/ 10/ 1 Q     |  24/ 3/ 20/ 1 Q     | E  31 F  22 Q                | E  31 F  22 Q
+CultureClub_KarmaChameleon_1984                  |  44/ 8/ 35/ 3 Q     |  44/ 7/ 36/ 3 Q     | E  61 F  54 Q                | E  61 F  54 Q
+CyndiLauper_TheGooniesRGoodEnough_1985           |  42/ 8/ 33/ 4 Q     |  42/ 6/ 35/ 4 Q     | E  54 F  29 Q                | E  54 F  29 Q
+DarylHallAndJohnOates_KissOnMyList_1981          |  69/14/ 55/ 5 Q     |  69/ 6/ 63/ 5 Q     | E 113 F  43 Q                | E 113 F  43 Q
+DepecheMode_WorldInMyEyes_1990                   |  32/16/ 15/ 0 Q     |  32/ 6/ 25/ 0 Q     | E 103 F  16 Q                | E 103 F  16 Q
+DonnaSummer_LastDance_1978                       |  41/ 4/ 36/ 3 Q     |  41/ 3/ 37/ 3 Q     | E  82 F  32 Q                | E  82 F  32 Q
+Donovan_SunshineSuperman_1966                    |  35/ 9/ 25/ 0 Q     |  35/ 7/ 27/ 0 Q     | E  50 F  33 Q                | E  50 F  33 Q
+DuranDuran_IsThereSomethingIShouldKnow_1983      |  32/ 8/ 23/ 0 Q     |  32/ 7/ 24/ 0 Q     | E 110 F  37 Q                | E 110 F  37 Q
+EricClapton_LayDownSally_1978                    |  28/14/ 13/ 1 Q     |  28/ 6/ 21/ 1 Q     | E  42 F  43 Q                | E  42 F  43 Q
+EricClapton_LetItRain_1972                       |  16/ 7/  8/ 4 Q     |  16/ 7/  8/ 4 Q     | E  38 F  27 Q                | E  38 F  27 Q
+GeorgeHarrison_CrackerboxPalace_1977             |  42/12/ 30/ 7 Q     |  42/ 9/ 33/ 7 Q     | E  34 F  38 Q                | E  34 F  38 Q
+GeorgeHarrison_GotMyMindSetOnYou_1988            |  35/14/ 20/ 2 Q     |  35/13/ 21/ 2 Q     | E   4 F  34 E under 12       | E   4 F  34 E under 12
+GloriaGaynor_NeverCanSayGoodbye_1975             |  17/ 7/  9/ 1 Q     |  17/ 7/  9/ 1 Q     | E  97 F  40 Q                | E  97 F  40 Q
+HarryChapin_SundayMorningSunshine_1972           |  41/ 7/ 34/ 4 Q     |  41/ 3/ 38/ 4 Q     | E  90 F  38 Q                | E  90 F  38 Q
+Heart_WhoWillYouRunTo_1987                       |  34/ 5/ 28/ 0 Q     |  34/ 4/ 29/ 0 Q     | E  79 F  41 Q                | E  79 F  41 Q
+JFrankWilsonAndTheCavaliers_LastKiss_1964        |  33/ 5/ 27/ 6 Q     |  33/ 5/ 27/ 6 Q     | E   1 F  40 E under 12       | E   1 F  40 E under 12
+JamesBrown_ColdSweatPart1_1967                   |  19/ 9/  9/ 3 Q     |  19/ 1/ 17/ 3 -     | E  56 F  36 Q                | E  56 F  36 Q
+JimmyReed_BabyWhatYouWantMeToDo_1960             |  14/ 3/ 10/ 3 Q     |  14/ 2/ 11/ 3 Q     | E   0 F   0 no refrain       | E   0 F   0 no refrain
+JohnnyCash_IGotStripes_1959                      |  17/13/  3/ 5 -     |  17/ 4/ 12/ 5 Q     | E  46 F  37 Q                | E  46 F  37 Q
+JohnnyHorton_JohnnyReb_1959                      |  29/ 5/ 23/ 5 Q     |  29/ 5/ 23/ 5 Q     | E   1 F  18 E under 12       | E   1 F  18 E under 12
+JuiceNewton_QueenOfHearts_1981                   |  45/12/ 32/ 0 Q     |  45/ 8/ 36/ 0 Q     | E  59 F  60 Q                | E  59 F  60 Q
+LesleyGore_CaliforniaNights_1967                 |  25/ 6/ 18/ 1 Q     |  25/ 6/ 18/ 1 Q     | E  39 F  47 Q                | E  39 F  47 Q
+Level42_SomethingAboutYou_1986                   |  12/ 5/  6/ 1 Q     |  12/ 5/  6/ 1 Q     | E  67 F  29 Q                | E  67 F  29 Q
+LindaRonstadt_WhenWillIBeLoved_1975              |  22/13/  8/ 0 Q     |  22/ 3/ 18/ 0 Q     | E   0 F  35 refrain first (E empty) | E   0 F  35 refrain first (E empty)
+LynyrdSkynyrd_SweetHomeAlabama_1974              |  27/14/ 13/ 1 Q     |  27/ 6/ 21/ 1 Q     | E  79 F  25 Q                | E  79 F  25 Q
+NakedEyes_AlwaysSomethingThereToRemindMe_1983    |  42/21/ 20/ 3 Q     |  42/ 7/ 34/ 3 Q     | E  44 F  19 Q                | E  44 F  19 Q
+Oliver_GoodMorningStarshine_1969                 |  45/ 8/ 37/ 1 Q     |  45/ 4/ 41/ 1 Q     | E  87 F  58 Q                | E  87 F  58 Q
+OtisRedding_TheDockOfTheBay_1968                 |  31/ 6/ 24/ 3 Q     |  31/ 6/ 24/ 3 Q     | E  46 F  48 Q                | E  46 F  48 Q
+PatBenatar_Heartbreaker_1980                     |  51/ 0/ 50/ 3 -     |  51/ 0/ 50/ 3 -     | E  68 F  35 Q                | E  68 F  35 Q
+PaulMcCartneyAndWings_MyLove_1973                |  22/ 6/ 15/ 4 Q     |  22/ 6/ 15/ 4 Q     | E  34 F  11 F under 12       | E  34 F  11 F under 12
+PaulMcCartney_MaybeImAmazed_1977                 |  33/ 5/ 27/ 0 Q     |  33/ 3/ 29/ 0 Q     | E  57 F  70 Q                | E  57 F  70 Q
+PeggyLee_Fever_1958                              |  59/ 9/ 49/ 1 Q     |  59/ 7/ 51/ 1 Q     | E  40 F  26 Q                | E  40 F  26 Q
+PetShopBoys_AlwaysOnMyMind_1988                  |  52/ 8/ 43/ 1 Q     |  52/ 8/ 43/ 1 Q     | E  30 F  32 Q                | E  30 F  32 Q
+PeterGabriel_ShockTheMonkey_1982                 |  46/18/ 28/ 3 Q     |  46/ 0/ 46/ 3 -     | E  39 F  21 Q                | E  39 F  21 Q
+PhilCollins_TwoHearts_1989                       |  42/ 7/ 35/ 5 Q     |  42/ 7/ 35/ 5 Q     | E  64 F  22 Q                | E  64 F  22 Q
+PinkFloyd_AnotherBrickInTheWall_1980             |  18/ 9/  8/ 0 Q     |  18/ 3/ 14/ 0 Q     | E  39 F  24 Q                | E  39 F  24 Q
+RickJames_SuperFreak_1981                        |  19/ 7/ 11/ 2 Q     |  19/ 7/ 11/ 2 Q     | E  69 F  28 Q                | E  69 F  28 Q
+SimonAndGarfunkel_AHazyShadeOfWinter_1966        |  44/ 9/ 34/ 2 Q     |  44/ 5/ 38/ 2 Q     | E  32 F  13 Q                | E  32 F  13 Q
+SimonAndGarfunkel_MrsRobinson_1968               |  30/18/ 12/ 4 Q     |  30/ 5/ 25/ 4 Q     | E  39 F  41 Q                | E  39 F  41 Q
+StephanieMills_NeverKnewLoveLikeThisBefore_1980  |  44/ 7/ 36/ 0 Q     |  44/ 4/ 39/ 0 Q     | E  88 F  42 Q                | E  88 F  42 Q
+SteveMillerBand_RocknMe_1976                     |  38/10/ 27/ 4 Q     |  38/10/ 27/ 4 Q     | E 103 F  32 Q                | E 103 F  32 Q
+StevieB_BecauseILoveYou_1991                     |  20/ 5/ 14/ 3 Q     |  20/ 5/ 14/ 3 Q     | E  64 F  55 Q                | E  64 F  55 Q
+The5thDimension_IfICouldReachYou_1972            |  20/ 7/ 12/ 1 Q     |  20/ 5/ 14/ 1 Q     | E  46 F  45 Q                | E  46 F  45 Q
+TheBeatles_AHardDaysNight_1964                   |  45/ 8/ 36/ 4 Q     |  45/ 7/ 37/ 4 Q     | E   3 F  54 E under 12       | E   3 F  54 E under 12
+TheBeatles_ComeTogether_1969                     |  28/12/ 15/ 4 Q     |  28/ 7/ 20/ 4 Q     | E 107 F   9 F under 12       | E 107 F   9 F under 12
+TheBeatles_Help_1965                             |  42/12/ 30/ 0 Q     |  42/ 6/ 36/ 0 Q     | E  74 F  46 Q                | E  74 F  46 Q
+TheBeatles_ObLaDiObLaDa_1976                     |  52/10/ 41/ 7 Q     |  52/10/ 41/ 7 Q     | E  46 F  35 Q                | E  46 F  35 Q
+TheChiffons_HesSoFine_1963                       |  31/ 4/ 26/ 3 Q     |  31/ 4/ 26/ 3 Q     | E   0 F   0 no refrain       | E   0 F   0 no refrain
+TheCrystals_HesARebel_1962                       |  58/ 2/ 56/ 0 Q     |  58/ 2/ 56/ 0 Q     | E  79 F  92 Q                | E  79 F  92 Q
+TheEagles_AlreadyGone_1974                       |  45/10/ 35/ 5 Q     |  45/ 7/ 38/ 5 Q     | E  69 F  33 Q                | E  69 F  33 Q
+TheEverlyBrothers_BirdDog_1958                   |  34/ 8/ 26/ 0 Q     |  34/ 5/ 29/ 0 Q     | E  81 F  61 Q                | E  81 F  61 Q
+TheEverlyBrothers_WalkRightBack_1961             |  13/ 5/  8/ 2 Q     |  13/ 1/ 12/ 2 -     | E   0 F   0 no refrain       | E   0 F   0 no refrain
+TheHollies_CarrieAnne_1967                       |  29/ 8/ 20/ 2 Q     |  29/ 8/ 20/ 2 Q     | E  75 F  34 Q                | E  75 F  34 Q
+TheKendalls_HeavensJustASinAway_1977             |  55/ 6/ 48/ 2 Q     |  55/ 6/ 48/ 2 Q     | E   0 F  66 refrain first (E empty) | E   0 F  66 refrain first (E empty)
+TheLas_ThereSheGoes_1991                         |  15/ 7/  7/ 1 Q     |  15/ 6/  8/ 1 Q     | E   0 F   3 refrain first (E empty) | E   0 F   3 refrain first (E empty)
+TheMeters_LookKaPyPy_1970                        |   4/ 3/  0/ 0 -     |   4/ 3/  0/ 0 -     | E   0 F   0 no refrain       | E   0 F   0 no refrain
+TheRembrandts_Someone_1991                       |  30/ 8/ 21/ 6 Q     |  30/ 8/ 21/ 6 Q     | E  96 F  42 Q                | E  96 F  42 Q
+TheRollingStones_WildHorses_1971                 |  22/ 9/ 12/ 0 Q     |  22/ 6/ 15/ 0 Q     | E  45 F  23 Q                | E  45 F  23 Q
+TheRonettes_BeMyBaby_1963                        |  36/ 4/ 31/ 2 Q     |  36/ 3/ 32/ 2 Q     | E  53 F  29 Q                | E  53 F  29 Q
+TheShirelles_WillYouLoveMeTomorrow_1961          |  22/ 7/ 14/ 3 Q     |  22/ 5/ 16/ 3 Q     | E  21 F  20 Q                | E  21 F  20 Q
+TheTurtles_HappyTogether_1967                    |  51/ 9/ 41/ 1 Q     |  51/ 9/ 41/ 1 Q     | E  82 F  34 Q                | E  82 F  34 Q
+UB40_RedRedWine_1984                             |  24/ 2/ 22/ 5 Q     |  24/ 1/ 23/ 5 -     | E   2 F  26 E under 12       | E   2 F  26 E under 12
+VanHalen_WhenItsLove_1988                        |  26/ 8/ 17/ 2 Q     |  26/ 4/ 21/ 2 Q     | E  39 F  24 Q                | E  39 F  24 Q
+VillagePeople_InTheNavy_1979                     |  45/ 7/ 37/ 0 Q     |  45/ 4/ 40/ 0 Q     | E  80 F  60 Q                | E  80 F  60 Q
+Whitesnake_HereIGoAgain_1987                     |  47/14/ 32/ 6 Q     |  47/ 6/ 40/ 6 Q     | E 111 F  51 Q                | E 111 F  51 Q
+WilsonPhillips_HoldOn_1990                       |  57/ 6/ 51/ 1 Q     |  57/ 5/ 52/ 1 Q     | E  66 F  92 Q                | E  66 F  92 Q
