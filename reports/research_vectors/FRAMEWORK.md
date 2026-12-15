@@ -2,7 +2,7 @@
 
 # FRAMEWORK. One listener, five axioms: what follows, what does not, and the first new prediction
 
-*Kept and amended each wake; each amendment is dated at the foot. Version 1, 15 Dec 2026.*
+*Kept and amended each wake; each amendment is dated at the foot. Version 2, 15 Dec 2026.*
 
 ## The axioms (stated once)
 - **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections) using speech's cues for units and their prominence:
@@ -32,6 +32,7 @@
 | **I4: the title is prepared before it arrives** | F5, F3 | **Derived, given F5** | A known arrival is rewarded; knowledge of it comes from the song's own stored past. I4's beat count also needs the additivity premise (I4_CHECK B), which F5 does not give: **F5 derives the share, not the count.** |
 | **I5: words and tune take turns** | F2 | **Derived** | Syntactic and tonal integration share one resource. The rearrangement optimum follows (I5_CHECK A). |
 | **I6: the tune marks its own lines** | F1 | **Derived, weakly** | Units are found where transitional probability dips (Saffran et al. 1996, an F1 cue for segmentation). Its law's "more" is not bounded by F1. |
+| **DOWNBEAT_FIT, HELD_FIT** (nets: shares of chord tones on downbeats and held notes; "higher is not better") | F4 | **The floor derived; "not higher" not derivable** | A tonal frame is inferred from the stable tones the signal gives at its strong moments, so a build with almost none on downbeats or held notes leaves the frame unset (F4). Nothing in F1 to F5 costs a song for too many, so the note that higher is not better (fix 432) is a separate fact. |
 | **M1: spread the early returns** | F3 | **Derived** | M1's steps are F3's. |
 | **M2: CARRY, a few units each returning near n\*** | F3, F5 | **Derived** | What is held is the value (F5); F3 gives the optimum. |
 | **M3: every scale near n\*** | F3, F1 | **Derived** | F1 gives units at every scale, and F3's n* does not depend on the unit's length. |
@@ -52,5 +53,13 @@ None of the items above states this. It follows from F4 by the same step that de
   - **Kill:** the fixed form reads no lower in 3/4 and 6/8 than in 4/4 (difference at or below 0.01), or the metre-scaled form still reads lower there by as much.
 - **Why it matters to the engine:** the writer's 3/4 and 6/8 songs (the banked test lyrics, song 79's rolling 6/8) are read against a constant made for 4/4.
 
+## The second new prediction: final lengthening grows with the boundary's level
+- **Derived from F1.** In speech, pre-boundary lengthening grows with the strength of the boundary: more before an intonational phrase break than before a smaller break, and more there than at a word's end (Wightman et al. 1992). If a song is decoded as speech is, its units' ends carry the same ladder.
+- **So:** the last sung note of a **section** is lengthened more, against its line's median, than the last note of a line inside the section. A line's last note is lengthened more than the last note of a half-line, a word group ending inside the line.
+- **Not stated by any item held.** LINE_END_HOLD reads one level, with one threshold (1.5).
+- **Prediction, before any reading:** on held records where LINE_END_HOLD passed away from home (Hooktheory, CoCoPops), the ratio (last note ÷ line median) is larger at section-final lines than at section-internal lines, within song. **Kill:** the within-song difference is at or below zero. Fewer than 30 songs with two or more sections is under power, and no pass.
+- **What it would give the engine:** a ladder (half-line, line, section) in place of one threshold, read from F1, not from songs.
+
 ## Amendments
 - 15 Dec, version 1: axioms F1 to F5; fourteen items placed: twelve derived (four of them under a stated condition), SUPPORT derived in form but not in its constant, PART_MOTION not derivable, and PROSODY_FIT's first form contradicted; first new prediction.
+- 15 Dec, version 2: DOWNBEAT_FIT and HELD_FIT placed (the floor derived from F4; "not higher" not derivable); second new prediction (final lengthening grows with the boundary's level, F1).
