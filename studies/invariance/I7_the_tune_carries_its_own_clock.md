@@ -2,6 +2,10 @@
 
 **Mantra: engine checked** (Luthier v56, converted and searched: no Povel, no Essens, no clock induction; syncopation is read on the drums (Window 47, Witek's inverted U) and as stress against beat for the words (STRESS_BEAT, PR03). TRIED.md on research-vectors: the arena's "on-beat rhythm surprise" failed against popularity; PR07, the beat entrained, was struck because the band holds the beat. Nothing reads whether the **sung line alone** induces its own metre); **goal** (what the better of two sound songs has more of, against a work-level yardstick, P1 first); **mathematics first** (no song opened; `i7_clock.py` runs on made-up lines only). Research vectors' derivations not read for this page.
 
+## Self-check, 14 Dec 20:22, before anyone has read it and before any reading
+On a made-up probe, a line of plain half notes in 4/4 read CE 0.567 at the quarter-note beat: every other tick fell between onsets and was charged as silence. It read worse than a line of anticipations (0.321), though half notes are the plainest metre there is. **Mended:** CE is read at each level of the declared metre (4/4: quarter, half, bar; 3/4: quarter, bar; 6/8: dotted quarter, bar), one level for the whole song, and the least is taken. The half notes now read 0.188 at the half-note level. Selftest 6 of 6.
+**A limit, stated:** Povel and Essens' rules accent only the ends of a run of equal intervals, so a long steady run (even quarters) reads middling (0.19 to 0.22) at every level. That is the model as published; a checker may judge whether it bears on sung lines.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's sung line, heard alone, beats its own time.** The notes a listener hears as accented fall on the song's beats, so a voice singing it unaccompanied still carries the metre. I1 found the same for key: a tune sung alone must carry its own frame. I1 left the time frame open for want of a listener model with constants. Povel and Essens' clock model is that model.
 
@@ -25,7 +29,7 @@
 
 ## The quantity (coded in `i7_clock.py`; selftest 5 of 5 on made-up lines)
 - **Input:** the sung notes' onsets (in beats from the first downbeat) and lines, and the clock's period (1 for a quarter beat; 1.5 for a dotted-quarter beat in 6/8).
-- **Per line:** accents, C and ticks. **Per song:** CE = Σ C/(4 Σ ticks). RANK (a print): the declared phase's place among the four quarter-beat phases.
+- **Per line:** accents, C and ticks. **Per song:** CE = Σ C/(4 Σ ticks) at each level of the declared metre, and the least of these (mended 14 Dec). RANK (a print): the declared phase's place among the four quarter-beat phases.
 - **Checked on made-up lines** (4/4, quarter beat):
   - runs of three with their accented ends on every beat: CE 0, RANK 1;
   - the same pushed an eighth late: CE 0.571, RANK 2;

@@ -17,8 +17,10 @@ Per line, on its own onsets (a line sung alone, I1's axiom 7):
   C        sum over ticks: W = 4 if no tone begins there, 1 if an unaccented tone does, 0 if an
            accented tone does
   CE       C / (W * ticks): the line's counter-evidence against the declared clock, 0 to 1
-Per song: CE = sum C / (W * sum ticks). RANK (a print): the declared phase's place among the clock's
-phases by C, 1 the best.
+Per song: CE at a level = sum C / (W * sum ticks). CE = the least over the declared metre's levels
+(mended 14 Dec, self-check: e.g. 4/4 [1, 2, 4], 3/4 [1, 3], 6/8 [1.5, 3]; one level for the whole
+song), since a line of half notes reads as silence on every other quarter-note tick. RANK (a print):
+the declared phase's place among four phases, at the beat level.
 """
 import math
 
@@ -59,6 +61,16 @@ def line_counter(onsets, period, phase=0.0):
         T += 1
         t += period
     return C, T
+
+
+def song_ce_levels(notes, levels):
+    """CE = the least over the declared metre's levels (periods in beats, each phased at the downbeat)."""
+    reads = {lv: song_ce(notes, lv) for lv in levels}
+    best = min(levels, key=lambda lv: reads[lv]["CE"] if reads[lv]["CE"] is not None else 2)
+    out = dict(reads[best])
+    out["level"] = best
+    out["RANK"] = reads[levels[0]]["RANK"]
+    return out
 
 
 def song_ce(notes, period):
@@ -114,7 +126,13 @@ def selftest():
     # 5. a long held note over beats reads as silence at those ticks (an onset model)
     held = _line([0, 1, 2, 6, 7], 0)
     assert song_ce(held, 1.0)["CE"] > 0
-    print("selftest: 5 of 5 passed (made-up lines only)")
+    # 6. the self-check's fault, mended: half notes in 4/4 read better at the half-note level than at
+    #    the quarter (where every other tick is silence), and the song reads at its best level
+    halves = _line([0, 2, 4, 6, 8, 10, 12, 14], 0)
+    q = song_ce(halves, 1.0)["CE"]
+    m = song_ce_levels(halves, [1.0, 2.0, 4.0])
+    assert m["CE"] < q and m["level"] == 2.0, (m, q)
+    print("selftest: 6 of 6 passed (made-up lines only)")
 
 
 if __name__ == "__main__":
