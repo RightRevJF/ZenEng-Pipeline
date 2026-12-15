@@ -41,7 +41,7 @@ design = dict(
     form=form, key={"start": "G major", "turns": [], "note": "design 5: G major"},
     tempo=[{"from": "start", "quarter": 84}], dynamics=[{"section": s, "mark": m} for s, m in
         [("Intro", "p"), ("Verse 1", "p"), ("Verse 2", "mp"), ("Verse 3", "mp"), ("Verse 4", "p"), ("Verse 5", "mf"), ("Outro", "pp")]],
-    summit=dict(section="Verse 5", line=8, word="bell", pitch=N(74), once=True, why="designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held"),
+    summit=dict(section="Verse 5", line=8, word="bell", pitch=N(74), once=True, hold={"hold_eighths": 3}, why="designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held a full beat (three eighths, a dotted quarter in 6/8; 749.320, build 2)"),
     line_ends="hold",      # design 3: each line's last word held, like an oar lifted (749.319)
     aimed=aimed, fresh=fresh, players=players, parts_mode="song",
     turn=dict(section="Verse 5", kind="the guitar's figure becomes struck, ringing chords", why="design 4: the turn at Verse 5, one change of a kind not heard at any earlier boundary"),
