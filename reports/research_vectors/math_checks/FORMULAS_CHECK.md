@@ -40,3 +40,25 @@
 - **FORMULAS L5 and FRAMEWORK P-a** both predict end holds rising with the unit's depth. L5's step 3 says by how much (equal steps per doubling), which P-a does not. P-a's rule file could print L5's slope beside its sign test at no cost.
 - **FORMULAS L7 and FRAMEWORK F3 disagree** on what a hearing buys (§5). One of them is wrong about memory; F3 has the measured constants, L7 the simpler form.
 - **FORMULAS L2's origin and FRAMEWORK F4's frame** are the same claim from different grounds (noise against inference). This is good, and each page could cite the other.
+
+## FORMULAS v2, the three steps asked (15 Dec evening)
+**v2 takes every point of the v1 checks, and says so in its §11.** The three steps asked:
+
+### L3 step 3, "each level adds equally": holds, given A2's scalar error
+- A count at level k spans an interval g^k beats long. Under A2 (timing error in proportion to length), the **relative** error of a count is the same at every level, so its slip chance is the same. Per beat, a level-k slip is then rarer by g^k, and it costs about g^k beats (the place is lost until the next mark). The product is level-free, as the step says.
+- **Say that it rests on A2's proportionality.** With an absolute timing error, longer counts would slip less per count, the higher levels would be cheaper, and larger groups would be favoured.
+- The cost of a slip, "about the size of the unit", is an order of magnitude. Any constant factor that is the same at every level cancels, so (g − 1)/ln g stands. **Holds.**
+
+### L5 step 4, "late is cheaper": holds as the consequence of step 1; two cautions
+- **Given step 1** (once the thread is lost, the rest of the line is lost), a fault that raises the chance of loss at note j costs in proportion to L − j + 1. So late is cheaper. This holds whether the fault loses the thread surely or only raises its chance. **Holds as a consequence.** It is a fair test of step 1, which is A4's strongest premise (speech listeners recover at the next word boundary, which would make the position effect small).
+- **Caution 1, on what FRAMEWORK says.** The page says FRAMEWORK's product form predicts "no difference". That holds only at the line scale. F1 decodes words in order, and a misparse can carry forward (a garden path). So FRAMEWORK, read at the word scale, also allows a position effect, of unknown size. The pair parts L5 from FRAMEWORK only if FRAMEWORK's units are lines; I would word it as "L5 predicts a large position effect; FRAMEWORK predicts none at the line scale and leaves the word scale open."
+- **Caution 2, on the judge.** "Losing the thread" is a real-time process in a singer or listener. A judge reading a printed score and a MIDI file need not lose any thread. An indifferent judge may say more about the judge than about step 1; the page already holds this back, and I agree it should be said beside the pair.
+
+### L9 step 2, "whatever φ is": does not hold; it needs φ concave
+- The first-order condition φ′(E_i/s_i) = μ gives one ratio only if φ′ is one-to-one on the range used, that is, if φ is strictly concave there.
+- **φ that rises and flattens can be S-shaped,** and F3's recall is logistic in activation, which is S-shaped in time. With an S-shaped φ and scarce time, the optimum is a corner: some notes get no protection at all.
+- **Counter-example** (`l9_sigmoid_probe.py`, made-up surprisals 1, 2, 3, 4, 6; total time 6; φ a logistic in E/s centred at 2):
+  - the optimum puts **all** the time on one note, with ratios 0, 3, 0, 0, 0 (value 1.94);
+  - the equal-ratio allocation scores 0.12.
+- **So L9 holds for concave φ only.** Under an S-shaped φ, the law becomes: protect some notes fully and let others go, which is a different and testable claim. The page's "checked for three curves" should name them; I would guess all three were concave.
+- **Grade:** step 2 derived for concave φ; "whatever φ is" withdrawn.
