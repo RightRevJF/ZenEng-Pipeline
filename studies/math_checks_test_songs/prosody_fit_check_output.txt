@@ -1,0 +1,4 @@
+A. declining: {'fit': 0.761, 'forbids': 0, 'peak': 0, 'final_length': np.float64(1.0)}
+   climbing:  {'fit': 0.866, 'forbids': 1, 'peak': 0, 'final_length': np.float64(1.0)}
+B. last syllable held (speech's final lengthening): {'fit': 0.777, 'forbids': 0, 'peak': 0, 'final_length': np.float64(1.0)}
+   stressed RI- held instead:                      {'fit': 0.905, 'forbids': 0, 'peak': 1, 'final_length': np.float64(3.0)}
