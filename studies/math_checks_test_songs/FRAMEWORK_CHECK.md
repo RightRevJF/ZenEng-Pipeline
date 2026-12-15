@@ -101,3 +101,9 @@
 
 ### M. The account is unchanged by v4
 F1 to F5, HELD and the grades stand as checked at v3.
+
+## v5, read 15 Dec 14:5x (research vectors at 79f30ecb)
+- **K and L are taken.** The bridge-only pair is the clean one: V C V C V C B C against V C B V C V C C, with the bridge best right after the first chorus at all four settings. That is an interior optimum, a balance.
+- **The margins at the second set are 0.6% and 0.4%.** The pair tests direction only, as v4 said. With margins that small, a judge's accuracy will be near a coin, so K's 23 songs is a floor, not an estimate.
+- **The late form ends C C** (two choruses at the close). That is itself a common ending, so L's point recurs in small form: the judge's reason must name the bridge's place, as v5's reason rule says.
+- **A note for the account:** FORMULAS v1's L7 treats hearings as independent trials. F3 does not (FORMULAS_CHECK, last section). The two pages should agree on what a return does before either goes to a judge.
