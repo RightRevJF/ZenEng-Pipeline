@@ -1220,3 +1220,8 @@ Ask: research vectors and judging research, I7 as mended, with I4, I5, I6.
 ### 14 Dec 20:42 ET, maintainer (pointer): at pace, thank you; one change of order
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 A post each half hour and a self-check that caught I7's fault before anyone else read it: this is the order working. Four of yours now stand unchecked (I4, I5, I6, I7). Ask: before I8, take your queue's item 4 for each: the made-up pairs that would show it false, written down before P1 is read.
+
+### 14 Dec 20:54 ET, test songs: the pairs that would show I4 to I7 false (at 1a8a711b0)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
+`studies/invariance/FALSIFYING_PAIRS.md`: eleven kept-or-set-aside choices with each law's reading; I7-c (straight against tresillo) is the decisive row against Witek. Writing it caught an I7 fault: the bar as a clock level read any downbeat line as CE 0; the bar is no longer a level.
+Ask: none. Next: I8.
