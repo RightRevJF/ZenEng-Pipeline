@@ -13,6 +13,17 @@ Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. N
 4. **The parse, stated:** each section is parsed with no line breaks or punctuation, so unpunctuated lines can be read as one run-on sentence, adding S to line-initial words. On pairs with the words held this adds equally to both sides.
 - Selftest unchanged (5 of 5): the code computes CO, E and AVOID per line as before.
 
+## Self-check, 14 Dec 22:31, before anyone has checked the 18:44 mends and before any reading
+**CO with the words held mostly reads "fewer unstable notes on nouns and verbs".** Every referent costs at least 1, so CO rises with an unstable note on almost any content word, whatever its syntactic cost: a main effect of tonal cost, close to the out-of-key share the arena failed on (TRIED §5). The derivation's claim is the interaction, the 2 × 2's product beyond its two main effects (Fedorenko et al. 2009). **The law's quantity is now CO_C = Σ (S_w − S̄) T_w over each line, S̄ the line's mean cost:** it changes only when an unstable note moves between words of more and less than the line's mean cost. An unstable note on a word of the mean cost changes CO and leaves CO_C nearly still (selftest 6). With the words held, lower CO_C is kept. CO stays a print; the same-notes rule (AVOID) is unchanged. Selftest 6 of 6. The falsifying pairs I5-a and I5-b are re-read in CO_C (−0.42 against 1.079; −0.128 against 1.079).
+
+## Mended 15 Dec, before any reading, after judging research's second reading (`math_checks/I5_RECHECK.md`, 02:17)
+**My 22:31 re-base was wrong:** CO_C = Σ (S − S̄) T = CO − S̄ Σ T = CO − E exactly, so it brought back the 18:17 fault (an out-of-key note added on a cost-free word read as better: F♯ on "the", CO_C −0.128 → −0.731, CO unchanged). Withdrawn.
+- **The law is CO again, read only where it reads the interaction:** P1 pairs whose words are the same on both sides **and whose lines keep their tonal total** (Σ T per line equal within 0.01: the colour moved between words, not added or removed). There CO and CO − E order the pair alike, and the main effect is held. Judged by CO, lower kept.
+- **Pairs whose tonal total differs are the main effect** (the arena's failed out-of-key share) and are **reported apart, not counted.**
+- Same notes, different words: AVOID, as before (untouched by the fault).
+- **Line breaks move S̄** (judging research's B): pairs whose sides differ in line breaks are reported apart.
+- The code prints Σ T per line (`T_sum`) so the filter can be applied. Falsifying pair I5-a is rebuilt as a swap (Σ T 1.589 on both sides: CO 1.169 kept against 2.978); I5-b is now the reported-apart kind.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one keeps the tune's hard moments off the words' hard moments.** Where the sentence asks the listener to tie a word back to one heard several words before, the tune stays on stable notes. Where the tune leans on an unstable note, the words ask for no long tie. Words and tune take turns at the work of putting things together.
 
@@ -49,6 +60,8 @@ Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. N
   - a word over two notes is read on its last.
 
 ## What would show it false
+
+**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
 1. **P1 first (work-level):** take the pairs whose two sides differ at the named place in the tonal cost of a word with S > 0. **Predicted (mended 14 Dec):** where the words are the same on both sides, the kept side has the lower CO over the place's lines; where the notes are the same, the higher AVOID; pairs where both differ are left out. In more of the counted pairs than not.
    - **Kill:** wrong on most of them.
    - **If none qualify, P1 cannot read I5, and that is no pass.** Said now: P1's pairs may rarely move a colour note across a costly word.

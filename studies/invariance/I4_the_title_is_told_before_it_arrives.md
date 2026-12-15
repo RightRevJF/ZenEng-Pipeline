@@ -14,6 +14,9 @@ Steps 1 and 3 held, and step 2's rule held. Three faults are mended and two limi
 6. **The alternative, named:** Gold et al. 2019 (liking peaks at middle surprise and middle entropy) is the axiom the project already holds against "more". If P1's kept sides cluster at middle lead and lose at the top, that is the reading it predicts and I4 does not.
 - `selftest` 8 of 8. Made-up values: a verbatim return 10 of 10; the setup changed 0; the same setup once leading elsewhere 2.
 
+## Self-check, 14 Dec 22:31, before anyone has checked the 18:44 mends and before any reading
+**The count in notes confounds with syllables.** With verbatim returns, lead in notes equals the setup's note count, so a setup with every note split in two (twice the syllables, the same time) read twice the lead (selftest 9). Step 5's anticipation is in time (Salimpoor et al.'s anticipation phase is seconds before the peak), so **the law's quantity is now lead in beats**: the written time from the knowing note's onset to the title's. Beats are fixed by the notation, so the reading is unchanged by tempo. The note count stays a print. Selftest 9 of 9. The falsifying pairs I4-a to I4-c are re-read in beats (12, 0; 12, 2; 16, 12).
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one lets its listener know the title is coming before it arrives.** When the title returns, the song's own earlier notes have already told the listener, some notes ahead, that it is on its way. The better song gives that knowledge earlier in the approach.
 
@@ -57,6 +60,8 @@ This is not way 4. Way 4 asked whether the whole song becomes predictable as it 
   - title found by its words, case and punctuation ignored.
 
 ## What would show it false
+
+**P1 thresholds (14 Dec, before any reading):** "more than half" passes a law no better than a coin 34% to 50% of the time. So falsifier 1 is read by the P1 harness's own verdict (p1h.py, BENCH.md B1: all 11 places, passes at 9 or more right, out at 6 or fewer, else unsettled; the writer's six, passes at 6 of 6), not by "more than half" (corrected 23:35; `studies/p1_power/WHAT_P1_CAN_SHOW.md`).
 1. **P1 first (work-level):** take the pairs whose two sides differ inside the approach of a title arrival after the first, and whose lead (the count, mended 14 Dec) differs there. Pairs that differ in syllable count inside the approach are reported apart. **Predicted: the kept side has the greater lead in more of the rest than not.**
    - **Kill:** wrong on most of them.
    - **If no pair qualifies, P1 cannot read I4, and that is no pass.** Said now: P1's places may rarely sit in a returning title's approach, and verbatim returns read LEAD near 1 on both sides.

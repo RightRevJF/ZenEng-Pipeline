@@ -1,0 +1,8 @@
+melodic form ABAB, rhyme scheme ABAB: mean RHYME_FIT +0.124 (n 300)
+melodic form ABAB, rhyme scheme AABB: mean RHYME_FIT -0.048 (n 300)
+melodic form AABB, rhyme scheme ABAB: mean RHYME_FIT -0.043 (n 300)
+melodic form AABB, rhyme scheme AABB: mean RHYME_FIT +0.120 (n 300)
+melodic form AAAA, rhyme scheme ABAB: mean RHYME_FIT +0.042 (n 300)
+melodic form AAAA, rhyme scheme AABB: mean RHYME_FIT -0.007 (n 300)
+melodic form ABCD, rhyme scheme ABAB: mean RHYME_FIT -0.002 (n 300)
+melodic form ABCD, rhyme scheme AABB: mean RHYME_FIT -0.013 (n 300)

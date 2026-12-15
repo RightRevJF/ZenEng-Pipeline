@@ -29,10 +29,16 @@ W = 4          # Povel and Essens 1985: a tick on silence counts four times a ti
 EPS = 1e-6
 
 
-def accents(onsets):
+UNIT = 0.5     # mended 15 Dec (judging research's I7_CHECK, B and H): the run unit is fixed at the
+               # metre's subdivision, the eighth (0.5 of a quarter), in 4/4, 3/4 and 6/8 alike
+
+
+def accents(onsets, unit=None):
     n = len(onsets)
     ioi = [onsets[i + 1] - onsets[i] for i in range(n - 1)] + [math.inf]
-    u = min(ioi[:-1]) if n > 1 else math.inf
+    u = UNIT if unit is None else unit
+    if unit == "line":                      # the 14 Dec reading, kept as a print
+        u = min(ioi[:-1]) if n > 1 else math.inf
     acc = [False] * n
     i = 0
     while i < n:
@@ -50,8 +56,8 @@ def accents(onsets):
     return acc
 
 
-def line_counter(onsets, period, phase=0.0):
-    acc = accents(onsets)
+def line_counter(onsets, period, phase=0.0, unit=None):
+    acc = accents(onsets, unit)
     at = {round(o, 6): a for o, a in zip(onsets, acc)}
     first = phase + math.ceil((onsets[0] - phase) / period - EPS) * period
     C = T = 0
@@ -74,7 +80,7 @@ def song_ce_levels(notes, levels):
     return out
 
 
-def song_ce(notes, period):
+def song_ce(notes, period, unit=None):
     lines = {}
     for n in notes:
         lines.setdefault(n["line"], []).append(n["onset"])
@@ -82,7 +88,7 @@ def song_ce(notes, period):
     per = []
     for li in sorted(lines):
         on = sorted(lines[li])
-        c, t = line_counter(on, period)
+        c, t = line_counter(on, period, unit=unit)
         per.append({"line": li, "C": c, "ticks": t})
         C += c
         T += t
@@ -108,12 +114,14 @@ def _line(ons, li):
 def selftest():
     # 1. accents by Povel and Essens' rules: a run of three, then an isolated tone, then a pair
     assert accents([0, 0.5, 1, 2, 3, 3.5]) == [True, False, True, True, False, True], accents([0, 0.5, 1, 2, 3, 3.5])
+    #    and with the fixed eighth unit, even quarters are each isolated, so each is accented
+    assert all(accents([0, 1, 2, 3]))
     # 2. a line whose accented tones (each run of three's first and last) fall on every beat: CE 0.
     #    An even run of quarters accents only its ends, so it reads CE > 0 (Povel and Essens' rule)
     strong = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
     on_beat = _line(strong, 0)
     assert song_ce(on_beat, 1.0)["CE"] == 0.0, song_ce(on_beat, 1.0)
-    assert song_ce(_line([0, 1, 2, 3, 4, 5, 6, 7], 0), 1.0)["CE"] > 0
+    assert song_ce(_line([0, 1, 2, 3, 4, 5, 6, 7], 0), 1.0)["CE"] == 0.0     # straight quarters (mended)
     # 3. the same rhythm pushed an eighth late against the declared clock: counter-evidence rises
     late = _line([o + 0.5 for o in strong], 0)
     assert song_ce(late, 1.0)["CE"] > song_ce(on_beat, 1.0)["CE"]
@@ -122,23 +130,25 @@ def selftest():
     # 4. tempo: every onset scaled with the clock's period leaves CE unchanged
     syn = _line([0, 1, 1.5, 2.5, 3, 4, 5.5, 6], 0)
     a = song_ce(syn, 1.0)["CE"]
-    b = song_ce([dict(n, onset=n["onset"] * 1.5) for n in syn], 1.5)["CE"]
+    b = song_ce([dict(n, onset=n["onset"] * 1.5) for n in syn], 1.5, unit=UNIT * 1.5)["CE"]   # values rewritten x1.5
     assert abs(a - b) < 1e-12, (a, b)
     # 5. a long held note over beats reads as silence at those ticks (an onset model)
     held = _line([0, 1, 2, 6, 7], 0)
     assert song_ce(held, 1.0)["CE"] > 0
-    # 6. the self-check's fault, mended: half notes in 4/4 read better at the half-note level than at
-    #    the quarter (where every other tick is silence), and the song reads at its best level
-    halves = _line([0, 2, 4, 6, 8, 10, 12, 14], 0)
-    q = song_ce(halves, 1.0)["CE"]
-    m = song_ce_levels(halves, [1.0, 2.0])
-    assert m["CE"] < q and m["level"] == 2.0, (m, q)
-    print("selftest: 6 of 6 passed (made-up lines only)")
+    # 6. mended 15 Dec: read at the declared beat only. Judging research's off-grid line (onsets on
+    #    beats 1 and 3 and between them) no longer escapes through the half-bar level
+    off = _line([0, 0.75, 1.25, 2, 2.75, 3.25, 4, 4.75, 5.25, 6, 6.75, 7.25], 0)
+    assert song_ce(off, 1.0)["CE"] > song_ce(_line(list(range(8)), 0), 1.0)["CE"]
+    # 7. CE now rises with syncopation: straight, one, two anticipations, tresillo
+    seq = [song_ce(_line(o, 0), 1.0)["CE"] for o in ([0, 1, 2, 3, 4, 5, 6, 7], [0, 1, 1.5, 3, 4, 5, 6, 7],
+                                                    [0, 1, 1.5, 3, 4, 5, 5.5, 7], [0, 1.5, 3, 4, 5.5, 7])]
+    assert seq == sorted(seq) and seq[0] < seq[-1], seq
+    print("selftest: 7 of 7 passed (made-up lines only)")
 
 
 if __name__ == "__main__":
     selftest()
     st = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
-    for name, s in (("strong", st), ("strong, an eighth late", [0.5 + o for o in st]), ("even quarters", list(range(8))),
+    for name, s in (("tresillo", [0, 1.5, 3, 4, 5.5, 7]),) +  (("strong", st), ("strong, an eighth late", [0.5 + o for o in st]), ("even quarters", list(range(8))),
                     ("anticipations", [0, 1, 1.5, 2.5, 3, 4, 5.5, 6]), ("held", [0, 1, 2, 6, 7])):
         print(name, song_ce(_line(s, 0), 1.0))

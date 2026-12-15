@@ -1,13 +1,13 @@
 I4-a: the setup line before the title's return: the same as before its first arrival, or new
-   same 10   |   new 0   
+   same 12.0   |   new 0.0   
 I4-b: the setup line also used once before another line, or kept for the title alone
-   kept for the title 10   |   also before another line 2   
+   kept for the title 12.0   |   also before another line 2.0   
 I4-c: a longer setup returned verbatim, or a shorter one
-   longer 16   |   shorter 10   
-I5-a: same words; the one out-of-key note on 'admitted' (cost 3) or on the next 'the' (cost 0)
-   on 'the' 1.169   |   on 'admitted' 2.978   CO, lower kept
-I5-b: same words; the out-of-key note on 'admitted', or that note brought into the key
-   in key 1.169   |   out of key 2.978   CO, lower kept
+   longer 16.0   |   shorter 12.0   
+I5-a: same words, the same notes in the line: F# and C swapped between 'admitted' (cost 3) and the next 'the' (cost 0)
+   F# on 'the' 1.169   |   F# on 'admitted' 2.978   CO, lower kept (tonal total held: 1.589 and 1.589)
+I5-b (reported apart: colour added, the main effect): same words; the out-of-key note on 'admitted', or that note brought into the key
+   in key 1.169   |   out of key 2.978   not counted: the tonal total differs
 I5-c: same notes (F# on the seventh word); the words an object-extracted or a subject-extracted clause
    subject-extracted -0.559   |   object-extracted -0.568   AVOID, higher kept
 I6-a: the same notes, lines drawn at the tune's seams or one note across them
@@ -15,8 +15,12 @@ I6-a: the same notes, lines drawn at the tune's seams or one note across them
 I6-b: each line ends on its own last note, or reaches for the next line's first note before the break
    own end 1.0   |   reaching 0.681   
 I7-a: the same rhythm on the beat or pushed an eighth early throughout
-   on the beat 0.0   |   pushed early 0.25   
+   on the beat 0.0   |   pushed early 0.5   
 I7-b: a straight line, or the same line with two anticipations
-   straight 0.188   |   two anticipations 0.312   
+   straight 0.0   |   two anticipations 0.312   
 I7-c (the decisive pair against Witek): a straight line, or the tresillo (3+3+2) each bar
-   straight 0.188   |   tresillo 0.5   
+   straight 0.0   |   tresillo 0.5   
+I8-a: ABAB rhymes: the third line's cadence like the first line's, or like the second's
+   like the first 1.0   |   like the second 0.0   
+I8-b: the same four cadences (A B A B); the third line's last word rhymes with the first, or does not
+   rhymes 1.0   |   does not 0.8   

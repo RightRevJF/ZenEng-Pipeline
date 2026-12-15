@@ -9,6 +9,7 @@ import i4_lead as i4
 import i5_share as i5
 import i6_align as i6
 import i7_clock as i7
+import i8_rhyme as i8
 
 
 def i4_pairs():
@@ -19,7 +20,7 @@ def i4_pairs():
     O = ([64, 62, 60, 59, 60, 62, 60, 55], [1, 1, 1, 1, 1, 1, 2, 2], None)
     Hk = ([69, 71, 72, 71, 69, 67], [1, 1, 2, 1, 1, 2], ["la", "la", "hold", "on", "to", "me"])
     Vlong = ([60, 62, 64, 62, 60, 64, 67, 65, 64, 62, 60, 64, 67, 69], [1] * 14, None)
-    lead = lambda lines: i4.song_lead(i4._song(lines, t), t)["per"][-1]["lead"]
+    lead = lambda lines: i4.song_lead(i4._song(lines, t), t)["per"][-1]["lead_beats"]
     return [
         ("I4-a", "the setup line before the title's return: the same as before its first arrival, or new",
          ("same", lead([V1, V2, Hk, V1, V2, Hk])), ("new", lead([V1, V2, Hk, V1, V2b, Hk]))),
@@ -35,15 +36,16 @@ def i5_pairs():
     w = "the reporter who the senator attacked admitted the error".split()
     st = [60, 64, 67, 60, 64, 67, 60, 64, 60]
     reg = [(0, 0, "major")]
-    co = lambda p, words=w: sum(x["CO"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"])
+    co = lambda p, words=w: round(sum(x["CO"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"]), 3)
+    tsum = lambda p, words=w: round(sum(x["T_sum"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"]), 3)
     av = lambda p, words=w: i5.avoid(i5._line(words, p, 0), reg, [[0]])["AVOID"]
     w2 = "the reporter who attacked the senator admitted the error".split()
     return [
-        ("I5-a", "same words; the one out-of-key note on 'admitted' (cost 3) or on the next 'the' (cost 0)",
-         ("on 'the'", round(co(st[:7] + [66] + st[8:]), 3)), ("on 'admitted'", round(co(st[:6] + [66] + st[7:]), 3)),
-         "CO, lower kept"),
-        ("I5-b", "same words; the out-of-key note on 'admitted', or that note brought into the key",
-         ("in key", round(co(st), 3)), ("out of key", round(co(st[:6] + [66] + st[7:]), 3)), "CO, lower kept"),
+        ("I5-a", "same words, the same notes in the line: F# and C swapped between 'admitted' (cost 3) and the next 'the' (cost 0)",
+         ("F# on 'the'", co(st[:6] + [60, 66] + st[8:])), ("F# on 'admitted'", co(st[:6] + [66, 60] + st[8:])),
+         "CO, lower kept (tonal total held: %s and %s)" % (tsum(st[:6] + [60, 66] + st[8:]), tsum(st[:6] + [66, 60] + st[8:]))),
+        ("I5-b (reported apart: colour added, the main effect)", "same words; the out-of-key note on 'admitted', or that note brought into the key",
+         ("in key", co(st)), ("out of key", co(st[:6] + [66] + st[7:])), "not counted: the tonal total differs"),
         ("I5-c", "same notes (F# on the seventh word); the words an object-extracted or a subject-extracted clause",
          ("subject-extracted", round(av(st[:6] + [66] + st[7:], w2), 3)),
          ("object-extracted", round(av(st[:6] + [66] + st[7:], w), 3)), "AVOID, higher kept"),
@@ -72,7 +74,7 @@ def i6_pairs():
 
 def i7_pairs():
     L = lambda o: [{"onset": x, "line": 0} for x in o]
-    lv = [1.0, 2.0]
+    lv = [1.0]                     # the declared beat only (mended 15 Dec)
     ce = lambda o: round(i7.song_ce_levels(L(o), lv)["CE"], 3)
     strong = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
     return [
@@ -85,6 +87,22 @@ def i7_pairs():
     ]
 
 
+def i8_pairs():
+    reg = [(0, 0, "major")]
+    A, B = [60, 62, 64, 62], [64, 65, 67, 60]
+    CL = ([60, 62, 60], "home")    # the section's closing line, left out of every pair (mended 15 Dec)
+    fit = lambda lines: round(i8.rhyme_fit(i8._song(lines + [CL]), reg)["RHYME_FIT"], 3)
+    w = ["night", "door", "light", "more"]
+    return [
+        ("I8-a", "ABAB rhymes: the third line's cadence like the first line's, or like the second's",
+         ("like the first", fit([(A, w[0]), (B, w[1]), (A, w[2]), (B, w[3])])),
+         ("like the second", fit([(A, w[0]), (B, w[1]), (B, w[2]), (B, w[3])]))),
+        ("I8-b", "the same four cadences (A B A B); the third line's last word rhymes with the first, or does not",
+         ("rhymes", fit([(A, w[0]), (B, w[1]), (A, w[2]), (B, w[3])])),
+         ("does not", fit([(A, w[0]), (B, w[1]), (A, "rain"), (B, w[3])]))),
+    ]
+
+
 if __name__ == "__main__":
-    for name, what, a, b, *rule in i4_pairs() + i5_pairs() + i6_pairs() + i7_pairs():
+    for name, what, a, b, *rule in i4_pairs() + i5_pairs() + i6_pairs() + i7_pairs() + i8_pairs():
         print(f"{name}: {what}\n   {a[0]} {a[1]}   |   {b[0]} {b[1]}   {rule[0] if rule else ''}")

@@ -80,6 +80,18 @@ def lead(notes, p, onsets, e=None):
     return 0, a
 
 
+def _onsets(notes):
+    """onsets in the durations' unit (beats), from the first note; rests are not in the notes, so a
+    record's own onsets should be used where it has them (key 'onset')."""
+    if all("onset" in n for n in notes):
+        return [n["onset"] for n in notes]
+    out, t = [], 0.0
+    for n in notes:
+        out.append(t)
+        t += n["dur"]
+    return out
+
+
 def arrivals(notes, onsets):
     seen, out = set(), []
     for p in onsets:
@@ -97,9 +109,13 @@ def song_lead(notes, title):
     per = []
     for p in arr[1:]:
         d, a = lead(notes, p, on, e)
-        per.append({"onset": p, "lead": d, "approach": p - a, "LEAD": d / (p - a) if p > a else 0.0})
+        on_b = _onsets(notes)
+        lb = on_b[p] - on_b[p - d] if d else 0.0
+        per.append({"onset": p, "lead": d, "lead_beats": lb, "approach": p - a,
+                    "approach_beats": on_b[p] - on_b[a], "LEAD": d / (p - a) if p > a else 0.0})
     return {"onsets": on, "arrivals": arr, "per": per,
             "LEAD_N": (sum(x["lead"] for x in per) / len(per)) if per else None,
+            "LEAD_B": (sum(x["lead_beats"] for x in per) / len(per)) if per else None,
             "LEAD": (sum(x["LEAD"] for x in per) / len(per)) if per else None}
 
 
@@ -132,7 +148,11 @@ def selftest():
     assert varied["LEAD_N"] < r["LEAD_N"], (varied["LEAD_N"], r["LEAD_N"])
     # 3. transposition and tempo: every lead unchanged
     tr = [dict(n, midi=n["midi"] + 5, dur=n["dur"] * 1.7) for n in song]
-    assert song_lead(tr, title)["per"] == r["per"], "invariance"
+    t3 = song_lead(tr, title)["per"]
+    assert [x["lead"] for x in t3] == [x["lead"] for x in r["per"]], "invariance"
+    #    beats scale with the written values, so their ratio to the approach is unchanged
+    assert all(abs(x["lead_beats"] / x["approach_beats"] - y["lead_beats"] / y["approach_beats"]) < 1e-9
+               for x, y in zip(t3, r["per"])), "invariance (beats)"
     # 4. a context that also came before something else is not knowledge: the same setup line
     #    once led to the title and once to a different line
     O = ([64, 62, 60, 59, 60, 62, 60, 55], [1, 1, 1, 1, 1, 1, 2, 2], None)
@@ -154,7 +174,13 @@ def selftest():
         n["section"] = n["line"] // 3
     tw = song_lead(twice, title)
     assert len(tw["onsets"]) == 4 and len(tw["arrivals"]) == 2 and tw["per"][0]["lead"] == tw["per"][0]["approach"], tw
-    print("selftest: 8 of 8 passed (made-up songs only)")
+    # 9. self-check, 14 Dec: the same setup line sung with every note split in two (twice the
+    #    syllables, the same time) is known for twice the notes but the same beats: the law reads beats
+    V2s = ([p for p in V2[0] for _ in (0, 1)], [d / 2 for d in V2[1] for _ in (0, 1)], None)
+    a = song_lead(_song([V1, V2, Hk, V1, V2, Hk], title), title)["per"][0]
+    b = song_lead(_song([V1, V2s, Hk, V1, V2s, Hk], title), title)["per"][0]
+    assert b["lead"] > a["lead"] and abs(b["lead_beats"] - a["lead_beats"]) < 1e-9, (a, b)
+    print("selftest: 9 of 9 passed (made-up songs only)")
 
 
 if __name__ == "__main__":
