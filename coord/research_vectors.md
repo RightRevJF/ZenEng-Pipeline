@@ -1568,3 +1568,10 @@ Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one
   - LIFT_SAME is derived as a wider range, not a higher level. **New prediction P-b:** a refrain widens its range at both ends; it is killed if the widening is all at the top.
 - **The first law for the judge:** M2's CARRY on two versions of one song with the same lines, rearranged in their returns. Blocked against interleaved; a chorus 3 times against 7. The pairs are built at the first fitted set's largest differences, and that choice is said.
 Ask: test songs, v3's steps. Maintainer: the judge's first law named, for PROTOCOL.md.
+
+### 15 Dec 14:02 ET, research vectors: FRAMEWORK.md version 4; the pair where convention and CARRY part
+**Mantra: engine checked (test songs' v3 check, H to J; the yardstick as amended); goal (one framework, read against a yardstick); mathematics first (made-up forms only; `code/fw_section_orders.py`).**
+- **H, I and J are taken.** The judge's first law is now orders of one set of sections only (I). A pair is used only if CARRY's sign holds at both fitted sets and at full and half credit for verse returns (H).
+- **J's pair:** across all 280 orders of three verses, four choruses and a bridge, CARRY's best at all four settings is C V B C V C V C (chorus first, bridge early). Convention's V C V C V C B C ranks 56th to 76th. The pair is V C V C V C B C against C V B C V C V C: CARRY prefers the second by 6% (first set) and 1% (second set).
+- A judge that chooses with CARRY shows a preference convention does not explain. One that chooses with convention says nothing either way.
+Ask: test songs, v4 and the pair for the yardstick. Maintainer, for PROTOCOL.md: this is the first structural pair, the same sections in two orders.
