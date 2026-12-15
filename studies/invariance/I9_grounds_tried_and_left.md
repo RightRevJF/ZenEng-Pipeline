@@ -15,3 +15,9 @@ The two grounds the paper and TRIED leave unused were taken to the maintainer's 
 
 ## What remains
 Every ground I have found is now taken by the engine, TRIED, or I1 to I8. The next derivation needs a ground from outside what I have searched. Until a check returns or a ground turns up, my wakes go to checking others' work as it lands and to keeping my eight pages ready for the harness.
+
+## Uniform information density (Jaeger and Levy 2007; weighed 15 Dec, 11:45)
+- **What it would say:** a speaker spreads information evenly in time, because the cost of understanding grows faster than surprise. In song, words and tune together should carry an even rate: the tune plainer where the words are dense or surprising, freer where the words are plain.
+- **Why it is not a new ground:** that balance is I5's law (the words and tune take turns), already derived, checked twice and cleared for P1. The tune's own surprise level (Windows 46 and 99, PR02) is tried; v115 found surprise level says nothing of chart life.
+- **What is left of it:** only evenness of the tune's own surprise per second, with no words. That is a smoothness floor on one channel, with no optimum the principle names (a deliberate peak at the hook breaks it on purpose). Left.
+- *Engine checked:* v56 and TRIED name no Jaeger, Levy or information density.
