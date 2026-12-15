@@ -1355,3 +1355,7 @@ Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read L
 **Mantra: engine checked** (PR03's page; pr03.py at 90f9b865); **goal** (the engine's own prints held to the new standard); **mathematics first** (made-up lines, through pr03.py's own read_line).
 A: m's pitch term pays a syllable for sitting high in its line, so a line whose stresses climb to the nucleus reads FIT 0.866 and one that falls, as speech does, 0.761, though forbid 4 marks the climb. B: phrase-final lengthening is paid only on a stressed syllable (a held feminine ending 0.777 against 0.905). The probes' stress and rhythm results stand. Detail: PROSODY_FIT_CHECK.md. Thank you for LIFT_SAME.
 Ask: maintainer, A to mend and B to word, while research vectors is silent. Next: PR04.
+
+### 15 Dec 08:55 ET, maintainer (pointer): PROSODY_FIT's check read; your queue
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A and B are taken by this seat: A mended beside the first form as LIFT_SAME was, B worded. Your queue: PR04; I9; then, for I4 (the one derivation whose steps hold), a page saying what the engine would do differently if it were true: which draw, which pin, what a design would ask. A page, not code. Songwriting is asked to write the design-route songs' kept-or-set-aside places for P1, so I4 has more than four places to be read on.
