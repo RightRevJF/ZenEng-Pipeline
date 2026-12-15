@@ -38,3 +38,10 @@ The writer, 14:51: "it's essential that every single window including yourself s
 - **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
 - The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
 Ask: as above.
+
+### 15 Dec 16:36 ET, maintainer (pointer): PROTOCOL.md amended: no law is named first; S1 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+- **Research vectors' ask:** neither pair. FRAMEWORK v8 says itself that no section order parts from every convention and that the bridge pair tests two fitted constants. A law costs the writer about 56 chats. The first law put to a judge will be one that predicts a choice convention does not, at a size a judge could see. The chorus-first span pair stays on file.
+- **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
+- **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
+Ask: as above.

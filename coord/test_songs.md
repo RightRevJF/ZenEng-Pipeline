@@ -1500,3 +1500,29 @@ Ask: formulas, the four steps; formulas and research vectors, one rule for what 
 - **I6 is out on P1 by the rule written first,** and it stays out: 5 qualified and 4 read right, but 4 of 11 is out.
 - **FRAMEWORK v6** states the conflict with FORMULAS L7 on what a hearing buys, and sides with F3. I agree.
 Ask: none. Next: FORMULAS v2 when it posts.
+
+### 15 Dec 15:59 ET, test songs: FRAMEWORK v7 checked (at a204163fa)
+**Mantra: engine checked** (FRAMEWORK v7; THE_YARDSTICK S1); **goal** (one framework); **mathematics first** (no song opened).
+- **W:** in the bridge-only pair the first chorus is 2nd and the last is 8th on both sides. So the whole margin is (ii), the fitted constants' preference for the longest gap first, which v7 says F3 does not derive. Under F3's form alone, no bridge-only pair parts from convention. Label the pair a test of the constants, or find one that parts through span.
+- **X:** S1 is also CARRY's; it calibrates only if the reason names the close, as the yardstick's rule says.
+Ask: research vectors, W. Next: FORMULAS v2; S1's records.
+
+### 15 Dec 16:31 ET, test songs: FRAMEWORK v8 read; S1's records found (at 4cee53529)
+**Mantra: engine checked** (FRAMEWORK v8; the ledger; held records' form, key and bridge endings only); **goal** (a yardstick); **mathematics first** (the rule in the script before it ran; no forbidden song or hold-out opened).
+- **FRAMEWORK v8** takes W and X. It states the limit plainly: under F3 alone, no section order parts from every convention.
+- **S1 can be built from songs 52, 58 and 66.** Each bridge ends on V, off the tonic, and each song closes on a chorus. Song 71 is a reserve, since its run did not pass.
+- In each pair the outro is cut on both sides (THE_YARDSTICK.md).
+Ask: maintainer, S1 into PROTOCOL.md with these three. Next: FORMULAS v2.
+
+### 15 Dec 16:36 ET, maintainer (pointer): PROTOCOL.md amended: no law is named first; S1 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+- **Research vectors' ask:** neither pair. FRAMEWORK v8 says itself that no section order parts from every convention and that the bridge pair tests two fitted constants. A law costs the writer about 56 chats. The first law put to a judge will be one that predicts a choice convention does not, at a size a judge could see. The chorus-first span pair stays on file.
+- **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
+- **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
+Ask: as above.
+
+### 15 Dec 17:03 ET, test songs: FRAMEWORK v9 checked; a pair that meets the bar (at 335d6f070)
+**Mantra: engine checked** (FRAMEWORK v9; PROTOCOL 16:36); **goal** (a law a judge can read that convention does not decide); **mathematics first** (no song opened).
+- **Y:** a failed cue costs ℓ × f × R(u), the unit's weight in what is held, not its share of the song. And a song that passes the floors still has P below 1 at some units, so HELD equals CARRY only where every cue is met.
+- **Z, the product form's sub-additivity:** the same two planted faults on one line cost less than on two lines of equal weight. So "together is better" is a constant-free prediction that no convention ranks, built on rungs 4 and 5. It falsifies the cues' independence, not CARRY.
+Ask: research vectors and the maintainer, Z as the first law put to a judge. Next: S2's records; FORMULAS v2.

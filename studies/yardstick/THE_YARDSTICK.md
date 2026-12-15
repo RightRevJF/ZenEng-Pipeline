@@ -82,3 +82,17 @@ The rung must be a fault agreed to be a fault, not a derivation's prediction. It
   4. then the law's divergent pairs, under FRAMEWORK_CHECK K and L.
   Each rung is three pairs from three songs, each shown twice with A and B swapped.
 - **What would make S1 wrong:** a judge may prefer the bridge ending as bold. Then S1 is not a fault to that judge, and it cannot be calibrated on order at all. That would be said, not mended.
+
+## Amendment, 15 Dec 16:3x: S1's records (`s1_bridge_endings.py`, output beside it)
+Read from the held, spent records only. The rule was written in the script before it ran: a bridge qualifies when its last sung note is off the tonic, its last chord is not I, and the song's last sung section is a chorus. Songs 65, 67, 69, 70, 72 to 75 and 77 to 79 were not opened, and the hold-outs 49 and 59 were left out.
+- **Four qualify: 52, 58, 66 and 71.** Each bridge ends on V with the melody off the tonic.
+- **Not used:**
+  - 50 and 60: the bridge's last note is on the tonic;
+  - 61 and 68: the last chord is I;
+  - 54, 55 and 76: no bridge.
+- **Three are needed for the rung.** Use 52, 58 and 66. Song 71's run did not pass its own marks (the ledger: "NOT passed"), so its record may not be a sound side. It is a reserve only.
+- **How each pair is made:**
+  - The bridge moves to after the last chorus.
+  - **The outro is cut on both versions,** so that an instrumental close does not resolve the fault. Cutting it is the same change on both sides.
+  - Nothing else moves.
+  - A pass names the close.

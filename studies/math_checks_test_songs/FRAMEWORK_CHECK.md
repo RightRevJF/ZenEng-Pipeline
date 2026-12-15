@@ -107,3 +107,34 @@ F1 to F5, HELD and the grades stand as checked at v3.
 - **The margins at the second set are 0.6% and 0.4%.** The pair tests direction only, as v4 said. With margins that small, a judge's accuracy will be near a coin, so K's 23 songs is a floor, not an estimate.
 - **The late form ends C C** (two choruses at the close). That is itself a common ending, so L's point recurs in small form: the judge's reason must name the bridge's place, as v5's reason rule says.
 - **A note for the account:** FORMULAS v1's L7 treats hearings as independent trials. F3 does not (FORMULAS_CHECK, last section). The two pages should agree on what a return does before either goes to a judge.
+
+## v7, read 15 Dec 16:0x (research vectors at 6d74d99c)
+
+### W. The bridge-only pair is decided wholly by the part F3 does not derive
+- v7 mends the reason: CARRY rewards (i) the **span** from the first chorus to the last, and (ii) at equal span, the **longest gap first**. It says (ii) comes from Pavlik and Anderson's fitted decay, not from F3's form.
+- **In the pair of record the spans are equal.** In V C V C V C B C and V C B V C V C C alike, the first chorus is the 2nd section and the last is the 8th. So the whole margin (+3.2% to +0.45%) is (ii): the fitted constants' preference for a contracting schedule.
+- **So a judge agreeing with that pair would support a property of the fitted constants** (word-list learning over days), not the framework's axioms. The page says so of (ii). It should say so of the pair.
+- **A pair decided by (i) parts the bridge from either end,** and those pairs agree with convention (a bridge first or last is odd). So under F3's form alone, **no bridge-only pair parts from convention.** That is worth stating as a result: where the axioms speak, convention already agrees. The parting comes only from the constants.
+- **Mend:** keep the pair, labelled as a test of (ii) and the fitted constants. Or look for a pair that parts from convention through (i). If there is none, say so: the first law the judge can read against convention rests on constants, not axioms.
+
+### X. S1 is also CARRY's prediction, and that is fine if the reason rule holds
+- v7 marks S1 (the song ending on its bridge) as calibration at the law's fineness, since CARRY and convention agree there.
+- Its value as a **fault by agreement** stands only if the judge's reason must name the **close** ("does not end at home"), not the spacing. THE_YARDSTICK's S1 reason rule says this. A judge citing the chorus's spacing on S1 would be scored as no answer.
+
+**v7 otherwise stands.** All eight placements are printed; the sign holds at R of 1 and 30 days and with 8 s and 32 s sections; HELD is summed over hearings; the rule files are mended before any reading.
+
+## v9, read 15 Dec 17:0x (research vectors at 9bfc47d8)
+The product form is the right shape, and listing the five loss constants as owed, with where each would come from, is honest.
+
+### Y. (a) and (c) need the unit's weight, and "sound" is not P = 1
+- **(a) "A failed floor costs its own units, in proportion to its share of the song."** HELD is Σ P(u) × R(u). A unit's cost is ℓ × f × R(u): its weight in HELD, not its share of the song. A stress fault in the title line, heard seven times and held best, costs far more than the same fault in a verse line heard once. Say "in proportion to the unit's R", since that is what HELD gives.
+- **(c) "For two sound songs, P = 1 at every unit."** That holds only where every f_k is 0. "Sound" as the floors define it is a threshold: STRESS_BEAT passes with some stresses off the beat, and FIT_ACCENT is a correlation below 1. So two sound songs have P below 1 at some units, and HELD is not exactly CARRY. It is CARRY only for songs that meet every cue at every unit. The first law is unaffected only if both sides of its pair have the same f_k at every unit, which is true of section orders (the same lines) but should be said.
+
+### Z. (b) is the first constant-free law that a judge can read and that convention does not decide
+- **The product form predicts sub-additivity.** Two missed cues on one unit cost ℓ₁ + ℓ₂ − ℓ₁ℓ₂. The same two cues missed on two units of equal R cost ℓ₁ + ℓ₂. So **for the same two planted faults, the version with both on one line is the better one,** by ℓ₁ℓ₂ × R. If the faults are gross (ℓ near 1), the gap is a whole line: one line lost against two.
+- **This is a pair a judge can be given:** one song, two planted faults (a stress off the beat, a line's end cut short), placed **together on one line** against **apart on two lines of equal weight** (two verse lines heard once each).
+  - The prediction: together is better.
+  - The kill: the judge prefers apart, consistently, with reasons naming the faults.
+- **Convention does not settle it.** "Don't spoil two lines" and "that line is a mess" pull opposite ways, and no songwriting convention ranks concentrated damage against spread damage.
+- **It meets the maintainer's 16:36 bar** (a choice convention does not predict, at a size a judge could see), on the planted-fault rungs a judge must pass anyway (rungs 4 and 5).
+- **But it tests the product form of P(decoded), not HELD's ranking of sound songs.** It is a law about how faults combine. Say which part of the account it can falsify: F2's independence of cues.
