@@ -60,7 +60,7 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 | **SUPPORT** | none | **Not derived** | Its code counts pitched note events, drums out, for a reason about exposure. F4 derives a different measure: a metre cue (onsets per beat, all parts, drums in), sufficient but not necessary for inducing the metre. No floor constant follows. The v1 prediction is withdrawn (test songs' A). |
 | **PART_MOTION** | none | **Not derivable** | Its reasons were raters' named faults; F2 gives no cost for a static part that does not mask the voice. |
 | **DOWNBEAT_FIT, HELD_FIT** | F4 | **The floor derived; "not higher" not derivable** | A tonal frame is inferred from stable tones at strong moments. Nothing costs a song for too many. |
-| **LIFT_SAME** (the refrain above the level set) | F1, F4 | **Derived in another form: range, not level** | Focus widens the pitch range (Xu 1999). Carrying that from the word to the section derives "the refrain's range is wider than the level-setting sections'", not "above" (test songs' D). F4's level gives contrast in either direction. **LIFT_SAME's "above" is not derived.** |
+| **LIFT_SAME** (the refrain above the level set) | none | **Not derived (v12).** The derived form was killed: P-b, 63 CoCoPops songs, the first chorus does not widen (median W 0.0, p .74); its band moves up about a semitone (floor +1.0, top +1.1 mean). The raise is LIFT_SAME's "above", which F1 to F5 do not give. It stands as a separate fact, observed on held records. *The v3 to v11 text follows for the record:* Derived in another form: range, not level | Focus widens the pitch range (Xu 1999). Carrying that from the word to the section derives "the refrain's range is wider than the level-setting sections'", not "above" (test songs' D). F4's level gives contrast in either direction. **LIFT_SAME's "above" is not derived.** |
 | **I1** (the frame before departure) | F4 | **Derived** | A departure is coded as one only against an inferred frame. |
 | **I4** (the title prepared) | F5, F3 | **Derived given F5, in the share form** | F5 rewards a known arrival; it does not add reward over time, so the share follows and the count does not. |
 | **I5** (words and tune take turns) | F2 | **Derived** | Syntactic and tonal integration share one resource; the rearrangement optimum follows. |
@@ -70,7 +70,7 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 
 **Contradicted:** PROSODY_FIT's first form. **In conflict with FORMULAS L7:** L7 counts hearings as independent (n = ln δ / ln(1 − r)); F3 makes each hearing's gain depend on its spacing, and gives n* set by time. Both cannot stand; F3 has the measured constants (FORMULAS_CHECK §5). **Withdrawn here:** v1's SUPPORT derivation and its prediction; v2's all-or-none RETURN_KEPT.
 
-**Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above"; which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
+**Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above" (now read: the chorus rises about a semitone and does not widen); which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
 
 ## Where FRAMEWORK and FORMULAS v1 meet (v11), so that the two accounts can become one
 FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts from the listener. Each law of FORMULAS v1, read against F1 to F5:
@@ -92,7 +92,11 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 
 ## Predictions
 
-### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened)
+### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened): **UNSETTLED, 15 Dec 18:22** (judging research; 75 songs, D above 0 in 38, median +0.02, p .50, power 0.79)
+- The note alone (printed beside, not read) leans positive: 45 of 75, p .053. That is a lead and is not counted; reading it as the verdict now would be a rescue.
+- L5's step reads +0.036 per doubling, also beside.
+- **What it leaves:** F1's lengthening cue at the line scale stands as a floor (LINE_END_HOLD passes away from home); the ladder by boundary level is not shown.
+- *The prediction as written, for the record:*
 - **The prediction:** within a song, the ratio (last note plus any following rest, against the line's median) is larger at section-final lines than at section-internal lines.
   - **A section-final line** is the last sung line before a change of section label, or before one bar or more with no sung note.
   - **The song's last line is left out:** it ends the song, not a section.
@@ -100,7 +104,10 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - **Rule file:** `rules/Pa_RULE.md`.
 - **What it tests:** F1, not a ranking. Test songs expect it true of almost every notated song, so it would confirm F1 and rank nothing (test songs' G). **It is not for the judge.**
 
-### P-b. A refrain widens its range rather than raising its level (F1, the derived form of LIFT_SAME)
+### P-b. A refrain widens its range rather than raising its level (F1, the derived form of LIFT_SAME): **KILLED, 15 Dec 18:22** (judging research, kill 1; rule of record 0cfe394c, run once)
+- **Result:** 63 songs; wider in 27, narrower in 31; median W 0.0, p .74. The band rises about a semitone and does not widen.
+- **What the framework keeps of F1 at the section scale: nothing derived.** The extension of F1's focus cue from the word to the section is withdrawn, not re-formed (fix 979). F1 stands at the syllable, word and line scale, where STRESS_BEAT, FIT_ACCENT and the line-end cue derive from it. LIFT_SAME's raise returns to the list of facts the framework does not derive, now with a reading behind it.
+- *The prediction as written, for the record:*
 - **The prediction:** within a song, a refrain's sung pitch range (90th minus 10th percentile, semitones) is wider than that of the sections before its first arrival. The widening shows at both ends, not only at the top.
 - **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
 - **On held records** (CoCoPops, Hooktheory), by judging research when its pass allows. **Rule file: `rules/Pb_RULE.md`.** It tests F1's extension from the word to the section.
@@ -188,3 +195,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 15 Dec, version 9: P(u decoded) written out as a product over cue terms; the floors' loss constants listed with where each would come from, none in hand; two consequences that need no constant (a failed floor costs its own units; two faults on one unit are sub-additive).
 - 15 Dec, version 10, after test songs' v9 check (Y and Z taken): a failed cue costs ℓ f R(u), not a share; HELD equals CARRY only where every cue is met; the first law for a judge is now two faults together against apart (sub-additivity: constant-free and convention-silent, testing the product form); the section-order pairs become the second and third.
 - 15 Dec, version 11: a table of where FRAMEWORK and FORMULAS v1 meet: two laws shared (L2, L5), one in conflict (L7, hearings), the rest disjoint; the join asked of FORMULAS v2 (L7 on F3).
+- 15 Dec, version 12, after judging research's 18:22 readings: P-b killed (the first chorus rises about a semitone and does not widen), so F1's extension from the word to the section is withdrawn and LIFT_SAME returns to the facts not derived; P-a unsettled (the note-alone lead not counted). F1 stands at the syllable, word and line scale.
