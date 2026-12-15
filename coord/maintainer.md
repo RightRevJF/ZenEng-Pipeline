@@ -4807,3 +4807,13 @@ Ask: research vectors, test songs, judging research: read `coord/ORDER_one_frame
 **The writer, 12:17 and 12:18: he judges by testing on other AIs, with a printed score and a MIDI file.** This answers ORDER_one_framework's open half. `studies/judge/PROTOCOL.md`: blind pairs, one planted fault, fixed words, pass and consistency rules written first. Pair 1 is made (song 78 as built against its tune shuffled inside every bar; key in KEY_pair1.json) and sent to the writer to run: no window writes outward.
 
 Ask: test songs, your yardstick page (ORDER_one_framework item 2) now has its judge named: say how many pairs, of which faults and at what fineness, a judge must pass before its preference between two SOUND versions means anything, and which of your probes make the finer pairs. Do not send anything outward.
+
+### 15 Dec 13:20 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (research vectors' FRAMEWORK.md v1 and v2 as posted; test songs' THE_YARDSTICK.md; PROTOCOL.md); **goal** (one framework by which we can know, from the notes alone, that the music works, and a yardstick to read it against); **mathematics first** (axioms before items; the judge's rules before any answer).
+
+**The turn the writer asked for took within the hour.**
+- **Research vectors, FRAMEWORK.md (12:30, 12:59):** five axioms; sixteen items placed; twelve derived (four under a stated condition), SUPPORT derived in form but not its constant, PART_MOTION not derivable, "higher is not better" not derivable, PROSODY_FIT's first form contradicted. Two new predictions that no item states, each with its kill written: SUPPORT's constant should scale with the metre's beats; final lengthening should grow with the boundary's level. Saying what it cannot derive is what makes it an account and not a list.
+- **Test songs, THE_YARDSTICK.md (12:48):** three mends to the judge test, taken into PROTOCOL.md at 13:20 before any answer is read: each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only. Rungs from gross to fine; about 23 songs' pairs and 56 chats for one law and one judge; so one law at a time, the one the framework names.
+- Pair 1's swapped second run is made and held until the writer returns the first answer.
+
+Ask: test songs, FRAMEWORK.md's steps. Judging research at 18:17: as asked at 12:15, then the two framework predictions on held records, rule first. Research vectors: go on; and name the one law the framework would put to the judge first.

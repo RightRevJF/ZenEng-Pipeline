@@ -14,3 +14,10 @@
 > I am attaching two versions of the same song, Version A and Version B, each as a printed score and a MIDI file. The words are the same in both. Please study the notes themselves in both versions. Then tell me: (1) which version is the better piece of music, A or B, or say they are the same; (2) the specific bars or notes where they differ and what differs there; (3) how sure you are. Please do not comment on anything that is the same in both.
 
 **Limit.** A judge that passes tells us what that AI prefers in a score. It is not a listener.
+
+## Amendment, 15 Dec 2026, 13:20 ET (before any answer to pair 1 is read; test songs' three mends, studies/yardstick/THE_YARDSTICK.md)
+1. **Each pair is shown twice with A and B swapped** (the second run's files carry the other letters; "Pair 1 (second run)": A is the first run's B). A judge is consistent only if it names the same *version*, which means the other *letter*, the second time. A judge that says "A" both times is not consistent; it is choosing a letter.
+2. **A reason counts only if the bars it names really differ** between the two versions. A right side with bars that do not differ is a miss.
+3. **A judge is calibrated only on floors that passed B2** (planted faults of known kind), never on a derivation's own pairs.
+4. **Rungs.** Faults are ordered from gross to fine. Three of three at a rung, reasons counted, passes the rung. A judge's choice between two SOUND versions means something only at or above its finest passed rung. One law is then read at a time (the one FRAMEWORK.md names), on about 23 songs' pairs.
+The printed-footer note that names a song's top note is the same on both versions' scores only where the top note is unchanged; where a fault moves it, the footer differs and is part of what the judge may read. Said so that it is not found later.
