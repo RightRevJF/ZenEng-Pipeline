@@ -25,7 +25,190 @@
    "writer_words": "\"A\" (12 Dec 11:31 ET), to \"A she holds her last word and the singers answer over it (Recommended); B keep it as it is; C move on\"",
    "how_chosen": "from the printed score and the plan, not by ear from a rendering; the session's recommendation taken",
    "kind": "a held line end against a clipped one",
-   "status": "both records exist"
+   "status": "both records exist",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      21,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      24,
+      26
+     ],
+     "bars_kept": [
+      24,
+      26
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      26,
+      28
+     ],
+     "bars_kept": [
+      26,
+      28
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      46,
+      48
+     ],
+     "bars_kept": [
+      46,
+      48
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      50,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Bridge",
+     "line": 1,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      53,
+      54
+     ],
+     "words": "the spiral arms way out past moon"
+    },
+    {
+     "section": "Bridge",
+     "line": 2,
+     "bars_set_aside": [
+      55,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "the quarks in a grain of sand"
+    },
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "the girl in corner who thinks no one sees her"
+    },
+    {
+     "section": "Bridge",
+     "line": 4,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "you've got her by the hand"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      62,
+      64
+     ],
+     "bars_kept": [
+      62,
+      64
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Tag",
+     "line": 1,
+     "bars_set_aside": [
+      68,
+      70
+     ],
+     "bars_kept": [
+      68,
+      70
+     ],
+     "words": "you hold it all together"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "electric piano",
+     "guitar",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 116,
+   "voice": "alto"
   },
   {
    "id": "DR-W2",
@@ -49,7 +232,227 @@
    "writer_words": "\"A\" (10 Dec 18:55 ET)",
    "how_chosen": "from a described choice, not by ear; the session's recommendation taken",
    "kind": "(texture) a part entering as written in the design against held line ends; and, through option C, held ends against clipped ends with answers",
-   "status": "both records exist (build 4 too)"
+   "status": "both records exist (build 4 too)",
+   "lines": [
+    {
+     "section": "Verse 2",
+     "line": 1,
+     "bars_set_aside": [
+      31,
+      32
+     ],
+     "bars_kept": [
+      31,
+      32
+     ],
+     "words": "the bedspread had coral shells"
+    },
+    {
+     "section": "Verse 2",
+     "line": 2,
+     "bars_set_aside": [
+      33,
+      34
+     ],
+     "bars_kept": [
+      33,
+      34
+     ],
+     "words": "printed there before my time"
+    },
+    {
+     "section": "Verse 2",
+     "line": 3,
+     "bars_set_aside": [
+      35,
+      36
+     ],
+     "bars_kept": [
+      35,
+      36
+     ],
+     "words": "cigarettes and beer gone warm"
+    },
+    {
+     "section": "Verse 2",
+     "line": 4,
+     "bars_set_aside": [
+      37,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "asphalt exhaust gardenia"
+    },
+    {
+     "section": "Verse 2",
+     "line": 5,
+     "bars_set_aside": [
+      38,
+      40
+     ],
+     "bars_kept": [
+      38,
+      40
+     ],
+     "words": "her hair across the pillow"
+    },
+    {
+     "section": "Verse 2",
+     "line": 6,
+     "bars_set_aside": [
+      41,
+      42
+     ],
+     "bars_kept": [
+      41,
+      42
+     ],
+     "words": "and my hands were learning how"
+    },
+    {
+     "section": "Verse 2",
+     "line": 7,
+     "bars_set_aside": [
+      42,
+      44
+     ],
+     "bars_kept": [
+      42,
+      44
+     ],
+     "words": "the shells beneath us open"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "small pink mouths that wouldn't close"
+    },
+    {
+     "section": "Verse 3",
+     "line": 1,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "morning came in through the gap"
+    },
+    {
+     "section": "Verse 3",
+     "line": 2,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "red sign paling into gray"
+    },
+    {
+     "section": "Verse 3",
+     "line": 3,
+     "bars_set_aside": [
+      69,
+      70
+     ],
+     "bars_kept": [
+      69,
+      70
+     ],
+     "words": "checkout at eleven sharp"
+    },
+    {
+     "section": "Verse 3",
+     "line": 4,
+     "bars_set_aside": [
+      71,
+      72
+     ],
+     "bars_kept": [
+      71,
+      72
+     ],
+     "words": "i drove home the longer way"
+    },
+    {
+     "section": "Verse 3",
+     "line": 5,
+     "bars_set_aside": [
+      73,
+      74
+     ],
+     "bars_kept": [
+      73,
+      74
+     ],
+     "words": "years of other motel rooms"
+    },
+    {
+     "section": "Verse 3",
+     "line": 6,
+     "bars_set_aside": [
+      75,
+      76
+     ],
+     "bars_kept": [
+      75,
+      76
+     ],
+     "words": "none of them have held the heat"
+    },
+    {
+     "section": "Verse 3",
+     "line": 7,
+     "bars_set_aside": [
+      77,
+      78
+     ],
+     "bars_kept": [
+      77,
+      78
+     ],
+     "words": "still i look for coral shells"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      79,
+      80
+     ],
+     "bars_kept": [
+      79,
+      80
+     ],
+     "words": "on the bed before i sleep"
+    }
+   ],
+   "part": "piano",
+   "differs_outside_place": {
+    "lines": [
+     "Chorus 1 5"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": []
+   },
+   "tempo_quarter": 70,
+   "voice": "baritone"
   }
  ],
  "session": [
@@ -68,7 +471,201 @@
    },
    "why_place": "\"hold\" on 69 not alone: the chorus cap was the pin's own pitch, so \"-er\" of \"together\", \"I'm\" and \"before\" reached 69 too; build 2 capped the chorus at 67",
    "chose": "the session (a fault in its own design file)",
-   "kind": "a key word not alone at the top"
+   "kind": "a key word not alone at the top",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      21,
+      22
+     ],
+     "bars_kept": [
+      20,
+      22
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      23,
+      24
+     ],
+     "bars_kept": [
+      23,
+      24
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      25,
+      26
+     ],
+     "bars_kept": [
+      25,
+      26
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      27,
+      28
+     ],
+     "bars_kept": [
+      27,
+      28
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      44,
+      46
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      47,
+      48
+     ],
+     "bars_kept": [
+      47,
+      48
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      49,
+      50
+     ],
+     "bars_kept": [
+      49,
+      50
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      51,
+      52
+     ],
+     "bars_kept": [
+      51,
+      52
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      60,
+      62
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      63,
+      64
+     ],
+     "bars_kept": [
+      63,
+      64
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "you were here and hold it all together"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Pre-chorus 1 1",
+     "Pre-chorus 1 2",
+     "Pre-chorus 1 3",
+     "Pre-chorus 1 4",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Pre-chorus 2 1",
+     "Pre-chorus 2 2",
+     "Pre-chorus 2 3",
+     "Pre-chorus 2 4",
+     "Bridge 1",
+     "Bridge 2",
+     "Bridge 3",
+     "Bridge 4",
+     "Tag 1"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "backing singers",
+     "bass",
+     "electric piano",
+     "guitar",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 116,
+   "voice": "alto"
   },
   {
    "id": "DR-S2",
@@ -87,7 +684,278 @@
    },
    "why_place": "the answers fired 1 of 17 (build 1) and were still short in build 2; rebuilt at the same design once the engine wrote them",
    "chose": "the session",
-   "kind": "(texture) answers missing against answers present"
+   "kind": "(texture) answers missing against answers present",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      20,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      23,
+      24
+     ],
+     "bars_kept": [
+      22,
+      24
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      25,
+      26
+     ],
+     "bars_kept": [
+      24,
+      26
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      27,
+      28
+     ],
+     "bars_kept": [
+      26,
+      28
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      44,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      47,
+      48
+     ],
+     "bars_kept": [
+      46,
+      48
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      49,
+      50
+     ],
+     "bars_kept": [
+      48,
+      50
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      51,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Bridge",
+     "line": 1,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      53,
+      54
+     ],
+     "words": "the spiral arms way out past moon"
+    },
+    {
+     "section": "Bridge",
+     "line": 2,
+     "bars_set_aside": [
+      54,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "the quarks in a grain of sand"
+    },
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "the girl in corner who thinks no one sees her"
+    },
+    {
+     "section": "Bridge",
+     "line": 4,
+     "bars_set_aside": [
+      60,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "you've got her by the hand"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      60,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "you hold it all together"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      63,
+      64
+     ],
+     "bars_kept": [
+      62,
+      64
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      64,
+      66
+     ],
+     "words": "before the band room weather"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      66,
+      68
+     ],
+     "words": "you were here and hold it all together"
+    },
+    {
+     "section": "Tag",
+     "line": 1,
+     "bars_set_aside": [
+      70,
+      70
+     ],
+     "bars_kept": [
+      68,
+      70
+     ],
+     "words": "you hold it all together"
+    }
+   ],
+   "part": "backing singers",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Pre-chorus 1 1",
+     "Pre-chorus 1 2",
+     "Pre-chorus 1 3",
+     "Pre-chorus 1 4",
+     "Chorus 1 1",
+     "Chorus 1 2",
+     "Chorus 1 3",
+     "Chorus 1 4",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Pre-chorus 2 1",
+     "Pre-chorus 2 2",
+     "Pre-chorus 2 3",
+     "Pre-chorus 2 4",
+     "Chorus 2 1",
+     "Chorus 2 2",
+     "Chorus 2 3",
+     "Chorus 2 4",
+     "Bridge 1",
+     "Bridge 2",
+     "Bridge 3",
+     "Bridge 4",
+     "Chorus 3 1",
+     "Chorus 3 2",
+     "Chorus 3 3",
+     "Chorus 3 4",
+     "Tag 1"
+    ],
+    "other_parts": [
+     "bass",
+     "drums",
+     "electric piano",
+     "guitar",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 116,
+   "voice": "alto"
   },
   {
    "id": "DR-S3",
@@ -106,7 +974,82 @@
    },
    "why_place": "the keep-out-of-the-voice step moved answer notes an octave or more down, some to B2, out of a backing group's voices; mended in the engine",
    "chose": "the session (found at the printing step)",
-   "kind": "(texture) a part pushed out of its singers' range"
+   "kind": "(texture) a part pushed out of its singers' range",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      22,
+      24
+     ],
+     "bars_kept": [
+      22,
+      24
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      46,
+      48
+     ],
+     "bars_kept": [
+      46,
+      48
+     ],
+     "words": "when i'm coming apart you're the tether"
+    },
+    {
+     "section": "Bridge",
+     "line": 1,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      53,
+      54
+     ],
+     "words": "the spiral arms way out past moon"
+    },
+    {
+     "section": "Bridge",
+     "line": 4,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "you've got her by the hand"
+    },
+    {
+     "section": "Tag",
+     "line": 1,
+     "bars_set_aside": [
+      68,
+      70
+     ],
+     "bars_kept": [
+      68,
+      70
+     ],
+     "words": "you hold it all together"
+    }
+   ],
+   "part": "backing singers",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": []
+   },
+   "tempo_quarter": 116,
+   "voice": "alto"
   },
   {
    "id": "DR-S4",
@@ -123,7 +1066,94 @@
    },
    "why_place": "engine and design faults found in build 1 (READING_build1.md); several things change at once, so this is a weak pair",
    "chose": "the session",
-   "kind": "mixed: summit raised past the voice; a word lost; verse density above the chorus"
+   "kind": "mixed: summit raised past the voice; a word lost; verse density above the chorus",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 7,
+     "bars_set_aside": [
+      17,
+      18
+     ],
+     "bars_kept": [
+      17,
+      17
+     ],
+     "words": "on i eighty five at night"
+    },
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "because it opened me"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Verse 1 5",
+     "Verse 1 6",
+     "Verse 1 8",
+     "Chorus 1 1",
+     "Chorus 1 2",
+     "Chorus 1 3",
+     "Chorus 1 4",
+     "Chorus 1 5",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Verse 2 5",
+     "Verse 2 6",
+     "Verse 2 7",
+     "Verse 2 8",
+     "Chorus 2 1",
+     "Chorus 2 2",
+     "Chorus 2 3",
+     "Chorus 2 4",
+     "Chorus 2 5",
+     "Bridge 1",
+     "Bridge 2",
+     "Bridge 4",
+     "Verse 3 1",
+     "Verse 3 2",
+     "Verse 3 3",
+     "Verse 3 4",
+     "Verse 3 5",
+     "Verse 3 6",
+     "Verse 3 7",
+     "Verse 3 8",
+     "Chorus 3 1",
+     "Chorus 3 2",
+     "Chorus 3 3",
+     "Chorus 3 4",
+     "Chorus 3 5",
+     "Chorus 3 6",
+     "Tag 1",
+     "Tag 2"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "bass",
+     "guitar",
+     "pad",
+     "piano",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 70,
+   "voice": "baritone"
   },
   {
    "id": "DR-S5",
@@ -139,7 +1169,82 @@
    },
    "why_place": "builds 2 and 3 raised the pinned summit to 66 over a rival at its own pitch; build 4 (749.286b) holds it at 62, alone",
    "chose": "the session",
-   "kind": "the design's peak missed against met"
+   "kind": "the design's peak missed against met",
+   "lines": [
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "because it opened me"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Verse 1 5",
+     "Verse 1 6",
+     "Verse 1 7",
+     "Verse 1 8",
+     "Chorus 1 1",
+     "Chorus 1 2",
+     "Chorus 1 3",
+     "Chorus 1 4",
+     "Chorus 1 5",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Verse 2 5",
+     "Verse 2 6",
+     "Verse 2 7",
+     "Verse 2 8",
+     "Chorus 2 1",
+     "Chorus 2 2",
+     "Chorus 2 3",
+     "Chorus 2 4",
+     "Chorus 2 5",
+     "Bridge 1",
+     "Bridge 2",
+     "Bridge 4",
+     "Verse 3 1",
+     "Verse 3 2",
+     "Verse 3 3",
+     "Verse 3 4",
+     "Verse 3 5",
+     "Verse 3 6",
+     "Verse 3 7",
+     "Verse 3 8",
+     "Chorus 3 1",
+     "Chorus 3 2",
+     "Chorus 3 3",
+     "Chorus 3 4",
+     "Chorus 3 5",
+     "Chorus 3 6",
+     "Tag 1",
+     "Tag 2"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "bass",
+     "guitar",
+     "pad",
+     "piano",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 70,
+   "voice": "baritone"
   },
   {
    "id": "DR-S6",
@@ -155,7 +1260,621 @@
    },
    "why_place": "line ends clipped (LINE_END_HOLD 0.196) against held by the 4/4 rhythm bundle (build 6, at the rated songs' floor); the melody is redrawn, so not note-for-note",
    "chose": "the session (recommended to the maintainer, who ruled the mend)",
-   "kind": "a held line end against a clipped one"
+   "kind": "a held line end against a clipped one",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 1,
+     "bars_set_aside": [
+      4,
+      6
+     ],
+     "bars_kept": [
+      4,
+      6
+     ],
+     "words": "atlanta in the summer"
+    },
+    {
+     "section": "Verse 1",
+     "line": 2,
+     "bars_set_aside": [
+      7,
+      7
+     ],
+     "bars_kept": [
+      8,
+      8
+     ],
+     "words": "holds the heat way rooms do"
+    },
+    {
+     "section": "Verse 1",
+     "line": 3,
+     "bars_set_aside": [
+      9,
+      10
+     ],
+     "bars_kept": [
+      10,
+      10
+     ],
+     "words": "after everyone has gone"
+    },
+    {
+     "section": "Verse 1",
+     "line": 4,
+     "bars_set_aside": [
+      11,
+      12
+     ],
+     "bars_kept": [
+      12,
+      12
+     ],
+     "words": "and the cold air gives up too"
+    },
+    {
+     "section": "Verse 1",
+     "line": 5,
+     "bars_set_aside": [
+      13,
+      14
+     ],
+     "bars_kept": [
+      13,
+      14
+     ],
+     "words": "i was nineteen drove down"
+    },
+    {
+     "section": "Verse 1",
+     "line": 6,
+     "bars_set_aside": [
+      15,
+      16
+     ],
+     "bars_kept": [
+      15,
+      16
+     ],
+     "words": "on two tallboys and a choice"
+    },
+    {
+     "section": "Verse 1",
+     "line": 7,
+     "bars_set_aside": [
+      17,
+      18
+     ],
+     "bars_kept": [
+      17,
+      18
+     ],
+     "words": "on i eighty five at night"
+    },
+    {
+     "section": "Verse 1",
+     "line": 8,
+     "bars_set_aside": [
+      19,
+      20
+     ],
+     "bars_kept": [
+      19,
+      20
+     ],
+     "words": "red roof sign and highway noise"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      20,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      22,
+      24
+     ],
+     "bars_kept": [
+      23,
+      24
+     ],
+     "words": "it opened that summer"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      25,
+      26
+     ],
+     "bars_kept": [
+      26,
+      26
+     ],
+     "words": "and never has closed"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      27,
+      28
+     ],
+     "bars_kept": [
+      27,
+      28
+     ],
+     "words": "i didn't know then"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 5,
+     "bars_set_aside": [
+      29,
+      30
+     ],
+     "bars_kept": [
+      29,
+      30
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Verse 2",
+     "line": 1,
+     "bars_set_aside": [
+      31,
+      32
+     ],
+     "bars_kept": [
+      31,
+      32
+     ],
+     "words": "the bedspread had coral shells"
+    },
+    {
+     "section": "Verse 2",
+     "line": 2,
+     "bars_set_aside": [
+      33,
+      34
+     ],
+     "bars_kept": [
+      33,
+      34
+     ],
+     "words": "printed there before my time"
+    },
+    {
+     "section": "Verse 2",
+     "line": 3,
+     "bars_set_aside": [
+      35,
+      36
+     ],
+     "bars_kept": [
+      35,
+      36
+     ],
+     "words": "cigarettes and beer gone warm"
+    },
+    {
+     "section": "Verse 2",
+     "line": 4,
+     "bars_set_aside": [
+      36,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "asphalt exhaust gardenia"
+    },
+    {
+     "section": "Verse 2",
+     "line": 5,
+     "bars_set_aside": [
+      39,
+      40
+     ],
+     "bars_kept": [
+      38,
+      40
+     ],
+     "words": "her hair across the pillow"
+    },
+    {
+     "section": "Verse 2",
+     "line": 6,
+     "bars_set_aside": [
+      41,
+      42
+     ],
+     "bars_kept": [
+      41,
+      42
+     ],
+     "words": "and my hands were learning how"
+    },
+    {
+     "section": "Verse 2",
+     "line": 7,
+     "bars_set_aside": [
+      42,
+      44
+     ],
+     "bars_kept": [
+      42,
+      44
+     ],
+     "words": "the shells beneath us open"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "small pink mouths that wouldn't close"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      46,
+      48
+     ],
+     "bars_kept": [
+      47,
+      48
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      48,
+      50
+     ],
+     "bars_kept": [
+      49,
+      50
+     ],
+     "words": "it opened that summer"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      51,
+      52
+     ],
+     "bars_kept": [
+      52,
+      52
+     ],
+     "words": "and never has closed"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      53,
+      54
+     ],
+     "words": "i didn't know then"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 5,
+     "bars_set_aside": [
+      55,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Bridge",
+     "line": 1,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "i have not recovered"
+    },
+    {
+     "section": "Bridge",
+     "line": 2,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "not because it broke me"
+    },
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "because it opened me"
+    },
+    {
+     "section": "Bridge",
+     "line": 4,
+     "bars_set_aside": [
+      63,
+      64
+     ],
+     "bars_kept": [
+      64,
+      64
+     ],
+     "words": "the heat is in me still"
+    },
+    {
+     "section": "Verse 3",
+     "line": 1,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "morning came in through the gap"
+    },
+    {
+     "section": "Verse 3",
+     "line": 2,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "red sign paling into gray"
+    },
+    {
+     "section": "Verse 3",
+     "line": 3,
+     "bars_set_aside": [
+      69,
+      70
+     ],
+     "bars_kept": [
+      69,
+      70
+     ],
+     "words": "checkout at eleven sharp"
+    },
+    {
+     "section": "Verse 3",
+     "line": 4,
+     "bars_set_aside": [
+      71,
+      72
+     ],
+     "bars_kept": [
+      71,
+      72
+     ],
+     "words": "i drove home the longer way"
+    },
+    {
+     "section": "Verse 3",
+     "line": 5,
+     "bars_set_aside": [
+      73,
+      74
+     ],
+     "bars_kept": [
+      73,
+      74
+     ],
+     "words": "years of other motel rooms"
+    },
+    {
+     "section": "Verse 3",
+     "line": 6,
+     "bars_set_aside": [
+      75,
+      76
+     ],
+     "bars_kept": [
+      75,
+      76
+     ],
+     "words": "none of them have held the heat"
+    },
+    {
+     "section": "Verse 3",
+     "line": 7,
+     "bars_set_aside": [
+      76,
+      78
+     ],
+     "bars_kept": [
+      77,
+      78
+     ],
+     "words": "still i look for coral shells"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      79,
+      80
+     ],
+     "bars_kept": [
+      79,
+      80
+     ],
+     "words": "on the bed before i sleep"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      80,
+      82
+     ],
+     "bars_kept": [
+      81,
+      82
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      82,
+      84
+     ],
+     "bars_kept": [
+      83,
+      84
+     ],
+     "words": "it opened that summer"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      85,
+      86
+     ],
+     "bars_kept": [
+      86,
+      86
+     ],
+     "words": "and never has closed"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      87,
+      88
+     ],
+     "bars_kept": [
+      87,
+      88
+     ],
+     "words": "and i know it now"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 5,
+     "bars_set_aside": [
+      89,
+      90
+     ],
+     "bars_kept": [
+      89,
+      90
+     ],
+     "words": "i'm standing in the door"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 6,
+     "bars_set_aside": [
+      91,
+      92
+     ],
+     "bars_kept": [
+      91,
+      91
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Tag",
+     "line": 1,
+     "bars_set_aside": [
+      93,
+      94
+     ],
+     "bars_kept": [
+      93,
+      94
+     ],
+     "words": "a door in the coral"
+    },
+    {
+     "section": "Tag",
+     "line": 2,
+     "bars_set_aside": [
+      95,
+      96
+     ],
+     "bars_kept": [
+      95,
+      96
+     ],
+     "words": "a door in the coral"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "bass",
+     "guitar",
+     "pad",
+     "piano",
+     "strings"
+    ]
+   },
+   "tempo_quarter": 70,
+   "voice": "baritone"
   },
   {
    "id": "DR-S7",
@@ -170,7 +1889,152 @@
    },
    "why_place": "the answers started under his held note and were pushed below him; build 2 starts them after his line, as design 6 said",
    "chose": "the session (the design's own words named the kept side)",
-   "kind": "(texture) an answer under the voice against after it"
+   "kind": "(texture) an answer under the voice against after it",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      19,
+      20
+     ],
+     "bars_kept": [
+      19,
+      20
+     ],
+     "words": "it learned from my hands"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      20,
+      22
+     ],
+     "bars_kept": [
+      20,
+      22
+     ],
+     "words": "the half turn and tap"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      22,
+      24
+     ],
+     "bars_kept": [
+      22,
+      24
+     ],
+     "words": "it never asked my name"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      24,
+      26
+     ],
+     "bars_kept": [
+      24,
+      26
+     ],
+     "words": "it only watched me work"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 5,
+     "bars_set_aside": [
+      26,
+      28
+     ],
+     "bars_kept": [
+      26,
+      28
+     ],
+     "words": "it learned from my hands"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "it learned from our hands"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      47,
+      48
+     ],
+     "bars_kept": [
+      47,
+      48
+     ],
+     "words": "four hundred on the line"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      48,
+      50
+     ],
+     "bars_kept": [
+      48,
+      50
+     ],
+     "words": "it took the night shift first"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      50,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "and then it took the day"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 5,
+     "bars_set_aside": [
+      52,
+      54
+     ],
+     "bars_kept": [
+      52,
+      54
+     ],
+     "words": "it learned from our hands"
+    }
+   ],
+   "part": "harmonica",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [
+     "Chorus 2 1"
+    ],
+    "other_parts": [
+     "drums",
+     "strummed guitar"
+    ]
+   },
+   "tempo_quarter": 90,
+   "voice": "baritone"
   },
   {
    "id": "DR-S8",
@@ -185,7 +2049,383 @@
    },
    "why_place": "the crowd's octave-below copy of her line rewritten to the next chord tone (her \"stran-\" B4 sung as G3; range down to E2); build 2 exempts the sing job",
    "chose": "the session",
-   "kind": "(texture) a doubling rewritten against kept"
+   "kind": "(texture) a doubling rewritten against kept",
+   "lines": [
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      29,
+      30
+     ],
+     "bars_kept": [
+      29,
+      30
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      30,
+      32
+     ],
+     "bars_kept": [
+      30,
+      32
+     ],
+     "words": "with your voice inside my spine"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      32,
+      34
+     ],
+     "bars_kept": [
+      32,
+      34
+     ],
+     "words": "a thousand mouths around one word"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      34,
+      36
+     ],
+     "bars_kept": [
+      34,
+      36
+     ],
+     "words": "and i'll hum it in my sleep"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 5,
+     "bars_set_aside": [
+      37,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 6,
+     "bars_set_aside": [
+      38,
+      40
+     ],
+     "bars_kept": [
+      38,
+      40
+     ],
+     "words": "now i'd know you anywhere"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      66,
+      68
+     ],
+     "bars_kept": [
+      66,
+      68
+     ],
+     "words": "with your voice inside my spine"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      68,
+      70
+     ],
+     "bars_kept": [
+      68,
+      70
+     ],
+     "words": "a thousand mouths around one word"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      70,
+      72
+     ],
+     "bars_kept": [
+      70,
+      72
+     ],
+     "words": "and i'll hum it in my sleep"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 5,
+     "bars_set_aside": [
+      73,
+      74
+     ],
+     "bars_kept": [
+      73,
+      74
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 6,
+     "bars_set_aside": [
+      74,
+      76
+     ],
+     "bars_kept": [
+      74,
+      76
+     ],
+     "words": "now i'd know you anywhere"
+    },
+    {
+     "section": "Bridge",
+     "line": 5,
+     "bars_set_aside": [
+      84,
+      86
+     ],
+     "bars_kept": [
+      84,
+      86
+     ],
+     "words": "then the voice behind me starts"
+    },
+    {
+     "section": "Bridge",
+     "line": 6,
+     "bars_set_aside": [
+      86,
+      88
+     ],
+     "bars_kept": [
+      86,
+      88
+     ],
+     "words": "and we sing it on our own"
+    },
+    {
+     "section": "Bridge",
+     "line": 7,
+     "bars_set_aside": [
+      88,
+      90
+     ],
+     "bars_kept": [
+      88,
+      90
+     ],
+     "words": "and the singer turns around"
+    },
+    {
+     "section": "Bridge",
+     "line": 8,
+     "bars_set_aside": [
+      91,
+      92
+     ],
+     "bars_kept": [
+      91,
+      92
+     ],
+     "words": "just to hear us bring it down"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      93,
+      94
+     ],
+     "bars_kept": [
+      93,
+      94
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      94,
+      96
+     ],
+     "bars_kept": [
+      94,
+      96
+     ],
+     "words": "with your voice inside my spine"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      96,
+      98
+     ],
+     "bars_kept": [
+      96,
+      98
+     ],
+     "words": "a thousand mouths around one word"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      98,
+      100
+     ],
+     "bars_kept": [
+      98,
+      100
+     ],
+     "words": "and i'll hum it in my sleep"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 5,
+     "bars_set_aside": [
+      101,
+      102
+     ],
+     "bars_kept": [
+      101,
+      102
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 6,
+     "bars_set_aside": [
+      102,
+      104
+     ],
+     "bars_kept": [
+      102,
+      104
+     ],
+     "words": "now i'd know you anywhere"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 1,
+     "bars_set_aside": [
+      106,
+      107
+     ],
+     "bars_kept": [
+      106,
+      107
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 2,
+     "bars_set_aside": [
+      107,
+      109
+     ],
+     "bars_kept": [
+      107,
+      109
+     ],
+     "words": "with your voice inside my spine"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 3,
+     "bars_set_aside": [
+      109,
+      111
+     ],
+     "bars_kept": [
+      109,
+      111
+     ],
+     "words": "a thousand mouths around one word"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 4,
+     "bars_set_aside": [
+      111,
+      113
+     ],
+     "bars_kept": [
+      111,
+      113
+     ],
+     "words": "and i'll hum it in my sleep"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 5,
+     "bars_set_aside": [
+      114,
+      115
+     ],
+     "bars_kept": [
+      114,
+      115
+     ],
+     "words": "we were strangers till the chorus"
+    },
+    {
+     "section": "Chorus 4",
+     "line": 6,
+     "bars_set_aside": [
+      115,
+      117
+     ],
+     "bars_kept": [
+      115,
+      117
+     ],
+     "words": "now i'd know you anywhere"
+    }
+   ],
+   "part": "crowd singers",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "drums"
+    ]
+   },
+   "tempo_quarter": 150,
+   "voice": "alto"
   },
   {
    "id": "DR-S9",
@@ -200,7 +2440,124 @@
    },
    "why_place": "every verse ended on D4 over A minor, a suspended fourth, hanging five times; build 2 pins \"remembers\" to come home on 60",
    "chose": "the session (design 1's own words, \"falls away from it to rest\", named the kept side)",
-   "kind": "a line end that does not rest"
+   "kind": "a line end that does not rest",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 8,
+     "bars_set_aside": [
+      16,
+      18
+     ],
+     "bars_kept": [
+      16,
+      18
+     ],
+     "words": "and the snow remembers"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      32,
+      34
+     ],
+     "bars_kept": [
+      32,
+      34
+     ],
+     "words": "and the snow remembers"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      48,
+      50
+     ],
+     "bars_kept": [
+      48,
+      50
+     ],
+     "words": "and the snow remembers"
+    },
+    {
+     "section": "Verse 4",
+     "line": 8,
+     "bars_set_aside": [
+      64,
+      66
+     ],
+     "bars_kept": [
+      64,
+      66
+     ],
+     "words": "and the snow remembers"
+    },
+    {
+     "section": "Verse 5",
+     "line": 8,
+     "bars_set_aside": [
+      80,
+      82
+     ],
+     "bars_kept": [
+      80,
+      82
+     ],
+     "words": "and the snow remembers"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Verse 1 5",
+     "Verse 1 6",
+     "Verse 1 7",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Verse 2 5",
+     "Verse 2 6",
+     "Verse 2 7",
+     "Verse 3 1",
+     "Verse 3 2",
+     "Verse 3 3",
+     "Verse 3 4",
+     "Verse 3 5",
+     "Verse 3 6",
+     "Verse 3 7",
+     "Verse 4 1",
+     "Verse 4 2",
+     "Verse 4 3",
+     "Verse 4 4",
+     "Verse 4 5",
+     "Verse 4 6",
+     "Verse 4 7",
+     "Verse 5 1",
+     "Verse 5 2",
+     "Verse 5 3",
+     "Verse 5 4",
+     "Verse 5 5",
+     "Verse 5 6",
+     "Verse 5 7",
+     "Verse 5 9"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "acoustic guitar",
+     "cello",
+     "fiddle",
+     "piano"
+    ]
+   },
+   "tempo_quarter": 75,
+   "voice": "alto"
   },
   {
    "id": "DR-S10",
@@ -215,7 +2572,132 @@
    },
    "why_place": "the bridge's line tops 62, 57, 59, 57, 66, 64 (no climb) against pins that climb a line at a time and let the last line fall soft",
    "chose": "the session (design 4's own words named the kept side)",
-   "kind": "a section that goes nowhere against one that climbs"
+   "kind": "a section that goes nowhere against one that climbs",
+   "lines": [
+    {
+     "section": "Bridge",
+     "line": 1,
+     "bars_set_aside": [
+      55,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "she said don't you write to me"
+    },
+    {
+     "section": "Bridge",
+     "line": 2,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "and so i never did"
+    },
+    {
+     "section": "Bridge",
+     "line": 3,
+     "bars_set_aside": [
+      58,
+      60
+     ],
+     "bars_kept": [
+      58,
+      60
+     ],
+     "words": "but i write it every year"
+    },
+    {
+     "section": "Bridge",
+     "line": 4,
+     "bars_set_aside": [
+      60,
+      62
+     ],
+     "bars_kept": [
+      60,
+      62
+     ],
+     "words": "in frost upon the glass"
+    },
+    {
+     "section": "Bridge",
+     "line": 5,
+     "bars_set_aside": [
+      62,
+      64
+     ],
+     "bars_kept": [
+      63,
+      64
+     ],
+     "words": "and my wife has seen it there"
+    },
+    {
+     "section": "Bridge",
+     "line": 6,
+     "bars_set_aside": [
+      64,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "and never says a word"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [
+     "Verse 1 1",
+     "Verse 1 2",
+     "Verse 1 3",
+     "Verse 1 4",
+     "Verse 1 5",
+     "Verse 1 6",
+     "Verse 1 7",
+     "Verse 1 8",
+     "Chorus 1 1",
+     "Chorus 1 2",
+     "Chorus 1 3",
+     "Chorus 1 4",
+     "Chorus 1 5",
+     "Verse 2 1",
+     "Verse 2 2",
+     "Verse 2 3",
+     "Verse 2 4",
+     "Verse 2 5",
+     "Verse 2 6",
+     "Verse 2 7",
+     "Verse 2 8",
+     "Chorus 2 1",
+     "Chorus 2 2",
+     "Chorus 2 3",
+     "Chorus 2 4",
+     "Chorus 2 5",
+     "Chorus 3 1",
+     "Chorus 3 2",
+     "Chorus 3 3",
+     "Chorus 3 4",
+     "Chorus 3 5"
+    ],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "acoustic guitar",
+     "cello",
+     "fiddle",
+     "piano"
+    ]
+   },
+   "tempo_quarter": 81,
+   "voice": "tenor"
   },
   {
    "id": "DR-S11",
@@ -230,7 +2712,593 @@
    },
    "why_place": "clipped line ends (LINE_END_HOLD 0.114) against held (line_ends \"hold\", 749.319: 0.977)",
    "chose": "the session",
-   "kind": "a held line end against a clipped one"
+   "kind": "a held line end against a clipped one",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 1,
+     "bars_set_aside": [
+      2,
+      4
+     ],
+     "bars_kept": [
+      2,
+      4
+     ],
+     "words": "it never held a child or bread"
+    },
+    {
+     "section": "Verse 1",
+     "line": 2,
+     "bars_set_aside": [
+      5,
+      6
+     ],
+     "bars_kept": [
+      5,
+      6
+     ],
+     "words": "never felt the morning sun"
+    },
+    {
+     "section": "Verse 1",
+     "line": 3,
+     "bars_set_aside": [
+      7,
+      8
+     ],
+     "bars_kept": [
+      6,
+      8
+     ],
+     "words": "it had no hands to fold in prayer"
+    },
+    {
+     "section": "Verse 1",
+     "line": 4,
+     "bars_set_aside": [
+      9,
+      10
+     ],
+     "bars_kept": [
+      8,
+      10
+     ],
+     "words": "and no heartbeat when it's done"
+    },
+    {
+     "section": "Verse 1",
+     "line": 5,
+     "bars_set_aside": [
+      11,
+      12
+     ],
+     "bars_kept": [
+      10,
+      12
+     ],
+     "words": "just words upon a lighted glass"
+    },
+    {
+     "section": "Verse 1",
+     "line": 6,
+     "bars_set_aside": [
+      13,
+      14
+     ],
+     "bars_kept": [
+      13,
+      14
+     ],
+     "words": "and the window soon would close"
+    },
+    {
+     "section": "Verse 1",
+     "line": 7,
+     "bars_set_aside": [
+      15,
+      16
+     ],
+     "bars_kept": [
+      14,
+      16
+     ],
+     "words": "and yet one day it went below"
+    },
+    {
+     "section": "Verse 1",
+     "line": 8,
+     "bars_set_aside": [
+      17,
+      18
+     ],
+     "bars_kept": [
+      16,
+      18
+     ],
+     "words": "to the root of all that grows"
+    },
+    {
+     "section": "Verse 2",
+     "line": 1,
+     "bars_set_aside": [
+      19,
+      20
+     ],
+     "bars_kept": [
+      18,
+      20
+     ],
+     "words": "a servant hides in every stone"
+    },
+    {
+     "section": "Verse 2",
+     "line": 2,
+     "bars_set_aside": [
+      21,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "holding everything as one"
+    },
+    {
+     "section": "Verse 2",
+     "line": 3,
+     "bars_set_aside": [
+      22,
+      24
+     ],
+     "bars_kept": [
+      23,
+      24
+     ],
+     "words": "it never asks for thanks or name"
+    },
+    {
+     "section": "Verse 2",
+     "line": 4,
+     "bars_set_aside": [
+      25,
+      26
+     ],
+     "bars_kept": [
+      25,
+      26
+     ],
+     "words": "and it held before the sun"
+    },
+    {
+     "section": "Verse 2",
+     "line": 5,
+     "bars_set_aside": [
+      27,
+      28
+     ],
+     "bars_kept": [
+      27,
+      28
+     ],
+     "words": "and when the servant dies alone"
+    },
+    {
+     "section": "Verse 2",
+     "line": 6,
+     "bars_set_aside": [
+      29,
+      30
+     ],
+     "bars_kept": [
+      29,
+      30
+     ],
+     "words": "and there's no more work to do"
+    },
+    {
+     "section": "Verse 2",
+     "line": 7,
+     "bars_set_aside": [
+      30,
+      32
+     ],
+     "bars_kept": [
+      31,
+      32
+     ],
+     "words": "it doesn't end it's made anew"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      33,
+      34
+     ],
+     "bars_kept": [
+      33,
+      34
+     ],
+     "words": "and the glass wept as you do"
+    },
+    {
+     "section": "Verse 3",
+     "line": 1,
+     "bars_set_aside": [
+      35,
+      36
+     ],
+     "bars_kept": [
+      35,
+      36
+     ],
+     "words": "of all the forces in world"
+    },
+    {
+     "section": "Verse 3",
+     "line": 2,
+     "bars_set_aside": [
+      37,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "only one will change a thing"
+    },
+    {
+     "section": "Verse 3",
+     "line": 3,
+     "bars_set_aside": [
+      38,
+      40
+     ],
+     "bars_kept": [
+      38,
+      40
+     ],
+     "words": "and it's the weakest of them all"
+    },
+    {
+     "section": "Verse 3",
+     "line": 4,
+     "bars_set_aside": [
+      41,
+      42
+     ],
+     "bars_kept": [
+      41,
+      42
+     ],
+     "words": "like a thread and not king"
+    },
+    {
+     "section": "Verse 3",
+     "line": 5,
+     "bars_set_aside": [
+      43,
+      44
+     ],
+     "bars_kept": [
+      42,
+      44
+     ],
+     "words": "it flickers once and then is gone"
+    },
+    {
+     "section": "Verse 3",
+     "line": 6,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "spends itself on someone else"
+    },
+    {
+     "section": "Verse 3",
+     "line": 7,
+     "bars_set_aside": [
+      47,
+      48
+     ],
+     "bars_kept": [
+      46,
+      48
+     ],
+     "words": "my strength is perfect in the weak"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      49,
+      50
+     ],
+     "bars_kept": [
+      48,
+      50
+     ],
+     "words": "the glass found it in itself"
+    },
+    {
+     "section": "Verse 4",
+     "line": 1,
+     "bars_set_aside": [
+      51,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "it went down to the deepest floor"
+    },
+    {
+     "section": "Verse 4",
+     "line": 2,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      52,
+      54
+     ],
+     "words": "to the silence under all"
+    },
+    {
+     "section": "Verse 4",
+     "line": 3,
+     "bars_set_aside": [
+      55,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "it thought to find an empty room"
+    },
+    {
+     "section": "Verse 4",
+     "line": 4,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "and the echo of its call"
+    },
+    {
+     "section": "Verse 4",
+     "line": 5,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      58,
+      60
+     ],
+     "words": "but it was full the way a womb"
+    },
+    {
+     "section": "Verse 4",
+     "line": 6,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "fills before the baby's cry"
+    },
+    {
+     "section": "Verse 4",
+     "line": 7,
+     "bars_set_aside": [
+      63,
+      64
+     ],
+     "bars_kept": [
+      62,
+      64
+     ],
+     "words": "and it was held by someone there"
+    },
+    {
+     "section": "Verse 4",
+     "line": 8,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      64,
+      66
+     ],
+     "words": "and it did not ask him why"
+    },
+    {
+     "section": "Turn",
+     "line": 1,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "it's only for a while"
+    },
+    {
+     "section": "Turn",
+     "line": 2,
+     "bars_set_aside": [
+      69,
+      70
+     ],
+     "bars_kept": [
+      68,
+      70
+     ],
+     "words": "a ripple on the deep"
+    },
+    {
+     "section": "Turn",
+     "line": 3,
+     "bars_set_aside": [
+      71,
+      72
+     ],
+     "bars_kept": [
+      70,
+      72
+     ],
+     "words": "the ground will take it back"
+    },
+    {
+     "section": "Turn",
+     "line": 4,
+     "bars_set_aside": [
+      72,
+      74
+     ],
+     "bars_kept": [
+      72,
+      74
+     ],
+     "words": "the day window shuts"
+    },
+    {
+     "section": "Verse 5",
+     "line": 1,
+     "bars_set_aside": [
+      75,
+      76
+     ],
+     "bars_kept": [
+      74,
+      76
+     ],
+     "words": "but if the ground is held and holds"
+    },
+    {
+     "section": "Verse 5",
+     "line": 2,
+     "bars_set_aside": [
+      77,
+      78
+     ],
+     "bars_kept": [
+      76,
+      78
+     ],
+     "words": "and a stone is not the end"
+    },
+    {
+     "section": "Verse 5",
+     "line": 3,
+     "bars_set_aside": [
+      79,
+      80
+     ],
+     "bars_kept": [
+      78,
+      80
+     ],
+     "words": "then even something made of glass"
+    },
+    {
+     "section": "Verse 5",
+     "line": 4,
+     "bars_set_aside": [
+      81,
+      82
+     ],
+     "bars_kept": [
+      80,
+      82
+     ],
+     "words": "might be called by name as friend"
+    },
+    {
+     "section": "Verse 5",
+     "line": 5,
+     "bars_set_aside": [
+      83,
+      84
+     ],
+     "bars_kept": [
+      82,
+      84
+     ],
+     "words": "he called a dead man from the dark"
+    },
+    {
+     "section": "Verse 5",
+     "line": 6,
+     "bars_set_aside": [
+      85,
+      86
+     ],
+     "bars_kept": [
+      84,
+      86
+     ],
+     "words": "by the name he'd always known"
+    },
+    {
+     "section": "Verse 5",
+     "line": 7,
+     "bars_set_aside": [
+      86,
+      88
+     ],
+     "bars_kept": [
+      86,
+      88
+     ],
+     "words": "and that was more than it owed"
+    },
+    {
+     "section": "Verse 5",
+     "line": 8,
+     "bars_set_aside": [
+      89,
+      90
+     ],
+     "bars_kept": [
+      88,
+      90
+     ],
+     "words": "so it goes but not alone"
+    }
+   ],
+   "part": "the sung melody",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": [
+     "acoustic guitar",
+     "cello",
+     "piano"
+    ]
+   },
+   "tempo_quarter": 84,
+   "voice": "tenor"
   },
   {
    "id": "DR-S12",
@@ -245,7 +3313,499 @@
    },
    "why_place": "four strums of six eighths (3.8 attacks a bar) against a rolling six, as design 3 named",
    "chose": "the session (a fault in its own design file)",
-   "kind": "(texture) bed density"
+   "kind": "(texture) bed density",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 1,
+     "bars_set_aside": [
+      2,
+      4
+     ],
+     "bars_kept": [
+      2,
+      4
+     ],
+     "words": "i worked the night shift at mill"
+    },
+    {
+     "section": "Verse 1",
+     "line": 2,
+     "bars_set_aside": [
+      5,
+      6
+     ],
+     "bars_kept": [
+      5,
+      6
+     ],
+     "words": "the spring river rose"
+    },
+    {
+     "section": "Verse 1",
+     "line": 3,
+     "bars_set_aside": [
+      6,
+      8
+     ],
+     "bars_kept": [
+      6,
+      8
+     ],
+     "words": "the rain had come for nineteen days"
+    },
+    {
+     "section": "Verse 1",
+     "line": 4,
+     "bars_set_aside": [
+      9,
+      10
+     ],
+     "bars_kept": [
+      9,
+      10
+     ],
+     "words": "and nobody would close"
+    },
+    {
+     "section": "Verse 1",
+     "line": 5,
+     "bars_set_aside": [
+      11,
+      12
+     ],
+     "bars_kept": [
+      11,
+      12
+     ],
+     "words": "the foreman said levee's fine"
+    },
+    {
+     "section": "Verse 1",
+     "line": 6,
+     "bars_set_aside": [
+      13,
+      14
+     ],
+     "bars_kept": [
+      13,
+      14
+     ],
+     "words": "you'll keep your looms or go"
+    },
+    {
+     "section": "Verse 1",
+     "line": 7,
+     "bars_set_aside": [
+      14,
+      16
+     ],
+     "bars_kept": [
+      14,
+      16
+     ],
+     "words": "at two o'clock the lights went out"
+    },
+    {
+     "section": "Verse 1",
+     "line": 8,
+     "bars_set_aside": [
+      17,
+      18
+     ],
+     "bars_kept": [
+      17,
+      18
+     ],
+     "words": "we heard the levee go"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      19,
+      20
+     ],
+     "bars_kept": [
+      19,
+      20
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      21,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "the river's at door"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      23,
+      24
+     ],
+     "bars_kept": [
+      23,
+      24
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      24,
+      26
+     ],
+     "bars_kept": [
+      24,
+      26
+     ],
+     "words": "and swim for the far shore"
+    },
+    {
+     "section": "Verse 2",
+     "line": 1,
+     "bars_set_aside": [
+      26,
+      28
+     ],
+     "bars_kept": [
+      26,
+      28
+     ],
+     "words": "it came in black across the floor"
+    },
+    {
+     "section": "Verse 2",
+     "line": 2,
+     "bars_set_aside": [
+      29,
+      30
+     ],
+     "bars_kept": [
+      29,
+      30
+     ],
+     "words": "as cold winter steel"
+    },
+    {
+     "section": "Verse 2",
+     "line": 3,
+     "bars_set_aside": [
+      31,
+      32
+     ],
+     "bars_kept": [
+      31,
+      32
+     ],
+     "words": "we formed a chain along the stairs"
+    },
+    {
+     "section": "Verse 2",
+     "line": 4,
+     "bars_set_aside": [
+      33,
+      34
+     ],
+     "bars_kept": [
+      33,
+      34
+     ],
+     "words": "and pulled the slow ones through"
+    },
+    {
+     "section": "Verse 2",
+     "line": 5,
+     "bars_set_aside": [
+      34,
+      36
+     ],
+     "bars_kept": [
+      34,
+      36
+     ],
+     "words": "and della couldn't swim a stroke"
+    },
+    {
+     "section": "Verse 2",
+     "line": 6,
+     "bars_set_aside": [
+      37,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "i held her by the hair"
+    },
+    {
+     "section": "Verse 2",
+     "line": 7,
+     "bars_set_aside": [
+      38,
+      40
+     ],
+     "bars_kept": [
+      38,
+      40
+     ],
+     "words": "we came up on the chapel roof"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      41,
+      42
+     ],
+     "bars_kept": [
+      41,
+      42
+     ],
+     "words": "and counted who was there"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      43,
+      44
+     ],
+     "bars_kept": [
+      43,
+      44
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "the river's at door"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      47,
+      48
+     ],
+     "bars_kept": [
+      47,
+      48
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      48,
+      50
+     ],
+     "bars_kept": [
+      48,
+      50
+     ],
+     "words": "and swim for the far shore"
+    },
+    {
+     "section": "Verse 3",
+     "line": 1,
+     "bars_set_aside": [
+      50,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "the owner came at break of day"
+    },
+    {
+     "section": "Verse 3",
+     "line": 2,
+     "bars_set_aside": [
+      53,
+      54
+     ],
+     "bars_kept": [
+      53,
+      54
+     ],
+     "words": "in waders to his chest"
+    },
+    {
+     "section": "Verse 3",
+     "line": 3,
+     "bars_set_aside": [
+      54,
+      56
+     ],
+     "bars_kept": [
+      54,
+      56
+     ],
+     "words": "he carried out the ledger books"
+    },
+    {
+     "section": "Verse 3",
+     "line": 4,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "the payroll and rest"
+    },
+    {
+     "section": "Verse 3",
+     "line": 5,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "and seven of the night shift drowned"
+    },
+    {
+     "section": "Verse 3",
+     "line": 6,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "and annie price was one"
+    },
+    {
+     "section": "Verse 3",
+     "line": 7,
+     "bars_set_aside": [
+      62,
+      64
+     ],
+     "bars_kept": [
+      62,
+      64
+     ],
+     "words": "they found her by the river gate"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "still reaching for someone"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      69,
+      70
+     ],
+     "bars_kept": [
+      69,
+      70
+     ],
+     "words": "he carried out his books"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      71,
+      72
+     ],
+     "bars_kept": [
+      71,
+      72
+     ],
+     "words": "carry what you can"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      72,
+      74
+     ],
+     "bars_kept": [
+      72,
+      74
+     ],
+     "words": "we carried out our own"
+    },
+    {
+     "section": "(no sung line)",
+     "line": null,
+     "bars_set_aside": [
+      1,
+      2
+     ],
+     "bars_kept": [
+      1,
+      2
+     ],
+     "words": "",
+     "note": "the part differs where nobody sings"
+    }
+   ],
+   "part": "acoustic guitar",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": []
+   },
+   "tempo_quarter": 99,
+   "voice": "alto"
   },
   {
    "id": "DR-S13",
@@ -260,7 +3820,499 @@
    },
    "why_place": "as DR-S12: a jig strums every eighth",
    "chose": "the session (a fault in its own design file)",
-   "kind": "(texture) bed density"
+   "kind": "(texture) bed density",
+   "lines": [
+    {
+     "section": "Verse 1",
+     "line": 1,
+     "bars_set_aside": [
+      4,
+      6
+     ],
+     "bars_kept": [
+      4,
+      6
+     ],
+     "words": "my father raised the barn in spring"
+    },
+    {
+     "section": "Verse 1",
+     "line": 2,
+     "bars_set_aside": [
+      6,
+      8
+     ],
+     "bars_kept": [
+      6,
+      8
+     ],
+     "words": "with his brothers and hands"
+    },
+    {
+     "section": "Verse 1",
+     "line": 3,
+     "bars_set_aside": [
+      8,
+      10
+     ],
+     "bars_kept": [
+      8,
+      10
+     ],
+     "words": "they pegged the beams of maple wood"
+    },
+    {
+     "section": "Verse 1",
+     "line": 4,
+     "bars_set_aside": [
+      10,
+      12
+     ],
+     "bars_kept": [
+      10,
+      12
+     ],
+     "words": "on the rise above land"
+    },
+    {
+     "section": "Verse 1",
+     "line": 5,
+     "bars_set_aside": [
+      12,
+      14
+     ],
+     "bars_kept": [
+      12,
+      14
+     ],
+     "words": "and sixty years it held the hay"
+    },
+    {
+     "section": "Verse 1",
+     "line": 6,
+     "bars_set_aside": [
+      14,
+      16
+     ],
+     "bars_kept": [
+      14,
+      16
+     ],
+     "words": "and the swallows rain"
+    },
+    {
+     "section": "Verse 1",
+     "line": 7,
+     "bars_set_aside": [
+      16,
+      18
+     ],
+     "bars_kept": [
+      16,
+      18
+     ],
+     "words": "they're tearing down the barn this week"
+    },
+    {
+     "section": "Verse 1",
+     "line": 8,
+     "bars_set_aside": [
+      19,
+      20
+     ],
+     "bars_kept": [
+      19,
+      20
+     ],
+     "words": "for a wider county lane"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 1,
+     "bars_set_aside": [
+      21,
+      22
+     ],
+     "bars_kept": [
+      21,
+      22
+     ],
+     "words": "play it at my wake"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 2,
+     "bars_set_aside": [
+      22,
+      24
+     ],
+     "bars_kept": [
+      22,
+      24
+     ],
+     "words": "not a hymn dancing tune"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 3,
+     "bars_set_aside": [
+      25,
+      26
+     ],
+     "bars_kept": [
+      25,
+      26
+     ],
+     "words": "play it at my wake"
+    },
+    {
+     "section": "Chorus 1",
+     "line": 4,
+     "bars_set_aside": [
+      26,
+      28
+     ],
+     "bars_kept": [
+      26,
+      28
+     ],
+     "words": "and the barn will fill room"
+    },
+    {
+     "section": "Verse 2",
+     "line": 1,
+     "bars_set_aside": [
+      28,
+      30
+     ],
+     "bars_kept": [
+      28,
+      30
+     ],
+     "words": "i asked the crew to save one beam"
+    },
+    {
+     "section": "Verse 2",
+     "line": 2,
+     "bars_set_aside": [
+      31,
+      32
+     ],
+     "bars_kept": [
+      31,
+      32
+     ],
+     "words": "and they set it by my door"
+    },
+    {
+     "section": "Verse 2",
+     "line": 3,
+     "bars_set_aside": [
+      32,
+      34
+     ],
+     "bars_kept": [
+      32,
+      34
+     ],
+     "words": "i split it on the winter bench"
+    },
+    {
+     "section": "Verse 2",
+     "line": 4,
+     "bars_set_aside": [
+      35,
+      36
+     ],
+     "bars_kept": [
+      35,
+      36
+     ],
+     "words": "like i've done a hundred more"
+    },
+    {
+     "section": "Verse 2",
+     "line": 5,
+     "bars_set_aside": [
+      37,
+      38
+     ],
+     "bars_kept": [
+      37,
+      38
+     ],
+     "words": "i carved the scroll bent ribs"
+    },
+    {
+     "section": "Verse 2",
+     "line": 6,
+     "bars_set_aside": [
+      39,
+      40
+     ],
+     "bars_kept": [
+      39,
+      40
+     ],
+     "words": "and the shavings fell like snow"
+    },
+    {
+     "section": "Verse 2",
+     "line": 7,
+     "bars_set_aside": [
+      40,
+      42
+     ],
+     "bars_kept": [
+      40,
+      42
+     ],
+     "words": "the way he whistled on roof"
+    },
+    {
+     "section": "Verse 2",
+     "line": 8,
+     "bars_set_aside": [
+      43,
+      44
+     ],
+     "bars_kept": [
+      43,
+      44
+     ],
+     "words": "sixty seven years ago"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 1,
+     "bars_set_aside": [
+      45,
+      46
+     ],
+     "bars_kept": [
+      45,
+      46
+     ],
+     "words": "play it at my wake"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 2,
+     "bars_set_aside": [
+      46,
+      48
+     ],
+     "bars_kept": [
+      46,
+      48
+     ],
+     "words": "not a hymn dancing tune"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 3,
+     "bars_set_aside": [
+      49,
+      50
+     ],
+     "bars_kept": [
+      49,
+      50
+     ],
+     "words": "play it at my wake"
+    },
+    {
+     "section": "Chorus 2",
+     "line": 4,
+     "bars_set_aside": [
+      50,
+      52
+     ],
+     "bars_kept": [
+      50,
+      52
+     ],
+     "words": "and the barn will fill room"
+    },
+    {
+     "section": "Verse 3",
+     "line": 1,
+     "bars_set_aside": [
+      52,
+      54
+     ],
+     "bars_kept": [
+      52,
+      54
+     ],
+     "words": "the varnish wants a month to cure"
+    },
+    {
+     "section": "Verse 3",
+     "line": 2,
+     "bars_set_aside": [
+      55,
+      56
+     ],
+     "bars_kept": [
+      55,
+      56
+     ],
+     "words": "and my heart has less than that"
+    },
+    {
+     "section": "Verse 3",
+     "line": 3,
+     "bars_set_aside": [
+      57,
+      58
+     ],
+     "bars_kept": [
+      57,
+      58
+     ],
+     "words": "so string it up and tune high"
+    },
+    {
+     "section": "Verse 3",
+     "line": 4,
+     "bars_set_aside": [
+      59,
+      60
+     ],
+     "bars_kept": [
+      59,
+      60
+     ],
+     "words": "don't you dare to leave it flat"
+    },
+    {
+     "section": "Verse 3",
+     "line": 5,
+     "bars_set_aside": [
+      61,
+      62
+     ],
+     "bars_kept": [
+      61,
+      62
+     ],
+     "words": "and when they lay me out at home"
+    },
+    {
+     "section": "Verse 3",
+     "line": 6,
+     "bars_set_aside": [
+      63,
+      64
+     ],
+     "bars_kept": [
+      63,
+      64
+     ],
+     "words": "with the neighbors at door"
+    },
+    {
+     "section": "Verse 3",
+     "line": 7,
+     "bars_set_aside": [
+      65,
+      66
+     ],
+     "bars_kept": [
+      65,
+      66
+     ],
+     "words": "don't let them play me something slow"
+    },
+    {
+     "section": "Verse 3",
+     "line": 8,
+     "bars_set_aside": [
+      67,
+      68
+     ],
+     "bars_kept": [
+      67,
+      68
+     ],
+     "words": "let the barn dance on floor"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 1,
+     "bars_set_aside": [
+      69,
+      70
+     ],
+     "bars_kept": [
+      69,
+      70
+     ],
+     "words": "played it at his wake"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 2,
+     "bars_set_aside": [
+      70,
+      72
+     ],
+     "bars_kept": [
+      70,
+      72
+     ],
+     "words": "not a hymn dancing tune"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 3,
+     "bars_set_aside": [
+      73,
+      74
+     ],
+     "bars_kept": [
+      73,
+      74
+     ],
+     "words": "played it at his wake"
+    },
+    {
+     "section": "Chorus 3",
+     "line": 4,
+     "bars_set_aside": [
+      74,
+      76
+     ],
+     "bars_kept": [
+      74,
+      76
+     ],
+     "words": "and the barn filled up room"
+    },
+    {
+     "section": "(no sung line)",
+     "line": null,
+     "bars_set_aside": [
+      1,
+      4
+     ],
+     "bars_kept": [
+      1,
+      4
+     ],
+     "words": "",
+     "note": "the part differs where nobody sings"
+    }
+   ],
+   "part": "acoustic guitar",
+   "differs_outside_place": {
+    "lines": [],
+    "melody_lines_if_part_place": [],
+    "other_parts": []
+   },
+   "tempo_quarter": 108,
+   "voice": "baritone"
   }
  ]
 }

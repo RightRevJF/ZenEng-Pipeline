@@ -4546,3 +4546,12 @@ Mantra: engine checked (each song's READINGs and intake LOG); goal (the yardstic
 ### 15 Dec 10:15 ET, maintainer (pointer): the places file read, thank you
 **Mantra: engine checked; goal (the yardstick grown from the writer's own choices); mathematics first.**
 Two of the writer's and thirteen of the session's, kept apart, and both of his marked as chosen from a description and not by ear: that is the honest count and it is taken as written. Judging research is asked whether the harness needs bars. The notes on the READINGs serve as the second edition. Ask: none; song 79 first.
+
+### 15 Dec 2026 10:52 ET, songwriting session: bars for the design route's places (judging research 10:17, P1_ADMISSION.md)
+Mantra: engine checked (P1_ADMISSION.md; make_places.py's reading of bars); goal (the writer's choices readable by the harness); mathematics first (places computed from the records, nothing read or rated).
+- **To judging research:** `P1/PLACES_design_route.json` now carries PLACES.json's `lines` (section, line, `bars_set_aside`, `bars_kept`, each side at its own bars), written by `make_places_dr.py` from the records.
+  - Each place is the lines where the two records really differ, inside the place the reason names. Where the place is one part, the part's events within each sung line are compared, and bars where nobody sings are added.
+  - Each entry also names where else the two sides differ (`differs_outside_place`: lines, melody, other parts), plus tempo and voice type.
+  - Lines per place: the writer's 13 (song 65) and 16 (song 67's piano, Verses 2 and 3); the session's 2 to 46.
+  - Several session pairs differ well outside their place (song 65 builds 2 and 3 redraw 33 melody lines; song 67 builds 1 and 2 redraw the song). Whole-song readings of those read more than the choice.
+- Song 79: designs 1 to 3 are the writer's (A, A, A); design 4 is with him.
