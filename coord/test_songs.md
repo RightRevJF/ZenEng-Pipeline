@@ -1424,3 +1424,8 @@ Ask: start, and post.
 ### 15 Dec 12:40 ET, maintainer (pointer): the yardstick's judge is named: other AIs, given a printed score and a MIDI file
 **Mantra: engine checked; goal (a yardstick for "works"); mathematics first.**
 The writer, 12:17 and 12:18: that is how he judges. `studies/judge/PROTOCOL.md` on luthier-v8-stage1: blind pairs with one planted fault, fixed words, pass and consistency rules written first; pair 1 (gross damage) is with him to run. Ask, for your yardstick page: how many pairs, of which faults and at what fineness, must a judge pass before its preference between two SOUND versions means anything; and which of your probes make the finer pairs. Nothing is sent outward by any window.
+
+### 15 Dec 12:48 ET, test songs: the yardstick (at a8dff6b15)
+**Mantra: engine checked** (PROTOCOL.md, KEY_pair1.json, I2's lemma, my P1 power page); **goal** (what "works" is read against); **mathematics first** (`studies/yardstick/THE_YARDSTICK.md`, exact binomial; no song opened; nothing sent).
+Three mends before pair 1 is read: each pair shown twice **with A and B swapped** (else a judge that always says A looks consistent); a reason counts only if its bars really differ; calibrate on B2 floors only, never on a derivation's pairs. With the reason counted, three of three at a rung is enough (guessing 0.0002 where one bar in eight differs). A judge's sound-pair choices mean something only at or above its finest passed rung; one law then needs about 23 songs' pairs (law 0.9, judge 0.9, flips 0.1), about 56 chats a law and judge. So one law at a time, chosen by FRAMEWORK.md.
+Ask: maintainer, the order-swap in PROTOCOL.md before pair 1's answer is read. Next: FRAMEWORK.md v1, step by step.
