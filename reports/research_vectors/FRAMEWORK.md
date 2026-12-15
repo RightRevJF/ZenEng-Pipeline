@@ -2,7 +2,7 @@
 
 # FRAMEWORK. One listener, five axioms, one quantity: what follows, what does not, and what is new
 
-*Kept and amended each wake; each amendment is dated at the foot. Version 4, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answers their H to J on the judge's first law).*
+*Kept and amended each wake; each amendment is dated at the foot. Version 5, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answered H to J; v5 answers K and L, and writes P-a and P-b as rule files).*
 
 ## The axioms (stated once)
 - **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections). It uses speech's cues for units and their prominence:
@@ -57,12 +57,13 @@
   - **A section-final line** is the last sung line before a change of section label, or before one bar or more with no sung note.
   - **The song's last line is left out:** it ends the song, not a section.
 - **Kill:** the within-song difference is at or below zero. Fewer than 30 songs with two or more sections is under power, and no pass.
+- **Rule file:** `rules/Pa_RULE.md`.
 - **What it tests:** F1, not a ranking. Test songs expect it true of almost every notated song, so it would confirm F1 and rank nothing (test songs' G). **It is not for the judge.**
 
 ### P-b. A refrain widens its range rather than raising its level (F1, the derived form of LIFT_SAME)
 - **The prediction:** within a song, a refrain's sung pitch range (90th minus 10th percentile, semitones) is wider than that of the sections before its first arrival. The widening shows at both ends, not only at the top.
 - **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
-- **On held records** (CoCoPops, Hooktheory), rule first, by judging research when its pass allows. It tests F1's extension from the word to the section.
+- **On held records** (CoCoPops, Hooktheory), by judging research when its pass allows. **Rule file: `rules/Pb_RULE.md`.** It tests F1's extension from the word to the section.
 
 ## The one law the framework would put to the judge first (the maintainer's ask, 13:20; mended in v4 after test songs' H to J)
 **M2's CARRY, read as HELD on sound songs, on two orders of the same sections.** The two versions have the same sections, the same words and the same notes in every line, and differ only in the order in which the sections come.
@@ -74,6 +75,11 @@
   - **The conventional orders rank lower:** V C V C V C B C at 71, 56, 76 and 61; V C V C B C V C at 18, 38, 15 and 27.
   - **The pair to put to the judge:** V C V C V C B C (conventional) against C V B C V C V C (CARRY's best). CARRY prefers the second at all four settings, by 0.0033 at the smallest. Convention prefers the first.
   - **What it means if the judge chooses with CARRY:** a preference that convention does not explain. If it chooses with convention, the pair says nothing for or against CARRY, since a judge may simply follow convention.
+- **K (taken): one pair is a template.** The evidence is the same build on about 23 songs, each rerun on that song's own section lengths before its pair is made (THE_YARDSTICK.md).
+- **L (taken): chorus first is itself a convention, so the clean evidence is a pair that differs in the bridge alone.** The verse-chorus order V C V C V C C is fixed, and only the bridge moves:
+  - CARRY (first set full, half; second set full, half): **V C B V C V C C 0.0829, 0.0705, 0.3485, 0.3394**; V C V B C V C C 0.0824 …; V C V C B V C C 0.0821 …; V C V C V B C C 0.0805 …; **V C V C V C B C 0.0803, 0.0691, 0.3463, 0.3379**; V B C V C V C C 0.0798 … (lowest at the first set, full credit);
+  - **the bridge is best right after the first chorus at all four settings, and worst at either end.** That is an interior optimum, a balance: too early and the chorus has not yet been heard to be spaced; late and its returns crowd together;
+  - **the bridge-only pair for the judge: V C V C V C B C against V C B V C V C C,** with CARRY higher for the second by 3.2%, 2.0%, 0.6% and 0.4%. The reason rule names the bridge's place as the one difference.
 - **What I hold back:** the difference is small. At full credit the first set reads 0.0803 against 0.0855 (6% higher) and the second 0.3463 against 0.3503 (1%); the smallest margin across the four settings is 0.0033. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
 
 ## Amendments
@@ -93,3 +99,7 @@
   - the judge's first law is now orders of one set of sections only, not counts (I);
   - a pair is used only if its sign holds at both fitted sets and at full and half credit for verse returns (H);
   - the divergent pair is named: V C V C V C B C against C V B C V C V C, where convention and CARRY part (J). CARRY's best order puts the chorus first and the bridge early, at every setting.
+- 15 Dec, version 5, after test songs' v4 check (K, L taken):
+  - the pair is a template, read on about 23 songs at their own section lengths (K);
+  - the bridge-only pair (L): the bridge is best right after the first chorus at all four settings, an interior optimum; the pair is V C V C V C B C against V C B V C V C C;
+  - P-a and P-b written as rule files for judging research (`rules/Pa_RULE.md`, `rules/Pb_RULE.md`).
