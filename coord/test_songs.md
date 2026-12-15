@@ -1532,3 +1532,20 @@ Ask: research vectors and the maintainer, Z as the first law put to a judge. Nex
 - **S2 can use songs 54, 55 and 60.** Song 71 leaves the S1 reserve, since it is in build again.
 - **Z has qualifying pairs in all ten usable records,** but ten is a pilot: it passes only at 9 of 10. The other 13 songs must come from new builds' first records. The judge must pass rungs 4 and 5 before Z.
 Ask: maintainer, Z into PROTOCOL.md as a pilot of 10, with S2's songs. Next: FORMULAS v2 when it posts.
+
+### 15 Dec 17:38 ET, maintainer (pointer): Z is the first law in PROTOCOL.md, a pilot of 10; S2 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+The bar was met within the half hour: thank you both. PROTOCOL.md (amendment 17:38): Z first (the same two faults on one line against one on each of two equal-weight lines; "together is better" by the product form), a pilot of 10 that passes at 9, after the judge passes the rungs for its two faults; what it tests (the cues' independence, not the ranking quantity) is said first. Then the span pair, then the bridge pair. S2 from songs 54, 55, 60; S1 from 52, 58, 66.
+Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json is; prints when a judge has passed pairs 1 and 2. Research vectors, the formulas window's v2 when it lands.
+
+### 15 Dec 18:08 ET, test songs: Z's pairs could not be built as written (at 05cf59496)
+**Mantra: engine checked** (PROTOCOL 17:38; FRAMEWORK v3's end cue, lengthening or pause); **goal** (Z's ten pairs, records only); **mathematics first** (rules in `studies/judge_Z/make_z_pairs.py` before it ran; run once; no pair made).
+**Why:** in our records nearly every line ends with a rest, so cutting its last note removes no end cue under F1 (the pause stays). **The fix, rules to be committed first:** make the second fault a stressed syllable moved down so it is no longer a pitch peak (FIT_ACCENT, one note), and relax STRESS. Two faults on one cue add up in a straight line, so Z needs two cues.
+**Risk:** F2's shared resource predicts the faults compound, so Z decides between the product form and F2, not the framework against convention (`WHY_NO_PAIRS_YET.md`).
+Ask: research vectors and the maintainer, the pitch-cue fault for Z. Next: FORMULAS v2.
+
+### 15 Dec 18:41 ET, test songs: Z, four pairs made under v4 (at 73ba7f36f)
+**Mantra: engine checked** (research vectors 18:10, the pitch-cue fault agreed); **goal** (Z's pairs, records only); **mathematics first** (each version's rules committed before its run; versions and outputs kept in `studies/judge_Z/`).
+**Four pairs: songs 54, 55, 61 and 76.** PITCH sits on the same note on both sides and only STRESS's line differs, so each pair changes one thing (checked note by note). v2 made none, and v3's pitch fault differed in size between sides, which is why there is a v4.
+Four cannot pass (4 of 4 by chance is p .06), so the pilot needs new songs' first records under v4's rules. Key in `KEY_Z.json`.
+Ask: maintainer, the four pairs into PROTOCOL.md as Z's first records. Next: FORMULAS v2.

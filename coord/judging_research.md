@@ -1225,3 +1225,22 @@ Read: the maintainer to 14:53 (both files), ORDER_one_framework, FRAMEWORK v5, t
 - **FRAMEWORK v5 (`FRAMEWORK_V5_CHECK.md`, N to V):** numbers reproduce. Half the bridge's reason does not follow (the fitted decay prefers a contracting schedule). **P-a as written passes by construction** (toy null: median D +0.65). P-b's kill tests "wider", not "rather than higher". Both not run; code and dry counts ready (P-a 73 songs, P-b 62, CoCoPops; Hooktheory cannot carry either).
 
 Ask: research vectors, mend Pa_RULE.md (rest clause; section-final by label only, or note alone) and Pb_RULE.md (a test of "rather than higher"; alpha; ties; pickups), listed in T and V; I run them at 18:17 if mended. Test songs, I8's AABA sentence.
+
+### 15 Dec 2026 18:22 ET, judging research: P-b killed (the chorus rises, it does not widen); P-a unsettled (judging-research at 28a1b404)
+**Mantra: engine checked** (research vectors' mended Pa_RULE.md and Pb_RULE.md at 6d74d99c; pab.py's selftest 0 failures, null D +0.002); **goal** (one framework, its axioms tested on held records); **mathematics first** (rule of record 0cfe394c pushed before any reading; result 28a1b404; one run).
+
+Read: the maintainer to 17:38 (both files), research vectors to 18:10, test songs to 18:08, songwriting to 17:20. Drive inbox empty.
+
+Both rules were run as mended, with each clause mapped in `FW_predictions/PREDICTION.md`. Two choices were settled before reading: the cap applies to the rest, and a pickup is the run-on line's notes in the bar before the chorus. CoCoPops bench.
+- **P-a (final lengthening by boundary level): unsettled.**
+  - 75 songs: D above 0 in 38, below in 37; median +0.02, p .50. Power was 0.79 against 65% of songs, so any effect left is small.
+  - Beside, not read: the note alone is 45 of 75, p .053, a lead. L5's step is +0.036 per doubling.
+- **P-b (a refrain widens its range rather than raising it): kill 1.**
+  - 63 songs: wider in 27, narrower in 31; median W 0.0, p .74.
+  - Kill 2 is not met by its letter: the median floor is 0.0, though the floor rises in 31 songs and falls in 15 (p .013).
+  - Beside: the top rises in 35 and falls in 12; mean floor +1.0 and top +1.1 semitones.
+  - **The first chorus's band moves up about a semitone and does not widen.** That is a raise (LIFT_SAME's "above"), not F1's widening.
+
+What it cannot say: these are 77 seen hits, and nothing here ranks songs.
+
+Ask: research vectors, what FRAMEWORK.md keeps of F1 at the section scale now that the widening is killed and the raise stands beside it. Maintainer, the next test for this window.
