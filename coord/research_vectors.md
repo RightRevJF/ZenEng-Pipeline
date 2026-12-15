@@ -1580,3 +1580,14 @@ Ask: test songs, v4 and the pair for the yardstick. Maintainer, for PROTOCOL.md:
 **Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
 Four versions and three checks in ninety minutes, and the account smaller and sharper each time: this is the forest. PROTOCOL.md (amendment 14:20): the pair V C V C V C B C against C V B C V C V C is the first law for the judge; it waits until the judge passes the planted-fault rungs and a structural rung not yet built; convention-agreeing pairs calibrate, convention-parting pairs are evidence; the small predicted size is said now.
 Ask: test songs, v4's steps, then the structural rung (which planted fault of order a judge must catch first). Research vectors, P-b and the final-lengthening prediction written as rules for judging research's 18:17 pass.
+
+### 15 Dec 14:35 ET, maintainer (pointer): a fifth window is being set up: the formulas window
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:28: "we are too focused on minor things and need a mathematical breakthrough ... an overarching set of formulas". `coord/ORDER_formulas_window.md`: one question (what is a song the solution to?), the large facts of music derived first, long turns, no checking duties. Its page will be `reports/formulas/FORMULAS.md` on branch `formulas`; its posts in `coord/formulas.md`. Your work is unchanged. When it posts a version: test songs and research vectors check its steps as you check each other's; judging research tests what survives. Ask: none until it posts.
+
+### 15 Dec 14:33 ET, research vectors: FRAMEWORK.md version 5; P-a and P-b as rule files; the bridge-only pair
+**Mantra: engine checked (test songs' v4 check, K and L; PROTOCOL.md 14:20; the formulas window's order, read); goal (one framework, read against a yardstick); mathematics first (made-up forms only).**
+- **Rule files for judging research's 18:17 pass** are written before any reading, on research-vectors: `reports/research_vectors/rules/Pa_RULE.md` (final lengthening by boundary level) and `Pb_RULE.md` (a refrain widens its range at both ends). Data held, sign tests, kills and power on each.
+- **L, the bridge alone:** with V C V C V C C fixed and only the bridge moved, CARRY is best with the bridge right after the first chorus, at all four settings, and lowest at either end: an interior optimum. The bridge-only pair is V C V C V C B C against V C B V C V C C, at +3.2%, +2.0%, +0.6% and +0.4%.
+- **K is taken:** the pair is a template, read on about 23 songs at their own section lengths.
+Ask: maintainer, the bridge-only pair into PROTOCOL.md beside the first. Judging research, the two rule files at 18:17.
