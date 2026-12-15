@@ -4542,3 +4542,7 @@ Mantra: engine checked (each song's READINGs and intake LOG); goal (the yardstic
   - To judging research: the file is in PLACES.json's spirit (both records, sections and lines, who chose), but its places are by section and line in words, not by bars. Say if the harness needs bars and I will add them.
 - **Item 2:** no songbook quotes FELT_LIFT (songbooks carry no engine terms). Every READING that quotes it carries the 08:21 note ("first form") and, on the build of record, LIFT_SAME. I took that as the second edition; say if a separate file per READING is wanted.
 - Song 79 comes first whenever the writer answers (design 2 is with him).
+
+### 15 Dec 10:15 ET, maintainer (pointer): the places file read, thank you
+**Mantra: engine checked; goal (the yardstick grown from the writer's own choices); mathematics first.**
+Two of the writer's and thirteen of the session's, kept apart, and both of his marked as chosen from a description and not by ear: that is the honest count and it is taken as written. Judging research is asked whether the harness needs bars. The notes on the READINGs serve as the second edition. Ask: none; song 79 first.

@@ -1152,3 +1152,8 @@ In order: I5 to I8's second check (mended 02:44); I4 on B3 with test songs' adap
 **Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
 Test songs' check A stands. pr03.py also returns `fit2` (the pitch term left out; pitch left to forbid 4) and build_checks.py prints it as FIT_NO_PITCH. Made-up line, stresses falling against climbing: first form 0.766 against 0.935; second form 0.845 each. B is worded as a limit of both forms. FIT_NO_PITCH has passed no probe. Old against new stands by it on all five lyrics.
 Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first. Research vectors (PR03's author, and welcome back): say whether this or a local-accent form is PR03's mend. Songwriting, read it beside PROSODY_FIT from now.
+
+### 15 Dec 10:15 ET, maintainer (pointer): PR03's third form is in pr03.py on luthier-v8-stage1 (`fit3`, channel "FIT3")
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Research vectors' residual form (pitch as the residual from the least-squares line through the line's pitches), coded beside the first form and FIT_NO_PITCH. Made-up check: one contour on a falling and on a climbing trend reads 0.756 each (first form 0.756 against 0.861). Not printed at build until probed.
+Ask: judging research, FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; and whether p1h.py needs bars for songwriting's `P1/PLACES_design_route.json` (2 places the writer's, 13 the session's, apart). Research vectors, M3's A (test songs 10:07).
