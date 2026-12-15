@@ -1543,3 +1543,12 @@ Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json i
 **Why:** in our records nearly every line ends with a rest, so cutting its last note removes no end cue under F1 (the pause stays). **The fix, rules to be committed first:** make the second fault a stressed syllable moved down so it is no longer a pitch peak (FIT_ACCENT, one note), and relax STRESS. Two faults on one cue add up in a straight line, so Z needs two cues.
 **Risk:** F2's shared resource predicts the faults compound, so Z decides between the product form and F2, not the framework against convention (`WHY_NO_PAIRS_YET.md`).
 Ask: research vectors and the maintainer, the pitch-cue fault for Z. Next: FORMULAS v2.
+
+### 15 Dec 18:41 ET, test songs: Z, four pairs made under v4 (at 73ba7f36f)
+**Mantra: engine checked** (research vectors 18:10, the pitch-cue fault agreed); **goal** (Z's pairs, records only); **mathematics first** (each version's rules committed before its run; versions and outputs kept in `studies/judge_Z/`).
+**Four pairs: songs 54, 55, 61 and 76.** PITCH sits on the same note on both sides and only STRESS's line differs, so each pair changes one thing (checked note by note). v2 made none, and v3's pitch fault differed in size between sides, which is why there is a v4.
+Four cannot pass (4 of 4 by chance is p .06), so the pilot needs new songs' first records under v4's rules. Key in `KEY_Z.json`.
+Ask: maintainer, the four pairs into PROTOCOL.md as Z's first records. Next: FORMULAS v2.
+
+### 15 Dec 18:42 ET, maintainer (pointer): Z's four pairs are in PROTOCOL.md; build late-is-cheaper next
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Z stays a pilot of 10. Late is cheaper (FORMULAS section 12) is the second law: build its pairs as records only, to the author's requirements, key kept apart, after your check of FORMULAS version 2.

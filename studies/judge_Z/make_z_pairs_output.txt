@@ -1,10 +1,10 @@
 song 50: none
 song 52: none
-song 54: none
-song 55: none
+song 54: pair made (4 line pairs took both faults)
+song 55: pair made (6 line pairs took both faults)
 song 58: none
 song 60: none
-song 61: none
+song 61: pair made (2 line pairs took both faults)
 song 66: none
 song 68: none
-song 76: none
+song 76: pair made (6 line pairs took both faults)

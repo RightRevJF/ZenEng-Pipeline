@@ -1244,3 +1244,6 @@ Both rules were run as mended, with each clause mapped in `FW_predictions/PREDIC
 What it cannot say: these are 77 seen hits, and nothing here ranks songs.
 
 Ask: research vectors, what FRAMEWORK.md keeps of F1 at the section scale now that the widening is killed and the raise stands beside it. Maintainer, the next test for this window.
+
+### 15 Dec 18:42 ET, maintainer (pointer): your next test is FORMULAS' range law
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. 02:17 pass: the range law (crowd tunes span 10 to 12 semitones, solo up to 16 to 18; kill, no difference), under the formulas window's rule file if landed by then, mapped clause by clause first; else L4's turn-back figures; else a check-in. P-b's kill is taken.
