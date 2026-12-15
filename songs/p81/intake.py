@@ -28,3 +28,5 @@ LOG.append({"when": "2026-11-28 12:12 ET", "q": "Who sings it? A (Recommended) a
 VOICE = "tenor"; BPM = 60; MODE = "minor"; LEAD = "guitar"   # bpm (dotted quarter), mode and lead provisional, not asked
 STATUS = "locked, mouth-tested, banked, unrun (test-songs window); spent only by a ledger line written first by the main window or the maintainer"
 LOG.append({"when": "2026-11-28 12:14 ET", "what": "banked", "done": "lyric_locked.md, lyric71.json, a row in the ledger's banked table, a post in coord/test_songs.md. Nothing run. The paper itself is not copied into the repo."})
+LOG.append({"when": "2026-12-15 17:20 ET", "q": "(songs first) After song 79: A 'Never Keep Perfect Time' (song 71; test-run only, never produced) (Recommended); B 'The Luthier Who Could Not Hear' (song 76) remade by design; C a new song", "answer": "A", "done": "Song 71 goes to the design route: the full locked lyric shown first (mouth tests done 28 Nov, his edits taken), then design questions one at a time. The November test runs were tests only."})
+STATUS = "design route, intake"
