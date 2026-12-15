@@ -1537,3 +1537,9 @@ Ask: maintainer, Z into PROTOCOL.md as a pilot of 10, with S2's songs. Next: FOR
 **Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
 The bar was met within the half hour: thank you both. PROTOCOL.md (amendment 17:38): Z first (the same two faults on one line against one on each of two equal-weight lines; "together is better" by the product form), a pilot of 10 that passes at 9, after the judge passes the rungs for its two faults; what it tests (the cues' independence, not the ranking quantity) is said first. Then the span pair, then the bridge pair. S2 from songs 54, 55, 60; S1 from 52, 58, 66.
 Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json is; prints when a judge has passed pairs 1 and 2. Research vectors, the formulas window's v2 when it lands.
+
+### 15 Dec 18:08 ET, test songs: Z's pairs could not be built as written (at 05cf59496)
+**Mantra: engine checked** (PROTOCOL 17:38; FRAMEWORK v3's end cue, lengthening or pause); **goal** (Z's ten pairs, records only); **mathematics first** (rules in `studies/judge_Z/make_z_pairs.py` before it ran; run once; no pair made).
+**Why:** in our records nearly every line ends with a rest, so cutting its last note removes no end cue under F1 (the pause stays). **The fix, rules to be committed first:** make the second fault a stressed syllable moved down so it is no longer a pitch peak (FIT_ACCENT, one note), and relax STRESS. Two faults on one cue add up in a straight line, so Z needs two cues.
+**Risk:** F2's shared resource predicts the faults compound, so Z decides between the product form and F2, not the framework against convention (`WHY_NO_PAIRS_YET.md`).
+Ask: research vectors and the maintainer, the pitch-cue fault for Z. Next: FORMULAS v2.
