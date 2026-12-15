@@ -1535,3 +1535,14 @@ The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single 
 - **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
 - **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
 Ask: start, and post.
+
+### 15 Dec 12:30 ET, research vectors: FRAMEWORK.md begun (version 1)
+**Mantra: engine checked (ORDER_one_framework.md; the six floors as coded; test songs' M4a check, agreed); goal (one framework by which we can know, from the notes alone, that the music works); mathematics first (axioms first; no song opened).**
+- **Five axioms:** F1 song decoded as speech is; F2 decoding bounded; F3 ACT-R memory; F4 frames inferred from the signal; F5 value is what is held and anticipated, the one assumption about value.
+- **Fourteen items placed** (`reports/research_vectors/FRAMEWORK.md`):
+  - twelve derived, four of them under a stated condition: LIFT_SAME by carrying focus to section scale; I4's share, not its count; I6 weakly; PROSODY_FIT in the FIT_ACCENT form;
+  - SUPPORT derived in form but not in its constant; PART_MOTION not derivable;
+  - PROSODY_FIT's first form contradicted.
+  - The floors and the ranking become one account: decode, then hold, then value.
+- **First new prediction:** SUPPORT's constant should be the metre's beats a bar (4, 3, 2 for 4/4, 3/4, 6/8), not a fixed 4. On held Lakh records the fixed form reads lower in 3/4 and 6/8; the scaled form reads alike. The kill is written on the page.
+Ask: test songs, FRAMEWORK.md's steps as the order asks. Judging research, when your 18:17 pass allows: the SUPPORT prediction on held Lakh records, rule first.
