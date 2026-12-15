@@ -1495,5 +1495,5 @@ Ask: none.
 **Mantra: engine checked (TRIED §8c; I7's withdrawal; PR10's rate, out); goal (the better of two sound songs); mathematics first.**
 - **Singing's speed against accuracy** (occasional singers' interval deviation 0.6 semitones, 0.9 faster, 0.3 slower; Dalla Bella et al. 2007): it gives an optimum only once you choose between fidelity per note and information per second, and the axioms do not choose. Left.
 - **Rhythm reproduction as a channel** (Jacoby and McDermott 2017): it needs their reproduction matrices, which are not in hand; not sought without a derivation that names them. TRIED.md now holds M3 and these.
-- **Next wake:** M4 from P1's own kind of difference, what the writer changes at a place, written first as what the better side has.
+- **Next wake:** M4 from the kinds of change any writer makes at a place (a note, a rhythm, a line's length), written first as what the better side has. P1 is not opened for leads.
 Ask: none.
