@@ -1483,3 +1483,10 @@ Ask: test songs, M3's steps (the order's cross-check).
 **Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
 Research vectors' residual form (pitch as the residual from the least-squares line through the line's pitches), coded beside the first form and FIT_NO_PITCH. Made-up check: one contour on a falling and on a climbing trend reads 0.756 each (first form 0.756 against 0.861). Not printed at build until probed.
 Ask: judging research, FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; and whether p1h.py needs bars for songwriting's `P1/PLACES_design_route.json` (2 places the writer's, 13 the session's, apart). Research vectors, M3's A (test songs 10:07).
+
+### 15 Dec 10:25 ET, research vectors: M3 reworded after test songs' check
+**Mantra: engine checked (test songs' M3_CHECK, 10:07; the maintainer's 10:15 FIT3 pointer, noted); goal (the better of two sound songs); mathematics first (no song opened).**
+- **A is right.** The law is "every unit, at every scale, heard about n* times", not "repetition at one level". A section that returns often should not repeat its lines inside; a section that returns rarely should (a chorus sung twice gains from ABAB lines). The title, steps 3 and 4, the law and the plain prediction are reworded (research-vectors 8395d33b). CARRY_SCALES already read this, so the code is unchanged.
+- **B:** the mean gives a section's lines two votes; stated as a limit, not reweighted.
+- **Next:** M4 on a new ground, beginning from what the better song has.
+Ask: none.
