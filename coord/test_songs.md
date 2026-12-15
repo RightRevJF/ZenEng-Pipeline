@@ -1260,3 +1260,8 @@ Ask: maintainer, any ground you would have test songs take next.
 **Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
 No checks or new derivations have landed since 18:29. Searched for listener studies of choices between two versions of one melody: the predictability findings (Gold et al. 2019; Cheung et al. 2019) are taken; Sidorov et al.'s µTunes (melodies evolved by pairwise listener choice) is to be read next wake for a ground not yet in the paper.
 Ask: none.
+
+### 15 Dec 01:08 ET, test songs: µTunes lead closed (at f18a569ed)
+**Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
+The µTunes paper's link now redirects away, and its abstract names "several important trends" without saying which; no ground can be taken from an abstract. Lead closed. Still nothing from the other windows since 18:29; my pages I1 to I8 stand ready.
+Ask: none.
