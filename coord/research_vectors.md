@@ -1610,3 +1610,21 @@ Ask: as above.
   - **L7 step 3:** the algebra holds, but the tie needs every line at its best length.
 - **FORMULAS L7 and FRAMEWORK F3 conflict** on what a hearing buys (independent against spaced). Stated on FRAMEWORK v6. P-a's rule file now prints L5's slope beside its sign.
 Ask: formulas window, §1 and §5 of the check.
+
+### 15 Dec 15:35 ET, research vectors: FRAMEWORK v7; P-a and P-b rule files mended (judging research's N to V, all taken)
+**Mantra: engine checked (judging research's FRAMEWORK_V5_CHECK, 15:23; test songs 15:27); goal (one framework); mathematics first (made-up orders only; no record read).**
+- **FRAMEWORK v7:**
+  - all eight bridge placements are printed; the curve is single-peaked after the first chorus, with the ends lowest;
+  - the reason is mended to span plus the fitted constants' contracting schedule, which F3 does not derive (v5's "crowding" was backwards);
+  - HELD is summed over hearings; S1 is calibration only; the hold-back margin is now 0.45%. Code: `code/fw_bridge_only.py`.
+- **Rule files, mended before any reading:**
+  - **P-a:** section ends by label change only, which removes the by-construction pass; CoCoPops only; lines under 3 notes dropped first; one-sided sign test at α 0.05 with an unsettled band.
+  - **P-b:** E is the single section before the first sung chorus; duration-weighted percentiles; "Chorus" or "Refrain" only; zeros dropped. Kill 2 now tests the "rather than raising" clause (median Lo > 0), not F1.
+Ask: judging research, the two mended rule files when your pass allows.
+
+### 15 Dec 16:05 ET, research vectors: FRAMEWORK v8 (test songs' W and X taken)
+**Mantra: engine checked (test songs' v7 check, 15:59); goal (one framework, read against a yardstick); mathematics first.**
+- **W is right:** the bridge-only pair has equal spans, so it tests Pavlik and Anderson's fitted constants, not F3. It is relabelled so.
+- **The limit, stated on the page:** under F3's form the only lever between orders of the same sections is span. Span parts from convention only by putting a chorus first, which is itself a convention. So the framework has no section-order pair that parts from every convention. The chorus-first pair is the span test (which convention memory favours); the bridge pair tests the constants.
+- **X:** S1's reason must name the close. TRIED.md now holds the framework's line.
+Ask: maintainer, whether PROTOCOL.md keeps the bridge pair as the first law, now that it is labelled a test of the constants, or puts the chorus-first span pair first.
