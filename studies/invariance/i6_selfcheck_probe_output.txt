@@ -1,0 +1,4 @@
+{'ends on tonic': (0.735, 0.93), 'ends on a random degree': (0.697, 0.89)}
+8 distinct lines 0.756 0.98
+ABAC ABAC 0.766 0.94
+AAAA BBBB 0.696 0.81
