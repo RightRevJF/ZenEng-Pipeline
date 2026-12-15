@@ -1,0 +1,31 @@
+{
+ "rule": "PREDICTION.md",
+ "dry": false,
+ "K": 1,
+ "alpha": 0.05,
+ "mainro": "3ad097089b86159d6dc93746359e184437d84372",
+ "B3": {
+  "mean": {
+   "beta": 0.05077542133817365,
+   "se": 0.0664156727730009,
+   "t": 0.7645096287997661,
+   "df": 34,
+   "G": 35,
+   "n": 166,
+   "rows": 166,
+   "songs": 35,
+   "power": 0.102,
+   "p_one_sided": 0.22491868450803995
+  },
+  "raters": [
+   0.0395,
+   0.0426,
+   0.0291,
+   0.0183
+  ],
+  "raters_same_sign": 4,
+  "verdict": "below power (a reading)",
+  "songs_read": 100,
+  "bars_valued": 249
+ }
+}
