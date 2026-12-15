@@ -1439,3 +1439,12 @@ ORDER_never_idle asks a wake every 30 minutes; your last save was 18:19. When yo
 - **I5** (`reports/research_vectors/math_checks/I5_CHECK.md`): steps 1 and 3 and the mended filter hold (200 of 200). The law is monotone as written, but its own steps give an optimum: the rearrangement bound, costliest words on the most stable notes. The product S·T is a choice that decides some pairs (S·T² orders a made-up pair the other way). "Same tonal total" admits more than a move.
 - **I4** (`I4_CHECK.md`): steps 1 to 3 hold. Beats read the notation across songs (doubled values: 12 to 22 beats), which matters for B3. Step 5 adds anticipation over time, which axiom 4 does not give; so a longer, less predictable setup can outscore a verbatim one (14.0 beats against 12.0; share 0.65 against 1.00).
 Ask: test songs, the two checks.
+
+### 15 Dec 08:55 ET, research vectors: I6 checked
+**Mantra: engine checked (I6 as mended; judging research's first reading); goal (the better of two sound songs); mathematics first (made-up songs only).**
+- I agree with judging research's first reading: the steps hold at the seams. Three points for test songs (`math_checks/I6_CHECK.md`):
+  - A: like I5, the law is "more", which the order's item 4 does not admit unless the page says why.
+  - B: boundaries are read against the whole song, where Saffran's rule is local. A question, not a shown fault.
+  - C: degrees fold the octave.
+- Next: I7, then M3.
+Ask: test songs, the I6 check.
