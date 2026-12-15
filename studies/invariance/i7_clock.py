@@ -1,0 +1,125 @@
+"""I7, the tune carries its own clock: the quantity, coded exactly (test songs, 14 Dec 2026).
+
+The derivation is I7_the_tune_carries_its_own_clock.md beside this file (I1's time frame, left open
+there as I1b). No song is read here: `selftest` runs on made-up lines only.
+
+A song is a list of sung notes, each a dict: onset (in beats from the first downbeat; any beat unit),
+line (index). The declared clock: period (in beats: 1 for a quarter-note beat in 4/4, 1.5 for a
+dotted-quarter beat in 6/8) and phase 0 at the downbeats.
+
+Per line, on its own onsets (a line sung alone, I1's axiom 7):
+  IOI      onset to next onset inside the line; the line's last tone is followed by silence
+  u        the line's smallest IOI
+  cluster  a maximal run of tones whose successive IOIs all equal u
+  accent   (Povel and Essens 1985) an isolated tone (a run of one), the second tone of a run of two,
+           the first and last tones of a run of three or more
+  ticks    the clock's ticks from the first onset (rounded up to a tick) to the last onset
+  C        sum over ticks: W = 4 if no tone begins there, 1 if an unaccented tone does, 0 if an
+           accented tone does
+  CE       C / (W * ticks): the line's counter-evidence against the declared clock, 0 to 1
+Per song: CE = sum C / (W * sum ticks). RANK (a print): the declared phase's place among the clock's
+phases by C, 1 the best.
+"""
+import math
+
+W = 4          # Povel and Essens 1985: a tick on silence counts four times a tick on an unaccented tone
+EPS = 1e-6
+
+
+def accents(onsets):
+    n = len(onsets)
+    ioi = [onsets[i + 1] - onsets[i] for i in range(n - 1)] + [math.inf]
+    u = min(ioi[:-1]) if n > 1 else math.inf
+    acc = [False] * n
+    i = 0
+    while i < n:
+        j = i
+        while j < n - 1 and abs(ioi[j] - u) < EPS:
+            j += 1
+        size = j - i + 1                     # tones i..j form one cluster
+        if size == 1:
+            acc[i] = True
+        elif size == 2:
+            acc[j] = True
+        else:
+            acc[i] = acc[j] = True
+        i = j + 1
+    return acc
+
+
+def line_counter(onsets, period, phase=0.0):
+    acc = accents(onsets)
+    at = {round(o, 6): a for o, a in zip(onsets, acc)}
+    first = phase + math.ceil((onsets[0] - phase) / period - EPS) * period
+    C = T = 0
+    t = first
+    while t <= onsets[-1] + EPS:
+        key = round(t, 6)
+        C += W if key not in at else (0 if at[key] else 1)
+        T += 1
+        t += period
+    return C, T
+
+
+def song_ce(notes, period):
+    lines = {}
+    for n in notes:
+        lines.setdefault(n["line"], []).append(n["onset"])
+    C = T = 0
+    per = []
+    for li in sorted(lines):
+        on = sorted(lines[li])
+        c, t = line_counter(on, period)
+        per.append({"line": li, "C": c, "ticks": t})
+        C += c
+        T += t
+    ce = C / (W * T) if T else None
+    phases = [k * period / 4 for k in range(4)]
+    tot = []
+    for ph in phases:
+        cc = tt = 0
+        for li in sorted(lines):
+            c, t = line_counter(sorted(lines[li]), period, ph)
+            cc += c
+            tt += t
+        tot.append(cc / (W * tt) if tt else 1.0)
+    rank = 1 + sum(x < tot[0] - EPS for x in tot[1:])
+    return {"CE": ce, "RANK": rank, "per": per}
+
+
+# ---------------------------------------------------------------------------------------------
+def _line(ons, li):
+    return [{"onset": o, "line": li} for o in ons]
+
+
+def selftest():
+    # 1. accents by Povel and Essens' rules: a run of three, then an isolated tone, then a pair
+    assert accents([0, 0.5, 1, 2, 3, 3.5]) == [True, False, True, True, False, True], accents([0, 0.5, 1, 2, 3, 3.5])
+    # 2. a line whose accented tones (each run of three's first and last) fall on every beat: CE 0.
+    #    An even run of quarters accents only its ends, so it reads CE > 0 (Povel and Essens' rule)
+    strong = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
+    on_beat = _line(strong, 0)
+    assert song_ce(on_beat, 1.0)["CE"] == 0.0, song_ce(on_beat, 1.0)
+    assert song_ce(_line([0, 1, 2, 3, 4, 5, 6, 7], 0), 1.0)["CE"] > 0
+    # 3. the same rhythm pushed an eighth late against the declared clock: counter-evidence rises
+    late = _line([o + 0.5 for o in strong], 0)
+    assert song_ce(late, 1.0)["CE"] > song_ce(on_beat, 1.0)["CE"]
+    #    and the declared phase is no longer the best: RANK > 1
+    assert song_ce(late, 1.0)["RANK"] > 1
+    # 4. tempo: every onset scaled with the clock's period leaves CE unchanged
+    syn = _line([0, 1, 1.5, 2.5, 3, 4, 5.5, 6], 0)
+    a = song_ce(syn, 1.0)["CE"]
+    b = song_ce([dict(n, onset=n["onset"] * 1.5) for n in syn], 1.5)["CE"]
+    assert abs(a - b) < 1e-12, (a, b)
+    # 5. a long held note over beats reads as silence at those ticks (an onset model)
+    held = _line([0, 1, 2, 6, 7], 0)
+    assert song_ce(held, 1.0)["CE"] > 0
+    print("selftest: 5 of 5 passed (made-up lines only)")
+
+
+if __name__ == "__main__":
+    selftest()
+    st = [0, 0.5, 1, 2, 2.5, 3, 4, 4.5, 5, 6, 6.5, 7]
+    for name, s in (("strong", st), ("strong, an eighth late", [0.5 + o for o in st]), ("even quarters", list(range(8))),
+                    ("anticipations", [0, 1, 1.5, 2.5, 3, 4, 5.5, 6]), ("held", [0, 1, 2, 6, 7])):
+        print(name, song_ce(_line(s, 0), 1.0))
