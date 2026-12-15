@@ -1,0 +1,8 @@
+{
+ "parts": {},
+ "part_info": {
+  "acoustic guitar": {"name": "acoustic guitar", "note": "Fingerpick all six eighths of each bar through Verse 4, rolling like an oar's stroke. At Verse 5, the turn, stop rolling: strike one chord at the start of each bar and let it ring like a bell. End on one struck chord, left to ring out alone."},
+  "cello": {"name": "cello", "note": "Enter at Verse 2. Hold the low note under each chord, plain and steady, through Verse 5."},
+  "fiddle": {"name": "fiddle", "note": "Verse 3 only: answer her lines, high, once she has finished each one. Out from Verse 4."}
+ }
+}
