@@ -1,0 +1,11 @@
+50 | songs/p60/lyric50.song.json | Bridge | last note ON tonic | last chord V | song's last sung section: chorus; qualifies: False
+52 | songs/p62/lyric52.song.json | Bridge | last note off tonic | last chord V | song's last sung section: chorus; qualifies: True
+54 | songs/p64/lyric54.song.json | no bridge |  |  | 
+55 | songs/p65/lyric55.song.json | no bridge |  |  | 
+58 | songs/p68/lyric58.song.json | Bridge | last note off tonic | last chord V | song's last sung section: chorus; qualifies: True
+60 | songs/p70/lyric60.song.json | Bridge | last note ON tonic | last chord V | song's last sung section: chorus; qualifies: False
+61 | songs/p71/lyric61.song.json | Bridge | last note ON tonic | last chord I | song's last sung section: chorus; qualifies: False
+66 | songs/p76/lyric66.song.json | Bridge | last note off tonic | last chord V | song's last sung section: chorus; qualifies: True
+68 | songs/p78/lyric68.run.song.json | Bridge | last note off tonic | last chord I | song's last sung section: chorus; qualifies: False
+71 | songs/p81/lyric71.run.song.json | Bridge | last note off tonic | last chord V | song's last sung section: chorus; qualifies: True
+76 | songs/p86/lyric76.run.song.json | no bridge |  |  | 
