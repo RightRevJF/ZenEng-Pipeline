@@ -1,0 +1,170 @@
+
+==============================================================================
+L1. How many pitches to the octave
+==============================================================================
+N_max = 12 / (2 z sigma): places a semitone-noise sigma keeps apart on the octave circle
+z = 1.96 (a neighbour mistaken 1 time in 20); and the capacity form 12 / (sigma sqrt(2 pi e))
+  sigma 0.30 st : decision form 10.20   capacity form  9.68
+  sigma 0.45 st : decision form  6.80   capacity form  6.45
+  sigma 0.60 st : decision form  5.10   capacity form  4.84
+  sigma 0.75 st : decision form  4.08   capacity form  3.87
+  sigma 0.90 st : decision form  3.40   capacity form  3.23
+
+Stacked fifths (3:2) folded into the octave: how many different step sizes?
+  N  5: step sizes (cents) [203.91, 294.135]
+  N  6: step sizes (cents) [90.225, 203.91, 294.135]
+  N  7: step sizes (cents) [90.225, 203.91]
+  N  8: step sizes (cents) [90.225, 113.685, 203.91]
+  N 12: step sizes (cents) [90.225, 113.685]
+  N with only two step sizes, 2..24: [2, 3, 5, 7, 12, 17]
+
+==============================================================================
+L2. An interval code drifts; a place code does not
+==============================================================================
+After n notes sung by interval alone the place error is sigma_I sqrt(n).
+It reaches half a step (d/2) at n* = (d / (2 sigma_I))^2 notes:
+  step d 1.0 st, interval noise 0.3 st : n* =   2.8 notes
+  step d 1.0 st, interval noise 0.5 st : n* =   1.0 notes
+  step d 1.0 st, interval noise 0.9 st : n* =   0.3 notes
+  step d 2.0 st, interval noise 0.3 st : n* =  11.1 notes
+  step d 2.0 st, interval noise 0.5 st : n* =   4.0 notes
+  step d 2.0 st, interval noise 0.9 st : n* =   1.2 notes
+
+==============================================================================
+L3. Groups of two and three: the cost of a hierarchy
+==============================================================================
+To span N units with groups of g: levels = ln N / ln g.
+cost A = g per level (places to tell apart);  cost B = g - 1 per level (distinctions to make)
+  g 2:  A  g/ln g = 2.885     B  (g-1)/ln g = 1.443
+  g 3:  A  g/ln g = 2.731     B  (g-1)/ln g = 1.820
+  g 4:  A  g/ln g = 2.885     B  (g-1)/ln g = 2.164
+  g 5:  A  g/ln g = 3.107     B  (g-1)/ln g = 2.485
+  g 6:  A  g/ln g = 3.349     B  (g-1)/ln g = 2.791
+  g 7:  A  g/ln g = 3.597     B  (g-1)/ln g = 3.083
+  g 8:  A  g/ln g = 3.847     B  (g-1)/ln g = 3.366
+
+==============================================================================
+L4. Steps: the most varied tune a given mean step allows
+==============================================================================
+Maximum entropy with mean |step| = m fixed:  p(k) = (1-q)/(1+q) q^|k|,  m = 2q/(1-q^2)
+  mean step 0.8: q 0.351  p(0) 0.481  p(+-1) 0.337  p(+-2) 0.118  p(3 or more) 0.064  entropy 2.27 bits a note
+  mean step 1.0: q 0.414  p(0) 0.414  p(+-1) 0.343  p(+-2) 0.142  p(3 or more) 0.101  entropy 2.54 bits a note
+  mean step 1.2: q 0.468  p(0) 0.362  p(+-1) 0.339  p(+-2) 0.159  p(3 or more) 0.140  entropy 2.78 bits a note
+  mean step 1.5: q 0.535  p(0) 0.303  p(+-1) 0.324  p(+-2) 0.173  p(3 or more) 0.200  entropy 3.08 bits a note
+  mean step 2.0: q 0.618  p(0) 0.236  p(+-1) 0.292  p(+-2) 0.180  p(3 or more) 0.292  entropy 3.47 bits a note
+
+The plain form's ceiling: p(+-1) = 2q(1-q)/(1+q) is greatest at q = sqrt(2)-1: 0.343
+If a repeated note costs what a step costs (formed AFTER reading Module 0.4; earns nothing from it):
+  q 0.3: p(0) 0.259  p(+-1) 0.519  p(+-2) 0.156  p(3 or more) 0.067  entropy 2.50 bits a note
+  q 0.4: p(0) 0.231  p(+-1) 0.462  p(+-2) 0.185  p(3 or more) 0.123  entropy 2.79 bits a note
+  q 0.5: p(0) 0.200  p(+-1) 0.400  p(+-2) 0.200  p(3 or more) 0.200  entropy 3.12 bits a note
+
+The turn back after a leap, from the range alone (exact, a walk shut inside S places):
+  10 places, upward move of 1 or more: turn back  all 0.572   above middle 0.650   at or below 0.451
+  10 places, upward move of 3 or more: turn back  all 0.617   above middle 0.653   at or below 0.486
+  10 places, upward move of 5 or more: turn back  all 0.672   above middle 0.672   at or below nan
+  12 places, upward move of 1 or more: turn back  all 0.558   above middle 0.626   at or below 0.460
+  12 places, upward move of 3 or more: turn back  all 0.590   above middle 0.627   at or below 0.488
+  12 places, upward move of 5 or more: turn back  all 0.622   above middle 0.633   at or below 0.497
+  15 places, upward move of 1 or more: turn back  all 0.545   above middle 0.609   at or below 0.472
+  15 places, upward move of 3 or more: turn back  all 0.566   above middle 0.609   at or below 0.493
+  15 places, upward move of 5 or more: turn back  all 0.583   above middle 0.610   at or below 0.498
+  Three notes drawn at random from any one spread: turn back after a rise = 2/3 exactly.
+
+==============================================================================
+L5. How long a phrase: the checkpoint law
+==============================================================================
+Each note loses the thread with chance eps; a loss wastes the rest of the phrase;
+a phrase end costs c note-slots that carry nothing new.
+Useful share U(L) = (1-eps)(1-(1-eps)^L) / (eps (L+c)); best L against sqrt(2c/eps):
+  c 1: eps 0.02: L* 10 (root law 10.0, U 0.81) | eps 0.03: L*  8 (root law  8.2, U 0.78) | eps 0.05: L*  6 (root law  6.3, U 0.72) | eps 0.08: L*  5 (root law  5.0, U 0.65) | eps 0.12: L*  4 (root law  4.1, U 0.59)
+  c 2: eps 0.02: L* 13 (root law 14.1, U 0.75) | eps 0.03: L* 11 (root law 11.5, U 0.71) | eps 0.05: L*  8 (root law  8.9, U 0.64) | eps 0.08: L*  6 (root law  7.1, U 0.57) | eps 0.12: L*  5 (root law  5.8, U 0.49)
+  c 3: eps 0.02: L* 16 (root law 17.3, U 0.71) | eps 0.03: L* 13 (root law 14.1, U 0.66) | eps 0.05: L* 10 (root law 11.0, U 0.59) | eps 0.08: L*  8 (root law  8.7, U 0.51) | eps 0.12: L*  6 (root law  7.1, U 0.44)
+  c 4: eps 0.02: L* 19 (root law 20.0, U 0.68) | eps 0.03: L* 15 (root law 16.3, U 0.62) | eps 0.05: L* 11 (root law 12.6, U 0.55) | eps 0.08: L*  9 (root law 10.0, U 0.47) | eps 0.12: L*  7 (root law  8.2, U 0.39)
+
+The hold at an end grows with what it closes:  c(level) = c0 ln(S/c0), S the unit's size.
+With units doubling, each level up adds c0 ln 2 = 0.693 c0: equal additions.
+  c0 1.0 : S   8 -> 2.08, S  16 -> 2.77, S  32 -> 3.47, S  64 -> 4.16, S 128 -> 4.85
+  c0 1.5 : S   8 -> 2.51, S  16 -> 3.55, S  32 -> 4.59, S  64 -> 5.63, S 128 -> 6.67
+
+==============================================================================
+L6. The shape of a phrase: a walk pinned at its end, above a floor
+==============================================================================
+Mean height at time t (0..1), start a above the end, in units of sigma sqrt(n):
+  H(t) = s sqrt(2/pi) exp(-m^2/2s^2) + (m + s^2/m) erf(m/(s sqrt 2)),  m = a(1-t), s^2 = t(1-t)
+   a     peak at t   peak height   height at t=.25  .5  .75
+  0.00    0.500      0.798        0.691 0.798 0.691
+  0.25    0.489      0.806        0.712 0.806 0.693
+  0.50    0.454      0.834        0.774 0.831 0.701
+  0.75    0.376      0.888        0.871 0.871 0.712
+  0.90    0.283      0.943        0.942 0.901 0.722
+  1.00    0.000      1.000        0.994 0.925 0.729
+  1.25    0.000      1.250        1.136 0.991 0.749
+  2.00    0.000      2.000        1.625 1.247 0.835
+  Near the start H = a + t(1/a - a): the line rises above its start only when a < 1.
+
+  Check by made-up walks: 4528 walks of 64 steps that never go under their end and end on it.
+  (a lattice walk that may touch its floor is the smooth law moved by one place: read (height+1)/sqrt(n+2))
+    t 0.125: walks' mean height 0.538   formula 0.528
+    t 0.250: walks' mean height 0.697   formula 0.691
+    t 0.500: walks' mean height 0.800   formula 0.798
+    t 0.750: walks' mean height 0.696   formula 0.691
+    t 0.875: walks' mean height 0.536   formula 0.528
+  The same with a start 0.862 above the end (21755 walks):
+    t 0.125: walks' mean height 0.898   formula 0.898
+    t 0.250: walks' mean height 0.918   formula 0.923
+    t 0.500: walks' mean height 0.895   formula 0.893
+    t 0.750: walks' mean height 0.726   formula 0.719
+  With no floor (148795 walks ending on their start): mean height at t .25 .5 .75 = -0.001 -0.001 -0.002  (flat: no arch without the floor)
+
+==============================================================================
+L7. How many hearings inside the song
+==============================================================================
+One hearing keeps a unit with chance r; n hearings keep it with 1-(1-r)^n; to reach 1-delta:
+  r 0.2: delta 0.20 -> n  7.2  delta 0.10 -> n 10.3  delta 0.05 -> n 13.4
+  r 0.3: delta 0.20 -> n  4.5  delta 0.10 -> n  6.5  delta 0.05 -> n  8.4
+  r 0.4: delta 0.20 -> n  3.2  delta 0.10 -> n  4.5  delta 0.05 -> n  5.9
+  r 0.5: delta 0.20 -> n  2.3  delta 0.10 -> n  3.3  delta 0.05 -> n  4.3
+  r 0.6: delta 0.20 -> n  1.8  delta 0.10 -> n  2.5  delta 0.05 -> n  3.3
+
+L5 and L7 tied, exactly. At the best length dU/dL = 0 gives, with r = (1-eps)^L the chance
+one hearing keeps the line whole:   r ln(1/r) / (1 - r) = L / (L + c).   r depends on c/L alone.
+Then n = ln(delta)/ln(1-r) hearings (delta 0.1); first-order form r ~ exp(-2c/L) beside it:
+  c 1: L  5 -> r 0.70 (~0.67), n 1.9  L  6 -> r 0.74 (~0.72), n 1.7  L  8 -> r 0.79 (~0.78), n 1.5  L 10 -> r 0.83 (~0.82), n 1.3  L 12 -> r 0.85 (~0.85), n 1.2  L 16 -> r 0.89 (~0.88), n 1.1
+  c 2: L  5 -> r 0.53 (~0.45), n 3.1  L  6 -> r 0.58 (~0.51), n 2.7  L  8 -> r 0.65 (~0.61), n 2.2  L 10 -> r 0.70 (~0.67), n 1.9  L 12 -> r 0.74 (~0.72), n 1.7  L 16 -> r 0.79 (~0.78), n 1.5
+  c 3: L  5 -> r 0.42 (~0.30), n 4.3  L  6 -> r 0.47 (~0.37), n 3.7  L  8 -> r 0.55 (~0.47), n 2.9  L 10 -> r 0.60 (~0.55), n 2.5  L 12 -> r 0.65 (~0.61), n 2.2  L 16 -> r 0.72 (~0.69), n 1.8
+  check: c 2, eps 0.05: best whole L 8; r from eps 0.663; r from the law at that L 0.650
+  check: c 3, eps 0.03: best whole L 13; r from eps 0.673; r from the law at that L 0.669
+  check: c 2, eps 0.08: best whole L 6; r from eps 0.606; r from the law at that L 0.577
+
+==============================================================================
+L8. The smallest part that can be the song
+==============================================================================
+To be one song among M it must carry log2 M bits; at h bits a note that is log2 M / h notes.
+h from L4 (pitch only, mean step m) plus rhythm bits a note:
+  With the paper's own figure, 2.8 bits a note mid-line (Window 123): M      1,000 -> 3.6 notes  M    100,000 -> 5.9 notes  M 10,000,000 -> 8.3 notes
+  mean step 1.0 (pitch 2.54 bits) + rhythm 0.5: M     1,000 ->  3.3 notes  M   100,000 ->  5.5 notes  M 10,000,000 ->  7.6 notes
+  mean step 1.0 (pitch 2.54 bits) + rhythm 1.0: M     1,000 ->  2.8 notes  M   100,000 ->  4.7 notes  M 10,000,000 ->  6.6 notes
+  mean step 1.2 (pitch 2.78 bits) + rhythm 0.5: M     1,000 ->  3.0 notes  M   100,000 ->  5.1 notes  M 10,000,000 ->  7.1 notes
+  mean step 1.2 (pitch 2.78 bits) + rhythm 1.0: M     1,000 ->  2.6 notes  M   100,000 ->  4.4 notes  M 10,000,000 ->  6.2 notes
+  mean step 1.5 (pitch 3.08 bits) + rhythm 0.5: M     1,000 ->  2.8 notes  M   100,000 ->  4.6 notes  M 10,000,000 ->  6.5 notes
+  mean step 1.5 (pitch 3.08 bits) + rhythm 1.0: M     1,000 ->  2.4 notes  M   100,000 ->  4.1 notes  M 10,000,000 ->  5.7 notes
+
+==============================================================================
+Range of a tune sung by many
+==============================================================================
+A voice of range R can move a tune by octaves only, so it sits up to 6 st off the tune's centre.
+  R 19 st: every voice can sing a tune of 7 st; the middle voice (3 st off) 13 st; one voice choosing the key 19 st
+  R 22 st: every voice can sing a tune of 10 st; the middle voice (3 st off) 16 st; one voice choosing the key 22 st
+  R 24 st: every voice can sing a tune of 12 st; the middle voice (3 st off) 18 st; one voice choosing the key 24 st
+
+==============================================================================
+First checks against figures the paper already holds (read after the laws were written)
+==============================================================================
+Window 123: a line's top comes a quarter of the way through -> a = 0.933 (under the threshold 1).
+At that a the line's mean stands 0.806 sigma sqrt(n) above its last note.
+  n 8, rms step 2.0 st: law  4.6 st above the end; Window 123 reads 1.2 st
+  n 8, rms step 2.5 st: law  5.7 st above the end; Window 123 reads 1.2 st
+  n 10, rms step 2.0 st: law  5.1 st above the end; Window 123 reads 1.2 st
+Module 0.4: steps 0.394 to 0.578 of intervals; the plain form of L4 cannot exceed 0.343.
+Module 0.4: a leap is turned back 0.43 to 0.73 of the time; L4's walk gives 0.57 to 0.67 (upward moves of 3 or more).
