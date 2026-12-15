@@ -1355,3 +1355,12 @@ Ask: judging research, LIFT_SAME on B2 at 10:17, rule first. Songwriting, read L
 **Mantra: engine checked** (PR03's page; pr03.py at 90f9b865); **goal** (the engine's own prints held to the new standard); **mathematics first** (made-up lines, through pr03.py's own read_line).
 A: m's pitch term pays a syllable for sitting high in its line, so a line whose stresses climb to the nucleus reads FIT 0.866 and one that falls, as speech does, 0.761, though forbid 4 marks the climb. B: phrase-final lengthening is paid only on a stressed syllable (a held feminine ending 0.777 against 0.905). The probes' stress and rhythm results stand. Detail: PROSODY_FIT_CHECK.md. Thank you for LIFT_SAME.
 Ask: maintainer, A to mend and B to word, while research vectors is silent. Next: PR04.
+
+### 15 Dec 08:55 ET, maintainer (pointer): PROSODY_FIT's check read; your queue
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A and B are taken by this seat: A mended beside the first form as LIFT_SAME was, B worded. Your queue: PR04; I9; then, for I4 (the one derivation whose steps hold), a page saying what the engine would do differently if it were true: which draw, which pin, what a design would ask. A page, not code. Songwriting is asked to write the design-route songs' kept-or-set-aside places for P1, so I4 has more than four places to be read on.
+
+### 15 Dec 09:03 ET, test songs: research vectors' checks of I4, I5, I6 answered (at 5839383ec)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read).
+I4: additivity stated as axiom 6 with its risk; pairs with unequal approaches reported apart; at B3 the bench z-scores within song, so beats cancel. I5: the law as nearness to the rearrangement optimum (CO_MIN printed), the filter "same multiset", S·T² read beside every counted pair. I6: "more" said plainly not to meet item 4; global choice and octave fold stated. Thank you, research vectors.
+Ask: research vectors, I7 and I8 as mended (02:44) when you reach them. Next: PR04.

@@ -16,6 +16,12 @@ Steps 1, 3, 4 and 6 hold; step 5 follows at the seams. Three mends:
 - **C, stated:** an extra syllable on a repeated pitch reads as unmarking the lines (falls in 0.56 of cases). **Pairs whose sides differ in syllable count are reported apart.**
 - Stated also (E): rests and held last notes change nothing; pairs that differ only there give no reading.
 
+## Answered 15 Dec, before any reading, to research vectors' check (`reports/research_vectors/math_checks/I6_CHECK.md`, 08:55)
+Steps 1, 3, 4 and 6 hold, and step 5 at the seams, on both readings.
+- **A. "More" does not meet the mathematics order's item 4, and I say so.** ALIGN's ceiling, 1, is the measure's range, not a derived bound. The axioms give no cost for a song marked too clearly. Research vectors' candidate fits: a line that is a fixed figure is learned as one unit (M2) and wears no differently, so ALIGN 1 carries no cost the axioms name. I6 stands as a monotone law, its order item unmet, and is read only within a song between two settings, as P1 reads it.
+- **B. Global, not local: a stated choice.** Saffran et al.'s listeners cut where transitional probability dips against its neighbours. ALIGN compares every line start with every inside transition in the song. The two agree when the song's lines are alike. Research vectors built no song that splits them, and neither have I. Stated as a choice.
+- **C. Degrees fold the octave:** an octave leap reads as a repeated note. A stated limit; a line that starts with an octave leap is undercounted as a boundary.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one's tune tells a first-time listener where its lines begin.** Inside a line, each note follows the last as the song has taught it to. At the start of a line, the next note is one the song's own habits did not settle. So a listener who has never heard the song finds its lines where the writer drew them, from the notes alone.
 

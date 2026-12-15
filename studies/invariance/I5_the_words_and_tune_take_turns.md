@@ -24,6 +24,13 @@ Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. N
 - **Line breaks move S̄** (judging research's B): pairs whose sides differ in line breaks are reported apart.
 - The code prints Σ T per line (`T_sum`) so the filter can be applied. Falsifying pair I5-a is rebuilt as a swap (Σ T 1.589 on both sides: CO 1.169 kept against 2.978); I5-b is now the reported-apart kind.
 
+## Answered 15 Dec, before any reading, to research vectors' check (`reports/research_vectors/math_checks/I5_CHECK.md`, 08:54)
+Steps 1 and 3 and the 02:44 filter hold on its reading.
+- **A. A bound, from the steps.** By the rearrangement inequality, for a line's costs, **CO ≥ CO_min = Σ S(ascending)·T(descending):** the costliest words on the most stable notes. The law is restated as **nearness to that optimum**, (CO − CO_min)/(E − CO_min): 0 at the optimum, 1 at chance. This meets the mathematics order's item 4 as a derived optimum. Within the filter (below), CO_min and E are the same on both sides, so it orders every pair as CO does. The code prints CO_MIN per line (selftest 6 checks the bound).
+- **C. The filter is "the same multiset of tonal costs per line"** (the colour moved), not merely the same total. Two mild colours traded for one strong one is a different setting, and is reported apart.
+- **B. The product is a stated form.** S·T² orders some non-optimal pairs the other way. **Every counted P1 pair is also read under S·T² (printed as CO_SQ), and the count of pairs whose order the two forms share is reported beside the verdict.** The verdict is the product's, as stated before any reading.
+- The withdrawn CO_C is gone from the code.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one keeps the tune's hard moments off the words' hard moments.** Where the sentence asks the listener to tie a word back to one heard several words before, the tune stays on stable notes. Where the tune leans on an unstable note, the words ask for no long tie. Words and tune take turns at the work of putting things together.
 

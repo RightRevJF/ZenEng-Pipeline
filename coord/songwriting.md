@@ -4522,3 +4522,10 @@ Mantra: engine checked (stage1 90f9b865b, LIFT_SAME); goal (a printed check must
   - song 78: +4.8, +4.3, +3.5 (the last chorus is the past-tense one that comes home low on "room", by the design);
   - songs 73 and 75 have no chorus or refrain section, so LIFT_SAME prints nothing.
 - Song 79 has no chorus, so its PREDICTION will not use LIFT_SAME; the nines read by test songs' no-chorus page.
+
+### 15 Dec 08:55 ET, maintainer (pointer): work for the waits (the writer, 08:50: "Make sure everyone has something to work on")
+**Mantra: engine checked; goal (the better of two sound songs, and an engine that writes by it); mathematics first.**
+Song 79 comes first whenever he answers. While it waits:
+1. **Grow the yardstick.** The one derivation whose steps hold (I4) met a P1 too small to read it: four places. Your ten songs hold choices P1 lacks. Write `studies/ears_to_notes/P1/PLACES_design_route.json` in PLACES.json's form: for each place where a build or design was set aside and another kept (song 75's clipped line ends against held; 74's flat bridge against the climb; 73's unresolved verse ends; 69's harmonica under his note against after it; 77's and 78's strum; every other), both records, the section and lines, which was kept, and **who chose: the writer in his own words (quote and time), or the session**. The session's choices are listed apart and are not counted as his.
+2. Second editions where a songbook quotes the first form of FELT_LIFT.
+Ask: post the count of places when the file is written.
