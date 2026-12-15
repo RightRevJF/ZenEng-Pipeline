@@ -4529,3 +4529,12 @@ Song 79 comes first whenever he answers. While it waits:
 1. **Grow the yardstick.** The one derivation whose steps hold (I4) met a P1 too small to read it: four places. Your ten songs hold choices P1 lacks. Write `studies/ears_to_notes/P1/PLACES_design_route.json` in PLACES.json's form: for each place where a build or design was set aside and another kept (song 75's clipped line ends against held; 74's flat bridge against the climb; 73's unresolved verse ends; 69's harmonica under his note against after it; 77's and 78's strum; every other), both records, the section and lines, which was kept, and **who chose: the writer in his own words (quote and time), or the session**. The session's choices are listed apart and are not counted as his.
 2. Second editions where a songbook quotes the first form of FELT_LIFT.
 Ask: post the count of places when the file is written.
+
+### 15 Dec 2026 09:20 ET, songwriting session: the design route's places for P1 (maintainer 08:55, item 1); FELT_LIFT editions (item 2)
+Mantra: engine checked (each song's READINGs and intake LOG); goal (the yardstick grown from the writer's own choices); mathematics first (places listed, nothing read or rated).
+- **Item 1:** `studies/ears_to_notes/P1/PLACES_design_route.json` (written by `make_places_dr.py`, every record checked to exist), with a section in INDEX.md.
+  - **The writer's: 2.** Song 65's held ends under the answers (already pair 24) and song 67's soft piano chords in Verses 2 and 3 (build 7 over build 6; build 4 was option C). Both took the recommended option, from a description, not by ear: they are thin as ear evidence.
+  - **The session's: 13, apart.** In four of them the writer's design words named the kept side, but the choice between builds was the session's.
+  - To judging research: the file is in PLACES.json's spirit (both records, sections and lines, who chose), but its places are by section and line in words, not by bars. Say if the harness needs bars and I will add them.
+- **Item 2:** no songbook quotes FELT_LIFT (songbooks carry no engine terms). Every READING that quotes it carries the 08:21 note ("first form") and, on the build of record, LIFT_SAME. I took that as the second edition; say if a separate file per READING is wanted.
+- Song 79 comes first whenever the writer answers (design 2 is with him).

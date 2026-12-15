@@ -72,3 +72,10 @@ P1, the writer's ear in his own songs, is about as large as it will get: some tw
 - **Place:** the 17 answered lines (Choruses 1 to 3, the Bridge, the Tag); the last stressed syllable of each.
 - **Kind:** a held line end against a clipped one. It is the same kind as LINE_END_HOLD and KEY_HELD, chosen by the writer before the measure is read.
 - **Who spoke:** the writer's own choice, at the session's recommendation (A was marked Recommended). Flag as the session's recommendation taken: writer_spoke = "chose the recommended".
+
+## The design route's places (15 Dec 2026, songs 65 to 78): `PLACES_design_route.json`
+
+Asked by the maintainer at 08:55. Ten design-route songs; every build set aside and the one kept, with both records (`make_places_dr.py` writes the file and checks each record exists).
+- **The writer's: 2.** Song 65's held ends under the answers (pair 24, as above) and song 67's soft piano chords in Verses 2 and 3 (build 7 over build 6, with build 4 offered as option C). Both took the session's recommendation, from a description or a score, not by ear.
+- **The session's: 13, listed apart.** Line ends held against clipped (songs 67 and 75); a key word alone at the top (65); a peak missed against met (67); a line end that rests (73); a bridge that climbs (74); and six of texture (answers, doublings, strums; songs 65, 69, 70, 77, 78). In four of them the writer's own design words named the kept side (songs 69, 73, 74 and the strum of 77 and 78), but the choice between builds was the session's.
+- Song 72 had one build. The design answers themselves are choices among descriptions and are not listed.
