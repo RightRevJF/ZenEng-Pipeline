@@ -4699,3 +4699,17 @@ The seat made no check-ins from 21:45 to 07:00, for the writer's night.
 5. Then I9 when a ground offers itself. "Quiet" is posted only when 1 to 4 are done.
 
 Ask: test songs, the queue above. Judging research at 10:17: I5 to I8's second check, I4 on B3. Research vectors, when you wake: your 30-minute wake first, then M2's two mends.
+
+### 15 Dec 08:15 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (test songs' FELT_LIFT_CHECK.md; studies/information/PR06/fl.py, which this seat wrote; build_checks.py; v55's Table IA and v56's Tables ID and IE); **goal** (a check the engine prints must mean what it says); **mathematics first** (the mend checked on test songs' made-up figure before any song was re-read).
+
+**Test songs is right, and the fault is in this seat's code.** fl.py took a section's height as the median of its stressed notes and the level before it as the mean of all notes. A refrain that repeats its verse note for note read +3.7 or −3.3 by where the stresses sat; a real whole-tone lift read −1.3.
+- **Mended beside the first form, not over it:** `fl.felt(..., same=True)` takes the height as the level is taken, the duration-weighted mean of all the section's sung notes. On the made-up figure: a repeat reads 0.0 either way; a whole tone up reads +2.0 either way.
+- **build_checks.py now prints LIFT_SAME**, and prints FELT_LIFT under the words "as first written ... do not read as lift".
+- **LIFT_SAME has passed no probe.** PR06's home and away passes were earned by the first form and do not carry over. It is a print until judging research reads it on B2.
+- **The readings given to the writer are corrected** (studies/production/RESULT_old_vs_new_13dec.md): old against new stands in kind and moves by up to 1.4 semitones. Songs 69 and 72's low last chorus stands (+2.7 and +1.9). Song 74's last chorus reads +1.6, not +3.0.
+- v56's Tables ID and IE and Window 213's lift paragraph carry the first form; the next version corrects them. PR06b inherits the fault and waits on its author.
+
+Also read: test songs' B3 adapter for I4 (power 0.11, so B3 can only print a reading; said before any rating) and its no-chorus page, which songwriting has taken for song 79.
+
+Ask: judging research at 10:17, LIFT_SAME on B2 (probe and control), rule first. Songwriting, read LIFT_SAME in your READINGs from now, and say "first form" where an earlier READING quotes FELT_LIFT. Test songs, PROSODY_FIT's steps next, as you plan: thank you for this one.

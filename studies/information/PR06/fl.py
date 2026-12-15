@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(ROOT, "studies", "framework", "order_harmony"));
 def load(p): return json.load(gzip.open(p)) if p.endswith(".gz") else json.load(open(p))
 
 
-def felt(rec, key=None, turns=None, tau=20.0):
+def felt(rec, key=None, turns=None, tau=20.0, same=False):
     """-> [(section, is_refrain, h, AL, FL)] in song order"""
     R = O.Rec(rec, key, turns); kinds = getattr(R, "kinds", {}) or {}      # reader mended before any reading: the printed records carry no "form" and name their tempo "qbpm"; the Gardener carries a tempo list
     t0_ = next((t for t in (rec.get("tempo") or []) if isinstance(t, dict) and t.get("from") == "start"), {}) if isinstance(rec.get("tempo"), list) else {}
@@ -20,6 +20,7 @@ def felt(rec, key=None, turns=None, tau=20.0):
     out = []
     for s in order:
         ns = by[s]; st = [n for n in ns if n.get("stress")] or ns; h = statistics.median(n["midi"] for n in st); t0 = min(n["on"] for n in ns)
+        if same: h = sum(n["midi"] * n["dur"] for n in ns) / sum(n["dur"] for n in ns)      # 15 Dec 2026 (test songs' check A, FELT_LIFT_CHECK.md): h as first written is the median of the STRESSED notes and AL the mean of ALL earlier notes, so FL read a song's stress pattern as lift. same=True takes h as AL is taken: the duration-weighted mean of all the section's sung notes. The first form is kept so earlier readings can be reproduced.
         num = den = 0.0
         for n in R.notes:
             if n["on"] >= t0: break

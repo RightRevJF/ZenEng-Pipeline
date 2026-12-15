@@ -13,3 +13,15 @@ Asked by the writer at 15:14. build_checks.py (fix 978, unchanged) read on each 
 Also read: LINE_END_HOLD 0.383/0.536/0.660/0.659/0.784 old, 0.468/0.429/0.617/0.488/0.432 new (a net, higher is not better); SUPPORT 1.000 in both but song 70 (0.883 → 0.866); RETURN_KEPT 1.000/0.526/0.273/1.000/0.273 old, 0.000/0.789/0.727/1.000/0.727 new (song 69's design gives each chorus its own words, so the check has nothing to read).
 
 Every one of the three fit checks rose on every song. Three of the four old songs with choruses had choruses at or below the song's level; all four new ones sit above it.
+
+## Correction, 15 Dec 2026: the lift column re-read
+Test songs' check (studies/math_checks_test_songs/FELT_LIFT_CHECK.md, A) found that FELT_LIFT as first written took a section's height as the median of its stressed notes and the level before it as the mean of all notes, so it read where a song's stresses sit as lift. The table's FELT_LIFT columns above carry that. Re-read with both taken on all sung notes (LIFT_SAME):
+
+| Song | old | new |
+|---|---|---|
+| 69 | −1.0, −0.9, −1.5 | +7.9, +7.9, +2.7 |
+| 70 | −1.5, −0.5, −3.1, −1.2 | +4.6, +3.8, +3.7, +4.3 |
+| 72 | +4.0, +4.8, +3.9 | +8.0, +6.3, +1.9 |
+| 74 | −0.1, +1.1, +1.3 | +5.3, +4.4, +1.6 |
+
+The reading stands in kind: two of the four old songs set their choruses below the level and a third barely above; all four new ones set them above. The figures move by up to 1.4 semitones. LIFT_SAME has not been through the probes; it is a print.

@@ -40,12 +40,12 @@ def read(rec, key=None, turns=None):
     return out
 
 
-def felt_lift(rec, key=None, turns=None):
+def felt_lift(rec, key=None, turns=None, same=False):
     """PR06 (sections against the adaptation level), as studies/information/PR06/fl.py reads it: each refrain's height above the level the song has set, in semitones.
     A PRINT, NOT A FLOOR: it sees a lowered refrain (6 of 6 ours; 0.80 of CoCoPops pairs, control unmoved), but only 47% of real Billboard choruses clear +1 (judging research, 11 Dec)."""
     f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "studies", "information", "PR06", "fl.py")
     sp = importlib.util.spec_from_file_location("fl", f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
-    return [(x[0], x[4]) for x in m.felt(rec, key, turns, 20.0) if x[1] and x[4] is not None]
+    return [(x[0], x[4]) for x in m.felt(rec, key, turns, 20.0, same=same) if x[1] and x[4] is not None]
 
 
 if __name__ == "__main__":
@@ -60,5 +60,7 @@ if __name__ == "__main__":
         flag = "" if d is None or v is None else ("   BELOW ITS DESIGN" if v < d - 1e-9 else "")
         print(f"{k:14s} {'-' if v is None else format(v, '.3f')}  {'floor' if k in FLOOR else 'net (higher is not better)'}"
               + (f"  design {d:.3f}" if d is not None else "") + flag)
-    try: print("FELT_LIFT      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None)) + "   print only (semitones above the level the song has set; not a floor)")
+    try:
+        print("LIFT_SAME      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None, same=True)) + "   print only: the refrain's mean height above the level the song has set, both taken on all sung notes (mended 15 Dec; not yet probed; not a floor)")
+        print("FELT_LIFT      " + "  ".join(f"{n} {v:+.1f}" for n, v in felt_lift(json.load(open(a[0])), key, turns or None)) + "   AS FIRST WRITTEN: it mixes in where the stresses sit (test songs' check, 15 Dec); do not read as lift")
     except Exception as e: print("FELT_LIFT      -  (" + str(e)[:60] + ")")
