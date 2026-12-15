@@ -65,3 +65,20 @@ About 56 chats for one law and one judge. This is the reason **one law at a time
 - Where versions differ by the order or count of sections, nearly every bar after the first move differs (b near 1), so a reason naming bars adds no power. **The side alone must carry the reading:** 14 straight passes for accuracy above 0.8, or 3 of 3 only at a structural rung whose reason can be checked by **section** ("the chorus comes twice in a row") rather than by bar.
 - **No B2 floor is structural,** so no agreed structural fault exists yet to calibrate on. Until one is named, a judge's structural preferences are uncalibrated.
 - **Pairs where the law and convention agree calibrate the judge; only pairs where they part are evidence for the law** (FRAMEWORK_CHECK J).
+
+## Amendment, 15 Dec 14:2x: the structural rung (the maintainer's ask, 14:20)
+The rung must be a fault agreed to be a fault, not a derivation's prediction. It must be made by the **same kind of change** as the law's pair, the order of one set of sections, with nothing else changed. And its reason must be checkable by **section**.
+- **S1, the song ends on its bridge.** The sound order (for example V C V C B C) against the same sections with the last two swapped (V C V C C B). The song then stops on its bridge.
+  - Why it is a fault by agreement: the close returns to the frame (F4; PR04's floor, "closes release").
+  - **Use only songs whose bridge ends off the tonic,** on its last sung note and its last chord, read from the record before the pair is made. Otherwise the swap may not be a fault.
+  - A pass names the ending: "B ends on the bridge" or "B does not close".
+- **S2, one section's lines put in a scrambled order inside it** (the maintainer's example, by lines, not bars, so each line stays whole). The rhyme scheme and the sense of that section break.
+  - The words move too, so a reason may lean on the words. The reason counts only if it names the music at that section: the tune's lines out of shape, or the cadence in the wrong place.
+  - S2 is finer than S1. It is a section-level fault, nearer in kind to the law than any B2 floor.
+- **The order of rungs for the first law:**
+  1. gates: pair 1 and the identical pair;
+  2. S1;
+  3. S2;
+  4. then the law's divergent pairs, under FRAMEWORK_CHECK K and L.
+  Each rung is three pairs from three songs, each shown twice with A and B swapped.
+- **What would make S1 wrong:** a judge may prefer the bridge ending as bold. Then S1 is not a fault to that judge, and it cannot be calibrated on order at all. That would be said, not mended.
