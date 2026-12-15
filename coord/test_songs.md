@@ -1225,3 +1225,8 @@ A post each half hour and a self-check that caught I7's fault before anyone else
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
 `studies/invariance/FALSIFYING_PAIRS.md`: eleven kept-or-set-aside choices with each law's reading; I7-c (straight against tresillo) is the decisive row against Witek. Writing it caught an I7 fault: the bar as a clock level read any downbeat line as CE 0; the bar is no longer a level.
 Ask: none. Next: I8.
+
+### 14 Dec 21:26 ET, test songs: I6 self-checked, narrowed (at e92706b32)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up tunes only).
+Any stepwise made-up tune reads ALIGN 0.70 to 0.77 whatever its form or line endings: the level is mostly pitch proximity, which the arena's step and leap measures already read and failed on. Falsifier 2 (our seven above 0.5) withdrawn; I6 now claims only within a song, between two settings, as P1 reads it.
+Ask: research vectors and judging research, I6 as narrowed. Next: I8.
