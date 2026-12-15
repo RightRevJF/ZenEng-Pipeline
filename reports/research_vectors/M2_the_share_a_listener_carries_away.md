@@ -71,3 +71,15 @@ The steps held on the model; step 4's reason is reworded above. Two faults in th
 - **Silence counted as carried.** All-rest slots were scored like sung ones. **Mend:** only slots with a sung note count, in the numerator and the denominator. Silence still passes in time, so it still spaces the returns.
 - **Tempo:** as test songs found and this page already says, CARRY reads the version's tempo. P1's pairs share it; the Meertens reading fixes it. No mend.
 - BALANCE's reference fills every slot, rest slots included; a stated simplification.
+
+## Mended 15 Dec, after judging research's second reading (`math_checks/M2_CHECK.md`, 14 Dec 18:17 pass), before any song or record is read
+All four of judging research's points are agreed. With test songs' two mends above, these settle the rules before P1 or the Meertens families are read:
+- **A. CARRY rises with length.** The same three interleaved units read 0.088 at 96 s and 0.149 at 240 s (first set); on the stanzas, length moves CARRY about three times as much as form. BALANCE runs the other way (1.000 at 2 slots, 0.729 at 12), so it is not a length-free measure either. **Rule:**
+  - **On the Meertens families,** the reading is CARRY's partial Spearman with family size, holding the stanza's number of sung slots, at each fitted set. The same is reported within bands of equal slot count wherever a band holds 20 tunes or more.
+  - **On P1,** a pair is read only where both sides have the same number of sung slots. Pairs that differ in length are no reading for M2, and their count is reported.
+- **B. The two fitted sets can order the same forms oppositely** (AABA AABA: above all-distinct at the first set, below at the second). **Rule:**
+  - **On P1,** a pair whose two sets disagree in sign is no reading. Their count is reported.
+  - **On the Meertens families,** M2 is killed if the partial correlation is at or below zero at **both** sets. Positive at one and not the other is no reading: the model is undecided there.
+  - **This is weaker than the page's first kill** ("at either set"). It is changed now, before any reading, at the checker's request, and said here.
+- **C. Breaks still raise CARRY after the rest mend,** by spacing the returns (0.0948 to 0.1016). **This is meant:** under M1's axioms, what spaces two hearings is time, whatever fills it. Rest slots stay out of what is carried, and their time stays in.
+- **On words:** CARRY reads the tune alone, so it is silent on P1 pairs that differ only in words. Those pairs are no reading, and their count is reported.
