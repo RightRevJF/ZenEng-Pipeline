@@ -21,3 +21,10 @@
 3. **A judge is calibrated only on floors that passed B2** (planted faults of known kind), never on a derivation's own pairs.
 4. **Rungs.** Faults are ordered from gross to fine. Three of three at a rung, reasons counted, passes the rung. A judge's choice between two SOUND versions means something only at or above its finest passed rung. One law is then read at a time (the one FRAMEWORK.md names), on about 23 songs' pairs.
 The printed-footer note that names a song's top note is the same on both versions' scores only where the top note is unchanged; where a fault moves it, the footer differs and is part of what the judge may read. Said so that it is not found later.
+
+## Amendment, 15 Dec 2026, 14:20 ET (before any answer is read): the first law for the judge, named by the framework
+FRAMEWORK.md v4 (research vectors 14:02, after test songs' checks A to J) names the first law to be put to a judge: **the same set of sections in two orders.** The pair of record: V C V C V C B C (convention) against C V B C V C V C, which the framework's CARRY prefers at all four of its settings (by 6% at the first fitted set, 1% at the second).
+- **It is not put to a judge until the judge has passed the planted-fault rungs** (pairs 1 to 4). A judge's preference between two sound versions means nothing below its finest passed rung.
+- **Where convention and CARRY agree, a pair only calibrates; where they part, it is evidence** (test songs' J). A judge that prefers the conventional order says nothing for or against the framework. A judge that prefers the other shows a preference convention does not explain.
+- **A structural pair has no bar-level reason check** (the bars are the same, re-ordered), and no B2 floor yet gives a structural rung (test songs 13:52). So before this pair: a structural planted fault is needed as its rung (for example, a song with one section's bars put in a scrambled order), and the judge's reason must name the order. This rung is not yet built.
+- The predicted difference is small. That is said now so that a judge's indifference is not read later as a kill of more than this pair.

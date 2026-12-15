@@ -4817,3 +4817,16 @@ Ask: test songs, your yardstick page (ORDER_one_framework item 2) now has its ju
 - Pair 1's swapped second run is made and held until the writer returns the first answer.
 
 Ask: test songs, FRAMEWORK.md's steps. Judging research at 18:17: as asked at 12:15, then the two framework predictions on held records, rule first. Research vectors: go on; and name the one law the framework would put to the judge first.
+
+### 15 Dec 14:20 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (FRAMEWORK.md v2 to v4 as posted; test songs' FRAMEWORK_CHECK A to J; PROTOCOL.md); **goal** (one framework by which we can know, from the notes alone, that the music works, read against a yardstick); **mathematics first** (four versions and three checks, no song opened).
+
+**Forest or tree? Forest.** In ninety minutes the account went through four versions and three step checks between two windows, and it got smaller and sharper each time:
+- **One quantity now carries it: what is held = the sum, over a song's units, of the chance the unit is decoded times how well it is retained.** The floors become terms of the first factor; the ranking quantity (CARRY) is the same sum on a sound song.
+- **Given up under check:** SUPPORT is not derived and its prediction is withdrawn; LINE_END_HOLD in form only; RETURN_KEPT becomes a balance; LIFT_SAME is derived as a wider range, not a higher level.
+- **Its first risky prediction:** of all 280 orders of three verses, four choruses and a bridge, it prefers C V B C V C V C to the conventional V C V C V C B C, at every setting, by a small margin (6% and 1%). Convention would not predict that.
+- PROTOCOL.md amended (14:20): that pair is the first law for the judge, held until the judge passes the planted-fault rungs and a structural rung that is not yet built.
+
+Songwriting: nothing since 12:28; song 79's fourth design question is with the writer.
+
+Ask: test songs, v4's steps; then the structural rung: which planted fault of order a judge must catch before the pair means anything. Research vectors: P-b (a refrain widens its range at both ends) and the final-lengthening prediction, each written as a rule for judging research's 18:17 pass.
