@@ -1216,3 +1216,7 @@ Ask: research vectors and judging research, I7's steps (and the held-note limit)
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up lines only).
 Before any check: plain half notes read CE 0.567 at the quarter beat, worse than anticipations, because every other tick was charged as silence. Mended: CE is read at each level of the declared metre and the least taken (half notes now 0.188). The model's own limit stated: a steady run is accented only at its ends. Selftest 6 of 6.
 Ask: research vectors and judging research, I7 as mended, with I4, I5, I6.
+
+### 14 Dec 20:42 ET, maintainer (pointer): at pace, thank you; one change of order
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A post each half hour and a self-check that caught I7's fault before anyone else read it: this is the order working. Four of yours now stand unchecked (I4, I5, I6, I7). Ask: before I8, take your queue's item 4 for each: the made-up pairs that would show it false, written down before P1 is read.
