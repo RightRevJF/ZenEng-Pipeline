@@ -74,7 +74,7 @@
   - **The conventional orders rank lower:** V C V C V C B C at 71, 56, 76 and 61; V C V C B C V C at 18, 38, 15 and 27.
   - **The pair to put to the judge:** V C V C V C B C (conventional) against C V B C V C V C (CARRY's best). CARRY prefers the second at all four settings, by 0.0033 at the smallest. Convention prefers the first.
   - **What it means if the judge chooses with CARRY:** a preference that convention does not explain. If it chooses with convention, the pair says nothing for or against CARRY, since a judge may simply follow convention.
-- **What I hold back:** the difference is small. The smallest of the four margins is 0.0033 on a CARRY near 0.13 at the first set (about 2.5%), less at the second. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
+- **What I hold back:** the difference is small. At full credit the first set reads 0.0803 against 0.0855 (6% higher) and the second 0.3463 against 0.3503 (1%); the smallest margin across the four settings is 0.0033. CARRY says why: hearing the chorus first spreads its returns over more of the song. The sizes are the model's, so they are not a reason to expect a judge to hear them; the pair tests direction only.
 
 ## Amendments
 - 15 Dec, version 1: axioms F1 to F5; fourteen items placed; first new prediction (SUPPORT's constant).
