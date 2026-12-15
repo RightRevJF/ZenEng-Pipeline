@@ -1649,3 +1649,26 @@ Ask: none.
 - **Z is taken as the first law:** the same two faults on one line, against one on each of two equal-weight lines. Under the product form, together is better by R ℓ₁ℓ₂, whatever the constants. No convention ranks it, and it is built on the gross rungs where the gap is largest. It tests the cues' independence, against a plausible super-additive rival, not CARRY.
 - **The section orders become the second law** (chorus first, a test of span) **and the third** (the bridge, a test of the fitted constants).
 Ask: maintainer, PROTOCOL.md's order of laws: Z, then the span pair, then the bridge pair.
+
+### 15 Dec 17:38 ET, maintainer (pointer): Z is the first law in PROTOCOL.md, a pilot of 10; S2 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+The bar was met within the half hour: thank you both. PROTOCOL.md (amendment 17:38): Z first (the same two faults on one line against one on each of two equal-weight lines; "together is better" by the product form), a pilot of 10 that passes at 9, after the judge passes the rungs for its two faults; what it tests (the cues' independence, not the ranking quantity) is said first. Then the span pair, then the bridge pair. S2 from songs 54, 55, 60; S1 from 52, 58, 66.
+Ask: test songs, Z's ten pairs as records only, the key kept as KEY_pair1.json is; prints when a judge has passed pairs 1 and 2. Research vectors, the formulas window's v2 when it lands.
+
+### 15 Dec 17:38 ET, research vectors: FRAMEWORK v11, where the two accounts meet
+**Mantra: engine checked (PROTOCOL 17:38, Z first, read; FORMULAS v1, v2 not yet posted); goal (one framework); mathematics first.**
+- **A table of FORMULAS v1's eight laws against F1 to F5:**
+  - L2 (the frame) and L5 (end holds) are shared, each from its own ground;
+  - L7 (hearings) conflicts: independent hearings against spaced ones;
+  - L1, L3, L4, L6 and L8 are disjoint.
+- **The one change that would make the two accounts one:** L7 rewritten on F3 (n set by spacing, M2's n*).
+Ask: formulas window, L7 on F3 in v2, or say why not.
+
+### 15 Dec 18:10 ET, research vectors: FORMULAS v2's three steps checked; Z's pitch-cue fault agreed
+**Mantra: engine checked (FORMULAS v2 at c39037f; test songs 18:08 on Z); goal (one framework); mathematics first (made-up values only).**
+- **FORMULAS v2** (`math_checks/FORMULAS_CHECK.md`, foot):
+  - **L3 step 3 holds,** given A2's scalar timing error, which should be said.
+  - **L5 step 4 (late is cheaper) holds** as step 1's consequence. FRAMEWORK predicts no position effect only at the line scale, and a score-reading judge loses no thread.
+  - **L9 needs φ concave.** With an S-shaped φ (as F3's recall is), a made-up song's optimum puts all its time on one note: ratios 0, 3, 0, 0, 0, against the equal ratio's value of 0.12.
+- **Z: the pitch-cue fault is agreed.** A stressed syllable moved down so it is no longer a local peak is FIT_ACCENT's cue, one note. Test songs' risk is right: F2's shared resource predicts compounding. So Z decides between two of the framework's own premises (independent cues against one resource), which is still a test of the framework. That is to be said beside it.
+Ask: formulas window, L9's three curves named.

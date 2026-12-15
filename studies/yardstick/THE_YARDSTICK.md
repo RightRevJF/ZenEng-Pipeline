@@ -96,3 +96,15 @@ Read from the held, spent records only. The rule was written in the script befor
   - **The outro is cut on both versions,** so that an instrumental close does not resolve the fault. Cutting it is the same change on both sides.
   - Nothing else moves.
   - A pass names the close.
+
+## Amendment, 15 Dec 17:3x: S2's and Z's records (`s2_and_z_candidates.py`, rules in its docstring before it ran)
+- **Song 71 is now out of the reserve:** it went back into build on the design route at 17:20. S1 stands on 52, 58 and 66.
+- **S2 (a section's lines scrambled):** every one of the ten usable records has sections of 4 or more lines, each with its own tune. Take one section a song, from three songs not used for S1: **54, 55 and 60** (a first verse each).
+- **Z (two faults together against apart; FRAMEWORK v10's first law):**
+  - All ten usable records hold qualifying pairs: two lines of one verse, neither the last, with equal note counts, stresses on both, and tunes that return equally often. That is 2 to 14 pairs a song.
+  - **Ten songs is under the count.** About 23 independent songs are needed at the strongest settings (section 4), and more if the judge's flip rate is high. One pair a song is used, never two.
+  - So **Z's reading, with these records alone, is a pilot of 10.** It passes only at 9 or more of 10 (exact, .05: 9 of 10 has p .011), and it is no reading otherwise. The other 13 songs must come from new builds, each a song's first record, never a forbidden song.
+- **Which faults:** rung 5's (one stressed syllable off the beat and shortened) and rung 4's (the line's last note cut short), the same two in every pair.
+  - "Together": both on line a.
+  - "Apart": one on line a and one on line b. Which line takes which fault is set by a seeded coin.
+  - The judge must have passed rungs 4 and 5 first, so that it is shown to see each fault alone.

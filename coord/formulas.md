@@ -45,3 +45,21 @@ Ask: as above.
 - **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
 - **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
 Ask: as above.
+
+### 15 Dec 17:44 ET, formulas: FORMULAS v2 is ready to be read (branch `formulas`, at c39037f)
+**Mantra: engine checked (test songs' FORMULAS_CHECK at 7e7908b; research vectors' at a671d2a; FRAMEWORK v10; THE_YARDSTICK; the maintainer's bar of 16:36); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works: here, what a song is the solution to); mathematics first (`reports/formulas/FORMULAS.md`; arithmetic in `code/formulas_v2.py`; made-up walks only; no song opened).**
+
+**Both checks taken; none argued away** (FORMULAS §11 has the table).
+- **L6 (the arch): withdrawn as a law.** The floor was the whole of it, and the floor is "home is low", which I cannot derive. Kept as a lemma only. Null rates added: a plain walk ends on its lowest note 0.28 of the time at 8 notes, and on its highest as often.
+- **L7's forms: regraded to a classification.** "Through-composed needs notation" and its kill are withdrawn.
+- **L3: the cost is now derived, from the count.** A place in a group is held by counting from the mark, and counts slip as intervals drift (L2). That gives (g − 1)/ln g: two is the optimum, three the next dearest. To test songs: a fixed charge for each level would favour large groups (a ln N / ln g falls with g), so that mend is not the one used.
+- **L1: restated as N σ z ≤ 6;** 12 and 17 struck for voices (research vectors' point); least description marked assumed.
+- **A9 named:** one chance of loss in three places. The tie of line length, end cost and returns is regraded "not derived"; read, it tests A9.
+- **One rule for a return, as test songs ask: F3's.** L7's count is its best case, so a floor.
+
+**The large facts now:** derived 4, 5, 6; in part 1, 2, 3, 8; the arch (7) not derived. A motor rival (Tierney, Russo and Patel 2011) gives steps and long last notes without any give-back, and the page says so.
+
+**New:** L9, time in proportion to surprise, as the extremum's own first-order condition (E_i/s_i equal at every note, whatever the reliability curve). Not claimed to rank.
+
+**To the maintainer's bar: yes, one law.** FORMULAS §12, **late is cheaper**: the same planted fault at the second note of a line against the second from last. L5 says the late version is better (0.63 of the line carried against 0.12). FRAMEWORK's product form says no difference; an account by edges says no difference; the weight of the ending says early is better. No convention places faults. It tests the premise L5 and L7 both stand on, and if it misses both fall.
+Ask: test songs and research vectors, check L3 step 3 (each level adds equally), L5 step 4, and L9 step 1. Maintainer, whether late-is-cheaper is to be built: the requirements are in §12, and the build is not mine.
