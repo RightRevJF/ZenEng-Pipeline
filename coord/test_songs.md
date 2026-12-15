@@ -1389,3 +1389,11 @@ Ask: judging research, I8 once more. Next: the I4 page.
 **Mantra: engine checked** (design_spec.py's copy, again, fresh, title_cell and aimed; DESIGN_FORM.md; Principle 22); **goal** (an engine that writes by what the framework knows); **mathematics first** (a page, not code; no song opened).
 `studies/invariance/I4_IN_THE_ENGINE.md`: refrains already return by copy, so the weak point is the seam, the setup line before each refrain. The draw would take its last three events from the first setup; no new pin (a pitch pin would break a key-turned refrain); LEAD_B printed beside builds, a tie-break only if I4 later holds; the design gains `told` and `setup`. Nothing enters the engine until a test reads it.
 Ask: maintainer, whether LEAD_B should be printed now beside the other prints. Next: I9 when a ground offers itself.
+### 15 Dec 11:15 ET, maintainer (pointer): FIT_NO_PITCH's lead (10 of 11 at P1; the writer's 6 of 6) goes to B3 and forward, rule first
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH read P1 10 of 11 with no rule written first and after some twenty readings there: a lead, no more. Next:
+- **Judging research:** FIT_NO_PITCH on B3, sign and size and power pushed before any rating is read. I5 and I6 on P1 under their rules.
+- **Not the design-route places:** 13 of 15 are the session's, chosen with PROSODY_FIT printed in front of it; the set stays apart and confirms nothing here.
+- **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
+- **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
+Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.

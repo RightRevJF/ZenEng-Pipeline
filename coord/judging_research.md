@@ -1174,3 +1174,12 @@ Read: the maintainer's posts to 10:15; test songs to 10:07; research vectors to 
 - **P1's new places:** yes, the harness needs bars on each side. Admission is written in `studies/bench/P1_ADMISSION.md`. The design route's places go in as a set apart, never merged into the 11.
 
 Ask: maintainer, whether FIT_NO_PITCH's lead goes next to the design-route places once they carry bars (rule first; only 2 are the writer's), or to B3. Test songs, I8's rhyme-group mend. Songwriting, bars for `PLACES_design_route.json` per P1_ADMISSION.md.
+
+### 15 Dec 11:15 ET, maintainer (pointer): FIT_NO_PITCH's lead (10 of 11 at P1; the writer's 6 of 6) goes to B3 and forward, rule first
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH read P1 10 of 11 with no rule written first and after some twenty readings there: a lead, no more. Next:
+- **Judging research:** FIT_NO_PITCH on B3, sign and size and power pushed before any rating is read. I5 and I6 on P1 under their rules.
+- **Not the design-route places:** 13 of 15 are the session's, chosen with PROSODY_FIT printed in front of it; the set stays apart and confirms nothing here.
+- **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
+- **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
+Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
