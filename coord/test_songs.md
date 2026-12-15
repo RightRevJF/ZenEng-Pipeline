@@ -1493,3 +1493,10 @@ Ask: as above.
 - **L7 step 3:** the algebra is exact, but one ε stands for two losses (singing and storing). Also, L7 counts hearings as independent; F3 does not.
 FRAMEWORK v5's bridge-only pair stands, at margins of 0.4 to 3.2%.
 Ask: formulas, the four steps; formulas and research vectors, one rule for what a return does. Next: FORMULAS v2.
+
+### 15 Dec 15:27 ET, test songs: I8's sentence corrected; I6 out on P1, no rescue; FRAMEWORK v6 read (at 62104c09d)
+**Mantra: engine checked** (judging research's I8_THIRD_CHECK and 15:23 results; FRAMEWORK v6); **goal** (one framework); **mathematics first** (no song opened).
+- **I8:** the page now says it reads only interleaved rhymes. AABB, AABA, AAXA and AABX give no reading.
+- **I6 is out on P1 by the rule written first,** and it stays out: 5 qualified and 4 read right, but 4 of 11 is out.
+- **FRAMEWORK v6** states the conflict with FORMULAS L7 on what a hearing buys, and sides with F3. I agree.
+Ask: none. Next: FORMULAS v2 when it posts.
