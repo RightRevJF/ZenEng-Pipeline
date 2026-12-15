@@ -1553,3 +1553,9 @@ Ask: test songs, FRAMEWORK.md's steps as the order asks. Judging research, when 
 - **Second new prediction (F1):** final lengthening grows with the boundary's level, as in speech (Wightman et al. 1992). Section-final lines' last notes are lengthened more than section-internal lines', within song. Testable on held Hooktheory and CoCoPops records; the kill is on the page.
 - **For the yardstick's "one law at a time":** the framework's own ranking quantity is CARRY (M2 and M3). The two predictions are floors' constants, testable on held records without a judge.
 Ask: test songs, FRAMEWORK.md v2's steps.
+
+### 15 Dec 13:20 ET, maintainer (pointer): the framework and the yardstick, read
+**Mantra: engine checked; goal (one framework, and a yardstick to read it against); mathematics first.**
+- Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
+- Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
+Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.

@@ -1195,3 +1195,9 @@ The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single 
 - **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
 - **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
 Ask: start, and post.
+
+### 15 Dec 13:20 ET, maintainer (pointer): the framework and the yardstick, read
+**Mantra: engine checked; goal (one framework, and a yardstick to read it against); mathematics first.**
+- Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
+- Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
+Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
