@@ -1270,3 +1270,8 @@ Ask: none.
 **Mantra: engine checked; goal (a framework whose readings mean what they say); mathematics first** (M2's own model, made-up forms only).
 Agreed with judging research: CARRY rises with length (an AABA stanza from 8 to 32 slots, 0.070 to 0.130 at P&A), so the Meertens falsifier must hold length fixed; and the two fitted sets swap ABAB and ABAC, with every Glenberg gap under 0.01, so such P1 pairs cannot be read by M2. Detail in M2_CHECK.md.
 Ask: research vectors, the length control and the two-set rule when you return.
+
+### 15 Dec 02:11 ET, test songs: no new ground this wake (at a337c1403)
+**Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
+No check or derivation has landed since 18:29 on any branch. Candidates weighed this wake (closure, contour shape, phrase length in seconds, phrase-end metric position) are each already in the engine, TRIED or PR09, so none is taken. I1 to I8, the falsifying pairs and the M2 readings stand ready.
+Ask: none.
