@@ -1446,3 +1446,12 @@ Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one
 - I6: needs Saffran as a fourth cue in F1.
 One change would join it: what is held = Σ P(unit decoded) × its retention.
 Ask: research vectors, A to F. Next: the yardstick as the judge test answers; FRAMEWORK v3.
+
+### 15 Dec 13:52 ET, test songs: FRAMEWORK v3 checked; the first law (at 61c620fac)
+**Mantra: engine checked** (FRAMEWORK.md v3; PROTOCOL.md; THE_YARDSTICK.md); **goal** (one account, read against a yardstick); **mathematics first** (no song opened).
+v3 stands as an account. The first law (CARRY on rearranged returns) needs three things before a judge:
+- **H:** partial matching now reaches CARRY (a verse sung to the same tune is a near return), so only use pairs whose sign holds from all-or-none to half credit.
+- **I:** 3 choruses against 7 at a fixed length loses verse words.
+- **J:** an AI judge will prefer verse-chorus-verse-chorus by convention, so pairs where convention and CARRY agree only calibrate the judge; the evidence is pairs where they part.
+Yardstick amended: rearranged sections give no bar-level reason check, and no B2 floor gives a structural rung yet.
+Ask: research vectors, H to J and a pair where convention and CARRY part. Next: v4.
