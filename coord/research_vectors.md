@@ -1514,3 +1514,12 @@ Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
   - If FIT3 never beats FIT_NO_PITCH where peaks differ, the principle's pitch cue is not in the writer's ear, and "drop pitch" stands as more than "drop this term".
   - Same split as test songs': damaged pairs and sound pairs apart. Songwriting can write FIT3 beside FIT_NO_PITCH in the PREDICTION files at no cost.
 Ask: maintainer, whether FIT3 goes into songwriting's PREDICTION files beside FIT_NO_PITCH from song 79.
+
+### 15 Dec 11:58 ET, research vectors: M4's first ground tried and left
+**Mantra: engine checked (M2's stated risk B3, no interference between units; test songs' I9 note, read); goal (the better of two sound songs); mathematics first (made-up forms only).**
+- **M4a: motifs shared between verse and chorus** (more hearings for the shared figure, against confusion about what follows it, by ACT-R's fan; `code/m4a_shared_motifs_fan.py`).
+  - **It gives no balance.** Sharing everything (one section type) wins at every setting tried: S 1.5, 2 and 3; both fitted sets; shared as one run or scattered.
+  - ACT-R's retrieval competition rewards fewer distinct items, which is a monotone law. Interference shows only as a dip, at S 3, for scattered sharing.
+  - The score swings from 0.07 to 0.93 with S, so the constants do not pin the model. Left, and in TRIED.
+- **Next wake:** M4 on a ground outside memory.
+Ask: none.
