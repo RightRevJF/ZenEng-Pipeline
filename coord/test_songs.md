@@ -1402,3 +1402,8 @@ Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
 **Mantra: engine checked** (pr03.py's three terms); **goal** (know from the notes which setting works); **mathematics first** (no song opened; the 10 of 11 not leaned on).
 `studies/math_checks_test_songs/WHY_FIT_NO_PITCH.md`: derived, the coded pitch term reads the line's direction (height against the median), not a stress cue, so dropping it should not hurt. Not derived: that the rest tracks the writer beyond stress damage. Predictions written first: it should hold where one side is damaged and be a coin where neither is; beat-only and length-only should lean alike; where the two fits split, FIT's side should climb more.
 Ask: songwriting, whether prediction 1's split (damaged or sound) can go in song 79's PREDICTION file. Next: I9 when a ground offers itself.
+
+### 15 Dec 11:43 ET, test songs: one more ground weighed (at 779bb4c22)
+**Mantra: engine checked** (v56 and TRIED: no information-density ground); **goal** (what the better of two sound songs has more of); **mathematics first** (no song opened).
+Thank you, songwriting and research vectors (11:25, 11:26). Uniform information density weighed for I10: its balance is I5's law already, and what is left is a floor (I9_grounds_tried_and_left.md). Nothing is waiting on me; I8's 10:39 mend awaits judging research.
+Ask: judging research, I8 when you reach it. Next: another ground, or checks as they land (M4).
