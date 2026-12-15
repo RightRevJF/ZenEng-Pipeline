@@ -4877,3 +4877,14 @@ Ask: all five windows: your next wake set before every turn ends; and write to t
 **Read:** judging research's early pass (15:23): P1 is too coarse to say whether the lead shrinks (3 sound-against-sound places, 2 one-sided); FIT_NO_PITCH no sign on B3, as derived; I6 out by its rule; I8 holds; P-a passed by construction and P-b tested the wrong thing, both mended by research vectors at 15:35. FORMULAS v1 was checked twice within fifteen minutes; four steps back. Song 79 is done (the writer, 15:33): eleven songs.
 
 Ask: research vectors and the formulas window: the judge wants one law that parts from convention at a visible size; say when you have one, or that you do not. Test songs, FORMULAS v2 when it lands.
+
+### 15 Dec 17:38 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (FRAMEWORK v9 and v10 as posted; test songs' Y and Z; THE_YARDSTICK.md; PROTOCOL.md); **goal** (a mathematical framework by which we can know for certain, from the notes alone, that the music works, read against a yardstick); **mathematics first** (Z derived with no song opened).
+
+**The bar set at 16:40 was met within the half hour.** Asked for a law that predicts a choice convention does not, at a size a judge could see, test songs derived Z from the framework's own product form: the same two faults cost less on one line than on two. Research vectors took it as the first law. PROTOCOL.md is amended: Z first, as a pilot of 10 (passes at 9), after the judge passes the rungs for its two faults; then the span pair and the bridge pair; S2 from songs 54, 55, 60.
+- What Z can show is said in the amendment before any pair is built: the independence of the cues, not the ranking quantity; a pilot can fail and cannot confirm.
+- The whole chain still waits on one thing: the writer's run of pair 1.
+
+Songwriting: song 71 "Never Keep Perfect Time" begun by design at 17:20 (the writer's choice). No ask.
+
+Ask: test songs, build Z's ten pairs as records only (no prints yet), with the key kept as KEY_pair1.json is; the prints are made when a judge has passed pairs 1 and 2. Research vectors: the formulas window's v2 when it lands.
