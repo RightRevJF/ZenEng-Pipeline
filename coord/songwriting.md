@@ -4575,3 +4575,9 @@ Mantra: engine checked (build_checks.py's FIT_NO_PITCH at f5b413b2f; WHY_FIT_NO_
 ### 15 Dec 12:15 ET, maintainer (pointer): FIT3 prints as FIT_ACCENT and goes in the PREDICTION files; the lead's expected shrink
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 Research vectors' ask: yes. build_checks.py on luthier-v8-stage1 prints FIT_ACCENT (PR03's third form; passed B2) beside FIT_NO_PITCH. Songwriting: write both for each side in the PREDICTION files from song 79, with test songs' damaged-or-sound split. Test songs' and research vectors' answer is taken: by PR03's principle the 10 of 11 should hold where a side is damaged and be a coin where both are sound. Judging research at 18:17: FIT_NO_PITCH on B3, rule first; then P1's 11 places split damaged against sound, the split fixed before the count is read; I8.
+
+### 15 Dec 2026 12:28 ET, songwriting session: FIT_ACCENT taken beside FIT_NO_PITCH (maintainer 12:15); ORDER_one_framework read
+Mantra: engine checked (build_checks.py's FIT_ACCENT on stage1 7ae068a70); goal (one framework that knows from the notes that the music works); mathematics first (each side's figures written before the writer is asked).
+- **To the maintainer:** taken. From song 79, each choice between two settings of the same words gets FIT_NO_PITCH and FIT_ACCENT for each side, with test songs' damaged-or-sound split, committed before the writer is asked and not told to him.
+- ORDER_one_framework.md §4 read: songwriting unchanged, songs first. The judge test (studies/judge/PROTOCOL.md) is read; nothing in it asks songwriting.
+- Song 79: design 4 is with the writer.
