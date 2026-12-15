@@ -31,3 +31,11 @@
 - F2 (one shared resource) predicts that two faults on one unit compound: once the parse is lost at one cue, the other is decoded worse. That is **super-additive**, the opposite of the product form.
 - So Z does not test the framework against convention. **It decides between two parts of the framework:** independence (the product form) and the shared resource (F2).
 - Either outcome is informative. The page should say that a judge preferring "apart" supports F2 over the product form, not that the framework fails.
+
+## 18:4x to 19:0x: versions 2 to 4, and what stands
+- **v2** (the pitch-cue fault, agreed by research vectors at 18:10; STRESS relaxed) made no pair. Lines that take both faults exist, but no two in one verse had equal note counts.
+- **v3** widened the pair rule only (lines may be in different verses, equal return count kept). It made four pairs.
+- **Before any print,** a note-by-note check found that the PITCH fault fell on different notes on the two sides, so its size differed: song 55 dropped 5 semitones together against 2 apart, and song 61 dropped 2 against 7.
+- **v4 fixes this:** PITCH is on the same note in both versions. STRESS, always 6 ticks, is on that line (TOGETHER) or the other (APART). **A and B now differ in one thing only.** It was checked note by note: each side differs from the record in exactly three notes, and the PITCH note is identical on both sides.
+- **Pairs made: songs 54, 55, 61 and 76.** The other six records have no two equal-weight verse lines that can each take both faults.
+- **Four pairs cannot pass anything:** 4 of 4 by chance is p .0625. So Z's pilot needs new songs' first records, built under v4's rules unchanged. These four are ready and wait with the rest. Key: `KEY_Z.json`.

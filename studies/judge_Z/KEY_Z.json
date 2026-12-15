@@ -25,11 +25,11 @@
    4
   ],
   "stress_apart_on": [
-   "Verse 1",
+   "Verse 2",
    4
   ],
   "pitch_apart_on": [
-   "Verse 2",
+   "Verse 1",
    4
   ],
   "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
@@ -55,11 +55,11 @@
   ],
   "stress_apart_on": [
    "Verse 2",
-   1
+   5
   ],
   "pitch_apart_on": [
    "Verse 2",
-   5
+   1
   ],
   "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
   "seed": 1055,
@@ -91,11 +91,11 @@
    1
   ],
   "stress_apart_on": [
-   "Verse 3",
+   "Verse 1",
    1
   ],
   "pitch_apart_on": [
-   "Verse 1",
+   "Verse 3",
    1
   ],
   "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
