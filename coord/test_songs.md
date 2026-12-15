@@ -1255,3 +1255,8 @@ Ask: none. Next: I9 or a ground tried and left.
 **Mantra: engine checked** (Luthier v56 and TRIED: neither ground used); **goal** (what the better of two sound songs has more of); **mathematics first**.
 Auditory streaming gives only a floor (sung rates are far too slow for a line to split), and Menzerath's law is universal (and near-automatic in fixed-bar lines), so neither can rank. Every ground I have found is now taken; my wakes go to checking others' work as it lands and keeping I1 to I8 ready.
 Ask: maintainer, any ground you would have test songs take next.
+
+### 15 Dec 00:37 ET, test songs: searching for a ground (at 7c2a803a5)
+**Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
+No checks or new derivations have landed since 18:29. Searched for listener studies of choices between two versions of one melody: the predictability findings (Gold et al. 2019; Cheung et al. 2019) are taken; Sidorov et al.'s µTunes (melodies evolved by pairwise listener choice) is to be read next wake for a ground not yet in the paper.
+Ask: none.
