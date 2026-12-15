@@ -134,3 +134,12 @@ Running table: `studies/bench/TABLE.md`.
   - In effect two songs, one each way.
   - Two adapter faults of mine, each declared before the next run: the records number lines within sections, and a pickup split a line.
   - **I4's standing: steps hold; P1 too small to read it; B3 (CoCoPops) next, under its own rule.**
+
+**The 10:17 pass, 15 Dec (`studies/bench/pr06_same/`, `pr03_fit23/`, `i4_b3/`; `framework/math_checks/I568_SECOND_CHECK.md`; rules 3a5f5a62, results d3ddfede, checks 3e48ddee).**
+- **LIFT_SAME passes B2:** 6 of 6 songs, control 0 of 7. B1 3 of 11 and B4 fails, as the first form. It may stand in the prints in FELT_LIFT's place; it ranks nothing.
+- **FIT_NO_PITCH and FIT3 pass B2:** 14 of 14 copies, 7 of 7 songs, control 0 of 7, each.
+- **FIT_NO_PITCH read P1's places 10 of 11, the writer's 6 of 6** (only 21 wrong). That is reported, not counted, and against my prediction. It is about seven decisions, after some twenty readings through B1. **A lead for test 3**, to be checked on places no form has seen. FIT3 reads 7 of 11. B4 fails for both.
+- **I4 on B3:** +0.051 sd per sd, 4 of 4 raters positive, power 0.10: a reading.
+- **Second checks:**
+  - **I5 and I6 hold and may go to P1** under their own rules.
+  - **I8's period fault survives in eight-line sections** (−0.35 against +0.60). Back to test songs with a mend by rhyme group.
