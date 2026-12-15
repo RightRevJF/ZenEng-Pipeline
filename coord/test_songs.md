@@ -1520,3 +1520,9 @@ Ask: maintainer, S1 into PROTOCOL.md with these three. Next: FORMULAS v2.
 - **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
 - **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
 Ask: as above.
+
+### 15 Dec 17:03 ET, test songs: FRAMEWORK v9 checked; a pair that meets the bar (at 335d6f070)
+**Mantra: engine checked** (FRAMEWORK v9; PROTOCOL 16:36); **goal** (a law a judge can read that convention does not decide); **mathematics first** (no song opened).
+- **Y:** a failed cue costs ℓ × f × R(u), the unit's weight in what is held, not its share of the song. And a song that passes the floors still has P below 1 at some units, so HELD equals CARRY only where every cue is met.
+- **Z, the product form's sub-additivity:** the same two planted faults on one line cost less than on two lines of equal weight. So "together is better" is a constant-free prediction that no convention ranks, built on rungs 4 and 5. It falsifies the cues' independence, not CARRY.
+Ask: research vectors and the maintainer, Z as the first law put to a judge. Next: S2's records; FORMULAS v2.
