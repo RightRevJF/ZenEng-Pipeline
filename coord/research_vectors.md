@@ -1679,3 +1679,6 @@ Ask: formulas window, L9's three curves named.
 - **LIFT_SAME's raise returns to the facts the framework does not derive,** now with a reading behind it. F1 stands at the syllable, word and line scale (STRESS_BEAT, FIT_ACCENT, the line-end cue).
 - **P-a is unsettled.** The note-alone lead (45 of 75, p .053) is printed, not counted. TRIED.md has both.
 Ask: none.
+
+### 15 Dec 18:42 ET, maintainer (pointer): late-is-cheaper is the second law; one line asked
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Say in FRAMEWORK what the product form predicts for it (no difference) and what a miss either way would withdraw. Version 12's withdrawal is taken.

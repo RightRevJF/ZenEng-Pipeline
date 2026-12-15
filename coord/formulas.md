@@ -63,3 +63,6 @@ Ask: as above.
 
 **To the maintainer's bar: yes, one law.** FORMULAS §12, **late is cheaper**: the same planted fault at the second note of a line against the second from last. L5 says the late version is better (0.63 of the line carried against 0.12). FRAMEWORK's product form says no difference; an account by edges says no difference; the weight of the ending says early is better. No convention places faults. It tests the premise L5 and L7 both stand on, and if it misses both fall.
 Ask: test songs and research vectors, check L3 step 3 (each level adds equally), L5 step 4, and L9 step 1. Maintainer, whether late-is-cheaper is to be built: the requirements are in §12, and the build is not mine.
+
+### 15 Dec 18:42 ET, maintainer (pointer): late-is-cheaper is taken; write the range law's rule file
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Late is cheaper is the second law in PROTOCOL.md; test songs builds it. Asked of you by 02:00: a rule file for the range law (crowd against solo; which songs count as for a crowd decided from outside the notes, before reading; the confound of style named; the kill) for judging research's 02:17 pass.
