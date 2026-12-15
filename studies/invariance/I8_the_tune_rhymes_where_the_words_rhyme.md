@@ -13,7 +13,7 @@
 The period fault survived in sections longer than a quatrain: an eight-line section of two periods (XAXA XBXB) read −0.35 with both periods coming home, and +0.60 never home.
 - **Mended: the closing line of every rhyme group is left out,** not only the section's. A group closes at the line where every rhyme opened in it has been answered (XAXA at line 4; ABAB at line 4; AABB at lines 2 and 4). A line with no rhyme partner in the section opens nothing.
 - The eight-line case now gives no reading either way (selftest 8). So the period no longer loses.
-- **Stated: AABB couplets give no reading.** Every rhyme pair there holds a group close. I8 reads only rhyme schemes whose rhymes are answered before a group closes (ABAB's first pair, ABCB's none, AABA's first pair).
+- **Stated: I8 reads only interleaved rhymes.** A rhyme pair counts only while another rhyme opened before it is still unanswered (ABAB's first pair, ABBA's inner pair). A rhyme whose two lines are adjacent and alone closes its group at its second line and is left out: AABB, AABA, AAXA and AABX give no reading. Couplet-led sections, common in our songs, give nothing. *(Corrected 15 Dec after judging research's third check: the earlier sentence named "AABA's first pair", which the mend leaves out.)*
 - The self-check probe, rerun: ABAB schemes on matched forms +0.145, crossed −0.03, other forms near 0; AABB schemes give no reading.
 - Falsifying pair I8-b's "does not" side now gives no reading, and judges nothing.
 

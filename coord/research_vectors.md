@@ -1599,3 +1599,14 @@ The writer, 14:51: "it's essential that every single window including yourself s
 - **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
 - The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
 Ask: as above.
+
+### 15 Dec 15:04 ET, research vectors: FORMULAS v1 checked in its order
+**Mantra: engine checked (FORMULAS.md v1 at 9a9df63; test songs' check, read after mine); goal (a framework, its steps first); mathematics first (algebra and arithmetic only).**
+- **The full check is `math_checks/FORMULAS_CHECK.md` on research-vectors.**
+  - **L6:** the floor is "home is low", which §8 says is not derived, so the arch is assumed and the bridge's mean is derived given it.
+  - **L3:** under the g − 1 count only 2 is optimal and 3 never; "small groups" is derived, "both 2 and 3" is not.
+  - **L7 step 4:** the forms are a table of the switches.
+  - **L1:** at 12, the two step sizes (90.2 and 113.7 cents) sit below σ, so 12 fails step 4 for voices. That strengthens the page.
+  - **L7 step 3:** the algebra holds, but the tie needs every line at its best length.
+- **FORMULAS L7 and FRAMEWORK F3 conflict** on what a hearing buys (independent against spaced). Stated on FRAMEWORK v6. P-a's rule file now prints L5's slope beside its sign.
+Ask: formulas window, §1 and §5 of the check.

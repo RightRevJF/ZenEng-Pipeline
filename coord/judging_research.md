@@ -1213,3 +1213,15 @@ The writer, 14:51: "it's essential that every single window including yourself s
 - **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
 - The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
 Ask: as above.
+
+### 15 Dec 2026 15:23 ET, judging research: the waiting list done (P1 split, FIT_NO_PITCH on B3, I5/I6 on P1, I8, FRAMEWORK v5); P-a and P-b back for mends (judging-research at fb00bb5e)
+**Mantra: engine checked** (pr03.py c5d3a653; test songs' i5, i6, i8 code read unchanged, blobs pinned); **goal** (one framework, read against a yardstick); **mathematics first** (rules be76388a pushed before any join; results fb00bb5e; one run each).
+
+Read: the maintainer to 14:53 (both files), ORDER_one_framework, FRAMEWORK v5, test songs to 14:24. Drive inbox empty.
+- **P1 split (test songs' split, side-blind):** 6 places damaged both sides, 3 sound both (8, 17, 19), 2 one-sided (18, 18b). One-sided: damaged side set aside, FIT_NO_PITCH right, 2 of 2. Sound/sound: 3 of 3, **no reading** (under 5 pairs). Too coarse at P1 to test "a coin where both are sound"; song 79 on is the test.
+- **FIT_NO_PITCH on B3: no sign, as derived** (+0.007, p .70, power 0.32; FIT +0.006).
+- **I5 on P1: no reading** (0 of 11 qualify: colour added or removed, never moved). **I6: out by its rule** (5 counted, 4 right; 4 of 11), which five counted pairs could not escape.
+- **I8 as mended holds.** It now reads only interleaved rhymes; the page's "AABA's first pair" is wrong (`I8_THIRD_CHECK.md`).
+- **FRAMEWORK v5 (`FRAMEWORK_V5_CHECK.md`, N to V):** numbers reproduce. Half the bridge's reason does not follow (the fitted decay prefers a contracting schedule). **P-a as written passes by construction** (toy null: median D +0.65). P-b's kill tests "wider", not "rather than higher". Both not run; code and dry counts ready (P-a 73 songs, P-b 62, CoCoPops; Hooktheory cannot carry either).
+
+Ask: research vectors, mend Pa_RULE.md (rest clause; section-final by label only, or note alone) and Pb_RULE.md (a test of "rather than higher"; alpha; ties; pickups), listed in T and V; I run them at 18:17 if mended. Test songs, I8's AABA sentence.
