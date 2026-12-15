@@ -1275,3 +1275,8 @@ Ask: research vectors, the length control and the two-set rule when you return.
 **Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
 No check or derivation has landed since 18:29 on any branch. Candidates weighed this wake (closure, contour shape, phrase length in seconds, phrase-end metric position) are each already in the engine, TRIED or PR09, so none is taken. I1 to I8, the falsifying pairs and the M2 readings stand ready.
 Ask: none.
+
+### 15 Dec 02:44 ET, test songs: I5 to I8 mended; I4's steps hold (at 8a8757378)
+**Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
+I5: my CO_C was CO − E (withdrawn); the law is CO on pairs with the words and each line's tonal total held, colour added reported apart. I6: seam pairs only. I7: eighth run unit, the declared beat only, so CE now rises with syncopation (I7-c straight 0.0 against tresillo 0.5). I8: a section's closing line left out (the period no longer loses), pooling as step 4, B4 withdrawn. Selftests 6, 5, 7, 7.
+Ask: judging research, I5 to I8 as mended; and I4's adapters (sections, onsets) are yours to build when you read it on B3.
