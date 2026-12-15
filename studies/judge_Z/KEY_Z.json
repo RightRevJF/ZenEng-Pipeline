@@ -8,12 +8,62 @@
   "why": "no two lines of one verse take both faults"
  },
  "54": {
-  "pair": null,
-  "why": "no two lines of one verse take both faults"
+  "A": "apart",
+  "B": "together",
+  "lines": [
+   [
+    "Verse 1",
+    4
+   ],
+   [
+    "Verse 2",
+    4
+   ]
+  ],
+  "together_on": [
+   "Verse 1",
+   4
+  ],
+  "stress_apart_on": [
+   "Verse 1",
+   4
+  ],
+  "pitch_apart_on": [
+   "Verse 2",
+   4
+  ],
+  "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
+  "seed": 1054,
+  "pairs_available": 4
  },
  "55": {
-  "pair": null,
-  "why": "no two lines of one verse take both faults"
+  "A": "together",
+  "B": "apart",
+  "lines": [
+   [
+    "Verse 2",
+    1
+   ],
+   [
+    "Verse 2",
+    5
+   ]
+  ],
+  "together_on": [
+   "Verse 2",
+   1
+  ],
+  "stress_apart_on": [
+   "Verse 2",
+   1
+  ],
+  "pitch_apart_on": [
+   "Verse 2",
+   5
+  ],
+  "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
+  "seed": 1055,
+  "pairs_available": 6
  },
  "58": {
   "pair": null,
@@ -24,8 +74,33 @@
   "why": "no two lines of one verse take both faults"
  },
  "61": {
-  "pair": null,
-  "why": "no two lines of one verse take both faults"
+  "A": "together",
+  "B": "apart",
+  "lines": [
+   [
+    "Verse 1",
+    1
+   ],
+   [
+    "Verse 3",
+    1
+   ]
+  ],
+  "together_on": [
+   "Verse 3",
+   1
+  ],
+  "stress_apart_on": [
+   "Verse 3",
+   1
+  ],
+  "pitch_apart_on": [
+   "Verse 1",
+   1
+  ],
+  "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
+  "seed": 1061,
+  "pairs_available": 2
  },
  "66": {
   "pair": null,
@@ -36,7 +111,32 @@
   "why": "no two lines of one verse take both faults"
  },
  "76": {
-  "pair": null,
-  "why": "no two lines of one verse take both faults"
+  "A": "together",
+  "B": "apart",
+  "lines": [
+   [
+    "Verse 1",
+    2
+   ],
+   [
+    "Verse 2",
+    2
+   ]
+  ],
+  "together_on": [
+   "Verse 2",
+   2
+  ],
+  "stress_apart_on": [
+   "Verse 1",
+   2
+  ],
+  "pitch_apart_on": [
+   "Verse 2",
+   2
+  ],
+  "prediction": "together is better (FRAMEWORK v10, sub-additivity)",
+  "seed": 1076,
+  "pairs_available": 6
  }
 }

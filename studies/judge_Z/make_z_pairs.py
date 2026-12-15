@@ -4,6 +4,10 @@ Version 3 (18:5x): version 2 also made no pair (make_z_pairs_v2_output.txt): lin
 61: 4, 76: 6 ...) but no two of them in one verse had equal note counts. The pair rule is widened, nothing else: the two lines
 may be in different verses, and equal note count is dropped. Equal weight under F3 is the tune's return count, which stays.
 A pair is still two verse lines, neither its verse's last; the first in song order (same verse preferred) is used.
+Version 4 (19:0x): v3's pairs, checked note by note before any print, planted PITCH on different notes on the two sides, so its
+size differed (song 55: 5 semitones together, 2 apart; song 61: 2 together, 7 apart). Fixed, nothing else changed:
+  PITCH goes on the SAME note in both versions (line x's site, x by coin). STRESS (always 6 ticks) goes on line x (TOGETHER)
+  or on line y (APART). So A and B differ in one thing only: which line's stressed syllable is delayed.
 
 Law under test (FRAMEWORK v10): the same two planted faults, on two DIFFERENT cues, cost less on ONE line than on two lines of
 equal weight (sub-additivity of the product form). It decides between two of the framework's premises: cues independent (the
@@ -87,7 +91,7 @@ for s, f in SONGS.items():
     ok.sort()
     if not ok: key[s] = {"pair": None, "why": "no two lines of one verse take both faults"}; print(f"song {s}: none"); continue
     rng = random.Random(1000 + s); _, _, _, ka, kb, sa, sb, pa, pb = ok[0]; a, b = ka, kb
-    tog_line = rng.choice([a, b]); stress_apart = rng.choice([a, b]); pitch_apart = b if stress_apart == a else a
+    tog_line = rng.choice([a, b]); pitch_apart = tog_line; stress_apart = b if tog_line == a else a
     T = copy.deepcopy(r); P = copy.deepcopy(r); LT = lines_of(T); LP = lines_of(P)
     st = {a: sa, b: sb}; pt = {a: pa, b: pb}
     plant(T, LT[tog_line], "PITCH", pt[tog_line]); plant(T, LT[tog_line], "STRESS", st[tog_line])
