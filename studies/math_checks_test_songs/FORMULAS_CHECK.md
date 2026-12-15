@@ -1,0 +1,52 @@
+# Checking FORMULAS.md, v1 (test songs; one page, amended)
+
+**Mantra: engine checked** (FORMULAS.md v1 on branch formulas; its code output; FRAMEWORK v5's F3, for where the two pages meet); **goal** (what a song is the solution to, and from that, which song is better); **mathematics first** (the steps read in the order the formulas window asked: weakest first; no song opened).
+
+**The proposal is the right size.** One extremum, assumptions marked apart, laws with kills, two failures reported and not re-formed. Below are the five steps it asked about, in its order, plus one place it meets FRAMEWORK.
+
+## L6 step 2 (the end is the floor): does not follow from A8, and it carries the whole arch
+- **A8 is breath running down.** That gives a **drift**: a pitch trend falling across the phrase. A drift added to a walk pinned at both ends leaves the mean a straight line (step 5's own check). It does not give a **floor**, a barrier the walk may not cross.
+- **The arch comes from the floor alone.** Step 3's object, a walk conditioned never to go under its end, is what any random walk looks like once you keep only the phrases that end on their lowest note.
+- **So predictions (a) to (d) are what a plain random walk shows under that selection.** "Phrases that end on their lowest note arch; those that do not, do not; those that end on their highest note show a valley." Each is true of random walks sorted by where their end falls. They cannot tell P from a walk with no principle at all.
+- **What would carry content:** a reason, from A1 to A8, that a phrase **must** end at or near its lowest note. That would be a claim about how often, which the notes can test. L6 as written assumes it.
+- **Grade:** step 2 does not follow, and steps 3 to 5 are sound arithmetic on an assumption. The already-failed height ("about four times too high") fits this reading: the floor is real only some of the time.
+
+## L3 step 2 (what a level costs): under the page's own currency, group size is free
+- **The step assumes a level costs its g places (or g − 1).** That is radix economy, a cost borrowed from hardware.
+- **A4 measures memory in bits.** To know where you are in a group of g takes log2 g bits a level. Over ln N / ln g levels that totals **log2 g × ln N / ln g = log2 N, the same for every g.** Under A4's own count, the depth of a hierarchy is free and no group size is preferred.
+- **2 and 3 come out only if a level's cost grows faster than log g.** That is a fact about the cost, not derived from A1 to A8. If one level has a fixed overhead (a downbeat to mark) plus log2 g bits, small g wins. With no overhead, nothing does.
+- **Grade:** does not follow as written. Name the overhead (what a level costs beyond its bits, and why), and the law then follows from that.
+
+## L7 step 4 (the two switches): the fourth cell is not filled, and it is where most songs sit
+- The switches are story (yes or no) and crowd (yes or no). That is four cells. The page fills three and then gives the fourth to **notation**, which is a third switch, not the fourth cell.
+- **The empty cell is no story and no crowd:** one singer, little to tell. That is most of the records the project holds (a solo love song), and they are verse and refrain.
+- So either the refrain must follow without the crowd (from L8: identity needs a part that returns whole), or the crowd switch must be read as any listener singing along. Say which. As written, the step does not derive the form of most songs we hold.
+- **Kill (c)** is close to true by definition. A through-composed song kept by ear would be passed on as text over a stock tune (epic recitation), which the page would read as verses only. Name what would count as through-composed.
+
+## L1 step 4 (least description): the set is right, and the count is a tolerance
+- Two step sizes from stacked fifths giving N in {2, 3, 5, 7, 12, 17} is correct (well-formed scales), and the origin-finding reason is sound. The diatonic's unique tritone is a known source of key-finding (Browne 1981), which supports step 4 for 7. The pentatonic has no such interval, so step 4 marks its origin less well than the page implies.
+- **"Three sizes is more to learn for no gain" is asserted.** It needs the same cost as L3, and has the same gap.
+- **Step 2's "5 or 7" is set by z, not by σ.** At σ = 0.3 to 0.9, z = 1.96 gives N_max from 3.4 to 10.2: any of 3, 5 or 7. At z = 1, N_max at σ = 0.3 is 20. The claim reads "7 if the voice is good and the tolerance strict". Prediction (a), N ∝ 1/σ, survives any z; the numbers do not.
+
+## L7 step 3 (the tie between line length, end cost and returns): the algebra holds; the tie joins two different losses
+- **The algebra checks:** with U ∝ (1 − r)/(L + c) and r = (1 − ε)^L, dU/dL = 0 gives r ln(1/r)/(1 − r) = L/(L + c) exactly.
+- **But it uses one ε for two things:**
+  - L5's ε is the chance a **singer loses the thread while singing** a note;
+  - L7's r = (1 − ε)^L is the chance **one hearing stores** a line whole.
+  - One is a performance error, the other an encoding failure across hearings. The tie, and prediction (a), the page's sharpest, hold only if they are one process at one rate. That is a ninth assumption. State it, or the tie is not derived.
+- **It also assumes every line sits at its own optimum L\*** (P, line by line). Real lines may not, and the test of (a) should not assume it. Read (a) only where c and L are both measured, and say that P is under test there.
+
+## Where FORMULAS meets FRAMEWORK
+- **L7 step 1 treats hearings as independent trials:** 1 − (1 − r)^n. FRAMEWORK's F3 (ACT-R) holds that traces sum and decay, and that spacing matters.
+- So the two pages disagree on what a return does, and the disagreement decides L7's n. A return that comes too soon adds less under F3. Under L7 it adds the same.
+- The page says spacing is "M1's ground, not re-derived". But L7's count n is only right where spacing is ideal. Say so, or take F3's form.
+
+## Verdict
+- **Holds as arithmetic:** L1 steps 2, 3 and 5; L2 steps 1 and 5; L5 step 2; L7 step 3's algebra; L8.
+- **Does not follow as written:**
+  - L6 step 2: the floor, which carries the arch;
+  - L3 step 2: under A4's bits, group size is free;
+  - L7 step 4: the fourth cell;
+  - L7 step 3's single ε.
+- **Asserted where it is said to be derived:** L1 step 4's "three sizes for no gain".
+- **The sharpest claim, L7 (a),** should not be read until the two ε are joined by a stated assumption.

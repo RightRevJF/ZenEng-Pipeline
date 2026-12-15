@@ -13,8 +13,10 @@ form = ([dict(section="Intro", kind="instrumental", scale="G major", chords_by_b
         + [dict(section=s, kind="verse", scale="G major", lines=8, chords_by_line=VERSE, range=VR) for s in secs]
         + [dict(section="Outro", kind="instrumental", scale="G major", chords_by_bar=["G", "G"])])
 
-aimed = [dict(section="Verse 1", line=8, word="now", lands=N(59), over="G", where="the line's last word (its stress, the rest held)",
-              why="each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word; Verses 2-4 copy Verse 1's tune (the design file's choice, stated in PREDICTION_build1.md)"),
+aimed = [dict(section=s, line=8, word=w, lands=N(59), over="G", where="the line's last word (its stress, the rest held)",
+              why="each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word (the design file's choice, PREDICTION_build1.md); Verses 2-4 copy Verse 1's tune, and are pinned too so a line drawn fresh (712) still rests there (build 3, READING_build2.md)")
+         for s, w in [("Verse 1", "now"), ("Verse 2", "shore"), ("Verse 3", "light"), ("Verse 4", "alone")]]
+aimed += [
          dict(section="Verse 5", line=8, word="toll", lands=N(67), over="G", where="the song's last word (its stress, the rest held)",
               why="design 4: after 'bell' rings high, 'toll' comes home to the key note, held long; design 5: G4")]
 fresh = [dict(section="Verse 5", line=8, why="designs 1 and 4: the peak's line and the song's ending; later verses copy Verse 1's tune line for line, so this line is drawn fresh for its pins to apply (749.316)")]
@@ -41,7 +43,7 @@ design = dict(
     form=form, key={"start": "G major", "turns": [], "note": "design 5: G major"},
     tempo=[{"from": "start", "quarter": 84}], dynamics=[{"section": s, "mark": m} for s, m in
         [("Intro", "p"), ("Verse 1", "p"), ("Verse 2", "mp"), ("Verse 3", "mp"), ("Verse 4", "p"), ("Verse 5", "mf"), ("Outro", "pp")]],
-    summit=dict(section="Verse 5", line=8, word="bell", pitch=N(74), once=True, why="designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held"),
+    summit=dict(section="Verse 5", line=8, word="bell", pitch=N(74), once=True, hold={"hold_eighths": 3}, why="designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held a full beat (three eighths, a dotted quarter in 6/8; 749.320, build 2)"),
     line_ends="hold",      # design 3: each line's last word held, like an oar lifted (749.319)
     aimed=aimed, fresh=fresh, players=players, parts_mode="song",
     turn=dict(section="Verse 5", kind="the guitar's figure becomes struck, ringing chords", why="design 4: the turn at Verse 5, one change of a kind not heard at any earlier boundary"),

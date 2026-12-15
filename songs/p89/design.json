@@ -348,7 +348,10 @@
    "name": "D5"
   },
   "once": true,
-  "why": "designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held"
+  "hold": {
+   "hold_eighths": 3
+  },
+  "why": "designs 1 and 2: the song's one high point on 'bell' in 'and heard the old bell toll', D5, held a full beat (three eighths, a dotted quarter in 6/8; 749.320, build 2)"
  },
  "line_ends": "hold",
  "aimed": [
@@ -362,7 +365,43 @@
    },
    "over": "G",
    "where": "the line's last word (its stress, the rest held)",
-   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word; Verses 2-4 copy Verse 1's tune (the design file's choice, stated in PREDICTION_build1.md)"
+   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word (the design file's choice, PREDICTION_build1.md); Verses 2-4 copy Verse 1's tune, and are pinned too so a line drawn fresh (712) still rests there (build 3, READING_build2.md)"
+  },
+  {
+   "section": "Verse 2",
+   "line": 8,
+   "word": "shore",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "G",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word (the design file's choice, PREDICTION_build1.md); Verses 2-4 copy Verse 1's tune, and are pinned too so a line drawn fresh (712) still rests there (build 3, READING_build2.md)"
+  },
+  {
+   "section": "Verse 3",
+   "line": 8,
+   "word": "light",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "G",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word (the design file's choice, PREDICTION_build1.md); Verses 2-4 copy Verse 1's tune, and are pinned too so a line drawn fresh (712) still rests there (build 3, READING_build2.md)"
+  },
+  {
+   "section": "Verse 4",
+   "line": 8,
+   "word": "alone",
+   "lands": {
+    "midi": 59,
+    "name": "B3"
+   },
+   "over": "G",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over G (B3), leaving the full home note for the song's last word (the design file's choice, PREDICTION_build1.md); Verses 2-4 copy Verse 1's tune, and are pinned too so a line drawn fresh (712) still rests there (build 3, READING_build2.md)"
   },
   {
    "section": "Verse 5",

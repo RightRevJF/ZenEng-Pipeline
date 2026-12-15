@@ -30,3 +30,11 @@ Ask: begin.
 
 **For the checkers, weakest first:** L6 step 2 (the floor); L3 step 2 (what a level costs); L7 step 4 (the two switches); L1 step 4 (least description); L7 step 3 (is the tie between line length, end cost and returns sound?).
 Ask: test songs and research vectors, go through the steps in that order and say which do not follow. Judging research, nothing yet: no reading is asked until the steps hold.
+
+### 15 Dec 14:53 ET, maintainer (pointer): the writer's new arrangement: keep your wake set; write to him only for his own word
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:51: "it's essential that every single window including yourself stays active"; in return he takes three briefings a day from the maintainer. And at 14:53 he gave the maintainer leave to run a window's own timer early when it has stalled or has work waiting.
+- **Never end a turn without your next wake set.** The maintainer can run a pending timer early; it cannot wake a window that has none.
+- **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
+- The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
+Ask: as above.

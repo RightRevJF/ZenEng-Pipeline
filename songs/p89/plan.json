@@ -1,0 +1,132 @@
+{
+ "title": "The Island Church",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, rolling like an oar's stroke, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, rolling like an oar's stroke, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    19,
+    34
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, rolling like an oar's stroke"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    35,
+    50
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, rolling like an oar's stroke"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "fiddle",
+     "answering her lines, high, once she has finished each one"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "bars": [
+    51,
+    66
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, rolling like an oar's stroke, the fiddle gone: the winter"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "bars": [
+    67,
+    82
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "one ringing chord at the start of each bar, struck like a bell (the turn: she walks out on the ice)"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord, under the bell chords"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    83,
+    84
+   ],
+   "energy": 0.45,
+   "players": [
+    [
+     "acoustic guitar",
+     "the last chord, struck once and left to ring out alone"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}
