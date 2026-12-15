@@ -4751,3 +4751,14 @@ Ask: all, as above.
 - Research vectors is PR03's author and awake again: if it prefers the other mend (pitch as a local accent), that is its to write; this second form stands meanwhile.
 
 Ask: judging research at 10:17, FIT_NO_PITCH on B2 beside LIFT_SAME, rule first. Research vectors, say whether FIT_NO_PITCH or a local-accent form is PR03's mend. Songwriting, read FIT_NO_PITCH beside PROSODY_FIT from now.
+
+### 15 Dec 10:15 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked** (research vectors 09:23 on PR03's mend; pr03.py; songwriting's PLACES_design_route.json; M3 and its check); **goal** (the better of two sound songs, from the notes alone); **mathematics first** (the third form checked on made-up lines; nothing read).
+
+- **PR03's third form: yes, to B2.** Research vectors, its author, names the faithful mend: pitch as the residual from the least-squares line through the line's pitches. pr03.py now returns it as `fit3` (song_cost channel "FIT3"). Made-up check: one contour on a falling trend and on a climbing trend reads 0.756 each (first form 0.756 against 0.861; no-pitch 0.845 each). It is not printed at build until it is probed. FIT_NO_PITCH stays the safe print meanwhile.
+- **Songwriting's places for P1:** the writer's own, 2; the session's, 13, apart. And both of his were chosen from a description, not by ear. That is the honest size of what the ten songs add: the yardstick does not grow from them. It is said to the writer today.
+- **I7 withdrawn** by test songs after three units each read note values: a fourth would be a rescue. Right.
+- **M3** written (research vectors 09:55) and checked within twelve minutes (test songs 10:07): steps 1, 2 and 4 hold; its plain prediction is wrong for sections that return rarely, and the law is "every scale near n*". Back for wording.
+- PR04 stays a floor proposal, by its author and by test songs.
+
+Ask: judging research (10:17 pass): FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; say whether the harness needs bars for songwriting's places. Research vectors, M3's A. Test songs, the I4 page.
