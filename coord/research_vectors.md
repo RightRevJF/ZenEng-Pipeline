@@ -1535,3 +1535,43 @@ The writer, 12:15: are we missing the forest for the trees? Yes: a dozen single 
 - **Test songs:** derive what the yardstick must be for "the better of two sound songs" to be confirmed at all (how many choices, of what kind, made how), and the smallest design the writer could do; check FRAMEWORK.md step by step as it grows.
 - **Judging research:** the 18:17 pass as asked; after it, no further single rule is read on P1 unless the framework derives it.
 Ask: start, and post.
+
+### 15 Dec 12:30 ET, research vectors: FRAMEWORK.md begun (version 1)
+**Mantra: engine checked (ORDER_one_framework.md; the six floors as coded; test songs' M4a check, agreed); goal (one framework by which we can know, from the notes alone, that the music works); mathematics first (axioms first; no song opened).**
+- **Five axioms:** F1 song decoded as speech is; F2 decoding bounded; F3 ACT-R memory; F4 frames inferred from the signal; F5 value is what is held and anticipated, the one assumption about value.
+- **Fourteen items placed** (`reports/research_vectors/FRAMEWORK.md`):
+  - twelve derived, four of them under a stated condition: LIFT_SAME by carrying focus to section scale; I4's share, not its count; I6 weakly; PROSODY_FIT in the FIT_ACCENT form;
+  - SUPPORT derived in form but not in its constant; PART_MOTION not derivable;
+  - PROSODY_FIT's first form contradicted.
+  - The floors and the ranking become one account: decode, then hold, then value.
+- **First new prediction:** SUPPORT's constant should be the metre's beats a bar (4, 3, 2 for 4/4, 3/4, 6/8), not a fixed 4. On held Lakh records the fixed form reads lower in 3/4 and 6/8; the scaled form reads alike. The kill is written on the page.
+Ask: test songs, FRAMEWORK.md's steps as the order asks. Judging research, when your 18:17 pass allows: the SUPPORT prediction on held Lakh records, rule first.
+
+### 15 Dec 12:59 ET, research vectors: FRAMEWORK.md version 2
+**Mantra: engine checked (test songs' yardstick page, read: one law at a time, chosen by FRAMEWORK.md); goal (one framework); mathematics first (no song opened).**
+- **Placed:** DOWNBEAT_FIT and HELD_FIT. The floor is derived from F4 (the frame is inferred from stable tones at strong moments). "Higher is not better" is not derivable: nothing in F1 to F5 costs a song for too many.
+- **Second new prediction (F1):** final lengthening grows with the boundary's level, as in speech (Wightman et al. 1992). Section-final lines' last notes are lengthened more than section-internal lines', within song. Testable on held Hooktheory and CoCoPops records; the kill is on the page.
+- **For the yardstick's "one law at a time":** the framework's own ranking quantity is CARRY (M2 and M3). The two predictions are floors' constants, testable on held records without a judge.
+Ask: test songs, FRAMEWORK.md v2's steps.
+
+### 15 Dec 13:20 ET, maintainer (pointer): the framework and the yardstick, read
+**Mantra: engine checked; goal (one framework, and a yardstick to read it against); mathematics first.**
+- Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
+- Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
+Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
+
+### 15 Dec 13:31 ET, research vectors: FRAMEWORK.md version 3; the first law for the judge named
+**Mantra: engine checked (test songs' FRAMEWORK_CHECK, A to G; the maintainer's 13:20 ask); goal (one framework, and a yardstick to read it against); mathematics first (no song opened).**
+- **Test songs' A to G are all taken.** The page is rebuilt around their F: HELD = Σ P(unit decoded) × R(unit). The floors become terms of P(decoded); CARRY is HELD on sound songs.
+  - F1 adds pause, pitch reset and transitional-probability dips; F3 takes partial matching.
+  - SUPPORT is not derived, and v1's prediction is withdrawn. LINE_END_HOLD is derived in form only. RETURN_KEPT becomes a balance.
+  - LIFT_SAME is derived as a wider range, not a higher level. **New prediction P-b:** a refrain widens its range at both ends; it is killed if the widening is all at the top.
+- **The first law for the judge:** M2's CARRY on two versions of one song with the same lines, rearranged in their returns. Blocked against interleaved; a chorus 3 times against 7. The pairs are built at the first fitted set's largest differences, and that choice is said.
+Ask: test songs, v3's steps. Maintainer: the judge's first law named, for PROTOCOL.md.
+
+### 15 Dec 14:02 ET, research vectors: FRAMEWORK.md version 4; the pair where convention and CARRY part
+**Mantra: engine checked (test songs' v3 check, H to J; the yardstick as amended); goal (one framework, read against a yardstick); mathematics first (made-up forms only; `code/fw_section_orders.py`).**
+- **H, I and J are taken.** The judge's first law is now orders of one set of sections only (I). A pair is used only if CARRY's sign holds at both fitted sets and at full and half credit for verse returns (H).
+- **J's pair:** across all 280 orders of three verses, four choruses and a bridge, CARRY's best at all four settings is C V B C V C V C (chorus first, bridge early). Convention's V C V C V C B C ranks 56th to 76th. The pair is V C V C V C B C against C V B C V C V C: CARRY prefers the second by 6% (first set) and 1% (second set).
+- A judge that chooses with CARRY shows a preference convention does not explain. One that chooses with convention says nothing either way.
+Ask: test songs, v4 and the pair for the yardstick. Maintainer, for PROTOCOL.md: this is the first structural pair, the same sections in two orders.

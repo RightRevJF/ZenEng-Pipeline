@@ -1,0 +1,67 @@
+# The yardstick: what a judge must pass before its preference between two sound versions means anything (test songs, 15 Dec 2026)
+
+**Asked by:** coord/ORDER_one_framework.md, item 2, and the maintainer, 12:40: "how many pairs, of which faults and at what fineness, a judge must pass before its preference between two SOUND versions means anything, and which of your probes make the finer pairs."
+
+**Mantra: engine checked** (studies/judge/PROTOCOL.md and KEY_pair1.json on luthier-v8-stage1; I2's lemma, the yardstick must be a property of the work; my P1 power page; the B2 floor passes); **goal** (know from the notes alone that music works: the yardstick is what "works" is read against); **mathematics first** (`yardstick_power.py`, exact binomial, no data; output beside it). No song opened. Nothing sent outward.
+
+## 0. What "for certain" can mean here
+No finite set of pairs gives certainty. What it gives is error rates that are bounded and stated before the reading: the chance the judge is guessing, the chance a law that says nothing passes. The design below states both. "For certain" in the order should be read as **"with error rates written first and small"**.
+
+## 1. Three mends to the protocol, before pair 1 is read
+1. **Show each pair twice, order swapped.** AI judges are known to favour a position (first or second). PROTOCOL.md's consistency test asks a second fresh chat for "the same side". It should be the same *version* with A and B swapped. Otherwise a judge that always says "A" looks consistent, and half its passes are the coin in KEY. Each pair then reads three things at no extra cost: the side, the flip rate f (the two chats disagree), and position bias (the judge keeps the letter, not the version).
+2. **Count the reason by the bars that really differ.** We know the diff, so a stated reason is checkable: a pick whose cited bars do not differ is an invention and counts as no answer, never as a pass. This is where the power is (section 2), and it is the guard against invented reasons on sound pairs, where we cannot know the right side.
+3. **Calibration faults are faults the bench already holds, never a derivation's prediction.** A fault from a floor check that passed B2 (stress off the beat and short, a line's end not held, a return not kept, the refrain below the verse) is a fault by agreement. A pair built from I4, I5, I6 or I8 is a *question*, not calibration. Calibrating on a derivation's pairs would grade the judge by the law it is meant to test.
+
+## 2. How many calibration pairs, and why the reason makes few enough
+- **Side only,** a guessing judge is right half the time. After k of k right, the lower 95% bound on its accuracy is 0.05^(1/k): 0.55 at 5, 0.74 at 10, 0.81 at 14. Side only, it takes 14 straight passes to show accuracy above 0.8.
+- **With the reason counted** (the right side *and* the changed bars), a guessing judge passes a pair with chance about b/2, where b is the share of bars that differ. Where one bar in eight differs (b = 0.125), one pass has chance 0.06 and **three of three, 0.0002**. Even a fault spread over half the bars gives 0.016 at three of three.
+- **So the rule:** at each rung of fineness, **three pairs, each shown twice order-swapped, all passed with the reason**. That is about 6 chats a rung. Plus the identical pair (pair 2) twice: a judge that names a better side on either chat is not used.
+- The gross pair (pair 1, b = 1, every bar shuffled) shows only that the judge reads the file: at b = 1 the reason narrows nothing, so it is a gate, not evidence of fineness.
+
+## 3. Fineness: the ladder must reach the size of the question
+A judge's preference between two sound versions means something only at or above the **finest planted fault it passes**. Below that rung its choices are not reading the notes. Fineness is measured by what changed, written down for every pair: the share of bars, the notes moved, the size of the move.
+
+| rung | planted fault (a floor that passed B2) | about how much changes |
+|---|---|---|
+| 1 | the tune shuffled inside every bar (pair 1) | every bar |
+| 2 | the refrain set below the verse (LIFT_SAME; PROTOCOL's pair 4) | one section's register |
+| 3 | lines moved late against their words (PROTOCOL's pair 3) | one section |
+| 4 | a line's last note cut short (LINE_END_HOLD) | one bar a line, in one section |
+| 5 | one stressed syllable moved off the beat and shortened (STRESS_BEAT; the damaged side in WHY_FIT_NO_PITCH) | one bar |
+
+**The question pairs** (sound against sound, one thing changed by a transform of a built record, never hand-written notes; the transform's code committed before the pair is made):
+
+| derivation | the change | fineness | its probe |
+|---|---|---|---|
+| I4 | each later setup's last three events taken from the first setup, or drawn fresh | one bar before each refrain | `falsifying_pairs.py` I4-a; `I4_IN_THE_ENGINE.md` |
+| I5 | the tune's tonal costs rearranged within a line, same multiset | one line | I5-a (swap) |
+| I8 | a rhyming line's ending matched to its partner's, or not | one bar a pair | I8-a |
+| I6 | the seam: a line's first or last note moved by a step | one note | I6-a and I6-b |
+
+I6's change is one note: finer than rung 5. A judge must pass rung 5 before I6 can be put to it at all, and probably a one-note rung below it. I4 and I8 sit at rung 5. I5 sits between rungs 4 and 5.
+
+## 4. How many sound pairs a law needs
+- What the judge reports on a sound pair is its preference. Its agreement with a law is 0.5 + (q − 0.5)(2a − 1)(1 − 2f): q is how often the law is right, a how often the judge is, and f its flip rate between chats.
+- **Exact test at .05, power .8, one pair per song per law** (pairs from one song are not independent):
+  - law right 0.9, judge right 0.9, flips 0.1: **23 pairs, 46 chats**;
+  - law right 0.8, judge 0.9, flips 0.1: **42 pairs, 84 chats**;
+  - law right 0.7, judge 0.9, flips 0.1: **98 pairs**.
+- **For comparison, P1 today** (11 places, pass at 9): even with the writer as a perfect judge, a law right 0.8 of the time passes only 0.62 of the time.
+- **What a passing law then means:** that law and judge agree, well beyond chance, at a fineness the judge is shown to read. It does not show the law is right about listeners. PROTOCOL.md says the same of the judge. That is the yardstick's honest limit. Two judges from different makers, each calibrated, agreeing with the law, narrow it.
+
+## 5. The smallest design the writer could run
+Run by hand, one fresh chat at a time, nothing sent by any window:
+1. **Per judge, the gates:** pair 1 and the identical pair, each twice order-swapped: 4 chats.
+2. **Per judge, one rung at the question's fineness:** three planted-fault pairs at rung 5, each twice: 6 chats. A judge that misses any is not used for that question.
+3. **Per law, the question:** about 23 pairs from 23 different songs' records, each twice: about 46 chats. That holds only if the law is strong (right 0.9) and the judge steady (f ≤ 0.1). The flip rate read in steps 1 and 2 sets the number before step 3 begins: write it first.
+
+About 56 chats for one law and one judge. This is the reason **one law at a time, chosen by the framework (FRAMEWORK.md), not by the last lead**, should go to the judge. The order's item 3 says the same of P1.
+
+## 6. What would show this page wrong
+- If a judge passes rung 5 with reasons but its order-swapped chats disagree often (f above 0.2), section 4's counts roughly double. The page has no way to know f before the judge is run.
+- If b/2 understates guessing (judges name the middle bars, where faults often sit), section 2's chances are too small. Place each fault at a coin-chosen bar to keep them honest.
+
+## Amendment, 15 Dec 13:5x: structural pairs (the framework's first law)
+- Where versions differ by the order or count of sections, nearly every bar after the first move differs (b near 1), so a reason naming bars adds no power. **The side alone must carry the reading:** 14 straight passes for accuracy above 0.8, or 3 of 3 only at a structural rung whose reason can be checked by **section** ("the chorus comes twice in a row") rather than by bar.
+- **No B2 floor is structural,** so no agreed structural fault exists yet to calibrate on. Until one is named, a judge's structural preferences are uncalibrated.
+- **Pairs where the law and convention agree calibrate the judge; only pairs where they part are evidence for the law** (FRAMEWORK_CHECK J).
