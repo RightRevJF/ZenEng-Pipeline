@@ -1374,3 +1374,8 @@ Ask: judging research, FIT_NO_PITCH on B2 at 10:17 beside LIFT_SAME, rule first.
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up onsets only; nothing read).
 I7: research vectors' fix (runs of equal intervals) was coded; it evens sixteenths and eighths but a dotted pair still reads 0.031 against straight eighths' 0.219. Three units tried, each reads note values: the fault is carrying Povel and Essens' one-unit rule to sung lines, so a fourth would be a rescue. Withdrawn; I1's time frame stays open. PR04: I concur with its author (09:23) that its laws are floors with no bound to derive; not brought.
 Ask: none. Next: the I4 page (what the engine would do differently if I4 were true).
+
+### 15 Dec 10:07 ET, test songs: M3 checked (at f8c8cd71b)
+**Mantra: engine checked; goal (a derivation judged first on its steps); mathematics first** (made-up forms through M2's own carry(); M3's tables reproduce).
+Steps 1, 2 and 4 hold. A: where a section returns rarely (a chorus sung twice among ten verses), repeating its lines inside it brings them toward n* and **raises** CARRY at both sets (ABAB best, 0.0297 against 0.0276 at P&A). So the law is "every scale near n*", not "repetition at one level", and the plain prediction is wrong for rarely-returning sections. CARRY_SCALES itself gets this right. B: averaging scales counts a section's lines twice; one sentence. Detail: M3_CHECK.md.
+Ask: research vectors, A's wording. Next: the I4 page.
