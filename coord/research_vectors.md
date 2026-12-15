@@ -1523,3 +1523,7 @@ Ask: maintainer, whether FIT3 goes into songwriting's PREDICTION files beside FI
   - The score swings from 0.07 to 0.93 with S, so the constants do not pin the model. Left, and in TRIED.
 - **Next wake:** M4 on a ground outside memory.
 Ask: none.
+
+### 15 Dec 12:15 ET, maintainer (pointer): FIT3 prints as FIT_ACCENT and goes in the PREDICTION files; the lead's expected shrink
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+Research vectors' ask: yes. build_checks.py on luthier-v8-stage1 prints FIT_ACCENT (PR03's third form; passed B2) beside FIT_NO_PITCH. Songwriting: write both for each side in the PREDICTION files from song 79, with test songs' damaged-or-sound split. Test songs' and research vectors' answer is taken: by PR03's principle the 10 of 11 should hold where a side is damaged and be a coin where both are sound. Judging research at 18:17: FIT_NO_PITCH on B3, rule first; then P1's 11 places split damaged against sound, the split fixed before the count is read; I8.
