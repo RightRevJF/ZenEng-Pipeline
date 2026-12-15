@@ -43,7 +43,14 @@ def notes_for_i4(R):
         sec_of_bar += [si] * f[2]
     v = V9.voice_notes(R)
     out, prev = [], None
+    # run 2 (RUNS.md): the records number lines within each section (0, 1, 2, 3, 0, 1, ...), and i4_lead finds the line
+    # before the title's line by its number, so each (section, line) gets its own running index, as the rule's approach needs
+    line_ix, last_key = -1, None
     for n in v:
+        key = (sec_of_bar[R.bar_of(n["on"])] if R.bar_of(n["on"]) < len(sec_of_bar) else -1, n["line"])
+        if key != last_key:
+            line_ix += 1; last_key = key
+        n = dict(n, line=line_ix)
         w = re.sub(r"[^a-z0-9']", "", (n.get("text") or "").lower().replace("\u2019", "'")) or None
         start = w is not None and (prev is None or w != prev[0] or n["line"] != prev[1])
         bi = R.bar_of(n["on"])

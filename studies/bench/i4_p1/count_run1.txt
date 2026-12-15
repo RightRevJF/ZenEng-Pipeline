@@ -1,0 +1,14 @@
+count selftest: 3 of 3 (made-up counts)
+all: counted 2 (right 1, wrong 1) -> no reading
+writer's six: counted 2 (right 1, wrong 1) -> no reading
+  pair   1: lead set aside 8.5  kept 8.5  tie
+  pair   2: lead set aside 16.5  kept 8.5  wrong
+  pair   3: unreadable
+  pair   8: lead set aside 8.5  kept 22.0  right
+  pair  16: lead set aside 1.0  kept 0.0  apart (set aside longer lead; approach notes 569 vs 1239)
+  pair  17: unreadable
+  pair  18: lead set aside 11.5  kept 19.88  apart (kept longer lead; approach notes 461 vs 463)
+  pair 18b: lead set aside 0.0  kept 19.88  apart (kept longer lead; approach notes 471 vs 463)
+  pair  19: lead set aside 13.38  kept 13.38  tie
+  pair  20: lead set aside 65.0  kept 65.25  apart (kept longer lead; approach notes 651 vs 653)
+  pair  21: lead set aside 62.25  kept 65.25  apart (kept longer lead; approach notes 651 vs 653)
