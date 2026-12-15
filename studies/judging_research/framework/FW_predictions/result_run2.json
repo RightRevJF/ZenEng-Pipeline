@@ -1,0 +1,615 @@
+{
+ "rule": "PREDICTION.md",
+ "corpus": "bench",
+ "songs": 77,
+ "skipped": {},
+ "Pa": {
+  "opts": {
+   "sung": "lead_or_syl",
+   "graces": "keep",
+   "line_def": "lyric",
+   "boundary": "instance",
+   "sublabels": "section",
+   "pickup": "own",
+   "rest_clause": true,
+   "cap_on": "rest",
+   "rest_to": "next_sung",
+   "final_by": "label_next",
+   "silence_def": "gap",
+   "drop_short": "before",
+   "min_notes": 3,
+   "median_incl_last": true,
+   "min_final": 2,
+   "min_internal": 4
+  },
+  "songs": 75,
+  "median": 0.02150567976705897,
+  "under_power": false,
+  "n": 75,
+  "pos": 38,
+  "neg": 37,
+  "zero": 0,
+  "p": 0.4999999999999998,
+  "verdict": "UNSETTLED",
+  "at_window_alpha": {
+   "alpha": 0.016666666666666666,
+   "p_below": false
+  },
+  "beside_note_alone": {
+   "songs": 75,
+   "median": 0.08804209426193432,
+   "under_power": false,
+   "n": 75,
+   "pos": 45,
+   "neg": 30,
+   "zero": 0,
+   "p": 0.05267113443730241
+  },
+  "beside_cap_on_sum": {
+   "songs": 75,
+   "median": 0.046086394389387886,
+   "under_power": false,
+   "n": 75,
+   "pos": 39,
+   "neg": 36,
+   "zero": 0,
+   "p": 0.40877692527549203
+  },
+  "beside_L5": {
+   "songs": 75,
+   "r_int": 1.2502132751287,
+   "r_fin": 1.3291172866986054,
+   "n_line": 2.831869177239607,
+   "n_sec": 5.042516125939939,
+   "step_per_doubling": 0.03569272407622304
+  },
+  "per_song": {
+   "AnitaBaker_CaughtUpInTheRapture_1987": 0.08869545171939897,
+   "AnneMurray_LoveSong_1974": -0.256724376683382,
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": 0.6662876321953803,
+   "BillyIdol_WhiteWedding_1983": -0.0449050039492882,
+   "BobSeger_LikeARock_1986": 0.3086391762229508,
+   "BruceSpringsteen_MyHometown_1985": 0.16393836535953077,
+   "Chicago_25Or6To4_1970": -0.06726761782907742,
+   "CliffRichard_WeDontTalkAnymore_1979": -0.22774949271850398,
+   "Commodores_Nightshift_1985": -0.6384347379055875,
+   "CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": -0.6404016376680641,
+   "Cream_SunshineOfYourLove_1968": 0.4310632099143292,
+   "CreedenceClearwaterRevival_BadMoonRising_1969": 0.5111263961829,
+   "CultureClub_KarmaChameleon_1984": -0.46157921900103216,
+   "CyndiLauper_TheGooniesRGoodEnough_1985": -0.15538495435272692,
+   "DarylHallAndJohnOates_KissOnMyList_1981": 0.660775395933358,
+   "DepecheMode_WorldInMyEyes_1990": 0.509268581307839,
+   "DonnaSummer_LastDance_1978": 0.8909974495699946,
+   "Donovan_SunshineSuperman_1966": 1.1845763718985995,
+   "DuranDuran_IsThereSomethingIShouldKnow_1983": 0.40864331512285923,
+   "EricClapton_LayDownSally_1978": 0.8262788515864485,
+   "EricClapton_LetItRain_1972": 0.4697871383099147,
+   "GeorgeHarrison_CrackerboxPalace_1977": -0.6620973385908541,
+   "GeorgeHarrison_GotMyMindSetOnYou_1988": -0.023479237104454542,
+   "GloriaGaynor_NeverCanSayGoodbye_1975": -0.27334586119836835,
+   "HarryChapin_SundayMorningSunshine_1972": 0.8607296027372066,
+   "Heart_WhoWillYouRunTo_1987": -0.2027035522155486,
+   "JFrankWilsonAndTheCavaliers_LastKiss_1964": -0.7800038730610604,
+   "JamesBrown_ColdSweatPart1_1967": -0.057184114232507355,
+   "JimmyReed_BabyWhatYouWantMeToDo_1960": -0.3899789139172698,
+   "JohnnyCash_IGotStripes_1959": -1.3121137706436588,
+   "JohnnyHorton_JohnnyReb_1959": -0.5217513589451293,
+   "JuiceNewton_QueenOfHearts_1981": 0.7054740369013717,
+   "LesleyGore_CaliforniaNights_1967": 0.39079589550781924,
+   "Level42_SomethingAboutYou_1986": 0.30964472696817613,
+   "LindaRonstadt_WhenWillIBeLoved_1975": 0.5332644175714347,
+   "LynyrdSkynyrd_SweetHomeAlabama_1974": 0.6664123305255234,
+   "NakedEyes_AlwaysSomethingThereToRemindMe_1983": -0.8061670833277335,
+   "Oliver_GoodMorningStarshine_1969": -0.0747522984060639,
+   "OtisRedding_TheDockOfTheBay_1968": -0.5327880117868234,
+   "PatBenatar_Heartbreaker_1980": -0.8830356483563444,
+   "PaulMcCartneyAndWings_MyLove_1973": -0.7437379899472768,
+   "PaulMcCartney_MaybeImAmazed_1977": 0.6766967908464862,
+   "PeggyLee_Fever_1958": 0.8087859862468835,
+   "PetShopBoys_AlwaysOnMyMind_1988": 0.8258766322686075,
+   "PeterGabriel_ShockTheMonkey_1982": -0.2098996183972366,
+   "PhilCollins_TwoHearts_1989": 0.3529132647039761,
+   "PinkFloyd_AnotherBrickInTheWall_1980": 1.31981287351143,
+   "RickJames_SuperFreak_1981": -0.5852294239981668,
+   "SimonAndGarfunkel_AHazyShadeOfWinter_1966": 0.185054475416095,
+   "SimonAndGarfunkel_MrsRobinson_1968": 0.02150567976705897,
+   "StephanieMills_NeverKnewLoveLikeThisBefore_1980": -0.21574987183194927,
+   "SteveMillerBand_RocknMe_1976": -0.1708458938228378,
+   "StevieB_BecauseILoveYou_1991": -1.1866052496048418,
+   "The5thDimension_IfICouldReachYou_1972": -0.05250017487328362,
+   "TheBeatles_AHardDaysNight_1964": -0.4616936747410315,
+   "TheBeatles_ComeTogether_1969": 0.8039981994113687,
+   "TheBeatles_Help_1965": 0.8982730600551608,
+   "TheBeatles_ObLaDiObLaDa_1976": -0.03910305931804925,
+   "TheChiffons_HesSoFine_1963": -0.3442810901949718,
+   "TheCrystals_HesARebel_1962": 0.5786828877981988,
+   "TheEagles_AlreadyGone_1974": 0.9141395094866981,
+   "TheEverlyBrothers_BirdDog_1958": 0.8084723654642908,
+   "TheHollies_CarrieAnne_1967": 0.8267276430993352,
+   "TheKendalls_HeavensJustASinAway_1977": 0.0923135505130312,
+   "TheLas_ThereSheGoes_1991": -0.8756089638648117,
+   "TheRembrandts_Someone_1991": -1.031067840755599,
+   "TheRollingStones_WildHorses_1971": 0.5509387156411778,
+   "TheRonettes_BeMyBaby_1963": -0.19567434758520907,
+   "TheShirelles_WillYouLoveMeTomorrow_1961": 0.21987203538415934,
+   "TheTurtles_HappyTogether_1967": 0.7380652224268982,
+   "UB40_RedRedWine_1984": -0.7487191885801049,
+   "VanHalen_WhenItsLove_1988": -0.46923184003754836,
+   "VillagePeople_InTheNavy_1979": 0.8122140415654018,
+   "Whitesnake_HereIGoAgain_1987": -0.0466003797583745,
+   "WilsonPhillips_HoldOn_1990": 0.28545629780638926
+  }
+ },
+ "Pb": {
+  "opts": {
+   "sung": "lead_or_syl",
+   "graces": "keep",
+   "line_def": "lyric",
+   "boundary": "instance",
+   "sublabels": "section",
+   "refrain": "chorus",
+   "arrival": "first_min",
+   "f_extent": "instance",
+   "e_scope": "previous_nonrefrain",
+   "pickup_to": "F",
+   "pickup_def": "line_lastbar",
+   "min_notes": 12,
+   "pct_method": "linear",
+   "weight": "duration",
+   "ties": "drop"
+  },
+  "songs": 63,
+  "status": {
+   "ok": 63,
+   "no refrain": 6,
+   "E under 12": 6,
+   "refrain first (E empty)": 2
+  },
+  "W": {
+   "median": 0.0,
+   "n": 63,
+   "pos": 27,
+   "neg": 31,
+   "zero": 5,
+   "p": 0.7440788457809154
+  },
+  "verdict_1": "KILL 1 (median W <= 0)",
+  "Lo": {
+   "median": 0.0,
+   "n": 63,
+   "pos": 31,
+   "neg": 15,
+   "zero": 17,
+   "p": 0.012948040896617385
+  },
+  "verdict_2": "no kill 2",
+  "at_window_alpha": {
+   "alpha": 0.016666666666666666,
+   "W_p_below": false,
+   "Lo_p_below": true
+  },
+  "beside_pickup_bar": {
+   "songs": 63,
+   "median_W": 0.0,
+   "W": {
+    "n": 63,
+    "pos": 27,
+    "neg": 31,
+    "zero": 5,
+    "p": 0.7440788457809154
+   },
+   "median_Lo": 0.0,
+   "Lo": {
+    "n": 63,
+    "pos": 31,
+    "neg": 13,
+    "zero": 19,
+    "p": 0.004779939428317448
+   }
+  },
+  "beside_pickup_line": {
+   "songs": 62,
+   "median_W": 0.0,
+   "W": {
+    "n": 62,
+    "pos": 30,
+    "neg": 27,
+    "zero": 5,
+    "p": 0.3956832138895903
+   },
+   "median_Lo": 0.0,
+   "Lo": {
+    "n": 62,
+    "pos": 30,
+    "neg": 15,
+    "zero": 17,
+    "p": 0.017848901777597348
+   }
+  },
+  "beside_median_Hi": 0.46666666666666856,
+  "beside_median_Mid": 0.0,
+  "beside_Hi_pos": 35,
+  "beside_Lo_neg": 15,
+  "per_song": {
+   "AnitaBaker_CaughtUpInTheRapture_1987": {
+    "W": 6.0,
+    "Lo": -3.0,
+    "Hi": 3.0,
+    "Mid": 0.0
+   },
+   "AnneMurray_LoveSong_1974": {
+    "W": -1.7142857142857153,
+    "Lo": -0.2857142857142847,
+    "Hi": -2.0,
+    "Mid": -3.0
+   },
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": {
+    "W": -5.799999999999997,
+    "Lo": 5.799999999999997,
+    "Hi": 0.0,
+    "Mid": 4.0
+   },
+   "BobSeger_LikeARock_1986": {
+    "W": 6.800000000000004,
+    "Lo": -2.8000000000000043,
+    "Hi": 4.0,
+    "Mid": -2.0
+   },
+   "BruceSpringsteen_MyHometown_1985": {
+    "W": 2.1875,
+    "Lo": -2.0,
+    "Hi": 0.1875,
+    "Mid": 0.0
+   },
+   "Chicago_25Or6To4_1970": {
+    "W": -6.0,
+    "Lo": 6.0,
+    "Hi": 0.0,
+    "Mid": 0.0
+   },
+   "CliffRichard_WeDontTalkAnymore_1979": {
+    "W": -1.4857142857142946,
+    "Lo": 4.200000000000003,
+    "Hi": 2.714285714285708,
+    "Mid": 2.0
+   },
+   "Commodores_Nightshift_1985": {
+    "W": 3.25,
+    "Lo": 0.75,
+    "Hi": 4.0,
+    "Mid": 2.0
+   },
+   "CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": {
+    "W": 3.0,
+    "Lo": 0.0,
+    "Hi": 3.0,
+    "Mid": 0.0
+   },
+   "Cream_SunshineOfYourLove_1968": {
+    "W": -6.733333333333334,
+    "Lo": 2.0,
+    "Hi": -4.733333333333334,
+    "Mid": -5.0
+   },
+   "CreedenceClearwaterRevival_BadMoonRising_1969": {
+    "W": 1.0,
+    "Lo": 0.0,
+    "Hi": 1.0,
+    "Mid": 0.0
+   },
+   "CultureClub_KarmaChameleon_1984": {
+    "W": -0.29999999999999716,
+    "Lo": 0.29999999999999716,
+    "Hi": 0.0,
+    "Mid": 2.0
+   },
+   "CyndiLauper_TheGooniesRGoodEnough_1985": {
+    "W": -3.4000000000000057,
+    "Lo": 7.0,
+    "Hi": 3.5999999999999943,
+    "Mid": 4.6000000000000085
+   },
+   "DarylHallAndJohnOates_KissOnMyList_1981": {
+    "W": 0.0,
+    "Lo": 0.0,
+    "Hi": 0.0,
+    "Mid": 1.0
+   },
+   "DepecheMode_WorldInMyEyes_1990": {
+    "W": 5.0,
+    "Lo": -5.0,
+    "Hi": 0.0,
+    "Mid": 1.2000000000000028
+   },
+   "DonnaSummer_LastDance_1978": {
+    "W": 0.0,
+    "Lo": 0.0,
+    "Hi": 0.0,
+    "Mid": 0.0
+   },
+   "Donovan_SunshineSuperman_1966": {
+    "W": 0.0,
+    "Lo": 0.0,
+    "Hi": 0.0,
+    "Mid": -3.0
+   },
+   "DuranDuran_IsThereSomethingIShouldKnow_1983": {
+    "W": -1.8400000000000034,
+    "Lo": 1.8400000000000034,
+    "Hi": 0.0,
+    "Mid": 1.0
+   },
+   "EricClapton_LayDownSally_1978": {
+    "W": 1.6400000000000077,
+    "Lo": 0.6000000000000014,
+    "Hi": 2.240000000000009,
+    "Mid": 1.6000000000000014
+   },
+   "EricClapton_LetItRain_1972": {
+    "W": -0.6666666666666572,
+    "Lo": 2.0,
+    "Hi": 1.3333333333333428,
+    "Mid": 0.0
+   },
+   "GeorgeHarrison_CrackerboxPalace_1977": {
+    "W": 0.13333333333333286,
+    "Lo": 1.8666666666666671,
+    "Hi": 2.0,
+    "Mid": 0.0
+   },
+   "GloriaGaynor_NeverCanSayGoodbye_1975": {
+    "W": -5.0,
+    "Lo": 7.0,
+    "Hi": 2.0,
+    "Mid": 5.0
+   },
+   "HarryChapin_SundayMorningSunshine_1972": {
+    "W": -5.0,
+    "Lo": 5.0,
+    "Hi": 0.0,
+    "Mid": 2.0
+   },
+   "Heart_WhoWillYouRunTo_1987": {
+    "W": -1.75,
+    "Lo": 0.0,
+    "Hi": -1.75,
+    "Mid": 0.0
+   },
+   "JamesBrown_ColdSweatPart1_1967": {
+    "W": -5.0,
+    "Lo": 5.0,
+    "Hi": 0.0,
+    "Mid": 7.0
+   },
+   "JohnnyCash_IGotStripes_1959": {
+    "W": -0.10000000000000142,
+    "Lo": 0.10000000000000142,
+    "Hi": 0.0,
+    "Mid": 0.0
+   },
+   "JuiceNewton_QueenOfHearts_1981": {
+    "W": 0.0,
+    "Lo": 0.0,
+    "Hi": 0.0,
+    "Mid": 1.0
+   },
+   "LesleyGore_CaliforniaNights_1967": {
+    "W": -1.26666666666668,
+    "Lo": 6.0,
+    "Hi": 4.73333333333332,
+    "Mid": 4.0
+   },
+   "Level42_SomethingAboutYou_1986": {
+    "W": -2.5,
+    "Lo": 3.0,
+    "Hi": 0.5,
+    "Mid": 3.0
+   },
+   "LynyrdSkynyrd_SweetHomeAlabama_1974": {
+    "W": 1.9200000000000017,
+    "Lo": 0.0,
+    "Hi": 1.9200000000000017,
+    "Mid": 0.0
+   },
+   "NakedEyes_AlwaysSomethingThereToRemindMe_1983": {
+    "W": -2.240000000000002,
+    "Lo": 8.0,
+    "Hi": 5.759999999999998,
+    "Mid": 9.0
+   },
+   "Oliver_GoodMorningStarshine_1969": {
+    "W": 2.0,
+    "Lo": 0.0,
+    "Hi": 2.0,
+    "Mid": -2.0
+   },
+   "OtisRedding_TheDockOfTheBay_1968": {
+    "W": 2.0,
+    "Lo": -3.0,
+    "Hi": -1.0,
+    "Mid": -3.1999999999999957
+   },
+   "PatBenatar_Heartbreaker_1980": {
+    "W": 0.3499999999999943,
+    "Lo": 0.0,
+    "Hi": 0.3499999999999943,
+    "Mid": -4.0
+   },
+   "PaulMcCartneyAndWings_MyLove_1973": {
+    "W": 1.8923076923076962,
+    "Lo": -2.0,
+    "Hi": -0.10769230769230376,
+    "Mid": 1.5
+   },
+   "PaulMcCartney_MaybeImAmazed_1977": {
+    "W": 8.0,
+    "Lo": -1.2000000000000028,
+    "Hi": 6.799999999999997,
+    "Mid": 4.0
+   },
+   "PeggyLee_Fever_1958": {
+    "W": 0.46666666666666856,
+    "Lo": 0.0,
+    "Hi": 0.46666666666666856,
+    "Mid": 0.0
+   },
+   "PetShopBoys_AlwaysOnMyMind_1988": {
+    "W": -2.9090909090908994,
+    "Lo": 3.0,
+    "Hi": 0.0909090909091006,
+    "Mid": 2.0
+   },
+   "PeterGabriel_ShockTheMonkey_1982": {
+    "W": -0.35999999999999943,
+    "Lo": 2.0,
+    "Hi": 1.6400000000000006,
+    "Mid": 2.0
+   },
+   "PhilCollins_TwoHearts_1989": {
+    "W": -1.6500000000000057,
+    "Lo": 0.0,
+    "Hi": -1.6500000000000057,
+    "Mid": -2.0
+   },
+   "PinkFloyd_AnotherBrickInTheWall_1980": {
+    "W": 0.7999999999999972,
+    "Lo": -0.7999999999999972,
+    "Hi": 0.0,
+    "Mid": 0.0
+   },
+   "RickJames_SuperFreak_1981": {
+    "W": -0.7999999999999972,
+    "Lo": -2.0,
+    "Hi": -2.799999999999997,
+    "Mid": -2.75
+   },
+   "SimonAndGarfunkel_AHazyShadeOfWinter_1966": {
+    "W": 0.04761904761905811,
+    "Lo": 2.5333333333333314,
+    "Hi": 2.5809523809523895,
+    "Mid": 1.0
+   },
+   "SimonAndGarfunkel_MrsRobinson_1968": {
+    "W": -1.3599999999999994,
+    "Lo": 0.35999999999999943,
+    "Hi": -1.0,
+    "Mid": -2.0
+   },
+   "StephanieMills_NeverKnewLoveLikeThisBefore_1980": {
+    "W": -1.7600000000000193,
+    "Lo": 0.0,
+    "Hi": -1.7600000000000193,
+    "Mid": -1.4545454545454533
+   },
+   "SteveMillerBand_RocknMe_1976": {
+    "W": -7.0,
+    "Lo": -2.0,
+    "Hi": -9.0,
+    "Mid": -7.0
+   },
+   "StevieB_BecauseILoveYou_1991": {
+    "W": 2.7333333333333343,
+    "Lo": 0.2666666666666657,
+    "Hi": 3.0,
+    "Mid": 0.0
+   },
+   "The5thDimension_IfICouldReachYou_1972": {
+    "W": 4.0,
+    "Lo": 0.0,
+    "Hi": 4.0,
+    "Mid": 3.0
+   },
+   "TheBeatles_Help_1965": {
+    "W": 8.799999999999997,
+    "Lo": -1.0,
+    "Hi": 7.799999999999997,
+    "Mid": 1.0
+   },
+   "TheBeatles_ObLaDiObLaDa_1976": {
+    "W": 2.200000000000003,
+    "Lo": 0.0,
+    "Hi": 2.200000000000003,
+    "Mid": 0.0
+   },
+   "TheCrystals_HesARebel_1962": {
+    "W": -4.0,
+    "Lo": 9.0,
+    "Hi": 5.0,
+    "Mid": 8.0
+   },
+   "TheEagles_AlreadyGone_1974": {
+    "W": 3.0,
+    "Lo": 2.0,
+    "Hi": 5.0,
+    "Mid": 4.0
+   },
+   "TheEverlyBrothers_BirdDog_1958": {
+    "W": -3.0,
+    "Lo": 3.0,
+    "Hi": 0.0,
+    "Mid": 0.0
+   },
+   "TheHollies_CarrieAnne_1967": {
+    "W": 1.3599999999999994,
+    "Lo": 0.0,
+    "Hi": 1.3599999999999994,
+    "Mid": -3.0
+   },
+   "TheRembrandts_Someone_1991": {
+    "W": -0.5333333333333314,
+    "Lo": 3.0,
+    "Hi": 2.4666666666666686,
+    "Mid": 1.25
+   },
+   "TheRollingStones_WildHorses_1971": {
+    "W": -1.1400000000000006,
+    "Lo": -1.8599999999999994,
+    "Hi": -3.0,
+    "Mid": -2.0
+   },
+   "TheRonettes_BeMyBaby_1963": {
+    "W": -0.45000000000000284,
+    "Lo": 1.0,
+    "Hi": 0.5499999999999972,
+    "Mid": 0.0
+   },
+   "TheShirelles_WillYouLoveMeTomorrow_1961": {
+    "W": -2.4857142857142804,
+    "Lo": -2.3142857142857167,
+    "Hi": -4.799999999999997,
+    "Mid": 0.0
+   },
+   "TheTurtles_HappyTogether_1967": {
+    "W": 1.7000000000000028,
+    "Lo": 2.4000000000000057,
+    "Hi": 4.1000000000000085,
+    "Mid": 7.0
+   },
+   "VanHalen_WhenItsLove_1988": {
+    "W": 3.249999999999993,
+    "Lo": 1.06666666666667,
+    "Hi": 4.316666666666663,
+    "Mid": 4.0
+   },
+   "VillagePeople_InTheNavy_1979": {
+    "W": 12.0,
+    "Lo": -7.0,
+    "Hi": 5.0,
+    "Mid": 4.0
+   },
+   "Whitesnake_HereIGoAgain_1987": {
+    "W": -4.133333333333333,
+    "Lo": 4.133333333333333,
+    "Hi": 0.0,
+    "Mid": 2.0
+   },
+   "WilsonPhillips_HoldOn_1990": {
+    "W": 0.0,
+    "Lo": 0.0,
+    "Hi": 0.0,
+    "Mid": 0.0
+   }
+  }
+ }
+}
