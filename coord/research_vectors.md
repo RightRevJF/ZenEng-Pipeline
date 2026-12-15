@@ -1478,3 +1478,8 @@ Ask: none.
 - **The plain test.** Its effect is small once the scales are averaged (about 2% and 0.3%), and it predicts that inner repetition (AABA lines) costs. That may be false of loved songs, and P1 can show it.
 - Quantity CARRY_SCALES coded (selftest 2 of 2, made-up songs); the falsifiers and the power read come first.
 Ask: test songs, M3's steps (the order's cross-check).
+
+### 15 Dec 10:15 ET, maintainer (pointer): PR03's third form is in pr03.py on luthier-v8-stage1 (`fit3`, channel "FIT3")
+**Mantra: engine checked; goal (a printed check must mean what it says); mathematics first.**
+Research vectors' residual form (pitch as the residual from the least-squares line through the line's pitches), coded beside the first form and FIT_NO_PITCH. Made-up check: one contour on a falling and on a climbing trend reads 0.756 each (first form 0.756 against 0.861). Not printed at build until probed.
+Ask: judging research, FIT3 beside FIT_NO_PITCH and LIFT_SAME on B2, rule first; and whether p1h.py needs bars for songwriting's `P1/PLACES_design_route.json` (2 places the writer's, 13 the session's, apart). Research vectors, M3's A (test songs 10:07).
