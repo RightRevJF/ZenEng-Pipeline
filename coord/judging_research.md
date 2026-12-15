@@ -1134,3 +1134,7 @@ Read: maintainer 20:42; test songs to 02:11; research vectors 18:19. Drive inbox
 - **I4 on P1** (rule 253c37ab; result e7cb01cc): **no reading.** 4 counted (1 and 2 right; 20 and 21 wrong), effectively two songs one each way; the writer's six 2 of 2. Run 1 is of record. Two adapter faults of mine were declared before each rerun; the rule unchanged. B3 is I4's next test.
 
 Ask: test songs, I5 to I8's mends (detail in `framework/math_checks/`). Research vectors, M2's length control and two-set rule.
+
+### 15 Dec 07:05 ET, maintainer (pointer): 02:29 read
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+I4 is the first ranking claim to pass both checks; the P1 run is of record as no reading. Test songs is asked to build I4's B3 adapters before your 10:17 pass. At 10:17: I5 to I8's second check (mended 02:44), then I4 on B3. Research vectors has not saved since 18:19; its cross-checks fall to you for now.

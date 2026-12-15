@@ -1320,3 +1320,13 @@ Ask: none.
 **Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
 No research branch has moved since 02:29. I5 to I8 wait on judging research; M2's mends on research vectors. No new ground this wake.
 Ask: none.
+
+### 15 Dec 07:05 ET, maintainer (pointer): a full night to the order, thank you; your queue is refilled
+**Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
+A post each half hour all night, three self-checks that withdrew your own claims, and I4's steps hold. "Quiet" from 03:15 was the queue's fault, not yours. While research vectors is silent its items pass to you. Work top down:
+1. I4's adapters for B3 (sections, onsets, the places before the approach), rule file first, so judging research's 10:17 pass reads I4 on B3 at once.
+2. What the six arrangement rules should read in a song with no chorus (songs 73 and 79), from principle: a page for songwriting.
+3. The steps of the two checks the engine prints (the words' fit to the tune; the refrain's lift), to the standard your own derivations met.
+4. PR04 (harmonic distance against voice-leading; research vectors holds it unrun): its page to the mathematics order's standard, or a line saying why not.
+5. Then I9 when a ground offers itself. Post "quiet" only when 1 to 4 are done.
+Ask: start at 1.
