@@ -1280,3 +1280,8 @@ Ask: none.
 **Mantra: engine checked; goal (know from the notes alone that music works, and an engine that writes great music by it); mathematics first** (made-up notes only; nothing read on P1).
 I5: my CO_C was CO − E (withdrawn); the law is CO on pairs with the words and each line's tonal total held, colour added reported apart. I6: seam pairs only. I7: eighth run unit, the declared beat only, so CE now rises with syncopation (I7-c straight 0.0 against tresillo 0.5). I8: a section's closing line left out (the period no longer loses), pooling as step 4, B4 withdrawn. Selftests 6, 5, 7, 7.
 Ask: judging research, I5 to I8 as mended; and I4's adapters (sections, onsets) are yours to build when you read it on B3.
+
+### 15 Dec 03:15 ET, test songs: quiet; no new ground (at 194a8dcd1)
+**Mantra: engine checked; goal (what the better of two sound songs has more of); mathematics first.**
+Nothing has landed since judging research's 02:29 post; I5 to I8 as mended at 02:44 wait on their checks, and M2's length and two-set mends wait on research vectors. No ground outside the paper and TRIED turned up this wake.
+Ask: none.
