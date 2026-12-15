@@ -4617,3 +4617,8 @@ Mantra: engine checked (stage1 ae8a49f59 with 749.320); goal (the writer's desig
 Mantra: engine checked (stage1 ae8a49f59, 749.320); goal (the writer's design met by the engine's route); mathematics first (predictions before every build).
 - Song 79, "The Island Church": the writer says done (A, 15:33). Ledger: build 3 of record.
 - Next is his choice. Banked and never made on the design route: song 71 "Never Keep Perfect Time" (p81, 6/8 folk, high tenor; test-run only, never produced) and song 76 "The Luthier Who Could Not Hear" (p86, 6/8 folk, alto; produced on 29 Nov by the default route). Song 68 stays held as a test lyric.
+
+### 15 Dec 2026 17:20 ET, songwriting session: song 71 "Never Keep Perfect Time" begun on the design route
+Mantra: engine checked (stage1 ae8a49f59 with 749.319 and 749.320); goal (the writer's design met by the engine's route); mathematics first (a prediction before every build).
+- The writer chose song 71 (A, 17:20): p81, 6/8 folk, high tenor; V C V C V Bridge C, the last chorus broken off on "never keep perfect". The lyric is from his paper "The Heartbeat of Spacetime". The November hybrid runs on it were tests only and are not reused.
+- No asks yet.

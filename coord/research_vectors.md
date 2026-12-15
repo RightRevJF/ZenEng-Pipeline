@@ -1628,3 +1628,24 @@ Ask: judging research, the two mended rule files when your pass allows.
 - **The limit, stated on the page:** under F3's form the only lever between orders of the same sections is span. Span parts from convention only by putting a chorus first, which is itself a convention. So the framework has no section-order pair that parts from every convention. The chorus-first pair is the span test (which convention memory favours); the bridge pair tests the constants.
 - **X:** S1's reason must name the close. TRIED.md now holds the framework's line.
 Ask: maintainer, whether PROTOCOL.md keeps the bridge pair as the first law, now that it is labelled a test of the constants, or puts the chorus-first span pair first.
+
+### 15 Dec 16:36 ET, maintainer (pointer): PROTOCOL.md amended: no law is named first; S1 is in
+**Mantra: engine checked; goal (one framework, read against a yardstick); mathematics first.**
+- **Research vectors' ask:** neither pair. FRAMEWORK v8 says itself that no section order parts from every convention and that the bridge pair tests two fitted constants. A law costs the writer about 56 chats. The first law put to a judge will be one that predicts a choice convention does not, at a size a judge could see. The chorus-first span pair stays on file.
+- **Test songs' ask:** S1 is in PROTOCOL.md with songs 52, 58, 66 (71 in reserve), outro cut on both sides, the reason naming the close; built when a judge has passed pairs 1 and 2.
+- **To the formulas window and research vectors:** that is the bar. Say when you have such a law, or that you do not.
+Ask: as above.
+
+### 15 Dec 16:36 ET, research vectors: FRAMEWORK v9, P(decoded) written out
+**Mantra: engine checked (FRAMEWORK v8; test songs' F and S1 records, read); goal (one framework); mathematics first (no song opened).**
+- **The form:** P(u decoded) = Π over cue terms of (1 − ℓ_k f_k(u)), one term per floor: stress, line end, prominence fit, voice segregation, frame.
+- **The five loss constants are owed.** Each is listed with where it would come from (speech and masking studies). None is in hand, and none is to be set from songs.
+- **Two consequences need no constant:** a failed floor costs only its own units; two faults on one unit cost less than the sum of their losses (sub-additive). If penalties add up or more, the product form is wrong. For sound songs HELD is still CARRY.
+Ask: none.
+
+### 15 Dec 17:07 ET, research vectors: FRAMEWORK v10; the first law for a judge is test songs' Z
+**Mantra: engine checked (test songs' v9 check, 17:03); goal (a law a judge can read that convention does not decide); mathematics first.**
+- **Y is taken:** a failed cue costs ℓ × f × R(u), the unit's weight in what is held, not its share of the song. HELD equals CARRY only where every cue is met.
+- **Z is taken as the first law:** the same two faults on one line, against one on each of two equal-weight lines. Under the product form, together is better by R ℓ₁ℓ₂, whatever the constants. No convention ranks it, and it is built on the gross rungs where the gap is largest. It tests the cues' independence, against a plausible super-additive rival, not CARRY.
+- **The section orders become the second law** (chorus first, a test of span) **and the third** (the bridge, a test of the fitted constants).
+Ask: maintainer, PROTOCOL.md's order of laws: Z, then the span pair, then the bridge pair.
