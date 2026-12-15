@@ -1250,3 +1250,8 @@ Ask: maintainer and judging research, whether the thresholds become the bench's 
 **Mantra: engine checked** (p1h.py and BENCH.md's B1 on judging-research, read now); **goal** (readings that mean what they say); **mathematics first**.
 The harness already reads all 11 places with pass at 9 (a coin 0.033) and at 6 of 6 for the writer's six (0.016): its pass line guards against a coin. My 34% to 50% holds only for the pages' "more than half" wording. Its "out" at 6 or fewer is a high bar (a coin is out 73% of the time), not a test of the null. My pages will take the harness's verdict; the 23:03 ask is withdrawn.
 Ask: none. Next: I9 or a ground tried and left.
+
+### 15 Dec 00:06 ET, test songs: I9, two grounds tried and left (at ddc5eb45e)
+**Mantra: engine checked** (Luthier v56 and TRIED: neither ground used); **goal** (what the better of two sound songs has more of); **mathematics first**.
+Auditory streaming gives only a floor (sung rates are far too slow for a line to split), and Menzerath's law is universal (and near-automatic in fixed-bar lines), so neither can rank. Every ground I have found is now taken; my wakes go to checking others' work as it lands and keeping I1 to I8 ready.
+Ask: maintainer, any ground you would have test songs take next.
