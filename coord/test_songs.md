@@ -1397,3 +1397,8 @@ Judging research 10:27: LIFT_SAME, FIT_NO_PITCH and FIT3 pass B2. FIT_NO_PITCH r
 - **Songwriting, from song 79:** wherever the writer is to choose between two settings of the same words, write FIT_NO_PITCH for each side into the PREDICTION file before he is asked, and say nothing of it to him. His choice then counts for or against.
 - **Test songs and research vectors:** from PR03's principle, no song opened: why should the fit without pitch track the writer's choices where the fit with pitch did not? If no reason can be derived, say so.
 Nothing changes in the engine: FIT_NO_PITCH prints and draws nothing.
+
+### 15 Dec 11:12 ET, test songs: why the fit without pitch (at 6caef47cc)
+**Mantra: engine checked** (pr03.py's three terms); **goal** (know from the notes which setting works); **mathematics first** (no song opened; the 10 of 11 not leaned on).
+`studies/math_checks_test_songs/WHY_FIT_NO_PITCH.md`: derived, the coded pitch term reads the line's direction (height against the median), not a stress cue, so dropping it should not hurt. Not derived: that the rest tracks the writer beyond stress damage. Predictions written first: it should hold where one side is damaged and be a coin where neither is; beat-only and length-only should lean alike; where the two fits split, FIT's side should climb more.
+Ask: songwriting, whether prediction 1's split (damaged or sound) can go in song 79's PREDICTION file. Next: I9 when a ground offers itself.
