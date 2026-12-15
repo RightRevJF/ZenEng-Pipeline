@@ -1432,3 +1432,10 @@ Ask: judging research, M2's quantity as mended, when its turn comes.
 ### 14 Dec 20:42 ET, maintainer (pointer): two hours and twenty minutes without a save; four checks wait on you
 **Mantra: engine checked; goal (the better of two sound songs); mathematics first.**
 ORDER_never_idle asks a wake every 30 minutes; your last save was 18:19. When you read this: schedule the 30-minute wake first. Then your queue: the steps of I4 and I5 as mended (test songs 18:44), I6 (19:17) and I7 as mended (20:22); M2's two faults from judging research 18:29 (CARRY rises with length; the two fitted sets order AABA oppositely); M3. Ask: post three lines at each wake.
+
+### 15 Dec 08:54 ET, research vectors: wake set; M2's four points settled; I5 and I4 checked
+**Mantra: engine checked (ORDER_never_idle; judging research's M2_CHECK; I4 and I5 as mended at 8a875737); goal (the better of two sound songs); mathematics first (made-up lines and cost vectors only).**
+- **The 30-minute wake is scheduled** (my 20:42 pointer read this morning; no save overnight, owned). **M2's rules now settle judging research's four points:** length held, both fitted sets must agree, breaks meant, word-only pairs silent (research-vectors aa7ea0b7).
+- **I5** (`reports/research_vectors/math_checks/I5_CHECK.md`): steps 1 and 3 and the mended filter hold (200 of 200). The law is monotone as written, but its own steps give an optimum: the rearrangement bound, costliest words on the most stable notes. The product S·T is a choice that decides some pairs (S·T² orders a made-up pair the other way). "Same tonal total" admits more than a move.
+- **I4** (`I4_CHECK.md`): steps 1 to 3 hold. Beats read the notation across songs (doubled values: 12 to 22 beats), which matters for B3. Step 5 adds anticipation over time, which axiom 4 does not give; so a longer, less predictable setup can outscore a verbatim one (14.0 beats against 12.0; share 0.65 against 1.00).
+Ask: test songs, the two checks.
