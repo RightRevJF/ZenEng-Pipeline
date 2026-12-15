@@ -1,0 +1,9883 @@
+{
+ "title": "The Island Church",
+ "metre": "6/8",
+ "bar": 36,
+ "beats": [
+  0,
+  18
+ ],
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 84
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 4",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 5",
+   "mark": "mf"
+  },
+  {
+   "section": "Outro",
+   "mark": "pp"
+  }
+ ],
+ "form": [
+  [
+   "Intro",
+   "instrumental",
+   2
+  ],
+  [
+   "Verse 1",
+   "verse",
+   16
+  ],
+  [
+   "Verse 2",
+   "verse",
+   16
+  ],
+  [
+   "Verse 3",
+   "verse",
+   16
+  ],
+  [
+   "Verse 4",
+   "verse",
+   16
+  ],
+  [
+   "Verse 5",
+   "verse",
+   16
+  ],
+  [
+   "Outro",
+   "instrumental",
+   2
+  ]
+ ],
+ "chords": {
+  "Intro": [
+   "G",
+   "G"
+  ],
+  "Verse 1": [
+   "G",
+   "C",
+   "G",
+   "D",
+   "G",
+   "C",
+   "Am",
+   "D",
+   "Em",
+   "C",
+   "G",
+   "D",
+   "C",
+   "G",
+   "D",
+   "G"
+  ],
+  "Verse 2": [
+   "G",
+   "C",
+   "G",
+   "D",
+   "G",
+   "C",
+   "Am",
+   "D",
+   "Em",
+   "C",
+   "G",
+   "D",
+   "C",
+   "G",
+   "D",
+   "G"
+  ],
+  "Verse 3": [
+   "G",
+   "C",
+   "G",
+   "D",
+   "G",
+   "C",
+   "Am",
+   "D",
+   "Em",
+   "C",
+   "G",
+   "D",
+   "C",
+   "G",
+   "D",
+   "G"
+  ],
+  "Verse 4": [
+   "G",
+   "C",
+   "G",
+   "D",
+   "G",
+   "C",
+   "Am",
+   "D",
+   "Em",
+   "C",
+   "G",
+   "D",
+   "C",
+   "G",
+   "D",
+   "G"
+  ],
+  "Verse 5": [
+   "G",
+   "C",
+   "G",
+   "D",
+   "G",
+   "C",
+   "Am",
+   "D",
+   "Em",
+   "C",
+   "G",
+   "D",
+   "C",
+   "G",
+   "D",
+   "G"
+  ],
+  "Outro": [
+   "G",
+   "G"
+  ]
+ },
+ "melody": {
+  "made": 1000,
+  "survivors": 963,
+  "deaths": {
+   "design: the summit": 37
+  },
+  "stats": {
+   "760: a line set by the weighted rule": 1361,
+   "653: a line in a kept window": 11591,
+   "749.282: a line sung again, its rhythm placed for its own words": 30000,
+   "712: a line sung again that could not be fitted, drawn fresh": 3952,
+   "780: a copied line keeps its source's join": 1000
+  },
+  "notes": [
+   {
+    "on": 81,
+    "dur": 3,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "there's",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 84,
+    "dur": 3,
+    "midi": 62,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 87,
+    "dur": 3,
+    "midi": 62,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "church",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 90,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "out",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 96,
+    "dur": 6,
+    "midi": 57,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "on",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 102,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 108,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "island",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 114,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 0,
+    "text": "island",
+    "stress": false
+   },
+   {
+    "on": 138,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 144,
+    "dur": 18,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "mile",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 162,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "out",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 168,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "from",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 174,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 180,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 1,
+    "text": "shore",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 210,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 216,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "every",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 222,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "every",
+    "stress": false
+   },
+   {
+    "on": 228,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "sunday",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 234,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "sunday",
+    "stress": true
+   },
+   {
+    "on": 240,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "mary",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 246,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "mary",
+    "stress": false
+   },
+   {
+    "on": 252,
+    "dur": 18,
+    "midi": 60,
+    "sec": "Verse 1",
+    "line": 2,
+    "text": "bell",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 282,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "would",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 288,
+    "dur": 12,
+    "midi": 60,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "take",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 300,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 306,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "oars",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 318,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "once",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 324,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 3,
+    "text": "more",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 354,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 360,
+    "dur": 9,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "rowed",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 369,
+    "dur": 3,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "it",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 372,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "as",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 378,
+    "dur": 9,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 387,
+    "dur": 3,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "girl",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 390,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "of",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 396,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 4,
+    "text": "ten",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 426,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 432,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "father",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 444,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "father",
+    "stress": false
+   },
+   {
+    "on": 450,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "at",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 462,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 468,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 5,
+    "text": "bow",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 498,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 504,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "rowed",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 510,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "it",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 516,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 522,
+    "dur": 9,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 531,
+    "dur": 3,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "wedding",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 534,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "wedding",
+    "stress": false
+   },
+   {
+    "on": 540,
+    "dur": 18,
+    "midi": 67,
+    "sec": "Verse 1",
+    "line": 6,
+    "text": "dress",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 570,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 576,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 588,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "is",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 594,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "rowing",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 606,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "rowing",
+    "stress": false
+   },
+   {
+    "on": 612,
+    "dur": 18,
+    "midi": 59,
+    "sec": "Verse 1",
+    "line": 7,
+    "text": "now",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 642,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "they",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 648,
+    "dur": 12,
+    "midi": 62,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "buried",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 660,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "buried",
+    "stress": false
+   },
+   {
+    "on": 666,
+    "dur": 12,
+    "midi": 59,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "tom",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 678,
+    "dur": 6,
+    "midi": 57,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "beside",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 684,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "beside",
+    "stress": true
+   },
+   {
+    "on": 690,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 696,
+    "dur": 24,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 0,
+    "text": "door",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 732,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 738,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "year",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 744,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 750,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "mill",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 756,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "shut",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 768,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 1,
+    "text": "down",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 798,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 804,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "one",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 810,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "by",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 816,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "one",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 822,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 828,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "faithful",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 834,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "faithful",
+    "stress": false
+   },
+   {
+    "on": 840,
+    "dur": 18,
+    "midi": 60,
+    "sec": "Verse 2",
+    "line": 2,
+    "text": "went",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 870,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 876,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "churches",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 882,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "churches",
+    "stress": false
+   },
+   {
+    "on": 888,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 894,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 900,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 3,
+    "text": "town",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 924,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 936,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "preacher",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 948,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "preacher",
+    "stress": false
+   },
+   {
+    "on": 954,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "came",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 966,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 972,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "second",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 978,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "second",
+    "stress": false
+   },
+   {
+    "on": 984,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 4,
+    "text": "week",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1014,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1020,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "then",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1026,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "he",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1044,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "came",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1050,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "no",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1056,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 5,
+    "text": "more",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1086,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "so",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1092,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "mary",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1098,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "mary",
+    "stress": false
+   },
+   {
+    "on": 1104,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "reads",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1110,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1116,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "lesson",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1122,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "lesson",
+    "stress": false
+   },
+   {
+    "on": 1128,
+    "dur": 18,
+    "midi": 67,
+    "sec": "Verse 2",
+    "line": 6,
+    "text": "out",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1158,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1164,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "tom",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1170,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1176,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1182,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1188,
+    "dur": 18,
+    "midi": 59,
+    "sec": "Verse 2",
+    "line": 7,
+    "text": "shore",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1218,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1224,
+    "dur": 9,
+    "midi": 59,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "rowed",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1233,
+    "dur": 3,
+    "midi": 57,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "through",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1236,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "fog",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1242,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1248,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "summer",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1254,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "summer",
+    "stress": false
+   },
+   {
+    "on": 1260,
+    "dur": 18,
+    "midi": 60,
+    "sec": "Verse 3",
+    "line": 0,
+    "text": "storms",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1290,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "with",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1296,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "thunder",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1308,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "thunder",
+    "stress": false
+   },
+   {
+    "on": 1314,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "overhead",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1326,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "overhead",
+    "stress": false
+   },
+   {
+    "on": 1332,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 1,
+    "text": "overhead",
+    "stress": true
+   },
+   {
+    "on": 1362,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1368,
+    "dur": 9,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "every",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1377,
+    "dur": 3,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "every",
+    "stress": false
+   },
+   {
+    "on": 1380,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "winter",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1386,
+    "dur": 9,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "winter",
+    "stress": false
+   },
+   {
+    "on": 1395,
+    "dur": 3,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "when",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1398,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "it",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1404,
+    "dur": 18,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 2,
+    "text": "froze",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1434,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1440,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "prayed",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1446,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "at",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1452,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "home",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1458,
+    "dur": 18,
+    "midi": 57,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "instead",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1476,
+    "dur": 18,
+    "midi": 57,
+    "sec": "Verse 3",
+    "line": 3,
+    "text": "instead",
+    "stress": true
+   },
+   {
+    "on": 1506,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1512,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "watched",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1518,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1524,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "island",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1530,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "island",
+    "stress": false
+   },
+   {
+    "on": 1536,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "from",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1542,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1548,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 3",
+    "line": 4,
+    "text": "porch",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1578,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1584,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "steeple",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1590,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "steeple",
+    "stress": false
+   },
+   {
+    "on": 1596,
+    "dur": 18,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1614,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1620,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 3",
+    "line": 5,
+    "text": "white",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1650,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1656,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "lit",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1662,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1668,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "candle",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1674,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "candle",
+    "stress": false
+   },
+   {
+    "on": 1680,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1686,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1692,
+    "dur": 12,
+    "midi": 62,
+    "sec": "Verse 3",
+    "line": 6,
+    "text": "glass",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1716,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "so",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1728,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "tom",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1734,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "could",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1746,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "see",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1758,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1764,
+    "dur": 12,
+    "midi": 59,
+    "sec": "Verse 3",
+    "line": 7,
+    "text": "light",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1788,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "this",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1800,
+    "dur": 12,
+    "midi": 62,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "year",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1812,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1818,
+    "dur": 12,
+    "midi": 59,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "hands",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1830,
+    "dur": 6,
+    "midi": 57,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "won't",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1836,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "hold",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1842,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1848,
+    "dur": 24,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 0,
+    "text": "oars",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1884,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1890,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "boy",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1902,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "has",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1908,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "sold",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1914,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1920,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 1,
+    "text": "boat",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1950,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "he",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1956,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "says",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1962,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "it's",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1968,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "time",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1974,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1980,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "let",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 1986,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "it",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 1992,
+    "dur": 18,
+    "midi": 60,
+    "sec": "Verse 4",
+    "line": 2,
+    "text": "go",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2022,
+    "dur": 12,
+    "midi": 60,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2034,
+    "dur": 12,
+    "midi": 60,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "buttons",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2046,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "buttons",
+    "stress": false
+   },
+   {
+    "on": 2052,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "up",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2058,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2064,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 3,
+    "text": "coat",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2088,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "but",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2094,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "january",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2100,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "january",
+    "stress": false
+   },
+   {
+    "on": 2106,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "january",
+    "stress": true
+   },
+   {
+    "on": 2118,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "january",
+    "stress": false
+   },
+   {
+    "on": 2124,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "came",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2130,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2136,
+    "dur": 24,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 4,
+    "text": "hard",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2172,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2178,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "froze",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2190,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2196,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "lake",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2202,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2208,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 5,
+    "text": "stone",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2238,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2244,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "sunday",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2250,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "sunday",
+    "stress": true
+   },
+   {
+    "on": 2256,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "came",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2262,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "up",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2268,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "blue",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2274,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2280,
+    "dur": 24,
+    "midi": 67,
+    "sec": "Verse 4",
+    "line": 6,
+    "text": "still",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2316,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2322,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "mary",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2334,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "mary",
+    "stress": false
+   },
+   {
+    "on": 2340,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "went",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2346,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "alone",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2352,
+    "dur": 18,
+    "midi": 59,
+    "sec": "Verse 4",
+    "line": 7,
+    "text": "alone",
+    "stress": true
+   },
+   {
+    "on": 2382,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "she",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2388,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "walked",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2394,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "out",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2400,
+    "dur": 6,
+    "midi": 59,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "on",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2406,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2412,
+    "dur": 3,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "frozen",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2415,
+    "dur": 3,
+    "midi": 62,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "frozen",
+    "stress": false
+   },
+   {
+    "on": 2418,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 0,
+    "text": "lake",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2442,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "a",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2448,
+    "dur": 18,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "mile",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2466,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "out",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2472,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "from",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2478,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2484,
+    "dur": 18,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 1,
+    "text": "shore",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2514,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2520,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "ice",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2532,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "was",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2538,
+    "dur": 12,
+    "midi": 62,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "singing",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2550,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "singing",
+    "stress": false
+   },
+   {
+    "on": 2556,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "under",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2562,
+    "dur": 6,
+    "midi": 62,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "under",
+    "stress": false
+   },
+   {
+    "on": 2568,
+    "dur": 12,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 2,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2592,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "like",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2598,
+    "dur": 6,
+    "midi": 60,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "no",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2604,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "one",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2610,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "heard",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2622,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "before",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2628,
+    "dur": 12,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 3,
+    "text": "before",
+    "stress": true
+   },
+   {
+    "on": 2652,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2658,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "boy",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2664,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "came",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2670,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "running",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2676,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "running",
+    "stress": false
+   },
+   {
+    "on": 2688,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "to",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2694,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2700,
+    "dur": 12,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 4,
+    "text": "bank",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2724,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2736,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "stood",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2748,
+    "dur": 12,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "there",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2760,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "in",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2766,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2772,
+    "dur": 18,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 5,
+    "text": "cold",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2802,
+    "dur": 6,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "he",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2808,
+    "dur": 12,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "saw",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2820,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "her",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2826,
+    "dur": 6,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "pull",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2832,
+    "dur": 12,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2844,
+    "dur": 6,
+    "midi": 64,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "steeple",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2850,
+    "dur": 6,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "steeple",
+    "stress": false
+   },
+   {
+    "on": 2856,
+    "dur": 12,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 6,
+    "text": "rope",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2880,
+    "dur": 9,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "and",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2889,
+    "dur": 3,
+    "midi": 66,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "heard",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2892,
+    "dur": 6,
+    "midi": 71,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "the",
+    "stress": false,
+    "word_start": true
+   },
+   {
+    "on": 2898,
+    "dur": 12,
+    "midi": 69,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "old",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2910,
+    "dur": 6,
+    "midi": 74,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "bell",
+    "stress": true,
+    "word_start": true
+   },
+   {
+    "on": 2916,
+    "dur": 24,
+    "midi": 67,
+    "sec": "Verse 5",
+    "line": 7,
+    "text": "toll",
+    "stress": true,
+    "word_start": true
+   }
+  ],
+  "stressed_on_beat": 0.6541353383458647
+ },
+ "spec": {
+  "title": "The Island Church",
+  "metre": "6/8",
+  "seed": 1,
+  "scale": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   9,
+   11
+  ],
+  "scale_by": {},
+  "chords": {
+   "G": [
+    2,
+    7,
+    11
+   ],
+   "C": [
+    0,
+    4,
+    7
+   ],
+   "D": [
+    2,
+    6,
+    9
+   ],
+   "Am": [
+    0,
+    4,
+    9
+   ],
+   "Em": [
+    4,
+    7,
+    11
+   ]
+  },
+  "form": [
+   [
+    "Intro",
+    [
+     "G",
+     "G"
+    ]
+   ],
+   [
+    "Verse 1",
+    [
+     "G",
+     "C",
+     "G",
+     "D",
+     "G",
+     "C",
+     "Am",
+     "D",
+     "Em",
+     "C",
+     "G",
+     "D",
+     "C",
+     "G",
+     "D",
+     "G"
+    ]
+   ],
+   [
+    "Verse 2",
+    [
+     "G",
+     "C",
+     "G",
+     "D",
+     "G",
+     "C",
+     "Am",
+     "D",
+     "Em",
+     "C",
+     "G",
+     "D",
+     "C",
+     "G",
+     "D",
+     "G"
+    ]
+   ],
+   [
+    "Verse 3",
+    [
+     "G",
+     "C",
+     "G",
+     "D",
+     "G",
+     "C",
+     "Am",
+     "D",
+     "Em",
+     "C",
+     "G",
+     "D",
+     "C",
+     "G",
+     "D",
+     "G"
+    ]
+   ],
+   [
+    "Verse 4",
+    [
+     "G",
+     "C",
+     "G",
+     "D",
+     "G",
+     "C",
+     "Am",
+     "D",
+     "Em",
+     "C",
+     "G",
+     "D",
+     "C",
+     "G",
+     "D",
+     "G"
+    ]
+   ],
+   [
+    "Verse 5",
+    [
+     "G",
+     "C",
+     "G",
+     "D",
+     "G",
+     "C",
+     "Am",
+     "D",
+     "Em",
+     "C",
+     "G",
+     "D",
+     "C",
+     "G",
+     "D",
+     "G"
+    ]
+   ],
+   [
+    "Outro",
+    [
+     "G",
+     "G"
+    ]
+   ]
+  ],
+  "sung": [
+   [
+    "Verse 1",
+    "Verse",
+    [
+     [
+      [
+       "there's",
+       true
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       "church",
+       true
+      ],
+      [
+       "out",
+       true
+      ],
+      [
+       "on",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "island",
+       true
+      ],
+      [
+       "island",
+       false
+      ]
+     ],
+     [
+      [
+       "a",
+       false
+      ],
+      [
+       "mile",
+       true
+      ],
+      [
+       "out",
+       true
+      ],
+      [
+       "from",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "shore",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "every",
+       true
+      ],
+      [
+       "every",
+       false
+      ],
+      [
+       "sunday",
+       true
+      ],
+      [
+       "sunday",
+       true
+      ],
+      [
+       "mary",
+       true
+      ],
+      [
+       "mary",
+       false
+      ],
+      [
+       "bell",
+       true
+      ]
+     ],
+     [
+      [
+       "would",
+       false
+      ],
+      [
+       "take",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "oars",
+       true
+      ],
+      [
+       "once",
+       true
+      ],
+      [
+       "more",
+       true
+      ]
+     ],
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "rowed",
+       true
+      ],
+      [
+       "it",
+       false
+      ],
+      [
+       "as",
+       false
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       "girl",
+       true
+      ],
+      [
+       "of",
+       false
+      ],
+      [
+       "ten",
+       true
+      ]
+     ],
+     [
+      [
+       "her",
+       false
+      ],
+      [
+       "father",
+       true
+      ],
+      [
+       "father",
+       false
+      ],
+      [
+       "at",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "bow",
+       true
+      ]
+     ],
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "rowed",
+       true
+      ],
+      [
+       "it",
+       false
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "her",
+       false
+      ],
+      [
+       "wedding",
+       true
+      ],
+      [
+       "wedding",
+       false
+      ],
+      [
+       "dress",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "she",
+       false
+      ],
+      [
+       "is",
+       false
+      ],
+      [
+       "rowing",
+       true
+      ],
+      [
+       "rowing",
+       false
+      ],
+      [
+       "now",
+       false
+      ]
+     ]
+    ]
+   ],
+   [
+    "Verse 2",
+    "Verse",
+    [
+     [
+      [
+       "they",
+       false
+      ],
+      [
+       "buried",
+       true
+      ],
+      [
+       "buried",
+       false
+      ],
+      [
+       "tom",
+       true
+      ],
+      [
+       "beside",
+       false
+      ],
+      [
+       "beside",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "door",
+       true
+      ]
+     ],
+     [
+      [
+       "the",
+       false
+      ],
+      [
+       "year",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "mill",
+       true
+      ],
+      [
+       "shut",
+       true
+      ],
+      [
+       "down",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "one",
+       false
+      ],
+      [
+       "by",
+       false
+      ],
+      [
+       "one",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "faithful",
+       true
+      ],
+      [
+       "faithful",
+       false
+      ],
+      [
+       "went",
+       true
+      ]
+     ],
+     [
+      [
+       "to",
+       false
+      ],
+      [
+       "churches",
+       true
+      ],
+      [
+       "churches",
+       false
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "town",
+       true
+      ]
+     ],
+     [
+      [
+       "the",
+       false
+      ],
+      [
+       "preacher",
+       true
+      ],
+      [
+       "preacher",
+       false
+      ],
+      [
+       "came",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "second",
+       true
+      ],
+      [
+       "second",
+       false
+      ],
+      [
+       "week",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "then",
+       false
+      ],
+      [
+       "he",
+       false
+      ],
+      [
+       "came",
+       true
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       "more",
+       true
+      ]
+     ],
+     [
+      [
+       "so",
+       false
+      ],
+      [
+       "mary",
+       true
+      ],
+      [
+       "mary",
+       false
+      ],
+      [
+       "reads",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "lesson",
+       true
+      ],
+      [
+       "lesson",
+       false
+      ],
+      [
+       "out",
+       true
+      ]
+     ],
+     [
+      [
+       "to",
+       false
+      ],
+      [
+       "tom",
+       true
+      ],
+      [
+       "and",
+       false
+      ],
+      [
+       "to",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "shore",
+       true
+      ]
+     ]
+    ]
+   ],
+   [
+    "Verse 3",
+    "Verse",
+    [
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "rowed",
+       true
+      ],
+      [
+       "through",
+       false
+      ],
+      [
+       "fog",
+       true
+      ],
+      [
+       "and",
+       false
+      ],
+      [
+       "summer",
+       true
+      ],
+      [
+       "summer",
+       false
+      ],
+      [
+       "storms",
+       true
+      ]
+     ],
+     [
+      [
+       "with",
+       false
+      ],
+      [
+       "thunder",
+       true
+      ],
+      [
+       "thunder",
+       false
+      ],
+      [
+       "overhead",
+       true
+      ],
+      [
+       "overhead",
+       false
+      ],
+      [
+       "overhead",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "every",
+       true
+      ],
+      [
+       "every",
+       false
+      ],
+      [
+       "winter",
+       true
+      ],
+      [
+       "winter",
+       false
+      ],
+      [
+       "when",
+       false
+      ],
+      [
+       "it",
+       false
+      ],
+      [
+       "froze",
+       true
+      ]
+     ],
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "prayed",
+       true
+      ],
+      [
+       "at",
+       false
+      ],
+      [
+       "home",
+       true
+      ],
+      [
+       "instead",
+       true
+      ],
+      [
+       "instead",
+       true
+      ]
+     ],
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "watched",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "island",
+       true
+      ],
+      [
+       "island",
+       false
+      ],
+      [
+       "from",
+       false
+      ],
+      [
+       "her",
+       false
+      ],
+      [
+       "porch",
+       true
+      ]
+     ],
+     [
+      [
+       "a",
+       false
+      ],
+      [
+       "steeple",
+       true
+      ],
+      [
+       "steeple",
+       false
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "white",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "lit",
+       true
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       "candle",
+       true
+      ],
+      [
+       "candle",
+       false
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "glass",
+       true
+      ]
+     ],
+     [
+      [
+       "so",
+       false
+      ],
+      [
+       "tom",
+       true
+      ],
+      [
+       "could",
+       false
+      ],
+      [
+       "see",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "light",
+       true
+      ]
+     ]
+    ]
+   ],
+   [
+    "Verse 4",
+    "Verse",
+    [
+     [
+      [
+       "this",
+       false
+      ],
+      [
+       "year",
+       true
+      ],
+      [
+       "her",
+       false
+      ],
+      [
+       "hands",
+       true
+      ],
+      [
+       "won't",
+       true
+      ],
+      [
+       "hold",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "oars",
+       true
+      ]
+     ],
+     [
+      [
+       "her",
+       false
+      ],
+      [
+       "boy",
+       true
+      ],
+      [
+       "has",
+       false
+      ],
+      [
+       "sold",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "boat",
+       true
+      ]
+     ],
+     [
+      [
+       "he",
+       false
+      ],
+      [
+       "says",
+       true
+      ],
+      [
+       "it's",
+       true
+      ],
+      [
+       "time",
+       true
+      ],
+      [
+       "to",
+       false
+      ],
+      [
+       "let",
+       true
+      ],
+      [
+       "it",
+       false
+      ],
+      [
+       "go",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "buttons",
+       true
+      ],
+      [
+       "buttons",
+       false
+      ],
+      [
+       "up",
+       true
+      ],
+      [
+       "her",
+       false
+      ],
+      [
+       "coat",
+       true
+      ]
+     ],
+     [
+      [
+       "but",
+       false
+      ],
+      [
+       "january",
+       true
+      ],
+      [
+       "january",
+       false
+      ],
+      [
+       "january",
+       true
+      ],
+      [
+       "january",
+       false
+      ],
+      [
+       "came",
+       true
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "hard",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "froze",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "lake",
+       true
+      ],
+      [
+       "to",
+       false
+      ],
+      [
+       "stone",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "sunday",
+       true
+      ],
+      [
+       "sunday",
+       true
+      ],
+      [
+       "came",
+       true
+      ],
+      [
+       "up",
+       true
+      ],
+      [
+       "blue",
+       true
+      ],
+      [
+       "and",
+       false
+      ],
+      [
+       "still",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "mary",
+       true
+      ],
+      [
+       "mary",
+       false
+      ],
+      [
+       "went",
+       true
+      ],
+      [
+       "alone",
+       false
+      ],
+      [
+       "alone",
+       true
+      ]
+     ]
+    ]
+   ],
+   [
+    "Verse 5",
+    "Verse",
+    [
+     [
+      [
+       "she",
+       false
+      ],
+      [
+       "walked",
+       true
+      ],
+      [
+       "out",
+       true
+      ],
+      [
+       "on",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "frozen",
+       true
+      ],
+      [
+       "frozen",
+       false
+      ],
+      [
+       "lake",
+       true
+      ]
+     ],
+     [
+      [
+       "a",
+       false
+      ],
+      [
+       "mile",
+       true
+      ],
+      [
+       "out",
+       true
+      ],
+      [
+       "from",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "shore",
+       true
+      ]
+     ],
+     [
+      [
+       "the",
+       false
+      ],
+      [
+       "ice",
+       true
+      ],
+      [
+       "was",
+       false
+      ],
+      [
+       "singing",
+       true
+      ],
+      [
+       "singing",
+       false
+      ],
+      [
+       "under",
+       true
+      ],
+      [
+       "under",
+       false
+      ],
+      [
+       "her",
+       false
+      ]
+     ],
+     [
+      [
+       "like",
+       true
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       "one",
+       false
+      ],
+      [
+       "heard",
+       true
+      ],
+      [
+       "before",
+       false
+      ],
+      [
+       "before",
+       true
+      ]
+     ],
+     [
+      [
+       "her",
+       false
+      ],
+      [
+       "boy",
+       true
+      ],
+      [
+       "came",
+       true
+      ],
+      [
+       "running",
+       true
+      ],
+      [
+       "running",
+       false
+      ],
+      [
+       "to",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "bank",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "stood",
+       true
+      ],
+      [
+       "there",
+       false
+      ],
+      [
+       "in",
+       false
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "cold",
+       true
+      ]
+     ],
+     [
+      [
+       "he",
+       false
+      ],
+      [
+       "saw",
+       true
+      ],
+      [
+       "her",
+       false
+      ],
+      [
+       "pull",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "steeple",
+       true
+      ],
+      [
+       "steeple",
+       false
+      ],
+      [
+       "rope",
+       true
+      ]
+     ],
+     [
+      [
+       "and",
+       false
+      ],
+      [
+       "heard",
+       true
+      ],
+      [
+       "the",
+       false
+      ],
+      [
+       "old",
+       true
+      ],
+      [
+       "bell",
+       true
+      ],
+      [
+       "toll",
+       true
+      ]
+     ]
+    ]
+   ]
+  ],
+  "slots": {
+   "Verse 1": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 3": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 4": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "Verse 5": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "how": {
+   "Verse 2:0": [
+    "again",
+    "Verse 1",
+    0
+   ],
+   "Verse 2:1": [
+    "again",
+    "Verse 1",
+    1
+   ],
+   "Verse 2:2": [
+    "again",
+    "Verse 1",
+    2
+   ],
+   "Verse 2:3": [
+    "again",
+    "Verse 1",
+    3
+   ],
+   "Verse 2:4": [
+    "again",
+    "Verse 1",
+    4
+   ],
+   "Verse 2:5": [
+    "again",
+    "Verse 1",
+    5
+   ],
+   "Verse 2:6": [
+    "again",
+    "Verse 1",
+    6
+   ],
+   "Verse 2:7": [
+    "again",
+    "Verse 1",
+    7
+   ],
+   "Verse 3:0": [
+    "again",
+    "Verse 1",
+    0
+   ],
+   "Verse 3:1": [
+    "again",
+    "Verse 1",
+    1
+   ],
+   "Verse 3:2": [
+    "again",
+    "Verse 1",
+    2
+   ],
+   "Verse 3:3": [
+    "again",
+    "Verse 1",
+    3
+   ],
+   "Verse 3:4": [
+    "again",
+    "Verse 1",
+    4
+   ],
+   "Verse 3:5": [
+    "again",
+    "Verse 1",
+    5
+   ],
+   "Verse 3:6": [
+    "again",
+    "Verse 1",
+    6
+   ],
+   "Verse 3:7": [
+    "again",
+    "Verse 1",
+    7
+   ],
+   "Verse 4:0": [
+    "again",
+    "Verse 1",
+    0
+   ],
+   "Verse 4:1": [
+    "again",
+    "Verse 1",
+    1
+   ],
+   "Verse 4:2": [
+    "again",
+    "Verse 1",
+    2
+   ],
+   "Verse 4:3": [
+    "again",
+    "Verse 1",
+    3
+   ],
+   "Verse 4:4": [
+    "again",
+    "Verse 1",
+    4
+   ],
+   "Verse 4:5": [
+    "again",
+    "Verse 1",
+    5
+   ],
+   "Verse 4:6": [
+    "again",
+    "Verse 1",
+    6
+   ],
+   "Verse 4:7": [
+    "again",
+    "Verse 1",
+    7
+   ],
+   "Verse 5:0": [
+    "again",
+    "Verse 1",
+    0
+   ],
+   "Verse 5:1": [
+    "copy",
+    "Verse 1",
+    1
+   ],
+   "Verse 5:2": [
+    "again",
+    "Verse 1",
+    2
+   ],
+   "Verse 5:3": [
+    "again",
+    "Verse 1",
+    3
+   ],
+   "Verse 5:4": [
+    "again",
+    "Verse 1",
+    4
+   ],
+   "Verse 5:5": [
+    "again",
+    "Verse 1",
+    5
+   ],
+   "Verse 5:6": [
+    "again",
+    "Verse 1",
+    6
+   ]
+  },
+  "registers": {
+   "Verse 1": [
+    62,
+    57,
+    69
+   ],
+   "Verse": [
+    62,
+    57,
+    69
+   ],
+   "Verse 2": [
+    62,
+    57,
+    69
+   ],
+   "Verse 3": [
+    62,
+    57,
+    69
+   ],
+   "Verse 4": [
+    62,
+    57,
+    69
+   ],
+   "Verse 5": [
+    62,
+    57,
+    69
+   ],
+   "Chorus": [
+    62,
+    57,
+    69
+   ],
+   "Bridge": [
+    62,
+    57,
+    69
+   ],
+   "Verse 5:7": [
+    62,
+    57,
+    74
+   ]
+  },
+  "line_rules": {
+   "Verse 1:7": {
+    "pin": {
+     "5": 59
+    }
+   },
+   "Verse 5:7": {
+    "pin": {
+     "5": 67,
+     "4": 74
+    }
+   }
+  },
+  "gaps": {},
+  "first_draw": [],
+  "gates": [
+   {
+    "type": "summit",
+    "name": "the summit",
+    "at": [
+     "Verse 5",
+     7,
+     4
+    ]
+   }
+  ],
+  "clash_rule": true,
+  "again_own": 4.0,
+  "lean": false,
+  "directed": false,
+  "turns": false,
+  "formula_share": 0.0,
+  "hook_leap": true,
+  "line_deaths": true,
+  "caesura": {},
+  "end_hold": 12,
+  "summit": [
+   "Verse 5",
+   7,
+   4
+  ],
+  "summit_pinned": true,
+  "answer_room": {
+   "Verse 3:0": 36,
+   "Verse 3:1": 36,
+   "Verse 3:2": 36,
+   "Verse 3:3": 36,
+   "Verse 3:4": 36,
+   "Verse 3:5": 36,
+   "Verse 3:6": 36,
+   "Verse 3:7": 36
+  },
+  "answer_after": {
+   "Verse 3:0": 54,
+   "Verse 3:1": 54,
+   "Verse 3:2": 54,
+   "Verse 3:3": 54,
+   "Verse 3:4": 54,
+   "Verse 3:5": 54,
+   "Verse 3:6": 54,
+   "Verse 3:7": 54
+  },
+  "keep_pool": true
+ },
+ "key": {
+  "key": "G",
+  "tonic_midi": 67,
+  "mode": "major",
+  "turns": []
+ },
+ "bpm": 56,
+ "design_judge": {
+  "living": 963,
+  "dropped": 963,
+  "no_build_passed": true,
+  "reasons": {
+   "the old search's death: the peak on an unstressed syllable": 941,
+   "the old search's death: a line that stays within a tone": 10,
+   "the old search's death: 17 lines end their last stress off the beat": 6,
+   "the old search's death: 18 lines end their last stress off the beat": 3,
+   "the old search's death: 16 lines end their last stress off the beat": 2,
+   "the old search's death: 15 lines end their last stress off the beat": 1
+  }
+ },
+ "parts": {
+  "acoustic guitar": [
+   {
+    "on": 0,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 6,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 12,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 18,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 24,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 30,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 36,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 42,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 48,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 54,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 60,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 66,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Intro",
+    "job": "figure"
+   },
+   {
+    "on": 72,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 78,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 84,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 90,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 96,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 102,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 108,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 114,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 120,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 126,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 132,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 138,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 144,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 150,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 156,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 162,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 168,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 174,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 180,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 186,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 192,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 198,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 204,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 210,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 216,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 222,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 228,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 234,
+    "dur": 6,
+    "p": [
+     47
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 240,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 246,
+    "dur": 6,
+    "p": [
+     47
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 252,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 258,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 264,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 270,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 276,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 282,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 288,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 294,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 300,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 306,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 312,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 318,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 324,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 330,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 336,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 342,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 348,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 354,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 360,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 366,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 372,
+    "dur": 6,
+    "p": [
+     47
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 378,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 384,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 390,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 396,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 402,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 408,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 414,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 420,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 426,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 432,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 438,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 444,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 450,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 456,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 462,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 468,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 474,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 480,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 486,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 492,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 498,
+    "dur": 6,
+    "p": [
+     54
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 504,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 510,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 516,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 522,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 528,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 534,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 540,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 546,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 552,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 558,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 564,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 570,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 576,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 582,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 588,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 594,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 600,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 606,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 612,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 618,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 624,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 630,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 636,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 642,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 1",
+    "job": "figure"
+   },
+   {
+    "on": 648,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 654,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 660,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 666,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 672,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 678,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 684,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 690,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 696,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 702,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 708,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 714,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 720,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 726,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 732,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 738,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 744,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 750,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 756,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 762,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 768,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 774,
+    "dur": 6,
+    "p": [
+     54
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 780,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 786,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 792,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 798,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 804,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 810,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 816,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 822,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 828,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 834,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 840,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 846,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 852,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 858,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 864,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 870,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 876,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 882,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 888,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 894,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 900,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 906,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 912,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 918,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 924,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 930,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 936,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 942,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 948,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 954,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 960,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 966,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 972,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 978,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 984,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 990,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 996,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1002,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1008,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1014,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1020,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1026,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1032,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1038,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1044,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1050,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1056,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1062,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1068,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1074,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1080,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1086,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1092,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1098,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1104,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1110,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1116,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1122,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1128,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1134,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1140,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1146,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1152,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1158,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1164,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1170,
+    "dur": 6,
+    "p": [
+     54
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1176,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1182,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1188,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1194,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1200,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1206,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1212,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1218,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 2",
+    "job": "figure"
+   },
+   {
+    "on": 1224,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1230,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1236,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1242,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1248,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1254,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1260,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1266,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1272,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1278,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1284,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1290,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1296,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1302,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1308,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1314,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1320,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1326,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1332,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1338,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1344,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1350,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1356,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1362,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1368,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1374,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1380,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1386,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1392,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1398,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1404,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1410,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1416,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1422,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1428,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1434,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1440,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1446,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1452,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1458,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1464,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1470,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1476,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1482,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1488,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1494,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1500,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1506,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1512,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1518,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1524,
+    "dur": 6,
+    "p": [
+     47
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1530,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1536,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1542,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1548,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1554,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1560,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1566,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1572,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1578,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1584,
+    "dur": 6,
+    "p": [
+     38
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1590,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1596,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1602,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1608,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1614,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1620,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1626,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1632,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1638,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1644,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1650,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1656,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1662,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1668,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1674,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1680,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1686,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1692,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1698,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1704,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1710,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1716,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1722,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1728,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1734,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1740,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1746,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1752,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1758,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1764,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1770,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1776,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1782,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1788,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1794,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 3",
+    "job": "figure"
+   },
+   {
+    "on": 1800,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1806,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1812,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1818,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1824,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1830,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1836,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1842,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1848,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1854,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1860,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1866,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1872,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1878,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1884,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1890,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1896,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1902,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1908,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1914,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1920,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1926,
+    "dur": 6,
+    "p": [
+     54
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1932,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1938,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1944,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1950,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1956,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1962,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1968,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1974,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1980,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1986,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1992,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 1998,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2004,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2010,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2016,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2022,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2028,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2034,
+    "dur": 6,
+    "p": [
+     45
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2040,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2046,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2052,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2058,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2064,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2070,
+    "dur": 6,
+    "p": [
+     54
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2076,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2082,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2088,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2094,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2100,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2106,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2112,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2118,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2124,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2130,
+    "dur": 6,
+    "p": [
+     52
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2136,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2142,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2148,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2154,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2160,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2166,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2172,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2178,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2184,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2190,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2196,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2202,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2208,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2214,
+    "dur": 6,
+    "p": [
+     66
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2220,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2226,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2232,
+    "dur": 6,
+    "p": [
+     48
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2238,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2244,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2250,
+    "dur": 6,
+    "p": [
+     64
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2256,
+    "dur": 6,
+    "p": [
+     60
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2262,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2268,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2274,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2280,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2286,
+    "dur": 6,
+    "p": [
+     59
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2292,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2298,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2304,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2310,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2316,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2322,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2328,
+    "dur": 6,
+    "p": [
+     62
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2334,
+    "dur": 6,
+    "p": [
+     57
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2340,
+    "dur": 6,
+    "p": [
+     43
+    ],
+    "vel": 60,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2346,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2352,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2358,
+    "dur": 6,
+    "p": [
+     47
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2364,
+    "dur": 6,
+    "p": [
+     55
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2370,
+    "dur": 6,
+    "p": [
+     50
+    ],
+    "vel": 52,
+    "sec": "Verse 4",
+    "job": "figure"
+   },
+   {
+    "on": 2376,
+    "dur": 36,
+    "p": [
+     50,
+     55,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2412,
+    "dur": 36,
+    "p": [
+     43,
+     52,
+     55
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2448,
+    "dur": 36,
+    "p": [
+     50,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2484,
+    "dur": 36,
+    "p": [
+     50,
+     57,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2520,
+    "dur": 36,
+    "p": [
+     50,
+     55,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2556,
+    "dur": 36,
+    "p": [
+     43,
+     52,
+     55
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2592,
+    "dur": 36,
+    "p": [
+     45,
+     52,
+     57
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2628,
+    "dur": 36,
+    "p": [
+     50,
+     57,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2664,
+    "dur": 36,
+    "p": [
+     52,
+     55,
+     59
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2700,
+    "dur": 36,
+    "p": [
+     48,
+     52,
+     55,
+     60
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2736,
+    "dur": 36,
+    "p": [
+     50,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2772,
+    "dur": 36,
+    "p": [
+     50,
+     54,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2808,
+    "dur": 36,
+    "p": [
+     48,
+     52,
+     55,
+     60
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2844,
+    "dur": 36,
+    "p": [
+     50,
+     55,
+     59
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2880,
+    "dur": 36,
+    "p": [
+     50,
+     57,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2916,
+    "dur": 36,
+    "p": [
+     50,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Verse 5",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2952,
+    "dur": 36,
+    "p": [
+     50,
+     55,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Outro",
+    "job": "chord_on_beats"
+   },
+   {
+    "on": 2988,
+    "dur": 36,
+    "p": [
+     50,
+     55,
+     59,
+     62
+    ],
+    "vel": 54,
+    "sec": "Outro",
+    "job": "chord_on_beats"
+   }
+  ],
+  "cello": [
+   {
+    "on": 648,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 684,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 720,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 756,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 792,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 828,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 864,
+    "dur": 36,
+    "p": [
+     45
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 900,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 936,
+    "dur": 36,
+    "p": [
+     40
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 972,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1008,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1044,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1080,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1116,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1152,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1188,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 2",
+    "job": "root_held"
+   },
+   {
+    "on": 1224,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1260,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1296,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1332,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1368,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1404,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1440,
+    "dur": 36,
+    "p": [
+     45
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1476,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1512,
+    "dur": 36,
+    "p": [
+     40
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1548,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1584,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1620,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1656,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1692,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1728,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1764,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "root_held"
+   },
+   {
+    "on": 1800,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 1836,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 1872,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 1908,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 1944,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 1980,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2016,
+    "dur": 36,
+    "p": [
+     45
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2052,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2088,
+    "dur": 36,
+    "p": [
+     40
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2124,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2160,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2196,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2232,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2268,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2304,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2340,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 4",
+    "job": "root_held"
+   },
+   {
+    "on": 2376,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2412,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2448,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2484,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2520,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2556,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2592,
+    "dur": 36,
+    "p": [
+     45
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2628,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2664,
+    "dur": 36,
+    "p": [
+     40
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2700,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2736,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2772,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2808,
+    "dur": 36,
+    "p": [
+     36
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2844,
+    "dur": 36,
+    "p": [
+     43
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2880,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   },
+   {
+    "on": 2916,
+    "dur": 36,
+    "p": [
+     38
+    ],
+    "vel": 56,
+    "sec": "Verse 5",
+    "job": "root_held"
+   }
+  ],
+  "fiddle": [
+   {
+    "on": 1278,
+    "dur": 6,
+    "p": [
+     71
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1284,
+    "dur": 6,
+    "p": [
+     72
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1350,
+    "dur": 6,
+    "p": [
+     76
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1356,
+    "dur": 6,
+    "p": [
+     78
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1422,
+    "dur": 6,
+    "p": [
+     76
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1428,
+    "dur": 6,
+    "p": [
+     76
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1494,
+    "dur": 6,
+    "p": [
+     69
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1500,
+    "dur": 6,
+    "p": [
+     69
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1566,
+    "dur": 6,
+    "p": [
+     79
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1572,
+    "dur": 6,
+    "p": [
+     81
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1638,
+    "dur": 6,
+    "p": [
+     76
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1644,
+    "dur": 6,
+    "p": [
+     81
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1704,
+    "dur": 6,
+    "p": [
+     76
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1710,
+    "dur": 6,
+    "p": [
+     74
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1776,
+    "dur": 6,
+    "p": [
+     78
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   },
+   {
+    "on": 1782,
+    "dur": 6,
+    "p": [
+     71
+    ],
+    "vel": 56,
+    "sec": "Verse 3",
+    "job": "answer"
+   }
+  ]
+ },
+ "parts_honoured": [
+  [
+   "acoustic guitar",
+   "figure",
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ]
+  ],
+  [
+   "acoustic guitar",
+   "chord_on_beats",
+   [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+   ]
+  ],
+  [
+   "cello",
+   "root_held",
+   [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ]
+  ],
+  [
+   "fiddle",
+   "answer",
+   [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  ],
+  [
+   "voice",
+   "parts_mode song",
+   {
+    "moved": 94,
+    "dropped": 17
+   }
+  ]
+ ]
+}
