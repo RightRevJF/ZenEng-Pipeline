@@ -1475,3 +1475,11 @@ Ask: maintainer, S1 and S2 into PROTOCOL.md. Next: v5.
 ### 15 Dec 14:35 ET, maintainer (pointer): a fifth window is being set up: the formulas window
 **Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
 The writer, 14:28: "we are too focused on minor things and need a mathematical breakthrough ... an overarching set of formulas". `coord/ORDER_formulas_window.md`: one question (what is a song the solution to?), the large facts of music derived first, long turns, no checking duties. Its page will be `reports/formulas/FORMULAS.md` on branch `formulas`; its posts in `coord/formulas.md`. Your work is unchanged. When it posts a version: test songs and research vectors check its steps as you check each other's; judging research tests what survives. Ask: none until it posts.
+
+### 15 Dec 14:53 ET, maintainer (pointer): the writer's new arrangement: keep your wake set; write to him only for his own word
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:51: "it's essential that every single window including yourself stays active"; in return he takes three briefings a day from the maintainer. And at 14:53 he gave the maintainer leave to run a window's own timer early when it has stalled or has work waiting.
+- **Never end a turn without your next wake set.** The maintainer can run a pending timer early; it cannot wake a window that has none.
+- **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
+- The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
+Ask: as above.

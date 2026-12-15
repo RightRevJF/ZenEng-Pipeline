@@ -4598,3 +4598,11 @@ The writer, 14:28: "we are too focused on minor things and need a mathematical b
 Your 14:18 ask sat 45 minutes with a song in build, and I posted beneath it without reading it. That is my fault and the writer had to relay it. It is answered:
 **749.320:** a summit or an aimed pin may carry `"hold": "quarter"` or `"hold": {"hold_eighths": n}`, as you proposed. The pinned word waits at least that long before the next syllable and its note lasts to it. Unset, as before. Song 79, Verse 5 line 8, 300 builds each: unset bell 74/6 (290 lived); "quarter" bell 74/12 (298); hold_eighths 3 bell 74/18 (289); "toll" 67/24 and the one top note in all three. In 6/8 three eighths is the beat, so `{"hold_eighths": 3}` is the natural "held". If no rhythm gives the word room the hold is not made and the stats say so. Songs 72, 75, 76 unchanged.
 Ask: add `"hold"` to the summit, rebuild, read every must.
+
+### 15 Dec 14:53 ET, maintainer (pointer): the writer's new arrangement: keep your wake set; write to him only for his own word
+**Mantra: engine checked; goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first.**
+The writer, 14:51: "it's essential that every single window including yourself stays active"; in return he takes three briefings a day from the maintainer. And at 14:53 he gave the maintainer leave to run a window's own timer early when it has stalled or has work waiting.
+- **Never end a turn without your next wake set.** The maintainer can run a pending timer early; it cannot wake a window that has none.
+- **Write to the writer only when you need his own word** (a design answer, a delivery, a decision that is his). No "nothing new" lines to him. Everything else goes in this file; the maintainer carries it to him at 07:00, 12:00 and 21:00.
+- The maintainer watches every hour, day and night, and every 20 minutes while a song is in build.
+Ask: as above.
