@@ -87,10 +87,13 @@ def avoid(notes, regions, sections):
             t = [tonal_cost(notes[last_note[wids[k]]]["midi"], *key_at(last_note[wids[k]], regions)) for k in idx]
             co = sum(a * b for a, b in zip(s, t))
             e = sum(s) * sum(t) / len(idx)
-            per_line.append({"line": line, "CO": co, "E": e})
+            sbar = sum(s) / len(s)
+            coc = sum((a - sbar) * b for a, b in zip(s, t))
+            per_line.append({"line": line, "CO": co, "E": e, "CO_C": coc})
             CO_tot += co
             E_tot += e
-    return {"per_line": per_line, "AVOID": (E_tot - CO_tot) / E_tot if E_tot > 0 else None}
+    return {"per_line": per_line, "AVOID": (E_tot - CO_tot) / E_tot if E_tot > 0 else None,
+            "CO_C": sum(x["CO_C"] for x in per_line)}
 
 
 # ---------------------------------------------------------------------------------------------
@@ -124,7 +127,19 @@ def selftest():
     n2 = _line(words, on_verb, 0)
     n2.insert(6, dict(n2[6], midi=60))      # 'admitted' starts on C, ends on F#
     assert abs(avoid(n2, reg, [[0]])["AVOID"] - a_v) < 1e-12
-    print("selftest: 5 of 5 passed (made-up lines only)")
+    # 6. self-check, 14 Dec: CO_C, the interaction alone. An unstable note on a word of the line's mean
+    #    cost changes CO but not CO_C; moved from a costly word to a cheap one, CO_C falls
+    base = avoid(_line(words, stable, 0), reg, [[0]])
+    S = syntactic_costs(words)
+    mean_s = sum(S) / len(S)
+    k_mean = min(range(len(words)), key=lambda i: abs(S[i] - mean_s))
+    p_mean = stable[:k_mean] + [stable[k_mean] + 1] + stable[k_mean + 1:]
+    m = avoid(_line(words, p_mean, 0), reg, [[0]])
+    assert abs(m["CO_C"] - base["CO_C"]) < 0.25 * abs(m["per_line"][0]["CO"] - base["per_line"][0]["CO"]) + 1e-9, (m, base)
+    v = avoid(_line(words, on_verb, 0), reg, [[0]])["CO_C"]
+    d = avoid(_line(words, on_det, 0), reg, [[0]])["CO_C"]
+    assert d < v, (d, v)
+    print("selftest: 6 of 6 passed (made-up lines only)")
 
 
 if __name__ == "__main__":

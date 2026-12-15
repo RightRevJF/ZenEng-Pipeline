@@ -1,13 +1,13 @@
 I4-a: the setup line before the title's return: the same as before its first arrival, or new
-   same 10   |   new 0   
+   same 12.0   |   new 0.0   
 I4-b: the setup line also used once before another line, or kept for the title alone
-   kept for the title 10   |   also before another line 2   
+   kept for the title 12.0   |   also before another line 2.0   
 I4-c: a longer setup returned verbatim, or a shorter one
-   longer 16   |   shorter 10   
+   longer 16.0   |   shorter 12.0   
 I5-a: same words; the one out-of-key note on 'admitted' (cost 3) or on the next 'the' (cost 0)
-   on 'the' 1.169   |   on 'admitted' 2.978   CO, lower kept
+   on 'the' -0.42   |   on 'admitted' 1.079   CO_C, lower kept
 I5-b: same words; the out-of-key note on 'admitted', or that note brought into the key
-   in key 1.169   |   out of key 2.978   CO, lower kept
+   in key -0.128   |   out of key 1.079   CO_C, lower kept
 I5-c: same notes (F# on the seventh word); the words an object-extracted or a subject-extracted clause
    subject-extracted -0.559   |   object-extracted -0.568   AVOID, higher kept
 I6-a: the same notes, lines drawn at the tune's seams or one note across them

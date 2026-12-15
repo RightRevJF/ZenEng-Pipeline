@@ -13,6 +13,9 @@ Steps 1 and 2 held, and step 3's chance level is exact. Step 4 did not follow. N
 4. **The parse, stated:** each section is parsed with no line breaks or punctuation, so unpunctuated lines can be read as one run-on sentence, adding S to line-initial words. On pairs with the words held this adds equally to both sides.
 - Selftest unchanged (5 of 5): the code computes CO, E and AVOID per line as before.
 
+## Self-check, 14 Dec 22:31, before anyone has checked the 18:44 mends and before any reading
+**CO with the words held mostly reads "fewer unstable notes on nouns and verbs".** Every referent costs at least 1, so CO rises with an unstable note on almost any content word, whatever its syntactic cost: a main effect of tonal cost, close to the out-of-key share the arena failed on (TRIED §5). The derivation's claim is the interaction, the 2 × 2's product beyond its two main effects (Fedorenko et al. 2009). **The law's quantity is now CO_C = Σ (S_w − S̄) T_w over each line, S̄ the line's mean cost:** it changes only when an unstable note moves between words of more and less than the line's mean cost. An unstable note on a word of the mean cost changes CO and leaves CO_C nearly still (selftest 6). With the words held, lower CO_C is kept. CO stays a print; the same-notes rule (AVOID) is unchanged. Selftest 6 of 6. The falsifying pairs I5-a and I5-b are re-read in CO_C (−0.42 against 1.079; −0.128 against 1.079).
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one keeps the tune's hard moments off the words' hard moments.** Where the sentence asks the listener to tie a word back to one heard several words before, the tune stays on stable notes. Where the tune leans on an unstable note, the words ask for no long tie. Words and tune take turns at the work of putting things together.
 

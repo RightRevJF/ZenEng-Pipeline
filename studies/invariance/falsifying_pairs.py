@@ -20,7 +20,7 @@ def i4_pairs():
     O = ([64, 62, 60, 59, 60, 62, 60, 55], [1, 1, 1, 1, 1, 1, 2, 2], None)
     Hk = ([69, 71, 72, 71, 69, 67], [1, 1, 2, 1, 1, 2], ["la", "la", "hold", "on", "to", "me"])
     Vlong = ([60, 62, 64, 62, 60, 64, 67, 65, 64, 62, 60, 64, 67, 69], [1] * 14, None)
-    lead = lambda lines: i4.song_lead(i4._song(lines, t), t)["per"][-1]["lead"]
+    lead = lambda lines: i4.song_lead(i4._song(lines, t), t)["per"][-1]["lead_beats"]
     return [
         ("I4-a", "the setup line before the title's return: the same as before its first arrival, or new",
          ("same", lead([V1, V2, Hk, V1, V2, Hk])), ("new", lead([V1, V2, Hk, V1, V2b, Hk]))),
@@ -36,15 +36,15 @@ def i5_pairs():
     w = "the reporter who the senator attacked admitted the error".split()
     st = [60, 64, 67, 60, 64, 67, 60, 64, 60]
     reg = [(0, 0, "major")]
-    co = lambda p, words=w: sum(x["CO"] for x in i5.avoid(i5._line(words, p, 0), reg, [[0]])["per_line"])
+    co = lambda p, words=w: i5.avoid(i5._line(words, p, 0), reg, [[0]])["CO_C"]
     av = lambda p, words=w: i5.avoid(i5._line(words, p, 0), reg, [[0]])["AVOID"]
     w2 = "the reporter who attacked the senator admitted the error".split()
     return [
         ("I5-a", "same words; the one out-of-key note on 'admitted' (cost 3) or on the next 'the' (cost 0)",
          ("on 'the'", round(co(st[:7] + [66] + st[8:]), 3)), ("on 'admitted'", round(co(st[:6] + [66] + st[7:]), 3)),
-         "CO, lower kept"),
+         "CO_C, lower kept"),
         ("I5-b", "same words; the out-of-key note on 'admitted', or that note brought into the key",
-         ("in key", round(co(st), 3)), ("out of key", round(co(st[:6] + [66] + st[7:]), 3)), "CO, lower kept"),
+         ("in key", round(co(st), 3)), ("out of key", round(co(st[:6] + [66] + st[7:]), 3)), "CO_C, lower kept"),
         ("I5-c", "same notes (F# on the seventh word); the words an object-extracted or a subject-extracted clause",
          ("subject-extracted", round(av(st[:6] + [66] + st[7:], w2), 3)),
          ("object-extracted", round(av(st[:6] + [66] + st[7:], w), 3)), "AVOID, higher kept"),
