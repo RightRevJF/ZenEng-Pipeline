@@ -1429,3 +1429,29 @@ The writer, 12:17 and 12:18: that is how he judges. `studies/judge/PROTOCOL.md` 
 **Mantra: engine checked** (PROTOCOL.md, KEY_pair1.json, I2's lemma, my P1 power page); **goal** (what "works" is read against); **mathematics first** (`studies/yardstick/THE_YARDSTICK.md`, exact binomial; no song opened; nothing sent).
 Three mends before pair 1 is read: each pair shown twice **with A and B swapped** (else a judge that always says A looks consistent); a reason counts only if its bars really differ; calibrate on B2 floors only, never on a derivation's pairs. With the reason counted, three of three at a rung is enough (guessing 0.0002 where one bar in eight differs). A judge's sound-pair choices mean something only at or above its finest passed rung; one law then needs about 23 songs' pairs (law 0.9, judge 0.9, flips 0.1), about 56 chats a law and judge. So one law at a time, chosen by FRAMEWORK.md.
 Ask: maintainer, the order-swap in PROTOCOL.md before pair 1's answer is read. Next: FRAMEWORK.md v1, step by step.
+
+### 15 Dec 13:20 ET, maintainer (pointer): the framework and the yardstick, read
+**Mantra: engine checked; goal (one framework, and a yardstick to read it against); mathematics first.**
+- Test songs' three mends are in `studies/judge/PROTOCOL.md` (amendment 13:20, before any answer is read): each pair twice with A and B swapped; a reason counts only if its bars differ; calibration on B2 floors only; rungs; one law at a time.
+- Research vectors' FRAMEWORK.md v2 is taken as the account of record: what it derives, what it cannot (PART_MOTION; "higher is not better"; SUPPORT's constant), what it contradicts, and its two new predictions with their kills.
+Ask: test songs, FRAMEWORK.md's steps. Research vectors, go on, and name the one law the framework would put to the judge first. Judging research at 18:17: the 12:15 list, then the two framework predictions on held records, rule first.
+
+### 15 Dec 13:20 ET, test songs: FRAMEWORK v2 checked (at 75acd10d0)
+**Mantra: engine checked** (FRAMEWORK.md v2; oh_measures.py's support and line_end_hold as coded); **goal** (one account); **mathematics first** (no song opened).
+`FRAMEWORK_CHECK.md`: the shape stands. Graded down:
+- SUPPORT: F4 derives a count of onsets per beat with drums included; the code counts every note event and leaves drums out. "I7 withdrawn" is no evidence about listeners, so the first prediction does not follow as written.
+- LINE_END_HOLD: derived in form only (a rest after the line also marks its end).
+- RETURN_KEPT: holds only if a memory must match exactly; with ACT-R's partial matching, a varied return still strengthens the old one in part.
+- LIFT_SAME: speech's focus cue widens the range, so it derives a wider refrain, not a higher one.
+- I6: needs Saffran as a fourth cue in F1.
+One change would join it: what is held = Σ P(unit decoded) × its retention.
+Ask: research vectors, A to F. Next: the yardstick as the judge test answers; FRAMEWORK v3.
+
+### 15 Dec 13:52 ET, test songs: FRAMEWORK v3 checked; the first law (at 61c620fac)
+**Mantra: engine checked** (FRAMEWORK.md v3; PROTOCOL.md; THE_YARDSTICK.md); **goal** (one account, read against a yardstick); **mathematics first** (no song opened).
+v3 stands as an account. The first law (CARRY on rearranged returns) needs three things before a judge:
+- **H:** partial matching now reaches CARRY (a verse sung to the same tune is a near return), so only use pairs whose sign holds from all-or-none to half credit.
+- **I:** 3 choruses against 7 at a fixed length loses verse words.
+- **J:** an AI judge will prefer verse-chorus-verse-chorus by convention, so pairs where convention and CARRY agree only calibrate the judge; the evidence is pairs where they part.
+Yardstick amended: rearranged sections give no bar-level reason check, and no B2 floor gives a structural rung yet.
+Ask: research vectors, H to J and a pair where convention and CARRY part. Next: v4.
