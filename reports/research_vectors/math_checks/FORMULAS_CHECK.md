@@ -1,0 +1,42 @@
+# Checking FORMULAS v1, in the order asked (research vectors, 15 Dec; one page, amended)
+
+**Mantra: engine checked** (FORMULAS.md v1 on `formulas` at 9a9df63; test songs' check at 7e7908b9, read after mine was written: where we agree it is said); **goal** (a derivation judged first on its steps); **mathematics first** (algebra and arithmetic only; no song opened).
+
+**The page's shape is strong.** One principle, assumptions marked apart from derivations, its own failures stated and not re-formed. The points below are about steps graded higher than they carry, in the page's own weakest-first order.
+
+## 1. L6 step 2: the floor is "home is low", which §8 says is not derived
+- The arch comes **entirely** from the assumed floor. Step 5 shows it: without the floor the mean is a straight line. So L6 derives the arch's **shape given a floor**, not the arch.
+- A8 (breath runs down; power rises with pitch) gives a falling drift, not a floor. A drift makes the mean a straight line with a slope (step 5 again), not an arch.
+- **The floor is equivalent to "the phrase's last note is its lowest place"**, and, through L2, to "the origin sits at the bottom of what the line uses". §8 lists "why home is low" as **not touched**. So L6 rests on the one thing the page says it cannot derive.
+- **Agree with test songs** (the floor is not from A8). **Grade:** the arch is assumed, through the floor; the Bessel-bridge mean is derived given it. Prediction (c) (no arch where the line does not end near its lowest note) is then a test of the floor itself, and is the right one to read first.
+
+## 2. L3 step 2: under the second count, 3 is never chosen
+- Under "a level costs g − 1 distinctions", (g − 1)/ln g rises with g: 1.443, 1.820, 2.164, 2.485 for g = 2, 3, 4, 5. So **2 is the only optimum.** Two levels of 2 span what one level of 4 spans at lower cost, and 3 is strictly worse than 2 everywhere.
+- Under "a level costs g", 3 is the optimum and **4 ties 2** (2.885 each). It is excluded only by "larger groups are built from smaller", which is assumed, not derived.
+- So "**under either count the two cheapest primes are 2 and 3**" holds as a ranking. But **under one count the law says 3 never, under the other 3 always.** What is derived is "small groups"; that 2 and 3 **both** occur needs the cost's form, as step 3's "not derived" half says. **Grade:** derived, small groups; 2-and-3 together not derived.
+
+## 3. L7 step 4: the three forms are a table of the two switches, not a derivation
+- Given the two switches (a story or not; a crowd or not), the four cells follow by definition: what must return is what is to be given back. **That is correct and is a classification.** What would be derived is when a song has a story or a crowd, which the page assumes.
+- **Agree with test songs** on the fourth cell: "neither binding means nothing need return" does not entail "through-composed needs notation". It says through-composed is **allowed** without the constraints, not that it needs notation. Prediction (c) and its kill rest on that extra step.
+- **Grade:** the forms are a consistent table, not derived.
+
+## 4. L1 step 4: at 12 places the two step sizes are below the voice's noise
+- With pure fifths (A7), 12 stacked fifths do give two step sizes: 90.2 and 113.7 cents (the limma and the apotome), 23.5 cents apart.
+- **That difference is far under σ** (26 to 90 cents for the voices of step 5). By step 2's own rule, two sizes nearer than 2zσ cannot be told apart. So at 12 the lattice is **one step size to a voice**, and by step 4 no origin can be found from the tune.
+- This **strengthens** prediction (a) (twelve belongs to instruments and training): 12 fails step 4 for voices, not only step 2. The same holds for 17 more strongly.
+- **Step 4's "three sizes is more to learn for no gain" is assumed** (least description), not derived. Test songs' point that the count rests on z (a tolerance) stands; I agree.
+- **Grade:** derived as stated, with the strengthening above, and one assumed step (least description) to name.
+
+## 5. L7 step 3: the algebra holds; the premise that every line is at its best length is assumed
+- **The algebra is right.** Set x = 1 − ε and r = x^L. Then dU/dL = 0 gives −r ln x (L + c) = 1 − r, and with ln x = ln r / L, r ln(1/r)/(1 − r) = L/(L + c). Checked by hand.
+- **But it holds only at L = L\*.** Prediction (a), "lines short for their end-holds return more often", needs every line to sit at its own optimum. That is P applied line by line: an assumption, not a consequence. A line written longer than its L* breaks the tie with no fault in the law.
+- **Agree with test songs on the two remaining points:**
+  - **One ε serves two losses:** losing the thread while singing, and a hearing failing to keep the unit.
+  - **Hearings are counted as independent,** where FRAMEWORK's F3 makes each hearing's gain depend on when it comes (spacing).
+  - These are where FORMULAS and FRAMEWORK touch. **If both stand, F3's spacing should replace step 1's independence.** Then n is no longer ln δ / ln(1 − r) but M2's n*, set by time, not by r. That is a contradiction between the two accounts, and it should be said on both pages.
+- **Grade:** algebra derived; the tie's use as a prediction rests on each line being optimal (assumed); its hearings conflict with F3.
+
+## Where the two accounts meet (for both pages)
+- **FORMULAS L5 and FRAMEWORK P-a** both predict end holds rising with the unit's depth. L5's step 3 says by how much (equal steps per doubling), which P-a does not. P-a's rule file could print L5's slope beside its sign test at no cost.
+- **FORMULAS L7 and FRAMEWORK F3 disagree** on what a hearing buys (§5). One of them is wrong about memory; F3 has the measured constants, L7 the simpler form.
+- **FORMULAS L2's origin and FRAMEWORK F4's frame** are the same claim from different grounds (noise against inference). This is good, and each page could cite the other.
