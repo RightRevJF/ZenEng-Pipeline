@@ -15,3 +15,6 @@
 
 ## The page's own B3 falsifier
 I4's page wrote B3 as "the rise across the approach where lead ≥ 4 notes against lead = 0". That predates both the bench's design and the move to beats. **It is replaced by the bench's B3 as above** (the page says so, 15 Dec, before any reading).
+
+## Added 15 Dec, 09:03, at research vectors' I4 check (A), before any rating is read
+Lead in beats is the notation's unit, so songs written in different values read differently. BENCH.md's B3 z-scores each bar value within its song, so the unit cancels: the reading compares a song's arrivals with each other, never songs with each other.

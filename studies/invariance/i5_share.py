@@ -52,6 +52,11 @@ def syntactic_costs(words):
     return S
 
 
+def co_min(S, T):
+    """the least CO over every reordering of T among the words: costliest words on the most stable notes"""
+    return sum(a * b for a, b in zip(sorted(S), sorted(T, reverse=True)))
+
+
 def tonal_cost(midi, tonic, mode):
     p = profile(tonic, mode)
     return 1.0 - p[midi % 12] / max(p)
@@ -87,13 +92,11 @@ def avoid(notes, regions, sections):
             t = [tonal_cost(notes[last_note[wids[k]]]["midi"], *key_at(last_note[wids[k]], regions)) for k in idx]
             co = sum(a * b for a, b in zip(s, t))
             e = sum(s) * sum(t) / len(idx)
-            sbar = sum(s) / len(s)
-            coc = sum((a - sbar) * b for a, b in zip(s, t))
-            per_line.append({"line": line, "CO": co, "E": e, "CO_C": coc, "T_sum": sum(t)})
+            per_line.append({"line": line, "CO": co, "E": e, "CO_MIN": co_min(s, t), "T_sum": sum(t),
+                             "T_multiset": tuple(sorted(round(x, 6) for x in t)), "CO_SQ": sum(a * b * b for a, b in zip(s, t))})
             CO_tot += co
             E_tot += e
-    return {"per_line": per_line, "AVOID": (E_tot - CO_tot) / E_tot if E_tot > 0 else None,
-            "CO_C": sum(x["CO_C"] for x in per_line)}
+    return {"per_line": per_line, "AVOID": (E_tot - CO_tot) / E_tot if E_tot > 0 else None}
 
 
 # ---------------------------------------------------------------------------------------------
@@ -127,18 +130,12 @@ def selftest():
     n2 = _line(words, on_verb, 0)
     n2.insert(6, dict(n2[6], midi=60))      # 'admitted' starts on C, ends on F#
     assert abs(avoid(n2, reg, [[0]])["AVOID"] - a_v) < 1e-12
-    # 6. self-check, 14 Dec: CO_C, the interaction alone. An unstable note on a word of the line's mean
-    #    cost changes CO but not CO_C; moved from a costly word to a cheap one, CO_C falls
-    base = avoid(_line(words, stable, 0), reg, [[0]])
-    S = syntactic_costs(words)
-    mean_s = sum(S) / len(S)
-    k_mean = min(range(len(words)), key=lambda i: abs(S[i] - mean_s))
-    p_mean = stable[:k_mean] + [stable[k_mean] + 1] + stable[k_mean + 1:]
-    m = avoid(_line(words, p_mean, 0), reg, [[0]])
-    assert abs(m["CO_C"] - base["CO_C"]) < 0.25 * abs(m["per_line"][0]["CO"] - base["per_line"][0]["CO"]) + 1e-9, (m, base)
-    v = avoid(_line(words, on_verb, 0), reg, [[0]])["CO_C"]
-    d = avoid(_line(words, on_det, 0), reg, [[0]])["CO_C"]
-    assert d < v, (d, v)
+    # 6. (15 Dec, research vectors' check A) the rearrangement bound: over every reordering of a line's tonal
+    #    costs among its words, CO is least with the costliest words on the most stable notes
+    import itertools
+    S6 = [1.0, 0.0, 1.0, 3.0]; T6 = [0.35, 0.60, 0.17, 0.35]
+    best = min(sum(a * b for a, b in zip(S6, p)) for p in itertools.permutations(T6))
+    assert abs(best - co_min(S6, T6)) < 1e-12, (best, co_min(S6, T6))
     print("selftest: 6 of 6 passed (made-up lines only)")
 
 

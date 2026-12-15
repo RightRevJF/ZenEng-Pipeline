@@ -17,6 +17,13 @@ Steps 1 and 3 held, and step 2's rule held. Three faults are mended and two limi
 ## Self-check, 14 Dec 22:31, before anyone has checked the 18:44 mends and before any reading
 **The count in notes confounds with syllables.** With verbatim returns, lead in notes equals the setup's note count, so a setup with every note split in two (twice the syllables, the same time) read twice the lead (selftest 9). Step 5's anticipation is in time (Salimpoor et al.'s anticipation phase is seconds before the peak), so **the law's quantity is now lead in beats**: the written time from the knowing note's onset to the title's. Beats are fixed by the notation, so the reading is unchanged by tempo. The note count stays a print. Selftest 9 of 9. The falsifying pairs I4-a to I4-c are re-read in beats (12, 0; 12, 2; 16, 12).
 
+## Answered 15 Dec, before any reading, to research vectors' check (`reports/research_vectors/math_checks/I4_CHECK.md`, 08:54)
+Steps 1 to 3 hold on both readings. Two points answered:
+- **A. Beats are the notation's unit.** Within a P1 pair both sides share it. **At B3 the bench z-scores each bar value within its song** (BENCH.md), so a song's unit cancels there too. Only a reading across songs would compare units, and I4 makes no claim across songs. Said on the B3 draft.
+- **B. Step 5 rests on an additivity premise.** It is now stated as **axiom 6: anticipation's reward accumulates over the time the arrival is known.** It is stated, not read: Salimpoor et al. show an anticipation phase, not a reward that grows with its length. Its risk: if anticipation's reward does not accumulate, the count partly reads the approach's length (research vectors' W: a longer, partly varied setup, 14.0 beats, above a shorter verbatim one, 12.0).
+  - **So P1 pairs whose approaches differ in length (in beats) are reported apart.** On those, the count would read length as much as knowledge. Pairs with equal approaches are read as before.
+  - The share LEAD stays a print. It cannot be the law: step 5's argument counts time known, as judging research's check C found.
+
 ## Written first: what the better song has more of
 **Of two sound songs, the better one lets its listener know the title is coming before it arrives.** When the title returns, the song's own earlier notes have already told the listener, some notes ahead, that it is on its way. The better song gives that knowledge earlier in the approach.
 
@@ -29,7 +36,7 @@ This is not way 4. Way 4 asked whether the whole song becomes predictable as it 
 4. **Anticipating a known reward is itself rewarded.** Dopamine release in the caudate rises in the seconds before a peak moment of a liked piece, and in the nucleus accumbens at the peak (Salimpoor et al. 2011). Huron 2006 calls the reward for a correct prediction the prediction effect.
 5. **The title line is the song's payload.** The engine places the title in the hook position (Luthier, the lyric skeleton). That the title's arrival is the moment a listener most wants to know is coming is **assumed here, not read**.
 
-**Stated, not read:**
+**Stated, not read** (and axiom 6, added 15 Dec: anticipation's reward accumulates over the time the arrival is known)**:**
 - **K = 3 events (4 notes):** the shortest context a listener is taken to match against the song's past. It is set at the scale of Dalla Bella et al.'s familiarity point of 4.0 notes. That is a mean, not a floor, so K is a stated constant, not a listener constant.
 - **The approach:** the line before the title's line, and the title's line up to the title. Anticipation from further back is not counted.
 - **Every earlier match must have led to the title** (no exceptions allowed). This is the cohort model's rule that recognition waits until one candidate is left.
