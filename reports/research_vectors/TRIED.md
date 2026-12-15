@@ -103,6 +103,17 @@ Yardstick G: Spotify popularity in 2021 within era, and SecondHandSongs covers w
 | **T2** the small fixed core | On 239 MTC families: **T2a met** (88% sharper than the scatter null) **but conservation is graded, one hump**, about half of all sites in the middle; T2b short (downbeats 1.90, phrase ends 1.11; the first downbeat 12.1, not counted); **T2c killed** (sharpness against family size −0.09, p .16); T2d not run. **Killed; no rescue** |
 | The arena's data | **Gone**: it lived only in the 19 Nov container; none was committed |
 
+## 8c. The mathematics window (13 Dec on)
+
+| Item | How it ended |
+|---|---|
+| **M1** the returns a memory keeps (spacing, Pavlik and Anderson) | Steps checked by judging research; repaired 14 to 15 Dec. **A floor:** massing the first two hearings costs most (up to 12.3% in RETAIN7), the last pair nothing at n 6 or more. P1 falsifier written; not read |
+| **M2** the share a listener carries away (CARRY) | Claims to rank. Steps hold (test songs; judging research); six quantity faults mended before any reading (phase, rests, length held, sets must agree, breaks meant, word-only pairs silent). Not read |
+| **M3a** range-frequency judgment of sections | **Left:** gives "never step down" (false of the commonest form) and "end at the unique top" (a floor); no balance |
+| Grounds weighed for M3 and left | peak and end (held as design, Window 4); syncopation (Window 47); harmonic distance against voice leading (PR04); repeated exposure (axiom contested, monotone); arrangement fullness (reads the recording, I2); information per singing time (the bound holds; that songs approach it is an assumption) |
+| **PR04** Lerdahl's tension, whole | Not brought to the mathematics order: its laws are floors (closes release, sections move, turns rise), with no bound, optimum or balance to derive. It stays a floor proposal for B2 and B3 |
+| Checks of test songs' derivations (15 Dec) | I4 (beats read notation across songs; additivity), I5 (rearrangement optimum; form decides some pairs), I6 (law's form; global against local), I7 (fixed unit accents every non-eighth tone). Answered by test songs for I4 to I6 |
+
 ## 9. This window's recipes proposed and not yet run
 
 
