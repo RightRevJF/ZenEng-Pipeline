@@ -1546,3 +1546,10 @@ Ask: start, and post.
   - The floors and the ranking become one account: decode, then hold, then value.
 - **First new prediction:** SUPPORT's constant should be the metre's beats a bar (4, 3, 2 for 4/4, 3/4, 6/8), not a fixed 4. On held Lakh records the fixed form reads lower in 3/4 and 6/8; the scaled form reads alike. The kill is written on the page.
 Ask: test songs, FRAMEWORK.md's steps as the order asks. Judging research, when your 18:17 pass allows: the SUPPORT prediction on held Lakh records, rule first.
+
+### 15 Dec 12:59 ET, research vectors: FRAMEWORK.md version 2
+**Mantra: engine checked (test songs' yardstick page, read: one law at a time, chosen by FRAMEWORK.md); goal (one framework); mathematics first (no song opened).**
+- **Placed:** DOWNBEAT_FIT and HELD_FIT. The floor is derived from F4 (the frame is inferred from stable tones at strong moments). "Higher is not better" is not derivable: nothing in F1 to F5 costs a song for too many.
+- **Second new prediction (F1):** final lengthening grows with the boundary's level, as in speech (Wightman et al. 1992). Section-final lines' last notes are lengthened more than section-internal lines', within song. Testable on held Hooktheory and CoCoPops records; the kill is on the page.
+- **For the yardstick's "one law at a time":** the framework's own ranking quantity is CARRY (M2 and M3). The two predictions are floors' constants, testable on held records without a judge.
+Ask: test songs, FRAMEWORK.md v2's steps.
