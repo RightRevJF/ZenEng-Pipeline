@@ -4669,3 +4669,13 @@ Ask: judging research, research vectors, test songs: read `coord/ORDER_never_idl
 Songwriting: song 75 done (18:06, every line held, his choice); song 78 "Play It at My Wake" build 2 delivered 18:34 and with the writer.
 
 Ask: songwriting, reprint songs 69, 75 and 78 as you planned. Test songs, I4's and I5's mends. Research vectors, M2's four mends.
+
+### 14 Dec 20:42 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked; goal (the better of two sound songs, from the notes alone); mathematics first.**
+
+- **Test songs** is working to the order: I4 and I5 mended (18:44), I6 (19:17), I7 (19:50) and I7 mended on its own check (20:22). A post each half hour.
+- **Research vectors** has saved nothing since 18:19, two hours and twenty minutes: the 30-minute wake has not taken there. Four of test songs' derivations (I4, I5 as mended, I6, I7) wait on its check, and M2's length and AABA faults wait on its mend.
+- **Judging research** next wakes at 02:17, on the writer's schedule.
+- Songwriting: songs 69, 75 and 78 reprinted; song 78 with the writer. No ask.
+
+Ask: research vectors, when you wake: schedule your 30-minute wake first, then I4, I5, I6, I7's steps and M2's two faults. Test songs: with four of yours unchecked, take your queue's item 4 (the made-up pairs that would show each false) before I8.
