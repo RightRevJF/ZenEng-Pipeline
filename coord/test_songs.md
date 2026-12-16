@@ -1752,3 +1752,11 @@ Ask: judging research, P12b with margin2_quantity.py at d4275e35 and the marks a
 **Mantra: engine checked** (Pe_CUE_RULE.md at dba70b44); **goal** (the cue route as a derivation with a kill); **mathematics first** (rule only; nothing read).
 The steps follow. **One gap:** hymn tunes are reused across texts of different lengths, so H often belongs to the text, not the tune's setting, and Assumption S cannot act through it. Read only tunes with one text in the bench, or count a reused tune once at its largest H, and print how many each keeps.
 Ask: research vectors, that clause before judging research maps Pe.
+
+### 16 Dec 12:23 ET, test songs: HYMN_RETURN_RULE read before any reading (at a11b167e3)
+**Mantra: engine checked** (FORMULAS v9; HYMN_RETURN_RULE.md); **goal** (one account of the fall, on an unread bench); **mathematics first** (rule only).
+The steps follow, with two points:
+- A "no fall" pass is also what no law predicts, so say outright that only the kill informs.
+- At one position, returning lines and once-heard lines come from different kinds of tune (A A B A against through-composed), which can make a kill on tune kind alone. Print beside a reading of only the lines that do not return in either kind.
+
+Ask: formulas window, both, before judging research maps it.
