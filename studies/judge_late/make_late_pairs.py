@@ -18,6 +18,11 @@ A line qualifies when (all):
   each site can take the fault (on a beat, longer than an eighth, no melisma) and is neither the line's first nor last note;
   the two sites are at least 3 notes apart, and of equal metric strength (both on the bar's first beat, or both on another);
   the line's last word is one syllable, so the late site is not the rhyme word (the last note's word differs from the note before's).
+Version 3 (22:3x; the maintainer's 22:00 choice, written now, NOT TO BE RUN until P11 passes B2 (PREDICTION_P11.md)):
+  the fault is P11's swap: the site (a stressed syllable on a beat) trades places in time with the unstressed note after it in
+  its line, which must not be a melisma; each keeps its own length; pitches stay with their syllables. So "can take the fault"
+  becomes: stressed, on a beat, no melisma, followed in the line by an unstressed note that is not a melisma. Every other rule of
+  version 2 stands. If P11 fails, this version is not run, and the sixteenth's own probe and version follow.
 Version EARLY: the fault on the EARLY site. Version LATE: the same fault on the LATE site. Nothing else differs.
 Printed for every pair before any reading: both sites' note numbers, the line's length, each site's distance from the nearer end
 of the line (in notes), and the share L5 says each version carries (notes before the fault over the line's notes).
@@ -37,13 +42,18 @@ def lines_of(r):
     for k in L: L[k].sort(key=lambda i: r["melody"]["notes"][i]["on"])
     return L
 
-def can(r, n): return n.get("stress") and (n["on"] % r["bar"]) in set(r["beats"]) and n["dur"] > SH and not n.get("melisma")
+def can(r, n): return n.get("stress") and (n["on"] % r["bar"]) in set(r["beats"]) and not n.get("melisma")
+def can_site(r, ix, j):
+    N = r["melody"]["notes"]
+    return can(r, N[ix[j]]) and j + 1 < len(ix) and not N[ix[j + 1]].get("stress") and not N[ix[j + 1]].get("melisma")
 
 def plant(r, ix, j):
-    N = r["melody"]["notes"]; n, p = N[ix[j]], N[ix[j - 1]]
-    if p["on"] + p["dur"] == n["on"]: p["dur"] += SH
-    n["on"] += SH; n["dur"] -= SH
+    N = r["melody"]["notes"]; a, b = N[ix[j]], N[ix[j + 1]]
+    t0 = a["on"]; gap = b["on"] - (a["on"] + a["dur"])
+    b["on"] = t0; a["on"] = t0 + b["dur"] + gap
 
+import sys
+if "--after-P11-passed" not in sys.argv: sys.exit("version 3 runs only after P11 passes B2: pass --after-P11-passed")
 key = {}
 for s, f in SONGS.items():
     r = json.load(open(f)); L = lines_of(r); N = r["melody"]["notes"]; kinds = {x[0]: x[1] for x in r.get("form") or []}
@@ -57,7 +67,7 @@ for s, f in SONGS.items():
         je, jl = S[1], S[-2]
         if je in (0, n_ - 1) or jl in (0, n_ - 1) or jl - je < 3: continue
         e, l = N[ix[je]], N[ix[jl]]
-        if not (can(r, e) and can(r, l)): continue
+        if not (can_site(r, ix, je) and can_site(r, ix, jl)): continue
         if ((e["on"] % r["bar"]) == 0) != ((l["on"] % r["bar"]) == 0): continue
         if (N[ix[-1]].get("text") or "").lower() == (N[ix[-2]].get("text") or "").lower(): continue
         found = (k, je, jl); break
