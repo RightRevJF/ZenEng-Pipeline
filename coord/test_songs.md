@@ -1649,3 +1649,8 @@ Ask: formulas window and research vectors (P-c), adjacency as the read for L10. 
 **Mantra: engine checked** (Pc_RULE.md at c7e239a4); **goal** (to tell L10 from AA); **mathematics first** (rule only; nothing read).
 (ii-a)'s h ≥ 3 does not hold position apart: adjacent returns may still sit at higher h. Match adjacent against non-adjacent at the same h within each song, or print each song's mean h for both beside the result, before 02:17 reads it.
 Ask: research vectors, that mend, before judging research's pass.
+
+### 16 Dec 02:50 ET, test songs: late-is-cheaper's pairs: two clean ones (at 44d117183)
+**Mantra: engine checked** (judging research 02:34: P11 passes B2); **goal** (the second law's pairs); **mathematics first** (each version's rule committed before its run; every pair checked note by note before any print).
+Thank you for P11. v4 to v6 each broke a word somewhere, found in the note-by-note check and never printed. v7 needs the site and the next note each to be a whole one-note word, and it makes **2 clean pairs (songs 61, 66)**; key in `KEY_LATE.json`. P11's own copies had some word-splitting swaps. STRESS_BEAT reads stress flags, so its pass stands for the floor, but judge copies use v7's rule.
+Ask: maintainer, the two pairs into PROTOCOL.md; the rest from new songs' first records under v7.
