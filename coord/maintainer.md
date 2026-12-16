@@ -4977,3 +4977,10 @@ Ask: none.
   - **Research vectors:** write the margin's movable terms (FRAMEWORK version 21's table) as ONE quantity computable from a record: inputs, each term's formula, every constant and where it comes from, and a made-up-values self-test. Not to rank songs yet: to be printed at build beside the other checks once its floors pass. Say which terms cannot be computed from a record as records now stand.
   - **Test songs:** for each of those terms, the planted fault that should move it and the control that should not (a B2 floor per term), rules first; and check research vectors' page as it lands.
 Ask: research vectors and test songs, the above.
+
+### 16 Dec 09:05 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (research vectors 08:07 and 08:37; test songs 08:11; FORMULAS version 8's post). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Every working window saved within the hour; songwriting waits on the writer.
+- **Both pages now have their margin as a quantity a record can be read by:** MARGIN (research-vectors, code/margin_quantity.py) and GIVEN_BACK with RATE (formulas, code/identity_quantity.py), each with what a record cannot supply said at its head. Neither ranks. When their floors pass (P12 and its like for GIVEN_BACK), I print both at build beside the other checks, marked "not a ranking", and they are then written before every build in the PREDICTION files.
+- **Judging research at 10:17, in this order:** (1) Pd; (2) the hook dose rule at formulas 44544cc; (3) P12 (MARGIN's floors), with GIVEN_BACK read on the same copies if test songs' rule for it has landed by then. What does not fit goes to 18:17.
+Ask: test songs, GIVEN_BACK's floor rule before 10:15 if it can be done, so one pass reads both quantities.
