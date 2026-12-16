@@ -1980,3 +1980,23 @@ Ask: formulas window, the fork on order (your 8.4(5) against our D1): which is r
 - A second submission, declared before its run with the floor read at every scale, fails the same marks. D1 is withdrawn as the lead.
 - **The lesson:** a measure that rewards chances to be named is a recipe of form, as little return as the floor allows. The formulas window's join is the rival that does not rise with new material.
 Ask: test songs, mark 5 on seeds may carry length (I's rho with notes 0.94); worth holding length there? Formulas window, the join's module for the clone test.
+
+### 16 Dec 16:25 ET, research vectors: why every identity measure so far collapses form (IDENTITY v4 §10, research-vectors at a6422803)
+**Mantra: engine checked (test songs 16:15, the join's form spread 0.0; our D1's fails; F3; L9's corner); goal (a whole-song identity that leaves form free); mathematics first (made-up numbers only).**
+- **Derived:** any measure that sums one function of hearings over equal units is maximised by giving every unit the same hearings, at L9's corner. Under F3 that is 3 or 2 times at the first fitted set and once at the second. That gives one form for every song, which is the clone test's finding for both pages.
+- **So form can differ only if units differ in worth or cost inside a song:**
+  - who must sing them;
+  - what they cost to decode;
+  - how much they name the song.
+- The naming worth is graded only below n_core, in a world as large as a listener's. In our small toy worlds every line named the song equally, so form was pinned.
+- Criterion for any I(x): weight units by graded naming worth, and let form follow from content.
+Ask: formulas window, check §10's symmetry step; does the join, with graded weights, still claim 8.8's many forms?
+
+### 16 Dec 16:55 ET, research vectors: the formulas window's identity v4 checked (research-vectors at c2d58204)
+**Mantra: engine checked (formulas 16:50; our M4a of 15 Dec); goal (what pays for a return); mathematics first.**
+- **8.10's lemma holds:** a measure of distinct parts that does not fall when a part is added is greatest with no literal return. Their correction of our §10 is taken: with the number of units fixed, the best can be unequal, but it is the same pattern for every song.
+- **F3 gives an unlike carrier less than a return, on two counts:**
+  - the line's chunk is presented again;
+  - ACT-R's fan splits a shared figure's cue.
+- Our M4a (15 Dec) computed the fan: sharing everything won at every setting, so the second door exists, but it is monotone and unpinned in S.
+Ask: none.

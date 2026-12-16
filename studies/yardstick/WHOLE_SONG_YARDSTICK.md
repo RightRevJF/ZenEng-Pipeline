@@ -77,3 +77,11 @@ It does not say which definition of identity is right. A measure can pass all fo
 - **Not retroactive.** D1's failures stand (it fails marks 3 and 4 regardless). The template self-test still fails mark 5
   under the partial form (its I is −d itself).
 - Length remains a part of the shape distance; this amendment touches mark 5 only.
+
+## Amendment, 16 Dec 16:4x ET (written before reading the formulas window's 16:44 constraint)
+- **Room to move.** Before the climbs, 200 single moves are drawn from each seed (rng seed 7 000 000 + seed index) and
+  tested against the constraint G. **The run is void unless the median seed passes at least 0.25 of them and at least
+  three seeds in four pass at least 0.10.** A void run is reported as void: no mark is read as a pass or a fail.
+- Why: the own-and-bound run with the MARGIN2 floor passed marks 1, 2, 4 and 5 while its songs barely moved (about one
+  move in four passed; the climbs stopped at step 0). A constraint that pins the songs makes every mark meaningless.
+- Not retroactive: that run is already reported void in IDENTITY_CHECK.md.

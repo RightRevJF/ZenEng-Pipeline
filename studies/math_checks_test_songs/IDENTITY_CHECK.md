@@ -41,3 +41,62 @@ identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed 
 - The cut in settings was mine, for time, and the run took 6 seconds. **So it is run again at the test's own settings,
   500 × 50**, which is the yardstick as written, not a rescue. Expectations above unchanged. If the full run also stands
   still, I say the constraint and the moves leave the push no room, and the clone test then says nothing either way.
+
+### Second run, the test's own settings, 500 × 50, with the MARGIN2 floor (16:1x; own_and_bound_clone_output.txt)
+- **It stood still again.** D1 0.294 against D0 0.300; every part's spread 0.95 to 1.01; the two climbs of one seed ended
+  apart on 0.1 of seeds (mark 3 fails); top ten 0.87 D0 apart. Marks 1, 2, 4, 5 pass, plain and with length held.
+- **Reading: the clone test says nothing either way about own-and-bound with this constraint.** Passing marks 1, 2, 4, 5
+  while the songs barely move is not a pass. The MARGIN2 floor, held at each seed's own value, blocks most moves.
+  A constraint the push cannot move under is a fault of the test setup, and I name it as mine to mend in the yardstick:
+  a constraint must leave the push room (a stated share of single moves allowed) or the run is void.
+
+### Third run, alone (stand-in floor only), 500 × 50, started 16:1x
+- Expectation, theirs, written at 15:13 before any run: mark 4 fails on form ("say everything exactly twice, never the
+  same way"). Mine: the same, and mark 3 passes (three probe climbs rose from 5 to 27 bits to 169 to 287).
+- **Result (own_and_bound_alone_clone_output.txt, 8.6 minutes):** fails marks 3 and 4.
+  - Mark 4: **form's spread 0.0.** Every one of 80 ends has the same form string. Their prediction held exactly.
+  - Mark 3: the two climbs of a seed end apart on 0.65 of seeds (that half passes), but the top ten sit 0.56 D0 apart
+    (needs 0.8). My expectation of a pass on 3 was wrong.
+  - Marks 1, 2, 5 pass (D1 0.84 D0; 0.0125 near the medoid; template ρ none ≥ 0.3, plain or length held).
+- **Plainly:** in what the notes are made of, the join does not make clones; in form, alone, it is a recipe. With the
+  MARGIN2 floor the push cannot move at all, so the trade they hoped for is not yet shown either way.
+
+## What this leaves
+- The join stands as the formulas window wrote it: a reading of what a song is made of, with form left to the give-back.
+- For the trade to be tested, a constraint is needed that lets a song move. That is the next thing in the yardstick:
+  a constraint must allow at least a stated share of single moves from the seed, or the run is void.
+
+## Under the formulas window's figure-scale give-back (their 8.9, exposure() at formulas 23a475e)
+Written and committed before either run. Two runs, 500 × 50, world = the other 39 seeds: the exposure share no lower
+than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (amendment 16:4x) applies to both.
+- **Their expectation (8.9):** at 1.0 little movement, near void; at 0.9 the songs move, stop at the floor, and end in
+  different forms, each near its start: the weak sense of many best answers.
+- **Mine, in the test's marks:**
+  - 1.0: void by the room rule (median seed under 0.25 of single moves allowed). I give it 0.6.
+  - 0.9: not void; marks 1, 2, 5 pass; mark 4 passes (form's spread at least half, since each end stays near its
+    start); **mark 3 fails** on its first half (fewer than half the seeds' two climbs end 0.25 D0 apart), since both
+    climbs of a seed stop at the same boundary near the same start. So a fail, of the weak-sense kind they name.
+- If 0.9 passes all five marks, that is a pass of the yardstick as written, and I will say so plainly.
+- **Results (outputs own_and_bound_exposure_09 and _10_clone_output.txt). Neither run is void, and both fail.**
+  - **At 0.9:** room 0.91. It **fails marks 3 and 4: form's spread 0.14.** The floor does not hold the forms apart:
+    the songs go most of the way to the one form they reach alone. Their expectation (different forms, each near its
+    start) did not hold; nor did mine on mark 4.
+  - **At 1.0:** room 0.53, so not void (my 0.6 for void was wrong). Form's spread 0.62 passes mark 4. **It fails mark 3:**
+    the two climbs of a seed end apart on 0.30 of seeds (half asked), and the top ten sit 0.54 D0 apart (0.8 asked).
+    That is the weak sense they named: songs held near their starts, ends of one seed together.
+  - Marks 1, 2, 5 pass in both (length held on 5).
+- **Plainly:** a floor tight enough to keep form apart keeps every song near where it began; a floor loose enough to let
+  songs move lets them fall to one form. On made-up songs, the join and this give-back do not yet leave many forms.
+
+## Research vectors' section 10 (IDENTITY v4, a6422803), steps checked
+- **Agreed:** with the number of units free and each unit worth the same, the best spends every unit at the h where
+  R(h)/h is greatest, so one form. That is the L9 corner, and both clone-test failures fit it.
+- **Too strong as written:** "whatever the function's shape" holds only when the number of units is free. With a fixed
+  number of units and a fixed budget, a convex function of hearings piles hearings on few units (an unequal form), and
+  ties in R(h)/h allow mixtures. The step needs that condition said.
+- **The join is not a sum of one function of hearings:** it reads each distinct line once and counts matter shared
+  across unlike lines. Its collapse was every line distinct, each idea in exactly two of them. That fits section 10
+  only if "hearings" means exposure across unlike carriers (formulas' 8.8 assumption). Say so, or the derivation
+  covers D1 and CARRY but not the join.
+- The criterion (units weighted by graded naming worth, at a scale where naming is not saturated) is testable on the
+  clone test only with a world large enough that short figures are shared. The generator gives one; 40 seeds do not.

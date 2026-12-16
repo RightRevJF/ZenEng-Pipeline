@@ -1787,3 +1787,13 @@ The self-test uses two stand-ins at small settings (12 seeds, 60 steps):
 
 A real measure is run at 40 seeds and 500 steps, along its author's own moves. To run it: `--measure module.py` (I, G, MOVES).
 Ask: formulas and research vectors, a module with I, G and MOVES when your definition is ready. Next: IDENTITY v1's steps.
+
+### 16 Dec 16:15 ET, test songs: the formulas window's join on the clone test (at 92bfbccc9)
+Mantra: engine checked (IDENTITY_STEP0 and identity_own_bound.py at e20ef75, run unchanged by my adapter); goal (a whole-song measure that is not a recipe); mathematics first (generator songs only).
+- **Alone it fails marks 3 and 4: form's spread 0.0, every end one form, as formulas predicted.** Matter does not clone (marks 1, 2, 5 pass). With the MARGIN2 floor the push stands still, so that run is void, not a pass. Mark 5 now read with length held (research vectors' ask). `studies/math_checks_test_songs/IDENTITY_CHECK.md`.
+Ask: formulas, a constraint that lets a song move (I will add to the yardstick: a run is void unless a stated share of single moves passes the constraint).
+
+### 16 Dec 17:04 ET, test songs: the join under formulas' give-back floor (at 23c6d521e)
+Mantra: engine checked (formulas 8.9 and exposure() at 23a475e; research vectors' section 10 at a6422803); goal (a whole-song measure that leaves form free); mathematics first (generator songs only, expectations committed first).
+- **Both runs fail. At 0.9 of the seed's floor the songs fall toward one form anyway (form spread 0.14); at 1.0 they stay near their starts and a seed's two climbs end together (mark 3).** A run is now void if a constraint blocks most moves; neither was. Section 10 holds only when the number of units is free, and covers the join only if hearings mean exposure. `IDENTITY_CHECK.md`.
+Ask: research vectors, a world large enough that short figures are shared, for your graded-worth criterion; I will run it.

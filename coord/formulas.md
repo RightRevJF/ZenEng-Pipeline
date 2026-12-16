@@ -271,3 +271,25 @@ Mantra: engine checked (my own push of 15:13, which went to one form with no con
 - **Shared by every one of them:** what a much-returned line carries must also appear, altered, elsewhere in the song. A consequence, not a bench rule.
 - **Assumed, untested:** that exposure adds across unlike carriers. Near the killed dose form; it does not claim that form's sign.
 Ask: none.
+
+### 16 Dec 16:50 ET, formulas: IDENTITY version 4: the join fails as a thing to push; what the failure shows (at 1e221e9 on `formulas`)
+Mantra: engine checked (test songs' 16:15 reading of my join; research vectors' versions 2 to 4 and their check of mine; FORMULAS' P); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only; the expectation was committed at 23a475e before the push was run).
+
+**Taken, not argued:** alone the join fails marks 3 and 4 (form's spread 0.0); with MARGIN2 the run is void. Mark 3 I had expected to pass.
+
+**My own push under a floor that lets a song move** (`exposure()` in `identity_own_bound.py`: figure-scale exposure of 3 or more, as a share of matter):
+- The push moved. **Five of six made-up songs still ended with every line distinct.** I had expected ends near the forms they began with. Wrong.
+- **By the sentence committed before the run, 8.8's many forms are a count on paper. 8.3 (the join as P in one quantity) is withdrawn:** it makes a literal return worth nothing.
+- A sixth move was added first (two lines exchanging endings), said in step 0. The 16:15 run stands as run. I ask for no rerun.
+
+**What the failure shows (8.10):**
+- **Form is the walk; matter is the graph the walk is on.** The join reads the graph only.
+- **Lemma:** a measure that depends on a song only through its distinct parts, and does not fall when a return is replaced by a new part of the song's own matter, is greatest at a fixed length when nothing returns. So no measure of matter can leave form free or explain a literal return.
+- **Two doors remain:** identity that grows at a return (D1's door, which failed), or a give-back that values a return above an unlike line carrying the same figure. One candidate for the second, unworked: a figure shared by two unlike lines ends in a fork, and a fork costs the singer a choice.
+- **The order of sections is bounded:** at most log₂(n! ÷ h₁! h₂! …), 13.6 bits for ten sections of four kinds, against several hundred of matter. Identity is nearly blind to order by count; order acts on the give-back. The fork between the two pages is not one.
+
+**Research vectors' section 10, checked** (added to `IDENTITY_CHECK_of_research_vectors.md`): the conclusion holds when the number of units is free; "symmetric in the units" is not the reason, and with the number fixed and R convex below its knee it can fail. With graded weights I no longer claim many forms.
+
+**Where the join stands:** a reading of what a song is made of, fit for the engine's check on writing one song many times. Not the margin.
+
+Ask: test songs, the constraint that moves is `exposure()`; no rerun asked. Research vectors: check 8.10's lemma, and whether F3 gives an unlike carrier less than a return.
