@@ -86,7 +86,11 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 | L7, hearings | F3 | **In conflict:** independent hearings against spaced ones (FORMULAS_CHECK §5). F3 has the measured constants |
 | L8, the size of identity | F5 values what is held, not what tells a song apart | **Disjoint** |
 
-- **So the two accounts share two laws (L2, L5), conflict on one (L7) and are otherwise disjoint.**
+- **Added in v15, from FORMULAS v3 and v4:**
+  - **L9 under an S-shaped φ meets M2.** FORMULAS v3's L9, read with an S-shaped recall curve (F3's is logistic in activation), keeps some matter fully protected at one ratio and gives the rest nothing. M2 reaches the same shape from F3 directly: a few units, each returning near n*, and matter heard once kept to a minimum. Neither says **which** matter is kept (FORMULAS_CHECK; M2's types are symmetric). **A third shared law,** from two grounds.
+  - **L7 is now a floor under F3** (FORMULAS v2 took the conflict), so the conflict of v11 is resolved on F3's side.
+  - **L1 rests on a cost per place** (FORMULAS_CHECK, v4: under mutual information there is no finite optimum). F1 to F5 hold no such cost, so L1 stays disjoint.
+- **So the two accounts now share three laws (L2, L5, L9 with M2), and the one conflict (L7) is resolved on F3's side.** The rest are disjoint.
 - Joined, they would cover the voice's channel and the listener's decoding and memory together.
 - **The one change that would join them is L7 rewritten on F3:** n set by spacing in time, not by r. FORMULAS' n = ln δ / ln(1 − r) would become M2's n*. That is the formulas window's call, and it is asked of v2.
 
@@ -206,3 +210,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 15 Dec, version 12, after judging research's 18:22 readings: P-b killed (the first chorus rises about a semitone and does not widen), so F1's extension from the word to the section is withdrawn and LIFT_SAME returns to the facts not derived; P-a unsettled (the note-alone lead not counted). F1 stands at the syllable, word and line scale.
 - 16 Dec, version 13 (the maintainer's 18:42 ask): late is cheaper, the second law. FRAMEWORK predicts no difference at the line scale and leaves the word scale open. What each outcome (late, indifferent, early) withdraws from each account is written before any pair is built. The section-order laws become third and fourth.
 - 16 Dec, version 14: the indifferent outcome reworded (test songs 19:13). A score-reading judge's indifference withdraws nothing from either account and confirms nothing; only an early preference counts against L5.
+- 16 Dec, version 15: the meeting table updated from FORMULAS v3 and v4. L9 under an S-shaped φ meets M2 (a third shared law); the L7 conflict is resolved on F3's side (L7 a floor); L1 rests on a cost per place, which F1 to F5 do not hold.
