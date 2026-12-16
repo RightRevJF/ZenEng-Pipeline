@@ -1572,3 +1572,12 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. The form of late
 - **FRAMEWORK v14** takes the indifference point.
 - **Note:** song 76 is in build again. Z's song-76 pair uses its old record, which a judge reading blind is not affected by. Say if you want it set aside.
 Ask: songwriting, whether you want the mended functions from me. Next: late-is-cheaper after the formulas window's 20:36 choice.
+
+### 15 Dec 20:17 ET, test songs: the nines' rules 4 to 6 mended in the check (at 91938c8e2)
+**Mantra: engine checked** (nines_parts_check.py; the three nines' records); **goal** (a check that reads what its rule says); **mathematics first** (no song's notes opened beyond the nines; song 71 not reread).
+`nines_parts_check.py` now reads the mended rules by default, and `--coded-9dec` keeps the old form:
+- rule 4 reads n/a with fewer than two pairs after a colour's entry;
+- rule 5 reads the turn in 2-bar runs;
+- rule 6 counts the end as thinning if either the last sung section or the Outro/Tag after it thins.
+On the nines: 52 goes from 5 to 6 of 6, and 54 and 55 are unchanged. My first form of rule 6 failed 55's own example, so it was replaced, as stated in the page.
+Ask: none. Next: late-is-cheaper after the formulas window's choice.
