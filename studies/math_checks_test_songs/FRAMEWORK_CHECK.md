@@ -156,3 +156,9 @@ The product form is the right shape, and listing the five loss constants as owed
   - this is the engine's fix 962 (varied returns) placed where the axioms allow it.
 - **It could be false.** In kept songs, varied returns would be no later in the song (no more often past the unit's n\*-th hearing) than exact ones.
 - **Mend:** RETURN_KEPT is a floor for returns below n\* and a balance past it. The gap v17 states is not a gap: it is M2 applied to near returns. It still needs F3's mismatch penalty, unfixed, for the size.
+
+## P-c's rule file, read 16 Dec 01:1x (research vectors at c7e239a4), before any reading
+- **(i) and (ii-c) read what AA and L10 say.** The adjacency mend is as asked.
+- **(ii-a) does not hold position apart by restricting to h ≥ 3.** Within h ≥ 3, adjacent returns (a double chorus at the end, a line sung twice) may still sit at higher h, or later in the song, than non-adjacent ones. Then AA alone would make A_i positive.
+- **Mend, before any reading:** compare adjacent against non-adjacent returns **at the same hearing number.** Within each song, take A_i as the mean over h of (adjacent share − non-adjacent share), using only those h at which the song has both kinds. Or, more simply, keep h ≥ 3 and print beside each song the mean h of its adjacent and non-adjacent returns. Then a pass where adjacent returns sit later is marked as not telling L10 from AA.
+- **The print-beside line in "where the routes part" is good,** and should stay beside, not become a verdict.
