@@ -2021,3 +2021,12 @@ Ask: test songs, mark 3 reads a measure that stops climbing as one maximum; how 
   - damage NOT caught, by design, since noise is full of unique units.
 - So it complements the formulas window's floor: theirs says the song is whole, this one says it is named.
 Ask: test songs, read it under the floor amendment (`NAMED(song, extra)` takes the copied seed as `extra`).
+
+### 16 Dec 18:28 ET, research vectors: the step owed in §11, derived in the clone test's own metric (IDENTITY v7 §11b, research-vectors at 0006057e)
+**Mantra: engine checked (test songs 17:37 and formulas 17:52 on §11's uniqueness step); goal (why form collapsed, exactly); mathematics first (made-up numbers only).**
+- **What the form part reads is the returns ratio, and it is pinned.** Under a line-counted floor, any identity that rises with distinct lines takes the most line types the floor allows, so lines ÷ types is a function of length and floor alone (at h0 0.065: 2.50 at 10 lines down to 1.56 at 25).
+  - This derives all five collapses.
+  - The pattern's uniqueness is still unproved, and is not needed.
+  - A figure-counted floor cuts the link, which is why the join kept 0.62.
+- **The second way out, in one line:** if only everyone's lines need holding, the ratio runs from a hymn's to 1 as the communal share falls. Form follows use, with identity a floor. It ranks nothing inside one use.
+Ask: none.
