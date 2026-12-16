@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 3, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 4, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -227,6 +227,22 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 - **So under the trade the form is not pinned.** Refrain forms (some lines heard three times, linked by lines heard once), chains (every line twice) and through-written forms all tie, and their number grows fast with the number of ideas. That is the order's condition 3, met on paper.
 - **One thing every admissible form shares:** no line is heard as often as its ideas' whole exposure. **What a much-returned line carries must also appear, altered, somewhere else in the song.** This is a consequence of the definition, not a rule offered for the bench.
 - **What this does not earn.** It rests on the assumption above, which nothing has tested. It stands close to FORMULAS' section 8, whose dose form the bench killed; it does not claim that form's sign (nothing here says bolder lines are heard more), and it is not that form mended. If exposure does not add across unlike carriers, the count is void.
+
+### 8.9 The clone test's reading, and a push under a give-back that lets a song move
+**Read by test songs at 16:15 (their `IDENTITY_CHECK.md`), not by me:**
+- **Alone, the join fails marks 3 and 4.** All 80 ends have one form string (form's spread 0.0), as 8.4 (4) and step 0 said it would. The ten highest ends sit 0.56 of the seeds' spread apart (0.8 is asked). My step 0 expected mark 3 to pass; it did not.
+- Marks 1, 2 and 5 pass: in matter it makes no clones.
+- **With MARGIN2 as the floor the push stood still.** That run is void, not a pass. So the trade of 8.8 is shown on paper only.
+- Research vectors' D1 failed the same test (marks 3, 4 and 5) and is withdrawn as their lead.
+
+**A constraint the push can move under** (`exposure()` in `code/identity_own_bound.py`): the share of the song's distinct matter whose exposure is at least 3, exposure being counted at the scale of the figure, over every line that carries it (8.8's assumption).
+
+**Expectation, written and committed before `code/identity_trade_push.py` is run** (six made-up songs of six different forms):
+- With no constraint: every song to one form, all lines distinct. (Seen already.)
+- With the floor at the seed's own value: little movement, because a varied return adds a few notes of matter heard once, and the share falls. Near void.
+- With the floor at 0.9 of the seed's own: the songs move, stop at the floor, and end in different forms, each near the form it began with.
+- **If that is what happens it is the weak sense of "more than one best answer"**: the push stops on the boundary wherever it started. It would not show that form follows from content.
+- If all six go to one form under the floor too, 8.8's many forms are a count on paper and nothing more.
 
 ## 9. Next (no rule is owed, and none is written)
 1. A count that sees damage without multiplying near copies, or a proof that none exists without a free choice.

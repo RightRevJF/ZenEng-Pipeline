@@ -104,6 +104,41 @@ def own_and_bound(lines, world):
             "tokens": n, "types": len(types)}
 
 
+def exposure(lines, world, n=3):
+    """A give-back constraint the push can move under (asked by test songs, 16 Dec 16:15), at the scale of the figure.
+    The exposure of a token = the hearings of its own line type, plus the hearings of every other line type of the song
+    that carries its matter (explains it more cheaply than the world does). ASSUMED, not derived: a hearing in an
+    unlike line protects a figure as a literal return does (IDENTITY.md 8.8; research vectors call it F3 at the figure
+    scale). Returns G = the share of the song's distinct matter whose exposure is at least n (n = 3, the low end of
+    FORMULAS L7's 2.5 to 4.5 hearings), with the mean exposure beside it."""
+    toks = [tokens(ln) for ln in lines if len(ln)]
+    types = list(dict.fromkeys(toks))
+    hear = [toks.count(u) for u in types]
+    wtypes = [u for s in world for u in types_of(s)]
+    wpool = _subs(wtypes)
+    pools = [_subs([u]) for u in types]
+    lw = math.log2(max(sum(len(u) for u in wtypes), 2))
+    ls = math.log2(max(sum(len(u) for u in types), 2))
+    kept = tot = 0
+    esum = 0.0
+    for p, u in enumerate(types):
+        w = _match(u, wpool)
+        per = [(q, _match(u, pools[q])) for q in range(len(types)) if q != p]
+        for t in range(len(u)):
+            cw = min(PLAIN, lw / w[t]) if w[t] else PLAIN
+            e = hear[p] + sum(hear[q] for q, x in per if x[t] and ls / x[t] < cw)
+            kept += e >= n
+            esum += e
+            tot += 1
+    return {"G": kept / tot if tot else 0.0, "MEAN": esum / tot if tot else 0.0}
+
+
+def form_of(lines):
+    """the hearings of each line type, most heard first (the form, with the tunes forgotten)"""
+    toks = [tokens(ln) for ln in lines if len(ln)]
+    return tuple(sorted((toks.count(u) for u in dict.fromkeys(toks)), reverse=True))
+
+
 # ---------------------------------------------------------------- the moves a writer may make (yardstick step 0.3)
 def moves(lines, rng):
     """one edit x -> x': the definition's own principle allows any of these"""
