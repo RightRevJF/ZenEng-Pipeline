@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 2, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py` and `code/identity_match.py`, on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 3, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -25,7 +25,7 @@
 - It is the project's own principle P ("the most particular thing that can still be given back") written as one quantity: *particular* is "not in the world", *given back* is "recoverable from the song's own other parts".
 - **Three things hold by definition, not by experiment:** a clone has none (its matter is in the world), nothing done to every song can raise it by more than a pointer's worth (it is then in the world), and a loop and noise both read zero.
 - **It has no shortest-stretch constant.** It says a song has identity where it quotes itself at greater length than the world quotes it.
-- **Its known weakness:** counted once, it does not notice the loss of one of three carriers of an idea. Section 9.6.
+- **Its known weaknesses:** counted once, it does not notice the loss of one of three carriers of an idea. **And pushed with no give-back constraint it drives every made-up song to one form** (everything said exactly twice, never the same way). In matter it cannot make clones; in form, alone, it is a recipe. Sections 8.4 and 8.6.
 
 **My own view, kept apart from the definitions:** the join is the one I would work on. I do not claim it is right, and nothing here has been read on a song.
 
@@ -179,7 +179,7 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 1. **No clones.** If x′ is x with δ bits changed, then with x′ in the world I(x) ≤ δ. Two songs that converge lose what they share. *On the made-up organism: 26.8 bits, and 0.0 once its clone is in the world.*
 2. **No recipe, up to a pointer.** Matter put into every song is in the world, and the song explains it no better than the world does, except that it is nearer to hand: the saving is at most one pointer's difference, log₂(size of the world ÷ size of the song), for each stretch, however long the stretch. *On the toys, a five-move tag on every line of every song: the stretch form fell (26.8 to 9.8, one tag, by chance matches in a crowded toy world); the match form rose by about 5 bits (13.4 to 18.8, mean of 20 tags), which is that pointer difference. So the match form leaks a little here, and I count it a fault of the estimate.*
 3. **Crystal and gas.** A loop has one distinct part: 0. Unrelated lines share nothing: 0 but for chance.
-4. **The bound.** I ≤ the song's own matter, with equality when every own bit lies in at least two unlike parts. **This is where it converges, and I say so:** pushed to the top, every song has "nothing new said only once". That is a condition on form. It is not a shape: which ideas, and by what turn each is said again, stay free, and by (1) the songs cannot converge in matter.
+4. **The bound.** I ≤ the song's own matter, with equality when every own bit lies in at least two unlike parts. **This is where it converges, and I say so:** pushed to the top, every song has "nothing new said only once". That is a condition on form, and version 3's push shows how strong: with no give-back constraint six made-up songs all went to one form, every stretch carried by exactly two unlike lines and no literal return (`code/identity_own_bound_output.txt`). **Alone, the join is a recipe of form.** Which ideas, and by what turn each is said again, stay free, and by (1) the songs cannot converge in matter. The number of carriers an idea should have is FORMULAS' unknown φ again: strict P says two; a smooth φ would say the m at which φ(m) = m φ′(m).
 5. **Arrangement.** It reads the same with the whole played twice, with a bar of silence, with a verse and chorus cut, and (but for chance) with the lines in another order. *Organism: 26.8 in each case; 23.3 with lines reordered.* **This is a prediction, not a convenience:** an edit, a medley cut and a live reordering are heard as the same song. If they are not, the definition is wrong.
 
 ### 8.5 The scale it lives at
@@ -197,7 +197,8 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 (bits; `code/identity_match_output.txt`)
 
 ### 8.6 Faults I can see
-- **Blind to redundancy.** Each line of the organism replaced by a random line in turn: 26.8 stays 27 (five of six cases). The idea it carried still lies in two other parts, so nothing is lost. Counting per part instead sees the damage and then counts a family of near copies many times. I have not found a count that does both without a free choice. **The yardstick's damage case is where this will be tried.**
+- **Alone it is a recipe of form** (8.4 (4)). The give-back wants literal returns and the join wants none, so the two do trade; whether that trade leaves many forms is not known and is the clone test's to show.
+- **Blind to redundancy.** Each line of the organism replaced by a random line in turn: 26.8 stays 27 (five of six cases). The idea it carried still lies in two other parts, so nothing is lost. Counting per part instead sees the damage and then counts a family of near copies many times. I have not found a count that does both without a free choice: the choice is φ, the same unknown as in FORMULAS section 8. **The yardstick's damage case is where this will be tried.**
 - **A family of near copies reads as high as an organism** in the match form (31.9 against 35.6). It is one line's worth of own matter, truly bound. Whether that is a fault is a question about music, not arithmetic.
 - **Chance.** A floor of 6 to 12 bits remains on shuffled songs in the match form (a small pool makes a cheap pointer). One made-up noise song has a chance repeat worth 28 bits.
 - **Exact stretches only.** A varied return is two things here. Not mended.
@@ -222,4 +223,5 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 3: the join as code that takes a record and a world, with its moves and invariances (`IDENTITY_STEP0.md`); an unconstrained push shows it is a recipe of form when alone, said in section 0, 8.4 and 8.6. Section 0's pointer to the faults corrected from 9.6 to 8.6.
 - 16 Dec 2026, version 2: the join (section 8), its lemmas, its scale and its faults. **A fault of version 1's arithmetic mended:** the cover of a line took the longest stretch first and let it block shorter ones, so a larger pool could explain less. Now a move is explained if any found stretch covers it. Section 4's R2 and R3 columns changed (the organism's belonging 0.62 to 0.88, the chimera's 0.26 to 0.33, the clone's margin 24 to 18, the stock song's 17 to 0); no ordering in section 4 changed.
