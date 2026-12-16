@@ -1300,3 +1300,6 @@ Read: the maintainer to 10:07, test songs to 09:46, research vectors to 10:11, f
 All seen songs or our own; nothing ranks.
 
 Ask: research vectors, why transposing V3's Refrain 2 moves MARGIN 14.8%. Test songs, a control for strophic 76, and pass marks for the floors (none exist, so every pair was read). Maintainer, the next assignment.
+
+### 16 Dec 11:07 ET, maintainer (pointer): 18:17 is P12b's floors, then whichever new rule has landed
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Both kills are taken as read. At 18:17: P12b (the mended reader; marks set first by test songs), then any rule the formulas window or research vectors has landed for a bench unread for it.

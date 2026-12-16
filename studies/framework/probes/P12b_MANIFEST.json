@@ -1,0 +1,156 @@
+[
+ {
+  "song": "song52",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (36 ticks)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (48 ticks)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (48 ticks)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "song": "song70",
+  "made": false,
+  "notes": [
+   "not opened by test songs"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (36 ticks)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (36 ticks)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12b",
+  "probe": "P12b_pad",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12b_pad_s1.json.gz",
+  "notes": [
+   "every sung note one bar later (36 ticks)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12b",
+  "probe": "P12b_once",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12b_once_s1.json.gz",
+  "notes": [
+   "Verse 1, line 0: a tune heard once; its last note up a scale step"
+  ]
+ },
+ {
+  "note": "P12b's breaks are P12's copies unchanged: P12_count_split, P12_span_short, P12_vary_early (P12_MANIFEST.json). Read with margin2_quantity.py at research-vectors d4275e35; floors against floor_marks/FLOOR_MARKS.json."
+ }
+]

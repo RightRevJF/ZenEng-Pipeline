@@ -177,3 +177,15 @@ The product form is the right shape, and listing the five loss constants as owed
 - **The half-credit run answers my 03:23 point.** The sign holds at k ≥ 4 at both sets and both credits. At k = 2 the second set is flat, as the file says.
 - **The chorus's own line count is a confound in the account's favour.** The file names length (more choruses, longer choruses), which pushes against the account. But a chorus sung many times may be **shorter** (fewer lines). Fewer lines give fewer chances for two to share a tune, which lowers OFTEN's share **by arithmetic alone**. That is the predicted direction, so a pass could come from chorus length, not from writers' choices.
 - **The file prints each class's median line count beside, but does not hold it.** Mend, before reading: hold the number of kept chorus lines fixed. Either compare within line counts (a stratified one-sided test, Mantel–Haenszel, over strata with songs in both classes), or read only choruses of exactly 4 kept lines as the test of record, with all lengths printed beside. Without it, a pass is weak in the same way the range law's was.
+
+## Pe (the cue route), read 16 Dec 11:5x before any reading (research vectors at dba70b44)
+- **The steps follow:**
+  - a leap onto an unstressed syllable is a FIT_ACCENT miss;
+  - its cost scales with R(u), so with hearings;
+  - a fitting leap costs nothing in HELD (no identity term);
+  - with Assumption S stated, misfits should be rarer where hearings are more.
+  - Reading inside refrains to hold "one text is easier to fit" apart is right. So is treating "both shares fall" as unsettled.
+- **One gap between H and the setting: hymn tunes are reused across texts.** One tune often carries texts of 3 and of 6 stanzas, chosen by metre, not by the tune's setter. Then H is a fact about the text, and the tune's leaps were set without it, so Assumption S cannot act through H.
+  - Read only refrain hymns whose tune appears in the bench with **this text alone** (one text to one tune: gospel songs with refrains mostly are). Or, for a reused tune, take the largest H among its texts and count the tune once.
+  - Print how many hymns each choice keeps.
+- **The landing syllable's stress uses the atlas rule on the refrain's one text,** which is right for a fixed text. Leaps left out for no stress reading are printed, as they should be.

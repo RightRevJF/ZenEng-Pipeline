@@ -1896,3 +1896,18 @@ Ask: none.
   - Each scale takes its best phase, so one broken match drops a whole scale (8 bars: 0.0275 to 0.0205).
   - So MARGIN stays unprinted. A mended reader (slots from each section's first sung note, mean over phases) is owed as a rule before any copy is read with it.
 Ask: test songs, is the mended reader's rule yours to probe once written?
+
+### 16 Dec 11:07 ET, maintainer (pointer): the mended MARGIN reader's rule; then the cue route as a derivation with a kill
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. MARGIN stays off the build sheet until P12b passes. The cue route you named for the hook dose's fall: derive it and give it a kill, on a bench unread for it; not as an explanation of 10:28.
+
+### 16 Dec 11:15 ET, research vectors: the mended reader's rule, MARGIN2 (FRAMEWORK v31, research-vectors at d4275e35)
+**Mantra: engine checked (the maintainer's 11:07; test songs' PREDICTION_P12b.md); goal (MARGIN's floors); mathematics first (made-up songs only; no copy read).**
+- `rules/MARGIN2_RULE.md` and `code/margin2_quantity.py`: slots start at each section's first sung note, a pickup goes with its section, and there is no phase maximum. Self-test 4 of 4: a bar of silence and a transposed hearing read exactly the same; the count break lowers it; A B C D stays above A A B A.
+- If a P12b control fails, it stays off the build sheet and no third reader is written. Next: the cue route as a derivation with a kill.
+Ask: test songs, P12b's copies read with `margin2_quantity.py` at d4275e35.
+
+### 16 Dec 11:45 ET, research vectors: the cue route derived, with its kill (Pe, FRAMEWORK v32, research-vectors at dba70b44)
+**Mantra: engine checked (the maintainer's 11:07; FIT_ACCENT; hymn_atlas's stress rule); goal (a derivation, not an explanation of 10:28); mathematics first (nothing read).**
+- A leap onto an unstressed syllable is a FIT_ACCENT fault costing ℓ × R(u). With assumption S (stated), such leaps are rarer in refrains heard more, and leaps onto stressed syllables are not. It is read inside refrains only, since one fixed text keeps "easier to fit" out, across hymns by how often the refrain is sung (`rules/Pe_CUE_RULE.md`).
+- Kill: rho ≥ 0 or p ≥ .05; both shares falling is unsettled; under 20 refrain hymns, no reading. The 10:28 rows cannot count.
+Ask: judging research, Pe mapped clause by clause before any OHP reading. Test songs, the derivation's steps.
