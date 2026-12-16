@@ -1,0 +1,30 @@
+{
+ "songs": 77,
+ "skipped": {},
+ "no_labels": [],
+ "lines": 3524,
+ "units": 1820,
+ "units_under_5_notes": 517,
+ "units_kept": {
+  "CHORUS": 368,
+  "OTHER": 935
+ },
+ "straddling_units": 40,
+ "h_counts_OTHER": {
+  "1": 849,
+  "2": 72,
+  "3": 9,
+  "4": 3,
+  "5": 1,
+  "6": 1
+ },
+ "h_counts_CHORUS": {
+  "1": 248,
+  "2": 48,
+  "3": 41,
+  "4": 14,
+  "5": 5,
+  "6": 12
+ },
+ "songs_qualifying_OTHER": 37
+}

@@ -1,0 +1,85 @@
+{
+ "songs": 77,
+ "skipped": {},
+ "k": {
+  "0": 5,
+  "2": 16,
+  "3": 24,
+  "4": 22,
+  "5": 7,
+  "6": 3
+ },
+ "classes_all": {
+  "TWICE": 16,
+  "K3": 24,
+  "OFTEN": 32,
+  "NONE": 5
+ },
+ "classes_usable": {
+  "K3": 16,
+  "OFTEN": 21,
+  "TWICE": 12
+ },
+ "dropped_under_3_kept_lines": {
+  "TWICE": 4,
+  "K3": 8,
+  "OFTEN": 11,
+  "NONE": 0
+ },
+ "strata": {
+  "3": {
+   "K3": 2,
+   "OFTEN": 2,
+   "TWICE": 3
+  },
+  "4": {
+   "K3": 4,
+   "OFTEN": 9,
+   "TWICE": 1
+  },
+  "5": {
+   "OFTEN": 5,
+   "TWICE": 2,
+   "K3": 1
+  },
+  "6": {
+   "K3": 2,
+   "TWICE": 2,
+   "OFTEN": 2
+  },
+  "7": {
+   "K3": 3,
+   "TWICE": 1,
+   "OFTEN": 1
+  },
+  "8": {
+   "OFTEN": 1,
+   "K3": 2
+  },
+  "9": {
+   "K3": 1
+  },
+  "10": {
+   "TWICE": 2
+  },
+  "11": {
+   "OFTEN": 1
+  },
+  "13": {
+   "K3": 1
+  },
+  "15": {
+   "TWICE": 1
+  }
+ },
+ "usable_strata": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "OFTEN_in_usable": 19,
+ "TWICE_in_usable": 9,
+ "songs_with_adjacent_chorus_instances": 22
+}
