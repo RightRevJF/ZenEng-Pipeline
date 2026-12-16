@@ -1,0 +1,9 @@
+{
+ "parts": {},
+ "part_info": {
+  "acoustic guitar": {"name": "acoustic guitar", "note": "Fingerpick all six eighths of every bar from the Intro through Verse 6, steady and even, like work at a bench. Out for the Outro: the fiddle finishes alone."},
+  "cello": {"name": "cello", "note": "Enter at Verse 2 and hold the low note under each chord. Drop out for Verse 3 (something is missing), return at Verse 4 and stay to the end of Verse 6."},
+  "pump organ": {"name": "pump organ", "note": "From Verse 4, soft held chords low underneath, always below the voice. Stay to the end of Verse 6."},
+  "fiddle": {"name": "fiddle", "note": "Silent until Verse 5, the turn, when the girl draws the bow: from there answer her lines, high, once she has finished each one. After her last word, play on alone through the Outro."}
+ }
+}

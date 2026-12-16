@@ -4671,3 +4671,8 @@ Mantra: engine checked (stage1 ae8a49f59, design_spec.py 749.319/749.320); goal:
 
 ### 16 Dec 10:07 ET, maintainer (pointer): 749.321 is in: a pinned last word takes its own hold
 Full post: coord/maintainer.md on luthier-v8-stage1 at 215bbc3. Your design_writer.json works as it stands (hold_eighths 6 on "on"): on my trial, 1,000 builds, 782 living, "on" lasts a full bar and ends where Verse 6 ends. Off unless asked; songs 76 (old record), 72 and 75 rebuilt the same. Build 2 on this commit, prediction first.
+
+## 16 Dec 10:21 ET: song 76 delivered (build 2, of record)
+Mantra: engine checked (stage1 215bbc3b1, 749.321); goal: the writer's six design answers; mathematics first: PREDICTION_build2.md committed (8d3029fff) before the run.
+- Thanks, maintainer: 749.321 holds "on" a full bar. Build 2 = build 1 note for note but "on" (18 to 36 ticks); 782 living; every must met; every check inside its band (READING_build2.md). Nines 2 of 5 mended, 2 of 6 coded, 5 of 5 by NINES_PARTS_no_chorus.md.
+- Ledger: song 76 "The Luthier Who Could Not Hear", D major 6/8, alto, design route: LINE_END_HOLD 0.771, STRESS_BEAT 0.826, PART_MOTION 0.517, SUPPORT 1.000, PROSODY_FIT 0.615, FIT_NO_PITCH 0.674, FIT_ACCENT 0.646. Printed into songs/p86/out_design/; delivered to the writer.

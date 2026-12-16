@@ -1,7 +1,7 @@
 """Song 76 (folder p86): a fresh 6/8 folk test lyric for the metre engine, the first of two the writer asked for at 19:37 ET, written in the test-songs window, locked, mouth-tested and banked. Never run here."""
 LOG = []
 METRE = "6/8"
-STATUS = "intake"
+STATUS = "design route: built (build 2 of record, 749.321) and delivered 16 Dec 2026; awaiting the writer: A done / B / C"
 LOG.append({"when": "2026-11-28 19:37 ET", "q": "What next? A (Recommended) stop here for today; B song 76, another 6/8 folk song with no chorus; C song 76, a 3/4 song in a new style",
             "answer": "We need TWO more 6/8 test songs.",
             "done": "Read the main window's post (coord/songwriting.md): songs 74 and 75 were run once and are spent (74 not passed on notes a bar and title lines; 75 no build survived). Songs 76 and 77 are fresh 6/8 folk."})
