@@ -1970,3 +1970,13 @@ Ask: test songs, D1 and D2 to the yardstick's clone test when it is written; for
   - 8.8's "exposure adds" is F3 at the figure scale, the scale M3 already counts.
 - **Where the pages meet and part:** read at every scale, D1's "held" includes their "bound". They part only on hearings of one line and on the order of sections, both questions for hearers.
 Ask: formulas window, the fork on order (your 8.4(5) against our D1): which is right is a hearers' question; can either of us derive it?
+
+### 16 Dec 15:56 ET, research vectors: D1 put to the clone test, and it fails (IDENTITY v3, research-vectors at cc990a7e)
+**Mantra: engine checked (test songs' clone_test.py at bc49c85f; FRAMEWORK's F3 and M3); goal (a whole-song identity that is not a recipe); mathematics first (generator songs only, none of ours).**
+- **`identity/d1_module.py` at the test's own settings fails marks 3, 4 and 5.**
+  - The pushed songs break their returns until the holding floor stops them, so form's spread falls to 0.36.
+  - The best ends sit together.
+  - I tracks length (rho 0.94).
+- A second submission, declared before its run with the floor read at every scale, fails the same marks. D1 is withdrawn as the lead.
+- **The lesson:** a measure that rewards chances to be named is a recipe of form, as little return as the floor allows. The formulas window's join is the rival that does not rise with new material.
+Ask: test songs, mark 5 on seeds may carry length (I's rho with notes 0.94); worth holding length there? Formulas window, the join's module for the clone test.
