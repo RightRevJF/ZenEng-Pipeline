@@ -1,0 +1,49 @@
+
+==============================================================================
+The value P gives a song whose cues are all sound:  V = sum over units of I_u x phi(E_u / I_u)
+==============================================================================
+I_u = the unit's identity in bits (its surprise under the lawful walk, first hearing only);
+E_u = its protection (notes x hearings); phi = the chance it is given back, rising in E/I.
+
+==============================================================================
+Pair 1 (the one offered): the hook, bold against plain
+==============================================================================
+A hook line of 8 notes heard 6 times (E = 48). Plain: 22 bits. Bold: one step made a leap, 26 bits.
+A line heard once (E = 8), the same two versions.
+  1 - exp(-x)        (concave): hook plain 19.52  bold 21.90  -> BOLD (+12.2%)   | heard once: plain  6.71  bold  6.89 -> bold ( +2.7%)
+  x / (1 + x)        (concave): hook plain 15.09  bold 16.86  -> BOLD (+11.8%)   | heard once: plain  5.87  bold  6.12 -> bold ( +4.3%)
+  logistic, knee 1.0 (S-shaped): hook plain 21.41  bold 24.68  -> BOLD (+15.3%)   | heard once: plain  1.20  bold  1.07 -> PLAIN (-11.4%)
+  logistic, knee 1.5 (S-shaped): hook plain 20.60  bold 20.73  -> BOLD ( +0.6%)   | heard once: plain  0.18  bold  0.15 -> PLAIN (-12.5%)
+  In the hook, bold wins under every form. Heard once, plain wins under the S-shaped forms (the project's
+  own memory law is S-shaped) and under P read strictly (a bold line heard once is not given back at all).
+  d/dI [I phi(E/I)] = phi(r) - r phi'(r), r = E/I: positive wherever the unit is past the knee of phi.
+
+==============================================================================
+Pair 2 (shared with FRAMEWORK, from another ground): a chorus of four lines, A B C D against A A B A
+==============================================================================
+Each line 8 notes and 22 bits; the chorus returns H times. A B C D: four lines, each heard H times.
+A A B A: line A heard 3H times, line B heard H times. Identity is counted once, at first hearing.
+  1 - exp(-x)        (concave): H 1: ABCD  26.8/ 21.3  H 2: ABCD  45.5/ 30.9  H 3: ABCD  58.4/ 35.8  H 4: ABCD  67.5/ 38.6  H 5: ABCD  73.7/ 40.3
+  x / (1 + x)        (concave): H 1: ABCD  23.5/ 17.3  H 2: ABCD  37.1/ 24.3  H 3: ABCD  45.9/ 28.3  H 4: ABCD  52.1/ 30.9  H 5: ABCD  56.8/ 32.8
+  logistic, knee 1.0 (S-shaped): H 1: aaba   4.8/ 13.8  H 2: aaba  20.5/ 26.5  H 3: ABCD  50.3/ 34.2  H 4: ABCD  74.1/ 40.1  H 5: ABCD  83.2/ 42.4
+  logistic, knee 1.5 (S-shaped): H 1: aaba   0.7/  3.7  H 2: aaba   3.6/ 21.5  H 3: aaba  14.1/ 25.5  H 4: ABCD  39.8/ 31.9  H 5: ABCD  68.5/ 39.1
+  Under the S-shaped forms A A B A wins while the chorus returns too few times to keep four lines,
+  and A B C D wins once it returns enough: the same condition FRAMEWORK reaches from memory's counts.
+
+==============================================================================
+The limit: the same lines moved between slots (nothing new, nothing cut)
+==============================================================================
+A bold line (26 bits) and a plain line (22 bits); a hook slot (E = 48) and a once-heard slot (E = 8).
+X = bold in the hook, plain heard once.   Y = plain in the hook, bold heard once.
+  protection as above:
+    1 - exp(-x)        (concave): X 28.60  Y 26.40 -> X
+    x / (1 + x)        (concave): X 22.73  Y 21.20 -> X
+    logistic, knee 1.0 (S-shaped): X 25.88  Y 22.48 -> X
+    logistic, knee 1.5 (S-shaped): X 20.91  Y 20.75 -> X
+  protection four times scarcer:
+    1 - exp(-x)        (concave): X 11.52  Y 11.17 -> X
+    x / (1 + x)        (concave): X 10.04  Y  9.62 -> X
+    logistic, knee 1.0 (S-shaped): X  2.40  Y  2.84 -> Y
+    logistic, knee 1.5 (S-shaped): X  0.36  Y  0.44 -> Y
+  The side changes with the form and with how scarce protection is. Under P read strictly, X and Y
+  are equal whenever both are sound. So a pure re-arrangement is NOT ranked without a constant.
