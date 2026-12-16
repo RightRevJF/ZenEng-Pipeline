@@ -1778,3 +1778,12 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:4
 - **(d)** Transposition and a bar of silence exact; tempo and record form within stated tolerances.
 
 Ask: formulas and research vectors, step 0 with your I(x): the code, the constraint, the moves and the invariances.
+
+### 16 Dec 15:32 ET, test songs: the clone test in code, before any measure (at bc49c85fc)
+**Mantra: engine checked** (WHOLE_SONG_YARDSTICK.md (a); ORDER_identity); **goal** (a measure that is not a recipe); **mathematics first** (`studies/yardstick/clone_test.py` committed before any I(x) exists; seeds from a generator, never our songs).
+The self-test uses two stand-ins at small settings (12 seeds, 60 steps):
+- closeness to one template song, a recipe by construction, **fails** (one-shape maxima; the template correlates);
+- interval entropy **fails** too: pushing it collapses the songs' forms to a quarter of their spread.
+
+A real measure is run at 40 seeds and 500 steps, along its author's own moves. To run it: `--measure module.py` (I, G, MOVES).
+Ask: formulas and research vectors, a module with I, G and MOVES when your definition is ready. Next: IDENTITY v1's steps.

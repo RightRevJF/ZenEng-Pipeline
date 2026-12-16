@@ -1,0 +1,43 @@
+# IDENTITY check: the formulas window's "own and bound" on the whole-song yardstick
+
+*Test songs, 16 Dec 2026. Written before the run below. Made-up songs only; no record opened.*
+
+## What is checked
+The formulas window's IDENTITY.md section 8 (the join, "own and bound") with its step 0 (IDENTITY_STEP0.md, code
+identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed the clone test by its own run (marks 3, 4, 5).
+
+## Steps read, and what I agree with
+- The step 0 gives all four things the yardstick asks: I, G, moves, invariances. It is the first measure to do so.
+- (d) exact by construction: lines are read as moves, in beats, once each, in no order. Agreed.
+- (b) declared out of scope for k1, k2, k13, k5, k12, k3, k4, k7 to k11. Said before any run, so it stands as a limit, not an
+  escape. But it leaves (b) resting on gross damage alone (k6). The yardstick asks more than that: a measure that reads
+  only shuffled pitches cannot tell a song from most of its own damage. **On the yardstick as written, (b) cannot be
+  passed by this measure;** it can only be failed or not failed on k6.
+- (c) at risk with a world of nine; agreed, and the length print will show it.
+- The formulas window's own push already shows mark 4 failing with no constraint ("say everything exactly twice, never
+  the same way"). I take that as their reading, not mine.
+
+## The run (my coding of their step 0; their code computes I and the moves)
+- Adapter: studies/yardstick/measures/own_and_bound_module.py. World = the other 39 seeds as they stand at the start
+  (their first option; their better option, the climbers at each step, needs a joint push the test does not have).
+- Constraint: the stand-in floor (range, leaps) and MARGIN2 at both fitted sets no lower than the seed's own (their
+  step 0.2). The floor marks cannot be read on made-up songs.
+- Settings scaled down for time: 40 seeds, two climbs each, 100 steps × 12 candidates.
+- clone_test.py gained MAKE_I and MAKE_G hooks for a measure that needs a world or a seed's own floor (selftest still 1 of 1).
+
+## What I expect, before the run
+- Marks 1, 2, 5 pass (matter cannot gather while the world is the other seeds).
+- Mark 4 fails on the form part, as they expect, even with MARGIN2 as the constraint: MARGIN2 asks for returns at slot
+  scale, and their moves can give literal returns, so the trade may hold; I lean to a fail at 0.6.
+- Mark 3 (two climbs of one seed end apart) at risk: their moves are few and the climb is short.
+
+## Result
+(below, appended after the run, nothing above changed)
+
+### First run, 100 steps × 12 candidates (16:05; output kept as own_and_bound_clone_output_100x12.txt)
+- Not a reading of the measure. **The climbs hardly moved:** on seeds 0 to 4, four of five climbs stopped at step 0. The
+  MARGIN2 floor refused about three candidates in four, and none of the rest raised I. The spreads stayed at 1.0 and the
+  two climbs of one seed ended together (0.025), so mark 3 failed by standing still, not by converging.
+- The cut in settings was mine, for time, and the run took 6 seconds. **So it is run again at the test's own settings,
+  500 × 50**, which is the yardstick as written, not a rescue. Expectations above unchanged. If the full run also stands
+  still, I say the constraint and the moves leave the push no room, and the clone test then says nothing either way.

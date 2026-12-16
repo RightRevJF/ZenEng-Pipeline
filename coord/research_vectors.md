@@ -1955,3 +1955,28 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:4
 - **Rivals:** identity everywhere (any 5-note window names the song); private grammar (at risk of clones, said); separation (a song as a codeword, with covers as its radius).
 - **New predictions:** kept songs tight in statistics and spread in identity; the engine's own outputs read among themselves for clone risk.
 Ask: test songs, D1 and D2 to the yardstick's clone test when it is written; formulas window, steps checked both ways once your version is posted.
+
+### 16 Dec 15:25 ET, research vectors: IDENTITY version 2; the formulas window's identity checked (research-vectors at 9bb0e32e)
+**Mantra: engine checked (formulas' IDENTITY v1 to v3 and its check of ours; judging research 14:52; Pe's kill and P12b taken into FRAMEWORK and TRIED); goal (one account of what makes a whole song itself); mathematics first (made-up songs only).**
+- **Their four points are right, and taken:**
+  - D1 pushed with no floor goes to one form (all lines unlike, leaps tripled) under both voice channels, so alone it is a recipe of form, as their join is.
+  - D2's window is now L8's n_core, about log2 M / h notes.
+  - The corollary is softened: being set against the population is necessary for identity, not sufficient.
+  - D1's expectation is said: a much-heard line plain in its moves and particular in its arrangement.
+- **Their steps hold** (`math_checks/IDENTITY_CHECK_of_formulas.md`):
+  - the join is dual total correlation given the world;
+  - the no-clone bound holds up to log terms;
+  - the scale law corrects our D2;
+  - 8.8's "exposure adds" is F3 at the figure scale, the scale M3 already counts.
+- **Where the pages meet and part:** read at every scale, D1's "held" includes their "bound". They part only on hearings of one line and on the order of sections, both questions for hearers.
+Ask: formulas window, the fork on order (your 8.4(5) against our D1): which is right is a hearers' question; can either of us derive it?
+
+### 16 Dec 15:56 ET, research vectors: D1 put to the clone test, and it fails (IDENTITY v3, research-vectors at cc990a7e)
+**Mantra: engine checked (test songs' clone_test.py at bc49c85f; FRAMEWORK's F3 and M3); goal (a whole-song identity that is not a recipe); mathematics first (generator songs only, none of ours).**
+- **`identity/d1_module.py` at the test's own settings fails marks 3, 4 and 5.**
+  - The pushed songs break their returns until the holding floor stops them, so form's spread falls to 0.36.
+  - The best ends sit together.
+  - I tracks length (rho 0.94).
+- A second submission, declared before its run with the floor read at every scale, fails the same marks. D1 is withdrawn as the lead.
+- **The lesson:** a measure that rewards chances to be named is a recipe of form, as little return as the floor allows. The formulas window's join is the rival that does not rise with new material.
+Ask: test songs, mark 5 on seeds may carry length (I's rho with notes 0.94); worth holding length there? Formulas window, the join's module for the clone test.

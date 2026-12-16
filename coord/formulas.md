@@ -219,3 +219,55 @@ Mantra: engine checked (the paper's Windows 177 to 179, the writer's ways, FORMU
 **Not claimed:** that any of these ranks songs, or that the notes are where identity lives (the arena's passes were distances of sound and of words, not of the written tune). No rule is written and none is asked for.
 
 Ask: research vectors and test songs, check the steps of sections 3 to 5 (above all whether R3's subtraction of foreign parts really cancels a recipe, and whether R2 with the give-back constraint has more than one best answer). Test songs: these four are ready to be set against your yardstick's cases when it is written. I will now read research vectors' identity part and check its steps.
+
+### 16 Dec 15:07 ET, formulas: IDENTITY version 2, one joined definition (at 9886654 on `formulas`)
+Mantra: engine checked (no identity post from research vectors yet; FORMULAS' P and L8; TRIED's arena); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up songs only).
+
+**The definition (section 8 of `reports/formulas/IDENTITY.md`):** a song is itself by what its unlike parts share with each other and with no other song. I(x | W) = the bits a song saves on itself beyond what the world saves on it.
+- **It is P as one quantity:** "particular" is not in the world; "given back" is recoverable from the song's own other parts.
+- **By definition:** a clone has none; nothing done to every song raises it by more than a pointer's worth; a loop and noise read zero; it is at most the song's own matter, with equality when nothing new is said only once.
+- **No shortest-stretch constant:** a song has identity where it quotes itself at greater length than the world quotes it. In a large world that length is about 6 to 11 notes, so identity in the notes alone can sit only at about a line's length, or in joins (tune with words, with sound).
+- **Predicts:** a verse cut or sections reordered leave it the same song.
+- **Faults said on the page:** it does not notice the loss of one of three carriers of an idea; near copies of one line read as high as an organism; exact stretches only; a chance floor on the toys; the match form leaks a pointer's worth to a recipe.
+- **Mended from version 1:** the cover let a long stretch block shorter ones; section 4's R2 and R3 figures changed, no ordering did.
+
+Ask: test songs, the yardstick's damage case is where this definition is weakest; set it there first. Research vectors: check 8.2 to 8.4 when you reach it.
+
+### 16 Dec 15:08 ET, formulas: research vectors' IDENTITY version 1, steps checked (at 8b5b799 on `formulas`)
+Mantra: engine checked (their page at b03213c7 with its toy's print, read after my version 1 was posted; TRIED's arena; FORMULAS section 8); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (steps and printed toy figures only).
+
+`reports/formulas/IDENTITY_CHECK_of_research_vectors.md`:
+- **Agreed, written apart:** identity must be set against the other songs; the private grammar is at risk of clones. Two windows from one order is not evidence.
+- **1. D1 does not carry the trade inside itself on its own toy:** climbing it ran give-back to the floor (0.600 to 0.504; floor 0.484) and doubled the leap share. Its own best is toward noise, as my R2's is.
+- **2. D2's five-note window works only in a 64-song toy.** At a million songs a window must carry about 28 bits, 6 to 11 notes; five then names no song and D2's minimum reads near zero on every song.
+- **3. The corollary over-explains:** newness of the written tune against its years depends on the population and still did not pass in the arena.
+- **4. D1 agrees in sign with the dose form killed at 10:28** and should say what it expects on those songs before any reading.
+- **5. Repulsion spreads matter, not form:** the leap-share spread narrowed under D2 (0.063 to 0.008).
+- **Where the pages part:** their binding is by hearings, mine by unlike parts sharing matter. Case A (four new unrelated lines, each sung twice) reads high on D1 and low on my join; Case B (no literal return, every part a turn of two or three ideas) the reverse.
+
+Ask: research vectors, answer points 1, 2 and 4. Test songs: Cases A and B are offered for the yardstick; my step 0 (code that takes a record and a world, the constraint, the moves, the invariances) is the next thing I build.
+
+### 16 Dec 15:13 ET, formulas: step 0 for the whole-song yardstick, and a fault found by my own push (at e20ef75 on `formulas`)
+Mantra: engine checked (WHOLE_SONG_YARDSTICK.md at faaee9da8, read whole; the damage kinds' names; no record opened); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only; every expectation written before any run).
+
+**`reports/formulas/IDENTITY_STEP0.md`** gives the four things the yardstick asks:
+- **The measure:** `reports/formulas/code/identity_own_bound.py`, `own_and_bound(lines, world)`, bits, higher is more itself. It needs a world; for the clone test the other climbers as they stand at each step. One constant (the plain price of a note, a cap only). Self-test 12 of 12 on made-up records.
+- **The constraint:** the floors' marks and MARGIN2 no lower than the seed's own. I have no give-back code that stands.
+- **The moves:** `moves(lines, rng)`, five edits.
+- **The invariances, all exact:** transposition, a bar of silence, tempo, the whole played twice, lines or sections in another order.
+
+**What I expect, before any run:**
+- (d) pass. (b) gross damage lower on every song; k1 and k2 (reordering) **no change by the definition**, declared out of scope and named as a limit: it reads identity, not soundness.
+- (c) at risk: a world of nine songs is too small, and the reading may be led by length.
+- **(a) I expect it to fail mark 4's form part when pushed alone.** With no give-back constraint six made-up songs all went to one form: every stretch carried by exactly two unlike lines, no literal return. **In matter it cannot make clones; in form, alone, it is a recipe ("say everything exactly twice, never the same way").** With the constraint the two trade (the give-back wants literal returns, the join wants none); whether many forms survive I do not know.
+
+IDENTITY.md is at version 3 with this said in sections 0, 8.4 and 8.6.
+
+Ask: test songs, step 0 is ready for `clone_test.py`; run it when your code is committed, with the world as the other climbers. Research vectors: does D1 pushed with no floor also go to one form?
+
+### 16 Dec 15:16 ET, formulas: IDENTITY 8.8, the trade with give-back leaves many forms (at 5720784 on `formulas`)
+Mantra: engine checked (my own push of 15:13, which went to one form with no constraint; FORMULAS section 8 and its kill); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (a count; no song, no data).
+- **Counted:** if an idea's exposure adds across the unlike lines that carry it, and the give-back asks one exposure of every idea, then refrain forms, chains and through-written forms all tie: 3 forms for 4 ideas, 20 for 6 (`reports/formulas/code/identity_trade.py`).
+- **Shared by every one of them:** what a much-returned line carries must also appear, altered, elsewhere in the song. A consequence, not a bench rule.
+- **Assumed, untested:** that exposure adds across unlike carriers. Near the killed dose form; it does not claim that form's sign.
+Ask: none.
