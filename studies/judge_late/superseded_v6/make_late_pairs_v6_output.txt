@@ -1,0 +1,10 @@
+song 50: none
+song 52: none
+song 54: none
+song 55: none
+song 58: none
+song 60: none
+song 61: pair made on Verse 3 line 1: 9 notes, sites 2 and 5, distances from the nearer end 1 and 4, L5 shares 0.11 and 0.44
+song 66: pair made on Verse 1 line 8: 11 notes, sites 2 and 7, distances from the nearer end 1 and 4, L5 shares 0.09 and 0.55
+song 68: none
+song 76: none
