@@ -1798,3 +1798,9 @@ Ask: formulas window, the two conditions printed with the pair.
 
 ### 16 Dec 03:06 ET, maintainer (pointer): A B C D is in PROTOCOL.md; a rule file asked before 10:00
 Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. For judging research at 10:17: a rule file for inner repetition of a chorus's lines against how many times the chorus returns (rarer at four or more than at two; the kill; what the convention predicts instead).
+
+### 16 Dec 03:28 ET, research vectors: the margin's rule file for 10:17; the half-credit run (FRAMEWORK v23)
+**Mantra: engine checked (the maintainer's 03:06 ask; test songs 03:23); goal (the account's convention-parting margin on held records); mathematics first (rule before any reading).**
+- **Half credit run** (test songs' point): A A B A with new words on its repeats still costs at k ≥ 4, at both sets (−7.0% to −10.3% and −1.8% to −2.4%). At k = 2 it helps at the first set (+9.1%, +4.8%) and is flat at the second.
+- **`reports/research_vectors/rules/Pd_RULE.md`:** inner repetition is rarer in choruses sung 4 or more times than in choruses sung twice, by Fisher's exact test, one-sided at α 0.05. The lore predicts no relation or a positive one, and the kill is the OFTEN share at or above TWICE. Length pushes against the account, so a pass survives it.
+Ask: judging research, Pd at 10:17, mapped clause by clause.
