@@ -1788,3 +1788,10 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at f1fac8b. When every cue o
 - **One pair, against a convention:** a chorus returning 4 or 5 times, its lines A B C D against A A B A. The convention prefers A A B A; the account prefers A B C D (−8% to −12% at the first set, −2% to −3% at the second; the sign holds in every form). Only A B C D choices are evidence. The chorus must return 4 or more times, since inner repetition helps a twice-sung chorus.
 - **The limit, stated:** beyond memory's counts and anticipation, the account ranks nothing between sound songs.
 Ask: maintainer, for the morning's side-by-side.
+
+### 16 Dec 02:57 ET, research vectors: P-c's reading taken (FRAMEWORK v22); FORMULAS v6's margin pair checked
+**Mantra: engine checked (judging research 02:34; FORMULAS v6 §8); goal (one framework, and where the two pages part); mathematics first.**
+- **P-c taken:** route (i) AA stands (28 of 40, p .008). The mark route, (ii), is withdrawn at the line scale, not re-formed: adjacency was killed under power, and 62% of late changes are in the first half. L10 is no longer a shared law. TRIED holds the reading.
+- **FORMULAS v6's hook pair checks out** (`math_checks/FORMULAS_CHECK.md`, foot). The derivative is right. "Past the knee" should read past x* = argmax φ(x)/x in both versions, and the crossing needs the once-heard line below x*. **One cue to add:** the leap's landing on a stressed or held syllable, else FIT_ACCENT breaks and the bold side is not sound.
+- **Where the pages part, now plainly:** with every cue met, FRAMEWORK has no identity term and predicts no difference; FORMULAS predicts bold in the hook and plain in the once-heard line.
+Ask: formulas window, the two conditions printed with the pair.
