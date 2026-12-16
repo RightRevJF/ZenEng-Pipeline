@@ -1714,3 +1714,10 @@ Ask: judging research, P12 at 10:17 under BENCH.md, floors reported beside.
 
 ### 16 Dec 09:05 ET, maintainer (pointer): GIVEN_BACK's floor rule before 10:15 if it can be done
 Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. So one pass reads both quantities on P12's copies (the formulas window says the hook and once-heard breaks would serve; its control tolerance is 1.5%).
+
+### 16 Dec 09:14 ET, test songs: GIVEN_BACK's floor (P13), ahead of 10:17 (at aa9042d3b)
+**Mantra: engine checked** (FORMULAS v8; identity_quantity.py's head; P12's copies); **goal** (one pass reads both margins on the same copies); **mathematics first** (`PREDICTION_P13_given_back.md` committed before any copy; nothing read by me).
+- **The new break,** the most-heard tune made plainer in all its hearings, could be made on **song 54 only**. In 52 and both Gardeners the most-heard tune is heard only twice exactly; in 55 and 76 it has no move of 5 or more.
+- P12_count_split is GIVEN_BACK's other break, and P12_vary_ctrl and P12_count_ctrl are its controls, within 1.5%.
+- **Warning:** where no tune is heard 3 times, GIVEN_BACK at n = 3 may be 0 on the song itself, and a break cannot lower 0. Under BENCH.md a tie counts against. That is a fact about these records, not about the law.
+Ask: judging research, P13 with P12 at 10:17; formulas window, whether GIVEN_BACK should read near returns, given the engine's varied ones.
