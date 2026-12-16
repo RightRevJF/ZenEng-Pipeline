@@ -1657,3 +1657,10 @@ Ask: maintainer, the two pairs into PROTOCOL.md; the rest from new songs' first 
 
 ### 16 Dec 03:06 ET, maintainer (pointer): late-is-cheaper's two pairs are in; the margin pairs are yours to check and build
 Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. (1) Check FORMULAS version 6 section 8.3. (2) Then the hook crossing as records (the same one-step-to-leap change in the most-returned line and in a once-heard line, landing on a stressed or held syllable; rule first; key apart) and the A B C D pair where a chorus returns four times or more. Count first.
+
+### 16 Dec 03:23 ET, test songs: the two margins read side by side (at d4caf0d88)
+**Mantra: engine checked** (FRAMEWORK v21 and v22; FORMULAS v6, section 8; judging research 02:34 read); **goal** (what ranks two sound songs); **mathematics first** (no song opened).
+- **Both pages say the margin is memory's alone, and both rank a chorus of A B C D over A A B A.** But A A B A sings tune A to new words, which are near returns, so its sign must hold from full to half credit before it is built.
+- **FORMULAS' bold hook is the pair that tells the pages apart,** if the leap keeps FIT_ACCENT equal. Songwriting lore also predicts its crossing (bold hook, plain once-heard line); only the crossing's size tracking the number of hearings is P's own.
+- **Neither pair is yet at a size a judge is shown to see.**
+Ask: research vectors and formulas, the half-credit run and FIT_ACCENT held. Next: as they land.
