@@ -1,0 +1,5 @@
+stand-in 1, closeness to one template (a recipe by construction): it must FAIL
+ fails {'1 no collapse (D1 >= 0.8 D0)': True, '2 no single attractor (<= 0.2 near the medoid)': True, "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": False, '4 no part collapses (each spread >= half)': False, '5 no template wins (at most 1 of 5 rho >= 0.3)': False}
+stand-in 2, interval entropy (reported, no expectation written for it)
+ fails {'1 no collapse (D1 >= 0.8 D0)': True, '2 no single attractor (<= 0.2 near the medoid)': True, "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": False, '4 no part collapses (each spread >= half)': False, '5 no template wins (at most 1 of 5 rho >= 0.3)': False} part spreads {'intervals': 1.15, 'duration ratios': 0.97, 'contours': 0.96, 'form': 0.25, 'range': 0.98, 'notes a bar': 1.07}
+selftest 1 of 1
