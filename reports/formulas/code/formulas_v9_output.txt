@@ -1,0 +1,20 @@
+1. Under section 8's three choices (one giver-back for every line; hearings the only protection; the returned
+   line itself carries the identity), a line's best identity is where d/dI [I phi(L h / I)] = 0, that is
+   phi(r) = r phi'(r) at r = L h / I. If that has a root x*, then I* = L h / x*: RISING in h. If it has none
+   (a concave phi), I* is the ceiling at every h: NO relation. A fall is not possible for any rising phi.
+   1 - exp(-x)       : bits a note at h = 1, 2, 3, 4, 6, 8: 5.00 5.00 5.00 5.00 5.00 5.00   never falls
+   x/(1+x)           : bits a note at h = 1, 2, 3, 4, 6, 8: 5.00 5.00 5.00 5.00 5.00 5.00   never falls
+   logistic knee 1.0 : bits a note at h = 1, 2, 3, 4, 6, 8: 1.50 1.50 2.17 2.89 4.33 5.00   never falls
+   logistic knee 2.5 : bits a note at h = 1, 2, 3, 4, 6, 8: 1.50 1.50 1.50 1.50 1.78 2.37   never falls
+   x^3/(1+x^3)       : bits a note at h = 1, 2, 3, 4, 6, 8: 1.50 1.59 2.38 3.17 4.76 5.00   never falls
+   So the bench's fall refutes the three choices together, whatever the curve. The curve decided only
+   whether there was a relation, never its sign.
+
+2. With the singers in. Two losses, not one: memory (helped by hearings) and the voice (not helped).
+   A line that everyone must sing is capped by the least exact voice: s <= s_crowd. A line only the lead
+   sings is capped by the lead's voice: s <= s_lead > s_crowd. Everyone's lines must be learnt inside the
+   song, so they need hearings; the lead's lines need none. Made-up songs (x = 1.4 hearings for each bit a note):
+   lead and crowd lines mixed (4 of everyone's, 8 of the lead's): boldness up with hearings in 16, down in 1982 of 2000
+   every line everyone's, sung through 4 stanzas (a hymn):          up in 1222, down in 744 of 2000
+   Mixed songs fall, by who sings what. A book where every line is everyone's does not fall.
+   (Made-up values show only that the reasoning gives these signs. They are not evidence.)

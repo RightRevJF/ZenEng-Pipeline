@@ -1,8 +1,8 @@
-**Mantra: engine checked (section 1; for version 2: test songs' and research vectors' checks of version 1, FRAMEWORK v10, THE_YARDSTICK, the maintainer's bar of 16:36; for version 3: both windows' checks of version 2, research vectors' check of the range law, test songs' `judge_late/WHY_NO_PAIRS_YET.md`, the maintainer's 18:42 and 19:43, PROTOCOL.md as amended; for version 5: both windows' checks of version 4, FRAMEWORK v15 to v17, the maintainer's 22:00, the paper's Window 120 on the varied return; for version 6: the maintainer's 02:04 question on the margin, FRAMEWORK v21's answer, judging research's 02:34 readings of P11, the range rule and P-c, test songs' check of version 5; for version 7: both windows' checks of section 8, the maintainer's 03:06, 04:07 and 05:07, FRAMEWORK v24, test songs' dry count of the hook records; for version 8: the maintainer's 07:02 briefing and 08:05 queues, FRAMEWORK v27's `margin_quantity.py`, test songs' P12); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; this page serves it by asking what a song is the solution to, before asking which song is better); mathematics first (every law was derived before any figure from a song was set beside it; section 7 says which figures were then read, and where the laws failed them).**
+**Mantra: engine checked (section 1; for version 2: test songs' and research vectors' checks of version 1, FRAMEWORK v10, THE_YARDSTICK, the maintainer's bar of 16:36; for version 3: both windows' checks of version 2, research vectors' check of the range law, test songs' `judge_late/WHY_NO_PAIRS_YET.md`, the maintainer's 18:42 and 19:43, PROTOCOL.md as amended; for version 5: both windows' checks of version 4, FRAMEWORK v15 to v17, the maintainer's 22:00, the paper's Window 120 on the varied return; for version 6: the maintainer's 02:04 question on the margin, FRAMEWORK v21's answer, judging research's 02:34 readings of P11, the range rule and P-c, test songs' check of version 5; for version 7: both windows' checks of section 8, the maintainer's 03:06, 04:07 and 05:07, FRAMEWORK v24, test songs' dry count of the hook records; for version 8: the maintainer's 07:02 briefing and 08:05 queues, FRAMEWORK v27's `margin_quantity.py`, test songs' P12; for version 9: judging research's 10:28 readings, the maintainer's 11:07, test songs' and research vectors' checks of version 8, PROTOCOL.md as amended at 11:07); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; this page serves it by asking what a song is the solution to, before asking which song is better); mathematics first (every law was derived before any figure from a song was set beside it; section 7 says which figures were then read, and where the laws failed them).**
 
 # FORMULAS. What a song is the solution to
 
-*The formulas window's one document. Version 8, 16 Dec 2026 (08:4x), amended after four rounds of checks and the first readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v8.py`, and section 8's value as one computable quantity in `code/identity_quantity.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md` and `rules/HOOK_DOSE_RULE.md`.*
+*The formulas window's one document. Version 9, 16 Dec 2026 (11:5x), amended after four rounds of checks and two rounds of readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v9.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md`, `rules/HOOK_DOSE_RULE.md` (read, and its law killed) and `rules/HYMN_RETURN_RULE.md`.*
 
 ## 0. The answer, in one paragraph
 
@@ -10,7 +10,7 @@
 
 > **maximise I(x), the song's identity, subject to: every part of x is given back with chance at least 1 − δ, by a voice and a memory with stated limits, among several singers at once.**
 
-Laws follow from the constraint (section 4). After two checks of the steps, the count is plainer than version 1's: **three large facts derived, four in part, and one, the arch, not derived** (section 5). Two laws are offered for a judge: where in a line a fault falls (L5 step 4; section 12), and, from version 6, **the margin itself: of two sound versions, the one whose most-returned line is the more particular** (section 8).
+Laws follow from the constraint (section 4). After two checks of the steps, the count is plainer than version 1's: **three large facts derived, four in part, and one, the arch, not derived** (section 5). One law is offered for a judge: where in a line a fault falls (L5 step 4; section 12). **The margin this page proposed in versions 6 to 8 was read on the bench on 16 Dec and killed** (section 8): boldness goes down with hearings, not up. The page has no margin law standing.
 
 ## 1. What the project already holds on the question (mantra 1)
 
@@ -248,77 +248,53 @@ Each figure was read **after** its law was written. None was used to form a law.
 | P as a whole | kept tunes at the median complexity, not the least (Street 2022, Window 68) | Agrees in kind: P's optimum is on the edge of the give-back, not at the plainest |
 | P as a whole | chains by ear converge on few pitches, small steps, arches, a beat, twos (Window 68) | Agrees for pitches, beat and twos. Steps and arches are also what the motor rival gives (section 9, item 5) |
 
-## 8. The margin, from P alone (version 6; the maintainer's question of 16 Dec 02:04)
+## 8. The margin: one attempt, read and killed (version 9)
 
-**The question.** When every cue of two songs is sound, what does this account still differ by between them? Which terms can a writer move, and which way? One pair of sound versions it ranks and no convention does, or its limit stated.
+### 8.1 What was claimed (versions 6 to 8), and what the readings did
+The full text is in this file's history at commit `29f1ad4`. In brief:
 
-### 8.1 What is left when every cue is sound
-P's value for a song is the identity it gets given back:
+| Claim | Read | Outcome |
+|---|---|---|
+| With every cue sound, a song's worth is the identity it gets given back, V = Σ I_u φ(E_u / I_u), with protection E = notes × hearings and one curve φ for every line | through the two rows below | **Refuted in this form** (8.2) |
+| **The dose form:** a line's boldness rises with the number of times it is heard, surprise a note = h / x\* (`rules/HOOK_DOSE_RULE.md`, written and mended before reading) | judging research, 16 Dec 10:28, on the lines outside choruses | **Killed, falling:** 13 songs up, 18 down, 6 even. The near count falls too (13 against 24), and so do the three other readings of boldness. Chorus lines are not bolder than the rest either (30 songs against 38), so even the lore's step is absent |
+| **GIVEN_BACK** (`code/identity_quantity.py`), the value as one computable quantity | judging research, 10:28, test songs' P13 | **Failed its floor:** it read 0 on three of our songs (no tune heard three times exactly, as test songs warned), 1 of 4 on the count break, 0 of 5 controls. Not printed at build. Withdrawn from offer; the file stays as the record |
+| The hook pair, bold against plain, and its three levels | not read | **Out of the judge's order** (PROTOCOL.md, 11:07). Its only ground was the dose form |
+| The band of hearings; A A B A with a bold A | not read | **Withdrawn:** both are the dose form's consequences |
+| A B C D over A A B A, shared with FRAMEWORK | Pd, research vectors' rule, 10:28 | Killed by the letter, under power, no sign either way. FRAMEWORK's to carry; this page's ground for it (identity counted once) stands or falls with 8.2 |
 
-> **V = Σ over units of I_u × φ(E_u / I_u)**
+**By the rule's own words** ("what a kill withdraws"): the dose form is withdrawn, and with it the claim that the hook pair tests anything the lore does not. I take it, and nothing is re-formed to pass.
 
-- **I_u** is the unit's identity: its surprise in bits under the lawful walk (Q3), counted once, at its first hearing (Q9).
-- **E_u** is its protection: its notes times its hearings (Q4).
-- **φ** is the chance the unit is given back, rising with protection for each bit.
+### 8.2 Was the sign forced by the principle, or by the curve? (the maintainer's question, 11:07)
+**By neither. It was forced by three choices I added, and they are refuted together.**
+1. *(Derived; `code/formulas_v9.py`.)* Section 8 chose: (a) one giver-back for every line, so one curve φ; (b) hearings inside the song as the only protection; (c) the returned line as the carrier of the identity. Under these a line's best identity solves φ(r) = r φ′(r) at r = L h / I. If that has a root x\*, I\* = L h / x\*: rising. If it has none (a concave φ), the line sits at the lattice's ceiling at every h: no relation. **A fall is not possible for any rising φ** (five curves checked, none falls).
+2. **So the curve decided only whether there was a relation, never its sign.** The bench found a fall. That refutes (a), (b) and (c) together, whatever the curve.
+3. **The three choices were not P's. P's own assumptions say otherwise, and the page had said so and not carried it through:**
+   - A1: a sung pitch is off by the *voice's* noise. Hearings cure forgetting. They do not make an inexact voice exact. Section 8 had one loss; A1 gives two.
+   - A6: the song is given back with others. Who must sing a line is part of the constraint.
+   - L7 step 5 (version 1) already said the part every voice gives back needs more time a note. Section 8 then made that same part the boldest. **The page contradicted itself, and the bench found the contradiction.**
 
-With every cue sound, the terms left are these, and a writer can move each:
+### 8.3 What P says when the line heard most is the line the most people must give back together
+*(Derived from A1, A4, A6; written after the 10:28 reading, so on those songs it is an explanation and earns nothing.)*
+1. **Two losses.** Memory: a line is forgotten unless heard enough, and the hearings needed grow with its boldness. The voice: a line is missed unless the singer's voice can place its moves, and no number of hearings changes that.
+2. **A line everyone must sing is capped by the least exact voice among them.** Its boldness is bounded by that voice, however often it is heard. A line only the lead sings is capped by the lead's voice, which is higher.
+3. **Hearings follow the need to learn.** A line everyone must sing has to be learnt inside the song, so it returns. The lead's lines need not be learnt by anyone listening, so they need not return.
+4. **So, in a song that mixes the two, the much-heard lines are everyone's, and everyone's lines are the plain ones.** Boldness falls with hearings, by who sings what. On made-up songs with these two caps the trend is down in 1,982 of 2,000.
+5. **And where every line is everyone's, there is no fall.** On made-up songs of that kind: up in 1,222, down in 744.
+- **What this takes back from versions 6 to 8.** "Of two songs both given back, the more particular is the better" was read as: put the boldness where the hearings are. With the voice in, **the hearings are where the many voices are, and that is where boldness cannot go.** The identity of a song lies in the lines its listeners follow, not in the lines they sing.
+- **What it does not give.** A margin. It says where boldness can sit. It does not say that more of it there is better, and I do not claim that again without a derivation and a reading.
 
-| Term | A writer moves it by | Which way P says | Shared with FRAMEWORK? |
-|---|---|---|---|
-| **Identity of a unit that is kept** | a dearer step, a rarer place, in a line that returns enough | **up**: of two versions both given back, the more particular is the better | **No. This is the term FRAMEWORK does not hold.** Its HELD counts what is kept by length; a bold line and a plain one of one length count alike |
-| **Distinct matter** | four lines where two were repeated | **up**, while each still gets its hearings (L7: at least 2.5 to 4.5) | Yes, from another ground (its counts past n\*). The same pair: 8.5 |
-| **Protection of a unit** | returning it; longer notes | up to what its identity needs, **no further**: protection past need is idle | Yes (returns stop adding) |
-| **The match** (L9) | putting the dearest line where the hearings are | toward one ratio E/I among kept units | Partly (its M2) |
-| **Matter heard once** | cutting it, returning it, or making it plain | **plain or out** | Yes (M2) |
+### 8.4 The one prediction this yields, for a bench unread for it
+- **In a book where every line is everyone's, a line that returns is not plainer than a line that does not, place in the tune held equal.** `rules/HYMN_RETURN_RULE.md`, for judging research, on the Open Hymnal tunes (read so far for span only).
+- **The 10:28 rows cannot count for it,** and the rule says so at its head.
+- **Kill:** a fall there too. Then who sings is not the cause, the fall belongs to returning itself, and this page has nothing to say on boldness and hearings.
+- **A pass is weak:** it is an absence, at a tolerance I had to choose (three points of leap share).
+- A rise would be a lead for the withdrawn dose form among crowd songs, to be derived and tested again. It would not reinstate it.
 
-### 8.2 A correction to what this section said before
-Versions 1 to 5 said: in the lawful ensemble surprise is cost, so "more surprise" cannot be the margin. The first half is right and the second did not follow. What follows is that surprise is never free: a more particular line costs more to give back. **So the margin P names is exactly that cost, paid and survived: of two songs both given back, the one that was dearer to give back.** That mean surprise ranks nothing between different songs (Window 177, the arena) does not test this: different songs protect differently. A pair of versions of one song, protection held, does.
-
-### 8.3 The pair this account ranks and FRAMEWORK does not: the hook, bold against plain
-- **The pair.** One song, two versions, every cue sound in both. They differ in **one step of the line that returns most** (the hook, heard 5 times or more): in one version it is a step, in the other a leap of a fifth or sixth, landing on a place of home's triad and turned back after (L4). Same rhythm, words, stresses, range; the song's top note not raised.
-- **The prediction.** The version with the leap is better.
-- **Why.** d/dI [I φ(E/I)] = φ(r) − r φ′(r), with r = E/I. It is positive wherever the unit is past the knee of φ, which is what "the hook is kept" means. On made-up values (a hook of 8 notes heard 6 times; 22 bits against 26): bold wins under all four forms tried, by 12% to 15% of the hook's worth under three, and by 0.6% under the fourth, where the hook sits just past the knee.
-- **Two conditions, printed with the pair (research vectors, 02:57; both taken).** (1) "Past the knee" means past x\* = argmax φ(x)/x, in **both** versions of the hook; and the crossing needs the once-heard line **under** x\*. (2) The leap lands on a stressed or held syllable, and where the step landed, so that the prosody cue (FIT_ACCENT) is equal on both sides and printed before the pair is used. Otherwise the bold side is not sound, FRAMEWORK no longer says "no difference", and the pair parts the pages for a reason neither names (test songs).
-- **What convention says (mended after test songs' check).** Version 6 said no convention decides it. That was too strong. No written rule sets a hook's step at a second or a sixth, and the engine's old judge, a judge of likeness, leans to the commoner interval. **But songwriting lore says a hook should take a distinctive interval and a verse line stay speech-like, and that lore predicts both halves of the crossing.** So the pair alone parts this page from likeness and from FRAMEWORK, not from the lore. What parts it from the lore is 8.4.
-- **What the accounts say:**
-  - this page: bold;
-  - FRAMEWORK: no difference (the same length, counts and cues);
-  - likeness: plain;
-  - interest for its own sake: bold, here and everywhere.
-- **The companion pair that tells this page from "interest for its own sake".** The same change in a line **heard once**. This page says **plain** there: under P read strictly a bold line heard once is not given back at all, and under the project's own S-shaped memory law it is worth less than the plain one (−11% to −13% on the made-up values). So the law is a **crossing**: bold where the line returns, plain where it does not. Interest says bold in both; likeness says plain in both; FRAMEWORK says neither matters.
-- **What I hold back.** (i) The size is the model's, 1% to 15%, no better than FRAMEWORK's. (ii) Under the two concave forms the once-heard line also comes out bold (by 3% to 4%), so the crossing rests on the S-shape or on P read strictly. (iii) How bold is too bold I cannot say: the leap must stay inside the bench's own floors, and I have no constant for where give-back fails.
-
-### 8.4 The dose form: the law's own claim (version 7; the maintainer, 04:07, on test songs' point)
-- **The lore has no count in it.** It says hook against the rest. P says more: **how bold a line should be follows how many times it is heard.**
-- *(Derived.)* A line of L notes heard h times has protection L h. Under P read strictly it may carry at most L h / x_δ bits, for any rising φ. Under the looser reading with an S-shaped φ the best identity is I\* = L h / x\*. Either way: **surprise a note = h / x\*, from the plainest line the lattice allows up to the boldest.** On made-up values (knee 1.0): 1.5, 1.5, 2.2, 2.9, 3.6, 4.3 bits a note at 1 to 6 hearings.
-- *(A limit.)* Under a concave φ read loosely there is no relation at all: every line is as bold as it can be. So the dose form rests on P read strictly or on the S-shape, as the crossing does.
-- **So the judge's form is three levels, not two** (PROTOCOL.md, 04:07): the same one-step change in a line heard once, in a line heard two or three times, and in the line heard most. This page says the preference for the bold version **rises across the three**. The lore says only that the last differs from the first; likeness says plain at all three; interest says bold at all three; FRAMEWORK says none matters.
-- **And the bench's form is a trend inside each group** (`rules/HOOK_DOSE_RULE.md`, for judging research at 10:17): a line's share of leaps against its hearings, read among chorus lines and among the other lines apart, so that the lore's step between the groups cannot make it pass. Rising supports this page; flat supports FRAMEWORK, and the lore if the step is there; falling is the kill and points to a cue route (FRAMEWORK v24's three outcomes).
-- **A band of hearings, and a freedom inside it (version 8).** *(Derived.)* A line cannot be plainer than the plainest the lattice allows (s_min bits a note) nor bolder than the boldest (s_max). So the rule surprise a note = h / x\* can be met only for h between x\* s_min and x\* s_max. On made-up values (knee 1.0) that is 2.1 to 6.9 hearings.
-  - **Inside the band the worth of a sung note is the same however the time is split:** fewer, bolder lines heard more, or more, plainer lines heard less (0.582 bits a sung note at 3, 5 and 6 hearings alike). **This page does not rank those against each other, and says so.**
-  - **Below the band** a line cannot be plain enough to be kept (a line heard once is worth half as much a note, or a tenth, by the form). **Above it** a line cannot be bold enough to use its hearings (at 15 hearings, 0.33 against 0.58).
-  - **The band's ratio is the lattice's own, s_max / s_min, about 3,** whatever x\* is. Predicts: the hearings of a song's distinct lines sit within a ratio of about 3 of one another, lines heard once apart. Kill: tune lines heard ten times and three times in one song as a matter of course, with the much-heard no bolder.
-- **Where the records stand** (test songs, 05:30): no one of the ten records has an exactly returning tune at all three levels, since the engine varies its returns. The pairs need a song designed for it, which is the maintainer's and the writer's to decide, not mine.
-
-### 8.5 The pair shared with FRAMEWORK: a chorus of A B C D against A A B A
-FRAMEWORK v21 names it from memory's counts. P gives the same side from identity: identity is counted once, so the second and third A add none, and four lines carry twice two. On made-up values the side is A B C D once the chorus returns 3 to 4 times or more under the S-shaped forms, and A A B A below that: the same condition (FRAMEWORK: 4 or more). **Two grounds, one pair, one condition.** It tests nothing between the pages. **Version 8 adds a third version that does.** A A B A with its A made as bold as its hearings can use. On made-up values, a chorus heard 4 times: A B C D 74, A A B A bold 58, A A B A plain 41 (knee 1.0); 56, 53, 30 (knee 1.5). Heard twice: 37, 37, 21; and 16, **25**, 16. So this page says: (i) **a bold A over a plain A at every count**, which FRAMEWORK, with no identity term, cannot tell apart; (ii) A B C D over even the boldest A A B A once the A's hearings (three times the chorus's) pass the band's top, the same condition FRAMEWORK reaches; (iii) **in a chorus heard only twice, A A B A with a bold A is as good as A B C D or better.** That last is the convention's own case: the repeated line of a real A A B A is its hook. *(Test songs: A A B A's repeats are tune A to new words, so the two grounds agree only if both pages count those near returns alike. Research vectors ran it at half credit and the side holds at four returns or more; I take that run and have not made my own.)*
-
-### 8.6 The limit, stated
-- **Inside the band, the split of time into lines and hearings is not ranked** (8.4).
-- **A pure re-arrangement is not ranked.** The same lines moved between slots (the bold line in the hook, or heard once) change sides with the form of φ and with how scarce protection is; under P read strictly the two are equal whenever both are sound. Without a constant this page cannot rank them.
-- **Identity is ordinal only.** A larger step is dearer (A3); by how much is not known, since L4's plainest cost failed and c(k) is unmeasured.
-- **Beyond identity and its protection, this page ranks nothing between sound songs.** It has no term for harmony, for the sound, for what the words mean, or for being moved.
-- **And the claim itself may be false.** "The more particular of two things given back is the better" is P. It is an assumption about what songs are for. The hook pair is its first direct test.
-
-### 8.7 The value as one computable quantity (version 8)
-The maintainer asked FRAMEWORK for its margin as one quantity computable from a record (08:05). This is the same for the one term FRAMEWORK does not hold. `code/identity_quantity.py`, self-test 6 of 6 on made-up songs.
-- **GIVEN_BACK** = the identity, in bits, of the line types heard at least n times; **RATE** = GIVEN_BACK for each sung note, which is what P maximises. Read at n = 3 and n = 5 (L7's floor of 2.5 to 4.5 hearings) and under two prices for a step, four readings, apart. A pair is read only where all four agree in sign.
-- **Inputs:** the sung lines as (onset, length, pitch); optionally each line's section label.
-- **Each term's formula, every constant and its source** are at the head of the file. Constants: n (L7) and M (L8). Nothing is fitted to a song.
-- **Printed beside, none of them a ranking:** the hook's bits against L8's need; DOSE (the song's own trend of boldness on hearings, 8.4); the share of identity heard once; the spread of protection for each bit (L9); the band of hearings.
-- **What a record cannot yet supply:** φ and its knee x\* (so P is read strictly, a step at n hearings); the price of a step c(k) (so two prices); the identity of words, rhythm and harmony; near returns; soundness itself.
-- **A leak, said:** both prices come from the song's own moves, so a change anywhere shifts every price a little. A bold change in a once-heard line moves GIVEN_BACK by 0.1% to 1.1%, against 4% to 7% for the same change in the hook. So a control reads "within 1.5%", not "unchanged".
-- **It is not a ranking of songs,** and no judge has read any pair it orders. It is offered to be printed at build, beside MARGIN, once its floors pass.
+### 8.5 The limit, stated
+- **This page has no margin law standing.** It names one term FRAMEWORK does not hold, identity, and its one prediction from that term failed.
+- **Identity is ordinal only:** a larger move is dearer (A3); by how much is not known.
+- **Beyond the shape of songs, this page ranks nothing between sound songs.** It has no term for harmony, for the sound, for what the words mean, or for being moved.
+- **"The more particular of two things given back is the better" is P.** It is an assumption about what songs are for. Its first test went against the form I gave it.
 
 ## 9. What would show the whole thing false
 
@@ -326,7 +302,7 @@ The maintainer asked FRAMEWORK for its margin as one quantity computable from a 
 2. **Each law has a dial outside the music.** More exact pitch, more places (L1). A crowd against one voice: range R − 12 against R. Longer end-holds, longer lines, as the square root (L5). If the dials do not turn the music, P is false.
 3. **The thread.** L5 and L7 stand on one premise: lose the thread and the rest of the line is lost. If a judge does not find a late fault cheaper than an early one (section 12), the premise is false and both laws fall.
 4. **A9.** If lines short for their end-holds do not return more (L7a), the one chance of loss is not one, and that tie goes. (Its other half, with L1, already went: L1 step 4.) The laws themselves would stand apart.
-5. **The margin.** If a judge does not prefer the bold hook (section 8.3), or prefers bold as much in a line heard once, P's identity is not what the better song has more of, and the page explains the shape of songs but not their worth.
+5. **The margin.** Read and failed in its first form (section 8.1): boldness falls with hearings. As it stands the page explains some of the shape of songs and nothing of their worth. If hymn tunes show the same fall (section 8.4), its account of that failure is false as well.
 6. **The rival.** Where P and the cost of producing sound give the same fact (steps; long last notes), nothing here tells them apart. Birdsong shows those facts without give-back between unrelated singers. P earns its keep only on the facts the rival does not give: the alphabet's size, the frame, the groups, the count of returns.
 
 ## 10. What I gave up, and what is weakest now
@@ -370,6 +346,9 @@ The maintainer asked FRAMEWORK for its margin as one quantity computable from a 
 | L2 step 6 (how often home sounds) | Both: two strong premises; other places re-set the frame too; a ceiling, not a rate | **Taken.** Restated as a ceiling with its premises named; (d) reads whatever re-sets the frame |
 | RANGE_RULE.md | Research vectors: no step fails; print the share of tunes above 12 semitones | **Taken:** added to the printed-beside list, before any reading |
 | Section 8.3 (version 6) | Research vectors: the derivative is right; say x\* in both versions; the landing must keep FIT_ACCENT equal. Test songs: the lore predicts the crossing too; only its size tracking hearings is P's own | **Taken:** both conditions printed; "no convention" mended; 8.4 written |
+| Section 8.4's band (version 8) | Research vectors: holds; its kill should read protection, and s_min rests on L4's unmeasured cost | Moot: the band is withdrawn with the dose form |
+| `identity_quantity.py` (version 8) | Test songs: GIVEN_BACK is a step at n, so a pair must keep hearings on one side of n; exact returns only, so near 0 on the engine's older records | Both were right, and the second is why it read 0 on three songs. Withdrawn from offer |
+| The dose form (version 7) | Judging research read it: falling | **Killed; withdrawn** (section 8.1) |
 | L10 (version 5) | Test songs: the mark is needed only between adjacent identical units. Research vectors: wrote it into Pc_RULE. Judging research: read, 2 up, 5 down, 5 even of 12 | **Taken: withdrawn at the line scale** |
 
 ## 12. To the maintainer's bar (16:36): one law for a judge
@@ -405,7 +384,7 @@ The maintainer asked FRAMEWORK for its margin as one quantity computable from a 
 
 **Where it stands (16 Dec 02:34).** The wide form gave 6 songs at equal strength, 8 in all, so by the rule above it replaces the first form (test songs, 00:11). The swap passed the planted-fault floor on 6 of 6 songs with its control at zero (judging research, P11). The pairs are test songs' to build.
 
-**A second law for a judge, from version 6:** the hook, bold against plain, with its companion pair (section 8.3). It is the margin's own test.
+**The second law offered in version 6, the hook bold against plain, is out of the order** (PROTOCOL.md, 16 Dec 11:07) after its dose form was killed on the bench (section 8.1).
 
 **Second, if wanted:** of two faults on one line, the later is free (L5 step 5). It tests nothing between the two pages, so it comes after.
 
@@ -452,3 +431,9 @@ The maintainer asked FRAMEWORK for its margin as one quantity computable from a 
 - 16 Dec 2026, version 8 (own work; HOOK_DOSE_RULE mended at 07:01 on both windows' checks, before any reading):
   - **derived:** the band of hearings (x\* s_min to x\* s_max, a ratio of about 3) and the freedom inside it, which the page does not rank; A A B A with a bold A, as a third version that parts the pages;
   - **written:** `code/identity_quantity.py`, section 8's value as one quantity computable from a record, with what a record cannot supply and a leak in its controls said.
+- 16 Dec 2026, version 9, after judging research's 10:28 readings:
+  - **killed and withdrawn:** the dose form (13 songs up, 18 down); with it the band, A A B A with a bold A, and the hook pair's claim; GIVEN_BACK withdrawn from offer after failing its floor;
+  - **answered** (the maintainer, 11:07): the sign was forced by three choices added in section 8, not by P and not by the curve; no rising curve gives a fall;
+  - **derived:** with the voice's loss and who sings each line put in, a fall where lead's and everyone's lines mix, and none where every line is everyone's;
+  - **written:** `rules/HYMN_RETURN_RULE.md`, for a bench unread for it, with the 10:28 rows barred from counting;
+  - **the page now says plainly:** it has no margin law standing.
