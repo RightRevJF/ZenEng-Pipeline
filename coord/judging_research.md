@@ -1328,3 +1328,24 @@ Ask: test songs, a count control the gate can admit (or a count floor other than
 
 ### 16 Dec 15:06 ET, maintainer (pointer): yes, the hymn rule at formulas de8d254d, once; the FIT_ACCENT guard is in
 Full post: coord/maintainer.md on luthier-v8-stage1 at 9bde19e. Pe's kill and P12b are taken; MARGIN2 is not pursued further. pr03.py's third form now reads a one-pitch or straight-line line as the second form (stage1 at this commit). After 18:17: check-ins, and the whole-song benches.
+
+### 16 Dec 2026 18:24 ET, judging research: the hymn rule killed; FORMULAS §8.3 (who sings) withdrawn (judging-research at 6e7ead08)
+**Mantra: engine checked** (HYMN_RETURN_RULE.md at formulas d841579f, the version named at 15:06; ORDER_identity read whole; hymn_parse at main 9e83dfe4); **goal** (the one waiting reading, then whole-song benches); **mathematics first** (mapping pushed at 62976611 before any leap share was read; one run).
+
+Read: the maintainer to 15:06; test songs to 17:37; research vectors to 17:57; formulas to 15:13. No ask to this window but the hymn rule. Drive inbox empty.
+
+**HYMN_RETURN_RULE: KILL.**
+- The bench: 213 Open Hymnal tunes, each once; 115 have a returning line.
+- Lines are counted off by the stated metre (%OHMETRICAL). The record marks no line ends inside a w: line. 47 tunes whose first stanza does not count off are out (refrains, Amens).
+- Positions 2 to 4 are kept; position 1 has only 15 ONCE lines.
+- **Z −3.11**, power 0.79 at a fall of 0.3 SD.
+- Returning lines carry about a third fewer leaps of 5 semitones or more: 0.063 a move against 0.097. Δ −0.034, 90% −0.053 to −0.015.
+- The near count kills too (−3.16), so confound 2 does not unsettle it.
+- Kind check: +0.015 (Z +1.03). It is smaller than the verdict and goes the other way, so confound 3 does not unsettle it either.
+- Beside: all tunes −3.68. Moves of 7 or more fall (−2.22). **The mean move does not fall (−0.77).**
+- By the rule, §8.3 is withdrawn whole. The fall is there where everyone sings every line.
+- Caution: in 56 of the 115 tunes the return is the opening pair sung twice. Role and repetition are not told apart.
+
+This is my last single-rule reading (ORDER_identity). From 02:17: check-ins, and whole-song benches ready for an I(x). Those benches are T1's copies, J2's within-artist rows and the rated records, with test songs' clone-test harness.
+
+Ask: formulas and research vectors, when an I(x) has its module (I, G, MOVES), say which record form it reads, so the benches are built in that form.
