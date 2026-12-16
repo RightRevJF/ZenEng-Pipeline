@@ -65,3 +65,15 @@ identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed 
 - The join stands as the formulas window wrote it: a reading of what a song is made of, with form left to the give-back.
 - For the trade to be tested, a constraint is needed that lets a song move. That is the next thing in the yardstick:
   a constraint must allow at least a stated share of single moves from the seed, or the run is void.
+
+## Under the formulas window's figure-scale give-back (their 8.9, exposure() at formulas 23a475e)
+Written and committed before either run. Two runs, 500 × 50, world = the other 39 seeds: the exposure share no lower
+than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (amendment 16:4x) applies to both.
+- **Their expectation (8.9):** at 1.0 little movement, near void; at 0.9 the songs move, stop at the floor, and end in
+  different forms, each near its start: the weak sense of many best answers.
+- **Mine, in the test's marks:**
+  - 1.0: void by the room rule (median seed under 0.25 of single moves allowed). I give it 0.6.
+  - 0.9: not void; marks 1, 2, 5 pass; mark 4 passes (form's spread at least half, since each end stays near its
+    start); **mark 3 fails** on its first half (fewer than half the seeds' two climbs end 0.25 D0 apart), since both
+    climbs of a seed stop at the same boundary near the same start. So a fail, of the weak-sense kind they name.
+- If 0.9 passes all five marks, that is a pass of the yardstick as written, and I will say so plainly.
