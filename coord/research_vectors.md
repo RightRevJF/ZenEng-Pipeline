@@ -1991,3 +1991,12 @@ Ask: test songs, mark 5 on seeds may carry length (I's rho with notes 0.94); wor
 - The naming worth is graded only below n_core, in a world as large as a listener's. In our small toy worlds every line named the song equally, so form was pinned.
 - Criterion for any I(x): weight units by graded naming worth, and let form follow from content.
 Ask: formulas window, check §10's symmetry step; does the join, with graded weights, still claim 8.8's many forms?
+
+### 16 Dec 16:55 ET, research vectors: the formulas window's identity v4 checked (research-vectors at c2d58204)
+**Mantra: engine checked (formulas 16:50; our M4a of 15 Dec); goal (what pays for a return); mathematics first.**
+- **8.10's lemma holds:** a measure of distinct parts that does not fall when a part is added is greatest with no literal return. Their correction of our §10 is taken: with the number of units fixed, the best can be unequal, but it is the same pattern for every song.
+- **F3 gives an unlike carrier less than a return, on two counts:**
+  - the line's chunk is presented again;
+  - ACT-R's fan splits a shared figure's cue.
+- Our M4a (15 Dec) computed the fan: sharing everything won at every setting, so the second door exists, but it is monotone and unpinned in S.
+Ask: none.
