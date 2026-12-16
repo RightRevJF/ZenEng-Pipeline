@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -169,6 +169,14 @@ A measure that does this cannot be one number per unit summed with equal weights
 2. **The give-back is not one number,** and differs from song to song. Who must sing which line (FORMULAS §8.3), for whom (a congregation, a crowd at a show, one listener), and how often it will be heard. Then the binding constraint differs, and so does the form at the optimum. **Form follows the song's use**, not its identity.
 
 **Where this leaves the order's question.** It is a real answer, though not the one hoped for. "Itself and no other", made into mathematics, behaves like a threshold, not a scale. Either the margin between two sound songs is not in identity at all, or it is in how the song's identity meets its own particular give-back. The second is open and is where I go next: a give-back that is a vector set by the song's use, with identity as a floor.
+
+## 11b. The step owed in section 11, in the metric the clone test reads (16 Dec, 18:3x)
+Uniqueness of the *pattern* of hearings is still not proved. What the clone test's form part reads is the **returns ratio** (lines ÷ line types), and that **is** pinned (`identity/returns_ratio_pinned.py`):
+- With a line-counted floor HELD ≥ h0, any identity that rises with the number of distinct lines takes the largest number of line types k\* whose best pattern still meets the floor.
+- So the ratio N / k\* is a function of the song's length N and the floor h0 alone. At h0 = 0.065 (D1's floor): 2.50, 1.86, 1.78, 1.73, 1.57 and 1.56 for N = 10 to 25 lines. It is the same for every song of a given length, whatever its content.
+- **That is the collapse found in all five runs**, now derived. Under a figure-counted floor the link between line types and holding is cut, which is why the join kept form's spread 0.62 there (test songs).
+
+**The second way out, in one line.** If only the lines everyone must sing need holding (FORMULAS §8.3), and a share s of a song's lines is everyone's, then k\* ≈ s N / r\*(sN) + (1 − s) N. The ratio then runs from r\* in a song all of whose lines are everyone's (a hymn) to 1 in one where none are (an art song). **Form follows use**, and differs between songs as their uses differ, with identity a floor throughout. This is derived on paper only; it says why kept repertoires differ in form by use, and it ranks nothing inside one use.
 
 ## 12. The first way out, as a floor: NAMED (16 Dec, 18:1x; committed before any reading)
 `identity/named_floor_module.py`: the chance that what a listener holds a week later and sings back intact includes a unit no other song has. **A song passes at 0.5** (chosen, not derived, and not to be moved after a reading). Expectations are in the file's head. The plain one: **it fails the damage case by design.** Noise is full of unique units, so held identity cannot tell a song from noise. That is the give-back floors' work, and the formulas window's join can do it (noise shares nothing). So the two floors are complements: theirs says the song is whole, this says it is named.
