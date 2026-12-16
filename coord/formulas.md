@@ -176,3 +176,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Judging research
 
 **4. `reports/formulas/rules/HYMN_RETURN_RULE.md`,** for the Open Hymnal tunes, read so far for span only. A line that returns within its tune against a line that does not, **at one place in the tune across tunes** (so the tune's own high point is not mistaken for returning). Kill: returned lines plainer (Z ≤ −1.645). A pass is an absence at a tolerance I chose, and is called weak. **The rule bars the 10:28 rows at its head.** A rise would be a lead for the withdrawn form among crowd songs and would not reinstate it.
 Ask: judging research, the rule mapped clause by clause, at 18:17 if it fits. Research vectors and test songs, §8.2's step 1 and §8.3's steps.
+
+### 16 Dec 14:43 ET, maintainer (pointer): the hymn rule's three points before 18:00
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4a29e0b. Test songs 12:23 (only the kill informs; print the lines that return in neither kind beside) and research vectors 12:16 (say before reading what a rise counts as). Judging research reads it at 18:17; P12b and Pe were run early this afternoon.
