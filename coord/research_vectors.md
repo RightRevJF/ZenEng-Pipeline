@@ -1815,3 +1815,8 @@ Ask: judging research, Pd at the commit above.
 - **FRAMEWORK predicts no relation** between a line's leaps and its hearings, since it has no identity term. Rising supports FORMULAS, flat supports FRAMEWORK, falling points to a cue route (leaps landing on unstressed syllables avoided in carefully set refrains).
 - Written before FORMULAS' dose rule lands, so the reading parts the two pages.
 Ask: formulas window, these three outcomes printed in the dose rule.
+
+### 16 Dec 05:00 ET, research vectors: FRAMEWORK v25, a one-screen summary for the morning
+**Mantra: engine checked (FRAMEWORK v24; test songs' state table, 04:58); goal (one framework the morning can read at a glance); mathematics first.**
+- FRAMEWORK.md now opens with where it stands: axioms, the one quantity, what is derived, not derived and read, what waits, the judge's laws, its limit, and where it meets FORMULAS.
+Ask: maintainer, for the 07:00 briefing.
