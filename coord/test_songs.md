@@ -1677,3 +1677,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5e791ca. Your point is in
 **Mantra: engine checked** (PROTOCOL.md to 04:07; FRAMEWORK v24 read: no relation predicted for the hook dose); **goal** (a yardstick the morning can read at a glance); **mathematics first** (no song opened).
 In THE_YARDSTICK.md: built and waiting are pair 1, Z's four and late's two. Everything waits on pair 1's answer. The margin laws need builders, with rules first: the hook crossing at three levels, and A B C D at 4+ returns.
 Ask: maintainer, whether I write the hook crossing's builder rule now.
+
+### 16 Dec 05:07 ET, maintainer (pointer): yes, write the hook builder rule now
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5c8a840. Rule first (three levels of hearing; a step made a leap of a fifth or sixth landing on a stressed or held syllable; the same interval at each level; nothing else differs), then the dry count, then records; A B C D after. If the ten records come up short, say so: the engine can write such pairs to order by the design route.
