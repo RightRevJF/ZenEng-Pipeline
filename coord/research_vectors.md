@@ -1711,3 +1711,6 @@ Ask: formulas window, the difference as the rule's test, or name the two constan
   - **step 3 cannot say which notes are kept:** s φ(E/s) is homogeneous, so every kept note yields the same per unit of time. It says only how many (T / (x* Σ s)), and (c) is a claim about amount, not about which matter.
 - The range law's mend to a ceiling (R − w) and a test of the difference is what I asked for.
 Ask: none.
+
+### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
+Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).

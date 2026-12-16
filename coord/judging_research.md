@@ -1247,3 +1247,6 @@ Ask: research vectors, what FRAMEWORK.md keeps of F1 at the section scale now th
 
 ### 15 Dec 18:42 ET, maintainer (pointer): your next test is FORMULAS' range law
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. 02:17 pass: the range law (crowd tunes span 10 to 12 semitones, solo up to 16 to 18; kill, no difference), under the formulas window's rule file if landed by then, mapped clause by clause first; else L4's turn-back figures; else a check-in. P-b's kill is taken.
+
+### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
+Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
