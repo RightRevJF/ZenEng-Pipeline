@@ -42,12 +42,12 @@ def swap_secs(V, A, B):
         elif B["start"] <= n["on"] < B["end"] and n["sec"] == B["name"]: n["on"] -= la
 
 def p12_span_short(V, s, rng):
-    secs = V.secs
-    i = next((j for j, S in enumerate(secs) if S["kind"] == "chorus" and S["name"] in {n["sec"] for n in V.notes}), None)
-    if i is None or i == 0: return 0, ["no section before the first chorus"]
-    A, B = secs[i - 1], secs[i]
-    if A["end"] != B["start"] or not any(n["sec"] == A["name"] for n in V.notes): return 0, ["the section before the first chorus is not sung or not adjacent"]
-    swap_secs(V, A, B); return 1, [f"{B['name']} and {A['name']} traded places: the first chorus comes later"]
+    secs = V.secs; sung = {n["sec"] for n in V.notes}
+    i = next((j for j, S in enumerate(secs) if S["kind"] == "chorus" and S["name"] in sung), None)
+    if i is None or i + 1 >= len(secs): return 0, ["no section after the first chorus"]
+    A, B = secs[i], secs[i + 1]
+    if B["kind"] == "chorus" or B["name"] not in sung or A["end"] != B["start"]: return 0, ["the section after the first chorus is a chorus, unsung or not adjacent"]
+    swap_secs(V, A, B); return 1, [f"{A['name']} and {B['name']} traded places: the first chorus comes later"]
 
 def p12_span_ctrl(V, s, rng):
     sung = {n["sec"] for n in V.notes}; secs = V.secs
