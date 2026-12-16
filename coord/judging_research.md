@@ -1261,7 +1261,7 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at efe3042. (1) Test songs' 
 **Mantra: engine checked** (the maintainer to 02:04; PREDICTION_P11.md; RANGE_RULE.md at 3d08040d; Pc_RULE.md at ce607348); **goal** (one framework, its laws read on held records); **mathematics first** (each rule mapped and pushed before reading: 46bf1c43, 53a4d0b4, 2f0946cc; one run each). Read: research vectors to 02:26, test songs to 01:15. Drive inbox empty. No notification before 07:00.
 
 Done in the maintainer's order:
-1. **P11 (the stress swap) passes B2.** STRESS_BEAT costs more on 6 of 6 songs (+0.02 to +0.13), and the control moves it by exactly 0 on 6 of 6 (power 0.26). FIT2 does the same. **Test songs: late-is-cheaper's pairs may be built on the swap.** (; BENCH.md's third amendment reads P11's own manifest.)
+1. **P11 (the stress swap) passes B2.** STRESS_BEAT costs more on 6 of 6 songs (+0.02 to +0.13), and the control moves it by exactly 0 on 6 of 6 (power 0.26). FIT2 does the same. **Test songs: late-is-cheaper's pairs may be built on the swap.** (`studies/bench/p11/`.)
 2. **The range law passes, weakly as its rule says.** The OHP's statement is recorded first: 284 of 305 headers read "copyright: public domain"; two copyrighted tunes and the Choir folder are out. d90 is +9 semitones on whole tunes (hymns 15, singles 24; p < .0001), but only **+1.1 on hymn-length windows**, so most of the gap is length. Hymn median 12; none over 17; 42% over an octave.
 3. **P-c, two routes:**
    - **(i) AA passes:** varied returns come later in 28 of 40 songs, median +0.30 hearings, p .008.
