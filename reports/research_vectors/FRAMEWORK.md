@@ -101,7 +101,7 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - **From route (i), AA:** varied returns come later in the song than exact ones. **Kill (test songs):** in kept songs, varied returns come no later than exact ones.
 - **From route (ii), L10:** the change sits at the return's end, and is largest where the continuation differs from the source's (the last refrain; a chorus followed by the bridge). Its size does not grow with the unit's length (FORMULAS L10 (c)).
 - **Where the two routes part:** (i) sets no ceiling on how much a late return varies; (ii) says a mark, about one note. A late return varied through its whole length is (i)'s and against (ii).
-- Not read; no rule file yet. It would read held records, not a judge.
+- **Rule file:** `rules/Pc_RULE.md` (16 Dec, before any reading). It reads held records (CoCoPops), not a judge.
 
 
 ### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened): **UNSETTLED, 15 Dec 18:22** (judging research; 75 songs, D above 0 in 38, median +0.02, p .50, power 0.79)
@@ -222,3 +222,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 16: the tally mended (test songs, 22:37). L9 = M2 is one law on F3's ground held by both pages, not a confirmation from two grounds; L2 and L5 remain the two shared from two grounds.
 - 16 Dec, version 17: RETURN_KEPT regraded from a balance to a floor. Under F3's partial matching a nearer return adds more, and F1 to F5 give variation no value, so v3's "balance" had no second side. The framework cannot say why returns are varied (fix 962; kept songs); stated as a gap.
 - 16 Dec, version 18, after test songs' AA and FORMULAS v5's L10: RETURN_KEPT regraded again. It is a floor below n* and where the continuation is the same, and admits a mark at the end where it differs. Two routes inside the account (AA from F3 and HELD; L10 from F5's anticipation). v17's gap is met; L10 is shared from two grounds; P-c written.
+- 16 Dec, version 19: P-c's rule file written: (i) AA's later variation, (ii-b) the last differs most, (ii-c) the mark not growing with the line, each with its kill; Window 120's end-placed change not counted as a prediction.
