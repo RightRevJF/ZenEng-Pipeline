@@ -1,0 +1,62 @@
+{
+ "50": {
+  "pair": null
+ },
+ "52": {
+  "pair": null
+ },
+ "54": {
+  "pair": null
+ },
+ "55": {
+  "pair": null
+ },
+ "58": {
+  "pair": null
+ },
+ "60": {
+  "pair": null
+ },
+ "61": {
+  "A": "late",
+  "B": "early",
+  "line": [
+   "Verse 3",
+   1
+  ],
+  "notes_in_line": 9,
+  "early_note": 2,
+  "late_note": 5,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 4,
+  "L5_share_carried_early": 0.111,
+  "L5_share_carried_late": 0.444,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2061
+ },
+ "66": {
+  "A": "early",
+  "B": "late",
+  "line": [
+   "Verse 1",
+   8
+  ],
+  "notes_in_line": 11,
+  "early_note": 2,
+  "late_note": 7,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 4,
+  "L5_share_carried_early": 0.091,
+  "L5_share_carried_late": 0.545,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2066
+ },
+ "68": {
+  "pair": null
+ },
+ "76": {
+  "pair": null
+ }
+}

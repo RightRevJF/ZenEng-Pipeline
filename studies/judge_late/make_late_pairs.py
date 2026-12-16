@@ -38,6 +38,9 @@ Version 6 (16 Dec 03:0x): v5's pairs, checked note by note before any print, sti
 word's second syllable (song 66: a-CROSS became "a- the -cross"). The one change: the note BEFORE a site, if any in its line,
 must also belong to a different word. Then the swap moves whole one-syllable words or a word's lone stressed syllable only.
 v5's pairs are kept in superseded_v5/, never printed.
+Version 7 (16 Dec 03:1x): v6, checked before any print, still split a word when the note after a site was a word's first
+syllable (song 66: down + a-cross became "a- down -cross"). The rule now says plainly what the swap needs: the site and the
+note after it are each a whole one-note word (the notes before and after the pair carry other words). v6 kept apart.
 Version EARLY: the fault on the EARLY site. Version LATE: the same fault on the LATE site. Nothing else differs.
 Printed for every pair before any reading: both sites' note numbers, the line's length, each site's distance from the nearer end
 of the line (in notes), and the share L5 says each version carries (notes before the fault over the line's notes).
@@ -62,7 +65,8 @@ def can_site(r, ix, j):
     N = r["melody"]["notes"]
     return (can(r, N[ix[j]]) and j + 1 < len(ix) and not N[ix[j + 1]].get("stress") and not N[ix[j + 1]].get("melisma")
             and (N[ix[j + 1]].get("text") or "").lower() != (N[ix[j]].get("text") or "").lower()
-            and (j == 0 or (N[ix[j - 1]].get("text") or "").lower() != (N[ix[j]].get("text") or "").lower()))
+            and (j == 0 or (N[ix[j - 1]].get("text") or "").lower() != (N[ix[j]].get("text") or "").lower())
+            and (j + 2 >= len(ix) or (N[ix[j + 2]].get("text") or "").lower() != (N[ix[j + 1]].get("text") or "").lower()))
 
 def plant(r, ix, j):
     N = r["melody"]["notes"]; a, b = N[ix[j]], N[ix[j + 1]]
