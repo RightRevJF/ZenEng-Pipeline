@@ -125,6 +125,8 @@ Yardstick G: Spotify popularity in 2021 within era, and SecondHandSongs covers w
 
 ## 9. This window's recipes proposed and not yet run
 
+- **Written, waiting to be read (16 Dec):** Pe, the cue route on the Open Hymnal tunes (`rules/Pe_CUE_RULE.md`, mended twice before reading); MARGIN2 under test songs' P12b (`rules/MARGIN2_RULE.md`).
+
 
 
 Vector 64 (texture change at section boundaries); vector 65's first family (REPEAT_RUN, ANSWER, MASK, INNER_MOTION); vector 66's T1 to T6 (T1 salience rank, T2 first hearings, as J6 covariates); vector 67's events E1 to E14; vector 68's family (RUN_PER_PART, WHO_CARRIES_CHANGE, NEWNESS_SHAPE, SONG_LEARNS_ITSELF: the last is way 4's family and should not be run as new).

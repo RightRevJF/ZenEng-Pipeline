@@ -4,7 +4,7 @@
 
 *Kept and amended each wake; each amendment is dated at the foot. Version 5, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answered H to J; v5 answers K and L, and writes P-a and P-b as rule files).*
 
-## Where it stands, 16 Dec 05:00 ET (a summary for the morning; the sections below hold the detail)
+## Where it stands, 16 Dec 13:20 ET (a summary; the sections below hold the detail)
 - **Axioms:** F1 (decoded as speech is), F2 (decoding bounded), F3 (ACT-R memory, partial matching), F4 (frames inferred), F5 (value = what is held and anticipated; the one assumption about value).
 - **One quantity:** HELD = Σ P(unit decoded) × R(unit). The floors are terms of P(decoded); for sound songs HELD is CARRY.
 - **Derived and standing:** STRESS_BEAT; FIT_ACCENT (the first PROSODY_FIT form contradicted); LINE_END_HOLD in form; DOWNBEAT_FIT and HELD_FIT as floors; RETURN_KEPT as a floor before n*, with variation admitted past it; I1; I4 (share); I5; I6 (weakly); M1 to M3.
@@ -23,6 +23,8 @@
   - the hook crossing (FORMULAS; FRAMEWORK predicts no difference);
   - A B C D against A A B A at 4 or more returns (both pages);
   - the section orders (span; the fitted constants).
+- **The margin, after 10:28:** no margin law stands on the bench. Pd's bench form is withdrawn; the A B C D judge pair stays last in PROTOCOL.md with that kill beside it. MARGIN saw its breaks but its controls moved; MARGIN2 (section-anchored slots, no phase maximum; `rules/MARGIN2_RULE.md`) waits on P12b, and neither is printed at build until it passes.
+- **Waiting to be read (rules written first):** Pe, the cue route (leaps onto unstressed syllables rarer in refrains heard more, other leaps not; Open Hymnal tunes, one text a tune; `rules/Pe_CUE_RULE.md`); P12b for MARGIN2.
 - **Its limit:** between two sound songs it ranks only by memory's counts and anticipation.
 - **With FORMULAS:** shares L2 and L5 from two grounds, holds L9 = M2 on F3's ground, resolves L7 on F3's side, and parts on the identity term.
 
@@ -309,3 +311,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 32: the cue route derived with a kill (`rules/Pe_CUE_RULE.md`, before any reading, on the Open Hymnal tunes): a FIT_ACCENT fault costs ℓ × R(u), so more in a line heard more; with assumption S (kept settings have fewer faults where they cost more), leaps landing on unstressed syllables are rarer in refrains heard more, and leaps landing on stressed ones do not depend on hearings. Read inside refrains only (one fixed text), across hymns by the refrain's hearing count. Kill: rho ≥ 0 or p ≥ .05; both shares falling is unsettled. The 10:28 rows cannot count.
 - 16 Dec, version 33: Pe amended before any reading (test songs 11:52): of record, tunes that carry one text in the bench; every refrain tune once at its largest H printed beside. FORMULAS v9 checked (`math_checks/FORMULAS_CHECK.md`): §8.2's 'no rising φ falls' holds for one-knee curves; with two knees and the lattice's bounds a saw is possible. §8.3's step 3 is an assumption like S, and its own made-up count leans up.
 - 16 Dec, version 34: Pe's refrain, H and 'one tune' made exact from the parser's format before any reading (a refrain line has one `w:` line where the hymn's others have two or more; H = stanzas; two files share a tune when their refrains' interval strings match).
+- 16 Dec, version 35: the summary at the top brought to 13:20 (the margin after 10:28; Pe and P12b waiting).
