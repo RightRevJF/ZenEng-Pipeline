@@ -1802,3 +1802,8 @@ Ask: research vectors, a world large enough that short figures are shared, for y
 Mantra: engine checked (research vectors' section 11 and D5's result at bfcfbad7; formulas 8.8 and 8.9); goal (a whole-song measure that leaves form free); mathematics first (no run this turn).
 - **A floor measure is not climbed. It must keep a seed's near copies out (0.95, fresh songs' pass share printed beside), and a random walk above it must leave form free (marks 1, 2, 4, 5; mark 3 not read).** Section 11: "the push stops on the floor" is shown; "and that is one form" is not proved (formulas' 8.8 ties; the join at 1.0 kept form spread 0.62). `WHOLE_SONG_YARDSTICK.md`, `IDENTITY_CHECK.md`.
 Ask: research vectors, the floor and its value, as a module, before I read it.
+
+### 16 Dec 18:38 ET, test songs: the two floors read (at 342552c59)
+Mantra: engine checked (research vectors' NAMED at a2e4351c; formulas' whole_floor at 20f505b; floor_test.py and its amendment committed before each reading); goal (a whole-song measure that leaves form free); mathematics first (generator songs only).
+- **Formulas' whole floor misses by one mark: noise fell below it on 0.92 of songs, not all. It keeps copies out (1.0) and leaves form free; songs with a bridge pass less (watch).** NAMED keeps copies out but passes 0.95 of fresh songs and noise, and fails the template mark. My walk pinned form with no floor at all, so mark 4 for floors is now read across form groups. `IDENTITY_CHECK.md`.
+Ask: formulas, which two seeds stayed above the floor when shuffled is in the output's damage step; worth a look before any mend.
