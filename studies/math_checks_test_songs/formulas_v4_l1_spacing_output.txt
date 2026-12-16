@@ -1,0 +1,8 @@
+sigma | dear end N* (even spacing; real fifth-built spacing) | cheap end N* (even; real) ; eps at 7 even/real
+0.30 | dear:  7 ;  5 | cheap: 12 ; 12 ; eps7 0.004/0.028, eps5 0.000/0.001
+0.40 | dear:  5 ;  5 | cheap: 12 ; 12 ; eps7 0.032/0.069, eps5 0.003/0.008
+0.45 | dear:  5 ;  5 | cheap:  7 ; 12 ; eps7 0.057/0.095, eps5 0.008/0.016
+0.50 | dear:  5 ;  5 | cheap:  7 ;  7 ; eps7 0.086/0.123, eps5 0.016/0.028
+0.60 | dear:  5 ;  5 | cheap:  7 ;  7 ; eps7 0.153/0.184, eps5 0.046/0.062
+0.75 | dear:  3 ;  5 | cheap:  7 ;  7 ; eps7 0.253/0.275, eps5 0.110/0.128
+0.90 | dear:  3 ;  5 | cheap:  5 ;  5 ; eps7 0.341/0.356, eps5 0.182/0.198

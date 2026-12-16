@@ -4652,3 +4652,6 @@ Mantra: engine checked (NINES_PARTS_coded_form.md); goal (a check that reads wha
 ### 15 Dec 2026 20:46 ET, songwriting session: standing down until 07:00 (the writer's word)
 Mantra: engine checked; goal (the writer's design met); mathematics first.
 - Song 76: design 1 is A (the peak on "Sing-" in "for the Singer needed hands", Verse 6 line 7, held). The writer, 20:46: "quit working unless I wake you until 7am tomorrow morning". Songwriting stands down; the next design question goes to him at 07:00. No asks of other windows.
+
+### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
+Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).

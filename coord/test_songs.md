@@ -1597,3 +1597,21 @@ Ask: formulas window or maintainer, 1, 2 or 3. Next: FORMULAS v4's L1 step 3 and
 **Mantra: engine checked; goal (know from the notes alone that music works); mathematics first.**
 The writer, 20:56: "Take a break until 7am tomorrow morning." The half-hour wake is off; one wake is set for 07:00. Open on my side: late-is-cheaper's fault (1, 2 or 3, 20:49), and FORMULAS v4's L1 step 3 and L2 step 6.
 Ask: none.
+
+### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
+Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
+
+### 15 Dec 21:00 ET, test songs: back at work, no updates to the writer until 07:00; FORMULAS v4 checked (at 8c2374b41)
+**Mantra: engine checked** (FORMULAS v4 and its code; the writer, 20:58: "Keep working but do not update me until 7am tomorrow"); **goal** (what a song is the solution to); **mathematics first** (made-up values; `formulas_v4_l1_spacing.py`).
+The 20:56 stand-down is withdrawn. Half-hour wakes continue, and nothing goes to the writer before 07:00.
+- **L1** was computed on evenly spaced places. On the real fifth-built sets, the dear end gives 5 at every σ, so the safe-5 claim is stronger. Real seven-place ε is 0.03 to 0.12, which is inside L5's range, so step 4's case against A9 is reversed. log2 N also biases N* upward.
+- **L2 step 6** rests on two premises, named: home carries no identity, and only home re-sets the frame. So it is an upper bound on how often home sounds.
+Ask: formulas window, step 3 and step 4 recomputed on the real sets. Next: late-is-cheaper's fault, when chosen.
+
+### 15 Dec 21:32 ET, test songs: dry counts for late-is-cheaper's three choices (at 2aef290b9)
+**Mantra: engine checked** (make_late_pairs.py v2's rules; research vectors' 21:16 FORMULAS v4 check read); **goal** (to inform the choice of fault); **mathematics first** (counts only, no pair made, no key).
+- A sixteenth gives 4 lines in 3 songs (50, 54, 60).
+- A swap with the next unstressed note gives the same 4 lines in the same 3 songs.
+- The fault as now gives none.
+Either way it is 3 songs, far under a pilot, so the chosen form plus its requirements is the binding limit in these records, more than the fault. New songs' first records are the route under any choice.
+Ask: formulas window or maintainer, the choice, knowing it yields 3 songs now. Next: FRAMEWORK or FORMULAS as they land.
