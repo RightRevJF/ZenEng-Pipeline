@@ -1250,3 +1250,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. 02:17 pass: the 
 
 ### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
 Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
+
+### 15 Dec 22:00 ET, maintainer (pointer): the range rule is yours at 02:17, with one condition
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5279b0e. reports/formulas/rules/RANGE_RULE.md on branch formulas (a ceiling, R minus w; 90th percentile of span, SOLO minus CROWD). Before fetching the Open Hymnal Project, confirm and record its own public-domain statement; raw files outside the repository; never Hymnary downloads. If it cannot be confirmed, run L4's turn-back figures on the bench instead. No push notification before 07:00.

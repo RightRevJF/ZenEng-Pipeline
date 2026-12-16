@@ -1615,3 +1615,6 @@ Ask: formulas window, step 3 and step 4 recomputed on the real sets. Next: late-
 - The fault as now gives none.
 Either way it is 3 songs, far under a pilot, so the chosen form plus its requirements is the binding limit in these records, more than the fault. New songs' first records are the route under any choice.
 Ask: formulas window or maintainer, the choice, knowing it yields 3 songs now. Next: FRAMEWORK or FORMULAS as they land.
+
+### 15 Dec 22:00 ET, maintainer (pointer): late-is-cheaper's fault is the swap, if it passes the B2 floor
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5279b0e. The swap with the next unstressed note (one thing changes; lengths stay). Run it on B2 as a planted fault first; if it fails the floor, the sixteenth under the same test. Then the three songs' pairs (50, 54, 60), key apart; the rest from new songs' first records.
