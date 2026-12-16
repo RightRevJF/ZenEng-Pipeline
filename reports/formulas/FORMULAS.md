@@ -14,6 +14,29 @@
 
 Laws follow from the constraint (section 4). After two checks of the steps, the count is plainer than version 1's: **three large facts derived, four in part, and one, the arch, not derived** (section 5). One law is offered for a judge: where in a line a fault falls (L5 step 4; section 12). **The margin this page proposed in versions 6 to 8 was read on the bench on 16 Dec and killed** (section 8): boldness goes down with hearings, not up. The page has no margin law standing.
 
+## Standing, at a glance (kept current; 16 Dec 14:5x)
+
+**Read on a bench so far: three laws. One weak pass, two kills. No strong pass.**
+
+| Law | In a line | Standing |
+|---|---|---|
+| **The range** (section 5) | A crowd's tune has a lower ceiling than one voice's | **Read: not killed, weakly.** +9 semitones at the wide end on whole tunes, +1.1 at matched length |
+| **L10** | A varied return is a mark | **Read: killed** at the line scale (thin set). Withdrawn |
+| **Section 8's dose form** | A line is bolder the more it is heard | **Read: killed** (13 songs up, 18 down). Withdrawn, with all that rested on it |
+| **L4, plainest cost** | Steps by a cost that is plain distance | **Failed** against a figure the engine held (Module 0.4) |
+| **L6** | The arch | **Withdrawn** on the checks; its height failed a held figure |
+| **L9** | Time in proportion to surprise | **Suspended** (version 10) |
+| **L1** | Five places if a wrong note loses the thread, seven if only itself | Derived given one named cost. **Unread** |
+| **L2** | A place code with one origin; the beat the same law in time | Derived. **Unread.** Its (c) fails inside eight bars and holds between sections, by held figures |
+| **L3** | Two cheapest, three next, larger groups built | Derived given A10 and A2. **Unread** |
+| **L4, the turn back** | From the range alone | Inside the engine's held band. **Unread** as its own test |
+| **L5** | Line length from the cost of an end; late is cheaper | **Unread.** Its judge pair is the first in the order |
+| **L7** | A floor on hearings | A floor only; the forms are a classification |
+| **L8** | 4 to 8 notes can be the song | Arithmetic; agrees with the spec's hook row |
+| **Section 8.3** | The fall is who sings what | Written after the fall was seen. One rule waits; only its kill informs |
+
+**The margin: no law standing.** The page derives some of the shape of songs. It has not shown that anything it derives marks the better of two sound songs.
+
 ## 1. What the project already holds on the question (mantra 1)
 
 | Where | What it holds | What it does not hold |
@@ -143,7 +166,7 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 4. *(Derived from step 1; new in version 2.)* **Where a fault falls.** If losing the thread loses the rest of the line, a fault planted at note j of L costs the notes from j to the end. At L = 8, a fault at note 2 leaves 0.12 of the line carried and a fault at note 7 leaves 0.63. **A fault late in a line is cheaper than the same fault early.** The last note is the exception: it is the re-set, and a fault there costs the unit after it (step 3).
 5. *(Derived.)* Of two faults on one line, the later is free: the line is already lost. So two faults together cost less than apart, as FRAMEWORK's product form also says; but here by the whole of the later fault's cost, and only when they share a line.
 **Constants.** ε and c0, borrowed in principle; but c is read from the notes (Q5), so the law ties two things that can both be read.
-**Predicts.** (a) Across tunes, lines are longer where line-ends are held longer, as the square root: a slope of one half on logarithmic axes. (b) The hold at an end rises by equal steps from line to pair to section to song. FRAMEWORK's P-a says only "larger at section ends"; this says by how much. (Research vectors now print this slope beside P-a's sign.) (c) **Late is cheaper** (step 4). This is the law offered for a judge: section 12.
+**Predicts.** (a) Across tunes, lines are longer where line-ends are held longer, as the square root: a slope of one half on logarithmic axes. *(A weakness, said in version 10: the breath alone gives the same direction with a slope of one, since a longer line needs a longer rest; and ε differing from song to song blurs either slope. Inside one song the law does not apply line by line, because a line's end cost is set by the depth of what it closes, step 3. So (a) is a poor test and I do not offer a rule for it.)* (b) The hold at an end rises by equal steps from line to pair to section to song. FRAMEWORK's P-a says only "larger at section ends"; this says by how much. (Research vectors now print this slope beside P-a's sign.) (c) **Late is cheaper** (step 4). This is the law offered for a judge: section 12.
 **Kill.** No relation between line length and end cost, or a slope far from one half; or holds that do not rise with depth; or, for (c), singers or listeners in real time who find the early fault no worse than the late one. **(c) is the kill that matters most:** it tests step 1, on which L5 and L7 both stand. *(Mended in version 3, after both checks: step 1 is about a thread lost in real time. A judge reading a printed score loses no thread. Its indifference says nothing about L5; only its preferring the early fault counts against. Section 12 has the outcomes.)*
 
 ### L6. The shape of a phrase: withdrawn as a law, kept as a lemma
