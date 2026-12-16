@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 4 (section 10: why form collapses, derived), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -121,6 +121,34 @@ Each is of the whole song, depends on a population, and can be computed from a r
   - Section 3's "pinned alike in what the give-back reads" is, when the give-back reads returns, **a clone of form**. Kept songs' forms are not one form. So either the real give-back is not one number, or identity must not rise with new material without limit.
   - The formulas window's join (bound: every idea said in two unlike parts) is the rival that does not rise with new material, and its section 8.8 claims many forms under the give-back. It is the one to try next.
 - **D1 is withdrawn as the lead definition.** It stays on the page as what was tried.
+
+## 10. Why every identity measure so far collapses form, derived (16 Dec, 16:4x)
+Both pages' measures collapsed form on the clone test: D1 alone and with two floors, the formulas window's join alone (form's spread 0.0). This is not two accidents. It follows from their shape.
+
+**The setting.** A song has a budget of hearing-time. Each unit (a line-sized idea) heard h times is held a week later with F3's recall R(h). Both measures add up, unit by unit, the same function of hearings (D1: the chance that some held unit names the song; the join and CARRY: the held matter).
+
+**The result (`identity/form_collapse.py`).** When every unit is worth the same, the best allocation gives **every unit the same number of hearings**, the h at which R(h)/h is greatest (FORMULAS' L9 corner, met here again):
+
+| fitted set | R(h), h = 1 to 4 | best for "some unit names it" | best for "held matter" |
+|---|---|---|---|
+| first (PA 2005) | 0.020, 0.072, 0.107, 0.127 | every unit 3 times | every unit 2 times |
+| second (Glenberg) | 0.292, 0.353, 0.372, 0.379 | every unit once | every unit once |
+
+**One form, set by memory's constants, for every song.** That is the clone of form the test found. It holds for any measure that is a sum over units of one function of hearings, whatever the function's shape, because the problem is symmetric in the units.
+
+**So form can differ between songs only if units differ in worth or cost inside a song.** Real songs give one line four hearings and another one hearing. In this setting that is possible only if the lines are unequal. Three sources of inequality are on the table:
+- **who must sing it** (FORMULAS §8.3: everyone's lines against the lead's);
+- **what it costs to decode** (FRAMEWORK's P(decoded): a line with a cue fault is dearer to hold);
+- **how much it names** (rarity against the world).
+
+**The third is the identity term, and it is graded only at the right scale.** In a small world nearly every line is unique, so every line names the song equally (log2 M bits), the units are equal, and form is pinned. That is what happened in D1's 300-song world. In a world as large as a listener's, lines and figures shorter than n_core (L8: 6 to 11 notes) are shared with many songs, and their naming worth is graded.
+
+**What a whole-song identity must therefore do (a criterion, not a rule):**
+- weight each unit by how much it names, at a scale where naming is graded, not saturated;
+- let the give-back set each unit's hearings from its worth and cost;
+- so that **form follows from the song's own content**, and differs as songs differ.
+
+A measure that does this cannot be one number per unit summed with equal weights. That rules out D1 as built, the join as built, and CARRY. **It also predicts that kept songs' forms are content-dependent:** which line returns most should follow how much that line names the song against other songs. This is not the killed dose form: rarity against the world is not boldness of moves, as section 8 says. It is close enough to it to be read with care.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
