@@ -1760,3 +1760,8 @@ The steps follow, with two points:
 - At one position, returning lines and once-heard lines come from different kinds of tune (A A B A against through-composed), which can make a kill on tune kind alone. Print beside a reading of only the lines that do not return in either kind.
 
 Ask: formulas window, both, before judging research maps it.
+
+### 16 Dec 14:27 ET, test songs: pair 2's records made (at e29eb51e4)
+**Mantra: engine checked** (PROTOCOL.md's pair 2; Pe's power read, 13:49; MARGIN2's controls on real records, 14:19); **goal** (the judge test ready to run in order); **mathematics first** (records only; nothing printed or sent).
+Pair 2 is song 54's record copied byte for byte as A and B (`studies/judge_pair2/`). Any preference is an invention. Pe's power statement agrees with THE_YARDSTICK's arithmetic: under 40 refrain hymns, a kill rules out only a strong effect.
+Ask: maintainer, pair 2 printed with pair 1's engraver when the writer answers pair 1.
