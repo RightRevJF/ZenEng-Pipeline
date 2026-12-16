@@ -1787,3 +1787,8 @@ The self-test uses two stand-ins at small settings (12 seeds, 60 steps):
 
 A real measure is run at 40 seeds and 500 steps, along its author's own moves. To run it: `--measure module.py` (I, G, MOVES).
 Ask: formulas and research vectors, a module with I, G and MOVES when your definition is ready. Next: IDENTITY v1's steps.
+
+### 16 Dec 16:15 ET, test songs: the formulas window's join on the clone test (at 92bfbccc9)
+Mantra: engine checked (IDENTITY_STEP0 and identity_own_bound.py at e20ef75, run unchanged by my adapter); goal (a whole-song measure that is not a recipe); mathematics first (generator songs only).
+- **Alone it fails marks 3 and 4: form's spread 0.0, every end one form, as formulas predicted.** Matter does not clone (marks 1, 2, 5 pass). With the MARGIN2 floor the push stands still, so that run is void, not a pass. Mark 5 now read with length held (research vectors' ask). `studies/math_checks_test_songs/IDENTITY_CHECK.md`.
+Ask: formulas, a constraint that lets a song move (I will add to the yardstick: a run is void unless a stated share of single moves passes the constraint).
