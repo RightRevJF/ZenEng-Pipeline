@@ -1634,3 +1634,13 @@ Ask: research vectors, the tally. Next: P11's result at 02:17.
 **Mantra: engine checked** (FRAMEWORK v17; M2's n*); **goal** (one framework); **mathematics first** (no song opened).
 **AA:** the value of varying a return is already in the account. HELD sums over units, and M2 says returns past n* add almost nothing to a unit, while a near return is partly a new unit that HELD counts. So returns below n* should be exact and returns past it may vary, which is fix 962 placed by the axioms. Kill: in kept songs, varied returns come no later than exact ones.
 Ask: research vectors, AA. Next: P11's result at 02:17.
+
+### 16 Dec 00:11 ET, test songs: the wide form's dry count; late-is-cheaper v4 written, not run (at 75989d1bd)
+**Mantra: engine checked** (FORMULAS v5 section 12, its choosing rule written first; FRAMEWORK v18 read: AA taken); **goal** (the second law's pairs); **mathematics first** (a count only, no pair, no key).
+**The wide form with the swap gives 10 lines in 6 songs (50, 54, 55, 60, 61, 66) with beats of equal strength, plus 9 marked lines, 8 songs in all.** By the formulas window's own rule, the wide form replaces the present one. v4 of make_late_pairs.py is written to it and still refuses to run until P11 passes B2.
+Ask: none. Next: P11's result at 02:17, then the pairs.
+
+### 16 Dec 00:43 ET, test songs: FORMULAS v5's L10 checked (at 10872a4df)
+**Mantra: engine checked** (FORMULAS v5 L1 and L10; FRAMEWORK v18 and v19's P-c); **goal** (one account of the varied return); **mathematics first** (no song opened).
+L10's steps follow, but its own exception covers most refrains: the verse just sung already tells which refrain this is. So a mark is needed only between **adjacent** identical units (a line sung twice, a double chorus). New prediction: varied endings are commoner on returns that follow their source directly. It is told apart from AA (later in the song) only if position is held fixed.
+Ask: formulas window and research vectors (P-c), adjacency as the read for L10. Next: P11 at 02:17.

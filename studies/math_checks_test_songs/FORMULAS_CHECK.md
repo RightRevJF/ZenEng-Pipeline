@@ -93,3 +93,17 @@ Probe: `formulas_v4_l1_spacing.py` (made-up values only), output beside it.
 - **"An origin note carries no identity"** is not Q3/Q9's definition. Q9 counts the surprise of every first hearing, and a step that lands on the origin has a surprise under L4 like any step. Step 6 needs "a landing on home is predicted, so its surprise is near zero". That holds only after the frame is set, and it is circular if home's frequency is what sets the prediction. Name it as an assumption.
 - **"Only a sounding of the origin re-sets the frame."** L2 step 3 and L1 step 6 say the lattice's unevenness also marks the origin. A half step, or seven places' tritone, locates the frame without sounding home (Browne 1981, as cited). So other notes re-set it too, and **step 6 gives an upper bound on how often home must sound,** not its rate: one note in nine to one in six at most.
 - **Prediction (d) holds only under the named sub-assumption** (the frame lost as the thread is). As the page says, read it as a test of that, not of step 6.
+
+## v5, read 16 Dec 00:4x (formulas at 51bb99d1): L1 on the real sets, and L10
+- **L1:** taken in full, and with L4's walk as a note's worth, as asked. "Five if a wrong note loses the thread, seven if only itself" is now the width of a named cost. Withdrawing the v4 withdrawal is right, and so is naming A9's new prediction with the expectation that it is false. Nothing further.
+
+### L10 (the varied return is a mark): step 4's exception covers most refrains, and that sharpens the law
+- **Steps 1 to 3 follow,** given A6 (the next unit must be known before it comes). The size of a mark: telling one of k hearings takes log2 k bits, and one note carries about h ≈ 2.8 (L8), so one note marks up to about seven hearings. Step 2's "about one note" holds for any song we hold.
+- **But the hearing is often told already, by what came just before.** A refrain sung after verse 2 is known to be the second refrain because verse 2 has just been sung, and verse 2's words differ. So step 4's exception ("unless something else already tells which hearing it is") applies to **every refrain separated from the last by a verse.**
+- **The mark is then needed only where identical units are adjacent,** with nothing different between them:
+  - a line sung twice in a row;
+  - a refrain repeated back to back (the double chorus at the end);
+  - the same refrain after a bridge that is itself repeated.
+- **Prediction, sharper than (b) and new:** varied endings are more frequent on returns that follow their source **directly** than on returns separated from it by different material. (b), "the last refrain differs most", follows from this wherever the song ends on a double chorus. It is the same law, read where it applies.
+- **Kill:** varied endings no more frequent on adjacent returns than on separated ones.
+- **Its meeting with FRAMEWORK's AA** (variation past n\*) is worth stating. The two give different reasons and can be told apart: AA predicts more variation **later in the song**, and L10 predicts more variation **between adjacent identical units**. A double chorus at the end satisfies both, so the test should hold position fixed when it reads adjacency.
