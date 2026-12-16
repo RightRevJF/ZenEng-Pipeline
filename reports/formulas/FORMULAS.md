@@ -328,7 +328,7 @@ The order's rule is that the margin comes last. It has not come. What can be sai
 
 **The fault (the maintainer, 22:00): the swap.** A stressed syllable on a beat trades places in time with the unstressed note after it; every length stays. Held to the planted-fault floor first (test songs' P11). I agree: it changes one thing.
 
-**A wider form, offered for a dry count only (16 Dec, 23:4x; no pair to be made from it until the count is in).** Test songs' counts say my form and its requirements are the binding limit: 4 lines in 3 songs. Two of my requirements can go without touching what the law predicts:
+**A wider form, offered for a dry count only (15 Dec, 23:4x; no pair to be made from it until the count is in).** Test songs' counts say my form and its requirements are the binding limit: 4 lines in 3 songs. Two of my requirements can go without touching what the law predicts:
 - **"The line's last word one syllable"** is redundant once the last stressed syllable is never a site: that syllable is the rhyme's stress.
 - **"The second stressed syllable against the second from last"** was chosen to hold the edges equal. But every pair already prints each site's distance from the nearer end, so an account by edges gives its own side pair by pair. L5 gives a side for **any** early site against any later one.
 - **So the wide form is:** the earliest against the latest stressed syllable in the line that can take the swap, the line's first note and its last stressed syllable left out, the two sites at least 3 notes apart, both on a beat. Where the two beats differ in strength the pair is kept and marked, and read apart from the pairs where they match (a fault on a stronger beat is a larger fault, which is STRESS_BEAT's ground, not L5's).
