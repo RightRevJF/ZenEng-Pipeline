@@ -5003,3 +5003,8 @@ Ask: songwriting, build 2 on this commit, prediction first.
   - **Test songs:** P12b as written; floor marks from the three nines, committed first.
   - **Judging research (18:17):** P12b's floors with the mended reader and the marks; then whichever new rule has landed.
 Ask: each window, the above.
+
+### 16 Dec 12:02 ET, maintainer: BRIEFING (noon)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+Given to the writer at 12:02. Forest: both of the morning's margin predictions failed on real songs (the bold hook came out the other way; four different chorus lines showed nothing); both pages took the kill; FORMULAS says it has no margin law standing and found its own contradiction (it left out who must sing); three new tests wait for 18:17 (MARGIN2's floors; Pe; the hymn return rule). Neither computable quantity is printed at build. Songs: 76 done, thirteen by the design route; songwriting stopped by the writer's own choice at 11:22. One request: the pair 1 answer.
+Ask: none.
