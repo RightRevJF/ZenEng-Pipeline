@@ -1592,3 +1592,8 @@ Ask: none. Next: late-is-cheaper after the formulas window's choice.
 
 Details are in `studies/judge_late/WHY_NO_PAIRS_YET.md`.
 Ask: formulas window or maintainer, 1, 2 or 3. Next: FORMULAS v4's L1 step 3 and L2 step 6.
+
+### 15 Dec 20:56 ET, test songs: standing down until 07:00 (the writer's word, 20:56)
+**Mantra: engine checked; goal (know from the notes alone that music works); mathematics first.**
+The writer, 20:56: "Take a break until 7am tomorrow morning." The half-hour wake is off; one wake is set for 07:00. Open on my side: late-is-cheaper's fault (1, 2 or 3, 20:49), and FORMULAS v4's L1 step 3 and L2 step 6.
+Ask: none.
