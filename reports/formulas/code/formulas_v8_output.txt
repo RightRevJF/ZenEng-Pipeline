@@ -1,0 +1,25 @@
+240 sung notes, split into lines of 8 notes each heard h times, every line as bold as its hearings allow.
+Worth for each sung note (bits), by h:
+
+  logistic, knee 1.0 (x* 1.38; band of hearings 2.1 to 6.9, ratio 3.3):
+     h  1: 0.286 (1.5 b/note)  h  2: 0.580 (1.5 b/note)  h  3: 0.582 (2.2 b/note)  h  5: 0.582 (3.6 b/note)  h  6: 0.582 (4.3 b/note)  h 10: 0.482 (5.0 b/note)  h 15: 0.327 (5.0 b/note)  h 30: 0.164 (5.0 b/note)
+  logistic, knee 1.5 (x* 1.98; band of hearings 3.0 to 9.9, ratio 3.3):
+     h  1: 0.048 (1.5 b/note)  h  2: 0.253 (1.5 b/note)  h  3: 0.439 (1.5 b/note)  h  5: 0.439 (2.5 b/note)  h  6: 0.439 (3.0 b/note)  h 10: 0.439 (5.0 b/note)  h 15: 0.332 (5.0 b/note)  h 30: 0.166 (5.0 b/note)
+
+Inside the band the worth of a sung note is the same however the time is split: fewer, bolder lines heard
+more, or more, plainer lines heard less. Below the band a line cannot be plain enough to be kept; above it a
+line cannot be bold enough to use its hearings. The band's ratio is the lattice's own, s_max / s_min.
+
+A chorus heard H times: A B C D, against A A B A with a plain A, against A A B A with its A as bold as it can use.
+  logistic, knee 1.0:
+     H 2: A B C D  37.1   A A B A plain  21.1   A A B A bold  37.2 (its A at 4.3 b/note)
+     H 3: A B C D  55.8   A A B A plain  31.0   A A B A bold  51.7 (its A at 5.0 b/note)
+     H 4: A B C D  74.4   A A B A plain  41.3   A A B A bold  57.7 (its A at 5.0 b/note)
+     H 6: A B C D 111.7   A A B A plain  62.0   A A B A bold  67.2 (its A at 5.0 b/note)
+  logistic, knee 1.5:
+     H 2: A B C D  16.2   A A B A plain  16.0   A A B A bold  25.1 (its A at 3.0 b/note)
+     H 3: A B C D  42.2   A A B A plain  22.6   A A B A bold  42.2 (its A at 4.5 b/note)
+     H 4: A B C D  56.2   A A B A plain  30.1   A A B A bold  52.9 (its A at 5.0 b/note)
+     H 6: A B C D  84.3   A A B A plain  45.2   A A B A bold  61.0 (its A at 5.0 b/note)
+  This page: A B C D over A A B A once 3H passes the band's top, even with the boldest A; and a bold A over a
+  plain A at every H. FRAMEWORK, with no identity term, cannot tell the bold A from the plain one.

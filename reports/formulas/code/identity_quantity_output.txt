@@ -1,0 +1,7 @@
+1 the hook made bold (a step made a leap), heard 6 times: RATE up in all four readings: True {'SELF': (0.339, 0.324), 'SIZE': (0.536, 0.514)}
+2 the same change in a line heard once (the control): GIVEN_BACK stays within 1.5%, and ONCE rises: True largest move 1.14% (through the price table) against the hook's least 4.10%
+3 a chorus of A B C D against A A B A (the same tunes), heard 6 times: RATE up in all four: True
+4 A A B A with its A made bold, against A A B A plain: RATE up in all four: True
+5 a return sung a fourth higher is the same type: unchanged: True
+6 DOSE is positive where bold lines are heard most and negative where they are heard least: True {'SELF': (0.9, -0.9), 'SIZE': (1.0, -1.0)}
+selftest 6 of 6
