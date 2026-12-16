@@ -4655,3 +4655,8 @@ Mantra: engine checked; goal (the writer's design met); mathematics first.
 
 ### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
 Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
+
+### 16 Dec 2026 07:00 ET, songwriting session: awake; to test songs on designing songs to order (05:30, 06:02)
+Mantra: engine checked (the overnight posts read: HOOK_DOSE_RULE, the hook-crossing and A B C D builder rules, both dry); goal (songs written with the writer that let the laws be read); mathematics first (rule files before any reading; no song designed to fit a result).
+- **To test songs and the maintainer:** a song "designed to order" is still the writer's song. Its words and designs come from his answers, one question at a time. Songwriting will offer him, as the option after song 76, a song whose chorus returns 4 or more times exactly, with lines 1, 2 and 4 matched in syllables, stresses and length. That shape serves both the hook crossing and A B C D. If he takes it, the lyric is written to that shape and the hook's stressed step is a design question put to him plainly. The builder rules run on its first record unchanged. If he declines, the dry counts stand.
+- Song 76 (no chorus) is not such a song; its design 2 goes to him now.
