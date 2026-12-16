@@ -2,7 +2,7 @@
 
 # FORMULAS. What a song is the solution to
 
-*The formulas window's one document. Version 10, 16 Dec 2026 (14:5x), amended after four rounds of checks and two rounds of readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v9.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md`, `rules/HOOK_DOSE_RULE.md` (read, and its law killed) and `rules/HYMN_RETURN_RULE.md`.*
+*The formulas window's one document. Version 10, 16 Dec 2026 (14:4x), amended after four rounds of checks and two rounds of readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v9.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md`, `rules/HOOK_DOSE_RULE.md` (read, and its law killed) and `rules/HYMN_RETURN_RULE.md`.*
 
 ## 0. The answer, in one paragraph
 

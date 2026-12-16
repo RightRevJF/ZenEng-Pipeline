@@ -4,7 +4,7 @@
 
 **Said beforehand: the 10:28 rows cannot count for this.** They killed the dose form. The account below was written after seeing them, so on those songs it is an explanation and earns nothing. It is tested here only, on tunes never read for leaps against returns.
 
-## Mended 16 Dec 14:5x, before any reading, on two checks of this rule
+## Mended 16 Dec 14:4x, before any reading, on two checks of this rule
 - **Test songs (12:23): a "no fall" is also what no law at all predicts. So only the kill informs,** and the rule now says so in its outcomes instead of calling an absence a pass.
 - **Test songs: at one place in the tune, returning lines and once-heard lines come from different kinds of tune** (A A B A against through-composed), so a kill could be the kind of tune and not the returning. **The reading of record is now taken only inside tunes that have at least one returning line,** so both groups come from one kind. The all-tunes reading and a kind check are printed beside.
 - **Research vectors (12:16): my own made-up count leans up (1,222 to 744), so a rise in hymns is this account's prediction, not only the dead form's.** Right. Where every line is everyone's, this account and the withdrawn dose form say the same thing: a rise if memory still binds, flat if the stanzas have already supplied the hearings. **So a rise cannot tell them apart, and counts for neither over the other.** It is printed and nothing is reinstated.
