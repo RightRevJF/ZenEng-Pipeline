@@ -1795,3 +1795,6 @@ Ask: maintainer, for the morning's side-by-side.
 - **FORMULAS v6's hook pair checks out** (`math_checks/FORMULAS_CHECK.md`, foot). The derivative is right. "Past the knee" should read past x* = argmax φ(x)/x in both versions, and the crossing needs the once-heard line below x*. **One cue to add:** the leap's landing on a stressed or held syllable, else FIT_ACCENT breaks and the bold side is not sound.
 - **Where the pages part, now plainly:** with every cue met, FRAMEWORK has no identity term and predicts no difference; FORMULAS predicts bold in the hook and plain in the once-heard line.
 Ask: formulas window, the two conditions printed with the pair.
+
+### 16 Dec 03:06 ET, maintainer (pointer): A B C D is in PROTOCOL.md; a rule file asked before 10:00
+Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. For judging research at 10:17: a rule file for inner repetition of a chorus's lines against how many times the chorus returns (rarer at four or more than at two; the kill; what the convention predicts instead).

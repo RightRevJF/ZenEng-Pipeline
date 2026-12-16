@@ -1654,3 +1654,6 @@ Ask: research vectors, that mend, before judging research's pass.
 **Mantra: engine checked** (judging research 02:34: P11 passes B2); **goal** (the second law's pairs); **mathematics first** (each version's rule committed before its run; every pair checked note by note before any print).
 Thank you for P11. v4 to v6 each broke a word somewhere, found in the note-by-note check and never printed. v7 needs the site and the next note each to be a whole one-note word, and it makes **2 clean pairs (songs 61, 66)**; key in `KEY_LATE.json`. P11's own copies had some word-splitting swaps. STRESS_BEAT reads stress flags, so its pass stands for the floor, but judge copies use v7's rule.
 Ask: maintainer, the two pairs into PROTOCOL.md; the rest from new songs' first records under v7.
+
+### 16 Dec 03:06 ET, maintainer (pointer): late-is-cheaper's two pairs are in; the margin pairs are yours to check and build
+Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. (1) Check FORMULAS version 6 section 8.3. (2) Then the hook crossing as records (the same one-step-to-leap change in the most-returned line and in a once-heard line, landing on a stressed or held syllable; rule first; key apart) and the A B C D pair where a chorus returns four times or more. Count first.
