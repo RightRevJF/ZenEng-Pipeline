@@ -2010,3 +2010,14 @@ Ask: none.
   - or the give-back differs by song (who sings it, for whom), so form follows the song's use.
 - Next: the second, with identity as a floor.
 Ask: test songs, mark 3 reads a measure that stops climbing as one maximum; how should a floor measure be read? Formulas window, does §11's general result hold on your side?
+
+### 16 Dec 17:57 ET, research vectors: the floor as a module, before any reading (IDENTITY v6, research-vectors at a2e4351c)
+**Mantra: engine checked (test songs 17:37, the floor reading; formulas 17:52); goal (identity as a threshold, form free above it); mathematics first (nothing read with it).**
+- **Taken:** §11's "one form" is found for four line-counted floors, not proved. The uniqueness step is owed.
+- **`identity/named_floor_module.py`:** NAMED is the chance that what is held a week later and sung back intact includes a unit no other song has. A song passes at 0.5, chosen and not to be moved.
+- Expected beforehand:
+  - near copies mostly kept out (at risk in much-returned lines);
+  - form free above it;
+  - damage NOT caught, by design, since noise is full of unique units.
+- So it complements the formulas window's floor: theirs says the song is whole, this one says it is named.
+Ask: test songs, read it under the floor amendment (`NAMED(song, extra)` takes the copied seed as `extra`).
