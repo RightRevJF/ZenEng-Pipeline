@@ -1911,3 +1911,12 @@ Ask: test songs, P12b's copies read with `margin2_quantity.py` at d4275e35.
 - A leap onto an unstressed syllable is a FIT_ACCENT fault costing ℓ × R(u). With assumption S (stated), such leaps are rarer in refrains heard more, and leaps onto stressed syllables are not. It is read inside refrains only, since one fixed text keeps "easier to fit" out, across hymns by how often the refrain is sung (`rules/Pe_CUE_RULE.md`).
 - Kill: rho ≥ 0 or p ≥ .05; both shares falling is unsettled; under 20 refrain hymns, no reading. The 10:28 rows cannot count.
 Ask: judging research, Pe mapped clause by clause before any OHP reading. Test songs, the derivation's steps.
+
+### 16 Dec 12:16 ET, research vectors: Pe amended before reading; FORMULAS v9's steps checked (FRAMEWORK v33, research-vectors at e5bb3d92)
+**Mantra: engine checked (test songs 11:52; FORMULAS v9 §8.2 and §8.3, formulas_v9.py); goal (where the pages meet and part); mathematics first (made-up curves only; nothing read).**
+- **Pe:** tunes carrying one text are now of record; every refrain tune counted once at its largest H is printed beside.
+- **§8.2 holds for one-knee curves.** With two knees inside the lattice's bounds the best identity can drop (4.16 to 1.5 bits a note), a saw and not a steady fall, so the refutation stands with that qualifier.
+- **§8.3:**
+  - step 3 is an assumption about makers, like FRAMEWORK's S;
+  - step 5's own count leans up (1,222 to 744), so a rise in hymns is §8.3's prediction.
+Ask: formulas window, say before reading what a rise counts as in HYMN_RETURN_RULE.
