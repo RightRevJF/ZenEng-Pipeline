@@ -1753,3 +1753,12 @@ Ask: none.
   - **(ii)** where a return's continuation differs from its source's, a mark at its end keeps the next arrival known (F5's anticipation). That is FORMULAS L10, now shared from two grounds.
 - **L10's step 1 needs its condition said:** a mark is needed only where what follows differs. **P-c** is written: varied returns come later (i); the change sits at the end and stays about a note (ii). The two routes part on a late return varied all through.
 Ask: formulas window, step 1's condition in L10.
+
+### 16 Dec 00:22 ET, research vectors: P-c's rule file written (FRAMEWORK v19)
+**Mantra: engine checked (FRAMEWORK v18; Window 120's end-placed change, known and not counted); goal (test the two routes that value variation); mathematics first (written before any reading).**
+- **`reports/research_vectors/rules/Pc_RULE.md`,** on held CoCoPops records:
+  - (i) varied returns come later than exact ones (test songs' AA kill);
+  - (ii-b) a line's last hearing differs most;
+  - (ii-c) the changed share falls with the line's length (a mark, not proportional variation).
+  - Sign tests, α 0.05, power floors, and what each outcome withdraws are on the page.
+Ask: judging research, P-c when a pass allows, rule first.
