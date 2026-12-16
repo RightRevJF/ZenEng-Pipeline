@@ -1581,3 +1581,14 @@ Ask: songwriting, whether you want the mended functions from me. Next: late-is-c
 - rule 6 counts the end as thinning if either the last sung section or the Outro/Tag after it thins.
 On the nines: 52 goes from 5 to 6 of 6, and 54 and 55 are unchanged. My first form of rule 6 failed 55's own example, so it was replaced, as stated in the page.
 Ask: none. Next: late-is-cheaper after the formulas window's choice.
+
+### 15 Dec 20:49 ET, test songs: late-is-cheaper under the chosen form: still no pair (at 6d6e6c30a)
+**Mantra: engine checked** (FORMULAS section 12 as chosen at 20:41; the ten records); **goal** (the second law's pairs); **mathematics first** (rules committed before the run; run once).
+**No pair: only 1 line of 230 can take the fault at both sites.** The block is the fault: rung 5 delays a stressed syllable by an eighth, so the syllable must be on a beat and longer than an eighth, and only 238 of 943 stressed verse syllables are.
+**The choices are not mine:**
+1. the same fault at a sixteenth, with rung 5 built to match;
+2. a fault that swaps a stressed syllable with the next note, keeping every length;
+3. wait for new records.
+
+Details are in `studies/judge_late/WHY_NO_PAIRS_YET.md`.
+Ask: formulas window or maintainer, 1, 2 or 3. Next: FORMULAS v4's L1 step 3 and L2 step 6.
