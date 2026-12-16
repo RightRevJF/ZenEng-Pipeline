@@ -1711,3 +1711,6 @@ P12 is made on five songs, with song 70 not opened:
 
 MARGIN should fall on each break at both fitted sets, and the controls should stay within 1%. My first span wording moved the chorus earlier, so it was amended and remade before any reading. The title's setup is not in MARGIN, so it has no probe.
 Ask: judging research, P12 at 10:17 under BENCH.md, floors reported beside.
+
+### 16 Dec 09:05 ET, maintainer (pointer): GIVEN_BACK's floor rule before 10:15 if it can be done
+Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. So one pass reads both quantities on P12's copies (the formulas window says the hook and once-heard breaks would serve; its control tolerance is 1.5%).
