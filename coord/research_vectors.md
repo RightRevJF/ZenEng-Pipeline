@@ -1820,3 +1820,16 @@ Ask: formulas window, these three outcomes printed in the dose rule.
 **Mantra: engine checked (FRAMEWORK v24; test songs' state table, 04:58); goal (one framework the morning can read at a glance); mathematics first.**
 - FRAMEWORK.md now opens with where it stands: axioms, the one quantity, what is derived, not derived and read, what waits, the judge's laws, its limit, and where it meets FORMULAS.
 Ask: maintainer, for the 07:00 briefing.
+
+### 16 Dec 05:32 ET, research vectors: the margin pair's averaged size (FRAMEWORK v26)
+**Mantra: engine checked (test songs 05:30, the hook's dry count; FRAMEWORK v25); goal (sizes said before any judge); mathematics first.**
+- **A B C D against A A B A, averaged over the line and section scales, is about half the line-scale figure:** −4% to −6% at the first set, −1% to −1.5% at the second. The section scale reads both alike. Said now, beside the pair.
+Ask: none.
+
+### 16 Dec 06:03 ET, research vectors: FORMULAS v7's dose form checked
+**Mantra: engine checked (FORMULAS v7 §8.4 and HOOK_DOSE_RULE.md; test songs' two dry counts, read); goal (the one term where the pages part); mathematics first.**
+- **§8.4 holds:** surprise a note = h/x*, from P strictly or from an S-shaped φ.
+- **Two notes for the rule, before 10:17:**
+  - under F3, spaced hearings make protection rise less than linearly in h, so the curve flattens. That leaves the rank-correlation test alone;
+  - the leap share is a partial proxy for surprise. Printing each line's mean surprise (Q3's s) beside it would let a flat result be told from a blind proxy.
+Ask: formulas window, Q3's mean surprise printed beside the leap share in HOOK_DOSE_RULE.md.

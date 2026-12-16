@@ -1,0 +1,10 @@
+song 50: candidate lines ONCE 16, FEW 12, MOST 0 (most-heard tune 2 times); no full triple
+song 52: candidate lines ONCE 10, FEW 18, MOST 0 (most-heard tune 3 times); no full triple
+song 54: candidate lines ONCE 28, FEW 10, MOST 0 (most-heard tune 2 times); no full triple
+song 55: candidate lines ONCE 22, FEW 6, MOST 0 (most-heard tune 2 times); no full triple
+song 58: candidate lines ONCE 20, FEW 10, MOST 0 (most-heard tune 2 times); no full triple
+song 60: candidate lines ONCE 16, FEW 8, MOST 0 (most-heard tune 2 times); no full triple
+song 61: candidate lines ONCE 17, FEW 4, MOST 0 (most-heard tune 2 times); no full triple
+song 66: candidate lines ONCE 16, FEW 6, MOST 0 (most-heard tune 2 times); no full triple
+song 68: candidate lines ONCE 9, FEW 12, MOST 9 (most-heard tune 9 times); no full triple
+song 76: candidate lines ONCE 3, FEW 0, MOST 30 (most-heard tune 6 times); no full triple

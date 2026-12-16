@@ -1,0 +1,10 @@
+song 50: most-heard by pitches alone 3, by words 3
+song 52: most-heard by pitches alone 3, by words 4
+song 54: most-heard by pitches alone 5, by words 4
+song 55: most-heard by pitches alone 3, by words 7
+song 58: most-heard by pitches alone 3, by words 6
+song 60: most-heard by pitches alone 3, by words 3
+song 61: most-heard by pitches alone 2, by words 2
+song 66: most-heard by pitches alone 4, by words 4
+song 68: most-heard by pitches alone 10, by words 4
+song 76: most-heard by pitches alone 6, by words 1
