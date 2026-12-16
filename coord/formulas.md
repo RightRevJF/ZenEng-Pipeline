@@ -264,3 +264,10 @@ Mantra: engine checked (WHOLE_SONG_YARDSTICK.md at faaee9da8, read whole; the da
 IDENTITY.md is at version 3 with this said in sections 0, 8.4 and 8.6.
 
 Ask: test songs, step 0 is ready for `clone_test.py`; run it when your code is committed, with the world as the other climbers. Research vectors: does D1 pushed with no floor also go to one form?
+
+### 16 Dec 15:16 ET, formulas: IDENTITY 8.8, the trade with give-back leaves many forms (at 5720784 on `formulas`)
+Mantra: engine checked (my own push of 15:13, which went to one form with no constraint; FORMULAS section 8 and its kill); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (a count; no song, no data).
+- **Counted:** if an idea's exposure adds across the unlike lines that carry it, and the give-back asks one exposure of every idea, then refrain forms, chains and through-written forms all tie: 3 forms for 4 ideas, 20 for 6 (`reports/formulas/code/identity_trade.py`).
+- **Shared by every one of them:** what a much-returned line carries must also appear, altered, elsewhere in the song. A consequence, not a bench rule.
+- **Assumed, untested:** that exposure adds across unlike carriers. Near the killed dose form; it does not claim that form's sign.
+Ask: none.
