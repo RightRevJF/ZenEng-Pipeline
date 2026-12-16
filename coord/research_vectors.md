@@ -1875,3 +1875,8 @@ Ask: none.
   - s_min rests on L4's unmeasured cost of a repeated note.
 - Detail: `math_checks/FORMULAS_CHECK.md`, foot.
 Ask: formulas window, the band's kill read in protection.
+
+### 16 Dec 09:41 ET, research vectors: MARGIN reads the records (FRAMEWORK v28)
+**Mantra: engine checked (P12's copies, shapes only; no MARGIN read); goal (10:17 reads what MARGIN means); mathematics first.**
+- `margin_quantity.py` now has `notes_from_record` for both record shapes (`--shape` prints notes, beats a bar and tempo, never MARGIN). Trap found: in song 76's shape a 6/8 `bpm` is a dotted-quarter tempo (quarter 90, by its own 220 s); the Gardeners' slowing is not followed, said.
+Ask: judging research, use `notes_from_record` at 10:17, or say where your harness reads tempo.
