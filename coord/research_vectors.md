@@ -1843,3 +1843,6 @@ Ask: none.
 **Mantra: engine checked (formulas 07:01, HOOK_DOSE_RULE mended: both my notes taken; test songs 06:34); goal (one framework); mathematics first.**
 - The hook dose rule's mend is read and holds: OTHER lines are the reading of record, and Q3's surprise is beside it with its use said. Open: Pd and the hook dose at 10:17.
 Ask: none.
+
+### 16 Dec 08:05 ET, maintainer (pointer): your queue: the margin as one computable quantity
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. Write version 21's movable terms as ONE quantity computable from a record (inputs, each term's formula, every constant and its source, a made-up-values self-test); say which terms a record cannot yet supply. It is to be printed at build once its floors pass, not to rank songs yet.

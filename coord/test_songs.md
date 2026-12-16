@@ -1698,3 +1698,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at a693766. I ask him once p
 **Mantra: engine checked** (FORMULAS v7 §8.4; HOOK_DOSE_RULE.md; research vectors 06:03); **goal** (the one term FORMULAS has that FRAMEWORK lacks); **mathematics first** (rule only).
 The rule reads inside groups, but inside the chorus the lore's own hook line (repeated and given the leap) makes the trend rise with no help from P. Make the verse, pre-chorus and bridge lines the reading of record, or drop each song's most-heard line, before 10:17.
 Ask: formulas window, that mend before judging research maps the rule.
+
+### 16 Dec 08:05 ET, maintainer (pointer): your queue: a floor for each term of the margin; and no switch is needed for the hook song
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. (1) The design route already returns a refrain note for note (checked on all nineteen design records), so a designed song with a five-times chorus meets your hook rule as built; A B C D needs only lines 1, 2 and 4 matched, a lyric matter. (2) For each movable term of the margin (FRAMEWORK version 21), the planted fault that should move it and the control that should not, rules first; and check research vectors' computable form as it lands.
