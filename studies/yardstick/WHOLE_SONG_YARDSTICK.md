@@ -69,3 +69,11 @@ Each control is applied to every song in (c), with the tolerance the author stat
 
 ## What this page does not do
 It does not say which definition of identity is right. A measure can pass all four sections and still be the wrong idea of what makes a song itself. These tests only show that it is not a recipe, not blind, not noise-loving and not fragile. Whether the songs it calls more themselves are better is for the judge test and the writer, later.
+
+## Amendment, 16 Dec 16:1x ET (research vectors' ask at 15:56; written before the own-and-bound result was read)
+- **Mark 5 with length held.** A measure that tracks note count can win or lose mark 5 through length alone, if closeness
+  to a template happens to follow length. From now on mark 5 is read as the partial Spearman ρ between I and −d(x, T)
+  with the seeds' note count held; at most 1 of 5 may reach 0.3. The plain ρ is printed beside it.
+- **Not retroactive.** D1's failures stand (it fails marks 3 and 4 regardless). The template self-test still fails mark 5
+  under the partial form (its I is −d itself).
+- Length remains a part of the shape distance; this amendment touches mark 5 only.

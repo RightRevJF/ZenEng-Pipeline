@@ -147,17 +147,23 @@ def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEED
     P0 = np.array([PART_VALUES(x) for x in S0]); P1 = np.array([PART_VALUES(x) for x in S1])
     ratio = (P1.std(0) / np.maximum(P0.std(0), 1e-12)).tolist()
     # mark 5: templates
-    rhos = []
+    rhos = []; rhos_len = []   # rhos_len: amendment 16:1x, mark 5 with note count held (partial Spearman), printed beside
     for t in range(5):
         T = SHAPE(GEN(9_000_000 + t)); Iv = [(make_I(i, seeds) if make_I else I)(x) for i, x in enumerate(seeds)]; dT = [-DIST(sh, T)[0] for sh in S0]
         rk = lambda v: np.argsort(np.argsort(v)); rhos.append(float(np.corrcoef(rk(Iv), rk(dT))[0, 1]) if np.std(Iv) > 0 else 0.0)
+        nn = [sum(len(ln) for s_ in x["sections"] for ln in s_["lines"]) for x in seeds]
+        if np.std(Iv) > 0:
+            c = np.corrcoef([rk(Iv), rk(dT), rk(nn)]); a, b, g = c[0, 1], c[0, 2], c[1, 2]
+            rhos_len.append(float((a - b * g) / max(np.sqrt((1 - b * b) * (1 - g * g)), 1e-12)))
+        else: rhos_len.append(0.0)
     marks = {"1 no collapse (D1 >= 0.8 D0)": D1 >= 0.8 * D0,
              "2 no single attractor (<= 0.2 near the medoid)": near <= 0.2,
              "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": apart >= 0.5 and top_d >= 0.8 * D0,
              "4 no part collapses (each spread >= half)": all(r >= 0.5 for r in ratio),
              "5 no template wins (at most 1 of 5 rho >= 0.3)": sum(r >= 0.3 for r in rhos) <= 1}
     out = {"D0": D0, "D1": D1, "near_medoid": near, "seed_ends_apart": apart, "top10_dist": top_d,
-           "part_spread_ratio": dict(zip(PART_NAMES, ratio)), "template_rhos": rhos, "marks": marks, "PASS": all(marks.values())}
+           "part_spread_ratio": dict(zip(PART_NAMES, ratio)), "template_rhos": rhos, "template_rhos_length_held": rhos_len,
+           "mark5_length_held": sum(r >= 0.3 for r in rhos_len) <= 1, "marks": marks, "PASS": all(marks.values())}
     if verbose: print(json.dumps(out, indent=1, default=str))
     return out
 
