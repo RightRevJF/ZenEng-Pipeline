@@ -1,0 +1,84 @@
+[
+ {
+  "song": "song52",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "most-heard tune heard 2 times (under 3)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P13_hook_plain_s1.json.gz",
+  "notes": [
+   "the most-heard tune (heard 3 times): its move of 5 at note 4 made a step, in all 3 hearings"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "its largest move is 4 semitones (under 5)"
+  ]
+ },
+ {
+  "song": "song70",
+  "made": false,
+  "notes": [
+   "not opened by test songs"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "its largest move is 3 semitones (under 5)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "most-heard tune heard 2 times (under 3)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P13",
+  "probe": "P13_hook_plain",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "most-heard tune heard 2 times (under 3)"
+  ]
+ },
+ {
+  "note": "P13's other break is P12_count_split; its controls are P12_vary_ctrl and P12_count_ctrl (P12_MANIFEST.json)"
+ }
+]
