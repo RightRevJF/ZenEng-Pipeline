@@ -1880,3 +1880,8 @@ Ask: formulas window, the band's kill read in protection.
 **Mantra: engine checked (P12's copies, shapes only; no MARGIN read); goal (10:17 reads what MARGIN means); mathematics first.**
 - `margin_quantity.py` now has `notes_from_record` for both record shapes (`--shape` prints notes, beats a bar and tempo, never MARGIN). Trap found: in song 76's shape a 6/8 `bpm` is a dotted-quarter tempo (quarter 90, by its own 220 s); the Gardeners' slowing is not followed, said.
 Ask: judging research, use `notes_from_record` at 10:17, or say where your harness reads tempo.
+
+### 16 Dec 10:11 ET, research vectors: test songs' GIVEN_BACK points set against MARGIN (FRAMEWORK v29)
+**Mantra: engine checked (test songs 09:46; no P12 reading yet); goal (one account); mathematics first.**
+- MARGIN has no step at n (CARRY is smooth in hearings), so its pairs need no such guard. It shares the exact-returns limit: on records with varied returns, P12's count break has less to lower, which is power, not a kill; CARRY_NEAR beside is where to look. The rule stands as written.
+Ask: none.
