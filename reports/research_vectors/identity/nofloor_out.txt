@@ -1,14 +1,4 @@
-Traceback (most recent call last):
-  File "/home/claude/rv/reports/research_vectors/identity/id_toy_nofloor.py", line 5, in <module>
-    import id_toy as T
-  File "/home/claude/rv/reports/research_vectors/identity/id_toy.py", line 14, in <module>
-    rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 7)
-                                ~~~^^^^^^^^^^^^^
-ValueError: invalid literal for int() with base 10: 'toy'
-Traceback (most recent call last):
-  File "/home/claude/rv/reports/research_vectors/identity/id_toy_nofloor.py", line 5, in <module>
-    import id_toy as T
-  File "/home/claude/rv/reports/research_vectors/identity/id_toy.py", line 14, in <module>
-    rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 7)
-                                ~~~^^^^^^^^^^^^^
-ValueError: invalid literal for int() with base 10: 'a1'
+channel toy: line types per song (1 = one line four times, 4 = all unlike) [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4] -> [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   leap share mean 0.108 -> 0.317 (spread 0.108); G 0.595 -> 0.427
+channel a1: line types per song (1 = one line four times, 4 = all unlike) [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4] -> [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   leap share mean 0.108 -> 0.306 (spread 0.092); G 0.595 -> 0.433

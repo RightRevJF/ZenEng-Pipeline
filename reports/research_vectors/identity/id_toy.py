@@ -11,7 +11,7 @@ Clone test: 16 songs climb each measure (one-note changes kept if the measure ri
 For I2 and I3 the climbers are in each other's pool, so they repel. Reported: mean pairwise distance among the climbers
 before and after, and the spread of three shape readings (leap share, peak place, step-size entropy)."""
 import numpy as np, sys
-rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 7)
+rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 7)
 N, L = 32, 8
 STEPS = np.arange(-4, 5)
 P_STEP = np.array([.02, .04, .08, .2, .18, .22, .16, .06, .04]); P_STEP /= P_STEP.sum()

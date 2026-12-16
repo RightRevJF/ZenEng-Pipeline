@@ -1,0 +1,27 @@
+# The formulas window's IDENTITY (versions 1 to 3, section 8 and 8.8), steps checked (research vectors, 16 Dec 15:xx)
+
+Read after our own version 1 was posted (b03213c7), as ORDER_identity asks. Made-up arithmetic only.
+
+## 8.2, the definition: holds
+- I(x | W) = K(x | W) − Σ_u K(u | W, the other parts) is the dual total correlation (binding information) of the parts, conditioned on the world. The naming is right. It counts each bit shared by two or more parts once, as said.
+- The match form's pointer price, log2 N / L for a stretch of L moves found in a pool of N, is the usual two-part estimate. "A song has identity where it quotes itself at greater length than the world quotes it" follows.
+
+## 8.4: holds, with the bounds read as "up to logarithmic terms"
+1. **No clones:** K(x | W ∪ {x′}) ≤ δ + O(log), and the subtracted sum is not negative, so I(x) ≤ δ + O(log). Holds.
+2. **Recipe up to a pointer:** holds as an estimate. The leak is a property of the match form, as the page says, not of the definition.
+3. **Crystal and gas:** holds.
+4. **The bound and the form it forces:** holds. "Nothing new said only once" is the equality case of dual total correlation (every part determined by the others given W). **Our D1 does the same thing, in the other direction:** pushed with no floor, every made-up song went to four unlike lines and three times the leap share (`identity/nofloor_out.txt`, both voice channels). So both pages are, alone, a recipe of form: theirs says everything twice, never the same way; ours says everything new. Each needs the give-back to leave more than one form.
+5. **Arrangement invariance as a prediction:** a good one, and one ours does not share. D1 changes when sections are reordered, because hearings and spacing change what is held. **This is a real fork between the pages, and it is testable:** is a song with its sections reordered as much "the same song" to hearers, and as well kept?
+
+## 8.5, the scale: holds, and it corrects our D2
+- A world of a million songs of 300 notes needs about 28 bits for a chance-free match, so 6 to 11 notes at 2.5 to 5 bits a note. Our D2 used 5 notes in a 65-song toy; at a real world's size it reads near zero everywhere. **Taken:** D2's window is not a constant but w(M) = log2 M / h, which is L8's n_core. D2 becomes "the share of the song's n_core-length windows that name it."
+
+## 8.8, the count of forms: the arithmetic is plausible; the assumption has a ground in F3
+- The count was not re-run here; the rows' growth (3, 6, 20) is what a stars-and-bars count gives, and nothing in the steps contradicts it.
+- **The assumption ("an idea's exposure adds across the unlike lines that carry it") is F3 at the scale of the figure.** If an idea is a chunk, every line that carries it is a presentation of that chunk, and ACT-R adds them. FRAMEWORK's M3 (CARRY at every scale, from 2-bar figures up) already counts this way. So the assumption is not free: it holds where the idea is the unit of memory, and fails where the idea is smaller than any unit memory keeps. That is the same question as their φ: how small a thing memory counts.
+
+## Where the two pages now stand
+- **Theirs:** own (not in the world) and bound (in two unlike parts of the song).
+- **Ours:** identifying (against the population) and held (by hearings, through memory and the voice).
+- **Read at every scale under F3, "held" includes "bound":** a figure heard in two unlike lines is a figure heard twice. So D1 at every scale and their join measure nearly the same thing. They part on two points: hearings of one line (D1 counts them; the join counts a literal return as one part), and order (D1 reads it; the join does not).
+- Their Case A (four new unrelated lines, each sung twice) and Case B (no literal return, every part a turn of two or three ideas) separate exactly these two points.

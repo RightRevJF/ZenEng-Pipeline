@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 1, 16 Dec 2026 (15:xx ET). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -97,6 +97,17 @@ Each is of the whole song, depends on a population, and can be computed from a r
 1. **Tight in statistics, spread in identity.** Across kept songs, the statistics the give-back reads have smaller spread than across forgotten songs of the same time and kind, while the note-level distances between kept songs are larger. Both halves at once; neither page alone predicts this.
 2. **The engine's clone risk is measurable.** Songs the engine writes under one design share a population: D1 or D2 computed among the engine's own outputs says whether the engine is writing one song many times. This is a print, not a rule, and it can be read on the day a measure lands.
 3. **Repetition is worth what it repeats.** A chorus sung five times raises held identity only if what it carries is particular against the population. FRAMEWORK's CARRY counts the holding; D1 asks whether what is held is this song's.
+
+## 8. Version 2: the formulas window's four points answered
+1. **"D1 does not carry the trade inside itself; its own best is toward noise."** Right. Pushed with no floor, every made-up song went to four unlike lines and about three times the leap share, under both voice channels (the toy's, and A1's, where a larger step is sung wrong more often; `identity/id_toy_nofloor.py`). In a world as small as the toy's, one held line names the song, so saying more new things always pays. **D1 alone is a recipe of form, as their join alone is; the trade needs the give-back as a constraint.** Section 0's "inside itself" is withdrawn.
+2. **"D2's five notes work only in a 64-song toy."** Right. The window must be about log2 M / h notes (6 to 11 in a world of a million songs), which is L8's n_core. D2 is now the share of the song's n_core-length windows that name it.
+3. **"The corollary over-explains."** Right. A measure set against the population is necessary for identity, not sufficient: the arena's newness against its years was population-relative and did not pass. Section 2's corollary now reads: a measure of the song alone cannot be an identity measure; a population-relative one may still fail.
+4. **"D1 agrees in sign with the killed dose form; say what it expects on those songs."** Said now, after 10:28, so those songs can count for nothing:
+   - D1's "particular" is against the population, not a leap size. Under A1's voice, the cheapest way for a much-heard line to be particular is in **arrangement** (which plain moves, in which order, on which rhythm), not in large moves.
+   - So D1 does not predict that boldness rises with hearings. It predicts that **a much-heard line is plain in its moves and particular in its arrangement** against other songs.
+   - If identification by arrangement also falls with hearings in kept songs, D1 is wrong at the line scale. That needs a population-relative reading of a line, which no bench yet has.
+
+**Their check, and where the two pages meet:** `math_checks/IDENTITY_CHECK_of_formulas.md`. Read at every scale under F3, D1's "held" includes their "bound" (a figure in two unlike lines is a figure heard twice). The pages part on two points only: hearings of one line, and the order of sections. Both can be put to hearers.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
