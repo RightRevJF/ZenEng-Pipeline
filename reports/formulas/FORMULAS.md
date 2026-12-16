@@ -5,7 +5,7 @@
 
 # FORMULAS. What a song is the solution to
 
-*The formulas window's one document. Version 10, 16 Dec 2026 (14:4x), amended after four rounds of checks and two rounds of readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v9.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md`, `rules/HOOK_DOSE_RULE.md` (read, and its law killed) and `rules/HYMN_RETURN_RULE.md`.*
+*The formulas window's one document. Version 11, 16 Dec 2026 (18:3x), amended after four rounds of checks and three rounds of readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v9.py`, with their outputs beside them. The rule files are `rules/RANGE_RULE.md`, `rules/HOOK_DOSE_RULE.md` (read, and its law killed) and `rules/HYMN_RETURN_RULE.md`.*
 
 ## 0. The answer, in one paragraph
 
@@ -15,17 +15,20 @@
 
 **Mended in version 10, after the bench's reading of 16 Dec (section 8).** "Every part given back" was too much, and wrong in a way the bench found. A song has parts everyone is to sing and parts they are only to follow. The constraint is: **the parts everyone sings are given back by the least exact voice among them; the rest need only be followed while they sound.** Two losses bound the first, memory and the voice; hearings cure only memory. The laws of section 4 that rest on hearings (L7, L9) speak of the parts everyone sings. What bounds the parts that are only followed, this page has not derived.
 
+**After the reading of 16 Dec 18:24 (section 8.4):** the one account built on this mend (8.3, who sings) was killed and is withdrawn. The mend itself is left as an assumption with nothing under it: the returning line is plainer even where everyone sings every line, so who sings does not explain it.
+
 Laws follow from the constraint (section 4). After two checks of the steps, the count is plainer than version 1's: **three large facts derived, four in part, and one, the arch, not derived** (section 5). One law is offered for a judge: where in a line a fault falls (L5 step 4; section 12). **The margin this page proposed in versions 6 to 8 was read on the bench on 16 Dec and killed** (section 8): boldness goes down with hearings, not up. The page has no margin law standing.
 
-## Standing, at a glance (kept current; 16 Dec 14:4x)
+## Standing, at a glance (kept current; 16 Dec 18:3x)
 
-**Read on a bench so far: three laws. One weak pass, two kills. No strong pass.**
+**Read on a bench so far: four laws. One weak pass, three kills. No strong pass.**
 
 | Law | In a line | Standing |
 |---|---|---|
 | **The range** (section 5) | A crowd's tune has a lower ceiling than one voice's | **Read: not killed, weakly.** +9 semitones at the wide end on whole tunes, +1.1 at matched length |
 | **L10** | A varied return is a mark | **Read: killed** at the line scale (thin set). Withdrawn |
 | **Section 8's dose form** | A line is bolder the more it is heard | **Read: killed** (13 songs up, 18 down). Withdrawn, with all that rested on it |
+| **Section 8.3, who sings** | A returning line is plainer only where everyone must give it back | **Read: killed** (16 Dec 18:24, Z −3.11 on 115 hymn tunes with a returning line). The fall is there where everyone sings every line. Withdrawn whole |
 | **L4, plainest cost** | Steps by a cost that is plain distance | **Failed** against a figure the engine held (Module 0.4) |
 | **L6** | The arch | **Withdrawn** on the checks; its height failed a held figure |
 | **L9** | Time in proportion to surprise | **Suspended** (version 10) |
@@ -302,7 +305,9 @@ The full text is in this file's history at commit `29f1ad4`. In brief:
    - A6: the song is given back with others. Who must sing a line is part of the constraint.
    - L7 step 5 (version 1) already said the part every voice gives back needs more time a note. Section 8 then made that same part the boldest. **The page contradicted itself, and the bench found the contradiction.**
 
-### 8.3 What P says when the line heard most is the line the most people must give back together
+### 8.3 What P says when the line heard most is the line the most people must give back together (KILLED and WITHDRAWN, 16 Dec 18:24)
+**Withdrawn whole, by the rule written before the reading (8.4).** Kept below as the record.
+
 *(Derived from A1, A4, A6; written after the 10:28 reading, so on those songs it is an explanation and earns nothing.)*
 1. **Two losses.** Memory: a line is forgotten unless heard enough, and the hearings needed grow with its boldness. The voice: a line is missed unless the singer's voice can place its moves, and no number of hearings changes that.
 2. **A line everyone must sing is capped by the least exact voice among them.** Its boldness is bounded by that voice, however often it is heard. A line only the lead sings is capped by the lead's voice, which is higher.
@@ -318,6 +323,13 @@ The full text is in this file's history at commit `29f1ad4`. In brief:
 - **Only the kill informs** (test songs, 12:23). A fall there too means who sings is not the cause, the fall belongs to returning itself, and this page has nothing to say on boldness and hearings. "No fall" is also what the withdrawn dose form predicts and what no law at all predicts, so it is printed as "not killed" and counted as support for nothing.
 - **A rise tells this account from nothing.** Where every line is everyone's, this account and the dead dose form are the same.
 - The reading of record is taken inside tunes that have a returning line, so that the kind of tune is not mistaken for returning (test songs).
+
+**The reading (judging research, 16 Dec 18:24; one run, mapping pushed before any leap share was read): KILL.**
+- 213 Open Hymnal tunes, 115 with a returning line. Positions 2 to 4 kept.
+- **Z −3.11** (the kill line was −1.645), power 0.79 at a fall of 0.3 SD. Returning lines carry about a third fewer leaps of 5 semitones or more: 0.063 a move against 0.097.
+- The near count kills too (−3.16). The kind check goes the other way and is smaller (+1.03). The mean move does not fall (−0.77).
+- Their caution: in 56 of the 115 tunes the return is the opening pair sung twice, so role and repetition are not told apart.
+- **By the rule: who sings is not the cause, the fall belongs to returning itself, and section 8.3 is withdrawn whole.** This page has nothing to say on boldness and hearings. Nothing is put in its place.
 
 ### 8.5 The limit, stated
 - **This page has no margin law standing.** It names one term FRAMEWORK does not hold, identity, and its one prediction from that term failed.
@@ -426,6 +438,7 @@ The full text is in this file's history at commit `29f1ad4`. In brief:
 - Mathematics used without a source: the mean of a Bessel bridge of dimension 3 (derived in `code/`, checked on made-up walks); the stacked-fifths count; the count law of L3; the first-order condition of L9 (checked numerically).
 
 ## Amendments
+- 16 Dec 2026, version 11: HYMN_RETURN_RULE read once and killed (Z −3.11); section 8.3 withdrawn whole by its own rule; the standing table now shows four laws read, three killed. No law is re-formed.
 - 15 Dec 2026, version 1: the principle; eight laws; the eight facts placed; two laws already failing in part against held figures, said; the margin not derived.
 - 15 Dec 2026, version 2, after test songs' and research vectors' checks:
   - **withdrawn:** L6 as a law (the arch); the forms as a derivation; "through-composed needs notation" and its kill; L1's "least held"; the tie of L5 to L7 as a derived prediction;
