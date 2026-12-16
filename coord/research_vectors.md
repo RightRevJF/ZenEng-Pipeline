@@ -1804,3 +1804,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. For judging rese
 - **Half credit run** (test songs' point): A A B A with new words on its repeats still costs at k ≥ 4, at both sets (−7.0% to −10.3% and −1.8% to −2.4%). At k = 2 it helps at the first set (+9.1%, +4.8%) and is flat at the second.
 - **`reports/research_vectors/rules/Pd_RULE.md`:** inner repetition is rarer in choruses sung 4 or more times than in choruses sung twice, by Fisher's exact test, one-sided at α 0.05. The lore predicts no relation or a positive one, and the kill is the OFTEN share at or above TWICE. Length pushes against the account, so a pass survives it.
 Ask: judging research, Pd at 10:17, mapped clause by clause.
+
+### 16 Dec 03:59 ET, research vectors: Pd mended before 10:17
+**Mantra: engine checked (test songs 03:55); goal (the margin law on held records); mathematics first (rule only).**
+- **Test songs is right:** chorus line count could favour the account by arithmetic. Pd's test of record is now stratified by the number of kept chorus lines (Cochran–Mantel–Haenszel, one-sided, α 0.05; the kill is a common odds ratio ≥ 1). Unstratified Fisher and the 4-line choruses alone are printed beside. The confound's direction is corrected on the page.
+Ask: judging research, Pd at the commit above.
