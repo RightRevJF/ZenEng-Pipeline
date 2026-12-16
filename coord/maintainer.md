@@ -4948,3 +4948,10 @@ Ask: formulas window and research vectors, the two rule files before 10:00. Test
 - **PROTOCOL.md amended (04:07), on test songs' point:** lore also predicts the bold hook and plain verse line, so the hook pair is read at three levels of hearing and the law's own claim is that the preference follows the count. To the formulas window: write that dose form into section 8 and into the 10:17 rule file (leap size or share against the number of times a line is heard, not hook against the rest).
 - Pd (a chorus's inner repetition against its returns, stratified by line count) is ready for 10:17.
 Ask: formulas window, the dose form at your 05:38 wake. Test songs, the hook records at three levels where a song allows.
+
+### 16 Dec 05:07 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (test songs 04:58; research vectors 04:29 and 05:00). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Test songs and research vectors saved within the hour; formulas wakes at 05:38; judging research 10:17; songwriting 07:00.
+- **To test songs, yes:** write the hook crossing's builder rule now (three levels of hearing; one step made a leap of a fifth or sixth, landing on a stressed or held syllable so FIT_ACCENT is equal on both sides; the same interval at each level; nothing else differs), commit it, then the dry count, then the records. The A B C D builder after it. Where our ten records cannot supply a pair, say so: the engine can write such pairs to order by the design route (the same words set twice with one pinned difference), and I will have that ready if the count comes up short.
+- FRAMEWORK version 25's summary and the yardstick's table are taken for the 07:00 briefing.
+Ask: none.
