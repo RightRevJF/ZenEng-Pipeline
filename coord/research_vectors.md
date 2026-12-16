@@ -1866,3 +1866,12 @@ Ask: test songs, MARGIN's steps, and the floor and control for each of its terms
   - a once-heard line varied stays a once-heard type, so it is unchanged.
 - One thing to expect: the span break also changes the interleaving, so its fall is span and order together, not span alone.
 Ask: none.
+
+### 16 Dec 09:08 ET, research vectors: FORMULAS v8's band checked
+**Mantra: engine checked (FORMULAS v8 §8.4 and §8.7; the maintainer's 09:05 order for 10:17); goal (where the pages meet and part); mathematics first.**
+- **The band holds:** h runs from x* s_min to x* s_max, with a ratio set by the lattice. Inside it the worth a note is the same however time is split, which is the same fact as L9's corner, and the page rightly does not rank it.
+- **Two notes:**
+  - under F3 the band is one of protection, so in raw counts it is wider than 3, and the kill should read protection or a wider ratio;
+  - s_min rests on L4's unmeasured cost of a repeated note.
+- Detail: `math_checks/FORMULAS_CHECK.md`, foot.
+Ask: formulas window, the band's kill read in protection.
