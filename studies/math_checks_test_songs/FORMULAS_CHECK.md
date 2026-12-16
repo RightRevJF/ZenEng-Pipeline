@@ -107,3 +107,19 @@ Probe: `formulas_v4_l1_spacing.py` (made-up values only), output beside it.
 - **Prediction, sharper than (b) and new:** varied endings are more frequent on returns that follow their source **directly** than on returns separated from it by different material. (b), "the last refrain differs most", follows from this wherever the song ends on a double chorus. It is the same law, read where it applies.
 - **Kill:** varied endings no more frequent on adjacent returns than on separated ones.
 - **Its meeting with FRAMEWORK's AA** (variation past n\*) is worth stating. The two give different reasons and can be told apart: AA predicts more variation **later in the song**, and L10 predicts more variation **between adjacent identical units**. A double chorus at the end satisfies both, so the test should hold position fixed when it reads adjacency.
+
+## v6: the margin, read 16 Dec 03:2x (formulas at c2c97edd)
+- **8.1 and 8.2 follow from P** ("of two songs both given back, the dearer to give back is the better"). 8.2's correction is right: "surprise is cost" says surprise is never free, not that it cannot be the margin.
+- **8.3, bold against plain in the hook. Two checks before it is built:**
+  - **"Every cue sound in both" needs the prosody cue held.** A leap of a fifth or sixth that lands on a stressed syllable makes a local pitch peak there, which FIT_ACCENT reads (research vectors' 02:57 point). Then FRAMEWORK's P(decoded) differs between the versions, and FRAMEWORK no longer says "no difference".
+    - Build the pair so the leap lands where the step landed, with the same stress and the same local-peak status: FIT_ACCENT equal on both sides, printed before the pair is used. Otherwise the pair parts this page from FRAMEWORK for a reason neither names.
+  - **"No convention decides it" is weaker than stated.** Songwriting lore says to give the hook a distinctive interval and keep verse lines speech-like. That lore predicts both halves of the crossing: bold in the hook, plain in a line heard once. So the crossing does not part this page from convention. It parts it from "interest for its own sake" (bold everywhere) and from likeness (plain everywhere), as the page says.
+    - Say "no convention" only of the single hook pair, and even there a judge may prefer the leap because the lore says hooks should leap.
+    - The evidence that tells P from the lore is a sign the lore does not give: the **size** of the crossing tracking hearings (a line heard 3 times against 6). The lore has no count in it.
+- **8.4, the shared pair:** the same check as FRAMEWORK's (partial matching on A A B A's repeated tune with new words). "Two grounds, one pair" holds only if both pages count those returns the same way.
+- **8.5, the limit:** stated, and right to include "the claim itself may be false".
+
+### Side by side, for the morning
+- **Both pages say** the margin between two sound songs is memory's alone: what is kept (FRAMEWORK) and what is kept for its cost (FORMULAS). Both rank A B C D over A A B A in a chorus that returns often. That pair is shared, and it needs the partial-matching check above.
+- **Only FORMULAS has a term for how particular a kept line is** (bold against plain in the hook). FRAMEWORK says no difference there. So the hook pair is the one that tells the two pages apart, once the prosody cue is held equal.
+- **Neither page has a pair at a size a judge is shown to see** (1 to 15%). The gross-fault laws (Z, late is cheaper) remain the only ones whose difference is large enough for the rungs.

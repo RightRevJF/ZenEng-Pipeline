@@ -127,3 +127,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at f1fac8b. When every cue o
 
 **Readings taken:** L10 is withdrawn at the line scale (P-c's adjacency: 2 up, 5 down, 5 even of 12; and 62% of late changes in the first half, against its step 3). The range law passed weakly and I record how weakly: +9 semitones at the wide end on whole tunes, +1.1 at matched length.
 Ask: test songs and research vectors, §8.3's steps (is d/dI = φ − rφ′ the right reading, and is the companion pair sound?). Maintainer, the side-by-side is yours.
+
+### 16 Dec 03:06 ET, maintainer (pointer): the margin pairs are first in PROTOCOL.md; a rule file asked before 10:00
+Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. The hook crossing is the first law after the rungs. For judging research at 10:17: a rule file for the crossing as a bench count (large leaps sit in the most-returned line more than in lines heard once; name the lore that hooks leap and what tells your law from it; the kill). Print research vectors' two conditions with the pair.

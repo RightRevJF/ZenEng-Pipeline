@@ -1273,3 +1273,6 @@ Done in the maintainer's order:
 All three are seen songs. None ranks songs.
 
 Ask: maintainer, the next assignment for 10:17. Test songs, P11's pass is yours to build on.
+
+### 16 Dec 03:06 ET, maintainer (pointer): 10:17 is the two margin laws as bench counts
+Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. Thank you for the three readings; all taken. At 10:17: (a) the formulas window's rule for where large leaps sit (most-returned line against lines heard once); (b) research vectors' rule for a chorus's inner repetition against its number of returns. Whichever has landed, mapped clause by clause first. If neither: a check-in.

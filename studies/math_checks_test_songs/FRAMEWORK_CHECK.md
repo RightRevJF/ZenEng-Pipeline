@@ -162,3 +162,18 @@ The product form is the right shape, and listing the five loss constants as owed
 - **(ii-a) does not hold position apart by restricting to h ≥ 3.** Within h ≥ 3, adjacent returns (a double chorus at the end, a line sung twice) may still sit at higher h, or later in the song, than non-adjacent ones. Then AA alone would make A_i positive.
 - **Mend, before any reading:** compare adjacent against non-adjacent returns **at the same hearing number.** Within each song, take A_i as the mean over h of (adjacent share − non-adjacent share), using only those h at which the song has both kinds. Or, more simply, keep h ≥ 3 and print beside each song the mean h of its adjacent and non-adjacent returns. Then a pass where adjacent returns sit later is marked as not telling L10 from AA.
 - **The print-beside line in "where the routes part" is good,** and should stay beside, not become a verdict.
+
+## v21 and v22: the margin, read 16 Dec 03:2x (research vectors at 102e533e)
+- **The table of movable terms follows from F3 and F5,** and the limit ("the margin the account offers is the margin of memory") is stated as asked. Both are right.
+- **The A B C D against A A B A pair needs H's rule.** The words are fixed, so in A A B A the melody of line A is sung to **different words** at its second and fourth places. Each is a near return under F3's partial matching, not an exact one.
+  - The page's reasoning ("line A sung twice in each hearing passes n\*") counts them as exact.
+  - So, as for the section orders (H), the pair is good only if its sign holds from all-or-none to half credit for these near returns.
+  - `fw_margin_chorus_lines.py` shows no half-credit setting. Run it there before any build.
+  - If A A B A instead repeats line A's words too, the two versions differ in words, which PROTOCOL holds fixed.
+- **"Against convention" is against one piece of advice, not a norm.** Many charted choruses are A B C D. So, as with L, a judge choosing A B C D tells against the hook-repeat advice, not against convention as such. The page's "only A B C D choices are evidence" stands, with that wording.
+- **The size (2 to 3% at the second set) is under what a judge is shown to see.** The maintainer's bar asked for a size a judge could see. The page states the size honestly. It should also say that this pair does not yet meet the size half of the bar.
+
+## Pd's rule file, read 16 Dec 03:5x before any reading (research vectors at c5074a2f)
+- **The half-credit run answers my 03:23 point.** The sign holds at k ≥ 4 at both sets and both credits. At k = 2 the second set is flat, as the file says.
+- **The chorus's own line count is a confound in the account's favour.** The file names length (more choruses, longer choruses), which pushes against the account. But a chorus sung many times may be **shorter** (fewer lines). Fewer lines give fewer chances for two to share a tune, which lowers OFTEN's share **by arithmetic alone**. That is the predicted direction, so a pass could come from chorus length, not from writers' choices.
+- **The file prints each class's median line count beside, but does not hold it.** Mend, before reading: hold the number of kept chorus lines fixed. Either compare within line counts (a stratified one-sided test, Mantel–Haenszel, over strata with songs in both classes), or read only choruses of exactly 4 kept lines as the test of record, with all lengths printed beside. Without it, a pass is weak in the same way the range law's was.
