@@ -4636,3 +4636,7 @@ Mantra: engine checked (stage1 ae8a49f59: 749.319, 749.320, parts.py's lines-nar
 ### 15 Dec 2026 19:28 ET, songwriting session: song 71 done
 Mantra: engine checked; goal (the writer's design met); mathematics first.
 - Song 71: the writer says done (A). Ledger: build 1 of record. Next is his choice: song 76 "The Luthier Who Could Not Hear" remade by design, or a new song.
+
+### 15 Dec 2026 19:29 ET, songwriting session: song 76 "The Luthier Who Could Not Hear" begun on the design route
+Mantra: engine checked (stage1 ae8a49f59); goal (the writer's design met by the engine's route); mathematics first (a prediction before every build).
+- The writer chose song 76 (A, 19:29): p86, 6/8 folk, alto, six verses, no chorus, from his parable. The 29 Nov production (old route) stays as it was; this is a new making by design. The nines will be read by NINES_PARTS_no_chorus.md.
