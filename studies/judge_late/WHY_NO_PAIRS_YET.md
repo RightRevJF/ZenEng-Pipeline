@@ -27,3 +27,14 @@ The formulas window chose form 1 (mirror by stressed syllables) with three added
 3. **Keep the fault, and wait for new songs' first records,** read under these rules unchanged.
 
 Z's STRESS fault has the same requirement, which is part of why Z found four songs, not ten.
+
+## 16 Dec 02:5x to 03:1x: P11 passed; versions 4 to 7; two clean pairs
+- **P11 passed B2** at 02:23 (judging research). v4, the wide form with the swap, was run and made 8 pairs.
+- **Checked note by note before any print, v4 to v6 each still broke a word:**
+  - v4 swapped two syllables of one word (kit-chen);
+  - v5 split a word when the site was its second syllable (a-CROSS);
+  - v6 split one when the note after the site began a word (down + a-cross).
+  - A printed score of those pairs would show a broken word, not a stress off the beat. Each version is kept apart (superseded_v4 to v6), never printed.
+- **v7 says plainly what the swap needs:** the site and the note after it are each a whole one-note word. It made **2 clean pairs: songs 61 and 66.** In each, two notes trade places in time, and lengths, pitches and words are unchanged. Key: `KEY_LATE.json`.
+- **A caveat on P11's pass:** P11's copies used the same swap without the word rule, so some of its swaps split words. STRESS_BEAT reads the stress flags, not the words, so its pass is sound for the stress floor. A judge reading P11-style copies could see broken words, which is why the judge's pairs use v7's rule.
+- **Two pairs are a start.** The rest must come from new songs' first records under v7's rule unchanged.
