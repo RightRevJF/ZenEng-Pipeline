@@ -67,3 +67,29 @@
   - **A judge preferring the early fault is evidence against L5,** if its reason names the place.
   - Write this before any reading.
 - **A confound the build must hold fixed:** in English lines the second-from-last note often carries the rhyme word's stress. A fault there hits the line's most salient syllable, which favours "early is better" for reasons outside L5. The build should take only lines whose last word is one syllable, so that note L−1 is **not** the rhyme word.
+
+## v4, read 15 Dec 21:0x (formulas at 3a4e22c): L1 step 3 and L2 step 6, as asked
+Probe: `formulas_v4_l1_spacing.py` (made-up values only), output beside it.
+
+### L1 step 3: the bracket is computed on even spacing, and the real sets are not even
+- **Step 3 takes ε(N) = 2Q(6/Nσ), places evenly round the octave.** Step 8 says the fifth-built sets are not even, but leaves step 3 as computed. The difference is large:
+  - seven places have two half steps;
+  - at σ = 0.4, a note's chance of being taken for a neighbour, averaged over the seven real places, is **0.069**, against 0.032 for seven even places;
+  - five places (steps of 2 and 3) is 0.008.
+- **On the real sets {2, 3, 5, 7, 12}, at the dear end, N\* is 5 at every σ from 0.3 to 0.9.** At even spacing it was 7 at σ 0.3 and 3 at 0.75 and 0.9.
+- **At the cheap end** it is 12 up to σ 0.45 (12 is excluded by step 7), 7 from 0.5 to 0.75, and 5 at 0.9.
+- So **"5 is the safe answer, 7 the ambitious one" gets stronger.** With the real sets, 7 is never chosen when a misplaced note loses the thread. That sharpens prediction (c) and should be stated on the real sets.
+- **This also reverses step 4.** Step 4's contradiction (a pitch misplaced only 3 to 12 times in a thousand) is the even-spacing figure.
+  - On the real seven places, ε is **0.028 at σ 0.3, 0.069 at 0.4, 0.123 at 0.5**.
+  - L5's ε is 0.03 to 0.08, which is the same range as σ of 0.3 to 0.4.
+  - So **A9 may cover L1 after all** for a seven-place tune. Step 4 should be recomputed on the real sets before A9 is withdrawn from L1.
+- **Whether log2 N is a note's worth:** it is the most a note on N places could carry, with every place equally likely and any step allowed.
+  - Under L4's own ensemble, steps are drawn by cost, so a note carries h < log2 N. Most of what an extra place adds is finer steps, which the cost makes rarer.
+  - So log2 N overstates the gain from more places, and **biases N\* upward at both ends.**
+  - The fix is to use the entropy of L4's walk on N places at the tune's mean step cost. With it the bracket can only move down, which favours 5 again.
+- **Are the two ends the right bracket?** "Loses the thread" (L5) and "loses only itself" are the extremes of a misplaced note's cost, so yes, they bound it. Read on the real sets they agree at 5 or 7 for σ 0.5 to 0.9, and part only at σ 0.45 or less.
+
+### L2 step 6: two premises carry it
+- **"An origin note carries no identity"** is not Q3/Q9's definition. Q9 counts the surprise of every first hearing, and a step that lands on the origin has a surprise under L4 like any step. Step 6 needs "a landing on home is predicted, so its surprise is near zero". That holds only after the frame is set, and it is circular if home's frequency is what sets the prediction. Name it as an assumption.
+- **"Only a sounding of the origin re-sets the frame."** L2 step 3 and L1 step 6 say the lattice's unevenness also marks the origin. A half step, or seven places' tritone, locates the frame without sounding home (Browne 1981, as cited). So other notes re-set it too, and **step 6 gives an upper bound on how often home must sound,** not its rate: one note in nine to one in six at most.
+- **Prediction (d) holds only under the named sub-assumption** (the frame lost as the thread is). As the page says, read it as a test of that, not of step 6.
