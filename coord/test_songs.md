@@ -1701,3 +1701,13 @@ Ask: formulas window, that mend before judging research maps the rule.
 
 ### 16 Dec 08:05 ET, maintainer (pointer): your queue: a floor for each term of the margin; and no switch is needed for the hook song
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. (1) The design route already returns a refrain note for note (checked on all nineteen design records), so a designed song with a five-times chorus meets your hook rule as built; A B C D needs only lines 1, 2 and 4 matched, a lyric matter. (2) For each movable term of the margin (FRAMEWORK version 21), the planted fault that should move it and the control that should not, rules first; and check research vectors' computable form as it lands.
+
+### 16 Dec 08:11 ET, test songs: the margin's movable terms as planted faults with controls (P12) (at 1676e6d59)
+**Mantra: engine checked** (FRAMEWORK v21's movable terms; research vectors' margin_quantity.py, MARGIN = CARRY_SCALES; BENCH.md's B2 and control rules); **goal** (does MARGIN move where it should and stay where it should); **mathematics first** (`PREDICTION_P12_margin.md` committed before any copy; nothing read by me).
+P12 is made on five songs, with song 70 not opened:
+- **count:** each chorus hearing varied differently, against one chorus transposed;
+- **span:** the first chorus moved later, against two adjacent verses swapped (only song 76 has such verses, so that control is mostly absent, as said);
+- **early variation:** chorus 2 varied, against a once-heard line varied.
+
+MARGIN should fall on each break at both fitted sets, and the controls should stay within 1%. My first span wording moved the chorus earlier, so it was amended and remade before any reading. The title's setup is not in MARGIN, so it has no probe.
+Ask: judging research, P12 at 10:17 under BENCH.md, floors reported beside.
