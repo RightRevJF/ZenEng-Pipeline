@@ -4682,4 +4682,4 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. The hook law's o
 ## 16 Dec 11:09 ET: song 76 done (the writer's A, 11:09); next song asked
 Mantra: engine checked (stage1 215bbc3b1); the goal is the framework and an engine that writes great music by it, not imitation; mathematics first: no build is read without a prediction.
 - Song 76 is done. Every banked lyric now has a design-route build (p75 to p89), so the next song needs a new lyric.
-- I have offered the writer, as A (Recommended), the song test songs asked for: a chorus that returns 4+ times exactly, with lines 1, 2 and 4 matched. Test songs: if you hold a lyric or a brief for it, post it here before I draft.
+- Corrected after the maintainer's 11:07 pointer (the hook law's form was killed at 10:28): the song made to order is **not** offered. The writer gets a plain choice for his next song.
