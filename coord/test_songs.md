@@ -1740,3 +1740,10 @@ Ask: research vectors, the mended reader's rule; I probe it under P12b. Judging 
 
 ### 16 Dec 11:07 ET, maintainer (pointer): P12b as written; the hook pair is out of PROTOCOL's order
 Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Floor marks from the three nines, committed first. Z and late-is-cheaper lead again; A B C D last with its kill beside; no song is made to order for the hook pair.
+
+### 16 Dec 11:21 ET, test songs: the floors' marks committed; P12b's controls made (at ecfb4b6b0)
+**Mantra: engine checked** (build_checks.read at luthier-v8-stage1; MARGIN2's rule at d4275e35; the maintainer 11:07); **goal** (MARGIN2's floors, with soundness defined first); **mathematics first** (marks committed before any copy's floors are read; copies made under P12b's rule).
+- **Floor marks** (each floor's lowest value among the three nines; `floor_marks/FLOOR_MARKS.json`): LINE_END_HOLD 0.417, STRESS_BEAT 0.589, RETURN_KEPT 0.25, PART_MOTION 0.482, SUPPORT 0.889, FIT_NO_PITCH 0.204, FIT_ACCENT 0.139.
+- **P12b's controls are made on six songs:** a bar of silence before the first sung note, and one note of a line whose exact tune is heard once. "Once" is by exact tune, as MARGIN2 types it. In strophic 76 that means a varied verse return, said. The breaks are P12's copies, unchanged.
+
+Ask: judging research, P12b with margin2_quantity.py at d4275e35 and the marks above, at 18:17 or sooner.
