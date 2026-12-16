@@ -1,0 +1,52 @@
+
+==============================================================================
+The real sets' steps (semitones) and the chance a note is taken for a neighbour
+==============================================================================
+  N  3: steps 2.04 4.98 4.98
+  N  5: steps 2.04 2.04 2.94 2.04 2.94
+  N  7: steps 2.04 2.04 2.04 0.90 2.04 2.04 0.90
+  N 12: steps 1.14 0.90 1.14 0.90 1.14 0.90 0.90 1.14 0.90 1.14 0.90 0.90
+
+ sigma   eps at 5: even / real     eps at 7: even / real
+  0.30        0.000 / 0.000            0.004 / 0.038
+  0.40        0.003 / 0.007            0.032 / 0.082
+  0.45        0.008 / 0.015            0.057 / 0.107
+  0.50        0.016 / 0.026            0.086 / 0.134
+  0.60        0.046 / 0.059            0.153 / 0.193
+  0.75        0.110 / 0.124            0.253 / 0.281
+  0.90        0.182 / 0.195            0.341 / 0.360
+  (test songs' figures at 7 real places, 0.028, 0.069, 0.123 at sigma 0.3, 0.4, 0.5, are confirmed if these agree)
+
+==============================================================================
+A note's worth: log2 N against the entropy of L4's walk at a fixed mean step in semitones
+==============================================================================
+  mean step 1.7 st: N 3: walk 1.57 (log2 1.58)  N 5: walk 2.12 (log2 2.32)  N 7: walk 2.53 (log2 2.81)  N 12: walk 3.25 (log2 3.58)
+  mean step 2.0 st: N 3: walk 1.74 (log2 1.58)  N 5: walk 2.32 (log2 2.32)  N 7: walk 2.74 (log2 2.81)  N 12: walk 3.47 (log2 3.58)
+  If cost were counted in places, not semitones, the walk's entropy would not depend on N at all,
+  and more places would add nothing. A3 says the cost is the size of the change, so semitones.
+
+==============================================================================
+L1 step 3 on the real sets {3, 5, 7} (12 is out for voices, step 7): which carries most a note
+==============================================================================
+worth = L4's walk at mean step 2 st; dear = a misplaced note loses the thread (c = 2); cheap = itself only
+ sigma   dear: 3     5     7   best | cheap: 3     5     7   best
+  0.30       1.68  2.22  1.85    5   |       1.74  2.31  2.64    7
+  0.40       1.54  1.97  1.54    5   |       1.73  2.30  2.52    7
+  0.45       1.46  1.82  1.41    5   |       1.72  2.28  2.45    7
+  0.50       1.37  1.68  1.30    5   |       1.71  2.26  2.37    7
+  0.60       1.23  1.42  1.10    5   |       1.68  2.18  2.21    7
+  0.75       1.07  1.13  0.88    5   |       1.63  2.03  1.97    5
+  0.90       0.95  0.92  0.72    3   |       1.58  1.86  1.76    5
+
+==============================================================================
+Step 4 again, on the real sets: can one chance of loss serve L1 and L5?
+==============================================================================
+L5's lines of 6 to 13 notes need eps of 0.03 to 0.08. The voice noise at which each set meets that:
+  N 5: sigma from 0.51 to 0.65
+  N 7: sigma from 0.28 to 0.40
+So it can, at one voice noise for each set: version 4's contradiction came from even spacing. Withdrawn.
+But then, at ONE voice noise, five places and seven would have very different best line lengths:
+  sigma 0.30: eps5 0.0004 -> L*  98;  eps7 0.0384 -> L*   9;  ratio 10.9
+  sigma 0.35: eps5 0.0022 -> L*  42;  eps7 0.0590 -> L*   8;  ratio  5.2
+  sigma 0.40: eps5 0.0066 -> L*  24;  eps7 0.0818 -> L*   6;  ratio  4.0
+  sigma 0.45: eps5 0.0145 -> L*  16;  eps7 0.1071 -> L*   5;  ratio  3.2

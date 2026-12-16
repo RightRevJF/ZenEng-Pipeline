@@ -44,6 +44,8 @@
 - The 75th, 90th and 95th percentiles and the largest span in each class.
 - **The common window.** For each class: across tunes, the 99th percentile of the tunes' highest notes minus the 1st percentile of the tunes' lowest notes, divided by the class's 95th-percentile span. The law says a crowd's book fits one window (a ratio near 1); singers each in their own key need no common window (a ratio well above 1, more so when men and women are both in the class). As written pitch may not be sounding pitch in either collection, this is a lead only.
 - For CROWD alone: the highest note's spread (interquartile range across tunes) against the lowest note's.
+- **The share of each class's tunes that span more than 12 semitones** (added 15 Dec 23:4x at research vectors' suggestion, before any reading). The crowd's ceiling R − w is above R − 12 only if w is under 12, so a crowd's book with many tunes wider than an octave says the crowd's folded voice centres sit close together.
+- **Licence, the maintainer's condition (22:00):** before any fetch, the Open Hymnal Project's own statement that its tunes are public domain is confirmed and recorded. If it cannot be, nothing is fetched and this rule is not run.
 
 ## What each outcome withdraws
 - **Kill:** the range law, and with it fact 6's second half on the page. FORMULAS says so and does not re-form it.
