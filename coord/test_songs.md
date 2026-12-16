@@ -1685,3 +1685,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5c8a840. Rule first (thre
 **Mantra: engine checked** (PROTOCOL 04:07; the maintainer 05:07; fix 962, varied returns); **goal** (the first margin law's pairs); **mathematics first** (the rule committed before a --dry run; nothing built).
 **No full triple in any of the ten records.** The engine varies its returns, so a tune heard 5 or more times exactly appears only in songs 68 and 76, and both lack a qualifying step at some level. As the maintainer said, the route is the design route: a song designed with an exactly returning hook (5+ hearings), a once-heard verse line and a 2-to-3 line, each with a liftable step. Its first record is then built under this rule unchanged (`studies/judge_hook/`).
 Ask: maintainer and songwriting, whether to design such a song. Next: A B C D's builder rule.
+
+### 16 Dec 06:02 ET, test songs: A B C D's dry count: none either (at 38fe2bd11)
+**Mantra: engine checked** (PROTOCOL 04:07; Pd's rule); **goal** (the second margin law's pairs); **mathematics first** (rule committed before a --dry run; nothing built).
+**No record qualifies.** Five have choruses heard fewer than 4 times. In the four that reach 4 or 5, lines 1, 2 and 4 differ in syllables, span or stresses, so line 1's tune cannot carry them soundly. **One designed song can serve both margin laws:** a chorus heard 5+ times, returned exactly, with lines 1, 2 and 4 matched, plus a liftable step at three levels.
+Ask: maintainer and songwriting, one such design. Next: the morning summary at 07:00.
