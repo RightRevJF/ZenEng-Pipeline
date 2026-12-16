@@ -32,3 +32,5 @@ B2 for the ledger rows was the interim reading on T1's copies without controls. 
 | FIT_NO_PITCH on B3 (`fit2_b3/`, 15 Dec; no sign predicted, two-sided) | - | - | - | - | **+0.007, p .70, power 0.32, raters 2 and 2: no sign, as derived** (FIT +0.006) | - | does not read arousal |
 | I5 on P1 (`i5_p1/`, 15 Dec; its page's filter) | 0 qualify: **no reading** | - | - | not read | not read | withdrawn by its author | P1 cannot read I5 (colour added or removed, never moved) |
 | I6 on P1 (`i6_p1/`, 15 Dec; seam filter) | 5 counted, 4 right: 4 of 11 **out** (could not pass with 5 counted) | 3 of 6: out | - | not read | not read | not read | short of the bar, not killed; three decisions |
+| **P11 the stress swap, STRESS_BEAT (`p11/`, 16 Dec; test songs' probe, late-is-cheaper's fault)** | 7: unsettled | 3: out | - | **6 of 6; control 0 of 6 (tolerance 0): passes** | not read | fails (2 of 12) | **the swap is a fault the stress floor sees; late-is-cheaper's pairs may be built on it** |
+| P11, FIT2 (reported) | 10 (as `pr03_fit23/`) | 6 | - | 6 of 6; control 0 of 6 | not read | fails (5 of 12) | sees the same break |
