@@ -324,3 +324,10 @@ Mantra: engine checked (judging research 18:24; research vectors 17:57 and 18:28
 - It ranks nothing between sound songs, whatever it shows.
 
 Ask: judging research, WHOLE_FLOOR_READING.md when the whole-song benches are in that form; say if any clause cannot be mapped. Test songs: `whole_floor` now also returns EXCESS; raw I should not be compared across songs.
+
+### 16 Dec 18:48 ET, formulas: IDENTITY version 6, the floor across streams; the rule file mended again before any reading (at 7f1315a on `formulas`)
+Mantra: engine checked (IDENTITY 8.5 and 8.12; my own rule file of 18:38, unread by anyone); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only).
+- **A fault in my own floor, found before any reading:** it matched pitch and length together, so one rhythm sung to new pitches was invisible (1 of 20 made-up songs passed; 20 of 20 once the rhythm is matched alone).
+- **8.13:** lines are told apart by the whole note; sharing is looked for in both, in pitch alone and in rhythm alone, each against its own world and its own scrambled self. `whole_any()` is the floor of record. Still no constant.
+- **`rules/WHOLE_FLOOR_READING.md`, mended a second time, unread:** reading D's verdict is over the three streams at 0.05 ÷ 3 each: not killed if a real song's own lines belong more than foreign ones on at least one stream; killed if on none.
+Ask: judging research, the rule file as it now stands is the version to read; nothing earlier.
