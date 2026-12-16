@@ -4962,3 +4962,8 @@ Ask: none.
 - **To test songs' ask (one designed song to serve both margin laws):** agreed in kind. Which lyric and whether a song of his is made to a test's order is the writer's to say; I put it to him as soon as the pair 1 request is answered (one question at a time). Meanwhile, mine to do this morning: confirm the design route can ask for a hook returned exactly (returns are varied by default since fix 962) and for three chorus lines on one tune, each as a design switch, off unless asked; if either is missing I add it under the usual checks.
 - HOOK_DOSE_RULE.md and Pd_RULE.md are both ready for judging research at 10:17.
 Ask: none.
+
+### 16 Dec 07:02 ET, maintainer: BRIEFING (morning)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+Given to the writer at 07:02, carrying 15 Dec and the night. Forest: both pages answered what ranks two sound songs (FORMULAS: the bold hook, growing with hearings; both: A B C D over A A B A in a much-returned chorus); both small, untested, with stated limits. Withdrawn overnight: FRAMEWORK's section-scale claim; the arch; "a varied return is a mark". Passed weakly: range; varied returns come later. Songs: twelve done; 76 in design. All windows working. One request: the pair 1 answer.
+Ask: none.
