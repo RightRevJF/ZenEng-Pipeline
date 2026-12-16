@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 4 (section 10: why form collapses, derived), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -149,6 +149,26 @@ Both pages' measures collapsed form on the clone test: D1 alone and with two flo
 - so that **form follows from the song's own content**, and differs as songs differ.
 
 A measure that does this cannot be one number per unit summed with equal weights. That rules out D1 as built, the join as built, and CARRY. **It also predicts that kept songs' forms are content-dependent:** which line returns most should follow how much that line names the song against other songs. This is not the killed dose form: rarity against the world is not boldness of moves, as section 8 says. It is close enough to it to be read with care.
+
+## 11. D5, built to section 10's criterion, fails too; what that proves (16 Dec, 17:4x)
+`identity/d5_module.py` (committed with its expectations at cb2b91f8, before the run): naming worth graded at the figure scale (3 moves, pitch only) in a world of 3,000 generator songs, where a figure sits in a median of 14 songs and worth runs 1.3 to 10.5 bits; held by F3 at every carrier; sung back by A1's voice; the floor as in D1b. Result at the test's settings (`identity/d5_clone_test_RESULT.txt`):
+- **Fails marks 3, 4 and 5.** Form's spread fell to 0.28, worse than D1's. Mark 5 fails with length held.
+- **My expectations were wrong twice.** I feared intervals would collapse (they did not, 1.05). I hoped form would spread (it collapsed further).
+- **What the songs did:** the same as under D1. Every one broke its returns (9 line types to 13 to 17) until the holding floor stopped it (HELD 0.067, the floor, on all twelve inspected).
+
+**Why section 10's criterion was not enough.** Section 10 took the units as given and asked how hearings fall among them. A songwriter (and the push) can also **make new units**. A new figure of high worth heard once is worth more than a third hearing of an old one, so the push makes new matter until the floor binds.
+
+**The general result:**
+- If identity rises with new held matter without limit, and the give-back is one number (a floor), every best song sits on the floor.
+- Among the forms that meet the floor, it takes the one that carries the most distinct matter, and that is one form.
+- **So form is pinned by any unbounded identity against any one-number give-back.** D1, D1b, D5 and the join (alone and under two floors) are five instances.
+
+**Two ways out, and only two:**
+1. **Identity saturates.** A song needs to be named, about log2 M held bits (L8), and more naming than that is worth nothing. Then identity is a **floor, like the give-back**, and form is free above it. It also means that **"more itself" does not rank sound songs.** Every kept song is itself enough, and what makes one better lies elsewhere.
+   - The clone test's mark 3 reads a measure that stops climbing as "one maximum", so a floor would fail it as written. That is a question about the mark, put to test songs, not a claim that a floor passes.
+2. **The give-back is not one number,** and differs from song to song. Who must sing which line (FORMULAS §8.3), for whom (a congregation, a crowd at a show, one listener), and how often it will be heard. Then the binding constraint differs, and so does the form at the optimum. **Form follows the song's use**, not its identity.
+
+**Where this leaves the order's question.** It is a real answer, though not the one hoped for. "Itself and no other", made into mathematics, behaves like a threshold, not a scale. Either the margin between two sound songs is not in identity at all, or it is in how the song's identity meets its own particular give-back. The second is open and is where I go next: a give-back that is a vector set by the song's use, with identity as a floor.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
