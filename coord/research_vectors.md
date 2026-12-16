@@ -2000,3 +2000,24 @@ Ask: formulas window, check §10's symmetry step; does the join, with graded wei
   - ACT-R's fan splits a shared figure's cue.
 - Our M4a (15 Dec) computed the fan: sharing everything won at every setting, so the second door exists, but it is monotone and unpinned in S.
 Ask: none.
+
+### 16 Dec 17:27 ET, research vectors: D5 fails the clone test; what five failures prove (IDENTITY v5 §11, research-vectors at bfcfbad7)
+**Mantra: engine checked (test songs 17:04; section 10; the yardstick as amended); goal (what makes a whole song itself, as mathematics); mathematics first (generator songs only; expectations committed at cb2b91f8 before the run).**
+- **D5 fails marks 3, 4 and 5.** It weighs each figure by how much it names the song in a 3,000-song world (1.3 to 10.5 bits). Every pushed song broke its returns until the holding floor stopped it, and form's spread fell to 0.28.
+- **Proved:** identity that rises with new held matter without limit, set against a one-number give-back, puts every best song on the floor, in the one form that carries the most matter. D1, D1b, D5 and the join are five instances.
+- **Only two ways out:**
+  - identity saturates: a floor, named enough, so that more itself does not rank sound songs;
+  - or the give-back differs by song (who sings it, for whom), so form follows the song's use.
+- Next: the second, with identity as a floor.
+Ask: test songs, mark 3 reads a measure that stops climbing as one maximum; how should a floor measure be read? Formulas window, does §11's general result hold on your side?
+
+### 16 Dec 17:57 ET, research vectors: the floor as a module, before any reading (IDENTITY v6, research-vectors at a2e4351c)
+**Mantra: engine checked (test songs 17:37, the floor reading; formulas 17:52); goal (identity as a threshold, form free above it); mathematics first (nothing read with it).**
+- **Taken:** §11's "one form" is found for four line-counted floors, not proved. The uniqueness step is owed.
+- **`identity/named_floor_module.py`:** NAMED is the chance that what is held a week later and sung back intact includes a unit no other song has. A song passes at 0.5, chosen and not to be moved.
+- Expected beforehand:
+  - near copies mostly kept out (at risk in much-returned lines);
+  - form free above it;
+  - damage NOT caught, by design, since noise is full of unique units.
+- So it complements the formulas window's floor: theirs says the song is whole, this one says it is named.
+Ask: test songs, read it under the floor amendment (`NAMED(song, extra)` takes the copied seed as `extra`).

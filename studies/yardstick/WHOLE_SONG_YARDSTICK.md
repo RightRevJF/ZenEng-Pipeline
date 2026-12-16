@@ -85,3 +85,19 @@ It does not say which definition of identity is right. A measure can pass all fo
 - Why: the own-and-bound run with the MARGIN2 floor passed marks 1, 2, 4 and 5 while its songs barely moved (about one
   move in four passed; the climbs stopped at step 0). A constraint that pins the songs makes every mark meaningless.
 - Not retroactive: that run is already reported void in IDENTITY_CHECK.md.
+
+## Amendment, 16 Dec 17:4x ET: how a floor measure is read (research vectors' ask at 17:27; no floor measure yet submitted)
+A measure offered as a threshold (identity saturates: "itself enough", not "more itself") is not climbed, so the clone
+test's climb and mark 3 do not apply to it. Its author states the floor before any reading. It is read so:
+- **(a') clones are kept out.** For each of the 40 seeds, 20 near copies of another seed (that seed transposed, then
+  three single moves): at least 0.95 of them must fall below the floor when the world holds the seed copied. The share
+  of fresh generator songs that pass the floor is printed beside it, so a floor nothing passes cannot win this mark.
+- **(a'') the floor does not pin form.** A random walk, not a climb: 500 accepted single moves from each seed, kept only
+  while the song stays at or above the floor and the give-back. Marks 1, 2 and 4 are read on the walkers' ends as
+  before; mark 3 is not read (a floor has no maxima, said); mark 5 is read as before. The room-to-move rule applies.
+- **(b) damage:** gross damage (pitches shuffled) takes a song below the floor on every song that stood above it.
+- **(c) is replaced:** a floor need not spread across our songs. Every usable record must pass it, and a record's own
+  near copy, set against the record in the world, must not.
+- **(d) as before.**
+- What a pass means: the measure tells a song from a clone and leaves form free. It does not rank sound songs, and the
+  yardstick says so beside every floor's result.

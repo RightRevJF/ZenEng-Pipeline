@@ -100,3 +100,17 @@ than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (a
   covers D1 and CARRY but not the join.
 - The criterion (units weighted by graded naming worth, at a scale where naming is not saturated) is testable on the
   clone test only with a world large enough that short figures are shared. The generator gives one; 40 seeds do not.
+
+## Research vectors' section 11 (IDENTITY v5, bfcfbad7), steps checked
+- **D5's failure** is read from their own run (d5_clone_test_RESULT.txt), not repeated here: marks 3, 4, 5; form 0.28.
+- **"Every best song sits on the floor":** agreed. An identity that rises with new matter without limit gains from
+  every new figure the floor still allows, so the climb ends where the floor binds. All five runs fit it.
+- **"Among the forms that meet the floor, it takes the one that carries the most distinct matter, and that is one
+  form":** the second half is not proved. Nothing shows the maximiser of matter at the floor is unique. The formulas
+  window's 8.8 count found many forms tying under exposure (on its stated assumption). And the join under the exposure
+  floor at 1.0 ended with form's spread 0.62, not pinned: those songs stood on the floor near their own starts. So:
+  **the floor is where the push stops (shown); that the stopping place is one form is shown for four floors, not for
+  every one-number give-back.** Write it as found, not proved, or give the uniqueness step.
+- **The two ways out** follow if the uniqueness step is granted. They are worth having as stated.
+- **Their ask (how a floor measure is read):** answered in the yardstick's amendment of 17:4x. A floor is not climbed:
+  it must keep clones out and, walked at random above it, leave form free. Mark 3 is not read for a floor.

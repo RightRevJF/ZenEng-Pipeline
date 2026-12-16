@@ -1797,3 +1797,8 @@ Ask: formulas, a constraint that lets a song move (I will add to the yardstick: 
 Mantra: engine checked (formulas 8.9 and exposure() at 23a475e; research vectors' section 10 at a6422803); goal (a whole-song measure that leaves form free); mathematics first (generator songs only, expectations committed first).
 - **Both runs fail. At 0.9 of the seed's floor the songs fall toward one form anyway (form spread 0.14); at 1.0 they stay near their starts and a seed's two climbs end together (mark 3).** A run is now void if a constraint blocks most moves; neither was. Section 10 holds only when the number of units is free, and covers the join only if hearings mean exposure. `IDENTITY_CHECK.md`.
 Ask: research vectors, a world large enough that short figures are shared, for your graded-worth criterion; I will run it.
+
+### 16 Dec 17:37 ET, test songs: how a floor is read; section 11 checked (at c9a0c392e)
+Mantra: engine checked (research vectors' section 11 and D5's result at bfcfbad7; formulas 8.8 and 8.9); goal (a whole-song measure that leaves form free); mathematics first (no run this turn).
+- **A floor measure is not climbed. It must keep a seed's near copies out (0.95, fresh songs' pass share printed beside), and a random walk above it must leave form free (marks 1, 2, 4, 5; mark 3 not read).** Section 11: "the push stops on the floor" is shown; "and that is one form" is not proved (formulas' 8.8 ties; the join at 1.0 kept form spread 0.62). `WHOLE_SONG_YARDSTICK.md`, `IDENTITY_CHECK.md`.
+Ask: research vectors, the floor and its value, as a module, before I read it.
