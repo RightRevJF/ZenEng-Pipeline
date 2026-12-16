@@ -20,20 +20,21 @@ Songwriting lore says the hook takes a distinctive interval and verse lines stay
 
 ## The reading
 - **Bold, of record:** a line's **leap share** = its melodic moves of 5 semitones or more, over all its moves (a repeated note is a move of 0). The move into the line's first note is not counted (L9's limit).
-- **Per song and group:** Spearman's ρ between h and leap share over that group's distinct lines, where the group has at least 4 distinct lines and at least 2 values of h; otherwise the group gives nothing.
-- **Per song:** the mean of its groups' ρ. A song with no qualifying group is dropped.
+- **Per song, of record: the OTHER lines only** (verse, pre-chorus, bridge and any line not in a chorus). Spearman's ρ between h and leap share over the song's distinct OTHER lines, where there are at least 4 of them and at least 2 values of h; otherwise the song is dropped.
+  - *(Mended 16 Dec 07:0x, before any reading, on test songs' check of this rule.)* Version 1 of this rule averaged the CHORUS group's ρ with the OTHER group's. Inside the chorus, the lore's own hook line is both the most heard and the one the lore gives the leap, so the trend there rises with no help from P. The CHORUS group is now printed beside only, with and without each song's most-heard line.
 - **Test:** across songs, a sign test on ρ (zeros left out), one-sided for ρ > 0, α = 0.05.
 - **Power:** fewer than 20 songs with a non-zero ρ is under power, and no pass.
 
 ## Outcomes (FRAMEWORK v24's three are printed here as it asked)
-- **Rising** (more songs with ρ > 0, p < 0.05): supports this page's identity term. **A pass. It is a lead on seen songs and ranks nothing.**
+- **Rising** (more songs with ρ > 0 among the OTHER lines, p < 0.05): supports this page's identity term. **A pass. It is a lead on seen songs and ranks nothing.**
 - **Flat** (no pass, and positives within 60% to 40% of the non-zero songs): supports FRAMEWORK, which has no identity term and predicts no relation. If the step between groups is there (printed beside) and the trend inside them is flat, **the lore alone is enough,** and this page's dose form has failed where it parts from the lore.
 - **Falling** (more songs with ρ < 0 than with ρ > 0): **the kill.** It points to a cue route (leaps onto unstressed syllables avoided in carefully set, much-sung lines) and against this page.
 - **Kill, by the letter:** positives no more than negatives among the non-zero songs, at 20 songs or more. Under 20: unsettled, printed as read.
 - **What a kill withdraws:** §8.4 (the dose form), and with it the claim that the hook pair tests anything the lore does not. §8.3's pair would stand only as a test against likeness.
 
 ## Confounds, named before reading
-1. **The lore's step,** met by reading inside each group.
+1. **The lore's step,** met by reading the OTHER lines alone, where the lore names no line for a leap.
+   - *(Research vectors, 06:03.)* Under F3, spaced hearings make protection rise less than in proportion to h, so the curve flattens at high h. A rank correlation does not need the line straight, so the test stands.
 2. **Exact returns favour plain lines.** A line with more notes or wider moves has more places for a varied return or a transcriber's slip to differ, so it is less often counted as returned exactly. **This pushes against the law.** So the near count is printed beside (below), and a kill on the exact count with a pass on the near count is **unsettled**, not a kill.
 3. **Words.** A tune returning with new words (a verse) and with the same words (a refrain) are both counted in h. Printed apart beside.
 4. **Length.** The share is of the line's own moves; lines under 5 notes are out.
@@ -42,9 +43,10 @@ Songwriting lore says the hook takes a distinctive interval and verse lines stay
 
 ## Printed beside, not read for the verdict
 - The step between groups: mean leap share of CHORUS lines against OTHER lines, per song, and the count of songs each way (what the lore alone predicts).
+- **The CHORUS group read the same way,** (a) whole and (b) with each song's most-heard line left out.
 - Three levels, as the maintainer asks: mean leap share at h = 1, h = 2 or 3, h ≥ 4, inside each group, and the number of songs in which the three are in rising order.
 - The same reading with **h as the near count** (exact and varied returns together, by P-c's matching).
-- The same reading with bold as (a) the share of moves of 7 semitones or more, (b) the line's mean absolute move in semitones, (c) the line's mean surprise a note, each move's surprise taken from the song's own step frequencies **counted over distinct lines only** (so a much-returned line does not make its own steps look common).
+- The same reading with bold as (a) the share of moves of 7 semitones or more, (b) the line's mean absolute move in semitones, (c) **the line's mean surprise a note (Q3's s),** each move's surprise taken from the song's own step frequencies **counted over distinct lines only** (so a much-returned line does not make its own steps look common). Research vectors asks for this beside the leap share so that a flat result can be told from a blind proxy: if (c) rises where the leap share is flat, the proxy was blind and the result is **unsettled**, not flat.
 - h with same-words returns only, and with new-words returns only.
 - The number of songs, groups and distinct lines read and dropped at each clause.
 
