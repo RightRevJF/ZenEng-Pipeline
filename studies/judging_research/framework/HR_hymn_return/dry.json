@@ -1,0 +1,110 @@
+{
+ "tunes_read": 213,
+ "drops": {
+  "stated metre not a list of syllable counts": 17,
+  "a line of the first four has fewer than 4 notes": 1,
+  "stanza 1's syllables do not count off by the stated metre": 30,
+  "a later printing of a tune name already read": 33,
+  "identical notes to a tune already read": 5
+ },
+ "tunes_with_a_returning_line": 115,
+ "tunes_with_a_returning_line_near": 120,
+ "through_composed": 98,
+ "lines_per_tune": [
+  [
+   4,
+   65
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   6,
+   41
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   8,
+   61
+  ],
+  [
+   9,
+   9
+  ],
+  [
+   10,
+   6
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   12,
+   2
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   16,
+   1
+  ]
+ ],
+ "by_position_exact": {
+  "1": {
+   "n_R": 100,
+   "n_O": 15
+  },
+  "2": {
+   "n_R": 79,
+   "n_O": 36
+  },
+  "3": {
+   "n_R": 88,
+   "n_O": 27
+  },
+  "4": {
+   "n_R": 81,
+   "n_O": 34
+  }
+ },
+ "by_position_near": {
+  "1": {
+   "n_R": 102,
+   "n_O": 18
+  },
+  "2": {
+   "n_R": 86,
+   "n_O": 34
+  },
+  "3": {
+   "n_R": 90,
+   "n_O": 30
+  },
+  "4": {
+   "n_R": 89,
+   "n_O": 31
+  }
+ },
+ "stated_metres_30_or_more": [],
+ "tunes_with_a_repeat_sign_in_the_top_voice": 2,
+ "chords_reordered_to_take_the_top": 0,
+ "power_exact": {
+  "positions_kept": 3,
+  "d0.2": 0.49299477822334853,
+  "d0.3": 0.787030308426341,
+  "d0.5": 0.9923162185743098
+ },
+ "power_near": {
+  "positions_kept": 3,
+  "d0.2": 0.4954207542759655,
+  "d0.3": 0.7896714941602658,
+  "d0.5": 0.9926320045742728
+ }
+}
