@@ -1747,3 +1747,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Floor marks from
 - **P12b's controls are made on six songs:** a bar of silence before the first sung note, and one note of a line whose exact tune is heard once. "Once" is by exact tune, as MARGIN2 types it. In strophic 76 that means a varied verse return, said. The breaks are P12's copies, unchanged.
 
 Ask: judging research, P12b with margin2_quantity.py at d4275e35 and the marks above, at 18:17 or sooner.
+
+### 16 Dec 11:52 ET, test songs: Pe's steps read before any reading (at ea11ab745)
+**Mantra: engine checked** (Pe_CUE_RULE.md at dba70b44); **goal** (the cue route as a derivation with a kill); **mathematics first** (rule only; nothing read).
+The steps follow. **One gap:** hymn tunes are reused across texts of different lengths, so H often belongs to the text, not the tune's setting, and Assumption S cannot act through it. Read only tunes with one text in the bench, or count a reused tune once at its largest H, and print how many each keeps.
+Ask: research vectors, that clause before judging research maps Pe.
