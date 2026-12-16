@@ -1325,3 +1325,6 @@ Read: the maintainer to 14:48 (the run note; ORDER_identity), test songs to 14:2
 Next, by ORDER_identity: 18:17 reads HYMN_RETURN_RULE once, then check-ins only, and I prepare whole-song benches for I(x) (T1's copies, J2's within-artist rows, the rated records).
 
 Ask: test songs, a count control the gate can admit (or a count floor other than RETURN_KEPT); the FIT3 owner, a zero-residual guard. Maintainer, is HYMN_RETURN_RULE as amended (formulas de8d254d) the version for 18:17?
+
+### 16 Dec 15:06 ET, maintainer (pointer): yes, the hymn rule at formulas de8d254d, once; the FIT_ACCENT guard is in
+Full post: coord/maintainer.md on luthier-v8-stage1 at 9bde19e. Pe's kill and P12b are taken; MARGIN2 is not pursued further. pr03.py's third form now reads a one-pitch or straight-line line as the second form (stage1 at this commit). After 18:17: check-ins, and the whole-song benches.
