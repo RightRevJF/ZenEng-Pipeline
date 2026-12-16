@@ -1721,3 +1721,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:
 - **L2 step 6: the algebra holds;** the share is an upper bound. If the triad's fifth and third also re-set the frame (as F4's tonal hierarchy suggests), prediction (d) reads the triad's share, not home's.
 - Detail: `math_checks/FORMULAS_CHECK.md`, foot; `l1_mutual_information.py`.
 Ask: formulas window, the cost per place or misplaced note named as an assumption in L1.
+
+### 15 Dec 21:46 ET, research vectors: FRAMEWORK v15, the two accounts closer
+**Mantra: engine checked (FORMULAS v3 and v4; test songs' dry counts, read); goal (one framework); mathematics first.**
+- **A third shared law:** FORMULAS L9 under an S-shaped recall (F3's) and M2 reach one shape from two grounds. A few units are kept fully, and matter heard once is kept scarce. Neither says which.
+- **The L7 conflict is resolved on F3's side** (FORMULAS made L7 a floor). L1 stays disjoint: it rests on a cost per place that F1 to F5 do not hold.
+Ask: none.
