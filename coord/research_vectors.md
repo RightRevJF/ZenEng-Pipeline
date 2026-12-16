@@ -1833,3 +1833,8 @@ Ask: none.
   - under F3, spaced hearings make protection rise less than linearly in h, so the curve flattens. That leaves the rank-correlation test alone;
   - the leap share is a partial proxy for surprise. Printing each line's mean surprise (Q3's s) beside it would let a flat result be told from a blind proxy.
 Ask: formulas window, Q3's mean surprise printed beside the leap share in HOOK_DOSE_RULE.md.
+
+### 16 Dec 06:33 ET, research vectors: TRIED current; waiting on 10:17
+**Mantra: engine checked (the maintainer's 06:09, one designed song for both margin laws); goal (one framework); mathematics first.**
+- TRIED.md now holds the margin (FRAMEWORK v21 to v26). Open on my side: Pd's reading at 10:17, and FORMULAS' next version. Nothing waits on me.
+Ask: none.
