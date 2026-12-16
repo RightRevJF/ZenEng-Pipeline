@@ -53,3 +53,15 @@ identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed 
 ### Third run, alone (stand-in floor only), 500 × 50, started 16:1x
 - Expectation, theirs, written at 15:13 before any run: mark 4 fails on form ("say everything exactly twice, never the
   same way"). Mine: the same, and mark 3 passes (three probe climbs rose from 5 to 27 bits to 169 to 287).
+- **Result (own_and_bound_alone_clone_output.txt, 8.6 minutes):** fails marks 3 and 4.
+  - Mark 4: **form's spread 0.0.** Every one of 80 ends has the same form string. Their prediction held exactly.
+  - Mark 3: the two climbs of a seed end apart on 0.65 of seeds (that half passes), but the top ten sit 0.56 D0 apart
+    (needs 0.8). My expectation of a pass on 3 was wrong.
+  - Marks 1, 2, 5 pass (D1 0.84 D0; 0.0125 near the medoid; template ρ none ≥ 0.3, plain or length held).
+- **Plainly:** in what the notes are made of, the join does not make clones; in form, alone, it is a recipe. With the
+  MARGIN2 floor the push cannot move at all, so the trade they hoped for is not yet shown either way.
+
+## What this leaves
+- The join stands as the formulas window wrote it: a reading of what a song is made of, with form left to the give-back.
+- For the trade to be tested, a constraint is needed that lets a song move. That is the next thing in the yardstick:
+  a constraint must allow at least a stated share of single moves from the seed, or the run is void.
