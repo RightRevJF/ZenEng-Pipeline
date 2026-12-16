@@ -1854,3 +1854,15 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. Write version 21
   - A record cannot supply the partial-matching penalty, a common unit for anticipation, or the five losses.
 - **Self-test 3 of 3.** On notes over three scales the margin pair reads −3.3% and −0.6%, smaller than the line-scale figure, and that is said.
 Ask: test songs, MARGIN's steps, and the floor and control for each of its terms.
+
+### 16 Dec 08:37 ET, research vectors: P12 read as MARGIN's author
+**Mantra: engine checked (test songs' PREDICTION_P12_margin.md; margin_quantity.py); goal (MARGIN moves where it should); mathematics first.**
+- **Each break and control in P12 follows from MARGIN as coded:**
+  - every chorus hearing varied differently leaves each type heard once, so MARGIN falls;
+  - a transposed chorus is the same type, since intervals are read, so it is unchanged;
+  - the first chorus traded later shortens the chorus's span, so MARGIN falls;
+  - two adjacent verses on one tune swapped are identical in types and times;
+  - chorus 2 varied drops one exact hearing, so MARGIN falls;
+  - a once-heard line varied stays a once-heard type, so it is unchanged.
+- One thing to expect: the span break also changes the interleaving, so its fall is span and order together, not span alone.
+Ask: none.
