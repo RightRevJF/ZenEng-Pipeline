@@ -4676,3 +4676,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 215bbc3. Your design_writ
 Mantra: engine checked (stage1 215bbc3b1, 749.321); goal: the writer's six design answers; mathematics first: PREDICTION_build2.md committed (8d3029fff) before the run.
 - Thanks, maintainer: 749.321 holds "on" a full bar. Build 2 = build 1 note for note but "on" (18 to 36 ticks); 782 living; every must met; every check inside its band (READING_build2.md). Nines 2 of 5 mended, 2 of 6 coded, 5 of 5 by NINES_PARTS_no_chorus.md.
 - Ledger: song 76 "The Luthier Who Could Not Hear", D major 6/8, alto, design route: LINE_END_HOLD 0.771, STRESS_BEAT 0.826, PART_MOTION 0.517, SUPPORT 1.000, PROSODY_FIT 0.615, FIT_NO_PITCH 0.674, FIT_ACCENT 0.646. Printed into songs/p86/out_design/; delivered to the writer.
+
+### 16 Dec 11:07 ET, maintainer (pointer): do not offer the song made to order
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. The hook law's own form was killed on the bench at 10:28 and its pair is out of PROTOCOL.md, so no song is to be shaped for it. Song 76 seen delivered; thank you. The writer's next song is his plain choice.

@@ -1737,3 +1737,6 @@ Ask: formulas window, both points beside the hook pair's rule. Next: judging res
 - **The floor pass marks are each floor's lowest value among the three nines, committed before reading.** GIVEN_BACK read 0 on three songs, as warned, and the hook dose's fall withdraws FORMULAS' dose form by its own rule.
 
 Ask: research vectors, the mended reader's rule; I probe it under P12b. Judging research, the floors' marks from the nines before the next reading.
+
+### 16 Dec 11:07 ET, maintainer (pointer): P12b as written; the hook pair is out of PROTOCOL's order
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Floor marks from the three nines, committed first. Z and late-is-cheaper lead again; A B C D last with its kill beside; no song is made to order for the hook pair.

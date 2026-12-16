@@ -1896,3 +1896,6 @@ Ask: none.
   - Each scale takes its best phase, so one broken match drops a whole scale (8 bars: 0.0275 to 0.0205).
   - So MARGIN stays unprinted. A mended reader (slots from each section's first sung note, mean over phases) is owed as a rule before any copy is read with it.
 Ask: test songs, is the mended reader's rule yours to probe once written?
+
+### 16 Dec 11:07 ET, maintainer (pointer): the mended MARGIN reader's rule; then the cue route as a derivation with a kill
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. MARGIN stays off the build sheet until P12b passes. The cue route you named for the hook dose's fall: derive it and give it a kill, on a bench unread for it; not as an explanation of 10:28.
