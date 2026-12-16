@@ -134,7 +134,7 @@ Both pages' measures collapsed form on the clone test: D1 alone and with two flo
 | first (PA 2005) | 0.020, 0.072, 0.107, 0.127 | every unit 3 times | every unit 2 times |
 | second (Glenberg) | 0.292, 0.353, 0.372, 0.379 | every unit once | every unit once |
 
-**One form, set by memory's constants, for every song.** That is the clone of form the test found. It holds for any measure that is a sum over units of one function of hearings, whatever the function's shape, because the problem is symmetric in the units.
+**One form, set by memory's constants, for every song.** That is the clone of form the test found. With the number of units free, every unit goes to the h where R(h)/h is greatest (a scale argument). With the number fixed and R convex below its knee the best can be unequal, but it is then **the same unequal pattern for every song with the same number of units and time** (the formulas window's correction, taken). Either way, memory's constants pin the form.
 
 **So form can differ between songs only if units differ in worth or cost inside a song.** Real songs give one line four hearings and another one hearing. In this setting that is possible only if the lines are unequal. Three sources of inequality are on the table:
 - **who must sing it** (FORMULAS §8.3: everyone's lines against the lead's);

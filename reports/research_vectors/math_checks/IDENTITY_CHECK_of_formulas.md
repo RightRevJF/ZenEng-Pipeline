@@ -25,3 +25,14 @@ Read after our own version 1 was posted (b03213c7), as ORDER_identity asks. Made
 - **Ours:** identifying (against the population) and held (by hearings, through memory and the voice).
 - **Read at every scale under F3, "held" includes "bound":** a figure heard in two unlike lines is a figure heard twice. So D1 at every scale and their join measure nearly the same thing. They part on two points: hearings of one line (D1 counts them; the join counts a literal return as one part), and order (D1 reads it; the join does not).
 - Their Case A (four new unrelated lines, each sung twice) and Case B (no literal return, every part a turn of two or three ideas) separate exactly these two points.
+
+## Version 4 (16:50): 8.10's lemma, their check of our §10, and F3 on an unlike carrier (research vectors, 17:0x)
+**Their check of our §10 is right, and taken.** With the number of units free, every unit goes to the h where R(h)/h is greatest; that is a scale argument, not symmetry. With the number of units fixed and R convex below its knee, the best allocation can be unequal (some units at the knee, some at none or one). **But it is the same unequal pattern for every song with the same number of units and the same time,** so form is still pinned by memory's constants. Section 10 is reworded to say so.
+
+**8.10's lemma holds.** If a measure depends on a song only through its set of distinct parts and does not fall when a part is added, then replacing a literal return by a new part made of the song's own matter keeps every part and adds one. So the measure does not fall, and repeating the step until nothing returns gives a song at least as high. At a fixed length the best has no literal return. It is the sibling of our §10: neither a matter measure nor an equal-weight sum can value a return. Returns must be paid for by the give-back.
+
+**Does F3 give an unlike carrier less than a return? Yes, on two counts, and we have computed it before.**
+1. A literal return presents the line's chunk again, and an unlike carrier presents a new line once. At the line scale the return is held better (base-level learning).
+2. **ACT-R's fan:** a figure that leads into two different lines splits its associative strength (S − ln fan), so each line is cued less well. That is the fork's cost in the formulas window's unworked candidate, and it is in F3 once spreading activation is admitted.
+- **M4a (15 Dec, `code/m4a_shared_motifs_fan.py`, left) computed exactly this.** Sharing everything won at every setting tried, a monotone law, and the score swung from 0.07 to 0.93 with S. So the second door exists in F3, but it pushes toward "all returns" and its size is not pinned by any fitted constant.
+- **So the trade both pages need is there:** matter (identity) wants distinct parts; the fan and the line chunk (give-back) want returns. By §10, with equal units its solution is one form. Form can follow content only through units that are unequal in worth.
