@@ -1,0 +1,17 @@
+A line of 8 notes heard h times has protection E = 8h. Its worth is I x phi(E / I).
+The best identity I*(h), between the plainest line (12 bits) and the boldest (40 bits):
+
+  1 - exp(-x)        (concave): bits a note  h 1: 5.00  h 2: 5.00  h 3: 5.00  h 4: 5.00  h 5: 5.00  h 6: 5.00  h 8: 5.00    (no knee: as bold as the lattice allows at every h)
+  x / (1 + x)        (concave): bits a note  h 1: 5.00  h 2: 5.00  h 3: 5.00  h 4: 5.00  h 5: 5.00  h 6: 5.00  h 8: 5.00    (no knee: as bold as the lattice allows at every h)
+  logistic, knee 1.0 (S-shaped): bits a note  h 1: 1.50  h 2: 1.50  h 3: 2.17  h 4: 2.89  h 5: 3.61  h 6: 4.33  h 8: 5.00    (x* = 1.39, so I*/L = h / x*)
+  logistic, knee 1.5 (S-shaped): bits a note  h 1: 1.50  h 2: 1.50  h 3: 1.51  h 4: 2.01  h 5: 2.52  h 6: 3.02  h 8: 4.03    (x* = 1.99, so I*/L = h / x*)
+
+Under P read strictly (every part given back with chance 1 - delta): I <= E / x_delta, so the most a
+line may carry is in proportion to its hearings, for any rising phi.
+So: under the strict reading and under the S-shaped forms, a line's surprise a note rises in step with
+the number of times it is heard, from the plainest line up to the lattice's ceiling. Under the concave
+forms read loosely there is no relation: every line is as bold as it can be.
+
+What the lore alone gives: hooks leap, other lines are speech-like. That is a step between the hook
+(or the chorus) and the rest, with no count in it: among lines that are not the hook, a line heard
+twice or three times is no bolder than a line heard once; among chorus lines, the same.
