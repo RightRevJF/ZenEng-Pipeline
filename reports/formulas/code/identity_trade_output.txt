@@ -1,0 +1,32 @@
+4 ideas, 2 a line, exposure 4: 8 lines; 12 admissible forms, 3 once ideas are renamed; 3 different patterns of hearings
+     hearings of the line types: (3, 3, 1, 1)
+     hearings of the line types: (2, 2, 2, 2)
+     hearings of the line types: (2, 2, 1, 1, 1, 1)
+4 ideas, 2 a line, exposure 6: 12 lines; 25 admissible forms, 6 once ideas are renamed; 6 different patterns of hearings
+     hearings of the line types: (5, 5, 1, 1)
+     hearings of the line types: (4, 4, 2, 2)
+     hearings of the line types: (4, 4, 1, 1, 1, 1)
+     hearings of the line types: (3, 3, 3, 3)
+     hearings of the line types: (3, 3, 2, 2, 1, 1)
+     hearings of the line types: (2, 2, 2, 2, 2, 2)
+5 ideas, 2 a line, exposure 4: 10 lines; 148 admissible forms, 6 once ideas are renamed; 6 different patterns of hearings
+     hearings of the line types: (3, 3, 1, 1, 1, 1)
+     hearings of the line types: (3, 2, 2, 1, 1, 1)
+     hearings of the line types: (2, 2, 2, 2, 2)
+     hearings of the line types: (2, 2, 2, 1, 1, 1, 1)
+     hearings of the line types: (2, 2, 1, 1, 1, 1, 1, 1)
+     hearings of the line types: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+6 ideas, 2 a line, exposure 4: 12 lines; 3160 admissible forms, 20 once ideas are renamed; 11 different patterns of hearings
+     hearings of the line types: (3, 3, 3, 1, 1, 1)
+     hearings of the line types: (3, 3, 2, 1, 1, 1, 1)
+     hearings of the line types: (3, 2, 2, 2, 1, 1, 1)
+     hearings of the line types: (3, 2, 2, 1, 1, 1, 1, 1)
+     hearings of the line types: (3, 2, 1, 1, 1, 1, 1, 1, 1)
+     hearings of the line types: (2, 2, 2, 2, 2, 2)
+6 ideas, 3 a line, exposure 4: 8 lines; 2895 admissible forms, 18 once ideas are renamed; 6 different patterns of hearings
+     hearings of the line types: (3, 3, 1, 1)
+     hearings of the line types: (3, 2, 1, 1, 1)
+     hearings of the line types: (2, 2, 2, 2)
+     hearings of the line types: (2, 2, 1, 1, 1, 1)
+     hearings of the line types: (2, 1, 1, 1, 1, 1, 1)
+     hearings of the line types: (1, 1, 1, 1, 1, 1, 1, 1)

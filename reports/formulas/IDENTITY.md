@@ -210,6 +210,24 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 - Kept songs do not quote themselves at greater length than the world quotes them, in any stream or join of streams.
 - Two songs high on it are heard as the same song. (By 8.4 (1) this cannot happen in the stream measured; it would mean the stream is the wrong one.)
 
+### 8.8 The trade with give-back: does it leave more than one form? (a count, on one assumption)
+The push of 8.4 (4) went to one form because nothing asked for hearings. Put the give-back in and count.
+- **Set-up.** k ideas of one size. Each line holds c of them. A form is a set of line types, each with a number of hearings.
+- **Assumed, not derived:** an idea's exposure is the hearings of every line type that carries it, added up (so a hearing in an unlike line protects an idea as a literal return does); and the give-back asks one exposure E of every idea.
+- **Admissible forms:** every idea has exposure E and lies in at least two unlike line types.
+- **The count** (`code/identity_trade.py`):
+
+| Ideas, a line holds, exposure | Lines | Forms that tie (ideas renamed) | Patterns of hearings, from … to |
+|---|---|---|---|
+| 4, 2, 4 | 8 | 3 | (3,3,1,1) … (2,2,1,1,1,1) |
+| 5, 2, 4 | 10 | 6 | (3,3,1,1,1,1) … ten lines once each |
+| 6, 2, 4 | 12 | 20 | (3,3,3,1,1,1) … (2,2,2,2,2,2) |
+| 6, 3, 4 | 8 | 18 | (3,3,1,1) … eight lines once each |
+
+- **So under the trade the form is not pinned.** Refrain forms (some lines heard three times, linked by lines heard once), chains (every line twice) and through-written forms all tie, and their number grows fast with the number of ideas. That is the order's condition 3, met on paper.
+- **One thing every admissible form shares:** no line is heard as often as its ideas' whole exposure. **What a much-returned line carries must also appear, altered, somewhere else in the song.** This is a consequence of the definition, not a rule offered for the bench.
+- **What this does not earn.** It rests on the assumption above, which nothing has tested. It stands close to FORMULAS' section 8, whose dose form the bench killed; it does not claim that form's sign (nothing here says bolder lines are heard more), and it is not that form mended. If exposure does not add across unlike carriers, the count is void.
+
 ## 9. Next (no rule is owed, and none is written)
 1. A count that sees damage without multiplying near copies, or a proof that none exists without a free choice.
 2. Near returns: "the same thing, varied" as one thing, with the allowed turns stated beforehand and no free constant.
@@ -223,5 +241,6 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 3, added 8.8: a count of the forms that tie under the trade with give-back (on one stated assumption).
 - 16 Dec 2026, version 3: the join as code that takes a record and a world, with its moves and invariances (`IDENTITY_STEP0.md`); an unconstrained push shows it is a recipe of form when alone, said in section 0, 8.4 and 8.6. Section 0's pointer to the faults corrected from 9.6 to 8.6.
 - 16 Dec 2026, version 2: the join (section 8), its lemmas, its scale and its faults. **A fault of version 1's arithmetic mended:** the cover of a line took the longest stretch first and let it block shorter ones, so a larger pool could explain less. Now a move is explained if any found stretch covers it. Section 4's R2 and R3 columns changed (the organism's belonging 0.62 to 0.88, the chimera's 0.26 to 0.33, the clone's margin 24 to 18, the stock song's 17 to 0); no ordering in section 4 changed.
