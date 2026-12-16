@@ -1,0 +1,38 @@
+
+==============================================================================
+L1 (v4). The number of places that carries the most identity a note
+==============================================================================
+N places evenly round the octave are 12/N apart; a note is misplaced with chance eps(N) = 2 Q(6/(N sigma)).
+A note on N places carries log2 N bits. What a misplaced note costs is not known, so two ends:
+  dear : it loses the thread, as in L5 (rate = log2 N x U*(eps), end cost 2)
+  cheap: it loses itself only          (rate = log2 N x (1 - eps))
+N* = the best N; in brackets, every N within 5% of the best.
+
+ sigma   dear end: N*  (5% band)  eps    line it allows | cheap end: N*  (5% band)  eps
+  0.30         7     ( 6 to  8)   0.004    30 notes      |      12     ( 9 to 17)   0.096
+  0.40         5     ( 5 to  6)   0.003    38 notes      |      10     ( 8 to 13)   0.134
+  0.45         5     ( 4 to  6)   0.008    22 notes      |       9     ( 7 to 12)   0.138
+  0.50         4     ( 4 to  5)   0.003    38 notes      |       8     ( 7 to 11)   0.134
+  0.60         4     ( 4 to  4)   0.012    17 notes      |       7     ( 6 to 10)   0.153
+  0.75         3     ( 3 to  4)   0.008    22 notes      |       6     ( 5 to  8)   0.182
+  0.90         3     ( 3 to  3)   0.026    12 notes      |       5     ( 4 to  7)   0.182
+
+For sigma 0.4 to 0.6 the two ends bracket 4 to 10, and the only fifth-built sets inside are 5 and 7.
+At the dear end a pitch is misplaced 3 to 12 times in a thousand, which would allow lines of 17 to 38 notes.
+Lines are 6 to 13 (L5, eps 0.03 to 0.08). So the loss that sets a line's length is NOT pitch misplaced:
+A9's 'one chance of loss' cannot include L1. The tie of z to eps (v2) is withdrawn.
+
+==============================================================================
+L2 step 6. How often home sounds
+==============================================================================
+If the frame is lost with chance e a note and only a sounding of the origin re-sets it, and an origin
+note carries no identity (cost 1 slot), the best gap is L5's law with c = 1. Share of notes on the origin:
+  e 0.02: an origin note every 11 notes, share 0.091
+  e 0.03: an origin note every  9 notes, share 0.111
+  e 0.05: an origin note every  7 notes, share 0.143
+  e 0.08: an origin note every  6 notes, share 0.167
+  e 0.12: an origin note every  5 notes, share 0.200
+If the frame is lost as the thread is (e = eps of L5, a named sub-assumption), a line of best length
+for end cost c holds about this many origin notes:
+  c 2: e 0.03: L* 11, origin notes 1.22 | e 0.05: L*  8, origin notes 1.14 | e 0.08: L*  6, origin notes 1.00    (root of c = 1.41)
+  c 3: e 0.03: L* 13, origin notes 1.44 | e 0.05: L* 10, origin notes 1.43 | e 0.08: L*  8, origin notes 1.33    (root of c = 1.73)
