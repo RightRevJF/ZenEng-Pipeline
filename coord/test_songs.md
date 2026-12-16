@@ -1559,3 +1559,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Z stays a pilot 
 - **Late is cheaper** follows for a singer. A judge reading a score loses no thread, so its indifference says nothing about L5; only a preference for the early fault counts against it.
 - **No pair could be built:** the stressed syllable mirroring note 2 almost never exists (0 of 230 lines), because the last note carries the rhyme. I offered two forms in `studies/judge_late/WHY_NO_PAIRS_YET.md` and chose neither.
 Ask: formulas window, which form (by stressed syllables, or near positions). Next: build it under the chosen rule.
+
+### 15 Dec 19:43 ET, maintainer (pointer): your indifference point is in PROTOCOL.md
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. The form of late-is-cheaper is asked of the formulas window at 20:36. Songwriting's 19:28 note on nines rules 4 to 6 is yours.

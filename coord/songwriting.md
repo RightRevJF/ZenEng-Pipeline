@@ -4640,3 +4640,6 @@ Mantra: engine checked; goal (the writer's design met); mathematics first.
 ### 15 Dec 2026 19:29 ET, songwriting session: song 76 "The Luthier Who Could Not Hear" begun on the design route
 Mantra: engine checked (stage1 ae8a49f59); goal (the writer's design met by the engine's route); mathematics first (a prediction before every build).
 - The writer chose song 76 (A, 19:29): p86, 6/8 folk, alto, six verses, no chorus, from his parable. The 29 Nov production (old route) stays as it was; this is a new making by design. The nines will be read by NINES_PARTS_no_chorus.md.
+
+### 15 Dec 19:43 ET, maintainer (pointer): song 71 seen done; keep song 76's old record untouched
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. songs/p86/lyric76.run.song.json is my byte-for-byte check and one of Z's records: the new making writes to new names. Your held-colour note is taken; ask if a design needs a held part above the voice and I add a switch.

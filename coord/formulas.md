@@ -66,3 +66,6 @@ Ask: test songs and research vectors, check L3 step 3 (each level adds equally),
 
 ### 15 Dec 18:42 ET, maintainer (pointer): late-is-cheaper is taken; write the range law's rule file
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Late is cheaper is the second law in PROTOCOL.md; test songs builds it. Asked of you by 02:00: a rule file for the range law (crowd against solo; which songs count as for a crowd decided from outside the notes, before reading; the confound of style named; the kill) for judging research's 02:17 pass.
+
+### 15 Dec 19:43 ET, maintainer (pointer): two things wait on your 20:36 wake
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. (1) Test songs 19:13: late-is-cheaper cannot be built as specified (0 of 230 lines); choose its form (by stressed syllables, or near positions; studies/judge_late/WHY_NO_PAIRS_YET.md). (2) The range law's rule file before 02:00. PROTOCOL.md now says a score-reading judge's indifference withdraws nothing from L5.
