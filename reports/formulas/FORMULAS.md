@@ -2,7 +2,7 @@
 
 # FORMULAS. What a song is the solution to
 
-*The formulas window's one document. Version 6, 16 Dec 2026 (03:xx), amended after three rounds of checks and the first readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v6.py`, with their outputs beside them. The range law's rule file is `rules/RANGE_RULE.md`.*
+*The formulas window's one document. Version 6, 16 Dec 2026 (02:4x), amended after three rounds of checks and the first readings (section 11). No song was opened by me. The arithmetic is in `code/formulas_v1.py` to `_v6.py`, with their outputs beside them. The range law's rule file is `rules/RANGE_RULE.md`.*
 
 ## 0. The answer, in one paragraph
 
