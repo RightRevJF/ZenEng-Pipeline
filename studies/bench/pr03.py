@@ -77,7 +77,7 @@ def read_line(L, question=False):
     m2 = z([x["w"] for x in L]) + z([math.log(x["dur"]) for x in L])      # 15 Dec 2026 (test songs' check A, PROSODY_FIT_CHECK.md; the maintainer, beside the first form): m's pitch term pays a syllable for sitting high in its line, where the principle asks declination, so FIT preferred what forbid 4 marks. FIT2 leaves pitch to forbid 4 and reads metre and length only.
     fit2 = float(stats.spearmanr(s, m2)[0]) if m2.std() > 0 else None
     pp_ = np.array([x["midi"] for x in L], float); ix_ = np.arange(len(L), dtype=float)      # 15 Dec 2026 (research vectors, PR03's author, 09:23): the faithful pitch cue is an excursion above the falling line, so the third form takes each syllable's pitch as its residual from the least-squares line through the line's pitches. A climbing and a falling copy of one contour differ by a linear trend and read the same; forbid 4 still reads the trend.
-    m3 = m2 + z(pp_ - np.polyval(np.polyfit(ix_, pp_, 1), ix_))
+    r3_ = pp_ - np.polyval(np.polyfit(ix_, pp_, 1), ix_); m3 = m2 + (z(r3_) if r3_.std() > 1e-9 else 0.0)      # 16 Dec 2026 (judging research, 14:52): on a line of one pitch, or of pitches in a straight line, the residual is float noise and z() blew it up to a full-sized cue; such a line has no pitch excursion, so the third form reads there as the second
     fit3 = float(stats.spearmanr(s, m3)[0]) if m3.std() > 0 else None
     nuc = next((i for i, x in enumerate(L) if x["s"] == 3), None)
     st = [i for i, x in enumerate(L) if x["stress"]]
