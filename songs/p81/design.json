@@ -1,0 +1,735 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 15 Dec 2026 (six answers, intake.py LOG)",
+ "song": "Never Keep Perfect Time",
+ "number": 71,
+ "lyric": "songs/p81/lyric71.json",
+ "what_it_means": "A creation myth from the writer's paper 'The Heartbeat of Spacetime', told by an old ballad-singer: the dark lay folded four ways round, and where the corners met a small thing woke and beat, caught and lost and caught again. That stumbling beat went into the fiddle, the drunkard's feet, the widow's breath. A heart that keeps perfect time is a dying one; the old ones hush the clocks. The song breaks off before its last word.",
+ "aim": {
+  "song": "an old tale with a heartbeat under it, never quite even",
+  "by_section": {
+   "Bridge": "the hush, then the ragged build to the one peak",
+   "Chorus 3": "fullest, then broken off"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a clear high tenor, otherworldly, an old singer telling the tale",
+  "type": "tenor",
+  "range": {
+   "low": {
+    "midi": 50,
+    "name": "D3"
+   },
+   "top": {
+    "midi": 66,
+    "name": "F#4"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "E minor",
+   "chords_by_bar": [
+    "Em",
+    "Em"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "E minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Em",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Em",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 57,
+     "name": "A3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 1",
+   "kind": "chorus",
+   "scale": "E minor",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "C",
+     "Em"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "C",
+     "Em"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "E minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Em",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Em",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 57,
+     "name": "A3"
+    }
+   }
+  },
+  {
+   "section": "Chorus 2",
+   "kind": "chorus",
+   "scale": "E minor",
+   "lines": 5,
+   "chords_by_line": [
+    [
+     "C",
+     "Em"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "C",
+     "Em"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "E minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Em",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Em",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "C",
+     "G"
+    ],
+    [
+     "D",
+     "Em"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "D",
+     "Em"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 50,
+     "name": "D3"
+    },
+    "cap": {
+     "midi": 57,
+     "name": "A3"
+    }
+   }
+  },
+  {
+   "section": "Bridge",
+   "kind": "bridge",
+   "scale": "E minor",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Em",
+     "C"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "C",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 52,
+     "name": "E3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Chorus 3",
+   "kind": "chorus",
+   "scale": "E minor",
+   "lines": 6,
+   "chords_by_line": [
+    [
+     "C",
+     "Em"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "Am",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "C",
+     "Em"
+    ],
+    [
+     "C",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 62,
+     "name": "D4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "E minor",
+   "chords_by_bar": [
+    "Em"
+   ]
+  }
+ ],
+ "key": {
+  "start": "E minor",
+  "turns": [],
+  "note": "design 5: E minor"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 90
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "mp"
+  },
+  {
+   "section": "Chorus 1",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mf"
+  },
+  {
+   "section": "Chorus 2",
+   "mark": "f"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "mf"
+  },
+  {
+   "section": "Bridge",
+   "mark": "mp"
+  },
+  {
+   "section": "Chorus 3",
+   "mark": "f"
+  },
+  {
+   "section": "Outro",
+   "mark": "p"
+  }
+ ],
+ "summit": {
+  "section": "Bridge",
+  "line": 7,
+  "word": "farthest",
+  "pitch": {
+   "midi": 66,
+   "name": "F#4"
+  },
+  "once": true,
+  "hold": {
+   "hold_eighths": 2
+  },
+  "why": "design 4: the one peak on 'far-' in 'the cracked bell carries farthest out', F#4, a step above 'time'; held at least a quarter (749.320) so the peak is not a sixteenth, as the smoke draw gave it (the design file's choice, said in PREDICTION_build1.md)"
+ },
+ "line_ends": "hold",
+ "aimed": [
+  {
+   "section": "Chorus 1",
+   "line": 1,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 1",
+   "line": 5,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 2",
+   "line": 1,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 2",
+   "line": 5,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 1,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 5,
+   "word": "time",
+   "lands": {
+    "midi": 64,
+    "name": "E4"
+   },
+   "over": "Em",
+   "where": "the hook line's last word",
+   "why": "design 1: the hook climbs to 'time' and holds its open vowel; designs 2 and 5: E4, the home note"
+  },
+  {
+   "section": "Chorus 3",
+   "line": 6,
+   "word": "perfect",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the song's last sung word",
+   "why": "design 4: the last line breaks off on 'perfect', D4 over D, a step short of the home note 'time' would have given"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "design 3: fingerpicked, all six eighths, from the first bar"
+    },
+    {
+     "job": "figure",
+     "sections": [
+      "Bridge"
+     ],
+     "lines": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       40,
+       52
+      ]
+     },
+     "note": "design 6: back in at 'so sing it ragged'"
+    }
+   ]
+  },
+  {
+   "name": "frame drum",
+   "jobs": [
+    {
+     "job": "drums",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Bridge",
+      "Chorus 3",
+      "Outro"
+     ],
+     "options": {
+      "genre": "folk",
+      "kit": {
+       "Intro": [
+        "kick"
+       ],
+       "Verse 1": [
+        "kick"
+       ],
+       "Chorus 1": [
+        "kick"
+       ],
+       "Verse 2": [
+        "kick"
+       ],
+       "Chorus 2": [
+        "kick"
+       ],
+       "Verse 3": [
+        "kick"
+       ],
+       "Bridge": [
+        "kick"
+       ],
+       "Chorus 3": [
+        "kick"
+       ],
+       "Outro": [
+        "kick"
+       ]
+      },
+      "kick_on": [
+       0,
+       3
+      ],
+      "level": {
+       "Intro": 0.5,
+       "Verse 1": 0.5,
+       "Bridge": 0.6,
+       "Chorus 3": 0.8,
+       "Outro": 0.6
+      }
+     },
+     "note": "design 3: the heartbeat on the two big beats of every bar, from the first bar; alone with the voice in the bridge's first half; twice alone at the end"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Chorus 1",
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6: from Chorus 1 the fiddle skips around his lines, answering once his note has ended (749.314); out for the bridge, back for the last chorus"
+    }
+   ]
+  },
+  {
+   "name": "upright bass",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Chorus 2",
+      "Verse 3",
+      "Chorus 3"
+     ],
+     "options": {
+      "register": [
+       28,
+       43
+      ]
+     },
+     "note": "design 6: from Verse 2"
+    },
+    {
+     "job": "root_held",
+     "sections": [
+      "Bridge"
+     ],
+     "lines": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "options": {
+      "register": [
+       28,
+       43
+      ]
+     },
+     "note": "design 6: back with the build"
+    }
+   ]
+  },
+  {
+   "name": "tin whistle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Chorus 2",
+      "Chorus 3"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 24,
+      "after_lead": true
+     },
+     "note": "design 6: in the choruses only, from Chorus 2, the whistle doubles the fiddle's answer an octave higher, after his note has ended; the last new part, near halfway (a held whistle note over the voice would be moved under it, 749.291 V1)"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the fingerpicked guitar the bed; the frame drum and bass the floor; fiddle and whistle the colours",
+   "2": "guitar and drum from bar 1; fiddle at Chorus 1; bass at Verse 2; whistle at Chorus 2, the last entry near halfway",
+   "3": "each chorus fuller than its verse (fiddle at C1, whistle at C2 and C3)",
+   "4": "the whistle in the choruses only",
+   "5": "the bridge strips to drum and voice for its first half, a kind of change heard nowhere before, then builds back",
+   "6": "the drum alone at the end, twice"
+  },
+  "departures": "the song ends broken off, a line short of its home note, by design 4"
+ }
+}
