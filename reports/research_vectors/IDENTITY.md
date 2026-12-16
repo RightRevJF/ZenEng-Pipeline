@@ -2,7 +2,16 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+
+## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
+- **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
+- **As floors** ("itself enough"), both pages' measures keep copies out. Theirs nearly catches noise (0.92) and leaves form free. Ours names almost every made-up song and noise too (§12). **Neither ranks; by construction a floor does not.**
+- **So, mathematically, "itself and no other" behaves like a pass mark, not a scale.** The margin between two sound songs has not been found in identity, and today's memory laws for it were all killed on the bench.
+- **Open, and honest about it:**
+  - a give-back set by the song's use (its worked instance withdrawn tonight);
+  - identity across streams, tune with words, where the world is sparse (the formulas window's §8.5 and 8.13);
+  - the arena's two passes were distances of sound and of words, not of the written tune.
 
 ## 0. The answer in one paragraph
 
@@ -180,6 +189,11 @@ Uniqueness of the *pattern* of hearings is still not proved. What the clone test
 
 ## 12. The first way out, as a floor: NAMED (16 Dec, 18:1x; committed before any reading)
 `identity/named_floor_module.py`: the chance that what a listener holds a week later and sings back intact includes a unit no other song has. **A song passes at 0.5** (chosen, not derived, and not to be moved after a reading). Expectations are in the file's head. The plain one: **it fails the damage case by design.** Noise is full of unique units, so held identity cannot tell a song from noise. That is the give-back floors' work, and the formulas window's join can do it (noise shares nothing). So the two floors are complements: theirs says the song is whole, this says it is named.
+
+### 12, read (test songs, 18:38; `studies/math_checks_test_songs/IDENTITY_CHECK.md`), taken without rescue
+- **Not a pass: it fails (b) damage and mark 5.** Damage was expected (noise is named); mark 5 was not.
+- **Clones kept out 1.0.** But **fresh generator songs pass 0.945**: in a world of 340 made-up songs nearly every song is "named". The floor keeps out copies and little else, as L8 says it must at this world size.
+- **Section 11b's second way out loses its instance.** Judging research killed the hymn rule at 18:24 (returning lines in hymns carry a third fewer leaps of 5 or more, Z −3.11), and with it FORMULAS §8.3 (who sings) is withdrawn. The line "only everyone's lines need holding" was that section's. **The idea of a give-back set by a song's use stays on the page unworked; its one worked instance is gone.**
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
