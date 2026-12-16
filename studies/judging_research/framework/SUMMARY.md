@@ -171,3 +171,12 @@ Running table: `studies/bench/TABLE.md`.
 - **(ii-a) route L10 by adjacency: killed by the rule's letter, under power** (12 songs: 2 up, 5 down, 5 zero; median 0). (ii-c) not killed (rho −0.47, largely arithmetic).
 - Beside: 62% of late varied returns change the line's first half (route (i)'s shape, not (ii)'s).
 - **Standing:** the varied return is accounted for by route AA (past n*); the mark at adjacent returns is withdrawn at the line scale, on a thin set.
+
+**The 10:17 pass, 16 Dec: FRAMEWORK's Pd, a chorus's inner repetition against its returns (`framework/FW_predictions/Pd/`; Pd_RULE.md at c3aa43cf mapped at 7090e8e8; one run).** CoCoPops, 77 records.
+- **Kill by the rule's letter, under power: common OR 1.07 (exact conditional CMH by kept chorus lines, p .71).** OFTEN 4 of 19, TWICE 2 of 9 in usable strata; unstratified 29% against 33%, k = 3 50%.
+- **Standing:** no sign either way (neither the account's negative relation nor the lore's positive one); the margin law's bench form is withdrawn; the A B C D pair stays a judge test only, with this count against it beside it.
+
+**The 10:17 pass, 16 Dec: FORMULAS' hook law in dose form (`framework/FW_predictions/HookDose/`; HOOK_DOSE_RULE.md at 44544cca mapped at 7090e8e8; one run).** CoCoPops, 77 records, 1,303 units.
+- **Kill (falling): OTHER lines, ρ of leap share on hearings, 13 songs up, 18 down, 6 zero (37 songs).** The near count, the rule's guard against confound 2, falls too (13 up, 24 down); so do moves of 7 or more, mean move and mean surprise.
+- Beside: chorus lines are not bolder than the rest (30 songs each way against 38); pooled leap share falls from h = 1 to h ≥ 4 in both groups.
+- **Standing:** §8.4's dose form is withdrawn by its rule; much-heard lines in kept hits are, if anything, plainer. Neither the law nor the lore's step shows.

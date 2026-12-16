@@ -1,0 +1,237 @@
+{
+ "rule": "HOOK_DOSE_RULE.md at 44544cca",
+ "of_record": {
+  "test": {
+   "songs": 37,
+   "zeros": 6,
+   "positive": 13,
+   "negative": 18,
+   "p": 0.8594792424701154,
+   "median": 0.0
+  },
+  "outcome": "kill (falling)",
+  "rho": {
+   "AnitaBaker_CaughtUpInTheRapture_1987": 0.10583164991350673,
+   "AnneMurray_LoveSong_1974": null,
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": 0.5419592297980402,
+   "BillyIdol_WhiteWedding_1983": -0.17329174830334543,
+   "BobSeger_LikeARock_1986": null,
+   "BruceSpringsteen_MyHometown_1985": 0.3252059389854126,
+   "Chicago_25Or6To4_1970": 0.0,
+   "CliffRichard_WeDontTalkAnymore_1979": 0.2851329742561005,
+   "Commodores_Nightshift_1985": null,
+   "CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": null,
+   "Cream_SunshineOfYourLove_1968": null,
+   "CreedenceClearwaterRevival_BadMoonRising_1969": null,
+   "CultureClub_KarmaChameleon_1984": 0.3464101615137755,
+   "CyndiLauper_TheGooniesRGoodEnough_1985": 0.16446635013846708,
+   "DarylHallAndJohnOates_KissOnMyList_1981": -0.3340283708933566,
+   "DepecheMode_WorldInMyEyes_1990": -0.1436033817854898,
+   "DonnaSummer_LastDance_1978": null,
+   "Donovan_SunshineSuperman_1966": null,
+   "DuranDuran_IsThereSomethingIShouldKnow_1983": -0.5343110847721572,
+   "EricClapton_LayDownSally_1978": 0.0,
+   "EricClapton_LetItRain_1972": null,
+   "GeorgeHarrison_CrackerboxPalace_1977": 0.8391463916782737,
+   "GeorgeHarrison_GotMyMindSetOnYou_1988": -0.34417093922307007,
+   "GloriaGaynor_NeverCanSayGoodbye_1975": null,
+   "HarryChapin_SundayMorningSunshine_1972": null,
+   "Heart_WhoWillYouRunTo_1987": -0.02647870455426011,
+   "JFrankWilsonAndTheCavaliers_LastKiss_1964": null,
+   "JamesBrown_ColdSweatPart1_1967": null,
+   "JimmyReed_BabyWhatYouWantMeToDo_1960": 0.17677669529663684,
+   "JohnnyCash_IGotStripes_1959": null,
+   "JohnnyHorton_JohnnyReb_1959": null,
+   "JuiceNewton_QueenOfHearts_1981": null,
+   "LesleyGore_CaliforniaNights_1967": -0.21417646843905966,
+   "Level42_SomethingAboutYou_1986": null,
+   "LindaRonstadt_WhenWillIBeLoved_1975": null,
+   "LynyrdSkynyrd_SweetHomeAlabama_1974": null,
+   "NakedEyes_AlwaysSomethingThereToRemindMe_1983": -0.2003024536966381,
+   "Oliver_GoodMorningStarshine_1969": null,
+   "OtisRedding_TheDockOfTheBay_1968": null,
+   "PatBenatar_Heartbreaker_1980": 0.0,
+   "PaulMcCartneyAndWings_MyLove_1973": 0.17693474333472964,
+   "PaulMcCartney_MaybeImAmazed_1977": -0.2614881801842454,
+   "PeggyLee_Fever_1958": -0.1844451137872728,
+   "PetShopBoys_AlwaysOnMyMind_1988": -0.22030987192014778,
+   "PeterGabriel_ShockTheMonkey_1982": null,
+   "PhilCollins_TwoHearts_1989": 0.27914526311954124,
+   "PinkFloyd_AnotherBrickInTheWall_1980": null,
+   "RickJames_SuperFreak_1981": null,
+   "SimonAndGarfunkel_AHazyShadeOfWinter_1966": -0.3854092578709437,
+   "SimonAndGarfunkel_MrsRobinson_1968": null,
+   "StephanieMills_NeverKnewLoveLikeThisBefore_1980": -0.0895398728251365,
+   "SteveMillerBand_RocknMe_1976": null,
+   "StevieB_BecauseILoveYou_1991": 0.36273812505500586,
+   "The5thDimension_IfICouldReachYou_1972": null,
+   "TheBeatles_AHardDaysNight_1964": 0.0,
+   "TheBeatles_ComeTogether_1969": null,
+   "TheBeatles_Help_1965": 0.30747002313404537,
+   "TheBeatles_ObLaDiObLaDa_1976": -0.5382288164579994,
+   "TheChiffons_HesSoFine_1963": null,
+   "TheCrystals_HesARebel_1962": 0.0,
+   "TheEagles_AlreadyGone_1974": null,
+   "TheEverlyBrothers_BirdDog_1958": null,
+   "TheEverlyBrothers_WalkRightBack_1961": -0.6123724356957946,
+   "TheHollies_CarrieAnne_1967": null,
+   "TheKendalls_HeavensJustASinAway_1977": -0.8164965809277261,
+   "TheLas_ThereSheGoes_1991": null,
+   "TheMeters_LookKaPyPy_1970": null,
+   "TheRembrandts_Someone_1991": null,
+   "TheRollingStones_WildHorses_1971": null,
+   "TheRonettes_BeMyBaby_1963": null,
+   "TheShirelles_WillYouLoveMeTomorrow_1961": null,
+   "TheTurtles_HappyTogether_1967": -0.3694801246658867,
+   "UB40_RedRedWine_1984": 0.1480872194397731,
+   "VanHalen_WhenItsLove_1988": null,
+   "VillagePeople_InTheNavy_1979": 0.0,
+   "Whitesnake_HereIGoAgain_1987": -0.41119596982930745,
+   "WilsonPhillips_HoldOn_1990": null
+  }
+ },
+ "exceptions_applied": [],
+ "beside": {
+  "near_count": {
+   "test": {
+    "songs": 44,
+    "zeros": 7,
+    "positive": 13,
+    "negative": 24,
+    "p": 0.976484486280242,
+    "median": -0.07074730466045115
+   },
+   "outcome": "kill (falling)"
+  },
+  "h_same_words_only": {
+   "test": {
+    "songs": 22,
+    "zeros": 3,
+    "positive": 6,
+    "negative": 13,
+    "p": 0.9682159423828125,
+    "median": -0.12001905179188652
+   },
+   "outcome": "under power (no pass): unsettled, printed as read"
+  },
+  "h_new_words_only": {
+   "test": {
+    "songs": 23,
+    "zeros": 4,
+    "positive": 8,
+    "negative": 11,
+    "p": 0.8203582763671875,
+    "median": 0.0
+   },
+   "outcome": "under power (no pass): unsettled, printed as read"
+  },
+  "bold_share_7": {
+   "test": {
+    "songs": 37,
+    "zeros": 11,
+    "positive": 7,
+    "negative": 19,
+    "p": 0.9953223466873169,
+    "median": -0.055555555555555546
+   },
+   "outcome": "kill (falling)"
+  },
+  "bold_mean_abs_move": {
+   "test": {
+    "songs": 37,
+    "zeros": 1,
+    "positive": 12,
+    "negative": 24,
+    "p": 0.9855916401720606,
+    "median": -0.08907235428302465
+   },
+   "outcome": "kill (falling)"
+  },
+  "bold_Q3_surprise": {
+   "test": {
+    "songs": 37,
+    "zeros": 1,
+    "positive": 16,
+    "negative": 20,
+    "p": 0.7974838769296184,
+    "median": -0.028914537821830143
+   },
+   "outcome": "kill (falling)"
+  },
+  "CHORUS_whole": {
+   "test": {
+    "songs": 36,
+    "zeros": 10,
+    "positive": 9,
+    "negative": 17,
+    "p": 0.9622406512498856,
+    "median": 0.0
+   },
+   "outcome": "kill (falling)"
+  },
+  "CHORUS_most_heard_left_out": {
+   "test": {
+    "songs": 21,
+    "zeros": 5,
+    "positive": 7,
+    "negative": 9,
+    "p": 0.7727508544921875,
+    "median": 0.0
+   },
+   "outcome": "under power (no pass): unsettled, printed as read"
+  },
+  "step_between_groups": {
+   "songs": 70,
+   "chorus_bolder": 30,
+   "other_bolder": 38,
+   "equal": 2,
+   "median": -0.005433501683501684,
+   "p_two_sided": 0.39612484029702977
+  },
+  "three_levels": {
+   "OTHER": {
+    "mean": {
+     "h1": [
+      0.08480435678031639,
+      849
+     ],
+     "h2_3": [
+      0.055002654185847676,
+      81
+     ],
+     "h4+": [
+      0.04,
+      5
+     ]
+    },
+    "songs_with_three_levels": 3,
+    "songs_rising": 1
+   },
+   "CHORUS": {
+    "mean": {
+     "h1": [
+      0.09178881763620633,
+      248
+     ],
+     "h2_3": [
+      0.07915783129414117,
+      89
+     ],
+     "h4+": [
+      0.0547363031233999,
+      31
+     ]
+    },
+    "songs_with_three_levels": 14,
+    "songs_rising": 2
+   }
+  },
+  "counts": {
+   "songs": 77,
+   "no_labels": [],
+   "OTHER_songs_read": 37,
+   "units_kept_OTHER": 935,
+   "units_kept_CHORUS": 368
+  }
+ }
+}

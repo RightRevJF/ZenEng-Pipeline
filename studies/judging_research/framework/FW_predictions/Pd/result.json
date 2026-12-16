@@ -1,0 +1,534 @@
+{
+ "rule": "Pd_RULE.md at c3aa43cf",
+ "of_record": {
+  "common_OR_MH": 1.0705882352941176,
+  "p_exact_lower": 0.7057142857142858,
+  "often_yes_observed": 4,
+  "OFTEN": 19,
+  "TWICE": 9,
+  "verdict": "kill",
+  "strata": {
+   "3": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "4": [
+    [
+     2,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "5": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "6": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "7": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  "cmh_asymptotic_beside": {
+   "z": 0.08157416139785535,
+   "p_lower": 0.5325073254917528
+  }
+ },
+ "beside": {
+  "unstratified_shares": {
+   "TWICE": "4 of 12",
+   "K3": "8 of 16",
+   "OFTEN": "6 of 21",
+   "K1": "0 of 0"
+  },
+  "fisher_one_sided_less": {
+   "table": [
+    [
+     6,
+     15
+    ],
+    [
+     4,
+     8
+    ]
+   ],
+   "p": 0.5366104788796668,
+   "odds_ratio": 0.8
+  },
+  "four_line_choruses": {
+   "table": [
+    [
+     2,
+     7
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "exact": {
+    "common_OR_MH": Infinity,
+    "p_exact_lower": 1.0,
+    "often_yes_observed": 2,
+    "OFTEN": 9,
+    "TWICE": 1,
+    "verdict": "kill"
+   }
+  },
+  "share_at_k3": "8 of 16",
+  "transposition_only_same_durations": {
+   "shares": {
+    "TWICE": "4 of 12",
+    "K3": "8 of 16",
+    "OFTEN": "6 of 21",
+    "K1": "0 of 0"
+   },
+   "stratified": {
+    "common_OR_MH": 1.0705882352941176,
+    "p_exact_lower": 0.7057142857142858,
+    "often_yes_observed": 4,
+    "OFTEN": 19,
+    "TWICE": 9,
+    "verdict": "kill"
+   }
+  },
+  "medians": {
+   "TWICE": {
+    "lines": 5.5,
+    "bars": 88.0
+   },
+   "K3": {
+    "lines": 6.0,
+    "bars": 110.5
+   },
+   "OFTEN": {
+    "lines": 4.0,
+    "bars": 113.0
+   }
+  }
+ },
+ "songs": {
+  "AnneMurray_LoveSong_1974": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 94
+  },
+  "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 3,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 136
+  },
+  "BobSeger_LikeARock_1986": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 7,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 120
+  },
+  "BruceSpringsteen_MyHometown_1985": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 134
+  },
+  "Commodores_Nightshift_1985": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 13,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 115
+  },
+  "CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 93
+  },
+  "CreedenceClearwaterRevival_BadMoonRising_1969": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 101
+  },
+  "CultureClub_KarmaChameleon_1984": {
+   "k": 5,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 180
+  },
+  "CyndiLauper_TheGooniesRGoodEnough_1985": {
+   "k": 6,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 126
+  },
+  "DarylHallAndJohnOates_KissOnMyList_1981": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 6,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 118
+  },
+  "DepecheMode_WorldInMyEyes_1990": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 123
+  },
+  "Donovan_SunshineSuperman_1966": {
+   "k": 5,
+   "cls": "OFTEN",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 109
+  },
+  "DuranDuran_IsThereSomethingIShouldKnow_1983": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 130
+  },
+  "EricClapton_LayDownSally_1978": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 179
+  },
+  "GeorgeHarrison_CrackerboxPalace_1977": {
+   "k": 6,
+   "cls": "OFTEN",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 116
+  },
+  "HarryChapin_SundayMorningSunshine_1972": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 120
+  },
+  "Heart_WhoWillYouRunTo_1987": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 4,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 120
+  },
+  "JFrankWilsonAndTheCavaliers_LastKiss_1964": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 85
+  },
+  "JamesBrown_ColdSweatPart1_1967": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 6,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 81
+  },
+  "JuiceNewton_QueenOfHearts_1981": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 8,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 141
+  },
+  "LindaRonstadt_WhenWillIBeLoved_1975": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 6,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 68
+  },
+  "Oliver_GoodMorningStarshine_1969": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 7,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 114
+  },
+  "OtisRedding_TheDockOfTheBay_1968": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 69
+  },
+  "PatBenatar_Heartbreaker_1980": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 8,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 130
+  },
+  "PaulMcCartney_MaybeImAmazed_1977": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 10,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 80
+  },
+  "PeggyLee_Fever_1958": {
+   "k": 5,
+   "cls": "OFTEN",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 113
+  },
+  "PetShopBoys_AlwaysOnMyMind_1988": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 121
+  },
+  "PeterGabriel_ShockTheMonkey_1982": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 147
+  },
+  "RickJames_SuperFreak_1981": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 3,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 111
+  },
+  "SimonAndGarfunkel_MrsRobinson_1968": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 185
+  },
+  "StephanieMills_NeverKnewLoveLikeThisBefore_1980": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 5,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 100
+  },
+  "StevieB_BecauseILoveYou_1991": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 70
+  },
+  "The5thDimension_IfICouldReachYou_1972": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 58
+  },
+  "TheBeatles_AHardDaysNight_1964": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 7,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 87
+  },
+  "TheBeatles_Help_1965": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 8,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 107
+  },
+  "TheBeatles_ObLaDiObLaDa_1976": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 6,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 89
+  },
+  "TheCrystals_HesARebel_1962": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 15,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 79
+  },
+  "TheEagles_AlreadyGone_1974": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 6,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 153
+  },
+  "TheEverlyBrothers_BirdDog_1958": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 7,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 80
+  },
+  "TheHollies_CarrieAnne_1967": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 86
+  },
+  "TheKendalls_HeavensJustASinAway_1977": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 11,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 91
+  },
+  "TheRembrandts_Someone_1991": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 76
+  },
+  "TheRonettes_BeMyBaby_1963": {
+   "k": 5,
+   "cls": "OFTEN",
+   "kept": 5,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 87
+  },
+  "TheShirelles_WillYouLoveMeTomorrow_1961": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 93
+  },
+  "TheTurtles_HappyTogether_1967": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 6,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 86
+  },
+  "UB40_RedRedWine_1984": {
+   "k": 5,
+   "cls": "OFTEN",
+   "kept": 4,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 68
+  },
+  "VillagePeople_InTheNavy_1979": {
+   "k": 3,
+   "cls": "K3",
+   "kept": 9,
+   "rep": true,
+   "rep_abs": true,
+   "bars": 119
+  },
+  "Whitesnake_HereIGoAgain_1987": {
+   "k": 4,
+   "cls": "OFTEN",
+   "kept": 7,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 103
+  },
+  "WilsonPhillips_HoldOn_1990": {
+   "k": 2,
+   "cls": "TWICE",
+   "kept": 10,
+   "rep": false,
+   "rep_abs": false,
+   "bars": 90
+  }
+ }
+}
