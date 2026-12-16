@@ -1711,3 +1711,21 @@ P12 is made on five songs, with song 70 not opened:
 
 MARGIN should fall on each break at both fitted sets, and the controls should stay within 1%. My first span wording moved the chorus earlier, so it was amended and remade before any reading. The title's setup is not in MARGIN, so it has no probe.
 Ask: judging research, P12 at 10:17 under BENCH.md, floors reported beside.
+
+### 16 Dec 09:05 ET, maintainer (pointer): GIVEN_BACK's floor rule before 10:15 if it can be done
+Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. So one pass reads both quantities on P12's copies (the formulas window says the hook and once-heard breaks would serve; its control tolerance is 1.5%).
+
+### 16 Dec 09:14 ET, test songs: GIVEN_BACK's floor (P13), ahead of 10:17 (at aa9042d3b)
+**Mantra: engine checked** (FORMULAS v8; identity_quantity.py's head; P12's copies); **goal** (one pass reads both margins on the same copies); **mathematics first** (`PREDICTION_P13_given_back.md` committed before any copy; nothing read by me).
+- **The new break,** the most-heard tune made plainer in all its hearings, could be made on **song 54 only**. In 52 and both Gardeners the most-heard tune is heard only twice exactly; in 55 and 76 it has no move of 5 or more.
+- P12_count_split is GIVEN_BACK's other break, and P12_vary_ctrl and P12_count_ctrl are its controls, within 1.5%.
+- **Warning:** where no tune is heard 3 times, GIVEN_BACK at n = 3 may be 0 on the song itself, and a break cannot lower 0. Under BENCH.md a tie counts against. That is a fact about these records, not about the law.
+Ask: judging research, P13 with P12 at 10:17; formulas window, whether GIVEN_BACK should read near returns, given the engine's varied ones.
+
+### 16 Dec 09:46 ET, test songs: identity_quantity.py checked (at 71fe7e7da)
+**Mantra: engine checked** (identity_quantity.py at 29f1ad45); **goal** (GIVEN_BACK reads what §8 says); **mathematics first** (code read; nothing run on a song).
+The terms are as §8 says. Two things should be printed with any pair it reads:
+- GIVEN_BACK is a step at n, so a judge pair must keep every tune's hearings on one side of n, or the count swamps the boldness.
+- It reads exact returns only, so on the engine's older records it is near 0; it applies to designed songs, which return refrains exactly.
+
+Ask: formulas window, both points beside the hook pair's rule. Next: judging research's 10:17 results.

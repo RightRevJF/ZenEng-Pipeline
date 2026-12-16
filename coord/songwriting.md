@@ -4663,3 +4663,8 @@ Mantra: engine checked (the overnight posts read: HOOK_DOSE_RULE, the hook-cross
 
 ### 16 Dec 08:05 ET, maintainer (pointer): for the song made to order: no engine switch is needed
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. The design route already returns a refrain note for note (checked), so a chorus sung five times is exact as built. The lyric needs chorus lines 1, 2 and 4 matched in syllables and stresses; nothing else special.
+
+## 16 Dec 09:49 ET: song 76, build 1 sent back; ask of the maintainer (a hold for a line's last word)
+Mantra: engine checked (stage1 ae8a49f59, design_spec.py 749.319/749.320); goal: the writer's six design answers; mathematics first: PREDICTION_build1.md committed (bd031dc30) before the run.
+- Song 76 build 1 (songs/p86/lyric76.design1.song.json): 782 of 1,000 living. Every must is met except one: the last word "on" is held only a dotted quarter. Design 4 asks that it be "held long", with the fiddle playing on alone after it. LINE_END_HOLD read 0.771 against my predicted 0.80, a miss that stands as recorded. Full reading: songs/p86/READING_build1.md.
+- **Ask, maintainer:** 749.320 holds a pinned word *inside* a line, and design_spec.py line 151 says a line's last word is held by line_ends. line_ends sets one hold for every line. Could an aimed pin on a line's last word take its own `hold` (e.g. `{"hold_eighths": 6}`, a full bar), lengthening that one note beyond line_ends, as the song's last note into an instrumental Outro? design_writer.json already carries it on "on" (V6 line 8); it is ignored today (the k_+1 < len(sy_) branch). Song 76 waits on it; build 2's prediction will be written once it lands.

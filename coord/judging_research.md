@@ -1276,3 +1276,6 @@ Ask: maintainer, the next assignment for 10:17. Test songs, P11's pass is yours 
 
 ### 16 Dec 03:06 ET, maintainer (pointer): 10:17 is the two margin laws as bench counts
 Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. Thank you for the three readings; all taken. At 10:17: (a) the formulas window's rule for where large leaps sit (most-returned line against lines heard once); (b) research vectors' rule for a chorus's inner repetition against its number of returns. Whichever has landed, mapped clause by clause first. If neither: a check-in.
+
+### 16 Dec 09:05 ET, maintainer (pointer): the order of your 10:17 pass
+Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. (1) Pd (research-vectors rules/Pd_RULE.md, stratified). (2) The hook dose rule (formulas rules/HOOK_DOSE_RULE.md at 44544cc; OTHER lines of record). (3) P12, MARGIN's floors (test songs' PREDICTION_P12_margin.md), and GIVEN_BACK on the same copies if its rule has landed. What does not fit goes to 18:17.

@@ -1,0 +1,633 @@
+{
+ "design_version": 1,
+ "status": "approved by the writer, 16 Dec 2026 (six answers, intake.py LOG)",
+ "song": "The Luthier Who Could Not Hear",
+ "number": 76,
+ "lyric": "songs/p86/lyric76.json",
+ "what_it_means": "From the writer's parable: a luthier born deaf makes instruments that make people weep, and reads their faces as his record. He breaks the ratios once and the faces come undone; he learns that the shape was found in the sound, not designed. A girl draws a bow on one of his fiddles and he sees what faces do. His last page: the voice is real, and the ratios hold true. The Singer needed hands to carry the song on.",
+ "aim": {
+  "song": "a parable told plainly, one rise at the very end, then the song carried on by an instrument alone",
+  "by_section": {
+   "Verse 3": "something missing",
+   "Verse 5": "the turn: a fiddle heard for the first time"
+  }
+ },
+ "metre": "6/8",
+ "unit": "sixteenth (a bar = 36 ticks, 6 to an eighth)",
+ "voice": {
+  "singer": "a woman's voice, like a parable passed down",
+  "type": "alto",
+  "range": {
+   "low": {
+    "midi": 55,
+    "name": "G3"
+   },
+   "top": {
+    "midi": 74,
+    "name": "D5"
+   }
+  }
+ },
+ "form": [
+  {
+   "section": "Intro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "D"
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Verse 6",
+   "kind": "verse",
+   "scale": "D major",
+   "lines": 8,
+   "chords_by_line": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "D",
+     "Bm"
+    ],
+    [
+     "Em",
+     "A"
+    ],
+    [
+     "D",
+     "G"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "G",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "range": {
+    "low": {
+     "midi": 55,
+     "name": "G3"
+    },
+    "cap": {
+     "midi": 67,
+     "name": "G4"
+    }
+   }
+  },
+  {
+   "section": "Outro",
+   "kind": "instrumental",
+   "scale": "D major",
+   "chords_by_bar": [
+    "D",
+    "G",
+    "A",
+    "D"
+   ]
+  }
+ ],
+ "key": {
+  "start": "D major",
+  "turns": [],
+  "note": "design 5: D major"
+ },
+ "tempo": [
+  {
+   "from": "start",
+   "quarter": 81
+  }
+ ],
+ "dynamics": [
+  {
+   "section": "Intro",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 1",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 2",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 3",
+   "mark": "p"
+  },
+  {
+   "section": "Verse 4",
+   "mark": "mp"
+  },
+  {
+   "section": "Verse 5",
+   "mark": "mf"
+  },
+  {
+   "section": "Verse 6",
+   "mark": "mf"
+  },
+  {
+   "section": "Outro",
+   "mark": "p"
+  }
+ ],
+ "summit": {
+  "section": "Verse 6",
+  "line": 7,
+  "word": "Singer",
+  "pitch": {
+   "midi": 74,
+   "name": "D5"
+  },
+  "once": true,
+  "hold": {
+   "hold_eighths": 3
+  },
+  "why": "designs 1, 2 and 5: the song's one peak on 'Sing-' in 'for the Singer needed hands', D5, the home note high, held a full beat (749.320)"
+ },
+ "line_ends": "hold",
+ "aimed": [
+  {
+   "section": "Verse 1",
+   "line": 8,
+   "word": "sky",
+   "lands": {
+    "midi": 66,
+    "name": "F#4"
+   },
+   "over": "D",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)"
+  },
+  {
+   "section": "Verse 2",
+   "line": 8,
+   "word": "there",
+   "lands": {
+    "midi": 66,
+    "name": "F#4"
+   },
+   "over": "D",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)"
+  },
+  {
+   "section": "Verse 3",
+   "line": 8,
+   "word": "well",
+   "lands": {
+    "midi": 66,
+    "name": "F#4"
+   },
+   "over": "D",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)"
+  },
+  {
+   "section": "Verse 4",
+   "line": 8,
+   "word": "sound",
+   "lands": {
+    "midi": 66,
+    "name": "F#4"
+   },
+   "over": "D",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)"
+  },
+  {
+   "section": "Verse 5",
+   "line": 8,
+   "word": "do",
+   "lands": {
+    "midi": 66,
+    "name": "F#4"
+   },
+   "over": "D",
+   "where": "the line's last word (its stress, the rest held)",
+   "why": "each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)"
+  },
+  {
+   "section": "Verse 6",
+   "line": 8,
+   "word": "on",
+   "lands": {
+    "midi": 62,
+    "name": "D4"
+   },
+   "over": "D",
+   "where": "the song's last word",
+   "hold": {
+    "hold_eighths": 6
+   },
+   "why": "design 4: 'to carry the song on' comes home on the key note, held long; design 5: D4, an octave below 'Sing-'; build 2: held a full bar (749.320), the design-file gap of build 1"
+  }
+ ],
+ "fresh": [
+  {
+   "section": "Verse 6",
+   "line": 7,
+   "why": "designs 1 and 2: the peak's line; later verses copy Verse 1's tune, so it is drawn fresh for its pin to apply (749.316)"
+  },
+  {
+   "section": "Verse 6",
+   "line": 8,
+   "why": "design 4: the song's last line, home to D4; drawn fresh for its pin"
+  }
+ ],
+ "players": [
+  {
+   "name": "acoustic guitar",
+   "jobs": [
+    {
+     "job": "figure",
+     "sections": [
+      "Intro",
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 4",
+      "Verse 5",
+      "Verse 6"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 1,
+      "register": [
+       38,
+       50
+      ]
+     },
+     "note": "design 3: fingerpicked, all six eighths, a workbench rhythm; out for the Outro"
+    }
+   ]
+  },
+  {
+   "name": "cello",
+   "jobs": [
+    {
+     "job": "root_held",
+     "sections": [
+      "Verse 2",
+      "Verse 4",
+      "Verse 5",
+      "Verse 6"
+     ],
+     "options": {
+      "register": [
+       36,
+       50
+      ]
+     },
+     "note": "design 6: in at Verse 2; out for Verse 3 (he breaks the ratios: something missing); back at Verse 4"
+    }
+   ]
+  },
+  {
+   "name": "pump organ",
+   "jobs": [
+    {
+     "job": "pad",
+     "sections": [
+      "Verse 4",
+      "Verse 5",
+      "Verse 6"
+     ],
+     "options": {
+      "low": 43,
+      "n": 3
+     },
+     "note": "design 6: soft and low underneath from Verse 4, under the voice"
+    }
+   ]
+  },
+  {
+   "name": "fiddle",
+   "jobs": [
+    {
+     "job": "answer",
+     "sections": [
+      "Verse 5",
+      "Verse 6"
+     ],
+     "options": {
+      "n": 2,
+      "displace": 12,
+      "after_lead": true
+     },
+     "note": "design 6, the turn: heard for the first time when the girl draws the bow, answering her lines after each has ended"
+    },
+    {
+     "job": "figure",
+     "sections": [
+      "Outro"
+     ],
+     "options": {
+      "steps": [
+       "root",
+       "fifth",
+       "octave",
+       "tenth",
+       "octave",
+       "fifth"
+      ],
+      "step_len": 2,
+      "register": [
+       62,
+       79
+      ]
+     },
+     "note": "design 4: after 'on', the fiddle plays on alone, carrying the song on"
+    }
+   ]
+  }
+ ],
+ "parts_mode": "song",
+ "turn": {
+  "section": "Verse 5",
+  "kind": "a bowed instrument heard for the first time",
+  "why": "design 4: the turn at Verse 5"
+ },
+ "rules_followed": {
+  "NINES_PARTS": {
+   "1": "the guitar the bed; cello and organ the floor; the fiddle the colour",
+   "2": "guitar from bar 1; cello at Verse 2; organ at Verse 4 (the last entry before the turn, near halfway); the fiddle at the named turn, Verse 5",
+   "3": "every verse boundary marked: cello in (V2), cello out (V3), cello and organ in (V4), fiddle in (V5), the fiddle's answers through V6 against the full band",
+   "4": "not applicable (no chorus)",
+   "5": "at Verse 5 a bowed instrument, heard nowhere before",
+   "6": "the end thins to the fiddle alone"
+  },
+  "departures": "no chorus: NINES_PARTS_no_chorus.md; the fiddle's entry at Verse 5 is the design's named turn, not part of the ladder"
+ }
+}

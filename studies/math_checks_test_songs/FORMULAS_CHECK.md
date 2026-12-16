@@ -129,3 +129,14 @@ Probe: `formulas_v4_l1_spacing.py` (made-up values only), output beside it.
 - **The rule's guard against the lore does not hold inside the CHORUS group.** The lore is about the **hook line**, not the chorus section: the line given the distinctive interval is the one repeated, often inside the chorus itself (A A B A; a title line sung twice). So among a song's chorus lines, the most-heard line is the hook, and the lore puts a leap there. **The lore gives a rising trend inside the chorus group by itself.** Reading inside groups removes the lore's chorus-against-verse step, but not its hook-against-other-chorus-lines step.
 - **Mend, before reading:** make the **OTHER group the reading of record** (verse, pre-chorus and bridge lines heard 1 to 3 times, where the lore says lines stay speech-like and has no trend), and print the CHORUS group beside. Or keep both groups and drop each song's single most-heard line before reading. Either way the lore then predicts flat, and only P predicts rising.
 - **The other confounds are named well.** Exact returns favouring plain lines is the right one to flag, and the near count beside handles it.
+
+## v8: identity_quantity.py's steps, read 16 Dec 09:5x (formulas at 29f1ad45)
+- **Each term is what §8 says.** The line type is its moves and lengths, so transposition is free. I_u is counted once (Q9). E_u = L_u h_u. The two prices are stated apart, and the leak is said, with its 1.5%.
+- **GIVEN_BACK is a step function of hearings at n.** A type heard n − 1 times adds 0, and heard n times adds its whole I. So any pair that moves one type across n swings GIVEN_BACK by that type's whole identity, which is far more than any change of boldness.
+  - P13's break keeps h (the same tune changed in every hearing) and P12_count_split moves h deliberately, so both are read as intended.
+  - But a judge pair must hold every type's h on the same side of n, or GIVEN_BACK reads the count, not the boldness. Say it beside the hook pair's rule.
+- **On engine records, exact types undercount hearings.** The engine varies returns by default (fix 962). In five of the six P12 songs the most-heard exact tune is heard twice, so GIVEN_BACK at n = 3 may be 0 on the song itself, as my 09:14 post says.
+  - The file says near returns are not supplied. Until they are, GIVEN_BACK reads designed songs (which return refrains exactly, maintainer 08:05) and not the older records.
+  - That is a limit on where it applies, not a flaw in its steps.
+- **RATE divides by all sung notes, not kept notes.** It therefore rises when once-heard matter is cut or made shorter, which is §8.1's "plain or out", read through length. A pair that changes only boldness keeps the denominator, so it is unaffected.
+- **HOOK_BITS, DOSE, ONCE, SPREAD and BAND are prints, as said.** DOSE over non-chorus types follows the mended HOOK_DOSE_RULE.
