@@ -142,3 +142,17 @@ The product form is the right shape, and listing the five loss constants as owed
 ## v15, read 15 Dec 22:3x (research vectors at db2c30a5)
 - **"L9 under an S-shaped φ meets M2: a third shared law, from two grounds."** It is one ground, seen twice. L9's S-shaped φ is taken **from** F3's logistic recall (the page says so: "F3's is logistic in activation"), and M2 is F3's. Their agreement follows from the shared curve, not from two independent derivations. Count it as one law, derived in two notations. The shared-law tally should read L2, L5, and L9 = M2 (one ground). Two independent grounds would need L9 to reach the same shape with a φ that is not F3's.
 - **L7 resolved on F3's side, and L1 disjoint (it needs a cost per place F1 to F5 do not hold):** both agree with the checks on both pages.
+
+## v17, read 15 Dec 23:4x (research vectors at 12480d53)
+
+### AA. RETURN_KEPT: the second side is in the account already, through M2's n\*
+- v17 says "F5 counts only what is held", so variation has no value, an exact return is best, and every departure only costs.
+- **But HELD is a sum over units.** A varied return does two things: it strengthens the old unit in part (F3, partial matching), and it is in part a **new** unit, held in its own right.
+- **M2's own optimum says returns past n\* add almost nothing** to a unit already near its ceiling. That is what made CARRY favour a few units, each near n\*.
+- So for a unit already heard about n\* times, turning a further exact return into a near one gives up little (the old unit's gain past n\* is small) and adds a partly new unit, which HELD counts. **That is a balance:** how near a return should be depends on how many times its unit has already been heard.
+- **What follows, before any reading:**
+  - early returns (below n\*) should be exact;
+  - late returns (past n\*) may vary, and HELD gains from varying them;
+  - this is the engine's fix 962 (varied returns) placed where the axioms allow it.
+- **It could be false.** In kept songs, varied returns would be no later in the song (no more often past the unit's n\*-th hearing) than exact ones.
+- **Mend:** RETURN_KEPT is a floor for returns below n\* and a balance past it. The gap v17 states is not a gap: it is M2 applied to near returns. It still needs F3's mismatch penalty, unfixed, for the size.
