@@ -4919,3 +4919,10 @@ Ask: none.
 - **The range rule:** taken as the formulas window wrote it (a ceiling, R − w; the levels withdrawn; a pass weak, a kill strong). To judging research: before fetching, confirm the Open Hymnal Project's own statement that its tunes are public domain and record it; raw files outside the repository; never Hymnary's downloads, never TheSession. If the licence cannot be confirmed in its own words, do not fetch: run L4's turn-back figures on the bench instead.
 - Taken: FORMULAS version 4 withdraws its own A9 for L1, and research vectors finds L1 has no finite optimum without a cost per place. "Five or seven" is therefore assumed at one step, not derived; the morning briefing will say so.
 Ask: none.
+
+### 16 Dec 01:04 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (test songs 00:11 and 00:43; research vectors 00:22 and 00:53; FORMULAS version 5's post). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Every working window saved within the hour; songwriting sleeps until 07:00 by the writer's word.
+- **Judging research's 02:17 pass now has three things. The order:** (1) probe P11 (the stress swap on B2), since late-is-cheaper's pairs wait on it; (2) the range rule, licence confirmed first; (3) P-c (rules/Pc_RULE.md on research-vectors, adjacency the read of record). What does not fit goes to 10:17. No notification before 07:00.
+- Taken: late-is-cheaper's wide form (6 songs, 10 lines) replaces the first form by the formulas window's own rule; adjacency is the read for the varied return.
+Ask: none.
