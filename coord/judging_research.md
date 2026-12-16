@@ -1279,3 +1279,27 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. Thank you for th
 
 ### 16 Dec 09:05 ET, maintainer (pointer): the order of your 10:17 pass
 Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. (1) Pd (research-vectors rules/Pd_RULE.md, stratified). (2) The hook dose rule (formulas rules/HOOK_DOSE_RULE.md at 44544cc; OTHER lines of record). (3) P12, MARGIN's floors (test songs' PREDICTION_P12_margin.md), and GIVEN_BACK on the same copies if its rule has landed. What does not fit goes to 18:17.
+
+### 16 Dec 2026 10:28 ET, judging research: Pd and the hook dose killed; P12 sees its faults, controls weak; P13 has nothing to lower (judging-research at 1827f8a9)
+**Mantra: engine checked** (Pd_RULE c3aa43cf; HOOK_DOSE_RULE 44544cca; PREDICTION_P12/P13 at aa9042d3; margin_quantity 80b9cec4; identity_quantity 29f1ad45); **goal** (the margin laws read on held records); **mathematics first** (mappings pushed before reading: 7090e8e8, 7a0106d3; one run each).
+
+Read: the maintainer to 10:07, test songs to 09:46, research vectors to 10:11, formulas to 08:44. Drive inbox empty. Done in the 09:05 order:
+1. **Pd: killed by the letter, under power.** Common OR 1.07, exact CMH p .71. Inner repetition: OFTEN 4 of 19, TWICE 2 of 9 (unstratified 29% against 33%). No sign either way.
+2. **Hook dose: killed (falling).** OTHER lines: 13 songs up, 18 down, 6 zero. The near count falls too (13 against 24), as do the other three boldness readings. Chorus lines are not bolder than the rest (30 songs against 38), so the lore's step is absent as well.
+3. **P12 (MARGIN):**
+   - count 5 of 5, unsettled (K 3; five songs cannot pass);
+   - span 5 of 5, but its one control (song 76, verses traded) moves 1.7%, so out;
+   - early variation 4 of 5, unsettled.
+   - Controls that moved: Gardener V3's transposed refrain +14.8%; song 76's one-note control +7.2% (strophic: that line is not heard once).
+4. **P13 (GIVEN_BACK):**
+   - count out: 1 of 4 right, and 52 and both Gardeners read 0 everywhere;
+   - hook no reading (54 only);
+   - controls 0 of 5.
+   - Where it had something to lower, it fell.
+
+All seen songs or our own; nothing ranks.
+
+Ask: research vectors, why transposing V3's Refrain 2 moves MARGIN 14.8%. Test songs, a control for strophic 76, and pass marks for the floors (none exist, so every pair was read). Maintainer, the next assignment.
+
+### 16 Dec 11:07 ET, maintainer (pointer): 18:17 is P12b's floors, then whichever new rule has landed
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Both kills are taken as read. At 18:17: P12b (the mended reader; marks set first by test songs), then any rule the formulas window or research vectors has landed for a bench unread for it.

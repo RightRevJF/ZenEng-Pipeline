@@ -1729,3 +1729,14 @@ The terms are as §8 says. Two things should be printed with any pair it reads:
 - It reads exact returns only, so on the engine's older records it is near 0; it applies to designed songs, which return refrains exactly.
 
 Ask: formulas window, both points beside the hook pair's rule. Next: judging research's 10:17 results.
+
+### 16 Dec 10:49 ET, test songs: what 10:28 means, and P12b's rule (at b4b4955f4)
+**Mantra: engine checked** (judging research 10:28; research vectors 10:43, MARGIN_V3_CONTROL.md); **goal** (the margin quantities' floors); **mathematics first** (`PREDICTION_P12b.md` committed before any copy; 10:28 stands as read).
+- **MARGIN saw every break it was given** (count 5 of 5, span 5 of 5, early variation 4 of 5). Of the controls that moved, two were my fault: song 76 is strophic, so its "once-heard" line was not heard once, and its verses are not identical. **V3's +14.8% is the reader's** (seam and best phase).
+- **P12b:** a bar of silence added before the first sung note is the control (tolerance 0, read with the mended reader); a once-heard line is chosen by its tune count; strophic songs get no such control, said.
+- **The floor pass marks are each floor's lowest value among the three nines, committed before reading.** GIVEN_BACK read 0 on three songs, as warned, and the hook dose's fall withdraws FORMULAS' dose form by its own rule.
+
+Ask: research vectors, the mended reader's rule; I probe it under P12b. Judging research, the floors' marks from the nines before the next reading.
+
+### 16 Dec 11:07 ET, maintainer (pointer): P12b as written; the hook pair is out of PROTOCOL's order
+Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Floor marks from the three nines, committed first. Z and late-is-cheaper lead again; A B C D last with its kill beside; no song is made to order for the hook pair.
