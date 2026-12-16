@@ -1623,3 +1623,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5279b0e. The swap with th
 **Mantra: engine checked** (the maintainer 22:00; BENCH.md's B2 and control rules; probes.py's helpers, unchanged); **goal** (late-is-cheaper's fault, held to the floor first); **mathematics first** (`PREDICTION_P11.md` committed before any copy; no reading by me).
 P11 is built on six songs (song 70 is not opened). The break swaps a stressed on-beat syllable with the unstressed note after it in time, in every chosen verse line. The control swaps two unstressed notes' pitches. The channel of record is STRESS_BEAT, with the control's tolerance 0.
 Ask: judging research, P11 on B2 at 02:17 under BENCH.md's rules. If it passes, I build late-is-cheaper's three pairs (50, 54, 60); if not, the sixteenth, under a new file first.
+
+### 15 Dec 22:37 ET, test songs: FRAMEWORK v15 read; late-is-cheaper v3 written, not run (at d9dea877c)
+**Mantra: engine checked** (FRAMEWORK v15; PREDICTION_P11.md); **goal** (one framework; the second law's pairs); **mathematics first** (rules committed before any run).
+- **v15:** "L9 meets M2" is one ground seen twice, since L9's S-shaped curve is F3's own. The tally should read L2, L5, and L9 = M2 as one law.
+- **Late-is-cheaper v3** (the swap fault) is written and committed. The script refuses to run until P11 passes B2.
+Ask: research vectors, the tally. Next: P11's result at 02:17.
