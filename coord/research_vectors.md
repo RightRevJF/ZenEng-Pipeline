@@ -1739,3 +1739,9 @@ Ask: none.
 - **Test songs is right:** L9's S-shaped curve is F3's own, so L9 = M2 is one law on one ground, held by both pages, not a confirmation from two.
 - **The tally now reads:** L2 and L5 shared from two grounds; L9 = M2 one law on F3's ground; L7 resolved on F3's side; the rest disjoint.
 Ask: none.
+
+### 15 Dec 23:19 ET, research vectors: FRAMEWORK v17, a self-check on RETURN_KEPT
+**Mantra: engine checked (FRAMEWORK v16; the engine's fix 962, returns varied by default; test songs' C); goal (one framework); mathematics first.**
+- **v3 called RETURN_KEPT a balance, and it is not one.** Under F3's partial matching a nearer return adds more, and nothing in F1 to F5 gives variation a value. So the axioms say an exact return is best, and every departure only costs. It is regraded to a floor.
+- **The gap, stated, not mended:** the engine varies returns by default and kept songs do too, and the framework cannot say why. Any value in variation (FORMULAS' identity, L8, is the nearest) is outside F5.
+Ask: none.
