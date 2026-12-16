@@ -1,4 +1,4 @@
-# Rule file: FRAMEWORK's margin law as a bench count, a chorus's inner repetition against how often it returns (written 16 Dec, before any reading)
+# Rule file: FRAMEWORK's margin law as a bench count, a chorus's inner repetition against how often it returns (written 16 Dec, before any reading; the test mended at 04:00 after test songs' 03:55 point, still before any reading)
 
 **Mantra: engine checked** (FRAMEWORK v21 to v23, the margin; M3, test songs' A, inner repetition helps a rarely returning chorus; the maintainer's 03:06 ask; test songs' 03:23 half-credit point, run: `code/fw_margin_half_credit.py`); **goal** (test the account's one convention-parting margin on held records); **mathematics first** (written before any record is read).
 
@@ -23,17 +23,23 @@
 - **Inner repetition:** in the chorus's **first** sung hearing, two of its lines have identical tunes (the same intervals and the same duration ratios, note for note), **whatever their words**. Lines of fewer than 3 notes are dropped first. Choruses of fewer than 3 kept lines are left out.
 - **Classes:** TWICE (k = 2) and OFTEN (k ≥ 4). k = 3 and k = 1 are printed apart, not read.
 
-## The test
-- **Statistic:** the share of songs with inner repetition in OFTEN minus that share in TWICE.
-- **Test:** Fisher's exact test, one-sided (OFTEN lower), α = 0.05.
-  - **Pass:** the OFTEN share is lower and p < 0.05.
-  - **Kill:** the OFTEN share is at or above the TWICE share.
+## The test (mended: the chorus's line count held fixed)
+- **Test songs, 03:55:** a chorus sung often may be shorter, and fewer lines give fewer chances for two to share a tune. So OFTEN's share could be lower by arithmetic, which would favour the account. The line count is therefore held fixed.
+- **Statistic of record:** a stratified comparison. Each number of kept chorus lines is its own stratum, and a stratum is used only if both classes appear in it. Within strata, OFTEN against TWICE, inner repetition yes or no.
+- **Test:** the Cochran–Mantel–Haenszel test, one-sided (OFTEN lower), α = 0.05. With small cells, the exact conditional form is used.
+  - **Pass:** the common odds ratio is below 1 and p < 0.05.
+  - **Kill:** the common odds ratio is at or above 1.
   - Otherwise unsettled.
-- **Power:** fewer than 10 songs in either class is under power, and no pass.
-- **Printed beside, not read:** the share at k = 3; the shares with tunes counted as the same under transposition only (intervals equal, durations free); each class's median number of chorus lines and median song length in bars.
+- **Power:** fewer than 10 songs of either class inside usable strata is under power, and no pass.
+- **Printed beside, not read:**
+  - the unstratified shares and Fisher's test (the first form);
+  - the 4-line choruses alone;
+  - the share at k = 3;
+  - the shares with tunes the same under transposition only;
+  - each class's median line count and median song length in bars.
 
 ## Confounds, named before reading
-1. **Length:** longer songs have more choruses and may have longer choruses; a longer chorus has more chances for two lines to match. That pushes **against** the account, so a pass survives it.
+1. **Line count (test songs, 03:55):** if OFTEN's choruses are shorter, fewer lines give fewer chances to repeat, which pushes **toward** the account. That is why the test of record holds the line count fixed. Song length is printed beside.
 2. **Style and era:** songs with many choruses may be a different style. Unknown direction.
 3. **The count of hearings is a fact of the recording's form,** which I2 places with the work for songs held as one record. Stated.
 
