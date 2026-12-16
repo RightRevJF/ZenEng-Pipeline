@@ -1,0 +1,35 @@
+
+==============================================================================
+Range law (v3): a crowd's tune spans at most R - w
+==============================================================================
+Voice i sings comfortably within R/2 of its centre c_i and may move the tune by whole octaves.
+A tune of span S in key k fits voice i iff the folded distance of k from c_i is <= (R - S)/2.
+Best key: the largest folded distance is half the arc w (of the 12-semitone circle) the centres cover.
+Brute force on made-up crowds (R = 20), against R - w:
+  two voices an octave apart          : w  0.00   widest span by search 20.00   R - w 20.00
+  centres within 3 st after folding   : w  2.87   widest span by search 17.08   R - w 17.13
+  centres within 7 st after folding   : w  6.92   widest span by search 13.06   R - w 13.08
+  centres anywhere                    : w 11.82   widest span by search  8.15   R - w  8.18
+  One voice choosing its own key: w = 0, span up to R. So solo ceiling minus crowd ceiling = w, at most 12.
+
+Why lengths must be matched: the span of a made-up walk grows with its number of notes
+(steps as in v2's null walks, shut inside 15 places):
+  30 notes:  9.1  60 notes: 11.3  120 notes: 13.0  240 notes: 13.9  480 notes: 14.0
+  A long song reads wider than a short one for no reason but its length.
+
+==============================================================================
+L9 (v3): what the first-order condition gives when the curve is S-shaped
+==============================================================================
+Research vectors: phi'(x) = mu fixes one ratio only if phi is concave. With an S-shaped phi and too
+little time, the optimum is a corner. In general (many notes): the kept notes share ONE ratio x*,
+x* = argmax phi(x)/x, and the rest get nothing.
+  logistic centred at 2, slope 3: x* = 2.647, phi(x*)/x* = 0.329
+  time = 0.25 of what full keeping needs: corner keeps 0.43 of the notes, value   30.1; equal ratio for all, value    2.1
+  time = 0.50 of what full keeping needs: corner keeps 0.67 of the notes, value   60.3; equal ratio for all, value   15.7
+  time = 0.75 of what full keeping needs: corner keeps 0.83 of the notes, value   90.2; equal ratio for all, value   67.3
+  time = 1.00 of what full keeping needs: corner keeps 1.00 of the notes, value  120.6; equal ratio for all, value  120.6
+  time = 1.50 of what full keeping needs: corner keeps 1.00 of the notes, value  137.6; equal ratio for all, value  137.6
+  With time enough (1.0 and over) the two agree and every note has the same ratio.
+  Under P as section 0 states it (EVERY part given back with chance 1 - delta), the least time is
+  E_i = s_i x_delta for every note: one ratio, for any rising phi. No concavity is needed there.
+  The three curves of v2's check were 1 - exp(-x), x/(1+x) and sqrt(x): all concave.

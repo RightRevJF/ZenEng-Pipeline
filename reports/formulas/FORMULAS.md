@@ -1,8 +1,8 @@
-**Mantra: engine checked (section 1; and for version 2: test songs' and research vectors' checks of version 1, FRAMEWORK v10, THE_YARDSTICK, the maintainer's bar of 16:36); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; this page serves it by asking what a song is the solution to, before asking which song is better); mathematics first (every law was derived before any figure from a song was set beside it; section 7 says which figures were then read, and where the laws failed them).**
+**Mantra: engine checked (section 1; for version 2: test songs' and research vectors' checks of version 1, FRAMEWORK v10, THE_YARDSTICK, the maintainer's bar of 16:36; for version 3: both windows' checks of version 2, research vectors' check of the range law, test songs' `judge_late/WHY_NO_PAIRS_YET.md`, the maintainer's 18:42 and 19:43, PROTOCOL.md as amended); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; this page serves it by asking what a song is the solution to, before asking which song is better); mathematics first (every law was derived before any figure from a song was set beside it; section 7 says which figures were then read, and where the laws failed them).**
 
 # FORMULAS. What a song is the solution to
 
-*The formulas window's one document. Version 2, 15 Dec 2026, amended after two checks of its steps (section 11). No song was opened. The arithmetic is in `code/formulas_v1.py` and `code/formulas_v2.py`, with their outputs beside them.*
+*The formulas window's one document. Version 3, 15 Dec 2026 (evening), amended after two rounds of checks of its steps (section 11). No song was opened. The arithmetic is in `code/formulas_v1.py`, `_v2.py` and `_v3.py`, with their outputs beside them. The range law's rule file is `rules/RANGE_RULE.md`.*
 
 ## 0. The answer, in one paragraph
 
@@ -103,7 +103,7 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 **Steps.**
 1. *(Derived from L2.)* A bare pulse makes every beat alike, so some beats are marked at a larger period, and so again: a hierarchy.
 2. *(Derived from A10 and L2 step 1.)* Inside a group, a place is known by counting from the mark. Counting is an interval code of place: each count can slip, slips add, and the mark re-sets them. This is L2's drift law again, in places instead of pitch. The mean count in a group of g is (g − 1)/2.
-3. *(Derived.)* A slip at a higher level is rarer by the size of the unit counted and dearer by the same size, so each level adds equally. With ln N / ln g levels, the slips a beat are ∝ **(g − 1) / ln g**: 1.443 at 2, 1.820 at 3, 2.164 at 4, 2.485 at 5, 3.083 at 7.
+3. *(Derived, given A2; the argument is research vectors'.)* A count at level k spans a time g^k beats long. Under A2 a timing error is in proportion to the length timed, so the chance of a slip is the same for a count at every level. A beat meets a level-k count once in g^k beats, and a slip there costs about g^k beats, until the next mark. The two cancel, so each level adds equally. (With an error that did not grow with length, higher levels would be cheaper and large groups favoured: the step rests on A2.) With ln N / ln g levels, the slips a beat are ∝ **(g − 1) / ln g**: 1.443 at 2, 1.820 at 3, 2.164 at 4, 2.485 at 5, 3.083 at 7.
 4. *(Derived.)* Nested is always cheaper than flat: 4 as 2·2 costs 1.0 against 1.5; 6 as two threes or three twos costs 1.5 against 2.5; 9 as 3·3 costs 2.0 against 4.0. Flat 5 costs 2.0 and flat 7 costs 3.0; as 2+3 and 2+2+3 they cost 1.4 and 1.86 by the count, **but** their groups are unequal, which breaks the steady pulse one level up (L2 step 5). That cost I cannot count.
 5. *(Derived from E.)* Two is the optimum. Three is dearer by a quarter, so it is rarer, not absent.
 **Why not bits, and why not a fixed charge.** The count is not memory in bits: it is exposure to slips, which grows with the distance from the last mark. And a fixed charge for each level (suggested in test songs' check) would give a ln N / ln g, which falls as g grows: it favours large groups, not small.
@@ -134,7 +134,7 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 5. *(Derived.)* Of two faults on one line, the later is free: the line is already lost. So two faults together cost less than apart, as FRAMEWORK's product form also says; but here by the whole of the later fault's cost, and only when they share a line.
 **Constants.** ε and c0, borrowed in principle; but c is read from the notes (Q5), so the law ties two things that can both be read.
 **Predicts.** (a) Across tunes, lines are longer where line-ends are held longer, as the square root: a slope of one half on logarithmic axes. (b) The hold at an end rises by equal steps from line to pair to section to song. FRAMEWORK's P-a says only "larger at section ends"; this says by how much. (Research vectors now print this slope beside P-a's sign.) (c) **Late is cheaper** (step 4). This is the law offered for a judge: section 12.
-**Kill.** No relation between line length and end cost, or a slope far from one half; or holds that do not rise with depth; or, for (c), a judge that is indifferent to where the fault falls or prefers it early. **(c) is the kill that matters most:** it tests step 1, on which L5 and L7 both stand.
+**Kill.** No relation between line length and end cost, or a slope far from one half; or holds that do not rise with depth; or, for (c), singers or listeners in real time who find the early fault no worse than the late one. **(c) is the kill that matters most:** it tests step 1, on which L5 and L7 both stand. *(Mended in version 3, after both checks: step 1 is about a thread lost in real time. A judge reading a printed score loses no thread. Its indifference says nothing about L5; only its preferring the early fault counts against. Section 12 has the outcomes.)*
 
 ### L6. The shape of a phrase: withdrawn as a law, kept as a lemma
 **What the checks showed.** Both checks, independently: the arch in version 1 came entirely from one assumed step, that a phrase never goes under its last note. A8 gives a falling trend, not a floor; a trend makes the mean a sloped straight line. And predictions (a) to (d) are what any random walk shows once phrases are sorted by where they end, so they could not tell P from no principle at all. **I agree with both. L6 is withdrawn as a law of P.**
@@ -165,16 +165,20 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 **Predicts.** A part of 4 to 8 notes is enough to be the song; nothing longer is needed for identity, so everything else may be plain. One line can hold it (L5: 6 to 13 notes).
 **What this is not.** It is not the small fixed core (T2, killed): it claims no split of notes into pinned and free. It is a size, from counting.
 
-### L9. Time in proportion to surprise (new in version 2)
-**Statement.** At the extremum, E_i / s_i is the same at every note: the time a note is given, returns counted, is in proportion to its surprise.
+### L9. Time in proportion to surprise (version 2; restated in version 3)
+**Statement.** Among the notes a song keeps, E_i / s_i is one number: the time a note is given, returns counted, is in proportion to its surprise. Whether a song keeps all its notes depends on which reading of P is taken.
+**What the check showed.** Version 2 said the ratio is equal "whatever φ is". Research vectors: that needs φ concave; with an S-shaped φ, as F3's recall is, and too little time, the optimum is a corner. **Right, and withdrawn.** The three curves of version 2's check were 1 − e^(−x), x/(1 + x) and √x, all concave.
 **Steps.**
-1. *(Assumed.)* The chance a note is given back depends on its protection for each bit of its surprise: φ(E_i / s_i), with φ rising and flattening.
-2. *(Derived from P.)* Maximise Σ s_i φ(E_i / s_i) with Σ E_i = T. The first-order condition is φ′(E_i / s_i) = μ for every i. So E_i / s_i is one number for the whole song, **whatever φ is.** Checked numerically for three curves: the ratio comes out equal at every note.
-3. *(Derived.)* Then every note is equally likely to be given back. A surprising note given too little time is lost; a plain note given too much wastes the song. An optimum with two sides.
-4. *(A limit.)* A line's last note is outside the law: its time is the re-set's cost (L5), not protection of surprise.
+1. *(Assumed.)* The chance a note is given back depends on its protection for each bit of its surprise: φ(E_i / s_i), φ rising.
+2. *(Derived from P as section 0 states it.)* P asks that **every** part be given back with chance 1 − δ. The least time that does it is E_i = s_i x_δ for every note, with x_δ the place where φ reaches 1 − δ. **One ratio, for any rising φ.** No concavity is needed.
+3. *(Derived, the looser reading.)* If P is read as "give back as much as the time allows" (maximise Σ s_i φ(E_i / s_i)), then:
+   - φ concave: one ratio at every note (version 2's result);
+   - φ S-shaped and time short: **the kept notes share one ratio x\*, where φ(x)/x is greatest, and the rest get nothing.** On made-up surprisals, with half the time full keeping needs, the corner keeps 0.67 of the notes and is worth 60 against 16 for the equal ratio. With time enough, the two agree.
+4. *(Derived.)* So on either reading the ratio is equal among what is kept. The readings part on one thing only: **whether a song may carry matter it does not protect.** Under the looser reading and an S-shaped φ it should not: thin protection is worth almost nothing, so what cannot be kept is better left out than sung once.
+5. *(A limit.)* A line's last note is outside the law: its time is the re-set's cost (L5).
 **Constants.** None in the condition.
 **How this differs from what was tried.** Uniform information density (I9, left): that is surprise a second inside one pass, and a peak at the hook breaks it on purpose. Here returns count as protection, so the hook's peak is lawful if the hook returns most. The maintainer's law 2 (V1: mostly ties): the same thought inside a line, without returns, on 11 places.
-**Predicts.** (a) With L4: larger steps land on longer notes or in lines that return more. (b) The spread of log(E_i / s_i) over a song's notes, last notes left out, is small. It can be computed with s_i taken from the tune's own step frequencies.
+**Predicts.** (a) With L4: larger steps land on longer notes or in lines that return more. (b) Among notes in parts that return, the spread of log(E_i / s_i) is small, last notes left out. (c) The fork of step 4: under the looser reading, matter heard once should be scarce in the tune (the words are another matter: a verse's words are to be understood, not given back, which is F1's ground and not this law's).
 **Not claimed.** That (b) ranks songs. It is the only place this page's laws leave room for a margin (section 8), and it sits beside a reader that mostly tied.
 **Kill.** No relation between a note's surprise and its protection, with returns counted.
 
@@ -187,13 +191,17 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 | 3 | Phrases short, and in pairs | L5, L3 | **Short: derived as a law** (√(2c/ε)), given step 1, which the judge's law tests. **Pairs: derived** (two is the optimum of the count), given A10 |
 | 4 | A home note, left and returned to | L2 | **Derived**, with no constant. Both checks pass its arithmetic |
 | 5 | A regular beat, in twos and threes | L2, L3 | **Beat: derived.** **Two: derived** as the optimum of the count. **Three: derived as the next dearest** (E), not as an equal |
-| 6 | Five to seven pitches to the octave; a range of an octave and a half | L1; range below | **Derived as a product** (N σ z ≤ 6) and a set (2, 3, 5, 7). "Five to seven" needs σ borrowed and z tied to ε by A9 |
+| 6 | Five to seven pitches to the octave; a range of an octave and a half | L1; range below | **Pitches: derived as a product** (N σ z ≤ 6) and a set (2, 3, 5, 7); "five to seven" needs σ borrowed and z tied to ε by A9. **Range: derived as a ceiling's direction** (a crowd's lower than one voice's); "an octave and a half" is **not derived** (R and w borrowed) |
 | 7 | Phrases arch, and end lower and longer than they begin | L5 | **Longer: derived.** **Arch: not derived** (was "derived, given the floor"; the floor is the whole of it). **Lower: not derived** |
 | 8 | The refrain differs from the verse in one direction | L7 step 5 | **Derived** for returns, longer notes, fewer syllables, ending on home. **"Higher" is conditional** on A8 |
 
-**The range (fact 6, second half).** *(Derived from A1, A5.)* A voice of range R can move a tune only by whole octaves to fit itself, so a tune sits up to 6 semitones off a voice's centre. A tune every voice can sing spans at most R − 12; the middle voice, 3 off, can sing R − 6; one voice choosing its own key, R. With R of 22 to 24 semitones: **10 to 12 for all, 16 to 18 for the middle voice.** Predicts: songs for crowds span about an octave; solo songs are wider. Kill: no difference.
+**The range (fact 6, second half; restated in version 3 after research vectors' check).** *(Derived from A1, A5.)* A voice sings comfortably within R/2 of its centre. Singing with others in one key it can move the tune only by whole octaves. So a tune of span S fits a crowd only if **S ≤ R − w**, where w is the arc of the octave (0 to 12) that the crowd's voice centres cover once folded. One voice choosing its key has w = 0. Checked by search on made-up crowds.
+- **Derived with no borrowed number:** a crowd's ceiling is lower than one voice's, by w, at most 12.
+- **Not derived:** the levels. R and w are constants of voices. Version 2 took w at its worst (12) and R as 22 to 24, and called the result the typical case; research vectors showed it is not. "10 to 12 against 16 to 18" is **withdrawn**.
+- **A ceiling, not a typical value:** that songs use their room is P, not this law.
+- **Rule file:** `rules/RANGE_RULE.md`, written before any reading, for judging research. Kill: crowd tunes reach as wide as solo tunes at the wide end.
 
-**Count.** Derived: 4, 5, 6. Derived in part: 1, 2, 3, 8. Not derived but for its last clause: 7. Version 1 counted six in full or nearly. The checks took the arch and the forms, and gave back a firmer 3 and 5.
+**Count.** Derived: 4, 5. Derived in part: 1, 2, 3, 6, 8. Not derived but for its last clause: 7. Version 1 counted six in full or nearly. The checks took the arch, the forms and the range's levels, and gave back a firmer 3 and 5.
 
 ## 6. The writer's ways, read as one idea
 
@@ -253,6 +261,16 @@ The order's rule is that the margin comes last. It has not come. What can be sai
 | L7 step 3 (the tie) | One ε for two losses; lines assumed at their optimum | The same, and algebra confirmed | **Taken.** A9 stated as an assumption; the tie regraded "not derived"; (a) reads as a test of A9 |
 | L7 step 1 against F3 | Hearings are not independent | F3 should replace independence | **Taken.** One rule for a return: F3's. L7's count is a floor |
 
+**The checks of version 2, and what was done (version 3):**
+
+| Step | The check | Done |
+|---|---|---|
+| L3 step 3 (each level adds equally) | Test songs: asserted. Research vectors: holds, given A2's error in proportion to length | **Taken:** the argument written in, and A2 named as its ground |
+| L5 step 4 (late is cheaper) | Both: holds as step 1's consequence; but a judge reading a score loses no thread, so its indifference says nothing. Research vectors: FRAMEWORK predicts none only at the line scale | **Taken:** the kill reworded; section 12's outcomes rewritten; FRAMEWORK's prediction worded as research vectors gives it |
+| L9 step 2 ("whatever φ is") | Research vectors: needs φ concave; an S-shaped φ gives a corner | **Taken:** withdrawn and restated; the corner case worked; the three curves named |
+| The range law | Research vectors: 6 off is the worst case; R should be the comfortable range; only the difference is derived | **Taken:** restated as S ≤ R − w; the levels withdrawn; the rule file tests the difference at the wide end |
+| Late is cheaper, the build | Test songs: 0 of 230 lines carry both mirrored sites; a rhyme-word confound | **Chosen:** mirror by stressed syllables (section 12) |
+
 ## 12. To the maintainer's bar (16:36): one law for a judge
 
 **The bar:** a law that predicts a choice convention does not, at a size a judge could see.
@@ -260,22 +278,28 @@ The order's rule is that the margin comes last. It has not come. What can be sai
 **What this page mostly cannot offer, and why.** Its laws derive what songs share. What songs share is convention. So nearly every prediction here agrees with convention by construction, and would calibrate a judge, not test a law.
 
 **The one that parts: L5 step 4, late is cheaper.**
-- **The pair.** One line, one planted fault of the bench's own kind (the yardstick's rung 5: a stressed syllable off the beat and shortened), at two places that mirror each other about the line's middle: the second note against the second from last. Nothing else differs.
-- **The prediction.** The version with the late fault is better. In the model the early fault leaves 0.12 of an 8-note line carried and the late one 0.63, five times as much.
+- **The form, chosen 15 Dec 21:xx (test songs offered two; I take the first).** Mirror by stressed syllables, not by notes: one planted fault of the bench's own kind, at the line's **second stressed syllable** against its **second-from-last stressed syllable**. Version 2 asked for the second note against the second from last; test songs ran that rule and found it on no line of 230, because the note before a line's last is almost never a stressed syllable on a beat. The near-positions form would build on 3 songs only, too few.
+  - L5's cost counts the notes after the fault, so the law still gives a side and a size for every pair: the late fault is cheaper by the notes between the two sites.
+  - **Added requirements:** the two sites at least 3 notes apart; the last word of the line one syllable long, so that the late site is not the rhyme word (test songs' confound); the last stressed syllable never a site (it is the re-set). One pair a song.
+  - **Printed for every pair, before any reading:** both sites' note numbers, the line's length, each site's distance from the nearer end of the line, and the share of the line L5 says each version carries. An account by edges then also gives a side for each pair (the site nearer an end is worse), so the two can be told apart pair by pair where the distances differ.
+- **The prediction.** The version with the late fault is better.
 - **Why convention does not decide it.** There is no convention for placing a fault. The nearest lore, that a line's end is what stays, points the other way.
-- **It parts three accounts:**
-  - L5: late is better;
-  - FRAMEWORK's product form, where a failed cue costs its own unit with no place inside it: no difference;
-  - any account by edges, where both places are one note from an end: no difference; and by the weight of the ending: early is better.
-- **What it tests.** L5 step 1, the thread. If the judge is indifferent or prefers the early fault, L5 and L7 fall together.
-- **Requirements, for whoever builds it** (I build no pairs): the two places of equal metric strength; neither the line's first nor last note; the same fault, the same size; the line's returns equal on both sides; the judge already past rung 5.
-- **What I hold back.** The size is the model's. A judge reading a score may weigh a fault the same wherever it sits, which would be a miss for L5 and I would say so.
+- **What the accounts say:**
+  - L5: late is better, by a large margin in a singer;
+  - FRAMEWORK: no difference at the line scale (a failed cue costs its own unit, with no place inside it); the word scale is left open, since a misparse can carry forward (research vectors' wording);
+  - the weight of the ending: early is better.
+- **What each outcome means for this page, with this judge (written before any reading; mended after both checks):**
+  - **late preferred, the reason naming the place:** supports L5 step 1;
+  - **indifferent:** says nothing about L5. The judge reads a score and loses no thread. Version 2's "L5 and L7 fall" is withdrawn for this judge;
+  - **early preferred, the reason naming the place:** against L5 step 1, and L5 and L7 with it.
+- **What that costs the test.** With a judge that loses no thread, the law can be supported or hurt but cannot be cleared by silence. Its full test needs singers or listeners in real time, which the project does not have. I say so rather than claim more for the pair.
 
-**Second, if wanted:** of two faults on one line, the later is free (L5 step 5). A pair with faults at notes 3 and 4 against 3 and 7 should read the same; FRAMEWORK's product form says the same. It tests nothing between the two pages, so it comes after.
+**Second, if wanted:** of two faults on one line, the later is free (L5 step 5). It tests nothing between the two pages, so it comes after.
 
 ## Sources
 - Checked by search (title, authors, journal confirmed): Smith 1971, *Information and Control* 18; Carey and Clampitt 1989, *Music Theory Spectrum* 11(2), 187 to 206; von Hippel and Huron 2000, *Music Perception* 18(1), 59 to 85; Young 1974, *Communications of the ACM* 17(9), 530 to 531; Savage, Brown, Sakai and Currie 2015, *PNAS* 112(29), 8987 to 8992; Titze and Sundberg 1992, *JASA* 91(5), 2936 to 2946; Tierney, Russo and Patel 2011, *PNAS* 108(37), 15510 to 15515 (added in version 2).
 - Taken from the repository, not read by me: Dalla Bella et al. 2007 (TRIED §8c); Anglada-Tort et al. 2023, Ravignani et al. 2016, Street et al. 2022 (paper, Window 68); Browne 1981 (test songs' check); Jaeger and Levy 2007 (I9).
+- From other windows' checks, not read by me: nothing new in version 3.
 - Mathematics used without a source: the mean of a Bessel bridge of dimension 3 (derived in `code/`, checked on made-up walks); the stacked-fifths count; the count law of L3; the first-order condition of L9 (checked numerically).
 
 ## Amendments
@@ -287,3 +311,9 @@ The order's rule is that the margin comes last. It has not come. What can be sai
   - **restated as bounds:** L1 as N σ z ≤ 6; L7's count as a floor under F3;
   - **the large facts regraded:** three derived, four in part, the arch not;
   - **offered for a judge:** late is cheaper (section 12).
+- 15 Dec 2026, version 3, after the checks of version 2:
+  - **withdrawn:** L9's "whatever φ is"; the range law's levels (10 to 12 against 16 to 18); the claim that a score-reading judge's indifference fells L5;
+  - **restated:** the range law as S ≤ R − w, a ceiling; L9 as one ratio among what is kept, with the corner under an S-shaped curve worked;
+  - **argued where it was asserted:** L3 step 3, on A2;
+  - **chosen:** late is cheaper mirrored by stressed syllables;
+  - **written:** `rules/RANGE_RULE.md` for judging research, before any reading.
