@@ -150,6 +150,16 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
   - inner repetition **helps** a chorus that returns only twice (M3, test songs' A). So the pair must use a chorus that returns 4 or more times, and that is said with it.
 - **The limit, stated as asked:** beyond F3's counts and F5's anticipation, **the account ranks nothing between two sound songs.** No term of melody, harmony or rhythm ranks once every cue is met. So the margin the account offers is the margin of memory.
 
+### FRAMEWORK's side of FORMULAS' hook law, in dose form (v24; the maintainer's 04:07 pointer)
+- FORMULAS now reads its hook law as a dose: leaps more often, and larger, in lines heard more, read across once, twice or three times, and most.
+- **FRAMEWORK's prediction: no relation.** With every cue met, HELD has no identity term. A leap and a step of the same length and hearings count alike, so nothing in F1 to F5 ties a line's leaps to its hearings.
+- **The one route by which FRAMEWORK could produce a relation is through a cue,** and it runs the other way. A leap landing on an unstressed syllable breaks FIT_ACCENT. Lines heard most are refrains, whose words are set most carefully, so they may avoid such leaps.
+- **So:**
+  - a positive trend (leaps rising with hearings) supports FORMULAS against FRAMEWORK;
+  - a flat one supports FRAMEWORK;
+  - a negative one supports neither, and would point to the cue route.
+- Said before any reading, so that the dose form reads between the two pages and not only for one.
+
 ## The law put to a judge first, from v10: two faults together against apart (test songs' Z)
 - **From (b): a constant-free prediction that no convention ranks.**
   - Plant the same two faults (for example a stress off the beat and a line end unmarked) in one song in two ways: **both on one line**, or **one on each of two lines of equal weight R** (equal returns, equal length).
@@ -253,3 +263,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 21 (the maintainer's 02:04 ask): the margin. With every cue met, HELD is CARRY; the movable terms are tabled (counts toward n* at every scale, span, marks at adjacent returns, the title's setup kept). The pair against a convention: a 4- or 5-times chorus with lines A B C D against A A B A (−8 to −12% at the first set, −2 to −3% at the second, the sign in every form). Its limit: the account ranks nothing between sound songs beyond memory and anticipation.
 - 16 Dec, version 22, after judging research's 02:34 readings and FORMULAS v6: RETURN_KEPT keeps route (i) (AA passed, 28 of 40, p .008); route (ii), the mark, withdrawn at the line scale (adjacency killed under power; 62% of late changes in the first half). L10 withdrawn as a shared law. FORMULAS' identity term named as where the pages part; FRAMEWORK predicts no difference in the hook pair.
 - 16 Dec, version 23: the margin pair's half-credit run (the sign holds at k ≥ 4 at both sets; at k = 2 the first set favours A A B A); its bench form written as `rules/Pd_RULE.md` for judging research's 10:17 pass (inner repetition rarer at k ≥ 4 than at k = 2; the lore's prediction named; the kill).
+- 16 Dec, version 24: FRAMEWORK's prediction for FORMULAS' hook law in dose form written before any reading: no relation (no identity term). Rising supports FORMULAS, flat supports FRAMEWORK, falling points to the cue route.
