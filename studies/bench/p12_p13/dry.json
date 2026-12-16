@@ -1,0 +1,256 @@
+{
+ "K": {
+  "MARGIN": 3,
+  "GIVEN_BACK": 1
+ },
+ "alpha": {
+  "MARGIN": 0.016666666666666666,
+  "GIVEN_BACK": 0.05
+ },
+ "pairs_by_test": {
+  "P12 count": 5,
+  "P12 span": 5,
+  "P12 vary": 5,
+  "P13 hook": 1,
+  "P13 count": 5
+ },
+ "controls_by_test": {
+  "P12 count": 5,
+  "P12 span": 1,
+  "P12 vary": 6,
+  "P13 hook": 6,
+  "P13 count": 5
+ },
+ "provenance": {
+  "song52 P12_count_ctrl": {
+   "equal_count": true,
+   "notes_changed": 49,
+   "fields": {
+    "midi": 49
+   },
+   "other_keys_differ": []
+  },
+  "song52 P12_count_split": {
+   "equal_count": true,
+   "notes_changed": 11,
+   "fields": {
+    "midi": 11
+   },
+   "other_keys_differ": []
+  },
+  "song52 P12_span_short": {
+   "equal_count": true,
+   "notes_changed": 93,
+   "fields": {
+    "on": 93
+   },
+   "other_keys_differ": []
+  },
+  "song52 P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song52 P12_vary_early": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song54 P12_count_ctrl": {
+   "equal_count": true,
+   "notes_changed": 45,
+   "fields": {
+    "midi": 45
+   },
+   "other_keys_differ": []
+  },
+  "song54 P12_count_split": {
+   "equal_count": true,
+   "notes_changed": 18,
+   "fields": {
+    "midi": 18
+   },
+   "other_keys_differ": []
+  },
+  "song54 P12_span_short": {
+   "equal_count": true,
+   "notes_changed": 110,
+   "fields": {
+    "on": 110
+   },
+   "other_keys_differ": []
+  },
+  "song54 P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song54 P12_vary_early": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song54 P13_hook_plain": {
+   "equal_count": true,
+   "notes_changed": 3,
+   "fields": {
+    "midi": 3
+   },
+   "other_keys_differ": []
+  },
+  "song55 P12_count_ctrl": {
+   "equal_count": true,
+   "notes_changed": 56,
+   "fields": {
+    "midi": 56
+   },
+   "other_keys_differ": []
+  },
+  "song55 P12_count_split": {
+   "equal_count": true,
+   "notes_changed": 20,
+   "fields": {
+    "midi": 20
+   },
+   "other_keys_differ": []
+  },
+  "song55 P12_span_short": {
+   "equal_count": true,
+   "notes_changed": 114,
+   "fields": {
+    "on": 114
+   },
+   "other_keys_differ": []
+  },
+  "song55 P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song55 P12_vary_early": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "song76 P12_span_ctrl": {
+   "equal_count": true,
+   "notes_changed": 118,
+   "fields": {
+    "on": 118
+   },
+   "other_keys_differ": []
+  },
+  "song76 P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "gardener_V3 P12_count_ctrl": {
+   "equal_count": true,
+   "notes_changed": 28,
+   "fields": {
+    "midi": 28
+   },
+   "other_keys_differ": []
+  },
+  "gardener_V3 P12_count_split": {
+   "equal_count": true,
+   "notes_changed": 9,
+   "fields": {
+    "midi": 9
+   },
+   "other_keys_differ": []
+  },
+  "gardener_V3 P12_span_short": {
+   "equal_count": true,
+   "notes_changed": 55,
+   "fields": {
+    "on": 55
+   },
+   "other_keys_differ": []
+  },
+  "gardener_V3 P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "gardener_V3 P12_vary_early": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "gardener_original P12_count_ctrl": {
+   "equal_count": true,
+   "notes_changed": 28,
+   "fields": {
+    "midi": 28
+   },
+   "other_keys_differ": []
+  },
+  "gardener_original P12_count_split": {
+   "equal_count": true,
+   "notes_changed": 9,
+   "fields": {
+    "midi": 9
+   },
+   "other_keys_differ": []
+  },
+  "gardener_original P12_span_short": {
+   "equal_count": true,
+   "notes_changed": 54,
+   "fields": {
+    "on": 54
+   },
+   "other_keys_differ": []
+  },
+  "gardener_original P12_vary_ctrl": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  },
+  "gardener_original P12_vary_early": {
+   "equal_count": true,
+   "notes_changed": 1,
+   "fields": {
+    "midi": 1
+   },
+   "other_keys_differ": []
+  }
+ },
+ "roots": {
+  "PROBES": "aa9042d3",
+  "LV8": "215bbc3b",
+  "RV": "80b9cec4",
+  "FO": "29f1ad45"
+ }
+}
