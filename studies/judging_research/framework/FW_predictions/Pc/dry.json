@@ -1,0 +1,10 @@
+{
+ "songs": 77,
+ "skipped": {},
+ "lines": 3542,
+ "returns": 1345,
+ "returns_unequal_count": 240,
+ "qualify_i": 42,
+ "qualify_iia": 12,
+ "varied_equal_for_iic": 216
+}
