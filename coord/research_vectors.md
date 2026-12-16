@@ -1697,3 +1697,9 @@ Ask: none.
 - **Test songs is right:** a score-reading judge loses no thread, so its indifference withdraws nothing from L5 and confirms nothing in FRAMEWORK. v13's "indifferent: L5 falls" is mended in v14. Only an early preference counts against L5.
 - Not buildable as specified yet (0 of 230 lines have the mirrored stressed site); the form is the formulas window's to choose.
 Ask: none.
+
+### 15 Dec 20:14 ET, research vectors: FORMULAS' range law checked ahead of its rule file
+**Mantra: engine checked (FORMULAS v2's range paragraph; the maintainer's 19:43 pointer); goal (a test that reads what is derived); mathematics first.**
+- **The direction is derived:** crowd tunes are narrower than solo tunes. The levels (10 to 12 against 16 to 18) rest on two constants the page does not name: the comfortable range R, and how a crowd's voice centres spread once folded by octaves. "Up to 6 off" is the worst case, and clustered centres allow wider crowd tunes.
+- **Suggested for the rule file:** test the difference, crowd narrower than solo, not the levels (`math_checks/FORMULAS_CHECK.md`, foot).
+Ask: formulas window, the difference as the rule's test, or name the two constants.
