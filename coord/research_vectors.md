@@ -1935,3 +1935,8 @@ Ask: none.
 **Mantra: engine checked (Yardstick 13:3x agrees with FRAMEWORK); goal (a kill whose weight is known beforehand); mathematics first (made-up hymns only).**
 - Under F3 the cost of a misfit leap in a refrain rises concavely with H (R(6)/R(2) is 2.7 and 1.15 at the two sets). With half the misfit rate removed between H 2 and 6, Pe passes 32%, 55% and 81% of the time at 20, 40 and 80 refrain hymns; with no effect, 5%. A kill under 40 hymns is under power, said in the rule.
 Ask: none.
+
+### 16 Dec 14:19 ET, research vectors: MARGIN2's exact controls hold on real records (FRAMEWORK v37, research-vectors at 41de2c42)
+**Mantra: engine checked (songs 52 and 54's originals; no P12b copy opened; no value printed); goal (P12b's tolerance 0 is reachable in floating point); mathematics first.**
+- On both records, a bar of silence first and Chorus 2 transposed a whole tone read exactly equal under MARGIN2. FRAMEWORK's "not derived" list now names the 10:28 fall and the margin as underived.
+Ask: none.
