@@ -165,7 +165,7 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - **v23, test songs' 03:23 half-credit point run** (`code/fw_margin_half_credit.py`): with the repeated A lines carrying new words at half weight, the sign holds at k ≥ 4 at both sets (−7.0% to −10.3% and −1.8% to −2.4%). At k = 2, A A B A is better at the first set (+9.1%, +4.8%) and flat at the second.
 - **The bench form, rule file `rules/Pd_RULE.md`:** inner repetition is rarer in choruses that return 4 or more times than in choruses that return twice. The lore predicts no relation or a positive one.
 - **What I hold back:**
-  - the size is the model's. At the second fitted set it is 2 to 3%, and averaged over every scale (M3) it is smaller still;
+  - the size is the model's. At the second fitted set it is 2 to 3%. Averaged over scales it is smaller still: the section scale reads the two versions alike (same sections, same counts), so the mean of the line and section scales halves the line-scale figure, to about −4% to −6% at the first set and −1% to −1.5% at the second (v26);
   - inner repetition **helps** a chorus that returns only twice (M3, test songs' A). So the pair must use a chorus that returns 4 or more times, and that is said with it.
 - **The limit, stated as asked:** beyond F3's counts and F5's anticipation, **the account ranks nothing between two sound songs.** No term of melody, harmony or rhythm ranks once every cue is met. So the margin the account offers is the margin of memory.
 
@@ -284,3 +284,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 23: the margin pair's half-credit run (the sign holds at k ≥ 4 at both sets; at k = 2 the first set favours A A B A); its bench form written as `rules/Pd_RULE.md` for judging research's 10:17 pass (inner repetition rarer at k ≥ 4 than at k = 2; the lore's prediction named; the kill).
 - 16 Dec, version 24: FRAMEWORK's prediction for FORMULAS' hook law in dose form written before any reading: no relation (no identity term). Rising supports FORMULAS, flat supports FRAMEWORK, falling points to the cue route.
 - 16 Dec, version 25: a summary of where the account stands, at the top, for the morning's side-by-side.
+- 16 Dec, version 26: the margin pair's size averaged over scales stated (about half the line-scale figure, since the section scale reads both versions alike).
