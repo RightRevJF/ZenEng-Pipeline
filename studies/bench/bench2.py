@@ -103,6 +103,8 @@ def main():
     # ---- the songs, B2 and B4 ----
     t1 = json.load(open(os.path.join(REF, "studies/framework/degraded/MANIFEST.json")))
     pr = json.load(open(os.path.join(REF, "studies/framework/probes/MANIFEST.json")))
+    for root, man in getattr(RD, "PROBE_MANIFESTS", []):      # BENCH.md, third amendment (16 Dec, P11): a further manifest at a stated commit
+        pr += [dict(e, _root=root) for e in json.load(open(os.path.join(root, man)))]
     ours = collections.OrderedDict()
     for e in t1:
         if not e["song"].startswith("real"): ours.setdefault(e["song"], e["source"].replace("luthier-v8-stage1:", ""))
@@ -110,8 +112,8 @@ def main():
         if src == "t1":
             e = next((e for e in t1 if e["song"] == song and e["kind"] == kind and e["strength"] == s and e["file"]), None)
         else:
-            e = next((e for e in pr if e["song"] == song and e["probe"] == kind and e["strength"] == s and e["made"] and e["file"]), None)
-        return None if e is None else os.path.join(REF, e["file"])
+            e = next((e for e in pr if e["song"] == song and e.get("probe") == kind and e.get("strength") == s and e.get("made") and e.get("file")), None)
+        return None if e is None else os.path.join(e.get("_root", REF), e["file"])
     orig = {s: costs(analyse(os.path.join(REF, src))) for s, src in ours.items()}
     extra = {}
     if hasattr(RD, "final_length"):

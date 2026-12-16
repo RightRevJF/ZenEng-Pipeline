@@ -1,0 +1,195 @@
+{
+ "reading": "p11",
+ "dry": true,
+ "pin": "803a4bb6",
+ "K": 2,
+ "alpha": 0.025,
+ "channels": [
+  "STRESS_BEAT",
+  "FIT2"
+ ],
+ "of_record": "STRESS_BEAT",
+ "B1": {
+  "1": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "2": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "3": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "8": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "16": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "17": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "18": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "18b": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "19": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "20": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  },
+  "21": {
+   "set_aside": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "kept": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  }
+ },
+ "extra": {},
+ "B2": {
+  "STRESS_BEAT": {
+   "pairs": 6,
+   "readable": 6,
+   "controls": 6,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song76"
+   ]
+  },
+  "FIT2": {
+   "pairs": 6,
+   "readable": 6,
+   "controls": 6,
+   "songs": [
+    "gardener_V3",
+    "gardener_original",
+    "song52",
+    "song54",
+    "song55",
+    "song76"
+   ]
+  }
+ },
+ "B4": {
+  "songs": [
+   "song52",
+   "song54",
+   "song55",
+   "song70",
+   "song76",
+   "gardener_V3",
+   "gardener_original"
+  ],
+  "readable": {
+   "song52": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "song54": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "song55": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "song70": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "song76": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "gardener_V3": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   },
+   "gardener_original": {
+    "STRESS_BEAT": true,
+    "FIT2": true
+   }
+  }
+ },
+ "B3": "not read (the reading makes no claim on arousal)"
+}

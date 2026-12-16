@@ -1,0 +1,14 @@
+song52 P11_stress_swap {('lead', '#', 'on'): 8} OK
+song52 P11_ctrl {('lead', '#', 'midi'): 14} OK
+song54 P11_stress_swap {('lead', '#', 'on'): 38} OK
+song54 P11_ctrl {('lead', '#', 'midi'): 28} OK
+song55 P11_stress_swap {('lead', '#', 'on'): 32} OK
+song55 P11_ctrl {('lead', '#', 'midi'): 22} OK
+song70 not made
+song76 P11_stress_swap {('melody', 'notes', '#', 'on'): 44} OK
+song76 P11_ctrl {('melody', 'notes', '#', 'midi'): 32} OK
+gardener_V3 P11_stress_swap {('melody', 'notes', '#', 'on'): 12} OK
+gardener_V3 P11_ctrl {('melody', 'notes', '#', 'midi'): 8} OK
+gardener_original P11_stress_swap {('melody', 'notes', '#', 'on'): 16} OK
+gardener_original P11_ctrl {('melody', 'notes', '#', 'midi'): 10} OK
+ALL OK
