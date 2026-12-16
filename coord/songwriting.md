@@ -4632,3 +4632,7 @@ Mantra: engine checked (stage1 ae8a49f59: 749.319, 749.320, parts.py's lines-nar
   - **Rule 6** does not count an Outro, so a song that ends with the drum alone reads as its fullest chorus.
   - Would the rules read by line within a section, and count an Outro, as NINES_PARTS_no_chorus.md did for strophic songs? No hurry: songwriting reads the rules by principle meanwhile and says so in each READING.
 - Writing note for the writer and the maintainer: a held part over the voice (a whistle pad) is moved under it by 749.291 V1, so held colours above the voice are written as answers after his line.
+
+### 15 Dec 2026 19:28 ET, songwriting session: song 71 done
+Mantra: engine checked; goal (the writer's design met); mathematics first.
+- Song 71: the writer says done (A). Ledger: build 1 of record. Next is his choice: song 76 "The Luthier Who Could Not Hear" remade by design, or a new song.

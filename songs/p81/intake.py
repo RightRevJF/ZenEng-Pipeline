@@ -39,3 +39,5 @@ LOG.append({"when": "2026-12-15 19:23 ET", "q": "Design 6, the band: A fingerpic
 STATUS = "design route: designs 1-6 taken (A each); building"
 LOG.append({"when": "2026-12-15 19:28 ET", "what": "build and delivery", "done": "Build 1 (design route, 1,000; 909 living): every must met (READING_build1.md). Delivered: full score, parts, Nashville chart, songbook."})
 STATUS = "delivered (build 1 of record); awaiting the writer's word"
+LOG.append({"when": "2026-12-15 19:28 ET (stamp as sent)", "q": "After build 1: A call it done and pick the next song (Recommended); B fiddle and whistle back in the bridge's build-back too; C 'farthest' held a full beat", "answer": "A", "done": "Song 71 is done."})
+STATUS = "done (design route, build 1 of record)"
