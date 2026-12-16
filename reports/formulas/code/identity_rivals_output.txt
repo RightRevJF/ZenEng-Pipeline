@@ -1,0 +1,22 @@
+Made-up songs only. Bits are generic prices, the same for every song. Nothing here is evidence about music.
+
+song                                                       R1 own law  (loose)  R2 margin  R3 belong  (share)  R4 walls (syms)
+LOOP (one line, eight times)                                     26.7      0.0       26.7        0.0     0.00       7.0      1
+MEDLEY (eight unrelated lines)                                   12.3    153.8      118.2       20.6     0.12       0.0      0
+PAIRS (A A B B C C D D, unrelated)                               88.4      0.0       84.4       25.4     0.27      55.0      1
+VARIANTS (one line and seven near copies)                        13.3    124.7      136.7       81.6     0.43      62.0      2
+ORGANISM (three seeds, turned and joined)                        32.0     12.3       96.1       80.9     0.62     208.2      4
+ORGANISM 2 (the same plan, other seeds)                          36.0      9.3      115.4      106.5     0.78     214.0      3
+NOISE (eight wild unrelated lines)                               28.3    384.8      441.4       56.7     0.13       0.0      0
+CLONE of ORGANISM (a few notes changed)                          32.0     46.4       23.7       88.8     0.45     235.5      4
+CHIMERA (ORGANISM with foreign bridge and a chorus line)         61.7     40.0       52.4       37.8     0.26     140.1      4
+STOCK (stock phrases in a private order, with returns)           64.7      0.0       16.5       60.0     0.63      74.0      2
+
+R2 is historical: ORGANISM's margin before any copy of it exists is 96.1 bits; once its clone is in the repertoire, 0.0.
+The whole song played twice over: R1 47.4 against 32.0 (matter heard once becomes matter heard twice); R3 share 0.65 against 0.65 ; R4 347.5 against 208.2
+Every song is read from its moves, so a transposed copy reads exactly the same under all four.
+
+The clone test in small (20 random starts each, pushed 60 single-move changes uphill on one measure):
+  R1 own law          : measure    2.3 ->   12.4;  distinct lines left, mean 6.0 of 6;  pairs of songs sharing any 4-move stretch: 81 of 190 before, 37 after
+  R3 belonging (bits) : measure    4.9 ->   24.6;  distinct lines left, mean 6.0 of 6;  pairs of songs sharing any 4-move stretch: 65 of 190 before, 38 after
+  R4 walls            : measure    0.0 ->    7.6;  distinct lines left, mean 6.0 of 6;  pairs of songs sharing any 4-move stretch: 83 of 190 before, 39 after
