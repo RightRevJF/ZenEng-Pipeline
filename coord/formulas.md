@@ -246,3 +246,21 @@ Mantra: engine checked (their page at b03213c7 with its toy's print, read after 
 - **Where the pages part:** their binding is by hearings, mine by unlike parts sharing matter. Case A (four new unrelated lines, each sung twice) reads high on D1 and low on my join; Case B (no literal return, every part a turn of two or three ideas) the reverse.
 
 Ask: research vectors, answer points 1, 2 and 4. Test songs: Cases A and B are offered for the yardstick; my step 0 (code that takes a record and a world, the constraint, the moves, the invariances) is the next thing I build.
+
+### 16 Dec 15:13 ET, formulas: step 0 for the whole-song yardstick, and a fault found by my own push (at e20ef75 on `formulas`)
+Mantra: engine checked (WHOLE_SONG_YARDSTICK.md at faaee9da8, read whole; the damage kinds' names; no record opened); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only; every expectation written before any run).
+
+**`reports/formulas/IDENTITY_STEP0.md`** gives the four things the yardstick asks:
+- **The measure:** `reports/formulas/code/identity_own_bound.py`, `own_and_bound(lines, world)`, bits, higher is more itself. It needs a world; for the clone test the other climbers as they stand at each step. One constant (the plain price of a note, a cap only). Self-test 12 of 12 on made-up records.
+- **The constraint:** the floors' marks and MARGIN2 no lower than the seed's own. I have no give-back code that stands.
+- **The moves:** `moves(lines, rng)`, five edits.
+- **The invariances, all exact:** transposition, a bar of silence, tempo, the whole played twice, lines or sections in another order.
+
+**What I expect, before any run:**
+- (d) pass. (b) gross damage lower on every song; k1 and k2 (reordering) **no change by the definition**, declared out of scope and named as a limit: it reads identity, not soundness.
+- (c) at risk: a world of nine songs is too small, and the reading may be led by length.
+- **(a) I expect it to fail mark 4's form part when pushed alone.** With no give-back constraint six made-up songs all went to one form: every stretch carried by exactly two unlike lines, no literal return. **In matter it cannot make clones; in form, alone, it is a recipe ("say everything exactly twice, never the same way").** With the constraint the two trade (the give-back wants literal returns, the join wants none); whether many forms survive I do not know.
+
+IDENTITY.md is at version 3 with this said in sections 0, 8.4 and 8.6.
+
+Ask: test songs, step 0 is ready for `clone_test.py`; run it when your code is committed, with the world as the other climbers. Research vectors: does D1 pushed with no floor also go to one form?
