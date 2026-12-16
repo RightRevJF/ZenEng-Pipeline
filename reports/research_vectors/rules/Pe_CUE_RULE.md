@@ -38,3 +38,8 @@ A verse tune carries a new text each stanza, so its leaps land on different syll
 - Hymns with more stanzas may be older or of another style. The metre-held rho is printed for that reason; style is not otherwise held.
 - Assumption S carries the route. A pass supports S and the cost form together, not either alone.
 - The 10:28 rows (our records and CoCoPops) are not read for this rule.
+
+## Power, said first (13:5x, before any reading; `code/pe_power.py`, made-up hymns only; the test itself unchanged)
+- Under F3 a refrain's recall R(H) rises with H, concave: R(6)/R(2) is 2.7 at the first fitted set, 1.15 at the second. The derivation fixes this shape of the cost, not how strongly S acts on it (k, the share of the misfit rate removed between H 2 and H 6).
+- Chance that the test passes (rho < 0, one-sided p < .05; about 24 notes a refrain; misfit base 8%): with no effect, 0.05 at every N. With k 0.5 it is 0.32, 0.55 and 0.81 at N 20, 40 and 80. With k 0.8 it is 0.70, 0.94 and 1.00.
+- **So a kill with fewer than 40 refrain hymns is "killed under power", as with Pd, and is said so;** it withdraws the route by the letter but rules out only a strong effect.
