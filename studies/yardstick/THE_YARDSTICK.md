@@ -108,3 +108,19 @@ Read from the held, spent records only. The rule was written in the script befor
   - "Together": both on line a.
   - "Apart": one on line a and one on line b. Which line takes which fault is set by a seeded coin.
   - The judge must have passed rungs 4 and 5 first, so that it is shown to see each fault alone.
+
+## Where every pair stands, 16 Dec 05:0x (for the morning briefing)
+| pair | what it tests | records | waits on |
+|---|---|---|---|
+| **pair 1** (song 78, tune shuffled in every bar) | the judge reads the file at all (a gate) | made (the maintainer) | the writer's answer, two chats, A and B swapped |
+| **pair 2** (identical versions) | the judge does not invent | to be made: one record twice | after pair 1 |
+| **rungs 4 and 5** (a line's end cut; a stress off the beat) | the judge sees each single fault | rung 5's fault (P11 swap) passed B2; copies on six songs in `studies/framework/probes/` (made under P11 without the word rule) | built as judge pairs once pairs 1 and 2 pass, under late v7's word rule |
+| **S1** (song ends on its bridge) | a structural rung | songs 52, 58, 66 named | built once pairs 1 and 2 pass |
+| **S2** (a section's lines scrambled) | a finer structural rung | songs 54, 55, 60 named | the same |
+| **the hook crossing** (FORMULAS 8.3; first margin law) | bold kept lines; the gain follows hearings | **none built.** Three levels per song (heard once, 2 to 3 times, most); the leap on a stressed or held syllable with FIT_ACCENT equal | a rule file and a builder (mine, when asked), after my 03:23 check |
+| **A B C D against A A B A** (second margin law) | memory's count: inner repetition past n\* | none built; only choruses heard 4+ times (sign holds at half credit there) | a builder; and Pd's bench reading at 10:17 says whether writers lean this way |
+| **Z** (two faults together or apart) | the cues' independence | **4 pairs** (54, 55, 61, 76), key `KEY_Z.json` | 6 more from new songs' first records (pilot of 10) |
+| **late is cheaper** | L5's thread | **2 pairs** (61, 66), key `KEY_LATE.json` | 8 more from new songs' first records (pilot of 10) |
+| span and bridge pairs | CARRY's order; the fitted constants | templates only | dropped unless asked for again (PROTOCOL 03:06) |
+
+**What is built and waiting:** pair 1, Z's four, late's two. **What blocks everything:** pair 1's answer. **What the margin laws need from me next:** a builder for the hook crossing at three levels, and one for A B C D. Each needs its rule written first. None can reach a pilot of 10 from the ten usable records alone.

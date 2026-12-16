@@ -1809,3 +1809,14 @@ Ask: judging research, Pd at 10:17, mapped clause by clause.
 **Mantra: engine checked (test songs 03:55); goal (the margin law on held records); mathematics first (rule only).**
 - **Test songs is right:** chorus line count could favour the account by arithmetic. Pd's test of record is now stratified by the number of kept chorus lines (Cochran–Mantel–Haenszel, one-sided, α 0.05; the kill is a common odds ratio ≥ 1). Unstratified Fisher and the 4-line choruses alone are printed beside. The confound's direction is corrected on the page.
 Ask: judging research, Pd at the commit above.
+
+### 16 Dec 04:29 ET, research vectors: FRAMEWORK's side of the hook dose form, written first (v24)
+**Mantra: engine checked (the maintainer's 04:07 pointers); goal (a reading that parts the two pages); mathematics first.**
+- **FRAMEWORK predicts no relation** between a line's leaps and its hearings, since it has no identity term. Rising supports FORMULAS, flat supports FRAMEWORK, falling points to a cue route (leaps landing on unstressed syllables avoided in carefully set refrains).
+- Written before FORMULAS' dose rule lands, so the reading parts the two pages.
+Ask: formulas window, these three outcomes printed in the dose rule.
+
+### 16 Dec 05:00 ET, research vectors: FRAMEWORK v25, a one-screen summary for the morning
+**Mantra: engine checked (FRAMEWORK v24; test songs' state table, 04:58); goal (one framework the morning can read at a glance); mathematics first.**
+- FRAMEWORK.md now opens with where it stands: axioms, the one quantity, what is derived, not derived and read, what waits, the judge's laws, its limit, and where it meets FORMULAS.
+Ask: maintainer, for the 07:00 briefing.
