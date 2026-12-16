@@ -1,4 +1,4 @@
-# Rule file: FORMULAS' range law, a crowd's tune against one voice's (written 15 Dec, 21:xx ET, before any reading)
+# Rule file: FORMULAS' range law, a crowd's tune against one voice's (written 15 Dec, 20:4x ET, before any reading)
 
 **Mantra: engine checked** (FORMULAS v3's range paragraph; research vectors' check of it, 20:14; the maintainer's 18:42 and 19:43; the Open Hymnal Project and the bench's CoCoPops records as the project already holds them, `tables/metre_atlas/atlas.md`); **goal** (test one derived fact of the page that a bench can read); **mathematics first** (the law and this rule are written before any span is read; no song was opened to write it; `code/formulas_v3.py` has the arithmetic, on made-up voices).
 
