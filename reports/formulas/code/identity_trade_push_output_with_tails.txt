@@ -1,0 +1,27 @@
+
+no constraint
+  seed form (6, 4, 2)  I    5.7  G 0.82   ->   end form (3, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  157.9  G 0.62
+  seed form (3, 3, 2, 2, 1, 1)  I   13.6  G 0.47   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  256.8  G 0.17
+  seed form (4, 4, 2, 2)  I    2.0  G 0.75   ->   end form (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  213.8  G 0.72
+  seed form (3, 3, 3, 3)  I    5.5  G 1.00   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  227.6  G 0.67
+  seed form (4, 2, 2, 2, 2)  I   16.5  G 0.33   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  217.6  G 0.48
+  seed form (4, 4, 1, 1, 1, 1)  I    5.7  G 0.38   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  189.5  G 0.48
+  different end forms: 3 of 6
+
+G no lower than 0.9 of the seed's own
+  seed form (6, 4, 2)  I    5.7  G 0.82   ->   end form (4, 2, 1, 1, 1, 1, 1, 1)  I  143.2  G 0.75
+  seed form (3, 3, 2, 2, 1, 1)  I   13.6  G 0.47   ->   end form (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  200.7  G 0.65
+  seed form (4, 4, 2, 2)  I    2.0  G 0.75   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  239.2  G 0.68
+  seed form (3, 3, 3, 3)  I    5.5  G 1.00   ->   end form (2, 2, 1, 1, 1, 1, 1, 1, 1, 1)  I  205.7  G 0.90
+  seed form (4, 2, 2, 2, 2)  I   16.5  G 0.33   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  217.6  G 0.48
+  seed form (4, 4, 1, 1, 1, 1)  I    5.7  G 0.38   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  192.1  G 0.43
+  different end forms: 4 of 6
+
+G no lower than the seed's own
+  seed form (6, 4, 2)  I    5.7  G 0.82   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  167.8  G 0.82
+  seed form (3, 3, 2, 2, 1, 1)  I   13.6  G 0.47   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  240.1  G 0.56
+  seed form (4, 4, 2, 2)  I    2.0  G 0.75   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  213.3  G 0.77
+  seed form (3, 3, 3, 3)  I    5.5  G 1.00   ->   end form (3, 2, 2, 1, 1, 1, 1, 1)  I  156.5  G 1.00
+  seed form (4, 2, 2, 2, 2)  I   16.5  G 0.33   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  217.6  G 0.48
+  seed form (4, 4, 1, 1, 1, 1)  I    5.7  G 0.38   ->   end form (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  I  192.1  G 0.43
+  different end forms: 2 of 6

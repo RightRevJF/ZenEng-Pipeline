@@ -27,7 +27,12 @@
 - **It has no shortest-stretch constant.** It says a song has identity where it quotes itself at greater length than the world quotes it.
 - **Its known weaknesses:** counted once, it does not notice the loss of one of three carriers of an idea. **And pushed with no give-back constraint it drives every made-up song to one form** (everything said exactly twice, never the same way). In matter it cannot make clones; in form, alone, it is a recipe. Sections 8.4 and 8.6.
 
-**My own view, kept apart from the definitions:** the join is the one I would work on. I do not claim it is right, and nothing here has been read on a song.
+**Where it stands after the clone test and my own push (version 4, sections 8.9 and 8.10):**
+- **Standing:** as a reading of what a song is made of. In matter it makes no clones (test songs' marks 1, 2 and 5).
+- **Failed:** as a thing to push songs up. Alone, and under the one give-back I could write for it, it strips every literal return and ends in one form. **The claim that it is P as one quantity (8.3) is withdrawn, and 8.8's many forms are a count on paper.**
+- **Derived from the failure (8.10):** no measure of a song's matter can leave form free. Form is the walk; matter is the graph the walk is on. A measure of the graph, pushed at a fixed length, always thins the walk.
+
+**My own view, kept apart from the definitions:** the join is worth keeping as the engine's check on whether it is writing one song many times. It is not the margin. Nothing here has been read on a song.
 
 ## 1. What the project already holds on identity (mantra 1)
 
@@ -168,7 +173,9 @@ With the song's parts u₁…uₙ (each distinct part once) and the world W:
 - **A way to compute it with no shortest-stretch constant** (`code/identity_match.py`): a move lying in a stretch of length L found in a pool of N moves costs log₂N / L bits, or its plain price if that is less. The world is the larger pool, so its pointer is dearer. A move adds to I when the song's other parts explain it more cheaply than the world does.
 - **So: a song has identity where it quotes itself at greater length than the world quotes it.**
 
-### 8.3 Where it comes from: P, as one quantity
+### 8.3 Where it comes from: P, as one quantity (WITHDRAWN 16 Dec, see 8.9)
+**Withdrawn.** The step "a bit that lies in two unlike parts can be recovered, so bound is given back" makes a literal return worth nothing. Pushed, that gives songs with no literal return at all, against the plainest large fact of music. Bound is not given back. The text below is kept as the record.
+
 FORMULAS' principle P: a song is the most particular thing that can still be given back.
 - *Particular* means: not to be had from the other songs. That is "own".
 - *Given back* means: recoverable. A bit that lies in two unlike parts of a song can be recovered from the song itself; a bit said once cannot. That is "bound".
@@ -224,6 +231,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 | 6, 2, 4 | 12 | 20 | (3,3,3,1,1,1) … (2,2,2,2,2,2) |
 | 6, 3, 4 | 8 | 18 | (3,3,1,1) … eight lines once each |
 
+- **REGRADED 16 Dec (8.9): a count on paper and nothing more.** In a push under a figure-scale floor five of six made-up songs went to one form. The sentence that follows stands only for forms of one and the same exposure for every idea.
 - **So under the trade the form is not pinned.** Refrain forms (some lines heard three times, linked by lines heard once), chains (every line twice) and through-written forms all tie, and their number grows fast with the number of ideas. That is the order's condition 3, met on paper.
 - **One thing every admissible form shares:** no line is heard as often as its ideas' whole exposure. **What a much-returned line carries must also appear, altered, somewhere else in the song.** This is a consequence of the definition, not a rule offered for the bench.
 - **What this does not earn.** It rests on the assumption above, which nothing has tested. It stands close to FORMULAS' section 8, whose dose form the bench killed; it does not claim that form's sign (nothing here says bolder lines are heard more), and it is not that form mended. If exposure does not add across unlike carriers, the count is void.
@@ -244,11 +252,42 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 - **If that is what happens it is the weak sense of "more than one best answer"**: the push stops on the boundary wherever it started. It would not show that form follows from content.
 - If all six go to one form under the floor too, 8.8's many forms are a count on paper and nothing more.
 
+**Result (`code/identity_trade_push_output_with_tails.txt`; a sixth move, two lines exchanging endings, was added first, because without it no single move puts one figure whole into two unlike lines; the run without it is kept beside):**
+
+| Floor | Songs ending with every line distinct | Different end forms |
+|---|---|---|
+| none | 3 of 6, the rest nearly | 3 of 6 |
+| 0.9 of the seed's own | 3 of 6, the rest nearly | 4 of 6 |
+| the seed's own | **5 of 6** | 2 of 6 |
+
+- **The push moved, so the run is not void.** The constraint did its work of letting a song move.
+- **My expectation was wrong.** I expected ends near the forms they began with. Instead the floor did not protect a single literal return: an unlike line that carries a figure gives it the same exposure as a return does, and adds matter besides.
+- **The one song that kept returns** was the one whose floor was total (every note of matter at exposure 3 or more). That is 8.8's own condition, and it is one song.
+- **By the sentence committed before the run: 8.8's many forms are a count on paper and nothing more.** 8.3 is withdrawn with it.
+
+### 8.10 What the failure shows: form is the walk, matter is the graph
+**The picture.** Take a song's stretches at the length where they stop being found in the world (8.5). Draw each as a point and each next note as an arrow. The song is then a walk on a small graph of its own.
+- A loop is one ring. Unrelated lines are one path. A song whose unlike lines share figures is a graph with joins and forks.
+- **The graph is what the song is made of. The walk is its form:** how often each arrow is taken, and in what order.
+- The join of 8.2 reads the graph only: own arrows that more than one line passes along. It never reads the walk. That is why it is blind to order and to the number of hearings (8.4 (5)).
+
+**The lemma (why form collapsed, for my measure and for any like it).** Let I depend on a song only through its set of distinct parts, and let it never fall when a literal return is replaced by a new part made of matter the song already has. Then at a fixed length I is greatest when no part returns. If the constraint counts a figure's hearings wherever it lies, the replacement does not lower the constraint either, and the same holds under it.
+- **So no measure of a song's matter can leave its form free, and none can explain a literal return.** This is stronger than "the join failed": it says where not to look.
+- **Two doors remain, and only two.** Either identity itself must grow at a literal return, or the give-back must value a literal return above an unlike line carrying the same figure.
+  - *Door 1* was research vectors' D1 (identity as what is held). It failed the same test: new matter names more than a return does.
+  - *Door 2* needs a cost that unlike carriers have and returns lack. One candidate comes from the graph itself: **every figure shared by two unlike lines ends in a fork, and at a fork the singer must know which way to go.** A literal return has no fork inside it. I have not worked this, and I do not offer it as a law.
+
+**The order of sections, bounded (research vectors' question of 15:25).**
+- A song is its graph and its walk, so its information is the graph's plus the walk's. The walk's part is at most log₂ of the number of ways to order the parts: n! ÷ (h₁! h₂! …).
+- For ten sections of four kinds (4, 3, 2, 1): **13.6 bits.** For thirty lines of eight kinds: 72 bits. The matter of such a song is several hundred.
+- And a few orders are common to most songs, so little of even that is own.
+- **So identity is nearly blind to order by count, not by choice;** what order does, it does to the give-back (spacing), and both pages are right about their own term. The fork between them is not one.
+
 ## 9. Next (no rule is owed, and none is written)
-1. A count that sees damage without multiplying near copies, or a proof that none exists without a free choice.
-2. Near returns: "the same thing, varied" as one thing, with the allowed turns stated beforehand and no free constant.
-3. The join across streams (tune with words), where 8.5 says identity in a large world must sit.
-4. Check research vectors' definitions when they are posted.
+1. Door 2 worked as mathematics: the cost of a fork on a song's own graph, and whether it gives a literal return its worth without a new constant.
+2. Whether the walk has an identity of its own beyond the 14 to 72 bits counted above.
+3. Near returns, and the join across streams (8.5), for the join as a reading of matter.
+4. Check research vectors' section 10 onward as it moves.
 
 ## Sources
 - Checked by search this turn: Fine and Wilf 1965, *Proceedings of the American Mathematical Society* 16, 109 to 114 (the periodicity lemma); Tononi, Sporns and Edelman 1994, *PNAS* 91(11), 5033 to 5037; Gell-Mann and Lloyd, "Effective complexity" (Santa Fe Institute working paper; book chapter 2004).
@@ -257,6 +296,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 4: the clone test's reading recorded (alone, the join fails marks 3 and 4); a push under a figure-scale floor, expectation committed first, went against me; **8.3 withdrawn, 8.8 regraded to a count on paper**; 8.10 added (form is the walk, matter is the graph; the lemma; the order of sections bounded). A sixth move (two lines exchanging endings) added to the code, said.
 - 16 Dec 2026, version 3, added 8.8: a count of the forms that tie under the trade with give-back (on one stated assumption).
 - 16 Dec 2026, version 3: the join as code that takes a record and a world, with its moves and invariances (`IDENTITY_STEP0.md`); an unconstrained push shows it is a recipe of form when alone, said in section 0, 8.4 and 8.6. Section 0's pointer to the faults corrected from 9.6 to 8.6.
 - 16 Dec 2026, version 2: the join (section 8), its lemmas, its scale and its faults. **A fault of version 1's arithmetic mended:** the cover of a line took the longest stretch first and let it block shorter ones, so a larger pool could explain less. Now a move is explained if any found stretch covers it. Section 4's R2 and R3 columns changed (the organism's belonging 0.62 to 0.88, the chimera's 0.26 to 0.33, the clone's margin 24 to 18, the stock song's 17 to 0); no ordering in section 4 changed.

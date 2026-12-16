@@ -10,13 +10,13 @@ made-up organism in a world of 40 made-up songs: I 88.5 bits, share 0.146, SELF 
   pass  one line eight times: zero
   pass  four unrelated lines each twice (Case A): far below the organism: 9.1
   pass  no literal return, every line a turn of three ideas (Case B): high: 88.1
-  pass  200 random moves leave a readable record: I 182.5, line types 11
+  pass  200 random moves leave a readable record: I 175.6, line types 7
 12 of 12 checks pass (made-up records only; nothing here is evidence about music)
 
 Printed, not judged: where an uphill push with no give-back constraint takes six made-up songs (120 steps, best of 12 moves)
-  song 0: I   21.7 ->  283.6;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 9.3;  WORLD 2.1 -> 1.9
-  song 1: I    8.2 ->  252.4;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 7.9;  WORLD 2.2 -> 2.1
-  song 2: I   20.9 ->  284.3;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 8.3;  WORLD 2.2 -> 1.9
-  song 3: I   12.0 ->  276.9;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 9.5;  WORLD 2.0 -> 1.9
-  song 4: I   17.9 ->  280.6;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 9.5;  WORLD 2.1 -> 1.9
-  song 5: I   10.1 ->  282.4;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 9.2;  WORLD 2.2 -> 2.0
+  song 0: I   21.7 ->  485.5;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 19.2;  WORLD 2.1 -> 2.2
+  song 1: I    8.2 ->  306.0;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 11.5;  WORLD 2.2 -> 2.2
+  song 2: I   20.9 ->  331.3;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 12.1;  WORLD 2.2 -> 1.9
+  song 3: I   12.0 ->  539.7;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 11.5;  WORLD 2.0 -> 1.8
+  song 4: I   17.9 ->  373.3;  line types 8 -> 10 of 10 lines;  SELF 1.0 -> 12.7;  WORLD 2.1 -> 2.0
+  song 5: I   10.1 ->  294.9;  line types 8 -> 10 of 10 lines;  SELF 0.9 -> 9.9;  WORLD 2.2 -> 2.0

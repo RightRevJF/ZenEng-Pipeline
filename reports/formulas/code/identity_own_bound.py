@@ -141,9 +141,10 @@ def form_of(lines):
 
 # ---------------------------------------------------------------- the moves a writer may make (yardstick step 0.3)
 def moves(lines, rng):
-    """one edit x -> x': the definition's own principle allows any of these"""
+    """one edit x -> x': the definition's own principle allows any of these (six kinds; "tails" added after the first
+    clone test, said in coord/formulas.md, because without it no single move puts one figure in two unlike lines whole)"""
     x = [list(ln) for ln in lines]
-    kind = rng.choice(("pitch", "lengths", "repeat", "vary", "swap"))
+    kind = rng.choice(("pitch", "lengths", "repeat", "vary", "swap", "tails"))
     i = rng.randrange(len(x))
     if kind == "pitch":                                    # one pitch moved by a step or two
         t = rng.randrange(len(x[i]))
@@ -165,6 +166,22 @@ def moves(lines, rng):
     elif kind == "swap" and len(x) > 1:                    # two lines change places
         j = rng.randrange(len(x))
         x[i], x[j] = x[j], x[i]
+    elif kind == "tails" and len(x) > 1:                   # two lines exchange their endings (added 16 Dec 16:5x: the
+        j = rng.randrange(len(x))                          # definition's own way of putting one figure in two unlike lines)
+        if j != i and len(x[i]) > 3 and len(x[j]) > 3:
+            ci, cj = rng.randrange(2, len(x[i]) - 1), rng.randrange(2, len(x[j]) - 1)
+
+            def rebuild(head, tail_src, cut_src):
+                out = list(head)
+                t = head[-1][0] + head[-1][1]
+                p = head[-1][2]
+                for k in range(cut_src, len(tail_src)):
+                    p += tail_src[k][2] - tail_src[k - 1][2]
+                    out.append((t, tail_src[k][1], p))
+                    t += tail_src[k][1]
+                return out
+            a, b = x[i], x[j]
+            x[i], x[j] = rebuild(a[:ci], b, cj), rebuild(b[:cj], a, ci)
     return x
 
 

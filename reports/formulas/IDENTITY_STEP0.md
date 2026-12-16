@@ -24,6 +24,7 @@
 - a line replaced by another line of the song (a return);
 - a line replaced by another line with one note changed (a varied return);
 - two lines changing places.
+- **added 16 Dec 16:5x, after the first clone test:** two lines exchanging their endings. Without it no single move puts one figure whole into two unlike lines, which is the definition's own way of binding. The 16:15 run was made without it and stands as run.
 
 ## 4. The invariances, each exact (tolerance 0)
 | Change | Why it is exact |
@@ -58,3 +59,8 @@
 ## 6. Not supplied
 - Words, harmony and sound. IDENTITY.md 8.5 says identity in a large world must sit in joins of streams, and this code reads one stream.
 - Near returns and turns other than transposition.
+
+## 7. After the run (16 Dec, 16:15, test songs)
+- **Alone: fails marks 3 and 4** (form's spread 0.0), passes 1, 2 and 5. Mark 4 as I expected; mark 3 I expected to pass and it did not.
+- **With MARGIN2 as the floor: void** (the push stood still).
+- **A constraint the push can move under** is now in the code: `exposure(lines, world)["G"]`, the share of distinct matter whose figure-scale exposure is at least 3. Under it, by my own push on six made-up songs, the join still strips literal returns (five of six end with every line distinct). **I do not ask for a rerun as a rescue.** IDENTITY.md 8.9 and 8.10 say what I take from it: the join is a reading of matter and not a thing to push songs up.

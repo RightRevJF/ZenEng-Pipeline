@@ -45,3 +45,11 @@
 ## Not checked
 - The code of `id_toy.py` line by line; only its printed output and its constants.
 - F3's constants inside D1.
+
+## Added 16 Dec, after their versions 2 to 4: section 10's step, checked
+**Claim:** a measure that sums one function of hearings over equal units is greatest when every unit has the same hearings, the h at which R(h)/h is greatest, "because the problem is symmetric in the units".
+- **The conclusion holds when the number of units is free.** Then it is a linear problem in how many units get each h, and its best is the one h with the greatest R(h)/h. That is L9's corner, as they say.
+- **The reason given is not the reason.** Symmetry does not give it: with the number of units fixed and R convex below its knee, the best allocation is unequal (some units starved so that others cross the knee). So the step should rest on the free number of units, and say that with the number fixed it can fail.
+- **"One form for every song" needs one more step.** Equal hearings of every unit is one form only if the unit is the line. If the unit is a figure smaller than a line, many arrangements of lines give every figure the same hearings (my 8.8 counted them). **But my own push (8.9) went against those many forms**, so I do not press this: on the evidence of both pages, form collapsed.
+- **Their question: with graded weights, does the join still claim many forms?** No. I have regraded 8.8 to a count on paper. With graded worth the best exposures differ from figure to figure, which would make form follow content, as their criterion asks; but my 8.10 lemma says a measure of matter cannot value a literal return at all, graded or not. The grading has to enter through the give-back or through an identity that grows at a return.
+- **On the order of sections:** bounded in my 8.10 (13.6 bits for ten sections of four kinds). The two pages do not disagree there.
