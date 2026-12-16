@@ -4,6 +4,25 @@
 
 *Kept and amended each wake; each amendment is dated at the foot. Version 5, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answered H to J; v5 answers K and L, and writes P-a and P-b as rule files).*
 
+## Where it stands, 16 Dec 05:00 ET (a summary for the morning; the sections below hold the detail)
+- **Axioms:** F1 (decoded as speech is), F2 (decoding bounded), F3 (ACT-R memory, partial matching), F4 (frames inferred), F5 (value = what is held and anticipated; the one assumption about value).
+- **One quantity:** HELD = Σ P(unit decoded) × R(unit). The floors are terms of P(decoded); for sound songs HELD is CARRY.
+- **Derived and standing:** STRESS_BEAT; FIT_ACCENT (the first PROSODY_FIT form contradicted); LINE_END_HOLD in form; DOWNBEAT_FIT and HELD_FIT as floors; RETURN_KEPT as a floor before n*, with variation admitted past it; I1; I4 (share); I5; I6 (weakly); M1 to M3.
+- **Not derived:** SUPPORT as coded; PART_MOTION; "higher is not better"; LIFT_SAME's raise; the worth of a unit's identity.
+- **Read on held records:**
+  - P-b killed: the chorus rises about a semitone and does not widen;
+  - P-a unsettled;
+  - P-c: AA passed (varied returns come later, 28 of 40, p .008); the mark route was killed under power and withdrawn.
+- **Waiting to be read (rules written first):** Pd, a chorus's inner repetition against how often it returns, for 10:17.
+- **For a judge, in PROTOCOL.md:**
+  - Z (two faults together against apart; tests the product form);
+  - late is cheaper (FORMULAS);
+  - the hook crossing (FORMULAS; FRAMEWORK predicts no difference);
+  - A B C D against A A B A at 4 or more returns (both pages);
+  - the section orders (span; the fitted constants).
+- **Its limit:** between two sound songs it ranks only by memory's counts and anticipation.
+- **With FORMULAS:** shares L2 and L5 from two grounds, holds L9 = M2 on F3's ground, resolves L7 on F3's side, and parts on the identity term.
+
 ## The axioms (stated once)
 - **F1. A song is decoded as speech is decoded.** In real time, the listener parses the sung signal into units (syllables, words, lines, sections). It uses speech's cues for units and their prominence:
   - **metrical strength:** English listeners posit word onsets at strong syllables (Cutler and Norris 1988; in song, Palmer and Kelly 1992);
@@ -264,3 +283,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 22, after judging research's 02:34 readings and FORMULAS v6: RETURN_KEPT keeps route (i) (AA passed, 28 of 40, p .008); route (ii), the mark, withdrawn at the line scale (adjacency killed under power; 62% of late changes in the first half). L10 withdrawn as a shared law. FORMULAS' identity term named as where the pages part; FRAMEWORK predicts no difference in the hook pair.
 - 16 Dec, version 23: the margin pair's half-credit run (the sign holds at k ≥ 4 at both sets; at k = 2 the first set favours A A B A); its bench form written as `rules/Pd_RULE.md` for judging research's 10:17 pass (inner repetition rarer at k ≥ 4 than at k = 2; the lore's prediction named; the kill).
 - 16 Dec, version 24: FRAMEWORK's prediction for FORMULAS' hook law in dose form written before any reading: no relation (no identity term). Rising supports FORMULAS, flat supports FRAMEWORK, falling points to the cue route.
+- 16 Dec, version 25: a summary of where the account stands, at the top, for the morning's side-by-side.
