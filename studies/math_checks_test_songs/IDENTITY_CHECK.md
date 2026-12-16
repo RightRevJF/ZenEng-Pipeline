@@ -144,3 +144,15 @@ clones kept out well above 0.95 among what is read.
   mended. Neither change alters NAMED's verdict.
 - Seen in passing: 278 of the 400 fresh songs meeting the stand-in floor are of the form VVVVV. The stand-in floor
   favours short forms. Said here so no one reads the form groups as the generator's own mix.
+
+### The whole floor (formulas), read (whole_floor_floor_output.txt; walk 150; amendment 18:2x in force before it ran)
+- **Not a pass, by one mark: (b).** Gross damage took 0.92 of passing seeds below the floor; the mark asks every one.
+  Missed is missed.
+- **Every other mark passes:** clones kept out 1.0; fresh songs pass 0.715 (not void); room 0.955; mark 4' passes
+  (quarters of returning lines 0.67 to 0.73); mark 5 with length held, none of 5 reaches 0.3 (plain, none either).
+- **My expectations were wrong:** 0.625 of seeds stand above it (I said under a quarter), and the reading is not void.
+- **A lean worth saying, inside the pass of mark 4':** songs with a bridge pass less (CVCVBC 0.33 of 12, VCVCBC 0.38 of
+  13, both under the 20 the mark counts), against VVVVV 0.85 of 210. The floor may favour songs with fewer kinds of
+  section. Not a mark; a thing to watch.
+- **Plainly:** of the six measures read on the yardstick today, this is the nearest: it keeps copies out, leaves form
+  free on made-up songs, and nearly tells a song from its own noise. It ranks nothing, as its authors say.
