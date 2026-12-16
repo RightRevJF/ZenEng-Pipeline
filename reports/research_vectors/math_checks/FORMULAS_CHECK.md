@@ -130,3 +130,15 @@
 - **One note from F3, as on §8.4:** the band is a band in **protection**, not in raw count. Protection rises less than linearly in hearings under F3 (spaced hearings add less as they accumulate), so a ratio of 3 in protection is a ratio **wider than 3 in counts**. The prediction "within a ratio of about 3 of one another" should read in effective protection, or should allow a wider count ratio. Read in raw counts, the kill ("ten and three as a matter of course") could fire on a law that holds.
 - **s_min needs its source said:** the plainest line the lawful walk allows. Since L4's failure, a repeated note is not free, so s_min > 0, but its value rests on L4's unmeasured cost. The band's ratio inherits that.
 - **Grade:** derived. Two notes: read the band in protection under F3, or widen the count ratio; and name s_min's dependence on L4's cost.
+
+## FORMULAS v9, §8.2 step 1 and §8.3 (research vectors, 16 Dec 12:2x; the formulas window's 11:46 ask)
+**§8.2 step 1 holds, with one qualifier.**
+- The first-order condition is right: d/dI [I φ(Lh/I)] = φ(r) − r φ′(r) with r = Lh/I. A root x\* is a maximum (the sign runs from minus to plus as I falls), so I\* = Lh/x\* rises with h. A strictly concave φ has no root and sits at the ceiling: no relation.
+- **Without the lattice's bounds no rising φ gives a fall:** the value is Lh × φ(r)/r, so r\* does not depend on h.
+- **With the bounds, a φ with two knees can.** Then φ(r)/r has two local maxima, the window of r moves with h, and the best identity jumps down when the window reaches the higher one. `math_checks/f9_two_knee_probe.py`: 4.16 bits a note at h 2.75, then 1.5 at h 3.
+- So "a fall is not possible for any rising φ" should read **"for any φ with one knee (φ(r)/r with one peak)"**. A two-knee curve gives a saw (a drop, then a rise again), not a steady fall. So the refutation of (a), (b) and (c) by a steady fall across songs stands; the wording should carry the qualifier.
+
+**§8.3: the steps follow, with two notes.**
+- **Step 3 ("hearings follow the need to learn") is an assumption about makers, not a consequence of A1, A4 or A6.** It plays the part FRAMEWORK's assumption S plays in the cue route (Pe), and like S it should be stated as such. The fall in step 4 rests on it.
+- **Step 5's own made-up count leans up** (up 1,222, down 744 of 2,000). Inside the crowd's cap a bolder line still needs more hearings, so P with the singers in predicts a weak rise among everyone's lines, not an absence. HYMN_RETURN_RULE's kill (a fall) is right. But a rise there is §8.3's own prediction, not only "a lead for the withdrawn form", and the rule should say which it counts as before reading.
+- **Beside FRAMEWORK on the same book:** Pe predicts that leaps onto unstressed syllables fall with a refrain's hearings across hymns, and that other leaps do not. HYMN_RETURN reads within tunes, all leaps, at one place. They read different things and do not contradict each other; neither reading counts for the other.

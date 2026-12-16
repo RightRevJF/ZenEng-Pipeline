@@ -15,6 +15,7 @@ A verse tune carries a new text each stanza, so its leaps land on different syll
 
 ## The measures (notes and words only)
 - **Hymns read:** every OHP hymn whose parsed structure has a refrain with one fixed text sung at least twice, under the soprano, public domain by its header (as judging research's range law recorded).
+- **One tune, one H (amended 12:1x, before any reading, after test songs' 11:52 check):** hymn tunes are reused across texts of different lengths, so H can belong to the text and not to the tune's setting, and assumption S cannot act through it. **Of record: tunes that carry one text in the bench.** Printed beside: every refrain tune counted once, at its largest H. The harness prints how many tunes each keeps; the under-power line applies to the reading of record.
 - **A leap:** an interval of 5 semitones or more between consecutive sung notes of the soprano within the refrain. Each leap is scored on its landing note.
 - **The landing syllable's stress:** by the metre atlas's own rule (`hymn_atlas.word_stresses`: CMU primary or secondary stress counts as stressed; a monosyllable is stressed unless a function word). A leap whose landing syllable has no reading is left out, and the count left out is printed.
 - **MISFIT share** of a refrain: leaps landing on unstressed syllables ÷ the refrain's sung notes after the first. **FIT share:** leaps landing on stressed syllables ÷ the same.
