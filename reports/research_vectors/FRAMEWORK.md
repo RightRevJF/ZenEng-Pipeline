@@ -124,6 +124,30 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - **Kill:** the within-song difference in range is at or below zero. Or the widening is all at the top: the refrain's 10th percentile at or above the earlier sections', in most songs. That would mean "above" is the cue and F1's focus cue is not.
 - **On held records** (CoCoPops, Hooktheory), by judging research when its pass allows. **Rule file: `rules/Pb_RULE.md`.** It tests F1's extension from the word to the section.
 
+## The margin: what the account still ranks when every cue is sound (v21; the maintainer's 02:04 ask)
+**When every cue of two songs is met, P(decoded) = 1 at every unit, and HELD is CARRY.** What the account still differs by is only what F3 and F5 read. The terms a writer can move, and which way:
+
+| term | from | which way the account says to move it |
+|---|---|---|
+| each unit's count of hearings, at every scale | F3 (M2, M3) | toward n* (about 5 to 8 in a three-minute song). Repetition nested inside a unit that already returns often overshoots, so a chorus that returns 4 or more times should not repeat its own lines inside it |
+| order of sections | F3 (v4 to v8) | longer span from the first hearing of the chorus to its last. The longest gap first is a property of the fitted constants only |
+| varied returns | F3, F5 (v18, v20) | exact before n*; a mark at the end only where nothing else tells which hearing this is (adjacent returns) |
+| the title's approach | F5 (I4, the share) | the setup before a returning title kept as it was the first time |
+
+**The pair the account ranks against a convention: a frequently returning chorus whose four lines are all different (A B C D), against the same chorus with its first line repeated (A A B A).**
+- **Same words, same notes in the verses and bridge,** the same number of choruses. Only the chorus melody's inner repetition differs: three distinct melodic lines against four.
+- **The convention** (the common advice to repeat the hook line inside the chorus) prefers A A B A. **The account prefers A B C D.** The chorus returns 4 or 5 times, so line A sung twice in each hearing passes n* (8 to 10 hearings), and the extra hearings come close together and add little.
+- **Sizes, at the line scale** (`code/fw_margin_chorus_lines.py`; 2-bar lines, 8-bar sections, 7 days, one hearing):
+  - V C V C B C C: A B C D 0.071 against A A B A 0.065 (−8%) at the first fitted set; 0.339 against 0.332 (−2%) at the second;
+  - V C V C V C B C C: −10% and −3%;
+  - C V C V C B C C: −12% and −3%.
+  - **The sign holds in every form and at both sets.**
+- **What a judge's choice would mean:** a judge choosing A B C D chooses against the convention, as the account predicts. One choosing A A B A follows the convention and tells nothing against the account. So only A B C D choices are evidence.
+- **What I hold back:**
+  - the size is the model's. At the second fitted set it is 2 to 3%, and averaged over every scale (M3) it is smaller still;
+  - inner repetition **helps** a chorus that returns only twice (M3, test songs' A). So the pair must use a chorus that returns 4 or more times, and that is said with it.
+- **The limit, stated as asked:** beyond F3's counts and F5's anticipation, **the account ranks nothing between two sound songs.** No term of melody, harmony or rhythm ranks once every cue is met. So the margin the account offers is the margin of memory.
+
 ## The law put to a judge first, from v10: two faults together against apart (test songs' Z)
 - **From (b): a constant-free prediction that no convention ranks.**
   - Plant the same two faults (for example a stress off the beat and a line end unmarked) in one song in two ways: **both on one line**, or **one on each of two lines of equal weight R** (equal returns, equal length).
@@ -224,3 +248,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 18, after test songs' AA and FORMULAS v5's L10: RETURN_KEPT regraded again. It is a floor below n* and where the continuation is the same, and admits a mark at the end where it differs. Two routes inside the account (AA from F3 and HELD; L10 from F5's anticipation). v17's gap is met; L10 is shared from two grounds; P-c written.
 - 16 Dec, version 19: P-c's rule file written: (i) AA's later variation, (ii-b) the last differs most, (ii-c) the mark not growing with the line, each with its kill; Window 120's end-placed change not counted as a prediction.
 - 16 Dec, version 20: P-c's route (ii) mended to adjacency (test songs, 00:43). A mark is needed only where nothing else tells which hearing this is; read on returns with h ≥ 3 to hold AA's position effect apart. The rule file is mended before any reading.
+- 16 Dec, version 21 (the maintainer's 02:04 ask): the margin. With every cue met, HELD is CARRY; the movable terms are tabled (counts toward n* at every scale, span, marks at adjacent returns, the title's setup kept). The pair against a convention: a 4- or 5-times chorus with lines A B C D against A A B A (−8 to −12% at the first set, −2 to −3% at the second, the sign in every form). Its limit: the account ranks nothing between sound songs beyond memory and anticipation.
