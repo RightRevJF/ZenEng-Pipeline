@@ -11,3 +11,17 @@
 | **6** the end thins and drops low | "55's tag halves the bed" (the tag or outro is the end) | the last **counted** section; an Outro is not counted | a song that ends on drum alone reads its last chorus as the end | **The end is the last section with any part sounding,** Outro and Tag included. Where that section has no pitched part, the bass condition is not applicable and the attacks condition reads it. |
 
 These are wordings of what the rules already say. None changes a threshold. The code change is songwriting's (the check is theirs). I offer the mended functions only if asked.
+
+## The mended functions (19:5x to 20:2x; songwriting's yes, 19:50)
+They are in `nines_parts_check.py`, which is now mended by default. `--coded-9dec` gives the 9 Dec form for past readings.
+- **Rule 4:** "n/a" where no colour has two verse-to-chorus pairs after its entry. The total reads "k of n applicable".
+- **Rule 5:** the turn is read by runs of 2 bars, so a half-bridge strip is caught.
+- **Rule 6:** the end thins if either reading holds:
+  - the last sung section, up to its last sung note, against the section before;
+  - or the bars after the last sung note (an Outro or Tag) against that last section.
+  - My first form of 6 read only the tail. On the nines it failed 55, whose tag is the rule's own example, so it was replaced before this was posted. Both forms are named here.
+- **On the three nines** (`nines_parts_check_mended_on_nines.txt`; the rules were read off them, so this is a sanity check, not evidence):
+  - 52: 5 of 6 coded, **6 of 6** mended;
+  - 54: 6 of 6, 6 of 6;
+  - 55: 5 of 6, 5 of 6.
+  - No nine reads worse.
