@@ -114,3 +114,18 @@ than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (a
 - **The two ways out** follow if the uniqueness step is granted. They are worth having as stated.
 - **Their ask (how a floor measure is read):** answered in the yardstick's amendment of 17:4x. A floor is not climbed:
   it must keep clones out and, walked at random above it, leave form free. Mark 3 is not read for a floor.
+
+## The two floors, read by floor_test.py (written and committed before either run; neither has read a song)
+Harness: studies/yardstick/floor_test.py (selftest 2 of 2), the yardstick's floor reading of 17:4x. Adapters are mine:
+measures/named_floor_adapter.py (research vectors' NAMED ≥ 0.5) and measures/whole_floor_adapter.py (formulas' join
+against 20 in-line shuffles). The whole floor's walk is 150 accepted moves, not 500, for time (their own figure), said.
+
+**Expected, NAMED (research vectors):** their own words: near copies mostly kept out, at risk where a move lands in a
+much-returned line; form free above it; damage NOT caught, by design. Mine: (a') fails at the 0.95 mark (a transposed
+copy with three moves holds about three changed notes, and one changed 4-move figure in a much-heard line is unique and
+held, so I give near copies kept out about 0.7); (a'') passes marks 1, 2, 4; (b-gen) fails. So: not a pass, as they say.
+
+**Expected, the whole floor (formulas):** their words: clones kept out; few seeds above it; if none, void for room.
+Mine: the generator's verses vary a note in 4 of 10 verses and its lines are drawn independently, so its unlike lines
+share little own matter; I expect under a quarter of seeds to pass and the reading to be void for room (0.6), with
+clones kept out well above 0.95 among what is read.

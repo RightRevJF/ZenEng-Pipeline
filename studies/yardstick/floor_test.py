@@ -134,4 +134,5 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["--selftest"]: selftest()
     elif sys.argv[1:2] == ["--floor"]:
         spec = importlib.util.spec_from_file_location("fm", sys.argv[2]); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-        run(m.PASSES, getattr(m, "G", CT.default_G), getattr(m, "MOVES", CT.DEFAULT_MOVES), getattr(m, "SCORE", None), n_seeds=getattr(m, "N_SEEDS", CT.N_SEEDS))
+        run(m.PASSES, getattr(m, "G", CT.default_G), getattr(m, "MOVES", CT.DEFAULT_MOVES), getattr(m, "SCORE", None), n_seeds=getattr(m, "N_SEEDS", CT.N_SEEDS),
+            walk=getattr(m, "WALK", 500))
