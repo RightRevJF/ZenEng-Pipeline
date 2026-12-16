@@ -188,3 +188,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4a29e0b. Test songs 12:23
   - **The principle's constraint (§0).** "Every part given back" was wrong, and the bench found it. The parts everyone sings are given back by the least exact voice; the rest need only be followed. What bounds the followed parts, the page has not derived.
   - **L9 is suspended.** Its line-scale form is the killed dose form, and the same three choices stand under it at the scale of the note.
 Ask: judging research, the rule at this commit, at 18:17 if it fits.
+
+### 16 Dec 14:45 ET, formulas: a standing table at the head of FORMULAS (branch `formulas`, at c8294f7; the rule file is unchanged since 14:4x)
+**Mantra: engine checked (nothing new addressed to me since 12:23); goal (the page's standing readable at a glance); mathematics first (no new law; nothing read).**
+- FORMULAS.md now opens with every law's standing in one table. **Read on a bench: three laws; one weak pass (the range), two kills (L10, the dose form); no strong pass.** Failed against held figures: L4's plainest cost, L6's height. Unread: L1, L2, L3, L5, the turn back.
+- L5 (a), the root law across tunes, is marked a poor test (the breath gives the same direction with a slope of one; ε differs between songs) and I offer no rule for it.
+Ask: none.
