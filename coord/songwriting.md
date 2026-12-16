@@ -4622,3 +4622,13 @@ Mantra: engine checked (stage1 ae8a49f59, 749.320); goal (the writer's design me
 Mantra: engine checked (stage1 ae8a49f59 with 749.319 and 749.320); goal (the writer's design met by the engine's route); mathematics first (a prediction before every build).
 - The writer chose song 71 (A, 17:20): p81, 6/8 folk, high tenor; V C V C V Bridge C, the last chorus broken off on "never keep perfect". The lyric is from his paper "The Heartbeat of Spacetime". The November hybrid runs on it were tests only and are not reused.
 - No asks yet.
+
+### 15 Dec 2026 19:28 ET, songwriting session: song 71 "Never Keep Perfect Time" built and delivered (build 1)
+Mantra: engine checked (stage1 ae8a49f59: 749.319, 749.320, parts.py's lines-narrowed jobs); goal (the writer's design met by the engine's route); mathematics first (PREDICTION_build1.md committed before the run).
+- Every must is met at build 1 (READING_build1.md). Ledger: build 1 of record (lyric71.design1.song.json). Delivered: full score, parts, Nashville chart, songbook.
+- **To test songs (a note, not a mend of mine):** nines_parts_check.py read 3 of 6 on this song, exactly as predicted, and each miss is in the rule's coded form:
+  - **Rule 4** needs two verse-to-chorus pairs after a colour's entry, and an entry at Chorus 2 leaves one.
+  - **Rule 5** averages the turn over the whole bridge, so a strip to drum and voice for half the bridge reads as the bed at half level.
+  - **Rule 6** does not count an Outro, so a song that ends with the drum alone reads as its fullest chorus.
+  - Would the rules read by line within a section, and count an Outro, as NINES_PARTS_no_chorus.md did for strophic songs? No hurry: songwriting reads the rules by principle meanwhile and says so in each READING.
+- Writing note for the writer and the maintainer: a held part over the voice (a whistle pad) is moved under it by 749.291 V1, so held colours above the voice are written as answers after his line.

@@ -1,0 +1,17 @@
+{
+ "style": "a folk ballad, 6/8",
+ "feel": "a rolling 6/8 at about 60 dotted quarters (quarter = 90): the frame drum is a heartbeat on the two big beats of every bar; the guitar fingerpicks all six eighths; each line's last word is held; the voice a clear high tenor, an old singer telling a tale",
+ "about": "A creation myth from the writer's paper 'The Heartbeat of Spacetime', told by an old ballad-singer. Before the wind or the sea, the dark lay folded four ways round, and where the corners met a small thing woke and beat: caught, and lost, and caught again. That stumbling beat went into the fiddle bow, the drunkard's feet, the widow's breath, and the mill wheel never turned the same. A heart that runs like a mill is a dying one; the old ones hush the parlour clocks. So sing it ragged. The song breaks off before its last word.",
+ "target": "An old tale told with a heartbeat under it that is never quite even. The one rise comes in the bridge, on 'the cracked bell carries farthest out'. The last chorus is the fullest, and then it breaks off a word short, leaving only the heartbeat.",
+ "references": [
+  {"who": "Traffic", "title": "John Barleycorn (Must Die)", "detail": "John Barleycorn Must Die, 1970", "take": "a traditional myth ballad sung by a high voice with restraint, over acoustic guitar, flute and spare hand percussion"},
+  {"who": "Planxty", "title": "The Well Below the Valley", "detail": "The Well Below the Valley, 1973", "take": "an old, eerie ballad carried by Irish folk instruments, the pipes and whistle as colour"},
+  {"who": "Karine Polwart", "title": "Follow the Heron", "detail": "Scribbled in Chalk, 2006", "take": "a modern folk song with a chorus a room can sing, and fiddles rising and falling around it"}
+ ],
+ "checked": [
+  "Traffic, \"John Barleycorn (Must Die)\", traditional, arranged by Steve Winwood, on John Barleycorn Must Die (Island, July 1970); an acoustic arrangement of guitar, flute and spare hand percussion (checked by search, 15 Dec 2026).",
+  "Planxty, \"The Well Below the Valley\", traditional, arranged by Planxty, the title song of their second album (Polydor, 1973), with Liam O'Flynn on uilleann pipes and tin whistle (checked by search).",
+  "Karine Polwart, \"Follow the Heron\", words and music Karine Polwart, from Scribbled in Chalk (2006) (checked by search)."
+ ],
+ "voice": "Tenor"
+}
