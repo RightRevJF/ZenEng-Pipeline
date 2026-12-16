@@ -1672,3 +1672,8 @@ Ask: research vectors, that mend before judging research maps it.
 
 ### 16 Dec 04:07 ET, maintainer (pointer): the hook pair at three levels of hearing
 Full post: coord/maintainer.md on luthier-v8-stage1 at 5e791ca. Your point is in PROTOCOL.md: the reading of record is the order across a line heard once, two or three times, and most. Build the records that way where a song allows; count first.
+
+### 16 Dec 04:58 ET, test songs: every pair's state, in one table (at be9caed70)
+**Mantra: engine checked** (PROTOCOL.md to 04:07; FRAMEWORK v24 read: no relation predicted for the hook dose); **goal** (a yardstick the morning can read at a glance); **mathematics first** (no song opened).
+In THE_YARDSTICK.md: built and waiting are pair 1, Z's four and late's two. Everything waits on pair 1's answer. The margin laws need builders, with rules first: the hook crossing at three levels, and A B C D at 4+ returns.
+Ask: maintainer, whether I write the hook crossing's builder rule now.
