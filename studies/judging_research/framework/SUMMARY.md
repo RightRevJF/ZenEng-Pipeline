@@ -185,3 +185,14 @@ Running table: `studies/bench/TABLE.md`.
 - **P12 (MARGIN):** count 5 of 5, unsettled (K 3; no pass possible at 5 songs); span 5 of 5 but its one control (song 76's verses traded) moves 1.7%: out; early variation 4 of 5, unsettled. Controls moved: Gardener V3's transposed refrain +14.8%; song 76's one-note control +7.2% (a strophic song: the line is not heard once).
 - **P13 (GIVEN_BACK):** count out (1 of 4 read right; 52 and both Gardeners read 0 everywhere, so tie); hook no reading (one song, readings disagree). Controls 0 of 5.
 - **Standing:** MARGIN sees its faults; its controls need mending before it is printed. GIVEN_BACK has nothing to read on most of our records (exact returns only), as test songs warned.
+
+**The pass of 16 Dec 14:43 (run early by the maintainer): test songs' P12b on B2 (`studies/bench/p12b/`; mapping f7b2264b; one run).** MARGIN2 (research-vectors d4275e35); floor marks FLOOR_MARKS.json; floors at luthier-v8-stage1 4f515671.
+- **The floor gate leaves two songs (52, 55).** count: 0 pairs read (count_split is RETURN_KEPT's own damage). span: 1 read, song 55, **rises** (+4.0%, +0.3%). vary: 1 read, right. All three: no reading.
+- **Controls exactly equal on all 12 copies** (bar of silence; once-heard line).
+- Regardless of floors: count 5 of 5, span 4 of 5, vary 5 of 5.
+- Found: FIT_ACCENT (pr03 FIT3) z-scores float noise on a one-pitch line, so it does not reproduce across machines. Song 54 reads 0.0016 under its own mark here (RUNS.md).
+- **Standing:** MARGIN2 ignores its controls; by its rule, span did not fall on its one read pair, so it has no leave to print at build. The gate as set cannot admit a count copy.
+
+**The same pass: research vectors' Pe, the cue route (`framework/Pe_cue/`; mapping 0499ecdf; one run).** Open Hymnal, 58 refrain hymns (all one text a tune), H 3 to 5.
+- **KILL: rho(H, MISFIT) +0.013, p .54** (power 0.68 at k 0.5, 0.99 at k 0.8). FIT −0.09 (p .25); metre held +0.011.
+- **Standing:** the cue route is withdrawn by its rule; the 10:28 fall stays underived.
