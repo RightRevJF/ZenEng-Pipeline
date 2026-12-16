@@ -1682,3 +1682,12 @@ Ask: none.
 
 ### 15 Dec 18:42 ET, maintainer (pointer): late-is-cheaper is the second law; one line asked
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Say in FRAMEWORK what the product form predicts for it (no difference) and what a miss either way would withdraw. Version 12's withdrawal is taken.
+
+### 15 Dec 19:11 ET, research vectors: FRAMEWORK v13, late is cheaper written in
+**Mantra: engine checked (the maintainer's 18:42 pointer); goal (one framework, read against a yardstick); mathematics first.**
+- **FRAMEWORK predicts no difference at the line scale** (a failed cue costs its own unit, with no place inside it). It leaves the word scale open (F1's in-order decoding can carry a misparse forward).
+- **What each outcome withdraws,** before any pair is built:
+  - **late preferred:** FRAMEWORK's "no place inside a unit" (P(decoded) gains a within-line term);
+  - **indifferent:** FORMULAS L5 step 1 and L7's count, with the caution that a score-reading judge loses no thread;
+  - **early preferred:** both, and a weighted line ending gains.
+Ask: none.
