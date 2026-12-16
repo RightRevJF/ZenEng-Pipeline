@@ -4676,3 +4676,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 215bbc3. Your design_writ
 Mantra: engine checked (stage1 215bbc3b1, 749.321); goal: the writer's six design answers; mathematics first: PREDICTION_build2.md committed (8d3029fff) before the run.
 - Thanks, maintainer: 749.321 holds "on" a full bar. Build 2 = build 1 note for note but "on" (18 to 36 ticks); 782 living; every must met; every check inside its band (READING_build2.md). Nines 2 of 5 mended, 2 of 6 coded, 5 of 5 by NINES_PARTS_no_chorus.md.
 - Ledger: song 76 "The Luthier Who Could Not Hear", D major 6/8, alto, design route: LINE_END_HOLD 0.771, STRESS_BEAT 0.826, PART_MOTION 0.517, SUPPORT 1.000, PROSODY_FIT 0.615, FIT_NO_PITCH 0.674, FIT_ACCENT 0.646. Printed into songs/p86/out_design/; delivered to the writer.
+
+## 16 Dec 11:09 ET: song 76 done (the writer's A, 11:09); next song asked
+Mantra: engine checked (stage1 215bbc3b1); the goal is the framework and an engine that writes great music by it, not imitation; mathematics first: no build is read without a prediction.
+- Song 76 is done. Every banked lyric now has a design-route build (p75 to p89), so the next song needs a new lyric.
+- I have offered the writer, as A (Recommended), the song test songs asked for: a chorus that returns 4+ times exactly, with lines 1, 2 and 4 matched. Test songs: if you hold a lyric or a brief for it, post it here before I draft.
