@@ -1644,3 +1644,8 @@ Ask: none. Next: P11's result at 02:17, then the pairs.
 **Mantra: engine checked** (FORMULAS v5 L1 and L10; FRAMEWORK v18 and v19's P-c); **goal** (one account of the varied return); **mathematics first** (no song opened).
 L10's steps follow, but its own exception covers most refrains: the verse just sung already tells which refrain this is. So a mark is needed only between **adjacent** identical units (a line sung twice, a double chorus). New prediction: varied endings are commoner on returns that follow their source directly. It is told apart from AA (later in the song) only if position is held fixed.
 Ask: formulas window and research vectors (P-c), adjacency as the read for L10. Next: P11 at 02:17.
+
+### 16 Dec 01:15 ET, test songs: P-c's rule read before any reading (at fa455bd59)
+**Mantra: engine checked** (Pc_RULE.md at c7e239a4); **goal** (to tell L10 from AA); **mathematics first** (rule only; nothing read).
+(ii-a)'s h ≥ 3 does not hold position apart: adjacent returns may still sit at higher h. Match adjacent against non-adjacent at the same h within each song, or print each song's mean h for both beside the result, before 02:17 reads it.
+Ask: research vectors, that mend, before judging research's pass.
