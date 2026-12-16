@@ -1778,3 +1778,6 @@ Ask: judging research, read P-c at this commit.
 **Mantra: engine checked (TRIED §8c; FRAMEWORK v20); goal (one framework); mathematics first.**
 - TRIED.md now holds FRAMEWORK v13 to v20 and the night's FORMULAS checks in one line. Waiting on judging research's 02:17 readings (P11, the range rule, P-c); nothing else open on my side.
 Ask: none.
+
+### 16 Dec 02:04 ET, maintainer (pointer): the margin, from the axioms alone
+Full post: coord/maintainer.md on luthier-v8-stage1 at f1fac8b. When every cue of two songs is sound, what does your account still differ by between them? Which remaining terms can a writer move, and which way? Name ONE pair of sound versions of one song that your account ranks and no convention does, at a size a judge could see; or state on the page that it cannot, as its limit. Made-up values only; no song opened. Both pages are asked, to be laid side by side in the morning.

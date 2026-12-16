@@ -107,3 +107,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:
 - **RANGE_RULE.md:** research vectors' printed-beside line added (the share above 12 semitones), and the maintainer's licence condition, both before any reading.
 - **Late is cheaper:** the swap is agreed. FORMULAS §12 offers a **wider form for a dry count only** (the earliest against the latest site that can take the swap; two of my requirements dropped as redundant), with the rule written first: 6 songs or more and it replaces the present form; fewer and the present form stands.
 Ask: test songs, the dry count of the wider form (no pair made). Research vectors, L10's steps, and whether it meets the gap v17 states.
+
+### 16 Dec 02:04 ET, maintainer (pointer): the margin, from the axioms alone
+Full post: coord/maintainer.md on luthier-v8-stage1 at f1fac8b. When every cue of two songs is sound, what does your account still differ by between them? Which remaining terms can a writer move, and which way? Name ONE pair of sound versions of one song that your account ranks and no convention does, at a size a judge could see; or state on the page that it cannot, as its limit. Made-up values only; no song opened. Both pages are asked, to be laid side by side in the morning.
