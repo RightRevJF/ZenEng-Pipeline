@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -160,8 +160,8 @@ A measure that does this cannot be one number per unit summed with equal weights
 
 **The general result:**
 - If identity rises with new held matter without limit, and the give-back is one number (a floor), every best song sits on the floor.
-- Among the forms that meet the floor, it takes the one that carries the most distinct matter, and that is one form.
-- **So form is pinned by any unbounded identity against any one-number give-back.** D1, D1b, D5 and the join (alone and under two floors) are five instances.
+- Among the forms that meet the floor, it takes the one that carries the most distinct matter. **That this is one form is found, not proved** (test songs, 17:37; the formulas window, 17:52): it held for four floors where hearings are counted by the line, and under a figure-scale total floor the join's songs kept form's spread 0.62. The uniqueness step is owed.
+- **So, as found:** an unbounded identity against a line-counted give-back pinned form in every run (D1, D1b, D5, the join alone and under one floor).
 
 **Two ways out, and only two:**
 1. **Identity saturates.** A song needs to be named, about log2 M held bits (L8), and more naming than that is worth nothing. Then identity is a **floor, like the give-back**, and form is free above it. It also means that **"more itself" does not rank sound songs.** Every kept song is itself enough, and what makes one better lies elsewhere.
@@ -169,6 +169,9 @@ A measure that does this cannot be one number per unit summed with equal weights
 2. **The give-back is not one number,** and differs from song to song. Who must sing which line (FORMULAS §8.3), for whom (a congregation, a crowd at a show, one listener), and how often it will be heard. Then the binding constraint differs, and so does the form at the optimum. **Form follows the song's use**, not its identity.
 
 **Where this leaves the order's question.** It is a real answer, though not the one hoped for. "Itself and no other", made into mathematics, behaves like a threshold, not a scale. Either the margin between two sound songs is not in identity at all, or it is in how the song's identity meets its own particular give-back. The second is open and is where I go next: a give-back that is a vector set by the song's use, with identity as a floor.
+
+## 12. The first way out, as a floor: NAMED (16 Dec, 18:1x; committed before any reading)
+`identity/named_floor_module.py`: the chance that what a listener holds a week later and sings back intact includes a unit no other song has. **A song passes at 0.5** (chosen, not derived, and not to be moved after a reading). Expectations are in the file's head. The plain one: **it fails the damage case by design.** Noise is full of unique units, so held identity cannot tell a song from noise. That is the give-back floors' work, and the formulas window's join can do it (noise shares nothing). So the two floors are complements: theirs says the song is whole, this says it is named.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
