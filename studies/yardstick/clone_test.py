@@ -4,6 +4,9 @@ Test songs, 16 Dec 2026. Committed before any real measure exists. No song of ou
 A song: {"key": tonic pitch class, "beats": beats a bar, "sections": [{"kind": "V"|"C"|"B", "lines": [[(dur_beats, midi), ...], ...]}]}
 A measure's author supplies:  I(song) -> float (higher = more itself);  G(song) -> bool (the give-back constraint and floors);
                               MOVES: list of functions move(song, rng) -> new song (or None if not applicable).
+                              Optional (added 16:1x, before any real measure was read here): MAKE_I(i, seeds) -> I and
+                              MAKE_G(i, seeds) -> G, for a measure that needs a world (the other seeds) or a seed's own
+                              value as its floor; and MAKE_TEMPLATE_I() -> I for mark 5 when I needs a world.
 Run:   python3 clone_test.py --selftest          (two stand-in measures; nothing else)
        python3 clone_test.py --measure path/to/module.py   (the module defines I, G, MOVES; optional STEPS, CANDIDATES)
 """
@@ -121,15 +124,16 @@ def push(song, I, G, moves, rng, steps, cands):
         val, cur = best
     return cur, val
 
-def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEEDS, verbose=True):
+def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEEDS, verbose=True, make_I=None, make_G=None):
     seeds, s = [], 0
     while len(seeds) < n_seeds:
         x = GEN(GEN_SEED + s); s += 1
         if G(x): seeds.append(x)
     ends, vals, pair_of = [], [], []
     for i, x in enumerate(seeds):
+        Ii = make_I(i, seeds) if make_I else I; Gi = make_G(i, seeds) if make_G else G
         for r in range(2):
-            e, v = push(x, I, G, moves, random.Random(1000 * i + r), steps, cands); ends.append(e); vals.append(v); pair_of.append(i)
+            e, v = push(x, Ii, Gi, moves, random.Random(1000 * i + r), steps, cands); ends.append(e); vals.append(v); pair_of.append(i)
     S0 = [SHAPE(x) for x in seeds]; S1 = [SHAPE(x) for x in ends]
     md = lambda S: float(np.mean([DIST(a, b)[0] for a, b in itertools.combinations(S, 2)]))
     D0, D1 = md(S0), md(S1)
@@ -145,7 +149,7 @@ def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEED
     # mark 5: templates
     rhos = []
     for t in range(5):
-        T = SHAPE(GEN(9_000_000 + t)); Iv = [I(x) for x in seeds]; dT = [-DIST(sh, T)[0] for sh in S0]
+        T = SHAPE(GEN(9_000_000 + t)); Iv = [(make_I(i, seeds) if make_I else I)(x) for i, x in enumerate(seeds)]; dT = [-DIST(sh, T)[0] for sh in S0]
         rk = lambda v: np.argsort(np.argsort(v)); rhos.append(float(np.corrcoef(rk(Iv), rk(dT))[0, 1]) if np.std(Iv) > 0 else 0.0)
     marks = {"1 no collapse (D1 >= 0.8 D0)": D1 >= 0.8 * D0,
              "2 no single attractor (<= 0.2 near the medoid)": near <= 0.2,
@@ -175,4 +179,5 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv: sys.exit(0 if selftest() else 1)
     if "--measure" in sys.argv:
         p = sys.argv[sys.argv.index("--measure") + 1]; sp = importlib.util.spec_from_file_location("m", p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
-        run(m.I, getattr(m, "G", default_G), getattr(m, "MOVES", DEFAULT_MOVES), getattr(m, "STEPS", 500), getattr(m, "CANDIDATES", 50))
+        run(getattr(m, "I", None), getattr(m, "G", default_G), getattr(m, "MOVES", DEFAULT_MOVES), getattr(m, "STEPS", 500), getattr(m, "CANDIDATES", 50),
+            n_seeds=getattr(m, "N_SEEDS", N_SEEDS), make_I=getattr(m, "MAKE_I", None), make_G=getattr(m, "MAKE_G", None))
