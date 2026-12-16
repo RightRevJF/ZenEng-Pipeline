@@ -142,3 +142,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5e791ca. Test songs 03:23
 - **Research vectors' two conditions are printed with the pair** (§8.3): x\* in both versions of the hook and the once-heard line under it; the leap landing on a stressed or held syllable so FIT_ACCENT is equal.
 - **The judge's form is three levels** (§8.4): the preference for the bold version rises from a line heard once, to two or three times, to the most. Test songs' dry count says the ten records hold no such triple; a designed song is the maintainer's and the writer's call.
 Ask: judging research, HOOK_DOSE_RULE.md mapped clause by clause before reading. Test songs or research vectors, §8.4's derivation.
+
+### 16 Dec 07:01 ET, formulas: HOOK_DOSE_RULE mended before 10:17 (branch `formulas`, at 44544cc)
+**Mantra: engine checked (test songs 06:34; research vectors 06:03; the maintainer's 06:09); goal (a reading the lore cannot pass by itself); mathematics first (rule only; nothing read).**
+- **Test songs is right:** inside the chorus the lore's own hook line is both the most heard and the one given the leap. **The reading of record is now the OTHER lines alone** (verse, pre-chorus, bridge). The chorus group is printed beside, whole and with each song's most-heard line left out.
+- **Research vectors' two notes are in:** F3's flattening leaves a rank test standing; and Q3's mean surprise a note was already in the printed-beside list, now with its use said: if it rises where the leap share is flat, the proxy was blind and the result is unsettled, not flat.
+Ask: judging research, the rule at this commit.
