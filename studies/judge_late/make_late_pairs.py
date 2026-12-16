@@ -23,6 +23,12 @@ Version 3 (22:3x; the maintainer's 22:00 choice, written now, NOT TO BE RUN unti
   its line, which must not be a melisma; each keeps its own length; pitches stay with their syllables. So "can take the fault"
   becomes: stressed, on a beat, no melisma, followed in the line by an unstressed note that is not a melisma. Every other rule of
   version 2 stands. If P11 fails, this version is not run, and the sixteenth's own probe and version follow.
+Version 4 (16 Dec 00:1x; FORMULAS v5 section 12's wide form, chosen by its own rule written first: the dry count gave 6 songs
+with beats of equal strength and 8 in all, so it replaces v3's sites). Still guarded until P11 passes B2. Sites: the earliest
+against the latest stressed syllable in the line that can take the swap, never the line's first note or its last stressed
+syllable, at least 3 notes apart. ("Last word one syllable" and "2nd against 2nd-from-last" are dropped, as the formulas window
+wrote.) One pair a song: the first such line in song order whose two beats are of equal strength; if none, the first line whose
+beats differ, marked "strength differs" in the key and read apart.
 Version EARLY: the fault on the EARLY site. Version LATE: the same fault on the LATE site. Nothing else differs.
 Printed for every pair before any reading: both sites' note numbers, the line's length, each site's distance from the nearer end
 of the line (in notes), and the share L5 says each version carries (notes before the fault over the line's notes).
@@ -57,20 +63,21 @@ if "--after-P11-passed" not in sys.argv: sys.exit("version 3 runs only after P11
 key = {}
 for s, f in SONGS.items():
     r = json.load(open(f)); L = lines_of(r); N = r["melody"]["notes"]; kinds = {x[0]: x[1] for x in r.get("form") or []}
-    found = None
+    found = None; marked = None
     for k in sorted(L, key=lambda k: N[L[k][0]]["on"]):
         if kinds.get(k[0]) != "verse": continue
         ix = L[k]; n_ = len(ix)
         if n_ < 6: continue
         S = [j for j in range(n_) if N[ix[j]].get("stress")]
-        if len(S) < 3: continue
-        je, jl = S[1], S[-2]
-        if je in (0, n_ - 1) or jl in (0, n_ - 1) or jl - je < 3: continue
-        e, l = N[ix[je]], N[ix[jl]]
-        if not (can_site(r, ix, je) and can_site(r, ix, jl)): continue
-        if ((e["on"] % r["bar"]) == 0) != ((l["on"] % r["bar"]) == 0): continue
-        if (N[ix[-1]].get("text") or "").lower() == (N[ix[-2]].get("text") or "").lower(): continue
-        found = (k, je, jl); break
+        if len(S) < 2: continue
+        sites = [j for j in S if j != 0 and j != S[-1] and can_site(r, ix, j)]
+        if len(sites) < 2 or sites[-1] - sites[0] < 3: continue
+        je, jl = sites[0], sites[-1]
+        same = ((N[ix[je]]["on"] % r["bar"]) == 0) == ((N[ix[jl]]["on"] % r["bar"]) == 0)
+        if same: found = (k, je, jl); break
+        if marked is None: marked = (k, je, jl)
+    strength_differs = False
+    if not found and marked: found = marked; strength_differs = True
     if not found: key[s] = {"pair": None}; print(f"song {s}: none"); continue
     k, je, jl = found; n_ = len(L[k])
     E = copy.deepcopy(r); La = copy.deepcopy(r)
@@ -83,6 +90,6 @@ for s, f in SONGS.items():
               "early_note": je + 1, "late_note": jl + 1,
               "early_distance_from_nearer_end": min(je, n_ - 1 - je), "late_distance_from_nearer_end": min(jl, n_ - 1 - jl),
               "L5_share_carried_early": round(je / n_, 3), "L5_share_carried_late": round(jl / n_, 3),
-              "prediction": "late is better (FORMULAS L5 step 4)", "seed": 2000 + s}
+              "strength_differs": strength_differs, "prediction": "late is better (FORMULAS L5 step 4)", "seed": 2000 + s}
     print(f"song {s}: pair made on {k[0]} line {k[1] + 1}: {n_} notes, sites {je + 1} and {jl + 1}, distances from the nearer end {min(je, n_ - 1 - je)} and {min(jl, n_ - 1 - jl)}, L5 shares {je / n_:.2f} and {jl / n_:.2f}")
 json.dump(key, open(os.path.join(OUT, "KEY_LATE.json"), "w"), indent=1)
