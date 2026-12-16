@@ -1,0 +1,152 @@
+{
+ "50": {
+  "A": "early",
+  "B": "late",
+  "line": [
+   "Verse 2",
+   3
+  ],
+  "notes_in_line": 10,
+  "early_note": 2,
+  "late_note": 7,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 3,
+  "L5_share_carried_early": 0.1,
+  "L5_share_carried_late": 0.6,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2050
+ },
+ "52": {
+  "A": "early",
+  "B": "late",
+  "line": [
+   "Verse 4",
+   3
+  ],
+  "notes_in_line": 13,
+  "early_note": 4,
+  "late_note": 9,
+  "early_distance_from_nearer_end": 3,
+  "late_distance_from_nearer_end": 4,
+  "L5_share_carried_early": 0.231,
+  "L5_share_carried_late": 0.615,
+  "strength_differs": true,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2052
+ },
+ "54": {
+  "A": "late",
+  "B": "early",
+  "line": [
+   "Verse 1",
+   5
+  ],
+  "notes_in_line": 8,
+  "early_note": 3,
+  "late_note": 6,
+  "early_distance_from_nearer_end": 2,
+  "late_distance_from_nearer_end": 2,
+  "L5_share_carried_early": 0.25,
+  "L5_share_carried_late": 0.625,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2054
+ },
+ "55": {
+  "A": "late",
+  "B": "early",
+  "line": [
+   "Verse 2",
+   6
+  ],
+  "notes_in_line": 8,
+  "early_note": 3,
+  "late_note": 6,
+  "early_distance_from_nearer_end": 2,
+  "late_distance_from_nearer_end": 2,
+  "L5_share_carried_early": 0.25,
+  "L5_share_carried_late": 0.625,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2055
+ },
+ "58": {
+  "A": "late",
+  "B": "early",
+  "line": [
+   "Verse 2",
+   3
+  ],
+  "notes_in_line": 9,
+  "early_note": 2,
+  "late_note": 6,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 3,
+  "L5_share_carried_early": 0.111,
+  "L5_share_carried_late": 0.556,
+  "strength_differs": true,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2058
+ },
+ "60": {
+  "A": "early",
+  "B": "late",
+  "line": [
+   "Verse 2",
+   3
+  ],
+  "notes_in_line": 12,
+  "early_note": 2,
+  "late_note": 10,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 2,
+  "L5_share_carried_early": 0.083,
+  "L5_share_carried_late": 0.75,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2060
+ },
+ "61": {
+  "A": "late",
+  "B": "early",
+  "line": [
+   "Verse 3",
+   1
+  ],
+  "notes_in_line": 9,
+  "early_note": 2,
+  "late_note": 5,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 4,
+  "L5_share_carried_early": 0.111,
+  "L5_share_carried_late": 0.444,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2061
+ },
+ "66": {
+  "A": "early",
+  "B": "late",
+  "line": [
+   "Verse 1",
+   8
+  ],
+  "notes_in_line": 11,
+  "early_note": 2,
+  "late_note": 9,
+  "early_distance_from_nearer_end": 1,
+  "late_distance_from_nearer_end": 2,
+  "L5_share_carried_early": 0.091,
+  "L5_share_carried_late": 0.727,
+  "strength_differs": false,
+  "prediction": "late is better (FORMULAS L5 step 4)",
+  "seed": 2066
+ },
+ "68": {
+  "pair": null
+ },
+ "76": {
+  "pair": null
+ }
+}

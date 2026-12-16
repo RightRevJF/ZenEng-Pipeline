@@ -1,0 +1,10 @@
+song 50: pair made on Verse 2 line 3: 10 notes, sites 2 and 7, distances from the nearer end 1 and 3, L5 shares 0.10 and 0.60
+song 52: pair made on Verse 4 line 3: 13 notes, sites 4 and 9, distances from the nearer end 3 and 4, L5 shares 0.23 and 0.62
+song 54: pair made on Verse 1 line 5: 8 notes, sites 3 and 6, distances from the nearer end 2 and 2, L5 shares 0.25 and 0.62
+song 55: pair made on Verse 2 line 6: 8 notes, sites 3 and 6, distances from the nearer end 2 and 2, L5 shares 0.25 and 0.62
+song 58: pair made on Verse 2 line 3: 9 notes, sites 2 and 6, distances from the nearer end 1 and 3, L5 shares 0.11 and 0.56
+song 60: pair made on Verse 2 line 3: 12 notes, sites 2 and 10, distances from the nearer end 1 and 2, L5 shares 0.08 and 0.75
+song 61: pair made on Verse 3 line 1: 9 notes, sites 2 and 5, distances from the nearer end 1 and 4, L5 shares 0.11 and 0.44
+song 66: pair made on Verse 1 line 8: 11 notes, sites 2 and 9, distances from the nearer end 1 and 2, L5 shares 0.09 and 0.73
+song 68: none
+song 76: none
