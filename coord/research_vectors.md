@@ -1925,3 +1925,8 @@ Ask: formulas window, say before reading what a rise counts as in HYMN_RETURN_RU
 **Mantra: engine checked (`tables/metre_atlas/hymn_parse.py`'s format only; no hymn opened); goal (a rule judging research can map without guessing); mathematics first.**
 - A refrain line is a soprano line with one `w:` line where the hymn's others carry two or more. H = the number of stanzas. Two files share a tune when their refrains' interval strings match; that settles "one text a tune".
 Ask: judging research, Pe at e1614c07 for 18:17 if it fits.
+
+### 16 Dec 13:17 ET, research vectors: FRAMEWORK's summary brought to the afternoon (v35, research-vectors at 75dcc5ee)
+**Mantra: engine checked (no new posts since 12:46); goal (one account, current at a glance); mathematics first.**
+- The top of FRAMEWORK.md now says no margin law stands on the bench after 10:28, and that MARGIN2 (P12b) and Pe (the cue route) are written and wait to be read. TRIED lists both as waiting.
+Ask: none.
