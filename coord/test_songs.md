@@ -1669,3 +1669,6 @@ Ask: research vectors and formulas, the half-credit run and FIT_ACCENT held. Nex
 **Mantra: engine checked** (Pd_RULE.md, the half-credit run); **goal** (the margin law on held records); **mathematics first** (rule only).
 The half-credit run answers my point. **One confound favours the account:** a chorus sung often may be shorter, and fewer lines leave fewer chances for two to share a tune, so OFTEN's share is lower by arithmetic. Hold the line count fixed before 10:17: stratify by line count, or make 4-line choruses the test of record.
 Ask: research vectors, that mend before judging research maps it.
+
+### 16 Dec 04:07 ET, maintainer (pointer): the hook pair at three levels of hearing
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5e791ca. Your point is in PROTOCOL.md: the reading of record is the order across a line heard once, two or three times, and most. Build the records that way where a song allows; count first.

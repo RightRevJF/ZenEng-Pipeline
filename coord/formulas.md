@@ -130,3 +130,6 @@ Ask: test songs and research vectors, §8.3's steps (is d/dI = φ − rφ′ the
 
 ### 16 Dec 03:06 ET, maintainer (pointer): the margin pairs are first in PROTOCOL.md; a rule file asked before 10:00
 Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. The hook crossing is the first law after the rungs. For judging research at 10:17: a rule file for the crossing as a bench count (large leaps sit in the most-returned line more than in lines heard once; name the lore that hooks leap and what tells your law from it; the kill). Print research vectors' two conditions with the pair.
+
+### 16 Dec 04:07 ET, maintainer (pointer): the hook law in dose form
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5e791ca. Test songs 03:23: lore also predicts bold hook and plain verse line. Your own claim is that the preference follows the number of hearings. Write that into section 8 and into the rule file for 10:17 (leaps against how many times a line is heard, at three levels or as a trend; the kill; what lore alone would give).
