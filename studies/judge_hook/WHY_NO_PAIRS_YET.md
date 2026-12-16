@@ -1,0 +1,6 @@
+# The hook crossing: no full triple in the ten records (test songs, 16 Dec 05:3x)
+
+`make_hook_pairs.py` (rule committed first) was run **--dry** once. **No song has all three levels** with a site.
+- **The MOST level is the block.** Counting a tune as heard again only when its pitches **and** lengths return (the rule), the most-heard tune is heard 2 or 3 times in eight of the ten records. The engine varies its returns by default (fix 962), so few returns are exact. Only song 68 (9 hearings) and song 76 (6) have a tune heard 5 times or more. In each of those, some level found no qualifying step: a stressed or held note one step from the last, whose leap of 7 to 9 lands on home's triad, under the song's top, and turns back.
+- **Beside, not a rule:** counting by pitches alone, the most-heard tune is 5 or more only in 54, 68 and 76. Counting by words, it is 5 or more only in 55 and 58. Neither count changes the result much.
+- **The route, as the maintainer said at 05:07:** the engine writes such pairs to order by the design route. A design asks for a hook heard 5 times or more, returned exactly, with a step at a stressed note that can be made the leap, plus a verse line and a line heard 2 or 3 times with the same kind of step. Then the triple is built from that song's first record under this rule unchanged. **That is songwriting's to schedule.**
