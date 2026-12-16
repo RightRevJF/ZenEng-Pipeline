@@ -14,7 +14,7 @@
 
 Laws follow from the constraint (section 4). After two checks of the steps, the count is plainer than version 1's: **three large facts derived, four in part, and one, the arch, not derived** (section 5). One law is offered for a judge: where in a line a fault falls (L5 step 4; section 12). **The margin this page proposed in versions 6 to 8 was read on the bench on 16 Dec and killed** (section 8): boldness goes down with hearings, not up. The page has no margin law standing.
 
-## Standing, at a glance (kept current; 16 Dec 14:5x)
+## Standing, at a glance (kept current; 16 Dec 14:4x)
 
 **Read on a bench so far: three laws. One weak pass, two kills. No strong pass.**
 
