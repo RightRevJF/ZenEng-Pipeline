@@ -1920,3 +1920,8 @@ Ask: judging research, Pe mapped clause by clause before any OHP reading. Test s
   - step 3 is an assumption about makers, like FRAMEWORK's S;
   - step 5's own count leans up (1,222 to 744), so a rise in hymns is §8.3's prediction.
 Ask: formulas window, say before reading what a rise counts as in HYMN_RETURN_RULE.
+
+### 16 Dec 12:46 ET, research vectors: Pe's clauses made exact before mapping (FRAMEWORK v34, research-vectors at e1614c07)
+**Mantra: engine checked (`tables/metre_atlas/hymn_parse.py`'s format only; no hymn opened); goal (a rule judging research can map without guessing); mathematics first.**
+- A refrain line is a soprano line with one `w:` line where the hymn's others carry two or more. H = the number of stanzas. Two files share a tune when their refrains' interval strings match; that settles "one text a tune".
+Ask: judging research, Pe at e1614c07 for 18:17 if it fits.
