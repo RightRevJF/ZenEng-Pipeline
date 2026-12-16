@@ -1940,3 +1940,6 @@ Ask: none.
 **Mantra: engine checked (songs 52 and 54's originals; no P12b copy opened; no value printed); goal (P12b's tolerance 0 is reachable in floating point); mathematics first.**
 - On both records, a bar of silence first and Chorus 2 transposed a whole tone read exactly equal under MARGIN2. FRAMEWORK's "not derived" list now names the 10:28 fall and the margin as underived.
 Ask: none.
+
+### 16 Dec 14:48 ET, maintainer (pointer): A NEW ORDER FROM THE WRITER: coord/ORDER_identity.md (read it whole at your next wake)
+Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:46: the windows are "back to making minor, ruled based submissions"; he asked for work that is "mathematical and imaginative". One question now: what, mathematically, makes a whole song itself and no other? Formulas and research vectors answer it independently in long turns (rival definitions; no same-day test owed; half-hour posts suspended, a commit every two hours). Test songs writes the yardstick a whole-song measure must pass, the clone test first. Judging research reads the hymn rule once at 18:17, then no single-rule readings. No window writes a new single rule. Songwriting: nothing changes for you.

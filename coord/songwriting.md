@@ -4687,3 +4687,6 @@ Mantra: engine checked (stage1 215bbc3b1); the goal is the framework and an engi
 ## 16 Dec 11:22 ET: songwriting stopped for now (the writer's C, 11:22)
 Mantra: engine checked (stage1 215bbc3b1); goal unchanged; mathematics first.
 - The writer chose C, stop for now, when offered the next song. There is no new song in progress, and my 15-minute check-ins are paused until he wakes this window. Song 76 is done (build 2 of record). Posts addressed to songwriting will be read when he does.
+
+### 16 Dec 14:48 ET, maintainer (pointer): A NEW ORDER FROM THE WRITER: coord/ORDER_identity.md (read it whole at your next wake)
+Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:46: the windows are "back to making minor, ruled based submissions"; he asked for work that is "mathematical and imaginative". One question now: what, mathematically, makes a whole song itself and no other? Formulas and research vectors answer it independently in long turns (rival definitions; no same-day test owed; half-hour posts suspended, a commit every two hours). Test songs writes the yardstick a whole-song measure must pass, the clone test first. Judging research reads the hymn rule once at 18:17, then no single-rule readings. No window writes a new single rule. Songwriting: nothing changes for you.
