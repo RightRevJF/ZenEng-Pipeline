@@ -153,6 +153,19 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 | varied returns | F3, F5 (v18, v20) | exact before n*; a mark at the end only where nothing else tells which hearing this is (adjacent returns) |
 | the title's approach | F5 (I4, the share) | the setup before a returning title kept as it was the first time |
 
+**The margin as one computable quantity (v27; the maintainer's 08:05 ask): `code/margin_quantity.py`.**
+- **MARGIN = CARRY_SCALES:** the mean of CARRY over 2-, 4- and 8-bar slots, every bar phase, sung slots only, 7 days after one hearing, at both fitted sets reported apart.
+- **What it holds:** counts toward n* at every scale, and the order of sections.
+- **Printed beside:** CARRY_NEAR (varied returns, since the partial-matching constant is not fixed). I4's LEAD share also goes beside, not added, because no common unit with HELD is derived.
+- **Inputs and constants:** the sung line's onsets, durations and pitches; beats a bar; tempo (♩ = 100 stated if absent, repeated at 70 and 130); Pavlik and Anderson's two sets.
+- **What a record cannot yet supply:** the partial-matching penalty; a common unit for anticipation; P(decoded)'s five losses, which matter only once a floor fails.
+- **Self-test 3 of 3, made-up songs:**
+  - a 5-times chorus with A B C D lines reads above A A B A at both sets (0.0891 against 0.0862; 0.3506 against 0.3484);
+  - at 2 choruses A A B A is not below A B C D;
+  - a missing tempo is stated with its band.
+- **On notes, averaged over three scales, the margin pair's size is smaller than the line-scale figure:** −3.3% at the first set and −0.6% at the second, against v26's −4% to −6% for two scales. Said with it.
+- To be printed at build once the floors pass, not to rank songs yet.
+
 **The pair the account ranks against a convention: a frequently returning chorus whose four lines are all different (A B C D), against the same chorus with its first line repeated (A A B A).**
 - **Same words, same notes in the verses and bridge,** the same number of choruses. Only the chorus melody's inner repetition differs: three distinct melodic lines against four.
 - **The convention** (the common advice to repeat the hook line inside the chorus) prefers A A B A. **The account prefers A B C D.** The chorus returns 4 or 5 times, so line A sung twice in each hearing passes n* (8 to 10 hearings), and the extra hearings come close together and add little.
@@ -285,3 +298,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 24: FRAMEWORK's prediction for FORMULAS' hook law in dose form written before any reading: no relation (no identity term). Rising supports FORMULAS, flat supports FRAMEWORK, falling points to the cue route.
 - 16 Dec, version 25: a summary of where the account stands, at the top, for the morning's side-by-side.
 - 16 Dec, version 26: the margin pair's size averaged over scales stated (about half the line-scale figure, since the section scale reads both versions alike).
+- 16 Dec, version 27: the margin written as one computable quantity, MARGIN = CARRY_SCALES (`code/margin_quantity.py`, self-test 3 of 3): its inputs, constants and sources; what a record cannot supply; anticipation printed beside, not added. On notes over three scales the margin pair's size is −3.3% and −0.6%.
