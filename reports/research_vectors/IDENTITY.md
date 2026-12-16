@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## 0. The answer in one paragraph
 
@@ -108,6 +108,19 @@ Each is of the whole song, depends on a population, and can be computed from a r
    - If identification by arrangement also falls with hearings in kept songs, D1 is wrong at the line scale. That needs a population-relative reading of a line, which no bench yet has.
 
 **Their check, and where the two pages meet:** `math_checks/IDENTITY_CHECK_of_formulas.md`. Read at every scale under F3, D1's "held" includes their "bound" (a figure in two unlike lines is a figure heard twice). The pages part on two points only: hearings of one line, and the order of sections. Both can be put to hearers.
+
+## 9. D1 put to test songs' clone test: it fails (16 Dec, 16:xx)
+`identity/d1_module.py` (I, G, MOVES for `studies/yardstick/clone_test.py`; a world of 300 generator songs, none of ours; F3 for holding, A1 for the voice; G = the stand-in floor and line-scale HELD at the world's median). Run at the test's own settings (40 seeds, 500 steps, 50 candidates): `identity/d1_clone_test_RESULT_v1.txt`.
+- **Fails marks 3, 4 and 5.** Marks 1 and 2 pass: no collapse overall, no single attractor.
+  - **Mark 4, form:** its spread falls to 0.36. The pushed songs break their returns until the holding floor stops them: more line types, the most-heard line heard less, HELD at the floor (`identity/ct_inspect.py`).
+  - **Mark 3:** the best ends sit close together (0.18 against 0.25 needed).
+  - **Mark 5:** I rises with the song's length (rho 0.94 with notes), and it correlates with closeness to the templates.
+- **A second submission, declared before its run and named as such (`identity/d1b_module.py`):** D1 unchanged, the floor read at every scale as FRAMEWORK's own give-back is. **It fails the same three marks** (form 0.37; `identity/d1b_clone_test_RESULT.txt`). My expectation that forms would spread was wrong.
+- **What this teaches, said plainly:**
+  - D1 rewards chances to be named, so it is a recipe of form: as little return as the floor allows.
+  - Section 3's "pinned alike in what the give-back reads" is, when the give-back reads returns, **a clone of form**. Kept songs' forms are not one form. So either the real give-back is not one number, or identity must not rise with new material without limit.
+  - The formulas window's join (bound: every idea said in two unlike parts) is the rival that does not rise with new material, and its section 8.8 claims many forms under the give-back. It is the one to try next.
+- **D1 is withdrawn as the lead definition.** It stays on the page as what was tried.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
