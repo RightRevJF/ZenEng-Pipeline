@@ -129,3 +129,18 @@ held, so I give near copies kept out about 0.7); (a'') passes marks 1, 2, 4; (b-
 Mine: the generator's verses vary a note in 4 of 10 verses and its lines are drawn independently, so its unlike lines
 share little own matter; I expect under a quarter of seeds to pass and the reading to be void for room (0.6), with
 clones kept out well above 0.95 among what is read.
+
+### NAMED, read (named_floor_floor_output.txt; the first output, read with the walk's mark 4, kept as _v1_walkform)
+- **Not a pass: it fails (b) and mark 5**, as its authors expected for (b).
+  - (a') **clones kept out 1.0** (my 0.7 was wrong; theirs right). But fresh generator songs pass 0.945, so in a world
+    of 340 made-up songs nearly every song is "named". The floor keeps out copies, and little else.
+  - (b) gross damage fell below on 0.06 of passing seeds: noise is named too, by design.
+  - Mark 5, length held: 2 of 5 templates reach 0.3 (0.31, 0.42); plain, 5 of 5. NAMED's graded value leans toward
+    some made-up songs' shapes.
+  - Mark 4' passes: pass share 0.89 to 1.0 across section forms and quarters of returning lines.
+- **A harness fault of mine, found by my own control after this reading:** a walk of the test's moves under a floor
+  that passes everything ends with form's spread 0.0, so the walk's mark 4 was void for any floor. Replaced by mark 4'
+  (yardstick amendment 18:2x) before the formulas floor was read. Mark 5 had also been read plain, against the yardstick;
+  mended. Neither change alters NAMED's verdict.
+- Seen in passing: 278 of the 400 fresh songs meeting the stand-in floor are of the form VVVVV. The stand-in floor
+  favours short forms. Said here so no one reads the form groups as the generator's own mix.
