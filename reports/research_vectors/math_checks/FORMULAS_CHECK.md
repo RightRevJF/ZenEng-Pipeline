@@ -79,3 +79,22 @@
 - **One consequence the page does not draw, and which bears on prediction (c):** because every note yields the same value per unit of time at x\*, **the law does not say which notes are kept,** only how many: a share T / (x\* Σ s). It cannot prefer the hook over a passing note. So (c), "matter heard once should be scarce in the tune", follows as a statement about the amount kept, not about which matter it is. Any further claim about which notes are protected needs something beyond L9.
 - **Step 4 holds** as the fork between the two readings of P.
 - **Grade:** steps 2 to 4 hold, with the economy premise named in step 2 and the "which notes" limit added to (c).
+
+## FORMULAS v4, L1 step 3 and L2 step 6 (16 Dec, night)
+### L1 step 3: under Shannon's own measure there is no finite optimum; the optimum comes from what a misplaced note costs
+- **What a note carries, measured as mutual information** (N places, Gaussian noise σ, each note read as the nearest place; `l1_mutual_information.py`), never falls as N grows. It rises and flattens:
+  - σ 0.5: 2.18 bits at 5, 2.30 at 7, 2.30 at 9, 2.34 at 12, 2.48 at 24, 2.52 at 48;
+  - σ 0.3: 2.32 at 5, 2.76 at 7, 3.03 at 12, 3.23 at 48.
+  - This must be so: a finer set of places can always be read as a coarser one, so it carries at least as much.
+- **So log2 N × (1 − loss) is not information.** It is a value placed on a misplaced note. The bracket's "cheap" end, where a misplaced note loses only itself, is an **erasure**. A note read as its neighbour is an error, not an erasure, and its true information cost is smaller. **The cheapest end is the mutual information, and there N\* runs off to the largest N tried.** The bracket's two ends are therefore "dear" and "dearer than information".
+- **What holds:** the curve has a knee where the spacing reaches about two or three σ (7 to 9 at σ 0.5; 9 to 12 at σ 0.3), and beyond it more places add little. **A finite N needs a cost per place** (the alphabet held in memory, or the thread lost). That is the premise to name, as "what a misplaced note costs" already half says.
+- **Agree with test songs** that log2 N as the worth biases N* up. The point here is stronger: under information, nothing pulls it down.
+- **Grade:** step 3 holds **given** that a misplaced note is lost (an erasure or worse). Under information alone it does not hold. "Five or seven" rests on that cost, which is assumed.
+
+### L2 step 6: the algebra holds; the share is an upper bound, as test songs say
+- With an end cost of one note, L5's balance gives an origin note every 1 + √(2/e) notes. That is right.
+- **Its two premises are strong:**
+  - (i) **only the origin re-sets the frame.** Under F4's tonal frame (Krumhansl and Kessler), the tonic triad's fifth and third are near the tonic in stability and also re-anchor a listener's key. If they re-set it too, the tonic itself is needed less often;
+  - (ii) **an origin note carries no identity.**
+- So 0.11 to 0.17 is an upper bound on home's own share, and a bound on the share of the stable triad together. **Prediction (d)** (home's share falls as lines lengthen) **needs (i) as stated**: with the triad re-setting, it is the triad's share that should fall.
+- **Grade:** derived given (i) and (ii); with (i) widened to the triad, it reads the triad.
