@@ -1,0 +1,11 @@
+{
+ "crowd_parsed": 266,
+ "crowd_parse_failures": {},
+ "crowd_ge12": 266,
+ "crowd_files_all": 299,
+ "solo_parsed": 77,
+ "solo_ge12": 77,
+ "cocopops_skipped": {},
+ "crowd_note_counts_median": 52.0,
+ "solo_note_counts_median": 311.0
+}
