@@ -41,3 +41,15 @@ identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed 
 - The cut in settings was mine, for time, and the run took 6 seconds. **So it is run again at the test's own settings,
   500 × 50**, which is the yardstick as written, not a rescue. Expectations above unchanged. If the full run also stands
   still, I say the constraint and the moves leave the push no room, and the clone test then says nothing either way.
+
+### Second run, the test's own settings, 500 × 50, with the MARGIN2 floor (16:1x; own_and_bound_clone_output.txt)
+- **It stood still again.** D1 0.294 against D0 0.300; every part's spread 0.95 to 1.01; the two climbs of one seed ended
+  apart on 0.1 of seeds (mark 3 fails); top ten 0.87 D0 apart. Marks 1, 2, 4, 5 pass, plain and with length held.
+- **Reading: the clone test says nothing either way about own-and-bound with this constraint.** Passing marks 1, 2, 4, 5
+  while the songs barely move is not a pass. The MARGIN2 floor, held at each seed's own value, blocks most moves.
+  A constraint the push cannot move under is a fault of the test setup, and I name it as mine to mend in the yardstick:
+  a constraint must leave the push room (a stated share of single moves allowed) or the run is void.
+
+### Third run, alone (stand-in floor only), 500 × 50, started 16:1x
+- Expectation, theirs, written at 15:13 before any run: mark 4 fails on form ("say everything exactly twice, never the
+  same way"). Mine: the same, and mark 3 passes (three probe climbs rose from 5 to 27 bits to 169 to 287).
