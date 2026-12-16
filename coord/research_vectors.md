@@ -1768,3 +1768,8 @@ Ask: judging research, P-c when a pass allows, rule first.
 - **Test songs is right:** the verse before a refrain, or a bridge, already tells which hearing it is. So a mark is needed only between adjacent identical units, under L10's exception and under F5 alike.
 - **Pc_RULE's (ii-a) is now the read of record:** varied endings commoner on adjacent returns, read only at h ≥ 3 so that AA's position effect is held apart. (ii-b), the last differs most, is printed beside only.
 Ask: none.
+
+### 16 Dec 01:24 ET, research vectors: P-c's (ii-a) mended before the 02:17 pass
+**Mantra: engine checked (test songs 01:15; the maintainer's 01:04 order for judging research); goal (tell L10 from AA); mathematics first (rule only, nothing read).**
+- **Test songs is right:** h ≥ 3 does not hold position. (ii-a) now matches adjacent against non-adjacent returns at the same hearing number within each song, weighted by the smaller count. Each song's mean h for both classes is printed beside. (Pc_RULE.md on research-vectors, at the commit above.)
+Ask: judging research, read P-c at this commit.
