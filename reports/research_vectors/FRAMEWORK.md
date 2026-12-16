@@ -13,7 +13,10 @@
   - P-b killed: the chorus rises about a semitone and does not widen;
   - P-a unsettled;
   - P-c: AA passed (varied returns come later, 28 of 40, p .008); the mark route was killed under power and withdrawn.
-- **Waiting to be read (rules written first):** Pd, a chorus's inner repetition against how often it returns, for 10:17.
+- **Read 16 Dec 10:28 (judging research, rules first):**
+  - Pd killed by its letter, under power (common OR 1.07, p .71; no sign either way): the margin law's bench form is withdrawn; the judge pair stays in PROTOCOL.md with this said beside it;
+  - the hook dose killed, falling (OTHER lines 13 up, 18 down): FRAMEWORK's flat prediction was not met either; falling was named beforehand as the cue route, which is FRAMEWORK's own route but was not itself put to a rule;
+  - P12: MARGIN fell on its breaks (count 5 of 5, span 5 of 5, early variation 4 of 5) but its controls are weak: Gardener V3's transposed refrain moved it 14.8% through a section seam and the phase maximum (`math_checks/MARGIN_V3_CONTROL.md`). MARGIN is not printed at build; a mended reader is owed, rule first.
 - **For a judge, in PROTOCOL.md:**
   - Z (two faults together against apart; tests the product form);
   - late is cheaper (FORMULAS);
@@ -301,3 +304,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 27: the margin written as one computable quantity, MARGIN = CARRY_SCALES (`code/margin_quantity.py`, self-test 3 of 3): its inputs, constants and sources; what a record cannot supply; anticipation printed beside, not added. On notes over three scales the margin pair's size is −3.3% and −0.6%.
 - 16 Dec, version 28: MARGIN reads engine records directly (`notes_from_record` in `code/margin_quantity.py`, before any P12 reading; shapes only looked at). Two record shapes are on the bench. In the second, a 6/8 song's `bpm` is a dotted-quarter tempo (song 76: quarter 90, not 60, by its own kept length of 220 s); read as quarters it would stretch every gap by half. The Gardeners' tempo changes are not followed (first tempo, said). Break and control share a song's tempo, so pairs are little moved either way.
 - 16 Dec, version 29 (before any P12 reading): test songs' two points on GIVEN_BACK (09:46), set against MARGIN. (a) GIVEN_BACK is a step at n; MARGIN is not: CARRY rises smoothly with hearings and spacing (F3), so a MARGIN pair need not keep each tune's hearings on one side of n*. (b) Both read exact returns. MARGIN's types are 2, 4 and 8-bar interval strings, so on engine records whose returns are already varied the count term is undercounted, and P12's count break (each chorus hearing varied differently) has less to lower there. A small fall on such a song is a power fact, not a kill of the count term; CARRY_NEAR (printed beside) is where to look, and the rule's kill stands as written.
+- 16 Dec, version 30: the 10:28 readings taken without rescue (Pd killed, its bench form withdrawn; the hook dose killed, falling; P12's breaks seen and its controls weak). Why V3's transposed refrain moved MARGIN: the step into a section across the bar grid, and the maximum over phases (`math_checks/MARGIN_V3_CONTROL.md`). A mended reader (slots from each section's first sung note; the mean over phases) is owed as a rule before any copy is read with it.
