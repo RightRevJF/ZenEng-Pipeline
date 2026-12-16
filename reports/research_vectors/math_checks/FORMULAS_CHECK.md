@@ -98,3 +98,11 @@
   - (ii) **an origin note carries no identity.**
 - So 0.11 to 0.17 is an upper bound on home's own share, and a bound on the share of the stable triad together. **Prediction (d)** (home's share falls as lines lengthen) **needs (i) as stated**: with the triad re-setting, it is the triad's share that should fall.
 - **Grade:** derived given (i) and (ii); with (i) widened to the triad, it reads the triad.
+
+## FORMULAS v5, L10 (the varied return is a mark), 16 Dec, night
+- **Step 1 holds, with a condition it leaves implicit.** Two alike hearings "do not say which hearing this is". That costs something only if **what follows them differs**. If chorus 1 and chorus 2 are both followed by a verse, no mark is needed, because knowing which hearing this is changes nothing a singer does next. The law should read: **a return needs a mark where its continuation differs from its source's, and nothing else tells.** That is what step 3 ("at the end, where the next unit is chosen") already uses. Stated, it sharpens prediction (b): the last refrain (followed by the end, or a tag) needs the mark most, and so does any return followed by something new (a bridge after the second chorus).
+- **Step 2:** "about one bit, so about one note" holds as an order of magnitude. A changed note carries log2 N bits (2 to 3 at five to seven places), more than one bit, so one note is enough.
+- **Steps 3 and 4 hold** given step 1's condition.
+- **Prediction (c)** (the change does not grow with the unit's length) follows. It is the sharpest of the three, because the AA route in FRAMEWORK (below) predicts no such ceiling.
+- **Does L10 meet FRAMEWORK v17's gap? Yes, and FRAMEWORK can now derive it on its own axioms.** F5's second term values arrivals known ahead. An exact return predicts its source's continuation. Where the continuation differs, the listener's anticipation fails at the boundary. A mark at the end restores it. So L10 follows from F5 as well as from L3: **a shared law from two grounds** (FRAMEWORK v18).
+- **Grade:** derived, with step 1's condition (a differing continuation) made explicit.

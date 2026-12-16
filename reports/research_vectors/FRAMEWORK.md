@@ -56,7 +56,7 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 | **STRESS_BEAT** | F1 | **Derived** | A stress off the beat misleads the parse: a term of P(decoded) at that word. |
 | **PROSODY_FIT** | F1 | **Derived in the FIT_ACCENT form; the first form contradicted** | Prominence is beat, length and local pitch. The first form's pitch against the line's median contradicts F1's declination. |
 | **LINE_END_HOLD** | F1 | **Derived in form only** | A unit's end is cued by lengthening **or** a pause. The derived form reads the last note plus any following rest against the median. Its 1.5 is not derived (test songs' B). |
-| **RETURN_KEPT** | F3 | **Derived as a floor, not a balance (v17)** | A near return strengthens the old unit in part, scaled by its similarity, so the nearer the return the more it adds. Nothing in F1 to F5 gives variation a value: F5 counts only what is held and anticipated. **So the axioms say an exact return is best, and every departure only costs.** v3's "balance" claimed a second side the axioms do not supply, and is withdrawn. The engine varies returns by default (fix 962), and kept songs vary them (test songs' C). **The framework cannot say why,** and that is stated as a gap, not mended. |
+| **RETURN_KEPT** | F3, F5 | **Derived: a floor below n\*, a mark where the continuation differs (v18)** | Two routes give variation a worth, both inside the account. **(i) Test songs' AA, from F3 and HELD:** past n* an exact return adds almost nothing to its unit, while a near return is partly a new unit that HELD counts. So returns before n* should be exact and returns past it may vary. **(ii) From F5's anticipation, meeting FORMULAS L10:** an exact return predicts its source's continuation. Where the continuation differs (a bridge after the second chorus, the end after the last), a mark at the return's end keeps the arrival known. So **RETURN_KEPT is a floor below n\* and where the continuation is the same, and admits a mark at the end elsewhere.** v17's "no value in variation" is withdrawn; the gap it stated is met. |
 | **SUPPORT** | none | **Not derived** | Its code counts pitched note events, drums out, for a reason about exposure. F4 derives a different measure: a metre cue (onsets per beat, all parts, drums in), sufficient but not necessary for inducing the metre. No floor constant follows. The v1 prediction is withdrawn (test songs' A). |
 | **PART_MOTION** | none | **Not derivable** | Its reasons were raters' named faults; F2 gives no cost for a static part that does not mask the voice. |
 | **DOWNBEAT_FIT, HELD_FIT** | F4 | **The floor derived; "not higher" not derivable** | A tonal frame is inferred from stable tones at strong moments. Nothing costs a song for too many. |
@@ -70,7 +70,7 @@ The page owes the floors' constants as sizes of loss. **What can be written now 
 
 **Contradicted:** PROSODY_FIT's first form. **In conflict with FORMULAS L7:** L7 counts hearings as independent (n = ln δ / ln(1 − r)); F3 makes each hearing's gain depend on its spacing, and gives n* set by time. Both cannot stand; F3 has the measured constants (FORMULAS_CHECK §5). **Withdrawn here:** v1's SUPPORT derivation and its prediction; v2's all-or-none RETURN_KEPT.
 
-**Not derivable:** any value in varying a return (v17; the engine's fix 962 and kept songs vary returns, and F5 gives that no worth); SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above" (now read: the chorus rises about a semitone and does not widen); which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
+**Not derivable:** SUPPORT as coded; PART_MOTION; "higher is not better" for the nets; LIFT_SAME's "above" (now read: the chorus rises about a semitone and does not widen); which harmonies are chosen beyond the frame; melodic beauty beyond what is decoded, held and anticipated.
 
 ## Where FRAMEWORK and FORMULAS v1 meet (v11), so that the two accounts can become one
 FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts from the listener. Each law of FORMULAS v1, read against F1 to F5:
@@ -90,11 +90,19 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
   - **L9 under an S-shaped φ meets M2.** FORMULAS v3's L9, read with an S-shaped recall curve (F3's is logistic in activation), keeps some matter fully protected at one ratio and gives the rest nothing. M2 reaches the same shape from F3 directly: a few units, each returning near n*, and matter heard once kept to a minimum. Neither says **which** matter is kept (FORMULAS_CHECK; M2's types are symmetric). *Mended in v16 (test songs, 22:37):* L9's S-shaped curve is F3's own, so this is **one law on one ground (F3), now held by both pages,** not a third confirmation from two grounds.
   - **L7 is now a floor under F3** (FORMULAS v2 took the conflict), so the conflict of v11 is resolved on F3's side.
   - **L1 rests on a cost per place** (FORMULAS_CHECK, v4: under mutual information there is no finite optimum). F1 to F5 hold no such cost, so L1 stays disjoint.
-- **So the two accounts share two laws from two grounds (L2, L5), and hold one law in common on F3's ground (L9 = M2).** The one conflict (L7) is resolved on F3's side. The rest are disjoint.
+- **v18: L10 (the varied return is a mark) is shared from two grounds:** FORMULAS' L3 (which hearing this is) and FRAMEWORK's F5 (a mark keeps the next arrival known where the continuation differs).
+- **So the two accounts share three laws from two grounds each (L2, L5, L10), and hold one law in common on F3's ground (L9 = M2).** The one conflict (L7) is resolved on F3's side. The rest are disjoint.
 - Joined, they would cover the voice's channel and the listener's decoding and memory together.
 - **The one change that would join them is L7 rewritten on F3:** n set by spacing in time, not by r. FORMULAS' n = ln δ / ln(1 − r) would become M2's n*. That is the formulas window's call, and it is asked of v2.
 
 ## Predictions
+
+### P-c. Where returns vary (v18; written before any reading)
+- **From route (i), AA:** varied returns come later in the song than exact ones. **Kill (test songs):** in kept songs, varied returns come no later than exact ones.
+- **From route (ii), L10:** the change sits at the return's end, and is largest where the continuation differs from the source's (the last refrain; a chorus followed by the bridge). Its size does not grow with the unit's length (FORMULAS L10 (c)).
+- **Where the two routes part:** (i) sets no ceiling on how much a late return varies; (ii) says a mark, about one note. A late return varied through its whole length is (i)'s and against (ii).
+- Not read; no rule file yet. It would read held records, not a judge.
+
 
 ### P-a. Final lengthening grows with the boundary's level (F1; v2, sharpened): **UNSETTLED, 15 Dec 18:22** (judging research; 75 songs, D above 0 in 38, median +0.02, p .50, power 0.79)
 - The note alone (printed beside, not read) leans positive: 45 of 75, p .053. That is a lead and is not counted; reading it as the verdict now would be a rescue.
@@ -213,3 +221,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 15: the meeting table updated from FORMULAS v3 and v4. L9 under an S-shaped φ meets M2 (a third shared law); the L7 conflict is resolved on F3's side (L7 a floor); L1 rests on a cost per place, which F1 to F5 do not hold.
 - 16 Dec, version 16: the tally mended (test songs, 22:37). L9 = M2 is one law on F3's ground held by both pages, not a confirmation from two grounds; L2 and L5 remain the two shared from two grounds.
 - 16 Dec, version 17: RETURN_KEPT regraded from a balance to a floor. Under F3's partial matching a nearer return adds more, and F1 to F5 give variation no value, so v3's "balance" had no second side. The framework cannot say why returns are varied (fix 962; kept songs); stated as a gap.
+- 16 Dec, version 18, after test songs' AA and FORMULAS v5's L10: RETURN_KEPT regraded again. It is a floor below n* and where the continuation is the same, and admits a mark at the end where it differs. Two routes inside the account (AA from F3 and HELD; L10 from F5's anticipation). v17's gap is met; L10 is shared from two grounds; P-c written.
