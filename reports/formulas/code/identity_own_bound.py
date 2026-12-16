@@ -104,6 +104,30 @@ def own_and_bound(lines, world):
             "tokens": n, "types": len(types)}
 
 
+def belonging(lines, world):
+    """For each line type: the bits by which the song's OTHER lines explain it beyond the world (not shared out among
+    carriers). It is the transplant test's reading (IDENTITY.md R3): a song's own line belongs; a foreign line put in
+    its place does not. Returns {line type tokens: bits}."""
+    types = types_of(lines)
+    wtypes = [u for s in world for u in types_of(s)]
+    wpool = _subs(wtypes)
+    pools = [_subs([u]) for u in types]
+    lw = math.log2(max(sum(len(u) for u in wtypes), 2))
+    ls = math.log2(max(sum(len(u) for u in types), 2))
+    out = {}
+    for p, u in enumerate(types):
+        w = _match(u, wpool)
+        per = [_match(u, pools[q]) for q in range(len(types)) if q != p]
+        tot = 0.0
+        for t in range(len(u)):
+            cw = min(PLAIN, lw / w[t]) if w[t] else PLAIN
+            a_ = max((x[t] for x in per), default=0)
+            cs = min(PLAIN, ls / a_) if a_ else PLAIN
+            tot += max(0.0, cw - cs)
+        out[u] = tot
+    return out
+
+
 def exposure(lines, world, n=3):
     """A give-back constraint the push can move under (asked by test songs, 16 Dec 16:15), at the scale of the figure.
     The exposure of a token = the hearings of its own line type, plus the hearings of every other line type of the song
@@ -141,7 +165,7 @@ def whole_floor(lines, world, n=20, seed=0):
     because nothing own is shared between unlike lines."""
     rng = random.Random(seed)
     I0 = own_and_bound(lines, world)["I"]
-    top = 0.0
+    top = tot = 0.0
     for _ in range(n):
         memo, y = {}, []
         for ln in lines:
@@ -151,8 +175,12 @@ def whole_floor(lines, world, n=20, seed=0):
                 rng.shuffle(ps)
                 memo[key] = ps
             y.append([(o, d, p2) for (o, d, _), p2 in zip(ln, memo[key])])
-        top = max(top, own_and_bound(y, world)["I"])
-    return {"PASS": I0 > top, "I": I0, "TOP_SHUFFLED": top}
+        v = own_and_bound(y, world)["I"]
+        top = max(top, v)
+        tot += v
+    # EXCESS: I above the mean of its own scrambled copies. Raw I has a chance floor that is higher for wilder notes,
+    # so two different songs (or a song and its damage) are compared by EXCESS, never by raw I (found 16 Dec 18:4x).
+    return {"PASS": I0 > top, "I": I0, "TOP_SHUFFLED": top, "EXCESS": I0 - tot / n}
 
 
 def form_of(lines):

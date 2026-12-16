@@ -215,6 +215,7 @@ FORMULAS' principle P: a song is the most particular thing that can still be giv
 - **Blind to redundancy.** Each line of the organism replaced by a random line in turn: 26.8 stays 27 (five of six cases). The idea it carried still lies in two other parts, so nothing is lost. Counting per part instead sees the damage and then counts a family of near copies many times. I have not found a count that does both without a free choice: the choice is φ, the same unknown as in FORMULAS section 8. **The yardstick's damage case is where this will be tried.**
 - **A family of near copies reads as high as an organism** in the match form (31.9 against 35.6). It is one line's worth of own matter, truly bound. Whether that is a fault is a question about music, not arithmetic.
 - **Chance.** A floor of 6 to 12 bits remains on shuffled songs in the match form (a small pool makes a cheap pointer). One made-up noise song has a chance repeat worth 28 bits.
+- **Raw I must not be compared across songs** (found 16 Dec 18:4x by a dry run of my own rule file): its chance floor is higher the wilder the notes, so a random-pitch copy can read above a song whose lines are unrelated. Comparisons are made by EXCESS (I less the mean of the song's own scrambled copies) or by the floor.
 - **Exact stretches only.** A varied return is two things here. Not mended.
 - **The world.** A record does not hold the other songs. For the engine's own songs the world is at hand: its other songs, and whatever it was built from.
 
@@ -355,6 +356,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 5, added: raw I is not comparable across songs (8.6); `belonging()` and EXCESS in the code; `rules/WHOLE_FLOOR_READING.md` written, then mended before any reading after a dry run on made-up benches.
 - 16 Dec 2026, version 5: 8.11 (the song's own graph read as what the singer must steer; forks and merges; it does not explain a literal return) and 8.12 (research vectors' section 11 checked; the join offered as a floor against the song's own scrambled self; where the question stands).
 - 16 Dec 2026, version 4: the clone test's reading recorded (alone, the join fails marks 3 and 4); a push under a figure-scale floor, expectation committed first, went against me; **8.3 withdrawn, 8.8 regraded to a count on paper**; 8.10 added (form is the walk, matter is the graph; the lemma; the order of sections bounded). A sixth move (two lines exchanging endings) added to the code, said.
 - 16 Dec 2026, version 3, added 8.8: a count of the forms that tie under the trade with give-back (on one stated assumption).
