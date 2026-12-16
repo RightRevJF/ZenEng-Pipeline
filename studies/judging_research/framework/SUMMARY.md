@@ -160,3 +160,8 @@ Running table: `studies/bench/TABLE.md`.
 **The 02:17 pass, 16 Dec: test songs' probe P11 on B2 (`studies/bench/p11/`; rule 46bf1c43, one run).** The stress swap (the first stressed on-beat syllable trades places in time with the unstressed note after it, in the chosen verse lines) on six songs, with its control (two unstressed notes trade pitches).
 - **STRESS_BEAT passes B2: 6 of 6 songs read worse (cost +0.02 to +0.13), the control moves it by exactly 0 on 6 of 6.** p .016, power 0.26 (the smallest set the count rule can pass). FIT2, reported, the same: 6 of 6, control 0.
 - **Standing:** the maintainer's condition for late-is-cheaper's fault is met; test songs may build its pairs on the swap. This says the floor sees the fault; it says nothing yet about late against early, which is the law's own test.
+
+**The 02:17 pass, 16 Dec: FORMULAS' range law (`framework/range_law/`; rule RANGE_RULE.md at 3d08040d mapped at 53a4d0b4; one run).** The Open Hymnal Project's own statement recorded first (`LICENCE_openhymnal.md`: 284 of 305 headers "copyright: public domain"; tunes PD by header only; two copyrighted tunes and the Choir folder out). CROWD 266 hymn tunes (top line), SOLO the bench's 77 CoCoPops lead lines.
+- **Pass (weak by the rule's own word): d90 +9 semitones on whole tunes (24 against 15), p < .0001; +1.1 on hymn-length windows (16.1 against 15).** Most of the whole-tune gap is length; the matched margin is about a semitone.
+- Beside: hymn tunes' median span 12, none over 17, 42% over an octave; the common window 1.21 against 1.55.
+- **Standing:** the range law's direction (a crowd's ceiling below one voice's) survives one contrast with every confound on its side; no level is derived. A floor of the channel, not a judge.
