@@ -79,12 +79,14 @@ def stretches(lines):
 
 
 def unexplained(line, pool):
-    """bits of a line not covered by stretches (3 moves or more) found in the pool: a greedy longest-first cover"""
+    """bits of a line not lying in any stretch (MINLEN moves or more) that is found in the pool.
+    A move is explained if ANY found stretch covers it, so a larger pool never explains less
+    (the first form took the longest stretch first and let it block shorter ones: fixed 16 Dec)."""
     n, covered = len(line), [False] * len(line)
-    for length in range(n, MINLEN - 1, -1):
-        for i in range(0, n - length + 1):
-            if not any(covered[i:i + length]) and canon(tuple(line[i:i + length])) in pool:
-                for t in range(i, i + length):
+    for i in range(n):
+        for j in range(i + MINLEN, n + 1):
+            if canon(tuple(line[i:j])) in pool:
+                for t in range(i, j):
                     covered[t] = True
     return sum(bits(k) for k, c in zip(line, covered) if not c), sum(bits(k) for k in line)
 

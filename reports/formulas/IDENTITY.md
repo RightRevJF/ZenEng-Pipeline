@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 1, 16 Dec 2026. Written without reading research vectors' work on the same question. The arithmetic is `code/identity_rivals.py`, on made-up songs; its output is beside it. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 2, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py` and `code/identity_match.py`, on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -17,7 +17,17 @@
 
 **The thought that sorts them: identity is not being interchangeable.** A part that could be lifted into any other song is not this song's. A whole that could be mistaken for another whole is not itself. R3 is the first sentence made exact, R2 the second. **And a recipe is, by definition, a part that belongs to every song.** So any definition that subtracts what the other songs also have cannot be pushed up by a recipe: do the same thing to every song and it cancels. R2 and R3 have that property by construction. R1 and R4 do not, and section 5 shows where each of them turns into a recipe.
 
-**My own view, kept apart from the definitions:** R3 with R2 as its outward face is the one I would work on. "Itself" is R3. "And no other" is R2. I do not claim either is right, and nothing here has been read on a song.
+**Version 2 joins R2 and R3 into one definition (section 9):**
+
+> **A song is itself by what its unlike parts share with each other and with no other song.**
+> I(x | W) = the bits a song saves on itself beyond what the world saves on it.
+
+- It is the project's own principle P ("the most particular thing that can still be given back") written as one quantity: *particular* is "not in the world", *given back* is "recoverable from the song's own other parts".
+- **Three things hold by definition, not by experiment:** a clone has none (its matter is in the world), nothing done to every song can raise it by more than a pointer's worth (it is then in the world), and a loop and noise both read zero.
+- **It has no shortest-stretch constant.** It says a song has identity where it quotes itself at greater length than the world quotes it.
+- **Its known weakness:** counted once, it does not notice the loss of one of three carriers of an idea. Section 9.6.
+
+**My own view, kept apart from the definitions:** the join is the one I would work on. I do not claim it is right, and nothing here has been read on a song.
 
 ## 1. What the project already holds on identity (mantra 1)
 
@@ -73,12 +83,12 @@ Notation. A song x is a list of parts (lines here; sections or streams equally).
 - **The test it is built on: the transplant.** Put another song's bridge in this song. If nothing is lost, the bridge was never this song's.
 - **Kin.** Tononi, Sporns and Edelman's measure of a system that is at once differentiated and integrated: low when parts are independent, low when they are copies, high between.
 - **What it would make of music.** A song is an organism. Verse, chorus and bridge are different, and each implies the others: the chorus turns the verse's figure over, the bridge runs it backward. **The writer's ways become one thing under it:** way 3 is belonging between streams (tune and words); way 2 is belonging between scales (the phrase's shape is the section's shape); belonging between sections is the same quantity again. A clone, in this view, is a song whose parts are interchangeable with other songs' parts.
-- **Loop and noise.** Loop: 0, there are no unlike parts. Noise: near 0. Clear of both ends, and of the medley (0.12) and of unrelated pairs (0.27).
+- **Loop and noise.** Loop: 0, there are no unlike parts. Noise: near 0. Clear of both ends, and of the medley (0.21) and of unrelated pairs (0.27).
 - **Where it leans toward a recipe.** A family of near copies of one line scores well (VARIANTS, 0.43): "vary one idea for ever" is a way up. Less than R1's or R2's, since the share is bounded by 1 and each near copy adds little matter, but it is there.
 - **Why a recipe applied to every song cannot raise it.** The donors have the recipe's feature too, and it is subtracted.
 - **The trade.** Belonging helps give-back (each part cues the others) and costs variety (a part wholly explained by the rest says nothing new). The best is between, and which parts are tied to which, and how, is free: many best answers.
 - **Computable?** Yes, with the same compressor and a set of donors. A record cannot supply: the donors; near relations; the words' share (belonging between tune and words needs the words' stresses and sense).
-- **False if.** A song with a foreign bridge sewn in reads as high as before (on the table it falls, 0.62 to 0.26). Or if judges cannot tell a song's own bridge from a transplanted one of the same key, metre and length: then belonging is not something a listener holds.
+- **False if.** A song with a foreign bridge sewn in reads as high as before (on the table it falls, 0.88 to 0.33). Or if judges cannot tell a song's own bridge from a transplanted one of the same key, metre and length: then belonging is not something a listener holds.
 - **How it differs from what was tried.** M4a (shared motifs between verse and chorus) asked whether sharing helps memory, and found "share everything" wins. R3 counts only unlike parts and subtracts the foreign share, so "share everything" is the loop and reads 0.
 
 ### R4. Broken symmetry: a song is itself by which symmetries it keeps, and where it breaks them
@@ -96,20 +106,20 @@ Notation. A song x is a list of parts (lines here; sections or streams equally).
 | Made-up song | R1 own law | R2 margin | R3 belonging (share) | R4 walls |
 |---|---|---|---|---|
 | LOOP, one line eight times | 27 | 27 | 0.00 | 7 |
-| MEDLEY, eight unrelated lines | 12 | 118 | 0.12 | 0 |
-| PAIRS, four unrelated lines each twice | **88** | 84 | 0.27 | 55 |
+| MEDLEY, eight unrelated lines | 12 | 114 | 0.21 | 0 |
+| PAIRS, four unrelated lines each twice | **88** | 82 | 0.27 | 55 |
 | VARIANTS, one line and seven near copies | 13 | 137 | 0.43 | 62 |
-| ORGANISM, three seeds turned and joined | 32 | 96 | **0.62** | **208** |
-| ORGANISM 2, the same plan, other seeds | 36 | 115 | **0.78** | **214** |
+| ORGANISM, three seeds turned and joined | 32 | 96 | **0.88** | **208** |
+| ORGANISM 2, the same plan, other seeds | 36 | 115 | **0.90** | **214** |
 | NOISE, eight wild unrelated lines | 28 | **441** | 0.13 | 0 |
-| CLONE of the organism, a few notes changed | 32 | **24** | 0.45 | 236 |
-| CHIMERA, the organism with foreign bridge and chorus line | 62 | 52 | **0.26** | 140 |
-| STOCK, stock phrases in a private order | 65 | **17** | 0.63 | 74 |
+| CLONE of the organism, a few notes changed | 32 | **18** | 0.62 | 236 |
+| CHIMERA, the organism with foreign bridge and chorus line | 62 | 46 | **0.33** | 140 |
+| STOCK, stock phrases in a private order | 65 | **0** | 0.61 | 74 |
 
 **Read across, they disagree where it matters:**
-- **The clone.** R2 alone sees it (96 to 24, and the original falls to 0 once the clone exists). R1 and R4 read a clone as the song, and R3 drops only a little (0.62 to 0.45).
+- **The clone.** R2 alone sees it (96 to 18, and the original falls to 0 once the clone exists). R1 and R4 read a clone as the song, and R3 drops only a little (0.88 to 0.62).
 - **The chimera.** R3 and R4 fall. R1 rises. R2 falls for the wrong reason (less matter).
-- **Stock phrases.** R2 alone sees them (17). R1 and R3 read a song of stock phrases as fully itself.
+- **Stock phrases.** R2 alone sees them (0). R1 and R3 read a song of stock phrases as fully itself.
 - **Noise.** R2 puts it highest. The other three put it at the bottom.
 - **Unrelated pairs.** R1 puts them highest. R3 puts them low.
 
@@ -135,16 +145,81 @@ Notation. A song x is a list of parts (lines here; sections or streams equally).
 - **R3:** a transplanted bridge of the same key, metre and length cannot be told from the song's own.
 - **R4:** two different tunes on one plan of returns are one song.
 
-## 8. Next (no rule is owed today, and none is written)
-1. Join R3 and R2 into one statement and see whether the join can be derived, not only observed on toys: a part's belonging and a whole's margin are the same subtraction at two scales.
-2. Replace exact stretches by near ones without a free constant, so that a varied return is one thing and not two.
-3. Say what bounds R3 from above against give-back, as a law with an optimum inside.
-4. Read research vectors' definitions once this is posted, and check their steps.
+## 8. The join: own and bound
+
+### 8.1 Two questions of every bit of a song
+Ask of each bit of a song's matter: **is it in the world** (the other songs)? and **is it in the song's other, unlike parts**?
+
+| | In the song's other parts: **bound** | Not: **loose** |
+|---|---|---|
+| **In the world: common** | stock, used again | stock, said once |
+| **Not in the world: own** | **OWN AND BOUND: the song's identity** | new, and said once |
+
+- Noise is all "own, loose". A song of stock phrases is all "common". A loop has no unlike parts. A clone's matter is all "common" once the original is known.
+- R2 counted the whole bottom row. R3 counted the whole left column (less a correction). **The join counts their meeting.**
+
+### 8.2 The definition
+With the song's parts u₁…uₙ (each distinct part once) and the world W:
+
+**I(x | W) = K(x | W) − Σ_u K(u | W, the song's other parts)**
+
+- In words: the song's own matter, less the part of it that lies in one place only. Each bit is counted once, however many parts carry it.
+- In information theory's terms it is what the song's parts tell about each other once the world is known (a conditional form of what is called binding information, or dual total correlation; named from memory).
+- **A way to compute it with no shortest-stretch constant** (`code/identity_match.py`): a move lying in a stretch of length L found in a pool of N moves costs log₂N / L bits, or its plain price if that is less. The world is the larger pool, so its pointer is dearer. A move adds to I when the song's other parts explain it more cheaply than the world does.
+- **So: a song has identity where it quotes itself at greater length than the world quotes it.**
+
+### 8.3 Where it comes from: P, as one quantity
+FORMULAS' principle P: a song is the most particular thing that can still be given back.
+- *Particular* means: not to be had from the other songs. That is "own".
+- *Given back* means: recoverable. A bit that lies in two unlike parts of a song can be recovered from the song itself; a bit said once cannot. That is "bound".
+- So "own and bound" is P's two halves as a single count, where FORMULAS had them as a quantity to raise and a limit to keep.
+- **What this does not earn:** P has passed nothing. Its one tested consequence (the dose form) was killed, by three choices added to P and not by P (FORMULAS 8.2). The join inherits P's standing: unread.
+
+### 8.4 What holds by definition
+1. **No clones.** If x′ is x with δ bits changed, then with x′ in the world I(x) ≤ δ. Two songs that converge lose what they share. *On the made-up organism: 26.8 bits, and 0.0 once its clone is in the world.*
+2. **No recipe, up to a pointer.** Matter put into every song is in the world, and the song explains it no better than the world does, except that it is nearer to hand: the saving is at most one pointer's difference, log₂(size of the world ÷ size of the song), for each stretch, however long the stretch. *On the toys, a five-move tag on every line of every song: the stretch form fell (26.8 to 9.8, one tag, by chance matches in a crowded toy world); the match form rose by about 5 bits (13.4 to 18.8, mean of 20 tags), which is that pointer difference. So the match form leaks a little here, and I count it a fault of the estimate.*
+3. **Crystal and gas.** A loop has one distinct part: 0. Unrelated lines share nothing: 0 but for chance.
+4. **The bound.** I ≤ the song's own matter, with equality when every own bit lies in at least two unlike parts. **This is where it converges, and I say so:** pushed to the top, every song has "nothing new said only once". That is a condition on form. It is not a shape: which ideas, and by what turn each is said again, stay free, and by (1) the songs cannot converge in matter.
+5. **Arrangement.** It reads the same with the whole played twice, with a bar of silence, with a verse and chorus cut, and (but for chance) with the lines in another order. *Organism: 26.8 in each case; 23.3 with lines reordered.* **This is a prediction, not a convenience:** an edit, a medley cut and a live reordering are heard as the same song. If they are not, the definition is wrong.
+
+### 8.5 The scale it lives at
+- The world's chance match length grows with the world: about log₂(size of the world) ÷ (bits per note). A million songs of three hundred notes is 28 bits. **At 2.5 to 5 bits a note (not known: FORMULAS L4), anything shorter than about 6 to 11 notes is already somewhere in the world.**
+- So in the notes alone, identity cannot sit in cells. It can sit only in stretches of about a line, or in *joins*: which cell follows which, or which tune goes with which words and which sound. In joined streams the world is sparse and a short thing can be own.
+- This agrees with two things the project holds without having been fitted to them: L8 (4 to 8 notes can single out a song), and the arena (newness of the written tune's small patterns ranked nothing; unlikeness of sound and of title words passed).
+- **On made-up songs the reading parts the cases only once the motifs outrun chance matches** (30 fresh worlds each):
+
+| Motif length | Organism | Medley | Unrelated pairs | Near copies of one line | Organism, lines shuffled inside | Clone, original known | Chimera | Self match / world match |
+|---|---|---|---|---|---|---|---|---|
+| 4 moves | 13.9 | 8.2 | 3.9 | 15.1 | 7.0 | 8.9 | 10.4 | 4.2 / 4.2 |
+| 6 moves | 24.4 | 9.4 | 5.4 | 24.0 | 9.2 | 9.4 | 17.7 | 6.0 / 4.7 |
+| 8 moves | 35.6 | 13.1 | 7.0 | 31.9 | 11.7 | 10.2 | 27.0 | 7.8 / 5.0 |
+
+(bits; `code/identity_match_output.txt`)
+
+### 8.6 Faults I can see
+- **Blind to redundancy.** Each line of the organism replaced by a random line in turn: 26.8 stays 27 (five of six cases). The idea it carried still lies in two other parts, so nothing is lost. Counting per part instead sees the damage and then counts a family of near copies many times. I have not found a count that does both without a free choice. **The yardstick's damage case is where this will be tried.**
+- **A family of near copies reads as high as an organism** in the match form (31.9 against 35.6). It is one line's worth of own matter, truly bound. Whether that is a fault is a question about music, not arithmetic.
+- **Chance.** A floor of 6 to 12 bits remains on shuffled songs in the match form (a small pool makes a cheap pointer). One made-up noise song has a chance repeat worth 28 bits.
+- **Exact stretches only.** A varied return is two things here. Not mended.
+- **The world.** A record does not hold the other songs. For the engine's own songs the world is at hand: its other songs, and whatever it was built from.
+
+### 8.7 False if
+- Sections reordered, or a verse cut, make it another song to its hearers.
+- A song's own bridge and a foreign bridge of the same key, metre and length cannot be told apart.
+- Kept songs do not quote themselves at greater length than the world quotes them, in any stream or join of streams.
+- Two songs high on it are heard as the same song. (By 8.4 (1) this cannot happen in the stream measured; it would mean the stream is the wrong one.)
+
+## 9. Next (no rule is owed, and none is written)
+1. A count that sees damage without multiplying near copies, or a proof that none exists without a free choice.
+2. Near returns: "the same thing, varied" as one thing, with the allowed turns stated beforehand and no free constant.
+3. The join across streams (tune with words), where 8.5 says identity in a large world must sit.
+4. Check research vectors' definitions when they are posted.
 
 ## Sources
 - Checked by search this turn: Fine and Wilf 1965, *Proceedings of the American Mathematical Society* 16, 109 to 114 (the periodicity lemma); Tononi, Sporns and Edelman 1994, *PNAS* 91(11), 5033 to 5037; Gell-Mann and Lloyd, "Effective complexity" (Santa Fe Institute working paper; book chapter 2004).
-- From memory, not checked: Schrödinger, *What Is Life?* (1944), for "aperiodic crystal".
+- From memory, not checked: Schrödinger, *What Is Life?* (1944), for "aperiodic crystal"; Ziv and Merhav 1993 (cross-parsing by match lengths); Han 1975 (dual total correlation).
 - From the repository: TRIED.md (the arena, the theory track, M4a); the paper's Windows 177 to 179; test songs' I2.
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 2: the join (section 8), its lemmas, its scale and its faults. **A fault of version 1's arithmetic mended:** the cover of a line took the longest stretch first and let it block shorter ones, so a larger pool could explain less. Now a move is explained if any found stretch covers it. Section 4's R2 and R3 columns changed (the organism's belonging 0.62 to 0.88, the chimera's 0.26 to 0.33, the clone's margin 24 to 18, the stock song's 17 to 0); no ordering in section 4 changed.

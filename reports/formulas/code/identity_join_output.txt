@@ -1,0 +1,22 @@
+IDENTITY, the join: own and bound = the matter a song's unlike parts share with each other and with no other song (made-up songs)
+
+song                                                       said once  common  own,loose  OWN,BOUND  share  chance
+LOOP (one line, eight times)                                    26.7     0.0       26.7        0.0   0.00     0.0
+MEDLEY (eight unrelated lines)                                 143.4    46.9       82.1       14.3   0.10     5.2
+PAIRS (A A B B C C D D, unrelated)                              82.4    13.9       55.1       13.3   0.16     1.9
+VARIANTS (one line and seven near copies)                      123.6    32.0       91.5        0.0   0.00     5.2
+ORGANISM (three seeds, turned and joined)                       41.8     6.2        8.8       26.8   0.64     2.8
+ORGANISM 2 (the same plan, other seeds)                         45.4    11.3        9.3       24.7   0.54     8.6
+NOISE (eight wild unrelated lines)                             413.1     0.0      384.8       28.3   0.07     0.0
+CLONE of ORGANISM (a few notes changed) (original unknown)      73.2    11.9       26.7       34.6   0.47     8.7
+CLONE of ORGANISM (a few notes changed) (original known)        73.2    55.3       17.9        0.0   0.00     7.3
+CHIMERA (ORGANISM with foreign bridge an (original unknown)      97.1    20.5       53.9       22.7   0.23     3.6
+CHIMERA (ORGANISM with foreign bridge an (original known)       97.1    50.9       46.2        0.0   0.00     3.3
+STOCK (stock phrases in a private order, with returns)          58.7    58.7        0.0        0.0   0.00     1.0
+
+Lemma checks on the organism:
+  1 no clones   : own and bound 26.8; once its clone is in the world 0.0
+  2 no recipe   : one five-move tag put on every line of every song: 9.8 (was 26.8); on this song alone: 26.3 (the tag is 12.9 bits)
+  3 arrangement : lines in another order 23.3; the whole played twice 26.8; a line of silence added 26.8; a verse and chorus cut 26.8
+  4 damage      : each distinct line in turn replaced by a random line (mean of 20): 27, 27, 31, 27, 27, 27 (whole: 27)
+                  every line's moves shuffled inside the line (mean of 20): 3.1
