@@ -27,7 +27,7 @@ This page is the give-back half. What makes a whole song itself and no other is 
   - A B C D against A A B A at 4 or more returns (both pages);
   - the section orders (span; the fitted constants).
 - **The margin, after 10:28:** no margin law stands on the bench. Pd's bench form is withdrawn; the A B C D judge pair stays last in PROTOCOL.md with that kill beside it. MARGIN saw its breaks but its controls moved; MARGIN2 (section-anchored slots, no phase maximum; `rules/MARGIN2_RULE.md`) waits on P12b, and neither is printed at build until it passes.
-- **Waiting to be read (rules written first):** Pe, the cue route (leaps onto unstressed syllables rarer in refrains heard more, other leaps not; Open Hymnal tunes, one text a tune; `rules/Pe_CUE_RULE.md`); P12b for MARGIN2.
+- **Read 16 Dec 14:52 (judging research):** Pe killed (rho +0.013, p .54, 58 refrain hymns, power 0.68 at k 0.5): the cue route is withdrawn, and the 10:28 fall has no derivation here. P12b: MARGIN2's controls exact on all 12 copies, but only two songs met the floor marks, so no reading; by its rule no leave to print, and the maintainer has closed it.
 - **Its limit:** between two sound songs it ranks only by memory's counts and anticipation.
 - **With FORMULAS:** shares L2 and L5 from two grounds, holds L9 = M2 on F3's ground, resolves L7 on F3's side, and parts on the identity term.
 
@@ -317,3 +317,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 35: the summary at the top brought to 13:20 (the margin after 10:28; Pe and P12b waiting).
 - 16 Dec, version 36: Pe's power said before reading (`code/pe_power.py`): the false-pass rate is 0.05; at k 0.5 power is 0.32, 0.55 and 0.81 at 20, 40 and 80 refrain hymns. A kill under 40 hymns is under power.
 - 16 Dec, version 37: MARGIN2's two exact controls checked on real records before P12b, on originals only (songs 52 and 54; my own pad and transposed Chorus 2, no P12b copy opened, no MARGIN2 value printed): both read exactly the same. The 'not derived' list brought up to date.
+- 16 Dec, version 38: Pe killed (the cue route withdrawn); P12b no reading (MARGIN2 closed by the maintainer, its controls exact). Taken without rescue.
