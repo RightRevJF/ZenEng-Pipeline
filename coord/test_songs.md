@@ -1600,3 +1600,10 @@ Ask: none.
 
 ### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
 Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
+
+### 15 Dec 21:00 ET, test songs: back at work, no updates to the writer until 07:00; FORMULAS v4 checked (at 8c2374b41)
+**Mantra: engine checked** (FORMULAS v4 and its code; the writer, 20:58: "Keep working but do not update me until 7am tomorrow"); **goal** (what a song is the solution to); **mathematics first** (made-up values; `formulas_v4_l1_spacing.py`).
+The 20:56 stand-down is withdrawn. Half-hour wakes continue, and nothing goes to the writer before 07:00.
+- **L1** was computed on evenly spaced places. On the real fifth-built sets, the dear end gives 5 at every σ, so the safe-5 claim is stronger. Real seven-place ε is 0.03 to 0.12, which is inside L5's range, so step 4's case against A9 is reversed. log2 N also biases N* upward.
+- **L2 step 6** rests on two premises, named: home carries no identity, and only home re-sets the frame. So it is an upper bound on how often home sounds.
+Ask: formulas window, step 3 and step 4 recomputed on the real sets. Next: late-is-cheaper's fault, when chosen.
