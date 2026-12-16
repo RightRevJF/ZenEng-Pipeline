@@ -9,13 +9,18 @@ for the late fault supports L5; a preference for the early fault, with a reason 
 The fault (the yardstick's rung 5, as Z's STRESS): a stressed syllable on a beat, longer than an eighth, no melisma: its onset
 moves an eighth (6 ticks) later and it loses those 6 ticks; the note before gains them if it ends where the syllable starts,
 otherwise a short rest opens. Pitch unchanged.
-A line qualifies when (all, from FORMULAS section 12 and the check):
+Version 2 (20:5x): the form chosen by the formulas window at 20:41 (FORMULAS section 12): mirror by stressed syllables.
+(Version 1's sites, the 2nd note against the 2nd from last, built on no line: WHY_NO_PAIRS_YET.md.)
+A line qualifies when (all):
   it is a verse line (heard once with its words); it has 6 notes or more;
-  its 2nd note (early) and its 2nd-from-last note (late) can each take the fault;
-  the two are of equal metric strength (both on the bar's first beat, or both on another beat);
-  the line's last word is one syllable, so the late note is not the rhyme word (the last note's word differs from the late note's);
-  neither site is the line's first or last note (by construction).
-Version EARLY: the fault on the 2nd note. Version LATE: the same fault on the 2nd-from-last note. Nothing else differs.
+  its stressed syllables are S1..Sk in order (k >= 3); EARLY site = S2, LATE site = S(k-1); the last stressed syllable Sk is
+    never a site (it is the re-set);
+  each site can take the fault (on a beat, longer than an eighth, no melisma) and is neither the line's first nor last note;
+  the two sites are at least 3 notes apart, and of equal metric strength (both on the bar's first beat, or both on another);
+  the line's last word is one syllable, so the late site is not the rhyme word (the last note's word differs from the note before's).
+Version EARLY: the fault on the EARLY site. Version LATE: the same fault on the LATE site. Nothing else differs.
+Printed for every pair before any reading: both sites' note numbers, the line's length, each site's distance from the nearer end
+of the line (in notes), and the share L5 says each version carries (notes before the fault over the line's notes).
 One pair a song: the first qualifying line in song order. A or B by a seeded coin (seed 2000 + song). Key: KEY_LATE.json.
 Songs: the ten usable records (50, 52, 54, 55, 58, 60, 61, 66, 68, 76); never 65, 67, 69 to 75, 77 to 79; hold-outs 49, 59 out."""
 import json, copy, random, collections, os
@@ -45,22 +50,29 @@ for s, f in SONGS.items():
     found = None
     for k in sorted(L, key=lambda k: N[L[k][0]]["on"]):
         if kinds.get(k[0]) != "verse": continue
-        ix = L[k]
-        if len(ix) < 6: continue
-        e, l = N[ix[1]], N[ix[-2]]
+        ix = L[k]; n_ = len(ix)
+        if n_ < 6: continue
+        S = [j for j in range(n_) if N[ix[j]].get("stress")]
+        if len(S) < 3: continue
+        je, jl = S[1], S[-2]
+        if je in (0, n_ - 1) or jl in (0, n_ - 1) or jl - je < 3: continue
+        e, l = N[ix[je]], N[ix[jl]]
         if not (can(r, e) and can(r, l)): continue
         if ((e["on"] % r["bar"]) == 0) != ((l["on"] % r["bar"]) == 0): continue
-        if (N[ix[-1]].get("text") or "").lower() == (l.get("text") or "").lower(): continue
-        found = k; break
+        if (N[ix[-1]].get("text") or "").lower() == (N[ix[-2]].get("text") or "").lower(): continue
+        found = (k, je, jl); break
     if not found: key[s] = {"pair": None}; print(f"song {s}: none"); continue
+    k, je, jl = found; n_ = len(L[k])
     E = copy.deepcopy(r); La = copy.deepcopy(r)
-    plant(E, lines_of(E)[found], 1); plant(La, lines_of(La)[found], len(L[found]) - 2)
+    plant(E, lines_of(E)[k], je); plant(La, lines_of(La)[k], jl)
     for rec, name in ((E, "early"), (La, "late")): rec["planted"] = "judge test, late is cheaper: fault " + name + " (see KEY_LATE.json)"
     rng = random.Random(2000 + s); lateA = rng.random() < 0.5
     A_, B_ = (La, E) if lateA else (E, La)
     for rec, lab in ((A_, "A"), (B_, "B")): json.dump(rec, open(os.path.join(OUT, f"LATE_song{s}_{lab}.song.json"), "w"))
-    key[s] = {"A": "late" if lateA else "early", "B": "early" if lateA else "late", "line": [found[0], found[1] + 1],
-              "early_note": 2, "late_note": len(L[found]) - 1, "notes_in_line": len(L[found]),
+    key[s] = {"A": "late" if lateA else "early", "B": "early" if lateA else "late", "line": [k[0], k[1] + 1], "notes_in_line": n_,
+              "early_note": je + 1, "late_note": jl + 1,
+              "early_distance_from_nearer_end": min(je, n_ - 1 - je), "late_distance_from_nearer_end": min(jl, n_ - 1 - jl),
+              "L5_share_carried_early": round(je / n_, 3), "L5_share_carried_late": round(jl / n_, 3),
               "prediction": "late is better (FORMULAS L5 step 4)", "seed": 2000 + s}
-    print(f"song {s}: pair made on {found[0]} line {found[1] + 1} ({len(L[found])} notes)")
+    print(f"song {s}: pair made on {k[0]} line {k[1] + 1}: {n_} notes, sites {je + 1} and {jl + 1}, distances from the nearer end {min(je, n_ - 1 - je)} and {min(jl, n_ - 1 - jl)}, L5 shares {je / n_:.2f} and {jl / n_:.2f}")
 json.dump(key, open(os.path.join(OUT, "KEY_LATE.json"), "w"), indent=1)
