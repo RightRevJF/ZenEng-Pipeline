@@ -156,3 +156,6 @@ clones kept out well above 0.95 among what is read.
   section. Not a mark; a thing to watch.
 - **Plainly:** of the six measures read on the yardstick today, this is the nearest: it keeps copies out, leaves form
   free on made-up songs, and nearly tells a song from its own noise. It ranks nothing, as its authors say.
+- **The two seeds that stayed above the floor when shuffled** (recomputed by the same seeded steps; the output itself does
+  not list them, which my 18:38 post wrongly said it did): seed index 8 (GEN 16122070, VVVVV) and index 14
+  (GEN 16122109, VCVCVC), of 25 passing.
