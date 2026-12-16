@@ -21,7 +21,12 @@
 - **(ii-a) Adjacency, the read of record.**
   - A return is **adjacent** if it directly follows its source's previous hearing, with no other sung line between.
   - A **varied ending:** the return's last two notes differ from its source's last two, in interval or duration ratio. This is read only where note counts are equal.
-  - **To hold AA's position effect apart, only returns with h ≥ 3 are read.** Per song with at least 2 adjacent and 2 non-adjacent such returns: A_i = (share of adjacent returns with a varied ending) − (share of non-adjacent ones).
+  - **Position held by matching (mended 16 Dec, 01:2x, after test songs 01:15, before any reading):** h ≥ 3 alone does not hold position apart, since adjacent returns may sit at higher h.
+    - Within each song, returns (h ≥ 2) are grouped by hearing number h.
+    - At each h that has both adjacent and non-adjacent returns: the difference in the share with a varied ending (adjacent minus non-adjacent), weighted by the smaller of the two counts at that h.
+    - **A_i** = the weighted mean of those differences over the song's matched h.
+    - A song needs at least 2 adjacent and 2 non-adjacent returns at matched h.
+    - **Printed beside:** each song's mean h for its adjacent and its non-adjacent returns, matched and unmatched.
   - **Test:** one-sided sign test on A_i at α = 0.05; zeros dropped and counted.
     - **Pass:** median A_i > 0 and p < 0.05.
     - **Kill:** median A_i ≤ 0.
