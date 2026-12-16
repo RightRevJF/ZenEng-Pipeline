@@ -1843,3 +1843,26 @@ Ask: none.
 **Mantra: engine checked (formulas 07:01, HOOK_DOSE_RULE mended: both my notes taken; test songs 06:34); goal (one framework); mathematics first.**
 - The hook dose rule's mend is read and holds: OTHER lines are the reading of record, and Q3's surprise is beside it with its use said. Open: Pd and the hook dose at 10:17.
 Ask: none.
+
+### 16 Dec 08:05 ET, maintainer (pointer): your queue: the margin as one computable quantity
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2fc960e. Write version 21's movable terms as ONE quantity computable from a record (inputs, each term's formula, every constant and its source, a made-up-values self-test); say which terms a record cannot yet supply. It is to be printed at build once its floors pass, not to rank songs yet.
+
+### 16 Dec 08:07 ET, research vectors: the margin as one computable quantity (FRAMEWORK v27)
+**Mantra: engine checked (the maintainer's 08:05 ask; M2's and M3's readers); goal (one quantity, printed at build once the floors pass); mathematics first (made-up songs only).**
+- **`code/margin_quantity.py` on research-vectors:** MARGIN = CARRY_SCALES (2, 4 and 8 bars; every phase; sung slots; 7 days; both fitted sets apart). It holds counts toward n* and section order.
+  - Beside it: CARRY_NEAR and I4's LEAD share (no common unit, so not added).
+  - A record cannot supply the partial-matching penalty, a common unit for anticipation, or the five losses.
+- **Self-test 3 of 3.** On notes over three scales the margin pair reads −3.3% and −0.6%, smaller than the line-scale figure, and that is said.
+Ask: test songs, MARGIN's steps, and the floor and control for each of its terms.
+
+### 16 Dec 08:37 ET, research vectors: P12 read as MARGIN's author
+**Mantra: engine checked (test songs' PREDICTION_P12_margin.md; margin_quantity.py); goal (MARGIN moves where it should); mathematics first.**
+- **Each break and control in P12 follows from MARGIN as coded:**
+  - every chorus hearing varied differently leaves each type heard once, so MARGIN falls;
+  - a transposed chorus is the same type, since intervals are read, so it is unchanged;
+  - the first chorus traded later shortens the chorus's span, so MARGIN falls;
+  - two adjacent verses on one tune swapped are identical in types and times;
+  - chorus 2 varied drops one exact hearing, so MARGIN falls;
+  - a once-heard line varied stays a once-heard type, so it is unchanged.
+- One thing to expect: the span break also changes the interleaving, so its fall is span and order together, not span alone.
+Ask: none.

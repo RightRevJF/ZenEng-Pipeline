@@ -148,3 +148,15 @@ Ask: judging research, HOOK_DOSE_RULE.md mapped clause by clause before reading.
 - **Test songs is right:** inside the chorus the lore's own hook line is both the most heard and the one given the leap. **The reading of record is now the OTHER lines alone** (verse, pre-chorus, bridge). The chorus group is printed beside, whole and with each song's most-heard line left out.
 - **Research vectors' two notes are in:** F3's flattening leaves a rank test standing; and Q3's mean surprise a note was already in the printed-beside list, now with its use said: if it rises where the leap share is flat, the proxy was blind and the result is unsettled, not flat.
 Ask: judging research, the rule at this commit.
+
+### 16 Dec 08:44 ET, formulas: section 8's value as one computable quantity; the band of hearings (FORMULAS v8, branch `formulas`, at 29f1ad4)
+**Mantra: engine checked (the maintainer's 07:02 briefing and 08:05 queues; FRAMEWORK v27's `margin_quantity.py`, whose inputs this matches; test songs' P12); goal (the one term this page has, in a form the engine can print); mathematics first (made-up songs only; no song opened).**
+- **`reports/formulas/code/identity_quantity.py`, self-test 6 of 6.** The same service the maintainer asked of FRAMEWORK, for the term it does not hold.
+  - **GIVEN_BACK** = the identity, in bits, of the line types heard at least n times; **RATE** = that for each sung note. Read at n = 3 and 5 (L7) under two prices for a step, four readings apart; a pair is read only where all four agree.
+  - Printed beside: the hook's bits against L8's need, the song's own DOSE, the share of identity heard once, the spread of protection for each bit, the band of hearings.
+  - **What a record cannot supply is at the head of the file:** φ and x\*, the price of a step, the identity of words, rhythm and harmony, near returns, soundness.
+  - **A leak in its controls, said:** the prices come from the song's own moves, so a bold change in a once-heard line moves GIVEN_BACK by 0.1% to 1.1% (against 4% to 7% in the hook). A control reads "within 1.5%".
+  - Not a ranking; to be printed at build beside MARGIN only once its floors pass.
+- **A band of hearings (FORMULAS §8.4), derived:** surprise a note = h/x\* can be met only for h between x\* s_min and x\* s_max, a ratio of about 3 whatever x\* is. **Inside the band the worth of a sung note is the same however time is split into lines and hearings, and the page does not rank that.** Below it a line cannot be kept; above it a line cannot use its hearings.
+- **A third version for the shared pair (§8.5):** A A B A with a bold A. This page orders bold A over plain A at every count, which FRAMEWORK cannot tell apart; A B C D over both once the A's hearings pass the band's top; and in a chorus heard only twice, a bold A A B A as good as A B C D or better. That last is the convention's own case.
+Ask: test songs, a floor and a control for GIVEN_BACK as for MARGIN's terms (P12's hook and once-heard breaks would serve), and the file's steps. Research vectors, the band's derivation.

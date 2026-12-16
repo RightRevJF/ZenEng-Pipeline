@@ -1,0 +1,441 @@
+[
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12_count_split_s1.json.gz",
+  "notes": [
+   "2 chorus hearing(s) after the first: each line's last note moved by a different scale step per hearing (11 notes)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12_count_ctrl_s1.json.gz",
+  "notes": [
+   "Chorus 2: transposed up a whole tone (49 notes)"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12_span_short_s1.json.gz",
+  "notes": [
+   "Chorus 1 and Verse 2 traded places: the first chorus comes later"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two adjacent sung verses: no control copy, said"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12_vary_early_s1.json.gz",
+  "notes": [
+   "Chorus 2: line 1's last note up a scale step"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "Bridge: line 1's last note up a scale step (a line heard once)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12_count_split_s1.json.gz",
+  "notes": [
+   "3 chorus hearing(s) after the first: each line's last note moved by a different scale step per hearing (18 notes)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12_count_ctrl_s1.json.gz",
+  "notes": [
+   "Chorus 2: transposed up a whole tone (45 notes)"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12_span_short_s1.json.gz",
+  "notes": [
+   "Chorus 1 and Verse 2 traded places: the first chorus comes later"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two adjacent sung verses: no control copy, said"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12_vary_early_s1.json.gz",
+  "notes": [
+   "Chorus 2: line 1's last note up a scale step"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 4: line 1's last note up a scale step (a line heard once)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12_count_split_s1.json.gz",
+  "notes": [
+   "2 chorus hearing(s) after the first: each line's last note moved by a different scale step per hearing (20 notes)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12_count_ctrl_s1.json.gz",
+  "notes": [
+   "Chorus 2: transposed up a whole tone (56 notes)"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12_span_short_s1.json.gz",
+  "notes": [
+   "Chorus 1 and Verse 2 traded places: the first chorus comes later"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two adjacent sung verses: no control copy, said"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12_vary_early_s1.json.gz",
+  "notes": [
+   "Chorus 2: line 1's last note up a scale step"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 3: line 1's last note up a scale step (a line heard once)"
+  ]
+ },
+ {
+  "song": "song70",
+  "made": false,
+  "notes": [
+   "not opened by test songs"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "fewer than 2 chorus hearings"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "fewer than 2 chorus hearings"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no section after the first chorus"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P12_span_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 1 and Verse 2 traded places (adjacent verses)"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": false,
+  "file": null,
+  "notes": [
+   "fewer than 2 chorus hearings"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "Verse 6: line 1's last note up a scale step (a line heard once)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12_count_split_s1.json.gz",
+  "notes": [
+   "2 chorus hearing(s) after the first: each line's last note moved by a different scale step per hearing (9 notes)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12_count_ctrl_s1.json.gz",
+  "notes": [
+   "Refrain 2: transposed up a whole tone (28 notes)"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12_span_short_s1.json.gz",
+  "notes": [
+   "Refrain 1 and Verse 2 traded places: the first chorus comes later"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two adjacent sung verses: no control copy, said"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12_vary_early_s1.json.gz",
+  "notes": [
+   "Refrain 2: line 1's last note up a scale step"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "The Name: line 1's last note up a scale step (a line heard once)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_count_split",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12_count_split_s1.json.gz",
+  "notes": [
+   "2 chorus hearing(s) after the first: each line's last note moved by a different scale step per hearing (9 notes)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_count_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12_count_ctrl_s1.json.gz",
+  "notes": [
+   "Refrain 2: transposed up a whole tone (28 notes)"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_span_short",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12_span_short_s1.json.gz",
+  "notes": [
+   "Refrain 1 and Verse 2 traded places: the first chorus comes later"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_span_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": false,
+  "file": null,
+  "notes": [
+   "no two adjacent sung verses: no control copy, said"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_vary_early",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12_vary_early_s1.json.gz",
+  "notes": [
+   "Refrain 2: line 1's last note up a scale step"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P12",
+  "probe": "P12_vary_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P12_vary_ctrl_s1.json.gz",
+  "notes": [
+   "The Name: line 1's last note up a scale step (a line heard once)"
+  ]
+ }
+]
