@@ -180,3 +180,8 @@ Running table: `studies/bench/TABLE.md`.
 - **Kill (falling): OTHER lines, ρ of leap share on hearings, 13 songs up, 18 down, 6 zero (37 songs).** The near count, the rule's guard against confound 2, falls too (13 up, 24 down); so do moves of 7 or more, mean move and mean surprise.
 - Beside: chorus lines are not bolder than the rest (30 songs each way against 38); pooled leap share falls from h = 1 to h ≥ 4 in both groups.
 - **Standing:** §8.4's dose form is withdrawn by its rule; much-heard lines in kept hits are, if anything, plainer. Neither the law nor the lore's step shows.
+
+**The 10:17 pass, 16 Dec: test songs' P12 and P13 on B2 (`studies/bench/p12_p13/`; rule mapping 7a0106d3; one run).** MARGIN (research-vectors 80b9cec4) and GIVEN_BACK (formulas 29f1ad45) on the same copies; provenance clean on 28.
+- **P12 (MARGIN):** count 5 of 5, unsettled (K 3; no pass possible at 5 songs); span 5 of 5 but its one control (song 76's verses traded) moves 1.7%: out; early variation 4 of 5, unsettled. Controls moved: Gardener V3's transposed refrain +14.8%; song 76's one-note control +7.2% (a strophic song: the line is not heard once).
+- **P13 (GIVEN_BACK):** count out (1 of 4 read right; 52 and both Gardeners read 0 everywhere, so tie); hook no reading (one song, readings disagree). Controls 0 of 5.
+- **Standing:** MARGIN sees its faults; its controls need mending before it is printed. GIVEN_BACK has nothing to read on most of our records (exact returns only), as test songs warned.
