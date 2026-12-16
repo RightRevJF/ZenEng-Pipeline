@@ -122,9 +122,17 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - **What it tests:** the cues' independence (the product form), not CARRY.
   - The rival is plausible: a line with two faults is more than twice as broken, which would be super-additive.
   - If a judge prefers "apart", or is indifferent at the gross rungs, the product form falls. The account then needs an interaction between cues, and HELD's P is wrong as written.
-- **The two section-order pairs below stay as the second and third laws:** the chorus-first pair tests span; the bridge pair tests the fitted constants.
+- **The two section-order pairs below are now the third and fourth laws** (late is cheaper is second, in PROTOCOL.md): the chorus-first pair tests span; the bridge pair tests the fitted constants.
 
-## Second and third laws for a judge (the section orders; v4 to v8)
+## The second law for a judge: late is cheaper (FORMULAS §12, in PROTOCOL.md since 18:42); what FRAMEWORK predicts and what a miss withdraws (v13)
+- **The pair:** one line, the same planted fault at the second note against the second from last, at places of equal metric strength. FORMULAS L5 predicts the late fault is better (0.63 of the line carried against 0.12).
+- **FRAMEWORK's prediction: no difference at the line scale.** Under the product form a failed cue costs ℓ × f × R(u) at its own unit, and a line has no place inside it. At the word scale, F1 decodes in order, and a misparse can carry forward (a garden path). FRAMEWORK does not say how far, so it **leaves the word scale open** and predicts no difference only for the line as a unit.
+- **What each outcome withdraws** (written before any pair is built):
+  - **The judge prefers the late fault:** FRAMEWORK's claim that a failed cue costs its unit with no place inside it is withdrawn. P(decoded) then needs a within-line term for what a fault carries forward, which is F1's in-order decoding made explicit. HELD and F3 are untouched; FORMULAS' L5 step 1 stands.
+  - **The judge is indifferent:** nothing in FRAMEWORK is withdrawn. FORMULAS' L5 step 1 (the thread lost for the rest of the line) falls, and with it L7's count. *Caution:* a judge reading a score loses no thread in real time, so indifference may be the judge's, not the listener's; that is said beside any reading.
+  - **The judge prefers the early fault:** both accounts lose. FRAMEWORK's "no place inside a unit" is withdrawn, and so is L5 step 1. An account that weighs a line's ending more (FORMULAS' "weight of the ending") gains. FRAMEWORK would need the end of a unit weighted in P(decoded), which F1's line-end cue suggests and nothing in F1 to F5 now derives.
+
+## Third and fourth laws for a judge (the section orders; v4 to v8)
 **M2's CARRY, read as HELD on sound songs, on two orders of the same sections.** The two versions have the same sections, the same words and the same notes in every line, and differ only in the order in which the sections come.
 - **Why this one:** it is the only ranking law the framework derives in full (F3 and F5, P(decoded) = 1 for sound songs). Its steps are checked twice, and its quantity is mended six times before any reading.
 - **I (taken): count pairs are out.** A chorus sung 3 times against 7 at a fixed length loses verse words, so it changes more than one thing. Only orders of one set of sections are used.
@@ -196,3 +204,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 15 Dec, version 10, after test songs' v9 check (Y and Z taken): a failed cue costs ℓ f R(u), not a share; HELD equals CARRY only where every cue is met; the first law for a judge is now two faults together against apart (sub-additivity: constant-free and convention-silent, testing the product form); the section-order pairs become the second and third.
 - 15 Dec, version 11: a table of where FRAMEWORK and FORMULAS v1 meet: two laws shared (L2, L5), one in conflict (L7, hearings), the rest disjoint; the join asked of FORMULAS v2 (L7 on F3).
 - 15 Dec, version 12, after judging research's 18:22 readings: P-b killed (the first chorus rises about a semitone and does not widen), so F1's extension from the word to the section is withdrawn and LIFT_SAME returns to the facts not derived; P-a unsettled (the note-alone lead not counted). F1 stands at the syllable, word and line scale.
+- 16 Dec, version 13 (the maintainer's 18:42 ask): late is cheaper, the second law. FRAMEWORK predicts no difference at the line scale and leaves the word scale open. What each outcome (late, indifferent, early) withdraws from each account is written before any pair is built. The section-order laws become third and fourth.
