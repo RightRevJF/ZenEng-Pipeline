@@ -101,3 +101,16 @@ test's climb and mark 3 do not apply to it. Its author states the floor before a
 - **(d) as before.**
 - What a pass means: the measure tells a song from a clone and leaves form free. It does not rank sound songs, and the
   yardstick says so beside every floor's result.
+
+## Amendment, 16 Dec 18:2x ET: the floor reading's walk is void for form; mark 4 for floors replaced
+- **Fault found by my own control, after NAMED's reading:** a random walk of 500 of the test's moves under a floor that
+  passes everything ends with form's spread 0.0. The moves themselves break returns faster than they make them, so a
+  walk pins form with no floor at all. **Mark 4 on the walk cannot tell a floor that pins form from one that does not,
+  and is void for every floor read so far.** Marks 1 and 2 on the walk are kept but carry little.
+- **Mark 4' (replaces mark 4 for floors):** 400 fresh generator songs (stand-in floor met; world = the 40 seeds). The
+  floor leaves form free if, in each of the generator's section forms with at least 20 songs, and in each quarter of
+  songs ranked by the share of lines that return, the pass share is at least half the overall pass share. Printed beside:
+  the pass share in every group.
+- **Mark 5 for floors as the amendment of 16:05 says:** with note count held (partial Spearman), plain ρ beside. The
+  first floor_test.py read it plain; that was my coding fault, and NAMED's mark 5 is read again both ways.
+- Not a rescue for anyone: NAMED fails (b) by its own design whatever these marks read, and says so.

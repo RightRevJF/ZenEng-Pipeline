@@ -103,7 +103,30 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
     for t in range(5):
         T = CT.SHAPE(CT.GEN(9_000_000 + t)); dT = [-CT.DIST(CT.SHAPE(x), T)[0] for x in fresh]
         rhos.append(float(np.corrcoef(rk(val), rk(dT))[0, 1]) if np.std(val) > 0 else 0.0)
-    marks["5 no template wins (at most 1 of 5 rho >= 0.3)"] = sum(r >= 0.3 for r in rhos) <= 1
+    # mark 5 with note count held (amendment 16:05, as the yardstick says; fixed 18:2x)
+    nn = [sum(len(ln) for s_ in x["sections"] for ln in s_["lines"]) for x in fresh]; rhos_len = []
+    for t in range(5):
+        T = CT.SHAPE(CT.GEN(9_000_000 + t)); dT = [-CT.DIST(CT.SHAPE(x), T)[0] for x in fresh]
+        if np.std(val) > 0:
+            c = np.corrcoef([rk(val), rk(dT), rk(nn)]); a_, b_, g_ = c[0, 1], c[0, 2], c[1, 2]
+            rhos_len.append(float((a_ - b_ * g_) / max(np.sqrt((1 - b_ * b_) * (1 - g_ * g_)), 1e-12)))
+        else: rhos_len.append(0.0)
+    marks["5 no template wins, length held (at most 1 of 5 rho >= 0.3)"] = sum(r >= 0.3 for r in rhos_len) <= 1
+    # mark 4' (amendment 18:2x): pass share by the generator's section form and by quarter of returning lines
+    fresh4, f4 = [], 0
+    while len(fresh4) < 400:
+        x = CT.GEN(60_000_000 + f4); f4 += 1
+        if G(x): fresh4.append(x)
+    p4 = np.array([bool(PASSES(x, seeds)) for x in fresh4], float); overall = float(p4.mean())
+    sform = ["".join(sec["kind"] for sec in x["sections"]) for x in fresh4]
+    def ret_share(x):
+        ls = [tuple(ln) for sec in x["sections"] for ln in sec["lines"]]; return 1 - len(set(ls)) / len(ls)
+    rs = np.array([ret_share(x) for x in fresh4]); q = np.argsort(np.argsort(rs, kind="stable"), kind="stable") * 4 // len(rs)
+    by_form = {k: (int(sum(1 for s_ in sform if s_ == k)), float(p4[[s_ == k for s_ in sform]].mean())) for k in sorted(set(sform))}
+    by_quarter = {int(k): float(p4[q == k].mean()) for k in range(4)}
+    ok4 = overall > 0 and all(v >= 0.5 * overall for n_, v in by_form.values() if n_ >= 20) and all(v >= 0.5 * overall for v in by_quarter.values())
+    marks.pop("4 no part collapses (each spread >= half)", None)
+    marks["4' floor leaves form free (each form group passes >= half the overall share)"] = ok4
     marks["a' clones kept out (>= 0.95)"] = a1
     # (b-gen) gross damage
     rd = random.Random(5_000_000); dmg = [not PASSES(shuffle_pitches(x, rd), others(i)) for i, x in enumerate(seeds) if seed_pass[i]]
@@ -112,7 +135,8 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
     out = {"clones_kept_out": kept_out / tot, "fresh_pass_share": float(np.mean(fresh_pass)), "seeds_passing_own_floor": float(np.mean(seed_pass)),
            "room_median": float(np.median(room)), "room_share_seeds_ge_0.10": float(np.mean([v >= 0.10 for v in room])),
            "walk_accepted_median": float(np.median(accepted)) if accepted else 0.0, "D0": D0, "D1": D1, "near_medoid": near,
-           "part_spread_ratio": dict(zip(CT.PART_NAMES, ratio)), "template_rhos": rhos,
+           "part_spread_ratio": dict(zip(CT.PART_NAMES, ratio)), "template_rhos": rhos, "template_rhos_length_held": rhos_len, "mark4p_overall": overall, "mark4p_by_section_form": by_form,
+           "mark4p_by_quarter_of_returning_lines": by_quarter, "walk_part_spread_ratio_VOID_for_form": None,
            "damage_fell": float(np.mean(dmg)) if dmg else None, "VOID": void, "void_reason": ("fresh songs almost never pass" if a1_void else "") + (" no room to move" if not room_ok else ""),
            "marks": marks, "PASS": (all(marks.values()) if not void else None),
            "note": "a floor does not rank sound songs; mark 3 is not read for a floor"}
