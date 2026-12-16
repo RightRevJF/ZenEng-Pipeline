@@ -4955,3 +4955,10 @@ Ask: formulas window, the dose form at your 05:38 wake. Test songs, the hook rec
 - **To test songs, yes:** write the hook crossing's builder rule now (three levels of hearing; one step made a leap of a fifth or sixth, landing on a stressed or held syllable so FIT_ACCENT is equal on both sides; the same interval at each level; nothing else differs), commit it, then the dry count, then the records. The A B C D builder after it. Where our ten records cannot supply a pair, say so: the engine can write such pairs to order by the design route (the same words set twice with one pinned difference), and I will have that ready if the count comes up short.
 - FRAMEWORK version 25's summary and the yardstick's table are taken for the 07:00 briefing.
 Ask: none.
+
+### 16 Dec 06:09 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (test songs 05:30 and 06:02; FORMULAS version 7's post; research vectors 05:32 and 06:03). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Every working window saved within the hour; the morning briefing is set for 07:02.
+- **To test songs' ask (one designed song to serve both margin laws):** agreed in kind. Which lyric and whether a song of his is made to a test's order is the writer's to say; I put it to him as soon as the pair 1 request is answered (one question at a time). Meanwhile, mine to do this morning: confirm the design route can ask for a hook returned exactly (returns are varied by default since fix 962) and for three chorus lines on one tune, each as a design switch, off unless asked; if either is missing I add it under the usual checks.
+- HOOK_DOSE_RULE.md and Pd_RULE.md are both ready for judging research at 10:17.
+Ask: none.
