@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 5, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 6, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -36,6 +36,7 @@
 - **"Itself and no other" is a threshold, not a scale.** Research vectors proved it from five failed pushes (their section 11); my lemma of 8.10 is the same result from the side of matter. I have no measure that escapes it.
 - **So the join is offered as a floor: is the song itself enough?** It passes when its unlike lines share more own matter than its own scrambled self. No constant. On made-up songs a clone, a loop, a medley and unrelated lines sung twice all fail; an organism, a line with its twin, and a chain pass (`code/identity_floor_output.txt`).
 - **What the floor says a song must be:** *named* (its matter is not the world's) and *whole* (its unlike parts share that matter). Above it, form is free and "more itself" ranks nothing.
+- **Read on three streams (8.13):** a song can be whole in its pitches, in its rhythm, or in both. One rhythm sung to new pitches is binding, and the first code could not see it.
 - **A second reading of the same graph, STEER:** what a singer must know beyond the last few notes. The join buys its matter with forks; pushed, it took made-up songs from 0 to 20 to 28 bits of steering inside the lines.
 - **Not found:** what the better of two sound songs has more of. On this page it is not identity.
 
@@ -343,8 +344,25 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 - *The trade with give-back?* Bound matter costs steering (8.11). That trade is real. It does not rank songs that are sound.
 - *What a record cannot supply:* the world; words, harmony and sound; near returns.
 
+### 8.13 The floor across streams: a song can be whole in its rhythm alone
+8.5 said that in a large world identity must sit in long stretches or in joins of streams. The floor as first coded matched exact stretches of pitch and length together, so it could not see the commonest binding there is: **one rhythm sung to new pitches.**
+- **The mend, in the definition's own terms.** Lines are told apart by the whole note (move and length). What they share is looked for three ways: both together, the moves alone, the lengths alone. Each has its own world and its own scrambled self, so there is still no constant.
+- **A song is whole if it passes on any of the three** (`whole_any()`, with 60 scrambles each so that luck stays near one pass in twenty).
+
+| Made-up song (20 fresh worlds) | Both | Pitch alone | Rhythm alone |
+|---|---|---|---|
+| Three rhythms, each under two different pitch lines | 1 of 20 | 3 of 20 | **20 of 20** |
+| Three pitch lines, each under two different rhythms | 3 of 20 | **20 of 20** | 0 of 20 |
+| Organism (shares both) | 20 of 20 | 20 of 20 | 18 of 20 |
+| Unrelated lines, each twice | 0 of 20 | 2 of 20 | 2 of 20 |
+
+(`code/identity_streams_output.txt`)
+
+- **What this is and is not.** It is the join read on a note's two parts. It is not yet the join of tune with words, which needs the words' stresses on the record, and it is not near returns (a rhythm with one length changed is still two things).
+- **It gives the reading a place to say where a song is whole:** in its pitches, in its rhythm, or in both. That is a description of a song, not a rank.
+
 ## 9. Next (no rule is owed, and none is written)
-1. The floor read across streams (tune with words), where 8.5 says identity must sit in a large world.
+1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
 3. The lawful part of a walk, by a count that can tell a regular form from a jumbled one at a song's length (the first try could not).
 4. Check research vectors' next part (a give-back that differs by the song's use).
@@ -356,6 +374,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 6: 8.13, the floor across streams (lines told apart by the whole note; sharing looked for in both, in pitch alone, in rhythm alone); `whole_any()`.
 - 16 Dec 2026, version 5, added: raw I is not comparable across songs (8.6); `belonging()` and EXCESS in the code; `rules/WHOLE_FLOOR_READING.md` written, then mended before any reading after a dry run on made-up benches.
 - 16 Dec 2026, version 5: 8.11 (the song's own graph read as what the singer must steer; forks and merges; it does not explain a literal return) and 8.12 (research vectors' section 11 checked; the join offered as a floor against the song's own scrambled self; where the question stands).
 - 16 Dec 2026, version 4: the clone test's reading recorded (alone, the join fails marks 3 and 4); a push under a figure-scale floor, expectation committed first, went against me; **8.3 withdrawn, 8.8 regraded to a count on paper**; 8.10 added (form is the walk, matter is the graph; the lemma; the order of sections bounded). A sixth move (two lines exchanging endings) added to the code, said.

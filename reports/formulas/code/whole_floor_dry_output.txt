@@ -1,4 +1,4 @@
 made-up bench of 24 songs, whole:
-   A exact 24/24;  songs passing the floor 24/24;  B (of those) random-pitch copy fails the floor 23/24, reads lower in EXCESS 24/24;  C near copies passing 0/24;  D above its transplant 24/24 (needs 17)
+   A exact 24/24;  songs passing the floor 24/24;  B (of those) random-pitch copy fails the floor 23/24, reads lower in EXCESS 24/24;  C near copies passing 0/24;  D above its transplant, both 24/24, pitch 24/24, rhythm 24/24 (needs 18 at 0.017)
 made-up bench of 24 songs, unrelated lines with returns:
-   A exact 24/24;  songs passing the floor 2/24;  B (of those) random-pitch copy fails the floor 2/2, reads lower in EXCESS 2/2;  C near copies passing 0/24;  D above its transplant 10/24 (needs 17)
+   A exact 24/24;  songs passing the floor 2/24;  B (of those) random-pitch copy fails the floor 2/2, reads lower in EXCESS 2/2;  C near copies passing 0/24;  D above its transplant, both 10/24, pitch 13/24, rhythm 12/24 (needs 18 at 0.017)

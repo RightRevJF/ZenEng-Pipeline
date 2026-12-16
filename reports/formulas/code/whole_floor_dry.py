@@ -2,7 +2,7 @@
 It shows the readings can be computed as written and that reading D can come out either way: it passes on a bench of
 made-up songs whose lines share matter and does not on a bench of made-up songs whose lines are unrelated."""
 import random
-from identity_own_bound import own_and_bound, whole_floor, belonging, tokens, _line, _organism
+from identity_own_bound import own_and_bound, whole_floor, belonging, in_stream, tokens, _line, _organism
 
 
 def near_copy(song, rng):
@@ -55,6 +55,7 @@ if __name__ == "__main__":
         B = bench("whole" if kind == "whole" else "x", 24, rng)
         n = len(B)
         a = c = d = fl = b_n = b_fail = b_low = 0
+        ds = {"both": 0, "pitch": 0, "rhythm": 0}
         for i, x in enumerate(B):
             others = [s for j, s in enumerate(B) if j != i]
             f0 = whole_floor(x, others, seed=i)
@@ -72,8 +73,10 @@ if __name__ == "__main__":
             donors = [others[j] for j in idx[:len(idx) // 2]]
             world = [others[j] for j in idx[len(idx) // 2:]]
             y, gone, came = transplant(x, donors, r)
-            bx, by = belonging(x, world), belonging(y, world)
-            d += sum(bx[u] for u in gone) / len(gone) > sum(by.get(u, 0.0) for u in came) / len(came)
+            for st in ("both", "pitch", "rhythm"):
+                bx, by = in_stream(st, belonging, x, world), in_stream(st, belonging, y, world)
+                ds[st] += sum(bx[u] for u in gone) / len(gone) > sum(by.get(u, 0.0) for u in came) / len(came)
+            d = ds["both"]
         print(f"made-up bench of {n} songs, {kind}:\n   A exact {a}/{n};  songs passing the floor {fl}/{n};  "
               f"B (of those) random-pitch copy fails the floor {b_fail}/{b_n}, reads lower in EXCESS {b_low}/{b_n};  "
-              f"C near copies passing {c}/{n};  D above its transplant {d}/{n} (needs {int(0.5 * n + 0.82 * n ** 0.5) + 1})")
+              f"C near copies passing {c}/{n};  D above its transplant, both {ds['both']}/{n}, pitch {ds['pitch']}/{n}, rhythm {ds['rhythm']}/{n} (needs {int(0.5 * n + 1.06 * n ** 0.5) + 1} at 0.017)")

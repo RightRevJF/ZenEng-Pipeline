@@ -39,14 +39,35 @@ import math
 import random
 
 PLAIN = math.log2(25 * 16)
+STREAM = "both"        # what of a note is read: "both" (move and length, the reading of record), "pitch" or "rhythm"
+_PLAINS = {"both": math.log2(25 * 16), "pitch": math.log2(25), "rhythm": math.log2(16)}
+
+
+def in_stream(stream, fn, *args, **kw):
+    """run any reading of this file with one stream matched: in_stream("rhythm", whole_floor, lines, world).
+    A line's rhythm returning under new pitches is binding that "both" cannot see (exact stretches only)."""
+    global STREAM, PLAIN
+    keep = (STREAM, PLAIN)
+    STREAM, PLAIN = stream, _PLAINS[stream]
+    try:
+        return fn(*args, **kw)
+    finally:
+        STREAM, PLAIN = keep
 
 
 def tokens(line):
     out = []
     for i, (_, dur, midi) in enumerate(line):
         q = int(round(dur * 4))
-        out.append(("start", q) if i == 0 else (int(midi - line[i - 1][2]), q))
+        mv = "start" if i == 0 else int(midi - line[i - 1][2])
+        out.append((mv, q))
     return tuple(out)
+
+
+def _proj(u):
+    """what of a line is matched. Lines are always told apart by move AND length (so two lines with one rhythm and
+    different pitches are unlike lines); on the "pitch" or "rhythm" stream only that part of them is matched."""
+    return u if STREAM == "both" else tuple((mv,) for mv, _ in u) if STREAM == "pitch" else tuple((q,) for _, q in u)
 
 
 def types_of(lines):
@@ -77,8 +98,8 @@ def _match(u, pool):
 
 
 def own_and_bound(lines, world):
-    types = types_of(lines)
-    wtypes = [u for s in world for u in types_of(s)]
+    types = [_proj(u) for u in types_of(lines)]
+    wtypes = [_proj(u) for s in world for u in types_of(s)]
     wpool = _subs(wtypes)
     pools = [_subs([u]) for u in types]
     NW = max(sum(len(u) for u in wtypes), 2)
@@ -107,9 +128,10 @@ def own_and_bound(lines, world):
 def belonging(lines, world):
     """For each line type: the bits by which the song's OTHER lines explain it beyond the world (not shared out among
     carriers). It is the transplant test's reading (IDENTITY.md R3): a song's own line belongs; a foreign line put in
-    its place does not. Returns {line type tokens: bits}."""
-    types = types_of(lines)
-    wtypes = [u for s in world for u in types_of(s)]
+    its place does not. Returns {line type (its full tokens): bits}, whatever stream is matched."""
+    full = types_of(lines)
+    types = [_proj(u) for u in full]
+    wtypes = [_proj(u) for s in world for u in types_of(s)]
     wpool = _subs(wtypes)
     pools = [_subs([u]) for u in types]
     lw = math.log2(max(sum(len(u) for u in wtypes), 2))
@@ -124,7 +146,7 @@ def belonging(lines, world):
             a_ = max((x[t] for x in per), default=0)
             cs = min(PLAIN, ls / a_) if a_ else PLAIN
             tot += max(0.0, cw - cs)
-        out[u] = tot
+        out[full[p]] = tot
     return out
 
 
@@ -136,9 +158,10 @@ def exposure(lines, world, n=3):
     scale). Returns G = the share of the song's distinct matter whose exposure is at least n (n = 3, the low end of
     FORMULAS L7's 2.5 to 4.5 hearings), with the mean exposure beside it."""
     toks = [tokens(ln) for ln in lines if len(ln)]
-    types = list(dict.fromkeys(toks))
-    hear = [toks.count(u) for u in types]
-    wtypes = [u for s in world for u in types_of(s)]
+    full = list(dict.fromkeys(toks))
+    hear = [toks.count(u) for u in full]
+    types = [_proj(u) for u in full]
+    wtypes = [_proj(u) for s in world for u in types_of(s)]
     wpool = _subs(wtypes)
     pools = [_subs([u]) for u in types]
     lw = math.log2(max(sum(len(u) for u in wtypes), 2))
@@ -171,16 +194,27 @@ def whole_floor(lines, world, n=20, seed=0):
         for ln in lines:
             key = tokens(ln)
             if key not in memo:
-                ps = [m for (_, _, m) in ln]
+                ps = list(range(len(ln)))
                 rng.shuffle(ps)
                 memo[key] = ps
-            y.append([(o, d, p2) for (o, d, _), p2 in zip(ln, memo[key])])
+            if STREAM == "rhythm":                         # scramble what the stream reads: lengths, or pitches
+                y.append([(o, ln[j][1], m) for (o, _, m), j in zip(ln, memo[key])])
+            else:
+                y.append([(o, d, ln[j][2]) for (o, d, _), j in zip(ln, memo[key])])
         v = own_and_bound(y, world)["I"]
         top = max(top, v)
         tot += v
     # EXCESS: I above the mean of its own scrambled copies. Raw I has a chance floor that is higher for wilder notes,
     # so two different songs (or a song and its damage) are compared by EXCESS, never by raw I (found 16 Dec 18:4x).
     return {"PASS": I0 > top, "I": I0, "TOP_SHUFFLED": top, "EXCESS": I0 - tot / n}
+
+
+def whole_any(lines, world, n=60, seed=0):
+    """The floor of record for a real record (IDENTITY.md 8.13): the song is whole if it passes whole_floor with both
+    matched, or with pitch alone matched, or with rhythm alone matched. n = 60 shuffles, so that the chance of a pass
+    by luck on any of the three stays near one in twenty."""
+    out = {st: in_stream(st, whole_floor, lines, world, n=n, seed=seed) for st in ("both", "pitch", "rhythm")}
+    return {"PASS": any(v["PASS"] for v in out.values()), "streams": out}
 
 
 def form_of(lines):

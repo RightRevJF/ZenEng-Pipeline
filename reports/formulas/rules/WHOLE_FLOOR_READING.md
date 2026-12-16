@@ -10,6 +10,13 @@ The first form of this file (18:34) had two faults that `code/whole_floor_dry.py
 - **The transplant's donors were in the world,** so a foreign line was "common" by construction and every song beat its transplant whatever it was (24 of 24 on a bench of unrelated lines). Donors are now held out of the world for both readings, and the verdict is read line by line.
 - After the mends the dry run tells the two made-up benches apart: D is 24 of 24 on songs whose lines share matter and 10 of 24 on songs of unrelated lines.
 
+## Mended a second time before any reading (16 Dec 18:5x): three streams
+The code matched exact stretches of pitch and length together, so one rhythm sung to new pitches, the commonest binding in song, was invisible to it (IDENTITY.md 8.13; on made-up songs 1 of 20 against 20 of 20 once the rhythm is matched alone). Lines are still told apart by the whole note. Sharing is now looked for three ways: `in_stream("both" | "pitch" | "rhythm", …)`.
+- **Readings A and C are unchanged** (they are read with both matched).
+- **Reading B** is read on each stream where the song passes that stream's floor.
+- **Reading D's verdict of record is now over the three streams**, at 0.05 ÷ 3 each: **not killed if the share is above one half on at least one stream; killed if on none.** The three shares are printed apart, and which stream carried it is part of the answer.
+- **The floor of record for a real record is `whole_any()`**: a pass on any stream, 60 scrambles each.
+
 ## What is read
 - **Code:** `reports/formulas/code/identity_own_bound.py` at the commit that carries this file. `code/whole_floor_dry.py` holds the making of a near copy and a transplant, to be used as written.
   - `whole_floor(lines, world)` returns `PASS` (I above every one of 20 seeded copies with pitches shuffled inside each line), `I`, and `EXCESS` (I less the mean of those 20).
@@ -43,7 +50,7 @@ Transposed a whole tone; a bar of silence first. **I exact, tolerance 0.** A fai
   - **Kill: the share is not above one half** by a one-sided sign test at 0.05. Then real songs' lines belong to them no more than strangers' lines do, in this sense, and IDENTITY 8.12's claim about music is withdrawn. The floor would remain a check for clones only (reading C).
   - **Not killed** is support for one thing only: that real songs' lines quote each other more than foreign lines quote them. It does not show the floor finds good songs.
 - Printed beside, not judged: the share of real songs that pass the floor; the same for our own usable records; Spearman's ρ of EXCESS with the sung-note count.
-- **Power, said beforehand:** with n songs the sign test needs about 0.5 + 0.82/√n to pass (17 of 24; 59 of 100). Under 20 songs a kill is under power and is printed as "not passed, thin".
+- **Power, said beforehand:** at 0.05 ÷ 3 a stream's sign test needs about 0.5 + 1.06/√n to pass (18 of 24; 61 of 100). Under 20 songs a kill is under power and is printed as "not passed, thin".
 
 ## What I expect, before any reading
 - A: exact. C: no copy passes.

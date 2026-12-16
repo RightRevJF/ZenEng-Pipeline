@@ -71,3 +71,8 @@
 - **Expected, (a') clones kept out:** yes. A near copy of a seed, with that seed in the world, read 0 of 20 on my made-up cases.
 - **Expected, fresh songs' pass share:** low. A song of unrelated lines fails however its lines return (0 or 1 of 20 on mine). If the generator's seeds are such songs, few will stand above the floor.
 - **Expected, (a'') form above the floor:** if there are seeds above it, a random walk keeps passing (19 of 20 after 150 random moves) and form is not held by the floor, since the floor never reads hearings or order. **If there are none, the reading is void for want of room. I do not ask for the seeds to be changed.**
+
+## 9. Added 16 Dec 18:5x: EXCESS and streams
+- `whole_floor` also returns **EXCESS** (I less the mean of its own scrambled copies). **Raw I must not be compared across songs.**
+- `in_stream("pitch" | "rhythm", fn, …)` reads any function with one part of the note matched; `whole_any(lines, world)` is the floor of record (a pass on any of the three, 60 scrambles each).
+- The invariances of section 4 hold on every stream.
