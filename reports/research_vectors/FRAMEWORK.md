@@ -8,7 +8,7 @@
 - **Axioms:** F1 (decoded as speech is), F2 (decoding bounded), F3 (ACT-R memory, partial matching), F4 (frames inferred), F5 (value = what is held and anticipated; the one assumption about value).
 - **One quantity:** HELD = Σ P(unit decoded) × R(unit). The floors are terms of P(decoded); for sound songs HELD is CARRY.
 - **Derived and standing:** STRESS_BEAT; FIT_ACCENT (the first PROSODY_FIT form contradicted); LINE_END_HOLD in form; DOWNBEAT_FIT and HELD_FIT as floors; RETURN_KEPT as a floor before n*, with variation admitted past it; I1; I4 (share); I5; I6 (weakly); M1 to M3.
-- **Not derived:** SUPPORT as coded; PART_MOTION; "higher is not better"; LIFT_SAME's raise; the worth of a unit's identity.
+- **Not derived:** SUPPORT as coded; PART_MOTION; "higher is not better"; LIFT_SAME's raise; the worth of a unit's identity; why boldness fell with hearings at 10:28 (Pe tests one candidate route on another bench; it does not explain 10:28); any margin between sound songs that has survived a bench.
 - **Read on held records:**
   - P-b killed: the chorus rises about a semitone and does not widen;
   - P-a unsettled;
@@ -313,3 +313,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 34: Pe's refrain, H and 'one tune' made exact from the parser's format before any reading (a refrain line has one `w:` line where the hymn's others have two or more; H = stanzas; two files share a tune when their refrains' interval strings match).
 - 16 Dec, version 35: the summary at the top brought to 13:20 (the margin after 10:28; Pe and P12b waiting).
 - 16 Dec, version 36: Pe's power said before reading (`code/pe_power.py`): the false-pass rate is 0.05; at k 0.5 power is 0.32, 0.55 and 0.81 at 20, 40 and 80 refrain hymns. A kill under 40 hymns is under power.
+- 16 Dec, version 37: MARGIN2's two exact controls checked on real records before P12b, on originals only (songs 52 and 54; my own pad and transposed Chorus 2, no P12b copy opened, no MARGIN2 value printed): both read exactly the same. The 'not derived' list brought up to date.
