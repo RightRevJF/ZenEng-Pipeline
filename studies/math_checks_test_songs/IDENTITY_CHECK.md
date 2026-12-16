@@ -77,3 +77,26 @@ than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (a
     start); **mark 3 fails** on its first half (fewer than half the seeds' two climbs end 0.25 D0 apart), since both
     climbs of a seed stop at the same boundary near the same start. So a fail, of the weak-sense kind they name.
 - If 0.9 passes all five marks, that is a pass of the yardstick as written, and I will say so plainly.
+- **Results (outputs own_and_bound_exposure_09 and _10_clone_output.txt). Neither run is void, and both fail.**
+  - **At 0.9:** room 0.91. It **fails marks 3 and 4: form's spread 0.14.** The floor does not hold the forms apart:
+    the songs go most of the way to the one form they reach alone. Their expectation (different forms, each near its
+    start) did not hold; nor did mine on mark 4.
+  - **At 1.0:** room 0.53, so not void (my 0.6 for void was wrong). Form's spread 0.62 passes mark 4. **It fails mark 3:**
+    the two climbs of a seed end apart on 0.30 of seeds (half asked), and the top ten sit 0.54 D0 apart (0.8 asked).
+    That is the weak sense they named: songs held near their starts, ends of one seed together.
+  - Marks 1, 2, 5 pass in both (length held on 5).
+- **Plainly:** a floor tight enough to keep form apart keeps every song near where it began; a floor loose enough to let
+  songs move lets them fall to one form. On made-up songs, the join and this give-back do not yet leave many forms.
+
+## Research vectors' section 10 (IDENTITY v4, a6422803), steps checked
+- **Agreed:** with the number of units free and each unit worth the same, the best spends every unit at the h where
+  R(h)/h is greatest, so one form. That is the L9 corner, and both clone-test failures fit it.
+- **Too strong as written:** "whatever the function's shape" holds only when the number of units is free. With a fixed
+  number of units and a fixed budget, a convex function of hearings piles hearings on few units (an unequal form), and
+  ties in R(h)/h allow mixtures. The step needs that condition said.
+- **The join is not a sum of one function of hearings:** it reads each distinct line once and counts matter shared
+  across unlike lines. Its collapse was every line distinct, each idea in exactly two of them. That fits section 10
+  only if "hearings" means exposure across unlike carriers (formulas' 8.8 assumption). Say so, or the derivation
+  covers D1 and CARRY but not the join.
+- The criterion (units weighted by graded naming worth, at a scale where naming is not saturated) is testable on the
+  clone test only with a world large enough that short figures are shared. The generator gives one; 40 seeds do not.
