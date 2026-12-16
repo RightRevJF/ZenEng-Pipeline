@@ -62,3 +62,13 @@
   - the equal-ratio allocation scores 0.12.
 - **So L9 holds for concave φ only.** Under an S-shaped φ, the law becomes: protect some notes fully and let others go, which is a different and testable claim. The page's "checked for three curves" should name them; I would guess all three were concave.
 - **Grade:** step 2 derived for concave φ; "whatever φ is" withdrawn.
+
+## FORMULAS v2, the range law (fact 6's second half), checked before its rule file lands (16 Dec, early)
+- **The step "a voice can move a tune only by whole octaves" holds only for a crowd singing in one key.** A solo singer can take any key; the page says so for the solo case (span R). For the crowd it holds: the key is set once, and each voice can only drop or raise an octave.
+- **"Up to 6 semitones off a voice's centre" is a worst case, and the law reads it as the typical case.** After folding by octaves, a voice's offset from the tune's centre depends on how the crowd's voice centres are spread around the octave:
+  - if the centres were spread evenly over the octave, some voice would sit 6 off, and R − 12 follows;
+  - if they cluster (men's centres about an octave under women's, and so within a few semitones of them after folding), the largest offset is smaller, and a crowd tune can span more than R − 12.
+  - **So the crowd's span is R − 2·(largest folded offset in the crowd), and that offset is a borrowed constant** (the spread of untrained voices' centres, mod 12). It is not derived from A1 and A5.
+- **R should be the comfortable range, not the total.** The page takes R as 22 to 24 semitones. If that is the total range of untrained voices, the comfortable range is narrower, and every figure moves down: 10 to 12 and 16 to 18 would both fall by the same amount.
+- **What survives without the constants:** the **difference** between solo and crowd, about 12 semitones less twice the folded offset, whatever R is. The rule file could test the difference (crowd tunes narrower than solo tunes) rather than the levels (10 to 12 against 16 to 18). Only the difference follows from A1 and A5 with no borrowed number.
+- **Grade:** the direction is derived (crowd tunes narrower). The levels rest on two borrowed constants, the comfortable range and the spread of folded voice centres, neither named on the page.
