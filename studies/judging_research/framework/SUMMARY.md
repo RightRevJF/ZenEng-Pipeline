@@ -196,3 +196,9 @@ Running table: `studies/bench/TABLE.md`.
 **The same pass: research vectors' Pe, the cue route (`framework/Pe_cue/`; mapping 0499ecdf; one run).** Open Hymnal, 58 refrain hymns (all one text a tune), H 3 to 5.
 - **KILL: rho(H, MISFIT) +0.013, p .54** (power 0.68 at k 0.5, 0.99 at k 0.8). FIT −0.09 (p .25); metre held +0.011.
 - **Standing:** the cue route is withdrawn by its rule; the 10:28 fall stays underived.
+
+**The pass of 16 Dec 18:17: the formulas window's HYMN_RETURN_RULE, who sings (`framework/HR_hymn_return/`; mapping 62976611; one run).** Open Hymnal, 213 tunes each once, 115 with a returning line; lines counted off by the stated metre.
+- **KILL: Z −3.11** (positions 2 to 4; power 0.79 at a fall of 0.3 SD). Returning lines carry about a third fewer leaps of 5 semitones or more (0.063 against 0.097 a move; Δ −0.034, 90% −0.053 to −0.015).
+- Near count kills too (Z −3.16). Kind check +0.015 (Z +1.03): smaller and the other way, so not unsettled. All tunes Z −3.68. Moves of 7 or more fall (Z −2.22); the mean move does not (Z −0.77).
+- **Standing:** by the rule, FORMULAS §8.3 (who sings) is withdrawn whole. The fall with hearings is in hymns too and stays unexplained. In 56 of 115 tunes the return is the opening pair sung twice, so role and repetition are not yet told apart.
+- **Under ORDER_identity this is this window's last single-rule reading.** From here: check-ins, and whole-song benches ready for an I(x) with its rule file.

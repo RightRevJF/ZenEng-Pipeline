@@ -1,0 +1,620 @@
+{
+ "coverage": {
+  "tunes_read": 213,
+  "drops": {
+   "stated metre not a list of syllable counts": 17,
+   "a line of the first four has fewer than 4 notes": 1,
+   "stanza 1's syllables do not count off by the stated metre": 30,
+   "a later printing of a tune name already read": 33,
+   "identical notes to a tune already read": 5
+  },
+  "tunes_with_a_returning_line": 115,
+  "tunes_with_a_returning_line_near": 120,
+  "through_composed": 98,
+  "lines_per_tune": [
+   [
+    4,
+    65
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    41
+   ],
+   [
+    7,
+    17
+   ],
+   [
+    8,
+    61
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    16,
+    1
+   ]
+  ],
+  "by_position_exact": {
+   "1": {
+    "n_R": 100,
+    "n_O": 15
+   },
+   "2": {
+    "n_R": 79,
+    "n_O": 36
+   },
+   "3": {
+    "n_R": 88,
+    "n_O": 27
+   },
+   "4": {
+    "n_R": 81,
+    "n_O": 34
+   }
+  },
+  "by_position_near": {
+   "1": {
+    "n_R": 102,
+    "n_O": 18
+   },
+   "2": {
+    "n_R": 86,
+    "n_O": 34
+   },
+   "3": {
+    "n_R": 90,
+    "n_O": 30
+   },
+   "4": {
+    "n_R": 89,
+    "n_O": 31
+   }
+  },
+  "stated_metres_30_or_more": [],
+  "tunes_with_a_repeat_sign_in_the_top_voice": 2,
+  "chords_reordered_to_take_the_top": 0,
+  "power_exact": {
+   "positions_kept": 3,
+   "d0.2": 0.49299477822334853,
+   "d0.3": 0.787030308426341,
+   "d0.5": 0.9923162185743098
+  },
+  "power_near": {
+   "positions_kept": 3,
+   "d0.2": 0.4954207542759655,
+   "d0.3": 0.7896714941602658,
+   "d0.5": 0.9926320045742728
+  }
+ },
+ "of_record": {
+  "positions": {
+   "1": {
+    "n_R": 100,
+    "n_O": 15,
+    "mean_R": 0.08240054390054388,
+    "mean_O": 0.1176262626262626,
+    "kept": false
+   },
+   "2": {
+    "n_R": 79,
+    "n_O": 36,
+    "mean_R": 0.04952705522325775,
+    "mean_O": 0.0869047619047619,
+    "z": -1.5132980291151472,
+    "w": 4.9729704184329,
+    "kept": true
+   },
+   "3": {
+    "n_R": 88,
+    "n_O": 27,
+    "mean_R": 0.08001934933753117,
+    "mean_O": 0.14002098724320944,
+    "z": -2.3289917617293088,
+    "w": 4.5454229247912,
+    "kept": true
+   },
+   "4": {
+    "n_R": 81,
+    "n_O": 34,
+    "mean_R": 0.056848912404467954,
+    "mean_O": 0.07236227824463118,
+    "z": -1.5890674301221692,
+    "w": 4.89365161070509,
+    "kept": true
+   }
+  },
+  "kept": [
+   2,
+   3,
+   4
+  ],
+  "Z": -3.1089400340989664,
+  "verdict": "KILL",
+  "diff_mean": -0.03385401064774195,
+  "diff_90": [
+   -0.052811853184617334,
+   -0.014872374923368159
+  ]
+ },
+ "near_count": {
+  "positions": {
+   "1": {
+    "n_R": 102,
+    "n_O": 18,
+    "mean_R": 0.08218540718540718,
+    "mean_O": 0.10551747635080969,
+    "kept": false
+   },
+   "2": {
+    "n_R": 86,
+    "n_O": 34,
+    "mean_R": 0.04974089218275265,
+    "mean_O": 0.09136321195144725,
+    "z": -1.7263166402263048,
+    "w": 4.936260392915538,
+    "kept": true
+   },
+   "3": {
+    "n_R": 90,
+    "n_O": 30,
+    "mean_R": 0.08459034792368125,
+    "mean_O": 0.1307146557146557,
+    "z": -2.283216429394696,
+    "w": 4.743416490252569,
+    "kept": true
+   },
+   "4": {
+    "n_R": 89,
+    "n_O": 31,
+    "mean_R": 0.05494917067950776,
+    "mean_O": 0.0701484895033282,
+    "z": -1.4781007343132289,
+    "w": 4.794962634543325,
+    "kept": true
+   }
+  },
+  "kept": [
+   2,
+   3,
+   4
+  ],
+  "Z": -3.163295309130951,
+  "verdict": "KILL",
+  "diff_mean": -0.03354153294570375,
+  "diff_90": [
+   -0.05250297837864984,
+   -0.015113563823950656
+  ]
+ },
+ "near_unsettles": false,
+ "kind_check": {
+  "positions": {
+   "1": {
+    "n_once_in_returning_tunes": 15,
+    "n_through_composed": 98,
+    "kept": false
+   },
+   "2": {
+    "n_once_in_returning_tunes": 36,
+    "n_through_composed": 98,
+    "z": -0.33074565773508985,
+    "kept": true
+   },
+   "3": {
+    "n_once_in_returning_tunes": 27,
+    "n_through_composed": 98,
+    "z": 1.6250298278045758,
+    "kept": true
+   },
+   "4": {
+    "n_once_in_returning_tunes": 34,
+    "n_through_composed": 98,
+    "z": 0.6054962462236344,
+    "kept": true
+   }
+  },
+  "Z": 1.0343401151084284,
+  "diff_mean": 0.014763958933430854
+ },
+ "all_tunes": {
+  "positions": {
+   "1": {
+    "n_R": 100,
+    "n_O": 113,
+    "mean_R": 0.08240054390054388,
+    "mean_O": 0.09864734577123958,
+    "z": -1.4528637477049453,
+    "w": 7.283655894706192,
+    "kept": true
+   },
+   "2": {
+    "n_R": 79,
+    "n_O": 134,
+    "mean_R": 0.04952705522325775,
+    "mean_O": 0.08741519674355495,
+    "z": -2.6249597192446115,
+    "w": 7.049789395182804,
+    "kept": true
+   },
+   "3": {
+    "n_R": 88,
+    "n_O": 125,
+    "mean_R": 0.08001934933753117,
+    "mean_O": 0.10389734709734709,
+    "z": -1.7291069358665294,
+    "w": 7.186319815334056,
+    "kept": true
+   },
+   "4": {
+    "n_R": 81,
+    "n_O": 132,
+    "mean_R": 0.056848912404467954,
+    "mean_O": 0.06610750360750361,
+    "z": -1.5647233107816985,
+    "w": 7.084997042948681,
+    "kept": true
+   }
+  },
+  "kept": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Z": -3.6773771124828487,
+  "verdict": "KILL",
+  "diff_mean": -0.02005238402508519,
+  "diff_90": [
+   -0.03365998625332203,
+   -0.0064492800081637595
+  ]
+ },
+ "mean_move": {
+  "positions": {
+   "1": {
+    "n_R": 100,
+    "n_O": 15,
+    "mean_R": 2.004094072594073,
+    "mean_O": 2.2202765752765754,
+    "kept": false
+   },
+   "2": {
+    "n_R": 79,
+    "n_O": 36,
+    "mean_R": 1.9477723753040204,
+    "mean_O": 2.045767195767196,
+    "z": 0.2565857770481244,
+    "w": 4.9729704184329,
+    "kept": true
+   },
+   "3": {
+    "n_R": 88,
+    "n_O": 27,
+    "mean_R": 1.9679702872884695,
+    "mean_O": 2.1694582166804386,
+    "z": -1.3863690498780399,
+    "w": 4.5454229247912,
+    "kept": true
+   },
+   "4": {
+    "n_R": 81,
+    "n_O": 34,
+    "mean_R": 1.9832696453066827,
+    "mean_O": 1.9979135243841124,
+    "z": -0.2825866604009534,
+    "w": 4.89365161070509,
+    "kept": true
+   }
+  },
+  "kept": [
+   2,
+   3,
+   4
+  ],
+  "Z": -0.7696062855439326,
+  "verdict": "not killed",
+  "diff_mean": -0.09688996062873634,
+  "diff_90": [
+   -0.23019832909399715,
+   0.0391289016064783
+  ]
+ },
+ "share_7_or_more": {
+  "positions": {
+   "1": {
+    "n_R": 100,
+    "n_O": 15,
+    "mean_R": 0.023650183150183145,
+    "mean_O": 0.03463203463203463,
+    "kept": false
+   },
+   "2": {
+    "n_R": 79,
+    "n_O": 36,
+    "mean_R": 0.01418950248064172,
+    "mean_O": 0.040652557319223986,
+    "z": -1.8645468032929307,
+    "w": 4.9729704184329,
+    "kept": true
+   },
+   "3": {
+    "n_R": 88,
+    "n_O": 27,
+    "mean_R": 0.017153679653679654,
+    "mean_O": 0.0349647266313933,
+    "z": -1.0206031537425173,
+    "w": 4.5454229247912,
+    "kept": true
+   },
+   "4": {
+    "n_R": 81,
+    "n_O": 34,
+    "mean_R": 0.019811875367430922,
+    "mean_O": 0.024789915966386553,
+    "z": -0.9300174553464967,
+    "w": 4.89365161070509,
+    "kept": true
+   }
+  },
+  "kept": [
+   2,
+   3,
+   4
+  ],
+  "Z": -2.2171927067958825,
+  "verdict": "KILL",
+  "diff_mean": -0.016431598807097644,
+  "diff_90": [
+   -0.03065388408059548,
+   -0.0030495914426410297
+  ]
+ },
+ "within_tunes": {
+  "tunes": 49,
+  "returned_bolder": 17,
+  "returned_plainer": 23,
+  "equal": 9,
+  "mean_diff": -0.01300051988827499
+ },
+ "by_metre": {},
+ "files_read": [
+  "Complete/A_Child_of_The_King/A_Child_of_The_King-Binghamton.abc",
+  "Complete/A_Great_And_Mighty_Wonder/A_Great_And_Mighty_Wonder-Es_Ist_Ein_Ros_Entsprungen.abc",
+  "Complete/A_Lamb_Goes_Uncomplaining_Forth/A_Lamb_Goes_Uncomplaining_Forth-An_Wasserfluessen_Babylon.abc",
+  "Complete/A_Mighty_Fortress_Is_Our_God/A_Mighty_Fortress_Is_Our_God-Ein_Feste_Burg_Isorhythmic.abc",
+  "Complete/A_Mighty_Fortress_Is_Our_God/A_Mighty_Fortress_Is_Our_God-Ein_Feste_Burg_Rhythmic.abc",
+  "Complete/Abide_O_Dearest_Jesus/Abide_O_Dearest_Jesus-Christus_Der_Ist_Mein_Leben.abc",
+  "Complete/Abide_With_Me/Abide_With_Me-Eventide.abc",
+  "Complete/All_Depends_On_Our_Possessing/All_Depends_On_Our_Possessing-Alles_ist_an_Gottes_Segen.abc",
+  "Complete/All_Glory_Laud_And_Honor/All_Glory_Laud_And_Honor-Valet_Will_Ich_Dir_Geben-St_Theodulph.abc",
+  "Complete/All_Hail_The_Power_Of_Jesus_Name/All_Hail_The_Power_Of_Jesus_Name-Coronation.abc",
+  "Complete/All_Praise_To_Thee_My_God_This_Night/All_Praise_To_Thee_My_God_This_Night-Tallis_Canon.abc",
+  "Complete/All_Who_Believe_And_Are_Baptized/All_Who_Believe_And_Are_Baptized-Es_ist_das_Heil_uns_Kommen_her.abc",
+  "Complete/Alleluia_Alleluia_Hearts_to_Heaven_and_Voices_Raise/Alleluia_Alleluia_Hearts_to_Heaven_and_Voices_Raise-Ode_To_Joy.abc",
+  "Complete/Alleluia_Sing_To_Jesus/Alleluia_Sing_To_Jesus-Hyfrydol.abc",
+  "Complete/Almighty_God_Your_Word_Is_Cast/Almighty_God_Your_Word_Is_Cast-St_Anne.abc",
+  "Complete/And_Can_It_Be/And_Can_It_Be-Fillmore.abc",
+  "Complete/Angel_Voices_Ever_Singing/Angel_Voices_Ever_Singing-Angel_Voices_Monk.abc",
+  "Complete/Angels_From_The_Realms_Of_Glory/Angels_From_The_Realms_Of_Glory-Regent_Square.abc",
+  "Complete/As_With_Gladness_Men_Of_Old/As_With_Gladness_Men_Of_Old-Dix.abc",
+  "Complete/Ascribe_To_The_Lord_Honor/Ascribe_To_The_Lord_Honor-Iyin_Oluwa.abc",
+  "Complete/Author_of_All_Life/Author_of_All_Life-Beach_Spring.abc",
+  "Complete/Awake_My_Heart_With_Gladness/Awake_My_Heart_With_Gladness-Auf_Auf_Mein_Herz_mit_Freuden.abc",
+  "Complete/Awake_My_Soul_An_Offering_Bring/Awake_My_Soul_An_Offering_Bring-Melismata_22.abc",
+  "Complete/Awake_My_Soul_And_With_The_Sun/Awake_My_Soul_And_With_The_Sun-Old_100th.abc",
+  "Complete/Baptized_Into_Your_Name_Most_Holy/Baptized_Into_Your_Name_Most_Holy-O_Dass_Ich_Tausend_Zungen_Hatte_Dretzel.abc",
+  "Complete/Beautiful_Savior/Beautiful_Savior-Crusaders_Hymn.abc",
+  "Complete/Blessed_Assurance/Blessed_Assurance-Blessed_Assurance-Assurance.abc",
+  "Complete/Blessed_Jesus_At_Thy_Word/Blessed_Jesus_At_Thy_Word-Liebster_Jesu_wir_Sind_Hier.abc",
+  "Complete/Blest_Be_The_Tie_That_Binds/Blest_Be_The_Tie_That_Binds-Boylston.abc",
+  "Complete/Blest_Be_The_Tie_That_Binds/Blest_Be_The_Tie_That_Binds-Dennis.abc",
+  "Complete/Breathe_On_Me_Breath_Of_God/Breathe_On_Me_Breath_Of_God-Aylesbury-Wirksworth.abc",
+  "Complete/Built_On_The_Rock/Built_On_The_Rock-Kirken_Den_Er_Et_Gammelt_Hus.abc",
+  "Complete/By_Grace_Im_Saved/By_Grace_Im_Saved-O_Dass_Ich_Tansend_Zungen.abc",
+  "Complete/Christ_The_Lord_Is_Risen_Today/Christ_The_Lord_Is_Risen_Today-Orientis_Partibus-Redhead_45.abc",
+  "Complete/Come_Down_O_Love_Divine/Come_Down_O_Love_Divine-Down_Ampney.abc",
+  "Complete/Come_Thou_Fount/Come_Thou_Fount-Nettleton.abc",
+  "Complete/Come_Thou_Long_Expected_Jesus/Come_Thou_Long_Expected_Jesus-Jefferson.abc",
+  "Complete/Come_Ye_Disconsolate/Come_Ye_Disconsolate-Consolator_Webbe.abc",
+  "Complete/Come_Your_Heart_and_Voices_Raising/Come_Your_Heart_and_Voices_Raising-Quem_Pastores.abc",
+  "Complete/Comfort_Comfort_Ye_My_People/Comfort_Comfort_Ye_My_People-Freu_dich_sehr_o_meine_Seele.abc",
+  "Complete/Crown_Him_With_Many_Crowns/Crown_Him_With_Many_Crowns-Diademata.abc",
+  "Complete/Dear_Christians_One_And_All_Rejoice/Dear_Christians_One_And_All_Rejoice-Es_ist_Gewisslich_an_der_Zeit.abc",
+  "Complete/Dear_Christians_One_And_All_Rejoice/Dear_Christians_One_And_All_Rejoice-Nun-Freut-Euch.abc",
+  "Complete/Despair_Not_O_Heart/Despair_Not_O_Heart-Med_Sorgen_Og_Klagen-Despair_Not_O_Heart-Jam_Moesta-Iam_Moesta.abc",
+  "Complete/Did_You_Think_To_Pray/Did_You_Think_To_Pray-Stockbridge.abc",
+  "Complete/Every_Morning_Mercies_New/Every_Morning_Mercies_New-Kelso.abc",
+  "Complete/Far_Far_Away_on_Judeas_Plains/Far_Far_Away_on_Judeas_Plains-Far_Far_Away_on_Judeas_Plains.abc",
+  "Complete/Fear_Not_O_Little_Flock/Fear_Not_O_Little_Flock-Kommt_her_zu_mir_spricht_Gottes_Sohn.abc",
+  "Complete/From_Heaven_Above/From_Heaven_Above-Vom_Himmel_Hoch.abc",
+  "Complete/From_Nazareth/From_Nazareth-Puer_Nobis_Nascitur.abc",
+  "Complete/Gentle_Mary_Laid_Her_Child/Gentle_Mary_Laid_Her_Child-Tempus_Adest_Floridum.abc",
+  "Complete/Glorious_Things_of_Thee_Are_Spoken/Glorious_Things_of_Thee_Are_Spoken-Austria_Haydn-Austrian_Hymn.abc",
+  "Complete/Go_to_Dark_Gethsemane/Go_to_Dark_Gethsemane-Gethsemane-Petra.abc",
+  "Complete/God_Himself_Is_Present/God_Himself_Is_Present-Wunderbarer_Konig-Arnsberg-Groeningen.abc",
+  "Complete/God_Rest_Ye_Merry_Gentlemen/God_Rest_Ye_Merry_Gentlemen-God_Rest_Ye_Merry_Gentlemen.abc",
+  "Complete/God_That_Madest_Earth_and_Heaven/God_That_Madest_Earth_and_Heaven-Ar_Hyd_Y_Nos.abc",
+  "Complete/God_The_Father_Be_Our_Stay/God_The_Father_Be_Our_Stay-Gott_Der_Vater_Wohn_uns_bei.abc",
+  "Complete/God_Whose_Almighty_Word/God_Whose_Almighty_Word-Italian_Hymn.abc",
+  "Complete/God_Will_Take_Care_Of_You/God_Will_Take_Care_Of_You-Martin.abc",
+  "Complete/Guide_Me_O_Thou_Great_Jehovah/Guide_Me_O_Thou_Great_Jehovah-Cwm_Rhondda.abc",
+  "Complete/Hallelujah_What_a_Savior/Hallelujah_What_a_Savior-Hallelujah_What_a_Savior.abc",
+  "Complete/Happy_The_Man_Who_Feareth_God/Happy_The_Man_Who_Feareth_God-Wo_Gott_Zum_Haus_1533.abc",
+  "Complete/Hark_The_Glad_Sound/Hark_The_Glad_Sound-Chesterfield-Richmond_Haweis-Spa_Fields_Chapel.abc",
+  "Complete/Hark_The_Herald_Angels_Sing/Hark_The_Herald_Angels_Sing-Mendelssohn.abc",
+  "Complete/Hark_The_Voice_Of_Jesus_Calling/Hark_The_Voice_Of_Jesus_Calling-Galilean.abc",
+  "Complete/Have_Mercy_On_Me_O_My_God/Have_Mercy_On_Me_O_My_God-Third_Mode_Melody.abc",
+  "Complete/He_Keeps_Me_Singing/He_Keeps_Me_Singing-He_Keeps_Me_Singing-Melody_of_Love.abc",
+  "Complete/He_Leadeth_Me/He_Leadeth_Me-He_Leadeth_Me.abc",
+  "Complete/He_Was_Not_Willing/He_Was_Not_Willing-He_Was_Not_Willing.abc",
+  "Complete/He_Who_Would_Valiant_Be/He_Who_Would_Valiant_Be-Monks_Gate.abc",
+  "Complete/His_Gifts/His_Gifts-Simple_Gifts.abc",
+  "Complete/Holy_Ghost_With_Light_Divine/Holy_Ghost_With_Light_Divine-Canterbury-Song_13.abc",
+  "Complete/Holy_Spirit_Ever_Dwelling/Holy_Spirit_Ever_Dwelling-Ebenezer-Ton_Y_Botel.abc",
+  "Complete/Hosanna_Loud_Hosanna/Hosanna_Loud_Hosanna-Ellacombe.abc",
+  "Complete/How_Firm_A_Foundation/How_Firm_A_Foundation-Foundation-Protection.abc",
+  "Complete/How_Shall_We_Answer_Terrors_Cry/How_Shall_We_Answer_Terrors_Cry-Melita.abc",
+  "Complete/I_Am_Jesus_Little_Lamb/I_Am_Jesus_Little_Lamb-Weil_Ich_Jesu_Schaflein_Bin.abc",
+  "Complete/I_Bind_Unto_Myself_Today/I_Bind_Unto_Myself_Today-St_Patricks_Breastplate.abc",
+  "Complete/I_Come_O_Savior_To_Thy_Table/I_Come_O_Savior_To_Thy_Table-Ich_Sterbe_Taglich.abc",
+  "Complete/I_Heard_The_Bells_On_Christmas_Day/I_Heard_The_Bells_On_Christmas_Day-Waltham_Calkin.abc",
+  "Complete/I_Know_That_My_Redeemer_Lives/I_Know_That_My_Redeemer_Lives-Duke_Street.abc",
+  "Complete/I_Know_Whom_I_Have_Believed/I_Know_Whom_I_Have_Believed-I_Know_Whom_I_Have_Believed.abc",
+  "Complete/I_Need_Thee_Every_Hour/I_Need_Thee_Every_Hour-I_Need_Thee_Every_Hour.abc",
+  "Complete/I_Place_My_Trust_In_God/I_Place_My_Trust_In_God-Haly_Trust.abc",
+  "Complete/If_God_Had_Not_Been_On_Our_Side/If_God_Had_Not_Been_On_Our_Side-Waer_Gott_nicht_mit_ans_Diese_Zeit_1524.abc",
+  "Complete/If_God_Had_Not_Been_On_Our_Side/If_God_Had_Not_Been_On_Our_Side-Waer_Gott_nicht_mit_ans_Diese_Zeit_1537.abc",
+  "Complete/If_God_Himself_Be_For_Me/If_God_Himself_Be_For_Me-Woodbird-Es_Flog_Ein_Kleins_Waldvogelein.abc",
+  "Complete/Im_But_A_Stranger_Here/Im_But_A_Stranger_Here-St_Edmund_Sullivan.abc",
+  "Complete/Immortal_Invisible_God_Only_Wise/Immortal_Invisible_God_Only_Wise-St_Denio.abc",
+  "Complete/In_His_Temple_Now_Behold_Him/In_His_Temple_Now_Behold_Him-Westminster_Abbey.abc",
+  "Complete/In_These_Our_Days_So_Perilous/In_These_Our_Days_So_Perilous-Verleih_uns_Frieden_Gnaediglich.abc",
+  "Complete/Isaiah_Mighty_Seer_In_Days_Of_Old/Isaiah_Mighty_Seer_In_Days_Of_Old-Jesaia_Dem_Propheten_das_Geschah.abc",
+  "Complete/Jerusalem_the_Golden/Jerusalem_the_Golden-Ewing.abc",
+  "Complete/Jesus_Came_The_Heavens_Adoring/Jesus_Came_The_Heavens_Adoring-Sieh_hier_bin_ich_Ehrenkoenig.abc",
+  "Complete/Jesus_Christ_Our_Blessed_Savior/Jesus_Christ_Our_Blessed_Savior-Jesus_Christus_Unser_Heiland_Der_Von_Uns_1524.abc",
+  "Complete/Jesus_Christ_Our_Blessed_Savior/Jesus_Christ_Our_Blessed_Savior-Jesus_Christus_Unser_Heiland_Der_Von_Uns_1533.abc",
+  "Complete/Jesus_Christ_Who_Came_To_Save/Jesus_Christ_Who_Came_To_Save-Jesus_Christus_Unser_Heiland_Der_Den_Tod_Klug_1535.abc",
+  "Complete/Jesus_Grant_That_Balm_And_Healing/Jesus_Grant_That_Balm_And_Healing-Der_Am_Kreuz.abc",
+  "Complete/Jesus_In_Thy_Dying_Woes/Jesus_In_Thy_Dying_Woes-Words_On_The_Cross_The_Litany.abc",
+  "Complete/Jesus_Is_All_The_World_to_Me/Jesus_Is_All_The_World_to_Me-Jesus_Is_All_The_World_to_Me.abc",
+  "Complete/Jesus_King_Of_Glory/Jesus_King_Of_Glory-St_Alban.abc",
+  "Complete/Jesus_Loves_Me/Jesus_Loves_Me-untitled.abc",
+  "Complete/Jesus_Sinners_Doth_Receive/Jesus_Sinners_Doth_Receive-Meinen_Jesum_Lass_ich_Nicht_Darmstadt.abc",
+  "Complete/Jesus_Thy_Boundless_Love_To_Me/Jesus_Thy_Boundless_Love_To_Me-Yoakley.abc",
+  "Complete/Jesus_Wants_All_Of_His_Children/Jesus_Wants_All_Of_His_Children-Blessed_Are_They.abc",
+  "Complete/Joy_To_The_World/Joy_To_The_World-Antioch.abc",
+  "Complete/Lamp_of_Our_Feet/Lamp_of_Our_Feet-St_Agnes.abc",
+  "Complete/Let_All_Mortal_Flesh_Keep_Silence/Let_All_Mortal_Flesh_Keep_Silence-Picardy.abc",
+  "Complete/Let_Children_Hear_The_Mighty_Deeds/Let_Children_Hear_The_Mighty_Deeds-Lea.abc",
+  "Complete/Lift_Up_Your_Heads_Ye_Mighty_Gates/Lift_Up_Your_Heads_Ye_Mighty_Gates-Milwaukee-Macht_Hoch_die_Tuer_Lemke.abc",
+  "Complete/Lo_God_To_Heavn_Ascendeth/Lo_God_To_Heavn_Ascendeth-Von_Gott_will_ich_Nicht_Lazen.abc",
+  "Complete/Lo_He_Comes_On_Clouds_Descending/Lo_He_Comes_On_Clouds_Descending-Helmsley.abc",
+  "Complete/Look_Down_O_Lord_From_Heaven_Behold/Look_Down_O_Lord_From_Heaven_Behold-Ach_Gott_vom_Himmel.abc",
+  "Complete/Lord_Jesus_Think_On_Me/Lord_Jesus_Think_On_Me-Southwell.abc",
+  "Complete/Lord_Keep_Us_Steadfast_In_Thy_Word/Lord_Keep_Us_Steadfast_In_Thy_Word-Erhalt_Uns_Herr_bei_Deinem_Wort.abc",
+  "Complete/Lord_Of_Our_Life/Lord_Of_Our_Life-Iste_Confessor-Rouen.abc",
+  "Complete/Lord_Who_At_Canas_Wedding_Feast/Lord_Who_At_Canas_Wedding_Feast-St_Ursula.abc",
+  "Complete/Lord_Who_Throughout_These_Forty_Days/Lord_Who_Throughout_These_Forty_Days-St_Flavian.abc",
+  "Complete/Magnificat/Magnificat-Uffingham.abc",
+  "Complete/May_God_Bestow_On_Us_His_Grace/May_God_Bestow_On_Us_His_Grace-Es_Wollt_uns_Gott_Genaedig.abc",
+  "Complete/Moment_By_Moment/Moment_By_Moment-Whittle.abc",
+  "Complete/More_Love_To_Thee/More_Love_To_Thee-More_Love_To_Thee.abc",
+  "Complete/My_Faith_Looks_Up_To_Thee/My_Faith_Looks_Up_To_Thee-Olivet.abc",
+  "Complete/My_Jesus_As_Thou_Wilt/My_Jesus_As_Thou_Wilt-Jewett-Weber.abc",
+  "Complete/My_Saviors_Love/My_Saviors_Love-My_Saviors_Love-I_Stand_Amazed_in_the_Presence.abc",
+  "Complete/My_Soul_Now_Praise_Thy_Maker/My_Soul_Now_Praise_Thy_Maker-Non_Lob_Mein_Seel.abc",
+  "Complete/Nearer_My_God_To_Thee/Nearer_My_God_To_Thee-Bethany.abc",
+  "Complete/No_Not_One/No_Not_One-No_Not_One.abc",
+  "Complete/None_Other_Lamb/None_Other_Lamb-Rossetti.abc",
+  "Complete/Now_Praise_We_Christ_The_Holy_One/Now_Praise_We_Christ_The_Holy_One-Christum_Wir_Sollen_Loben_Schon.abc",
+  "Complete/Now_Rest_Beneath_Nights_Shadow/Now_Rest_Beneath_Nights_Shadow-Innsbruck-Nun_ruhen_alle_Walder-O_Welt_Ich_Muss_Dich_Lassen.abc",
+  "Complete/Now_Thank_We_All_Our_God/Now_Thank_We_All_Our_God-Nun_Danket.abc",
+  "Complete/Now_The_Light_Has_Gone_Away/Now_The_Light_Has_Gone_Away-Mude_Bin_Ich_Geh_Zur_Ruh.abc",
+  "Complete/O_Be_Glad_All_Nations_on_Earth/O_Be_Glad_All_Nations_on_Earth-Gwalia.abc",
+  "Complete/O_Come_O_Come_Emmanuel/O_Come_O_Come_Emmanuel-Veni_Emmanuel.abc",
+  "Complete/O_Father_All_Creating/O_Father_All_Creating-Aurelia.abc",
+  "Complete/O_For_A_Thousand_Tongues/O_For_A_Thousand_Tongues-Azmon.abc",
+  "Complete/O_Holy_Blessed_Trinity/O_Holy_Blessed_Trinity-O_Heilige_Dreifaltigkeit-Steht_Auf_Ihr_Lieben_Kinderlein.abc",
+  "Complete/O_Holy_Spirit_Enter_In/O_Holy_Spirit_Enter_In-Wie_Schon_Leuchtet.abc",
+  "Complete/O_Little_Town_Of_Bethlehem/O_Little_Town_Of_Bethlehem-St_Louis.abc",
+  "Complete/O_Lord_How_Shall_I_Meet_Thee/O_Lord_How_Shall_I_Meet_Thee-Wie_Soll_Ich_Dich_Empfange.abc",
+  "Complete/O_Lord_I_Am_Not_Worthy/O_Lord_I_Am_Not_Worthy-O_Lord_I_Am_Not_Worthy.abc",
+  "Complete/O_Lord_My_God_I_Thirst_For_You/O_Lord_My_God_I_Thirst_For_You-Kingsfold.abc",
+  "Complete/O_Lord_My_Soul_Convicted/O_Lord_My_Soul_Convicted-Winchester_New.abc",
+  "Complete/O_Lord_Of_Heaven_and_Earth_and_Sea/O_Lord_Of_Heaven_and_Earth_and_Sea-Es_Ist_Kein_Tag.abc",
+  "Complete/O_Lord_We_Praise_Thee/O_Lord_We_Praise_Thee-Gott_Sei_Gelobet_Und_Gebenedeiet.abc",
+  "Complete/O_Love_How_Deep/O_Love_How_Deep-Deo_Gracias-Agincourt.abc",
+  "Complete/O_Sacred_Head_Now_Wounded/O_Sacred_Head_Now_Wounded-Passion_Chorale-Herzlich_Tut_Mich_Verlangen.abc",
+  "Complete/O_That_The_Lord_Would_Guide_My_Ways/O_That_The_Lord_Would_Guide_My_Ways-Evan-Eva.abc",
+  "Complete/O_Trinity_Most_Blessed_Light/O_Trinity_Most_Blessed_Light-O_Lux_Beata_Trinitas.abc",
+  "Complete/Of_The_Fathers_Love_Begotten/Of_The_Fathers_Love_Begotten-Divinum_Mysterium-Corde_Natus.abc",
+  "Complete/On_What_Has_Now_Been_Sown/On_What_Has_Now_Been_Sown-Darwalls_148th.abc",
+  "Complete/One_Things_Needful/One_Things_Needful-Eins_Ist_Not.abc",
+  "Complete/Open_Now_Thy_Gates_Of_Beauty/Open_Now_Thy_Gates_Of_Beauty-Unser_Herrscher-Neander.abc",
+  "Complete/Our_Father_Thou_In_Heaven_Above/Our_Father_Thou_In_Heaven_Above-Vater_Unser_im_Himmelreich.abc",
+  "Complete/Out_Of_The_Deep_I_Cry_To_Thee/Out_Of_The_Deep_I_Cry_To_Thee-Aus_Tiefer_Not_Luther.abc",
+  "Complete/Out_Of_The_Deep_I_Cry_To_Thee/Out_Of_The_Deep_I_Cry_To_Thee-Aus_Tiefer_Not_Strassburg.abc",
+  "Complete/Over_Kidron_Jesus_Treadeth/Over_Kidron_Jesus_Treadeth-Over_Kedron_Jesus_Treadaer.abc",
+  "Complete/Pass_Me_Not_O_Gentle_Savior/Pass_Me_Not_O_Gentle_Savior-Pass_Me_Not_O_Gentle_Savior.abc",
+  "Complete/Praise_My_Soul_The_King_Of_Heaven/Praise_My_Soul_The_King_Of_Heaven-Praise_My_Soul-Lauda_Anima.abc",
+  "Complete/Praise_To_The_Lord_The_Almighty/Praise_To_The_Lord_The_Almighty-Lobe_Den_Herren.abc",
+  "Complete/Rejoice_My_Heart_Be_Glad_and_Sing/Rejoice_My_Heart_Be_Glad_and_Sing-Ich_Singe_dir_mit_Herz.abc",
+  "Complete/Rejoice_O_Pilgrim_Throng/Rejoice_O_Pilgrim_Throng-Marion.abc",
+  "Complete/Rescue_the_Perishing/Rescue_the_Perishing-Rescue_the_Perishing.abc",
+  "Complete/Rock_of_Ages/Rock_of_Ages-Toplady.abc",
+  "Complete/Savior_Like_A_Shepherd_Lead_Us/Savior_Like_A_Shepherd_Lead_Us-Bradbury.abc",
+  "Complete/Savior_Of_The_Nations_Come/Savior_Of_The_Nations_Come-Nun_Komm_Der_Heiden_Heiland.abc",
+  "Complete/Savior_When_In_Dust_To_Thee/Savior_When_In_Dust_To_Thee-Aberystwyth.abc",
+  "Complete/Savior_Who_Thy_Flock_Art_Feeding/Savior_Who_Thy_Flock_Art_Feeding-Batty-Ringe_Recht.abc",
+  "Complete/See_Amid_The_Winters_Snow/See_Amid_The_Winters_Snow-Humility.abc",
+  "Complete/Sing_O_Sing_This_Blessed_Morn/Sing_O_Sing_This_Blessed_Morn-Nativity.abc",
+  "Complete/Songs_Of_Thankfulness_And_Praise/Songs_Of_Thankfulness_And_Praise-St_Georges_Windsor.abc",
+  "Complete/Souls_of_Men_Why_Will_Ye_Scatter/Souls_of_Men_Why_Will_Ye_Scatter-In_Babilone.abc",
+  "Complete/Stricken_Smitten_And_Afflicted/Stricken_Smitten_And_Afflicted-O_Mein_Jesu_Ich_Muss_Sterben-Wo_Ist_Jesus_Mein_Verlangen.abc",
+  "Complete/Take_My_Life_And_Let_It_Be/Take_My_Life_And_Let_It_Be-Mozart.abc",
+  "Complete/Take_Thou_My_Hand/Take_Thou_My_Hand-So_Nimm_Denn_Meine_Hande.abc",
+  "Complete/Take_Up_Thy_Cross_The_Savior_Said/Take_Up_Thy_Cross_The_Savior_Said-Nun_Lasst_Uns_Den_Leib_Begraben.abc",
+  "Complete/That_Men_A_Godly_Life_Might_Live/That_Men_A_Godly_Life_Might_Live-Dies_sind_die_heilgen_zehu_Gebot.abc",
+  "Complete/The_Advent_of_Our_God/The_Advent_of_Our_God-St_Thomas.abc",
+  "Complete/The_Bridegroom_Soon_Will_Call_Us/The_Bridegroom_Soon_Will_Call_Us-Act_Gott_Vom_Himmelreiche.abc",
+  "Complete/The_Comforter_Has_Come/The_Comforter_Has_Come-The_Comforter_Has_Come.abc",
+  "Complete/The_Day_Is_Surely_Drawing_Near/The_Day_Is_Surely_Drawing_Near-Es_ist_Gewisslich_an_der_Zett.abc",
+  "Complete/The_Galilean_Fishers_Toil/The_Galilean_Fishers_Toil-Old_137th.abc",
+  "Complete/The_God_Of_Abraham_Praise/The_God_Of_Abraham_Praise-Yigdal-Leoni.abc",
+  "Complete/The_Gospel_Shows_The_Fathers_Grace/The_Gospel_Shows_The_Fathers_Grace-Herr_Jesu_Christ_Dich_Zu_Uns_Wend.abc",
+  "Complete/The_King_Shall_Come/The_King_Shall_Come-Consolation-Morning_Song.abc",
+  "Complete/The_Lords_My_Shepherd/The_Lords_My_Shepherd-Marosa-Brother_James_Air.abc",
+  "Complete/The_Lords_Prayer/The_Lords_Prayer-Erfyniad.abc",
+  "Complete/The_Mouth_of_Fools_Doth_God_Confess/The_Mouth_of_Fools_Doth_God_Confess-Es_spricht_der_Unweisen_Mund.abc",
+  "Complete/The_People_That_in_Darkness_Sat/The_People_That_in_Darkness_Sat-Lobt_Gott_Ihr_Christen_Allzugleich.abc",
+  "Complete/Theres_A_Great_Day_Coming/Theres_A_Great_Day_Coming-Theres_A_Great_Day_Coming.abc",
+  "Complete/Thou_Who_At_Thy_First_Eucharist/Thou_Who_At_Thy_First_Eucharist-Unde_Et_Memores.abc",
+  "Complete/Tis_Good_Lord_To_Be_Here/Tis_Good_Lord_To_Be_Here-Potsdam.abc",
+  "Complete/Tis_Midnight_and_On_Olives_Brow/Tis_Midnight_and_On_Olives_Brow-St_Cross.abc",
+  "Complete/To_God_Be_the_Glory/To_God_Be_the_Glory-To_God_Be_the_Glory.abc",
+  "Complete/To_Jordan_Came_Our_Lord_The_Christ/To_Jordan_Came_Our_Lord_The_Christ-Christ_Unser_Herr.abc",
+  "Complete/Today_Thy_Mercy_Calls_Me/Today_Thy_Mercy_Calls_Me-Anthes.abc",
+  "Complete/Twas_In_The_Moon_Of_Wintertime/Twas_In_The_Moon_Of_Wintertime-Huron_Carol-Jesous_Ahatonhia-Une_Jeune_Pucelle.abc",
+  "Complete/Under_His_Wings/Under_His_Wings-Under_His_Wings.abc",
+  "Complete/Wake_Awake_For_Night_Is_Flying/Wake_Awake_For_Night_Is_Flying-Wachet_Auf.abc",
+  "Complete/We_All_Believe_In_One_True_God/We_All_Believe_In_One_True_God-Wir_Glauben_All_An_Einen_Gott_Schoepfer.abc",
+  "Complete/We_Give_Thee_But_Thine_Own/We_Give_Thee_But_Thine_Own-Energy.abc",
+  "Complete/We_Know_Thee_Who_Thou_Art/We_Know_Thee_Who_Thou_Art-Sellinge.abc",
+  "Complete/We_Now_Implore_God_The_Holy_Ghost/We_Now_Implore_God_The_Holy_Ghost-Nun_Bitten_Wir_Den_Heiligen_Geist.abc",
+  "Complete/What_Child_Is_This/What_Child_Is_This-Greensleeves.abc",
+  "Complete/When_I_Survey_The_Wondrous_Cross/When_I_Survey_The_Wondrous_Cross-Hamburg.abc",
+  "Complete/When_I_Survey_The_Wondrous_Cross/When_I_Survey_The_Wondrous_Cross-Rockingham_Old.abc",
+  "Complete/Where_He_Leads_Me/Where_He_Leads_Me-Where_He_Leads_Me.abc",
+  "Complete/While_Oer_Our_Guilty_Land/While_Oer_Our_Guilty_Land-Federal_Street.abc",
+  "Complete/Whiter_Than_Snow/Whiter_Than_Snow-Whiter_Than_Snow.abc",
+  "Complete/Wilt_Thou_O_Man_Live_Happily/Wilt_Thou_O_Man_Live_Happily-Mensch_Willt_du_Leben_seligich.abc",
+  "Complete/Within_The_Fathers_House/Within_The_Fathers_House-Franconia.abc",
+  "Complete/Yet_Before_We_See_Your_Plans/Yet_Before_We_See_Your_Plans-Holy_Manna.abc"
+ ],
+ "kind_unsettles": false,
+ "verdict_of_record": "KILL"
+}
