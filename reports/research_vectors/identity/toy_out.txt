@@ -1,0 +1,24 @@
+== seed 7
+give-back floor g0 = 0.484  pool 64
+R    pairwise step-distance   52.4 ->   58.8;  shape spread (leap share, peak place, step entropy) [0.063 0.23  0.158] -> [0.    0.221 0.125]
+     mean leap share 0.107 -> 0.161;  give-back G mean 0.600 -> 0.524 (floor 0.484)
+I1   pairwise step-distance   52.4 ->   53.1;  shape spread (leap share, peak place, step entropy) [0.063 0.23  0.158] -> [0.068 0.249 0.202]
+     mean leap share 0.107 -> 0.113;  give-back G mean 0.600 -> 0.611 (floor 0.484)
+I2   pairwise step-distance   52.4 ->   76.6;  shape spread (leap share, peak place, step entropy) [0.063 0.23  0.158] -> [0.028 0.261 0.107]
+     mean leap share 0.107 -> 0.194;  give-back G mean 0.600 -> 0.504 (floor 0.484)
+     first four climbers' value against the pool: [np.float64(4.26), np.float64(5.26), np.float64(5.2), np.float64(4.13)]
+I3   pairwise step-distance   52.4 ->   80.4;  shape spread (leap share, peak place, step entropy) [0.063 0.23  0.158] -> [0.008 0.241 0.095]
+     mean leap share 0.107 -> 0.224;  give-back G mean 0.600 -> 0.485 (floor 0.484)
+     first four climbers' value against the pool: [3.22, 4.1, 3.62, 2.29]
+== seed 11
+give-back floor g0 = 0.524  pool 64
+R    pairwise step-distance   55.1 ->   60.7;  shape spread (leap share, peak place, step entropy) [0.085 0.283 0.315] -> [0.    0.242 0.169]
+     mean leap share 0.121 -> 0.161;  give-back G mean 0.610 -> 0.531 (floor 0.524)
+I1   pairwise step-distance   55.1 ->   57.7;  shape spread (leap share, peak place, step entropy) [0.085 0.283 0.315] -> [0.084 0.284 0.261]
+     mean leap share 0.121 -> 0.129;  give-back G mean 0.610 -> 0.582 (floor 0.524)
+I2   pairwise step-distance   55.1 ->   73.3;  shape spread (leap share, peak place, step entropy) [0.085 0.283 0.315] -> [0.067 0.266 0.19 ]
+     mean leap share 0.121 -> 0.194;  give-back G mean 0.610 -> 0.532 (floor 0.524)
+     first four climbers' value against the pool: [np.float64(4.29), np.float64(4.69), np.float64(4.18), np.float64(3.58)]
+I3   pairwise step-distance   55.1 ->   76.5;  shape spread (leap share, peak place, step entropy) [0.085 0.283 0.315] -> [0.063 0.247 0.153]
+     mean leap share 0.121 -> 0.179;  give-back G mean 0.610 -> 0.542 (floor 0.524)
+     first four climbers' value against the pool: [3.36, 3.04, 3.13, 3.49]

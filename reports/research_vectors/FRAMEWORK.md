@@ -4,6 +4,9 @@
 
 *Kept and amended each wake; each amendment is dated at the foot. Version 5, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answered H to J; v5 answers K and L, and writes P-a and P-b as rule files).*
 
+## Part II: IDENTITY.md (16 Dec, after ORDER_identity)
+This page is the give-back half. What makes a whole song itself and no other is in `IDENTITY.md`: held identity (the information about which song that survives a week and a voice, against a real population), with three rivals. Its main claim: kept songs are pinned alike in what the give-back reads and spread apart in everything else.
+
 ## Where it stands, 16 Dec 13:20 ET (a summary; the sections below hold the detail)
 - **Axioms:** F1 (decoded as speech is), F2 (decoding bounded), F3 (ACT-R memory, partial matching), F4 (frames inferred), F5 (value = what is held and anticipated; the one assumption about value).
 - **One quantity:** HELD = Σ P(unit decoded) × R(unit). The floors are terms of P(decoded); for sound songs HELD is CARRY.

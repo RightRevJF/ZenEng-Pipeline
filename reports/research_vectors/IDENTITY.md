@@ -1,0 +1,104 @@
+**Mantra: engine checked (coord/ORDER_identity.md, read whole; the paper's Windows 177 to 181 as TRIED.md holds them: the old judge a judge of likeness, way 2 order at every scale, way 3 a gate, way 4 failed six times; FORMULAS' L8 as it stood at version 9, n_core = log2 M / h, 4 to 8 notes; FRAMEWORK's HELD and F3; the formulas window's new section NOT read, as the order says); goal (what makes a whole song itself and no other, as mathematics); mathematics first (made-up songs only; no song opened).**
+
+# IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
+
+*Research vectors, version 1, 16 Dec 2026 (15:xx ET). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+
+## 0. The answer in one paragraph
+
+**A song is itself when what a listener still holds of it a week later tells it apart from every other song.** Written as one quantity: identity is the information about *which song this is* that comes through the give-back channel (a week of forgetting, then a voice that is off by a little), measured against a real population of songs. It is of the whole song, because it is a property of the song's place among other songs, not of any line. It is not a recipe, because it depends on what the other songs are: two songs that move toward the same shape lower each other's identity, so a population that pushes up on it spreads out. And set against the give-back, it explains both facts at once: **kept songs are alike in the few statistics the give-back reads (that is why the large facts hold), and unlike in everything else (that is why each is itself).**
+
+## 1. Push back, as the writer asked
+
+**On the main point, the writer is right.** Every page worked the give-back half because it can be measured, and the give-back half explains why songs are alike. A bench rule for a hook or a refrain is a recipe, and recipes make clones. The single rules I wrote today (Pd, MARGIN, Pe) were all give-back mathematics.
+
+**Where I push back:** the rules were not wasted, and the forest was in them. They showed three things this page builds on:
+- whole-song likeness is easy to measure and does not rank (Window 177);
+- every margin law built on memory alone failed on the bench today;
+- identity is cheap at the length of a whole song (L8: 4 to 8 notes are enough to be one song among millions).
+
+The third is the key. If a whole song is trivially itself when heard whole, the question is not "is it distinct" but **"is it still distinct in what people keep"**. That is where the two halves meet, and this page puts them in one quantity.
+
+## 2. Why a recipe cannot be an identity measure (a short proof)
+
+- **A recipe is frequency-independent.** Its value at a song x does not depend on what other songs exist. If its best set is one shape class, every song that climbs it ends in that class: clones. In the toy, songs that climb the lore's recipe (leap share near 0.15, peak a quarter of the way in) end with **identical leap share** (spread 0.063 to 0.000).
+- **"Itself and no other" is relational.** "No other" names the other songs. So any honest identity measure I(x; Π) depends on the population Π.
+- **It must also be repulsive:** adding a song x′ near x must lower I(x; Π). Then if k songs sit at one point, each is confused with the other k − 1, so each loses at least log2 k bits. **No population of songs climbing a repulsive measure can rest at one shape.** That is criterion 2 of the order, made a property one can check.
+- **Corollary.** Any measure that is a function of the song alone (surprise note by note, compression, 1/f, entropy, a recipe) is not an identity measure, however clever. This is why ~700 measures of the written tune failed to rank (TRIED.md): they were all frequency-independent.
+
+## 3. Where kept songs must agree, and where they must differ
+
+Set identity against the give-back: maximise I(x; Π) subject to G(x) ≥ g, where G is FRAMEWORK's HELD with its floors.
+
+- **Identity pushes against G.** The particular costs give-back: larger moves, fewer exact returns.
+- **So every best answer sits on the boundary G = g** (where a song is still exactly singable and keepable). On that boundary, the statistics that G reads (step share, range, phrase length, how much returns) are pinned near one value for every kept song.
+- **In every direction G does not read, the repulsion spreads the songs apart.** There are as many best answers as there are empty places in the population.
+
+In the toy, songs that climb the two population measures under one give-back floor show exactly this:
+
+| measure climbed (two made-up books, seeds 7 and 11) | note-level distance between the 16 songs | spread of leap share (a statistic G reads) | give-back G at the end (floor) |
+|---|---|---|---|
+| the recipe | 52 to 59; 55 to 61 | 0.063 to **0.000**; 0.085 to **0.000** | 0.52 (0.48); 0.53 (0.52) |
+| I_held (D1 below) | 52 to **77**; 55 to **73** | 0.063 to 0.028; 0.085 to 0.067 | **0.50 (0.48); 0.53 (0.52)** |
+| I_everywhere (D2 below) | 52 to **80**; 55 to **77** | 0.063 to 0.008; 0.085 to 0.063 | **0.49 (0.48); 0.54 (0.52)** |
+
+- The recipe makes clones in its own statistic, at both seeds, with no help from the give-back.
+- The two population measures drive every song to the give-back's floor and push the songs apart note by note. The statistic G reads narrows, strongly at one seed and weakly at the other. That is the shape predicted, and the toy is too small to say how strongly it holds.
+
+**This is the unification the order asked for.** The large facts (steps about half of intervals, leaps turned back, arches) are what the give-back pins. Identity is what spreads. A great song is not one that obeys the facts better; it is one that sits on the give-back's boundary *at a place no other song occupies*.
+
+## 4. Rival definitions
+
+Each is of the whole song, depends on a population, and can be computed from a record plus a population and a channel.
+
+### D1. Held identity (the lead definition)
+**I_held(x; Π) = the mutual information between "which song" and what a listener holds a week later and sings back.** The channel: each line type is held with the chance F3 gives for its count and spacing (FRAMEWORK's R); each held line is sung once, each note off by the voice's noise; the listener does not know where in the song the line sat, or its key. Identity is log2 M plus the log of the posterior of the true song, averaged over the channel.
+- **Why it is not surprise note by note:** it is about identification among real songs, and it saturates. Heard whole, any 32-note song is identified among 65 (toy: 6.02 bits of 6.02). The quantity has room only where memory bites, so it measures whether the *particular* material is the *held* material.
+- **The trade it carries inside itself:** particular material heard once is lost; plain material held is not particular. It is highest when the song's most particular material is what returns. That is not "a bold hook" (a recipe): what counts as particular is set by the population, not by a size of leap.
+- **If it is right, music is:** a set of places on the boundary of what can be held, one song a place. Kept songs differ most in what they repeat.
+- **What would show it false:**
+  - (a) kept songs, matched for G, are no higher on it than forgotten songs from the same population;
+  - (b) the clone test converges at the note level;
+  - (c) it reads the same on all our songs.
+
+### D2. Identity everywhere (the holographic definition)
+**I_every(x; Π) = the identification information carried by a short window (5 notes, key and place unknown) at a random place in the song,** and its minimum over places.
+- **If it is right, music is:** a song is itself in every part, not only in its hook. A clone-maker's song is identifiable only from its hook; a great song from any bar. This is the difference between "a song with a good hook" and "a good song".
+- **The trade:** windows of plain, typical material identify nothing, yet they are cheapest to give back.
+- **What would show it false:** kept songs' minimum over places is no higher than forgotten songs' at equal G; or identity in the hook alone predicts keeping as well as the minimum does.
+
+### D3. Private grammar (the algorithmic definition)
+**I_gram(x; Π) = the length, in bits under the population's model, of the rules the song makes for itself and then keeps.** That is, the figures that the population would not predict and that the song itself reuses (a two-part code: the song's own model, then the notes given it). This is Gell-Mann and Lloyd's effective complexity, measured against a culture.
+- **If it is right, music is:** a song is a small language that teaches itself. It is close to the writer's way 4 (surprising at first, inevitable after), and I say so plainly: way 4 failed six times as a measure of time course. What is new here is that D3 is a static quantity of the whole song relative to a population, not a learner's curve.
+- **Its weakness:** it is frequency-independent once the population's model is fixed, so by section 2 it can make clones (every song a maximally self-referring structure). In the toy, one-note changes barely move it (52.4 to 53.1), so the clone test there is not informative. **D3 is kept as a rival, flagged as at risk on criterion 2.**
+- **What would show it false:** the clone test converges, or it is no higher in kept songs than in forgotten ones.
+
+### D4. Separation (the geometric definition)
+**I_sep(x; Π) = log of (the distance from x to its nearest other song) ÷ (the radius of x's own variants: its varied returns, and its covers where there are recordings).** A song as a codeword: itself when its cloud of variants does not reach any other song.
+- **If it is right, music is:** a code with a minimum distance. Covers and folk variants measure the radius; the population gives the distances. It is D1's geometric limit (many songs, heavy noise).
+- **What would show it false:** a kept song whose variants overlap another kept song's as often as forgotten songs' do.
+
+## 5. What the four make of the order's four tests
+
+| | whole song | not a recipe (repulsive) | a real trade with many answers | from a record |
+|---|---|---|---|---|
+| D1 held | yes | yes | yes, inside itself | notes + sections; needs Π, F3's constants, voice noise |
+| D2 everywhere | yes (min over places) | yes | yes, with G | notes; needs Π, voice noise |
+| D3 grammar | yes | **at risk** | yes, with G | notes; needs Π's model |
+| D4 separation | yes | yes | yes, with G | notes; needs Π, and covers for the radius |
+
+**What a record cannot yet supply, for all four:**
+- the population Π (public-domain corpora can stand in: PDMX CC0, the Open Hymnal, CoCoPops as held; the population a listener actually knows is not on record);
+- the channel's constants (F3's are fitted; the voice's noise is A1's, not measured for our singers);
+- the words' share of identity (a title or a line of words also identifies, and it is not yet in any of the four).
+
+## 6. What it predicts that is new
+
+1. **Tight in statistics, spread in identity.** Across kept songs, the statistics the give-back reads have smaller spread than across forgotten songs of the same time and kind, while the note-level distances between kept songs are larger. Both halves at once; neither page alone predicts this.
+2. **The engine's clone risk is measurable.** Songs the engine writes under one design share a population: D1 or D2 computed among the engine's own outputs says whether the engine is writing one song many times. This is a print, not a rule, and it can be read on the day a measure lands.
+3. **Repetition is worth what it repeats.** A chorus sung five times raises held identity only if what it carries is particular against the population. FRAMEWORK's CARRY counts the holding; D1 asks whether what is held is this song's.
+
+## 7. Next (work, not rules)
+- Check the formulas window's steps once both first versions are posted; then each checks the other's.
+- Offer D1 and D2 to test songs' yardstick (clone test first), with the toy's method of climbing.
+- A real channel for D1: F3's retention by count and spacing (from M2's code) in place of the toy's table.
