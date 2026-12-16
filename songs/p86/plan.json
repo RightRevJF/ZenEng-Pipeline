@@ -1,0 +1,163 @@
+{
+ "title": "The Luthier Who Could Not Hear",
+ "genre": "folk",
+ "sections": [
+  {
+   "section": "Intro",
+   "kind": "intro",
+   "bars": [
+    1,
+    2
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench, alone"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 1",
+   "kind": "verse",
+   "bars": [
+    3,
+    18
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench, alone with the voice"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 2",
+   "kind": "verse",
+   "bars": [
+    19,
+    34
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 3",
+   "kind": "verse",
+   "bars": [
+    35,
+    50
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench, the cello gone: something missing"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 4",
+   "kind": "verse",
+   "bars": [
+    51,
+    66
+   ],
+   "energy": 0.65,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord, back"
+    ],
+    [
+     "pump organ",
+     "soft and low underneath, held chords"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 5",
+   "kind": "verse",
+   "bars": [
+    67,
+    82
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "pump organ",
+     "soft and low underneath, held chords"
+    ],
+    [
+     "fiddle",
+     "answering her lines, high, once she has finished each one (the turn: first heard as the girl draws the bow)"
+    ]
+   ]
+  },
+  {
+   "section": "Verse 6",
+   "kind": "verse",
+   "bars": [
+    83,
+    98
+   ],
+   "energy": 0.75,
+   "players": [
+    [
+     "acoustic guitar",
+     "fingerpicking all six eighths, steady as work at a bench"
+    ],
+    [
+     "cello",
+     "holding the low note under each chord"
+    ],
+    [
+     "pump organ",
+     "soft and low underneath, held chords"
+    ],
+    [
+     "fiddle",
+     "answering her lines, high, once she has finished each one"
+    ]
+   ]
+  },
+  {
+   "section": "Outro",
+   "kind": "outro",
+   "bars": [
+    99,
+    102
+   ],
+   "energy": 0.55,
+   "players": [
+    [
+     "fiddle",
+     "alone after her last word, playing the song on"
+    ]
+   ]
+  }
+ ],
+ "stop": null
+}

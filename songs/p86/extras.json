@@ -1,0 +1,17 @@
+{
+ "style": "a folk ballad, 6/8",
+ "feel": "a gentle rolling 6/8 at about 54 dotted quarters (quarter = 81), steady as work at a bench: the guitar fingerpicks all six eighths; each line's last word is held; the voice plain and low, like a parable passed down",
+ "about": "A luthier born deaf makes fiddles that make people weep. He cannot hear them, so he reads their faces as his record. Once he breaks the ratios on purpose, and the faces come undone. Late one night he sees that the shapes in his plans were found in the sound, not designed. A girl draws a bow on one of his fiddles and he sees at last what faces do. On his last page he writes that the voice is real and the ratios hold true: the Singer needed hands to carry the song on.",
+ "target": "A parable told plainly and low, verse by verse, that keeps its one rise for the last page, 'for the Singer needed hands', and then lets a fiddle carry the song on after the voice has stopped.",
+ "references": [
+  {"who": "Mary Chapin Carpenter", "title": "John Doe No. 24", "detail": "Stones in the Road, 1994", "take": "a whole life of a deaf man told with compassion and restraint, the story doing the work rather than the singing"},
+  {"who": "Kate Rusby", "title": "The Blind Harper", "detail": "Underneath the Stars, 2003", "take": "a musician who cannot see, told in a plain folk telling by a woman's voice with guitar; the warmth sits in the voice, not in the arrangement"},
+  {"who": "Jay Ungar (Fiddle Fever)", "title": "Ashokan Farewell", "detail": "Waltz of the Wind, 1984", "take": "a fiddle singing a lament alone in D major: the model for the fiddle's last bars, carrying the song on after the voice"}
+ ],
+ "checked": [
+  "Mary Chapin Carpenter, \"John Doe No. 24\", on Stones in the Road (Columbia, October 1994); based on the true story of a deaf and later blind man found in Jacksonville, Illinois, in 1945 and cared for by the state until his death in 1993 (checked by search, 16 Dec 2026).",
+  "Kate Rusby, \"The Blind Harper\" (Nic Jones/Traditional), on Underneath the Stars (Pure Records, 11 August 2003); Rusby called it her favourite traditional song in a 2007 interview (checked by search).",
+  "Jay Ungar, \"Ashokan Farewell\", composed 1982, a waltz in D major in the style of a Scottish lament; recorded on Fiddle Fever's second album Waltz of the Wind before Ken Burns used it in The Civil War (checked by search)."
+ ],
+ "voice": "Alto"
+}

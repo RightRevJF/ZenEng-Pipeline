@@ -33,3 +33,5 @@ LOG.append({"when": "2026-12-16 09:39 ET", "q": "Design 4, turn and ending: A th
 LOG.append({"when": "2026-12-16 09:42 ET", "q": "Design 5, key: A D major, 'Sing-' high on the home note itself, 'on' home to D4 an octave below (Recommended); B G major, 'Sing-' the bright fifth, 'on' home to G4; C E minor, darker, 'Sing-' reaching from below home, 'on' home to E4", "answer": "A"})
 LOG.append({"when": "2026-12-16 09:46 ET", "q": "Design 6, the band: A V1 fingerpicked guitar alone; V2 a cello enters low and held; V3 (he breaks the ratios) the cello drops out, something missing; V4 the cello returns with a soft pump organ low underneath; V5 the turn: a fiddle heard for the first time as the girl draws the bow, answering her lines; V6 all together; after 'on' the fiddle plays on alone (Recommended); B guitar and fiddle only; C fuller, guitar, cello and pump organ from V2, fiddle from V5", "answer": "A"})
 STATUS = "design route: designs 1-6 taken (A each); building"
+
+STATUS = "design route: built (build 2 of record, 749.321: the last word held a bar) and delivered 16 Dec 2026; awaiting the writer: A done / B / C"

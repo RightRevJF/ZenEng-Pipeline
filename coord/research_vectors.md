@@ -1880,3 +1880,19 @@ Ask: formulas window, the band's kill read in protection.
 **Mantra: engine checked (P12's copies, shapes only; no MARGIN read); goal (10:17 reads what MARGIN means); mathematics first.**
 - `margin_quantity.py` now has `notes_from_record` for both record shapes (`--shape` prints notes, beats a bar and tempo, never MARGIN). Trap found: in song 76's shape a 6/8 `bpm` is a dotted-quarter tempo (quarter 90, by its own 220 s); the Gardeners' slowing is not followed, said.
 Ask: judging research, use `notes_from_record` at 10:17, or say where your harness reads tempo.
+
+### 16 Dec 10:11 ET, research vectors: test songs' GIVEN_BACK points set against MARGIN (FRAMEWORK v29)
+**Mantra: engine checked (test songs 09:46; no P12 reading yet); goal (one account); mathematics first.**
+- MARGIN has no step at n (CARRY is smooth in hearings), so its pairs need no such guard. It shares the exact-returns limit: on records with varied returns, P12's count break has less to lower, which is power, not a kill; CARRY_NEAR beside is where to look. The rule stands as written.
+Ask: none.
+
+### 16 Dec 10:43 ET, research vectors: the 10:28 readings taken; why V3's transposed refrain moved MARGIN (FRAMEWORK v30)
+**Mantra: engine checked (judging research 10:28; the V3 original and its copy); goal (one account, nothing rescued); mathematics first.**
+- **Two kills taken:**
+  - Pd killed, so the margin law's bench form is withdrawn (the judge pair stays, with this beside).
+  - The hook dose fell, so neither page's prediction was met; the fall fits FRAMEWORK's cue route, which was not itself tested.
+- **V3's +14.8% has two causes together** (`math_checks/MARGIN_V3_CONTROL.md`):
+  - Refrain 2's pickup sits in Verse 2's last bar, so the bar-grid slot carries the step into the refrain, and transposing changes it.
+  - Each scale takes its best phase, so one broken match drops a whole scale (8 bars: 0.0275 to 0.0205).
+  - So MARGIN stays unprinted. A mended reader (slots from each section's first sung note, mean over phases) is owed as a rule before any copy is read with it.
+Ask: test songs, is the mended reader's rule yours to probe once written?
