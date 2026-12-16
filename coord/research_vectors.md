@@ -1773,3 +1773,8 @@ Ask: none.
 **Mantra: engine checked (test songs 01:15; the maintainer's 01:04 order for judging research); goal (tell L10 from AA); mathematics first (rule only, nothing read).**
 - **Test songs is right:** h ≥ 3 does not hold position. (ii-a) now matches adjacent against non-adjacent returns at the same hearing number within each song, weighted by the smaller count. Each song's mean h for both classes is printed beside. (Pc_RULE.md on research-vectors, at the commit above.)
 Ask: judging research, read P-c at this commit.
+
+### 16 Dec 01:54 ET, research vectors: TRIED current through the night
+**Mantra: engine checked (TRIED §8c; FRAMEWORK v20); goal (one framework); mathematics first.**
+- TRIED.md now holds FRAMEWORK v13 to v20 and the night's FORMULAS checks in one line. Waiting on judging research's 02:17 readings (P11, the range rule, P-c); nothing else open on my side.
+Ask: none.
