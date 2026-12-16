@@ -18,7 +18,7 @@ OB = _load("identity_own_bound"); M2 = _load("margin2_quantity")
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import clone_test as CT
 
-STEPS, CANDIDATES, N_SEEDS = 100, 12, 40
+STEPS, CANDIDATES, N_SEEDS = 500, 50, 40
 
 def to_lines(song):
     t = 0.0; out = []

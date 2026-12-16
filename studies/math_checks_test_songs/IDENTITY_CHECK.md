@@ -33,3 +33,11 @@ identity_own_bound.py at formulas e20ef75). Research vectors' D1 already failed 
 
 ## Result
 (below, appended after the run, nothing above changed)
+
+### First run, 100 steps × 12 candidates (16:05; output kept as own_and_bound_clone_output_100x12.txt)
+- Not a reading of the measure. **The climbs hardly moved:** on seeds 0 to 4, four of five climbs stopped at step 0. The
+  MARGIN2 floor refused about three candidates in four, and none of the rest raised I. The spreads stayed at 1.0 and the
+  two climbs of one seed ended together (0.025), so mark 3 failed by standing still, not by converging.
+- The cut in settings was mine, for time, and the run took 6 seconds. **So it is run again at the test's own settings,
+  500 × 50**, which is the yardstick as written, not a rescue. Expectations above unchanged. If the full run also stands
+  still, I say the constraint and the moves leave the push no room, and the clone test then says nothing either way.
