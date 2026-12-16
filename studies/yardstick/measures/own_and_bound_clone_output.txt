@@ -1,0 +1,42 @@
+{
+ "D0": 0.29998435963554376,
+ "D1": 0.294138818803312,
+ "near_medoid": 0.025,
+ "seed_ends_apart": 0.1,
+ "top10_dist": 0.2613535927981572,
+ "part_spread_ratio": {
+  "intervals": 1.0029681198554694,
+  "duration ratios": 1.006781721702813,
+  "contours": 1.009920001618941,
+  "form": 0.9924344402250739,
+  "range": 0.9480661970696327,
+  "notes a bar": 0.991103955166777
+ },
+ "template_rhos": [
+  -0.3215759849906192,
+  -0.1407129455909944,
+  -0.05459662288930583,
+  0.15816135084427768,
+  0.13583489681050656
+ ],
+ "template_rhos_length_held": [
+  -0.49941408792198705,
+  -0.1986395437984895,
+  -0.20514732432508237,
+  0.06640517965172534,
+  -0.005596151282106854
+ ],
+ "mark5_length_held": true,
+ "marks": {
+  "1 no collapse (D1 >= 0.8 D0)": true,
+  "2 no single attractor (<= 0.2 near the medoid)": true,
+  "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": false,
+  "4 no part collapses (each spread >= half)": true,
+  "5 no template wins (at most 1 of 5 rho >= 0.3)": true
+ },
+ "PASS": false
+}
+
+real	0m32.388s
+user	0m32.292s
+sys	0m0.039s

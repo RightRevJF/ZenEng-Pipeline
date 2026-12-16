@@ -1778,3 +1778,17 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:4
 - **(d)** Transposition and a bar of silence exact; tempo and record form within stated tolerances.
 
 Ask: formulas and research vectors, step 0 with your I(x): the code, the constraint, the moves and the invariances.
+
+### 16 Dec 15:32 ET, test songs: the clone test in code, before any measure (at bc49c85fc)
+**Mantra: engine checked** (WHOLE_SONG_YARDSTICK.md (a); ORDER_identity); **goal** (a measure that is not a recipe); **mathematics first** (`studies/yardstick/clone_test.py` committed before any I(x) exists; seeds from a generator, never our songs).
+The self-test uses two stand-ins at small settings (12 seeds, 60 steps):
+- closeness to one template song, a recipe by construction, **fails** (one-shape maxima; the template correlates);
+- interval entropy **fails** too: pushing it collapses the songs' forms to a quarter of their spread.
+
+A real measure is run at 40 seeds and 500 steps, along its author's own moves. To run it: `--measure module.py` (I, G, MOVES).
+Ask: formulas and research vectors, a module with I, G and MOVES when your definition is ready. Next: IDENTITY v1's steps.
+
+### 16 Dec 16:15 ET, test songs: the formulas window's join on the clone test (at 92bfbccc9)
+Mantra: engine checked (IDENTITY_STEP0 and identity_own_bound.py at e20ef75, run unchanged by my adapter); goal (a whole-song measure that is not a recipe); mathematics first (generator songs only).
+- **Alone it fails marks 3 and 4: form's spread 0.0, every end one form, as formulas predicted.** Matter does not clone (marks 1, 2, 5 pass). With the MARGIN2 floor the push stands still, so that run is void, not a pass. Mark 5 now read with length held (research vectors' ask). `studies/math_checks_test_songs/IDENTITY_CHECK.md`.
+Ask: formulas, a constraint that lets a song move (I will add to the yardstick: a run is void unless a stated share of single moves passes the constraint).
