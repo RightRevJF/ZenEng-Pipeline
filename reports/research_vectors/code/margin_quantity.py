@@ -43,6 +43,43 @@ def margin(notes, beats_per_bar, bpm=None, R_days=7):
     return out
 
 
+def notes_from_record(rec):
+    """The sung line of an engine record, for MARGIN (added 16 Dec 09:5x, before any P12 reading; shapes only were looked at).
+    Two record shapes are on the bench. Times are in twelfths of a quarter note in both.
+      A (songs 52, 54, 55): rec["lead"] notes; beats a bar = bars[0]["len"] / 12; rec["qbpm"] is a QUARTER-note tempo
+        (checked: end / 12 * 60 / qbpm = rec["seconds"]).
+      B (song 76, both Gardeners): rec["melody"]["notes"]; beats a bar = rec["bar"] / 12. Tempo: the first "quarter" in
+        rec["tempo"] if given; else rec["bpm"], which in a compound metre (6/8, 9/8, 12/8) is a DOTTED-quarter tempo
+        (song 76: bpm 60 read as quarters gives 330 s, its own kept length is 220 s, so quarter = 1.5 x bpm).
+    Tempo changes inside a song (the Gardeners' broadening) are not followed: the first tempo is used, and said.
+    Returns (notes, beats_per_bar, quarter_bpm, said)."""
+    said = []
+    if "lead" in rec:
+        notes = [(n["on"] / 12, n["dur"] / 12, n["midi"]) for n in rec["lead"]]
+        lens = {b["len"] for b in rec["bars"]}
+        if len(lens) > 1:
+            said.append("bar lengths vary %s; the first is used" % sorted(lens))
+        bpb = rec["bars"][0]["len"] / 12; bpm = float(rec["qbpm"])
+        if "seconds" in rec and abs(rec["end"] / 12 * 60 / bpm - rec["seconds"]) > 1:
+            said.append("qbpm does not give the record's seconds")
+    else:
+        notes = [(n["on"] / 12, n["dur"] / 12, n["midi"]) for n in rec["melody"]["notes"]]
+        bpb = rec["bar"] / 12
+        q = [t["quarter"] for t in rec.get("tempo", []) if "quarter" in t]
+        if q:
+            bpm = float(q[0])
+            if len(set(q)) > 1:
+                said.append("tempo changes %s not followed; the first is used" % q)
+        else:
+            top, bot = (int(x) for x in rec.get("metre", "4/4").split("/"))
+            compound = bot == 8 and top % 3 == 0
+            bpm = float(rec["bpm"]) * (1.5 if compound else 1.0)
+            if compound:
+                said.append("bpm read as a dotted-quarter tempo (metre %s)" % rec["metre"])
+    notes.sort()
+    return notes, bpb, bpm, said
+
+
 def lead_share(i4_dir, records_notes, title):
     """Optional print: I4's LEAD share, from test songs' i4_lead.py (luthier-v8-stage1: studies/invariance)."""
     sys.path.insert(0, i4_dir)
@@ -89,4 +126,11 @@ def selftest():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--shape":   # shapes only: notes, beats a bar, tempo; never MARGIN
+        import gzip, json
+        for f in sys.argv[2:]:
+            r = json.load(gzip.open(f) if f.endswith(".gz") else open(f))
+            nts, bpb, bpm, said = notes_from_record(r)
+            print(os.path.basename(f), len(nts), "notes;", bpb, "beats a bar; quarter =", bpm, ";", "; ".join(said) or "-")
+        sys.exit(0)
     sys.exit(0 if selftest() else 1)
