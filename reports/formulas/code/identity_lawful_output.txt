@@ -1,0 +1,8 @@
+made-up form, twelve lines                            fork count (upper)  lawful count
+one line twelve times                                                0.0           2.6
+twelve unrelated lines                                               0.0          28.8
+A A B B C C, twice                                                  10.8          22.4
+A A' B B' C C', twice                                               12.0          28.1
+verse and refrain: A B R R, three times                              4.9          19.6
+chain of six, twice                                                 22.8          28.1
+the same six lines and twins in no regular order                    19.6          26.2

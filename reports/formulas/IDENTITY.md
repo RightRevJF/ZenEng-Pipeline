@@ -294,6 +294,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 *(`code/identity_graph.py`, made-up records.)*
 - **STEER** = the bits a singer must supply beyond the last ℓ notes, ℓ being the length at which stretches stop being found in the world. At a point of the graph with one way out it is nothing. At a **fork** it is a choice, each time the fork is passed. A **merge** costs nothing where it happens.
 - It is the walk's information given the graph, counted from the song alone. **It is an upper count:** a lawful walk ("each line twice") costs less than its forks added up.
+- **A lawful count was tried and shows nothing** (`code/identity_lawful.py`, 16 Dec 17:5x): coding the form as it goes, a regular twelve-line form and a jumbled one both cost 22 to 28 bits. Twelve lines are too few for a rule to be learnt and paid back. So the upper count is the only reading here, and "regular forms are cheap to steer" is not shown.
 
 | Made-up song, twelve lines | I (bound), bits | STEER inside lines | STEER at line ends |
 |---|---|---|---|
@@ -344,7 +345,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 ## 9. Next (no rule is owed, and none is written)
 1. The floor read across streams (tune with words), where 8.5 says identity must sit in a large world.
 2. Near returns, so that a varied return is one thing.
-3. The lawful part of a walk: how few bits a regular form costs to steer, set against the upper count of 8.11.
+3. The lawful part of a walk, by a count that can tell a regular form from a jumbled one at a song's length (the first try could not).
 4. Check research vectors' next part (a give-back that differs by the song's use).
 
 ## Sources
