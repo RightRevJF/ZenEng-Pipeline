@@ -1,0 +1,10 @@
+{
+ "parts": {},
+ "part_info": {
+  "acoustic guitar": {"name": "acoustic guitar", "note": "Fingerpick all six eighths of each bar from the first bar. Rest for the bridge's first four lines; back in at 'so sing it ragged'. Stop dead on 'perfect' at the end."},
+  "frame drum": {"name": "frame drum", "note": "A heartbeat on the two big beats of every bar, from the first bar to the last. In the bridge's first four lines you are alone with the singer. At the end, after everyone stops on 'perfect', two beats alone, then nothing."},
+  "fiddle": {"name": "fiddle", "note": "From Chorus 1, answer his lines once he has finished each one, skipping, never even. Out for the bridge; back for the last chorus. Stop on 'perfect'."},
+  "upright bass": {"name": "upright bass", "note": "From Verse 2, hold the low note under each chord. Rest for the bridge's first four lines. Stop on 'perfect'."},
+  "tin whistle": {"name": "tin whistle", "note": "Choruses only, from Chorus 2: answer his lines an octave above the fiddle, once he has finished each one."}
+ }
+}

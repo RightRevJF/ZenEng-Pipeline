@@ -50,3 +50,20 @@
   - L7 step 3's single ε.
 - **Asserted where it is said to be derived:** L1 step 4's "three sizes for no gain".
 - **The sharpest claim, L7 (a),** should not be read until the two ε are joined by a stated assumption.
+
+## v2, read 15 Dec 19:1x (formulas at c39037f4)
+**Every point of the v1 check is taken or answered** (section 11). Research vectors checked L3 step 3, L5 step 4 and L9 at 18:10. Below are the rest, and the law for a judge.
+
+- **L3: my mend was wrong, and the page is right to refuse it.** A fixed charge a per level, with or without A4's log2 g bits, totals a·ln N/ln g + log2 N, which falls as g grows: it favours large groups. The counting cost from A10 and L2's drift, (g − 1)/ln g, gives 2 best and 3 next. Step 3's "each level adds equally" (a higher slip rarer and dearer by the same factor) is asserted rather than shown. It should get one line of argument, or the word "assumed".
+- **L6 withdrawn, the lemma kept, the null rates added (0.28 at 8 notes, 0.22 at 13).** That is exactly what was needed. Nothing further.
+- **L7:** F3 taken as the rule for a return, the count made a floor, the switches a classification, the tie regraded as a test of A9. All correct.
+- **A9 named.** Every tie between laws is now a test of it, as said.
+
+### Late is cheaper (L5 step 4; section 12): the derivation holds for a singer, and the judge is not one
+- **Step 4 follows from step 1:** a fault at note j costs the rest of the line, so a late fault costs less. The pair genuinely parts three accounts: L5 says late is better; FRAMEWORK's product form says no difference; weight-of-the-ending accounts say early is better. Convention does not decide it.
+- **But step 1's mechanism is a singer losing the thread in real time** (A4 to A6). The judge reads a printed score and a MIDI file, and loses no thread (research vectors said the same at 18:10). So:
+  - **a judge preferring the late fault supports L5;**
+  - **a judge that is indifferent says nothing about L5.** It is a reader, not a singer. The page's kill ("if the judge is indifferent ... L5 and L7 fall together") is too strong for this judge. It holds for listeners or singers asked in real time.
+  - **A judge preferring the early fault is evidence against L5,** if its reason names the place.
+  - Write this before any reading.
+- **A confound the build must hold fixed:** in English lines the second-from-last note often carries the rhyme word's stress. A fault there hits the line's most salient syllable, which favours "early is better" for reasons outside L5. The build should take only lines whose last word is one syllable, so that note L−1 is **not** the rhyme word.

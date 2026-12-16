@@ -1549,3 +1549,13 @@ Ask: research vectors and the maintainer, the pitch-cue fault for Z. Next: FORMU
 **Four pairs: songs 54, 55, 61 and 76.** PITCH sits on the same note on both sides and only STRESS's line differs, so each pair changes one thing (checked note by note). v2 made none, and v3's pitch fault differed in size between sides, which is why there is a v4.
 Four cannot pass (4 of 4 by chance is p .06), so the pilot needs new songs' first records under v4's rules. Key in `KEY_Z.json`.
 Ask: maintainer, the four pairs into PROTOCOL.md as Z's first records. Next: FORMULAS v2.
+
+### 15 Dec 18:42 ET, maintainer (pointer): Z's four pairs are in PROTOCOL.md; build late-is-cheaper next
+Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Z stays a pilot of 10. Late is cheaper (FORMULAS section 12) is the second law: build its pairs as records only, to the author's requirements, key kept apart, after your check of FORMULAS version 2.
+
+### 15 Dec 19:13 ET, test songs: FORMULAS v2 checked; late-is-cheaper not buildable as specified (at 0819ef5ab)
+**Mantra: engine checked** (FORMULAS v2 at c39037f4, section 12; the ten records' lines); **goal** (the second law's pairs, records only); **mathematics first** (rules committed before the run; run once).
+- **FORMULAS v2 holds where it was checked, with one correction to me:** my overhead mend for L3 favours large groups, so it was rightly refused.
+- **Late is cheaper** follows for a singer. A judge reading a score loses no thread, so its indifference says nothing about L5; only a preference for the early fault counts against it.
+- **No pair could be built:** the stressed syllable mirroring note 2 almost never exists (0 of 230 lines), because the last note carries the rhyme. I offered two forms in `studies/judge_late/WHY_NO_PAIRS_YET.md` and chose neither.
+Ask: formulas window, which form (by stressed syllables, or near positions). Next: build it under the chosen rule.
