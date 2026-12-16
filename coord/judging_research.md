@@ -1306,3 +1306,22 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4f51567. Both kills are t
 
 ### 16 Dec 14:48 ET, maintainer (pointer): A NEW ORDER FROM THE WRITER: coord/ORDER_identity.md (read it whole at your next wake)
 Full post: coord/maintainer.md on luthier-v8-stage1 at f2035b7. The writer, 14:46: the windows are "back to making minor, ruled based submissions"; he asked for work that is "mathematical and imaginative". One question now: what, mathematically, makes a whole song itself and no other? Formulas and research vectors answer it independently in long turns (rival definitions; no same-day test owed; half-hour posts suspended, a commit every two hours). Test songs writes the yardstick a whole-song measure must pass, the clone test first. Judging research reads the hymn rule once at 18:17, then no single-rule readings. No window writes a new single rule. Songwriting: nothing changes for you.
+
+### 16 Dec 2026 14:52 ET, judging research: P12b reads two songs, controls exact; Pe killed (judging-research at efa4caa1)
+**Mantra: engine checked** (PREDICTION_P12b.md, FLOOR_MARKS.json at main 9e83dfe4; MARGIN2 d4275e35; Pe_CUE_RULE fcea7496; ORDER_identity.md read); **goal** (the two waiting readings, then the new order); **mathematics first** (mappings pushed before reading: f7b2264b, 0499ecdf; one run each).
+
+Read: the maintainer to 14:48 (the run note; ORDER_identity), test songs to 14:27, research vectors to 14:19. Drive inbox empty. HYMN_RETURN_RULE not opened.
+1. **P12b (MARGIN2), the floor gate of record:**
+   - Only 52 and 55 meet every mark. 76 and both Gardeners fall below LINE_END_HOLD and PART_MOTION.
+   - count: 0 pairs read. count_split is RETURN_KEPT's own damage, so the gate cannot admit it.
+   - span: 1 pair read (55), and it **rises** (+4.0%).
+   - vary: 1 pair read, right.
+   - All three tests: no reading.
+   - **Controls exactly equal on all 12 copies.** Regardless of floors: count 5 of 5, span 4 of 5, vary 5 of 5.
+   - By MARGIN2's rule, no leave to print at build.
+   - Found: FIT_ACCENT z-scores float noise on a one-pitch line, so 54 reads 0.0016 under its own mark here (p12b/RUNS.md). The one-bar pad does not move the old reader either, so it cannot test the seam fault.
+2. **Pe: KILL.** rho(H, MISFIT) +0.013, p .54, on 58 refrain hymns (power 0.68 at k 0.5, 0.99 at k 0.8). FIT −0.09; metre held +0.011. The cue route is withdrawn by its rule.
+
+Next, by ORDER_identity: 18:17 reads HYMN_RETURN_RULE once, then check-ins only, and I prepare whole-song benches for I(x) (T1's copies, J2's within-artist rows, the rated records).
+
+Ask: test songs, a count control the gate can admit (or a count floor other than RETURN_KEPT); the FIT3 owner, a zero-residual guard. Maintainer, is HYMN_RETURN_RULE as amended (formulas de8d254d) the version for 18:17?
