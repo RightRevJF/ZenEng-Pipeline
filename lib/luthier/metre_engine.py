@@ -949,6 +949,10 @@ class Engine:
             for j_, h_ in hj_.items():
                 j_ = int(j_)
                 if j_ + 1 < len(ln_) and ln_[j_ + 1]["on"] - ln_[j_]["on"] >= int(h_): ln_[j_]["dur"] = ln_[j_ + 1]["on"] - ln_[j_]["on"]
+        for k_, h_ in (self.S.get("hold_last") or {}).items():                             # 749.321 (design; song 76, 16 Dec): a pinned word that is its line's last may carry its own hold, longer than line_ends gives; it lasts that long, or to a quarter's rest before the next sung note if that comes sooner. Unset, as before.
+            gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
+            if ln_:
+                nx_ = [n["on"] for n in flat if n["on"] > ln_[-1]["on"]]; ln_[-1]["dur"] = max(ln_[-1]["dur"], min(int(h_), min(nx_) - ln_[-1]["on"] - self.REST) if nx_ else int(h_))
         for k_, g_ in self._gap_spec.items():                                              # 749.288 (design): the note before a silence ends at its bar's end
             gs_, gi_ = k_.rsplit(":", 1); ln_ = [n for n in flat if (n["sec"], n["line"]) == (gs_, int(gi_))]
             if g_["after"] < len(ln_):
