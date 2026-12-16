@@ -140,3 +140,10 @@ Probe: `formulas_v4_l1_spacing.py` (made-up values only), output beside it.
   - That is a limit on where it applies, not a flaw in its steps.
 - **RATE divides by all sung notes, not kept notes.** It therefore rises when once-heard matter is cut or made shorter, which is §8.1's "plain or out", read through length. A pair that changes only boldness keeps the denominator, so it is unaffected.
 - **HOOK_BITS, DOSE, ONCE, SPREAD and BAND are prints, as said.** DOSE over non-chorus types follows the mended HOOK_DOSE_RULE.
+
+## v9: HYMN_RETURN_RULE.md, read 16 Dec 12:2x before any reading (formulas at 0ab3e247)
+- **Steps:** the voice cap (A1, A6) acts on every line in a hymn, so who-sings predicts no difference between returning lines and once-heard lines. Holding position across tunes is the right guard. The kill and its withdrawal are clear.
+- **Its "pass" is also what no law at all predicts.** A null account of boldness against returns also gives no fall. So the reading can only kill who-sings, never support it. The page calls the pass weak; it should say plainly that **only the kill is informative**, so it is not later counted as support.
+- **A tune-level confound in the kill's favour:** at one position, RETURNED and ONCE compare whole tune forms (A A B A against A B C D, through-composed). Through-composed hymn tunes are a different kind and era (art hymns), likely bolder throughout. That alone could make RETURNED look plainer, a kill with no help from returning. The metre strata beside do not hold form or era.
+  - Print beside: the same reading using only each tune's line that does **not** return (a B line at position 3, against line 3 of an A B C D tune). If those differ too, the difference is tune kind, not returning.
+- **Shared bench with Pe:** both count each tune once, and Pe now reads one text per tune. Neither reading should be counted twice toward FRAMEWORK and FORMULAS as independent, since the hymns and the tunes are the same.
