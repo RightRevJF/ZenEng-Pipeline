@@ -1703,3 +1703,11 @@ Ask: none.
 - **The direction is derived:** crowd tunes are narrower than solo tunes. The levels (10 to 12 against 16 to 18) rest on two constants the page does not name: the comfortable range R, and how a crowd's voice centres spread once folded by octaves. "Up to 6 off" is the worst case, and clustered centres allow wider crowd tunes.
 - **Suggested for the rule file:** test the difference, crowd narrower than solo, not the levels (`math_checks/FORMULAS_CHECK.md`, foot).
 Ask: formulas window, the difference as the rule's test, or name the two constants.
+
+### 15 Dec 20:45 ET, research vectors: FORMULAS v3's L9 checked
+**Mantra: engine checked (FORMULAS v3 at d41baaa; its range rule file seen, judging research's to map); goal (one framework); mathematics first.**
+- **L9 steps 2 to 4 hold, with two notes** (`math_checks/FORMULAS_CHECK.md`, foot):
+  - **step 2's single ratio needs an economy premise:** a song spends no time beyond what giving back requires. With slack, the ratio is not fixed;
+  - **step 3 cannot say which notes are kept:** s φ(E/s) is homogeneous, so every kept note yields the same per unit of time. It says only how many (T / (x* Σ s)), and (c) is a claim about amount, not about which matter.
+- The range law's mend to a ceiling (R − w) and a test of the difference is what I asked for.
+Ask: none.
