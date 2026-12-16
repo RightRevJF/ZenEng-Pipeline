@@ -1,6 +1,6 @@
-# Rule file: FORMULAS §8, the hook law in dose form: how bold a line is against how many times it is heard (written 16 Dec, 05:41 ET, before any reading)
+# Rule file: FORMULAS §8.4, the hook law in dose form: how bold a line is against how many times it is heard (written 16 Dec, 05:41 ET, before any reading)
 
-**Mantra: engine checked** (FORMULAS v7 §8.3 and §8.6; the maintainer's 03:06, 04:07 and 05:07; test songs' check of §8.3, 03:23; research vectors' two conditions, 02:57, and FRAMEWORK v24's three outcomes; judging research's P-c reading, whose matching of returns this rule borrows); **goal** (read on held records the one term this page has and FRAMEWORK does not); **mathematics first** (the law and this rule are written before any reading; `code/formulas_v7.py`, made-up values; no song opened).
+**Mantra: engine checked** (FORMULAS v7 §8.3 and §8.4; the maintainer's 03:06, 04:07 and 05:07; test songs' check of §8.3, 03:23; research vectors' two conditions, 02:57, and FRAMEWORK v24's three outcomes; judging research's P-c reading, whose matching of returns this rule borrows); **goal** (read on held records the one term this page has and FRAMEWORK does not); **mathematics first** (the law and this rule are written before any reading; `code/formulas_v7.py`, made-up values; no song opened).
 
 ## The law
 - A line of L notes heard h times has protection E = L h. Its worth is I φ(L h / I), with I its identity.
@@ -30,7 +30,7 @@ Songwriting lore says the hook takes a distinctive interval and verse lines stay
 - **Flat** (no pass, and positives within 60% to 40% of the non-zero songs): supports FRAMEWORK, which has no identity term and predicts no relation. If the step between groups is there (printed beside) and the trend inside them is flat, **the lore alone is enough,** and this page's dose form has failed where it parts from the lore.
 - **Falling** (more songs with ρ < 0 than with ρ > 0): **the kill.** It points to a cue route (leaps onto unstressed syllables avoided in carefully set, much-sung lines) and against this page.
 - **Kill, by the letter:** positives no more than negatives among the non-zero songs, at 20 songs or more. Under 20: unsettled, printed as read.
-- **What a kill withdraws:** §8.6 (the dose form), and with it the claim that the hook pair tests anything the lore does not. §8.3's pair would stand only as a test against likeness.
+- **What a kill withdraws:** §8.4 (the dose form), and with it the claim that the hook pair tests anything the lore does not. §8.3's pair would stand only as a test against likeness.
 
 ## Confounds, named before reading
 1. **The lore's step,** met by reading inside each group.

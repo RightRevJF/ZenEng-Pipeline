@@ -88,7 +88,7 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 8. *(Derived; research vectors' point.)* At 12 the two sizes are 23.5 cents apart, far under σ: to a voice 12 has one size and no origin. So 12 and 17 are out for voices.
 9. *(Open; version 4's step 4 reversed.)* Version 4 said the pitch loss is too small to be L5's loss. That was even spacing. On the real seven places the pitch loss is 0.03 to 0.08, L5's own range, when σ is 0.28 to 0.40; on five places, when σ is 0.51 to 0.65. **So A9 can cover L1, at one voice noise for each set, and version 4's contradiction is withdrawn.** But it then says something sharp: at one voice noise, a five-place tune's best line is **3 to 11 times as long** as a seven-place tune's (16 against 5 notes at σ = 0.45; 42 against 8 at 0.35). I expect that to be false. It has not been read. If it is false, the loss that sets a line's length is not a misplaced pitch after all, for a reason the notes show and not for one I computed wrongly.
 10. *(A limit.)* The pentatonic has no single interval that marks its origin as the seven-place set's tritone does (Browne 1981, test songs' citation; not read by me), so step 7 serves 5 less well than 7.
-**Constants.** σ, borrowed (0.3 to 0.9 semitones for occasional singers: Dalla Bella et al. 2007, as cited in TRIED §8c; not read by me); the mean step, about 2 semitones (the paper's Module 0.4 reads 1.7 to 2.1). No tolerance.
+**Constants.** σ, borrowed (0.3 to 0.9 semitones for occasional singers: Dalla Bella et al. 2007, as cited in TRIED 8c; not read by me); the mean step, about 2 semitones (the paper's Module 0.4 reads 1.7 to 2.1). No tolerance.
 **Predicts.** (a) **Five where a wrong note is dear, seven where it is cheap.** A crowd with nothing to hold the pitch, five; a voice with an instrument holding the frame, or a practised voice, seven. (b) In a seven-place tune the two places beside a half step are the least sung (E: they are the dearest; and step 3 says they carry nearly all the misplacing). (c) Step 9's test: five-place tunes with lines several times as long as seven-place tunes' at the same voice. Expected false; it tests whether A9 covers L1.
 **Kill.** Untrained crowds singing freely, with no instrument, on twelve or more places; (b) not so.
 
@@ -228,7 +228,7 @@ Each law: the statement; what is assumed and what is derived; its constants; the
 
 ## 6. The writer's ways, read as one idea
 
-- **Way 4 (surprising at first, inevitable after) is the principle itself.** "Surprising" is identity under the lawful ensemble; "inevitable" is the give-back. Every attempt to make way 4 a *measure* failed (TRIED §2, §8). L4 step 2 says why a measure of surprise alone must fail: in the lawful ensemble surprise is cost, so it cannot be had free. Way 4 is the thing maximised, not a reading to rank by.
+- **Way 4 (surprising at first, inevitable after) is the principle itself.** "Surprising" is identity under the lawful ensemble; "inevitable" is the give-back. Every attempt to make way 4 a *measure* failed (TRIED 2, 8). L4 step 2 says why a measure of surprise alone must fail: in the lawful ensemble surprise is cost, so it cannot be had free. Way 4 is the thing maximised, not a reading to rank by.
 - **Way 3 (tune and words married) is protection put where the identity is,** across two streams that share one time. L9 is its law (time in proportion to surprise); L7 step 5 is its section-level form.
 - **Way 2 (the same order at every scale) is L3 seen from far off.** A frame nested in twos, and less often threes, at every level is the same shape at every scale. And it is one law at every level: a thing kept by counting from a mark drifts, a re-set costs time, and the best gap between re-sets is √(2c/ε). Groups (L3: marks nearly free, so the gap is the smallest), origin notes (L2 step 6: a re-set of one note), lines (L5: a re-set of two or three notes) and, by L5 step 3, larger units with larger re-sets. The levels differ only in what a re-set costs and what is lost. An exponent of 1 is the statement that each level carries equal contrast. *(Conjecture, not derived: if no law singles out a level between the phrase and the song, contrast is spread evenly across levels and the exponent is 1; where it departs from 1 marks a level that has a law of its own. The paper's 1.035 over short spans and 0.743 over long would then place such a level.)*
 - **Ways 1 and 5** are not named anywhere I can read. They are not placed.
@@ -266,7 +266,7 @@ With every cue sound, the terms left are these, and a writer can move each:
 | Term | A writer moves it by | Which way P says | Shared with FRAMEWORK? |
 |---|---|---|---|
 | **Identity of a unit that is kept** | a dearer step, a rarer place, in a line that returns enough | **up**: of two versions both given back, the more particular is the better | **No. This is the term FRAMEWORK does not hold.** Its HELD counts what is kept by length; a bold line and a plain one of one length count alike |
-| **Distinct matter** | four lines where two were repeated | **up**, while each still gets its hearings (L7: at least 2.5 to 4.5) | Yes, from another ground (its counts past n\*). The same pair: 8.3 |
+| **Distinct matter** | four lines where two were repeated | **up**, while each still gets its hearings (L7: at least 2.5 to 4.5) | Yes, from another ground (its counts past n\*). The same pair: 8.5 |
 | **Protection of a unit** | returning it; longer notes | up to what its identity needs, **no further**: protection past need is idle | Yes (returns stop adding) |
 | **The match** (L9) | putting the dearest line where the hearings are | toward one ratio E/I among kept units | Partly (its M2) |
 | **Matter heard once** | cutting it, returning it, or making it plain | **plain or out** | Yes (M2) |
@@ -279,7 +279,7 @@ Versions 1 to 5 said: in the lawful ensemble surprise is cost, so "more surprise
 - **The prediction.** The version with the leap is better.
 - **Why.** d/dI [I φ(E/I)] = φ(r) − r φ′(r), with r = E/I. It is positive wherever the unit is past the knee of φ, which is what "the hook is kept" means. On made-up values (a hook of 8 notes heard 6 times; 22 bits against 26): bold wins under all four forms tried, by 12% to 15% of the hook's worth under three, and by 0.6% under the fourth, where the hook sits just past the knee.
 - **Two conditions, printed with the pair (research vectors, 02:57; both taken).** (1) "Past the knee" means past x\* = argmax φ(x)/x, in **both** versions of the hook; and the crossing needs the once-heard line **under** x\*. (2) The leap lands on a stressed or held syllable, and where the step landed, so that the prosody cue (FIT_ACCENT) is equal on both sides and printed before the pair is used. Otherwise the bold side is not sound, FRAMEWORK no longer says "no difference", and the pair parts the pages for a reason neither names (test songs).
-- **What convention says (mended after test songs' check).** Version 6 said no convention decides it. That was too strong. No written rule sets a hook's step at a second or a sixth, and the engine's old judge, a judge of likeness, leans to the commoner interval. **But songwriting lore says a hook should take a distinctive interval and a verse line stay speech-like, and that lore predicts both halves of the crossing.** So the pair alone parts this page from likeness and from FRAMEWORK, not from the lore. What parts it from the lore is 8.6.
+- **What convention says (mended after test songs' check).** Version 6 said no convention decides it. That was too strong. No written rule sets a hook's step at a second or a sixth, and the engine's old judge, a judge of likeness, leans to the commoner interval. **But songwriting lore says a hook should take a distinctive interval and a verse line stay speech-like, and that lore predicts both halves of the crossing.** So the pair alone parts this page from likeness and from FRAMEWORK, not from the lore. What parts it from the lore is 8.4.
 - **What the accounts say:**
   - this page: bold;
   - FRAMEWORK: no difference (the same length, counts and cues);
@@ -288,7 +288,7 @@ Versions 1 to 5 said: in the lawful ensemble surprise is cost, so "more surprise
 - **The companion pair that tells this page from "interest for its own sake".** The same change in a line **heard once**. This page says **plain** there: under P read strictly a bold line heard once is not given back at all, and under the project's own S-shaped memory law it is worth less than the plain one (−11% to −13% on the made-up values). So the law is a **crossing**: bold where the line returns, plain where it does not. Interest says bold in both; likeness says plain in both; FRAMEWORK says neither matters.
 - **What I hold back.** (i) The size is the model's, 1% to 15%, no better than FRAMEWORK's. (ii) Under the two concave forms the once-heard line also comes out bold (by 3% to 4%), so the crossing rests on the S-shape or on P read strictly. (iii) How bold is too bold I cannot say: the leap must stay inside the bench's own floors, and I have no constant for where give-back fails.
 
-### 8.6 The dose form: the law's own claim (version 7; the maintainer, 04:07, on test songs' point)
+### 8.4 The dose form: the law's own claim (version 7; the maintainer, 04:07, on test songs' point)
 - **The lore has no count in it.** It says hook against the rest. P says more: **how bold a line should be follows how many times it is heard.**
 - *(Derived.)* A line of L notes heard h times has protection L h. Under P read strictly it may carry at most L h / x_δ bits, for any rising φ. Under the looser reading with an S-shaped φ the best identity is I\* = L h / x\*. Either way: **surprise a note = h / x\*, from the plainest line the lattice allows up to the boldest.** On made-up values (knee 1.0): 1.5, 1.5, 2.2, 2.9, 3.6, 4.3 bits a note at 1 to 6 hearings.
 - *(A limit.)* Under a concave φ read loosely there is no relation at all: every line is as bold as it can be. So the dose form rests on P read strictly or on the S-shape, as the crossing does.
@@ -296,10 +296,10 @@ Versions 1 to 5 said: in the lawful ensemble surprise is cost, so "more surprise
 - **And the bench's form is a trend inside each group** (`rules/HOOK_DOSE_RULE.md`, for judging research at 10:17): a line's share of leaps against its hearings, read among chorus lines and among the other lines apart, so that the lore's step between the groups cannot make it pass. Rising supports this page; flat supports FRAMEWORK, and the lore if the step is there; falling is the kill and points to a cue route (FRAMEWORK v24's three outcomes).
 - **Where the records stand** (test songs, 05:30): no one of the ten records has an exactly returning tune at all three levels, since the engine varies its returns. The pairs need a song designed for it, which is the maintainer's and the writer's to decide, not mine.
 
-### 8.4 The pair shared with FRAMEWORK: a chorus of A B C D against A A B A
+### 8.5 The pair shared with FRAMEWORK: a chorus of A B C D against A A B A
 FRAMEWORK v21 names it from memory's counts. P gives the same side from identity: identity is counted once, so the second and third A add none, and four lines carry twice two. On made-up values the side is A B C D once the chorus returns 3 to 4 times or more under the S-shaped forms, and A A B A below that: the same condition (FRAMEWORK: 4 or more). **Two grounds, one pair, one condition.** It tests nothing between the pages. *(Test songs: A A B A's repeats are tune A to new words, so the two grounds agree only if both pages count those near returns alike. Research vectors ran it at half credit and the side holds at four returns or more; I take that run and have not made my own.)*
 
-### 8.5 The limit, stated
+### 8.6 The limit, stated
 - **A pure re-arrangement is not ranked.** The same lines moved between slots (the bold line in the hook, or heard once) change sides with the form of φ and with how scarce protection is; under P read strictly the two are equal whenever both are sound. Without a constant this page cannot rank them.
 - **Identity is ordinal only.** A larger step is dearer (A3); by how much is not known, since L4's plainest cost failed and c(k) is unmeasured.
 - **Beyond identity and its protection, this page ranks nothing between sound songs.** It has no term for harmony, for the sound, for what the words mean, or for being moved.
@@ -354,7 +354,7 @@ FRAMEWORK v21 names it from memory's counts. P gives the same side from identity
 | L1 step 4 (A9 cannot cover L1) | Test songs: that was the even-spacing figure; on seven real places the pitch loss is in L5's range | **Taken: my withdrawal is withdrawn.** A9 may cover L1; what it then predicts is given with a figure (step 9) and I expect it false |
 | L2 step 6 (how often home sounds) | Both: two strong premises; other places re-set the frame too; a ceiling, not a rate | **Taken.** Restated as a ceiling with its premises named; (d) reads whatever re-sets the frame |
 | RANGE_RULE.md | Research vectors: no step fails; print the share of tunes above 12 semitones | **Taken:** added to the printed-beside list, before any reading |
-| Section 8.3 (version 6) | Research vectors: the derivative is right; say x\* in both versions; the landing must keep FIT_ACCENT equal. Test songs: the lore predicts the crossing too; only its size tracking hearings is P's own | **Taken:** both conditions printed; "no convention" mended; 8.6 written |
+| Section 8.3 (version 6) | Research vectors: the derivative is right; say x\* in both versions; the landing must keep FIT_ACCENT equal. Test songs: the lore predicts the crossing too; only its size tracking hearings is P's own | **Taken:** both conditions printed; "no convention" mended; 8.4 written |
 | L10 (version 5) | Test songs: the mark is needed only between adjacent identical units. Research vectors: wrote it into Pc_RULE. Judging research: read, 2 up, 5 down, 5 even of 12 | **Taken: withdrawn at the line scale** |
 
 ## 12. To the maintainer's bar (16:36): one law for a judge
@@ -396,7 +396,7 @@ FRAMEWORK v21 names it from memory's counts. P gives the same side from identity
 
 ## Sources
 - Checked by search (title, authors, journal confirmed): Smith 1971, *Information and Control* 18; Carey and Clampitt 1989, *Music Theory Spectrum* 11(2), 187 to 206; von Hippel and Huron 2000, *Music Perception* 18(1), 59 to 85; Young 1974, *Communications of the ACM* 17(9), 530 to 531; Savage, Brown, Sakai and Currie 2015, *PNAS* 112(29), 8987 to 8992; Titze and Sundberg 1992, *JASA* 91(5), 2936 to 2946; Tierney, Russo and Patel 2011, *PNAS* 108(37), 15510 to 15515 (added in version 2).
-- Taken from the repository, not read by me: Dalla Bella et al. 2007 (TRIED §8c); Anglada-Tort et al. 2023, Ravignani et al. 2016, Street et al. 2022 (paper, Window 68); Browne 1981 (test songs' check); Jaeger and Levy 2007 (I9).
+- Taken from the repository, not read by me: Dalla Bella et al. 2007 (TRIED 8c); Anglada-Tort et al. 2023, Ravignani et al. 2016, Street et al. 2022 (paper, Window 68); Browne 1981 (test songs' check); Jaeger and Levy 2007 (I9).
 - From other windows' checks, not read by me: nothing new in version 3.
 - Mathematics used without a source: the mean of a Bessel bridge of dimension 3 (derived in `code/`, checked on made-up walks); the stacked-fifths count; the count law of L3; the first-order condition of L9 (checked numerically).
 
@@ -432,5 +432,5 @@ FRAMEWORK v21 names it from memory's counts. P gives the same side from identity
   - **status:** late is cheaper's wide form adopted by its rule; the swap fault passed its floor.
 - 16 Dec 2026, version 7, after both windows' checks of section 8:
   - **mended:** "no convention decides it" (the lore predicts both halves of the crossing: test songs); research vectors' two conditions printed with the pair;
-  - **new:** 8.6, the dose form (surprise a note = h / x\*), which is what the lore does not give; `rules/HOOK_DOSE_RULE.md`, written before any reading, for judging research at 10:17;
+  - **new:** 8.4, the dose form (surprise a note = h / x\*), which is what the lore does not give; `rules/HOOK_DOSE_RULE.md`, written before any reading, for judging research at 10:17;
   - **status:** late is cheaper has two clean pairs (songs 61 and 66, test songs); the hook records need a song designed for them.
