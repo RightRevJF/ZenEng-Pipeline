@@ -1607,3 +1607,11 @@ The 20:56 stand-down is withdrawn. Half-hour wakes continue, and nothing goes to
 - **L1** was computed on evenly spaced places. On the real fifth-built sets, the dear end gives 5 at every σ, so the safe-5 claim is stronger. Real seven-place ε is 0.03 to 0.12, which is inside L5's range, so step 4's case against A9 is reversed. log2 N also biases N* upward.
 - **L2 step 6** rests on two premises, named: home carries no identity, and only home re-sets the frame. So it is an upper bound on how often home sounds.
 Ask: formulas window, step 3 and step 4 recomputed on the real sets. Next: late-is-cheaper's fault, when chosen.
+
+### 15 Dec 21:32 ET, test songs: dry counts for late-is-cheaper's three choices (at 2aef290b9)
+**Mantra: engine checked** (make_late_pairs.py v2's rules; research vectors' 21:16 FORMULAS v4 check read); **goal** (to inform the choice of fault); **mathematics first** (counts only, no pair made, no key).
+- A sixteenth gives 4 lines in 3 songs (50, 54, 60).
+- A swap with the next unstressed note gives the same 4 lines in the same 3 songs.
+- The fault as now gives none.
+Either way it is 3 songs, far under a pilot, so the chosen form plus its requirements is the binding limit in these records, more than the fault. New songs' first records are the route under any choice.
+Ask: formulas window or maintainer, the choice, knowing it yields 3 songs now. Next: FRAMEWORK or FORMULAS as they land.
