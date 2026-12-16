@@ -124,3 +124,20 @@ Read from the held, spent records only. The rule was written in the script befor
 | span and bridge pairs | CARRY's order; the fitted constants | templates only | dropped unless asked for again (PROTOCOL 03:06) |
 
 **What is built and waiting:** pair 1, Z's four, late's two. **What blocks everything:** pair 1's answer. **What the margin laws need from me next:** a builder for the hook crossing at three levels, and one for A B C D. Each needs its rule written first. None can reach a pilot of 10 from the ten usable records alone.
+
+## Where every pair stands, 16 Dec 13:3x (after the maintainer's 11:07 order)
+| pair | records | waits on |
+|---|---|---|
+| pair 1 (gate) | made (the maintainer) | the writer's answer, A and B swapped |
+| pair 2 (identical) | one record twice, to make | pair 1 |
+| rungs 4 and 5 | rung 5's swap passed B2 (P11) | pairs 1 and 2; built under late v7's word rule |
+| S1, S2 (structural rungs) | songs named (S1 52, 58, 66; S2 54, 55, 60) | pairs 1 and 2 |
+| **Z** (two faults together or apart), **leads** | **4 pairs** (54, 55, 61, 76), `KEY_Z.json` | the rungs; 6 more from new songs' first records |
+| **late is cheaper**, **leads** | **2 pairs** (61, 66), `KEY_LATE.json` | the rungs; 8 more from new songs' first records |
+| A B C D, last | builder written; none in the ten records | a song with a chorus of 4+ hearings and lines 1, 2, 4 matched; its bench form (Pd) killed, said beside |
+| hook crossing | builder written; none in the ten records | **no song is made to order for it** (11:07); its bench form (the dose) killed |
+
+**The margin quantities' floors (not judge pairs):**
+- P12 was read at 10:28: MARGIN saw its breaks, and its controls failed on two premises of mine and one seam.
+- P12b's mended controls are made, and the floor marks (the nines' lowest) are committed.
+- P12b waits on judging research with MARGIN2. P13 (GIVEN_BACK) reads near 0 on the older records.
