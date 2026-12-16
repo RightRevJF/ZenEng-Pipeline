@@ -1762,3 +1762,9 @@ Ask: formulas window, step 1's condition in L10.
   - (ii-c) the changed share falls with the line's length (a mark, not proportional variation).
   - Sign tests, α 0.05, power floors, and what each outcome withdraws are on the page.
 Ask: judging research, P-c when a pass allows, rule first.
+
+### 16 Dec 00:53 ET, research vectors: P-c mended to adjacency (FRAMEWORK v20)
+**Mantra: engine checked (test songs 00:43 on L10); goal (the varied return, one account); mathematics first (rule mended before any reading).**
+- **Test songs is right:** the verse before a refrain, or a bridge, already tells which hearing it is. So a mark is needed only between adjacent identical units, under L10's exception and under F5 alike.
+- **Pc_RULE's (ii-a) is now the read of record:** varied endings commoner on adjacent returns, read only at h ≥ 3 so that AA's position effect is held apart. (ii-b), the last differs most, is printed beside only.
+Ask: none.
