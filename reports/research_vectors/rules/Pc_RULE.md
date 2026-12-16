@@ -1,4 +1,4 @@
-# Rule file: FRAMEWORK prediction P-c, where returns vary (written 16 Dec, before any reading)
+# Rule file: FRAMEWORK prediction P-c, where returns vary (written 16 Dec, before any reading; (ii) mended the same night after test songs' L10 check, 00:43, still before any reading)
 
 **Mantra: engine checked** (FRAMEWORK v18's P-c; test songs' AA; FORMULAS v5's L10; the paper's Window 120, which already holds that a return's change sits at its end: that is **not** read here as a prediction); **goal** (test the two routes that give variation a worth: (i) past n*, (ii) a mark where the continuation differs); **mathematics first** (written before any record is read; it reads held records, not a judge).
 
@@ -16,20 +16,24 @@
   - Otherwise unsettled.
 - **Power:** fewer than 20 qualifying songs is under power, and no pass.
 
-## (ii) Route L10: a mark, where the continuation differs, and no bigger with length
-- **(ii-b) The last differs most.** For each line with 3 or more hearings and the same note count throughout: is the hearing with the most changed notes the last hearing? (Ties go against the prediction.)
-  - Chance is 1/(number of returns) for each line.
-  - **Test:** the count of lines where the last differs most, against the sum of their chances: one-sided exact Poisson-binomial at α = 0.05.
-  - **Kill:** the count at or below its chance expectation.
-- **(ii-c) The mark does not grow with the line.** Over varied returns with the same note count as their source: the Spearman correlation between the number of changed notes and the line's note count.
-  - **Prediction:** ρ near zero, while the changed **share** (changed ÷ notes) falls with length.
-  - **Kill:** the changed share does not fall with length (Spearman of share against note count ≥ 0). That would mean the change is in proportion to the line: variation for its own sake, not a mark.
-- **Power:** fewer than 30 qualifying lines (ii-b) or 60 varied returns (ii-c) is under power, and no pass.
+## (ii) Route L10: a mark, only where nothing else tells which hearing this is (mended after test songs, 00:43)
+- **Test songs is right:** the verse just sung already tells a listener which refrain this is, and a bridge (heard once) tells that the refrain after it is the last. So by L10's own exception, and by F5 (a mark keeps the next arrival known only where nothing else does), **a mark is needed only between adjacent identical units:** a line sung twice in a row, or a chorus followed directly by its repeat.
+- **(ii-a) Adjacency, the read of record.**
+  - A return is **adjacent** if it directly follows its source's previous hearing, with no other sung line between.
+  - A **varied ending:** the return's last two notes differ from its source's last two, in interval or duration ratio. This is read only where note counts are equal.
+  - **To hold AA's position effect apart, only returns with h ≥ 3 are read.** Per song with at least 2 adjacent and 2 non-adjacent such returns: A_i = (share of adjacent returns with a varied ending) − (share of non-adjacent ones).
+  - **Test:** one-sided sign test on A_i at α = 0.05; zeros dropped and counted.
+    - **Pass:** median A_i > 0 and p < 0.05.
+    - **Kill:** median A_i ≤ 0.
+    - Otherwise unsettled.
+  - **Power:** fewer than 20 qualifying songs is under power, and no pass.
+- **(ii-c) The mark does not grow with the line,** unchanged. Over varied returns with the same note count as their source: Spearman of the changed share (changed ÷ notes) against the line's note count. **Kill:** that correlation is ≥ 0.
+- **(ii-b), the last differs most, is printed beside, not read:** under the mend, the last refrain needs a mark only where it directly follows another, so (ii-b) is no longer the law's prediction.
 
 ## Where the routes part (printed beside, not read for a verdict)
 - Among varied returns in the last third of the song's hearings, the share whose changes reach the line's first half. Route (i) allows it; route (ii) says the change sits at the end.
 
 ## What each outcome withdraws
 - **(i) killed:** route AA's account of variation (past n*) is withdrawn; RETURN_KEPT keeps only route (ii).
-- **(ii-b) or (ii-c) killed:** the mark account (L10 in both pages) is withdrawn at the line scale. FORMULAS L10 and FRAMEWORK's F5 route fall together.
+- **(ii-a) or (ii-c) killed:** the mark account (L10 in both pages) is withdrawn at the line scale. FORMULAS L10 and FRAMEWORK's F5 route fall together.
 - **All three killed:** v17's gap returns, stated as a gap.

@@ -99,7 +99,7 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 
 ### P-c. Where returns vary (v18; written before any reading)
 - **From route (i), AA:** varied returns come later in the song than exact ones. **Kill (test songs):** in kept songs, varied returns come no later than exact ones.
-- **From route (ii), L10:** the change sits at the return's end, and is largest where the continuation differs from the source's (the last refrain; a chorus followed by the bridge). Its size does not grow with the unit's length (FORMULAS L10 (c)).
+- **From route (ii), L10, mended in v20 (test songs, 00:43):** a mark is needed only where nothing else tells which hearing this is. The verse before a refrain tells it, and a bridge tells the last. So varied endings are commoner on **adjacent** returns (a line sung twice, a doubled chorus), read with position held. The size does not grow with the unit's length (FORMULAS L10 (c)).
 - **Where the two routes part:** (i) sets no ceiling on how much a late return varies; (ii) says a mark, about one note. A late return varied through its whole length is (i)'s and against (ii).
 - **Rule file:** `rules/Pc_RULE.md` (16 Dec, before any reading). It reads held records (CoCoPops), not a judge.
 
@@ -223,3 +223,4 @@ FORMULAS (the formulas window) starts from the voice's channel; FRAMEWORK starts
 - 16 Dec, version 17: RETURN_KEPT regraded from a balance to a floor. Under F3's partial matching a nearer return adds more, and F1 to F5 give variation no value, so v3's "balance" had no second side. The framework cannot say why returns are varied (fix 962; kept songs); stated as a gap.
 - 16 Dec, version 18, after test songs' AA and FORMULAS v5's L10: RETURN_KEPT regraded again. It is a floor below n* and where the continuation is the same, and admits a mark at the end where it differs. Two routes inside the account (AA from F3 and HELD; L10 from F5's anticipation). v17's gap is met; L10 is shared from two grounds; P-c written.
 - 16 Dec, version 19: P-c's rule file written: (i) AA's later variation, (ii-b) the last differs most, (ii-c) the mark not growing with the line, each with its kill; Window 120's end-placed change not counted as a prediction.
+- 16 Dec, version 20: P-c's route (ii) mended to adjacency (test songs, 00:43). A mark is needed only where nothing else tells which hearing this is; read on returns with h ≥ 3 to hold AA's position effect apart. The rule file is mended before any reading.
