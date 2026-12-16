@@ -1,0 +1,146 @@
+{
+ "rule": "Pc_RULE.md at ce607348",
+ "i": {
+  "test": {
+   "n": 42,
+   "zeros": 2,
+   "positive": 28,
+   "negative": 12,
+   "median": 0.30081521739130435,
+   "p": 0.008294501687487355
+  },
+  "verdict": "pass",
+  "D": {
+   "AnitaBaker_CaughtUpInTheRapture_1987": 0.10000000000000009,
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": 3.88,
+   "BillyIdol_WhiteWedding_1983": 1.7922077922077917,
+   "CliffRichard_WeDontTalkAnymore_1979": 0.3333333333333335,
+   "Commodores_Nightshift_1985": 0.30000000000000027,
+   "CorneliusBrothersAndSisterRose_TreatHerLikeALady_1971": -0.25,
+   "CultureClub_KarmaChameleon_1984": 1.2777777777777777,
+   "CyndiLauper_TheGooniesRGoodEnough_1985": 1.2000000000000002,
+   "DarylHallAndJohnOates_KissOnMyList_1981": 3.4166666666666665,
+   "DepecheMode_WorldInMyEyes_1990": 2.476190476190476,
+   "Donovan_SunshineSuperman_1966": -1.1666666666666665,
+   "GeorgeHarrison_CrackerboxPalace_1977": -0.5714285714285716,
+   "GeorgeHarrison_GotMyMindSetOnYou_1988": 0.16666666666666652,
+   "HarryChapin_SundayMorningSunshine_1972": 0.2250000000000001,
+   "Heart_WhoWillYouRunTo_1987": -1.4375,
+   "JFrankWilsonAndTheCavaliers_LastKiss_1964": -0.23809523809523814,
+   "NakedEyes_AlwaysSomethingThereToRemindMe_1983": -0.7176470588235291,
+   "Oliver_GoodMorningStarshine_1969": 0.2937500000000002,
+   "PatBenatar_Heartbreaker_1980": -1.8424242424242423,
+   "PaulMcCartney_MaybeImAmazed_1977": -0.34615384615384626,
+   "PeggyLee_Fever_1958": 1.5428571428571431,
+   "PetShopBoys_AlwaysOnMyMind_1988": 0.8717948717948718,
+   "PeterGabriel_ShockTheMonkey_1982": 0.3016304347826084,
+   "PinkFloyd_AnotherBrickInTheWall_1980": -0.6666666666666665,
+   "StephanieMills_NeverKnewLoveLikeThisBefore_1980": 1.0714285714285716,
+   "SteveMillerBand_RocknMe_1976": 0.0,
+   "StevieB_BecauseILoveYou_1991": 0.5,
+   "TheBeatles_AHardDaysNight_1964": 0.3541666666666665,
+   "TheBeatles_ComeTogether_1969": 0.32736572890025517,
+   "TheBeatles_Help_1965": 1.2999999999999998,
+   "TheBeatles_ObLaDiObLaDa_1976": 2.3062500000000004,
+   "TheCrystals_HesARebel_1962": -21.91089108910891,
+   "TheEagles_AlreadyGone_1974": 1.646853146853147,
+   "TheEverlyBrothers_BirdDog_1958": 0.6428571428571428,
+   "TheHollies_CarrieAnne_1967": 0.17647058823529438,
+   "TheKendalls_HeavensJustASinAway_1977": 0.0,
+   "TheRollingStones_WildHorses_1971": -2.952380952380952,
+   "TheRonettes_BeMyBaby_1963": 4.202898550724639,
+   "TheTurtles_HappyTogether_1967": 2.7777777777777777,
+   "UB40_RedRedWine_1984": -1.596491228070176,
+   "Whitesnake_HereIGoAgain_1987": 0.2012987012987013,
+   "WilsonPhillips_HoldOn_1990": 0.6555023923444976
+  }
+ },
+ "iia": {
+  "test": {
+   "n": 12,
+   "zeros": 5,
+   "positive": 2,
+   "negative": 5,
+   "median": 0.0,
+   "p": 0.9375
+  },
+  "verdict": "under power (no pass); kill",
+  "A": {
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": 0.0,
+   "Commodores_Nightshift_1985": -0.55,
+   "JimmyReed_BabyWhatYouWantMeToDo_1960": 0.0,
+   "Oliver_GoodMorningStarshine_1969": -0.22344322344322343,
+   "PatBenatar_Heartbreaker_1980": -0.0625,
+   "PeterGabriel_ShockTheMonkey_1982": -0.3541666666666667,
+   "SimonAndGarfunkel_MrsRobinson_1968": -0.08571428571428573,
+   "TheBeatles_ComeTogether_1969": 0.5833333333333334,
+   "TheCrystals_HesARebel_1962": 0.0,
+   "TheLas_ThereSheGoes_1991": 1.0,
+   "TheRembrandts_Someone_1991": 0.0,
+   "TheRonettes_BeMyBaby_1963": 0.0
+  },
+  "mean_h_beside": {
+   "BachmanTurnerOverdrive_RollOnDownTheHighway_1975": {
+    "adjacent": 7.3,
+    "nonadjacent": 6.818181818181818
+   },
+   "Commodores_Nightshift_1985": {
+    "adjacent": 3.0,
+    "nonadjacent": 3.4545454545454546
+   },
+   "JimmyReed_BabyWhatYouWantMeToDo_1960": {
+    "adjacent": 2.6666666666666665,
+    "nonadjacent": 2.5714285714285716
+   },
+   "Oliver_GoodMorningStarshine_1969": {
+    "adjacent": 6.0,
+    "nonadjacent": 5.2
+   },
+   "PatBenatar_Heartbreaker_1980": {
+    "adjacent": 3.0,
+    "nonadjacent": 4.055555555555555
+   },
+   "PeterGabriel_ShockTheMonkey_1982": {
+    "adjacent": 6.411764705882353,
+    "nonadjacent": 6.631578947368421
+   },
+   "SimonAndGarfunkel_MrsRobinson_1968": {
+    "adjacent": 9.52,
+    "nonadjacent": 4.4
+   },
+   "TheBeatles_ComeTogether_1969": {
+    "adjacent": 5.9375,
+    "nonadjacent": 6.780487804878049
+   },
+   "TheCrystals_HesARebel_1962": {
+    "adjacent": 34.0,
+    "nonadjacent": 15.64406779661017
+   },
+   "TheLas_ThereSheGoes_1991": {
+    "adjacent": 2.0,
+    "nonadjacent": 2.0
+   },
+   "TheRembrandts_Someone_1991": {
+    "adjacent": 2.5,
+    "nonadjacent": 2.7777777777777777
+   },
+   "TheRonettes_BeMyBaby_1963": {
+    "adjacent": 8.909090909090908,
+    "nonadjacent": 4.222222222222222
+   }
+  }
+ },
+ "iic": {
+  "n": 216,
+  "rho": -0.47459634949760243,
+  "p_two_sided": 1.5632435078054406e-13,
+  "verdict": "not killed"
+ },
+ "beside": {
+  "returns": 1345,
+  "exact": 889,
+  "unequal_count": 240,
+  "iib_last_differs_most": "43 of 70",
+  "routes_part_share_reaching_first_half": "41 of 66"
+ }
+}

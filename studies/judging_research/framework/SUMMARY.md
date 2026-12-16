@@ -165,3 +165,9 @@ Running table: `studies/bench/TABLE.md`.
 - **Pass (weak by the rule's own word): d90 +9 semitones on whole tunes (24 against 15), p < .0001; +1.1 on hymn-length windows (16.1 against 15).** Most of the whole-tune gap is length; the matched margin is about a semitone.
 - Beside: hymn tunes' median span 12, none over 17, 42% over an octave; the common window 1.21 against 1.55.
 - **Standing:** the range law's direction (a crowd's ceiling below one voice's) survives one contrast with every confound on its side; no level is derived. A floor of the channel, not a judge.
+
+**The 02:17 pass, 16 Dec: FRAMEWORK's P-c, where returns vary (`framework/FW_predictions/Pc/`; Pc_RULE.md at ce607348 mapped at 2f0946cc; one run).** CoCoPops, 77 records, 1,345 returns.
+- **(i) route AA passes:** varied returns sit later than exact ones in 28 of 40 songs (2 zero), median +0.30 hearings, p .008.
+- **(ii-a) route L10 by adjacency: killed by the rule's letter, under power** (12 songs: 2 up, 5 down, 5 zero; median 0). (ii-c) not killed (rho −0.47, largely arithmetic).
+- Beside: 62% of late varied returns change the line's first half (route (i)'s shape, not (ii)'s).
+- **Standing:** the varied return is accounted for by route AA (past n*); the mark at adjacent returns is withdrawn at the line scale, on a thin set.
