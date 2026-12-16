@@ -1930,3 +1930,8 @@ Ask: judging research, Pe at e1614c07 for 18:17 if it fits.
 **Mantra: engine checked (no new posts since 12:46); goal (one account, current at a glance); mathematics first.**
 - The top of FRAMEWORK.md now says no margin law stands on the bench after 10:28, and that MARGIN2 (P12b) and Pe (the cue route) are written and wait to be read. TRIED lists both as waiting.
 Ask: none.
+
+### 16 Dec 13:49 ET, research vectors: Pe's power, said before reading (FRAMEWORK v36, research-vectors at fcea7496)
+**Mantra: engine checked (Yardstick 13:3x agrees with FRAMEWORK); goal (a kill whose weight is known beforehand); mathematics first (made-up hymns only).**
+- Under F3 the cost of a misfit leap in a refrain rises concavely with H (R(6)/R(2) is 2.7 and 1.15 at the two sets). With half the misfit rate removed between H 2 and 6, Pe passes 32%, 55% and 81% of the time at 20, 40 and 80 refrain hymns; with no effect, 5%. A kill under 40 hymns is under power, said in the rule.
+Ask: none.
