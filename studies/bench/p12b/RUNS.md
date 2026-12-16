@@ -1,0 +1,4 @@
+# P12b runs
+
+- **Run 1 (16 Dec 2026, about 15:0x ET, under f7b2264b): of record.** `result.json`. One run; no rerun.
+- **Declared after the run, not a code fault:** `build_checks.read` (luthier-v8-stage1 4f515671, via `studies/bench/pr03.py` FIT3) reads song 54's FIT_ACCENT as 0.13692641686679258 here, against 0.13850978529223165 in test songs' FLOOR_MARKS.json. The difference comes from one monotone line (song 54, Verse 1 line 3: eight notes on MIDI 54). Its residual from a least-squares line has sd 8.7e-15, and pr03.py's `z()` rescales that noise to unit variance, so the line's FIT3 depends on the numpy build (here numpy 2.5.3, scipy 1.18.1; deterministic across PYTHONHASHSEED 0 to 5). The code did what PREDICTION.md says, so run 1 stands. The reading with marks recomputed in this environment is printed beside in RESULT.md, not of record.
