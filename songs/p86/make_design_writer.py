@@ -15,8 +15,8 @@ form = ([dict(section="Intro", kind="instrumental", scale="D major", chords_by_b
 ENDS = [("Verse 1", "sky"), ("Verse 2", "there"), ("Verse 3", "well"), ("Verse 4", "sound"), ("Verse 5", "do")]
 aimed = [dict(section=s, line=8, word=w, lands=N(66), over="D", where="the line's last word (its stress, the rest held)",
               why="each verse ends at rest on the third over D (F#4), keeping the full home note for the song's last word (the design file's choice, as in song 79); every verse pinned, since a copied line may be drawn fresh (712)") for s, w in ENDS]
-aimed.append(dict(section="Verse 6", line=8, word="on", lands=N(62), over="D", where="the song's last word",
-                  why="design 4: 'to carry the song on' comes home on the key note, held long; design 5: D4, an octave below 'Sing-'"))
+aimed.append(dict(section="Verse 6", line=8, word="on", lands=N(62), over="D", where="the song's last word", hold={"hold_eighths": 6},
+                  why="design 4: 'to carry the song on' comes home on the key note, held long; design 5: D4, an octave below 'Sing-'; build 2: held a full bar (749.320), the design-file gap of build 1"))
 fresh = [dict(section="Verse 6", line=7, why="designs 1 and 2: the peak's line; later verses copy Verse 1's tune, so it is drawn fresh for its pin to apply (749.316)"),
          dict(section="Verse 6", line=8, why="design 4: the song's last line, home to D4; drawn fresh for its pin")]
 

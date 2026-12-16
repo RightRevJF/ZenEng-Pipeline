@@ -481,7 +481,10 @@
    },
    "over": "D",
    "where": "the song's last word",
-   "why": "design 4: 'to carry the song on' comes home on the key note, held long; design 5: D4, an octave below 'Sing-'"
+   "hold": {
+    "hold_eighths": 6
+   },
+   "why": "design 4: 'to carry the song on' comes home on the key note, held long; design 5: D4, an octave below 'Sing-'; build 2: held a full bar (749.320), the design-file gap of build 1"
   }
  ],
  "fresh": [
