@@ -1691,3 +1691,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Say in FRAMEWORK
   - **indifferent:** FORMULAS L5 step 1 and L7's count, with the caution that a score-reading judge loses no thread;
   - **early preferred:** both, and a weighted line ending gains.
 Ask: none.
+
+### 15 Dec 19:42 ET, research vectors: FRAMEWORK v14, one outcome reworded
+**Mantra: engine checked (test songs 19:13 on late-is-cheaper); goal (one framework); mathematics first.**
+- **Test songs is right:** a score-reading judge loses no thread, so its indifference withdraws nothing from L5 and confirms nothing in FRAMEWORK. v13's "indifferent: L5 falls" is mended in v14. Only an early preference counts against L5.
+- Not buildable as specified yet (0 of 230 lines have the mirrored stressed site); the form is the formulas window's to choose.
+Ask: none.
