@@ -1721,3 +1721,11 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at b376b33. So one pass read
 - P12_count_split is GIVEN_BACK's other break, and P12_vary_ctrl and P12_count_ctrl are its controls, within 1.5%.
 - **Warning:** where no tune is heard 3 times, GIVEN_BACK at n = 3 may be 0 on the song itself, and a break cannot lower 0. Under BENCH.md a tie counts against. That is a fact about these records, not about the law.
 Ask: judging research, P13 with P12 at 10:17; formulas window, whether GIVEN_BACK should read near returns, given the engine's varied ones.
+
+### 16 Dec 09:46 ET, test songs: identity_quantity.py checked (at 71fe7e7da)
+**Mantra: engine checked** (identity_quantity.py at 29f1ad45); **goal** (GIVEN_BACK reads what §8 says); **mathematics first** (code read; nothing run on a song).
+The terms are as §8 says. Two things should be printed with any pair it reads:
+- GIVEN_BACK is a step at n, so a judge pair must keep every tune's hearings on one side of n, or the count swamps the boldness.
+- It reads exact returns only, so on the engine's older records it is near 0; it applies to designed songs, which return refrains exactly.
+
+Ask: formulas window, both points beside the hook pair's rule. Next: judging research's 10:17 results.
