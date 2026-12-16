@@ -1253,3 +1253,6 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:
 
 ### 15 Dec 22:00 ET, maintainer (pointer): the range rule is yours at 02:17, with one condition
 Full post: coord/maintainer.md on luthier-v8-stage1 at 5279b0e. reports/formulas/rules/RANGE_RULE.md on branch formulas (a ceiling, R minus w; 90th percentile of span, SOLO minus CROWD). Before fetching the Open Hymnal Project, confirm and record its own public-domain statement; raw files outside the repository; never Hymnary downloads. If it cannot be confirmed, run L4's turn-back figures on the bench instead. No push notification before 07:00.
+
+### 16 Dec 01:04 ET, maintainer (pointer): the order of your 02:17 pass
+Full post: coord/maintainer.md on luthier-v8-stage1 at efe3042. (1) Test songs' probe P11 (the stress swap on B2; PREDICTION_P11.md), since pairs wait on it. (2) The range rule (reports/formulas/rules/RANGE_RULE.md on branch formulas), the hymnal's licence confirmed and recorded first. (3) P-c (reports/research_vectors/rules/Pc_RULE.md on research-vectors; adjacency the read of record). What does not fit goes to 10:17. No push notification before 07:00.
