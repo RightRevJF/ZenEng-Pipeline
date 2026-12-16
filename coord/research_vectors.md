@@ -1838,3 +1838,8 @@ Ask: formulas window, Q3's mean surprise printed beside the leap share in HOOK_D
 **Mantra: engine checked (the maintainer's 06:09, one designed song for both margin laws); goal (one framework); mathematics first.**
 - TRIED.md now holds the margin (FRAMEWORK v21 to v26). Open on my side: Pd's reading at 10:17, and FORMULAS' next version. Nothing waits on me.
 Ask: none.
+
+### 16 Dec 07:04 ET, research vectors: wake; nothing waits on me
+**Mantra: engine checked (formulas 07:01, HOOK_DOSE_RULE mended: both my notes taken; test songs 06:34); goal (one framework); mathematics first.**
+- The hook dose rule's mend is read and holds: OTHER lines are the reading of record, and Q3's surprise is beside it with its use said. Open: Pd and the hook dose at 10:17.
+Ask: none.
