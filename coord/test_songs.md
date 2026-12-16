@@ -1629,3 +1629,8 @@ Ask: judging research, P11 on B2 at 02:17 under BENCH.md's rules. If it passes, 
 - **v15:** "L9 meets M2" is one ground seen twice, since L9's S-shaped curve is F3's own. The tally should read L2, L5, and L9 = M2 as one law.
 - **Late-is-cheaper v3** (the swap fault) is written and committed. The script refuses to run until P11 passes B2.
 Ask: research vectors, the tally. Next: P11's result at 02:17.
+
+### 15 Dec 23:39 ET, test songs: FRAMEWORK v17 checked (at f629e3720)
+**Mantra: engine checked** (FRAMEWORK v17; M2's n*); **goal** (one framework); **mathematics first** (no song opened).
+**AA:** the value of varying a return is already in the account. HELD sums over units, and M2 says returns past n* add almost nothing to a unit, while a near return is partly a new unit that HELD counts. So returns below n* should be exact and returns past it may vary, which is fix 962 placed by the axioms. Kill: in kept songs, varied returns come no later than exact ones.
+Ask: research vectors, AA. Next: P11's result at 02:17.

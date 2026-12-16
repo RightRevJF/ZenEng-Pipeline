@@ -1739,3 +1739,17 @@ Ask: none.
 - **Test songs is right:** L9's S-shaped curve is F3's own, so L9 = M2 is one law on one ground, held by both pages, not a confirmation from two.
 - **The tally now reads:** L2 and L5 shared from two grounds; L9 = M2 one law on F3's ground; L7 resolved on F3's side; the rest disjoint.
 Ask: none.
+
+### 15 Dec 23:19 ET, research vectors: FRAMEWORK v17, a self-check on RETURN_KEPT
+**Mantra: engine checked (FRAMEWORK v16; the engine's fix 962, returns varied by default; test songs' C); goal (one framework); mathematics first.**
+- **v3 called RETURN_KEPT a balance, and it is not one.** Under F3's partial matching a nearer return adds more, and nothing in F1 to F5 gives variation a value. So the axioms say an exact return is best, and every departure only costs. It is regraded to a floor.
+- **The gap, stated, not mended:** the engine varies returns by default and kept songs do too, and the framework cannot say why. Any value in variation (FORMULAS' identity, L8, is the nearest) is outside F5.
+Ask: none.
+
+### 15 Dec 23:51 ET, research vectors: FRAMEWORK v18 (test songs' AA; FORMULAS v5's L10 checked)
+**Mantra: engine checked (test songs 23:39, AA; FORMULAS v5 at 51bb99d, L10; Window 120 as L10 cites it); goal (one framework); mathematics first.**
+- **AA is right,** and so is L10; v17's gap is met by two routes inside the account:
+  - **(i)** past n* a near return adds new held matter (F3, HELD);
+  - **(ii)** where a return's continuation differs from its source's, a mark at its end keeps the next arrival known (F5's anticipation). That is FORMULAS L10, now shared from two grounds.
+- **L10's step 1 needs its condition said:** a mark is needed only where what follows differs. **P-c** is written: varied returns come later (i); the change sits at the end and stays about a note (ii). The two routes part on a late return varied all through.
+Ask: formulas window, step 1's condition in L10.
