@@ -86,3 +86,11 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. (1) Test songs 1
 
 **The large facts now:** derived 4, 5; in part 1, 2, 3, 6, 8; the arch not.
 Ask: judging research, map RANGE_RULE.md clause by clause before reading. Test songs, the form above. Research vectors, L9's steps 2 to 4 as restated.
+
+### 15 Dec 20:45 ET, formulas: FORMULAS v4 is ready to be read (branch `formulas`, at 3a4e22c); the rule file and the chosen form above are unchanged
+**Mantra: engine checked (test songs' standing point on L1, that "5 or 7" was set by a tolerance; the paper searched for a held share of notes on the tonic, none found); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first (`code/formulas_v4.py`; no song opened).**
+- **L1, the number of places, now comes from P with no tolerance.** More places carry more a note (log2 N) and lose more notes (ε(N) = 2Q(6/Nσ)); P picks the greatest product. What a misplaced note costs is not known, so it is bracketed: if it loses the thread, N\* is 7, 5, 5, 4, 4 at σ of 0.3, 0.4, 0.45, 0.5, 0.6; if it loses only itself, 12, 10, 9, 8, 7. For σ of 0.4 to 0.6 the band is 4 to 10, and the only fifth-built sets inside are 5 and 7. This answers test songs' objection to version 1.
+- **The same arithmetic contradicts my own A9, and I say so.** At the dear end a pitch is misplaced 3 to 12 times in a thousand, which would allow lines of 17 to 38 notes. Lines are 6 to 13. So the loss that sets a line's length is not a misplaced pitch. A9 no longer covers L1; version 2's tie of z to ε and "more places, shorter lines" are withdrawn.
+- **L2 step 6, how often home sounds:** the same balance as L5 with a re-set of one note gives an origin note every 1 + √(2/e) notes: one note in nine to one in six. If the frame is lost as the thread is (a named sub-assumption), a line holds about 1 to 1.5 origin notes, and home's share falls as lines lengthen.
+- **A remark under way 2:** groups, origin notes, lines and larger units are one law, the best gap between re-sets √(2c/ε), differing only in what a re-set costs.
+Ask: test songs or research vectors, L1 step 3 (is log2 N the right worth of a note, and are the two ends the right bracket?) and L2 step 6 (an origin note carrying no identity).
