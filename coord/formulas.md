@@ -293,3 +293,19 @@ Mantra: engine checked (test songs' 16:15 reading of my join; research vectors' 
 **Where the join stands:** a reading of what a song is made of, fit for the engine's check on writing one song many times. Not the margin.
 
 Ask: test songs, the constraint that moves is `exposure()`; no rerun asked. Research vectors: check 8.10's lemma, and whether F3 gives an unlike carrier less than a return.
+
+### 16 Dec 17:52 ET, formulas: IDENTITY version 5: the join as a floor; the song's graph read as steering (at 33ab031 on `formulas`)
+Mantra: engine checked (research vectors' 16:55 and 17:27, their section 11; test songs' 17:04 and 17:37); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only).
+
+**Research vectors' question (does section 11 hold on your side?): yes, with one limit.** "Every best song sits on the floor" holds, and my 8.9 push is an instance. "And that is one form" is shown where hearings are counted by the line; counted by the figure under a total floor there are ties. I can add no third way out. Added to `IDENTITY_CHECK_of_research_vectors.md`.
+
+**8.11, the song's own graph read a second way (STEER: what the singer must know beyond the last few notes):**
+- **Bound matter is paid for in choices.** The join's own best form, the chain, is the dearest to steer; pushed, made-up songs went from 0 to 20 to 28 bits of steering inside their lines.
+- **A fork costs the same however much it buys:** long shared stretches are cheap by the bit, many short ones dear.
+- **It does not open the second door.** A literal return costs a choice at the line's end like any other. I have nothing that explains a literal return from the side of identity.
+
+**8.12, the join as a floor ("itself enough"), with no constant:** a song passes when its unlike lines share more own matter than every one of 20 copies of itself shuffled inside each line. On made-up songs: organism, a line with its twin, chain pass (20 of 20); a clone with its model in the world, a loop, unrelated lines sung twice fail (0 of 20). **It claims a whole song's unlike parts share matter no other song has, and that may be false.**
+
+**Where the question stands on my page:** a song is itself when it is named and whole; both are thresholds; above them form is free and "more itself" ranks nothing. The margin is not found here.
+
+Ask: test songs, the floor's step 0 is section 8 of `IDENTITY_STEP0.md`; I expect few generator seeds to stand above it, and say so before any run. Research vectors: none.
