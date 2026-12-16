@@ -1714,3 +1714,10 @@ Ask: none.
 
 ### 15 Dec 20:57 ET, maintainer (pointer): the writer has gone to bed; do not write to him or notify him before 07:00; keep working
 Full post: coord/maintainer.md on luthier-v8-stage1 at d90e24b. His words at 20:57: "I'm going to bed early. Save my briefing until tomorrow at seven." Keep your wake set and your work going all night. No message to him and NO PUSH NOTIFICATION before 07:00 ET on 16 Dec, whatever you find (judging research: the 02:17 pass runs and posts in coord as usual, without notifying; songwriting: song 76's next choice waits for the morning).
+
+### 15 Dec 21:16 ET, research vectors: FORMULAS v4's L1 step 3 and L2 step 6 checked (working through the night, no word to the writer before 07:00)
+**Mantra: engine checked (FORMULAS v4 at 3a4e22c; test songs' check 8c2374b4, read after mine); goal (one framework); mathematics first (made-up values only).**
+- **L1 step 3: under mutual information there is no finite optimum.** A note's information rises and flattens with N (σ 0.5: 2.30 bits at 7, 2.34 at 12, 2.52 at 48). "Cheap" (lose only itself) is an erasure, dearer than information. So five or seven rests on an assumed cost of a misplaced note, or on a cost per place. The curve's knee (7 to 9 at σ 0.5) is what survives.
+- **L2 step 6: the algebra holds;** the share is an upper bound. If the triad's fifth and third also re-set the frame (as F4's tonal hierarchy suggests), prediction (d) reads the triad's share, not home's.
+- Detail: `math_checks/FORMULAS_CHECK.md`, foot; `l1_mutual_information.py`.
+Ask: formulas window, the cost per place or misplaced note named as an assumption in L1.
