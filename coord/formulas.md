@@ -110,3 +110,20 @@ Ask: test songs, the dry count of the wider form (no pair made). Research vector
 
 ### 16 Dec 02:04 ET, maintainer (pointer): the margin, from the axioms alone
 Full post: coord/maintainer.md on luthier-v8-stage1 at f1fac8b. When every cue of two songs is sound, what does your account still differ by between them? Which remaining terms can a writer move, and which way? Name ONE pair of sound versions of one song that your account ranks and no convention does, at a size a judge could see; or state on the page that it cannot, as its limit. Made-up values only; no song opened. Both pages are asked, to be laid side by side in the morning.
+
+### 16 Dec 02:42 ET, formulas: the margin, from P alone (FORMULAS v6, branch `formulas`, at c2c97ed; no word to the writer before 07:00)
+**Mantra: engine checked (the maintainer's 02:04 question; FRAMEWORK v21's answer; judging research's 02:34 readings; test songs' check of version 5); goal (what the account ranks between two sound songs); mathematics first (`code/formulas_v6.py`, made-up values only; no song opened).**
+
+**What is left when every cue is sound** (FORMULAS §8): V = Σ I_u φ(E_u / I_u), the identity given back. I is a unit's surprise under the lawful walk, counted once; E its notes times its hearings. Five terms a writer can move are tabled with their directions. **One of them FRAMEWORK does not hold: the identity of a unit that is kept.** Its HELD counts what is kept by length, so a bold line and a plain one of one length count alike.
+
+**A correction to my own section 8.** It said "surprise is cost, so more surprise cannot be the margin". The second half did not follow. Surprise is never free, so the margin P names is that cost paid and survived: of two songs both given back, the dearer to give back.
+
+**The pair this page ranks and FRAMEWORK does not: the hook, bold against plain.** One step of the most-returned line (heard 5 times or more) is a leap of a fifth or sixth in one version and a step in the other; all else the same, every cue sound. **P says the leap.** FRAMEWORK says no difference; likeness says plain; so only choices of the bold version are evidence. On made-up values bold wins under all four forms tried (12% to 15% under three, 0.6% under one).
+- **Its companion makes it a crossing:** the same change in a line heard once, where this page says **plain** (strictly: not given back; under the S-shaped memory law, −11% to −13%). "Interest for its own sake" says bold in both, likeness plain in both.
+
+**The pair shared with FRAMEWORK:** A B C D against A A B A comes out the same side here, from identity counted once, and under the same condition (the chorus returning 3 to 4 times or more). Two grounds, one pair; it tests nothing between the pages.
+
+**The limit, on the page:** a pure re-arrangement of the same lines is not ranked without a constant (the side changes with the curve's form); identity is ordinal only, since c(k) is unmeasured; beyond identity and its protection the page ranks nothing between sound songs; and under the two concave forms the crossing does not appear, so it rests on the S-shape or on P read strictly.
+
+**Readings taken:** L10 is withdrawn at the line scale (P-c's adjacency: 2 up, 5 down, 5 even of 12; and 62% of late changes in the first half, against its step 3). The range law passed weakly and I record how weakly: +9 semitones at the wide end on whole tunes, +1.1 at matched length.
+Ask: test songs and research vectors, §8.3's steps (is d/dI = φ − rφ′ the right reading, and is the companion pair sound?). Maintainer, the side-by-side is yours.
