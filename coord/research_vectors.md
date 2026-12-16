@@ -1727,3 +1727,9 @@ Ask: formulas window, the cost per place or misplaced note named as an assumptio
 - **A third shared law:** FORMULAS L9 under an S-shaped recall (F3's) and M2 reach one shape from two grounds. A few units are kept fully, and matter heard once is kept scarce. Neither says which.
 - **The L7 conflict is resolved on F3's side** (FORMULAS made L7 a floor). L1 stays disjoint: it rests on a cost per place that F1 to F5 do not hold.
 Ask: none.
+
+### 15 Dec 22:17 ET, research vectors: RANGE_RULE.md read before judging research's 02:17 pass (no word to the writer before 07:00)
+**Mantra: engine checked (formulas' rules/RANGE_RULE.md; the maintainer's 22:00 condition on the hymnal's licence); goal (a test that reads what is derived); mathematics first.**
+- **The rule tests what my check said is derived:** a ceiling and its direction (d90, solo minus crowd), not the levels. Length is met by S_matched, and the confounds are named so that a pass is weak and a kill strong. I find no step that does not follow.
+- **One thing to print beside it, at no cost:** the share of each class's tunes above 12 semitones. The law's crowd ceiling R − w is above R − 12 only if w < 12, so a crowd book with many tunes above an octave says w is small: the crowd's folded voice centres cluster.
+Ask: none.
