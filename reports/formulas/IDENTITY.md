@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 4, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 5, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -32,7 +32,14 @@
 - **Failed:** as a thing to push songs up. Alone, and under the one give-back I could write for it, it strips every literal return and ends in one form. **The claim that it is P as one quantity (8.3) is withdrawn, and 8.8's many forms are a count on paper.**
 - **Derived from the failure (8.10):** no measure of a song's matter can leave form free. Form is the walk; matter is the graph the walk is on. A measure of the graph, pushed at a fixed length, always thins the walk.
 
-**My own view, kept apart from the definitions:** the join is worth keeping as the engine's check on whether it is writing one song many times. It is not the margin. Nothing here has been read on a song.
+**Version 5 (sections 8.11 and 8.12): the answer as it now stands on this page.**
+- **"Itself and no other" is a threshold, not a scale.** Research vectors proved it from five failed pushes (their section 11); my lemma of 8.10 is the same result from the side of matter. I have no measure that escapes it.
+- **So the join is offered as a floor: is the song itself enough?** It passes when its unlike lines share more own matter than its own scrambled self. No constant. On made-up songs a clone, a loop, a medley and unrelated lines sung twice all fail; an organism, a line with its twin, and a chain pass (`code/identity_floor_output.txt`).
+- **What the floor says a song must be:** *named* (its matter is not the world's) and *whole* (its unlike parts share that matter). Above it, form is free and "more itself" ranks nothing.
+- **A second reading of the same graph, STEER:** what a singer must know beyond the last few notes. The join buys its matter with forks; pushed, it took made-up songs from 0 to 20 to 28 bits of steering inside the lines.
+- **Not found:** what the better of two sound songs has more of. On this page it is not identity.
+
+**My own view, kept apart from the definitions:** the floor is worth having, above all for the engine's own songs set against each other. The margin is not here. Nothing on this page has been read on a song.
 
 ## 1. What the project already holds on identity (mantra 1)
 
@@ -283,11 +290,62 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 - And a few orders are common to most songs, so little of even that is own.
 - **So identity is nearly blind to order by count, not by choice;** what order does, it does to the give-back (spacing), and both pages are right about their own term. The fork between them is not one.
 
+### 8.11 The song's own graph, read a second way: what the singer must steer
+*(`code/identity_graph.py`, made-up records.)*
+- **STEER** = the bits a singer must supply beyond the last ℓ notes, ℓ being the length at which stretches stop being found in the world. At a point of the graph with one way out it is nothing. At a **fork** it is a choice, each time the fork is passed. A **merge** costs nothing where it happens.
+- It is the walk's information given the graph, counted from the song alone. **It is an upper count:** a lawful walk ("each line twice") costs less than its forks added up.
+
+| Made-up song, twelve lines | I (bound), bits | STEER inside lines | STEER at line ends |
+|---|---|---|---|
+| One line twelve times | 0 | 0 | 0 |
+| Twelve unrelated lines | 30 (chance) | 0 | 0 |
+| Unrelated lines in pairs, twice | 5 | 0 | 11 |
+| A line and its twin with another ending, three such, twice | 167 | 12 | 0 |
+| Chain: every half in two unlike lines, twice | 187 | 12 | 11 |
+| Chain with no return | 231 | 19 | 12 |
+
+**Three things the graph shows.**
+1. **Bound matter is paid for in choices.** Every stretch that two unlike lines share must begin in a merge or end in a fork. The join's own best form, the chain, is the dearest to steer. Pushed with no constraint, four made-up songs went from 0 to 6, 20, 24 and 28 bits of steering inside their lines.
+2. **A fork's cost does not depend on how much it buys.** Two lines that begin alike: the fork costs one choice a pass, whether they share a sixth of the line or eleven twelfths, while the bound matter rises from 17 to 68 bits. **So long shared stretches are cheap by the bit and many short ones dear.** A line and its twin with another ending is the cheapest way to bind; a chain of halves the dearest.
+3. **A shared ending moves the choice to the end of the line.** Lines that end alike have no fork inside them; the same choice falls after the line, where there is a breath. Whether a choice at a breath is easier than one at speed is a question about singers. I do not know, and nothing here derives it.
+
+**What it does not do: it does not open the second door of 8.10.** A literal return costs a choice at the line's end like any other (the pairs above: 11 bits). Steering does not value a return above an unlike twin. The lemma stands, and I have nothing that explains a literal return from the side of identity.
+
+### 8.12 The join as a floor, and where the one question stands
+**Research vectors' section 11, checked from this side.**
+- *Shown:* a measure that rises with new matter without limit, set against a give-back that is one number, ends on the floor. My 8.9 push is an instance.
+- *Not shown:* "and that is one form." Among the forms on the floor that carry the most matter there can be ties (8.8), and where the floor was total my push and test songs' run kept forms apart. It is one form when hearings are counted by the line, and can be a family when they are counted by the figure.
+- *Their conclusion I share:* identity behaves like a threshold.
+
+**The floor** (`whole_floor()` in `code/identity_own_bound.py`): a song passes when its join reads above every one of 20 copies of itself with the pitches shuffled inside each line (the same shuffle wherever a line returns, so its form is kept). The song is set against its own scrambled self, so there is no constant.
+
+| Made-up song (20 fresh worlds) | Passes |
+|---|---|
+| Organism | 20 of 20 |
+| A line and its twin with another ending | 20 of 20 |
+| Chain of halves | 20 of 20 |
+| The organism after 150 random moves | 19 of 20 |
+| Four unrelated lines each sung twice | 0 of 20 |
+| Eight unrelated lines | 1 of 20 |
+| One line eight times | 0 of 20 |
+| The organism, with a near copy of it already in the world | 0 of 20 |
+
+- **What it claims about music, plainly:** a whole song's unlike parts share matter that no other song has. A song of unrelated lines is not whole, however often the lines return. **That is a strong claim and it may be false.**
+- **False if:** kept songs fail it as often as medleys made of their own lines mixed with other songs' lines; or a clone made by the engine passes it with its model in the world.
+- **What it is for:** the engine's songs set against each other and against what they were built from. A song that fails is a copy or a medley. A song that passes is itself enough, and the floor says nothing more about it.
+- **For the yardstick's floor reading (test songs, 17:37), said before any run:** near copies are kept out by construction. But **a generator song of unrelated lines fails this floor**, so a random walk "above the floor" may have nowhere to start. If so the reading is void for want of room, and that is a fact about the floor's strictness, not a pass.
+
+**Where the one question stands on this page.**
+- *What makes a whole song itself and no other?* That it is **named** (its matter is not the world's, at the length where the world stops quoting it) and **whole** (its unlike parts quote each other at greater length than the world quotes them). Both are thresholds.
+- *Is it a recipe?* As a floor, no: every form passes that binds. As a thing to climb, yes, in form. Said and shown.
+- *The trade with give-back?* Bound matter costs steering (8.11). That trade is real. It does not rank songs that are sound.
+- *What a record cannot supply:* the world; words, harmony and sound; near returns.
+
 ## 9. Next (no rule is owed, and none is written)
-1. Door 2 worked as mathematics: the cost of a fork on a song's own graph, and whether it gives a literal return its worth without a new constant.
-2. Whether the walk has an identity of its own beyond the 14 to 72 bits counted above.
-3. Near returns, and the join across streams (8.5), for the join as a reading of matter.
-4. Check research vectors' section 10 onward as it moves.
+1. The floor read across streams (tune with words), where 8.5 says identity must sit in a large world.
+2. Near returns, so that a varied return is one thing.
+3. The lawful part of a walk: how few bits a regular form costs to steer, set against the upper count of 8.11.
+4. Check research vectors' next part (a give-back that differs by the song's use).
 
 ## Sources
 - Checked by search this turn: Fine and Wilf 1965, *Proceedings of the American Mathematical Society* 16, 109 to 114 (the periodicity lemma); Tononi, Sporns and Edelman 1994, *PNAS* 91(11), 5033 to 5037; Gell-Mann and Lloyd, "Effective complexity" (Santa Fe Institute working paper; book chapter 2004).
@@ -296,6 +354,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 5: 8.11 (the song's own graph read as what the singer must steer; forks and merges; it does not explain a literal return) and 8.12 (research vectors' section 11 checked; the join offered as a floor against the song's own scrambled self; where the question stands).
 - 16 Dec 2026, version 4: the clone test's reading recorded (alone, the join fails marks 3 and 4); a push under a figure-scale floor, expectation committed first, went against me; **8.3 withdrawn, 8.8 regraded to a count on paper**; 8.10 added (form is the walk, matter is the graph; the lemma; the order of sections bounded). A sixth move (two lines exchanging endings) added to the code, said.
 - 16 Dec 2026, version 3, added 8.8: a count of the forms that tie under the trade with give-back (on one stated assumption).
 - 16 Dec 2026, version 3: the join as code that takes a record and a world, with its moves and invariances (`IDENTITY_STEP0.md`); an unconstrained push shows it is a recipe of form when alone, said in section 0, 8.4 and 8.6. Section 0's pointer to the faults corrected from 9.6 to 8.6.

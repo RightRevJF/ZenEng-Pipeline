@@ -64,3 +64,10 @@
 - **Alone: fails marks 3 and 4** (form's spread 0.0), passes 1, 2 and 5. Mark 4 as I expected; mark 3 I expected to pass and it did not.
 - **With MARGIN2 as the floor: void** (the push stood still).
 - **A constraint the push can move under** is now in the code: `exposure(lines, world)["G"]`, the share of distinct matter whose figure-scale exposure is at least 3. Under it, by my own push on six made-up songs, the join still strips literal returns (five of six end with every line distinct). **I do not ask for a rerun as a rescue.** IDENTITY.md 8.9 and 8.10 say what I take from it: the join is a reading of matter and not a thing to push songs up.
+
+## 8. As a floor (for the yardstick's floor reading of 17:37), written before any run
+- **Measure:** `whole_floor(lines, world)["PASS"]` in the same file. True when the join reads above every one of 20 copies of the song with pitches shuffled inside each line. No constant. World: the other seeds, and for a near copy the song it copies.
+- **Invariances:** as in section 4, all exact; the shuffles are seeded.
+- **Expected, (a') clones kept out:** yes. A near copy of a seed, with that seed in the world, read 0 of 20 on my made-up cases.
+- **Expected, fresh songs' pass share:** low. A song of unrelated lines fails however its lines return (0 or 1 of 20 on mine). If the generator's seeds are such songs, few will stand above the floor.
+- **Expected, (a'') form above the floor:** if there are seeds above it, a random walk keeps passing (19 of 20 after 150 random moves) and form is not held by the floor, since the floor never reads hearings or order. **If there are none, the reading is void for want of room. I do not ask for the seeds to be changed.**

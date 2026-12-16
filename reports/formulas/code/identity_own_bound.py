@@ -133,6 +133,28 @@ def exposure(lines, world, n=3):
     return {"G": kept / tot if tot else 0.0, "MEAN": esum / tot if tot else 0.0}
 
 
+def whole_floor(lines, world, n=20, seed=0):
+    """The join as a FLOOR, not a scale (IDENTITY.md 8.12): is the song itself enough?
+    Passes when its unlike lines share more own matter than any of n copies of itself whose pitches are shuffled inside
+    each line (the same shuffle wherever a line returns, so the form is kept). No threshold constant: the song is set
+    against its own scrambled self. A clone fails because its matter is in the world; a medley, a loop and noise fail
+    because nothing own is shared between unlike lines."""
+    rng = random.Random(seed)
+    I0 = own_and_bound(lines, world)["I"]
+    top = 0.0
+    for _ in range(n):
+        memo, y = {}, []
+        for ln in lines:
+            key = tokens(ln)
+            if key not in memo:
+                ps = [m for (_, _, m) in ln]
+                rng.shuffle(ps)
+                memo[key] = ps
+            y.append([(o, d, p2) for (o, d, _), p2 in zip(ln, memo[key])])
+        top = max(top, own_and_bound(y, world)["I"])
+    return {"PASS": I0 > top, "I": I0, "TOP_SHUFFLED": top}
+
+
 def form_of(lines):
     """the hearings of each line type, most heard first (the form, with the tunes forgotten)"""
     toks = [tokens(ln) for ln in lines if len(ln)]

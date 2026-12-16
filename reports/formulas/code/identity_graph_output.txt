@@ -1,0 +1,32 @@
+The song's own graph (made-up records; ELL = 4, from the world's match length)
+
+song                                                                I, bits   STEER  inside  at ends  forks passed inside
+LOOP: one line twelve times                                             0.0     0.0     0.0      0.0                    0
+UNRELATED PAIRS: A A B B C C, twice                                     4.5    10.8     0.0     10.8                    0
+THROUGH-WRITTEN: twelve unrelated lines                                30.4     0.0     0.0      0.0                    0
+PERIODS: A A' B B' C C' (same line, other ending), twice              166.8    12.0    12.0      0.0                   12
+PERIODS, said once each way: A A' B B' C C' then six new lines        167.4     6.0     6.0      0.0                    6
+CHAIN: every half in two unlike lines, six lines twice                186.9    22.8    12.0     10.8                   12
+CHAIN, no return: twelve lines of halves                              230.9    30.5    19.0     11.5                   16
+
+Two lines, A and B, sung A B A B A B; B shares a part of A. STEER inside the lines, by how much is shared and where:
+ shared share   B begins as A (a fork)    B ends as A (a merge)  I, begins   I, ends
+         0.00                      0.0                      0.0        6.7       6.7
+         0.08                      0.0                      0.0       10.6       7.3
+         0.17                      4.9                      0.0       16.9      14.5
+         0.25                      6.0                      0.0       20.2      19.7
+         0.33                      6.0                      0.0       30.7      25.5
+         0.42                      6.0                      0.0       30.7      30.4
+         0.50                      6.0                      0.0       36.5      38.6
+         0.58                      6.0                      0.0       45.1      50.5
+         0.67                      6.0                      0.0       50.9      50.5
+         0.75                      6.0                      0.0       56.7      54.9
+         0.83                      6.0                      0.0       62.0      58.2
+         0.92                      6.0                      0.0       67.8      65.4
+         1.00                      0.0                      0.0        0.0      70.6
+
+The join pushed with no constraint (as in 8.4): what happens to STEER
+  song 0: I   21.0 ->  395.1;  STEER inside the lines   0.0 ->  19.5 bits;  forks passed inside 0 -> 21
+  song 1: I   10.7 ->  415.7;  STEER inside the lines   0.0 ->  23.5 bits;  forks passed inside 0 -> 22
+  song 2: I   21.8 ->  321.3;  STEER inside the lines   2.0 ->   6.0 bits;  forks passed inside 2 -> 6
+  song 3: I   15.3 ->  364.5;  STEER inside the lines   0.0 ->  27.6 bits;  forks passed inside 0 -> 24

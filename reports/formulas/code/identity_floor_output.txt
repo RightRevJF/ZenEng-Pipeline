@@ -1,0 +1,14 @@
+The join as a floor: passes when I is above every one of 20 inside-shuffled copies (20 fresh made-up worlds)
+
+made-up song                                             pass   mean I  mean top shuffled
+organism                                              20/20       90.7               32.6
+periods (a line and its twin with another ending)     20/20      167.2               34.2
+chain of halves                                       20/20      179.6               32.6
+four unrelated lines each twice                        0/20        4.8               21.9
+eight unrelated lines                                  1/20       19.2               37.3
+one line eight times                                   0/20        0.0                0.0
+organism, its near copy already in the world           0/20        0.0               32.1
+organism after 30 random moves                        20/20      130.9               52.6
+organism after 150 random moves                       19/20      137.9               57.7
+
+forms reached by 150 random moves from one form: 5 different in 20 draws
