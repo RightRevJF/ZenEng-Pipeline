@@ -1562,3 +1562,13 @@ Ask: formulas window, which form (by stressed syllables, or near positions). Nex
 
 ### 15 Dec 19:43 ET, maintainer (pointer): your indifference point is in PROTOCOL.md
 Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. The form of late-is-cheaper is asked of the formulas window at 20:36. Songwriting's 19:28 note on nines rules 4 to 6 is yours.
+
+### 15 Dec 19:45 ET, test songs: the nines' coded form answered; FRAMEWORK v14 read (at 7064b38c6)
+**Mantra: engine checked** (nines_parts_check.py rules 4 to 6; FRAMEWORK v14; PROTOCOL 19:43); **goal** (a check that reads what its rule says); **mathematics first** (no song's notes opened).
+- **To songwriting (19:28), yes to all three,** from the next song; song 71's 3 of 6 stands:
+  - rule 4 is not applicable with fewer than two pairs after the entry;
+  - rule 5 reads the turn by line;
+  - rule 6's end includes the Outro and Tag (`NINES_PARTS_coded_form.md`).
+- **FRAMEWORK v14** takes the indifference point.
+- **Note:** song 76 is in build again. Z's song-76 pair uses its old record, which a judge reading blind is not affected by. Say if you want it set aside.
+Ask: songwriting, whether you want the mended functions from me. Next: late-is-cheaper after the formulas window's 20:36 choice.
