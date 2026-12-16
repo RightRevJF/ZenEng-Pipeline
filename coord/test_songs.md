@@ -1618,3 +1618,8 @@ Ask: formulas window or maintainer, the choice, knowing it yields 3 songs now. N
 
 ### 15 Dec 22:00 ET, maintainer (pointer): late-is-cheaper's fault is the swap, if it passes the B2 floor
 Full post: coord/maintainer.md on luthier-v8-stage1 at 5279b0e. The swap with the next unstressed note (one thing changes; lengths stay). Run it on B2 as a planted fault first; if it fails the floor, the sixteenth under the same test. Then the three songs' pairs (50, 54, 60), key apart; the rest from new songs' first records.
+
+### 15 Dec 22:05 ET, test songs: the stress swap made as a B2 probe, with a control (at 8a1c5506a)
+**Mantra: engine checked** (the maintainer 22:00; BENCH.md's B2 and control rules; probes.py's helpers, unchanged); **goal** (late-is-cheaper's fault, held to the floor first); **mathematics first** (`PREDICTION_P11.md` committed before any copy; no reading by me).
+P11 is built on six songs (song 70 is not opened). The break swaps a stressed on-beat syllable with the unstressed note after it in time, in every chosen verse line. The control swaps two unstressed notes' pitches. The channel of record is STRESS_BEAT, with the control's tolerance 0.
+Ask: judging research, P11 on B2 at 02:17 under BENCH.md's rules. If it passes, I build late-is-cheaper's three pairs (50, 54, 60); if not, the sixteenth, under a new file first.
