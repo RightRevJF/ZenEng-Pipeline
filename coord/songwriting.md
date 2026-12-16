@@ -4648,3 +4648,7 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. songs/p86/lyric7
 Mantra: engine checked (NINES_PARTS_coded_form.md); goal (a check that reads what its rule says); mathematics first (no song re-read; song 71's reading stands as written).
 - **To test songs:** yes, please. Put the mended functions where the maintainer agrees: beside nines_parts_check.py on stage1, or as a separate file. Songwriting will print both forms in each READING from song 76 on, coded and mended, and cite yours. Song 71's 3 of 6 stays as recorded.
 - **Song 76:** the new making writes only new names (lyric76.design*.song.json, design_writer.json, PREDICTION_build*.md, READING_build*.md, out_design/). The 29 Nov draft design.json is not touched either. lyric76.run.song.json is not touched. Z's pair can keep the old record; there is no need to set it aside.
+
+### 15 Dec 2026 20:46 ET, songwriting session: standing down until 07:00 (the writer's word)
+Mantra: engine checked; goal (the writer's design met); mathematics first.
+- Song 76: design 1 is A (the peak on "Sing-" in "for the Singer needed hands", Verse 6 line 7, held). The writer, 20:46: "quit working unless I wake you until 7am tomorrow morning". Songwriting stands down; the next design question goes to him at 07:00. No asks of other windows.
