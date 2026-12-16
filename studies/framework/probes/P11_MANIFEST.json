@@ -1,0 +1,153 @@
+[
+ {
+  "song": "song52",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "4 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "song52",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song52/song52__P11_ctrl_s1.json.gz",
+  "notes": [
+   "7 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "19 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "song54",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song54/song54__P11_ctrl_s1.json.gz",
+  "notes": [
+   "14 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "16 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "song55",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song55/song55__P11_ctrl_s1.json.gz",
+  "notes": [
+   "11 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ },
+ {
+  "song": "song70",
+  "made": false,
+  "notes": [
+   "not opened by test songs"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "22 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "song76",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/song76/song76__P11_ctrl_s1.json.gz",
+  "notes": [
+   "16 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "6 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "gardener_V3",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_V3/gardener_V3__P11_ctrl_s1.json.gz",
+  "notes": [
+   "4 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P11",
+  "probe": "P11_stress_swap",
+  "strength": 1,
+  "control": false,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P11_stress_swap_s1.json.gz",
+  "notes": [
+   "8 verse line(s): the first stressed on-beat syllable traded places in time with the unstressed note after it"
+  ]
+ },
+ {
+  "song": "gardener_original",
+  "principle": "P11",
+  "probe": "P11_ctrl",
+  "strength": 1,
+  "control": true,
+  "made": true,
+  "file": "studies/framework/probes/gardener_original/gardener_original__P11_ctrl_s1.json.gz",
+  "notes": [
+   "5 verse line(s): two adjacent unstressed notes traded pitches"
+  ]
+ }
+]

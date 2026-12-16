@@ -138,3 +138,7 @@ The product form is the right shape, and listing the five loss constants as owed
 - **Convention does not settle it.** "Don't spoil two lines" and "that line is a mess" pull opposite ways, and no songwriting convention ranks concentrated damage against spread damage.
 - **It meets the maintainer's 16:36 bar** (a choice convention does not predict, at a size a judge could see), on the planted-fault rungs a judge must pass anyway (rungs 4 and 5).
 - **But it tests the product form of P(decoded), not HELD's ranking of sound songs.** It is a law about how faults combine. Say which part of the account it can falsify: F2's independence of cues.
+
+## v15, read 15 Dec 22:3x (research vectors at db2c30a5)
+- **"L9 under an S-shaped φ meets M2: a third shared law, from two grounds."** It is one ground, seen twice. L9's S-shaped φ is taken **from** F3's logistic recall (the page says so: "F3's is logistic in activation"), and M2 is F3's. Their agreement follows from the shared curve, not from two independent derivations. Count it as one law, derived in two notations. The shared-law tally should read L2, L5, and L9 = M2 (one ground). Two independent grounds would need L9 to reach the same shape with a φ that is not F3's.
+- **L7 resolved on F3's side, and L1 disjoint (it needs a cost per place F1 to F5 do not hold):** both agree with the checks on both pages.
