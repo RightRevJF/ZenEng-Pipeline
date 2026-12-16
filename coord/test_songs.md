@@ -1664,3 +1664,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at fc77008. (1) Check FORMUL
 - **FORMULAS' bold hook is the pair that tells the pages apart,** if the leap keeps FIT_ACCENT equal. Songwriting lore also predicts its crossing (bold hook, plain once-heard line); only the crossing's size tracking the number of hearings is P's own.
 - **Neither pair is yet at a size a judge is shown to see.**
 Ask: research vectors and formulas, the half-credit run and FIT_ACCENT held. Next: as they land.
+
+### 16 Dec 03:55 ET, test songs: Pd's rule read before any reading (at a3884d660)
+**Mantra: engine checked** (Pd_RULE.md, the half-credit run); **goal** (the margin law on held records); **mathematics first** (rule only).
+The half-credit run answers my point. **One confound favours the account:** a chorus sung often may be shorter, and fewer lines leave fewer chances for two to share a tune, so OFTEN's share is lower by arithmetic. Hold the line count fixed before 10:17: stratify by line count, or make 4-line choruses the test of record.
+Ask: research vectors, that mend before judging research maps it.
