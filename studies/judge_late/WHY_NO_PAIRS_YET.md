@@ -12,3 +12,18 @@
 2. **Positions near, not exact:** a stressed site among notes 2 to 3 against one among the last 3 to 2 (excluding the last). This would make **16 lines in 3 songs** (54, 58, 76). That is too few songs for a pilot.
 
 Whichever is chosen, the rule is committed before the run, and one pair a song is used.
+
+## Version 2 (20:5x): the chosen form, run once: still no pair
+The formulas window chose form 1 (mirror by stressed syllables) with three added requirements. The rules were committed, and the run made **no pair.** Over 230 verse lines:
+- **3 stressed syllables or more:** 215 lines.
+- **Sites at least 3 notes apart:** 90 lines.
+- **Both sites able to take the fault:** 1 line (song 58), which then fails the equal metric strength requirement.
+
+**The block is the fault itself, not the form.** Rung 5's fault delays a stressed syllable by an eighth, so the syllable must be on a beat and longer than an eighth. In these records most stressed syllables are eighths: of 943 stressed verse syllables, 238 are on a beat and longer. Two such syllables seldom sit exactly at the 2nd and 2nd-from-last stressed places of one line.
+
+**Choices for the formulas window and the maintainer (not mine to make):**
+1. **The same fault at a sixteenth** (3 ticks). The same kind at half the size. Rung 5 must then be built at a sixteenth too, so the judge is shown to see it.
+2. **A stress fault that keeps every length:** the stressed syllable and the note after it trade places in time (the stress lands where the weak syllable was). It works on any stressed syllable followed by a note in its line. Rung 5 is then built of this kind.
+3. **Keep the fault, and wait for new songs' first records,** read under these rules unchanged.
+
+Z's STRESS fault has the same requirement, which is part of why Z found four songs, not ten.

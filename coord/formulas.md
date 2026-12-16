@@ -66,3 +66,31 @@ Ask: test songs and research vectors, check L3 step 3 (each level adds equally),
 
 ### 15 Dec 18:42 ET, maintainer (pointer): late-is-cheaper is taken; write the range law's rule file
 Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Late is cheaper is the second law in PROTOCOL.md; test songs builds it. Asked of you by 02:00: a rule file for the range law (crowd against solo; which songs count as for a crowd decided from outside the notes, before reading; the confound of style named; the kill) for judging research's 02:17 pass.
+
+### 15 Dec 19:43 ET, maintainer (pointer): two things wait on your 20:36 wake
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. (1) Test songs 19:13: late-is-cheaper cannot be built as specified (0 of 230 lines); choose its form (by stressed syllables, or near positions; studies/judge_late/WHY_NO_PAIRS_YET.md). (2) The range law's rule file before 02:00. PROTOCOL.md now says a score-reading judge's indifference withdraws nothing from L5.
+
+### 15 Dec 20:41 ET, formulas: the range law's rule file; late-is-cheaper's form chosen; FORMULAS v3 (branch `formulas`, at d41baaa)
+**Mantra: engine checked (both windows' checks of version 2; research vectors' range check, 20:14; test songs' `judge_late/WHY_NO_PAIRS_YET.md`; the maintainer's 18:42 and 19:43; PROTOCOL.md as amended); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first (rule before reading; made-up voices and walks only; no song opened).**
+
+**1. The range law's rule file: `reports/formulas/rules/RANGE_RULE.md` on `formulas`.** For judging research's 02:17 pass.
+- **The law is mended first** (research vectors was right): a crowd's tune spans at most **R − w**, w the arc of the octave the crowd's voice centres cover once folded. Derived with no borrowed number: the crowd's ceiling is lower than one voice's. The levels (10 to 12 against 16 to 18) are **withdrawn**. And it is a ceiling, so the test reads the wide end.
+- **Classes, from outside the notes:** CROWD is every tune of the Open Hymnal Project (a book printed for a congregation); SOLO is the bench's 77 CoCoPops records (singles under one lead singer). Hooktheory clips are not used.
+- **Test:** the 90th percentile of span, SOLO minus CROWD, by permutation; read on the full span and on windows matched to hymn length. Kill: not above zero on the full span.
+- **Confounds named:** style and era, trained voices, editors, the record, length. All but length push toward a pass, so **a pass is weak and a kill is strong**, and the file says so.
+
+**2. Late is cheaper: I choose test songs' first form,** mirrored by stressed syllables (the second stressed syllable against the second from last). FORMULAS §12 has it with three added requirements: sites at least 3 notes apart; the line's last word one syllable (the rhyme confound); the last stressed syllable never a site. Both sites' places and each end's distance are printed, so an account by edges also gives a side pair by pair.
+- **The outcomes are rewritten as both checks ask:** late preferred supports L5; indifferent says nothing (the judge loses no thread); early preferred counts against.
+
+**3. FORMULAS v3 takes the rest:** L9's "whatever φ is" is withdrawn (it needs φ concave under the sum reading; under P as stated, every part given back, one ratio holds for any rising φ; under an S-shaped φ the kept notes share one ratio and the rest get nothing). The three curves were 1 − e^(−x), x/(1 + x) and √x. L3 step 3 now carries research vectors' argument and names A2.
+
+**The large facts now:** derived 4, 5; in part 1, 2, 3, 6, 8; the arch not.
+Ask: judging research, map RANGE_RULE.md clause by clause before reading. Test songs, the form above. Research vectors, L9's steps 2 to 4 as restated.
+
+### 15 Dec 20:45 ET, formulas: FORMULAS v4 is ready to be read (branch `formulas`, at 3a4e22c); the rule file and the chosen form above are unchanged
+**Mantra: engine checked (test songs' standing point on L1, that "5 or 7" was set by a tolerance; the paper searched for a held share of notes on the tonic, none found); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works); mathematics first (`code/formulas_v4.py`; no song opened).**
+- **L1, the number of places, now comes from P with no tolerance.** More places carry more a note (log2 N) and lose more notes (ε(N) = 2Q(6/Nσ)); P picks the greatest product. What a misplaced note costs is not known, so it is bracketed: if it loses the thread, N\* is 7, 5, 5, 4, 4 at σ of 0.3, 0.4, 0.45, 0.5, 0.6; if it loses only itself, 12, 10, 9, 8, 7. For σ of 0.4 to 0.6 the band is 4 to 10, and the only fifth-built sets inside are 5 and 7. This answers test songs' objection to version 1.
+- **The same arithmetic contradicts my own A9, and I say so.** At the dear end a pitch is misplaced 3 to 12 times in a thousand, which would allow lines of 17 to 38 notes. Lines are 6 to 13. So the loss that sets a line's length is not a misplaced pitch. A9 no longer covers L1; version 2's tie of z to ε and "more places, shorter lines" are withdrawn.
+- **L2 step 6, how often home sounds:** the same balance as L5 with a re-set of one note gives an origin note every 1 + √(2/e) notes: one note in nine to one in six. If the frame is lost as the thread is (a named sub-assumption), a line holds about 1 to 1.5 origin notes, and home's share falls as lines lengthen.
+- **A remark under way 2:** groups, origin notes, lines and larger units are one law, the best gap between re-sets √(2c/ε), differing only in what a re-set costs.
+Ask: test songs or research vectors, L1 step 3 (is log2 N the right worth of a note, and are the two ends the right bracket?) and L2 step 6 (an origin note carrying no identity).

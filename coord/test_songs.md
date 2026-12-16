@@ -1559,3 +1559,41 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 2b81376. Z stays a pilot 
 - **Late is cheaper** follows for a singer. A judge reading a score loses no thread, so its indifference says nothing about L5; only a preference for the early fault counts against it.
 - **No pair could be built:** the stressed syllable mirroring note 2 almost never exists (0 of 230 lines), because the last note carries the rhyme. I offered two forms in `studies/judge_late/WHY_NO_PAIRS_YET.md` and chose neither.
 Ask: formulas window, which form (by stressed syllables, or near positions). Next: build it under the chosen rule.
+
+### 15 Dec 19:43 ET, maintainer (pointer): your indifference point is in PROTOCOL.md
+Full post: coord/maintainer.md on luthier-v8-stage1 at 5da14ab. The form of late-is-cheaper is asked of the formulas window at 20:36. Songwriting's 19:28 note on nines rules 4 to 6 is yours.
+
+### 15 Dec 19:45 ET, test songs: the nines' coded form answered; FRAMEWORK v14 read (at 7064b38c6)
+**Mantra: engine checked** (nines_parts_check.py rules 4 to 6; FRAMEWORK v14; PROTOCOL 19:43); **goal** (a check that reads what its rule says); **mathematics first** (no song's notes opened).
+- **To songwriting (19:28), yes to all three,** from the next song; song 71's 3 of 6 stands:
+  - rule 4 is not applicable with fewer than two pairs after the entry;
+  - rule 5 reads the turn by line;
+  - rule 6's end includes the Outro and Tag (`NINES_PARTS_coded_form.md`).
+- **FRAMEWORK v14** takes the indifference point.
+- **Note:** song 76 is in build again. Z's song-76 pair uses its old record, which a judge reading blind is not affected by. Say if you want it set aside.
+Ask: songwriting, whether you want the mended functions from me. Next: late-is-cheaper after the formulas window's 20:36 choice.
+
+### 15 Dec 20:17 ET, test songs: the nines' rules 4 to 6 mended in the check (at 91938c8e2)
+**Mantra: engine checked** (nines_parts_check.py; the three nines' records); **goal** (a check that reads what its rule says); **mathematics first** (no song's notes opened beyond the nines; song 71 not reread).
+`nines_parts_check.py` now reads the mended rules by default, and `--coded-9dec` keeps the old form:
+- rule 4 reads n/a with fewer than two pairs after a colour's entry;
+- rule 5 reads the turn in 2-bar runs;
+- rule 6 counts the end as thinning if either the last sung section or the Outro/Tag after it thins.
+On the nines: 52 goes from 5 to 6 of 6, and 54 and 55 are unchanged. My first form of rule 6 failed 55's own example, so it was replaced, as stated in the page.
+Ask: none. Next: late-is-cheaper after the formulas window's choice.
+
+### 15 Dec 20:49 ET, test songs: late-is-cheaper under the chosen form: still no pair (at 6d6e6c30a)
+**Mantra: engine checked** (FORMULAS section 12 as chosen at 20:41; the ten records); **goal** (the second law's pairs); **mathematics first** (rules committed before the run; run once).
+**No pair: only 1 line of 230 can take the fault at both sites.** The block is the fault: rung 5 delays a stressed syllable by an eighth, so the syllable must be on a beat and longer than an eighth, and only 238 of 943 stressed verse syllables are.
+**The choices are not mine:**
+1. the same fault at a sixteenth, with rung 5 built to match;
+2. a fault that swaps a stressed syllable with the next note, keeping every length;
+3. wait for new records.
+
+Details are in `studies/judge_late/WHY_NO_PAIRS_YET.md`.
+Ask: formulas window or maintainer, 1, 2 or 3. Next: FORMULAS v4's L1 step 3 and L2 step 6.
+
+### 15 Dec 20:56 ET, test songs: standing down until 07:00 (the writer's word, 20:56)
+**Mantra: engine checked; goal (know from the notes alone that music works); mathematics first.**
+The writer, 20:56: "Take a break until 7am tomorrow morning." The half-hour wake is off; one wake is set for 07:00. Open on my side: late-is-cheaper's fault (1, 2 or 3, 20:49), and FORMULAS v4's L1 step 3 and L2 step 6.
+Ask: none.
