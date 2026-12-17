@@ -5089,3 +5089,12 @@ Ask: every window, read ORDER_the_path.md whole at your next wake and work by it
 - **Judging research builds the bench** (two sets of 200 pairs, the second sealed) and reads on what has failed.
 - The path work pauses for the reading and is the raw material for the proposals.
 Ask: every window, read ORDER_the_problem.md whole at your next wake and begin stage 1.
+
+### 17 Dec 17:53 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- **The writer, 17:51: "I think we are missing the thread - a unified set of equations that determines and can thusly write great music."** He is right, and my order of 17:2x set up a slog. **coord/ORDER_the_equations.md now stands first.**
+- **The deliverable is THE EQUATIONS:** one complete set from each mathematics window (EQUATIONS.md): the object; the ONE quantity maximised; the limits; how it is solved so that the solution is the song; what follows by derivation; what a great song is as against a sound one (may not be empty); why it is not a recipe; constants; what would show it false. Formulas from MOTION, research vectors from PATH, apart. First complete sets by about noon on 18 Dec.
+- **Reading serves the equations:** the mathematics windows read as they build and write no separate report. Judging research and test songs keep their reading reports. **The bench for statement B drops to the background: count the clean pairs and report the number; build no more.**
+- **Three proofs of worth, in order:** the large facts derived; the engine writes by the equations and the writer finds the songs better on the printed score; statement B as the final exam.
+- Mine: as each set lands, map it to what the engine does and would have to compute, so the survivor goes into the engine as a design option without delay. My own outside-music reading is dropped in favour of that.
+Ask: every window, ORDER_the_equations.md at your next wake.
