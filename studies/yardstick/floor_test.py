@@ -44,7 +44,7 @@ def _one(song, moves, rng):
     return song
 
 
-def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N_SEEDS, walk=500, n_copies=20, n_fresh=200, verbose=True):
+def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N_SEEDS, walk=500, n_copies=20, n_fresh=200, verbose=True, n_room=200, n_fresh4=400, max_tries=20_000):
     seeds, s = [], 0
     while len(seeds) < n_seeds:
         x = CT.GEN(CT.GEN_SEED + s); s += 1
@@ -69,15 +69,15 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
     room = []
     for i, x in enumerate(seeds):
         r = random.Random(7_000_000 + i); ok = 0
-        for _ in range(200):
+        for _ in range(n_room):
             y = r.choice(moves)(x, r); ok += (y is not None and G(y) and PASSES(y, others(i)))
-        room.append(ok / 200)
+        room.append(ok / n_room)
     room_ok = bool(np.median(room) >= 0.25 and np.mean([v >= 0.10 for v in room]) >= 0.75)
     starts, ends, accepted = [], [], []
     for i, x in enumerate(seeds):
         if not seed_pass[i]: continue
         r = random.Random(6_000_000 + i); cur, acc, tries = x, 0, 0
-        while acc < walk and tries < 20_000:
+        while acc < walk and tries < max_tries:
             tries += 1; y = r.choice(moves)(cur, r)
             if y is None or not G(y) or not PASSES(y, others(i)): continue
             cur, acc = y, acc + 1
@@ -114,7 +114,7 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
     marks["5 no template wins, length held (at most 1 of 5 rho >= 0.3)"] = sum(r >= 0.3 for r in rhos_len) <= 1
     # mark 4' (amendment 18:2x): pass share by the generator's section form and by quarter of returning lines
     fresh4, f4 = [], 0
-    while len(fresh4) < 400:
+    while len(fresh4) < n_fresh4:
         x = CT.GEN(60_000_000 + f4); f4 += 1
         if G(x): fresh4.append(x)
     p4 = np.array([bool(PASSES(x, seeds)) for x in fresh4], float); overall = float(p4.mean())
@@ -159,4 +159,5 @@ if __name__ == "__main__":
     elif sys.argv[1:2] == ["--floor"]:
         spec = importlib.util.spec_from_file_location("fm", sys.argv[2]); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         run(m.PASSES, getattr(m, "G", CT.default_G), getattr(m, "MOVES", CT.DEFAULT_MOVES), getattr(m, "SCORE", None), n_seeds=getattr(m, "N_SEEDS", CT.N_SEEDS),
-            walk=getattr(m, "WALK", 500))
+            walk=getattr(m, "WALK", 500), n_copies=getattr(m, "N_COPIES", 20), n_fresh=getattr(m, "N_FRESH", 200),
+            n_room=getattr(m, "N_ROOM", 200), n_fresh4=getattr(m, "N_FRESH4", 400), max_tries=getattr(m, "MAX_TRIES", 20_000))

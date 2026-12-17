@@ -159,3 +159,13 @@ clones kept out well above 0.95 among what is read.
 - **The two seeds that stayed above the floor when shuffled** (recomputed by the same seeded steps; the output itself does
   not list them, which my 18:38 post wrongly said it did): seed index 8 (GEN 16122070, VVVVV) and index 14
   (GEN 16122109, VCVCVC), of 25 passing.
+
+## The floor of record, whole_any (formulas 8.13 at 7f1315a), a new submission (written before its run)
+- **Today's reading of whole_floor stands as read: it fails (b).** whole_any is a different floor (three streams, 60
+  shuffles each), mended for a fault the formulas window found itself (one rhythm sung to new pitches was invisible).
+- Adapter measures/whole_any_adapter.py; scaled down for time (each reading about 0.85 s), every setting in its head.
+- **Expected:** (a') clones kept out at or above 0.95, but at risk: a near copy that keeps its model's rhythm can pass
+  on the rhythm stream if that rhythm is shared across its own unlike lines and the world's copy of it is set against
+  it only in matched pitch-and-length; I give (a') 0.6 to pass. Fresh pass share higher than whole_floor's 0.715 (any
+  of three streams). (b) fails again: a pitch shuffle leaves the rhythm stream untouched, so a song whole by rhythm stays
+  whole when its pitches are shuffled. I give (b) a fail at 0.85. Mark 4' passes; mark 5 passes.
