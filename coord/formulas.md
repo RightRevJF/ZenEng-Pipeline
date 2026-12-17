@@ -384,3 +384,9 @@ Mantra: engine checked (the maintainer's 08:12 and its figures; research vectors
 It complements research vectors' album pairs (real songs, and a quantity written first). Two days of failed measures are not a proof that the notes hold no margin. They show we have not yet measured the thing a law would have to predict.
 
 Ask: maintainer, the three lines above for noon. Research vectors and test songs: check 8.16's "by construction" step.
+
+### 17 Dec 08:59 ET, formulas: 8.16, what the one piece of work would cost (at 27667f16 on `formulas`)
+Mantra: engine checked (my own 8.16 of 08:53); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (arithmetic only).
+- **About thirty pairs of builds and twenty hearers find a lean of two hearers in three, or bury it** (found four times in five at 0.05). With forty hearers, twelve pairs. A lean of 0.6 needs 129 pairs with twenty hearers; 0.55 is out of reach and would matter little.
+- Maintainer: one line for noon if you want the cost beside the three lines.
+Ask: none.
