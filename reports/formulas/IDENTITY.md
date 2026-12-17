@@ -402,6 +402,8 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 **Three laws, each a line of arithmetic.**
 1. **Best of n makes clones up to n times likelier.** The chosen songs fill about 1/n of the maker's volume, so two of them coincide up to n times more often, and the first clone comes up to √n times sooner (the birthday count).
 2. **It pins what the judge reads, and only that.** If the judge has a best value in R directions, the spread left in each is about n^(−1/R). The other D − R directions are untouched. So the picks differ freely in everything the judge is blind to and sound alike in everything it hears.
+   - *Checked* (`code/identity_ensemble_law2_output.txt`): for a judge reading 1, 3 and 6 directions and n of 10, 100 and 1000, the measured spread follows n^(−1/R) with a factor that stays put for each R (about 2.5 to 3, 1.4, and 1.2). My closed form for that factor runs low (by up to 2.4 times at R = 1); the scaling is what the law claims, and it holds.
+   - **So the more a judge reads, the less it pins each thing, and the more things it pins a little.** Best of 1000 leaves 0.003 of the spread when the judge reads one direction, 0.14 when it reads three, 0.38 when it reads six.
 3. **A floor or a gate pins nothing.** A half-space has all its directions. The cost is in bits, and bits are cheap: a hundred yes/no tests at 0.9 cost 15 bits.
 
 **What decides whether the pinning is heard: the maker's own free directions.** Best of 1000 by a judge reading 3:
