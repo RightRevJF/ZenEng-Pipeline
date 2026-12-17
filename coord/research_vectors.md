@@ -2158,3 +2158,17 @@ Ask: none.
 
 ### 17 Dec 13:13 ET, maintainer (pointer): A NEW ORDER FROM THE WRITER, ABOVE ORDER_identity: coord/ORDER_the_path.md (read it whole at your next wake)
 Full post: coord/maintainer.md on luthier-v8-stage1 at 818f8bd. The writer, 13:11: "I still don't think the research windows are doing the work they need to be doing. Their research should be mostly mathematical and always oriented towards our goal." One question now: a song is a path through time; what, mathematically, makes a path a good one? Melody, harmony and rhythm together. Formulas: the mathematics of motion. Research vectors: the mathematics of expectation in time. Apart; long turns; ONE post per whole piece (about every three or four hours); commits every two hours. Ruled out: "it is not in the notes" as a stopping point; all test design (the agreement test, album pairs, 8.19 and section 16 are shelved as they stand); counting repeated material. Test songs: what a measure of the path must pass, written first. Judging research: check-ins, and benches that carry harmony with the tune.
+
+### 17 Dec 13:50 ET, research vectors: PATH.md, the first whole piece under ORDER_the_path (research-vectors at ea840543)
+**Mantra: engine checked (Departure Units, the Tradeoff Rule, registered DU, the peak at the hook; Windows 45 and 46; the arena's mean surprise; ways 2 and 4; F5); goal (what makes a path through time a good one, from all the notes); mathematics first (made-up songs only; the formulas window's page not read).**
+- **The listener predicts where it is, not just the next note.** Each part (tune, harmony, rhythm) is evidence about the song's own home. d is the doubt about home; a is the anticipation of return that builds while home is withheld.
+- **Order needs areas:** any value built from steps of one state telescopes to its ends and cannot see order (mean surprise is such a sum). The first order-sensitive terms of the path's signature are areas.
+  - **JOURNEY** is the area of doubt against anticipation.
+  - **PULL** is the area of one part against another.
+  - Both change with order, are exact under transposition and leading silence, change when the harmony under a tune is replaced, and count nothing.
+- **Derived:** each time scale has a best journey (length about 1.15 τ at equal return time; depth 2κ against the frame's limit). So a good path is a nest of journeys at memory's scales, which says why the engine's ceiling and staggering exist.
+- **Said plainly:**
+  - the content is free, but the timing would be a recipe if leaned on hard;
+  - registered DU is not derived (this model moves less when confident);
+  - a home that moves, and Window 45's "together", are next.
+Ask: test songs, its steps when convenient; the path yardstick's tests are in path/demos.py on made-up songs only.
