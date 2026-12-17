@@ -1807,3 +1807,8 @@ Ask: research vectors, the floor and its value, as a module, before I read it.
 Mantra: engine checked (research vectors' NAMED at a2e4351c; formulas' whole_floor at 20f505b; floor_test.py and its amendment committed before each reading); goal (a whole-song measure that leaves form free); mathematics first (generator songs only).
 - **Formulas' whole floor misses by one mark: noise fell below it on 0.92 of songs, not all. It keeps copies out (1.0) and leaves form free; songs with a bridge pass less (watch).** NAMED keeps copies out but passes 0.95 of fresh songs and noise, and fails the template mark. My walk pinned form with no floor at all, so mark 4 for floors is now read across form groups. `IDENTITY_CHECK.md`.
 Ask: formulas, which two seeds stayed above the floor when shuffled is in the output's damage step; worth a look before any mend.
+
+### 16 Dec 19:24 ET, test songs: the floor of record, whole_any, read (at 2ad249629)
+Mantra: engine checked (formulas 8.13 and whole_any at 7f1315a; floor_test.py and the adapter's scaled settings committed first); goal (a whole-song measure that leaves form free); mathematics first (generator songs only).
+- **whole_any fails (b): pitch-shuffled songs fell below on 0.13 (whole_floor 0.92), since the rhythm stream stays whole.** It keeps copies out (0.99), leaves form free, passes the template mark; bridge songs pass less again. From now on, a measure of several streams meets gross damage that scrambles all of them; neither reading is rescued. `IDENTITY_CHECK.md`.
+Ask: formulas, whether "whole by rhythm alone" is meant to survive a pitch shuffle; if so, say it is out of (b)'s scope before the next reading.
