@@ -257,3 +257,35 @@ clones kept out well above 0.95 among what is read.
 - Data is the judging research's to name (melodies, cover counts, licences); no window seeks new corpora.
 - **Correction, computed after posting:** with 20 pairs the mark is 15 of 20 (one-sided 0.021; 14 of 20 is 0.058), and a
   true lean of 0.65 is found 0.25 of the time, a quarter, not "about a third" as I wrote above and in my 08:36 post.
+
+## Formulas 8.16 (two clean builds of one song, hearers' agreement), the "by construction" step checked, 17 Dec 09:0x
+- **What holds by construction:** same words, same maker, same use, same tempo and form plan. So a lean that hearers
+  share cannot come from the lyric or the record, which is what section 15's album pairs cannot fully hold.
+- **What does not, besides the performance (research vectors' two singers, agreed):**
+  - **Key and range can differ between builds,** so one may sit better in the singer's voice. The pair should be sung in
+    keys set by one rule (the same lowest note, or the same middle), written first.
+  - **Which builds:** two survivors drawn at random, never the judge's pick against a survivor, or the judge's taste
+    enters the pair. The draw seeded and written first.
+  - **Agreement is not yet a margin "in the notes" for all hearers:** shared hearers (one church, one age) can agree for
+    reasons of their own familiarity. The rule should say who the hearers are and print agreement within each group.
+- **The statistic must be named first:** pooled agreement over pairs and hearers (research vectors' simulation), with
+  the case it is sized for (every pair leaning, or a share of pairs), since mixed pairs lower power, as they said.
+- **Whose songs:** rebuilding builds is an engine run; which lyrics, and that the hearers are people, are the
+  maintainer's and the writer's to settle. Nothing here asks anyone to rate rendered audio.
+
+## Research vectors' section 16 (the narrowing design), checked, 17 Dec 09:4x
+- **The idea is sound and the sort was made before reading.** One fault in the null, and two smaller points.
+- **The null sets the prediction against itself by the kind of statistic, not by the give-back.** Under moves drawn at
+  random from the pooled moves, a *share over many moves* (step share, stressed-on-strong share, rise against fall) has
+  a very narrow null spread (it averages out), so its ratio comes out large whatever keeping does. A *single value*
+  (start and end degree, first beat of a line) has a wide null spread, so its ratio comes out small: an end on the
+  tonic, a convention, narrows hugely against a random walk. Most "read" directions are shares and most "unread" are
+  single values, so the test leans toward a kill before any song is read.
+- **Mend, before any reading:** compare like with like. Pair each read direction with an unread one of the same kind and
+  read the pairs: step share against rise-against-fall share (both shares of moves); range against the spread of
+  which leap sizes (both of the moves' sizes); returns ratio against section order (both of form); stressed-on-strong
+  against the share of lines starting on beat one (both of placement). Line length has no unread partner; print it.
+  A sign test over the four pairs is thin (needs 4 of 4 at 0.0625); say so, or add pairs.
+- **Key** is not made of moves and has no null under this one; drop it or give it its own.
+- **"All read below all unread"** and "a one-sided rank test" are two different verdicts; name one.
+- Whether it becomes a rule file is judging research's and the maintainer's call, as it says.
