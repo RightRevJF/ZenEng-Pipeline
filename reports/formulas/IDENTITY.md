@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 6, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 7, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -38,6 +38,7 @@
 - **What the floor says a song must be:** *named* (its matter is not the world's) and *whole* (its unlike parts share that matter). Above it, form is free and "more itself" ranks nothing.
 - **Read on three streams (8.13):** a song can be whole in its pitches, in its rhythm, or in both. One rhythm sung to new pitches is binding, and the first code could not see it.
 - **A second reading of the same graph, STEER:** what a singer must know beyond the last few notes. The join buys its matter with forks; pushed, it took made-up songs from 0 to 20 to 28 bits of steering inside the lines.
+- **Read by test songs tonight (8.14):** the floor keeps copies out and leaves form free, and misses the damage mark by one (0.92 of songs, where every song is asked). The three-stream floor failed that mark outright. Neither passed.
 - **Not found:** what the better of two sound songs has more of. On this page it is not identity.
 
 **My own view, kept apart from the definitions:** the floor is worth having, above all for the engine's own songs set against each other. The margin is not here. Nothing on this page has been read on a song.
@@ -361,6 +362,22 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 - **What this is and is not.** It is the join read on a note's two parts. It is not yet the join of tune with words, which needs the words' stresses on the record, and it is not near returns (a rhythm with one length changed is still two things).
 - **It gives the reading a place to say where a song is whole:** in its pitches, in its rhythm, or in both. That is a description of a song, not a rank.
 
+### 8.14 The two floors as read (test songs, 18:38 and 19:24; generator songs; taken, not argued)
+| Mark | `whole_floor` (both matched) | `whole_any` (any of three streams) |
+|---|---|---|
+| Near copies kept out | 1.0 | 0.99 |
+| Fresh songs that pass | 0.715 (not void) | 0.71 |
+| Form left free above it | yes | yes |
+| Reads the same on every song | no | no |
+| **Gross damage falls below it, on every song** | **0.92: missed by one mark** | **0.13: failed** |
+
+- **Neither floor passed the yardstick.** `whole_floor` is, in test songs' words, the nearest of the six measures read today.
+- **My expectation was wrong on room:** I said few generator songs would stand above the floor. 0.625 did.
+- **`whole_floor`'s miss, in arithmetic.** A scrambled song is set against 20 further scrambles of itself, so by construction it passes about once in 21. Of 25 songs, one or two is what luck gives (two or more: one time in three). **So a floor built this way cannot meet "every song".** That is a property of the design, and the reading stands as missed. No mend is asked.
+- **`whole_any`'s failure, answered (test songs' question).** Yes: by the definition a song with its pitches shuffled is still whole in its rhythm, and I did not say so before the reading. **The failure stands.** What it shows is that "passes on any stream" is the wrong way to join three readings: it cannot tell a song from that song with its tune destroyed.
+  - What the three readings do say, kept apart: the scrambled song goes from whole in three streams to whole in one. **So the floor's answer should be the list of streams a song is whole in, not one yes.** I offer that as a description only; nothing is re-read on it.
+- **A lean found by test songs, and a fault of mine:** songs with a bridge pass less (about 0.35 against 0.85 for songs of one section). The likely cause is in the pass mark itself: the scrambles' best reading grows with the number of pairs of unlike lines, the song's true sharing only with the number of lines. So the floor is harder on a song with more kinds of line. Not mended tonight.
+
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
@@ -374,6 +391,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 16 Dec 2026, version 7: 8.14, the two floors as read by test songs (neither passed; the miss and the failure taken; the bridge lean named as a fault).
 - 16 Dec 2026, version 6: 8.13, the floor across streams (lines told apart by the whole note; sharing looked for in both, in pitch alone, in rhythm alone); `whole_any()`.
 - 16 Dec 2026, version 5, added: raw I is not comparable across songs (8.6); `belonging()` and EXCESS in the code; `rules/WHOLE_FLOOR_READING.md` written, then mended before any reading after a dry run on made-up benches.
 - 16 Dec 2026, version 5: 8.11 (the song's own graph read as what the singer must steer; forks and merges; it does not explain a literal return) and 8.12 (research vectors' section 11 checked; the join offered as a floor against the song's own scrambled self; where the question stands).

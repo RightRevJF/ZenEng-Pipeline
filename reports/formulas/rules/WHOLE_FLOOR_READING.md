@@ -17,6 +17,10 @@ The code matched exact stretches of pitch and length together, so one rhythm sun
 - **Reading D's verdict of record is now over the three streams**, at 0.05 ÷ 3 each: **not killed if the share is above one half on at least one stream; killed if on none.** The three shares are printed apart, and which stream carried it is part of the answer.
 - **The floor of record for a real record is `whole_any()`**: a pass on any stream, 60 scrambles each.
 
+## Added 16 Dec 20:3x, still before any reading: what test songs' readings change here
+- On generator songs `whole_any` could not tell a song from that song with its pitches shuffled (IDENTITY.md 8.14). **So reading B is to be read stream by stream and printed as three rows; "passes on any stream" is not to be used as the floor in B.** A random-pitch copy is expected to fall on the both and pitch streams and is not expected to fall on the rhythm stream, and that row is printed and not judged.
+- Readings A, C and D stand as written.
+
 ## What is read
 - **Code:** `reports/formulas/code/identity_own_bound.py` at the commit that carries this file. `code/whole_floor_dry.py` holds the making of a near copy and a transplant, to be used as written.
   - `whole_floor(lines, world)` returns `PASS` (I above every one of 20 seeded copies with pitches shuffled inside each line), `I`, and `EXCESS` (I less the mean of those 20).
