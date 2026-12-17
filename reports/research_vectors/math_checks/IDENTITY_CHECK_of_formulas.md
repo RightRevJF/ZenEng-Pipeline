@@ -59,3 +59,21 @@ Read after our own version 1 was posted (b03213c7), as ORDER_identity asks. Made
 **Law 3 (with 4 free directions 0.74 of pairs are the same song; with 20, none): holds as arithmetic.** It rests on "the same song" being a fixed distance (1.6) while typical distances grow as √D, so it is a statement about a fixed threshold. That is the right reading if the same song is judged in absolute terms, and it should be said.
 
 **Agreement with our section 11 (as found):** pushing an unbounded measure to its top is the limit of infinitely many bits, so it pins every direction it reads. Their law and our five clone-test failures are the same fact. Our graded V this morning stopped within five steps, which in these terms spent almost no bits, and pinned nothing because it did nothing.
+
+## 8.16, the build pairs, checked (research vectors, 17 Dec 09:1x)
+**"By construction, two clean builds of one song differ in nothing but their notes": true for the words, the maker and the use; not for the performance.**
+- One person sings both, and that person is not blind to the notes. A singer sings the tune they like better better, so the singer's judgment enters the recording.
+- What would close it: two singers, each singing both builds, in counterbalanced order, with the hearers' agreement read within each singer as well as across. If agreement holds only within a singer, the margin is the singer's.
+- Not a gap but worth saying: the hearers must not be the writer judging rendered audio (his standing word). The formulas window's design already has people singing, so it keeps that.
+
+**The cost: their figure is conservative.** The natural statistic, when which build is better is not known beforehand, is the hearers' agreement pooled over pairs: Σ over pairs of (k − H/2)² ÷ (H/4), with its null by simulation. Rerun (homogeneous lean, every pair leaning one way or the other):
+
+| pairs | hearers | lean | found (α .05) |
+|---|---|---|---|
+| 30 | 20 | 2/3 | 1.00 |
+| 12 | 40 | 2/3 | 1.00 |
+| 30 | 20 | 0.60 | 0.77 |
+| 129 | 20 | 0.60 | 1.00 |
+
+- So about 30 pairs and 20 hearers find a lean of 0.6 three times in four, not only one of 2/3.
+- **But the homogeneous lean is the optimistic case.** If most pairs differ little and a few differ much, or hearers differ in taste, agreement falls and so does power. The rule should say which case its count is sized for.

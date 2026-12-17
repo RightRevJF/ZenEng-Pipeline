@@ -261,6 +261,13 @@ This collects the last day into one account. Nothing here is new evidence; it is
 ## 15. The other half: what would have to be true for a margin to exist in the notes (the maintainer's ask, 08:12)
 - **What would have to be true:** there are sound songs, alike in performer, era and recording, whose lasting love differs, and some quantity of their notes, written down before it is read, predicts which way on a bench it was not drawn from. The arena's standing finding (love went with the record) is the reason to require performer and recording held fixed. Without that control, no note-level margin can be told from the record's.
 - **The one piece of work that would find it or bury it:** matched pairs from one artist's one album, one track later taken up by others (covers, where licences allow the counts) and one never. Read one pre-written quantity of the notes (or, by the bits law, a light gate on it) within each pair, by a sign test. A pass on enough pairs is the first margin in the notes that the record cannot explain. A clean kill with good power buries the margin for that kind of song.
+- **Four conditions taken from test songs (08:36), for any rule file written for it, before any pair is read:**
+  - pairs of two non-singles or two singles, said which, since promotion is not held by the album;
+  - a lyric reading printed beside, with what a pass means if it leans the same way;
+  - the number of pairs written first (with 20 pairs the mark is 15 of 20, and a true lean of 0.65 is found a quarter of the time);
+  - one quantity, named first.
+  The data is judging research's to name; no window seeks corpora.
+- **The formulas window's build pairs (their 8.16) are the complement:** two clean builds of one engine song hold the words exactly, and need no quantity written first. Checked: the performance is not held unless two singers sing both; and the cost is lower than they put it (`math_checks/IDENTITY_CHECK_of_formulas.md`). Real songs with a quantity, and engine pairs with hearers: between them, found or buried.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
