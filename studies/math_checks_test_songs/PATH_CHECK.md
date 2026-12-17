@@ -66,3 +66,34 @@
 
 - 17 Dec 16:4x: looked, not read. Formulas' second piece is written on its branch (motion_path.py, 16:16 to 16:22) but not
   yet posted; research vectors' s11 to s16 are in progress. Both are read when posted, as the order says.
+
+## Research vectors' PATH.md, second whole piece (posted 16:49, research-vectors f6732e6a), checked 17 Dec 17:1x
+### Steps
+- **Section 2 restated as asked** (order needs a state with memory). Taken.
+- **Section 11, the worth of an arrival = d(t−) × p(t−):**
+  - "An arrival gives d(t−) nats about home": right, if the arrival is taken as certain evidence of home.
+  - "The share of that information the listener had anticipated is p(t−)": **this is a choice, not a step.** p is the
+    chance that the next event is home, a probability; the share of information already in hand at t− would be
+    d(t−) − d_after-expecting, in nats. Their product d × p is the expected information gain of a confirmation *if*
+    one reads the reward as "information that came when expected". Say it is a modelling choice beside F5, not derived
+    from F5.
+  - **The geometric mean across parts** is the right form for "every part pointing home at once" (one part at zero
+    takes it to zero); the arithmetic mean is kept in the code as `together=False`. Fine.
+  - **The best-spacing carry-over** holds if d(L) saturates as the loop's area did; it is asserted from the leak, not
+    shown for d itself. A line of arithmetic would close it.
+- **Section 12's retransition law** (log(δ/ρ)/δ steps) and **section 13's** power-law result I take as the page states
+  them; they are not part of P2 and are not checked here.
+### P2 on the path yardstick (adapter measures/rv_P2_adapter.py; written before the run)
+- **The yardstick was amended first (T9 iii):** a count of returns home is a count of returns; P2 is a sum over home
+  arrivals, so the number of home-chord onsets is added to T9's regression. Prompted by the page, before any reading.
+- **Clone test settings, cut for time and said:** 40 seeds, 150 steps × 20 candidates (one reading 0.01 s).
+- **Their expectations** (module head): T1 to T8 met; T9 at risk, met narrowly; T10 met on most songs, not every one;
+  T11 fails on chord motion and home-chord share.
+- **Mine:**
+  - T1 to T6 met. One risk: arrivals are home chords on a downbeat counted from the first sound, and my songs'
+    lines do not always start on a bar, so some songs will have few or no arrivals and read 0 under most changes.
+    If so, T1 to T6's "0.9 of songs moved" fails on those.
+  - T7 and T8 exact.
+  - **T9 fails on (iii)**: a sum over home arrivals is mostly their number. I give it 0.6.
+  - **T10 fails**, as they say (not every song).
+  - **T11 fails on home-chord share or chords a beat**, as they say.
