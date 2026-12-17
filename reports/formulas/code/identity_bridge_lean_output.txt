@@ -1,0 +1,11 @@
+made-up song                                          passes the floor  mean EXCESS
+one kind of section, five times                              40/40             69.8
+two kinds, each whole                                        40/40            136.7
+three kinds, each whole                                      40/40            199.1
+one kind, and a bridge of two unrelated lines                40/40             64.5
+one kind, and a bridge of four unrelated lines               40/40             60.3
+one kind, and a bridge made of its own ideas                 40/40             52.0
+
+real	0m39.995s
+user	0m39.832s
+sys	0m0.012s
