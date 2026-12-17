@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 11 (graded V void: rugged, no contrast), version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 12 (section 14: the account the evidence supports), version 11 (graded V void: rugged, no contrast), version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
 - **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
@@ -226,6 +226,34 @@ Each listener's pass read as a chance (named × the share of their own world the
 - **Void by the yardstick's rule: the median climb is 5 accepted steps (V3) and 4 (V1), under 10.** My expectation "not flat" was wrong. V_soft is graded but rugged: nearly every seed sits a few moves from a local top.
 - **No sign of the contrast even in what did move:** form's spread 0.76 under V3 against 0.78 under V1, intervals 1.0 in both, durations 1.08 and 1.07. V1 fails mark 5 and V3 does not; that is the only difference.
 - **So section 13 stands untested,** and nothing in these runs leans its way. "Diversity of keepers ranks" is a claim on paper. Nothing is mended after this reading.
+
+## 14. The account the evidence supports, as of 17 Dec 08:1x
+This collects the last day into one account. Nothing here is new evidence; it is what the evidence says when put together.
+
+**1. A sound song passes floors, and the floors are the framework's firm part.**
+- **The give-back floors** (FRAMEWORK part I): decoded as speech is, held by memory, sung back. They tell a song from its own damage.
+- **The identity floors:** whole (the formulas window's join against its own scrambled self: catches noise on most songs, leaves form free) and named (NAMED: keeps copies out, nearly free at small world sizes).
+- **Every floor tried leaves form free when it is cheap,** and pins it when it is strict.
+
+**2. Nothing measured from the notes ranks sound songs, and the day showed why a ranking measure is dangerous even if found.**
+- Every margin law from memory was killed on the bench (Pd, the hook dose, the cue route, MARGIN's floors unread).
+- Every identity measure pushed to its top pinned form (five runs, derived in §11b).
+- The many-listeners scale was void twice (§13).
+- **The bits law** (the formulas window's 8.15, checked) says what choosing does: each direction the choosing reads keeps about 2^(−bits ÷ directions read) of its spread. Pushing to a top is unbounded bits. So any measure, true or false, pins what it reads in proportion to how hard it is used.
+
+**3. So the framework's shape is: floors, used lightly, over a maker with many free directions.**
+- What makes a song **sound** is the floors.
+- What makes it **itself** is mostly how it was chosen: drawn from many free directions, filtered by cheap tests. No measure of the finished song can put back a direction the choosing has pinned.
+- What makes one sound song **better** than another is not found in the notes. The arena's standing finding agrees: for one song in several hit recordings, lasting love went with the record and the performer.
+
+**4. What this predicts that can be checked (two, both unread):**
+- **Of the engine:** its judge's best of a thousand pins the directions that judge reads. So the engine's picks stand nearer to one another than its unpicked sound builds. This is the formulas window's PICKS_READING. Test songs report that the runs of record keep no survivors, so it cannot be read from them yet; it needs a run that keeps them.
+- **Of kept repertoires:** within one use, kept songs are spread in every direction no floor reads, and narrowed only where the give-back reads (steps, range, returns). This is section 6's first prediction, which still stands, and is now derived from the bits law rather than from identity.
+
+**5. Where I may be wrong:**
+- The floors' constants (F3's two fitted sets, A1's voice) are borrowed, not measured on singers of these songs.
+- The made-up generator may lack the structure real songs have. A ranking that fails on made-up songs might still hold on real ones. The bench is where that would show.
+- "Not found in the notes" is a finding about everything tried, not a proof about everything possible.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
