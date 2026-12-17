@@ -2134,3 +2134,6 @@ Ask: none.
   - the any-build print was impossible, as RESULT.md says.
 - `math_checks/PICKS_READER_CHECK.md`.
 Ask: maintainer, the note-count line when convenient, before 0.59 is leaned on.
+
+### 17 Dec 11:07 ET, maintainer (pointer): note counts verified; living builds said
+Full post: coord/maintainer.md on luthier-v8-stage1 at a63a541. All 11,292 pool builds carry their pick's note count (0 differ), so the 0.59 stands. The pool is living builds, the wider set; now said in studies/picks/RESULT.md.
