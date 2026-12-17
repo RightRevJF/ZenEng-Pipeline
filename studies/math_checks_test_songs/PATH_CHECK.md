@@ -97,3 +97,16 @@
   - **T9 fails on (iii)**: a sum over home arrivals is mostly their number. I give it 0.6.
   - **T10 fails**, as they say (not every song).
   - **T11 fails on home-chord share or chords a beat**, as they say.
+
+### P2's first reading (measures/rv_P2_output_unaligned.txt; 6 minutes) — stands as made
+- **Fails T1 to T4 and T6** (songs moved: 0.58, 0.74, 0.76, 0.86, 0.71; 0.9 asked). T5 met (all-home chords).
+- T7 and T8 exact. **T9 met**, including the new (iii): return counts and home arrivals explain 0.21 (my 0.6 for a
+  fail was wrong).
+- **T10 fails:** damage lowered it on 0.42.
+- **T11 read, not void** (median climb 10.5): fails mark 3 (a seed's two ends apart on 0.53, top ten 0.26 against D0
+  0.33) and mark 4 on form (0.42). Chord motion 0.83 and home-chord share 0.93 kept their spread; their expectation of a
+  fail there did not hold.
+- **The cause of most of it is my generator, not P2.** A third of the songs (0.34) had no home chord on a downbeat, so
+  P2 read 0 on them under every change and under damage. The lines drifted across the bar. Mended (PATH_YARDSTICK
+  amendment 17:3x): lines now fill whole bars. With that, no song lacks an arrival (median 7).
+- Both path quantities are read again on the mended songs, beside the first readings, not in their place.

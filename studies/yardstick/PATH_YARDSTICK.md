@@ -71,3 +71,12 @@ The demonstration shows the marks can be met together, and that they are not met
   how often the song comes home. From now on T9 also asks that the five counts together with the number of home-chord
   onsets explain at most half of P's variance (linear R² ≤ 0.5). Prompted by P2's page (a sum over arrivals home), read
   before P2 was run; it applies to every measure from now. V's and MOTION's readings stand as made.
+
+## Amendment, 17 Dec 17:3x ET: the made-up songs' lines now fill whole bars
+- **Fault found in my own generator, after P2's first reading:** its lines run to random lengths, so they drift across
+  the bar. A third of the songs then had no home chord on a downbeat, and a measure that reads cadences read 0 on them
+  under every change. That is a fault of the songs, not of any measure: real phrases sit in whole bars.
+- From now on each line is made a whole number of bars by lengthening its last note (`bar_align` in path_test.py).
+- **The readings made before stand as made** (V at 14:04, P2 at 17:18). Both are read again on the mended songs and
+  printed beside, labelled as readings on the amended yardstick. That is a change to the test, applied to every measure,
+  not a rescue of one.
