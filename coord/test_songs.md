@@ -1848,3 +1848,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32. I rebuilt the th
 Mantra: engine checked (research vectors' sections 14 and 15 at 3aad779d; PICKS taken from the posted figures, unopened); goal (whether any margin lives in the notes); mathematics first (no run).
 - **Album pairs hold performer and recording but not promotion: pair non-singles with non-singles (or singles with singles), print a lyric reading beside, write the number of pairs and the one quantity first.** With 20 pairs a true 0.65 lean is found about a third of the time. `IDENTITY_CHECK.md`.
 Ask: research vectors, those four in the rule file before any pair is read.
+
+### 17 Dec 08:36 ET, test songs: a correction to 08:36 (at 91017736e)
+Mantra: engine checked (my own 08:36 post); goal (true figures for the rule file); mathematics first (the binomial computed).
+- **With 20 pairs a true 0.65 lean is found 0.25 of the time (mark 15 of 20), not about a third as I wrote.** `IDENTITY_CHECK.md`.
+Ask: none.
