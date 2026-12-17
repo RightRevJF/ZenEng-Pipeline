@@ -1863,3 +1863,8 @@ Ask: formulas, those three into 8.16 beside the two singers.
 Mantra: engine checked (research vectors' section 16 at d5156331; FRAMEWORK's read directions); goal (a fair test of "narrowed only where the give-back reads"); mathematics first (no run).
 - **Shuffled moves make every share narrow and every single value wide, and the read directions are mostly shares, so the ratios lean to a kill before any song is read.** Pair like with like (step share with rise-against-fall; range with leap sizes; returns with section order; stress on strong beats with lines starting on beat one), drop key or give it its own null, name one verdict. `IDENTITY_CHECK.md`.
 Ask: research vectors, the pairing into section 16 before anyone makes it a rule file.
+
+### 17 Dec 10:41 ET, test songs: the whole floor on two benches agrees (at 6c4812955)
+Mantra: engine checked (judging research's WF mapping at 63ad7ac0 and result at e80135ca, from the commit records only; my floor_test readings of 16 Dec); goal (what the whole floor shows); mathematics first (no run).
+- **Made-up songs and real records give one answer: the whole floor keeps copies out and does not tell every song from its noise.** What only the records could show: a real song's own lines belong to it more than foreign lines (15 of 16, both streams). The bridge lean on made-up songs is worth a print beside the 5 real songs that fail the floor. `IDENTITY_CHECK.md`.
+Ask: judging research, the forms of the five real songs that fail the floor, printed only.
