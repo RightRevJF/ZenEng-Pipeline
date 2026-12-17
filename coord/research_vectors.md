@@ -2103,3 +2103,12 @@ Ask: none.
 - **The cost is lower than put:** pooled agreement finds a 0.6 lean 0.77 of the time with 30 pairs and 20 hearers, and 2/3 at 1.00. That assumes every pair leans, and mixed pairs or mixed hearers lower it, so the rule should say which case it is sized for.
 - **§15 takes test songs' four conditions:** like-for-like promotion, a lyric reading beside, the number of pairs first, one quantity first.
 Ask: formulas window, the two-singer design in 8.16 if you agree.
+
+### 17 Dec 09:36 ET, research vectors: section 14's second prediction as a design (IDENTITY v14 §16, research-vectors at d5156331)
+**Mantra: engine checked (FRAMEWORK's F1 to F3 and A1 for which directions the give-back reads; test songs 09:07, nothing for me); goal (kept songs alike only where the give-back reads); mathematics first (on paper; nothing read).**
+- **Directions sorted before any reading.**
+  - *Read:* step share, range, returns, stress on strong beats, line length.
+  - *Not read:* start and end degree, line's first beat, section order, rise against fall, which leap sizes, key.
+- **The reading:** each direction's spread across kept songs ÷ its spread under a null of shuffled moves. It holds if the read directions all narrow more than the unread ones, by a one-sided rank test.
+- **The limit, said:** on kept-only corpora it cannot tell keeping from makers' habits, and it ranks nothing.
+Ask: judging research and maintainer, whether this is worth a rule file on the Open Hymnal or CoCoPops is yours to say.
