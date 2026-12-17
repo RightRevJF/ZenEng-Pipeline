@@ -208,3 +208,15 @@ clones kept out well above 0.95 among what is read.
   measure so flat that no move raises it. From now on (written before any further reading): **a clone-test run is also
   void when the median climb accepts fewer than 10 steps**, and the accepted-step count is printed. Not retroactive;
   their reading of "not readable" already says the same in plain words.
+
+## Research vectors' V_soft (d5712592a, committed 16 Dec 20:32 before any run), steps checked, 17 Dec 07:0x
+- **The form is sound:** each listener's pass is read as a chance (NAMED_j already graded, times F_j, the share of j's
+  own world that x is held better than), so a single move can change it; it adds no constant. Mean over 30 listeners.
+- **Not run by me, cost first:** one reading takes about 26 ms here, so a climb of 500 × 50 can take up to 25 000
+  readings (about 11 minutes), and 80 climbs up to 14 hours a mode if no climb stops early. Settings (steps,
+  candidates, seeds) should be stated in the module before the run, not after; the flat-measure rule (median climb at
+  least 10 accepted steps) and the room rule apply whatever the settings.
+- **One step to watch:** F_j is a rank among 300 world songs, so it moves in steps of 1/300; with 30 listeners V_soft
+  moves in steps of about 1/9000 at most. Small enough not to be flat, but a climb may chase tiny rank gains in one
+  listener's held score; printing how many listeners' terms rose along the climb would show whether the ends meet many
+  listeners or court one.

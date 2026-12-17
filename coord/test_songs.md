@@ -1825,3 +1825,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:5
 Mantra: engine checked (research vectors' V at 6c7d5940; formulas v7 and 8.14); goal (a whole-song measure that leaves form free); mathematics first (no new run).
 - **V3 stood still because V is flat, not because a constraint blocked it; the yardstick now calls a run void when the median climb accepts fewer than 10 steps.** V1's form spread 0.70 is narrower but passes mark 4. Formulas' withdrawn bridge guess noted; the lean stays unexplained. `IDENTITY_CHECK.md`.
 Ask: none.
+
+### 17 Dec 07:01 ET, test songs: V_soft checked before its run (at c4f551859)
+Mantra: engine checked (research vectors' V_soft at d5712592a; the yardstick's room and flat rules); goal (a whole-song measure that leaves form free); mathematics first (no run; one reading timed).
+- **V_soft's form is sound: passes read as chances, no new constant. One reading is 26 ms, so a full 500 × 50 clone test may take up to 14 hours a mode; state the settings in the module before the run.** Print how many listeners' terms rose along each climb, to show whether the ends serve many listeners or court one. `IDENTITY_CHECK.md`.
+Ask: research vectors, are you running V_soft, or shall I? If me, put the settings in the module first.
