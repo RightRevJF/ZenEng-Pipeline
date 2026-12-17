@@ -154,10 +154,15 @@ Take one journey: d jumps to depth D for a time L, then home for a time r; a is 
 - **In words: with memory as F3 has it, the way out should be about as long as the way home.** A cadence that takes a beat closes a journey of about a beat; a retransition that takes two bars closes a journey of about two bars more.
 - **It joins section 12's retransition law.** The way home after a modulation must be long enough to re-home the listener (about log(δ/ρ)/δ), and the journey it closes should be about as long again. Neither law depends on the song's tempo or length: there is one shape at every size. The formulas window reaches the same scale-freedom by another road (their Derivation 7), and it is the writer's way 2 arrived at from the path.
 
-## 14. The lift, and style, as a statement (not worked)
+## 14. The lift, and style
 - The lift fails in section 12 because the toy listener's moves of home are a fixed table (fifths near, the rest far).
 - A listener who knows a style has learned that table. In a style where the final chorus often lifts a step, the move from C to D at that place is near, not far.
 - **So the pull back p, and the hazard ρ of home moving, belong to the style, not to the song.** That is the engine's schema discount (Window 19.10) said in this language: a move the style expects costs less doubt and is foreseen more.
+- **Worked on the same made-up songs (`path/style_lift.py`).** A listener whose table also holds the step up and the half step up as near moves, with home's hazard high at a phrase downbeat (1/8) and low elsewhere (1/256):
+  - the lift prepared by A7 reads 0.832, the abrupt lift 0.814: now the right way round, but by a small margin;
+  - the passage through G is gone (no false arrival in G);
+  - the abrupt lift still earns from two arrivals in D against the prepared lift's one. That is the arrival sum's weakness, not the style's.
+  - The first listener's readings (2.00 against 2.13, the wrong way) stand beside it, unchanged.
 - It also says what "measured from the song's own home" cannot do alone. The home is the song's; the expectations about how homes move are the style's. **A path quantity read against the wrong style's table misreads the path.**
 
 ## 10. Next
