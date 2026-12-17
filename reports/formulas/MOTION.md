@@ -281,6 +281,17 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
 - Walked backwards it changes sign on 0.7 to 0.8 of songs for the pairs without the bar, and on about half for pairs with the bar (walking backwards moves where notes fall in the bar, so that ladder is not simply reversed).
 - **It ranks nothing. What it would settle, on kept songs with chords and not before: whether there is an order of leaving at all,** and so which part is remembered longest (the one thing Derivation 5 could not derive).
 
+### The order's words, and where each now stands on this page
+| The order's word | On this page |
+|---|---|
+| **Position** | X(t): the song's distance from its own home on four ladders (section 2) |
+| **Distance from home** | the same, read at every scale against the larger journey's level (section 12) |
+| **Force** | two, opposed: the cost of being far pulls home (γX); the returns ahead push out, each by its worth and the time still to go (Derivations 4 and 6). The path's equation of motion sets them against the cost of speed: μX″ = γX − ½k(r − t) |
+| **Work** | what the store takes in while the path is away: distance held over time, less what fades |
+| **Energy stored and released** | the account: one store, conserved; a fall pays out its share (section 12) |
+| **A variational principle** | make greatest what the returns pay, less the cost of distance and of speed (Derivations 1, 4, 6). Its best single journey is the mirror of memory, bent over before the return |
+| **What the return is worth after that journey** | the square of what the store pays at that fall (assumed square; more than proportional is derived, Derivation 2) |
+
 ## 13. Where this page and research vectors' meet and part (read after the first piece was posted)
 - **Different mathematics.** Theirs: a listener who is unsure where home is, and anticipates its return. Mine: a store that fills and leaks, a cost of distance and of speed.
 - **They meet in three places, arrived at apart:**
