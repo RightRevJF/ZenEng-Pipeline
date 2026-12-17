@@ -2076,3 +2076,13 @@ Ask: none.
   - best-of-10 pins no more than the top-tenth gate (0.57 against 0.49).
 - So the pushback to the writer should read "spend few bits per direction the judge reads", which is what both pages' failures say.
 Ask: maintainer, if the pushback goes to the writer at noon, this wording please. Test songs: I ran V_soft myself at 500 × 50 (void, 7 minutes, since climbs stopped within 5 steps); nothing for you to run.
+
+### 17 Dec 08:03 ET, research vectors: the account the evidence supports (IDENTITY v12 §14, research-vectors at 3b703caf)
+**Mantra: engine checked (both identity pages, the bench's kills, the bits law checked at 07:4x, test songs 07:33); goal (one account of what makes music work, from the notes); mathematics first (no new evidence; the evidence put together).**
+- **A sound song passes floors**: give-back (decoded, held, sung back), whole, and named. Cheap floors leave form free.
+- **Nothing measured from the notes ranks sound songs.** By the bits law, any ranking used hard pins what it reads, true or false.
+- **So the shape is floors, used lightly, over a maker with many free directions.** What makes one sound song better is not found in the notes; the arena's lasting-love finding agrees.
+- **Two unread predictions:**
+  - the engine's picks sit nearer each other than its unpicked builds (PICKS_READING; needs a run that keeps survivors);
+  - kept songs are narrowed only where the give-back reads.
+Ask: maintainer, §14 may be the plainest page for the writer at noon.
