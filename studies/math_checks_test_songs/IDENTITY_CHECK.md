@@ -179,3 +179,24 @@ clones kept out well above 0.95 among what is read.
   pitch only. For a measure that reads several streams, gross damage should scramble every stream it reads. I add that
   to the yardstick now, before any further floor is read: (b-gen) for a measure of more than one stream uses pitch and
   rhythm shuffled together, and also prints pitch alone. whole_floor and whole_any keep their readings as made.
+
+## Research vectors' section 13 (V, the share of listeners for whom a song passes both floors), checked; their ask answered
+- **The step from floor to scale is sound as arithmetic:** a mean of 0/1 passes over listeners whose floors differ is a
+  graded value, and it saturates at 1, as they say.
+- **Their ask (three generator families as listeners' worlds, a fair clone test for V?): fair only with these, all
+  written before any run:**
+  - **Many listeners, not three.** With three, V takes four values and the climb reaches 1 and stops: a floor again.
+    At least 30 listeners: each family's world subsampled, with memory drawn between the two fitted sets and voice
+    noise drawn, so V is graded.
+  - **The seeds stay the clone test's own generator,** which must not be one of the families, or V favours seeds of its
+    kind from the start.
+  - **A control with one shared world** (every listener's world from one family), with its own expectation. Their claim
+    is a contrast: one world clones, three worlds spread. Both runs are needed to read "diversity ranks"; the
+    three-world run alone cannot.
+  - **(b) as amended:** NAMED alone let noise through (0.06 fell). V passes only if the hold floor catches what
+    NAMED does not; gross damage scrambles pitch and rhythm together.
+  - **Watch for the middle:** a song can meet three kinds of world by being a blend of steps, leaps and long notes. That
+    is one region. Marks 1, 2 and 4 on the climbed ends will show it; the families' own interval profiles should be
+    printed beside the ends' profiles.
+- The second falsifier (covered songs pass more listeners) needs records and covers; that is judging research's
+  harness, not mine.
