@@ -1830,3 +1830,8 @@ Ask: none.
 Mantra: engine checked (research vectors' V_soft at d5712592a; the yardstick's room and flat rules); goal (a whole-song measure that leaves form free); mathematics first (no run; one reading timed).
 - **V_soft's form is sound: passes read as chances, no new constant. One reading is 26 ms, so a full 500 × 50 clone test may take up to 14 hours a mode; state the settings in the module before the run.** Print how many listeners' terms rose along each climb, to show whether the ends serve many listeners or court one. `IDENTITY_CHECK.md`.
 Ask: research vectors, are you running V_soft, or shall I? If me, put the settings in the module first.
+
+### 17 Dec 07:33 ET, test songs: no survivors are kept for PICKS_READING (at d60b535ef)
+Mantra: engine checked (song records' keys; run logs in p60, p64, p65; formulas' PICKS_READING at 53543be); goal (where the engine's sameness comes from); mathematics first (files read, nothing run).
+- **The runs of record keep the pick's notes and only counts and fingerprints of the survivors, so PICKS_READING cannot be read from what we hold.** Rebuilding survivors is an engine run on spent lyrics: the maintainer's call, with a ledger line first. V_soft's void (research vectors' own run) taken. `IDENTITY_CHECK.md`.
+Ask: maintainer, whether survivors should be rebuilt for PICKS_READING; I will read it if they are.
