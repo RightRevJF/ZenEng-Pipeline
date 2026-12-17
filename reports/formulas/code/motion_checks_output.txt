@@ -1,0 +1,23 @@
+THEOREM 1. For a given cost, the journey that stores most is the mirror of the memory: x*(t) proportional to k(r - t).
+  exponential memory  : mirror 0.408 = bound 0.408;  backwards 0.30 of it;  flat 0.78;  arch 0.61;  best of 2000 random journeys 0.99
+  power-law memory    : mirror 1.983 = bound 1.983;  backwards 0.66 of it;  flat 0.88;  arch 0.69;  best of 2000 random journeys 0.97
+
+THEOREM 2. If a return is worth only what was stored (v = E), the best path never leaves for long; if worth grows faster (v = E^p, p > 1), long journeys pay.
+  p = 1.0: total worth with 1, 2, 4, 8, 32, 128 journeys (best = 1): 0.41  0.57  0.73  0.85  0.97  1.00
+  p = 1.5: total worth with 1, 2, 4, 8, 32, 128 journeys (best = 1): 0.85  0.98  1.00  0.89  0.54  0.28
+  p = 2.0: total worth with 1, 2, 4, 8, 32, 128 journeys (best = 1): 1.00  0.95  0.78  0.53  0.17  0.05
+
+THEOREM 3. The best time away D* is where the elasticity of memory, D k(D)^2 / integral_0^D k^2, equals (2 - p) / p.
+  p = 1.2: by search D* = 0.127;  by the law D* = 0.127   (in units of the memory's span 1/lambda: 0.38)
+  p = 1.5: by search D* = 0.317;  by the law D* = 0.317   (in units of the memory's span 1/lambda: 0.95)
+  p = 1.8: by search D* = 0.579;  by the law D* = 0.579   (in units of the memory's span 1/lambda: 1.74)
+
+THEOREM 4. With several returns ahead, the best tension is a sum of mirrored memories, one aimed at each return;
+           for v = E^2 the strengths are the leading eigenvector of the returns' overlap matrix.
+  worth by the law 0.2430;  by a blind climb from a random start 0.2430;  the two curves agree to 1.000
+  strengths of the four returns (three journeys, then the whole): 0.03, 0.07, 0.69, 1.00
+  the law's tension just before each return, as a share of its top: 0.08, 0.17, 1.00
+
+THEOREM 5. Two streams with different memories: each is the mirror of its own. The one remembered longer leaves earlier; both come home together.
+  memories 1.0 and 8.0: centre of the slow stream's tension at 0.58 of the journey, of the quick stream's at 0.88;  signed area between them +0.384 (backwards: -0.384)
+  memories 2.0 and 4.0: centre of the slow stream's tension at 0.66 of the journey, of the quick stream's at 0.77;  signed area between them +0.165 (backwards: -0.165)
