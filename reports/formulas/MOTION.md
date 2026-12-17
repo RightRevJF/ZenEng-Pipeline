@@ -2,7 +2,9 @@
 
 # MOTION. A song as a path: what makes a path a good one
 
-*The formulas window, under `coord/ORDER_the_path.md`. First whole piece, 17 Dec 2026. Written without reading research vectors' page. Derivations checked in `code/motion_checks.py`; the quantity as code in `code/motion.py`. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_the_path.md`. First whole piece, 17 Dec 2026, with a second piece (sections 10 to 13) the same day. **The quantity of section 4 is withdrawn; the one that stands is in section 12.***
+
+*First piece, 17 Dec 2026. Written without reading research vectors' page. Derivations checked in `code/motion_checks.py`; the quantity as code in `code/motion.py`. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -19,8 +21,15 @@
 | **5** | Each stream is the mirror of its own memory | What is remembered longest leaves home first. All come home together |
 
 **The quantity.** P = of all the song spent on being away, the share its own returns pay back. It is of the whole path; it changes when the same material is walked in another order, or backwards, or under other chords, or in another rhythm; it is counted from the song's own home; it counts no returning material.
+- **The first form of it (section 4) is withdrawn.** My own check found it likes a plateau, against Derivation 1: it paid the same tension at every level. **The form that stands (section 12) keeps one store and conserves it:** what a fall pays out leaves the store. Its best path is the mirror of memory.
+- **It is read at every scale, with home at each scale being where the larger journey stands** (Derivation 7).
 
-**Read on test songs' path yardstick (made-up songs; section 6):**
+**The second piece adds (sections 10 to 12):**
+- **Speed (Derivation 6):** if nothing were forgotten the best journey would be an even arch; forgetting moves the top late and a cost on speed keeps it short of the end. The engine's 0.65 to 0.85 is the middle of that table.
+- **No scale (Derivation 7):** there is no one right length of journey; there is one right shape at every length.
+- **On the yardstick the standing form meets T1 to T9, fails T10 (a coin, as expected), and passes four marks of five in the clone test, failing on form alone.** Section order now moves it 0.71 of the spread between songs (0.24 before).
+
+**The first piece's reading on the yardstick (of the withdrawn form; section 6):**
 - **T1 to T9 are met:** order, backwards, harmony, rhythm, exactness, and no count of returns.
 - **T10 is failed, as I said it would be:** a scramble lowers P on half the made-up songs. A coin.
 - **The clone test, T11: four marks of five.** Pushed up P, songs do not gather: they keep their spread in intervals, rhythm, contour, range, chord motion, home-chord share and section order, and no one song attracts the rest. **It fails on one part, form:** every literal return dissolves, because P does not ask whether a line is the same line. I had expected the failure in the chords; I was wrong about where.
@@ -100,7 +109,7 @@
   - Then the two streams trace a loop, and **the signed area of that loop has a fixed sign**, which reverses when the path is walked backwards. This is a statement about the order in which the parts move. No count of returns can make it.
 - **Which stream is remembered longest is not derived.** A guess (the key longest, a clash of tune with chord shortest) would predict: harmony leaves first, the clash comes last. I mark it a guess.
 
-## 4. The quantity
+## 4. The quantity (WITHDRAWN 17 Dec, see section 12; kept as the record)
 
 For every level L and every time r that the path comes back down through L, having gone up through it at s:
 
