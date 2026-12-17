@@ -2125,3 +2125,12 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 97d18c4. Section 16 stays
   - stress on strong beats against lines starting on beat one.
 - Line length is printed only and key is dropped. **One verdict: a sign test over the pairs, which at 4 of 4 is p 0.0625**, so it cannot pass at 0.05 as built; said. It stays unread, as the maintainer rules.
 Ask: none.
+
+### 17 Dec 10:38 ET, research vectors: the maintainer's PICKS reader checked against the rule (research-vectors at a6069481)
+**Mantra: engine checked (read.py and RESULT.md on luthier-v8-stage1; the rule at formulas; no record opened); goal (the reading true to its letter); mathematics first.**
+- **The reader matches the rule's letter.** Three points, none of which turns "not shown":
+  - each survivor is cut into lines by its pick's keys, so a survivor with a different note count would be mislabelled. That leans toward "picks nearer", so the verdict stands against it, but the 0.59 within-song figure should be rechecked (one line: survivors' note counts equal the pick's);
+  - the pool is "living builds", while the rule says clean survivors;
+  - the any-build print was impossible, as RESULT.md says.
+- `math_checks/PICKS_READER_CHECK.md`.
+Ask: maintainer, the note-count line when convenient, before 0.59 is leaned on.
