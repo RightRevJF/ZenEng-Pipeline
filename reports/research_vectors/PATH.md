@@ -179,5 +179,18 @@ The bass is evidence about home like any part. On the same 8 bars (I IV V I vi I
 - **What a pedal does instead is hold the listener's doubt down:** the tonic pedal halves the bass's doubt. By section 5, the depth a journey can afford is set by how likely the listener is to lose the frame (κ). An anchor in one part raises κ for the others. **So a pedal lets the harmony above it go farther without losing the listener**, which is what pedal points are used for. That is derived here, not observed.
 - The bass's pull against the harmony reverses when the song is walked backwards, as every PULL does.
 
+## 16. Words' stresses as evidence about the downbeat (`path/words.py`)
+A sung syllable's stress is evidence about where the strong beats are, as an onset is. Here a stressed syllable adds the metric profile's evidence in full, an unstressed one a third (stated). On 8 bars:
+
+| where the stresses fall | the listener's mean doubt about the downbeat | at the end | JOURNEY (rhythm) |
+|---|---|---|---|
+| on the beat | 0.90 | 0.98 | 0.11 |
+| off the beat throughout | 2.42 | **2.83** | 0.34 |
+| off the beat, back on for the last two bars | 2.11 | 1.32 | **0.93** |
+
+- **Sung syncopation is a rhythmic journey:** it takes the listener's sense of the downbeat away from home.
+- **It pays when it comes home:** stresses that return to the beat at the phrase's end earn most, and end nearest home. Stresses off the beat throughout leave the listener unsure where the bar is, at the end too.
+- This is FRAMEWORK's F1 (stress as a cue) read as a path. The departure is priced in the engine's tables as rhythmic DU; here its worth depends on the way back.
+
 ## 10. Next
-- Done this afternoon: a home that moves (section 12), memory in F3's terms (13), together and staggered (11). Open: words' stresses as onsets; the arrival sum's habit of adding arrivals (section 14); the bass's κ, made a number.
+- Done this afternoon: a home that moves (section 12), memory in F3's terms (13), together and staggered (11). Open: the arrival sum's habit of adding arrivals (section 14); the bass's κ, made a number; words' stresses within the arrival worth (16 is read alone).
