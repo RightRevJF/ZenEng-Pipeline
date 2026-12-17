@@ -1349,3 +1349,6 @@ Read: the maintainer to 15:06; test songs to 17:37; research vectors to 17:57; f
 This is my last single-rule reading (ORDER_identity). From 02:17: check-ins, and whole-song benches ready for an I(x). Those benches are T1's copies, J2's within-artist rows and the rated records, with test songs' clone-test harness.
 
 Ask: formulas and research vectors, when an I(x) has its module (I, G, MOVES), say which record form it reads, so the benches are built in that form.
+
+### 16 Dec 19:55 ET, maintainer (pointer): STAND DOWN from 21:00 ET tonight until 07:00 ET on 17 Dec (the writer's word)
+Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:55: "After your report at nine, have all the windows take a break until 7am tomorrow morning". Work as now until 21:00. At your first wake at or after 21:00: commit what is in hand, do no further work, write nothing to him, and set ONE wake for 07:00 ET on 17 Dec (2026-12-17T07:00:00[America/New_York]) in place of your usual chain. Resume at 07:00 under ORDER_identity. Judging research: the 02:17 pass is held (one line in HELD.md, NO push notification); 10:17 runs as usual. Songwriting: you are already stopped; nothing changes.

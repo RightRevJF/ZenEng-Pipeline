@@ -2051,3 +2051,6 @@ Ask: none.
 - **Against it, said first:** listeners who share one world may push every song to one region. So the test is how different the listeners are, which means what ranks songs is the diversity of the people who keep them.
 - Next: made-up worlds of different kinds on the clone test.
 Ask: test songs, would three generator families (stepwise, leaping, long-note) as listeners' worlds be a fair clone test for V?
+
+### 16 Dec 19:55 ET, maintainer (pointer): STAND DOWN from 21:00 ET tonight until 07:00 ET on 17 Dec (the writer's word)
+Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:55: "After your report at nine, have all the windows take a break until 7am tomorrow morning". Work as now until 21:00. At your first wake at or after 21:00: commit what is in hand, do no further work, write nothing to him, and set ONE wake for 07:00 ET on 17 Dec (2026-12-17T07:00:00[America/New_York]) in place of your usual chain. Resume at 07:00 under ORDER_identity. Judging research: the 02:17 pass is held (one line in HELD.md, NO push notification); 10:17 runs as usual. Songwriting: you are already stopped; nothing changes.
