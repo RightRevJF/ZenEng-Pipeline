@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
 - **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
@@ -211,6 +211,13 @@ Section 10 found that form can differ between songs only if units differ inside 
 **What would show it false:** on made-up worlds of different kinds (one leaning to steps, one to leaps, one to long notes), songs pushed up V converge to one form or one interval profile; or, on held records, songs covered across many styles do not pass more listeners' floors than songs kept in one style only.
 
 **What a record cannot supply:** the listeners. Their worlds can be stood in for by corpora of different traditions (public-domain hymns, folk collections, the bench's popular singles); their memories by F3's two fitted sets and the range between; their voices by A1. Covers across styles, where licences allow, are the outcome it would be read against.
+
+### 13, run on the clone test (16 Dec, 20:3x; module committed first at dfd3076c, to test songs' conditions)
+`identity/v_listeners_module.py`: 30 listeners, each with a world of 300 songs from one of three made-up families (stepwise, leaping, long-note), a memory drawn between F3's two fitted sets, and a voice. V3 (10 per family) is of record; V1 (all 30 stepwise) is the control. Results: `identity/v3_clone_test_RESULT.txt`, `identity/v1_clone_test_RESULT.txt`.
+- **V3 is not informative: the songs barely moved.** Marks 1, 2, 4 and 5 pass with every part's spread at 1.0, but only 0.05 of seeds' two climbs end apart. On the 40 seeds V takes few values (16 at 0; most others 0.67 or 1), so a single move rarely changes how many listeners a song passes, and the climb stops at once. Read as stillness, not a pass.
+- **V1, the control, moved more and narrowed form to 0.70** (the other parts near 1.0).
+- **So the contrast this section rests on ("one world clones, many spread") cannot be read from these runs.** V3's spread is the spread of songs that did not move. The claim stands untested.
+- **What would make it readable:** a V graded enough to climb (more listeners, or each listener's pass read as a chance rather than a 0 or 1), with the same contrast. Not done tonight; nothing here is mended after the reading.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.

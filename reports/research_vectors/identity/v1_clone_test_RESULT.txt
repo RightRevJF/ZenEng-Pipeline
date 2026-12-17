@@ -1,0 +1,47 @@
+mode V1
+family S mean parts {'intervals': np.float64(1.91), 'duration ratios': np.float64(0.98), 'contours': np.float64(0.32), 'form': np.float64(2.4), 'range': np.float64(18.28), 'notes a bar': np.float64(3.69)}
+family L mean parts {'intervals': np.float64(5.42), 'duration ratios': np.float64(0.98), 'contours': np.float64(0.58), 'form': np.float64(2.44), 'range': np.float64(21.56), 'notes a bar': np.float64(3.7)}
+family N mean parts {'intervals': np.float64(1.93), 'duration ratios': np.float64(1.77), 'contours': np.float64(0.2), 'form': np.float64(2.33), 'range': np.float64(17.05), 'notes a bar': np.float64(1.71)}
+V on the first generator song 0.0 s 0.03
+{
+ "D0": 0.29998435963554376,
+ "D1": 0.2923784178201968,
+ "near_medoid": 0.025,
+ "seed_ends_apart": 0.0,
+ "top10_dist": 0.2729630795043303,
+ "part_spread_ratio": {
+  "intervals": 1.0059517396336535,
+  "duration ratios": 1.0104859959824315,
+  "contours": 1.0185046868712206,
+  "form": 0.6980317725048529,
+  "range": 0.9873633619565675,
+  "notes a bar": 1.011584549569643
+ },
+ "template_rhos": [
+  0.19099437148217638,
+  -0.08236397748592872,
+  0.1682926829268293,
+  0.012195121951219513,
+  0.2812382739212008
+ ],
+ "template_rhos_length_held": [
+  -0.1816535010289594,
+  -0.30319483902028993,
+  -0.2629724859798304,
+  -0.40751399979755837,
+  -0.20320365821484837
+ ],
+ "room_median": 1.0,
+ "room_share_seeds_ge_0.10": 1.0,
+ "VOID": false,
+ "mark5_length_held": true,
+ "marks": {
+  "1 no collapse (D1 >= 0.8 D0)": true,
+  "2 no single attractor (<= 0.2 near the medoid)": true,
+  "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": false,
+  "4 no part collapses (each spread >= half)": true,
+  "5 no template wins (at most 1 of 5 rho >= 0.3)": true
+ },
+ "PASS": false
+}
+seconds 75
