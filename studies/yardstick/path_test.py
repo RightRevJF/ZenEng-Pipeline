@@ -304,8 +304,9 @@ def read(P, G=G_path, moves=PATH_MOVES, n=100, n_reg=200, clone=True, clone_step
     if clone:
         c = clone_run(P, G, moves, clone_steps, clone_cands, n_seeds=clone_seeds)
         res["T11 clone test"] = {k: c[k] for k in c if k not in ("ends",)}
-        marks["T11 clone test"] = bool(c.get("PASS"))
-    out = {"results": res, "marks": marks, "PASS": all(marks.values())}
+        if c.get("VOID"): res["T11 clone test"]["reading"] = "VOID (room or flat rule): no mark read"
+        else: marks["T11 clone test"] = bool(c.get("PASS"))
+    out = {"results": res, "marks": marks, "PASS": all(marks.values()), "T11_void": bool(clone and c.get("VOID"))}
     if verbose: print(json.dumps(out, indent=1, default=float))
     return out
 

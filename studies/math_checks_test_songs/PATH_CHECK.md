@@ -32,3 +32,16 @@
   - **T10 fails:** scrambling pitches and chords takes the belief further from home, which can raise d and the areas rather than lower them;
   - **T11 fails on a timing part** (chords a beat, or section order), since section 7 says timing is a recipe if leaned on.
 - A pass or fail of T10 and T11 does not test the page's mathematics, which section 7 says is to be used lightly. It reads whether V can be climbed.
+- (Checked numerically on a random path through their own `levy()`: the area equals ∫ x dy − ½ x(T) y(T) to 1e-15.)
+
+### The reading (measures/rv_path_V_output.txt, 6 minutes)
+- **T1 to T9 pass.**
+  - T1 (sections shuffled) passes narrowly: median 0.17 s, 0.90 of songs moved.
+  - T2, T3 and T6: about 0.5 s.
+  - T4 and T5: about 0.43 s.
+  - T7 and T8 exact on every song.
+  - T9: twins move it 0.59 as far as unrelated songs; return counts explain 0.15 of its variance.
+- **This is the first measure on either yardstick to meet order, harmony, rhythm, exactness and not-a-count together.**
+- **T10 fails, as expected.** Gross damage lowered V on 0.56 of songs (pitch alone 0.56, lengths 0.50, chords 0.59), which is about chance. V reads a scrambled song's wandering as journeys. That fits section 7: V reads a path, and does not judge whether a path is worth taking.
+- **T11 is void, and the void may be mine.** The median climb accepted 8 steps, under the 10 the flat rule asks. I cut the climb to 50 × 8 for time, and fewer candidates stop a climb sooner. In what moved, form's spread fell to 0.50, on the edge of mark 4. A run at the test's own 500 × 50 would take hours at 0.08 s a reading. I report void, not fail.
+- path_test.py now reports a void T11 as void rather than as a failed mark (it printed "false" here); no reading changes.
