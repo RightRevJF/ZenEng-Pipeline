@@ -2,7 +2,7 @@
 
 # PATH. What makes a path through time a good one: the mathematics of expectation (FRAMEWORK, part III)
 
-*Research vectors, first whole piece, 17 Dec 2026, about 14:30 ET, under ORDER_the_path. Code: `path/expectation_path.py`, `path/demos.py`, `path/one_journey.py`, `path/form_by_scale.py`.*
+*Research vectors, under ORDER_the_path. First whole piece 17 Dec early afternoon; second piece (sections 2 restated, 11) later that afternoon. Code: `path/expectation_path.py`, `path/demos.py`, `path/one_journey.py`, `path/form_by_scale.py`.*
 
 ## 0. The answer in one paragraph
 The listener is carried along the song as a predictor, and what it predicts slowly is not the next note but **where it is**: the song's home (its tonic, its downbeat). Melody, harmony and rhythm are each evidence about home, and they can disagree. Leaving home raises the listener's doubt about home; the expectation of return builds while home is withheld; the return pays it out. **Any value made of the steps of one state telescopes to its two ends and cannot see order, so the value of a path must be an area:** the area traced by doubt about home against the expectation of return (the JOURNEY), and the areas traced by one part against another (the PULL). These are the first order-sensitive terms of the path's signature. They change when the same material is walked in another order, they are exactly unchanged by transposition and by silence before the song, they change when the harmony under a tune is replaced, and they are not a count of anything. Under memory's leak and the frame's limit, each time scale has a best journey, with a depth and a length set by the listener's constants, so a good path is a nest of journeys at the scales of memory.
@@ -17,19 +17,11 @@ The listener is carried along the song as a predictor, and what it predicts slow
 
 What is missing is a derivation: why a ceiling, why staggering, why a peak at one place, what an arrival is worth after a journey. This page supplies the mathematics those rules are cases of.
 
-## 2. Why order needs areas
-Write the listener's state after each event as a point s(t). Any value made of state differences, Σ [φ(s(t+1)) − φ(s(t))], telescopes to φ(end) − φ(start). **It cannot see order.** The same is true of any sum of per-event terms under a fixed model (mean surprise is one): reorder the events and the sum does not change. That is why mean surprise could not tell a song from itself walked backwards.
-
-The path's **signature** (rough-path theory, Chen and Lyons) is the complete description of a path up to the speed it is walked:
-- level one is the increments (end minus start);
-- **level two is the signed areas between pairs of coordinates (Lévy areas): the first terms that change with order;**
-- higher levels are the higher areas.
-
-Two properties make it the right object here:
-- it is **exactly unchanged by reparametrising time**, so stretching or a pause where nothing changes leaves it alone;
-- the Lévy area of a reversed path is the negative of the original's.
-
-**So a value of the whole path that can see order must be built from areas (level two and up), not from sums.** Everything below is the choice of which coordinates, and why.
+## 2. What order needs (restated after test songs' check, 14:04)
+- **True:** a sum of differences of one state telescopes to its two ends, and a sum of terms that each depend on one event alone cannot see order.
+- **Too wide, withdrawn:** "any sum of per-event terms under a fixed model cannot see order". Under a predictor with context, each event's surprise depends on what came before, so mean surprise under a learned predictor does see order. The arena's failure was of ranking, not of order.
+- **So what order needs is a state that carries history,** not areas as such. JOURNEY is itself such a sum: with x = d − d₀, y = a − a₀, JOURNEY = (1/τ)∫(d − d₀)(d − a) dt − ½ x(T) y(T) (test songs' integration by parts, checked).
+- **What survives:** the signature's areas are one principled way to read order from a path. They are unchanged by reparametrising time, and they change sign when the path is walked backwards. They are a reading, not the only one.
 
 ## 3. The listener's state
 For each part p (melody, harmony, rhythm), the listener holds a belief b_p,t over home: 24 keys for melody and harmony, the 8 half-beat phases of the bar for rhythm. It updates by Bayes' rule on each event (Krumhansl and Kessler's probe-tone profiles for pitch, a 4/4 metric weight profile for onsets), with a leaky memory (time constant τ beats: evidence fades, as F3's traces do).
@@ -91,6 +83,43 @@ Take one journey: d jumps to depth D for a time L, then home for a time r; a is 
 - **Words are not in it**, though a word's stress is evidence about the downbeat like any onset.
 - **Window 45 found that peaks together move listeners.** The PULL term says staggering encloses area. Both can be true (depth at the summit, area around it), but this page has not shown they fit.
 - **Nothing here has been read on a song.** It is mathematics, shown on made-up examples to do what it says.
+
+## 11. The second piece: the pull back (17 Dec, afternoon)
+**What the first piece got wrong, by test songs' reading (T10):** scrambled songs did not read lower. The anticipation a was the leaky integral of doubt, so it built whenever home was withheld, whether or not the way home was in sight. A wandering song goes far and builds a, so it encloses area. JOURNEY reads that a path went somewhere, not whether it was a journey.
+
+**What tells a journey from a wandering, as expectation:** in a journey the listener can see the way home coming; the return is predicted just before it happens. In a wandering it comes unannounced or not at all. So expectation in time has a second, directed part, **the pull back**: for each part, the chance that its next event is home, given the event now.
+- **Harmony:** the chord's function (dominants point home strongly, predominants to dominants, tonic chords anywhere). A stated table, not fitted.
+- **Melody:** the degree's tendency (the leading tone and the supertonic point to the tonic).
+- **Rhythm:** a phrase downbeat due (the end of a four-bar group).
+
+**The worth of an arrival, derived from F5 and information.**
+- An arrival home confirms home, so it gives the listener d(t−) nats about home: the doubt it resolves.
+- F5 rewards the anticipated arrival. The share of that information the listener had anticipated is p(t−), the pull back just before.
+- **So an arrival is worth d(t−) × p(t−):** the doubt resolved, times how far it was foreseen. A whole path's ARRIVAL WORTH is the sum over its arrivals.
+- **Across parts, "foreseen" means every part pointing home at once,** so p is the geometric mean of the parts' pulls. A product: one part that does not point home takes the foresight down.
+
+**Together at the arrival, staggered on the way (Window 45 and PULL reconciled).** Window 45 found that peaks together move listeners. The first piece's PULL found that staggered departures enclose area. Both now follow from one account:
+- on the way out, parts that leave at different moments build doubt with structure (PULL);
+- at the arrival, parts that point home together make the return foreseen (the product in p).
+- Together at the arrival, staggered on the way.
+
+**What it does (made-up songs; `path/arrivals.py`, `path/arrivals_demos.py`):**
+
+| song (8 or 16 bars) | ARRIVAL WORTH | played backwards | chords re-dealt at random: share lower | tune re-pitched at random: share lower |
+|---|---|---|---|---|
+| I IV V I, twice | 2.82 | 1.22 | 1.00 | 0.98 |
+| I vi ii V7 I IV V7 I | 2.38 | 0.72 | 1.00 | 0.96 |
+| 16 bars, cadences at 4, 8, 12 and 16 | 3.70 | 1.11 | 0.94 | 0.94 |
+| 16 bars, one cadence at the end | 2.59 | 1.16 | 0.70 | 1.00 |
+
+- Damage lowers it, as JOURNEY did not.
+- Backwards lowers it by half or more.
+- It is exact under transposition.
+- It is a sum over events of a state that carries history: d is built by the journey, p by the moment before.
+
+**The best journey law carries over.** The doubt resolved at an arrival, d(L), grows with the time away L and saturates under the leak, as the loop's area did. So the worth per unit of time, d(L) × p ÷ (L + r), has the same interior best (L\* ≈ 1.15 τ at r = τ). Each time scale has its best spacing of arrivals.
+
+**Where this one is a recipe, said first:** pushed hard, it asks for a foreseen cadence at the best spacing at every scale. The content of the route stays free; the cadence and its spacing do not. Lightly, then, as before.
 
 ## 10. Next
 - A home that moves (modulation, the final lift), as a path on the space of keys.
