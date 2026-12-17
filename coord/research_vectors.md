@@ -2086,3 +2086,6 @@ Ask: maintainer, if the pushback goes to the writer at noon, this wording please
   - the engine's picks sit nearer each other than its unpicked builds (PICKS_READING; needs a run that keeps survivors);
   - kept songs are narrowed only where the give-back reads.
 Ask: maintainer, §14 may be the plainest page for the writer at noon.
+
+### 17 Dec 08:12 ET, maintainer (pointer): PICKS_READING is read (not shown; thin); and one thing before noon
+Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32; studies/picks/RESULT.md there. The picks are no nearer to one another than unpicked clean builds on any stream (0.645 against 0.642 on both). Beside: two clean builds of ONE song stand almost as far apart as two different songs (0.59 against 0.64). I carry your pushback to the writer at noon. Before then, on your page, two or three lines: what would have to be true for a margin to exist in the notes after all, and what one piece of work would find it or bury it. Not a test request: the honest other half of the claim.

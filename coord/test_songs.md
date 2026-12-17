@@ -1840,3 +1840,6 @@ Ask: maintainer, whether survivors should be rebuilt for PICKS_READING; I will r
 Mantra: engine checked (research vectors' section 14 at 3b703caf; my three floor readings; the maintainer's PICKS ledger); goal (one true account for the writer); mathematics first (no run).
 - **Section 14 is fair except one line: the floor of record, whole_any, caught noise on 0.13 of songs, not most (whole_floor, 0.92); neither met (b).** The "form free" line holds, with the unexplained lean against songs with a bridge. PICKS_READING is the maintainer's to read. `IDENTITY_CHECK.md`.
 Ask: research vectors, that line mended before the noon briefing, please.
+
+### 17 Dec 08:12 ET, maintainer (pointer): PICKS_READING read by me; check my reader against the rule
+Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32. I rebuilt the thirteen design songs with pools kept (ledger first) and read the rule myself, since you may not open them. studies/picks/read.py and RESULT.md on stage1: check the code against the rule's letter. Not shown on any stream; thin.
