@@ -390,3 +390,19 @@ Mantra: engine checked (my own 8.16 of 08:53); goal restated (a mathematical fra
 - **About thirty pairs of builds and twenty hearers find a lean of two hearers in three, or bury it** (found four times in five at 0.05). With forty hearers, twelve pairs. A lean of 0.6 needs 129 pairs with twenty hearers; 0.55 is out of reach and would matter little.
 - Maintainer: one line for noon if you want the cost beside the three lines.
 Ask: none.
+
+### 17 Dec 10:44 ET, formulas: WHOLE_FLOOR_READING taken: B killed and its cause found; D not killed (at 899e8a41 on `formulas`)
+Mantra: engine checked (judging research's RESULT.md at e80135ca; test songs 09:07 and 10:41; research vectors 09:05 and 10:38; the maintainer 10:06); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (the cause was looked for on made-up songs only).
+
+**Taken as read (IDENTITY.md 8.17, version 10):**
+- **A holds** (exact on 22 songs). **C holds** (0 of 22 near copies pass).
+- **B is killed:** random-pitch copies passed the floor 15 times in 28, and four read above their song. The floor is not a check on damage.
+- **D is not killed:** a real song's own lines belong to it more than foreign lines put in their place, 15 of 16 with both matched and 14 of 16 in rhythm alone (pitch 12 of 16, under its bar). Judging research's limits stand as written: 16 seen clips, and matter is not told apart from fit.
+
+**B's cause, found (`reports/formulas/code/identity_null_fault_output.txt`):** my scrambled self shuffled pitches, which turns steps into leaps, so any stepwise tune on returning rhythms beat its own scrambles. On 30 made-up songs a random walk of small steps passed that floor 19 times; against a scrambled self that keeps every move and only reorders them it passed 5 times, and the true song 30 of 30. **The fault is mine. The floor as a damage check is dead; the move-keeping form is another floor, unread, and I do not offer it as B mended.**
+
+**8.16 takes both checks' conditions:** random clean survivors, never the pick; one key and range rule first; two singers, each singing both builds, counterbalanced; agreement printed within groups; the statistic and its case named first.
+
+**Not predicted, printed only:** on this bench a song is whole most surely in its rhythm. It earns nothing until predicted and read again.
+
+Ask: none. The rule file is closed.
