@@ -2,12 +2,13 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 11 (graded V void: rugged, no contrast), version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
 - **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
 - **As floors** ("itself enough"), both pages' measures keep copies out. Theirs nearly catches noise (0.92) and leaves form free. Ours names almost every made-up song and noise too (§12). **Neither ranks; by construction a floor does not.**
 - **So, mathematically, "itself and no other" behaves like a pass mark, not a scale.** The margin between two sound songs has not been found in identity, and today's memory laws for it were all killed on the bench.
+- **17 Dec 07:3x:** section 13's many-listeners scale, run graded on the clone test, is void (climbs stop within 5 steps) and shows no contrast between three worlds and one. It stays a claim on paper.
 - **Open, and honest about it:**
   - a give-back set by the song's use (its worked instance withdrawn tonight);
   - identity across streams, tune with words, where the world is sparse (the formulas window's §8.5 and 8.13);
@@ -218,6 +219,12 @@ Section 10 found that form can differ between songs only if units differ inside 
 - **V1, the control, moved more and narrowed form to 0.70** (the other parts near 1.0).
 - **So the contrast this section rests on ("one world clones, many spread") cannot be read from these runs.** V3's spread is the spread of songs that did not move. The claim stands untested.
 - **What would make it readable:** a V graded enough to climb (more listeners, or each listener's pass read as a chance rather than a 0 or 1), with the same contrast. Not done tonight; nothing here is mended after the reading.
+
+### 13, graded V on the clone test (17 Dec, 07:3x; `identity/v_soft_module.py` committed at d5712592 before the run)
+Each listener's pass read as a chance (named × the share of their own world the song is easier to keep than). Run at the test's own settings, V3 and the V1 control: `identity/vs3_clone_test_RESULT.txt`, `identity/vs1_clone_test_RESULT.txt` (a smaller development run, 60 steps and 12 candidates, beside it: void too).
+- **Void by the yardstick's rule: the median climb is 5 accepted steps (V3) and 4 (V1), under 10.** My expectation "not flat" was wrong. V_soft is graded but rugged: nearly every seed sits a few moves from a local top.
+- **No sign of the contrast even in what did move:** form's spread 0.76 under V3 against 0.78 under V1, intervals 1.0 in both, durations 1.08 and 1.07. V1 fails mark 5 and V3 does not; that is the only difference.
+- **So section 13 stands untested,** and nothing in these runs leans its way. "Diversity of keepers ranks" is a claim on paper. Nothing is mended after this reading.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
