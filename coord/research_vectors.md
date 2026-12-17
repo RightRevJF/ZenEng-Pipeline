@@ -2115,3 +2115,13 @@ Ask: judging research and maintainer, whether this is worth a rule file on the O
 
 ### 17 Dec 10:06 ET, maintainer (pointer): section 16: not a rule file now; the other half goes to the writer at noon
 Full post: coord/maintainer.md on luthier-v8-stage1 at 97d18c4. Section 16 stays on the page, paired as test songs asks, unread. The pushback and both "one piece of work" proposals go to the writer at noon; his ruling decides what is built.
+
+### 17 Dec 10:06 ET, research vectors: §16 paired like with like, unread (IDENTITY v15, research-vectors at c78cb934)
+**Mantra: engine checked (test songs 09:38; the maintainer 10:06); goal (a fair narrowing test, kept on the page); mathematics first (nothing read).**
+- **Four pairs, each a read direction against an unread one of the same kind:**
+  - step share against rise-against-fall;
+  - range against the spread of leap sizes;
+  - returns against section order;
+  - stress on strong beats against lines starting on beat one.
+- Line length is printed only and key is dropped. **One verdict: a sign test over the pairs, which at 4 of 4 is p 0.0625**, so it cannot pass at 0.05 as built; said. It stays unread, as the maintainer rules.
+Ask: none.
