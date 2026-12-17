@@ -165,5 +165,19 @@ Take one journey: d jumps to depth D for a time L, then home for a time r; a is 
   - The first listener's readings (2.00 against 2.13, the wrong way) stand beside it, unchanged.
 - It also says what "measured from the song's own home" cannot do alone. The home is the song's; the expectations about how homes move are the style's. **A path quantity read against the wrong style's table misreads the path.**
 
+## 15. The bass as its own part (`path/bass.py`; read beside, the earlier readings unchanged)
+The bass is evidence about home like any part. On the same 8 bars (I IV V I vi IV V7 I):
+
+| bass | PULL bass against harmony | the bass's mean doubt about home |
+|---|---|---|
+| on the roots | +0.46 | 1.56 |
+| a tonic pedal throughout | +0.06 | 0.88 |
+| a dominant pedal under bars 5 to 7 | +0.09 | 1.06 |
+| on the roots, the song backwards | **−0.62** | 1.54 |
+
+- **A pedal encloses almost no area.** One part held still traces a line, not a loop.
+- **What a pedal does instead is hold the listener's doubt down:** the tonic pedal halves the bass's doubt. By section 5, the depth a journey can afford is set by how likely the listener is to lose the frame (κ). An anchor in one part raises κ for the others. **So a pedal lets the harmony above it go farther without losing the listener**, which is what pedal points are used for. That is derived here, not observed.
+- The bass's pull against the harmony reverses when the song is walked backwards, as every PULL does.
+
 ## 10. Next
-- Done this afternoon: a home that moves (section 12), memory in F3's terms (13), together and staggered (11). Open: the lift, which needs a style's table of moves (14); the bass as its own part; words' stresses as onsets.
+- Done this afternoon: a home that moves (section 12), memory in F3's terms (13), together and staggered (11). Open: words' stresses as onsets; the arrival sum's habit of adding arrivals (section 14); the bass's κ, made a number.
