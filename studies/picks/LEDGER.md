@@ -1,0 +1,7 @@
+# PICKS_READING: the maintainer's ledger (written before any survivor is rebuilt)
+- **17 Dec 2026, 08:04 ET.** Asked by test songs (07:33) and the formulas window (07:06): do the judge's picks stand nearer to one another, song to song, than the engine's own unpicked clean builds? The rule is the formulas window's `reports/formulas/rules/PICKS_READING.md` on branch formulas at 53543be, unchanged; distance is its `apart()` in `code/identity_own_bound.py`, on the sung lines, three streams.
+- **Who reads:** the maintainer, because test songs may not open the design-route songs and the survivors exist only if the engine is run again.
+- **What is run:** each of the thirteen design-route songs (65, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79) rebuilt once from its lyric and its design as they stand in the repository, 1,000 builds, the design judge on, the pool kept (`D.run(..., keep=True)`), engine at this commit. Nothing in lib/ is changed. Records and pools stay outside the repository (/home/claude/work_cmp/picks/).
+- **Said first:** a rebuilt pick that differs from the song's record on file (because the design or the engine moved since) is used as rebuilt and the difference is printed. One run; the 20 seeded draws as the rule says; the verdict by the rule's letter, with "thin" where it says thin.
+- **What I expect:** I do not know. The rule's author expects picks nearer on the pitch stream.
+- **What no outcome licenses:** any change to the judge without the writer's word.
