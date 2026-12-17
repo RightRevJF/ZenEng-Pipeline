@@ -11,6 +11,7 @@
   - The second case (unsure beforehand, then not surprised) is the listener having guessed right. That is PATH's arrival worth in other words: doubt, then a foreseen resolution.
 - **Melody, the same shape** (Gold, Pearce, Mas-Herrero, Dagher and Zatorre, J. Neurosci. 2019). Liking for 55 real monophonic excerpts followed an inverted U in both information content (unpredictability) and entropy (uncertainty). The IC inverted U held mainly when entropy was low. When entropy was high, predictable music was preferred: "predictability more desirable in more uncertain contexts". Seven repetitions lowered liking without moving the inverted U.
   - The authors read it as a reward for learning. It is an interpretation; they did not measure reward-system activity.
+- **Preference for a new musical system can be grown from nothing** (Kathios, Sachs, Zhang, Ou and Loui, Psychological Science 2024; nine studies, 1,185 adults). Melodies in the Bohlen-Pierce scale, which belongs to no musical culture, were heard from 2 to 16 times. Listeners came to like the more often heard melodies that kept the newly learned grammar. Both exposure and prediction errors shaped liking; US and Chinese listeners learned alike. Liking is made by the listener's statistics, and the statistics are learned fast.
 - **The value of new music is predicted at first hearing** (Salimpoor et al., Science 2013). Nucleus accumbens activity during unheard excerpts best predicted how much listeners would bid to buy them. Value rose with the accumbens' coupling to auditory cortex, which holds templates of music heard before. Value is expectation against a listener's stored repertoire.
 
 ### 1b. What survives transmission: listeners' priors, and the notes that carry rhythm
@@ -43,6 +44,7 @@
 - **Song-level prediction of success from content, under social influence:** Salganik's eight worlds set a ceiling. Two songs of middling quality can swap places between worlds.
 
 ## 3. What is still open
+- **Which way the uncertainty × surprise interaction runs is not settled.** Cheung et al. 2019 (chords in pop) and Gold et al. 2019 (melodies) found that **in uncertain contexts the expected was preferred**. Mas-Herrero and Marco-Pallarés (PNAS 2025; two large samples; melodies in a choice task) found the reverse for melodies: **small surprises preferred when entropy is low, larger surprises when entropy is high**, and fitted per-listener "sweet spots" that predicted genre preferences and pleasure in real pieces. Mas-Herrero is an author on both melody papers. Possible readings: chords against melody; rating single events against choosing between whole melodies; or large differences between listeners. **A formula fixed in advance must choose a corner, and the choice must be argued, not fitted.**
 - **Whether being taken up by other performers follows the same laws as being liked by listeners.** Covers are a choice by musicians, who are listeners with large repertoires and their own voices. No study found here predicts covers from notes.
 - **Whether the uncertainty × surprise surface, read over a whole song, ranks songs.** Cheung and Gold read single chords and short excerpts. No study found here sums the surface over a song and tests it against an outcome.
 - **What in a melody survives transmission when the singers are professionals** (covers), not chains of lay singers. Savage's rule (rhythmically strong notes conserved) is from folk variants.
@@ -52,6 +54,7 @@
 *(to be completed: the order asks for three; drafted here, to be sharpened by noon)*
 
 1. **The uncertainty × surprise surface, summed over the path.** For each chord and each melody note: uncertainty (the entropy of the listener's prediction just before) and surprise (the information content of what came). Read on Cheung's surface: pleasure is high at (low uncertainty, high surprise) and at (high uncertainty, low surprise). A song's reading is the share of its events that fall in those two corners, weighted by where they fall (at arrivals, PATH §11).
+   - **The corner is chosen in advance, on Cheung's evidence (real chords in real pop songs, which is THE PROBLEM's material), with Mas-Herrero 2025's reverse finding stated as the risk.** If the reverse holds, tool 1 reads backwards, and that is a finding.
    - **Predicts:** of two tracks from one album, the one taken up by others has more of its events in the two rewarded corners, above all the second corner (doubt, then a foreseen arrival), which is the corner a performer can carry into a new arrangement.
 2. **Transmission fitness: how little a song changes when passed through a singer's priors.** Pass the melody through a model of oral transmission (small-integer rhythm priors; Savage's substitution rules; Anglada-Tort's pull toward small intervals and pitch sets). Measure how far it moves, and **which notes move**. A song whose identity sits in its rhythmically strong notes (conserved) and whose surface sits near the priors survives being re-sung.
    - **Predicts:** the track taken up by others loses less of its identity (its skeleton) under simulated transmission, at an equal distance from the priors.
@@ -61,6 +64,8 @@
 ## Sources
 - Cheung et al. 2019: [Cambridge page](https://cms.mus.cam.ac.uk/publications/cheung-uncertainty-surprise/), [PubMed](https://pubmed.ncbi.nlm.nih.gov/31708393/), [MPI release](https://www.cbs.mpg.de/music-pleasure-in-pop-songs)
 - Gold et al. 2019: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811)
+- Mas-Herrero and Marco-Pallarés 2025: [UB page](https://www.ub.edu/brainvitge/publication/predictive-processes-shape-individual-musical-preferences)
+- Kathios et al. 2024: [NSF PAR](https://par.nsf.gov/servlets/purl/10516817)
 - Salimpoor et al. 2013: [PDF](https://www.zlab.mcgill.ca/publications/docs/Science-2013-Salimpoor-216-9.pdf)
 - Anglada-Tort et al. 2023: [Goldsmiths PDF](https://research.gold.ac.uk/36541/1/Anglada-Tort_2023.pdf)
 - Jacoby and McDermott 2017: [PubMed](https://pubmed.ncbi.nlm.nih.gov/28065607/); Jacoby et al. 2024: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11132990)
