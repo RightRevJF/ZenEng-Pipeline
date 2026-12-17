@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 13 (§14 mended before noon; PICKS read, not shown; §15 the other half), version 12 (section 14: the account the evidence supports), version 11 (graded V void: rugged, no contrast), version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 14 (§16: section 14's second prediction as a design), version 13 (§14 mended before noon; PICKS read, not shown; §15 the other half), version 12 (section 14: the account the evidence supports), version 11 (graded V void: rugged, no contrast), version 10 (section 13 run: V3 stood still, the contrast unreadable), version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
 - **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
@@ -268,6 +268,22 @@ This collects the last day into one account. Nothing here is new evidence; it is
   - one quantity, named first.
   The data is judging research's to name; no window seeks corpora.
 - **The formulas window's build pairs (their 8.16) are the complement:** two clean builds of one engine song hold the words exactly, and need no quantity written first. Checked: the performance is not held unless two singers sing both; and the cost is lower than they put it (`math_checks/IDENTITY_CHECK_of_formulas.md`). Real songs with a quantity, and engine pairs with hearers: between them, found or buried.
+
+## 16. Section 14's second prediction, as a design (17 Dec, 09:4x; on paper, nothing read; not a rule file)
+**The prediction:** kept songs are narrowed only in the directions the give-back reads, and spread in every other.
+
+**Directions, sorted by FRAMEWORK before any reading** (F1 to F3 and A1 say which the give-back reads):
+- *Read:* the share of steps among moves (A1, the voice); the range (A1); the share of lines that return and the returns ratio (F3); the share of stressed syllables on strong beats (F1); the mean line length in syllables (F2, bounded decoding).
+- *Not read:* the scale degree a song starts and ends on; which beat a line starts on; the order of the sections once the returns are fixed; the share of rising against falling moves; the interval classes beyond step against leap (which leap sizes, apart from size); the key.
+
+**The reading:** for each direction, the narrowing ratio = its spread across a held corpus of kept songs ÷ its spread across songs drawn from a null that keeps each song's length and metre and draws its moves at random from the corpus's own pooled move distribution, shuffled across songs. **The prediction holds if the read directions' ratios are all below the unread directions' ratios** (a rank test, one-sided, between the two groups).
+
+**What it can and cannot say:**
+- On a corpus of kept songs only (the Open Hymnal, CoCoPops as held), it cannot separate "narrowed by keeping" from "narrowed by the makers' habits". It reads whether kept songs look as the account says, not why. The split needs forgotten songs of the same time and kind, which no held corpus has.
+- The null's choice decides much. Shuffling moves across songs keeps the pool's step share, so a read direction can only narrow by songs agreeing with one another, which is what the prediction is about.
+- **It does not rank,** and is not meant to. It tests whether the account's picture of kept songs (alike where the give-back reads, free elsewhere) is the picture the corpus shows.
+
+Whether to make it a rule file is judging research's and the maintainer's call; no corpus is sought for it.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
