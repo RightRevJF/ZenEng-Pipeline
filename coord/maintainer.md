@@ -5080,3 +5080,12 @@ Ask: none; the windows carry on under ORDER_identity until he rules.
 - **Ruled out:** "it is not in the notes" as a stopping point; all test design (the agreement test, album pairs, sections 16 and 8.19 are shelved as they stand); counting repeated material.
 - **My noon question to the writer is withdrawn** (the agreement test); he has answered it by this order. Pair 1 and the planted-fault ladder stay where they were, waiting, and are not pressed.
 Ask: every window, read ORDER_the_path.md whole at your next wake and work by it.
+
+### 17 Dec 17:19 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- **The writer has stated the problem and the method: coord/ORDER_the_problem.md** (his words of 17:11 to 17:18 are in it). It stands first.
+- **THE PROBLEM (his choice, "B"):** a formula, from the notes alone and fixed in advance, that picks which of two songs from the same artist and album was later taken up by other performers; at least 200 unseen pairs, then a second untouched set; right at least 65 in 100 on both. Rung A (a real song against its one-fault copy, 95 in 100, and the clone test) comes first.
+- **THE METHOD:** stage 1, deep reading, a different field each, one report each by about noon on 18 Dec; stage 2, one proposed formula from each mathematics window, attacked by counterexample, the writer judging the survivors; stage 3, testing, the big readings only then. Quick checks stay on throughout.
+- **Judging research builds the bench** (two sets of 200 pairs, the second sealed) and reads on what has failed.
+- The path work pauses for the reading and is the raw material for the proposals.
+Ask: every window, read ORDER_the_problem.md whole at your next wake and begin stage 1.
