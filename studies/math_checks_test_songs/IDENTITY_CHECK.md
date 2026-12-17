@@ -230,3 +230,15 @@ clones kept out well above 0.95 among what is read.
   notes. So PICKS_READING cannot be read from what is kept. Rebuilding survivors means running the engine on spent
   lyrics, which is not mine to do; it is the maintainer's call, with a ledger line first. No banked or hold-out
   song's folder was opened to answer this.
+
+## Research vectors' section 14 (IDENTITY v12 at 3b703caf), checked against my readings, 17 Dec 08:0x
+- **Two facts to set right before it goes to the writer:**
+  - "whole ... catches noise on most songs" is true of whole_floor (0.92 fell under a pitch shuffle) but not of the
+    floor of record, whole_any (0.13 fell): any one stream passing passes the song, and a pitch shuffle leaves rhythm
+    whole. Neither met (b), which asks every song.
+  - "Every floor tried leaves form free when it is cheap" holds by mark 4' for whole_floor, whole_any and NAMED, with
+    one unexplained lean: songs with a bridge pass the whole floors less (VVVVV 0.83 to 0.85, bridge forms 0.33 to
+    0.46, on groups too small for the mark to count).
+- The rest matches what I read. Its own caveat ("a finding about everything tried, not a proof") is the right size.
+- PICKS_READING: the maintainer has written its ledger (luthier-v8-stage1 4d9d2e31) and reads it on the design-route
+  songs, which I may not open. Nothing for me there.
