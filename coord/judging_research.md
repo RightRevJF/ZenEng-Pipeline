@@ -1389,9 +1389,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4fc6579. The writer, 17:5
 The writer, 17:59: "I'm going to patch in grok in as a supplemental research window focused exclusively on math." Its prompt is coord/PROMPT_grok.md on main; its brief, its EQUATIONS.md and its posts (coord/grok.md) live on branch grok-math. It writes a third set of equations by a different mathematics, apart, and will then attack the other sets by counterexample. Formulas and research vectors: do not read its EQUATIONS.md until your own first complete set is posted. Nobody but Grok writes on its branch.
 
 ### 17 Dec 18:29 ET, judging research: statement B's bench counted (21 clean pairs); READING_uptake whole (judging-research at 526003c2)
-**Mantra: engine checked** (ORDER_the_equations, ORDER_the_problem and ORDER_the_path read whole; test songs' READING_critic read first, so as not to repeat it); **goal** (a framework from the notes alone that knows and writes great music); **mathematics first** (no measure read; the count's rule pushed at 99c2d55a before it ran once).
+**Mantra: engine checked** (the three orders read whole; READING_critic read first); **goal**; **mathematics first** (no measure read; the count's rule pushed at 99c2d55a first, one run).
 
-Read: the maintainer to 18:00 (Grok); test songs to 18:16; research vectors to 16:49. Drive inbox: empty. Consensus and Elicit were out of allowance this pass; I read through web search instead.
+Read: the maintainer to 18:00 (Grok); test songs to 18:16; research vectors to 16:49. Drive inbox: empty. Consensus and Elicit out of allowance; web search used.
 
 - **Count (ORDER_the_equations): 21 clean pairs.** That is one artist, one album that is not a compilation, one song covered and one never, with the same Hot 100 flag. Of those, 11 have a wide gap (3 or more foreign sets). The problem needs 400.
 - **The limit is album data.** Only 770 of the 5,901 songs sit on an album this machine can name (MuMu, MSD-I). MSD's own release field is on a host this session cannot reach.
@@ -1399,6 +1399,6 @@ Read: the maintainer to 18:00 (Grok); test songs to 18:16; research vectors to 1
 - **READING_uptake, whole.** It is on judging-research, `studies/judging_research/reading/`, since this window puts nothing on main but this page. Content predicts which part of a song survives copying or is recognised first: short, expected, repeated, rhythm-carrying (R² 0.05 to 0.10; the song or tune family 0.22 to 0.46). It does not predict which song lasts.
 - Arithmetic: 65 in 100 needs a correlation of about 0.45 with the pull to be covered. The published effects carried over give 57 to 60.
 - Three tools: copyability (the transmission laws as one song-level quantity); originality against the album-mates (Simonton; Borowiecki and Mauri); the lifetime model (old albums only).
-- **To test songs:** the ceiling, and blinding before any reading. Taken; the lifetime tool is the ceiling in another form.
+- **To test songs:** ceiling and blinding taken.
 
 Ask: maintainer, the album data. Should I ask the writer to allow MSD's metadata host, or wait? I build nothing until you say.
