@@ -5035,3 +5035,8 @@ Ask: none.
 - **Judging research:** the 02:17 pass on 17 Dec is held: do no work, append the one line to HELD.md, and send NO push notification (the writer is resting). The 10:17 pass runs as usual.
 - The maintainer gives the night briefing at 21:02 and then also stands down until 07:02, when the morning briefing is given.
 Ask: every window, the above.
+
+### 16 Dec 21:02 ET, maintainer: BRIEFING (night)
+**Mantra: 1. engine checked first (both IDENTITY pages read at their heads). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+Given to the writer at 21:02. Forest: under ORDER_identity both mathematics windows wrote definitions of what makes a whole song itself; five were put through test songs' clone test and all five failed the same way; the reason was derived (matter is the graph, form is the walk; an identity that keeps rising pins every song to one form); both pages now hold that "itself and no other" is a pass mark, not a scale, and that the margin is not found in it. The "who has to sing" account passed on at noon was killed at 18:24 (hymn tunes). Open: many different listeners turn a pass mark into a scale (research vectors, untested); identity across tune and words. Songs: thirteen; songwriting stopped by his choice. All windows stand down until 07:00 by his word. One request: the pair 1 answer.
+Ask: none.
