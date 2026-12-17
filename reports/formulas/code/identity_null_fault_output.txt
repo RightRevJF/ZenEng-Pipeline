@@ -1,0 +1,8 @@
+made-up (30 songs)                             pitch-shuffle null: pass, EXCESS    move-order null: pass, EXCESS
+the song                                                       30/30      70.5                 30/30      58.2
+its pitches random, with leaps                                  2/30       0.3                  1/30       0.6
+a random walk of small steps on its rhythm                     19/30      15.9                  5/30       6.9
+
+real	0m36.122s
+user	0m35.520s
+sys	0m0.024s

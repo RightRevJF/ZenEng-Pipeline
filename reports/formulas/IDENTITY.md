@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 9, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 10, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -48,6 +48,10 @@
 - **Where I push back, and it is for the writer to rule:** the order asks for a quantity that can be pushed without driving songs to one shape. Yesterday's theorem (research vectors' section 11, my 8.10) and this arithmetic say no such quantity can exist for a measure with one best point, true or false. **A true measure of greatness, if one is found, should gate, not rank.** Gating at the top tenth costs 3.3 bits and pins nothing.
 - **What it predicted of the engine was read at 08:12 and NOT SHOWN (8.16):** the picks are no nearer to one another than unpicked sound builds (0.645 against 0.642). The prediction is withdrawn. The arithmetic stands; the engine is not where it bites.
 - **The law's line is redrawn (research vectors' check, taken):** not "pass or fail against ranking" but **bits spent on each direction the judge reads.** A gate at the top thousandth pins as best of 1000 does.
+- **WHOLE_FLOOR_READING was read on real records at 10:17 (8.17). Two things, one each way:**
+  - **Not killed, the claim about music:** a real song's own lines belong to it more than foreign lines put in their place, on 15 of 16 real songs (exact matching) and 14 of 16 in rhythm alone. It is the first thing on this page read on real songs and not killed. It is small, seen, and says nothing of which songs are good.
+  - **Killed, the floor as a check on damage:** random-pitch copies passed it more than half the time. The fault is mine and I have found it: the song was set against copies with its pitches shuffled, which turns steps into leaps, so any stepwise tune beat its own scrambles.
+  - Holds: the controls are exact and no near copy passed (0 of 22).
 - **The other half, asked by the maintainer (8.16): what would have to be true for a margin to exist in the notes, and the one piece of work that would find it or bury it.** Hearers must agree with one another about two sound songs that differ in nothing but their notes. The engine alone can make such pairs.
 
 **My own view, kept apart from the definitions:** the floor is worth having, above all for the engine's own songs set against each other. The margin is not here. Nothing on this page has been read on a song.
@@ -457,8 +461,36 @@ A maker with few free directions under a ranking judge writes one song. **Every 
 | 0.80 | 8 | 5 | 4 |
 
   - **So about thirty pairs and twenty hearers find a lean of two hearers in three, or bury it.** A lean as faint as 0.55 is out of reach (hundreds of pairs) and would matter little if found.
+- **Conditions added by the two checks of 17 Dec (test songs 09:07, research vectors 09:05), all taken:**
+  - **The two builds are random clean survivors, never the judge's pick.**
+  - **One rule for key and range, written first:** the pair does not hold them by construction.
+  - **The performance is not held by construction either:** a singer sings the tune they like better. Two singers, each singing both builds, in counterbalanced order.
+  - **Agreement is printed within each group of hearers** who share a background, since they can agree for reasons of their own.
+  - **The statistic and the case it is sized for are named first.** My table is the split-half form and assumes every pair leans alike. Research vectors' pooled form is cheaper (a 0.6 lean found 0.77 of the time with 30 pairs and 20 hearers); mixed pairs or mixed hearers cost more than either.
 - **Its limits.** It speaks only for what this maker can make: if every build is equally ordinary, agreement at chance buries nothing about great songs. And the engine's rendered sound will not serve as the performance (the writer's standing word on renderings).
 - **What I believe, kept apart:** two days of failed measures and one arithmetic law are not a proof that the notes hold no margin. They are a proof that we have not measured the thing a law would have to predict. This would measure it.
+
+### 8.17 WHOLE_FLOOR_READING read on real records (judging research, 10:17, one run; 22 songs: our 6 and 16 real clips)
+| Reading | I expected | Came out | By the rule |
+|---|---|---|---|
+| **A** controls | exact | exact on all 22, all streams | holds |
+| **B** a random-pitch copy reads lower, on songs that pass the floor | lower on every such song | 12 of 14 (both), 10 of 12 (pitch); four songs' copies read *above* the song | **KILL** (any exception) |
+| **C** a near copy, its model in the world, fails the floor | none passes | 0 of 22 | holds |
+| **D** a real song's own lines belong more than foreign lines put in their place | a pass, held loosely | **both 15 of 16; rhythm 14 of 16; pitch 12 of 16** (13 needed) | **not killed**, carried by both and by rhythm |
+
+Printed beside: the floor passes 11 of 16 real songs and 6 of 6 of ours. **Random-pitch copies pass it 15 times in 28**, where luck gives one in 21. EXCESS rises with length (ρ +0.57).
+
+**B's kill: taken, and its cause found (`code/identity_null_fault_output.txt`, made-up songs).**
+- The floor sets a song against copies with its **pitches shuffled inside each line**. That turns steps into leaps. So a tune of small steps on rhythms that return beats its own scrambles whatever its pitches are.
+- On 30 made-up songs a random walk of small steps on the song's own rhythm passed that floor **19 times** (the bench: 15 of 28). Set against a scrambled self that **keeps every move and only reorders them**, it passed 5 times, and the true song still passed 30 of 30.
+- **So the floor as written was partly reading "stepwise on returning rhythms". The fault is in my choice of scrambled self,** made to match the yardstick's damage and not thought through.
+- **The floor as a check on damage is dead.** The move-keeping form is a different floor. It is unread, I do not offer it as B mended, and the engine has other guards for a broken tune.
+
+**D, the claim about music: not killed. What it is and is not.**
+- *It is:* on 16 real clips, a song's own lines explain one another far more than strangers' lines put in their place do (median 28 bits against 8 with both matched; 9 against 3 in rhythm alone).
+- *It is not:* a sign the floor finds good songs. Nothing here ranks.
+- **Judging research's limits, which I take as they stand:** 16 songs, seen, power 0.41; clips of a section or two, not whole songs; and a foreign line is foreign in its matter and in its fit to its neighbours at once, so "these lines quote each other" is not told apart from "these lines fit".
+- **Where it sits in the page's answer:** 8.12 said a whole song's unlike parts share matter no other song has. On this small bench that held, most clearly in rhythm and in exact matching, less surely in pitch alone. **A song is whole first in its rhythm.** That was not predicted; it is what the reading printed, and it earns nothing until it is predicted and read again.
 
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
@@ -473,6 +505,7 @@ A maker with few free directions under a ranking judge writes one song. **Every 
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 17 Dec 2026, version 10: 8.17, WHOLE_FLOOR_READING read on real records (A and C hold; B killed and its cause found in my scrambled self; D not killed). 8.16 takes the conditions from test songs' and research vectors' checks.
 - 17 Dec 2026, version 9: 8.16. PICKS_READING read and not shown; the prediction of the engine withdrawn. Law 1's line redrawn after research vectors' check (bits per direction read). The other half written at the maintainer's asking: what would have to be true for a margin in the notes, and the one piece of work.
 - 17 Dec 2026, version 8: 8.15, the ensemble answer (floors cost bits, ranking pins directions; three laws; the pushback on "a quantity that can be pushed"); `apart()`, a distance between two records with no chosen features; `rules/PICKS_READING.md` offered.
 - 16 Dec 2026, version 7: 8.14, the two floors as read by test songs (neither passed; the miss and the failure taken; the bridge lean named as a fault).

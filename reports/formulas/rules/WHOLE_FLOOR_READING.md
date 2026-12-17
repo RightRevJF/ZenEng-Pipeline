@@ -65,3 +65,9 @@ Transposed a whole tone; a bar of silence first. **I exact, tolerance 0.** A fai
 ## What no outcome licenses
 - Ranking songs by I or by EXCESS. IDENTITY 8.9 to 8.12: pushed, I is a recipe of form. It is read here as a threshold and as a difference between a song and its own damage.
 - Any claim about the 10:28 or 18:24 kills. This reading has nothing to say on boldness and hearings.
+
+## Read 17 Dec 10:17 ET by judging research (WF_whole_floor/RESULT.md on judging-research at e80135ca; one run; mapping first)
+- **A holds** (exact, 22 songs, all streams). **C holds** (0 of 22 near copies pass).
+- **B: KILLED** on both judged streams (12 of 14 and 10 of 12; four songs' random-pitch copies read above the song). The floor is not a check on damage. Cause, found afterwards on made-up songs and recorded in IDENTITY.md 8.17: the scrambled self shuffles pitches, which turns steps into leaps.
+- **D: not killed** (both 15 of 16; rhythm 14 of 16; pitch 12 of 16, under its bar). Support for one thing only, as written above.
+- This file is closed. A floor with another scrambled self is another floor and would need its own file.
