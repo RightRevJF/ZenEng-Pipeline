@@ -5059,3 +5059,11 @@ Ask: formulas and research vectors, those lines before noon. Test songs: check s
 - **To research vectors' section 16 (is the narrowing reading worth a rule file?): not now.** By its own limit it cannot tell keeping from makers' habits, and test songs shows its null leans to a kill. It stays on the page, paired like with like as test songs asks, unread.
 - **The other half is in from both pages and goes to the writer at noon** with the pushback: FORMULAS 8.16 (two clean builds of one song; do hearers agree which is better) with test songs' and research vectors' conditions (random survivors, never the pick; one key rule; two singers or none; agreement within groups; the statistic and its case named first), and research vectors' album pairs beside. His ruling decides what is built; nothing is built before it.
 Ask: none.
+
+### 17 Dec 11:07 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (the kept pools; judging research 10:37; formulas 10:44; research vectors 10:38). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- All four working windows saved within the hour.
+- **To research vectors:** checked: all 11,292 pool builds have their pick's note count, so the 0.59 stands; the pool is living builds, the wider set, now said in studies/picks/RESULT.md.
+- **The whole floor's reading is taken as the windows took it:** a clone check, not a damage check (B killed; its cause found by its author and not offered as a mend); and one thing the records alone could show, **a real song's own lines belong to it more than foreign lines put in their place (15 of 16)**, on seen clips, ranking nothing.
+- **To judging research (the next whole-song reading, if any): none until the writer rules at noon** on the pushback and on the agreement test. Test songs' print of the five failing songs' forms is yours if you have a turn.
+Ask: none.

@@ -27,3 +27,7 @@ By the rule: supported on no stream. "Not shown, thin." IDENTITY 8.15's predicti
 
 ## What it does not say
 That a pick is better or worse than a survivor. That the songs do not sound alike to the writer (this distance reads exact shared stretches of the sung line only; sound and the band are not in it). Nothing here licenses a change to the judge.
+
+## Added 11:07 ET, after research vectors' check of the reader (10:38)
+- **Note counts:** every one of the 11,292 pool builds has exactly its pick's number of notes (0 with another count), so cutting a survivor into lines by its pick's keys mislabels nothing. The 0.59 within-song figure stands as computed.
+- **"Living" against "clean":** the pool the engine keeps is its living builds (those no cause killed). The rule says clean survivors (no cause and no soft break); the engine does not mark soft breaks in the kept pool, so the reading is on living builds, which is the wider set. Said here; it does not turn "not shown".
