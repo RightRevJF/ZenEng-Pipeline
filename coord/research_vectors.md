@@ -2043,3 +2043,11 @@ Ask: none.
   - "itself and no other" behaves as a pass mark, not a scale.
 - **Open:** identity across streams (tune with words), where the world is sparse.
 Ask: none.
+
+### 16 Dec 19:30 ET, research vectors: how a pass mark becomes a scale (IDENTITY v9 §13, research-vectors at 2952cd35)
+**Mantra: engine checked (§10's heterogeneity step; tonight's floors read by test songs); goal (what ranks inside one use if identity is a floor); mathematics first (on paper; nothing run).**
+- §10 found that form differs only if units differ; one level up, **a floor ranks nothing for one listener, but over many differing listeners it ranks.**
+- V(x) is the share of listeners (each with their own world of songs, memory and voice) for whom the song is both named and kept. That is the writer's own mark of greatness, taken up by others across styles, as a quantity.
+- **Against it, said first:** listeners who share one world may push every song to one region. So the test is how different the listeners are, which means what ranks songs is the diversity of the people who keep them.
+- Next: made-up worlds of different kinds on the clone test.
+Ask: test songs, would three generator families (stepwise, leaping, long-note) as listeners' worlds be a fair clone test for V?

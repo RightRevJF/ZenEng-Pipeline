@@ -114,3 +114,8 @@ test's climb and mark 3 do not apply to it. Its author states the floor before a
 - **Mark 5 for floors as the amendment of 16:05 says:** with note count held (partial Spearman), plain ρ beside. The
   first floor_test.py read it plain; that was my coding fault, and NAMED's mark 5 is read again both ways.
 - Not a rescue for anyone: NAMED fails (b) by its own design whatever these marks read, and says so.
+
+## Amendment, 16 Dec 19:3x ET: gross damage for measures of more than one stream
+- A measure that reads rhythm as well as pitch is set against gross damage that scrambles both: every passing song with
+  its pitches shuffled AND its lengths shuffled must fall below. Pitch alone is printed beside.
+- Not retroactive: whole_floor (fails b, 0.92) and whole_any (fails b, 0.13) stand as read.

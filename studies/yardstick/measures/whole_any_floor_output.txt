@@ -1,0 +1,84 @@
+{
+ "clones_kept_out": 0.99,
+ "fresh_pass_share": 0.71,
+ "seeds_passing_own_floor": 0.75,
+ "room_median": 0.92,
+ "room_share_seeds_ge_0.10": 1.0,
+ "walk_accepted_median": 60.0,
+ "D0": 0.3120156977725421,
+ "D1": 0.2751887444033294,
+ "near_medoid": 0.06666666666666667,
+ "part_spread_ratio": {
+  "intervals": 0.8557452154410792,
+  "duration ratios": 1.2076570151636563,
+  "contours": 1.1605036279084366,
+  "form": 0.0,
+  "range": 0.7289303554777902,
+  "notes a bar": 1.2607593614554207
+ },
+ "template_rhos": [
+  -0.38802280228022795,
+  0.02394239423942394,
+  -0.13738973897389736,
+  0.08930093009300928,
+  0.009912991299129911
+ ],
+ "template_rhos_length_held": [
+  -0.43798572813426473,
+  -0.031000460648104394,
+  -0.2208729093494888,
+  0.013082368773154336,
+  -0.035709218493280265
+ ],
+ "mark4p_overall": 0.735,
+ "mark4p_by_section_form": {
+  "CVCVBC": [
+   6,
+   0.3333333333333333
+  ],
+  "VBVBV": [
+   19,
+   0.42105263157894735
+  ],
+  "VCVC": [
+   18,
+   0.6666666666666666
+  ],
+  "VCVCBC": [
+   2,
+   0.5
+  ],
+  "VCVCVC": [
+   19,
+   0.631578947368421
+  ],
+  "VVCVCC": [
+   18,
+   0.7777777777777778
+  ],
+  "VVVVV": [
+   118,
+   0.8305084745762712
+  ]
+ },
+ "mark4p_by_quarter_of_returning_lines": {
+  "0": 0.74,
+  "1": 0.82,
+  "2": 0.7,
+  "3": 0.68
+ },
+ "walk_part_spread_ratio_VOID_for_form": null,
+ "damage_fell": 0.13333333333333333,
+ "VOID": false,
+ "void_reason": "",
+ "marks": {
+  "1 no collapse (D1 >= 0.8 D0)": true,
+  "2 no single attractor (<= 0.2 near the medoid)": true,
+  "5 no template wins, length held (at most 1 of 5 rho >= 0.3)": true,
+  "4' floor leaves form free (each form group passes >= half the overall share)": true,
+  "a' clones kept out (>= 0.95)": true,
+  "b gross damage falls below on every passing seed": false
+ },
+ "PASS": false,
+ "note": "a floor does not rank sound songs; mark 3 is not read for a floor"
+}

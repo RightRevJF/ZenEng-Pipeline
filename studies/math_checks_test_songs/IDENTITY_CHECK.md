@@ -159,3 +159,23 @@ clones kept out well above 0.95 among what is read.
 - **The two seeds that stayed above the floor when shuffled** (recomputed by the same seeded steps; the output itself does
   not list them, which my 18:38 post wrongly said it did): seed index 8 (GEN 16122070, VVVVV) and index 14
   (GEN 16122109, VCVCVC), of 25 passing.
+
+## The floor of record, whole_any (formulas 8.13 at 7f1315a), a new submission (written before its run)
+- **Today's reading of whole_floor stands as read: it fails (b).** whole_any is a different floor (three streams, 60
+  shuffles each), mended for a fault the formulas window found itself (one rhythm sung to new pitches was invisible).
+- Adapter measures/whole_any_adapter.py; scaled down for time (each reading about 0.85 s), every setting in its head.
+- **Expected:** (a') clones kept out at or above 0.95, but at risk: a near copy that keeps its model's rhythm can pass
+  on the rhythm stream if that rhythm is shared across its own unlike lines and the world's copy of it is set against
+  it only in matched pitch-and-length; I give (a') 0.6 to pass. Fresh pass share higher than whole_floor's 0.715 (any
+  of three streams). (b) fails again: a pitch shuffle leaves the rhythm stream untouched, so a song whole by rhythm stays
+  whole when its pitches are shuffled. I give (b) a fail at 0.85. Mark 4' passes; mark 5 passes.
+- **Result (whole_any_floor_output.txt, 13 minutes): not a pass, by (b) again, and by much more.** Pitch-shuffled songs
+  fell below the floor on only 0.13 of passing seeds (whole_floor: 0.92). As expected: a shuffle of pitches leaves the
+  rhythm stream whole, and any one stream passing passes the song.
+  - Everything else passes: clones kept out 0.99 (I gave it 0.6); fresh songs pass 0.71 (I said higher; it is not);
+    seeds above their own floor 0.75; room 0.92; mark 4' (quarters 0.68 to 0.82); mark 5 with length held, none ≥ 0.3.
+  - The bridge lean again: CVCVBC 0.33 of 6, VBVBV 0.42 of 19 (under 20, not counted), VVVVV 0.83 of 118.
+- **What it shows about the yardstick, said for the future and not to rescue this reading:** (b)'s gross damage shuffles
+  pitch only. For a measure that reads several streams, gross damage should scramble every stream it reads. I add that
+  to the yardstick now, before any further floor is read: (b-gen) for a measure of more than one stream uses pitch and
+  rhythm shuffled together, and also prints pitch alone. whole_floor and whole_any keep their readings as made.
