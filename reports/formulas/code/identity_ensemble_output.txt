@@ -1,0 +1,25 @@
+A maker with 12 free directions; the judge reads 3 of them. 400 songs chosen each way.
+
+way of choosing                                bits given up  free directions  pinned  pairs the same  median apart  songs before a clone
+the maker alone                                          0.0             11.7       0          0.0001          4.86                   136
+FLOOR: 3 yes/no tests, 0.7 pass each                     1.5             11.1       0          0.0001          4.45                   102
+GATE: judge's top tenth                                  3.3             10.0       0          0.0002          4.20                    73
+BEST OF 1000 by the judge                               10.0              8.9       3          0.0016          4.06                    35
+CLIMB on the judge to its top                            inf              8.8       3          0.0019          4.03                    33
+BEST OF 1000 by a judge reading 9 directions            10.0              7.2       0          0.0089          3.04                    14
+
+Spread left along one direction the judge reads, as a share of the maker's own spread:
+  GATE: judge's top tenth            0.48
+  BEST OF 1000 by the judge          0.14
+  CLIMB on the judge to its top      0.00
+
+The same, as the maker's own directions grow (BEST OF 1000 by a judge reading 3): pairs the same song
+    4 directions: 0.7380   free   1.1
+    6 directions: 0.2371   free   3.1
+    8 directions: 0.0576   free   5.1
+   12 directions: 0.0014   free   8.9
+   20 directions: 0.0000   free  16.4
+
+real	0m16.632s
+user	0m14.213s
+sys	0m2.238s

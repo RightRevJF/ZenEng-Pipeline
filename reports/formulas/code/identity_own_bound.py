@@ -217,6 +217,24 @@ def whole_any(lines, world, n=60, seed=0):
     return {"PASS": any(v["PASS"] for v in out.values()), "streams": out}
 
 
+def apart(lines_x, lines_y):
+    """How far apart two songs are, from their records alone and with no chosen features (IDENTITY.md 8.15):
+    the share of x's matter that y does not explain, and of y's that x does not, the larger of the two.
+    A token of x lying in a stretch of length L that is found in y costs log2(tokens of y) / L bits, or PLAIN if less.
+    Near 0 = one is made of the other (a transposed copy reads about 0.05, the pointer's cost); near 1 = strangers. Read with both matched, or in_stream()."""
+    def one(a, b):
+        ta, tb = [_proj(u) for u in types_of(a)], [_proj(u) for u in types_of(b)]
+        pool = _subs(tb)
+        lb = math.log2(max(sum(len(u) for u in tb), 2))
+        tot = n = 0.0
+        for u in ta:
+            m = _match(u, pool)
+            tot += sum(min(PLAIN, lb / k) if k else PLAIN for k in m)
+            n += len(u)
+        return tot / (PLAIN * n) if n else 0.0
+    return max(one(lines_x, lines_y), one(lines_y, lines_x))
+
+
 def form_of(lines):
     """the hearings of each line type, most heard first (the form, with the tunes forgotten)"""
     toks = [tokens(ln) for ln in lines if len(ln)]

@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 7, 16 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 8, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -40,6 +40,13 @@
 - **A second reading of the same graph, STEER:** what a singer must know beyond the last few notes. The join buys its matter with forks; pushed, it took made-up songs from 0 to 20 to 28 bits of steering inside the lines.
 - **Read by test songs tonight (8.14):** the floor keeps copies out and leaves form free, and misses the damage mark by one (0.92 of songs, where every song is asked). The three-stream floor failed that mark outright. Neither passed.
 - **Not found:** what the better of two sound songs has more of. On this page it is not identity.
+
+**Version 8 (section 8.15): a second answer, about the maker and not the song.**
+- **Every result of 16 Dec is one fact seen from the song's side: a judge that ranks pins what it reads.** Five measures were pushed and five pinned form. Floors pinned nothing.
+- **The same fact from the maker's side, as arithmetic:** a maker of songs has some number of free directions. A test that passes or fails costs a fraction of a bit and pins none. Choosing the best of n by a ranking judge pins every direction the judge reads, to about n^(−1/R) of its spread, and brings the first clone up to √n times sooner.
+- **So a song is itself and no other chiefly by how it was chosen.** No measure of the song can restore a direction the choosing has pinned.
+- **Where I push back, and it is for the writer to rule:** the order asks for a quantity that can be pushed without driving songs to one shape. Yesterday's theorem (research vectors' section 11, my 8.10) and this arithmetic say no such quantity can exist for a measure with one best point, true or false. **A true measure of greatness, if one is found, should gate, not rank.** Gating at the top tenth costs 3.3 bits and pins nothing.
+- **What it predicts of the engine, unread:** its picks (the judge's best of a thousand) stand nearer to one another, song to song, than its own unpicked sound builds do. `rules/PICKS_READING.md`.
 
 **My own view, kept apart from the definitions:** the floor is worth having, above all for the engine's own songs set against each other. The margin is not here. Nothing on this page has been read on a song.
 
@@ -380,6 +387,45 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
   - I guessed the pass mark was harder on a song with more kinds of line. **My own test did not bear that out** (`code/identity_bridge_lean_output.txt`, 40 made-up songs a case): two and three kinds of section, each whole, pass 40 of 40; so does a section with a bridge of two or of four unrelated lines.
   - So on songs whose sections are strongly bound the lean does not appear. It may lie in how weakly the generator's songs are bound, which I have not read. The guess is withdrawn; the lean stands as found.
 
+### 8.15 The ensemble answer: a song is itself by how it was chosen
+*(`code/identity_ensemble.py`: made-up points, no songs. The arithmetic is general; the numbers are one example.)*
+
+**The picture.** A maker of songs (a writer, a style, an engine) is a cloud of possible songs with D free directions. Two songs are "the same song" when they fall within a small distance δ. Four ways of choosing from the cloud:
+
+| Way of choosing | What it costs | What it pins | Example: a maker with 12 free directions, a judge that reads 3 |
+|---|---|---|---|
+| **Floor:** keep what passes a yes/no test passed by a share p | log₂(1/p) bits | nothing | 3 tests at 0.7: 11.1 directions left free, none pinned, first clone after 102 songs (the maker alone: 136) |
+| **Gate:** keep the judge's top share q | log₂(1/q) bits | nothing; halves the spread in what the judge reads | top tenth: 10.0 free, none pinned, 73 songs |
+| **Best of n** by a ranking judge | log₂ n bits | **every direction the judge reads**, to about n^(−1/R) of its spread | best of 1000: spread 0.14 in each of the 3, 8.9 free, **35 songs** |
+| **Climb** to the judge's top | everything in what it reads | the same directions, wholly | spread 0.00, 33 songs |
+
+**Three laws, each a line of arithmetic.**
+1. **Best of n makes clones up to n times likelier.** The chosen songs fill about 1/n of the maker's volume, so two of them coincide up to n times more often, and the first clone comes up to √n times sooner (the birthday count).
+2. **It pins what the judge reads, and only that.** If the judge has a best value in R directions, the spread left in each is about n^(−1/R). The other D − R directions are untouched. So the picks differ freely in everything the judge is blind to and sound alike in everything it hears.
+3. **A floor or a gate pins nothing.** A half-space has all its directions. The cost is in bits, and bits are cheap: a hundred yes/no tests at 0.9 cost 15 bits.
+
+**What decides whether the pinning is heard: the maker's own free directions.** Best of 1000 by a judge reading 3:
+
+| The maker's free directions | 4 | 6 | 8 | 12 | 20 |
+|---|---|---|---|---|---|
+| Share of pairs that are the same song | 0.74 | 0.24 | 0.06 | 0.001 | 0.000 |
+
+A maker with few free directions under a ranking judge writes one song. **Every fixed rule takes a direction away before the judge is even asked.** That is the writer's complaint of 16 Dec ("rules that can only be used once or twice without sounding like a clone") as a count.
+
+**Why this is an answer to the order's question and not a change of subject.**
+- *What makes a whole song itself and no other?* That it was drawn from many free directions and kept by tests that pass or fail. Then it is far from every other song with a probability that goes to one as the directions grow. This is Shannon's random-coding fact (named from memory): under a constraint, codewords drawn at random are almost surely far apart, and nothing designed does much better.
+- *Not a recipe:* it is the opposite of one. It says what must not be fixed.
+- *The trade with give-back:* each floor the give-back needs cuts the cloud's volume and no more. Every song left is a best answer. That is the order's condition 3 in its strongest form.
+- *Computable:* not from one record. From a set of a maker's songs: how far apart they stand, by `apart()` in `code/identity_own_bound.py` (the share of each song's matter the other does not explain; no chosen features; a transposed copy reads 0.05, a stranger 0.9).
+- *It contains yesterday's results.* A push is a climb: it pins what the measure reads (the form, for five measures out of five). A floor pins nothing (both floors left form free).
+
+**Where I push back (for the writer; I may be wrong).**
+- The order asks for a quantity such that "pushing every song up it does not drive songs toward one shape".
+- For any quantity with one best point, pushing drives songs to that point in whatever it reads. That is true of a false measure and of a true one. Research vectors proved the case of identity against give-back; law 2 above is the general case.
+- So the test "does it survive being pushed?" cannot tell a true measure of greatness from a false one. It tells how a measure may be *used*.
+- **What follows for the engine, if this is right:** keep the floors as floors. If a margin law is ever found, use it as a gate at a generous share, never as the judge's single pick. And count what is fixed: each rule built into the maker is a direction lost for every song.
+- **What would show this wrong:** `rules/PICKS_READING.md`. If the engine's picks are no nearer to each other than its unpicked sound builds, the judge's picking is not where its sameness comes from.
+
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
@@ -388,11 +434,12 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 
 ## Sources
 - Checked by search this turn: Fine and Wilf 1965, *Proceedings of the American Mathematical Society* 16, 109 to 114 (the periodicity lemma); Tononi, Sporns and Edelman 1994, *PNAS* 91(11), 5033 to 5037; Gell-Mann and Lloyd, "Effective complexity" (Santa Fe Institute working paper; book chapter 2004).
-- From memory, not checked: Schrödinger, *What Is Life?* (1944), for "aperiodic crystal"; Ziv and Merhav 1993 (cross-parsing by match lengths); Han 1975 (dual total correlation).
+- From memory, not checked: Shannon 1948 (random codes); the birthday bound; Schrödinger, *What Is Life?* (1944), for "aperiodic crystal"; Ziv and Merhav 1993 (cross-parsing by match lengths); Han 1975 (dual total correlation).
 - From the repository: TRIED.md (the arena, the theory track, M4a); the paper's Windows 177 to 179; test songs' I2.
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 17 Dec 2026, version 8: 8.15, the ensemble answer (floors cost bits, ranking pins directions; three laws; the pushback on "a quantity that can be pushed"); `apart()`, a distance between two records with no chosen features; `rules/PICKS_READING.md` offered.
 - 16 Dec 2026, version 7: 8.14, the two floors as read by test songs (neither passed; the miss and the failure taken; the bridge lean named as a fault).
 - 16 Dec 2026, version 6: 8.13, the floor across streams (lines told apart by the whole note; sharing looked for in both, in pitch alone, in rhythm alone); `whole_any()`.
 - 16 Dec 2026, version 5, added: raw I is not comparable across songs (8.6); `belonging()` and EXCESS in the code; `rules/WHOLE_FLOOR_READING.md` written, then mended before any reading after a dry run on made-up benches.
