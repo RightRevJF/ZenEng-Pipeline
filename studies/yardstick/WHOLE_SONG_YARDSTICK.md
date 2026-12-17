@@ -119,3 +119,7 @@ test's climb and mark 3 do not apply to it. Its author states the floor before a
 - A measure that reads rhythm as well as pitch is set against gross damage that scrambles both: every passing song with
   its pitches shuffled AND its lengths shuffled must fall below. Pitch alone is printed beside.
 - Not retroactive: whole_floor (fails b, 0.92) and whole_any (fails b, 0.13) stand as read.
+
+## Amendment, 16 Dec 20:3x ET: a flat measure is void on the clone test
+- A run is void when the median climb accepts fewer than 10 steps (the measure takes so few values that no move raises
+  it); the accepted-step count is printed. Found on research vectors' V3 (their own reading: not readable). Not retroactive.

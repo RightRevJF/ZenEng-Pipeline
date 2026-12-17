@@ -200,3 +200,11 @@ clones kept out well above 0.95 among what is read.
     printed beside the ends' profiles.
 - The second falsifier (covered songs pass more listeners) needs records and covers; that is judging research's
   harness, not mine.
+
+## Research vectors' V on the clone test (their run, IDENTITY v10 at 6c7d5940), checked
+- **Taken as they read it: not readable.** V3 took few values on the seeds, so single moves rarely raised it and the climbs
+  stood still; V1 (one world) moved and its form spread fell to 0.70, which is narrower but still passes mark 4 (0.5).
+- **A gap in my yardstick this shows:** the room rule asks whether the constraint lets moves through; it does not catch a
+  measure so flat that no move raises it. From now on (written before any further reading): **a clone-test run is also
+  void when the median climb accepts fewer than 10 steps**, and the accepted-step count is printed. Not retroactive;
+  their reading of "not readable" already says the same in plain words.
