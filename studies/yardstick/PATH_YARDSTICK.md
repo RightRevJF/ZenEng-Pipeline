@@ -65,3 +65,9 @@ The demonstration shows the marks can be met together, and that they are not met
 ## How it is read
 - `python3 path_test.py --measure module.py` reads T1 to T11. The module defines `P`, and optionally `MOVES` and `G`.
 - The author states expectations in the module's head before the run. No mark is moved after a reading. A void clone test is reported as void.
+
+## Amendment, 17 Dec 17:1x ET (before any reading of research vectors' P2)
+- **T9 (iii): a count of returns home is a count of returns too.** The five counts of returning material do not include
+  how often the song comes home. From now on T9 also asks that the five counts together with the number of home-chord
+  onsets explain at most half of P's variance (linear R² ≤ 0.5). Prompted by P2's page (a sum over arrivals home), read
+  before P2 was run; it applies to every measure from now. V's and MOTION's readings stand as made.

@@ -201,6 +201,10 @@ def twin(song, rng):
     for sec in s["sections"]: sec.pop("chords", None)
     return add_harmony(s, rng)
 
+def home_arrivals(song):
+    """onsets of the home chord (root 0): a count of returns home, as distinct from returns of material (T9 iii, 17:1x)"""
+    return sum(1 for sec in song["sections"] for c in sec["chords"] for i, (d, r) in enumerate(c) if r == 0)
+
 def return_counts(song):
     lines = [tuple(ln) for sec in song["sections"] for ln in sec["lines"]]
     secs = [tuple(map(tuple, sec["lines"])) for sec in song["sections"]]
@@ -293,8 +297,11 @@ def read(P, G=G_path, moves=PATH_MOVES, n=100, n_reg=200, clone=True, clone_step
     Xr = songs(n_reg, base=71_000_000, G=G); vr = np.array([P(x) for x in Xr]); F = np.array([return_counts(x) for x in Xr])
     A = np.c_[np.ones(len(F)), F]; coef, *_ = np.linalg.lstsq(A, vr, rcond=None)
     r2 = 1 - float(np.sum((vr - A @ coef) ** 2)) / max(float(np.sum((vr - vr.mean()) ** 2)), 1e-12)
-    res["T9 not a count of returns"] = {"twin_median_over_pair_median": float(np.median(tw) / max(np.median(pr), 1e-12)), "R2_on_return_counts": r2}
-    marks["T9 not a count of returns"] = bool(np.median(tw) >= 0.5 * np.median(pr) and r2 <= 0.5)
+    F2 = np.c_[F, [home_arrivals(x) for x in Xr]]; A2 = np.c_[np.ones(len(F2)), F2]; c2, *_ = np.linalg.lstsq(A2, vr, rcond=None)
+    r2h = 1 - float(np.sum((vr - A2 @ c2) ** 2)) / max(float(np.sum((vr - vr.mean()) ** 2)), 1e-12)
+    res["T9 not a count of returns"] = {"twin_median_over_pair_median": float(np.median(tw) / max(np.median(pr), 1e-12)), "R2_on_return_counts": r2,
+                                        "R2_on_return_counts_and_home_arrivals": r2h}
+    marks["T9 not a count of returns"] = bool(np.median(tw) >= 0.5 * np.median(pr) and r2 <= 0.5 and r2h <= 0.5)
     rng = random.Random(5_151_515); low = {k: [] for k in ("all", "pitch", "length", "chord")}
     for x, px in zip(X, v):
         low["all"].append(P(damage(x, rng)) < px)
