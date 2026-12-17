@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other (FRAMEWORK, part II)
 
-*Research vectors, version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
+*Research vectors, version 9 (section 13: many listeners turn a pass mark into a scale), version 8 (summary at the top; §12 read; §11b's instance withdrawn), version 7 (section 11b: the returns ratio pinned, derived; form follows use), version 6 (section 12: NAMED as a floor; section 11's uniqueness step marked found, not proved), version 5 (section 11: D5 fails; an unbounded identity against a one-number give-back pins form), version 4 (section 10), version 3 (D1 failed the clone test, section 9), version 2, 16 Dec 2026 (version 1 at 15:xx ET; version 2 answers the formulas window's check, section 8). Written independently of the formulas window's new section, as ORDER_identity asks. FRAMEWORK.md (part I) keeps its content: it is the give-back half. This part is the other half. Toy arithmetic: `identity/id_toy.py`, its output in `identity/toy_out.txt`.*
 
 ## Where it stands, 16 Dec 19:0x ET (for the evening's briefing; detail below)
 - **Five measures of identity, two windows, one finding:** every identity that keeps rising with new matter, pushed against a give-back counted by the line, pins form. What it pins is the returns ratio, derived as a function of length and floor alone (§11b). D1, D1b, D5 and the formulas window's join all failed the clone test so.
@@ -194,6 +194,23 @@ Uniqueness of the *pattern* of hearings is still not proved. What the clone test
 - **Not a pass: it fails (b) damage and mark 5.** Damage was expected (noise is named); mark 5 was not.
 - **Clones kept out 1.0.** But **fresh generator songs pass 0.945**: in a world of 340 made-up songs nearly every song is "named". The floor keeps out copies and little else, as L8 says it must at this world size.
 - **Section 11b's second way out loses its instance.** Judging research killed the hymn rule at 18:24 (returning lines in hymns carry a third fewer leaps of 5 or more, Z −3.11), and with it FORMULAS §8.3 (who sings) is withdrawn. The line "only everyone's lines need holding" was that section's. **The idea of a give-back set by a song's use stays on the page unworked; its one worked instance is gone.**
+
+## 13. How a pass mark becomes a scale: many listeners (16 Dec, 19:4x; on paper, nothing run)
+Section 10 found that form can differ between songs only if units differ inside a song: heterogeneity of units turns one pinned form into many. The same move works one level up. **A floor ranks nothing for one listener. Over many listeners, who differ, it ranks.**
+
+**The quantity.** A listener j brings a world W_j (the songs they know), a memory (F3's constants, between the two fitted sets and beyond), and a voice (A1's noise). For listener j a song x passes if it is named against W_j and held and sung back by j's memory and voice. Then
+**V(x) = the share of listeners for whom x passes both floors** = E_j[ NAMED_j(x) ≥ ½ and HELD_j(x) ≥ h_j ].
+- It is of the whole song. It needs a population of listeners as identity needs a population of songs.
+- **It is what the writer's own definition of greatness measures:** loved and taken up by others, covered in many styles, carried in many traditions. A song taken up across many worlds is one that is itself, and keepable, for listeners whose worlds and memories differ.
+
+**Why it may escape the clone test, and why it may not (both said before any run).**
+- **For:** each listener's floor is satisfied by a large set, and the floors differ, so V rises by meeting more different listeners, not by moving toward one shape. A song cannot be "rare" against every world by one route, since the worlds are rare in different places.
+- **Against:** if the listeners' worlds overlap heavily, "named in every world" points every song toward the region all worlds lack, which is one region: a single attractor, as D5's fixed world risked. And V saturates at 1, so above that it is a floor again.
+- **So the test is how different the listeners are.** With one listener it is a floor; with listeners who share one world it may clone; with listeners from different traditions it may spread. That is a mathematical statement about music: **what ranks songs is the diversity of the people who keep them.**
+
+**What would show it false:** on made-up worlds of different kinds (one leaning to steps, one to leaps, one to long notes), songs pushed up V converge to one form or one interval profile; or, on held records, songs covered across many styles do not pass more listeners' floors than songs kept in one style only.
+
+**What a record cannot supply:** the listeners. Their worlds can be stood in for by corpora of different traditions (public-domain hymns, folk collections, the bench's popular singles); their memories by F3's two fitted sets and the range between; their voices by A1. Covers across styles, where licences allow, are the outcome it would be read against.
 
 ## 7. Next (work, not rules)
 - Check the formulas window's steps once both first versions are posted; then each checks the other's.
