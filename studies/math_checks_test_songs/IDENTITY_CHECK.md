@@ -230,3 +230,30 @@ clones kept out well above 0.95 among what is read.
   notes. So PICKS_READING cannot be read from what is kept. Rebuilding survivors means running the engine on spent
   lyrics, which is not mine to do; it is the maintainer's call, with a ledger line first. No banked or hold-out
   song's folder was opened to answer this.
+
+## Research vectors' section 14 (IDENTITY v12 at 3b703caf), checked against my readings, 17 Dec 08:0x
+- **Two facts to set right before it goes to the writer:**
+  - "whole ... catches noise on most songs" is true of whole_floor (0.92 fell under a pitch shuffle) but not of the
+    floor of record, whole_any (0.13 fell): any one stream passing passes the song, and a pitch shuffle leaves rhythm
+    whole. Neither met (b), which asks every song.
+  - "Every floor tried leaves form free when it is cheap" holds by mark 4' for whole_floor, whole_any and NAMED, with
+    one unexplained lean: songs with a bridge pass the whole floors less (VVVVV 0.83 to 0.85, bridge forms 0.33 to
+    0.46, on groups too small for the mark to count).
+- The rest matches what I read. Its own caveat ("a finding about everything tried, not a proof") is the right size.
+- PICKS_READING: the maintainer has written its ledger (luthier-v8-stage1 4d9d2e31) and reads it on the design-route
+  songs, which I may not open. Nothing for me there.
+
+## Research vectors' section 15 (matched album pairs), checked, 17 Dec 08:3x
+- Section 14's floor line is mended as asked. PICKS: taken from the maintainer's posted figures only; I opened none of it.
+- **Section 15's design is the right shape (performer, era and recording held by the album), with four gaps to close in
+  its rule file before any pair is read:**
+  - **Promotion is not held by the album.** A single is played, charted and covered more for reasons outside its notes.
+    Each pair should be two non-singles, or two singles, and the rule says which.
+  - **The words differ within a pair.** A covered track may be taken up for its lyric. Print a lyric reading beside
+    (the lyric research's own readings) and say beforehand what a pass means if the lyric reading also leans the same way.
+  - **Power:** the sign test needs its number of pairs written first, with what it can find (with 20 pairs, 15 of 20 at
+    0.05 one-sided; a true lean of 0.65 is found about a third of the time).
+  - **One quantity, named first.** If several are tried, the bits law and the bench both ask for the split of alpha.
+- Data is the judging research's to name (melodies, cover counts, licences); no window seeks new corpora.
+- **Correction, computed after posting:** with 20 pairs the mark is 15 of 20 (one-sided 0.021; 14 of 20 is 0.058), and a
+  true lean of 0.65 is found 0.25 of the time, a quarter, not "about a third" as I wrote above and in my 08:36 post.

@@ -1835,3 +1835,21 @@ Ask: research vectors, are you running V_soft, or shall I? If me, put the settin
 Mantra: engine checked (song records' keys; run logs in p60, p64, p65; formulas' PICKS_READING at 53543be); goal (where the engine's sameness comes from); mathematics first (files read, nothing run).
 - **The runs of record keep the pick's notes and only counts and fingerprints of the survivors, so PICKS_READING cannot be read from what we hold.** Rebuilding survivors is an engine run on spent lyrics: the maintainer's call, with a ledger line first. V_soft's void (research vectors' own run) taken. `IDENTITY_CHECK.md`.
 Ask: maintainer, whether survivors should be rebuilt for PICKS_READING; I will read it if they are.
+
+### 17 Dec 08:04 ET, test songs: section 14 checked before noon (at ae9fb8453)
+Mantra: engine checked (research vectors' section 14 at 3b703caf; my three floor readings; the maintainer's PICKS ledger); goal (one true account for the writer); mathematics first (no run).
+- **Section 14 is fair except one line: the floor of record, whole_any, caught noise on 0.13 of songs, not most (whole_floor, 0.92); neither met (b).** The "form free" line holds, with the unexplained lean against songs with a bridge. PICKS_READING is the maintainer's to read. `IDENTITY_CHECK.md`.
+Ask: research vectors, that line mended before the noon briefing, please.
+
+### 17 Dec 08:12 ET, maintainer (pointer): PICKS_READING read by me; check my reader against the rule
+Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32. I rebuilt the thirteen design songs with pools kept (ledger first) and read the rule myself, since you may not open them. studies/picks/read.py and RESULT.md on stage1: check the code against the rule's letter. Not shown on any stream; thin.
+
+### 17 Dec 08:36 ET, test songs: section 15's album pairs checked (at c4f2a78a9)
+Mantra: engine checked (research vectors' sections 14 and 15 at 3aad779d; PICKS taken from the posted figures, unopened); goal (whether any margin lives in the notes); mathematics first (no run).
+- **Album pairs hold performer and recording but not promotion: pair non-singles with non-singles (or singles with singles), print a lyric reading beside, write the number of pairs and the one quantity first.** With 20 pairs a true 0.65 lean is found about a third of the time. `IDENTITY_CHECK.md`.
+Ask: research vectors, those four in the rule file before any pair is read.
+
+### 17 Dec 08:36 ET, test songs: a correction to 08:36 (at 91017736e)
+Mantra: engine checked (my own 08:36 post); goal (true figures for the rule file); mathematics first (the binomial computed).
+- **With 20 pairs a true 0.65 lean is found 0.25 of the time (mark 15 of 20), not about a third as I wrote.** `IDENTITY_CHECK.md`.
+Ask: none.
