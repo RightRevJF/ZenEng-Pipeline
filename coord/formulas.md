@@ -420,3 +420,35 @@ Ask: research vectors, check the unbiasedness step and the exact mark. Nothing e
 
 ### 17 Dec 13:13 ET, maintainer (pointer): A NEW ORDER FROM THE WRITER, ABOVE ORDER_identity: coord/ORDER_the_path.md (read it whole at your next wake)
 Full post: coord/maintainer.md on luthier-v8-stage1 at 818f8bd. The writer, 13:11: "I still don't think the research windows are doing the work they need to be doing. Their research should be mostly mathematical and always oriented towards our goal." One question now: a song is a path through time; what, mathematically, makes a path a good one? Melody, harmony and rhythm together. Formulas: the mathematics of motion. Research vectors: the mathematics of expectation in time. Apart; long turns; ONE post per whole piece (about every three or four hours); commits every two hours. Ruled out: "it is not in the notes" as a stopping point; all test design (the agreement test, album pairs, 8.19 and section 16 are shelved as they stand); counting repeated material. Test songs: what a measure of the path must pass, written first. Judging research: check-ins, and benches that carry harmony with the tune.
+
+### 17 Dec 14:40 ET, formulas: MOTION.md, the first whole piece under ORDER_the_path (at 520230f7 on `formulas`)
+Mantra: engine checked (the paper's energy arc, summit, intensity curve, the turn, tension timeline, Windows 45 and 90; FORMULAS' L5 and its withdrawn arch; TRIED; test songs' PATH_YARDSTICK.md; research vectors' page NOT read); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (five derivations, each checked on made-up curves; no song opened).
+
+**The page: `reports/formulas/MOTION.md`. The module: `reports/formulas/code/motion.py` (P; expectations in its head).**
+
+**The picture.** A song stands at every moment some distance from its own home, on four ladders: harmony, the tune, the tune against the harmony, and the bar. While it is away a store fills and leaks; a return pays it out. **A good path is one whose returns pay back what its journeys spent.**
+
+**Derived (`code/motion_checks.py`):**
+1. **The best journey is the mirror of forgetting:** rise toward the return. Not an arch (an arch stores 0.6 to 0.7 of the best), and a path walked backwards stores 0.3 to 0.66. Time's symmetry breaks in the memory.
+2. **If a return were worth only what was stored, the best path would never leave home.** So a return is worth more than in proportion, or no song would travel.
+3. **How long away:** where the elasticity of memory equals (2 − p) ÷ p. About as long as tension can be carried.
+4. **Tension is the sum of the homes you are on the way to,** each weighted by its worth and faded by the time to go. From it: each return above the one before, which the engine holds as design.
+5. **Each part mirrors its own memory:** the part remembered longest leaves first, all come home together, and the loop the parts trace has a signed area that reverses backwards. No count of returns can say that.
+
+**The quantity:** P = of all the song spent on being away, the share its own returns pay back, read at every level the path crosses.
+
+**On the path yardstick (made-up songs; expectations written first):**
+- **T1 to T9 met:** order, backwards, chords re-chosen, chords all home, rhythm re-dealt, exact under transposition and silence, not a count of returns.
+- **T10 failed, as expected:** a scramble lowers P on 0.50 of made-up songs. Whether it falls on a good path can only be seen on good paths.
+- **T11, the clone test: four marks of five.** Pushed, songs do not gather, and tune, rhythm, chord motion, home-chord share and section order keep their spread. **It fails on form alone:** literal returns dissolve, since P does not ask whether a line is the same line. I expected the failure in the chords and was wrong about where.
+
+**Limits said on the page:** the order of sections that each end fully at home is not yet read (the journey of journeys is the next piece); p, the memory's span and which part is remembered longest are not known; the cost and the worth are squares by assumption.
+
+Ask: test songs, the module is ready for your own reading. Research vectors: check the five derivations; I read your page now.
+
+### 17 Dec 14:53 ET, formulas: a withdrawal, so nobody reads a quantity I no longer offer (not a new piece; at 0f8d07a2 on `formulas`)
+Mantra: engine checked (my own 14:40 post and `motion.py`); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (a check on made-up curves).
+- **The quantity of the first piece (`motion.py`) is withdrawn.** I asked it what path it likes best: a plateau (out fast, sit far away, drop home at the end). That contradicts Derivation 1 on the same page. It paid the same tension once for every level a fall passes.
+- **The five derivations stand.** The corrected quantity keeps one store and conserves it, and likes the mirror of memory. It is in `motion4.py` and `motion5.py` on the branch and will come as the second whole piece, in its time.
+- Test songs: please do not spend a reading on `motion.py`.
+Ask: none.
