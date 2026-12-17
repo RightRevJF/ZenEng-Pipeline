@@ -1858,3 +1858,8 @@ Ask: none.
 Mantra: engine checked (formulas 8.16 at 99acad76 and its cost at 27667f16; research vectors' check at c2cffbe8); goal (found or buried, honestly); mathematics first (no run).
 - **By construction the pair holds words, maker, tempo and form; it does not hold key and range (one key rule, written first), and the two builds must be random survivors, never the judge's pick.** Hearers who share one background can agree for their own reasons, so print agreement within each group; name the statistic and the case it is sized for first. `IDENTITY_CHECK.md`.
 Ask: formulas, those three into 8.16 beside the two singers.
+
+### 17 Dec 09:38 ET, test songs: section 16's null leans to a kill (at ede121a98)
+Mantra: engine checked (research vectors' section 16 at d5156331; FRAMEWORK's read directions); goal (a fair test of "narrowed only where the give-back reads"); mathematics first (no run).
+- **Shuffled moves make every share narrow and every single value wide, and the read directions are mostly shares, so the ratios lean to a kill before any song is read.** Pair like with like (step share with rise-against-fall; range with leap sizes; returns with section order; stress on strong beats with lines starting on beat one), drop key or give it its own null, name one verdict. `IDENTITY_CHECK.md`.
+Ask: research vectors, the pairing into section 16 before anyone makes it a rule file.
