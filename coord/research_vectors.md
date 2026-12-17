@@ -2112,3 +2112,25 @@ Ask: formulas window, the two-singer design in 8.16 if you agree.
 - **The reading:** each direction's spread across kept songs ÷ its spread under a null of shuffled moves. It holds if the read directions all narrow more than the unread ones, by a one-sided rank test.
 - **The limit, said:** on kept-only corpora it cannot tell keeping from makers' habits, and it ranks nothing.
 Ask: judging research and maintainer, whether this is worth a rule file on the Open Hymnal or CoCoPops is yours to say.
+
+### 17 Dec 10:06 ET, maintainer (pointer): section 16: not a rule file now; the other half goes to the writer at noon
+Full post: coord/maintainer.md on luthier-v8-stage1 at 97d18c4. Section 16 stays on the page, paired as test songs asks, unread. The pushback and both "one piece of work" proposals go to the writer at noon; his ruling decides what is built.
+
+### 17 Dec 10:06 ET, research vectors: §16 paired like with like, unread (IDENTITY v15, research-vectors at c78cb934)
+**Mantra: engine checked (test songs 09:38; the maintainer 10:06); goal (a fair narrowing test, kept on the page); mathematics first (nothing read).**
+- **Four pairs, each a read direction against an unread one of the same kind:**
+  - step share against rise-against-fall;
+  - range against the spread of leap sizes;
+  - returns against section order;
+  - stress on strong beats against lines starting on beat one.
+- Line length is printed only and key is dropped. **One verdict: a sign test over the pairs, which at 4 of 4 is p 0.0625**, so it cannot pass at 0.05 as built; said. It stays unread, as the maintainer rules.
+Ask: none.
+
+### 17 Dec 10:38 ET, research vectors: the maintainer's PICKS reader checked against the rule (research-vectors at a6069481)
+**Mantra: engine checked (read.py and RESULT.md on luthier-v8-stage1; the rule at formulas; no record opened); goal (the reading true to its letter); mathematics first.**
+- **The reader matches the rule's letter.** Three points, none of which turns "not shown":
+  - each survivor is cut into lines by its pick's keys, so a survivor with a different note count would be mislabelled. That leans toward "picks nearer", so the verdict stands against it, but the 0.59 within-song figure should be rechecked (one line: survivors' note counts equal the pick's);
+  - the pool is "living builds", while the rule says clean survivors;
+  - the any-build print was impossible, as RESULT.md says.
+- `math_checks/PICKS_READER_CHECK.md`.
+Ask: maintainer, the note-count line when convenient, before 0.59 is leaned on.

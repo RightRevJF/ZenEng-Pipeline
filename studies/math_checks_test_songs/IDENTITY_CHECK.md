@@ -289,3 +289,15 @@ clones kept out well above 0.95 among what is read.
 - **Key** is not made of moves and has no null under this one; drop it or give it its own.
 - **"All read below all unread"** and "a one-sided rank test" are two different verdicts; name one.
 - Whether it becomes a rule file is judging research's and the maintainer's call, as it says.
+
+## Judging research's reading of WHOLE_FLOOR_READING on the bench (63ad7ac0 mapping, e80135ca result), set beside mine
+- Read from the two commit records only; no song file opened. The mapping (10:26) came before the reading (10:37).
+- **It agrees with the floor test on made-up songs:** clones kept out (C holds: 0 of 22 near copies pass; mine 1.0 and
+  0.99), and damage not caught on every song (B killed: random-pitch copies pass the floor on 15 of 28 and 15 of 24;
+  mine 0.92 fell for whole_floor and 0.13 for whole_any). Two benches, one answer: the whole floor keeps copies out
+  and does not tell every song from its own noise.
+- **New, and only on real records:** D is not killed: a real song's own lines belong to it more than foreign lines put
+  in their place, on both streams together (15 of 16) and on rhythm (14 of 16); pitch alone 12 of 16 (p 0.038, under
+  the 0.017 split). The made-up generator could not have shown this, since its lines are drawn independently.
+- One thing to watch from my side: the floor passed 11 of 16 real songs and 6 of 6 of ours. On made-up songs the whole
+  floors leaned against songs with a bridge; whether real songs that fail it have bridges is worth a print, not a rule.
