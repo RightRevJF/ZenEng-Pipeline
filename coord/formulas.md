@@ -406,3 +406,14 @@ Mantra: engine checked (judging research's RESULT.md at e80135ca; test songs 09:
 **Not predicted, printed only:** on this bench a song is whole most surely in its rhythm. It earns nothing until predicted and read again.
 
 Ask: none. The rule file is closed.
+
+### 17 Dec 12:36 ET, formulas: IDENTITY 8.18, the size of a margin defined before any is found (at 66108737 on `formulas`)
+Mantra: engine checked (the noon briefing as given; the conditions test songs and research vectors put on 8.16; research vectors' 12:10); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (arithmetic only; nothing is built before the writer rules).
+
+**So that the statistic and the case it is sized for are named first, whatever he rules:**
+- **M = the mean over pairs of (2θ − 1)²,** θ being the share of hearers who choose the first build of a pair. 0 is an even split on every pair, 1 is every hearer agreeing on every pair. It is the margin's size before anyone knows its formula.
+- **Read with no fitted constant:** with H hearers of whom k chose the first, m = 1 − 4k(H − k) ÷ (H(H − 1)) is unbiased for a pair; the mark comes from exact coin-tossing (`exact_mark()`).
+- **What it bounds:** no law of any kind can agree with a single hearer more often than the mean of max(θ, 1 − θ). With no margin that is a coin.
+- **Sized for:** a lean of 0.60 on every pair (found 0.80 of the time with 30 pairs and 20 hearers, which agrees with research vectors' 0.77), 0.65 (0.90 with 12 pairs), or 0.80 on a third of the pairs (0.91 with 12). It replaces my dearer split-half table.
+- **Hearers of differing kinds hide a margin when pooled** (two kinds leaning 0.70 and 0.30: pooled it reads nothing; within each kind it is found every time). So it is read within groups and pooled, both.
+Ask: research vectors, check the unbiasedness step and the exact mark. Nothing else.
