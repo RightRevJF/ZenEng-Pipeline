@@ -21,13 +21,13 @@
 | **5** | Each stream is the mirror of its own memory | What is remembered longest leaves home first. All come home together |
 
 **The quantity.** P = of all the song spent on being away, the share its own returns pay back. It is of the whole path; it changes when the same material is walked in another order, or backwards, or under other chords, or in another rhythm; it is counted from the song's own home; it counts no returning material.
-- **The first form of it (section 4) is withdrawn.** My own check found it likes a plateau, against Derivation 1: it paid the same tension at every level. **The form that stands (section 12) keeps one store and conserves it:** what a fall pays out leaves the store. Its best path is the mirror of memory.
+- **The first form of it (section 4) is withdrawn.** My own check found it likes a plateau, against Derivation 1: it paid the same tension at every level. Three more forms failed the same check. **The form that stands (section 12) keeps one store and conserves it:** what a fall pays out leaves the store, and a fall is one homecoming however many steps it takes. Its best path is the mirror of memory.
 - **It is read at every scale, with home at each scale being where the larger journey stands** (Derivation 7).
 
 **The second piece adds (sections 10 to 12):**
 - **Speed (Derivation 6):** if nothing were forgotten the best journey would be an even arch; forgetting moves the top late and a cost on speed keeps it short of the end. The engine's 0.65 to 0.85 is the middle of that table.
 - **No scale (Derivation 7):** there is no one right length of journey; there is one right shape at every length.
-- **On the yardstick the standing form meets T1 to T9, fails T10 (a coin, as expected), and passes four marks of five in the clone test, failing on form alone.** Section order now moves it 0.71 of the spread between songs (0.24 before).
+- **On the yardstick the standing form meets T1 to T9, fails T10 (a coin, as expected), and passes four marks of five in the clone test, failing on form alone.** Section order now moves it 0.66 of the spread between songs (0.24 before).
 
 **The first piece's reading on the yardstick (of the withdrawn form; section 6):**
 - **T1 to T9 are met:** order, backwards, harmony, rhythm, exactness, and no count of returns.
@@ -176,7 +176,7 @@ For every level L and every time r that the path comes back down through L, havi
 
 # Second piece (17 Dec): speed, and the journey of journeys
 
-*Derivations 6 and 7, checked in `code/motion_checks2.py`. The quantity, corrected and read at every scale: `code/motion4.py` and `code/motion5.py`. Research vectors' page was read only after the first piece was posted; section 13 says where the two meet.*
+*Derivations 6 and 7, checked in `code/motion_checks2.py`. The quantity, corrected and read at every scale: `code/motion_path.py` (the files `motion.py` to `motion5.py` are kept as the record of the forms that failed). Research vectors' page was read only after the first piece was posted; section 13 says where the two meet.*
 
 ## 10. Derivation 6. Speed: why the top comes before the return, and where
 
@@ -223,13 +223,14 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
 | **First piece** (`motion.py`) | a store above *every level* a fall passes | **a plateau:** out fast, sit far away, drop home at the end. A flat path read above a rise | wrong: contradicts Derivation 1 |
 | Second try | a store for every fall, counted from where it lands | **leap out, step home**, and bare spikes: the same tension paid again at every rung | wrong |
 | Third try | a store for every journey of the path's own tree of dips | **a comb:** every dip paid, the same tension paid at each level of nesting | wrong |
-| **Fourth** (`motion4.py`) | **one store; what is paid out leaves it** | **the mirror of memory:** a rise toward the return (reading 0.97 of a possible 1) | true to the derivations |
+| Fourth (`motion4.py`) | one store; what is paid out leaves it; paid at every rung of a fall | the mirror of memory (0.97 of a possible 1). But a path that comes home by steps is paid in small coin: "leap out, step home" 0.05, an even arch 0.11 | true to Derivation 1; false to Derivation 6, which says a return takes time |
+| **Fifth, the one that stands** (`motion_path.py`) | **one store, conserved; a fall is one homecoming however many steps it takes** | **the mirror of memory** (0.97) | true to both |
 
-**The fault, in one line: each of the first three paid the same tension more than once.** The first piece's quantity is withdrawn. Its yardstick reading (section 6) stands as read, of a quantity I no longer offer.
+**The faults, in one line each: the first three paid the same tension more than once; the fourth paid one homecoming as many.** The first piece's quantity is withdrawn. Its yardstick reading (section 6) stands as read, of a quantity I no longer offer.
 
 **The account, kept honestly (a conservation law).**
 - While the path is away the store takes in its distance, and what it holds fades as memory fades.
-- **When the path comes down from X₁ to X₂ it pays out the share (1 − X₂/X₁) of all it holds, and keeps the rest.** Coming all the way home pays everything.
+- **A fall is a stretch in which the path only comes down, however many steps it takes.** At its end, having come from X₁ to X₂, the store pays out the share (1 − X₂/X₁) of all it holds, and keeps the rest. Coming all the way home pays everything.
 - Reading = Σ (what each fall paid)² ÷ ( ∫X² dt × ∫₀ᵀ k² ). It lies between 0 and 1.
 
 | Made-up path | Reading |
@@ -237,15 +238,16 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
 | The mirror of memory (rise toward the return) | 0.97 |
 | A rise to the end, then home | 0.84 |
 | A plateau | 0.81 |
+| A late top (0.8) with a short release | 0.65 |
 | Three small journeys, each higher than the last | 0.62 |
 | Three small journeys, each lower | 0.59 |
-| A late top (0.8) with a short release | 0.22 |
-| A comb of dips | 0.22 |
-| An even arch | 0.11 |
-| Leap out, step home | 0.05 |
+| An even arch | 0.58 |
+| Leap out, step home | 0.39 |
+| A comb of dips | 0.21 |
 
-- **What it says about coming home by steps.** A path that pays out a little at every rung is worth far less than one that pays at once (0.05 against 0.97): with worth as the square, many small payments do not add up to one large. **This is the square at work, and the square is assumed.** With a gentler worth (p between 1 and 2, Derivation 3) stepping home would cost less. I do not know p.
-- It also sets "late top, short release" low (0.22), below the plateau. Derivation 6 gave the late top from a cost on speed, and **this account has no cost on speed.** The two are not yet one quantity. Said as a fault.
+- **The order of that table is the page's derivations in one column:** rise toward the return; one long journey above several short; rising journeys above falling; an arch below a late top; the reverse of a rise near the bottom.
+- **What is still the square's doing:** one long journey beating three (0.81 to 0.97 against 0.62). With a gentler worth (p between 1 and 2, Derivation 3) several journeys would win. I do not know p.
+- **What is still missing:** a cost on speed. A plateau reads 0.81, and a path that leaps out and sits is not cheap for a voice.
 
 **Home is relative: the quantity at every scale.**
 - Derivation 7 says the law has no scale of its own. So it is read at every scale, **and at each scale home is where the larger journey stands:**
@@ -253,25 +255,31 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
   - each bar's mean, less the mean of the two bars that hold it; then 2 bars against 4; and so on;
   - the longest blocks against the whole song's mean.
 - At each scale only the stretches above that home are journeys. The pieces at different scales do not overlap, so nothing is counted twice.
-- **P = the mean of the readings over the scales** (`code/motion5.py`).
+- **P = the mean of the readings over the scales** (`code/motion_path.py`).
 - This reads the order of sections even where each ends fully at home, which the first piece could not.
 
-**On the path yardstick (made-up songs; expectations in the module's head, committed at e07ca3fc before the run):**
+**On the path yardstick (made-up songs; expectations in the module's head, committed at c45d4172 before the run; `code/motion_path_test_output_final.txt`):**
 
 | Mark | Expected | Came out |
 |---|---|---|
-| T1 sections shuffled | reads differently, more than the first piece's 0.24 | **met: 0.71** of the spread between songs |
-| T2 lines shuffled, T3 backwards | read differently | **met:** 0.73, 0.99 |
-| T4 chords re-chosen, T5 every chord home | read differently | **met:** 0.88, 0.79 |
-| T6 rhythm re-dealt | reads differently | **met:** 0.42 |
+| T1 sections shuffled | reads differently | **met: 0.66** of the spread between songs (the first piece: 0.24) |
+| T2 lines shuffled, T3 backwards | read differently | **met:** 0.61, 0.93 |
+| T4 chords re-chosen, T5 every chord home | read differently | **met:** 0.99, 0.69 |
+| T6 rhythm re-dealt | reads differently | **met:** 0.37 |
 | T7 transposed, T8 a bar of silence | exact | **exact on every song** |
-| T9 not a count of returns | met | **met** (twins move it 0.87 as far as strangers; counts of returns explain 0.05 of it) |
-| **T10 a scramble lowers P on every song** | **a failure, near a coin** | **failed: 0.54 of songs** |
-| T11 the clone test | form fails; section order may narrow | **four marks of five. Fails on form alone** (0.05). Section order keeps 0.81 of its spread, chord motion 0.90, home-chord share 1.05, intervals 0.94, lengths 0.97, contours 1.00. No collapse, no single attractor, many best answers, no template |
+| T9 not a count of returns | met | **met** (twins move it 0.66 as far as strangers; counts of returns explain 0.05 of it) |
+| **T10 a scramble lowers P on every song** | **a failure, near a coin** | **failed: 0.55 of songs** |
+| T11 the clone test | four marks of five; form fails | **four marks of five; fails on form alone** (0.10). Chord motion keeps 0.77 of its spread, section order 0.79, home-chord share 1.00, intervals 0.94, lengths 0.93, contours 0.96. No collapse, no single attractor, many best answers, no template |
 
-- **Against the first piece:** the order of sections now moves the reading three times as far (0.71 against 0.24), as Derivation 7 said it should once the path is read at the scale of sections.
+- **The form before this one** (`motion5.py`, a fall paid at every rung) read much the same: T1 0.71, T10 0.54, T11 four of five on form alone.
 - **T10 still fails, and I still say it must on these songs.** A scramble of a made-up path is another made-up path.
-- **T11 fails on form alone, twice now.** P does not hold a line's copies alike. That work is the give-back's (the FRAMEWORK's first part, which the order leaves as it is). Nothing in the mathematics of motion that I have found asks a path to walk the same route twice.
+- **T11 fails on form alone, three times now.** P does not hold a line's copies alike. That work is the give-back's (the FRAMEWORK's first part, which the order leaves as it is). Nothing in the mathematics of motion that I have found asks a path to walk the same route twice.
+
+### Who leads: a second reading, not part of P
+- Derivation 5 said that parts remembered for unlike spans leave home in a settled order. **`leads()` reads that order:** for two ladders, the signed area the pair sweeps bar by bar, over their spreads and the song's length. Positive when the first moves first.
+- **On 100 made-up songs it is centred on nothing for every pair** (means between −0.03 and +0.01, spread 0.11 to 0.17), as it must be: the generator gives no ladder a reason to lead.
+- Walked backwards it changes sign on 0.7 to 0.8 of songs for the pairs without the bar, and on about half for pairs with the bar (walking backwards moves where notes fall in the bar, so that ladder is not simply reversed).
+- **It ranks nothing. What it would settle, on kept songs with chords and not before: whether there is an order of leaving at all,** and so which part is remembered longest (the one thing Derivation 5 could not derive).
 
 ## 13. Where this page and research vectors' meet and part (read after the first piece was posted)
 - **Different mathematics.** Theirs: a listener who is unsure where home is, and anticipates its return. Mine: a store that fills and leaks, a cost of distance and of speed.
