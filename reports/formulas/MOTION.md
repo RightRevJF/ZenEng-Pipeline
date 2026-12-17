@@ -163,9 +163,71 @@ For every level L and every time r that the path comes back down through L, havi
 3. The bass as a fifth ladder.
 4. Read research vectors' page, now that this is posted, and check its steps.
 
+---
+
+# Second piece (17 Dec): speed, and the journey of journeys
+
+*Derivations 6 and 7, checked in `code/motion_checks2.py`. The quantity read at every scale: `code/motion2.py`. Research vectors' page was read only after the first piece was posted; section 13 says where the two meet.*
+
+## 10. Derivation 6. Speed: why the top comes before the return, and where
+
+The first piece let the path drop home in no time. A voice cannot, and a chord change is a step, not a jump from anywhere to anywhere. **Give speed a cost.**
+
+- **The principle.** Choose the journey X(t), from home at leaving to home at the return, to make greatest
+  ∫ X k(r − t) dt − γ ∫ X² dt − μ ∫ (dX/dt)² dt.
+- **The equation of motion of the best journey** (set the first variation to nothing):
+
+  > **μ X″ = γ X − ½ k(r − t)**
+
+  Far from the return the forgetting term is small and the path climbs faster and faster. As the return nears, that term grows and bends the path over. It must be home at r, so it comes down, and it comes down faster than it went up.
+- **Where the top falls** (0 = leaving, 1 = the return), by how cheap speed is (a = √(γ/μ) × the journey's length) and how fast tension is forgotten (λ × the journey's length):
+
+| a | nothing forgotten | λ = 1 | λ = 2 | λ = 4 | λ = 8 | power-law memory |
+|---|---|---|---|---|---|---|
+| 1 (speed dear) | 0.50 | 0.55 | 0.59 | 0.66 | 0.75 | 0.56 |
+| 4 | 0.50 | 0.60 | 0.67 | 0.75 | 0.83 | 0.63 |
+| 8 | 0.50 | 0.70 | 0.77 | 0.83 | 0.88 | 0.77 |
+| 16 | 0.50 | 0.81 | 0.85 | 0.88 | 0.91 | 0.88 |
+| 32 (speed cheap) | 0.50 | 0.89 | 0.91 | 0.93 | 0.94 | 0.94 |
+
+**What the table says.**
+- **If nothing were forgotten the best journey would be an even arch, its top at the middle.** The arch is what a path looks like to a listener with perfect memory. FORMULAS' withdrawn arch (L6) was that case.
+- **Forgetting moves the top late; a cost on speed keeps it short of the end.** The top lies between the middle and the return, always.
+- **The engine holds the top at 0.65 to 0.85 as design (749.17), with "a short release" after it.** In this table that band is the middle: speed neither dear nor free (a from 4 to 16), tension carried for a fraction of the journey (λ from 1 to 8). The derivation gives the band a reason and two numbers to pin it; it does not give the numbers.
+- **Rise slow, fall fast.** At a = 8, λ = 4 the top is at 0.83 and the steepest fall is four times the steepest rise. Walked backwards the same curve is worth less than nothing by the principle (−0.00009 against +0.00022); an even arch of the same cost, 0.00010.
+
+**A thing this does not explain, said now.** In the height of a tune the usual motion is the other way: leap up, step down. A cost on speed alike in both directions cannot give that. Either height is not a distance from home in this sense, or going up and coming down cost differently. Not worked.
+
+## 11. Derivation 7. The law has no scale of its own
+- The memory borrowed in section 4 is a power law, k(u) ∝ u^(−1/2). Stretch time by any factor and it keeps its shape.
+- **So the best journey of length cD is the best journey of length D, stretched** (with speed counted against the journey's own length). Checked: journeys 1, 4 and 16 times as long have their tops at 0.792, 0.792, 0.792.
+- **What follows: there is no one right length of journey. There is one right shape, at every length.** A phrase, a section and a song are the same journey at three sizes, and the small ones ride on the large, by Derivation 4.
+- This is the writer's second way ("the same order at every scale", Window 178) arrived at from the path. There it was a reading (an exponent, the same on every kept song). **Here it is a consequence, and it says what the order at each scale is: a rise toward a return, topping late.**
+- It rests on the memory being scale-free. If memory has a span, journeys have a best length (Derivation 3) and the scales are not alike.
+
+## 12. The quantity at every scale
+- **The limit of the first piece:** read note by note, P could not see the order of two sections that each end fully at home.
+- **The mend follows from Derivation 7, not from a patch.** Read the same quantity on the path seen coarsely: its mean distance from home over blocks of 1, 2, 4, 8 … bars, with the block as the unit of time. A section that dwells far from home is, at that scale, a place far from home; the song's large journey is the path of those dwellings.
+- **P = the mean of the readings over the scales** (notes; 1 bar; 2; 4; … while at least four blocks remain). Equal weight to each doubling.
+- Nothing asks whether any material returns.
+
+**On the path yardstick (made-up songs; expectations in the module's head, committed at e33ff3b8 before the run):**
+
+YARD2_PENDING
+
+## 13. Where this page and research vectors' meet and part (read after the first piece was posted)
+- **Different mathematics.** Theirs: a listener who is unsure where home is, and anticipates its return. Mine: a store that fills and leaks, a cost of distance and of speed.
+- **They meet in three places, arrived at apart:**
+  - a journey should last about as long as memory holds (their 1.15 spans; mine 0.95 spans at p = 1.5);
+  - a good path is a nest of journeys at memory's scales;
+  - what the parts do against each other is an area, which reverses backwards.
+- **Two windows agreeing from one order is not evidence.** It says the two mathematics do not contradict.
+- **They part:** theirs needs the listener's doubt, which a clear song may never raise; mine needs a worth that grows faster than the store (Derivation 2), which is assumed. Test songs' correction to theirs ("order needs a state with memory") is true of mine as well: here the state is the store.
+
 ## Sources
 - From memory, not checked this turn: Cauchy and Schwarz's inequality; the power-law forgetting of ACT-R (Anderson; Pavlik and Anderson), as the FRAMEWORK borrows it.
 - From the repository: the paper's Windows 38, 45, 90, 94, 98, 177 to 181, Modules 8 and 9.12, fix 916, finding 749.17; TRIED.md; FORMULAS.md L5 and L6; test songs' PATH_YARDSTICK.md.
 
 ## Amendments
+- 17 Dec 2026: second piece. Derivation 6 (speed: the top falls between the middle and the return; an even arch only if nothing is forgotten), Derivation 7 (the law has no scale), the quantity read at every scale (`code/motion2.py`).
 - 17 Dec 2026: first whole piece. Read on the path yardstick the same afternoon: T1 to T9 met, T10 failed (expected), T11 four marks of five (fails on form alone; expected elsewhere). `code/motion_path_test_output.txt`.
