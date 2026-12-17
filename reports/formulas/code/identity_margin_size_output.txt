@@ -1,0 +1,15 @@
+How often a margin is found (one-sided 0.05), and the M read on average
+
+the case                                                      true M  best a law can do   12p x 20h  30p x 20h  30p x 40h  60p x 20h
+no margin: every pair 0.50                                      0.00               0.50    0.07 (+0.000)   0.06 (+0.000)   0.06 (+0.000)   0.07 (+0.000)
+every pair leans 0.60                                           0.04               0.60    0.53 (+0.040)   0.82 (+0.041)   0.99 (+0.040)   0.97 (+0.041)
+every pair leans 0.65                                           0.09               0.65    0.92 (+0.090)   1.00 (+0.091)   1.00 (+0.090)   1.00 (+0.090)
+every pair leans 0.70                                           0.16               0.70    1.00 (+0.160)   1.00 (+0.160)   1.00 (+0.160)   1.00 (+0.160)
+one pair in three leans 0.80, the rest 0.50                     0.12               0.60    0.92 (+0.121)   1.00 (+0.120)   1.00 (+0.120)   1.00 (+0.120)
+two kinds of hearer who lean opposite ways, 0.70 and 0.30       0.00               0.50    0.03 (-0.008)   0.01 (-0.008)   0.01 (-0.004)   0.00 (-0.008)
+
+The last case read inside each kind of hearer (10 of each, 30 pairs): found 1.00 of the time, M read +0.160 (true 0.16)
+
+real	0m5.769s
+user	0m5.671s
+sys	0m0.014s

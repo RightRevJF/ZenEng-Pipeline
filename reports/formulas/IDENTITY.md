@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 10, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 11, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -461,6 +461,7 @@ A maker with few free directions under a ranking judge writes one song. **Every 
 | 0.80 | 8 | 5 | 4 |
 
   - **So about thirty pairs and twenty hearers find a lean of two hearers in three, or bury it.** A lean as faint as 0.55 is out of reach (hundreds of pairs) and would matter little if found.
+  - **Superseded by 8.18:** a better reading of the same votes finds a lean of 0.6 four times in five with those thirty pairs and twenty hearers, and a lean of 0.65 nine times in ten with twelve pairs.
 - **Conditions added by the two checks of 17 Dec (test songs 09:07, research vectors 09:05), all taken:**
   - **The two builds are random clean survivors, never the judge's pick.**
   - **One rule for key and range, written first:** the pair does not hold them by construction.
@@ -492,6 +493,38 @@ Printed beside: the floor passes 11 of 16 real songs and 6 of 6 of ours. **Rando
 - **Judging research's limits, which I take as they stand:** 16 songs, seen, power 0.41; clips of a section or two, not whole songs; and a foreign line is foreign in its matter and in its fit to its neighbours at once, so "these lines quote each other" is not told apart from "these lines fit".
 - **Where it sits in the page's answer:** 8.12 said a whole song's unlike parts share matter no other song has. On this small bench that held, most clearly in rhythm and in exact matching, less surely in pitch alone. **A song is whole first in its rhythm.** That was not predicted; it is what the reading printed, and it earns nothing until it is predicted and read again.
 
+### 8.18 The size of a margin, defined before any margin is found
+*(`code/identity_margin_size.py`. Arithmetic only. Written while the writer's ruling on 8.16 is awaited, so that the statistic and the case it is sized for are named first, as test songs and research vectors asked.)*
+
+**The quantity.** A pair is two sound builds of one song. Let θ be the share of all hearers who would choose the first.
+
+> **M = the mean over pairs of (2θ − 1)²**
+
+- M = 0: hearers split evenly on every pair. M = 1: every hearer agrees on every pair.
+- It is the chance that two hearers agree on a pair, rescaled: agreement = (1 + M) ÷ 2.
+- **It is the margin's size before anyone knows its formula.** It says how much there is to explain.
+
+**How it is read, with no fitted constant.** With H hearers of whom k chose the first build of a pair,
+m = 1 − 4k(H − k) ÷ (H(H − 1)) is an unbiased reading of that pair's (2θ − 1)², and M̂ is the mean of m over the pairs. With no margin its mean is exactly 0 and its spread is known exactly from coin-tossing.
+
+**What it bounds.** A law that names the better build of each pair can agree with a single hearer at most C = the mean of max(θ, 1 − θ). With no margin C is one half, and no law of any kind can do better than a coin.
+
+| The case | True M | Most a law could agree with one hearer | Found: 12 pairs, 20 hearers | 30 pairs, 20 hearers | 30 pairs, 40 hearers |
+|---|---|---|---|---|---|
+| No margin | 0 | 0.50 | 0.07 | 0.06 | 0.06 |
+| Every pair leans 0.60 | 0.04 | 0.60 | 0.53 | 0.82 | 0.99 |
+| Every pair leans 0.65 | 0.09 | 0.65 | 0.92 | 1.00 | 1.00 |
+| One pair in three leans 0.80, the rest are even | 0.12 | 0.60 | 0.92 | 1.00 | 1.00 |
+| Two kinds of hearer who lean opposite ways (0.70, 0.30) | 0 pooled; 0.16 within each kind | 0.50; 0.70 | 0.03 | 0.01 | 0.01 |
+
+**What the table says.**
+- **Twelve pairs and twenty hearers settle a lean of 0.65; thirty pairs settle 0.60.** This is cheaper than my split-half table of 8.16, which it replaces.
+- **A margin that only some pairs have is found as readily as one every pair has a little of.** The reading does not need to know which.
+- **Hearers who disagree by kind hide a margin entirely** (last row): pooled, it reads nothing; read inside each kind, it is found every time. So M is to be read within each group of hearers and pooled, both, as test songs asked. And if it is found only within kinds, that is research vectors' "many listeners" account made visible: there would be a margin for each kind of hearer and none for all.
+- **A fault to mend before use:** with no margin the test fires 6 or 7 times in a hundred, where 5 is meant. The spread is exact, but the reading is lopsided, so the mark must come from the exact count and not from the bell curve.
+
+**The case it is sized for, said first:** a lean of 0.60 or more on every pair, or 0.80 on a third of them, among hearers of one kind. Below that it may miss, and a miss is then "not found at this size", never "buried".
+
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
@@ -505,6 +538,7 @@ Printed beside: the floor passes 11 of 16 real songs and 6 of 6 of ours. **Rando
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 17 Dec 2026, version 11: 8.18, the size of a margin defined before any is found (M, its unbiased reading, what it bounds, the cases it is sized for; hearers of differing kinds hide it when pooled). It replaces 8.16's split-half cost table.
 - 17 Dec 2026, version 10: 8.17, WHOLE_FLOOR_READING read on real records (A and C hold; B killed and its cause found in my scrambled self; D not killed). 8.16 takes the conditions from test songs' and research vectors' checks.
 - 17 Dec 2026, version 9: 8.16. PICKS_READING read and not shown; the prediction of the engine withdrawn. Law 1's line redrawn after research vectors' check (bits per direction read). The other half written at the maintainer's asking: what would have to be true for a margin in the notes, and the one piece of work.
 - 17 Dec 2026, version 8: 8.15, the ensemble answer (floors cost bits, ranking pins directions; three laws; the pushback on "a quantity that can be pushed"); `apart()`, a distance between two records with no chosen features; `rules/PICKS_READING.md` offered.
