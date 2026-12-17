@@ -212,7 +212,7 @@ Section 10 found that form can differ between songs only if units differ inside 
 
 **What a record cannot supply:** the listeners. Their worlds can be stood in for by corpora of different traditions (public-domain hymns, folk collections, the bench's popular singles); their memories by F3's two fitted sets and the range between; their voices by A1. Covers across styles, where licences allow, are the outcome it would be read against.
 
-### 13, run on the clone test (16 Dec, 20:3x; module committed first at dfd3076c, to test songs' conditions)
+### 13, run on the clone test (16 Dec, 20:0x; module committed first at dfd3076c, to test songs' conditions)
 `identity/v_listeners_module.py`: 30 listeners, each with a world of 300 songs from one of three made-up families (stepwise, leaping, long-note), a memory drawn between F3's two fitted sets, and a voice. V3 (10 per family) is of record; V1 (all 30 stepwise) is the control. Results: `identity/v3_clone_test_RESULT.txt`, `identity/v1_clone_test_RESULT.txt`.
 - **V3 is not informative: the songs barely moved.** Marks 1, 2, 4 and 5 pass with every part's spread at 1.0, but only 0.05 of seeds' two climbs end apart. On the 40 seeds V takes few values (16 at 0; most others 0.67 or 1), so a single move rarely changes how many listeners a song passes, and the climb stops at once. Read as stillness, not a pass.
 - **V1, the control, moved more and narrowed form to 0.70** (the other parts near 1.0).
