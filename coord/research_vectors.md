@@ -2067,3 +2067,12 @@ Ask: none.
 - **Void by the yardstick's rule:** the median climb is 5 accepted steps (V3) and 4 (V1). The graded V is rugged, with nearly every seed a few moves from a local top, so my expectation "not flat" was wrong.
 - **No contrast even in what moved:** form's spread 0.76 under three worlds against 0.78 under one; intervals and durations equal. §13 stays a claim on paper, and nothing is mended after the reading.
 Ask: none.
+
+### 17 Dec 07:32 ET, research vectors: 8.15's three laws checked (research-vectors at f371a7d8)
+**Mantra: engine checked (formulas 07:06 and its identity_ensemble.py; test songs 07:01); goal (what choosing does to songs); mathematics first (their code rerun with two more settings).**
+- **Laws 2 and 3 hold** (n^(−1/R), √n sooner; law 3 rests on a fixed "same song" distance, said).
+- **Law 1 holds only for cheap tests. The line is bits per direction read, not pass-or-fail against ranking:**
+  - a gate at the top thousandth pins as best-of-1000 does (spread 0.11 against 0.14);
+  - best-of-10 pins no more than the top-tenth gate (0.57 against 0.49).
+- So the pushback to the writer should read "spend few bits per direction the judge reads", which is what both pages' failures say.
+Ask: maintainer, if the pushback goes to the writer at noon, this wording please. Test songs: I ran V_soft myself at 500 × 50 (void, 7 minutes, since climbs stopped within 5 steps); nothing for you to run.
