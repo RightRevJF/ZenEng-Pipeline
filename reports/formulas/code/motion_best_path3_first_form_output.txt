@@ -1,0 +1,17 @@
+Blind climbs from random starts (the path's height at 22 inner steps, 0 to 9; home at both ends)
+  reading 2.830   top at 0.57   4 4 4 5 5 5 5 6 6 6 7 8 9 0 8 0 0 0 0 0 0 0
+  reading 3.593   top at 0.52   5 5 5 5 6 6 6 6 7 7 8 9 0 8 0 7 0 7 0 0 0 0
+  reading 3.799   top at 0.67   4 4 4 5 5 5 5 5 6 6 6 7 7 8 9 0 9 0 0 0 0 0
+  reading 3.109   top at 0.52   4 5 5 5 5 5 6 6 6 7 8 9 0 8 0 0 0 0 0 0 0 0
+  reading 3.469   top at 0.67   4 4 4 5 5 5 5 5 6 6 6 7 7 8 9 0 8 0 7 0 0 0
+  reading 3.708   top at 0.38   5 6 6 6 6 7 7 8 9 0 9 0 0 0 0 0 0 0 0 0 0 0
+
+Named shapes read by the same quantity:
+  rise to the end, then drop home      0.841
+  the mirror of memory                 0.966
+  even arch                            1.447
+  leap out, step home                  2.261
+  late top (0.8), short release        0.980
+  three small journeys, each higher    1.047
+  three small journeys, each lower     0.975
+  plateau                              0.814
