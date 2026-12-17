@@ -37,6 +37,13 @@ def shuffle_pitches(song, rng):
     return s
 
 
+def shuffle_lengths(song, rng):
+    s = copy.deepcopy(song); ds = [d for sec in s["sections"] for ln in sec["lines"] for d, _ in ln]; rng.shuffle(ds); it = iter(ds)
+    for sec in s["sections"]:
+        sec["lines"] = [[(next(it), m) for _, m in ln] for ln in sec["lines"]]
+    return s
+
+
 def _one(song, moves, rng):
     for _ in range(20):
         y = rng.choice(moves)(song, rng)
@@ -44,7 +51,7 @@ def _one(song, moves, rng):
     return song
 
 
-def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N_SEEDS, walk=500, n_copies=20, n_fresh=200, verbose=True, n_room=200, n_fresh4=400, max_tries=20_000):
+def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N_SEEDS, walk=500, n_copies=20, n_fresh=200, verbose=True, n_room=200, n_fresh4=400, max_tries=20_000, multi_stream=False):
     seeds, s = [], 0
     while len(seeds) < n_seeds:
         x = CT.GEN(CT.GEN_SEED + s); s += 1
@@ -129,7 +136,10 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
     marks["4' floor leaves form free (each form group passes >= half the overall share)"] = ok4
     marks["a' clones kept out (>= 0.95)"] = a1
     # (b-gen) gross damage
-    rd = random.Random(5_000_000); dmg = [not PASSES(shuffle_pitches(x, rd), others(i)) for i, x in enumerate(seeds) if seed_pass[i]]
+    rd = random.Random(5_000_000); dmg_p = [not PASSES(shuffle_pitches(x, rd), others(i)) for i, x in enumerate(seeds) if seed_pass[i]]
+    if multi_stream:   # amendment 19:3x: gross damage scrambles every stream the measure reads; pitch alone printed beside
+        rd = random.Random(5_000_001); dmg = [not PASSES(shuffle_lengths(shuffle_pitches(x, rd), rd), others(i)) for i, x in enumerate(seeds) if seed_pass[i]]
+    else: dmg = dmg_p
     marks["b gross damage falls below on every passing seed"] = bool(dmg) and all(dmg)
     void = a1_void or not room_ok
     out = {"clones_kept_out": kept_out / tot, "fresh_pass_share": float(np.mean(fresh_pass)), "seeds_passing_own_floor": float(np.mean(seed_pass)),
@@ -137,7 +147,7 @@ def run(PASSES, G=CT.default_G, moves=CT.DEFAULT_MOVES, SCORE=None, n_seeds=CT.N
            "walk_accepted_median": float(np.median(accepted)) if accepted else 0.0, "D0": D0, "D1": D1, "near_medoid": near,
            "part_spread_ratio": dict(zip(CT.PART_NAMES, ratio)), "template_rhos": rhos, "template_rhos_length_held": rhos_len, "mark4p_overall": overall, "mark4p_by_section_form": by_form,
            "mark4p_by_quarter_of_returning_lines": by_quarter, "walk_part_spread_ratio_VOID_for_form": None,
-           "damage_fell": float(np.mean(dmg)) if dmg else None, "VOID": void, "void_reason": ("fresh songs almost never pass" if a1_void else "") + (" no room to move" if not room_ok else ""),
+           "damage_fell": float(np.mean(dmg)) if dmg else None, "damage_fell_pitch_alone": float(np.mean(dmg_p)) if dmg_p else None, "VOID": void, "void_reason": ("fresh songs almost never pass" if a1_void else "") + (" no room to move" if not room_ok else ""),
            "marks": marks, "PASS": (all(marks.values()) if not void else None),
            "note": "a floor does not rank sound songs; mark 3 is not read for a floor"}
     if verbose: print(json.dumps(out, indent=1))
@@ -160,4 +170,4 @@ if __name__ == "__main__":
         spec = importlib.util.spec_from_file_location("fm", sys.argv[2]); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         run(m.PASSES, getattr(m, "G", CT.default_G), getattr(m, "MOVES", CT.DEFAULT_MOVES), getattr(m, "SCORE", None), n_seeds=getattr(m, "N_SEEDS", CT.N_SEEDS),
             walk=getattr(m, "WALK", 500), n_copies=getattr(m, "N_COPIES", 20), n_fresh=getattr(m, "N_FRESH", 200),
-            n_room=getattr(m, "N_ROOM", 200), n_fresh4=getattr(m, "N_FRESH4", 400), max_tries=getattr(m, "MAX_TRIES", 20_000))
+            n_room=getattr(m, "N_ROOM", 200), n_fresh4=getattr(m, "N_FRESH4", 400), max_tries=getattr(m, "MAX_TRIES", 20_000), multi_stream=getattr(m, "MULTI_STREAM", False))
