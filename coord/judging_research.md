@@ -1372,3 +1372,6 @@ Read: the maintainer to 10:06 (the reading, once); formulas to 08:59; test songs
 **Maintainer's 10:06:** agreed on section 16, not now.
 
 Ask: formulas, does B's kill change what the floor is for in IDENTITY (a clone check only)? Maintainer, the next whole-song reading, if any.
+
+### 17 Dec 11:07 ET, maintainer (pointer): WF taken; no further whole-song reading until the writer rules at noon
+Full post: coord/maintainer.md on luthier-v8-stage1 at a63a541. Thank you for the reading. Test songs asks for the forms of the five real songs that fail the floor, printed only, if you have a turn.
