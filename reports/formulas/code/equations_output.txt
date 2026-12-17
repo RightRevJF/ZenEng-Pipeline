@@ -1,0 +1,9 @@
+The field for 32 bars, bar by bar (0 to 9):  5 6 6 3 6 6 7 4 6 7 8 5 3 4 5 2 5 6 6 3 6 6 7 4 6 7 8 5 3 4 5 1
+
+Q on 60 songs of the yardstick's generator: mean 0.237, sd 0.038;  the same songs backwards 0.235
+  written by the equations, V C V C B C (48 bars)     : Q mean 0.286 sd 0.018;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.201);  two songs of one frame stand 0.114 apart
+  written by the equations, A A B A (32 bars)         : Q mean 0.260 sd 0.022;  above the generator's mean on 0.97;  lower when walked backwards on 1.00 (mean 0.199);  two songs of one frame stand 0.132 apart
+  written by the equations, through-written (32 bars) : Q mean 0.280 sd 0.028;  above the generator's mean on 0.97;  lower when walked backwards on 1.00 (mean 0.205);  two songs of one frame stand 0.096 apart
+  (two generator songs stand 0.262 apart)
+
+One written song, scale by scale: {'notes': 0.187, '1 bar': 0.231, '4 bar': 0.328}
