@@ -1,0 +1,6 @@
+order- and harmony-blind: fails T1 and T4 True
+absolute pitch: fails T7 True
+returns: fails T9 and T1 True
+tune path weighted symmetrically in time: fails T3 (a time-symmetric weight cannot tell a path from its reverse) and T4 True
+demo: passes T1 to T8 True {'T1 sections shuffled reads differently': True, 'T2 lines shuffled inside sections reads differently': True, 'T3 backwards reads differently': True, 'T4 harmony re-chosen reads differently': True, 'T5 harmony all home reads differently': True, 'T6 rhythm re-dealt reads differently': True, 'T7 transposition exact': True, 'T8 bars of silence exact': True}
+selftest 5 of 5

@@ -123,3 +123,9 @@ test's climb and mark 3 do not apply to it. Its author states the floor before a
 ## Amendment, 16 Dec 20:3x ET: a flat measure is void on the clone test
 - A run is void when the median climb accepts fewer than 10 steps (the measure takes so few values that no move raises
   it); the accepted-step count is printed. Found on research vectors' V3 (their own reading: not readable). Not retroactive.
+
+## Amendment, 17 Dec 13:5x ET: the path (ORDER_the_path.md)
+What a measure of the path must pass is in PATH_YARDSTICK.md and path_test.py, written before any path measure exists:
+order (sections shuffled, lines shuffled, backwards), harmony (re-chosen, all home) and rhythm (re-dealt) must each read
+differently; transposition and bars of silence exact; not a count of returns; damage lowers it; the clone test with
+harmony and section order added to the shape.
