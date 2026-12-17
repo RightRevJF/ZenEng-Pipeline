@@ -6,7 +6,7 @@ M is the chance that two hearers agree on a pair, rescaled: agree = (1 + M) / 2.
 With H hearers of whom k chose the first build, an UNBIASED reading of (2 theta_p - 1)^2 is
     m_p = 1 - 4 k (H - k) / (H (H - 1))
 so M_hat = the mean of m_p over the pairs. With no margin its mean is 0 exactly and its spread is known exactly
-(binomial with theta = 1/2), so the test needs no fitted constant. One-sided, 0.05.
+(binomial with theta = 1/2), so the test needs no fitted constant. One-sided, 0.05, by the exact count (exact_mark), not the bell curve.
 What M bounds: a law that names the better build of each pair can agree with a single hearer at most
     C = the mean of max(theta_p, 1 - theta_p)     (0.5 with no margin).
 """
@@ -24,24 +24,47 @@ def null_sd(H):
     return sqrt(ev2 - ev * ev)
 
 
+def exact_mark(K, H, alpha=0.05):
+    """the largest total of k(H-k) over K pairs that coin-tossing reaches with chance at most alpha: found exactly by
+    convolving the one-pair distribution K times. A margin is 'found' when the total is at or below this mark."""
+    one = {}
+    for k in range(H + 1):
+        one[k * (H - k)] = one.get(k * (H - k), 0.0) + comb(H, k) / 2 ** H
+    dist = {0: 1.0}
+    for _ in range(K):
+        nxt = {}
+        for a_, pa in dist.items():
+            for b_, pb in one.items():
+                nxt[a_ + b_] = nxt.get(a_ + b_, 0.0) + pa * pb
+        dist = nxt
+    cum, mark = 0.0, -1
+    for v in sorted(dist):
+        if cum + dist[v] > alpha:
+            break
+        cum += dist[v]
+        mark = v
+    return mark, cum
+
+
 def power(K, H, draw_theta, trials=4000, seed=1):
     """draw_theta(rng) gives a pair's theta, or a function hearer_group -> theta when hearers differ"""
     rng = random.Random(seed)
-    sd = null_sd(H) / sqrt(K)
+    mark, _ = exact_mark(K, H)
     hit = 0
     tot = 0.0
     for _ in range(trials):
         s = 0.0
+        raw = 0
         for _ in range(K):
             th = draw_theta(rng)
             if callable(th):
                 k = sum(rng.random() < th(i % 2) for i in range(H))
             else:
                 k = sum(rng.random() < th for _ in range(H))
+            raw += k * (H - k)
             s += 1 - 4 * k * (H - k) / (H * (H - 1))
-        mh = s / K
-        tot += mh
-        hit += mh / sd > 1.645
+        tot += s / K
+        hit += raw <= mark
     return hit / trials, tot / trials
 
 

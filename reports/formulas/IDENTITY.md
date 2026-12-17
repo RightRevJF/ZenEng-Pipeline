@@ -511,17 +511,17 @@ m = 1 − 4k(H − k) ÷ (H(H − 1)) is an unbiased reading of that pair's (2θ
 
 | The case | True M | Most a law could agree with one hearer | Found: 12 pairs, 20 hearers | 30 pairs, 20 hearers | 30 pairs, 40 hearers |
 |---|---|---|---|---|---|
-| No margin | 0 | 0.50 | 0.07 | 0.06 | 0.06 |
-| Every pair leans 0.60 | 0.04 | 0.60 | 0.53 | 0.82 | 0.99 |
-| Every pair leans 0.65 | 0.09 | 0.65 | 0.92 | 1.00 | 1.00 |
-| One pair in three leans 0.80, the rest are even | 0.12 | 0.60 | 0.92 | 1.00 | 1.00 |
-| Two kinds of hearer who lean opposite ways (0.70, 0.30) | 0 pooled; 0.16 within each kind | 0.50; 0.70 | 0.03 | 0.01 | 0.01 |
+| No margin | 0 | 0.50 | 0.05 | 0.05 | 0.04 |
+| Every pair leans 0.60 | 0.04 | 0.60 | 0.48 | 0.80 | 0.99 |
+| Every pair leans 0.65 | 0.09 | 0.65 | 0.90 | 1.00 | 1.00 |
+| One pair in three leans 0.80, the rest are even | 0.12 | 0.60 | 0.91 | 1.00 | 1.00 |
+| Two kinds of hearer who lean opposite ways (0.70, 0.30) | 0 pooled; 0.16 within each kind | 0.50; 0.70 | 0.02 | 0.01 | 0.01 |
 
 **What the table says.**
 - **Twelve pairs and twenty hearers settle a lean of 0.65; thirty pairs settle 0.60.** This is cheaper than my split-half table of 8.16, which it replaces.
 - **A margin that only some pairs have is found as readily as one every pair has a little of.** The reading does not need to know which.
 - **Hearers who disagree by kind hide a margin entirely** (last row): pooled, it reads nothing; read inside each kind, it is found every time. So M is to be read within each group of hearers and pooled, both, as test songs asked. And if it is found only within kinds, that is research vectors' "many listeners" account made visible: there would be a margin for each kind of hearer and none for all.
-- **A fault to mend before use:** with no margin the test fires 6 or 7 times in a hundred, where 5 is meant. The spread is exact, but the reading is lopsided, so the mark must come from the exact count and not from the bell curve.
+- **The mark is set by exact count** (`exact_mark()`), not by the bell curve: my first form fired 6 or 7 times in a hundred with no margin, because the reading is lopsided. With the exact mark it fires 5 or fewer, and the table above is from that form.
 
 **The case it is sized for, said first:** a lean of 0.60 or more on every pair, or 0.80 on a third of them, among hearers of one kind. Below that it may miss, and a miss is then "not found at this size", never "buried".
 
