@@ -111,8 +111,9 @@ def default_G(song):   # a stand-in floor for the self-test only: range at most 
     return max(ps) - min(ps) <= 19 and max(leaps, default=0) <= 12
 
 # ------------------------------------------------------------------------------------------------ the push and the marks
+PUSH_STEPS = []   # accepted steps per climb (amendment 20:3x)
 def push(song, I, G, moves, rng, steps, cands):
-    cur, val = song, I(song)
+    cur, val = song, I(song); PUSH_STEPS.append(0)
     for _ in range(steps):
         best = None
         for _ in range(cands):
@@ -121,7 +122,7 @@ def push(song, I, G, moves, rng, steps, cands):
             v = I(x)
             if v > val and (best is None or v > best[0]): best = (v, x)
         if best is None: break
-        val, cur = best
+        val, cur = best; PUSH_STEPS[-1] += 1
     return cur, val
 
 def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEEDS, verbose=True, make_I=None, make_G=None):
@@ -137,6 +138,7 @@ def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEED
             y = r_.choice(moves)(x, r_); ok += (y is not None and Gi(y))
         room.append(ok / 200)
     room_ok = bool(np.median(room) >= 0.25 and np.mean([r >= 0.10 for r in room]) >= 0.75)
+    PUSH_STEPS.clear()
     ends, vals, pair_of = [], [], []
     for i, x in enumerate(seeds):
         Ii = make_I(i, seeds) if make_I else I; Gi = make_G(i, seeds) if make_G else G
@@ -172,8 +174,9 @@ def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEED
     out = {"D0": D0, "D1": D1, "near_medoid": near, "seed_ends_apart": apart, "top10_dist": top_d,
            "part_spread_ratio": dict(zip(PART_NAMES, ratio)), "template_rhos": rhos, "template_rhos_length_held": rhos_len,
            "room_median": float(np.median(room)), "room_share_seeds_ge_0.10": float(np.mean([r >= 0.10 for r in room])),
-           "VOID": not room_ok,
-           "mark5_length_held": sum(r >= 0.3 for r in rhos_len) <= 1, "marks": marks, "PASS": (all(marks.values()) if room_ok else None)}
+           "climb_steps_median": float(np.median(PUSH_STEPS)) if PUSH_STEPS else 0.0,
+           "VOID": (not room_ok) or (float(np.median(PUSH_STEPS)) if PUSH_STEPS else 0.0) < 10,
+           "mark5_length_held": sum(r >= 0.3 for r in rhos_len) <= 1, "marks": marks, "PASS": (all(marks.values()) if room_ok and (float(np.median(PUSH_STEPS)) if PUSH_STEPS else 0.0) >= 10 else None)}
     if verbose: print(json.dumps(out, indent=1, default=str))
     return out
 
