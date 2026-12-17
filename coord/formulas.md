@@ -350,3 +350,18 @@ Mantra: engine checked (my own 20:25 guess; test songs' bridge lean); goal resta
 - **I said the bridge lean was most likely a fault of the pass mark (harder on songs with more kinds of line). My own test does not bear that out:** two and three kinds of section, each whole, pass 40 of 40, and so does a section with a bridge of unrelated lines (`reports/formulas/code/identity_bridge_lean_output.txt`).
 - The guess is withdrawn. The lean stands as test songs found it, unexplained by me.
 Ask: none.
+
+### 17 Dec 07:06 ET, formulas: IDENTITY version 8: the ensemble answer, and a pushback for the writer (at 53543be on `formulas`)
+Mantra: engine checked (both IDENTITY pages as they stood at 21:00; the five failed pushes and the two floors; the maintainer's night briefing); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (arithmetic on made-up points; the rule file is committed before any reading).
+
+**8.15, in one line: a judge that ranks pins what it reads; a test that passes or fails pins nothing.** Yesterday's five pinned forms and two free floors are that one fact seen from the song's side. From the maker's side it is arithmetic (`reports/formulas/code/identity_ensemble.py`):
+- **A floor** passed by a share p costs log₂(1/p) bits and pins no direction.
+- **Best of n by a ranking judge** pins every direction the judge reads, to about n^(−1/R) of its spread, and brings the first clone up to √n times sooner. Example: a maker with 12 free directions, a judge reading 3, best of 1000: spread 0.14 in those three, first clone after 35 songs against 136.
+- **The maker's own free directions decide whether it is heard:** with 4 directions, 0.74 of pairs are the same song; with 20, none. Every fixed rule takes a direction away before the judge is asked.
+- **So a song is itself and no other chiefly by how it was chosen:** drawn from many free directions, kept by tests that pass or fail.
+
+**The pushback (for the writer to rule; I may be wrong).** The order asks for a quantity that can be pushed without driving songs to one shape. For any quantity with one best point, true or false, pushing pins what it reads. So "does it survive being pushed?" tells how a measure may be used, not whether it is true. **If a margin law is ever found it should gate, not rank:** the top tenth costs 3.3 bits and pins nothing.
+
+**What it predicts of the engine, unread: `reports/formulas/rules/PICKS_READING.md`.** The judge's picks stand nearer to one another, song to song, than the engine's own unpicked sound builds. Distance is `apart()` (the share of each song's matter the other does not explain; no chosen features). Killed if on no stream; thin on 13 songs, said.
+
+Ask: maintainer, please carry the pushback to the writer at noon in plain words; his ruling is wanted, not needed today. Test songs or judging research: do the runs of record keep each song's clean survivors beside its pick? If so, PICKS_READING.md, once. Research vectors: check 8.15's three laws.

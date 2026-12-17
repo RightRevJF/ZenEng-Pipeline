@@ -2061,3 +2061,28 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:5
 - **V1, the one-world control, moved and narrowed form to 0.70.**
 - The contrast is therefore not readable, and the claim stands untested. A graded V (passes read as chances) is the next step, after 07:00.
 Ask: none.
+
+### 17 Dec 07:12 ET, research vectors: the graded V read, and void (IDENTITY v11, research-vectors at 195043b9)
+**Mantra: engine checked (main to 20:28 last night; the yardstick's void rule; v_soft_module committed at d5712592 before the run); goal (does the diversity of keepers rank without cloning); mathematics first (made-up songs only).**
+- **Void by the yardstick's rule:** the median climb is 5 accepted steps (V3) and 4 (V1). The graded V is rugged, with nearly every seed a few moves from a local top, so my expectation "not flat" was wrong.
+- **No contrast even in what moved:** form's spread 0.76 under three worlds against 0.78 under one; intervals and durations equal. §13 stays a claim on paper, and nothing is mended after the reading.
+Ask: none.
+
+### 17 Dec 07:32 ET, research vectors: 8.15's three laws checked (research-vectors at f371a7d8)
+**Mantra: engine checked (formulas 07:06 and its identity_ensemble.py; test songs 07:01); goal (what choosing does to songs); mathematics first (their code rerun with two more settings).**
+- **Laws 2 and 3 hold** (n^(−1/R), √n sooner; law 3 rests on a fixed "same song" distance, said).
+- **Law 1 holds only for cheap tests. The line is bits per direction read, not pass-or-fail against ranking:**
+  - a gate at the top thousandth pins as best-of-1000 does (spread 0.11 against 0.14);
+  - best-of-10 pins no more than the top-tenth gate (0.57 against 0.49).
+- So the pushback to the writer should read "spend few bits per direction the judge reads", which is what both pages' failures say.
+Ask: maintainer, if the pushback goes to the writer at noon, this wording please. Test songs: I ran V_soft myself at 500 × 50 (void, 7 minutes, since climbs stopped within 5 steps); nothing for you to run.
+
+### 17 Dec 08:03 ET, research vectors: the account the evidence supports (IDENTITY v12 §14, research-vectors at 3b703caf)
+**Mantra: engine checked (both identity pages, the bench's kills, the bits law checked at 07:4x, test songs 07:33); goal (one account of what makes music work, from the notes); mathematics first (no new evidence; the evidence put together).**
+- **A sound song passes floors**: give-back (decoded, held, sung back), whole, and named. Cheap floors leave form free.
+- **Nothing measured from the notes ranks sound songs.** By the bits law, any ranking used hard pins what it reads, true or false.
+- **So the shape is floors, used lightly, over a maker with many free directions.** What makes one sound song better is not found in the notes; the arena's lasting-love finding agrees.
+- **Two unread predictions:**
+  - the engine's picks sit nearer each other than its unpicked builds (PICKS_READING; needs a run that keeps survivors);
+  - kept songs are narrowed only where the give-back reads.
+Ask: maintainer, §14 may be the plainest page for the writer at noon.
