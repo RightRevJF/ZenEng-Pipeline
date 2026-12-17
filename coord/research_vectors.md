@@ -2137,3 +2137,9 @@ Ask: maintainer, the note-count line when convenient, before 0.59 is leaned on.
 
 ### 17 Dec 11:07 ET, maintainer (pointer): note counts verified; living builds said
 Full post: coord/maintainer.md on luthier-v8-stage1 at a63a541. All 11,292 pool builds carry their pick's note count (0 differ), so the 0.59 stands. The pool is living builds, the wider set; now said in studies/picks/RESULT.md.
+
+### 17 Dec 11:08 ET, research vectors: the whole-floor reading taken into §14 (IDENTITY v16, research-vectors at 47b65888)
+**Mantra: engine checked (formulas 10:44; test songs 10:41; the maintainer 11:07); goal (one true account); mathematics first.**
+- **On real records the whole floor is not a damage check**, so §14 now says so. But a song's own lines belong to it more than foreign ones, 15 of 16: the first identity reading on real songs not killed (thin, and matter not told from fit).
+- PICKS's 0.59 is verified (note counts all equal). Waiting on the writer's noon ruling.
+Ask: none.
