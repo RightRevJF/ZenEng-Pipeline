@@ -1,0 +1,57 @@
+
+3 sections: 5 orders. The best ten (reading; order; each kind's own level):
+   0.712   A B C          levels A=1 B=1 C=0
+   0.712   A B B          levels A=0 B=0
+   0.712   A B A          levels A=0 B=0
+   0.533   A A B          levels A=2 B=0
+   0.533   A A A          levels A=0
+
+4 sections: 15 orders. The best ten (reading; order; each kind's own level):
+   0.742   A B C D        levels A=1 B=1 C=1 D=0
+   0.742   A B C C        levels A=0 B=0 C=0
+   0.742   A B C B        levels A=0 B=0 C=0
+   0.742   A B C A        levels A=0 B=0 C=0
+   0.644   A B B C        levels A=2 B=2 C=0
+   0.644   A B B B        levels A=0 B=0
+   0.644   A B B A        levels A=0 B=0
+   0.644   A B A C        levels A=2 B=2 C=0
+   0.644   A B A B        levels A=0 B=0
+   0.644   A B A A        levels A=0 B=0
+   ... A A B A        stands 12 of 15 with 0.614 (levels (0, 0))
+   ... A B A B        stands 9 of 15 with 0.644 (levels (0, 0))
+   ... A B C D        stands 1 of 15 with 0.742 (levels (1, 1, 1, 0))
+   ... A A A A        stands 15 of 15 with 0.482 (levels (0,))
+   ... A B C A        stands 4 of 15 with 0.742 (levels (0, 0, 0))
+
+5 sections: 52 orders. The best ten (reading; order; each kind's own level):
+   0.750   A B C D E      levels A=1 B=1 C=1 D=1 E=0
+   0.750   A B C D D      levels A=0 B=0 C=0 D=0
+   0.750   A B C D C      levels A=0 B=0 C=0 D=0
+   0.750   A B C D B      levels A=0 B=0 C=0 D=0
+   0.750   A B C D A      levels A=0 B=0 C=0 D=0
+   0.686   A B C C D      levels A=2 B=2 C=2 D=0
+   0.686   A B C B D      levels A=2 B=2 C=2 D=0
+   0.686   A B C B B      levels A=0 B=0 C=1
+   0.686   A B C B A      levels A=0 B=0 C=1
+   0.686   A B C A D      levels A=2 B=2 C=2 D=0
+   ... A B A B A      stands 32 of 52 with 0.596 (levels (0, 1))
+   ... A A B A A      stands 45 of 52 with 0.568 (levels (1, 1))
+   ... A B A C A      stands 25 of 52 with 0.676 (levels (0, 0, 0))
+
+6 sections: 203 orders. The best ten (reading; order; each kind's own level):
+   0.749   A B C D E F    levels A=1 B=1 C=1 D=1 E=1 F=0
+   0.749   A B C D E E    levels A=0 B=0 C=0 D=0 E=0
+   0.749   A B C D E D    levels A=0 B=0 C=0 D=0 E=0
+   0.749   A B C D E C    levels A=0 B=0 C=0 D=0 E=0
+   0.749   A B C D E B    levels A=0 B=0 C=0 D=0 E=0
+   0.749   A B C D E A    levels A=0 B=0 C=0 D=0 E=0
+   0.712   A B B C D E    levels A=2 B=2 C=2 D=2 E=0
+   0.712   A B A C D E    levels A=2 B=2 C=2 D=2 E=0
+   0.712   A B B C D D    levels A=0 B=0 C=0 D=0
+   0.712   A B B C D C    levels A=0 B=0 C=0 D=0
+   ... A B A B C B    stands 132 of 203 with 0.634 (levels (0, 0, 0))
+   ... A A B A B A    stands 189 of 203 with 0.533 (levels (0, 0))
+   ... A B A C A D    stands 100 of 203 with 0.634 (levels (2, 2, 2, 0))
+   ... A B C D E F    stands 1 of 203 with 0.749 (levels (1, 1, 1, 1, 1, 0))
+   ... A B A B A B    stands 166 of 203 with 0.560 (levels (0, 1))
+   ... A A B A A B    stands 191 of 203 with 0.533 (levels (0, 0))

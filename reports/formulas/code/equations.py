@@ -4,9 +4,14 @@ The first form is kept as equations_v1.py with its yardstick reading; what chang
 
 THE PATH.  X(t) = the song's distance from its own home at each sounding note, on five ladders, in whole steps:
   harmony, between, tune, bar (MOTION's four, motion_path.ladders) and
-  heard ... how unheard the line is that the note stands in: HEARD x (1 - the best agreement with any earlier line),
-            agreement = the share of the line's time on which an earlier line, laid on it from its start, has the same
-            scale degree (half) and the same chord (half). A line sung again stands at home on this ladder.
+  heard ... how far memory has let go of the line the note stands in: HEARD x (1 - what is still held of it), not below 0;
+            held = the sum, over the earlier sections, of (the best agreement with a line of that section) x k(g),
+            g = how many sections back (0 = this section), k the same memory as everywhere, (g + 1)^(-1/2);
+            agreement = the share of the line's time on which the earlier line, laid on it from its start, has the
+            same scale degree (half) and the same chord (half).
+            (First form, 17 Dec 18:30: one earlier hearing, however long ago, made a line wholly heard. With it the
+            best order of sections was one long journey of new matter, and my expectation of refrains failed;
+            equations_form_output.txt keeps that reading. Memory that holds for ever was the fault, not the reading.)
 THE SCALES are the song's own parts: the note in its bar, the bar in its line, the line in its section, the section in
   the song. At each scale Z = (the unit's mean X) - (the mean of the unit that holds it), where that is above zero:
   HOME AT EACH SCALE IS WHERE THE LARGER JOURNEY STANDS.
@@ -18,6 +23,13 @@ THE QUANTITY:   Q = (W / T) / (C / T)^(p/2),
   W = sum over scales of (the length of that scale's unit) x (the worth of its returns),
   C = sum over scales of the integral of Z^2 over time,      T = the song's sounding length.
   One thing: the worth of the song's homecomings for the effort of its goings away, a beat.
+WHAT I EXPECT of the path yardstick on this form, written before its run (the first form read: T1 to T6 0.48, 0.48,
+  0.62, 0.70, 0.59, 0.34 of the spread; T7, T8 exact; T9 met; T10 0.46, failed; T11 four marks of five, form 0.03):
+  T1 to T6 read differently again; T2 (lines shuffled) larger than before, since a line's place now matters to what is heard.
+  T7, T8 exact.   T9 met, but with more of P owed to returns than before (R^2 above 0.05), since heard matter now counts.
+  T10 fails near a coin, as before and for the same reason (made-up songs stand at no top of anything).
+  T11: four marks of five. Form still fails, but less badly than 0.03 (above 0.2): the heard ladder gives a climb a
+  reason to keep some copies, not all of them.
 CONSTANTS: P_WORTH (1 < p < 2 is derived; the value is tied to the best journey length, part 5; 1.3 here);
   HEARD = 3 steps (assumed: unheard matter stands as far off as the tune's farthest note);
   the memory's exponent 0.5 and one-unit offset (borrowed).
@@ -149,9 +161,9 @@ def path(song):
     """-> on, dur, X (sounding time) and the bounds of the song's own bars, lines and sections"""
     ev = ladders(song)
     b = float(song["beats"])
-    sigs, line_of, lb, sb = [], [], [0.0], [0.0]
+    sigs, line_of, sec_of, lb, sb = [], [], [], [0.0], [0.0]
     sound = 0.0
-    for sec in song["sections"]:
+    for si, sec in enumerate(song["sections"]):
         chords = sec.get("chords") or [[] for _ in sec["lines"]]
         any_note = False
         for ln, chs in zip(sec["lines"], chords):
@@ -167,12 +179,16 @@ def path(song):
                     sound += d
                 u += d
             if sig:
-                sigs.append(sig); lb.append(sound); any_note = True
+                sigs.append(sig); sec_of.append(si); lb.append(sound); any_note = True
         if any_note:
             sb.append(sound)
     nov = []
-    for i, s in enumerate(sigs):
-        nov.append(1.0 - max((_agree(s, t) for t in sigs[:i]), default=0.0))
+    for i, s in enumerate(sigs):                                  # what memory still holds of this line's matter
+        held = {}
+        for j in range(i):
+            g = sec_of[i] - sec_of[j]
+            held[g] = max(held.get(g, 0.0), _agree(s, sigs[j]))
+        nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
     X = np.array([sum(r[2:]) for r in ev], dtype=float)
     if len(line_of) == len(X):
@@ -233,3 +249,87 @@ def field_grid(beats, bars, lines, secs, top=None):
     T = T + np.repeat(journey(secs) if top is None else np.asarray(top, float), beats * bars * lines)
     T = T - T.min()
     return T / T.max()
+
+
+BY_FIFTHS = {}
+for _deg, _k in FIFTHS.items():
+    BY_FIFTHS.setdefault(_k, []).append(_deg)
+
+
+def section_field(beats=4, bars=2, lines=4, step=1.0):
+    """the field of one section, in ladder steps above its own lowest point: the three lower journeys, one on another"""
+    N = beats * bars * lines
+    T = np.tile(journey(beats, home_last=False), N // beats)
+    T = T + np.repeat(np.tile(journey(bars), lines), beats)
+    T = T + np.repeat(journey(lines), beats * bars)
+    return step * (T - T.min())
+
+
+def write(order, seed, levels=None, key=0, beats=4, bars=2, lines=4, step=1.0):
+    """order: the kinds of the sections in order, e.g. "ABABCB". A kind is written once and sung again as written
+    (so that it is heard: the heard ladder). levels: steps a kind stands above the others (its chords and tune farther out).
+    What is free, and drawn by seed: every length of note, which chord at a given distance, which note at a given distance."""
+    rng = random.Random(seed)
+    levels = levels or {}
+    F = section_field(beats, bars, lines, step)
+    made, sections = {}, []
+    for kind in order:
+        if kind in made:
+            sections.append(made[kind]); continue
+        tgt = F + levels.get(kind, 0.0)
+        lns, chs = [], []
+        pitch = rng.choice((0, 2, 4))
+        for l in range(lines):
+            ln, ch = [], []
+            for b in range(bars):
+                o = (l * bars + b) * beats
+                hk = min(4, max(0, int(round(0.45 * (float(tgt[o:o + beats].mean()) - 1.0)))))
+                root = rng.choice(BY_FIFTHS.get(hk, [0]))
+                ch.append((beats, root))
+                u = 0.0
+                while u < beats - 1e-9:
+                    d = min(rng.choice((0.5, 0.5, 1.0, 1.0, 1.0, 2.0)), beats - u)
+                    bar_l = 0 if u < 1e-9 else 1 if abs(u - round(u)) < 1e-9 else 2
+                    want = float(tgt[o + int(u)]) - hk - bar_l
+                    cands = []
+                    for st in (-2, -1, 0, 1, 2):                  # the voice moves by steps, within its range (limits)
+                        dg = pitch + st
+                        if abs(dg) > 6:
+                            continue
+                        d7 = dg % 7
+                        cands.append((abs(min(d7, 7 - d7) + (0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want) + 0.15 * abs(st) + 0.6 * rng.random(), dg))
+                    pitch = min(cands)[1]
+                    ln.append((d, 60 + key + 12 * (pitch // 7) + SCALE[pitch % 7]))
+                    u += d
+            lns.append(ln); chs.append(ch)
+        made[kind] = {"kind": kind, "lines": lns, "chords": chs}
+        sections.append(made[kind])
+    out = [{"kind": s["kind"], "lines": [list(l) for l in s["lines"]], "chords": [list(c) for c in s["chords"]]} for s in sections]
+    d, m = out[-1]["lines"][-1][-1]                                # the song ends at home: last note and last chord
+    out[-1]["lines"][-1][-1] = (d, 60 + key + 12 * int(round((m - 60 - key) / 12.0)))
+    out[-1]["chords"][-1][-1] = (out[-1]["chords"][-1][-1][0], 0)
+    return {"key": key, "beats": beats, "sections": out}
+
+
+if __name__ == "__main__":
+    import sys
+    sys.path.append("/tmp/yard")
+    import path_test as PT
+    gen = [PT.GEN_H(70_000_000 + i) for i in range(60)]
+    gq = np.array([Q(s) for s in gen]); gb = np.array([Q(PT.backwards(s)) for s in gen])
+    print(f"Q on 60 songs of the yardstick's generator: mean {gq.mean():.3f}, sd {gq.std():.3f};  the same songs backwards {gb.mean():.3f}")
+    for order in ("ABABCB", "AABA", "ABCDEF", "ABAB", "AAAA"):
+        songs = [write(order, 1000 + i, key=i % 5) for i in range(40)]
+        v = np.array([Q(s) for s in songs]); bk = np.array([Q(PT.backwards(s)) for s in songs])
+        d = [PT.DIST_H(PT.SHAPE_H(songs[i]), PT.SHAPE_H(songs[i + 1]))[0] for i in range(0, 40, 2)]
+        print(f"  written by the equations, {' '.join(order):12s}: Q mean {v.mean():.3f} sd {v.std():.3f};  above the generator's mean on {np.mean(v > gq.mean()):.2f};"
+              f"  lower when walked backwards on {np.mean(bk < v):.2f} (mean {bk.mean():.3f});  two songs of one order stand {np.mean(d):.3f} apart")
+    print(f"  (two generator songs stand {np.mean([PT.DIST_H(PT.SHAPE_H(gen[i]), PT.SHAPE_H(gen[i + 1]))[0] for i in range(0, 40, 2)]):.3f} apart)")
+    q, parts = Q(write("ABABCB", 1003), detail=True)
+    tw, tc = sum(v[0] for v in parts.values()), sum(v[1] for v in parts.values())
+    print("\nOne written song (A B A B C B), scale by scale: share of the worth " + ", ".join(f"{k} {v[0] / tw:.2f}" for k, v in parts.items())
+          + ";  share of the effort " + ", ".join(f"{v[1] / tc:.2f}" for v in parts.values()))
+    q, parts = Q(gen[3], detail=True)
+    tw, tc = sum(v[0] for v in parts.values()), sum(v[1] for v in parts.values())
+    print("One generator song, scale by scale:            share of the worth " + ", ".join(f"{k} {v[0] / tw:.2f}" for k, v in parts.items())
+          + ";  share of the effort " + ", ".join(f"{v[1] / tc:.2f}" for v in parts.values()))
