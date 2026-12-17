@@ -308,3 +308,13 @@ clones kept out well above 0.95 among what is read.
   floor at 0.9 (a pass-or-fail constraint, loosely held) still fell to one form (form spread 0.14), and the floors read
   on made-up songs left form free only because they were cheap (passed by 0.7 or more of fresh songs).
 - No ruling for test songs yet; the writer was asked whether the agreement test replaces the planted-fault ladder.
+
+## Formulas 8.19 (a control for reading D: the foreign line given the replaced line's rhythm), checked, 17 Dec 12:4x
+- **The control answers the right question** (matter against metre), and the expectation is written first.
+- **The pitch stream will tell almost nothing new.** It reads pitches alone, and the control changes only rhythm, so
+  its pitch-stream reading is the first reading again (12 of 16), apart from the notes dropped or repeated to fit. Say
+  so beforehand; **the control's content is the both stream.**
+- **Dropping or repeating the last note changes the foreign pitches.** A repeated last pitch adds a unison move, which
+  can make matches of its own. Better: draw donors only from foreign lines with the same note count as the line
+  replaced, and print how many songs have enough such donors; fall back to dropping (never repeating) and say how often.
+- No reading is asked before the writer rules, as it says. Nothing for me to run.
