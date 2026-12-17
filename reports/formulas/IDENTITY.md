@@ -525,6 +525,16 @@ m = 1 − 4k(H − k) ÷ (H(H − 1)) is an unbiased reading of that pair's (2θ
 
 **The case it is sized for, said first:** a lean of 0.60 or more on every pair, or 0.80 on a third of them, among hearers of one kind. Below that it may miss, and a miss is then "not found at this size", never "buried".
 
+### 8.19 What reading D cannot yet tell apart, and the control that would (a design only; no reading is asked before the writer rules)
+- **The limit, as judging research put it:** a foreign line is foreign in its matter and in its fit at once. In particular it may come from a song in another metre. Then "own lines belong more in rhythm" (14 of 16) could be nothing more than "the lines of one lyric are in one metre".
+- **The control, from the notes alone:** give the foreign line the rhythm of the line it replaces. Keep its pitches, in order, one to a note (dropping or repeating the last where the counts differ). Now the foreign line fits in rhythm by construction, and all that is foreign is its pitch matter.
+  - Read D again on the both stream and the pitch stream. The rhythm stream is void by construction and is not read.
+- **What each outcome would mean.**
+  - Own lines still belong more: a song's lines quote each other in their **pitches**, beyond sharing a metre. That is 8.12's claim in its strong form.
+  - No difference: the binding D saw was the metre of the words. A song would then be whole in its rhythm because its lyric is, and the tune's own matter would add nothing D can see.
+- **What I expect, written now:** a fall. In the first reading pitch alone was 12 of 16, under its bar. I expect the both stream to come down to about that, and I would not be surprised by a kill.
+- **Why it matters for the one question:** if the strong form dies, "a whole song's unlike parts share matter no other song has" is true only of rhythm, and rhythm is given by the words. The tune's identity would then lie in the join of pitch to that rhythm (8.5), which D does not read.
+
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
@@ -538,6 +548,7 @@ m = 1 − 4k(H − k) ÷ (H(H − 1)) is an unbiased reading of that pair's (2θ
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 17 Dec 2026, version 11, added: 8.19, a control for reading D (the foreign line given the replaced line's rhythm), as a design with its expectation; unread and not asked for.
 - 17 Dec 2026, version 11: 8.18, the size of a margin defined before any is found (M, its unbiased reading, what it bounds, the cases it is sized for; hearers of differing kinds hide it when pooled). It replaces 8.16's split-half cost table.
 - 17 Dec 2026, version 10: 8.17, WHOLE_FLOOR_READING read on real records (A and C hold; B killed and its cause found in my scrambled self; D not killed). 8.16 takes the conditions from test songs' and research vectors' checks.
 - 17 Dec 2026, version 9: 8.16. PICKS_READING read and not shown; the prediction of the engine withdrawn. Law 1's line redrawn after research vectors' check (bits per direction read). The other half written at the maintainer's asking: what would have to be true for a margin in the notes, and the one piece of work.
