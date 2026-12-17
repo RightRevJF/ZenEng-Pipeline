@@ -2,7 +2,7 @@
 
 # IDENTITY. What makes a whole song itself and no other
 
-*The formulas window, under `coord/ORDER_identity.md`. Version 8, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
+*The formulas window, under `coord/ORDER_identity.md`. Version 9, 17 Dec 2026. Written without reading research vectors' work on the same question (none was posted when this was written). The arithmetic is `code/identity_rivals.py`, `code/identity_join.py`, `code/identity_match.py` and `code/identity_own_bound.py` (the form that takes a record and a world), on made-up songs; their outputs are beside them. Nothing here is evidence about music.*
 
 ## 0. In brief
 
@@ -46,7 +46,9 @@
 - **The same fact from the maker's side, as arithmetic:** a maker of songs has some number of free directions. A test that passes or fails costs a fraction of a bit and pins none. Choosing the best of n by a ranking judge pins every direction the judge reads, to about n^(−1/R) of its spread, and brings the first clone up to √n times sooner.
 - **So a song is itself and no other chiefly by how it was chosen.** No measure of the song can restore a direction the choosing has pinned.
 - **Where I push back, and it is for the writer to rule:** the order asks for a quantity that can be pushed without driving songs to one shape. Yesterday's theorem (research vectors' section 11, my 8.10) and this arithmetic say no such quantity can exist for a measure with one best point, true or false. **A true measure of greatness, if one is found, should gate, not rank.** Gating at the top tenth costs 3.3 bits and pins nothing.
-- **What it predicts of the engine, unread:** its picks (the judge's best of a thousand) stand nearer to one another, song to song, than its own unpicked sound builds do. `rules/PICKS_READING.md`.
+- **What it predicted of the engine was read at 08:12 and NOT SHOWN (8.16):** the picks are no nearer to one another than unpicked sound builds (0.645 against 0.642). The prediction is withdrawn. The arithmetic stands; the engine is not where it bites.
+- **The law's line is redrawn (research vectors' check, taken):** not "pass or fail against ranking" but **bits spent on each direction the judge reads.** A gate at the top thousandth pins as best of 1000 does.
+- **The other half, asked by the maintainer (8.16): what would have to be true for a margin to exist in the notes, and the one piece of work that would find it or bury it.** Hearers must agree with one another about two sound songs that differ in nothing but their notes. The engine alone can make such pairs.
 
 **My own view, kept apart from the definitions:** the floor is worth having, above all for the engine's own songs set against each other. The margin is not here. Nothing on this page has been read on a song.
 
@@ -404,7 +406,7 @@ The push of 8.4 (4) went to one form because nothing asked for hearings. Put the
 2. **It pins what the judge reads, and only that.** If the judge has a best value in R directions, the spread left in each is about n^(−1/R). The other D − R directions are untouched. So the picks differ freely in everything the judge is blind to and sound alike in everything it hears.
    - *Checked* (`code/identity_ensemble_law2_output.txt`): for a judge reading 1, 3 and 6 directions and n of 10, 100 and 1000, the measured spread follows n^(−1/R) with a factor that stays put for each R (about 2.5 to 3, 1.4, and 1.2). My closed form for that factor runs low (by up to 2.4 times at R = 1); the scaling is what the law claims, and it holds.
    - **So the more a judge reads, the less it pins each thing, and the more things it pins a little.** Best of 1000 leaves 0.003 of the spread when the judge reads one direction, 0.14 when it reads three, 0.38 when it reads six.
-3. **A floor or a gate pins nothing.** A half-space has all its directions. The cost is in bits, and bits are cheap: a hundred yes/no tests at 0.9 cost 15 bits.
+3. **A floor or a generous gate pins nothing** *(redrawn 17 Dec after research vectors' check, 8.16: a gate at the top thousandth pins as best of 1000 does; what counts is the bits spent on each direction read)*. A half-space has all its directions. The cost is in bits, and bits are cheap: a hundred yes/no tests at 0.9 cost 15 bits.
 
 **What decides whether the pinning is heard: the maker's own free directions.** Best of 1000 by a judge reading 3:
 
@@ -428,6 +430,26 @@ A maker with few free directions under a ranking judge writes one song. **Every 
 - **What follows for the engine, if this is right:** keep the floors as floors. If a margin law is ever found, use it as a gate at a generous share, never as the judge's single pick. And count what is fixed: each rule built into the maker is a direction lost for every song.
 - **What would show this wrong:** `rules/PICKS_READING.md`. If the engine's picks are no nearer to each other than its unpicked sound builds, the judge's picking is not where its sameness comes from.
 
+### 8.16 PICKS read; the law's line redrawn; and the other half of the claim
+**PICKS_READING, read by the maintainer at 08:12 (one run, ledger first; thirteen songs rebuilt with their pools kept). Taken.**
+- **Not shown, on any stream:** both 0.645 against 0.642; pitch 0.703 against 0.701; rhythm 0.473 against 0.477; supported in 1 to 3 of 20 draws. Thin by the rule's own word, and the difference is nil besides.
+- **By the rule: 8.15's prediction of the engine is withdrawn.** The judge's picking is not where any sameness in the engine comes from, as far as this distance can see.
+- **The larger thing, which I had said I did not know:** two clean builds of one song stand almost as far apart as two different songs (0.59 against 0.64). The maker has a great many free directions after design and floors.
+- **Two limits, said and not pleaded.** Thirteen songs. And `apart()` reads shared stretches of notes; if what the judge reads is something else (a contour, a cadence), this distance cannot see it pinned. I do not ask for another reading.
+
+**Research vectors' check of 8.15's laws (07:32). Taken.**
+- Laws 2 and 3 hold.
+- **Law 1's line is wrong as I drew it.** A gate at the top thousandth pins as best of 1000 does (spread 0.11 against 0.14), and best of 10 pins no more than the top tenth. **The line is bits spent per direction the judge reads**, not passing against ranking. The pushback should read: *spend few bits on each thing a judge reads*. My table in 8.15 already showed a gate halving the spread; I drew the wrong moral from it.
+
+**The other half (the maintainer's question of 08:12): what would have to be true for a margin to exist in the notes after all, and what one piece of work would find it or bury it.**
+- **What would have to be true.** That when two sound songs differ in nothing but their notes (same words, form, singer and performance), hearers agree with one another about which is the better, more often than chance. If they do not agree there is nothing for any law to predict. If they do, a margin is in the notes by construction, whatever its formula.
+- **The one piece of work.** The engine can make that pair, and nothing else can: two clean builds of one song. PICKS has just shown such builds stand as far apart as two different songs, so the pairs are real pairs. Give independent hearers pairs of them, sung alike by a person, and measure how often hearers agree with each other, and with themselves on another day.
+  - **Agreement at chance buries it** for this maker: among its sound builds, nothing in the notes is preferred.
+  - **Agreement above chance finds it,** and gives two things no formula has: its size (the most any law could ever explain) and the pairs every later law must be read on.
+  - It needs no quantity written first, so it cannot fail by a wrong guess at the formula. That is how it differs from research vectors' album pairs, which test real songs and need the quantity; the two are complements.
+- **Its limits.** It speaks only for what this maker can make: if every build is equally ordinary, agreement at chance buries nothing about great songs. And the engine's rendered sound will not serve as the performance (the writer's standing word on renderings).
+- **What I believe, kept apart:** two days of failed measures and one arithmetic law are not a proof that the notes hold no margin. They are a proof that we have not measured the thing a law would have to predict. This would measure it.
+
 ## 9. Next (no rule is owed, and none is written)
 1. Tune with words: the same three-way reading with the words' stresses as a third part of the note.
 2. Near returns, so that a varied return is one thing.
@@ -441,6 +463,7 @@ A maker with few free directions under a ranking judge writes one song. **Every 
 
 ## Amendments
 - 16 Dec 2026, version 1: four rival definitions, run on made-up songs; where they part; each one's exposure to the clone test.
+- 17 Dec 2026, version 9: 8.16. PICKS_READING read and not shown; the prediction of the engine withdrawn. Law 1's line redrawn after research vectors' check (bits per direction read). The other half written at the maintainer's asking: what would have to be true for a margin in the notes, and the one piece of work.
 - 17 Dec 2026, version 8: 8.15, the ensemble answer (floors cost bits, ranking pins directions; three laws; the pushback on "a quantity that can be pushed"); `apart()`, a distance between two records with no chosen features; `rules/PICKS_READING.md` offered.
 - 16 Dec 2026, version 7: 8.14, the two floors as read by test songs (neither passed; the miss and the failure taken; the bridge lean named as a fault).
 - 16 Dec 2026, version 6: 8.13, the floor across streams (lines told apart by the whole note; sharing looked for in both, in pitch alone, in rhythm alone); `whole_any()`.

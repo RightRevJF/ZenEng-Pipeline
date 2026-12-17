@@ -34,3 +34,8 @@ IDENTITY.md 8.15, law 2: choosing the best of n by a ranking judge pins what the
 ## What no outcome licenses
 - Any claim that a pick is a worse song than a survivor, or a better one.
 - Any change to the judge. That is the maintainer's and the writer's.
+
+## Read 17 Dec 08:12 ET by the maintainer (studies/picks/RESULT.md on luthier-v8-stage1; one run; ledger first)
+- **Not shown on any stream** (both 0.645 against 0.642; pitch 0.703 against 0.701; rhythm 0.473 against 0.477; supported in 1 to 3 of 20 draws). Thirteen songs: thin, as this file said beforehand.
+- **By this file's own verdict: the prediction of the engine is withdrawn.** Two clean builds of one song stand 0.59 apart against 0.64 for two songs.
+- This file is closed. It is not to be read again in another form.
