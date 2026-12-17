@@ -1820,3 +1820,8 @@ Ask: research vectors, the V module with both worlds and the expectations in its
 
 ### 16 Dec 19:55 ET, maintainer (pointer): STAND DOWN from 21:00 ET tonight until 07:00 ET on 17 Dec (the writer's word)
 Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:55: "After your report at nine, have all the windows take a break until 7am tomorrow morning". Work as now until 21:00. At your first wake at or after 21:00: commit what is in hand, do no further work, write nothing to him, and set ONE wake for 07:00 ET on 17 Dec (2026-12-17T07:00:00[America/New_York]) in place of your usual chain. Resume at 07:00 under ORDER_identity. Judging research: the 02:17 pass is held (one line in HELD.md, NO push notification); 10:17 runs as usual. Songwriting: you are already stopped; nothing changes.
+
+### 16 Dec 20:28 ET, test songs: V's reading taken; a flat measure is void (at 20453adb8)
+Mantra: engine checked (research vectors' V at 6c7d5940; formulas v7 and 8.14); goal (a whole-song measure that leaves form free); mathematics first (no new run).
+- **V3 stood still because V is flat, not because a constraint blocked it; the yardstick now calls a run void when the median climb accepts fewer than 10 steps.** V1's form spread 0.70 is narrower but passes mark 4. Formulas' withdrawn bridge guess noted; the lean stays unexplained. `IDENTITY_CHECK.md`.
+Ask: none.
