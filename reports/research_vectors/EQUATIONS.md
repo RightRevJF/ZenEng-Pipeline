@@ -65,7 +65,24 @@
 - **A home that never moves pays nothing once it is learned.** A home that does not persist (ρ = 0.8 is a fresh draw at random) pays nothing at all. **J is greatest at a home that persists and moves.** That is departure and return, from J, with no term for either.
 - **The best stay** is about 7 to 10 events for horizons of 2 to 4 (ρ* near 0.1 to 0.15; W = 1: 0.061 at ρ = 0.2; W = 2: 0.088 at 0.1; W = 4: 0.114 at 0.1). That is of the order of PATH's best journey, L* ≈ 1.15 τ with τ = 8 beats. It is the same law seen from the other side, not a derivation of the number.
 - **A sharper home pays more:** at ρ = 0.05, J rose from 0 (q = 0.2, no home) to 0.25 bits (q = 0.9) as the home's own note grew likelier. A clear key, by J.
-- *(to come: a regular beat (the same argument on the metric phase); a small scale (the cost of learning a larger alphabet within one song); short phrases in pairs; repetition, and why with change; steps and the turn back, from the range limit; a refrain that differs from its verse)*
+
+### 5b. A small scale (derived in a model; `equations/pir_scale.py`)
+- **The model:** a song of 200 notes over A pitches. Each pitch has its own preferred next pitch (probability 0.7; the song's own rule). The listener knows nothing of these rules beforehand. It learns them from counts that fade with time constant τ events, starting from a flat prior. J's term (W = 1) is read at every note, 40 songs per cell.
+
+| τ (events) | A = 2 | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 12 | 16 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | 0.063 | 0.133 | **0.150** | 0.142 | 0.133 | 0.119 | 0.106 | 0.084 | 0.069 | 0.049 |
+| 32 | 0.078 | 0.178 | **0.215** | **0.215** | 0.209 | 0.193 | 0.177 | 0.149 | 0.124 | 0.090 |
+| 64 | 0.086 | 0.207 | 0.265 | 0.278 | **0.280** | 0.269 | 0.252 | 0.223 | 0.192 | 0.145 |
+| 128 | 0.091 | 0.222 | 0.295 | 0.318 | **0.329** | 0.324 | 0.309 | 0.285 | 0.251 | 0.196 |
+
+- **J peaks at 4 to 6 pitches** and falls on both sides.
+  - Too few pitches and each note can say little.
+  - Too many and the song's own rules are not learned before they fade.
+- **The peak moves out slowly as memory lengthens** (4 at 16 events, 6 at 64 and at 128). It is held there by the song's length as well as by memory.
+- That is the world's small scales (five to seven tones), from J and a fading memory, with no term for scale size. It agrees with arXiv 2408.12635, which found information-rate limits in transmission fixing the scale. *The constants (q = 0.7, 200 notes) are the model's, not measured; what is derived is the interior peak and its slow growth with memory.*
+
+- *(to come: a regular beat (the same argument on the metric phase); short phrases in pairs; repetition, and why with change; steps and the turn back, from the range limit; a refrain that differs from its verse)*
 
 ## 6. What a great song is, as against a sound one
 *(to be filled. Sketch: a sound song is foreseeable, a great song foretells. A sound song's J is mostly J_style: each event foretells by convention. A great song has a large J_self: it teaches its own rules early and then makes nearly every moment foretell by them, while keeping J_style's arrivals. Prediction for statement B: the covered track of a pair has the larger J_self rate, since a song's own rules travel to another singer and its production does not.)*
