@@ -2,7 +2,7 @@
 A path on a grid of 64 beats (16 bars) is climbed blindly on Q's own three scales (beats in a bar; bars in four;
 four-bar units in the song). Printed: the path it ends in, bar by bar and beat by beat."""
 import numpy as np
-from equations import account
+from equations_v1 import account
 
 rng = np.random.default_rng(11)
 BEATS, RHO, NB = 4, 4, 16

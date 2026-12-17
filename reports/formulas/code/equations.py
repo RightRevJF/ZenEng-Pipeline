@@ -1,42 +1,58 @@
-"""EQUATIONS.md as code: the one quantity (Q), and the solver that writes a song by it (formulas window, 17 Dec 2026).
-For the path yardstick: python3 path_test.py --measure <this file>  (it defines P = Q).
-Made-up songs only. The ladders and the account are MOTION's (motion_path.py); what is new is said here.
+"""EQUATIONS.md as code, second form: the one quantity Q, and the solver that writes by it (formulas window, 17 Dec 2026).
+For the path yardstick: python3 path_test.py --measure <this file>   (it defines P = Q). Made-up songs only.
+The first form is kept as equations_v1.py with its yardstick reading; what changed and why is in EQUATIONS.md part 2.
 
-THE QUANTITY Q (EQUATIONS.md part 2).
-  account(Z): one store, conserved; a fall pays out its share; reading = sum of paid^p / (cost x memory)^(p/2), 0..1.
-  Scales: a journey at one scale is one step of the next. The units are: the note; the bar; RHO bars; RHO^2 bars ...
-  At each scale the path is read in that scale's units, and HOME IS WHERE THE LARGER JOURNEY STANDS: each unit's mean
-  distance less the mean of the unit of the next scale that holds it (the top scale: less the song's mean). Only the
-  stretches above that home are journeys.
-  Q = the mean of the readings over the scales.
-  NEW against motion_path.py: the scales step by RHO, not by 2 (with 2, no journey at any scale could be longer than
-  one unit, so nothing could rise toward a return; found when the first solver's songs read BELOW random ones).
-CONSTANTS: P_WORTH (how fast a return's worth grows; more than 1 is derived, the value is not known; 2 here);
-  RHO = 4 (how many steps make a journey; EQUATIONS.md part 5 ties it to P_WORTH; not known; 4 here);
+THE PATH.  X(t) = the song's distance from its own home at each sounding note, on five ladders, in whole steps:
+  harmony, between, tune, bar (MOTION's four, motion_path.ladders) and
+  heard ... how unheard the line is that the note stands in: HEARD x (1 - the best agreement with any earlier line),
+            agreement = the share of the line's time on which an earlier line, laid on it from its start, has the same
+            scale degree (half) and the same chord (half). A line sung again stands at home on this ladder.
+THE SCALES are the song's own parts: the note in its bar, the bar in its line, the line in its section, the section in
+  the song. At each scale Z = (the unit's mean X) - (the mean of the unit that holds it), where that is above zero:
+  HOME AT EACH SCALE IS WHERE THE LARGER JOURNEY STANDS.
+THE ACCOUNT at each scale (one store, conserved): while Z is away the store takes it in; what it holds fades as memory
+  fades, k(n) = (n + 1)^(-1/2), n counted in that scale's own units (a finished unit is held as one thing); a fall is
+  one homecoming however many steps it takes, and pays out the share (1 - Z2/Z1) of the store.
+  worth of a return = (what it paid)^p.
+THE QUANTITY:   Q = (W / T) / (C / T)^(p/2),
+  W = sum over scales of (the length of that scale's unit) x (the worth of its returns),
+  C = sum over scales of the integral of Z^2 over time,      T = the song's sounding length.
+  One thing: the worth of the song's homecomings for the effort of its goings away, a beat.
+CONSTANTS: P_WORTH (1 < p < 2 is derived; the value is tied to the best journey length, part 5; 1.3 here);
+  HEARD = 3 steps (assumed: unheard matter stands as far off as the tune's farthest note);
   the memory's exponent 0.5 and one-unit offset (borrowed).
 """
 import math, random
 import numpy as np
-from motion_path import ladders, FIFTHS, SCALE
+from motion_path import ladders, FIFTHS, SCALE, _degree
 
-P_WORTH = 2.0
+P_WORTH = 1.3
+HEARD = 3.0
 RHO = 4
 
 
+def away_for(p):
+    """the best number of units away before a return (Derivation 3): x / ((1 + x) ln(1 + x)) = (2 - p) / p"""
+    lo, hi = 1e-6, 1e9
+    f = lambda x: x / ((1 + x) * math.log(1 + x)) - (2 - p) / p
+    for _ in range(200):
+        mid = math.sqrt(lo * hi)
+        lo, hi = (mid, hi) if f(mid) > 0 else (lo, mid)
+    return lo
+
+
+# ------------------------------------------------------------------ the account
 def account(Z, dur=None, p=None):
+    """-> (worth, cost): worth = sum over falls of (store paid)^p; cost = sum of Z^2 x length. Z >= 0."""
     p = P_WORTH if p is None else p
     Z = np.asarray(Z, dtype=float)
     n = len(Z)
-    if n < 3:
-        return None
     dur = np.ones(n) if dur is None else np.asarray(dur, dtype=float)
+    cost = float((Z * Z * dur).sum())
+    if n < 2 or cost <= 0:
+        return 0.0, cost
     on = np.concatenate([[0.0], np.cumsum(dur)[:-1]])
     end = on + dur
-    T = float(end[-1])
-    Z = Z - Z.min()
-    cost = float((Z * Z * dur).sum())
-    if cost <= 0:
-        return None
     kept = np.zeros(n); kept[0] = 1.0
     worth, j = 0.0, 1
     while j < n:
@@ -56,172 +72,164 @@ def account(Z, dur=None, p=None):
         else:
             kept[j] = 1.0
             j += 1
-    return worth / (cost * math.log(T + 1.0)) ** (p / 2)
+    return worth, cost
 
 
-def _blocks(ev, size, nb):
+def _unit_means(on, dur, X, bounds):
+    """mean of the step function X over each [bounds[i], bounds[i+1])"""
+    nb = len(bounds) - 1
     acc = np.zeros(nb)
-    for row in ev:
-        a, e, x = row[0], row[0] + row[1], sum(row[2:])
-        while a < e - 1e-12:
-            b = int(a // size)
-            if b >= nb:
+    i = 0
+    for a, d, x in zip(on, dur, X):
+        e = a + d
+        while i < nb - 1 and bounds[i + 1] <= a + 1e-12:
+            i += 1
+        k = i
+        while a < e - 1e-12 and k < nb:
+            step = min(e, bounds[k + 1]) - a
+            if step > 0:
+                acc[k] += x * step
+            a += max(step, 0.0)
+            k += 1
+    width = np.diff(bounds)
+    return acc / np.where(width > 0, width, 1.0)
+
+
+def _parent(mid, bounds):
+    return np.clip(np.searchsorted(bounds, mid, side="right") - 1, 0, len(bounds) - 2)
+
+
+def core(on, dur, X, scales, p=None, detail=False):
+    """on, dur, X: the path as steps. scales: [(name, bounds), ...] from the smallest unit above the note upward."""
+    p = P_WORTH if p is None else p
+    on, dur, X = np.asarray(on, float), np.asarray(dur, float), np.asarray(X, float)
+    T = float(dur.sum())
+    if T <= 0 or len(X) < 3:
+        return (0.0, {}) if detail else 0.0
+    song_mean = float((X * dur).sum() / T)
+    means = [(_unit_means(on, dur, X, b)) for _, b in scales]
+    W = C = 0.0
+    parts = {}
+    # the notes, in the smallest unit
+    if scales:
+        par = means[0][_parent(on + dur / 2, scales[0][1])]
+    else:
+        par = np.full(len(X), song_mean)
+    w, c = account(np.clip(X - par, 0, None), dur, p)
+    W += w; C += c; parts["note"] = (w, c, 1.0)
+    for i, (name, b) in enumerate(scales):
+        mid = (b[:-1] + b[1:]) / 2
+        par = means[i + 1][_parent(mid, scales[i + 1][1])] if i + 1 < len(scales) else np.full(len(mid), song_mean)
+        Z = np.clip(means[i] - par, 0, None)
+        width = np.diff(b)
+        u = float(width.mean())
+        w, _ = account(Z, None, p)
+        c = float((Z * Z * width).sum())
+        W += u * w; C += c; parts[name] = (u * w, c, u)
+    q = (W / T) / (C / T) ** (p / 2) if C > 0 else 0.0
+    return (q, parts) if detail else q
+
+
+# ------------------------------------------------------------------ the song's path and parts
+def _agree(a, b):
+    """the share of line a's time on which line b, laid on it from the start, has the same degree (half) and chord (half)"""
+    tot = sum(d for _, d, _, _ in a)
+    if tot <= 0:
+        return 0.0
+    got = 0.0
+    for o, d, deg, root in a:
+        for o2, d2, deg2, root2 in b:
+            if o2 - 1e-9 <= o < o2 + d2 - 1e-9:
+                got += d * (0.5 * (deg == deg2 and abs(o - o2) < 1e-9) + 0.5 * (root == root2))
                 break
-            step = min(e, (b + 1) * size) - a
-            acc[b] += x * step
-            a += step
-    return acc / size
+    return got / tot
 
 
-def readings(song, rho=None):
-    rho = RHO if rho is None else rho
+def path(song):
+    """-> on, dur, X (sounding time) and the bounds of the song's own bars, lines and sections"""
     ev = ladders(song)
-    out = {}
-    if len(ev) < 3:
-        return out
-    bar = float(song["beats"])
-    T = ev[-1][0] + ev[-1][1]
-    nbar = int(T // bar)
-    if nbar < 4:
-        return out
-    units, u = [1], rho
-    while nbar // u >= 4:
-        units.append(u); u *= rho
-    means = {u: _blocks(ev, u * bar, nbar // u) for u in units}
-    song_mean = float(sum(sum(r[2:]) * r[1] for r in ev) / T)
-    z, dur = [], []
-    for row in ev:                                               # the notes, against the bar they lie in
-        k = int(row[0] // bar)
-        if k < nbar:
-            z.append(max(sum(row[2:]) - means[1][k], 0.0)); dur.append(row[1])
-    r = account(z, dur)
-    if r is not None:
-        out["notes"] = r
-    for i, u in enumerate(units):
-        Y = means[u]
-        if i + 1 < len(units):
-            parent = np.repeat(means[units[i + 1]], rho)[:len(Y)]
-            Y = Y[:len(parent)]
-        else:
-            parent = np.full(len(Y), song_mean)
-        r = account(np.clip(Y - parent, 0.0, None))
-        if r is not None:
-            out[f"{u} bar"] = r
-    return out
+    b = float(song["beats"])
+    sigs, line_of, lb, sb = [], [], [0.0], [0.0]
+    sound = 0.0
+    for sec in song["sections"]:
+        chords = sec.get("chords") or [[] for _ in sec["lines"]]
+        any_note = False
+        for ln, chs in zip(sec["lines"], chords):
+            bounds, a = [], 0.0
+            for d, r in chs:
+                bounds.append((a, a + d, r)); a += d
+            sig, u, s0 = [], 0.0, sound
+            for d, m in ln:
+                if m is not None:
+                    r = next((rr for (a0, a1, rr) in bounds if a0 - 1e-9 <= u < a1 - 1e-9), None)
+                    sig.append((sound - s0, d, _degree(m, song["key"]), r))
+                    line_of.append(len(sigs))
+                    sound += d
+                u += d
+            if sig:
+                sigs.append(sig); lb.append(sound); any_note = True
+        if any_note:
+            sb.append(sound)
+    nov = []
+    for i, s in enumerate(sigs):
+        nov.append(1.0 - max((_agree(s, t) for t in sigs[:i]), default=0.0))
+    on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
+    X = np.array([sum(r[2:]) for r in ev], dtype=float)
+    if len(line_of) == len(X):
+        X = X + HEARD * np.array([nov[k] for k in line_of])
+    T = float(dur.sum()) if len(dur) else 0.0
+    nbar = int(math.ceil(T / b - 1e-9)) if T > 0 else 0
+    bars = np.minimum(np.arange(nbar + 1) * b, T) if nbar else np.array([0.0, 0.0])
+    return on, dur, X, [("bar", bars), ("line", np.array(lb)), ("section", np.array(sb))]
 
 
-def Q(song):
-    r = readings(song)
-    return float(np.mean(list(r.values()))) if r else 0.0
+def Q(song, detail=False):
+    on, dur, X, scales = path(song)
+    if len(X) < 3:
+        return (0.0, {}) if detail else 0.0
+    scales = [(n, b) for n, b in scales if len(b) >= 3]            # a scale needs two units at least
+    return core(on, dur, X, scales, detail=detail)
 
 
 P = Q
 
 
 # ------------------------------------------------------------------ the solver (EQUATIONS.md part 4)
-BY_FIFTHS = {}
-for _deg, _k in FIFTHS.items():
-    BY_FIFTHS.setdefault(_k, []).append(_deg)
-
-
-def _journey(n, home_last=True):
-    """one journey over n units of which one is home: the others rise toward the return as the mirror of memory.
-    (What the quantity itself asks for: found by climbing it blindly, equations_best_field.py. My first field put
-    the farthest unit last and the fall in the NEXT journey; its songs read below random ones.)"""
+def journey(n, home_last=True, p=None):
+    """one journey of n units: n - 1 away, rising toward the return as the mirror of memory, and one at home.
+    Home at each scale is the mean of the unit that holds the journey, so the journey is written about its own mean:
+    what stands above the mean is the mirror, and the home unit lies as far below as the others together lie above.
+    Its size: effort is shared among the scales so that the last step of effort is worth the same everywhere, which
+    gives each scale the share  a^(2/(2-p)),  a = what a path of such journeys returns for its effort (rate())."""
+    p = P_WORTH if p is None else p
+    if n < 2:
+        return np.zeros(n)
     away = (n - 1 - np.arange(n - 1)) ** -0.5
-    r = np.concatenate([away, [0.0]]) if home_last else np.concatenate([[0.0], away])
-    return (r - r.mean()) / r.std()
+    r = np.concatenate([away, [-away.sum()]]) if home_last else np.concatenate([[-away.sum()], away])
+    z = np.clip(r, 0, None)
+    return r / math.sqrt((z * z).mean()) * rate(n, p) ** (1.0 / (2.0 - p))
 
 
-def field(nbars, beats=4, rho=None):
-    """how far from home the song should stand at every beat: the same journey at every scale, each riding on the next.
-    In the bar the first beat is home (the bar's own ladder says so); at every larger scale the last unit is home,
-    so that the song ends at home at every scale at once."""
-    rho = RHO if rho is None else rho
-    N = nbars * beats
-    T = np.tile(_journey(beats, home_last=False), nbars).astype(float)
-    u = 1
-    while u * rho <= nbars and nbars // (u * rho) >= 2:
-        T += np.repeat(np.tile(_journey(rho), nbars // (u * rho) + 1), u * beats)[:N]
-        u *= rho
-    top = int(math.ceil(nbars / u))
-    if top >= 3:
-        T += np.repeat(_journey(top), u * beats)[:N]
-    T -= T.min()
-    T[-1] = 0.0
+_RATE = {}
+
+
+def rate(n, p=None):
+    """what a long path of journeys of n units returns for its effort: (worth a unit) / (effort a unit)^(p/2)"""
+    p = P_WORTH if p is None else p
+    if (n, p) not in _RATE:
+        Z = np.tile(np.concatenate([(n - 1 - np.arange(n - 1)) ** -0.5, [0.0]]), max(2, 480 // n))
+        w, c = account(Z, None, p)
+        _RATE[(n, p)] = (w / len(Z)) / (c / len(Z)) ** (p / 2)
+    return _RATE[(n, p)]
+
+
+def field_grid(beats, bars, lines, secs, top=None):
+    """the same journey at every scale, each riding on the next.
+    In the bar the first beat is home (the bar's ladder says so); above it the last unit is."""
+    N = beats * bars * lines * secs
+    T = np.tile(journey(beats, home_last=False), N // beats)
+    T = T + np.repeat(np.tile(journey(bars), lines * secs), beats)
+    T = T + np.repeat(np.tile(journey(lines), secs), beats * bars)
+    T = T + np.repeat(journey(secs) if top is None else np.asarray(top, float), beats * bars * lines)
+    T = T - T.min()
     return T / T.max()
-
-
-def write(frame, seed, key=0, beats=4, far=7.0):
-    """frame = [(kind, bars), ...]. Sections of one kind are sung to the same notes (a listener needs the hearings),
-    so each kind is written once, to the mean of the field over the places it stands."""
-    rng = random.Random(seed)
-    nbars = sum(b for _, b in frame)
-    T = field(nbars, beats) * far                                # the cost limit sets how far the farthest point is
-    starts, a = {}, 0
-    for kind, bars in frame:
-        starts.setdefault(kind, []).append(a); a += bars * beats
-    made, sections, a = {}, [], 0
-    for idx, (kind, bars) in enumerate(frame):
-        last = idx == len(frame) - 1
-        if kind in made and not last:
-            sections.append(made[kind]); a += bars * beats; continue
-        tgt = np.mean([T[s:s + bars * beats] for s in starts[kind]], axis=0) if not last else T[a:a + bars * beats]
-        lines, chords = [], []
-        pitch = rng.choice((0, 2, 4))
-        for ph in range(0, bars, 2):
-            ln, ch = [], []
-            for b in range(min(2, bars - ph)):
-                o = (ph + b) * beats
-                end_of_song = last and o + beats >= bars * beats
-                hk = 0 if end_of_song else min(4, int(round(0.45 * float(tgt[o:o + beats].mean()))))
-                root = rng.choice(BY_FIFTHS.get(hk, [0]))
-                ch.append((beats, root))
-                u = 0.0
-                while u < beats - 1e-9:
-                    d = min(rng.choice((0.5, 0.5, 1.0, 1.0, 1.0, 2.0)), beats - u)
-                    pos = u % beats
-                    bar_l = 0 if pos < 1e-9 else 1 if abs(pos - round(pos)) < 1e-9 else 2
-                    want = float(tgt[min(len(tgt) - 1, o + int(u))]) - hk - bar_l
-                    cands = []
-                    for step in (-2, -1, 0, 1, 2):               # the voice moves by steps, within its range
-                        dg = pitch + step
-                        if abs(dg) > 6:
-                            continue
-                        d7 = dg % 7
-                        cands.append((abs(min(d7, 7 - d7) + (0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want) + 0.15 * abs(step) + 0.6 * rng.random(), dg))
-                    pitch = min(cands)[1]
-                    if end_of_song and u + d >= beats - 1e-9:
-                        pitch = 7 * round(pitch / 7)             # the last note is home
-                    ln.append((d, 60 + key + 12 * (pitch // 7) + SCALE[pitch % 7]))
-                    u += d
-            lines.append(ln); chords.append(ch)
-        sec = {"kind": kind, "lines": lines, "chords": chords}
-        made.setdefault(kind, sec)
-        sections.append(sec)
-        a += bars * beats
-    return {"key": key, "beats": beats, "sections": [dict(s) for s in sections]}
-
-
-if __name__ == "__main__":
-    import sys
-    sys.path.insert(0, "/tmp/yard")
-    import path_test as PT
-    frames = {"V C V C B C (48 bars)": [("V", 8), ("C", 8), ("V", 8), ("C", 8), ("B", 8), ("C", 8)],
-              "A A B A (32 bars)": [("A", 8), ("A", 8), ("B", 8), ("A", 8)],
-              "through-written (32 bars)": [("s1", 8), ("s2", 8), ("s3", 8), ("s4", 8)]}
-    T = field(32)
-    print("The field for 32 bars, bar by bar (0 to 9):  " + " ".join(str(int(round(9 * T[i:i + 4].mean()))) for i in range(0, len(T), 4)))
-    gen = [PT.GEN_H(70_000_000 + i) for i in range(60)]
-    gq = [Q(s) for s in gen]
-    gb = [Q(PT.backwards(s)) for s in gen]
-    print(f"\nQ on 60 songs of the yardstick's generator: mean {np.mean(gq):.3f}, sd {np.std(gq):.3f};  the same songs backwards {np.mean(gb):.3f}")
-    for nm, fr in frames.items():
-        songs = [write(fr, 1000 + i, key=i % 5) for i in range(40)]
-        v = np.array([Q(s) for s in songs]); bk = np.array([Q(PT.backwards(s)) for s in songs])
-        d = [PT.DIST_H(PT.SHAPE_H(songs[i]), PT.SHAPE_H(songs[i + 1]))[0] for i in range(0, 40, 2)]
-        print(f"  written by the equations, {nm:26s}: Q mean {v.mean():.3f} sd {v.std():.3f};  above the generator's mean on {np.mean(v > np.mean(gq)):.2f};"
-              f"  lower when walked backwards on {np.mean(bk < v):.2f} (mean {bk.mean():.3f});  two songs of one frame stand {np.mean(d):.3f} apart")
-    print(f"  (two generator songs stand {np.mean([PT.DIST_H(PT.SHAPE_H(gen[i]), PT.SHAPE_H(gen[i + 1]))[0] for i in range(0, 40, 2)]):.3f} apart)")
-    s = write(frames["through-written (32 bars)"], 1003)
-    print("\nOne written song, scale by scale:", {k: round(float(x), 3) for k, x in readings(s).items()})
