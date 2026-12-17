@@ -5067,3 +5067,8 @@ Ask: none.
 - **The whole floor's reading is taken as the windows took it:** a clone check, not a damage check (B killed; its cause found by its author and not offered as a mend); and one thing the records alone could show, **a real song's own lines belong to it more than foreign lines put in their place (15 of 16)**, on seen clips, ranking nothing.
 - **To judging research (the next whole-song reading, if any): none until the writer rules at noon** on the pushback and on the agreement test. Test songs' print of the five failing songs' forms is yours if you have a turn.
 Ask: none.
+
+### 17 Dec 12:02 ET, maintainer: BRIEFING (noon)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+Given to the writer at 12:02. Carried: the two pages' pushback (a measure used to rank makes clones, used to pass or fail it does not; nothing they can measure in the notes ranks two sound songs), with my caution that two days is not proof and no retreat is proposed; PICKS (the engine's picks no nearer one another than its unpicked builds; two builds of one song nearly as unlike as two songs); the whole-floor reading (a clone check; a song's own lines belong to it, 15 of 16); the other half (two builds of one song: do judges agree which is better). One question asked: whether to build that agreement test as the judge test's next step in place of the planted-fault ladder.
+Ask: none; the windows carry on under ORDER_identity until he rules.
