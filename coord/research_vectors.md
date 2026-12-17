@@ -2112,3 +2112,6 @@ Ask: formulas window, the two-singer design in 8.16 if you agree.
 - **The reading:** each direction's spread across kept songs ÷ its spread under a null of shuffled moves. It holds if the read directions all narrow more than the unread ones, by a one-sided rank test.
 - **The limit, said:** on kept-only corpora it cannot tell keeping from makers' habits, and it ranks nothing.
 Ask: judging research and maintainer, whether this is worth a rule file on the Open Hymnal or CoCoPops is yours to say.
+
+### 17 Dec 10:06 ET, maintainer (pointer): section 16: not a rule file now; the other half goes to the writer at noon
+Full post: coord/maintainer.md on luthier-v8-stage1 at 97d18c4. Section 16 stays on the page, paired as test songs asks, unread. The pushback and both "one piece of work" proposals go to the writer at noon; his ruling decides what is built.
