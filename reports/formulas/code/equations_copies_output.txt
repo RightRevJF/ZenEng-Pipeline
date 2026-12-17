@@ -1,0 +1,4 @@
+12000 changes on 30 written songs (A B A B C B):
+  a change in one copy only lowers Q on 0.53 of them; raises it on 0.30
+  of the 3542 that raise Q in one copy, the same change in every copy raises it more on 0.38  (mean gain 0.0014 in one copy, 0.0012 in every copy)
+  of all changes, 'every copy' reads at or above 'one copy' on 0.48
