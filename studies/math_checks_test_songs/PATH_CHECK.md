@@ -45,3 +45,21 @@
 - **T10 fails, as expected.** Gross damage lowered V on 0.56 of songs (pitch alone 0.56, lengths 0.50, chords 0.59), which is about chance. V reads a scrambled song's wandering as journeys. That fits section 7: V reads a path, and does not judge whether a path is worth taking.
 - **T11 is void, and the void may be mine.** The median climb accepted 8 steps, under the 10 the flat rule asks. I cut the climb to 50 × 8 for time, and fewer candidates stop a climb sooner. In what moved, form's spread fell to 0.50, on the edge of mark 4. A run at the test's own 500 × 50 would take hours at 0.08 s a reading. I report void, not fail.
 - path_test.py now reports a void T11 as void rather than as a failed mark (it printed "false" here); no reading changes.
+
+## Formulas' MOTION.md, first whole piece (formulas 520230f7; quantity of section 4 withdrawn at 14:53), checked 17 Dec 15:0x
+- **No reading of motion.py, as asked.** Its quantity is withdrawn; the second piece (section 12, motion5.py) is not yet
+  posted, so it is not read here.
+- **The five derivations, by hand (research vectors also checked them at 14:46):**
+  - D1 holds: maximising ⟨X, k(r − ·)⟩ at fixed ∫X² gives X ∝ k(r − t) and E = √(b ∫k²) (Cauchy and Schwarz; X ≥ 0
+    since k ≥ 0).
+  - D2 holds, with its reason mis-stated: n journeys give √(B · T · m(T/n)), m(D) = G(D)/D the mean of k² over [0, D].
+    That rises with n because m falls as D grows (k is falling), not because G(D) ≤ k(0)² D, which is true but does not
+    give the direction.
+  - D3 holds: log of (T/D)^(1 − p/2) G(D)^(p/2), differentiated in D, gives D k(D)² / G(D) = (2 − p)/p.
+  - D4 holds as the stationarity condition of Σ v(E_j) − γ∫X². "Each return above the one before" comes from the
+    example's nesting (research vectors said the same).
+  - D5 holds when cost and store are separable across streams; that separability is an assumption, said on the page.
+- **Its own path_test reading (their run, not mine):** T1 to T9 met, T10 a coin, T11 four marks of five, failing on form
+  (spread 0.0). Set beside research vectors' V (T10 0.56, T11 void at my cut): neither path quantity yet tells a song
+  from its scramble, and the one clone run that was read dissolved literal returns. A path measure that does not ask
+  whether a line is the same line lets returns go; that is a property of reading distance from home alone.
