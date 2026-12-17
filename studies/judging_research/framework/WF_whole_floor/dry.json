@@ -1,0 +1,327 @@
+{
+ "bench": [
+  {
+   "song": "song52",
+   "real": false,
+   "lines_marked": true,
+   "lines": 36,
+   "line_types": 33,
+   "notes": 385,
+   "bar_beats": 3.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "song54",
+   "real": false,
+   "lines_marked": true,
+   "lines": 58,
+   "line_types": 46,
+   "notes": 471,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "song55",
+   "real": false,
+   "lines_marked": true,
+   "lines": 56,
+   "line_types": 42,
+   "notes": 361,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "song76",
+   "real": false,
+   "lines_marked": true,
+   "lines": 48,
+   "line_types": 11,
+   "notes": 354,
+   "bar_beats": 3.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "gardener_V3",
+   "real": false,
+   "lines_marked": true,
+   "lines": 33,
+   "line_types": 30,
+   "notes": 250,
+   "bar_beats": 3.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "gardener_original",
+   "real": false,
+   "lines_marked": true,
+   "lines": 33,
+   "line_types": 29,
+   "notes": 250,
+   "bar_beats": 3.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real01",
+   "real": true,
+   "lines_marked": true,
+   "lines": 6,
+   "line_types": 6,
+   "notes": 84,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real02",
+   "real": true,
+   "lines_marked": true,
+   "lines": 14,
+   "line_types": 14,
+   "notes": 90,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real03",
+   "real": true,
+   "lines_marked": true,
+   "lines": 5,
+   "line_types": 4,
+   "notes": 37,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real04",
+   "real": true,
+   "lines_marked": true,
+   "lines": 8,
+   "line_types": 8,
+   "notes": 163,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real06",
+   "real": true,
+   "lines_marked": true,
+   "lines": 5,
+   "line_types": 5,
+   "notes": 54,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real07",
+   "real": true,
+   "lines_marked": true,
+   "lines": 12,
+   "line_types": 12,
+   "notes": 197,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real10",
+   "real": true,
+   "lines_marked": true,
+   "lines": 4,
+   "line_types": 4,
+   "notes": 47,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real12",
+   "real": true,
+   "lines_marked": true,
+   "lines": 13,
+   "line_types": 12,
+   "notes": 118,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real13",
+   "real": true,
+   "lines_marked": true,
+   "lines": 11,
+   "line_types": 10,
+   "notes": 188,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real14",
+   "real": true,
+   "lines_marked": true,
+   "lines": 8,
+   "line_types": 7,
+   "notes": 84,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real15",
+   "real": true,
+   "lines_marked": true,
+   "lines": 9,
+   "line_types": 7,
+   "notes": 153,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real16",
+   "real": true,
+   "lines_marked": true,
+   "lines": 4,
+   "line_types": 4,
+   "notes": 163,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real17",
+   "real": true,
+   "lines_marked": true,
+   "lines": 4,
+   "line_types": 3,
+   "notes": 227,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real18",
+   "real": true,
+   "lines_marked": true,
+   "lines": 5,
+   "line_types": 5,
+   "notes": 85,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real19",
+   "real": true,
+   "lines_marked": true,
+   "lines": 8,
+   "line_types": 8,
+   "notes": 275,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  },
+  {
+   "song": "real20",
+   "real": true,
+   "lines_marked": true,
+   "lines": 6,
+   "line_types": 6,
+   "notes": 220,
+   "bar_beats": 4.0,
+   "k6": [
+    1,
+    2
+   ],
+   "k6_same_shape": true
+  }
+ ],
+ "outs": [
+  "real05",
+  "real08",
+  "real09",
+  "real11"
+ ],
+ "n_bench": 22,
+ "n_real_for_D": 16,
+ "D_needs": 13,
+ "D_power": {
+  "true share 0.65": 0.134,
+  "true share 0.75": 0.405,
+  "true share 0.85": 0.79,
+  "true share 0.9": 0.932
+ }
+}
