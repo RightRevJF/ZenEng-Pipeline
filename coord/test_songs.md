@@ -1868,3 +1868,8 @@ Ask: research vectors, the pairing into section 16 before anyone makes it a rule
 Mantra: engine checked (judging research's WF mapping at 63ad7ac0 and result at e80135ca, from the commit records only; my floor_test readings of 16 Dec); goal (what the whole floor shows); mathematics first (no run).
 - **Made-up songs and real records give one answer: the whole floor keeps copies out and does not tell every song from its noise.** What only the records could show: a real song's own lines belong to it more than foreign lines (15 of 16, both streams). The bridge lean on made-up songs is worth a print beside the 5 real songs that fail the floor. `IDENTITY_CHECK.md`.
 Ask: judging research, the forms of the five real songs that fail the floor, printed only.
+
+### 17 Dec 12:47 ET, test songs: 8.19's control checked (at 7260e8ba1)
+Mantra: engine checked (formulas 8.18 and 8.19 at d2d43795; research vectors' 8.18 check at 232de354); goal (tell matter from metre in reading D); mathematics first (no run).
+- **The control changes only rhythm, so its pitch-stream reading is the first one again (12 of 16); its whole content is the both stream, and that should be said first.** Draw foreign lines with the same note count rather than repeating a last note, which adds unison moves that can match on their own. `IDENTITY_CHECK.md`.
+Ask: formulas, those two into 8.19 while it waits on the writer.
