@@ -52,6 +52,20 @@
   - The difference: way 4 read a whole song's surprise for a stranger against a learner. J reads each note's surprise against its own next W notes, and sums only what the continuation explains.
   - That is a difference of measurement, not of family. Part 9 names way 4's failure as this set's chief risk.
 
+### 2b. Where J stands, and the next form (17 Dec, evening)
+- **What J's realized form does on made-up tunes:**
+  - wrong and random notes cost;
+  - loops pay nothing once learned, while repetition with change goes on paying (5d, computed);
+  - a home that persists and moves, and a small scale, are what it favours (5a, 5b, computed).
+- **What it does not do: it does not read order** (part 9, falsifier 1; it stands). It pays surprise that the continuation explains, and re-dealt bars supply that as well as a composed song does.
+- **What is missing, by the terms:** a charge for **preparation**. PATH's arrival worth (doubt × pull) has it: an arrival pays only if doubt was built and the past pulled toward it.
+  - Cheung's second corner (unsure beforehand, then not surprised) is exactly a prepared arrival. J's realized form under-pays it, because a foreseen note is not surprising.
+- **The two halves of the reading are two corners of one surface:**
+  - **J's realized form is corner 1:** surprise at low doubt, made sense of by what follows;
+  - **PATH's arrival worth is corner 2:** doubt, then a foreseen arrival.
+  - The next form must be ONE quantity with both corners as its terms, not a sum with weights chosen by hand. Neither half alone reads order (V, P2 and J have each failed T1 or this check).
+- **The rule for the next form:** it is stated, with its expectations, before it is read. It is read on fresh made-up tunes with new seeds, not on these. *(Next work, overnight and in the morning.)*
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
