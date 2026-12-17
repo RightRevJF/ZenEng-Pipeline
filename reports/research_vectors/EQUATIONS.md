@@ -25,11 +25,13 @@
 
 **The predictive information rate of the song for the listener Q** (Abdallah and Plumbley 2009):
 
-> **J(S) = (1/D) · Σ_t  KL[ Q(x_{t+1…t+W} | x_{≤t}) ‖ Q(x_{t+1…t+W} | x_{<t}) ]**
+> **J(S) = (1/D) · Σ_t  log₂ [ Q(x_{t+1…t+W} | x_{≤t}) / Q(x_{t+1…t+W} | x_{<t}) ]**
 
 - D is the song's length in beats, so J is bits per beat and does not grow with tempo; tempo is set by L2, in seconds. W is the listener's horizon of foresight.
-- Each term is how far hearing x_t moves the listener's forecast of what comes next. It is zero for a note the listener foresaw and that foretells nothing new. It is zero for a note that surprises but tells nothing about the future (a wrong note, noise). It is large for a note that changes where the song is heard to be going.
-- In expectation each term is I(x_t ; future | past), the predictive information rate: "the information the present carries about the future that the past did not already carry".
+- **Each term is how much hearing x_t improved the listener's foretelling of what actually came next.** It is the pointwise information between the present and the actual future, given the past. Its expectation under Q is the predictive information rate (Abdallah and Plumbley 2009).
+- It is zero for a note the listener already foresaw, which tells nothing new. It is negative for a note that misleads, such as a wrong note or noise. It is large for a note that turns the listener toward what does in fact follow.
+- **Written the other way** (Bayes), each term is IC(x_t) − IC(x_t | the next W notes): how surprising the note was, less how surprising it still is once the listener hears what it led to. **A note pays when it surprised and its continuation explained it.**
+- *A first form, the KL between the forecasts after and before x_t (paying for moving the forecast whether or not the song bore it out), was computed first on made-up tunes. It read noise highest of all (0.65 bits a note, against 0.46 for the tune; `equations/jmel.py`, `jmel_probes.py`). It is withdrawn: a listener's forecast is moved by noise as easily as by a song. Only foretelling that comes true is worth anything.*
 
 **Why this one quantity, from the reading:**
 - **Cheung et al. 2019:** pleasure was high at low uncertainty with high surprise, and at high uncertainty with low surprise. Both corners are events that move the forecast: a surprise that redirects the song, or a foreseen arrival that settles a doubt.
@@ -46,7 +48,9 @@
 - **J = J_style + J_self**, by the chain rule over Q's two parts.
 - **J_style** is the information the present carries about the future because of the culture's conventions: a dominant foretelling its tonic, a leap foretelling its turn back.
 - **J_self** is the further information carried because the listener has learned this song: a motif's first two notes foretelling its rest; a chorus's pickup foretelling the chorus.
-- *Kin to way 4 (TRIED), said plainly.* Way 4 read realized surprise (IC) before and after learning, and failed on 1,795 songs. J_self reads the change in forecasts, not surprise. That is a different number, but of the same family, and part 9 names it as a risk.
+- **Kin to way 4 (TRIED), said plainly.** Each term of J is "surprising, then explained", which is way 4's own phrase ("surprising at first and inevitable after"). Way 4 failed on 1,795 songs and three times more on the repeat probe.
+  - The difference: way 4 read a whole song's surprise for a stranger against a learner. J reads each note's surprise against its own next W notes, and sums only what the continuation explains.
+  - That is a difference of measurement, not of family. Part 9 names way 4's failure as this set's chief risk.
 
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
@@ -119,6 +123,20 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 - **A pure loop (V' = 1) pays nothing once learned**, as the fixed home did in 5a. So does a vamp. **Repetition pays only with change:** a return whose continuation the past did not fix but whose head does.
 - **How many variants:** each must be heard about twice to be held (Schellenberg and Habashi 2015) within memory τ. So V' ≤ τ/(2m), and J is greatest at the largest V' that can be learned. For m = 8 notes and τ = 64 notes that is about 4.
 - This is also why the chorus returns more nearly whole than the verse: see 5g.
+- **Computed on made-up tunes** (`equations/jmel2.py`).
+  - **The listener:** the key HMM with an interval-proximity prior (Q_style), and a song model that blends the song's own contexts of one to four notes, fading with τ = 64 notes (as IDyOM's short-term model does).
+  - **The tunes:** a 64-note tune of phrase pairs with open and closed endings (a a′ b b′, twice), and probes. J in bits a note, mean, with its first and second halves:
+
+| Tune | J | first half | second half |
+|---|---|---|---|
+| the tune (pairs, repetition with change) | +0.53 | +0.58 | +0.49 |
+| a 2-bar vamp, ×8 | +0.08 | +0.16 | **+0.00** |
+| one phrase repeated ×8 | +0.11 | +0.22 | **+0.00** |
+| the tune with 6 wrong notes | −0.22 | | |
+| random notes in the key | −0.59 | | |
+
+  - **A loop pays nothing once learned, and repetition with change goes on paying.** Wrong notes and random notes cost.
+  - With a first-order song model the loops did not fall (vamp +0.73, one phrase repeated +0.94; `jmel_learner.py`), because such a listener never learns a loop. **J's verdict on repetition depends on how much the listener can learn.** This is why Q_self must be a variable-order model.
 
 ### 5e. Steps, and the turn back after a leap *(derived from L1 and Q)*
 - Under the range limit L1, a leap toward the edge of the range leaves more room behind than ahead. The next notes' direction is then foreseeable (regression to the mean; von Hippel and Huron 2000). So a leap carries information about the future, and J pays for a leap that the tune then fills back.
@@ -174,6 +192,9 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 
 ## 9. What would show it false
 1. **J does not read order.** On made-up songs, re-dealt bars or a retrograde that keeps Q_style's statistics reads as high as the original. J is built to be time-directed; if it is not in practice, it fails.
+   - **Status on the tune alone, said now: it fails.** With the tune-only listener of `jmel2.py`, the retrograde read +0.71 and three re-dealings of the 4-note bars read +0.57, +0.38 and +0.81, against the tune's +0.53. So 3 of 4 read at or above it.
+   - That listener has no metre, no harmony and no place in the form (s_t of part 1). The order of a song lives in where its closes fall, and that listener cannot see where a close falls. Test songs found the same of PATH's V and P2 (T1, section order unseen).
+   - **J is not yet shown to read order. The full Q (key, metre, chords, form) is owed before the attack; if it still fails, this falsifier stands.**
 2. **A wrong note raises J.** A substituted note (Korkor et al. 2025's probe) reads higher than the composer's.
 3. **A loop pays.** A vamp or two-chord loop keeps a high J after its first cycle (5d says it falls to near zero).
 4. **The engine writes no better.** Songs drawn at β > 0 are not better than those at β = 0 by the writer's judgment of the printed score.
