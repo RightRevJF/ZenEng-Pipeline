@@ -1,10 +1,10 @@
-Q on 60 songs of the yardstick's generator: mean 0.813, sd 0.047;  the same songs backwards 0.801
-  written by the equations, A B A B C B : Q mean 0.921 sd 0.022;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.810);  two songs of one order stand 0.082 apart
-  written by the equations, A A B A     : Q mean 0.940 sd 0.017;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.788);  two songs of one order stand 0.121 apart
-  written by the equations, A B C D E F : Q mean 0.914 sd 0.022;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.794);  two songs of one order stand 0.050 apart
-  written by the equations, A B A B     : Q mean 0.912 sd 0.028;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.786);  two songs of one order stand 0.103 apart
-  written by the equations, A A A A     : Q mean 0.944 sd 0.020;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.813);  two songs of one order stand 0.160 apart
+Q on 60 songs of the yardstick's generator: mean 0.763, sd 0.052;  the same songs backwards 0.743
+  written by the equations, A B A B C B : Q mean 1.032 sd 0.015;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.849);  two songs of one order stand 0.090 apart
+  written by the equations, A A B A     : Q mean 0.996 sd 0.018;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.800);  two songs of one order stand 0.099 apart
+  written by the equations, A B C D E F : Q mean 0.959 sd 0.018;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.697);  two songs of one order stand 0.048 apart
+  written by the equations, A B A B     : Q mean 1.033 sd 0.016;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.804);  two songs of one order stand 0.113 apart
+  written by the equations, A A A A     : Q mean 0.956 sd 0.029;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.800);  two songs of one order stand 0.160 apart
   (two generator songs stand 0.262 apart)
 
-One written song (A B A B C B), scale by scale: share of the worth note 0.31, bar 0.27, line 0.22, section 0.20;  share of the effort 0.30, 0.24, 0.18, 0.28
-One generator song, scale by scale:            share of the worth note 0.29, bar 0.26, line 0.22, section 0.22;  share of the effort 0.32, 0.29, 0.17, 0.22
+One written song (A B A B C B), scale by scale: share of the worth note 0.27, bar 0.27, line 0.26, section 0.20;  share of the effort 0.33, 0.26, 0.23, 0.18
+One generator song, scale by scale:            share of the worth note 0.35, bar 0.32, line 0.27, section 0.06;  share of the effort 0.42, 0.37, 0.19, 0.02

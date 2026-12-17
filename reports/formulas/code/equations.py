@@ -2,8 +2,13 @@
 For the path yardstick: python3 path_test.py --measure <this file>   (it defines P = Q). Made-up songs only.
 The first form is kept as equations_v1.py with its yardstick reading; what changed and why is in EQUATIONS.md part 2.
 
-THE PATH.  X(t) = the song's distance from its own home at each sounding note, on five ladders, in whole steps:
-  harmony, between, tune, bar (MOTION's four, motion_path.ladders) and
+THE PATH.  X(t) = the song's distance from its own home at each sounding note, on four ladders, in whole steps:
+  harmony, between, tune, bar (MOTION's four, motion_path.ladders).
+  A FIFTH LADDER, "heard", WAS TRIED AND IS WITHDRAWN (17 Dec 18:55; HEARD = 0 switches it off; set 3.0 to read as before).
+  It failed three of its own checks, each with its expectation written first: one section sung four times read highest
+  of all orders of four (equations_form2); Q did not prefer a change made in every copy to the same change in one
+  (equations_copies, 0.38); Q did not want the home line to be the heard one (equations_refrain). And under the clone
+  test it held no copy (form 0.00). Its yardstick reading is kept as equations_heard_path_test_output.txt. What it was:
   heard ... how far memory has let go of the line the note stands in: HEARD x (1 - what is still held of it), not below 0;
             held = the sum, over the earlier sections, of (the best agreement with a line of that section) x k(g),
             g = how many sections back (0 = this section), k the same memory as everywhere, (g + 1)^(-1/2);
@@ -30,8 +35,11 @@ WHAT I EXPECT of the path yardstick on this form, written before its run (the fi
   T10 fails near a coin, as before and for the same reason (made-up songs stand at no top of anything).
   T11: four marks of five. Form still fails, but less badly than 0.03 (above 0.2): the heard ladder gives a climb a
   reason to keep some copies, not all of them.
-CONSTANTS: P_WORTH (1 < p < 2 is derived; the value is tied to the best journey length, part 5; 1.3 here);
-  HEARD = 3 steps (assumed: unheard matter stands as far off as the tune's farthest note);
+WHAT I EXPECT of the path yardstick with the heard ladder withdrawn, written before its run:
+  T1 to T6 read differently (near the first form's, 0.3 to 0.7 of the spread).   T7, T8 exact.
+  T9 met, with R^2 on the count of returns back near 0.05.   T10 fails near a coin.
+  T11 four marks of five; form fails near 0 (nothing in Q holds a copy; in this set repetition is a limit).
+CONSTANTS: P_WORTH (1 < p < 2 is derived; the value is tied to the count of units to a journey, part 5; 1.3 here);
   the memory's exponent 0.5 and one-unit offset (borrowed).
 """
 import math, random
@@ -39,7 +47,7 @@ import numpy as np
 from motion_path import ladders, FIFTHS, SCALE, _degree
 
 P_WORTH = 1.3
-HEARD = 3.0
+HEARD = 0.0          # the heard ladder is WITHDRAWN (it was 3.0); see the note at the top
 RHO = 4
 
 
@@ -183,7 +191,7 @@ def path(song):
         if any_note:
             sb.append(sound)
     nov = []
-    for i, s in enumerate(sigs):                                  # what memory still holds of this line's matter
+    for i, s in enumerate(sigs if HEARD else []):                                  # what memory still holds of this line's matter
         held = {}
         for j in range(i):
             g = sec_of[i] - sec_of[j]
@@ -191,7 +199,7 @@ def path(song):
         nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
     X = np.array([sum(r[2:]) for r in ev], dtype=float)
-    if len(line_of) == len(X):
+    if HEARD and len(line_of) == len(X):
         X = X + HEARD * np.array([nov[k] for k in line_of])
     T = float(dur.sum()) if len(dur) else 0.0
     nbar = int(math.ceil(T / b - 1e-9)) if T > 0 else 0
@@ -265,12 +273,32 @@ def section_field(beats=4, bars=4, lines=4, step=1.0):
     return step * (T - T.min())
 
 
+def best_levels(order, choices=(0, 1, 2)):
+    """the level each kind of section stands at (how far its chords and tune sit from home), solved at the scale of
+    sections: the choice that reads highest there, sized by the law of shares. A kind is the same notes each time
+    (limit H1), so it has one level. Ties go to the choice whose last section stands lowest, then to the smallest."""
+    import itertools
+    kinds = sorted(set(order), key=order.index)
+    best = None
+    for lv in itertools.product(choices, repeat=len(kinds)):
+        X = np.array([lv[kinds.index(k)] for k in order], float)
+        Z = np.clip(X - X.mean(), 0, None)
+        w, c = account(Z)
+        r = (w / len(Z)) / (c / len(Z)) ** (P_WORTH / 2) if c > 0 else 0.0
+        key = (round(r, 9), -lv[kinds.index(order[-1])], -sum(lv))
+        if best is None or key > best[0]:
+            best = (key, lv, r, float((Z * Z).mean()))
+    _, lv, r, z2 = best
+    size = math.sqrt(r ** (2.0 / (2.0 - P_WORTH)) / z2) if z2 > 0 else 0.0
+    return {k: size * v for k, v in zip(kinds, lv)}
+
+
 def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
     """order: the kinds of the sections in order, e.g. "ABABCB". A kind is written once and sung again as written
-    (so that it is heard: the heard ladder). levels: steps a kind stands above the others (its chords and tune farther out).
+    (limit H1). levels: steps each kind stands above the lowest; if not given, solved by best_levels().
     What is free, and drawn by seed: every length of note, which chord at a given distance, which note at a given distance."""
     rng = random.Random(seed)
-    levels = levels or {}
+    levels = best_levels(order) if levels is None else levels
     F = section_field(beats, bars, lines, step)
     made, sections = {}, []
     for kind in order:

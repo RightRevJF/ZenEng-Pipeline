@@ -11,6 +11,14 @@ A A A A 0.895, A A B A 0.890, A B A B C B 0.877, A B A B 0.870, A B C D E F 0.85
   the quantity as it stands says little about the order of sections.
   A A A A at or near the top would be a mark AGAINST the heard ladder as I built it (nothing ever leaves in it after
   the start), not a finding about strophic song.
+
+THIRD RUN, 17 Dec about 19:00, with the heard ladder withdrawn (HEARD = 0) and each kind of section written at its own
+level (equations.best_levels). The two runs above are kept as equations_form2_output_heard_*.txt.
+WHAT I EXPECT of this run, written before it: the ranking follows equations_form3's one-scale reading, since the
+written songs now differ by order only through the levels: orders that make a journey of sections (some kinds away,
+the last at home) read highest; one section sung throughout (A A A A) reads lowest, having no journey of sections;
+A A B A in the lower half; A B A B C B in the lower half; all-new orders (A B C D) no worse than the rest, since
+nothing now tells new matter from heard. The spread from best to worst: larger than before, several sds.
 """
 import numpy as np
 import equations as E
