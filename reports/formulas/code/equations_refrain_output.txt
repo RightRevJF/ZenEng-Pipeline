@@ -1,0 +1,5 @@
+  (i  ) every line new                                     Q 0.903 (sd 0.020);  above (i) on 0.00 of the seeds
+  (ii ) line 4 (the home line) the same in every section   Q 0.904 (sd 0.025);  above (i) on 0.45 of the seeds
+  (iii) lines 1 to 3 the same, line 4 new                  Q 0.889 (sd 0.025);  above (i) on 0.35 of the seeds
+  (iv ) every section the same                             Q 0.929 (sd 0.019);  above (i) on 0.88 of the seeds
+  (v  ) line 1 the same in every section                   Q 0.900 (sd 0.024);  above (i) on 0.30 of the seeds
