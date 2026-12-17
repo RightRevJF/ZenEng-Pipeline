@@ -80,3 +80,7 @@ The demonstration shows the marks can be met together, and that they are not met
 - **The readings made before stand as made** (V at 14:04, P2 at 17:18). Both are read again on the mended songs and
   printed beside, labelled as readings on the amended yardstick. That is a change to the test, applied to every measure,
   not a rescue of one.
+- **And a second fault it uncovered (17:4x):** with lines in whole bars every made-up song has one chord a bar, so
+  "chords a beat" has no spread among the seeds, and mark 4 read its ratio as 0 (a collapse) where nothing can collapse.
+  From now on mark 4 does not read a part with no spread among the seeds (clone_test.py), and says so. Found on V's
+  reading on the mended songs; it changes no reading made before the mend.

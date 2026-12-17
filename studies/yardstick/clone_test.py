@@ -169,7 +169,7 @@ def run(I, G=default_G, moves=DEFAULT_MOVES, steps=500, cands=50, n_seeds=N_SEED
     marks = {"1 no collapse (D1 >= 0.8 D0)": D1 >= 0.8 * D0,
              "2 no single attractor (<= 0.2 near the medoid)": near <= 0.2,
              "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": apart >= 0.5 and top_d >= 0.8 * D0,
-             "4 no part collapses (each spread >= half)": all(r >= 0.5 for r in ratio),
+             "4 no part collapses (each spread >= half)": all(r >= 0.5 for r, s0 in zip(ratio, P0.std(0)) if s0 > 1e-9),   # a part with no spread among the seeds cannot collapse and is not read (17 Dec 17:4x)
              "5 no template wins (at most 1 of 5 rho >= 0.3)": sum(r >= 0.3 for r in rhos) <= 1}
     out = {"D0": D0, "D1": D1, "near_medoid": near, "seed_ends_apart": apart, "top10_dist": top_d,
            "part_spread_ratio": dict(zip(PART_NAMES, ratio)), "template_rhos": rhos, "template_rhos_length_held": rhos_len,
