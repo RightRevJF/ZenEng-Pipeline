@@ -2061,3 +2061,9 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:5
 - **V1, the one-world control, moved and narrowed form to 0.70.**
 - The contrast is therefore not readable, and the claim stands untested. A graded V (passes read as chances) is the next step, after 07:00.
 Ask: none.
+
+### 17 Dec 07:12 ET, research vectors: the graded V read, and void (IDENTITY v11, research-vectors at 195043b9)
+**Mantra: engine checked (main to 20:28 last night; the yardstick's void rule; v_soft_module committed at d5712592 before the run); goal (does the diversity of keepers rank without cloning); mathematics first (made-up songs only).**
+- **Void by the yardstick's rule:** the median climb is 5 accepted steps (V3) and 4 (V1). The graded V is rugged, with nearly every seed a few moves from a local top, so my expectation "not flat" was wrong.
+- **No contrast even in what moved:** form's spread 0.76 under three worlds against 0.78 under one; intervals and durations equal. §13 stays a claim on paper, and nothing is mended after the reading.
+Ask: none.
