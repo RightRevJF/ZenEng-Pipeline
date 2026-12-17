@@ -272,7 +272,7 @@ def songs(n, base=70_000_000, G=G_path):
         if G(x): out.append(x)
     return out
 
-def read(P, G=G_path, moves=PATH_MOVES, n=100, n_reg=200, clone=True, clone_steps=500, clone_cands=50, verbose=True):
+def read(P, G=G_path, moves=PATH_MOVES, n=100, n_reg=200, clone=True, clone_steps=500, clone_cands=50, verbose=True, clone_seeds=CT.N_SEEDS):
     X = songs(n, G=G); v = np.array([P(x) for x in X]); sd = float(v.std()) or 1e-12
     res, marks = {"P_sd_over_songs": sd}, {}
     for name, f in CHANGES:
@@ -302,7 +302,7 @@ def read(P, G=G_path, moves=PATH_MOVES, n=100, n_reg=200, clone=True, clone_step
     res["T10 gross damage lowers"] = {k: float(np.mean(w)) for k, w in low.items()}
     marks["T10 gross damage lowers on every song"] = all(low["all"])
     if clone:
-        c = clone_run(P, G, moves, clone_steps, clone_cands)
+        c = clone_run(P, G, moves, clone_steps, clone_cands, n_seeds=clone_seeds)
         res["T11 clone test"] = {k: c[k] for k in c if k not in ("ends",)}
         marks["T11 clone test"] = bool(c.get("PASS"))
     out = {"results": res, "marks": marks, "PASS": all(marks.values())}
@@ -351,4 +351,5 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["--selftest"]: selftest()
     elif sys.argv[1:2] == ["--measure"]:
         spec = importlib.util.spec_from_file_location("pm", sys.argv[2]); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-        read(m.P, getattr(m, "G", G_path), getattr(m, "MOVES", PATH_MOVES))
+        read(m.P, getattr(m, "G", G_path), getattr(m, "MOVES", PATH_MOVES), clone_steps=getattr(m, "STEPS", 500),
+             clone_cands=getattr(m, "CANDIDATES", 50), clone_seeds=getattr(m, "N_SEEDS", CT.N_SEEDS))
