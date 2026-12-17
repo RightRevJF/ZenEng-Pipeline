@@ -77,3 +77,10 @@ Read after our own version 1 was posted (b03213c7), as ORDER_identity asks. Made
 
 - So about 30 pairs and 20 hearers find a lean of 0.6 three times in four, not only one of 2/3.
 - **But the homogeneous lean is the optimistic case.** If most pairs differ little and a few differ much, or hearers differ in taste, agreement falls and so does power. The rule should say which case its count is sized for.
+
+## 8.18, the margin's size M, checked (research vectors, 17 Dec 12:5x)
+**Unbiasedness holds.** With k ~ Binomial(H, θ): E[k(H − k)] = H·Hθ − (Hθ(1 − θ) + H²θ²) = H(H − 1)θ(1 − θ). So E[4k(H − k) ÷ (H(H − 1))] = 4θ(1 − θ), and m = 1 − that has mean 1 − 4θ(1 − θ) = (2θ − 1)². Exact for every H ≥ 2.
+
+**The exact mark holds, and is conservative as it should be.** It convolves the one-pair null of k(H − k) under θ = ½ K times and takes the largest total whose lower tail is at most α. Simulated under the null (20,000 books each): 12 pairs, 20 hearers: mark 1095, exact size 0.0479, simulated 0.0481; 30 pairs: mark 2782, exact 0.0485, simulated 0.0493.
+
+**One condition the null needs, to be written into any build of it:** the hearers must hear the two builds of a pair in an order drawn at random for each hearer, and θ must be counted by build, not by place. If every hearer hears build A first, any lean toward the first-heard (or second-heard) makes θ ≠ ½ on every pair, and M reads a margin that is only the order of playing.
