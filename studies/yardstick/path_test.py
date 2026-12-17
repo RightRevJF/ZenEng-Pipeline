@@ -73,7 +73,16 @@ def add_harmony(song, rng):
     return s
 
 _GEN0 = CT.GEN
-def GEN_H(seed): return add_harmony(_GEN0(seed), random.Random(seed + 77_000_000))
+def bar_align(song):
+    """each line made a whole number of bars by lengthening its last note (amendment 17 Dec 17:3x): real phrases sit in
+    whole bars, and a path measure that reads downbeats and cadences cannot be read on lines that drift across the bar"""
+    s = copy.deepcopy(song); b = s["beats"]
+    for sec in s["sections"]:
+        for j, ln in enumerate(sec["lines"]):
+            tot = sum(d for d, _ in ln); pad = (-tot) % b
+            if pad > 1e-9: d, m = ln[-1]; sec["lines"][j] = ln[:-1] + [(d + pad, m)]
+    return s
+def GEN_H(seed): return add_harmony(bar_align(_GEN0(seed)), random.Random(seed + 77_000_000))
 
 def events(song):
     """(onset, dur, midi or None, chord root or None) for each note, in time order; rests carried."""
