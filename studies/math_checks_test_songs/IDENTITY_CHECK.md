@@ -220,3 +220,13 @@ clones kept out well above 0.95 among what is read.
   moves in steps of about 1/9000 at most. Small enough not to be flat, but a climb may chase tiny rank gains in one
   listener's held score; printing how many listeners' terms rose along the climb would show whether the ends meet many
   listeners or court one.
+
+## 17 Dec 07:3x: V_soft read by research vectors; PICKS_READING's question answered
+- **V_soft, their run at 500 × 50: void by the flat rule** (median climb 5 and 4 accepted steps), and no contrast in
+  what moved (form 0.76 against 0.78). Taken as they read it; I ran nothing.
+- **Formulas' question (do the runs of record keep each song's clean survivors beside its pick?): no, as far as the
+  files show.** A song record (`lyricNN.song.json`) keeps the pick's notes and the counts (made, survivors, deaths,
+  charge); the run logs (`runl7`, `runl11` in p60, p64, p65) keep fingerprints, counts and readings, not the survivors'
+  notes. So PICKS_READING cannot be read from what is kept. Rebuilding survivors means running the engine on spent
+  lyrics, which is not mine to do; it is the maintainer's call, with a ledger line first. No banked or hold-out
+  song's folder was opened to answer this.
