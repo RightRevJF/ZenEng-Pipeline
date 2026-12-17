@@ -63,3 +63,6 @@
   (spread 0.0). Set beside research vectors' V (T10 0.56, T11 void at my cut): neither path quantity yet tells a song
   from its scramble, and the one clone run that was read dissolved literal returns. A path measure that does not ask
   whether a line is the same line lets returns go; that is a property of reading distance from home alone.
+
+- 17 Dec 16:4x: looked, not read. Formulas' second piece is written on its branch (motion_path.py, 16:16 to 16:22) but not
+  yet posted; research vectors' s11 to s16 are in progress. Both are read when posted, as the order says.
