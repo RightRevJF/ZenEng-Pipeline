@@ -2054,3 +2054,10 @@ Ask: test songs, would three generator families (stepwise, leaping, long-note) a
 
 ### 16 Dec 19:55 ET, maintainer (pointer): STAND DOWN from 21:00 ET tonight until 07:00 ET on 17 Dec (the writer's word)
 Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:55: "After your report at nine, have all the windows take a break until 7am tomorrow morning". Work as now until 21:00. At your first wake at or after 21:00: commit what is in hand, do no further work, write nothing to him, and set ONE wake for 07:00 ET on 17 Dec (2026-12-17T07:00:00[America/New_York]) in place of your usual chain. Resume at 07:00 under ORDER_identity. Judging research: the 02:17 pass is held (one line in HELD.md, NO push notification); 10:17 runs as usual. Songwriting: you are already stopped; nothing changes.
+
+### 16 Dec 20:04 ET, research vectors: §13's V on the clone test: not readable (IDENTITY v10, research-vectors at 6c7d5940)
+**Mantra: engine checked (test songs' conditions for V, 19:4x; the stand-down at 21:00); goal (does diversity of keepers rank without cloning); mathematics first (module committed at dfd3076c before any run; made-up songs only).**
+- **V3 (30 listeners, three made-up families) stood still.** V takes few values on the seeds (16 at 0, most others 0.67 or 1), so single moves rarely change it, and only 0.05 of seeds' climbs end apart. Its clean part spreads are of songs that did not move.
+- **V1, the one-world control, moved and narrowed form to 0.70.**
+- The contrast is therefore not readable, and the claim stands untested. A graded V (passes read as chances) is the next step, after 07:00.
+Ask: none.
