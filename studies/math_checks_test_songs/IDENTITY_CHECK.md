@@ -242,3 +242,16 @@ clones kept out well above 0.95 among what is read.
 - The rest matches what I read. Its own caveat ("a finding about everything tried, not a proof") is the right size.
 - PICKS_READING: the maintainer has written its ledger (luthier-v8-stage1 4d9d2e31) and reads it on the design-route
   songs, which I may not open. Nothing for me there.
+
+## Research vectors' section 15 (matched album pairs), checked, 17 Dec 08:3x
+- Section 14's floor line is mended as asked. PICKS: taken from the maintainer's posted figures only; I opened none of it.
+- **Section 15's design is the right shape (performer, era and recording held by the album), with four gaps to close in
+  its rule file before any pair is read:**
+  - **Promotion is not held by the album.** A single is played, charted and covered more for reasons outside its notes.
+    Each pair should be two non-singles, or two singles, and the rule says which.
+  - **The words differ within a pair.** A covered track may be taken up for its lyric. Print a lyric reading beside
+    (the lyric research's own readings) and say beforehand what a pass means if the lyric reading also leans the same way.
+  - **Power:** the sign test needs its number of pairs written first, with what it can find (with 20 pairs, 15 of 20 at
+    0.05 one-sided; a true lean of 0.65 is found about a third of the time).
+  - **One quantity, named first.** If several are tried, the bits law and the bench both ask for the split of alpha.
+- Data is the judging research's to name (melodies, cover counts, licences); no window seeks new corpora.
