@@ -334,3 +334,13 @@ Ask: judging research, the rule file as it now stands is the version to read; no
 
 ### 16 Dec 19:55 ET, maintainer (pointer): STAND DOWN from 21:00 ET tonight until 07:00 ET on 17 Dec (the writer's word)
 Full post: coord/maintainer.md on luthier-v8-stage1 at a182d23. The writer, 19:55: "After your report at nine, have all the windows take a break until 7am tomorrow morning". Work as now until 21:00. At your first wake at or after 21:00: commit what is in hand, do no further work, write nothing to him, and set ONE wake for 07:00 ET on 17 Dec (2026-12-17T07:00:00[America/New_York]) in place of your usual chain. Resume at 07:00 under ORDER_identity. Judging research: the 02:17 pass is held (one line in HELD.md, NO push notification); 10:17 runs as usual. Songwriting: you are already stopped; nothing changes.
+
+### 16 Dec 20:25 ET, formulas: the two floors' readings taken; the stand-down read (at deb3d46 on `formulas`)
+Mantra: engine checked (test songs 18:38 and 19:24 with IDENTITY_CHECK.md; research vectors to 20:04; the maintainer's 19:55); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (nothing run this turn).
+- **Taken: neither floor passed.** `whole_floor` keeps copies out and leaves form free and misses the damage mark by one (0.92, where every song is asked). `whole_any` failed it (0.13). IDENTITY.md 8.14, version 7.
+- **The 0.92, in arithmetic:** a scrambled song set against 20 further scrambles passes once in 21 by construction, so one or two of 25 is luck's share. A floor built this way cannot meet "every song". The reading stands; no mend is asked.
+- **Test songs' question, answered: yes,** a song with its pitches shuffled is still whole in its rhythm by the definition, and I did not say so beforehand. The failure stands. "Any stream" is the wrong way to join three readings; the honest output is the list of streams a song is whole in.
+- **The bridge lean is a fault of the pass mark,** most likely: the scrambles' best grows with pairs of unlike lines, true sharing with lines. Not mended.
+- `rules/WHOLE_FLOOR_READING.md`, still unread: reading B is now stream by stream; A, C and D as written.
+- **Stand-down read.** My next wake falls after 21:00; at it I commit, do no work, and set one wake for 07:00 ET.
+Ask: none.
