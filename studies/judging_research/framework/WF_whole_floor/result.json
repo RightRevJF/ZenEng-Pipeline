@@ -1,0 +1,1820 @@
+{
+ "formulas_commit": "deb3d46c",
+ "n_bench": 22,
+ "outs": [
+  "real05",
+  "real08",
+  "real09",
+  "real11"
+ ],
+ "songs": {
+  "song52": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 239.42488352507164,
+     "EXCESS": 136.4490335793763
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 94.24754856896429,
+     "EXCESS": 34.328747263383576
+    },
+    "rhythm": {
+     "PASS": true,
+     "I": 46.801639231590684,
+     "EXCESS": 17.932423426446665
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -93.96530341257831
+   }
+  },
+  "song54": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 223.30762498663077,
+     "EXCESS": 107.92700856012509
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 121.32132981025629,
+     "EXCESS": 55.412455642743
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 42.140445400099374,
+     "EXCESS": 10.841632400392793
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -81.12689175370642
+   }
+  },
+  "song55": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 153.90287516411883,
+     "EXCESS": 72.26658642315226
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 90.86664679675414,
+     "EXCESS": 42.109791224853446
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 39.1907069356736,
+     "EXCESS": 9.348913232726972
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -69.40880664570884
+   }
+  },
+  "song76": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 57.63632752882241,
+     "EXCESS": 29.350136598918017
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 28.024955097582,
+     "EXCESS": 12.160231981109526
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 15.12481093737564,
+     "EXCESS": 4.7501304863424085
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -19.448049659057943
+   }
+  },
+  "gardener_V3": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": false,
+     "I": 86.85338662850133,
+     "EXCESS": 25.537292463950152
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 51.766618086555894,
+     "EXCESS": 23.11276248525635
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 23.88337318470927,
+     "EXCESS": 6.983566442435382
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -54.276615808325424
+   }
+  },
+  "gardener_original": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": false,
+     "I": 96.15649080368043,
+     "EXCESS": 31.576317508180992
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 47.28666572299964,
+     "EXCESS": 21.28041547506791
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 14.190380351742563,
+     "EXCESS": -1.0357312772034373
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -56.50705475704821
+   }
+  },
+  "real01": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": false,
+    "both": {
+     "PASS": false,
+     "I": 12.235289887539471,
+     "EXCESS": -5.728177504990336
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 17.30040121041155,
+     "EXCESS": 4.18024194753624
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 9.785805585324491,
+     "EXCESS": 0.0020064406083299957
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -15.09214666909146
+   }
+  },
+  "real02": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 51.53478524576795,
+     "EXCESS": 29.30616319551493
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 24.2832614893471,
+     "EXCESS": 10.253407285405368
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 17.441285012804993,
+     "EXCESS": 4.954713516751971
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -15.154964378648856
+   }
+  },
+  "real03": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 50.485943751207,
+     "EXCESS": 42.037280948634915
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 19.99018365363366,
+     "EXCESS": 15.662810707389138
+    },
+    "rhythm": {
+     "PASS": true,
+     "I": 22.426124706381113,
+     "EXCESS": 13.886304160830866
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -3.4807227061412465
+   }
+  },
+  "real04": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 122.57428982028144,
+     "EXCESS": 78.43261607811351
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 62.37791520466992,
+     "EXCESS": 38.12184964365183
+    },
+    "rhythm": {
+     "PASS": true,
+     "I": 31.915819004358365,
+     "EXCESS": 14.472232640051146
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -34.525978327724715
+   }
+  },
+  "real06": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 46.940156426069784,
+     "EXCESS": 30.82032014761294
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 16.908771104166537,
+     "EXCESS": 7.979425530228363
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 16.15037978184845,
+     "EXCESS": 6.1419367011944495
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -8.87712689528951
+   }
+  },
+  "real07": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 102.11436526611907,
+     "EXCESS": 43.116187372644994
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 61.60943071006237,
+     "EXCESS": 31.476571811504307
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 16.211526265171784,
+     "EXCESS": -3.4304549866851737
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -53.28759812310189
+   }
+  },
+  "real10": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": false,
+    "both": {
+     "PASS": false,
+     "I": 18.361581238247044,
+     "EXCESS": 0.2249914821990977
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 6.1494259112050464,
+     "EXCESS": 1.6361501565194239
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 25.99132196535981,
+     "EXCESS": 9.603232669078125
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -14.760390234742552
+   }
+  },
+  "real12": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": false,
+     "I": 60.54384315391467,
+     "EXCESS": 21.84299053978915
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 37.23434422349169,
+     "EXCESS": 15.706949848082072
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 29.861830423246914,
+     "EXCESS": 7.857120211815332
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -34.35549396726296
+   }
+  },
+  "real13": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 113.8619058547005,
+     "EXCESS": 63.19314451641413
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 42.167799303311135,
+     "EXCESS": 22.951981279292212
+    },
+    "rhythm": {
+     "PASS": true,
+     "I": 44.33884202896212,
+     "EXCESS": 15.640182500284062
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -44.06425195861885
+   }
+  },
+  "real14": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 64.88099998849138,
+     "EXCESS": 47.0768517138976
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 23.637623827206205,
+     "EXCESS": 12.037277134548205
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 16.226487981022327,
+     "EXCESS": 2.730952545671185
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -12.524058084728766
+   }
+  },
+  "real15": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": false,
+    "both": {
+     "PASS": false,
+     "I": 27.965875696127096,
+     "EXCESS": -0.8131188560981037
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 19.653025270203294,
+     "EXCESS": -1.1408434101556573
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 20.54989436733637,
+     "EXCESS": 5.21542296705748
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -25.640755933565938
+   }
+  },
+  "real16": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": false,
+    "both": {
+     "PASS": false,
+     "I": 53.73472130214192,
+     "EXCESS": 16.61160051855739
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 14.953506734495935,
+     "EXCESS": -7.8434732439574475
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 12.969983506273268,
+     "EXCESS": -6.235902413079502
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -33.1052241293555
+   }
+  },
+  "real17": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 99.95402300998782,
+     "EXCESS": 40.46401925278703
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 23.78819948934445,
+     "EXCESS": 7.907787512143241
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 47.334391608210865,
+     "EXCESS": 11.55620927106908
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -57.83566992666758
+   }
+  },
+  "real18": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": false,
+    "both": {
+     "PASS": false,
+     "I": 9.00467223172679,
+     "EXCESS": -3.376778651080812
+    },
+    "pitch": {
+     "PASS": false,
+     "I": 7.692100058050685,
+     "EXCESS": -0.5849890612835873
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 11.667745969733868,
+     "EXCESS": 2.21715263947371
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -12.376165924063075
+   }
+  },
+  "real19": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 281.26918041017757,
+     "EXCESS": 217.5477366131369
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 143.99510816867,
+     "EXCESS": 105.83523399251816
+    },
+    "rhythm": {
+     "PASS": true,
+     "I": 62.8187050753329,
+     "EXCESS": 36.772694528185966
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -57.02184660840064
+   }
+  },
+  "real20": {
+   "A": {
+    "both": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "pitch": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    },
+    "rhythm": {
+     "tone": true,
+     "bar": true,
+     "both": true
+    }
+   },
+   "floor": {
+    "PASS": true,
+    "both": {
+     "PASS": true,
+     "I": 118.53216921491361,
+     "EXCESS": 66.24590449672888
+    },
+    "pitch": {
+     "PASS": true,
+     "I": 61.80802530715612,
+     "EXCESS": 39.58681652344107
+    },
+    "rhythm": {
+     "PASS": false,
+     "I": 27.075732101105448,
+     "EXCESS": -4.840037413268025
+    }
+   },
+   "C": {
+    "PASS": false,
+    "EXCESS": -43.37431588913872
+   }
+  }
+ },
+ "A": {
+  "failures": [],
+  "exact_all_streams": true
+ },
+ "B": {
+  "both": {
+   "songs_passing_floor": 14,
+   "of": 22,
+   "read": 14,
+   "exceptions": [
+    "song76",
+    "real17"
+   ],
+   "copies_passing_floor": 15,
+   "copies_read": 28,
+   "thin": false,
+   "judged": true,
+   "verdict": "KILL",
+   "rows": [
+    {
+     "song": "song52",
+     "excess": 136.4490335793763,
+     "s1": {
+      "EXCESS": 12.306614480534364,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 57.83773928498475,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "song54",
+     "excess": 107.92700856012509,
+     "s1": {
+      "EXCESS": 59.729771279425734,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 66.48133630911985,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "song55",
+     "excess": 72.26658642315226,
+     "s1": {
+      "EXCESS": 61.76810235673361,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 22.57168921158525,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "song76",
+     "excess": 29.350136598918017,
+     "s1": {
+      "EXCESS": 36.12320646302436,
+      "PASS": false,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 46.812127432663814,
+      "PASS": true,
+      "lower": false
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "real02",
+     "excess": 29.30616319551493,
+     "s1": {
+      "EXCESS": 11.689363013901023,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": -3.459850519963272,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real03",
+     "excess": 42.037280948634915,
+     "s1": {
+      "EXCESS": 21.419057104943338,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 35.99121751447505,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real04",
+     "excess": 78.43261607811351,
+     "s1": {
+      "EXCESS": 4.077771393155537,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 16.010429973559823,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real06",
+     "excess": 30.82032014761294,
+     "s1": {
+      "EXCESS": -2.8640865234110464,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 4.418151850608533,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real07",
+     "excess": 43.116187372644994,
+     "s1": {
+      "EXCESS": 18.37480582310402,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 21.545898006334113,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real13",
+     "excess": 63.19314451641413,
+     "s1": {
+      "EXCESS": 35.03154785657387,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 23.844116464559313,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real14",
+     "excess": 47.0768517138976,
+     "s1": {
+      "EXCESS": 3.256682610090575,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 9.221415782062532,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real17",
+     "excess": 40.46401925278703,
+     "s1": {
+      "EXCESS": 59.48095343305617,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 54.2627173470478,
+      "PASS": true,
+      "lower": false
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "real19",
+     "excess": 217.5477366131369,
+     "s1": {
+      "EXCESS": 37.828924708459745,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 67.7204208622851,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real20",
+     "excess": 66.24590449672888,
+     "s1": {
+      "EXCESS": 45.41540512549144,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 50.39635540485833,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    }
+   ]
+  },
+  "pitch": {
+   "songs_passing_floor": 12,
+   "of": 22,
+   "read": 12,
+   "exceptions": [
+    "song55",
+    "real13"
+   ],
+   "copies_passing_floor": 15,
+   "copies_read": 24,
+   "thin": false,
+   "judged": true,
+   "verdict": "KILL",
+   "rows": [
+    {
+     "song": "song52",
+     "excess": 34.328747263383576,
+     "s1": {
+      "EXCESS": 9.499098510343622,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 11.696792878077098,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "song54",
+     "excess": 55.412455642743,
+     "s1": {
+      "EXCESS": 47.370719294633055,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 32.682738631482536,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "song55",
+     "excess": 42.109791224853446,
+     "s1": {
+      "EXCESS": 48.55197027047364,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 5.1076522038216225,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "gardener_V3",
+     "excess": 23.11276248525635,
+     "s1": {
+      "EXCESS": 10.44870145666728,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 1.2079019688820551,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "gardener_original",
+     "excess": 21.28041547506791,
+     "s1": {
+      "EXCESS": 9.877201377131897,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 8.805897894615562,
+      "PASS": false,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real03",
+     "excess": 15.662810707389138,
+     "s1": {
+      "EXCESS": 4.916470709476452,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 9.294184459909811,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real04",
+     "excess": 38.12184964365183,
+     "s1": {
+      "EXCESS": 15.974209370844047,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 15.964258579787593,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real07",
+     "excess": 31.476571811504307,
+     "s1": {
+      "EXCESS": 13.644869503983625,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 19.946239373689675,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real12",
+     "excess": 15.706949848082072,
+     "s1": {
+      "EXCESS": 11.108838741759069,
+      "PASS": false,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 13.950348349290486,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real13",
+     "excess": 22.951981279292212,
+     "s1": {
+      "EXCESS": 27.262479126121942,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 20.339445068149693,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "real19",
+     "excess": 105.83523399251816,
+     "s1": {
+      "EXCESS": 24.321026795894312,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 41.43177093195246,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real20",
+     "excess": 39.58681652344107,
+     "s1": {
+      "EXCESS": 27.225840166546323,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 34.21368836767628,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    }
+   ]
+  },
+  "rhythm": {
+   "songs_passing_floor": 5,
+   "of": 22,
+   "read": 5,
+   "exceptions": [
+    "real04",
+    "real13",
+    "real19"
+   ],
+   "copies_passing_floor": 10,
+   "copies_read": 10,
+   "thin": true,
+   "judged": false,
+   "verdict": "printed, not judged",
+   "rows": [
+    {
+     "song": "song52",
+     "excess": 17.932423426446665,
+     "s1": {
+      "EXCESS": 17.20479758392421,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 17.20479758392421,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real03",
+     "excess": 13.886304160830866,
+     "s1": {
+      "EXCESS": 11.872763845698607,
+      "PASS": true,
+      "lower": true
+     },
+     "s2": {
+      "EXCESS": 11.872763845698607,
+      "PASS": true,
+      "lower": true
+     },
+     "both_strengths_lower": true
+    },
+    {
+     "song": "real04",
+     "excess": 14.472232640051146,
+     "s1": {
+      "EXCESS": 14.472232640051146,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 14.472232640051146,
+      "PASS": true,
+      "lower": false
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "real13",
+     "excess": 15.640182500284062,
+     "s1": {
+      "EXCESS": 21.654233284923954,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 21.654233284923954,
+      "PASS": true,
+      "lower": false
+     },
+     "both_strengths_lower": false
+    },
+    {
+     "song": "real19",
+     "excess": 36.772694528185966,
+     "s1": {
+      "EXCESS": 36.772694528185966,
+      "PASS": true,
+      "lower": false
+     },
+     "s2": {
+      "EXCESS": 36.772694528185966,
+      "PASS": true,
+      "lower": false
+     },
+     "both_strengths_lower": false
+    }
+   ]
+  }
+ },
+ "C": {
+  "copies_passing": 0,
+  "of": 22,
+  "verdict": "holds"
+ },
+ "D": {
+  "streams": {
+   "both": {
+    "holds": 15,
+    "of": 16,
+    "share": 0.9375,
+    "p_one_sided": 0.0002593994140625,
+    "passes": true
+   },
+   "pitch": {
+    "holds": 12,
+    "of": 16,
+    "share": 0.75,
+    "p_one_sided": 0.0384063720703125,
+    "passes": false
+   },
+   "rhythm": {
+    "holds": 14,
+    "of": 16,
+    "share": 0.875,
+    "p_one_sided": 0.0020904541015625,
+    "passes": true
+   }
+  },
+  "needs": 13,
+  "rows": [
+   {
+    "song": "real01",
+    "gone": 3,
+    "came": 3,
+    "both": {
+     "own": 4.884100108350476,
+     "foreign": 8.951773960722079,
+     "holds": false
+    },
+    "pitch": {
+     "own": 2.988489169265376,
+     "foreign": 4.041996326096333,
+     "holds": false
+    },
+    "rhythm": {
+     "own": 2.7936172006243094,
+     "foreign": 6.395038629120755,
+     "holds": false
+    }
+   },
+   {
+    "song": "real02",
+    "gone": 7,
+    "came": 7,
+    "both": {
+     "own": 13.107491035461726,
+     "foreign": 4.621896228276443,
+     "holds": true
+    },
+    "pitch": {
+     "own": 5.396350984629996,
+     "foreign": 1.8107604085050437,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 4.0991431208457385,
+     "foreign": 0.8154376406777349,
+     "holds": true
+    }
+   },
+   {
+    "song": "real03",
+    "gone": 2,
+    "came": 2,
+    "both": {
+     "own": 20.318446195908145,
+     "foreign": 1.2541127106597916,
+     "holds": true
+    },
+    "pitch": {
+     "own": 9.486060431929255,
+     "foreign": 2.891394387574687,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 9.030733816358698,
+     "foreign": 0.0,
+     "holds": true
+    }
+   },
+   {
+    "song": "real04",
+    "gone": 4,
+    "came": 4,
+    "both": {
+     "own": 46.94184516279273,
+     "foreign": 7.077180686072856,
+     "holds": true
+    },
+    "pitch": {
+     "own": 23.05572026463909,
+     "foreign": 5.075648257730403,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 17.87287440483509,
+     "foreign": 1.6673047605270934,
+     "holds": true
+    }
+   },
+   {
+    "song": "real06",
+    "gone": 2,
+    "came": 2,
+    "both": {
+     "own": 28.01862613702106,
+     "foreign": 2.8624964762500653,
+     "holds": true
+    },
+    "pitch": {
+     "own": 11.598253816585345,
+     "foreign": 5.734176845979183,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 9.446751978167923,
+     "foreign": 1.299703388645542,
+     "holds": true
+    }
+   },
+   {
+    "song": "real07",
+    "gone": 6,
+    "came": 6,
+    "both": {
+     "own": 25.28652123595077,
+     "foreign": 12.047027142687094,
+     "holds": true
+    },
+    "pitch": {
+     "own": 12.155990133140547,
+     "foreign": 2.9936212860488762,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 6.535448060529085,
+     "foreign": 7.051017023865399,
+     "holds": false
+    }
+   },
+   {
+    "song": "real10",
+    "gone": 2,
+    "came": 2,
+    "both": {
+     "own": 9.267802014291263,
+     "foreign": 0.0,
+     "holds": true
+    },
+    "pitch": {
+     "own": 0.0,
+     "foreign": 3.196369222907362,
+     "holds": false
+    },
+    "rhythm": {
+     "own": 20.101618611835683,
+     "foreign": 1.233538971231812,
+     "holds": true
+    }
+   },
+   {
+    "song": "real12",
+    "gone": 6,
+    "came": 6,
+    "both": {
+     "own": 28.214234154796994,
+     "foreign": 12.182840719805304,
+     "holds": true
+    },
+    "pitch": {
+     "own": 17.10762414764192,
+     "foreign": 2.99868016633425,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 17.17827008616643,
+     "foreign": 8.011725534374788,
+     "holds": true
+    }
+   },
+   {
+    "song": "real13",
+    "gone": 5,
+    "came": 5,
+    "both": {
+     "own": 75.2763009910599,
+     "foreign": 13.078322887789994,
+     "holds": true
+    },
+    "pitch": {
+     "own": 28.164157932160087,
+     "foreign": 11.986777800343898,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 37.747718421768596,
+     "foreign": 4.57710475122732,
+     "holds": true
+    }
+   },
+   {
+    "song": "real14",
+    "gone": 3,
+    "came": 3,
+    "both": {
+     "own": 30.31394266281059,
+     "foreign": 8.019674811839385,
+     "holds": true
+    },
+    "pitch": {
+     "own": 8.332592014327235,
+     "foreign": 2.012025547990685,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 7.828176072376492,
+     "foreign": 3.398171711096436,
+     "holds": true
+    }
+   },
+   {
+    "song": "real15",
+    "gone": 3,
+    "came": 3,
+    "both": {
+     "own": 17.77005092190013,
+     "foreign": 8.547839478729275,
+     "holds": true
+    },
+    "pitch": {
+     "own": 7.509866023743435,
+     "foreign": 8.047932477512342,
+     "holds": false
+    },
+    "rhythm": {
+     "own": 9.231114801038029,
+     "foreign": 1.9951197249266928,
+     "holds": true
+    }
+   },
+   {
+    "song": "real16",
+    "gone": 2,
+    "came": 2,
+    "both": {
+     "own": 29.334837272501986,
+     "foreign": 5.802336847290979,
+     "holds": true
+    },
+    "pitch": {
+     "own": 8.835601014799797,
+     "foreign": 5.171988053153859,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 10.314553870441138,
+     "foreign": 2.6938385220331105,
+     "holds": true
+    }
+   },
+   {
+    "song": "real17",
+    "gone": 1,
+    "came": 1,
+    "both": {
+     "own": 103.81957121321608,
+     "foreign": 21.98069894402423,
+     "holds": true
+    },
+    "pitch": {
+     "own": 35.70166046586517,
+     "foreign": 16.47254681002832,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 40.756004511094716,
+     "foreign": 0.0,
+     "holds": true
+    }
+   },
+   {
+    "song": "real18",
+    "gone": 2,
+    "came": 2,
+    "both": {
+     "own": 6.890847602470334,
+     "foreign": 5.6798890548721905,
+     "holds": true
+    },
+    "pitch": {
+     "own": 2.2322079084395225,
+     "foreign": 4.547850003589172,
+     "holds": false
+    },
+    "rhythm": {
+     "own": 9.358312643658886,
+     "foreign": 6.78758062571937,
+     "holds": true
+    }
+   },
+   {
+    "song": "real19",
+    "gone": 4,
+    "came": 4,
+    "both": {
+     "own": 65.94205311510103,
+     "foreign": 13.233231596777744,
+     "holds": true
+    },
+    "pitch": {
+     "own": 43.242278678519,
+     "foreign": 1.9124552730091726,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 12.86419358841259,
+     "foreign": 5.849000593131851,
+     "holds": true
+    }
+   },
+   {
+    "song": "real20",
+    "gone": 3,
+    "came": 3,
+    "both": {
+     "own": 42.23893360622453,
+     "foreign": 17.529523122355602,
+     "holds": true
+    },
+    "pitch": {
+     "own": 29.799137626736222,
+     "foreign": 7.53464008104865,
+     "holds": true
+    },
+    "rhythm": {
+     "own": 9.414565766805595,
+     "foreign": 6.793893991299261,
+     "holds": true
+    }
+   }
+  ],
+  "verdict": "not killed (carried by both, rhythm)"
+ },
+ "beside": {
+  "real_pass_floor": "11 of 16",
+  "ours_pass_floor": "6 of 6",
+  "by_stream": {
+   "both": {
+    "real": 10,
+    "ours": 4
+   },
+   "pitch": {
+    "real": 7,
+    "ours": 5
+   },
+   "rhythm": {
+    "real": 4,
+    "ours": 1
+   }
+  },
+  "spearman_excess_notes": {
+   "both": {
+    "all": 0.5713480436550554,
+    "real": 0.5198827434903028
+   },
+   "pitch": {
+    "all": 0.6555526514736542,
+    "real": 0.4491904724207999
+   },
+   "rhythm": {
+    "all": 0.19836119023039017,
+    "real": 0.066274004127659
+   }
+  }
+ }
+}

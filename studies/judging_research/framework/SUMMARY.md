@@ -202,3 +202,9 @@ Running table: `studies/bench/TABLE.md`.
 - Near count kills too (Z −3.16). Kind check +0.015 (Z +1.03): smaller and the other way, so not unsettled. All tunes Z −3.68. Moves of 7 or more fall (Z −2.22); the mean move does not (Z −0.77).
 - **Standing:** by the rule, FORMULAS §8.3 (who sings) is withdrawn whole. The fall with hearings is in hymns too and stays unexplained. In 56 of 115 tunes the return is the opening pair sung twice, so role and repetition are not yet told apart.
 - **Under ORDER_identity this is this window's last single-rule reading.** From here: check-ins, and whole-song benches ready for an I(x) with its rule file.
+
+**The pass of 17 Dec 10:17: the formulas window's WHOLE_FLOOR_READING, the join as a floor (`framework/WF_whole_floor/`; rule at formulas deb3d46c, mapping 63ad7ac0; one run).** T1's bench less song 70: 22 songs (ours 6, Hooktheory 16), each against the other 21; `whole_any`, 60 scrambles a stream.
+- **A exact** on all 22, all streams. **C holds: 0 of 22 near copies pass** with their model in the world.
+- **B KILL on both judged streams:** the k6 copy reads lower in EXCESS at both strengths on 12 of 14 (both) and 10 of 12 (pitch); song76, real17, song55 and real13 do not. k6 copies pass the floor on 15 of 28 and 15 of 24 reads.
+- **D not killed, carried by both (15 of 16, p .0003) and rhythm (14 of 16, p .002);** pitch 12 of 16 (p .038, under the bar). A real song's own lines belong to it more than foreign lines put in their place.
+- **Standing:** the floor is a clone check (tests A and C), not a damage check (B fails), and ranks nothing. D supports only that a song's lines quote each other more than strangers' do: on clips, 16 songs, seen. Floor passes: real 11 of 16, ours 6 of 6.
