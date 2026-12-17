@@ -5,6 +5,8 @@
 *Kept and amended each wake; each amendment is dated at the foot. Version 5, 15 Dec 2026 (v3 rebuilt around one quantity after test songs' check F; v4 answered H to J; v5 answers K and L, and writes P-a and P-b as rule files).*
 
 ## Part II: IDENTITY.md (16 Dec, after ORDER_identity)
+**17 Dec 11:4x:** IDENTITY.md §14 holds the account the evidence supports: floors (this page's give-back, and identity as whole and named) used lightly, over a maker with many free directions; nothing measured from the notes yet ranks sound songs; §15 and the formulas window's 8.16 say what one piece of work would find a margin or bury it, for the writer to rule on. On real records a song's own lines belong to it more than foreign ones (15 of 16).
+
 This page is the give-back half. What makes a whole song itself and no other is in `IDENTITY.md`: held identity (the information about which song that survives a week and a voice, against a real population), with three rivals. Its main claim: kept songs are pinned alike in what the give-back reads and spread apart in everything else.
 
 ## Where it stands, 16 Dec 13:20 ET (a summary; the sections below hold the detail)
