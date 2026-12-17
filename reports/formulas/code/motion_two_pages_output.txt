@@ -1,0 +1,7 @@
+a made-up journey, all of one cost              their JOURNEY  my account
+jump out, hold, drop home (a plateau)                    0.40        0.81
+rise toward the return (the mirror of memory)            0.64        0.97
+leap out, step home                                      0.55        0.37
+even arch                                                0.45        0.52
+late top (0.8), short release                            0.63        0.56
+a comb (out and home at every step)                      1.00        0.21

@@ -288,7 +288,23 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
   - a good path is a nest of journeys at memory's scales;
   - what the parts do against each other is an area, which reverses backwards.
 - **Two windows agreeing from one order is not evidence.** It says the two mathematics do not contradict.
-- **They part:** theirs needs the listener's doubt, which a clear song may never raise; mine needs a worth that grows faster than the store (Derivation 2), which is assumed. Test songs' correction to theirs ("order needs a state with memory") is true of mine as well: here the state is the store.
+- **Their central derivation, checked by hand:** a journey of depth D held for a time L, then home for a time r, sweeps a loop of area D²(1 − e^(−L/τ)); per unit of time that is greatest where e^x = 1 + x + r/τ, x = L/τ, which gives 1.15 spans at r = τ. The depth D\* = 2κ follows from D² e^(−D/κ). **Both steps hold.**
+- **Where they part most sharply: the shape of one journey** (`code/motion_two_pages.py`; the same made-up journeys, all of one cost, read by both):
+
+| A made-up journey | Their JOURNEY (best = 1) | My account |
+|---|---|---|
+| Out and home at every step (a comb) | **1.00** | **0.21** |
+| A rise toward the return | 0.64 | **0.97** |
+| A late top with a short release | 0.63 | 0.56 |
+| Leap out, step home | 0.55 | 0.37 |
+| An even arch | 0.45 | 0.52 |
+| Jump out, hold, drop home (a plateau) | **0.40** | **0.81** |
+
+  - **Theirs rewards change:** doubt that keeps outrunning anticipation. A path that leaves and returns at every step reads highest, and one that sits far away reads lowest.
+  - **Mine rewards what is carried:** a path that stays away and builds reads highest, and one that keeps coming home reads lowest.
+  - **Both set a rise toward the return above an even arch.** That much the two mathematics share.
+  - **This is a fork that kept songs could settle, later:** does a song that leaves and returns at every step read as a better path, or a worse one? Each page answers at its own time scale (theirs sets a best length per span of memory, so a comb is best only at the shortest span); the fork is sharpest for a plateau.
+- **They part also in what each needs:** theirs needs the listener's doubt, which a clear song may never raise; mine needs a worth that grows faster than the store (Derivation 2), which is assumed. Test songs' correction to theirs ("order needs a state with memory") is true of mine as well: here the state is the store.
 
 ## Sources
 - From memory, not checked this turn: Cauchy and Schwarz's inequality; the power-law forgetting of ACT-R (Anderson; Pavlik and Anderson), as the FRAMEWORK borrows it.
