@@ -110,3 +110,31 @@
   P2 read 0 on them under every change and under damage. The lines drifted across the bar. Mended (PATH_YARDSTICK
   amendment 17:3x): lines now fill whole bars. With that, no song lacks an arrival (median 7).
 - Both path quantities are read again on the mended songs, beside the first readings, not in their place.
+
+### V and P2 read again on the mended songs (lines in whole bars; mark 4 skips parts with no seed spread)
+Outputs: measures/rv_path_V_output.txt and rv_P2_output.txt (the first readings kept as *_unaligned.txt).
+
+| | V (JOURNEY + PULL) | P2 (arrival worth) |
+|---|---|---|
+| T1 sections shuffled | **fails** (0.05 s; 0.88 moved) | **fails** (0.05 s; 0.74 moved) |
+| T2 lines shuffled | met (0.16 s; 0.95) | **fails narrowly** (0.11 s; 0.89) |
+| T3 backwards | met (0.77 s) | met (0.35 s) |
+| T4, T5 harmony | met | met (1.05 s; 5.05 s) |
+| T6 rhythm | met (0.72 s) | met (0.22 s) |
+| T7, T8 exact | exact | exact |
+| T9 not a count | met (R² 0.13; with home arrivals 0.15) | met (0.27; with home arrivals 0.43, near the 0.5 line) |
+| T10 damage lowers | **fails** (0.42) | **fails narrowly** (0.94; pitch alone 0.37, lengths 0.95, chords 0.49) |
+| T11 clone test (40 seeds; V 50 × 8, P2 150 × 20) | read (climb 14.5): **fails mark 4 on form (0.18)** | read (climb 48): **fails mark 4 on form (0.15)** |
+
+**What the two readings say together, and with MOTION's own reading:**
+- **Section order is nearly unseen.** On songs in whole bars, each section closes at home, so the store is empty between
+  sections and shuffling them moves either measure by a twentieth of the spread between songs. MOTION's page names the
+  same limit ("the journey of journeys is not yet in P"). It is now shown on two measures from two mathematics.
+- **Every path measure read so far lets literal returns dissolve when climbed** (form's spread: MOTION 0.0, V 0.18, P2
+  0.15). A quantity of distance from home and the way back does not ask whether a line comes back as itself. The other
+  parts keep their spread; P2 even widens chord motion and home-chord share.
+- **P2 nearly tells a song from its scramble (0.94), but not by the tune:** scrambling pitches alone lowers it on only
+  0.37 of songs. The tune enters P2 only through the note before each arrival.
+- **V does not tell a song from its scramble** (0.42), as the first reading said.
+- The mended songs changed V's T1 from a narrow pass to a fail and P2's T1 to T6 from fails to mostly passes. The
+  generator matters, and bar-aligned songs are the fairer ground.
