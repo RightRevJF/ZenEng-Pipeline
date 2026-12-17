@@ -17,6 +17,7 @@
 ### 1b. What survives transmission: listeners' priors, and the notes that carry rhythm
 - **Oral transmission pulls melodies toward listeners' priors** (Anglada-Tort, Harrison, Lee and Jacoby, Current Biology 2023). 3,424 melodies were passed along chains of 1,797 singers in the US and India. Structures emerged that match widespread features of the world's music (small pitch sets, small intervals, and others). Individual biases (vocal, cognitive, cultural) drove it, but social dynamics decided how far.
 - **Rhythm priors are discrete, at small-integer ratios, with local weights** (Jacoby and McDermott, Current Biology 2017; Jacoby et al. 2024, 39 groups in 15 countries). Iterated reproduction drives random rhythms to simple integer ratios. Which ratios dominate differs by culture and follows local practice.
+- **Transmission holds the information rate in a band** (arXiv 2408.12635, "Information and motor constraints shape melodic diversity across cultures", with Pearce and Tlusty among the authors; from its abstract and search excerpts only, since the full page could not be fetched this session). Across folk corpora on several continents, several trade-offs all keep a melody's information rate within limits. A parameter-free model predicts the scale-degree distribution from limits on scalar motion, melody length and, chiefly, information rate. The authors conclude that **a preference for intermediate melodic complexity is a basic constraint on the cultural evolution of melody**. *This is, as far as I can tell, McBride et al. 2024; its findings are read here, its melody data is not touched.*
 - **In folk-song evolution, notes with stronger rhythmic functions change least** (Savage, Passmore, Chiba, Currie, Suzuki and Atkinson, Current Biology 2022; 10,062 English and Japanese melodies, 328 closely related pairs). Insertions and deletions are commoner than substitutions; substitutions go to neighbouring notes. A 2026 preprint on 40,000 Irish dance-tune variants proposes a stable "melodic skeleton" that carries a tune's identity (not read here, since TheSession's tunes are barred to this project; its abstract only).
 
 ### 1c. Memory for melody is fast, abstract and robust
@@ -27,6 +28,8 @@
 
 ### 1d. Complexity, familiarity and liking
 - **The inverted U, still standing in a qualified form** (Chmiel and Schubert 2017, 57 studies over 115 years). 50 of 57 were compatible with a segmented inverted U, 5 mixed, 2 incompatible. **The same review is cited by Gold et al. as finding the full inverted U in only 15:** the rest showed one rising or one falling half. Both readings are of the same table; the shape depends on which part of the range a study samples.
+- **Exposure: the listening decides the shape** (Szpunar, Schellenberg and Pliner 2004). After incidental listening, liking rose with the number of hearings, more strongly the more real the music. After focused listening, liking for the most realistic excerpts rose and then fell (an inverted U in exposure, up to 32 hearings).
+- **When one note is made less probable, liking falls in a line** (Korkor, Noreika, Luft and Pearce, Psychology of Aesthetics, Creativity and the Arts 2025; three experiments, 380 listeners, classical and bebop). Surprise rose with IC; liking fell as IC rose, with little support for an inverted U. Whether a note was heard as an error followed a logistic curve in IC, with a 50% point near 7 to 10.5 bits, higher in jazz. Immediate repetition lowered surprise without changing liking. **At the level of one note in a composed melody, the descending arm is all there is**: composers' notes already sit near the top of the U.
 - **Repetition raised liking monotonically at every complexity** in one study (Madison and Schiölde 2017), with no U. In Gold et al., seven repetitions lowered it. The difference is the spacing and number of hearings, not settled.
 - **Extreme music breaks the U** (Chmiel and Schubert 2017b): a floor effect, liking that stays at minimum however often heard.
 
@@ -34,6 +37,7 @@
 - **Optimal differentiation** (Askin and Mauskapf, American Sociological Review 2017; about 27,000 Billboard Hot 100 songs, 1958 to 2016). Songs too typical of their contemporaries' sound did worse; some differentiation did better. Audio features, not notes.
 - **Atypical lyrics** (Berger and Packard, Psychological Science 2018): the more a song's lyrical topics departed from its genre, the more it was downloaded, holding airplay and artist. Weaker in dance and pop.
 - **Social influence makes success unpredictable** (Salganik, Dodds and Watts, Science 2006; 14,341 participants in eight parallel "worlds"). Showing others' choices raised both inequality and unpredictability. **"The best songs rarely did poorly, and the worst rarely did well, but any other result was possible."** Quality bounds the outcome only at the ends.
+- **Repetition of the chorus and number-one hits** (Nunes, Ordanini and Valsesia 2015; about 2,400 songs over 50 years). Each extra repeat of the chorus raised the chance of reaching number one; the authors call it processing fluency. Lyrics, and chart position, not covers.
 - **Hit prediction from content has not worked** (Pachet and Roy, ISMIR 2008): with a large set and many features, genre and mood could be learned, popularity could not.
 
 ## 2. What was tried and failed
@@ -41,6 +45,7 @@
 - **Hit-song science from audio** (Pachet and Roy 2008): popularity not learnable from a large feature set.
 - **Way 4 (surprising at first, inevitable after) failed six times here.** The learning-reward reading (Gold) is its nearest kin in the literature, and it is an interpretation there too, not a measured mechanism.
 - **The inverted U as a universal law:** only 15 of 57 studies show the whole curve. Any formula that assumes the full U over the range of real songs assumes what most studies did not see.
+- **The inverted U at the level of one note in a composed melody** (Korkor et al. 2025): not found. Liking fell in a line as the note grew less probable. Composers' own notes sit near the top already, so a formula that rewards more surprise per note will read real songs backwards.
 - **Song-level prediction of success from content, under social influence:** Salganik's eight worlds set a ceiling. Two songs of middling quality can swap places between worlds.
 
 ## 3. What is still open
@@ -58,12 +63,17 @@
    - **Predicts:** of two tracks from one album, the one taken up by others has more of its events in the two rewarded corners, above all the second corner (doubt, then a foreseen arrival), which is the corner a performer can carry into a new arrangement.
 2. **Transmission fitness: how little a song changes when passed through a singer's priors.** Pass the melody through a model of oral transmission (small-integer rhythm priors; Savage's substitution rules; Anglada-Tort's pull toward small intervals and pitch sets). Measure how far it moves, and **which notes move**. A song whose identity sits in its rhythmically strong notes (conserved) and whose surface sits near the priors survives being re-sung.
    - **Predicts:** the track taken up by others loses less of its identity (its skeleton) under simulated transmission, at an equal distance from the priors.
+   - **A second reading of the same tool:** transmission holds the information rate in a band (arXiv 2408.12635). The track taken up by others has an information rate (bits per second of melody, under a fixed listener) nearer the band's middle. The band's middle must come from the published folk figures, not from the pairs.
 3. **Optimal differentiation against the album's own world.** Askin and Mauskapf, and Berger and Packard, found that distance from the contemporaneous norm helps up to a point. Within one album the norm is the artist's own style. Read each track's distance, in the notes, from the album's other tracks and from its era's corpus, and score it on an inverted U whose peak is fixed in advance.
    - **Predicts:** the track taken up by others sits nearer the peak: neither the album's most typical track nor its strangest.
 
 ## Sources
 - Cheung et al. 2019: [Cambridge page](https://cms.mus.cam.ac.uk/publications/cheung-uncertainty-surprise/), [PubMed](https://pubmed.ncbi.nlm.nih.gov/31708393/), [MPI release](https://www.cbs.mpg.de/music-pleasure-in-pop-songs)
 - Gold et al. 2019: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811)
+- Information and motor constraints (arXiv 2408.12635): [arXiv](https://arxiv.org/abs/2408.12635)
+- Szpunar, Schellenberg and Pliner 2004: [PDF](https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/Szpunar.pdf)
+- Korkor et al. 2025: [Brunel](https://bura.brunel.ac.uk/bitstream/2438/32249/4/FullText.pdf)
+- Nunes, Ordanini and Valsesia 2015: reported by [NPR](https://www.npr.org/2015/01/11/376496332/the-more-the-better-repetition-propels-songs-up-the-charts) (paper not yet read)
 - Mas-Herrero and Marco-Pallarés 2025: [UB page](https://www.ub.edu/brainvitge/publication/predictive-processes-shape-individual-musical-preferences)
 - Kathios et al. 2024: [NSF PAR](https://par.nsf.gov/servlets/purl/10516817)
 - Salimpoor et al. 2013: [PDF](https://www.zlab.mcgill.ca/publications/docs/Science-2013-Salimpoor-216-9.pdf)
