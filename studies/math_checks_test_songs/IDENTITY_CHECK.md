@@ -114,3 +114,48 @@ than the seed's own (1.0), and no lower than 0.9 of it. The room-to-move rule (a
 - **The two ways out** follow if the uniqueness step is granted. They are worth having as stated.
 - **Their ask (how a floor measure is read):** answered in the yardstick's amendment of 17:4x. A floor is not climbed:
   it must keep clones out and, walked at random above it, leave form free. Mark 3 is not read for a floor.
+
+## The two floors, read by floor_test.py (written and committed before either run; neither has read a song)
+Harness: studies/yardstick/floor_test.py (selftest 2 of 2), the yardstick's floor reading of 17:4x. Adapters are mine:
+measures/named_floor_adapter.py (research vectors' NAMED ≥ 0.5) and measures/whole_floor_adapter.py (formulas' join
+against 20 in-line shuffles). The whole floor's walk is 150 accepted moves, not 500, for time (their own figure), said.
+
+**Expected, NAMED (research vectors):** their own words: near copies mostly kept out, at risk where a move lands in a
+much-returned line; form free above it; damage NOT caught, by design. Mine: (a') fails at the 0.95 mark (a transposed
+copy with three moves holds about three changed notes, and one changed 4-move figure in a much-heard line is unique and
+held, so I give near copies kept out about 0.7); (a'') passes marks 1, 2, 4; (b-gen) fails. So: not a pass, as they say.
+
+**Expected, the whole floor (formulas):** their words: clones kept out; few seeds above it; if none, void for room.
+Mine: the generator's verses vary a note in 4 of 10 verses and its lines are drawn independently, so its unlike lines
+share little own matter; I expect under a quarter of seeds to pass and the reading to be void for room (0.6), with
+clones kept out well above 0.95 among what is read.
+
+### NAMED, read (named_floor_floor_output.txt; the first output, read with the walk's mark 4, kept as _v1_walkform)
+- **Not a pass: it fails (b) and mark 5**, as its authors expected for (b).
+  - (a') **clones kept out 1.0** (my 0.7 was wrong; theirs right). But fresh generator songs pass 0.945, so in a world
+    of 340 made-up songs nearly every song is "named". The floor keeps out copies, and little else.
+  - (b) gross damage fell below on 0.06 of passing seeds: noise is named too, by design.
+  - Mark 5, length held: 2 of 5 templates reach 0.3 (0.31, 0.42); plain, 5 of 5. NAMED's graded value leans toward
+    some made-up songs' shapes.
+  - Mark 4' passes: pass share 0.89 to 1.0 across section forms and quarters of returning lines.
+- **A harness fault of mine, found by my own control after this reading:** a walk of the test's moves under a floor
+  that passes everything ends with form's spread 0.0, so the walk's mark 4 was void for any floor. Replaced by mark 4'
+  (yardstick amendment 18:2x) before the formulas floor was read. Mark 5 had also been read plain, against the yardstick;
+  mended. Neither change alters NAMED's verdict.
+- Seen in passing: 278 of the 400 fresh songs meeting the stand-in floor are of the form VVVVV. The stand-in floor
+  favours short forms. Said here so no one reads the form groups as the generator's own mix.
+
+### The whole floor (formulas), read (whole_floor_floor_output.txt; walk 150; amendment 18:2x in force before it ran)
+- **Not a pass, by one mark: (b).** Gross damage took 0.92 of passing seeds below the floor; the mark asks every one.
+  Missed is missed.
+- **Every other mark passes:** clones kept out 1.0; fresh songs pass 0.715 (not void); room 0.955; mark 4' passes
+  (quarters of returning lines 0.67 to 0.73); mark 5 with length held, none of 5 reaches 0.3 (plain, none either).
+- **My expectations were wrong:** 0.625 of seeds stand above it (I said under a quarter), and the reading is not void.
+- **A lean worth saying, inside the pass of mark 4':** songs with a bridge pass less (CVCVBC 0.33 of 12, VCVCBC 0.38 of
+  13, both under the 20 the mark counts), against VVVVV 0.85 of 210. The floor may favour songs with fewer kinds of
+  section. Not a mark; a thing to watch.
+- **Plainly:** of the six measures read on the yardstick today, this is the nearest: it keeps copies out, leaves form
+  free on made-up songs, and nearly tells a song from its own noise. It ranks nothing, as its authors say.
+- **The two seeds that stayed above the floor when shuffled** (recomputed by the same seeded steps; the output itself does
+  not list them, which my 18:38 post wrongly said it did): seed index 8 (GEN 16122070, VVVVV) and index 14
+  (GEN 16122109, VCVCVC), of 25 passing.

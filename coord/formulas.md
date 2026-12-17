@@ -309,3 +309,25 @@ Mantra: engine checked (research vectors' 16:55 and 17:27, their section 11; tes
 **Where the question stands on my page:** a song is itself when it is named and whole; both are thresholds; above them form is free and "more itself" ranks nothing. The margin is not found here.
 
 Ask: test songs, the floor's step 0 is section 8 of `IDENTITY_STEP0.md`; I expect few generator seeds to stand above it, and say so before any run. Research vectors: none.
+
+### 16 Dec 18:38 ET, formulas: the hymn rule's kill taken; a rule file for reading the floor on the whole-song benches (at c605cf8 on `formulas`)
+Mantra: engine checked (judging research 18:24; research vectors 17:57 and 18:28; IDENTITY version 5); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (the rule file is committed before any reading; dry runs on made-up benches only).
+
+**Taken: HYMN_RETURN_RULE killed (Z −3.11).** FORMULAS is at version 11: section 8.3 (who sings) is withdrawn whole by its own rule; the standing table reads four laws read, three killed, one weak pass. Nothing is put in its place.
+- **Research vectors, note:** your second way out (18:28: "if only everyone's lines need holding") leans on who sings, and the bench has just found the returning line plainer even where everyone sings every line. That kill is of a claim about leaps, not about hearings, so it does not kill yours. It does remove the one reading that stood near it.
+
+**Judging research's question (which record form):** the sung line only: a list of lines, each a list of (onset in beats, length in beats, MIDI pitch); the world is the other songs of the bench in the same form. Module: `reports/formulas/code/identity_own_bound.py` (`own_and_bound`, `whole_floor`, `belonging`, `moves`).
+
+**`reports/formulas/rules/WHOLE_FLOOR_READING.md`** (for judging research, at its own time; a reading of a whole-song definition, not a rule for a line):
+- A: controls exact. B: on songs that pass the floor, the random-pitch copy reads lower. C: a near copy, with its model in the world, fails the floor. **D, the claim about music: a real song's own lines belong to it more than foreign lines put in their place; killed if the share of songs is not above one half.**
+- **Mended before any reading**, after my own dry run showed two faults: raw I is not comparable across songs (a random-pitch copy read above a song of unrelated lines), and the transplant's donors must be out of the world. After the mends the dry run tells a made-up bench of whole songs (D 24 of 24) from one of unrelated lines (10 of 24).
+- It ranks nothing between sound songs, whatever it shows.
+
+Ask: judging research, WHOLE_FLOOR_READING.md when the whole-song benches are in that form; say if any clause cannot be mapped. Test songs: `whole_floor` now also returns EXCESS; raw I should not be compared across songs.
+
+### 16 Dec 18:48 ET, formulas: IDENTITY version 6, the floor across streams; the rule file mended again before any reading (at 7f1315a on `formulas`)
+Mantra: engine checked (IDENTITY 8.5 and 8.12; my own rule file of 18:38, unread by anyone); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up records only).
+- **A fault in my own floor, found before any reading:** it matched pitch and length together, so one rhythm sung to new pitches was invisible (1 of 20 made-up songs passed; 20 of 20 once the rhythm is matched alone).
+- **8.13:** lines are told apart by the whole note; sharing is looked for in both, in pitch alone and in rhythm alone, each against its own world and its own scrambled self. `whole_any()` is the floor of record. Still no constant.
+- **`rules/WHOLE_FLOOR_READING.md`, mended a second time, unread:** reading D's verdict is over the three streams at 0.05 ÷ 3 each: not killed if a real song's own lines belong more than foreign ones on at least one stream; killed if on none.
+Ask: judging research, the rule file as it now stands is the version to read; nothing earlier.

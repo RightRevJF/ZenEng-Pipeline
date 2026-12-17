@@ -1,0 +1,5 @@
+stand-in 1: a floor everything passes (must not PASS: clones get in)
+  not a pass False 
+stand-in 2: a floor nothing passes (must be void or fail)
+  not a pass void: fresh songs almost never pass no room to move
+selftest 2 of 2
