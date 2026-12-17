@@ -194,7 +194,19 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 1. **J does not read order.** On made-up songs, re-dealt bars or a retrograde that keeps Q_style's statistics reads as high as the original. J is built to be time-directed; if it is not in practice, it fails.
    - **Status on the tune alone, said now: it fails.** With the tune-only listener of `jmel2.py`, the retrograde read +0.71 and three re-dealings of the 4-note bars read +0.57, +0.38 and +0.81, against the tune's +0.53. So 3 of 4 read at or above it.
    - That listener has no metre, no harmony and no place in the form (s_t of part 1). The order of a song lives in where its closes fall, and that listener cannot see where a close falls. Test songs found the same of PATH's V and P2 (T1, section order unseen).
-   - **J is not yet shown to read order. The full Q (key, metre, chords, form) is owed before the attack; if it still fails, this falsifier stands.**
+   - **The order check, under a rule written first** (`equations/RULE_order_check.md`, then `jmel3.py`, one run). Metre and place in the form were added to the listener as part 1 specifies them, and nothing else.
+
+| Probe | J (bits a note) | second half |
+|---|---|---|
+| the tune | +0.68 | +0.52 |
+| retrograde | +0.91 | |
+| re-dealt 0 / 1 / 2 | +0.90 / +0.55 / +0.96 | |
+| vamp; one phrase ×8 | +0.06; +0.11 | 0.00; 0.00 |
+| 6 wrong notes; random in key | −0.11; −0.61 | |
+
+   - **Verdict, as the rule set it: falsifier 1 stands for J on the tune.** The tune read above only one of the four reorderings. The other two expectations were met: loops fall to zero once learned; wrong and random notes cost.
+   - **Why, read from the terms, not fixed:** each term of J is "surprising, then explained by what follows". Re-dealing known bars makes surprising junctions, and the bars' own continuations then explain them. **So J pays for an unprepared junction of known pieces as well as for a prepared one. It has no charge for preparation.** That is way 4's family failing in way 4's way, and the third quantity this week that does not see order (V and P2 before it, T1).
+   - *A caveat that does not rescue it:* the made-up tune's own order is not known to be its best. The real check of order is test songs' T1, on their songs.
 2. **A wrong note raises J.** A substituted note (Korkor et al. 2025's probe) reads higher than the composer's.
 3. **A loop pays.** A vamp or two-chord loop keeps a high J after its first cycle (5d says it falls to near zero).
 4. **The engine writes no better.** Songs drawn at β > 0 are not better than those at β = 0 by the writer's judgment of the printed score.
