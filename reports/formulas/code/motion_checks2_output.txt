@@ -1,0 +1,20 @@
+DERIVATION 6. Where the top of the best journey falls (0 = leaving, 1 = the return),
+by how dear speed is against distance (a = sqrt(gamma/mu) x journey length) and how fast tension is forgotten (lambda x journey length).
+
+  a (speed cheap ->) lam  0.0 lam  1.0 lam  2.0 lam  4.0 lam  8.0     (power-law memory)
+                 0.5     0.50     0.54     0.58     0.65     0.74         0.55
+                 1.0     0.50     0.55     0.59     0.66     0.75         0.56
+                 2.0     0.50     0.56     0.61     0.69     0.78         0.57
+                 4.0     0.50     0.60     0.67     0.75     0.83         0.63
+                 8.0     0.50     0.70     0.77     0.83     0.88         0.77
+                16.0     0.50     0.81     0.85     0.88     0.91         0.88
+                32.0     0.50     0.89     0.91     0.93     0.94         0.94
+
+The same journey's rise against its fall (a = 8, lambda = 4): top at 0.83; it rises for 0.83 of the journey and falls in 0.17; steepest rise 0.01, steepest fall 0.04 (per unit time, top = 0.003)
+its worth by the principle 0.00022; walked backwards -0.00009; a plain arch of the same cost 0.00010
+
+DERIVATION 7 (the journey of journeys). The memory is scale-free, k(u) proportional to u^(-1/2), so the law has no scale of its own:
+stretch time by c and the best journey is the same curve stretched (checked: tops at the same place).
+  journey  1 times as long: top at 0.792 of it
+  journey  4 times as long: top at 0.792 of it
+  journey 16 times as long: top at 0.792 of it
