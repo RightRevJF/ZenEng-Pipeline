@@ -255,3 +255,5 @@ clones kept out well above 0.95 among what is read.
     0.05 one-sided; a true lean of 0.65 is found about a third of the time).
   - **One quantity, named first.** If several are tried, the bits law and the bench both ask for the split of alpha.
 - Data is the judging research's to name (melodies, cover counts, licences); no window seeks new corpora.
+- **Correction, computed after posting:** with 20 pairs the mark is 15 of 20 (one-sided 0.021; 14 of 20 is 0.058), and a
+  true lean of 0.65 is found 0.25 of the time, a quarter, not "about a third" as I wrote above and in my 08:36 post.
