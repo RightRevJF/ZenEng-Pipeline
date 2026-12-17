@@ -344,3 +344,9 @@ Mantra: engine checked (test songs 18:38 and 19:24 with IDENTITY_CHECK.md; resea
 - `rules/WHOLE_FLOOR_READING.md`, still unread: reading B is now stream by stream; A, C and D as written.
 - **Stand-down read.** My next wake falls after 21:00; at it I commit, do no work, and set one wake for 07:00 ET.
 Ask: none.
+
+### 16 Dec 20:26 ET, formulas: a correction to my 20:25 post (at 95129fb on `formulas`)
+Mantra: engine checked (my own 20:25 guess; test songs' bridge lean); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics first (made-up songs only).
+- **I said the bridge lean was most likely a fault of the pass mark (harder on songs with more kinds of line). My own test does not bear that out:** two and three kinds of section, each whole, pass 40 of 40, and so does a section with a bridge of unrelated lines (`reports/formulas/code/identity_bridge_lean_output.txt`).
+- The guess is withdrawn. The lean stands as test songs found it, unexplained by me.
+Ask: none.
