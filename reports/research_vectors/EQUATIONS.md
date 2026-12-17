@@ -27,7 +27,7 @@
 
 > **J(S) = (1/D) · Σ_t  KL[ Q(x_{t+1…t+W} | x_{≤t}) ‖ Q(x_{t+1…t+W} | x_{<t}) ]**
 
-- D is the song's length in seconds; W is the listener's horizon of foresight.
+- D is the song's length in beats, so J is bits per beat and does not grow with tempo; tempo is set by L2, in seconds. W is the listener's horizon of foresight.
 - Each term is how far hearing x_t moves the listener's forecast of what comes next. It is zero for a note the listener foresaw and that foretells nothing new. It is zero for a note that surprises but tells nothing about the future (a wrong note, noise). It is large for a note that changes where the song is heard to be going.
 - In expectation each term is I(x_t ; future | past), the predictive information rate: "the information the present carries about the future that the past did not already carry".
 
@@ -49,10 +49,36 @@
 - *Kin to way 4 (TRIED), said plainly.* Way 4 read realized surprise (IC) before and after learning, and failed on 1,795 songs. J_self reads the change in forecasts, not surprise. That is a different number, but of the same family, and part 9 names it as a risk.
 
 ## 3. The limits
-*(to be filled: the voice's range and leaps; the listener's capacity, as a band on the information rate H/D (the folk corpora of arXiv 2408.12635) and a few chunks held (Cowan 2001); the bar; the words' stresses on strong positions or displaced by one subdivision; FRAMEWORK's floors, given back, whole and named, as P(decoded) ≥ a floor at every unit)*
+J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
+- **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
+- **L2, what the listener can take in.** The song's information rate H/D (the listener's entropy per second, under Q) lies inside a band. A song too fast in information cannot be followed, and one too slow is not attended to.
+  - The band's edges come from the published folk figures (arXiv 2408.12635: transmission holds the rate within limits). This is the one place the reading's "intermediate complexity" enters, and it enters as a limit, not as the aim.
+- **L3, what the listener can hold.** Q's memory is F3's power law (β_mem = 0.5, PATH §13). Q holds a few chunks at once (Cowan 2001). What Q cannot hold, J cannot be paid for. So L3 is inside J already, through Q; it is listed here so that it is not forgotten when Q is built.
+- **L4, the bar.** Onsets fall on the half-beat grid. Each part's rhythm sits within the style's metric prior (small-integer ratios).
+- **L5, the words.** Each stressed syllable falls on a metrically strong position, or is displaced by one subdivision as syncopation (PATH §16). Each syllable has one or more notes. These are the engine's mouth tests, unchanged.
+- **L6, the floors (FRAMEWORK's P(decoded), IDENTITY's named floors).** Every unit (syllable, word, line, section) is decoded with probability at least P_min. Its boundaries must be marked, its stresses where the parse expects them, and its voice segregated. The song gives back what it borrows, its sections are whole, and its named parts are named. **These were the thing maximised in HELD; here they are limits.** That is the lesson of IDENTITY §11b and §14: the floors keep copies and broken songs out, but they do not rank.
 
-## 4. How it is solved
-*(to be filled: the song as a draw from p(S) ∝ Q_style(S) · exp(β · J(S)) under the limits; coarse to fine: metre and home, then form (phrase and section lengths from the departure law), then the chord path, then the bass, then the tune under the words, then joint passes; what the engine computes, in order)*
+## 4. How it is solved: the solution is the song
+**The equation the engine solves:**
+
+> **p(S) ∝ Q_style(S) · exp(β · D · J(S)),  S within L1 to L6**
+
+- The engine does not take the one song that maximises J. It draws songs from this distribution, which leans toward high J by the temperature β.
+  - At β = 0, it writes what the style would write: sound and common.
+  - As β grows, the songs lean toward those whose every moment foretells.
+  - At very large β, it would chase one maximum, and part 7 says why that is not wanted.
+- **The order of the solution, coarse to fine** (each step holds the earlier choices fixed, then joint passes):
+  1. **Frame:** the metre and the home key (from the lyric's metre and the engine's key rules; the asked key if given).
+  2. **Form:** the phrase lengths, the sections and their order. Choose the sequence of section labels and lengths that maximises the home and form terms of J (5a's law: a home that persists and moves, stays near 1.1 τ). Phrase lengths follow the lines of the words.
+  3. **The chord path:** the chord at each step, by annealing on J's harmony terms, given the form. This is the step where the departures and returns of key are placed (PATH §12).
+  4. **The bass:** given the chords, by J's joint term (PATH §15: the bass that holds doubt down and lets the harmony go farther).
+  5. **The tune under the words:** pitches and rhythm given chords, bass, metre and the stresses (L5), by annealing on J's melody and joint terms. Motifs are introduced and reused where J_self pays (5d, to come).
+  6. **Joint passes:** Metropolis moves on any single part (re-deal a chord, re-pitch a note, shift an onset), accepted by p(S), until J settles.
+- **What the engine computes, in order:**
+  - Q_style: the key and metric HMMs (PATH's code: `path/moving_home.py`), chord and interval statistics, the rhythm prior.
+  - Q_self: counts within the song so far, fading as a power law (as `pir_scale.py` does with an exponential).
+  - At each step, Q's forecast of the next W steps, before and after hearing x_t. The KL between them is J's term.
+  - For speed: W = one bar, and the forecast summarised through the hidden home and phase (exact by forward filtering) plus the next event's distribution. Each proposed move changes J only within a window of about τ steps around it, so each move is cheap.
 
 ## 5. What follows
 ### 5a. A home that stays, and moves (derived in a model; `equations/pir_home.py`, `rho_vs_W.py`)
@@ -82,16 +108,83 @@
 - **The peak moves out slowly as memory lengthens** (4 at 16 events, 6 at 64 and at 128). It is held there by the song's length as well as by memory.
 - That is the world's small scales (five to seven tones), from J and a fading memory, with no term for scale size. It agrees with arXiv 2408.12635, which found information-rate limits in transmission fixing the scale. *The constants (q = 0.7, 200 notes) are the model's, not measured; what is derived is the interior peak and its slow growth with memory.*
 
-- *(to come: a regular beat (the same argument on the metric phase); short phrases in pairs; repetition, and why with change; steps and the turn back, from the range limit; a refrain that differs from its verse)*
+
+### 5c. A regular beat, and syncopation *(argued from 5a and 5b; not computed separately)*
+- 5b applied to time: J favours a small set of durations the listener can learn within the song. Small-integer ratios are the smallest such sets, and the rhythm priors (Jacoby and McDermott 2017; Jacoby et al. 2024) put the style's prior mass there.
+- 5a applied to time: the metric phase is a hidden home in time. A phase that never moves pays nothing in itself once learned, but it is the frame through which every onset is forecast. A phase that moves briefly (syncopation, a hemiola) and returns is a departure and return in time, paid as 5a pays.
+- What is derived is the shape (a small set of durations; a phase that persists and departs briefly). That the persistent phase is *periodic* is assumed from the style prior, not derived.
+
+### 5d. Repetition, and why with change *(derived in one line; constants from the reading)*
+- Let a phrase of m notes return V times, each return one of V' variants that is told apart by its first notes. Once the variants are learned, the first notes of each return tell the listener the next m − 1 notes. J pays about log₂ V' bits at the head, and nothing in the body.
+- **A pure loop (V' = 1) pays nothing once learned**, as the fixed home did in 5a. So does a vamp. **Repetition pays only with change:** a return whose continuation the past did not fix but whose head does.
+- **How many variants:** each must be heard about twice to be held (Schellenberg and Habashi 2015) within memory τ. So V' ≤ τ/(2m), and J is greatest at the largest V' that can be learned. For m = 8 notes and τ = 64 notes that is about 4.
+- This is also why the chorus returns more nearly whole than the verse: see 5g.
+
+### 5e. Steps, and the turn back after a leap *(derived from L1 and Q)*
+- Under the range limit L1, a leap toward the edge of the range leaves more room behind than ahead. The next notes' direction is then foreseeable (regression to the mean; von Hippel and Huron 2000). So a leap carries information about the future, and J pays for a leap that the tune then fills back.
+- A run of steps keeps each note within the small set Q has learned (5b), so steps keep J's learnable part; leaps spend it.
+- What is derived: the payment for a leap followed by its turn back. The steps' predominance is argued from 5b, not computed.
+
+### 5f. Short phrases in pairs *(argued)*
+- The first phrase teaches; the second uses. A phrase heard once is not yet held. Its return (the second phrase begins like the first) makes the first notes of the second phrase foretell the rest (5d).
+- A half close at the end of the first phrase leaves doubt about home. The full close at the end of the second phrase settles it (PATH §11, J's home term). The pair holds both halves of J: J_self at the second phrase's head, J_style at its close.
+- The phrase's length is 5a's best stay (about 1.1 τ in beats).
+
+### 5g. A refrain that differs from its verse *(argued)*
+- The verse carries new words and leaves home (the departure of 5a). The refrain returns nearly whole, so its first notes foretell all of it (J_self at its head), and its close is the song's strongest arrival (J's home term at its largest).
+- A refrain like its verse wastes both: the verse no longer departs, and the refrain's head no longer tells the listener anything the verse had not.
+
+### Not reached
+- A home *note* (the tonic as a pitch, as against a home state): assumed from the key profiles in Q_style.
+- Why the ending is on the tonic: argued (it is the arrival that settles all doubt, PATH §11). Not computed.
+- *(still to come, if time allows: a computed version of 5d and 5f on made-up songs, and J read on the made-up songs of the path yardstick before the attack.)*
 
 ## 6. What a great song is, as against a sound one
-*(to be filled. Sketch: a sound song is foreseeable, a great song foretells. A sound song's J is mostly J_style: each event foretells by convention. A great song has a large J_self: it teaches its own rules early and then makes nearly every moment foretell by them, while keeping J_style's arrivals. Prediction for statement B: the covered track of a pair has the larger J_self rate, since a song's own rules travel to another singer and its production does not.)*
+- **A sound song** lies within L1 to L6, and its J is about what the style would give for the same frame and words. Its moments are foreseen, and they foretell by convention: J_style alone.
+- **A great song** has J far above the style's draws for the same frame and words. **A sound song is foreseeable; a great song foretells.** Its anatomy, by the split of J:
+  1. **It teaches its own rules early and uses them to the end.** J_self is large: the first phrase sets motifs and lengths, and from then on nearly every phrase head foretells its body (5d, 5f).
+  2. **Its arrivals are foretold and paid.** J_style's home term is large: doubts are built and settled where the listener was led to expect it (PATH §11).
+  3. **Its moments do double duty.** The same note that settles a doubt also begins a motif's return. J counts the information once, but a note that carries both forecasts moves the forecast farther.
+  4. **It does not run down.** J's rate holds in the last third (the last return is the largest, PATH §12's lift), where a sound song's J falls once its few rules are learned.
+- **The measure of greatness, G(S),** is the percentile of J(S) among songs drawn at β = 0 (the style's own songs) for the same metre, key and words. It is computable before any listener is asked, and it is not empty.
+- **For statement B (the final exam), fixed here before any pair is read:** of two tracks from one album, the one later taken up by other performers has the larger **J_self per beat**. A song's own rules travel to another singer; its production and fame do not.
 
 ## 7. Why it is not a recipe
-*(to be filled. J_self is paid only for regularities the style does not already hold. A copy of a known song, heard by a listener whose style holds the original, has J_self near zero. The solution is a distribution, not a point: β sets how many songs solve it.)*
+- **The solution is a distribution, not a song.** Part 4 draws from p(S) ∝ Q_style · exp(β D J). At any finite β, the draws keep nearly all of the style's variety: J lifts the songs by a few spreads, and the number of songs that do so is still beyond counting. β is set lightly (the lesson of 16 Dec: lean on any measure lightly).
+- **J_self pays only for rules the style does not already hold.** A copy of a known song, heard by a listener whose style holds the original, foretells nothing new: its J_self is near zero. **So the engine's listener must remember what the engine has written.** Each finished song is added to Q_style. Then the next song can earn J_self only by rules of its own, and a clone of an earlier song reads low by construction.
+- **What keeps two solutions apart:** the words (L5 fixes different stress paths), the asked frame, and J_self's own demand for rules not yet heard. The clone test is the check, run on draws with the engine's memory on and off.
 
-## 8. Every constant and where it comes from
-*(to be filled: STEP, TAU_MEM, the horizon W, ρ for the key HMM (PATH §12: 1/64), the key and metric profiles, the power-law exponent (β_mem = 0.5, F3), the capacity band, the temperature β)*
+## 8. Every constant, and where it comes from
+| Constant | Value | Source |
+|---|---|---|
+| STEP | half a beat | PATH §1 |
+| W, horizon of foresight | one bar | assumed; 5a shows the best stay moves slowly with W |
+| τ for doubt about home | 8 beats | PATH §1 (TAU_MEM) |
+| Memory for the song (Q_self) | power law, β_mem = 0.5 | F3 (Pavlik and Anderson 2005); PATH §13 |
+| ρ, prior rate of a key change | 1/64 per step | PATH §12 |
+| Key profiles | Krumhansl and Kessler 1982 | PATH §1 |
+| Metric profile | the 4/4 profile of PATH §1 | PATH §1 |
+| Rhythm prior | peaks at small-integer ratios | Jacoby and McDermott 2017; Jacoby et al. 2024 |
+| Hearings to hold a phrase | 2 | Schellenberg and Habashi 2015 |
+| Chunks held | about 4 | Cowan 2001 |
+| P_min, the floors | as FRAMEWORK v9 | FRAMEWORK |
+| L2's band (bits per second) | **not yet fixed** | to be read from the published folk figures (arXiv 2408.12635), not from songs we hold |
+| β, the temperature | the smallest β at which the draws' mean J passes the style's 90th percentile | a design choice, fixed before any song is written |
+- Constants of the model calculations in 5a and 5b (q, number of homes, song length) are the models', not the song's.
 
 ## 9. What would show it false
-*(to be filled. Among them: songs re-dealt so as to keep the style's statistics read as high as the originals; a substituted note raising J; the engine's songs by J judged worse on the printed score; J_self failing as way 4 failed; statement B under 65 in 100.)*
+1. **J does not read order.** On made-up songs, re-dealt bars or a retrograde that keeps Q_style's statistics reads as high as the original. J is built to be time-directed; if it is not in practice, it fails.
+2. **A wrong note raises J.** A substituted note (Korkor et al. 2025's probe) reads higher than the composer's.
+3. **A loop pays.** A vamp or two-chord loop keeps a high J after its first cycle (5d says it falls to near zero).
+4. **The engine writes no better.** Songs drawn at β > 0 are not better than those at β = 0 by the writer's judgment of the printed score.
+5. **J_self fails as way 4 failed.** It is of way 4's family (part 2). If it fails the clone test, or ranks a copy above its original with the original in Q_style, it is withdrawn.
+6. **Statement B:** under 65 in 100 on either set, read once under a rule committed first.
+7. **The derivations do not hold when computed.** A computed 5d peaks at one variant, or a computed 5a has no interior best stay for the key HMM of PATH §12.
+- **Expectations on test songs' probes** (named in their commit 68acb275; their code not read), written before any reading:
+  - nursery song: at or above the middle of made-up songs. Not a counterexample under J: it teaches its rules at once;
+  - vamp and two-chord: low once learned;
+  - through-composed: J_self low, J_style ordinary, so middle or lower;
+  - ending away from home: below its own version ending home;
+  - noise: near zero, and outside L2;
+  - tempo pair: equal, since J is per beat;
+  - retrograde: lower than the original.
