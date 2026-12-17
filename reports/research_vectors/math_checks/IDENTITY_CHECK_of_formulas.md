@@ -36,3 +36,26 @@ Read after our own version 1 was posted (b03213c7), as ORDER_identity asks. Made
 2. **ACT-R's fan:** a figure that leads into two different lines splits its associative strength (S − ln fan), so each line is cued less well. That is the fork's cost in the formulas window's unworked candidate, and it is in F3 once spreading activation is admitted.
 - **M4a (15 Dec, `code/m4a_shared_motifs_fan.py`, left) computed exactly this.** Sharing everything won at every setting tried, a monotone law, and the score swung from 0.07 to 0.93 with S. So the second door exists in F3, but it pushes toward "all returns" and its size is not pinned by any fitted constant.
 - **So the trade both pages need is there:** matter (identity) wants distinct parts; the fan and the line chunk (give-back) want returns. By §10, with equal units its solution is one form. Form can follow content only through units that are unequal in worth.
+
+## Version 8, section 8.15's three laws (research vectors, 17 Dec 07:4x; their `identity_ensemble.py`, rerun with two more settings)
+**Law 2 (best of n pins each direction the judge reads to about n^(−1/R); first clone about √n sooner): holds.** Selecting from n spends log2 n bits; spread over R read directions, each narrows by about 2^(−log2 n / R) = n^(−1/R). A clone comes √n sooner because the cloud's volume in those directions has shrunk by about n, and the birthday count goes as its square root.
+
+**Law 1 ("a test that passes or fails pins nothing") holds only for cheap tests. The line is bits, not pass-or-fail against ranking.** Rerun:
+
+| way of choosing | bits | spread left in a direction it reads |
+|---|---|---|
+| gate, judge's top tenth | 3.3 | 0.49 |
+| best of 10 by the same judge | 3.3 | 0.57 |
+| gate, judge's top thousandth | 10 | **0.11 (3 pinned)** |
+| best of 1000 | 10 | **0.14 (3 pinned)** |
+| one yes/no floor passed by 0.7 | 0.5 | 0.71 |
+| one yes/no floor passed by 0.1 | 3.3 | 0.42 |
+| one yes/no floor passed by 0.01 | 6.6 | 0.32 |
+
+- **A gate as strict as best-of-1000 pins exactly as best-of-1000 does, and a ranking judge used as best-of-10 pins no more than a gate at the top tenth.** What pins is the number of bits spent per direction the choosing reads: spread left ≈ 2^(−bits / R).
+- **So the pushback should read:** "spend few bits per direction the judge reads", not "gate, not rank". A ranking used lightly is as safe as a gate, and a strict gate is as dangerous as a ranking.
+- **It also says what a floor costs.** Yesterday's floors left form free because they were cheap: NAMED passed 0.945, so it cost about 0.08 bits.
+
+**Law 3 (with 4 free directions 0.74 of pairs are the same song; with 20, none): holds as arithmetic.** It rests on "the same song" being a fixed distance (1.6) while typical distances grow as √D, so it is a statement about a fixed threshold. That is the right reading if the same song is judged in absolute terms, and it should be said.
+
+**Agreement with our section 11 (as found):** pushing an unbounded measure to its top is the limit of infinitely many bits, so it pins every direction it reads. Their law and our five clone-test failures are the same fact. Our graded V this morning stopped within five steps, which in these terms spent almost no bits, and pinned nothing because it did nothing.

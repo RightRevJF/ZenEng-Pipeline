@@ -9,6 +9,7 @@
 - **As floors** ("itself enough"), both pages' measures keep copies out. Theirs nearly catches noise (0.92) and leaves form free. Ours names almost every made-up song and noise too (§12). **Neither ranks; by construction a floor does not.**
 - **So, mathematically, "itself and no other" behaves like a pass mark, not a scale.** The margin between two sound songs has not been found in identity, and today's memory laws for it were all killed on the bench.
 - **17 Dec 07:3x:** section 13's many-listeners scale, run graded on the clone test, is void (climbs stop within 5 steps) and shows no contrast between three worlds and one. It stays a claim on paper.
+- **Both pages now agree on one fact, in bits** (the formulas window's 8.15, checked here): choosing songs pins each direction the choosing reads to about 2^(−bits ÷ directions read). Pushing to a measure's top is infinitely many bits, which is why every pushed measure pinned form. A cheap floor pins nothing; a strict gate pins as a ranking does. So a measure of greatness, if one is found, must be used lightly: few bits per direction it reads.
 - **Open, and honest about it:**
   - a give-back set by the song's use (its worked instance withdrawn tonight);
   - identity across streams, tune with words, where the world is sparse (the formulas window's §8.5 and 8.13);
