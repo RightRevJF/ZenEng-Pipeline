@@ -143,7 +143,22 @@ Take one journey: d jumps to depth D for a time L, then home for a time r; a is 
 - **The final lift.** The toy listener moves home by fifths, so a lift from C to D is heard as passing through G. The abrupt lift then reads more (2.13) than the lift prepared by A7 (2.00), which is wrong by any musician's account. A listener who knows the lift as a convention carries a direct move from C to D. That is the engine's schema discount (Window 19.10) in this language: **the listener's transition model is learned from a style, and p belongs to the style.** Not mended here.
 - **Key tracking is the toy's weak point:** brief flickers (one bar heard in G) create arrivals that are not there.
 
+## 13. Memory in F3's own terms: no time constant, so the return sets the scale (`path/powerlaw_journey.py`)
+- F3's memory (ACT-R) has no time constant: traces fall as a power of the time since, exponent β ≈ 0.5. Sections 5 and 11 used a leaky integrator with a time constant τ, a stand-in.
+- **With the power law, the only time scales left in a journey are its length L and the length of its return r.** So the best journey is a fixed multiple of its return, at every scale.
+- Computed (anticipation as the power-law memory of doubt; the loop's area per unit of time):
+  - β = 0.5: best L = 1.10 r;
+  - β = 0.3: 2.40 r;
+  - β = 0.7: 0.60 r.
+  - The same at r = 1 and r = 4, to the grid. A rough estimate, L ≈ r (1 − β) ÷ β, gives 1.00, 2.33 and 0.43.
+- **In words: with memory as F3 has it, the way out should be about as long as the way home.** A cadence that takes a beat closes a journey of about a beat; a retransition that takes two bars closes a journey of about two bars more.
+- **It joins section 12's retransition law.** The way home after a modulation must be long enough to re-home the listener (about log(δ/ρ)/δ), and the journey it closes should be about as long again. Neither law depends on the song's tempo or length: there is one shape at every size. The formulas window reaches the same scale-freedom by another road (their Derivation 7), and it is the writer's way 2 arrived at from the path.
+
+## 14. The lift, and style, as a statement (not worked)
+- The lift fails in section 12 because the toy listener's moves of home are a fixed table (fifths near, the rest far).
+- A listener who knows a style has learned that table. In a style where the final chorus often lifts a step, the move from C to D at that place is near, not far.
+- **So the pull back p, and the hazard ρ of home moving, belong to the style, not to the song.** That is the engine's schema discount (Window 19.10) said in this language: a move the style expects costs less doubt and is foreseen more.
+- It also says what "measured from the song's own home" cannot do alone. The home is the song's; the expectations about how homes move are the style's. **A path quantity read against the wrong style's table misreads the path.**
+
 ## 10. Next
-- A home that moves (modulation, the final lift), as a path on the space of keys.
-- The memory constants in seconds from F3, so τ is not a free choice.
-- Window 45's "together" set against PULL's "staggered", derived.
+- Done this afternoon: a home that moves (section 12), memory in F3's terms (13), together and staggered (11). Open: the lift, which needs a style's table of moves (14); the bass as its own part; words' stresses as onsets.
