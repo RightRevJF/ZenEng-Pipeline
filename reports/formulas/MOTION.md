@@ -20,7 +20,10 @@
 
 **The quantity.** P = of all the song spent on being away, the share its own returns pay back. It is of the whole path; it changes when the same material is walked in another order, or backwards, or under other chords, or in another rhythm; it is counted from the song's own home; it counts no returning material.
 
-**Read on test songs' path yardstick (made-up songs):** marks T1 to T9 are met. **T10 is failed, as I said it would be** (a scramble lowers P on half the made-up songs: a coin). The clone test (T11) is in section 6.
+**Read on test songs' path yardstick (made-up songs; section 6):**
+- **T1 to T9 are met:** order, backwards, harmony, rhythm, exactness, and no count of returns.
+- **T10 is failed, as I said it would be:** a scramble lowers P on half the made-up songs. A coin.
+- **The clone test, T11: four marks of five.** Pushed up P, songs do not gather: they keep their spread in intervals, rhythm, contour, range, chord motion, home-chord share and section order, and no one song attracts the rest. **It fails on one part, form:** every literal return dissolves, because P does not ask whether a line is the same line. I had expected the failure in the chords; I was wrong about where.
 
 **What is assumed, and it is a lot:** that tension is stored and leaks; that being far costs as the square; that a return is worth the square of what it pays; that one step counts alike on each of four ladders. Section 7.
 
@@ -30,7 +33,7 @@
 |---|---|---|
 | Module 9.12, Window 38 | The energy arc: a chorus lifts over its verse (×1.08 at the median). It separates nothing | A band on sections. Not a law of the path |
 | 749.17 (the intensity curve) | One curve for the song: the high point at 0.65 to 0.85, a short release, **each return above the one before** | Held as design. Derivation 4 gives "each return above the one before" from the mathematics |
-| The summit (Windows 93, 94) | The top note is reached early and returned to, not saved. The guess that it comes in the last third failed | A warning to this page: height is not saved for the end. Derivation 5 says a stream remembered long may leave early; I do not claim that is why |
+| The summit (Windows 94, 98) | The top note is reached early and returned to, not saved. The guess that it comes in the last third failed | A warning to this page: height is not saved for the end. Derivation 5 says a stream remembered long may leave early; I do not claim that is why |
 | Window 45 | Arousal climbs when the tune's peak, an unstable degree, harmonic tension and a heavy word fall together | Derivation 1 says the streams should rise together |
 | Window 90 | The writer's own overrides were of three kinds: a key word on a passing note; **sections out of order by height; a line that goes nowhere** | The last two are statements about the path. A line that goes nowhere stores nothing |
 | The turn (916) | A silence of two bars or more | Not derived here |
@@ -135,8 +138,10 @@ For every level L and every time r that the path comes back down through L, havi
 | T7 transposed, T8 a bar of silence | exact | **exact on every song** |
 | T9 not a count of returns | met | **met** (twins move it 0.76 as far as strangers; counts of returns explain 0.13 of it) |
 | **T10 a scramble lowers P on every song** | **a failure** | **failed: 0.50 of songs. A coin** |
-| T11 the clone test | a failure on some part | CLONE_PENDING |
+| T11 the clone test | a failure on some part (I named chord motion and home-chord share) | **four marks of five.** No collapse (ends 0.30 apart against 0.33 for seeds); no single attractor (0.01 near the medoid); many best answers; no template wins. **Mark 4 fails on form alone** (spread 0.0). Every other part keeps its spread: intervals 1.06, lengths 0.85, contours 1.00, range 0.88, notes a bar 1.10, **chord motion 1.35, home-chord share 1.03, chords a beat 1.03, section order 0.84** |
 
+- **T11, read plainly.** Yesterday five measures of matter were pushed and each drove songs to one form and gathered them. P, pushed, does not gather songs in tune, harmony, rhythm or the order of sections. That is what the order asked of a quantity counted from the song's own home. **But its lines stop returning:** the push edits each copy of a line by itself, and nothing in P holds two copies alike. The yardstick's form part reads only that (how many lines are distinct, how many return). So P says nothing for or against a literal return, and a maker that used it alone would lose them. Mark 4 stands failed.
+- **My expectation was wrong in its particulars.** I said the chords would narrow. They did not.
 - **T10's failure is the honest one to dwell on.** The made-up songs were not built to store and repay, so scrambling them does nothing to P on average. **Whether P falls when a good path is scrambled can only be seen on good paths.** That is a verification on real songs with chords, and the order says not yet.
 
 ## 7. What is assumed, borrowed and not known
@@ -152,6 +157,7 @@ For every level L and every time r that the path comes back down through L, havi
 - The parts leave home in no settled order (the signed area between streams has no settled sign).
 
 ## 9. Next
+0. What holds a line's copies alike, said as motion and not as a count (T11's one failure).
 1. **The journey of journeys:** P at the scale of sections, by Derivation 4, so that the order of closed sections is read.
 2. Speed and force: the path's motion, not only its place (work done against the pull home as the path moves outward).
 3. The bass as a fifth ladder.
@@ -159,7 +165,7 @@ For every level L and every time r that the path comes back down through L, havi
 
 ## Sources
 - From memory, not checked this turn: Cauchy and Schwarz's inequality; the power-law forgetting of ACT-R (Anderson; Pavlik and Anderson), as the FRAMEWORK borrows it.
-- From the repository: the paper's Windows 38, 45, 90, 93, 94, 177 to 181, Modules 8 and 9.12, fix 916, finding 749.17; TRIED.md; FORMULAS.md L5 and L6; test songs' PATH_YARDSTICK.md.
+- From the repository: the paper's Windows 38, 45, 90, 94, 98, 177 to 181, Modules 8 and 9.12, fix 916, finding 749.17; TRIED.md; FORMULAS.md L5 and L6; test songs' PATH_YARDSTICK.md.
 
 ## Amendments
-- 17 Dec 2026: first whole piece.
+- 17 Dec 2026: first whole piece. Read on the path yardstick the same afternoon: T1 to T9 met, T10 failed (expected), T11 four marks of five (fails on form alone; expected elsewhere). `code/motion_path_test_output.txt`.
