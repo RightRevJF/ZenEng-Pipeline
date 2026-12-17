@@ -1,0 +1,84 @@
+A. worth a unit of time at a given effort, for a path made of equal journeys (D units away, one home):
+   p     D=1    D=2    D=3    D=4    D=5    D=6    D=8    D=12   D=16   D=32    best D by the formula
+   1.0   0.586  0.602  0.586  0.565  0.544  0.525  0.492  0.442  0.407  0.324   0.0
+   1.1   0.595  0.639  0.638  0.627  0.613  0.598  0.571  0.527  0.493  0.411   0.5
+   1.2   0.605  0.678  0.695  0.695  0.690  0.681  0.663  0.628  0.599  0.521   1.4
+   1.3   0.614  0.719  0.757  0.771  0.776  0.776  0.769  0.748  0.726  0.660   3.0
+   1.4   0.624  0.763  0.824  0.856  0.874  0.884  0.892  0.891  0.881  0.837   6.6
+   1.5   0.634  0.810  0.898  0.950  0.983  1.007  1.036  1.061  1.069  1.061   15.8
+   1.7   0.654  0.912  1.064  1.169  1.246  1.306  1.395  1.506  1.574  1.705   282.3
+   2.0   0.686  1.089  1.374  1.596  1.777  1.930  2.180  2.545  2.812  3.472   none (ever longer)
+
+B. one scale, 32 units, the reading (worth a unit over effort a unit to the p/2):
+   path                      p=1.3    p=2.0
+   mirror of memory           0.665    3.447
+   ramp                       0.630    3.176
+   plateau                    0.578    2.782
+   late top (0.8)             0.534    2.461
+   arch                       0.453    1.913
+   leap out, step home        0.349    1.279
+   three rising arches        0.595    1.676
+   eight journeys of 4        0.757    1.374
+   comb                       0.601    0.686
+
+C. every scale at once, on a bare grid of 128 beats:
+   the solver's field: Q 1.169;  share of the worth by scale note 0.28, bar 0.28, line 0.28, section 0.16;  share of the effort 0.28, 0.28, 0.28, 0.16
+      bars (0-9): 8 8 8 5 | 8 8 8 5 | 8 8 8 6 | 5 5 6 3 | 6 6 7 4 | 6 7 7 4 | 7 7 7 4 | 4 4 4 2
+      beats of the first four bars: 6 8 8 8 | 6 8 8 8 | 6 8 8 9 | 3 6 6 6
+   blind climb, seed 1: Q 1.117;  share of the worth by scale note 0.27, bar 0.27, line 0.27, section 0.18;  share of the effort 0.27, 0.27, 0.27, 0.18
+      bars (0-9): 4 5 1 4 | 8 8 5 6 | 4 8 8 8 | 7 8 5 8 | 6 5 6 4 | 6 7 3 6 | 4 4 1 4 | 4 4 4 1
+      beats of the first four bars: 5 5 6 2 | 6 4 4 6 | 2 0 0 2 | 5 6 1 5
+   blind climb, seed 2: Q 1.126;  share of the worth by scale note 0.28, bar 0.28, line 0.26, section 0.18;  share of the effort 0.29, 0.28, 0.26, 0.17
+      bars (0-9): 4 5 1 4 | 8 5 8 6 | 5 7 7 7 | 8 8 8 4 | 6 7 3 6 | 2 5 5 5 | 6 2 6 6 | 2 3 4 1
+      beats of the first four bars: 5 5 2 5 | 5 6 6 2 | 2 2 0 0 | 2 5 5 5
+   blind climb, seed 3: Q 1.121;  share of the worth by scale note 0.29, bar 0.26, line 0.27, section 0.18;  share of the effort 0.30, 0.25, 0.27, 0.18
+      bars (0-9): 1 4 4 4 | 8 5 6 8 | 8 4 8 8 | 8 6 8 6 | 4 1 4 4 | 6 2 6 6 | 4 6 6 5 | 4 2 4 3
+      beats of the first four bars: 0 0 1 1 | 5 5 1 5 | 5 1 5 5 | 5 4 5 2
+   climbed on from the solver's field: Q 1.180;  share of the worth by scale note 0.28, bar 0.28, line 0.28, section 0.16;  share of the effort 0.28, 0.28, 0.28, 0.16
+      bars (0-9): 8 8 8 5 | 8 8 8 5 | 8 8 8 5 | 5 5 5 2 | 6 6 7 4 | 6 7 7 4 | 7 7 7 4 | 4 4 4 1
+      beats of the first four bars: 6 8 8 8 | 6 8 8 8 | 6 8 8 9 | 3 6 6 6
+
+D. What lowers Q, on a bare grid of 4 beats x 4 bars x 4 lines x 4 sections (Q; share of the field's Q):
+   1.225  1.00   the field: a journey at every scale, alike in size, each rising to its return
+   1.106  0.90   no journey of sections (the song as a whole goes nowhere)
+   1.106  0.90   no journey of lines within the section
+   1.106  0.90   no journey of bars within the line
+   0.745  0.61   journeys only inside the bar (nothing above the bar)
+   0.757  0.62   journeys only of sections (nothing below)
+   1.077  0.88   the sections' journey three times the size of the others
+   1.171  0.96   the journeys inside the bar a third the size of the others
+   1.046  0.85   every journey an even arch (top in the middle) instead of a rise to the return
+   0.837  0.68   the field walked backwards
+   0.718  0.59   the same values in a random order of beats
+   0.811  0.66   the same values, the bars in a random order
+
+E. Songs the solver writes (40), against the yardstick generator's songs (40):
+   the yardstick's gross damage to pitch                lowers Q on 1.00 of the written songs, 0.57 of the generator's
+   the yardstick's gross damage to length               lowers Q on 0.97 of the written songs, 0.47 of the generator's
+   the yardstick's gross damage to chord                lowers Q on 1.00 of the written songs, 0.55 of the generator's
+   the yardstick's gross damage to pitch+length+chord   lowers Q on 1.00 of the written songs, 0.57 of the generator's
+   sections shuffled                lowers Q on 0.57 of the written songs
+   lines shuffled inside sections   lowers Q on 1.00 of the written songs
+   walked backwards                 lowers Q on 1.00 of the written songs
+   two written songs of one order stand 0.108 apart by the yardstick's shape; two generator songs 0.262
+   part by part (written / generator): intervals 0.12/0.30, duration ratios 0.16/0.25, contours 0.35/0.39, form 0.19/0.24, range 0.11/0.05, notes a bar 0.06/0.14, chord motion 0.10/0.28, home-chord share 0.00/0.35, chords a beat 0.00/0.10, section order 0.00/0.52
+
+F. a(n) / (ln n)^((2-p)/2): what a journey of n units (n - 1 away, one home) is worth once the number of scales
+   that fit a song of given length is counted:
+   p      n=2    n=3    n=4    n=5    n=6    n=8    n=12   n=16 
+   1.1   0.702  0.613  0.551  0.506  0.471  0.420  0.356  0.317
+   1.2   0.700  0.653  0.610  0.575  0.546  0.501  0.442  0.403
+   1.3   0.698  0.696  0.675  0.653  0.633  0.598  0.548  0.512
+   1.4   0.697  0.742  0.747  0.742  0.733  0.714  0.679  0.651
+   1.5   0.695  0.791  0.827  0.843  0.850  0.852  0.842  0.828
+   1.7   0.691  0.899  1.013  1.088  1.142  1.214  1.294  1.338
+   The same, read directly on bare grids of one length (4096 units), a journey of n units at every scale (p = 1.3):
+      n =  2, 12 scales: Q 1.466;   the law of shares says 1.466
+      n =  4,  6 scales: Q 1.417;   the law of shares says 1.417
+      n =  8,  4 scales: Q 1.256;   the law of shares says 1.256
+      n = 16,  3 scales: Q 1.075;   the law of shares says 1.075
+      n = 64,  2 scales: Q 0.748;   the law of shares says 0.748
+
+G. The slope of the path's spectrum by octave bands (1/f would be -1; white noise 0):
+   the solver's field, 256 beats: -0.85;  written songs' paths: -0.65 (sd 0.04);  the generator's songs: -0.76 (sd 0.16);  white noise: 0.04
+   written notes against the field, beat by beat, one section, 20 songs: correlation 0.80 (sd 0.03)

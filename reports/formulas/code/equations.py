@@ -256,7 +256,7 @@ for _deg, _k in FIFTHS.items():
     BY_FIFTHS.setdefault(_k, []).append(_deg)
 
 
-def section_field(beats=4, bars=2, lines=4, step=1.0):
+def section_field(beats=4, bars=4, lines=4, step=1.0):
     """the field of one section, in ladder steps above its own lowest point: the three lower journeys, one on another"""
     N = beats * bars * lines
     T = np.tile(journey(beats, home_last=False), N // beats)
@@ -265,7 +265,7 @@ def section_field(beats=4, bars=2, lines=4, step=1.0):
     return step * (T - T.min())
 
 
-def write(order, seed, levels=None, key=0, beats=4, bars=2, lines=4, step=1.0):
+def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
     """order: the kinds of the sections in order, e.g. "ABABCB". A kind is written once and sung again as written
     (so that it is heard: the heard ladder). levels: steps a kind stands above the others (its chords and tune farther out).
     What is free, and drawn by seed: every length of note, which chord at a given distance, which note at a given distance."""

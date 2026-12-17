@@ -1,0 +1,62 @@
+
+4 sections, 15 orders, 8 songs each. Best ten and worst three (mean Q, sd):
+   0.945 0.018   A A A A
+   0.943 0.014   A A A B
+   0.938 0.012   A A B A
+   0.937 0.010   A A B B
+   0.936 0.010   A A B C
+   0.918 0.019   A B A A
+   0.916 0.015   A B A B
+   0.915 0.015   A B B A
+   0.915 0.021   A B A C
+   0.912 0.018   A B B C
+   0.904 0.022   A B B B
+   0.901 0.022   A B C B
+   0.901 0.025   A B C D
+   ... A A B A      stands 3 of 15 with 0.938
+   ... A B A B      stands 7 of 15 with 0.916
+   ... A B C D      stands 15 of 15 with 0.901
+   ... A A A A      stands 1 of 15 with 0.945
+   ... A B C A      stands 11 of 15 with 0.905
+   by the number of different sections: 1: 0.945, 2: 0.925, 3: 0.912, 4: 0.901
+
+5 sections, 52 orders, 8 songs each. Best ten and worst three (mean Q, sd):
+   0.937 0.019   A A A A A
+   0.936 0.014   A A A A B
+   0.935 0.014   A A A B A
+   0.935 0.011   A A A B B
+   0.932 0.013   A A B A A
+   0.931 0.010   A A B A B
+   0.931 0.011   A A B A C
+   0.931 0.010   A A B B A
+   0.930 0.011   A A B B B
+   0.930 0.011   A A B C A
+   0.903 0.024   A B C D C
+   0.903 0.023   A B C D B
+   0.901 0.024   A B C D D
+   ... A B A B A    stands 20 of 52 with 0.918
+   ... A A B A A    stands 5 of 52 with 0.932
+   ... A B A C A    stands 23 of 52 with 0.917
+   by the number of different sections: 1: 0.937, 2: 0.925, 3: 0.917, 4: 0.908, 5: 0.910
+
+6 sections, 203 orders, 8 songs each. Best ten and worst three (mean Q, sd):
+   0.929 0.014   A A B A A A
+   0.928 0.011   A A B A A B
+   0.926 0.024   A A A A A B
+   0.923 0.018   A B A A A A
+   0.923 0.019   A B A A A B
+   0.923 0.019   A B A A A C
+   0.923 0.017   A B B A A A
+   0.922 0.017   A B A B A A
+   0.922 0.017   A B A A B A
+   0.922 0.018   A B B A A B
+   0.908 0.030   A A A B C D
+   0.908 0.022   A B C D D D
+   0.907 0.040   A A A A A A
+   ... A B A B C B  stands 55 of 203 with 0.920
+   ... A A B A B A  stands 39 of 203 with 0.921
+   ... A B A C A D  stands 68 of 203 with 0.920
+   ... A B C D E F  stands 148 of 203 with 0.913
+   ... A B A B A B  stands 15 of 203 with 0.922
+   ... A A A A A A  stands 203 of 203 with 0.907
+   by the number of different sections: 1: 0.907, 2: 0.921, 3: 0.918, 4: 0.914, 5: 0.913, 6: 0.913
