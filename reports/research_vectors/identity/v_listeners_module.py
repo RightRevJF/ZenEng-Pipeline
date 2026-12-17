@@ -59,7 +59,8 @@ class Listener:
         for w in world:
             for u in set(d1._types(w)[0]): self.count[u] = self.count.get(u, 0) + 1
         self.cache = {}
-        self.h0 = sorted(self.held(w) for w in world)[150]
+        self.world_held = sorted(self.held(w) for w in world)   # kept for v_soft_module (added 20:4x; V unchanged)
+        self.h0 = self.world_held[150]
     def R(self, ts, D):
         key = (ts, D)
         if key not in self.cache: self.cache[key] = m1.recall(m1.activation_after(list(ts), D, 7, self.P), self.P)
