@@ -447,6 +447,16 @@ A maker with few free directions under a ranking judge writes one song. **Every 
   - **Agreement at chance buries it** for this maker: among its sound builds, nothing in the notes is preferred.
   - **Agreement above chance finds it,** and gives two things no formula has: its size (the most any law could ever explain) and the pairs every later law must be read on.
   - It needs no quantity written first, so it cannot fail by a wrong guess at the formula. That is how it differs from research vectors' album pairs, which test real songs and need the quantity; the two are complements.
+- **What it would cost** (`code/identity_ceiling_cost_output.txt`; hearers split in two halves, and for each pair one asks whether the halves' majorities agree; found four times in five at 0.05):
+
+| Share of hearers who lean the same way on a pair | 10 hearers | 20 hearers | 40 hearers |
+|---|---|---|---|
+| 0.60 | 346 pairs | 129 pairs | 38 pairs |
+| 0.65 | 77 | 32 | 12 |
+| 0.70 | 28 | 13 | 6 |
+| 0.80 | 8 | 5 | 4 |
+
+  - **So about thirty pairs and twenty hearers find a lean of two hearers in three, or bury it.** A lean as faint as 0.55 is out of reach (hundreds of pairs) and would matter little if found.
 - **Its limits.** It speaks only for what this maker can make: if every build is equally ordinary, agreement at chance buries nothing about great songs. And the engine's rendered sound will not serve as the performance (the writer's standing word on renderings).
 - **What I believe, kept apart:** two days of failed measures and one arithmetic law are not a proof that the notes hold no margin. They are a proof that we have not measured the thing a law would have to predict. This would measure it.
 
