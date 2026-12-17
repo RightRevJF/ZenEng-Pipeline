@@ -167,7 +167,7 @@ For every level L and every time r that the path comes back down through L, havi
 
 # Second piece (17 Dec): speed, and the journey of journeys
 
-*Derivations 6 and 7, checked in `code/motion_checks2.py`. The quantity read at every scale: `code/motion2.py`. Research vectors' page was read only after the first piece was posted; section 13 says where the two meet.*
+*Derivations 6 and 7, checked in `code/motion_checks2.py`. The quantity, corrected and read at every scale: `code/motion4.py` and `code/motion5.py`. Research vectors' page was read only after the first piece was posted; section 13 says where the two meet.*
 
 ## 10. Derivation 6. Speed: why the top comes before the return, and where
 
@@ -205,15 +205,64 @@ The first piece let the path drop home in no time. A voice cannot, and a chord c
 - This is the writer's second way ("the same order at every scale", Window 178) arrived at from the path. There it was a reading (an exponent, the same on every kept song). **Here it is a consequence, and it says what the order at each scale is: a rise toward a return, topping late.**
 - It rests on the memory being scale-free. If memory has a span, journeys have a best length (Derivation 3) and the scales are not alike.
 
-## 12. The quantity at every scale
-- **The limit of the first piece:** read note by note, P could not see the order of two sections that each end fully at home.
-- **The mend follows from Derivation 7, not from a patch.** Read the same quantity on the path seen coarsely: its mean distance from home over blocks of 1, 2, 4, 8 … bars, with the block as the unit of time. A section that dwells far from home is, at that scale, a place far from home; the song's large journey is the path of those dwellings.
-- **P = the mean of the readings over the scales** (notes; 1 bar; 2; 4; … while at least four blocks remain). Equal weight to each doubling.
-- Nothing asks whether any material returns.
+## 12. A fault in the first piece's quantity, found by my own check, and the account kept honestly
 
-**On the path yardstick (made-up songs; expectations in the module's head, committed at e33ff3b8 before the run):**
+**The check.** I asked each form of the quantity what path it likes best, by climbing it blindly from random starts (`code/motion_best_path*.py`). A quantity that is true to Derivation 1 should like a rise toward the return.
 
-YARD2_PENDING
+| Form | What counted as one return | The path it likes best | Verdict |
+|---|---|---|---|
+| **First piece** (`motion.py`) | a store above *every level* a fall passes | **a plateau:** out fast, sit far away, drop home at the end. A flat path read above a rise | wrong: contradicts Derivation 1 |
+| Second try | a store for every fall, counted from where it lands | **leap out, step home**, and bare spikes: the same tension paid again at every rung | wrong |
+| Third try | a store for every journey of the path's own tree of dips | **a comb:** every dip paid, the same tension paid at each level of nesting | wrong |
+| **Fourth** (`motion4.py`) | **one store; what is paid out leaves it** | **the mirror of memory:** a rise toward the return (reading 0.97 of a possible 1) | true to the derivations |
+
+**The fault, in one line: each of the first three paid the same tension more than once.** The first piece's quantity is withdrawn. Its yardstick reading (section 6) stands as read, of a quantity I no longer offer.
+
+**The account, kept honestly (a conservation law).**
+- While the path is away the store takes in its distance, and what it holds fades as memory fades.
+- **When the path comes down from X₁ to X₂ it pays out the share (1 − X₂/X₁) of all it holds, and keeps the rest.** Coming all the way home pays everything.
+- Reading = Σ (what each fall paid)² ÷ ( ∫X² dt × ∫₀ᵀ k² ). It lies between 0 and 1.
+
+| Made-up path | Reading |
+|---|---|
+| The mirror of memory (rise toward the return) | 0.97 |
+| A rise to the end, then home | 0.84 |
+| A plateau | 0.81 |
+| Three small journeys, each higher than the last | 0.62 |
+| Three small journeys, each lower | 0.59 |
+| A late top (0.8) with a short release | 0.22 |
+| A comb of dips | 0.22 |
+| An even arch | 0.11 |
+| Leap out, step home | 0.05 |
+
+- **What it says about coming home by steps.** A path that pays out a little at every rung is worth far less than one that pays at once (0.05 against 0.97): with worth as the square, many small payments do not add up to one large. **This is the square at work, and the square is assumed.** With a gentler worth (p between 1 and 2, Derivation 3) stepping home would cost less. I do not know p.
+- It also sets "late top, short release" low (0.22), below the plateau. Derivation 6 gave the late top from a cost on speed, and **this account has no cost on speed.** The two are not yet one quantity. Said as a fault.
+
+**Home is relative: the quantity at every scale.**
+- Derivation 7 says the law has no scale of its own. So it is read at every scale, **and at each scale home is where the larger journey stands:**
+  - the notes, each less the mean of its bar;
+  - each bar's mean, less the mean of the two bars that hold it; then 2 bars against 4; and so on;
+  - the longest blocks against the whole song's mean.
+- At each scale only the stretches above that home are journeys. The pieces at different scales do not overlap, so nothing is counted twice.
+- **P = the mean of the readings over the scales** (`code/motion5.py`).
+- This reads the order of sections even where each ends fully at home, which the first piece could not.
+
+**On the path yardstick (made-up songs; expectations in the module's head, committed at e07ca3fc before the run):**
+
+| Mark | Expected | Came out |
+|---|---|---|
+| T1 sections shuffled | reads differently, more than the first piece's 0.24 | **met: 0.71** of the spread between songs |
+| T2 lines shuffled, T3 backwards | read differently | **met:** 0.73, 0.99 |
+| T4 chords re-chosen, T5 every chord home | read differently | **met:** 0.88, 0.79 |
+| T6 rhythm re-dealt | reads differently | **met:** 0.42 |
+| T7 transposed, T8 a bar of silence | exact | **exact on every song** |
+| T9 not a count of returns | met | **met** (twins move it 0.87 as far as strangers; counts of returns explain 0.05 of it) |
+| **T10 a scramble lowers P on every song** | **a failure, near a coin** | **failed: 0.54 of songs** |
+| T11 the clone test | form fails; section order may narrow | **four marks of five. Fails on form alone** (0.05). Section order keeps 0.81 of its spread, chord motion 0.90, home-chord share 1.05, intervals 0.94, lengths 0.97, contours 1.00. No collapse, no single attractor, many best answers, no template |
+
+- **Against the first piece:** the order of sections now moves the reading three times as far (0.71 against 0.24), as Derivation 7 said it should once the path is read at the scale of sections.
+- **T10 still fails, and I still say it must on these songs.** A scramble of a made-up path is another made-up path.
+- **T11 fails on form alone, twice now.** P does not hold a line's copies alike. That work is the give-back's (the FRAMEWORK's first part, which the order leaves as it is). Nothing in the mathematics of motion that I have found asks a path to walk the same route twice.
 
 ## 13. Where this page and research vectors' meet and part (read after the first piece was posted)
 - **Different mathematics.** Theirs: a listener who is unsure where home is, and anticipates its return. Mine: a store that fills and leaks, a cost of distance and of speed.
@@ -229,5 +278,5 @@ YARD2_PENDING
 - From the repository: the paper's Windows 38, 45, 90, 94, 98, 177 to 181, Modules 8 and 9.12, fix 916, finding 749.17; TRIED.md; FORMULAS.md L5 and L6; test songs' PATH_YARDSTICK.md.
 
 ## Amendments
-- 17 Dec 2026: second piece. Derivation 6 (speed: the top falls between the middle and the return; an even arch only if nothing is forgotten), Derivation 7 (the law has no scale), the quantity read at every scale (`code/motion2.py`).
+- 17 Dec 2026: second piece. Derivation 6 (speed: the top falls between the middle and the return; an even arch only if nothing is forgotten), Derivation 7 (the law has no scale). **The first piece's quantity withdrawn:** my own check showed it likes a plateau, against Derivation 1, because it paid the same tension at every level; two more forms failed the same check; the fourth keeps one store and conserves it, and likes the mirror of memory. Read at every scale with a relative home (`code/motion5.py`).
 - 17 Dec 2026: first whole piece. Read on the path yardstick the same afternoon: T1 to T9 met, T10 failed (expected), T11 four marks of five (fails on form alone; expected elsewhere). `code/motion_path_test_output.txt`.
