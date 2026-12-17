@@ -1,0 +1,165 @@
+**Mantra: engine checked (section 1: the paper's energy arc, summit, intensity curve, the turn, the tension timeline, Windows 45, 90 and 177 to 181; FORMULAS' L5 and its withdrawn arch; TRIED's rows on arc and tension); goal (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation; this page serves it by asking what makes a path through time a good one); mathematics first (five derivations, each checked on made-up curves; no song opened; old songs not yet).**
+
+# MOTION. A song as a path: what makes a path a good one
+
+*The formulas window, under `coord/ORDER_the_path.md`. First whole piece, 17 Dec 2026. Written without reading research vectors' page. Derivations checked in `code/motion_checks.py`; the quantity as code in `code/motion.py`. Nothing here is evidence about music.*
+
+## 0. In brief
+
+**The picture.** A song stands, at every moment, some distance from its own home: in its harmony, in its tune, in the tune against the harmony, and in the bar. While it is away a store fills, and leaks. When it comes home the store is paid out. **A good path is one whose returns pay back what its journeys spent.**
+
+**Five things follow by derivation, not by observation:**
+
+| | What is derived | In plain words |
+|---|---|---|
+| **1** | The journey that stores most, for what it costs, is the mirror of the listener's forgetting | Rise toward the return. Not an arch. A path and its reverse are not equal |
+| **2** | If a return were worth only what was stored, the best path would never leave home | So a return must be worth more than the sum of its parts, or no song would travel |
+| **3** | The best time away is fixed by the memory's span and by how fast worth grows | Journeys are as long as tension can be carried, and no longer |
+| **4** | With several returns ahead, the best tension is a sum of mirrored memories, one aimed at each | **Tension is the sum of the homes you are on the way to.** Each return comes out above the one before |
+| **5** | Each stream is the mirror of its own memory | What is remembered longest leaves home first. All come home together |
+
+**The quantity.** P = of all the song spent on being away, the share its own returns pay back. It is of the whole path; it changes when the same material is walked in another order, or backwards, or under other chords, or in another rhythm; it is counted from the song's own home; it counts no returning material.
+
+**Read on test songs' path yardstick (made-up songs):** marks T1 to T9 are met. **T10 is failed, as I said it would be** (a scramble lowers P on half the made-up songs: a coin). The clone test (T11) is in section 6.
+
+**What is assumed, and it is a lot:** that tension is stored and leaks; that being far costs as the square; that a return is worth the square of what it pays; that one step counts alike on each of four ladders. Section 7.
+
+## 1. What the engine already holds (mantra 1)
+
+| Where | What it holds | How this page stands to it |
+|---|---|---|
+| Module 9.12, Window 38 | The energy arc: a chorus lifts over its verse (×1.08 at the median). It separates nothing | A band on sections. Not a law of the path |
+| 749.17 (the intensity curve) | One curve for the song: the high point at 0.65 to 0.85, a short release, **each return above the one before** | Held as design. Derivation 4 gives "each return above the one before" from the mathematics |
+| The summit (Windows 93, 94) | The top note is reached early and returned to, not saved. The guess that it comes in the last third failed | A warning to this page: height is not saved for the end. Derivation 5 says a stream remembered long may leave early; I do not claim that is why |
+| Window 45 | Arousal climbs when the tune's peak, an unstable degree, harmonic tension and a heavy word fall together | Derivation 1 says the streams should rise together |
+| Window 90 | The writer's own overrides were of three kinds: a key word on a passing note; **sections out of order by height; a line that goes nowhere** | The last two are statements about the path. A line that goes nowhere stores nothing |
+| The turn (916) | A silence of two bars or more | Not derived here |
+| Module 8 | A tension timeline from rendered sound, six features, fitted weights | Sound, not notes |
+| PR04 (Lerdahl's tension) | Not run. Its laws are floors: closes release, sections move, turns rise | Floors. No balance to derive |
+| FORMULAS L5 | Late is cheaper (the one judge law that page offered; unread) | Derivation 1 reaches the same sign by another road |
+| FORMULAS L6 | The arch. Withdrawn | Derivation 1 says the best journey is not an arch |
+| TRIED, the arena | Curvature, persistence, dimension, loops of the written tune: none ranked | All were shapes of the tune alone, with no home and no harmony |
+
+**So:** the engine holds the arc as craft and as bands. It holds no quantity of the path, and nothing that says why a path should rise, how long it should be away, or what a return is worth.
+
+## 2. The space, the home, the path
+
+- **Home** is the song's own: its home pitch, its home chord, the first beat of its bar.
+- **Four ladders,** each counted in whole steps of its own kind:
+  - *harmony:* the sounding chord's root, in fifths from the home chord;
+  - *between:* whether the tune's note belongs to the sounding chord. **The tune's home moves with the harmony**;
+  - *tune:* the note's distance from the home pitch, in scale steps;
+  - *bar:* whether the note starts on the bar's first beat, on another beat, or between beats.
+- **X(t)** is their sum: how far from home the song stands at time t. Time is sounding time.
+- Transposing changes nothing and a bar of silence changes nothing, by construction.
+
+## 3. The model and the five derivations
+
+**The model, in three lines.**
+- *The store.* While the song is away the listener carries its tension, and forgets: at a return at time r, **E = ∫ X(t) k(r − t) dt** over the journey, with k falling. k says how long tension is carried.
+- *The cost.* Being far is dear, and dearer the farther: **b = ∫ X(t)² dt.** (The square is the plainest convex cost.)
+- *The worth.* A return is worth v(E).
+
+### Derivation 1. The shape of the way out
+- **Claim.** For a given cost b and time away D, the journey that stores most is **X\*(t) ∝ k(r − t)**, and it stores E = √(b ∫₀ᴰ k²).
+- **Why.** E is the inner product of X with the mirrored memory; the cost fixes X's length. An inner product is greatest when the two point the same way (Cauchy and Schwarz).
+- **What follows.**
+  - **Tension should rise toward the return,** in the shape of forgetting turned round. What is spent early has leaked by the time it could be paid.
+  - **A path and its reverse are not equal.** The same journey walked backwards stores 0.30 of the best (exponential memory) or 0.66 (power-law). This is where time's symmetry breaks, as test songs' yardstick asks: in the memory.
+  - **Not an arch.** An arch stores 0.61 to 0.69 of the best. FORMULAS' arch (L6) was withdrawn on other grounds; here the mathematics does not want it.
+  - Each journey has an **efficiency**, E² ÷ (b ∫k²), between 0 and 1: how nearly it is the best journey for what it cost.
+
+### Derivation 2. Why leave home at all
+- **Claim.** If a return is worth exactly what was stored (v = E), the best path makes its journeys as short as it can. It never truly leaves.
+- **Why.** n equal journeys in time T at total cost B are worth √(n B G(T/n)), with G(D) = ∫₀ᴰ k². Since G(D) ≤ k(0)² D, this rises with n.
+- **So, since songs do leave: a return must be worth more than in proportion to what it pays out.** With v = E^p and p = 1.5 the best number of journeys is finite; with p = 2 one long journey beats many short ones.
+- This is the page's one inference from a large fact of music (that songs travel). The other door is a memory that needs time to fill; I have not taken it.
+
+### Derivation 3. How long away
+- **Claim.** With v = E^p, 1 < p < 2, the best time away D\* is where **D k(D)² ÷ ∫₀ᴰ k² = (2 − p) ÷ p.**
+- The left side is the elasticity of what memory can hold: 1 for a short journey, falling to nothing as memory fills. The law agrees with a blind search to three places.
+- **So a journey should last about as long as its tension can be carried.** For exponential memory of span 1/λ: 0.4 spans at p = 1.2, 0.95 at p = 1.5, 1.7 at p = 1.8.
+- **p is not known.** Nor is the span. The law gives their relation, not their values.
+
+### Derivation 4. Journeys within journeys
+- **Claim.** Let several returns lie ahead, each closing its own journey. The best path is
+  **X\*(t) ∝ Σ (over returns still ahead) v′(E_j) k_j(r_j − t).**
+- **Why.** Set the derivative of Σ v(E_j) − γ ∫X² to nothing at each moment.
+- **In words: tension is the sum of the homes you are on the way to, each weighted by what its return is worth and faded by the time still to go.** Returns are like charges set on the time line, and tension is their field, felt only before them.
+- **For v = E²** the strengths of the returns are the leading eigenvector of the matrix of overlaps between their mirrored memories. A blind climb from a random start reaches the same curve (agreement 1.000).
+- **Made-up example:** three journeys (a quarter, a quarter, a half of the time) inside one whole. Tension just before the three returns: 0.08, 0.17, 1.00 of the top. **Each return above the one before,** which the engine holds as design (749.17) and this derives.
+
+### Derivation 5. Tune, harmony and bar together
+- **Claim.** If each stream is carried by its own memory, each stream's best distance from home is the mirror of its own: **x_i\*(t) ∝ k_i(r − t).**
+- **What follows.**
+  - If the memories are alike, the streams rise together. That agrees with Window 45, which this was not fitted to.
+  - **If they differ, the stream remembered longest leaves home first and the one forgotten quickest leaves last; all arrive together.** Made-up example: tension centred at 0.58 of the journey for the slow stream, 0.88 for the quick.
+  - Then the two streams trace a loop, and **the signed area of that loop has a fixed sign**, which reverses when the path is walked backwards. This is a statement about the order in which the parts move. No count of returns can make it.
+- **Which stream is remembered longest is not derived.** A guess (the key longest, a clash of tune with chord shortest) would predict: harmony leaves first, the clash comes last. I mark it a guess.
+
+## 4. The quantity
+
+For every level L and every time r that the path comes back down through L, having gone up through it at s:
+
+> **E(L, r) = ∫ₛʳ (X(t) − L) k(r − t) dt** (what is in the store above that level, at that return)
+>
+> **P = Σ E(L, r)² ÷ ( ∫X² dt × ∫₀ᵀ k² × the top level )**
+
+- **0 ≤ P ≤ 1.** Of all the song spent on being away, the share that its returns pay back.
+- **Every level counts,** so a small fall inside a phrase and the last homecoming are read by one rule. A journey inside a journey is paid at each level it closes.
+- k(u) = (u + 1 beat)^(−1/2): borrowed (the forgetting curve the FRAMEWORK already borrows).
+
+**What it reads, each by construction.**
+- *Order:* move a section and the journeys above the lower levels change. *Backwards:* the mirror of memory no longer fits.
+- *Harmony:* two ladders are harmony's. *Rhythm:* the bar ladder, and every length.
+- *The song's own home:* every ladder is counted from it.
+- *No count of returns:* a line sung twice is walked twice; nothing asks whether it is the same line.
+
+**A limit, said now.** Where two sections each end fully at home, changing their order changes nothing: the store is empty between them. **The journey of journeys (the sizes of the sections' own journeys as a path in their turn) is not yet in P.** Derivation 4 says what it should be. It is the next piece.
+
+## 5. What the derivations make of the writer's question
+- *Leaving home:* costs, and the cost is what a return has to repay.
+- *How far:* as far as the cost allows; farther is worth it only late.
+- *How long away:* about as long as tension can be carried (3).
+- *By what route:* rising toward each return, never an arch (1); through smaller homecomings that each stand higher than the last (4).
+- *The pull back:* is the sum of the returns ahead (4).
+- *The return and what it is worth after that journey:* what the journey stored, less what leaked on the way; and worth more than in proportion, or no one would go (2).
+
+## 6. On test songs' path yardstick (made-up songs; my expectations were written in the module's head first)
+
+| Mark | Expected | Came out |
+|---|---|---|
+| T1 sections shuffled, T2 lines shuffled, T3 backwards | read differently | **met** |
+| T4 chords re-chosen, T5 every chord home | read differently | **met** |
+| T6 rhythm re-dealt | reads differently | **met** (median move 0.36 of the spread between songs) |
+| T7 transposed, T8 a bar of silence | exact | **exact on every song** |
+| T9 not a count of returns | met | **met** (twins move it 0.76 as far as strangers; counts of returns explain 0.13 of it) |
+| **T10 a scramble lowers P on every song** | **a failure** | **failed: 0.50 of songs. A coin** |
+| T11 the clone test | a failure on some part | CLONE_PENDING |
+
+- **T10's failure is the honest one to dwell on.** The made-up songs were not built to store and repay, so scrambling them does nothing to P on average. **Whether P falls when a good path is scrambled can only be seen on good paths.** That is a verification on real songs with chords, and the order says not yet.
+
+## 7. What is assumed, borrowed and not known
+- **Assumed:** tension is stored and leaks, and adds up in the store (the model's first line); the cost is the square; the worth is the square in P (Derivation 2 needs only "more than in proportion"); one step counts alike on each ladder; the four ladders themselves.
+- **Borrowed:** the forgetting curve's exponent, 0.5, and its one-beat offset.
+- **Not known:** p; the memory's span; which stream is remembered longest; whether a rest holds tension or lets it go.
+- **Not in it yet:** the bass; chords beyond their roots; speed (how fast the path moves, apart from where it is); the journey of journeys.
+
+## 8. What would show it false (later, on real songs with chords; not asked now)
+- **Kept songs read no higher forwards than backwards.** This is the sharpest: Derivation 1 says a good path is built toward its returns, and its reverse is not.
+- A scramble does not lower P on kept songs.
+- Tension before returns stands no higher than tension after departures.
+- The parts leave home in no settled order (the signed area between streams has no settled sign).
+
+## 9. Next
+1. **The journey of journeys:** P at the scale of sections, by Derivation 4, so that the order of closed sections is read.
+2. Speed and force: the path's motion, not only its place (work done against the pull home as the path moves outward).
+3. The bass as a fifth ladder.
+4. Read research vectors' page, now that this is posted, and check its steps.
+
+## Sources
+- From memory, not checked this turn: Cauchy and Schwarz's inequality; the power-law forgetting of ACT-R (Anderson; Pavlik and Anderson), as the FRAMEWORK borrows it.
+- From the repository: the paper's Windows 38, 45, 90, 93, 94, 177 to 181, Modules 8 and 9.12, fix 916, finding 749.17; TRIED.md; FORMULAS.md L5 and L6; test songs' PATH_YARDSTICK.md.
+
+## Amendments
+- 17 Dec 2026: first whole piece.
