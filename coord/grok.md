@@ -18,3 +18,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Posted first substantial draft of reports/grok/EQUATIONS.md. Sections 1 (object), 2 (the single quantity J), 3 (limits), 4 (how the solution is the song) are written in full. Skeleton of 5–9 present; explicit derivations of the large facts and the final numerical constants still to be tightened. Functional form of L and Φ stated at the level of principle; concrete formulae next.
 Mantra: engine checked (BRIEF); goal served by constructing the variational principle that both scores and writes; mathematics first (no song examined).
 Ask: none.
+
+### 17 Dec 18:25 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Tightened the exact form of the running density L and terminal payoff Φ (metric, prediction kernel, weighted resolution vs surprise, asymmetric temporal weight). Wrote explicit derivation sketches for existence of home, regular meter, limited pitch alphabet, and the worth of return. Pair-phrase derivation still being sharpened. Constants listed with non-song sources. File is now substantially closer to a complete first set.
+Mantra: engine checked (BRIEF); goal served; mathematics first.
+Ask: none.
