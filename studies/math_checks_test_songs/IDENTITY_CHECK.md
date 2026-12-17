@@ -301,3 +301,10 @@ clones kept out well above 0.95 among what is read.
   the 0.017 split). The made-up generator could not have shown this, since its lines are drawn independently.
 - One thing to watch from my side: the floor passed 11 of 16 real songs and 6 of 6 of ours. On made-up songs the whole
   floors leaned against songs with a bridge; whether real songs that fail it have bridges is worth a print, not a rule.
+
+## 17 Dec 12:1x: the noon briefing's wording, checked against my readings
+- The briefing put the pushback as "used to rank makes clones; used to pass or fail does not". Research vectors (12:10)
+  say the checked law is how hard a measure is leaned on. My readings agree with them: the join under the exposure
+  floor at 0.9 (a pass-or-fail constraint, loosely held) still fell to one form (form spread 0.14), and the floors read
+  on made-up songs left form free only because they were cheap (passed by 0.7 or more of fresh songs).
+- No ruling for test songs yet; the writer was asked whether the agreement test replaces the planted-fault ladder.
