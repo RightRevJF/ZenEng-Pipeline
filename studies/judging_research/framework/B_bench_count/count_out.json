@@ -1,0 +1,77 @@
+{
+ "songs": 5901,
+ "covered": 2343,
+ "never": 3514,
+ "on_mumu_album": 770,
+ "on_msdi_album": 216,
+ "mumu_albums_touched": 637,
+ "msdi_albums_touched": 204,
+ "mumu_all": {
+  "all": {
+   "albums_with_pair": 27,
+   "disjoint_pairs": 29,
+   "artists": 27
+  },
+  "like": {
+   "albums_with_pair": 26,
+   "disjoint_pairs": 28,
+   "artists": 26
+  },
+  "wide": {
+   "albums_with_pair": 15,
+   "disjoint_pairs": 17,
+   "artists": 15
+  }
+ },
+ "mumu_clean": {
+  "all": {
+   "albums_with_pair": 21,
+   "disjoint_pairs": 21,
+   "artists": 21
+  },
+  "like": {
+   "albums_with_pair": 20,
+   "disjoint_pairs": 20,
+   "artists": 20
+  },
+  "wide": {
+   "albums_with_pair": 11,
+   "disjoint_pairs": 11,
+   "artists": 11
+  }
+ },
+ "msdi_unchecked": {
+  "all": {
+   "albums_with_pair": 1,
+   "disjoint_pairs": 1,
+   "artists": 1
+  },
+  "like": {
+   "albums_with_pair": 1,
+   "disjoint_pairs": 1,
+   "artists": 1
+  },
+  "wide": {
+   "albums_with_pair": 0,
+   "disjoint_pairs": 0,
+   "artists": 0
+  }
+ },
+ "both_clean_or_msdi": {
+  "all": {
+   "albums_with_pair": 22,
+   "disjoint_pairs": 22,
+   "artists": 22
+  },
+  "like": {
+   "albums_with_pair": 21,
+   "disjoint_pairs": 21,
+   "artists": 21
+  },
+  "wide": {
+   "albums_with_pair": 11,
+   "disjoint_pairs": 11,
+   "artists": 11
+  }
+ }
+}

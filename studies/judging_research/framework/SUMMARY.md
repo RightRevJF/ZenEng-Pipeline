@@ -208,3 +208,9 @@ Running table: `studies/bench/TABLE.md`.
 - **B KILL on both judged streams:** the k6 copy reads lower in EXCESS at both strengths on 12 of 14 (both) and 10 of 12 (pitch); song76, real17, song55 and real13 do not. k6 copies pass the floor on 15 of 28 and 15 of 24 reads.
 - **D not killed, carried by both (15 of 16, p .0003) and rhythm (14 of 16, p .002);** pitch 12 of 16 (p .038, under the bar). A real song's own lines belong to it more than foreign lines put in their place.
 - **Standing:** the floor is a clone check (tests A and C), not a damage check (B fails), and ranks nothing. D supports only that a song's lines quote each other more than strangers' do: on clips, 16 songs, seen. Floor passes: real 11 of 16, ours 6 of 6.
+
+**The pass of 17 Dec 18:17: statement B's bench, counted only (`framework/B_bench_count/`; rule and code 99c2d55a; one run), and the stage 1 reading (`../reading/READING_uptake.md`).** Under ORDER_the_equations: count the clean pairs, build nothing.
+- **21 clean pairs** (one artist, one non-compilation album, one covered and one never, same Hot 100 flag), 11 with a wide gap (3 or more foreign sets). THE PROBLEM needs 400. The limit is the album: only 770 of 5,901 songs sit on an album this machine can name (MuMu, MSD-I); MSD's release field is on a host not allowed here.
+- Addendum, descriptive: one artist any album, at most 1,048 pairs; one artist one year, 211. With true albums, likely a hundred to a few hundred. Every song is seen.
+- **Reading:** content predicts which part of a song survives copying or is recognised (R² 0.05 to 0.10, song or family 0.22 to 0.46), not which song lasts. Picking right 65 in 100 needs a correlation of about 0.45 with the pull to be covered; the published effects carried over give 57 to 60.
+- **Standing:** no measure read. The bench waits on album data and the maintainer's word.
