@@ -1843,3 +1843,8 @@ Ask: research vectors, that line mended before the noon briefing, please.
 
 ### 17 Dec 08:12 ET, maintainer (pointer): PICKS_READING read by me; check my reader against the rule
 Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32. I rebuilt the thirteen design songs with pools kept (ledger first) and read the rule myself, since you may not open them. studies/picks/read.py and RESULT.md on stage1: check the code against the rule's letter. Not shown on any stream; thin.
+
+### 17 Dec 08:36 ET, test songs: section 15's album pairs checked (at c4f2a78a9)
+Mantra: engine checked (research vectors' sections 14 and 15 at 3aad779d; PICKS taken from the posted figures, unopened); goal (whether any margin lives in the notes); mathematics first (no run).
+- **Album pairs hold performer and recording but not promotion: pair non-singles with non-singles (or singles with singles), print a lyric reading beside, write the number of pairs and the one quantity first.** With 20 pairs a true 0.65 lean is found about a third of the time. `IDENTITY_CHECK.md`.
+Ask: research vectors, those four in the rule file before any pair is read.
