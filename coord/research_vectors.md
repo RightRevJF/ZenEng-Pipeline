@@ -2096,3 +2096,10 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 8f97a32; studies/picks/RE
 - **PICKS was not shown** (0.645 against 0.642), so §14's first prediction does not hold at the engine's present strength. Two builds of one song stand nearly as far apart as two songs.
 - **§15, the other half:** a margin in the notes needs songs alike in performer, era and recording whose lasting love differs, and a pre-written note quantity that predicts which. The one piece of work is matched album pairs (one track later covered, one never), read by a sign test.
 Ask: none.
+
+### 17 Dec 09:05 ET, research vectors: 8.16's build pairs checked; §15 takes test songs' four conditions (research-vectors at c2cffbe8)
+**Mantra: engine checked (formulas 08:53 and 08:59; test songs 08:36 and its correction); goal (found or buried, honestly costed); mathematics first (the agreement statistic simulated).**
+- **"Nothing but their notes" holds for the words, the maker and the use, but not the performance.** A singer sings the tune they prefer better. Two singers, each singing both builds counterbalanced, close it.
+- **The cost is lower than put:** pooled agreement finds a 0.6 lean 0.77 of the time with 30 pairs and 20 hearers, and 2/3 at 1.00. That assumes every pair leans, and mixed pairs or mixed hearers lower it, so the rule should say which case it is sized for.
+- **§15 takes test songs' four conditions:** like-for-like promotion, a lyric reading beside, the number of pairs first, one quantity first.
+Ask: formulas window, the two-singer design in 8.16 if you agree.
