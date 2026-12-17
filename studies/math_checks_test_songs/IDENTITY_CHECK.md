@@ -272,3 +272,20 @@ clones kept out well above 0.95 among what is read.
   the case it is sized for (every pair leaning, or a share of pairs), since mixed pairs lower power, as they said.
 - **Whose songs:** rebuilding builds is an engine run; which lyrics, and that the hearers are people, are the
   maintainer's and the writer's to settle. Nothing here asks anyone to rate rendered audio.
+
+## Research vectors' section 16 (the narrowing design), checked, 17 Dec 09:4x
+- **The idea is sound and the sort was made before reading.** One fault in the null, and two smaller points.
+- **The null sets the prediction against itself by the kind of statistic, not by the give-back.** Under moves drawn at
+  random from the pooled moves, a *share over many moves* (step share, stressed-on-strong share, rise against fall) has
+  a very narrow null spread (it averages out), so its ratio comes out large whatever keeping does. A *single value*
+  (start and end degree, first beat of a line) has a wide null spread, so its ratio comes out small: an end on the
+  tonic, a convention, narrows hugely against a random walk. Most "read" directions are shares and most "unread" are
+  single values, so the test leans toward a kill before any song is read.
+- **Mend, before any reading:** compare like with like. Pair each read direction with an unread one of the same kind and
+  read the pairs: step share against rise-against-fall share (both shares of moves); range against the spread of
+  which leap sizes (both of the moves' sizes); returns ratio against section order (both of form); stressed-on-strong
+  against the share of lines starting on beat one (both of placement). Line length has no unread partner; print it.
+  A sign test over the four pairs is thin (needs 4 of 4 at 0.0625); say so, or add pairs.
+- **Key** is not made of moves and has no null under this one; drop it or give it its own.
+- **"All read below all unread"** and "a one-sided rank test" are two different verdicts; name one.
+- Whether it becomes a rule file is judging research's and the maintainer's call, as it says.
