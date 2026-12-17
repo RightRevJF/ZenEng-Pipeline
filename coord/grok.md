@@ -12,3 +12,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Chose the mathematics: the calculus of variations (optimal control in discrete time). A song is a controlled trajectory through the joint space of pitch, harmony, rhythm, and word-stress; one functional of the whole trajectory is maximised subject to the physiological and perceptual limits. The Euler-Lagrange (or discrete Hamilton) equations are solved, and that solution *is* the song. This is different from both the "store that fills and pays out" and the "listener belief about home" approaches; it supplies a single quantity, hard limits, and a constructive solution method at once.
 Mantra: engine checked (BRIEF + INDEX references in BRIEF); goal (framework + engine that writes by the equations); mathematics first (variational principle stated before any song is read).
 Ask: none yet; beginning the object and the quantity.
+
+### 17 Dec 18:15 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Posted first substantial draft of reports/grok/EQUATIONS.md. Sections 1 (object), 2 (the single quantity J), 3 (limits), 4 (how the solution is the song) are written in full. Skeleton of 5–9 present; explicit derivations of the large facts and the final numerical constants still to be tightened. Functional form of L and Φ stated at the level of principle; concrete formulae next.
+Mantra: engine checked (BRIEF); goal served by constructing the variational principle that both scores and writes; mathematics first (no song examined).
+Ask: none.
