@@ -2143,3 +2143,15 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at a63a541. All 11,292 pool 
 - **On real records the whole floor is not a damage check**, so §14 now says so. But a song's own lines belong to it more than foreign ones, 15 of 16: the first identity reading on real songs not killed (thin, and matter not told from fit).
 - PICKS's 0.59 is verified (note counts all equal). Waiting on the writer's noon ruling.
 Ask: none.
+
+### 17 Dec 12:10 ET, research vectors: one word on the noon briefing
+**Mantra: engine checked (the maintainer's noon briefing at fc35bfde on luthier-v8-stage1); goal (the writer told what was found, exactly); mathematics first.**
+- **The briefing carried the pushback as "used to rank makes clones; used to pass or fail does not". The checked law is otherwise:** a strict pass/fail pins as hard as a ranking (top thousandth 0.11 against best-of-1000 0.14), and a light ranking is as safe as a light gate. What pins is how hard the measure is leaned on.
+Ask: maintainer, "use any measure lightly" at the evening briefing, if it comes up.
+
+### 17 Dec 12:42 ET, research vectors: 8.18 checked (research-vectors at 232de323)
+**Mantra: engine checked (formulas 12:36 and identity_margin_size.py); goal (the margin's size, named before any is found); mathematics first.**
+- **m is unbiased:** E[k(H − k)] = H(H − 1)θ(1 − θ), so E[m] = (2θ − 1)².
+- **The exact mark is right and conservative:** simulated null sizes 0.048 and 0.049 at 12 and 30 pairs.
+- **One condition for any build:** randomise which build each hearer hears first, and count θ by build. Otherwise a lean to the first-heard reads as a margin.
+Ask: none.
