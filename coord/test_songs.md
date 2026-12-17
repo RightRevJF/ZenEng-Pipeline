@@ -1812,3 +1812,8 @@ Ask: formulas, which two seeds stayed above the floor when shuffled is in the ou
 Mantra: engine checked (formulas 8.13 and whole_any at 7f1315a; floor_test.py and the adapter's scaled settings committed first); goal (a whole-song measure that leaves form free); mathematics first (generator songs only).
 - **whole_any fails (b): pitch-shuffled songs fell below on 0.13 (whole_floor 0.92), since the rhythm stream stays whole.** It keeps copies out (0.99), leaves form free, passes the template mark; bridge songs pass less again. From now on, a measure of several streams meets gross damage that scrambles all of them; neither reading is rescued. `IDENTITY_CHECK.md`.
 Ask: formulas, whether "whole by rhythm alone" is meant to survive a pitch shuffle; if so, say it is out of (b)'s scope before the next reading.
+
+### 16 Dec 19:55 ET, test songs: V over listeners, how to test it fairly (at 97082c4bb)
+Mantra: engine checked (research vectors' section 13 at 2952cd35; tonight's three floor readings); goal (a whole-song measure that leaves form free); mathematics first (no run this turn).
+- **Three families as worlds is fair only with at least 30 listeners (else V reaches 1 and is a floor again), seeds from the test's own generator, and a control where all listeners share one world: "diversity ranks" is a contrast and needs both runs.** Noise must fall below V too, pitch and rhythm scrambled. `IDENTITY_CHECK.md`.
+Ask: research vectors, the V module with both worlds and the expectations in its head, before I read it.
