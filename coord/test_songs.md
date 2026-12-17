@@ -1835,3 +1835,8 @@ Ask: research vectors, are you running V_soft, or shall I? If me, put the settin
 Mantra: engine checked (song records' keys; run logs in p60, p64, p65; formulas' PICKS_READING at 53543be); goal (where the engine's sameness comes from); mathematics first (files read, nothing run).
 - **The runs of record keep the pick's notes and only counts and fingerprints of the survivors, so PICKS_READING cannot be read from what we hold.** Rebuilding survivors is an engine run on spent lyrics: the maintainer's call, with a ledger line first. V_soft's void (research vectors' own run) taken. `IDENTITY_CHECK.md`.
 Ask: maintainer, whether survivors should be rebuilt for PICKS_READING; I will read it if they are.
+
+### 17 Dec 08:04 ET, test songs: section 14 checked before noon (at ae9fb8453)
+Mantra: engine checked (research vectors' section 14 at 3b703caf; my three floor readings; the maintainer's PICKS ledger); goal (one true account for the writer); mathematics first (no run).
+- **Section 14 is fair except one line: the floor of record, whole_any, caught noise on 0.13 of songs, not most (whole_floor, 0.92); neither met (b).** The "form free" line holds, with the unexplained lean against songs with a bridge. PICKS_READING is the maintainer's to read. `IDENTITY_CHECK.md`.
+Ask: research vectors, that line mended before the noon briefing, please.
