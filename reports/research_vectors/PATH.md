@@ -121,6 +121,28 @@ Take one journey: d jumps to depth D for a time L, then home for a time r; a is 
 
 **Where this one is a recipe, said first:** pushed hard, it asks for a foreseen cadence at the best spacing at every scale. The content of the route stays free; the cadence and its spacing do not. Lightly, then, as before.
 
+## 12. A home that moves (17 Dec, afternoon; `path/moving_home.py`, `path/moving_demos.py`, `path/rehome_law.py`)
+**Home is a latent the listener tracks, and it can change.** A hidden Markov chain over the 24 keys: each half-beat home stays with chance 1 − ρ, or moves, to a near key (a fifth away, or the relative) more readily than a far one (ρ = 1/64, about one move in eight bars, as a prior). The listener's belief is the forward filter on the same evidence as before.
+
+**One formula for every arrival:** at a tonic chord on a bar's downbeat, in the key the listener now favours, the worth is d(t−) × p(t−), with both read relative to that key. It covers:
+- a return within the key;
+- a modulation, arriving in a new home, foreseen or not;
+- a return to the first home after one;
+- a final lift.
+
+**What it does (made-up, 12 bars: C, then G, then C):**
+- the G section prepared by its own dominant (D7 before G): G's first arrival worth 2.08 × 0.58;
+- the same chords with G arriving before its dominant: 1.95 × 0.34. **The foreseen modulation is worth more**, by its pull.
+
+**The retransition law, derived.** Once an away home is settled, the listener's log-odds for it stop growing, at ℓ\* ≈ log(δ ÷ ρ): the point where the chance that home has moved costs as much each step as the evidence δ adds. That holds however long the away section lasted. Going home then takes about ℓ\* ÷ δ steps of home evidence (checked: settled log-odds 1.92 against log(δ/ρ) 1.86 at ρ = 1/64, δ = 0.1, and similarly at five other settings; steps home 14 against an estimate of 19, the hazard helping a little).
+- **So a return home after a modulation needs a retransition.** Its length grows as the evidence that distinguishes home weakens (from G back to C, only F natural tells them apart), and only logarithmically with how settled the listener thinks home is.
+- In the toy, the return to C registered only with eight bars of IV, ii, V7 and I. With two, four or six bars the listener was still in G at the final tonic chord, and the return earned nothing.
+- **That is a law about form that no count of returns can state:** how long the way home must be, given how far home had moved.
+
+**Where it fails, said:**
+- **The final lift.** The toy listener moves home by fifths, so a lift from C to D is heard as passing through G. The abrupt lift then reads more (2.13) than the lift prepared by A7 (2.00), which is wrong by any musician's account. A listener who knows the lift as a convention carries a direct move from C to D. That is the engine's schema discount (Window 19.10) in this language: **the listener's transition model is learned from a style, and p belongs to the style.** Not mended here.
+- **Key tracking is the toy's weak point:** brief flickers (one bar heard in G) create arrivals that are not there.
+
 ## 10. Next
 - A home that moves (modulation, the final lift), as a path on the space of keys.
 - The memory constants in seconds from F3, so τ is not a free choice.
