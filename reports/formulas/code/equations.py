@@ -64,6 +64,8 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+COLLECT = 0          # 1 (a candidate, 18 Dec): a return is collected on the one clock. What a fall pays is scaled by
+                     #    1 - exp(-(the time the landing is held before the path next rises)/H). 0: as frozen at 7c6fc5e2.
 EITHER = 0           # 1 (a candidate, research vectors' derivation of 18 Dec 04:42): the two cues by which a return is seen
                      #    coming, its pace and its being known, join as "one or the other": A = 1 - (1 - pace)(1 - known),
                      #    in place of the greater of the two. 0: the joined module as frozen at 7c6fc5e2.
@@ -132,7 +134,13 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
                 # knows from the top's first moment when home comes, however sudden the drop
                 known = float(np.mean(phi[top:e + 1])) * (1.0 - math.exp(-float(real[top:e].sum()) / H))
                 seen = 1.0 - (1.0 - seen) * (1.0 - known) if EITHER else max(seen, known)
-            worth += (held * share) ** p * (1.0 + s * seen)
+            got = 1.0
+            if COLLECT and H:
+                m = e + 1
+                while m < n and Z[m] <= Z[m - 1] + 1e-12:
+                    m += 1
+                got = 1.0 - math.exp(-float((ron[m] if m < n else rend[n - 1]) - ron[e]) / H)
+            worth += (held * share * got) ** p * (1.0 + s * seen)
             kept[:e] *= (1.0 - share)
             kept[e] = 1.0
             j = e + 1
