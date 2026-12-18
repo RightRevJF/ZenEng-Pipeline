@@ -1,0 +1,9 @@
+T1  long-short 0.4756; short-long 0.7367; backwards/forwards 1.549   (derived, bare: 1.569)
+T2  bar of three 0.9605; bar of four 1.0819; three/four 0.888   (derived, bare: 0.850)
+T3  line of 8 beats, 0 held, 8 moving ['1.5', '3.0', '2.6', '2.1', '1.7', '1.3', '0.9', '0.4']: forwards 1.2193; backwards 0.8332; forwards/backwards 1.463
+T3  line of 8 beats, 2 held, 6 moving ['1.5', '3.0', '2.4', '1.8', '1.2', '0.6', '0.0']: forwards 1.1750; backwards 0.9741; forwards/backwards 1.206
+T3  line of 8 beats, 4 held, 4 moving ['1.5', '3.0', '2.0', '1.0', '0.0']: forwards 1.0633; backwards 0.9081; forwards/backwards 1.171
+T3  line of 8 beats, 5 held, 3 moving ['1.5', '3.0', '1.5', '0.0']: forwards 0.9120; backwards 0.8646; forwards/backwards 1.055
+T3  line of 6 beats, 0 held, 6 moving ['1.5', '3.0', '2.4', '1.8', '1.2', '0.6']: forwards 1.0103; backwards 0.7623; forwards/backwards 1.325
+T3  line of 6 beats, 2 held, 4 moving ['1.5', '3.0', '2.0', '1.0', '0.0']: forwards 0.9551; backwards 0.9095; forwards/backwards 1.050
+T3  line of 6 beats, 3 held, 3 moving ['1.5', '3.0', '1.5', '0.0']: forwards 0.9278; backwards 0.8968; forwards/backwards 1.035

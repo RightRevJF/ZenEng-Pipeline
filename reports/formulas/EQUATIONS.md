@@ -15,9 +15,17 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - the clone test gives four marks of five; **form 0.17** (it was 0.00 in every version before the join);
   - the probes fall as expected: the plain nursery tune at the 92nd percentile, above its own reverse (76.5th) and above the wandering song with no returns (26th); the one-chord vamp, the two-chord song and noise at the bottom.
 - **Read by research vectors (03:10), round 2:** a tune re-pitched at the same distances is lowered on 0.97 of songs; random matter laid in a song's own pattern of returns is lowered on 0.70.
+- **Read by the maintainer on the engine's own thirteen songs (05:15), the first songs that are neither the set's nor a generator's: it does not pass.**
+  - the same in every key, 13 of 13;
+  - damage lowers Q on 9 of 13;
+  - **backwards reads HIGHER on 11 of 13;**
+  - the engine's pick stands at the 39th percentile of its own builds by Q.
+  - Eleven of the thirteen are in 6/8 or 3/4. Research vectors traced most of it on made-up songs (06:17, 06:47); **the cause, derived below (5.5), is in Q and is mine:** time away is cheap, and the arrow lives only in foresight.
 - **Exact on bare grids:** how effort divides among the scales, and the ceiling that follows (4.344 read, 4.346 by the law); the breadth law.
 - **Derived from one borrowed constant, H = 4 seconds:** a sung line's quick rise and long fall; steps home after a leap; the song's late high point with a short release; and that the journey worth most lasts 16 to 32 seconds.
 - **What is weak or failed, said first:**
+  - **Time away is cheap** (5.5). For the same store Q reads low-and-long above high-and-short, as (share of time away)^(p/2). From that one property: long notes begun off the beat read as travel, so short-long beats long-short by 1.55 and 6/8 read in two is higher backwards; a bar of three reads under a bar of four on the same notes (test songs' control: 61st percentile against 85.5th); A B A B reads above A A B A; and the solver would not sound home until I laid a floor.
+  - **The arrow lives only in foresight** (5.5), and foresight needs a fall long enough to see. Where a line holds its last note the arrow shrinks to a few parts in a hundred, and other things decide.
   - **Copies still dissolve under a blind climb** (form 0.17). Repetition is helped by the join and is still not held.
   - **A unit turned round inside read no lower in my probe** (a coin, 0.50; I expected 0.6 or more), **but the probe was at fault, not the join.** It kept every note that could close, and those carry most of the shape. Turned round in the join's own units, all but the close, the unit is lowered on 0.93 to 0.95 of made-up songs, by nearly a whole spread (research vectors, `join/RULE_R1.md`, rule first). Direction inside a unit is read.
   - **A varied return is marked down on 0.95 of songs,** by little (0.17 sd). I expected no consistent loss. The join has nothing that pays variation; it only charges for it.
@@ -27,7 +35,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - **A small form held fixed reads higher slow** (the nursery: 98.5th percentile at 60 a minute, 44.5th at 180). With the form free, tempo is nearly free (2%); what Q fixes is seconds.
   - **A home note, a small scale, and that home is known** are assumed or limits. Research vectors derive the first two on their own ground; not joined here yet.
   - **The solver's notes are dull,** and it still writes every section as new matter.
-  - **Nothing has been read on a kept song.**
+  - **Nothing has been read on a kept song.** The one reading on songs not made up, the engine's thirteen, did not pass.
 
 ## 0. The set on one page
 
@@ -173,9 +181,10 @@ A shorter journey stores little before it is home; a longer one has forgotten it
   | A A B A | 2.748 | 64th percentile; none above the 90th |
 
   - *I expected 16 of 20 above the 90th percentile: failed (10). I expected A A B A above A B A B: failed outright.* The middle figure I asked for (0.84) means nothing, the two orders standing so far apart.
-  - **Why, by derivation.** With levels alone, n equal journeys read n^(1 − p/2) times one journey of the same matter: two read 2^0.35 = 1.27 times one. Measured: 1.34 under the join, 1.26 under version 4. That is the whole gap.
+  - **Why, by derivation.** With levels alone, n equal journeys, each adding its own time away, read n^(1 − p/2) times one: two read 2^0.35 = 1.27 times one. Measured: 1.34 under the join, 1.26 under version 4. That is the whole gap.
   - **Why the levels-only account above missed it.** It gave a kind twice heard full knowledge (1.0) and a kind once heard 0.58, and that made up A A B A's loss. Neither real listener does so on written songs: the last return is held at 0.70 in A A B A against 0.69 in A B A B (the join's listener), 0.89 against 0.95 (mine, version 4).
-  - **So A A B A's place rests on H1, a limit, not on Q.** And the number of journeys is what p governs: at p = 2, Q would not care how a song's going away is divided; at p = 1.3 it pays for dividing it. That is the first thing p has been seen to *mean* since its value lost its footing, and no reason yet to move it.
+  - **So A A B A's place rests on H1, a limit, not on Q.**
+  - **Corrected at 07:20 (5.5):** I first wrote that Q "pays for dividing" the going away. It is the other way round. Q *charges* for dividing the same time away into two journeys (2^(1 − p) = 0.81) and *pays* for A B A B's doubled time away (2^(p/2) = 1.57); together 1.27.
 - **Six sections: A B A B C B stands 48th of 66.** *Expected in the top half: failed.* The set's favourites are orders like A A B B B A: out, stay far on matter that becomes known, home.
 
 ### 5.4 The path facts
@@ -190,6 +199,43 @@ A shorter journey stores little before it is home; a longer one has forgotten it
 | **The cadence: every stream home at once** | **Derived.** | The breadth law: the same returns a beat apart read 15% lower |
 | **Time's arrow** | **Derived for the field (0.41 backwards); borne out on the plain tune (92nd against 76.5th); not inside a made-up line's units (a coin).** | |
 | **Tempo** | **Derived as seconds, not beats.** | With the form free the best reading moves 2% from 60 to 240 a minute; in bars the best sections grow with the tempo (16 bars at 60, 32 at 120 and over). A small form held fixed reads higher slow |
+
+### 5.5 Two properties of Q that the counterexamples share
+
+Derived first, then checked on bare paths with the expectations committed before the run (`code/equations_two_properties.py`). All three expectations were met. Nothing is changed on their account.
+
+**Property 1. Time away is cheap.** Take one stream on two levels, home and D above it, away for a share f of the time T, in n equal journeys. Above the unit's mean it stands (1 − f)D while away.
+
+    store paid at a return    E = (1 − f) D · fT/n          height × time
+    effort                    C = f (1 − f)² D² T            height squared × time
+    Q = (n E^p / T) / (C/T)^(p/2) = n^(1 − p) · T^(p − 1) · f^(p/2)
+
+D cancels, as it must. What is left: **Q rises with the share of time spent away, as f^(p/2), and falls with the number of journeys that time is divided into, as n^(1 − p).** Low and long beats high and short.
+
+| What it explains | By the law | Read |
+|---|---|---|
+| Long-short turned round (short-long: the long note begun off the beat stands away for its whole length) | 2^(p/2) = 1.57 higher backwards | 1.55 on a bare path; 6/8 read in two higher backwards on 24 of 24 made-up songs (research vectors) |
+| A bar of three against a bar of four, the same notes | (4/3)^(1 − p) (8/9)^(p/2) = 0.85 in the bar stream | 0.89 on a bare path; Q 9% lower, 61st against 85.5th percentile (test songs' control) |
+| A B A B against A A B A | 2^(1 − p) · 2^(p/2) = 1.27 | 1.34 under the join, 1.26 under version 4 |
+| The solver's songs sounded the home chord in 2% of bars | f wants to be near 1 | mended by a floor (H0), not by Q |
+
+- **This is one fault, not four.** A bar of a hundred beats would read better still. Effort squares the height and the store does not; that is where it comes from, and it is also where the law of shares and the breadth law come from. I do not yet see how to keep those and lose this.
+- **The bar stream makes it acute.** A note keeps the place it began in for its whole length, so a long note begun off the beat is a long stay away. Whether a held note goes on being "away" is a question about the object (part 1), not about Q.
+
+**Property 2. The arrow lives only in foresight, and foresight needs a fall long enough to see.** The store alone prefers a climb and a drop (version 1 read the nursery higher backwards): paid in one piece a store is worth E^p, in m pieces as little as m^(1 − p) of it, and a late store has faded less. Only (1 + gA) answers that, and A is never more than 1 − exp(−(the fall's length)/H).
+
+| A line, top on its second note, walked home | Forwards over backwards |
+|---|---|
+| 8 beats, nothing held | 1.46 |
+| 8 beats, last 2 held | 1.21 |
+| 8 beats, last 4 held | 1.17 |
+| 8 beats, last 5 held (three notes move) | 1.06 |
+| 6 beats, nothing held | 1.33 |
+| 6 beats, last 2 held | 1.05 |
+| 6 beats, last 3 held (three notes move) | 1.04 |
+
+- **Where a line holds its last note the arrow shrinks to a few parts in a hundred,** and turning the line round is near a shift of the same repeating figure. The engine's lines end held; its 3/4 lines leave three or four notes moving.
+- The bare path still reads forwards a little higher. So held ends alone do not give "higher backwards"; they remove what would have stopped Property 1 and the listener's cutting from giving it.
 
 ## 6. What a great song is, by these equations, as against a merely sound one
 
@@ -251,6 +297,8 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 | **An open first hearing** (research vectors' C2) raises Q on 20 of 20 solver songs; **an open last hearing** (C2′) lowers it on only 10 | | Q pays an open landing wherever it falls. So the antecedent and consequent are not derived, and the end at home is a limit (E1, corrected above) |
 | **Units turned round inside, on the solver's own shaped songs** | lowered on 0.60, by a fiftieth of the spread | The same faulty probe as A2 (it kept the closing notes). Asked properly (research vectors' R1): lowered on 0.65 to 0.70 of the solver's songs, by a quarter of a spread; weaker than on made-up songs, but there |
 
+**The engine's thirteen songs (the maintainer, 05:15; `studies/equations_engine/RESULT.md` on his branch):** backwards higher on 11 of 13, damage lower on 9 of 13, the same in every key on 13 of 13. **Against the set, and the heaviest thing against it so far.** His adapter reads 6/8 as two beats, which makes Property 1 bite hardest; that is his to read again. Song 67, in 4/4, also reads higher backwards, so the adapter is not all of it.
+
 **One candidate on the table, not read; one withdrawn the hour it was built:**
 - **The listener reads a unit by its head** (research vectors' derivation). A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`, predictions frozen first, test songs reading first; I have said yes to a candidate.
 - **"One or the other": withdrawn, never read.** Research vectors derived that the greater-of hides the arrow at known returns and proposed A = 1 − (1 − A_pace)(1 − A_known); I built it as a switch (`code/equations_join_either.py`). Their own check (R1, rule first) then came out false: known units turned round are lowered as often as new ones (0.95 against 0.93). The greater-of hides nothing, and the change has no reason left. The switch stays off; the file is kept as record.
@@ -274,7 +322,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 1. **Variation.** A changed return is only charged for. Research vectors' own 5d says a varied return is what goes on paying; nothing in Q yet says so.
 2. **Copies under a climb** (form 0.17). (The arrow inside a unit is no longer on this list: read properly, it is there.)
-3. **The order of sections.** Not reached even for four on written songs: Q pays for more journeys (n^(1 − p/2)) and neither listener pays a twice-heard return enough to answer it. What p is, and what a second and third hearing are worth, are the same question.
+3. **Time away is cheap (5.5).** It stands behind the engine's songs reading higher backwards, the bar of three, the order of sections and the floor H0. The next thing to work on after variation, and perhaps before it.
+3a. **The order of sections.** Not reached even for four on written songs: Q pays for more journeys (n^(1 − p/2)) and neither listener pays a twice-heard return enough to answer it. What p is, and what a second and third hearing are worth, are the same question.
 4. **The solver:** its A B A B songs stand at the top of the made-up songs under the join, so it does write to the joined quantity; known matter written as known; the bass and the stresses as streams; a tune that travels.
 5. **The small scale's share; home known inside the quantity; a home note and a small scale brought in from research vectors' side; p.**
 
@@ -285,6 +334,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
+| `code/equations_two_properties.py` and output | the two properties, derived and checked on bare paths; three expectations met |
 | `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |
 | `code/equations_realtime.py`, `equations_clock_*`, `equations_tempo.py`, `equations_form5.py`, `equations_form6.py`, with outputs | the derivations and readings this page quotes from my side |
