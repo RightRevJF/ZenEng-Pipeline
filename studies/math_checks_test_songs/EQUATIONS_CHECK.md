@@ -100,3 +100,22 @@
     I expect it to fail elsewhere (intervals or chord motion narrowing, as units that foretell get reused), 3 of 5.
   - Probes: as theirs, except **through-composed not low**: with no returns J1 is near 0, but J0|1 still pays notes
     within units, so through may sit mid-pack.
+- **Probes (measures/rv_JJ_probes.txt):**
+
+| Probe | 𝒥 | Percentile |
+|---|---|---|
+| nursery | 0.166 | 98.5 |
+| retro | 0.151 | 97.5 |
+| ends_away | 0.134 | 97 |
+| **vamp** | **0.051** | **83** |
+| through | −0.007 | 59 |
+| two_chord | −0.080 | 31 |
+| noise | −0.438 | 1 |
+| tempo 60 and 180 | 0.166 | 98.5 |
+
+  - Met: the nursery near the top and above its reverse (narrowly, 0.166 against 0.151); ends_away below the nursery;
+    noise lowest; tempo equal.
+  - **Missed (theirs): the vamp is not low but at the 83rd percentile.** A loop once learned should foretell nothing
+    new, but this vamp's verse and chorus differ and its chorus line repeats, so J1 is paid for foretelling the repeat.
+    The two-chord song sits at the 31st.
+  - Through-composed sits mid-pack (59th), as I expected and not as they did.
