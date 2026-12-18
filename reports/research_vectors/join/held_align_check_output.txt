@@ -1,0 +1,3 @@
+strophic, words vary=False: held_head by verse [0.   0.75 0.99 1.  ]; held_align [0.   0.88 0.95 0.95]
+strophic, words vary=True: held_head by verse [0.   0.01 0.15 0.06]; held_align [0.   0.69 0.68 0.76]
+largest difference on 40 made-up songs: 1.0
