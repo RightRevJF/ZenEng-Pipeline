@@ -25,7 +25,7 @@ What it cost: version 1's result that two and three units to a journey are equal
 
 - **One quantity, Q, and its solution.** On a bare grid the field the solver builds reads 2.688 where the law of shares gives a ceiling of 2.690; a blind climb starting from the field gains 0.05%; blind climbs from random starts end a quarter below it.
 - **Exact on bare grids:** the law of shares and the ceiling (to three figures); the breadth law (streams should leave and land together).
-- **On the path yardstick: four marks of five in the clone test** (version 1: three). T1 to T9 met. Form fails (0.04): nothing in Q holds a copy.
+- **On the path yardstick: four marks of five in the clone test.** T1 to T9 met. Form fails (0.04): nothing in Q holds a copy. (Version 1 is also four of five on the current yardstick, by test songs' rerun at 20:09; my own run of it used a copy of the yardstick from before their amendments and read three. Version 2 was run on the current one. No gain is claimed.)
 - **What is weak or failed, said first:**
   - **The plain tune now reads above its own reverse, but by a hair** (1.467 against 1.447), and stands only at the middle of made-up songs (49.5th percentile; version 1: 89th). **A wandering stepwise song with random chords and no return reads at the 81.5th.** Version 2 has traded version 1's fault for a milder one of the same kind: it pays any steady walk home, whoever takes it.
   - **Twos are lost.** By version 2 a journey of two units is worth less than half a journey of three or four at the scale of lines and sections. Songs are full of pairs.
@@ -253,15 +253,17 @@ What is lost by what, on a bare grid of four scales, one stream (`equations_chec
 
 **The path yardstick and the clone test on Q** (test songs'; `code/equations_path_test_output.txt`; expectations in `code/equations_v2_expected.txt`):
 
-| Mark | Version 1 (posted) | **Version 2** | Expected for version 2 |
+| Mark | Version 1 (test songs' rerun on the current yardstick, 20:09) | **Version 2** (my run, current yardstick) | Expected for version 2 |
 |---|---|---|---|
-| T1 to T6 read differently (median change, in sds) | 0.38, 0.37, 0.59, 1.07, 1.06, 0.48 | **0.28, 0.36, 0.66, 0.81, 0.85, 0.67: all met** | "all differ; backwards above 0.59": met |
+| T1 to T6 read differently (median change, in sds) | 0.30, 0.27, 0.60, 0.94, 0.87, 0.56 | **0.28, 0.36, 0.66, 0.81, 0.85, 0.67: all met** | "all differ; backwards above 0.59": met |
 | T7, T8 exact | exact | **exact** | met |
-| T9 not a count of returns | met; R² 0.107 | **met; R² 0.056** | met |
-| T10 gross damage lowers, every song | 0.58: failed | **0.43: failed** | "fails near a coin": as said |
-| T11 clone test | three marks of five | **four marks of five** | "three or four": met |
-| …no collapse; no single attractor; many maxima; no template | many maxima missed narrowly | **all four met** (ends apart on 0.95 of seeds; the ten best 0.275 apart where 0.264 is asked) | |
+| T9 not a count of returns | met; R² 0.058 | **met; R² 0.056** | met |
+| T10 gross damage lowers, every song | 0.46: failed | **0.43: failed** | "fails near a coin": as said |
+| T11 clone test | four marks of five | **four marks of five** | "three or four": met |
+| …no collapse; no single attractor; many maxima; no template | all four met | **all four met** (ends apart on 0.95 of seeds; the ten best 0.275 apart where 0.264 is asked) | |
 | …no part collapses | form 0.00: failed | **form 0.04: failed.** Chord motion 0.77, section order 0.83, the rest 0.96 to 1.22 | "form near 0": as said |
+
+*(In version 1's page I reported three marks of five. That run used a copy of `path_test.py` taken before test songs' amendments of 17 Dec; theirs is the reading to keep.)*
 
 **Test songs' counterexample probes** (their `counterexamples.py`; percentile among made-up songs):
 
