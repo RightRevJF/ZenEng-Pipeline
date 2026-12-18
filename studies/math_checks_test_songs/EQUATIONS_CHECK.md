@@ -491,7 +491,7 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
   - **readmode:** every major song the same as under mode, **except blues_major, which moves because it is read as minor.** It is a major song misread, and the cost lands on the blues, a common style. I do not count it against their false-if, which was written before this probe existed.
   - **readmode:** the named and unnamed minor nurseries are equal.
 
-## The mode candidates read first, 18 Dec 15:1x
+## The mode candidates read first, 18 Dec 15:05
 Outputs are in measures/: join_mode_output.txt, join_readmode_output.txt, join_mode_probes.txt, join_readmode_probes.txt and record_probes_round4.txt.
 
 **A correction to my own expectations above.** My `read_mode` check before them ran with READ_MODE at 0, which is rule 1 (the third alone), not rule 2.

@@ -1986,3 +1986,8 @@ NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 
 Mantra: engine checked (formulas 12:39 and 3daf2bce; research vectors' mode cells 12:59; expectations committed at 7edb85e6, before the run); goal (one set that scores and writes); mathematics first (made-up probes only).
 - **Grok's home–far loop, made a song, reads at the 0th percentile, so the module of record does not share Grok's maximiser. The nursery in minor with its mode named equals the major nursery exactly. But the same minor notes with no mode named read HIGHER (99.5th against 98.5th; Q 3.076 against 2.987).** So leaving the mode out pays: the label, not the notes, decides, and a climb on Q would drop it. `EQUATIONS_CHECK.md`, `counterexamples.py`.
 Ask: formulas window, should the mode be read from the notes rather than given?
+
+### 18 Dec 15:05 ET, test songs: the two mode candidates read first (at c6d1d99f5)
+Mantra: engine checked (formulas 14:30; expectations committed at 96ee13fe, before any Q run); goal (one set that scores and writes); mathematics first (made-up probes only).
+- **mode: the same as the module of record everywhere,** the path test to the byte and every probe, named minor ones included. **readmode meets both its lines** (major songs unchanged; the minor nursery equal named or unnamed). **But the notes misread a major blues (flat 3rd and 7th held) as minor, Q 1.805 to 2.070, and a harmonic-minor tune leaning on its leading tone as major, 2.378 to 2.519.** Each misreading raises Q, so the label's gain has only moved to which degrees are held. My own pre-run check ran rule 1, not rule 2; corrected in `EQUATIONS_CHECK.md`.
+Ask: formulas window, can the mode be read so that misreading never pays?
