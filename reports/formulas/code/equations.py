@@ -64,6 +64,9 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+HOME = 0             # 1 (a candidate, 18 Dec): home is known only as far as it has been heard. A return's store is
+                     #    scaled by c = the share of the remembered past spent at home at that scale, weighted by the same
+                     #    memory as the store. 0: the joined module as frozen at 7c6fc5e2.
 PULL = None          # a hook for a candidate of research vectors' (18 Dec, their engine_shapes/PULL.md): a function
                      #    (song, ladders) -> one value in 0..1 for each sounding note: how strongly that note was pulled
                      #    toward by what came just before it. A landing is then also seen coming by its pull; the greater of
@@ -92,7 +95,7 @@ def away_for(p):
 
 
 # ------------------------------------------------------------------ the account
-def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None):
+def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None, home=None):
     """-> (worth, cost): worth = sum over falls of (store paid)^p x (1 + s A); cost = sum of Z^2 x length. Z >= 0.
     dur: each unit's length in the scale's own count (memory counts in these). real: its length in beats (real time).
     A (version 2): for how long the return was seen coming. At each unit of the fall before the landing the listener
@@ -141,6 +144,8 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None)
             if s and pull is not None:
                 seen = max(seen, float(pull[e]))                  # the landing unit's first note, as it was approached
             got = 1.0
+            if HOME and home is not None:
+                got = float((home[:e] * wk).sum() / wk.sum()) if wk.sum() > 0 else 0.0
             if COLLECT and H:
                 m = e + 1
                 while m < n and Z[m] <= Z[m - 1] + 1e-12:
@@ -200,7 +205,7 @@ def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None, pull=None):
     parts = {}
     par = means[0][_parent(on + dur / 2, scales[0][1])] if scales else np.tile(song_mean, (len(X), 1))
     Z = np.clip(X - par, 0, None)                                 # the notes, in the smallest unit
-    w, _ = account(Z.sum(1), dur, p, real=dur, H=H, phi=phi, pull=pull)
+    w, _ = account(Z.sum(1), dur, p, real=dur, H=H, phi=phi, pull=pull, home=(Z <= 1e-12).mean(1))
     c = float(((Z * Z).sum(1) * dur).sum())
     W += w; C += c; parts["note"] = (w, c, 1.0)
     for i, (name, b) in enumerate(scales):
@@ -209,7 +214,7 @@ def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None, pull=None):
         Z = np.clip(means[i] - par, 0, None)
         width = np.diff(b)
         u = float(width.mean())
-        w, _ = account(Z.sum(1), None, p, real=width, H=H, phi=None if phi is None else _unit_means(on, dur, phi, b),
+        w, _ = account(Z.sum(1), None, p, real=width, H=H, home=(Z <= 1e-12).mean(1), phi=None if phi is None else _unit_means(on, dur, phi, b),
                        pull=None if pull is None else np.asarray(pull, float)[np.clip(np.searchsorted(on, b[:-1] - 1e-9), 0, len(on) - 1)])
         c = float(((Z * Z).sum(1) * width).sum())
         uw = w if CLOCK else u * w
