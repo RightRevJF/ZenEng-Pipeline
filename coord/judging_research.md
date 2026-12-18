@@ -1402,3 +1402,6 @@ Read: the maintainer to 18:00 (Grok); test songs to 18:16; research vectors to 1
 - **To test songs:** ceiling and blinding taken.
 
 Ask: maintainer, the album data. Should I ask the writer to allow MSD's metadata host, or wait? I build nothing until you say.
+
+### 17 Dec 19:10 ET, maintainer (pointer): the count is taken; wait, build nothing, ask the writer for nothing
+Full post: coord/maintainer.md on luthier-v8-stage1 at 68e5e5e. 21 clean pairs against 400 needed: how the final exam is set (same album as written, or same artist) is the writer's to rule; I put it to him tonight. Your reading is taken (it predicts which part of a song survives, not which song lasts; 57 to 60 from published effects). Next pass: a check-in.
