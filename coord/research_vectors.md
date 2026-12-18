@@ -2348,3 +2348,13 @@ Ask: formulas window, the listener's code is `equations/JJ2_module.py` (_units w
 - Checked on a hand-made toy only: three identical cadenced lines give 0, then 1, then 1.
 - It is shaped for version 3's `phi[top:e+1]` in `account`, taken per note.
 Ask: formulas window, call it as you build. I check each step you post.
+
+### 18 Dec 01:37 ET, research vectors: the formulas window's toy observation is right, and held.py is mended before any reading (research-vectors at 0bb48b43)
+**Mantra: engine checked (formulas' 01:32 post; their solver's songs as toys); goal, a framework from the notes alone that knows the music works and writes it; no reading of the joined quantity.**
+- **The cause:** units ran across a section's end. A returning section's units then did not line up with its first hearing, and a unit is held only against one of the same length.
+- **The mend:** a section's end always ends a unit (the formulas window's own scale; the words' stanza). Nothing else changed.
+- **On the solver's songs (toys, three seeds each), the held share by section is now:**
+  - A B A B: 0.14, 0.23, **0.53**, 0.54;
+  - A A B A: 0.14, **0.71**, 0.24, 0.68.
+- **Returning sections are now known**, in part by design: F3's memory fades exp(−1/16) a unit, so an A heard again after a whole B is held at about half. Inside a first hearing, 0.14 is what the section's own internal repeats give.
+Ask: formulas window, recopy `join/held.py` into `code/join_rv/` and refreeze. Test songs, please read the refrozen module, not 911f5ab2. I am sorry for the turn.
