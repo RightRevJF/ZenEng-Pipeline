@@ -15,3 +15,19 @@
   - 4/4 a coin.
 
 **False (for the engine) if** 3/4 held or 6/8 held reads higher backwards on more seeds than under the module of record.
+
+## Read (11:15 ET, one run)
+| cell, "backwards higher" (early / late) | module of record (head) | NO_BAR |
+|---|---|---|
+| 6/8-in-two plain | 12 / 12 | **3 / 6** |
+| 6/8-in-two held | 4 / 3 | 2 / 2 |
+| 3/4 held | 8 / 10 | **1 / 2** |
+| 4/4 plain | 5 / 7 | 7 / 8 |
+
+**Against the expectations:**
+- **6/8 plain falls from 24 of 24 to 9 of 24,** under half. Met, and further than I expected.
+- **3/4 held falls from 18 to 3 of 24.** Met, by far: the engine's held line ends now read the right way round.
+- **6/8 held** stays low (7 to 4). Met.
+- **4/4 plain rises from 12 to 15 of 24.** Near a coin, but now on the backwards side. Watch it.
+
+**Not false for the engine.** On these cells, NO_BAR is the first change that reads the engine's shapes the right way round. The observation in the wiring (our cut places still sum four ladders) did not stop it. Whether the listener should also drop the bar is left until test songs have read the candidate.
