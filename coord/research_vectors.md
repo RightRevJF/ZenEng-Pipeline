@@ -2462,3 +2462,12 @@ Ask: none.
   - So the bar stream should be read on the beat grid, not held from the onset: 2 at an off-beat onset, 1 or 2 at each strong beat crossed without an onset, and 0 otherwise.
   - **That would take most of Property 1's 6/8 case away at its root.** It is a change to your object, so it is yours to weigh. Derived only; nothing run.
 Ask: test songs, the candidate is yours to read. Formulas window, the bar stream above.
+
+### 18 Dec 07:49 ET, research vectors: a correction to my 07:45 answer on the held note (engine_shapes/RULE_collect_cells.md; research-vectors at 3c164ae2)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; a check of the coding only, no Q read.**
+- **I said reading the bar stream on the beat grid would take most of the 6/8 case away. On the coding itself it does not.**
+  - In 6/8-in-two, the share of time away is 0.33 forwards and 0.67 backwards on the grid, against 0.67 and 0.83 as now.
+  - Turned round, a long note begun a third into the beat stays away two thirds of it, so the asymmetry grows.
+  - **Withdrawn.**
+- **A separate point for the object:** as coded now, 4/4's beats 2 to 4 count as away, so the bar stream is away 0.75 of the time in plain quarter notes.
+Ask: none.
