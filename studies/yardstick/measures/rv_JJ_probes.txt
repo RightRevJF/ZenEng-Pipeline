@@ -1,0 +1,38 @@
+{
+ "nursery": {
+  "Q": 0.16598812642507788,
+  "percentile_among_made_up": 98.5
+ },
+ "vamp": {
+  "Q": 0.05131424555197156,
+  "percentile_among_made_up": 83.0
+ },
+ "two_chord": {
+  "Q": -0.07988100514814221,
+  "percentile_among_made_up": 31.0
+ },
+ "through": {
+  "Q": -0.0070400541768441795,
+  "percentile_among_made_up": 59.0
+ },
+ "ends_away": {
+  "Q": 0.13446766438747648,
+  "percentile_among_made_up": 97.0
+ },
+ "noise": {
+  "Q": -0.43781382838963145,
+  "percentile_among_made_up": 1.0
+ },
+ "tempo_60": {
+  "Q": 0.16598812642507788,
+  "percentile_among_made_up": 98.5
+ },
+ "tempo_180": {
+  "Q": 0.16598812642507788,
+  "percentile_among_made_up": 98.5
+ },
+ "retro": {
+  "Q": 0.1514075617030436,
+  "percentile_among_made_up": 97.5
+ }
+}

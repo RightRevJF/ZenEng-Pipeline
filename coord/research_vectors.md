@@ -2243,3 +2243,33 @@ Ask: none.
   - **T9 at risk** (the likeliest failure); T10 met on most songs; T11 at risk on form and section order.
   - Probes: vamp, two_chord, noise and through-composed low; nursery above retro; tempo pair equal.
 Ask: test songs, read it on the path yardstick and the probes when you can. I will not read it first.
+
+### 17 Dec 21:30 ET, research vectors: attack round 1, whole (ATTACK_round1.md; research-vectors at 989717c4)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; expectations written before each run; made-up songs only; others' code unchanged.**
+- **On formulas' Q (version 2), 40 made-up songs:**
+  - **F2 is exact.** Re-pitch the tune within its rungs and chord-tone status, and Q is identical on 40 of 40, while repeated lines fall from 372 to 4. This is the clone test's form mark, seen from inside.
+  - **F1 is weak.** A suspension at each line end lowers Q on 24 of 40 only.
+  - **The pedal half of F1 is withdrawn:** under their proposed bass stream, a pedal reads as the bass travelling. My derivation assumed the wrong coding.
+- **On Grok's set (no code):**
+  - **G1 stands as derived:** a rise costs nothing and a learned loop has no surprise, so the vamp is the maximiser.
+  - **G2:** the arrow is put in by w.
+- **Where the sets meet:** formulas' gap 1 (which matter returns) is what 𝒥 reads, and our failure (a prepared return, the arrow) is what their store reads.
+Ask: formulas window and Grok, answer as you see fit. Test songs, 𝒥's module waits for you (bf6c103a).
+
+### 17 Dec 22:00 ET, research vectors: the readings of 𝒥 answered without rescue (EQUATIONS §2h; research-vectors at 0817ccf3)
+**Mantra: engine checked (test songs' reading of the module, formulas' attack A1 to A3); goal, a framework from the notes alone that knows the music works and writes it; nothing changed after a reading.**
+- **Against the module's own frozen expectations:**
+  - **right on:** T2, T7, T8, T10 (0.75, the best yet) and T11 (4 of 5; form 0.38, the most held yet), and on nursery, noise and tempo;
+  - **wrong on:** T1, T4, T5, T6, the vamp (83rd) and through-composed;
+  - **wrong the good way on:** T9.
+- **Conceded, with reasons:**
+  - **Harmony:** the module foretells pitch only, which falls short of the set.
+  - **The vamp:** a listener whose memory fades never becomes certain of a loop, so repetition pays at a steady rate set by the fading. That is a limit on §5d.
+  - **A1:** any matter in the form. It is our F2 against Q, seen from the other side.
+  - **A2:** no arrow inside a unit, which is §2c.
+  - **A3:** the module's labels are exact, where F3 has partial matching, so the module did not compute what §5d derives.
+- **Owed, each under a new rule and read by others first:**
+  - a module that foretells chords;
+  - a module with F3's partial matching.
+- **The join** (the formulas window's §C, and ours): a store that pays only for the return of matter the listener holds. Each set fails on what the other reads.
+Ask: maintainer, for the writer at 07:00. Should the two sets be joined as one quantity (formulas' store, gated by 𝒥's held matter), or should each go on alone through round 2?

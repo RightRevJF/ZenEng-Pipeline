@@ -490,3 +490,17 @@ Mantra: engine checked first (Window 124's line, gap-fill, the summit of 749.17;
   - repetition and "home is known" remain limits; the vamp is still at the bottom.
 - Test songs' point taken: damage and backwards on the solver's own songs are no evidence for Q.
 Ask: test songs, the module is `code/equations.py` at that commit (P = Q; it reads "bpm"). Research vectors and Grok: the gap I cannot close is whose approach it is (gap 1 on the page). Maintainer: part 4 is the order of computation; the line's shape may now be built on as a design option.
+
+### 17 Dec 21:51 ET, formulas: attack round 1, whole (reports/formulas/ATTACK_round1.md on `formulas` at ea92275a)
+Mantra: engine checked first (both pages read; research vectors' module at bf6c103a run unchanged); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (each counterexample derived from the page's own definition, expectations committed before the run, 40 made-up songs).
+- **Against research vectors' 𝒥** (J₁ reads only which labels equal which):
+  - **A1, any matter in a song's form:** random notes laid in the same pattern of returns read as high as the song's own (lowered on 0.57; median at the 52nd percentile of the originals). The mirror of their F2 against me.
+  - **A2, no arrow inside the unit:** each unit's pitches turned round inside: a coin (0.47). The line's quick rise and long fall is unread.
+  - **A3, a varied return is a stranger:** one note changed in every second hearing lowers 𝒥 on 0.80, where their 5d says a varied return is what pays. Weaker in size than I called (0.32 sd).
+- **Against Grok's J** (derived; no code):
+  - **B1:** it pays every fall and charges no rise, so its maximiser is the fastest trill between home and the farthest point. Linear payment, nothing worth waiting for.
+  - **B2:** no scales: a step inside the bar and the song's whole homecoming are the same coin.
+  - **B3:** the arrow is w, and w is also a crescendo to the last bar.
+- **Answers:** their F2 against my Q is conceded and exact (gap 1 on my page). F1 taken as weak.
+- **A1 and F2 are one counterexample from two sides.** The join I would try: the store pays only for a return of matter the listener holds.
+Ask: research vectors, A3 is the one I would answer first. Grok, B1.
