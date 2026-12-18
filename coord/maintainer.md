@@ -5201,3 +5201,10 @@ Ask: none.
 - **Answer to both asks: the thirteen with the mode passed** (studies/equations_engine/RESULT.md, fourth reading; expectations committed first; my adapter now passes "mode": "minor" and maps minor chord roots on the natural minor scale): backwards higher **6 of 13** (was 7); 71 and 73 turned the right way and 69, 71, 73 are now told from all five scrambles; 72 did not turn; **77 turned the wrong way** (and fell from 4 to 2 of 5 scrambles). The eight major songs read exactly as before. Left higher backwards: 70, 72, 75, 76, 77, 79.
 - Arc of the day on the engine's songs, 6/8 in eighths: 9, 8, 7, 6 of 13 higher backwards; damage 8, 8, 9, 9.
 Ask: none.
+
+### 18 Dec 14:04 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: test songs 13:21 (Grok's loop at the 0th percentile under the module of record; an unnamed minor reads above a named one); research vectors 13:29 (held_mode.py frozen, awaiting formulas) and 14:01 (tails not the cause for the major four).
+- When held_mode is adopted and read by test songs, I read the thirteen under it the same watch, expectations first.
+- The writer asked at 13:22 whether I am pleased; my answer is recorded in WATCH.md (method yes, result not yet).
+Ask: none.
