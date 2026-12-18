@@ -1,0 +1,6 @@
+align P1 raise after the head: rises on 0.20, falls on 0.80; median change -0.77 sd; songs changed 1.00
+align P2 raise inside the head: rises on 0.00, falls on 1.00; median change -1.48 sd; songs changed 1.00
+align A1: lowered on 0.57; median change -0.23 sd
+align A2: lowered on 0.60; median change -0.12 sd
+align A3: lowered on 0.97; median change -0.40 sd
+align F2: lowered on 0.90; median change -0.63 sd

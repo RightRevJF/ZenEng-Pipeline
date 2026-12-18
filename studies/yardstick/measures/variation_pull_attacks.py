@@ -13,7 +13,7 @@ import numpy as np
 import equations as E, held, held_head, pull_rv
 which = sys.argv[1]
 if which == "align":
-    for k in [k for k in list(sys.modules) if k in ("equations","held","held_head")]: del sys.modules[k]
+    for k in [k for k in list(sys.modules) if k in ("equations","held","held_head","motion_path","JJ_module")]: del sys.modules[k]
     D = "/tmp/fa/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join"]
     import equations as E, held, held_align
     E.NO_BAR = 1
