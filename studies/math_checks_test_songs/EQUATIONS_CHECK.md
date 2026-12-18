@@ -311,3 +311,41 @@
   grid differs.
 - **Expected on the join, before the run:** metre_3 within 10 percentile points of metre_4, if the bar alone does not cost.
 - **Read (measures/join_probes_metre.txt): the same notes read with a bar of 3 sit at the 61st percentile, with a bar of 4 at the 85.5th (Q 2.722 against 2.991, 9% lower).** My within-10 expectation missed. So on the join the bar of three does cost, by itself. The size is 24.5 points, not the 38 I first said; the rest of that 38 was the probe's other notes.
+
+- 18 Dec 07:0x: no new module to read. The VARIATION candidate (research-vectors f6c19acc) still waits for the formulas
+  window's yes. The morning briefing (07:02) gave the writer the join as the best reading on made-up songs, with its
+  gaps; it carried my waltz with its control.
+
+## The COLLECT candidate (formulas 116566a8, code/equations_join_collect.py), read first 18 Dec 07:4x
+- **What it is:** the join as frozen, with one change and no new constant. A return is collected on the one clock: its worth is scaled by 1 − exp(−h/H), h being how long the landing is held. Research vectors checked the wiring (07:18).
+- **The base is unchanged:** with the switch off, the new equations.py gives the frozen join's Q to 0.0 on 20 made-up songs.
+- **Their expectations** are in the module head:
+  - the nursery above its reverse by more than the join's margin;
+  - the vamp and noise at the bottom;
+  - damage by lengths above 0.83;
+  - T1 to T9 kept;
+  - **false if** damage overall falls under 0.85, a clone mark is lost, or the tempo pair opens wider than 98.5 against 44.5.
+- **Mine, where they differ:**
+  - **the metre pair stays apart** (they derive that it does not mend the bar of three; I agree);
+  - **the riff with one changing note stays under the 20th**;
+  - **damage overall between 0.85 and 0.92.**
+- **Read (measures/collect_output.txt and collect_probes.txt).**
+  - **T1 to T9 met:** medians 0.36, 0.74, 0.49, 0.73, 1.03 and 0.55 s; T9 twins 1.01, R² 0.05.
+  - **T10: damage lowers it on 0.78** (pitch 0.85, lengths 0.81, chords 0.83). That is under their false-if line of 0.85, and under the join's 0.89.
+  - **T11 read (climb 27.5): four marks of five**, with form at 0.12. No mark is lost.
+- **Probes:**
+
+| Probe | Q | Percentile | Against expectation |
+|---|---|---|---|
+| nursery | 1.254 | 81 | |
+| **retro** | **1.256** | **81** | **the reverse now reads a hair above the nursery: their "above its reverse by more" fails** |
+| **tempo 60** | 1.882 | **100** | |
+| **tempo 180** | 0.676 | **4.5** | **the pair opens far wider than the join's 98.5 / 44.5: false-if crossed** |
+| **metre_3** | 1.372 | **92** | |
+| **metre_4** | 1.238 | **79** | **the bar of three now reads above the bar of four: apart, as I said, but turned round** |
+| vamp, riff_one_note | 0.49, 0.41 | 0 | at the bottom, as both expected |
+| noise | 0.626 | 2.5 | at the bottom, as both expected |
+
+- **By its own false-if list the candidate is false on two counts:** damage (0.78 against 0.85) and the tempo pair. The
+  nursery's arrow is lost on the probe, against its own first expectation. What it does mend, on its authors' bare paths
+  and engine-shape cells, it does not carry to the yardstick's songs. The frozen join stands as the reading of record.

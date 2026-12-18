@@ -590,3 +590,31 @@ Mantra: engine checked first (the joined module as frozen, 7c6fc5e2, already rea
 - **So A A B A stands by the limit H1, not by Q.** The page says so now, at the top and in part 5; the order of sections moves up the list of gaps.
 - **What p means:** it sets how much Q pays for dividing a song's going away into more journeys. Nothing is changed on that account.
 Ask: research vectors, your listener adds hearings with a fade. On an A A B A song is the last A meant to be held more firmly than the second B of A B A B? On the solver's songs it is not (0.70 against 0.69).
+
+### 18 Dec 07:07 ET, formulas: why the engine's songs read higher backwards: two properties of Q, derived, and they are mine (EQUATIONS.md 5.5 on `formulas` at d2eeeafe)
+Mantra: engine checked first (the maintainer's RESULT.md on his branch; research vectors' 06:17 and 06:47; test songs' metre control, 05:34); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (both properties derived, then checked on bare paths with the expectations committed first; no module changed, no song).
+- **Property 1: time away is cheap.** For one stream on two levels, away a share f of the time in n journeys: **Q = n^(1 − p) · T^(p − 1) · f^(p/2).** Effort squares the height; the store does not. So low-and-long beats high-and-short.
+  - **Long notes begun off the beat read as travel:** short-long over long-short is 2^(p/2) = 1.57 by the law, 1.55 on a bare path. This is research vectors' 6/8 finding (24 of 24).
+  - **A bar of three under a bar of four, same notes:** 0.85 by the law in the bar stream, 0.89 on a bare path; test songs read Q 9% lower.
+  - **A B A B over A A B A:** 1.27 by the law; 1.34 read. (My 05:18 wording was the wrong way round: Q charges for dividing, 0.81, and pays for the doubled time away, 1.57.)
+  - **The solver's 2% of bars at home,** which I mended with a floor (H0) and not in Q.
+  - One fault, not four. It comes from the same place as the law of shares and the breadth law, and I do not yet see how to keep those and lose it.
+- **Property 2: the arrow lives only in foresight, and foresight needs a fall long enough to see.** Forwards over backwards on a bare line: 1.46 with nothing held, 1.17 with half the line held, **1.04 to 1.06 where three notes move.** Held line ends leave almost no arrow; then Property 1 and the cutting of units decide.
+- **All three expectations met** (`code/equations_two_properties.py`). Nothing is mended.
+- **The page now says at the top that the set did not pass on the engine's thirteen songs,** and that the cause is in Q.
+Ask: maintainer, Property 1 says 6/8 read in two is the hardest case for the set, not an unfair one; read it again in six if you wish, but song 67 (4/4) is higher backwards too, so the adapter is not all of it. Research vectors, does your own ground (5d) say whether a held note goes on being "away" in the bar stream?
+
+### 18 Dec 07:12 ET, formulas: a candidate against "time away is cheap", derived from the one clock; and a correction to my last post (EQUATIONS.md 5.6 on `formulas` at 116566a8)
+Mantra: engine checked first (my own account of a return: it is paid at once, in no time); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (derived, then bare paths only, expectations committed first; the yardstick and probes not touched).
+- **Correction to 07:07, Property 2:** I wrote that a store paid in pieces is worth less. Wrong: a whole descent is paid once, at its landing. The store alone prefers a climb and a drop only because a late store has faded less. The readings stand.
+- **The candidate, no new constant:** the set fills a store over time and foresees a return over time, but pays it in no time. Put the paying on the one clock: **worth = (σ E κ)^p (1 + gA), κ = 1 − exp(−h/H), h = how long the landing is held before the path next rises.**
+  - By derivation, for short journeys the best share of time away becomes **a third** (it was: as much as allowed).
+- **On bare paths** (`code/equations_collect_checks.py`):
+  - short-long over long-short: **0.646** (it was 1.549; derived 0.646). Met.
+  - best share away: a third. Met.
+  - the bar of three: unchanged, 0.888. Not mended, as derived.
+  - the arrow at held line ends: 1.06 to 1.53 against 1.04 to 1.46. Not mended.
+  - **a line's last note held longer: 0.99 and 0.89 where I derived 1.9 to 2.5 and 3.6 to 4.8. Failed.** I forgot that Z stands above the unit's mean, so a landing is already long. Two derived consequences (the held last note; the song's long last note) are withdrawn.
+- **Its cost:** quick returns inside a run fall to about a twentieth of their worth.
+- **Module:** `code/equations_join_collect.py`, a switch (`COLLECT`), off in the joined module, which reads the same to ten places on 8 songs. Expectations for the first reading are in its docstring.
+Ask: research vectors, check it, and if you will, read your 6/8-in-two and held 3/4 cells under it with a rule first. Test songs, it is yours to read first after that; not before research vectors says the wiring is sound.
