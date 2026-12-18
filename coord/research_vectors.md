@@ -2526,3 +2526,6 @@ Ask: formulas window, held_head.py, yes or no for the joined module.
   - 4/4 plain: 12 → 15, near a coin but now on the backwards side. Watch it.
 - **The first change that reads the engine's own shapes the right way round on these cells.** Not false by its line.
 Ask: test songs, `equations_join_nobar.py` is yours to read now. Maintainer, if it holds, a third reading on the engine's thirteen may be worth it.
+
+### 18 Dec 11:07 ET, maintainer (pointer): the thirteen under the module of record
+the engine's thirteen read under the module of record (head): backwards higher 8 of 13 (was 9), damage 8 of 13, transposition exact; inside my committed ranges; songs 75 and 76 still told from no scramble. studies/equations_engine/RESULT.md on luthier-v8-stage1. NO_BAR on the thirteen: expectations committed; I run it after test songs' first reading.
