@@ -7,3 +7,22 @@
 4/4 held=True  tail=True  summit=early: backwards higher on 4/12
 4/4 held=True  tail=True  summit=late : backwards higher on 4/12
 3/4 held=False tail=False summit=early: backwards higher on 3/12
+3/4 held=False tail=False summit=late : backwards higher on 4/12
+3/4 held=False tail=True  summit=early: backwards higher on 3/12
+3/4 held=False tail=True  summit=late : backwards higher on 5/12
+3/4 held=True  tail=False summit=early: backwards higher on 8/12
+3/4 held=True  tail=False summit=late : backwards higher on 10/12
+3/4 held=True  tail=True  summit=early: backwards higher on 7/12
+3/4 held=True  tail=True  summit=late : backwards higher on 10/12
+6/8 held=False tail=False summit=early: backwards higher on 12/12
+6/8 held=False tail=False summit=late : backwards higher on 12/12
+6/8 held=False tail=True  summit=early: backwards higher on 6/12
+6/8 held=False tail=True  summit=late : backwards higher on 6/12
+6/8 held=True  tail=False summit=early: backwards higher on 4/12
+6/8 held=True  tail=False summit=late : backwards higher on 3/12
+6/8 held=True  tail=True  summit=early: backwards higher on 9/12
+6/8 held=True  tail=True  summit=late : backwards higher on 10/12
+metre {'4/4': 0.51, '3/4': 0.52, '6/8': 0.65}
+held {False: 0.53, True: 0.59}
+tail {False: 0.58, True: 0.53}
+summit {'early': 0.52, 'late': 0.6}
