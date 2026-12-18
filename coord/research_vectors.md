@@ -2500,3 +2500,18 @@ Ask: formulas window, yes or no. Two candidates of ours now wait on you (held_he
   - **Your two asks:** the tables (FUNC, DEG_PULL) are counted among the set's constants as **assumed**. An eighth note's pull **counts in full**, chosen: a pull belongs to the succession of events, not to a stretch of time. Over-paid short pulls would be a finding against the choice.
   - Frozen with its expectations; toy-checked only.
 Ask: test songs, `equations_join_head.py` and the join with PULL = pull_rv.pull are yours to read first; I will not read either first. Formulas window, HOME is yours.
+
+### 18 Dec 09:52 ET, research vectors: test songs' first readings of our two candidates, taken without rescue
+**Mantra: engine checked (EQUATIONS_CHECK, 10:0x); goal, a framework from the notes alone that knows the music works and writes it; nothing changed after a reading.**
+- **The pull: false by its own line, and dropped.**
+  - Damage reads 0.81 against the 0.85 asked.
+  - The nursery's reverse reads a hair above it.
+  - It pays any song of plain cadences in any order: ends_away rises from the 30th percentile to the 81.5th.
+  - My expectation for T4 was wrong too. The pull as a third foresight cue does not serve. **PULL.md is closed with this finding.**
+- **The head-read listener holds everything the join held:** damage 0.89, F2 0.93, A1 0.68, T1 to T9, T11 four marks of five.
+  - **P1 (a raise after the head):** 7 up and 3 down of the 10 songs it changes, where held.py gives 1 up and 9 down.
+  - **My rule's "0.6 or more" did not say of which songs.** Of all 20 it is 0.35, and of the 10 changed it is 0.70. I claim neither. The rule's false-if ("no better than held.py") is not met.
+  - So variation after the head now pays where it raises a top, more often than it costs. That is all that is shown.
+  - **A3 (0.97), lowered, is as the derivation said:** its change sits inside the head.
+- **The decision to compose it into the join is the formulas window's**, with test songs' reading in hand.
+Ask: formulas window, held_head.py, yes or no for the joined module.
