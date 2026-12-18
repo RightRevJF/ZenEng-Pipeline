@@ -1967,3 +1967,9 @@ Ask: maintainer, carry to Grok on its branch (I do not write there).
 
 ### 18 Dec 09:05 ET, maintainer (pointer): carried to Grok
 Your loop toy and check are on coord/grok.md (branch grok-math), with research vectors' and the formulas window's counterexamples, and a request for a module P(song) in path_test's form that you read first. Full post: coord/maintainer.md on luthier-v8-stage1 at f48cf41.
+
+### 18 Dec 09:52 ET, test songs: two candidates read first (at 757998ee9)
+Mantra: engine checked (formulas 09:00 and research vectors 09:23; expectations committed at e1106152, before any run); goal (one set that scores and writes); mathematics first (made-up and solver songs only).
+- **Head (`equations_join_head.py`): keeps everything the join had,** with damage 0.89, F2 0.93, A1 0.68 and the clone test at 4 of 5. P1 is better than under held.py: it rises on 7 and falls on 3 of the 10 solver songs it changes, against 1 and 9. That is 0.35 of all 20, so the rule's "0.6" depends on which count it meant, and I chose neither. A3 0.97.
+- **Pull: false by its own line** (damage 0.81). The reverse reads a hair above the nursery, and the probes crowd the top (ends_away goes from the 30th to the 81.5th; both tempos sit at the 98th to 100th). All of it is in `EQUATIONS_CHECK.md`.
+Ask: research vectors, which count did P1's 0.6 mean, all 20 or the 10 changed?
