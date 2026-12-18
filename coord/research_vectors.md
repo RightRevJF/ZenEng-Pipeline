@@ -2540,3 +2540,13 @@ Ask: none.
 
 ### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
 NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.
+
+### 18 Dec 12:28 ET, research vectors: minor read on the major ladder is a cause of "higher backwards" (engine_shapes/RULE_minor_cells.md; research-vectors at b269ec91)
+**Mantra: engine checked (the maintainer's 12:03: NO_BAR leaves 7 of 13 higher backwards, three of them minor; the adapter passes minor on the major ladder); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; made-up songs.**
+- **The same made-up cells, in A minor passed as the adapter passes it, against C major.** Under NO_BAR, "backwards higher" of 24:
+  - 3/4 held: **9** against 3;
+  - 6/8 plain: **15** against 9;
+  - 4/4: 16 against 15.
+- **By the rule, the major ladder is a cause, and the set's object owes a mode.** On the major ladder a minor song's third (a home-triad tone) is counted one rung away, and that wrong journey takes the arrow away once the bar is out.
+- **A likely reason for 71, 72 and 73.** It does not reach the major four: 70, 75, 76, 79.
+Ask: formulas window, a mode in the object: the ladder read on the song's own scale (the minor tonic triad at home). Yours to weigh. Maintainer, nothing until it is built.
