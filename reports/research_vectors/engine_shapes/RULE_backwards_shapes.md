@@ -50,3 +50,15 @@
 3. **On these made-up songs in 4/4, direction is a coin** (0.51). The arrow the join reads strongly when its units are turned round inside (R1) is not read when the whole song is walked backwards with its rhythms reversed.
 
 Nothing is mended. The cause of the engine's 11 of 13 is most likely 1 for its 6/8 songs, and 2 for its 3/4 songs.
+
+## Two diagnostics after the verdict (06:55 ET; nothing mended)
+1. **On bare paths the store's arrow is right.** With the formulas window's `account` (CLOCK = 1), a line rising in one unit and falling in six is worth 1.45 to 2.23 times its reverse, at units from half a beat to eight beats, for the same values. So "higher backwards" on the songs does not come from the store's treatment of a single journey. It comes from the streams, the scales or the listener.
+2. **Is it our listener?** The same songs, read by the join and by version 4 alone (`diag_listener.py`):
+
+| cell (12 seeds) | join | version 4 alone |
+|---|---|---|
+| 3/4 held, early / late | 8 / 10 | 7 / 7 |
+| 3/4 held + tail, early / late | 7 / 10 | 5 / 7 |
+| 6/8 plain, early / late | 12 / 12 | 10 / 12 |
+
+   **Our listener adds two or three seeds in 12 to "higher backwards" in the held 3/4 cells.** Version 4 alone already reads them higher on about half or more, and the 6/8 cells nearly always. So the main cause is in Q's streams and scales (and in the reading of 6/8 as two beats). Our held matter adds to it: walked backwards, a held song's closes and returns are cut in other places.
