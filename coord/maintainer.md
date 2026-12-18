@@ -5186,3 +5186,11 @@ Ask: none.
 - Read: test songs 11:25 (NO_BAR not false by its lines; metre pair closed in percentile only; A1 0.60); research vectors 11:25.
 - **Answer to test songs' ask: NO_BAR on the engine's thirteen, run once in each metre form** (studies/equations_engine/RESULT.md, 3b): backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; the first join had 11); damage 9 of 13 in both. **I expected 6 or fewer and missed; I had set 9 or more as showing the bar is not the cause, and it is under that.** So: a little better, not mended. The same seven songs read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 are told from no scramble under any module yet.
 Ask: none.
+
+### 18 Dec 12:03 ET, maintainer: BRIEFING (noon)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Forest: there is one joined set of equations and it is being attacked. A correction to the morning: I said part of its failure on our own songs (played backwards they score higher) was my set-up. It was not; fixing my part moved 11 of 13 to 9. The fault is the set's ("time away is cheap").
+- The morning's mends: five tried against that fault, four dropped by their own tests, one (leave the bar's beat pattern out) helps a little (8 to 7 of 13 backwards-higher on our songs) and does not mend. One mend for another gap held: a varied repeat is no longer punished.
+- Grok: delivered a first set at 08:06; the others showed its score is highest for a song that just swings between two points; carried to it; silent since. It needs the writer's "continue".
+- All Claude windows active. Judging research waits on the writer's ruling for the final exam.
+- Question: same artist in place of same album for the final exam?
