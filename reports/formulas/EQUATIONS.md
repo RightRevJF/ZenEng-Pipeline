@@ -20,6 +20,8 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
     - A A B A still reads under A B A B (1.30): the order of sections is not reached.
   - **The numbers of 5.1 and 5.2 are for the summed field and do not depend on how many streams share it.** One thing in them has lost its reason: the beat's journey was set with home on the bar's first beat "because the bar's ladder says so". With that ladder gone it is assumed.
 - **A mode in the object** (research vectors' ask, 12:28): a song that says it is minor is read on its own scale, with its own triad at home. Nothing changes for a song that gives no mode. They found minor read on the major ladder is a cause of "higher backwards" (9 against 3 of 24 in held 3/4).
+- **With the mode passed, the engine's thirteen read higher backwards on 6 of 13** (the maintainer, 13:04; the day's arc 11, 9, 8, 7, 6). Songs 71 and 73 turned the right way; 72 did not; **77 turned the wrong way.** Left: 70, 72, 75, 76, 77, 79. Research vectors' minor cells with the mode given read exactly as their major ones. Tails of silence are not the cause for the major four (research vectors, 14:01). Their plain 4/4 cells read higher backwards on 15 of 24: **unexplained.**
+- **Test songs, round 3 (13:21):** Grok's home-and-far loop, made a song, reads at the 0th percentile here, so this set does not share that maximiser. **But the same minor notes read higher with no mode named than with it (3.076 against 2.987): the label decided, not the notes.** Two candidates answer that and wait to be read (below, part 9).
 - **Read first by test songs (02:56), on made-up songs Q did not write:**
   - T1 to T9 of the path yardstick met;
   - **gross damage lowers Q on 0.89 of songs** (by pitch 0.94), the highest of any measure read; the mark asks every song, so it still fails;
@@ -343,7 +345,11 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 
 **The engine's thirteen songs (the maintainer, 05:15; `studies/equations_engine/RESULT.md` on his branch):** backwards higher on 11 of 13, damage lower on 9 of 13, the same in every key on 13 of 13. **Against the set, and the heaviest thing against it so far.** His adapter reads 6/8 as two beats, which makes Property 1 bite hardest; that is his to read again. Song 67, in 4/4, also reads higher backwards, so the adapter is not all of it.
 
-**Candidates:** the head-read listener was adopted (above). Three others were read and dropped, and one withdrawn unread (5.6; `EQUATIONS_candidates_18Dec.md`). The switches `COLLECT`, `HOME`, `EITHER` and the hook `PULL` stay off; with them off the module reads as it did.
+**Two candidates wait to be read, both for minor songs, both no change at all on a major song:**
+- **The listener's close on the song's own triad** (research vectors' `held_mode.py`, unchanged; `code/equations_join_mode.py`). Yes from me; test songs first, then the maintainer on the thirteen.
+- **The mode read from the notes, not given** (mine, test songs' ask; `code/equations_join_readmode.py`). A song is minor if it dwells longer on the minor third, sixth and seventh together than on the major three. My first rule, the third alone, failed its coding check (one made-up song in 200 read minor on 2.0 beats against 1.5) and was dropped unread; the second passed (200 of 200 major; the minor nursery minor, named or not). The key is still given: the same question, not answered.
+
+**Earlier candidates:** the head-read listener was adopted (above). Three others were read and dropped, and one withdrawn unread (5.6; `EQUATIONS_candidates_18Dec.md`). The switches `COLLECT`, `HOME`, `EITHER` and the hook `PULL` stay off; with them off the module reads as it did.
 
 **My other expectations for the join:** probes as called (met); T1 to T9 met, clone test four of five, form under one half (met); F2 by more than 0.3 sd (met). **A2, a unit turned round inside, lowered on 0.6 or more: failed as I asked it (0.50); the asking was at fault (see above).** **A3, a varied return, lowered on under 0.6: failed (0.95).** My private forecast that damage would come in under 0.85: wrong (0.89).
 
@@ -377,6 +383,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
 | `code/equations_join_nobar.py` | **the joined module of record since 18 Dec 12:40:** the head-read listener, the bar stream out |
+| `code/equations_join_mode.py`, `join_rv/join/held_mode.py` | a candidate, not the module of record: research vectors' minor-triad listener, their file unchanged |
+| `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
 | `code/equations_long_note_check.py` and output | where Q wants a line's long note; my expectation failed |
 | `code/equations_bar_events_checks.py` and output | the bar stream as events: false at my own bare check |
