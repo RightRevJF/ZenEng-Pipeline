@@ -1,4 +1,9 @@
-"""A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
+"""FALSE BY ITS OWN LIST, AND DROPPED (18 Dec 2026). Read first by test songs at 07:53: damage lowers it on 0.78
+(my line was 0.85; the join reads 0.89), and the tempo pair opened to the 100th percentile at 60 against the 4.5th at
+180 (the join: 98.5 against 44.5). The nursery's reverse read a hair above it. Kept as record; the switch stays 0.
+What follows is the module as written before that reading.
+
+A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
 NOTE AFTER THE BARE-PATH CHECKS (equations_collect_checks.py): consequences 2 and 3 below FAILED and are withdrawn
 (Z stands above the unit's mean, so a line's landing is already long; holding the last note adds almost nothing).
 Consequence 1 and the best share of a third were met. The expectations for test songs' reading stand as written.

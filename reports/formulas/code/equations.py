@@ -64,6 +64,10 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+PULL = None          # a hook for a candidate of research vectors' (18 Dec, their engine_shapes/PULL.md): a function
+                     #    (song, ladders) -> one value in 0..1 for each sounding note: how strongly that note was pulled
+                     #    toward by what came just before it. A landing is then also seen coming by its pull; the greater of
+                     #    the cues counts, and there is no new weight. None: the joined module as frozen at 7c6fc5e2.
 COLLECT = 0          # 1 (a candidate, 18 Dec): a return is collected on the one clock. What a fall pays is scaled by
                      #    1 - exp(-(the time the landing is held before the path next rises)/H). 0: as frozen at 7c6fc5e2.
 EITHER = 0           # 1 (a candidate, research vectors' derivation of 18 Dec 04:42): the two cues by which a return is seen
@@ -88,7 +92,7 @@ def away_for(p):
 
 
 # ------------------------------------------------------------------ the account
-def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
+def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None):
     """-> (worth, cost): worth = sum over falls of (store paid)^p x (1 + s A); cost = sum of Z^2 x length. Z >= 0.
     dur: each unit's length in the scale's own count (memory counts in these). real: its length in beats (real time).
     A (version 2): for how long the return was seen coming. At each unit of the fall before the landing the listener
@@ -134,6 +138,8 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
                 # knows from the top's first moment when home comes, however sudden the drop
                 known = float(np.mean(phi[top:e + 1])) * (1.0 - math.exp(-float(real[top:e].sum()) / H))
                 seen = 1.0 - (1.0 - seen) * (1.0 - known) if EITHER else max(seen, known)
+            if s and pull is not None:
+                seen = max(seen, float(pull[e]))                  # the landing unit's first note, as it was approached
             got = 1.0
             if COLLECT and H:
                 m = e + 1
@@ -174,7 +180,7 @@ def _parent(mid, bounds):
     return np.clip(np.searchsorted(bounds, mid, side="right") - 1, 0, len(bounds) - 2)
 
 
-def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None):
+def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None, pull=None):
     """on, dur: the path's steps. X: one column for each STREAM (or a plain vector: one stream).
     scales: [(name, bounds), ...] from the smallest unit above the note upward.
     At each scale and in each stream, Z = (the unit's mean) - (the mean of the unit that holds it), where above zero.
@@ -194,7 +200,7 @@ def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None):
     parts = {}
     par = means[0][_parent(on + dur / 2, scales[0][1])] if scales else np.tile(song_mean, (len(X), 1))
     Z = np.clip(X - par, 0, None)                                 # the notes, in the smallest unit
-    w, _ = account(Z.sum(1), dur, p, real=dur, H=H, phi=phi)
+    w, _ = account(Z.sum(1), dur, p, real=dur, H=H, phi=phi, pull=pull)
     c = float(((Z * Z).sum(1) * dur).sum())
     W += w; C += c; parts["note"] = (w, c, 1.0)
     for i, (name, b) in enumerate(scales):
@@ -203,7 +209,8 @@ def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None):
         Z = np.clip(means[i] - par, 0, None)
         width = np.diff(b)
         u = float(width.mean())
-        w, _ = account(Z.sum(1), None, p, real=width, H=H, phi=None if phi is None else _unit_means(on, dur, phi, b))
+        w, _ = account(Z.sum(1), None, p, real=width, H=H, phi=None if phi is None else _unit_means(on, dur, phi, b),
+                       pull=None if pull is None else np.asarray(pull, float)[np.clip(np.searchsorted(on, b[:-1] - 1e-9), 0, len(on) - 1)])
         c = float(((Z * Z).sum(1) * width).sum())
         uw = w if CLOCK else u * w
         W += uw; C += c; parts[name] = (uw, c, u)
@@ -260,6 +267,12 @@ def path(song):
             held[g] = max(held.get(g, 0.0), _agree(s, sigs[j]))
         nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
     path.phi = None
+    path.pull = None
+    if PULL is not None:
+        pl = np.asarray(PULL(song, ladders), dtype=float)
+        if len(pl) != len(ev):
+            raise ValueError(f"the pull gave {len(pl)} values for {len(ev)} sounding notes")
+        path.pull = np.clip(pl, 0.0, 1.0)
     if KNOWN and LISTENER is not None:
         ph = np.asarray(LISTENER(song, ladders), dtype=float)
         if len(ph) != len(ev):                                    # never let the join switch itself off in silence
@@ -294,7 +307,7 @@ def Q(song, detail=False):
     if len(X) < 3:
         return (0.0, {}) if detail else 0.0
     scales = [(n, b) for n, b in scales if len(b) >= 3]            # a scale needs two units at least
-    out = core(on, dur, X, scales, detail=detail, H=span(song), phi=path.phi)
+    out = core(on, dur, X, scales, detail=detail, H=span(song), phi=path.phi, pull=path.pull)
     if CLOCK:                                                     # read in seconds, so that tempos can be set side by side
         f = (60.0 / float(song.get("bpm", TEMPO))) ** (P_WORTH - 1.0)
         out = (out[0] * f, out[1]) if detail else out * f
