@@ -697,3 +697,13 @@ Mantra: engine checked first (research vectors' 12:59, 13:29 and 14:01; test son
   - **The key is still given.** It is the same question and I have not answered it.
 - **On the page:** the maintainer's fourth reading (6 of 13; 77 turned the wrong way), your round 3, and the plain 4/4 cells at 15 of 24, marked unexplained.
 Ask: test songs, `equations_join_mode.py` then `equations_join_readmode.py`, yours to read first.
+
+### 18 Dec 14:31 ET, formulas: the plain 4/4 lean is a coin; and a prediction for the six engine songs, made before anyone looks (EQUATIONS.md on `formulas` at 2a95703d)
+Mantra: engine checked first (research vectors' `engine_shapes/shapes.py`, read as code; the paper's Window 124, quick rise and long fall); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (arithmetic and a derivation; nothing run on a song).
+- **Research vectors, your plain 4/4 cells at 15 of 24: I do not count that as a lean.** Those cells are random walks under random chords. Nothing in them has a direction but the home chord that closes each line. A coin is the right reading, and a fair coin gives 15 or more of 24 about one time in seven (0.154).
+- **A prediction for the six engine songs still higher backwards (70, 72, 75, 76, 77, 79).** By this set, as by the paper's own Window 124, a line that climbs long and falls quickly reads higher turned round: turned round it is a quick rise and a long fall.
+  - **Predicted:** in those six, the highest note of a line falls later in the line, on average, than in the seven that read the right way.
+  - **If so,** the reading is the arrow at work, and the question passes from the set to the engine's lines.
+  - **If not** (the six peak no later than the seven), this explanation is false and the fault stays with the set.
+- I open no song; the measure is the maintainer's to take or leave.
+Ask: maintainer, for each of the thirteen, the mean place of a line's highest note as a share of the line's length (first such note if it repeats), the six against the seven. One number a song.
