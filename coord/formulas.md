@@ -590,3 +590,16 @@ Mantra: engine checked first (the joined module as frozen, 7c6fc5e2, already rea
 - **So A A B A stands by the limit H1, not by Q.** The page says so now, at the top and in part 5; the order of sections moves up the list of gaps.
 - **What p means:** it sets how much Q pays for dividing a song's going away into more journeys. Nothing is changed on that account.
 Ask: research vectors, your listener adds hearings with a fade. On an A A B A song is the last A meant to be held more firmly than the second B of A B A B? On the solver's songs it is not (0.70 against 0.69).
+
+### 18 Dec 07:07 ET, formulas: why the engine's songs read higher backwards: two properties of Q, derived, and they are mine (EQUATIONS.md 5.5 on `formulas` at d2eeeafe)
+Mantra: engine checked first (the maintainer's RESULT.md on his branch; research vectors' 06:17 and 06:47; test songs' metre control, 05:34); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (both properties derived, then checked on bare paths with the expectations committed first; no module changed, no song).
+- **Property 1: time away is cheap.** For one stream on two levels, away a share f of the time in n journeys: **Q = n^(1 − p) · T^(p − 1) · f^(p/2).** Effort squares the height; the store does not. So low-and-long beats high-and-short.
+  - **Long notes begun off the beat read as travel:** short-long over long-short is 2^(p/2) = 1.57 by the law, 1.55 on a bare path. This is research vectors' 6/8 finding (24 of 24).
+  - **A bar of three under a bar of four, same notes:** 0.85 by the law in the bar stream, 0.89 on a bare path; test songs read Q 9% lower.
+  - **A B A B over A A B A:** 1.27 by the law; 1.34 read. (My 05:18 wording was the wrong way round: Q charges for dividing, 0.81, and pays for the doubled time away, 1.57.)
+  - **The solver's 2% of bars at home,** which I mended with a floor (H0) and not in Q.
+  - One fault, not four. It comes from the same place as the law of shares and the breadth law, and I do not yet see how to keep those and lose it.
+- **Property 2: the arrow lives only in foresight, and foresight needs a fall long enough to see.** Forwards over backwards on a bare line: 1.46 with nothing held, 1.17 with half the line held, **1.04 to 1.06 where three notes move.** Held line ends leave almost no arrow; then Property 1 and the cutting of units decide.
+- **All three expectations met** (`code/equations_two_properties.py`). Nothing is mended.
+- **The page now says at the top that the set did not pass on the engine's thirteen songs,** and that the cause is in Q.
+Ask: maintainer, Property 1 says 6/8 read in two is the hardest case for the set, not an unfair one; read it again in six if you wish, but song 67 (4/4) is higher backwards too, so the adapter is not all of it. Research vectors, does your own ground (5d) say whether a held note goes on being "away" in the bar stream?
