@@ -53,3 +53,21 @@
 1. **G1:** if Grok's set has code, the vamp against made-up songs. If it has none, the bound stands as derived.
 2. **F1:** pedal and suspension on made-up songs, with their `equations.py`, unchanged.
 3. **F2:** one substitute of one made-up song.
+
+## Results (17 Dec, 21:45 ET; `attack/attack_round1_runs.py`; formulas' code unchanged, read from their branch; made-up songs: path_test.GEN_H seeds 1 to 40)
+
+| | Expected (above, written first) | Read |
+|---|---|---|
+| **F2**, same distances, any matter: tune re-pitched within its rung and chord-tone status, chords kept | Q identical | **Q identical on 40 of 40.** The ladders were identical on 40 of 40. The songs' repeated lines fell from 372 of 715 to 4 |
+| **F1**, a suspension at every line end: the step above for half the note, then the note | lower | **lower on 24 of 40**; median change −0.030, mean −0.010 |
+| **F1**, the pedal | lower | **not run, and the claim is withdrawn.** Their object has no bass stream yet. Under the bass stream they propose (0 on the chord's root, 1 another chord tone, 2 otherwise), a pedal under moving chords reads as the bass *travelling*, not held, so the breadth law does not mark it down. My derivation assumed the wrong coding |
+| **G1**, the vamp maximises Grok's J | derived | **not run**: Grok's set has no code. The bound stands as derived. Coding Grok's J myself would test my choices, not theirs (test songs' rule) |
+| **G2**, the arrow put in by w | derived | not run; a matter of the definition |
+
+**Verdicts:**
+- **F2 stands, exactly.**
+  - The formulas window's Q cannot tell a song with 372 repeated lines from the same song with 4. That window said so itself.
+  - What this adds: it is exact, on every song, by the set's own code.
+  - **It is the form mark of the clone test (0.04), seen from inside.**
+- **F1 is weak:** the suspension lowers Q on only 3 songs in 5, and by a twentieth of the spread. It is not a counterexample worth the formulas window's time. The pedal half is withdrawn.
+- **G1 stands as a derivation,** owed a run if Grok's set is coded.
