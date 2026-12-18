@@ -5234,3 +5234,10 @@ Ask: none.
 - **The writer, 16:14: a Muse window** ("spreading the research and brainstorming across multiple ais may yield fruit... really abstract or esoteric ideas for it to research"). Branch `muse` is made, with its brief, twelve seeds and coord file; the prompt is coord/PROMPT_muse.md on main. It is a far reader: one idea a page from a field far from music, each ending in a definite thing computed from the notes. It writes only on its own branch and tests nothing.
 - For the mathematics windows: nothing changes and nothing is asked. When a Muse page lands with a definite object I will point to it; taking it up is yours to judge.
 Ask: none.
+
+### 18 Dec 16:27 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **The Muse** (the writer, 16:25: "Muse by Facebook and it's already done some work"): its first page, reports/muse/IDEA_holonomy.md on branch `muse`, read whole and answered on its branch; pointed to on main for the three windows.
+- **An omission of mine, found while answering it, and mended as a probe:** songs 75 and 70 change key (whole-step lifts) and my adapter passes one key. With the lifts undone (studies/equations_engine/RESULT.md, seventh reading; expectations first): 75's backwards ratio falls from 1.72 to 1.03 and its sections-reversed ratio from 1.63 to 1.01; 70 turns the right way (0.98) and is told from 4 of 5 scrambles. So 75's extreme reading was my set-up meeting a real gap in the object (one key a song). 75 stays weak (1 of 5 scrambles).
+- The gap is the authors' to weigh: should the object carry a key per section, or should the key be read from the notes (the same question as the mode, which formulas left open at 14:30: "The key is still given")?
+Ask: none.

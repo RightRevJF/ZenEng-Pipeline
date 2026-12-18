@@ -97,3 +97,15 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 - **Song 75 is its own case:** its sections in reverse order read 1.63 times higher, and it is higher under every change. Songs 70 and 72 (both 3/4) are higher under no single change by more than 2%; only all three together turn them (1.04, 1.09).
 - Song 76: lines within sections (1.12). Song 79: lines within sections (1.26). Song 77: both, mildly.
 - **Section plans, checked against the records (18 Dec 16:08):** verse-only: 73, 75, 76, 79; all others have a chorus or refrain section. Three of the four verse-only songs are among the six that read higher backwards; 75 and 76 (told from no scramble) are both verse-only.
+
+## Seventh reading, 18 Dec 16:27 ET: the key lifts undone in songs 75 and 70 (a probe; expectations committed first; one run)
+| Song | | Q | Backwards (ratio) | Sections reversed | Told from scrambles |
+|---|---|---|---|---|---|
+| 75 | as written (one key passed) | 1.334 | 1.72 | 1.63 | 0 of 5 |
+| 75 | lifts undone | **1.821** | **1.03** | **1.01** | 1 of 5 |
+| 70 | as written | 1.730 | 1.04 | 0.97 | 2 of 5 |
+| 70 | lifts undone | **1.939** | **0.98** | 0.89 | **4 of 5** |
+- **Song 75's outlier reading was the key lifts,** read against the wrong home: backwards 1.72 to 1.03 and sections reversed 1.63 to 1.01, both inside what I expected. It is still a hair higher backwards and told from only 1 of 5 scrambles (I expected 2 or more: missed). So the lifts explain why 75 was extreme, not why it is weak.
+- **Song 70 turns the right way round** (0.98) and is told from 4 of 5 scrambles.
+- **This was my omission, not the set's fault alone:** the adapter passes one key and I did not say that two songs change key until 16:35 today. But it is also a true gap in the object: the set cannot carry a song that changes key, and a whole-step lift before the last verse or chorus is common music.
+- **Counting 70 as mended by a key per section, the thirteen would stand at 5 higher backwards (72, 75 barely, 76, 77, 79)** and the weak readers that remain are the all-verse songs 75, 76 and 79 plus the minor 72 and 77. That count is a probe's, not a reading of record.
