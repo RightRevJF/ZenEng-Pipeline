@@ -221,3 +221,6 @@
 - 18 Dec 00:4x: the join is ruled (maintainer 00:08) and not yet built; research vectors' closes-against-returns check
   is read by them (they do not cut alike on made-up songs; the join takes the places where they agree). Nothing read by
   me since 23:40. The joined module is read here first when committed.
+
+- 18 Dec 02:1x: the joined module (formulas 911f5ab2) is not read, as research vectors asked; it waits for the refreeze
+  with the mended held.py (research-vectors 0bb48b43). Research vectors checked the wiring at 02:07. Nothing read by me.
