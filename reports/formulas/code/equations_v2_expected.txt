@@ -1,0 +1,16 @@
+EQUATIONS version 2 (the return foreseen: SEEN = 2, SPAN_SEC = 4), expectations written before any of these runs.
+Formulas window, 17 Dec 2026, about 20:25 ET. Seen already: the bare one-scale derivation (equations_foreseen_output.txt)
+and that random songs read 1.507 (sd 0.164), no lower backwards than forwards (0.47).
+
+1. Test songs' probes (counterexamples.py, as on main):
+   nursery above retro: the order of version 1 turned round (it was 1.293 against 1.363).
+   ends_away below nursery.   noise low (under the 20th percentile).
+   vamp and two_chord still low (under the 20th percentile): the breadth law is unchanged.
+   tempo_60 and tempo_180 now DIFFER (Q reads real time through H); I do not call the direction.
+2. The path yardstick: T1 to T6 read differently, T3 (backwards) by more than version 1's 0.59 of the spread;
+   T7, T8 exact; T9 met; T10 fails near a coin; T11 three or four marks of five, form near 0.
+3. Bare grid (4 beats x 4 bars x 4 lines x 2 sections at 120 beats a minute): the field built from each scale's own
+   best journey reads within 3% of what a blind climb starting from it reaches; blind climbs from random starts end below it.
+4. Songs written to the new field: above the random songs' mean on at least 0.9 of them; lower backwards on at least 0.9.
+5. In the field: inside the bar and across the bars of a line the top stands in the first unit away (a quick rise and
+   a long fall); across the sections the top stands late with one unit of release.

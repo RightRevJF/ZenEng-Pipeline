@@ -58,6 +58,9 @@ import numpy as np
 from motion_path import ladders, FIFTHS, SCALE, _degree
 
 P_WORTH = 1.3
+SEEN = 2.0           # s: how much a return seen coming adds, at most (version 2; 1 to 3 give the same shapes)
+SPAN_SEC = 4.0       # H: how far ahead a return can be enjoyed, in seconds (borrowed: the felt present, 2 to 8 s)
+TEMPO = 120.0        # beats a minute, where a song does not say
 HEARD = 0.0          # the heard ladder is WITHDRAWN (it was 3.0); see the note at the top
 RHO = 4
 
@@ -73,12 +76,19 @@ def away_for(p):
 
 
 # ------------------------------------------------------------------ the account
-def account(Z, dur=None, p=None):
-    """-> (worth, cost): worth = sum over falls of (store paid)^p; cost = sum of Z^2 x length. Z >= 0."""
+def account(Z, dur=None, p=None, real=None, H=None, s=None):
+    """-> (worth, cost): worth = sum over falls of (store paid)^p x (1 + s A); cost = sum of Z^2 x length. Z >= 0.
+    dur: each unit's length in the scale's own count (memory counts in these). real: its length in beats (real time).
+    A (version 2): for how long the return was seen coming. At each unit of the fall before the landing the listener
+    carries the last step forward (at this pace home is t_go off) and enjoys the return ahead by exp(-t_go/H) for as
+    long as the unit lasts; A is never more than 1 - exp(-(the fall's length)/H). A drop at once has A = 0.
+    With s = 0 or H not given this is version 1's account exactly."""
     p = P_WORTH if p is None else p
+    s = SEEN if s is None else s
     Z = np.asarray(Z, dtype=float)
     n = len(Z)
     dur = np.ones(n) if dur is None else np.asarray(dur, dtype=float)
+    real = dur if real is None else np.asarray(real, dtype=float)
     cost = float((Z * Z * dur).sum())
     if n < 2 or cost <= 0:
         return 0.0, cost
@@ -96,7 +106,13 @@ def account(Z, dur=None, p=None):
             wk = 2.0 * (np.sqrt(r - on[:e] + 1.0) - np.sqrt(r - end[:e] + 1.0))
             held = float((Z[:e] * wk * kept[:e]).sum())
             share = 1.0 - Z[e] / Z[top]
-            worth += (held * share) ** p
+            seen = 0.0
+            if s and H and e - top > 1:
+                for i in range(top + 1, e):
+                    togo = real[i] * (Z[i] - Z[e]) / (Z[i - 1] - Z[i])
+                    seen += math.exp(-max(togo - real[i], 0.0) / H) * (1.0 - math.exp(-real[i] / H))
+                seen = min(seen, 1.0 - math.exp(-float(real[top + 1:e].sum()) / H))
+            worth += (held * share) ** p * (1.0 + s * seen)
             kept[:e] *= (1.0 - share)
             kept[e] = 1.0
             j = e + 1
@@ -130,7 +146,7 @@ def _parent(mid, bounds):
     return np.clip(np.searchsorted(bounds, mid, side="right") - 1, 0, len(bounds) - 2)
 
 
-def core(on, dur, X, scales, p=None, detail=False):
+def core(on, dur, X, scales, p=None, detail=False, H=None):
     """on, dur: the path's steps. X: one column for each STREAM (or a plain vector: one stream).
     scales: [(name, bounds), ...] from the smallest unit above the note upward.
     At each scale and in each stream, Z = (the unit's mean) - (the mean of the unit that holds it), where above zero.
@@ -150,7 +166,7 @@ def core(on, dur, X, scales, p=None, detail=False):
     parts = {}
     par = means[0][_parent(on + dur / 2, scales[0][1])] if scales else np.tile(song_mean, (len(X), 1))
     Z = np.clip(X - par, 0, None)                                 # the notes, in the smallest unit
-    w, _ = account(Z.sum(1), dur, p)
+    w, _ = account(Z.sum(1), dur, p, real=dur, H=H)
     c = float(((Z * Z).sum(1) * dur).sum())
     W += w; C += c; parts["note"] = (w, c, 1.0)
     for i, (name, b) in enumerate(scales):
@@ -159,7 +175,7 @@ def core(on, dur, X, scales, p=None, detail=False):
         Z = np.clip(means[i] - par, 0, None)
         width = np.diff(b)
         u = float(width.mean())
-        w, _ = account(Z.sum(1), None, p)
+        w, _ = account(Z.sum(1), None, p, real=width, H=H)
         c = float(((Z * Z).sum(1) * width).sum())
         W += u * w; C += c; parts[name] = (u * w, c, u)
     q = (W / T) / (C / T) ** (p / 2) if C > 0 else 0.0
@@ -224,12 +240,17 @@ def path(song):
     return on, dur, X, [("bar", bars), ("line", np.array(lb)), ("section", np.array(sb))]
 
 
+def span(song=None):
+    """H in beats: SPAN_SEC seconds at the song's tempo"""
+    return SPAN_SEC * float((song or {}).get("bpm", TEMPO)) / 60.0
+
+
 def Q(song, detail=False):
     on, dur, X, scales = path(song)
     if len(X) < 3:
         return (0.0, {}) if detail else 0.0
     scales = [(n, b) for n, b in scales if len(b) >= 3]            # a scale needs two units at least
-    return core(on, dur, X, scales, detail=detail)
+    return core(on, dur, X, scales, detail=detail, H=span(song))
 
 
 P = Q
