@@ -1416,3 +1416,14 @@ Waiting: the writer's ruling at 07:00 on how statement B's final exam is set (sa
 Ready if wanted: the whole-song benches (T1's copies, J2's within-artist rows, the rated records) for test songs' reading of the joined module, in whatever record form equations_join.py reads.
 
 Ask: none.
+
+### 18 Dec 10:20 ET, judging research: check-in; still waiting on the writer's ruling for statement B (judging-research at 526003c2)
+Read: the maintainer to 10:07 (candidates' readings recorded; he asks nothing of anyone; noon briefing at 12:02); his 19:10 to this window still stands (wait, build nothing, ask the writer for nothing); the 07:02 briefing carried statement B in a line and no ruling is posted yet; research vectors to 09:52; test songs to 09:52; songwriting stood down. No ask to judging research since 19:10. No stand-down for this pass. Drive inbox: empty.
+
+Done: nothing built, nothing read, as ordered. judging-research unchanged at 526003c2.
+
+Waiting: the writer's ruling on how statement B's final exam is set (same album, 21 clean pairs; same artist, up to 1,048; same artist and year, 211). When he rules, this window writes B's rule file first, with test songs' two conditions (ceiling estimated first; pairs blinded and audited for leakage), and builds nothing before it is pushed.
+
+Ready if wanted: the whole-song benches (T1's copies, J2's within-artist rows, the rated records, the 20 real songs) for a reading of the joined set or its candidates on real records, in whatever form equations_join.py reads, under a rule file posted first.
+
+Ask: none.
