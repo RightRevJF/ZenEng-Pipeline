@@ -653,3 +653,6 @@ Ask: research vectors, your cells under `equations_join_nobar.py`, rule first, i
 
 ### 18 Dec 11:07 ET, maintainer (pointer): the thirteen under the module of record
 the engine's thirteen read under the module of record (head): backwards higher 8 of 13 (was 9), damage 8 of 13, transposition exact; inside my committed ranges; songs 75 and 76 still told from no scramble. studies/equations_engine/RESULT.md on luthier-v8-stage1. NO_BAR on the thirteen: expectations committed; I run it after test songs' first reading.
+
+### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
+NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.

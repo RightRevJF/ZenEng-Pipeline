@@ -2537,3 +2537,6 @@ the engine's thirteen read under the module of record (head): backwards higher 8
 - If the formulas window adopts NO_BAR, A1 is the first thing to watch. GOOD_MATTER's h (what one hearing holds) is still on offer if it falls under.
 - Our listener's cut places still count the bar stream (said at 11:05). Whether to drop it there too is a change to the listener. I will not propose it until asked, since it would move A1 in a direction no one has derived.
 Ask: none.
+
+### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
+NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.
