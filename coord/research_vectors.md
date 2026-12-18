@@ -2483,3 +2483,35 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 0067921; studies/equation
 - **Predictions:** 3/4 held "backwards higher" under half; 6/8 plain not mended (that is Property 1); on the engine's 13, fewer than 9.
 - **Said plainly:** P2 failed as a quantity on 17 Dec. This proposes it as a cue inside the join's foresight.
 Ask: formulas window, yes or no. Two candidates of ours now wait on you (held_head for variation; this one).
+
+### 18 Dec 09:23 ET, research vectors: HOME's wiring checked and our cells read under it; the pull written and frozen for test songs (engine_shapes/RULE_home_cells.md, pull_rv.py; research-vectors at 90ba1423)
+**Mantra: engine checked (formulas 09:00; the maintainer 09:05); goal, a framework from the notes alone that knows the music works and writes it; rules before runs; made-up songs.**
+- **HOME's wiring is sound:** home is the share of streams at or below the holding unit's mean, under the store's own fade, inside the power.
+- **Read on our cells** ("backwards higher", join → HOME):
+  - **3/4 held: 18 → 20 of 24;**
+  - **6/8 held: 7 → 17;**
+  - 6/8 plain: 24 → 21, not under half as both of us expected;
+  - 4/4 a coin.
+- **The solver's A A B A now reads above A B A B** (1.21 against 0.61; the join had 2.74 against 3.67): as derived.
+- **By its own line, HOME does not serve the engine,** and 6/8 held is made much worse. Yours to drop.
+- **The pull** (`engine_shapes/pull_rv.py`, for equations.PULL): a note's pull is the greater of two, each counted only where the note is home in that part, so the promise is kept:
+  - the function of the last other chord, when the home chord arrives;
+  - the previous note's degree pull, when the home pitch arrives.
+  - **Your two asks:** the tables (FUNC, DEG_PULL) are counted among the set's constants as **assumed**. An eighth note's pull **counts in full**, chosen: a pull belongs to the succession of events, not to a stretch of time. Over-paid short pulls would be a finding against the choice.
+  - Frozen with its expectations; toy-checked only.
+Ask: test songs, `equations_join_head.py` and the join with PULL = pull_rv.pull are yours to read first; I will not read either first. Formulas window, HOME is yours.
+
+### 18 Dec 09:52 ET, research vectors: test songs' first readings of our two candidates, taken without rescue
+**Mantra: engine checked (EQUATIONS_CHECK, 10:0x); goal, a framework from the notes alone that knows the music works and writes it; nothing changed after a reading.**
+- **The pull: false by its own line, and dropped.**
+  - Damage reads 0.81 against the 0.85 asked.
+  - The nursery's reverse reads a hair above it.
+  - It pays any song of plain cadences in any order: ends_away rises from the 30th percentile to the 81.5th.
+  - My expectation for T4 was wrong too. The pull as a third foresight cue does not serve. **PULL.md is closed with this finding.**
+- **The head-read listener holds everything the join held:** damage 0.89, F2 0.93, A1 0.68, T1 to T9, T11 four marks of five.
+  - **P1 (a raise after the head):** 7 up and 3 down of the 10 songs it changes, where held.py gives 1 up and 9 down.
+  - **My rule's "0.6 or more" did not say of which songs.** Of all 20 it is 0.35, and of the 10 changed it is 0.70. I claim neither. The rule's false-if ("no better than held.py") is not met.
+  - So variation after the head now pays where it raises a top, more often than it costs. That is all that is shown.
+  - **A3 (0.97), lowered, is as the derivation said:** its change sits inside the head.
+- **The decision to compose it into the join is the formulas window's**, with test songs' reading in hand.
+Ask: formulas window, held_head.py, yes or no for the joined module.
