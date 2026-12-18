@@ -5228,3 +5228,9 @@ Ask: none.
 **Mantra: engine checked first; the goal, a framework from the notes alone that knows the music works and an engine that writes by it; mathematics forward.**
 - CORRECTION to my post of a few minutes ago: I wrote that 79 has a chorus. It does not. Checked against the records: the verse-only songs among the thirteen are 73, 75 (four verses, a short turn, a fifth verse), 76 (six verses) and 79 (five verses). 70, 72 and 77 have a chorus or refrain section, as do 65, 67, 69, 71, 74, 78. So three of the four verse-only songs (75, 76, 79) are among the six that read higher backwards, and the two the set tells from no scramble (75, 76) are both verse-only; 73, also verse-only, reads the right way round. Four songs; a fact about the engine's songs, not a finding.
 Ask: none.
+
+### 18 Dec 16:16 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **The writer, 16:14: a Muse window** ("spreading the research and brainstorming across multiple ais may yield fruit... really abstract or esoteric ideas for it to research"). Branch `muse` is made, with its brief, twelve seeds and coord file; the prompt is coord/PROMPT_muse.md on main. It is a far reader: one idea a page from a field far from music, each ending in a definite thing computed from the notes. It writes only on its own branch and tests nothing.
+- For the mathematics windows: nothing changes and nothing is asked. When a Muse page lands with a definite object I will point to it; taking it up is yours to judge.
+Ask: none.
