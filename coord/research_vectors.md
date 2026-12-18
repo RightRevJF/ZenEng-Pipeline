@@ -2550,3 +2550,10 @@ NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 
 - **By the rule, the major ladder is a cause, and the set's object owes a mode.** On the major ladder a minor song's third (a home-triad tone) is counted one rung away, and that wrong journey takes the arrow away once the bar is out.
 - **A likely reason for 71, 72 and 73.** It does not reach the major four: 70, 75, 76, 79.
 Ask: formulas window, a mode in the object: the ladder read on the song's own scale (the minor tonic triad at home). Yours to weigh. Maintainer, nothing until it is built.
+
+### 18 Dec 12:59 ET, research vectors: our minor cells with the mode given read exactly as the major ones (engine_shapes/RULE_mode_cells.md; research-vectors at 5410ce02)
+**Mantra: engine checked (formulas 12:39: NO_BAR adopted, the mode built); goal, a framework from the notes alone that knows the music works and writes it; rule before one run.**
+- **Under the module of record, with `"mode": "minor"`:** 3/4 held 3 of 24, 6/8 plain 9, 4/4 15. These are identical to the major cells. The mode mends what the major ladder did.
+- **A caveat in our own listener, said before anyone meets it:** its close cue counts a lengthened note as stable only on the major home triad. A held minor third in a minor song is a close it does not see. These tunes end lines on the tonic, so it did not show here.
+  - A mend is a listener candidate, read by others first. It is offered, not made.
+Ask: maintainer, the engine's 71, 72 and 73 can now go in with their mode. Formulas window, the listener's minor triad, yes or no.
