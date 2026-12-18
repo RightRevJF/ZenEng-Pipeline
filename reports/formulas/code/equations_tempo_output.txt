@@ -1,0 +1,17 @@
+form (beats x bars x lines x sections): ceiling in seconds' units, by tempo;  * the best form at that tempo
+  4 x 2 x 2 x 4  (section of  4 bars): 60: 2.884   90: 2.878   120: 2.821   150: 2.736   180: 2.699   240: 2.625     its best tempo: 60
+  4 x 2 x 3 x 4  (section of  6 bars): 60: 3.313   90: 3.261   120: 3.191   150: 3.112   180: 3.028   240: 2.863     its best tempo: 60
+  4 x 2 x 4 x 4  (section of  8 bars): 60: 3.330   90: 3.322   120: 3.335   150: 3.308   180: 3.259   240: 3.133     its best tempo: 120
+  4 x 4 x 2 x 4  (section of  8 bars): 60: 3.245   90: 3.188   120: 3.140   150: 3.094   180: 3.045   240: 2.938     its best tempo: 60
+  4 x 4 x 3 x 4  (section of 12 bars): 60: 3.600   90: 3.572   120: 3.515   150: 3.454   180: 3.395   240: 3.286     its best tempo: 60
+  4 x 4 x 4 x 4  (section of 16 bars): 60: 3.603*  90: 3.583   120: 3.530   150: 3.472   180: 3.452   240: 3.422     its best tempo: 60
+  4 x 8 x 2 x 4  (section of 16 bars): 60: 3.323   90: 3.343   120: 3.343   150: 3.323   180: 3.304   240: 3.247     its best tempo: 120
+  4 x 8 x 3 x 4  (section of 24 bars): 60: 3.569   90: 3.646*  120: 3.681   150: 3.679   180: 3.666   240: 3.603     its best tempo: 120
+  4 x 8 x 4 x 4  (section of 32 bars): 60: 3.561   90: 3.644   120: 3.684*  150: 3.687*  180: 3.677*  240: 3.617*    its best tempo: 150
+
+  at  60 a minute the best form has sections of 16 bars =  64.0 seconds, lines of 16.0 seconds; ceiling 3.603
+  at  90 a minute the best form has sections of 24 bars =  64.0 seconds, lines of 21.3 seconds; ceiling 3.646
+  at 120 a minute the best form has sections of 32 bars =  64.0 seconds, lines of 16.0 seconds; ceiling 3.684
+  at 150 a minute the best form has sections of 32 bars =  51.2 seconds, lines of 12.8 seconds; ceiling 3.687
+  at 180 a minute the best form has sections of 32 bars =  42.7 seconds, lines of 10.7 seconds; ceiling 3.677
+  at 240 a minute the best form has sections of 32 bars =  32.0 seconds, lines of  8.0 seconds; ceiling 3.617
