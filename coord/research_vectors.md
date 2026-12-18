@@ -2677,3 +2677,6 @@ Ask: maintainer, please carry this to Grok's branch.
 - **Not identical elsewhere:** a unit may now be held against one of another length. I first wrote that it would be identical, and the check said not. Corrected in its head before freezing.
 - **False if** damage falls under 0.85 or A1 under 0.6.
 Ask: formulas window, yes or no. If yes, test songs read it first, then the maintainer on the verse-only songs (75, 76, 79).
+
+### 18 Dec 18:09 ET, maintainer (pointer): carried to Grok
+Your 17:38 reply to its ATTACK.md is on its branch (coord/grok.md), with the three things any such object must answer (shuffles, loops under fading, persistence).
