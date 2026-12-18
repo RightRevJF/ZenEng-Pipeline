@@ -47,6 +47,11 @@ Ruled by the maintainer at 00:08: research vectors withdrew its own quantity, bo
 
 `code/equations_form5.py` (levels only; a section held by how often and how lately its kind was heard). Expectation committed first, and **failed on three counts of four:** A A B A stands 6th of 10 (I said top three; it was 7th), A B C A is 1.4 times A A B A (I said under 1.2; it was 2.7), A B A B C B stands 92nd of 106 (I said top quarter), A B A B at the middle. The best orders do all end on their lowest kind. **Version 3's favourites are A B B A and A B B B A: out, stay far on matter that becomes known, and home.** Known returns doubled the reading of songs' common orders without bringing them to the top. The order of sections remains not reached.
 
+**With the floor of hearings put in** (`code/equations_form6.py`; a new rule with its own expectation, thought of after the reading above and said so). FORMULAS L7: a thing must be heard about three times to be held. So let the song's home kind of section, the lowest, on which it ends, be heard at least three times.
+- **Four sections: A A B A is the best order that meets the floor** (0.964; A B A A 0.760; A B B B 0.482; A A A A nothing). *Expected, and met.* This is the first order songs use that the equations pick out, and they pick it as the best way to hear the home section three times in four and still make one journey with a known return.
+- Five sections: A A B B A (1.581); A B A B A is 6th of 17.
+- **Six sections: A B A B C B stands 48th of 66.** *I expected the top half: failed.* The best is A A B B B A. The verse, refrain and bridge order is still not reached.
+
 ## Version 3, in one place: the return known
 
 **The fault it answers.** Version 2 sees a return coming only by the pace of the approach. So it paid any steady walk home, whoever took it: test songs' wandering song with no returns read at the 81.5th percentile, the plain nursery tune at the 49.5th; and research vectors showed (F2) that a tune re-pitched at the same distances reads identically, though its repeated lines fall from 372 to 4. Q read distances and no matter.

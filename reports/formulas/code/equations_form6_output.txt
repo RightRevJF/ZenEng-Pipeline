@@ -1,0 +1,39 @@
+
+4 sections: 4 orders meet the floor. All of them, best first (up to twelve):
+   0.964   A A B A      A=0 B=1
+   0.760   A B A A      A=0 B=2
+   0.482   A B B B      A=1 B=0
+   0.000   A A A A      A=0
+   ... A A B A      stands 1 of 4 with 0.964
+
+5 sections: 17 orders meet the floor. All of them, best first (up to twelve):
+   1.581   A A B B A    A=1 B=2
+   1.359   A A B C A    A=0 B=2 C=1
+   1.359   A B C A A    A=0 B=2 C=1
+   1.359   A B C C C    A=2 B=1 C=0
+   1.314   A B B A A    A=0 B=1
+   1.180   A B A B A    A=0 B=1
+   1.017   A A B B B    A=1 B=0
+   1.016   A B A C A    A=1 B=2 C=2
+   0.994   A B B A B    A=1 B=0
+   0.930   A B B C B    A=1 B=0 C=2
+   0.896   A B A B B    A=2 B=1
+   0.891   A A A B A    A=0 B=1
+   ... A B A B A    stands 6 of 17 with 1.180
+   ... A A B A A    stands 13 of 17 with 0.891
+
+6 sections: 66 orders meet the floor. All of them, best first (up to twelve):
+   1.838   A A B B B A  A=0 B=1
+   1.650   A A B C C A  A=0 B=1 C=1
+   1.576   A B B B A A  A=0 B=1
+   1.571   A B A B B A  A=0 B=1
+   1.566   A A B C B A  A=0 B=1 C=1
+   1.559   A B B A B A  A=0 B=1
+   1.512   A A A B B A  A=0 B=1
+   1.494   A B B C C B  A=1 B=0 C=2
+   1.485   A B A C C A  A=0 B=1 C=2
+   1.483   A A B B A A  A=0 B=1
+   1.470   A B B A A B  A=1 B=0
+   1.439   A B A C C C  A=1 B=2 C=0
+   ... A B A B C B  stands 48 of 66 with 1.055
+   ... A A B A B A  stands 39 of 66 with 1.220
