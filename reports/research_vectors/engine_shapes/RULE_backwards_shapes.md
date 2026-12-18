@@ -22,3 +22,31 @@
 **Verdict:**
 - If metre alone carries the share above 1/2 while 4/4 stays under 1/2, the cause is how the bar stream reads metres other than 4/4, in the set or in the adapter. Say which, and mend nothing.
 - If held or summit carries it, the set's arrow reads the engine's own shapes backwards. That is a counterexample to the set.
+
+## Read (06:45 ET, one run; 12 seeds a cell; the share of seeds that read higher backwards)
+| metre | plain | tail | held | held + tail |
+|---|---|---|---|---|
+| 4/4 (early / late summit) | 5 / 7 | 6 / 7 | 8 / 8 | 4 / 4 |
+| 3/4 | 3 / 4 | 3 / 5 | **8 / 10** | **7 / 10** |
+| 6/8 in two | **12 / 12** | 6 / 6 | 4 / 3 | **9 / 10** |
+
+**Main effects:**
+- metre: 4/4 0.51, 3/4 0.52, **6/8 0.65**;
+- held: no 0.53, yes 0.59;
+- tail: no 0.58, yes 0.53;
+- summit: early 0.52, late 0.60.
+
+**Against the expectations:**
+- **E1, metre: in part.** 6/8 in two stands highest, but 3/4 does not, and 4/4 sits at a coin, not under one half.
+- **E2, held: wrong.** Held line ends *raise* the share. In 3/4 they take it from 0.25 to 0.75 to 0.83.
+- **E3, tail: wrong.** Tails matter, by interaction: in 6/8 they halve the effect of plain lines and raise that of held ones.
+- **E4, summit: wrong.** A late summit raises the share a little (0.60 against 0.52).
+
+**What is found:**
+1. **6/8 in two with plain long-short bars reads higher backwards on 24 seeds of 24.** Backwards, the bar becomes short-long, and every long note starts between beats. The bar stream codes that as far from home (2) for most of the song's time, and the set pays it as a journey.
+   - **The set pays long notes off the beat as distance travelled.** The adapter's reading of 6/8 as two beats (so the second and third eighths are "between beats") makes this acute.
+   - **This is in both the set and the adapter,** and it is the likeliest cause of the engine's eight compound-metre songs reading higher backwards.
+2. **Held line ends make backwards read higher, most of all in 3/4.** Walked backwards, a line opens on its long home note. The set's arrow reads that shape as at least as good as the forward one, against what the formulas window's page derives (quick rise, long fall). **That is a counterexample to the set on the engine's own shape,** and it does not depend on the adapter.
+3. **On these made-up songs in 4/4, direction is a coin** (0.51). The arrow the join reads strongly when its units are turned round inside (R1) is not read when the whole song is walked backwards with its rhythms reversed.
+
+Nothing is mended. The cause of the engine's 11 of 13 is most likely 1 for its 6/8 songs, and 2 for its 3/4 songs.
