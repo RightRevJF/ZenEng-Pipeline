@@ -27,3 +27,6 @@
 ## Said plainly
 - PATH's arrival worth alone (P2) failed T1 to T4, T6 and T10 on 17 Dec. **This proposes it as a cue inside the join's foresight, not as a quantity.** Whether that does better is not known.
 - It is the "prepared arrival" half of 17 Dec's two corners (EQUATIONS §2b), coming back where the join has room for it.
+
+## Closed (18 Dec, 10:05 ET), on test songs' first reading
+False by its own line: damage 0.81 against 0.85 asked. The nursery's reverse reads a hair above it, and ends_away rises from the 30th percentile to the 81.5th. The pull pays any plain cadence wherever it stands, so it does not serve as a third foresight cue. Nothing is mended.
