@@ -64,7 +64,10 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
-READ_MODE = 0        # 1 (a candidate, 18 Dec, test songs' ask): the mode is read from the notes, not given. A song is
+LEVELS_BUG = 0       # 1: the solver's section levels as they were wrongly sized from version 4 until 18 Dec 16:40.
+READ_MODE = 0        # 3 (a candidate, 18 Dec 16:30): Q is read under both modes and the LOWER reading counts; any label is
+                     #    ignored. 1 and 2 (dropped): the mode read from the notes by a rule (the third; the whole scale).
+                     #    Rule 1 follows: A song is
                      #    minor if it dwells longer on the minor third above home than on the major third; any label
                      #    the song carries is ignored. 0: the mode is as the song says (none: major).
 NO_BAR = 0           # 1 (a candidate change to the OBJECT, 18 Dec): the bar stream is left out of the path. A note's
@@ -283,7 +286,7 @@ def read_mode(song):
 def path(song):
     """-> on, dur, X (sounding time; one column for each stream: harmony, between, tune, bar) and the bounds of the
     song's own bars, lines and sections"""
-    if READ_MODE:
+    if READ_MODE in (1, 2):
         song = dict(song)
         song["mode"] = read_mode(song)
     ev = ladders(song)
@@ -369,6 +372,13 @@ def span(song=None):
 
 
 def Q(song, detail=False):
+    if READ_MODE == 3:                 # the mode that cannot be gamed: a song is credited with the lower of its two readings
+        outs = [_Q(dict(song, mode=mode), detail) for mode in (None, "minor")]
+        return min(outs, key=lambda o: o[0]) if detail else min(outs)
+    return _Q(song, detail)
+
+
+def _Q(song, detail=False):
     on, dur, X, scales = path(song)
     if len(X) < 3:
         return (0.0, {}) if detail else 0.0
@@ -503,6 +513,12 @@ def best_levels(order, choices=(0, 1, 2), unit=64.0, H=None):
         if best is None or key > best[0]:
             best = (key, lv, r, float((Z * Z).mean()))
     _, lv, r, z2 = best
+    # MENDED 18 Dec 16:40: on the one clock (CLOCK) r is read in real lengths and must be taken per unit, as rate() does,
+    # before it sizes the journey. Until now it was not, and since version 4 the kinds of section stood some hundreds of
+    # steps apart where the field inside a section spans 24: every song the solver wrote on the one clock was a square
+    # wave of sections, flat at the top of its rungs or flat at home. LEVELS_BUG = 1 gives the old sizes back, for the record.
+    if CLOCK and not LEVELS_BUG:
+        r = r / unit
     size = math.sqrt(r ** (2.0 / (2.0 - P_WORTH)) / z2) if z2 > 0 else 0.0
     return {k: size * v for k, v in zip(kinds, lv)}
 
