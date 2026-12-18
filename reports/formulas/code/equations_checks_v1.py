@@ -7,6 +7,7 @@ C. Every scale at once: climb Q blindly on a bare grid (4 beats x 4 bars x 4 lin
 import math, random, sys
 import numpy as np
 import equations as E
+E.SEEN = 0.0          # these are the checks of version 1 (the store alone); version 2's are in equations_checks_v2.py
 
 
 def rate(Z, p):

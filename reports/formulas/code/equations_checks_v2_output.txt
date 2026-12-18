@@ -1,0 +1,59 @@
+S. The best journey at each scale (0 to 9; the last unit is home), what it returns for its effort, and its share:
+   beats in a bar (4)       unit 0.125 H   9 7 5 0   a = 0.928
+   bars in a line (4)       unit 0.500 H   9 6 3 0   a = 1.378
+   lines in a section (4)   unit 2.000 H   6 9 4 0   a = 1.860
+   sections in a song (4)   unit 8.000 H   6 9 4 0   a = 2.044
+   sections in a song (6)   unit 8.000 H   5 5 6 9 4 0   a = 2.151
+   beats in a bar (3)       unit 0.125 H   9 6 0   a = 0.812
+   lines in a section (2)   unit 2.000 H   9 0   a = 0.614
+   law of shares for 4 x 4 x 4 x 4: 0.05, 0.15, 0.35, 0.46;  ceiling 2.690
+
+C. Every scale at once, on a bare grid of 128 beats:
+   the law of shares says: 0.09, 0.26, 0.62, 0.03;  ceiling 2.194
+   the solver's field: Q 2.190;  share of the effort note 0.09, bar 0.26, line 0.62, section 0.03
+      bars (0-9): 8 8 7 5 | 9 8 8 6 | 8 8 7 5 | 4 4 4 2 | 8 7 7 5 | 8 8 7 5 | 7 7 7 5 | 4 3 3 1
+      beats of the first four bars: 7 9 8 8 | 7 8 8 8 | 6 8 8 8 | 4 6 6 6
+   blind climb from a random start, seed 1: Q 1.642;  share of the effort note 0.22, bar 0.24, line 0.53, section 0.00
+      bars (0-9): 2 2 0 5 | 4 3 0 1 | 4 7 8 8 | 6 7 3 6 | 3 0 5 4 | 8 7 6 8 | 8 4 5 6 | 0 4 3 0
+      beats of the first four bars: 0 4 3 0 | 1 1 3 3 | 1 0 0 0 | 7 4 4 6
+   blind climb from a random start, seed 2: Q 1.629;  share of the effort note 0.26, bar 0.10, line 0.64, section 0.00
+      bars (0-9): 1 0 3 3 | 1 0 0 1 | 5 8 7 5 | 6 7 8 8 | 8 7 5 5 | 6 5 5 6 | 3 1 3 1 | 2 3 3 4
+      beats of the first four bars: 0 1 1 0 | 0 0 0 0 | 2 3 4 4 | 1 4 3 2
+   blind climb from a random start, seed 3: Q 1.732;  share of the effort note 0.25, bar 0.10, line 0.50, section 0.16
+      bars (0-9): 1 1 0 2 | 8 6 5 8 | 8 6 8 8 | 8 5 7 6 | 2 1 0 0 | 7 3 7 6 | 4 5 5 5 | 1 4 3 1
+      beats of the first four bars: 0 1 0 3 | 3 0 0 3 | 0 0 2 0 | 3 2 3 0
+   climbed on from the solver's field: Q 2.191;  share of the effort note 0.08, bar 0.26, line 0.62, section 0.03
+      bars (0-9): 8 8 7 5 | 9 8 8 6 | 8 7 7 5 | 4 4 3 1 | 7 7 7 5 | 8 8 7 5 | 7 7 7 4 | 4 3 3 1
+      beats of the first four bars: 7 8 8 8 | 7 8 8 8 | 6 8 8 8 | 4 6 6 5
+
+D. What lowers Q, on a bare grid of 4 beats x 4 bars x 4 lines x 4 sections (Q; share of the field's Q):
+   2.688  1.00   the field: each scale's best journey, sized by the law of shares
+   1.225  0.46   version 1's field (a slow rise and a return at once, at every scale, alike in size)
+   2.171  0.81   no journey of sections
+   2.314  0.86   no journey of lines within the section
+   2.542  0.95   no journey of bars within the line
+   2.644  0.98   no journey inside the bar
+   0.917  0.34   journeys only inside the bar
+   2.044  0.76   journeys only of sections
+   0.774  0.29   every scale's journey turned round in time
+   0.774  0.29   the field walked backwards
+   0.765  0.28   the same values, the bars in a random order
+   0.825  0.31   the same values in a random order of beats
+   the same field heard at 60 beats a minute: Q 2.865;  the field solved for that tempo: 2.887
+   the same field heard at 120 beats a minute: Q 2.688;  the field solved for that tempo: 2.688
+   the same field heard at 180 beats a minute: Q 2.537;  the field solved for that tempo: 2.572
+
+E. Does the solver solve Q? Songs it writes (40), against the yardstick generator's (40). NOT evidence for Q.
+   Q: written 2.513 (sd 0.172); generator 1.507 (sd 0.164)
+   gross damage to pitch                lowers Q on 1.00 of the written songs, 0.42 of the generator's
+   gross damage to length               lowers Q on 0.88 of the written songs, 0.35 of the generator's
+   gross damage to chord                lowers Q on 1.00 of the written songs, 0.60 of the generator's
+   gross damage to pitch+length+chord   lowers Q on 1.00 of the written songs, 0.30 of the generator's
+   sections shuffled                lowers Q on 0.72 of the written songs
+   lines shuffled inside sections   lowers Q on 0.97 of the written songs
+   walked backwards                 lowers Q on 0.97 of the written songs, 0.47 of the generator's
+   two written songs of one order stand 0.105 apart; two generator songs 0.259
+
+G. The slope of the path's spectrum by octave bands (1/f would be -1; white noise 0):
+   the solver's field, 256 beats: -1.25;  written songs' paths: -0.08 (sd 0.36);  the generator's songs: 0.15 (sd 1.76)
+   written notes against the field on its ground, beat by beat, one section, 20 songs: correlation 0.93 (sd 0.01)

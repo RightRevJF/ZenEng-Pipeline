@@ -257,42 +257,90 @@ P = Q
 
 
 # ------------------------------------------------------------------ the solver (EQUATIONS.md part 4)
-def journey(n, home_last=True, p=None):
-    """one journey of n units: n - 1 away, rising toward the return as the mirror of memory, and one at home.
-    Home at each scale is the mean of the unit that holds the journey, so the journey is written about its own mean:
-    what stands above the mean is the mirror, and the home unit lies as far below as the others together lie above.
-    Its size: effort is shared among the scales so that the last step of effort is worth the same everywhere, which
-    gives each scale the share  a^(2/(2-p)),  a = what a path of such journeys returns for its effort (rate())."""
+_SHAPE = {}
+
+
+def best_shape(n, unit=1.0, H=None, p=None, s=None):
+    """the best journey of n units, the last at home, for units of real length `unit` (beats): its n values, top = 1.
+    Version 1's answer (s = 0) is the mirror of memory, in closed form. With the return foreseen there is no closed
+    form that I have, so it is solved by number: a climb of the account's own reading from the mirror, from a quick
+    rise and long fall, from an arch, from a level stay and from random starts; the best end is kept.
+    (equations_foreseen.py is the same solution on its own, with its record of two withdrawn forms.)"""
     p = P_WORTH if p is None else p
-    if n < 2:
-        return np.zeros(n)
-    away = (n - 1 - np.arange(n - 1)) ** -0.5
-    r = np.concatenate([away, [-away.sum()]]) if home_last else np.concatenate([[-away.sum()], away])
-    z = np.clip(r, 0, None)
-    return r / math.sqrt((z * z).mean()) * rate(n, p) ** (1.0 / (2.0 - p))
+    s = SEEN if s is None else s
+    H = span() if H is None else H
+    key = (n, round(unit / H, 4), p, s)
+    if key in _SHAPE:
+        return _SHAPE[key]
+    if n < 3 or not s:
+        z = np.concatenate([(n - 1 - np.arange(n - 1)) ** -0.5, [0.0]]) if n >= 2 else np.zeros(n)
+        _SHAPE[key] = z
+        return z
+    rng = random.Random(1000 * n + int(1000 * unit / H))
+    t = np.arange(n - 1)
+    tiles = max(3, 48 // n)
+
+    def read(z):
+        Z = np.tile(z, tiles)
+        w, c = account(Z, None, p, real=np.full(len(Z), unit), H=H, s=s)
+        return (w / len(Z)) / (c / len(Z)) ** (p / 2) if c > 0 else 0.0
+    starts = [(n - 1 - t) ** -0.5, (n - 1.0 - t) / (n - 1), np.sin(np.pi * (t + 0.5) / (n - 1)), np.ones(n - 1),
+              np.concatenate([[0.5], (n - 2.0 - t[:-1]) / max(n - 2, 1)])] + [np.array([rng.random() for _ in t]) for _ in range(3)]
+    best = (-1.0, None)
+    for z0 in starts:
+        z = np.concatenate([np.clip(np.asarray(z0, float), 0, 1), [0.0]])
+        q = read(z)
+        for _ in range(1500):
+            y = z.copy(); k = rng.randrange(n - 1)
+            y[k] = min(1.0, max(0.0, y[k] + rng.gauss(0, 0.12)))
+            q2 = read(y)
+            if q2 >= q:
+                z, q = y, q2
+        if q > best[0]:
+            best = (q, z / max(z.max(), 1e-9))
+    _SHAPE[key] = best[1]
+    return best[1]
 
 
 _RATE = {}
 
 
-def rate(n, p=None):
-    """what a long path of journeys of n units returns for its effort: (worth a unit) / (effort a unit)^(p/2)"""
+def rate(n, p=None, unit=1.0, H=None, s=None):
+    """what a long path of best journeys of n units returns for its effort: (worth a unit) / (effort a unit)^(p/2)"""
     p = P_WORTH if p is None else p
-    if (n, p) not in _RATE:
-        Z = np.tile(np.concatenate([(n - 1 - np.arange(n - 1)) ** -0.5, [0.0]]), max(2, 480 // n))
-        w, c = account(Z, None, p)
-        _RATE[(n, p)] = (w / len(Z)) / (c / len(Z)) ** (p / 2)
-    return _RATE[(n, p)]
+    s = SEEN if s is None else s
+    H = span() if H is None else H
+    key = (n, p, round(unit / H, 4), s)
+    if key not in _RATE:
+        Z = np.tile(best_shape(n, unit, H, p, s), max(2, 480 // n))
+        w, c = account(Z, None, p, real=np.full(len(Z), unit), H=H, s=s)
+        _RATE[key] = (w / len(Z)) / (c / len(Z)) ** (p / 2)
+    return _RATE[key]
 
 
-def field_grid(beats, bars, lines, secs, top=None):
-    """the same journey at every scale, each riding on the next.
-    In the bar the first beat is home (the bar's ladder says so); above it the last unit is."""
+def journey(n, home_last=True, p=None, unit=1.0, H=None, s=None):
+    """one journey of n units, written about its own mean (home at each scale is the mean of the unit that holds the
+    journey): what stands above the mean is the best shape, and the home unit lies as far below as the others
+    together lie above. Its size: effort is shared among the scales so that the last step of effort is worth the same
+    everywhere, which gives each scale the share  a^(2/(2-p)),  a = rate()."""
+    p = P_WORTH if p is None else p
+    if n < 2:
+        return np.zeros(n)
+    z = best_shape(n, unit, H, p, s)[:-1]
+    r = np.concatenate([z, [-z.sum()]]) if home_last else np.concatenate([[-z.sum()], z])
+    return r / math.sqrt((z * z).sum() / n) * rate(n, p, unit, H, s) ** (1.0 / (2.0 - p))
+
+
+def field_grid(beats, bars, lines, secs, top=None, bpm=None):
+    """the best journey at every scale, each riding on the next. Each scale's journey is solved for its own unit's
+    real length. In the bar the first beat is home (the bar's ladder says so) and the journey runs from the second
+    beat to the next bar's first; above the bar the last unit is home."""
+    H = SPAN_SEC * (bpm or TEMPO) / 60.0
     N = beats * bars * lines * secs
-    T = np.tile(journey(beats, home_last=False), N // beats)
-    T = T + np.repeat(np.tile(journey(bars), lines * secs), beats)
-    T = T + np.repeat(np.tile(journey(lines), secs), beats * bars)
-    T = T + np.repeat(journey(secs) if top is None else np.asarray(top, float), beats * bars * lines)
+    T = np.tile(journey(beats, home_last=False, unit=1.0, H=H), N // beats)
+    T = T + np.repeat(np.tile(journey(bars, unit=beats, H=H), lines * secs), beats)
+    T = T + np.repeat(np.tile(journey(lines, unit=beats * bars, H=H), secs), beats * bars)
+    T = T + np.repeat(journey(secs, unit=beats * bars * lines, H=H) if top is None else np.asarray(top, float), beats * bars * lines)
     T = T - T.min()
     return T / T.max()
 
@@ -302,16 +350,17 @@ for _deg, _k in FIFTHS.items():
     BY_FIFTHS.setdefault(_k, []).append(_deg)
 
 
-def section_field(beats=4, bars=4, lines=4, step=1.0):
+def section_field(beats=4, bars=4, lines=4, step=1.0, bpm=None):
     """the field of one section, in ladder steps above its own lowest point: the three lower journeys, one on another"""
+    H = SPAN_SEC * (bpm or TEMPO) / 60.0
     N = beats * bars * lines
-    T = np.tile(journey(beats, home_last=False), N // beats)
-    T = T + np.repeat(np.tile(journey(bars), lines), beats)
-    T = T + np.repeat(journey(lines), beats * bars)
+    T = np.tile(journey(beats, home_last=False, unit=1.0, H=H), N // beats)
+    T = T + np.repeat(np.tile(journey(bars, unit=beats, H=H), lines), beats)
+    T = T + np.repeat(journey(lines, unit=beats * bars, H=H), beats * bars)
     return step * (T - T.min())
 
 
-def best_levels(order, choices=(0, 1, 2)):
+def best_levels(order, choices=(0, 1, 2), unit=64.0, H=None):
     """the level each kind of section stands at (how far its chords and tune sit from home), solved at the scale of
     sections: the choice that reads highest there, sized by the law of shares. A kind is the same notes each time
     (limit H1), so it has one level. Ties go to the choice whose last section stands lowest, then to the smallest."""
@@ -321,7 +370,7 @@ def best_levels(order, choices=(0, 1, 2)):
     for lv in itertools.product(choices, repeat=len(kinds)):
         X = np.array([lv[kinds.index(k)] for k in order], float)
         Z = np.clip(X - X.mean(), 0, None)
-        w, c = account(Z)
+        w, c = account(Z, None, None, real=np.full(len(Z), unit), H=span() if H is None else H)
         r = (w / len(Z)) / (c / len(Z)) ** (P_WORTH / 2) if c > 0 else 0.0
         key = (round(r, 9), -lv[kinds.index(order[-1])], -sum(lv))
         if best is None or key > best[0]:
@@ -408,7 +457,7 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, r
                     cands = []
                     for st in (-2, -1, 0, 1, 2):                  # the voice moves by steps, within its range (limits)
                         dg = pitch + st
-                        if abs(dg) > 6:
+                        if abs(dg) > 7:                          # an octave either side of home
                             continue
                         d7 = dg % 7
                         cands.append((abs(min(d7, 7 - d7) - want_t) + abs((0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want_b)
