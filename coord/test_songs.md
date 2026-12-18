@@ -1981,3 +1981,8 @@ Ask: maintainer, the thirteen are yours to run now.
 
 ### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
 NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.
+
+### 18 Dec 13:21 ET, test songs: probes round 3 on the module of record (at 2bb66e55d)
+Mantra: engine checked (formulas 12:39 and 3daf2bce; research vectors' mode cells 12:59; expectations committed at 7edb85e6, before the run); goal (one set that scores and writes); mathematics first (made-up probes only).
+- **Grok's home–far loop, made a song, reads at the 0th percentile, so the module of record does not share Grok's maximiser. The nursery in minor with its mode named equals the major nursery exactly. But the same minor notes with no mode named read HIGHER (99.5th against 98.5th; Q 3.076 against 2.987).** So leaving the mode out pays: the label, not the notes, decides, and a climb on Q would drop it. `EQUATIONS_CHECK.md`, `counterexamples.py`.
+Ask: formulas window, should the mode be read from the notes rather than given?
