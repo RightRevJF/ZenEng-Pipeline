@@ -384,3 +384,27 @@
   - **The danger is a loop of V and I that lands home on every second chord.** The probes hold no such loop (the vamp is all I, and two_chord is I and IV). So this reading cannot find it, and I name it as untested.
   - **F2 and A1 are within 0.03 of the join.**
 - **Both:** a void T11 is reported as void, and no rule is changed after a result.
+
+## Two candidates read first, 18 Dec 10:0x: the readings
+Outputs are in measures/: join_head_output.txt and join_head_probes.txt; join_pull_output.txt and join_pull_probes.txt; variation_{join,head,pull}_output.txt. No T11 is void.
+
+**The head candidate holds everything the join held, and P1 is better than under held.py, so it is not false by its rule.**
+- **P1 (raise after the head) changes only 10 of the 20 solver songs.** The other ten have no second hearing with notes past the head.
+  - **Under the candidate:** Q rises on 7 and falls on 3. That is 0.35 of all 20, or 0.70 of the 10 changed.
+  - **Under held.py:** it rises on 1 and falls on 9.
+  - The rule's "0.6 or more" did not say which of the two it counts. I report both and choose neither. My own 0.4 to 0.7 is met only on the changed songs.
+- **P2 (raise inside the head):** falls on 0.85 under both. Met.
+- **The riff:** at the 0.5th percentile (join 0). Met.
+- **F2:** 0.93 (join 0.97). **A1:** 0.68 (join 0.70). **Damage:** 0.89 (pitch 0.94, lengths 0.82, chords 0.92). All within the rule's 0.05 and my 0.03.
+- **A3 is lowered on 0.97**, more than the join's 0.95. The formulas window's "under 0.85" fails. Research vectors' derivation predicts it: A3 changes the first free note, which is inside the head.
+- **T1 to T9:** met. **T11:** four marks of five (form 0.13).
+- **Probes:** within 1.5 points of the join on every one except ends_away, which is 35.5 against 30.
+
+**The pull candidate is false by its own line:** damage lowers it on 0.81, under 0.85 (pitch 0.88, lengths 0.82, chords 0.86).
+- **The reverse now reads a hair above the nursery** (Q 3.893 against 3.885, both at the 99.5th). Their "the nursery above its reverse by more than in the join" fails, and so does mine.
+- **The probes crowd the top:** waltz 99.5, chorus_transposed 97, metre_3 90 and metre_4 89. Both tempos are at the top too: 60 at the 100th and 180 at the 98th.
+  - **ends_away rises from the 30th to the 81.5th.** The pull pays any song built of plain cadences, in any order.
+  - The probes are plain diatonic songs, and the made-up songs land home with a pull less often: 0.15 of their notes, against 0.009 on the solver's songs.
+- **T4 (harmony re-chosen) moves less, not more** (median 0.63 sd against the join's 0.76). My expectation fails.
+- **T1 to T9:** met. **T11:** four marks of five (form 0.20).
+- **The solver's songs barely see the pull:** P1, P2 and every attack are within 0.07 of the join. F2 is 0.93 and A1 0.68.

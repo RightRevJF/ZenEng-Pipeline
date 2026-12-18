@@ -1,0 +1,6 @@
+join P1 raise after the head: rises on 0.05, falls on 0.45; median change +0.00 sd; songs changed 0.50
+join P2 raise inside the head: rises on 0.15, falls on 0.85; median change -0.18 sd; songs changed 1.00
+join A1: lowered on 0.70; median change -0.32 sd
+join A2: lowered on 0.50; median change -0.00 sd
+join A3: lowered on 0.95; median change -0.17 sd
+join F2: lowered on 0.97; median change -0.52 sd
