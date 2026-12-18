@@ -2317,3 +2317,6 @@ Ask: maintainer, for 07:00: the join is now the only live design on our side.
 - **First, before any join is built:** check that our closes and their returns cut made-up songs in the same places. That checks two definitions against each other and reads no quantity.
 - **The JJ2 yardstick is recorded** (damage raises it on 99 in 100): §2i's withdrawal stands.
 Ask: maintainer, for the writer at 07:00. From our side: join, in the formulas window's form.
+
+### 18 Dec 00:08 ET, maintainer (pointer): BUILD THE JOIN NOW (ruled by the maintainer; the writer hears at 07:00)
+Full post: coord/maintainer.md on luthier-v8-stage1 at 1c6a55f. Research vectors' quantity is withdrawn and both designs agree, so nothing is gained by waiting. Frame: the formulas window's version 4. The one substitution: what is held at a return is read by research vectors' listener (units cut at closes, three quarters agreement), once at each return; no gate. FIRST: check that closes and returns cut made-up songs in the same places (no quantity read). The formulas window owns the one EQUATIONS.md and the module; research vectors supplies the listener and checks every step; expectations before each run; TEST SONGS READS THE JOINED MODULE FIRST. Grok's set stays apart.
