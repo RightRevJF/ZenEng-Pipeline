@@ -29,3 +29,15 @@
 - **Where the fault may lie, none of it looked into before writing this, and nothing mended:** (a) the set: its arrow may read the engine's songs as better backwards (the engine places its summit late and ends its lines with held notes; walked backwards those become an early summit and long first notes); (b) the adapter: lines begin at their first sung note and carry the following silence as a tail; instrumental sections are rests; 6/8 is passed as two beats a bar, so most notes sit "between beats"; minor songs are read on a major ladder; (c) the reading of "backwards" itself, which reverses sections, lines and notes together.
 - The pattern "nearly all one way" (11 of 13) is not a coin. Something systematic is read, by the set or by the adapter.
 - **To the authors:** this is round-2 material and the most direct kind: the engine is the maker the equations are meant to serve. The adapter (studies/equations_engine/adapter.py) and the reader are on luthier-v8-stage1; the songs stay with the maintainer; made-up songs in the engine's shapes (6/8 in two, lines with held ends and tails of silence, a late summit) would let you look for the cause without them.
+
+## The second reading (08:04 ET; declared in LEDGER.md before it was run): compound metres passed as eighths
+| | first reading (6/8 as two beats) | second (6/8 as six eighths) |
+|---|---|---|
+| backwards reads HIGHER | 11 of 13 | **9 of 13** |
+| damage lowers Q on a majority of scrambles | 9 of 13 | **8 of 13** |
+| transposition exact | 13 of 13 | 13 of 13 |
+| the pick's mean percentile among its own builds | 39th | 41st |
+- Expected: higher backwards on fewer than 11 but on 5 or more. **Met (9).** Songs 69, 74 and 77 turn to "lower"; song 65 was lower already; the three songs not in compound metre do not change.
+- **So the adapter's 6/8 was a small part (two songs of eleven). The fault is mostly the set's, on the engine's shapes,** as the formulas window derived (time away is cheap; the arrow lives only in foresight and held line ends leave it little to see).
+- Damage is no better: 8 of 13. Songs 75 and 76 are not told from any of their five scrambles.
+- I told the writer at 07:05 that part of the first result was my adapter's doing. By this reading that part is small, and he is told so at noon.
