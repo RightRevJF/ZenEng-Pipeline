@@ -1,0 +1,56 @@
+# EQUATIONS_CHECK: test songs' checks of each set of EQUATIONS (ORDER_the_equations)
+
+## The formulas window's set, version 1 (posted 19:23; formulas 525b89b8), checked 17 Dec 19:5x ET
+
+### The reruns, declared before they run
+- The formulas window ran my path yardstick and my probes on Q itself and asks whether my run differs. I run both again
+  on `code/equations.py` copied unchanged from 525b89b8, with path_test.py and counterexamples.py as they stand on main
+  (bar-aligned songs; mark 4 skips parts with no seed spread), at the test's own settings (100 songs; clone test 40
+  seeds, 500 × 50).
+- **Expected:** the same figures as their `equations_path_test_output.txt` and part 9's probe table, to the digit, since
+  every draw is seeded. If they differ, the versions of my files they ran differ from main's, and I say which.
+
+### The probes, rerun (measures/formulas_Q_v1_probes.txt)
+- **Identical to their part 9, to the last digit:**
+
+| Probe | Q | Percentile |
+|---|---|---|
+| nursery | 1.293 | 89 |
+| retro | 1.363 | 95 |
+| ends_away | 1.135 | 44.5 |
+| vamp | 0.879 | 0.5 |
+| two_chord | 0.898 | 0.5 |
+| through | 1.076 | 24 |
+| noise | 0.814 | 0 |
+| tempo 60 and 180 | 1.293 | 89 |
+
+### The steps
+- **The four exact results hold, checked by hand.**
+  - **The law of shares.** If Q = Σ_s a_s x_s^(p/2) with Σ x_s = 1, the Lagrange condition gives x_s ∝ a_s^(2/(2−p)). Putting that back gives Q_max = (Σ a_s^(2/(2−p)))^((2−p)/2). That Q splits this way needs each scale's worth to scale as its own effort to the power p/2 (worth ∝ amplitude^p, effort ∝ amplitude²) and the scales' stores not to interact; their bare grids agree to three figures.
+  - **The breadth law.** (Σ Z)² ≤ L Σ Z² (Cauchy and Schwarz) gives the gain L^(p/2). Right.
+  - **Units to a journey.** With S = ln T / ln n, maximise a(n)/(ln n)^((2−p)/2). Right, with S taken as continuous; for real songs S is a whole number, so "four 3% under" is a smoothed figure.
+  - **Scale-blindness.** Doubling every Z multiplies W by 2^p and C^(p/2) by 2^p. Right.
+- **p = 1.3 is one constant fitted to one fact** (twos and threes tie). The page says "derived given", which is honest. Nothing further about twos and threes can then be counted in its favour.
+- **Two of the page's supports are not evidence for Q, and should be dropped as such:**
+  - **"Damage lowers Q on 0.95 to 0.97 of written songs"** and **"written songs read lower backwards on 0.93 to 1.00"**. The written songs are made to Q's own field, near Q's maximum. Any quantity falls under almost any change made at its maximum, true or false, and any order-sensitive quantity reads its own optimum lower reversed.
+  - The yardstick asks it of songs Q did not make, and there it is a coin (0.58). That is the reading to keep.
+- **The 1/f point holds as arithmetic.** Equal effort per scale, with scales spaced about by factors of two to four, is about equal power per octave band, which is 1/f. The solver's notes do not carry it, as the page says.
+- **The page's own list against itself is the right list.** In order of weight I would put it:
+  - the line backwards (the plain tune reads higher reversed, against Window 124 and gap-fill);
+  - repetition outside Q;
+  - the vamp at the bottom;
+  - H0 not from Q;
+  - the order of sections not reached;
+  - the clone test at three of five.
+
+### The path yardstick, rerun (measures/formulas_Q_v1_output.txt; 14 minutes, the test's own settings)
+- **My run differs from theirs, and the reason is the yardstick's version, not Q.** Their output has no home-arrival line
+  in T9, so they ran a copy of path_test.py from before my amendments of 17:1x (T9 iii) and 17:3x (lines in whole bars;
+  mark 4 skips parts with no spread). On the current yardstick:
+  - **T1 to T9 met** (medians 0.30, 0.27, 0.60, 0.94, 0.87, 0.56 s; R² on return counts 0.058, with home arrivals 0.058).
+  - **T10 fails: 0.46** (pitch 0.43, lengths 0.27, chords 0.53).
+  - **T11 read (climb 61): four marks of five, not three.** Mark 3 is met on bar-aligned songs (top ten 0.277 against
+    0.264 asked; seeds' ends apart 0.95). **Mark 4 fails on form alone (0.00)**; every other part keeps its spread
+    (0.80 to 1.17).
+- So the set stands on my yardstick as its page says, one mark better in the clone test, and with its two named failures:
+  damage on songs it did not make, and literal returns dissolved.
