@@ -1,4 +1,8 @@
-"""A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026, 05:25 ET).
+"""WITHDRAWN, NEVER READ (18 Dec 2026). Research vectors' own check of the reason for it (their join/RULE_R1.md, rule
+first) came out false: known units turned round are lowered as often as new ones, so the greater-of hides nothing.
+Kept as record; the switch EITHER stays 0. What follows is the page as written before that reading.
+
+A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
 The join as frozen (equations_join.py at 7c6fc5e2) with one change, derived by research vectors (their join/DIRECTION.md,
 04:42): the two cues by which a return is seen coming join as "one or the other",
       A = 1 - (1 - A by pace)(1 - A by matter),

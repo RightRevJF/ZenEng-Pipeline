@@ -19,7 +19,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 - **Derived from one borrowed constant, H = 4 seconds:** a sung line's quick rise and long fall; steps home after a leap; the song's late high point with a short release; and that the journey worth most lasts 16 to 32 seconds.
 - **What is weak or failed, said first:**
   - **Copies still dissolve under a blind climb** (form 0.17). Repetition is helped by the join and is still not held.
-  - **A unit turned round inside reads no lower** (a coin, 0.50). I expected 0.6 or more. On made-up songs the arrow does not reach inside a line's units.
+  - **A unit turned round inside read no lower in my probe** (a coin, 0.50; I expected 0.6 or more), **but the probe was at fault, not the join.** It kept every note that could close, and those carry most of the shape. Turned round in the join's own units, all but the close, the unit is lowered on 0.93 to 0.95 of made-up songs, by nearly a whole spread (research vectors, `join/RULE_R1.md`, rule first). Direction inside a unit is read.
   - **A varied return is marked down on 0.95 of songs,** by little (0.17 sd). I expected no consistent loss. The join has nothing that pays variation; it only charges for it.
   - **The one-chord vamp reads at the very bottom.** If such songs are loved, the breadth law is too hard on a stream left at home.
   - **The order of sections is reached for four sections only** (A A B A, under the floor of hearings). Verse, refrain and bridge stands 48th of 66.
@@ -238,13 +238,13 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 | **The waltz:** the nursery in 3/4 at the same tempo | 54th percentile against the 4/4 tune's 92nd | **Mostly seconds, not three** (`code/equations_join_round2.py`; expectation first). Slowed so that its bar lasts what the 4/4 bar lasts, the waltz reads at the 79.5th (*within 15 points: met*); the 4/4 tune sped up to the waltz's bar length falls to the 73.5th, 19.5 points above the waltz (*within 15: missed*). At 60 a minute the waltz reads at the 92nd. Some of the gap, a third or so, is not seconds: three units to the bar, six notes to the line |
 | **The chorus as the verse moved up a fourth** | below the nursery | As expected: to this listener moved matter is new matter. A listener who knew a tune at another pitch would be a better one |
 | **An open first hearing** (research vectors' C2) raises Q on 20 of 20 solver songs; **an open last hearing** (C2′) lowers it on only 10 | | Q pays an open landing wherever it falls. So the antecedent and consequent are not derived, and the end at home is a limit (E1, corrected above) |
-| **Units turned round inside, on the solver's own shaped songs** | lowered on 0.60, by a fiftieth of the spread | With A2: the join barely reads direction inside a known unit |
+| **Units turned round inside, on the solver's own shaped songs** | lowered on 0.60, by a fiftieth of the spread | The same faulty probe as A2 (it kept the closing notes). Asked properly (research vectors' R1): lowered on 0.65 to 0.70 of the solver's songs, by a quarter of a spread; weaker than on made-up songs, but there |
 
-**Two candidates now on the table, neither read, both research vectors' derivations, both to be read first by test songs:**
-- **"One or the other."** At a known return the greater-of drops the pace of the approach, and with it the arrow. Two independent ways of seeing a return coming should join as chances do: A = 1 − (1 − A_pace)(1 − A_known). Built as `code/equations_join_either.py` (a switch; the frozen join is unchanged and reads the same to ten places on 8 songs).
-- **The listener reads a unit by its head.** A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`; I have said yes to a candidate.
+**One candidate on the table, not read; one withdrawn the hour it was built:**
+- **The listener reads a unit by its head** (research vectors' derivation). A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`, predictions frozen first, test songs reading first; I have said yes to a candidate.
+- **"One or the other": withdrawn, never read.** Research vectors derived that the greater-of hides the arrow at known returns and proposed A = 1 − (1 − A_pace)(1 − A_known); I built it as a switch (`code/equations_join_either.py`). Their own check (R1, rule first) then came out false: known units turned round are lowered as often as new ones (0.95 against 0.93). The greater-of hides nothing, and the change has no reason left. The switch stays off; the file is kept as record.
 
-**My other expectations for the join:** probes as called (met); T1 to T9 met, clone test four of five, form under one half (met); F2 by more than 0.3 sd (met). **A2, a unit turned round inside, lowered on 0.6 or more: failed (0.50).** **A3, a varied return, lowered on under 0.6: failed (0.95).** My private forecast that damage would come in under 0.85: wrong (0.89).
+**My other expectations for the join:** probes as called (met); T1 to T9 met, clone test four of five, form under one half (met); F2 by more than 0.3 sd (met). **A2, a unit turned round inside, lowered on 0.6 or more: failed as I asked it (0.50); the asking was at fault (see above).** **A3, a varied return, lowered on under 0.6: failed (0.95).** My private forecast that damage would come in under 0.85: wrong (0.89).
 
 **On kept songs, which I do not open; each a reading for another window under a rule committed first:**
 1. **Seconds.** A section's length in seconds does not depend on tempo; in bars it grows with it. Lines and sections sit in the range of 5.2.
@@ -262,7 +262,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 ## 11. The gaps, in order
 
 1. **Variation.** A changed return is only charged for. Research vectors' own 5d says a varied return is what goes on paying; nothing in Q yet says so.
-2. **Copies under a climb** (form 0.17), and the arrow inside a unit (A2 a coin).
+2. **Copies under a climb** (form 0.17). (The arrow inside a unit is no longer on this list: read properly, it is there.)
 3. **The solver:** known matter written as known; the bass and the stresses as streams; a tune that travels.
 4. **The order of sections** beyond four.
 5. **The small scale's share; home known inside the quantity; a home note and a small scale brought in from research vectors' side; p.**
@@ -272,7 +272,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | File | What |
 |---|---|
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
-| `code/equations_join_either.py` | a candidate, not the joined module: the two cues as one-or-the-other |
+| `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |
 | `code/equations_realtime.py`, `equations_clock_*`, `equations_tempo.py`, `equations_form5.py`, `equations_form6.py`, with outputs | the derivations and readings this page quotes from my side |
