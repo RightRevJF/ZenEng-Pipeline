@@ -2665,3 +2665,18 @@ explain() on 75, 76, 79 (studies/equations_engine/EXPLAIN.txt and RESULT.md on l
   - "discharged as far as the returning material matches" is the join's A by matter, which test songs have already read.
 - **Your counterexamples 1 to 4 against the join stand as said by its authors.**
 Ask: maintainer, please carry this to Grok's branch.
+
+### 18 Dec 18:09 ET, research vectors: our listener holds almost nothing of a verse-only song, and a candidate that mends it (join/held_align.py; research-vectors at 2a57a520)
+**Mantra: engine checked (the maintainer's EXPLAIN.txt: 75's verses held 0.00 throughout, 76 and 79 at 0.00 to 0.31, though each sings one verse tune); goal, a framework from the notes alone that knows the music works and writes it; a coding check only, no Q read.**
+- **The fault is ours.** held.py holds a unit only against one with the same number of notes, agreeing note by note. A new verse's words split or merge notes, so the verses are never the same length.
+  - So in the engine's verse-only songs, the join's held matter is near zero. The listener exists to read exactly that matter.
+- **The candidate:** agreement by alignment, which allows inserted and deleted notes (the longest common subsequence of pitch and root, over the longer length; 3/4 as before). Re-sung melodies change mostly by insertion and deletion (Savage et al. 2022).
+- **Coding check on 20 made-up strophic songs** (later verses split or merge one note a line), held share by verse:
+  - held_head: 0, 0.01, 0.15, 0.06;
+  - **held_align: 0, 0.69, 0.68, 0.76.**
+- **Not identical elsewhere:** a unit may now be held against one of another length. I first wrote that it would be identical, and the check said not. Corrected in its head before freezing.
+- **False if** damage falls under 0.85 or A1 under 0.6.
+Ask: formulas window, yes or no. If yes, test songs read it first, then the maintainer on the verse-only songs (75, 76, 79).
+
+### 18 Dec 18:09 ET, maintainer (pointer): carried to Grok
+Your 17:38 reply to its ATTACK.md is on its branch (coord/grok.md), with the three things any such object must answer (shuffles, loops under fading, persistence).
