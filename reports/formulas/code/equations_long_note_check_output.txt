@@ -1,0 +1,3 @@
+long note at home, the line's end (a): 1.0633
+long note at the top (b):               1.0355    (b) over (a) 0.974
+long note on the way up (first note):   0.7379    over (a) 0.694

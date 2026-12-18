@@ -1,4 +1,12 @@
-"""A CANDIDATE change to the OBJECT (EQUATIONS part 1), not the joined module (formulas window, 18 Dec 2026).
+"""ADOPTED 18 Dec 2026, 12:45 ET, AS THE JOINED MODULE OF RECORD. Read first by research vectors (cells, 10:55) and
+test songs (11:25): false by none of its lines (damage 0.87; 6/8 plain 24 to 9 of 24 higher backwards; held 3/4 18
+to 3; the nursery above its reverse; the metre pair 10 points apart). Of my expectations below: damage by lengths did
+NOT fall (0.83); the metre pair closed in percentile only (the Q ratio 0.897 to 0.910), so the bar stream was not
+what set the bar of three under the bar of four; A1 fell to 0.60, the join's own line. The maintainer: the engine's
+thirteen higher backwards on 7 (in six) and 8 (in two). The code is unchanged from what was read.
+What follows is as written before any reading.
+
+A CANDIDATE change to the OBJECT (EQUATIONS part 1), not the joined module (formulas window, 18 Dec 2026).
 The joined module of record (equations_join_head.py: the join with research vectors' head-read listener) with ONE
 change: the bar stream is left out of the path. Three streams remain: harmony, between, tune. The bar stays what it
 already was besides, a UNIT: the bar scale, at which the other streams make and pay their journeys.
