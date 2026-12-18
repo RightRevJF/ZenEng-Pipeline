@@ -538,7 +538,7 @@ Its floor G passes a song whose last chord root is 0, 1 or 6. It is run unchange
 - **T9 fails (iii) or (ii):** a sum over events tracks how many notes and arrivals home there are.
 - **The clone test:** I do not call it.
 
-## Grok's P(song) read first, 18 Dec 16:4x
+## Grok's P(song) read first, 18 Dec 16:41
 Outputs are in measures/: grok_output.txt and grok_probes.txt. T11 is not void (room 0.98; 222 steps of climb).
 
 **Every expectation I wrote from the code was met.**
