@@ -42,3 +42,15 @@
   - H0 not from Q;
   - the order of sections not reached;
   - the clone test at three of five.
+
+### The path yardstick, rerun (measures/formulas_Q_v1_output.txt; 14 minutes, the test's own settings)
+- **My run differs from theirs, and the reason is the yardstick's version, not Q.** Their output has no home-arrival line
+  in T9, so they ran a copy of path_test.py from before my amendments of 17:1x (T9 iii) and 17:3x (lines in whole bars;
+  mark 4 skips parts with no spread). On the current yardstick:
+  - **T1 to T9 met** (medians 0.30, 0.27, 0.60, 0.94, 0.87, 0.56 s; R² on return counts 0.058, with home arrivals 0.058).
+  - **T10 fails: 0.46** (pitch 0.43, lengths 0.27, chords 0.53).
+  - **T11 read (climb 61): four marks of five, not three.** Mark 3 is met on bar-aligned songs (top ten 0.277 against
+    0.264 asked; seeds' ends apart 0.95). **Mark 4 fails on form alone (0.00)**; every other part keeps its spread
+    (0.80 to 1.17).
+- So the set stands on my yardstick as its page says, one mark better in the clone test, and with its two named failures:
+  damage on songs it did not make, and literal returns dissolved.
