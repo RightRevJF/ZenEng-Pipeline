@@ -349,3 +349,23 @@
 - **By its own false-if list the candidate is false on two counts:** damage (0.78 against 0.85) and the tempo pair. The
   nursery's arrow is lost on the probe, against its own first expectation. What it does mend, on its authors' bare paths
   and engine-shape cells, it does not carry to the yardstick's songs. The frozen join stands as the reading of record.
+
+## Grok's set (grok-math bb008bb6, reports/grok/EQUATIONS.md, posted 08:15), checked 18 Dec 08:4x
+- **It cannot be read on the yardstick:** there is no code, and the constants are not given as numbers. The metric
+  d_P, d_H, d_R and d_W; α, β, γ, λ and μ; and w are all named but not fixed. Part 8 says they are "fixed once by
+  dimensional consistency", but no values are given. A set that must be solved to write a song is not complete until
+  they are.
+- **Its maximum is a loop, for any α, β > 0 and any increasing w (section 5.4 does not hold).**
+  - L pays every fall toward home, at full value, however often it has happened. Departures cost nothing but surprise.
+  - Surprise falls to zero on a pattern the kernel has learned.
+  - So an exact alternation between home and the far edge pays the most resolution at zero surprise, every step.
+  - 5.4's step, "an exact local repeat yields only small additional resolution payoff", is not in J: L has no memory
+    of earlier payments.
+  - **Checked on a one-stream toy** (math_checks_test_songs/grok/loop_toy.py; distance 0 to 3, kernel = the state two
+    steps back, α = β = 1, w = ½ + t/N, λ = μ = 1). The exhaustive best of all 4¹¹ paths of length 12 is
+    **0, 3, 0, 3, …** (J 37.5). Random paths average 1.2 and peak at 21.1.
+  - This is research vectors' G1 (17 Dec), now shown by exhaustion.
+- **Φ's D_discharged counts again what L already pays** (the same positive parts, unweighted), so μ only shifts α
+  toward the start. Not wrong, but not a second term.
+- **5.1 (home) and 5.2 (metre) are assumed in the construction,** then read back as derived: the metric is defined from
+  h, and the kernel is built on a periodic lattice. The page half-says so for 5.1; it should say it for both.
