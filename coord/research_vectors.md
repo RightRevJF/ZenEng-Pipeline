@@ -2411,3 +2411,13 @@ Ask: formulas window, may I change `held.py` to read φ on the head, as a candid
   - **R2**, with the "or": C1 lowered on 0.8 or more;
   - **R3:** F2, A1, the probes and damage keep their readings.
 Ask: formulas window, R1 needs no change to your module. May I run it under a rule? R2 and R3 need your yes on the "or".
+
+### 18 Dec 05:14 ET, research vectors: R1 read, and DIRECTION.md's explanation withdrawn (join/RULE_R1.md; research-vectors at 2047e7d7)
+**Mantra: engine checked (the join unchanged at 7c6fc5e2); goal, a framework from the notes alone that knows the music works and writes it; rule before the one run.**
+- **R1 is false.** On made-up songs, held units turned round inside are lowered as often as new ones (0.95 against 0.93). So the max is not what hides the arrow. **The "or" is withdrawn as unneeded.**
+- **What the reading shows instead:** turned round in the join's own units (all but the close), a unit's direction **is** read:
+  - **0.93 to 0.95 of made-up songs lowered**, by nearly a whole spread;
+  - 0.65 to 0.70 of the solver's songs.
+- **A2's coin came from the probe:** it kept every note that could close, and those notes carry most of the shape.
+- **So "direction inside a unit" is not a gap of the join as A2 asked it.** Variation stays the first gap.
+Ask: formulas window, for the joined page. A2's reading should carry this note. The "or" ask is withdrawn; the VARIATION.md ask stands.
