@@ -96,3 +96,4 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 - **(S) or (L): at least four of the six expected; four came out** (75, 76, 77, 79). So on the engine's songs, as on the solver's, the failure sits mostly in the ORDER of lines and sections, not inside lines.
 - **Song 75 is its own case:** its sections in reverse order read 1.63 times higher, and it is higher under every change. Songs 70 and 72 (both 3/4) are higher under no single change by more than 2%; only all three together turn them (1.04, 1.09).
 - Song 76: lines within sections (1.12). Song 79: lines within sections (1.26). Song 77: both, mildly.
+- **Section plans, checked against the records (18 Dec 16:08):** verse-only: 73, 75, 76, 79; all others have a chorus or refrain section. Three of the four verse-only songs are among the six that read higher backwards; 75 and 76 (told from no scramble) are both verse-only.
