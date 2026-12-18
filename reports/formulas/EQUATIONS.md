@@ -1,8 +1,40 @@
 # EQUATIONS. One set that scores a song and writes one
 
-Formulas window, **version 3**, 17 Dec 2026, 22:15 ET (version 2 was posted at 20:21; what version 3 adds is the next section, and everything below it is version 2's text, corrected where version 3 changes it). Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
+Formulas window, **version 3, with version 4 on trial** (the next section), 18 Dec 2026, 00:00 ET (version 2 was posted at 20:21; what version 3 adds is the next section, and everything below it is version 2's text, corrected where version 3 changes it). Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
 
 Mantra. 1. Checked first what the engine and my own pages hold: the paper's line in time (Window 124), gap-fill (Window 51), the song's summit (749.17); version 1 and test songs' check of it. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not by imitation. 3. Mathematics forward; no song opened; every figure is from bare paths or made-up songs; every expectation was committed before its run.
+
+## Version 4, on trial: one clock and one span
+
+**Two assumptions taken out.** Versions 1 to 3 counted memory in each scale's own units (a finished unit held as one thing) and multiplied a return's worth by its unit's length. Version 4 has one clock: **memory fades in real time, k(t) = (t/H + 1)^(−1/2), with the same H = 4 seconds that looks forward, at every scale, and no scale is weighted.** H is then the one span of the listener: how far back the present reaches before it fades, and how far ahead a return can be enjoyed. Module: `code/equations_clock.py` (KNOWN = 1, CLOCK = 1). Expectations were committed before each run.
+
+**What follows, by number** (`code/equations_realtime.py`, one scale, bare):
+
+| The journey's whole length | 0.5 s | 1 s | 2 s | 4 s | 8 s | 16 s | 32 s | 64 s | 128 s | 256 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| What the best journey of that length returns, of the best of all | 0.25 | 0.37 | 0.50 | 0.66 | 0.84 | 0.97 | **1.00** | 0.94 | 0.89 | 0.76 |
+
+- **The journey worth most lasts 16 to 32 seconds, and anything from 12 seconds to two minutes is within a tenth of it.** Derived from H alone: a shorter journey stores little before it is home (the reading grows as D^(p−1)); a longer one has forgotten its start. Eight to sixteen bars at 120 a minute is 16 to 32 seconds. *I expected the top between 8 and 40 seconds: met.*
+- The shapes are version 2's: where units are short, out at once and home by steps; where long, a late top and a step of release. *Met.*
+
+| Reading | Version 3 | **Version 4** | Expected for version 4 |
+|---|---|---|---|
+| Field against the law's ceiling (4×4×4×4 at 120) | 2.688 / 2.690 | **4.344 / 4.346**; a climb from the field gains nothing; a blind climb from a random start ends at 2.571 | "within 3%": met |
+| Shares of effort: beat, bar, line, section | 0.05, 0.15, 0.35, 0.46 | **0.05, 0.24, 0.44, 0.28** | "none under 0.10": **failed for the beat.** The effort now centres on the line, not the section; inside the bar it is still a twentieth |
+| The field walked backwards | 0.29 of itself | 0.41 | |
+| Probes: nursery; its reverse; the wandering song; noise; vamp | 80.5th; 68th; 17.5th; 0th; 0.5th | **85th; 62nd; 20th; 0th; 2nd** | met |
+| The nursery at 60 and at 180 a minute | 96.5th, 36th | **98.5th, 22nd** | "closer together": **failed; wider** |
+| T1 to T6; T7, T8; T9 | met | 0.35, 0.32, 0.65, 0.83, 0.93, 0.55; exact; met (R² 0.061) | met |
+| **T10: gross damage lowers Q** (songs Q did not make) | 0.81 | **0.85** (pitch 0.71, length 0.68, chord 0.64) | "0.7 or more": met. The best reading yet |
+| T11 clone test | four of five; form 0.00 | **four of five; form 0.00** | met |
+
+**On tempo, what the one clock says and what I make of it.** A field of four scales, solved afresh at each tempo, reads best near 60 a minute and 8% lower at 180: mild. But a given small song reads much higher slow (the nursery: 98.5th percentile at 60, 22nd at 180), because its journeys are a few seconds long and stand on the rising side of the table above. **The equations now say: a song whose journeys are short should be slow, and only a song with journeys of sixteen seconds and more can afford to be fast.** That is a statement that could be true; the one outside figure test songs hold (earworms the faster) points the other way. It stands against the set until read.
+
+**My recommendation:** version 4 should stand in place of version 3. It assumes less, derives one thing more (how long a journey should last), and reads no worse on any mark. The tempo reading and the beat's small share are its two open faults.
+
+## The order of sections under version 3: read, and still not reached
+
+`code/equations_form5.py` (levels only; a section held by how often and how lately its kind was heard). Expectation committed first, and **failed on three counts of four:** A A B A stands 6th of 10 (I said top three; it was 7th), A B C A is 1.4 times A A B A (I said under 1.2; it was 2.7), A B A B C B stands 92nd of 106 (I said top quarter), A B A B at the middle. The best orders do all end on their lowest kind. **Version 3's favourites are A B B A and A B B B A: out, stay far on matter that becomes known, and home.** Known returns doubled the reading of songs' common orders without bringing them to the top. The order of sections remains not reached.
 
 ## Version 3, in one place: the return known
 
@@ -362,6 +394,7 @@ ACT-R (Anderson and Schooler 1991): memory's fading. Lerdahl 2001, Lerdahl and K
 | File | What |
 |---|---|
 | `code/equations.py` | Q (path, scales, account with the return foreseen) and the solver (`best_shape`, `journey`, `field_grid`, `best_levels`, `write`); P = Q for the yardstick. `equations_posted_v1.py` is version 1's |
+| `code/equations_clock.py` (version 4 on trial), `equations_realtime.py` and output, `equations_clock_probes_output.txt`, `equations_clock_grid_output.txt`, `equations_clock_path_test_output.txt`; `equations_form5.py` and output; `JOIN_design_formulas.md` | version 4's derivation and readings; the order of sections under version 3; my design for the join |
 | `code/equations_known.py` (version 3's module: P = Q with KNOWN = 1), `equations_known_probes_output.txt`, `equations_known_path_test_output.txt`, `equations_known_checks.py` and output, `equations_known_units_output.txt` | version 3: the return known, its expectations and readings |
 | `ATTACK_round1.md`, `attack/` | round 1 of the attack on the other two sets, and my answers to theirs |
 | `code/equations_foreseen.py`, three outputs | the new term on one scale: three forms, two withdrawn |
