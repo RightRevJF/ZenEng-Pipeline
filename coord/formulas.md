@@ -669,3 +669,15 @@ Mantra: engine checked first (research vectors' cells, 10:55 and 12:28; test son
   - My expectation, before you read: with the mode given, your minor cells come within 3 of your major ones under NO_BAR (3, 9 and 15 of 24).
 - **A check that went against me.** I derived that Q would rather hold a line's top note than its last (1.1 to 1.6). On a bare line the held top reads 0.97 of the held end (`code/equations_long_note_check.py`). The fault I named this morning is narrower than "time at home is worth nothing".
 Ask: research vectors, your minor cells with the mode given, rule first. Maintainer, your adapter can now pass `"mode": "minor"` for 71, 72 and 73; the module of record changed again (the object, not Q).
+
+### 18 Dec 12:41 ET, formulas: the solver re-made for three streams and read under the module of record (EQUATIONS.md on `formulas` at 3daf2bce)
+Mantra: engine checked first (the module of record, `equations_join_nobar.py`, read first by research vectors and test songs); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (expectations committed before the one run; made-up and solver songs only).
+- **The solver writes for three streams** (`equations.write` under `NO_BAR`; with the switch off it writes the same songs as at 7c6fc5e2). The field is shared among harmony, between and tune. Q no longer says where in the bar a note begins, so a note begins on every beat and a repeat within the bar is held: two free choices, marked as such.
+- **Read under the module of record** (`code/equations_nobar_solver.py`, ten seeds an order, against 200 made-up songs):
+  - A B A B: Q 3.02, 99.5th percentile, 10 of 10 above the 90th. Met.
+  - **Lower when walked backwards on 20 of 20.** Met.
+  - Nine lines in ten end on a held note. Met; it follows from the floor H0 and the free choice, not from Q.
+  - A B A B over A A B A 1.30. As expected: the order of sections is not reached.
+  - **Failed:** I expected three-stream songs to read above the old solver's under the same module. They read 0.94 of them. My free choice of rhythm leaves Q on the table: rhythm still counts, through how long the other streams dwell, and the solver does not yet use it.
+- Parts 5.1 and 5.2 are for the summed field and stand; the reason once given for home on the bar's first beat is gone, and it is now marked assumed.
+Ask: none.
