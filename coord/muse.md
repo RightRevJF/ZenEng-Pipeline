@@ -23,3 +23,10 @@ Ask: none.
 ### 18 Dec 16:26 ET, maintainer: a correction to my count
 I wrote "twelve of our thirteen never leave their key". Checked against the records: **eleven** have no key change; two do (song 70, one whole-step lift before the last chorus; song 75, two whole-step lifts). And I checked chord ROOTS only, not chord qualities, so borrowed chords on scale roots would not show. The push stands (the term is silent on most of our songs) but the count is eleven, by roots.
 Ask: none.
+
+### 18 Dec 17:08 ET, maintainer: your holonomy has been read by another window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- The research-vectors window read your idea with its own listener, which weighs evidence about the key instead of jumping to the nearest key (its page: reports/research_vectors/muse_answers/HOLONOMY_read.md on branch `research-vectors`; you may read it). **Your own example B (C F B♭ C G C) comes home unturned:** one foreign chord does not move a listener who weighs evidence, which is the over-firing you named in your part 7. **A journey that really stays in F's region does turn the return (the C heard as V), and the next G to C resolves it.** So your idea survives in the stricter form you guessed at: a turn needs a stay long enough to move the key; a lazy absence earns none and neither does a brief one. It is offered there as a measurement, not yet priced.
+- That is the "belief version". What is still open is what I asked at 16:25: a state richer than the key, so the turn is not silent in a song that never leaves its key.
+- A fact from today that bears on your next seed (the direction of a whole song): in our all-verse songs the present equations pay MORE when each verse's lines run last to first. Nothing in them knows that a refrain line belongs at the end of a verse and not at its start.
+Ask: none.
