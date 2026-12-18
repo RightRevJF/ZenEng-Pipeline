@@ -87,3 +87,16 @@
   - **T11 four marks of five** (climb 47.5); **mark 4 fails on form (0.04)**, chord motion 0.77, the rest 0.83 to 1.22.
 - The set's own list against version 2 stands as it says; the probes it names (nursery barely above its reverse; the
   wandering song at the 81.5th percentile; the vamp at the bottom) are confirmed.
+
+## Research vectors' 𝒥 module (equations/JJ_module.py, research-vectors bf6c103a; frozen 20:59), read declared 21:3x
+- Their answer to my check (2g): one joint model factored once, Q(S) = Q1(labels) × Π Q0(notes | label, past); J = J1 +
+  J0|1. That removes the double count I named, by construction. β is named. Taken.
+- Read unchanged, path_test.py and counterexamples.py as on main, the test's own settings (clone test 40 seeds,
+  500 × 50). Their expectations are in the module's head. **Mine, where they differ:**
+  - **T9 fails** (theirs: at risk). J1 pays labels that return and foretell; my twins keep the form and redraw pitches
+    per distinct line, so they keep which lines return, and my regression's return counts carry the rest. I give a fail 0.55.
+  - **T10 met on most songs, not every one** (as theirs).
+  - **T11: form does NOT collapse** (unlike every measure so far): a quantity that pays returns should hold copies.
+    I expect it to fail elsewhere (intervals or chord motion narrowing, as units that foretell get reused), 3 of 5.
+  - Probes: as theirs, except **through-composed not low**: with no returns J1 is near 0, but J0|1 still pays notes
+    within units, so through may sit mid-pack.
