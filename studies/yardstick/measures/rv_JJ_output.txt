@@ -1,0 +1,113 @@
+{
+ "results": {
+  "P_sd_over_songs": 0.11307711522875984,
+  "T1 sections shuffled": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.1423276207053354,
+   "share_moved": 0.86
+  },
+  "T2 lines shuffled inside sections": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.2302943146392555,
+   "share_moved": 1.0
+  },
+  "T3 backwards": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.36237972153488446,
+   "share_moved": 0.99
+  },
+  "T4 harmony re-chosen": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.06960326973710065,
+   "share_moved": 0.68
+  },
+  "T5 harmony all home": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.10896486022230857,
+   "share_moved": 0.78
+  },
+  "T6 rhythm re-dealt": {
+   "applies_to": 100,
+   "median_dP_over_sd": 0.30146662921078093,
+   "share_moved": 0.85
+  },
+  "T7 transposition exact": {
+   "exact_on": 1.0
+  },
+  "T8 bars of silence exact": {
+   "exact_on": 1.0
+  },
+  "T9 not a count of returns": {
+   "twin_median_over_pair_median": 0.8901473595074877,
+   "R2_on_return_counts": 0.13585872952015787,
+   "R2_on_return_counts_and_home_arrivals": 0.13597457666701818
+  },
+  "T10 gross damage lowers": {
+   "all": 0.75,
+   "pitch": 0.82,
+   "length": 0.68,
+   "chord": 0.76
+  },
+  "T11 clone test": {
+   "D0": 0.3301854769747148,
+   "D1": 0.33949592370840226,
+   "near_medoid": 0.0125,
+   "seed_ends_apart": 0.625,
+   "top10_dist": 0.343752638533144,
+   "part_spread_ratio": {
+    "intervals": 1.3999051843932542,
+    "duration ratios": 1.2337884386811162,
+    "contours": 1.0626218174920978,
+    "form": 0.3846745764508115,
+    "range": 1.1171943749563968,
+    "notes a bar": 1.2130044924224186,
+    "chord motion": 1.111157092744775,
+    "home-chord share": 1.2427512819607498,
+    "chords a beat": 0.9999999999999993,
+    "section order": 0.7885277031199385
+   },
+   "template_rhos": [
+    0.18949343339587246,
+    0.0326454033771107,
+    -0.003564727954971858,
+    -0.016885553470919325,
+    -0.027954971857410884
+   ],
+   "template_rhos_length_held": [
+    0.030919447453869153,
+    0.029713278070215187,
+    -0.12950290048182758,
+    -0.1738497213613259,
+    -0.20190062508163648
+   ],
+   "room_median": 1.0,
+   "room_share_seeds_ge_0.10": 1.0,
+   "climb_steps_median": 14.0,
+   "VOID": false,
+   "mark5_length_held": true,
+   "marks": {
+    "1 no collapse (D1 >= 0.8 D0)": true,
+    "2 no single attractor (<= 0.2 near the medoid)": true,
+    "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": true,
+    "4 no part collapses (each spread >= half)": false,
+    "5 no template wins (at most 1 of 5 rho >= 0.3)": true
+   },
+   "PASS": false
+  }
+ },
+ "marks": {
+  "T1 sections shuffled reads differently": false,
+  "T2 lines shuffled inside sections reads differently": true,
+  "T3 backwards reads differently": true,
+  "T4 harmony re-chosen reads differently": false,
+  "T5 harmony all home reads differently": false,
+  "T6 rhythm re-dealt reads differently": false,
+  "T7 transposition exact": true,
+  "T8 bars of silence exact": true,
+  "T9 not a count of returns": true,
+  "T10 gross damage lowers on every song": false,
+  "T11 clone test": false
+ },
+ "PASS": false,
+ "T11_void": false
+}

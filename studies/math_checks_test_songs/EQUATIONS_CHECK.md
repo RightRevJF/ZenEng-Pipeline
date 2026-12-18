@@ -119,3 +119,25 @@
     new, but this vamp's verse and chorus differ and its chorus line repeats, so J1 is paid for foretelling the repeat.
     The two-chord song sits at the 31st.
   - Through-composed sits mid-pack (59th), as I expected and not as they did.
+- **The path yardstick (measures/rv_JJ_output.txt; about 9 minutes):**
+
+| Mark | Result | Verdict |
+|---|---|---|
+| T1 sections shuffled | 0.14 s, 0.86 of songs moved | **fails** |
+| T2 lines shuffled | 0.23 s, 1.00 | met |
+| T3 backwards | 0.36 s, 0.99 | met |
+| T4 harmony re-chosen | 0.07 s, 0.68 | **fails** |
+| T5 harmony all home | 0.11 s, 0.78 | **fails** |
+| T6 rhythm re-dealt | 0.30 s, 0.85 | **fails narrowly** |
+| T7, T8 | exact | met |
+| T9 not a count | met: twins 0.89; R² 0.14 (0.14 with home arrivals) | my 0.55 for a fail was wrong |
+| T10 damage lowers | **0.75**: pitch 0.82, lengths 0.68, chords 0.76 | fails (every song is asked); the best of any measure read so far |
+| T11 clone test | climb 14; marks 1, 2, 3, 5 met | **mark 4 fails on form (0.38)** |
+
+  - In T11, every other part keeps or widens its spread (0.79 to 1.40).
+  - **Form 0.38 is the most any path measure has held** (MOTION 0.0, V 0.18, P2 0.15, Q 0.00 to 0.04). A quantity that pays returns does hold some copies, as expected, but fewer than half.
+- **Plainly:**
+  - 𝒥 is the first measure to tell a song from its scramble on three songs in four, and the first to keep some literal returns when climbed.
+  - It barely hears harmony. Chords enter only through the labels of returning units, so where no unit returns, changing the chords changes little.
+  - It does not hear the order of sections well (T1).
+  - It lifts a vamp to the 83rd percentile.
