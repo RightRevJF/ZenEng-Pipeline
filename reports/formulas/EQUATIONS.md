@@ -1,8 +1,45 @@
 # EQUATIONS. One set that scores a song and writes one
 
-Formulas window, **version 2**, 17 Dec 2026, 20:30 ET. Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
+Formulas window, **version 3**, 17 Dec 2026, 22:15 ET (version 2 was posted at 20:21; what version 3 adds is the next section, and everything below it is version 2's text, corrected where version 3 changes it). Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
 
 Mantra. 1. Checked first what the engine and my own pages hold: the paper's line in time (Window 124), gap-fill (Window 51), the song's summit (749.17); version 1 and test songs' check of it. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not by imitation. 3. Mathematics forward; no song opened; every figure is from bare paths or made-up songs; every expectation was committed before its run.
+
+## Version 3, in one place: the return known
+
+**The fault it answers.** Version 2 sees a return coming only by the pace of the approach. So it paid any steady walk home, whoever took it: test songs' wandering song with no returns read at the 81.5th percentile, the plain nursery tune at the 49.5th; and research vectors showed (F2) that a tune re-pitched at the same distances reads identically, though its repeated lines fall from 372 to 4. Q read distances and no matter.
+
+**What is added: no constant and no ladder, one clause.** *A return is also seen coming when the stretch has been heard before.* If the stretch from a journey's top to its landing is matter the listener holds (φ between 0 and 1), he knows from the top's first moment when home comes, however sudden the drop:
+
+    A = max( A by pace ,  φ · (1 − exp(−(the time from the top's start to the landing) / H)) )
+
+φ of a line is what memory holds of it: the sum over earlier sections of (its best agreement with a line there) × k(g), not above 1, with the same k as everywhere. Version 1's withdrawn "heard" ladder put matter into the *distance* and failed four ways. This puts it into the *foresight*. Module: `code/equations_known.py` (`equations.py` with KNOWN = 1). Expectations were committed before any run (in that file).
+
+| | Version 2 | **Version 3** | Expected for version 3 |
+|---|---|---|---|
+| nursery tune (percentile among made-up songs) | 49.5th | **80.5th** | "above the 60th": met |
+| the wandering song with no returns | 81.5th | **17.5th** | "nursery above it": met |
+| the nursery backwards | 46th | **68th** | "nursery above its reverse": met (2.183 against 2.100) |
+| vamp; two-chord song | 0.5th; 0.5th | 0.5th; 1.5th | "rises but stays under the median": met |
+| a tune re-pitched at the same distances (40 made-up songs) | identical on 0.88 | **identical on none; lowered on 0.90** (by little: 0.06 sd at the median, since the chords, half of the agreement, are untouched) | "lowered on 0.7 or more": met |
+| **T10: gross damage lowers Q, on songs Q did not make** | 0.43 | **0.81** (pitch 0.70, length 0.68, chord 0.61) | "fails near a coin": **wrong, the right way.** The best of any set so far; still short of "every song" |
+| T1 to T6 (median change, in sds); T7, T8; T9 | all met | 0.39, 0.25, 0.60, 0.78, 0.93, 0.46; exact; met, R² on the count of returns 0.065 | "T9 at risk, R² above 0.2": **wrong**: Q is still not a count of returns |
+| T11 clone test | four of five; form 0.04 | **four of five; form 0.00** | "form above 0.04": **wrong. A blind climb still dissolves every copy** |
+| my copies check: a change made in every copy reads at or above the same change in one | 0.32 | **0.26** | "0.6 or more": **failed.** (The statistic is confounded: most changes harm a song written to the field, and a harm done in every copy is done twice. It does not show that Q holds copies, and I do not claim it) |
+| tempo 60 against 180, the same tune | 1.478, 1.463 | **2.397, 1.935** (96.5th against 36th) | not called. **The preference for slow is now strong, and I still do not trust it** |
+
+**What follows, and joins versions 1 and 2** (`code/equations_known_units_output.txt`; the best journey and count of units, for matter the listener holds and for new matter):
+
+| The unit | New matter: best journey; best counts | Held matter: best journey; best counts |
+|---|---|---|
+| a bar (H/2) | 9 6 3 0: out at once, steps home; five or six | 9 9 9 0: stay far, drop home; five or six |
+| a line (2H) | 6 9 4 0: a step of release; **three and four tie**, two at 0.42 of them | 7 9 0: late top, home at once; three best, four 3% under, **two 7% under** |
+| a section (8H) | 6 9 4 0; **three and four tie**, two at 0.38 | 9 0 or 7 9 0; **two and three tie** (2.095, 2.090), four 3% under |
+
+- **New matter must show the way home; known matter may drop home at once.** A return nobody has heard before can be seen coming only by its pace, so it comes by steps or with a step of release. A return the listener knows is seen coming because he knows it, and version 1's shape (a slow rise, the top last, home at once) is then the best.
+- **Pairs belong to known matter.** For matter the listener holds, two and three units to a journey tie at the scale of sections, exactly as version 1 found for everything. For new matter a pair is worth less than half. So the equations now say: verse and refrain can go in pairs because the refrain is known; a new section needs a third unit to come down in. *Derived; not yet set against any fact.*
+- **F2 is answered in kind, and A1 with it:** what Q could not read (which matter returns) now enters through what the listener holds. It is my own reading of matter (agreement of lines laid from their starts), cruder than research vectors' labels; theirs could take its place.
+
+**What version 3 does not mend:** form under a blind climb (0.00); the solver still writes every section as new matter; the order of sections has not been read again; tempo is worse; a home note, a small scale and the ground (H0) are as before.
 
 ## What changed from version 1, in one place
 
@@ -25,10 +62,11 @@ What it cost: version 1's result that two and three units to a journey are equal
 
 - **One quantity, Q, and its solution.** On a bare grid the field the solver builds reads 2.688 where the law of shares gives a ceiling of 2.690; a blind climb starting from the field gains 0.05%; blind climbs from random starts end a quarter below it.
 - **Exact on bare grids:** the law of shares and the ceiling (to three figures); the breadth law (streams should leave and land together).
+- **On songs it did not make, gross damage lowers Q on 0.81 in version 3** (0.43 in version 2).
 - **On the path yardstick: four marks of five in the clone test.** T1 to T9 met. Form fails (0.04): nothing in Q holds a copy. (Version 1 is also four of five on the current yardstick, by test songs' rerun at 20:09; my own run of it used a copy of the yardstick from before their amendments and read three. Version 2 was run on the current one. No gain is claimed.)
 - **What is weak or failed, said first:**
-  - **The plain tune now reads above its own reverse, but by a hair** (1.467 against 1.447), and stands only at the middle of made-up songs (49.5th percentile; version 1: 89th). **A wandering stepwise song with random chords and no return reads at the 81.5th.** Version 2 has traded version 1's fault for a milder one of the same kind: it pays any steady walk home, whoever takes it.
-  - **Twos are lost.** By version 2 a journey of two units is worth less than half a journey of three or four at the scale of lines and sections. Songs are full of pairs.
+  - *(Version 2's fault, answered in version 3 above:)* the plain tune read above its own reverse by a hair and stood at the 49.5th percentile, while a wandering song with no return read at the 81.5th. In version 3: 80.5th, 68th, 17.5th.
+  - **Twos are lost for new matter, and return for known matter** (version 3 above). For new matter a journey of two units is worth less than half a journey of three or four at the scale of lines and sections.
   - **The order of sections it prefers is not the one songs use.** Its best order of four is A B C A (home, far, a step of release, home): more than twice A A B A or A B A B. Verse-chorus-bridge stands 84th of 106.
   - **Almost all the worth is in the large scales.** Lines and sections carry 0.81 of the effort; what happens inside the bar, 0.05. A field with no journey inside the bar at all loses 2%. I doubt this.
   - **Q now reads tempo, and prefers slow** (2.87 at 60 beats a minute against 2.54 at 180, the same field). Nothing in Q counts what a second costs, so tempo is not solved.
@@ -54,6 +92,7 @@ What it cost: version 1's result that two and three units to a journey are equal
       A_r = Σ_{i in the fall} exp(−[t_go(i) − d_i]₊ / H) · (1 − exp(−d_i / H)),   not more than 1 − exp(−D_fall / H)
 
   with d_i the unit's real length and D_fall the fall's. A drop at once has A = 0. A steady descent has A = 1 − exp(−D_fall/H).
+- **The return known (version 3).** A_r is the greater of that and φ·(1 − exp(−D_known/H)), φ being how well the stretch from the top to the landing is held and D_known its real length up to the landing.
 
 **The quantity.**
 
@@ -285,6 +324,7 @@ What is lost by what, on a bare grid of four scales, one stream (`equations_chec
 |---|---|---|
 | p, how fast a return's worth grows with what it pays | 1.3 | **Bounds derived** (1 < p < 2). **Value:** fixed in version 1 by a tie that version 2 has undone; it is now where three and four units tie at the large scales. Not secure |
 | H, how far ahead a return is enjoyed | 4 seconds | **Borrowed** range 2 to 8 s (the felt present). Not fitted. Where the top stands turns on it: early for units under H, late for units over 2H |
+| φ, how well a stretch is held (version 3) | 0 to 1 | The same memory k over earlier sections; agreement of two lines = same degree (half) and same chord (half), laid from their starts. The halves are **assumed** |
 | s, how much a return seen coming adds, at most | 2 | **Assumed.** 1 to 3 give the same shapes and the same tie; the shares of effort and the size of time's arrow do depend on it |
 | Memory's exponent and offset | ½; one unit of the scale read | **Borrowed** (ACT-R); "of the scale read" **assumed** |
 | Effort: the square of distance; squares add over streams; the store takes their sum | | **Assumed** |
@@ -312,8 +352,8 @@ ACT-R (Anderson and Schooler 1991): memory's fading. Lerdahl 2001, Lerdahl and K
 
 ## 11. The gaps, in the order I would take them
 
-1. **Who is walking home.** Q pays any steady approach, a random walk's as well as a tune's. What makes an approach this song's own return, and not an accident, is the same gap as "what is home in matter": repetition, the refrain, why A A B A is good.
-2. **Twos.** Read the return foreseen across scales (an approach inside the away unit of a pair), then see whether pairs come back.
+1. **Copies under a climb.** Version 3 lets matter in through foresight and answers the wandering song and F2, but a blind climb still dissolves every copy (form 0.00). Either the reading of what is held must be sharper (research vectors' labels), or holding copies alike is truly a limit.
+2. **The solver and the order of sections under version 3.** The solver writes every section as new matter; for held matter the best journeys and counts differ (pairs; home at once). The order of sections should be read again with φ: A A B A and verse-refrain pairs may now stand where songs put them. Not run.
 3. **The small scale.** By these numbers nothing inside the bar matters. Either H is not one span but one for each scale of hearing, or the worth of a small return is not counted for its length.
 4. **Home known inside the quantity;** tempo; the bass and the stresses as streams; rungs alike across streams.
 
@@ -322,6 +362,8 @@ ACT-R (Anderson and Schooler 1991): memory's fading. Lerdahl 2001, Lerdahl and K
 | File | What |
 |---|---|
 | `code/equations.py` | Q (path, scales, account with the return foreseen) and the solver (`best_shape`, `journey`, `field_grid`, `best_levels`, `write`); P = Q for the yardstick. `equations_posted_v1.py` is version 1's |
+| `code/equations_known.py` (version 3's module: P = Q with KNOWN = 1), `equations_known_probes_output.txt`, `equations_known_path_test_output.txt`, `equations_known_checks.py` and output, `equations_known_units_output.txt` | version 3: the return known, its expectations and readings |
+| `ATTACK_round1.md`, `attack/` | round 1 of the attack on the other two sets, and my answers to theirs |
 | `code/equations_foreseen.py`, three outputs | the new term on one scale: three forms, two withdrawn |
 | `code/equations_checks_v2.py`, output | S: each scale's journey. C: field against blind climbs. D: what lowers Q. E: the solver's songs. G: spectrum |
 | `code/equations_v2_expected.txt`, `equations_v2_probes_output.txt`, `equations_path_test_output.txt`, `equations_v2_units_output.txt`, `equations_form4.py` and output | version 2's expectations and readings |

@@ -1,0 +1,4 @@
+KNOWN = 0: 40 made-up songs Q 1.491 (sd 0.164);  re-pitched within rungs: identical on 0.88, lowered on 0.10, median change +0.00 sd
+   copies: of 3000 single-note changes on 20 written songs, one copy alone lowers Q on 0.68; 'every copy' reads at or above 'one copy' on 0.32; of the 783 that raise Q in one copy, every copy raises it more on 0.96
+KNOWN = 1: 40 made-up songs Q 2.016 (sd 0.182);  re-pitched within rungs: identical on 0.00, lowered on 0.90, median change -0.06 sd
+   copies: of 3000 single-note changes on 20 written songs, one copy alone lowers Q on 0.72; 'every copy' reads at or above 'one copy' on 0.26; of the 717 that raise Q in one copy, every copy raises it more on 0.70

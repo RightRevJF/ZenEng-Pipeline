@@ -1,0 +1,7 @@
+How many units to a journey when the matter is held (phi = 1) and when it is new (phi = 0); a(n)/(ln n)^0.35; p = 1.3, s = 2
+  unit a bar (H/2)     new matter : n=2:0.698 [9 0]  n=3:1.085 [9 4 0]  n=4:1.230 [9 6 3 0]  n=5:1.268 [9 6 4 2 0]  n=6:1.299*[9 6 6 4 2 0]
+  unit a bar (H/2)     held matter: n=2:1.248 [9 0]  n=3:1.560 [9 9 0]  n=4:1.690 [9 9 9 0]  n=5:1.733*[9 9 9 9 0]  n=6:1.730*[9 9 9 9 9 0]
+  unit a line (2H)     new matter : n=2:0.698 [9 0]  n=3:1.657*[9 4 0]  n=4:1.659*[6 9 4 0]  n=5:1.631 [5 6 9 4 0]  n=6:1.579 [5 9 6 6 3 0]
+  unit a line (2H)     held matter: n=2:1.906 [9 0]  n=3:2.042*[9 9 0]  n=4:1.986 [7 9 9 0]  n=5:1.924 [6 7 9 9 0]  n=6:1.869 [6 6 9 9 9 0]
+  unit a section (8H)  new matter : n=2:0.698 [9 0]  n=3:1.821*[9 4 0]  n=4:1.823*[6 9 4 0]  n=5:1.792 [5 6 9 4 0]  n=6:1.754 [5 5 6 9 4 0]
+  unit a section (8H)  held matter: n=2:2.095*[9 0]  n=3:2.090*[7 9 0]  n=4:2.028 [6 7 9 0]  n=5:1.963 [5 6 7 9 0]  n=6:1.902 [5 5 6 7 9 0]
