@@ -37,6 +37,8 @@ THE STREAMS APART (17 Dec 19:10). Until then C was the square of the SUM of the 
 WHAT I EXPECT of the yardstick on the streams-apart form, written before its run: T1 to T6 read differently, T5
   (harmony all home) and T4 (harmony re-chosen) the most; T7, T8 exact; T9 met; T10 fails, but nearer 0.6 than a coin
   on "chord" (flattening or re-dealing a stream now costs); T11 three or four marks of five, form failing near 0.
+  READ (19:17): T1 to T6 0.38, 0.37, 0.59, 1.07, 1.06, 0.48; T7, T8 exact; T9 met (R^2 0.107); T10 0.58 (chord 0.52:
+  I was wrong about chord); T11 three marks of five (form 0.00; the ten best ends 0.254 apart where 0.267 is asked).
 WHAT I EXPECT of the path yardstick on this form, written before its run (the first form read: T1 to T6 0.48, 0.48,
   0.62, 0.70, 0.59, 0.34 of the spread; T7, T8 exact; T9 met; T10 0.46, failed; T11 four marks of five, form 0.03):
   T1 to T6 read differently again; T2 (lines shuffled) larger than before, since a line's place now matters to what is heard.
