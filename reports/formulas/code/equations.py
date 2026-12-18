@@ -64,6 +64,9 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+READ_MODE = 0        # 1 (a candidate, 18 Dec, test songs' ask): the mode is read from the notes, not given. A song is
+                     #    minor if it dwells longer on the minor third above home than on the major third; any label
+                     #    the song carries is ignored. 0: the mode is as the song says (none: major).
 NO_BAR = 0           # 1 (a candidate change to the OBJECT, 18 Dec): the bar stream is left out of the path. A note's
                      #    place in the bar is not a place the song dwells in; the bar stays as a UNIT (the bar scale).
 BAR_EVENTS = 0       # 1 (a candidate change to the OBJECT, 18 Dec): in the bar stream a note's place in the bar is an
@@ -258,9 +261,23 @@ def _bar_events(pos, dur, rung):
     return [(pulse, rung), (dur - pulse, 0)]
 
 
+def read_mode(song):
+    """the mode from the notes alone: which third above home does the song dwell on?"""
+    dwell = {3: 0.0, 4: 0.0}
+    for sec in song["sections"]:
+        for ln in sec["lines"]:
+            for d, m in ln:
+                if m is not None and (m - 60 - song["key"]) % 12 in dwell:
+                    dwell[(m - 60 - song["key"]) % 12] += d
+    return "minor" if dwell[3] > dwell[4] else None
+
+
 def path(song):
     """-> on, dur, X (sounding time; one column for each stream: harmony, between, tune, bar) and the bounds of the
     song's own bars, lines and sections"""
+    if READ_MODE:
+        song = dict(song)
+        song["mode"] = read_mode(song)
     ev = ladders(song)
     b = float(song["beats"])
     sigs, line_of, sec_of, lb, sb = [], [], [], [0.0], [0.0]
