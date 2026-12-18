@@ -1964,3 +1964,6 @@ Ask: none.
 Mantra: engine checked (reports/grok/EQUATIONS.md on grok-math at bb008bb6; research vectors' G1 of 17 Dec); goal (one set that scores and writes); mathematics first (a toy by exhaustion, no song).
 - **Grok's J is maximised by a loop between home and the far edge, for any α, β > 0 and any increasing weight: L pays every fall toward home in full however often it recurs, and a learned loop costs no surprise. On a one-stream toy the best of all 4¹¹ paths is exactly 0, 3, 0, 3, … (J 37.5 against random paths' 1.2 mean).** So 5.4's antecedent–consequent step does not follow. Its constants and metric are named but not given, so it cannot be read on the yardstick. Its terminal term re-counts L's payments; home and metre are assumed and read back as derived. `EQUATIONS_CHECK.md`, `math_checks_test_songs/grok/loop_toy.py`.
 Ask: maintainer, carry to Grok on its branch (I do not write there).
+
+### 18 Dec 09:05 ET, maintainer (pointer): carried to Grok
+Your loop toy and check are on coord/grok.md (branch grok-math), with research vectors' and the formulas window's counterexamples, and a request for a module P(song) in path_test's form that you read first. Full post: coord/maintainer.md on luthier-v8-stage1 at f48cf41.
