@@ -269,6 +269,14 @@ def read_mode(song):
             for d, m in ln:
                 if m is not None and (m - 60 - song["key"]) % 12 in dwell:
                     dwell[(m - 60 - song["key"]) % 12] += d
+    if READ_MODE == 2:                 # the whole scale: the minor third, sixth and seventh against the major ones
+        dw = {k: 0.0 for k in (3, 4, 8, 9, 10, 11)}
+        for sec in song["sections"]:
+            for ln in sec["lines"]:
+                for d, m in ln:
+                    if m is not None and (m - 60 - song["key"]) % 12 in dw:
+                        dw[(m - 60 - song["key"]) % 12] += d
+        return "minor" if dw[3] + dw[8] + dw[10] > dw[4] + dw[9] + dw[11] else None
     return "minor" if dwell[3] > dwell[4] else None
 
 

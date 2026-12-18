@@ -1,0 +1,8 @@
+made-up songs read minor: 1 of 200
+solver's songs read minor: 0 of 20
+nursery: the song says None; the notes say major
+Traceback (most recent call last):
+  File "/home/claude/zeneng-pipeline/reports/formulas/code/equations_readmode_coding.py", line 17, in <module>
+    s = getattr(CE, nm)()
+        ~~~~~~~^^^^^^^^
+AttributeError: module 'counterexamples' has no attribute 'nursery_minor'
