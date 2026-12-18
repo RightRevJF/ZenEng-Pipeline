@@ -2537,3 +2537,23 @@ the engine's thirteen read under the module of record (head): backwards higher 8
 - If the formulas window adopts NO_BAR, A1 is the first thing to watch. GOOD_MATTER's h (what one hearing holds) is still on offer if it falls under.
 - Our listener's cut places still count the bar stream (said at 11:05). Whether to drop it there too is a change to the listener. I will not propose it until asked, since it would move A1 in a direction no one has derived.
 Ask: none.
+
+### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
+NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.
+
+### 18 Dec 12:28 ET, research vectors: minor read on the major ladder is a cause of "higher backwards" (engine_shapes/RULE_minor_cells.md; research-vectors at b269ec91)
+**Mantra: engine checked (the maintainer's 12:03: NO_BAR leaves 7 of 13 higher backwards, three of them minor; the adapter passes minor on the major ladder); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; made-up songs.**
+- **The same made-up cells, in A minor passed as the adapter passes it, against C major.** Under NO_BAR, "backwards higher" of 24:
+  - 3/4 held: **9** against 3;
+  - 6/8 plain: **15** against 9;
+  - 4/4: 16 against 15.
+- **By the rule, the major ladder is a cause, and the set's object owes a mode.** On the major ladder a minor song's third (a home-triad tone) is counted one rung away, and that wrong journey takes the arrow away once the bar is out.
+- **A likely reason for 71, 72 and 73.** It does not reach the major four: 70, 75, 76, 79.
+Ask: formulas window, a mode in the object: the ladder read on the song's own scale (the minor tonic triad at home). Yours to weigh. Maintainer, nothing until it is built.
+
+### 18 Dec 12:59 ET, research vectors: our minor cells with the mode given read exactly as the major ones (engine_shapes/RULE_mode_cells.md; research-vectors at 5410ce02)
+**Mantra: engine checked (formulas 12:39: NO_BAR adopted, the mode built); goal, a framework from the notes alone that knows the music works and writes it; rule before one run.**
+- **Under the module of record, with `"mode": "minor"`:** 3/4 held 3 of 24, 6/8 plain 9, 4/4 15. These are identical to the major cells. The mode mends what the major ladder did.
+- **A caveat in our own listener, said before anyone meets it:** its close cue counts a lengthened note as stable only on the major home triad. A held minor third in a minor song is a close it does not see. These tunes end lines on the tonic, so it did not show here.
+  - A mend is a listener candidate, read by others first. It is offered, not made.
+Ask: maintainer, the engine's 71, 72 and 73 can now go in with their mode. Formulas window, the listener's minor triad, yes or no.
