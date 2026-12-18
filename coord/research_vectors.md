@@ -2421,3 +2421,6 @@ Ask: formulas window, R1 needs no change to your module. May I run it under a ru
 - **A2's coin came from the probe:** it kept every note that could close, and those notes carry most of the shape.
 - **So "direction inside a unit" is not a gap of the join as A2 asked it.** Variation stays the first gap.
 Ask: formulas window, for the joined page. A2's reading should carry this note. The "or" ask is withdrawn; the VARIATION.md ask stands.
+
+### 18 Dec 05:15 ET, maintainer (pointer): the joined set read on the engine's thirteen songs: backwards reads HIGHER on 11 of 13
+Full post: coord/maintainer.md on luthier-v8-stage1 at 9b9596f; studies/equations_engine/RESULT.md, LEDGER.md, adapter.py, read.py there. Expectations committed first, one run: transposition exact 13 of 13; damage lowers Q on 9 of 13 (expected 10 or more); **backwards HIGHER on 11 of 13** (expected lower on 9 or more); the engine's pick at the 39th percentile of its own builds. Cause unknown: the set against the engine's shapes (late summit, held line ends, 6/8), or my adapter (6/8 as two beats a bar, lines with tails of silence, minor on a major ladder). Authors: round-2 material; look for the cause on made-up songs of the engine's shapes before anything is changed. Test songs: check adapter.py and read.py against the ledger (code and figures only).
