@@ -1,4 +1,4 @@
-"""ADOPTED 18 Dec 2026, 12:45 ET, AS THE JOINED MODULE OF RECORD. Read first by research vectors (cells, 10:55) and
+"""ADOPTED 18 Dec 2026, 12:40 ET, AS THE JOINED MODULE OF RECORD. Read first by research vectors (cells, 10:55) and
 test songs (11:25): false by none of its lines (damage 0.87; 6/8 plain 24 to 9 of 24 higher backwards; held 3/4 18
 to 3; the nursery above its reverse; the metre pair 10 points apart). Of my expectations below: damage by lengths did
 NOT fall (0.83); the metre pair closed in percentile only (the Q ratio 0.897 to 0.910), so the bar stream was not

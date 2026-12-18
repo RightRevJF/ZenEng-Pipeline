@@ -9,7 +9,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 ## Standing, at a glance
 
 - **One quantity, Q: the worth of a song's homecomings for the effort of its goings away.** It has seven constants and no weights: H, memory's exponent and the listener's head of four notes are borrowed; p, g and the listener's other two are assumed. **p is at present fixed by nothing** (its bounds are derived; the tie that once gave its value was undone by later versions).
-- **The object was changed once, at 12:45 on 18 Dec: the bar stream is out** (5.7; module of record now `code/equations_join_nobar.py`). Three streams remain: harmony, between, tune. The bar stays as a unit. It was read first by research vectors (cells) and test songs, and was false by none of its lines:
+- **The object was changed once, at 12:40 on 18 Dec: the bar stream is out** (5.7; module of record now `code/equations_join_nobar.py`). Three streams remain: harmony, between, tune. The bar stays as a unit. It was read first by research vectors (cells) and test songs, and was false by none of its lines:
   - **the engine's shapes read the right way round on made-up cells:** "higher backwards" fell from 18 to 3 of 24 in held 3/4, from 24 to 9 in plain 6/8, from 7 to 4 in held 6/8; plain 4/4 moved from 12 to 15, a coin on the wrong side, to watch;
   - damage 0.87 (it was 0.89); T1 to T9 met; four clone marks of five; the nursery above its reverse (98.5th against 90.5th percentile);
   - **on the engine's own thirteen songs it helps a little and does not mend:** higher backwards on 7 of 13 read in six eighths, 8 read in two (the maintainer, 12:03; he expected 6 or fewer);
@@ -82,7 +82,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 |---|---|
 | Tune | **tune** stream: scale steps to the nearer home pitch, 0 to 3 |
 | Harmony | **harmony** stream: the chord's root in fifths from home, 0 to 5; **between** stream: 0 if the tune's note is a chord tone, 1 if not |
-| Rhythm | ~~**bar** stream: 0 on the bar's first beat, 1 on another beat, 2 between beats~~ **Out since 18 Dec 12:45.** A note's place in the bar is an event, not a place the song dwells in (5.7). Rhythm is seen through how long the other streams dwell, and the bar is a unit |
+| Rhythm | ~~**bar** stream: 0 on the bar's first beat, 1 on another beat, 2 between beats~~ **Out since 18 Dec 12:40.** A note's place in the bar is an event, not a place the song dwells in (5.7). Rhythm is seen through how long the other streams dwell, and the bar is a unit |
 | Tempo | turns beats into seconds |
 | Matter (which units return) | **the listener's φ**, through foresight only. Not a distance |
 | Bass; words' stresses | **not yet streams** (proposed in `EQUATIONS_v1.md` part 1; the yardstick's songs carry neither) |
@@ -263,7 +263,7 @@ Each was derived first, built behind a switch that stays off, and read first by 
 - **What the three failures share.** Each added worth at or around the landing, and each time the reversed song collected it as well or better. A song with held line ends, turned round, is nearly the same string of journeys and rests, cut at different places. What tells them apart cannot be how long home is held, before or after.
 - **What is left standing of them:** the derivations of *what* is wrong (5.5), and one fact worth keeping: with home's memory in the quantity, the order of four sections follows without a limit. That is a reason to look for a form of it that does not reward a line for opening on its rest.
 
-### 5.7 The change to the object: the bar stream left out (adopted 18 Dec 12:45)
+### 5.7 The change to the object: the bar stream left out (adopted 18 Dec 12:40)
 
 **Adopted after research vectors' cells and test songs' first reading; the readings are in the standing at the top.** `code/equations_join_nobar.py` (switch `NO_BAR`). What follows is the case as written before any reading.
 
@@ -372,12 +372,12 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
-| `code/equations_join_nobar.py` | **the joined module of record since 18 Dec 12:45:** the head-read listener, the bar stream out |
+| `code/equations_join_nobar.py` | **the joined module of record since 18 Dec 12:40:** the head-read listener, the bar stream out |
 | `code/equations_long_note_check.py` and output | where Q wants a line's long note; my expectation failed |
 | `code/equations_bar_events_checks.py` and output | the bar stream as events: false at my own bare check |
 | `EQUATIONS_candidates_18Dec.md` | the full text of the two dropped candidates of mine |
 | `code/equations_join_home.py`, `equations_home_checks.py` and output | dropped by its own line: home known only as far as heard |
-| `code/equations_join_head.py`, `join_rv/join/held_head.py` | the joined module of record from 10:50 to 12:45 on 18 Dec: the join with research vectors' head-read listener, their file unchanged |
+| `code/equations_join_head.py`, `join_rv/join/held_head.py` | the joined module of record from 10:50 to 12:40 on 18 Dec: the join with research vectors' head-read listener, their file unchanged |
 | `code/equations_join_collect.py`, `equations_collect_checks.py` and output | dropped: a return collected on the one clock; false by its own list at test songs' reading |
 | `code/equations_two_properties.py` and output | the two properties, derived and checked on bare paths; three expectations met |
 | `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |
