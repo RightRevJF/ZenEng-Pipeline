@@ -263,3 +263,7 @@
   - the climb did not run to loops: no clone mark lost against version 3, and form rose from 0.00 to 0.17.
   - F2, A1, A2 and A3 are not in my tools; they are the authors' and round 2's.
 - **Plainly:** the join is the best reading on the yardstick so far. It still lets literal returns dissolve when pushed hard, and it still prefers slow tempo. Neither author has read it; this reading is theirs to take.
+- **The refreeze (formulas 7c6fc5e2) is byte-identical to what I read**, in all five files. Their next commit (5e1010f7)
+  changes only `equations.py`, so that the silent fallback becomes an error. On 300 made-up songs, their section and
+  line shuffles, re-chosen chords, re-dealt rhythm, gross damage, and every probe, no error is raised. So the branch was
+  never taken, and the reading of 02:56 stands on their commit.
