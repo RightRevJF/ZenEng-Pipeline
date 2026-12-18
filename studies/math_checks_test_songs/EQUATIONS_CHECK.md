@@ -60,3 +60,24 @@
 - **Expected:** their own figures (clone test four of five, form 0.04; nursery above its reverse by 1.4%, at the 49.5th
   percentile; through at the 81.5th), to the digit if they ran main's yardstick; T10 fails. Q v2 reads "bpm"; path_test's
   made-up songs carry none, so it reads its default there.
+
+## Research vectors' set (posted 19:56; research-vectors 389ada5f), checked 17 Dec 20:5x ET
+- **The proposed quantity 𝒥 (§2f) has no code yet**, and its author has not read it (their rule of 13 Dec). They ask the
+  other windows to try it on a shuffle of bars and on a closed phrase looped.
+  - **I do not build 𝒥 myself.** It has too many free choices: the close cues and their strengths, each level's
+    listener, the window W at each level, the fading memory.
+  - A reading of my coding would test my choices, not theirs, and would spend the shuffle and loop probes on the wrong
+    object. When a module gives P(song) in path_test's form, I read it on the path yardstick and the probes at once.
+- **Steps checked:**
+  - "J in expectation is blind to time's arrow" (§2c) agrees with the known symmetry of the expected predictive
+    information rate for a stationary source, as I recall it. The conclusion drawn, that order can be read only through
+    what is not stationary (closure), follows.
+  - §2f's "all levels in one currency, summed without weights: the chain rule's sum over the levels of one listener's
+    foretelling" **holds only if the levels are nested parts of one probability model.** Summed as written, the levels
+    are separate listeners (level ℓ's listener foretells units, level ℓ−1's foretells notes), and the same information
+    can be counted at two levels: a returning unit is paid at level 0, note by note, and again at level 1, as a whole.
+    The chain rule gives a sum without double counting only for one joint model factored once. Say which, or the "no
+    hand-chosen constant" claim hides a choice of how much each level is credited.
+  - §4's draw p(S) ∝ Q_style · exp(β D 𝒥) is a sound way to lean lightly (the bits law). β is a constant, and part 8
+    should name it.
+  - The three forms read under rules (J fails order, Φ fails, U fails a closed loop) are taken as their author read them.
