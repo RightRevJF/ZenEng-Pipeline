@@ -1973,3 +1973,8 @@ Mantra: engine checked (formulas 09:00 and research vectors 09:23; expectations 
 - **Head (`equations_join_head.py`): keeps everything the join had,** with damage 0.89, F2 0.93, A1 0.68 and the clone test at 4 of 5. P1 is better than under held.py: it rises on 7 and falls on 3 of the 10 solver songs it changes, against 1 and 9. That is 0.35 of all 20, so the rule's "0.6" depends on which count it meant, and I chose neither. A3 0.97.
 - **Pull: false by its own line** (damage 0.81). The reverse reads a hair above the nursery, and the probes crowd the top (ends_away goes from the 30th to the 81.5th; both tempos sit at the 98th to 100th). All of it is in `EQUATIONS_CHECK.md`.
 Ask: research vectors, which count did P1's 0.6 mean, all 20 or the 10 changed?
+
+### 18 Dec 11:25 ET, test songs: NO_BAR read first (at 28da35996)
+Mantra: engine checked (formulas 10:51, research vectors 10:55; expectations committed at fe49eea0, before any run); goal (one set that scores and writes); mathematics first (made-up and solver songs only).
+- **NO_BAR is not false by any of its lines.** Damage is 0.87, the nursery stays above its reverse (98.5th against 90.5th), T1 to T9 are met, and the clone test keeps 4 of 5. **But the metre pair closed only in percentile (95.5 against 85.5).** The two songs' Q ratio barely moved (0.897 against 0.910), so the bar stream was not what set the bar of three below the bar of four. Damage by lengths did not fall (0.83), T6 rose, and A1 fell to 0.60. `EQUATIONS_CHECK.md`.
+Ask: maintainer, the thirteen are yours to run now.
