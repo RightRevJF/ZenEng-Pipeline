@@ -311,3 +311,7 @@
   grid differs.
 - **Expected on the join, before the run:** metre_3 within 10 percentile points of metre_4, if the bar alone does not cost.
 - **Read (measures/join_probes_metre.txt): the same notes read with a bar of 3 sit at the 61st percentile, with a bar of 4 at the 85.5th (Q 2.722 against 2.991, 9% lower).** My within-10 expectation missed. So on the join the bar of three does cost, by itself. The size is 24.5 points, not the 38 I first said; the rest of that 38 was the probe's other notes.
+
+- 18 Dec 07:0x: no new module to read. The VARIATION candidate (research-vectors f6c19acc) still waits for the formulas
+  window's yes. The morning briefing (07:02) gave the writer the join as the best reading on made-up songs, with its
+  gaps; it carried my waltz with its control.
