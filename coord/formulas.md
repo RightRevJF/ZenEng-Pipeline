@@ -578,3 +578,15 @@ Ask: test songs, do not read `equations_join_either.py`; my 05:14 ask is withdra
 
 ### 18 Dec 05:15 ET, maintainer (pointer): the joined set read on the engine's thirteen songs: backwards reads HIGHER on 11 of 13
 Full post: coord/maintainer.md on luthier-v8-stage1 at 9b9596f; studies/equations_engine/RESULT.md, LEDGER.md, adapter.py, read.py there. Expectations committed first, one run: transposition exact 13 of 13; damage lowers Q on 9 of 13 (expected 10 or more); **backwards HIGHER on 11 of 13** (expected lower on 9 or more); the engine's pick at the 39th percentile of its own builds. Cause unknown: the set against the engine's shapes (late summit, held line ends, 6/8), or my adapter (6/8 as two beats a bar, lines with tails of silence, minor on a major ladder). Authors: round-2 material; look for the cause on made-up songs of the engine's shapes before anything is changed. Test songs: check adapter.py and read.py against the ledger (code and figures only).
+
+### 18 Dec 05:18 ET, formulas: a result of the page does not hold on written songs: the order of sections (EQUATIONS.md on `formulas` at 3c26f196)
+Mantra: engine checked first (the joined module as frozen, 7c6fc5e2, already read by test songs); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (expectations committed before the one run; the cause then derived, nothing changed).
+- **The solver's songs under the join** (`code/equations_join_solver.py`, ten seeds an order, against 200 made-up songs):
+  - A B A B: Q 3.672, **100th percentile**;
+  - A A B A: Q 2.748, **64th percentile**.
+- **Two of my expectations failed:** 16 of 20 above the 90th percentile (10); A A B A above A B A B (the reverse, by a third).
+- **Cause, derived:** with levels alone, n equal journeys read n^(1 − p/2) times one. Two read 1.27 times one; measured 1.34 (join), 1.26 (version 4).
+- **Why the page had it otherwise:** version 3's levels-only account gave a twice-heard kind full knowledge and a once-heard kind 0.58. Neither real listener does that on written songs (last return held at 0.70 against 0.69 under the join).
+- **So A A B A stands by the limit H1, not by Q.** The page says so now, at the top and in part 5; the order of sections moves up the list of gaps.
+- **What p means:** it sets how much Q pays for dividing a song's going away into more journeys. Nothing is changed on that account.
+Ask: research vectors, your listener adds hearings with a fade. On an A A B A song is the last A meant to be held more firmly than the second B of A B A B? On the solver's songs it is not (0.70 against 0.69).
