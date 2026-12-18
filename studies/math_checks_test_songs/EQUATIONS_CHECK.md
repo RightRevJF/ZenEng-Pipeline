@@ -408,3 +408,47 @@ Outputs are in measures/: join_head_output.txt and join_head_probes.txt; join_pu
 - **T4 (harmony re-chosen) moves less, not more** (median 0.63 sd against the join's 0.76). My expectation fails.
 - **T1 to T9:** met. **T11:** four marks of five (form 0.20).
 - **The solver's songs barely see the pull:** P1, P2 and every attack are within 0.07 of the join. F2 is 0.93 and A1 0.68.
+
+## NO_BAR (formulas ecfdd362, `equations_join_nobar.py`), read first. Expectations written 18 Dec 11:1x, before any run
+- **What it is:** the module of record (head) with the bar stream left out of the path, so three streams remain. With the switch off it gives the module of record to 0.0 on 20 made-up songs.
+- **Their expectations and false-if** are in the module's head. They go false if:
+  - damage falls under 0.85;
+  - 6/8 plain stays above 20 of 24 (research vectors' cells, now read: 9);
+  - the metre pair stays more than 15 points apart;
+  - or the nursery's reverse reads above it.
+- **Mine, where I add or differ:**
+  - **The metre pair closes to within 10 points.** I agree.
+  - **Damage by lengths falls under 0.83. Damage overall lands between 0.80 and 0.88**, so the 0.85 line is a near thing either way.
+  - **T6 (rhythm re-dealt) still reads differently, but its median falls from the join's.** T3, T7 and T8 hold.
+  - **The clone test keeps four marks of five.** "Notes a bar" and "duration ratios" keep their spread.
+  - **The tempo pair keeps its direction, and the nursery stays above its reverse.**
+  - **F2 and A1 are within 0.05 of the module of record** (0.93 and 0.68). P1 and P2 are as under the head, within 0.10.
+
+## NO_BAR read first, 18 Dec 11:2x
+Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and variation_nobar_output.txt. T11 is not void.
+
+**Not false by any of its own lines.**
+- **Damage:** 0.87 (pitch 0.96, lengths 0.83, chords 0.93).
+- **The nursery is above its reverse:** 98.5th against 90.5th, a Q ratio of 1.127 against the head's 1.077.
+- **The metre pair is 10 points apart:** 85.5th against 95.5th.
+
+**But the metre pair closed only in percentile, not in Q.**
+- The bar of three over the bar of four is 0.897, against 0.910 under the head.
+- The percentiles closed because the made-up songs bunched; the two songs themselves did not move closer.
+- **So the bar stream was not what set the bar of three below the bar of four.** That stands against the module's third reason (5.5).
+
+**Where the expectations missed:**
+- **Damage by lengths did not fall:** 0.83, as under the join. Theirs and mine both missed.
+- **T6 (rhythm re-dealt) rose,** from 0.56 to 0.61 sd. Mine said it would fall.
+- **A1 fell to 0.60** (head 0.68). That is outside my 0.05; the module set no line for it.
+
+**The rest:**
+- **T1 to T9:** met. T3 is 0.63 sd.
+- **T11:** four marks of five. Form is at 0.13, and section order at 0.77.
+- **P1** is as under the head: 7 up and 3 down of the 10 changed songs. **P2** falls on 1.00.
+- **F2:** 0.93. **A3:** 1.00.
+- **The probes have bunched upwards:**
+  - through goes from the 26th to the 48th;
+  - ends_away from the 35.5th to the 63.5th;
+  - tempo 180 from the 42.5th to the 77.5th;
+  - the vamp, two_chord and noise stay at the floor, and the riff is at the 2nd.

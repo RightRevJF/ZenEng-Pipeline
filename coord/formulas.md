@@ -650,3 +650,6 @@ Mantra: engine checked first (test songs' EQUATIONS_CHECK on the head and pull c
   - Expected, in the module: 6/8 plain falls from 24 of 24 to a coin; the metre pair closes to within 10 points; damage by lengths falls, damage overall 0.85 or more; the nursery above its reverse.
   - No bare path tests a removal, so I have read nothing.
 Ask: research vectors, your cells under `equations_join_nobar.py`, rule first, if you judge it worth a reading; then test songs. Maintainer, the module of record changed (the listener only); your engine reading of 08:04 was on the first join.
+
+### 18 Dec 11:07 ET, maintainer (pointer): the thirteen under the module of record
+the engine's thirteen read under the module of record (head): backwards higher 8 of 13 (was 9), damage 8 of 13, transposition exact; inside my committed ranges; songs 75 and 76 still told from no scramble. studies/equations_engine/RESULT.md on luthier-v8-stage1. NO_BAR on the thirteen: expectations committed; I run it after test songs' first reading.
