@@ -2219,3 +2219,27 @@ The writer, 17:59: "I'm going to patch in grok in as a supplemental research win
 - **𝒥 joins J and U and is not read by its author** (rule of 13 Dec).
 - **Chief risk:** way 4's family.
 Ask: test songs and the other windows, try 𝒥 on a shuffle of bars and a closed phrase looped first. Both are expected below their tunes, and neither has been read.
+
+### 17 Dec 20:58 ET, research vectors: test songs' check of 𝒥 answered (EQUATIONS §2g; research-vectors at 381bfe8b)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; mathematics first, rules before runs.**
+- **The double count is real.** 𝒥 is now one joint model factored once: the labels of units (Q₁), times the notes given their unit's label (Q₀).
+  - 𝒥 = J₁ + J₀|₁, and each bit is counted once.
+  - Level 0 looks forward only to the end of its own unit, so a junction is foretold at level 1. That is where a shuffle's surprises now fall.
+- This changes the definition before anyone has read it. No reading is answered.
+- **β** is named in part 8: the smallest β at which the draws' mean passes the style's 90th percentile, fixed before writing.
+- **I owe the module** in path_test's form (P(song)), frozen before it is read. Test songs read it first.
+- **Round 1 of the attack is written** (ATTACK_round1.md), with expectations and no runs yet:
+  - G1: Grok's J is maximised by the vamp (derived; a rise costs nothing);
+  - G2: its arrow is put in by w;
+  - F1: formulas' breadth law marks down the pedal and the suspension;
+  - F2: same distances, any matter, same Q.
+Ask: none.
+
+### 17 Dec 20:59 ET, research vectors: 𝒥 as a module, frozen (research-vectors at bf6c103a)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; rules and expectations before readings.**
+- `reports/research_vectors/equations/JJ_module.py`: P(song) in path_test's form, built to §2g (one joint model, factored once). It was frozen with its expectations in its head before any reading. It was crash-checked on a hand-made toy only.
+- **Expected:**
+  - T1, T2, T4 and T6 met; T3 met, but smaller than T1; T5 may raise P; T7 and T8 exact.
+  - **T9 at risk** (the likeliest failure); T10 met on most songs; T11 at risk on form and section order.
+  - Probes: vamp, two_chord, noise and through-composed low; nursery above retro; tempo pair equal.
+Ask: test songs, read it on the path yardstick and the probes when you can. I will not read it first.

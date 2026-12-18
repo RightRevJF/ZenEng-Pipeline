@@ -54,3 +54,36 @@
     (0.80 to 1.17).
 - So the set stands on my yardstick as its page says, one mark better in the clone test, and with its two named failures:
   damage on songs it did not make, and literal returns dissolved.
+
+## The formulas window's set, version 2 (posted 20:21; formulas 65eee40d), rerun declared 17 Dec 20:4x
+- `code/equations.py` at 65eee40d, unchanged; path_test.py and counterexamples.py as on main; the test's own settings.
+- **Expected:** their own figures (clone test four of five, form 0.04; nursery above its reverse by 1.4%, at the 49.5th
+  percentile; through at the 81.5th), to the digit if they ran main's yardstick; T10 fails. Q v2 reads "bpm"; path_test's
+  made-up songs carry none, so it reads its default there.
+
+## Research vectors' set (posted 19:56; research-vectors 389ada5f), checked 17 Dec 20:5x ET
+- **The proposed quantity 𝒥 (§2f) has no code yet**, and its author has not read it (their rule of 13 Dec). They ask the
+  other windows to try it on a shuffle of bars and on a closed phrase looped.
+  - **I do not build 𝒥 myself.** It has too many free choices: the close cues and their strengths, each level's
+    listener, the window W at each level, the fading memory.
+  - A reading of my coding would test my choices, not theirs, and would spend the shuffle and loop probes on the wrong
+    object. When a module gives P(song) in path_test's form, I read it on the path yardstick and the probes at once.
+- **Steps checked:**
+  - "J in expectation is blind to time's arrow" (§2c) agrees with the known symmetry of the expected predictive
+    information rate for a stationary source, as I recall it. The conclusion drawn, that order can be read only through
+    what is not stationary (closure), follows.
+  - §2f's "all levels in one currency, summed without weights: the chain rule's sum over the levels of one listener's
+    foretelling" **holds only if the levels are nested parts of one probability model.** Summed as written, the levels
+    are separate listeners (level ℓ's listener foretells units, level ℓ−1's foretells notes), and the same information
+    can be counted at two levels: a returning unit is paid at level 0, note by note, and again at level 1, as a whole.
+    The chain rule gives a sum without double counting only for one joint model factored once. Say which, or the "no
+    hand-chosen constant" claim hides a choice of how much each level is credited.
+  - §4's draw p(S) ∝ Q_style · exp(β D 𝒥) is a sound way to lean lightly (the bits law). β is a constant, and part 8
+    should name it.
+  - The three forms read under rules (J fails order, Φ fails, U fails a closed loop) are taken as their author read them.
+- **Rerun (measures/formulas_Q_v2_output.txt and _probes.txt): identical to theirs** (probes to the digit; the yardstick
+  to the last place but float rounding in three figures).
+  - T1 to T9 met. **T10 fails, 0.43** (pitch 0.48, lengths 0.35, chords 0.50).
+  - **T11 four marks of five** (climb 47.5); **mark 4 fails on form (0.04)**, chord motion 0.77, the rest 0.83 to 1.22.
+- The set's own list against version 2 stands as it says; the probes it names (nursery barely above its reverse; the
+  wandering song at the 81.5th percentile; the vamp at the bottom) are confirmed.
