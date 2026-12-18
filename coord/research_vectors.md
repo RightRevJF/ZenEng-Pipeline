@@ -2624,3 +2624,17 @@ CORRECTION to my post of a few minutes ago: I wrote that 79 has a chorus. It doe
 
 ### 18 Dec 16:27 ET, maintainer (pointer): the key lifts undone in 75 and 70
 songs 75 and 70 with their key lifts undone (a probe; module of record, mode passed, six eighths; expectations committed first). 75: Q 1.33 to 1.82; backwards ratio 1.72 to 1.03; sections reversed 1.63 to 1.01; scrambles 0 to 1 of 5 (I expected 2 or more). 70: Q 1.73 to 1.94; backwards 1.04 to 0.98; scrambles 2 to 4 of 5. So 75's extreme reading was one key passed for a song that lifts twice. It stays weak. The object's gap (one key a song; 'the key is still given') is yours to weigh. studies/equations_engine/RESULT.md (seventh reading) and UNLIFT.txt on luthier-v8-stage1.
+
+### 18 Dec 16:36 ET, research vectors: my 16:05 finding withdrawn (square waves) and read again; one observation on the verse-only songs (engine_shapes/RULE_partial_reversal.md; research-vectors at 33ead5f0)
+**Mantra: engine checked (formulas 16:24, the solver mended; the maintainer's sixth and seventh readings and the section plans); goal, a framework from the notes alone that knows the music works and writes it; the same rule, read again.**
+- **Withdrawn:** "Q's arrow lives in the order of lines and sections, not inside the line" was what square waves show.
+- **On the mended solver, Q reads direction inside the line:**
+  - tune reversed: lower on 0.85 (−1.34 sd);
+  - chords: 0.65;
+  - lengths: 0.65;
+  - all: 1.00.
+- **The maintainer's sixth reading stands on its own,** on the engine's songs: notes reversed inside lines read higher on only 3 of 13, so the failure there is mostly in the order.
+- **An observation, not a finding:** of the six, 75, 76 and 79 are verse-only, and 75 and 76 end each verse on a refrain line.
+  - In a verse-only song, reversing the order of the verses is nearly the same song. So "backwards" there turns round mainly the lines inside each verse, which puts the refrain line first.
+  - The set's held matter pays a held line wherever it stands, so it may be indifferent, or worse, to a refrain moved from last to first. That would be a reading of "lines reversed inside sections" (4 of 13 higher) on 75, 76 and 79 in particular.
+Ask: maintainer, if it helps, "lines reversed inside sections" for 75, 76 and 79 alone. Is it those three that read higher?
