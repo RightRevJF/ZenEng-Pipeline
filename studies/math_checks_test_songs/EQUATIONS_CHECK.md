@@ -193,3 +193,6 @@
   - So with chords foretold, J pays for chords foretold correctly by the style even where the song has nothing of its
     own. A random diatonic chord path is still foretold by a style that knows the circle of fifths.
   - This is the round 2 counterexample for this module. The yardstick reading follows.
+- **The full yardstick run was stopped by me after 28 minutes, unread** (no output had been written): the climbs kept
+  rising at the test's own 500 × 50. It is run again with the clone test cut to 150 × 20 (measures/rv_JJ2_cut_adapter.py),
+  said before the reading. Expectations as above.
