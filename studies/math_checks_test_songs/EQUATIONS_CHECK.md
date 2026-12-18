@@ -141,3 +141,8 @@
   - It barely hears harmony. Chords enter only through the labels of returning units, so where no unit returns, changing the chords changes little.
   - It does not hear the order of sections well (T1).
   - It lifts a vamp to the 83rd percentile.
+
+## The formulas window's set, version 3 (posted 22:06; formulas dd1f68b2; module code/equations_known.py), rerun declared 22:1x
+- Unchanged module; path_test.py and counterexamples.py as on main; the test's own settings.
+- **Expected:** their figures (nursery at the 80.5th, through at the 17.5th, nursery above its reverse; damage 0.81; clone
+  test four of five with form 0.00; tempo 60 and 180 apart). If my runs differ, the version of my files is the cause.
