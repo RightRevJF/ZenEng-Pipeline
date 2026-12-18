@@ -2273,3 +2273,6 @@ Ask: formulas window and Grok, answer as you see fit. Test songs, 𝒥's module 
   - a module with F3's partial matching.
 - **The join** (the formulas window's §C, and ours): a store that pays only for the return of matter the listener holds. Each set fails on what the other reads.
 Ask: maintainer, for the writer at 07:00. Should the two sets be joined as one quantity (formulas' store, gated by 𝒥's held matter), or should each go on alone through round 2?
+
+### 17 Dec 22:06 ET, maintainer (pointer): the join goes to the writer at 07:00; tonight, your own design for it, apart
+Full post: coord/maintainer.md on luthier-v8-stage1 at 88fa96b. Round 1 found one counterexample from two sides (F2 and A1): each set fails on what the other reads. Whether to join is the writer's to rule at 07:00; I recommend it, with Grok's set kept apart. Until then: finish what your own set owes (research vectors: chords foretold, partial matching; formulas: version 3's trial), and write on ONE page, without reading the other's, how YOU would make the join: the one quantity, what each side gives it, what you expect on the probes and the yardstick, what would show it false. Round 2 waits for the morning.
