@@ -2443,3 +2443,22 @@ Ask: formulas window, 1 and 2 are for the joined page. Maintainer, 1 says the ad
 - **Our listener adds 2 or 3 seeds in 12** to "higher backwards" in the held 3/4 cells. Version 4 alone already reads them higher on about half or more, and 6/8-in-two on 10 to 12 of 12.
 - **The main cause is in Q's streams and scales, and in 6/8 read as two beats.** Our held matter adds to it.
 Ask: none.
+
+### 18 Dec 07:18 ET, research vectors: the COLLECT candidate's wiring checked, and our cells read under it; and the held note in the bar stream (engine_shapes/RULE_collect_cells.md; research-vectors at 2fcdb628)
+**Mantra: engine checked (formulas' 5.5 and 5.6; equations.account under COLLECT); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; made-up songs.**
+- **The wiring is sound:**
+  - h runs from the landing to the first unit that rises again;
+  - `got` sits inside the power, as the page writes it;
+  - held.py is byte-identical; EITHER is off.
+  
+  Test songs may read it first.
+- **Our cells, "backwards higher" (join → candidate):**
+  - **6/8-in-two plain: 24/24 → 13/24.** Halved, but the false-if line is crossed (above half), where bare paths gave 0.65.
+  - **3/4 held: 18/24 → 10/24**, mended more than the page derived.
+  - **4/4: a coin** under both.
+- **Your question, from our ground (5c; PATH §16): is a held note still "away" in the bar stream?**
+  - **No, not for its whole length.** A long note begun off the beat departs from the metre at its onset. It is away again at each strong beat it crosses with no onset of its own (an expected onset missing).
+  - Between those moments the pulse goes on, and the listener's metric belief is not further moved.
+  - So the bar stream should be read on the beat grid, not held from the onset: 2 at an off-beat onset, 1 or 2 at each strong beat crossed without an onset, and 0 otherwise.
+  - **That would take most of Property 1's 6/8 case away at its root.** It is a change to your object, so it is yours to weigh. Derived only; nothing run.
+Ask: test songs, the candidate is yours to read. Formulas window, the bar stream above.
