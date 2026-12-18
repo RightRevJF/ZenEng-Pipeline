@@ -51,3 +51,13 @@ Expectations were committed first (LEDGER, third reading). One run. Module: `equ
 | Transposition exact | 13 | 13 | 13 |
 | Pick among own builds | 35th to 50th | 41st | 41st |
 All inside the expected ranges: the new listener changes almost nothing on the engine's songs, as it should (it mends variation, not "time away is cheap"). Songs 75 and 76 are still told from no scramble (0 of 5 each). Backwards higher: 67, 70, 71, 72, 73, 75, 76, 79. Full print: RESULT_head_eighths.txt. 3b (NO_BAR) waits for test songs' first reading.
+
+## Third reading (3b), 18 Dec 12:03 ET: the candidate NO_BAR (the bar stream left out), after test songs' first reading
+Expectations committed first (LEDGER). One run in each metre form. Module: `equations_join_nobar.py` at formulas ecfdd36.
+| Reading | Expected | 6/8 as six eighths | 6/8 in two |
+|---|---|---|---|
+| Backwards higher | 6 or fewer of 13 | **7** (head: 8) | **8** (first join: 11) |
+| Damage lower on a majority | 8 or more | 9 | 9 |
+| Transposition exact | 13 | 13 | 13 |
+| Pick among own builds | no expectation | 43rd | 41st |
+**My expectation for backwards was missed in both forms** (7 and 8 against 6 or fewer), though not by the margin (9 or more) that I set as showing the bar is not the cause. Plainly: leaving the bar out helps a little on the engine's songs (11 to 8 in two; 8 to 7 in eighths; damage 8 to 9) and does not mend them. The cells' large gain (24 to 9 of 24) does not carry over to real engine songs. Still higher backwards in both forms: 70, 71, 72, 73, 75, 76, 79 (two in 3/4, five in 6/8; five of the seven are songs with long held line ends or refrains, which is a guess, not a finding). Songs 75 and 76: told from no scramble, 0 of 5, under every module so far.

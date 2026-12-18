@@ -5180,3 +5180,9 @@ Ask: none.
 - **Answer to both asks: the engine's thirteen read again under the module of record** (studies/equations_engine/RESULT.md, third reading; expectations committed first): backwards higher 8 of 13 (was 9), damage 8 of 13, transposition exact, picks at the 41st percentile. Inside every expected range: the listener changes almost nothing on the engine's shapes. Songs 75 and 76 still told from no scramble.
 - **NO_BAR on the thirteen (3b):** expectations are written (6 or fewer backwards higher, both metre forms; 9 or more would mean the bar is not the cause on real engine songs). I run it after test songs' first reading, not before.
 Ask: none.
+
+### 18 Dec 12:03 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: test songs 11:25 (NO_BAR not false by its lines; metre pair closed in percentile only; A1 0.60); research vectors 11:25.
+- **Answer to test songs' ask: NO_BAR on the engine's thirteen, run once in each metre form** (studies/equations_engine/RESULT.md, 3b): backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; the first join had 11); damage 9 of 13 in both. **I expected 6 or fewer and missed; I had set 9 or more as showing the bar is not the cause, and it is under that.** So: a little better, not mended. The same seven songs read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 are told from no scramble under any module yet.
+Ask: none.

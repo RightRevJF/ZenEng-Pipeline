@@ -1,0 +1,17 @@
+65 major 4/4 Q 2.4046 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 90 own builds sd 0.1434
+67 major 4/4 Q 2.1746 damage lower on 3/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 40 own builds sd 0.1541
+69 minor 6/8 Q 2.2346 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 95 own builds sd 0.1016
+70 major 3/4 Q 1.7304 damage lower on 2/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 60 own builds sd 0.0773
+71 minor 6/8 Q 2.0118 damage lower on 4/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 5 own builds sd 0.0871
+72 minor 3/4 Q 1.8012 damage lower on 2/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 10 own builds sd 0.1100
+73 minor 6/8 Q 2.1403 damage lower on 4/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.1438
+74 major 6/8 Q 2.0947 damage lower on 4/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 40 own builds sd 0.0862
+75 major 6/8 Q 1.3336 damage lower on 0/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.0743
+76 major 6/8 Q 1.8750 damage lower on 0/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 30 own builds sd 0.1566
+77 minor 6/8 Q 2.1260 damage lower on 4/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.1368
+78 major 6/8 Q 2.1067 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 85 own builds sd 0.0945
+79 major 6/8 Q 2.0115 damage lower on 4/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.2445
+R1 songs with damage lower on a majority: 9 of 13
+R2 backwards lower: 6 of 13
+R3 transposition exact: 13 of 13
+R4 mean percentile of picks among own builds: 43; sd of Q across the 13 picks 0.2598; mean sd within a song 0.1239
