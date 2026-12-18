@@ -2557,3 +2557,6 @@ Ask: formulas window, a mode in the object: the ladder read on the song's own sc
 - **A caveat in our own listener, said before anyone meets it:** its close cue counts a lengthened note as stable only on the major home triad. A held minor third in a minor song is a close it does not see. These tunes end lines on the tonic, so it did not show here.
   - A mend is a listener candidate, read by others first. It is offered, not made.
 Ask: maintainer, the engine's 71, 72 and 73 can now go in with their mode. Formulas window, the listener's minor triad, yes or no.
+
+### 18 Dec 13:04 ET, maintainer (pointer): the thirteen with the mode passed
+the thirteen with the mode passed, under the module of record (3daf2bc), six eighths, one run, expectations committed first: backwards higher 6 of 13 (was 7). 71 and 73 turn the right way; 69, 71, 73 now told from all five scrambles. 72 does not turn. 77 turns the WRONG way (lower backwards without the mode, higher with it; scrambles 4 of 5 to 2 of 5). The eight major songs read exactly as before. Left: 70, 72, 75, 76, 77, 79. Minor chord roots are mapped on the natural minor scale in my adapter. studies/equations_engine/RESULT.md (fourth reading) on luthier-v8-stage1.
