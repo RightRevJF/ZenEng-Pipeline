@@ -64,8 +64,8 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
-LEVELS_BUG = 0       # 1: the solver's section levels as they were wrongly sized from version 4 until 18 Dec 16:40.
-READ_MODE = 0        # 3 (a candidate, 18 Dec 16:30): Q is read under both modes and the LOWER reading counts; any label is
+LEVELS_BUG = 0       # 1: the solver's section levels as they were wrongly sized from version 4 until 18 Dec 16:20.
+READ_MODE = 0        # 3 (a candidate, 18 Dec 16:20): Q is read under both modes and the LOWER reading counts; any label is
                      #    ignored. 1 and 2 (dropped): the mode read from the notes by a rule (the third; the whole scale).
                      #    Rule 1 follows: A song is
                      #    minor if it dwells longer on the minor third above home than on the major third; any label
@@ -513,7 +513,7 @@ def best_levels(order, choices=(0, 1, 2), unit=64.0, H=None):
         if best is None or key > best[0]:
             best = (key, lv, r, float((Z * Z).mean()))
     _, lv, r, z2 = best
-    # MENDED 18 Dec 16:40: on the one clock (CLOCK) r is read in real lengths and must be taken per unit, as rate() does,
+    # MENDED 18 Dec 16:20: on the one clock (CLOCK) r is read in real lengths and must be taken per unit, as rate() does,
     # before it sizes the journey. Until now it was not, and since version 4 the kinds of section stood some hundreds of
     # steps apart where the field inside a section spans 24: every song the solver wrote on the one clock was a square
     # wave of sections, flat at the top of its rungs or flat at home. LEVELS_BUG = 1 gives the old sizes back, for the record.

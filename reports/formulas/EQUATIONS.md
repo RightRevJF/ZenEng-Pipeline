@@ -8,7 +8,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 ## Standing, at a glance
 
-- **A CORRECTION THAT REACHES BACK TO 17 DEC (found 18 Dec 16:40): the solver has been writing square waves.** Since version 4 put everything on one clock, the solver sized the distance between kinds of section wrongly (a rate not taken per unit): 800 to 1250 steps where the field inside a section spans 54. On rungs that go no higher than 8 that leaves nothing inside a section. **Every song the solver wrote on the one clock was flat at the top of its rungs or flat at home.** In A B A B the whole of B was the home note on the home chord for 32 seconds, and the section scale carried 0.91 of the worth.
+- **A CORRECTION THAT REACHES BACK TO 17 DEC (found 18 Dec 16:20): the solver has been writing square waves.** Since version 4 put everything on one clock, the solver sized the distance between kinds of section wrongly (a rate not taken per unit): 800 to 1250 steps where the field inside a section spans 54. On rungs that go no higher than 8 that leaves nothing inside a section. **Every song the solver wrote on the one clock was flat at the top of its rungs or flat at home.** In A B A B the whole of B was the home note on the home chord for 32 seconds, and the section scale carried 0.91 of the worth.
   - **Q is untouched.** The joined module reads every made-up song as before, to ten places. Nothing test songs or the maintainer read is changed.
   - **I found it by reading one of the solver's songs scale by scale** (`code/equations_explain.py`), which I had not done since 17 Dec. I trusted percentiles.
   - **Mended, and read again** (`code/equations_solver_mended.py`; expectations first; all five met):

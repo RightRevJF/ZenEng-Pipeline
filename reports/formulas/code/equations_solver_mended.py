@@ -1,5 +1,5 @@
 """THE SOLVER'S SECTION LEVELS WERE WRONGLY SIZED SINCE VERSION 4. Mended, and its songs read again
-(formulas window, 18 Dec 2026, 16:45 ET). Module of record: equations_join_nobar.py. Made-up and solver songs only.
+(formulas window, 18 Dec 2026, 16:20 ET). Module of record: equations_join_nobar.py. Made-up and solver songs only.
 
 WHAT WAS WRONG. best_levels() sizes how far apart the kinds of section stand, by the law of shares, from a rate r.
 On the one clock r is read in real lengths and has to be taken per unit (rate() does so; best_levels() did not). So
