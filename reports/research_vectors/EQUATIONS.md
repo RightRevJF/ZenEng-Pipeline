@@ -104,6 +104,30 @@
 - **The worth of an arrival becomes the act of cutting:** a close is where a unit ends and can be learned. That is PATH's arrival, given a job in learning.
 - **The rule comes first, then one run:** the rule is written before the run, on fresh tunes again, with the same three expectations. *By this window's own rule of 13 Dec, a fourth form after three readings would be tuning.* If the third fails, the set is posted with order as its open problem, stated as here.
 
+### 2e. The third form, U, under its rule (17 Dec, 20:00 ET; `equations/RULE_units_check.md`, `units.py`)
+**U, the information learned about the song's own units cut at its closes, in bits per beat:**
+
+| | tune | retrograde | re-dealt 0 / 1 / 2 | 6 wrong notes | random in key |
+|---|---|---|---|---|---|
+| V (G major) | **1.86** | 0.00 | 0.20 / 0.20 / 0.00 | 0.00 | 0.00 |
+| X (E minor) | **1.91** | 0.00 | 0.20 / 0.20 / 0.20 | 0.42 | 0.00 |
+
+The vamp and v1 ×8 both read 0.00.
+
+- **As the rule set it, E1 to E3 hold on both tunes.** It is the first quantity this week to read a made-up song above its retrograde and its shuffles.
+- **Said at once, because the rule's probes missed it: U fails a closed loop.**
+  - The rule's loops had no closes, so they read 0 for want of units, which tested nothing.
+  - Run after the verdict, as a further check and not a rescue: a phrase that closes, repeated ×8 (v1′ ×8, or x1′ ×8), reads **3.36**, and (v1 v1′) ×4 reads 2.74. Both are above the tunes.
+  - U's level 1 pays every return of a learned unit, without end: the loop problem again, one level up.
+- **Read together, the three forms divide the work:**
+  - **J** (each note's foretelling that came true) reads loops right, as 0 once learned, and order wrong.
+  - **U** (units cut at closes and learned) reads order right and loops wrong.
+  - **The retrograde reads 0** under U only because a reversed song has no closes where closes belong. That is the direction 2d asked for, and it comes from the closes, not from U's learning. Its size here owes something to these made-up tunes, whose only held notes are their closes.
+- **The quantity they point to:** J read at every level of the song's own hierarchy, where each level's units are cut at its closes. At the note level it is J. At the unit level it is J on the sequence of units: a returning unit pays only if it foretells which units follow, beyond what the past already did.
+  - A loop of closed units then pays nothing once learned, as J does.
+  - A shuffle pays little above the bar, and a retrograde has no units to pay.
+- **This is a fourth form.** By this window's rule of 13 Dec, a fourth form chosen after three readings is not read by its author on these probes. **It goes to the attack untested, as the set's proposed quantity, with these three readings as its evidence and the loop as the first counterexample to try.**
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
