@@ -40,3 +40,8 @@ On made-up songs, all near a coin.
 3. notes reversed within lines only.
 
 The thirteen are the maintainer's.
+
+## 16:40 ET: the solver half of this reading is spoiled, and is read again under this same rule
+- The formulas window found (16:24) that the solver had written square waves since version 4: whole sections flat at the top or flat at home. A square wave has no shape inside a line to turn round, so "the arrow lives in the order of lines and sections, not inside the line" is exactly what a square wave would show. **That half is withdrawn as a finding.**
+- The maintainer's partial reading on the thirteen is on the engine's songs, and stands. Their fourth to seventh readings say the same as my withdrawn half: the failure is mostly in the order.
+- **Read again, the same rule and the same expectations, on the mended solver** (`equations.write` at the formulas window's head, LEVELS_BUG off). One run; it follows.
