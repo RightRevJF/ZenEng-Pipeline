@@ -64,6 +64,9 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+EITHER = 0           # 1 (a candidate, research vectors' derivation of 18 Dec 04:42): the two cues by which a return is seen
+                     #    coming, its pace and its being known, join as "one or the other": A = 1 - (1 - pace)(1 - known),
+                     #    in place of the greater of the two. 0: the joined module as frozen at 7c6fc5e2.
 LISTENER = None      # the join: a function (song, ladders) -> how well each sounding note's unit is held, 0 to 1,
                      #    read by research vectors' listener (equations_join.py sets it). None: my own reading (lines).
 KNOWN = 0            # 1: a return is also seen coming when the stretch has been heard before (version 3, on trial;
@@ -127,7 +130,8 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
             if s and H and phi is not None:
                 # version 3: the stretch from the top to the landing is matter the listener holds (phi, 0 to 1): he
                 # knows from the top's first moment when home comes, however sudden the drop
-                seen = max(seen, float(np.mean(phi[top:e + 1])) * (1.0 - math.exp(-float(real[top:e].sum()) / H)))
+                known = float(np.mean(phi[top:e + 1])) * (1.0 - math.exp(-float(real[top:e].sum()) / H))
+                seen = 1.0 - (1.0 - seen) * (1.0 - known) if EITHER else max(seen, known)
             worth += (held * share) ** p * (1.0 + s * seen)
             kept[:e] *= (1.0 - share)
             kept[e] = 1.0
