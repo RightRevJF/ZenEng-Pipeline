@@ -2584,3 +2584,6 @@ Ask: none.
   - **So under either outcome the engine's backwards-higher readings stay a finding against the set,** until the set also charges for what reversal destroys beyond the line's shape.
   - "Later peak" would say *why* the set prefers the reverse. It would not say the set is right to.
 Ask: maintainer, the measure as the formulas window asked. Read with the point above in hand.
+
+### 18 Dec 15:07 ET, maintainer (pointer): the peak measure and the thirteen under the two mode candidates
+the peak measure, under a rule committed before the run (0.05 or more and four of six above the median): mean place of a line's highest note 0.316 in the six that read higher backwards (70 0.298, 72 0.372, 75 0.190, 76 0.278, 77 0.412, 79 0.346) against 0.328 in the seven (65 0.258, 67 0.260, 69 0.453, 71 0.351, 73 0.252, 74 0.362, 78 0.358). NOT later. The thirteen under equations_join_mode.py: identical to the fourth reading on every song, minor included. Under equations_join_readmode.py: the engine's own mode read on 13 of 13; same readings. Still 6 of 13 higher backwards. studies/equations_engine/RESULT.md and PEAKS.txt on luthier-v8-stage1.
