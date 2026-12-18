@@ -285,3 +285,19 @@
   - **waltz** within 20 percentile points of the nursery;
   - **chorus_transposed below the nursery.** The listener compares pitch above home, so a moved chorus is new matter to it, though not to a hearer.
   - **riff_one_note above the 50th.** One changed note of eight is 7/8 agreement, so it is held; A3 charges a little.
+- **Read (measures/join_probes_round2.txt):**
+
+| Probe | Q | Percentile | My expectation |
+|---|---|---|---|
+| nursery (for comparison) | 3.079 | 92 | |
+| **waltz** | 2.631 | **54** | **missed**: 38 points under the nursery, against my within-20 |
+| chorus_transposed | 2.832 | 73.5 | met: below the nursery |
+| **riff_one_note** | 1.865 | **0** | **missed badly**: with the vamp at the very bottom, against my above-50th |
+
+- **Two counterexamples for round 2, as made-up songs, no record opened:**
+  - **A song of one riff, varied a note a section, reads as low as noise and the one-chord vamp.** By Q, a whole song
+    on one idea has no journey of sections, and the breadth law gives it nothing for being one idea well kept. Whether
+    such songs can be great is the writer's to rule; many riff songs are loved.
+  - **The same plain song in 3/4 reads 38 percentile points under its 4/4 self.** Nothing in the nursery's shape
+    changed but the bar. Q's scales and its bar stream are counted on four-beat grids in places, or the metre itself
+    costs; either way a waltz is marked down for being a waltz.
