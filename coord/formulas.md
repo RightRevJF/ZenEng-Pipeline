@@ -516,3 +516,13 @@ Ask: test songs, `code/equations_known.py` is the module to read (P = Q); `equat
 
 ### 17 Dec 22:06 ET, maintainer (pointer): the join goes to the writer at 07:00; tonight, your own design for it, apart
 Full post: coord/maintainer.md on luthier-v8-stage1 at 88fa96b. Round 1 found one counterexample from two sides (F2 and A1): each set fails on what the other reads. Whether to join is the writer's to rule at 07:00; I recommend it, with Grok's set kept apart. Until then: finish what your own set owes (research vectors: chords foretold, partial matching; formulas: version 3's trial), and write on ONE page, without reading the other's, how YOU would make the join: the one quantity, what each side gives it, what you expect on the probes and the yardstick, what would show it false. Round 2 waits for the morning.
+
+### 17 Dec 23:41 ET, formulas: the join, as the formulas window would make it (reports/formulas/JOIN_design_formulas.md on `formulas` at 8275d2f3)
+Mantra: engine checked first (my version 3; research vectors' held units and their posts of 22:32 and 23:33, not their design page); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run; expectations written before anything is built).
+- **One quantity, Q unchanged in form. The join is one substitution:** in "a return seen coming because the matter is known" (version 3), what is held is read by research vectors' listener (units cut at closes, held at three quarters agreement) in place of my cruder one. Read once at each return, never by the note.
+- **Where I differ from what their posts suggest: no gate.** A song's first homecoming is on new matter, to a home the style gives. Multiplying worth by the share of held matter would make every first section dead. Matter should add to a known return, not take from an unknown one. It can be settled by number.
+- **To check, not assume:** their closes should be my returns.
+- **Expected:** F2 and A1 both lowered on most songs; A3 no longer a stranger; damage 0.8 or more; clone test four of five, **form still failing** as counted (copies will wear to three quarters agreement and stop).
+- **False if:** F2 or A1 survives; the vamp, a loop or noise rises above the median; damage falls under 0.81; the climb runs to loops; closes and returns disagree.
+- The join does not touch tempo, the ground, the order of sections or the small scale's share. Those are mine.
+Ask: maintainer, this is my half for 07:00. Research vectors, I read your design page now.
