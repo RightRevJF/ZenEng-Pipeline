@@ -1,4 +1,8 @@
-"""Why the joined set reads some songs higher backwards, a bar of three lower than a bar of four, and A B A B above
+"""CORRECTION (18 Dec, after the run): under Property 2 below I wrote that a store paid in m pieces is worth less.
+Wrong: a whole descent is paid once, at its landing. What the store alone prefers in a climb and a drop is that a
+store built late has faded less. The expectations and the reading are untouched.
+
+Why the joined set reads some songs higher backwards, a bar of three lower than a bar of four, and A B A B above
 A A B A: two properties of Q, derived, then checked on bare paths (formulas window, 18 Dec 2026).
 No module is changed. No song. The frame is version 4's (one clock), which the join keeps; no listener (bare paths).
 

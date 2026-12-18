@@ -184,7 +184,7 @@ A shorter journey stores little before it is home; a longer one has forgotten it
   - **Why, by derivation.** With levels alone, n equal journeys, each adding its own time away, read n^(1 − p/2) times one: two read 2^0.35 = 1.27 times one. Measured: 1.34 under the join, 1.26 under version 4. That is the whole gap.
   - **Why the levels-only account above missed it.** It gave a kind twice heard full knowledge (1.0) and a kind once heard 0.58, and that made up A A B A's loss. Neither real listener does so on written songs: the last return is held at 0.70 in A A B A against 0.69 in A B A B (the join's listener), 0.89 against 0.95 (mine, version 4).
   - **So A A B A's place rests on H1, a limit, not on Q.**
-  - **Corrected the same morning (5.5):** I first wrote that Q "pays for dividing" the going away. It is the other way round. Q *charges* for dividing the same time away into two journeys (2^(1 − p) = 0.81) and *pays* for A B A B's doubled time away (2^(p/2) = 1.57); together 1.27.
+  - **Corrected the same morning (5.5):** I first wrote that Q "pays for dividing" the going away. By the bare law it is the other way round: Q *charges* for dividing the same time away into two journeys (2^(1 − p) = 0.81) and *pays* for A B A B's doubled time away (2^(p/2) = 1.57); together 1.27. At a section's length memory's fade changes how the 1.27 splits, not the 1.27.
 - **Six sections: A B A B C B stands 48th of 66.** *Expected in the top half: failed.* The set's favourites are orders like A A B B B A: out, stay far on matter that becomes known, home.
 
 ### 5.4 The path facts
@@ -222,7 +222,7 @@ D cancels, as it must. What is left: **Q rises with the share of time spent away
 - **This is one fault, not four.** A bar of a hundred beats would read better still. Effort squares the height and the store does not; that is where it comes from, and it is also where the law of shares and the breadth law come from. I do not yet see how to keep those and lose this.
 - **The bar stream makes it acute.** A note keeps the place it began in for its whole length, so a long note begun off the beat is a long stay away. Whether a held note goes on being "away" is a question about the object (part 1), not about Q.
 
-**Property 2. The arrow lives only in foresight, and foresight needs a fall long enough to see.** The store alone prefers a climb and a drop (version 1 read the nursery higher backwards): paid in one piece a store is worth E^p, in m pieces as little as m^(1 − p) of it, and a late store has faded less. Only (1 + gA) answers that, and A is never more than 1 − exp(−(the fall's length)/H).
+**Property 2. The arrow lives only in foresight, and foresight needs a fall long enough to see.** The store alone prefers a climb and a drop (version 1 read the nursery higher backwards): a store built late has faded less by the time it is paid. (I first added that a store paid in pieces is worth less. That was wrong: a whole descent is paid once, at its landing.) Only (1 + gA) answers that, and A is never more than 1 − exp(−(the fall's length)/H).
 
 | A line, top on its second note, walked home | Forwards over backwards |
 |---|---|
@@ -236,6 +236,32 @@ D cancels, as it must. What is left: **Q rises with the share of time spent away
 
 - **Where a line holds its last note the arrow shrinks to a few parts in a hundred,** and turning the line round is near a shift of the same repeating figure. The engine's lines end held; its 3/4 lines leave three or four notes moving.
 - The bare path still reads forwards a little higher. So held ends alone do not give "higher backwards"; they remove what would have stopped Property 1 and the listener's cutting from giving it.
+
+### 5.6 A candidate against Property 1: a return is collected on the one clock
+
+**Not the joined module. Not read on the yardstick or the probes by me.** Built behind a switch that is off (`COLLECT`; `code/equations_join_collect.py`); with it off the frozen join reads the same to ten places.
+
+**The derivation.** As the set stands a store is filled over time and a return is foreseen over time, but it is *paid at once*, in no time at all. That is a second, hidden clock of zero seconds, and it is why home need only be touched. Version 4's rule was one clock for everything the listener does. Applied to the paying, with no new constant:
+
+    worth of a return = ( σ E κ )^p ( 1 + g A ),     κ = 1 − exp(−h/H),
+    h = the time the landing is held before the path next rises.
+
+For one stream on two levels, with journeys short against H: Q ∝ n^(1 − 2p) [ f^(1/2) (1 − f) ]^p, **highest at f = 1/3: away a third of the time, home two thirds.**
+
+**Checked on bare paths, expectations first** (`code/equations_collect_checks.py`):
+
+| Check | Expected | Switch off | Candidate | |
+|---|---|---|---|---|
+| Short-long over long-short | 0.60 to 0.69 | 1.549 | **0.646** | met: long on the beat is now the better way round |
+| The best share of time away, two levels | a third | five sixths (as much as allowed) | **a third** | met |
+| A bar of three over a bar of four | unchanged | 0.888 | 0.888 | met: **not mended**, as derived |
+| Forwards over backwards, held line ends | within 0.05 of before | 1.04 to 1.46 | 1.06 to 1.53 | five of seven within; two moved by 0.06 and 0.07. **Not mended** |
+| A line's last note held 2 beats, over none | 1.9 to 2.5 | 0.96 | 0.99 | **failed** |
+| Held 4 beats, over none | 3.6 to 4.8 | 0.87 | 0.89 | **failed** |
+
+- **What failed, and why.** I derived that a held last note would be paid for, and that the song's long last note would follow. Neither holds. Z is what stands *above the unit's mean*, so the lower half of any line already counts as home and its landing is already long. I had forgotten my own clipping. Those two consequences are withdrawn.
+- **Its cost.** Quick returns inside a run become worth about a twentieth of what they were. The small scale's share, which I already doubted, shrinks further.
+- **So the candidate answers one counterexample cleanly** (long notes off the beat; 6/8 read in two) **and gives time at home an optimum that is not zero.** It does not touch the bar of three or the arrow at held ends.
 
 ## 6. What a great song is, by these equations, as against a merely sound one
 
@@ -299,7 +325,8 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 
 **The engine's thirteen songs (the maintainer, 05:15; `studies/equations_engine/RESULT.md` on his branch):** backwards higher on 11 of 13, damage lower on 9 of 13, the same in every key on 13 of 13. **Against the set, and the heaviest thing against it so far.** His adapter reads 6/8 as two beats, which makes Property 1 bite hardest; that is his to read again. Song 67, in 4/4, also reads higher backwards, so the adapter is not all of it.
 
-**One candidate on the table, not read; one withdrawn the hour it was built:**
+**Two candidates on the table, not read; one withdrawn the hour it was built:**
+- **A return collected on the one clock** (5.6). Mine; research vectors to check, test songs to read first.
 - **The listener reads a unit by its head** (research vectors' derivation). A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`, predictions frozen first, test songs reading first; I have said yes to a candidate.
 - **"One or the other": withdrawn, never read.** Research vectors derived that the greater-of hides the arrow at known returns and proposed A = 1 − (1 − A_pace)(1 − A_known); I built it as a switch (`code/equations_join_either.py`). Their own check (R1, rule first) then came out false: known units turned round are lowered as often as new ones (0.95 against 0.93). The greater-of hides nothing, and the change has no reason left. The switch stays off; the file is kept as record.
 
@@ -334,6 +361,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
+| `code/equations_join_collect.py`, `equations_collect_checks.py` and output | a candidate, not the joined module: a return collected on the one clock; two of its derived consequences failed on bare paths |
 | `code/equations_two_properties.py` and output | the two properties, derived and checked on bare paths; three expectations met |
 | `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |

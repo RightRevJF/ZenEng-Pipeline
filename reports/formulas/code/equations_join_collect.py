@@ -1,4 +1,8 @@
 """A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
+NOTE AFTER THE BARE-PATH CHECKS (equations_collect_checks.py): consequences 2 and 3 below FAILED and are withdrawn
+(Z stands above the unit's mean, so a line's landing is already long; holding the last note adds almost nothing).
+Consequence 1 and the best share of a third were met. The expectations for test songs' reading stand as written.
+
 The join as frozen (equations_join.py at 7c6fc5e2) with one change, and no new constant:
 
     A RETURN IS COLLECTED ON THE ONE CLOCK.

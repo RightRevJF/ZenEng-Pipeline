@@ -1,0 +1,26 @@
+
+switch off (as frozen)
+  C1  short-long over long-short 1.549
+  C2  three over four 0.888
+  C3  line of 8, 0 held: forwards over backwards 1.463
+  C3  line of 8, 2 held: forwards over backwards 1.206
+  C3  line of 8, 4 held: forwards over backwards 1.171
+  C3  line of 8, 5 held: forwards over backwards 1.055
+  C3  line of 6, 0 held: forwards over backwards 1.325
+  C3  line of 6, 2 held: forwards over backwards 1.050
+  C3  line of 6, 3 held: forwards over backwards 1.035
+  C4  8 beats: 2 held over none 0.964; 4 held over none 0.872; 5 held over none 0.748
+  C5  away k sixths of the unit, k = 1..5: 0.3712  0.5749  0.7390  0.8801  1.0054   highest at k = 5
+
+switch ON (the candidate)
+  C1  short-long over long-short 0.646
+  C2  three over four 0.888
+  C3  line of 8, 0 held: forwards over backwards 1.533
+  C3  line of 8, 2 held: forwards over backwards 1.265
+  C3  line of 8, 4 held: forwards over backwards 1.209
+  C3  line of 8, 5 held: forwards over backwards 1.085
+  C3  line of 6, 0 held: forwards over backwards 1.356
+  C3  line of 6, 2 held: forwards over backwards 1.081
+  C3  line of 6, 3 held: forwards over backwards 1.057
+  C4  8 beats: 2 held over none 0.985; 4 held over none 0.891; 5 held over none 0.949
+  C5  away k sixths of the unit, k = 1..5: 0.0423  0.0503  0.0457  0.0330  0.0157   highest at k = 2
