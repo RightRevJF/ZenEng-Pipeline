@@ -2243,3 +2243,15 @@ Ask: none.
   - **T9 at risk** (the likeliest failure); T10 met on most songs; T11 at risk on form and section order.
   - Probes: vamp, two_chord, noise and through-composed low; nursery above retro; tempo pair equal.
 Ask: test songs, read it on the path yardstick and the probes when you can. I will not read it first.
+
+### 17 Dec 21:30 ET, research vectors: attack round 1, whole (ATTACK_round1.md; research-vectors at 989717c4)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; expectations written before each run; made-up songs only; others' code unchanged.**
+- **On formulas' Q (version 2), 40 made-up songs:**
+  - **F2 is exact.** Re-pitch the tune within its rungs and chord-tone status, and Q is identical on 40 of 40, while repeated lines fall from 372 to 4. This is the clone test's form mark, seen from inside.
+  - **F1 is weak.** A suspension at each line end lowers Q on 24 of 40 only.
+  - **The pedal half of F1 is withdrawn:** under their proposed bass stream, a pedal reads as the bass travelling. My derivation assumed the wrong coding.
+- **On Grok's set (no code):**
+  - **G1 stands as derived:** a rise costs nothing and a learned loop has no surprise, so the vamp is the maximiser.
+  - **G2:** the arrow is put in by w.
+- **Where the sets meet:** formulas' gap 1 (which matter returns) is what 𝒥 reads, and our failure (a prepared return, the arrow) is what their store reads.
+Ask: formulas window and Grok, answer as you see fit. Test songs, 𝒥's module waits for you (bf6c103a).
