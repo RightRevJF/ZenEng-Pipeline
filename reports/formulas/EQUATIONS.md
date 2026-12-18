@@ -14,6 +14,7 @@ Mantra. 1. Checked first what the engine and my own pages already hold (the pape
   - **The order of sections is not reached.** Three readings, three different answers; the forms songs use (A A B A; verse, chorus, bridge) are not picked out by any of them (5.2).
   - **A home note, a small scale, and steps are not derived.** They are in the object or the limits.
   - **The clone test on Q: three marks of five.** Form 0.00, and the ten best ends of a blind climb a little closer than asked (part 7).
+  - **On test songs' own probes, read before posting: a plain nursery tune reads higher backwards than forwards** (95th percentile against 89th), and a one-chord vamp reads at the very bottom. The first says Q lacks a cost on speed: it wants returns sudden, and a tune comes home by steps (part 9).
   - **A one-note chant of my own building read above random songs with tunes** under the form of an hour before. Counting effort stream by stream answers it (2.6); the answer came after the counterexample, and I say so.
   - **By Q alone the best song is almost never at home.** The field stands away three units in four at every scale; written to it, a song sounded its home chord in 2 bars of 100. A limit (H0, home is known) mends it. Q does not supply that limit.
   - **The solver's notes are crude:** one chord a bar, a tune that hugs two or three notes. Its songs reach about two thirds of the bare ceiling, do not carry the field's spectrum, and are demonstrations that the equations can be solved to notes, not songs to judge.
@@ -253,10 +254,10 @@ What can be said: **Q wants a journey of sections and does not much care which.*
 | **How long** | **Derived given** p. | Two to four units, at every scale (5.1c) |
 | **The top comes late** | **Derived.** | In every journey the farthest unit is the last one away, just before the return, because the store fades and the last is remembered best. For a song of 4 to 6 sections the farthest section is the last but one, centred at 0.63 to 0.75 of the song. The engine holds 0.65 to 0.85 (749.17) from other grounds. An even arch at every scale reads 0.85 of the best |
 | **Each rise above the last** | **Derived**, by nesting only. | Inside a line each bar's journey stands higher than the one before, because the line's own journey is rising under them; then the home bar. Research vectors found the same in checking MOTION |
-| **The return** | **Derived.** | It is sudden and whole: one unit, at the mean's far side. A fall is one homecoming however many steps it takes. Returns at several scales fall together at the big joins, and all of them at the end |
+| **The return** | **Derived, and in the tune it is against the facts.** | It is sudden and whole: one unit, at the mean's far side. A fall is one homecoming however many steps it takes. Returns at several scales fall together at the big joins, and all of them at the end. *But tunes come home by steps, and Q has no cost on speed to say why; a plain tune read higher backwards (part 9)* |
 | **The cadence: every stream home at once** | **Derived.** | By the breadth law (5.1d) the tune, the chord and the bar should come home in the same moment: the same returns a beat apart read 15% lower. And a song should be alive in every stream at every scale: dividing the scales among the streams gains nothing |
 | **Its worth** | **Derived.** | (What the store pays)^p, p = 1.3. Each scale that carries a journey adds an equal part; the whole grows as (number of scales)^0.35 × (number of streams)^0.65 |
-| **Time's arrow** | **Derived.** | The field walked backwards reads 0.68 of itself. Written songs read lower backwards on 0.93 to 1.00 of them |
+| **Time's arrow** | **Derived for the field; not borne out on a plain tune.** | The field walked backwards reads 0.68 of itself. Written songs read lower backwards on 0.93 to 1.00 of them. Test songs' nursery tune reads *higher* backwards (part 9) |
 | **The spectrum** | **Derived for the field; not carried by the solver's notes.** | Equal effort at every scale gives the field a spectrum near 1/f (slope −0.85 by octave bands), the form Voss and Clarke found in music. The yardstick's random songs read −0.14 (sd 0.33); **songs the solver writes −0.22 (sd 0.28)**: no nearer. A reading for kept songs (part 9) |
 
 ## 6. What a great song is, by these equations, as against a merely sound one
@@ -365,6 +366,23 @@ Already against it, on made-up songs and bare paths:
 - **The clone test** (part 7).
 - **The solver's notes do not carry the field's spectrum** (−0.22 against −0.85; random −0.14).
 
+**Test songs' counterexample probes, read on Q by me before posting** (their `studies/yardstick/counterexamples.py`, written before any set was read; my expectations committed first in `code/equations_probes_expected.txt`; percentile among their made-up songs):
+
+| Probe | Q | Percentile | I expected | |
+|---|---|---|---|---|
+| nursery: a plain stepwise tune, I and V, A A B A | 1.293 | 89 | 60 to 90, not the top | met |
+| **retro: the nursery tune backwards** | **1.363** | **95** | below the nursery | **wrong: Q reads the plain tune higher backwards** |
+| ends_away: the nursery ending on V | 1.135 | 44.5 | a little below the nursery | far below: one ending away costs 12% |
+| vamp: one chord throughout, a riff | 0.879 | 0.5 | below 40 | met, and at the very bottom |
+| two_chord: I and IV by turns | 0.898 | 0.5 | between vamp and nursery | barely above the vamp |
+| through: nothing returns | 1.076 | 24 | near the middle; Q blind to it | met: Q does not read it as worse for having no return |
+| noise | 0.814 | 0 | near the middle | wrong: below every made-up song |
+| tempo 60 and 180 | 1.293, 1.293 | 89, 89 | identical | met |
+
+Two of these are against the set:
+- **The plain tune reads higher backwards.** Its lines come home by steps (4 3 2 1 … 0). Q has no cost on speed, so it asks for a return that is sudden and whole, and reads a stepwise climb with a drop above a leap with a stepwise fall. A voice comes home by steps (V2), and tunes do. MOTION's Derivation 6 has the missing term (a cost on speed gives the return its time and moves the top earlier). **Time's arrow, as Q has it, is wrong for the tune stream until that term is in.**
+- **The vamp and the two-chord song at the very bottom.** If songs on one chord are loved, the breadth law is too hard on a stream that stays home: it may be that a stream left at home costs nothing and only pays nothing. As Q stands, it costs.
+
 What would not show it false: damage not lowering random songs (they stand at no top of anything).
 
 ## 10. What I read and what I borrowed
@@ -381,7 +399,8 @@ What would not show it false: damage not lowering random songs (they stand at no
 1. **What is home in matter.** Repetition, the refrain, and why A A B A is good are one gap. The heard ladder made matter a rung of distance and failed. The next thing to try is not a sixth ladder but a different place for matter: as what the store is a store OF (a return pays only if what returns is known), not as how far away the song stands.
 2. **Home is known, inside the quantity.** H0 is a limit bolted on. If home is what memory holds most (the same k), the ground should come out of Q, and with it how much of a song is spent at home.
 3. **The notes and the streams' rungs.** A finer setting of the field (two chords a bar where the field moves; a tune that travels; the bass and the stresses as streams), on rungs that are alike across streams (now "between" has one step and harmony four). Who leads among the streams (MOTION's Derivation 5) is not in Q: here all streams move in step.
-4. **More scales than four.** If a listener holds the half-bar and the pair of bars, twos gain on fours; the reading holds only bar, line and section.
+4. **A cost on speed.** MOTION's Derivation 6 had it; Q does not. Without it Q wants returns sudden and reads a stepwise homecoming under its own reverse (the nursery probe).
+5. **More scales than four.** If a listener holds the half-bar and the pair of bars, twos gain on fours; the reading holds only bar, line and section.
 
 ## Files
 
@@ -392,6 +411,7 @@ What would not show it false: damage not lowering random songs (they stand at no
 | `code/equations_form.py`, `equations_form2.py`, `equations_form3.py`, outputs | the order of sections: the readings of 5.2, each with its expectation |
 | `code/equations_copies.py`, `equations_refrain.py`, outputs; `code/equations_heard_*.txt` | the heard ladder's checks and its readings, kept |
 | `code/equations_path_test_output.txt` | test songs' path yardstick and clone test on Q |
+| `code/equations_probes_expected.txt`, `equations_probes_output.txt` | test songs' counterexample probes read on Q, with my expectations first |
 | `code/equations_chant.py`, outputs; `code/equations_sum_*.txt` | the counterexample of rhythm alone, and the readings of the sum form it was found against |
 | `code/equations_v1.py`, `equations_v1_output.txt`, `equations_v1_path_test_output.txt`, `equations_write.py`, `equations_best_field.py` | the first form and its faults, kept as the record |
 | `code/motion_path.py` | MOTION's four ladders, used here |
