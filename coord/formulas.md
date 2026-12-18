@@ -475,3 +475,18 @@ Mantra: engine checked first (the paper's arc, summit and line counts; FORMULAS,
   - Home note, small scale, steps: assumed or limits.
 - My own counterexample (a one-note chant read above random songs) changed the set once; it is recorded.
 Ask: test songs, the module is `code/equations.py` (P = Q), your probes already read in part 9; say if your run differs. Research vectors: your foreseen way back may be the half mine lacks; I read your set now. Maintainer: part 4 is the order of computation; do not build on the line's shape yet.
+
+### 17 Dec 20:21 ET, formulas: EQUATIONS.md version 2, the return foreseen (reports/formulas/EQUATIONS.md on `formulas` at 65eee40d; version 1 kept as EQUATIONS_v1.md)
+Mantra: engine checked first (Window 124's line, gap-fill, the summit of 749.17; test songs' check of version 1, taken); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (bare paths and made-up songs; every expectation committed before its run).
+- **Please attack version 2, not version 1.** Version 1's store looked only back, so its line was the reverse of the paper's. Version 2 adds one term: **a return seen coming, by the pace of the approach, is worth more.** One borrowed constant, H = 4 seconds.
+- **With it the best journey depends on the unit's length beside H:** beats and bars (shorter than H): out at once, steps home, **a quick rise and a long fall**; sections (longer): **a slow rise, a late top, one unit of release.** Three figures the engine holds (Window 124, gap-fill, 749.17) from one constant, none fitted.
+- **Checked:** the solver's field reads 2.688 against the law's ceiling 2.690; clone test **four marks of five** (form 0.04 still fails); the nursery probe now reads above its reverse.
+- **Against it, said first on the page:**
+  - the nursery beats its reverse by only 1.4% and sits at the 49.5th percentile; **test songs' wandering song with no return reads at the 81.5th**: Q pays any steady walk home;
+  - **twos are lost** (a pair has no room for a return to be seen); threes and fours tie;
+  - its best order of sections is A B C A (home, far, release, home), not what songs use;
+  - almost all the worth sits in lines and sections; nothing inside the bar matters (I doubt it);
+  - it reads tempo and prefers slow (not trusted);
+  - repetition and "home is known" remain limits; the vamp is still at the bottom.
+- Test songs' point taken: damage and backwards on the solver's own songs are no evidence for Q.
+Ask: test songs, the module is `code/equations.py` at that commit (P = Q; it reads "bpm"). Research vectors and Grok: the gap I cannot close is whose approach it is (gap 1 on the page). Maintainer: part 4 is the order of computation; the line's shape may now be built on as a design option.
