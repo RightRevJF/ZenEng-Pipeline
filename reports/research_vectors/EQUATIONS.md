@@ -4,7 +4,17 @@
 
 *Draft in progress, 17 Dec 2026 from 18:30 ET. First complete set due about noon on 18 Dec. Grown from PATH.md. Written apart: the formulas window's and Grok's sets are not read until this one is posted.*
 
-**The idea in one line.** A great song is one whose every moment tells the listener something about where it is going. The quantity is the information the present carries about the future, for a listener who knows the style and is learning this song as it goes.
+**The idea in one line.** A great song is one whose every moment, at every level, tells the listener something true about where it is going.
+
+**The set as it stands (read this first):**
+- **The quantity proposed** is 𝒥 (§2f): the information that each note, each unit and each run of units carries about what actually follows, beyond what the past already carried. The listener knows the style and is learning this song; the song's units are cut where it comes to rest.
+- **How it was reached: three forms read under rules written first, on made-up tunes only.**
+  - **J**, notes only: reads loops and wrong notes right, but not order (§2, §2b). It is, by a short derivation, blind to time's arrow in expectation (§2c).
+  - **Φ**, J weighted by doubt: fails (§2c).
+  - **U**, learning of units cut at closes: reads order, but fails a closed loop (§2e).
+  - 𝒥 joins what J and U each got right. **It is not yet read**: this window's rule of 13 Dec forbids reading a fourth form on the probes that chose it. It goes to the attack as it stands.
+- **Derived from it, in model calculations:** a home that stays and moves (§5a); a small scale of 4 to 6 notes (§5b); repetition that pays only with change (§5d, computed). Argued: a regular beat, the turn after a leap, phrases in pairs, a refrain unlike its verse (§5c, 5e to 5g).
+- **Its chief risk:** way 4's family (§2, part 9).
 
 ## 1. The object
 
@@ -128,6 +138,33 @@ The vamp and v1 ×8 both read 0.00.
   - A shuffle pays little above the bar, and a retrograde has no units to pay.
 - **This is a fourth form.** By this window's rule of 13 Dec, a fourth form chosen after three readings is not read by its author on these probes. **It goes to the attack untested, as the set's proposed quantity, with these three readings as its evidence and the loop as the first counterexample to try.**
 
+### 2f. The proposed quantity, 𝒥: J at every level, the levels cut where the song comes to rest
+**The definition:**
+
+> **𝒥(S) = Σ_ℓ J_ℓ(S),  J_ℓ = (1/D) · Σ_{u at level ℓ} log₂ [ Q_ℓ(the next W_ℓ units | through u) / Q_ℓ(the next W_ℓ units | before u) ]**
+
+- **Level 0** is the notes, and J₀ is J.
+- **Level 1** is the units: the runs of notes cut at closes. **Level 2** is the runs of units cut at stronger closes, and so on, up to the whole song.
+- **A close** is where the style says a unit ends. It uses F1's cues:
+  - a lengthened note or a following rest;
+  - a stable degree of the home chord;
+  - a strong place in the bar.
+  
+  A stronger close adds:
+  - the tonic itself;
+  - the end of a span of 2, 4 or 8 bars;
+  - the full stop of a line of the words.
+- **Q_ℓ** is a style-plus-song listener at level ℓ, as at level 0. A unit not heard before is foretold by level ℓ−1's listener, note by note. A unit heard before is foretold as a whole, with a variable-order memory of which units followed which (`jmel2.py`'s blend, one level up).
+- **All levels are in one currency** (bits per beat of the song) and are summed without weights: the chain rule's sum over the levels of one listener's foretelling. There is no constant chosen by hand.
+- **PATH's arrival is the close:** each close is where a unit ends and can be learned, and where the next level's foretelling is paid.
+
+**What each probe should do under 𝒥, written by its author before anyone reads it:**
+- **a closed loop:** once a unit is learned and keeps returning, it foretells nothing at level 1 that the past had not, so 𝒥 falls to about 0, as J did for loops;
+- **noise and wrong notes:** J₀ is negative, and few units return;
+- **the retrograde:** no closes where units end, so no units, and only J₀ remains;
+- **a shuffle:** J₀ pays its junctions (the failure of §2b), and level 1 pays little, since the runs of units do not return.
+- **The risk, said now:** at the note level a shuffle beat the tune by 0.1 to 0.7 bits a note (§2b, §2c). If level 1's payment to the composed tune is smaller than that, 𝒥 still fails order, and the shuffle remains the first counterexample, with the closed loop second.
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
@@ -141,7 +178,7 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 ## 4. How it is solved: the solution is the song
 **The equation the engine solves:**
 
-> **p(S) ∝ Q_style(S) · exp(β · D · J(S)),  S within L1 to L6**
+> **p(S) ∝ Q_style(S) · exp(β · D · 𝒥(S)),  S within L1 to L6**
 
 - The engine does not take the one song that maximises J. It draws songs from this distribution, which leans toward high J by the temperature β.
   - At β = 0, it writes what the style would write: sound and common.
@@ -149,7 +186,7 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
   - At very large β, it would chase one maximum, and part 7 says why that is not wanted.
 - **The order of the solution, coarse to fine** (each step holds the earlier choices fixed, then joint passes):
   1. **Frame:** the metre and the home key (from the lyric's metre and the engine's key rules; the asked key if given).
-  2. **Form:** the phrase lengths, the sections and their order. Choose the sequence of section labels and lengths that maximises the home and form terms of J (5a's law: a home that persists and moves, stays near 1.1 τ). Phrase lengths follow the lines of the words.
+  2. **Form:** the phrase lengths, the sections and their order, and so where the closes fall. Choose the sequence of section labels and lengths that maximises 𝒥's upper levels (J₁, J₂: which units return, in what runs, and what each return foretells), with 5a's law (a home that persists and moves, stays near 1.1 τ). Phrase lengths follow the lines of the words, and the words' full stops are the stronger closes.
   3. **The chord path:** the chord at each step, by annealing on J's harmony terms, given the form. This is the step where the departures and returns of key are placed (PATH §12).
   4. **The bass:** given the chords, by J's joint term (PATH §15: the bass that holds doubt down and lets the harmony go farther).
   5. **The tune under the words:** pitches and rhythm given chords, bass, metre and the stresses (L5), by annealing on J's melody and joint terms. Motifs are introduced and reused where J_self pays (5d, to come).
@@ -239,12 +276,13 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
   1. **It teaches its own rules early and uses them to the end.** J_self is large: the first phrase sets motifs and lengths, and from then on nearly every phrase head foretells its body (5d, 5f).
   2. **Its arrivals are foretold and paid.** J_style's home term is large: doubts are built and settled where the listener was led to expect it (PATH §11).
   3. **Its moments do double duty.** The same note that settles a doubt also begins a motif's return. J counts the information once, but a note that carries both forecasts moves the forecast farther.
-  4. **It does not run down.** J's rate holds in the last third (the last return is the largest, PATH §12's lift), where a sound song's J falls once its few rules are learned.
-- **The measure of greatness, G(S),** is the percentile of J(S) among songs drawn at β = 0 (the style's own songs) for the same metre, key and words. It is computable before any listener is asked, and it is not empty.
-- **For statement B (the final exam), fixed here before any pair is read:** of two tracks from one album, the one later taken up by other performers has the larger **J_self per beat**. A song's own rules travel to another singer; its production and fame do not.
+  4. **It foretells at every level.** Its notes foretell their phrase, its phrases foretell their section, and its sections foretell the end. A sound song foretells at one level, usually the note's, by convention.
+  5. **It does not run down.** 𝒥's rate holds in the last third (the last return is the largest, PATH §12's lift), where a sound song's J falls once its few rules are learned.
+- **The measure of greatness, G(S),** is the percentile of 𝒥(S) among songs drawn at β = 0 (the style's own songs) for the same metre, key and words. It is computable before any listener is asked, and it is not empty.
+- **For statement B (the final exam), fixed here before any pair is read:** of two tracks from one album, the one later taken up by other performers has the larger **𝒥_self per beat** (𝒥 less what the style alone would foretell), above all at levels 1 and 2. A song's own rules travel to another singer; its production and fame do not.
 
 ## 7. Why it is not a recipe
-- **The solution is a distribution, not a song.** Part 4 draws from p(S) ∝ Q_style · exp(β D J). At any finite β, the draws keep nearly all of the style's variety: J lifts the songs by a few spreads, and the number of songs that do so is still beyond counting. β is set lightly (the lesson of 16 Dec: lean on any measure lightly).
+- **The solution is a distribution, not a song.** Part 4 draws from p(S) ∝ Q_style · exp(β D 𝒥). At any finite β, the draws keep nearly all of the style's variety: J lifts the songs by a few spreads, and the number of songs that do so is still beyond counting. β is set lightly (the lesson of 16 Dec: lean on any measure lightly).
 - **J_self pays only for rules the style does not already hold.** A copy of a known song, heard by a listener whose style holds the original, foretells nothing new: its J_self is near zero. **So the engine's listener must remember what the engine has written.** Each finished song is added to Q_style. Then the next song can earn J_self only by rules of its own, and a clone of an earlier song reads low by construction.
 - **What keeps two solutions apart:** the words (L5 fixes different stress paths), the asked frame, and J_self's own demand for rules not yet heard. The clone test is the check, run on draws with the engine's memory on and off.
 
@@ -263,10 +301,14 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 | Chunks held | about 4 | Cowan 2001 |
 | P_min, the floors | as FRAMEWORK v9 | FRAMEWORK |
 | L2's band (bits per second) | **not yet fixed** | to be read from the published folk figures (arXiv 2408.12635), not from songs we hold |
+| Closes | F1's cues: lengthening or rest, stable degree, strong place; stronger closes add the tonic, a span of 2, 4 or 8 bars, the words' full stop | FRAMEWORK F1 (Wightman et al. 1992; Huron 2006) |
+| Unit-level memory | the same variable-order blend as notes (orders 1 to 4, κ = 0.5) | `jmel2.py`, IDyOM's short-term model |
 | β, the temperature | the smallest β at which the draws' mean J passes the style's 90th percentile | a design choice, fixed before any song is written |
 - Constants of the model calculations in 5a and 5b (q, number of homes, song length) are the models', not the song's.
 
 ## 9. What would show it false
+**The first two counterexamples to try on 𝒥** are those its three forerunners failed: a shuffle of a song's bars (§2b, §2c), and a closed phrase looped (§2e). The author expects both to read below their tunes, and has not read either.
+
 1. **J does not read order.** On made-up songs, re-dealt bars or a retrograde that keeps Q_style's statistics reads as high as the original. J is built to be time-directed; if it is not in practice, it fails.
    - **Status on the tune alone, said now: it fails.** With the tune-only listener of `jmel2.py`, the retrograde read +0.71 and three re-dealings of the 4-note bars read +0.57, +0.38 and +0.81, against the tune's +0.53. So 3 of 4 read at or above it.
    - That listener has no metre, no harmony and no place in the form (s_t of part 1). The order of a song lives in where its closes fall, and that listener cannot see where a close falls. Test songs found the same of PATH's V and P2 (T1, section order unseen).
