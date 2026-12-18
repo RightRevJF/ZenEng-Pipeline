@@ -1,0 +1,7 @@
+  A B A B, written for three streams: Q median 3.019; percentile median 99.5; above the 90th on 10 of 10; lower backwards on 10 of 10; lines ending on 2 beats or more 0.90; home chord in 0.50 of bars
+  A B A B, written for four  streams: Q median 3.206; percentile median 100.0; above the 90th on 10 of 10
+  A A B A, written for three streams: Q median 2.325; percentile median 59.5; above the 90th on 0 of 10; lower backwards on 10 of 10; lines ending on 2 beats or more 0.97; home chord in 0.75 of bars
+  A A B A, written for four  streams: Q median 2.363; percentile median 63.5; above the 90th on 0 of 10
+  S4: three over four streams, A B A B medians 0.942
+  S5: A B A B over A A B A, three streams 1.298
+  made-up songs under the module of record: median 2.264, 90th percentile 2.633

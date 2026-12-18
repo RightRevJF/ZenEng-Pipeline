@@ -15,7 +15,10 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - **on the engine's own thirteen songs it helps a little and does not mend:** higher backwards on 7 of 13 read in six eighths, 8 read in two (the maintainer, 12:03; he expected 6 or fewer);
   - **random matter in a song's own pattern of returns is now lowered on only 0.60** (it was 0.68). That is the join's own false-if line, stood on and not crossed. The first thing to watch.
   - **Two of my expectations for it were wrong.** Damage by lengths did not fall (0.83). And the metre pair closed in percentile (95.5 against 85.5) while the two songs' Q ratio barely moved (0.897 to 0.910): **the bar stream was not what set the bar of three under the bar of four,** as I had derived in 5.5. That derivation is wrong for whole songs and I do not yet know the cause.
-  - **Stale until re-made for three streams:** the solver (part 4) and the numbers of 5.1 and 5.2.
+  - **The solver is re-made for three streams** (12:41; `code/equations_nobar_solver.py`, expectations first). Its A B A B songs stand at the 99.5th percentile of made-up songs under the module of record, and all 20 songs of both orders read lower backwards. Nine lines in ten end on a held note, which follows from the floor H0 and a free choice, not from Q.
+    - **One expectation failed:** songs written for three streams read 0.94 of the old solver's songs under the same module. Q no longer says where in the bar a note begins, so I put a note on every beat and held repeats; that free choice leaves Q on the table. Rhythm still matters to Q, through how long the other streams dwell, and the solver does not yet use it.
+    - A A B A still reads under A B A B (1.30): the order of sections is not reached.
+  - **The numbers of 5.1 and 5.2 are for the summed field and do not depend on how many streams share it.** One thing in them has lost its reason: the beat's journey was set with home on the bar's first beat "because the bar's ladder says so". With that ladder gone it is assumed.
 - **A mode in the object** (research vectors' ask, 12:28): a song that says it is minor is read on its own scale, with its own triad at home. Nothing changes for a song that gives no mode. They found minor read on the major ladder is a cause of "higher backwards" (9 against 3 of 24 in held 3/4).
 - **Read first by test songs (02:56), on made-up songs Q did not write:**
   - T1 to T9 of the path yardstick met;
@@ -130,6 +133,7 @@ The identity floors `whole_floor` and `whole_any`, and the join "own and bound",
 4. **Order the sections** under H1 and give each kind its level (`best_levels`).
 5. **Set the field on its ground** (H0) and **share it among the streams**, in step.
 6. **Write:** for each bar a chord at harmony's share; for each beat the rhythm (push off the beat where the bar stream's share is high, land and hold where it is low); for each note the pitch, by step. Free: which chord and which note at a given distance.
+   - **Since the bar stream went out (18 Dec):** the field is shared among harmony, between and tune. Where in the bar a note begins is no longer Q's to say: a note begins on every beat, and a note that would repeat the last within the bar is held. Both are free choices, and the first costs Q about 6%.
 7. **End at home.** 8. **Read Q** and its shares against the ceiling and the law.
 
 **Does the solver solve Q?** On a bare grid of 4 beats × 4 bars × 4 lines × 4 sections at 120 a minute: the field reads **4.344; the law's ceiling is 4.346**; a climb starting from the field gains nothing; a blind climb from a random start ends at 2.571; the field walked backwards reads 0.41 of itself. *(These are checks that the solver solves Q. They are not evidence for Q: any quantity falls when its own optimum is disturbed. Test songs' point, taken.)*
@@ -373,6 +377,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
 | `code/equations_join_nobar.py` | **the joined module of record since 18 Dec 12:40:** the head-read listener, the bar stream out |
+| `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
 | `code/equations_long_note_check.py` and output | where Q wants a line's long note; my expectation failed |
 | `code/equations_bar_events_checks.py` and output | the bar stream as events: false at my own bare check |
 | `EQUATIONS_candidates_18Dec.md` | the full text of the two dropped candidates of mine |
