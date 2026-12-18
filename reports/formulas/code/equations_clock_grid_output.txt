@@ -1,0 +1,10 @@
+Version 4 on a bare grid of 4 x 4 x 4 x 4 beats at 120 a minute (H = 8 beats).
+   beats in a bar       best journey 9 7 5 0   a = 1.477
+   bars in a line       best journey 9 6 3 0   a = 2.625
+   lines in a section   best journey 5 9 4 0   a = 3.266
+   sections             best journey 5 9 4 0   a = 2.768
+   law of shares: 0.05, 0.24, 0.44, 0.28;  ceiling 4.346
+   the solver's field: Q 4.344;  share of the effort note 0.05, bar 0.24, line 0.44, section 0.28;  of the worth 0.05, 0.24, 0.44, 0.28
+   climbed on from the field: 4.344
+   a blind climb from a random start: 2.571
+   the field walked backwards: 0.41 of itself
