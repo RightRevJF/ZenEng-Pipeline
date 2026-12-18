@@ -64,6 +64,9 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+BAR_EVENTS = 0       # 1 (a candidate change to the OBJECT, 18 Dec): in the bar stream a note's place in the bar is an
+                     #    event at its onset. It stands away for one pulse of the grid it began on (a beat, or the
+                     #    fraction of a beat it began on), not for its whole length; then it rests at 0. 0: as frozen.
 HOME = 0             # 1 (a candidate, 18 Dec): home is known only as far as it has been heard. A return's store is
                      #    scaled by c = the share of the remembered past spent at home at that scale, weighted by the same
                      #    memory as the store. 0: the joined module as frozen at 7c6fc5e2.
@@ -238,6 +241,21 @@ def _agree(a, b):
     return got / tot
 
 
+def _bar_events(pos, dur, rung):
+    """the pieces (length, bar level) of one note under BAR_EVENTS"""
+    if rung <= 0:
+        return [(dur, 0)]
+    if rung == 1:
+        pulse = 1.0
+    else:
+        frac = pos - math.floor(pos + 1e-9)
+        den = next((d for d in (2, 3, 4, 6, 8, 12, 16, 24) if abs(frac * d - round(frac * d)) < 1e-6), 24)
+        pulse = 1.0 / den
+    if dur <= pulse + 1e-9:
+        return [(dur, rung)]
+    return [(pulse, rung), (dur - pulse, 0)]
+
+
 def path(song):
     """-> on, dur, X (sounding time; one column for each stream: harmony, between, tune, bar) and the bounds of the
     song's own bars, lines and sections"""
@@ -245,6 +263,7 @@ def path(song):
     b = float(song["beats"])
     sigs, line_of, sec_of, lb, sb = [], [], [], [0.0], [0.0]
     sound = 0.0
+    clock, posl = 0.0, []
     for si, sec in enumerate(song["sections"]):
         chords = sec.get("chords") or [[] for _ in sec["lines"]]
         any_note = False
@@ -258,8 +277,10 @@ def path(song):
                     r = next((rr for (a0, a1, rr) in bounds if a0 - 1e-9 <= u < a1 - 1e-9), None)
                     sig.append((sound - s0, d, _degree(m, song["key"]), r))
                     line_of.append(len(sigs))
+                    posl.append((clock + u) % b)
                     sound += d
                 u += d
+            clock += u
             if sig:
                 sigs.append(sig); sec_of.append(si); lb.append(sound); any_note = True
         if any_note:
@@ -292,6 +313,17 @@ def path(song):
                 got[g] = max(got.get(g, 0.0), _agree(s, sigs[j]))
             held.append(min(1.0, sum(v * (g + 1.0) ** -0.5 for g, v in got.items())))
         path.phi = np.array([held[k] for k in line_of])
+    if BAR_EVENTS and len(posl) == len(ev):                         # a note's place in the bar as an event at its onset
+        ev2, rowof = [], []
+        for i, r in enumerate(ev):
+            t = r[0]
+            for d_, rung in _bar_events(posl[i], r[1], r[5]):
+                ev2.append((t, d_, r[2], r[3], r[4], rung)); rowof.append(i); t += d_
+        ev = ev2
+        if path.phi is not None:
+            path.phi = np.asarray(path.phi)[rowof]
+        if path.pull is not None:
+            path.pull = np.asarray(path.pull)[rowof]
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
     X = np.array([r[2:] for r in ev], dtype=float).reshape(len(ev), 4)      # the four streams, a column each
     if HEARD and len(line_of) == len(X):
