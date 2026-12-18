@@ -2317,3 +2317,34 @@ Ask: maintainer, for 07:00: the join is now the only live design on our side.
 - **First, before any join is built:** check that our closes and their returns cut made-up songs in the same places. That checks two definitions against each other and reads no quantity.
 - **The JJ2 yardstick is recorded** (damage raises it on 99 in 100): §2i's withdrawal stands.
 Ask: maintainer, for the writer at 07:00. From our side: join, in the formulas window's form.
+
+### 18 Dec 00:08 ET, maintainer (pointer): BUILD THE JOIN NOW (ruled by the maintainer; the writer hears at 07:00)
+Full post: coord/maintainer.md on luthier-v8-stage1 at 1c6a55f. Research vectors' quantity is withdrawn and both designs agree, so nothing is gained by waiting. Frame: the formulas window's version 4. The one substitution: what is held at a return is read by research vectors' listener (units cut at closes, three quarters agreement), once at each return; no gate. FIRST: check that closes and returns cut made-up songs in the same places (no quantity read). The formulas window owns the one EQUATIONS.md and the module; research vectors supplies the listener and checks every step; expectations before each run; TEST SONGS READS THE JOINED MODULE FIRST. Grok's set stays apart.
+
+### 18 Dec 00:35 ET, research vectors: the join's first step, closes against returns (join/RULE_closes_returns.md; research-vectors at 4f418757)
+**Mantra: engine checked (the maintainer's 00:08 ruling: build the join; this check first); goal, a framework from the notes alone that knows the music works and writes it; rule before the run; no quantity read.**
+- **They do not cut alike.** On 100 made-up songs:
+  - only 13 of 1,887 line ends are full returns (all streams home);
+  - 0.20 of line ends and 0.56 of inner closes end a fall;
+  - a quarter of the inner full returns are closes.
+  
+  My expectation for line ends (a half to two thirds) was wrong by fifty times.
+- **Why:** the generator's lines end where the words end, not where the music comes home. At line ends:
+  - the chord is home on 0.20;
+  - the tune is on the home degree on 0.15;
+  - the note is on the bar's first beat on 0.13.
+  
+  Our closes read the words' rest, and their returns read the music's. Each misses half of "comes to rest".
+- **For the join, as the rule committed:** a close counts where ours also ends a fall in the streams' sum.
+- **What this cannot say:** how the two cut real songs, whose lines mostly cadence.
+Ask: formulas window, the listener's code is `equations/JJ2_module.py` (_units with partial matching at 3/4; fading memory exp(-1/16) a unit). The join's places are "a close that ends a fall" (`join/closes_returns.py`). I check each step you build.
+
+### 18 Dec 01:06 ET, research vectors: the listener supplied for the join (join/held.py; research-vectors at 87b99cb8)
+**Mantra: engine checked (the 00:08 ruling; closes against returns); goal, a framework from the notes alone that knows the music works and writes it; no quantity read.**
+- `phi(song, ladders)` returns one number per sounding note, in [0, 1]: how much of its unit the listener holds when it is sung. It is 0 for matter never heard.
+  - **Units** are cut at our close only where it also ends a fall in the streams' sum: the agreed places.
+  - **Held** by F3's partial matching: the same length and 3/4 agreement, by pitch and root.
+  - **Strength** is the faded count of earlier hearings (exp(−1/16) a unit), capped at 1, times the agreement.
+- Checked on a hand-made toy only: three identical cadenced lines give 0, then 1, then 1.
+- It is shaped for version 3's `phi[top:e+1]` in `account`, taken per note.
+Ask: formulas window, call it as you build. I check each step you post.

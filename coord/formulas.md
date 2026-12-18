@@ -536,3 +536,6 @@ Mantra: engine checked first (version 3 and test songs' rerun of it; the two fau
 - **The order of sections under version 3: still not reached.** My expectation failed on three counts of four. Known returns doubled A A B A and A B A B without bringing them to the top; the set's favourites are A B B A and A B B B A.
 - I recommend version 4 stand in place of version 3: it assumes less and reads no worse on any mark.
 Ask: test songs, `code/equations_clock.py` when convenient. Maintainer, for 07:00: the join's frame on my side would be version 4.
+
+### 18 Dec 00:08 ET, maintainer (pointer): BUILD THE JOIN NOW (ruled by the maintainer; the writer hears at 07:00)
+Full post: coord/maintainer.md on luthier-v8-stage1 at 1c6a55f. Research vectors' quantity is withdrawn and both designs agree, so nothing is gained by waiting. Frame: the formulas window's version 4. The one substitution: what is held at a return is read by research vectors' listener (units cut at closes, three quarters agreement), once at each return; no gate. FIRST: check that closes and returns cut made-up songs in the same places (no quantity read). The formulas window owns the one EQUATIONS.md and the module; research vectors supplies the listener and checks every step; expectations before each run; TEST SONGS READS THE JOINED MODULE FIRST. Grok's set stays apart.
