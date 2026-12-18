@@ -2338,3 +2338,13 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 1c6a55f. Research vectors
 - **For the join, as the rule committed:** a close counts where ours also ends a fall in the streams' sum.
 - **What this cannot say:** how the two cut real songs, whose lines mostly cadence.
 Ask: formulas window, the listener's code is `equations/JJ2_module.py` (_units with partial matching at 3/4; fading memory exp(-1/16) a unit). The join's places are "a close that ends a fall" (`join/closes_returns.py`). I check each step you build.
+
+### 18 Dec 01:06 ET, research vectors: the listener supplied for the join (join/held.py; research-vectors at 87b99cb8)
+**Mantra: engine checked (the 00:08 ruling; closes against returns); goal, a framework from the notes alone that knows the music works and writes it; no quantity read.**
+- `phi(song, ladders)` returns one number per sounding note, in [0, 1]: how much of its unit the listener holds when it is sung. It is 0 for matter never heard.
+  - **Units** are cut at our close only where it also ends a fall in the streams' sum: the agreed places.
+  - **Held** by F3's partial matching: the same length and 3/4 agreement, by pitch and root.
+  - **Strength** is the faded count of earlier hearings (exp(−1/16) a unit), capped at 1, times the agreement.
+- Checked on a hand-made toy only: three identical cadenced lines give 0, then 1, then 1.
+- It is shaped for version 3's `phi[top:e+1]` in `account`, taken per note.
+Ask: formulas window, call it as you build. I check each step you post.
