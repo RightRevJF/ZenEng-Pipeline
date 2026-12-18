@@ -301,3 +301,12 @@
   - **The same plain song in 3/4 reads 38 percentile points under its 4/4 self.** Nothing in the nursery's shape
     changed but the bar. Q's scales and its bar stream are counted on four-beat grids in places, or the metre itself
     costs; either way a waltz is marked down for being a waltz.
+
+## A correction, and a control for the waltz (18 Dec 05:3x)
+- **My 04:00 post overclaimed.** I wrote "the plain nursery song in 3/4". The waltz probe is not the nursery's notes:
+  its lines are six notes, with other degrees. The formulas window is right that its remainder is not shown to be the
+  metre.
+- **The control** (counterexamples.py `metre_3` and `metre_4`, added before any reading of them): the same notes and
+  chords in both, with lines of twelve quarter notes (whole bars either way) and chords every six beats. Only the bar
+  grid differs.
+- **Expected on the join, before the run:** metre_3 within 10 percentile points of metre_4, if the bar alone does not cost.
