@@ -1,0 +1,41 @@
+
+4 sections: 10 orders inside the limits. Best eight (reading; order; levels):
+   1.350   A B C A      A=0 B=2 C=1   ends on its lowest kind: True
+   1.350   A B C C      A=2 B=1 C=0   ends on its lowest kind: True
+   0.644   A A B B      A=1 B=0   ends on its lowest kind: True
+   0.644   A B B A      A=0 B=1   ends on its lowest kind: True
+   0.614   A B A B      A=1 B=0   ends on its lowest kind: True
+   0.614   A B C B      A=1 B=0 C=1   ends on its lowest kind: True
+   0.495   A A B A      A=1 B=0   ends on its lowest kind: False
+   0.482   A B A A      A=0 B=1   ends on its lowest kind: True
+   ... A A B A      stands 7 of 10 with 0.495, levels (1, 0)
+   ... A B A B      stands 5 of 10 with 0.614, levels (1, 0)
+   ... A B C A      stands 1 of 10 with 1.350, levels (0, 2, 1)
+   ... A B B A      stands 4 of 10 with 0.644, levels (0, 1)
+
+5 sections: 33 orders inside the limits. Best eight (reading; order; levels):
+   1.361   A B A C C    A=1 B=2 C=0   ends on its lowest kind: True
+   1.361   A B C B A    A=0 B=1 C=2   ends on its lowest kind: True
+   1.359   A A B C A    A=0 B=2 C=1   ends on its lowest kind: True
+   1.359   A B C A A    A=0 B=2 C=1   ends on its lowest kind: True
+   1.359   A B C C C    A=2 B=1 C=0   ends on its lowest kind: True
+   1.223   A B C A B    A=1 B=0 C=2   ends on its lowest kind: True
+   1.223   A B C B C    A=2 B=1 C=0   ends on its lowest kind: True
+   1.181   A B C A C    A=0 B=2 C=1   ends on its lowest kind: False
+   ... A B A B A    stands 26 of 33 with 0.568, levels (1, 2)
+   ... A A B A A    stands 30 of 33 with 0.446, levels (0, 1)
+   ... A B A C A    stands 24 of 33 with 0.569, levels (1, 1, 0)
+
+6 sections: 106 orders inside the limits. Best eight (reading; order; levels):
+   1.439   A A B C B A  A=0 B=1 C=2   ends on its lowest kind: True
+   1.439   A B A C C C  A=1 B=2 C=0   ends on its lowest kind: True
+   1.439   A B C B A A  A=0 B=1 C=2   ends on its lowest kind: True
+   1.412   A A B B C A  A=0 B=2 C=1   ends on its lowest kind: True
+   1.412   A A B C C C  A=2 B=1 C=0   ends on its lowest kind: True
+   1.412   A B B C A A  A=0 B=2 C=1   ends on its lowest kind: True
+   1.340   A A B A C C  A=1 B=2 C=0   ends on its lowest kind: True
+   1.340   A B B C B A  A=0 B=1 C=2   ends on its lowest kind: True
+   ... A B A B C B  stands 84 of 106 with 0.614, levels (1, 0, 1)
+   ... A A B A B A  stands 94 of 106 with 0.533, levels (0, 2)
+   ... A B A B A B  stands 83 of 106 with 0.614, levels (1, 0)
+   ... A A B A A B  stands 36 of 106 with 0.712, levels (2, 1)

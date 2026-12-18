@@ -1,0 +1,2 @@
+The chant (one note, one chord, rhythm alone): Q 0.965;  share of the worth note 0.43, bar 0.16, line 0.26, section 0.14;  of the effort 0.72, 0.10, 0.09, 0.08
+Songs the solver writes (A B A B, 20): Q 2.483 (sd 0.125).   The yardstick's random songs: 1.506 (sd 0.149).
