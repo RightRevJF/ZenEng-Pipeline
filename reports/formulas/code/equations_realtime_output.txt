@@ -1,0 +1,23 @@
+One scale. The best journey of n units of u seconds: its reading, its shape (0 to 9), its whole length D.
+  u =  0.125 s   n=2:  0.416 [9 0]   n=3:  0.588 [9 8 0]   n=4:  0.714 [9 8 7 0]   n=6:  0.910 [9 8 7 6 5 0]   n=8:  1.068 [9 8 7 7 6 5 4 0]    best n = 8 (D = 1.0 s)
+  u =  0.250 s   n=2:  0.507 [9 0]   n=3:  0.739 [9 7 0]   n=4:  0.916 [9 7 6 0]   n=6:  1.197 [9 7 6 5 4 0]   n=8:  1.421 [9 8 7 6 5 4 3 0]    best n = 8 (D = 2.0 s)
+  u =  0.500 s   n=2:  0.613 [9 0]   n=3:  0.941 [9 6 0]   n=4:  1.199 [9 7 5 0]   n=6:  1.598 [9 7 5 4 3 0]   n=8:  1.893 [9 7 6 5 4 3 2 0]    best n = 8 (D = 4.0 s)
+  u =  1.000 s   n=2:  0.728 [9 0]   n=3:  1.228 [9 5 0]   n=4:  1.611 [9 6 3 0]   n=6:  2.110 [9 7 5 4 2 0]   n=8:  2.403 [9 6 6 5 4 3 1 0]    best n = 8 (D = 8.0 s)
+  u =  2.000 s   n=2:  0.841 [9 0]   n=3:  1.655 [9 4 0]   n=4:  2.130 [9 6 3 0]   n=6:  2.572 [9 7 7 4 2 0]   n=8:  2.783 [9 7 6 6 6 3 2 0]    best n = 8 (D = 16.0 s)
+  u =  4.000 s   n=2:  0.931 [9 0]   n=3:  2.153 [9 4 0]   n=4:  2.516 [9 6 3 0]   n=6:  2.816 [5 9 6 6 3 0]   n=8:  2.862 [5 5 6 9 9 6 3 0]    best n = 8 (D = 32.0 s)
+  u =  8.000 s   n=2:  0.976 [9 0]   n=3:  2.503 [9 4 0]   n=4:  2.653 [5 9 4 0]   n=6:  2.719 [4 5 5 9 4 0]   n=8:  2.685 [4 4 4 5 9 6 3 0]    best n = 6 (D = 48.0 s)
+  u = 16.000 s   n=2:  0.964 [9 0]   n=3:  2.479 [9 4 0]   n=4:  2.578 [5 9 4 0]   n=6:  2.590 [4 4 5 9 4 0]   n=8:  2.544 [3 3 4 4 5 9 4 0]    best n = 6 (D = 96.0 s)
+  u = 32.000 s   n=2:  0.901 [9 0]   n=3:  2.193 [9 4 0]   n=4:  2.248 [5 9 4 0]   n=6:  2.226 [3 4 5 9 4 0]   n=8:  2.170 [3 3 3 4 5 9 4 0]    best n = 4 (D = 128.0 s)
+
+The best reading at each whole length D (over the n and u above that give it):
+  D=0.25s: 0.15   D=0.375s: 0.21   D=0.5s: 0.25   D=0.75s: 0.32   D=1s: 0.37   D=1.5s: 0.42   D=2s: 0.50   D=3s: 0.56   D=4s: 0.66   D=6s: 0.74   D=8s: 0.84   D=12s: 0.90   D=16s: 0.97   D=24s: 0.98   D=32s: 1.00   D=48s: 0.95   D=64s: 0.94   D=96s: 0.90   D=128s: 0.89   D=192s: 0.78   D=256s: 0.76
+
+A field of four scales (4 beats x 4 bars x 4 lines x 4 sections), each scale's own best journey, equal effort, by tempo:
+   40 a minute: reading 3.471;  share of the worth by scale (beat, bar, line, section): 0.22, 0.30, 0.28, 0.20
+   60 a minute: reading 3.482;  share of the worth by scale (beat, bar, line, section): 0.19, 0.29, 0.30, 0.22
+   80 a minute: reading 3.447;  share of the worth by scale (beat, bar, line, section): 0.17, 0.28, 0.31, 0.24
+  100 a minute: reading 3.395;  share of the worth by scale (beat, bar, line, section): 0.15, 0.27, 0.32, 0.26
+  120 a minute: reading 3.337;  share of the worth by scale (beat, bar, line, section): 0.14, 0.26, 0.32, 0.27
+  150 a minute: reading 3.250;  share of the worth by scale (beat, bar, line, section): 0.14, 0.25, 0.32, 0.30
+  180 a minute: reading 3.190;  share of the worth by scale (beat, bar, line, section): 0.13, 0.23, 0.33, 0.31
+  240 a minute: reading 3.091;  share of the worth by scale (beat, bar, line, section): 0.12, 0.21, 0.33, 0.34

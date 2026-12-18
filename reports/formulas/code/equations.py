@@ -61,6 +61,9 @@ P_WORTH = 1.3
 SEEN = 2.0           # s: how much a return seen coming adds, at most (version 2; 1 to 3 give the same shapes)
 SPAN_SEC = 4.0       # H: how far ahead a return can be enjoyed, in seconds (borrowed: the felt present, 2 to 8 s)
 TEMPO = 120.0        # beats a minute, where a song does not say
+CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
+                     #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
+                     #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
 KNOWN = 0            # 1: a return is also seen coming when the stretch has been heard before (version 3, on trial;
                      #    equations_known.py switches it on). 0: version 2 exactly.
 HEARD = 0.0          # the heard ladder is WITHDRAWN (it was 3.0); see the note at the top
@@ -96,6 +99,8 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
         return 0.0, cost
     on = np.concatenate([[0.0], np.cumsum(dur)[:-1]])
     end = on + dur
+    ron = np.concatenate([[0.0], np.cumsum(real)[:-1]])
+    rend = ron + real
     kept = np.zeros(n); kept[0] = 1.0
     worth, j = 0.0, 1
     while j < n:
@@ -105,7 +110,10 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
                 e += 1
             kept[j:e] = 1.0
             r = on[e]
-            wk = 2.0 * (np.sqrt(r - on[:e] + 1.0) - np.sqrt(r - end[:e] + 1.0))
+            if CLOCK and H:
+                wk = 2.0 * H * (np.sqrt((ron[e] - ron[:e]) / H + 1.0) - np.sqrt((ron[e] - rend[:e]) / H + 1.0))
+            else:
+                wk = 2.0 * (np.sqrt(r - on[:e] + 1.0) - np.sqrt(r - end[:e] + 1.0))
             held = float((Z[:e] * wk * kept[:e]).sum())
             share = 1.0 - Z[e] / Z[top]
             seen = 0.0
@@ -183,7 +191,8 @@ def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None):
         u = float(width.mean())
         w, _ = account(Z.sum(1), None, p, real=width, H=H, phi=None if phi is None else _unit_means(on, dur, phi, b))
         c = float(((Z * Z).sum(1) * width).sum())
-        W += u * w; C += c; parts[name] = (u * w, c, u)
+        uw = w if CLOCK else u * w
+        W += uw; C += c; parts[name] = (uw, c, u)
     q = (W / T) / (C / T) ** (p / 2) if C > 0 else 0.0
     return (q, parts) if detail else q
 
@@ -266,7 +275,11 @@ def Q(song, detail=False):
     if len(X) < 3:
         return (0.0, {}) if detail else 0.0
     scales = [(n, b) for n, b in scales if len(b) >= 3]            # a scale needs two units at least
-    return core(on, dur, X, scales, detail=detail, H=span(song), phi=path.phi)
+    out = core(on, dur, X, scales, detail=detail, H=span(song), phi=path.phi)
+    if CLOCK:                                                     # read in seconds, so that tempos can be set side by side
+        f = (60.0 / float(song.get("bpm", TEMPO))) ** (P_WORTH - 1.0)
+        out = (out[0] * f, out[1]) if detail else out * f
+    return out
 
 
 P = Q
@@ -285,7 +298,7 @@ def best_shape(n, unit=1.0, H=None, p=None, s=None):
     p = P_WORTH if p is None else p
     s = SEEN if s is None else s
     H = span() if H is None else H
-    key = (n, round(unit / H, 4), p, s)
+    key = (n, round(unit / H, 4), p, s, CLOCK)
     if key in _SHAPE:
         return _SHAPE[key]
     if n < 3 or not s:
@@ -326,11 +339,11 @@ def rate(n, p=None, unit=1.0, H=None, s=None):
     p = P_WORTH if p is None else p
     s = SEEN if s is None else s
     H = span() if H is None else H
-    key = (n, p, round(unit / H, 4), s)
+    key = (n, p, round(unit / H, 4), s, CLOCK, round(unit, 4))
     if key not in _RATE:
         Z = np.tile(best_shape(n, unit, H, p, s), max(2, 480 // n))
         w, c = account(Z, None, p, real=np.full(len(Z), unit), H=H, s=s)
-        _RATE[key] = (w / len(Z)) / (c / len(Z)) ** (p / 2)
+        _RATE[key] = (w / len(Z)) / (c / len(Z)) ** (p / 2) / (unit if CLOCK else 1.0)
     return _RATE[key]
 
 
