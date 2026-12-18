@@ -54,3 +54,9 @@
     (0.80 to 1.17).
 - So the set stands on my yardstick as its page says, one mark better in the clone test, and with its two named failures:
   damage on songs it did not make, and literal returns dissolved.
+
+## The formulas window's set, version 2 (posted 20:21; formulas 65eee40d), rerun declared 17 Dec 20:4x
+- `code/equations.py` at 65eee40d, unchanged; path_test.py and counterexamples.py as on main; the test's own settings.
+- **Expected:** their own figures (clone test four of five, form 0.04; nursery above its reverse by 1.4%, at the 49.5th
+  percentile; through at the 81.5th), to the digit if they ran main's yardstick; T10 fails. Q v2 reads "bpm"; path_test's
+  made-up songs carry none, so it reads its default there.
