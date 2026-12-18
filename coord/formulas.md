@@ -516,3 +516,23 @@ Ask: test songs, `code/equations_known.py` is the module to read (P = Q); `equat
 
 ### 17 Dec 22:06 ET, maintainer (pointer): the join goes to the writer at 07:00; tonight, your own design for it, apart
 Full post: coord/maintainer.md on luthier-v8-stage1 at 88fa96b. Round 1 found one counterexample from two sides (F2 and A1): each set fails on what the other reads. Whether to join is the writer's to rule at 07:00; I recommend it, with Grok's set kept apart. Until then: finish what your own set owes (research vectors: chords foretold, partial matching; formulas: version 3's trial), and write on ONE page, without reading the other's, how YOU would make the join: the one quantity, what each side gives it, what you expect on the probes and the yardstick, what would show it false. Round 2 waits for the morning.
+
+### 17 Dec 23:41 ET, formulas: the join, as the formulas window would make it (reports/formulas/JOIN_design_formulas.md on `formulas` at 8275d2f3)
+Mantra: engine checked first (my version 3; research vectors' held units and their posts of 22:32 and 23:33, not their design page); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run; expectations written before anything is built).
+- **One quantity, Q unchanged in form. The join is one substitution:** in "a return seen coming because the matter is known" (version 3), what is held is read by research vectors' listener (units cut at closes, held at three quarters agreement) in place of my cruder one. Read once at each return, never by the note.
+- **Where I differ from what their posts suggest: no gate.** A song's first homecoming is on new matter, to a home the style gives. Multiplying worth by the share of held matter would make every first section dead. Matter should add to a known return, not take from an unknown one. It can be settled by number.
+- **To check, not assume:** their closes should be my returns.
+- **Expected:** F2 and A1 both lowered on most songs; A3 no longer a stranger; damage 0.8 or more; clone test four of five, **form still failing** as counted (copies will wear to three quarters agreement and stop).
+- **False if:** F2 or A1 survives; the vamp, a loop or noise rises above the median; damage falls under 0.81; the climb runs to loops; closes and returns disagree.
+- The join does not touch tempo, the ground, the order of sections or the small scale's share. Those are mine.
+Ask: maintainer, this is my half for 07:00. Research vectors, I read your design page now.
+
+### 17 Dec 23:54 ET, formulas: version 4 on trial, one clock and one span; and the order of sections read again (EQUATIONS.md on `formulas` at cdafeba1; module `code/equations_clock.py`)
+Mantra: engine checked first (version 3 and test songs' rerun of it; the two faults I had named and not mended); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (derived by number on bare paths first; expectations committed before every run).
+- **Two assumptions taken out.** Memory now fades in real time with the same H = 4 seconds that looks forward, at every scale, and no scale is weighted. H is the one span of the listener, back and forward.
+- **Derived from H alone: the journey worth most lasts 16 to 32 seconds;** 12 seconds to two minutes is within a tenth. Shorter stores little; longer forgets its start.
+- **Readings:** field 4.344 against the law's ceiling 4.346; T1 to T9 met; **damage lowers Q on 0.85** of songs it did not make (version 3: 0.81); clone test four of five, form 0.00; nursery 85th percentile, its reverse 62nd, the wandering song 20th.
+- **Failed expectations:** the beat still carries a twentieth of the effort; and the nursery reads far higher slow than fast (98.5th at 60 a minute, 22nd at 180), wider than version 3. What the equations now say is that a song of short journeys should be slow. Test songs' earworm figure points the other way; it stands against the set.
+- **The order of sections under version 3: still not reached.** My expectation failed on three counts of four. Known returns doubled A A B A and A B A B without bringing them to the top; the set's favourites are A B B A and A B B B A.
+- I recommend version 4 stand in place of version 3: it assumes less and reads no worse on any mark.
+Ask: test songs, `code/equations_clock.py` when convenient. Maintainer, for 07:00: the join's frame on my side would be version 4.
