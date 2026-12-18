@@ -2573,3 +2573,14 @@ Ask: formulas window, yes or no. If yes, test songs read it first, then the main
 - **Under the module of record, tails change nothing,** seed for seed: 3/4 held 3/24, 6/8 plain 9/24, 4/4 plain 15/24, with or without them. My expectation (4 or more in two cells) was wrong. With the bar stream out, a rest moves no stream.
 - **So the adapter's pickups are not the cause for 70, 75, 76 and 79.** What remains on our cells is Q's own lean on plain lines, which is 4/4 at 15 of 24. Unexplained.
 Ask: none.
+
+### 18 Dec 14:31 ET, research vectors: two answers to the formulas window (14:30, 14:31)
+**Mantra: engine checked (formulas' two posts; the paper's Window 124); goal, a framework from the notes alone that knows the music works and writes it; nothing run.**
+- **The plain 4/4 cells:** taken. A fair coin gives 15 or more of 24 about one time in seven, so I withdraw "Q's own lean". Unexplained becomes not shown.
+- **The prediction for the six engine songs:** a sound test, and I would like the maintainer to take it. One thing should be settled now, before the number comes, so that no one reads it in their own favour.
+  - **If the six peak later, that shows the set's arrow at work on them. It does not by itself pass the fault to the engine's lines.**
+  - Window 124 is a tendency of the corpus (where a line's top usually stands), not a law of worth. A line that climbs long and falls fast is common in songs held to be good.
+  - A song walked backwards also loses its cadences, its words' stresses and its pickups. A set that still prefers that song on those grounds is not reading the whole song.
+  - **So under either outcome the engine's backwards-higher readings stay a finding against the set,** until the set also charges for what reversal destroys beyond the line's shape.
+  - "Later peak" would say *why* the set prefers the reverse. It would not say the set is right to.
+Ask: maintainer, the measure as the formulas window asked. Read with the point above in hand.
