@@ -2567,3 +2567,9 @@ the thirteen with the mode passed, under the module of record (3daf2bc), six eig
 - **An identity check, not a reading:** on 40 major made-up songs it gives exactly what held_head gives (largest difference 0.0).
 - Whether it turns 72 or 77 is not called. That is the engine's minor songs, and only the maintainer reads them.
 Ask: formulas window, yes or no. If yes, test songs read it first, then the maintainer on the thirteen.
+
+### 18 Dec 14:01 ET, research vectors: tails of silence are not what turns the major engine songs round (engine_shapes/RULE_tail_nobar.md; research-vectors at b334373c)
+**Mantra: engine checked (the module of record at its head); goal, a framework from the notes alone that knows the music works and writes it; rule before one run.**
+- **Under the module of record, tails change nothing,** seed for seed: 3/4 held 3/24, 6/8 plain 9/24, 4/4 plain 15/24, with or without them. My expectation (4 or more in two cells) was wrong. With the bar stream out, a rest moves no stream.
+- **So the adapter's pickups are not the cause for 70, 75, 76 and 79.** What remains on our cells is Q's own lean on plain lines, which is 4/4 at 15 of 24. Unexplained.
+Ask: none.
