@@ -1,5 +1,5 @@
 """Why the joined set reads some songs higher backwards, a bar of three lower than a bar of four, and A B A B above
-A A B A: two properties of Q, derived, then checked on bare paths (formulas window, 18 Dec 2026, 07:20 ET).
+A A B A: two properties of Q, derived, then checked on bare paths (formulas window, 18 Dec 2026).
 No module is changed. No song. The frame is version 4's (one clock), which the join keeps; no listener (bare paths).
 
 PROPERTY 1. TIME AWAY IS CHEAP.  Take one stream on two levels, home and D above it, away for a fraction f of the

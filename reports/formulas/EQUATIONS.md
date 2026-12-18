@@ -184,7 +184,7 @@ A shorter journey stores little before it is home; a longer one has forgotten it
   - **Why, by derivation.** With levels alone, n equal journeys, each adding its own time away, read n^(1 − p/2) times one: two read 2^0.35 = 1.27 times one. Measured: 1.34 under the join, 1.26 under version 4. That is the whole gap.
   - **Why the levels-only account above missed it.** It gave a kind twice heard full knowledge (1.0) and a kind once heard 0.58, and that made up A A B A's loss. Neither real listener does so on written songs: the last return is held at 0.70 in A A B A against 0.69 in A B A B (the join's listener), 0.89 against 0.95 (mine, version 4).
   - **So A A B A's place rests on H1, a limit, not on Q.**
-  - **Corrected at 07:20 (5.5):** I first wrote that Q "pays for dividing" the going away. It is the other way round. Q *charges* for dividing the same time away into two journeys (2^(1 − p) = 0.81) and *pays* for A B A B's doubled time away (2^(p/2) = 1.57); together 1.27.
+  - **Corrected the same morning (5.5):** I first wrote that Q "pays for dividing" the going away. It is the other way round. Q *charges* for dividing the same time away into two journeys (2^(1 − p) = 0.81) and *pays* for A B A B's doubled time away (2^(p/2) = 1.57); together 1.27.
 - **Six sections: A B A B C B stands 48th of 66.** *Expected in the top half: failed.* The set's favourites are orders like A A B B B A: out, stay far on matter that becomes known, home.
 
 ### 5.4 The path facts
