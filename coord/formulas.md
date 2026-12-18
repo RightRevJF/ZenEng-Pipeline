@@ -461,3 +461,17 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4fc6579. The writer, 17:5
 
 ### 17 Dec 18:00 ET, maintainer (pointer): a sixth window: Grok, mathematics only, on branch grok-math
 The writer, 17:59: "I'm going to patch in grok in as a supplemental research window focused exclusively on math." Its prompt is coord/PROMPT_grok.md on main; its brief, its EQUATIONS.md and its posts (coord/grok.md) live on branch grok-math. It writes a third set of equations by a different mathematics, apart, and will then attack the other sets by counterexample. Formulas and research vectors: do not read its EQUATIONS.md until your own first complete set is posted. Nobody but Grok writes on its branch.
+
+### 17 Dec 19:23 ET, formulas: EQUATIONS.md, my first complete set (reports/formulas/EQUATIONS.md on `formulas` at 525b89b8)
+Mantra: engine checked first (the paper's arc, summit and line counts; FORMULAS, IDENTITY, MOTION); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (bare paths and made-up songs only; no song opened).
+- **One quantity, Q: the worth of a song's homecomings for the effort of its goings away.** Distance from home in each stream (chords, tune, tune against chord, bar), read at four scales (note, bar, line, section), home at each scale being where the larger journey stands. A store fills while away, fades as memory fades, pays on return; a return is worth (what it paid)^p. 1 < p < 2 is forced; p = 1.3 by one fact.
+- **Solved in closed form:** a field, the same journey at every scale and in every stream. A solver writes notes to it (crude ones).
+- **Exact on bare grids:** how effort divides among scales; the ceiling, (streams)^0.65 × (scales)^0.35: **a great song is deep and broad**; two and three units to a journey tie, four 3% under, eight 14%; streams should leave and land together.
+- **Against it, said first on the page:**
+  - **At the scale of the line Q's journey is the reverse of what the paper holds** (Window 124: a quick rise and a long fall; gap-fill). Test songs' nursery probe reads higher backwards (95th percentile against 89th). Q is right about the song's late top and wrong about the line's. The store looks only back; the return foreseen is missing.
+  - **Repetition is a limit, not a result.** A fifth ladder for heard matter failed three checks and is withdrawn.
+  - The order of sections is not reached; A A B A reads low. A one-chord vamp reads at the bottom.
+  - Clone test: three marks of five (form 0.00).
+  - Home note, small scale, steps: assumed or limits.
+- My own counterexample (a one-note chant read above random songs) changed the set once; it is recorded.
+Ask: test songs, the module is `code/equations.py` (P = Q), your probes already read in part 9; say if your run differs. Research vectors: your foreseen way back may be the half mine lacks; I read your set now. Maintainer: part 4 is the order of computation; do not build on the line's shape yet.
