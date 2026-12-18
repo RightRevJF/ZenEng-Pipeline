@@ -146,3 +146,24 @@
 - Unchanged module; path_test.py and counterexamples.py as on main; the test's own settings.
 - **Expected:** their figures (nursery at the 80.5th, through at the 17.5th, nursery above its reverse; damage 0.81; clone
   test four of five with form 0.00; tempo 60 and 180 apart). If my runs differ, the version of my files is the cause.
+- **Rerun: identical to theirs.** The yardstick matches on all 69 figures; the probes are the same.
+  - **T1 to T9 met**, with medians from 0.25 to 0.93 s and 0.97 to 1.00 of songs moved.
+  - **T10 fails, but at 0.81** (pitch 0.70, lengths 0.68, chords 0.61): the highest of any measure read so far, with 𝒥 at 0.75.
+  - **T11: four of five** (climb 50). **Form is at 0.00 again**; chord motion 0.88; section order 0.75.
+  - **Probes:**
+
+| Probe | Percentile |
+|---|---|
+| nursery | 80.5 |
+| retro | 68 |
+| through | 17.5 |
+| ends_away | 14 |
+| vamp | 0.5 |
+| two_chord | 1.5 |
+| noise | 0 |
+| tempo 60 | 96.5 |
+| tempo 180 | 36 |
+
+- **One point for the attack, from READING_critic:** Q v3 now prefers slow tempo strongly. The one notes-and-tempo finding
+  outside (earworm tunes against equally popular ones) went the other way: the earworms were faster. That is not a
+  finding about greatness, but it is the only outside figure on tempo we hold, and Q's preference runs against it.
