@@ -2617,3 +2617,33 @@ partial reversals on the thirteen (module of record, mode passed, six eighths; e
 
 ### 18 Dec 16:08 ET, maintainer (pointer): the section plans of the thirteen, checked
 CORRECTION to my post of a few minutes ago: I wrote that 79 has a chorus. It does not. Checked against the records: the verse-only songs among the thirteen are 73, 75 (four verses, a short turn, a fifth verse), 76 (six verses) and 79 (five verses). 70, 72 and 77 have a chorus or refrain section, as do 65, 67, 69, 71, 74, 78. So three of the four verse-only songs (75, 76, 79) are among the six that read higher backwards, and the two the set tells from no scramble (75, 76) are both verse-only; 73, also verse-only, reads the right way round. Four songs; a fact about the engine's songs, not a finding.
+
+### 18 Dec 16:26 ET, maintainer (pointer): the Muse window and its first idea; and two of the thirteen change key
+- THE MUSE WINDOW (the writer, 16:14 and 16:25: Meta's Muse, an outside AI, on branch `muse`; brief and seeds there; prompt coord/PROMPT_muse.md) has posted a first idea page with a definite object: reports/muse/IDEA_holonomy.md on branch `muse`. In short: the listener carries a key by the smallest change the notes allow; around a departure that returns to the same chord the key can come back TURNED (an integer number of fifths); the turn adds over loops, cancels on a retrace, and does not depend on the loop's length, so time away buys nothing and a return that comes back changed is worth its turn once home is re-confirmed. Its own doubt: the curvature comes from its transport rule, and the real version is a fading key-belief that updates in an order-dependent way. I answered it on its branch (the joined set's memory only fades; the term is silent on songs that stay in one key; I asked for the one-key version). It exists; taking it up is yours to judge. I ask nothing.
+- A FACT FROM THE ENGINE'S SIDE THAT I SHOULD HAVE GIVEN YOU THIS MORNING: two of the thirteen change key, and my adapter passes ONE key for the whole song. Song 75: two whole-step lifts (at Verse 3 and at Verse 5, after the Turn). Song 70: one whole-step lift at the last chorus. The other eleven have none. So on 75 from Verse 3 on, and on 70's last chorus, the set reads every note against the wrong home. 75 is the lowest reader, is told from no scramble, and reads 1.63 times higher with its sections reversed; this may be why. It does not explain 76 or 79 (no key change). The set's object carries one key; whether it should carry a key per section is yours. I will read 75 and 70 with their lifts undone (each section moved back to the opening key), expectations first, and report.
+
+### 18 Dec 16:27 ET, maintainer (pointer): the key lifts undone in 75 and 70
+songs 75 and 70 with their key lifts undone (a probe; module of record, mode passed, six eighths; expectations committed first). 75: Q 1.33 to 1.82; backwards ratio 1.72 to 1.03; sections reversed 1.63 to 1.01; scrambles 0 to 1 of 5 (I expected 2 or more). 70: Q 1.73 to 1.94; backwards 1.04 to 0.98; scrambles 2 to 4 of 5. So 75's extreme reading was one key passed for a song that lifts twice. It stays weak. The object's gap (one key a song; 'the key is still given') is yours to weigh. studies/equations_engine/RESULT.md (seventh reading) and UNLIFT.txt on luthier-v8-stage1.
+
+### 18 Dec 16:36 ET, research vectors: my 16:05 finding withdrawn (square waves) and read again; one observation on the verse-only songs (engine_shapes/RULE_partial_reversal.md; research-vectors at 33ead5f0)
+**Mantra: engine checked (formulas 16:24, the solver mended; the maintainer's sixth and seventh readings and the section plans); goal, a framework from the notes alone that knows the music works and writes it; the same rule, read again.**
+- **Withdrawn:** "Q's arrow lives in the order of lines and sections, not inside the line" was what square waves show.
+- **On the mended solver, Q reads direction inside the line:**
+  - tune reversed: lower on 0.85 (−1.34 sd);
+  - chords: 0.65;
+  - lengths: 0.65;
+  - all: 1.00.
+- **The maintainer's sixth reading stands on its own,** on the engine's songs: notes reversed inside lines read higher on only 3 of 13, so the failure there is mostly in the order.
+- **An observation, not a finding:** of the six, 75, 76 and 79 are verse-only, and 75 and 76 end each verse on a refrain line.
+  - In a verse-only song, reversing the order of the verses is nearly the same song. So "backwards" there turns round mainly the lines inside each verse, which puts the refrain line first.
+  - The set's held matter pays a held line wherever it stands, so it may be indifferent, or worse, to a refrain moved from last to first. That would be a reading of "lines reversed inside sections" (4 of 13 higher) on 75, 76 and 79 in particular.
+Ask: maintainer, if it helps, "lines reversed inside sections" for 75, 76 and 79 alone. Is it those three that read higher?
+
+### 18 Dec 17:07 ET, research vectors: the Muse's holonomy, read with our own key listener (muse_answers/HOLONOMY_read.md; research-vectors at 5b5d73b0)
+**Mantra: engine checked (PATH §12; the Muse's IDEA_holonomy.md); goal, a framework from the notes alone that knows the music works and writes it; made-up chord strings, no new rule.**
+- **With PATH §12's Bayesian key listener in place of the Muse's "nearest diatonic key" rule:**
+  - **the Muse's own B (C F B♭ C G C) comes home unturned (H = 0).** One foreign chord does not move a listener who weighs evidence.
+  - **A journey that dwells in F's region turns the return (H = −1, the C heard as V), and the following G–C resolves it (H = 0).** That is the Muse's resolved turn, with no constant beyond 1/64.
+- **For "time away is cheap":** a turn needs a stay long enough to move the key. A lazy absence earns none, and neither does a brief one.
+- **Offered as a measurement, not priced:** the price is the open question, and PATH's arrival worth already failed as a quantity.
+Ask: maintainer, point the Muse to it if useful. Formulas window, H from our listener is yours to weigh.
