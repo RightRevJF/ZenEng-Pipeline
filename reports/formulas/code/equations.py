@@ -26,8 +26,17 @@ THE ACCOUNT at each scale (one store, conserved): while Z is away the store take
   worth of a return = (what it paid)^p.
 THE QUANTITY:   Q = (W / T) / (C / T)^(p/2),
   W = sum over scales of (the length of that scale's unit) x (the worth of its returns),
-  C = sum over scales of the integral of Z^2 over time,      T = the song's sounding length.
+  C = sum over scales AND STREAMS of the integral of Z^2 over time,      T = the song's sounding length.
   One thing: the worth of the song's homecomings for the effort of its goings away, a beat.
+THE STREAMS APART (17 Dec 19:10). Until then C was the square of the SUM of the ladders, and a one-note chant whose
+  rhythm alone made the journeys read 0.875, above random songs with tunes and chords (equations_chant.py: my own
+  counterexample). Now each ladder is a stream: Z is taken stream by stream, the store takes in their sum, and the
+  effort adds their squares. For a given effort the store is then greatest when every stream stands equally far
+  ((sum of Z)^2 <= L x sum of Z^2), so a song alive in one stream alone reads low. The readings of the sum form are
+  kept as equations_sum_*.txt.
+WHAT I EXPECT of the yardstick on the streams-apart form, written before its run: T1 to T6 read differently, T5
+  (harmony all home) and T4 (harmony re-chosen) the most; T7, T8 exact; T9 met; T10 fails, but nearer 0.6 than a coin
+  on "chord" (flattening or re-dealing a stream now costs); T11 three or four marks of five, form failing near 0.
 WHAT I EXPECT of the path yardstick on this form, written before its run (the first form read: T1 to T6 0.48, 0.48,
   0.62, 0.70, 0.59, 0.34 of the spread; T7, T8 exact; T9 met; T10 0.46, failed; T11 four marks of five, form 0.03):
   T1 to T6 read differently again; T2 (lines shuffled) larger than before, since a line's place now matters to what is heard.
@@ -120,31 +129,36 @@ def _parent(mid, bounds):
 
 
 def core(on, dur, X, scales, p=None, detail=False):
-    """on, dur, X: the path as steps. scales: [(name, bounds), ...] from the smallest unit above the note upward."""
+    """on, dur: the path's steps. X: one column for each STREAM (or a plain vector: one stream).
+    scales: [(name, bounds), ...] from the smallest unit above the note upward.
+    At each scale and in each stream, Z = (the unit's mean) - (the mean of the unit that holds it), where above zero.
+    THE STORE takes in the SUM of the streams' Z (the listener holds one sense of how far from home the song stands).
+    THE EFFORT is counted stream by stream: the squares add over the streams (each stream is its own load)."""
     p = P_WORTH if p is None else p
     on, dur, X = np.asarray(on, float), np.asarray(dur, float), np.asarray(X, float)
+    if X.ndim == 1:
+        X = X[:, None]
     T = float(dur.sum())
     if T <= 0 or len(X) < 3:
         return (0.0, {}) if detail else 0.0
-    song_mean = float((X * dur).sum() / T)
-    means = [(_unit_means(on, dur, X, b)) for _, b in scales]
+    L = X.shape[1]
+    song_mean = (X * dur[:, None]).sum(0) / T
+    means = [np.stack([_unit_means(on, dur, X[:, l], b) for l in range(L)], 1) for _, b in scales]
     W = C = 0.0
     parts = {}
-    # the notes, in the smallest unit
-    if scales:
-        par = means[0][_parent(on + dur / 2, scales[0][1])]
-    else:
-        par = np.full(len(X), song_mean)
-    w, c = account(np.clip(X - par, 0, None), dur, p)
+    par = means[0][_parent(on + dur / 2, scales[0][1])] if scales else np.tile(song_mean, (len(X), 1))
+    Z = np.clip(X - par, 0, None)                                 # the notes, in the smallest unit
+    w, _ = account(Z.sum(1), dur, p)
+    c = float(((Z * Z).sum(1) * dur).sum())
     W += w; C += c; parts["note"] = (w, c, 1.0)
     for i, (name, b) in enumerate(scales):
         mid = (b[:-1] + b[1:]) / 2
-        par = means[i + 1][_parent(mid, scales[i + 1][1])] if i + 1 < len(scales) else np.full(len(mid), song_mean)
+        par = means[i + 1][_parent(mid, scales[i + 1][1])] if i + 1 < len(scales) else np.tile(song_mean, (len(mid), 1))
         Z = np.clip(means[i] - par, 0, None)
         width = np.diff(b)
         u = float(width.mean())
-        w, _ = account(Z, None, p)
-        c = float((Z * Z * width).sum())
+        w, _ = account(Z.sum(1), None, p)
+        c = float(((Z * Z).sum(1) * width).sum())
         W += u * w; C += c; parts[name] = (u * w, c, u)
     q = (W / T) / (C / T) ** (p / 2) if C > 0 else 0.0
     return (q, parts) if detail else q
@@ -166,7 +180,8 @@ def _agree(a, b):
 
 
 def path(song):
-    """-> on, dur, X (sounding time) and the bounds of the song's own bars, lines and sections"""
+    """-> on, dur, X (sounding time; one column for each stream: harmony, between, tune, bar) and the bounds of the
+    song's own bars, lines and sections"""
     ev = ladders(song)
     b = float(song["beats"])
     sigs, line_of, sec_of, lb, sb = [], [], [], [0.0], [0.0]
@@ -198,9 +213,9 @@ def path(song):
             held[g] = max(held.get(g, 0.0), _agree(s, sigs[j]))
         nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
-    X = np.array([sum(r[2:]) for r in ev], dtype=float)
+    X = np.array([r[2:] for r in ev], dtype=float).reshape(len(ev), 4)      # the four streams, a column each
     if HEARD and len(line_of) == len(X):
-        X = X + HEARD * np.array([nov[k] for k in line_of])
+        X = np.column_stack([X, HEARD * np.array([nov[k] for k in line_of])])
     T = float(dur.sum()) if len(dur) else 0.0
     nbar = int(math.ceil(T / b - 1e-9)) if T > 0 else 0
     bars = np.minimum(np.arange(nbar + 1) * b, T) if nbar else np.array([0.0, 0.0])
@@ -293,10 +308,30 @@ def best_levels(order, choices=(0, 1, 2)):
     return {k: size * v for k, v in zip(kinds, lv)}
 
 
+CAPS = (4.0, 1.0, 3.0, 2.0)       # how far each stream can stand: harmony (fifths), between, tune, bar
+
+
+def share_out(total):
+    """the breadth law, solved: every stream as far as the others, until a stream can go no farther (its cap)."""
+    lo, hi = 0.0, max(CAPS)
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if sum(min(c, mid) for c in CAPS) < total else (lo, mid)
+    return [min(c, hi) for c in CAPS]
+
+
 def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
     """order: the kinds of the sections in order, e.g. "ABABCB". A kind is written once and sung again as written
     (limit H1). levels: steps each kind stands above the lowest; if not given, solved by best_levels().
-    What is free, and drawn by seed: every length of note, which chord at a given distance, which note at a given distance."""
+    At every beat the field is shared out among the four streams (share_out), and each stream is set as near its
+    share as its rungs allow:
+      harmony ... one chord a bar, at the bar's mean share in fifths;
+      bar ....... the rhythm: where the share is high the notes begin between beats and are held over the beat;
+                  where it is low they begin on the beat and are held;
+      tune, between ... the scale note, by step from the last, whose distance from home and whose fit to the chord
+                  are nearest their shares.
+    What is free, and drawn by seed: which chord at a given distance, which note at a given distance (above home or
+    below), and the rounding wherever a share falls between two rungs."""
     rng = random.Random(seed)
     levels = best_levels(order) if levels is None else levels
     F = section_field(beats, bars, lines, step)
@@ -304,31 +339,46 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
     for kind in order:
         if kind in made:
             sections.append(made[kind]); continue
-        tgt = F + levels.get(kind, 0.0)
+        tgt = np.minimum(F + levels.get(kind, 0.0), sum(CAPS))
+        sh = np.array([share_out(float(t)) for t in tgt])          # beat x stream
         lns, chs = [], []
         pitch = rng.choice((0, 2, 4))
         for l in range(lines):
             ln, ch = [], []
             for b in range(bars):
                 o = (l * bars + b) * beats
-                hk = min(4, max(0, int(round(0.45 * (float(tgt[o:o + beats].mean()) - 1.0)))))
+                hk = int(min(4, max(0, math.floor(float(sh[o:o + beats, 0].mean()) + rng.random()))))
                 root = rng.choice(BY_FIFTHS.get(hk, [0]))
                 ch.append((beats, root))
-                u = 0.0
-                while u < beats - 1e-9:
-                    d = min(rng.choice((0.5, 0.5, 1.0, 1.0, 1.0, 2.0)), beats - u)
-                    bar_l = 0 if u < 1e-9 else 1 if abs(u - round(u)) < 1e-9 else 2
-                    want = float(tgt[o + int(u)]) - hk - bar_l
+                # the rhythm, on a grid of half beats: where does a note begin?
+                want_bar = [float(sh[o + k, 3]) + rng.uniform(-0.25, 0.25) for k in range(beats)]
+                begins = [False] * (2 * beats)
+                begins[0] = True
+                for k in range(beats):
+                    if k > 0:
+                        begins[2 * k] = True
+                    if want_bar[k] >= 1.25:
+                        begins[2 * k + 1] = True                  # a note begins between the beats
+                for k in range(1, beats):
+                    if want_bar[k] >= 1.75 and begins[2 * k - 1]:
+                        begins[2 * k] = False                     # ... and is held over the next beat
+                    elif want_bar[k] < 0.5 and not begins[2 * k - 1] and k == 1:
+                        begins[2 * k] = False                     # the first beat's note is held
+                slots = [i for i, x in enumerate(begins) if x] + [2 * beats]
+                for i0, i1 in zip(slots, slots[1:]):
+                    u, d = i0 / 2.0, (i1 - i0) / 2.0
+                    k = min(beats - 1, int(u))
+                    want_t, want_b = float(sh[o + k, 2]), float(sh[o + k, 1])
                     cands = []
                     for st in (-2, -1, 0, 1, 2):                  # the voice moves by steps, within its range (limits)
                         dg = pitch + st
                         if abs(dg) > 6:
                             continue
                         d7 = dg % 7
-                        cands.append((abs(min(d7, 7 - d7) + (0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want) + 0.15 * abs(st) + 0.6 * rng.random(), dg))
+                        cands.append((abs(min(d7, 7 - d7) - want_t) + abs((0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want_b)
+                                      + 0.15 * abs(st) + 0.5 * rng.random(), dg))
                     pitch = min(cands)[1]
                     ln.append((d, 60 + key + 12 * (pitch // 7) + SCALE[pitch % 7]))
-                    u += d
             lns.append(ln); chs.append(ch)
         made[kind] = {"kind": kind, "lines": lns, "chords": chs}
         sections.append(made[kind])

@@ -1,0 +1,10 @@
+Q on 60 songs of the yardstick's generator: mean 0.763, sd 0.052;  the same songs backwards 0.743
+  written by the equations, A B A B C B : Q mean 1.032 sd 0.015;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.849);  two songs of one order stand 0.090 apart
+  written by the equations, A A B A     : Q mean 0.996 sd 0.018;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.800);  two songs of one order stand 0.099 apart
+  written by the equations, A B C D E F : Q mean 0.959 sd 0.018;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.697);  two songs of one order stand 0.048 apart
+  written by the equations, A B A B     : Q mean 1.033 sd 0.016;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.804);  two songs of one order stand 0.113 apart
+  written by the equations, A A A A     : Q mean 0.956 sd 0.029;  above the generator's mean on 1.00;  lower when walked backwards on 1.00 (mean 0.800);  two songs of one order stand 0.160 apart
+  (two generator songs stand 0.262 apart)
+
+One written song (A B A B C B), scale by scale: share of the worth note 0.27, bar 0.27, line 0.26, section 0.20;  share of the effort 0.33, 0.26, 0.23, 0.18
+One generator song, scale by scale:            share of the worth note 0.35, bar 0.32, line 0.27, section 0.06;  share of the effort 0.42, 0.37, 0.19, 0.02

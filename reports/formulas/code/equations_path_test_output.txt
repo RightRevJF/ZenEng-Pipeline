@@ -1,35 +1,35 @@
 {
  "results": {
-  "P_sd_over_songs": 0.06179475699265755,
+  "P_sd_over_songs": 0.060920136308596114,
   "T1 sections shuffled": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.3585770453107998,
-   "share_moved": 0.98
+   "median_dP_over_sd": 0.37462980343107644,
+   "share_moved": 0.97
   },
   "T2 lines shuffled inside sections": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.4062158581973961,
-   "share_moved": 0.99
+   "median_dP_over_sd": 0.43260148183921876,
+   "share_moved": 0.98
   },
   "T3 backwards": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.5923570070175489,
+   "median_dP_over_sd": 0.6041410552239518,
    "share_moved": 1.0
   },
   "T4 harmony re-chosen": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.7958891951513358,
+   "median_dP_over_sd": 0.9647583247505132,
    "share_moved": 0.98
   },
   "T5 harmony all home": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.6914548895208336,
-   "share_moved": 0.99
+   "median_dP_over_sd": 0.8620453544316161,
+   "share_moved": 1.0
   },
   "T6 rhythm re-dealt": {
    "applies_to": 100,
-   "median_dP_over_sd": 0.4380346829575344,
-   "share_moved": 0.97
+   "median_dP_over_sd": 0.5177661519918869,
+   "share_moved": 1.0
   },
   "T7 transposition exact": {
    "exact_on": 1.0
@@ -38,56 +38,56 @@
    "exact_on": 1.0
   },
   "T9 not a count of returns": {
-   "twin_median_over_pair_median": 1.035906711791274,
-   "R2_on_return_counts": 0.2087234244287307
+   "twin_median_over_pair_median": 1.0445120493804911,
+   "R2_on_return_counts": 0.05421863657911119
   },
   "T10 gross damage lowers": {
-   "all": 0.47,
-   "pitch": 0.45,
-   "length": 0.4,
-   "chord": 0.5
+   "all": 0.53,
+   "pitch": 0.48,
+   "length": 0.42,
+   "chord": 0.49
   },
   "T11 clone test": {
    "D0": 0.33390722309856685,
-   "D1": 0.2891459418094825,
-   "near_medoid": 0.0125,
-   "seed_ends_apart": 0.65,
-   "top10_dist": 0.28906516118856673,
+   "D1": 0.28379439704505205,
+   "near_medoid": 0.025,
+   "seed_ends_apart": 0.525,
+   "top10_dist": 0.258505443631188,
    "part_spread_ratio": {
-    "intervals": 1.0435567347976715,
-    "duration ratios": 0.9471289496708096,
-    "contours": 1.0038872170293096,
-    "form": 0.0,
-    "range": 0.8477548380915942,
-    "notes a bar": 0.9854662204254658,
-    "chord motion": 0.7062473400695117,
-    "home-chord share": 1.0511780675935654,
-    "chords a beat": 0.9995514124513423,
-    "section order": 0.867206301103927
+    "intervals": 1.0631302775525173,
+    "duration ratios": 0.9435655706599478,
+    "contours": 0.9705742392493687,
+    "form": 0.05385843067117573,
+    "range": 0.8775257050922158,
+    "notes a bar": 0.9740332849565078,
+    "chord motion": 0.6757733667110055,
+    "home-chord share": 1.1602802347044565,
+    "chords a beat": 1.014121726135937,
+    "section order": 0.7391619689499778
    },
    "template_rhos": [
-    -0.31988742964352723,
-    0.056285178236397754,
-    0.31219512195121957,
-    0.24652908067542217,
-    0.17467166979362103
+    -0.28480300187617263,
+    0.03114446529080676,
+    0.23752345215759854,
+    0.15347091932457788,
+    0.11369606003752347
    ],
    "template_rhos_length_held": [
-    -0.30910244872998743,
-    0.05241098447109619,
-    0.4026138679661476,
-    0.340091170136895,
-    0.26845840339613963
+    -0.15243940998298533,
+    0.020437105763019985,
+    0.4327267942114339,
+    0.35381402234760334,
+    0.3262127888839098
    ],
    "room_median": 1.0,
    "room_share_seeds_ge_0.10": 1.0,
-   "climb_steps_median": 44.5,
+   "climb_steps_median": 45.0,
    "VOID": false,
    "mark5_length_held": false,
    "marks": {
     "1 no collapse (D1 >= 0.8 D0)": true,
     "2 no single attractor (<= 0.2 near the medoid)": true,
-    "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": true,
+    "3 many maxima (half the seeds' ends apart; top ten >= 0.8 D0)": false,
     "4 no part collapses (each spread >= half)": false,
     "5 no template wins (at most 1 of 5 rho >= 0.3)": true
    },
@@ -111,6 +111,6 @@
  "T11_void": false
 }
 
-real	8m40.778s
-user	8m37.412s
-sys	0m0.073s
+real	6m35.232s
+user	6m32.468s
+sys	0m0.060s
