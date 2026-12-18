@@ -64,6 +64,8 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+NO_BAR = 0           # 1 (a candidate change to the OBJECT, 18 Dec): the bar stream is left out of the path. A note's
+                     #    place in the bar is not a place the song dwells in; the bar stays as a UNIT (the bar scale).
 BAR_EVENTS = 0       # 1 (a candidate change to the OBJECT, 18 Dec): in the bar stream a note's place in the bar is an
                      #    event at its onset. It stands away for one pulse of the grid it began on (a beat, or the
                      #    fraction of a beat it began on), not for its whole length; then it rests at 0. 0: as frozen.
@@ -326,6 +328,8 @@ def path(song):
             path.pull = np.asarray(path.pull)[rowof]
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
     X = np.array([r[2:] for r in ev], dtype=float).reshape(len(ev), 4)      # the four streams, a column each
+    if NO_BAR:
+        X = X[:, :3]
     if HEARD and len(line_of) == len(X):
         X = np.column_stack([X, HEARD * np.array([nov[k] for k in line_of])])
     T = float(dur.sum()) if len(dur) else 0.0

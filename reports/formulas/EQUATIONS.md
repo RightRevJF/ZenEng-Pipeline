@@ -249,8 +249,23 @@ Each was derived first, built behind a switch that stays off, and read first by 
 | **Home is known only as far as it has been heard** | a return pays only as far as the remembered past was spent at home (the store's own memory; the paper's I1) | long notes off the beat (0.625); a best share of a third away; **A A B A over A B A B from Q itself** (bare 2.41; on the solver's songs 1.21 against 0.61) | **by its own line it does not serve the engine:** on research vectors' cells "higher backwards" rose in held 3/4 (18 to 20 of 24) and far more in held 6/8 (7 to 17). Turned round, a held-ended line states home first |
 | **The pull of the approach** (research vectors') | a cadence as a third way a return is seen coming | | **false by its own line:** damage 0.81; it pays plain cadences in any order (a song that ends away rose from the 30th percentile to the 81.5th) |
 
+| **The bar stream as events** (mine; a change to the object) | a note stands away in the bar for one pulse at its onset, not for its length | 6/8 read in six becomes a coin in that stream (1.12 to 1.02) | **false at my own bare check, read by no one else:** 6/8 in two 1.10 and dotted 4/4 1.24 turned round, where I derived under 0.95. I had counted time above zero; Q counts time above the bar's mean (`code/equations_bar_events_checks.py`) |
+
 - **What the three failures share.** Each added worth at or around the landing, and each time the reversed song collected it as well or better. A song with held line ends, turned round, is nearly the same string of journeys and rests, cut at different places. What tells them apart cannot be how long home is held, before or after.
 - **What is left standing of them:** the derivations of *what* is wrong (5.5), and one fact worth keeping: with home's memory in the quantity, the order of four sections follows without a limit. That is a reason to look for a form of it that does not reward a line for opening on its rest.
+
+### 5.7 A candidate change to the object: the bar stream left out
+
+**Not the joined module. Not read by me on anything; there is no bare path that tests a removal.** `code/equations_join_nobar.py` (switch `NO_BAR`, off).
+
+- **Q's store is dwell:** distance from home summed over the time it is held. Harmony and the tune's note are places a song dwells in. A note's place in the bar is not. It is an event at the onset; while the note is held the pulse goes on (research vectors, 07:18).
+- **Every way of giving that event a dwell has failed:** the note's whole length (as now: short-long 1.55 times long-short; 6/8 higher backwards on 24 of 24); the beat grid (research vectors: the asymmetry grows); one pulse (mine: false at the bare check).
+- **The bar stream is also where the bar of three reads 0.85 of the bar of four,** and its rungs 0, 1, 2 were assumed by me and derived by no one.
+- **So the candidate removes it and puts nothing in its place.** Three streams remain. The bar stays what it also was, a unit: the scale at which the other streams make and pay their journeys.
+
+**Expected, written before any reading** (in the module): 6/8 plain falls from 24 of 24 "higher backwards" to a coin (8 to 16); the metre pair closes to within 10 percentile points; damage by lengths falls but damage overall stays at 0.85 or more; the nursery stays above its reverse. **False if** damage falls under 0.85, 6/8 plain stays above 20, the metre pair stays more than 15 points apart, or the nursery's reverse reads above it.
+
+**If it were adopted** the solver would have to be re-made for three streams, and rhythm would be seen only through how long the other streams dwell. That is a real loss if it shows as one.
 
 ## 6. What a great song is, by these equations, as against a merely sound one
 
@@ -348,8 +363,11 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
-| `code/equations_join_home.py`, `equations_home_checks.py` and output | a candidate, not the joined module: home known only as far as heard; five bare checks met, one failed |
-| `code/equations_join_head.py`, `join_rv/join/held_head.py` | a candidate, not the joined module: research vectors' head-read listener, their file unchanged |
+| `code/equations_join_nobar.py` | a candidate change to the object, not the joined module: the bar stream left out; read by no one yet |
+| `code/equations_bar_events_checks.py` and output | the bar stream as events: false at my own bare check |
+| `EQUATIONS_candidates_18Dec.md` | the full text of the two dropped candidates of mine |
+| `code/equations_join_home.py`, `equations_home_checks.py` and output | dropped by its own line: home known only as far as heard |
+| `code/equations_join_head.py`, `join_rv/join/held_head.py` | **the joined module of record since 18 Dec 10:50:** the join with research vectors' head-read listener, their file unchanged |
 | `code/equations_join_collect.py`, `equations_collect_checks.py` and output | dropped: a return collected on the one clock; false by its own list at test songs' reading |
 | `code/equations_two_properties.py` and output | the two properties, derived and checked on bare paths; three expectations met |
 | `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |

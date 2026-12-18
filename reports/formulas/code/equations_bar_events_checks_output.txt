@@ -1,0 +1,14 @@
+
+as now
+  B1  6/8 in two: share away forwards 0.67, turned round 0.83;   Q turned round over forwards 1.549
+  B2  6/8 in six: share away forwards 0.67, turned round 0.83;   Q turned round over forwards 1.123
+  B3  3/4 held end: share away forwards 0.33, turned round 0.33;   Q turned round over forwards 0.938
+  B4  4/4 dotted: share away forwards 0.62, turned round 0.75;   Q turned round over forwards 1.266
+  B5  three over four 0.888
+
+EVENTS (the candidate)
+  B1  6/8 in two: share away forwards 0.67, turned round 0.50;   Q turned round over forwards 1.097
+  B2  6/8 in six: share away forwards 0.50, turned round 0.50;   Q turned round over forwards 1.019
+  B3  3/4 held end: share away forwards 0.33, turned round 0.33;   Q turned round over forwards 0.938
+  B4  4/4 dotted: share away forwards 0.62, turned round 0.50;   Q turned round over forwards 1.240
+  B5  three over four 0.888
