@@ -8,6 +8,22 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 ## Standing, at a glance
 
+- **A CORRECTION THAT REACHES BACK TO 17 DEC (found 18 Dec 16:40): the solver has been writing square waves.** Since version 4 put everything on one clock, the solver sized the distance between kinds of section wrongly (a rate not taken per unit): 800 to 1250 steps where the field inside a section spans 54. On rungs that go no higher than 8 that leaves nothing inside a section. **Every song the solver wrote on the one clock was flat at the top of its rungs or flat at home.** In A B A B the whole of B was the home note on the home chord for 32 seconds, and the section scale carried 0.91 of the worth.
+  - **Q is untouched.** The joined module reads every made-up song as before, to ten places. Nothing test songs or the maintainer read is changed.
+  - **I found it by reading one of the solver's songs scale by scale** (`code/equations_explain.py`), which I had not done since 17 Dec. I trusted percentiles.
+  - **Mended, and read again** (`code/equations_solver_mended.py`; expectations first; all five met):
+
+    | Ten songs an order, under the module of record | Q, median | Among 200 made-up songs | Lower backwards | Worth by scale: note, bar, line, section |
+    |---|---|---|---|---|
+    | A B A B, square waves (as written until now) | 3.02 | 99.5th percentile | 10 of 10 | 0.03 0.03 0.03 **0.91** |
+    | A B A B, mended | **3.65** | above all 200 | 10 of 10 | 0.06 0.39 0.44 0.10 |
+    | A A B A, square waves | 2.33 | 59.5th | 10 of 10 | 0.01 0.01 0.01 **0.97** |
+    | A A B A, mended | **3.78** | above all 200 | 10 of 10 | 0.07 0.42 0.45 0.06 |
+
+  - **The law of shares holds on written songs:** effort spread over the scales beats effort heaped on one, by 1.21 and 1.63.
+  - **A A B A now reads a little above A B A B** (1.04). My finding of 05:18, that Q pays A B A B a third more on written songs, was a finding about square waves. The bare law for levels alone (5.5) still stands; a written song is not levels alone.
+  - **What it spoils.** Every reading of "the solver's songs" since version 4 was a reading of square waves: mine at 05:18 and 12:41 (marked below), and research vectors' three that used them (the head-read listener's P1; the two orders under the dropped candidate HOME; "Q's arrow lives in the order of lines and sections", 16:05). Theirs are theirs to read again.
+
 - **One quantity, Q: the worth of a song's homecomings for the effort of its goings away.** It has seven constants and no weights: H, memory's exponent and the listener's head of four notes are borrowed; p, g and the listener's other two are assumed. **p is at present fixed by nothing** (its bounds are derived; the tie that once gave its value was undone by later versions).
 - **The object was changed once, at 12:40 on 18 Dec: the bar stream is out** (5.7; module of record now `code/equations_join_nobar.py`). Three streams remain: harmony, between, tune. The bar stays as a unit. It was read first by research vectors (cells) and test songs, and was false by none of its lines:
   - **the engine's shapes read the right way round on made-up cells:** "higher backwards" fell from 18 to 3 of 24 in held 3/4, from 24 to 9 in plain 6/8, from 7 to 4 in held 6/8; plain 4/4 moved from 12 to 15, a coin on the wrong side, to watch;
@@ -15,12 +31,12 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - **on the engine's own thirteen songs it helps a little and does not mend:** higher backwards on 7 of 13 read in six eighths, 8 read in two (the maintainer, 12:03; he expected 6 or fewer);
   - **random matter in a song's own pattern of returns is now lowered on only 0.60** (it was 0.68). That is the join's own false-if line, stood on and not crossed. The first thing to watch.
   - **Two of my expectations for it were wrong.** Damage by lengths did not fall (0.83). And the metre pair closed in percentile (95.5 against 85.5) while the two songs' Q ratio barely moved (0.897 to 0.910): **the bar stream was not what set the bar of three under the bar of four,** as I had derived in 5.5. That derivation is wrong for whole songs and I do not yet know the cause.
-  - **The solver is re-made for three streams** (12:41; `code/equations_nobar_solver.py`, expectations first). Its A B A B songs stand at the 99.5th percentile of made-up songs under the module of record, and all 20 songs of both orders read lower backwards. Nine lines in ten end on a held note, which follows from the floor H0 and a free choice, not from Q.
+  - *(Superseded by the correction at the top: these were square waves.)* **The solver is re-made for three streams** (12:41; `code/equations_nobar_solver.py`, expectations first). Its A B A B songs stand at the 99.5th percentile of made-up songs under the module of record, and all 20 songs of both orders read lower backwards. Nine lines in ten end on a held note, which follows from the floor H0 and a free choice, not from Q.
     - **One expectation failed:** songs written for three streams read 0.94 of the old solver's songs under the same module. Q no longer says where in the bar a note begins, so I put a note on every beat and held repeats; that free choice leaves Q on the table. Rhythm still matters to Q, through how long the other streams dwell, and the solver does not yet use it.
     - A A B A still reads under A B A B (1.30): the order of sections is not reached.
   - **The numbers of 5.1 and 5.2 are for the summed field and do not depend on how many streams share it.** One thing in them has lost its reason: the beat's journey was set with home on the bar's first beat "because the bar's ladder says so". With that ladder gone it is assumed.
 - **A mode in the object** (research vectors' ask, 12:28): a song that says it is minor is read on its own scale, with its own triad at home. Nothing changes for a song that gives no mode. They found minor read on the major ladder is a cause of "higher backwards" (9 against 3 of 24 in held 3/4).
-- **With the mode passed, the engine's thirteen read higher backwards on 6 of 13** (the maintainer, 13:04; the day's arc 11, 9, 8, 7, 6). Songs 71 and 73 turned the right way; 72 did not; **77 turned the wrong way.** Left: 70, 72, 75, 76, 77, 79. Research vectors' minor cells with the mode given read exactly as their major ones. Tails of silence are not the cause for the major four (research vectors, 14:01). Their plain 4/4 cells read higher backwards on 15 of 24. **I do not count that as a lean:** those cells are random walks under random chords, with nothing in them that has a direction but the home chord closing each line, so a coin is the right reading, and a fair coin gives 15 or more of 24 about one time in seven (0.154). **A prediction for the engine's own songs, made before anyone looks:** by this set, as by the paper's Window 124, a line that climbs long and falls quickly reads higher turned round. If the six songs still higher backwards are the ones whose lines peak late, the reading is the arrow at work and the question is the songs' shape, not the set's.
+- **With the mode passed, the engine's thirteen read higher backwards on 6 of 13** (the maintainer, 13:04; the day's arc 11, 9, 8, 7, 6). Songs 71 and 73 turned the right way; 72 did not; **77 turned the wrong way.** Left: 70, 72, 75, 76, 77, 79. Research vectors' minor cells with the mode given read exactly as their major ones. Tails of silence are not the cause for the major four (research vectors, 14:01). Their plain 4/4 cells read higher backwards on 15 of 24. **I do not count that as a lean:** those cells are random walks under random chords, with nothing in them that has a direction but the home chord closing each line, so a coin is the right reading, and a fair coin gives 15 or more of 24 about one time in seven (0.154). **A prediction for the engine's own songs, made before anyone looked, and FALSE by its own line** (the maintainer, 15:07: a line's highest note falls at 0.316 of the line in the six and 0.328 in the seven; all thirteen peak in the first half). **What his partial reversals then showed (16:07):** the notes turned round inside lines read higher on only 3 of 13; the failure is mostly in the order of lines and sections; three of the four verse-only songs are among the six. The prediction as made: by this set, as by the paper's Window 124, a line that climbs long and falls quickly reads higher turned round. If the six songs still higher backwards are the ones whose lines peak late, the reading is the arrow at work and the question is the songs' shape, not the set's.
 - **Test songs, round 3 (13:21):** Grok's home-and-far loop, made a song, reads at the 0th percentile here, so this set does not share that maximiser. **But the same minor notes read higher with no mode named than with it (3.076 against 2.987): the label decided, not the notes.** Two candidates answer that and wait to be read (below, part 9).
 - **Read first by test songs (02:56), on made-up songs Q did not write:**
   - T1 to T9 of the path yardstick met;
@@ -45,7 +61,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - **A unit turned round inside read no lower in my probe** (a coin, 0.50; I expected 0.6 or more), **but the probe was at fault, not the join.** It kept every note that could close, and those carry most of the shape. Turned round in the join's own units, all but the close, the unit is lowered on 0.93 to 0.95 of made-up songs, by nearly a whole spread (research vectors, `join/RULE_R1.md`, rule first). Direction inside a unit is read.
   - **A varied return is marked down on 0.95 of songs,** by little (0.17 sd). I expected no consistent loss. The join has nothing that pays variation; it only charges for it.
   - **The one-chord vamp reads at the very bottom.** If such songs are loved, the breadth law is too hard on a stream left at home.
-  - **The order of sections is reached for four sections only** (A A B A, under the floor of hearings), **and that result does not hold on written songs.** The solver's A A B A songs read at the 64th percentile of made-up songs; its A B A B songs at the 100th (18 Dec). Q pays two journeys 1.27 times one. A A B A stands by a limit, not by Q. Verse, refrain and bridge stands 48th of 66.
+  - **The order of sections is reached for four sections only** (A A B A, under the floor of hearings), **and I said at 05:18 that the result does not hold on written songs. That was a reading of square waves (see the correction at the top); on mended songs A A B A reads a little above A B A B.** What I wrote then: The solver's A A B A songs read at the 64th percentile of made-up songs; its A B A B songs at the 100th (18 Dec). Q pays two journeys 1.27 times one. A A B A stands by a limit, not by Q. Verse, refrain and bridge stands 48th of 66.
   - **Inside the bar Q asks for a twentieth of the effort.** I doubt it.
   - **A small form held fixed reads higher slow** (the nursery: 98.5th percentile at 60 a minute, 44.5th at 180). With the form free, tempo is nearly free (2%); what Q fixes is seconds.
   - **A home note, a small scale, and that home is known** are assumed or limits. Research vectors derive the first two on their own ground; not joined here yet.
@@ -189,7 +205,7 @@ A shorter journey stores little before it is home; a longer one has forgotten it
 
 **The order of sections** (`code/equations_form5.py`, `equations_form6.py`; levels only, read in version 3):
 - **With the home kind heard at least three times (H1), A A B A is the best order of four** (0.964; A B A A 0.760). *Expected and met.* It is the best way to hear the home section three times in four and still make one journey with a known return.
-- **On written songs it does not hold** (`code/equations_join_solver.py`; the joined module as frozen; expectations first). The solver's songs, ten seeds each:
+- *(Superseded: the solver's songs here were square waves; see the correction at the top. On mended songs A A B A reads 3.78 against A B A B's 3.65.)* **On written songs it does not hold** (`code/equations_join_solver.py`; the joined module as frozen; expectations first). The solver's songs, ten seeds each:
 
   | Order | Q, median | Among 200 made-up songs |
   |---|---|---|
@@ -345,7 +361,12 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 
 **The engine's thirteen songs (the maintainer, 05:15; `studies/equations_engine/RESULT.md` on his branch):** backwards higher on 11 of 13, damage lower on 9 of 13, the same in every key on 13 of 13. **Against the set, and the heaviest thing against it so far.** His adapter reads 6/8 as two beats, which makes Property 1 bite hardest; that is his to read again. Song 67, in 4/4, also reads higher backwards, so the adapter is not all of it.
 
-**Two candidates wait to be read, both for minor songs, both no change at all on a major song:**
+**The mode, after test songs' reading (15:05):**
+- **Research vectors' minor-triad listener is left out.** It read the same as the module of record everywhere, the engine's minor songs included; by their own word it is harmless and not a mend.
+- **My rule for reading the mode from the notes is dropped.** It met its two lines and missed the point: it read a major blues as minor and a harmonic-minor tune as major, and each misreading raised Q.
+- **A candidate that cannot be leaned on** (`code/equations_join_minmode.py`, not read): Q is read under both modes and the lower reading counts. The gain from a wrong mode always comes the same way, by seeming to stand further from home; so the travel is taken away instead of the mode being guessed. It may under-pay a song whose true mode is the one that reads higher. The key is still given.
+
+**As written before that reading:** Two candidates wait to be read, both for minor songs, both no change at all on a major song:
 - **The listener's close on the song's own triad** (research vectors' `held_mode.py`, unchanged; `code/equations_join_mode.py`). Yes from me; test songs first, then the maintainer on the thirteen.
 - **The mode read from the notes, not given** (mine, test songs' ask; `code/equations_join_readmode.py`). A song is minor if it dwells longer on the minor third, sixth and seventh together than on the major three. My first rule, the third alone, failed its coding check (one made-up song in 200 read minor on 2.0 beats against 1.5) and was dropped unread; the second passed (200 of 200 major; the minor nursery minor, named or not). The key is still given: the same question, not answered.
 
@@ -371,7 +392,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 1. **Variation.** After the head a changed return is no longer charged for; inside the head it still is; nowhere is it paid. (Before the head-read listener:) A changed return is only charged for. Research vectors' own 5d says a varied return is what goes on paying; nothing in Q yet says so.
 2. **Copies under a climb** (form 0.17). (The arrow inside a unit is no longer on this list: read properly, it is there.)
 3. **Time away is cheap (5.5).** It stands behind the engine's songs reading higher backwards, the bar of three, the order of sections and the floor H0. The next thing to work on after variation, and perhaps before it.
-3a. **The order of sections.** Not reached even for four on written songs: Q pays for more journeys (n^(1 − p/2)) and neither listener pays a twice-heard return enough to answer it. What p is, and what a second and third hearing are worth, are the same question.
+3a. **The order of sections.** On mended songs A A B A reads a little above A B A B, as the levels-with-hearings account had it; beyond four sections it is not reached. (Written at 05:18, of square waves:) Not reached even for four on written songs: Q pays for more journeys (n^(1 − p/2)) and neither listener pays a twice-heard return enough to answer it. What p is, and what a second and third hearing are worth, are the same question.
 4. **The solver:** its A B A B songs stand at the top of the made-up songs under the join, so it does write to the joined quantity; known matter written as known; the bass and the stresses as streams; a tune that travels.
 5. **The small scale's share; home known inside the quantity; a home note and a small scale brought in from research vectors' side; p.**
 
@@ -385,6 +406,9 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_nobar.py` | **the joined module of record since 18 Dec 12:40:** the head-read listener, the bar stream out |
 | `code/equations_join_mode.py`, `join_rv/join/held_mode.py` | a candidate, not the module of record: research vectors' minor-triad listener, their file unchanged |
 | `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
+| `code/equations_solver_mended.py` and output | **the solver's section levels mended; its songs read again; five expectations met** |
+| `code/equations_explain.py` | a reading aid: one song scale by scale and section by section |
+| `code/equations_join_minmode.py` | a candidate: the lower of the two modes' readings counts |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
 | `code/equations_long_note_check.py` and output | where Q wants a line's long note; my expectation failed |
 | `code/equations_bar_events_checks.py` and output | the bar stream as events: false at my own bare check |

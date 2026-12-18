@@ -1,0 +1,7 @@
+  A B A B square waves (as written until now) : Q median 3.019; percentile median 99.5; above the 95th on 8 of 10; lower backwards on 10 of 10; home chord 0.50; worth by scale (note, bar, line, section) 0.03 0.03 0.03 0.91
+  A B A B MENDED                              : Q median 3.653; percentile median 100.0; above the 95th on 10 of 10; lower backwards on 10 of 10; home chord 0.45; worth by scale (note, bar, line, section) 0.06 0.39 0.44 0.10
+  A A B A square waves (as written until now) : Q median 2.325; percentile median 59.5; above the 95th on 0 of 10; lower backwards on 10 of 10; home chord 0.75; worth by scale (note, bar, line, section) 0.01 0.01 0.01 0.97
+  A A B A MENDED                              : Q median 3.783; percentile median 100.0; above the 95th on 10 of 10; lower backwards on 10 of 10; home chord 0.46; worth by scale (note, bar, line, section) 0.07 0.42 0.45 0.06
+  M1: mended over square waves, A B A B 1.210; A A B A 1.627
+  M4: A B A B over A A B A, mended 0.965  (square waves 1.298)
+  made-up songs: median 2.264, 95th percentile 2.800, most 3.128
