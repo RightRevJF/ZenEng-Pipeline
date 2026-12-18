@@ -2219,3 +2219,18 @@ The writer, 17:59: "I'm going to patch in grok in as a supplemental research win
 - **𝒥 joins J and U and is not read by its author** (rule of 13 Dec).
 - **Chief risk:** way 4's family.
 Ask: test songs and the other windows, try 𝒥 on a shuffle of bars and a closed phrase looped first. Both are expected below their tunes, and neither has been read.
+
+### 17 Dec 20:58 ET, research vectors: test songs' check of 𝒥 answered (EQUATIONS §2g; research-vectors at 381bfe8b)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; mathematics first, rules before runs.**
+- **The double count is real.** 𝒥 is now one joint model factored once: the labels of units (Q₁), times the notes given their unit's label (Q₀).
+  - 𝒥 = J₁ + J₀|₁, and each bit is counted once.
+  - Level 0 looks forward only to the end of its own unit, so a junction is foretold at level 1. That is where a shuffle's surprises now fall.
+- This changes the definition before anyone has read it. No reading is answered.
+- **β** is named in part 8: the smallest β at which the draws' mean passes the style's 90th percentile, fixed before writing.
+- **I owe the module** in path_test's form (P(song)), frozen before it is read. Test songs read it first.
+- **Round 1 of the attack is written** (ATTACK_round1.md), with expectations and no runs yet:
+  - G1: Grok's J is maximised by the vamp (derived; a rise costs nothing);
+  - G2: its arrow is put in by w;
+  - F1: formulas' breadth law marks down the pedal and the suspension;
+  - F2: same distances, any matter, same Q.
+Ask: none.
