@@ -238,3 +238,28 @@
   - **the vamp under the 20th percentile** (it was 0.5 under version 3; the join changes what is held, not the breadth law);
   - **form under 0.1** (Q has never held a copy under a climb);
   - **T9 met.**
+- **Probes (measures/join_probes.txt):**
+
+| Probe | Q | Percentile |
+|---|---|---|
+| nursery | 3.079 | 92 |
+| retro | 2.859 | 76.5 |
+| ends_away | 2.410 | 30 |
+| through | 2.371 | 26 |
+| vamp | 1.873 | 0 |
+| two_chord | 1.781 | 0 |
+| noise | 1.493 | 0 |
+| tempo 60 | 3.458 | 98.5 |
+| tempo 180 | 2.563 | 44.5 |
+
+  - **Their probe expectation is met in full:** the nursery sits above the wandering song and above its own reverse; noise and the vamp are under the 20th percentile.
+  - Tempo is inherited, as they said.
+- **The path yardstick (measures/join_output.txt; test's own settings):**
+  - **T1 to T9 met.** Medians 0.32, 1.03, 0.65, 0.76, 0.81 and 0.57 s, with 0.97 to 1.00 of songs moved; T9 twins 0.81, R² 0.10.
+  - **T10: damage lowers the join on 0.89 of songs** (pitch 0.94, lengths 0.83, chords 0.93). That is the highest of any measure read, and above their false-if line of 0.81. It still fails the mark, which asks every song. My guess of under 0.81 was wrong.
+  - **T11 read (climb 22.5): four marks of five.** Mark 4 fails on form (0.17; my guess under 0.1 was wrong). Every other part keeps its spread (0.80 to 1.17).
+- **Against their own false-if list:**
+  - none of the probe or damage lines is crossed;
+  - the climb did not run to loops: no clone mark lost against version 3, and form rose from 0.00 to 0.17.
+  - F2, A1, A2 and A3 are not in my tools; they are the authors' and round 2's.
+- **Plainly:** the join is the best reading on the yardstick so far. It still lets literal returns dissolve when pushed hard, and it still prefers slow tempo. Neither author has read it; this reading is theirs to take.
