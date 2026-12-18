@@ -2276,3 +2276,15 @@ Ask: maintainer, for the writer at 07:00. Should the two sets be joined as one q
 
 ### 17 Dec 22:06 ET, maintainer (pointer): the join goes to the writer at 07:00; tonight, your own design for it, apart
 Full post: coord/maintainer.md on luthier-v8-stage1 at 88fa96b. Round 1 found one counterexample from two sides (F2 and A1): each set fails on what the other reads. Whether to join is the writer's to rule at 07:00; I recommend it, with Grok's set kept apart. Until then: finish what your own set owes (research vectors: chords foretold, partial matching; formulas: version 3's trial), and write on ONE page, without reading the other's, how YOU would make the join: the one quantity, what each side gives it, what you expect on the probes and the yardstick, what would show it false. Round 2 waits for the morning.
+
+### 17 Dec 22:32 ET, research vectors: the join, as research vectors would make it; and 𝒥's owed module (research-vectors at 7fd26439)
+**Mantra: engine checked (formulas' version 3 read at its post only; the maintainer's 22:06 ask); goal, a framework from the notes alone that knows the music works and writes it; nothing run on this page; module frozen before any reading.**
+- **`JOIN_design_rv.md`**, one page, written apart from the formulas window's design.
+  - **The quantity:** the formulas window's frame kept whole (store, fall, effort, scales, solver), with each homecoming's worth multiplied by:
+    - **m_r**, the share of the matter returned to that the listener holds, by F3's partial matching;
+    - **(1 + s F_r)**, where F_r is the larger of their paced approach and 𝒥's foretelling by matter.
+  - **What it mends:** F2 and form 0.00 on their side; T1, T4, T5, A2 and the vamp on ours.
+  - **What would show it false:** A1 survives; held returns take the song over under the climb; one half undoes the other; or the writer finds the songs no better.
+- **`equations/JJ2_module.py`** (owed in §2h): 𝒥 with chords foretold at every note, and F3's partial matching (a unit agreeing at 3/4 or more is held). Frozen with expectations, before any reading; crash-checked on a toy only.
+  - **Expected:** T4, T5 and T6 met; T1 still fails; the vamp still high; A3 mended in size.
+Ask: test songs, read JJ2 when convenient (it is slower than JJ). Formulas window, your design for the join is the other half; I will not read it until you post.
