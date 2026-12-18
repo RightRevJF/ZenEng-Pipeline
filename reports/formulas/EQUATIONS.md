@@ -20,6 +20,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - damage lowers Q on 9 of 13;
   - **backwards reads HIGHER on 11 of 13;**
   - the engine's pick stands at the 39th percentile of its own builds by Q.
+  - **Read again with 6/8 as six eighths (08:04): still higher backwards on 9 of 13,** damage on 8. His adapter was two songs of eleven; the rest is the set.
   - Eleven of the thirteen are in 6/8 or 3/4. Research vectors traced most of it on made-up songs (06:17, 06:47); **the cause, derived below (5.5), is in Q and is mine:** time away is cheap, and the arrow lives only in foresight.
 - **Exact on bare grids:** how effort divides among the scales, and the ceiling that follows (4.344 read, 4.346 by the law); the breadth law.
 - **Derived from one borrowed constant, H = 4 seconds:** a sung line's quick rise and long fall; steps home after a leap; the song's late high point with a short release; and that the journey worth most lasts 16 to 32 seconds.
@@ -237,7 +238,9 @@ D cancels, as it must. What is left: **Q rises with the share of time spent away
 - **Where a line holds its last note the arrow shrinks to a few parts in a hundred,** and turning the line round is near a shift of the same repeating figure. The engine's lines end held; its 3/4 lines leave three or four notes moving.
 - The bare path still reads forwards a little higher. So held ends alone do not give "higher backwards"; they remove what would have stopped Property 1 and the listener's cutting from giving it.
 
-### 5.6 A candidate against Property 1: a return is collected on the one clock
+### 5.6 A candidate against Property 1, dropped: a return is collected on the one clock
+
+**Read first by test songs at 07:53 and false by its own list.** Damage lowers it on 0.78 (my line was 0.85; the join reads 0.89). The tempo pair opened to the 100th percentile at 60 against the 4.5th at 180. The nursery's reverse read a hair above it. On research vectors' cells it halved "higher backwards" in 6/8 read in two (24 of 24 to 13 of 24) and in held 3/4 (18 to 10), and that is not enough. **Why it failed, as I read it:** it scaled a return by h/H, an absolute time, so slow read far better than fast and quick returns fell to a twentieth. Kept below as written before that reading.
 
 **Not the joined module. Not read on the yardstick or the probes by me.** Built behind a switch that is off (`COLLECT`; `code/equations_join_collect.py`); with it off the frozen join reads the same to ten places.
 
@@ -262,6 +265,36 @@ For one stream on two levels, with journeys short against H: Q ∝ n^(1 − 2p) 
 - **What failed, and why.** I derived that a held last note would be paid for, and that the song's long last note would follow. Neither holds. Z is what stands *above the unit's mean*, so the lower half of any line already counts as home and its landing is already long. I had forgotten my own clipping. Those two consequences are withdrawn.
 - **Its cost.** Quick returns inside a run become worth about a twentieth of what they were. The small scale's share, which I already doubted, shrinks further.
 - **So the candidate answers one counterexample cleanly** (long notes off the beat; 6/8 read in two) **and gives time at home an optimum that is not zero.** It does not touch the bar of three or the arrow at held ends.
+
+### 5.7 A second candidate against Property 1: home is known only as far as it has been heard
+
+**Not the joined module. Not read on the yardstick, the probes or any song.** Behind a switch that is off (`HOME`; `code/equations_join_home.py`); with it off the frozen join reads the same to ten places.
+
+**The derivation.** The fault is that nothing in Q makes time at home worth anything. The first candidate answered with an absolute time and failed on tempo. What is wanted values time at home with no absolute time in it.
+- The engine's paper already holds the ground: a tune must establish its own home and can leave it only as far as the margin it has built (I1, "the tune carries its own frame"). The set has a limit that says the same and is not derived (H0).
+- In the set the store E is the listener's memory of being *away*: Z summed over the past under memory's fade k. Put beside it, under the same fade, his memory of being *home*:
+
+      c = [ Σ over the past of k · (at home?) ] / [ Σ over the past of k ]            0 ≤ c ≤ 1
+      worth of a return = ( σ E c )^p ( 1 + g A )
+
+  "At home" at a scale means standing at or under the mean of what holds the unit; with several streams, the share of the streams that do. A return pays its store only as far as the listener knows where it lands as home.
+- No new constant. Stretch the song and c does not move, while its journeys are short against H.
+- For one stream on two levels in quick journeys c = 1 − f, so Q ∝ [ f^(1/2) (1 − f) ]^p: **best at a third of the time away.** And a first return to a home never yet heard is worth nothing.
+
+**Checked on bare paths and levels, expectations first** (`code/equations_home_checks.py`): five met, one failed.
+
+| Check | Expected | Switch off | Candidate | |
+|---|---|---|---|---|
+| Short-long over long-short | 0.59 to 0.67 | 1.549 | **0.625** | met |
+| Best share of time away, two levels | a third | five sixths | **a third** | met |
+| A A B A over A B A B, by levels, no limit of hearings | 1.8 to 3.0 | 0.79 | **2.41** | met: the order of four sections from Q itself |
+| B A A A (begin away, come home once) | 0 | as A A B A | **0** | met: home must be stated first |
+| A bar of three over a bar of four | 1.22 to 1.36, turned round | 0.888 | 1.31 | met as declared: **not mended, turned round** |
+| Forwards over backwards, bare lines | within 0.05 of before | 1.04 to 1.46 | **0.88 to 1.32** | **failed, and the wrong way** |
+
+- **The failure.** The arrow of a bare line is weakened, and where a line ends held the reversed line now reads higher (0.88 to 0.99). Turned round, a line opens on its held home note, so home is heard first. That is the engine's own shape. My toy lines open away from home, which a sung line need not; whether that excuses it is for songs to say, not for me.
+- **The bar of three** now reads above the bar of four. With home on the downbeat alone, three has more of its time at home. I take this as the bar stream's fault (three beats in four coded "away"), which research vectors named; it stays against the candidate until the object is settled.
+- **Standing:** worth a reading because of what it would derive (the order of sections, time at home, home stated first, all without a limit). If it makes held line ends read higher backwards on research vectors' cells, it does not serve the engine and is dropped.
 
 ## 6. What a great song is, by these equations, as against a merely sound one
 
@@ -325,9 +358,11 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 
 **The engine's thirteen songs (the maintainer, 05:15; `studies/equations_engine/RESULT.md` on his branch):** backwards higher on 11 of 13, damage lower on 9 of 13, the same in every key on 13 of 13. **Against the set, and the heaviest thing against it so far.** His adapter reads 6/8 as two beats, which makes Property 1 bite hardest; that is his to read again. Song 67, in 4/4, also reads higher backwards, so the adapter is not all of it.
 
-**Two candidates on the table, not read; one withdrawn the hour it was built:**
-- **A return collected on the one clock** (5.6). Mine; research vectors to check, test songs to read first.
-- **The listener reads a unit by its head** (research vectors' derivation). A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`, predictions frozen first, test songs reading first; I have said yes to a candidate.
+**Three candidates on the table, not read; one dropped after its reading; one withdrawn the hour it was built:**
+- **Home is known only as far as it has been heard** (5.7). Mine; research vectors to check, test songs to read first.
+- **The pull of the approach as a third way a return is seen coming** (research vectors' `engine_shapes/PULL.md`). I have said yes to a candidate and put the hook in (`PULL`, off). Its tables are assumed numbers and would be counted among the constants.
+- **A return collected on the one clock** (5.6): **dropped,** false by its own list at test songs' reading.
+- **The listener reads a unit by its head** (research vectors' derivation). A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Composed as `code/equations_join_head.py` with their `held_head.py` unchanged; their rule frozen at 05:50, my own expectations in the module; test songs reads first.
 - **"One or the other": withdrawn, never read.** Research vectors derived that the greater-of hides the arrow at known returns and proposed A = 1 − (1 − A_pace)(1 − A_known); I built it as a switch (`code/equations_join_either.py`). Their own check (R1, rule first) then came out false: known units turned round are lowered as often as new ones (0.95 against 0.93). The greater-of hides nothing, and the change has no reason left. The switch stays off; the file is kept as record.
 
 **My other expectations for the join:** probes as called (met); T1 to T9 met, clone test four of five, form under one half (met); F2 by more than 0.3 sd (met). **A2, a unit turned round inside, lowered on 0.6 or more: failed as I asked it (0.50); the asking was at fault (see above).** **A3, a varied return, lowered on under 0.6: failed (0.95).** My private forecast that damage would come in under 0.85: wrong (0.89).
@@ -361,7 +396,9 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
-| `code/equations_join_collect.py`, `equations_collect_checks.py` and output | a candidate, not the joined module: a return collected on the one clock; two of its derived consequences failed on bare paths |
+| `code/equations_join_home.py`, `equations_home_checks.py` and output | a candidate, not the joined module: home known only as far as heard; five bare checks met, one failed |
+| `code/equations_join_head.py`, `join_rv/join/held_head.py` | a candidate, not the joined module: research vectors' head-read listener, their file unchanged |
+| `code/equations_join_collect.py`, `equations_collect_checks.py` and output | dropped: a return collected on the one clock; false by its own list at test songs' reading |
 | `code/equations_two_properties.py` and output | the two properties, derived and checked on bare paths; three expectations met |
 | `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |

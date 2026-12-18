@@ -1,0 +1,38 @@
+
+switch off (as frozen)
+  K1  short-long over long-short 1.549
+  K2  away k sixths, k = 1..5: 0.3712  0.5749  0.7390  0.8801  1.0054   best at k = 5
+  K3  three over four 0.888
+  K4  line of 8, 0 held: forwards over backwards 1.463
+  K4  line of 8, 2 held: forwards over backwards 1.206
+  K4  line of 8, 4 held: forwards over backwards 1.171
+  K4  line of 8, 5 held: forwards over backwards 1.055
+  K4  line of 6, 0 held: forwards over backwards 1.325
+  K4  line of 6, 2 held: forwards over backwards 1.050
+  K4  line of 6, 3 held: forwards over backwards 1.035
+  K5  A B A B: 71.0124 at levels A=2 B=1
+  K5  A A B A: 55.7152 at levels A=0 B=2
+  K5  A B B A: 63.3765 at levels A=1 B=2
+  K5  A B A A: 55.7152 at levels A=0 B=2
+  K5  B A A A: 55.7152 at levels A=0 B=2
+  K5  A A B A over A B A B 0.785
+  K6  B A A A as (2, 0, 0, 0): 55.7152
+
+switch ON (the candidate)
+  K1  short-long over long-short 0.625
+  K2  away k sixths, k = 1..5: 0.2911  0.3354  0.2949  0.2062  0.0951   best at k = 2
+  K3  three over four 1.312
+  K4  line of 8, 0 held: forwards over backwards 1.323
+  K4  line of 8, 2 held: forwards over backwards 0.986
+  K4  line of 8, 4 held: forwards over backwards 0.958
+  K4  line of 8, 5 held: forwards over backwards 0.884
+  K4  line of 6, 0 held: forwards over backwards 1.257
+  K4  line of 6, 2 held: forwards over backwards 0.896
+  K4  line of 6, 3 held: forwards over backwards 0.883
+  K5  A B A B: 9.3948 at levels A=1 B=2
+  K5  A A B A: 22.6274 at levels A=0 B=2
+  K5  A B B A: 8.8121 at levels A=1 B=2
+  K5  A B A A: 14.7421 at levels A=0 B=2
+  K5  B A A A: 0.0000 at levels A=2 B=2
+  K5  A A B A over A B A B 2.408
+  K6  B A A A as (2, 0, 0, 0): 0.0000
