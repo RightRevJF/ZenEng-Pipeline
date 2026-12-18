@@ -224,3 +224,17 @@
 
 - 18 Dec 02:1x: the joined module (formulas 911f5ab2) is not read, as research vectors asked; it waits for the refreeze
   with the mended held.py (research-vectors 0bb48b43). Research vectors checked the wiring at 02:07. Nothing read by me.
+
+## THE JOIN (formulas 911f5ab2, code/equations_join.py) with research vectors' mended held.py (0bb48b43), read 18 Dec 02:5x
+- **What is read:** the refreeze both windows asked for, composed by me with no other change. That is formulas
+  911f5ab2's `equations_join.py`, `equations.py`, `motion_path.py` and `join_rv/equations/JJ_module.py` (identical to
+  research-vectors 0bb48b43's), with `join_rv/join/held.py` replaced by research-vectors 0bb48b43's. The diff is only
+  the section-end clause.
+  - The formulas window had not refrozen 1 h 20 m after the ask, and the composition leaves no choice to make.
+  - If their refreeze differs from this in any byte, I read theirs again.
+- **Expectations:** theirs stand as written in the module head (the probes, the yardstick, and the false-if list).
+  Mine, where I would bet otherwise:
+  - with their private forecast: **damage under 0.81** (I give 0.6 for under 0.81);
+  - **the vamp under the 20th percentile** (it was 0.5 under version 3; the join changes what is held, not the breadth law);
+  - **form under 0.1** (Q has never held a copy under a climb);
+  - **T9 met.**
