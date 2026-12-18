@@ -8,7 +8,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 ## Standing, at a glance
 
-- **One quantity, Q: the worth of a song's homecomings for the effort of its goings away.** It has four constants, two of them borrowed, and no weights.
+- **One quantity, Q: the worth of a song's homecomings for the effort of its goings away.** It has six constants and no weights: H and memory's exponent are borrowed; p, g and the listener's two are assumed. **p is at present fixed by nothing** (its bounds are derived; the tie that once gave its value was undone by later versions).
 - **Read first by test songs (02:56), on made-up songs Q did not write:**
   - T1 to T9 of the path yardstick met;
   - **gross damage lowers Q on 0.89 of songs** (by pitch 0.94), the highest of any measure read; the mark asks every song, so it still fails;
@@ -48,7 +48,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 **The quantity.**
 
-    W = Σ_s Σ_{returns r at s} ( σ_r E_s(r) )^p · ( 1 + s·A_r )
+    W = Σ_s Σ_{returns r at s} ( σ_r E_s(r) )^p · ( 1 + g·A_r )            g = how much a return seen coming adds, at most
     C = Σ_s Σ_ℓ ∫ Z_{s,ℓ}(t)² dt
     Q = (W / T) / (C / T)^(p/2)                    T = sounding length in seconds;   1 < p < 2
 
@@ -82,7 +82,7 @@ Assumed: a step is the same size in every stream; the rungs themselves (MOTION's
 | A fall is one return and pays the share σ of the store | from MOTION | what is paid has left the store |
 | Worth (σE)^p, **1 < p < 2 forced** | **derived bounds** | at p ≤ 1 nothing is worth waiting for (the best journey is the shortest there is); at p ≥ 2 the best path is one journey as long as the song |
 | Effort ∫Z², squares adding over streams; the store taking the streams' sum | **assumed** | each stream is its own load; the listener has one sense of how far from home the song stands. Consequence: the breadth law |
-| A return seen coming is worth more: (1 + sA) | **borrowed** (savouring, Loewenstein 1987; anticipation before the peak, Salimpoor et al. 2011) | |
+| A return seen coming is worth more: (1 + gA) | **borrowed** (savouring, Loewenstein 1987; anticipation before the peak, Salimpoor et al. 2011) | |
 | …by the **pace** of the approach | from the frame; two cruder forms failed first | a plateau sinking by a hair, or a hover half-way, is not an approach |
 | …or because the stretch is **known** | from the join | the listener who knows the matter knows when home comes, however sudden the drop |
 | The ratio W/C^(p/2) | | Q is blind to the size of the whole path; the limits set it |
@@ -100,7 +100,7 @@ Assumed: a step is the same size in every stream; the rungs themselves (MOTION's
 | H1 | **Hearings.** A kind of section is the same notes each time, or nearly; the home kind is heard at least three times | FORMULAS L7 (a floor of 2.5 to 4.5) | a floor. Q helps (a known return is worth more) but does not hold copies under a climb |
 | H2 | **Places.** Five to seven pitches to the octave | FORMULAS L1; research vectors' 5b | derived on their grounds, not Q's |
 | B1 | **Stress** on the beat | the engine | to become a stream |
-| E1 | **The end** at home | follows from Q | a store not paid by the end is lost |
+| E1 | **The end** at home | **a limit.** I had it as following from Q (a store not paid by the end is lost) | research vectors' control (03:41): on 20 solver songs, making the last hearing end open lowers Q on only 10. Q does not hold the ending; the solver does |
 
 The identity floors `whole_floor` and `whole_any`, and the join "own and bound", are left out, for the reasons in `EQUATIONS_v1.md` part 3. What remains of them is the listener's φ.
 
@@ -211,7 +211,7 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 |---|---|---|
 | H, the span of the felt present: how far back before memory fades, how far ahead a return is enjoyed | 4 seconds | **Borrowed** range 2 to 8 s. Not fitted. The top's place and the best journey's length turn on it |
 | p, how fast a return's worth grows with what it pays | 1.3 | **Bounds derived** (1 < p < 2). **The value is not secure:** it was fixed in version 1 by a tie (two and three units) that later versions undid |
-| s, how much a return seen coming adds, at most | 2 | **Assumed.** 1 to 3 give the same shapes; the shares depend on it |
+| g, how much a return seen coming adds, at most (the code's SEEN; earlier pages called it s, which this page keeps for the scale) | 2 | **Assumed.** 1 to 3 give the same shapes; the shares depend on it |
 | Memory's exponent | ½ | **Borrowed** (ACT-R) |
 | The listener: agreement for "the same matter" three quarters; fading exp(−1/16) a unit | | **Research vectors'** (their F3); assumed there |
 | The rungs and the streams' room | fifths 0 to 5; tune 0 to 3; bar 0, 1, 2; between 0, 1 | **Assumed** (MOTION) |
@@ -229,6 +229,20 @@ At the top Q_max = L^(p/2)·(Σ_s a_s^(2/(2−p)))^((2−p)/2): **breadth** (how
 | Damage falls under 0.81 | **0.89** | test songs |
 | A climb runs to loops (a clone mark lost) | none lost; form rose to 0.17 | test songs |
 | Closes and returns disagree on most cuts | **they do disagree on made-up songs** (0.20 of line ends end a fall): the generator's lines end where words end. The join cuts only where both agree. How they cut real songs is not known | research vectors |
+
+**Round 2 against the join** (test songs' probes at 04:00; research vectors' checks at 03:41):
+
+| Counterexample | Read | What I make of it |
+|---|---|---|
+| **A riff song:** one two-bar riff in every section, a note changed each time | 0th percentile, beside the vamp and noise | By the law of shares 0.72 of a song's worth lies in its journeys of lines and sections, and a song of one two-bar idea has none. Q must read it low. It is the vamp's fault in another stream: Q cannot hear what such a song does with its sameness. **Against the set** |
+| **The waltz:** the nursery in 3/4 at the same tempo | 54th percentile against the 4/4 tune's 92nd | **Mostly seconds, not three** (`code/equations_join_round2.py`; expectation first). Slowed so that its bar lasts what the 4/4 bar lasts, the waltz reads at the 79.5th (*within 15 points: met*); the 4/4 tune sped up to the waltz's bar length falls to the 73.5th, 19.5 points above the waltz (*within 15: missed*). At 60 a minute the waltz reads at the 92nd. Some of the gap, a third or so, is not seconds: three units to the bar, six notes to the line |
+| **The chorus as the verse moved up a fourth** | below the nursery | As expected: to this listener moved matter is new matter. A listener who knew a tune at another pitch would be a better one |
+| **An open first hearing** (research vectors' C2) raises Q on 20 of 20 solver songs; **an open last hearing** (C2′) lowers it on only 10 | | Q pays an open landing wherever it falls. So the antecedent and consequent are not derived, and the end at home is a limit (E1, corrected above) |
+| **Units turned round inside, on the solver's own shaped songs** | lowered on 0.60, by a fiftieth of the spread | With A2: the join barely reads direction inside a known unit |
+
+**Two candidates now on the table, neither read, both research vectors' derivations, both to be read first by test songs:**
+- **"One or the other."** At a known return the greater-of drops the pace of the approach, and with it the arrow. Two independent ways of seeing a return coming should join as chances do: A = 1 − (1 − A_pace)(1 − A_known). Built as `code/equations_join_either.py` (a switch; the frozen join is unchanged and reads the same to ten places on 8 songs).
+- **The listener reads a unit by its head.** A return is recognised from its first few notes; a change after the head then costs no foresight, and is paid if it lifts the return's top. That would let variation pay. Theirs to build in `held.py`; I have said yes to a candidate.
 
 **My other expectations for the join:** probes as called (met); T1 to T9 met, clone test four of five, form under one half (met); F2 by more than 0.3 sd (met). **A2, a unit turned round inside, lowered on 0.6 or more: failed (0.50).** **A3, a varied return, lowered on under 0.6: failed (0.95).** My private forecast that damage would come in under 0.85: wrong (0.89).
 
@@ -258,6 +272,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | File | What |
 |---|---|
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
+| `code/equations_join_either.py` | a candidate, not the joined module: the two cues as one-or-the-other |
+| `code/equations_join_round2.py` and output | my answer to the waltz |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |
 | `code/equations_realtime.py`, `equations_clock_*`, `equations_tempo.py`, `equations_form5.py`, `equations_form6.py`, with outputs | the derivations and readings this page quotes from my side |
 | test songs' `studies/math_checks_test_songs/EQUATIONS_CHECK.md`; research vectors' `attack/RULE_round2_join.md` | the readings of the join |

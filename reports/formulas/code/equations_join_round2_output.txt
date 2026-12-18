@@ -1,0 +1,5 @@
+  nursery in 4/4 at 100 (bar 2.4 s)    Q 3.079   92.0th percentile
+  waltz at 100 (bar 1.8 s)             Q 2.631   54.0th percentile
+  waltz at 75 (bar 2.4 s)              Q 2.879   79.5th percentile
+  nursery in 4/4 at 133 (bar 1.8 s)    Q 2.831   73.5th percentile
+  waltz at 60                          Q 3.072   92.0th percentile
