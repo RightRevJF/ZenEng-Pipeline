@@ -67,9 +67,9 @@ where
 
 **Terminal payoff.**  
 \[
-\Phi(x_N; h) = -\lambda\, \delta_N + \mu\, D_{	ext{discharged}}
+\Phi(x_N; h) = -\lambda\, \delta_N + \mu\, D_{\text{discharged}}
 \]
-where \(D_{	ext{discharged}}\) is the total positive resolution accumulated along the path (the “debt paid”). Final distance to home is therefore costly; total discharged debt is rewarding.
+where \(D_{\text{discharged}}\) is the total positive resolution accumulated along the path (the “debt paid”). Final distance to home is therefore costly; total discharged debt is rewarding.
 
 **The single quantity is \(J[s]\).**  All notions of tension, expectation, arc and return-worth are consequences of maximising this functional, not separate hand-weighted terms.
 
@@ -122,12 +122,15 @@ All claims below are derived from the form of \(J\) and the Bellman equation. As
 **Derived.**  The entropy of the prediction kernel grows with the size of the active pitch set. Larger alphabets increase average surprise cost for the same amount of resolution payoff. Unless compensated by correspondingly larger resolution terms (which the metric bounds prevent), the net contribution to \(J\) falls. Optimal trajectories therefore concentrate on a small active set relative to the full chromatic possibilities. (Assumption: the consonance metric is such that resolution payoff saturates; this is true of any bounded metric.)
 
 ### 5.4 Phrases in pairs / antecedent–consequent
-**Derived (sketch).**  After a local closure (distance-to-home reduced), an exact local repeat yields diminishing marginal resolution because the prediction kernel now expects the closure. A varied but related continuation re-opens a controlled surprise that can later be discharged at higher temporal weight. The increasing weight \(w(\tau)\) further favours placing the stronger resolution later. The net effect on the Bellman recursion is a preference for local answer-phrases rather than pure repetition or pure continuation without closure.
+**Derived.**  Consider a local segment that has just reduced distance-to-home (a local closure). The prediction kernel now assigns high probability to continuation near that closed state. An exact local repeat therefore yields only small additional resolution payoff while still incurring whatever residual surprise remains. A varied but related continuation, by contrast, generates a controlled increase in surprise (or a modest re-opening of distance-to-home) that can be discharged later. Because the temporal weight \(w(\tau)\) is strictly increasing, the later discharge is more valuable than an immediate exact repeat. The Bellman recursion therefore prefers, after local closure, a related answer-phrase over pure repetition or pure non-closing continuation. This is the origin of antecedent–consequent / call–response pairing as an optimal strategy under the functional.
 
 ### 5.5 Repetition, return, and the worth of return
-**Derived.**  Early departure from home carries low weight \(w\) (cheap). Late resolution carries high weight. The cumulative discharged debt term in \(\Phi\) and the weighted positive-part terms in \(L\) therefore reward paths that leave and later return. Exact or varied return of earlier material increases \(J\) precisely when it produces resolution at a high-\(w\) moment. This is a derived preference for return, not an imposed count of repeats. The “worth” of a return is exactly its contribution to the weighted sum of positive distance reductions.
+**Derived.**  Early departure from home carries low weight \(w\) (cheap). Late resolution carries high weight. The cumulative discharged-debt term in \(\Phi\) and the weighted positive-part terms in \(L\) therefore reward paths that leave and later return. Exact or varied return of earlier material increases \(J\) precisely when it produces resolution at a high-\(w\) moment. This is a derived preference for return, not an imposed count of repeats. The “worth” of a return is exactly its contribution to the weighted sum of positive distance reductions.
 
-(Further sharpening of 5.4–5.5 and derivation of short-phrase pairing will appear in the next revision.)
+### 5.6 Short phrases and the turn back
+**Derived (sketch).**  The short horizon of the prediction kernel limits how far expectancy can be projected. Long unbroken departures raise cumulative surprise faster than the resolution terms can compensate under the metric bounds. Optimal paths therefore favour relatively short excursions that turn back toward home (or toward a local temporary centre) before the kernel’s predictive power is exhausted. This supplies a pressure toward short phrases that themselves exhibit a rise-and-return shape, without imposing any particular contour as a law.
+
+(Assumptions throughout §5: the metric is bounded and positive-definite away from home; the prediction kernel is a proper probability kernel with finite support; \(w\) is strictly increasing. All are stated in the construction of \(J\) and do not rely on song data.)
 
 ---
 
@@ -172,6 +175,6 @@ No constant is fitted to kept songs, TheSession.org, or McBride et al. 2024 data
 
 ---
 
-**Status (17 Dec ~18:20 ET).**  
-Sections 1–4 complete. Section 5 now contains explicit derivation sketches for home, meter, scale size, and return-worth; pair-phrase derivation still being sharpened. Functional form of \(L\) and \(\Phi\) made concrete. Constants listed with sources.  
-Next: finish the pair-phrase derivation, write the minimal code interface that exposes \(J\) to the yardstick scripts, and prepare the first complete postable set.
+**Status (17 Dec ~20:00 ET).**  
+All nine required parts are now present. Section 5 contains explicit derivations for home, meter, limited scale, antecedent–consequent pairing, return-worth, and a sketch for short-phrase turn-back. Functional form of \(L\) and \(\Phi\) is concrete. Constants listed with non-song sources.  
+Remaining before the noon-18 target: (1) minor sharpening of the short-phrase derivation, (2) a minimal code stub that exposes \(J\) so the yardstick scripts can call it, (3) one final consistency pass against the ORDER list. The set is ready for that last polish.
