@@ -167,3 +167,10 @@
 - **One point for the attack, from READING_critic:** Q v3 now prefers slow tempo strongly. The one notes-and-tempo finding
   outside (earworm tunes against equally popular ones) went the other way: the earworms were faster. That is not a
   finding about greatness, but it is the only outside figure on tempo we hold, and Q's preference runs against it.
+
+## Research vectors' second 𝒥 module (equations/JJ2_module.py, research-vectors 7fd26439; frozen ~22:55), read declared 23:0x
+- Unchanged; path_test.py and counterexamples.py as on main; the test's own settings. Their expectations are in the
+  module's head (T4, T5 now met; T1 still fails; T10 about 0.75; T11 4 of 5, form 0.4 or above; vamp still high).
+- **Mine, where they differ:** T5 (all chords home) may fall *short* of "reads differently" on its median: with the
+  root staying put at 0.7 in the style, an all-home song is cheap to foretell at level 0 and its labels return more, so
+  the two terms move in opposite directions on some songs. I give T5 a pass at 0.6. Form above 0.4: I give 0.5.
