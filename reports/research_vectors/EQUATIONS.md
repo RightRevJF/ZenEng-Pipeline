@@ -66,6 +66,25 @@
   - The next form must be ONE quantity with both corners as its terms, not a sum with weights chosen by hand. Neither half alone reads order (V, P2 and J have each failed T1 or this check).
 - **The rule for the next form:** it is stated, with its expectations, before it is read. It is read on fresh made-up tunes with new seeds, not on these. *(Next work, overnight and in the morning.)*
 
+### 2c. The second form, Φ, under its rule: failed (17 Dec, 19:45 ET)
+- **A short derivation first** (`equations/RULE_phi_check.md`): for a stationary process, the expected PIR is the same run forwards or backwards. **So J can read order only through what in a song is not stationary.** The order check's failure was not bad luck.
+- **Φ = (1/D) Σ_t a_t · j_t:** J's realized term weighted by PATH's store of doubt about home (τ_ANT = 4 beats). It is one sum with PATH's constant as the exchange rate, and it is not symmetric in time. Rule and expectations were written first; it was run once on fresh tunes P (D major) and R (A minor) (`equations/phi.py`).
+
+| | tune | retrograde | re-dealt 0 / 1 / 2 | 6 wrong notes | random in key |
+|---|---|---|---|---|---|
+| P: Φ | +1.29 | +1.02 | +3.01 / +2.74 / +1.95 | +1.76 | −1.03 |
+| P: J | +0.87 | +0.81 | +1.25 / +1.38 / +1.59 | +0.64 | −0.49 |
+| R: Φ | +0.27 | +0.70 | +1.45 / +2.20 / +2.79 | +0.40 | −1.19 |
+| R: J | +0.38 | +0.44 | +1.28 / +1.25 / +1.31 | +0.42 | −0.15 |
+
+- **Verdict, as the rule set it: Φ fails E1 (order) on both tunes and E2 (wrong notes) on both.** E3 holds: the vamp and the repeated phrase fall to 0 in their second halves.
+- **J on these fresh tunes fails the same way:** every re-dealing reads above both tunes. So the failure of 2b is confirmed on tunes it was not seen on.
+- **Why, read from the terms:**
+  - A re-dealt tune holds the same learned bars, met at junctions the listener did not foresee. Each junction surprises and is then explained by the bar's own continuation.
+  - Misplaced closes also raise the doubt, so Φ, which multiplies by doubt, pays the re-dealt tunes still more.
+  - **Both forms pay recombination of learned pieces.** The composed order is more foreseeable than a shuffle, and a quantity that pays surprise made sense of will always prefer the shuffle.
+- **What this rules out:** any quantity built on a single event's surprise being explained, however it is weighted. The order of a song is not in its events; it is in its rules at the top of the hierarchy (a a′ b b′, then again), which a shuffle destroys and a loop has too few of.
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
