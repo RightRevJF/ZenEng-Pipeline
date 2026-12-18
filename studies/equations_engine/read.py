@@ -16,6 +16,7 @@ for s, f in SONGS.items():
         r = copy.deepcopy(rec); r['melody']['notes'] = [dict(m, on=a[0], dur=a[1], midi=a[2]) for m, a in zip(pk['notes'], nn)]; return r
     pick = with_notes([[n['on'], n['dur'], n['midi']] for n in pk['notes']])
     song, info = A.song_of(pick); q = EJ.P(song)
+    rm = getattr(getattr(EJ, 'E', None), 'read_mode', None); info['mode'] = str(info['mode']) + ('/read:' + str(rm(song) or 'major') if rm and getattr(EJ.E, 'READ_MODE', 0) else '')
     dm = [EJ.P(PT.damage(song, random.Random(500 + k))) for k in range(5)]
     back = EJ.P(PT.backwards(song)); tr = EJ.P(PT.transpose(song, 2))
     rng = random.Random(900 + s); idx = rng.sample(range(len(pk['pool'])), 20)
