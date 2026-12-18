@@ -85,6 +85,25 @@
   - **Both forms pay recombination of learned pieces.** The composed order is more foreseeable than a shuffle, and a quantity that pays surprise made sense of will always prefer the shuffle.
 - **What this rules out:** any quantity built on a single event's surprise being explained, however it is weighted. The order of a song is not in its events; it is in its rules at the top of the hierarchy (a a′ b b′, then again), which a shuffle destroys and a loop has too few of.
 
+### 2d. What order needs, and the third form (stated tonight; rule and run in the morning)
+**What the two failures and the derivation show, together:**
+1. **Order against the retrograde needs direction.** Measures of structure (repeats, grammars, PIR in expectation) are blind to time's arrow. The arrow comes only from the style's closure: units end on stable notes at strong places, so a reversed song puts its closes at its beginnings. PATH's arrival term sees this; on made-up songs, backwards halves it.
+2. **Order against a shuffle needs hierarchy.** A shuffle keeps every learned bar and destroys only the rules above the bar (a a′ b b′, then again). No measure of single events sees that loss. Only a listener that learns units of units does.
+3. **Neither alone is enough.** The arrival term alone failed T1 (test songs, on V and P2). J, which has neither, failed both checks.
+
+**The third form, in words:** **the information the listener learns about the song's own units, at every level, where the units are cut where the song closes.**
+- The listener cuts the song into units at its closes, as FRAMEWORK's F1 decodes a sung signal into units by its cues.
+- It learns which units return, and which runs of units return, as IDyOM's short-term model learns notes, one level up.
+- The quantity is the total saving in code length that this learning gives, at every level.
+- **How each probe should read:**
+  - **a composed song:** closes cut it into units that return in runs, so learning goes on at every level;
+  - **a retrograde:** closes fall at the starts of its repeated runs, so the cuts do not match the returns, and less is learned;
+  - **a shuffle:** units return but runs of units do not, so nothing is learned above the bar;
+  - **a loop:** one unit, learned once;
+  - **noise:** no unit returns.
+- **The worth of an arrival becomes the act of cutting:** a close is where a unit ends and can be learned. That is PATH's arrival, given a job in learning.
+- **The rule comes first, then one run:** the rule is written before the run, on fresh tunes again, with the same three expectations. *By this window's own rule of 13 Dec, a fourth form after three readings would be tuning.* If the third fails, the set is posted with order as its open problem, stated as here.
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
