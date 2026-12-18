@@ -583,7 +583,7 @@ Outputs are in measures/: grok_output.txt and grok_probes.txt. T11 is not void (
 - **F2 is within 0.05 of 0.93. T1 to T9 are kept, and the clone test keeps four marks of five.**
 - **riff_one_note and the loop rise,** since a varied riff is now held, but stay under the 20th.
 
-## minmode and align read first, 18 Dec 19:0x
+## minmode and align read first, 18 Dec 18:55
 Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; join_minmode_probes.txt, join_align_probes.txt and record_probes_round5.txt; variation_align_output.txt. No T11 is void.
 
 **minmode: it meets lines 2 and 3 and cannot meet its false-if.**
