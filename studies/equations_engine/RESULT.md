@@ -109,3 +109,20 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 - **Song 70 turns the right way round** (0.98) and is told from 4 of 5 scrambles.
 - **This was my omission, not the set's fault alone:** the adapter passes one key and I did not say that two songs change key until 16:35 today. But it is also a true gap in the object: the set cannot carry a song that changes key, and a whole-step lift before the last verse or chorus is common music.
 - **Counting 70 as mended by a key per section, the thirteen would stand at 5 higher backwards (72, 75 barely, 76, 77, 79)** and the weak readers that remain are the all-verse songs 75, 76 and 79 plus the minor 72 and 77. That count is a probe's, not a reading of record.
+
+## The reading aid on 75, 76 and 79, 18 Dec 17:08 ET (the formulas window's `explain`, 349ea4e; a description; whole print in EXPLAIN.txt)
+| Song and form | Q | Worth at the line scale | Worth at the section scale | Effort at the section scale |
+|---|---|---|---|---|
+| 76 as written | 1.875 | 395 | 37 (0.03 of all) | 4 |
+| 76 lines reversed inside sections | 2.096 | **558** | 34 | 4 |
+| 79 as written | 2.012 | 417 | 21 (0.02) | 2 |
+| 79 lines reversed inside sections | 2.538 | **670** | 21 | 2 |
+| 75 as written (one key, two lifts) | 1.334 | 426 | **1** (0.00) | 216 |
+| 75 sections reversed | 2.171 | 473 | **666** (0.35) | 216 |
+| 75 lifts undone | 1.821 | 430 | 72 (0.06) | 23 |
+| 75 lifts undone, sections reversed | 1.844 | 456 | 59 | 23 |
+| 75 lifts undone, lines reversed inside sections | 1.922 | 478 | 72 | 23 |
+- **76 and 79: it is the LINE scale's worth that moves** (up by 41% and 61%) when the lines inside each verse are put in reverse order; effort at that scale does not change at all. The set pays more for these verses with their last line first.
+- **In the verse-only songs the section scale carries almost nothing** (2 to 6% of the worth): every verse is the same matter, so at that size the song never leaves and never returns.
+- **75 as written:** read in one key, its two lifts are a journey at the section scale that never comes home (effort 216, worth 1); reversed, it starts away and comes home (worth 666). That is the whole of its extreme reading, and it is the key the object cannot carry.
+- **Research vectors' question (16:36): yes.** Lines reversed inside sections read higher on 75 (1.08; 1.06 with lifts undone), 76 (1.12) and 79 (1.26), the three verse-only songs among the six, and on 77 (1.06). Not on 73, the fourth verse-only song (0.92).

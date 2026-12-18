@@ -1,0 +1,106 @@
+===== 75 as written (one key passed; it lifts twice)
+Q 1.3336
+  scale note     worth    464.639 (0.40 of all)   effort    269.486 (0.34 of all)
+  scale bar      worth    282.217 (0.24 of all)   effort    103.170 (0.13 of all)
+  scale line     worth    426.076 (0.36 of all)   effort    205.367 (0.26 of all)
+  scale section  worth      1.159 (0.00 of all)   effort    216.199 (0.27 of all)
+  section 1 (V):   28.6 s sounding; mean height 3.250; held 0.00
+  section 2 (V):   29.3 s sounding; mean height 3.110; held 0.00
+  section 3 (V):   27.9 s sounding; mean height 4.878; held 0.00
+  section 4 (V):   28.9 s sounding; mean height 4.963; held 0.00
+  section 5 (B):   13.6 s sounding; mean height 5.289; held 0.00
+  section 6 (V):   29.3 s sounding; mean height 5.683; held 0.00
+===== 75 sections reversed
+Q 2.1709
+  scale note     worth    447.824 (0.23 of all)   effort    258.559 (0.33 of all)
+  scale bar      worth    322.429 (0.17 of all)   effort    113.039 (0.14 of all)
+  scale line     worth    472.982 (0.25 of all)   effort    205.367 (0.26 of all)
+  scale section  worth    666.270 (0.35 of all)   effort    216.199 (0.27 of all)
+  section 1 (V):   29.3 s sounding; mean height 5.683; held 0.00
+  section 2 (B):   13.6 s sounding; mean height 5.289; held 0.00
+  section 3 (V):   28.9 s sounding; mean height 4.963; held 0.00
+  section 4 (V):   27.9 s sounding; mean height 4.878; held 0.00
+  section 5 (V):   29.3 s sounding; mean height 3.110; held 0.00
+  section 6 (V):   28.6 s sounding; mean height 3.250; held 0.00
+===== 75 key lifts undone
+Q 1.8212
+  scale note     worth    436.858 (0.35 of all)   effort    237.785 (0.45 of all)
+  scale bar      worth    297.625 (0.24 of all)   effort     97.509 (0.18 of all)
+  scale line     worth    429.572 (0.35 of all)   effort    174.565 (0.33 of all)
+  scale section  worth     72.467 (0.06 of all)   effort     22.695 (0.04 of all)
+  section 1 (V):   28.6 s sounding; mean height 3.250; held 0.00
+  section 2 (V):   29.3 s sounding; mean height 3.110; held 0.00
+  section 3 (V):   27.9 s sounding; mean height 2.891; held 0.00
+  section 4 (V):   28.9 s sounding; mean height 3.494; held 0.00
+  section 5 (B):   13.6 s sounding; mean height 3.211; held 0.00
+  section 6 (V):   29.3 s sounding; mean height 3.043; held 0.00
+===== 75 key lifts undone, sections reversed
+Q 1.8437
+  scale note     worth    428.366 (0.35 of all)   effort    240.420 (0.46 of all)
+  scale bar      worth    298.302 (0.24 of all)   effort     88.187 (0.17 of all)
+  scale line     worth    455.705 (0.37 of all)   effort    174.565 (0.33 of all)
+  scale section  worth     59.170 (0.05 of all)   effort     22.695 (0.04 of all)
+  section 1 (V):   29.3 s sounding; mean height 3.043; held 0.00
+  section 2 (B):   13.6 s sounding; mean height 3.211; held 0.00
+  section 3 (V):   28.9 s sounding; mean height 3.494; held 0.00
+  section 4 (V):   27.9 s sounding; mean height 2.891; held 0.00
+  section 5 (V):   29.3 s sounding; mean height 3.110; held 0.00
+  section 6 (V):   28.6 s sounding; mean height 3.250; held 0.00
+===== 75 key lifts undone, lines reversed inside sections
+Q 1.9218
+  scale note     worth    440.948 (0.34 of all)   effort    252.660 (0.47 of all)
+  scale bar      worth    316.680 (0.24 of all)   effort     84.858 (0.16 of all)
+  scale line     worth    478.239 (0.37 of all)   effort    174.565 (0.33 of all)
+  scale section  worth     72.467 (0.06 of all)   effort     22.695 (0.04 of all)
+  section 1 (V):   28.6 s sounding; mean height 3.250; held 0.00
+  section 2 (V):   29.3 s sounding; mean height 3.110; held 0.00
+  section 3 (V):   27.9 s sounding; mean height 2.891; held 0.00
+  section 4 (V):   28.9 s sounding; mean height 3.494; held 0.00
+  section 5 (B):   13.6 s sounding; mean height 3.211; held 0.00
+  section 6 (V):   29.3 s sounding; mean height 3.043; held 0.00
+===== 76 as written
+Q 1.8750
+  scale note     worth    471.275 (0.35 of all)   effort    274.017 (0.49 of all)
+  scale bar      worth    431.634 (0.32 of all)   effort    152.827 (0.27 of all)
+  scale line     worth    394.743 (0.30 of all)   effort    127.280 (0.23 of all)
+  scale section  worth     36.897 (0.03 of all)   effort      4.116 (0.01 of all)
+  section 1 (V):   29.6 s sounding; mean height 2.475; held 0.00
+  section 2 (V):   29.3 s sounding; mean height 2.519; held 0.00
+  section 3 (V):   28.5 s sounding; mean height 2.610; held 0.31
+  section 4 (V):   29.6 s sounding; mean height 2.600; held 0.19
+  section 5 (V):   28.5 s sounding; mean height 2.662; held 0.00
+  section 6 (V):   31.1 s sounding; mean height 2.107; held 0.23
+===== 76 lines reversed inside sections
+Q 2.0956
+  scale note     worth    544.474 (0.34 of all)   effort    328.347 (0.53 of all)
+  scale bar      worth    450.683 (0.28 of all)   effort    154.164 (0.25 of all)
+  scale line     worth    557.887 (0.35 of all)   effort    127.280 (0.21 of all)
+  scale section  worth     33.531 (0.02 of all)   effort      4.116 (0.01 of all)
+  section 1 (V):   29.6 s sounding; mean height 2.475; held 0.00
+  section 2 (V):   29.3 s sounding; mean height 2.519; held 0.12
+  section 3 (V):   28.5 s sounding; mean height 2.610; held 0.00
+  section 4 (V):   29.6 s sounding; mean height 2.600; held 0.00
+  section 5 (V):   28.5 s sounding; mean height 2.662; held 0.00
+  section 6 (V):   31.1 s sounding; mean height 2.107; held 0.12
+===== 79 as written
+Q 2.0115
+  scale note     worth    376.024 (0.34 of all)   effort    185.615 (0.45 of all)
+  scale bar      worth    307.657 (0.27 of all)   effort     73.455 (0.18 of all)
+  scale line     worth    416.687 (0.37 of all)   effort    152.177 (0.37 of all)
+  scale section  worth     21.343 (0.02 of all)   effort      2.300 (0.01 of all)
+  section 1 (V):   27.9 s sounding; mean height 3.506; held 0.00
+  section 2 (V):   28.9 s sounding; mean height 3.481; held 0.00
+  section 3 (V):   28.2 s sounding; mean height 3.203; held 0.19
+  section 4 (V):   29.6 s sounding; mean height 3.386; held 0.12
+  section 5 (V):   28.9 s sounding; mean height 3.247; held 0.15
+===== 79 lines reversed inside sections
+Q 2.5383
+  scale note     worth    439.986 (0.31 of all)   effort    204.837 (0.49 of all)
+  scale bar      worth    294.146 (0.21 of all)   effort     58.511 (0.14 of all)
+  scale line     worth    670.056 (0.47 of all)   effort    152.177 (0.36 of all)
+  scale section  worth     20.796 (0.01 of all)   effort      2.300 (0.01 of all)
+  section 1 (V):   27.9 s sounding; mean height 3.506; held 0.00
+  section 2 (V):   28.9 s sounding; mean height 3.481; held 0.05
+  section 3 (V):   28.2 s sounding; mean height 3.203; held 0.07
+  section 4 (V):   29.6 s sounding; mean height 3.386; held 0.27
+  section 5 (V):   28.9 s sounding; mean height 3.247; held 0.04
