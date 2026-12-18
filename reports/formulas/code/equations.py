@@ -485,10 +485,15 @@ def best_levels(order, choices=(0, 1, 2), unit=64.0, H=None):
 CAPS = (4.0, 1.0, 3.0, 2.0)       # how far each stream can stand: harmony (fifths), between, tune, bar
 
 
+def _caps():
+    """the streams in the object: without the bar stream (NO_BAR) three remain"""
+    return CAPS[:3] if NO_BAR else CAPS
+
+
 def share_out(total):
     """the breadth law, as far as unlike streams allow: every stream moves with the field, each in proportion to its
     room (its cap), so that all of them leave and return together."""
-    return [total * c / sum(CAPS) for c in CAPS]
+    return [total * c / sum(_caps()) for c in _caps()]
 
 
 JITTER = 0.3      # the free draw wherever a share falls between two rungs
@@ -503,7 +508,7 @@ def grounded(F, base, top, reach=0.75):
     Q does not ask for a ground: the limit does. Without it written songs sound the home chord in 2 bars of 100.
     On these coarse rungs the ground did not cost Q (1.45 without, 1.67 with; A B A B, 30 songs each)."""
     g = float(np.quantile(base, GROUND))
-    return np.clip(F - g, 0, None) * (reach * sum(CAPS) / max(top - g, 1e-9))
+    return np.clip(F - g, 0, None) * (reach * sum(_caps()) / max(top - g, 1e-9))
 
 
 def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, reach=0.75):
@@ -526,7 +531,7 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, r
     for kind in order:
         if kind in made:
             sections.append(made[kind]); continue
-        tgt = np.minimum(grounded(F + levels.get(kind, 0.0), F, float(F.max()) + top, reach), sum(CAPS))
+        tgt = np.minimum(grounded(F + levels.get(kind, 0.0), F, float(F.max()) + top, reach), sum(_caps()))
         sh = np.array([share_out(float(t)) for t in tgt])          # beat x stream
         lns, chs = [], []
         pitch = rng.choice((0, 2, 4))
@@ -538,7 +543,9 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, r
                 root = rng.choice(BY_FIFTHS.get(hk, [0]))
                 ch.append((beats, root))
                 # the rhythm, on a grid of half beats: where does a note begin?
-                want_bar = [float(sh[o + k, 3]) + rng.uniform(-JITTER, JITTER) for k in range(beats)]
+                want_bar = [(0.75 if NO_BAR else float(sh[o + k, 3]) + rng.uniform(-JITTER, JITTER)) for k in range(beats)]
+                # NO_BAR: Q says nothing of where in the bar a note begins. A note begins on every beat (0.75 falls in
+                # none of the cases below), and a note that would repeat the last one is held instead (below). Both FREE.
                 begins = [False] * (2 * beats)
                 begins[0] = True
                 for k in range(beats):
@@ -565,7 +572,11 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, r
                         cands.append((abs(min(d7, 7 - d7) - want_t) + abs((0 if (d7 - root) % 7 in (0, 2, 4) else 1) - want_b)
                                       + 0.15 * abs(st) + 0.5 * rng.random(), dg))
                     pitch = min(cands)[1]
-                    ln.append((d, 60 + key + 12 * (pitch // 7) + SCALE[pitch % 7]))
+                    mm = 60 + key + 12 * (pitch // 7) + SCALE[pitch % 7]
+                    if NO_BAR and ln and ln[-1][1] == mm and i0 > 0:   # within the bar only
+                        ln[-1] = (ln[-1][0] + d, mm)                  # held, not struck again (free: Q does not say)
+                    else:
+                        ln.append((d, mm))
             lns.append(ln); chs.append(ch)
         made[kind] = {"kind": kind, "lines": lns, "chords": chs}
         sections.append(made[kind])
