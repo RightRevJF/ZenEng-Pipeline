@@ -10,3 +10,14 @@
 **Expected:** tails raise "backwards higher" by 4 or more of 24 in at least two cells of three. Walked backwards, a line opens on its silence, and the bar's phase moves under every note.
 
 **If not, tails are not what keeps the major songs turned round.**
+
+## Read (14:15 ET, one run)
+| cell, "backwards higher" of 24 | no tail | tail |
+|---|---|---|
+| 3/4 held | 3 | 3 |
+| 6/8-in-two plain | 9 | 9 |
+| 4/4 plain | 15 | 15 |
+
+**My expectation was wrong: tails change nothing at all under the module of record.** With the bar stream out, a rest moves no stream: the bar's phase now matters only to where the bar units fall, and that did not move a single seed. **Tails (the adapter's pickups) are not what keeps the major songs turned round.**
+
+What remains on these cells is 4/4 plain at 15 of 24 and 6/8 plain at 9: Q's own lean on plain lines. The engine's 70, 75, 76 and 79 are not explained.
