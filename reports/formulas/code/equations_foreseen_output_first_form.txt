@@ -1,0 +1,26 @@
+The best journey of 8 units (the last at home), by the unit's length u in spans H, and s.
+Each row: the journey's shape (0 to 9), where its top stands (0 = first unit, 1 = last unit away), its reading.
+   s = 0.0   u =  0.062 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  0.125 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  0.250 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  0.500 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  1.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  4.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.5   u =  0.062 H   9 9 9 9 9 9 9 0   top at 0.00   reading 0.850
+   s = 0.5   u =  0.125 H   9 9 9 9 9 9 9 0   top at 0.00   reading 0.929
+   s = 0.5   u =  0.250 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.021
+   s = 0.5   u =  0.500 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.085
+   s = 0.5   u =  1.000 H   6 6 9 9 9 9 9 0   top at 0.33   reading 1.118
+   s = 0.5   u =  4.000 H   4 5 5 6 7 9 9 0   top at 0.83   reading 1.149
+   s = 1.0   u =  0.062 H   9 9 9 9 9 9 9 0   top at 0.00   reading 0.965
+   s = 1.0   u =  0.125 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.123
+   s = 1.0   u =  0.250 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.307
+   s = 1.0   u =  0.500 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.433
+   s = 1.0   u =  1.000 H   6 6 9 9 9 9 9 0   top at 0.33   reading 1.486
+   s = 1.0   u =  4.000 H   4 5 5 6 7 9 9 0   top at 0.83   reading 1.527
+   s = 2.0   u =  0.062 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.195
+   s = 2.0   u =  0.125 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.511
+   s = 2.0   u =  0.250 H   9 9 9 9 9 9 9 0   top at 0.00   reading 1.877
+   s = 2.0   u =  0.500 H   9 9 9 9 9 9 9 0   top at 0.00   reading 2.132
+   s = 2.0   u =  1.000 H   6 6 9 9 9 9 9 0   top at 0.33   reading 2.222
+   s = 2.0   u =  4.000 H   5 5 6 6 9 9 9 0   top at 0.67   reading 2.292

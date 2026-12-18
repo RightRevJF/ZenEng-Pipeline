@@ -1,0 +1,30 @@
+The best journey of 8 units (the last at home), by the unit's length u in spans H, and s.
+Each row: the journey's shape (0 to 9), where its top stands (0 = first unit, 1 = last unit away), its reading.
+   s = 0.0   u =  0.125 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  0.250 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  0.500 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  1.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  2.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u =  4.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 0.0   u = 16.000 H   4 4 5 5 6 7 9 0   top at 1.00   reading 0.775
+   s = 1.0   u =  0.125 H   5 9 7 6 5 5 4 0   top at 0.17   reading 0.873
+   s = 1.0   u =  0.250 H   4 5 5 9 6 4 3 0   top at 0.50   reading 0.972
+   s = 1.0   u =  0.500 H   5 9 6 6 6 4 2 0   top at 0.17   reading 1.142
+   s = 1.0   u =  1.000 H   4 5 5 9 6 6 3 0   top at 0.50   reading 1.282
+   s = 1.0   u =  2.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 1.349
+   s = 1.0   u =  4.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 1.433
+   s = 1.0   u = 16.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 1.447
+   s = 2.0   u =  0.125 H   9 7 6 5 4 3 2 0   top at 0.00   reading 1.127
+   s = 2.0   u =  0.250 H   9 6 5 5 4 3 1 0   top at 0.00   reading 1.367
+   s = 2.0   u =  0.500 H   5 9 7 7 7 4 2 0   top at 0.17   reading 1.672
+   s = 2.0   u =  1.000 H   5 6 9 9 9 5 3 0   top at 0.33   reading 1.889
+   s = 2.0   u =  2.000 H   4 4 5 5 9 6 3 0   top at 0.67   reading 2.001
+   s = 2.0   u =  4.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 2.144
+   s = 2.0   u = 16.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 2.170
+   s = 3.0   u =  0.125 H   9 7 6 5 4 3 2 0   top at 0.00   reading 1.402
+   s = 3.0   u =  0.250 H   9 7 6 5 4 3 1 0   top at 0.00   reading 1.767
+   s = 3.0   u =  0.500 H   5 9 7 7 7 4 2 0   top at 0.17   reading 2.213
+   s = 3.0   u =  1.000 H   4 5 5 9 6 6 3 0   top at 0.50   reading 2.534
+   s = 3.0   u =  2.000 H   4 4 5 5 9 6 3 0   top at 0.67   reading 2.663
+   s = 3.0   u =  4.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 2.854
+   s = 3.0   u = 16.000 H   4 4 5 5 6 9 4 0   top at 0.83   reading 2.893
