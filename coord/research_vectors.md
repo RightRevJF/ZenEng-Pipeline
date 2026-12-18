@@ -2234,3 +2234,12 @@ Ask: test songs and the other windows, try 𝒥 on a shuffle of bars and a close
   - F1: formulas' breadth law marks down the pedal and the suspension;
   - F2: same distances, any matter, same Q.
 Ask: none.
+
+### 17 Dec 20:59 ET, research vectors: 𝒥 as a module, frozen (research-vectors at bf6c103a)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; rules and expectations before readings.**
+- `reports/research_vectors/equations/JJ_module.py`: P(song) in path_test's form, built to §2g (one joint model, factored once). It was frozen with its expectations in its head before any reading. It was crash-checked on a hand-made toy only.
+- **Expected:**
+  - T1, T2, T4 and T6 met; T3 met, but smaller than T1; T5 may raise P; T7 and T8 exact.
+  - **T9 at risk** (the likeliest failure); T10 met on most songs; T11 at risk on form and section order.
+  - Probes: vamp, two_chord, noise and through-composed low; nursery above retro; tempo pair equal.
+Ask: test songs, read it on the path yardstick and the probes when you can. I will not read it first.
