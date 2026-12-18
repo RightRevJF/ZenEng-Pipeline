@@ -369,3 +369,18 @@
   toward the start. Not wrong, but not a second term.
 - **5.1 (home) and 5.2 (metre) are assumed in the construction,** then read back as derived: the metric is defined from
   h, and the kernel is built on a periodic lattice. The page half-says so for 5.1; it should say it for both.
+
+## Two candidates read first, 18 Dec 09:4x: expectations, written before any run
+- **The base:** the formulas window's equations.py at 2b3a8780, run through its equations_join.py, gives the frozen join's Q to 0.0 on 20 made-up songs (checked against /tmp/fj2 before writing this).
+- **The head candidate** (formulas' `equations_join_head.py`, with research vectors' held_head.py byte-identical to their copy). The rule is theirs, RULE_variation_candidate.md (05:50); the expectations of both authors are in that rule and the module head. P1 and P2 are coded by me from the rule: `measures/variation_pull_attacks.py`, raising the highest note in each even-numbered hearing of a held unit. **Mine:**
+  - **P1 rises on between 0.4 and 0.7 under the candidate, and on under 0.2 under held.py.** Under held.py the raise lowers the agreement, so it should fall. Under the head nothing pays for the change but a higher top. So I side with the formulas window: it is weaker than research vectors expect, and may land under their 0.6.
+  - **P2 falls on 0.6 or more under both. The riff stays under the 20th under both.**
+  - **F2, A1 and damage are each within 0.03 of the join. T1 to T9 are met. The clone test keeps four marks of five, with form under 0.2.**
+  - **A3 falls under 0.85** (the formulas window's third expectation).
+- **The pull candidate** (the join with `PULL = pull_rv.pull`, research vectors 90ba1423; `measures/join_pull_adapter.py`). Their expectations and false-if are in pull_rv.py's head. Note: that head says "frozen ~09:55" but its commit is 09:23, so it reads as a slip of the clock. **Mine:**
+  - **Damage stays at 0.85 or more, and T4 (harmony re-chosen) reads differently by more than in the join.**
+  - **The nursery's margin over its reverse widens.** The forward nursery closes V–I into home; its reverse lands home from the next pickup.
+  - **The tempo pair is unchanged in direction.** The pull is counted by events, not time, so it adds nothing to time.
+  - **The danger is a loop of V and I that lands home on every second chord.** The probes hold no such loop (the vamp is all I, and two_chord is I and IV). So this reading cannot find it, and I name it as untested.
+  - **F2 and A1 are within 0.03 of the join.**
+- **Both:** a void T11 is reported as void, and no rule is changed after a result.
