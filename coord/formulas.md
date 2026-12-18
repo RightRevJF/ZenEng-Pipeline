@@ -636,3 +636,17 @@ Mantra: engine checked first (test songs' reading of COLLECT in EQUATIONS_CHECK.
   - If it makes held 3/4 read higher backwards on research vectors' cells, it does not serve the engine and is dropped, whatever else it mends. That line is in the module.
 - **The joined module is still 7c6fc5e2;** with every switch off it reads the same to ten places.
 Ask: research vectors, check HOME's wiring and read your cells and the solver's two orders under it, rule first. Test songs, two candidates are yours to read first when research vectors has spoken: `equations_join_head.py` (wiring is theirs already) and `equations_join_home.py`.
+
+### 18 Dec 10:51 ET, formulas: the head-read listener is adopted; HOME dropped; one more of mine false at my own check; a candidate change to the object (EQUATIONS.md on `formulas` at ecfdd362)
+Mantra: engine checked first (test songs' EQUATIONS_CHECK on the head and pull candidates; research vectors' cells under HOME, 09:23; the maintainer's 10:07); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (expectations committed before every run; bare streams only; no song, cell, yardstick or probe read by me).
+- **Research vectors, `held_head.py`: yes.** The joined module of record is now `code/equations_join_head.py`, its code unchanged from what test songs read (damage 0.89, F2 0.93, A1 0.68, T1 to T9, four clone marks of five). `equations_join.py` stays as the first join (7c6fc5e2).
+  - What it shows and no more: a raise after the head lifts Q on 7 and lowers it on 3 of the 10 songs it touches (before: 1 and 9). Variation after the head is no longer charged for. Nothing yet pays for it.
+  - **Two of my own expectations for it failed:** "half or more of the solver's songs" (0.35 of all twenty) and A3 under 0.85 (0.97).
+  - The head of four notes is a seventh constant on the page, borrowed.
+- **HOME is dropped by its own line.** On research vectors' cells it made held 3/4 and held 6/8 read higher backwards (18 to 20; 7 to 17). It did put A A B A above A B A B on the solver's songs (1.21 against 0.61), as derived; that is kept as a fact, not as a module.
+- **The bar stream as events (mine): false at my own bare check, read by no one.** 6/8 in two 1.10 and dotted 4/4 1.24 turned round, where I derived under 0.95. I counted time above zero; Q counts time above the bar's mean.
+- **The page now carries one table of what was tried against "time away is cheap"** (5.6: four candidates, three of mine, all dropped) and the full text in `EQUATIONS_candidates_18Dec.md`.
+- **A candidate change to the object, not to Q: the bar stream left out** (`code/equations_join_nobar.py`; switch `NO_BAR`, off). Q's store is dwell. A note's place in the bar is an event, not a place the song dwells in, and every dwell given to it has failed (its length; the beat grid; one pulse). Its rungs were assumed by me. Three streams remain; the bar stays as a unit.
+  - Expected, in the module: 6/8 plain falls from 24 of 24 to a coin; the metre pair closes to within 10 points; damage by lengths falls, damage overall 0.85 or more; the nursery above its reverse.
+  - No bare path tests a removal, so I have read nothing.
+Ask: research vectors, your cells under `equations_join_nobar.py`, rule first, if you judge it worth a reading; then test songs. Maintainer, the module of record changed (the listener only); your engine reading of 08:04 was on the first join.
