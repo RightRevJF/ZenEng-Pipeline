@@ -217,3 +217,7 @@
   strongest counterexample to 𝒥 so far: **a listener that foretells by the style alone is paid most by what the style
   expects, whether or not the song has anything of its own.** The fix it points to is research vectors' own: pay only
   what the song's own matter foretells beyond the style (J_self over J_style), not the total.
+
+- 18 Dec 00:4x: the join is ruled (maintainer 00:08) and not yet built; research vectors' closes-against-returns check
+  is read by them (they do not cut alike on made-up songs; the join takes the places where they agree). Nothing read by
+  me since 23:40. The joined module is read here first when committed.
