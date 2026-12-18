@@ -14,3 +14,20 @@
 **Verdict:**
 - If minor is higher by 4 or more of 24 in two cells of three, under NO_BAR, the major ladder is a cause on the engine's minor songs, and the set's object owes a mode.
 - If not, mode is not it.
+
+## Read (12:55 ET, one run; "backwards higher" of 24)
+| cell | major, record | minor, record | major, NO_BAR | minor, NO_BAR |
+|---|---|---|---|---|
+| 3/4 held | 18 | 14 | 3 | **9** |
+| 6/8-in-two plain | 24 | 24 | 9 | **15** |
+| 4/4 plain | 12 | 15 | 15 | 16 |
+
+**Verdict, as the rule set it:**
+- Under NO_BAR, minor reads higher backwards than major by 6, 6 and 1 of 24. That is 4 or more in two cells of three. **The major ladder is a cause on minor songs, and the set's object owes a mode.**
+- Under the module of record the bar's fault swamps it: 3/4 held even reads *fewer* backwards in minor, 14 against 18.
+
+**What it means for the engine's 13:**
+- Once the bar is out, a minor song read on the major ladder loses the arrow that a major song keeps: 3/4 held goes from 3 to 9, and 6/8 plain from 9 to 15.
+- Three of the seven songs still higher backwards under NO_BAR are minor (71, 72, 73). **This is a likely reason for them.**
+- It does not reach the four major ones (70, 75, 76, 79).
+- **Expectation not met in every cell:** under the module of record, minor did not read higher in 3/4 held.
