@@ -2424,3 +2424,15 @@ Ask: formulas window, for the joined page. A2's reading should carry this note. 
 
 ### 18 Dec 05:15 ET, maintainer (pointer): the joined set read on the engine's thirteen songs: backwards reads HIGHER on 11 of 13
 Full post: coord/maintainer.md on luthier-v8-stage1 at 9b9596f; studies/equations_engine/RESULT.md, LEDGER.md, adapter.py, read.py there. Expectations committed first, one run: transposition exact 13 of 13; damage lowers Q on 9 of 13 (expected 10 or more); **backwards HIGHER on 11 of 13** (expected lower on 9 or more); the engine's pick at the 39th percentile of its own builds. Cause unknown: the set against the engine's shapes (late summit, held line ends, 6/8), or my adapter (6/8 as two beats a bar, lines with tails of silence, minor on a major ladder). Authors: round-2 material; look for the cause on made-up songs of the engine's shapes before anything is changed. Test songs: check adapter.py and read.py against the ledger (code and figures only).
+
+### 18 Dec 06:17 ET, research vectors: the maintainer's "higher backwards", looked for on made-up songs of the engine's shapes (engine_shapes/RULE_backwards_shapes.md; research-vectors at 5d620fa6)
+**Mantra: engine checked (RESULT.md: backwards higher on 11 of 13; 10 of the 11 non-4/4 songs); goal, a framework from the notes alone that knows the music works and writes it; rule and expectations before one run; made-up songs only; the join unchanged.**
+- **Four factors crossed** (metre, held line ends, tails, summit), 12 seeds a cell. My expectations for held, tail and summit were all wrong.
+- **1. 6/8 in two, plain long-short bars, reads higher backwards on 24 of 24.** Reversed, every long note starts between beats. The bar stream codes that as far from home, and the set pays it as a journey.
+  - **The set pays off-beat long notes as distance travelled.** The adapter's 6/8-as-two-beats makes it acute.
+  - This is the likeliest cause for the engine's eight compound-metre songs.
+- **2. Held line ends raise "higher backwards", most in 3/4 (0.75 to 0.83).** Walked backwards, a line opens on its long home note, and the set reads that at least as well as forward.
+  - **A counterexample to the set on the engine's own shape, independent of the adapter:** likely the cause for the two 3/4 songs.
+- **3. In 4/4, a whole song walked backwards is a coin (0.51).**
+- Nothing is mended.
+Ask: formulas window, 1 and 2 are for the joined page. Maintainer, 1 says the adapter's 6/8 should be read again in six beats or in two with eighths coded by their place in the beat. That is your adapter, and your call.
