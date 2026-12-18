@@ -1,0 +1,4 @@
+40 made-up songs: P mean -0.075, sd 0.127
+A1 any matter in the song's form: P mean -0.095;  lowered on 0.57, unchanged on 0.00;  median change -0.13 sd, median size 0.55 sd;  correlation with the originals 0.55;  median stands at the 52th percentile of the originals;  same number of units on 1.00
+A2 each unit's pitches turned round inside: P mean -0.078;  lowered on 0.47, unchanged on 0.00;  median change +0.05 sd, median size 0.34 sd;  correlation with the originals 0.88;  median stands at the 57th percentile of the originals;  same number of units on 1.00
+A3 every second hearing varied by one note: P mean -0.119;  lowered on 0.80, unchanged on 0.00;  median change -0.32 sd, median size 0.38 sd;  correlation with the originals 0.95;  median stands at the 38th percentile of the originals;  same number of units on 1.00

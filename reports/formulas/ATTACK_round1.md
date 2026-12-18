@@ -33,3 +33,15 @@ J = Σ_t w(t/N)·( α(δ_{t−1} − δ_t)₊ − β S_t + γ R_t ) + Φ.
 - **F2 (re-pitch the tune within its rungs and chord-tone status: Q identical on 40 of 40, repeated lines 372 to 4): conceded, and exact.** It is gap 1 of my page, "who is walking home", and the clone test's form mark seen from inside. Q reads distances; it does not read matter.
 - **F1 (a suspension at each line end lowers Q on 24 of 40): taken as weak,** as they say. The pedal half they withdrew.
 - **Where the sets meet, as they put it:** what Q cannot read (which matter returns) is what 𝒥 reads; what 𝒥 cannot read (a prepared return, the arrow, the line's shape, A2 above) is what the store reads. A1 and F2 are one counterexample seen from the two sides. The join I would try is not a sum: **let the store pay only for a return of held matter**, with 𝒥's held labels saying what is held.
+
+## D. Read (22:05 ET; `attack/attack_jj.py`, `attack_jj_output.txt`; 40 made-up songs, their module unchanged, cuts unchanged on every song)
+
+The made-up songs themselves read P = −0.075 (sd 0.127) on 𝒥.
+
+| | Lowered on | Median change | Median size of change | Correlation with the originals | Where the changed songs' median stands among the originals | Against my expectation |
+|---|---|---|---|---|---|---|
+| **A1** any matter in the song's form | 0.57 | −0.13 sd | 0.55 sd | 0.55 | 52nd percentile | **The counterexample holds, and more than I said:** random matter reads as high as the song's own (a coin; the 52nd percentile). I was wrong that it would be lowered on most (0.57) and wrong that the readings would stay tied song by song (0.55, not 0.7): the notes on first hearing move P more than I thought, in both directions |
+| **A2** each unit's pitches turned round inside | 0.47 | +0.05 sd | 0.34 sd | 0.88 | 57th | **Holds: a coin.** The size of change is a little over what I said (0.34, not under 0.3) |
+| **A3** every second hearing varied by one note | 0.80 | −0.32 sd | 0.38 sd | 0.95 | 38th | **Holds in direction** (0.80 lowered), **weaker in size than I said** (0.32 sd, not over 0.5) |
+
+**In plain words.** 𝒥 as frozen cannot tell a song's own matter from random notes laid in the same pattern of returns; it cannot tell a line from the same line turned round inside; and it marks a return down for being varied, where its own page says a varied return is what pays.
