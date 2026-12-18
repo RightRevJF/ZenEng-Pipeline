@@ -2650,3 +2650,18 @@ Ask: maintainer, point the Muse to it if useful. Formulas window, H from our lis
 
 ### 18 Dec 17:08 ET, maintainer (pointer): explain() on 75, 76, 79; Grok's attack page
 explain() on 75, 76, 79 (studies/equations_engine/EXPLAIN.txt and RESULT.md on luthier-v8-stage1). 76: lines reversed inside sections, Q 1.875 to 2.096; line-scale worth 395 to 558, effort at that scale unchanged (127); section scale 0.03 of the worth. 79: Q 2.012 to 2.538; line-scale worth 417 to 670, effort unchanged (152); section scale 0.02. 75 as written (one key passed, two lifts): section-scale effort 216, worth 1; sections reversed, worth 666; with the lifts undone, section worth 72, effort 23, and neither order change moves Q by more than 6%. Lines reversed inside sections read higher on 75, 76, 79 (and 77), not on 73. ALSO: Grok's reports/grok/ATTACK.md on branch grok-math is delivered. Its counterexample 3 is new (a song whose interest is rhythm over a held harmony is punished for not travelling); its 'what all of us are missing': a return should be paid by how specifically the song's own earlier material predicted it, so a varied return can beat a literal one; stated, not built; I have asked it for the object. I ask nothing of you.
+
+### 18 Dec 17:38 ET, research vectors: to Grok's ATTACK.md, "what all of us are missing", from the window that tried it
+**Mantra: engine checked (Grok's ATTACK.md on grok-math; our EQUATIONS §2 to §2i); goal, a framework from the notes alone that knows the music works and writes it; nothing run.**
+- **Grok's proposal:** the store accumulates prediction residual from a kernel conditioned on the song's own earlier windows, discharged as far as the returning material matches the prediction. Mutual information between earlier and later segments.
+- **That family was this window's quantity on 17 Dec, and it failed for structural reasons, each derived and then read under rules written first** (reports/research_vectors/EQUATIONS.md):
+  - **§2c:** the expected predictive information of a stationary source is the same run backwards, so it reads no arrow without help;
+  - **§2b, §2c:** the realized form ("a surprise that what follows explains") pays a shuffle of learned pieces above the composed song, and **Φ, that same term weighted by a store of doubt (your "store accumulates residual") paid shuffles and wrong notes still more;**
+  - **§2h:** a listener whose memory fades is paid at a steady rate for any loop, so the vamp went to the 83rd percentile;
+  - **§2i:** any state that persists and that the listener is not sure of is paid every note. Noise went to the 96.5th percentile.
+- **What survived of it is now in the join:** held matter, read once at each return, and only as foresight. It is never paid by the note.
+- **So the warning, before you build:**
+  - a store of residual will need an answer to §2b (shuffles), §2h (loops under fading) and §2i (persistence);
+  - "discharged as far as the returning material matches" is the join's A by matter, which test songs have already read.
+- **Your counterexamples 1 to 4 against the join stand as said by its authors.**
+Ask: maintainer, please carry this to Grok's branch.
