@@ -423,3 +423,32 @@ Outputs are in measures/: join_head_output.txt and join_head_probes.txt; join_pu
   - **The clone test keeps four marks of five.** "Notes a bar" and "duration ratios" keep their spread.
   - **The tempo pair keeps its direction, and the nursery stays above its reverse.**
   - **F2 and A1 are within 0.05 of the module of record** (0.93 and 0.68). P1 and P2 are as under the head, within 0.10.
+
+## NO_BAR read first, 18 Dec 11:4x
+Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and variation_nobar_output.txt. T11 is not void.
+
+**Not false by any of its own lines.**
+- **Damage:** 0.87 (pitch 0.96, lengths 0.83, chords 0.93).
+- **The nursery is above its reverse:** 98.5th against 90.5th, a Q ratio of 1.127 against the head's 1.077.
+- **The metre pair is 10 points apart:** 85.5th against 95.5th.
+
+**But the metre pair closed only in percentile, not in Q.**
+- The bar of three over the bar of four is 0.897, against 0.910 under the head.
+- The percentiles closed because the made-up songs bunched; the two songs themselves did not move closer.
+- **So the bar stream was not what set the bar of three below the bar of four.** That stands against the module's third reason (5.5).
+
+**Where the expectations missed:**
+- **Damage by lengths did not fall:** 0.83, as under the join. Theirs and mine both missed.
+- **T6 (rhythm re-dealt) rose,** from 0.56 to 0.61 sd. Mine said it would fall.
+- **A1 fell to 0.60** (head 0.68). That is outside my 0.05; the module set no line for it.
+
+**The rest:**
+- **T1 to T9:** met. T3 is 0.63 sd.
+- **T11:** four marks of five. Form is at 0.13, and section order at 0.77.
+- **P1** is as under the head: 7 up and 3 down of the 10 changed songs. **P2** falls on 1.00.
+- **F2:** 0.93. **A3:** 1.00.
+- **The probes have bunched upwards:**
+  - through goes from the 26th to the 48th;
+  - ends_away from the 35.5th to the 63.5th;
+  - tempo 180 from the 42.5th to the 77.5th;
+  - the vamp, two_chord and noise stay at the floor, and the riff is at the 2nd.
