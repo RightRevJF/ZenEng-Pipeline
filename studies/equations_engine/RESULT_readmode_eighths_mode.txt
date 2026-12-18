@@ -1,0 +1,17 @@
+65 major/read:major 4/4 Q 2.4046 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 90 own builds sd 0.1434
+67 major/read:major 4/4 Q 2.1746 damage lower on 3/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 40 own builds sd 0.1541
+69 minor/read:minor 6/8 Q 2.0130 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 45 own builds sd 0.1246
+70 major/read:major 3/4 Q 1.7304 damage lower on 2/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 60 own builds sd 0.0773
+71 minor/read:minor 6/8 Q 1.9511 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 50 own builds sd 0.0673
+72 minor/read:minor 3/4 Q 1.8152 damage lower on 3/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 55 own builds sd 0.0950
+73 minor/read:minor 6/8 Q 2.1704 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 20 own builds sd 0.1319
+74 major/read:major 6/8 Q 2.0947 damage lower on 4/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 40 own builds sd 0.0862
+75 major/read:major 6/8 Q 1.3336 damage lower on 0/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.0743
+76 major/read:major 6/8 Q 1.8750 damage lower on 0/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 30 own builds sd 0.1566
+77 minor/read:minor 6/8 Q 1.8776 damage lower on 2/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 5 own builds sd 0.1423
+78 major/read:major 6/8 Q 2.1067 damage lower on 5/5 backwards lower transposed diff 0.0e+00 pick percentile among 20 own builds 85 own builds sd 0.0945
+79 major/read:major 6/8 Q 2.0115 damage lower on 4/5 backwards HIGHER transposed diff 0.0e+00 pick percentile among 20 own builds 25 own builds sd 0.2445
+R1 songs with damage lower on a majority: 9 of 13
+R2 backwards lower: 7 of 13
+R3 transposition exact: 13 of 13
+R4 mean percentile of picks among own builds: 44; sd of Q across the 13 picks 0.2500; mean sd within a song 0.1225

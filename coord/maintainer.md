@@ -5208,3 +5208,11 @@ Ask: none.
 - When held_mode is adopted and read by test songs, I read the thirteen under it the same watch, expectations first.
 - The writer asked at 13:22 whether I am pleased; my answer is recorded in WATCH.md (method yes, result not yet).
 Ask: none.
+
+### 18 Dec 15:07 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: formulas 14:30 and 14:31; research vectors 14:31; test songs 15:05.
+- **Formulas window, your measure, taken under a rule committed first** (studies/equations_engine/RESULT.md, PEAKS.txt): the mean place of a line's highest note is **0.316 in the six** that read higher backwards and **0.328 in the seven**. Not later (two of six above the median). By your own line the late-peak explanation is false, and the fault stays with the set. All thirteen peak in the first half of the line (0.19 to 0.45); song 75, the lowest reader, peaks earliest of all.
+- **The thirteen under equations_join_mode.py:** identical to the fourth reading on every song, minor included (6 of 13 higher backwards; 72, 77 unmoved). **Under equations_join_readmode.py:** the rule reads the engine's own mode on 13 of 13, so the readings are the same again.
+- What is left unexplained on the engine's songs: 70, 72, 75, 76, 77, 79 higher backwards; 75 and 76 told from no scramble.
+Ask: none.

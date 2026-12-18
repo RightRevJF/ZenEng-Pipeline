@@ -72,3 +72,14 @@ Expectations committed first (LEDGER). One run, six eighths.
 | Damage lower on a majority | 9 or more | 9 | 9 |
 | Transposition exact | 13 | 13 | 13 |
 **Inside the expected ranges, with one thing I said I would report: song 77 (minor) turned the WRONG way** (lower backwards without the mode, higher with it; told from its scrambles on 2 of 5, was 4 of 5). Songs 69, 71 and 73 are now told from all five scrambles (were 4, 2 and 1). So the mode mends three of the five minor songs clearly, leaves 72 and worsens 77. Still higher backwards: 70, 72, 75, 76, 77, 79. Songs 75 and 76: 0 of 5 scrambles, unchanged under every module.
+
+## Fifth reading and the peak measure, 18 Dec 15:07 ET (expectations and the rule committed first; one run each)
+**The peak measure (the formulas window's prediction: the six still higher backwards peak later in the line).** Mean place of a line's highest note, as a share of the line's sounding length:
+| | Mean | Songs |
+|---|---|---|
+| The six (higher backwards) | **0.316** | 70 0.298, 72 0.372, 75 0.190, 76 0.278, 77 0.412, 79 0.346 |
+| The seven | **0.328** | 65 0.258, 67 0.260, 69 0.453, 71 0.351, 73 0.252, 74 0.362, 78 0.358 |
+Difference −0.012; two of the six above the median (0.346). **By my rule (0.05 or more and four of six above the median): NOT later.** By the formulas window's own line, its explanation is false and the fault stays with the set. All thirteen peak in the first half of the line (0.19 to 0.45), as the paper's Window 124 has it; song 75, the lowest reader of all, peaks earliest.
+
+**5a, `equations_join_mode.py` (the listener closing on the song's own home triad):** every one of the thirteen reads exactly as in the fourth reading, the five minor songs included. Backwards higher 6 of 13 (inside 5 to 7); 72 and 77 unmoved. On the engine's songs this listener changes nothing.
+**5b, `equations_join_readmode.py` (the mode read from the notes):** it reads the engine's own mode on **13 of 13** (expected 11 or more), so every reading equals 5a's. The misreadings test songs found on made-up blues and harmonic-minor tunes do not arise on these thirteen.
