@@ -1,0 +1,12 @@
+# The joined EQUATIONS read on the engine's own songs: the maintainer's ledger (written before any reading)
+- **18 Dec 2026, 05:14 ET.** ORDER_the_equations gives the maintainer the job of mapping the surviving set to the engine. The first step is whether the joined quantity Q can be read on an engine record at all, and what it reads there.
+- **Module:** the joined set as test songs read it, `reports/formulas/code/equations_join.py` on branch formulas at 337d1ef (its code identical to 7c6fc5e2 plus the error-for-fallback line), unchanged. **Adapter:** `studies/equations_engine/adapter.py` (mine), committed with this ledger. Damage, backwards and transposition are path_test.py's own functions from main, unchanged.
+- **Songs:** the thirteen design-route songs (65, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79), each as its rebuilt pick, with its kept pool of living builds (/home/claude/work_cmp/picks/, outside the repository). Test songs may not open these; the maintainer reads.
+- **What the form cannot carry, said first:** mode (the set's ladders use the major scale only; the adapter counts chord roots off the major scale, and several of the thirteen are minor: these are read as they come and printed apart from the major ones); the bass; the words' stresses; pickups; instrumental sections (rests).
+- **Readings, one run:**
+  - **R1, damage** (pitches, lengths and chords scrambled; five seeded scrambles a song): Q lower than the pick's on a majority of scrambles. **Expected: at least 10 of 13 songs** (the join gave 0.89 on made-up songs).
+  - **R2, the song backwards:** Q lower. **Expected: at least 9 of 13.**
+  - **R3, transposed up a tone:** equal to 1e-9. **Expected: 13 of 13.**
+  - **R4, printed, no expectation:** where each pick's Q stands among 20 seeded living builds of the same song (its percentile), and the spread of Q within a song against the spread across songs. I do not know what this will show. If the picks stand high, the engine's judge and Q agree in part; if at the middle, they read different things; neither is a verdict on either.
+  - **R5, printed:** Q of each pick; major and minor apart. It ranks no song.
+- **What no outcome licenses:** any change to the engine's judge or any use of Q in a build without the writer's word. A failure of R1 on our songs would count against the join's reading of real engine output (or against the adapter; both would be looked at, and nothing mended after the reading without saying so).

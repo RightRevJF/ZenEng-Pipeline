@@ -1,0 +1,68 @@
+"""adapter.py (the maintainer, 18 Dec 2026): an engine record -> the song form the joined EQUATIONS read
+(clone_test / path_test's form: {"key": tonic pitch class, "beats": beats a bar, "bpm": beats a minute,
+ "sections": [{"kind", "lines": [[(beats, midi or None), ...]], "chords": [[(beats, root degree 0..6 or None), ...]]}]}).
+Nothing in lib/ is touched. What the form cannot carry is printed by notes(): mode (the set's ladders use the major scale
+only), the bass, the words' stresses, pickups (a line begins at its first sung note; the silence before it is the tail of
+the line before), and instrumental sections (they become rests: the bar clock runs on, sounding time does not)."""
+import json, re
+SCALE = [0, 2, 4, 5, 7, 9, 11]
+PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+KIND = {"verse": "V", "refrain": "C", "chorus": "C", "bridge": "B"}
+
+
+def _root_pc(sym):
+    m = re.match(r"^([A-G])([#b]?)", sym or "")
+    if not m: return None
+    return (PC[m.group(1)] + (1 if m.group(2) == "#" else -1 if m.group(2) == "b" else 0)) % 12
+
+
+def _deg(pc, tonic):
+    rel = (pc - tonic) % 12
+    return max(i for i, v in enumerate(SCALE) if v <= rel), rel in SCALE
+
+
+def song_of(rec):
+    bar = rec["bar"]; unit = bar / len(rec["beats"]); tonic = rec["key"]["tonic_midi"] % 12
+    quarter = (rec.get("tempo") or [{}])[0].get("quarter") or rec.get("bpm")
+    barchord, secs, t = [], [], 0
+    for name, kind, nb in rec["form"]:
+        ch = (rec.get("chords") or {}).get(name) or []
+        for i in range(nb): barchord.append(ch[i] if i < len(ch) else (ch[-1] if ch else None))
+        secs.append((name, kind, t, t + nb * bar)); t += nb * bar
+    end = t
+    notes = rec["melody"]["notes"]; lines, cur, last = [], [], None
+    for n in notes:
+        k = (n["sec"], n["line"])
+        if k != last and cur: lines.append((last, cur)); cur = []
+        cur.append(n); last = k
+    if cur: lines.append((last, cur))
+    offscale = 0; out = {}; order = []
+    for j, (k, ns) in enumerate(lines):
+        a = ns[0]["on"]; b = lines[j + 1][1][0]["on"] if j + 1 < len(lines) else end
+        ln, u = [], a
+        for n in ns:
+            if n["on"] > u: ln.append(((n["on"] - u) / unit, None))
+            d = min(n["dur"], b - n["on"]); ln.append((d / unit, n["midi"])); u = n["on"] + d
+        if b > u: ln.append(((b - u) / unit, None))
+        chs, x = [], a
+        while x < b - 1e-9:
+            bi = int(x // bar); y = min(b, (bi + 1) * bar); sym = barchord[bi] if bi < len(barchord) else None
+            pc = _root_pc(sym)
+            if pc is None: r = None
+            else:
+                r, ok = _deg(pc, tonic); offscale += 0 if ok else 1
+            if chs and chs[-1][1] == r: chs[-1] = (chs[-1][0] + (y - x) / unit, r)
+            else: chs.append(((y - x) / unit, r))
+            x = y
+        if k[0] not in out: out[k[0]] = {"kind": KIND.get(next((kd for nm, kd, _, _ in secs if nm == k[0]), ""), "V"), "lines": [], "chords": [], "name": k[0]}; order.append(k[0])
+        out[k[0]]["lines"].append(ln); out[k[0]]["chords"].append(chs)
+    song = {"key": tonic, "beats": len(rec["beats"]), "bpm": quarter * 12.0 / unit, "sections": [out[n] for n in order]}
+    info = {"mode": rec["key"].get("mode"), "metre": rec.get("metre"), "chord_roots_off_the_major_scale": offscale, "sung_sections": len(order),
+            "instrumental_sections_as_rests": sum(1 for nm, kd, _, _ in secs if nm not in out), "beats_total": sum(d for s in song["sections"] for l in s["lines"] for d, _ in l),
+            "beats_from_first_note_to_end": (end - lines[0][1][0]["on"]) / unit}
+    return song, info
+
+
+if __name__ == "__main__":
+    import sys
+    s, i = song_of(json.load(open(sys.argv[1]))); print(json.dumps(i)); print(len(s["sections"]), "sections;", sum(len(x["lines"]) for x in s["sections"]), "lines")
