@@ -16,12 +16,15 @@ def _root_pc(sym):
     return (PC[m.group(1)] + (1 if m.group(2) == "#" else -1 if m.group(2) == "b" else 0)) % 12
 
 
-def _deg(pc, tonic):
-    rel = (pc - tonic) % 12
-    return max(i for i, v in enumerate(SCALE) if v <= rel), rel in SCALE
+MINOR = (0, 2, 3, 5, 7, 8, 10)
+def _deg(pc, tonic, scale=None):
+    scale = scale or SCALE; rel = (pc - tonic) % 12
+    return max(i for i, v in enumerate(scale) if v <= rel), rel in scale
 
 
-def song_of(rec, eighths=False):
+def song_of(rec, eighths=False, mode=False):
+    # mode=True (18 Dec, fourth reading): a minor record is passed with "mode": "minor" and its chord roots on the natural minor scale
+    minor_ = mode and str(rec["key"].get("mode", "")).lower().startswith("min")
     # eighths=True (18 Dec, second reading): a compound metre is passed as its eighths (6/8 as six beats a bar), not as its dotted beats
     bar = rec["bar"]; nb_ = (bar // 6 if eighths and rec.get("metre") in ("6/8", "9/8", "12/8") else len(rec["beats"])); unit = bar / nb_; tonic = rec["key"]["tonic_midi"] % 12
     quarter = (rec.get("tempo") or [{}])[0].get("quarter") or rec.get("bpm")
@@ -51,13 +54,14 @@ def song_of(rec, eighths=False):
             pc = _root_pc(sym)
             if pc is None: r = None
             else:
-                r, ok = _deg(pc, tonic); offscale += 0 if ok else 1
+                r, ok = _deg(pc, tonic, MINOR if minor_ else None); offscale += 0 if ok else 1
             if chs and chs[-1][1] == r: chs[-1] = (chs[-1][0] + (y - x) / unit, r)
             else: chs.append(((y - x) / unit, r))
             x = y
         if k[0] not in out: out[k[0]] = {"kind": KIND.get(next((kd for nm, kd, _, _ in secs if nm == k[0]), ""), "V"), "lines": [], "chords": [], "name": k[0]}; order.append(k[0])
         out[k[0]]["lines"].append(ln); out[k[0]]["chords"].append(chs)
     song = {"key": tonic, "beats": nb_, "bpm": quarter * 12.0 / unit, "sections": [out[n] for n in order]}
+    if minor_: song["mode"] = "minor"
     info = {"mode": rec["key"].get("mode"), "metre": rec.get("metre"), "chord_roots_off_the_major_scale": offscale, "sung_sections": len(order),
             "instrumental_sections_as_rests": sum(1 for nm, kd, _, _ in secs if nm not in out), "beats_total": sum(d for s in song["sections"] for l in s["lines"] for d, _ in l),
             "beats_from_first_note_to_end": (end - lines[0][1][0]["on"]) / unit}

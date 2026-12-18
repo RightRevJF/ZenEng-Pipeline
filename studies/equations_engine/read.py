@@ -4,7 +4,8 @@ import adapter as A, path_test as PT, importlib
 MOD = sys.argv[2] if len(sys.argv) > 2 else 'equations_join'
 EJ = importlib.import_module(MOD)
 EIGHTHS = len(sys.argv) > 1 and sys.argv[1] == 'eighths'
-_so = A.song_of; A.song_of = lambda r: _so(r, eighths=EIGHTHS)
+MODE = len(sys.argv) > 3 and sys.argv[3] == 'mode'
+_so = A.song_of; A.song_of = lambda r: _so(r, eighths=EIGHTHS, mode=MODE)
 SONGS = {65: 'p75/lyric65.design5', 67: 'p77/lyric67.design7', 69: 'p79/lyric69.design2', 70: 'p80/lyric70.design2', 71: 'p81/lyric71.design1', 72: 'p82/lyric72.design1', 73: 'p83/lyric73.design2', 74: 'p84/lyric74.design2', 75: 'p85/lyric75.design2', 76: 'p86/lyric76.design2', 77: 'p87/lyric77.design2', 78: 'p88/lyric78.design2', 79: 'p89/lyric79.design3'}
 out = {}
 for s, f in SONGS.items():
@@ -21,7 +22,7 @@ for s, f in SONGS.items():
     sv = [EJ.P(A.song_of(with_notes(pk['pool'][i]['notes']))[0]) for i in idx]
     out[s] = dict(mode=info['mode'], metre=info['metre'], off=info['chord_roots_off_the_major_scale'], Q=q, damage=dm, back=back, transposed=tr, survivors=sv)
     print(s, info['mode'], info['metre'], 'Q %.4f' % q, 'damage lower on %d/5' % sum(d < q for d in dm), 'backwards %s' % ('lower' if back < q else 'HIGHER'), 'transposed diff %.1e' % abs(tr - q), 'pick percentile among 20 own builds %.0f' % (100 * sum(v < q for v in sv) / 20), 'own builds sd %.4f' % (__import__('statistics').pstdev(sv)), flush=True)
-json.dump(out, open('/home/claude/zeneng-pipeline/studies/equations_engine/' + ('RESULT' + ('' if MOD == 'equations_join' else '_' + MOD.replace('equations_join_', '')) + ('_eighths' if EIGHTHS else '') + '.json'), 'w'), indent=1)
+json.dump(out, open('/home/claude/zeneng-pipeline/studies/equations_engine/' + ('RESULT' + ('' if MOD == 'equations_join' else '_' + MOD.replace('equations_join_', '')) + ('_eighths' if EIGHTHS else '') + ('_mode' if MODE else '') + '.json'), 'w'), indent=1)
 import statistics as st
 qs = [o['Q'] for o in out.values()]
 print('R1 songs with damage lower on a majority:', sum(sum(d < o['Q'] for d in o['damage']) >= 3 for o in out.values()), 'of 13')
