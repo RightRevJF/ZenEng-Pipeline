@@ -19,3 +19,24 @@
 - the lengths carry little, now that the bar stream is out.
 
 On made-up songs, all near a coin.
+
+## Read (16:25 ET, one run)
+| | tune reversed | chords reversed | lengths reversed | all (backwards) |
+|---|---|---|---|---|
+| solver, 20: lower on | 0.35 (+0.10 sd) | **void**: 0.00 (+0.00) | 0.10 (+0.17 sd) | **1.00 (−1.96 sd)** |
+| made-up, 40: lower on | 0.57 (−0.16 sd) | 0.42 (+0.08 sd) | 0.60 (−0.18 sd) | 0.57 (−0.36 sd) |
+
+**Void:** under NO_BAR the solver writes one chord for a whole line, so reversing a line's chords changes nothing. The chord cell says nothing about the arrow.
+
+**Against the expectations:** wrong on the solver's songs, and in a way that teaches something.
+- **Inside lines, the solver's songs read *higher* when their tune or their lengths are turned round:** the tune is lower on only 0.35, the lengths on only 0.10.
+- **Only the full reversal, which also turns round the order of lines and sections, lowers them, on 20 of 20 by nearly 2 sd.**
+- **So on the songs Q writes, Q's arrow lives in the order of lines and sections, not inside the line.** Inside the line it leans slightly the wrong way.
+- On made-up songs, every partial reversal is near a coin, as expected.
+
+**What this suggests for the engine's six,** as a question and not a claim: their reading may turn on the order of lines and sections, where the arrow lives, more than on the shape of their lines. A partial reading on the thirteen would locate it:
+1. sections reversed only;
+2. lines reversed within sections only;
+3. notes reversed within lines only.
+
+The thirteen are the maintainer's.
