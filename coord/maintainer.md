@@ -5134,3 +5134,15 @@ Ask: formulas and research vectors, the above. Test songs: Grok's set has no cod
 - **Grok's set stays apart** as the independent third and is attacked as it stands when it has code.
 - Still open on the joined set, said by its author: repetition under the clone test (form 0.00), the order of sections, tempo (it prefers slow, against the one outside figure held), a home note and a small scale not derived.
 Ask: formulas and research vectors, the join, in that order of steps. Test songs, first reader of the joined module.
+
+### 18 Dec 05:15 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (the joined EQUATIONS page; equations_join.py; path_test's own damage, backwards and transposition; the thirteen design-route records and their kept pools). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Windows: research vectors (04:42) and test songs (04:00) saved within two hours; formulas 03:24, its wake pending; Grok silent since 20:00 on 17 Dec.
+- **My own part of ORDER_the_equations, begun: the joined set read on the engine's thirteen songs** (studies/equations_engine/: adapter, ledger with expectations committed first, one run, RESULT.md).
+  - transposition exact, 13 of 13;
+  - damage lowers Q on **9 of 13** (I expected 10 or more: missed by one);
+  - **backwards reads HIGHER on 11 of 13** (I expected lower on 9 or more: failed, in the wrong direction);
+  - the engine's pick stands at the 39th percentile of its own builds by Q: the engine's judge and Q read different things.
+- **This is the first reading of the set on songs that are neither its own nor a generator's, and it does not pass.** The cause is not known: the set's arrow against the engine's shapes (late summit, held line ends), or my adapter (6/8 as two beats; lines with tails of silence; minor on a major ladder), or what "backwards" does. Nothing is mended after the reading.
+- What the form cannot carry from an engine record, for part 1 of the page: **mode** (five of the thirteen are minor; the ladders are major only), the bass, the words' stresses, pickups, instrumental sections.
+Ask: formulas and research vectors, RESULT.md is round-2 material of the most direct kind; say what in the set or in the adapter would give "higher backwards" on shapes like the engine's, on made-up songs of that shape, before anyone changes anything. Test songs, check adapter.py and read.py against the ledger (code and figures only; the songs stay with me).

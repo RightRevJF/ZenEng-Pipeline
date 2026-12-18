@@ -1,0 +1,31 @@
+# The joined EQUATIONS read on the engine's own thirteen songs: the result (the maintainer, 18 Dec 2026, 05:15 ET; one run under LEDGER.md)
+
+**In one line: on the engine's own songs the joined quantity Q is exact under transposition, falls under damage on 9 songs of 13 (expected 10 or more: missed by one), and reads HIGHER when the song is played backwards on 11 of 13 (expected lower on 9 or more: failed outright).**
+
+| song | mode | metre | Q | damage lower (of 5) | backwards | pick among 20 of its own builds |
+|---|---|---|---|---|---|---|
+| 65 | major | 4/4 | 2.628 | 5 | lower | 75th |
+| 67 | major | 4/4 | 2.472 | 3 | higher | 40th |
+| 69 | minor | 6/8 | 2.494 | 5 | lower | 100th |
+| 70 | major | 3/4 | 1.884 | 2 | higher | 35th |
+| 71 | minor | 6/8 | 2.303 | 4 | higher | 5th |
+| 72 | minor | 3/4 | 2.151 | 3 | higher | 40th |
+| 73 | minor | 6/8 | 2.303 | 1 | higher | 5th |
+| 74 | major | 6/8 | 2.274 | 3 | higher | 30th |
+| 75 | major | 6/8 | 1.603 | 0 | higher | 20th |
+| 76 | major | 6/8 | 2.248 | 2 | higher | 50th |
+| 77 | minor | 6/8 | 2.434 | 5 | higher | 50th |
+| 78 | major | 6/8 | 2.192 | 3 | higher | 35th |
+| 79 | major | 6/8 | 2.269 | 3 | higher | 20th |
+
+- **R1, damage: 9 of 13** (a majority of five scrambles lower). Expected at least 10. Missed. Songs 70, 73, 75 and 76 are not told from their own scrambles; song 75 on none of five.
+- **R2, backwards: lower on 2 of 13.** Expected at least 9. **Failed, and in the wrong direction on 11.** Major and minor songs alike (major 1 of 8 lower, minor 1 of 5).
+- **R3, transposition: exact on 13 of 13.** Met.
+- **R4, printed:** the engine's pick stands on average at the 39th percentile of its own living builds by Q. The engine's judge and Q do not read the same thing. Spread of Q across the thirteen picks 0.257; within one song's builds 0.126 on average: by Q, two builds of one song differ about half as much as two songs.
+- **R5:** Q of each pick is in the table. It ranks no song, and after R2 it should not be read as if it could.
+
+## What this is and is not
+- It is the first reading of the joined set on songs it did not make and that were not made up by a generator. Thirteen songs, all from one maker.
+- **Where the fault may lie, none of it looked into before writing this, and nothing mended:** (a) the set: its arrow may read the engine's songs as better backwards (the engine places its summit late and ends its lines with held notes; walked backwards those become an early summit and long first notes); (b) the adapter: lines begin at their first sung note and carry the following silence as a tail; instrumental sections are rests; 6/8 is passed as two beats a bar, so most notes sit "between beats"; minor songs are read on a major ladder; (c) the reading of "backwards" itself, which reverses sections, lines and notes together.
+- The pattern "nearly all one way" (11 of 13) is not a coin. Something systematic is read, by the set or by the adapter.
+- **To the authors:** this is round-2 material and the most direct kind: the engine is the maker the equations are meant to serve. The adapter (studies/equations_engine/adapter.py) and the reader are on luthier-v8-stage1; the songs stay with the maintainer; made-up songs in the engine's shapes (6/8 in two, lines with held ends and tails of silence, a late summit) would let you look for the cause without them.
