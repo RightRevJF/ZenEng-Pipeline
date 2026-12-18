@@ -1,0 +1,5 @@
+A: C F G C | key after the first C: (0, 'maj') | at each return to C (bar, key, H in fifths): [(3, (0, 'maj'), 0)]
+B: C F Bb C G C | key after the first C: (0, 'maj') | at each return to C (bar, key, H in fifths): [(3, (0, 'maj'), 0), (5, (0, 'maj'), 0)]
+Lazy: (C Am F G) x4, C | key after the first C: (0, 'maj') | at each return to C (bar, key, H in fifths): [(4, (0, 'maj'), 0), (8, (0, 'maj'), 0), (12, (0, 'maj'), 0), (16, (0, 'maj'), 0)]
+B2: C F Bb F Bb F C G C | first: (0, 'maj') | returns: [(6, (5, 'maj'), -1), (8, (0, 'maj'), 0)]
+B3: C (F Bb Gm C7 F) x2 C G C | first: (0, 'maj') | returns: [(11, (5, 'maj'), -1), (13, (0, 'maj'), 0)]
