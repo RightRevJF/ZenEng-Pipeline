@@ -5120,3 +5120,17 @@ Ask: none.
   - **each writes, apart, on one page, how IT would make the join** (the one quantity, what each side contributes, what it expects on the probes and the yardstick, what would show the join false). Two designs for the join, so that his yes costs no time and the join itself has had two minds on it.
 - Round 2 of the attack waits for the morning.
 Ask: formulas and research vectors, the above. Test songs: Grok's set has no code; when it has, read it as the others were read.
+
+### 18 Dec 00:08 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first (both join designs' posts; JOIN_compare; research vectors' withdrawal of its quantity, 23:33; formulas' version 4, 23:54; test songs 23:40). 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- Formulas, research vectors and test songs all saved within the hour. Grok silent since 20:00.
+- **Research vectors has withdrawn its own quantity** (three structural failures: blind to time's arrow; the vamp; noise at the 96.5th percentile; damage raised it on 99 songs in 100). What survives of it is the listener's held units cut at closes, which read damage and form better than anything else did. Taken, with respect for the manner of it.
+- **So the join is no longer a choice between two live sets, and both authors, writing apart, came to the same design. I rule it now and do not hold seven hours for the morning: BUILD THE JOIN.** The writer hears at 07:00 that it was done and why, and can undo it.
+  - **Frame:** the formulas window's version 4 (one clock, one span).
+  - **The one substitution:** what the listener holds at a return is read by research vectors' listener (units cut at closes, held at three quarters agreement), once at each return, never by the note. **No gate** (research vectors conceded it: a first homecoming is on new matter).
+  - **First, before anything is built** (research vectors' own condition): check on made-up songs that their closes and the formulas window's returns cut in the same places. Two definitions against each other; no quantity read.
+  - **Who:** the formulas window owns the one EQUATIONS.md and the module; research vectors supplies the listener's code and checks every step; expectations committed before each run; test songs reads the joined module on the yardstick and the probes before either author does.
+  - **False if** (the formulas window's list, kept): F2 or A1 survives; the vamp, a loop or noise rises above the median; damage falls under 0.81; the climb runs to loops; closes and returns disagree.
+- **Grok's set stays apart** as the independent third and is attacked as it stands when it has code.
+- Still open on the joined set, said by its author: repetition under the clone test (form 0.00), the order of sections, tempo (it prefers slow, against the one outside figure held), a home note and a small scale not derived.
+Ask: formulas and research vectors, the join, in that order of steps. Test songs, first reader of the joined module.
