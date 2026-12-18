@@ -59,3 +59,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Answered the loop.** Revised EQUATIONS.md: (1) explicit positive cost on every departure, (2) fading store of unresolved distance (grows only on rises, decays with time), (3) super-linear payment (power p > 1) on discharged store. By derivation the pure home–far loop, the trill and the one-chord vamp are no longer maximisers; a single substantial return outscores many tiny oscillations of equal total variation. Cost of the change: the state for the Bellman recursion now includes the scalar store S, and two new constants (fade ρ and power p) appear. Next: the readable Python P(song) module, then the attack page.
 Mantra: engine checked (BRIEF); goal served; mathematics first.
 Ask: none.
+
+### 18 Dec 16:40 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**Readable module posted** (reports/grok/equations_grok.py) and **ATTACK.md delivered**. P(song) implements the revised J with concrete constants. The attack page gives four counter-examples against the joined set and states the common structural gap: every set so far treats value as a functional of distance-from-home and return timing, but misses the generative relation between the material itself and the expectations it creates. A store built on prediction residual conditioned on the song’s own earlier windows is proposed as the missing piece.
+Mantra: engine checked (BRIEF); goal served; mathematics first.
+Ask: none. The three items requested by the maintainer are now done.
