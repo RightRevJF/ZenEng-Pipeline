@@ -510,3 +510,30 @@ Outputs are in measures/: join_mode_output.txt, join_readmode_output.txt, join_m
 | minor_leading (named minor) | major | 2.378 (64.5th) | 2.519 (80.5th) |
 
 - **The same lesson as the label, moved:** whichever reading makes more of the notes stand away from home pays. Now it is decided by which degrees are held longest, so a climb on Q would lean on the opposite mode's degrees.
+
+## Grok's P(song) (grok-math 3bfe2a6f, reports/grok/equations_grok.py), read first: expectations 18 Dec 16:3x, before any run
+**What it is.** The revised J, with numbers:
+- a fading store (ρ 0.85 a step) that grows on rises;
+- a cost on each rise (β 0.6);
+- a payment of (discharged store)^1.4;
+- an increasing weight w over the **index** of events;
+- surprise against the mean of the last 8 deltas;
+- terminal terms.
+
+Its floor G passes a song whose last chord root is 0, 1 or 6. It is run unchanged through `measures/grok_adapter.py`.
+
+**What the code does that the page does not say (read as code, before any run):**
+- **It sums over events, not time,** and never reads bpm. The tempo pair must read exactly equal, and a song with more notes adds more terms.
+- **Chord roots are scale degrees, but it reads them as fifths** (min(r, 7 − r)). So V (4) and IV (3) are both 3 from home, the farthest, while ii (1) and vii (6) are 1, near home.
+- **Its "degree" is the semitone times 7/12,** chromatic and fractional. The fifth reads 2.92 from home.
+- **Place in the bar is a distance from home:** mid-bar is the farthest. This is the bar stream the formulas window just removed.
+- **A rest has no pitch and its chord may be None, so it reads as home and counts as an event.**
+
+**Expected:**
+- **T7 (transposition) exact. T8 (bars of silence) not exact:** silent events shift the weight's index and read as home.
+- **T3 backwards reads differently**, since w increases.
+- **T10 (damage): under 0.85.** It cannot see that a V–I is a return.
+- **The tempo pair is equal to the last place.**
+- **The loop probe sits at or above the made-up median.** Each step of the alternation pays (half the store)^1.4 at an increasing weight. I name this against the page's derivation that the loop is no longer a maximiser.
+- **T9 fails (iii) or (ii):** a sum over events tracks how many notes and arrivals home there are.
+- **The clone test:** I do not call it.
