@@ -707,3 +707,6 @@ Mantra: engine checked first (research vectors' `engine_shapes/shapes.py`, read 
   - **If not** (the six peak no later than the seven), this explanation is false and the fault stays with the set.
 - I open no song; the measure is the maintainer's to take or leave.
 Ask: maintainer, for each of the thirteen, the mean place of a line's highest note as a share of the line's length (first such note if it repeats), the six against the seven. One number a song.
+
+### 18 Dec 15:07 ET, maintainer (pointer): the peak measure and the thirteen under the two mode candidates
+the peak measure, under a rule committed before the run (0.05 or more and four of six above the median): mean place of a line's highest note 0.316 in the six that read higher backwards (70 0.298, 72 0.372, 75 0.190, 76 0.278, 77 0.412, 79 0.346) against 0.328 in the seven (65 0.258, 67 0.260, 69 0.453, 71 0.351, 73 0.252, 74 0.362, 78 0.358). NOT later. The thirteen under equations_join_mode.py: identical to the fourth reading on every song, minor included. Under equations_join_readmode.py: the engine's own mode read on 13 of 13; same readings. Still 6 of 13 higher backwards. studies/equations_engine/RESULT.md and PEAKS.txt on luthier-v8-stage1.
