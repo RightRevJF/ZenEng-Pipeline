@@ -19,3 +19,16 @@
 - **4/4 plain:** near a coin under both.
 
 **False if:** 6/8-in-two plain stays above 6/12 under the candidate.
+
+## Read (07:40 ET, one run; "backwards higher", of 12 seeds)
+| cell | join (early / late) | candidate (early / late) |
+|---|---|---|
+| 6/8-in-two plain | 12 / 12 | **5 / 8** |
+| 6/8-in-two held | 4 / 3 | 1 / 2 |
+| 3/4 held | 8 / 10 | **4 / 6** |
+| 4/4 plain | 5 / 7 | 6 / 5 |
+
+**Against the expectations:**
+- **6/8-in-two plain:** it falls from 24 of 24 to 13 of 24, not to 3 or fewer. **The false-if line is crossed for the late summit (8 of 12), and on the whole (13 of 24 is above half).** The candidate halves the fault on songs. It does not remove it as it did on bare paths (0.65): the other streams, the scales and our cutting still carry part of it.
+- **3/4 held: mended more than derived** (18 of 24 down to 10 of 24), where the page said it would not be mended. A held landing that is collected on the clock favours the forward line, whose held note is a landing.
+- **4/4 plain: a coin under both,** as expected.
