@@ -7,22 +7,24 @@ Mantra. 1. Checked first what the engine and my own pages already hold (the pape
 ## Standing, at a glance
 
 - **There is one quantity, Q, and a closed solution of it.** The solution is a field (how far from home the song should stand at every beat), and a song is written to the field. On a bare grid the field the solver builds is within 1% of the best that a blind climb of Q can find, and blind climbs from random starts end below it.
-- **Three results are exact, checked to three figures on bare grids:** the law of shares (how effort divides among the scales), the ceiling Q_max = a(n) × (number of scales)^((2−p)/2), and the count of units to a journey (two and three tie at p = 1.305; four stands 3% under; eight 14% under).
-- **Songs the solver writes** read Q 0.91 to 0.94 against 0.81 (sd 0.05) for the yardstick's random songs, above the random mean on every song; lower when walked backwards on every song; and the yardstick's gross damage lowers them on 97 to 100 in 100 (on random songs: a coin).
+- **Four results are exact, checked to three figures on bare grids:** the law of shares (how effort divides among the scales); the ceiling Q_max = L^(p/2) × a(n) × S^((2−p)/2) for L streams and S scales; the count of units to a journey (two and three tie at p = 1.305; four stands 3% under; eight 14% under); and the breadth law (the streams, tune, chords and rhythm, should leave and return together and alike in size).
+- **Songs the solver writes** read Q 1.63 to 1.74 (sd about 0.2) against 1.20 (sd 0.08) for the yardstick's random songs: five to seven of the random songs' sds above them. Every written song of an order that has a journey of sections is above the random mean (0.82 and 0.93 of them for A A A A and A A B A). They read lower backwards on 0.93 to 1.00, and the yardstick's gross damage lowers 0.95 to 0.97 of them (of random songs: a coin).
 - **What is weak or failed, said first:**
-  - **Repetition is not held by Q.** The clone test reads form at 0.00: a blind climb of Q lets every copy dissolve. In this set repetition is a limit, not a result.
-  - **The order of sections is nearly free.** Among all orders of four to six sections the best and worst differ by about two sds of one order's songs, and at four sections "A A A A" reads highest, which I had named beforehand as a mark against my heard ladder.
+  - **Repetition is not held by Q. It is a limit here, not a result.** I tried to bring it inside as a fifth ladder ("heard": matter sung again stands at home). The ladder failed three checks of its own, each with its expectation written first, and under the clone test it held no copy (form 0.00). **It is withdrawn** (2.6).
+  - **The order of sections is not reached.** Three readings, three different answers; the forms songs use (A A B A; verse, chorus, bridge) are not picked out by any of them (5.2).
   - **A home note, a small scale, and steps are not derived.** They are in the object or the limits.
-  - **The solver's notes are crude.** Its songs reach about three quarters of the bare ceiling, and two of them stand less than half as far apart as two random songs.
+  - **The clone test on Q: CLONE_SUMMARY.** Under the form of an hour before (effort on the sum of the ladders) it was three marks of five, and **a one-note chant of my own building read above random songs with tunes**. Counting effort stream by stream answers the chant (2.6).
+  - **By Q alone the best song is almost never at home.** The field stands away three units in four at every scale; written to it, a song sounded its home chord in 2 bars of 100. A limit (H0, home is known) mends it. Q does not supply that limit.
+  - **The solver's notes are crude:** one chord a bar, a tune that hugs two or three notes. Its songs reach about two thirds of the bare ceiling, do not carry the field's spectrum, and are demonstrations that the equations can be solved to notes, not songs to judge.
   - **Nothing here has been read on a kept song.** I open none. Part 9 says what such a reading would have to show.
 
 ## 0. The set on one page
 
 **Object.** A song S: notes (pitch, length) and rests in lines, lines in sections; a chord and a bass note at every moment; a bar of b beats; a stress on every syllable; a home (a home pitch, a home chord, the bar's first beat).
 
-**Path.** X(t) ≥ 0, the song's distance from its own home at each sounding moment: the sum of its ladders (part 1).
+**Path.** X_ℓ(t) ≥ 0, the song's distance from its own home at each sounding moment in each stream ℓ: harmony, between, tune, bar (part 1).
 
-**Scales.** s = note, bar, line, section. Z_s(i) = [ mean of X over unit i − mean of X over the unit of the next scale that holds i ]₊ . The song holds its sections.
+**Scales.** s = note, bar, line, section. Z_{s,ℓ}(i) = [ mean of X_ℓ over unit i − mean of X_ℓ over the unit of the next scale that holds i ]₊ , and Z_s = Σ_ℓ Z_{s,ℓ}. The song holds its sections.
 
 **Store and return, at each scale.** k(n) = (n + 1)^(−1/2), n counted in that scale's units. Each unit i carries a kept share κ_i, at first 1.
 - Store at a return r: E_s(r) = Σ_{i before r} Z_s(i) · κ_i · k(r − i).
@@ -31,17 +33,18 @@ Mantra. 1. Checked first what the engine and my own pages already hold (the pape
 **The quantity.**
 
     W = Σ_s  u_s · Σ_{returns r at s} ( σ_r E_s(r) )^p          u_s = the length of a unit at scale s
-    C = Σ_s  ∫ Z_s(t)² dt
+    C = Σ_s Σ_ℓ ∫ Z_{s,ℓ}(t)² dt                                 the store takes the streams' sum; effort adds their squares
     Q = (W / T) / (C / T)^(p/2)                                  T = sounding length,   1 < p < 2
 
-**Limits.** The voice's range, steps and breath; what a listener can hold (matter must be heard to be home; a few places in the octave); the bar and the words' stresses; the song ends at home (part 3).
+**Limits.** The voice's range, steps and breath; what a listener can hold (home is known; a kind of section is the same notes each time it is sung; few kinds; a few places in the octave); the bar and the words' stresses (part 3).
 
 **Solution.** With n_s units to a journey at scale s, and J_n the journey of n units (n − 1 away as the mirror of memory, (n−1)^(−1/2) … 2^(−1/2), 1, then one at home; written about its own mean):
 
     Φ(t) = Σ_s A_s · J_{n_s}( the place of t in its unit at scale s ),      A_s² ∝ a(n_s)^(2/(2−p))
-    Q_max = ( Σ_s a(n_s)^(2/(2−p)) )^((2−p)/2)
+    X_ℓ(t) = Φ(t) / L   for every stream ℓ (all leave and return together, alike in size)
+    Q_max = L^(p/2) · ( Σ_s a(n_s)^(2/(2−p)) )^((2−p)/2)
 
-a(n) is what a path of such journeys returns for its effort. The song is any setting of notes, chords and copies, inside the limits, whose path is Φ.
+a(n) is what a path of such journeys returns for its effort. The song is any setting of notes, chords and copies, inside the limits, whose streams follow Φ.
 
 ## 1. The object
 
@@ -52,12 +55,12 @@ A song is, as mathematics:
 | Tune | notes: pitch and length; rests | **tune** ladder: scale steps to the nearer home pitch, 0 to 3 |
 | Harmony | a chord at every moment | **harmony** ladder: the chord's root, in fifths from the home chord, 0 to 5; **between** ladder: 0 if the tune's note is a tone of the chord, 1 if not |
 | Rhythm | where each note begins in its bar | **bar** ladder: 0 on the bar's first beat, 1 on another beat, 2 between beats |
-| Matter | which lines are sung again | **heard** ladder: HEARD × (1 − what memory still holds of the line), not below 0. Held = the sum, over the earlier sections, of the best agreement with a line of that section × k(g), g = how many sections back. Agreement = the share of the line's time on which the earlier line, laid on it from its start, has the same scale degree (half) and the same chord (half) |
+| Matter | which lines and sections are sung again | **Not in the path.** A limit (H1). Tried as a fifth ladder, "heard", and withdrawn (2.6) |
 | Bass | the lowest note at every moment | **Not yet in the path.** Proposed ladder: 0 if the bass sounds the chord's root, 1 another chord tone, 2 otherwise. Unread: the yardstick's songs carry no bass |
 | Words' stresses | a stress on every syllable | **Not yet in the path.** Proposed ladder: 1 where a stressed syllable falls off the beat or an unstressed one takes the bar's first beat. Unread: the yardstick's songs carry no words. Until then it is a limit (part 3) |
 | Its own home | home pitch, home chord, the bar's first beat; the song's own parts (bars, lines, sections) | every ladder is counted from the song's own home; the parts are the scales |
 
-X(t) is the sum of the ladders, in whole steps. **Assumed:** that the ladders add, with steps of equal size; and the rungs themselves (the fifths table, the three rungs of the bar). The first four are MOTION's. The fifth is new and is the weakest (parts 5 and 9).
+Each ladder is a **stream** X_ℓ(t), in whole steps. **Assumed:** that a step is the same size on every ladder; and the rungs themselves (the fifths table, the three rungs of the bar). They are MOTION's. The bass and the stresses, when they come in, are two more streams.
 
 **Time is sounding time.** Rests are not counted, so bars of silence change nothing (yardstick T8, exact), and every ladder is relative, so transposing changes nothing (T7, exact).
 
@@ -81,13 +84,14 @@ A fall is one homecoming however many steps it takes, and pays the share σ = 1 
 
 ### 2.4 The quantity
 
-    Q = (W / T) / (C / T)^(p/2),   W = Σ_s u_s Σ_returns (paid)^p,   C = Σ_s ∫ Z_s² dt
+    Q = (W / T) / (C / T)^(p/2),   W = Σ_s u_s Σ_returns (paid)^p,   C = Σ_s Σ_ℓ ∫ Z_{s,ℓ}² dt
 
-- **Effort** is the square of the distance, summed over time *(assumed, as in MOTION)*.
+- **Effort** is the square of the distance, summed over time *(assumed, as in MOTION)*, **and counted stream by stream**: each stream is its own load, so the squares add over the streams.
+- **The store is one:** it takes in the sum of the streams. The listener holds one sense of how far from home the song stands. *(Assumed, with a consequence that can be checked: returns in several streams at once are worth more than the same returns apart, part 5.)*
 - **Worth** of a return is (what it paid)^p, counted for the length of the unit it is a return of *(assumed: a section's homecoming lasts a section)*.
 - **The ratio** makes Q blind to the size of the whole path: doubling every distance changes nothing. How far a song goes is set by the limits, not by Q. What Q fixes is shape and proportion.
 
-**It is one thing, not a list.** There are no weights. The scales are added because effort adds (the Z_s are one path taken scale by scale) and worth adds (each return is paid once). The division among the scales is not chosen; it is solved (the law of shares, part 5).
+**It is one thing, not a list.** There are no weights. The scales and the streams are added because effort adds (they are one path, taken scale by scale and stream by stream) and worth adds (each return is paid once). The division among the scales and among the streams is not chosen; it is solved (the law of shares and the breadth law, part 5).
 
 ### 2.5 What p must be
 
@@ -113,8 +117,14 @@ The value p = 1.3 is fixed in part 5 by one fact (twos and threes are equally go
 
 - **MOTION's P** (posted 14:40, withdrawn 14:53, replaced by `motion_path.py`): p = 2, doubling blocks, a mean of readings.
 - **First form here** (`code/equations_v1.py`, 18:13): p = 2, blocks of 4 bars, the mean of the scales' readings. My solver's first two fields read below random songs under it; a blind climb showed why (the field put the farthest unit last and the fall in the next journey). Its yardstick reading is kept (part 7).
-- **Second form** (`code/equations.py`, this page): p < 2 by 2.5; one ratio in place of a mean of ratios, so that the shares are solved, not set; the song's own parts in place of blocks; the heard ladder.
-- **The heard ladder's first form** held a line for ever once heard. With it the best order of sections was one long journey of new matter and my expectation of refrains failed (`code/equations_form_output.txt`, kept). The fault was a memory that does not fade, which contradicts 2.3. The second form uses the same k for matter as for everything else. Its own expectation was written first and is scored in part 5.
+- **Second form** (`code/equations.py`, this page): p < 2 by 2.5; one ratio in place of a mean of ratios, so that the shares are solved, not set; the song's own parts in place of blocks.
+- **The heard ladder, tried and withdrawn** (18:30 to 18:55). A fifth ladder: HEARD × (1 − what memory still holds of the line), so that a line sung again stands at home. Its first form held a line for ever once heard; the second let matter fade by the same k as everything else. What it got right: orders of all-new sections read lowest, and A A B A stood 2nd or 3rd of 15. What failed, each against an expectation written first:
+  - one section sung four times read **highest** of all orders of four (`equations_form2_output_heard_*.txt`): the ladder counts newness wearing off as a homecoming;
+  - Q did **not** prefer a change made in every copy to the same change made in one (0.38 of the changes that raise Q; `equations_copies_output.txt`): it gave the climb a new way to be far, by spoiling a copy;
+  - Q did **not** want the home line to be the heard line (0.904 against 0.903 for every line new; `equations_refrain_output.txt`);
+  - and the clone test read form at 0.00 with it (`equations_heard_path_test_output.txt`).
+  The code keeps it behind a switch (HEARD = 0). A failed thing is not re-formed to pass: repetition goes to the limits, and "what is home in matter" is the first gap (part 11).
+- **The streams apart** (19:10). Until then effort was the square of the *sum* of the ladders. Attacking my own set I built a chant: one note over one chord, whose rhythm alone makes the journeys (`code/equations_chant.py`). **It read 0.875 where random songs with tunes and chords read 0.76** (sd 0.05). Q could not tell a song alive in tune, chords and rhythm from one alive in rhythm alone. The answer is in the mathematics, not a patch: effort is counted stream by stream. Then for a given effort the store is greatest when every stream stands equally far, (Σ_ℓ Z_ℓ)² ≤ L·Σ_ℓ Z_ℓ², and the chant (still 0.875) sits four sds *below* random songs (1.20, sd 0.08). The sum form's readings are kept (`code/equations_sum_*.txt`).
 
 ## 3. The limits
 
@@ -125,17 +135,18 @@ Limits bound the search. They are not maximised. A song inside all of them is **
 | V1 | **Range.** The tune's span S ≤ R − w (R one voice's comfortable range; w the arc of the octave a crowd's voice centres cover; one voice has w = 0) | FORMULAS, the range | Read on a bench: not killed, weakly (+9 semitones at the wide end, +1.1 at matched length) |
 | V2 | **Steps, and the turn back.** The voice moves mostly by step; a leap is followed by a turn | FORMULAS L4 | The turn back is derived from V1 alone and sits inside the engine's held band (0.43 to 0.73). Steps: a limit of the voice; my plainest cost for them failed a held figure |
 | V3 | **Breath.** A line is one breath: 2 to 6 seconds, 8 at most | the engine's perception checks | Held by the engine |
-| H1 | **Hearings.** Matter can be home only if it has been heard: what is to return must be sung again as it was, or nearly | FORMULAS L7 (a floor on hearings, 2.5 to 4.5) | A floor only. **Q does not hold it** (clone test, form 0.00), so it stays a limit; the solver keeps it by writing each kind of section once |
+| H0 | **Home is known.** The song stands at home more than anywhere else: the home chord is its commonest chord; what lies below the middle of the field is home | needed by the object itself: a home the song seldom stands at is not the home a listener will hear | **Q does not supply it.** By Q alone the field stands away three units in four at every scale. The solver keeps H0 by setting the field on a ground (part 4). FORMULAS L2 had the same thought as a ceiling on how seldom home may sound |
+| H1 | **Hearings.** A kind of section is the same notes each time it is sung, or nearly; the kinds are few (three at most in the solver); the last section is one already heard | FORMULAS L7 (a floor on hearings, 2.5 to 4.5) | A floor only. **Q does not hold it** (2.6), so it stays a limit; the solver keeps it by writing each kind of section once |
 | H2 | **Places.** Five to seven pitches to the octave | FORMULAS L1 (five if a wrong note loses the thread, seven if only itself) | Derived there given one named cost; unread |
 | H3 | **The song's own matter is small.** 4 to 8 notes can be the song | FORMULAS L8 | Arithmetic; agrees with the spec's hook row |
 | B1 | **Stress.** A stressed syllable takes a beat; the bar's first beat takes a stress | the engine (749.4 to 749.7) | Held by the engine. To become a ladder (part 1) |
 | B2 | **The line of words** is the unit of the line scale | the object | By definition |
-| E1 | **The end.** The song ends at home at every scale at once | derived, not assumed: a store not paid by the end is lost (part 5) | Follows from Q |
+| E1 | **The end.** The last note is the home pitch on the home chord | follows from Q at the scales of note, bar and line (a store not paid by the end is lost) | Kept by the solver. At the scale of sections it is not always what Q's own best levels give (5.2) |
 
 **The identity floors, given back whole and named, and why they are not limits here:**
 - **`whole_floor`** (a song's join reads above every one of 20 copies of itself with the pitches shuffled inside each line). Read by judging research: its B was killed (random-pitch copies passed 15 of 28), its D not killed (own lines belong more than foreign). By its build a scrambled song passes once in 21, so it cannot meet "every song". **Left out.**
 - **`whole_any`** (whole if it passes on any of three streams). Failed: it cannot tell a song from itself with the tune destroyed. **Left out.**
-- **The join, "own and bound"** (IDENTITY). Standing: a reading of matter, not a margin; pushed, it is a recipe of form (lemma 8.10). **Its place here is taken by the heard ladder:** the song's own matter, sung again, is the home of that ladder.
+- **The join, "own and bound"** (IDENTITY). Standing: a reading of matter, not a margin; pushed, it is a recipe of form (lemma 8.10). **Left out of Q.** The heard ladder was my try at giving it a place inside, and it failed (2.6). H1 is what remains of it here.
 
 **FORMULAS' other laws:** L2 (one origin) is the object's home, assumed here. L3 (two cheapest, three next) is now derived on another ground in part 5; both grounds are named there. L5 (line length from the cost of an end) is a rival ground for "how long". L6, L10, section 8 and its dose form were withdrawn or killed on readings and are **left out**. L9 is suspended and **left out**.
 
@@ -145,14 +156,16 @@ Limits bound the search. They are not maximised. A song inside all of them is **
 
 1. **Choose the lengths.** Units to a journey at each scale: beats to the bar, bars to the line, lines to the section, and the number of sections. *Free among near-ties:* two and three are equally good, four 3% under (part 5). The words' lines decide where they can.
 2. **Compute the field** Φ(t) of part 0. Closed form, no search. In the bar the first beat is the home unit (the bar ladder says so); above the bar the last unit is.
-3. **Choose which sections return.** A kind of section is written once and sung again as written (limit H1). The order is free among near-ties (part 5); the last section is one already heard.
-4. **For each bar, the chord:** a chord whose distance in fifths is the bar's share of the field. *Free:* which chord at that distance; and how the distance is split between harmony and tune, since Q reads only their sum.
-5. **For each note, the length:** free (Q reads rhythm only through the bar ladder: on the first beat, on a beat, between beats).
-6. **For each note, the pitch:** by step from the last, inside the range (V1, V2), the scale note whose tune rung plus between rung best gives what is left of the field at that beat. *Free:* above or below home; which of several notes at one distance.
+3. **Choose the order of sections and give each kind its level.** A kind of section is written once and sung again as written (limit H1), so it stands at one level each time: how far its chords and tune sit from home. The levels are solved at the scale of sections (`best_levels`: the choice of 0, 1 or 2 steps for each kind that reads highest there, sized by the law of shares). The order itself is not reached by these equations (5.2); the writer or the words choose it.
+4. **Set the field on its ground** (limit H0): what lies below the field's middle is home; what lies above is spread over the room the streams have.
+5. **Share the field among the streams** (the breadth law): every stream moves with the field, each in proportion to its room, so that all leave and return together.
+6. **For each bar, the chord:** one whose distance in fifths is harmony's share. *Free:* which chord at that distance.
+   **For each beat, the rhythm:** where the bar stream's share is high a note begins between the beats and is held over the next beat; where it is low the note begins on the beat and is held. *So the equations say when to push off the beat and when to land on it.*
+   **For each note, the pitch:** by step from the last, inside the range (V1, V2), the scale note whose distance from home and whose fit to the chord are nearest the tune's and the between stream's shares. *Free:* above or below home; which of several notes at one distance.
 7. **End at home** (E1): last note the home pitch, last chord the home chord.
 8. **Read Q** and its shares by scale against the ceiling and the law of shares. A scale whose share is far from the law's is the place to mend.
 
-Not yet in the solver: the bass, the words' stresses (the engine's own limits must hold them meanwhile), a level of its own for each kind of section, and copies of lines inside a section.
+Not yet in the solver: the bass and the words' stresses as streams (the engine's own limits must hold them meanwhile), and copies of lines inside a section.
 
 **Checks that the solver solves the quantity** (`code/equations_checks.py`, `code/equations.py`):
 
@@ -162,22 +175,27 @@ Not yet in the solver: the bass, the words' stresses (the engine's own limits mu
 | Three blind climbs of Q from random starts, 20,000 steps each | 1.117, 1.126, 1.121. **Below the field** |
 | A blind climb starting from the field | 1.180: **1% above it**, and the same shape |
 | Law of shares for that grid | 0.28, 0.28, 0.28, 0.155; ceiling 1.179 |
-| Songs written to the field (4 beats, 4 bars, 4 lines; 40 of each order) | Q 0.921 (A B A B C B), 0.940 (A A B A), 0.914 (A B C D E F), sd about 0.02 |
-| The yardstick generator's random songs (60) | Q 0.813, sd 0.047 |
-| Written songs above the random mean | 1.00 of them, every order |
-| Written songs lower when walked backwards | 1.00 of them (they fall to about 0.80) |
-| The yardstick's gross damage lowers Q | on 0.97 to 1.00 of written songs; on 0.47 to 0.57 of random songs |
-| Lines shuffled inside sections lowers Q | on 1.00 of written songs |
-| **Sections shuffled lowers Q** | **on 0.57 of written songs: near a coin** |
-| The field against the written notes, beat by beat, one section, 20 songs | correlation 0.80 (sd 0.03) |
+| The yardstick generator's random songs (60) | Q 1.199, sd 0.076 |
+| Songs written to the field (4 beats, 4 bars, 4 lines; 40 of each order) | Q 1.736 (A B C A), 1.693 (A B A B C B), 1.693 (A B A B), 1.648 (A A B A), 1.626 (A A A A); sd 0.17 to 0.28. That is 5.6 to 7.0 of the random songs' sds above them |
+| Written songs above the random mean | 1.00 for A B C A, A B A B, A B A B C B; 0.93 for A A B A; 0.82 for A A A A |
+| Written songs lower when walked backwards | 0.93 to 1.00 of them |
+| The yardstick's gross damage (pitch, length, chord, all three) lowers Q | on 0.95 to 0.97 of written songs; on 0.45 to 0.55 of random songs |
+| Lines shuffled inside sections lowers Q | on 0.95 of written songs |
+| **Sections shuffled lowers Q** | **on 0.70 of written songs** |
+| The home chord sounds | in 0.23 to 0.44 of the bars (before H0: 0.02) |
+| What H0 costs | nothing here: with the ground at the field's lowest point (no H0) written songs of the same build read 1.45; with it at the middle 1.67. On the solver's coarse rungs the ground gives the top of the field more of the rungs. Not checked on finer rungs |
+| The field on its ground against the written notes, beat by beat, one section, 20 songs | correlation 0.91 (sd 0.03) |
+| Shares of effort in one written song (note, bar, line, section) | 0.30, 0.33, 0.19, 0.18; the law says 0.28, 0.28, 0.28, 0.155 |
+| **The spectrum of written songs' paths** | **slope −0.22 (sd 0.28); random songs' −0.14 (sd 0.33); the field's −0.85.** The written notes do not carry the field's spectrum |
+| One written song, as notes (A B A B) | section A: three lines on ii ii ii and a bar turning home (I, V or IV), the tune going D E E E… with pushes off the beat and a held note at each line's end; a fourth line IV V IV I. Section B the same shape a level lower (IV IV IV I), its last line I I I I on the held home note. **Dull:** a tune of two or three notes beside home. It follows the field and nothing else |
 
-**What the checks say.** The field is the solution of Q on the grid. The notes realise it only roughly: 0.92 to 0.94 where the bare ceiling for those lengths is about 1.2. The loss is in step 4 to 6 (coarse rungs, one chord a bar). The solver has no hold on the order of sections beyond H1.
+**What the checks say.** The field is the solution of Q on the grid. The notes realise it roughly: about 1.7 where the bare ceiling for four such streams in step is about 2.6. The loss is in step 6 (coarse rungs, one chord a bar, a timid tune), and the spectrum says the same. The hold on the order of sections is weak (0.70). **These written songs show that the equations can be solved down to notes. They are not songs to judge:** the engine's own writers, with real chords and a real tune inside the same field, are the test (proof of worth 2).
 
 ## 5. What follows from them
 
 Marks: **Derived** (follows from Q, and checked by number), **Derived given** (follows from Q once one named thing is granted), **Assumed** (put in), **Not reached**.
 
-### 5.1 Three exact results
+### 5.1 Four exact results
 
 **(a) The law of shares.** Let scale s return a_s for its effort, and x_s be its share of the song's effort. Then Q = Σ_s a_s x_s^(p/2), and since p/2 < 1 the best division is
 
@@ -198,6 +216,8 @@ The last step of effort is worth the same at every scale. Like journeys get equa
 
 **Two and three tie at p = 1.305.** There four stands at 0.972 of them, five 0.941, six 0.913, eight 0.864. At p = 1.2 threes would be 7% under twos; at p = 1.4 twos would be 7% under threes and fours.
 
+**(d) The breadth law.** With effort counted stream by stream and one store, (Σ_ℓ Z_ℓ)² ≤ L·Σ_ℓ Z_ℓ², with equality when every stream stands equally far. So **the streams should leave together, stand alike in size, and return together**, and then Q_max gains the factor L^(p/2). *Checked on a bare grid (part H):* one stream 1.225; two in step 1.922 (law: 1.922); three 2.501 (2.501); four 3.016 (3.016). Two streams with one four times the other: 1.574. Two alike with the second late by a beat, a bar, a line: 1.630, 1.691, 1.694. **Two streams that divide the work, one carrying beats and bars and the other lines and sections: 1.225, no better than one stream.**
+
 ### 5.2 The large facts
 
 | Fact | Mark | How |
@@ -208,18 +228,20 @@ The last step of effort is worth the same at every scale. Like journeys get equa
 | **A small scale** | **Not reached.** | Limit H2 (FORMULAS L1). A pointer only: a journey of n units uses n levels of distance, and n is 2 to 4 |
 | **Short phrases** | **Derived.** | The same law at the scale of bars: a line is the journey of 2 to 4 bars. That it is also one breath (V3) is a second ground, not used |
 | **In pairs** | **Derived given** p = 1.3. | Two is one of the two best counts. FORMULAS L3 reached two on another ground (the cost of a count); the two grounds do not depend on each other |
-| **Repetition** | **Not reached.** A limit (H1). | For: when whole sections are written alike, orders in which a section returns read above all-new orders (below). Against, and decisive: a blind climb of Q lets every copy dissolve (clone test, form 0.00) |
+| **Repetition** | **Not reached.** A limit (H1). | Q is blind to whether matter has been heard. The one try at bringing it inside failed and is withdrawn (2.6) |
 | **Steps and the turn back** | **Not reached** by Q. | Limits V1, V2. The turn back follows from the range (FORMULAS L4). MOTION's Derivation 6 got a late top from a cost on speed; that cost is not in Q |
-| **A refrain that differs from its verse** | **Not reached.** | At four and five sections one kind sung throughout reads highest; only at six do two kinds read above one (0.921 against 0.907). What the difference is (higher, longer notes) is untouched |
+| **A refrain that differs from its verse** | **Reached in one thing only.** | Under H1 a kind has one level, and Q then wants more than one kind: one section sung throughout has no journey of sections and reads lowest of all orders of four and five (0.956 against 1.03). And the section that is come home to is the one that stands nearest home in chords and tune, which agrees with a figure the engine holds (the chorus ends on the home note 49% against the verse's 31%, Window 123). Which order, how many kinds, and what else differs: not reached |
 
-**The order of sections, as Q reads it** (`code/equations_form2.py`: every order of 4, 5 and 6 sections, 8 songs each written by the solver, ranked by mean Q; `…_output.txt` with four-bar lines, `…_two_bar_lines.txt` as first run).
+**The order of sections: three readings, none of which picks out the forms songs use.** Each had its expectation committed before its run; the files keep them.
 
-My expectations, committed before the run, and what came:
-- *Orders with a returning section stand above all-new orders.* **Met:** A B C D is last or next to last of 15; A B C D E F is 202 of 203 (two-bar lines), 148 of 203 (four-bar lines).
-- *A A B A and A B A B C B in the top quarter.* **Met for A A B A** (2 of 15; 3 of 15). **A B A B C B: met once** (34 of 203), **missed once** (55 of 203).
-- *The differences are small, about one sd from best to worst.* **One to two and a half sds** (0.04 from best to worst at four sections, where one order's songs spread by 0.02 to 0.03). Q says little about the order.
-- *A A A A at the top would be a mark against the heard ladder as built.* **It is at the top at four sections** (and last of 203 at six). The mark stands against the ladder.
-- Not foreseen: with four-bar lines the best orders at every length **begin A A** (the first thing said twice at once). With two-bar lines they do so at four and five sections, not at six. I draw nothing from it yet.
+| Reading | What stood highest | A A B A | A B A B C B | My expectation |
+|---|---|---|---|---|
+| **1. With the heard ladder** (withdrawn). Whole songs written by the solver, every order of 4 to 6 sections, 8 songs each (`equations_form2_output_heard_*.txt`) | one section sung throughout, at four and five sections | 2nd and 3rd of 15 | 34th and 55th of 203 | "returning orders above all-new": met. "A A A A on top would be a mark against the ladder": it was on top |
+| **2. Levels only, bare** (`equations_form3.py`): each kind at one level, at most three kinds, the last section heard before; the sections read against the song | one long journey: several sections away, the opening one back at the end (A B B A, A B C B A) | 7th of 10 | 78th of 106 | "long journeys best, verse-chorus-bridge in the lower half": met |
+| **2b. The same, with the scale between held** (sections in twos or threes, the groups against the song) | orders such as A B C C, A B A C C, A B B A C C | 9th of 10 | **9th of 106**, with the chorus lowest | "A A B A and A B A B C B in the top quarter": met for the second, **missed for the first**. "The lowest kind is the one most sung": **not so** |
+| **3. Whole songs again, heard ladder withdrawn, levels written** (`equations_form2_output.txt`) | A B C A, A B B A, A A B B; A B C C A | 14th of 15 | 75th of 203 | "follows reading 2; A A A A lowest; A A B A in the lower half": met. "A B A B C B in the lower half": **missed** (upper half). "All-new no worse than the rest": met at four, **missed** at six |
+
+What can be said: **Q wants a journey of sections and does not much care which.** One section sung throughout is the worst order of four and of five. Beyond that the spread among orders is a few sds and its top is taken by orders songs seldom use. **A A B A reads low in every reading without the heard ladder**: by levels it is one short journey. That is a fact against the set as it stands.
 
 ### 5.3 The path facts
 
@@ -231,17 +253,18 @@ My expectations, committed before the run, and what came:
 | **The top comes late** | **Derived.** | In every journey the farthest unit is the last one away, just before the return, because the store fades and the last is remembered best. For a song of 4 to 6 sections the farthest section is the last but one, centred at 0.63 to 0.75 of the song. The engine holds 0.65 to 0.85 (749.17) from other grounds. An even arch at every scale reads 0.85 of the best |
 | **Each rise above the last** | **Derived**, by nesting only. | Inside a line each bar's journey stands higher than the one before, because the line's own journey is rising under them; then the home bar. Research vectors found the same in checking MOTION |
 | **The return** | **Derived.** | It is sudden and whole: one unit, at the mean's far side. A fall is one homecoming however many steps it takes. Returns at several scales fall together at the big joins, and all of them at the end |
-| **Its worth** | **Derived.** | (What the store pays)^p, p = 1.3. Each scale that carries a journey adds an equal part; the whole grows as (number of scales)^0.35 |
+| **The cadence: every stream home at once** | **Derived.** | By the breadth law (5.1d) the tune, the chord and the bar should come home in the same moment: the same returns a beat apart read 15% lower. And a song should be alive in every stream at every scale: dividing the scales among the streams gains nothing |
+| **Its worth** | **Derived.** | (What the store pays)^p, p = 1.3. Each scale that carries a journey adds an equal part; the whole grows as (number of scales)^0.35 × (number of streams)^0.65 |
 | **Time's arrow** | **Derived.** | The field walked backwards reads 0.68 of itself. Written songs read lower backwards on every one |
-| **The spectrum** | **Derived, but it tells nothing.** | Equal effort at every scale gives the path a spectrum near 1/f (slope −0.85 for the field), the form Voss and Clarke found in music. But the yardstick's random songs read −0.76 on the same path, so this fact cannot tell these equations from none |
+| **The spectrum** | **Derived for the field; not carried by the solver's notes.** | Equal effort at every scale gives the field a spectrum near 1/f (slope −0.85 by octave bands), the form Voss and Clarke found in music. The yardstick's random songs read −0.14 (sd 0.33); **songs the solver writes −0.22 (sd 0.28)**: no nearer. A reading for kept songs (part 9) |
 
 ## 6. What a great song is, by these equations, as against a merely sound one
 
 **A sound song** stays inside the limits of part 3: it can be sung, held, and scanned.
 
-**A great song is one in which every scale of it, from the beat to the whole, makes a journey of its own; the journeys are alike in size; each rises to its farthest point just before its return; and the returns fall together.** Q is how nearly a song does this, and Q ranks any two songs.
+**A great song is one in which every scale of it, from the beat to the whole, makes a journey of its own, in every stream at once (tune, chords, rhythm); the journeys are alike in size; each rises to its farthest point just before its return; and the returns fall together.** Q is how nearly a song does this, and Q ranks any two songs.
 
-It has a closed form at the top: **Q_max = a(n) · S^((2−p)/2)**, S the number of scales that carry a journey. So greatness, here, is **depth**: how many scales are alive at once, times how well each journey is made. One scale alive gives 0.76; two, 0.96; three, 1.11; four, 1.23.
+It has a closed form at the top: **Q_max = L^(p/2) · a(n) · S^((2−p)/2)**, S the number of scales that carry a journey and L the number of streams that carry it together. So greatness, here, is **depth and breadth**: how many scales are alive at once, in how many streams at once, times how well each journey is made. In one stream, one scale alive gives 0.76; two, 0.96; three, 1.11; four, 1.23. Each further stream in step multiplies it: two streams by 1.57, three by 2.04, four by 2.46.
 
 What is lost by what, on a bare grid of four scales (`equations_checks.py` part D):
 
@@ -258,7 +281,7 @@ What is lost by what, on a bare grid of four scales (`equations_checks.py` part 
 | Journeys inside the bar only, nothing above | 0.745 | 0.61 |
 | The same values in a random order of beats | 0.718 | 0.59 |
 
-On songs: random within the yardstick's generator 0.81; written to the field 0.92 to 0.94; the bare ceiling for those lengths about 1.2.
+The table is for one stream; the streams' table is 5.1d. On songs: random within the yardstick's generator 1.20; written to the field 1.63 to 1.74; the bare ceiling for four such streams in step about 2.6.
 
 **Five questions this puts to a printed score,** in the order of what they cost:
 1. Is there a journey at every scale: inside the bar, across the line, across the section, across the song? (A scale with none: a tenth lost each. Only one alive: four tenths.)
@@ -266,33 +289,39 @@ On songs: random within the yardstick's generator 0.81; written to the field 0.9
 3. Does each journey rise to its farthest point just before it comes home, or does it peak in the middle? (An arch: a sixth lost.)
 4. Are the journeys alike in size, or does one scale shout? (A tenth.)
 5. Do the homecomings fall together at the big joins and at the end?
+6. Is every stream alive: do the tune, the chords and the rhythm leave together and land together, or does one of them do the travelling while the others stay home? (One stream of three doing it all: half lost.)
 
 **What greatness is not, by these equations:** not more repetition, not more surprise, not a farther reach. Q is blind to the size of the whole, and repetition is a limit.
+
+**What this leaves out, and I think wrongly:** which matter it is. Two songs with the same path read the same, whatever their tunes. If greatness lives also in the matter itself (IDENTITY's question), these equations do not see it.
 
 ## 7. Why it is not a recipe
 
 **How many songs solve it.** The field is one, once the lengths are chosen. The songs are not:
-- **Q is blind** to: which chord stands at a given distance; how distance is split between harmony and tune; which of the notes at a given distance is sung, above home or below; every length of note, but for whether it begins on the first beat, a beat, or between; the key; the tempo; the words; which matter it is that returns.
-- **Near-ties are free:** two, three or four units to a journey at each scale; the order of sections.
-- A count: at least two pitches and three lengths are open at nearly every note, so a song of 200 notes has more than 6^200 solutions of one field.
+- **Q is blind** to: which chord stands at a given distance; which of the notes at a given distance is sung, above home or below; the lengths of notes, but for whether each begins on the first beat, a beat, or between; the key; the tempo; the words; which matter it is that returns.
+- **Near-ties are free:** two, three or four units to a journey at each scale. The order of sections is free because Q barely reads it.
+- A count: at least two pitches are open at nearly every note, so a song of 200 notes has more than 2^200 solutions of one field.
 
 **What keeps two solutions apart** is everything in that list. The equations fix when the song is far and when it is home; they do not fix where "far" is.
 
-**The clone test, on Q** (test songs' yardstick, `code/equations_path_test_output.txt`; expectations written first, in `code/equations.py`):
+**The clone test and the path yardstick, on Q** (test songs' yardstick; `code/equations_path_test_output.txt`; expectations written first, in `code/equations.py`):
 
-| Mark | First form | Second form (this page) | Expected, second form |
-|---|---|---|---|
-| T1 to T6 read differently | 0.48, 0.48, 0.62, 0.70, 0.59, 0.34 | 0.36, 0.41, 0.59, 0.80, 0.69, 0.44 | all differ: **met**. "T2 larger than before": **wrong** |
-| T7, T8 exact | exact | exact | **met** |
-| T9 not a count of returns | met; R² 0.05 | met; R² 0.21 | "met, R² above 0.05": **met** |
-| T10 gross damage lowers, every song | 0.46: **failed** | 0.47: **failed** | "fails near a coin": **as expected**. On songs the solver writes it is 0.97 to 1.00 (part 4) |
-| T11 clone test | four marks of five | **four marks of five** | "four of five": **met** |
-| …no collapse; no single attractor; many maxima; no template | all four met | all four met (with length held, the side mark on templates is missed: two of five at 0.34, 0.40) | |
-| …no part collapses | form 0.03: **failed** | **form 0.00: failed.** Chord motion 0.71, section order 0.87, the rest 0.85 to 1.05 | "form fails but above 0.2": **wrong. The heard ladder held no copy under a climb** |
+| Mark | First form (`equations_v1`) | With the heard ladder (withdrawn) | **This page** | Expected for this page |
+|---|---|---|---|---|
+| T1 to T6 read differently (median change, in sds) | 0.48, 0.48, 0.62, 0.70, 0.59, 0.34 | 0.36, 0.41, 0.59, 0.80, 0.69, 0.44 | **0.37, 0.43, 0.60, 0.96, 0.86, 0.52: all met** | "all differ, 0.3 to 0.7": met; harmony moves it more than I said |
+| T7, T8 exact | exact | exact | **exact** | met |
+| T9 not a count of returns | met; R² 0.05 | met; R² 0.21 | **met; R² 0.054** | "back near 0.05": met |
+| T10 gross damage lowers, every song | 0.46: failed | 0.47: failed | **0.53: failed** | "fails near a coin": as expected. On songs the solver writes it is 1.00 (part 4) |
+| T11 clone test | four marks of five | four of five | **three marks of five** | "four of five": **wrong** |
+| …1 no collapse; 2 no single attractor; 5 no template | met | met | **met** (with length held, the side mark on templates is missed: three of five at 0.33 to 0.43) | |
+| …3 many maxima | met | met | **missed, narrowly:** half the seeds' ends stand apart (0.525), but the ten best stand 0.259 apart where 0.267 is asked | |
+| …4 no part collapses | form 0.03: failed | form 0.00: failed | **form 0.05: failed.** Chord motion 0.68, section order 0.74, the rest 0.88 to 1.16 | "form fails near 0": as expected. Nothing in Q holds a copy |
 
-**The solver's own songs, set against each other:** two of one order stand 0.05 to 0.16 apart by the yardstick's shape, where two random songs stand 0.26. Part by part (written / random): intervals 0.12 / 0.30, duration ratios 0.16 / 0.25, contours 0.35 / 0.39, chord motion 0.10 / 0.28. **They are not clones, and they are more alike than they should be.** The narrowness is the solver's (one chord a bar, one way of taking steps), not the field's.
+**So the check of part 7 is not passed: three marks of five.** A blind climb of Q does not collapse onto one song, has no single attractor and follows no template; but its ten best ends are a little closer than asked, and it dissolves every copy. The second of these is the limit H1 doing work Q does not do. The first I did not foresee.
 
-**Leaning lightly** (the lesson of 16 Dec). The solver does not climb Q. It writes once to the field and stops. A blind climb of Q ends lower than the field anyway, and dissolves the copies. Q is for reading where a song is thin (step 8), not for squeezing.
+**The solver's own songs, set against each other:** two of one order stand 0.12 to 0.18 apart by the yardstick's shape, where two random songs stand 0.26. Part by part (written / random): intervals 0.15 / 0.30, duration ratios 0.07 / 0.25, contours 0.50 / 0.39, range 0.47 / 0.05, chord motion 0.25 / 0.28, home-chord share 0.21 / 0.35. **They are not clones, and they are more alike than they should be.** The narrowness is the solver's (one chord a bar, one way of taking steps), not the field's.
+
+**Leaning lightly** (the lesson of 16 Dec). The solver does not climb Q. It writes once to the field and stops. A blind climb of Q ends lower than the field anyway. Q is for reading where a song is thin (step 8), not for squeezing.
 
 ## 8. Every constant, and where it comes from
 
@@ -302,12 +331,13 @@ On songs: random within the yardstick's generator 0.81; written to the field 0.9
 | Memory's exponent | ½ | **Borrowed**: ACT-R base-level decay (Anderson and Schooler 1991; Anderson and Lebiere 1998) |
 | Memory's offset | one unit of the scale read | **Borrowed** with it; "of the scale read" is **assumed** (2.3) |
 | Effort as the square of distance | 2 | **Assumed** (MOTION) |
+| Effort adds over the streams by squares; the store takes their sum | | **Assumed**, with the reason of 2.4 and the checkable consequence of 5.1d |
+| The streams' room | harmony 4, between 1, tune 3, bar 2 steps | The rungs' own ranges (harmony's fifth rung unused by the solver) |
 | Worth counted for the unit's length | u_s | **Assumed** (2.4). Without it the largest scales would carry almost none of Q |
-| HEARD, how far unheard matter stands | 3 steps | **Assumed**: as far as the tune's farthest note. With it the four scales of a written song carry near-equal effort (0.30, 0.24, 0.18, 0.28). Not fitted, and not secure |
-| Agreement of two lines | degree half, chord half | **Assumed** |
+| HEARD (withdrawn) | 0; was 3 steps | The heard ladder's size. Off (2.6) |
 | The rungs: fifths table 0 to 5; tune 0 to 3; bar 0, 1, 2; between 0, 1 | whole steps | **Assumed** (MOTION); the fifths table follows the usual circle |
 | Units to a journey | 2, 3 or 4 | **Derived** (5.1c). The solver's default is 4 at each scale (four beats, four-bar lines, four lines). Note: the code reads four fixed scales, and so reads a journey of two 19% under a journey of four, scale for scale; the gain of twos comes only if the scales between are held too (gap 4) |
-| In the solver only, not in Q: harmony's part of a bar's distance 0.45; a step's small cost 0.15; the free draw 0.6; range ±6 scale degrees; one chord a bar | | **Free choices** of the writing, inside the limits. They change which solution is written, not what is maximised |
+| In the solver only, not in Q: the ground at the field's middle (H0); the top given 0.75 of the streams' room; a step's small cost 0.15; the free draw 0.3 on the rungs and 0.5 on the pitch; range ±6 scale degrees; one chord a bar; a kind's level one of 0, 1, 2 | | **Free choices** of the writing, inside the limits. They change which solution is written, not what is maximised |
 
 There is no weight among the scales and none among returns.
 
@@ -323,27 +353,33 @@ On kept songs, which I do not open; each is a reading another window could make 
 6. **The writer's judgment of the printed score.** Songs the engine writes to the field are no better than those it writes now.
 7. **The clone test on written songs.** Songs written to the field, by the engine with its own limits, stand as close as copies.
 
-Already against it, on made-up songs:
-- **Form 0.00 in the clone test.** As a statement about what is maximised, Q is false about repetition. I have moved repetition to the limits; a set that derived it would be the better set.
-- **A A A A highest at four sections.** The heard ladder as built counts the mere fading of newness as a homecoming.
-- **Sections shuffled: a coin.** The scale of the whole song is the one the solver does not yet write.
+8. **The spectrum.** The path of kept songs, read as in part G of the checks, is not nearer the field's slope than random songs' paths are.
 
-What would not show it false: a random song reading high or damage not lowering random songs (they stand at no top of anything); the 1/f spectrum (5.3).
+Already against it, on made-up songs and bare paths:
+- **Repetition is outside Q.** The try at bringing it in failed four ways (2.6). A set that derived repetition would be the better set.
+- **A A B A reads low** by levels (14th of 15; 7th and 9th of 10). If that order is as good as songs' use of it says, Q is missing what makes it good.
+- **The order of sections generally:** Q's favourites (A B C A, A B B A, A B C C A) are not the orders songs favour.
+- **By Q alone the best song is almost never at home.** The field stands away three units in four at every scale, and Q is blind to where the ground lies. Kept songs stand at home a great deal. H0 is a limit I had to add, and Q does not give it.
+- **A song of rhythm alone** read above random songs under the sum form (2.6). Answered by counting effort stream by stream; kept here because the answer was made after the counterexample, and the same kind of blindness may hide elsewhere: **Q still cannot tell two songs apart that have the same paths in every stream.**
+- **The clone test** (part 7).
+- **The solver's notes do not carry the field's spectrum** (−0.22 against −0.85; random −0.14).
+
+What would not show it false: damage not lowering random songs (they stand at no top of anything).
 
 ## 10. What I read and what I borrowed
 
-- **ACT-R** (Anderson and Schooler 1991): memory's power-law fading with exponent ½. Used as k, for the store and for heard matter alike.
+- **ACT-R** (Anderson and Schooler 1991): memory's power-law fading with exponent ½. Used as k, for the store.
 - **Lerdahl, Tonal Pitch Space (2001); Lerdahl and Krumhansl (2007):** tension has a part inherited from the event above in a tree. Parallel to "home is where the larger journey stands". Not their formula; no tree is built.
 - **Farbood (2012):** tension as trends read inside a moving window of attention and memory. Parallel to a store that fills and fades. Not used as a formula.
 - **Chunking** (Miller 1956; Cowan 2001): a finished unit is held as one thing. Used in 2.3. Cowan's "about four" is a rival ground for 2 to 4 units to a journey; I did not use it, and note that the two grounds agree.
-- **Voss and Clarke (1975, 1978):** 1/f spectra in music. Used only as a check that fails to discriminate (5.3).
+- **Voss and Clarke (1975, 1978):** 1/f spectra in music. The field has that form by the law of shares; used as a check (5.3, part 9).
 - **A variational principle needs** a functional, admissible paths, and a constraint that keeps the maximum finite. Here: W, the paths inside the limits, and effort C. The Cauchy-Schwarz step that makes the mirror of memory the best single journey is MOTION's Derivation 1. The law of shares is the first-order condition of Σ a_s x_s^(p/2) on Σ x_s = 1.
 
 ## 11. The gaps, in the order I would take them
 
-1. **Repetition inside the quantity.** The heard ladder is the wrong shape: it pays for newness wearing off. What is needed is a home in matter that a climb cannot dissolve.
-2. **The scale of the whole song.** A level for each kind of section, so that the sections' journey is written, not left to the order.
-3. **The notes.** A finer setting of the field (two chords a bar where the field moves; the bass; the stresses), to close the gap between 0.93 and 1.2 and to widen the spread between two solutions.
+1. **What is home in matter.** Repetition, the refrain, and why A A B A is good are one gap. The heard ladder made matter a rung of distance and failed. The next thing to try is not a sixth ladder but a different place for matter: as what the store is a store OF (a return pays only if what returns is known), not as how far away the song stands.
+2. **Home is known, inside the quantity.** H0 is a limit bolted on. If home is what memory holds most (the same k), the ground should come out of Q, and with it how much of a song is spent at home.
+3. **The notes and the streams' rungs.** A finer setting of the field (two chords a bar where the field moves; a tune that travels; the bass and the stresses as streams), on rungs that are alike across streams (now "between" has one step and harmony four). Who leads among the streams (MOTION's Derivation 5) is not in Q: here all streams move in step.
 4. **More scales than four.** If a listener holds the half-bar and the pair of bars, twos gain on fours; the reading holds only bar, line and section.
 
 ## Files
@@ -351,9 +387,11 @@ What would not show it false: a random song reading high or damage not lowering 
 | File | What |
 |---|---|
 | `code/equations.py` | Q (the path, the scales, the account) and the solver (`journey`, `field_grid`, `section_field`, `write`); defines P = Q for the yardstick |
-| `code/equations_checks.py`, `…_output.txt` | A: journey length by p. B: nine paths at one scale. C: blind climbs against the field. D: what lowers Q. E: damage and distance on written songs. F: units to a journey; the ceiling |
-| `code/equations_form.py`, `equations_form2.py`, outputs | the order of sections: first reading (failed expectation, kept), second reading |
+| `code/equations_checks.py`, `…_output.txt` | A: journey length by p. B: nine paths at one scale. C: blind climbs against the field. D: what lowers Q. E: damage and distance on written songs. F: units to a journey; the ceiling. G: the spectrum. H: the streams |
+| `code/equations_form.py`, `equations_form2.py`, `equations_form3.py`, outputs | the order of sections: the readings of 5.2, each with its expectation |
+| `code/equations_copies.py`, `equations_refrain.py`, outputs; `code/equations_heard_*.txt` | the heard ladder's checks and its readings, kept |
 | `code/equations_path_test_output.txt` | test songs' path yardstick and clone test on Q |
+| `code/equations_chant.py`, outputs; `code/equations_sum_*.txt` | the counterexample of rhythm alone, and the readings of the sum form it was found against |
 | `code/equations_v1.py`, `equations_v1_output.txt`, `equations_v1_path_test_output.txt`, `equations_write.py`, `equations_best_field.py` | the first form and its faults, kept as the record |
 | `code/motion_path.py` | MOTION's four ladders, used here |
 | `MOTION.md`, `FORMULAS.md`, `IDENTITY.md` | the pages this grows from and gathers |

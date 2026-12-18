@@ -312,19 +312,31 @@ CAPS = (4.0, 1.0, 3.0, 2.0)       # how far each stream can stand: harmony (fift
 
 
 def share_out(total):
-    """the breadth law, solved: every stream as far as the others, until a stream can go no farther (its cap)."""
-    lo, hi = 0.0, max(CAPS)
-    for _ in range(40):
-        mid = (lo + hi) / 2
-        lo, hi = (mid, hi) if sum(min(c, mid) for c in CAPS) < total else (lo, mid)
-    return [min(c, hi) for c in CAPS]
+    """the breadth law, as far as unlike streams allow: every stream moves with the field, each in proportion to its
+    room (its cap), so that all of them leave and return together."""
+    return [total * c / sum(CAPS) for c in CAPS]
 
 
-def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
+JITTER = 0.3      # the free draw wherever a share falls between two rungs
+GROUND = 0.5      # where the ground lies in the field, as a quantile of the field of a section at the lowest level
+
+
+def grounded(F, base, top, reach=0.75):
+    """LIMIT H0, home is known: what lies below the middle of the field is home (so the song stands at home more
+    than anywhere else, and the home chord is its commonest chord); what lies above is spread over the streams' room.
+    base = the field of a section at the lowest level (it fixes the ground, the same for every kind of section);
+    top = the highest value any section reaches; reach = the share of the streams' room that the top is given.
+    Q does not ask for a ground: the limit does. Without it written songs sound the home chord in 2 bars of 100.
+    On these coarse rungs the ground did not cost Q (1.45 without, 1.67 with; A B A B, 30 songs each)."""
+    g = float(np.quantile(base, GROUND))
+    return np.clip(F - g, 0, None) * (reach * sum(CAPS) / max(top - g, 1e-9))
+
+
+def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0, reach=0.75):
     """order: the kinds of the sections in order, e.g. "ABABCB". A kind is written once and sung again as written
     (limit H1). levels: steps each kind stands above the lowest; if not given, solved by best_levels().
-    At every beat the field is shared out among the four streams (share_out), and each stream is set as near its
-    share as its rungs allow:
+    The field is set on its ground (grounded: limit H0), then at every beat shared out among the four streams
+    (share_out), and each stream is set as near its share as its rungs allow:
       harmony ... one chord a bar, at the bar's mean share in fifths;
       bar ....... the rhythm: where the share is high the notes begin between beats and are held over the beat;
                   where it is low they begin on the beat and are held;
@@ -335,11 +347,12 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
     rng = random.Random(seed)
     levels = best_levels(order) if levels is None else levels
     F = section_field(beats, bars, lines, step)
+    top = max(levels.values()) if levels else 0.0
     made, sections = {}, []
     for kind in order:
         if kind in made:
             sections.append(made[kind]); continue
-        tgt = np.minimum(F + levels.get(kind, 0.0), sum(CAPS))
+        tgt = np.minimum(grounded(F + levels.get(kind, 0.0), F, float(F.max()) + top, reach), sum(CAPS))
         sh = np.array([share_out(float(t)) for t in tgt])          # beat x stream
         lns, chs = [], []
         pitch = rng.choice((0, 2, 4))
@@ -347,11 +360,11 @@ def write(order, seed, levels=None, key=0, beats=4, bars=4, lines=4, step=1.0):
             ln, ch = [], []
             for b in range(bars):
                 o = (l * bars + b) * beats
-                hk = int(min(4, max(0, math.floor(float(sh[o:o + beats, 0].mean()) + rng.random()))))
+                hk = int(min(4, max(0, round(float(sh[o:o + beats, 0].mean()) + rng.uniform(-JITTER, JITTER)))))
                 root = rng.choice(BY_FIFTHS.get(hk, [0]))
                 ch.append((beats, root))
                 # the rhythm, on a grid of half beats: where does a note begin?
-                want_bar = [float(sh[o + k, 3]) + rng.uniform(-0.25, 0.25) for k in range(beats)]
+                want_bar = [float(sh[o + k, 3]) + rng.uniform(-JITTER, JITTER) for k in range(beats)]
                 begins = [False] * (2 * beats)
                 begins[0] = True
                 for k in range(beats):
@@ -396,12 +409,13 @@ if __name__ == "__main__":
     gen = [PT.GEN_H(70_000_000 + i) for i in range(60)]
     gq = np.array([Q(s) for s in gen]); gb = np.array([Q(PT.backwards(s)) for s in gen])
     print(f"Q on 60 songs of the yardstick's generator: mean {gq.mean():.3f}, sd {gq.std():.3f};  the same songs backwards {gb.mean():.3f}")
-    for order in ("ABABCB", "AABA", "ABCDEF", "ABAB", "AAAA"):
+    for order in ("ABABCB", "AABA", "ABCA", "ABAB", "AAAA"):
         songs = [write(order, 1000 + i, key=i % 5) for i in range(40)]
         v = np.array([Q(s) for s in songs]); bk = np.array([Q(PT.backwards(s)) for s in songs])
         d = [PT.DIST_H(PT.SHAPE_H(songs[i]), PT.SHAPE_H(songs[i + 1]))[0] for i in range(0, 40, 2)]
-        print(f"  written by the equations, {' '.join(order):12s}: Q mean {v.mean():.3f} sd {v.std():.3f};  above the generator's mean on {np.mean(v > gq.mean()):.2f};"
-              f"  lower when walked backwards on {np.mean(bk < v):.2f} (mean {bk.mean():.3f});  two songs of one order stand {np.mean(d):.3f} apart")
+        hc = np.mean([np.mean([r == 0 for sec in s["sections"] for c in sec["chords"] for _, r in c]) for s in songs])
+        print(f"  written by the equations, {' '.join(order):12s}: Q mean {v.mean():.3f} sd {v.std():.3f} ({(v.mean() - gq.mean()) / gq.std():+.1f} generator sds);  above the generator's mean on {np.mean(v > gq.mean()):.2f};"
+              f"  lower when walked backwards on {np.mean(bk < v):.2f} (mean {bk.mean():.3f});  two songs of one order stand {np.mean(d):.3f} apart;  the home chord sounds in {hc:.2f} of the bars")
     print(f"  (two generator songs stand {np.mean([PT.DIST_H(PT.SHAPE_H(gen[i]), PT.SHAPE_H(gen[i + 1]))[0] for i in range(0, 40, 2)]):.3f} apart)")
     q, parts = Q(write("ABABCB", 1003), detail=True)
     tw, tc = sum(v[0] for v in parts.values()), sum(v[1] for v in parts.values())

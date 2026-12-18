@@ -1,4 +1,6 @@
 """A counterexample against my own set: a song of rhythm alone (formulas window, 17 Dec 2026).
+Read first under the sum form (equations_chant_output_sum.txt: 0.875, above random songs at 0.76), then under the
+streams-apart form that answers it (equations_chant_output.txt).
 Q reads only the SUM of the ladders. So a chant on the home note over the home chord, whose rhythm alone makes the
 journeys (the bar ladder: 0 on the first beat, 1 on a beat, 2 between beats), should read as high as a song with a
 tune and chords. Built here to see. One note, one chord; 4 beats x 4 bars x 4 lines x 4 sections; each bar takes
@@ -41,5 +43,7 @@ if __name__ == "__main__":
     print(f"The chant (one note, one chord, rhythm alone): Q {q:.3f};  share of the worth " + ", ".join(f"{k} {v[0] / tw:.2f}" for k, v in parts.items())
           + ";  of the effort " + ", ".join(f"{v[1] / tc:.2f}" for v in parts.values()))
     w = [E.Q(E.write("ABAB", 100 + i)) for i in range(20)]
-    print(f"Songs the solver writes (A B A B, 20): Q {np.mean(w):.3f} (sd {np.std(w):.3f}).   The yardstick's random songs: about 0.76 (sd 0.05).")
+    import sys; sys.path.append("/tmp/yard"); import path_test as PT
+    g = [E.Q(PT.GEN_H(70_000_000 + i)) for i in range(60)]
+    print(f"Songs the solver writes (A B A B, 20): Q {np.mean(w):.3f} (sd {np.std(w):.3f}).   The yardstick's random songs: {np.mean(g):.3f} (sd {np.std(g):.3f}).")
     print("first line of the chant, note lengths: " + " | ".join(" ".join(str(d) for d, _ in s["sections"][0]["lines"][0][i:j]) for i, j in ((0, 99),)))

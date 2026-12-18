@@ -53,15 +53,15 @@ D. What lowers Q, on a bare grid of 4 beats x 4 bars x 4 lines x 4 sections (Q; 
    0.811  0.66   the same values, the bars in a random order
 
 E. Songs the solver writes (40), against the yardstick generator's songs (40):
-   the yardstick's gross damage to pitch                lowers Q on 1.00 of the written songs, 0.35 of the generator's
-   the yardstick's gross damage to length               lowers Q on 1.00 of the written songs, 0.45 of the generator's
-   the yardstick's gross damage to chord                lowers Q on 1.00 of the written songs, 0.57 of the generator's
-   the yardstick's gross damage to pitch+length+chord   lowers Q on 1.00 of the written songs, 0.55 of the generator's
-   sections shuffled                lowers Q on 0.68 of the written songs
-   lines shuffled inside sections   lowers Q on 1.00 of the written songs
+   the yardstick's gross damage to pitch                lowers Q on 0.95 of the written songs, 0.55 of the generator's
+   the yardstick's gross damage to length               lowers Q on 0.95 of the written songs, 0.53 of the generator's
+   the yardstick's gross damage to chord                lowers Q on 0.97 of the written songs, 0.45 of the generator's
+   the yardstick's gross damage to pitch+length+chord   lowers Q on 0.97 of the written songs, 0.45 of the generator's
+   sections shuffled                lowers Q on 0.70 of the written songs
+   lines shuffled inside sections   lowers Q on 0.95 of the written songs
    walked backwards                 lowers Q on 1.00 of the written songs
-   two written songs of one order stand 0.099 apart by the yardstick's shape; two generator songs 0.262
-   part by part (written / generator): intervals 0.15/0.30, duration ratios 0.14/0.25, contours 0.40/0.39, form 0.00/0.24, range 0.19/0.05, notes a bar 0.04/0.14, chord motion 0.06/0.28, home-chord share 0.00/0.35, chords a beat 0.00/0.10, section order 0.00/0.52
+   two written songs of one order stand 0.179 apart by the yardstick's shape; two generator songs 0.262
+   part by part (written / generator): intervals 0.15/0.30, duration ratios 0.07/0.25, contours 0.50/0.39, form 0.11/0.24, range 0.47/0.05, notes a bar 0.02/0.14, chord motion 0.25/0.28, home-chord share 0.21/0.35, chords a beat 0.00/0.10, section order 0.00/0.52
 
 F. a(n) / (ln n)^((2-p)/2): what a journey of n units (n - 1 away, one home) is worth once the number of scales
    that fit a song of given length is counted:
@@ -80,5 +80,14 @@ F. a(n) / (ln n)^((2-p)/2): what a journey of n units (n - 1 away, one home) is 
       n = 64,  2 scales: Q 0.748;   the law of shares says 0.748
 
 G. The slope of the path's spectrum by octave bands (1/f would be -1; white noise 0):
-   the solver's field, 256 beats: -0.85;  written songs' paths: 0.02 (sd 0.13);  the generator's songs: -0.14 (sd 0.33);  white noise: 0.04
-   written notes against the field, beat by beat, one section, 20 songs: correlation 0.89 (sd 0.02)
+   the solver's field, 256 beats: -0.85;  written songs' paths: -0.22 (sd 0.28);  the generator's songs: -0.14 (sd 0.33);  white noise: 0.04
+   written notes against the field on its ground, beat by beat, one section, 20 songs: correlation 0.91 (sd 0.03)
+
+H. The streams, on a bare grid of 256 beats (Q; the breadth law says L^(p/2) x one stream for L streams in step):
+   one stream: 1.225
+   2 streams in step, alike in size: 1.922;  the law says 1.922
+   3 streams in step, alike in size: 2.501;  the law says 2.501
+   4 streams in step, alike in size: 3.016;  the law says 3.016
+   two streams in step, one four times the other: 1.574
+   two streams alike, the second late by one beat: 1.630;  by one bar: 1.691;  by one line: 1.694
+   two streams, one carrying the journeys of beats and bars, the other those of lines and sections: 1.225

@@ -191,7 +191,7 @@ def part_g():
     def beat_path(song):
         on, dur, X, _ = E.path(song)
         out = np.zeros(int(dur.sum()))
-        for o, d, x in zip(on, dur, X):
+        for o, d, x in zip(on, dur, X.sum(1) if X.ndim == 2 else X):          # the sum of the streams
             out[int(o):min(len(out), int(math.ceil(o + d - 1e-9)))] = x
         return out
 
@@ -203,10 +203,30 @@ def part_g():
           f"  the generator's songs: {np.mean(g):.2f} (sd {np.std(g):.2f});  white noise: {np.mean([slope(rng.normal(size=256)) for _ in range(50)]):.2f}")
     cs = []
     F = E.section_field()
+    Fg = E.grounded(F, F, float(F.max()))
     for seed in range(20):
-        cs.append(np.corrcoef(beat_path(E.write("A", 5000 + seed))[:len(F)], F)[0, 1])
-    print(f"   written notes against the field, beat by beat, one section, 20 songs: correlation {np.mean(cs):.2f} (sd {np.std(cs):.2f})")
+        cs.append(np.corrcoef(beat_path(E.write("A", 5000 + seed))[:len(F)], Fg)[0, 1])
+    print(f"   written notes against the field on its ground, beat by beat, one section, 20 songs: correlation {np.mean(cs):.2f} (sd {np.std(cs):.2f})")
+
+
+
+def part_h():
+    """H. The streams: the breadth law on a bare grid (4 x 4 x 4 x 4)."""
+    N = 256
+    on, dur = np.arange(N, dtype=float), np.ones(N)
+    sc = [("bar", np.arange(0, N + 1, 4.0)), ("line", np.arange(0, N + 1, 16.0)), ("section", np.arange(0, N + 1, 64.0))]
+    F = E.field_grid(4, 4, 4, 4)
+    one = E.core(on, dur, F, sc)
+    print("\nH. The streams, on a bare grid of 256 beats (Q; the breadth law says L^(p/2) x one stream for L streams in step):")
+    print(f"   one stream: {one:.3f}")
+    for L in (2, 3, 4):
+        print(f"   {L} streams in step, alike in size: {E.core(on, dur, np.tile(F[:, None] / L, (1, L)), sc):.3f};  the law says {L ** (E.P_WORTH / 2) * one:.3f}")
+    print(f"   two streams in step, one four times the other: {E.core(on, dur, np.column_stack([0.8 * F, 0.2 * F]), sc):.3f}")
+    print("   two streams alike, the second late by one beat: %.3f;  by one bar: %.3f;  by one line: %.3f" % tuple(E.core(on, dur, np.column_stack([F / 2, np.roll(F, k) / 2]), sc) for k in (1, 4, 16)))
+    A = np.tile(E.journey(4, False), 64) + np.repeat(np.tile(E.journey(4), 16), 4)
+    B = np.repeat(np.tile(E.journey(4), 4), 16) + np.repeat(E.journey(4), 64)
+    print(f"   two streams, one carrying the journeys of beats and bars, the other those of lines and sections: {E.core(on, dur, np.column_stack([A, B]), sc):.3f}")
 
 
 if __name__ == "__main__":
-    part_d(); part_e(); part_f(); part_g()
+    part_d(); part_e(); part_f(); part_g(); part_h()
