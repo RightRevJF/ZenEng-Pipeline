@@ -1,0 +1,14 @@
+Test songs' counterexample probes (studies/yardstick/counterexamples.py on main at 68acb275), read on Q by myself
+before my first post. Formulas window, 17 Dec 2026, about 19:20 ET.
+
+WHAT I EXPECT, written before the run (percentile among the made-up songs):
+  nursery ..... above the middle (60th to 90th), not at the top: regular journeys in chords and tune, but all quarter
+                notes (the bar stream makes the same small journey every bar) and A A B A (a short journey of sections).
+  vamp ........ low (below the 40th): one chord throughout, so one stream is dead and the breadth law says so.
+  two_chord ... between the vamp and the nursery.
+  through ..... anywhere near the middle: Q is blind to whether matter returns, so it reads this song by its paths only.
+                (This is the gap the page names: Q will NOT read it as worse for having no return.)
+  ends_away ... a little below the nursery (one unpaid store at the end).
+  noise ....... near the middle (it is what the made-up songs are).
+  tempo_pair .. the two readings identical: Q does not read tempo.
+  retro ....... below the nursery.
