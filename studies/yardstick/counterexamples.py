@@ -30,6 +30,11 @@ whether a plain tune SHOULD score low is the writer's to rule. What each probe a
   nursery_minor  the nursery's degrees on the natural minor scale, "mode": "minor" given. Asks: does a named mode read
                a plain minor tune as the plain major one?
   nursery_minor_unnamed  the same notes with no mode named. Asks what naming the mode is worth.
+  Round 4 (18 Dec 14:5x, written before any reading of them):
+  blues_major  a major blues: I, IV and V, the tune leaning on the flat third and flat seventh (held two beats), the
+               major third passing. Asks: does a mode read from the notes call a major blues minor?
+  minor_leading  a minor tune, "mode": "minor" named, cadencing on its raised seventh (held two beats), the minor third
+               and sixth passing. Asks: does a mode read from the notes call a harmonic-minor tune major?
 """
 import sys, json, copy, random, importlib.util
 import numpy as np
@@ -165,13 +170,30 @@ def in_minor(s, named):
     if named: out["mode"] = "minor"
     return out
 
+def lineM(pairs, chords):
+    return [(d, 60 + KEY + st) for d, st in pairs], chords
+
+def blues_major():
+    a = lineM([(1, 0), (2, 3), (1, 4), (2, 7), (2, 10)], [(4, 0), (4, 0)])
+    b = lineM([(1, 5), (2, 3), (1, 0), (2, 10), (2, 7)], [(4, 3), (4, 0)])
+    c = lineM([(2, 7), (1, 10), (1, 7), (2, 3), (1, 4), (1, 0)], [(4, 4), (4, 0)])
+    return song([("V", [a, b]), ("C", [c, b]), ("V", [copy.deepcopy(a), copy.deepcopy(b)]), ("C", [copy.deepcopy(c), copy.deepcopy(b)])])
+
+def minor_leading():
+    a = lineM([(1, 0), (1, 2), (1, 3), (1, 5), (2, 7), (2, 11)], [(4, 0), (4, 4)])
+    b = lineM([(1, 8), (1, 7), (1, 5), (1, 3), (2, 2), (2, 0)], [(4, 3), (4, 0)])
+    c = lineM([(1, 7), (1, 8), (2, 11), (1, 12), (1, 11), (2, 11)], [(4, 5), (4, 4)])
+    s = song([("V", [a, b]), ("C", [c, b]), ("V", [copy.deepcopy(a), copy.deepcopy(b)]), ("C", [copy.deepcopy(c), copy.deepcopy(b)])])
+    s["mode"] = "minor"; return s
+
 def probes():
     n = nursery()
     return {"nursery": n, "vamp": vamp(), "two_chord": two_chord(), "through": through(), "ends_away": ends_away(),
             "noise": noise(), "tempo_60": {**copy.deepcopy(n), "bpm": 60}, "tempo_180": {**copy.deepcopy(n), "bpm": 180},
             "retro": PT.backwards(n), "waltz": waltz(), "chorus_transposed": chorus_transposed(), "riff_one_note": riff_one_note(),
             "metre_3": metre_pair(3), "metre_4": metre_pair(4),
-            "loop": loop(), "nursery_minor": in_minor(n, True), "nursery_minor_unnamed": in_minor(n, False)}
+            "loop": loop(), "nursery_minor": in_minor(n, True), "nursery_minor_unnamed": in_minor(n, False),
+            "blues_major": blues_major(), "minor_leading": minor_leading()}
 
 def selfcheck():
     ok = True

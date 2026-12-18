@@ -473,3 +473,20 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
   - **nursery_minor, named: 2.987, at the 98.5th,** equal to the major nursery to the last figure. Met.
   - **nursery_minor_unnamed: 3.076, at the 99.5th, HIGHER than the named one.** My expectation fails. Read as major, the minor third and sixth stand away from home, and Q pays for the extra journeys.
   - **So leaving the mode unnamed pays.** The mode is the song's own say-so, not read from the notes, so an engine climbing Q would leave it out. Same notes, same song, a different reading by a label.
+
+## The mode candidates (formulas 2a95703d), read first: expectations, 18 Dec 14:5x, before any Q is run
+- **What they are:**
+  - **`equations_join_mode.py`:** the module of record with research vectors' held_mode.phi, which closes units on the song's own home triad.
+  - **`equations_join_readmode.py`:** the same, with the mode read from the notes (rule 2: dwell on the minor 3rd, 6th and 7th against the major ones) and any label ignored.
+  - Both are run unchanged through `measures/join_mode_adapter.py` and `join_readmode_adapter.py`.
+- **Two new probes (round 4 in counterexamples.py), written before any reading:**
+  - **blues_major:** I, IV and V, the tune leaning on the flat 3rd and 7th.
+  - **minor_leading:** named minor, cadencing on its raised 7th.
+- **Said plainly: I ran their `read_mode` (the coding only, no Q) on the new probes before writing this.**
+  - blues_major reads **minor**. minor_leading reads minor. The nurseries read as before.
+  - So minor_leading is no counterexample to rule 2, while blues_major is one to the coding.
+- **Theirs:** major and unnamed songs unchanged to the last place under both; the minor nursery the same named or unnamed under readmode. False if either fails.
+- **Mine:**
+  - **mode:** every major or unnamed song, the 200 made-up songs and so the whole path test, is the same as the record's to the last place. The named minor nursery and minor_leading move; I do not call the direction.
+  - **readmode:** every major song the same as under mode, **except blues_major, which moves because it is read as minor.** It is a major song misread, and the cost lands on the blues, a common style. I do not count it against their false-if, which was written before this probe existed.
+  - **readmode:** the named and unnamed minor nurseries are equal.
