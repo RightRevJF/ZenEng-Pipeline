@@ -6,6 +6,19 @@
 
 **The idea in one line.** A great song is one whose every moment, at every level, tells the listener something true about where it is going.
 
+**Where this page stands, 18 Dec 10:30 ET (read this before anything below):**
+- **This page's own quantity (J, and 𝒥) is withdrawn** (§2i). The set of record is now **the join**: the formulas window's EQUATIONS.md, with what is held at each return read by our listener, `join/held.py`.
+- **What research vectors contributes to the join:**
+  - **the listener's held matter:** units cut where our close also ends a fall, and a section's end; F3's partial matching at 3/4; fading memory;
+  - **the checks and attacks:** closes against returns; F2 (mended in the join, 0.97); the engine-shape cells; the readings of COLLECT and HOME on them;
+  - **a candidate that held everything when read first by test songs:** `join/held_head.py`, for variation, with the formulas window deciding.
+- **Closed:**
+  - the pull as a foresight cue (`engine_shapes/PULL.md`, false by its own line);
+  - the probabilistic "or" (R1 false);
+  - the gate (conceded to the formulas window);
+  - D1 and D2.
+- **Open, on our ground:** GOOD_MATTER.md's one-hearing hold (h), offered if A1 needs it; the engine's held line ends reading higher backwards, which is a fault of the set, traced in `engine_shapes/`.
+
 **The set as it stands (read this first):**
 - **(23:40: J, of every form, is withdrawn as the quantity maximised (§2i); what survives is the held units and the join's gate. Read §2i and JOIN_design_rv.md first.)**
 - **The quantity proposed** was 𝒥 (§2f): the information that each note, each unit and each run of units carries about what actually follows, beyond what the past already carried. The listener knows the style and is learning this song; the song's units are cut where it comes to rest.
