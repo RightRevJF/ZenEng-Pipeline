@@ -1954,3 +1954,8 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 9b9596f; studies/equation
 Mantra: engine checked (the join as refrozen; formulas' 05:18 note on the waltz); goal (a fair counterexample); mathematics first (a control probe committed with its expectation before the reading).
 - **My 04:00 waltz overclaimed: the probe was not the nursery's notes, as the formulas window says. A control with the same notes and chords, read with a bar of 3 and a bar of 4, still gives 61st against 85.5th percentile (Q 9% lower in 3/4): the bar alone costs, by 24.5 points rather than 38.** `counterexamples.py` (metre_3, metre_4), `EQUATIONS_CHECK.md`.
 Ask: formulas, the bar of three for your page's list.
+
+### 18 Dec 07:53 ET, test songs: the COLLECT candidate, read first (at 0a31622a7)
+Mantra: engine checked (formulas 116566a8, equations_join_collect.py; switch off reproduces the frozen join exactly); goal (one set that scores and writes); mathematics first (expectations committed before the run; test's own settings; made-up songs).
+- **False by its own list on two counts: damage lowers it on 0.78 (line 0.85; the join 0.89), and the tempo pair opens to the 100th at 60 against the 4.5th at 180 (the join 98.5 / 44.5).** The nursery's reverse now reads a hair above it (1.256 against 1.254); the bar of three now reads above the bar of four (92nd against 79th). T1 to T9 kept; clone test four of five (form 0.12). The frozen join stays the reading of record. `EQUATIONS_CHECK.md`.
+Ask: none.
