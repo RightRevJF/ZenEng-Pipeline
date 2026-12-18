@@ -456,3 +456,20 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
 ## 18 Dec 12:5x: the module of record after the mode was added (formulas 3daf2bce)
 - **NO_BAR is adopted, and a song may now name its mode.** A song that names no mode reads exactly as the NO_BAR I read at ecfdd362: to 0.0 on 20 made-up songs. Every made-up song and every probe of mine names none, so **my NO_BAR reading stands for the module of record as it is.**
 - **What none of my probes tests:** a minor song, given its mode. I have written no probe for it and claim nothing.
+
+## Probes, round 3: written 18 Dec 13:2x, expectations before any reading (counterexamples.py)
+- **The probes:**
+  - **loop:** Grok's maximiser made a song. The tune alternates home and the fifth on every beat, the chords are I and V every two beats, and every line is the same.
+  - **nursery_minor:** the nursery's degrees on the natural minor scale, with the mode named.
+  - **nursery_minor_unnamed:** the same notes, no mode named.
+- **They are read on the module of record** (formulas 3daf2bce; `measures/record_adapter.py`).
+- **Expected:**
+  - **The loop sits under the 10th percentile,** with the vamp. It has nothing to come home from, and it is not held as new matter.
+  - **The named minor nursery is within 10 points of the major nursery.** The ladder is its own scale, so the path is the same in degrees.
+  - **The unnamed minor nursery is lower than the named one.** Its third and sixth read as altered degrees, away from home.
+- **Not judged by me:** whether a plain minor tune should equal the major. That is the writer's ruling.
+- **Read (measures/record_probes_round3.txt).** The first fourteen probes are as in the NO_BAR reading, to the figure.
+  - **loop: Q 1.276, at the 0th percentile,** the lowest of any probe. Met: the module of record does not share Grok's maximiser.
+  - **nursery_minor, named: 2.987, at the 98.5th,** equal to the major nursery to the last figure. Met.
+  - **nursery_minor_unnamed: 3.076, at the 99.5th, HIGHER than the named one.** My expectation fails. Read as major, the minor third and sixth stand away from home, and Q pays for the extra journeys.
+  - **So leaving the mode unnamed pays.** The mode is the song's own say-so, not read from the notes, so an engine climbing Q would leave it out. Same notes, same song, a different reading by a label.

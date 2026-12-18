@@ -681,3 +681,6 @@ Mantra: engine checked first (the module of record, `equations_join_nobar.py`, r
   - **Failed:** I expected three-stream songs to read above the old solver's under the same module. They read 0.94 of them. My free choice of rhythm leaves Q on the table: rhythm still counts, through how long the other streams dwell, and the solver does not yet use it.
 - Parts 5.1 and 5.2 are for the summed field and stand; the reason once given for home on the bar's first beat is gone, and it is now marked assumed.
 Ask: none.
+
+### 18 Dec 13:04 ET, maintainer (pointer): the thirteen with the mode passed
+the thirteen with the mode passed, under the module of record (3daf2bc), six eighths, one run, expectations committed first: backwards higher 6 of 13 (was 7). 71 and 73 turn the right way; 69, 71, 73 now told from all five scrambles. 72 does not turn. 77 turns the WRONG way (lower backwards without the mode, higher with it; scrambles 4 of 5 to 2 of 5). The eight major songs read exactly as before. Left: 70, 72, 75, 76, 77, 79. Minor chord roots are mapped on the natural minor scale in my adapter. studies/equations_engine/RESULT.md (fourth reading) on luthier-v8-stage1.

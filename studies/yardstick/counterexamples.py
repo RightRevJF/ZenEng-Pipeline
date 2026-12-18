@@ -24,6 +24,12 @@ whether a plain tune SHOULD score low is the writer's to rule. What each probe a
                to a listener; a measure that compares pitch above home will call it new)
   riff_one_note  one riff in every section, each section changing one note. Asks: does a song of one idea, varied,
                read as a loop (low) or as a song (high)?
+  Round 3 (18 Dec 13:2x, written before any reading of them):
+  loop         Grok's maximiser made a song: the tune alternates home and the fifth on every beat, the chords I and V
+               every two beats, every line the same. Asks: does the home-far loop read low, as it should?
+  nursery_minor  the nursery's degrees on the natural minor scale, "mode": "minor" given. Asks: does a named mode read
+               a plain minor tune as the plain major one?
+  nursery_minor_unnamed  the same notes with no mode named. Asks what naming the mode is worth.
 """
 import sys, json, copy, random, importlib.util
 import numpy as np
@@ -138,12 +144,34 @@ def metre_pair(beats):
         s["sections"].append({"kind": kind, "lines": [copy.deepcopy(x) for x, _ in lines], "chords": [copy.deepcopy(y) for _, y in lines]})
     return s
 
+SCALE_MINOR = [0, 2, 3, 5, 7, 8, 10]
+def loop():
+    l = line([0, 4] * 4, chords=[(2, 0), (2, 4), (2, 0), (2, 4)])
+    return song([("V", [l, copy.deepcopy(l)]), ("C", [copy.deepcopy(l), copy.deepcopy(l)]),
+                 ("V", [copy.deepcopy(l), copy.deepcopy(l)]), ("C", [copy.deepcopy(l), copy.deepcopy(l)])])
+
+def in_minor(s, named):
+    out = copy.deepcopy(s)
+    for sec in out["sections"]:
+        new = []
+        for ln in sec["lines"]:
+            row = []
+            for d, mm in ln:
+                if mm is None: row.append((d, mm)); continue
+                off = mm - 60 - KEY; deg = 7 * (off // 12) + CT.SCALE.index(off % 12)
+                row.append((d, 60 + KEY + 12 * (deg // 7) + SCALE_MINOR[deg % 7]))
+            new.append(row)
+        sec["lines"] = new
+    if named: out["mode"] = "minor"
+    return out
+
 def probes():
     n = nursery()
     return {"nursery": n, "vamp": vamp(), "two_chord": two_chord(), "through": through(), "ends_away": ends_away(),
             "noise": noise(), "tempo_60": {**copy.deepcopy(n), "bpm": 60}, "tempo_180": {**copy.deepcopy(n), "bpm": 180},
             "retro": PT.backwards(n), "waltz": waltz(), "chorus_transposed": chorus_transposed(), "riff_one_note": riff_one_note(),
-            "metre_3": metre_pair(3), "metre_4": metre_pair(4)}
+            "metre_3": metre_pair(3), "metre_4": metre_pair(4),
+            "loop": loop(), "nursery_minor": in_minor(n, True), "nursery_minor_unnamed": in_minor(n, False)}
 
 def selfcheck():
     ok = True

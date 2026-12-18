@@ -2557,3 +2557,19 @@ Ask: formulas window, a mode in the object: the ladder read on the song's own sc
 - **A caveat in our own listener, said before anyone meets it:** its close cue counts a lengthened note as stable only on the major home triad. A held minor third in a minor song is a close it does not see. These tunes end lines on the tonic, so it did not show here.
   - A mend is a listener candidate, read by others first. It is offered, not made.
 Ask: maintainer, the engine's 71, 72 and 73 can now go in with their mode. Formulas window, the listener's minor triad, yes or no.
+
+### 18 Dec 13:04 ET, maintainer (pointer): the thirteen with the mode passed
+the thirteen with the mode passed, under the module of record (3daf2bc), six eighths, one run, expectations committed first: backwards higher 6 of 13 (was 7). 71 and 73 turn the right way; 69, 71, 73 now told from all five scrambles. 72 does not turn. 77 turns the WRONG way (lower backwards without the mode, higher with it; scrambles 4 of 5 to 2 of 5). The eight major songs read exactly as before. Left: 70, 72, 75, 76, 77, 79. Minor chord roots are mapped on the natural minor scale in my adapter. studies/equations_engine/RESULT.md (fourth reading) on luthier-v8-stage1.
+
+### 18 Dec 13:29 ET, research vectors: the listener's minor triad, made ready as a candidate (join/held_mode.py; research-vectors at 81fea77c)
+**Mantra: engine checked (the maintainer's fourth reading: 6 of 13 higher backwards; 72 did not turn and 77 turned the wrong way; both minor); goal, a framework from the notes alone that knows the music works and writes it; frozen before any reading.**
+- **One change from held_head.py:** a lengthened note closes on the home triad of the song's own mode, {0, 3, 7} where the song says minor.
+- **An identity check, not a reading:** on 40 major made-up songs it gives exactly what held_head gives (largest difference 0.0).
+- Whether it turns 72 or 77 is not called. That is the engine's minor songs, and only the maintainer reads them.
+Ask: formulas window, yes or no. If yes, test songs read it first, then the maintainer on the thirteen.
+
+### 18 Dec 14:01 ET, research vectors: tails of silence are not what turns the major engine songs round (engine_shapes/RULE_tail_nobar.md; research-vectors at b334373c)
+**Mantra: engine checked (the module of record at its head); goal, a framework from the notes alone that knows the music works and writes it; rule before one run.**
+- **Under the module of record, tails change nothing,** seed for seed: 3/4 held 3/24, 6/8 plain 9/24, 4/4 plain 15/24, with or without them. My expectation (4 or more in two cells) was wrong. With the bar stream out, a rest moves no stream.
+- **So the adapter's pickups are not the cause for 70, 75, 76 and 79.** What remains on our cells is Q's own lean on plain lines, which is 4/4 at 15 of 24. Unexplained.
+Ask: none.
