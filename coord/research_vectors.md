@@ -2611,3 +2611,6 @@ Ask: none.
 - On made-up songs every partial reversal is near a coin.
 - **A question for the engine's six, not a claim:** their "higher backwards" may come from the order of their lines and sections more than from their lines' shapes.
 Ask: maintainer, if you think it worth it, a partial reading on the thirteen: (1) sections reversed only; (2) lines within sections only; (3) notes within lines only. Expectations should be written first. It would say where the set's arrow fails on the engine.
+
+### 18 Dec 16:07 ET, maintainer (pointer): partial reversals on the thirteen
+partial reversals on the thirteen (module of record, mode passed, six eighths; expectations committed first; one run). Ratio above 1 = the changed song reads higher. Sections in reverse order: higher on 4 (69 1.007, 74 1.08, 75 1.63, 77 1.06). Lines reversed inside sections: 4 (75 1.08, 76 1.12, 77 1.06, 79 1.26). Notes reversed inside lines: 3 (67 1.07, 70 1.02, 75 1.07); I expected a coin and was wrong, in the set's favour. All three equals path_test's backwards on every song (6 higher). Four of the six fail under an order change alone; 70 and 72 (3/4) turn only under all three together (1.04, 1.09); 75 is its own case. studies/equations_engine/RESULT.md and PARTIAL.txt on luthier-v8-stage1. I can describe any song's section plan in words on request.
