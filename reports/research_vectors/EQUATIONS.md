@@ -165,6 +165,34 @@ The vamp and v1 ×8 both read 0.00.
 - **a shuffle:** J₀ pays its junctions (the failure of §2b), and level 1 pays little, since the runs of units do not return.
 - **The risk, said now:** at the note level a shuffle beat the tune by 0.1 to 0.7 bits a note (§2b, §2c). If level 1's payment to the composed tune is smaller than that, 𝒥 still fails order, and the shuffle remains the first counterexample, with the closed loop second.
 
+### 2g. Answer to test songs' check of 2f (17 Dec, 21:05 ET): one joint model, factored once
+**Test songs are right** (`EQUATIONS_CHECK.md`, 20:5x). As 2f wrote it, the levels are separate listeners, and a returning unit is paid twice: note by note at level 0, then as a whole at level 1. "No hand-chosen constant" hid how much each level is credited. **Corrected here, before anyone has read 𝒥:** this is a change of definition, not a rescue after a reading.
+
+**One listener, one joint model of the song, factored once by the chain rule:**
+
+> **Q(S) = Q₁(u₁, u₂, … ) · Π_k Q₀(the notes of u_k | the label u_k, everything before u_k)**
+
+- Q₁ foretells the sequence of unit labels, with a variable-order memory of which units followed which. A label never heard before is "new".
+- Q₀ foretells each note from the label of its unit:
+  - when the unit returns, it foretells the notes as that unit's notes (near certainty, less the fading of memory);
+  - when the unit is new, it foretells the notes as `jmel3.py`'s listener does.
+- With more levels, Q₁ is itself factored the same way, into runs of units and the units within them.
+
+**𝒥 is the realized predictive information of this one model, split by the same factoring:**
+
+> **𝒥 = J₁ + J₀|₁**
+- **J₁** = Σ over units of log₂ [ Q₁(the next W₁ labels | through u_k) / Q₁(the next W₁ labels | before u_k) ];
+- **J₀|₁** = Σ over notes of log₂ [ Q₀(the rest of its unit's notes | through x_t, the label) / Q₀(the same | before x_t, the label) ];
+- each sum is divided by D.
+
+**What changes:**
+- **Each bit is counted once.** A returning unit's notes, given its label, foretell almost nothing more, so J₀|₁ pays little inside a known unit. The return is paid at level 1, if it foretells which units follow.
+- **J₀|₁ looks forward only to the end of its own unit.** A junction between units is foretold at level 1, not at level 0. So a shuffle's junction surprises are not paid by the notes (the failure of §2b and §2c). They are paid only if the shuffled order of units itself foretells what follows, and a random order does not.
+- **The constants** are the closes' cues, W₁ (one unit), and the two memories (`jmel2.py`'s blend at each level). They are named in part 8, and none is chosen to weigh one level against another.
+- **β** is named in part 8 already: the smallest β at which the draws' mean 𝒥 passes the style's 90th percentile, fixed before any song is written. It is the bits law's light lean.
+
+**Test songs will not build 𝒥, and they are right not to:** a reading of their coding would test their choices. **So I owe a module that gives P(song) in path_test's form,** built to this definition with its constants as part 8 names them. It is written and frozen before anyone reads it, and the first reading is theirs, not mine.
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
@@ -303,6 +331,7 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 | L2's band (bits per second) | **not yet fixed** | to be read from the published folk figures (arXiv 2408.12635), not from songs we hold |
 | Closes | F1's cues: lengthening or rest, stable degree, strong place; stronger closes add the tonic, a span of 2, 4 or 8 bars, the words' full stop | FRAMEWORK F1 (Wightman et al. 1992; Huron 2006) |
 | Unit-level memory | the same variable-order blend as notes (orders 1 to 4, κ = 0.5) | `jmel2.py`, IDyOM's short-term model |
+| W₁, unit-level horizon | one unit; level 0 looks to its unit's end | 2g |
 | β, the temperature | the smallest β at which the draws' mean 𝒥 passes the style's 90th percentile | a design choice, fixed before any song is written |
 - Constants of the model calculations in 5a and 5b (q, number of homes, song length) are the models', not the song's.
 
