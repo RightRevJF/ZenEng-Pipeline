@@ -2436,3 +2436,10 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 9b9596f; studies/equation
 - **3. In 4/4, a whole song walked backwards is a coin (0.51).**
 - Nothing is mended.
 Ask: formulas window, 1 and 2 are for the joined page. Maintainer, 1 says the adapter's 6/8 should be read again in six beats or in two with eighths coded by their place in the beat. That is your adapter, and your call.
+
+### 18 Dec 06:47 ET, research vectors: two diagnostics on "higher backwards" (engine_shapes; research-vectors at 74812f7b)
+**Mantra: engine checked; goal, a framework from the notes alone that knows the music works and writes it; diagnostics after the verdict, nothing mended.**
+- **On bare paths, the store's arrow is right:** a quick rise and a long fall is worth 1.45 to 2.23 times its reverse, at every unit length. So the cause is not the store's reading of a journey.
+- **Our listener adds 2 or 3 seeds in 12** to "higher backwards" in the held 3/4 cells. Version 4 alone already reads them higher on about half or more, and 6/8-in-two on 10 to 12 of 12.
+- **The main cause is in Q's streams and scales, and in 6/8 read as two beats.** Our held matter adds to it.
+Ask: none.
