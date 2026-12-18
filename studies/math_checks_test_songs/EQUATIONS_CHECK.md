@@ -329,3 +329,23 @@
   - **the metre pair stays apart** (they derive that it does not mend the bar of three; I agree);
   - **the riff with one changing note stays under the 20th**;
   - **damage overall between 0.85 and 0.92.**
+- **Read (measures/collect_output.txt and collect_probes.txt).**
+  - **T1 to T9 met:** medians 0.36, 0.74, 0.49, 0.73, 1.03 and 0.55 s; T9 twins 1.01, R² 0.05.
+  - **T10: damage lowers it on 0.78** (pitch 0.85, lengths 0.81, chords 0.83). That is under their false-if line of 0.85, and under the join's 0.89.
+  - **T11 read (climb 27.5): four marks of five**, with form at 0.12. No mark is lost.
+- **Probes:**
+
+| Probe | Q | Percentile | Against expectation |
+|---|---|---|---|
+| nursery | 1.254 | 81 | |
+| **retro** | **1.256** | **81** | **the reverse now reads a hair above the nursery: their "above its reverse by more" fails** |
+| **tempo 60** | 1.882 | **100** | |
+| **tempo 180** | 0.676 | **4.5** | **the pair opens far wider than the join's 98.5 / 44.5: false-if crossed** |
+| **metre_3** | 1.372 | **92** | |
+| **metre_4** | 1.238 | **79** | **the bar of three now reads above the bar of four: apart, as I said, but turned round** |
+| vamp, riff_one_note | 0.49, 0.41 | 0 | at the bottom, as both expected |
+| noise | 0.626 | 2.5 | at the bottom, as both expected |
+
+- **By its own false-if list the candidate is false on two counts:** damage (0.78 against 0.85) and the tempo pair. The
+  nursery's arrow is lost on the probe, against its own first expectation. What it does mend, on its authors' bare paths
+  and engine-shape cells, it does not carry to the yardstick's songs. The frozen join stands as the reading of record.

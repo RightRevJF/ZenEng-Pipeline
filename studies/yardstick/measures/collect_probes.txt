@@ -1,0 +1,58 @@
+{
+ "nursery": {
+  "Q": 1.2540657338570764,
+  "percentile_among_made_up": 81.0
+ },
+ "vamp": {
+  "Q": 0.48997364494972,
+  "percentile_among_made_up": 0.0
+ },
+ "two_chord": {
+  "Q": 0.5491687983646439,
+  "percentile_among_made_up": 0.5
+ },
+ "through": {
+  "Q": 1.0604015352679734,
+  "percentile_among_made_up": 52.5
+ },
+ "ends_away": {
+  "Q": 0.8657645517674953,
+  "percentile_among_made_up": 22.0
+ },
+ "noise": {
+  "Q": 0.6259699330740228,
+  "percentile_among_made_up": 2.5
+ },
+ "tempo_60": {
+  "Q": 1.8820678743224892,
+  "percentile_among_made_up": 100.0
+ },
+ "tempo_180": {
+  "Q": 0.6755958160575112,
+  "percentile_among_made_up": 4.5
+ },
+ "retro": {
+  "Q": 1.2558784733456225,
+  "percentile_among_made_up": 81.0
+ },
+ "waltz": {
+  "Q": 0.9237647481370687,
+  "percentile_among_made_up": 28.999999999999996
+ },
+ "chorus_transposed": {
+  "Q": 0.988217796909845,
+  "percentile_among_made_up": 43.0
+ },
+ "riff_one_note": {
+  "Q": 0.4128713348719685,
+  "percentile_among_made_up": 0.0
+ },
+ "metre_3": {
+  "Q": 1.3721738459639226,
+  "percentile_among_made_up": 92.0
+ },
+ "metre_4": {
+  "Q": 1.2378745446150137,
+  "percentile_among_made_up": 79.0
+ }
+}
