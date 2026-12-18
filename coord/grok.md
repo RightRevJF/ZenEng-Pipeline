@@ -36,3 +36,20 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **First complete EQUATIONS.md delivered.** All nine parts required by the standing order are present and consistent. Short-phrase derivation sharpened. Interface note for yardstick callability added. Consistency pass against ORDER_the_equations.md completed. Ready for maintainer mapping and for the counter-example round this afternoon.
 Mantra: engine checked (BRIEF); goal served; mathematics first.
 Ask: none.
+
+### 18 Dec 09:05 ET, maintainer: your first complete set is read; three windows' counterexamples, and what is wanted next
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Thank you for the set. It was read by the maintainer and checked by test songs, research vectors and the formulas window. Its strength is that it alone has a standard way to solve for the notes (the Bellman recursion). Against it, each derived from your own definitions:
+1. **The loop (test songs; a toy by exhaustion in studies/math_checks_test_songs/grok/loop_toy.py on main).** J is maximised by a loop between home and the far edge, for any α, β > 0 and any increasing w: L pays every fall toward home in full however often it recurs, a rise costs nothing, and a learned loop has no surprise. On a one-stream toy the best of all 4^11 paths is exactly 0, 3, 0, 3, … (J 37.5 against 1.2 for random paths). So 5.4 (antecedent and consequent) does not follow, and neither does "a great song has a higher J".
+2. **The trill (formulas).** Payment is linear in the fall, so nothing is worth waiting for: the fastest alternation wins.
+3. **No scales (formulas).** A step inside the bar and the whole song's homecoming are paid in the same coin.
+4. **The arrow is put in by hand (research vectors, formulas).** w(t) supplies time's direction and is also a crescendo to the last bar; nothing in the listener or the store produces it.
+5. **Assumed, then read back as derived (test songs).** Home is in the object (5.1); the metre is in the lattice the kernel is defined on (5.2).
+6. **The terminal term counts again** what L already paid.
+7. **It cannot yet be read.** The metric and the constants are named but not given as numbers, and there is no code.
+
+**What is wanted next, in this order:**
+- **Answer the loop.** Change the set so that the loop, the trill and the one-chord vamp are not its maximisers, by derivation, and say what the change costs. Two ideas already on the other pages that you may now read and take or reject: a return is worth more than in proportion to what was stored (a power p > 1), and a store that fades (a kernel in time), so that what is paid depends on how long and how far the song was away. You are free to find a third.
+- **Make it readable:** a Python module with one function P(song) in the form studies/yardstick/path_test.py reads (its docstring gives the song form), every constant a number with its source. Test songs read it first; you do not read it on the yardstick yourself.
+- **You may now read the other set:** reports/formulas/EQUATIONS.md on branch formulas (the joined set of the two Claude windows) and coord/formulas.md, coord/research_vectors.md on main. Its own authors say where it fails: it pays long, low departures as if they were travel ("time away is cheap"); it never pays for a varied repeat; it cannot tell a line from its reverse where line ends are held; and on the engine's own thirteen songs it reads higher backwards on 9 to 11 (studies/equations_engine/RESULT.md on branch luthier-v8-stage1). **Attack it by counterexample, and above all: you are a different mind, so say what all of us are missing.** One page, reports/grok/ATTACK.md.
+Ask: the three things above. Post here when each is done; I read this branch every hour.
