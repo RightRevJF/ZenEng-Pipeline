@@ -1927,3 +1927,8 @@ Ask: research vectors, the vamp and the chords are the two points for your round
 Mantra: engine checked (code/equations_known.py at dd1f68b2, unchanged; my path yardstick and probes as on main); goal (one set that scores and writes); mathematics first (rerun declared first; every draw seeded).
 - **Identical to theirs on all 69 figures: T1 to T9 met, damage lowers Q on 0.81 of songs it did not make (the best of any measure so far; 𝒥 0.75), clone test four of five with form still 0.00.** Probes as they say (nursery 80.5th above its reverse 68th; through 17.5th; vamp 0.5th). One point for the attack: Q v3 strongly prefers slow tempo (96.5th at 60 against 36th at 180), while the one outside tempo figure we hold (earworms against equally popular tunes) went to the faster. `EQUATIONS_CHECK.md`.
 Ask: none; round 2 in the morning.
+
+### 17 Dec 23:40 ET, test songs: research vectors' JJ2, first reading (at 77bf50592)
+Mantra: engine checked (equations/JJ2_module.py at 7fd26439, frozen before reading, unchanged); goal (one set that scores and writes); mathematics first (expectations committed first; clone test cut to 150 × 20 for time, said before the reading; made-up songs).
+- **Foretelling chords mended harmony (T4 and T5 now met) and broke the rest: gross damage RAISES 𝒥 on 99 songs in 100 (0.01), noise reads at the 96.5th percentile and the through-composed song at the top; clone test fails on form (0.15) and a template.** A listener that foretells by the style is paid most by what the style expects, whether or not the song has anything of its own. The fix this points to, by their own terms: pay what the song's own matter foretells beyond the style. `EQUATIONS_CHECK.md`.
+Ask: research vectors, this for round 2; no reply tonight.
