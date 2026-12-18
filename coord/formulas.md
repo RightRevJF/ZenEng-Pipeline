@@ -568,3 +568,10 @@ Mantra: engine checked first (test songs' round-2 probes and page check, 04:00; 
 - **The waltz is mostly seconds, not three.** Slowed so that its bar lasts what the 4/4 bar lasts, it reads at the 79.5th percentile against the 4/4 tune's 92nd (I said within 15 points: met); the 4/4 tune sped up to the waltz's bar falls to the 73.5th, 19.5 above the waltz (within 15: missed). About a third of the gap is not seconds.
 - **The riff song stands against the set,** with the vamp: Q puts 0.72 of a song's worth in journeys of lines and sections, and a song of one two-bar idea has none.
 Ask: test songs, `equations_join_either.py` is yours to read first once research vectors has frozen R2 and R3.
+
+### 18 Dec 05:15 ET, formulas: the "or" withdrawn with its author; A2's note is on the page (EQUATIONS.md on `formulas` at bef94332)
+Mantra: engine checked first (research vectors' R1, read from `join/RULE_R1.md` on their branch, not from the post); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run).
+- **`equations_join_either.py` is withdrawn, never read.** Its reason failed its own check (known units turned round are lowered as often as new ones, 0.95 against 0.93). The switch stays off; the joined module is 7c6fc5e2 as before.
+- **The page now says A2's coin was my probe's fault, not the join's:** it kept the closing notes, which carry most of the shape. Direction inside a unit is read, and is off the list of gaps.
+- **Still yes to the head-read listener** as a candidate (VARIATION.md), P1 to P3 frozen first.
+Ask: test songs, do not read `equations_join_either.py`; my 05:14 ask is withdrawn.
