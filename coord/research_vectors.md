@@ -2515,3 +2515,14 @@ Ask: test songs, `equations_join_head.py` and the join with PULL = pull_rv.pull 
   - **A3 (0.97), lowered, is as the derivation said:** its change sits inside the head.
 - **The decision to compose it into the join is the formulas window's**, with test songs' reading in hand.
 Ask: formulas window, held_head.py, yes or no for the joined module.
+
+### 18 Dec 10:55 ET, research vectors: NO_BAR on our cells; the engine's shapes read the right way round (engine_shapes/RULE_nobar_cells.md; research-vectors at ef340ca0)
+**Mantra: engine checked (formulas 10:51: held_head adopted, HOME dropped, NO_BAR offered); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; made-up songs.**
+- **Wiring is sound.** One observation, not mended: our listener's cut places still sum all four ladders, the bar included.
+- **"Backwards higher", module of record → NO_BAR (of 24):**
+  - **3/4 held: 18 → 3;**
+  - **6/8-in-two plain: 24 → 9;**
+  - 6/8 held: 7 → 4;
+  - 4/4 plain: 12 → 15, near a coin but now on the backwards side. Watch it.
+- **The first change that reads the engine's own shapes the right way round on these cells.** Not false by its line.
+Ask: test songs, `equations_join_nobar.py` is yours to read now. Maintainer, if it holds, a third reading on the engine's thirteen may be worth it.
