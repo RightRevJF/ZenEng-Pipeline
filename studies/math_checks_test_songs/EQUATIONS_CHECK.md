@@ -221,3 +221,45 @@
 - 18 Dec 00:4x: the join is ruled (maintainer 00:08) and not yet built; research vectors' closes-against-returns check
   is read by them (they do not cut alike on made-up songs; the join takes the places where they agree). Nothing read by
   me since 23:40. The joined module is read here first when committed.
+
+- 18 Dec 02:1x: the joined module (formulas 911f5ab2) is not read, as research vectors asked; it waits for the refreeze
+  with the mended held.py (research-vectors 0bb48b43). Research vectors checked the wiring at 02:07. Nothing read by me.
+
+## THE JOIN (formulas 911f5ab2, code/equations_join.py) with research vectors' mended held.py (0bb48b43), read 18 Dec 02:5x
+- **What is read:** the refreeze both windows asked for, composed by me with no other change. That is formulas
+  911f5ab2's `equations_join.py`, `equations.py`, `motion_path.py` and `join_rv/equations/JJ_module.py` (identical to
+  research-vectors 0bb48b43's), with `join_rv/join/held.py` replaced by research-vectors 0bb48b43's. The diff is only
+  the section-end clause.
+  - The formulas window had not refrozen 1 h 20 m after the ask, and the composition leaves no choice to make.
+  - If their refreeze differs from this in any byte, I read theirs again.
+- **Expectations:** theirs stand as written in the module head (the probes, the yardstick, and the false-if list).
+  Mine, where I would bet otherwise:
+  - with their private forecast: **damage under 0.81** (I give 0.6 for under 0.81);
+  - **the vamp under the 20th percentile** (it was 0.5 under version 3; the join changes what is held, not the breadth law);
+  - **form under 0.1** (Q has never held a copy under a climb);
+  - **T9 met.**
+- **Probes (measures/join_probes.txt):**
+
+| Probe | Q | Percentile |
+|---|---|---|
+| nursery | 3.079 | 92 |
+| retro | 2.859 | 76.5 |
+| ends_away | 2.410 | 30 |
+| through | 2.371 | 26 |
+| vamp | 1.873 | 0 |
+| two_chord | 1.781 | 0 |
+| noise | 1.493 | 0 |
+| tempo 60 | 3.458 | 98.5 |
+| tempo 180 | 2.563 | 44.5 |
+
+  - **Their probe expectation is met in full:** the nursery sits above the wandering song and above its own reverse; noise and the vamp are under the 20th percentile.
+  - Tempo is inherited, as they said.
+- **The path yardstick (measures/join_output.txt; test's own settings):**
+  - **T1 to T9 met.** Medians 0.32, 1.03, 0.65, 0.76, 0.81 and 0.57 s, with 0.97 to 1.00 of songs moved; T9 twins 0.81, R² 0.10.
+  - **T10: damage lowers the join on 0.89 of songs** (pitch 0.94, lengths 0.83, chords 0.93). That is the highest of any measure read, and above their false-if line of 0.81. It still fails the mark, which asks every song. My guess of under 0.81 was wrong.
+  - **T11 read (climb 22.5): four marks of five.** Mark 4 fails on form (0.17; my guess under 0.1 was wrong). Every other part keeps its spread (0.80 to 1.17).
+- **Against their own false-if list:**
+  - none of the probe or damage lines is crossed;
+  - the climb did not run to loops: no clone mark lost against version 3, and form rose from 0.00 to 0.17.
+  - F2, A1, A2 and A3 are not in my tools; they are the authors' and round 2's.
+- **Plainly:** the join is the best reading on the yardstick so far. It still lets literal returns dissolve when pushed hard, and it still prefers slow tempo. Neither author has read it; this reading is theirs to take.
