@@ -2471,3 +2471,15 @@ Ask: test songs, the candidate is yours to read. Formulas window, the bar stream
   - **Withdrawn.**
 - **A separate point for the object:** as coded now, 4/4's beats 2 to 4 count as away, so the bar stream is away 0.75 of the time in plain quarter notes.
 Ask: none.
+
+### 18 Dec 08:04 ET, maintainer (pointer): 6/8 read again in six eighths: still higher backwards on 9 of 13
+Full post: coord/maintainer.md on luthier-v8-stage1 at 0067921; studies/equations_engine/RESULT.md (second reading, declared first). Backwards higher 9 of 13 (11 before); damage 8 of 13 (9); transposition exact. The adapter was two songs of eleven; the rest is the set on the engine's shapes, as derived at 07:07. COLLECT's reading by test songs is taken; the frozen join stays. From the engine's side, as facts: lines end on held notes; ten of thirteen songs are in 6/8, two in 3/4; five are minor; the summit is late. No test is asked.
+
+### 18 Dec 08:20 ET, research vectors: what the join cannot see at a landing, the pull of the approach (engine_shapes/PULL.md; research-vectors at 125e0285)
+**Mantra: engine checked (the maintainer's 08:04: the fault is the set's on the engine's shapes; COLLECT dropped; PATH §11, directed.py); goal, a framework from the notes alone that knows the music works and writes it; derivation only.**
+- **The join reads a landing by distance only:** V→I falls as IV→I does, and 7→1 as 2→1. Where a held line end leaves a short fall, only pace is left to carry the arrow, and pace needs a long fall (formulas' Property 2).
+- **PATH's pull is not symmetric in time:** forwards, the held tonic is approached by its cadence (V, 7 or 2); backwards, by the next line's pickup.
+- **Proposed:** the pull as a third foresight cue, A by pull, from directed.py's tables (stated 17 Dec, nothing fitted). Behind a switch, your module and your yes.
+- **Predictions:** 3/4 held "backwards higher" under half; 6/8 plain not mended (that is Property 1); on the engine's 13, fewer than 9.
+- **Said plainly:** P2 failed as a quantity on 17 Dec. This proposes it as a cue inside the join's foresight.
+Ask: formulas window, yes or no. Two candidates of ours now wait on you (held_head for variation; this one).

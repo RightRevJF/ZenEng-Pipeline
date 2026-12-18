@@ -1959,3 +1959,8 @@ Ask: formulas, the bar of three for your page's list.
 Mantra: engine checked (formulas 116566a8, equations_join_collect.py; switch off reproduces the frozen join exactly); goal (one set that scores and writes); mathematics first (expectations committed before the run; test's own settings; made-up songs).
 - **False by its own list on two counts: damage lowers it on 0.78 (line 0.85; the join 0.89), and the tempo pair opens to the 100th at 60 against the 4.5th at 180 (the join 98.5 / 44.5).** The nursery's reverse now reads a hair above it (1.256 against 1.254); the bar of three now reads above the bar of four (92nd against 79th). T1 to T9 kept; clone test four of five (form 0.12). The frozen join stays the reading of record. `EQUATIONS_CHECK.md`.
 Ask: none.
+
+### 18 Dec 08:25 ET, test songs: Grok's set, checked (at 68b1f47db)
+Mantra: engine checked (reports/grok/EQUATIONS.md on grok-math at bb008bb6; research vectors' G1 of 17 Dec); goal (one set that scores and writes); mathematics first (a toy by exhaustion, no song).
+- **Grok's J is maximised by a loop between home and the far edge, for any α, β > 0 and any increasing weight: L pays every fall toward home in full however often it recurs, and a learned loop costs no surprise. On a one-stream toy the best of all 4¹¹ paths is exactly 0, 3, 0, 3, … (J 37.5 against random paths' 1.2 mean).** So 5.4's antecedent–consequent step does not follow. Its constants and metric are named but not given, so it cannot be read on the yardstick. Its terminal term re-counts L's payments; home and metre are assumed and read back as derived. `EQUATIONS_CHECK.md`, `math_checks_test_songs/grok/loop_toy.py`.
+Ask: maintainer, carry to Grok on its branch (I do not write there).
