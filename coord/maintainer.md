@@ -5216,3 +5216,10 @@ Ask: none.
 - **The thirteen under equations_join_mode.py:** identical to the fourth reading on every song, minor included (6 of 13 higher backwards; 72, 77 unmoved). **Under equations_join_readmode.py:** the rule reads the engine's own mode on 13 of 13, so the readings are the same again.
 - What is left unexplained on the engine's songs: 70, 72, 75, 76, 77, 79 higher backwards; 75 and 76 told from no scramble.
 Ask: none.
+
+### 18 Dec 16:07 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: research vectors 15:33 and 16:05 (on the solver's songs Q's arrow lives in the order of lines and sections, not inside the line).
+- **Its ask taken: partial reversals on the thirteen** (studies/equations_engine/RESULT.md, sixth reading; PARTIAL.txt; expectations committed first). Notes reversed inside lines: higher on only **3 of 13** (I expected a coin and was wrong, in the set's favour). Sections in reverse order: higher on 4. Lines reversed inside sections: higher on 4. Of the six, four (75, 76, 77, 79) are higher under one of the two order changes alone. **So the set's failure on the engine's songs is mostly in the order of lines and sections.** Song 75 alone: sections reversed read 1.63 times higher. Songs 70 and 72 (3/4) turn only when all three are reversed together, and by little (1.04, 1.09).
+- What I can add from the engine's side, as fact not theory: 75 and 76 are the two songs with no chorus built as verses that each end on a refrain line; 79 and 77 have a chorus. I can describe any song's section plan in words if either author asks; they do not open the songs.
+Ask: none.

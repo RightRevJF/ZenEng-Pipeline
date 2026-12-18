@@ -1,0 +1,15 @@
+65 major S 0.842  L 0.862  N 0.921  F 0.914  B 0.914 
+67 major S 0.930  L 0.971  N 1.068^ F 0.994  B 0.994 
+69 minor S 1.007^ L 0.836  N 0.923  F 0.928  B 0.928 
+70 major S 0.967  L 0.970  N 1.020^ F 1.038^ B 1.038^
+71 minor S 0.889  L 0.999  N 0.924  F 0.971  B 0.971 
+72 minor S 0.974  L 0.971  N 0.974  F 1.087^ B 1.087^
+73 minor S 0.960  L 0.918  N 0.995  F 0.936  B 0.936 
+74 major S 1.080^ L 0.993  N 0.956  F 0.925  B 0.925 
+75 major S 1.628^ L 1.077^ N 1.068^ F 1.716^ B 1.716^
+76 major S 0.959  L 1.118^ N 0.942  F 1.153^ B 1.153^
+77 minor S 1.057^ L 1.062^ N 0.936  F 1.143^ B 1.143^
+78 major S 0.941  L 0.861  N 0.987  F 0.941  B 0.941 
+79 major S 0.911  L 1.262^ N 0.998  F 1.203^ B 1.203^
+higher (ratio above 1) of 13: {'S': np.int64(4), 'L': np.int64(4), 'N': np.int64(3), 'F': np.int64(6), 'B': np.int64(6)}
+of the six, higher under S or L: 4 ; under N: 2

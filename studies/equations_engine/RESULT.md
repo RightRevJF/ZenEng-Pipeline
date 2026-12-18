@@ -83,3 +83,16 @@ Difference −0.012; two of the six above the median (0.346). **By my rule (0.05
 
 **5a, `equations_join_mode.py` (the listener closing on the song's own home triad):** every one of the thirteen reads exactly as in the fourth reading, the five minor songs included. Backwards higher 6 of 13 (inside 5 to 7); 72 and 77 unmoved. On the engine's songs this listener changes nothing.
 **5b, `equations_join_readmode.py` (the mode read from the notes):** it reads the engine's own mode on **13 of 13** (expected 11 or more), so every reading equals 5a's. The misreadings test songs found on made-up blues and harmonic-minor tunes do not arise on these thirteen.
+
+## Sixth reading, 18 Dec 16:07 ET: partial reversals on the thirteen (module of record, mode passed, six eighths; expectations committed first; one run)
+Ratio of Q after the change to Q of the song (above 1 = the changed song reads higher). Full print: PARTIAL.txt.
+| Change, alone | Higher, of 13 | Which |
+|---|---|---|
+| (S) sections in reverse order | 4 | 69 (1.007), 74, **75 (1.63)**, 77 |
+| (L) lines reversed inside sections | 4 | 75, 76, 77, **79 (1.26)** |
+| (N) notes reversed inside lines | **3** | 67, 70 (1.02), 75 |
+| All three (equals path_test's backwards on every song) | 6 | 70, 72, 75, 76, 77, 79 |
+- **(N): expected near a coin (5 to 8); came out 3. My expectation was wrong, in the set's favour:** inside the line the set reads the engine's songs the right way round on 10 of 13, unlike the solver's own songs (0.35).
+- **(S) or (L): at least four of the six expected; four came out** (75, 76, 77, 79). So on the engine's songs, as on the solver's, the failure sits mostly in the ORDER of lines and sections, not inside lines.
+- **Song 75 is its own case:** its sections in reverse order read 1.63 times higher, and it is higher under every change. Songs 70 and 72 (both 3/4) are higher under no single change by more than 2%; only all three together turn them (1.04, 1.09).
+- Song 76: lines within sections (1.12). Song 79: lines within sections (1.26). Song 77: both, mildly.
