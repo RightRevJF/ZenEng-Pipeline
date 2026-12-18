@@ -277,7 +277,7 @@ def path(song):
             for d, m in ln:
                 if m is not None:
                     r = next((rr for (a0, a1, rr) in bounds if a0 - 1e-9 <= u < a1 - 1e-9), None)
-                    sig.append((sound - s0, d, _degree(m, song["key"]), r))
+                    sig.append((sound - s0, d, _degree(m, song["key"], song.get("mode")), r))
                     line_of.append(len(sigs))
                     posl.append((clock + u) % b)
                     sound += d

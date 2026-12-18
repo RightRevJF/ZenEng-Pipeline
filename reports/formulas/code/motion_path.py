@@ -39,13 +39,15 @@ import math
 import numpy as np
 
 SCALE = [0, 2, 4, 5, 7, 9, 11]
+SCALE_MINOR = [0, 2, 3, 5, 7, 8, 10]     # 18 Dec: the ladder is read on the song's own scale. A song says "mode": "minor";
+                                         # a raised sixth or seventh then reads as the sixth or seventh degree. No mode: major.
 FIFTHS = {0: 0, 4: 1, 3: 1, 1: 2, 5: 3, 2: 4, 6: 5}
 LADDERS = ("harmony", "between", "tune", "bar")
 
 
-def _degree(m, key):
+def _degree(m, key, mode=None):
     pc = (m - 60 - key) % 12
-    return max(i for i, v in enumerate(SCALE) if v <= pc)
+    return max(i for i, v in enumerate(SCALE_MINOR if mode == "minor" else SCALE) if v <= pc)
 
 
 def ladders(song):
@@ -62,7 +64,7 @@ def ladders(song):
             for d, m in ln:
                 if m is not None:
                     r = next((rr for (a0, a1, rr) in bounds if a0 - 1e-9 <= u < a1 - 1e-9), None)
-                    deg = _degree(m, song["key"])
+                    deg = _degree(m, song["key"], song.get("mode"))
                     pos = (clock + u) % b
                     out.append((sound, d,
                                 FIFTHS.get(r, 0) if r is not None else 0,
