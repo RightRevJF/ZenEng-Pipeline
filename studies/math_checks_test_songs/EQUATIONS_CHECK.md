@@ -81,3 +81,9 @@
   - §4's draw p(S) ∝ Q_style · exp(β D 𝒥) is a sound way to lean lightly (the bits law). β is a constant, and part 8
     should name it.
   - The three forms read under rules (J fails order, Φ fails, U fails a closed loop) are taken as their author read them.
+- **Rerun (measures/formulas_Q_v2_output.txt and _probes.txt): identical to theirs** (probes to the digit; the yardstick
+  to the last place but float rounding in three figures).
+  - T1 to T9 met. **T10 fails, 0.43** (pitch 0.48, lengths 0.35, chords 0.50).
+  - **T11 four marks of five** (climb 47.5); **mark 4 fails on form (0.04)**, chord motion 0.77, the rest 0.83 to 1.22.
+- The set's own list against version 2 stands as it says; the probes it names (nursery barely above its reverse; the
+  wandering song at the 81.5th percentile; the vamp at the bottom) are confirmed.
