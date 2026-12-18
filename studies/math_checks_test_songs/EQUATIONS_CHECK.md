@@ -424,7 +424,7 @@ Outputs are in measures/: join_head_output.txt and join_head_probes.txt; join_pu
   - **The tempo pair keeps its direction, and the nursery stays above its reverse.**
   - **F2 and A1 are within 0.05 of the module of record** (0.93 and 0.68). P1 and P2 are as under the head, within 0.10.
 
-## NO_BAR read first, 18 Dec 11:4x
+## NO_BAR read first, 18 Dec 11:2x
 Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and variation_nobar_output.txt. T11 is not void.
 
 **Not false by any of its own lines.**
