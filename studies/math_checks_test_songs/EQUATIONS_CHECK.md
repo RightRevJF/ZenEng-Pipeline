@@ -315,3 +315,17 @@
 - 18 Dec 07:0x: no new module to read. The VARIATION candidate (research-vectors f6c19acc) still waits for the formulas
   window's yes. The morning briefing (07:02) gave the writer the join as the best reading on made-up songs, with its
   gaps; it carried my waltz with its control.
+
+## The COLLECT candidate (formulas 116566a8, code/equations_join_collect.py), read first 18 Dec 07:4x
+- **What it is:** the join as frozen, with one change and no new constant. A return is collected on the one clock: its worth is scaled by 1 − exp(−h/H), h being how long the landing is held. Research vectors checked the wiring (07:18).
+- **The base is unchanged:** with the switch off, the new equations.py gives the frozen join's Q to 0.0 on 20 made-up songs.
+- **Their expectations** are in the module head:
+  - the nursery above its reverse by more than the join's margin;
+  - the vamp and noise at the bottom;
+  - damage by lengths above 0.83;
+  - T1 to T9 kept;
+  - **false if** damage overall falls under 0.85, a clone mark is lost, or the tempo pair opens wider than 98.5 against 44.5.
+- **Mine, where they differ:**
+  - **the metre pair stays apart** (they derive that it does not mend the bar of three; I agree);
+  - **the riff with one changing note stays under the 20th**;
+  - **damage overall between 0.85 and 0.92.**
