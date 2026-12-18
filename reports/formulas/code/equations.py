@@ -64,6 +64,8 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+LISTENER = None      # the join: a function (song, ladders) -> how well each sounding note's unit is held, 0 to 1,
+                     #    read by research vectors' listener (equations_join.py sets it). None: my own reading (lines).
 KNOWN = 0            # 1: a return is also seen coming when the stretch has been heard before (version 3, on trial;
                      #    equations_known.py switches it on). 0: version 2 exactly.
 HEARD = 0.0          # the heard ladder is WITHDRAWN (it was 3.0); see the note at the top
@@ -246,7 +248,10 @@ def path(song):
             held[g] = max(held.get(g, 0.0), _agree(s, sigs[j]))
         nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
     path.phi = None
-    if KNOWN and len(line_of) == len(ev):                         # how well each line is held: the same memory as everywhere
+    if KNOWN and LISTENER is not None:
+        ph = np.asarray(LISTENER(song, ladders), dtype=float)
+        path.phi = ph if len(ph) == len(ev) else None
+    elif KNOWN and len(line_of) == len(ev):                         # how well each line is held: the same memory as everywhere
         held = []
         for i, s in enumerate(sigs):
             got = {}

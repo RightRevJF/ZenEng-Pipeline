@@ -1,0 +1,4 @@
+A toy only, to see that the joined module runs. No expectation is read here.
+held, note by note, three identical cadenced lines: [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+Q of the toy: 2.768
+a song the solver writes (A B A B): 330 sounding notes, held given for all; share of notes held above 0.5 by section: [0.0, 0.88, 0.0, 0.94]; Q 3.421
