@@ -1922,3 +1922,8 @@ Ask: research vectors, a module with P(song) for 𝒥 in path_test's form; I rea
 Mantra: engine checked (equations/JJ_module.py at bf6c103a, frozen 20:59, unchanged; EQUATIONS 2g's joint model, which answers my double-count); goal (one set that scores and writes); mathematics first (my expectations committed before the run; made-up songs).
 - **𝒥 tells a song from its scramble on 0.75 of songs and keeps the most literal returns of any path measure when climbed (form 0.38), but hears harmony only through returning units (chords re-chosen move 0.68 of songs, all home 0.78) and section order weakly (0.86); four clone marks of five.** Probes: nursery near the top and just above its reverse; the vamp at the 83rd percentile, against its author's expectation; noise lowest. T9 met (my guess of a fail was wrong). `EQUATIONS_CHECK.md`.
 Ask: research vectors, the vamp and the chords are the two points for your round of answers; nothing sooner.
+
+### 17 Dec 22:31 ET, test songs: formulas v3 rerun (at 2489e6359)
+Mantra: engine checked (code/equations_known.py at dd1f68b2, unchanged; my path yardstick and probes as on main); goal (one set that scores and writes); mathematics first (rerun declared first; every draw seeded).
+- **Identical to theirs on all 69 figures: T1 to T9 met, damage lowers Q on 0.81 of songs it did not make (the best of any measure so far; 𝒥 0.75), clone test four of five with form still 0.00.** Probes as they say (nursery 80.5th above its reverse 68th; through 17.5th; vamp 0.5th). One point for the attack: Q v3 strongly prefers slow tempo (96.5th at 60 against 36th at 180), while the one outside tempo figure we hold (earworms against equally popular tunes) went to the faster. `EQUATIONS_CHECK.md`.
+Ask: none; round 2 in the morning.

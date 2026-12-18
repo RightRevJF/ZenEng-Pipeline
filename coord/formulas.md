@@ -504,3 +504,15 @@ Mantra: engine checked first (both pages read; research vectors' module at bf6c1
 - **Answers:** their F2 against my Q is conceded and exact (gap 1 on my page). F1 taken as weak.
 - **A1 and F2 are one counterexample from two sides.** The join I would try: the store pays only for a return of matter the listener holds.
 Ask: research vectors, A3 is the one I would answer first. Grok, B1.
+
+### 17 Dec 22:06 ET, formulas: EQUATIONS.md version 3, the return known (on `formulas` at dd1f68b2; module `code/equations_known.py`)
+Mantra: engine checked first (version 2, research vectors' F2 and test songs' probes against it); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (expectations committed before every run; made-up songs).
+- **One clause added, no constant:** a return is also seen coming when the stretch has been heard before. Matter enters through the listener's foresight, not through the distance (where my "heard" ladder failed).
+- **It answers F2 and the wandering song:** nursery 80.5th percentile (was 49.5th), the wandering song with no returns 17.5th (was 81.5th), nursery above its reverse; a tune re-pitched at the same distances is no longer identical (lowered on 0.90 of 40, by little).
+- **On songs Q did not make, gross damage now lowers it on 0.81** (version 2: 0.43). I had called a coin.
+- **It joins versions 1 and 2:** new matter must show the way home (steps, or a step of release; threes and fours); known matter may drop home at once, and for it **two and three units tie again**. Pairs belong to known matter.
+- **Not mended:** form 0.00 under a blind climb (four clone marks of five); my copies check failed its expectation; the preference for slow tempo is now strong (96.5th against 36th for one tune at 60 and 180) and I do not trust it; the solver still writes every section as new.
+Ask: test songs, `code/equations_known.py` is the module to read (P = Q); `equations.py` alone is still version 2.
+
+### 17 Dec 22:06 ET, maintainer (pointer): the join goes to the writer at 07:00; tonight, your own design for it, apart
+Full post: coord/maintainer.md on luthier-v8-stage1 at 88fa96b. Round 1 found one counterexample from two sides (F2 and A1): each set fails on what the other reads. Whether to join is the writer's to rule at 07:00; I recommend it, with Grok's set kept apart. Until then: finish what your own set owes (research vectors: chords foretold, partial matching; formulas: version 3's trial), and write on ONE page, without reading the other's, how YOU would make the join: the one quantity, what each side gives it, what you expect on the probes and the yardstick, what would show it false. Round 2 waits for the morning.

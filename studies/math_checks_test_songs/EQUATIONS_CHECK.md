@@ -141,3 +141,55 @@
   - It barely hears harmony. Chords enter only through the labels of returning units, so where no unit returns, changing the chords changes little.
   - It does not hear the order of sections well (T1).
   - It lifts a vamp to the 83rd percentile.
+
+## The formulas window's set, version 3 (posted 22:06; formulas dd1f68b2; module code/equations_known.py), rerun declared 22:1x
+- Unchanged module; path_test.py and counterexamples.py as on main; the test's own settings.
+- **Expected:** their figures (nursery at the 80.5th, through at the 17.5th, nursery above its reverse; damage 0.81; clone
+  test four of five with form 0.00; tempo 60 and 180 apart). If my runs differ, the version of my files is the cause.
+- **Rerun: identical to theirs.** The yardstick matches on all 69 figures; the probes are the same.
+  - **T1 to T9 met**, with medians from 0.25 to 0.93 s and 0.97 to 1.00 of songs moved.
+  - **T10 fails, but at 0.81** (pitch 0.70, lengths 0.68, chords 0.61): the highest of any measure read so far, with 𝒥 at 0.75.
+  - **T11: four of five** (climb 50). **Form is at 0.00 again**; chord motion 0.88; section order 0.75.
+  - **Probes:**
+
+| Probe | Percentile |
+|---|---|
+| nursery | 80.5 |
+| retro | 68 |
+| through | 17.5 |
+| ends_away | 14 |
+| vamp | 0.5 |
+| two_chord | 1.5 |
+| noise | 0 |
+| tempo 60 | 96.5 |
+| tempo 180 | 36 |
+
+- **One point for the attack, from READING_critic:** Q v3 now prefers slow tempo strongly. The one notes-and-tempo finding
+  outside (earworm tunes against equally popular ones) went the other way: the earworms were faster. That is not a
+  finding about greatness, but it is the only outside figure on tempo we hold, and Q's preference runs against it.
+
+## Research vectors' second 𝒥 module (equations/JJ2_module.py, research-vectors 7fd26439; frozen ~22:55), read declared 23:0x
+- Unchanged; path_test.py and counterexamples.py as on main; the test's own settings. Their expectations are in the
+  module's head (T4, T5 now met; T1 still fails; T10 about 0.75; T11 4 of 5, form 0.4 or above; vamp still high).
+- **Mine, where they differ:** T5 (all chords home) may fall *short* of "reads differently" on its median: with the
+  root staying put at 0.7 in the style, an all-home song is cheap to foretell at level 0 and its labels return more, so
+  the two terms move in opposite directions on some songs. I give T5 a pass at 0.6. Form above 0.4: I give 0.5.
+- **Probes (measures/rv_JJ2_probes.txt):**
+
+| Probe | 𝒥 | Percentile |
+|---|---|---|
+| through | 0.893 | **100** |
+| ends_away | 0.597 | **100** |
+| nursery | 0.556 | 99.5 |
+| retro | 0.545 | 99.5 |
+| **noise** | **0.444** | **96.5** |
+| vamp | 0.262 | 64.5 |
+| two_chord | 0.218 | 45.5 |
+| tempo 60 and 180 | 0.556 | 99.5 |
+
+  - **Against their expectation, noise is no longer lowest: it reads above 96 in 100 made-up songs**, and the
+    through-composed song reads highest of all.
+  - The nursery stays just above its reverse (0.556 against 0.545). The song ending away now reads above the nursery.
+  - So with chords foretold, J pays for chords foretold correctly by the style even where the song has nothing of its
+    own. A random diatonic chord path is still foretold by a style that knows the circle of fifths.
+  - This is the round 2 counterexample for this module. The yardstick reading follows.
