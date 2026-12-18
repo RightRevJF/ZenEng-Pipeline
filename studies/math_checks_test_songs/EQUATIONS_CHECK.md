@@ -174,3 +174,22 @@
 - **Mine, where they differ:** T5 (all chords home) may fall *short* of "reads differently" on its median: with the
   root staying put at 0.7 in the style, an all-home song is cheap to foretell at level 0 and its labels return more, so
   the two terms move in opposite directions on some songs. I give T5 a pass at 0.6. Form above 0.4: I give 0.5.
+- **Probes (measures/rv_JJ2_probes.txt):**
+
+| Probe | 𝒥 | Percentile |
+|---|---|---|
+| through | 0.893 | **100** |
+| ends_away | 0.597 | **100** |
+| nursery | 0.556 | 99.5 |
+| retro | 0.545 | 99.5 |
+| **noise** | **0.444** | **96.5** |
+| vamp | 0.262 | 64.5 |
+| two_chord | 0.218 | 45.5 |
+| tempo 60 and 180 | 0.556 | 99.5 |
+
+  - **Against their expectation, noise is no longer lowest: it reads above 96 in 100 made-up songs**, and the
+    through-composed song reads highest of all.
+  - The nursery stays just above its reverse (0.556 against 0.545). The song ending away now reads above the nursery.
+  - So with chords foretold, J pays for chords foretold correctly by the style even where the song has nothing of its
+    own. A random diatonic chord path is still foretold by a style that knows the circle of fifths.
+  - This is the round 2 counterexample for this module. The yardstick reading follows.
