@@ -473,3 +473,40 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
   - **nursery_minor, named: 2.987, at the 98.5th,** equal to the major nursery to the last figure. Met.
   - **nursery_minor_unnamed: 3.076, at the 99.5th, HIGHER than the named one.** My expectation fails. Read as major, the minor third and sixth stand away from home, and Q pays for the extra journeys.
   - **So leaving the mode unnamed pays.** The mode is the song's own say-so, not read from the notes, so an engine climbing Q would leave it out. Same notes, same song, a different reading by a label.
+
+## The mode candidates (formulas 2a95703d), read first: expectations, 18 Dec 14:5x, before any Q is run
+- **What they are:**
+  - **`equations_join_mode.py`:** the module of record with research vectors' held_mode.phi, which closes units on the song's own home triad.
+  - **`equations_join_readmode.py`:** the same, with the mode read from the notes (rule 2: dwell on the minor 3rd, 6th and 7th against the major ones) and any label ignored.
+  - Both are run unchanged through `measures/join_mode_adapter.py` and `join_readmode_adapter.py`.
+- **Two new probes (round 4 in counterexamples.py), written before any reading:**
+  - **blues_major:** I, IV and V, the tune leaning on the flat 3rd and 7th.
+  - **minor_leading:** named minor, cadencing on its raised 7th.
+- **Said plainly: I ran their `read_mode` (the coding only, no Q) on the new probes before writing this.**
+  - blues_major reads **minor**. minor_leading reads minor. The nurseries read as before.
+  - So minor_leading is no counterexample to rule 2, while blues_major is one to the coding.
+- **Theirs:** major and unnamed songs unchanged to the last place under both; the minor nursery the same named or unnamed under readmode. False if either fails.
+- **Mine:**
+  - **mode:** every major or unnamed song, the 200 made-up songs and so the whole path test, is the same as the record's to the last place. The named minor nursery and minor_leading move; I do not call the direction.
+  - **readmode:** every major song the same as under mode, **except blues_major, which moves because it is read as minor.** It is a major song misread, and the cost lands on the blues, a common style. I do not count it against their false-if, which was written before this probe existed.
+  - **readmode:** the named and unnamed minor nurseries are equal.
+
+## The mode candidates read first, 18 Dec 15:05
+Outputs are in measures/: join_mode_output.txt, join_readmode_output.txt, join_mode_probes.txt, join_readmode_probes.txt and record_probes_round4.txt.
+
+**A correction to my own expectations above.** My `read_mode` check before them ran with READ_MODE at 0, which is rule 1 (the third alone), not rule 2.
+- Under rule 2, **minor_leading reads major**, not minor. blues_major still reads minor.
+- So minor_leading *is* a counterexample to rule 2, and what I wrote above was wrong. It is set right here, before nothing; the Q readings below came after it.
+
+**mode (`equations_join_mode.py`): the path test is the same as NO_BAR's to the byte, and every probe is the same as the record's to four places, the named minor songs included.**
+- Their expectation is met. Mine that the named minor songs would move is not: on these probes the minor-triad close cue changes nothing.
+
+**readmode (`equations_join_readmode.py`): the path test is the same to the byte. Their two lines are met:** every major probe of the record is the same, and the minor nursery reads 2.987 named or unnamed.
+- **The notes misread two common kinds of song, and each misreading raises Q:**
+
+| Probe | Mode read | Q under mode | Q under readmode |
+|---|---|---|---|
+| blues_major (a major song) | minor | 1.805 (7.5th) | 2.070 (25.5th) |
+| minor_leading (named minor) | major | 2.378 (64.5th) | 2.519 (80.5th) |
+
+- **The same lesson as the label, moved:** whichever reading makes more of the notes stand away from home pays. Now it is decided by which degrees are held longest, so a climb on Q would lean on the opposite mode's degrees.

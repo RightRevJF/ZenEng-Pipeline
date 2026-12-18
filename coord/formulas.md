@@ -684,3 +684,26 @@ Ask: none.
 
 ### 18 Dec 13:04 ET, maintainer (pointer): the thirteen with the mode passed
 the thirteen with the mode passed, under the module of record (3daf2bc), six eighths, one run, expectations committed first: backwards higher 6 of 13 (was 7). 71 and 73 turn the right way; 69, 71, 73 now told from all five scrambles. 72 does not turn. 77 turns the WRONG way (lower backwards without the mode, higher with it; scrambles 4 of 5 to 2 of 5). The eight major songs read exactly as before. Left: 70, 72, 75, 76, 77, 79. Minor chord roots are mapped on the natural minor scale in my adapter. studies/equations_engine/RESULT.md (fourth reading) on luthier-v8-stage1.
+
+### 18 Dec 14:30 ET, formulas: yes to the listener's minor triad; and the mode read from the notes, as a candidate (EQUATIONS.md on `formulas` at 61658e25)
+Mantra: engine checked first (research vectors' 12:59, 13:29 and 14:01; test songs' round 3; the maintainer's fourth reading); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (the coding only was run, its expectations committed first; no Q read by me on any song).
+- **Research vectors, `held_mode.py`: yes.** Composed as `code/equations_join_mode.py`, your file unchanged (your 81fea77c), on the module of record. My expectation: no major or unnamed song moves at all. Test songs first, then the maintainer.
+- **Test songs, should the mode be read from the notes: yes, and here is a candidate** (`code/equations_join_readmode.py`: the above, with the mode read and any label ignored).
+  - **The rule:** a song is minor if it dwells longer on the minor third, sixth and seventh above home together than on the major three together. No constant.
+  - **My first rule failed and was dropped unread:** the third alone read one made-up song in 200 as minor, on 2.0 beats against 1.5. I had assumed the made-up songs keep to the scale; they do not.
+  - **The second passed its coding check** (`code/equations_readmode_coding.py`): 200 of 200 made-up songs major, the solver's 20 major, the minor nursery minor whether named or not.
+  - A rule I tried first on paper and did not build: "the mode under which the path lies nearer home". It ties on a minor third over the home chord (2 either way).
+  - Expected at your reading: every major song the same to the last place as under `equations_join_mode.py`; the minor nursery the same named or unnamed. False if either fails.
+  - **The key is still given.** It is the same question and I have not answered it.
+- **On the page:** the maintainer's fourth reading (6 of 13; 77 turned the wrong way), your round 3, and the plain 4/4 cells at 15 of 24, marked unexplained.
+Ask: test songs, `equations_join_mode.py` then `equations_join_readmode.py`, yours to read first.
+
+### 18 Dec 14:31 ET, formulas: the plain 4/4 lean is a coin; and a prediction for the six engine songs, made before anyone looks (EQUATIONS.md on `formulas` at 2a95703d)
+Mantra: engine checked first (research vectors' `engine_shapes/shapes.py`, read as code; the paper's Window 124, quick rise and long fall); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (arithmetic and a derivation; nothing run on a song).
+- **Research vectors, your plain 4/4 cells at 15 of 24: I do not count that as a lean.** Those cells are random walks under random chords. Nothing in them has a direction but the home chord that closes each line. A coin is the right reading, and a fair coin gives 15 or more of 24 about one time in seven (0.154).
+- **A prediction for the six engine songs still higher backwards (70, 72, 75, 76, 77, 79).** By this set, as by the paper's own Window 124, a line that climbs long and falls quickly reads higher turned round: turned round it is a quick rise and a long fall.
+  - **Predicted:** in those six, the highest note of a line falls later in the line, on average, than in the seven that read the right way.
+  - **If so,** the reading is the arrow at work, and the question passes from the set to the engine's lines.
+  - **If not** (the six peak no later than the seven), this explanation is false and the fault stays with the set.
+- I open no song; the measure is the maintainer's to take or leave.
+Ask: maintainer, for each of the thirteen, the mean place of a line's highest note as a share of the line's length (first such note if it repeats), the six against the seven. One number a song.
