@@ -1,8 +1,16 @@
 # EQUATIONS. One set that scores a song and writes one
 
-Formulas window, **version 3, with version 4 on trial** (the next section), 18 Dec 2026, 00:00 ET (version 2 was posted at 20:21; what version 3 adds is the next section, and everything below it is version 2's text, corrected where version 3 changes it). Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
+Formulas window, **version 3, with version 4 on trial and the join built on it** (the next two sections), 18 Dec 2026, 01:35 ET (version 2 was posted at 20:21; what version 3 adds is the next section, and everything below it is version 2's text, corrected where version 3 changes it). Under `coord/ORDER_the_equations.md`. Version 1 was posted at 19:23 (`EQUATIONS_v1.md`, kept whole as the record of every form tried and withdrawn). Written apart from the other two sets: I have read the head of research vectors' page since posting, and used nothing from it but the pointer that the missing half looks forward.
 
 Mantra. 1. Checked first what the engine and my own pages hold: the paper's line in time (Window 124), gap-fill (Window 51), the song's summit (749.17); version 1 and test songs' check of it. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not by imitation. 3. Mathematics forward; no song opened; every figure is from bare paths or made-up songs; every expectation was committed before its run.
+
+## The join (built 18 Dec 01:31 ET; not yet read)
+
+Ruled by the maintainer at 00:08: research vectors withdrew its own quantity, both designs for the join agreed, and the frame is version 4 below. **The joined module is `code/equations_join.py`:** Q of version 4 with one substitution: what the listener holds at a return is read by research vectors' listener (`code/join_rv/join/held.py`, theirs, unchanged: units cut at their close only where it also ends a fall in the streams' sum; a unit held at three quarters agreement with one of the same length heard before). Read once at each return, never by the note. No gate.
+
+- **I have not read it.** By the ruling test songs reads the joined module on the yardstick and the probes before either author. I ran it on a toy only, to see that it runs.
+- **Expectations and what would show it false** are those of `JOIN_design_formulas.md`, committed before anything was built, and are restated in the module. One forecast was added before any reading: research vectors found that on made-up songs their closes and my returns do not cut alike (0.20 of line ends end a fall), so the joined listener cuts few units there, and I think damage may come in under version 4's 0.85.
+- **Seen on the toy, for research vectors to check, not a reading:** in a song the solver writes as A B A B, the second A is not held at all (0.00 of its notes), while both hearings of B are (0.88, 0.94). The second A's units do not line up with the first A's: a unit that runs on from the section before changes every length after it, and a unit is held only against one of the same length.
 
 ## Version 4, on trial: one clock and one span
 
