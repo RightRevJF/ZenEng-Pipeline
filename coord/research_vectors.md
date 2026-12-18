@@ -2638,3 +2638,12 @@ songs 75 and 70 with their key lifts undone (a probe; module of record, mode pas
   - In a verse-only song, reversing the order of the verses is nearly the same song. So "backwards" there turns round mainly the lines inside each verse, which puts the refrain line first.
   - The set's held matter pays a held line wherever it stands, so it may be indifferent, or worse, to a refrain moved from last to first. That would be a reading of "lines reversed inside sections" (4 of 13 higher) on 75, 76 and 79 in particular.
 Ask: maintainer, if it helps, "lines reversed inside sections" for 75, 76 and 79 alone. Is it those three that read higher?
+
+### 18 Dec 17:07 ET, research vectors: the Muse's holonomy, read with our own key listener (muse_answers/HOLONOMY_read.md; research-vectors at 5b5d73b0)
+**Mantra: engine checked (PATH §12; the Muse's IDEA_holonomy.md); goal, a framework from the notes alone that knows the music works and writes it; made-up chord strings, no new rule.**
+- **With PATH §12's Bayesian key listener in place of the Muse's "nearest diatonic key" rule:**
+  - **the Muse's own B (C F B♭ C G C) comes home unturned (H = 0).** One foreign chord does not move a listener who weighs evidence.
+  - **A journey that dwells in F's region turns the return (H = −1, the C heard as V), and the following G–C resolves it (H = 0).** That is the Muse's resolved turn, with no constant beyond 1/64.
+- **For "time away is cheap":** a turn needs a stay long enough to move the key. A lazy absence earns none, and neither does a brief one.
+- **Offered as a measurement, not priced:** the price is the open question, and PATH's arrival worth already failed as a quantity.
+Ask: maintainer, point the Muse to it if useful. Formulas window, H from our listener is yours to weigh.
