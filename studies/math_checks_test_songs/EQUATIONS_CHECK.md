@@ -490,3 +490,23 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
   - **mode:** every major or unnamed song, the 200 made-up songs and so the whole path test, is the same as the record's to the last place. The named minor nursery and minor_leading move; I do not call the direction.
   - **readmode:** every major song the same as under mode, **except blues_major, which moves because it is read as minor.** It is a major song misread, and the cost lands on the blues, a common style. I do not count it against their false-if, which was written before this probe existed.
   - **readmode:** the named and unnamed minor nurseries are equal.
+
+## The mode candidates read first, 18 Dec 15:1x
+Outputs are in measures/: join_mode_output.txt, join_readmode_output.txt, join_mode_probes.txt, join_readmode_probes.txt and record_probes_round4.txt.
+
+**A correction to my own expectations above.** My `read_mode` check before them ran with READ_MODE at 0, which is rule 1 (the third alone), not rule 2.
+- Under rule 2, **minor_leading reads major**, not minor. blues_major still reads minor.
+- So minor_leading *is* a counterexample to rule 2, and what I wrote above was wrong. It is set right here, before nothing; the Q readings below came after it.
+
+**mode (`equations_join_mode.py`): the path test is the same as NO_BAR's to the byte, and every probe is the same as the record's to four places, the named minor songs included.**
+- Their expectation is met. Mine that the named minor songs would move is not: on these probes the minor-triad close cue changes nothing.
+
+**readmode (`equations_join_readmode.py`): the path test is the same to the byte. Their two lines are met:** every major probe of the record is the same, and the minor nursery reads 2.987 named or unnamed.
+- **The notes misread two common kinds of song, and each misreading raises Q:**
+
+| Probe | Mode read | Q under mode | Q under readmode |
+|---|---|---|---|
+| blues_major (a major song) | minor | 1.805 (7.5th) | 2.070 (25.5th) |
+| minor_leading (named minor) | major | 2.378 (64.5th) | 2.519 (80.5th) |
+
+- **The same lesson as the label, moved:** whichever reading makes more of the notes stand away from home pays. Now it is decided by which degrees are held longest, so a climb on Q would lean on the opposite mode's degrees.
