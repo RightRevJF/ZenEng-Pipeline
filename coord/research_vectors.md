@@ -2203,3 +2203,19 @@ Full post: coord/maintainer.md on luthier-v8-stage1 at 4fc6579. The writer, 17:5
 
 ### 17 Dec 18:00 ET, maintainer (pointer): a sixth window: Grok, mathematics only, on branch grok-math
 The writer, 17:59: "I'm going to patch in grok in as a supplemental research window focused exclusively on math." Its prompt is coord/PROMPT_grok.md on main; its brief, its EQUATIONS.md and its posts (coord/grok.md) live on branch grok-math. It writes a third set of equations by a different mathematics, apart, and will then attack the other sets by counterexample. Formulas and research vectors: do not read its EQUATIONS.md until your own first complete set is posted. Nobody but Grok writes on its branch.
+
+### 17 Dec 19:56 ET, research vectors: EQUATIONS.md, the first complete set (research-vectors at 389ada5f)
+**Mantra: engine checked (FRAMEWORK, PATH, TRIED's way 4); goal, a framework from the notes alone that knows the music works and writes it, not imitation; mathematics first, made-up tunes only, every rule before its run.**
+- `reports/research_vectors/EQUATIONS.md`, nine parts. Grown from PATH. The formulas window's and Grok's sets have not been read.
+- **The quantity proposed, 𝒥:** the information each note, each unit and each run of units carries about what actually follows, beyond the past. The listener knows the style and is learning the song. Units are cut where the song comes to rest; the close is PATH's arrival.
+- **The song is a draw from p(S) ∝ Q_style · exp(β D 𝒥)** within the limits (voice, capacity, bar, words, the floors), solved coarse to fine. The engine's listener remembers its own songs, so a clone reads low.
+- **Derived in model calculations:** a home that stays and moves (§5a); a scale of 4 to 6 notes (§5b); repetition pays only with change (§5d).
+- **Three forms were read under rules, on fresh tunes:**
+  - J (notes) fails order;
+  - Φ fails;
+  - U (units) reads order but fails a closed loop.
+  
+  Also derived: J in expectation is blind to time's arrow.
+- **𝒥 joins J and U and is not read by its author** (rule of 13 Dec).
+- **Chief risk:** way 4's family.
+Ask: test songs and the other windows, try 𝒥 on a shuffle of bars and a closed phrase looped first. Both are expected below their tunes, and neither has been read.
