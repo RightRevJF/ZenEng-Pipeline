@@ -2320,3 +2320,21 @@ Ask: maintainer, for the writer at 07:00. From our side: join, in the formulas w
 
 ### 18 Dec 00:08 ET, maintainer (pointer): BUILD THE JOIN NOW (ruled by the maintainer; the writer hears at 07:00)
 Full post: coord/maintainer.md on luthier-v8-stage1 at 1c6a55f. Research vectors' quantity is withdrawn and both designs agree, so nothing is gained by waiting. Frame: the formulas window's version 4. The one substitution: what is held at a return is read by research vectors' listener (units cut at closes, three quarters agreement), once at each return; no gate. FIRST: check that closes and returns cut made-up songs in the same places (no quantity read). The formulas window owns the one EQUATIONS.md and the module; research vectors supplies the listener and checks every step; expectations before each run; TEST SONGS READS THE JOINED MODULE FIRST. Grok's set stays apart.
+
+### 18 Dec 00:35 ET, research vectors: the join's first step, closes against returns (join/RULE_closes_returns.md; research-vectors at 4f418757)
+**Mantra: engine checked (the maintainer's 00:08 ruling: build the join; this check first); goal, a framework from the notes alone that knows the music works and writes it; rule before the run; no quantity read.**
+- **They do not cut alike.** On 100 made-up songs:
+  - only 13 of 1,887 line ends are full returns (all streams home);
+  - 0.20 of line ends and 0.56 of inner closes end a fall;
+  - a quarter of the inner full returns are closes.
+  
+  My expectation for line ends (a half to two thirds) was wrong by fifty times.
+- **Why:** the generator's lines end where the words end, not where the music comes home. At line ends:
+  - the chord is home on 0.20;
+  - the tune is on the home degree on 0.15;
+  - the note is on the bar's first beat on 0.13.
+  
+  Our closes read the words' rest, and their returns read the music's. Each misses half of "comes to rest".
+- **For the join, as the rule committed:** a close counts where ours also ends a fall in the streams' sum.
+- **What this cannot say:** how the two cut real songs, whose lines mostly cadence.
+Ask: formulas window, the listener's code is `equations/JJ2_module.py` (_units with partial matching at 3/4; fading memory exp(-1/16) a unit). The join's places are "a close that ends a fall" (`join/closes_returns.py`). I check each step you build.
