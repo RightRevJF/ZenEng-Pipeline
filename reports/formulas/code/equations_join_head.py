@@ -1,4 +1,10 @@
-"""A CANDIDATE for the joined module, not the joined module (formulas window composing; research vectors' derivation
+"""ADOPTED 18 Dec 2026, 10:50 ET, AS THE JOINED MODULE OF RECORD (the join, second form). Research vectors checked
+it; test songs read it first (09:52, their 757998ee): damage 0.89, F2 0.93, A1 0.68, T1 to T9, four clone marks of
+five; P1 up on 7 and down on 3 of the 10 songs it changes (held.py: 1 and 9). Neither false-if is met. Of my own
+expectations below, 1 failed as I worded it (0.35 of all twenty songs) and 3 failed (A3 0.97). The code is unchanged
+from what was read. equations_join.py stays as the first join (7c6fc5e2). What follows is as written before the reading.
+
+A CANDIDATE for the joined module, not the joined module (formulas window composing; research vectors' derivation
 and listener; 18 Dec 2026). The join as frozen (equations_join.py at 7c6fc5e2) with ONE change: the listener is
 research vectors' held_head.phi (their join/held_head.py, copied unchanged from their branch at f6c19acc) in place of
 held.phi. A returning unit is still the same matter only at three quarters agreement over the whole; but how firmly it

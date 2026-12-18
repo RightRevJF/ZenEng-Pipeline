@@ -1,4 +1,9 @@
-"""A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
+"""DROPPED BY ITS OWN LINE (18 Dec 2026). Research vectors read their cells under it (09:23, rule first): "higher
+backwards" rose in held 3/4 (18 to 20 of 24) and in held 6/8 (7 to 17); 6/8 plain fell only to 21 of 24. The solver's
+A A B A did read above A B A B (1.21 against 0.61), as derived. It does not serve the engine. The switch stays 0.
+What follows is as written before that reading.
+
+A CANDIDATE for the joined module, not the joined module (formulas window, 18 Dec 2026).
 The join as frozen (equations_join.py at 7c6fc5e2) with one change and no new constant:
 
     HOME IS KNOWN ONLY AS FAR AS IT HAS BEEN HEARD.
