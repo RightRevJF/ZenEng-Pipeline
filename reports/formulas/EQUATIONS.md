@@ -22,7 +22,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
   - **A unit turned round inside read no lower in my probe** (a coin, 0.50; I expected 0.6 or more), **but the probe was at fault, not the join.** It kept every note that could close, and those carry most of the shape. Turned round in the join's own units, all but the close, the unit is lowered on 0.93 to 0.95 of made-up songs, by nearly a whole spread (research vectors, `join/RULE_R1.md`, rule first). Direction inside a unit is read.
   - **A varied return is marked down on 0.95 of songs,** by little (0.17 sd). I expected no consistent loss. The join has nothing that pays variation; it only charges for it.
   - **The one-chord vamp reads at the very bottom.** If such songs are loved, the breadth law is too hard on a stream left at home.
-  - **The order of sections is reached for four sections only** (A A B A, under the floor of hearings). Verse, refrain and bridge stands 48th of 66.
+  - **The order of sections is reached for four sections only** (A A B A, under the floor of hearings), **and that result does not hold on written songs.** The solver's A A B A songs read at the 64th percentile of made-up songs; its A B A B songs at the 100th (18 Dec, 05:40). Q pays two journeys 1.27 times one. A A B A stands by a limit, not by Q. Verse, refrain and bridge stands 48th of 66.
   - **Inside the bar Q asks for a twentieth of the effort.** I doubt it.
   - **A small form held fixed reads higher slow** (the nursery: 98.5th percentile at 60 a minute, 44.5th at 180). With the form free, tempo is nearly free (2%); what Q fixes is seconds.
   - **A home note, a small scale, and that home is known** are assumed or limits. Research vectors derive the first two on their own ground; not joined here yet.
@@ -165,6 +165,17 @@ A shorter journey stores little before it is home; a longer one has forgotten it
 
 **The order of sections** (`code/equations_form5.py`, `equations_form6.py`; levels only, read in version 3):
 - **With the home kind heard at least three times (H1), A A B A is the best order of four** (0.964; A B A A 0.760). *Expected and met.* It is the best way to hear the home section three times in four and still make one journey with a known return.
+- **On written songs it does not hold** (`code/equations_join_solver.py`; the joined module as frozen; expectations first). The solver's songs, ten seeds each:
+
+  | Order | Q, median | Among 200 made-up songs |
+  |---|---|---|
+  | A B A B | 3.672 | 100th percentile; 10 of 10 above the 90th |
+  | A A B A | 2.748 | 64th percentile; none above the 90th |
+
+  - *I expected 16 of 20 above the 90th percentile: failed (10). I expected A A B A above A B A B: failed outright.* The middle figure I asked for (0.84) means nothing, the two orders standing so far apart.
+  - **Why, by derivation.** With levels alone, n equal journeys read n^(1 − p/2) times one journey of the same matter: two read 2^0.35 = 1.27 times one. Measured: 1.34 under the join, 1.26 under version 4. That is the whole gap.
+  - **Why the levels-only account above missed it.** It gave a kind twice heard full knowledge (1.0) and a kind once heard 0.58, and that made up A A B A's loss. Neither real listener does so on written songs: the last return is held at 0.70 in A A B A against 0.69 in A B A B (the join's listener), 0.89 against 0.95 (mine, version 4).
+  - **So A A B A's place rests on H1, a limit, not on Q.** And the number of journeys is what p governs: at p = 2, Q would not care how a song's going away is divided; at p = 1.3 it pays for dividing it. That is the first thing p has been seen to *mean* since its value lost its footing, and no reason yet to move it.
 - **Six sections: A B A B C B stands 48th of 66.** *Expected in the top half: failed.* The set's favourites are orders like A A B B B A: out, stay far on matter that becomes known, home.
 
 ### 5.4 The path facts
@@ -263,8 +274,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 1. **Variation.** A changed return is only charged for. Research vectors' own 5d says a varied return is what goes on paying; nothing in Q yet says so.
 2. **Copies under a climb** (form 0.17). (The arrow inside a unit is no longer on this list: read properly, it is there.)
-3. **The solver:** known matter written as known; the bass and the stresses as streams; a tune that travels.
-4. **The order of sections** beyond four.
+3. **The order of sections.** Not reached even for four on written songs: Q pays for more journeys (n^(1 − p/2)) and neither listener pays a twice-heard return enough to answer it. What p is, and what a second and third hearing are worth, are the same question.
+4. **The solver:** its A B A B songs stand at the top of the made-up songs under the join, so it does write to the joined quantity; known matter written as known; the bass and the stresses as streams; a tune that travels.
 5. **The small scale's share; home known inside the quantity; a home note and a small scale brought in from research vectors' side; p.**
 
 ## Files
@@ -274,6 +285,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join.py` | **the joined module** (P = Q). Needs `code/equations.py`, `motion_path.py` and `code/join_rv/` (research vectors' `held.py` at their 0bb48b43 and `JJ_module.py`, unchanged). Frozen at 7c6fc5e2 as test songs read it; 5e1010f7 adds only an error in place of a silent fallback |
 | `code/equations_join_either.py` | withdrawn, never read: the two cues as one-or-the-other |
 | `code/equations_join_round2.py` and output | my answer to the waltz |
+| `code/equations_join_solver.py` and output | the solver's songs under the join; two expectations failed |
 | `code/equations_clock.py`, `equations_known.py`, `equations.py` alone | versions 4, 3 and 2 |
 | `code/equations_realtime.py`, `equations_clock_*`, `equations_tempo.py`, `equations_form5.py`, `equations_form6.py`, with outputs | the derivations and readings this page quotes from my side |
 | test songs' `studies/math_checks_test_songs/EQUATIONS_CHECK.md`; research vectors' `attack/RULE_round2_join.md` | the readings of the join |

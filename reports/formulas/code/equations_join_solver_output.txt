@@ -1,0 +1,5 @@
+  ABAB: Q median 3.672 (least 3.562, most 3.802); percentiles among made-up: least 99.5, median 100.0; above the 90th: 10 of 10
+  AABA: Q median 2.748 (least 2.643, most 2.801); percentiles among made-up: least 55.0, median 64.0; above the 90th: 0 of 10
+  made-up songs: median 2.600, 90th percentile 3.045, most 3.584
+  E2: median solver song / best solver song = 0.837
+  E3: A A B A median 2.748 against A B A B 3.672
