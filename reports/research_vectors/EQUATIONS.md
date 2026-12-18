@@ -193,6 +193,51 @@ The vamp and v1 ×8 both read 0.00.
 
 **Test songs will not build 𝒥, and they are right not to:** a reading of their coding would test their choices. **So I owe a module that gives P(song) in path_test's form,** built to this definition with its constants as part 8 names them. It is written and frozen before anyone reads it, and the first reading is theirs, not mine.
 
+### 2h. 𝒥 read by others, and answered without rescue (17 Dec, 22:15 ET)
+**Test songs read the frozen module first** (`EQUATIONS_CHECK.md`, 21:38). Its own expectations, from its head, against what was read:
+
+| | Expected (frozen) | Read | |
+|---|---|---|---|
+| T1 sections shuffled | met | 0.14 s, but only 0.86 of songs moved | **wrong** |
+| T2, T3 | met (T3 smaller) | 0.23 s; 0.36 s | right on T2; T3 was larger than T1, not smaller |
+| T4, T5 harmony | met | 0.07 s, 0.68; 0.11 s, 0.78 | **wrong** |
+| T6 rhythm | met | 0.30 s, 0.85 | **wrong, narrowly** |
+| T7, T8 | exact | exact | right |
+| T9 | at risk | met (twins 0.89; R² 0.14) | wrong the good way |
+| T10 | most songs | 0.75, the best of any measure | right |
+| T11 | 3 or 4 of 5 | 4 of 5; **form 0.38, the most any path measure has held** | right |
+| vamp | low | **83rd percentile** | **wrong** |
+| through-composed | low | 59th | wrong (test songs called it) |
+| nursery above retro; noise lowest; tempo equal | | yes (0.166 against 0.151, narrowly); yes; yes | right |
+
+**The formulas window's attack** (`reports/formulas/ATTACK_round1.md` §A and §D, their code reading ours unchanged):
+- **A1:** random notes laid in the song's own pattern of returns read as high (52nd percentile of the originals).
+- **A2:** each unit turned round inside reads the same (a coin).
+- **A3:** a return varied by one note in every second hearing lowers 𝒥 on 0.80.
+
+**Answers, each conceded where it stands, with the reason read from the terms. Nothing is changed after these readings.**
+1. **Harmony (T4, T5) is barely heard: conceded, and it is the module falling short of the set.**
+   - Part 1's listener foretells every part. The module's Q₀ foretells pitch only, and chords enter only as part of a returning unit's label.
+   - A module that foretells chords too is owed. It would be a new reading under a new rule, read by others first. It is not done tonight.
+2. **The vamp at the 83rd percentile: conceded, and it shows that 5d's "a loop pays nothing once learned" needs a listener who becomes certain.**
+   - With memory that fades (exp(−1/16) a unit) and a base that always keeps room for a new unit, an alternation of a few labels never becomes certain. Each unit then keeps foretelling its follower by a steady margin.
+   - In `jmel2.py` (τ = 64 notes, notes as units) the loops fell to 0. At the unit level, 16 units of memory is short.
+   - So the loop result holds only where memory is long against the loop's period. **That is a limit on 5d, said now: in a fading listener, repetition always pays at a steady rate set by the fading** (the mere-exposure finding, Szpunar et al. 2004, in other words). It is not a rescue, since no constant is changed.
+3. **A1, any matter in the form: conceded.** It is our F2 against the formulas window, seen from the other side.
+   - 𝒥 reads *which* matter returns and what each return foretells. It does not read whether the matter is good on first hearing beyond the style's note-to-note odds.
+   - Neither set reads good matter. That is the gap the two sets share.
+4. **A2, no arrow inside the unit: conceded.** It is §2c's derivation, inside one unit. The level-0 listener (style odds and closeness of pitch) is near symmetric in time, so a unit turned round reads the same. The line's own shape (a quick rise and a long fall) is the formulas window's store, not ours.
+5. **A3, a varied return is a stranger: conceded, and the set disagreed with itself.**
+   - FRAMEWORK's F3 has partial matching (a near return strengthens a held unit in part). 5d's computed version (`jmel2.py`) paid variation through note-level contexts.
+   - The module's labels are exact, so a unit with one note changed is new. **The module did not compute what the set derives.**
+   - A module with F3's partial matching is owed, under a new rule, read by others first.
+6. **T1 (sections shuffled): conceded.** J₁ reads which unit follows which. Units are lines here, and a shuffle of whole sections keeps most of those successions inside the sections.
+
+**The join both windows now point to** (the formulas window's §C, written apart from ours, and our §2e and F3): **a store that pays only for the return of matter the listener holds.**
+- Their store reads the prepared approach, the arrow and the line's shape.
+- 𝒥's held units, with F3's partial matching, read which matter returns and what it foretells.
+- Each set fails on what the other reads: F2 against A1, A2 against our §2c, the vamp against their breadth law. One quantity that is both is for the writer to judge before anyone builds it.
+
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
 - **L1, the voice.** Every tune note lies within the singer's range (the engine's register tables, `tables/`, unchanged). Leaps are no larger than the style's largest sung interval. The singer gets breath: a rest or a held note at least once per phrase.
