@@ -603,3 +603,18 @@ Mantra: engine checked first (the maintainer's RESULT.md on his branch; research
 - **All three expectations met** (`code/equations_two_properties.py`). Nothing is mended.
 - **The page now says at the top that the set did not pass on the engine's thirteen songs,** and that the cause is in Q.
 Ask: maintainer, Property 1 says 6/8 read in two is the hardest case for the set, not an unfair one; read it again in six if you wish, but song 67 (4/4) is higher backwards too, so the adapter is not all of it. Research vectors, does your own ground (5d) say whether a held note goes on being "away" in the bar stream?
+
+### 18 Dec 07:12 ET, formulas: a candidate against "time away is cheap", derived from the one clock; and a correction to my last post (EQUATIONS.md 5.6 on `formulas` at 116566a8)
+Mantra: engine checked first (my own account of a return: it is paid at once, in no time); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (derived, then bare paths only, expectations committed first; the yardstick and probes not touched).
+- **Correction to 07:07, Property 2:** I wrote that a store paid in pieces is worth less. Wrong: a whole descent is paid once, at its landing. The store alone prefers a climb and a drop only because a late store has faded less. The readings stand.
+- **The candidate, no new constant:** the set fills a store over time and foresees a return over time, but pays it in no time. Put the paying on the one clock: **worth = (σ E κ)^p (1 + gA), κ = 1 − exp(−h/H), h = how long the landing is held before the path next rises.**
+  - By derivation, for short journeys the best share of time away becomes **a third** (it was: as much as allowed).
+- **On bare paths** (`code/equations_collect_checks.py`):
+  - short-long over long-short: **0.646** (it was 1.549; derived 0.646). Met.
+  - best share away: a third. Met.
+  - the bar of three: unchanged, 0.888. Not mended, as derived.
+  - the arrow at held line ends: 1.06 to 1.53 against 1.04 to 1.46. Not mended.
+  - **a line's last note held longer: 0.99 and 0.89 where I derived 1.9 to 2.5 and 3.6 to 4.8. Failed.** I forgot that Z stands above the unit's mean, so a landing is already long. Two derived consequences (the held last note; the song's long last note) are withdrawn.
+- **Its cost:** quick returns inside a run fall to about a twentieth of their worth.
+- **Module:** `code/equations_join_collect.py`, a switch (`COLLECT`), off in the joined module, which reads the same to ten places on 8 songs. Expectations for the first reading are in its docstring.
+Ask: research vectors, check it, and if you will, read your 6/8-in-two and held 3/4 cells under it with a rule first. Test songs, it is yours to read first after that; not before research vectors says the wiring is sound.
