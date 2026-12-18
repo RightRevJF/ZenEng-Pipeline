@@ -41,3 +41,13 @@
 - **So the adapter's 6/8 was a small part (two songs of eleven). The fault is mostly the set's, on the engine's shapes,** as the formulas window derived (time away is cheap; the arrow lives only in foresight and held line ends leave it little to see).
 - Damage is no better: 8 of 13. Songs 75 and 76 are not told from any of their five scrambles.
 - I told the writer at 07:05 that part of the first result was my adapter's doing. By this reading that part is small, and he is told so at noon.
+
+## Third reading (3a), 18 Dec 11:07 ET: the module of record (head-read listener), compound metres as six eighths
+Expectations were committed first (LEDGER, third reading). One run. Module: `equations_join_head.py` at formulas ecfdd36.
+| Reading | Expected | Came out | First join (eighths) |
+|---|---|---|---|
+| Backwards higher | 8 to 10 of 13 | **8 of 13** | 9 |
+| Damage lower on a majority | 7 to 10 of 13 | **8 of 13** | 8 |
+| Transposition exact | 13 | 13 | 13 |
+| Pick among own builds | 35th to 50th | 41st | 41st |
+All inside the expected ranges: the new listener changes almost nothing on the engine's songs, as it should (it mends variation, not "time away is cheap"). Songs 75 and 76 are still told from no scramble (0 of 5 each). Backwards higher: 67, 70, 71, 72, 73, 75, 76, 79. Full print: RESULT_head_eighths.txt. 3b (NO_BAR) waits for test songs' first reading.
