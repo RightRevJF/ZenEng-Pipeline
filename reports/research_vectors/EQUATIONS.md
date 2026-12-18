@@ -7,7 +7,8 @@
 **The idea in one line.** A great song is one whose every moment, at every level, tells the listener something true about where it is going.
 
 **The set as it stands (read this first):**
-- **The quantity proposed** is 𝒥 (§2f): the information that each note, each unit and each run of units carries about what actually follows, beyond what the past already carried. The listener knows the style and is learning this song; the song's units are cut where it comes to rest.
+- **(23:40: J, of every form, is withdrawn as the quantity maximised (§2i); what survives is the held units and the join's gate. Read §2i and JOIN_design_rv.md first.)**
+- **The quantity proposed** was 𝒥 (§2f): the information that each note, each unit and each run of units carries about what actually follows, beyond what the past already carried. The listener knows the style and is learning this song; the song's units are cut where it comes to rest.
 - **How it was reached: three forms read under rules written first, on made-up tunes only.**
   - **J**, notes only: reads loops and wrong notes right, but not order (§2, §2b). It is, by a short derivation, blind to time's arrow in expectation (§2c).
   - **Φ**, J weighted by doubt: fails (§2c).
@@ -237,6 +238,33 @@ The vamp and v1 ×8 both read 0.00.
 - Their store reads the prepared approach, the arrow and the line's shape.
 - 𝒥's held units, with F3's partial matching, read which matter returns and what it foretells.
 - Each set fails on what the other reads: F2 against A1, A2 against our §2c, the vamp against their breadth law. One quantity that is both is for the writer to judge before anyone builds it.
+
+### 2i. The second module read by test songs: noise at the 96.5th percentile (17 Dec, 23:40 ET). Conceded, and the cause derived
+**Read** (`EQUATIONS_CHECK.md`, 23:1x; JJ2 frozen at 7fd26439, unchanged). The probes, as percentiles among made-up songs:
+- through-composed 100; ends away 100; nursery 99.5; retro 99.5;
+- **noise 96.5**;
+- vamp 64.5; two-chord 45.5.
+
+The frozen expectations were "noise lowest; vamp still high". **Wrong.** The yardstick reading is still to come.
+
+**The cause, derived and not fixed: J pays for any state that persists and that the listener is not sure of.**
+- Take a chord held over a bar. The listener's style gives "stay" 0.7 at each note. At each note under the held chord:
+  - the realized term is IC(this note's chord) − IC(this note's chord | the notes after);
+  - IC(this note's chord) = −log₂ 0.7 ≈ 0.51 bits;
+  - given that the next notes carry the same chord, this one's chord is nearly certain: P ≈ 0.7·0.7 / (0.7·0.7 + Σ over other chords of the small chance of a change and a change back) ≈ 0.97, so the second IC ≈ 0.04 bits.
+  - **So J pays about 0.47 bits at every note under a held chord, whatever the tune.** Noise over a sound chord path is paid as much as a tune over it.
+- **This is the same flaw as the vamp in §2h, from a different door.** A listener who is never sure of a state that does not change is paid, again and again, for the state's persistence, which the future confirms. In 2h the door was the fading memory; here it is the style's own rate of change.
+- **In general:** the realized predictive information pays the listener's own uncertainty about a persistent state, at the rate that uncertainty is renewed. That is a property of the listener's rates, not of the song. J of every form here (notes, units, chords) carries it.
+- **What it means for the set:**
+  - **J alone is withdrawn as the quantity maximised.** Three structural failures have now been derived from its terms:
+    - §2c: blind to the arrow in expectation;
+    - §2h: a fading listener is paid for loops;
+    - §2i: any uncertain persistent state is paid.
+  - **What survives:**
+    - the held units cut at closes, which have the best damage (0.75) and form (0.38) readings of any measure;
+    - the derivations of 5a, 5b and 5d, with their stated limits;
+    - **the join's gate m_r**, which is about held matter and is not a per-note payment.
+  - **In the join (JOIN_design_rv.md), F_r by matter must not be J summed per note.** It should be read once at each return, as what the held head foretells about the rest. That is how the design is written, and §2i is the reason it must stay that way.
 
 ## 3. The limits
 J is maximised only over songs a voice can sing and a listener can hear. The limits are hard; none is a term of J.
