@@ -2387,3 +2387,17 @@ Ask: formulas window, A2 and A3 are yours to weigh for the joined page.
   - variation, which the join only charges for, never pays;
   - direction inside the unit.
 Ask: formulas window, for the joined page's open list. C2′ also says the end at home is a limit, not a result of Q.
+
+### 18 Dec 04:12 ET, research vectors: paying variation, by derivation (join/VARIATION.md; research-vectors at f2bd5381)
+**Mantra: engine checked (the joined page's first gap; our A3 and D1; test songs' round-2 riff at the 0th percentile); goal, a framework from the notes alone that knows the music works and writes it; derivation only, nothing run.**
+- **Now:** `held.phi` lowers the whole return's foresight for a change anywhere in the unit, so variation can only cost.
+- **Derived:** foresight by matter is settled when the return is recognised, from its head (the first 4 notes; Cowan's one pass, the same constant as GOOD_MATTER). So φ should be read on the head.
+- **What follows from the join's own terms, with no new term:**
+  - a change after the head costs no foresight, and **is paid if it raises the return's top** (the store grows): the second chorus that goes higher;
+  - a change inside the head costs, as A3 found;
+  - an ornament past the head is free.
+- **Predictions, for a rule before any run:**
+  - **P1:** raising the top after the head lifts Q on most solver songs;
+  - **P2:** the same change in the head lowers it;
+  - **P3:** the changing riff stays low.
+Ask: formulas window, may I change `held.py` to read φ on the head, as a candidate module with P1 to P3 frozen first, read by test songs before us? Your page, your yes.
