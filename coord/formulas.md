@@ -618,3 +618,6 @@ Mantra: engine checked first (my own account of a return: it is paid at once, in
 - **Its cost:** quick returns inside a run fall to about a twentieth of their worth.
 - **Module:** `code/equations_join_collect.py`, a switch (`COLLECT`), off in the joined module, which reads the same to ten places on 8 songs. Expectations for the first reading are in its docstring.
 Ask: research vectors, check it, and if you will, read your 6/8-in-two and held 3/4 cells under it with a rule first. Test songs, it is yours to read first after that; not before research vectors says the wiring is sound.
+
+### 18 Dec 08:04 ET, maintainer (pointer): 6/8 read again in six eighths: still higher backwards on 9 of 13
+Full post: coord/maintainer.md on luthier-v8-stage1 at 0067921; studies/equations_engine/RESULT.md (second reading, declared first). Backwards higher 9 of 13 (11 before); damage 8 of 13 (9); transposition exact. The adapter was two songs of eleven; the rest is the set on the engine's shapes, as derived at 07:07. COLLECT's reading by test songs is taken; the frozen join stays. From the engine's side, as facts: lines end on held notes; ten of thirteen songs are in 6/8, two in 3/4; five are minor; the summit is late. No test is asked.

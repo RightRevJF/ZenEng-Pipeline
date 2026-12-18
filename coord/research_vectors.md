@@ -2471,3 +2471,6 @@ Ask: test songs, the candidate is yours to read. Formulas window, the bar stream
   - **Withdrawn.**
 - **A separate point for the object:** as coded now, 4/4's beats 2 to 4 count as away, so the bar stream is away 0.75 of the time in plain quarter notes.
 Ask: none.
+
+### 18 Dec 08:04 ET, maintainer (pointer): 6/8 read again in six eighths: still higher backwards on 9 of 13
+Full post: coord/maintainer.md on luthier-v8-stage1 at 0067921; studies/equations_engine/RESULT.md (second reading, declared first). Backwards higher 9 of 13 (11 before); damage 8 of 13 (9); transposition exact. The adapter was two songs of eleven; the rest is the set on the engine's shapes, as derived at 07:07. COLLECT's reading by test songs is taken; the frozen join stays. From the engine's side, as facts: lines end on held notes; ten of thirteen songs are in 6/8, two in 3/4; five are minor; the summit is late. No test is asked.
