@@ -196,3 +196,24 @@
 - **The full yardstick run was stopped by me after 28 minutes, unread** (no output had been written): the climbs kept
   rising at the test's own 500 × 50. It is run again with the clone test cut to 150 × 20 (measures/rv_JJ2_cut_adapter.py),
   said before the reading. Expectations as above.
+- **The path yardstick, with the clone test cut to 150 × 20 (measures/rv_JJ2_output.txt):**
+
+| Mark | Result | Verdict |
+|---|---|---|
+| T1 sections shuffled | 0.15 s, 0.89 moved | **fails narrowly** |
+| T2 lines shuffled | 0.21 s, 0.96 | met |
+| T3 backwards | 0.38 s, 1.00 | met |
+| T4 harmony re-chosen | 0.13 s, 0.97 | **met** (it failed in JJ) |
+| T5 harmony all home | 0.49 s, 1.00 | **met** (it failed in JJ); my doubt was wrong |
+| T6 rhythm re-dealt | 0.33 s, 0.97 | met |
+| T7, T8 | exact | met |
+| T9 not a count | met: twins 0.87; R² 0.29 (0.29 with home arrivals) | met |
+| **T10 damage lowers** | **0.01** (pitch 0.11, lengths 0.07, chords 0.00) | **fails: damage RAISES 𝒥 on 99 songs in 100** |
+| T11 clone test | read, climb 33 | **fails marks 4 (form 0.15) and 5 (a template wins)** |
+
+- **Plainly:** foretelling chords mended harmony and cost everything else. A scrambled song's chords make a random path
+  on the circle of fifths, and the style foretells such a path as well as a song's own, or better. So scrambled songs and
+  noise read high (noise at the 96.5th percentile, through-composed at the top). JJ's 0.75 on damage is lost. This is the
+  strongest counterexample to 𝒥 so far: **a listener that foretells by the style alone is paid most by what the style
+  expects, whether or not the song has anything of its own.** The fix it points to is research vectors' own: pay only
+  what the song's own matter foretells beyond the style (J_self over J_style), not the total.
