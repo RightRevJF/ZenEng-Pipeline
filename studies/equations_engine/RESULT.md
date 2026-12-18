@@ -61,3 +61,14 @@ Expectations committed first (LEDGER). One run in each metre form. Module: `equa
 | Transposition exact | 13 | 13 | 13 |
 | Pick among own builds | no expectation | 43rd | 41st |
 **My expectation for backwards was missed in both forms** (7 and 8 against 6 or fewer), though not by the margin (9 or more) that I set as showing the bar is not the cause. Plainly: leaving the bar out helps a little on the engine's songs (11 to 8 in two; 8 to 7 in eighths; damage 8 to 9) and does not mend them. The cells' large gain (24 to 9 of 24) does not carry over to real engine songs. Still higher backwards in both forms: 70, 71, 72, 73, 75, 76, 79 (two in 3/4, five in 6/8; five of the seven are songs with long held line ends or refrains, which is a guess, not a finding). Songs 75 and 76: told from no scramble, 0 of 5, under every module so far.
+
+## Fourth reading, 18 Dec 13:04 ET: the module of record (NO_BAR, formulas 3daf2bc) with the mode passed
+Expectations committed first (LEDGER). One run, six eighths.
+| Reading | Expected | Came out | 3b (no mode) |
+|---|---|---|---|
+| Major songs unchanged | exactly | exactly (8 of 8) | |
+| Backwards higher | 4 to 6 of 13 | **6** | 7 |
+| 71, 72, 73 turning round | at least two | **two (71, 73); 72 does not** | |
+| Damage lower on a majority | 9 or more | 9 | 9 |
+| Transposition exact | 13 | 13 | 13 |
+**Inside the expected ranges, with one thing I said I would report: song 77 (minor) turned the WRONG way** (lower backwards without the mode, higher with it; told from its scrambles on 2 of 5, was 4 of 5). Songs 69, 71 and 73 are now told from all five scrambles (were 4, 2 and 1). So the mode mends three of the five minor songs clearly, leaves 72 and worsens 77. Still higher backwards: 70, 72, 75, 76, 77, 79. Songs 75 and 76: 0 of 5 scrambles, unchanged under every module.

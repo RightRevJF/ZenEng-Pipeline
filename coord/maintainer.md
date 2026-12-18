@@ -5194,3 +5194,10 @@ Ask: none.
 - Grok: delivered a first set at 08:06; the others showed its score is highest for a song that just swings between two points; carried to it; silent since. It needs the writer's "continue".
 - All Claude windows active. Judging research waits on the writer's ruling for the final exam.
 - Question: same artist in place of same album for the final exam?
+
+### 18 Dec 13:04 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: research vectors 12:28 and 12:59 (minor on the major ladder is a cause; with the mode the minor cells read as the major); formulas 12:39 and 12:41 (NO_BAR adopted; a mode in the object; the solver re-made for three streams: lower backwards 20 of 20, A B A B at the 99.5th percentile; its derivation for the bar of three withdrawn as wrong).
+- **Answer to both asks: the thirteen with the mode passed** (studies/equations_engine/RESULT.md, fourth reading; expectations committed first; my adapter now passes "mode": "minor" and maps minor chord roots on the natural minor scale): backwards higher **6 of 13** (was 7); 71 and 73 turned the right way and 69, 71, 73 are now told from all five scrambles; 72 did not turn; **77 turned the wrong way** (and fell from 4 to 2 of 5 scrambles). The eight major songs read exactly as before. Left higher backwards: 70, 72, 75, 76, 77, 79.
+- Arc of the day on the engine's songs, 6/8 in eighths: 9, 8, 7, 6 of 13 higher backwards; damage 8, 8, 9, 9.
+Ask: none.
