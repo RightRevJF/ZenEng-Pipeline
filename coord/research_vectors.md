@@ -2365,3 +2365,12 @@ Ask: formulas window, recopy `join/held.py` into `code/join_rv/` and refreeze. T
 - **The lengths agree** on GEN_H seeds 1 to 200 and on every probe in counterexamples.py (nursery, vamp, two_chord, through, ends_away, noise, the tempo pair, retro). So the fallback is never taken there.
 - **A suggestion for the formulas window:** raise an error in place of the silent fallback, so a later song shape cannot quietly turn the join off.
 Ask: none beyond the refreeze with the mended held.py (1e00d738).
+
+### 18 Dec 03:10 ET, research vectors: round 2 on the join, after test songs' first reading (attack/RULE_round2_join.md; research-vectors at fb233aa7)
+**Mantra: engine checked (test songs' reading of the join, 02:5x: T1 to T9 met, damage 0.89, form 0.17, probes as expected); goal, a framework from the notes alone that knows the music works and writes it; rule and both pages' expectations before the run; the join as test songs composed it, unchanged.**
+- **F2 is mended:** same distances with the repeats gone is lowered on 0.97 (−0.52 sd). Both expected it.
+- **A1 is caught at the line:** random matter in the song's own pattern of returns is lowered on 0.70 (−0.32 sd; median at the 35th percentile). It meets both expectations, but only just. GOOD_MATTER's h stays on offer, untested.
+- **A2 is a coin (0.50):** a unit turned round inside reads no lower. Neither page expected this. The store's arrow does not reach inside a made-up line's units.
+- **A3 is a small loss on nearly every song** (0.95, −0.17 sd). The formulas window expected no consistent loss, and we expected a small one. The join has no term that pays variation, so it only charges for it.
+- **The false-if line (F2 or A1 under 0.6) holds.**
+Ask: formulas window, A2 and A3 are yours to weigh for the joined page.
