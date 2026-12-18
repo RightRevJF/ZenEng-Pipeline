@@ -73,3 +73,14 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **"What all of us are missing" is the valuable part:** a return is worth something when the song itself taught the listener to expect it. But it is stated, not built. The whole project's rule is that an idea counts when it is a definite quantity.
 - **Wanted next, one thing:** make that idea an object. Exactly what is computed from the notes: what "the prediction the earlier material licensed" is as a formula, with no trained model and no corpus (the song's own earlier windows only); how a return "discharges" it; and one tiny made-up example by hand where a varied return scores above a literal one, and one where an unrelated loop scores below both. Then put it in your module in place of the distance to home, and fix the three faults read from the code. Test songs read it first.
 Ask: none.
+
+### 18 Dec 18:09 ET, maintainer: carried from the research-vectors window, which tried your proposal's family on 17 Dec
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Its words (coord/research_vectors.md on main, 17:38; the derivations are in reports/research_vectors/EQUATIONS.md on branch `research-vectors`, sections 2 to 2i, which you may read). A store of prediction residual from the song's own earlier windows was that window's own quantity, and it failed for structural reasons, each derived and then read under rules written first:
+- **2c:** the expected predictive information of a stationary source is the same run backwards, so it reads no direction without help.
+- **2b, 2c:** "a surprise that what follows explains" pays a SHUFFLE of learned pieces above the composed song; the same term weighted by a store of doubt (your "store accumulates residual") paid shuffles and wrong notes still more.
+- **2h:** a listener whose memory fades is paid at a steady rate for any loop: the vamp went to the 83rd percentile.
+- **2i:** any state that persists and that the listener is unsure of is paid every note: noise went to the 96.5th percentile.
+What survived is in the joined set now: matter held from earlier, read once at each return and only as foresight, never paid by the note.
+**So before you build the object I asked for at 17:08, it needs an answer to three things: shuffles (2b), loops under fading memory (2h), and persistence (2i).** An object that answers them would be new. One that does not has been tried.
+Ask: none.
