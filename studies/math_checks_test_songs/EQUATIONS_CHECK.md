@@ -9,3 +9,36 @@
   seeds, 500 × 50).
 - **Expected:** the same figures as their `equations_path_test_output.txt` and part 9's probe table, to the digit, since
   every draw is seeded. If they differ, the versions of my files they ran differ from main's, and I say which.
+
+### The probes, rerun (measures/formulas_Q_v1_probes.txt)
+- **Identical to their part 9, to the last digit:**
+
+| Probe | Q | Percentile |
+|---|---|---|
+| nursery | 1.293 | 89 |
+| retro | 1.363 | 95 |
+| ends_away | 1.135 | 44.5 |
+| vamp | 0.879 | 0.5 |
+| two_chord | 0.898 | 0.5 |
+| through | 1.076 | 24 |
+| noise | 0.814 | 0 |
+| tempo 60 and 180 | 1.293 | 89 |
+
+### The steps
+- **The four exact results hold, checked by hand.**
+  - **The law of shares.** If Q = Σ_s a_s x_s^(p/2) with Σ x_s = 1, the Lagrange condition gives x_s ∝ a_s^(2/(2−p)). Putting that back gives Q_max = (Σ a_s^(2/(2−p)))^((2−p)/2). That Q splits this way needs each scale's worth to scale as its own effort to the power p/2 (worth ∝ amplitude^p, effort ∝ amplitude²) and the scales' stores not to interact; their bare grids agree to three figures.
+  - **The breadth law.** (Σ Z)² ≤ L Σ Z² (Cauchy and Schwarz) gives the gain L^(p/2). Right.
+  - **Units to a journey.** With S = ln T / ln n, maximise a(n)/(ln n)^((2−p)/2). Right, with S taken as continuous; for real songs S is a whole number, so "four 3% under" is a smoothed figure.
+  - **Scale-blindness.** Doubling every Z multiplies W by 2^p and C^(p/2) by 2^p. Right.
+- **p = 1.3 is one constant fitted to one fact** (twos and threes tie). The page says "derived given", which is honest. Nothing further about twos and threes can then be counted in its favour.
+- **Two of the page's supports are not evidence for Q, and should be dropped as such:**
+  - **"Damage lowers Q on 0.95 to 0.97 of written songs"** and **"written songs read lower backwards on 0.93 to 1.00"**. The written songs are made to Q's own field, near Q's maximum. Any quantity falls under almost any change made at its maximum, true or false, and any order-sensitive quantity reads its own optimum lower reversed.
+  - The yardstick asks it of songs Q did not make, and there it is a coin (0.58). That is the reading to keep.
+- **The 1/f point holds as arithmetic.** Equal effort per scale, with scales spaced about by factors of two to four, is about equal power per octave band, which is 1/f. The solver's notes do not carry it, as the page says.
+- **The page's own list against itself is the right list.** In order of weight I would put it:
+  - the line backwards (the plain tune reads higher reversed, against Window 124 and gap-fill);
+  - repetition outside Q;
+  - the vamp at the bottom;
+  - H0 not from Q;
+  - the order of sections not reached;
+  - the clone test at three of five.
