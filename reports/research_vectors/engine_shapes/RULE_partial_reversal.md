@@ -45,3 +45,11 @@ The thirteen are the maintainer's.
 - The formulas window found (16:24) that the solver had written square waves since version 4: whole sections flat at the top or flat at home. A square wave has no shape inside a line to turn round, so "the arrow lives in the order of lines and sections, not inside the line" is exactly what a square wave would show. **That half is withdrawn as a finding.**
 - The maintainer's partial reading on the thirteen is on the engine's songs, and stands. Their fourth to seventh readings say the same as my withdrawn half: the failure is mostly in the order.
 - **Read again, the same rule and the same expectations, on the mended solver** (`equations.write` at the formulas window's head, LEVELS_BUG off). One run; it follows.
+
+## Read again on the mended solver (16:50 ET, one run; the made-up half unchanged)
+| solver, 20 | tune reversed | chords reversed | lengths reversed | all |
+|---|---|---|---|---|
+| lower on | **0.85** (−1.34 sd) | 0.65 (−0.39 sd) | 0.65 (−0.82 sd) | 1.00 (−1.94 sd) |
+
+- **On the songs Q writes, Q does read direction inside the line,** above all in the tune. The 16:05 claim was the square waves', and stays withdrawn.
+- My expectation put chords first and the tune second. It is the other way round.
