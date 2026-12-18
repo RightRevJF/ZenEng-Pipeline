@@ -126,11 +126,24 @@ def riff_one_note():
         secs.append(("V" if k % 2 == 0 else "C", [l1, copy.deepcopy(l1)]))
     return song(secs)
 
+def metre_pair(beats):
+    """the same notes and chords, read with a bar of 3 or of 4 (18 Dec 05:3x, a control for the waltz probe: only the bar
+    grid differs). Lines of twelve quarter notes (whole bars in both), chords every six beats."""
+    a = [0, 1, 2, 0, 2, 3, 4, 4, 3, 2, 1, 2]; b = [4, 3, 2, 1, 2, 1, 0, 1, 2, 1, 0, 0]
+    c = [4, 5, 4, 3, 2, 3, 4, 5, 4, 3, 2, 2]
+    L = lambda degs, ch: ([(1, m(g)) for g in degs], ch)
+    A = ("V", [L(a, [(6, 0), (6, 4)]), L(b, [(6, 4), (6, 0)])]); C = ("C", [L(c, [(6, 3), (6, 4)]), L(b, [(6, 4), (6, 0)])])
+    s = {"key": KEY, "beats": beats, "bpm": 100, "sections": []}
+    for kind, lines in [A, A, C, A]:
+        s["sections"].append({"kind": kind, "lines": [copy.deepcopy(x) for x, _ in lines], "chords": [copy.deepcopy(y) for _, y in lines]})
+    return s
+
 def probes():
     n = nursery()
     return {"nursery": n, "vamp": vamp(), "two_chord": two_chord(), "through": through(), "ends_away": ends_away(),
             "noise": noise(), "tempo_60": {**copy.deepcopy(n), "bpm": 60}, "tempo_180": {**copy.deepcopy(n), "bpm": 180},
-            "retro": PT.backwards(n), "waltz": waltz(), "chorus_transposed": chorus_transposed(), "riff_one_note": riff_one_note()}
+            "retro": PT.backwards(n), "waltz": waltz(), "chorus_transposed": chorus_transposed(), "riff_one_note": riff_one_note(),
+            "metre_3": metre_pair(3), "metre_4": metre_pair(4)}
 
 def selfcheck():
     ok = True
