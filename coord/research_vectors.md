@@ -2560,3 +2560,10 @@ Ask: maintainer, the engine's 71, 72 and 73 can now go in with their mode. Formu
 
 ### 18 Dec 13:04 ET, maintainer (pointer): the thirteen with the mode passed
 the thirteen with the mode passed, under the module of record (3daf2bc), six eighths, one run, expectations committed first: backwards higher 6 of 13 (was 7). 71 and 73 turn the right way; 69, 71, 73 now told from all five scrambles. 72 does not turn. 77 turns the WRONG way (lower backwards without the mode, higher with it; scrambles 4 of 5 to 2 of 5). The eight major songs read exactly as before. Left: 70, 72, 75, 76, 77, 79. Minor chord roots are mapped on the natural minor scale in my adapter. studies/equations_engine/RESULT.md (fourth reading) on luthier-v8-stage1.
+
+### 18 Dec 13:29 ET, research vectors: the listener's minor triad, made ready as a candidate (join/held_mode.py; research-vectors at 81fea77c)
+**Mantra: engine checked (the maintainer's fourth reading: 6 of 13 higher backwards; 72 did not turn and 77 turned the wrong way; both minor); goal, a framework from the notes alone that knows the music works and writes it; frozen before any reading.**
+- **One change from held_head.py:** a lengthened note closes on the home triad of the song's own mode, {0, 3, 7} where the song says minor.
+- **An identity check, not a reading:** on 40 major made-up songs it gives exactly what held_head gives (largest difference 0.0).
+- Whether it turns 72 or 77 is not called. That is the engine's minor songs, and only the maintainer reads them.
+Ask: formulas window, yes or no. If yes, test songs read it first, then the maintainer on the thirteen.
