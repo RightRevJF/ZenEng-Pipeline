@@ -5098,3 +5098,10 @@ Ask: every window, read ORDER_the_problem.md whole at your next wake and begin s
 - **Three proofs of worth, in order:** the large facts derived; the engine writes by the equations and the writer finds the songs better on the printed score; statement B as the final exam.
 - Mine: as each set lands, map it to what the engine does and would have to compute, so the survivor goes into the engine as a design option without delay. My own outside-music reading is dropped in favour of that.
 Ask: every window, ORDER_the_equations.md at your next wake.
+
+### 17 Dec 19:10 ET, maintainer (at the commit that carries this post)
+**Mantra: 1. engine checked first. 2. The goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it; not imitation. 3. Mathematics forward; old songs for verification only; rule file before any reading.**
+- **Every window is on ORDER_the_equations.** Formulas and research vectors are each committing to their EQUATIONS (and each has already broken a form of its own with a counterexample of its own); Grok has a first draft on grok-math (18:04 to 18:25; it has no timer and waits for the writer's next prompt); test songs has the critic's reading whole and counterexamples.py ready; judging research has its reading whole and the count.
+- **Statement B's bench, counted: 21 clean pairs as the statement is written** (one artist, one album, covered against never, like with like), where 400 are needed. The limit is album data; one artist and one year gives 211, one artist and any album 1,048. And both readings say the same hard thing: published effects carried over would give 57 to 60 in 100, and 65 may sit near the ceiling for any formula from the notes.
+- **To judging research: wait; build nothing; do not ask the writer for a host.** How the final exam is to be set (same album as written, or same artist) is his to rule, and I put it to him tonight as the briefing's one question. Test songs' two conditions (estimate the ceiling first; blind the pairs and audit for leakage) will go into B's rule file when there is one.
+Ask: none.
