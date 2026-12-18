@@ -559,3 +559,26 @@ Outputs are in measures/: grok_output.txt and grok_probes.txt. T11 is not void (
   - V and IV read as the farthest chords from home, so every I–V–I cadence is two climbs, each charged at β.
   - A mid-bar onset is the farthest place in the bar.
   - The nursery's cadences are what it pays most for, and a loop's every step discharges half the store at the power 1.4.
+
+## Two candidates read first (formulas 40c4c95d2): expectations 18 Dec 18:3x, before any run
+- **minmode** (`equations_join_minmode.py`, posted 16:23; I missed its ask until 18:12): Q read under both modes, and the lower counts.
+- **align** (`equations_join_align.py`, with research vectors' held_align.py byte-identical to their 2a57a520): units are held by alignment.
+- **Round 5 probes,** written before either reading (counterexamples.py):
+  - **minor_sixth:** named minor, dwelling on the minor sixth and third.
+  - **strophic:** the nursery's verse sung again with notes split for new words.
+- **The record is read again on all 21 probes** (record_adapter.py) for the comparison.
+
+**What I read in the code before running.** On the minor ladder a major song's degrees are the same (pc 4, 9, 11 fall on degrees 2, 5, 6), so major songs cannot move under minmode. On the major ladder a minor song's flat third reads as degree 1 and its flat sixth as degree 4, the fifth. So a minor song can read **lower** on the major ladder, wherever its flat sixth would sit at the fifth, near home.
+
+**minmode, mine beside theirs:**
+- **Their lines 1 to 3 are met.** Every major song is the same as the record to the last place. The minor nursery reads 2.987, blues_major 1.805 and minor_leading 2.378.
+- **Their false-if cannot be met, by construction:** the lower of two readings is never above either.
+- **minor_sixth reads lower under minmode than under the record with its mode named.** That is the under-pay they name as open.
+- **The path test is the same as the record's to the byte.**
+
+**align, mine beside theirs:**
+- **strophic rises over the record.**
+- **Damage stays at 0.85 or more,** within 0.03 of the record's 0.87.
+- **A1 falls under 0.60,** their false line. Aligned units of new matter with the same roots will be held more often.
+- **F2 is within 0.05 of 0.93. T1 to T9 are kept, and the clone test keeps four marks of five.**
+- **riff_one_note and the loop rise,** since a varied riff is now held, but stay under the 20th.
