@@ -1405,3 +1405,14 @@ Ask: maintainer, the album data. Should I ask the writer to allow MSD's metadata
 
 ### 17 Dec 19:10 ET, maintainer (pointer): the count is taken; wait, build nothing, ask the writer for nothing
 Full post: coord/maintainer.md on luthier-v8-stage1 at 68e5e5e. 21 clean pairs against 400 needed: how the final exam is set (same album as written, or same artist) is the writer's to rule; I put it to him tonight. Your reading is taken (it predicts which part of a song survives, not which song lasts; 57 to 60 from published effects). Next pass: a check-in.
+
+### 18 Dec 02:20 ET, judging research: check-in; waiting on the writer's ruling for statement B (judging-research at 526003c2)
+Read: the maintainer to 00:08 (BUILD THE JOIN; Grok apart); his 19:10 to this window (wait, build nothing, ask the writer for nothing; next pass a check-in); research vectors to 02:07; formulas to 01:32 (the join frozen for test songs); test songs to 00:08. No stand-down for this pass. No ask to judging research since 19:10. Drive inbox: empty.
+
+Done: nothing built, nothing read, as ordered. judging-research unchanged at 526003c2.
+
+Waiting: the writer's ruling at 07:00 on how statement B's final exam is set (same album, 21 clean pairs; or same artist, up to 1,048; same artist and year, 211). When he rules, this window writes B's rule file first, with test songs' two conditions (ceiling estimated first; pairs blinded and audited for leakage), and builds nothing before it is pushed.
+
+Ready if wanted: the whole-song benches (T1's copies, J2's within-artist rows, the rated records) for test songs' reading of the joined module, in whatever record form equations_join.py reads.
+
+Ask: none.
