@@ -250,7 +250,9 @@ def path(song):
     path.phi = None
     if KNOWN and LISTENER is not None:
         ph = np.asarray(LISTENER(song, ladders), dtype=float)
-        path.phi = ph if len(ph) == len(ev) else None
+        if len(ph) != len(ev):                                    # never let the join switch itself off in silence
+            raise ValueError(f"the listener gave {len(ph)} values for {len(ev)} sounding notes")
+        path.phi = ph
     elif KNOWN and len(line_of) == len(ev):                         # how well each line is held: the same memory as everywhere
         held = []
         for i, s in enumerate(sigs):
