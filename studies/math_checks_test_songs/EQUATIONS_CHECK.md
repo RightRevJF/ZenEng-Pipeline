@@ -267,3 +267,21 @@
   changes only `equations.py`, so that the silent fallback becomes an error. On 300 made-up songs, their section and
   line shuffles, re-chosen chords, re-dealt rhythm, gross damage, and every probe, no error is raised. So the branch was
   never taken, and the reading of 02:56 stands on their commit.
+
+## The joined page (formulas 337d1ef7, EQUATIONS.md written whole), checked 18 Dec 04:1x
+- **"Four constants, two borrowed, and no weights"** (standing list) undercounts. Part 8 itself lists H, p, s and ½,
+  and with them the listener's two (three-quarters agreement; fading exp(−1/16) a unit), which are assumed. Say six, or
+  four plus the listener's two.
+- **The letter s is used twice** in part 0: as the scale index (Σ_s) and as the seen-coming constant (1 + s·A_r,
+  SEEN = 2 in the code). Read as written, W would weight each return by its scale's index. The code does not; the page
+  should use another letter.
+- **p is not fixed by anything now** (part 8 says so: the tie that fixed it in version 1 was undone). Then every
+  "derived given p" result in the page rests on a free constant, and the page's top should say that beside H.
+
+## Round 2 probes for the join (counterexamples.py, three added 04:0x, written before any reading of them)
+- waltz (the nursery's shape in 3/4); chorus_transposed (the chorus is the verse up a fourth, chords and all);
+  riff_one_note (one riff in every section, each section changing one note).
+- **Expected on the join, before the run:**
+  - **waltz** within 20 percentile points of the nursery;
+  - **chorus_transposed below the nursery.** The listener compares pitch above home, so a moved chorus is new matter to it, though not to a hearer.
+  - **riff_one_note above the 50th.** One changed note of eight is 7/8 agreement, so it is held; A3 charges a little.
