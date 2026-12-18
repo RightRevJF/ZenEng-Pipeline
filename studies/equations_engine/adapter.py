@@ -22,7 +22,8 @@ def _deg(pc, tonic):
 
 
 def song_of(rec, eighths=False):
-    bar = rec["bar"]; nb_ = (bar // 6 if eighths and rec.get("metre") in ("6/8", "9/8", "12/8") else len(rec["beats"])); unit = bar / nb_; tonic      # eighths=True (18 Dec, second reading): a compound metre is passed as its eighths (6/8 as six beats a bar), not as its dotted beats = rec["key"]["tonic_midi"] % 12
+    # eighths=True (18 Dec, second reading): a compound metre is passed as its eighths (6/8 as six beats a bar), not as its dotted beats
+    bar = rec["bar"]; nb_ = (bar // 6 if eighths and rec.get("metre") in ("6/8", "9/8", "12/8") else len(rec["beats"])); unit = bar / nb_; tonic = rec["key"]["tonic_midi"] % 12
     quarter = (rec.get("tempo") or [{}])[0].get("quarter") or rec.get("bpm")
     barchord, secs, t = [], [], 0
     for name, kind, nb in rec["form"]:
