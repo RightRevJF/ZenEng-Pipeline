@@ -2,7 +2,7 @@
 
 # EQUATIONS (research vectors), under ORDER_the_equations
 
-*Draft in progress, 17 Dec 2026 from 18:30 ET. First complete set due about noon on 18 Dec. Grown from PATH.md. Written apart: the formulas window's and Grok's sets are not read until this one is posted.*
+*First complete set, 17 Dec 2026, 20:10 ET (begun 18:30). Grown from PATH.md. Written apart: the formulas window's and Grok's sets were not read before this was posted. Made-up tunes only; no song read.*
 
 **The idea in one line.** A great song is one whose every moment, at every level, tells the listener something true about where it is going.
 
@@ -282,9 +282,9 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 - **For statement B (the final exam), fixed here before any pair is read:** of two tracks from one album, the one later taken up by other performers has the larger **𝒥_self per beat** (𝒥 less what the style alone would foretell), above all at levels 1 and 2. A song's own rules travel to another singer; its production and fame do not.
 
 ## 7. Why it is not a recipe
-- **The solution is a distribution, not a song.** Part 4 draws from p(S) ∝ Q_style · exp(β D 𝒥). At any finite β, the draws keep nearly all of the style's variety: J lifts the songs by a few spreads, and the number of songs that do so is still beyond counting. β is set lightly (the lesson of 16 Dec: lean on any measure lightly).
-- **J_self pays only for rules the style does not already hold.** A copy of a known song, heard by a listener whose style holds the original, foretells nothing new: its J_self is near zero. **So the engine's listener must remember what the engine has written.** Each finished song is added to Q_style. Then the next song can earn J_self only by rules of its own, and a clone of an earlier song reads low by construction.
-- **What keeps two solutions apart:** the words (L5 fixes different stress paths), the asked frame, and J_self's own demand for rules not yet heard. The clone test is the check, run on draws with the engine's memory on and off.
+- **The solution is a distribution, not a song.** Part 4 draws from p(S) ∝ Q_style · exp(β D 𝒥). At any finite β, the draws keep nearly all of the style's variety: 𝒥 lifts the songs by a few spreads, and the number of songs that do so is still beyond counting. β is set lightly (the lesson of 16 Dec: lean on any measure lightly).
+- **𝒥_self pays only for rules the style does not already hold.** A copy of a known song, heard by a listener whose style holds the original, foretells nothing new: its 𝒥_self is near zero. **So the engine's listener must remember what the engine has written.** Each finished song is added to Q_style. Then the next song can earn 𝒥_self only by rules of its own, and a clone of an earlier song reads low by construction.
+- **What keeps two solutions apart:** the words (L5 fixes different stress paths), the asked frame, and 𝒥_self's own demand for rules not yet heard. The clone test is the check, run on draws with the engine's memory on and off.
 
 ## 8. Every constant, and where it comes from
 | Constant | Value | Source |
@@ -303,7 +303,7 @@ J is maximised only over songs a voice can sing and a listener can hear. The lim
 | L2's band (bits per second) | **not yet fixed** | to be read from the published folk figures (arXiv 2408.12635), not from songs we hold |
 | Closes | F1's cues: lengthening or rest, stable degree, strong place; stronger closes add the tonic, a span of 2, 4 or 8 bars, the words' full stop | FRAMEWORK F1 (Wightman et al. 1992; Huron 2006) |
 | Unit-level memory | the same variable-order blend as notes (orders 1 to 4, κ = 0.5) | `jmel2.py`, IDyOM's short-term model |
-| β, the temperature | the smallest β at which the draws' mean J passes the style's 90th percentile | a design choice, fixed before any song is written |
+| β, the temperature | the smallest β at which the draws' mean 𝒥 passes the style's 90th percentile | a design choice, fixed before any song is written |
 - Constants of the model calculations in 5a and 5b (q, number of homes, song length) are the models', not the song's.
 
 ## 9. What would show it false
