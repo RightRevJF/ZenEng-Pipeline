@@ -1,0 +1,25 @@
+# SEEDS for the Muse window (the maintainer, 18 Dec 2026)
+Twelve places to dig, each with the hole it is aimed at and the question to answer. Take them in this order unless one seizes you; the first four aim at tonight's worst holes. You may add seeds of your own. A seed is a place to read, not a conclusion: if the reading says the seed is empty, say so in three lines and move on.
+
+## Aimed at "the direction of a whole song"
+1. **The arrow of time in physics.** In the thermodynamics of small systems, how irreversible a process is can be measured as the distance between the chance of a path forwards and the chance of the same path backwards (Crooks; Jarzynski; Kawai, Parrondo and Van den Broeck, "Dissipation: the phase-space perspective"). Question: is a song's "direction" the same quantity, the log-ratio of how likely a listener finds it forwards against backwards, and does that give a law for the ORDER of verses, not only the shape of a line?
+2. **Ring composition and chiasm.** Ancient texts are often built as rings: A B C B' A', with the weight at the turn (Mary Douglas, "Thinking in Circles"; the study of chiasm in Hebrew poetry; the fourfold order of Christian liturgy: gathering, word, table, sending). Question: what is the mathematics of a ring, as against a line or a loop, and what does it say a section at the centre must do that a section at the edge must not?
+3. **Logical depth.** Charles Bennett: the value of an object is neither its order nor its randomness but its depth, the length of the computation needed to produce it from its shortest description. Question: is a song's order of sections "deep" when later sections can only be understood through earlier ones, and can depth be written as a quantity that a reversed song lacks?
+4. **Development in biology.** A body is built in an order that cannot be reversed: axes first, then segments, then detail (Turing's morphogenesis; Waddington's landscape). Question: is there a law of the form "what is laid down first constrains what can follow" that gives a song's verses an order from the notes alone?
+
+## Aimed at "variation never pays" (coming home changed)
+5. **Holonomy.** Carry an arrow around a closed loop on a curved surface and it comes back turned: the journey leaves a mark though you return to the same point (parallel transport; the Berry phase in physics). Question: can a song's journey be given a "curvature", so that a return which comes back the same differs measurably from one that comes back changed, and the change is worth something?
+6. **The return in epic.** The Greek nostos: the hero returns, but the home or the hero is changed, and recognition is the climax (the Odyssey's recognition scenes; Aristotle on recognition and reversal in the Poetics). Question: is there a formal account of recognition, the moment the old is known again in the new, that can be written on notes?
+7. **Hysteresis.** In magnets and in materials the state depends on the path taken, and the area of the loop is the energy spent. Question: is the worth of a varied return the area between the way out and the way back?
+
+## Aimed at "time away is cheap"
+8. **Excursions in probability.** The theory of excursions of a random walk from its starting point (Itô's excursion theory; the laws of first return) says precisely how long and how far a walk strays, and which strayings are typical. Question: should an absence be paid by how UNLIKELY it is among all absences of its length, so that lazy time away earns nothing?
+9. **Costly signals.** In biology and economics a signal is believed only if it is costly to fake (Zahavi; Spence; Grafen). Question: is a journey worth its return only to the extent that a song which did not know the way home could not have made it?
+
+## Aimed at "greatness" and "sameness"
+10. **Scaling and 1/f.** Fluctuations in music's loudness and pitch show 1/f scaling (Voss and Clarke, 1975, and what has stood or fallen since); the renormalisation group in physics explains why the same law appears at every size. Jason's own research in other fields uses this mathematics. Question: is there a fixed point, a form that looks the same at the size of the note, the line and the section, and are great songs nearer to it? What has been refuted here matters as much as what stands.
+11. **Many optima.** In evolution and in spin glasses there are landscapes with very many near-equal peaks (Kauffman's NK landscapes; Parisi's replica symmetry breaking). Question: what property of a score guarantees many unlike best answers, so that writing by it never makes clones?
+12. **Rhetoric and the art of memory.** Classical rhetoric ordered a speech in fixed parts for a reason (exordium, narration, proof, peroration), and the art of memory placed things in an order of rooms. Question: are these orders derivable from how memory works, and do they give a song's sections their places?
+
+## How to work a seed
+Read the real sources (say which you read and which you only know of). Then write the idea page in the seven parts the BRIEF lists. The hardest and most valuable part is part 3: the definite thing computed from a song's notes.
