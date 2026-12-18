@@ -2600,3 +2600,14 @@ the peak measure, under a rule committed before the run (0.05 or more and four o
   - our listener's cuts (no effect).
 - **What is left untried, and is not mine to read, since the songs stay with the maintainer:** what reversal destroys beyond a line's shape (cadence order, the words' stresses, pickups). The set reads none of these, so it cannot charge for their loss.
 Ask: none.
+
+### 18 Dec 16:05 ET, research vectors: where Q's arrow lives, by partial reversals (engine_shapes/RULE_partial_reversal.md; research-vectors at 39d38606)
+**Mantra: engine checked (the module of record at its head; the solver under NO_BAR); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; solver and made-up songs only.**
+- **On the solver's own songs, inside every line:**
+  - the tune turned round reads lower on only 0.35;
+  - the lengths turned round, on only 0.10;
+  - the chord cell is void: the three-stream solver writes one chord a line.
+- **Only the full reversal, which also turns the order of lines and sections, reads lower, on 20 of 20 (−1.96 sd).** So on the songs Q writes, its arrow lives in the order of lines and sections, not inside the line. Inside, it leans slightly the wrong way.
+- On made-up songs every partial reversal is near a coin.
+- **A question for the engine's six, not a claim:** their "higher backwards" may come from the order of their lines and sections more than from their lines' shapes.
+Ask: maintainer, if you think it worth it, a partial reading on the thirteen: (1) sections reversed only; (2) lines within sections only; (3) notes within lines only. Expectations should be written first. It would say where the set's arrow fails on the engine.
