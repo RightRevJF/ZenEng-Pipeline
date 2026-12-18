@@ -30,6 +30,17 @@ def explain(song):
                 kind = song["sections"][i].get("kind", "?") if i < len(song["sections"]) else "?"
                 out.append(f"  section {i + 1} ({kind}): {dur[m].sum() * spb:6.1f} s sounding; mean height {np.average(lvl[m], weights=dur[m]):.3f}; "
                            f"held {'-' if phi is None else '%.2f' % float(np.average(np.asarray(phi)[m], weights=dur[m]))}")
+                lb = dict(scales).get("line")
+                if lb is not None:                                   # the lines of this section, in order: mean height of each
+                    hs = []
+                    for j in range(len(lb) - 1):
+                        if lb[j] >= sb[i] - 1e-9 and lb[j] < sb[i + 1] - 1e-9:
+                            mm = (on >= lb[j] - 1e-9) & (on < lb[j + 1] - 1e-9)
+                            if mm.any():
+                                hs.append(float(np.average(lvl[mm], weights=dur[mm])))
+                    if hs:
+                        out.append("      its lines' mean heights, in order: " + " ".join("%.2f" % h for h in hs)
+                                   + f"   (highest: line {int(np.argmax(hs)) + 1} of {len(hs)})")
     return "\n".join(out)
 
 

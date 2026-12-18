@@ -264,6 +264,23 @@ def _bar_events(pos, dur, rung):
     return [(pulse, rung), (dur - pulse, 0)]
 
 
+def _one_key(song):
+    """A section may carry its own key (18 Dec: the engine's songs lift by a step). Its notes are then read above ITS
+    home: here they are moved back to the song's key before anything else reads them, so the ladder and the listener
+    both see the same degrees as before the lift. The lift itself is not read: it earns nothing and costs nothing."""
+    if not any("key" in sec for sec in song["sections"]):
+        return song
+    out = dict(song)
+    out["sections"] = []
+    for sec in song["sections"]:
+        sh = sec.get("key", song["key"]) - song["key"]
+        s2 = {k: v for k, v in sec.items() if k != "key"}
+        if sh:
+            s2["lines"] = [[(d, None if m is None else m - sh) for d, m in ln] for ln in sec["lines"]]
+        out["sections"].append(s2)
+    return out
+
+
 def read_mode(song):
     """the mode from the notes alone: which third above home does the song dwell on?"""
     dwell = {3: 0.0, 4: 0.0}
@@ -286,6 +303,7 @@ def read_mode(song):
 def path(song):
     """-> on, dur, X (sounding time; one column for each stream: harmony, between, tune, bar) and the bounds of the
     song's own bars, lines and sections"""
+    song = _one_key(song)
     if READ_MODE in (1, 2):
         song = dict(song)
         song["mode"] = read_mode(song)
