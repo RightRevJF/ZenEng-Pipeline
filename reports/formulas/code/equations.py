@@ -61,6 +61,8 @@ P_WORTH = 1.3
 SEEN = 2.0           # s: how much a return seen coming adds, at most (version 2; 1 to 3 give the same shapes)
 SPAN_SEC = 4.0       # H: how far ahead a return can be enjoyed, in seconds (borrowed: the felt present, 2 to 8 s)
 TEMPO = 120.0        # beats a minute, where a song does not say
+KNOWN = 0            # 1: a return is also seen coming when the stretch has been heard before (version 3, on trial;
+                     #    equations_known.py switches it on). 0: version 2 exactly.
 HEARD = 0.0          # the heard ladder is WITHDRAWN (it was 3.0); see the note at the top
 RHO = 4
 
@@ -76,7 +78,7 @@ def away_for(p):
 
 
 # ------------------------------------------------------------------ the account
-def account(Z, dur=None, p=None, real=None, H=None, s=None):
+def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None):
     """-> (worth, cost): worth = sum over falls of (store paid)^p x (1 + s A); cost = sum of Z^2 x length. Z >= 0.
     dur: each unit's length in the scale's own count (memory counts in these). real: its length in beats (real time).
     A (version 2): for how long the return was seen coming. At each unit of the fall before the landing the listener
@@ -112,6 +114,10 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None):
                     togo = real[i] * (Z[i] - Z[e]) / (Z[i - 1] - Z[i])
                     seen += math.exp(-max(togo - real[i], 0.0) / H) * (1.0 - math.exp(-real[i] / H))
                 seen = min(seen, 1.0 - math.exp(-float(real[top + 1:e].sum()) / H))
+            if s and H and phi is not None:
+                # version 3: the stretch from the top to the landing is matter the listener holds (phi, 0 to 1): he
+                # knows from the top's first moment when home comes, however sudden the drop
+                seen = max(seen, float(np.mean(phi[top:e + 1])) * (1.0 - math.exp(-float(real[top:e].sum()) / H)))
             worth += (held * share) ** p * (1.0 + s * seen)
             kept[:e] *= (1.0 - share)
             kept[e] = 1.0
@@ -146,7 +152,7 @@ def _parent(mid, bounds):
     return np.clip(np.searchsorted(bounds, mid, side="right") - 1, 0, len(bounds) - 2)
 
 
-def core(on, dur, X, scales, p=None, detail=False, H=None):
+def core(on, dur, X, scales, p=None, detail=False, H=None, phi=None):
     """on, dur: the path's steps. X: one column for each STREAM (or a plain vector: one stream).
     scales: [(name, bounds), ...] from the smallest unit above the note upward.
     At each scale and in each stream, Z = (the unit's mean) - (the mean of the unit that holds it), where above zero.
@@ -166,7 +172,7 @@ def core(on, dur, X, scales, p=None, detail=False, H=None):
     parts = {}
     par = means[0][_parent(on + dur / 2, scales[0][1])] if scales else np.tile(song_mean, (len(X), 1))
     Z = np.clip(X - par, 0, None)                                 # the notes, in the smallest unit
-    w, _ = account(Z.sum(1), dur, p, real=dur, H=H)
+    w, _ = account(Z.sum(1), dur, p, real=dur, H=H, phi=phi)
     c = float(((Z * Z).sum(1) * dur).sum())
     W += w; C += c; parts["note"] = (w, c, 1.0)
     for i, (name, b) in enumerate(scales):
@@ -175,7 +181,7 @@ def core(on, dur, X, scales, p=None, detail=False, H=None):
         Z = np.clip(means[i] - par, 0, None)
         width = np.diff(b)
         u = float(width.mean())
-        w, _ = account(Z.sum(1), None, p, real=width, H=H)
+        w, _ = account(Z.sum(1), None, p, real=width, H=H, phi=None if phi is None else _unit_means(on, dur, phi, b))
         c = float(((Z * Z).sum(1) * width).sum())
         W += u * w; C += c; parts[name] = (u * w, c, u)
     q = (W / T) / (C / T) ** (p / 2) if C > 0 else 0.0
@@ -230,6 +236,16 @@ def path(song):
             g = sec_of[i] - sec_of[j]
             held[g] = max(held.get(g, 0.0), _agree(s, sigs[j]))
         nov.append(max(0.0, 1.0 - sum(v * (g + 1.0) ** -0.5 for g, v in held.items())))
+    path.phi = None
+    if KNOWN and len(line_of) == len(ev):                         # how well each line is held: the same memory as everywhere
+        held = []
+        for i, s in enumerate(sigs):
+            got = {}
+            for j in range(i):
+                g = sec_of[i] - sec_of[j]
+                got[g] = max(got.get(g, 0.0), _agree(s, sigs[j]))
+            held.append(min(1.0, sum(v * (g + 1.0) ** -0.5 for g, v in got.items())))
+        path.phi = np.array([held[k] for k in line_of])
     on = np.array([r[0] for r in ev]); dur = np.array([r[1] for r in ev])
     X = np.array([r[2:] for r in ev], dtype=float).reshape(len(ev), 4)      # the four streams, a column each
     if HEARD and len(line_of) == len(X):
@@ -250,7 +266,7 @@ def Q(song, detail=False):
     if len(X) < 3:
         return (0.0, {}) if detail else 0.0
     scales = [(n, b) for n, b in scales if len(b) >= 3]            # a scale needs two units at least
-    return core(on, dur, X, scales, detail=detail, H=span(song))
+    return core(on, dur, X, scales, detail=detail, H=span(song), phi=path.phi)
 
 
 P = Q
