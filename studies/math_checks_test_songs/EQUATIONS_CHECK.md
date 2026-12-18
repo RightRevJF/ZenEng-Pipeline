@@ -408,3 +408,18 @@ Outputs are in measures/: join_head_output.txt and join_head_probes.txt; join_pu
 - **T4 (harmony re-chosen) moves less, not more** (median 0.63 sd against the join's 0.76). My expectation fails.
 - **T1 to T9:** met. **T11:** four marks of five (form 0.20).
 - **The solver's songs barely see the pull:** P1, P2 and every attack are within 0.07 of the join. F2 is 0.93 and A1 0.68.
+
+## NO_BAR (formulas ecfdd362, `equations_join_nobar.py`), read first. Expectations written 18 Dec 11:1x, before any run
+- **What it is:** the module of record (head) with the bar stream left out of the path, so three streams remain. With the switch off it gives the module of record to 0.0 on 20 made-up songs.
+- **Their expectations and false-if** are in the module's head. They go false if:
+  - damage falls under 0.85;
+  - 6/8 plain stays above 20 of 24 (research vectors' cells, now read: 9);
+  - the metre pair stays more than 15 points apart;
+  - or the nursery's reverse reads above it.
+- **Mine, where I add or differ:**
+  - **The metre pair closes to within 10 points.** I agree.
+  - **Damage by lengths falls under 0.83. Damage overall lands between 0.80 and 0.88**, so the 0.85 line is a near thing either way.
+  - **T6 (rhythm re-dealt) still reads differently, but its median falls from the join's.** T3, T7 and T8 hold.
+  - **The clone test keeps four marks of five.** "Notes a bar" and "duration ratios" keep their spread.
+  - **The tempo pair keeps its direction, and the nursery stays above its reverse.**
+  - **F2 and A1 are within 0.05 of the module of record** (0.93 and 0.68). P1 and P2 are as under the head, within 0.10.

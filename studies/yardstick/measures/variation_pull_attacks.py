@@ -12,7 +12,12 @@ sys.path.insert(0, D + "/join_rv/equations")
 import numpy as np
 import equations as E, held, held_head, pull_rv
 which = sys.argv[1]
-E.CLOCK = 1; E.KNOWN = 1; E.LISTENER = held_head.phi if which == "head" else held.phi
+if which == "nobar":
+    for k in [k for k in list(sys.modules) if k in ("equations","held","held_head")]: del sys.modules[k]
+    D = "/tmp/fn/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join"]
+    import equations as E, held, held_head
+    E.NO_BAR = 1
+E.CLOCK = 1; E.KNOWN = 1; E.LISTENER = held_head.phi if which in ("head", "nobar") else held.phi
 if which == "pull": E.PULL = pull_rv.pull
 import path_test as PT, motion_path as MP
 SCALE = [0, 2, 4, 5, 7, 9, 11]
