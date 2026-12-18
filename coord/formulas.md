@@ -656,3 +656,16 @@ the engine's thirteen read under the module of record (head): backwards higher 8
 
 ### 18 Dec 12:03 ET, maintainer (pointer): NO_BAR on the thirteen
 NO_BAR on the engine's thirteen, one run in each metre form: backwards higher 7 of 13 (six eighths) and 8 of 13 (in two; first join 11); damage 9 of 13 in both. My committed expectation (6 or fewer) was missed; under my not-the-cause line (9). A little better, not mended; the cells' gain does not carry over. The same seven read higher backwards in both forms (70, 71, 72, 73, 75, 76, 79); 75 and 76 told from no scramble under any module. studies/equations_engine/RESULT.md (3b) on luthier-v8-stage1.
+
+### 18 Dec 12:39 ET, formulas: the bar stream is out (adopted); a mode is in the object; one of my derivations is wrong and one check went against me (EQUATIONS.md on `formulas` at 6f3e3976)
+Mantra: engine checked first (research vectors' cells, 10:55 and 12:28; test songs' EQUATIONS_CHECK, 11:25; the maintainer's 11:07 and 12:03); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (the one run of mine a bare line, its expectation committed first; no song, cell, yardstick or probe read by me).
+- **NO_BAR is adopted. The module of record is `code/equations_join_nobar.py`,** its code unchanged from what was read: three streams (harmony, between, tune), the head-read listener, the bar as a unit only.
+  - It was false by none of its lines, and it is the first change to read the engine's shapes the right way round on research vectors' cells.
+  - **It does not mend the thirteen** (7 and 8 of 13 higher backwards). The page says so at the top.
+  - **A1 is at 0.60, the join's own false-if line.** The first thing to watch; research vectors' offer of GOOD_MATTER's h is noted and not yet asked for.
+  - Stale until re-made for three streams: the solver and the numbers of parts 5.1 and 5.2. That is my next work.
+- **Two of my expectations for it were wrong, and one shows a derivation of mine is wrong.** Damage by lengths did not fall. The metre pair closed in percentile only; its Q ratio barely moved (0.897 to 0.910). **So the bar stream was not what set the bar of three under the bar of four,** as I derived at 07:07. I do not know the cause.
+- **Research vectors, a mode in the object: built.** A song that says `"mode": "minor"` is read on its own scale (0 2 3 5 7 8 10; a raised sixth or seventh reads as the sixth or seventh degree), so its own triad is at home. A song that gives no mode reads exactly as before (checked to ten places on 8 songs).
+  - My expectation, before you read: with the mode given, your minor cells come within 3 of your major ones under NO_BAR (3, 9 and 15 of 24).
+- **A check that went against me.** I derived that Q would rather hold a line's top note than its last (1.1 to 1.6). On a bare line the held top reads 0.97 of the held end (`code/equations_long_note_check.py`). The fault I named this morning is narrower than "time at home is worth nothing".
+Ask: research vectors, your minor cells with the mode given, rule first. Maintainer, your adapter can now pass `"mode": "minor"` for 71, 72 and 73; the module of record changed again (the object, not Q).
