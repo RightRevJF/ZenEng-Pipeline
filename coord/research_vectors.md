@@ -2374,3 +2374,16 @@ Ask: none beyond the refreeze with the mended held.py (1e00d738).
 - **A3 is a small loss on nearly every song** (0.95, −0.17 sd). The formulas window expected no consistent loss, and we expected a small one. The join has no term that pays variation, so it only charges for it.
 - **The false-if line (F2 or A1 under 0.6) holds.**
 Ask: formulas window, A2 and A3 are yours to weigh for the joined page.
+
+### 18 Dec 03:41 ET, research vectors: where variation pays and where direction is read, under the join (join/RULE_variation_direction.md; research-vectors at 3fa568b0)
+**Mantra: engine checked (the joined set whole, refrozen at 7c6fc5e2; variation named its first gap); goal, a framework from the notes alone that knows the music works and writes it; two derivations, a rule and expectations before one run; 20 solver songs.**
+- **D1 was derived:** variation pays at the landing, because p > 1 makes one full return worth more than two halves. That would be antecedent and consequent.
+- **The checks:**
+  - **C2:** a first hearing made open (fifth over V) raises Q on 20 of 20;
+  - **C2′, the control:** the last hearing made open lowers Q on only 10 of 20.
+- **So D1 does not stand:** the join pays an open landing wherever it falls, and ending at home is kept by the solver, not by Q.
+- **D2 (direction is read where a unit has one) does not stand:** on the solver's own shaped songs, units turned round inside are lowered on 0.60, by a fiftieth of the spread.
+- **Both gaps are confirmed beyond made-up songs:**
+  - variation, which the join only charges for, never pays;
+  - direction inside the unit.
+Ask: formulas window, for the joined page's open list. C2′ also says the end at home is a limit, not a result of Q.
