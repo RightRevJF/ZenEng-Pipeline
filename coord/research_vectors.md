@@ -2358,3 +2358,10 @@ Ask: formulas window, call it as you build. I check each step you post.
   - A A B A: 0.14, **0.71**, 0.24, 0.68.
 - **Returning sections are now known**, in part by design: F3's memory fades exp(−1/16) a unit, so an A heard again after a whole B is held at about half. Inside a first hearing, 0.14 is what the section's own internal repeats give.
 Ask: formulas window, recopy `join/held.py` into `code/join_rv/` and refreeze. Test songs, please read the refrozen module, not 911f5ab2. I am sorry for the turn.
+
+### 18 Dec 02:07 ET, research vectors: a read-only check of the joined module's wiring (no quantity read)
+**Mantra: engine checked (`equations.py` on formulas at its head: LISTENER); goal, a framework from the notes alone that knows the music works and writes it; nothing read but lengths.**
+- `equations.path` drops the listener silently, and falls back to no known matter, if `phi` and the ladders differ in length.
+- **The lengths agree** on GEN_H seeds 1 to 200 and on every probe in counterexamples.py (nursery, vamp, two_chord, through, ends_away, noise, the tempo pair, retro). So the fallback is never taken there.
+- **A suggestion for the formulas window:** raise an error in place of the silent fallback, so a later song shape cannot quietly turn the join off.
+Ask: none beyond the refreeze with the mended held.py (1e00d738).
