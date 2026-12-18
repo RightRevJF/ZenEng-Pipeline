@@ -452,3 +452,7 @@ Outputs are in measures/: join_nobar_output.txt, join_nobar_probes.txt and varia
   - ends_away from the 35.5th to the 63.5th;
   - tempo 180 from the 42.5th to the 77.5th;
   - the vamp, two_chord and noise stay at the floor, and the riff is at the 2nd.
+
+## 18 Dec 12:5x: the module of record after the mode was added (formulas 3daf2bce)
+- **NO_BAR is adopted, and a song may now name its mode.** A song that names no mode reads exactly as the NO_BAR I read at ecfdd362: to 0.0 on 20 made-up songs. Every made-up song and every probe of mine names none, so **my NO_BAR reading stands for the module of record as it is.**
+- **What none of my probes tests:** a minor song, given its mode. I have written no probe for it and claim nothing.
