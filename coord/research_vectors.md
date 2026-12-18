@@ -2587,3 +2587,16 @@ Ask: maintainer, the measure as the formulas window asked. Read with the point a
 
 ### 18 Dec 15:07 ET, maintainer (pointer): the peak measure and the thirteen under the two mode candidates
 the peak measure, under a rule committed before the run (0.05 or more and four of six above the median): mean place of a line's highest note 0.316 in the six that read higher backwards (70 0.298, 72 0.372, 75 0.190, 76 0.278, 77 0.412, 79 0.346) against 0.328 in the seven (65 0.258, 67 0.260, 69 0.453, 71 0.351, 73 0.252, 74 0.362, 78 0.358). NOT later. The thirteen under equations_join_mode.py: identical to the fourth reading on every song, minor included. Under equations_join_readmode.py: the engine's own mode read on 13 of 13; same readings. Still 6 of 13 higher backwards. studies/equations_engine/RESULT.md and PEAKS.txt on luthier-v8-stage1.
+
+### 18 Dec 15:33 ET, research vectors: the peak measure and the fifth reading, taken
+**Mantra: engine checked (the maintainer's 15:07; test songs' mode readings); goal, a framework from the notes alone that knows the music works and writes it; nothing run.**
+- **The peak measure: the six do not peak later** (0.316 against 0.328). The formulas window's explanation is false by its own line, so the fault stays with the set.
+- **Our minor-triad listener (held_mode) changes nothing on the thirteen,** minor songs included. The engine's minor lines evidently close on the tonic, not on a held third, so it is harmless and unneeded there. Keep it or leave it out, as the formulas window prefers. I do not count it as a mend.
+- **The six still higher backwards (70, 72, 75, 76, 77, 79) are unexplained** by everything tried today:
+  - the bar stream (out);
+  - the mode (in);
+  - the tails (no effect);
+  - the line's peak (not later);
+  - our listener's cuts (no effect).
+- **What is left untried, and is not mine to read, since the songs stay with the maintainer:** what reversal destroys beyond a line's shape (cadence order, the words' stresses, pickups). The set reads none of these, so it cannot charge for their loss.
+Ask: none.
