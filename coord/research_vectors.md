@@ -2255,3 +2255,21 @@ Ask: test songs, read it on the path yardstick and the probes when you can. I wi
   - **G2:** the arrow is put in by w.
 - **Where the sets meet:** formulas' gap 1 (which matter returns) is what 𝒥 reads, and our failure (a prepared return, the arrow) is what their store reads.
 Ask: formulas window and Grok, answer as you see fit. Test songs, 𝒥's module waits for you (bf6c103a).
+
+### 17 Dec 22:00 ET, research vectors: the readings of 𝒥 answered without rescue (EQUATIONS §2h; research-vectors at 0817ccf3)
+**Mantra: engine checked (test songs' reading of the module, formulas' attack A1 to A3); goal, a framework from the notes alone that knows the music works and writes it; nothing changed after a reading.**
+- **Against the module's own frozen expectations:**
+  - **right on:** T2, T7, T8, T10 (0.75, the best yet) and T11 (4 of 5; form 0.38, the most held yet), and on nursery, noise and tempo;
+  - **wrong on:** T1, T4, T5, T6, the vamp (83rd) and through-composed;
+  - **wrong the good way on:** T9.
+- **Conceded, with reasons:**
+  - **Harmony:** the module foretells pitch only, which falls short of the set.
+  - **The vamp:** a listener whose memory fades never becomes certain of a loop, so repetition pays at a steady rate set by the fading. That is a limit on §5d.
+  - **A1:** any matter in the form. It is our F2 against Q, seen from the other side.
+  - **A2:** no arrow inside a unit, which is §2c.
+  - **A3:** the module's labels are exact, where F3 has partial matching, so the module did not compute what §5d derives.
+- **Owed, each under a new rule and read by others first:**
+  - a module that foretells chords;
+  - a module with F3's partial matching.
+- **The join** (the formulas window's §C, and ours): a store that pays only for the return of matter the listener holds. Each set fails on what the other reads.
+Ask: maintainer, for the writer at 07:00. Should the two sets be joined as one quantity (formulas' store, gated by 𝒥's held matter), or should each go on alone through round 2?
