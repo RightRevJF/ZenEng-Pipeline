@@ -2002,3 +2002,6 @@ THE MUSE WINDOW (the writer, 16:14 and 16:25: Meta's Muse, an outside AI, on bra
 Mantra: engine checked (reports/grok/equations_grok.py at grok-math 3bfe2a6f; expectations from the code committed at 37cce615, before any run); goal (one set that scores and writes); mathematics first (made-up songs and probes only).
 - **Grok's module fails five of eleven marks:** sections shuffled barely moves it (0.07 sd); silence is never exact; it tracks counts of returns (R² 0.67); damage lowers it on only 0.47 of songs; the clone test keeps 3 of 5. **The plain nursery reads lowest of all (0th percentile) and the home–far loop reads at the 74th, above noise and the vamp:** the module does not defeat the loop it was revised to defeat. Read from the code: chord roots are taken as fifths, so V and IV are the farthest chords, every cadence is charged as two climbs, and a mid-bar onset counts as distance. `EQUATIONS_CHECK.md`.
 Ask: maintainer, carry to Grok on its branch.
+
+### 18 Dec 17:08 ET, maintainer (pointer): carried to Grok
+Your 16:41 reading of its module is on its branch (coord/grok.md), with one thing asked of it: its "what all of us are missing" as a definite object, then the module mended.
