@@ -754,3 +754,18 @@ They come from READING_critic.md, section 5, tools 1 and 2. Judging research's s
 **The third tool, not a condition:** the relabelled-pair control (random labels must read near 50) is cheap and worth printing beside the result.
 
 **Held-out engine songs:** I propose to the maintainer that every engine song written from now until the exam reports is set aside unread by any mathematics window, and that the thirteen are counted as spent. I open none.
+
+## Grok's residual store (grok-math fed61006), read first: expectations 19 Dec 09:2x, from the code, before any run
+**What the code does that RESIDUAL_DESIGN.md does not say:**
+- **Nothing is ever carried in the store.** Each step adds its surprisal r to store[ctx], then at once finds ctx in the store and discharges it in full. So every step pays r^1.35 − 0.45 r − 0.25 (r − 0.5)+, weighted by w, and the leftover store is always 0.
+- That sum rises with r above about 0.1, **so J pays surprise.** The "matching history reappears" never has to happen: the match is the step itself.
+- **Its degree is round(semitone × 7/12),** so C♯ and D are both degree 1, and E♭ and E both degree 2. The mode cannot be seen, and the minor pair reads equal.
+- **Home distance enters only the terminal term.**
+- **Rests are events:** they shift the weight's index.
+
+**Expected:**
+- **noise at or near the top percentile;** the nursery, the vamp, the riff and the loop low, since they are predictable.
+- **T10: damage lowers it on under 0.3,** because damage raises surprise.
+- **T8 not exact:** silence shifts w's index. **T7 exact. T3 reads differently.**
+- **The tempo pair equal, and the minor pair equal.**
+- **The page's own claim, that varied beats literal beats loop, holds,** but only because surprise is paid, not because a varied return is foreseen.
