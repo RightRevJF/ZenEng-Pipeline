@@ -1,0 +1,72 @@
+===== 73
+Q 2.1704   (mode minor)
+  scale note     worth    649.239 (0.30 of all)   effort    485.927 (0.47 of all)
+  scale bar      worth    683.284 (0.32 of all)   effort    334.522 (0.32 of all)
+  scale line     worth    747.285 (0.35 of all)   effort    210.799 (0.20 of all)
+  scale section  worth     53.081 (0.02 of all)   effort      5.054 (0.00 of all)
+  section 1 (V):   32.4 s sounding; mean height 4.753; held 0.00
+      its lines' mean heights, in order: 3.00 5.40 3.60 6.00 5.64 5.75 5.80 3.50   (highest: line 4 of 8)
+  section 2 (V):   31.6 s sounding; mean height 4.703; held 0.34
+      its lines' mean heights, in order: 3.10 5.56 3.82 6.29 6.00 4.26 5.87 3.50   (highest: line 4 of 8)
+  section 3 (V):   31.6 s sounding; mean height 4.544; held 0.09
+      its lines' mean heights, in order: 3.36 5.11 3.60 5.62 6.18 4.26 5.67 3.38   (highest: line 5 of 8)
+  section 4 (V):   30.4 s sounding; mean height 4.862; held 0.00
+      its lines' mean heights, in order: 3.69 6.44 4.27 6.20 5.35 4.80 5.00 3.50   (highest: line 2 of 8)
+  section 5 (V):   36.4 s sounding; mean height 4.209; held 0.34
+      its lines' mean heights, in order: 3.36 5.50 3.67 6.22 4.90 5.30 5.25 3.29 1.33   (highest: line 4 of 9)
+SUMMARY 73 verses: [(4, 8), (4, 8), (5, 8), (2, 8), (4, 9)] second half in 1 of 5
+===== 75
+Q 1.8328
+  scale note     worth    435.104 (0.35 of all)   effort    237.396 (0.45 of all)
+  scale bar      worth    299.745 (0.24 of all)   effort     97.416 (0.18 of all)
+  scale line     worth    432.104 (0.35 of all)   effort    174.406 (0.33 of all)
+  scale section  worth     76.434 (0.06 of all)   effort     22.705 (0.04 of all)
+  section 1 (V):   28.6 s sounding; mean height 3.250; held 0.00
+      its lines' mean heights, in order: 3.45 2.00 2.80 4.91 3.00 4.25 3.10 2.36   (highest: line 4 of 8)
+  section 2 (V):   29.3 s sounding; mean height 3.110; held 0.00
+      its lines' mean heights, in order: 3.27 2.00 3.00 4.89 3.08 4.12 2.64 2.40   (highest: line 4 of 8)
+  section 3 (V):   27.9 s sounding; mean height 2.891; held 0.00
+      its lines' mean heights, in order: 2.78 2.17 3.09 4.44 2.45 3.56 2.80 2.00   (highest: line 4 of 8)
+  section 4 (V):   28.9 s sounding; mean height 3.494; held 0.00
+      its lines' mean heights, in order: 3.56 3.07 2.75 5.50 2.83 3.75 3.80 3.33   (highest: line 4 of 8)
+  section 5 (B):   13.6 s sounding; mean height 3.211; held 0.00
+      its lines' mean heights, in order: 3.44 2.30 3.80 3.33   (highest: line 3 of 4)
+  section 6 (V):   29.3 s sounding; mean height 3.018; held 0.00
+      its lines' mean heights, in order: 2.10 2.91 2.94 4.09 2.67 3.91 3.56 2.00   (highest: line 4 of 8)
+SUMMARY 75 verses: [(4, 8), (4, 8), (4, 8), (4, 8), (4, 8)] second half in 0 of 5
+===== 76
+Q 1.8750
+  scale note     worth    471.275 (0.35 of all)   effort    274.017 (0.49 of all)
+  scale bar      worth    431.634 (0.32 of all)   effort    152.827 (0.27 of all)
+  scale line     worth    394.743 (0.30 of all)   effort    127.280 (0.23 of all)
+  scale section  worth     36.897 (0.03 of all)   effort      4.116 (0.01 of all)
+  section 1 (V):   29.6 s sounding; mean height 2.475; held 0.00
+      its lines' mean heights, in order: 1.00 2.33 3.00 3.55 2.22 2.36 2.80 2.20   (highest: line 4 of 8)
+  section 2 (V):   29.3 s sounding; mean height 2.519; held 0.00
+      its lines' mean heights, in order: 1.08 2.67 3.80 3.12 2.36 2.67 2.64 2.22   (highest: line 3 of 8)
+  section 3 (V):   28.5 s sounding; mean height 2.610; held 0.31
+      its lines' mean heights, in order: 1.00 2.44 3.90 3.25 2.73 2.44 2.83 2.25   (highest: line 3 of 8)
+  section 4 (V):   29.6 s sounding; mean height 2.600; held 0.19
+      its lines' mean heights, in order: 1.30 2.62 3.00 3.42 2.56 2.70 2.73 2.22   (highest: line 4 of 8)
+  section 5 (V):   28.5 s sounding; mean height 2.662; held 0.00
+      its lines' mean heights, in order: 2.22 2.20 3.22 3.44 1.36 3.33 3.00 2.78   (highest: line 4 of 8)
+  section 6 (V):   31.1 s sounding; mean height 2.107; held 0.23
+      its lines' mean heights, in order: 1.09 2.44 3.09 4.11 1.20 2.50 1.92 1.00   (highest: line 4 of 8)
+SUMMARY 76 verses: [(4, 8), (3, 8), (3, 8), (4, 8), (4, 8), (4, 8)] second half in 0 of 6
+===== 79
+Q 2.0115
+  scale note     worth    376.024 (0.34 of all)   effort    185.615 (0.45 of all)
+  scale bar      worth    307.657 (0.27 of all)   effort     73.455 (0.18 of all)
+  scale line     worth    416.687 (0.37 of all)   effort    152.177 (0.37 of all)
+  scale section  worth     21.343 (0.02 of all)   effort      2.300 (0.01 of all)
+  section 1 (V):   27.9 s sounding; mean height 3.506; held 0.00
+      its lines' mean heights, in order: 2.78 2.40 2.90 4.10 4.80 3.30 3.95 3.75   (highest: line 5 of 8)
+  section 2 (V):   28.9 s sounding; mean height 3.481; held 0.00
+      its lines' mean heights, in order: 3.00 2.67 3.20 4.14 4.31 3.22 3.82 3.50   (highest: line 5 of 8)
+  section 3 (V):   28.2 s sounding; mean height 3.203; held 0.19
+      its lines' mean heights, in order: 2.30 2.50 2.90 2.78 4.55 3.30 3.56 3.60   (highest: line 5 of 8)
+  section 4 (V):   29.6 s sounding; mean height 3.386; held 0.12
+      its lines' mean heights, in order: 2.85 2.50 3.20 3.80 4.45 3.33 3.64 3.33   (highest: line 5 of 8)
+  section 5 (V):   28.9 s sounding; mean height 3.247; held 0.15
+      its lines' mean heights, in order: 2.62 2.44 2.92 4.00 5.00 3.45 3.91 1.83   (highest: line 5 of 8)
+SUMMARY 79 verses: [(5, 8), (5, 8), (5, 8), (5, 8), (5, 8)] second half in 5 of 5

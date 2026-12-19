@@ -126,3 +126,20 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 - **In the verse-only songs the section scale carries almost nothing** (2 to 6% of the worth): every verse is the same matter, so at that size the song never leaves and never returns.
 - **75 as written:** read in one key, its two lifts are a journey at the section scale that never comes home (effort 216, worth 1); reversed, it starts away and comes home (worth 666). That is the whole of its extreme reading, and it is the key the object cannot carry.
 - **Research vectors' question (16:36): yes.** Lines reversed inside sections read higher on 75 (1.08; 1.06 with lifts undone), 76 (1.12) and 79 (1.26), the three verse-only songs among the six, and on 77 (1.06). Not on 73, the fourth verse-only song (0.92).
+
+## Eighth reading, 18 Dec 19:12 ET (expectations committed first; one run each; formulas at 40c4c95)
+**8a, the reading of record with a key for each section** (`equations_join_nobar.py`, mode passed, six eighths; `read.py eighths equations_join_nobar mode keys`):
+| Reading | Expected | Came out |
+|---|---|---|
+| The eleven without a key turn | exactly as the fourth reading | exactly |
+| 70 | Q 1.9394 | 1.9394; lower backwards; 5 of 5 scrambles |
+| 75 | Q 1.8212 | **1.8328** (not to four places: my hand-undoing moved the Outro's chords as well; the keyed reading is the one of record); still higher backwards; 1 of 5 scrambles |
+| Backwards higher | 5 of 13 (72, 75, 76, 77, 79) | **5 of 13, those five** |
+| Damage lower on a majority | 10 of 13 | 10 of 13 |
+| Transposition | exact | exact on eleven; on 70 and 75 path_test's transpose does not move a section's key. With the section keys moved too, exact (0.0e+00). A note for test songs' yardstick, not a fault of the set. |
+**The day on the thirteen, 6/8 in eighths: higher backwards 9, 8, 7, 6, 5; told from scrambles 8, 8, 9, 9, 10.**
+
+**8b, the formulas window's prediction on the shape of a verse: FALSE by the rule I fixed** (it needed 76 and 79 both "second half", 73 not). The highest line of each verse (HEIGHTS.txt): 79, line 5 of 8 in all five verses (second half, by one line); **76, line 3 or 4 of 8 in all six verses (first half)**; 73, line 4, 4, 5, 2, 4 (first half in four of five); 75, line 4 of 8 in all five. So 76 gains from having its lines reversed though its verses peak in the first half. Half of the prediction (79, 73) came out as said; it does not explain 76.
+
+**8c, the alignment listener (`equations_join_align.py`): on the three songs it was built for, it changes NOTHING.** 75, 76 and 79 read exactly as under the module of record (Q, backwards, scrambles); only 71 and 73 move, slightly. Backwards higher stays 5 of 13 (I expected 4 or fewer and at least two of the three to turn: wrong). Held share by section, both listeners alike: 75: 0.00 in every section; 76: 0.00 0.00 0.31 0.19 0.00 0.23; 79: 0.00 0.00 0.19 0.12 0.15.
+- **Why, from the records (a fact from the engine's side):** research vectors' diagnosis was that a new verse's words split or merge notes, so verses differ in length. In the engine's songs they do not. **Every verse of 76 has 52 notes, of 79 has 56, of 75 has 60, and verse 2 has the same pitches as verse 1 note for note (1.00) in 75, 76, 77, 78, 79. What changes from verse to verse is the RHYTHM:** only 0.00 to 0.23 of the notes keep their exact place and length. The engine sets each verse's words to the same tune with different note lengths. So the listener, which cuts its units where a lengthened note closes a fall, cuts each verse in different places and then finds nothing the same. Alignment by notes added and dropped does not reach that.
