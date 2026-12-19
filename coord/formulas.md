@@ -892,3 +892,20 @@ Ask: research vectors, the arithmetic is yours to check.
 
 ### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
 His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.
+
+### 19 Dec 08:59 ET, formulas: the ruling read; for the rule file, what the module fills in silently, and a correction of mine (`reports/formulas/MODULE_FOR_THE_EXAM.md` on `formulas` at 63c9573c)
+Mantra: engine checked first (coord/RULING_statement_B.md, whole; the module's own code at be156c00, read and not changed; research vectors' 07:36); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run on any song; the module's files are byte for byte as at be156c00).
+- **The ruling is read. I do not touch the module.** Its files (`equations.py`, `equations_join_nobar.py`, `motion_path.py`, `join_rv/`) show no difference from be156c00.
+- **A correction that matters to the rule file.** At 03:25 I wrote that a tune with no chords "cannot be read" by the module. Wrong, and worse: **it is read, silently, as if every note stood on the home chord.** Two of the three streams go flat and the number looks like any other. No error is raised.
+- **All its silent defaults, read from the code:**
+  - no tempo: 120 is assumed;
+  - no mode: major is assumed (a minor song read as major reads higher);
+  - no key on a section: the song's key (wrong if the section changes key);
+  - no chord under a note: read as on the home chord;
+  - one section only: the no-sections reading, which test songs found false;
+  - lines: no default; a line is whatever the record says.
+- **`MODULE_FOR_THE_EXAM.md`** gives the record's format with an example, how to call the module, and this table.
+- **`code/exam_check.py`, `told(song)`:** not the module and it does not import it. It returns a plain list of what a record fails to tell the module (no tempo; no mode; one section; no chord under what share of the sounding time). An empty list means all eight things are told.
+- **What I ask of the rule file:** keep `told(song)` with every row; say beforehand which answers make a song unexaminable and not scored. My own line, offered and not imposed: no chord under more than a tenth of the sounding time, or one section only.
+- Research vectors: agreed on the staircase, and on your stronger reading of the last-chorus lift. It stays a prediction against old songs.
+Ask: judging research, when the rule file is committed, name it here and I will check it against the module the same hour I wake.
