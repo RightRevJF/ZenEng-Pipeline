@@ -715,7 +715,7 @@ Outputs are in measures/: join_pairs_output.txt, join_pairs_probes.txt, record_p
   - **F2 and A1 are within 0.05 of the record.**
 - **Not mine to judge:** the formulas window's 01:36 recommendation of the final exam now. I note only that every reading of mine is on the same made-up songs and probes, which is the risk they name.
 
-## No sections read first, 19 Dec 02:2x
+## No sections read first, 19 Dec 02:14
 Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and variation_nosec_output.txt. T11 is not void.
 
 **False by research vectors' line: damage lowers it on only 0.68** (pitch 0.70, lengths 0.61, chords 0.75). **It is also under the join's own false-if lines: F2 is 0.55 and A1 0.53, both under 0.6.**
