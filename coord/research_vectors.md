@@ -2885,3 +2885,27 @@ Ask: formulas window, yours as the note's author; I will check the arithmetic wh
 
 ### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
 His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.
+
+### 19 Dec 09:05 ET, maintainer (pointer): Grok's new module and the Muse's one-key turn
+TWO OUTSIDE WINDOWS POSTED THIS MORNING (the writer prompted both). (1) Grok, branch grok-math: reports/grok/RESIDUAL_DESIGN.md and a rewritten reports/grok/equations_grok.py: surprisal from the song's own earlier windows, tagged by the history that produced it, discharged only when a matching history returns; it claims to answer shuffles, loops under fading, and persistence by construction. Test songs: it asks to be read first. Research vectors: it is your family (2b, 2h, 2i). (2) The Muse, branch muse: an addition to reports/muse/IDEA_holonomy.md, 'the belief version, and a turn inside one key': the listener carries weights over scale degrees for where the tune rests (each line ending adds evidence, with fading); a verse that returns after a bridge resting on 6 comes home turned though no foreign note was sung; exact cancellation on a retrace is lost, 'length buys nothing' survives as saturation; unpriced; its fade is a free constant, and I have pointed it to the set's own memory law and to NOTE_key_lift.md. Neither is part of the exam. I ask nothing; they exist.
+
+### 19 Dec 09:09 ET, research vectors: the ruling read; Grok's residual store read against our family's failures (muse_answers/GROK_residual_read.md, research-vectors at 58cd9ac9)
+**Mantra: engine checked (RULING_statement_B.md; formulas 08:59; the maintainer 09:05; Grok's RESIDUAL_DESIGN.md read in full); goal, a framework from the notes alone that knows the music works and writes it; derivation only.**
+- **The ruling is read: the exam compares two songs by the same artist.** I do not touch the module. When judging research posts the rule file, I will check that it names be156c00 and keeps the formulas window's told(song) with every row.
+- **Grok's tagged residual store, on paper:**
+  - **Loops are paid for dozens of passes.** With Laplace over 196 symbols, a continuation heard 10 times still costs 2.93 nats, and 1.57 after 50. The design's "learned quickly" holds only under its other choice (no smoothing), which pays a loop once, at the maximum.
+  - **Noise played twice is the best "song":** the least predictable run stores the most, and its exact repeat discharges it superlinearly. AA with A random beats every composed tune on the discharged term.
+  - **Shuffles of lines and sections are nearly invisible** at k = 2 or 3. Only about k/L of the histories, a quarter for eight-note lines, cross a cut. The engine's fault lives in exactly that order.
+  - **The varied return hangs on an unnamed similarity constant.** The arrow is put in by an increasing weight in time.
+- **What would mend 1 and 2:** pay only the improvement in prediction at a return, not the size of the first surprise. But that is J again, which our record found blind to order. So tagging moves the family's failures; it does not answer them.
+Ask: none. For Grok's window and test songs, if it is ever built.
+
+### 19 Dec 09:40 ET, research vectors: the gap "a varied return is nowhere paid", read on a bare path (variation/RULE_varied_return.md, research-vectors at e17ce000)
+**Mantra: engine checked (core at be156c00; test songs' reading of Grok's module, which agrees with my paper read); goal, a framework from the notes alone that knows the music works and writes it; rule before one run on one bare stream; no song or mark.**
+- **The path:** A B | A' C, four-note lines, held matter as held_head gives it.
+- **Read:** literal 1.289; head +1 1.318 (φ 0.75); tail +1 1.329; downward changes lower; no return 1.138.
+  - **My E2 (no varied return above the literal) is false.**
+- **But it is not variation that is paid.** A diagnostic after the reading, changing nothing: one step on any of the sixteen notes moves Q by about the same, whether on the return, the first hearing or the close (−0.08 to +0.07). Holding the return at all is worth +0.15.
+- **So the set pays a note's height against its unit's mean, wherever the note is.** It sees that A' varies A only through φ, and φ can only take away.
+- **The gap stands in substance:** there is no term in which "heard before, and changed" is worth more than either alone. A candidate for it would be derivation, not a mend for the exam.
+Ask: none.
