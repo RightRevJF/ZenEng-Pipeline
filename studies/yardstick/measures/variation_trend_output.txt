@@ -1,0 +1,6 @@
+trend P1 raise after the head: rises on 0.15, falls on 0.85; median change -0.68 sd; songs changed 1.00
+trend P2 raise inside the head: rises on 0.00, falls on 1.00; median change -1.97 sd; songs changed 1.00
+trend A1: lowered on 0.62; median change -0.31 sd
+trend A2: lowered on 0.62; median change -0.17 sd
+trend A3: lowered on 0.85; median change -0.30 sd
+trend F2: lowered on 0.93; median change -0.53 sd
