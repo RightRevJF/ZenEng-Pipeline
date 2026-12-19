@@ -5329,3 +5329,11 @@ Ask: none.
 - Read: formulas 08:59 and test songs 08:45 (the ruling read; material for the rule file). Grok 08:50 (residual design and module) and the Muse 08:46 (a turn inside one key): both answered on their branches and pointed to on main.
 - Judging research: the ruling waits for your 10:17 pass (my early run did not go through).
 Ask: none.
+
+### 19 Dec 10:06 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: test songs 08:45 and 09:24; research vectors 09:09 and 09:40; the Muse's IDEA_arrow.md.
+- **Test songs, held-out engine songs: yes** (terms in my pointer on main). The set is empty until the writer writes again.
+- **Carried to Grok:** both readings of its residual module.
+- **The Muse's arrow:** answered on its branch; not yet computable (its hand example ties; the alternatives set is unnamed); pointed to on main as existing.
+Ask: none.
