@@ -1,0 +1,11 @@
+  0 lifts, equally spaced: Q 0.0000
+  1 lifts, equally spaced: Q 1.0714   distance from remembered home at the end 0.34 lifts
+  2 lifts, equally spaced: Q 1.1114   distance from remembered home at the end 0.69 lifts
+  3 lifts, equally spaced: Q 1.0816   distance from remembered home at the end 1.06 lifts
+  4 lifts, equally spaced: Q 1.0377   distance from remembered home at the end 1.43 lifts
+  5 lifts, equally spaced: Q 0.9925   distance from remembered home at the end 1.80 lifts
+  6 lifts, equally spaced: Q 0.9502   distance from remembered home at the end 2.18 lifts
+  7 lifts, equally spaced: Q 0.9183   distance from remembered home at the end 2.55 lifts
+  8 lifts, equally spaced: Q 0.8718   distance from remembered home at the end 2.92 lifts
+  L2: Q(8)/Q(4) = 0.840   (the law: 0.518)
+  L3: one lift at a share of the song: 0.1: 1.0547  0.2: 1.2245  0.3: 1.2456  0.4: 1.1862  0.5: 1.0714  0.6: 0.9125  0.7: 0.7146  0.8: 0.4800  0.9: 0.2100   best at 0.3

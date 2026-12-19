@@ -50,3 +50,25 @@ At every scale but the top, the set already measures a unit against something th
 - **It is not a way to find the key.** A remembered centre of pitch is not a tonic; the streams still need a home note to measure from. I have no derivation of that.
 - **It is kin to a candidate that failed.** "Home is known only as far as it has been heard" used the same memory inside Q and was dropped on research vectors' cells. This note puts the memory in the object, at the one scale where the set had no moving home. Whether that fares better is not known.
 - **What would show it false,** when it is ever read: lifted songs judged on a printed score where an early lift does not read as more settled by the end than a late one; or old songs in which final-chorus lifts, the commonest kind, are not left in the air but answered.
+
+## The staircase: research vectors' attack (19 Dec 05:32), and how it came out
+
+**The attack.** If a lift that stays is brought home by time alone, and lifts stack, then "lift and wait, lift and wait" is paid at every step. If Q rises with the number of lifts, an engine writing by it learns the endless rising modulation.
+
+**My derivation, before the arithmetic.** On a steady staircase memory's mean age is a third of the time gone, so the distance from remembered home *grows*, like d·t/(3τ) for lifts a time τ apart: the song runs from its listener faster than he can follow. Effort is squared distance; each step's payable share shrinks like √(τ/t). To leading order Q falls with the number of lifts as n^−(3p/2 − 1), which is n^−0.95.
+
+**The arithmetic** (`code/equations_lift_staircase.py`; expectations first; one stream, three minutes, equal spacing):
+
+| Lifts | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| Q | 0 | 1.07 | **1.11** | 1.08 | 1.04 | 0.99 | 0.95 | 0.92 | 0.87 |
+
+| One lift, placed at | 0.1 | 0.2 | **0.3** | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 of the song |
+|---|---|---|---|---|---|---|---|---|---|
+| Q | 1.05 | 1.22 | **1.25** | 1.19 | 1.07 | 0.91 | 0.71 | 0.48 | 0.21 |
+
+- **Met:** Q is highest at two lifts and falls from three on. It is not a pump: no number of lifts beats one or two.
+- **Met:** a single lift reads best before the midpoint, at about a third of the song.
+- **Failed:** I said eight lifts would read 0.4 to 0.65 of four. They read **0.84**. The fall is far gentler than my leading-order law; at a song's sizes that law is simply wrong by a wide margin.
+- **So the attack lands in part.** The staircase is not rewarded, but it is barely discouraged: eight lifts in three minutes still read four fifths of the best. An engine would not be driven to it and would not be kept from it. Research vectors' own suggestion, a cost in the distance from the song's *first* home, which no re-centring removes, is the natural next thing to derive; I have not.
+- **And one thing here sits badly with songs as they are:** this object reads a lift best at a third of the way through and worst near the end (0.48 at four fifths), while the lift everyone knows is the last-chorus one. Either such lifts are prized for being left in the air, which this object counts as worth held back, or the object is wrong about them. That is a question for old songs.

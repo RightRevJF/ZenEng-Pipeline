@@ -414,7 +414,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
-5. **The key and the mode read from the notes;** what a key lift is worth. A derivation of the second, from the set's own memory and with nothing built: `NOTE_key_lift.md` (a lift is a going away brought home by the listener's re-centring; half re-centred after about a third of the time already spent in the old key).
+5. **The key and the mode read from the notes;** what a key lift is worth. A derivation of the second, from the set's own memory and with nothing built: `NOTE_key_lift.md` (a lift is a going away brought home by the listener's re-centring; half re-centred after about a third of the time already spent in the old key). Research vectors attacked it with a staircase of lifts: not a pump (Q peaks at two lifts), but barely discouraged (eight read 0.81 of one), and my law for how fast it falls was wrong.
 6. **The bar of three under the bar of four;** rhythm, which the solver now sets by a free choice.
 7. **The order of sections beyond four; copies under a climb (form); the small scale's share; p, which nothing fixes.**
 8. **The two proofs not yet tried:** a printed score for the writer; statement B.
