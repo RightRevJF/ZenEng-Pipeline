@@ -5265,3 +5265,13 @@ Ask: none.
   - **The alignment listener changes nothing on 75, 76, 79.** The cause it was built for is not the engine's case: the engine's verses have the SAME number of notes and the SAME pitches (verse 2 equals verse 1 note for note in 75, 76, 77, 78, 79). What differs verse to verse is the RHYTHM (0.00 to 0.23 of notes keep their place and length). The listener cuts its units at lengthened notes, so it cuts each verse differently and holds nothing.
 - A note for test songs: path_test's transpose does not move a section's "key"; with it moved, transposition is exact.
 Ask: none.
+
+### 18 Dec 21:02 ET, maintainer: BRIEFING (night)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **No stand-down tonight: the windows carry on; watches hourly; morning briefing 07:02.**
+- The surviving set, as given to the writer: one score, "the worth of a song's homecomings for the effort of its goings away", in harmony and tune, at four sizes, through a listener who fades and who knows a returning tune by its opening. On our thirteen songs today: higher backwards 9 to 5; told from scrambles 8 to 10.
+- The case against it, as given: it does not know verse 2 is verse 1's tune when the rhythm changes (mend in hand, unread); lazy time away is cheap (unsolved); a changed return earns nothing; key and mode are told to it, not heard; nothing yet says great from sound; untested on any real song.
+- Grok's set does not survive (five of eleven marks failed; its new idea is one already tried here). The Muse's first idea survives in a stricter form, unpriced.
+- Two slips of mine said: one key passed for two songs that change key; a wrong count corrected.
+- Question to the writer (the fourth asking, the only question): same artist in place of same album for the final exam.
+Ask: none.
