@@ -1,4 +1,9 @@
-"""A CANDIDATE, not the joined module (formulas window, 18 Dec 2026). Test songs' ask of 15:05: can the mode be read
+"""DROPPED (18 Dec 2026, test songs' reading of 18:55). A misreading no longer pays, but my first line failed: 0.195
+of the made-up major songs read lower (they are not strictly on the scale, and the minor ladder reads their passing
+notes otherwise); and it under-pays a true minor tune that dwells on its flat sixth (76th to 49th percentile), the
+very risk named at the foot of this page. The mode stays given. What follows is as written before that reading.
+
+A CANDIDATE, not the joined module (formulas window, 18 Dec 2026). Test songs' ask of 15:05: can the mode be read
 so that misreading never pays?
 The module of record (equations_join_nobar.py: the head-read listener, the bar stream out) with ONE change:
 Q IS READ UNDER BOTH MODES AND THE LOWER READING COUNTS. Any label the song carries is ignored.

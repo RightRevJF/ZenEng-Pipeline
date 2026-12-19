@@ -1,4 +1,8 @@
-"""A CANDIDATE listener, not the joined module (formulas window composing; research vectors' file; 18 Dec 2026).
+"""DROPPED (18 Dec 2026). False by research vectors' own line at test songs' reading (A1 0.57), and it changed
+nothing on the engine's 75, 76, 79: their verses keep their notes and change their rhythm, which is a fault of the
+listener's CUTTING, not of its matching. What follows is as written before that reading.
+
+A CANDIDATE listener, not the joined module (formulas window composing; research vectors' file; 18 Dec 2026).
 The module of record (equations_join_nobar.py) with ONE change: the listener is research vectors' held_align.phi (their
 join/held_align.py, copied unchanged from their branch at 2a57a520) in place of held_head.phi. Two units are the same
 matter by ALIGNMENT, which allows notes put in and left out (the longest common run of pitch and root, over the longer
