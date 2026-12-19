@@ -12,6 +12,11 @@ sys.path.insert(0, D + "/join_rv/equations")
 import numpy as np
 import equations as E, held, held_head, pull_rv
 which = sys.argv[1]
+if which == "trend":
+    for k in [k for k in list(sys.modules) if k in ("equations","held","held_head","motion_path","JJ_module")]: del sys.modules[k]
+    D = "/tmp/ft/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join", D + "/join_rv/equations"]
+    import equations as E, held, held_head
+    E.NO_BAR = 1; E.TREND = 1
 if which == "lines":
     for k in [k for k in list(sys.modules) if k in ("equations","held","held_head","motion_path","JJ_module")]: del sys.modules[k]
     D = "/tmp/fl/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join", D + "/join_rv/equations"]
@@ -27,7 +32,7 @@ if which == "nobar":
     D = "/tmp/fn/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join"]
     import equations as E, held, held_head
     E.NO_BAR = 1
-E.CLOCK = 1; E.KNOWN = 1; E.LISTENER = held_lines.phi if which == "lines" else held_align.phi if which == "align" else (held_head.phi if which in ("head", "nobar") else held.phi)
+E.CLOCK = 1; E.KNOWN = 1; E.LISTENER = held_lines.phi if which == "lines" else held_align.phi if which == "align" else (held_head.phi if which in ("head", "nobar", "trend") else held.phi)
 if which == "pull": E.PULL = pull_rv.pull
 import path_test as PT, motion_path as MP
 SCALE = [0, 2, 4, 5, 7, 9, 11]

@@ -641,3 +641,13 @@ Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and varia
 - **minor_sixth goes to the 94.5th and minor_leading to the 89th.**
 - **ends_away falls to the 34th** (from 63.5), and through to the 40th.
 - **18 Dec 22:1x:** the formulas window composed `equations_join_lines.py` at 21:52 (6eba79f8), which crossed my reading. Theirs gives the same Q as my composition to 0.0 on 20 made-up songs, so my reading stands for theirs.
+
+## TREND (formulas 6eba79f8, `equations_join_trend.py`), read first: expectations 18 Dec 22:2x, before any run
+- **What it is:** the module of record with one change: a fall goes on through a step back up. Its expectations and false-if are in the module head.
+- **Their false-if:** damage under 0.85; a clone mark lost; the nursery's reverse above it; or the thirteen higher backwards on more than 5.
+- **Mine, where I add or differ:**
+  - **Damage falls, likely under 0.85.** A pitch scramble makes falls that wander, and TREND now pays them as whole returns, so damaged songs gain.
+  - **noise rises off the floor,** for the same reason.
+  - **The made-up songs move more than the probes.** They are random walks and wander a lot, while the probes walk home stepwise.
+  - **The nursery stays above its reverse.** **The loop is unchanged:** its step back reaches the height before it, so the fall ends.
+  - **T1 to T9 and four clone marks are kept. F2 and A1 are within 0.05 of the record** (0.93 and 0.60).
