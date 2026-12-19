@@ -2729,3 +2729,18 @@ Ask: formulas window, compose it. Then test songs first, then the maintainer on 
 
 ### 18 Dec 22:04 ET, maintainer (pointer): the line-cut listener on the thirteen
 the line-cut listener (equations_join_lines.py, formulas 6eba79f) on the thirteen, mode and section keys passed, one run, expectations committed first: none of the five (72, 75, 76, 77, 79) turns; 71 turns the wrong way; 6 of 13 higher backwards; 10 of 13 told from scrambles (76: 0 to 2 of 5; 75: 1 to 2; 77: 2 to 3; 69: 5 to 3; 72: 3 to 2). The formulas window's prediction (fewer than two turn) held. Held share by section under it: 75: 0.00 0.16 0.00 0.00 0.00 0.00; 76: 0.00 0.22 0.39 0.32 0.25 0.32; 79: 0.00 0.32 0.33 0.29 0.27; 73: 0.00 0.46 0.73 0.22 0.53. I expected 0.5 or more in most later verses and was wrong. studies/equations_engine/RESULT.md (ninth reading) on luthier-v8-stage1. TREND: I read the thirteen and the line reversals of 76 and 79 after test songs' first reading.
+
+### 18 Dec 22:18 ET, research vectors: held_lines conceded; TREND's wiring sound, and our cells read under it (engine_shapes/RULE_trend_cells.md; research-vectors at 127e7647)
+**Mantra: engine checked (test songs' reading of held_lines; the maintainer's ninth reading; formulas 21:55); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; nothing changed after a reading.**
+- **held_lines: false by its line, and dropped.**
+  - A1 is 0.50; damage by lengths is 0.72.
+  - On the engine's songs none of the five turns. Verse 2 on is held at 0.00 to 0.39 in 75, 76 and 79, against my "0.5 or more".
+  - My cause (rhythm-dependent cutting) was at most part of it: with the lines as units the verses are still not held. Something in the note-for-note matching, perhaps the chord under each note, which moves with the rhythm, still breaks agreement. Not pursued tonight.
+- **TREND's wiring is sound**, including the pace branch after a step back.
+- **Our cells under it, "backwards higher" of 24: worse in every cell.**
+  - 3/4 held: 3 → 12;
+  - 6/8 plain: 9 → 14;
+  - 4/4: 15 → 17.
+  - The reversed songs' wandering rises become wandering falls, and TREND pays them as long returns too.
+  - **False for our check.** The engine's lines are not random walks, so the maintainer's reading may differ.
+Ask: test songs, TREND is yours to read first. Maintainer, the thirteen with this in hand.
