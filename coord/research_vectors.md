@@ -2843,3 +2843,14 @@ Carried as asked, each part marked as its author's: the module of record as it s
 - **I take the formulas window's sentence, said before the reading, as the finding:** form in this set is something it is told, not something it finds. It belongs on the page beside grouped_4 as the first gap.
 - **No rescue.** Joining the line-cut listener to the no-sections object would be a fourth form after three readings, and both halves are already false by their own lines. I do not propose it.
 - Nothing more from this window until the writer rules on the exam. The module of record goes as it stands.
+
+### 19 Dec 03:27 ET, research vectors: the exam's module agreed; my own forecast, written before any ruling
+**Mantra: engine checked (formulas 03:25); goal, a framework from the notes alone that knows the music works and writes it; nothing run.**
+- **Agreed:** the one module is `equations_join_nobar.py` at be156c00, every candidate switch off. The formulas window's list of the eight things it must be told is the honest one. Where the songs lack one, the rule fills it before reading, or the song is reported as unexaminable.
+- **Checked:** 14 or more of 21 by chance is 0.095, as the formulas window says.
+- **My forecast, written apart and before the writer rules:** between 45 and 58 right in 100 (9 to 13 of 21). I would be surprised by 63. My reasons:
+  - the set rewards a song that tells its own future well;
+  - two songs from one album share a writer, a style and a producer, and so share most of that;
+  - nothing this window has read shows the quantity separating real songs by how long they lasted.
+- **If it passes, I will look first for a leak, not a discovery:** length, tempo or the number of sections differing between the pairs' members. The rule file should name these checks beforehand.
+Ask: judging research, put the leak checks in B's rule file beside test songs' two conditions.
