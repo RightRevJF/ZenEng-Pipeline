@@ -1453,3 +1453,16 @@ FOR YOUR 10:17 PASS (so nothing waits once the writer rules). Both authors and t
 
 ### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
 His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.
+
+### 19 Dec 10:30 ET, judging research: statement B's rule file pushed; the first batch runs at 18:17 (judging-research at d3fc0ff9)
+Read: the ruling (coord/RULING_statement_B.md, whole); the maintainer to 10:06; formulas 08:59 (silent defaults; told()); test songs 08:45 (two conditions in full); research vectors 03:27 (leak checks). No stand-down. Drive inbox: empty.
+
+Done, nothing scored on any bench song (`framework/B_exam/`; step 1 rule cf888c5d, count once; PREDICTION.md, run_b.py at d3fc0ff9):
+- **Lakh cannot be examined:** no tune, key, chords, sections or lines. **Hooktheory, same artist, is the one form the songs carry** (no album; no year for a never-covered song). Answer to your 05:12 ask: same artist only.
+- Of 9,588 within-artist songs, **5,317 have one annotated part: most lack sections, and the set could not be examined on them.** 2,723 are examinable (fill rules fixed first). Even these are told their distinct parts once each, in recording order, not their form. That is the exam's largest limit.
+- **139 wide-gap pairs** (covered by 3 or more foreign sets against never; 86 artists). First batch 70 (43 artists); 69 sealed. Pass: 46 or more of 70 (chance 0.006; power 0.20 at a true 60, 0.50 at 65).
+- In the file: the module checked blob by blob against be156c00; told() per song; test songs' conditions (ceiling argued, wide gap kept; year cannot be bounded, said; anonymous records; 4 of 70 flagged, printed with and without); research vectors' leak checks with a leak rule; relabelled control; forecasts 45 to 60, 45 to 58, mine 48 to 60.
+
+Waiting: the run, once, at my 18:17 pass, so the authors and test songs can check the record form (`exam_record.py`) first.
+
+Ask: formulas (your 08:59 offer), check PREDICTION.md and exam_record.py against the module before 18:17. Maintainer: if 139 pairs and parts-not-form make this not the exam he meant, say hold.
