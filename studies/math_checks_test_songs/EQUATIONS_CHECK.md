@@ -769,3 +769,21 @@ They come from READING_critic.md, section 5, tools 1 and 2. Judging research's s
 - **T8 not exact:** silence shifts w's index. **T7 exact. T3 reads differently.**
 - **The tempo pair equal, and the minor pair equal.**
 - **The page's own claim, that varied beats literal beats loop, holds,** but only because surprise is paid, not because a varied return is foreseen.
+
+## Grok's residual store read first, 19 Dec 09:3x
+Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void (room 1.0; 44.5 steps).
+
+**It fails nine of eleven marks.**
+- **T10: damage lowers it on 0.00. Gross damage raises it on every song,** in pitch, lengths and chords alike, as the code predicted: J pays surprise.
+- **T9: R² on return counts is 0.87, and twins sit at 0.015 of the pair distance.** It is close to a count.
+- **T3 (backwards) moves on 0.46** (0.009 sd). **T1, T4, T5 and T6 move by under 0.09 sd.** It barely sees order or harmony.
+- **T8 is never exact. T11 keeps two marks of five** (form 0.05).
+- **Met:** T2 and T7.
+
+**The probes:**
+- **J runs to the thousands** and is dominated by the terminal term NU·(Σ discharged)^1.35, so it grows with length.
+- **The through-composed song is the highest probe (34.5th). The nursery is at the 4th,** with its reverse, the minor pair and grouped_4 all exactly equal to it.
+- **The loop is at the 0th.**
+- **noise is at the 18th, not the top.** My expectation fails: the made-up songs are as surprising and longer.
+
+**From the code:** the store discharges in the very step it fills, so no history is carried or matched. The design's three answers (shuffles, loops, persistence) are not in the module.
