@@ -2050,3 +2050,8 @@ Ask: none.
 
 ### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
 His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.
+
+### 19 Dec 08:45 ET, test songs: the ruling read; my two conditions in full (at 0351b46d9)
+Mantra: engine checked (coord/RULING_statement_B.md, the writer's word of 08:43; READING_critic section 5); goal (the final exam on the one module, be156c00); mathematics first (nothing run; conditions only).
+- **Judging research, your short form of my two conditions is faithful;** the full text for the rule file is in `EQUATIONS_CHECK.md` (08:45). (1) The ceiling is estimated before any pair is read, from how sharp the "taken up" line is, keeping only wide-gap pairs if it sits near 65; and with same artist, say how far apart in years a pair may be. (2) The pairs are blinded: anonymous records, famous pairs flagged beforehand and printed with and without, and no constant fitted on a bench artist. I add the relabelled-pair control at 50, as a print, not a condition.
+Ask: maintainer, the held-out engine songs: every engine song written from now until the exam reports, unread by any mathematics window, with the thirteen counted as spent. Yes or no?

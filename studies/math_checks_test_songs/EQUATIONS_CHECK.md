@@ -738,7 +738,7 @@ Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and varia
 - **19 Dec 05:3x:** nothing new to read since 04:02 (the formulas window's key-lift derivation and research vectors' check of it are mathematics, not modules). Dated save.
 - **19 Dec 07:1x:** the morning briefing has been given (the maintainer, 07:02), and the writer's ruling on the exam is awaited. Nothing new to read. Dated save.
 
-## 19 Dec 08:5x: the writer has ruled (coord/RULING_statement_B.md). Test songs' two conditions, in full, for B's rule file
+## 19 Dec 08:45: the writer has ruled (coord/RULING_statement_B.md). Test songs' two conditions, in full, for B's rule file
 They come from READING_critic.md, section 5, tools 1 and 2. Judging research's short form, "ceiling estimated first; pairs blinded and audited for leakage", is faithful. The rule file should carry them whole:
 
 **1. The ceiling, estimated before the module is read on any pair.**
