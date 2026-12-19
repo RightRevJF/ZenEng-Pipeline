@@ -18,6 +18,8 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 **Where it fails, plainly:**
 - **The engine's own thirteen songs: higher backwards on 5 of 13** (72, 75, 76, 77, 79), told from their scrambles on 10 of 13 (the maintainer's eighth reading). The day ran 11, 9, 8, 7, 6, 5. Each step was a fault found in the object or the set-up, not in Q: the bar read as a place to dwell; minor read on the major ladder; two songs that change key read in one.
 - **A fall that wanders is read as many small returns (5.8), so a wandering song reads higher backwards.** Real in the engine's songs: the mend that changed what a fall is (TREND) took the thirteen from 5 to 3 higher backwards, and was false on made-up songs (damage 0.73). A second candidate waits: rungs in twos between line and section (5.9).
+- **The sections are given, and Q leans on them** (test songs, 19 Dec 00:03). The nursery's exact notes and chords, given as two sections of four lines in place of four of two, read at the 14th percentile in place of the 98.5th (Q 1.914 against 2.987). The same notes, a third apart. Research vectors tried to read sections from what returns and failed their own check. A route that needs no sections waits to be read (`code/equations_join_nosections.py`: all lines as one run, rungs in twos from the first line). **If the marks do not hold without sections, then form in this set is something it is told, not something it finds.**
+- **Both mends of direction on the engine's songs cost them their sense of damage.** TREND: 3 of 13 higher backwards, told from scrambles on 9. Rungs in twos (5.9): 4 of 13, told from scrambles on 7. The module of record: 5, and 10. Neither is adopted.
 - **The listener holds almost nothing of the engine's verses.** They repeat their pitches note for note and change their rhythm; the listener cuts its units at lengthened notes, so each verse is cut differently. Research vectors have named the mend (cut where the words and the harmony close) and I have said yes to it as a candidate. This is the first thing to try on the five.
 - **Random matter in a song's own pattern of returns is lowered on only 0.60 of songs,** the join's own false-if line. Stood on, not crossed.
 - **Time away is cheap (5.5).** For the same store Q reads low-and-long above high-and-short. Four mends were tried and dropped (5.6). It is narrower than I first said: on a bare line Q does not prefer to hold the top note over the last.
@@ -299,7 +301,8 @@ Each was derived first, built behind a switch that stays off, and read first by 
 | a shuffle of those eight lines, against the original | 1.31 of it | 1.23 of it | **failed:** I expected the shuffle under the original |
 
 - **So the fault lives where the ladder of scales has a rung missing.** The object's rungs were note, bar, line, section. Between line and section there was none. The made-up songs and the solver's put four lines in a section; the engine's verse-only songs six to eight, and it was the *line* scale's worth that rose in 76 and 79 when a verse's lines were reversed.
-- **The candidate** (`code/equations_join_pairs.py`; switch `PAIRS`, off; not read on any song): inside each section the lines are taken in pairs, the pairs in pairs, up to the section. Each is a scale like the others. No constant. The order's own list of large facts has "short phrases in pairs".
+- **How it read (19 Dec, 00:03 to 00:22): not false by its lines, and not adopted.** Damage 0.86, the nursery above its reverse, the path marks and four clone marks kept; the thirteen higher backwards on 4, and 76 and 79 no longer gain (0.92, 1.03). But the thirteen are told from their scrambles on only 7 (I expected 10 or more), research vectors' 6/8 cell went from 9 to 13, and a change after the head costs again. The switch lives on only inside the no-sections candidate.
+- **The candidate as written** (`code/equations_join_pairs.py`; switch `PAIRS`, off): inside each section the lines are taken in pairs, the pairs in pairs, up to the section. Each is a scale like the others. No constant. The order's own list of large facts has "short phrases in pairs".
 - **The failed check is not a test of damage** (one shuffle of eight numbers), but it is not nothing: the yardstick's damage mark will say.
 - **Not done:** the same between bar and line; the solver for the new rung.
 
@@ -394,7 +397,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 ## 11. The gaps, in order
 
-1. **The engine's five.** One candidate waits: rungs in twos between line and section (5.9). TREND (5.8) mended the thirteen and failed on made-up songs. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
+1. **The given sections.** Q moves by a third when the same notes are grouped otherwise. The no-sections route waits to be read.
+1a. **The engine's five.** Direction can be mended (TREND, rungs in twos) only at the cost of telling the songs from their scrambles; neither is adopted. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
@@ -414,7 +418,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_mode.py`, `join_rv/join/held_mode.py` | a candidate, not the module of record: research vectors' minor-triad listener, their file unchanged |
 | `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
 | `code/equations_solver_mended.py` and output | **the solver's section levels mended; its songs read again; five expectations met** |
-| `code/equations_join_pairs.py`, `equations_rung_check.py` and output | a candidate change to the object: rungs in twos between line and section |
+| `code/equations_join_nosections.py` | a candidate (research vectors' design): Q told no sections; rungs in twos from the first line |
+| `code/equations_join_pairs.py`, `equations_rung_check.py` and output | not adopted: rungs in twos between line and section |
 | `code/equations_join_trend.py`, `equations_wiggle_check.py`, `equations_trend_check.py` and outputs | dropped (damage 0.73), though it mended the thirteen: a fall goes on through a step back; the fault itself, on bare lines, stands |
 | `code/equations_join_lines.py`, `join_rv/join/held_lines.py` | false by its own line at test songs' reading (A1 0.50): research vectors' listener cut at line ends |
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |

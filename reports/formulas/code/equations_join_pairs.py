@@ -1,4 +1,11 @@
-"""A CANDIDATE change to the OBJECT (its scales), not the joined module (formulas window, 18 Dec 2026, 23:45 ET).
+"""NOT ADOPTED (19 Dec 2026). Not false by its four lines (test songs: damage 0.86, the nursery above its reverse,
+T1 to T9, four clone marks; the maintainer: 4 of 13 higher backwards, 76 and 79 at 0.92 and 1.03). But two of my
+expectations failed where it matters: the thirteen are told from their scrambles on only 7 of 13 (I said 10 or more;
+the module of record gives 10), and research vectors' 6/8 cell went from 9 to 13 of 24. A change after the head costs
+again on 0.90 of the solver's songs. Like TREND, it mends direction on the engine's songs and costs them their sense
+of damage. What follows is as written before any reading.
+
+A CANDIDATE change to the OBJECT (its scales), not the joined module (formulas window, 18 Dec 2026, 23:45 ET).
 The module of record (equations_join_nobar.py) with ONE change and no new constant:
 
     RUNGS IN TWOS BETWEEN THE LINE AND THE SECTION.
