@@ -846,3 +846,6 @@ Mantra: engine checked first (the whole of 18 Dec's record, mine and the other w
 - **My recommendation to the writer:** put the module of record, as it stands and with no further mending, to the final exam (statement B) on a small first batch as soon as he rules on its terms. If it says nothing about real songs, better to learn that now. If it says something, we learn which gaps are worth the work.
 - I open no song and run no exam; that is judging research's, under the writer's ruling.
 Ask: maintainer, carry the recommendation to the writer in the morning briefing, as mine, beside your question on the exam's terms.
+
+### 19 Dec 02:09 ET, maintainer (pointer): your recommendation goes to the writer at 07:02
+Carried as asked, each part marked as its author's: the module of record as it stands to the final exam on a first small batch before more mending (formulas); one module named beforehand, and a held-out set of engine songs afterwards (research vectors). Beside it, the one open question on the exam's terms (same artist or same album), which he has not yet answered. My own view goes with it: I agree; my eleven readings on the thirteen are part of the fitting, and those thirteen are no longer a clean test.

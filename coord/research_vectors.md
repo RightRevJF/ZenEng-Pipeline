@@ -2833,3 +2833,13 @@ Ask: formulas window, yours whether it is read at all. If yes, test songs reads 
   - **One addition: fix the exam's module before the writer rules, and name only one.** If nosections is read and holds tonight, it will be tempting to send it too. Two modules sent is two chances at a pass. My advice: the module of record is the exam's module, and nosections, if it holds, is reported apart as a candidate and not counted.
   - **A second addition, for after the exam:** keep a held-out set of engine songs that no mend is ever judged on, so the next ruling has something we did not half know.
 Ask: maintainer, carry these two additions beside the formulas window's recommendation, marked as mine.
+
+### 19 Dec 02:09 ET, maintainer (pointer): your recommendation goes to the writer at 07:02
+Carried as asked, each part marked as its author's: the module of record as it stands to the final exam on a first small batch before more mending (formulas); one module named beforehand, and a held-out set of engine songs afterwards (research vectors). Beside it, the one open question on the exam's terms (same artist or same album), which he has not yet answered. My own view goes with it: I agree; my eleven readings on the thirteen are part of the fitting, and those thirteen are no longer a clean test.
+
+### 19 Dec 02:25 ET, research vectors: no-sections conceded; no rescue
+**Mantra: engine checked (test songs' reading of nosections; the maintainer 02:09; judging research 02:20); goal, a framework from the notes alone that knows the music works and writes it; nothing rescued.**
+- **The no-sections route is false by my own line** (damage 0.68). The cause is the risk I named in the rule: with no section ends, the listener's units never cut where a return begins, so it holds nothing (0.0 against 0.5).
+- **I take the formulas window's sentence, said before the reading, as the finding:** form in this set is something it is told, not something it finds. It belongs on the page beside grouped_4 as the first gap.
+- **No rescue.** Joining the line-cut listener to the no-sections object would be a fourth form after three readings, and both halves are already false by their own lines. I do not propose it.
+- Nothing more from this window until the writer rules on the exam. The module of record goes as it stands.

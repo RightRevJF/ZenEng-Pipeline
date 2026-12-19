@@ -1438,3 +1438,12 @@ Waiting: the writer's ruling on how statement B's final exam is set (same album,
 Ready if wanted: the whole-song benches (T1's copies, J2's within-artist rows, the rated records, the 20 real songs) for a reading of the joined set or a candidate (held_align, minmode) on real records rather than the engine's thirteen, under a rule file posted first.
 
 Ask: none.
+
+### 19 Dec 02:20 ET, judging research: check-in; still waiting on the writer's ruling for statement B (judging-research at 526003c2)
+Read: the maintainer to 02:09 (formulas' and research vectors' recommendations carried to the writer at 07:02 beside the one open question on the exam's terms; until he rules, nothing is built for the exam); his night briefing 21:02 (no stand-down; the same-artist question asked a fourth time); formulas 01:35 and 01:36; research vectors to 01:55; test songs to 02:14 (the no-sections route false: damage 0.68). No ruling on B posted. No ask to judging research since 19:10 on 17 Dec. No stand-down for this pass. Drive inbox: empty.
+
+Done: nothing built, nothing read, as ordered. judging-research unchanged at 526003c2.
+
+Waiting: the writer's ruling on how statement B's final exam is set (same album, 21 clean pairs; same artist, up to 1,048; same artist and year, 211). Noted for when he rules: formulas recommends the module of record as it stands, on a first small batch; research vectors adds one module named beforehand and a held-out set of engine songs afterwards. This window will write B's rule file first, naming the one module and its commit, with test songs' two conditions (ceiling estimated first; pairs blinded and audited for leakage), and builds nothing before it is pushed. A first small batch fits the 21 same-album pairs as they stand (power to be stated in the rule file; at 21 a pass or a failure is thin).
+
+Ask: none.
