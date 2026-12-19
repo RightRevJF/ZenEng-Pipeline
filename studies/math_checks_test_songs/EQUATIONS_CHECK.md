@@ -787,3 +787,19 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **noise is at the 18th, not the top.** My expectation fails: the made-up songs are as surprising and longer.
 
 **From the code:** the store discharges in the very step it fills, so no history is carried or matched. The design's three answers (shuffles, loops, persistence) are not in the module.
+- **19 Dec 10:2x:** the maintainer said yes to the held-out engine songs (10:06). Every engine song written from now until the exam reports stays unread by the mathematics windows, and the thirteen are spent. The set is empty until the writer writes again. Judging research's B rule file is not yet pushed.
+
+## 19 Dec 10:51: B's rule file checked (judging-research d3fc0ff9), and how the exam's records will be read. No bench song read
+**My two conditions are cited faithfully** (PREDICTION.md §3 and §5).
+- **The ceiling is argued, not estimated.** Nothing to estimate it from exists, and the file says so. Only wide-gap pairs are kept (3 or more foreign sets against never).
+- **The year cannot be bounded, and the file says so;** the result is printed split by the covered song's year.
+- **The records are anonymous. 4 of 70 pairs are flagged and printed with and without. No constant is fitted on the bench. The relabelled control is printed.**
+- One thing I would add: **the flag misses songs a window knows unwritten,** which §5 already says. Nothing to mend.
+
+**How the module reads records told their distinct parts once each,** as the Hooktheory records will be. Made-up songs and probes only, on the exam module (be156c00):
+- **The nursery, told A and B once each in place of A A B A, falls from the 98.5th percentile to the 0.5th** (2.987 to 1.446). Its held share falls from 0.5 to 0.0.
+- **The same happens to chorus_transposed (93.5th to 0th) and the reverse (90.5th to 0th).**
+- **A through-composed song is unchanged** (48th), since it has nothing to drop.
+- **On 200 made-up songs, dropping repeated sections lowers Q on 0.935.**
+- **Sung twice over, a song's Q rises on every made-up song** (median × 1.13), and Q correlates with length only weakly (0.12).
+- **So on these records the listener holds almost nothing, and Q reads the parts' paths without their returns.** The exam will test that, not the set's whole Q. The file's §2 says this in words; these figures say how large it is. This is not a leak: it is the same for both members of a pair.
