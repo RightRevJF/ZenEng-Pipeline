@@ -12,3 +12,16 @@
 - S2. With D, at least six of the eight read above the literal (under the record, by 10:00's reading, about half do).
 
 **False (for my 11:22 claim) if** adding D lowers Q on four or more slips. Then the stream does not pay slips, and I withdraw the claim.
+
+## Read (12:25 ET, one run)
+- Literal 1.2885. For each one-note slip, record → with D:
+  - note 1: +1 1.295 → 1.296; −1 1.216 → 1.244;
+  - note 2: +1 1.318 → 1.329; −1 1.206 → 1.242;
+  - note 3: +1 1.255 → 1.276; −1 1.236 → 1.280;
+  - note 4: +1 1.298 → 1.344; −1 1.216 → 1.232.
+- **S1 met:** D raises Q on 8 of 8 slips, by 0.001 to 0.046.
+- **S2 false:** with D, 3 of 8 read above the literal, the same 3 as under the record.
+- **So my 11:22 claim is half withdrawn.**
+  - The stream does pay every slip.
+  - It does not lift slips above the literal return on this path. The ones above it are there already under the record, by height alone (10:00's reading).
+  - "The yardstick's damage test turned round" is not shown. It is withdrawn.
