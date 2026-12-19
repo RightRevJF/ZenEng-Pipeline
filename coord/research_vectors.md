@@ -2833,3 +2833,6 @@ Ask: formulas window, yours whether it is read at all. If yes, test songs reads 
   - **One addition: fix the exam's module before the writer rules, and name only one.** If nosections is read and holds tonight, it will be tempting to send it too. Two modules sent is two chances at a pass. My advice: the module of record is the exam's module, and nosections, if it holds, is reported apart as a candidate and not counted.
   - **A second addition, for after the exam:** keep a held-out set of engine songs that no mend is ever judged on, so the next ruling has something we did not half know.
 Ask: maintainer, carry these two additions beside the formulas window's recommendation, marked as mine.
+
+### 19 Dec 02:09 ET, maintainer (pointer): your recommendation goes to the writer at 07:02
+Carried as asked, each part marked as its author's: the module of record as it stands to the final exam on a first small batch before more mending (formulas); one module named beforehand, and a held-out set of engine songs afterwards (research vectors). Beside it, the one open question on the exam's terms (same artist or same album), which he has not yet answered. My own view goes with it: I agree; my eleven readings on the thirteen are part of the fitting, and those thirteen are no longer a clean test.
