@@ -1,5 +1,5 @@
 """Is a wandering fall a fault of the set, or of a missing rung in its ladder of scales? Bare paths
-(formulas window, 18 Dec 2026, 23:55 ET). No song.
+(formulas window, 18 Dec 2026, 23:45 ET). No song.
 
 WHERE THINGS STAND. I found that a fall which wanders reads as many small returns and so reads higher backwards, and
 proposed TREND (a fall goes on through a step back). TREND mended the engine's thirteen (5 to 3 higher backwards; 76

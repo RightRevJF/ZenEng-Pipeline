@@ -1,0 +1,6 @@
+  clean      scales note, line        : forwards 1.7249; backwards 1.1897; forwards over backwards 1.450
+  clean      scales note, twos, line  : forwards 1.5715; backwards 1.0129; forwards over backwards 1.552
+  wandering  scales note, line        : forwards 0.7509; backwards 1.0364; forwards over backwards 0.725
+  wandering  scales note, twos, line  : forwards 1.6280; backwards 1.0960; forwards over backwards 1.485
+  eight lines, lines in a section    : forwards 1.1416; backwards 1.7369; forwards over backwards 0.657; scrambled 1.4927 (1.31 of forwards)
+  eight lines, lines, pairs, section : forwards 1.5169; backwards 1.3808; forwards over backwards 1.099; scrambled 1.8687 (1.23 of forwards)

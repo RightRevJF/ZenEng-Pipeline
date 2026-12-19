@@ -64,6 +64,9 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+PAIRS = 0            # 1 (a candidate change to the OBJECT, 18 Dec 23:45): rungs in twos between the line and the section.
+                     #    Inside each section the lines are taken in pairs, the pairs in pairs, and so on up to the section;
+                     #    each is a scale like any other. 0: note, bar, line, section, as frozen.
 TREND = 0            # 1 (a candidate, 18 Dec 21:50): a fall goes on through a step back up. It ends only when a step back
                      #    reaches the height of the one before it, or the next low fails to go under the last low
                      #    (lower highs and lower lows are one coming-down). The whole fall is ONE return, paid at its
@@ -405,7 +408,20 @@ def path(song):
     T = float(dur.sum()) if len(dur) else 0.0
     nbar = int(math.ceil(T / b - 1e-9)) if T > 0 else 0
     bars = np.minimum(np.arange(nbar + 1) * b, T) if nbar else np.array([0.0, 0.0])
-    return on, dur, X, [("bar", bars), ("line", np.array(lb)), ("section", np.array(sb))]
+    scales = [("bar", bars), ("line", np.array(lb))]
+    if PAIRS:                                                       # the rungs between line and section, in twos
+        lba, sba = np.array(lb), np.array(sb)
+        most = max((int(((lba >= sba[i] - 1e-9) & (lba < sba[i + 1] - 1e-9)).sum()) for i in range(len(sba) - 1)), default=0)
+        r = 2
+        while r < most:
+            bd = []
+            for i in range(len(sba) - 1):
+                inside = lba[(lba >= sba[i] - 1e-9) & (lba < sba[i + 1] - 1e-9)]
+                bd.extend(inside[::r])
+            bd.append(sba[-1])
+            scales.append((f"lines by {r}", np.array(sorted(set(np.round(bd, 9))))))
+            r *= 2
+    return on, dur, X, scales + [("section", np.array(sb))]
 
 
 def span(song=None):

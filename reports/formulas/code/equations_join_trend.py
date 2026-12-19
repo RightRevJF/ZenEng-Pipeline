@@ -1,4 +1,10 @@
-"""A CANDIDATE change to what one fall is, not the joined module (formulas window, 18 Dec 2026, 21:50 ET).
+"""FALSE BY ITS OWN LINE AND DROPPED (18 Dec 2026). Test songs, 22:25: damage 0.73. A scramble's falls wander too,
+and this pays them as whole returns. Research vectors' cells: worse in every cell (3 to 12, 9 to 14, 15 to 17).
+THE MAINTAINER'S THIRTEEN, read all the same (23:06): higher backwards on 3 of 13, the best of any module; 76 and 79
+no longer gain from reversed lines (1.02, 0.97). So expectation 4 below held, and the fault is real in the engine's
+songs; this mend of it cannot stand. What follows is as written before any reading.
+
+A CANDIDATE change to what one fall is, not the joined module (formulas window, 18 Dec 2026, 21:50 ET).
 The module of record (equations_join_nobar.py) with ONE change and no new constant:
 
     A FALL GOES ON THROUGH A STEP BACK.

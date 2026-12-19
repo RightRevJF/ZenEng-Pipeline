@@ -17,7 +17,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 **Where it fails, plainly:**
 - **The engine's own thirteen songs: higher backwards on 5 of 13** (72, 75, 76, 77, 79), told from their scrambles on 10 of 13 (the maintainer's eighth reading). The day ran 11, 9, 8, 7, 6, 5. Each step was a fault found in the object or the set-up, not in Q: the bar read as a place to dwell; minor read on the major ladder; two songs that change key read in one.
-- **A fall that wanders is read as many small returns (5.8), so a wandering song reads higher backwards.** Found late on 18 Dec on a bare line; a candidate waits to be read.
+- **A fall that wanders is read as many small returns (5.8), so a wandering song reads higher backwards.** Real in the engine's songs: the mend that changed what a fall is (TREND) took the thirteen from 5 to 3 higher backwards, and was false on made-up songs (damage 0.73). A second candidate waits: rungs in twos between line and section (5.9).
 - **The listener holds almost nothing of the engine's verses.** They repeat their pitches note for note and change their rhythm; the listener cuts its units at lengthened notes, so each verse is cut differently. Research vectors have named the mend (cut where the words and the harmony close) and I have said yes to it as a candidate. This is the first thing to try on the five.
 - **Random matter in a song's own pattern of returns is lowered on only 0.60 of songs,** the join's own false-if line. Stood on, not crossed.
 - **Time away is cheap (5.5).** For the same store Q reads low-and-long above high-and-short. Four mends were tried and dropped (5.6). It is narrower than I first said: on a bare line Q does not prefer to hold the top note over the last.
@@ -282,6 +282,27 @@ Each was derived first, built behind a switch that stays off, and read first by 
 
 **Expected at its reading, in the module:** the path marks, the clone marks and damage 0.85 keep; the nursery stays above its reverse; **the engine's thirteen read higher backwards on fewer than 5, and 76 and 79 no longer gain from reversed lines.** If the thirteen do not move, the cause is real on a bare line and is not the engine's.
 
+**How TREND read (18 Dec, 22:18 to 23:06): false by its own line, and dropped.**
+- **On made-up songs (test songs): damage 0.73.** A scramble's falls wander too, and TREND pays them as whole returns. Research vectors' cells read worse in every cell.
+- **On the engine's thirteen (the maintainer, tenth reading): higher backwards on 3 of 13, the best of any module; 76 and 79 no longer gain from reversed lines (1.02, 0.97).** Both my expectations for those songs held. But told from scrambles on 9 of 13.
+- **So the fault is real in the engine's songs, and that mend of it was wrong.**
+
+### 5.9 A wander is what the scale above is for: rungs in twos between line and section (a candidate, 18 Dec 23:45)
+
+**A second look at my own check.** The bare line of 5.8 was read with one scale above the note. The set has more, and a wander at one scale is exactly what the next is for: taken in twos, the wandering fall's means come down cleanly. A scramble's wandering does not survive averaging, which is what TREND got wrong.
+
+| On bare paths (`code/equations_rung_check.py`; expectations first) | Without the rung | With a rung of twos | |
+|---|---|---|---|
+| the wandering line, forwards over backwards | 0.73 | **1.49** | met |
+| the clean line, forwards over backwards | 1.45 | 1.55 | met |
+| eight lines wandering down a verse, forwards over backwards | 0.66 | **1.10** | met |
+| a shuffle of those eight lines, against the original | 1.31 of it | 1.23 of it | **failed:** I expected the shuffle under the original |
+
+- **So the fault lives where the ladder of scales has a rung missing.** The object's rungs were note, bar, line, section. Between line and section there was none. The made-up songs and the solver's put four lines in a section; the engine's verse-only songs six to eight, and it was the *line* scale's worth that rose in 76 and 79 when a verse's lines were reversed.
+- **The candidate** (`code/equations_join_pairs.py`; switch `PAIRS`, off; not read on any song): inside each section the lines are taken in pairs, the pairs in pairs, up to the section. Each is a scale like the others. No constant. The order's own list of large facts has "short phrases in pairs".
+- **The failed check is not a test of damage** (one shuffle of eight numbers), but it is not nothing: the yardstick's damage mark will say.
+- **Not done:** the same between bar and line; the solver for the new rung.
+
 ## 6. What a great song is, by these equations, as against a merely sound one
 
 **A sound song** stays inside the limits: it can be sung, held, and scanned.
@@ -373,7 +394,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 ## 11. The gaps, in order
 
-1. **The engine's five.** One candidate waits: a fall that goes on through a step back (5.8). The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
+1. **The engine's five.** One candidate waits: rungs in twos between line and section (5.9). TREND (5.8) mended the thirteen and failed on made-up songs. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
@@ -393,7 +414,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_mode.py`, `join_rv/join/held_mode.py` | a candidate, not the module of record: research vectors' minor-triad listener, their file unchanged |
 | `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
 | `code/equations_solver_mended.py` and output | **the solver's section levels mended; its songs read again; five expectations met** |
-| `code/equations_join_trend.py`, `equations_wiggle_check.py`, `equations_trend_check.py` and outputs | a candidate: a fall goes on through a step back; the fault and the mend on bare lines |
+| `code/equations_join_pairs.py`, `equations_rung_check.py` and output | a candidate change to the object: rungs in twos between line and section |
+| `code/equations_join_trend.py`, `equations_wiggle_check.py`, `equations_trend_check.py` and outputs | dropped (damage 0.73), though it mended the thirteen: a fall goes on through a step back; the fault itself, on bare lines, stands |
 | `code/equations_join_lines.py`, `join_rv/join/held_lines.py` | false by its own line at test songs' reading (A1 0.50): research vectors' listener cut at line ends |
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
