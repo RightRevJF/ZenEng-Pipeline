@@ -1,0 +1,83 @@
+{
+ "songs": 9588,
+ "artists": 1741,
+ "carry": {
+  "key": 9588,
+  "mode plain major or minor": 8260,
+  "one key throughout": 8086,
+  "two or more annotated parts": 4271,
+  "one bar length": 9305,
+  "chord under every sounding moment": 7097,
+  "tempo (alignment)": 8160,
+  "parts ordered by the recording": 8154
+ },
+ "unexaminable_reasons": {
+  "3.1 one annotated part only": 5317,
+  "3.6 no tempo": 1428,
+  "3.2 no chord under more than a tenth of the sounding time": 704,
+  "3.4 the mode changes between sections": 656,
+  "3.3 more than one bar length": 283
+ },
+ "chord_cover": {
+  "0": 7097,
+  "<=0.10": 1787,
+  ">0.10": 704
+ },
+ "examinable": 2723,
+ "examinable_artists": 1018,
+ "side_all": {
+  "C": 2130,
+  "N": 7362,
+  "drop": 2,
+  "own": 94
+ },
+ "side_examinable": {
+  "C": 678,
+  "N": 2020,
+  "drop": 1,
+  "own": 24
+ },
+ "covered_nf_examinable": {
+  "1": 115,
+  "2": 78,
+  "3": 56,
+  "4": 50,
+  "5": 29,
+  "6": 21,
+  "7": 20,
+  "8": 18,
+  "9": 14,
+  "10": 277
+ },
+ "forms": {
+  "wide_one_per_artist": {
+   "pairs": 86,
+   "artists": 86,
+   "flagged": 8,
+   "covered_year_known": 86
+  },
+  "wide_all": {
+   "pairs": 139,
+   "artists": 86,
+   "flagged": 9,
+   "covered_year_known": 139
+  },
+  "any_one_per_artist": {
+   "pairs": 129,
+   "artists": 129,
+   "flagged": 8,
+   "covered_year_known": 129
+  },
+  "any_all": {
+   "pairs": 203,
+   "artists": 129,
+   "flagged": 11,
+   "covered_year_known": 203
+  }
+ },
+ "pairs_file_sha256": "08183cd4afa662b5277e05de159a223b9f2375cc8327b6104a41a52d8da0eaa8",
+ "outcome_md5": [
+  "047085c74ba8b106a8b2a3f7441d6618",
+  "b7048f5553a42a791ea09edf8a4d8ae5"
+ ]
+}

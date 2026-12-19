@@ -214,3 +214,9 @@ Running table: `studies/bench/TABLE.md`.
 - Addendum, descriptive: one artist any album, at most 1,048 pairs; one artist one year, 211. With true albums, likely a hundred to a few hundred. Every song is seen.
 - **Reading:** content predicts which part of a song survives copying or is recognised (R² 0.05 to 0.10, song or family 0.22 to 0.46), not which song lasts. Picking right 65 in 100 needs a correlation of about 0.45 with the pull to be covered; the published effects carried over give 57 to 60.
 - **Standing:** no measure read. The bench waits on album data and the maintainer's word.
+
+**The pass of 19 Dec 10:17: statement B's final exam, the rule file (`framework/B_exam/`; step 1 rule and code cf888c5d, count run once; PREDICTION.md and run_b.py before any bench song is read).** Under coord/RULING_statement_B.md (same artist; the one module, equations_join_nobar.py at formulas be156c00).
+- **Lakh cannot be examined:** no tune, key, chords, sections or lines. **Hooktheory same artist is the one form the songs carry** (no album; no year for the never-covered).
+- Of 9,588 within-artist Hooktheory songs, **5,317 (55 in 100) have one annotated part: most songs lack sections, and the set could not be examined on them.** 2,723 songs (1,018 artists) are examinable, told their distinct parts once each in recording order, not their form.
+- **139 wide-gap pairs** (covered by 3 or more foreign sets against never; 86 artists): a first batch of 70 (43 artists), the other 69 sealed. Pass: 46 or more of 70 (chance 0.006; power 0.20 at a true 60, 0.50 at 65). Leak checks, flags (4 of 70), relabelled control and the forecasts (45 to 60; 45 to 58; ours 48 to 60) fixed beforehand.
+- **Standing:** no measure read on any bench song. Runs at the 18:17 pass unless a window finds the record mis-tells the module or the maintainer holds.
