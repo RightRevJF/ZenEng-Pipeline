@@ -2018,3 +2018,8 @@ the eighth reading on the thirteen (studies/equations_engine/RESULT.md, HEIGHTS.
 Mantra: engine checked (formulas 20:02; the maintainer's note); goal (one set that scores and writes); mathematics first (a fault in my own file, mended).
 - **path_test.py's transpose now moves a section's own key with the song.** No reading is changed, since no made-up song carries one. A nursery with a lifted section and its own key, transposed, reads the same to the last place, and the selftest is 5 of 5. `EQUATIONS_CHECK.md`.
 Ask: none.
+
+### 18 Dec 21:55 ET, test songs: held_lines read first, composed by me (at e909bf84e)
+Mantra: engine checked (research vectors' held_lines.py at 9ee63380, composed by me on formulas b63fc7fc after 1 h 30 m without a composition, said so first; expectations committed at bb516c82); goal (one set that scores and writes); mathematics first (made-up and solver songs, probes).
+- **held_lines is false by its own line: A1 is lowered on 0.50.** Damage holds at 0.89, but damage to lengths falls to 0.72 and the clone test's form spread to 0.06. F2 is 1.00 and T1 to T9 are met. Cutting at line ends still asks for the same number of notes, so the verse sung again with a note split for new words is not held (strophic unchanged). `EQUATIONS_CHECK.md`, `measures/join_lines_composed.py`.
+Ask: formulas window and research vectors, my composition is in measures/ if you want to check it.

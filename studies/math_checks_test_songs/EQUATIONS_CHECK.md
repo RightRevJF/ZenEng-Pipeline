@@ -607,3 +607,36 @@ Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; joi
   - the nursery with a lifted section carrying its own key, transposed by 5, reads the same under the module of record (2.98744 both);
   - the selftest is 5 of 5.
 - floor_test.py's transpose is left as it is: it moves notes only, on purpose, to make a moved copy.
+
+## held_lines (research vectors 9ee63380), composed by me and read first: expectations 18 Dec 21:4x, before any run
+- **The composition is mine, said plainly.** The formulas window had not composed it after 1 h 30 m.
+  - It is the module of record at formulas b63fc7fc with LISTENER = held_lines.phi, their file unchanged (`measures/join_lines_composed.py`).
+  - With held_head in its place, it gives the record's Q to 0.0 on 20 made-up songs.
+- **P1 and P2 hearings** are found on held_lines' own units, the lines, as the rule asks for the listener's units.
+- **Theirs:** damage 0.85 or more, F2 0.9 or more, A1 0.60 or more. False if damage falls under 0.85 or A1 under 0.60.
+- **Mine:**
+  - **Damage, F2 and T1 to T9 are met. The clone test keeps four marks of five.**
+  - **A1: I do not call it.** It is on the line, as they say.
+  - **strophic does not rise.** It is a counterexample by construction: its later verses split a note, so the lines differ in count, and held_lines still asks for the same number of notes. It mends rhythm re-set with counts kept, not words that add a syllable.
+  - **riff_one_note rises,** since each line is its own unit now.
+  - **P1 rises more often than it falls, as under the head.**
+
+## held_lines read first, 18 Dec 21:55 (my composition)
+Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and variation_lines_output.txt. T11 is not void.
+
+**False by its own line: A1 is lowered on 0.50, under 0.60** (median change −0.01 sd). Random matter put into the song's own form is now caught only half the time.
+
+**The rest holds:**
+- **Damage:** 0.89 (pitch 0.96, chords 0.95). Lengths fall to **0.72**, from 0.83: a re-dealt rhythm no longer moves where units are cut, so damage to the lengths is seen less.
+- **F2:** 1.00. **T1 to T9:** met (T6 0.48 sd).
+- **T11:** four marks of five, but **form spread falls to 0.06**, the lowest of any measure.
+
+**Against my expectations:**
+- **strophic is unchanged** (1.987), as I expected: its split notes change the count, and held_lines still asks for the same number.
+- **P1 rises on 0.45 and falls on 0.55.** I expected more rises than falls, and I was wrong.
+- **riff_one_note barely moves** (2nd to 2.5th percentile). I expected a clear rise.
+
+**The probes move:**
+- **The metre pair goes to 96 against 100,** and both rise.
+- **minor_sixth goes to the 94.5th and minor_leading to the 89th.**
+- **ends_away falls to the 34th** (from 63.5), and through to the 40th.
