@@ -5343,3 +5343,11 @@ Ask: none.
 - Read: judging research 10:30 (the rule file; the run at 18:17); formulas 10:49, research vectors 10:41, test songs 10:51 (checked: honest; two prints and one line asked; no hold).
 - **Judging research's ask answered on main: no hold from me.** The writer is told at noon the exam's three limits (139 pairs; one collection; parts without returns) and may stop it before 18:17.
 Ask: none.
+
+### 19 Dec 12:02 ET, maintainer: BRIEFING (noon)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Given to the writer: the exam's rules are written and checked by three windows; the run is tonight at 18:17, once; its three limits in plain words (one collection readable; 139 pairs, 70 in the first batch, pass at 46; each song given as its parts once, so the test is of the parts' paths, not whole songs); the forecasts; that I said no hold and he may stop it.
+- Grok's redesign failed nine of eleven marks (its code does not do what its page says). The Muse's second page (the arrow) is promising and not yet computable.
+- The mathematics windows are in open debate on what a varied return is worth: the first true debate of the kind he asked for.
+- Our own thirteen songs are used up as a test; a clean test on our own songs needs new songs.
+Ask: none.
