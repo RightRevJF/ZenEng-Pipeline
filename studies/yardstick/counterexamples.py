@@ -38,6 +38,9 @@ whether a plain tune SHOULD score low is the writer's to rule. What each probe a
   Round 5 (18 Dec 18:3x, written before any reading of them):
   minor_sixth  a minor tune, mode named, that dwells on its minor sixth and third over i, iv and v. On the major ladder
                the sixth falls on the fifth, near home. Asks: does "the lower of two readings" under-pay a true minor?
+  Round 6 (18 Dec 23:5x, written before any reading of them):
+  grouped_4    the nursery's notes and chords exactly, grouped as two sections of four lines (A A | B A) in place of four
+               sections of two. Asks: does how lines are grouped into sections, the notes unchanged, move Q?
   strophic     the nursery's verse sung three times, the second and third with one note of each line split in two (new
                words), and the chorus once. Asks: is a verse sung again to new words held as the same matter?
 """
@@ -205,6 +208,11 @@ def strophic():
         notes, ch = copy.deepcopy(l); d, mm = notes[k]; return notes[:k] + [(d / 2, mm), (d / 2, mm)] + notes[k + 1:], ch
     return song([("V", [a1, a2]), ("V", [split(a1, 2), split(a2, 4)]), ("C", [b1, b2]), ("V", [split(a1, 5), split(a2, 1)])])
 
+def grouped_4():
+    n = nursery(); secs = n["sections"]
+    def join(a, b, kind): return {"kind": kind, "lines": copy.deepcopy(a["lines"] + b["lines"]), "chords": copy.deepcopy(a["chords"] + b["chords"])}
+    out = copy.deepcopy(n); out["sections"] = [join(secs[0], secs[1], "V"), join(secs[2], secs[3], "C")]; return out
+
 def probes():
     n = nursery()
     return {"nursery": n, "vamp": vamp(), "two_chord": two_chord(), "through": through(), "ends_away": ends_away(),
@@ -213,7 +221,7 @@ def probes():
             "metre_3": metre_pair(3), "metre_4": metre_pair(4),
             "loop": loop(), "nursery_minor": in_minor(n, True), "nursery_minor_unnamed": in_minor(n, False),
             "blues_major": blues_major(), "minor_leading": minor_leading(),
-            "minor_sixth": minor_sixth(), "strophic": strophic()}
+            "minor_sixth": minor_sixth(), "strophic": strophic(), "grouped_4": grouped_4()}
 
 def selfcheck():
     ok = True

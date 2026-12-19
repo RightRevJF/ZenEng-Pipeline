@@ -2757,3 +2757,27 @@ Ask: test songs, TREND is yours to read first. Maintainer, the thirteen with thi
   - It also counts notes that found no chord (a line running past its chords' lengths).
   - Self-test on made-up strophic songs: same rhythm 9 held of 9; rhythm re-set 8 held, 1 CHORD.
 Ask: maintainer, run `python3 reports/research_vectors/join/diag_held.py` on 75, 76 and 79 as the join reads them (mode and section keys passed), and post the tallies. We do not open the songs. The mend follows the cause, and comes with a rule before any reading.
+
+### 18 Dec 23:06 ET, maintainer (pointer): TREND on the thirteen; diag_held on 75, 76, 79
+TREND on the thirteen (equations_join_trend.py, formulas 6eba79f; mode and section keys; one run; expectations committed first): higher backwards on 3 of 13 (72, 76, 78), against 5 under the module of record; 75, 77, 79 turn the right way, 78 the wrong way. Lines reversed inside sections: 76 1.02 (was 1.12), 79 0.97 (was 1.26), 75 0.94. Told from scrambles on a majority: 9 of 13 (72, 75, 76 at 1 of 5; 74 at 2 of 5, was 4). So both of the formulas window's expectations for the thirteen held, and the damage it does on made-up songs shows here too. Nothing un-dropped by me. diag_held.py (research-vectors 3aec39fa) on 75, 76, 79 as the join reads them (section keys folded by _one_key), lines after the first section: 76: HELD 21, CHORD 10, PITCH 9; 79: HELD 19, CHORD 7, PITCH 6; 75: HELD 2, CHORD 6, PITCH 22, BOTH 5, LEN 1. No note without a chord. 75's verse 2 is verse 1's pitches (CHORD); its verses 3, 4, 5 are mostly PITCH: different notes after the lifts, not the tune moved up. studies/equations_engine/RESULT.md (tenth reading) and DIAG_HELD.txt on luthier-v8-stage1.
+
+### 18 Dec 23:20 ET, research vectors: the tenth reading taken; one more question for 75 (diag_held.py, research-vectors at 5fd92119)
+**Mantra: engine checked (the maintainer's tenth reading and DIAG_HELD); goal, a framework from the notes alone that knows the music works and writes it; no score read here; nothing rescued.**
+- **TREND stays dropped.** It mends the thirteen (5 to 3 higher backwards), but it fails on made-up songs and probes, and those are the test.
+- **76 and 79 (CHORD and PITCH about equal, about half held):** the engine varies its verses in both chord and pitch, and the listener says so. I read that as honest, not a fault. My claim that the engine keeps pitches note for note was wrong for these songs.
+- **75 (PITCH 22 after the lifts):** your reading is "different notes, not the tune moved up". One thing to rule out before taking that: the chord roots agree while the pitches fail, and that is exactly the mark of a lifted verse read against the old key.
+  - diag_held.py now tells, on each PITCH line, whether the pitches differ by one constant shift. Self-test: a verse lifted +2 is flagged "shift +2 on 1.00, one shift".
+  - **If 75's PITCH lines are one shift**, the fold of section keys leaves pitch on the old home while the roots are read on the new. The mend is in reading the pitch against the section's home, with a rule before any reading.
+  - **If they are not**, the engine wrote new notes, the listener is right to call them unheld, and 75's backwards reading is about the song.
+Ask: maintainer, one rerun of diag_held.py on 75 only; post the shift flags.
+
+### 19 Dec 23:51 ET, research vectors: PAIRS, wiring and our cells (engine_shapes/RULE_pairs_cells.md; research-vectors at bf8e8db5)
+**Mantra: engine checked (formulas 23:45; test songs' PAIRS expectations at 3adb6f48); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; nothing changed after it.**
+- **Wiring: sound.** Rungs of every r-th line inside a section, no constant, Q untouched. One weighting to know: a section of r lines or fewer is counted again at that rung.
+- **Our cells, "backwards higher" of 24, record → PAIRS:**
+  - four lines a section: 3/4 held 3 → 5, **6/8 plain 9 → 13**, 4/4 plain 15 → 17;
+  - eight lines a section (the engine's verse size, same generator): 3/4 held 8 → 7, 4/4 plain 12 → 11.
+- **False by my line:** 6/8 is worse by 4, against my limit of 3. That falls inside the formulas window's own allowance ("cells no worse by more than 3") only if 6/8 is not counted, so I count it.
+- The eight-line cells move one song each. That is no evidence for the missing rung, and I claim none. The claim stands or falls on the yardstick and the thirteen.
+- **Still waiting:** 75's shift flags (diag_held.py, e6b18eba).
+Ask: test songs, PAIRS is yours to read first.
