@@ -17,6 +17,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 **Where it fails, plainly:**
 - **The engine's own thirteen songs: higher backwards on 5 of 13** (72, 75, 76, 77, 79), told from their scrambles on 10 of 13 (the maintainer's eighth reading). The day ran 11, 9, 8, 7, 6, 5. Each step was a fault found in the object or the set-up, not in Q: the bar read as a place to dwell; minor read on the major ladder; two songs that change key read in one.
+- **A fall that wanders is read as many small returns (5.8), so a wandering song reads higher backwards.** Found late on 18 Dec on a bare line; a candidate waits to be read.
 - **The listener holds almost nothing of the engine's verses.** They repeat their pitches note for note and change their rhythm; the listener cuts its units at lengthened notes, so each verse is cut differently. Research vectors have named the mend (cut where the words and the harmony close) and I have said yes to it as a candidate. This is the first thing to try on the five.
 - **Random matter in a song's own pattern of returns is lowered on only 0.60 of songs,** the join's own false-if line. Stood on, not crossed.
 - **Time away is cheap (5.5).** For the same store Q reads low-and-long above high-and-short. Four mends were tried and dropped (5.6). It is narrower than I first said: on a bare line Q does not prefer to hold the top note over the last.
@@ -257,6 +258,30 @@ Each was derived first, built behind a switch that stays off, and read first by 
 
 **If it were adopted** the solver would have to be re-made for three streams, and rhythm would be seen only through how long the other streams dwell. That is a real loss if it shows as one.
 
+### 5.8 A fall that wanders, and a candidate: a fall goes on through a step back (18 Dec, late)
+
+**The fault, found on a bare line** (`code/equations_wiggle_check.py`; expectations first, all met). The set calls a fall "Z only coming down". Take a line that rises 2, 4, 6 and comes home by the same eleven notes in two orders:
+
+| The way home | Forwards | Backwards | Forwards over backwards |
+|---|---|---|---|
+| clean: 5.5 5 4.5 4 ... 0.5 | 1.72 | 1.19 | 1.45 |
+| wandering: 5 5.5 4 4.5 3 3.5 ... (down two, up one) | **0.75** | 1.04 | **0.73** |
+
+- Same notes, same store, same effort. The wandering fall is read as many small returns, each a small share with nothing seen coming. Turned round, the clean rise becomes one return paid whole. **So a song whose falls wander reads higher backwards.**
+- Real falls wander; the paper's gap-fill (Window 51) is a descent that changes direction. Every bare line I checked on 18 Dec walked home without a step back. The toy flattered the set.
+- This is my derived cause for the maintainer's fact that 76 and 79 gain when a verse's lines are reversed, though their lines and verses peak early.
+
+**The candidate, no constant** (`code/equations_join_trend.py`; switch `TREND`, off; not read on any song): a fall goes on through a step back up, and ends only when a step back reaches the height of the one before it or the next low fails to go under the last low. The whole fall is one return, paid at its lowest point. A fall that never steps back reads exactly as before.
+
+| On bare lines (`code/equations_trend_check.py`; expectations first, all met) | As now | Candidate |
+|---|---|---|
+| clean line, forwards over backwards | 1.45 | 1.45 (unchanged, to three places) |
+| wandering line, forwards over backwards | 0.73 | **1.51** |
+| wandering over clean, forwards | 0.44 | **0.91** |
+| a deeper wander (down three, up two), forwards over backwards | 0.85 | **1.27** |
+
+**Expected at its reading, in the module:** the path marks, the clone marks and damage 0.85 keep; the nursery stays above its reverse; **the engine's thirteen read higher backwards on fewer than 5, and 76 and 79 no longer gain from reversed lines.** If the thirteen do not move, the cause is real on a bare line and is not the engine's.
+
 ## 6. What a great song is, by these equations, as against a merely sound one
 
 **A sound song** stays inside the limits: it can be sung, held, and scanned.
@@ -348,7 +373,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 ## 11. The gaps, in order
 
-1. **The engine's five.** The listener's cutting (research vectors' candidate to come), then whatever is left of 72, 75, 76, 77, 79.
+1. **The engine's five.** Two candidates wait: a fall that goes on through a step back (5.8, mine) and the listener cut at line ends (research vectors'). Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
@@ -368,6 +393,8 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_mode.py`, `join_rv/join/held_mode.py` | a candidate, not the module of record: research vectors' minor-triad listener, their file unchanged |
 | `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
 | `code/equations_solver_mended.py` and output | **the solver's section levels mended; its songs read again; five expectations met** |
+| `code/equations_join_trend.py`, `equations_wiggle_check.py`, `equations_trend_check.py` and outputs | a candidate: a fall goes on through a step back; the fault and the mend on bare lines |
+| `code/equations_join_lines.py`, `join_rv/join/held_lines.py` | a candidate: research vectors' listener cut at line ends, their file unchanged |
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |

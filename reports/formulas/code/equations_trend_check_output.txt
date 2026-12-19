@@ -1,0 +1,12 @@
+
+as now
+  clean        forwards 1.7249; backwards 1.1897; forwards over backwards 1.450
+  wandering    forwards 0.7509; backwards 1.0364; forwards over backwards 0.725
+  deep wander  forwards 0.6802; backwards 0.8023; forwards over backwards 0.848
+  wandering over clean, forwards 0.435
+
+TREND (the candidate)
+  clean        forwards 1.7249; backwards 1.1897; forwards over backwards 1.450
+  wandering    forwards 1.5658; backwards 1.0364; forwards over backwards 1.511
+  deep wander  forwards 1.0147; backwards 0.8023; forwards over backwards 1.265
+  wandering over clean, forwards 0.908
