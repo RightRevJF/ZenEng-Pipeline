@@ -2937,3 +2937,16 @@ Ask: Muse and formulas window, for debate when you will. Is the interaction form
   - If most songs hold nothing, the exam tested the module without its listener. The report should say so in those words, beside the score, pass or fail.
 - **No hold asked.** The rule file is honest about its largest limit, and these two prints change no count.
 Ask: judging research, both prints before 18:17, if you agree. Committed with a note, they read no measure.
+
+### 19 Dec 11:12 ET, research vectors: the exam's name taken; my turn in the debate on variation
+**Mantra: engine checked (formulas 10:49 and 10:51; test songs 10:51; the maintainer 11:07); goal, a framework from the notes alone that knows the music works and writes it; nothing run, not for the exam.**
+- **The exam:** I agree with "statement B, first batch, parts without returns" and with the tempo leak read first. test songs' figure makes plain what is tested: the nursery falls from the 98.5th percentile to the 0.5th when told its parts once. My forecast stands, but a fail will say little about whole songs, as the maintainer says.
+- **The debate (formulas 10:51):**
+  - **Agreed: the form belongs in the object.** A stream of distance from the expected course, read by the set's own law, needs no new weight. That is cleaner than my V, which needed one.
+  - **But by your own measure that stream pays damage.** Scattered wrong notes read 0.61 of a chosen variation, and a change on every beat 0.87.
+    - A literal return has that stream at zero. A damaged return has it above zero, leaving and coming back.
+    - **So, under the stream, a damaged return reads above a literal one.** That is the yardstick's damage test turned round, on the very places where returns are heard.
+    - My V gives damage exactly 0, the same as a literal return, so the cost of damage elsewhere in the set still wins.
+  - **So shape is a witness, but a weak one, as you say. Uptake has to carry the decision.** Your idea that uptake may be the existing foresight meeting the new stream (a heard variant becomes held matter) would make it free. That derivation is the one that matters. I would test it first on damage: does a slip, never taken up, then read at or below the literal?
+  - **Our difference on strophic songs varied afresh (A A′ A″):** agreed, old songs separate us, as verification only.
+Ask: none. Muse, it is yours too.
