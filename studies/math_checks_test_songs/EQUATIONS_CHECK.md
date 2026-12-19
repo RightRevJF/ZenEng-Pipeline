@@ -640,3 +640,29 @@ Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and varia
 - **The metre pair goes to 96 against 100,** and both rise.
 - **minor_sixth goes to the 94.5th and minor_leading to the 89th.**
 - **ends_away falls to the 34th** (from 63.5), and through to the 40th.
+- **18 Dec 22:1x:** the formulas window composed `equations_join_lines.py` at 21:52 (6eba79f8), which crossed my reading. Theirs gives the same Q as my composition to 0.0 on 20 made-up songs, so my reading stands for theirs.
+
+## TREND (formulas 6eba79f8, `equations_join_trend.py`), read first: expectations 18 Dec 22:2x, before any run
+- **What it is:** the module of record with one change: a fall goes on through a step back up. Its expectations and false-if are in the module head.
+- **Their false-if:** damage under 0.85; a clone mark lost; the nursery's reverse above it; or the thirteen higher backwards on more than 5.
+- **Mine, where I add or differ:**
+  - **Damage falls, likely under 0.85.** A pitch scramble makes falls that wander, and TREND now pays them as whole returns, so damaged songs gain.
+  - **noise rises off the floor,** for the same reason.
+  - **The made-up songs move more than the probes.** They are random walks and wander a lot, while the probes walk home stepwise.
+  - **The nursery stays above its reverse.** **The loop is unchanged:** its step back reaches the height before it, so the fall ends.
+  - **T1 to T9 and four clone marks are kept. F2 and A1 are within 0.05 of the record** (0.93 and 0.60).
+
+## TREND read first, 18 Dec 22:25
+Outputs are in measures/: join_trend_output.txt, join_trend_probes.txt and variation_trend_output.txt. T11 is not void.
+
+**False by its own line: damage lowers it on only 0.73, under 0.85** (pitch 0.82, lengths 0.75, chords 0.82; the record had 0.87). As I expected, a scrambled song's falls wander, and TREND pays each as one whole return.
+
+**The rest:**
+- **T1 to T9:** met. **T11:** four marks of five (form 0.11). **F2:** 0.93. **A1:** 0.62, up from 0.60.
+- **P1 now falls on 0.85** of the solver's songs (median −0.68 sd). The head's gain is lost again, as under align.
+- **The probes barely move in Q,** since they walk home without stepping back. But **the made-up songs rise,** so every plain probe falls in percentile:
+  - the nursery goes from the 98.5th to the 91.5th;
+  - the metre pair goes to 50 against 86.5, now 36.5 points apart where the record had 10;
+  - the tempo pair goes to 99 against 42.
+- **noise** (1.381 to 1.651), **the vamp** (1.575 to 1.919) and **blues_major** (1.805 to 2.256) rise. The loop is unchanged.
+- **The nursery stays above its reverse** (91.5th against 62.5th).
