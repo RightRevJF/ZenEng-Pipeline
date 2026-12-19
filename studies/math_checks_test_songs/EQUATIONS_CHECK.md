@@ -770,7 +770,7 @@ They come from READING_critic.md, section 5, tools 1 and 2. Judging research's s
 - **The tempo pair equal, and the minor pair equal.**
 - **The page's own claim, that varied beats literal beats loop, holds,** but only because surprise is paid, not because a varied return is foreseen.
 
-## Grok's residual store read first, 19 Dec 09:3x
+## Grok's residual store read first, 19 Dec 09:24
 Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void (room 1.0; 44.5 steps).
 
 **It fails nine of eleven marks.**
