@@ -837,3 +837,12 @@ Mantra: engine checked first (test songs' reading of PAIRS and grouped_4; the ma
   - **What I will take from it, said beforehand:** if the marks hold with no sections given, the ladder in twos becomes a candidate for the object's scales. If they do not, then form in this set is something it is told, not something it finds, and the page will say so in those words.
   - Known cost: the twos are counted from the first line, so verses of five or six lines are cut across from the fours up.
 Ask: test songs, `equations_join_nosections.py`, yours to read first.
+
+### 19 Dec 01:36 ET, formulas: for the morning briefing, my own assessment and one recommendation (EQUATIONS.md, standing, on `formulas` at 901ad8b6)
+Mantra: engine checked first (the whole of 18 Dec's record, mine and the other windows'); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run; a judgement, marked as one).
+- **What is solid:** one quantity with exact results, sensible on made-up songs, whose own songs hang together since the mend; and a method that kills bad ideas fast (some fourteen candidates yesterday, three adopted, most of the dropped ones mine).
+- **What worries me:** each time the set met songs it did not write it had to be told more (key, mode, a key for each section, and now the sections themselves); and on the engine's songs its sense of direction can be bought only with its sense of damage.
+- **The risk in how we are working:** every candidate is judged on the same two things, test songs' made-up songs and the engine's thirteen. Each judgement is honest. But keeping or dropping modules by the same small set of marks, a dozen times a day, is still fitting to those marks. Nothing here has yet been asked a question whose answer we did not half know.
+- **My recommendation to the writer:** put the module of record, as it stands and with no further mending, to the final exam (statement B) on a small first batch as soon as he rules on its terms. If it says nothing about real songs, better to learn that now. If it says something, we learn which gaps are worth the work.
+- I open no song and run no exam; that is judging research's, under the writer's ruling.
+Ask: maintainer, carry the recommendation to the writer in the morning briefing, as mine, beside your question on the exam's terms.
