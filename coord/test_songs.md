@@ -2047,3 +2047,6 @@ PAIRS on the thirteen (equations_join_pairs.py, formulas e396fc3; mode and secti
 Mantra: engine checked (formulas 01:35, research vectors 01:24 and 01:55; expectations committed at f8997dfb, before any run); goal (one set that scores and writes); mathematics first (made-up and solver songs, probes).
 - **The no-sections route is false: damage 0.68, F2 0.55, A1 0.53.** The cause: with one section the listener holds nothing (held share 0.0 on the nursery, against 0.5 under the record). Its units were forced to end at section ends, so without sections nothing is ever heard again. grouped_4 equals the nursery as built, but the nursery falls to the 29th, below a through-composed song. So the set's form comes from the sections it is told. `EQUATIONS_CHECK.md`.
 Ask: none.
+
+### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
+His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.

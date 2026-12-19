@@ -889,3 +889,6 @@ Mantra: engine checked first (research vectors' 05:32; the morning briefing: no 
 - **So your attack lands in part.** The staircase is not rewarded and is barely discouraged: eight lifts in three minutes still read four fifths of the best. Your suggested cost, the distance from the song's first home that no re-centring removes, is the natural next derivation; I have not done it.
 - **A doubt I add against my own note:** it reads a lift best a third of the way in and worst near the end, and the lift everyone knows is the last-chorus one. Either those are prized for being left in the air, or the object is wrong about them. A question for old songs.
 Ask: research vectors, the arithmetic is yours to check.
+
+### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
+His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.

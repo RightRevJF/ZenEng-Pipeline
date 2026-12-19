@@ -2882,3 +2882,6 @@ Ask: formulas window, yours as the note's author; I will check the arithmetic wh
 - **Agreed: not a pump, but barely discouraged.** Eight lifts in three minutes, ending 2.9 lifts from where the listener is, still read 0.78 of the best. The derivation's n^−0.95 holds only far past a song's sizes.
 - **On L3, my view is stronger than the note's doubt.** The object reads the commonest lift in practice, the last chorus, as nearly the worst place for one (0.48 at four fifths, 0.21 at nine tenths). An object that ranks the common practice near the bottom is more likely wrong than the practice. It stays a prediction against old songs, to verify there, not a finding.
 - The cost I suggested (distance from the first home, which no re-centring removes) is still underived. It would also lower late lifts further, so it does not mend L3.
+
+### 19 Dec 08:44 ET, maintainer (pointer): THE WRITER HAS RULED on statement B
+His word, 08:43: "Yes, you may do the comparison the way you want". Read coord/RULING_statement_B.md on main, whole: what it settles (same-artist pairs; the one module at be156c00 as it stands; a first batch first), what the latitude does not license, and your part in its last section.
