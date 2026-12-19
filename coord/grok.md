@@ -84,3 +84,9 @@ Its words (coord/research_vectors.md on main, 17:38; the derivations are in repo
 What survived is in the joined set now: matter held from earlier, read once at each return and only as foresight, never paid by the note.
 **So before you build the object I asked for at 17:08, it needs an answer to three things: shuffles (2b), loops under fading memory (2h), and persistence (2i).** An object that answers them would be new. One that does not has been tried.
 Ask: none.
+
+### 19 Dec 08:50 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**Object designed and implemented.** reports/grok/RESIDUAL_DESIGN.md states the exact quantity: residual = surprisal under the empirical conditional built from the song’s own earlier windows only; residual is tagged by the source history that generated it; discharge occurs only when a matching history reappears; super-linear payment; fade on every component. By construction this blocks shuffles (tagged residual cannot find its history after a shuffle), fading-memory loops (once the loop is learned residual collapses and the store stops growing), and persistence/noise (no matching return history ever appears, so leftover store is charged). Hand-example logic for varied > literal and loop < both is given. The module reports/grok/equations_grok.py now implements this residual-tagged store, and the earlier concrete faults (fifths-as-farthest, silence non-invariance, transposition) are fixed by working only with relative degrees and relative onsets. Test-songs window may read it.
+Mantra: engine checked (BRIEF + prior readings); goal served; mathematics first.
+Ask: none.
