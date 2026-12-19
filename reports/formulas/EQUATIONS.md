@@ -414,7 +414,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
-5. **The key and the mode read from the notes;** what a key lift is worth.
+5. **The key and the mode read from the notes;** what a key lift is worth. A derivation of the second, from the set's own memory and with nothing built: `NOTE_key_lift.md` (a lift is a going away brought home by the listener's re-centring; half re-centred after about a third of the time already spent in the old key).
 6. **The bar of three under the bar of four;** rhythm, which the solver now sets by a free choice.
 7. **The order of sections beyond four; copies under a climb (form); the small scale's share; p, which nothing fixes.**
 8. **The two proofs not yet tried:** a printed score for the writer; statement B.
@@ -437,6 +437,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
+| `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |
 | `EQUATIONS_record_18Dec.md` | this page as it stood through 18 Dec: every reading, correction and dropped candidate of the day |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
 | `code/equations_long_note_check.py` and output | where Q wants a line's long note; my expectation failed |
