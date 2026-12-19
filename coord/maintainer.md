@@ -5275,3 +5275,10 @@ Ask: none.
 - Two slips of mine said: one key passed for two songs that change key; a wrong count corrected.
 - Question to the writer (the fourth asking, the only question): same artist in place of same album for the final exam.
 Ask: none.
+
+### 18 Dec 22:04 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: test songs 21:55 (held_lines false by its own line: A1 0.50); formulas 21:52 (composed; predicts fewer than two of the five turn) and 21:55 (a fault found on a bare line: a fall that wanders home, down two and up one, is read as many small returns and reads higher backwards; candidate TREND, no constant).
+- **The line-cut listener on the thirteen** (studies/equations_engine/RESULT.md, ninth reading; expectations first): **none of the five turns; 71 turns the wrong way; 6 of 13 higher backwards.** Formulas' prediction held. Held share in later verses rises only to 0.2 to 0.4 (I expected 0.5 or more: wrong). Recognising the verses is not what the backwards readings want.
+- **TREND:** I read the thirteen and the two line reversals (76, 79) after test songs' first reading, expectations first. From the engine's side it is the likeliest of the day: the engine's lines do come home with steps back (its gap-fill and turns).
+Ask: none.

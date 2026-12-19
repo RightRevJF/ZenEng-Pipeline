@@ -143,3 +143,15 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 
 **8c, the alignment listener (`equations_join_align.py`): on the three songs it was built for, it changes NOTHING.** 75, 76 and 79 read exactly as under the module of record (Q, backwards, scrambles); only 71 and 73 move, slightly. Backwards higher stays 5 of 13 (I expected 4 or fewer and at least two of the three to turn: wrong). Held share by section, both listeners alike: 75: 0.00 in every section; 76: 0.00 0.00 0.31 0.19 0.00 0.23; 79: 0.00 0.00 0.19 0.12 0.15.
 - **Why, from the records (a fact from the engine's side):** research vectors' diagnosis was that a new verse's words split or merge notes, so verses differ in length. In the engine's songs they do not. **Every verse of 76 has 52 notes, of 79 has 56, of 75 has 60, and verse 2 has the same pitches as verse 1 note for note (1.00) in 75, 76, 77, 78, 79. What changes from verse to verse is the RHYTHM:** only 0.00 to 0.23 of the notes keep their exact place and length. The engine sets each verse's words to the same tune with different note lengths. So the listener, which cuts its units where a lengthened note closes a fall, cuts each verse in different places and then finds nothing the same. Alignment by notes added and dropped does not reach that.
+
+## Ninth reading, 18 Dec 22:04 ET: the line-cut listener (`equations_join_lines.py`, formulas 6eba79f) on the thirteen (expectations committed first; one run)
+| Reading | Expected | Came out | Module of record |
+|---|---|---|---|
+| Of the five (72, 75, 76, 77, 79), turning the right way | fewer than two | **none** | |
+| Backwards higher | 4 or 5 of 13 | **6** (the five, and 71 turns the WRONG way) | 5 |
+| Damage lower on a majority | | 10 of 13 | 10 |
+| Held share in later verses | 0.5 or more in most | **0.2 to 0.4** in 76 and 79; 75: 0.16 in verse 2, 0.00 after | 0.00 to 0.31 |
+- **The formulas window's prediction held** (fewer than two turn): a song walked backwards repeats its verses just as well, so a listener that holds verses pays both ways alike. **Recognising the verses is not what the backwards readings want.**
+- **My expectation of how much would be held was wrong:** even cut at line ends, with the same count of notes and the same pitches, the listener holds only a fifth to two fifths of a later verse (76: 0.22 0.39 0.32 0.25 0.32; 79: 0.32 0.33 0.29 0.27; 73: 0.46 0.73 0.22 0.53), and almost nothing of 75 (whose later verses are altered more: same pitch as verse 1 on 0.17, 0.12, 0.03 of notes in verses 3, 4, 5 even allowing for the lift).
+- Small gains forwards: 76 is told from 2 of 5 scrambles (was 0), 75 from 2 (was 1), 77 from 3 (was 2). Losses: 69 from 3 (was 5), 72 from 2 (was 3), and 71 now reads higher backwards.
+- With test songs' reading (false by its own line on made-up songs), this candidate does not serve the engine's songs either.
