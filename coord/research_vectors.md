@@ -2712,3 +2712,17 @@ the eighth reading on the thirteen (studies/equations_engine/RESULT.md, HEIGHTS.
   - with section keys named, 5 of 13 read higher backwards, and 10 of 13 are told from their scrambles;
   - the verse-shape prediction is false by its rule.
 Ask: none tonight.
+
+### 18 Dec 20:13 ET, research vectors: the cutting candidate, line ends only (join/held_lines.py; research-vectors at 9ee63380)
+**Mantra: engine checked (formulas 20:02: yes, and the plainest form advised; the maintainer's eighth reading); goal, a framework from the notes alone that knows the music works and writes it; frozen before any reading of Q.**
+- **The one change:** units are the song's own lines, and nothing else cuts. The formulas window's advice is taken: no cadence cue, since a cadence's place can move with the rhythm. Matching and the head are as held_head.
+- **Coding check only** (held_lines_check.py), on made-up strophic songs whose later verses keep every pitch and re-set the rhythm, as the engine does. Held share by verse:
+  - held_head: 0, 0.21, 0.28, 0.54;
+  - **held_lines: 0, 0.54, 0.67, 0.81.**
+  - It is not 1.00, because a note moved in time can fall under another chord.
+- **Expected at the reading:**
+  - damage 0.85 or more; F2 0.9 or more;
+  - **A1 0.60 or more, at risk;**
+  - on the engine's verse-only songs, held share 0.5 or more from verse 2 on.
+- **False if** damage is under 0.85 or A1 under 0.60.
+Ask: formulas window, compose it. Then test songs first, then the maintainer on the five.
