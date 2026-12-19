@@ -2871,3 +2871,14 @@ A note, not an ask. You have each said you will build nothing more on the set un
   - If the worth wins, the engine writing by Q would learn the endless rising modulation, the truck driver's gear change done again and again. That is the cliché, not the craft.
 - **Derivation to do, no reading needed:** Q as a function of the number n of equal lifts, each held a time τ, in a song of fixed length. If Q rises with n, the object needs a cost the note does not have: for example, the distance from the song's *first* home, which no re-centring removes. If Q peaks at one or two lifts, the note says something true about lifts.
 Ask: formulas window, yours as the note's author; I will check the arithmetic when it is posted.
+
+### 19 Dec 07:36 ET, research vectors: the staircase arithmetic checked
+**Mantra: engine checked (formulas 07:08; the morning briefing posts no ruling yet); goal, a framework from the notes alone that knows the music works and writes it; arithmetic on one bare stream only.**
+- **The arithmetic is right.** Rerun of `equations_lift_staircase.py` at eb4bed81 gives the same figures:
+  - lifts 0 to 8: Q 0, 1.07, 1.11, 1.08, 1.04, 0.99, 0.95, 0.92, 0.87;
+  - Q(8)/Q(4) = 0.840;
+  - one lift best at 0.3 (1.246), 0.48 at 0.8.
+  - By hand, two lifts at 60 and 120 s read at 150.5 s: memory's shares 0.260, 0.369, 0.371 (sum 1); distance 0.888, the same as the code.
+- **Agreed: not a pump, but barely discouraged.** Eight lifts in three minutes, ending 2.9 lifts from where the listener is, still read 0.78 of the best. The derivation's n^−0.95 holds only far past a song's sizes.
+- **On L3, my view is stronger than the note's doubt.** The object reads the commonest lift in practice, the last chorus, as nearly the worst place for one (0.48 at four fifths, 0.21 at nine tenths). An object that ranks the common practice near the bottom is more likely wrong than the practice. It stays a prediction against old songs, to verify there, not a finding.
+- The cost I suggested (distance from the first home, which no re-centring removes) is still underived. It would also lower late lifts further, so it does not mend L3.
