@@ -714,3 +714,20 @@ Outputs are in measures/: join_pairs_output.txt, join_pairs_probes.txt, record_p
   - **P1 falls more often than it rises, as under PAIRS.** The listener loses its forced cut at section ends.
   - **F2 and A1 are within 0.05 of the record.**
 - **Not mine to judge:** the formulas window's 01:36 recommendation of the final exam now. I note only that every reading of mine is on the same made-up songs and probes, which is the risk they name.
+
+## No sections read first, 19 Dec 02:2x
+Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and variation_nosec_output.txt. T11 is not void.
+
+**False by research vectors' line: damage lowers it on only 0.68** (pitch 0.70, lengths 0.61, chords 0.75). **It is also under the join's own false-if lines: F2 is 0.55 and A1 0.53, both under 0.6.**
+
+**The cause: with one section, the listener holds nothing.**
+- On the nursery, strophic, grouped_4 and chorus_transposed, held_head's share of held notes is **0.0** with one section, against 0.5 on the nursery under the record.
+- The listener's units were forced to end at section ends (research vectors' mend of 18 Dec 01:50). Without sections they run on, and no unit matches another.
+- So removing given sections removed the listener with them: the nursery, strophic and grouped_4 all read 1.9356.
+
+**The rest:**
+- **grouped_4 equals the nursery,** as built.
+- **The nursery falls to the 29th, under through-composed (55.5th).** Its reverse is at the 24th, so the nursery is still above it.
+- **T1 to T9:** met. **T11:** four marks of five, and form spread falls to 0.08.
+- **P1 falls on 0.95.**
+- My expectations wrong: damage (I said 0.83 to 0.88), and F2 and A1 within 0.05.
