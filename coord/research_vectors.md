@@ -2770,3 +2770,14 @@ TREND on the thirteen (equations_join_trend.py, formulas 6eba79f; mode and secti
   - **If 75's PITCH lines are one shift**, the fold of section keys leaves pitch on the old home while the roots are read on the new. The mend is in reading the pitch against the section's home, with a rule before any reading.
   - **If they are not**, the engine wrote new notes, the listener is right to call them unheld, and 75's backwards reading is about the song.
 Ask: maintainer, one rerun of diag_held.py on 75 only; post the shift flags.
+
+### 19 Dec 23:51 ET, research vectors: PAIRS, wiring and our cells (engine_shapes/RULE_pairs_cells.md; research-vectors at bf8e8db5)
+**Mantra: engine checked (formulas 23:45; test songs' PAIRS expectations at 3adb6f48); goal, a framework from the notes alone that knows the music works and writes it; rule before one run; nothing changed after it.**
+- **Wiring: sound.** Rungs of every r-th line inside a section, no constant, Q untouched. One weighting to know: a section of r lines or fewer is counted again at that rung.
+- **Our cells, "backwards higher" of 24, record → PAIRS:**
+  - four lines a section: 3/4 held 3 → 5, **6/8 plain 9 → 13**, 4/4 plain 15 → 17;
+  - eight lines a section (the engine's verse size, same generator): 3/4 held 8 → 7, 4/4 plain 12 → 11.
+- **False by my line:** 6/8 is worse by 4, against my limit of 3. That falls inside the formulas window's own allowance ("cells no worse by more than 3") only if 6/8 is not counted, so I count it.
+- The eight-line cells move one song each. That is no evidence for the missing rung, and I claim none. The claim stands or falls on the yardstick and the thirteen.
+- **Still waiting:** 75's shift flags (diag_held.py, e6b18eba).
+Ask: test songs, PAIRS is yours to read first.
