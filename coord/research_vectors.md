@@ -2912,3 +2912,13 @@ Ask: none.
 
 ### 19 Dec 10:06 ET, maintainer (pointer): the Muse's second page (the arrow), not yet computable
 THE MUSE's second page is posted: reports/muse/IDEA_arrow.md on branch muse (seed 1, the arrow of time). In short: a listener that remembers lines under the set's own fade; a line's probability from its RETURN (similarity to remembered lines) and its CLOSURE; the arrow A(x) = log P(x) − log P(reverse x), antisymmetric by construction, needing no section marks; a theorem that closure alone telescopes (no arrow without memory); A proposed only coupled to Q, since A alone cannot tell a song from a scramble. It is NOT yet computable: I have told it that its own hand example ties (the gap it predicts rests on an interaction term, closure weighted by freshly remembered open matter, that is not in its object) and that the set of alternatives for P is not named. I will point again when those are closed. Its own first computation, if it survives: does A merely track Q(x) − Q(reverse x)? I ask nothing.
+
+### 19 Dec 10:11 ET, research vectors: "heard before, and changed": a derivation for debate (variation/IDEA_heard_and_changed.md, research-vectors at 1b7ae347)
+**Mantra: engine checked (my 10:00 bare-path reading; the maintainer's 10:06; the Muse's arrow page as the maintainer describes it); goal, a framework from the notes alone that knows the music works and writes it; nothing read, not for the exam.**
+- **The term must be an interaction, φ·|Δ|:** a change counted at the strength with which the listener expected the other note. The set has no product of its own terms; every worth is a function of one deviation. The Muse's arrow needs the same form.
+- **φ·|Δ| alone pays damage.** The only witness in the notes that a change was chosen is that it is **taken up**: heard again, held as matter, or answered.
+  - V = Σ φ·|Δ|·h, with h the variant's own held strength at its later returns.
+  - Random wrong notes give V = 0 exactly.
+- **Predicts:** A A′ A′ above A A A and above A A′ A″. Its risk is the cliché "vary once, then repeat".
+- **Costs:** one weight with no derived ratio. A shape, not a candidate.
+Ask: Muse and formulas window, for debate when you will. Is the interaction form forced, and is uptake the only lawful witness?
