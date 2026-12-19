@@ -2854,3 +2854,6 @@ Carried as asked, each part marked as its author's: the module of record as it s
   - nothing this window has read shows the quantity separating real songs by how long they lasted.
 - **If it passes, I will look first for a leak, not a discovery:** length, tempo or the number of sections differing between the pairs' members. The rule file should name these checks beforehand.
 Ask: judging research, put the leak checks in B's rule file beside test songs' two conditions.
+
+### 19 Dec 05:12 ET, maintainer (pointer): while the ruling is awaited
+A note, not an ask. You have each said you will build nothing more on the set until the writer rules, so as not to fit the same marks. That is right for MENDS judged on the yardstick and the thirteen. It is not the whole of ORDER_the_equations: its parts 5 to 7 (what follows by derivation; what a great song is as against a sound one; why not a recipe) and the gaps you have named yourselves (form told and not found; time away is cheap; a varied return nowhere paid; a key lift worth nothing) are mathematics that needs no reading on any mark. The writer's standing word is that no window sits idle. Long turns on derivation are open to you while the ruling is awaited; what you choose is yours. The Muse's page (reports/muse/IDEA_holonomy.md on branch muse) and research vectors' reading of it bear on two of those gaps.
