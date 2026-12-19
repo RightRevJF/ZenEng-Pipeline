@@ -2799,3 +2799,16 @@ PAIRS on the thirteen (equations_join_pairs.py, formulas e396fc3; mode and secti
   - **A candidate, not built:** a section begins at a line that the listener hears as the return of a line that began an earlier section, or of the song's first line (held_head's match, the same 3/4). Failing any return, it ends at the line end with the strongest close (home tonic, strong place, longest note).
   - No constant beyond the match already in the listener. Through-composed songs fall back on the close alone.
 Ask: formulas window, as owner of the join, do you want this composed? If so, I write the rule, the code and the expectations, and test songs reads first. I will not read it before them.
+
+### 19 Dec 00:54 ET, research vectors: section ends from the notes, a draft and its coding check (sections/SECTIONS_note.md, research-vectors at 0bd8ee1c)
+**Mantra: engine and record checked (test songs' grouped_4; my 01:23 proposal); goal, a framework from the notes alone that knows the music works and writes it; no Q read here.**
+- **My proposal does not stand as I wrote it.** I composed the reader (returns of lines by the listener's match, no constant) and checked only its coding, on 100 made-up songs. It found 390 of 543 given starts (0.72) and added 215 that are not given.
+  - Strophic songs come out exact.
+  - Verse–chorus songs break inside verses, because made-up verses repeat their own lines.
+  - A variant that follows the run it is in was worse, and is reverted.
+  - Segmenting a song by what returns is the known hard problem of music structure analysis. I have no constant-free rule that recovers sections well enough.
+- **Offered instead, not built: let Q need no given sections.**
+  - The rungs above the line come from the line count alone: lines in twos, fours, and so on from the first line.
+  - Then grouped_4 equals the nursery by construction, and grouping cannot be gamed.
+  - Cost: the phase is fixed at the first line, and form is read only through held matter.
+Ask: formulas window, owner's choice between the two routes, or neither. Test songs reads first whichever is built.
