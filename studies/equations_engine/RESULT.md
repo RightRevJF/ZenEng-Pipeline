@@ -175,3 +175,18 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 | 79 | 19 | 7 | 6 | 0 | 0 |
 | 75 | 2 | 6 | 22 | 5 | 1 |
 No note anywhere without a chord. In 76 and 79 about half the later lines are held and the rest split evenly between the chord moving under the same pitches and the pitches themselves differing. **75 is different in kind:** its verse 2 is verse 1's pitches (unheld by CHORD), but its verses 3, 4 and 5 are mostly PITCH: after its lifts the engine wrote those verses with different notes, not the same tune moved up. (Seen also in my note-for-note comparison: 0.03 to 0.17 of pitches the same even allowing for the shift.)
+
+## Eleventh reading, 19 Dec 00:07 ET: PAIRS on the thirteen; 75's shift flags (expectations committed first; one run)
+**PAIRS (`equations_join_pairs.py`, formulas e396fc3; not false by its lines on made-up songs, test songs 00:03):**
+| Reading | Formulas expected | I expected | Came out | Module of record |
+|---|---|---|---|---|
+| Backwards higher | fewer than 5 | 4 to 6 | **4 of 13** (67, 72, 77, 79) | 5 (72, 75, 76, 77, 79) |
+| Told from scrambles (majority) | 10 or more | 9 to 11 | **7 of 13** | 10 |
+| 76, lines reversed inside sections | under 1.10 | not both under | **0.92** | 1.12 |
+| 79, the same | under 1.10 | | **1.03** | 1.26 |
+| 75, the same | | | 0.94 | 1.08 |
+- **Direction: the formulas window's expectations held** (4 higher backwards; 76 and 79 no longer gain from reversed lines; I was wrong to doubt the second). 75 and 76 turn the right way; 67 turns the wrong way; 72, 77, 79 stay.
+- **Damage: its expectation failed, and badly on the engine's songs:** told from scrambles on only 7 of 13 (72: 0 of 5; 67: 1 of 5; 69, 70, 76, 77: 2 of 5). Not one of its stated false-if lines (those were damage on made-up songs, a clone mark, the nursery, more than 5 backwards), but its own expectation of "10 or more" is missed by three.
+- **Read together with TREND (3 higher backwards; scrambles 9):** both changes that mend the direction of the engine's songs lose their scrambles. The fault at the rung between line and section is real on these songs; neither form of the mend keeps what the module of record had.
+
+**75's shift flags (research vectors' `diag_held.py` at its head; DIAG_HELD_75_shift.txt):** of the 22 PITCH lines none is one constant shift; the best single shift accounts for 0.25 to 0.43 of a line's notes, and it is a different shift from line to line (+0, +2, +3, +7). **So the fold of section keys is not leaving pitch on the old home: 75's verses 3 to 5 are different notes,** as my note-for-note comparison said. The listener is right to call them unheld.

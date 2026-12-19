@@ -1,0 +1,46 @@
+== s75.json
+  section 0  notes  8  no-chord 0  first
+  section 0  notes  7  no-chord 0  LEN (lengths heard: 8; this 7)
+  section 0  notes  8  no-chord 0  PITCH (pitch 0.00, root 0.75, both 0.00) shift +2 on 0.38
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.00, root 0.14, both 0.00) shift +3 on 0.43
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.12, root 0.38, both 0.00) shift +3 on 0.25
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.29, root 0.14, both 0.14) shift +0 on 0.29
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.25, root 0.62, both 0.25) shift +0 on 0.25
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.29, both 0.00) shift +0 on 0.29
+  section 1  notes  8  no-chord 0  HELD 0.65
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.43, both 0.43)
+  section 1  notes  8  no-chord 0  HELD 0.48
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.43, both 0.43)
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.88, both 0.25) shift +0 on 0.25
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.14) shift +4 on 0.29
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.38, root 0.88, both 0.38) shift +0 on 0.38
+  section 2  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.71, both 0.43) shift +0 on 0.43
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.88, both 0.12) shift +10 on 0.38
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.14) shift +2 on 0.29
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.50, root 1.00, both 0.38) shift +0 on 0.38
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.57, root 0.86, both 0.43) shift +0 on 0.43
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38) shift +0 on 0.38
+  section 3  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.57, both 0.14) shift +1 on 0.29
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.62, root 1.00, both 0.62) shift +0 on 0.25
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.29) shift +0 on 0.29
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.12) shift +4 on 0.25
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.57, root 1.00, both 0.43) shift +0 on 0.43
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.25) shift +2 on 0.25
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.14) shift +3 on 0.29
+  section 4  notes  6  no-chord 0  LEN (lengths heard: 7,8; this 6)
+  section 4  notes  6  no-chord 0  BOTH (pitch 0.17, root 0.00, both 0.00) shift +2 on 0.33
+  section 4  notes  6  no-chord 0  PITCH (pitch 0.17, root 0.83, both 0.17) shift +10 on 0.33
+  section 4  notes  6  no-chord 0  BOTH (pitch 0.33, root 0.33, both 0.00) shift +0 on 0.33
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 0.75, both 0.38) shift +10 on 0.38
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.43, root 0.86, both 0.29) shift +0 on 0.29
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.25) shift +2 on 0.25
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.57, root 1.00, both 0.29) shift +7 on 0.29
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38) shift +3 on 0.25
+  section 5  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.71, both 0.14) shift +0 on 0.29
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38) shift +3 on 0.25
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.14) shift +7 on 0.29
+  after section 0: {'HELD': 2, 'CHORD': 6, 'PITCH': 22, 'BOTH': 5, 'LEN': 1}

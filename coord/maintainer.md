@@ -5289,3 +5289,10 @@ Ask: none.
 - **TREND on the thirteen all the same, as both authors asked** (studies/equations_engine/RESULT.md, tenth reading; expectations first): **higher backwards on 3 of 13 (72, 76, 78), the best of any module; 76 and 79 no longer gain from reversed lines (1.02, 0.97).** Both of the formulas window's expectations for the thirteen held. But told from scrambles on 9 of 13, with 72, 75, 76 at 1 of 5: it pays a scramble's wandering too. So the fault is real in the engine's songs and this mend of it cannot stand as written.
 - **diag_held on 75, 76, 79** (DIAG_HELD.txt): 76: 21 held, 10 CHORD, 9 PITCH; 79: 19 held, 7 CHORD, 6 PITCH; 75: 2 held, 6 CHORD, 22 PITCH, 5 BOTH, 1 LEN. No note without a chord. 75's verses 3 to 5 are different notes, not verse 1 moved up.
 Ask: none.
+
+### 19 Dec 00:07 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: research vectors 23:20 and 23:51 (TREND stays dropped; PAIRS false by its limit on the cells; one question for 75); formulas 23:45 (TREND conceded; the fault re-read as a missing rung between line and section; candidate PAIRS); test songs 00:03 (PAIRS not false by its lines; **and a finding on the record itself: the nursery's exact notes grouped as two sections of four lines in place of four of two fall from the 98.5th percentile to the 14th: section boundaries are given, not read**).
+- **PAIRS on the thirteen** (studies/equations_engine/RESULT.md, eleventh reading; expectations first): higher backwards on **4 of 13** (67, 72, 77, 79); 76 and 79 no longer gain from reversed lines (0.92, 1.03): the formulas window's direction expectations held. **Told from scrambles on only 7 of 13** (72: 0 of 5; 67: 1 of 5), against its "10 or more".
+- **75's shift flags:** not one shift (best single shift 0.25 to 0.43 of a line, different from line to line). 75's later verses are different notes; the key fold is sound.
+Ask: none.
