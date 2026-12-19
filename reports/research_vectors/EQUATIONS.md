@@ -6,6 +6,20 @@
 
 **The idea in one line.** A great song is one whose every moment, at every level, tells the listener something true about where it is going.
 
+**Night of 18 to 19 Dec, added 03:05 ET 19 Dec (read first):**
+- **The module of record is unchanged:** `equations_join_nobar.py` with `held_head` as the listener. It goes to the final exam as it stands, if the writer so rules.
+- **Read and dropped overnight, each false by its own line, none rescued:**
+  - held_lines (line-cut units): A1 0.50;
+  - TREND (a fall through its steps back): test songs' damage 0.73, and our cells worse in all three;
+  - PAIRS (rungs of lines in twos): our 6/8 cell 9 → 13, and scrambles on the thirteen 10 → 7;
+  - no given sections: damage 0.68; with no section ends the listener holds nothing.
+- **Found:**
+  - On the engine's songs, direction is bought only with the sense of damage. Both mends of the arrow, TREND and PAIRS, show it.
+  - **Form in this set is told, not found:** grouped_4 (the nursery's own notes, regrouped) moves Q by a third, and Q cannot do without given sections.
+  - Reading sections from what returns failed its coding check (`sections/`; 0.72 of given starts, 215 added).
+  - The engine's later verses vary in chord and pitch (76, 79). After its lifts, 75's later verses are new notes, not a shift. The listener reads both honestly (`join/diag_held.py`).
+- **Withdrawn claim:** that the engine keeps its verses' pitches note for note.
+
 **Where this page stands, 18 Dec 10:30 ET (read this before anything below):**
 - **This page's own quantity (J, and 𝒥) is withdrawn** (§2i). The set of record is now **the join**: the formulas window's EQUATIONS.md, with what is held at each return read by our listener, `join/held.py`.
 - **What research vectors contributes to the join:**
