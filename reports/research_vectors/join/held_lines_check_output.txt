@@ -1,0 +1,2 @@
+strophic, rhythm re-set=False: held_head [0.   0.75 0.99 1.  ]; held_lines [0.   0.86 1.   1.  ]
+strophic, rhythm re-set=True: held_head [0.   0.21 0.28 0.54]; held_lines [0.   0.54 0.67 0.81]
