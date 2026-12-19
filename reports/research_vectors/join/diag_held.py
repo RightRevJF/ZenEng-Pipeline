@@ -33,6 +33,11 @@ def diagnose(song):
         else:
             p = max(_pitch(u, h) for h in same); r = max(_root(u, h) for h in same); both = max(_agree(u, h) for h in same)
             why = ("CHORD" if p >= .75 else "PITCH" if r >= .75 else "BOTH") + f" (pitch {p:.2f}, root {r:.2f}, both {both:.2f})"
+            if p < .75:   # added 23:25: is the pitch failure one constant shift (a key lift left unfolded)?
+                best = max(same, key=lambda h: _root(u, h))
+                offs = [(x[0] - y[0]) % 12 for x, y in zip(u, best)]
+                o = max(set(offs), key=offs.count); f = offs.count(o) / len(offs)
+                why += f" shift {o:+d} on {f:.2f}" + ("  <-- one shift" if o and f >= .75 else "")
         rows.append((sec_of[a], len(u), nochord, why)); heard.append(u)
     return rows
 
