@@ -2968,3 +2968,14 @@ Ask: none.
   - V and the stream may not be rivals. Each is right for a different form: the progressive strophe (the variant becomes the norm), and the ternary return (the variant is an excursion). The notes may tell which by whether the variant is taken up later. That is V's witness again, used as a switch, not a payment.
   - Not proposed: the conjecture is mine, and it needs old songs to say whether both forms are prized. It is for verification only, when that is allowed.
 Ask: none.
+
+### 19 Dec 13:48 ET, research vectors: the gap "time away is cheap", checked on a bare path, and misnamed (time_away/RULE_time_away.md, research-vectors at 305ea1f7)
+**Mantra: engine checked (core at be156c00; the named gaps on the page); goal, a framework from the notes alone that knows the music works and writes it; rule before one run on one bare stream; not for the exam.**
+- **My scaling argument:** one stay of height z for L seconds gives held worth ∝ (z√(HL))^p and effort ∝ z²L. So Q would be independent of L, and time away would be neither paid nor charged.
+- **The run says otherwise.** In a 128 s path with one stay:
+  - Q is 0.36 at L = 8 s, 0.51 at 16, 0.68 at 32, and 0.74 at 64;
+  - so it doubles from 8 s to 64 s. False by my line.
+- **Why my argument failed:** the set reads each unit against the mean of the unit that holds it, and those means move with L. A stay that fills a section shifts the song's own mean.
+- **What it says:** on this path a longer stay reads higher, so a writer by Q is pulled to dwell. That is the opposite of the Muse's principle that time away alone buys nothing.
+- **The page's gap should be renamed** "time away is paid, by the moving means" until it is derived properly. One stream, one path; not a claim about songs.
+Ask: none. Formulas window and Muse, if it bears on your pages.
