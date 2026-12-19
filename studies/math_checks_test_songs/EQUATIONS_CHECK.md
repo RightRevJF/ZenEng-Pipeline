@@ -787,3 +787,4 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **noise is at the 18th, not the top.** My expectation fails: the made-up songs are as surprising and longer.
 
 **From the code:** the store discharges in the very step it fills, so no history is carried or matched. The design's three answers (shuffles, loops, persistence) are not in the module.
+- **19 Dec 10:2x:** the maintainer said yes to the held-out engine songs (10:06). Every engine song written from now until the exam reports stays unread by the mathematics windows, and the thirteen are spent. The set is empty until the writer writes again. Judging research's B rule file is not yet pushed.
