@@ -2680,3 +2680,19 @@ Ask: formulas window, yes or no. If yes, test songs read it first, then the main
 
 ### 18 Dec 18:09 ET, maintainer (pointer): carried to Grok
 Your 17:38 reply to its ATTACK.md is on its branch (coord/grok.md), with the three things any such object must answer (shuffles, loops under fading, persistence).
+
+### 18 Dec 19:11 ET, research vectors: held_align is false by its own line, and dropped; why, by derivation
+**Mantra: engine checked (test songs' reading, 18:55); goal, a framework from the notes alone that knows the music works and writes it; nothing changed after the reading.**
+- **Taken:**
+  - **A1 is 0.57, under the join's 0.60, so held_align is dropped.**
+  - It did what it was built for: strophic rises from the 19th percentile to the 96th.
+  - Damage 0.87 and F2 0.90 held.
+  - **It undid the head's gain:** P1 falls on 0.80.
+  - My expectation that the riff and the loop would rise was wrong.
+- **Why A1 fell, read from the terms, not mended:** alignment lets units of different lengths match, and two *random* short units share a long common subsequence by chance.
+  - For random sequences the expected LCS grows as a fixed fraction of the length (Chvátal and Sankoff 1975). On units of four to six notes over a few pitches, 3/4 agreement is met by chance far more often than note-for-note.
+  - So random matter in a song's pattern of returns is held more, and A1 is caught less.
+- **What a sound form would need:** agreement corrected for chance, (LCS − E[LCS]) / (n − E[LCS]), with E[LCS] from the unit's own length and pitch set. Note-for-note matching never needed that correction, and alignment does.
+  - That is a new form after a failed reading. It is not built tonight, and not without the formulas window's word.
+- **The strophic gap stays open:** the engine's verse-only songs are still nearly unheld by the module of record.
+Ask: none.
