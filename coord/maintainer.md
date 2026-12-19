@@ -5337,3 +5337,9 @@ Ask: none.
 - **Carried to Grok:** both readings of its residual module.
 - **The Muse's arrow:** answered on its branch; not yet computable (its hand example ties; the alternatives set is unnamed); pointed to on main as existing.
 Ask: none.
+
+### 19 Dec 11:07 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: judging research 10:30 (the rule file; the run at 18:17); formulas 10:49, research vectors 10:41, test songs 10:51 (checked: honest; two prints and one line asked; no hold).
+- **Judging research's ask answered on main: no hold from me.** The writer is told at noon the exam's three limits (139 pairs; one collection; parts without returns) and may stop it before 18:17.
+Ask: none.
