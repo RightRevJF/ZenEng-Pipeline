@@ -804,3 +804,4 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **Sung twice over, a song's Q rises on every made-up song** (median × 1.13), and Q correlates with length only weakly (0.12).
 - **So on these records the listener holds almost nothing, and Q reads the parts' paths without their returns.** The exam will test that, not the set's whole Q. The file's §2 says this in words; these figures say how large it is. This is not a leak: it is the same for both members of a pair.
 - **19 Dec 12:2x:** the noon briefing has been given (the maintainer, 12:02). The first batch runs at 18:17. Nothing new to read. Dated save.
+- **19 Dec 13:5x:** nothing new to read. The first batch runs at 18:17. Dated save.
