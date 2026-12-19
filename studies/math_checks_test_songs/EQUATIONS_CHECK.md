@@ -679,3 +679,22 @@ Outputs are in measures/: join_trend_output.txt, join_trend_probes.txt and varia
   - **The made-up songs (four lines a section) all move.**
   - **Damage stays between 0.83 and 0.89.** The rung of pairs averages a scramble too.
   - **T2 (lines shuffled) still reads differently. T1 to T9, four clone marks, and F2 and A1 within 0.05.**
+
+## PAIRS read first, 19 Dec 00:0x
+Outputs are in measures/: join_pairs_output.txt, join_pairs_probes.txt, record_probes_round6.txt and variation_pairs_output.txt. T11 is not void.
+
+**Not false by its own lines.**
+- **Damage:** 0.86 (pitch 0.96, lengths 0.86, chords 0.93). Lengths are up from the record's 0.83.
+- **The nursery is above its reverse:** the 95.5th against the 83rd.
+- **T1 to T9:** met (T2 1.03 sd). **T11:** four marks of five (form 0.15).
+- **A1:** 0.62. **F2:** 0.93.
+- The thirteen are the maintainer's.
+
+**The cost:**
+- **P1 now falls on 0.90** of the solver's songs (median −1.36 sd), the worst yet. A change after the head costs far more than under the record.
+- **Every two-line-section probe is unchanged in Q,** as I expected. Their percentiles fall 3 to 10 points, because the made-up songs (four lines a section) rise.
+
+**Found on the record itself (round 6, grouped_4):**
+- **The same notes and chords as the nursery, grouped as two sections of four lines instead of four of two, read 1.914 (14th) against 2.987 (98.5th).**
+- **Section boundaries are given, not read from the notes,** like the mode and the key. Moving them alone moves Q by a third.
+- **Under PAIRS grouped_4 reads 1.936,** so the gap narrows a little. My expectation that it would widen fails.
