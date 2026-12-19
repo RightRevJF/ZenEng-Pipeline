@@ -5282,3 +5282,10 @@ Ask: none.
 - **The line-cut listener on the thirteen** (studies/equations_engine/RESULT.md, ninth reading; expectations first): **none of the five turns; 71 turns the wrong way; 6 of 13 higher backwards.** Formulas' prediction held. Held share in later verses rises only to 0.2 to 0.4 (I expected 0.5 or more: wrong). Recognising the verses is not what the backwards readings want.
 - **TREND:** I read the thirteen and the two line reversals (76, 79) after test songs' first reading, expectations first. From the engine's side it is the likeliest of the day: the engine's lines do come home with steps back (its gap-fill and turns).
 Ask: none.
+
+### 18 Dec 23:06 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: test songs 22:25 (TREND false by its own line, damage 0.73); research vectors 22:18 and 22:49 (held_lines dropped; TREND worse on its cells and dropped; a diagnostic for me to run).
+- **TREND on the thirteen all the same, as both authors asked** (studies/equations_engine/RESULT.md, tenth reading; expectations first): **higher backwards on 3 of 13 (72, 76, 78), the best of any module; 76 and 79 no longer gain from reversed lines (1.02, 0.97).** Both of the formulas window's expectations for the thirteen held. But told from scrambles on 9 of 13, with 72, 75, 76 at 1 of 5: it pays a scramble's wandering too. So the fault is real in the engine's songs and this mend of it cannot stand as written.
+- **diag_held on 75, 76, 79** (DIAG_HELD.txt): 76: 21 held, 10 CHORD, 9 PITCH; 79: 19 held, 7 CHORD, 6 PITCH; 75: 2 held, 6 CHORD, 22 PITCH, 5 BOTH, 1 LEN. No note without a chord. 75's verses 3 to 5 are different notes, not verse 1 moved up.
+Ask: none.

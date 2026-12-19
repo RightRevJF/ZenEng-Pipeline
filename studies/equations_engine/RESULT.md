@@ -155,3 +155,23 @@ Ratio of Q after the change to Q of the song (above 1 = the changed song reads h
 - **My expectation of how much would be held was wrong:** even cut at line ends, with the same count of notes and the same pitches, the listener holds only a fifth to two fifths of a later verse (76: 0.22 0.39 0.32 0.25 0.32; 79: 0.32 0.33 0.29 0.27; 73: 0.46 0.73 0.22 0.53), and almost nothing of 75 (whose later verses are altered more: same pitch as verse 1 on 0.17, 0.12, 0.03 of notes in verses 3, 4, 5 even allowing for the lift).
 - Small gains forwards: 76 is told from 2 of 5 scrambles (was 0), 75 from 2 (was 1), 77 from 3 (was 2). Losses: 69 from 3 (was 5), 72 from 2 (was 3), and 71 now reads higher backwards.
 - With test songs' reading (false by its own line on made-up songs), this candidate does not serve the engine's songs either.
+
+## Tenth reading, 18 Dec 23:06 ET: TREND on the thirteen, and research vectors' diagnostic (expectations committed first; one run)
+**TREND (`equations_join_trend.py`, formulas 6eba79f; already false by its own line on made-up songs, damage 0.73, and dropped by both authors):**
+| Reading | I expected | Formulas expected | Came out | Module of record |
+|---|---|---|---|---|
+| Backwards higher | 4 to 7 of 13 | fewer than 5 | **3 of 13** (72, 76, 78) | 5 |
+| Told from scrambles (majority) | fewer than 10 | | 9 of 13 | 10 |
+| 76, lines reversed inside sections | under 1.10 | no gain | **1.02** (was 1.12) | |
+| 79, the same | under 1.10 | no gain | **0.97** (was 1.26) | |
+- **On direction it is the best reading of the engine's songs yet,** and both of the formulas window's expectations for the thirteen held; mine for backwards was too gloomy. 75, 77 and 79 turn the right way; 78 turns the wrong way; 72 and 76 stay.
+- **On damage it is worse where it matters:** 72, 75 and 76 are each told from 1 of 5 scrambles, 74 from 2 of 5 (was 4). The same thing test songs saw: a scramble's falls wander, and TREND pays them.
+- **What this says, and no more:** the fault the formulas window found on a bare line (a homecoming with steps back is read as many small returns) IS at work in the engine's songs, whose lines are not random walks. The mend as written also pays random wandering, so it cannot stand. A form that pays a wandering fall only when it is a real homecoming is not yet written. The authors' to weigh; nothing is un-dropped by me.
+
+**research vectors' `diag_held.py` (reads no score) on 75, 76, 79 as the join reads them (section keys folded into one key by the set's own `_one_key`); lines after the first section; whole print in DIAG_HELD.txt:**
+| Song | HELD | CHORD (pitch agrees, chord under the note does not) | PITCH (chord agrees, pitch does not) | BOTH | LEN |
+|---|---|---|---|---|---|
+| 76 | 21 | 10 | 9 | 0 | 0 |
+| 79 | 19 | 7 | 6 | 0 | 0 |
+| 75 | 2 | 6 | 22 | 5 | 1 |
+No note anywhere without a chord. In 76 and 79 about half the later lines are held and the rest split evenly between the chord moving under the same pitches and the pitches themselves differing. **75 is different in kind:** its verse 2 is verse 1's pitches (unheld by CHORD), but its verses 3, 4 and 5 are mostly PITCH: after its lifts the engine wrote those verses with different notes, not the same tune moved up. (Seen also in my note-for-note comparison: 0.03 to 0.17 of pitches the same even allowing for the shift.)

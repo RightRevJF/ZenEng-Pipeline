@@ -1,0 +1,138 @@
+== s75.json
+  section 0  notes  8  no-chord 0  first
+  section 0  notes  7  no-chord 0  LEN (lengths heard: 8; this 7)
+  section 0  notes  8  no-chord 0  PITCH (pitch 0.00, root 0.75, both 0.00)
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.00, root 0.14, both 0.00)
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.12, root 0.38, both 0.00)
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.29, root 0.14, both 0.14)
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.25, root 0.62, both 0.25)
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.29, both 0.00)
+  section 1  notes  8  no-chord 0  HELD 0.65
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.43, both 0.43)
+  section 1  notes  8  no-chord 0  HELD 0.48
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.43, both 0.43)
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.88, both 0.25)
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.14)
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.38, root 0.88, both 0.38)
+  section 2  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.71, both 0.43)
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.88, both 0.12)
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.14)
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.50, root 1.00, both 0.38)
+  section 2  notes  7  no-chord 0  PITCH (pitch 0.57, root 0.86, both 0.43)
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38)
+  section 3  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.57, both 0.14)
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.62, root 1.00, both 0.62)
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.29)
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.12)
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.57, root 1.00, both 0.43)
+  section 3  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.25)
+  section 3  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.14)
+  section 4  notes  6  no-chord 0  LEN (lengths heard: 7,8; this 6)
+  section 4  notes  6  no-chord 0  BOTH (pitch 0.17, root 0.00, both 0.00)
+  section 4  notes  6  no-chord 0  PITCH (pitch 0.17, root 0.83, both 0.17)
+  section 4  notes  6  no-chord 0  BOTH (pitch 0.33, root 0.33, both 0.00)
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 0.75, both 0.38)
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.43, root 0.86, both 0.29)
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.25, root 1.00, both 0.25)
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.57, root 1.00, both 0.29)
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38)
+  section 5  notes  7  no-chord 0  BOTH (pitch 0.43, root 0.71, both 0.14)
+  section 5  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38)
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.43, root 1.00, both 0.14)
+  after section 0: {'HELD': 2, 'CHORD': 6, 'PITCH': 22, 'BOTH': 5, 'LEN': 1}
+== s76.json
+  section 0  notes  7  no-chord 0  first
+  section 0  notes  6  no-chord 0  LEN (lengths heard: 7; this 6)
+  section 0  notes  7  no-chord 0  PITCH (pitch 0.14, root 0.86, both 0.00)
+  section 0  notes  6  no-chord 0  BOTH (pitch 0.00, root 0.00, both 0.00)
+  section 0  notes  7  no-chord 0  PITCH (pitch 0.29, root 0.86, both 0.29)
+  section 0  notes  6  no-chord 0  BOTH (pitch 0.33, root 0.17, both 0.17)
+  section 0  notes  7  no-chord 0  BOTH (pitch 0.29, root 0.14, both 0.00)
+  section 0  notes  6  no-chord 0  BOTH (pitch 0.17, root 0.17, both 0.00)
+  section 1  notes  7  no-chord 0  HELD 0.65
+  section 1  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.50, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  6  no-chord 0  HELD 0.48
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.50, both 0.50)
+  section 1  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 1  notes  6  no-chord 0  HELD 0.65
+  section 2  notes  7  no-chord 0  HELD 1.00
+  section 2  notes  6  no-chord 0  HELD 0.48
+  section 2  notes  7  no-chord 0  HELD 0.65
+  section 2  notes  6  no-chord 0  HELD 0.75
+  section 2  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 2  notes  6  no-chord 0  HELD 0.39
+  section 2  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.57, both 0.57)
+  section 2  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.83, both 0.83)
+  section 3  notes  7  no-chord 0  HELD 1.00
+  section 3  notes  6  no-chord 0  HELD 0.18
+  section 3  notes  7  no-chord 0  HELD 0.24
+  section 3  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.67, both 0.67)
+  section 3  notes  7  no-chord 0  CHORD (pitch 1.00, root 0.71, both 0.71)
+  section 3  notes  6  no-chord 0  HELD 0.29
+  section 3  notes  7  no-chord 0  HELD 0.24
+  section 3  notes  6  no-chord 0  HELD 0.63
+  section 4  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.29)
+  section 4  notes  6  no-chord 0  HELD 0.79
+  section 4  notes  7  no-chord 0  PITCH (pitch 0.14, root 1.00, both 0.14)
+  section 4  notes  6  no-chord 0  HELD 0.77
+  section 4  notes  7  no-chord 0  PITCH (pitch 0.29, root 1.00, both 0.29)
+  section 4  notes  6  no-chord 0  PITCH (pitch 0.33, root 1.00, both 0.33)
+  section 4  notes  7  no-chord 0  HELD 0.39
+  section 4  notes  6  no-chord 0  PITCH (pitch 0.33, root 0.83, both 0.17)
+  section 5  notes  7  no-chord 0  HELD 0.86
+  section 5  notes  6  no-chord 0  HELD 1.00
+  section 5  notes  7  no-chord 0  HELD 0.48
+  section 5  notes  6  no-chord 0  PITCH (pitch 0.67, root 1.00, both 0.67)
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.71, root 1.00, both 0.71)
+  section 5  notes  6  no-chord 0  HELD 0.32
+  section 5  notes  7  no-chord 0  PITCH (pitch 0.43, root 0.86, both 0.29)
+  section 5  notes  6  no-chord 0  PITCH (pitch 0.33, root 1.00, both 0.33)
+  after section 0: {'HELD': 21, 'CHORD': 10, 'PITCH': 9}
+== s79.json
+  section 0  notes  8  no-chord 0  first
+  section 0  notes  6  no-chord 0  LEN (lengths heard: 8; this 6)
+  section 0  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.75, both 0.25)
+  section 0  notes  6  no-chord 0  BOTH (pitch 0.33, root 0.33, both 0.00)
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.50, root 0.25, both 0.00)
+  section 0  notes  6  no-chord 0  PITCH (pitch 0.67, root 1.00, both 0.67)
+  section 0  notes  8  no-chord 0  BOTH (pitch 0.38, root 0.12, both 0.00)
+  section 0  notes  6  no-chord 0  BOTH (pitch 0.33, root 0.00, both 0.00)
+  section 1  notes  8  no-chord 0  HELD 0.65
+  section 1  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.50, both 0.50)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.62)
+  section 1  notes  6  no-chord 0  HELD 0.48
+  section 1  notes  8  no-chord 0  HELD 0.65
+  section 1  notes  6  no-chord 0  CHORD (pitch 1.00, root 1.00, both 0.67)
+  section 1  notes  8  no-chord 0  CHORD (pitch 1.00, root 0.62, both 0.62)
+  section 1  notes  6  no-chord 0  HELD 0.65
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.25, root 0.88, both 0.12)
+  section 2  notes  6  no-chord 0  HELD 0.39
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.62, root 1.00, both 0.50)
+  section 2  notes  6  no-chord 0  PITCH (pitch 0.33, root 1.00, both 0.33)
+  section 2  notes  8  no-chord 0  HELD 1.00
+  section 2  notes  6  no-chord 0  HELD 0.39
+  section 2  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.38)
+  section 2  notes  6  no-chord 0  HELD 0.75
+  section 3  notes  8  no-chord 0  HELD 0.63
+  section 3  notes  6  no-chord 0  HELD 0.39
+  section 3  notes  8  no-chord 0  HELD 0.39
+  section 3  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.67, both 0.67)
+  section 3  notes  8  no-chord 0  CHORD (pitch 1.00, root 0.88, both 0.88)
+  section 3  notes  6  no-chord 0  HELD 0.39
+  section 3  notes  8  no-chord 0  HELD 0.39
+  section 3  notes  6  no-chord 0  CHORD (pitch 1.00, root 0.67, both 0.67)
+  section 4  notes  8  no-chord 0  PITCH (pitch 0.38, root 1.00, both 0.25)
+  section 4  notes  6  no-chord 0  HELD 0.54
+  section 4  notes  8  no-chord 0  HELD 0.14
+  section 4  notes  6  no-chord 0  HELD 0.29
+  section 4  notes  8  no-chord 0  HELD 0.58
+  section 4  notes  6  no-chord 0  HELD 0.54
+  section 4  notes  8  no-chord 0  HELD 0.14
+  section 4  notes  6  no-chord 0  PITCH (pitch 0.50, root 1.00, both 0.00)
+  after section 0: {'HELD': 19, 'CHORD': 7, 'PITCH': 6}
