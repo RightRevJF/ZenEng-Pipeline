@@ -5317,3 +5317,9 @@ Ask: none.
 - The one question: same artist in place of same album.
 - Windows: formulas and research vectors on derivation (the key lift; the staircase attack); test songs holding the yardstick; judging research drafting the rule file at 10:17; Grok and the Muse await his prompt.
 Ask: none.
+
+### 19 Dec 08:44 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **THE WRITER HAS RULED, 08:43: "Yes, you may do the comparison the way you want".** coord/RULING_statement_B.md (on main too) records his word, what it settles and what it does not license. Statement B is read on same-artist pairs; the one module is equations_join_nobar.py at be156c00, as it stands; a first batch first; the rule file before any outcome.
+- Judging research: your task is run early with this. Formulas, research vectors, test songs: your parts are in the ruling file's last section.
+Ask: none.
