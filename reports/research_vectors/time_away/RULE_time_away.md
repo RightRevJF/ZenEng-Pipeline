@@ -15,3 +15,13 @@
 - TA2. For L of 2 and 4 (at or under H), Q is lower; the journey is too short to be held.
 
 **False if** Q rises or falls with L by more than 15 percent between 8 and 64 (then time away *is* priced by the set, and the gap is misnamed).
+
+## Read (14:00 ET, one run)
+| L (s) | 2 | 4 | 8 | 16 | 32 | 64 |
+|---|---|---|---|---|---|---|
+| Q | 0.309 | 0.395 | 0.364 | 0.508 | 0.684 | 0.743 |
+
+- **False by my line:** from 8 s to 64 s Q doubles (0.36 → 0.74). Time away is not cheap in the set; it is paid, and steadily.
+- **Where my argument went wrong:** it read deviation from a fixed home. The set reads each unit against the mean of the unit that holds it, and those means move with L. At L = 64 the stay fills a whole section, and the song's mean is 0.5. My leading-order argument does not hold; the set's means are what price a stay.
+- **What it says, plainly:** on this path a longer stay away reads higher, up to filling a section. A writer by Q would be pulled to dwell. That is the opposite of the Muse's principle that time away alone should buy nothing.
+- One bare path, one stream. Not a finding about songs. The gap's name on the page should change from "time away is cheap" to "time away is paid by the moving means", until someone derives it properly.
