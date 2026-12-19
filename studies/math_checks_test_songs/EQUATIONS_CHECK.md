@@ -621,7 +621,7 @@ Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; joi
   - **riff_one_note rises,** since each line is its own unit now.
   - **P1 rises more often than it falls, as under the head.**
 
-## held_lines read first, 18 Dec 22:0x (my composition)
+## held_lines read first, 18 Dec 21:55 (my composition)
 Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and variation_lines_output.txt. T11 is not void.
 
 **False by its own line: A1 is lowered on 0.50, under 0.60** (median change −0.01 sd). Random matter put into the song's own form is now caught only half the time.
