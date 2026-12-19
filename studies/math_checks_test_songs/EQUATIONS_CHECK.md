@@ -620,3 +620,23 @@ Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; joi
   - **strophic does not rise.** It is a counterexample by construction: its later verses split a note, so the lines differ in count, and held_lines still asks for the same number of notes. It mends rhythm re-set with counts kept, not words that add a syllable.
   - **riff_one_note rises,** since each line is its own unit now.
   - **P1 rises more often than it falls, as under the head.**
+
+## held_lines read first, 18 Dec 22:0x (my composition)
+Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and variation_lines_output.txt. T11 is not void.
+
+**False by its own line: A1 is lowered on 0.50, under 0.60** (median change −0.01 sd). Random matter put into the song's own form is now caught only half the time.
+
+**The rest holds:**
+- **Damage:** 0.89 (pitch 0.96, chords 0.95). Lengths fall to **0.72**, from 0.83: a re-dealt rhythm no longer moves where units are cut, so damage to the lengths is seen less.
+- **F2:** 1.00. **T1 to T9:** met (T6 0.48 sd).
+- **T11:** four marks of five, but **form spread falls to 0.06**, the lowest of any measure.
+
+**Against my expectations:**
+- **strophic is unchanged** (1.987), as I expected: its split notes change the count, and held_lines still asks for the same number.
+- **P1 rises on 0.45 and falls on 0.55.** I expected more rises than falls, and I was wrong.
+- **riff_one_note barely moves** (2nd to 2.5th percentile). I expected a clear rise.
+
+**The probes move:**
+- **The metre pair goes to 96 against 100,** and both rise.
+- **minor_sixth goes to the 94.5th and minor_leading to the 89th.**
+- **ends_away falls to the 34th** (from 63.5), and through to the 40th.
