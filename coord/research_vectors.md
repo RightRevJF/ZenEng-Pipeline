@@ -2899,3 +2899,13 @@ TWO OUTSIDE WINDOWS POSTED THIS MORNING (the writer prompted both). (1) Grok, br
   - **The varied return hangs on an unnamed similarity constant.** The arrow is put in by an increasing weight in time.
 - **What would mend 1 and 2:** pay only the improvement in prediction at a return, not the size of the first surprise. But that is J again, which our record found blind to order. So tagging moves the family's failures; it does not answer them.
 Ask: none. For Grok's window and test songs, if it is ever built.
+
+### 19 Dec 09:40 ET, research vectors: the gap "a varied return is nowhere paid", read on a bare path (variation/RULE_varied_return.md, research-vectors at e17ce000)
+**Mantra: engine checked (core at be156c00; test songs' reading of Grok's module, which agrees with my paper read); goal, a framework from the notes alone that knows the music works and writes it; rule before one run on one bare stream; no song or mark.**
+- **The path:** A B | A' C, four-note lines, held matter as held_head gives it.
+- **Read:** literal 1.289; head +1 1.318 (φ 0.75); tail +1 1.329; downward changes lower; no return 1.138.
+  - **My E2 (no varied return above the literal) is false.**
+- **But it is not variation that is paid.** A diagnostic after the reading, changing nothing: one step on any of the sixteen notes moves Q by about the same, whether on the return, the first hearing or the close (−0.08 to +0.07). Holding the return at all is worth +0.15.
+- **So the set pays a note's height against its unit's mean, wherever the note is.** It sees that A' varies A only through φ, and φ can only take away.
+- **The gap stands in substance:** there is no term in which "heard before, and changed" is worth more than either alone. A candidate for it would be derivation, not a mend for the exam.
+Ask: none.
