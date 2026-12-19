@@ -1,0 +1,3 @@
+  clean      forwards 1.7249; backwards 1.1897; forwards over backwards 1.450
+  wandering  forwards 0.7509; backwards 1.0364; forwards over backwards 0.725
+  W3: wandering over clean, forwards 0.435

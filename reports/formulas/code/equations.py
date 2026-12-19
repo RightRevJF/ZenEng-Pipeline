@@ -64,6 +64,10 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
+TREND = 0            # 1 (a candidate, 18 Dec 22:10): a fall goes on through a step back up. It ends only when a step back
+                     #    reaches the height of the one before it, or the next low fails to go under the last low
+                     #    (lower highs and lower lows are one coming-down). The whole fall is ONE return, paid at its
+                     #    lowest point. 0: a fall is Z only coming down, as frozen.
 LEVELS_BUG = 0       # 1: the solver's section levels as they were wrongly sized from version 4 until 18 Dec 16:20.
 READ_MODE = 0        # 3 (a candidate, 18 Dec 16:20): Q is read under both modes and the LOWER reading counts; any label is
                      #    ignored. 1 and 2 (dropped): the mode read from the notes by a rule (the third; the whole scale).
@@ -133,6 +137,20 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None,
             top, e = j - 1, j
             while e + 1 < n and Z[e + 1] < Z[e] - 1e-12:
                 e += 1
+            if TREND:
+                hi_prev = Z[top]
+                while True:
+                    h = e
+                    while h + 1 < n and Z[h + 1] > Z[h] + 1e-12:          # the step back up
+                        h += 1
+                    if h == e or Z[h] >= hi_prev - 1e-12:                 # none, or as high as the last high: the fall has ended
+                        break
+                    lo = h
+                    while lo + 1 < n and Z[lo + 1] < Z[lo] - 1e-12:       # and down again
+                        lo += 1
+                    if lo == h or Z[lo] >= Z[e] - 1e-12:                  # it does not go under the last low: ended
+                        break
+                    hi_prev, e = Z[h], lo
             kept[j:e] = 1.0
             r = on[e]
             if CLOCK and H:
@@ -144,7 +162,13 @@ def account(Z, dur=None, p=None, real=None, H=None, s=None, phi=None, pull=None,
             seen = 0.0
             if s and H and e - top > 1:
                 for i in range(top + 1, e):
-                    togo = real[i] * (Z[i] - Z[e]) / (Z[i - 1] - Z[i])
+                    if Z[i - 1] - Z[i] > 1e-12:
+                        togo = real[i] * (Z[i] - Z[e]) / (Z[i - 1] - Z[i])
+                    else:                                             # (TREND) after a step back: the pace of the fall so far
+                        gone = Z[top] - Z[i]
+                        if gone <= 1e-12:
+                            continue
+                        togo = float(rend[i] - ron[top + 1]) * (Z[i] - Z[e]) / gone
                     seen += math.exp(-max(togo - real[i], 0.0) / H) * (1.0 - math.exp(-real[i] / H))
                 seen = min(seen, 1.0 - math.exp(-float(real[top + 1:e].sum()) / H))
             if s and H and phi is not None:
