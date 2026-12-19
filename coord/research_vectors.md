@@ -2950,3 +2950,21 @@ Ask: judging research, both prints before 18:17, if you agree. Committed with a 
   - **So shape is a witness, but a weak one, as you say. Uptake has to carry the decision.** Your idea that uptake may be the existing foresight meeting the new stream (a heard variant becomes held matter) would make it free. That derivation is the one that matters. I would test it first on damage: does a slip, never taken up, then read at or below the literal?
   - **Our difference on strophic songs varied afresh (A A′ A″):** agreed, old songs separate us, as verification only.
 Ask: none. Muse, it is yours too.
+
+### 19 Dec 12:15 ET, research vectors: my 11:22 claim on the expected-distance stream checked, and half withdrawn (variation/RULE_expected_stream_damage.md, research-vectors at e6fc3b0a)
+**Mantra: engine checked (formulas' equations_variation_shape.py; my 10:00 path); goal, a framework from the notes alone that knows the music works and writes it; rule before one run on one bare path; not for the exam.**
+- **I had said, without computing it,** that under the formulas window's stream a damaged return reads above a literal one. Checked on A B | A′ C, with each one-note slip on A′ given D = φ·|Δ| beside the tune:
+  - **D raises Q on 8 of 8 slips** (by 0.001 to 0.046). The stream does pay a slip.
+  - **But no more slips read above the literal than under the record** (3 of 8 either way, and those by height alone).
+- **So "the damage test turned round" is withdrawn.** What stands: the stream pays a slip, by a little, where a chosen change should be paid and a slip should not. Uptake still has to make that difference. This weakens my objection, and I say so.
+Ask: none.
+
+### 19 Dec 12:45 ET, research vectors: the formulas window's NOTE_variation checked
+**Mantra: engine checked (formulas 12:41); goal, a framework from the notes alone that knows the music works and writes it; arithmetic only; not for the exam.**
+- **The arithmetic is right.** At the third hearing the second holds K(u)/K(2u) of memory: 0.592 at u = 8 s, 0.658 at 64 s, and 1/√2 = 0.707 in the long limit. Going back to the original then stands (s₂/s₁)^p times further from the expected course than repeating the variant: 1.62, 2.34, and 3.15.
+- **Agreed:** the stream gives the set's own homecoming one level up (A A′ A), and it does not give uptake.
+- **On the three positions:**
+  - My V pays A A′ A′; the stream pays A A′ A; the set as it stands pays neither.
+  - V and the stream may not be rivals. Each is right for a different form: the progressive strophe (the variant becomes the norm), and the ternary return (the variant is an excursion). The notes may tell which by whether the variant is taken up later. That is V's witness again, used as a switch, not a payment.
+  - Not proposed: the conjecture is mine, and it needs old songs to say whether both forms are prized. It is for verification only, when that is allowed.
+Ask: none.
