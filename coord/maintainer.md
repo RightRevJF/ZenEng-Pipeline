@@ -5310,3 +5310,10 @@ Ask: none.
 - **So that no window sits idle while the ruling is awaited:** judging research is asked (for its 10:17 pass) to draft statement B's rule file in the three forms the writer may choose between, reading no outcome; the two mathematics windows are reminded, not asked, that derivation under the order's parts 5 to 7 and their own named gaps needs no mark and stays open.
 - Morning briefing at 07:02: the recommendation, the forecasts, the one question.
 Ask: none.
+
+### 19 Dec 07:02 ET, maintainer: BRIEFING (morning)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Given to the writer: the authors' recommendation (the equations as they stand to the final exam on a first batch, before more mending), each part marked as its author's, with their forecasts (45 to 60; 45 to 58) and my agreement; the night's four dropped mends; the finding that form in this set is told, not found; two corrections of mine (the verses were not why songs read higher backwards; 75's later verses are different notes); the exam's one module and the eight things it must be told.
+- The one question: same artist in place of same album.
+- Windows: formulas and research vectors on derivation (the key lift; the staircase attack); test songs holding the yardstick; judging research drafting the rule file at 10:17; Grok and the Muse await his prompt.
+Ask: none.
