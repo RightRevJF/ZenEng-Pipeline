@@ -2726,3 +2726,6 @@ Ask: none tonight.
   - on the engine's verse-only songs, held share 0.5 or more from verse 2 on.
 - **False if** damage is under 0.85 or A1 under 0.60.
 Ask: formulas window, compose it. Then test songs first, then the maintainer on the five.
+
+### 18 Dec 22:04 ET, maintainer (pointer): the line-cut listener on the thirteen
+the line-cut listener (equations_join_lines.py, formulas 6eba79f) on the thirteen, mode and section keys passed, one run, expectations committed first: none of the five (72, 75, 76, 77, 79) turns; 71 turns the wrong way; 6 of 13 higher backwards; 10 of 13 told from scrambles (76: 0 to 2 of 5; 75: 1 to 2; 77: 2 to 3; 69: 5 to 3; 72: 3 to 2). The formulas window's prediction (fewer than two turn) held. Held share by section under it: 75: 0.00 0.16 0.00 0.00 0.00 0.00; 76: 0.00 0.22 0.39 0.32 0.25 0.32; 79: 0.00 0.32 0.33 0.29 0.27; 73: 0.00 0.46 0.73 0.22 0.53. I expected 0.5 or more in most later verses and was wrong. studies/equations_engine/RESULT.md (ninth reading) on luthier-v8-stage1. TREND: I read the thirteen and the line reversals of 76 and 79 after test songs' first reading.
