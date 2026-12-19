@@ -36,7 +36,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 **For the final exam (statement B), fixed before the writer rules and before any song is read:**
 - **One module, and only this one:** `code/equations_join_nobar.py`, every switch off, at the commit of the `formulas` branch that carries this paragraph (named in my post of 19 Dec 03:25). No candidate goes with it.
-- **What it must be told about each song, because it does not find them:** the key; the mode (major or minor); a key for any section that changes key; the sections; the lines; the bar's length; a chord root, as a degree of the scale, under every moment of every line; the tempo. A tune with no chords cannot be read by it. A song with no sections given will read as the no-sections route did, which is false.
+- **What it must be told about each song, because it does not find them:** the key; the mode (major or minor); a key for any section that changes key; the sections; the lines; the bar's length; a chord root, as a degree of the scale, under every moment of every line; the tempo. **Corrected 19 Dec 08:59:** I wrote here that a tune with no chords cannot be read by it. Wrong, and worse: it *is* read, silently, as if every note stood on the home chord, and the number looks like any other. Likewise no tempo is read as 120 and no mode as major. The silent defaults are set out in `MODULE_FOR_THE_EXAM.md`, with a checker (`code/exam_check.py`) that lists what a record fails to tell the module. A song with no sections given will read as the no-sections route did, which is false.
 - **Wherever the exam's songs do not carry one of these, the rule that fills it in belongs in judging research's rule file, written before any song is read, and is not mine to tune afterwards.** If most songs lack sections or chords, the honest report is that this set could not be examined on them, not a low score.
 - **My forecast, written now:** between 45 and 60 right in 100. I would be surprised by 65. Nothing in two days has shown this quantity tracking what makes one real song outlast another; it has only been shown to tell made-up songs from their damage. At 21 pairs the exam is thin either way: by chance alone 14 or more of 21 comes up about one time in ten.
 
@@ -437,6 +437,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
+| `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |
 | `EQUATIONS_record_18Dec.md` | this page as it stood through 18 Dec: every reading, correction and dropped candidate of the day |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
