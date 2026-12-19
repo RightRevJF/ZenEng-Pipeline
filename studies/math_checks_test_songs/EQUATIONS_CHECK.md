@@ -789,7 +789,7 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 **From the code:** the store discharges in the very step it fills, so no history is carried or matched. The design's three answers (shuffles, loops, persistence) are not in the module.
 - **19 Dec 10:2x:** the maintainer said yes to the held-out engine songs (10:06). Every engine song written from now until the exam reports stays unread by the mathematics windows, and the thirteen are spent. The set is empty until the writer writes again. Judging research's B rule file is not yet pushed.
 
-## 19 Dec 10:5x: B's rule file checked (judging-research d3fc0ff9), and how the exam's records will be read. No bench song read
+## 19 Dec 10:51: B's rule file checked (judging-research d3fc0ff9), and how the exam's records will be read. No bench song read
 **My two conditions are cited faithfully** (PREDICTION.md §3 and §5).
 - **The ceiling is argued, not estimated.** Nothing to estimate it from exists, and the file says so. Only wide-gap pairs are kept (3 or more foreign sets against never).
 - **The year cannot be bounded, and the file says so;** the result is printed split by the covered song's year.
