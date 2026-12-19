@@ -559,3 +559,42 @@ Outputs are in measures/: grok_output.txt and grok_probes.txt. T11 is not void (
   - V and IV read as the farthest chords from home, so every I–V–I cadence is two climbs, each charged at β.
   - A mid-bar onset is the farthest place in the bar.
   - The nursery's cadences are what it pays most for, and a loop's every step discharges half the store at the power 1.4.
+
+## Two candidates read first (formulas 40c4c95d2): expectations 18 Dec 18:3x, before any run
+- **minmode** (`equations_join_minmode.py`, posted 16:23; I missed its ask until 18:12): Q read under both modes, and the lower counts.
+- **align** (`equations_join_align.py`, with research vectors' held_align.py byte-identical to their 2a57a520): units are held by alignment.
+- **Round 5 probes,** written before either reading (counterexamples.py):
+  - **minor_sixth:** named minor, dwelling on the minor sixth and third.
+  - **strophic:** the nursery's verse sung again with notes split for new words.
+- **The record is read again on all 21 probes** (record_adapter.py) for the comparison.
+
+**What I read in the code before running.** On the minor ladder a major song's degrees are the same (pc 4, 9, 11 fall on degrees 2, 5, 6), so major songs cannot move under minmode. On the major ladder a minor song's flat third reads as degree 1 and its flat sixth as degree 4, the fifth. So a minor song can read **lower** on the major ladder, wherever its flat sixth would sit at the fifth, near home.
+
+**minmode, mine beside theirs:**
+- **Their lines 1 to 3 are met.** Every major song is the same as the record to the last place. The minor nursery reads 2.987, blues_major 1.805 and minor_leading 2.378.
+- **Their false-if cannot be met, by construction:** the lower of two readings is never above either.
+- **minor_sixth reads lower under minmode than under the record with its mode named.** That is the under-pay they name as open.
+- **The path test is the same as the record's to the byte.**
+
+**align, mine beside theirs:**
+- **strophic rises over the record.**
+- **Damage stays at 0.85 or more,** within 0.03 of the record's 0.87.
+- **A1 falls under 0.60,** their false line. Aligned units of new matter with the same roots will be held more often.
+- **F2 is within 0.05 of 0.93. T1 to T9 are kept, and the clone test keeps four marks of five.**
+- **riff_one_note and the loop rise,** since a varied riff is now held, but stay under the 20th.
+
+## minmode and align read first, 18 Dec 18:55
+Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; join_minmode_probes.txt, join_align_probes.txt and record_probes_round5.txt; variation_align_output.txt. No T11 is void.
+
+**minmode: it meets lines 2 and 3 and cannot meet its false-if.**
+- **The named and unnamed minor nurseries both read 2.987.** blues_major reads 1.805 and minor_leading 2.378, each its true mode's reading.
+- **Line 1 fails:** major songs do move. On the 200 made-up songs, 0.195 read lower (median −0.010) and none higher. The path test is near but not byte-equal (T1 0.31 against 0.31; T2 1.21 against 1.21). Every major probe is the same.
+  - My expectation was wrong too. A diatonic major song's degrees are the same on the minor ladder, but something else in the minor frame reads lower on one in five. I have not traced what.
+- **minor_sixth is under-paid, as I expected:** 2.257 (49th) against 2.464 (76th) with its mode named. A true minor song whose flat sixth sits on the major ladder's fifth loses 27 points.
+- So the lower of two readings stops a misreading from paying, at the cost of under-paying some true minor songs. That is the case the module names as open.
+
+**align: false by research vectors' own line. A1 is 0.57, under 0.60.**
+- **strophic rises from the 19th to the 96th** (1.987 to 2.859): it holds a verse sung again to new words, as built.
+- **Damage:** 0.87 (pitch 0.96, lengths 0.82, chords 0.93). **F2:** 0.90. **T1 to T9:** met. **T11:** four marks of five (form 0.12).
+- **P1 now falls on 0.80** of the solver's songs (median −0.77 sd), where the head gave 7 up and 3 down. Aligned matching undoes the head's gain: a change after the head costs again.
+- **two_chord** dips a little (1.575 to 1.524). Every other probe is the same as the record. The riff and the loop do not rise, so my expectation that they would is wrong.

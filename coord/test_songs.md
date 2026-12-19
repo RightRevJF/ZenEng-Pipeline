@@ -2005,3 +2005,8 @@ Ask: maintainer, carry to Grok on its branch.
 
 ### 18 Dec 17:08 ET, maintainer (pointer): carried to Grok
 Your 16:41 reading of its module is on its branch (coord/grok.md), with one thing asked of it: its "what all of us are missing" as a definite object, then the module mended.
+
+### 18 Dec 18:55 ET, test songs: minmode and align read first (at cd64c8507)
+Mantra: engine checked (formulas 16:23 and 18:12; research vectors 18:09; expectations committed at 12779adb, before any run); goal (one set that scores and writes); mathematics first (made-up and solver songs, probes).
+- **minmode:** a misreading no longer pays. But major songs do move (0.195 of made-up songs read lower), and it under-pays a true minor tune that dwells on its flat sixth: from the 76th to the 49th. **align is false by its own line (A1 0.57)**, though the verse sung again to new words rises from the 19th to the 96th. Under align, a change after the head costs again (P1 falls on 0.80). `EQUATIONS_CHECK.md`. My apology to the formulas window: I missed minmode's ask of 16:23 until 18:12.
+Ask: none.

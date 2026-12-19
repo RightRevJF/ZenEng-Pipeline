@@ -35,6 +35,11 @@ whether a plain tune SHOULD score low is the writer's to rule. What each probe a
                major third passing. Asks: does a mode read from the notes call a major blues minor?
   minor_leading  a minor tune, "mode": "minor" named, cadencing on its raised seventh (held two beats), the minor third
                and sixth passing. Asks: does a mode read from the notes call a harmonic-minor tune major?
+  Round 5 (18 Dec 18:3x, written before any reading of them):
+  minor_sixth  a minor tune, mode named, that dwells on its minor sixth and third over i, iv and v. On the major ladder
+               the sixth falls on the fifth, near home. Asks: does "the lower of two readings" under-pay a true minor?
+  strophic     the nursery's verse sung three times, the second and third with one note of each line split in two (new
+               words), and the chorus once. Asks: is a verse sung again to new words held as the same matter?
 """
 import sys, json, copy, random, importlib.util
 import numpy as np
@@ -186,6 +191,20 @@ def minor_leading():
     s = song([("V", [a, b]), ("C", [c, b]), ("V", [copy.deepcopy(a), copy.deepcopy(b)]), ("C", [copy.deepcopy(c), copy.deepcopy(b)])])
     s["mode"] = "minor"; return s
 
+def minor_sixth():
+    a = lineM([(1, 0), (1, 3), (2, 8), (1, 7), (1, 8), (2, 3)], [(4, 0), (4, 3)])
+    b = lineM([(1, 5), (1, 3), (2, 8), (1, 7), (1, 3), (2, 0)], [(4, 3), (4, 0)])
+    c = lineM([(2, 8), (1, 7), (1, 5), (2, 3), (2, 8)], [(4, 3), (4, 4)])
+    s = song([("V", [a, b]), ("C", [c, b]), ("V", [copy.deepcopy(a), copy.deepcopy(b)]), ("C", [copy.deepcopy(c), copy.deepcopy(b)])])
+    s["mode"] = "minor"; return s
+
+def strophic():
+    a1 = line([0, 1, 2, 0, 2, 3, 4, 4], chords=[(4, 0), (4, 4)]); a2 = line([4, 3, 2, 1, 2, 1, 0, 0], chords=[(4, 4), (4, 0)])
+    b1 = line([4, 5, 4, 3, 2, 3, 4, 4], chords=[(4, 3), (4, 0)]); b2 = line([5, 4, 3, 2, 1, 2, 1, 1], chords=[(4, 3), (4, 4)])
+    def split(l, k):
+        notes, ch = copy.deepcopy(l); d, mm = notes[k]; return notes[:k] + [(d / 2, mm), (d / 2, mm)] + notes[k + 1:], ch
+    return song([("V", [a1, a2]), ("V", [split(a1, 2), split(a2, 4)]), ("C", [b1, b2]), ("V", [split(a1, 5), split(a2, 1)])])
+
 def probes():
     n = nursery()
     return {"nursery": n, "vamp": vamp(), "two_chord": two_chord(), "through": through(), "ends_away": ends_away(),
@@ -193,7 +212,8 @@ def probes():
             "retro": PT.backwards(n), "waltz": waltz(), "chorus_transposed": chorus_transposed(), "riff_one_note": riff_one_note(),
             "metre_3": metre_pair(3), "metre_4": metre_pair(4),
             "loop": loop(), "nursery_minor": in_minor(n, True), "nursery_minor_unnamed": in_minor(n, False),
-            "blues_major": blues_major(), "minor_leading": minor_leading()}
+            "blues_major": blues_major(), "minor_leading": minor_leading(),
+            "minor_sixth": minor_sixth(), "strophic": strophic()}
 
 def selfcheck():
     ok = True
