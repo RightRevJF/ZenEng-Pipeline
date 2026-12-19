@@ -652,7 +652,7 @@ Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and varia
   - **The nursery stays above its reverse.** **The loop is unchanged:** its step back reaches the height before it, so the fall ends.
   - **T1 to T9 and four clone marks are kept. F2 and A1 are within 0.05 of the record** (0.93 and 0.60).
 
-## TREND read first, 18 Dec 22:3x
+## TREND read first, 18 Dec 22:25
 Outputs are in measures/: join_trend_output.txt, join_trend_probes.txt and variation_trend_output.txt. T11 is not void.
 
 **False by its own line: damage lowers it on only 0.73, under 0.85** (pitch 0.82, lengths 0.75, chords 0.82; the record had 0.87). As I expected, a scrambled song's falls wander, and TREND pays each as one whole return.
