@@ -409,7 +409,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 ## 11. The gaps, in order
 
-1. **The given sections.** Q moves by a third when the same notes are grouped otherwise, and without sections it fails. Form is told to the set, not found by it. No route to finding it is in hand.
+1. **The given sections.** Q moves by a third when the same notes are grouped otherwise, and without sections it fails. Form is told to the set, not found by it. No route to finding it is in hand. (Checked in the paper, 19 Dec: the engine too is told its form, by the lyric's sections; it holds nothing on hearing where a section ends. So for *writing* this is how the engine already works. For *scoring from the notes alone* it is a gap the paper does not fill either.)
 1a. **The engine's five.** Direction can be mended (TREND, rungs in twos) only at the cost of telling the songs from their scrambles; neither is adopted. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
