@@ -698,3 +698,19 @@ Outputs are in measures/: join_pairs_output.txt, join_pairs_probes.txt, record_p
 - **The same notes and chords as the nursery, grouped as two sections of four lines instead of four of two, read 1.914 (14th) against 2.987 (98.5th).**
 - **Section boundaries are given, not read from the notes,** like the mode and the key. Moving them alone moves Q by a third.
 - **Under PAIRS grouped_4 reads 1.936,** so the gap narrows a little. My expectation that it would widen fails.
+
+## No sections (formulas fdcc93e5, `equations_join_nosections.py`), read first: expectations 19 Dec 02:0x, before any run
+- **What it is:** research vectors' route, composed by the formulas window, with research vectors confirming 0.0 against their own draft. The song is folded to one key, all lines go into one section, and the rungs above the line are lines in twos, fours and so on (PAIRS on).
+- **Theirs:**
+  - grouped_4 equals the nursery; the nursery reads between 1.914 and 2.987; the form mark falls (formulas).
+  - Damage 0.85 or more; T1 to T9; four clone marks; the nursery above its reverse (research vectors).
+  - False if damage falls under 0.85, a clone mark is lost, or the reverse reads above the nursery.
+- **Mine:**
+  - **grouped_4 equals the nursery to the last place.** That holds by construction, and I check it, not test it.
+  - **Damage lands between 0.83 and 0.88.**
+  - **T1 still reads differently.** A section shuffle is a shuffle of runs of lines.
+  - **The clone test's form spread falls under the record's 0.13**, and mark 4 stays the failing mark. No new mark is lost.
+  - **The metre pair's Q ratio stays near 0.90.** The bar was never the cause, and no section changes that.
+  - **P1 falls more often than it rises, as under PAIRS.** The listener loses its forced cut at section ends.
+  - **F2 and A1 are within 0.05 of the record.**
+- **Not mine to judge:** the formulas window's 01:36 recommendation of the final exam now. I note only that every reading of mine is on the same made-up songs and probes, which is the risk they name.

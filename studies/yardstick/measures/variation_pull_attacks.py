@@ -12,6 +12,11 @@ sys.path.insert(0, D + "/join_rv/equations")
 import numpy as np
 import equations as E, held, held_head, pull_rv
 which = sys.argv[1]
+if which == "nosec":
+    for k in [k for k in list(sys.modules) if k in ("equations","held","held_head","motion_path","JJ_module")]: del sys.modules[k]
+    D = "/tmp/fs/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join", D + "/join_rv/equations"]
+    import equations as E, held, held_head, importlib.util as _iu
+    _sp = _iu.spec_from_file_location("equations_join_nosections", D + "/equations_join_nosections.py"); NS = _iu.module_from_spec(_sp); _sp.loader.exec_module(NS)
 if which == "pairs":
     for k in [k for k in list(sys.modules) if k in ("equations","held","held_head","motion_path","JJ_module")]: del sys.modules[k]
     D = "/tmp/fp/reports/formulas/code"; sys.path[:0] = [D, D + "/join_rv/join", D + "/join_rv/equations"]
@@ -40,6 +45,8 @@ if which == "nobar":
 E.CLOCK = 1; E.KNOWN = 1; E.LISTENER = held_lines.phi if which == "lines" else held_align.phi if which == "align" else (held_head.phi if which in ("head", "nobar", "trend", "pairs") else held.phi)
 if which == "pull": E.PULL = pull_rv.pull
 import path_test as PT, motion_path as MP
+QF = NS.Q if which == "nosec" else E.Q
+WRAP = NS.one_section if which == "nosec" else (lambda s: s)
 SCALE = [0, 2, 4, 5, 7, 9, 11]
 def midis(s): return [m for sec in s["sections"] for ln in sec["lines"] for d, m in ln if m is not None]
 def rebuild(song, new):
@@ -47,7 +54,7 @@ def rebuild(song, new):
     for sec in out["sections"]: sec["lines"] = [[(d, m if m is None else next(it)) for d, m in ln] for ln in sec["lines"]]
     return out
 def raised(song, inside):
-    notes, spans = (held_lines.units(song) if which == "lines" else held.units(song, MP.ladders)); old = midis(song); new = list(old); key = song["key"]
+    notes, spans = (held_lines.units(song) if which == "lines" else held.units(WRAP(song), MP.ladders)); old = midis(song); new = list(old); key = song["key"]
     heard, count = [], []
     for a, b in spans:
         u = [(notes[k]["pc"], notes[k]["d"], notes[k]["r"]) for k in range(a, b)]
@@ -61,15 +68,15 @@ def raised(song, inside):
         new[i] = old[i] + (SCALE[(deg + 1) % 7] - SCALE[deg]) % 12
     return rebuild(song, new)
 solver = [E.write(o, sd) for o in ("ABAB", "AABA") for sd in range(1, 11)]
-q0 = np.array([E.Q(s) for s in solver]); sd0 = q0.std() or 1e-9
+q0 = np.array([QF(s) for s in solver]); sd0 = q0.std() or 1e-9
 for name, inside in (("P1 raise after the head", False), ("P2 raise inside the head", True)):
-    v = [raised(s, inside) for s in solver]; q1 = np.array([E.Q(s) for s in v])
+    v = [raised(s, inside) for s in solver]; q1 = np.array([QF(s) for s in v])
     ch = np.mean([midis(a) != midis(b) for a, b in zip(solver, v)])
     print(f"{which} {name}: rises on {np.mean(q1 > q0 + 1e-12):.2f}, falls on {np.mean(q1 < q0 - 1e-12):.2f}; median change {np.median(q1 - q0)/sd0:+.2f} sd; songs changed {ch:.2f}", flush=True)
 import attack_jj as AJ, attack_round1_runs as R1
-songs = PT.songs(40); p0 = np.array([E.Q(s) for s in songs]); sd = p0.std()
+songs = PT.songs(40); p0 = np.array([QF(s) for s in songs]); sd = p0.std()
 def rep(name, v):
-    p1 = np.array([E.Q(s) for s in v])
+    p1 = np.array([QF(s) for s in v])
     print(f"{which} {name}: lowered on {np.mean(p1 < p0 - 1e-12):.2f}; median change {np.median(p1 - p0)/sd:+.2f} sd", flush=True)
 rng = random.Random(1717)
 for kind, name in (("matter", "A1"), ("inside_out", "A2"), ("varied", "A3")): rep(name, [AJ.variant(s, kind, rng) for s in songs])
