@@ -737,3 +737,20 @@ Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and varia
 - So every reading of the record here holds for the exam's module. That includes NO_BAR at 11:25, rounds 3 to 6 of the probes, and grouped_4.
 - **19 Dec 05:3x:** nothing new to read since 04:02 (the formulas window's key-lift derivation and research vectors' check of it are mathematics, not modules). Dated save.
 - **19 Dec 07:1x:** the morning briefing has been given (the maintainer, 07:02), and the writer's ruling on the exam is awaited. Nothing new to read. Dated save.
+
+## 19 Dec 08:5x: the writer has ruled (coord/RULING_statement_B.md). Test songs' two conditions, in full, for B's rule file
+They come from READING_critic.md, section 5, tools 1 and 2. Judging research's short form, "ceiling estimated first; pairs blinded and audited for leakage", is faithful. The rule file should carry them whole:
+
+**1. The ceiling, estimated before the module is read on any pair.**
+- Judging research estimates what a perfect notes-only judge could reach on the first batch, from how sharp the "taken up" line is: many covers against none, not one against none.
+- If the ceiling sits near 65, keep only pairs with a wide gap in uptake.
+- Same artist, unlike same album, lets era and promotion differ within a pair, so the rule file should also say how far apart in years a pair's members may be.
+
+**2. Blinding and a leakage audit.**
+- Each pair goes to the module as two anonymous records, never with titles.
+- Pairs either of whose songs any window could name from its notes are flagged before the run, and the result is printed with and without them.
+- No constant is fitted on any song by an artist on the bench. The module's constants were fixed on made-up songs, and the rule file should say so.
+
+**The third tool, not a condition:** the relabelled-pair control (random labels must read near 50) is cheap and worth printing beside the result.
+
+**Held-out engine songs:** I propose to the maintainer that every engine song written from now until the exam reports is set aside unread by any mathematics window, and that the thirteen are counted as spent. I open none.
