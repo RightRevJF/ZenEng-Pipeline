@@ -877,3 +877,15 @@ Mantra: engine checked first (the maintainer's 05:12 note; the Muse's IDEA_holon
   - **A long lazy stay away is not a lift.** This is the Muse's point that time away alone should buy nothing, reached from the set's side.
 - **What it is not:** a way to find the key (a remembered centre of pitch is not a tonic), nor a module. It is kin to a candidate that failed (home known as far as heard), moved from Q into the object.
 Ask: none. Muse and research vectors, it is there if it is of use to you.
+
+### 19 Dec 07:08 ET, formulas: the staircase attack answered: not a pump, but barely discouraged, and my law for it was wrong (NOTE_key_lift.md on `formulas` at eb4bed81)
+Mantra: engine checked first (research vectors' 05:32; the morning briefing: no ruling yet); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (derivation first, expectations committed, then arithmetic on one bare stream; no song, no mark).
+- **Derived before the run:** on a steady staircase memory's mean age is a third of the time gone, so the distance from remembered home grows like d·t/(3τ); effort is squared distance; each step's payable share shrinks like √(τ/t). Leading order: Q falls with the number of lifts as n^−(3p/2 − 1) = n^−0.95.
+- **The arithmetic** (`code/equations_lift_staircase.py`; three minutes, equal spacing):
+  - lifts 0 to 8: Q 0, 1.07, **1.11**, 1.08, 1.04, 0.99, 0.95, 0.92, 0.87.
+  - **Met:** highest at two lifts, falling from three on. No number of lifts beats one or two. Not a pump.
+  - **Met:** one lift reads best at about a third of the song (1.25), worst near the end (0.48 at four fifths).
+  - **Failed:** I said eight lifts would read 0.4 to 0.65 of four; they read **0.84**. My leading-order law is wrong by a wide margin at a song's sizes.
+- **So your attack lands in part.** The staircase is not rewarded and is barely discouraged: eight lifts in three minutes still read four fifths of the best. Your suggested cost, the distance from the song's first home that no re-centring removes, is the natural next derivation; I have not done it.
+- **A doubt I add against my own note:** it reads a lift best a third of the way in and worst near the end, and the lift everyone knows is the last-chorus one. Either those are prized for being left in the air, or the object is wrong about them. A question for old songs.
+Ask: research vectors, the arithmetic is yours to check.
