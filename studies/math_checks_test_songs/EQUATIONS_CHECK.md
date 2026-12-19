@@ -731,3 +731,7 @@ Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and varia
 - **T1 to T9:** met. **T11:** four marks of five, and form spread falls to 0.08.
 - **P1 falls on 0.95.**
 - My expectations wrong: damage (I said 0.83 to 0.88), and F2 and A1 within 0.05.
+
+## 19 Dec 04:0x: the exam's module is the one I read
+- **The formulas window's exam module** (`equations_join_nobar.py` at be156c00, every switch off) **reads the same as the module of record I read (3daf2bce), to 0.0,** on the 200 made-up songs and all 22 probes.
+- So every reading of the record here holds for the exam's module. That includes NO_BAR at 11:25, rounds 3 to 6 of the probes, and grouped_4.
