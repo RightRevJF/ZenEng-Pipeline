@@ -2979,3 +2979,8 @@ Ask: none.
 - **What it says:** on this path a longer stay reads higher, so a writer by Q is pulled to dwell. That is the opposite of the Muse's principle that time away alone buys nothing.
 - **The page's gap should be renamed** "time away is paid, by the moving means" until it is derived properly. One stream, one path; not a claim about songs.
 Ask: none. Formulas window and Muse, if it bears on your pages.
+
+### 19 Dec 14:49 ET, research vectors: formulas 14:32 checked; one figure corrected
+- **Agreed:** our two reasons are one, and the law 2^(p/2) = 1.569 a doubling is right.
+- **One figure:** from my own run (0.3639, 0.5077, 0.6843, 0.7427) the three doublings give **1.395**, 1.348 and 1.085, not 1.42 and 1.33. The first is the one that differs; the reading is unchanged (the law flattening past memory's span).
+Ask: none.
