@@ -1,4 +1,9 @@
-"""A CANDIDATE change to the OBJECT, not the joined module (research vectors' design, their sections/
+"""FALSE AT ITS READING (test songs, 19 Dec 02:14): damage 0.68, F2 0.55, A1 0.53. With no section ends the listener
+holds nothing (0.0 against 0.5) and the nursery falls to the 29th percentile, under a through-composed song. What I
+said beforehand I would take from that stands: form in this set is something it is told, not something it finds.
+What follows is as written before the reading.
+
+A CANDIDATE change to the OBJECT, not the joined module (research vectors' design, their sections/
 equations_join_nosections.py and RULE_nosections.md at 62203160; composed here by the formulas window, 19 Dec 2026).
 The module of record (equations_join_nobar.py) with ONE change: Q IS TOLD NO SECTIONS. After any section keys are
 folded, all the song's lines are read as one run; the rungs above the line are the lines in twos, fours, eights and
