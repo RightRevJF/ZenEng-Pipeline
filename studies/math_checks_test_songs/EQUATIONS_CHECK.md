@@ -680,7 +680,7 @@ Outputs are in measures/: join_trend_output.txt, join_trend_probes.txt and varia
   - **Damage stays between 0.83 and 0.89.** The rung of pairs averages a scramble too.
   - **T2 (lines shuffled) still reads differently. T1 to T9, four clone marks, and F2 and A1 within 0.05.**
 
-## PAIRS read first, 19 Dec 00:0x
+## PAIRS read first, 19 Dec 00:03
 Outputs are in measures/: join_pairs_output.txt, join_pairs_probes.txt, record_probes_round6.txt and variation_pairs_output.txt. T11 is not void.
 
 **Not false by its own lines.**
