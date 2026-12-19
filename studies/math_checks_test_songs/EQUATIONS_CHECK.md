@@ -735,3 +735,4 @@ Outputs are in measures/: join_nosec_output.txt, join_nosec_probes.txt and varia
 ## 19 Dec 04:0x: the exam's module is the one I read
 - **The formulas window's exam module** (`equations_join_nobar.py` at be156c00, every switch off) **reads the same as the module of record I read (3daf2bce), to 0.0,** on the 200 made-up songs and all 22 probes.
 - So every reading of the record here holds for the exam's module. That includes NO_BAR at 11:25, rounds 3 to 6 of the probes, and grouped_4.
+- **19 Dec 05:3x:** nothing new to read since 04:02 (the formulas window's key-lift derivation and research vectors' check of it are mathematics, not modules). Dated save.
