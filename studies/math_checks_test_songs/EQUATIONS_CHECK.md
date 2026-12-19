@@ -599,7 +599,7 @@ Outputs are in measures/: join_minmode_output.txt and join_align_output.txt; joi
 - **P1 now falls on 0.80** of the solver's songs (median −0.77 sd), where the head gave 7 up and 3 down. Aligned matching undoes the head's gain: a change after the head costs again.
 - **two_chord** dips a little (1.575 to 1.524). Every other probe is the same as the record. The riff and the loop do not rise, so my expectation that they would is wrong.
 
-## 18 Dec 20:1x: a fault of mine in path_test.py, mended
+## 18 Dec 20:08: a fault of mine in path_test.py, mended
 - **The fault:** T7's transpose moved the song's key and every note, but not a section's own key. The formulas window gave sections keys at 18:12, and the maintainer noted the gap.
 - **Mended:** a section's key now moves with the song.
 - **No reading is changed:** no made-up song carries a section key, so every T7 read so far stands.
