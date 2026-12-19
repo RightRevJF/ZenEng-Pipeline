@@ -64,7 +64,7 @@ TEMPO = 120.0        # beats a minute, where a song does not say
 CLOCK = 0            # 1: one clock and one span (version 4, on trial; equations_clock.py switches it on): memory fades
                      #    in real time, k(t) = (t/H + 1)^(-1/2), at every scale, and a return's worth is not multiplied
                      #    by its unit's length. 0: versions 1 to 3 (memory counted in each scale's own units).
-TREND = 0            # 1 (a candidate, 18 Dec 22:10): a fall goes on through a step back up. It ends only when a step back
+TREND = 0            # 1 (a candidate, 18 Dec 21:50): a fall goes on through a step back up. It ends only when a step back
                      #    reaches the height of the one before it, or the next low fails to go under the last low
                      #    (lower highs and lower lows are one coming-down). The whole fall is ONE return, paid at its
                      #    lowest point. 0: a fall is Z only coming down, as frozen.

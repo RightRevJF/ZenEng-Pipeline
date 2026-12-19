@@ -1,4 +1,8 @@
-"""A CANDIDATE listener, not the joined module (formulas window composing; research vectors' file; 18 Dec 2026).
+"""FALSE BY ITS OWN LINE (test songs' reading of their own composition, 18 Dec 21:55): A1 0.50; damage 0.89 but by
+lengths 0.72; the strophic probe unchanged. Of my expectations below, 2 was wrong (I saw no reason for A1 to fall; it
+fell to 0.50). What follows is as written before I had seen that reading.
+
+A CANDIDATE listener, not the joined module (formulas window composing; research vectors' file; 18 Dec 2026).
 The module of record (equations_join_nobar.py) with ONE change: the listener is research vectors' held_lines.phi (their
 join/held_lines.py, copied unchanged from their branch at 9ee63380) in place of held_head.phi. Its units are the song's own
 lines and nothing else cuts; matching and the head are as before. So a verse re-set in rhythm is cut where its first

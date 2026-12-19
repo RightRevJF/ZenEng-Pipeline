@@ -1,5 +1,5 @@
 """Why might the engine's verses read higher with their lines in reverse order? A bare-path check of one cause
-(formulas window, 18 Dec 2026, 22:00 ET). No song.
+(formulas window, 18 Dec 2026, 21:45 ET). No song.
 
 THE FACTS TO EXPLAIN (the maintainer, 16:07 and 19:12): in songs 76 and 79 the line scale's worth rises 41% and 61%
 when each verse's lines are put in reverse order, with no change in effort; yet their lines and verses peak EARLY

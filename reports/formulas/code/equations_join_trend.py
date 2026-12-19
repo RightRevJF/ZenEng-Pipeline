@@ -1,4 +1,4 @@
-"""A CANDIDATE change to what one fall is, not the joined module (formulas window, 18 Dec 2026, 22:15 ET).
+"""A CANDIDATE change to what one fall is, not the joined module (formulas window, 18 Dec 2026, 21:50 ET).
 The module of record (equations_join_nobar.py) with ONE change and no new constant:
 
     A FALL GOES ON THROUGH A STEP BACK.

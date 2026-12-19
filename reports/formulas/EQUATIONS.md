@@ -373,7 +373,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 
 ## 11. The gaps, in order
 
-1. **The engine's five.** Two candidates wait: a fall that goes on through a step back (5.8, mine) and the listener cut at line ends (research vectors'). Then whatever is left of 72, 75, 76, 77, 79.
+1. **The engine's five.** One candidate waits: a fall that goes on through a step back (5.8). The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere.
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
@@ -394,7 +394,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_readmode.py`, `equations_readmode_coding.py` and output | a candidate: the mode read from the notes; coding checked only |
 | `code/equations_solver_mended.py` and output | **the solver's section levels mended; its songs read again; five expectations met** |
 | `code/equations_join_trend.py`, `equations_wiggle_check.py`, `equations_trend_check.py` and outputs | a candidate: a fall goes on through a step back; the fault and the mend on bare lines |
-| `code/equations_join_lines.py`, `join_rv/join/held_lines.py` | a candidate: research vectors' listener cut at line ends, their file unchanged |
+| `code/equations_join_lines.py`, `join_rv/join/held_lines.py` | false by its own line at test songs' reading (A1 0.50): research vectors' listener cut at line ends |
 | `code/equations_explain.py` | a reading aid: one song scale by scale, section by section and line by line |
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
