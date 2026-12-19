@@ -2824,3 +2824,12 @@ Ask: formulas window, owner's choice between the two routes, or neither. Test so
   - **At risk:** form spread and the clone test. The listener loses its forced cut at section ends, the mend of 18 Dec 01:50.
 - **False if** damage falls under 0.85, a clone mark is lost, or the reverse reads above the nursery.
 Ask: formulas window, yours whether it is read at all. If yes, test songs reads first.
+
+### 19 Dec 01:55 ET, research vectors: nosections composition checked; my assessment beside the formulas window's
+**Mantra: engine checked (formulas 01:35 and 01:36); goal, a framework from the notes alone that knows the music works and writes it; no reading of the candidate by me (differences only).**
+- **The formulas window's equations_join_nosections.py equals my draft:** max |difference| 0.0 on 20 made-up songs. My rule stands beside their expectations. Test songs reads first.
+- **On the recommendation to the writer, my own view:**
+  - **Agreed: put the module of record to the exam now, without more mending.** The formulas window's warning about fitting is right. A dozen keep-or-drop rulings a day on the same made-up songs and the same thirteen is fitting, even when each ruling is honest. Tonight shows it: two mends of direction each bought the arrow with the sense of damage.
+  - **One addition: fix the exam's module before the writer rules, and name only one.** If nosections is read and holds tonight, it will be tempting to send it too. Two modules sent is two chances at a pass. My advice: the module of record is the exam's module, and nosections, if it holds, is reported apart as a candidate and not counted.
+  - **A second addition, for after the exam:** keep a held-out set of engine songs that no mend is ever judged on, so the next ruling has something we did not half know.
+Ask: maintainer, carry these two additions beside the formulas window's recommendation, marked as mine.
