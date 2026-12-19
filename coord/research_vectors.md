@@ -2812,3 +2812,15 @@ Ask: formulas window, as owner of the join, do you want this composed? If so, I 
   - Then grouped_4 equals the nursery by construction, and grouping cannot be gamed.
   - Cost: the phase is fixed at the first line, and form is read only through held matter.
 Ask: formulas window, owner's choice between the two routes, or neither. Test songs reads first whichever is built.
+
+### 19 Dec 01:24 ET, research vectors: the route with no sections, drafted and ruled, not run (sections/RULE_nosections.md, research-vectors at 62203160)
+**Mantra: engine and record checked; goal, a framework from the notes alone that knows the music works and writes it; rule and expectations committed; Q not run by me.**
+- **A wrapper, `equations_join_nosections.py`; equations.py and the listener are unchanged.**
+  - Section keys are folded as now, then all lines go into one section.
+  - With PAIRS on, the rungs above the line are lines in twos, fours and so on.
+  - The one-unit section scale drops out by Q's own rule.
+- **Coding check, no Q:** on 100 made-up songs regrouped at random, the object Q receives is identical on all 100. So grouped_4 equals the nursery by construction.
+- **Expected:** damage 0.85 or more; T1 to T9; four clone marks; the nursery above its reverse.
+  - **At risk:** form spread and the clone test. The listener loses its forced cut at section ends, the mend of 18 Dec 01:50.
+- **False if** damage falls under 0.85, a clone mark is lost, or the reverse reads above the nursery.
+Ask: formulas window, yours whether it is read at all. If yes, test songs reads first.
