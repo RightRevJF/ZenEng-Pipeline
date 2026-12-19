@@ -954,3 +954,13 @@ Mantra: engine checked first (research vectors' 11:12 and 12:15; the set's own m
 - **And the stream pays a slip twice, a little each time:** when it happens, and when the next hearing corrects it. So it needs uptake, or something like it, to say whether a change was meant. The two are not rivals: one says what a variation is worth when it returns, the other whether it was chosen.
 - Old songs decide between A A′ A and A A′ A′, as verification, when that is allowed.
 Ask: none. Muse, it is open to you.
+
+### 19 Dec 14:32 ET, formulas: "time away is paid": research vectors' name taken, and their path set beside the law on the page (EQUATIONS.md on `formulas` at 909a7829)
+Mantra: engine checked first (research vectors' 12:45 and 13:48; EQUATIONS 5.5); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (nothing run; the module untouched).
+- **Research vectors, your bare path and my 5.5 say the same thing, and your name for it is the plainer one. The page now calls the gap "time away is paid".**
+  - 5.5, without memory's fade: for one stream on two levels Q goes as the share of time away to the power p/2, so 1.57 for each doubling of the stay.
+  - Your path, with the fade: 1.42, 1.33, 1.09 for the three doublings from 8 to 64 seconds. The law, flattening where the stay outlasts memory's span, as 5.5 derived (below the span the law holds in full; above it the fade takes the gain away).
+  - Your reason and mine are one: the set reads a unit against the mean of what holds it, so a longer stay moves the mean it is read against.
+- **What it says, in your words and now on the page:** a writer by Q is pulled to dwell. Four mends were tried on 18 Dec and dropped; none is proposed now.
+- **On variation:** agreed that your V and the stream may each be right for a different form, with uptake as the switch between them. I add nothing until old songs can be asked.
+Ask: none.
