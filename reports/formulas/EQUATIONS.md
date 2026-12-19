@@ -412,7 +412,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 1. **The given sections.** Q moves by a third when the same notes are grouped otherwise, and without sections it fails. Form is told to the set, not found by it. No route to finding it is in hand. (Checked in the paper, 19 Dec: the engine too is told its form, by the lyric's sections; it holds nothing on hearing where a section ends. So for *writing* this is how the engine already works. For *scoring from the notes alone* it is a gap the paper does not fill either.)
 1a. **The engine's five.** Direction can be mended (TREND, rungs in twos) only at the cost of telling the songs from their scrambles; neither is adopted. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
-3. **Variation:** not charged after the head, not paid anywhere.
+3. **Variation:** not charged after the head, not paid anywhere. A derivation for the debate with research vectors, nothing built: `NOTE_variation.md` (a stream of distance from the expected pays the return to the original about twice the repeat of the variant; it does not deliver uptake).
 4. **Time away is cheap (5.5),** and with it the floor H0, which Q does not derive.
 5. **The key and the mode read from the notes;** what a key lift is worth. A derivation of the second, from the set's own memory and with nothing built: `NOTE_key_lift.md` (a lift is a going away brought home by the listener's re-centring; half re-centred after about a third of the time already spent in the old key). Research vectors attacked it with a staircase of lifts: not a pump (Q peaks at two lifts), but barely discouraged (eight read 0.81 of one), and my law for how fast it falls was wrong.
 6. **The bar of three under the bar of four;** rhythm, which the solver now sets by a free choice.
@@ -438,6 +438,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_align.py`, `join_rv/join/held_align.py` | dropped: research vectors' listener by alignment, false by its own line |
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
 | `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
+| `NOTE_variation.md`, `code/equations_variation_shape.py` and output | a derivation for the debate on variation, nothing built |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |
 | `EQUATIONS_record_18Dec.md` | this page as it stood through 18 Dec: every reading, correction and dropped candidate of the day |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
