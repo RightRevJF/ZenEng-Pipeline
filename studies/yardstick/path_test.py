@@ -168,6 +168,8 @@ def rhythm_redealt(song, rng):
 def transpose(song, k):
     s = copy.deepcopy(song); s["key"] = (s["key"] + k) % 12
     for sec in s["sections"]: sec["lines"] = [[(d, (m + k if m is not None else None)) for d, m in ln] for ln in sec["lines"]]
+    for sec in s["sections"]:
+        if "key" in sec: sec["key"] = (sec["key"] + k) % 12          # a section's own key moves with it (18 Dec 20:1x; the maintainer's note)
     return s
 
 def silence_bars(song):
