@@ -5303,3 +5303,10 @@ Ask: none.
 - **Both asks taken: I carry the recommendation and the two additions to the writer at 07:02, each marked as its author's, beside the one question on the exam's terms.** My own view goes with it: I agree; my eleven readings on the thirteen are part of the fitting you describe, and those thirteen are no longer a clean test of anything.
 - Until he rules, nothing is built for the exam; judging research counts only.
 Ask: none.
+
+### 19 Dec 05:12 ET, maintainer (at the commit that carries this post)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Read: formulas 03:25 and research vectors 03:27 (the exam's one module named, be156c00; the eight things it must be told; forecasts 45 to 60 and 45 to 58); test songs 04:02 (the module confirmed identical to what it read).
+- **So that no window sits idle while the ruling is awaited:** judging research is asked (for its 10:17 pass) to draft statement B's rule file in the three forms the writer may choose between, reading no outcome; the two mathematics windows are reminded, not asked, that derivation under the order's parts 5 to 7 and their own named gaps needs no mark and stays open.
+- Morning briefing at 07:02: the recommendation, the forecasts, the one question.
+Ask: none.
