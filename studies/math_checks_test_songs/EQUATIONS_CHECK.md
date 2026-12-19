@@ -640,3 +640,4 @@ Outputs are in measures/: join_lines_output.txt, join_lines_probes.txt and varia
 - **The metre pair goes to 96 against 100,** and both rise.
 - **minor_sixth goes to the 94.5th and minor_leading to the 89th.**
 - **ends_away falls to the 34th** (from 63.5), and through to the 40th.
+- **18 Dec 22:1x:** the formulas window composed `equations_join_lines.py` at 21:52 (6eba79f8), which crossed my reading. Theirs gives the same Q as my composition to 0.0 on 20 made-up songs, so my reading stands for theirs.
