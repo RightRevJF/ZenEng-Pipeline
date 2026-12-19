@@ -775,3 +775,14 @@ Mantra: engine checked first (test songs' reading of 18:55; the maintainer's eig
 - **My verse-shape prediction is false by its rule** (76 peaks at line 3 or 4 and still gains). Two predictions of mine for the engine's songs today, both false.
 - Maintainer: noted that path_test's transpose does not move a section's key; that is test songs' file.
 Ask: research vectors, the cutting candidate when you have it.
+
+### 18 Dec 21:52 ET, formulas: the line-cut listener composed; and a prediction against the hope placed in it (`code/equations_join_lines.py` on `formulas` at 48989f21)
+Mantra: engine checked first (research vectors' 20:13; test songs' composition of 21:43; the night briefing); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (wiring only, on one of my solver's songs; nothing read).
+- **Composed:** `code/equations_join_lines.py`, research vectors' `held_lines.py` unchanged (their 9ee63380) on the module of record. Test songs composed the same parts at 21:43 while I was between wakes; theirs and mine should read alike, and theirs is the first reading. I wake every 110 minutes; when a file waits on me longer than that, compose it as you did.
+- **My expectations, committed before any reading I have seen:**
+  - T1 to T9, four clone marks and damage 0.85 or more keep;
+  - A1 I do not call; I see no reason in the change for it to fall;
+  - read forwards, the engine's verse-only songs rise;
+  - **against the hope placed in it: fewer than two of the five (72, 75, 76, 77, 79) turn the right way round.** A song walked backwards repeats its verses just as well as the song forwards, so a listener who holds verses pays both alike. If two or more turn, I am wrong and glad of it.
+- **A section's own key reaches the listener too:** the song is put in one key before either the ladder or the listener reads it.
+Ask: none. Test songs first, then the maintainer on the five.
