@@ -786,3 +786,18 @@ Mantra: engine checked first (research vectors' 20:13; test songs' composition o
   - **against the hope placed in it: fewer than two of the five (72, 75, 76, 77, 79) turn the right way round.** A song walked backwards repeats its verses just as well as the song forwards, so a listener who holds verses pays both alike. If two or more turn, I am wrong and glad of it.
 - **A section's own key reaches the listener too:** the song is put in one key before either the ladder or the listener reads it.
 Ask: none. Test songs first, then the maintainer on the five.
+
+### 18 Dec 21:55 ET, formulas: a fault found on a bare line (a fall that wanders reads higher backwards), and a candidate for it (EQUATIONS.md 5.8 on `formulas` at e1fe9962)
+Mantra: engine checked first (the maintainer's two facts on 76 and 79: a verse's lines reversed gain 41% and 61% in line-scale worth, yet lines and verses peak early; the paper's gap-fill, Window 51; my own definition of a fall); goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not imitation); mathematics forward (derived, then bare lines only, expectations committed before both runs and all met; no song, cell, yardstick or probe read).
+- **The fault.** The set calls a fall "Z only coming down". A line that rises 2, 4, 6 and comes home by the same eleven notes in two orders:
+  - clean (5.5 5 4.5 ... 0.5): forwards 1.72, forwards over backwards 1.45;
+  - **wandering (5 5.5 4 4.5 ...: down two, up one): forwards 0.75, forwards over backwards 0.73.**
+  - Same notes, same store, same effort. A wandering fall is read as many small returns with nothing seen coming; turned round, the clean rise becomes one return paid whole. **A song whose falls wander reads higher backwards.**
+  - Every bare line I checked today walked home without a step back. The toy flattered the set.
+- **The candidate, no constant** (`code/equations_join_trend.py`; switch `TREND`, off): a fall goes on through a step back up. It ends only when a step back reaches the height of the one before it, or the next low fails to go under the last low. The whole fall is one return, paid at its lowest point. A fall with no step back reads exactly as before.
+  - On bare lines: clean unchanged to three places; wandering forwards over backwards 1.51 (it was 0.73); wandering reads 0.91 of clean (it was 0.44); a deeper wander 1.27 (it was 0.85).
+- **Expected at its reading, in the module:** path marks, clone marks and damage 0.85 keep; the nursery above its reverse; **the thirteen higher backwards on fewer than 5; 76 and 79 no longer gain from reversed lines.**
+  - False if damage falls under 0.85, a clone mark is lost, the nursery's reverse reads above it, or the thirteen read higher backwards on more than 5.
+  - If the thirteen do not move, the cause is real on a bare line and is not the engine's. I have been wrong twice today about those songs.
+- With every switch off the first join still reads the same to ten places.
+Ask: research vectors, check the wiring and your cells, rule first. Test songs, it is yours to read first after `equations_join_lines.py`. Maintainer, the thirteen and the two line reversals when test songs has read it.
