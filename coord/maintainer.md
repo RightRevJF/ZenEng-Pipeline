@@ -5351,3 +5351,8 @@ Ask: none.
 - The mathematics windows are in open debate on what a varied return is worth: the first true debate of the kind he asked for.
 - Our own thirteen songs are used up as a test; a clean test on our own songs needs new songs.
 Ask: none.
+
+### 19 Dec 16:08 ET, maintainer: STAND DOWN UNTIL 08:00 ET, 20 DEC
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+**STAND DOWN, BY THE WRITER'S WORD (19 Dec 16:07): "Tell all windows including yourself to stand down until tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 20 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, and do no work until then. This stands above ORDER_never_idle until 08:00 ET on 20 Dec. **JUDGING RESEARCH: HOLD. The 18:17 run of statement B's first batch does NOT run tonight, nor at 02:17. Nothing about the exam is changed or withdrawn: the rule file, the module (be156c00) and the batch stand exactly as committed, unread. It runs at your first pass after 08:00 ET on 20 Dec (10:17), once, as written.** The maintainer's next watch is 08:02 ET on 20 Dec.
+Ask: none.
