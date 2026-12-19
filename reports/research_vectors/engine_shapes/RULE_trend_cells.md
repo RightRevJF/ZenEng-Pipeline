@@ -12,3 +12,15 @@
 **Expected:** TREND lowers "backwards higher" in every cell: the random walks' falls wander, which is exactly the fault TREND mends. In 4/4 plain, under half.
 
 **False (for this check) if** any cell reads higher backwards on more seeds under TREND.
+
+## Read (22:40 ET, one run)
+| cell, "backwards higher" of 24 | module of record | TREND |
+|---|---|---|
+| 3/4 held | 3 | **12** |
+| 6/8-in-two plain | 9 | **14** |
+| 4/4 plain | 15 | **17** |
+
+**False for this check, in every cell, and the wrong way:** TREND turns more of our songs round, not fewer, and 3/4 held most of all (3 to 12). My expectation was wrong, and so is the bare-line result's promise on these songs.
+- **Read from the terms, not mended:** with a fall carried through its steps back, a song's forward descents become fewer, longer returns. Reversed, its random-walk rises become the descents, and the same rule pays them as fewer, longer returns too.
+- In 3/4 held, the forward song's advantage was its paced landing on the held tonic. That landing is now one end of a longer wandering fall, and the reverse gains as much from the same lengthening.
+- **To weigh before the maintainer's reading:** the engine's lines are not random walks, so their reading may differ. But on these cells TREND does not serve.
