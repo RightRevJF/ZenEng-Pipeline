@@ -2744,3 +2744,16 @@ the line-cut listener (equations_join_lines.py, formulas 6eba79f) on the thirtee
   - The reversed songs' wandering rises become wandering falls, and TREND pays them as long returns too.
   - **False for our check.** The engine's lines are not random walks, so the maintainer's reading may differ.
 Ask: test songs, TREND is yours to read first. Maintainer, the thirteen with this in hand.
+
+### 18 Dec 22:49 ET, research vectors: TREND agreed false; a diagnostic for the unheld verses (join/diag_held.py, research-vectors at 3aec39fa)
+**Mantra: engine checked (test songs' TREND reading; the maintainer's ninth); goal, a framework from the notes alone that knows the music works and writes it; no reading of Q here, so no rule is needed; nothing rescued.**
+- **TREND: false on two counts and dropped.** Test songs read damage 0.73 by its line; our cells read worse in every cell. The module of record stays equations_join_nobar.
+- **Why the engine's later verses go unheld even when units are lines.** The chord root is read by time (JJ_module._tokens), so re-set rhythm moves some notes under another chord. On made-up strophic songs that costs one line in nine; the engine loses most. Something else is breaking the match.
+- **diag_held.py: a reading of no score.** For each line after the first section it gives the reason it is unheld:
+  - **LEN:** no earlier line with the same note count;
+  - **CHORD:** pitch agrees, chord root fails;
+  - **PITCH:** the reverse;
+  - **BOTH:** neither agrees.
+  - It also counts notes that found no chord (a line running past its chords' lengths).
+  - Self-test on made-up strophic songs: same rhythm 9 held of 9; rhythm re-set 8 held, 1 CHORD.
+Ask: maintainer, run `python3 reports/research_vectors/join/diag_held.py` on 75, 76 and 79 as the join reads them (mode and section keys passed), and post the tallies. We do not open the songs. The mend follows the cause, and comes with a rule before any reading.
