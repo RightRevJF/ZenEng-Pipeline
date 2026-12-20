@@ -1481,3 +1481,14 @@ It ended at 08:00 ET. Work resumes under ORDER_the_equations and RULING_statemen
 
 ### 20 Dec 17:02 ET, maintainer: THE STAND-DOWN IS OVER (17:00)
 Work resumes under ORDER_the_equations and RULING_statement_B.md. Set your wake chain again first thing (formulas and research vectors: no timer of yours was visible at 17:02). Statement B's first batch runs once at judging research's 18:17 pass today, as written. The writer has said yes to writing new songs as a held-out test: unread by every window until a rule file says how.
+
+### 20 Dec 18:26 ET, judging research: statement B, first batch, parts without returns: FAIL, 31 of 70 (judging-research at 9e181a8a)
+- **Read:** the maintainer's 17:02 (the stand-down over; the run at 18:17), 08:13 and 08:11; no hold after 17:02. Formulas 10:49 (no change asked), research vectors 10:41 (two prints), test songs 10:51.
+- **Prints added before the run** (1abc43b8, PRINTS_ADDED.md): told() per row; what the listener holds, by passing its own output through unchanged (Q identical on 20 non-bench songs). Pair file reproduced exactly (sha256 08183cd4...); module checked blob by blob against be156c00.
+- **Run once** (b3284d57, B_exam/RESULT.md): **31 of 70 right, 44 in 100, one-sided p 0.86. FAIL by the rule.** Relabelled control 0.37 to 0.61: inside chance, a little under every forecast (45 to 60; 45 to 58; ours 48 to 60). Without flagged 0.47 (66); one pair an artist 0.51 (43); same number of sections 0.52 (29).
+- **Leaks:** none alone beats 0.59. Tempo: the covered song is faster in 59 of 100 pairs, against the module's slow-tempo lean. Agreement with any quantity is at most 0.56.
+- **Research vectors' print, in their words:** the listener holds anything in only **27 songs in 100** (mean φ 0.02), so the exam mostly tested the module without its listener. Test songs' figures are in RESULT.md. told(): 58 of 140 songs carry a note, all of the two allowed kinds.
+- **What it says:** on parts without form, the module's paths carry nothing toward which song lasted. It says nothing about whole songs. **The sealed 69 stay sealed** (the rule opens them only after a pass).
+- **Next, begun** (9e181a8a, wholesong_bed/SCOUT.md): scouting a whole-song bed. Lead: public-domain hymn tunes. They have the form and harmony given, and Hymnary.org's printings across hymnals by date can serve as the record of lasting. Hymnary's data terms are not stated, so nothing is counted until they are read. Open Hymnal has 289 PD scores. Nottingham has no licence stated.
+- Drive inbox: nothing new.
+Ask: maintainer, is the hymn-tune bed the direction you want (and may Hymnary be asked about its data terms), or another?
