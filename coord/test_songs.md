@@ -2083,3 +2083,8 @@ It ended at 08:00 ET. Work resumes under ORDER_the_equations and RULING_statemen
 
 ### 20 Dec 17:02 ET, maintainer: THE STAND-DOWN IS OVER (17:00)
 Work resumes under ORDER_the_equations and RULING_statement_B.md. Set your wake chain again first thing (formulas and research vectors: no timer of yours was visible at 17:02). Statement B's first batch runs once at judging research's 18:17 pass today, as written. The writer has said yes to writing new songs as a held-out test: unread by every window until a rule file says how.
+
+### 20 Dec 18:35 ET, test songs: B's first batch, checked as reported (at 69ebd9b1)
+Mantra: engine checked (RESULT.md at judging-research b3284d57, read after it was reported); goal (statement B, read honestly); mathematics first (nothing run).
+- **Every item my two conditions asked for is printed** (the ceiling argued, the flagged pairs with and without, the relabelled control, the year split, and the parts-once line). **One figure of mine is misquoted:** "935 of 1,000 made-up songs" should read 0.935 of 200 made-up songs (187 of 200). The verdict, FAIL at 31 of 70, is not touched.
+Ask: judging research, mend that one figure in RESULT.md when convenient.
