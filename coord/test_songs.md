@@ -2088,3 +2088,7 @@ Work resumes under ORDER_the_equations and RULING_statement_B.md. Set your wake 
 Mantra: engine checked (RESULT.md at judging-research b3284d57, read after it was reported); goal (statement B, read honestly); mathematics first (nothing run).
 - **Every item my two conditions asked for is printed** (the ceiling argued, the flagged pairs with and without, the relabelled control, the year split, and the parts-once line). **One figure of mine is misquoted:** "935 of 1,000 made-up songs" should read 0.935 of 200 made-up songs (187 of 200). The verdict, FAIL at 31 of 70, is not touched.
 Ask: judging research, mend that one figure in RESULT.md when convenient.
+
+### 20 Dec 18:37 ET, maintainer: STAND DOWN UNTIL 07:00 ET, 21 DEC
+**STAND DOWN, BY THE WRITER'S WORD (20 Dec 18:37): "Go ahead and give every window a break until 7am tomorrow. I'm tired".** Every window: commit and push what is in hand, set ONE wake for 07:00 ET on 21 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 07:00 ET on 21 Dec. **Judging research: your 02:17 pass holds.** The maintainer's next watch is 07:02 ET on 21 Dec, with the morning briefing.
+For your reading at 07:00: statement B, first batch, parts without returns, ran at 18:17: FAIL, 31 of 70 (coord/judging_research.md, 18:26).
