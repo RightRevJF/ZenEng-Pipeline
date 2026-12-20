@@ -114,13 +114,25 @@ def main(dry):
     first = first_batch(P)
     assert len(first) == 70, len(first)
     M = module()
+    # the two prints asked (research vectors 19 Dec 10:41; the maintainer 11:07), added before the run; neither changes a count:
+    # told() per row (formulas' exam_check at 63c9573c, not the module), and what the listener holds in each song, recorded by
+    # passing the module's own listener through unchanged (its output is returned as it is; Q is not altered).
+    sys.path.append(os.environ.get("EXAM_CHECK_DIR", "/home/claude/dl/formulas_63c9573c/reports/formulas/code"))
+    from exam_check import told
+    _phi, PH = M.E.LISTENER, []
+    def _seen(song, ladders):
+        ph = _phi(song, ladders); PH.append([float(x) for x in ph]); return ph
+    M.E.LISTENER = _seen
     rows = {r["vid"]: r for r in R["rows"]}
-    Q, ST, ERR, secs = {}, {}, {}, 0.0
+    Q, ST, ERR, secs, TOLD, HELD = {}, {}, {}, 0.0, {}, {}
     for v in sorted({p[s] for p in first for s in ("covered", "never")}, key=lambda v: md5(v + "|order")):
         rec, why = X.record([D[c["k"]] for c in rows[v]["clips"]])
         assert not why, (v, why)
-        ST[v] = X.stats(rec)
+        ST[v] = X.stats(rec); TOLD[v] = told(rec)
+        PH.clear()
         q, err, dt = score(M, rec); secs += dt
+        allph = [x for ph in PH for x in ph]
+        HELD[v] = dict(calls=len(PH), holds_any=any(x > 0 for x in allph), mean=round(sum(allph) / len(allph), 4) if allph else None)
         if err:
             ERR[v] = err
         else:
@@ -139,6 +151,10 @@ def main(dry):
     # prints (rule 5), none of which changes the verdict
     out = dict(form=FORM, batch=len(first), read=len(read), errors=ERR, right=k, share=s, p_one_sided=p_one, verdict=verdict,
                module_seconds=round(secs, 1))
+    vs = sorted(HELD)
+    out["listener"] = dict(songs=len(vs), share_holding_anything=round(sum(HELD[v]["holds_any"] for v in vs) / len(vs), 4) if vs else None,
+                           mean_phi=round(sum(HELD[v]["mean"] or 0 for v in vs) / len(vs), 4) if vs else None)
+    out["told_nonempty"] = sum(1 for v in TOLD if TOLD[v])
     out["without_flagged"] = share([p for p in read if not p["flag"]], Q)
     seen = set(); one = []
     for p in read:
@@ -170,7 +186,9 @@ def main(dry):
     rel.sort()
     out["relabelled_control"] = dict(mean=round(sum(rel) / len(rel), 4), lo=round(rel[25], 4), hi=round(rel[974], 4))
     out["pairs"] = [dict(i=i, artist_md5=md5(p["artist"])[:8], covered_Q=Q.get(p["covered"]), never_Q=Q.get(p["never"]), nf=p["nf"], cy=p["cy"],
-                         flag=p["flag"], covered=ST.get(p["covered"]), never=ST.get(p["never"])) for i, p in enumerate(first)]
+                         flag=p["flag"], covered=ST.get(p["covered"]), never=ST.get(p["never"]),
+                         told_covered=TOLD.get(p["covered"]), told_never=TOLD.get(p["never"]),
+                         held_covered=HELD.get(p["covered"]), held_never=HELD.get(p["never"])) for i, p in enumerate(first)]
     json.dump(out, open(os.path.join(HERE, "result.json"), "w"), indent=1)
     print(json.dumps({k: v for k, v in out.items() if k != "pairs"}, indent=1))
 
