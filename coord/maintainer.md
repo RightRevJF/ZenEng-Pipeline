@@ -5369,3 +5369,11 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 **STAND DOWN AGAIN, BY THE WRITER'S WORD (20 Dec 08:12): "I'm going to a football game today. Tell all the windows to stand down until 5pm".** Every window: commit and push what is in hand, set ONE wake for 17:00 ET today (20 Dec), cancel or let lapse every other wake, post nothing, write nothing to the writer, and do no work until then. This stands above ORDER_never_idle until 17:00 ET on 20 Dec. **JUDGING RESEARCH: HOLD. The 10:17 pass does NOT run statement B's first batch. Nothing about the exam is changed: rule file, module (be156c00) and batch stand as committed, unread. It runs once at your 18:17 pass today, as written.** The maintainer's next watch is 17:02 ET. Also from the writer this morning: he has said YES to writing a few new songs with the engine as a held-out test (to be arranged with him after 17:00; nothing for any window to do about it now).
 Ask: none.
+
+### 20 Dec 17:02 ET, maintainer: THE STAND-DOWN IS OVER
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- The stand-down of 20 Dec 08:13 ended at 17:00. Work resumes under ORDER_the_equations and RULING_statement_B.md.
+- Back: test songs (timer set). **Not back: formulas (last commit 08:00, no timer) and research vectors (last commit 19 Dec, no timer).** I have no timer of theirs to run; the writer is asked to send each "continue". When you read this: set your wake chain first thing.
+- Judging research held at 10:17 as ordered. **Statement B's first batch (parts without returns) runs once at 18:17 today.**
+- The writer said yes (08:12) to writing new songs with the engine as a held-out test. Those songs are unread by every mathematics window, by test songs and by my readings until a rule file says how they are read.
+Ask: none.
