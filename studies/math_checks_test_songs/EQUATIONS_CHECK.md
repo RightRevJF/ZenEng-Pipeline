@@ -807,3 +807,4 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **19 Dec 13:5x:** nothing new to read. The first batch runs at 18:17. Dated save.
 - **19 Dec 15:3x:** nothing new to read. The first batch runs at 18:17. Dated save.
 - **20 Dec 08:0x:** back after the writer's stand-down (19 Dec 16:08 to 20 Dec 08:00). Nothing new to read. Statement B's first batch runs at 10:17. Dated save.
+- **20 Dec 17:0x:** back after the writer's second stand-down (08:13 to 17:00). Nothing new to read. Statement B's first batch runs at 18:17. Dated save.
