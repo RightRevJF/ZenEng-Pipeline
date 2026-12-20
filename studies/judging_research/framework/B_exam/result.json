@@ -1,0 +1,2819 @@
+{
+ "form": "wide_all",
+ "batch": 70,
+ "read": 70,
+ "errors": {},
+ "right": 31.0,
+ "share": 0.4429,
+ "p_one_sided": 0.8590105391031719,
+ "verdict": "FAIL (under 65 in 100 on the first batch)",
+ "module_seconds": 0.5,
+ "listener": {
+  "songs": 140,
+  "share_holding_anything": 0.2714,
+  "mean_phi": 0.0196
+ },
+ "told_nonempty": 58,
+ "without_flagged": [
+  0.4697,
+  66
+ ],
+ "one_pair_an_artist": [
+  0.5116,
+  43
+ ],
+ "covered_before_2000": [
+  0.45,
+  40
+ ],
+ "covered_2000_on": [
+  0.4333,
+  30
+ ],
+ "same_number_of_sections": [
+  0.5172,
+  29
+ ],
+ "leaks": {
+  "beats": {
+   "alone_picks_covered": [
+    0.5143,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.5,
+    66
+   ]
+  },
+  "sounding": {
+   "alone_picks_covered": [
+    0.5429,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.5,
+    70
+   ]
+  },
+  "seconds": {
+   "alone_picks_covered": [
+    0.5143,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.5286,
+    70
+   ]
+  },
+  "bpm": {
+   "alone_picks_covered": [
+    0.5857,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.5,
+    68
+   ]
+  },
+  "sections": {
+   "alone_picks_covered": [
+    0.55,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.4634,
+    41
+   ]
+  },
+  "lines": {
+   "alone_picks_covered": [
+    0.4429,
+    70
+   ],
+   "module_agrees_with_it": [
+    0.5625,
+    64
+   ]
+  }
+ },
+ "leak_flag": false,
+ "relabelled_control": {
+  "mean": 0.5003,
+  "lo": 0.3714,
+  "hi": 0.6143
+ },
+ "pairs": [
+  {
+   "i": 0,
+   "artist_md5": "017a544a",
+   "covered_Q": 1.849774420123691,
+   "never_Q": 1.8463615515652958,
+   "nf": 17,
+   "cy": 1977,
+   "flag": false,
+   "covered": {
+    "beats": 128.0,
+    "sounding": 109.5,
+    "seconds": 89.6,
+    "bpm": 85.714,
+    "sections": 3,
+    "lines": 6
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 51.75,
+    "seconds": 41.6,
+    "bpm": 92.308,
+    "sections": 2,
+    "lines": 6
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 1,
+   "artist_md5": "017a544a",
+   "covered_Q": 1.5777583922952392,
+   "never_Q": 1.4380949611895073,
+   "nf": 3,
+   "cy": 1999,
+   "flag": false,
+   "covered": {
+    "beats": 129.0,
+    "sounding": 121.0,
+    "seconds": 87.72,
+    "bpm": 88.235,
+    "sections": 3,
+    "lines": 8
+   },
+   "never": {
+    "beats": 72.0,
+    "sounding": 63.0,
+    "seconds": 45.36,
+    "bpm": 95.238,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 2,
+   "artist_md5": "566504e9",
+   "covered_Q": 1.4497410446206802,
+   "never_Q": 1.4919270750688267,
+   "nf": 80,
+   "cy": 1967,
+   "flag": false,
+   "covered": {
+    "beats": 60.0,
+    "sounding": 37.75,
+    "seconds": 42.591,
+    "bpm": 84.524,
+    "sections": 2,
+    "lines": 10
+   },
+   "never": {
+    "beats": 36.0,
+    "sounding": 29.5,
+    "seconds": 15.48,
+    "bpm": 139.535,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 3,
+   "artist_md5": "566504e9",
+   "covered_Q": 1.6611043582504539,
+   "never_Q": 1.9036652485886358,
+   "nf": 18,
+   "cy": 1968,
+   "flag": false,
+   "covered": {
+    "beats": 102.0,
+    "sounding": 48.5,
+    "seconds": 57.625,
+    "bpm": 106.203,
+    "sections": 2,
+    "lines": 9
+   },
+   "never": {
+    "beats": 104.0,
+    "sounding": 87.0,
+    "seconds": 53.555,
+    "bpm": 116.516,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 4,
+   "artist_md5": "566504e9",
+   "covered_Q": 1.6305170423592172,
+   "never_Q": 1.8411469742371178,
+   "nf": 127,
+   "cy": 1963,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 68.5,
+    "seconds": 43.2,
+    "bpm": 133.333,
+    "sections": 4,
+    "lines": 14
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 40.25,
+    "seconds": 56.96,
+    "bpm": 67.416,
+    "sections": 2,
+    "lines": 8
+   },
+   "told_covered": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 5,
+   "artist_md5": "566504e9",
+   "covered_Q": 1.490782982387744,
+   "never_Q": 1.5904573020869317,
+   "nf": 28,
+   "cy": 1968,
+   "flag": false,
+   "covered": {
+    "beats": 56.0,
+    "sounding": 52.0,
+    "seconds": 50.952,
+    "bpm": 65.945,
+    "sections": 2,
+    "lines": 3
+   },
+   "never": {
+    "beats": 88.0,
+    "sounding": 67.5,
+    "seconds": 36.478,
+    "bpm": 144.743,
+    "sections": 2,
+    "lines": 11
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1035
+   }
+  },
+  {
+   "i": 6,
+   "artist_md5": "8955fafb",
+   "covered_Q": 1.6889441848021614,
+   "never_Q": 1.6344840490592878,
+   "nf": 9,
+   "cy": 2002,
+   "flag": false,
+   "covered": {
+    "beats": 68.0,
+    "sounding": 63.75,
+    "seconds": 52.36,
+    "bpm": 77.922,
+    "sections": 3,
+    "lines": 3
+   },
+   "never": {
+    "beats": 80.0,
+    "sounding": 73.0,
+    "seconds": 64.0,
+    "bpm": 75.0,
+    "sections": 3,
+    "lines": 4
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0315
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0691
+   }
+  },
+  {
+   "i": 7,
+   "artist_md5": "3c080965",
+   "covered_Q": 1.4633107020767857,
+   "never_Q": 1.217811561584687,
+   "nf": 5,
+   "cy": 1999,
+   "flag": false,
+   "covered": {
+    "beats": 132.0,
+    "sounding": 121.25,
+    "seconds": 57.42,
+    "bpm": 137.931,
+    "sections": 3,
+    "lines": 5
+   },
+   "never": {
+    "beats": 84.0,
+    "sounding": 80.25,
+    "seconds": 51.24,
+    "bpm": 98.361,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.06 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 8,
+   "artist_md5": "c83c55a2",
+   "covered_Q": 1.245749722204757,
+   "never_Q": 1.5756495228273748,
+   "nf": 3,
+   "cy": 2008,
+   "flag": false,
+   "covered": {
+    "beats": 144.0,
+    "sounding": 115.25,
+    "seconds": 92.16,
+    "bpm": 93.75,
+    "sections": 4,
+    "lines": 9
+   },
+   "never": {
+    "beats": 160.0,
+    "sounding": 125.75,
+    "seconds": 99.2,
+    "bpm": 96.774,
+    "sections": 4,
+    "lines": 16
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 9,
+   "artist_md5": "ce451d4e",
+   "covered_Q": 1.399559628098676,
+   "never_Q": 1.4496862536495307,
+   "nf": 3,
+   "cy": 2012,
+   "flag": false,
+   "covered": {
+    "beats": 48.0,
+    "sounding": 38.75,
+    "seconds": 23.04,
+    "bpm": 125.0,
+    "sections": 2,
+    "lines": 4
+   },
+   "never": {
+    "beats": 192.0,
+    "sounding": 181.5,
+    "seconds": 92.16,
+    "bpm": 125.0,
+    "sections": 6,
+    "lines": 11
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.003
+   }
+  },
+  {
+   "i": 10,
+   "artist_md5": "ce451d4e",
+   "covered_Q": 1.7753241949867093,
+   "never_Q": 1.4953078346227868,
+   "nf": 9,
+   "cy": 2013,
+   "flag": false,
+   "covered": {
+    "beats": 191.75,
+    "sounding": 160.5,
+    "seconds": 92.04,
+    "bpm": 125.0,
+    "sections": 4,
+    "lines": 18
+   },
+   "never": {
+    "beats": 174.0,
+    "sounding": 126.25,
+    "seconds": 83.52,
+    "bpm": 125.0,
+    "sections": 4,
+    "lines": 14
+   },
+   "told_covered": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1223
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 11,
+   "artist_md5": "96344f5c",
+   "covered_Q": 1.6226680548791954,
+   "never_Q": 1.5940017779009106,
+   "nf": 294,
+   "cy": 1953,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 72.0,
+    "seconds": 44.635,
+    "bpm": 129.047,
+    "sections": 2,
+    "lines": 9
+   },
+   "never": {
+    "beats": 168.0,
+    "sounding": 123.25,
+    "seconds": 83.291,
+    "bpm": 121.022,
+    "sections": 2,
+    "lines": 21
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 12,
+   "artist_md5": "f75d4a65",
+   "covered_Q": 2.0997538649279814,
+   "never_Q": 1.3365731683172752,
+   "nf": 29,
+   "cy": 1957,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 86.25,
+    "seconds": 51.84,
+    "bpm": 111.111,
+    "sections": 3,
+    "lines": 8
+   },
+   "never": {
+    "beats": 224.0,
+    "sounding": 205.0,
+    "seconds": 85.12,
+    "bpm": 157.895,
+    "sections": 5,
+    "lines": 17
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.04 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0444
+   }
+  },
+  {
+   "i": 13,
+   "artist_md5": "f75d4a65",
+   "covered_Q": 1.8858436173501667,
+   "never_Q": 1.525304276271249,
+   "nf": 9,
+   "cy": 1999,
+   "flag": false,
+   "covered": {
+    "beats": 160.0,
+    "sounding": 135.5,
+    "seconds": 64.0,
+    "bpm": 150.0,
+    "sections": 2,
+    "lines": 16
+   },
+   "never": {
+    "beats": 128.0,
+    "sounding": 120.0,
+    "seconds": 43.52,
+    "bpm": 176.471,
+    "sections": 2,
+    "lines": 9
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0447
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1462
+   }
+  },
+  {
+   "i": 14,
+   "artist_md5": "faa9fba2",
+   "covered_Q": 1.9341354166971556,
+   "never_Q": 1.604660931305309,
+   "nf": 10,
+   "cy": 2004,
+   "flag": false,
+   "covered": {
+    "beats": 320.0,
+    "sounding": 291.5,
+    "seconds": 131.2,
+    "bpm": 146.341,
+    "sections": 6,
+    "lines": 12
+   },
+   "never": {
+    "beats": 173.0,
+    "sounding": 154.5,
+    "seconds": 77.85,
+    "bpm": 133.333,
+    "sections": 3,
+    "lines": 6
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0104
+   }
+  },
+  {
+   "i": 15,
+   "artist_md5": "ac99b7e5",
+   "covered_Q": 2.0359439208968793,
+   "never_Q": 1.4799455724491413,
+   "nf": 163,
+   "cy": 1957,
+   "flag": false,
+   "covered": {
+    "beats": 80.0,
+    "sounding": 37.5,
+    "seconds": 56.8,
+    "bpm": 84.507,
+    "sections": 2,
+    "lines": 11
+   },
+   "never": {
+    "beats": 162.0,
+    "sounding": 93.5,
+    "seconds": 84.24,
+    "bpm": 115.385,
+    "sections": 2,
+    "lines": 16
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 16,
+   "artist_md5": "ac99b7e5",
+   "covered_Q": 2.446490398658436,
+   "never_Q": 1.9376331123528723,
+   "nf": 3,
+   "cy": 2014,
+   "flag": false,
+   "covered": {
+    "beats": 64.0,
+    "sounding": 44.5,
+    "seconds": 46.79,
+    "bpm": 82.069,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 72.0,
+    "sounding": 55.75,
+    "seconds": 59.749,
+    "bpm": 72.303,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1071
+   }
+  },
+  {
+   "i": 17,
+   "artist_md5": "98dc0157",
+   "covered_Q": 1.3943144182688156,
+   "never_Q": 1.2578699976417025,
+   "nf": 14,
+   "cy": 1983,
+   "flag": false,
+   "covered": {
+    "beats": 99.0,
+    "sounding": 69.5,
+    "seconds": 45.291,
+    "bpm": 131.151,
+    "sections": 2,
+    "lines": 12
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 45.0,
+    "seconds": 32.317,
+    "bpm": 118.824,
+    "sections": 2,
+    "lines": 7
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 18,
+   "artist_md5": "55dde96b",
+   "covered_Q": 1.5754336245802099,
+   "never_Q": 2.011139265748525,
+   "nf": 41,
+   "cy": 1972,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 57.5,
+    "seconds": 43.457,
+    "bpm": 138.069,
+    "sections": 2,
+    "lines": 7
+   },
+   "never": {
+    "beats": 208.0,
+    "sounding": 140.0,
+    "seconds": 133.12,
+    "bpm": 93.75,
+    "sections": 3,
+    "lines": 23
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.00 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 19,
+   "artist_md5": "3dc8be1c",
+   "covered_Q": 2.0259918491264823,
+   "never_Q": 1.6115493726871726,
+   "nf": 5,
+   "cy": 2001,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 80.0,
+    "seconds": 49.92,
+    "bpm": 115.385,
+    "sections": 3,
+    "lines": 8
+   },
+   "never": {
+    "beats": 164.0,
+    "sounding": 143.0,
+    "seconds": 88.56,
+    "bpm": 111.111,
+    "sections": 4,
+    "lines": 14
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 20,
+   "artist_md5": "3dc8be1c",
+   "covered_Q": 1.6161912328355057,
+   "never_Q": 1.6654595900748486,
+   "nf": 9,
+   "cy": 1995,
+   "flag": false,
+   "covered": {
+    "beats": 208.0,
+    "sounding": 152.5,
+    "seconds": 102.437,
+    "bpm": 121.831,
+    "sections": 4,
+    "lines": 10
+   },
+   "never": {
+    "beats": 200.0,
+    "sounding": 150.5,
+    "seconds": 86.0,
+    "bpm": 139.535,
+    "sections": 5,
+    "lines": 17
+   },
+   "told_covered": [
+    "no chord under 0.04 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1074
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 21,
+   "artist_md5": "6b02eac4",
+   "covered_Q": 1.8241171342255957,
+   "never_Q": 1.4526732999007825,
+   "nf": 3,
+   "cy": 1964,
+   "flag": false,
+   "covered": {
+    "beats": 72.0,
+    "sounding": 59.0,
+    "seconds": 36.72,
+    "bpm": 117.647,
+    "sections": 2,
+    "lines": 9
+   },
+   "never": {
+    "beats": 204.0,
+    "sounding": 187.5,
+    "seconds": 97.694,
+    "bpm": 125.289,
+    "sections": 7,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 22,
+   "artist_md5": "b393dcdc",
+   "covered_Q": 1.8352487006978588,
+   "never_Q": 1.4181707720962644,
+   "nf": 20,
+   "cy": 1954,
+   "flag": false,
+   "covered": {
+    "beats": 132.0,
+    "sounding": 117.0,
+    "seconds": 82.636,
+    "bpm": 95.842,
+    "sections": 3,
+    "lines": 10
+   },
+   "never": {
+    "beats": 151.0,
+    "sounding": 132.0,
+    "seconds": 75.997,
+    "bpm": 119.216,
+    "sections": 4,
+    "lines": 12
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0336
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 23,
+   "artist_md5": "37caf560",
+   "covered_Q": 1.831330482201841,
+   "never_Q": 1.3030230048583478,
+   "nf": 3,
+   "cy": 2013,
+   "flag": false,
+   "covered": {
+    "beats": 192.0,
+    "sounding": 179.5,
+    "seconds": 99.21,
+    "bpm": 116.117,
+    "sections": 3,
+    "lines": 6
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 55.0,
+    "seconds": 46.72,
+    "bpm": 82.192,
+    "sections": 2,
+    "lines": 6
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 24,
+   "artist_md5": "37caf560",
+   "covered_Q": 1.6413413094596288,
+   "never_Q": 1.7441438361285115,
+   "nf": 3,
+   "cy": 2014,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 82.0,
+    "seconds": 71.174,
+    "bpm": 80.928,
+    "sections": 2,
+    "lines": 10
+   },
+   "never": {
+    "beats": 88.0,
+    "sounding": 68.5,
+    "seconds": 72.597,
+    "bpm": 72.73,
+    "sections": 2,
+    "lines": 11
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0754
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 25,
+   "artist_md5": "37caf560",
+   "covered_Q": 1.593737145433626,
+   "never_Q": 2.2616395107024476,
+   "nf": 3,
+   "cy": 2011,
+   "flag": false,
+   "covered": {
+    "beats": 128.0,
+    "sounding": 103.25,
+    "seconds": 65.28,
+    "bpm": 117.647,
+    "sections": 2,
+    "lines": 11
+   },
+   "never": {
+    "beats": 132.0,
+    "sounding": 92.0,
+    "seconds": 77.88,
+    "bpm": 101.695,
+    "sections": 2,
+    "lines": 16
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1057
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0193
+   }
+  },
+  {
+   "i": 26,
+   "artist_md5": "37caf560",
+   "covered_Q": 1.9722271642525924,
+   "never_Q": 2.2043117629271185,
+   "nf": 4,
+   "cy": 2012,
+   "flag": false,
+   "covered": {
+    "beats": 192.0,
+    "sounding": 132.0,
+    "seconds": 102.72,
+    "bpm": 112.15,
+    "sections": 3,
+    "lines": 20
+   },
+   "never": {
+    "beats": 126.0,
+    "sounding": 97.75,
+    "seconds": 76.225,
+    "bpm": 99.18,
+    "sections": 2,
+    "lines": 13
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1638
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 27,
+   "artist_md5": "4340dff5",
+   "covered_Q": 1.831905167106277,
+   "never_Q": 1.5623436384505947,
+   "nf": 3,
+   "cy": 2007,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 68.5,
+    "seconds": 46.0,
+    "bpm": 130.435,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 110.5,
+    "sounding": 93.25,
+    "seconds": 54.145,
+    "bpm": 122.449,
+    "sections": 3,
+    "lines": 12
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 28,
+   "artist_md5": "4340dff5",
+   "covered_Q": 1.5567846950319986,
+   "never_Q": 1.4353827857329275,
+   "nf": 6,
+   "cy": 2002,
+   "flag": false,
+   "covered": {
+    "beats": 80.0,
+    "sounding": 69.0,
+    "seconds": 44.8,
+    "bpm": 107.143,
+    "sections": 3,
+    "lines": 3
+   },
+   "never": {
+    "beats": 120.0,
+    "sounding": 98.0,
+    "seconds": 72.0,
+    "bpm": 100.0,
+    "sections": 5,
+    "lines": 9
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "told_never": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0279
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.136
+   }
+  },
+  {
+   "i": 29,
+   "artist_md5": "07af7e75",
+   "covered_Q": 1.6647810304458126,
+   "never_Q": 1.797760905213216,
+   "nf": 4,
+   "cy": 2014,
+   "flag": false,
+   "covered": {
+    "beats": 144.0,
+    "sounding": 115.0,
+    "seconds": 66.24,
+    "bpm": 130.435,
+    "sections": 4,
+    "lines": 13
+   },
+   "never": {
+    "beats": 52.0,
+    "sounding": 41.0,
+    "seconds": 46.929,
+    "bpm": 66.483,
+    "sections": 2,
+    "lines": 4
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 30,
+   "artist_md5": "4f447860",
+   "covered_Q": 1.3943713148982169,
+   "never_Q": 1.8818290975874215,
+   "nf": 11,
+   "cy": 1996,
+   "flag": false,
+   "covered": {
+    "beats": 92.0,
+    "sounding": 77.5,
+    "seconds": 49.68,
+    "bpm": 111.111,
+    "sections": 3,
+    "lines": 5
+   },
+   "never": {
+    "beats": 62.0,
+    "sounding": 54.5,
+    "seconds": 34.72,
+    "bpm": 107.143,
+    "sections": 2,
+    "lines": 4
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 31,
+   "artist_md5": "0588499a",
+   "covered_Q": 0.5779889825737686,
+   "never_Q": 1.1330907270000459,
+   "nf": 4,
+   "cy": 1980,
+   "flag": false,
+   "covered": {
+    "beats": 128.0,
+    "sounding": 121.5,
+    "seconds": 1.062,
+    "bpm": 7233.56,
+    "sections": 2,
+    "lines": 4
+   },
+   "never": {
+    "beats": 96.0,
+    "sounding": 69.0,
+    "seconds": 46.08,
+    "bpm": 125.0,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.03
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 32,
+   "artist_md5": "0588499a",
+   "covered_Q": 1.4087808309935694,
+   "never_Q": 1.3936119614243205,
+   "nf": 17,
+   "cy": 1958,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 50.5,
+    "seconds": 51.84,
+    "bpm": 111.111,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 51.0,
+    "seconds": 46.398,
+    "bpm": 82.763,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 33,
+   "artist_md5": "73ee1097",
+   "covered_Q": 1.6604820064396963,
+   "never_Q": 1.33402008412784,
+   "nf": 3,
+   "cy": 2012,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 87.5,
+    "seconds": 64.5,
+    "bpm": 93.023,
+    "sections": 3,
+    "lines": 9
+   },
+   "never": {
+    "beats": 100.0,
+    "sounding": 65.25,
+    "seconds": 64.496,
+    "bpm": 93.029,
+    "sections": 2,
+    "lines": 13
+   },
+   "told_covered": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.2008
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 34,
+   "artist_md5": "971e3458",
+   "covered_Q": 1.9258345416089495,
+   "never_Q": 1.6849372080819378,
+   "nf": 6,
+   "cy": 2015,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 75.0,
+    "seconds": 60.48,
+    "bpm": 95.238,
+    "sections": 3,
+    "lines": 10
+   },
+   "never": {
+    "beats": 176.0,
+    "sounding": 140.5,
+    "seconds": 71.28,
+    "bpm": 148.148,
+    "sections": 3,
+    "lines": 18
+   },
+   "told_covered": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0443
+   }
+  },
+  {
+   "i": 35,
+   "artist_md5": "85af6281",
+   "covered_Q": 2.201574123160398,
+   "never_Q": 1.622765166870082,
+   "nf": 9,
+   "cy": 1999,
+   "flag": false,
+   "covered": {
+    "beats": 144.0,
+    "sounding": 128.5,
+    "seconds": 77.768,
+    "bpm": 111.099,
+    "sections": 5,
+    "lines": 10
+   },
+   "never": {
+    "beats": 76.0,
+    "sounding": 70.5,
+    "seconds": 41.8,
+    "bpm": 109.091,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.04 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.035
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 36,
+   "artist_md5": "85af6281",
+   "covered_Q": 1.3627830819717468,
+   "never_Q": 1.684261379914422,
+   "nf": 7,
+   "cy": 2001,
+   "flag": false,
+   "covered": {
+    "beats": 104.0,
+    "sounding": 96.75,
+    "seconds": 59.28,
+    "bpm": 105.263,
+    "sections": 3,
+    "lines": 4
+   },
+   "never": {
+    "beats": 96.0,
+    "sounding": 94.75,
+    "seconds": 68.16,
+    "bpm": 84.507,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 37,
+   "artist_md5": "2f3a4fcc",
+   "covered_Q": 1.5551122579416905,
+   "never_Q": 2.2079371988025054,
+   "nf": 4,
+   "cy": 2014,
+   "flag": true,
+   "covered": {
+    "beats": 128.0,
+    "sounding": 109.5,
+    "seconds": 53.76,
+    "bpm": 142.857,
+    "sections": 3,
+    "lines": 7
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 38.0,
+    "seconds": 25.908,
+    "bpm": 148.217,
+    "sections": 2,
+    "lines": 9
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 38,
+   "artist_md5": "bf5780ff",
+   "covered_Q": 1.0244128706261124,
+   "never_Q": 1.350685492272656,
+   "nf": 57,
+   "cy": 1974,
+   "flag": false,
+   "covered": {
+    "beats": 64.0,
+    "sounding": 31.0,
+    "seconds": 28.83,
+    "bpm": 133.195,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 68.0,
+    "sounding": 45.0,
+    "seconds": 42.84,
+    "bpm": 95.238,
+    "sections": 2,
+    "lines": 6
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 39,
+   "artist_md5": "270c1b08",
+   "covered_Q": 1.0945066627585118,
+   "never_Q": 1.7834783357484068,
+   "nf": 10,
+   "cy": 1989,
+   "flag": false,
+   "covered": {
+    "beats": 64.0,
+    "sounding": 57.0,
+    "seconds": 41.277,
+    "bpm": 93.029,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 120.0,
+    "sounding": 93.5,
+    "seconds": 82.8,
+    "bpm": 86.957,
+    "sections": 3,
+    "lines": 13
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.3273
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 40,
+   "artist_md5": "c1186f94",
+   "covered_Q": 1.2340946051240202,
+   "never_Q": 1.8244010324110291,
+   "nf": 4,
+   "cy": 1932,
+   "flag": false,
+   "covered": {
+    "beats": 64.0,
+    "sounding": 59.25,
+    "seconds": 41.813,
+    "bpm": 91.837,
+    "sections": 2,
+    "lines": 2
+   },
+   "never": {
+    "beats": 176.0,
+    "sounding": 152.25,
+    "seconds": 84.48,
+    "bpm": 125.0,
+    "sections": 5,
+    "lines": 10
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0988
+   }
+  },
+  {
+   "i": 41,
+   "artist_md5": "24d7be84",
+   "covered_Q": 1.7390792780174518,
+   "never_Q": 2.2128691820838964,
+   "nf": 3,
+   "cy": 1968,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 78.0,
+    "seconds": 46.0,
+    "bpm": 130.435,
+    "sections": 3,
+    "lines": 7
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 59.5,
+    "seconds": 30.239,
+    "bpm": 126.988,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0618
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 42,
+   "artist_md5": "ae85c391",
+   "covered_Q": 1.2748894363657446,
+   "never_Q": 1.4784145524494476,
+   "nf": 5,
+   "cy": 2005,
+   "flag": false,
+   "covered": {
+    "beats": 64.0,
+    "sounding": 55.0,
+    "seconds": 27.52,
+    "bpm": 139.535,
+    "sections": 2,
+    "lines": 3
+   },
+   "never": {
+    "beats": 96.0,
+    "sounding": 63.5,
+    "seconds": 43.2,
+    "bpm": 133.333,
+    "sections": 2,
+    "lines": 12
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 43,
+   "artist_md5": "4d044784",
+   "covered_Q": 1.8619868477384185,
+   "never_Q": 1.4383315595502664,
+   "nf": 487,
+   "cy": 1969,
+   "flag": false,
+   "covered": {
+    "beats": 132.0,
+    "sounding": 113.5,
+    "seconds": 95.369,
+    "bpm": 83.046,
+    "sections": 4,
+    "lines": 13
+   },
+   "never": {
+    "beats": 60.0,
+    "sounding": 50.25,
+    "seconds": 39.298,
+    "bpm": 91.608,
+    "sections": 2,
+    "lines": 5
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 44,
+   "artist_md5": "3c2234a7",
+   "covered_Q": 0.9515089613603355,
+   "never_Q": 1.618298119545507,
+   "nf": 16,
+   "cy": 1984,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 69.0,
+    "seconds": 49.028,
+    "bpm": 117.485,
+    "sections": 4,
+    "lines": 7
+   },
+   "never": {
+    "beats": 48.0,
+    "sounding": 42.5,
+    "seconds": 43.68,
+    "bpm": 65.934,
+    "sections": 2,
+    "lines": 4
+   },
+   "told_covered": [
+    "no chord under 0.09 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 45,
+   "artist_md5": "e9e2198d",
+   "covered_Q": 1.6438543388510578,
+   "never_Q": 1.7902854532339434,
+   "nf": 11,
+   "cy": 1968,
+   "flag": false,
+   "covered": {
+    "beats": 68.0,
+    "sounding": 57.5,
+    "seconds": 31.96,
+    "bpm": 127.66,
+    "sections": 3,
+    "lines": 6
+   },
+   "never": {
+    "beats": 128.0,
+    "sounding": 102.25,
+    "seconds": 57.6,
+    "bpm": 133.333,
+    "sections": 2,
+    "lines": 3
+   },
+   "told_covered": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 46,
+   "artist_md5": "3ac75a6d",
+   "covered_Q": 1.4940756357202982,
+   "never_Q": 1.4837993096522415,
+   "nf": 5,
+   "cy": 2013,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 69.0,
+    "seconds": 60.0,
+    "bpm": 100.0,
+    "sections": 2,
+    "lines": 12
+   },
+   "never": {
+    "beats": 52.0,
+    "sounding": 45.75,
+    "seconds": 33.28,
+    "bpm": 93.75,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 47,
+   "artist_md5": "90287bd9",
+   "covered_Q": 1.6634432912359227,
+   "never_Q": 1.7669039535737023,
+   "nf": 26,
+   "cy": 1973,
+   "flag": true,
+   "covered": {
+    "beats": 240.0,
+    "sounding": 173.0,
+    "seconds": 80.186,
+    "bpm": 179.583,
+    "sections": 4,
+    "lines": 12
+   },
+   "never": {
+    "beats": 48.0,
+    "sounding": 45.5,
+    "seconds": 34.56,
+    "bpm": 83.333,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0513
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 48,
+   "artist_md5": "4f21ad07",
+   "covered_Q": 1.5958272657964454,
+   "never_Q": 1.435003643899763,
+   "nf": 3,
+   "cy": 1970,
+   "flag": false,
+   "covered": {
+    "beats": 80.0,
+    "sounding": 69.25,
+    "seconds": 64.403,
+    "bpm": 74.531,
+    "sections": 2,
+    "lines": 6
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 58.25,
+    "seconds": 57.536,
+    "bpm": 66.741,
+    "sections": 2,
+    "lines": 3
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 49,
+   "artist_md5": "bea20a0c",
+   "covered_Q": 1.771081645242416,
+   "never_Q": 1.9350259645127381,
+   "nf": 3,
+   "cy": 2018,
+   "flag": false,
+   "covered": {
+    "beats": 88.0,
+    "sounding": 80.75,
+    "seconds": 73.04,
+    "bpm": 72.289,
+    "sections": 3,
+    "lines": 7
+   },
+   "never": {
+    "beats": 180.0,
+    "sounding": 136.5,
+    "seconds": 120.6,
+    "bpm": 89.552,
+    "sections": 5,
+    "lines": 15
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0116
+   }
+  },
+  {
+   "i": 50,
+   "artist_md5": "d8c66f33",
+   "covered_Q": 1.3914524093177243,
+   "never_Q": 1.659992142330391,
+   "nf": 5,
+   "cy": 2009,
+   "flag": false,
+   "covered": {
+    "beats": 200.0,
+    "sounding": 163.25,
+    "seconds": 134.0,
+    "bpm": 89.552,
+    "sections": 6,
+    "lines": 7
+   },
+   "never": {
+    "beats": 128.0,
+    "sounding": 103.5,
+    "seconds": 56.32,
+    "bpm": 136.364,
+    "sections": 3,
+    "lines": 12
+   },
+   "told_covered": [
+    "no chord under 0.00 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 51,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 2.0550725373657426,
+   "never_Q": 0.7491982613101796,
+   "nf": 4,
+   "cy": 1998,
+   "flag": false,
+   "covered": {
+    "beats": 124.0,
+    "sounding": 93.5,
+    "seconds": 53.961,
+    "bpm": 137.878,
+    "sections": 2,
+    "lines": 7
+   },
+   "never": {
+    "beats": 128.0,
+    "sounding": 93.0,
+    "seconds": 49.92,
+    "bpm": 153.846,
+    "sections": 2,
+    "lines": 5
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 52,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.633744853457244,
+   "never_Q": 1.6516143963280612,
+   "nf": 5,
+   "cy": 2004,
+   "flag": false,
+   "covered": {
+    "beats": 83.5,
+    "sounding": 73.5,
+    "seconds": 48.844,
+    "bpm": 102.572,
+    "sections": 2,
+    "lines": 4
+   },
+   "never": {
+    "beats": 144.0,
+    "sounding": 82.0,
+    "seconds": 50.037,
+    "bpm": 172.671,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 53,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.3757341882667433,
+   "never_Q": 1.964919838565819,
+   "nf": 7,
+   "cy": 1998,
+   "flag": false,
+   "covered": {
+    "beats": 96.0,
+    "sounding": 78.75,
+    "seconds": 75.84,
+    "bpm": 75.949,
+    "sections": 3,
+    "lines": 7
+   },
+   "never": {
+    "beats": 120.0,
+    "sounding": 84.0,
+    "seconds": 61.8,
+    "bpm": 116.505,
+    "sections": 3,
+    "lines": 15
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0649
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 54,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.2204835594913728,
+   "never_Q": 2.0385322789422577,
+   "nf": 5,
+   "cy": 2002,
+   "flag": false,
+   "covered": {
+    "beats": 170.0,
+    "sounding": 136.0,
+    "seconds": 71.4,
+    "bpm": 142.857,
+    "sections": 2,
+    "lines": 5
+   },
+   "never": {
+    "beats": 116.0,
+    "sounding": 74.75,
+    "seconds": 114.84,
+    "bpm": 60.606,
+    "sections": 3,
+    "lines": 13
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 55,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.0278411687227802,
+   "never_Q": 1.9630538539402602,
+   "nf": 5,
+   "cy": 2001,
+   "flag": false,
+   "covered": {
+    "beats": 152.0,
+    "sounding": 97.5,
+    "seconds": 66.88,
+    "bpm": 136.364,
+    "sections": 2,
+    "lines": 7
+   },
+   "never": {
+    "beats": 68.0,
+    "sounding": 49.5,
+    "seconds": 44.2,
+    "bpm": 92.308,
+    "sections": 2,
+    "lines": 5
+   },
+   "told_covered": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0455
+   }
+  },
+  {
+   "i": 56,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.2885258111959481,
+   "never_Q": 1.1295229468817702,
+   "nf": 3,
+   "cy": 2006,
+   "flag": false,
+   "covered": {
+    "beats": 72.0,
+    "sounding": 61.0,
+    "seconds": 29.502,
+    "bpm": 146.429,
+    "sections": 2,
+    "lines": 4
+   },
+   "never": {
+    "beats": 36.0,
+    "sounding": 27.5,
+    "seconds": 29.97,
+    "bpm": 72.073,
+    "sections": 2,
+    "lines": 3
+   },
+   "told_covered": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 57,
+   "artist_md5": "222a5a8b",
+   "covered_Q": 1.2472437581635376,
+   "never_Q": 2.1999741954603445,
+   "nf": 10,
+   "cy": 2001,
+   "flag": false,
+   "covered": {
+    "beats": 108.0,
+    "sounding": 87.75,
+    "seconds": 52.235,
+    "bpm": 124.054,
+    "sections": 2,
+    "lines": 8
+   },
+   "never": {
+    "beats": 108.0,
+    "sounding": 89.5,
+    "seconds": 41.31,
+    "bpm": 156.863,
+    "sections": 3,
+    "lines": 8
+   },
+   "told_covered": [
+    "no chord under 0.02 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 58,
+   "artist_md5": "f901a668",
+   "covered_Q": 1.9484260351078255,
+   "never_Q": 2.0190581290607823,
+   "nf": 7,
+   "cy": 1990,
+   "flag": true,
+   "covered": {
+    "beats": 246.0,
+    "sounding": 213.5,
+    "seconds": 71.699,
+    "bpm": 205.861,
+    "sections": 3,
+    "lines": 16
+   },
+   "never": {
+    "beats": 132.0,
+    "sounding": 115.25,
+    "seconds": 69.96,
+    "bpm": 113.208,
+    "sections": 2,
+    "lines": 13
+   },
+   "told_covered": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 59,
+   "artist_md5": "61b2b8fd",
+   "covered_Q": 2.0231613379718474,
+   "never_Q": 1.5167527372496548,
+   "nf": 11,
+   "cy": 1976,
+   "flag": false,
+   "covered": {
+    "beats": 100.0,
+    "sounding": 68.75,
+    "seconds": 48.98,
+    "bpm": 122.5,
+    "sections": 2,
+    "lines": 10
+   },
+   "never": {
+    "beats": 132.0,
+    "sounding": 117.0,
+    "seconds": 79.2,
+    "bpm": 100.0,
+    "sections": 3,
+    "lines": 4
+   },
+   "told_covered": [],
+   "told_never": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1566
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 60,
+   "artist_md5": "8fadc09c",
+   "covered_Q": 1.0218260909440495,
+   "never_Q": 1.4030444862523443,
+   "nf": 4,
+   "cy": 2008,
+   "flag": false,
+   "covered": {
+    "beats": 80.0,
+    "sounding": 74.0,
+    "seconds": 36.8,
+    "bpm": 130.435,
+    "sections": 3,
+    "lines": 3
+   },
+   "never": {
+    "beats": 88.0,
+    "sounding": 58.25,
+    "seconds": 75.68,
+    "bpm": 69.767,
+    "sections": 2,
+    "lines": 10
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 61,
+   "artist_md5": "8fadc09c",
+   "covered_Q": 1.6190617905724942,
+   "never_Q": 1.7849858315861278,
+   "nf": 3,
+   "cy": 2014,
+   "flag": true,
+   "covered": {
+    "beats": 144.0,
+    "sounding": 101.5,
+    "seconds": 90.72,
+    "bpm": 95.238,
+    "sections": 3,
+    "lines": 11
+   },
+   "never": {
+    "beats": 192.0,
+    "sounding": 153.0,
+    "seconds": 82.56,
+    "bpm": 139.535,
+    "sections": 4,
+    "lines": 12
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 62,
+   "artist_md5": "8fadc09c",
+   "covered_Q": 1.38636304309307,
+   "never_Q": 1.3307800615493237,
+   "nf": 5,
+   "cy": 1982,
+   "flag": false,
+   "covered": {
+    "beats": 104.0,
+    "sounding": 81.25,
+    "seconds": 69.68,
+    "bpm": 89.552,
+    "sections": 3,
+    "lines": 8
+   },
+   "never": {
+    "beats": 64.0,
+    "sounding": 52.75,
+    "seconds": 30.72,
+    "bpm": 125.0,
+    "sections": 2,
+    "lines": 6
+   },
+   "told_covered": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 63,
+   "artist_md5": "d805e865",
+   "covered_Q": 1.722686402238953,
+   "never_Q": 1.540734871134832,
+   "nf": 6,
+   "cy": 2002,
+   "flag": false,
+   "covered": {
+    "beats": 140.0,
+    "sounding": 120.5,
+    "seconds": 82.6,
+    "bpm": 101.695,
+    "sections": 4,
+    "lines": 8
+   },
+   "never": {
+    "beats": 192.0,
+    "sounding": 173.25,
+    "seconds": 120.96,
+    "bpm": 95.238,
+    "sections": 4,
+    "lines": 8
+   },
+   "told_covered": [],
+   "told_never": [],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.1101
+   }
+  },
+  {
+   "i": 64,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.4492798466047727,
+   "never_Q": 1.6679596747073608,
+   "nf": 6,
+   "cy": 1971,
+   "flag": false,
+   "covered": {
+    "beats": 276.0,
+    "sounding": 270.0,
+    "seconds": 85.56,
+    "bpm": 193.548,
+    "sections": 5,
+    "lines": 7
+   },
+   "never": {
+    "beats": 192.0,
+    "sounding": 189.0,
+    "seconds": 67.2,
+    "bpm": 171.429,
+    "sections": 3,
+    "lines": 6
+   },
+   "told_covered": [
+    "no chord under 0.06 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0025
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 65,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.5901261926250527,
+   "never_Q": 1.5108279716516981,
+   "nf": 21,
+   "cy": 1950,
+   "flag": false,
+   "covered": {
+    "beats": 256.0,
+    "sounding": 256.0,
+    "seconds": 88.57,
+    "bpm": 173.422,
+    "sections": 4,
+    "lines": 4
+   },
+   "never": {
+    "beats": 256.0,
+    "sounding": 251.5,
+    "seconds": 122.88,
+    "bpm": 125.0,
+    "sections": 4,
+    "lines": 5
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.03 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0243
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 66,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.3335546222665258,
+   "never_Q": 1.347701685401149,
+   "nf": 8,
+   "cy": 1963,
+   "flag": false,
+   "covered": {
+    "beats": 256.0,
+    "sounding": 256.0,
+    "seconds": 79.36,
+    "bpm": 193.548,
+    "sections": 4,
+    "lines": 4
+   },
+   "never": {
+    "beats": 272.0,
+    "sounding": 267.0,
+    "seconds": 81.6,
+    "bpm": 200.0,
+    "sections": 4,
+    "lines": 7
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.04 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.05 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.045
+   }
+  },
+  {
+   "i": 67,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.3180339941240715,
+   "never_Q": 1.5519071213495261,
+   "nf": 3,
+   "cy": 1975,
+   "flag": false,
+   "covered": {
+    "beats": 256.0,
+    "sounding": 255.5,
+    "seconds": 97.28,
+    "bpm": 157.895,
+    "sections": 4,
+    "lines": 4
+   },
+   "never": {
+    "beats": 48.0,
+    "sounding": 46.5,
+    "seconds": 25.555,
+    "bpm": 112.698,
+    "sections": 2,
+    "lines": 2
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit",
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0506
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 68,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.248142070707249,
+   "never_Q": 1.4172391212087523,
+   "nf": 12,
+   "cy": 1947,
+   "flag": false,
+   "covered": {
+    "beats": 272.0,
+    "sounding": 272.0,
+    "seconds": 92.48,
+    "bpm": 176.471,
+    "sections": 4,
+    "lines": 4
+   },
+   "never": {
+    "beats": 288.0,
+    "sounding": 279.0,
+    "seconds": 93.132,
+    "bpm": 185.543,
+    "sections": 5,
+    "lines": 9
+   },
+   "told_covered": [
+    "one line a section: the line and the section are the same unit"
+   ],
+   "told_never": [
+    "no chord under 0.08 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0046
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": false,
+    "mean": 0.0
+   }
+  },
+  {
+   "i": 69,
+   "artist_md5": "b467984e",
+   "covered_Q": 1.4737991852206438,
+   "never_Q": 1.5419225653651947,
+   "nf": 212,
+   "cy": 1906,
+   "flag": false,
+   "covered": {
+    "beats": 256.0,
+    "sounding": 244.5,
+    "seconds": 74.24,
+    "bpm": 206.897,
+    "sections": 4,
+    "lines": 5
+   },
+   "never": {
+    "beats": 256.0,
+    "sounding": 255.0,
+    "seconds": 95.349,
+    "bpm": 161.092,
+    "sections": 4,
+    "lines": 5
+   },
+   "told_covered": [
+    "no chord under 0.01 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "told_never": [
+    "no chord under 0.04 of the sounding time: those notes will be read as if on the home chord"
+   ],
+   "held_covered": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0092
+   },
+   "held_never": {
+    "calls": 1,
+    "holds_any": true,
+    "mean": 0.0135
+   }
+  }
+ ]
+}
