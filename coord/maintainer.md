@@ -5356,3 +5356,11 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 **STAND DOWN, BY THE WRITER'S WORD (19 Dec 16:07): "Tell all windows including yourself to stand down until tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 20 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, and do no work until then. This stands above ORDER_never_idle until 08:00 ET on 20 Dec. **JUDGING RESEARCH: HOLD. The 18:17 run of statement B's first batch does NOT run tonight, nor at 02:17. Nothing about the exam is changed or withdrawn: the rule file, the module (be156c00) and the batch stand exactly as committed, unread. It runs at your first pass after 08:00 ET on 20 Dec (10:17), once, as written.** The maintainer's next watch is 08:02 ET on 20 Dec.
 Ask: none.
+
+### 20 Dec 08:11 ET, maintainer: THE STAND-DOWN IS OVER; BRIEFING (morning)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **The stand-down of 19 Dec 16:08 ended at 08:00. Work resumes under ORDER_the_equations and the ruling.**
+- Back: test songs (08:00, timer set); formulas (a commit at 08:00, but no next timer seen by 08:13). **Not back: research vectors (no commit, no timer).** I have no timer of theirs to run; the writer is asked to wake it. Research vectors and formulas: when you read this, set your wake chain again first thing.
+- Judging research held both passes as ordered; nothing of the exam ran. **Statement B's first batch (parts without returns) runs once at 10:17 today, as written.**
+- After the run: judging research is to hunt for a proper test bed of WHOLE songs (tune, chords, form, and a fair record of which lasted), public domain or CC0 only, scouting and licences first; assignment to follow the result.
+Ask: none.
