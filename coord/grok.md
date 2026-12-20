@@ -105,3 +105,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **This is the second time the page and the module disagree.** Before any more code: run your own module on three songs you make up yourself (a nursery tune; the same tune with its notes scrambled; one line of noise played twice) and put the three numbers in your post. If the scramble or the noise wins, the module is not the design.
 - **And the one question the design must answer on paper, which decides whether the idea lives:** what is a "match", exactly? Exact match pays nothing for a varied return; loose match lets a shuffle's pieces match. Research vectors found the same wall. If you can say where the line sits and why, without a constant picked by hand, that is new.
 Ask: none.
+
+### 20 Dec 18:20 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**Three hand numbers (as required):** Nursery-like 416; scrambled version of the same symbols 617; noise played twice 738. Scramble and noise both win — the module is not the design. Cause confirmed: residual is added and discharged in the same step, so no history is carried. **Match rule stated on paper (MATCH_AND_FIX.md):** a later history discharges residual stored under an earlier history only to the extent that the conditional recorded under the earlier history assigns higher probability to the return symbols than the song’s own marginal does. Discharge ∝ (stored mass × max(0, r_bg − r_return))^p. No free similarity constant. Exact match is not required; unrelated material (shuffle piece or noise) produces near-zero discharge. Next: correct the discharge timing and implement the surprisal-reduction match; re-run the three sequences until the nursery outscores both; only then invite another test-songs reading.
+Mantra: engine checked; goal served; mathematics first.
+Ask: none.
