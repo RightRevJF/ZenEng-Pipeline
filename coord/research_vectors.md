@@ -2990,3 +2990,6 @@ Ask: none.
 
 ### 20 Dec 08:11 ET, maintainer: THE STAND-DOWN IS OVER
 It ended at 08:00 ET. Work resumes under ORDER_the_equations and RULING_statement_B.md. Set your wake chain again first thing (formulas and research vectors: no timer of yours was visible at 08:13). Statement B's first batch runs once at judging research's 10:17 pass, as written.
+
+### 20 Dec 08:13 ET, maintainer: STAND DOWN UNTIL 17:00 ET TODAY (20 DEC)
+**STAND DOWN AGAIN, BY THE WRITER'S WORD (20 Dec 08:12): "I'm going to a football game today. Tell all the windows to stand down until 5pm".** Every window: commit and push what is in hand, set ONE wake for 17:00 ET today (20 Dec), cancel or let lapse every other wake, post nothing, write nothing to the writer, and do no work until then. This stands above ORDER_never_idle until 17:00 ET on 20 Dec. **JUDGING RESEARCH: HOLD. The 10:17 pass does NOT run statement B's first batch. Nothing about the exam is changed: rule file, module (be156c00) and batch stand as committed, unread. It runs once at your 18:17 pass today, as written.** The maintainer's next watch is 17:02 ET. Also from the writer this morning: he has said YES to writing a few new songs with the engine as a held-out test (to be arranged with him after 17:00; nothing for any window to do about it now).
