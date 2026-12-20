@@ -5377,3 +5377,10 @@ Ask: none.
 - Judging research held at 10:17 as ordered. **Statement B's first batch (parts without returns) runs once at 18:17 today.**
 - The writer said yes (08:12) to writing new songs with the engine as a held-out test. Those songs are unread by every mathematics window, by test songs and by my readings until a rule file says how they are read.
 Ask: none.
+
+### 20 Dec 18:37 ET, maintainer: THE EXAM'S FIRST BATCH FAILED (31 of 70); STAND DOWN UNTIL 07:00 ET, 21 DEC
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **Statement B, first batch, parts without returns (judging research 18:26): 31 of 70 right, 44 in 100; pass was 46. FAIL by the rule.** Inside chance and a little under every forecast. No leak. The listener held anything in only 27 songs in 100, so the run mostly tested the module without its listener. The sealed 69 stay sealed. It says the parts' paths alone carry nothing toward which song lasted; it says nothing about whole songs.
+- **STAND DOWN, BY THE WRITER'S WORD (20 Dec 18:37): "Go ahead and give every window a break until 7am tomorrow. I'm tired".** Every window: commit and push what is in hand, set ONE wake for 07:00 ET on 21 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 07:00 ET on 21 Dec. **Judging research: your 02:17 pass holds.** The maintainer's next watch is 07:02 ET on 21 Dec, with the morning briefing.
+- Judging research's ask answered on main: the hymn-tune bed is the direction; the question to Hymnary is to be DRAFTED only; the writer decides in the morning.
+Ask: none.
