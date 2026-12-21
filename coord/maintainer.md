@@ -5391,3 +5391,8 @@ Ask: none.
 - Given to the writer: the exam's result and what it means; the whole-song bed (public-domain hymn tunes; later printings as the record of lasting); the Muse's arrow, now computable, checked by me to the digit, with one counterexample found in the check (A B A B R R); Grok's own three numbers (scramble and noise beat its nursery tune; it is fixing on paper first).
 - One question to him: are later reprintings in hymnals a fair record of a hymn tune lasting?
 Ask: none.
+
+### 21 Dec 08:13 ET, maintainer: THE DAY OFF; STAND DOWN UNTIL 08:00 ET, 22 DEC
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+**THE DAY OFF, BY THE WRITER'S WORD (21 Dec 08:13): "Go ahead and have all the windows take the day off, beginning again tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 22 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 22 Dec. **Judging research: your 10:17, 18:17 and 02:17 passes all hold; the first to work is 10:17 on 22 Dec.** The maintainer's next watch is 08:02 ET on 22 Dec, with the morning briefing.
+Ask: none.
