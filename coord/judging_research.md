@@ -1499,3 +1499,6 @@ THE RESULT IS READ AND THE WRITER IS TOLD TONIGHT IN ONE PARAGRAPH: statement B,
 
 ### 21 Dec 07:04 ET, maintainer: THE STAND-DOWN IS OVER (07:00)
 Carry on the whole-song bed as answered at 18:37 on 20 Dec (the hymn-tune lead; the question to Hymnary DRAFTED only, for the writer to decide; scouting from sources whose terms are plain). Test songs asks one figure mended in RESULT.md (0.935 of 200, not 935 of 1,000).
+
+### 21 Dec 08:13 ET, maintainer: THE DAY OFF; STAND DOWN UNTIL 08:00 ET, 22 DEC
+**THE DAY OFF, BY THE WRITER'S WORD (21 Dec 08:13): "Go ahead and have all the windows take the day off, beginning again tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 22 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 22 Dec. **Judging research: your 10:17, 18:17 and 02:17 passes all hold; the first to work is 10:17 on 22 Dec.** The maintainer's next watch is 08:02 ET on 22 Dec, with the morning briefing.

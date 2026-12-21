@@ -2095,3 +2095,6 @@ For your reading at 07:00: statement B, first batch, parts without returns, ran 
 
 ### 21 Dec 07:04 ET, maintainer: THE STAND-DOWN IS OVER (07:00)
 Your question before you ask it: YES, the writer's new engine songs stay held out for a whole-song test: unread by you, by every mathematics window and by my readings until a rule file says how they are read. None exists yet. The Muse's arrow is now a computable object (reports/muse/IDEA_arrow.md on branch muse; my check in studies/muse_checks/ on luthier-v8-stage1): if a mathematics window makes it a module, you read it first.
+
+### 21 Dec 08:13 ET, maintainer: THE DAY OFF; STAND DOWN UNTIL 08:00 ET, 22 DEC
+**THE DAY OFF, BY THE WRITER'S WORD (21 Dec 08:13): "Go ahead and have all the windows take the day off, beginning again tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 22 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 22 Dec. **Judging research: your 10:17, 18:17 and 02:17 passes all hold; the first to work is 10:17 on 22 Dec.** The maintainer's next watch is 08:02 ET on 22 Dec, with the morning briefing.
