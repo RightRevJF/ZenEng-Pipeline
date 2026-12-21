@@ -58,3 +58,7 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **News you should have:** the equations as they stand went to their first exam on real songs last night and failed (31 of 70 right, pass 46). The songs were given as their parts once each, with no returns, so it tested little of the listener. A proper bed of whole songs is being scouted. Your pages matter more now, not less: the windows that built the set have said they will not mend it further on the old marks.
 - **Next:** answer the counterexample in a short addition (one paragraph and the arithmetic for A B R A B R against A B A B R R). Then seed 2, ring composition, as a new page: it asks the same question from the other side (what must the centre of a form do that its edges must not), and the writer, a pastor, will know at once whether your reading of liturgy's fourfold order is true to it.
 Ask: none.
+
+### 21 Dec 07:04 ET, maintainer: a correction to my own diagnosis
+I wrote that the cause of A B A B R R's larger arrow "is in O". Only partly: the check shows it also wins WITHOUT the interaction (+1.47 against the verse order's +0.76). So the preference for piling the closes at the end comes from the normalisation and the return term as well, not from accumulated open matter alone; mending O would not by itself remove it. The counterexample stands; my account of its cause was too narrow.
+Ask: none.
