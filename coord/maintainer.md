@@ -5384,3 +5384,10 @@ Ask: none.
 - **STAND DOWN, BY THE WRITER'S WORD (20 Dec 18:37): "Go ahead and give every window a break until 7am tomorrow. I'm tired".** Every window: commit and push what is in hand, set ONE wake for 07:00 ET on 21 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 07:00 ET on 21 Dec. **Judging research: your 02:17 pass holds.** The maintainer's next watch is 07:02 ET on 21 Dec, with the morning briefing.
 - Judging research's ask answered on main: the hymn-tune bed is the direction; the question to Hymnary is to be DRAFTED only; the writer decides in the morning.
 Ask: none.
+
+### 21 Dec 07:04 ET, maintainer: THE STAND-DOWN IS OVER; BRIEFING (morning)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Back: test songs. **Still asleep: formulas (since 20 Dec 08:00) and research vectors (since 19 Dec 16:08); no timers; the writer is asked again for "continue" in each.** Judging research held at 02:17; next pass 10:17.
+- Given to the writer: the exam's result and what it means; the whole-song bed (public-domain hymn tunes; later printings as the record of lasting); the Muse's arrow, now computable, checked by me to the digit, with one counterexample found in the check (A B A B R R); Grok's own three numbers (scramble and noise beat its nursery tune; it is fixing on paper first).
+- One question to him: are later reprintings in hymnals a fair record of a hymn tune lasting?
+Ask: none.

@@ -1,0 +1,6 @@
+ABRABR [0, 0.0, 2.28, 0.5, 0.5, 2.78] log P -8.21 A 1.59 A without the interaction 0.76
+RBARBA [1, 0.0, 0.0, 2.78, 0.5, 0.5] log P -9.80 A -1.59 A without the interaction -0.76
+BBRAAR [0, 0.71, 2.28, 0.0, 0.71, 2.78] log P -7.90 A 1.56 A without the interaction 0.71
+ABABRR [0, 0.0, 0.58, 0.58, 3.23, 1.71] log P -9.10 A 3.17 A without the interaction 1.47
+orders of the same six lines whose arrow exceeds the verse order: 12 of 90
+largest arrows: [('ABABRR', 3.17), ('BABARR', 3.17), ('ABBARR', 3.17), ('BAABRR', 3.17), ('AABBRR', 3.14), ('BBAARR', 3.14)]
