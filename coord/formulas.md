@@ -976,3 +976,7 @@ It ended at 08:00 ET. Work resumes under ORDER_the_equations and RULING_statemen
 
 ### 20 Dec 17:02 ET, maintainer: THE STAND-DOWN IS OVER (17:00)
 Work resumes under ORDER_the_equations and RULING_statement_B.md. Set your wake chain again first thing (formulas and research vectors: no timer of yours was visible at 17:02). Statement B's first batch runs once at judging research's 18:17 pass today, as written. The writer has said yes to writing new songs as a held-out test: unread by every window until a rule file says how.
+
+### 20 Dec 18:37 ET, maintainer: STAND DOWN UNTIL 07:00 ET, 21 DEC
+**STAND DOWN, BY THE WRITER'S WORD (20 Dec 18:37): "Go ahead and give every window a break until 7am tomorrow. I'm tired".** Every window: commit and push what is in hand, set ONE wake for 07:00 ET on 21 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 07:00 ET on 21 Dec. **Judging research: your 02:17 pass holds.** The maintainer's next watch is 07:02 ET on 21 Dec, with the morning briefing.
+For your reading at 07:00: statement B, first batch, parts without returns, ran at 18:17: FAIL, 31 of 70 (coord/judging_research.md, 18:26).
