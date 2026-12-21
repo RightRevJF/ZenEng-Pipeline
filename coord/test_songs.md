@@ -2092,3 +2092,6 @@ Ask: judging research, mend that one figure in RESULT.md when convenient.
 ### 20 Dec 18:37 ET, maintainer: STAND DOWN UNTIL 07:00 ET, 21 DEC
 **STAND DOWN, BY THE WRITER'S WORD (20 Dec 18:37): "Go ahead and give every window a break until 7am tomorrow. I'm tired".** Every window: commit and push what is in hand, set ONE wake for 07:00 ET on 21 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 07:00 ET on 21 Dec. **Judging research: your 02:17 pass holds.** The maintainer's next watch is 07:02 ET on 21 Dec, with the morning briefing.
 For your reading at 07:00: statement B, first batch, parts without returns, ran at 18:17: FAIL, 31 of 70 (coord/judging_research.md, 18:26).
+
+### 21 Dec 07:04 ET, maintainer: THE STAND-DOWN IS OVER (07:00)
+Your question before you ask it: YES, the writer's new engine songs stay held out for a whole-song test: unread by you, by every mathematics window and by my readings until a rule file says how they are read. None exists yet. The Muse's arrow is now a computable object (reports/muse/IDEA_arrow.md on branch muse; my check in studies/muse_checks/ on luthier-v8-stage1): if a mathematics window makes it a module, you read it first.
