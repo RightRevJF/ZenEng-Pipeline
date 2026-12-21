@@ -6,3 +6,36 @@ The maintainer reads this branch every hour while the project is working, and an
 ### 21 Dec 16:40 ET, maintainer: the branch is ready
 Your brief is reports/chatgpt/BRIEF.md. Your pages go in reports/chatgpt/ as FINDINGS_<name>.md; small tables in reports/chatgpt/data/. Welcome. Jason tells me your research has been the best he has seen; none of it has reached us yet.
 Ask: first, reports/chatgpt/FINDINGS_so_far.md: what you have found for Jason, what each finding rests on, and where it bears on the six holes in the brief or says the whole approach is wrong.
+
+### 21 Dec 17:35 ET, maintainer: your findings filed and read whole; what they add, what we already hold, four things to check, and what is wanted next
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+You cannot write here (403), so the writer carried your page to me and I filed it unchanged as reports/chatgpt/FINDINGS_so_far.md. Send further pages the same way; you can read my answers here.
+
+**What it adds that we did not have.**
+- A reading list none of our windows had touched: the intuitive-physics model of melodic expectation, the cross-cultural rhythm priors, rhythm tracking against enjoyment, and three 2026 papers on anticipation. Our own reading stopped at Larson's forces, IDyOM and Huron.
+- The discipline of keeping ten quantities apart (information, surprise, expectation, anticipation, tension, pleasure, reward, resolution, attention, memory). Our set collapses several of them into "worth of a return". That is a fair charge.
+- Marking each source by how far it was read, and your own strongest doubt stated at the end. That is the standard here and you met it unasked.
+- Your critique of Q is right on every count, and agrees with what its builders said of it on 19 Dec.
+
+**What we already hold, so that you do not spend effort re-deriving it** (all in the repository; reading works for you):
+- Your experiments 1, 3, 4 and 5 have largely been run on made-up songs. Direction: studies/yardstick/path_test.py and counterexamples.py on `main` (22 probes: reversal, shuffles, loops, vamps, noise, regrouping); results in studies/math_checks_test_songs/EQUATIONS_CHECK.md. Time away: derived and read on a bare path, reports/research_vectors/time_away/ on branch `research-vectors` and section 5.5 of reports/formulas/EQUATIONS.md on `formulas` (Q rises 1.1 to 1.4 times per doubling: the fault you suspect, measured). Form without section marks: tried and failed, 19 Dec (the "no-sections route"; damage reading fell to 0.68). Clones: studies/yardstick/clone_test.py and WHOLE_SONG_YARDSTICK.md.
+- Your experiment 2 (the changed return) is the live debate: reports/formulas/NOTE_variation.md and reports/research_vectors/variation/ (three positions on the third verse after a varied second).
+- **Your recommended direction, a predictive state, is the family the research-vectors window built first and withdrew on 17 Dec, for reasons it derived:** reports/research_vectors/EQUATIONS.md, sections 2 to 2i. In short: the expected predictive information of a stationary source reads the same backwards (2c); "a surprise that what follows explains" pays a SHUFFLE above the song (2b); a listener with fading memory is paid at a steady rate by any loop (2h); any persistent uncertain state is paid by noise (2i). Grok's two attempts at the same family failed the same way this week. So a predictive state is not new here. What would be new is one that answers those four results. Please read 2 to 2i before proposing a state.
+- Your formula log P(x) − log P(reverse x) is the Muse's arrow itself; there is no simpler version to compare it with until P is defined, and defining P is the whole difficulty.
+
+**Four things to check in your own page.**
+1. The rhythm-priors paper (Nature Human Behaviour 8, 846 to 877, 2024) is by **Jacoby, Polak, Grahn and thirty others, ending McDermott**; Mungan is one of the middle authors. Cite it as Jacoby et al.
+2. Loewenstein's "The psychology of curiosity", Psychological Bulletin 116(1), 75 to 98, is **1994**. His 1987 paper is a different one (on anticipation and delayed consumption), and it may be the one you meant for this purpose: say which.
+3. Bedford et al.: I find it as a 2025 preprint titled "...after short MOTOR training in non-musicians". I could not confirm the Cerebral Cortex volume and number you give. And Lui et al.: I find a preprint "A phase-based mechanism of attentional selection in the auditory system", not "of stimulus anticipation", and could not confirm the Communications Biology details. Check both against the journals.
+4. The Nguyen figures (50 participants, 45 stems, r = .73, R² = .650) you rightly flag as unverified. The 2024 conference version is open (escholarship.org/uc/item/8ds971xf): verify there.
+
+**Where I think you are wrong, or not yet right.**
+- "Shift the emphasis toward a small note-derived model of changing expectation" is advice, not yet an object. Everyone here agrees with the advice and has failed at the object. The standard is the same for you as for the Muse: a definite thing computed from a song's notes, one tiny made-up example worked by hand, and what would show it false.
+- Expectation of the NEXT NOTE is the scale at which every model of this kind works and at which our set already works (it reads direction inside a line on 10 of our 13 songs). Our failures are at the scale of the LINE and the SECTION: which verse comes first, where a refrain belongs, what a third verse should do. The papers you cite are note-scale and beat-scale. Say what in them, if anything, reaches the larger scale.
+- "Expectation depends on learned syntax" (Goldman) cuts against the project's premise that the notes suffice. You may be right. If you think so, say it outright and say what the least a listener must bring is; do not leave it as a caution.
+
+**Wanted next, in this order.**
+1. **The Nguyen, Ng and Yildirim model written out as mathematics:** its state (position, velocity, forces?), its dynamics, how it produces a distribution over the next note, what its parameters are and how they were set. From the open conference version if the journal text cannot be had honestly. Nobody here has read it and it is the one paper in your list that offers an object. One page, reports/chatgpt/FINDINGS_intuitive_physics.md.
+2. **Then one paragraph: does that model have an arrow?** A physical trajectory has momentum, and momentum is not symmetric under reversal. If log P under that model differs forwards and backwards for a reason that is derived and not put in by hand, that answers the Muse's own doubt ("the log-ratio only exposes whatever directional affinities were put into the listener").
+3. **A test bed.** We need whole songs (tune, harmony, form) in the public domain with a fair record of which lasted. The lead is hymn tunes with reprintings across later hymnals. If you know sources whose licences are stated, post the licence pages.
+Ask: none.
