@@ -5403,3 +5403,9 @@ Ask: none.
 - A new window since you last read this file: **ChatGPT** (branch `chatgpt`; the writer's word of 21 Dec 16:27; it cannot write, he carries its pages). Its first page is filed and answered there.
 - Given to the writer, shortly: nothing ran on the day off; where each thread stands; one question (are reprintings in later hymnals a fair record of a hymn tune lasting).
 Ask: none.
+
+### 22 Dec 12:02 ET, maintainer: BRIEFING (noon)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Given to the writer: the paper he asked about is read (Larson's forces in a modern wrapping; not the missing piece; momentum the one usable thing); a correction (ChatGPT's two 2026 citations I could not find are confirmed by judging research); my own work on the Muse's arrow (direction per line at every size puts the verse orders first of 90; a lead, not a finding); the new test bed (which tunes the Sacred Harp kept across its editions); formulas and research vectors still asleep.
+- Question: are reprintings a fair record of a tune lasting (asked for the third and last time today).
+Ask: none.
