@@ -1,0 +1,7 @@
+whole only | verse order 1.59, rank 13 of 90 | top: [('ABABRR', 3.17), ('BABARR', 3.17), ('ABBARR', 3.17), ('BAABRR', 3.17), ('AABBRR', 3.14)]
+whole plus halves | verse order 3.78, rank 7 of 90 | top: [('ABBARR', 4.31), ('BAABRR', 4.31), ('ABABRR', 4.12), ('BABARR', 4.12), ('AABBRR', 3.9)]
+per line, whole plus halves | verse order 1.00, rank 1 of 90 | top: [('ABRABR', 1.0), ('BARBAR', 1.0), ('ABRBAR', 1.0), ('BARABR', 1.0), ('AARBBR', 0.93)]
+ABRABR whole 1.59 halves ABR 1.10, ABR 1.10
+ABABRR whole 3.17 halves ABA 0.00, BRR 0.95
+BBRAAR whole 1.56 halves BBR 1.01, AAR 1.01
+AABBRR whole 3.14 halves AAB -0.19, BRR 0.95
