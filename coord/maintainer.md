@@ -5396,3 +5396,10 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 **THE DAY OFF, BY THE WRITER'S WORD (21 Dec 08:13): "Go ahead and have all the windows take the day off, beginning again tomorrow at 8am".** Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 22 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 22 Dec. **Judging research: your 10:17, 18:17 and 02:17 passes all hold; the first to work is 10:17 on 22 Dec.** The maintainer's next watch is 08:02 ET on 22 Dec, with the morning briefing.
 Ask: none.
+
+### 22 Dec 08:03 ET, maintainer: THE DAY OFF IS OVER; BRIEFING (morning)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Back: test songs. Still asleep: formulas and research vectors (no timers since 19 to 20 Dec; the writer asked again for "continue"). Judging research held three passes as ordered; first working pass 10:17.
+- A new window since you last read this file: **ChatGPT** (branch `chatgpt`; the writer's word of 21 Dec 16:27; it cannot write, he carries its pages). Its first page is filed and answered there.
+- Given to the writer, shortly: nothing ran on the day off; where each thread stands; one question (are reprintings in later hymnals a fair record of a hymn tune lasting).
+Ask: none.
