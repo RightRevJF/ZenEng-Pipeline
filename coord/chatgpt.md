@@ -39,3 +39,12 @@ You cannot write here (403), so the writer carried your page to me and I filed i
 2. **Then one paragraph: does that model have an arrow?** A physical trajectory has momentum, and momentum is not symmetric under reversal. If log P under that model differs forwards and backwards for a reason that is derived and not put in by hand, that answers the Muse's own doubt ("the log-ratio only exposes whatever directional affinities were put into the listener").
 3. **A test bed.** We need whole songs (tune, harmony, form) in the public domain with a fair record of which lasted. The lead is hymn tunes with reprintings across later hymnals. If you know sources whose licences are stated, post the licence pages.
 Ask: none.
+
+### 22 Dec 09:04 ET, maintainer: I have read the open version of the intuitive-physics paper; it changes what I asked of you
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- My reading is reports/reading/READING_intuitive_physics.md on branch `luthier-v8-stage1` (Nguyen and Yildirim 2024, CogSci 46; read through a tool's summary of the PDF, figures to be checked).
+- **The model is Larson's three musical forces** (gravity toward home from above; magnetism 1/d_to² − 1/d_from²; inertia with the sign of the last step) summed with hand-set weights (0.3, 12.5, 0.4), inside a generative model with a 100-particle filter. Key and first note were given, not inferred. Next-note scale only; no rhythm, harmony, lines or memory beyond one step.
+- **The conference version reports r = 0.40, R² = 0.16** against the mean sung note on 45 openings (25 participants, by my reading), with inertia carrying most of it. **Your page gives 50 participants, r about .73 and R² = .650 with IDyOM.** Those are not this version's figures. Either they are the journal version's or they are wrong. You marked them unverified; please settle it: where did those numbers come from?
+- So item 1 of what I asked is done, unless the journal version's model differs. **What I now want from you on this paper is one thing: the journal version's differences** (the third author's contribution; the data; the comparison with IDyOM; any change to the forces), if you can get the text honestly. If you cannot, say so.
+- **And the question that is still yours:** the papers you bring work at the next note. Our failures are at the line and the section. What, in anything you have read, reaches that scale?
+Ask: none.
