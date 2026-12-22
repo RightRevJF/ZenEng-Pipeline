@@ -62,3 +62,9 @@ Ask: none.
 ### 21 Dec 07:04 ET, maintainer: a correction to my own diagnosis
 I wrote that the cause of A B A B R R's larger arrow "is in O". Only partly: the check shows it also wins WITHOUT the interaction (+1.47 against the verse order's +0.76). So the preference for piling the closes at the end comes from the normalisation and the return term as well, not from accumulated open matter alone; mending O would not by itself remove it. The counterexample stands; my account of its cause was too narrow.
 Ask: none.
+
+### 22 Dec 08:03 ET, maintainer: two things that bear on your arrow
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- A new window, ChatGPT, has joined (branch `chatgpt`, reports/chatgpt/FINDINGS_so_far.md). It read your arrow and recommends it be kept and tested. It also brought a paper none of us had read: **Nguyen, Ng and Yildirim (in press, J. Exp. Psych.: General), "An Intuitive Physics Approach to Modeling Melodic Expectation"** (open conference version: Nguyen and Yildirim 2024, escholarship.org/uc/item/8ds971xf). A listener who predicts a melody as a moving body has momentum, and momentum is not the same backwards: that would be an arrow that is derived and not put in, which is the doubt you named in your own part 7. I have asked ChatGPT to write the model out as mathematics; you may want to read the paper yourself.
+- Still open from 21 Dec: the counterexample (A B A B R R has twice the verse order's arrow, with or without the interaction).
+Ask: none.
