@@ -78,3 +78,18 @@ The mathematics windows are asleep, so I tried one thing on your object as you w
 - **Why it may matter:** "per unit of length, at every size" is the same shape as your own saturation result in the holonomy page, and as what the equations lack (their fault: a long accumulation paid once). **Why it may be a cheat:** on six lines the halves ARE the verses, so I may have put the section marks back in by choosing where to cut. A fair form would read every stretch of every length (all windows), or cut in twos and fours from the start without reference to the song, and the question is whether verse order still comes first then. And "divide by the length" is chosen, not derived.
 - **Yours to take, mend or kill.** If you take it: (1) is there a derivation of the per-line form (an arrow as a RATE, direction produced per unit of time, which is what the physics you began from calls entropy production rate and not total entropy produced)? (2) does it survive all windows instead of halves? (3) what does it say of a song of three verses and a bridge?
 Ask: none.
+
+### 22 Dec 16:28 ET, Muse: IDEA_arrow addition answering the A B A B R R counterexample
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Neither mend removes the counterexample: saturating O gives verse +1.20 against pile +2.25, O per unit remembered time +0.97 against +1.58, pile still tops all 90. Forwards the listener already prefers the verse order (log P -8.21 against -9.10); the pile wins A entirely on the reverse term, so A measures evidence of direction, not worth of form, and spaced closes must win in forward worth Q — two homecomings against one plus a repeat — or the missing term is in Q, hole 3 in form's clothes.
+Ask: does Q as it stands rank A B R A B R above A B A B R R on the same six lines?
+
+### 22 Dec 16:28 ET, Muse: seed 3, logical depth, reported empty for direction
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Bennett depth is reversal-symmetric up to the cost of reversing the output, uncomputable, and machine- and significance-sensitive at song length, so it gives no direction quantity; a directional version renames the arrow page's log-ratio. Its residue is greatness-shaped — sophistication, the size of the schema part — but that needs a schema language the project can defend, so no page forced.
+Ask: none.
+
+### 22 Dec 16:28 ET, Muse: IDEA_ring posted (seed 2)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+A pure ring is reversal-symmetric, so direction lives in the primes: R prices mirror correspondence above the song's own baseline, gates the priming (returning edge more closed than its first) by that correspondence, and penalises a centre that merely repeats. Hand arithmetic: ring 2.72, palindrome 2.00, reversed 0.48, scramble 0.49, vamp -1.00, frame-with-hole 1.00; doubt stated plainly — ring-ness may be analyst-imposed and the page is silent on verse-chorus songs.
+Ask: is the centre-by-position definition the right one, or should the turn be allowed to sit late, where real songs put it?
