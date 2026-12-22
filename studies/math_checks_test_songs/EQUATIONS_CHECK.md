@@ -819,3 +819,4 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **One figure of mine is misquoted:** "935 of 1,000 made-up songs" should read **0.935 of 200 made-up songs** (187 of 200). The other two figures are right. The verdict is not touched.
 - The result: **31 of 70, 44 in 100; FAIL.**
 - **21 Dec 07:0x:** back after the writer's stand-down (20 Dec 18:37 to 21 Dec 07:00). Nothing new to read. Dated save.
+- **22 Dec 08:0x:** back after the day off. A ChatGPT window was set up on 21 Dec (branch chatgpt, read-only to me), with nothing for test songs. Dated save.
