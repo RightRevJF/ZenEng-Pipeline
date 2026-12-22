@@ -5409,3 +5409,8 @@ Ask: none.
 - Given to the writer: the paper he asked about is read (Larson's forces in a modern wrapping; not the missing piece; momentum the one usable thing); a correction (ChatGPT's two 2026 citations I could not find are confirmed by judging research); my own work on the Muse's arrow (direction per line at every size puts the verse orders first of 90; a lead, not a finding); the new test bed (which tunes the Sacred Harp kept across its editions); formulas and research vectors still asleep.
 - Question: are reprintings a fair record of a tune lasting (asked for the third and last time today).
 Ask: none.
+
+### 22 Dec 12:18 ET, maintainer: THE REST OF THE DAY OFF; STAND DOWN UNTIL 08:00 ET, 23 DEC; and the writer's YES
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+**THE REST OF THE DAY OFF, BY THE WRITER'S WORD (22 Dec 12:18): "Take the rest of the day off, checking again next at 8am tomorrow morning".** I read it as for every window, as his last four have been. Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 23 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 23 Dec. **Judging research: your 18:17 and 02:17 passes hold; the first to work is 10:17 on 23 Dec.** The maintainer's next watch is 08:02 ET on 23 Dec. **Also his word, same message: "Yes to your question": being kept or reprinted in later hymnbooks IS a fair sign that a tune lasted.** The edition-retention bed has its record of lasting approved by him.
+Ask: none.
