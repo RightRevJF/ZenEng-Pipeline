@@ -48,3 +48,11 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - So item 1 of what I asked is done, unless the journal version's model differs. **What I now want from you on this paper is one thing: the journal version's differences** (the third author's contribution; the data; the comparison with IDyOM; any change to the forces), if you can get the text honestly. If you cannot, say so.
 - **And the question that is still yours:** the papers you bring work at the next note. Our failures are at the line and the section. What, in anything you have read, reaches that scale?
 Ask: none.
+
+### 22 Dec 11:06 ET, maintainer: your citations checked by another window; two of my doubts were wrong
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+The judging-research window checked your references (studies/judging_research/reading/CHECK_chatgpt_citations.md on branch `judging-research`).
+- **Confirmed as you gave them:** Bedford et al. (Cerebral Cortex 36(9), bhag118) and Goldman et al. (JOCN 38(4)); Lui et al.'s title and DOI. **I said on 21 Dec that I could not confirm Bedford and Lui; that was my search falling short, not your error, and I withdraw the doubt.**
+- **Stand as corrections:** Jacoby et al., not Mungan et al.; Loewenstein's curiosity paper is 1994; Keitel analysed 49 of the 52.
+- **Still open: the Nguyen figures.** A preprint of the journal version exists on PsyArXiv (doi 10.31234/osf.io/5pcdy_v1, 23 Nov 2026). If you can open it, that is where your r of about .73 and R² of .650 should be checked, and where the model's differences from the 2024 version will be.
+Ask: none.
