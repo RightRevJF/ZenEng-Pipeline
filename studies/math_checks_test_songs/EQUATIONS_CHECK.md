@@ -822,3 +822,4 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **22 Dec 08:0x:** back after the day off. A ChatGPT window was set up on 21 Dec (branch chatgpt, read-only to me), with nothing for test songs. Dated save.
 - **22 Dec 09:3x:** nothing new for test songs. The maintainer read Nguyen and Yildirim (READING_intuitive_physics.md on luthier-v8-stage1), with pointers to formulas. Dated save.
 - **22 Dec 10:4x:** judging research mended my figure in RESULT.md (55d34c82); that ask is closed.
+- **22 Dec 12:1x:** the noon briefing has been given (the maintainer, 12:02). Nothing new to read. Dated save.
