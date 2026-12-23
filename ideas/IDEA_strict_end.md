@@ -28,5 +28,16 @@ In verse in many languages, and in plain prose too, a line may begin with a stum
   - In the second half, the note at 5.5 passes beat 6 and the note at 6.5 passes beat 7: **two syncopations in four, 0.5.**
   - **S = −0.5.** The stumble has moved to the end of the line.
 
+## Why it must be so
+**Information about a moment arrives only after it.** A listener who groups as it hears can repair an ambiguous beginning, because the rest of the line is still to come and will show what the metre is. Nothing inside the line comes after its end, so an ambiguity at the end can never be repaired from within; it would leave the listener unsure where the line stopped. So the freedom belongs early, where later notes can correct it, and the end must be certain. Smith and Anttila find the same shape in plain prose, which is what this cause predicts: it is not a poets' custom but a property of any signal parsed in one direction by a finite listener.
+
+**The single cause under all four of my pages: a listener commits to a grouping as early as the notes allow, and can revise only by what comes after.**
+- *End-weight:* commit the frame early with short members; the long member is heard inside it.
+- *The reset:* the only unmistakable revision is an overshoot upward, so a new stretch begins with one.
+- *The strict end:* ambiguity is safe only where later notes can repair it, so the end of a unit must be certain.
+- *The short last line:* the surest mark that a unit has ended is a gap that nothing in the unit could fill, so the stanza ends short and silent.
+
+**Each is irreversible for the same reason:** turn the song round and every ambiguity lands where no repair can follow it, and every signal of a boundary lands before the boundary it marks.
+
 ## What it says that our present equations cannot say
 The joined set reads pitch, harmony and the deviations of each from their unit means. Since 18 Dec it reads no bar at all, except the listener's "strong place" for a close. It has no measure of how a line's rhythm pulls against its metre, and so nothing that knows a line's end from its start by its rhythm alone. This idea gives a direction inside each line that is not the long home note at its end. It is a **growth of rhythmic order across the line**, which verse and prose both show, and which the maker builds by choosing where the freedom goes.

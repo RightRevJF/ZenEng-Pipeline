@@ -29,5 +29,8 @@ A spoken paragraph has a shape that every speaker makes and every hearer reads: 
 - The one large rise, +4 into line 5, is the paragraph break. It is found, not given.
 - Backwards the steps are +2, +1, +2, −4, +1, +1, +1, and **g = −0.79**: slow climbs and one sudden fall. A speaker never ends a paragraph by jumping down from the middle of the voice and then climbing to its top.
 
+## Why it must be so
+Within a stretch, a listener's sense of what is high is set against a reference that the stretch itself has been lowering, so a peak that merely holds level already sounds like a rise. The one event that a listener who commits as it hears cannot fold into the current stretch is a jump that overshoots the reference by more than anything inside a stretch has. **It is the cheapest unmistakable signal that the committed grouping must be broken and a new one begun.** A downward jump could be the stretch going on lower; only an upward one is impossible to read as more of the same. The cause is online commitment with repair only forward, which holds for anything heard in time. **The single cause under all four of my pages:** see IDEA_strict_end.
+
 ## What it says that our present equations cannot say
 Our equations are told where the sections are, and when they were not told (19 Dec) they read nothing. The 23 Dec theorems say no reversible listener and no sum of resemblances can find a direction in the order of lines. Here the sections are **found** where the peaks jump back up. The direction is a property of the sawtooth's shape (an odd moment of the steps, which no sum of squares or resemblances can hold), and it comes from the speaker's body and plan: the voice runs down across a stretch and is started again on purpose.
