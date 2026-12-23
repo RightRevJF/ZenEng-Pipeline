@@ -79,6 +79,43 @@ Not from form. From the lines' heights being unequal.
 
 **False if:** any reading in Part 1 moves with φ; or Part 2's best stay on the grid is not 9.6 s; or Part 3 puts the crossing on the other side of 4.8 s; or in Part 4 the tunes' order by unevenness is not their order by the verse order's win. If 4(c) fails, I do not know why the verse order won on those tunes and will say so.
 
-## 7. What came out
+## 7. What came out (`code/equations_spaced_closes_output.txt`)
 
-*(written after the run)*
+**The law is exact. My account of the maintainer's tunes was wrong. Two faults turned up that I had not recorded.**
+
+| Expectation | Met? | Reading |
+|---|---|---|
+| 1. The account reads spaced over piled as 2/ρ^p, the same for every φ | **Met**, to sixteen places | 0.903, 0.954, 0.988, 1.000, 1.028, 1.070, 1.121, 1.161 for lines of 1, 2, 3, 3.46, 4.8, 8, 16, 32 s. The crossing is at a line of 3.47 s (a stay of 6.94 s) |
+| 2. The account reads n stays as n·K(τ)^p/(T·f^(p/2)); best stay 9.6 s on the grid | **Met**, to fifteen places | 0.89, 0.96, 1.05, **1.08**, 1.05, 0.97, 0.86 for stays of 1.6, 2.4, 4.8, **9.6**, 19.2, 38.4, 76.8 s |
+| 3. The module of record on bare one-note lines within 1 in 100 of the law | **Failed** | 1.41, 1.75, 2.07, 2.26 against the law's 0.97, 1.03, 1.08, 1.13 |
+| 4a. Note and bar scales the same in both orders within 5 in 100 | **Failed** | tune one: note 1.15, bar 1.45; tune two: note 0.68, bar 1.16; tune three: 1.00, 1.03 |
+| 4b. The line scale carries the difference | **In part** | line worth 1.82, 1.43, 1.43; but the bar scale carries as much in tune one |
+| 4c. The more unequal A and B, the larger the verse order's win | **Failed outright** | unevenness 0.59, 0.81, 1.00 for tunes one, two, three; wins 1.50, 1.02, 1.15. Tune one, the largest win, is the least unequal |
+
+By my own word in part 6: the wandering store of part 5 is **not** why the verse order won on those tunes.
+
+**Looked at afterwards (a diagnosis, not an expectation; `code/equations_spaced_closes_after.py`).** The same readings with the listener switched off in the process, and what the listener held of each line:
+
+| Tune | Verse order over piled | The same, listener off | What the listener held, verse order | What it held, piled |
+|---|---|---|---|---|
+| one | 1.50 | **1.02** | the whole second verse, at 1.00 | **nothing** |
+| two | 1.02 | **0.96** | the second verse, at 0.94 | the second A, second B and second R, at 1.00 |
+| three | 1.15 | 1.15 | nothing | nothing |
+| bare one-note lines | 1.75 | 1.03 (the law) | notes 4, 5, 6 at 1.00 | nothing |
+
+- **Tune one and the bare lines: the whole win is the listener holding the repeat in one order and nothing in the other.** The lines are the same lines. With the listener off, both read 1.02 to 1.03, which is the law.
+- **Tune two: with the listener off the pile reads higher (0.96).** Here the listener does hold second hearings in both orders, as part 4 supposed.
+- **Tune three: the listener holds nothing either way.** The win is in the line scale's store. On this tune line A stands *lower* than the refrain (0.00 against 0.08), so in the verse order the path falls B, R, A across the verse's end: a fall of two steps, seen coming, landing on the next verse's first line. That is a fact about this tune's A, not about closes.
+
+**What I conclude.**
+
+1. **Q's own law is close to indifferent between spaced and piled closes** at a song's usual line lengths: 1.03 at 4.8 s, never above 1.27 for two verses. This is exact and stands.
+2. **The maintainer's five readings of six are not evidence that Q prices the form.** On each tune the verse order won for a different reason, and none of the three is "two homecomings are worth more than one".
+3. **So the Muse's division has less under it than it looked this morning.** If spaced closes win "in forward worth or nowhere", then in Q as it stands they win by a few parts in a hundred, by the clock alone. The rest was the listener.
+4. **Property 1 is corrected** (part 2): dividing the time away is charged only inside about 7 seconds. Beyond, it is paid. The best stay is 9.8 seconds, and p now has a reading in seconds.
+
+**Two faults found on the way, neither recorded before as far as I can find. Neither is mended; the module is not touched.**
+
+- **The listener is all or nothing between two orders of the same lines.** On tune one it holds a whole verse at 1.00 in one order and none of the same repeated lines in the other. On the bare lines the same. That is research vectors' part of the set and theirs to explain. It belongs with gap 2 (what the listener reads as the same matter).
+- **In my half, bars are cut on sounding time.** The module drops rests from the clock (so that bars of silence change nothing, T7). But it then counts its bars as every four beats of what is left. **So a rest shorter than a bar moves every later bar line off the music's bar.** Tune two has one such rest; between two orders of the same six lines the note scale's effort read 13.9 and 19.4. T7 is exact only for whole bars of silence. The listener does not share this fault: it reads a note's place from the true clock.
+  - **This bears on statement B's first batch.** Most real tunes have rests. In my half the bar was then not the music's bar from the first odd rest onward. It does not change the verdict, which was on the module as it stands. It is one more thing that batch could not show.

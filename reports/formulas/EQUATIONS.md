@@ -15,6 +15,7 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 - **What was actually tested.** The records gave each song's parts once, with no returns. The listener held anything at all in 27 songs of 100. So this was mostly the module without its listener: the three paths (harmony, between, tune) read on a song's parts alone.
 - **What it shows:** on parts without their returns, those three paths carry nothing toward which of two songs by the same artist lasted. That is a real negative about the half of the set I built.
 - **What it does not show:** anything about whole songs, since none was in it; nor that a small true effect is absent (70 pairs cannot tell 55 to 60 in 100 from 50).
+- **Found 23 Dec, bearing on what that batch could show (`NOTE_spaced_closes.md`, part 7):** in my half the bars are cut on sounding time, so a rest shorter than a bar moves every later bar line off the music's bar. Most real tunes have such rests. Not mended; the module is not touched.
 - **The sealed 69 pairs stay sealed.** The next bed, approved by the writer on 22 Dec, is whole tunes with their form: which tunes the Sacred Harp kept across its editions (judging research).
 
 **The module of record:** `code/equations_join_nobar.py`. One quantity Q, the worth of a song's homecomings for the effort of its goings away; three streams (harmony, between, tune); research vectors' listener, read on a unit's head; seven constants and no weights.
@@ -253,6 +254,15 @@ D cancels, as it must. What is left: **Q rises with the share of time spent away
 - **Where a line holds its last note the arrow shrinks to a few parts in a hundred,** and turning the line round is near a shift of the same repeating figure. The engine's lines end held; its 3/4 lines leave three or four notes moving.
 - The bare path still reads forwards a little higher. So held ends alone do not give "higher backwards"; they remove what would have stopped Property 1 and the listener's cutting from giving it.
 
+**Property 1 on the one clock (23 Dec; `NOTE_spaced_closes.md`; the account reads it to fifteen places).** The law above was derived with no fade. With the clock a stay of τ seconds stores K(τ) = 2H(√(τ/H + 1) − 1), and
+
+    Q = n · K(τ)^p / (T · f^(p/2))          τ = fT/n
+
+- **Short stays:** the law above. **Long stays:** Q = (4H)^(p/2) · n^(1 − p/2) · T^(p/2 − 1). The share away drops out and n's power turns positive.
+- **So dividing the time away is charged only inside about 7 seconds, and paid beyond.** At a fixed number of stays Q still never falls as the time away grows; it flattens. The faults in the table above are all inside the span and stand.
+- **The best stay: τ* = 4H(p − 1)/(2 − p)² = 9.8 seconds.** Shallow: 5 or 20 seconds read within 3 in 100 of it. It gives p a reading in seconds (p = 1.2: 5 s; 1.3: 9.8 s; 1.4: 17.8 s; 1.5: 32 s).
+- **Two closes spaced against two piled at the end** (A B R A B R against A B A B R R, on two levels): 2/ρ^p with ρ = K(4L)/K(2L). 1.03 at lines of 4.8 s; never above 1.27. The listener cancels exactly, if it holds second hearings alike in both orders. On the maintainer's three made-up tunes it does not, and their verse-order wins came from that and from other accidents, not from this law.
+
 ### 5.6 What has been tried against Property 1, and how it went
 
 Each was derived first, built behind a switch that stays off, and read first by others. The full record is `EQUATIONS_candidates_18Dec.md`.
@@ -422,9 +432,9 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 1a. **The engine's five.** Direction can be mended (TREND, rungs in twos) only at the cost of telling the songs from their scrambles; neither is adopted. The listener cut at line ends was false by its own line (A1 0.50, test songs 21:55), so the engine's verses are still unheld. Then whatever is left of 72, 75, 76, 77, 79.
 2. **Random matter in a song's own returns (A1 at 0.60).** The listener's reading of "the same matter" is where this lives.
 3. **Variation:** not charged after the head, not paid anywhere. A derivation for the debate with research vectors, nothing built: `NOTE_variation.md` (a stream of distance from the expected pays the return to the original about twice the repeat of the variant; it does not deliver uptake).
-4. **Time away is paid (5.5; I first called it "time away is cheap"),** and with it the floor H0, which Q does not derive. Research vectors read it on a bare path at the exam's commit (19 Dec 13:48): one stay in a 128-second path reads 0.36, 0.51, 0.68, 0.74 as it lengthens from 8 to 64 seconds. That is 5.5's law (Q rises as the share of time away to the power p/2, 1.57 a doubling) flattening where the stay outlasts memory's span, as derived there: their three doublings are 1.395, 1.348 and 1.085 (their own figures; I had first written 1.42, 1.33, 1.09). Their name is the plainer one: a writer by Q is pulled to dwell.
+4. **Time away is paid, inside the listener's span** (corrected 23 Dec: beyond about 7 seconds dividing it is paid, and the best stay is 9.8 s; 5.5). **Time away is paid (5.5; I first called it "time away is cheap"),** and with it the floor H0, which Q does not derive. Research vectors read it on a bare path at the exam's commit (19 Dec 13:48): one stay in a 128-second path reads 0.36, 0.51, 0.68, 0.74 as it lengthens from 8 to 64 seconds. That is 5.5's law (Q rises as the share of time away to the power p/2, 1.57 a doubling) flattening where the stay outlasts memory's span, as derived there: their three doublings are 1.395, 1.348 and 1.085 (their own figures; I had first written 1.42, 1.33, 1.09). Their name is the plainer one: a writer by Q is pulled to dwell.
 5. **The key and the mode read from the notes;** what a key lift is worth. A derivation of the second, from the set's own memory and with nothing built: `NOTE_key_lift.md` (a lift is a going away brought home by the listener's re-centring; half re-centred after about a third of the time already spent in the old key). Research vectors attacked it with a staircase of lifts: not a pump (Q peaks at two lifts), but barely discouraged (eight read 0.81 of one), and my law for how fast it falls was wrong.
-6. **The bar of three under the bar of four;** rhythm, which the solver now sets by a free choice.
+6. **Bars cut on sounding time** (23 Dec): a rest shorter than a bar displaces every later bar in my half. **The bar of three under the bar of four;** rhythm, which the solver now sets by a free choice.
 7. **The order of sections beyond four; copies under a climb (form); the small scale's share; p, which nothing fixes.**
 8. **The two proofs not yet tried:** a printed score for the writer; statement B.
 
@@ -448,6 +458,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
 | `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
 | `NOTE_variation.md`, `code/equations_variation_shape.py` and output | a derivation for the debate on variation, nothing built |
+| `NOTE_spaced_closes.md`, `code/equations_spaced_closes.py`, `_after.py` and outputs | 23 Dec: the two-level law on the one clock; the best stay (9.8 s); spaced against piled closes; two faults found (the listener all or nothing between orders; bars cut on sounding time). Nothing built |
 | `NOTE_shape_note_bed.md` | 23 Dec: what a shape-note page gives the module outright, what a rule must supply (the chord, the tempo, sections for one strain), and what the Sacred Harp bed could and could not show. Paper only |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |
 | `EQUATIONS_record_18Dec.md` | this page as it stood through 18 Dec: every reading, correction and dropped candidate of the day |

@@ -1,0 +1,51 @@
+PART 1. Two closes spaced (1 1 0 1 1 0) against piled (1 1 1 1 0 0), lines of L seconds; the listener holds second hearings at phi
+   L (s)   law 2/rho^p   read, phi=0   read, phi=0.5   read, phi=1
+    1.00      0.9033        0.9033          0.9033        0.9033
+    2.00      0.9539        0.9539          0.9539        0.9539
+    3.00      0.9876        0.9876          0.9876        0.9876
+    3.46      0.9998        0.9998          0.9998        0.9998
+    4.80      1.0278        1.0278          1.0278        1.0278
+    8.00      1.0699        1.0699          1.0699        1.0699
+   16.00      1.1205        1.1205          1.1205        1.1205
+   32.00      1.1613        1.1613          1.1613        1.1613
+   largest difference between the law and any reading: 4.44e-16
+   by the law, spaced overtakes piled where a line is 3.47 s (a stay of 6.94 s before the close)
+
+PART 2. The two-level law on the one clock: n stays of tau seconds, home for tau/2 after each; T = 115.2 s, f = 2/3
+   tau (s)    n    law n K(tau)^p / (T f^(p/2))    read      K^p/tau, of its best
+     1.60    48       0.8915                        0.8915   0.824
+     2.40    32       0.9599                        0.9599   0.887
+     4.80    16       1.0485                        1.0485   0.969
+     9.60     8       1.0822                        1.0822   1.000
+    19.20     4       1.0529                        1.0529   0.973
+    38.40     2       0.9713                        0.9713   0.897
+    76.80     1       0.8579                        0.8579   0.793
+   largest relative difference: 1.44e-15;  the best stay on this grid: 9.6 s;  in closed form 4H(p-1)/(2-p)^2 = 9.80 s
+   the same closed form at other p:  p=1.1: 2.0 s   p=1.2: 5.0 s   p=1.3: 9.8 s   p=1.4: 17.8 s   p=1.5: 32.0 s
+
+PART 3. Through the module of record: six lines of one long note each (A and B on the third degree, R on home), one section
+   line (s)   law 2/rho^p   Q spaced   Q piled   read ratio
+     2.40      0.9689      1.5215     1.0822     1.4060
+     4.80      1.0278      1.8384     1.0529     1.7460
+     9.60      1.0841      2.0103     0.9713     2.0698
+    19.20      1.1322      1.9345     0.8579     2.2551
+
+PART 4. The maintainer's three made-up tunes, one section, scale by scale (worth, effort)
+   tune one    Q verse order 2.7836   piled 1.8552   ratio 1.500
+      scale note     verse order: worth    26.040 effort    13.375 | piled: worth    22.675 effort    13.375 | worth ratio 1.148
+      scale bar      verse order: worth    94.369 effort    29.750 | piled: worth    65.029 effort    29.750 | worth ratio 1.451
+      scale line     verse order: worth    63.008 effort    18.611 | piled: worth    34.538 effort    18.611 | worth ratio 1.824
+      line heights at the line scale: A 0.458  B 1.125  R 0.000   unevenness |A-B|/max(A,B) = 0.59
+      verse order's line heights in order: 0.46 1.12 0.00 0.46 1.12 0.00   piled: 0.46 1.12 0.46 1.12 0.00 0.00
+   tune two    Q verse order 2.8099   piled 2.7549   ratio 1.020
+      scale note     verse order: worth    38.677 effort    13.875 | piled: worth    56.949 effort    19.375 | worth ratio 0.679
+      scale bar      verse order: worth    71.290 effort    20.138 | piled: worth    61.417 effort    16.138 | worth ratio 1.161
+      scale line     verse order: worth    25.956 effort     5.250 | piled: worth    18.187 effort     5.250 | worth ratio 1.427
+      line heights at the line scale: A 0.636  B 0.118  R 0.109   unevenness |A-B|/max(A,B) = 0.81
+      verse order's line heights in order: 0.64 0.12 0.11 0.64 0.12 0.11   piled: 0.64 0.12 0.64 0.12 0.11 0.11
+   tune three  Q verse order 1.9175   piled 1.6639   ratio 1.152
+      scale note     verse order: worth    39.494 effort    25.750 | piled: worth    39.494 effort    25.750 | worth ratio 1.000
+      scale bar      verse order: worth    19.786 effort     6.000 | piled: worth    19.218 effort     6.000 | worth ratio 1.030
+      scale line     verse order: worth    43.101 effort    12.917 | piled: worth    30.126 effort    12.917 | worth ratio 1.431
+      line heights at the line scale: A 0.000  B 1.292  R 0.083   unevenness |A-B|/max(A,B) = 1.00
+      verse order's line heights in order: 0.00 1.29 0.08 0.00 1.29 0.08   piled: 0.00 1.29 0.00 1.29 0.08 0.08

@@ -1,0 +1,14 @@
+tune one   ABRABR  Q 2.784, listener off 1.894 | held, line by line: 0.00 0.00 0.00 1.00 1.00 1.00 | sounding beats 48
+      worth with the listener (and off): line 63.0 (37.1)   bar 94.4 (65.0)   note 26.0 (22.7)
+tune one   ABABRR  Q 1.855, listener off 1.855 | held, line by line: 0.00 0.00 0.00 0.00 0.00 0.00 | sounding beats 48
+      worth with the listener (and off): line 34.5 (34.5)   bar 65.0 (65.0)   note 22.7 (22.7)
+tune two   ABRABR  Q 2.810, listener off 2.310 | held, line by line: 0.00 0.00 0.00 0.94 0.94 0.94 | sounding beats 46
+      worth with the listener (and off): line 26.0 (23.7)   bar 71.3 (55.2)   note 38.7 (32.8)
+tune two   ABABRR  Q 2.755, listener off 2.396 | held, line by line: 0.00 0.00 1.00 1.00 0.00 1.00 | sounding beats 46
+      worth with the listener (and off): line 18.2 (18.2)   bar 61.4 (49.1)   note 56.9 (51.5)
+tune three ABRABR  Q 1.918, listener off 1.918 | held, line by line: 0.00 0.00 0.00 0.00 0.00 0.00 | sounding beats 48
+      worth with the listener (and off): line 43.1 (43.1)   bar 19.8 (19.8)   note 39.5 (39.5)
+tune three ABABRR  Q 1.664, listener off 1.664 | held, line by line: 0.00 0.00 0.00 0.00 0.00 0.00 | sounding beats 48
+      worth with the listener (and off): line 30.1 (30.1)   bar 19.2 (19.2)   note 39.5 (39.5)
+bare one-note lines ABRABR: held, note by note: 0.00 0.00 0.00 1.00 1.00 1.00
+bare one-note lines ABABRR: held, note by note: 0.00 0.00 0.00 0.00 0.00 0.00
