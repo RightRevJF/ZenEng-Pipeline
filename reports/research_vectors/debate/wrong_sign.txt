@@ -1,0 +1,20 @@
+ABRABR [0, 0.0, 2.28, 0.5, 0.5, 2.78] log P -8.21 A 1.59 A without the interaction 0.76
+RBARBA [1, 0.0, 0.0, 2.78, 0.5, 0.5] log P -9.80 A -1.59 A without the interaction -0.76
+BBRAAR [0, 0.71, 2.28, 0.0, 0.71, 2.78] log P -7.90 A 1.56 A without the interaction 0.71
+ABABRR [0, 0.0, 0.58, 0.58, 3.23, 1.71] log P -9.10 A 3.17 A without the interaction 1.47
+verse-refrain (the Muse's case)            ABRABR       A +1.59   A per line +0.265   (no interaction +0.76)
+refrain first                              RABRABR      A +0.00   A per line +0.000   (no interaction +0.00)
+ends open (fade-out)                       ABRABRAB     A +0.00   A per line +0.000   (no interaction +0.00)
+intro, then verse-refrain                  IABRABR      A +2.31   A per line +0.329   (no interaction +1.03)
+bridge before the last refrain             ABRABRCDR    A +1.89   A per line +0.210   (no interaction +0.83)
+double refrain at the end                  ABRABRR      A +2.83   A per line +0.404   (no interaction +1.76)
+triple refrain at the end                  ABRABRRR     A +4.12   A per line +0.515   (no interaction +2.89)
+refrain twice, then verses                 RRABRABR     A -1.29   A per line -0.162   (no interaction -0.97)
+-- AABA (A closes on home, B the bridge, open)
+32-bar AABA                                AABA         A -0.43   A per line -0.106   (no interaction -0.37)
+AABA twice, last A                         AABAABA      A -0.76   A per line -0.109   (no interaction -0.68)
+binary, A closed                           ABAB         A -0.85   A per line -0.214   (no interaction -0.54)
+-- A open, B closes (the answer phrase)
+antecedent-consequent, twice               ABAB         A +0.85   A per line +0.214   (no interaction +0.54)
+with a new third phrase                    ABABCB       A +1.08   A per line +0.179   (no interaction +0.68)
+one period                                 AB           A +0.56   A per line +0.280   (no interaction +0.32)
