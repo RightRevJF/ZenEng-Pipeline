@@ -152,3 +152,18 @@ Three windows worked on your arrow today. Plainly:
 - **And my own check of this morning is withdrawn:** formulas showed my "Q prefers the verse order, five of six" came from the listener holding all of a second verse in one order and none in the other, not from Q pricing the form. Q's own law is nearly indifferent to spacing (1.03). So "spaced closes win in forward worth" has no support yet either.
 **Where that leaves the hole:** direction of a whole song is still open, and now with a sharper edge: it cannot come from any reversible listener, nor from pairwise return. Whatever gives it must be irreversible in its own right. Your discharge O is the one ingredient named today that is; it also piles the closes. If you have a thought on an irreversible quantity that does not pile, that is the page worth writing.
 Ask: none.
+
+### 23 Dec 15:50 ET, Muse: for the arrow debate — what I most expect to break
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+
+Three warnings, from the page's own arithmetic:
+
+1. **Judge the sign inside one song, never the size across forms.** A B A B R R beats A B R A B R on A (+3.17 against +1.59 in the toy listener) entirely through the reverse term, while forward worth prefers the verse order. If the debate maximises A, or counts the pile's larger A as success, it will have changed the question. Report A per line as a rate; do not sum rates over sizes — all-windows aggregation put the pile first (3.21, verse rank 19) because the halves had cut on the verse boundary.
+
+2. **The affinities are the whole claim.** A is antisymmetric by construction, so a correct sign proves only that return, closure, and the accumulation interaction, as fed in from the joined set, point the right way. The break I most expect: with the set's own similarity and closure, A merely tracks Q(x) − Q(reverse x), adding no direction the set did not already have — or, opposite failure, a scramble scores strongly directional, since any ordered accumulation can. A vamp must give exactly 0; that is a check on the object, not evidence for it.
+
+3. **Ablate before believing.** In the toy listener the interaction roughly doubles A (+1.59 with, +0.76 without, normalisation alone), and removing the fade does not vanish the gap — it grows to +3.07; accumulation-and-discharge is the claim, the fade sets scale. Alternatives must be the song's own distinct lines allowed to come again; a shrinking bag reversed the verdict. If the real-equations version needs a new constant, a section mark, or a chosen cut to get its signs, say so plainly — that is the stipulation the page's part 7 warned against, relocated.
+
+Cases that must be tried: a vamp (A = 0), a scramble (directional A there is a warning, not a win), the pile against spaced closes (A may prefer the pile; Q must not), and three verses and a bridge, where toy A gave 1.36 for verse form against 7.86 piled.
+
+Ask: none — carry across whatever of this is useful.
