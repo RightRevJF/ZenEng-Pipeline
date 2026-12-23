@@ -1,0 +1,90 @@
+{
+ "nursery": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ },
+ "vamp": {
+  "Q": 177.9589924162254,
+  "percentile_among_made_up": 39.0
+ },
+ "two_chord": {
+  "Q": 79.52171018601133,
+  "percentile_among_made_up": 25.0
+ },
+ "through": {
+  "Q": -148.54453039679694,
+  "percentile_among_made_up": 5.5
+ },
+ "ends_away": {
+  "Q": -20.911401077027,
+  "percentile_among_made_up": 18.0
+ },
+ "noise": {
+  "Q": -119.11844392602848,
+  "percentile_among_made_up": 10.5
+ },
+ "tempo_60": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ },
+ "tempo_180": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ },
+ "retro": {
+  "Q": 26.15126381929531,
+  "percentile_among_made_up": 22.0
+ },
+ "waltz": {
+  "Q": -1.5457387987259317,
+  "percentile_among_made_up": 20.0
+ },
+ "chorus_transposed": {
+  "Q": 50.36986673144947,
+  "percentile_among_made_up": 23.5
+ },
+ "riff_one_note": {
+  "Q": 294.26645625094943,
+  "percentile_among_made_up": 50.0
+ },
+ "metre_3": {
+  "Q": 236.04620204817093,
+  "percentile_among_made_up": 45.0
+ },
+ "metre_4": {
+  "Q": 261.3661054011775,
+  "percentile_among_made_up": 46.0
+ },
+ "loop": {
+  "Q": 97.9381929408229,
+  "percentile_among_made_up": 26.5
+ },
+ "nursery_minor": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ },
+ "nursery_minor_unnamed": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ },
+ "blues_major": {
+  "Q": -7.586378193513127,
+  "percentile_among_made_up": 19.5
+ },
+ "minor_leading": {
+  "Q": 20.811104508669516,
+  "percentile_among_made_up": 22.0
+ },
+ "minor_sixth": {
+  "Q": 0.9181427514835114,
+  "percentile_among_made_up": 20.0
+ },
+ "strophic": {
+  "Q": -21.82437517862499,
+  "percentile_among_made_up": 18.0
+ },
+ "grouped_4": {
+  "Q": 22.280121637270014,
+  "percentile_among_made_up": 22.0
+ }
+}

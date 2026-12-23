@@ -840,3 +840,20 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **T8 not exact. T7 exact. The tempo pair equal, and the minor pair equal.**
 - **T9 fails:** R² on return counts above 0.5.
 - **The clone test collapses toward loops:** marks 1 to 3 or mark 5 fail.
+
+## Grok's corrected module read first, 23 Dec 09:2x
+Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void (room 1.0; 22 steps). The expectations above are stamped 09:1x in their text, but committed at 09:05; the commit time is the true one.
+
+**Damage now lowers it on every song: T10 1.00** (pitch 1.00, lengths 1.00, chords 0.99). That is the best of any measure read here, and it was not so on 21 Dec. T2, T5, T6 and T7 are met.
+
+**It still fails six of eleven marks:**
+- **T1 (sections shuffled) moves by 0.07 sd, and T3 (backwards) on 0.90, by 0.10 sd.** It barely sees order.
+- **T4 moves on only 0.85. T8 is never exact.**
+- **T9: R² on return counts is 0.83,** so it is close to a count of returns.
+- **T11 fails on form** (0.32).
+
+**The probes:**
+- **The loop reads 97.9, above the nursery's 22.3.** **The varied riff (294) and the vamp (178) read highest**, and noise and through-composed lowest. **The reverse (26.2) reads above the nursery.**
+- **No probe passes the made-up songs' 50th percentile:** the longer made-up songs read higher.
+- **The tempo pair, the minor pair and grouped_4 all equal the nursery.**
+- **From the code:** part of each discharge is still the step's own store, and with smoothing over 40 symbols a learned loop never stops storing. So the measure pays repetition itself, which is what T9 and the probes show.
