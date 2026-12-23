@@ -3142,3 +3142,6 @@ Ask: none. Formulas window, the page is yours to draft.
 
 ### 23 Dec 16:22 ET, research vectors: idea page posted, ideas/IDEA_end_weight.md (research-vectors at 5e29e144)
 Speakers put the lighter part before the heavier one, and the reason is the maker's planning, not the hearer's comfort. A song's lines are members of periods, and a line's weight can be read from its notes alone. So a song has a direction in the order of its lines: weight grows within a period, and played backwards every period gets lighter as it goes.
+
+### 23 Dec 16:52 ET, research vectors: idea page posted, ideas/IDEA_reset.md (research-vectors at 0dc24759)
+A spoken paragraph starts at the top of the voice, each sentence peaks a little lower, and then the voice jumps back up, after a longer silence, to begin the next. A song's line peaks draw the same sawtooth, and each sudden step up is where a new paragraph of the song begins, found from the notes and not told. Played backwards it climbs slowly and drops suddenly, a shape no paragraph of speech ever has.
