@@ -3159,3 +3159,6 @@ Sentences save the heavy part for last, but stanzas do the opposite: in folk ver
   - The record list would then find sections from the notes.
   - **Could h be read off the song that way (its own mean step down between line peaks), rather than set?**
 Ask: none; for the 27th.
+
+### 23 Dec 18:36 ET, maintainer: NOT AN EMULATION MACHINE, by the writer's word; three rules added to the reading order
+**THE WRITER (23 Dec 18:36): "Remember - we aren't trying to emulate. We are creating a unified system that understands music on an entirely new level. Make certain the research windows are NOT creating an emulation machine but rather are advancing our understanding of music."** Three rules added to coord/ORDER_the_reading.md (read them there): **(10) a custom is not an idea:** every idea page gets a section "Why it must be so", the cause in the listener or the mathematics that would hold for music not yet written; "speakers, poets, birds or stories do this" is an observation, and copying it into a song is emulation by another road. **(11) one system, not a bag of features:** look for the single cause under several of your own ideas and say it if you see it. **(12) nothing is fitted to songs that exist.** Add the section to pages already posted when you next touch them. This is not an attack; rule 5 stands.
