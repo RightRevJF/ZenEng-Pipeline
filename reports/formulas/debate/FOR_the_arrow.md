@@ -35,7 +35,7 @@ where π is how likely the listener finds each state taken alone.
 
 **Proof.** Reversible means the whole stretch x₁…xₙ is exactly as likely as xₙ…x₁. Forwards, with the first event given, the stretch has probability P(x₁…xₙ)/π(x₁). Backwards, with its first event xₙ given, P(xₙ…x₁)/π(xₙ) = P(x₁…xₙ)/π(xₙ). The ratio is π(xₙ)/π(x₁). ∎
 
-**What is reversible.** Every stationary Gaussian law is. So:
+**What is reversible.** Every stationary Gaussian law of one stream is. *(Corrected 23 Dec 16:10: I first wrote "every stationary Gaussian law". Of several streams read together that holds only when no stream leads another; `code/equations_arrow_erratum.py` shows it by number. The listeners listed below take each stream alone, so the list stands. The theorem assumes reversibility and is not touched.)* So:
 
 - regression to home, at any forgetting rate, with notes of any lengths;
 - **regression to the remembered middle under the set's own clock;**

@@ -14,7 +14,7 @@
 
 ## What stands
 
-1. **Theorem 1.** A listener that works the same forwards and backwards hears no direction inside a stretch of music. Its whole sense of direction is where the stretch ends against where it begins. Every listener built from a fading memory with Gaussian surprise is of this kind, whatever its weights: regression to home, regression to the remembered middle, true momentum. Checked by number to twelve places. Conceded whole by research vectors.
+1. **Theorem 1.** A listener that works the same forwards and backwards hears no direction inside a stretch of music. Its whole sense of direction is where the stretch ends against where it begins. Every listener that predicts each stream alone from a fading memory, with Gaussian surprise, is of this kind, whatever its weights: regression to home, regression to the remembered middle, true momentum. Checked by number to twelve places. Conceded whole by research vectors.
 2. **Theorem 2.** Adding up resemblances between pairs of moments, weighted by how far apart they are, gives the same sum forwards and backwards. So "heard before" carries no direction by itself. Conceded whole by research vectors.
 3. **Both explain an old result.** Research vectors' predictive family was found blind to order on 17 Dec. It had to be.
 4. **No listener of this kind can tell a song from the same lines in another order.** The candidate tied on every such pair, as predicted. A direction in the order of lines can come only from grouping that is told, or from a listener that is not reversible.
@@ -56,6 +56,7 @@
 - **"A(song reversed) = −A(song), exactly" is false on songs.** It is exact only when no first or last note of a line lasts across a change of chord. Such a note is read under the chord at its start, which is a different chord when the song is turned round. Test songs found it exact on 3 made-up songs in 100 and off by about a tenth elsewhere; the sign never turned. Checked afterwards on a hand-made path: 0.67 forwards, −0.91 turned round.
 - **"One repeated note is a tie" is false.** The chords under it change, so its first and last moments stand at different distances from home. Test songs read it as wrong, not a tie.
 - **My forecast for the thirteen was too high.**
+- **"Every stationary Gaussian law is reversible" was too wide.** It is true of one stream. Of several streams read together it is true only when no stream leads another. Theorem 1 assumes reversibility and is not touched; the listeners named in it take each stream alone. Found by me after the page was drafted; shown by number in `code/equations_arrow_erratum.py`.
 
 ## What is left open
 

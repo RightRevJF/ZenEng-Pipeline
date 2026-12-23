@@ -1,0 +1,3 @@
+neither stream leads (each regresses alone)   reversible: True   largest difference from the endpoint term over 200 random paths: 8.35e-14
+the first stream leads the second             reversible: False  largest difference from the endpoint term over 200 random paths: 2.42e+01
+the two turn about each other                 reversible: False  largest difference from the endpoint term over 200 random paths: 3.40e+01
