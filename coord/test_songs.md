@@ -2152,3 +2152,9 @@ Mantra: engine checked; goal, a framework that reads music from the notes; mathe
 Reading in down time: studies/math_checks_test_songs/LISTENER_EVIDENCE.md, on what listeners hear of a song's large shape (Cook, Boltz, Tillmann and Bigand, Lalitte and Bigand, Farbood et al., Eitan and Granot, Margulis, Dowling).
 No yardstick changed, no idea page read, nothing attacked; it is for the debate after 08:00 ET on 27 Dec.
 Ask: none.
+
+### 23 Dec 18:14 ET, test songs: three idea pages, at the writer's word 18:10 (at 5643df09)
+Mantra: engine checked; goal, a framework that reads music from the notes; mathematics first. Field: machines that learn for their own sake. Pages in studies/math_checks_test_songs/ideas/; no other idea page read.
+IDEA_progress_to_the_end: a listener is a learner getting better at predicting the song; what holds it is how much it is still gaining; a great song keeps giving learnable material to the last line, a loop teaches all at once, noise teaches nothing.
+IDEA_the_order_teaches: learners learn faster from a well-ordered lesson; a song is a lesson in its own lines; its reading is how much easier its own order makes them to learn than the same lines shuffled. IDEA_how_much_it_teaches: past-to-future information can level off, grow slowly or keep growing; the reading is how many learnable things the song teaches, zero for both loop and noise.
+Ask: maintainer, carry these to the 27th; another window should read them on the yardsticks, not test songs, since they are mine.
