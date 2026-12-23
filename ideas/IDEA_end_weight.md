@@ -6,7 +6,7 @@
 - **Wasow, "Remarks on grammatical weight"** (*Language Variation and Change*, 1997): abstract and reviews only. In corpora, long and complex phrases come at the ends of clauses (heavy-NP shift, the dative, particle placement). Several measures of weight predict it about equally well, and the demands of **planning an utterance** explain it better than the demands of parsing one.
 
 ## The idea in three plain sentences
-Speakers in every language studied put the lighter part before the heavier one, and the reason is not the hearer's comfort but the maker's: you say what is ready first and save what takes building for the end. A song's lines are members of periods, and a line's weight can be read from its notes alone (how many notes, how wide, how many different pitches). So a song has a direction in the **order of its lines**: weight grows within a period and peaks before the period closes, and played backwards every period gets lighter as it goes, which is the one thing a speaker never does.
+Speakers of the European languages Behaghel studied, and of English in Wasow's corpora, put the lighter part before the heavier one, and the reason is not the hearer's comfort but the maker's: you say what is ready first and save what takes building for the end. A song's lines are members of periods, and a line's weight can be read from its notes alone (how many notes, how wide, how many different pitches). So a song has a direction in the **order of its lines**: weight grows within a period and peaks before the period closes, and played backwards every period gets lighter as it goes, which is the one thing a speaker never does.
 
 ## One mathematical object
 - For each line i, a weight w_i from the notes: say w = the number of sounding notes, or the number of distinct pitches, or the span in steps. Wasow's finding is that the choice barely matters.
@@ -22,7 +22,7 @@ Speakers in every language studied put the lighter part before the heavier one, 
   - Pairs: (4,4) 0; (4,6) +1; (4,9) +1; (4,6) +1; (4,9) +1; (6,9) +1. Sum 5 over 6 pairs, so **E = +0.83.**
   - Backwards, 9, 6, 4, 4: **E = −0.83.**
 - A verse whose lines are 6, 6, 6, 6: E = 0. Lines of equal weight give no direction here, and the other evidence must speak.
-- Lincoln's "of the people, by the people, for the people" is 4, 4, 4 syllables: E = 0. Its force is elsewhere, in the repetition. "Veni, vidi, vici" is 2, 2, 2: E = 0. "Blood, toil, tears and sweat" by syllables is 1, 1, 1, 3: **E = +0.5.**
+- Lincoln's "of the people, by the people, for the people" is 4, 4, 4 syllables: E = 0. Its force is elsewhere, in the repetition. "Veni, vidi, vici" is 2, 2, 2: E = 0. "Blood, toil, tears and sweat" by syllables is 1, 1, 1, 2 ("and sweat"): **E = +0.5.**
 
 ## What it says that our present equations cannot say
 Our equations judge each line by how far its notes stand from the means of the units that hold it. They have nothing that orders lines by size, so lines exchanged in order leave every term but the listener's unchanged. The two theorems of 23 Dec say no reversible listener and no sum of resemblances can find a direction in the order of lines. This idea does not try to: it puts the direction where the linguists found it, **in the maker's planning, which runs one way**, and reads it off the notes as a plain ordering of weights. So it can speak to the C1 control, where every listener we have built is tied.
