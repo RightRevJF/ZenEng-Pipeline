@@ -874,3 +874,4 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - So section breaks must come from the printed repeats and double bars by a rule written first. Repeats are sung as printed, which this bed allows, unlike the first batch.
 
 **The blinding condition carries over as it stands:** anonymous records, and tunes any window could name flagged before the run and printed with and without.
+- **23 Dec 12:1x:** the noon briefing has been given (the maintainer, 12:03). ChatGPT's section-order experiment was filed and answered by the maintainer. Nothing new for test songs. Dated save.
