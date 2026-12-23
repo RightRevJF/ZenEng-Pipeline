@@ -1,0 +1,15 @@
+65  A -0.150  A(backwards) +0.148  Q LOWER backwards  lines ending nearer home 0.30
+67  A +0.011  A(backwards) +0.048  Q LOWER backwards  lines ending nearer home 0.50
+69  A -0.147  A(backwards) +0.147  Q LOWER backwards  lines ending nearer home 0.47
+70  A +0.103  A(backwards) -0.103  Q LOWER backwards  lines ending nearer home 0.52
+71  A +0.026  A(backwards) -0.026  Q LOWER backwards  lines ending nearer home 0.50
+72  A -0.086  A(backwards) +0.102  Q HIGHER backwards  lines ending nearer home 0.40
+73  A +0.169  A(backwards) -0.169  Q LOWER backwards  lines ending nearer home 0.51
+74  A +0.089  A(backwards) -0.070  Q LOWER backwards  lines ending nearer home 0.51
+75  A +0.078  A(backwards) -0.078  Q HIGHER backwards  lines ending nearer home 0.45
+76  A +0.102  A(backwards) -0.102  Q HIGHER backwards  lines ending nearer home 0.60
+77  A -0.097  A(backwards) +0.094  Q HIGHER backwards  lines ending nearer home 0.31
+78  A +0.143  A(backwards) -0.143  Q LOWER backwards  lines ending nearer home 0.58
+79  A -0.033  A(backwards) +0.033  Q HIGHER backwards  lines ending nearer home 0.55
+A positive on 8 of 13
+of the 5 songs Q reads higher backwards, A positive on 2
