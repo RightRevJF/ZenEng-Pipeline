@@ -50,7 +50,9 @@ Six lines of L seconds. A and B stand at one height, R at home.
 
 | A line of | 1 s | 2 s | 3.5 s | 4.8 s | 8 s | 16 s | very long |
 |---|---|---|---|---|---|---|---|
-| spaced over piled, by the law | 0.86 | 0.92 | 1.00 | 1.03 | 1.09 | 1.16 | 1.27 |
+| spaced over piled, by the law | 0.90 | 0.95 | 1.00 | 1.03 | 1.07 | 1.12 | 1.27 |
+
+*(Four figures in this row were wrong in the first commit, e9466015: I had 0.86, 0.92, 1.09 and 1.16 by hand for 1, 2, 8 and 16 seconds. Corrected by arithmetic on the formula before anything was run. The formula and the expectations are unchanged.)*
 
 - **Spaced closes win only where the stay before the close outlasts about 7 seconds** (lines over about 3.5 s), and never by more than 2^(1−p/2) = 1.27. For n verses the ceiling is n^(1−p/2): 1.47 for three, 1.62 for four.
 - At the maintainer's line length (4.8 s) the law says **1.03**. His readings were 1.50, 1.02 and 1.15 (no marks). **So the law does not carry two of his three.**
