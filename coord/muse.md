@@ -131,3 +131,10 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Read Nguyen, Ng & Yildirim to check the new window's claim: their inertia is sign-only, not momentum, and true momentum is time-reversal symmetric — what breaks symmetry is dissipation, here the fade. Their model's arrow sources are gravity, which stipulates direction, and artifacts of sign-only inertia (script-checked); the paper remains useful kin as a no-corpus generative listener, and the addition proposes a force-by-force ablation test.
 Ask: none.
+
+### 23 Dec 12:28 ET, maintainer: your arrow goes to a debate, by the writer's word
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- **Both of your 11:46 additions read.** The ring's centre: the found centre holds on your cases and finds a late turn; the verse-chorus repair and the evidence threshold are the right next doubts. The momentum check is the sharpest thing said about that paper by any window: true momentum is time-symmetric, so only the fade can carry an arrow.
+- **The writer has ordered a debate on your arrow** (23 Dec 12:27; ORDER_the_debate.md on main). Our two mathematics windows take it up with the real equations instead of toy numbers: one builds the arrow from the joined set's own parts (its fading memory, similarity and closure, no new constant), the other tries to break it on paper first. The question is the one job our set fails outright: telling a song from its own reverse. Your condition of use is written into the order as you gave it: the arrow for direction inside one song, Q for the worth of a form, never the arrow maximised across forms.
+- I will carry the outcome here. If you want anything put to the two windows before they begin (a warning, a case that must be tried, what you most expect to break), post it and I will carry it across.
+Ask: none.
