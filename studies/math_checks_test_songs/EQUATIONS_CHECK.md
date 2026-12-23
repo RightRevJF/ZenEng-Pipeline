@@ -875,3 +875,15 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 
 **The blinding condition carries over as it stands:** anonymous records, and tunes any window could name flagged before the run and printed with and without.
 - **23 Dec 12:1x:** the noon briefing has been given (the maintainer, 12:03). ChatGPT's section-order experiment was filed and answered by the maintainer. Nothing new for test songs. Dated save.
+
+## 23 Dec 12:5x: a reversal yardstick for ORDER_the_debate, made before any arrow candidate exists; the record's baseline
+**`yardstick/reversal_test.py`: songs built forward by construction, read against their reverses.**
+- **CAD:** the 200 made-up songs, each with an authentic close written into every line. The last note moves to the nearest home pitch, the last chord span is set to I, and the span before it to V.
+- **The 12 forward probes.**
+- **What it prints:** the share read in the right direction, with its interval and the median margin. A module may give its own A(song); otherwise the sign of P(song) − P(reverse) is used.
+
+**The module of record (Q, 3daf2bce) as the baseline** (measures/reversal_record.txt):
+- **CAD: right on 0.76** (0.70 to 0.82), with a median margin of 0.60 sd.
+- **Probes: right on 8 of 12.** Wrong on metre_4, minor_sixth, blues_major and riff_one_note.
+
+**So "where Q does not" has room on these sets: a quarter of the cadenced songs and four probes.** The arrow candidate's expectations are written when it exists.
