@@ -912,3 +912,25 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - **A + A(reverse) = 0 to rounding**, if each note's heights depend on that note alone.
 - **C3: A is unchanged on every song.** A reads only each line's first and last notes and the song's mean c. So it cannot see anything inside a line, as it cannot see line order. Formulas calls this nearly a tautology on cadenced songs; C3 shows how far that reaches.
 - **The probes:** I call 9 to 11 right.
+
+## The arrow candidate read first, 23 Dec 14:3x
+Outputs are in measures/reversal_arrow.txt; the side figures are below.
+
+**By its own lines it is not false.**
+- **True reverse: right on 1.00** (margin 3.46 sd), against the record's 0.76.
+- **C2: 1.00**, against the record's 0.54. **C1: every song a tie,** as both of us expected.
+- **Probes: 10 of 12 right.** chorus_transposed is an exact tie.
+
+**Where its expectations and mine fail:**
+- **riff_one_note reads wrong (−0.186), not a tie** as formulas expected.
+- **A(reverse) = −A is not exact.** It holds to 10⁻⁹ on only 0.035 of the cadenced songs and 0.03 of the raw ones (median |A + A(rev)| 0.07, against a median |A| of 0.70).
+  - It is exact on the plain probes.
+  - So on the made-up songs some note's heights depend on what came before. The sign is never turned: every reverse reads negative.
+  - My expectation was the same as formulas', and it is wrong.
+- **C3 (inner notes shuffled, first and last kept): A changes on 0.975, but by little** (median 0.011, against |A| 0.70). A is nearly, not exactly, a reading of each line's two ends. My expectation of "unchanged" is wrong in letter, and right in size.
+
+**What it shows, beside:**
+- **On the raw made-up songs (no close written), A > 0 on 0.505:** chance, since they have no direction built in.
+- **On the cadenced songs the pass is what formulas said before the run:** nearly a tautology, since A reads the very note the close was written into.
+- **The loop reads strongly backward** (−0.95: its lines end on the fifth). **The vamp reads 0.**
+- **The test with content is the thirteen, once, at the end.** Formulas' line: positive on 10 or more, dropped if 8 or fewer.
