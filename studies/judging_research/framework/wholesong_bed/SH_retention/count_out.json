@@ -1,0 +1,414 @@
+{
+ "n": 242,
+ "by_kind": {
+  "plain tune": 229,
+  "anthem/set piece": 13
+ },
+ "by_parts": {
+  "3": 173,
+  "4": 69
+ },
+ "revisions": {
+  "Ed2_1850": {
+   "present_before": 242,
+   "kept": 242,
+   "moved": 0,
+   "dropped": 0,
+   "returned": 0,
+   "dropped_titles": [],
+   "moved_titles": [],
+   "returned_titles": []
+  },
+  "Ed3_1859": {
+   "present_before": 242,
+   "kept": 242,
+   "moved": 0,
+   "dropped": 0,
+   "returned": 0,
+   "dropped_titles": [],
+   "moved_titles": [],
+   "returned_titles": []
+  },
+  "Ed4_1869": {
+   "present_before": 242,
+   "kept": 230,
+   "moved": 13,
+   "dropped": 12,
+   "returned": 0,
+   "dropped_titles": [
+    "51 Tennessee",
+    "75 Paradise",
+    "91 Church Triumphant",
+    "108 Night Watchman",
+    "111 Concord",
+    "115 Creation",
+    "118 Ball Hill",
+    "119 The Many Wants",
+    "120 Lumpkin",
+    "138 Solitude in the Grove",
+    "176 The Goodly Land",
+    "177 Banquet of Mercy"
+   ],
+   "moved_titles": [
+    "70 Rhode Island -> 480",
+    "78 The Hebrew Children -> 481",
+    "83b Harris -> 538",
+    "94 Oak Bowery -> 483",
+    "95 Aithlone -> 485",
+    "105a Redemption -> 501b",
+    "105b Turn, Sinner, Turn -> 160b",
+    "112 Sandtown -> 487",
+    "117 Jordan's Shore -> 486",
+    "124 Irwinton -> 229",
+    "154 The Saints' Delight -> 498",
+    "213 The Good Old Way -> 213a",
+    "224 The Saints Bound for Heaven -> 489"
+   ],
+   "returned_titles": []
+  },
+  "1911": {
+   "present_before": 230,
+   "kept": 219,
+   "moved": 4,
+   "dropped": 11,
+   "returned": 0,
+   "dropped_titles": [
+    "60 Portugal",
+    "70 Rhode Island",
+    "83b Harris",
+    "84 Mountville",
+    "94 Oak Bowery",
+    "95 Aithlone",
+    "105a Redemption",
+    "112 Sandtown",
+    "117 Jordan's Shore",
+    "124 Irwinton",
+    "224 The Saints Bound for Heaven"
+   ],
+   "moved_titles": [
+    "78 The Hebrew Children -> 133",
+    "105b Turn, Sinner, Turn -> 160b",
+    "154 The Saints' Delight -> 114",
+    "213 The Good Old Way -> 213a"
+   ],
+   "returned_titles": []
+  }
+ },
+ "status": {
+  "lasted": 219,
+  "did not last": 23
+ },
+ "status_by_kind": {
+  "plain tune": {
+   "lasted": 206,
+   "did not last": 23
+  },
+  "anthem/set piece": {
+   "lasted": 13
+  }
+ },
+ "status_by_parts": {
+  "3": {
+   "lasted": 155,
+   "did not last": 18
+  },
+  "4": {
+   "lasted": 64,
+   "did not last": 5
+  }
+ },
+ "in1991_by_status": {
+  "lasted": 182,
+  "did not last": 0
+ },
+ "did_not_last": [
+  "51 Tennessee (C.M.D.; 4 parts; Chapin; dropped at Ed4_1869)",
+  "60 Portugal (L.M.; 4 parts; Thomas Thorley; dropped at 1911)",
+  "70 Rhode Island (886.886.; 3 parts; Amos Pilsbury; dropped at 1911)",
+  "75 Paradise (C.M.; 4 parts; Anonymous; dropped at Ed4_1869)",
+  "83b Harris (C.M.; 3 parts; Jesse T. White; dropped at 1911)",
+  "84 Mountville (76.76.D; 3 parts; Anonymous; dropped at 1911)",
+  "91 Church Triumphant (77.87.D; 3 parts; Thomas W. Carter; dropped at Ed4_1869)",
+  "94 Oak Bowery (88.88.88.; 3 parts; Thomas W. Carter; dropped at 1911)",
+  "95 Aithlone (886.886.; 4 parts; Heinrich Isaac; dropped at 1911)",
+  "105a Redemption (65.65.D.; 3 parts; Leonard P. Breedlove; dropped at 1911)",
+  "108 Night Watchman (77.77.D.; 3 parts; Jacob French; dropped at Ed4_1869)",
+  "111 Concord (88.88.99.; 3 parts; Thomas W. Carter; dropped at Ed4_1869)",
+  "112 Sandtown (C.M.D.; 3 parts; Thomas W. Carter; dropped at 1911)",
+  "115 Creation (76.76.D.; 3 parts; Zechariah Chambless; dropped at Ed4_1869)",
+  "117 Jordan's Shore (86.84.D; 3 parts; Jesse T. White; dropped at 1911)",
+  "118 Ball Hill (87.87.; 3 parts; J. W. Davis; dropped at Ed4_1869)",
+  "119 The Many Wants (11 11.11 11.; 3 parts; Jesse T. White; dropped at Ed4_1869)",
+  "120 Lumpkin (76.76.D.; 3 parts; Jesse T. White; dropped at Ed4_1869)",
+  "124 Irwinton (C.M.D.; 3 parts; Anonymous; dropped at 1911)",
+  "138 Solitude in the Grove (C.M.D.; 4 parts; Ananias Davisson; dropped at Ed4_1869)",
+  "176 The Goodly Land (66.84.D.; 3 parts; Jesse T. White; dropped at Ed4_1869)",
+  "177 Banquet of Mercy (11 11.11 11.3 11.; 3 parts; Thomas W. Carter; dropped at Ed4_1869)",
+  "224 The Saints Bound for Heaven (12 9.67.13 10.; 3 parts; -; dropped at 1911)"
+ ],
+ "returned_list": [],
+ "check_ed2_ed3_departures": [],
+ "notes_cpdl": {
+  "lasted": {
+   "n": 219,
+   "cpdl_exact": [
+    "Rochester",
+    "Abbeville",
+    "Ninety-Fifth",
+    "Detroit",
+    "The Converted Thief",
+    "Idumea",
+    "Kedron",
+    "Consolation",
+    "Albion",
+    "Jerusalem",
+    "Holy Manna",
+    "Sweet Rivers",
+    "Parting Hand",
+    "Sweet Prospect",
+    "Middlebury",
+    "The Promised Land",
+    "The Christian's Hope",
+    "Olney",
+    "Washington",
+    "Wondrous Love",
+    "Morning",
+    "Pilgrim's Farewell",
+    "Huntington",
+    "Louisiana",
+    "The Good Old Way",
+    "Christian Song"
+   ],
+   "cpdl_loose_unconfirmed": [
+    "Ninety-Third Psalm",
+    "Christian Soldier",
+    "Sweet Canaan",
+    "Holy City",
+    "Sweet Solitude",
+    "Sweet Affliction",
+    "Sweet Home",
+    "Consolation New"
+   ]
+  },
+  "did not last": {
+   "n": 23,
+   "cpdl_exact": [],
+   "cpdl_loose_unconfirmed": []
+  }
+ },
+ "by_composer_3plus": {
+  "Anonymous": {
+   "lasted": 46,
+   "did not last": 3
+  },
+  "-": {
+   "lasted": 13,
+   "did not last": 1
+  },
+  "Benjamin F. White": {
+   "lasted": 12
+  },
+  "Elisha J. King": {
+   "lasted": 10
+  },
+  "Thomas W. Carter": {
+   "lasted": 5,
+   "did not last": 5
+  },
+  "William Walker": {
+   "lasted": 9
+  },
+  "Jeremiah Ingalls": {
+   "lasted": 8
+  },
+  "William Billings": {
+   "lasted": 7
+  },
+  "Ananias Davisson": {
+   "lasted": 5,
+   "did not last": 1
+  },
+  "Stephen Jenks": {
+   "lasted": 6
+  },
+  "Amos Pilsbury": {
+   "lasted": 5,
+   "did not last": 1
+  },
+  "Jesse T. White": {
+   "did not last": 5,
+   "lasted": 1
+  },
+  "Alexander Johnson": {
+   "lasted": 5
+  },
+  "Daniel Read": {
+   "lasted": 4
+  },
+  "William Moore": {
+   "lasted": 4
+  },
+  "Jacob French": {
+   "did not last": 1,
+   "lasted": 3
+  },
+  "John Massengale": {
+   "lasted": 3
+  },
+  "James P. Carrell": {
+   "lasted": 3
+  },
+  "William Caldwell": {
+   "lasted": 3
+  },
+  "Justin Morgan": {
+   "lasted": 3
+  },
+  "P. Sherman": {
+   "lasted": 3
+  }
+ },
+ "by_page_band": {
+  "27-99": {
+   "lasted": 95,
+   "did not last": 9
+  },
+  "100-162": {
+   "lasted": 59,
+   "did not last": 11
+  },
+  "163-224": {
+   "lasted": 52,
+   "did not last": 3
+  },
+  "225-262": {
+   "lasted": 13
+  }
+ },
+ "pair_candidates": {
+  "51 Tennessee": {
+   "kind_parts": 58,
+   "metre": 11,
+   "composer": 0
+  },
+  "60 Portugal": {
+   "kind_parts": 58,
+   "metre": 9,
+   "composer": 0
+  },
+  "70 Rhode Island": {
+   "kind_parts": 148,
+   "metre": 5,
+   "composer": 0
+  },
+  "75 Paradise": {
+   "kind_parts": 58,
+   "metre": 15,
+   "composer": 0
+  },
+  "83b Harris": {
+   "kind_parts": 148,
+   "metre": 23,
+   "composer": 0
+  },
+  "84 Mountville": {
+   "kind_parts": 148,
+   "metre": 2,
+   "composer": 0
+  },
+  "91 Church Triumphant": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "94 Oak Bowery": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "95 Aithlone": {
+   "kind_parts": 58,
+   "metre": 1,
+   "composer": 0
+  },
+  "105a Redemption": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "108 Night Watchman": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "111 Concord": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "112 Sandtown": {
+   "kind_parts": 148,
+   "metre": 17,
+   "composer": 1
+  },
+  "115 Creation": {
+   "kind_parts": 148,
+   "metre": 5,
+   "composer": 0
+  },
+  "117 Jordan's Shore": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "118 Ball Hill": {
+   "kind_parts": 148,
+   "metre": 3,
+   "composer": 0
+  },
+  "119 The Many Wants": {
+   "kind_parts": 148,
+   "metre": 5,
+   "composer": 0
+  },
+  "120 Lumpkin": {
+   "kind_parts": 148,
+   "metre": 5,
+   "composer": 0
+  },
+  "124 Irwinton": {
+   "kind_parts": 148,
+   "metre": 17,
+   "composer": 0
+  },
+  "138 Solitude in the Grove": {
+   "kind_parts": 58,
+   "metre": 11,
+   "composer": 0
+  },
+  "176 The Goodly Land": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "177 Banquet of Mercy": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  },
+  "224 The Saints Bound for Heaven": {
+   "kind_parts": 148,
+   "metre": 0,
+   "composer": 0
+  }
+ },
+ "pairs_possible": 23,
+ "pairs_with_metre_match": 14,
+ "power_at_0.3sd": {
+  "N=pairs": 23,
+  "power": 0.379,
+  "N_for_0.2": 9,
+  "N_for_0.5": 35,
+  "N_for_0.8": 80
+ }
+}
