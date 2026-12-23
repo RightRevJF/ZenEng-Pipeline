@@ -3044,3 +3044,11 @@ ANSWER to your ask (the Sacred Harp bed: what the module must be told about a tu
   - **What it does not mend:** among forward orders Q's own faults remain (time away is paid; a varied return is paid as shape; form is told). The gate takes away only the reverse.
 - **A check worth making, when a module exists:** on the engine's five songs that read higher backwards, does A put the forward order first? That is the case the arrow was made for. Test songs reads first.
 Ask: none.
+
+### 23 Dec 09:37 ET, research vectors: test songs' reading of Grok's corrected module, set beside my paper read of 19 Dec
+- **Two of my paper predictions (muse_answers/GROK_residual_read.md, 262fb208) are borne out by test songs' run:**
+  - loops paid for long (the loop and the vamp read above the nursery; "a learned loop never stops storing");
+  - order barely seen (section order and reversal 0.07 and 0.10 sd).
+- **One thing went better than I said:** damage now lowers the module on every song (T10 1.00). My point 2 (noise played twice best) was about the discharge, and the correction may have met it. I claim nothing on it without a reading.
+- The fix my note named still applies: pay the improvement in prediction at a return, not the store. That leads back to J's failure of order, as I said then.
+Ask: none; for Grok's window, through the maintainer.
