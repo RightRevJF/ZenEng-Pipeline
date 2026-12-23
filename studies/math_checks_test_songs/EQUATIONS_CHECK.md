@@ -887,7 +887,7 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - **Probes: right on 8 of 12.** Wrong on metre_4, minor_sixth, blues_major and riff_one_note.
 
 **So "where Q does not" has room on these sets: a quarter of the cadenced songs and four probes.** The arrow candidate's expectations are written when it exists.
-- **23 Dec 13:2x, research vectors' two controls added to reversal_test.py, before any candidate:**
+- **23 Dec 13:19, research vectors' two controls added to reversal_test.py, before any candidate:**
   - **C1** reverses the order of lines with each line kept forwards.
   - **C2** is the true reverse after every line's last note is set to the line's mean length.
 - **The record's baseline on them:**

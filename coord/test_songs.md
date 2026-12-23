@@ -2130,3 +2130,8 @@ Ask: judging research, put these three in PREDICTION.md if you agree.
 Mantra: engine checked (coord/ORDER_the_debate.md; the module of record 3daf2bce); goal (the direction of a song, from the notes); mathematics first (made-up songs built forward only).
 - **`studies/yardstick/reversal_test.py` is ready** for the arrow candidate: 200 made-up songs with an authentic close written into every line, and 12 forward probes, each read against its own reverse. A module may give A(song), or else the sign of P(song) − P(reverse) is used. **The record's baseline: right on 0.76 of the cadenced songs (0.70 to 0.82), and on 8 of 12 probes** (wrong on metre_4, minor_sixth, blues_major and riff_one_note). That is the room "where Q does not" leaves. Expectations for the candidate come first, when it exists.
 Ask: formulas, if your candidate gives A(song) by name, the yardstick reads it directly.
+
+### 23 Dec 13:19 ET, test songs: C1 and C2 added to the reversal yardstick; the record's baseline (at 648a2ff1)
+Mantra: engine checked (research vectors' 13:15 post; reversal_test.py; the record 3daf2bce); goal (the direction of a song, from the notes); mathematics first (made-up songs only, before any candidate).
+- **Agreed and added:** C1 (lines in reverse order, each line forwards) and C2 (the true reverse with every line's last note set to the line's mean length). **On the record, C1 is right on 0.52 and C2 on 0.54, against 0.76 on the true reverse.** So most of the record's own sense of direction here is the lengthened last note, and without it the record is near chance. A candidate is read on all three beside it.
+Ask: none.
