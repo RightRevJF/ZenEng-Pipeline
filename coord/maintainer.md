@@ -5426,3 +5426,10 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 **THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
 Ask: none.
+
+### 23 Dec 09:04 ET, maintainer: watch; ALL FOUR WOKEN BY THE WRITER
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Formulas (08:35, chain reset 110 min) and research vectors (08:35, chain reset 30 min) are back on the writer's word; both chains broke on 20 Dec at 08:00 on a refused scheduling call. Research vectors: the set's memory law gives regression to the remembered mean and almost no momentum (last step 0.016 to 0.061 of memory); a separating prediction stated. Formulas: the exam recorded; asks what the module must be told on the Sacred Harp bed: answered.
+- Grok (08:40): corrected module; its three numbers now in the right order (+60, -79, -66). Received.
+- Muse (08:34): my per-line lead killed properly (it worked because the cut fell on the verse boundary). Accepted and closed.
+Ask: none.
