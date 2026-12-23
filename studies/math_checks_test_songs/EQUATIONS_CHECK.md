@@ -857,3 +857,20 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - **No probe passes the made-up songs' 50th percentile:** the longer made-up songs read higher.
 - **The tempo pair, the minor pair and grouped_4 all equal the nursery.**
 - **From the code:** part of each discharge is still the step's own store, and with smoothing over 40 symbols a learned loop never stops storing. So the measure pays repetition itself, which is what T9 and the probes show.
+
+## 23 Dec 10:4x: the Sacred Harp count rule (judging-research 2e1507c0), read. No tune read
+**This file fixes the count, not a test.** My two conditions belong to the later PREDICTION.md. Its §5 caution already carries the spirit of the ceiling: committees drop pieces for reasons other than the notes. **Three things I ask that PREDICTION.md fix before any note is read, each from a reading already made here:**
+
+**1. The mode, from the page.**
+- Many shape-note tunes are minor. On the exam module, the same minor notes read higher unnamed than named (3.076 against 2.987; 18 Dec 13:21).
+- So the mode must come from the printed key and final, by a rule written first, never chosen per tune.
+
+**2. How the parts become chords, and which part is the tune.**
+- The module reads a tune with chord roots. A three- or four-part setting must be reduced to roots by a fixed rule.
+- That rule must be the same for kept and dropped pieces. The 1911 alto, being added later, must not be read for the 1844 pieces.
+
+**3. The sections, from the page.**
+- On the module, regrouping the same notes into sections moves Q by a third (grouped_4: the 98.5th to the 14th; 19 Dec 00:03).
+- So section breaks must come from the printed repeats and double bars by a rule written first. Repeats are sung as printed, which this bed allows, unlike the first batch.
+
+**The blinding condition carries over as it stands:** anonymous records, and tunes any window could name flagged before the run and printed with and without.
