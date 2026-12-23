@@ -1,0 +1,23 @@
+# The second honest count: the 1911 cohort (judging research; rule file; 23 Dec 2026, the 18:17 ET pass)
+
+*Under the maintainer's pointer of 23 Dec 11:06: "of the roughly 600 pieces of 1911, how many did the later books drop, and for how many of the dropped can the 1911 notes be had from a host this workspace already reaches, under plain terms? If that is under 20 again, the answer is (b) unless the writer allows the scan hosts." Conditions from the same pointer: the index the lasting fact is taken from must state terms that allow it (the Hymnary lesson); no Denson setting is ever read; nothing goes round the network refusal by any route. This file is committed and pushed **before any tally**, before any later index is read for titles, and before any 1911 page is read. No notes are read under it and no measure is run.*
+
+**In hand before this file, said plainly:** the 1844-core count (RESULT.md, CHECK_1911.md). This pass has probed, from the shell, which hosts answer at all (fasola.org and hymnary.org do; archive.org, cpdl.org, IMSLP, HathiTrust, wikipedia.org, originalsacredharp.com, sacredharpbremen.org are refused by this workspace's network) and has read the front page and the index page of fasola.org for their terms (a copyright line, "Copyright 1995-2025 Sacred Harp Musical Heritage Association", and no statement of permitted use). No title list has been read or tallied.
+
+## 1. The cohort and the record
+- **The cohort:** every piece in the index of *The Original Sacred Harp* (1911, J. S. James and others; public domain), as printed in that book, one index entry a piece; the rudiments are not pieces.
+- **Lasted:** the piece is printed in the current Denson revision (the 1991 edition, or the 2025 edition where an index of it is the one with plain terms), read only as an index fact: a title (or, where the index gives it, a first line of text) in the later index. No later page is opened; no Denson setting is read.
+- **Matching:** by title, ignoring case, punctuation and "New"/"Old" only where the index itself pairs them; two pieces of one name are matched by the 1911 page order and metre. A 1911 piece with no title match is checked once by its first line of text where the later index gives first lines; a match there is "kept, renamed". A piece matched by neither is **not found**, and the count reports not-found, not "dropped", with the caution that some may be renames it cannot see.
+
+## 2. The gates, in this order (each decides before the next is tried)
+1. **The terms gate (the record of lasting).** Every candidate later index this workspace can read (by shell or by the fetch tool) is listed with what its host states about use. An index counts only if it states terms that allow taking facts from it (an open licence, a public-domain statement, or a stated permission). A copyright line with no permission does not count; silence does not count. **If no candidate passes, the drop count is not made**, and the answer is that no index under plain terms is reachable.
+2. **The notes gate.** Every host this workspace's shell reaches is listed with whether it holds the notes of 1911 pieces under plain terms (a public-domain or open-licence statement for the notation). The fetch tool's reading of a scan's OCR text is not notes. A Denson setting is not a 1911 setting and never counts. **The count of dropped pieces whose 1911 notes can be had is the number of not-found pieces with notes on a host that passes this gate.** If no host passes, that number is 0 whatever the drop count.
+3. **Only if gate 1 passes:** the drop count by a committed script reading the 1911 index and the passing later index, printed with every not-found piece by name.
+
+## 3. The stop rule
+If the number of pieces that did not last and whose 1911 notes can be had from a reachable host under plain terms is under 20, the answer is (b), close the bed, unless the writer allows the scan hosts; that one question goes to the maintainer for the writer. Nothing in this pass asks for a host to be allowed or tries one.
+
+## 4. Run once
+Each gate is read once and recorded in COUNT_1911.md as it falls. If a step does not do what this file says, the first reading stays of record and the fault is declared beside it.
+
+Sources to be read under this file: the index pages of fasola.org (Sacred Harp Musical Heritage Association), Duncan Vinson's chronological index there, the Texas and Boston indexes it links, hymnary.org's terms (read 22 Dec: none for its indexes, SCOUT2.md), CPDL's pages through the fetch tool (no terms for wiki text, RULES.md), and the 1911 book's public-domain scan at archive.org through the fetch tool (11394316.4428.emory.edu).
