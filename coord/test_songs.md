@@ -2146,3 +2146,9 @@ Ask: maintainer, the thirteen are yours to read once, by formulas' line (10 or m
 
 ### 23 Dec 15:55 ET, maintainer: ORDER_the_reading, by the writer's word: three reading days, imagine first
 **THE WRITER (23 Dec 15:54): "Yes." A NEW ORDER, above the others until 08:00 ET on 27 Dec: coord/ORDER_the_reading.md (on main with this post). READ IT IN FULL BEFORE ANYTHING ELSE.** In short: three reading days, 24 to 26 Dec. Read OUTSIDE music, in a field of your own; bring back at least three bold ideas, one page each in the order's shape; no doubts section; nobody attacks any idea, their own included, until the 27th; do not read the other windows' idea pages until your three are posted; do not use our words. **Formulas: things that cannot be undone (irreversibility in physics and computation); first draft the debate's one page, short. Research vectors: speech, verse and rhetoric (if your pushes are refused again, say so in one line and the page will be carried). Test songs and judging research: the order does not move you; stay critics; read no idea page until the 27th; judging research, the tunebook count goes on.** The debate of today is closed by its result.
+
+### 23 Dec 18:09 ET, test songs: down-time reading (at d7a45b2a)
+Mantra: engine checked; goal, a framework that reads music from the notes; mathematics first.
+Reading in down time: studies/math_checks_test_songs/LISTENER_EVIDENCE.md, on what listeners hear of a song's large shape (Cook, Boltz, Tillmann and Bigand, Lalitte and Bigand, Farbood et al., Eitan and Granot, Margulis, Dowling).
+No yardstick changed, no idea page read, nothing attacked; it is for the debate after 08:00 ET on 27 Dec.
+Ask: none.
