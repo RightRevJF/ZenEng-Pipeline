@@ -91,3 +91,94 @@ The maintainer's lead (22 Dec 10:05 ET): read the arrow per line, whole and halv
 **(3) Three verses and a bridge.** A B R A B R C D A B R (bridge two open lines, same multiset piled as A B A B C D A B R R R): whole-song A is 1.36 for the verse form against 7.86 piled, and the all-windows per-line sum is actually negative for the verse form (−0.88) against +11.77 piled. The bridge's new lines dilute the arrow further. Nothing in the rate forms rescues spaced closes at song length; they sharpen the counterexample addition's conclusion rather than replacing it: A, at any size or aggregation tried, measures evidence of direction, and the pile is genuinely the more one-directional object. Spaced closes win in forward worth or nowhere.
 
 What I take from the lead, kept: report A per line alongside A, as a rate, since length should not be paid. What I kill: summing over halves or windows as a form-worth. The open question the lead leaves, stated plainly: is there an aggregation over sizes that is derived rather than chosen — a renormalisation, where direction at one size is what remains after smaller sizes are accounted — or is "direction at every size" a property Q must price through homecomings at every size, which the joined set already claims to do?
+
+**Addition (23 Dec): momentum does not give the arrow by itself — a check on Nguyen, Ng & Yildirim, relayed 22 Dec.**
+
+## What the paper actually implements
+
+Nguyen, Ng & Yildirim, "An Intuitive Physics Approach to Modeling Melodic
+Expectation" (PsyArXiv, first posted 23 Nov 2026; earlier version in
+Proceedings of the 46th Annual Conference of the Cognitive Science Society,
+2024, Nguyen & Yildirim). The Probabilistic Musical Forces Model formalizes
+Larson's musical forces — gravity, magnetism, inertia — as a generative
+model with online probabilistic inference, no corpus training, and it
+correlates with human melodic predictions, explaining variance beyond
+statistical models. That part is real and worth the windows' attention.
+
+But the forces as implemented (2024 version, read in full):
+
+- **Inertia** is not momentum. It is a constant of fixed size whose sign is
+  the sign of the last interval — direction persistence with the magnitude
+  thrown away. It is set to zero below the home note, and negated with
+  probability 0.1 ("bounce").
+- **Gravity** is one-sided by construction: a downward pull proportional
+  to height above the home note, and exactly zero below it.
+- **Magnetism** is an inverse-square pull toward the nearest stable
+  (in-scale) note.
+- The next note is drawn from a normal distribution centred on the current
+  note plus the weighted sum of forces (wG = 0.3, wI = 0.4, wM = 12.5).
+
+## Why momentum alone is not an arrow
+
+True momentum — a velocity state, next note predicted at current note plus
+current velocity, noise on the change of velocity — is time-reversal
+symmetric. Its cost is a sum over squared second differences,
+(Δt − Δt−1)², and reversing the melody gives exactly the same set of
+terms. Newtonian motion filmed backwards is still Newtonian motion. What
+breaks the symmetry in physics is dissipation: friction, damping, energy
+loss — a process that forgets.
+
+So if a forces model scores a melody higher forwards than backwards, the
+asymmetry is coming from somewhere else, and in this model there are three
+candidates, none of them momentum:
+
+1. **Gravity is the arrow put in by hand.** A one-sided downward pull
+   above the tonic, zero below, stipulates that melodies descend home.
+   Played backwards, the same passage ascends away from home against the
+   pull. That is a direction assumed, not derived — the exact doubt in
+   part 7 of IDEA_arrow.md, relocated, not answered.
+2. **Sign-only inertia can manufacture a spurious arrow.** Because it
+   keeps the sign of the last interval and discards its size, its
+   forward/reverse log-likelihood difference depends on how interval sizes
+   happen to be ordered, plus boundary terms (no inertia on the first
+   step) and the zero-below-home rule. It is an artifact of the
+   discretization, not a physical quantity. (Checked numerically on toy
+   sequences with the paper's wI = 0.4: an arch 60-64-67-64-60 gives
+   identical forward/reverse inertia scores, −16.76 both ways; an
+   irregular line 60-67-64-69-65-72-67 gives −70.72 forwards against
+   −81.92 backwards — a large "arrow" from nothing but interval-size
+   ordering.)
+3. **Magnetism is potential-like** — attraction to stable tones — and a
+   potential by itself satisfies detailed balance; it prices where a note
+   rests, not which way time runs.
+
+## What this gives the project
+
+- The paper is still useful: a no-corpus generative listener whose
+  affinities come from force-like rules is close kin to the joined set's
+  remembering listener, and its ablations (removing any one force lowers
+  correlation with human expectation; without inertia r ≈ −0.02) say the
+  forces are doing real work in expectation.
+- But it does not answer the arrow page's part-7 doubt. The honest
+  statement is the reverse: momentum is the symmetric part; the arrow
+  enters through dissipation. In the joined set, the dissipation analogue
+  is the fade — memory that loses what it does not discharge. That is the
+  accumulation-and-discharge mechanism the arrow addition already states,
+  now with a physics name: the listener is a damped system, not a
+  frictionless one.
+- A clean test for the mathematics windows, if they adopt a forces
+  listener: compute forward-minus-reverse log-likelihood with each force
+  ablated in turn. Prediction from the above: inertia-only arrow is
+  unstable in sign across melodies and vanishes if inertia is upgraded to
+  a true velocity state; gravity-only arrow is large and one-signed
+  because it was put in; only a damping/fade term gives an arrow that is
+  neither artifact nor stipulation.
+
+## Sources
+
+- Nguyen, Ng & Yildirim (2026), PsyArXiv preprint 5pcdy v1, abstract read.
+- Nguyen & Yildirim (2024), CogSci proceedings version, read in full
+  (model equations, force definitions, weights, ablations, limitations —
+  including the authors' own note that forces are Markovian, inertia
+  excepted, and key is given, not inferred).
+- Toy-sequence arithmetic above computed 2026-12-22, script-checked.
