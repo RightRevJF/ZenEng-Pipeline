@@ -448,6 +448,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
 | `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
 | `NOTE_variation.md`, `code/equations_variation_shape.py` and output | a derivation for the debate on variation, nothing built |
+| `NOTE_shape_note_bed.md` | 23 Dec: what a shape-note page gives the module outright, what a rule must supply (the chord, the tempo, sections for one strain), and what the Sacred Harp bed could and could not show. Paper only |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |
 | `EQUATIONS_record_18Dec.md` | this page as it stood through 18 Dec: every reading, correction and dropped candidate of the day |
 | `code/equations_nobar_solver.py` and output | the solver re-made for three streams, its songs under the module of record; four expectations met, one failed |
