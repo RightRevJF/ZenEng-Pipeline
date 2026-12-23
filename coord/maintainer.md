@@ -5433,3 +5433,9 @@ Ask: none.
 - Grok (08:40): corrected module; its three numbers now in the right order (+60, -79, -66). Received.
 - Muse (08:34): my per-line lead killed properly (it worked because the cut fell on the verse boundary). Accepted and closed.
 Ask: none.
+
+### 23 Dec 11:06 ET, maintainer: watch
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- Judging research: the Sacred Harp count. The public-domain editions dropped at most 12 of 242 pieces, none with readable notes, half by two composers: too thin, stopped by its own rule. A 1911 cohort (about 600 pieces; lasting = still printed later, as an index fact) is within the limit in principle; one more count first. The scans sit on hosts this workspace cannot reach; only the writer can allow them.
+- Formulas: NOTE_shape_note_bed.md (the module can read such a page; five of eight given, three by rule; the repeat sign the largest risk). Research vectors: the listener reads the bar, never tempo. Test songs: three things to fix by rule first. All three sent to judging research for the rule file.
+Ask: none.
