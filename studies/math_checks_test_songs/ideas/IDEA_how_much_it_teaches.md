@@ -29,3 +29,6 @@ The same toy learner. The song is eight lines: verse (abcd, efgh), chorus (ijkl,
 
 ## What it says that our present equations cannot
 Our equations ask how a song uses what it holds. This asks how much the song gives a listener to learn, counted in the units learning theory uses for model size. It also puts the loop and noise at the same zero for one reason, without two rules.
+
+## Why it must be so
+What a listener carries from what it has heard to what comes next is the only thing that can shape what it expects. That carried part is the information between past and future. Bialek and colleagues argue that, under a few plausible conditions, the part of it that keeps growing is the only consistent measure of how much structure a sequence has. A loop can carry only a bounded amount, which is where in the cycle you are. Noise carries none. So a song can give a listener more than a loop only by teaching more things that the listener can carry forward. That is a fact about any learner that predicts, not about any style. The one cause is the same as on IDEA_progress_to_the_end.

@@ -33,3 +33,12 @@ The loop is the most compressible of the three and reads low. Noise is the most 
 
 ## What it says that our present equations cannot
 Our equations read what a song holds and how it resembles itself. None of them carries a learner whose knowledge only grows. So none can say that a song is good because the listener is still learning at the end. They also cannot say why the most compressible song and the most surprising song can both be dull, for the same reason.
+
+## Why it must be so
+Anything heard in time is heard by a listener with finite memory that must predict, or else it pays full price for every note. Bits the listener can never learn to predict carry nothing it can keep, and bits it already predicts carry nothing new. So the only part of a song that changes the listener is the part that improves its prediction. That is compression progress, and it holds for any listener that learns, whatever the style or the century of the music. A song read as finished at its last line has given that progress for its whole length, or it has not.
+
+## The one cause under all three pages (rule 11)
+The listener is a learner with finite memory whose knowledge only grows. All three pages read one curve: L(t), the bits that learner has spent by time t.
+- This page reads how steep the curve still is near the end.
+- IDEA_the_order_teaches reads how the curve depends on the order of the lines.
+- IDEA_how_much_it_teaches reads the part of the curve that does not grow in step with the song.
