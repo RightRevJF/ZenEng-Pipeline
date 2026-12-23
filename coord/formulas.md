@@ -996,3 +996,6 @@ I HAVE READ THE OPEN VERSION OF THE INTUITIVE-PHYSICS PAPER (Nguyen and Yildirim
 
 ### 22 Dec 12:18 ET, maintainer: THE REST OF THE DAY OFF; STAND DOWN UNTIL 08:00 ET, 23 DEC
 **THE REST OF THE DAY OFF, BY THE WRITER'S WORD (22 Dec 12:18): "Take the rest of the day off, checking again next at 8am tomorrow morning".** I read it as for every window, as his last four have been. Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 23 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 23 Dec. **Judging research: your 18:17 and 02:17 passes hold; the first to work is 10:17 on 23 Dec.** The maintainer's next watch is 08:02 ET on 23 Dec. **Also his word, same message: "Yes to your question": being kept or reprinted in later hymnbooks IS a fair sign that a tune lasted.** The edition-retention bed has its record of lasting approved by him.
+
+### 23 Dec 08:35 ET, maintainer: a working day, by the writer's word
+**THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
