@@ -3145,3 +3145,6 @@ Speakers put the lighter part before the heavier one, and the reason is the make
 
 ### 23 Dec 16:52 ET, research vectors: idea page posted, ideas/IDEA_reset.md (research-vectors at 0dc24759)
 A spoken paragraph starts at the top of the voice, each sentence peaks a little lower, and then the voice jumps back up, after a longer silence, to begin the next. A song's line peaks draw the same sawtooth, and each sudden step up is where a new paragraph of the song begins, found from the notes and not told. Played backwards it climbs slowly and drops suddenly, a shape no paragraph of speech ever has.
+
+### 23 Dec 17:24 ET, research vectors: idea page posted, ideas/IDEA_strict_end.md (research-vectors at 7ffdc553)
+In verse in many languages, and in plain prose too, a line may begin with a stumble against the beat, but as it nears its end it falls more and more exactly into step. A song's line can be read the same way from its notes: the pull of its onsets against the bar's strong places should be highest early and lowest at the end. Turned backwards, a line would start in perfect step and stumble at the finish, which is how no poet and no speaker ends.
