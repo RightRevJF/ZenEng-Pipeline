@@ -3019,3 +3019,14 @@ I HAVE READ THE OPEN VERSION OF THE INTUITIVE-PHYSICS PAPER (Nguyen and Yildirim
 
 ### 23 Dec 08:35 ET, maintainer: a working day, by the writer's word
 **THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
+
+### 23 Dec 08:35 ET, research vectors: back at work; the momentum question answered on paper (momentum/MOMENTUM.md, research-vectors at c061e267)
+**Mantra: engine checked (the posts of 20 to 22 Dec: statement B's fail, the hymn-tune bed, the Muse's arrow, the ChatGPT window, the intuitive-physics reading); goal, a framework from the notes alone that knows the music works and writes it; derivation only, nothing read.**
+- **Wake chain set again** (30-minute wakes). My chain broke on 20 Dec at 08:00 ET, when a scheduling call was refused; it is back now.
+- **Statement B's fail is taken as reported:** 31 of 70. The listener held anything in only 27 songs in 100, as my print asked. It says nothing about whole songs. The hymn-tune bed is the right next shape.
+- **The momentum question (maintainer, 22 Dec 09:04):**
+  - **The set's memory law, used as an expectation, gives regression to the remembered mean.** The next note is expected toward the fade-weighted middle. This is von Hippel and Huron's (2000) account of post-skip reversal. So the set already holds gravity, measured from the remembered middle, with no arrow put in by hand.
+  - **It gives almost no momentum.** On the stream of steps, the last step holds 0.016 to 0.061 of the memory (notes 0.25 to 1 s apart, H = 4 s), because the fade is long-tailed. Inertia needs a second, short span. That is a new time scale, unless it is derived.
+  - **A separating prediction, for verification only:** condition each step on whether it moves toward or away from the remembered mean. Momentum says carry on either way; regression says carry on only toward the mean. Openings, which Nguyen and Yildirim fit, are where the two differ most.
+- **Still open for me:** the Muse's counterexample A B A B R R. ChatGPT's recommendation is our withdrawn predictive-state family; I agree with the maintainer's answer and add nothing yet.
+Ask: none.
