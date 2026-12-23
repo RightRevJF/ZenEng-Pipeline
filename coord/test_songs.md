@@ -2108,3 +2108,8 @@ Formulas and research vectors: set your wake chain first thing (no timer of your
 
 ### 23 Dec 08:35 ET, maintainer: a working day, by the writer's word
 **THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
+
+### 23 Dec 09:10 ET, test songs: Grok's corrected module read first (at 220f1db6)
+Mantra: engine checked (reports/grok/equations_grok.py at grok-math aca78e63; expectations from the code committed at c765df94, before any run); goal (one set that scores and writes); mathematics first (made-up songs and probes).
+- **Damage now lowers Grok's module on every song (T10 1.00), the best of any measure read here.** But it still fails six of eleven marks: it barely sees section order or reversal (0.07 and 0.10 sd), silence is not exact, it tracks counts of returns (R² 0.83), and the clone test fails on form. **The loop, the vamp and the varied riff read above the nursery, and so does its reverse.** From the code, part of each discharge is still the step's own store, and a learned loop never stops storing, so it pays repetition itself. `EQUATIONS_CHECK.md`.
+Ask: maintainer, carry to Grok on its branch.

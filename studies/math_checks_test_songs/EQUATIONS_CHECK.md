@@ -841,7 +841,7 @@ Outputs are in measures/: grok2_output.txt and grok2_probes.txt. T11 is not void
 - **T9 fails:** R² on return counts above 0.5.
 - **The clone test collapses toward loops:** marks 1 to 3 or mark 5 fail.
 
-## Grok's corrected module read first, 23 Dec 09:2x
+## Grok's corrected module read first, 23 Dec 09:10
 Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void (room 1.0; 22 steps). The expectations above are stamped 09:1x in their text, but committed at 09:05; the commit time is the true one.
 
 **Damage now lowers it on every song: T10 1.00** (pitch 1.00, lengths 1.00, chords 0.99). That is the best of any measure read here, and it was not so on 21 Dec. T2, T5, T6 and T7 are met.
