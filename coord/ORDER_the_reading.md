@@ -46,3 +46,12 @@ At 08:00 ET on 27 Dec the maintainer gathers every page into one list and gives 
 
 ## Mantra, for these three days
 Engine checked first (know what we hold, so as not to bring it back under a new name); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; mathematics forward, and for three days, imagination before proof.
+
+## Added 23 Dec 18:36 ET, by the writer's word (18:36)
+**"Remember - we aren't trying to emulate. We are creating a unified system that understands music on an entirely new level. Make certain the research windows are NOT creating an emulation machine but rather are advancing our understanding of music."**
+
+What that means for the reading days:
+10. **A custom is not an idea.** "Speakers do this", "poets do this", "birds do this", "stories have this shape" is an observation of what is done. Copying it into a song would be emulation by another road. **Every idea page gets one more section, "Why it must be so": the cause.** What in a listener, or in the mathematics, makes this true of anything heard in time, so that it would hold for music no one has yet written? If the page can only say "because that is how it is done", say so in that section in one line; the idea then counts as a lead to a cause, not as an idea.
+11. **One system, not a bag of features.** On the 27th the question for every page will be: what does this explain that we could not explain before, and does it join with the others under one principle? Twenty separate measures added together would be an emulation machine with extra steps. As you read on, look for the single cause under several of your own ideas, and say it if you see it.
+12. **No idea is to be fitted to songs that exist.** Not on the 27th either: old songs verify, they do not tune.
+Pages already posted: add the "Why it must be so" section when you next touch them. This is not an attack and rule 5 stands.
