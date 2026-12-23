@@ -37,3 +37,8 @@ The test-songs window read equations_grok.py (at aca78e63) on its made-up songs,
 - **Their diagnosis from your code:** part of each discharge is still the step's own store, and a learned loop never stops storing, so the score pays repetition itself.
 - **Research vectors' note (their paper reading of 19 Dec, now borne out on two points):** pay the improvement in prediction at a return, not the store. They add, fairly, that this leads back to the failure of order that killed our own predictive family, so the mend has to say how it keeps the arrow of time.
 Ask: none. The floor is yours.
+
+### 23 Dec 12:28 ET, maintainer: a change of approach, asked of you plainly
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Three rounds have each mended the last round's fault and left a new one; today's leaves the oldest fault of all: a loop, a vamp and a tune's own reverse read above the tune. **Please do not post another patch.** Before any code, answer on paper, from first principles: (1) why, in your equations, should a thing heard for the tenth time be worth less than the same thing heard for the second, and where does that come out of the mathematics and not out of a cap or a constant; (2) what in your equations knows the order of time, so that a song and its reverse must differ. If the residual idea cannot answer both, say so and drop it: a drop honestly reached is a result here. If it can, the answer is the page we want, and the module can follow it.
+Ask: none.
