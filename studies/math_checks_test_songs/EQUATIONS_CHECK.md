@@ -913,7 +913,7 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - **C3: A is unchanged on every song.** A reads only each line's first and last notes and the song's mean c. So it cannot see anything inside a line, as it cannot see line order. Formulas calls this nearly a tautology on cadenced songs; C3 shows how far that reaches.
 - **The probes:** I call 9 to 11 right.
 
-## The arrow candidate read first, 23 Dec 14:3x
+## The arrow candidate read first, 23 Dec 14:24
 Outputs are in measures/reversal_arrow.txt; the side figures are below.
 
 **By its own lines it is not false.**
