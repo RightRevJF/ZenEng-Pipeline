@@ -1,0 +1,79 @@
+{
+ "uses": "A",
+ "CAD_n": 200,
+ "CAD_right": 1.0,
+ "CAD_wrong": 0.0,
+ "CAD_right_ci95": [
+  0.9999956173067641,
+  1.0000043826932359
+ ],
+ "CAD_median_margin_sd": 3.460571999825506,
+ "controls": {
+  "C1_lines_reversed_notes_kept": {
+   "right": 0.0,
+   "wrong": 0.0,
+   "tie": 1.0
+  },
+  "C2_true_reverse_no_final_lengthening": {
+   "right": 1.0,
+   "wrong": 0.0
+  },
+  "C3_inner_notes_shuffled_first_last_kept": {
+   "unchanged": 0.025,
+   "median_abs_change": 0.011314548847190076
+  },
+  "antisymmetry_max_abs_A_plus_A_reverse": 0.3838549452669143
+ },
+ "probes": {
+  "nursery": {
+   "A": 0.05763688760806916,
+   "right": true
+  },
+  "chorus_transposed": {
+   "A": 0.0,
+   "right": false
+  },
+  "waltz": {
+   "A": 0.0539568345323741,
+   "right": true
+  },
+  "metre_3": {
+   "A": 0.339622641509434,
+   "right": true
+  },
+  "metre_4": {
+   "A": 0.339622641509434,
+   "right": true
+  },
+  "nursery_minor": {
+   "A": 0.05763688760806916,
+   "right": true
+  },
+  "minor_leading": {
+   "A": 0.574712643678161,
+   "right": true
+  },
+  "minor_sixth": {
+   "A": 0.29714285714285715,
+   "right": true
+  },
+  "blues_major": {
+   "A": 0.16470588235294115,
+   "right": true
+  },
+  "strophic": {
+   "A": 0.05763688760806916,
+   "right": true
+  },
+  "grouped_4": {
+   "A": 0.05763688760806916,
+   "right": true
+  },
+  "riff_one_note": {
+   "A": -0.18604651162790695,
+   "right": false
+  }
+ },
+ "probes_right": 10,
+ "probes_n": 12
+}

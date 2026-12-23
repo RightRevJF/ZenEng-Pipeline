@@ -895,3 +895,42 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
   - **C2: right on 0.54** (margin 0.07 sd);
   - against 0.76 on the true reverse.
 - **So most of the record's own sense of direction on these songs is the lengthened last note.** Without it, and with lines merely reordered, it is near chance.
+
+## The arrow candidate (formulas 8b332e9b, `equations_arrow.py`), read first: expectations 23 Dec 14:2x, before any run
+**Read before writing this:** research vectors' AGAINST page (12:45), formulas' FOR paper and post (14:17), and the code.
+- **What A is:** A = the mean over lines of [c(first note) − c(last note)] / (2 c̄), with c the squared heights of the three streams.
+- **P is the record's Q, unchanged.** So path_test.py and the attacks would read the record again; I do not rerun them. The reading is reversal_test.py, plus A on the 22 probes.
+- **Controls read as formulas asked:**
+  - **C1:** the sign of A(song) − A(lines reversed);
+  - **C2:** the sign of A after the lengthening is removed.
+- **One check of mine, added before the run (C3):** every line's inner notes shuffled, its first and last notes kept.
+
+**Theirs:** true reverse right on 0.95 or more; C2 within 0.02 of that; C1 every song a tie; probes 9 or more of 12, with riff_one_note a tie. False if under 0.90, C2 off by more than 0.05, any C1 not a tie, or fewer than 8 probes.
+
+**Mine:**
+- **I agree on the true reverse, C2 and C1:** C1 is a tie by construction, since A is a mean over lines and c̄ a time-mean.
+- **A + A(reverse) = 0 to rounding**, if each note's heights depend on that note alone.
+- **C3: A is unchanged on every song.** A reads only each line's first and last notes and the song's mean c. So it cannot see anything inside a line, as it cannot see line order. Formulas calls this nearly a tautology on cadenced songs; C3 shows how far that reaches.
+- **The probes:** I call 9 to 11 right.
+
+## The arrow candidate read first, 23 Dec 14:24
+Outputs are in measures/reversal_arrow.txt; the side figures are below.
+
+**By its own lines it is not false.**
+- **True reverse: right on 1.00** (margin 3.46 sd), against the record's 0.76.
+- **C2: 1.00**, against the record's 0.54. **C1: every song a tie,** as both of us expected.
+- **Probes: 10 of 12 right.** chorus_transposed is an exact tie.
+
+**Where its expectations and mine fail:**
+- **riff_one_note reads wrong (−0.186), not a tie** as formulas expected.
+- **A(reverse) = −A is not exact.** It holds to 10⁻⁹ on only 0.035 of the cadenced songs and 0.03 of the raw ones (median |A + A(rev)| 0.07, against a median |A| of 0.70).
+  - It is exact on the plain probes.
+  - So on the made-up songs some note's heights depend on what came before. The sign is never turned: every reverse reads negative.
+  - My expectation was the same as formulas', and it is wrong.
+- **C3 (inner notes shuffled, first and last kept): A changes on 0.975, but by little** (median 0.011, against |A| 0.70). A is nearly, not exactly, a reading of each line's two ends. My expectation of "unchanged" is wrong in letter, and right in size.
+
+**What it shows, beside:**
+- **On the raw made-up songs (no close written), A > 0 on 0.505:** chance, since they have no direction built in.
+- **On the cadenced songs the pass is what formulas said before the run:** nearly a tautology, since A reads the very note the close was written into.
+- **The loop reads strongly backward** (−0.95: its lines end on the fifth). **The vamp reads 0.**
+- **The test with content is the thirteen, once, at the end.** Formulas' line: positive on 10 or more, dropped if 8 or fewer.

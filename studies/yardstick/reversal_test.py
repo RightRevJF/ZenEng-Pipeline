@@ -87,8 +87,23 @@ def read(mod, n=200):
     c2 = [(no_final_lengthening(x), PT.backwards(no_final_lengthening(x))) for x in cad]
     controls = {"C1_lines_reversed_notes_kept": share(c1), "C2_true_reverse_no_final_lengthening": share(c2)}
     if A is not None:
-        controls = {"C1_lines_reversed_notes_kept": None, "C2_true_reverse_no_final_lengthening": None,
-                    "note": "with A(song) given, the controls read P(song) - P(control) only if P exists"}
+        # formulas' reading of the controls for an A (23 Dec 14:17): C1 as the sign of A(song) - A(C1 of song);
+        # C2 as the sign of A after the lengthening is removed. C3 (test songs, 23 Dec 14:2x, before the run):
+        # every line's inner notes shuffled, first and last notes kept; is A changed at all?
+        d1 = np.array([A(x) - A(y) for x, y in c1]); a2 = np.array([A(x) for x, _ in c2])
+        rng3 = __import__("random").Random(31)
+        def inner_shuffled(x):
+            y = copy.deepcopy(x)
+            for sec in y["sections"]:
+                for i, ln in enumerate(sec["lines"]):
+                    if len(ln) > 3:
+                        mid = ln[1:-1]; rng3.shuffle(mid); sec["lines"][i] = [ln[0]] + mid + [ln[-1]]
+            return y
+        d3 = np.array([A(x) - A(inner_shuffled(x)) for x in cad])
+        controls = {"C1_lines_reversed_notes_kept": {"right": float(np.mean(d1 > 1e-12)), "wrong": float(np.mean(d1 < -1e-12)), "tie": float(np.mean(abs(d1) <= 1e-12))},
+                    "C2_true_reverse_no_final_lengthening": {"right": float(np.mean(a2 > 1e-12)), "wrong": float(np.mean(a2 < -1e-12))},
+                    "C3_inner_notes_shuffled_first_last_kept": {"unchanged": float(np.mean(abs(d3) <= 1e-9)), "median_abs_change": float(np.median(abs(d3)))},
+                    "antisymmetry_max_abs_A_plus_A_reverse": float(max(abs(A(x) + A(PT.backwards(x))) for x in cad[:50]))}
     p = float(np.mean(right)); se = math.sqrt(max(p * (1 - p), 1e-9) / len(cad))
     out = {"uses": "A" if A is not None else "sign of P(song) - P(reverse)", "CAD_n": len(cad),
            "CAD_right": p, "CAD_wrong": float(np.mean(wrong)), "CAD_right_ci95": [p - 1.96 * se, p + 1.96 * se],
