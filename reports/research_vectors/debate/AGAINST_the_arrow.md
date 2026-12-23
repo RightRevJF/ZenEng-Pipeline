@@ -36,7 +36,7 @@
 ## A5. The condition of use cannot be kept by a writer
 - **A rises with each refrain piled at the end:** 1.59 (A B R A B R), 2.83 (one more R), 4.12 (two more).
 - The Muse's condition is "never maximise A across forms". But choosing among forms is what a writing engine does.
-- As a gate at zero it passes 77 of the 90 orders of the verse's six lines, and the pile among them. Every pass is then ranked by Q, which (formulas, 12:24) is close to indifferent between spaced and piled closes. Its five-of-six preference was the listener's all-or-nothing hold, not the form.
+- As a gate at zero it passes 36 of the 90 orders of the verse's six lines (18 read exactly 0), and the pile is among them. Every pass is then ranked by Q, which (formulas, 12:24) is close to indifferent between spaced and piled closes. Its five-of-six preference was the listener's all-or-nothing hold, not the form.
 - **So in the engine the arrow would admit the pile, and Q would not stop it.**
 
 ## A6. What is chosen, not derived
