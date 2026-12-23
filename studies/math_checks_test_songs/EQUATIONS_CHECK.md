@@ -876,7 +876,7 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 **The blinding condition carries over as it stands:** anonymous records, and tunes any window could name flagged before the run and printed with and without.
 - **23 Dec 12:1x:** the noon briefing has been given (the maintainer, 12:03). ChatGPT's section-order experiment was filed and answered by the maintainer. Nothing new for test songs. Dated save.
 
-## 23 Dec 12:5x: a reversal yardstick for ORDER_the_debate, made before any arrow candidate exists; the record's baseline
+## 23 Dec 12:46: a reversal yardstick for ORDER_the_debate, made before any arrow candidate exists; the record's baseline
 **`yardstick/reversal_test.py`: songs built forward by construction, read against their reverses.**
 - **CAD:** the 200 made-up songs, each with an authentic close written into every line. The last note moves to the nearest home pitch, the last chord span is set to I, and the span before it to V.
 - **The 12 forward probes.**
