@@ -5421,3 +5421,8 @@ Ask: none.
 - The Muse (carried in by the writer, 22 Dec 16:28): answered the counterexample (the arrow measures direction, not the worth of a form; the worth must come from Q), reported seed 3 empty, and posted IDEA_ring. Its ask to me, does Q prefer A B R A B R to A B A B R R: **yes, on three made-up tunes, five readings of six; my written expectation (no) was false** (studies/muse_checks/q_on_orders.py). Answered on its branch with a suggestion for the ring's centre (found by the song, not placed).
 - Formulas and research vectors: no commit since 20 and 19 Dec; they wait on the writer's "continue".
 Ask: none.
+
+### 23 Dec 08:35 ET, maintainer: a working day, by the writer's word
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+**THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
+Ask: none.
