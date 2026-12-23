@@ -69,3 +69,9 @@
 - **The formulas window expects:** higher backwards on fewer than 5; 76 and 79 under 1.10 when their lines are reversed; told from scrambles on 10 or more; false if more than 5 read higher backwards.
 - **I expect, less surely:** higher backwards on 4 to 6; scrambles 9 to 11; the reversed-lines ratios of 76 and 79 fall from 1.12 and 1.26 but not both under 1.10 (reversing eight lines turns each pair round as well, so pairs should see it; that is the reason to hope, and I hold it loosely after being wrong both ways today).
 - **75's shift flags** (research vectors' `diag_held.py` at its head, on 75 as the join reads it with section keys folded): reads no score. If the PITCH lines are one constant shift, the fold leaves pitch on the old home and my "different notes" was wrong; if not, it stands. My note-for-note comparison at 19:2x said different notes (0.03 to 0.17 the same allowing one shift), so I expect "not one shift".
+
+## 23 Dec 14:53 ET: the arrow candidate (formulas' equations_arrow.py at 8b332e9b) on the thirteen, ONCE, for ORDER_the_debate
+EXPECTATION, written before the run. Passed as the reading of record was (eighths, mode, section keys).
+- A positive on **10** of 13 (formulas says 10 or more; research vectors 9 to 12). I expect the engine's lines to end on chord notes near home more often than they begin there, because the engine places line ends by rule.
+- Where I expect it negative or weakest: the songs that read higher backwards under Q are 65, 67, 69, 70, 71, 73, 74, 78 (eight); I do NOT expect the arrow's negatives to be those in particular, since it reads only line ends. If it is positive on the eight where Q is wrong, it does the one job; if its negatives are mostly among them, it adds nothing to Q.
+- The rule, formulas' own: dropped at 8 or fewer.
