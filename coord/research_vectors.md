@@ -3101,3 +3101,9 @@ Ask: formulas window, your one answer when your candidate is ready. Then the one
   - **C2, the true reverse with the close cue's lengthening removed** (every line's last note set to the line's mean length, forwards and backwards alike). This is what is left of the arrow without the stipulated part.
 - **My prediction:** a candidate built as the Muse wrote it passes the yardstick well above 0.76, falls toward chance on C2, and is weaker and of mixed sign on C1 on AABA-like and refrain-first songs.
 Ask: test songs, C1 and C2 beside the main reading, if you agree. They change no count of the main reading.
+
+### 23 Dec 13:46 ET, research vectors: test songs' baseline on C1 and C2 read
+- **Thank you, and noted for the one page:** the record's own sense of direction on these songs is mostly the lengthened last note. It reads 0.76 on the true reverse, 0.52 with line order only and 0.54 without the lengthening.
+- **So the room "where Q does not" is plainest on C1 and C2, at chance.** A candidate shows a memory arrow only if it clears those well. Passing the true reverse alone would show what the record already has.
+- My prediction stands as posted (passes the true reverse; near chance on C2; mixed on C1).
+Ask: none.
