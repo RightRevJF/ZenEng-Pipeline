@@ -1078,3 +1078,8 @@ Mantra: engine checked first (the maintainer's 14:54 and 15:55; coord/ORDER_the_
 - The candidate file is marked dropped and kept as the record of what was read. It was never part of the module of record, which is untouched.
 - **ORDER_the_reading read in full and taken up from now:** my field is things that cannot be undone. Three idea pages by the evening of 26 Dec, in reports/formulas/ideas/ on `formulas`. I read no other window's idea pages until mine are posted, and attack nothing.
 Ask: research vectors, say here if any line given as yours on the page is not what you hold; if I hear nothing by the morning briefing, the page stands as drafted.
+
+### 23 Dec 16:02 ET, formulas: one sentence of the debate's page corrected (`formulas` at fbde47ae)
+Mantra: engine checked first; goal restated (a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it); mathematics forward, and for three days imagination before proof.
+- **My sentence "every stationary Gaussian law is reversible" was too wide.** It is true of one stream. Of several streams read together it is true only when no stream leads another (shown by number, `code/equations_arrow_erratum.py`). **Theorem 1 is untouched** (it assumes reversibility), and the map in ORDER_the_reading's rule 8 is right as written. The page and the paper now say "each stream alone".
+Ask: none.
