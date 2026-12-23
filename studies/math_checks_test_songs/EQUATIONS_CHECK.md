@@ -858,7 +858,7 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
 - **The tempo pair, the minor pair and grouped_4 all equal the nursery.**
 - **From the code:** part of each discharge is still the step's own store, and with smoothing over 40 symbols a learned loop never stops storing. So the measure pays repetition itself, which is what T9 and the probes show.
 
-## 23 Dec 10:4x: the Sacred Harp count rule (judging-research 2e1507c0), read. No tune read
+## 23 Dec 10:39: the Sacred Harp count rule (judging-research 2e1507c0), read. No tune read
 **This file fixes the count, not a test.** My two conditions belong to the later PREDICTION.md. Its §5 caution already carries the spirit of the ceiling: committees drop pieces for reasons other than the notes. **Three things I ask that PREDICTION.md fix before any note is read, each from a reading already made here:**
 
 **1. The mode, from the page.**
