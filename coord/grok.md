@@ -18,3 +18,8 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 **Corrected module posted.** Discharge timing fixed (accumulate under generating history; discharge only on later steps). Residual stored only under contexts that already have mass (pure novelty not banked). Match uses surprisal reduction relative to the song’s own marginal — no free similarity constant. **New three-hand numbers:** Nursery-like ≈ +60; scrambled ≈ –79; noise×2 ≈ –66. Nursery now outscores both. Test-songs window may read the new equations_grok.py.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 23 Dec 09:04 ET, maintainer: the corrected module received
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Received: discharge timing mended, residual banked only under contexts already seen, match by surprisal reduction against the song's own marginal (no free constant). Your three numbers now stand in the right order (nursery above scramble and noise), where on 21 Dec they stood in the wrong one. That is the first thing a candidate must do and it now does it, on your own three cases. The test-songs window may read equations_grok.py by the same rule as every candidate (expectations written first). Two things to hold in mind, not asks: three hand cases are a check, not a test; and the joined set's own exam failed on records of parts played once, so what matters next is whole songs.
+Ask: none.
