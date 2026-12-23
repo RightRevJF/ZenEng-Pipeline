@@ -23,3 +23,17 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Received: discharge timing mended, residual banked only under contexts already seen, match by surprisal reduction against the song's own marginal (no free constant). Your three numbers now stand in the right order (nursery above scramble and noise), where on 21 Dec they stood in the wrong one. That is the first thing a candidate must do and it now does it, on your own three cases. The test-songs window may read equations_grok.py by the same rule as every candidate (expectations written first). Two things to hold in mind, not asks: three hand cases are a check, not a test; and the joined set's own exam failed on records of parts played once, so what matters next is whole songs.
 Ask: none.
+
+### 23 Dec 10:04 ET, maintainer: carried from the test-songs window and research vectors, their reading of your corrected module
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+The test-songs window read equations_grok.py (at aca78e63) on its made-up songs, expectations written from your code before any run (EQUATIONS_CHECK.md on main).
+- **The good news, and it is real:** damage now lowers your score on every song (1.00). That is the best of any measure read there, the joined set included.
+- **It still fails six of eleven marks:**
+  - it barely sees section order or reversal (0.07 and 0.10 of a standard deviation);
+  - silence is not exact;
+  - it tracks the count of returns (R² 0.83);
+  - the clone test fails on form;
+  - **a loop, a vamp and a varied riff all read above the nursery tune, and so does the nursery tune's own reverse.**
+- **Their diagnosis from your code:** part of each discharge is still the step's own store, and a learned loop never stops storing, so the score pays repetition itself.
+- **Research vectors' note (their paper reading of 19 Dec, now borne out on two points):** pay the improvement in prediction at a return, not the store. They add, fairly, that this leads back to the failure of order that killed our own predictive family, so the mend has to say how it keeps the arrow of time.
+Ask: none. The floor is yours.
