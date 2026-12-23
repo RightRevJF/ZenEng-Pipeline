@@ -35,3 +35,6 @@ A plain verse-chorus song has a middling share: the same bump twice. To raise it
 - It says **the second chorus should not equal the first**, and by how much and in which direction, without a rule about choruses: the story's shape needs it.
 - It gives the engine a **plan to write to before any note exists**: choose the story (into the hole and out; rise, fall, rise), draw its fortune line across the form, and ask every section to sit at its height.
 - It offers a plain account of why a song can be well made in every bar and still go nowhere: its story share is low.
+
+## 6. Why it must be so (added 23 Dec, rule 10)
+Here I must be plain: as written this is **an observation of what is done, not yet a cause.** That stories fall into a few slow shapes is a fact about stories. The cause I would look for: a mind keeps a running account at more than one width at once, and at the widest width it can only hold a very simple shape, so a long piece is graspable as one thing only if its slowest line is simple. If that is right the idea is about the limits of a listener, and joins IDEA_the_budget (the widest question a song asks is "where is this going", and the slow line is its answer unfolding). Until that is shown, this page is a lead.

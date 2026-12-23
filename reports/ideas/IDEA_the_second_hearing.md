@@ -39,3 +39,6 @@ The last row is the ironic story: every step moves the first listener (the wrong
 - It gives a reason, with a number, for a thing every songwriter knows and no expectation model allows: **that familiarity can add**. The returning listener is not a listener whose surprise has worn off; they hear something the first listener cannot.
 - It says what a great last line does: it is the point from which the whole song is re-heard. It prices the opening line by the ending, backwards in time, which no measure that runs only forwards can.
 - It says what to write toward: **double-meaning material early** (notes that sit honestly in two readings) and an ending that chooses between them.
+
+## 6. Why it must be so (added 23 Dec, rule 10)
+Because a listener with a memory of the piece is a different mind from one without, and hears a different thing in the same notes: every moment is heard against a known future. That is true of anything that unfolds in time and can be met twice. The quantity is not copied from stories; stories are simply where it was first noticed. Why knowing should please, and not merely differ, I can only partly say: the returning listener holds two readings of the moment at once (what it seems and what it is), and holding two readings is more to hear. That last step is a claim, not a proof.

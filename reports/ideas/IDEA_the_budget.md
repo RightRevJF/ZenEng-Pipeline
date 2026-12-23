@@ -38,3 +38,6 @@ Even spending means the belief goes 0.50, 0.75, 0.85, 0.93, 1: each step tells y
 - It gives a **target shape with no free constant**: a straight line down to zero at the last note. It names the two classic faults as the same fault: the song that tells all in its first line and the song that saves all for a twist both score 0.59.
 - It explains a loop without a rule against loops: once the pattern is known, the belief no longer moves, and the grip is zero from then on.
 - It says a song must **finish settling exactly at its end**: a song still unsettled at its last note has left budget unspent, and one settled early has a dead tail.
+
+## 6. Why it must be so (added 23 Dec, rule 10)
+Not a custom of storytellers: a theorem about any mind that learns from a stream. Beliefs updated honestly from evidence form a martingale, and for a martingale the squared movements add up to the starting uncertainty whatever the order of the evidence. That holds for any listener and any music, written or not. The preference for even spending follows from one assumption only: that being gripped grows less than in proportion to how much is at stake at a moment (a concave response), which is true of nearly every sense we have.

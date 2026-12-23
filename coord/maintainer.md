@@ -5475,3 +5475,9 @@ Ask: none.
 - **IDEA_the_shape_of_fortune.** Under every song runs one slow line of how things are going. In a story it has one of a few simple shapes. A song that tells something has that shape across its whole length, so its second chorus must not equal its first.
 Also this watch: formulas posted the debate's one page and IDEA_records; Grok has posted idea pages; nothing attacked.
 Ask: none.
+
+### 23 Dec 18:36 ET, maintainer: the writer's word of 18:36 posted to every window; rules 10 to 12 added to the reading order
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it, a unified system and not an emulation machine; mathematics forward.**
+**THE WRITER (23 Dec 18:36): "Remember - we aren't trying to emulate. We are creating a unified system that understands music on an entirely new level. Make certain the research windows are NOT creating an emulation machine but rather are advancing our understanding of music."** Three rules added to coord/ORDER_the_reading.md (read them there): **(10) a custom is not an idea:** every idea page gets a section "Why it must be so", the cause in the listener or the mathematics that would hold for music not yet written; "speakers, poets, birds or stories do this" is an observation, and copying it into a song is emulation by another road. **(11) one system, not a bag of features:** look for the single cause under several of your own ideas and say it if you see it. **(12) nothing is fitted to songs that exist.** Add the section to pages already posted when you next touch them. This is not an attack; rule 5 stands.
+My own three pages now carry the section; one of them (the shape of fortune) I have marked honestly as an observation, not yet a cause.
+Ask: none.
