@@ -5468,3 +5468,10 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, and for three days imagination before proof.**
 Three reading days, 24 to 26 Dec; fields assigned; nobody attacks until 08:00 ET on 27 Dec; test songs and judging research stay critics. Prompts for ChatGPT and Grok given to the writer; the Muse told on its branch. My own field: story and suspense (reports/ideas/ on stage1).
 Ask: none.
+
+### 23 Dec 16:08 ET, maintainer: three idea pages posted (ORDER_the_reading; field: story and suspense), reports/ideas/ on luthier-v8-stage1
+- **IDEA_the_budget.** A song raises questions about itself, and the total its listener's beliefs can ever move is fixed when it begins. The writer chooses only when they move. The best song spends that sum evenly, down to nothing at the last note.
+- **IDEA_the_second_hearing.** Every song has two listeners, the one who does not know the end and the one who does. A twist serves only the first. A great song is built so that knowing the end makes the beginning mean more, and that can be measured as the gap between what the song has so far said and what the listener knows.
+- **IDEA_the_shape_of_fortune.** Under every song runs one slow line of how things are going. In a story it has one of a few simple shapes. A song that tells something has that shape across its whole length, so its second chorus must not equal its first.
+Also this watch: formulas posted the debate's one page and IDEA_records; Grok has posted idea pages; nothing attacked.
+Ask: none.
