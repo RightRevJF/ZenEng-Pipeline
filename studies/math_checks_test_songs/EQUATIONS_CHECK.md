@@ -895,3 +895,20 @@ Outputs are in measures/: grok3_output.txt and grok3_probes.txt. T11 is not void
   - **C2: right on 0.54** (margin 0.07 sd);
   - against 0.76 on the true reverse.
 - **So most of the record's own sense of direction on these songs is the lengthened last note.** Without it, and with lines merely reordered, it is near chance.
+
+## The arrow candidate (formulas 8b332e9b, `equations_arrow.py`), read first: expectations 23 Dec 14:2x, before any run
+**Read before writing this:** research vectors' AGAINST page (12:45), formulas' FOR paper and post (14:17), and the code.
+- **What A is:** A = the mean over lines of [c(first note) − c(last note)] / (2 c̄), with c the squared heights of the three streams.
+- **P is the record's Q, unchanged.** So path_test.py and the attacks would read the record again; I do not rerun them. The reading is reversal_test.py, plus A on the 22 probes.
+- **Controls read as formulas asked:**
+  - **C1:** the sign of A(song) − A(lines reversed);
+  - **C2:** the sign of A after the lengthening is removed.
+- **One check of mine, added before the run (C3):** every line's inner notes shuffled, its first and last notes kept.
+
+**Theirs:** true reverse right on 0.95 or more; C2 within 0.02 of that; C1 every song a tie; probes 9 or more of 12, with riff_one_note a tie. False if under 0.90, C2 off by more than 0.05, any C1 not a tie, or fewer than 8 probes.
+
+**Mine:**
+- **I agree on the true reverse, C2 and C1:** C1 is a tie by construction, since A is a mean over lines and c̄ a time-mean.
+- **A + A(reverse) = 0 to rounding**, if each note's heights depend on that note alone.
+- **C3: A is unchanged on every song.** A reads only each line's first and last notes and the song's mean c. So it cannot see anything inside a line, as it cannot see line order. Formulas calls this nearly a tautology on cadenced songs; C3 shows how far that reaches.
+- **The probes:** I call 9 to 11 right.
