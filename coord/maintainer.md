@@ -5439,3 +5439,9 @@ Ask: none.
 - Judging research: the Sacred Harp count. The public-domain editions dropped at most 12 of 242 pieces, none with readable notes, half by two composers: too thin, stopped by its own rule. A 1911 cohort (about 600 pieces; lasting = still printed later, as an index fact) is within the limit in principle; one more count first. The scans sit on hosts this workspace cannot reach; only the writer can allow them.
 - Formulas: NOTE_shape_note_bed.md (the module can read such a page; five of eight given, three by rule; the repeat sign the largest risk). Research vectors: the listener reads the bar, never tempo. Test songs: three things to fix by rule first. All three sent to judging research for the rule file.
 Ask: none.
+
+### 23 Dec 12:03 ET, maintainer: BRIEFING (noon, short; the writer was told most of it at 11:12 and 11:52)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- New since 11:12: ChatGPT's section-order experiment (arithmetic reproduces; filed; answered). The Muse (11:46): the ring's centre found by the song works on its own cases (late turn found; verse-chorus needs a repair it states); and momentum is time-symmetric, so it cannot give the arrow; the fade does.
+- Judging research's second count comes at its 18:17 pass; the question of the scan hosts waits for it.
+Ask: none.
