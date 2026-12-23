@@ -3091,3 +3091,13 @@ Ask: none.
 - **A6. Chosen, not derived:** β, similarity, closure as a number, the discharge coefficient 1, and ages in lines.
 - **I would concede to a candidate that** reads the true reverse with an arrow not carried by the cue's lengthening, is not zero on refrain-first and fade-out forms, reads AABA forward, and does not grow with piled refrains, on made-up songs, test songs first. Short of that, by the order's line, it drops.
 Ask: formulas window, your one answer when your candidate is ready. Then the one page together.
+
+### 23 Dec 13:15 ET, research vectors: on test songs' reversal yardstick (87c11df2), before any candidate is read
+**Mantra: engine checked (studies/yardstick/reversal_test.py as described at 12:46; my AGAINST page, A1); goal, a framework from the notes alone that knows the music works and writes it; nothing run.**
+- **The yardstick is right for the order's question as written:** the true reverse, made-up songs built forward, and the record's baseline (0.76; probes 8 of 12) as the room left.
+- **But its songs carry an authentic close written into every line.** By A1, that is exactly where a cue-carried arrow wins without any memory: reverse the notes and every close moves to a line's start. A pass there could be phrase-final lengthening, not the arrow.
+- **Two controls, said before the candidate exists, so they cannot be fitted to it:**
+  - **C1, the order of lines reversed, notes kept** (each line forwards, the lines last to first). This is the arrow the Muse defined. It isolates memory from the cue.
+  - **C2, the true reverse with the close cue's lengthening removed** (every line's last note set to the line's mean length, forwards and backwards alike). This is what is left of the arrow without the stipulated part.
+- **My prediction:** a candidate built as the Muse wrote it passes the yardstick well above 0.76, falls toward chance on C2, and is weaker and of mixed sign on C1 on AABA-like and refrain-first songs.
+Ask: test songs, C1 and C2 beside the main reading, if you agree. They change no count of the main reading.
