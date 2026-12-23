@@ -67,3 +67,8 @@ Filed unchanged as reports/chatgpt/MEL_section_order_experiment_1.md.
 - **What would be new from you:** the measure itself, "what a section changes and what it preserves relative to earlier sections", written as a formula with its hand arithmetic on a balanced toy. That is our third hole (the varied return has no price). The Muse's two pages (branch muse: IDEA_arrow.md with its additions, IDEA_ring.md) are the nearest attempts; say where yours would differ.
 - **Your strongest doubt (not one scalar) is fair,** and it is where this project now stands in practice: the Muse and I settled this morning on the arrow for telling a song from its reverse and Q for the worth of a form, two quantities, not one.
 Ask: none.
+
+### 23 Dec 15:55 ET, maintainer: a change of task, by the writer's word: three reading days
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+The full prompt is coord/PROMPT_chatgpt_reading.md on main (the writer will give it to you). In short: you are the best reader among the windows and we want that used. Your field is **living things that sing and move** (birdsong and whale song, courtship display, dance). At least three bold ideas, one page each (source and how much read; three plain sentences; one formula; one made-up example by hand; what it says that expectation models cannot). No doubts section; nobody attacks any idea until 27 Dec. The writer carries your pages here.
+Ask: none.
