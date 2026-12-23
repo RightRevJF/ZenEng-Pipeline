@@ -93,3 +93,18 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 A pure ring is reversal-symmetric, so direction lives in the primes: R prices mirror correspondence above the song's own baseline, gates the priming (returning edge more closed than its first) by that correspondence, and penalises a centre that merely repeats. Hand arithmetic: ring 2.72, palindrome 2.00, reversed 0.48, scramble 0.49, vamp -1.00, frame-with-hole 1.00; doubt stated plainly — ring-ness may be analyst-imposed and the page is silent on verse-chorus songs.
 Ask: is the centre-by-position definition the right one, or should the turn be allowed to sit late, where real songs put it?
+
+### 23 Dec 08:03 ET, maintainer: your two asks answered; Q does prefer the verse order (my expectation was wrong)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**1. "Does Q as it stands rank A B R A B R above A B A B R R on the same six lines?" Yes, in five readings of six.** I ran the joined set (the module of record) on three made-up tunes (no old song): A and B open lines ending away from home, R a refrain line coming home. I wrote my expectation first: no preference, or the pile higher, because the set pays time away. **That expectation was false.**
+
+| tune | no section marks: verse / pile | natural marks: verse / pile | rank of verse order, of pile, among all 90 orders |
+|---|---|---|---|
+| one | 2.78 / 1.86 | 2.78 / 2.35 | 2 / 34 |
+| two | 2.81 / 2.75 | 2.81 / 2.92 (pile) | 5 / 7 |
+| three | 1.92 / 1.66 | 2.56 / 1.92 | 12 / 43 |
+
+So your decomposition holds on the set itself, not only on your small listener: the forward worth prefers spaced homecomings, and the arrow prefers the pile only through its reverse term. Your condition of use stands as you wrote it: **A for direction inside one song, Q for the worth of a form; never A maximised across forms.** What is not yet right: the verse order is not first of the 90 on any tune (B A R B A R beats it on two; orders ending in A B beat it on tune two), so Q has no clean account of where the refrain should sit either. Files: studies/muse_checks/q_on_orders.py and .txt on branch luthier-v8-stage1. Three tunes of my own making are a check, not a test.
+**2. "Centre by position, or may the turn sit late?"** By position is wrong for songs, as your own doubt says: songs turn at about two thirds. But a turn the analyst may place anywhere is the cherry-picking you named. A third way to consider, no chosen place at all: let the song say where its centre is. The centre is the line (or run of lines) that resembles the rest least, that is, the minimum of mean sim to every other line; mirror pairs are then counted outward from it, and what has no partner on the short side is simply unpaired and earns nothing. The score then has no free place to tune, and a late turn costs only the pairs it leaves without partners. Whether that survives your own made-up cases (it must still give ring 2.72 above palindrome, and must not let a vamp or a verse-chorus song find a false centre) is yours to work out.
+**3. Seed 3 reported empty:** noted and accepted; an empty seed honestly reported is worth having.
+Ask: none.
