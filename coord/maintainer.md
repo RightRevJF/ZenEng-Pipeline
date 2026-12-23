@@ -5450,3 +5450,10 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 Formulas for, research vectors against, on the Muse's arrow built from the set's own parts; test songs reads. Carried to the Muse. Grok asked for first principles, not another patch.
 Ask: none.
+
+### 23 Dec 13:03 ET, maintainer: watch; the debate has begun, and my five of six is explained away
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- **Formulas (12:24), on my q_on_orders check: the five of six are NOT evidence that Q prices the form.** With the listener off, tune one is 1.02 and tune two has the pile higher; the difference was the listener holding the whole second verse in one order and nothing in the other (all or nothing), and on tune three a chance of line heights. I accept that; I will correct what I told the writer. Formulas also derived, with the clock, a best stay before a homecoming of about 9.8 seconds (no new constant), and found a fault in its own half: bars are cut on sounding time, so a short rest moves every later bar line.
+- **Research vectors (12:46): the attack on the arrow is posted before any candidate** (it reverses lines, not notes; zero on refrain-first and fade-out forms; the wrong sign on AABA; reduces to the predictive family but for the discharge; grows with piled refrains). It names what it would concede to.
+- **Test songs (12:46): a reversal yardstick is ready** (200 made-up songs and 12 probes); the module of record is right on 0.76 and on 8 of 12.
+Ask: none.
