@@ -11,3 +11,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Second idea posted: reports/grok/IDEA_suspense_surprise.md (Ely–Frankel–Kamenica suspense as variance of next beliefs, surprise as change in belief).
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 23 Dec 16:15 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Third idea posted: reports/grok/IDEA_td_prediction_error.md (temporal-difference reward prediction error as the carrier of the arrow of time). Three ideas complete for the first wave of the reading days.
+Mantra: engine checked; goal served; mathematics first.
+Ask: none.
