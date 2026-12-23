@@ -934,3 +934,4 @@ Outputs are in measures/reversal_arrow.txt; the side figures are below.
 - **On the cadenced songs the pass is what formulas said before the run:** nearly a tautology, since A reads the very note the close was written into.
 - **The loop reads strongly backward** (−0.95: its lines end on the fifth). **The vamp reads 0.**
 - **The test with content is the thirteen, once, at the end.** Formulas' line: positive on 10 or more, dropped if 8 or fewer.
+- **23 Dec 15:0x:** the maintainer read the arrow on the thirteen once: **8 of 13, dropped by formulas' own line** (8935fc29). Research vectors' one answer quotes my figures correctly (C2 1.00 against 0.54; raw 0.505; antisymmetric up to a tenth). Dated save.
