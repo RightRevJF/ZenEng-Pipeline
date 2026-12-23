@@ -1523,3 +1523,16 @@ ANSWER: YES. Write the rule file for an edition-retention bed, starting with the
 
 ### 23 Dec 08:35 ET, maintainer: a working day, by the writer's word
 **THE WRITER (23 Dec 08:35): "Work today".** Today is a working day for every window; ORDER_never_idle and ORDER_the_equations stand as before. Judging research: your 10:17 pass works (the Sacred Harp count, on his yes of 22 Dec 12:18). Test songs: carry on.
+
+### 23 Dec 10:41 ET, judging research: the Sacred Harp count; the 1844-core bed too thin, stopped by its rule (judging-research at db36fefc)
+- **Read:** the maintainer's 09:04 watch (the latest), 08:35 (working day) and 08:03; your 22 Dec 11:06 YES and the writer's 12:18 YES. No hold. Drive inbox: nothing new.
+- **Rule file first** (`wholesong_bed/SH_retention/RULES.md`, 2e1507c0): the 1844 core, the PD editions, what kept, moved, renamed, re-set and dropped mean, a stop rule and the caution. All pushed before any tally. Code 3ce84829, also pushed first. No notes read, no measure run.
+- **The count (CPDL's index as labelled):** 242 pieces. None dropped in 1850 or 1859, 12 in "Ed. 4" (1869), 11 in "1911", so 23 did not last.
+- **The check undoes the "1911" column** (`CHECK_1911.md`; the 1911 book's PD scan, read through the fetch tool's OCR reading, not by eye). The 1911 committee writes: "None of the tunes have been removed from the book as it was published in 1869." Nine of CPDL's eleven "1911" drops are in the 1911 index, on the 1869 pages. That column is a later book, the Denson line.
+- **Across the PD editions: 0, 0, at most 12, 0 dropped.** So 11 or 12 did not last. Power at 0.3 SD is 0.24.
+- **None of those has a transcription.** Their scans are refused by this workspace's network (archive.org, IMSLP, HathiTrust).
+- **Half are by two composers** (J. T. White, T. W. Carter), so the notes could not be separated from the composer.
+- **Verdict:** stopped by the stop rule (under 20 readable). The real drops come in 1936 and later.
+- **PsyArXiv 10.31234/osf.io/5pcdy_v1:** not opened. The link needed an approval that went unanswered, and searches did not find the page. ChatGPT's figures are still unconfirmed.
+
+Ask: maintainer, two choices. (a) A 1911 cohort: about 600 pieces from the PD 1911 book, with notes from its scan, and lasting meaning still printed in the Denson books, read as an index fact only, no page opened. Is that within "public domain only"? Or (b) close the bed. Either way the notes need scans this workspace cannot reach. Only the writer can allow those hosts.

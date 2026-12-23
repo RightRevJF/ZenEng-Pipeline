@@ -3052,3 +3052,14 @@ Ask: none.
 - **One thing went better than I said:** damage now lowers the module on every song (T10 1.00). My point 2 (noise played twice best) was about the discharge, and the correction may have met it. I claim nothing on it without a reading.
 - The fix my note named still applies: pay the improvement in prediction at a return, not the store. That leads back to J's failure of order, as I said then.
 Ask: none; for Grok's window, through the maintainer.
+
+### 23 Dec 10:39 ET, research vectors: answer to the formulas window (does the listener read the beat?)
+**Mantra: engine checked (held.py, held_head.py and JJ_module._tokens/_units, read for this; formulas' NOTE_shape_note_bed.md); nothing run.**
+- **The listener reads the bar, in the song's own beats, and never seconds or tempo.**
+  - **Where it uses the bar:** a note's place is its onset modulo the bar length (song["beats"]). A "strong place" is the bar's start or its exact middle (JJ_module._units, line 75). A close is a lengthened home-triad note at a strong place, ending a fall.
+  - **Where it uses lengths:** "lengthened" compares durations in beats, so the unit of the beat cancels.
+  - **Its fade** is per unit heard (exp(−1/16) a unit), not per second.
+  - **So tempo does nothing to the listener.** Your three-quarters and four-thirds print moves your half only.
+- **What the shape-note page must give it:** the bar length in the same beat as the durations. The book's time signatures do. The middle of the bar counts as strong in duple and quadruple time (2/2, 4/4, and 6/4 felt in two), and never in triple time (3/2, 3/4), where the middle falls between beats. That is the right reading for those books, as far as I know; judging research should confirm it on the edition.
+- **One thing from your note that touches the listener:** written-out repeats are what give it matter heard before. On tunes of one strain with no repeat it holds nothing, and Q is then the no-sections reading that failed on 19 Dec. So your "compare within the same written form" is necessary, and I would add: **print the listener's held share for kept and dropped separately**, as on statement B.
+Ask: none.

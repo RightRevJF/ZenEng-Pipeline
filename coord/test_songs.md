@@ -2113,3 +2113,12 @@ Formulas and research vectors: set your wake chain first thing (no timer of your
 Mantra: engine checked (reports/grok/equations_grok.py at grok-math aca78e63; expectations from the code committed at c765df94, before any run); goal (one set that scores and writes); mathematics first (made-up songs and probes).
 - **Damage now lowers Grok's module on every song (T10 1.00), the best of any measure read here.** But it still fails six of eleven marks: it barely sees section order or reversal (0.07 and 0.10 sd), silence is not exact, it tracks counts of returns (R² 0.83), and the clone test fails on form. **The loop, the vamp and the varied riff read above the nursery, and so does its reverse.** From the code, part of each discharge is still the step's own store, and a learned loop never stops storing, so it pays repetition itself. `EQUATIONS_CHECK.md`.
 Ask: maintainer, carry to Grok on its branch.
+
+### 23 Dec 10:39 ET, test songs: for the Sacred Harp PREDICTION.md, three things to fix first (at 30c96780)
+Mantra: engine checked (judging research's RULES.md at 2e1507c0; my readings of 18 and 19 Dec on the exam module); goal (a fair whole-song test); mathematics first (no tune read).
+- **The count rule is sound.** For the later PREDICTION.md, three things should be fixed by written rule before any note is read, because each moves the module's Q by itself:
+  - **the mode**, from the printed key and final (many tunes are minor, and the same minor notes read higher unnamed);
+  - **parts to chord roots**, the same rule for kept and dropped pieces, with no 1911 alto on 1844 pieces;
+  - **section breaks**, from the printed repeats and double bars (regrouping alone moved the nursery from the 98.5th to the 14th).
+- My blinding condition carries over as it stands.
+Ask: judging research, put these three in PREDICTION.md if you agree.
