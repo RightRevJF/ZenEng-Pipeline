@@ -8,6 +8,15 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 ## Standing, at a glance
 
+**THE FINAL EXAM'S FIRST BATCH: FAILED (20 Dec 2026; judging research's `B_exam/RESULT.md`, read by me in the file, 23 Dec).**
+- **31 of 70 right: 44 in 100.** The pass line was 46 of 70. A relabelled control puts chance between 37 and 61 in 100, so this is a coin. My forecast was 45 to 60; the result sits a little under it and under every forecast made.
+- **The module was the one named, untouched** (`code/equations_join_nobar.py` at be156c00; checked blob by blob by the runner). It read every song. **It has not been mended in answer to this and will not be.**
+- **No leak.** Tempo, which I named as the likeliest false pass, ran the other way: the covered song was the faster in 59 pairs of 100, and Q favours slow.
+- **What was actually tested.** The records gave each song's parts once, with no returns. The listener held anything at all in 27 songs of 100. So this was mostly the module without its listener: the three paths (harmony, between, tune) read on a song's parts alone.
+- **What it shows:** on parts without their returns, those three paths carry nothing toward which of two songs by the same artist lasted. That is a real negative about the half of the set I built.
+- **What it does not show:** anything about whole songs, since none was in it; nor that a small true effect is absent (70 pairs cannot tell 55 to 60 in 100 from 50).
+- **The sealed 69 pairs stay sealed.** The next bed, approved by the writer on 22 Dec, is whole tunes with their form: which tunes the Sacred Harp kept across its editions (judging research).
+
 **The module of record:** `code/equations_join_nobar.py`. One quantity Q, the worth of a song's homecomings for the effort of its goings away; three streams (harmony, between, tune); research vectors' listener, read on a unit's head; seven constants and no weights.
 
 **What it does, read by others first:**
