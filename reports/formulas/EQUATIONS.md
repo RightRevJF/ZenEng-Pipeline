@@ -8,6 +8,12 @@ Mantra. 1. The engine checked first: the paper's line in time (Window 124), gap-
 
 ## Standing, at a glance
 
+**THE DEBATE ON THE MUSE'S ARROW (23 Dec, coord/ORDER_the_debate.md): my candidate is DROPPED; two theorems are kept.** The one page is `debate/ONE_PAGE_the_arrow.md`.
+- **Kept, Theorem 1:** a listener that works the same forwards and backwards hears no direction inside a stretch; its whole arrow is where the stretch ends against where it begins. Every listener built from a fading memory with Gaussian surprise is of this kind.
+- **Kept, Theorem 2:** a sum of resemblances over pairs of moments, weighted by the gap, is the same forwards and backwards.
+- **Dropped:** `code/equations_arrow.py` (each line ends nearer home than it begins; no constant). Right on every made-up song with a close written in, chance on songs with none, and **positive on 8 of our thirteen, read once.** My line beforehand was "drop at 8 or fewer". It was never part of the module of record.
+- **So the record's failure on direction stands as it was** (higher backwards on 5 of 13), and the theorems say a reversible listener cannot mend it.
+
 **THE FINAL EXAM'S FIRST BATCH: FAILED (20 Dec 2026; judging research's `B_exam/RESULT.md`, read by me in the file, 23 Dec).**
 - **31 of 70 right: 44 in 100.** The pass line was 46 of 70. A relabelled control puts chance between 37 and 61 in 100, so this is a coin. My forecast was 45 to 60; the result sits a little under it and under every forecast made.
 - **The module was the one named, untouched** (`code/equations_join_nobar.py` at be156c00; checked blob by blob by the runner). It read every song. **It has not been mended in answer to this and will not be.**
@@ -458,7 +464,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
 | `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
 | `NOTE_variation.md`, `code/equations_variation_shape.py` and output | a derivation for the debate on variation, nothing built |
-| `debate/FOR_the_arrow.md`, `code/equations_arrow.py`, `code/equations_arrow_theorems.py` and output | 23 Dec, ORDER_the_debate, seat for: a reversible listener's arrow is its endpoints (two theorems, checked by number); the candidate A beside Q, no constant; not yet read by test songs. The module of record untouched |
+| `debate/FOR_the_arrow.md`, `debate/ONE_PAGE_the_arrow.md`, `code/equations_arrow.py` (**dropped 23 Dec**), `code/equations_arrow_theorems.py` and output | 23 Dec, ORDER_the_debate, seat for: a reversible listener's arrow is its endpoints (two theorems, checked by number, kept); the candidate A beside Q, no constant, read by test songs and on the thirteen, dropped at 8 of 13. The module of record untouched |
 | `NOTE_spaced_closes.md`, `code/equations_spaced_closes.py`, `_after.py` and outputs | 23 Dec: the two-level law on the one clock; the best stay (9.8 s); spaced against piled closes; two faults found (the listener all or nothing between orders; bars cut on sounding time). Nothing built |
 | `NOTE_shape_note_bed.md` | 23 Dec: what a shape-note page gives the module outright, what a rule must supply (the chord, the tempo, sections for one strain), and what the Sacred Harp bed could and could not show. Paper only |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |

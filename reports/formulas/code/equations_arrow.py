@@ -1,4 +1,8 @@
 """equations_arrow.py (formulas window, 23 Dec 2026): THE CANDIDATE for coord/ORDER_the_debate.md, seat "for".
+DROPPED, 23 Dec 14:54 ET: positive on 8 of our own thirteen, read once by the maintainer; my line beforehand was "drop at 8
+or fewer". Kept here as the record of what was read. See reports/formulas/debate/ONE_PAGE_the_arrow.md. Two claims below
+are false on songs: A(song turned round) = -A(song) is exact only when no first or last note of a line lasts across a
+change of chord; and one repeated note over changing chords is not a tie.
 The paper is reports/formulas/debate/FOR_the_arrow.md, committed before this was read on anything.
 
 NOT the module of record and not a change to it. Q and P below are the module of record (equations_join_nobar at
