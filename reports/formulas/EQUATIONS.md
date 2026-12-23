@@ -458,6 +458,7 @@ ACT-R (Anderson and Schooler 1991). Lerdahl 2001; Lerdahl and Krumhansl 2007 (te
 | `code/equations_join_minmode.py` | dropped at test songs' reading: the lower of the two modes' readings |
 | `MODULE_FOR_THE_EXAM.md`, `code/exam_check.py` | for the final exam: how to give the module a song, what it fills in silently, and a checker; the module itself untouched |
 | `NOTE_variation.md`, `code/equations_variation_shape.py` and output | a derivation for the debate on variation, nothing built |
+| `debate/FOR_the_arrow.md`, `code/equations_arrow.py`, `code/equations_arrow_theorems.py` and output | 23 Dec, ORDER_the_debate, seat for: a reversible listener's arrow is its endpoints (two theorems, checked by number); the candidate A beside Q, no constant; not yet read by test songs. The module of record untouched |
 | `NOTE_spaced_closes.md`, `code/equations_spaced_closes.py`, `_after.py` and outputs | 23 Dec: the two-level law on the one clock; the best stay (9.8 s); spaced against piled closes; two faults found (the listener all or nothing between orders; bars cut on sounding time). Nothing built |
 | `NOTE_shape_note_bed.md` | 23 Dec: what a shape-note page gives the module outright, what a rule must supply (the chord, the tempo, sections for one strain), and what the Sacred Harp bed could and could not show. Paper only |
 | `NOTE_key_lift.md` | a derivation, nothing built: what a key lift is in the set's own terms |

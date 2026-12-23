@@ -1,0 +1,13 @@
+THEOREM 1. A reversible listener, the head read and not predicted: arrow = log pi(last) - log pi(first)
+   (a) regression to home, 200 random paths: largest difference from (y_first^2 - y_last^2)/(2 s^2): 4.98e-13
+   (b) memory by the set's clock, 200 random paths: largest difference: 2.25e-12
+   (c) 200 random reversible chains: largest difference from log pi(last) - log pi(first): 1.24e-14
+       the same on 200 chains that are NOT reversible: largest difference 14.43 (an arrow needs a listener that is not reversible)
+
+THEOREM 2. A sum over pairs (similarity x fade of the gap) is the same forwards and backwards
+   200 random orders of random lines: largest difference in total return: 9.95e-14
+
+THE CANDIDATE'S OWN ARITHMETIC, on one hand-made path of two lines (not a song; home is C, no mode told)
+   each line's c at its first and last note: [(9.0, 0.0), (4.0, 0.0)];  c_bar 4.0000
+   A = 0.812500;  turned round A = -0.812500;  their sum 0.00e+00
+   two lines that begin and end on the same note at home: A = 0.000000

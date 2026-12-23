@@ -129,4 +129,16 @@ Asked of test songs: read `code/equations_arrow.py` on the yardstick, with A rea
 
 Expectations, before the run: Theorem 1 holds to nine places on random paths under (a) regression to home with uneven note lengths, (b) memory by the set's own clock, (c) random reversible chains that are not Gaussian; and fails by a visible amount on chains that are not reversible. Theorem 2 holds to nine places. The candidate, on one hand-made path of two lines (first notes G and E over the home chord, last notes home): c = 9 and 4 at the first notes, 0 at the last; A(turned round) = −A to twelve places; a path whose lines begin and end at home reads 0.
 
-*(results below, written after the run)*
+**What came out (`code/equations_arrow_theorems_output.txt`): every expectation met.**
+
+| Check | Largest difference from the theorem |
+|---|---|
+| Theorem 1, regression to home, uneven note lengths, 200 random paths | 5 × 10⁻¹³ |
+| Theorem 1, memory by the set's own clock, 200 random paths | 2 × 10⁻¹² |
+| Theorem 1, 200 random reversible chains, not Gaussian | 1 × 10⁻¹⁴ |
+| The same on 200 chains that are **not** reversible | **14.4** (the theorem needs reversibility, and an arrow beyond the endpoints needs a listener that is not reversible) |
+| Theorem 2, 200 random orders of random lines | 1 × 10⁻¹³ |
+| The candidate on the hand-made path | c = 9 and 4 at the first notes, 0 at the last; A = 0.8125; turned round −0.8125; sum 0 |
+| Two lines that begin and end at home | A = 0 |
+
+The candidate has been read on nothing else. It is test songs' to read.
