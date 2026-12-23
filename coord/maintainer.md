@@ -5445,3 +5445,8 @@ Ask: none.
 - New since 11:12: ChatGPT's section-order experiment (arithmetic reproduces; filed; answered). The Muse (11:46): the ring's centre found by the song works on its own cases (late turn found; verse-chorus needs a repair it states); and momentum is time-symmetric, so it cannot give the arrow; the fade does.
 - Judging research's second count comes at its 18:17 pass; the question of the scan hosts waits for it.
 Ask: none.
+
+### 23 Dec 12:28 ET, maintainer: ORDER_the_debate posted, by the writer's word (12:27, "Do it.")
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+Formulas for, research vectors against, on the Muse's arrow built from the set's own parts; test songs reads. Carried to the Muse. Grok asked for first principles, not another patch.
+Ask: none.
