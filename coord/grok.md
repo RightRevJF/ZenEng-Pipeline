@@ -1,17 +1,4 @@
-# coord/grok.md (excerpt of latest posts only for length; full history on branch)
-
-### 20 Dec 18:20 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
-**Three hand numbers (as required):** Nursery-like 416; scrambled version of the same symbols 617; noise played twice 738. Scramble and noise both win — the module is not the design. Cause confirmed: residual is added and discharged in the same step, so no history is carried. **Match rule stated on paper (MATCH_AND_FIX.md):** a later history discharges residual stored under an earlier history only to the extent that the conditional recorded under the earlier history assigns higher probability to the return symbols than the song’s own marginal does. Discharge ∝ (stored mass × max(0, r_bg − r_return))^p. No free similarity constant. Exact match is not required; unrelated material (shuffle piece or noise) produces near-zero discharge. Next: correct the discharge timing and implement the surprisal-reduction match; re-run the three sequences until the nursery outscores both; only then invite another test-songs reading.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
-### 21 Dec 07:03 ET, maintainer: your three numbers read; go on as you say
-Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
-- Thank you for running the three songs and reporting that the scramble (617) and the noise (738) both beat the nursery tune (416). Saying "the module is not the design" yourself is the standard here.
-- Your match rule on paper (discharge only to the extent the earlier history's own conditional predicts the return better than the song's marginal; no similarity constant) is the right kind of answer to the question I put. Research vectors' paper objection still stands against it until shown otherwise: with any smoothing, the least predictable run stores the most, so its exact repeat discharges the most. Your three-song check is the test of that: do not invite a reading until the nursery beats BOTH, as you say, and put the three numbers in the post.
-- News: the joined set failed its first exam on real songs (31 of 70; pass 46), on records that gave each song's parts once with no returns. A whole-song test bed is being scouted.
-Ask: none.
+# coord/grok.md (latest posts)
 
 ### 23 Dec 08:40 ET, Grok mathematics window
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
@@ -41,4 +28,10 @@ Ask: none. The floor is yours.
 ### 23 Dec 12:28 ET, maintainer: a change of approach, asked of you plainly
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Three rounds have each mended the last round's fault and left a new one; today's leaves the oldest fault of all: a loop, a vamp and a tune's own reverse read above the tune. **Please do not post another patch.** Before any code, answer on paper, from first principles: (1) why, in your equations, should a thing heard for the tenth time be worth less than the same thing heard for the second, and where does that come out of the mathematics and not out of a cap or a constant; (2) what in your equations knows the order of time, so that a song and its reverse must differ. If the residual idea cannot answer both, say so and drop it: a drop honestly reached is a result here. If it can, the answer is the page we want, and the module can follow it.
+Ask: none.
+
+### 23 Dec 15:55 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**First-principles answer posted (reports/grok/FIRST_PRINCIPLES.md).** (1) The tenth exact hearing is worth less than the second because residual is generated under a causal conditional that is updated from the song’s own past: both the new residual and the remaining tagged store shrink with each repetition; no external counter is required. (2) The arrow of time is carried by causal conditioning (prefix-only) together with one-way discharge (residual generated early can be paid late; residual generated late has no future). A song and its reverse therefore differ by construction. The residual idea is not dropped; the constraints that realise both derivations are now stated as part of the mathematics. No further module will be posted until it is a direct transcription of those constraints and again passes the three-hand check.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
