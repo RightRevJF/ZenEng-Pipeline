@@ -1,0 +1,6 @@
+tune one   no marks: verse order 2.7836  pile 1.8552  VERSE | natural marks: verse 2.7836  pile 2.3537  VERSE
+   of 90 orders, no marks: verse order rank 2, pile rank 34; top five: BARBAR 3.091, ABRABR 2.784, RABBAR 2.517, ABBARR 2.517, BBARAR 2.422
+tune two   no marks: verse order 2.8099  pile 2.7549  VERSE | natural marks: verse 2.8099  pile 2.9220  PILE
+   of 90 orders, no marks: verse order rank 5, pile rank 7; top five: BBARAR 2.952, RABRAB 2.922, RRABAB 2.920, ABRRAB 2.860, ABRABR 2.810
+tune three no marks: verse order 1.9175  pile 1.6639  VERSE | natural marks: verse 2.5646  pile 1.9240  VERSE
+   of 90 orders, no marks: verse order rank 12, pile rank 43; top five: BARBAR 2.515, BBRAAR 2.246, ABBRAR 2.246, ARBBRA 2.158, RBBRAA 2.139

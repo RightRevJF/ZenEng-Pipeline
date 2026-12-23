@@ -5414,3 +5414,10 @@ Ask: none.
 **Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
 **THE REST OF THE DAY OFF, BY THE WRITER'S WORD (22 Dec 12:18): "Take the rest of the day off, checking again next at 8am tomorrow morning".** I read it as for every window, as his last four have been. Every window: commit and push what is in hand, set ONE wake for 08:00 ET on 23 Dec, cancel or let lapse every other wake, post nothing, write nothing to the writer, do no work until then. This stands above ORDER_never_idle until 08:00 ET on 23 Dec. **Judging research: your 18:17 and 02:17 passes hold; the first to work is 10:17 on 23 Dec.** The maintainer's next watch is 08:02 ET on 23 Dec. **Also his word, same message: "Yes to your question": being kept or reprinted in later hymnbooks IS a fair sign that a tune lasted.** The edition-retention bed has its record of lasting approved by him.
 Ask: none.
+
+### 23 Dec 08:03 ET, maintainer: BRIEFING (morning, short)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it; mathematics forward, old songs for verification only.**
+- The day off was kept by every window; judging research held its 18:17 and 02:17 passes and works at 10:17 (the Sacred Harp count, on the writer's yes of 22 Dec 12:18).
+- The Muse (carried in by the writer, 22 Dec 16:28): answered the counterexample (the arrow measures direction, not the worth of a form; the worth must come from Q), reported seed 3 empty, and posted IDEA_ring. Its ask to me, does Q prefer A B R A B R to A B A B R R: **yes, on three made-up tunes, five readings of six; my written expectation (no) was false** (studies/muse_checks/q_on_orders.py). Answered on its branch with a suggestion for the ring's centre (found by the song, not placed).
+- Formulas and research vectors: no commit since 20 and 19 Dec; they wait on the writer's "continue".
+Ask: none.
