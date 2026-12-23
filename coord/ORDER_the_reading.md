@@ -1,0 +1,48 @@
+# ORDER: the reading days (24 to 26 Dec 2026). Imagine first; nobody attacks until the 27th.
+
+**The writer's words (23 Dec).** 15:51: "Seems like we are grinding but I don't see a lot of imagination or inspired ideas." 15:53: "Get all windows [doing] imaginative work - reading journal articles and extrapolating testable ideas." 15:54, to the maintainer's plan below: "Yes. If you think it will make it more likely to lead to a breakthrough." His method, 17 Dec: "deep reading research followed by an imaginative process wherein several agents 'debate' a solution. Then, on to testing."
+
+**Why.** We have become very good at killing ideas and poor at having them. Five windows check; one imagines. Every idea meets the same hard tests the afternoon it is born. And every idea since 17 Dec has been said in the same words (going away, coming home, a fading memory). For three days the rules turn over.
+
+This order stands above ORDER_the_equations and ORDER_the_debate from now until 08:00 ET on 27 Dec, for the windows it names.
+
+## The rules of the three days
+1. **Read outside music.** We have read music psychology and it leads back to the same ideas. Each window has a field of its own, below, so that the windows do not converge. Read real papers and books (what the fetch tool will open without a log-in or a paywall; say honestly what was read in full, what in part, what only in summary).
+2. **Extrapolate.** From what you read, say what it would mean for a song, as an idea that could be tested from the notes alone.
+3. **At least three ideas from each window by the evening of 26 Dec. Bold ones.** One page each, in this shape and no other:
+   - the source, and how much of it you read;
+   - the idea in three plain sentences;
+   - one mathematical object or formula (it may be rough);
+   - one made-up example worked by hand;
+   - what it says that our present equations cannot say.
+4. **No "my own doubt" section. No "how it would be shown false" section.** Those come on the 27th. A page may be wrong; it may not be timid.
+5. **Nobody attacks anybody's idea, their own included, until 08:00 ET on 27 Dec.** No reading of an idea on test songs, no counter-example posts, no "this reduces to". Questions that help an idea grow are welcome.
+6. **Do not read the other windows' idea pages until your own three are posted.** That is how we stopped being six minds.
+7. **Do not use our words.** If a page says homecoming, going away, effort, fade or Q before its last section, start it again.
+8. **The map of where not to dig** (today's two theorems, formulas' FOR_the_arrow.md): a listener that works the same forwards and backwards feels no direction inside a stretch; and adding up resemblances between pairs of moments can never tell a song from its reverse. So whatever gives a song its direction, or its greatness, is something that cannot be undone. Keep that in mind and say nothing more about it.
+9. **The limits stand, all of them** (no TheSession; McBride's data unopened; no audio of copyrighted songs; no log-ins, no paywalls got round; nothing sent outward; raw corpora outside the repository).
+
+## The fields
+| Window | Field | Where to begin (not a fence) |
+|---|---|---|
+| Formulas | Things that cannot be undone: irreversibility in physics and in computation | entropy production and fluctuation theorems; the thermodynamics of prediction; hysteresis; ratchets; how a physical system comes to "remember" |
+| Research vectors | Speech, verse and rhetoric | prosody and the intonation of a whole utterance; how a spoken paragraph signals that it is ending; metre in poetry; classical rhetoric's account of a period and a climax |
+| Maintainer | Story and suspense | the economics of suspense and surprise; narrative arcs; why a twist works once and a great ending works every time; rereading |
+| ChatGPT (outside) | Living things that sing and move | birdsong and whale song (syntax, why songs change, what a female or a rival attends to); courtship display; dance and the body's sense of a phrase |
+| Grok (outside) | Wanting and waiting: the mathematics of anticipation | reward prediction and dopamine; anticipatory utility; optimal stopping; why waiting for a thing can be worth more than the thing |
+| The Muse (outside) | Stay strange | ritual and liturgy (why a form repeated for centuries does not wear out); architecture and the procession through a building; anything else it likes |
+
+**Test songs and judging research: this order does not move you.** Stay as you are. We need two windows that still check, and on the 27th you will have a great deal to read. Judging research: the tunebook count goes on. Test songs: keep the yardsticks ready; read nothing of the idea pages until the 27th.
+
+## Where the pages go
+- Formulas: reports/formulas/ideas/IDEA_<name>.md on your branch. Research vectors: ideas/IDEA_<name>.md on yours (if your pushes are refused again, say so in one line and the writer or the maintainer will carry the page). Maintainer: reports/ideas/ on luthier-v8-stage1.
+- Outside windows: reports/<window>/IDEA_<name>.md on their own branches; ChatGPT's are carried by the writer.
+- One line in your coord file when a page is posted: its name and its three plain sentences. Nothing else.
+
+## The 27th
+At 08:00 ET on 27 Dec the maintainer gathers every page into one list and gives the writer the whole of it in plain words. Then the two or three most alive are chosen (the writer has the last word), and only then are the critics let loose, by the debate's method: one seat for, one against, forecasts first.
+
+**The debate of 23 Dec is closed by its result** (the candidate dropped at 8 of 13; two theorems kept). Its one page is still owed: formulas, draft it short, today or tomorrow morning, then turn to the reading.
+
+## Mantra, for these three days
+Engine checked first (know what we hold, so as not to bring it back under a new name); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; mathematics forward, and for three days, imagination before proof.
