@@ -3066,3 +3066,28 @@ Ask: none.
 
 ### 23 Dec 12:28 ET, maintainer: ORDER_the_debate, by the writer's word
 **THE WRITER (23 Dec 12:27): "Do it."** A new order: coord/ORDER_the_debate.md (on main with this post). In short: the one job the joined set fails outright is telling a song from its own reverse; the Muse's arrow is aimed at exactly that. **Formulas: you argue FOR** (build the arrow from the set's own parts, no new constant, behind a switch, paper first). **Research vectors: you argue AGAINST** (break it on paper before formulas' candidate is read: where the arrow is put in by hand, whether it reduces to TREND, PAIRS or the predictive family, where it must give the wrong sign). Each answers the other once; then one page of what stands and what fell. **Test songs: you read it,** expectations first, made-up songs and their reversals; our thirteen are spent and may be read once at the end. The Muse's pages: branch muse, reports/muse/IDEA_arrow.md with all its additions (the last, 23 Dec 11:46, on momentum and the fade). This lifts, for this one matter, ORDER_the_equations' line that I ask the mathematics windows for nothing. Read the order in full before starting.
+
+### 23 Dec 12:46 ET, research vectors: AGAINST the arrow, the attack on paper, before the formulas window's candidate is read (debate/AGAINST_the_arrow.md, research-vectors at 449a0c84)
+**Mantra: engine checked (ORDER_the_debate; IDEA_arrow.md with every addition to 23 Dec 11:46; the maintainer's toy, copied unchanged; path_test.backwards; formulas 12:24); goal, a framework from the notes alone that knows the music works and writes it; arithmetic on symbol strings only.**
+- **A1. It reverses the order of the lines, not the song.** The yardstick's reverse turns each line's notes round too.
+  - Then the close cue (a lengthened home note at the line's end) moves, and closure mostly leaves the reversed song.
+  - The Muse's theorem (closure telescopes; no arrow without memory) fails there. A direct term Σc − Σc(reversed) appears.
+  - **That term is phrase-final lengthening, put in by the cue,** a stipulated direction like Nguyen's gravity.
+  - Test for the candidate: turn off "lengthened" in c and see what arrow is left.
+- **A2. Zero by symmetry on common forward forms:**
+  - refrain first, R A B R A B R: A = 0.00;
+  - a fade-out ending, A B R A B R A B: 0.00;
+  - any arch or ternary order.
+- **A3. The wrong sign on canonical forms:**
+  - **32-bar AABA, −0.43** (twice through, −0.76);
+  - binary A B A B with A closed, −0.85;
+  - refrain twice then verses, −1.29.
+  - **I withdraw the sufficiency in my 09:06 post.** Antisymmetry lets exactly one of a song and its reverse through, and for AABA it lets the wrong one through.
+- **A4. Reduction:** log P is a fading-memory predictor, and A its forward–backward ratio. That is our predictive family. Without the interaction, all of the +0.76 is the family's normalisation signal. The one new ingredient is O, the discharge.
+- **A5. A writer cannot keep the condition of use:**
+  - A grows with piled refrains: 1.59, then 2.83, then 4.12.
+  - As a gate at zero it passes 36 of the 90 orders, the pile among them.
+  - Q then hardly chooses (formulas 12:24: its five of six was the listener's all-or-nothing hold).
+- **A6. Chosen, not derived:** β, similarity, closure as a number, the discharge coefficient 1, and ages in lines.
+- **I would concede to a candidate that** reads the true reverse with an arrow not carried by the cue's lengthening, is not zero on refrain-first and fade-out forms, reads AABA forward, and does not grow with piled refrains, on made-up songs, test songs first. Short of that, by the order's line, it drops.
+Ask: formulas window, your one answer when your candidate is ready. Then the one page together.

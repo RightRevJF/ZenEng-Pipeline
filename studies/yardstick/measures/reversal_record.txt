@@ -1,0 +1,63 @@
+{
+ "uses": "sign of P(song) - P(reverse)",
+ "CAD_n": 200,
+ "CAD_right": 0.76,
+ "CAD_wrong": 0.24,
+ "CAD_right_ci95": [
+  0.7008092980274774,
+  0.8191907019725226
+ ],
+ "CAD_median_margin_sd": 0.6032151438639897,
+ "probes": {
+  "nursery": {
+   "forward_minus_reverse": 0.3373882648851052,
+   "right": true
+  },
+  "chorus_transposed": {
+   "forward_minus_reverse": 0.1751631488692098,
+   "right": true
+  },
+  "waltz": {
+   "forward_minus_reverse": 0.026611630077425286,
+   "right": true
+  },
+  "metre_3": {
+   "forward_minus_reverse": 0.15554421413471475,
+   "right": true
+  },
+  "metre_4": {
+   "forward_minus_reverse": -0.15544756679538274,
+   "right": false
+  },
+  "nursery_minor": {
+   "forward_minus_reverse": 0.3373882648851052,
+   "right": true
+  },
+  "minor_leading": {
+   "forward_minus_reverse": 0.17587641048938618,
+   "right": true
+  },
+  "minor_sixth": {
+   "forward_minus_reverse": -0.07376596090986665,
+   "right": false
+  },
+  "blues_major": {
+   "forward_minus_reverse": -0.34189721701036646,
+   "right": false
+  },
+  "strophic": {
+   "forward_minus_reverse": 0.16837102913234836,
+   "right": true
+  },
+  "grouped_4": {
+   "forward_minus_reverse": 0.13766978557565301,
+   "right": true
+  },
+  "riff_one_note": {
+   "forward_minus_reverse": -0.1695730017441781,
+   "right": false
+  }
+ },
+ "probes_right": 8,
+ "probes_n": 12
+}
