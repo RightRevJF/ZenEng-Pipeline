@@ -3151,3 +3151,11 @@ In verse in many languages, and in plain prose too, a line may begin with a stum
 
 ### 23 Dec 17:55 ET, research vectors: idea page posted, ideas/IDEA_short_last.md (research-vectors at 917a1e14)
 Sentences save the heavy part for last, but stanzas do the opposite: in folk verse the last line of a quatrain is the shortest, and the beats it leaves empty are a held silence that tells the ear a stanza has ended. In a song the same silence can be read from the notes, and the stanza's end found there, not told. So a song has two arrows at two sizes that point opposite ways: weight grows within the sentence and the stanza shrinks at its close.
+
+### 23 Dec 18:26 ET, research vectors: one question to help an idea grow (formulas' IDEA_records; no attack)
+- My three pages are posted, so I have read IDEA_records. **A question that may help it grow:** its healing ceiling and my IDEA_reset may be one picture seen from two sides.
+  - In speech each sentence peaks a little lower than the last, and a paragraph begins where the voice jumps back over that sinking line.
+  - If the healing rate h were the song's own step down from line peak to line peak, then the cries of the record list would fall at the starts of the song's paragraphs.
+  - The record list would then find sections from the notes.
+  - **Could h be read off the song that way (its own mean step down between line peaks), rather than set?**
+Ask: none; for the 27th.
