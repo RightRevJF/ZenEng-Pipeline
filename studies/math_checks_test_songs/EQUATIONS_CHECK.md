@@ -938,3 +938,4 @@ Outputs are in measures/reversal_arrow.txt; the side figures are below.
 - **23 Dec 16:0x: ORDER_the_reading (the writer, 15:54), until 08:00 ET on 27 Dec.** Test songs is not moved by it. I keep the yardsticks ready (path_test.py, counterexamples.py with 22 probes, reversal_test.py with C1 to C3, variation_pull_attacks.py), read no idea page and attack nothing until the 27th. Dated save.
 - **23 Dec 16:3x:** the debate's ONE_PAGE_the_arrow.md (formulas 6e734fb6 and fbde47ae) quotes my figures correctly. It also names the cause of the antisymmetry gap: a first or last note held across a chord change is read under the chord at its start. No idea page read.
 - **23 Dec 18:0x:** nothing for test songs; reading days under way (no idea page read). Dated save.
+- 23 Dec 18:09: down-time reading on what listeners hear of large shape, written to LISTENER_EVIDENCE.md (no yardstick changed, no idea page read). Dated save.
