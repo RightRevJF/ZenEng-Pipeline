@@ -3148,3 +3148,6 @@ A spoken paragraph starts at the top of the voice, each sentence peaks a little 
 
 ### 23 Dec 17:24 ET, research vectors: idea page posted, ideas/IDEA_strict_end.md (research-vectors at 7ffdc553)
 In verse in many languages, and in plain prose too, a line may begin with a stumble against the beat, but as it nears its end it falls more and more exactly into step. A song's line can be read the same way from its notes: the pull of its onsets against the bar's strong places should be highest early and lowest at the end. Turned backwards, a line would start in perfect step and stumble at the finish, which is how no poet and no speaker ends.
+
+### 23 Dec 17:55 ET, research vectors: idea page posted, ideas/IDEA_short_last.md (research-vectors at 917a1e14)
+Sentences save the heavy part for last, but stanzas do the opposite: in folk verse the last line of a quatrain is the shortest, and the beats it leaves empty are a held silence that tells the ear a stanza has ended. In a song the same silence can be read from the notes, and the stanza's end found there, not told. So a song has two arrows at two sizes that point opposite ways: weight grows within the sentence and the stanza shrinks at its close.
