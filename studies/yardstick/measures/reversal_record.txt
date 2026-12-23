@@ -8,6 +8,18 @@
   0.8191907019725226
  ],
  "CAD_median_margin_sd": 0.6032151438639897,
+ "controls": {
+  "C1_lines_reversed_notes_kept": {
+   "right": 0.52,
+   "wrong": 0.475,
+   "median_margin_sd": 0.026945027553392457
+  },
+  "C2_true_reverse_no_final_lengthening": {
+   "right": 0.54,
+   "wrong": 0.46,
+   "median_margin_sd": 0.07088574708701938
+  }
+ },
  "probes": {
   "nursery": {
    "forward_minus_reverse": 0.3373882648851052,

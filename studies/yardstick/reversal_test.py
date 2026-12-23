@@ -9,6 +9,8 @@ Made-up songs only. Two sets, both built forward by construction:
   PROBES the probes of counterexamples.py that are written forward with closes home (named below).
 For each song the measure is read on the song and on path_test.backwards(song). A module may give its own
 direction quantity as A(song) (positive = forward); else the sign of P(song) - P(backwards(song)) is used.
+Two controls (research vectors, 23 Dec 13:15, before any candidate): C1 the order of lines reversed with each
+line kept forwards; C2 the true reverse after every line's last note is set to the line's mean length.
 Printed: the share of CAD songs read in the right direction (with its 95% interval), the median margin in units of
 the measure's spread over CAD, and the probes one by one.
 
@@ -42,6 +44,27 @@ def cadenced(song):
                 if len(ch) >= 2: ch[-2] = (ch[-2][0], 4)
     return s
 
+def lines_reversed(song):
+    """Research vectors' C1 (23 Dec 13:15): the order of lines reversed across the song, each line kept forwards;
+    the section shape (how many lines each section holds, and its kind) kept."""
+    s = copy.deepcopy(song); flat = [(ln, ch) for sec in s["sections"] for ln, ch in zip(sec["lines"], sec["chords"])][::-1]
+    it = iter(flat)
+    for sec in s["sections"]:
+        pairs = [next(it) for _ in sec["lines"]]; sec["lines"] = [a for a, _ in pairs]; sec["chords"] = [b for _, b in pairs]
+    return s
+
+def no_final_lengthening(song):
+    """Research vectors' C2: every line's last note set to the line's mean note length (rests included in the
+    mean); the line's last chord span is changed by the same amount, so harmony stays aligned."""
+    s = copy.deepcopy(song)
+    for sec in s["sections"]:
+        for i, ln in enumerate(sec["lines"]):
+            if not ln: continue
+            mean = sum(d for d, _ in ln) / len(ln); d, m = ln[-1]; ln[-1] = (mean, m); diff = mean - d
+            ch = sec["chords"][i]
+            if ch: ch[-1] = (max(ch[-1][0] + diff, 1e-6), ch[-1][1])
+    return s
+
 def load(path):
     sp = importlib.util.spec_from_file_location("measure_under_test", path); m = importlib.util.module_from_spec(sp)
     sp.loader.exec_module(m); return m
@@ -55,10 +78,21 @@ def read(mod, n=200):
         a = np.array([A(x) for x in cad]); right = a > 1e-12; wrong = a < -1e-12; margin = a / (float(np.std(a)) or 1e-9)
     else:
         right = f > b + 1e-12; wrong = f < b - 1e-12; margin = (f - b) / sd
+    def share(pairs):
+        if A is not None:
+            return None
+        ff = np.array([P(x) for x, _ in pairs]); bb = np.array([P(y) for _, y in pairs])
+        return {"right": float(np.mean(ff > bb + 1e-12)), "wrong": float(np.mean(ff < bb - 1e-12)), "median_margin_sd": float(np.median((ff - bb) / sd))}
+    c1 = [(x, lines_reversed(x)) for x in cad]
+    c2 = [(no_final_lengthening(x), PT.backwards(no_final_lengthening(x))) for x in cad]
+    controls = {"C1_lines_reversed_notes_kept": share(c1), "C2_true_reverse_no_final_lengthening": share(c2)}
+    if A is not None:
+        controls = {"C1_lines_reversed_notes_kept": None, "C2_true_reverse_no_final_lengthening": None,
+                    "note": "with A(song) given, the controls read P(song) - P(control) only if P exists"}
     p = float(np.mean(right)); se = math.sqrt(max(p * (1 - p), 1e-9) / len(cad))
     out = {"uses": "A" if A is not None else "sign of P(song) - P(reverse)", "CAD_n": len(cad),
            "CAD_right": p, "CAD_wrong": float(np.mean(wrong)), "CAD_right_ci95": [p - 1.96 * se, p + 1.96 * se],
-           "CAD_median_margin_sd": float(np.median(margin)), "probes": {}}
+           "CAD_median_margin_sd": float(np.median(margin)), "controls": controls, "probes": {}}
     pr = C.probes()
     for k in FORWARD_PROBES:
         s = pr[k]; r = PT.backwards(s)
