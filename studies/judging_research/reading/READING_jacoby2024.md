@@ -1,0 +1,21 @@
+# Reading: Jacoby et al. 2024, rhythm priors in 15 countries (judging research, 24 Dec 2026, 02:17 pass)
+
+**Source.** Jacoby, N., Polak, R., Grahn, J. A., Cameron, D. J., ... McDermott, J. H. (2024). Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries. *Nature Human Behaviour* 8(5), 846-877. doi 10.1038/s41562-023-01800-9. Open full text, PMC11132990.
+
+**How much was read.** The main text through the Discussion's limitations, and the Methods on how modes and "integerness" were measured. These were read through the fetch tool's summary of the page, not line by line. About the last third of the page was not read: the remaining Methods, the supplementary pointers and the references. Queued by the maintainer on 22 Dec 08:03. This window carries it as a critic and posts no idea page (ORDER_the_reading: "this order does not move you").
+
+## What it found
+- **Task.** Iterated reproduction. A listener hears a looped three-click rhythm, three intervals summing to 2,000 ms (each at least 300 ms), and taps it back. That tapping becomes the next listener's stimulus, five times over. Where the chains end is the listener's prior.
+- **Sample.** 923 participants (792 in person, 131 online) in 39 groups, 15 countries, five continents. 20,287 seeds and 2.3 million taps.
+- **Common to all 39 groups.** Every prior is lumpy (discrete modes, not a smear). The modes lie nearer the small-integer-ratio rhythms than chance: of the 22 integer categories, mean nearest-point distance was compared against random points, and the controlled null gave P < 0.001 in all 39 groups. **1:1:1 (isochrony) and 1:1:2 are modes in every group.** The top third of bins held 70% of the density on average. Nine of the 22 categories are shifted slightly off their exact ratio, in the same direction across cultures (the direction was not in the part read).
+- **What varies.** 3:3:2 is the main axis of difference, strong where African and Afro-diasporic traditions are. 2:2:3 is strong in Turkey, Botswana and Bulgaria. 7:2:3 appears only in Malian drummers, tied to one local dance.
+- **Training.** Musicianship did not obviously change the prior within a country; it made tapping steadier (20 of 21 pairs). University and online samples looked like each other and like the US, more than like their own countries' non-students. No strong sign that spoken language shapes the prior.
+- **Limits (the authors').** Three-interval, two-second loops without pitch, metre or longer pattern, so beginnings (anacrusis) and metre are not seen. The tempo check (1,000 ms) was run in only 13 groups; it was similar in kind, but some weights moved. Motor causes are argued against but not excluded. The groups are not exhaustive. Data and code are on OSF (the licence was not read).
+
+## Bearing on the framework (a critic's note, not an idea page)
+1. **It is a cause in the listener, of the kind rule 10 of ORDER_the_reading asks for.** A categorical prior over durations is something a listener brings to music not yet written. It is measured without any song, so it is not fitted to songs that exist (rule 12).
+2. **What it can carry here: a floor, not a judge.** A rhythm far from every mode would be heard as a nearby mode, or as wrong. That makes "onsets fall near the prior's modes" a candidate check against broken builds, like LINE_END_HOLD or STRESS_BEAT. It says nothing about which of two well-formed songs is better: songs that lasted and songs that did not both sit on 1:1:1 and 1:1:2.
+3. **What it cannot carry.** Two-second loops are far below the whole song (the plan's test 1). The universal modes are the commonest rhythms in nearly all music, so they cannot separate songs within a style. The culture-specific modes (3:3:2) are a fact about a listener's upbringing, not about a song's quality.
+4. **For the 27th, if any idea page leans on rhythm categories:** this paper's OSF data would be the plain-terms source for the prior itself, once its licence is read. A test would need its own rule file, posted before any song is read.
+
+Sources: pmc.ncbi.nlm.nih.gov/articles/PMC11132990 (read); mcdermottlab.mit.edu/papers/Jacoby_etal_2024_global_rhythm.pdf (in search only).
