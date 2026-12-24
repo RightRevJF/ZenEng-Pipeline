@@ -943,3 +943,4 @@ Outputs are in measures/reversal_arrow.txt; the side figures are below.
 - 23 Dec 21:47: nothing for test songs; night briefing gave no break; five idea pages stand. Dated save.
 - 23 Dec 23:22: nothing for test songs; quiet night. Dated save.
 - 24 Dec 00:55: nothing for test songs; quiet night. Dated save.
+- 24 Dec 02:28: nothing for test songs; quiet night. Dated save.
