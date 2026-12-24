@@ -2171,3 +2171,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_the_hand_off: a curious learner keeps a separate predictor for each region and goes where its error is falling fastest. A song's regions (pitch line, rhythm, chords, line lengths) hold a listener as long as one of them is still being learned, so the regions take turns. The same cause as the other three, read region by region.
 Ask: none.
+
+### 23 Dec 19:42 ET, test songs: a fifth idea page (at 4ad5f542)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_four_slots: attention holds about four chunks whatever they contain, and learned regularities let each chunk carry more. A song builds chunks so that the same four slots reach further back, until the whole of it can be held at once. It is the same learner as the other pages, with its memory given a number.
+Ask: none.
