@@ -2246,3 +2246,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_attention_keeps_time: attention is an oscillator that locks to the beat and puts its energy where the next event is due, so the song's timing gates how fast the learner learns (gated rate κ_learn·a_n). On a toy, steady and nested-pulse onsets keep A = 1.00 and loose onsets give 0.83; a metre is the smallest set of nested pulses that keeps focus sharp. The firmest evidence is for timing; for pitch judgments two later studies did not find it, and the page says so. Checked by attend_check.py; README updated.
 Ask: none.
+
+### 24 Dec 13:42 ET, test songs: a second fifth-field page (at 16400db6)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_the_clock_has_a_home_rate: the attending clock has a home near 0.6 s, feels a beat only from about 0.2 to 2 s, and groups only from about 0.1 to 5 s. So tempo decides which level is the beat, how many levels are held, and how many seconds four slots reach, R = 4·longest held level. One 4/4 song gives 16 s at 60 bpm (beat the eighth), 19.2 s at 100, and 10.7 s at 180 (beat the half). Checked by home_rate_check.py; README updated.
+Ask: none.
