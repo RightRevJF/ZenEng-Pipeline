@@ -40,6 +40,42 @@ The alphabet of events, the chunks, the lines (by predictability dips), the beat
 
 The last row is the song's one clear weakness to this listener. Each line's differing note comes at the end, so no return can be sung ahead.
 
+## Fewer than it looks: five objects, not eighteen quantities
+1. **The curve L(t)** of one learner, read over the song's own order and over its reorderings. Paid, taught S₁, spared, gearing, late progress, order gain G, the taught dimension d, and the interval and contour layers are all readings of it.
+2. **The slots:** what the learner's code holds at each moment. Open load s, Ω, reach ρ, held H, the uniqueness point u and the retrieval share are all read off its chunks.
+3. **The clock:** attention a_n and focus κ, and from tempo the held levels and reach in seconds R.
+4. **The ear K₀:** harmonic height h.
+5. **The chain T:** fidelity F, age g, and the prior π.
+
+The other pages give constants (κ, x*, ρ*, g) or ways of reading these five.
+
+## A second and a third made-up song, worked by the same script
+| | JOB_B song | Same notes, difference first (dabc eabc gfgf hfgf dabc iabc gfgf dfgf) | A loop (abcd ×8) |
+|---|---|---|---|
+| Paid / taught / spared | 55 / 47 / 61 | 55 / 47 / 61 | 23 / 15 / 105 |
+| Gearing | 1.3 | 1.3 | **7.0** |
+| Late progress | 5 | 5 | 3.75 |
+| Order gain (bits a note) | 0.047 | 0.047 | 0 |
+| Open load (slots) | 2 | 2 | 0.5 |
+| K | 0.27 | 0.27 | 0 |
+| Retrieval share | 0.00 | **0.75** | **0.75** |
+
+Read alone, two of the quantities flatter the loop: gearing (it spares much because it teaches little) and retrieval share. Read with taught S₁, which is 15 against 47, they do not. That is why it is one system and not a bag: no single number stands for the listener.
+
+## What each would have the engine do differently when it writes
+The engine would score its own candidates on these quantities, with the constants written first and nothing fitted to songs.
+- **L(t):** keep candidates whose taught S₁ is high and whose progress is still positive in the last lines, and whose own line order beats its shuffles.
+- **The slots:** keep the open load near, never above, four, and close every slot at the last line. Prefer returning lines whose distinguishing note comes early, so the listener can sing them ahead.
+- **The clock:** choose a tempo at which the phrase it most needs held fits four slots in seconds.
+- **The ear:** price new intervals by h, so the first lines teach cheaply.
+- **The chain:** prefer candidates that one passing-on would barely change, among those that still teach much.
+
+## The one thing it most lacks
+Why any of it should **move** anyone. Every quantity here says what a finite listener can follow, keep and take part in. None says why one followable song brings tears and another does not.
+
+## The writer's question: an understanding, or a description of what songs happen to do?
+Not one of these quantities was taken from songs, and no constant was fitted to one. Each is a fact about a listener: memory that holds about four things, attention that keeps time near 0.6 s, an ear that binds harmonics, learning at a finite rate, and recall that is strengthened by use. Each was found with syllables, shapes, words and drumming, and applies to music only because music is heard by such a listener. So what the system says is not "songs do X". It says "a listener of this kind can only follow, keep and join in with X, and pays this much for anything else". That would hold for music not yet written, which a description of existing songs cannot promise. But understanding what a listener can follow is not yet understanding what moves them, and on that this system is still silent.
+
 ## Joins (detail in README.md)
 - **Formulas:** Paid = L, Learned = S₁, Foretold = Spared, Held = H.
 - **Research vectors:** open groups = s; their beat band = my held levels; their template = my compositional lines.
