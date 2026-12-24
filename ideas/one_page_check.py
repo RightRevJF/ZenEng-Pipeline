@@ -1,9 +1,17 @@
 """Research vectors, ONE_PAGE (24 Dec): every quantity of the system worked on any made-up song.
 Song 1 = JOB_B's eight lines; song 2 = JOB_B_second_song. Nothing fitted; constants are stated choices
-(sigma0 = 0.02 cycle; pointer 2 bits; height 3 bits; half counts; dP_unit = 0.5 beat). Made-up songs only."""
+(sigma0 = 0.02 cycle; ear's blur for lengths h = 0.25 octave, told; pointer 2 bits; height 3 bits; half counts; no threshold for the unit: the kinds test). Made-up songs only."""
 import math, statistics as st
 from open_load import song as song1, load, reverse, lines_of
-SIG0, DP_UNIT, PTR, HGT = 0.02, 0.5, 2, 3
+SIG0, PTR, HGT = 0.02, 2, 3
+H_EAR = 0.25                      # the ear's blur for lengths, in octaves: TOLD (named; to be taken from the literature)
+def kinds(v, h=H_EAR):
+    """kinds = the peaks of the heard spread (Maye, Werker and Gerken: modes), each value blurred by h in log2.
+    See kinds_by_modes.py for the same sets at h = 0.1, 0.25, 0.4."""
+    x = [math.log2(t) for t in v]; lo, hi = min(x) - 3*h, max(x) + 3*h
+    g = [lo + i*(hi-lo)/2000 for i in range(2001)]
+    f = [sum(math.exp(-((t-c)/h)**2/2) for c in x) for t in g]
+    return [2**g[i] for i in range(1, 2000) if f[i] > f[i-1] and f[i] >= f[i+1]]
 def shape(ln): p = [x[2] for x in ln]; return tuple((d, b - a) for (d, a), b in zip([(x[1], x[2]) for x in ln], p[1:])) + ((ln[-1][1],),)
 def steps(ln): p = [x[2] for x in ln]; return tuple(b - a for a, b in zip(p, p[1:]))
 def nruns(sh): return 1 + sum(1 for a, b in zip(sh, sh[1:]) if a != b) if sh else 1
@@ -18,14 +26,14 @@ def check(song, name):
         else: r += d
     if r: runs.append(r)
     dP = st.pstdev(runs) if runs else 0.0
-    print(f"class: median note {dmed}; %H = {100*held/sum(durs):.0f}%  passing runs {runs}  dP = {dP:.2f} -> unit = {'span' if dP < DP_UNIT else 'held note'}")
+    hon = [n[0] for n in notes if n[1] > dmed]; spans = [b - a for a, b in zip(hon, hon[1:])]
+    sk = kinds(spans) if spans else [0]
+    print(f"class: median note {dmed}; %H = {100*held/sum(durs):.0f}%  passing runs {runs}  dP = {dP:.2f}  spans {spans} -> span kinds {[round(x,2) for x in sk]} -> unit = {'span' if len(sk) == 1 else 'held note'}")
     e = [(notes[i+1][0]-notes[i][0]) - round((notes[i+1][0]-notes[i][0])*4)/4 for i in range(len(notes)-1)]
     sig = max(SIG0, math.sqrt(sum(x*x for x in e)/len(e)))
     print(f"attention: rms miss {sig:.2f} cycle; a note 0.1 beat late weighs z = {0.1/sig:.1f}")
-    m = sum(durs)/len(durs); tot = sum((x-m)**2 for x in durs)
-    ss = lambda v: sum((x - sum(v)/len(v))**2 for x in v) if v else 0
-    R = (ss([x for x in durs if x <= m]) + ss([x for x in durs if x > m])) / tot if tot else 1.0
-    print(f"kinds of length: R = {R:.2f} (one bell 0.36) -> {'two kinds' if R < 0.2 else 'one kind'}")
+    kl = kinds(durs)
+    print(f"kinds of length (modes at h = 0.25 octave): {len(kl)}: centres {[round(x,2) for x in kl]}")
     o, stz, H, omega, peak, lag, Ts = load(song)
     k1 = next(i for i, x in enumerate(o) if x[4]) + 1                        # lines in the first stanza
     first = [n for ln, r in L[:k1] for n in ln]; ends = {ln[-1][0] for ln, r in L[:k1]}

@@ -15,8 +15,8 @@
 ## The two songs side by side
 | Quantity | Song 1 | Song 2 |
 |---|---|---|
-| %H; ΔP; counted unit | 43%; 0.70; held note | 39%; 1.46; held note |
-| Kinds of length (R) | 0.00: two | 0.39: one (see exactness 1) |
+| %H; ΔP; counted unit | 43%; 0.70; held note | 39%; 1.46; the span (see JOB_B_exactness) |
+| Kinds of length | two | three: ½, 1, 2 (after JOB_B_exactness; the split test said one) |
 | Long-last-note sign, from stanza 1 | w⁺ +2.42, w⁻ −1.14 | w⁺ +2.62, w⁻ −0.93 |
 | Stanzas | (0, 15), (16, 31) | (0, 12), (12, 16), (18, 25.5) (see exactness 2) |
 | Held H; mean Ω; peak; U | 27.0; 1.69; 2; 1.0 s | 22.0; 1.60; 2; 0.0 s |

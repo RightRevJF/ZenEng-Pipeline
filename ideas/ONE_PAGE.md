@@ -2,9 +2,9 @@
 
 ## The system in ten lines
 1. **The one cause.** The listener commits to a grouping as early as the notes allow, and can revise it only by what comes after. Every line below is this cause at one size.
-2. **What to count.** Before it has any units, the listener splits the notes into held and passing. Two numbers from that split choose the unit it counts: %H, the share of time held, and ΔP, how unevenly the passing runs fall. (IDEA_the_rhythm_class)
+2. **What to count.** Before it has any units, the listener splits the notes into held and passing. %H is the share of time held. The unit it counts is the span from held note to held note when those spans form one kind (line 4's test), and the held note itself when they do not. (IDEA_the_rhythm_class; made exact in JOB_B_exactness)
 3. **Where to aim.** Attention is a pulse aimed at the next expected onset. How sharp the aim is gets learned from how close past notes fell, and a miss weighs its size divided by that aim: z = |e|/σ. (IDEA_the_attending_oscillator)
-4. **What is "the same".** Values are kept as kinds, learned from how the heard values are spread. A gap makes a border, measured by the split ratio R against a single bell's 0.36. Differences inside a kind are drawn together. (IDEA_the_learned_categories)
+4. **What is "the same".** Values are kept as kinds, learned from how the heard values are spread. The kinds are the peaks of that spread, each value blurred by the ear's resolution h. Differences inside a kind are drawn together. (IDEA_the_learned_categories; made exact in JOB_B_exactness)
 5. **Signs of an end.** A long last note, a silence, a reset over the last peak, and braking add as log-odds. Each sign's weight is learned from the ends the song has already shown. (IDEA_evidence_adds, IDEA_the_learned_cue, IDEA_end_weight, IDEA_reset, IDEA_braking)
 6. **What stays open.** A group stays open until its end is certain. The open load s(t) gives what is held H, the mean load Ω, the peak load, and the uncertain-end time U. (JOB_B)
 7. **What a border costs.** At a boundary, whatever is still open is lost: λ = s at the boundary. (IDEA_doorway, IDEA_error_boundary)
@@ -32,15 +32,15 @@
   - the pull toward a kind's centre, λ = ½;
   - the pointer cost, 2 bits;
   - the half counts in a sign's weight;
-  - **the ΔP at which the counted unit changes** (0.5 beat here). The rhythm-class page gives no value; this is a choice I name.
+  - **the ear's blur for lengths, h = 0.25 octave.** It is named, not yet taken from the literature, and the number of kinds depends wholly on it (JOB_B_exactness).
 - **Pitch as heights only.** It has no ear: no cost for a relation between two pitches, and no home note.
 
 ## Every quantity on JOB_B's eight made-up lines (`one_page_check.py` → `one_page_check.txt`)
 | Quantity | Value |
 |---|---|
-| %H, ΔP; counted unit | 43%, 0.70 beat; the held note (the short lines run into the next line) |
+| %H; spans; counted unit | 43%; spans 4, 4, 8, 4, 4 form two kinds, so the unit is the held note |
 | Aim of attention; weight of a note 0.1 beat late | σ = 0.02 (floor: every onset on the grid); z = 5.0 |
-| Kinds of length | R = 0.00 → two kinds, short and long |
+| Kinds of length | two peaks at h = 0.25: 1 and 2 beats |
 | Long-last-note sign, from stanza 1 | on 3 of 4 ends, 0 of 7 other notes: w⁺ = +2.42, w⁻ = −1.14; at line 5's long note the chance of an end is 0.86 |
 | Line ends certain | lines 1–3, 5–7 by the long note; lines 4 and 8 by silence; stanzas (0, 15) and (16, 31) |
 | Held H; mean Ω; peak; U | 27.0 slot-s; 1.69; 2; 1.0 s |
@@ -49,7 +49,7 @@
 | Shortest account | 45 bits against 66 literal; one re-telling, at note 5 (1 bit) |
 | Arrow | 41.0 / 27.0 = 1.52 |
 
-A second made-up song is worked the same way in JOB_B_second_song.md. It compresses to 71 of 81 bits, and its arrow is 1.88. It showed two places where the quantities are not yet exact: the test for kinds sees one heap or two, not three; and a reset closes a stanza.
+A second made-up song is worked the same way in JOB_B_second_song.md. It compresses to 71 of 81 bits, and its arrow is 1.88. It showed two places where the quantities were not exact. The kinds test is now made exact as peaks (JOB_B_exactness); a reset closing a stanza is left as defined, for the 27th.
 
 ## Joins
 - **Test songs:** my s(t) is their open load. Their predictability dips are the slow signal my signs learn from. Their clock near 0.6 s is the period my attention locks to.
