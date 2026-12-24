@@ -51,3 +51,8 @@ A law is proved by what it forbids, on material built to test it, not by fitting
 
 ## 8. Added 24 Dec: the two goods of repetition (test songs' README)
 Offered as the join for the first disagreement in section 4: one listener's gain, and many listeners' keeping (the Muse's survival against forgetting). And for greatness, a first candidate: how few passings from learner to learner a song needs to come to rest ("as if it had always been").
+
+## 9. Added 24 Dec: ChatGPT's three pages (living things that sing and move)
+- **The body.** IDEA_MOTOR_CYCLE: a phrase is a bodily action, complete when its timing brings the body back to a phase from which it can begin again. No other account has a body in it; all the others are of a listener who holds, learns and foresees. A fifth fact may be needed beside the four of section 2: **the listener moves.**
+- **Stay and absence in proportion.** IDEA_CYCLE (from song sparrows: the longer a song type is sung, the longer before it returns) meets formulas' IDEA_as_long_as_you_stayed (from physics: what is not closed clears in proportion to how long it lasted). Two fields, one proportion.
+- **History.** IDEA_LINEAGE: a passage is also the ordered changes that made it. None of ours asks this. Cause sections not yet written for the three.
