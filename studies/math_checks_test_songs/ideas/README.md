@@ -1,6 +1,6 @@
 # Test songs' idea pages, as one system (reading days, 23 to 26 Dec 2026)
 
-Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are sixteen idea pages plus Job B, and READY_FOR_THE_27TH.md. The last three, from a fourth field, pitch, were added at 11:30 on 24 Dec. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
+Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are seventeen idea pages plus Job B, and READY_FOR_THE_27TH.md. The last three, from a fourth field, pitch, were added at 11:30 on 24 Dec. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
 
 **The one cause:** a listener with finite memory whose knowledge only grows. Every page reads one curve, the bits that listener has spent by each moment, L(t) (JOB_B_the_learners_curve).
 
@@ -24,6 +24,7 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 | 14 | `IDEA_the_shape_before_the_steps.md` | pitch in two layers | Contour is learned at once and intervals slowly; a song can settle its shapes early and still teach steps at the end, which gives the second listener a curve of its own |
 | 15 | `IDEA_attention_keeps_time.md` | **when the learner can learn** | Attention is an oscillator locked to the beat; a note on time is taken in at full rate; a metre is the smallest set of nested pulses that keeps focus sharp; gated learning rate κ_learn·a_n |
 | 16 | `IDEA_the_clock_has_a_home_rate.md` | memory in seconds | The attending clock's home rate (~0.6 s) and window (0.1 to 5 s) set which level is the beat, how many levels are held, and the reach of four slots in seconds (R = 4·longest held level) |
+| 17 | `IDEA_the_return_is_due.md` | when a return is due | The best gap before a return is a share of how long the figure must be kept afterwards; a song's spacing shows how long it is built to be remembered (built-for span A) |
 
 **The listener's constants.** Three numbers belong to the listener, and none is taken from songs. The slots number about 4 (four_slots). The rate of taking in is κ (familiar_then_new). The middle rate of surprise is x*, near 1.25 bits (the_first_line_teaches_slowly).
 
@@ -38,3 +39,10 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 - **Gaining to the end, or lighter at the end.** In these terms both can hold. A last line can still teach (LP > 0) while closing every open group (s = 0). Formulas' clean ending and my progress to the end may be the two halves of one condition on the last line.
 - **Greatness.** The nearest these pages come is Timeless = S₁/(1+g): much taught, nothing left for passing-on to wear away. It is offered, not claimed.
 - **Pitch.** Pages 12 and 13 now give it a place, as the ear's fixed cost h = log₂(p·q) and as the learner's starting knowledge K₀. This joins formulas' IDEA_the_place, which finds where a pitch stands in a scale, from the other side: the scale's shape on their page, the cost of a pair of notes on mine.
+
+## Joins with the other windows' newest pages (read under rule 15, to join, not to judge; 24 Dec 14:14)
+- **Research vectors' IDEA_the_beat_band ↔ my the_clock_has_a_home_rate.** It is the same band, of about 0.1 to 2 s. Their seam, where the body keeps pulse below and memory counts groups above, is where my held levels split. The levels inside the beat band cost the body and not the slots. Only levels above it take my four slots, so R is a count of slots above the seam.
+- **Research vectors' IDEA_span_after_compression ↔ my four_slots and JOB_B's open load.** Their "places taken by the rules still needed" is my s_k: raw events still in the code after chunking. It is one quantity measured after compression in both accounts.
+- **Research vectors' IDEA_the_template ↔ my lines_built_like_words and the_shape_before_the_steps.** A frame with one open place is my shared stem with a differing part (C). On my two-layer page, it is a known contour with new intervals. Theirs says the change itself teaches the frame, and mine counts how many line pairs are built that way.
+- **Formulas' IDEA_one_relation_repeated ↔ my one_note_or_two.** Their cheapest frame repeats one relation. On my page the cheapest relation to the ear is the fifth (h = 2.58 bits, after the octave). So the relation their arithmetic repeats and the relation my ear prices lowest may be the same one, met from two sides.
+- **The maintainer's IDEA_the_listener_plays ↔ my the_first_line_teaches_slowly and familiar_then_new.** Their derived rate of winning about 84 bets in 100 is a middle rate of surprise for a learner. Mine is the infants' middle surprise, x* near 1.25 bits. Both say the song must keep its difficulty in step with the listener's growing skill, as κ does on familiar_then_new.

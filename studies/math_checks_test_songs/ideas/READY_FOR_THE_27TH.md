@@ -26,6 +26,8 @@ So the learner's **event** of JOB_B, e = (interval in semitones, length in beats
 | Fidelity F, age g, Timeless (chain_from_noise, as_if_it_had_always_been) | the song, and the passing-on T | a toy T in the page's check | a T built from the real learner, its rule written first; π from chains started from noise |
 | Harmonic height h, line cost against the held note (one_note_or_two, the_ear_is_the_first_teacher) | pitches and a reference note | `pitch_height_check.py` | a choice of reference (the first note, the longest note, or the chord root in the record), written first |
 | Two layers, t_c and LP_i(end) (the_shape_before_the_steps) | events by line | the unit learner, used on both layers | the contour code (3 symbols) as a second learner |
+| Attention at onsets A, focus κ, gated rate κ_learn·a_n (attention_keeps_time) | onsets in beats and the tempo | `attend_check.py` (a toy oscillator) | η, α, κ₀ and the set of nested periods, written in a rule file first |
+| Held levels J, beat j*, pull w, reach R in seconds (the_clock_has_a_home_rate) | the tempo and the metre's levels | `home_rate_check.py` | the levels taken from the record's beats and bars; home rate 0.6 s, window 0.1 to 5 s and σ written first |
 
 ## The yardsticks each would meet, unchanged
 - **path_test T1 to T11:** shuffles, backwards, harmony re-chosen, rhythm re-dealt, transposition (h, the contour and the interval events are all blind to it), bars of silence, twins, return counts, damage and the clone test.
