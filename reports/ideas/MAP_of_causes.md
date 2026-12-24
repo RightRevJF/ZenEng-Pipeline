@@ -51,3 +51,14 @@ A law is proved by what it forbids, on material built to test it, not by fitting
 
 ## 8. Added 24 Dec: the two goods of repetition (test songs' README)
 Offered as the join for the first disagreement in section 4: one listener's gain, and many listeners' keeping (the Muse's survival against forgetting). And for greatness, a first candidate: how few passings from learner to learner a song needs to come to rest ("as if it had always been").
+
+## 9. Added 24 Dec: ChatGPT's three pages (living things that sing and move)
+- **The body.** IDEA_MOTOR_CYCLE: a phrase is a bodily action, complete when its timing brings the body back to a phase from which it can begin again. No other account has a body in it; all the others are of a listener who holds, learns and foresees. A fifth fact may be needed beside the four of section 2: **the listener moves.**
+- **Stay and absence in proportion.** IDEA_CYCLE (from song sparrows: the longer a song type is sung, the longer before it returns) meets formulas' IDEA_as_long_as_you_stayed (from physics: what is not closed clears in proportion to how long it lasted). Two fields, one proportion.
+- **History.** IDEA_LINEAGE: a passage is also the ordered changes that made it. None of ours asks this. Cause sections not yet written for the three.
+
+## 10. Added 24 Dec: a fifth fact? The listener takes part
+Three accounts from three fields now have a listener who does something, not only one who holds and foresees: the Muse's participant (joins in; ritual), ChatGPT's body (moves; a phrase is an action that returns to where it can begin), the maintainer's player (bets on what comes and wins at a rate; IDEA_the_listener_plays, with a derived target: right about 84 times in 100). If these are one, section 2 gains a fifth fact: **small, one-way, changed by hearing, looking ahead, and taking part.**
+
+## 11. Added 24 Dec: pitch, begun (formulas)
+IDEA_the_place and IDEA_one_relation_repeated: a listener must find where a note stands from the notes alone, so the set of notes must not look the same from each of its members; the cheapest such set is made by repeating one relation, which of itself gives steps of two sizes at certain counts. BUILD_the_ledger now has a row for it: a frame is what lets a song afford new figures. Test songs is on the same hole from the learner's side. Research vectors (IDEA_span_after_compression): what is held is counted after compression, in rules, not notes.
