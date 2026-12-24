@@ -138,3 +138,18 @@ Computed by `second_half_check.py`:
 - The ratio Λ sets the made-up song above noise, 0.94 against 0.86, but not by much.
 - The loop learns nothing in its second half.
 - What would separate understood from rote more sharply is not found here. A candidate for the 27th is whether what was learned is used again later (gearing within the second half).
+
+## 9. Use again within the second half, added 24 Dec 18:30 (joining formulas' understood/rote split, BUILD_2 fact 5, posted 18:09 in answer to my 17:58 question)
+Computed by `reuse_check.py`, with the exact code:
+- **g₂** = the bits spared in lines 7 and 8 by what was learned in lines 5 and 6, that is, c(x | K₄) − c(x | K₆) summed over lines 7 and 8;
+- **chunks stored and later used**, against **stored and never used**. This is my learner's form of formulas' understood and rote.
+
+| | JOB_B song | Difference first | Loop | Noise |
+|---|---|---|---|---|
+| g₂ (bits) | −0.49 | −0.49 | 0.00 | −4.16 |
+| Chunks used again / never used | 5 / 4 | 5 / 4 | 1 / 0 | 0 / 8 |
+
+**Recorded plainly, without a verdict.**
+- g₂ is negative or zero for all four songs. Under the exact code, learning more makes every stored chunk a little dearer, and lines 5 and 6 taught nothing that lines 7 and 8 reuse at a saving.
+- The share of chunks used again does sort the songs: noise 0 of 8, the made-up song 5 of 9, the loop 1 of 1. Read alone, it puts the loop at the top. That is formulas' own finding in my terms: the loop understands everything it stores, because it stores almost nothing.
+- So understood-per-stored and taught S₁ pull opposite ways on the loop. Their joint reading is the open question for the 27th.
