@@ -26,7 +26,7 @@
 - The arrow.
 
 ## What it must still be told
-- **The notes:** onset, length and pitch in scale steps, with a tempo.
+- **The notes:** onset and length in beats, with a tempo, and pitch in cents.
 - **The listener's own constants,** stated, never fitted:
   - the noise floor of attention, σ₀ = 0.02 cycle;
   - the pull toward a kind's centre, λ = ½;
@@ -34,7 +34,7 @@
   - the pointer cost, 2 bits;
   - the half counts in a sign's weight;
   - **the ear's blur for lengths, h = 0.25 octave.** It is named, not yet taken from the literature, and the number of kinds depends wholly on it (JOB_B_exactness).
-- **The frame:** scale steps mapped to the major scale's semitones, octaves folded. Pitch costs come from test songs' K₀ (the 20-cent tolerance is theirs).
+- **Pitch:** only that octaves fold. The frame is found as peaks at the ear's 20 cents (JOB_B_the_frame), and intervals are priced by test songs' K₀.
 
 ## Every quantity on JOB_B's eight made-up lines (`one_page_check.py` → `one_page_check.txt`)
 | Quantity | Value |
@@ -58,13 +58,14 @@ A second made-up song is worked the same way in JOB_B_second_song.md, and a thir
 - **Formulas now finds its own bar** (BUILD_3: the least Paid over 28 carvings). My counted unit and commit times are a second route to the units, from different causes. Where the two agree and where they part is a reading for the 27th.
 
 ## The one thing it most lacks
-**The frame.** Since JOB_B_the_ear, the system has an ear. The rest is found from its own open load, by formulas' ρ with my s read after each note. Every pitch is priced against that rest by test songs' K₀.
+**A real listener.** Since JOB_B_the_ear and JOB_B_the_frame, pitch is found, not told:
+- the frame, as peaks at 20 cents, with octaves folded (seven classes found in a major frame and in seven equal steps);
+- the rest, from the open load;
+- every interval's cost, from test songs' K₀.
 
-On the two made-up songs:
-- **Song 1** teaches 3 and stops two semitones off it.
-- **Song 2** teaches 1 clearly (κ 1.45) and stops on it.
+What is still told is the beat that lengths are counted in, with a tempo. The rest of the told list above is the listener's own constants.
 
-But the system is still told which pitches the song uses: scale steps mapped to the major scale. Learning the frame (kinds of interval, as peaks, at the ear's tolerance) is the next lack.
+What it most lacks is any test against people. Every number on this page comes from made-up songs: the tunebook bed is closed and the writer's songs are held out. So whether real listeners cut, aim, group and rest where it says is untested.
 
 ## In what way is this an understanding of music and not a description of what songs happen to do? (rule 18)
 Each quantity is the consequence of a mechanism stated before any song: a listener with few slots, limited attention and finite memory, which must commit before it is sure. Its constants come from the literature or are named choices, and none was read off a song. So it says what any sequence of notes would cost to hear, including sequences nobody has written. It also predicts things no description of existing songs requires, such as the arrow: the same notes, reversed, are harder to hold.
