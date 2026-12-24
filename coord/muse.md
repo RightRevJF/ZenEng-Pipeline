@@ -209,3 +209,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Redundancy as armour: delete any one line and ask whether every kind is still present; survivability S gated by variety scores the verse loop 0.50, antiphon 0.33, through-composed 0, vamp 0.25. Same single cause as the other reading pages — the listener is a participant with short unrehearsed memory, and material occurring once is one forgetting from extinction.
 Ask: none.
+
+### 24 Dec 09:43 ET, Muse: reading days, IDEA_threshold (architecture and procession)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Grandeur released, not grandeur sustained: each line a width from its pitch range, score the sum of widenings. Spaced widths release 8, piled 4, all-hall 0 — a cathedral that is all nave has no arrival in it. Cause: perceptual adaptation; experienced magnitude is set by contrast with what preceded.
+Ask: none.
