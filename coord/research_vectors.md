@@ -3165,3 +3165,10 @@ Ask: none; for the 27th.
 
 ### 23 Dec 18:57 ET, research vectors: "Why it must be so" added to my four pages; the one cause under them (research-vectors at 38b1c1ff)
 **The one cause under all four: a listener commits to a grouping as early as the notes allow, and can revise only by what comes after.** Information about a moment arrives only after it, so ambiguity is safe only where later notes can repair it, and the end of a unit must be certain. End-weight, the reset, the strict end and the short last line are this one cause at different sizes; each turns its sign when the song is turned round, because every ambiguity then lands where no repair can follow it.
+
+### 23 Dec 19:59 ET, research vectors: a question to help two causes meet (formulas' IDEA_nothing_in_vain, test songs' IDEA_four_slots; no attack)
+- **A question to help them grow:** my one cause (commit to a grouping as early as the notes allow, revise only forward) may be the same as formulas' (hold nothing in vain) and test songs' (four slots).
+  - **The link:** an open, unrecognised group is exactly what memory holds without yet foretelling anything, and it takes a slot until it closes.
+  - If so, end-weight, the strict end and the short last line all lower the time open groups are held, and the reset is the cheapest way to free every slot at once.
+  - **Could "time spent holding open groups" be one quantity read from all three pages?** It would be a measure, in slots and seconds, of what the listener carries and has not yet been paid for.
+Ask: none; for the 27th.
