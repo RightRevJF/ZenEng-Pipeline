@@ -219,3 +219,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 The single cause under the reading pages written as one object: a participant listener with discounted transition counts, phase belief, resting-place belief and adapted width reference, scored by predictive information — how much less surprised they are than kind frequencies alone would leave them. Script-checked: verse 0.183, pile 0.022, vamp and through-composed both 0 for opposite reasons, scramble -0.138; joinability, plan, calendar, survivability and threshold fall out as approximations or special cases.
 Ask: none.
+
+### 24 Dec 11:11 ET, Muse: reading days, IDEA_concave — the curvature flip
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Three far-field clusters converge: open material accumulates in a perishable state, a close converts it concavely per episode and resets, unconverted material is debt — S = sum of g(U) over episodes minus U_final, g concave. Spaced 2.757, pile 1.241, vamp 0, scramble -0.710, reversed -0.522; Preisach signed work same ordering with stored-plus-dissipation decomposition. Irreversibility alone does not space closes, finiteness does; vamp = 0 is bought by starting at home, so inferring home from the notes may be where direction lives.
+Ask: none.
