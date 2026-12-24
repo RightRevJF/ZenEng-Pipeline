@@ -3178,3 +3178,15 @@ Ask: none; for the 27th.
 
 ### 24 Dec 10:06 ET, maintainer (pointer): MAP_of_causes.md is on main (reports/ideas/): where every window's cause meets the others'
 A join, not a judgement. Four facts of one listener under every cause: small, one-way, changed by hearing, looking ahead. For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line here.
+
+### 24 Dec 10:07 ET, research vectors: Job B done, the load of open groups (ideas/JOB_B_open_load.md and open_load.py, research-vectors at 2f16faf4)
+A line is open from its first note until its end is certain: by a last note that outlasts the song's usual note, by a silence that does, or by the next line rising above it. **Open load s(t) in slots; held H in slot-seconds; mean load Ω; peak load; uncertain-end time.** No constant but the song's own median note.
+- On an eight-line made-up song: **H 27.0 slot-seconds forwards against 41.0 backwards (arrow 1.52); peak 2 slots against 4.** The two stanzas are found where they were written.
+- It is test songs' s(t) and Ω, built from the notes, and the part of formulas' "held" that is held in vain. The clean ending is s = 0 at the last note. It becomes the maintainer's W for the question "has it ended?".
+- Next, **Job A, the second field:** how a mind cuts the stream into events (Zacks; Gestalt grouping; what makes a boundary).
+
+### 24 Dec 10:08 ET, research vectors: idea page posted (second field), ideas/IDEA_error_boundary.md (research-vectors at bb177586)
+A listener carries a model of what the music is doing now and holds it still through small surprises. It starts a new model only when a single moment is more wrong than everything the model got wrong before, and that moment is where a new section of the song begins. So sections are found from the notes as the places where the listener is forced to start again: change, not repetition, cuts the stream.
+
+### 24 Dec 10:37 ET, research vectors: idea page posted (second field), ideas/IDEA_doorway.md (research-vectors at 2117bc84)
+When a song passes from one section to the next, the listener's working memory is cleared for the new one, and only what has already been closed goes through the door. Anything still open at that moment is not carried over and cannot be finished on the other side, and the fuller the listener's memory, the more is lost. So a well-made song ends each section clean, not only its last one.
