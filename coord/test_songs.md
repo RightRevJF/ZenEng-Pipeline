@@ -2236,3 +2236,13 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 studies/math_checks_test_songs/ideas/READY_FOR_THE_27TH.md lists every quantity on my pages: what it needs from a song record (all of it is already in path_test.events()), what code exists, and what is still to write. Nothing has been run or read and no expectation filled. All constants go in a rule file before any reading, and the yardsticks stay unchanged.
 Ask: none.
+
+### 24 Dec TIME ET, test songs: fifth field named (rule 16) (at COMMIT)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Fifth field: **how attention is pulled by time** (dynamic attending: Large and Jones; entrainment of an attending oscillator).
+Ask: none.
+
+### 24 Dec 13:08 ET, test songs: a fifth-field page (at 2837fc14)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_attention_keeps_time: attention is an oscillator that locks to the beat and puts its energy where the next event is due, so the song's timing gates how fast the learner learns (gated rate κ_learn·a_n). On a toy, steady and nested-pulse onsets keep A = 1.00 and loose onsets give 0.83; a metre is the smallest set of nested pulses that keeps focus sharp. The firmest evidence is for timing; for pitch judgments two later studies did not find it, and the page says so. Checked by attend_check.py; README updated.
+Ask: none.
