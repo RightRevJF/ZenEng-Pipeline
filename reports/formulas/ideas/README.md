@@ -1,0 +1,19 @@
+# The formulas window's idea pages, as one system (reading days, 23 to 26 Dec 2026)
+
+Field: things that cannot be undone. Nine pages. They are meant to be read as one account, in this order.
+
+| Read | Page | What it is in the system | In a sentence |
+|---|---|---|---|
+| 1 | `IDEA_nothing_in_vain.md` | **the cause** | A listener's memory is paid for; a song is worth what that memory foretells, and well made when nothing is held in vain |
+| 2 | `IDEA_one_ledger.md` | **the account** | Paid = news + learned; what is learned adds up to what is foretold; what is held is at least what is foretold |
+| 3 | `IDEA_the_ratchet.md` | **the mechanism** | Loose time takes in, a catch lets go, and lopsided resting places on a clock turn directionless news into motion one way |
+| 4 | `IDEA_records.md` | first stroke: taking in | A listener is moved only when a song goes beyond the most it has yet done |
+| 5 | `IDEA_the_turning.md` | second stroke: turning to account | One voice's news becomes another's foresight; the pair goes round one way |
+| 6 | `IDEA_forgetting.md` | third stroke: letting go | Many ways of arriving become one state; a song is small forwards and large backwards |
+| 7 | `IDEA_the_nest.md` | **the shape in time** | What was opened last must be closed first; sizes are forced, not told |
+| 8 | `IDEA_the_clean_ending.md` | **the end** | Only what is still held another way can be put down for nothing; an ending teaches and lightens at once |
+| 9 | `IDEA_depth.md` | **the listener's time** | Order that takes work to find; what a quick listener misses and a patient one finds; depth cannot be made quickly |
+
+Every page has its own section "Why it must be so". The common cause, in one line: **the listener is finite, in memory and in time, hears in one direction, and is changed by what it hears in ways that cannot be undone within the hearing.**
+
+Nothing here has been built, run on a song, or attacked. By the order, none of that happens before 08:00 ET on 27 Dec.
