@@ -94,6 +94,17 @@ class L:
                 else:
                     m = len(set(s.key(U) for U in s.tab[z])); bits += log2(max(4 * m, 1))
         return bits
+    def used_only(s):
+        """a copy that keeps only what foretold rightly at least once in the hearing, with the parts those things are made of"""
+        n = s.copy(); need = set(s.used)
+        for z in SIZES:                                   # 16 down to 2: a used thing needs its halves
+            for U in s.tab[z]:
+                if (z, s.key(U)) in need and z > 2:
+                    h = z // 2; need.add((h, s.key(U[:h]))); need.add((h, s.key(U[h:])))
+        n.figs = [f for f in s.figs if ("fig", s.key((f,))) in s.used]
+        n.known = set(r(f) for f in n.figs for _, r in CH)
+        for z in SIZES: n.tab[z] = [U for U in s.tab[z] if (z, s.key(U)) in need]
+        n.cascade(); return n
     def cascade(s):
         """a unit can be kept only while everything it is made of is kept"""
         changed = True

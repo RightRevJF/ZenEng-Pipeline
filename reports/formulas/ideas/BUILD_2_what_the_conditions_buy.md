@@ -4,7 +4,7 @@ ORDER_the_reading, rule 17: "deepen Job B instead (make the quantities exact; wo
 
 Paper only. Every tune here is made up: sixteen bars, each bar one of the four forms of the one figure of BUILD_the_ledger (G = 1 2 4 3; T turned over; B backwards; R both). No song was opened. The counts are made by `second_song_search.py` beside this page, which reads each tune with the same plain listener. Nothing is tested against music and nothing is attacked; these are facts about the quantities themselves.
 
-## 1. Four exact facts about the quantities
+## 1. Five exact facts about the quantities
 
 **Fact 1. A tune that is nested perfectly is a loop to this listener.**
 Build a tune by nesting: a quarter of four bars, then a change of it, then a change of the whole half. There are 1,024 such tunes that begin on G.
@@ -33,7 +33,22 @@ The most learned in the second half, for a given residue, over the 7,028:
 
 The first 9 bits of residue buy about 6 bits of late learning. The next 22 buy about 5. **The knee is at about 13 bits of residue.**
 
-**What the four facts say together.** Of more than fifteen thousand tunes counted, the only ones that meet the conditions of BUILD_the_ledger in full are loops to this listener. They are a budget and not a target: a song must spend against them to teach anything after its middle, and the quantities say what each bit of late learning costs. The thing to make large is not Learned (fact 3) but **Learned late for each bit of residue**, inside a nest with no crossing.
+**Fact 5 (added 24 Dec, evening). Learned splits exactly into understood and rote, and the rote part is what residue buys.**
+Let the listener take to its second hearing only the things that foretold rightly at least once in the first (with the parts they are made of). Call what that hearing is spared **understood.** Call what the rest of its memory spares it on top **rote.** Then Learned = understood + rote, and rote was never below zero in any of the 2,600 tunes counted (`understood_check.py`).
+
+| Tune | Learned | Understood | Rote | Understood in the second half | Residue |
+|---|---|---|---|---|---|
+| 1,500 tunes in any order (median) | 26.6 | **11.7** | **14.8** | 1.45 | 46 |
+| a loop, and every perfectly nested tune | 17.13 | 15.44 | 1.69 | 1.41 | 4.0 |
+| first song (ending G G) | 20.15 | 13.94 | 6.20 | 0.26 | 28.3 |
+| first song ending on line C | 18.49 | 16.40 | 2.08 | 1.70 | 4.0 |
+| second song | 22.28 | 15.75 | 6.53 | **2.95** | 13.2 |
+
+- **Over half of what a tune in any order "teaches" is rote** (14.8 of 26.6). Understood puts the typical random tune below the loop, where Learned put it above every designed song.
+- **The first song's G G ending is nearly all rote:** it understands 0.26 bits in its whole second half.
+- **Understood does not finish the job.** About one random tune in seven still understands more than the loop does (the most found, with no crossing: 18.5 bits), and about one in five understands more in its second half than the second song. So a search by this measure would find better tunes than either of mine; that is what it is for.
+
+**What the five facts say together.** Of more than fifteen thousand tunes counted, the only ones that meet the conditions of BUILD_the_ledger in full are loops to this listener. They are a budget and not a target: a song must spend against them to teach anything after its middle, and the quantities say what each bit of late learning costs. The thing to make large is not Learned (fact 3) but **what is understood in the second half (fact 5), for each bit of residue**, inside a nest with no crossing.
 
 ## 2. The second song, chosen by that rule
 
@@ -78,6 +93,8 @@ Take the first song's first half and repeat it, then try every one-bar and two-b
 | News | 11.14 | 13.21 |
 | **Learned** | 20.15 | **22.28** |
 | **Learned in the second half** | 5.95 | **8.60** |
+| Understood; rote (fact 5) | 13.94; 6.20 | 15.75; 6.53 |
+| **Understood in the second half** | 0.26 | **2.95** |
 | Learned on the last line | 3.34 | 1.14 |
 | Spared; gearing | 96.72; 4.8 | 92.51; 4.2 |
 | Held at the end | 54.34 | 54.34 |
@@ -103,7 +120,7 @@ None of this is built or tried. It is what the quantities would ask for, one lin
 | Quantity | What the engine would do that it does not do now |
 |---|---|
 | **Paid, by bar** | Keep a running price for the listener and spread new matter so that no bar but the first costs more than a set amount. Today a line is drawn and then checked; this would be read as the line is drawn |
-| **Learned in the second half, per bit of residue** | Plan one departure after the middle, and choose it, from all the candidates, as the one that teaches most for what it leaves behind (fact 4: stop near the knee) |
+| **Understood in the second half, per bit of residue** | Plan one departure after the middle, and choose it, from all the candidates, as the one whose news is used again before the song ends (fact 5), for the least left behind (fact 4: stop near the knee) |
 | **News** | Leave the song a few forks that a second hearing still pays for: places where the song's smaller habits vote against its larger plan. A song with no news left is a loop |
 | **Held, and in vain** | Before a new figure or a new kind of unit is admitted, ask what later bar it will foretell. No stranger unless it returns |
 | **The nest: crossings** | Allow two sizes to foretell different things only at the planned departure. Anywhere else, redraw |
@@ -117,5 +134,5 @@ None of this is built or tried. It is what the quantities would ask for, one lin
 ## 5. What this changes on ONE_PAGE
 
 - The song's ledger now has a second song beside it.
-- "What is to be made large" is stated exactly: Learned late for each bit of residue, with no crossing; not Learned.
+- "What is to be made large" is stated exactly: what is understood in the second half for each bit of residue, with no crossing; not Learned.
 - The paragraph on the writer's question gains two plain sentences: that Learned counts rote, and that the conditions are met in full only by a loop.
