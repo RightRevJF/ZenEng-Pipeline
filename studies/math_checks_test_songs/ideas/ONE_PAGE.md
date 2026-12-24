@@ -72,6 +72,16 @@ The engine would score its own candidates on these quantities, with the constant
 - **The ear:** price new intervals by h, so the first lines teach cheaply.
 - **The chain:** prefer candidates that one passing-on would barely change, among those that still teach much.
 
+**The same songs under the exact log₂ code** (JOB_B §6 to §8):
+
+| | JOB_B song | Difference first | Loop | Noise |
+|---|---|---|---|---|
+| Paid / taught (bits) | 100.1 / 66.1 | 101.3 / 67.3 | 41.5 / 20.8 | not worked |
+| Order gain (bits a note) | 0.003 (the reverse is slightly cheaper) | −0.006 | 0 | not worked |
+| Ω (slots) | 2.0 | 2.0 | 0.5 | 4.0 |
+| P_stay | 0 | 0 | 0 | 0 (the scale is to be set first) |
+| Λ, second-half learning per bit held | 0.94 | 0.95 | 0 | 0.86 |
+
 ## The one thing it most lacks
 Why any of it should **move** anyone. Every quantity here says what a finite listener can follow, keep and take part in. None says why one followable song brings tears and another does not.
 

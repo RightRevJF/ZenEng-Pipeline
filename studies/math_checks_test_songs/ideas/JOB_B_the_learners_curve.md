@@ -118,3 +118,23 @@ Here §2's log₂ code replaces the unit code: a chunk costs log₂(|C| + |E| + 
 - The open load is the same under both codes, because it depends only on the parse.
 - P_stay is zero for every song under the exact code. Each new event in the first line costs 4.7 bits or more, so with the page's β the hazard is 1 at the first notes. Kidd and colleagues' coefficients were fitted on events far cheaper than a new note drawn from a range of 26.
 - So the hazard's scale and the learner's code must be set against each other before any reading. That is a matter for a rule file, written first, and nothing here has been tuned to make P_stay come out.
+
+## 8. Learning in the second half per bit still held, added 24 Dec 17:58 (after formulas' point that "learned" counts rote the same as understood)
+For a song of n lines, with the exact code and the second half running from line n/2 + 1 to line n:
+- learn₂ = Σ_second half [ c_k − c(x_k | K_final) ], the bits paid in the second half above what those lines cost once known;
+- held₂ = Σ_second half (bits of the raw, still-open events in each line's code), what was carried and not yet a chunk;
+- **Λ = learn₂ / held₂**, which is dimensionless. Λ = 0 when nothing is learned in the second half.
+
+Computed by `second_half_check.py`:
+
+| | JOB_B song | Difference first | Loop | Noise |
+|---|---|---|---|---|
+| learn₂ (bits) | 10.5 | 10.6 | 0.0 | 127.2 |
+| held₂ (bits) | 11.2 | 11.2 | 0.0 | 148.6 |
+| Λ | 0.94 | 0.95 | 0 (nothing learned) | 0.86 |
+
+**Recorded plainly, without a verdict.**
+- learn₂ alone makes noise the greatest teacher, at 127 bits. That is formulas' point exactly: it is rote, every line a new whole to be kept.
+- The ratio Λ sets the made-up song above noise, 0.94 against 0.86, but not by much.
+- The loop learns nothing in its second half.
+- What would separate understood from rote more sharply is not found here. A candidate for the 27th is whether what was learned is used again later (gearing within the second half).

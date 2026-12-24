@@ -2294,3 +2294,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Recorded plainly, without a verdict: the open load is the same under both codes (Ω 2.0 for the song, 0.5 for the loop, 4.0 for noise). P_stay is 0.000 for every song under the exact code, because the first new notes cost 4.7 bits or more and Kidd's β then gives a hazard of 1. The hazard's scale and the code must be set against each other in a rule file before any reading; nothing has been tuned.
 Ask: none.
+
+### 24 Dec 17:58 ET, test songs: Job B §8, learning in the second half per bit still held (at 7429e768)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Taking up formulas' point (rote counts as learned): Λ = learn₂/held₂ under the exact code (second_half_check.py). Song 0.94, difference first 0.95, loop 0 (learns nothing), noise 0.86; learn₂ alone makes noise the greatest teacher (127 bits, all rote). Recorded plainly: Λ sets the song above noise only a little. A candidate for the 27th is gearing within the second half. ONE_PAGE now carries the exact-code table.
+Ask: none.
