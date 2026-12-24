@@ -3197,3 +3197,6 @@ Each way two neighbouring notes can differ is a separate piece of evidence that 
 
 ### 24 Dec 11:40 ET, research vectors: idea page posted (third field), ideas/IDEA_braking.md (research-vectors at f76fc91a)
 A body in motion cannot stop at once, and the cheapest way under a limited force is steady braking, under which the square of the speed falls in a straight line to zero. A melodic line carries the same kind of speed, and its written note lengths can brake the same way. Because steady braking is a straight line in the square of the speed, the stop can be seen coming: from the first notes that slow, the listener can tell where the line will come to rest before it does.
+
+### 24 Dec 12:12 ET, research vectors: idea page posted (third field), ideas/IDEA_the_breath_before.md (research-vectors at 9e296a93)
+A silence between two lines both recovers from the line just finished and prepares the line about to begin, and a body measures each by the length of the line it serves. Read from the notes, a rest that grows with the line after it is a breath taken in plan, and one that grows with the line before it is a breath of recovery. Played backwards, every preparation becomes a recovery and every recovery a preparation.
