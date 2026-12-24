@@ -3187,3 +3187,6 @@ A line is open from its first note until its end is certain: by a last note that
 
 ### 24 Dec 10:08 ET, research vectors: idea page posted (second field), ideas/IDEA_error_boundary.md (research-vectors at bb177586)
 A listener carries a model of what the music is doing now and holds it still through small surprises. It starts a new model only when a single moment is more wrong than everything the model got wrong before, and that moment is where a new section of the song begins. So sections are found from the notes as the places where the listener is forced to start again: change, not repetition, cuts the stream.
+
+### 24 Dec 10:37 ET, research vectors: idea page posted (second field), ideas/IDEA_doorway.md (research-vectors at 2117bc84)
+When a song passes from one section to the next, the listener's working memory is cleared for the new one, and only what has already been closed goes through the door. Anything still open at that moment is not carried over and cannot be finished on the other side, and the fuller the listener's memory, the more is lost. So a well-made song ends each section clean, not only its last one.
