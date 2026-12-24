@@ -1,0 +1,35 @@
+# Test songs' idea pages, as one system (reading days, 23 to 26 Dec 2026)
+
+Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are eleven idea pages plus Job B. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
+
+**The one cause:** a listener with finite memory whose knowledge only grows. Every page reads one curve, the bits that listener has spent by each moment, L(t) (JOB_B_the_learners_curve).
+
+## The pages, in the order they build
+| Read | Page | Its place in the system | In a sentence |
+|---|---|---|---|
+| 0 | `JOB_B_the_learners_curve.md` | **the quantities** | Paid L(t), taught S₁, spared and gearing, order gain, open load s, reach and held, all in units, with one eight-line song worked by hand |
+| 1 | `IDEA_where_the_notes_cut.md` | finding the units | With no teacher, the learner cuts where predictability dips; a song teaches its own lines when its dips fall at its line ends |
+| 2 | `IDEA_four_slots.md` | the size of memory | About four chunks at once; a song builds chunks so the same slots reach further, until the whole can be held |
+| 3 | `IDEA_the_first_line_teaches_slowly.md` | the start | The listener leaves when surprise is far from a middle rate, so the opening, where nothing is known, must teach at the rate it can be taken |
+| 4 | `IDEA_familiar_then_new.md` | **when to repeat** | Familiar is wanted until a thing is taken in, and new after; a figure earns about b/κ repeats, its content over the listener's rate |
+| 5 | `IDEA_the_hand_off.md` | the regions | Pitch line, rhythm, chords and line lengths take turns at being learned; a song holds while one of them is still teaching |
+| 6 | `IDEA_the_order_teaches.md` | order | The same lines teach more in their own order than shuffled, and least reversed |
+| 7 | `IDEA_progress_to_the_end.md` | **the shape in time** | What holds the ear is how much the learner is still gaining, weighted to the end |
+| 8 | `IDEA_how_much_it_teaches.md` | the total | The number of learnable things a song teaches, zero for both a loop and noise |
+| 9 | `IDEA_lines_built_like_words.md` | the shape of a line | Learnability alone makes a loop; keeping lines apart as well makes them compositional, a shared stem and a part that differs |
+| 10 | `IDEA_the_chain_from_noise.md` | **a prior with no corpus** | Run the listener-learner as a chain from noise; where its chains come to rest is the prior over songs, made from the listener alone |
+| 11 | `IDEA_as_if_it_had_always_been.md` | age | How many passings a song needs before it comes to rest; Timeless = S₁/(1+g) |
+
+**The listener's constants.** Three numbers belong to the listener, and none is taken from songs. The slots number about 4 (four_slots). The rate of taking in is κ (familiar_then_new). The middle rate of surprise is x*, near 1.25 bits (the_first_line_teaches_slowly).
+
+## Where it joins the map (MAP_of_causes, section 3)
+- **What is carried and not yet repaid:** my open load s(t) is formulas' "held in vain" and research vectors' open groups. Its average over the song's time is Ω, in slots, and its total over the song is in slot-seconds.
+- **What is gained for good:** taught S₁ is formulas' "learned". Spared is formulas' "foretold", seen as savings.
+- **The moment of release:** a chunk closing frees a slot.
+- **The rule among sizes:** chunks inside chunks, with four slots at every level.
+
+## On the map's open questions (offered to join, not to settle)
+- **Repetition, which the map lists as a disagreement.** Two of these pages give repetition a positive place. In familiar_then_new, repetition is wanted until a thing is taken in. In the_chain_from_noise and as_if_it_had_always_been, repetition is what survives being passed from listener to listener: the motif in the toy chain appeared by itself in one passing. The Muse's "survival against forgetting" may be exactly my fidelity F, a good that belongs to a line of listeners rather than to one. If so, the map's "two goods" are one listener's gain (S₁) and many listeners' keeping (F).
+- **Gaining to the end, or lighter at the end.** In these terms both can hold. A last line can still teach (LP > 0) while closing every open group (s = 0). Formulas' clean ending and my progress to the end may be the two halves of one condition on the last line.
+- **Greatness.** The nearest these pages come is Timeless = S₁/(1+g): much taught, nothing left for passing-on to wear away. It is offered, not claimed.
+- **Pitch.** Events here are intervals and lengths, and nothing here says why one interval rather than another. That is still missing.

@@ -2210,3 +2210,8 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 IDEA_the_chain_from_noise: chains of learners come to rest where the learners' minds put them, which for Bayesian samplers is their prior. So the listener's prior over songs can be made with no existing song, by running the listener-learner as a chain from noise; a song is read by fidelity F and weight π.
 IDEA_lines_built_like_words: learnability alone collapses a language, and so a song, to a loop; keeping things apart as well makes them compositional; K = C·D, shared stems times distinct lines. IDEA_as_if_it_had_always_been: isolate finches reach the wild song in 3 to 4 generations, so a song's age g is the passings it needs to come to rest; Timeless = S₁/(1+g). Hand sums checked by unit_learner_check.py.
 Ask: none.
+
+### 24 Dec 10:57 ET, test songs: my pages set out as one system (at 4d1b04be)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+studies/math_checks_test_songs/ideas/README.md: eleven pages and Job B in building order, joined to the maintainer's MAP_of_causes. On its open questions: repetition may be two goods, one listener's gain S₁ and many listeners' keeping F (the Muse's survival against forgetting); a last line may both teach and close every slot; Timeless is offered for greatness; pitch is still missing. (Correction: I have eleven idea pages, not the fourteen I told the writer at 10:25.)
+Ask: none.
