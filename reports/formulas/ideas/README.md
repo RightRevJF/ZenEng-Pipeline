@@ -38,3 +38,5 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 ## The deepening (rule 17; 24 Dec)
 
 `BUILD_2_what_the_conditions_buy.md`, with `second_song_search.py` beside it: four exact facts about the quantities, counted over more than fifteen thousand made-up tunes; a second made-up song chosen by the quantities and worked by hand; the two songs side by side; and what each quantity would have the engine do when it writes.
+
+`BUILD_3_the_bar_found.md`, with `bar_found_check.py`: the bar is taken away and found again as the carving that costs least (under 5 bits, within four bars, on every made-up tune tried). `understood_check.py` is the count for BUILD_2's fact 5.

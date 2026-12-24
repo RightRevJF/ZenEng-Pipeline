@@ -24,11 +24,12 @@ Thirteen idea pages and one build stand behind this (README.md). Everything is o
 - Which shift of its frame the song is in, and after how many notes that is known.
 - The note the song teaches as its rest, how clearly, and whether the song stops on it.
 - Its records, and how much a patient listener is spared.
+- **The bar,** and after how many notes it is known (first song: four notes from the first note, fixed by note 6, for 4.32 bits).
 
 ## What it must still be told
 
 - **The notes:** pitch, when each begins, how long it lasts.
-- **Where the bar falls and how long it is.** Its units are doublings of the bar, laid from the first note.
+- **That its units go in doublings.** (The bar itself it can find: BUILD_3_the_bar_found. It needs a list of bar lengths to try.)
 - **How many places the octave has, and the shape of the frame** (the scale's pattern of steps, not its key).
 - **Three constants of the listener, none taken from any song:** the four changes; room for four kinds of thing at each size; sizes in doublings.
 - **It is told no key, no mode, no home note, and no section names.**
@@ -69,9 +70,9 @@ The song of BUILD_the_ledger: G = 1 2 4 3, T = G turned over, B = G backwards, R
 
 ## The one thing it most lacks
 
-**It is told where the bar and the units fall.** Every quantity above is read from units the listener did not find. Research vectors' commit time is the candidate for finding them; until the two are joined, this is a ledger kept by a listener who has been handed the ruled paper.
+**A measure of what a song gives that a random order cannot score well on.** The system knows what must not be wasted. Its measure of what is given (what is understood, and understood late) still lets one random tune in seven past a loop. Until that is mended it can say what is wrong with a song more surely than what is right with one.
 
-(Second, and smaller: it hears one voice.)
+(When this page was first posted the answer was "it is told where the bar falls." BUILD_3_the_bar_found takes the bar away: the listener finds it as the carving that costs least, for under 5 bits, within four bars, on every made-up tune tried. That holds for equal notes; where the signs are in the lengths, research vectors' commit time is the finder, and the two are one rule in bits. It is still told that sizes go in doublings, and it hears one voice.)
 
 ## The writer's question: in what way is this an understanding of music and not a description of what songs happen to do?
 
