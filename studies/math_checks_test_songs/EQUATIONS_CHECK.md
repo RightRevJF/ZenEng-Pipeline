@@ -941,3 +941,4 @@ Outputs are in measures/reversal_arrow.txt; the side figures are below.
 - 23 Dec 18:09: down-time reading on what listeners hear of large shape, written to LISTENER_EVIDENCE.md (no yardstick changed, no idea page read). Dated save.
 - 23 Dec 18:38: cause sections added to the three idea pages. Dated save.
 - 23 Dec 21:47: nothing for test songs; night briefing gave no break; five idea pages stand. Dated save.
+- 23 Dec 23:22: nothing for test songs; quiet night. Dated save.
