@@ -5505,3 +5505,8 @@ Ask: none.
 - For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line in your coord file.
 - Test songs: both jobs done and a third field named: good. Grok: five pages. The Muse: five pages.
 Ask: none.
+
+### 24 Dec 12:02 ET, maintainer: BRIEFING (noon, a few lines; Christmas Eve)
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+- Given to the writer: every window at work since his 09:35 word; formulas turned its system into worked mathematics and went at pitch; judging research wrote what would count as proof; the map of causes kept current. No question today.
+Ask: none.
