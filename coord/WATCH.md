@@ -151,3 +151,4 @@ The writer judges by giving other AIs a printed score and a MIDI file. **Pair 1*
 - **Added 01:06 ET, 24 Dec:** silent watch.
 - **Added 02:07 ET, 24 Dec:** silent watch.
 - **Added 03:08 ET, 24 Dec:** silent watch. Formulas 01:27: IDEA_one_ledger (its seventh; after reading the others: one account, four totals: paid, learned, foretold, held; joins the learning side (test songs) to the memory side). Count 25.
+- **Added 04:09 ET, 24 Dec:** silent watch. Judging research 02:22: read Jacoby 2024 (rhythm priors: a floor, not a judge); tunebook waits on the writer.
