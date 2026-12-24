@@ -1,0 +1,9 @@
+class: %H = 43%  passing runs [2, 2, 2, 4, 2, 2, 2]  dP = 0.70 beats  -> unit = held note
+attention: rms miss 0.02 cycle (floor), a note 0.1 beat late weighs z = 5.0
+kinds: R = 0.00 (one bell gives 0.36) -> two kinds (short, long)
+sign: long last note on 3/4 ends, 0/7 non-ends; w+ = +2.42, w- = -1.14; line 5's long note: log-odds +1.86, chance of an end 0.86
+open load: held 27.0 slot-s, mean 1.69, peak 2, uncertain-end time 1.0 s; stanzas [(0.0, 15.0), (16.0, 31.0)]
+doorway: groups still open at the stanza's close (t = 15.0) = 0
+rules: per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 + 6e (literal 22 notes)
+account: 45 bits against 66 literal; re-descriptions [(5, 1)]
+arrow: held backwards / forwards = 1.52

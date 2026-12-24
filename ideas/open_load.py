@@ -62,7 +62,8 @@ def show(name, spec):
 ln = lambda p: ([(1, p - 1), (1, p), (2, p - 2)], 0.0)
 short = lambda p: ([(1, p), (1, p - 1)], 2.0)
 song = [ln(7), ln(6), ln(5), short(4), ln(8), ln(6), ln(5), short(3)]
-f = show("forward", song)
-rspec, lead = reverse(song)
-b = show("true reverse (the silence before the song's first line is dropped)", rspec)
-print(f"arrow: held backwards / held forwards = {b / f:.2f}")
+if __name__ == "__main__":
+    f = show("forward", song)
+    rspec, lead = reverse(song)
+    b = show("true reverse (the silence before the song's first line is dropped)", rspec)
+    print(f"arrow: held backwards / held forwards = {b / f:.2f}")
