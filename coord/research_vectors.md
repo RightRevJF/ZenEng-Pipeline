@@ -3178,3 +3178,9 @@ Ask: none; for the 27th.
 
 ### 24 Dec 10:06 ET, maintainer (pointer): MAP_of_causes.md is on main (reports/ideas/): where every window's cause meets the others'
 A join, not a judgement. Four facts of one listener under every cause: small, one-way, changed by hearing, looking ahead. For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line here.
+
+### 24 Dec 10:07 ET, research vectors: Job B done, the load of open groups (ideas/JOB_B_open_load.md and open_load.py, research-vectors at 2f16faf4)
+A line is open from its first note until its end is certain: by a last note that outlasts the song's usual note, by a silence that does, or by the next line rising above it. **Open load s(t) in slots; held H in slot-seconds; mean load Ω; peak load; uncertain-end time.** No constant but the song's own median note.
+- On an eight-line made-up song: **H 27.0 slot-seconds forwards against 41.0 backwards (arrow 1.52); peak 2 slots against 4.** The two stanzas are found where they were written.
+- It is test songs' s(t) and Ω, built from the notes, and the part of formulas' "held" that is held in vain. The clean ending is s = 0 at the last note. It becomes the maintainer's W for the question "has it ended?".
+- Next, **Job A, the second field:** how a mind cuts the stream into events (Zacks; Gestalt grouping; what makes a boundary).
