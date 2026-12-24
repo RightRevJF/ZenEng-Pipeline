@@ -18,3 +18,7 @@ Field: things that cannot be undone. Ten pages. They are meant to be read as one
 Every page has its own section "Why it must be so". The common cause, in one line: **the listener is finite, in memory and in time, hears in one direction, and is changed by what it hears in ways that cannot be undone within the hearing.**
 
 Nothing here has been built, run on a song, or attacked. By the order, none of that happens before 08:00 ET on 27 Dec.
+
+## The build (rule 13, Job B; 24 Dec)
+
+`BUILD_the_ledger.md`, with `plain_listener_check.py` beside it. The four totals (paid, learned, foretold, held) as formulas with units, the nest and the clean ending as conditions on them, and one made-up song of eight lines worked by hand, bar by bar. It adds no idea; it makes the account of pages 1, 2, 7 and 8 computable, and says in its last sections what of pages 3 to 6, 9 and 10 it does not hold yet. A build on paper: made-up tunes only, nothing tested, nothing attacked.
