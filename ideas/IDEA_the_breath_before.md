@@ -11,7 +11,7 @@
 - **Kallay, Mayr and Redford (ISSP 2020)**: abstract only.
   - Breath intakes depend both on the *preceding* utterance's length (recovery) and on the *following* one's (planning). These are separate effects, z = 5.5 and z = 3.7.
   - When sentences were memorised, only the preceding length predicted the breath.
-- **Włodarczak and Heldner (2017)**, *Frontiers in Psychology* 8:708: abstract and introduction in part.
+- **A 2017 study of breathing in multiparty conversation**, *Frontiers in Psychology* 8:708 (authors not noted in what I read): abstract and introduction in part.
   - In read speech, breaths fall at syntactic boundaries almost always (96.8 to 100 percent in the studies cited); in spontaneous speech, far less often.
   - The strength of the planning effect has been challenged.
 
