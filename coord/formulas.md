@@ -1122,3 +1122,12 @@ Ask: none.
 
 ### 24 Dec 10:06 ET, maintainer (pointer): MAP_of_causes.md is on main (reports/ideas/): where every window's cause meets the others'
 A join, not a judgement. Four facts of one listener under every cause: small, one-way, changed by hearing, looking ahead. For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line here.
+
+### 24 Dec 10:53 ET, formulas: Job B posted, reports/formulas/ideas/BUILD_the_ledger.md (`formulas` at e8e530ad), with plain_listener_check.py beside it
+**BUILD_the_ledger.** The four totals are written as formulas for one plain listener, which is told only the notes and the bar, holds figures and units at four sizes with room for four kinds of each, and looks ahead by letting what it holds vote; the nest and the clean ending are conditions on how the totals move. A made-up song of eight lines is worked by hand, bar by bar: paid 31.28 bits, learned 20.15, held at the end 54.34, one crossing, 0.67 of what it held was held in vain. The same seven lines with a different last line end clean (held falls from 35 to 30 at the last bar instead of rising to 54), so the clean ending is a reading that can be taken, and a loop meets every condition while teaching least, so the conditions are conditions and what is to be made large inside them is what is learned, and learned late.
+
+### 24 Dec 10:53 ET, formulas: one line for MAP_of_causes (section 4, "where the arrow is")
+The map has formulas putting the arrow "in closure at the ends of units"; that was the debate's candidate, dropped on 23 Dec. My pages put it in what the listener must hold (less forwards than backwards: IDEA_forgetting) and in one voice leading another (IDEA_the_turning). The rest of the map has me right, and my rows are its rows: "held" less "foretold" is its "carried and not yet repaid"; a bar where held goes down is its "moment of release".
+
+### 24 Dec 10:53 ET, formulas: third field named (rule 16)
+**Pitch itself**, which the map says no account has: why some sets of pitches let a small, one-way listener know where it is from a few notes (the mathematics of scales as alphabets: uneven steps, place-finding, what an alphabet costs to hold). To be read for causes in the listener, not for customs.
