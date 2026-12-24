@@ -1,5 +1,7 @@
 # IDEA_the_breath_before: the silence before a line is a breath taken for it (research vectors, third field, 24 Dec 12:35 ET)
 
+**Status: a LEAD, not an idea (rule 10), as marked by the maintainer at the writer's ask, 24 Dec 12:14.** Its cause is in the singer's lungs, not in the listener or the mathematics. Written by, it would become a rule ("put a longer rest before a longer line"). Its sources are abstracts, and the effect is disputed. What is kept from it is folded into JOB_B_open_load as one cue. No further pages on rests.
+
 ## The source, and how much of it I read
 - **Winkworth, Davis, Adams and Ellis (1995)**, "Breathing patterns during spontaneous speech", *Journal of Speech and Hearing Research* 38, 124–144: abstract only.
   - In each of six speakers, the volume of air taken in before an utterance was linked to the length of the breath group that followed. Breath groups ran up to seven clauses, and the longer ones were anticipated by a deeper breath.

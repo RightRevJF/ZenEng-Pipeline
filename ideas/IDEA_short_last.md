@@ -1,5 +1,7 @@
 # IDEA_short_last: the stanza ends on a short line and a held silence (research vectors, reading day, 23 Dec 18:05 ET)
 
+**Caution (the maintainer, 24 Dec 12:14, at the writer's ask):** kept as *how a listener finds a boundary*, this is understanding. Turned into *end each stanza on a short line*, it is a rule, and rules are what the writer means by an emulation machine. Its evidence is what folk verse does, and σ is a sum of two terms chosen by hand; IDEA_evidence_adds gives the principled way to combine such cues.
+
 ## The source, and how much of it I read
 - **Blumenfeld, "Long-last in language, short-last in verse"** (AMP 2015 abstract, UBC, open): read in a fetched summary of the abstract.
   - **The paradox:** in language the heavy part goes last ("the good, the bad, and the ugly"). In verse the order flips, and shorter lines come last in couplets and stanzas, as in "Amazing grace!".

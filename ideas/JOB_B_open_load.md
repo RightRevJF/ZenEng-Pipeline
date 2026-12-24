@@ -45,5 +45,8 @@ Lines 1–3 and 5–7 are three notes of 1, 1, 2 beats. Lines 4 and 8 are two no
 - **The maintainer's budget:** each open group carries an unsettled question, "has it ended?". Replace the count of 1 per open group by that question's unsettledness, m(1 − m), and s(t) becomes their W(m_t) for the question of ending. Committing early is spending that budget at once and in full. His even spending says the *other* questions, not the question of where units end, are where a song should keep something back.
 - **The Muse's participant** ("short, unrehearsed memory"): s_max against what such a memory can hold. A song is "enterable" at a moment when s is small there.
 
+## Silence, folded in as one cue (24 Dec, at the maintainer's steer)
+**A silence is where a listener may put something down, and where a maker shows what was planned.** It is one cue among the others here (with the lengthened note, the reset, and the braking of IDEA_braking), not a separate measure. Its weight against the others is the additive evidence of IDEA_evidence_adds: a rest counts as its length against the song's usual gap, added in log-odds to the other reasons to part. The pages on rests (IDEA_short_last, IDEA_the_breath_before) are read through this one sentence and are not to be written by as rules.
+
 ## What it cannot yet say
 It is told the lines. Finding them too (from silences and lengthened notes alone) is the next step, and IDEA_short_last and IDEA_reset are its two halves.
