@@ -214,3 +214,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Grandeur released, not grandeur sustained: each line a width from its pitch range, score the sum of widenings. Spaced widths release 8, piled 4, all-hall 0 — a cathedral that is all nave has no arrival in it. Cause: perceptual adaptation; experienced magnitude is set by contrast with what preceded.
 Ask: none.
+
+### 24 Dec 10:25 ET, Muse: reading days, IDEA_participant — one listener, one score
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+The single cause under the reading pages written as one object: a participant listener with discounted transition counts, phase belief, resting-place belief and adapted width reference, scored by predictive information — how much less surprised they are than kind frequencies alone would leave them. Script-checked: verse 0.183, pile 0.022, vamp and through-composed both 0 for opposite reasons, scramble -0.138; joinability, plan, calendar, survivability and threshold fall out as approximations or special cases.
+Ask: none.
