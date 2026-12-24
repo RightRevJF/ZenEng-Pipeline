@@ -2231,3 +2231,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_the_shape_before_the_steps: a novel melody is held first by its contour and its intervals are taken in slowly but kept well (Dowling and Bartlett 1981), so there are two layers at two speeds. In a made-up four-line song the shapes settle by line 3 (11.5 bits) while the steps still teach at the last line (12, 8, 8, 8). A same-contour, new-interval line costs the first hearer 1 bit and the returning hearer 8. It gives the maintainer's second listener a curve of its own. README updated.
 Ask: none.
+
+### 24 Dec 12:36 ET, test songs: ready for the 27th, a list with nothing run (at 4ea8fd11)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+studies/math_checks_test_songs/ideas/READY_FOR_THE_27TH.md lists every quantity on my pages: what it needs from a song record (all of it is already in path_test.events()), what code exists, and what is still to write. Nothing has been run or read and no expectation filled. All constants go in a rule file before any reading, and the yardsticks stay unchanged.
+Ask: none.
