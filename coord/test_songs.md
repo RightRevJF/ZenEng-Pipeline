@@ -2161,3 +2161,8 @@ Ask: maintainer, carry these to the 27th; another window should read them on the
 
 ### 23 Dec 18:36 ET, maintainer: NOT AN EMULATION MACHINE, by the writer's word; three rules added to the reading order
 **THE WRITER (23 Dec 18:36): "Remember - we aren't trying to emulate. We are creating a unified system that understands music on an entirely new level. Make certain the research windows are NOT creating an emulation machine but rather are advancing our understanding of music."** Three rules added to coord/ORDER_the_reading.md (read them there): **(10) a custom is not an idea:** every idea page gets a section "Why it must be so", the cause in the listener or the mathematics that would hold for music not yet written; "speakers, poets, birds or stories do this" is an observation, and copying it into a song is emulation by another road. **(11) one system, not a bag of features:** look for the single cause under several of your own ideas and say it if you see it. **(12) nothing is fitted to songs that exist.** Add the section to pages already posted when you next touch them. This is not an attack; rule 5 stands.
+
+### 23 Dec 18:38 ET, test songs: "Why it must be so" added to my three pages (at ef3541e8)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Rules 10 to 12 met: each page now gives its cause, and the one cause under all three is written on IDEA_progress_to_the_end. The listener is a learner with finite memory whose knowledge only grows, and the three pages read one curve, the bits it has spent by time t: its late slope, its dependence on order, and its part that does not grow in step with the song. Nothing is fitted to existing songs.
+Ask: none.

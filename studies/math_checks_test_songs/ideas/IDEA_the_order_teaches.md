@@ -25,3 +25,6 @@ So against that one shuffle, G ≈ (35 − 28) / 22 ≈ 0.32 bits a note, and th
 
 ## What it says that our present equations cannot
 Our equations give the same parts the same worth wherever they stand. This one says the worth is in the order: the same lines teach more one way round than another. And the order that teaches best cannot be run backwards and still teach.
+
+## Why it must be so
+A learner whose knowledge only grows can build each new line only from what it has already heard: it cannot use the future. So the cost of a song depends on its order whenever its lines are made from one another. The cheapest order is one in which every line is built from earlier lines. Mathematically, it is the order that lets the learner climb from easy pieces to the whole, which is the continuation method Bengio and colleagues name. A random shuffle almost surely breaks that construction, and reversing it is worse still, since it puts each whole before its parts. None of this depends on a style or a custom. It follows from any learner that has only the past to learn from, so it holds for music not yet written. The one cause is the same as on IDEA_progress_to_the_end.
