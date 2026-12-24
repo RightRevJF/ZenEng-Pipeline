@@ -60,6 +60,8 @@ The other pages give constants (κ, x*, ρ*, g) or ways of reading these five.
 | K | 0.27 | 0.27 | 0 |
 | Retrieval share | 0.00 | **0.75** | **0.75** |
 
+(Exact log₂ code, JOB_B §6: taught S₁ is 66 and 67 bits against the loop's 21. But on this made-up song the order gain falls to 0.003 bits a note, and the reverse is slightly cheaper. That is recorded there without a verdict.)
+
 Read alone, two of the quantities flatter the loop: gearing (it spares much because it teaches little) and retrieval share. Read with taught S₁, which is 15 against 47, they do not. That is why it is one system and not a bag: no single number stands for the listener.
 
 ## What each would have the engine do differently when it writes

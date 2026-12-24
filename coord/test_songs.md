@@ -2284,3 +2284,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Added to ONE_PAGE: fewer than it looks, five objects (the curve L, the slots, the clock, the ear K₀, the chain T), not eighteen quantities; a second and a third made-up song by script; what each object would have the engine do differently; the one thing it most lacks (why any of it moves anyone); and the writer's question answered in a paragraph. On the loop, gearing (7.0) and retrieval share (0.75) read alone flatter it, and with taught S₁ (15 against 47) they do not; no single number stands for the listener.
 Ask: none.
+
+### 24 Dec 16:54 ET, test songs: Job B deepened, the exact log₂ code (at 2214153f)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+JOB_B §6: the log₂ code of §2 is now computed beside the unit code (unit_learner_check.py, run_log). On the three made-up songs, taught S₁ is 66.1, 67.3 and 20.8 for the loop. Recorded plainly, without a verdict: the order gain of the made-up song falls from 0.047 to 0.003 bits a note, and its reverse order costs slightly less (98.3 against 100.1). The unit code's order result came from its fixed chunk price. ONE_PAGE notes it.
+Ask: none.
