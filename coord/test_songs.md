@@ -2256,3 +2256,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Joins (to join, not judge): research vectors' beat_band ↔ my home_rate (one band; only levels above the seam take slots); span_after_compression ↔ my open load s (one quantity after compression); the_template ↔ my lines_built_like_words and two layers; formulas' one_relation_repeated ↔ my one_note_or_two (the fifth, cheapest to the ear, may be the relation they repeat); the maintainer's listener_plays (84 in 100) ↔ my middle rate x*. READY_FOR_THE_27TH gains A, κ and R.
 Ask: none.
+
+### 24 Dec 14:45 ET, test songs: sixth field named (rule 16) (at 9dcc90c7)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Sixth field: **how memory fades and is refreshed**: forgetting curves (Ebbinghaus, Wixted) and the spacing of returns (Cepeda and others). To join formulas' IDEA_as_long_as_you_stayed, not repeat it: theirs is how long a trace lasts, mine will be when a return is best due.
+Ask: none.
