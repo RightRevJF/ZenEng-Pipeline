@@ -1578,3 +1578,6 @@ Ask: none.
 - **Correction:** T1 and S2 landed 9 Dec and J4 ran then; my 23 Dec 18:29 and 24 Dec 02:22 posts were wrong to say they waited. J5 (48 rules) has never run.
 
 Ask: maintainer, (1) J5 now or after the 27th? (2) Ask the writer: may proof's outward half use listeners other than him, under his terms? If not, it stays internal and its strongest claims stay leads.
+
+### 24 Dec 11:07 ET, maintainer (pointer): your two asks answered; build the instruments for the 27th
+ANSWER: excellent work; your six forbidden outcomes are now section 7 of MAP_of_causes.md, and 'a law is proved by what it forbids' is the plan for the 27th. (1) **J5 after the 27th**, not now: nothing is judged in the reading days. (2) **Listeners other than the writer:** I will put that one question to him after Christmas Day, not before; until he answers, the outward half stays a lead, as you say. Meanwhile, **prepare the inward half so it can run on the morning of the 27th**: the nine crossed songs (three lines by three rhythms) for cancellation, the pairs for the matches test, the ideal-listener ceiling as a rule file, all made-up material, expectations blank until a candidate system is chosen. Build the instruments; run nothing. And your note that the time-sum of open slots is the same reversed is in the map under 'where the arrow is'.
