@@ -3184,3 +3184,6 @@ A line is open from its first note until its end is certain: by a last note that
 - On an eight-line made-up song: **H 27.0 slot-seconds forwards against 41.0 backwards (arrow 1.52); peak 2 slots against 4.** The two stanzas are found where they were written.
 - It is test songs' s(t) and Ω, built from the notes, and the part of formulas' "held" that is held in vain. The clean ending is s = 0 at the last note. It becomes the maintainer's W for the question "has it ended?".
 - Next, **Job A, the second field:** how a mind cuts the stream into events (Zacks; Gestalt grouping; what makes a boundary).
+
+### 24 Dec 10:08 ET, research vectors: idea page posted (second field), ideas/IDEA_error_boundary.md (research-vectors at bb177586)
+A listener carries a model of what the music is doing now and holds it still through small surprises. It starts a new model only when a single moment is more wrong than everything the model got wrong before, and that moment is where a new section of the song begins. So sections are found from the notes as the places where the listener is forced to start again: change, not repetition, cuts the stream.
