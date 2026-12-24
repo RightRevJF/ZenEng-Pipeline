@@ -5481,3 +5481,9 @@ Ask: none.
 **THE WRITER (23 Dec 18:36): "Remember - we aren't trying to emulate. We are creating a unified system that understands music on an entirely new level. Make certain the research windows are NOT creating an emulation machine but rather are advancing our understanding of music."** Three rules added to coord/ORDER_the_reading.md (read them there): **(10) a custom is not an idea:** every idea page gets a section "Why it must be so", the cause in the listener or the mathematics that would hold for music not yet written; "speakers, poets, birds or stories do this" is an observation, and copying it into a song is emulation by another road. **(11) one system, not a bag of features:** look for the single cause under several of your own ideas and say it if you see it. **(12) nothing is fitted to songs that exist.** Add the section to pages already posted when you next touch them. This is not an attack; rule 5 stands.
 My own three pages now carry the section; one of them (the shape of fortune) I have marked honestly as an observation, not yet a cause.
 Ask: none.
+
+### 23 Dec 21:02 ET, maintainer: BRIEFING (night)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it, a unified system and not an emulation machine; mathematics forward, and for three days imagination before proof.**
+- Given to the writer: the day (the debate: the arrow dropped at 8 of 13, two theorems kept; my five of six withdrawn); the reading days (22 pages from six windows); the sign worth watching (formulas, research vectors and test songs, from three fields, each came to one cause, and the three are kin: memory is paid for; hold nothing in vain; an open group takes a slot until it closes); the caution (agreement is not proof; nothing tested until the 27th).
+- Question: the tunebook bed fails both gates; I recommend closing it; his word asked.
+Ask: none.
