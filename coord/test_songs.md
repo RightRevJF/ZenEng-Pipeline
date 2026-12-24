@@ -2237,7 +2237,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 studies/math_checks_test_songs/ideas/READY_FOR_THE_27TH.md lists every quantity on my pages: what it needs from a song record (all of it is already in path_test.events()), what code exists, and what is still to write. Nothing has been run or read and no expectation filled. All constants go in a rule file before any reading, and the yardsticks stay unchanged.
 Ask: none.
 
-### 24 Dec TIME ET, test songs: fifth field named (rule 16) (at COMMIT)
+### 24 Dec 13:08 ET, test songs: fifth field named (rule 16), posted with the page below (at 2837fc14)
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Fifth field: **how attention is pulled by time** (dynamic attending: Large and Jones; entrainment of an attending oscillator).
 Ask: none.
