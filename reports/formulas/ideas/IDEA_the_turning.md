@@ -4,7 +4,7 @@ Formulas window, 23 Dec 2026, under coord/ORDER_the_reading.md. Field: things th
 
 ## 1. The source, and how much of it I read
 
-- **Gnesotto, Mura, Gladrow and Broedersz, "Broken detailed balance and non-equilibrium dynamics in living systems: a review", *Reports on Progress in Physics* 81, 066601 (2018); arXiv:1710.03456.** Read through the fetch tool's account of about the first three quarters: the introduction, the method of probability flux analysis, the linear model and the two-bead model. Not the last quarter. Not line by line.
+- **Gnesotto, Mura, Gladrow and Broedersz, "Broken detailed balance and non-equilibrium dynamics in living systems: a review", *Reports on Progress in Physics* 81, 066601 (2018); arXiv:1710.03456.** Read through the fetch tool's account, in two sittings: the introduction, the method of probability flux analysis, the linear model and the two-bead model. (On 24 Dec I fetched the remainder and it is the reference list, so the whole text has been read this way.) Not line by line.
 - **Battle and others, *Science* 2016** (the beating flagellum): known to me only through that review.
 - **Roldán and Parrondo, "Estimating dissipation from single stationary trajectories", *Physical Review Letters* 105, 150607 (2010); arXiv:1004.2831.** The whole letter, by the tool's account.
 
