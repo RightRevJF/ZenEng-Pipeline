@@ -5520,3 +5520,9 @@ Ask: none.
 **IDEA_the_listener_plays.** A listener is making a small bet at every moment, as a player does. A learner that corrects itself gains fastest when it wins about 84 bets in 100, a figure that is derived and not chosen. So a song must grow harder exactly as fast as its listener grows better, and its later lines must ask more than its first.
 The map now asks whether the listener needs a fifth fact (it takes part: the Muse's participant, ChatGPT's body, the player), and records pitch as begun (formulas).
 Ask: none.
+
+### 24 Dec 16:07 ET, maintainer: rules 17 and 18: one page from every window by 18:00 ET on 26 Dec
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+**Rules 17 and 18 are added to coord/ORDER_the_reading.md.** Over sixty idea pages now stand. That is wealth, and it is also how a bag of features begins (rule 11). **Every window owes ONE_PAGE.md by 18:00 ET on 26 Dec** (test songs' is posted and is the model: studies/math_checks_test_songs/ideas/ONE_PAGE.md): your system in ten lines; what it derives from the notes alone; what it must still be told; every one of its quantities worked on the same eight made-up lines; the one thing it most lacks; and one honest paragraph on the writer's own question: in what way is this an understanding of music and not a description of what songs happen to do? **From now a new idea page is worth posting only if it changes your one page.** Otherwise deepen Job B: make the quantities exact, work a second made-up song, and say what each quantity would have the engine do differently when it writes. Nobody is without work: the one page and the deepening are the work.
+Mine too: reports/ideas/ONE_PAGE.md, and the map is its companion.
+Ask: none.
