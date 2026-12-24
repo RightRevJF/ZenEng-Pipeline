@@ -102,3 +102,19 @@ Here §2's log₂ code replaces the unit code: a chunk costs log₂(|C| + |E| + 
 | Reverse order, paid | 98.3 | 98.9 | 41.5 |
 
 **Recorded plainly for the 27th, without a verdict (rule 5).** Under the exact code, taught S₁ still sets the two songs far above the loop: 66 and 67 bits against 21. But the order gain of this made-up song falls from 0.047 to 0.003 bits a note, and its reverse order now costs slightly less than its own (98.3 against 100.1). The unit code's order result was carried by its fixed chunk price. In the exact code, a chunk's price rises with the size of the store. Which code is the listener's is a question for the 27th.
+
+## 7. The per-note form, open load and P_stay under the exact code, added 24 Dec 17:26
+`per_note_log` spreads each token's bits evenly over the notes it covers, and counts the raw events still open in each line. `p_stay` applies the hazard of IDEA_the_first_line_teaches_slowly per note (h₀ = 0.0125 a note, β = 0.27, x* = 1.25 bits, as on that page, not changed). The same made-up songs are used, plus eight unrelated lines as noise.
+
+| | JOB_B song | Difference first | Loop | Noise |
+|---|---|---|---|---|
+| First line, bits a note | 4.7, 5.7, 6.3, 6.7 | the same | the same | the same |
+| Mean bits a note | 3.13 | 3.16 | 1.30 | 8.38 |
+| Open load s by line | 4, 4, 4, 2, 0, 1, 0, 1 | the same | 4, then 0 ×7 | 4 ×8 |
+| Ω (slots) | 2.0 | 2.0 | 0.5 | 4.0 |
+| P_stay | 0.000 | 0.000 | 0.000 | 0.000 |
+
+**Recorded plainly, without a verdict.**
+- The open load is the same under both codes, because it depends only on the parse.
+- P_stay is zero for every song under the exact code. Each new event in the first line costs 4.7 bits or more, so with the page's β the hazard is 1 at the first notes. Kidd and colleagues' coefficients were fitted on events far cheaper than a new note drawn from a range of 26.
+- So the hazard's scale and the learner's code must be set against each other before any reading. That is a matter for a rule file, written first, and nothing here has been tuned to make P_stay come out.

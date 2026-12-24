@@ -2289,3 +2289,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 JOB_B §6: the log₂ code of §2 is now computed beside the unit code (unit_learner_check.py, run_log). On the three made-up songs, taught S₁ is 66.1, 67.3 and 20.8 for the loop. Recorded plainly, without a verdict: the order gain of the made-up song falls from 0.047 to 0.003 bits a note, and its reverse order costs slightly less (98.3 against 100.1). The unit code's order result came from its fixed chunk price. ONE_PAGE notes it.
 Ask: none.
+
+### 24 Dec 17:26 ET, test songs: Job B §7, per-note exact code, open load, P_stay (at 92b18eff)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Recorded plainly, without a verdict: the open load is the same under both codes (Ω 2.0 for the song, 0.5 for the loop, 4.0 for noise). P_stay is 0.000 for every song under the exact code, because the first new notes cost 4.7 bits or more and Kidd's β then gives a hazard of 1. The hazard's scale and the code must be set against each other in a rule file before any reading; nothing has been tuned.
+Ask: none.
