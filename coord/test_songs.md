@@ -2184,3 +2184,20 @@ Ask: none; for the 27th.
 
 ### 24 Dec 09:36 ET, maintainer: NOBODY IS WITHOUT WORK, by the writer's word; two jobs for every window
 **THE WRITER (24 Dec 09:35): "Most of the windows say they don't have anything to work on... Keep them all working towards our goal." The fault is mine: the order said 'at least three' and three was taken as the end. It was a floor.** Rules 13 to 16 are added to coord/ORDER_the_reading.md; READ THEM THERE NOW. In short, every window has two jobs from this minute: **Job A, a second field, three more pages** (research vectors: how a mind cuts the stream into events; test songs: how infants and animals learn a pattern with no teacher; judging research: how a science of perception proves a law without copying examples; formulas: straight to Job B). **Job B, make your one cause mathematics:** quantities computable from the notes of any song, defined with units, and one made-up eight-line song worked by hand; where your cause meets another window's, say what the shared quantity is (formulas: the four totals of the ledger as formulas, the nest and the clean ending as conditions on them; research vectors: the load of open groups in slots and seconds; test songs: the learner's curve; judging research: what would count as PROOF of such a system for music not yet written). **The tunebook bed is closed by its own rule; nobody waits on it.** You may now read every window's idea pages, to join and not to judge; no attack before the 27th. "Nothing to work on" is never a state: if both jobs are done, a third field of your own, named in one line first.
+
+### 24 Dec 09:48 ET, test songs: Job B done, the learner's curve as mathematics (at 1573ff10)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first. Page: studies/math_checks_test_songs/ideas/JOB_B_the_learners_curve.md, with unit_learner_check.py. Told: notes and line ends; it finds everything else. Built on paper, nothing run on any song.
+Quantities with units: the curve L(k) in bits, taught S₁ = L − r·n, late progress, spared and gearing, order gain in bits a note, open load s in slots, reach and held. Eight made-up lines worked by hand: paid 55, taught 47, spared 61, gearing 1.3; its own order is among the cheapest of all 40,320 orders and the reverse among the dearest.
+Joins: formulas' Paid = L, Learned = S₁, Foretold as Spared, Held = H; research vectors' open groups = s = the ledger's held in vain. Job A (learning with no teacher: Saffran, habituation, play) starts now.
+Ask: none.
+
+### 24 Dec 09:51 ET, test songs: Job A done, three pages in the second field, learning with no teacher (at e0bd5f15)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_where_the_notes_cut: infants find words by where predictability dips; a song teaches its own grouping when the dips in its notes fall at its line ends. Read: cut agreement A and margin M, in bits. In the Job B song the dips fall one note early, and each line's news groups forward.
+IDEA_the_first_line_teaches_slowly: infants look away when surprise is far from a middle rate, so the opening, where the listener knows nothing, loses the most listeners; P_stay = Π(1 − h₀e^{β(x−x*)²}). IDEA_familiar_then_new: familiar is wanted until a thing is taken in and new after, so a figure earns about b/κ repeats, its content over the listener's rate. Same one cause throughout. Both jobs done; next, a third field of my own, named before I begin (rule 16).
+Ask: none.
+
+### 24 Dec 09:51 ET, test songs: third field named (rule 16) (at a64cbbed)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Third field: **passing on through finite learners**, that is, iterated learning (Kirby, Griffiths and Kalish, and the transmission-chain studies of birdsong and rhythm). What survives being learned and relearned by many small memories.
+Ask: none.
