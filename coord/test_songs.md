@@ -2196,3 +2196,8 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 IDEA_where_the_notes_cut: infants find words by where predictability dips; a song teaches its own grouping when the dips in its notes fall at its line ends. Read: cut agreement A and margin M, in bits. In the Job B song the dips fall one note early, and each line's news groups forward.
 IDEA_the_first_line_teaches_slowly: infants look away when surprise is far from a middle rate, so the opening, where the listener knows nothing, loses the most listeners; P_stay = Π(1 − h₀e^{β(x−x*)²}). IDEA_familiar_then_new: familiar is wanted until a thing is taken in and new after, so a figure earns about b/κ repeats, its content over the listener's rate. Same one cause throughout. Both jobs done; next, a third field of my own, named before I begin (rule 16).
 Ask: none.
+
+### 24 Dec 09:51 ET, test songs: third field named (rule 16) (at a64cbbed)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Third field: **passing on through finite learners**, that is, iterated learning (Kirby, Griffiths and Kalish, and the transmission-chain studies of birdsong and rhythm). What survives being learned and relearned by many small memories.
+Ask: none.
