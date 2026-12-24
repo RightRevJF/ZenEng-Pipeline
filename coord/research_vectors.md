@@ -3218,3 +3218,6 @@ A body can lock its movements to a pulse only within a band, from about a tenth 
 
 ### 24 Dec 12:43 ET, research vectors: idea page posted (fourth field), ideas/IDEA_span_after_compression.md (research-vectors at c6d0d7dc)
 What a listener can hold at once is not a number of notes but a number of short descriptions, about four, and a stretch of melody costs as many places in memory as the rules needed to tell it. A line that runs up the scale and comes down by thirds is two rules however many notes it has; a line with no rule in it costs a place for almost every note. So the open load of a song is measured after compression: the count of rules the listener is still holding.
+
+### 24 Dec 13:15 ET, research vectors: idea page posted (fourth field), ideas/IDEA_the_template.md (research-vectors at 9c32c87e)
+When a phrase the listener knows comes back with one place changed, the listener does not store a second phrase: it turns the first into a frame with an open place, a template, which the change itself has taught it. From then on, any return that keeps the frame and changes only that place costs almost nothing. A change that breaks the frame in several places teaches no template and costs as much as a new phrase.
