@@ -49,6 +49,8 @@
 | Shortest account | 45 bits against 66 literal; one re-telling, at note 5 (1 bit) |
 | Arrow | 41.0 / 27.0 = 1.52 |
 
+A second made-up song is worked the same way in JOB_B_second_song.md. It compresses to 71 of 81 bits, and its arrow is 1.88. It showed two places where the quantities are not yet exact: the test for kinds sees one heap or two, not three; and a reset closes a stanza.
+
 ## Joins
 - **Test songs:** my s(t) is their open load. Their predictability dips are the slow signal my signs learn from. Their clock near 0.6 s is the period my attention locks to.
 - **Formulas:** my rules are their "held". The bits saved by re-telling are their "learned", repaid as "foretold".

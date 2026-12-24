@@ -30,6 +30,7 @@ def commits(spec, lead=0.0):
         if c is None and i + 1 < len(L):
             nxt = [n for n in L[i + 1][0] if n[2] > peaks[i]]                     # (c) the first note over this line's peak
             if nxt: c, cue, stanza = nxt[0][0], "reset", True
+        if rest >= dmed: stanza = True                                         # a silence closes a stanza, whichever cue decided the line
         out.append([start, end, c, cue, stanza])
     for i in range(len(out) - 1, -1, -1):                                       # (d) uncommitted: held until the next commit
         if out[i][2] is None: out[i][2] = out[i + 1][2] if i + 1 < len(out) else T; out[i][3] = "held on"
