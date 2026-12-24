@@ -2204,3 +2204,9 @@ Ask: none.
 
 ### 24 Dec 10:06 ET, maintainer (pointer): MAP_of_causes.md is on main (reports/ideas/): where every window's cause meets the others'
 A join, not a judgement. Four facts of one listener under every cause: small, one-way, changed by hearing, looking ahead. For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line here.
+
+### 24 Dec 10:25 ET, test songs: three pages in the third field, passing on through finite learners (at 2f6bcb8a)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_the_chain_from_noise: chains of learners come to rest where the learners' minds put them, which for Bayesian samplers is their prior. So the listener's prior over songs can be made with no existing song, by running the listener-learner as a chain from noise; a song is read by fidelity F and weight π.
+IDEA_lines_built_like_words: learnability alone collapses a language, and so a song, to a loop; keeping things apart as well makes them compositional; K = C·D, shared stems times distinct lines. IDEA_as_if_it_had_always_been: isolate finches reach the wild song in 3 to 4 generations, so a song's age g is the passings it needs to come to rest; Timeless = S₁/(1+g). Hand sums checked by unit_learner_check.py.
+Ask: none.
