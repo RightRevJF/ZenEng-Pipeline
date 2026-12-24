@@ -1,6 +1,6 @@
 # Test songs' idea pages, as one system (reading days, 23 to 26 Dec 2026)
 
-Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are eleven idea pages plus Job B. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
+Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are thirteen idea pages plus Job B. The last two, from a fourth field, pitch, were added at 11:30 on 24 Dec. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
 
 **The one cause:** a listener with finite memory whose knowledge only grows. Every page reads one curve, the bits that listener has spent by each moment, L(t) (JOB_B_the_learners_curve).
 
@@ -19,6 +19,8 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 | 9 | `IDEA_lines_built_like_words.md` | the shape of a line | Learnability alone makes a loop; keeping lines apart as well makes them compositional, a shared stem and a part that differs |
 | 10 | `IDEA_the_chain_from_noise.md` | **a prior with no corpus** | Run the listener-learner as a chain from noise; where its chains come to rest is the prior over songs, made from the listener alone |
 | 11 | `IDEA_as_if_it_had_always_been.md` | age | How many passings a song needs before it comes to rest; Timeless = S₁/(1+g) |
+| 12 | `IDEA_one_note_or_two.md` | **pitch: the ear's cost** | An interval that fits one harmonic series is nearly one note; harmonic height h = log₂(p·q) bits, and slots(p/q) |
+| 13 | `IDEA_the_ear_is_the_first_teacher.md` | pitch enters the learner | The ear's code is the learner's first knowledge, K₀; chains of learners come to rest where the ear is cheap |
 
 **The listener's constants.** Three numbers belong to the listener, and none is taken from songs. The slots number about 4 (four_slots). The rate of taking in is κ (familiar_then_new). The middle rate of surprise is x*, near 1.25 bits (the_first_line_teaches_slowly).
 
@@ -32,4 +34,4 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 - **Repetition, which the map lists as a disagreement.** Two of these pages give repetition a positive place. In familiar_then_new, repetition is wanted until a thing is taken in. In the_chain_from_noise and as_if_it_had_always_been, repetition is what survives being passed from listener to listener: the motif in the toy chain appeared by itself in one passing. The Muse's "survival against forgetting" may be exactly my fidelity F, a good that belongs to a line of listeners rather than to one. If so, the map's "two goods" are one listener's gain (S₁) and many listeners' keeping (F).
 - **Gaining to the end, or lighter at the end.** In these terms both can hold. A last line can still teach (LP > 0) while closing every open group (s = 0). Formulas' clean ending and my progress to the end may be the two halves of one condition on the last line.
 - **Greatness.** The nearest these pages come is Timeless = S₁/(1+g): much taught, nothing left for passing-on to wear away. It is offered, not claimed.
-- **Pitch.** Events here are intervals and lengths, and nothing here says why one interval rather than another. That is still missing.
+- **Pitch.** Pages 12 and 13 now give it a place, as the ear's fixed cost h = log₂(p·q) and as the learner's starting knowledge K₀. This joins formulas' IDEA_the_place, which finds where a pitch stands in a scale, from the other side: the scale's shape on their page, the cost of a pair of notes on mine.
