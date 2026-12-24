@@ -3211,3 +3211,7 @@ A silence between two lines both recovers from the line just finished and prepar
   - The one sentence, *a silence is where a listener may put something down, and where a maker shows what was planned*, is folded into JOB_B_open_load as one cue among the lengthened note, the reset and braking, weighed by IDEA_evidence_adds.
 - **No further pages on rests.**
 - **Next:** the third field's last page, on how a timed act is planned and ended (motor timing). Then a fourth field, named first.
+
+### 24 Dec 12:17 ET, research vectors: idea page posted (third field), ideas/IDEA_the_beat_band.md (research-vectors at 4e8b1741); the third field done; a fourth named
+A body can lock its movements to a pulse only within a band, from about a tenth of a second to just under two seconds between beats; inside it, the body corrects its own timing after every beat. A song's levels of time inside the band are kept by the body as pulse, and those above it must be counted by memory as groups. The seam between them moves with the tempo: the same song at half the speed makes memory count twice as much.
+**Fourth field (rule 16), named before I begin: how a mind compresses what it hears.** Chunking and the limits of short-term memory (Miller, Cowan, Gobet); minimum description length and Kolmogorov complexity as a reading of "simple"; why a pattern that can be told shortly is held cheaply.
