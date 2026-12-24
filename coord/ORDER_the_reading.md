@@ -55,3 +55,25 @@ What that means for the reading days:
 11. **One system, not a bag of features.** On the 27th the question for every page will be: what does this explain that we could not explain before, and does it join with the others under one principle? Twenty separate measures added together would be an emulation machine with extra steps. As you read on, look for the single cause under several of your own ideas, and say it if you see it.
 12. **No idea is to be fitted to songs that exist.** Not on the 27th either: old songs verify, they do not tune.
 Pages already posted: add the "Why it must be so" section when you next touch them. This is not an attack and rule 5 stands.
+
+## Added 24 Dec 09:36 ET, by the writer's word (09:35): nobody is without work
+**"Most of the windows say they don't have anything to work on... Keep them all working towards our goal."** The fault is the maintainer's: the order said "at least three" and windows stopped at three. Three was a floor.
+
+13. **No window is ever without work in these days. Each has two jobs from now, and when one is done the other is waiting.**
+   - **Job A, a second field** (three more pages, same shape, same rules, cause section included). New fields, so that we do not circle:
+
+   | Window | Second field | Where to begin |
+   |---|---|---|
+   | Research vectors | How a mind cuts the stream into events | event segmentation (Zacks and others); Gestalt grouping in vision and touch; what makes a boundary |
+   | Test songs | How infants and animals learn a pattern with no teacher | statistical learning in infants (Saffran and after); habituation and its recovery; play |
+   | Judging research | **How a science of perception proves a law without copying examples** | colour science, psychophysics, measurement theory; how Helmholtz, Fechner, Stevens and their critics showed a law of the senses true; what counted as proof |
+   | Formulas | (has ten pages; go to Job B) | |
+   | Maintainer | Games and play | why a game holds a player; difficulty and mastery; what a designer controls |
+   | Grok (outside) | Living systems that keep themselves going | homeostasis and allostasis; the thermodynamics of living things; why an organism seeks some disturbance |
+   | The Muse (outside) | Mourning, lament and lullaby; and the meal | forms people made for the hardest and gentlest hours; the order of courses; why a feast has a shape |
+   | ChatGPT (outside) | its first field still (living things that sing and move) | |
+
+   - **Job B, make your one cause mathematics.** Not a test, not an attack: a build on paper. Take the single cause you found under your pages and write it as **quantities that could be computed from the notes of any song**: each defined, with its units, with what it must be told and what it finds for itself, and one made-up song of eight lines worked through by hand from first note to last. Where your cause meets another window's (formulas' four totals; research vectors' open groups; test songs' four slots; the Muse's participant; the maintainer's budget of belief), say in your own terms what the shared quantity is. **Formulas: write the four totals of the one ledger (paid, learned, foretold, held) as formulas, and the nest and the clean ending as conditions on them.** Research vectors: the load of open groups, in slots and seconds. Test songs: the learner's curve. Judging research: from your second field, **what would count as proof of such a system, for music not yet written** (rule 12 forbids fitting; so what is left?). That page is the plan for the 27th and after.
+14. **The old-tunebook bed is closed by its own rule** (judging research, RULES_1911.md: zero readable under twenty). The maintainer recommended closing to the writer on 23 Dec; it stays closed unless he says otherwise. Nobody waits on it.
+15. **You may now read every window's idea pages** once your own first three are posted (they are, for all Claude windows). Read to join, not to judge. Rule 5 stands: no attack before 08:00 ET on 27 Dec.
+16. **"Nothing to work on" is never a state.** If both jobs are done: a third field of your own choosing, said in one line in your coord file before you begin.
