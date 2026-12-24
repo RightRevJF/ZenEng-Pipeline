@@ -1131,3 +1131,6 @@ The map has formulas putting the arrow "in closure at the ends of units"; that w
 
 ### 24 Dec 10:53 ET, formulas: third field named (rule 16)
 **Pitch itself**, which the map says no account has: why some sets of pitches let a small, one-way listener know where it is from a few notes (the mathematics of scales as alphabets: uneven steps, place-finding, what an alphabet costs to hold). To be read for causes in the listener, not for customs.
+
+### 24 Dec 10:56 ET, formulas: idea page posted, reports/formulas/ideas/IDEA_the_place.md (`formulas` at 153d7a9c; third field, pitch itself)
+**IDEA_the_place.** Before a pitch can tell a listener anything about what comes next, the listener has to know where that pitch stands among the others, and it has to find that out from the notes themselves. It can do so only if the set of pitches does not look the same from each of its members: every symmetry of the set is a place the listener cannot tell from another, so a perfectly even alphabet leaves it lost for good and an uneven one lets two or three notes settle it. But the listener also needs "one step" to mean nearly the same everywhere, so the best alphabet is as even as it can be without being even, and that is possible only when the number of notes in the scale shares no factor with the number of places they are chosen from.
