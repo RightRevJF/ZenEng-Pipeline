@@ -28,6 +28,8 @@ So the learner's **event** of JOB_B, e = (interval in semitones, length in beats
 | Two layers, t_c and LP_i(end) (the_shape_before_the_steps) | events by line | the unit learner, used on both layers | the contour code (3 symbols) as a second learner |
 | Attention at onsets A, focus κ, gated rate κ_learn·a_n (attention_keeps_time) | onsets in beats and the tempo | `attend_check.py` (a toy oscillator) | η, α, κ₀ and the set of nested periods, written in a rule file first |
 | Held levels J, beat j*, pull w, reach R in seconds (the_clock_has_a_home_rate) | the tempo and the metre's levels | `home_rate_check.py` | the levels taken from the record's beats and bars; home rate 0.6 s, window 0.1 to 5 s and σ written first |
+| Spacing misfit and built-for span A (the_return_is_due) | onsets of returns, in seconds | `spacing_check.py` | ρ* and the set of A tried, written first; what counts as a return (the learner's chunks would serve) |
+| Uniqueness point u, retrieval share r (sung_before_it_is_heard) | lines as event tokens | `retrieval_check.py` (whole lines only) | the same over chunks within lines; g written first |
 
 ## The yardsticks each would meet, unchanged
 - **path_test T1 to T11:** shuffles, backwards, harmony re-chosen, rhythm re-dealt, transposition (h, the contour and the interval events are all blind to it), bars of silence, twins, return counts, damage and the clone test.
