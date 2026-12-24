@@ -1,0 +1,23 @@
+== forward: length 16.0 s
+  line 1: starts  0.0  last note ends  4.0  certain at  3.0 by long     open 3.0 beats
+  line 2: starts  4.0  last note ends  8.0  certain at  7.0 by long     open 3.0 beats
+  line 3: starts  8.0  last note ends 12.0  certain at 11.0 by long     open 3.0 beats
+  line 4: starts 12.0  last note ends 14.0  certain at 15.0 by silence  open 3.0 beats  (closes a stanza)
+  line 5: starts 16.0  last note ends 20.0  certain at 19.0 by long     open 3.0 beats
+  line 6: starts 20.0  last note ends 24.0  certain at 23.0 by long     open 3.0 beats
+  line 7: starts 24.0  last note ends 28.0  certain at 27.0 by long     open 3.0 beats
+  line 8: starts 28.0  last note ends 30.0  certain at 31.0 by silence  open 3.0 beats  (closes a stanza)
+  stanzas found: [(0.0, 15.0), (16.0, 31.0)]
+  held 27.00 slot-seconds; mean load 1.69 slots; peak 2; uncertain-end time 1.00 s
+== true reverse (the silence before the song's first line is dropped): length 15.0 s
+  line 1: starts  0.0  last note ends  2.0  certain at  4.0 by reset    open 4.0 beats  (closes a stanza)
+  line 2: starts  2.0  last note ends  6.0  certain at  8.0 by reset    open 6.0 beats  (closes a stanza)
+  line 3: starts  6.0  last note ends 10.0  certain at 12.0 by reset    open 6.0 beats  (closes a stanza)
+  line 4: starts 10.0  last note ends 14.0  certain at 15.0 by silence  open 5.0 beats  (closes a stanza)
+  line 5: starts 16.0  last note ends 18.0  certain at 20.0 by reset    open 4.0 beats  (closes a stanza)
+  line 6: starts 18.0  last note ends 22.0  certain at 24.0 by reset    open 6.0 beats  (closes a stanza)
+  line 7: starts 22.0  last note ends 26.0  certain at 28.0 by reset    open 6.0 beats  (closes a stanza)
+  line 8: starts 26.0  last note ends 30.0  certain at 30.0 by held on  open 4.0 beats
+  stanzas found: [(0.0, 4.0), (2.0, 8.0), (6.0, 12.0), (10.0, 15.0), (16.0, 20.0), (18.0, 24.0), (22.0, 28.0), (26.0, 30.0)]
+  held 41.00 slot-seconds; mean load 2.73 slots; peak 4; uncertain-end time 6.50 s
+arrow: held backwards / held forwards = 1.52
