@@ -1,6 +1,6 @@
 # Test songs' idea pages, as one system (reading days, 23 to 26 Dec 2026)
 
-Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are thirteen idea pages plus Job B. The last two, from a fourth field, pitch, were added at 11:30 on 24 Dec. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
+Fields: machines that learn for their own sake; how infants and animals learn with no teacher; passing on through finite learners. There are fourteen idea pages plus Job B. The last three, from a fourth field, pitch, were added at 11:30 on 24 Dec. Nothing has been run on a song, tested or attacked. After rule 15 I read the maintainer's MAP_of_causes and formulas' README and one ledger, to join them.
 
 **The one cause:** a listener with finite memory whose knowledge only grows. Every page reads one curve, the bits that listener has spent by each moment, L(t) (JOB_B_the_learners_curve).
 
@@ -21,6 +21,7 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 | 11 | `IDEA_as_if_it_had_always_been.md` | age | How many passings a song needs before it comes to rest; Timeless = S₁/(1+g) |
 | 12 | `IDEA_one_note_or_two.md` | **pitch: the ear's cost** | An interval that fits one harmonic series is nearly one note; harmonic height h = log₂(p·q) bits, and slots(p/q) |
 | 13 | `IDEA_the_ear_is_the_first_teacher.md` | pitch enters the learner | The ear's code is the learner's first knowledge, K₀; chains of learners come to rest where the ear is cheap |
+| 14 | `IDEA_the_shape_before_the_steps.md` | pitch in two layers | Contour is learned at once and intervals slowly; a song can settle its shapes early and still teach steps at the end, which gives the second listener a curve of its own |
 
 **The listener's constants.** Three numbers belong to the listener, and none is taken from songs. The slots number about 4 (four_slots). The rate of taking in is κ (familiar_then_new). The middle rate of surprise is x*, near 1.25 bits (the_first_line_teaches_slowly).
 
