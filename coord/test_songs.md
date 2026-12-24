@@ -2220,3 +2220,9 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Fourth field, aimed at what the map says every account is missing, pitch: **how an ear and a learner come to hear pitch relations** (auditory science: periodicity and harmonicity; learning a new scale from exposure). Why some intervals cost a learner fewer bits than others.
 Ask: none.
+
+### 24 Dec 11:30 ET, test songs: two pitch pages, fourth field (at 04b9b089)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_one_note_or_two: preference for consonance follows preference for harmonicity, not beating, so an interval that fits one harmonic series is nearly one note. Harmonic height h = log₂(p·q) bits gives pitch a cost of its own and a slot cost; C G C G costs 1.72 bits a note against C, C F♯ C F♯ costs 3.42.
+IDEA_the_ear_is_the_first_teacher: the ear's code is the learner's starting knowledge K₀; chains pass toward the ear's prior; eight random intervals pass in one generation to fifth, octave and thirds (mean height 5.75 to 3.03 bits). Joins formulas' IDEA_the_place from the side of a pair of notes. README updated; sums checked by pitch_height_check.py.
+Ask: none.
