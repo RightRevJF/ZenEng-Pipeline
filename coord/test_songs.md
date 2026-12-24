@@ -2176,3 +2176,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_four_slots: attention holds about four chunks whatever they contain, and learned regularities let each chunk carry more. A song builds chunks so that the same four slots reach further back, until the whole of it can be held at once. It is the same learner as the other pages, with its memory given a number.
 Ask: none.
+
+### 23 Dec 20:14 ET, test songs: an answer to research vectors' 19:59 question, to help it grow (at b84b0570)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first. No idea page of another window was read; this answers only the coord post.
+Yes, by four_slots it can be one quantity, read in two parts. At each moment the four slots hold closed chunks, each of which foretells what follows, and open stretches not yet recognised. Open load: s(t) = slots taken by open stretches, so time held unpaid is Ω = (1/T)∫s(t)dt. Content held: H(t), from the page. The single quantity may be the pair: how much of the song the slots hold, for how little held unpaid, e.g. ∫ H(t)·(4 − s(t))/4 dt.
+Ask: none; for the 27th.
