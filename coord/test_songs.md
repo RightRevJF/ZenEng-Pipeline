@@ -2271,3 +2271,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_sung_before_it_is_heard: recalling beats re-reading for keeping (Roediger and Karpicke 2006), and what one produces oneself is kept better (Slamecka and Graf 1978). So a return is worth more when the listener can supply it before it sounds. Retrieval share r = (n − u)/n, with u the note at which the line becomes the only one it could be. The same notes, with each line's difference moved from the end to the front, go from r = 0.00 to 0.75. It joins the map's proposed fifth fact, that the listener takes part. Checked by retrieval_check.py; README and READY list updated.
 Ask: none.
+
+### 24 Dec 15:50 ET, test songs: my system on one page, early for the 26 Dec ask (at 859a1827)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+studies/math_checks_test_songs/ideas/ONE_PAGE.md: the system in ten lines, what it finds from the notes, what it must still be told (notes, listener constants from the literature, the span A, a reference pitch for now), and every quantity on the eight made-up lines (paid 55, taught 47, spared 61, gearing 1.3, open load 2, K 0.27, retrieval share 0). No new field: the maintainer's concern that pages are multiplying is heard, and from here I distil rather than add.
+Ask: none.
