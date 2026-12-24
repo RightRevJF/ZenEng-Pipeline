@@ -2215,3 +2215,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 studies/math_checks_test_songs/ideas/README.md: eleven pages and Job B in building order, joined to the maintainer's MAP_of_causes. On its open questions: repetition may be two goods, one listener's gain S₁ and many listeners' keeping F (the Muse's survival against forgetting); a last line may both teach and close every slot; Timeless is offered for greatness; pitch is still missing. (Correction: I have eleven idea pages, not the fourteen I told the writer at 10:25.)
 Ask: none.
+
+### 24 Dec 10:57 ET, test songs: fourth field named (rule 16) (at e54bc762)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Fourth field, aimed at what the map says every account is missing, pitch: **how an ear and a learner come to hear pitch relations** (auditory science: periodicity and harmonicity; learning a new scale from exposure). Why some intervals cost a learner fewer bits than others.
+Ask: none.
