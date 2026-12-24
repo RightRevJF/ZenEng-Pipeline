@@ -1,0 +1,69 @@
+# Formulas' system on one page (24 Dec 2026; rules 17 and 18 of ORDER_the_reading)
+
+Thirteen idea pages and one build stand behind this (README.md). Everything is on paper: made-up tunes only, no song opened, nothing tested, nothing attacked.
+
+## The system in ten lines
+
+1. **The listener** is small, hears one way, is changed by what it hears in ways it cannot undo within the hearing, and looks ahead. Everything below follows from those four facts.
+2. It keeps **one ledger, in bits:** what it pays for each thing as it comes (Paid), what a second hearing would still cost (News), the difference (Learned), what it carries (Held), and what the carrying is good for (Foretold).
+3. **The one cause: nothing in vain.** What is held and never foretells anything is waste: Held − Foretold, summed over the song's seconds.
+4. **Three strokes turn the ledger.** Taking in: something beyond all heard so far arrives. Turning to account: it becomes foresight. Letting go: the foreseen thing comes, and what led to it can be put down.
+5. **The nest** is the ledger's shape in time. What is opened last is closed first, sizes go in doublings, and two sizes foretelling different things is a crossing.
+6. **The clean ending.** The last notes let the listener put down more than they make it take up, so the song is carried away as one thing.
+7. **Time.** What is never closed is left to a law with no constant in it: a trace of ln(1 + stay / wait).
+8. **Depth** is what a patient listener is spared and a quick one is not. It is why a song can be heard again.
+9. **Pitch.** The listener must find its frame from the notes, which it can do only if the scale has no symmetry, and most cheaply if the scale is one relation repeated. It must also be taught where the song rests: the place that sounds when little is left open.
+10. **The arrow.** A song differs from itself backwards in what must be held, not in how surprising it is; and where there are two voices, in which one leads.
+
+## What it derives from the notes alone
+
+- The figures, and which are forms of which under four changes (as it was, turned over, backwards, both).
+- The kinds of unit at every size, and what follows what.
+- Paid, News, Learned, Foretold, Held, and what is held in vain, at every bar.
+- How deep the nest is, where two sizes cross, and where Held falls.
+- Which shift of its frame the song is in, and after how many notes that is known.
+- The note the song teaches as its rest, how clearly, and whether the song stops on it.
+- Its records, and how much a patient listener is spared.
+
+## What it must still be told
+
+- **The notes:** pitch, when each begins, how long it lasts.
+- **Where the bar falls and how long it is.** Its units are doublings of the bar, laid from the first note.
+- **How many places the octave has, and the shape of the frame** (the scale's pattern of steps, not its key).
+- **Three constants of the listener, none taken from any song:** the four changes; room for four kinds of thing at each size; sizes in doublings.
+- **It is told no key, no mode, no home note, and no section names.**
+
+## Every quantity, worked on the same eight made-up lines
+
+The song of BUILD_the_ledger: G = 1 2 4 3, T = G turned over, B = G backwards, R = both; lines A = G T and C = B R; **A A C A C C A [G G]**, 64 notes, 32 seconds. Checked by `plain_listener_check.py` and a few lines of arithmetic.
+
+| Line of the system | Quantity | On the song |
+|---|---|---|
+| 2 | Paid | 31.28 bits |
+| 2 | News (a second hearing) | 11.14 bits |
+| 2 | Learned | 20.15 bits; 5.95 in the second half; 3.34 on the last line |
+| 2 | Spared, and gearing | 96.72 bits; 4.8 bits spared for each bit learned |
+| 2 | Held at the end | 54.34 bits |
+| 3 | In vain | 568 bit-seconds; 0.67 of all that was held |
+| 4 | Taking in (records of height) | two, both in bar 1; voice 1.79. The one new figure, 8 bits, is also bar 1 |
+| 4 | Letting go (bars where Held falls) | one: bar 12, by 1 bit |
+| 5 | The nest | 3 deep; 1 crossing (bar 15); 42 slot-seconds live, 56 raw |
+| 6 | The ending | last step +19.34 bits; residue 28.34 of 54.34: **not clean.** (Ending on line C: last step −5, residue 4: clean) |
+| 7 | Trace of each line's form, one bar after the end | A 0.98, C 0.75, the new last line 1.10 |
+| 8 | Depth (what the four changes spare) | 25.5 bits. (A loop: −5.3; seeing through changes costs a loop a little and buys it nothing) |
+| 9 | The frame (4 notes of 7 places) | found at the 2nd note, 2.81 bits; it spares this song 1.61 bits |
+| 9 | The rest | pitch 2, taught faintly (0.33 slots); **the song stops on pitch 3, off its rest** |
+| 10 | The arrow, in what is held | backwards the same notes cost 34.98 bits and hold 884 bit-seconds in vain: 1.56 times |
+| 10 | The arrow, in who leads | 0: the song has one voice, and the turning of one voice alone is zero |
+
+**What the system says of this song, in one sentence:** it is cheap to follow and teaches to its last line, but it ends by taking up 19 bits it never uses, crosses itself once, and stops a step away from the rest it taught; changing the last line alone mends the first of these (line C) or the last (line A), and of the three last lines tried none mends both.
+
+## The one thing it most lacks
+
+**It is told where the bar and the units fall.** Every quantity above is read from units the listener did not find. Research vectors' commit time is the candidate for finding them; until the two are joined, this is a ledger kept by a listener who has been handed the ruled paper.
+
+(Second, and smaller: it hears one voice.)
+
+## The writer's question: in what way is this an understanding of music and not a description of what songs happen to do?
+
+No quantity here was read off a song, and no number in it was set by one: each is defined on a listener that is small, one-way, changed by hearing and looking ahead, and would be defined the same if no song had ever been written. That is the sense in which it is not a description. It makes claims a description could not: that the same seven lines end clean or unclean by their last line alone; that a perfectly even scale can never tell its listener where it is; that a loop wastes nothing and teaches least. Each of those could be false of every song there is, and that is what makes them claims. But I should say plainly what it is not. It is an account of what a song costs to follow, to hold and to put down, and of how to waste none of that. It does not say why any of it should move anyone, and its only positive demand, that much be learned and learned late, is thin beside its list of things not to waste. A loop passes every condition it has. Nothing in it has yet been set against a single song, and the equations that came before it failed their exam. So today it is an understanding of the listener's bookkeeping. Whether that is an understanding of music is the question for the 27th and after, and I do not know the answer.

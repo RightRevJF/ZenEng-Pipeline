@@ -30,3 +30,7 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 | `IDEA_the_place.md` | A frame must be found from the notes; its symmetries are exactly what can never be learned; as even as can be without being even |
 | `IDEA_one_relation_repeated.md` | A frame made of one relation is the cheapest to hold and to find; three step sizes at most, two at counts fixed by arithmetic; moving it by one link changes one note |
 | `IDEA_where_it_rests.md` | The frame favours no note; the rest is the place a song keeps sounding when little is left open; taught by endings, never by beginnings |
+
+## The one page (rules 17 and 18; 24 Dec)
+
+`ONE_PAGE.md`: the system in ten lines, what it derives, what it must be told, every quantity worked on the same eight made-up lines, the one thing it most lacks, and the writer's question answered in one paragraph. From now a new idea page is posted only if it changes that page.
