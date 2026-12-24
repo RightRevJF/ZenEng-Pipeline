@@ -25,3 +25,7 @@ For each lag p, m(p) = fraction of positions i with xᵢ the same as xᵢ₊ₚ,
 ## What it says that our equations cannot
 
 It prices time structure at several sizes at once. A single strong return is one event, priced once; this counts whether the song keeps time at more than one scale, whether someone inside it can always tell where they are in the small cycle and the large one together. That is how ritual time differs from ordinary time, and it is why a form repeated for centuries does not wear out: there is always a larger cycle still turning that no single performance exhausts.
+
+## Why it must be so
+
+Not because liturgy nests its cycles. A listener tracking one period can be surprised by everything longer than it; a listener tracking nested periods knows where they are at several sizes at once, and each size steadies the others when attention slips at one of them. Nested cycles are how any repeated form survives inexact human keeping: miss the small cycle and the large one still tells you when to come back in. The cause is in the listener: time must be kept redundantly, at more than one size, by a mind that drifts.

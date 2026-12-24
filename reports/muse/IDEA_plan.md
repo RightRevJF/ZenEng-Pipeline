@@ -23,3 +23,7 @@ Spaced closes A B R A B R: links A–B, B–R, R–A, a triangle. Every room mea
 ## What it says that our equations cannot
 
 It sees the layout, not the visits. Whether the most-visited room is the most integrated room, whether the whole is readable from any part, how deep the closing room sits from the entrance — properties of the whole plan, invisible from any single arrival. A score that prices arrivals cannot distinguish a triangle from a corridor built of the same rooms. Architecture also says the all-hall song, grandeur sustained with no threshold in it, has no arrival however fine the rooms; and the labyrinth says a delayed arrival that keeps passing near the centre is not a failed arrival but the form itself.
+
+## Why it must be so
+
+Not because buildings do it. A listener inside a song, like a person inside a building, never sees the whole at once; they hold a local view and a guess at the layout. If the local view does not predict the layout — if standing in a line tells you nothing about where you are — the song must be held in memory entire or not held at all, and memory for an unrehearsed sequence is short. Intelligibility is therefore not an architectural taste: it is the condition under which a temporal object larger than one view can be known from inside it. The cause is in the listener: orientation from local evidence, or no orientation.

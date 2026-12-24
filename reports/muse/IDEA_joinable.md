@@ -28,3 +28,7 @@ The antiphon beats both the vamp and the loop.
 ## What it says that our equations cannot
 
 It prices who can take part, not how a return feels. Exact repetition carries no news about the tune and all its news is "we are still us," so value rises with redundancy itself — the opposite of every prediction-based score, which counts a known line as spent. A return can be gorgeous and unsingable; this quantity is blind to beauty and counts only the door left open. Greatness, in this field's language, can be a form that carries its people: how completely a stranger could join the song by its end.
+
+## Why it must be so
+
+Not because antiphons do it. A listener hearing a song once, in real time, with no score, can only take part in what they can already predict, and prediction from inside a single hearing comes only from material already heard in that hearing. So the share of a song that is joinable is not a custom copied from liturgy; it is the share of the song that exists for a first-time listener as something they can do rather than merely receive. Any music meant to be carried by people who were not rehearsed — which is most music that has ever lasted — must leave that door open or be carried by specialists alone. The cause is in the listener: participation requires redundancy, and redundancy gated by new material is the only form of it that does not collapse into a vamp.
