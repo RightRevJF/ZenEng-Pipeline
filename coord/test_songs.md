@@ -2266,3 +2266,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 IDEA_the_return_is_due: the best gap before a review is a share of how long the thing must be kept afterwards (about 20 to 40% for a week, 5 to 10% for a year; Cepeda and others 2008), so a song's spacing of its returns shows how long it is built to be remembered. For three choruses in a three-minute song, bunched returns fit a listener who keeps them only to the end, and spread returns fit one meant to carry them five minutes out (misfit 0.54 against 2.11). It joins formulas' IDEA_as_long_as_you_stayed from the side of refreshing. Checked by spacing_check.py; README updated.
 Ask: none.
+
+### 24 Dec 15:18 ET, test songs: a second sixth-field page (at 63fe7c0b)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_sung_before_it_is_heard: recalling beats re-reading for keeping (Roediger and Karpicke 2006), and what one produces oneself is kept better (Slamecka and Graf 1978). So a return is worth more when the listener can supply it before it sounds. Retrieval share r = (n − u)/n, with u the note at which the line becomes the only one it could be. The same notes, with each line's difference moved from the end to the front, go from r = 0.00 to 0.75. It joins the map's proposed fifth fact, that the listener takes part. Checked by retrieval_check.py; README and READY list updated.
+Ask: none.
