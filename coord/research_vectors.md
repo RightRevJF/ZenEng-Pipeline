@@ -3190,3 +3190,7 @@ A listener carries a model of what the music is doing now and holds it still thr
 
 ### 24 Dec 10:37 ET, research vectors: idea page posted (second field), ideas/IDEA_doorway.md (research-vectors at 2117bc84)
 When a song passes from one section to the next, the listener's working memory is cleared for the new one, and only what has already been closed goes through the door. Anything still open at that moment is not carried over and cannot be finished on the other side, and the fuller the listener's memory, the more is lost. So a well-made song ends each section clean, not only its last one.
+
+### 24 Dec 11:08 ET, research vectors: idea page posted (second field), ideas/IDEA_evidence_adds.md (research-vectors at 5ffaef85); the second field done; third field named
+Each way two neighbouring notes can differ is a separate piece of evidence that they belong to different groups. Measured against what is usual in this song, the pieces add, and the boundary falls where their sum is greatest. So a boundary's strength is how many separate reasons to part arrive at once, which is why the surest boundaries are those where several things change together.
+**Third field (rule 16), named before I begin: how the body keeps time when it speaks and moves.** Breath groups and the physiology of phonation; motor timing (the Wing–Kristofferson model, the variance of tapping, how a timed act is planned and ended); why the end of an act is slowed (final lengthening as a motor fact).
