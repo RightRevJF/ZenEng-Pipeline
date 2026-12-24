@@ -146,3 +146,4 @@ The writer judges by giving other AIs a printed score and a MIDI file. **Pair 1*
 - **Added 21:02 ET, 23 Dec:** NIGHT BRIEFING GIVEN. QUESTION PENDING WITH THE WRITER: close the tunebook bed (my recommendation)? Do not repeat it before noon on 24 Dec; 24 and 25 Dec are Christmas Eve and Christmas Day: SHORT briefings, no pressing. Overnight: watches hourly, silent; morning briefing 07:02 (from a watch after 06:10 schedule 07:02).
 - **Added 22:03 ET, 23 Dec:** silent watch.
 - **Added 23:04 ET, 23 Dec:** silent watch. Formulas 21:45: IDEA_the_ratchet (its fifth; the one mechanism: loose between strong moments, caught at each, lopsided resting places give direction with no push; a right pace). Count 23.
+- **Added 00:05 ET, 24 Dec:** silent watch.
