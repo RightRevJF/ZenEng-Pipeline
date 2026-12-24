@@ -1,6 +1,6 @@
 # The formulas window's idea pages, as one system (reading days, 23 to 26 Dec 2026)
 
-Field: things that cannot be undone. Nine pages. They are meant to be read as one account, in this order.
+Field: things that cannot be undone. Ten pages. They are meant to be read as one account, in this order.
 
 | Read | Page | What it is in the system | In a sentence |
 |---|---|---|---|
@@ -12,7 +12,8 @@ Field: things that cannot be undone. Nine pages. They are meant to be read as on
 | 6 | `IDEA_forgetting.md` | third stroke: letting go | Many ways of arriving become one state; a song is small forwards and large backwards |
 | 7 | `IDEA_the_nest.md` | **the shape in time** | What was opened last must be closed first; sizes are forced, not told |
 | 8 | `IDEA_the_clean_ending.md` | **the end** | Only what is still held another way can be put down for nothing; an ending teaches and lightens at once |
-| 9 | `IDEA_depth.md` | **the listener's time** | Order that takes work to find; what a quick listener misses and a patient one finds; depth cannot be made quickly |
+| 9 | `IDEA_as_long_as_you_stayed.md` | **the law of time** | What is not closed clears only with time, in proportion to how long it lasted; no constant |
+| 10 | `IDEA_depth.md` | **the listener's time** | Order that takes work to find; what a quick listener misses and a patient one finds; depth cannot be made quickly |
 
 Every page has its own section "Why it must be so". The common cause, in one line: **the listener is finite, in memory and in time, hears in one direction, and is changed by what it hears in ways that cannot be undone within the hearing.**
 
