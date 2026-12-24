@@ -168,6 +168,22 @@ What the table shows, plainly.
 - **The coin tune overruns the listener's room.** With space for four kinds and sixteen strangers, it ends having learned less than nothing: its second hearing costs more than its first.
 - **Forwards against backwards.** This listener has "backwards" among its own changes, so it cannot tell a bar from its reverse. It still holds 568 bit-seconds in vain forwards and 884 backwards (1.56 times), and carries 56 raw slot-seconds against 70. One made-up song; a reading, not a law.
 
+## 5a. The row for pitch (added 24 Dec, after IDEA_the_place)
+
+Sections 1 to 5 told the listener the song's four pitches. Here it is told less: only that the octave has 7 places, and that the frame is the most even choice of 4 from 7, which is {0, 1, 3, 5} (steps 1, 2, 2, 2) in some shift it must find. The song's pitches 1, 2, 3, 4 are the frame's notes in order, so G = 1 2 4 3 sounds the places 0, 1, 5, 3.
+
+| | Formula | In the song |
+|---|---|---|
+| a note before the place is known | log₂ c | log₂ 7 = 2.81 bits |
+| place found from the notes X heard | log₂(c / t(X)), t = shifts of the frame that hold X | first note: 4 shifts hold it, 0.81 bits. Second note: the pair 0, 1 is the frame's one rare step, 1 shift holds it, **2.81 bits: found at the second note** |
+| a note once the place is known | log₂ d | 2 bits |
+| bar 1 | | 2.81 + 2.81 + 2 + 2 = **9.61 bits** (8 if told the frame; 11.23 if it is never found) |
+| what the frame spares | new figures × notes in a figure × log₂(c/d), less the cost of finding it | 1 × 4 × 0.81 − 1.61 = **1.61 bits** |
+
+- **The frame is geared to new matter.** After bar 1 this song brings no new figure, so the frame spares it 1.61 bits in all. The tune with one stranger is spared 3.23 more. The coin tune, with sixteen new figures, is spared about 50 (16 × 3.23, less what finding the place costs it). **A frame is what lets a song afford new figures.**
+- **Paid, Learned and Held each gain one entry** and nothing else in sections 1 to 5 changes: Paid rises by 1.61 at bar 1; Learned by the same 1.61, since a second hearing does not pay it again (what was found is 2.81 bits of place); Held by the frame's shift, log₂ 7 = 2.81 bits, from the second note to the end.
+- **Turned over, a figure keeps its shape in steps and changes its exact sizes.** G moves by 1, 4 and 2 places; T, which is G turned over, moves by 2, 3 and 1. The listener sees through the change by counting steps, and the sizes tell it where in the frame it stands. In a perfectly even frame they would tell it nothing.
+
 ## 6. Where these quantities meet the other windows' (to join, not to judge)
 
 - **MAP_of_causes, the row "carried and not yet repaid".** Mine is Held(t) − Foretold(t), in bits, and its raw part u(t), in slots.
@@ -191,7 +207,7 @@ Nothing above is a feature of songs. Paid is what any listener that guesses must
 3. **Its only clock is the bar.** IDEA_as_long_as_you_stayed gives the trace a thing leaves, ln(1 + stay/wait); it is not in the price list.
 4. **It hears one voice.** IDEA_the_turning needs two streams, one leading the other.
 5. **Its prices are its own and not the least possible.** So Held ≥ Foretold is a reading here (short by 0.65 bits at bar 1). The ideal listener's prices are those of IDEA_forgetting.
-6. **It has no say on pitch.** Any four distinct things would do for 1 2 3 4.
+6. **It says little on pitch.** Section 5a gives pitch its first row (the frame, found from the notes). A frame that moves, and the note a song rests on, are not in it yet (IDEA_one_relation_repeated).
 
 ## 9. What this says that our present equations cannot say
 
