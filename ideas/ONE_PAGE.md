@@ -4,7 +4,7 @@
 1. **The one cause.** The listener commits to a grouping as early as the notes allow, and can revise it only by what comes after. Every line below is this cause at one size.
 2. **What to count.** Before it has any units, the listener splits the notes into held and passing. %H is the share of time held. The unit it counts is the span from held note to held note when those spans form one kind (line 4's test), and the held note itself when they do not. (IDEA_the_rhythm_class; made exact in JOB_B_exactness)
 3. **Where to aim.** Attention is a pulse aimed at the next expected onset. How sharp the aim is gets learned from how close past notes fell, and a miss weighs its size divided by that aim: z = |e|/σ. (IDEA_the_attending_oscillator)
-4. **What is "the same".** Values are kept as kinds, learned from how the heard values are spread. The kinds are the peaks of that spread, each value blurred by the ear's resolution h. Differences inside a kind are drawn together. (IDEA_the_learned_categories; made exact in JOB_B_exactness)
+4. **What is "the same".** Values are kept as kinds, learned from how the heard values are spread. The kinds are the peaks of that spread, each value blurred by the ear's resolution h. Differences inside a kind are drawn together, and every later reading of length (the class, the signs, the shapes and the account) hears a length as its kind. Only attention and the open load read real time. (IDEA_the_learned_categories; made exact in JOB_B_exactness and JOB_B_third_song)
 5. **Signs of an end.** A long last note, a silence, a reset over the last peak, and braking add as log-odds. Each sign's weight is learned from the ends the song has already shown. (IDEA_evidence_adds, IDEA_the_learned_cue, IDEA_end_weight, IDEA_reset, IDEA_braking)
 6. **What stays open.** A group stays open until its end is certain. The open load s(t) gives what is held H, the mean load Ω, the peak load, and the uncertain-end time U. (JOB_B)
 7. **What a border costs.** At a boundary, whatever is still open is lost: λ = s at the boundary. (IDEA_doorway, IDEA_error_boundary)
@@ -30,6 +30,7 @@
 - **The listener's own constants,** stated, never fitted:
   - the noise floor of attention, σ₀ = 0.02 cycle;
   - the pull toward a kind's centre, λ = ½;
+  - the grid that attention's misses are measured against (a quarter beat), with full phase correction;
   - the pointer cost, 2 bits;
   - the half counts in a sign's weight;
   - **the ear's blur for lengths, h = 0.25 octave.** It is named, not yet taken from the literature, and the number of kinds depends wholly on it (JOB_B_exactness).
@@ -49,12 +50,12 @@
 | Shortest account | 45 bits against 66 literal; one re-telling, at note 5 (1 bit) |
 | Arrow | 41.0 / 27.0 = 1.52 |
 
-A second made-up song is worked the same way in JOB_B_second_song.md. It compresses to 71 of 81 bits, and its arrow is 1.88. It showed two places where the quantities were not exact. The kinds test is now made exact as peaks (JOB_B_exactness); a reset closing a stanza is left as defined, for the 27th.
+A second made-up song is worked the same way in JOB_B_second_song.md, and a third, whose timing sways, in JOB_B_third_song.md. There a note 0.1 beat late weighs z = 2.2 after a swaying stanza against 5.0 after a steady one. It compresses to 71 of 81 bits, and its arrow is 1.88. It showed two places where the quantities were not exact. The kinds test is now made exact as peaks (JOB_B_exactness); a reset closing a stanza is left as defined, for the 27th.
 
 ## Joins
 - **Test songs:** my s(t) is their open load. Their predictability dips are the slow signal my signs learn from. Their clock near 0.6 s is the period my attention locks to.
 - **Formulas:** my rules are their "held". The bits saved by re-telling are their "learned", repaid as "foretold".
-- **Formulas' greatest lack, "it is told where the bar and the units fall",** is what lines 2 and 6 derive: the counted unit, and the commit time of each line.
+- **Formulas now finds its own bar** (BUILD_3: the least Paid over 28 carvings). My counted unit and commit times are a second route to the units, from different causes. Where the two agree and where they part is a reading for the 27th.
 
 ## The one thing it most lacks
 **The frame.** Since JOB_B_the_ear, the system has an ear. The rest is found from its own open load, by formulas' ρ with my s read after each note. Every pitch is priced against that rest by test songs' K₀.
