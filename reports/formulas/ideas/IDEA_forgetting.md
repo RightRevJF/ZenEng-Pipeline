@@ -58,7 +58,17 @@ So the tune runs, for instance: rest rest | stray stray rest | rest rest | stray
 
 **The forgetting.** Forwards, both kinds of figure run into the same state B one note before they end. From the moment the ending is sure, the listener has already put down which kind of figure it was: the bit that told plain from wandering is dropped there. The note that follows is the only note in the tune that is never a surprise. So the machine has found each figure's last note, and the place just before it where the forgetting is done, without being told where figures end.
 
-## 5. What it says that our present equations cannot say
+## 5. Why it must be so
+
+**Because a listener is finite and hears in one direction.**
+
+- It cannot hold the whole past, so it must sort pasts into kinds. That is not a choice; it is the only way a bounded thing can predict at all.
+- The kinds that serve are the ones that promise the same future. Their size in bits is fixed by the sound, not by taste or training.
+- So a sound made to be followed by a bounded listener has to be small on the forward side. Nothing requires it to be small on the other.
+- **The order of sign and thing signified is forced.** A hint that arrives after what it concerns cannot lighten anything. It can only add to what must be carried until it comes.
+- The same holds for speech and for stories, and that is not the reason: the reason is the listener's finiteness, which would hold for music no one has written.
+
+## 6. What it says that our present equations cannot say
 
 - **Our present equations never forget on purpose.** They keep the whole past and let it grow faint with age. Nothing in them says "these two pasts are now the same". This idea makes forgetting the act that listening consists of, and puts a song's direction there.
 - **They compare the present with the past by resemblance.** This compares pasts by what they *promise*. Two passages that sound nothing alike can be one state, and two that sound alike can be two.

@@ -53,7 +53,16 @@ Two more songs with exactly as much movement in each voice:
 
 **X and Y are driven, in opposite senses. Z and W move just as much and are at rest.** Nothing that weighs each voice separately can see any difference among the four.
 
-## 5. What it says that our present equations cannot say
+## 5. Why it must be so
+
+**Because a listener that predicts must use every voice to predict every other, and that use runs one way in time.**
+
+- If one voice carries news of where another will be, a listener who has heard the first is ready for the second: its surprise at the pair is less than its surprise at each added up. That saving exists only in the direction in which the news comes first.
+- It can be shown (my correction of 23 Dec, checked by number) that a listener of two voices finds forwards and backwards alike **exactly when** neither voice carries such news of the other. So the turning is not one sign of direction among many. For a listener of this kind it is the whole of what two voices can add.
+- And from physics: nothing in balance can carry anything anywhere. Whatever lifts, transports or signals has a net turning somewhere among its states. If a song is to take a listener from one state to another, and not merely jostle it, the listener's state must go round.
+- This holds for any sound with two aspects and any listener that predicts. It uses nothing about music.
+
+## 6. What it says that our present equations cannot say
 
 - **Our present equations add the voices up.** The cost of a moment is the sum of each stream's square, and each stream's returns are paid on its own. Swap "harmony first" for "tune first" and not one number in them moves. Songs X, Y, Z and W, given equal heights, read alike. Here they are four different things.
 - **They have no word for drive.** They measure how far a song goes and how well it comes back. This says a song can travel far and be dead (Z, W), or travel little and be alive.

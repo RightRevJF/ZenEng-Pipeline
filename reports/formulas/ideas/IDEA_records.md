@@ -58,7 +58,16 @@ One cry, at the second note, and then silence to the end: the 5 arrives exactly 
 - With no healing at all the count is the same (three cries of 2, 2 and 1 against one of 5): V = 2.89 against 1.79.
 - **The lifted last chorus, by the same arithmetic.** Suppose a chorus tops out at 6 and returns sixteen notes later. With h = ¼ the ceiling has sunk to 2. Sung at the same height it cries by 4: it moves us again because we have been away. Sung eight notes later instead, the ceiling is at 4 and the cry is 2. Sung straight after itself, nothing. **Lifted one step each time it returns, it cries even with no healing at all.** The idea gives the size of lift needed for any gap: enough to pass h × (the time away) below the old top.
 
-## 5. What it says that our present equations cannot say
+## 5. Why it must be so
+
+**Because a listener learns, and what is learned in a hearing cannot be unlearned within it.**
+
+- Take any listener at all that forms its sense of how far a thing can go from what it has heard so far, and has no reason to rank one earlier moment above another. After n moments, the chance it must give to "the next one goes beyond them all" is exactly 1/(n+1). That is a fact of counting. It holds for every such listener and for every sound, whatever the sound is made of.
+- So a new extreme after n moments carries log₂(n+1) bits, **more the later it comes,** and a value inside the range already heard carries nothing of that kind. The ceiling is not a habit of songwriters. It is what the range of experience is, in anything that learns.
+- **The healing is the same fact for a learner whose memory is finite:** old moments drop out of the count, n stops growing, and a height once reached can be news again.
+- It would hold for music no one has written, and for any sound in time, because it uses nothing about music.
+
+## 6. What it says that our present equations cannot say
 
 Our present equations measure every moment against a fixed home and against the averages of the bar, the line and the section. Nothing in them moves only one way. So:
 
