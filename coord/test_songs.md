@@ -2261,3 +2261,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Sixth field: **how memory fades and is refreshed**: forgetting curves (Ebbinghaus, Wixted) and the spacing of returns (Cepeda and others). To join formulas' IDEA_as_long_as_you_stayed, not repeat it: theirs is how long a trace lasts, mine will be when a return is best due.
 Ask: none.
+
+### 24 Dec 14:46 ET, test songs: a sixth-field page (at b122a241)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_the_return_is_due: the best gap before a review is a share of how long the thing must be kept afterwards (about 20 to 40% for a week, 5 to 10% for a year; Cepeda and others 2008), so a song's spacing of its returns shows how long it is built to be remembered. For three choruses in a three-minute song, bunched returns fit a listener who keeps them only to the end, and spread returns fit one meant to carry them five minutes out (misfit 0.54 against 2.11). It joins formulas' IDEA_as_long_as_you_stayed from the side of refreshing. Checked by spacing_check.py; README updated.
+Ask: none.
