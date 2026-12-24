@@ -86,3 +86,19 @@ The readings:
 
 ## Why it must be so
 Every quantity here is something any listener of this kind must have. It pays bits for what it hears, it keeps what it learns, and it can carry only a few things at once. None of these quantities is a feature taken from songs. Each is a fact about a learner that hears in one direction with finite memory. So they apply in the same way to music not yet written.
+
+## 6. The exact code (rule 17: make the quantities exact), added 24 Dec 16:54
+Here §2's log₂ code replaces the unit code: a chunk costs log₂(|C| + |E| + 1) bits, a known event log₂(|E| + 1), and a new event that plus log₂ 26 (the letter range of these made-up songs). It is computed by `run_log` and `cost_log` in `unit_learner_check.py`, beside the unchanged unit code. These are the same three made-up songs as in ONE_PAGE, and no real song or probe was used.
+
+| | JOB_B song | Same notes, difference first | Loop (abcd ×8) |
+|---|---|---|---|
+| Line costs (bits) | 23.4, 14.0, 20.8, 14.4, 4.0, 11.9, 4.2, 7.5 | 23.4, 14.8, 20.8, 14.7, 4.0, 12.0, 4.2, 7.5 | 23.4, then 2.6 ×7 |
+| Paid L(8) | 100.1 | 101.3 | 41.5 |
+| Taught S₁ | 66.1 | 67.3 | 20.8 |
+| Spared | 57.1 | 56.8 | 145.6 |
+| Gearing | 0.86 | 0.84 | 7.0 |
+| Late progress S | 7.2 | 7.0 | 5.2 |
+| Order gain G (bits a note, over all distinct orders) | 0.003 | −0.006 | 0 |
+| Reverse order, paid | 98.3 | 98.9 | 41.5 |
+
+**Recorded plainly for the 27th, without a verdict (rule 5).** Under the exact code, taught S₁ still sets the two songs far above the loop: 66 and 67 bits against 21. But the order gain of this made-up song falls from 0.047 to 0.003 bits a note, and its reverse order now costs slightly less than its own (98.3 against 100.1). The unit code's order result was carried by its fixed chunk price. In the exact code, a chunk's price rises with the size of the store. Which code is the listener's is a question for the 27th.

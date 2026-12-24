@@ -41,3 +41,24 @@ print('LP',LP,'S',sum(l*(k)/8 for k,l in enumerate(LP,1)))
 r,_=run(song[::-1]); print('reverse',[c for _,c,_ in r],sum(c for _,c,_ in r))
 E,C=Ks[-1]; print('final chunks',sorted(C,key=len))
 print('second hearing',[cost(x,E,C)[0] for x in song])
+
+# ---- 24 Dec 16:54: the log2 code of JOB_B section 2, added beside the unit code (the unit code above is unchanged).
+import math as _m
+RANGE = 26   # size of the event range for the made-up letter songs; for real notes, intervals x lengths
+def cost_log(line, E, C):
+    E=set(E); i=0; c=0.0
+    while i<len(line):
+        best=None
+        for ch in C:
+            if len(ch)>=2 and line.startswith(ch,i) and (best is None or len(ch)>len(best)): best=ch
+        if best: c+=_m.log2(len(C)+len(E)+1); i+=len(best); continue
+        e=line[i]
+        if e in E: c+=_m.log2(len(E)+1)
+        else: c+=_m.log2(len(E)+1)+_m.log2(RANGE); E.add(e)
+        i+=1
+    return c
+def run_log(lines):
+    E=set(); C=set(); prev=[]; costs=[]; Ks=[(set(),set())]
+    for x in lines:
+        costs.append(cost_log(x,E,C)); learn(x,prev,E,C); prev.append(x); Ks.append((set(E),set(C)))
+    return costs, Ks
