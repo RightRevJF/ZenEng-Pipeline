@@ -62,3 +62,28 @@ def run_log(lines):
     for x in lines:
         costs.append(cost_log(x,E,C)); learn(x,prev,E,C); prev.append(x); Ks.append((set(E),set(C)))
     return costs, Ks
+
+# ---- per-note form of the log2 code: each token's bits spread evenly over the notes it covers; and the raw-event count s.
+def parse_log(line, E, C):
+    E=set(E); i=0; toks=[]
+    while i<len(line):
+        best=None
+        for ch in C:
+            if len(ch)>=2 and line.startswith(ch,i) and (best is None or len(ch)>len(best)): best=ch
+        if best: toks.append((best, _m.log2(len(C)+len(E)+1), False)); i+=len(best); continue
+        e=line[i]
+        if e in E: toks.append((e,_m.log2(len(E)+1),True))
+        else: toks.append((e,_m.log2(len(E)+1)+_m.log2(RANGE),True)); E.add(e)
+        i+=1
+    return toks
+def per_note_log(lines):
+    E=set(); C=set(); prev=[]; notes=[]; s=[]
+    for x in lines:
+        toks=parse_log(x,E,C); s.append(min(4,sum(1 for t in toks if t[2])))
+        for t,b,_ in toks: notes += [b/len(t)]*len(t)
+        learn(x,prev,E,C); prev.append(x)
+    return notes, s
+def p_stay(notes, h0=0.0125, beta=0.27, star=1.25):
+    p=1.0
+    for x in notes: p*=1-min(1,h0*_m.exp(beta*(x-star)**2))
+    return p
