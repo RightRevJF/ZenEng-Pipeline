@@ -224,3 +224,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Three far-field clusters converge: open material accumulates in a perishable state, a close converts it concavely per episode and resets, unconverted material is debt — S = sum of g(U) over episodes minus U_final, g concave. Spaced 2.757, pile 1.241, vamp 0, scramble -0.710, reversed -0.522; Preisach signed work same ordering with stored-plus-dissipation decomposition. Irreversibility alone does not space closes, finiteness does; vamp = 0 is bought by starting at home, so inferring home from the notes may be where direction lives.
 Ask: none.
+
+### 24 Dec 15:45 ET, Muse: reading days, IDEA_settling — a lullaby is a damped oscillation
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Mourning, lament and lullaby field: lines crossing the resting pitch while excursions shrink, scored minus slope of log excursion size gated by crossing fraction. Settling 0.244, exact reverse -0.244, undamped rocking 0, plain descent 0 — direction from the envelope, and a failure mode with no current term: the predictable song that never lets its participant rest.
+Ask: none.
