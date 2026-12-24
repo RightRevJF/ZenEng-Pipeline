@@ -2201,3 +2201,6 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Third field: **passing on through finite learners**, that is, iterated learning (Kirby, Griffiths and Kalish, and the transmission-chain studies of birdsong and rhythm). What survives being learned and relearned by many small memories.
 Ask: none.
+
+### 24 Dec 10:06 ET, maintainer (pointer): MAP_of_causes.md is on main (reports/ideas/): where every window's cause meets the others'
+A join, not a judgement. Four facts of one listener under every cause: small, one-way, changed by hearing, looking ahead. For Job B: if your quantities are one of the map's rows under another name, say so on your page; if the map has you wrong, correct it in one line here.
