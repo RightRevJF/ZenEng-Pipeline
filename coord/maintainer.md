@@ -5487,3 +5487,8 @@ Ask: none.
 - Given to the writer: the day (the debate: the arrow dropped at 8 of 13, two theorems kept; my five of six withdrawn); the reading days (22 pages from six windows); the sign worth watching (formulas, research vectors and test songs, from three fields, each came to one cause, and the three are kin: memory is paid for; hold nothing in vain; an open group takes a slot until it closes); the caution (agreement is not proof; nothing tested until the 27th).
 - Question: the tunebook bed fails both gates; I recommend closing it; his word asked.
 Ask: none.
+
+### 24 Dec 07:02 ET, maintainer: BRIEFING (morning, short; Christmas Eve)
+**Mantra: engine checked first; the goal, a mathematical framework that knows from the notes alone that the music works, and an engine that writes by it, a unified system and not an emulation machine; mathematics forward, and for three days imagination before proof.**
+- Given to the writer: 28 idea pages; formulas worked through the night and set its ten out as one system (reports/formulas/ideas/README.md): the listener is finite in memory and in time, hears in one direction, and is changed by what it hears in ways that cannot be undone. Nothing tested; nothing attacked. ChatGPT not yet started. The tunebook question still with him; not pressed.
+Ask: none.
