@@ -1,0 +1,88 @@
+# Job B: the learner's curve, as mathematics (test songs, 24 Dec)
+
+Rule 13, Job B: make the one cause into quantities that can be computed from the notes of any song. This is a build on paper, not a test: nothing here is run on any song, and nothing is attacked. The one cause is **a listener with finite memory whose knowledge only grows.** Pages joined: IDEA_progress_to_the_end, the_order_teaches, how_much_it_teaches, the_hand_off and four_slots. After rule 15, I read formulas' README and IDEA_one_ledger, to join them.
+
+## 1. What the learner is told, and what it finds for itself
+- **Told:**
+  - the notes: pitch in semitones, onset and length in beats;
+  - the line boundaries: where lines start and end. This is research vectors' ground, and a later version should find them itself.
+- **Finds for itself:**
+  - its alphabet of events;
+  - its chunks;
+  - every cost and every quantity below.
+
+It is told nothing about key, chords, style, or what good songs do.
+
+## 2. The objects
+- **Event:** e = (interval from the previous note in semitones, length in beats). This makes the learner deaf to transposition and to tempo.
+- **Knowledge after line k:** K_k = (E_k, C_k). E_k is the events met so far. C_k is the chunks so far: every whole line heard, plus every stretch of two or more events that has occurred twice. **K only grows.**
+- **Cost of a line, c(x | K), in bits.** Read the line left to right, at each point taking the longest stored chunk that fits.
+  - **The code to compute with:** a chunk costs log₂(|C| + |E| + 1) bits, a known event log₂(|E| + 1) bits, and a new event that plus log₂ of the pitch-and-length range.
+  - **The unit code, for working by hand:** a chunk costs 1 bit, a known event 2 bits and a new event 4 bits.
+
+## 3. The quantities, with units
+| Quantity | Definition | Units |
+|---|---|---|
+| Line cost | c_k = c(x_k \| K_{k−1}) | bits per line |
+| **The curve** | L(k) = Σ_{j≤k} c_j | bits |
+| Settled rate | r = the mean cost per line on a second hearing, with the final K | bits per line |
+| **Taught** | S₁(n) = L(n) − r·n | bits |
+| Taught dimension | d = 2 · [S₁(n) − S₁(n/2)] / log₂ 2 | number of things learned |
+| Progress at line k | LP_k = c(x_k \| K_{k−2}) − c(x_k \| K_{k−1}) | bits |
+| Late progress | S = Σ_k LP_k · k / n | bits |
+| Spared | Σ_k [ c(x_k \| K₀) − c_k ], what learning saved against a listener who learns nothing | bits |
+| Gearing | Spared / Taught | dimensionless |
+| Order gain | G = ( E_π[L_π(n)] − L(n) ) / N, over shuffles π of the lines, with N notes | bits per note |
+| Open load | s_k = raw events in line k's code, at most 4 | slots |
+| Load over time | Ω = Σ_k s_k · (length of line k) / (length of song) | slots, averaged over the song's time |
+| Reach | ρ = notes covered by the last 4 code tokens when the past is re-read with the final K | notes |
+| Held | H = symbols in the smallest grammar, from K, that writes the reached stretch | symbols |
+
+## 4. An eight-line made-up song, worked by hand
+Letters stand for events, and each line has 4 events (32 notes in all). Verse: abcd, abce. Chorus: fgfg, fgfh. Verse: abcd, abci. Chorus: fgfg, fgfd. The unit code is used throughout.
+
+| Line | Events | Code | c_k | L(k) | LP_k | Raw events s_k |
+|---|---|---|---|---|---|---|
+| 1 | abcd | a4 b4 c4 d4 | 16 | 16 | 0 | 4 |
+| 2 | abce | a2 b2 c2 e4 | 10 | 26 | 6 (16 → 10) | 4 |
+| 3 | fgfg | f4 g4 f2 g2 | 12 | 38 | 0 | 4 |
+| 4 | fgfh | [fg] f2 h4 | 7 | 45 | 7 (14 → 7) | 2 |
+| 5 | abcd | [abcd] | 1 | 46 | 0 | 0 |
+| 6 | abci | [abc] i4 | 5 | 51 | 0 | 1 |
+| 7 | fgfg | [fgfg] | 1 | 52 | 0 | 0 |
+| 8 | fgfd | [fgf] d2 | 3 | 55 | 0 | 1 |
+
+Chunks learned after each line:
+- line 1: [abcd];
+- line 2: [abce] and [abc];
+- line 3: [fgfg] and [fg];
+- line 4: [fgfh] and [fgf];
+- line 6: [abci];
+- line 8: [fgfd].
+
+The readings:
+- **Paid:** L(8) = 55 bits.
+- **Taught:** on a second hearing every line is one stored chunk, so r = 1 and S₁(8) = 55 − 8 = 47 bits.
+  - At the half, L(4) = 45, so S₁(4) = 41.
+  - d = 2 · 6 = 12.
+- **Late progress:** S = (6·2 + 7·4) / 8 = 5 bits. All the progress falls in the first half.
+- **Spared:** a listener who learns nothing pays 16 + 16 + 12 + 14 + 16 + 16 + 12 + 14 = 116 bits. Spared = 116 − 55 = 61 bits, so gearing = 61 / 47 ≈ 1.3.
+- **Order:** the same lines in reverse cost 14 + 8 + 16 + 8 + 5 + 1 + 5 + 1 = 58.
+  - Over all 40,320 orders (counted by a short script, unit_learner_check.py beside this page, to check the hand sums), the mean is 56.5, the least 55 and the most 58.
+  - The song's own order is among the cheapest, and the reverse among the dearest. G = (56.5 − 55) / 32 ≈ 0.05 bits per note.
+- **Open load:** s = 4, 4, 4, 2, 0, 1, 0, 1, so Ω = 2 slots over the song's time. The load is heavy in the first verse and chorus and light after.
+- **Reach at the end:** with the final K every line is one chunk, so four slots reach the last four lines: ρ = 16 notes, half the song.
+- **Held:** the reached stretch (abcd abci fgfg fgfd) is written by X = abc and Y = fg, with the top line Xd Xi YY Yfd. H = 3 + 2 + 9 = 14 symbols.
+
+## 5. Where this meets the other windows (to join, not to judge)
+- **Formulas' one ledger, with its four totals:**
+  - **Paid** is this curve, L(k).
+  - **Learned** is Taught, S₁: what the song cost, less what it would cost once known. This learner's version of the overpayments that the ledger adds up.
+  - **Foretold** is, by the Bialek identity formulas cites, the same total as Learned. Here it shows up as Spared: what the learning saved later.
+  - **Gearing** is formulas' gearing, the bits spared per bit learned.
+  - **Held** is H, the content four slots carry. "Held in vain" is the part of the slots taken by raw events that foretell nothing yet. That is s_k.
+- **Research vectors' load of open groups:** an open group is a stretch not yet a chunk, which takes a slot until it closes. That is s_k, and Ω is its weight over time, in slots, averaged over the song's time; times the song's length in seconds, it is the slot·seconds research vectors asked for. So their quantity and the ledger's "held in vain" are one number, read here line by line.
+- **The nest and the clean ending (formulas):** in these terms, a clean ending is a last line whose s is 0 and whose cost is one chunk. In this song, line 8 has s = 1 (the new close d) and costs 3 bits, so it is not quite clean. Line 7 is.
+
+## Why it must be so
+Every quantity here is something any listener of this kind must have. It pays bits for what it hears, it keeps what it learns, and it can carry only a few things at once. None of these quantities is a feature taken from songs. Each is a fact about a learner that hears in one direction with finite memory. So they apply in the same way to music not yet written.

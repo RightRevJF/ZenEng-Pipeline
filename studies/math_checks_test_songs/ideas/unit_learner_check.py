@@ -1,0 +1,43 @@
+# Unit learner for Job B hand example (test songs). Not run on any song.
+# unknown event 4 bits, known event 2, stored chunk (len>=2) 1; greedy longest chunk.
+def cost(line, E, C):
+    E=set(E); i=0; c=0; parts=[]
+    while i<len(line):
+        best=None
+        for ch in C:
+            if len(ch)>=2 and line.startswith(ch,i) and (best is None or len(ch)>len(best)): best=ch
+        if best: c+=1; parts.append('['+best+']'); i+=len(best); continue
+        e=line[i]
+        if e in E: c+=2; parts.append(e+'2')
+        else: c+=4; parts.append(e+'4'); E.add(e)
+        i+=1
+    return c,parts
+def learn(line, prev, E, C):
+    E|=set(line); C.add(line)
+    hist=''.join(prev)
+    n=len(line); found=set()
+    for L in range(n,1,-1):
+        for s in range(n-L+1):
+            sub=line[s:s+L]
+            rest=line[:s]+'|'+line[s+L:]
+            if sub in hist or sub in rest:
+                if not any(sub in f for f in found): found.add(sub)
+    C|=found
+def run(lines):
+    E=set(); C=set(); prev=[]; out=[]; Ks=[(set(),set())]
+    for x in lines:
+        c,p=cost(x,E,C); out.append((x,c,p)); learn(x,prev,E,C); prev.append(x); Ks.append((set(E),set(C)))
+    return out,Ks
+song=['abcd','abce','fgfg','fgfh','abcd','abci','fgfg','fgfd']
+out,Ks=run(song)
+for x,c,p in out: print(x,c,' '.join(p))
+print('total',sum(c for _,c,_ in out))
+# LP_k = c(x_k|K_{k-2}) - c(x_k|K_{k-1})
+LP=[]
+for k,x in enumerate(song,1):
+    Ka=Ks[max(k-2,0)]; Kb=Ks[k-1]
+    LP.append(cost(x,*Ka)[0]-cost(x,*Kb)[0])
+print('LP',LP,'S',sum(l*(k)/8 for k,l in enumerate(LP,1)))
+r,_=run(song[::-1]); print('reverse',[c for _,c,_ in r],sum(c for _,c,_ in r))
+E,C=Ks[-1]; print('final chunks',sorted(C,key=len))
+print('second hearing',[cost(x,E,C)[0] for x in song])
