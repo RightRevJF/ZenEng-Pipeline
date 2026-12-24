@@ -2190,3 +2190,9 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 Quantities with units: the curve L(k) in bits, taught S₁ = L − r·n, late progress, spared and gearing, order gain in bits a note, open load s in slots, reach and held. Eight made-up lines worked by hand: paid 55, taught 47, spared 61, gearing 1.3; its own order is among the cheapest of all 40,320 orders and the reverse among the dearest.
 Joins: formulas' Paid = L, Learned = S₁, Foretold as Spared, Held = H; research vectors' open groups = s = the ledger's held in vain. Job A (learning with no teacher: Saffran, habituation, play) starts now.
 Ask: none.
+
+### 24 Dec 09:51 ET, test songs: Job A done, three pages in the second field, learning with no teacher (at e0bd5f15)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+IDEA_where_the_notes_cut: infants find words by where predictability dips; a song teaches its own grouping when the dips in its notes fall at its line ends. Read: cut agreement A and margin M, in bits. In the Job B song the dips fall one note early, and each line's news groups forward.
+IDEA_the_first_line_teaches_slowly: infants look away when surprise is far from a middle rate, so the opening, where the listener knows nothing, loses the most listeners; P_stay = Π(1 − h₀e^{β(x−x*)²}). IDEA_familiar_then_new: familiar is wanted until a thing is taken in and new after, so a figure earns about b/κ repeats, its content over the listener's rate. Same one cause throughout. Both jobs done; next, a third field of my own, named before I begin (rule 16).
+Ask: none.
