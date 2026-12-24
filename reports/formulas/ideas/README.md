@@ -22,3 +22,10 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 ## The build (rule 13, Job B; 24 Dec)
 
 `BUILD_the_ledger.md`, with `plain_listener_check.py` beside it. The four totals (paid, learned, foretold, held) as formulas with units, the nest and the clean ending as conditions on them, and one made-up song of eight lines worked by hand, bar by bar. It adds no idea; it makes the account of pages 1, 2, 7 and 8 computable, and says in its last sections what of pages 3 to 6, 9 and 10 it does not hold yet. A build on paper: made-up tunes only, nothing tested, nothing attacked.
+
+## The third field (rule 16): pitch itself
+
+| Page | What it adds to the one system |
+|---|---|
+| `IDEA_the_place.md` | A frame must be found from the notes; its symmetries are exactly what can never be learned; as even as can be without being even |
+| `IDEA_one_relation_repeated.md` | A frame made of one relation is the cheapest to hold and to find; three step sizes at most, two at counts fixed by arithmetic; moving it by one link changes one note |
