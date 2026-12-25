@@ -10,9 +10,13 @@ handed to formulas' ledger (read_lines.read_lines, lean, with formulas' own swit
 the same found lines. It was RUN ON NO INSTRUMENT. No chance is used.
 
 WHAT IT DECLARES
-  V            PROVISIONAL, until the maintainer names the joined V (INTERFACE §2, "named by the maintainer"):
-               formulas' V, "understood late" (bits; higher is better), read on research vectors' FOUND lines.
-               If the maintainer names another V, this line and V() change, and the wrapper is gated again.
+  V            NAMED by the maintainer, 25 Dec 13:04 ET: V_joined = what is understood in the second half of the song
+               (formulas' "understood late", in bits; higher is better), computed on research vectors' found line ends
+               and beat, "with pitches priced by the ear both windows now share". FORMULAS WRITES THE EXACT DEFINITION
+               HERE (the maintainer's word); until it does, V() is formulas' und2 on the found lines, as below.
+  CONDITIONS   reported beside V and not folded into it (the maintainer's word): Paid per second against a budget of
+               ten bits a second (test songs' sourced figure, with its factor of two said); the count of crossings;
+               whether the song stops on the rest it taught. CONDITIONS(song) returns them.
   LINE ENDS    found (research vectors' finder), as INTERFACE §1 requires of the joined instrument.
   SILENCES     heard by research vectors' finder (the gap to the next onset ends a line); handed to formulas' ledger
                as the silence after a line, which formulas' ledger does not yet price (its own declaration).
@@ -45,7 +49,7 @@ FW = _load("wrapper_formulas", "reports", "formulas", "ideas", "wrapper_formulas
 TS = _load("test_songs_wrapper", "studies", "math_checks_test_songs", "wrapper", "test_songs.py")    # test songs' own wrapper
 
 NAME = "joined"
-V_NAME = "PROVISIONAL: formulas' understood late (bits), on research vectors' found lines"
+V_NAME = "V_joined (the maintainer, 25 Dec 13:04): understood in the second half (bits), on research vectors' found lines and beat"
 V_SIGN = "higher is better (formulas' declaration)"
 LINE_ENDS = "found"
 CLAIMS_SUM = False
@@ -73,13 +77,17 @@ def _read(song):
         lines.append(([(round(d, nd), place[int(round(c))]) for _, d, c in notes], round(max(0.0, gap), nd)))
     fm = RL.read_lines(lines, None, moves=_F["moved_figure_on"][0], part=_F["likeness_in_part_on"][0], family=_F["families_on"][0],
                        bpm=60.0, show=False, lean=True)
-    out = {"V": float(fm["und2"]), "R1": float(rv["omega"]), "R2": float(fm["paid"]), "R3": float(fm["paid"] - fm["news"]),
+    secs = sum(d for ln, r in lines for d, _ in ln) + sum(r for ln, r in lines)
+    out = {"COND": {"paid_bits_a_second": float(fm["paid"]) / secs if secs else 0.0, "budget_bits_a_second": 10.0,
+                    "crossings": int(fm["X"]), "stops_on_its_rest": bool(fm["on"])},
+           "V": float(fm["und2"]), "R1": float(rv["omega"]), "R2": float(fm["paid"]), "R3": float(fm["paid"] - fm["news"]),
            "R4": float(fm["held"]), "R5": int(round(cents[fm["rest"] - 1] / 100.0)) % 12, "R6": list(rv["ends"])}
     if len(_memo) > 2000: _memo.clear()
     _memo[key] = out
     return out
 
 def V(song): return _read(song)["V"]
+def CONDITIONS(song): return dict(_read(song)["COND"])
 ROUTES = {r: (lambda r: (lambda song: _read(song)[r]))(r) for r in ("R1", "R2", "R3", "R4", "R5", "R6")}
 def CLOSE(song, t): return RV.CLOSE(song, t)
 def STATE(lines):

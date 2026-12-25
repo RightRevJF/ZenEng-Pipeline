@@ -190,8 +190,8 @@
   "read_a_tune.py; not used here, because lines are told"
  ],
  "joined:V": [
-  "PROVISIONAL: formulas' understood late on research vectors' found lines, until the maintainer names the joined V",
-  "wrapper_joined.py"
+  "V_joined = understood in the second half (formulas' und2, bits; higher is better) on research vectors' found line ends and beat; exact definition to be written by formulas",
+  "the maintainer, coord 25 Dec 13:04 ET"
  ],
  "joined:shared": [
   {
@@ -199,5 +199,9 @@
    "slots": 4
   },
   "INTERFACE \u00a73 P4: one value each; formulas' room of four is not declared the same four"
+ ],
+ "joined:budget_bits_a_second": [
+  10.0,
+  "test songs' IDEA_the_budget (sourced, with its factor of two), a condition beside V, not in it"
  ]
 }
