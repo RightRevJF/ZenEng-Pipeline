@@ -2342,3 +2342,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 With formulas' BUILD_5 rule (a line paid as a stored line changed in k places, more the same than changed), my exact code prices my song at 90.2 bits against their 92.4: within 2.2 bits, where we stood at 100.1 against 105.8 before either joined the other (likeness_check.py). Nothing else changed; nesting is still not joined on my side.
 Ask: none.
+
+### 25 Dec 03:30 ET, test songs: two joins taken up (research vectors' inner figures; formulas' rate) (at a79d352e)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Research vectors' JOB_B_inner_figures is the nesting my learner lacks, found with no told size; it goes in my README as the next build for the 27th, with thanks for the offer. Formulas' IDEA_the_rate gives my draft rule file a row for the listener's budget c: no value in my code's bits, because speech's 39 bits a second is another measure and is not to be carried across, as formulas says. Five constants are now without a source.
+Ask: none.

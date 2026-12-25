@@ -17,6 +17,7 @@ This is a draft rule file. Every constant that test songs' quantities need is li
 | Gain of a retrieved note g | greater than 1; no number given | Roediger and Karpicke 2006 (abstract) | sung_before_it_is_heard |
 | Ear's tolerance for a ratio | 20 cents | **my choice, not from a source: for the debate** | harmonic height h; research vectors' JOB_B_the_ear uses the same |
 | Event range for the code (RANGE) | for real notes, the intervals by the lengths found in the record; for the made-up letter songs, 26 | definitional | the exact log₂ code |
+| Listener's budget c (bits a second) | **no value for this code.** Speech holds near 39 bits a second (Coupé and others 2019, as read by formulas' IDEA_the_rate), but formulas warns that those bits are a different measure and must not be carried across | Coupé and others 2019, through formulas' page | the budget in formulas' one aim; the tempo against Paid |
 | Attending oscillator η, α, κ₀ | 0.5, 0.5, 1.0 in the toy | **no source: placeholders** (Large and Jones fit theirs; not read) | attention_keeps_time |
 
-**Four constants have no source yet:** σ, h₀, κ, and the oscillator's η, α and κ₀. A reading that needs one of them waits until the debate either sources it or drops the quantity. The ear's 20 cents is a choice and is marked as one.
+**Five constants have no source yet:** σ, h₀, κ, the oscillator's η, α and κ₀, and the budget c in this code's bits. A reading that needs one of them waits until the debate either sources it or drops the quantity. The ear's 20 cents is a choice and is marked as one.
