@@ -14,7 +14,8 @@ def found_ends(song):
     q = lambda d: min(kl, key=lambda c: abs(math.log2(d / c)))
     med = st.median([q(d) for d, _, _, _ in s])
     return [i for i, (d, p, r, e) in enumerate(s) if q(d) > med or r >= med], [i for i, x in enumerate(s) if x[3]]
-for name, song in (("song 1", song1), ("song 2", song2), ("song 3a", song3a)):
-    f, w = found_ends(song); hit = sorted(set(f) & set(w)); miss = sorted(set(w) - set(f)); extra = sorted(set(f) - set(w))
-    print(f"{name}: written line ends at notes {[i + 1 for i in w]}; found {[i + 1 for i in f]}; "
-          f"agree {len(hit)}/{len(w)}; missed {[i + 1 for i in miss]}; extra {[i + 1 for i in extra]}")
+if __name__ == "__main__":
+    for name, song in (("song 1", song1), ("song 2", song2), ("song 3a", song3a)):
+        f, w = found_ends(song); hit = sorted(set(f) & set(w)); miss = sorted(set(w) - set(f)); extra = sorted(set(f) - set(w))
+        print(f"{name}: written line ends at notes {[i + 1 for i in w]}; found {[i + 1 for i in f]}; "
+              f"agree {len(hit)}/{len(w)}; missed {[i + 1 for i in miss]}; extra {[i + 1 for i in extra]}")

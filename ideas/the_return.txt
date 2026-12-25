@@ -1,0 +1,5 @@
+==== song 1: 8 lines, lengths [3, 3, 3, 2, 3, 3, 3, 2], ended by ['long', 'long', 'long', 'silence', 'long', 'long', 'long', 'silence']
+==== song 2: 5 lines, lengths [5, 5, 9, 5, 3], ended by ['long', 'long', 'long', 'long', 'long']
+==== formulas' BUILD song: 6 lines, lengths [8, 16, 24, 8, 4, 4], ended by ['return', 'return', 'return', 'return', 'return', 'the end']
+   cuts after notes [8, 24, 48, 56, 60, 64]; on formulas' 4-note bar lines (BUILD_3): 6/6
+   open load with the return as the sign: held 39.5 slot-s, mean 1.23 (with no sign at all, as one line: 64.0 slot-s); open_load.py does not yet take the return, so the other quantities are not read here
