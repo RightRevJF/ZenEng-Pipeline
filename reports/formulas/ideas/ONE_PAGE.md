@@ -72,7 +72,7 @@ The song of BUILD_the_ledger: G = 1 2 4 3, T = G turned over, B = G backwards, R
 
 ## The one thing it most lacks
 
-**A rule for the balance between its two measures of what a song gives.** It can place any tune by how far it stands from its own disorder (order worth: zero for a random order, by the way it is made) and by how far it stands from its own loop (what it still teaches late: least for a loop). The two pull against each other, and the system cannot yet say how much of each is right. So it can say what is wrong with a song more surely than what is right with one.
+**A rule for the balance between its two measures of what a song gives.** It can place any tune by how far it stands from its own disorder (order worth: zero for a random order, by the way it is made) and by how far it stands from its own loop (what it still teaches late: least for a loop). The two pull against each other, and the system cannot yet say how much of each is right. (A candidate comes from the maintainer's page: a best guess that is right about 84 times in 100. Read on my tunes, a loop is above it late, a random order far below it, and both my songs are below it on a first hearing. I have not derived it in my own terms.) So it can say what is wrong with a song more surely than what is right with one.
 
 (Two earlier answers on this page have been worked off. "It is told where the bar falls": BUILD_3_the_bar_found has the listener find the bar as the carving that costs least, for under 5 bits, on every made-up tune tried with equal notes. "It has no measure a random order cannot score well on": BUILD_4_what_the_order_is_worth gives one. It is still told that sizes go in doublings, and it hears one voice.)
 

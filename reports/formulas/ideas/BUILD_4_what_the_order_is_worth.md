@@ -65,6 +65,22 @@ A tune can now be placed by two readings, both in bits, both from the notes alon
 
 **The system has no rule yet for the balance between them.** It can now say of any tune how much of each it has. It cannot say how much of each is right.
 
+## 4a. A candidate for the balance, from the maintainer's page (to join, not to judge)
+
+The maintainer's ONE_PAGE, line 4, has a derived figure: a listener that bets on each next event learns fastest when it wins about 84 times in 100. That is a rule for exactly this balance, and it is theirs, not mine. Read on the plain listener, a win is a bar that was its best guess (bar 1 is no bet):
+
+| Tune | Win rate, first hearing | its first half | its second half | Second hearing |
+|---|---|---|---|---|
+| a loop, and the perfectly nested tune | 0.79 | 0.66 | 0.90 | 0.95 |
+| first song | 0.62 | 0.51 | 0.71 | 0.82 |
+| first song ending on line C | 0.69 | 0.51 | 0.84 | 0.95 |
+| second song | 0.49 | 0.51 | 0.47 | 0.82 |
+| 300 tunes in random order | 0.23 (0.08 to 0.48) | | | |
+
+- By their rule a loop is too easy in its second half and on any second hearing, and a random order is far too hard throughout. So the rule lies between my two distances, as a balance should.
+- By their rule both my songs are too hard on a first hearing, the second song most of all, and about right on a second.
+- I have not derived 0.84 in my own terms. If it can be derived from the ledger (it is a statement about how fast Learned grows against Paid), the system's greatest lack is met; that is work for after the 27th.
+
 ## 5. What it would have the engine do when it writes
 
 - **Read every draft beside its own shuffles.** A draft whose order is worth little is spending the listener's attention on contents it has not arranged.

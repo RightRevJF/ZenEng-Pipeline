@@ -19,6 +19,22 @@ def worth(s, z, n=200, seed=1):
     rng = random.Random(seed); xs = [paid(shuffled(s, z, rng)) for _ in range(n)]
     return st.mean(xs) - paid(s), st.pstdev(xs) / n ** 0.5
 
+def wins(s, second=False):
+    """the maintainer's game on the plain listener: 1 where the bar that came was the listener's best guess
+    (shared among equal best guesses), bar by bar; bar 1 of a first hearing is no bet"""
+    bb = bars(s); Ls = P.run(bb)[0].copy() if second else P.L(); out = []
+    for i in range(len(bb)):
+        v = {}
+        for _, vv in Ls.predict(bb, i):
+            for y, c in vv.items(): v[y] = v.get(y, 0) + c
+        if i > 0 or second:
+            if not v: out.append(1.0 / (len(Ls.known) + 1) if bb[i] in Ls.known else 0.0)
+            else:
+                m = max(v.values()); top = [y for y, c in v.items() if c == m]
+                out.append(1.0 / len(top) if bb[i] in top else 0.0)
+        Ls.hear(bb, i)
+    return out
+
 TUNES = (("a loop", "G" * 16), ("perfectly nested", "GGGGTTTTBBBBRRRR"), ("first song", "GTGTBRGTBRBRGTGG"),
          ("first song ending on C", "GTGTBRGTBRBRGTBR"), ("second song", "GTGTBRGTGTTTBRGT"))
 
@@ -43,3 +59,10 @@ if __name__ == "__main__":
         rng = random.Random(1); own = U.read(bars(s)); sh = [U.read(bars(shuffled(s, 1, rng))) for _ in range(40)]
         print("%-24s %.2f against %.2f; understood %.2f against %.2f; rote %.2f against %.2f" % (
               name, own['und2'], st.mean(r['und2'] for r in sh), own['und'], st.mean(r['und'] for r in sh), own['rote'], st.mean(r['rote'] for r in sh)))
+    # the maintainer's game (their ONE_PAGE, line 4: learning is fastest at about 84 wins in 100)
+    print("win rate of the listener's best guess: first hearing (first half, second half); second hearing")
+    for name, s in TUNES:
+        w = wins(s); w2 = wins(s, True)
+        print("%-24s %.2f (%.2f, %.2f); %.2f" % (name, st.mean(w), st.mean(w[:7]), st.mean(w[7:]), st.mean(w2)))
+    random.seed(21); g = [st.mean(wins("G" + "".join(random.choice(NM) for _ in range(15)))) for _ in range(300)]
+    print("300 tunes in random order: mean %.2f, from %.2f to %.2f" % (st.mean(g), min(g), max(g)))
