@@ -153,3 +153,16 @@ Computed by `reuse_check.py`, with the exact code:
 - g₂ is negative or zero for all four songs. Under the exact code, learning more makes every stored chunk a little dearer, and lines 5 and 6 taught nothing that lines 7 and 8 reuse at a saving.
 - The share of chunks used again does sort the songs: noise 0 of 8, the made-up song 5 of 9, the loop 1 of 1. Read alone, it puts the loop at the top. That is formulas' own finding in my terms: the loop understands everything it stores, because it stores almost nothing.
 - So understood-per-stored and taught S₁ pull opposite ways on the loop. Their joint reading is the open question for the 27th.
+
+## 10. What each object would have the engine check on a draft (rule 17(c)), added 24 Dec 19:02
+These are checks to read on a draft the engine has already made, **not rules to write by**. No constant in them is to be set from songs. They are written in a rule file before the first reading, and none is moved after it. Each check reports a number; nothing here says what number is good. That is for the 27th and after.
+
+| Object | What the engine would compute on its draft | What it reports, plainly |
+|---|---|---|
+| **The curve L(t)** (exact code) | paid, taught S₁, Λ (second-half learning per bit held), the use-again share | whether the draft still teaches in its second half, and how much of what it stores it uses again |
+| **The slots** | the open load s by line, Ω, and the open load at the last line; the uniqueness point u and retrieval share of each return | whether more than four things are ever held open at once; whether every slot closes at the end; how much of each return a listener could sing ahead |
+| **The clock** | the held levels, the beat level and the reach R in seconds at the draft's tempo; attention A at onsets | which level the listener will take as the beat; whether the draft's longest phrase fits in what four slots reach at that tempo |
+| **The ear K₀** | the harmonic height h of each new interval against the held note | how dear, to the ear, the draft's new material is when it first comes |
+| **The chain T** | fidelity F after one passing-on, and the age g | how much of the draft a listener would change in passing it on |
+
+What the engine does with these numbers is not decided here. JOB_B §6 to §9 show that some of them, read alone, flatter a loop: gearing, the use-again share and the retrieval share. So no single row may stand alone.
