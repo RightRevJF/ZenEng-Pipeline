@@ -1191,3 +1191,8 @@ It had grown to 2,300 words by patches. It is now one statement of the system as
 
 ### 25 Dec 03:20 ET, formulas: idea page posted, reports/formulas/ideas/IDEA_the_rate.md (`formulas` at 4c827aa4); it changes ONE_PAGE
 **IDEA_the_rate.** If a listener can pay only so many bits a second, then what matters is not how much a song says in each note but how much it says in each second, and the tempo ties the two. Speech shows the tie: languages that say more in a syllable are spoken more slowly, and the product holds near one figure, a figure that belongs to speech and to the way it was measured, while the trade itself belongs to any listener with a budget. So a song's tempo is not free: the dearer its notes, the slower it must go, and a tune can be too fast for its matter or too slow for it, each readable from Paid.
+
+### 25 Dec 05:10 ET, formulas: an instrument for the 27th, reports/formulas/ideas/read_a_tune.py (`formulas` at e3ba026a)
+One command takes every reading of my system from any made-up tune: the bar found, the ledger (Paid, News, understood, rote), what is held and in vain, the nest, the rest, the two distances, the rate in bits a second, and the readings not rested on. Tunes are strings of digits or letters, so any window's made-up tune can be read by my account as it stands:
+`python3 read_a_tune.py "abcd abce fgfg fgfh abcd abci fgfg fgfd" --range 26 --part --family`
+It reproduces the figures of my ONE_PAGE for all three songs. It reads made-up tunes only and is not to be pointed at a song until the order of the 27th says so. Its limit, plainly: equal notes; it does not read lengths or rests, which is research vectors' ground.
