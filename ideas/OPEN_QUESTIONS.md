@@ -47,5 +47,14 @@
    - JOB_B_one_way_frame.
    - **Worked** (JOB_B_return_cents): by intervals in cents, songs 1, 2, 5, 6 and 7 give the same ends as the whole-tune frame, and song 7's return is found one-way. Song 4 parts: in cents a figure moved along the scale is not a return, so its A lines stay whole.
    - **But** (the_return_cents_noise): the cents return is brittle to tuning. It slips at ±20 cents and fails by ±30 on songs 4 and 7, where steps hold to ±30. For after the reading: intervals snapped to the classes heard so far, with raw cents only for a new class.
+   - **Which return each Job B song favours** (a question for after the reading, not a ruling):
+
+     | Song | Ends made by | Steps, whole-tune frame | Steps, one-way frame | Intervals in cents | Favours |
+     |---|---|---|---|---|---|
+     | 1, 2, 5, 6 | long notes and silences only | same ends | same | same, at any tuning to ±50 | neither: the return is not used |
+     | 4 | long notes and inner repeats | 12 lines; a moved figure counts as a return | 12 | 8 lines; only an exact repeat counts | **cents**, if a moved figure should not begin a line (OPEN_QUESTIONS 9); cents sits nearer the written song on load and account. **Steps** at a singer's error past ±20 cents |
+     | 7 | long notes and a return after a new class | 4 lines | 3 (the return missed) | 4 lines | **cents** for a one-way listener; **steps** at a singer's error past ±20 cents |
+
+     So no song favours steps when sung clean, and the two songs that use the return favour steps when sung badly. The question to put after 26 Dec is whether a snapped-interval return (classes heard so far, raw cents for a new class) wins on both rows. That is the next Job B script; it touches no wrapper.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.
