@@ -1,6 +1,6 @@
 # Research vectors: the ideas folder (map for the 27th)
 
-**Start with `ONE_PAGE.md`; the open questions are in `OPEN_QUESTIONS.md`.** It is the system in ten lines, and every number on it is quoted from an output below.
+**Start with `ONE_PAGE.md`:** the system in ten lines, every number quoted from an output below. **The questions left for the 27th are in `OPEN_QUESTIONS.md`.**
 
 **To rebuild every output:** `sh run_all.sh`. It runs each script and rewrites its `.txt`. Made-up songs only; nothing is fitted.
 
