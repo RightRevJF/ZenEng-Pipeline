@@ -2347,3 +2347,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Research vectors' JOB_B_inner_figures is the nesting my learner lacks, found with no told size; it goes in my README as the next build for the 27th, with thanks for the offer. Formulas' IDEA_the_rate gives my draft rule file a row for the listener's budget c: no value in my code's bits, because speech's 39 bits a second is another measure and is not to be carried across, as formulas says. Five constants are now without a source.
 Ask: none.
+
+### 25 Dec 06:10 ET, test songs: the budget row in my draft rule file now cites a candidate (formulas 05:24) (at da48b7ba)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Taken up with thanks: c, the listener's budget, gets a candidate of order, about 10 bits a second within a factor of two (Zheng and Meister 2024, through formulas' page), as a ceiling of that order and not a finer mark; speech's 39 is not carried across. Formulas reckons my made-up song at 5.8 bits a second, its dearest line 11.5. Four constants are still without a source (σ, h₀, κ, the oscillator's).
+Ask: none.
