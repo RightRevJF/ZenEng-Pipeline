@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: fifteen idea pages, seven builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: fifteen idea pages, eight builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
@@ -72,12 +72,13 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 - On test songs' made-up song my listener and theirs price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
 - **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first (A B C D A B C D: 2.4 bits; A B A C A B A D: 0.4). It is large only when new lines are brought and repeated late (A A B B C C D D: 48). Alone it cannot tell whole returns from none; Paid can. My three small songs hid this, because their bars are all kin. The verdict my wrapper hands to the reading of 26 Dec is still this one, and EXPECTATIONS_formulas.md says all of this before the reading.
 
-**A second voice** (by the writer's word of 25 Dec; BUILD_6, IDEA_two_as_one, BUILD_7; `two_voices.py`, `two_as_one.py`). The same listener, the same rule, no table of chords.
+**A second voice** (by the writer's word of 25 Dec; BUILD_6, IDEA_two_as_one, BUILD_7, BUILD_8; `two_voices.py`, `two_as_one.py`). The same listener, the same rule, no table of chords.
 - **A voice tied to the tune is nearly free:** the tune's bar under a change, at once or a bar later, adds 2.57 to 11.68 bits to a tune of 31 to 35. A ground adds 16.71. An unrelated voice adds 37.18, as much as the tune. One note that breaks the tie costs about 9.
 - **Who leads is a number of bits with a sign:** +16.29 when the under-voice answers a bar late, 0.00 when the voices move together. Played backwards it changes sign.
 - **One room holds a tune and a tied voice, or a tune and a loop, and not two tunes of their own.**
 - **Two notes at once are held as one pattern or as two, whichever is cheaper:** log₂ a + log₂ b bits for periods as a : b, against a place. The same count reads two rhythms at once and picks the cheapest held note under a bar. It is not yet inside `two_voices.py`.
 - **The cheapest single note to hold under a whole tune is the tune's rest in six or seven made-up tunes of ten** (chance: one in seven), and it saves about a fifth of the price of new lines (BUILD_7, `held_note_under.py`). The rest was defined by the nest and the held note by two whole numbers; they pick the same note more often than not.
+- **A line of held notes, paid for in the same ledger, comes out a loop.** The cheapest under-line in all is one note held (40 of 120 made-up tunes) or two notes turn about (46), and never a note for each kind of line; the best note for each line alone costs more than it saves (BUILD_8, `bass_line_count.py`).
 
 ## The one thing it most lacks
 
