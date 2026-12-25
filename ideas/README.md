@@ -40,6 +40,7 @@
 | (audit) | `audit_one_page.py` (run last by run_all.sh) | Every number ONE_PAGE quotes, checked against the outputs |
 | JOB_B_instrument_join | `instrument_join.sh` (formulas' instrument read-only) | Formulas' instrument on my songs: agree on song 1, part on 2 and 4 |
 | JOB_B_fifth_song | `online_signs.py` (song 5, three ways) | The end-sign changes halfway: absences, present only, and a third way |
+| JOB_B_commit_by_chance | `commit_by_chance.py` | The commit rule read by the learned chance: more held early, where signs are still being learned |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from
