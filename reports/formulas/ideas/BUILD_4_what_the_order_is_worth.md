@@ -184,7 +184,7 @@ Counted on the 2,604 made-up tunes that have been read for understood and rote (
 | Built tunes: Paid | 28 to 42 | 47 to 72 |
 | Where understood stops rising: Paid; understood | 35.1 (2.2 a bar); 16.8 | 64.2 (2.0 a bar); 28.9 |
 | Random orders inside that Paid | 5 in 1,500 | **none in 500** |
-| Tunes with no crossing | most of the built ones | **none of the 904 built ones**; 6 of the 500 random |
+| Tunes with no crossing | many of the built ones | **none of the 904 built ones**; 6 of the 500 random |
 
 - **The mark goes with length: about 2 bits a bar at both lengths.** So for these tunes it is a rate, in bits a bar, and the budget's form holds at twice the length.
 - **A random order does not grow more understood by being longer** (12.5 against 11.7), and at 32 bars it can no longer be got by rote at all: the room overflows. The built tunes understand twice as much as a random order for three quarters of the price.

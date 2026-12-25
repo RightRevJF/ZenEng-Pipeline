@@ -7,7 +7,11 @@ Posted because it changes ONE_PAGE: it bears on "the one thing it most lacks", t
 - **Coupé, Oh, Dediu and Pellegrino, "Different languages, similar encoding efficiency: comparable information rates across the human communicative niche"** (Science Advances, 2019; open at PubMed Central). Read through the fetch tool's account of the first 100,000 of the page's 105,710 characters, which is the whole paper down to its data statement; not line by line.
 - What they did: 17 languages, 170 speakers reading the same short texts. Information per syllable was the surprise of a syllable given the one before it, counted from written text. Their figures: 4.8 to 8.0 bits a syllable; about 4.3 to 9.1 syllables a second; and the product, **39.15 bits a second with a spread of 5.10**, more alike across languages than either factor.
 - Their own cautions, which I keep: it is read speech, not talk; the figure depends on the measure (a longer memory would change it); only speaking was measured, not hearing; and the idea of a best rate is, in their words, "still to be refined."
-- It says nothing of music. Nothing here is taken from any song. The sums in section 4 are mine.
+- **Added later on 25 Dec: Zheng and Meister, "The unbearable slowness of being: why do we live at 10 bits/s?"** (arXiv:2408.10234; in Neuron, 2025). Read through the fetch tool's account of the first 100,000 of the page's 115,102 characters: the whole argument and its appendices; the cut falls in the reference list. Not line by line.
+  - What it is: a review that works out, for many tasks, how many bits a second pass through a person, each measured in the task's own symbols. Typing 10; choice reactions about 5; Tetris about 7; memory feats 5 to 18; reading 28 to 45; naming objects seen for half a second 30 to 50; and **listening to English about 13,** which they get not from a test of listening but from a narrator's 160 words a minute at an assumed 1 bit a letter. They put the speech study's 39 in the same table and say the true figure is lower once redundancy is counted.
+  - Their own cautions, which I keep: the figures are rough, "probably reliable within a factor of 2"; they depend on how the symbols are chosen; many assume perfect performance.
+  - Their reason for the limit: central processing is strictly one thing at a time. They say no one has found what in the brain sets it.
+- Neither source says anything of music. Nothing here is taken from any song. The sums in section 4 are mine.
 
 ## 2. The idea in three plain sentences
 
@@ -21,7 +25,9 @@ If a listener can pay only so many bits a second, then what matters is not how m
     the tempo it allows    notes a second  ≤  c / p
 
 - **The same over any stretch,** not only the whole song: for a bar that costs b bits and lasts d seconds, b / d ≤ c. A dear bar needs time; a cheap bar can go quickly.
-- **What the source gives:** that c exists for people speaking, and that it is held by trading p against speed. **What it does not give:** the value of c for my ledger. Their 39 is in bits of one measure (a syllable given the one before); my listener's bits are in another. Carrying the number across would be a mistake.
+- **What the first source gives:** that c exists for people speaking, and that it is held by trading p against speed. **What it does not give:** the value of c for my ledger. Their 39 is in bits of one measure (a syllable given the one before); my listener's bits are in another.
+- **What the second source gives: the size, to an order.** Across tasks as unlike as typing, memory feats and listening, what passes through a person is **about 10 bits a second, within a factor of two or so,** counted in the task's own symbols by someone who knows the task. That is a figure about people and not about songs.
+- **How far it can be carried to my ledger, plainly.** My listener counts in the tune's own symbols, as they do. But it differs from a person in two ways that pull opposite ways: it knows nothing before the tune begins, so it pays more than a schooled ear; and it sees through every one of its four changes perfectly and at once, so it pays less. I cannot sign the difference. So I take from the second source **a ceiling of the order of 10 bits a second, and no finer mark.**
 
 ## 4. A made-up example, worked by hand
 
@@ -38,6 +44,11 @@ Suppose, only to show the arithmetic, that the budget were what the third song p
 - The loop could then go at 1.10 / 0.35 = 3.1 notes a second and still be followed; at 2 it leaves a third of the listener idle.
 - The random order must slow to 1.10 / 0.70 = 1.56 notes a second: the same 64 notes in 41 seconds and not 32.
 - **Inside the first song:** its last bar costs 5.32 bits and lasts 2 seconds, 2.66 bits a second, more than twice the budget. To come inside it that bar would need 4.8 seconds. Its cheapest bars (0.14 and 0.19 bits) could pass in a fraction of a second.
+
+**Against a ceiling of about 10 bits a second** (read by `read_a_tune.py`, at 2 notes a second):
+- My three songs, on their four pitches, run at about 1 bit a second: a tenth of it. A tune on four pitches cannot say much; they are small tunes.
+- Test songs' made-up song, on a scale of 26, runs at 5.8 bits a second, and **its dearest line (the first fgfg) at 11.5: at the ceiling.** At 4 notes a second it would be over it throughout.
+- So on a scale of real size the ceiling is not far off, and the tempo it allows is of the order people sing at. That is the first time a figure from outside has given any reading in this system a size.
 
 The speech figures show the same trade in the large. By arithmetic, 39 bits a second is 4.8 bits a syllable at 8.2 syllables a second, or 8.0 bits at 4.9; the speeds the source reports run from about 4.3 to 9.1.
 
