@@ -1,0 +1,11 @@
+song 1 at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
+song 1 at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
+song 1 at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True
+song 2 at 60 bpm (written beat 1.000 s): tatum 0.500 s; beat found 0.500 s (= 0.5 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: False
+     told: kinds of length (modes at h = 0.25 octave): 3: centres [0.5, 1.0, 2.0]
+     found: kinds of length (modes at h = 0.25 octave): 3: centres [1.0, 2.0, 4.0]
+song 2 at 120 bpm (written beat 0.500 s): tatum 0.250 s; beat found 0.500 s (= 1 written beats; onsets on it 52%, w 0.97); every rhythm quantity as when the beat was told: True
+song 2 at 180 bpm (written beat 0.333 s): tatum 0.167 s; beat found 0.333 s (= 1 written beats; onsets on it 52%, w 0.70); every rhythm quantity as when the beat was told: True
+song 3a at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
+song 3a at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
+song 3a at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True

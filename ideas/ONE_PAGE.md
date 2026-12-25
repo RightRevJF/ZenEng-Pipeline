@@ -2,7 +2,7 @@
 
 ## The system in ten lines
 1. **One cause.** The listener commits to a grouping as early as the notes allow, and can revise it only by what comes after. Each line below is this cause at one size.
-2. **What to count.** The listener first splits notes into held and passing. If the spans from one held note to the next form one kind, the span is the counted unit; otherwise the held note is. (IDEA_the_rhythm_class)
+2. **What to count.** The beat is the level of onsets nearest the home rate that the onsets keep (JOB_B_the_beat). The listener splits notes into held and passing. If the spans from one held note to the next form one kind, the span is the counted unit; otherwise the held note is. (IDEA_the_rhythm_class)
 3. **Where to aim.** Attention aims at the next expected onset. The sharpness of the aim, σ, is learned from past misses, and a miss weighs z = |e|/σ. (IDEA_the_attending_oscillator)
 4. **What is "the same".** Values are kept as kinds: the peaks of their heard spread, each value blurred by the ear. Lengths are blurred by h; pitches are blurred by 20 cents, with octaves folded. The pitch peaks are the frame. Every later reading hears a value as its kind. (IDEA_the_learned_categories; JOB_B_exactness, JOB_B_the_frame)
 5. **Signs of an end.** A long last note, a silence, a reset over the last peak and braking add as log-odds. Each sign's weight is learned from the ends already heard. (IDEA_evidence_adds, IDEA_the_learned_cue)
@@ -13,10 +13,10 @@
 10. **The arrow.** Commitment runs forward, so the same notes reversed hold more open for longer. The ratio of held backward to held forward is the arrow. (formulas' Theorems 1–2: no reversible listener gives one.)
 
 ## Derived from the notes alone
-The counted unit; the aim of attention; the kinds of length; the frame of pitch; each end-sign's weight; when each line's end is certain; the stanzas; s, H, Ω, the peak, U and λ; the rest, and whether the song stops on it; every note's cost to the ear; the rules of every line and return; the shortest account and its re-tellings; the arrow.
+The beat; the counted unit; the aim of attention; the kinds of length; the frame of pitch; each end-sign's weight; when each line's end is certain; the stanzas; s, H, Ω, the peak, U and λ; the rest, and whether the song stops on it; every note's cost to the ear; the rules of every line and return; the shortest account and its re-tellings; the arrow.
 
 ## Still told
-- **The notes:** onset and length in beats, with a tempo; pitch in cents.
+- **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
 - **Octaves fold.**
 - **The listener's constants,** named, never fitted:
   - σ₀ = 0.02 cycle;
@@ -24,7 +24,9 @@ The counted unit; the aim of attention; the kinds of length; the frame of pitch;
   - λ = ½, the pull toward a kind;
   - h = 0.25 octave, the blur for lengths (named, not yet from the literature; the number of kinds depends on it);
   - a pointer of 2 bits;
-  - half counts.
+  - half counts;
+  - test songs' home rate (0.6 s, with a width of one octave);
+  - a 5% grid tolerance, and beat levels of 1, 2, 3, 4, 6 and 8 tatums.
 - **From test songs:** 20 cents and K₀.
 
 ## Every quantity on JOB_B's eight made-up lines (`one_page_check.py`, `the_ear_check.py`, `the_frame_check.py`)
@@ -53,7 +55,7 @@ The same songs sung in seven equal steps cost more to the ear, while every rhyth
 - **Formulas:** my rules are their "held", and re-telling is their "learned", repaid as "foretold". Their ρ finds my rest. Their BUILD_3 finds the bar by least cost; my counted unit and commit times find units from other causes, to compare on the 27th.
 
 ## What it most lacks
-**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, only the beat is still told.
+**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, nothing is still told but sound: onsets and lengths in seconds, and pitch in cents.
 
 ## Understanding, or a description of what songs do? (rule 18)
 Each quantity follows from a listener stated before any song: few slots, limited attention, finite memory, and a need to commit before it is sure. Its constants are from the literature or named, and none was read off a song. So it says what any notes would cost to hear, including notes nobody has written. It predicts what no description of songs needs, such as the arrow, or that the same lateness weighs twice as much after steadiness. But it understands *hearing* music, not yet music's worth. It says how a song is cut, held, placed and understood again, not why being held that way should move anyone.
