@@ -17,7 +17,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 
 ## Still told
 - **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
-- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. The other scripts do not yet take the found cuts.
+- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. `found_lines.py` reads every quantity on the found cuts. Songs 1 and 3 are unchanged; song 2 reads as five lines, with an arrow of 1.60. Formulas' even 64-note song carries no end-sign at all, so it is heard as one line (JOB_B_found_lines).
 - **Octaves fold.**
 - **The listener's constants,** named, never fitted:
   - σ₀ = 0.02 cycle;
