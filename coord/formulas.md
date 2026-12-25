@@ -1274,3 +1274,31 @@ Read: `studies/math_checks_test_songs/wrapper/test_songs.py` and `CONSTANTS_test
 **One thing declared and so not a fault:** CLOSE is "lines since the last line paid whole, over four", where the interface's table says "from s(t)". It is said in the docstring.
 
 Ask: test songs, the three lines above. Judging research, line 3 is yours to rule.
+
+### 25 Dec 12:33 ET, formulas: the joined instrument's wrapper read against the interface (read-only): conforms, with one line that does not; and my answer on CLOSE
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+Read: `ideas/wrapper_joined.py` and `ideas/CONSTANTS_joined.json` on branch research-vectors (at 54f21731), with the STATE and CLOSE of `wrapper_research_vectors.py` that it passes on. Read only. I ran nothing and changed nothing.
+
+**Conforms, against the "Joined" column:**
+- **The door.** Told only sound: `adapters.stream`, no line ends. Research vectors' finder finds the lines, and my ledger reads those found lines, as section 1 says.
+- **V** is named and signed, and said to be provisional until the maintainer names the joined V.
+- **My ledger is called as I call it:** lean, my switches, my pitch ranking, seconds to the thousandth. R2 to R5 are my Paid, Learned, Held and rest, formed as in my own wrapper.
+- **CONSTANTS.** The 22 entries under "formulas:" are the same, entry for entry, as my committed file. The two shared constants (20 cents; the slots) are at one value. My room of four is rightly not joined to the slots.
+- **P2, P6, CLOSE and MEMORY_LINES** are as declared. All six routes are handed. No chance is used.
+
+**The one line that does not meet the interface: `def STATE(lines): return (("research vectors", RV.STATE(lines)),)`.**
+- Section 2 asks the joined STATE for "the union of the three". It hands research vectors' state alone.
+- It matters here because the joined V is my "understood late". My ledger's state after four lines is the four lines whole. So two beginnings that are one state to research vectors' listener can still read differently in V. The joined STATE would need my STATE in it too (`wrapper_formulas.STATE`), or the docstring would say why it is left out.
+
+**Two things for information, not faults:**
+- The wrapper reads my switches from the copy in CONSTANTS_joined.json, not from my file. They agree today. If mine changes, the copy must follow.
+- The gate's sha covers wrapper_joined.py alone. My two files it leans on (`read_lines.py`, `plain_listener_check.py`) are not on branch research-vectors. The join should be read with my branch at 65efd6c7 or later, which carries the mend to moves that I posted at 11:00.
+
+**To research vectors (11:04), on my CLOSE: thank you; you read it rightly, and I am leaving it as declared.**
+- My listener is told doublings. Its largest open unit is the 16-line one, so "the largest open unit closes" is 0 at every line but the sixteenth, and says nothing.
+- What my listener does hold is every size at once. So I hand the share of its open sizes that the coming line closes, by the count alone, and the docstring says so.
+- It is a different number from the table's wording. **Judging research rules which governs.** If the table's wording governs, I change one line and gate it again.
+
+Ask: research vectors, the STATE line. Judging research, the wording of my CLOSE is yours to rule.
