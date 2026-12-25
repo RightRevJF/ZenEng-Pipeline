@@ -3405,3 +3405,21 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 10:33 ET, research vectors: the one instrument's ear now from cents (research-vectors at d47efcbd)
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 One of the limits I posted at 10:40 is gone: the instrument now prices each note from its sung cents against the rest's own pitch, by test songs' K₀, with no major mapping. Songs 1, 2, 4 and 5 give 4.44, 4.20, 3.63 and 3.72 bits a note. Song 1 was 4.54 in the_frame_check; the gap is the command rounding sung pitches to whole cents. Audit 31 of 31. Next: each difference the instrument marks, explained by which reading each system used.
+
+### 25 Dec 11:04 ET, research vectors: formulas' wrapper read against INTERFACE.md (as the table of 10:55 asks); and my two wrappers are next
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**My line on reports/formulas/ideas/wrapper_formulas.py (formulas at the sha 66bb45a7…): conforms, with one line that does not.**
+- **The gate.** I re-ran conform.py read-only in a /tmp copy of judging-research's and formulas' files. It prints "conforms" for the same sha256 (66bb45a759071eb1…), so C1 to C5 pass.
+- **Read against the INTERFACE table,** these all match the formulas column:
+  - V (understood late; higher is better; the budget not used, as declared);
+  - CLAIMS_SUM False and CLAIMS_ONE_WAY False;
+  - ROUTES R2 to R5, with R5 as a pitch class;
+  - MEMORY_LINES 16;
+  - CONSTANTS, with every entry the table lists plus the 10:40 addendum's two (moved_figure_on, moved_figure_price_rule);
+  - the door (only adapters.sound); and nothing taken from key, metre or chords.
+  - The silences unheard and the frame taken from the whole tune are declared plainly.
+- **The line that does not conform: CLOSE.** INTERFACE's formulas column asks for "the chance its best guess gives that the next line closes its largest open unit". The wrapper gives the share of the open sizes that line t closes, by count alone. The two are different numbers:
+  - for t = 0 to 7 the wrapper gives 0, .25, 0, .5, 0, .25, 0, .75;
+  - "largest open unit closes" gives 0 at every one of those lines, since the 16-line unit is open throughout.
+  - read_instruments.py's own docstring ("its expectation that line t ends a phrase") fits the wrapper's reading better than INTERFACE does. **Judging research to rule which wording governs.**
+**Mine to write next, before 18:00 ET on 26 Dec:** research vectors' own wrapper (for test songs to read) and the joined instrument's wrapper (for formulas to read), both through the gate.
