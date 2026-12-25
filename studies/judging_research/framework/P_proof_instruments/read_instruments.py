@@ -43,8 +43,12 @@ def guard(paths):
 
 def expectations_ok(path):
     if not os.path.exists(path): sys.exit(f"guard: {os.path.basename(path)} does not exist: refused")
-    txt = open(path).read()
-    if "BLANK" in txt: sys.exit(f"guard: {os.path.basename(path)} still has BLANK entries: refused")
+    if unfilled(open(path).read()): sys.exit(f"guard: {os.path.basename(path)} still has BLANK entries: refused")
+
+def unfilled(txt):
+    """a BLANK left anywhere but the title line (the template's title, and the windows' titles, say 'every BLANK filled';
+    mended 25 Dec 18:17, before any reading, when the dry run of gather.py showed the old test refusing two filled files)"""
+    return "BLANK" in "\n".join(txt.split("\n")[1:])
 
 # ------------------------------------------------------------------------------------------------ P1
 def read_P1(sysm, I, tau):
@@ -128,8 +132,33 @@ def read_P6(sysm, I, eps_rel):
                    "median_abs_change_in_spreads": float(np.median([abs(x) for x in d]) / spread)}
     return out
 
+# ------------------------------------------------------------------------------------------------ beside V (no verdict)
+def beside_quantities(sysm):
+    """the maintainer's ruling of 25 Dec 15:06 (2): Paid and understood over the whole song, reported beside V and not as
+    verdicts, for every object that hands them. Read from what the object hands: route R2 (cost: Paid, L), route R3 (what
+    is learned or taught: Learned, S1), and any BESIDE = {name: f(song) -> float} the module declares. Added 25 Dec 18:17,
+    before any reading."""
+    q = {}
+    R = getattr(sysm, "ROUTES", {})
+    if "R2" in R: q["R2 (cost)"] = R["R2"]
+    if "R3" in R: q["R3 (learned)"] = R["R3"]
+    for k, f in sorted(getattr(sysm, "BESIDE", {}).items()): q[f"BESIDE {k}"] = f
+    return q
+
+def read_beside(sysm, I, tau, eps_rel):
+    """the P1 table, the P2 cancellations and P6 read again with each quantity in V's place; descriptions only"""
+    out = {}
+    for name, f in beside_quantities(sysm).items():
+        shim = type("Beside", (), {"V": staticmethod(lambda s, f=f: float(f(s)))})
+        p1 = read_P1(shim, I, tau)
+        out[name] = {"P1_rank_at_tau": p1["rank_at_tau"], "P1_pairs_row_gap_rel": {f"{p['a']}/{p['b']}": round(p["row_gap_rel"], 4) for p in p1["pairs"]},
+                     "P2": {k: {kk: v[kk] for kk in ("single_fail", "double_fail", "double_tests")} for k, v in read_P2(shim, I, eps_rel).items()},
+                     "P6": read_P6(shim, I, eps_rel)}
+    return out
+
 def read_all(sysm, I, tau=0.05, eps_rel=0.01):
-    return {"P1": read_P1(sysm, I, tau), "P2": read_P2(sysm, I, eps_rel), "P3": read_P3(sysm, I), "P6": read_P6(sysm, I, eps_rel)}
+    return {"P1": read_P1(sysm, I, tau), "P2": read_P2(sysm, I, eps_rel), "P3": read_P3(sysm, I), "P6": read_P6(sysm, I, eps_rel),
+            "beside_V_no_verdict": read_beside(sysm, I, tau, eps_rel)}
 
 # ------------------------------------------------------------------------------------------------ self-test (toys only)
 class ToyAdditive:
@@ -169,6 +198,12 @@ def selftest():
     assert all(b >= a - 0.05 for a, b in zip(cs, cs[1:])), cs      # more memory never hurts the ideal in expectation; pooled AUC on a sample may dip a little
     assert p3["system_dprime"] <= p3["ceiling"][1]["dprime"] + 2 * p3["system_dprime_se"]
     p6 = read_P6(ToyAdditive, I, 0.01)
+    class ToyRoutes:
+        V = staticmethod(ToyOpenCount.V)
+        ROUTES = {"R2": ToyAdditive.V}
+        BESIDE = {"notes": lambda s: float(sum(len(ln) for ln in lines_of(s)))}
+    bs = read_beside(ToyRoutes, I, 0.05, 0.01)
+    assert set(bs) == {"R2 (cost)", "BESIDE notes"} and bs["R2 (cost)"]["P2"] == {k: {kk: r[k][kk] for kk in ("single_fail", "double_fail", "double_tests")} for k in r}, bs
     print("selftest passed (toy measures only; no candidate system read)")
     print("  P2 toy additive:", {k: {kk: v[kk] for kk in ("single_fail", "double_fail", "double_tests")} for k, v in r.items()})
     print("  double-cancellation code on a built 3 x 3:", c)
@@ -176,6 +211,7 @@ def selftest():
     print("  P3 ceiling d' by memory span 1..8:", [round(x, 3) for x in cs], f"({p3['questions']} questions, {p3['phrase_final']} phrase-final)")
     print("  P3 toy (last ending only): d'", round(p3["system_dprime"], 3), "+-", round(p3["system_dprime_se"], 3), "eta at M=1", round(p3["eta_at_declared"], 3))
     print("  P6 toy additive:", p6)
+    print("  beside V (toy R2 = the additive toy; toy BESIDE = note count): P2", {k: v["P2"] for k, v in bs.items()})
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--selftest"]: selftest(); sys.exit()

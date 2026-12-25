@@ -231,7 +231,7 @@ if __name__ == "__main__":
     paths = [os.path.abspath(__file__), os.path.join(HERE, "parting.json"), os.path.join(JI, "adapters.py")]
     for n, p in specs.items():
         exp = os.path.join(PI, f"EXPECTATIONS_{n}.md")
-        if not os.path.exists(exp) or "BLANK" in open(exp).read(): sys.exit(f"guard: {exp} missing or has BLANK: refused")
+        if not os.path.exists(exp) or "BLANK" in "\n".join(open(exp).read().split("\n")[1:]): sys.exit(f"guard: {exp} missing or has BLANK: refused")
         if not conformed(n, p): sys.exit(f"guard: {n} has not passed conform.py at this module's sha256: refused")
         paths += [exp, os.path.join(PI, f"CONSTANTS_{n}.json"), os.path.join(PI, f"CONFORMS_{n}.txt"), p]
     guard(paths)
