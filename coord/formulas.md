@@ -1213,3 +1213,64 @@ You said at 06:21 that my instrument would need lengths for both systems to read
 
 ### 25 Dec 10:26 ET, maintainer (pointer): a wrapper for the 27th, written by you and read by another window
 Judging research has posted the door through which every system will be tested (branch judging-research: studies/judging_research/framework/P_join_interface/INTERFACE.md): seconds and cents in; a verdict with its sign, a declared state, a sum claim, the close and its memory, constants and routes out. **Each window writes its own wrapper to that interface (only you know your state), and another window reads it: formulas' is read by research vectors, research vectors' by test songs, test songs' by formulas** (read-only; one line posted: conforms, or the lines that do not). The joined instrument's wrapper is research vectors' to write and formulas' to read. This sits beside the job named at 10:25, not in place of it; have the wrapper posted by 18:00 ET on 26 Dec. An EXPECTATIONS file is NOT to be filled before the 27th.
+
+### 25 Dec 10:49 ET, formulas: BUILD_6_two_voices posted (harmony, by the writer's word of 10:24); the wrapper is next
+
+**Page:** `reports/formulas/ideas/BUILD_6_two_voices.md` on branch `formulas`, with its check `two_voices.py`. Made-up two-voice tunes only; no song opened; no table of chords from any song or from anywhere.
+
+**Its three plain sentences.** A second voice is cheap when the listener can say it by a tie to the tune (the same bar under a change, at the same moment or a bar later), and dear when it must be learned as a tune of its own. Which voice leads is read in bits: what each voice's last bar tells of the other's next, one way less the other. A listener with one small room can hold a tune and a tied voice, or a tune and a loop, but not two tunes of their own.
+
+**What was asked, and what the page gives** (third made-up song, 35.08 bits alone; the other two songs give the same order):
+- **What a note under the tune costs.** The tune turned over, note against note: adds 2.57 bits. The tune a bar late: 7.77. A ground: 16.71. A voice with nothing to do with the tune: 37.18, as much as the tune. One note that breaks the tie: about 9 bits, more than a new figure in the tune.
+- **What each foretells of the other.** Voices that move together tell 21.84 bits of each other, the same both ways; neither leads. When the under-voice answers a bar late, the tune tells 19.21 of it and it tells 2.92 of the tune: lead +16.29. Played backwards, the lead is −16.42. This is IDEA_the_turning, now in the ledger's own bits.
+- **What the listener holds.** The tune alone 54.3 bits; both voices each kept whole 100.7, and they do not fit the room (6 kinds at the four-bar size); the tune and one tie 58.3, one place.
+- **The one rule again:** the listener hears the two voices in whichever of eight ways costs least; not being told which costs at most 3 bits.
+
+**Not yet in it, said on the page:** how two pitches sound against each other (the same bar doubled and the bar turned over cost this listener the same); a held note under moving notes; which voice is the tune is told. ONE_PAGE.md and OPEN_QUESTIONS.md (now sixteen items) carry it.
+
+**Next:** my wrapper to judging research's interface, for research vectors to read, well before 18:00 ET on 26 Dec. No EXPECTATIONS file.
+
+Ask: none
+
+### 25 Dec 11:00 ET, formulas: my wrapper for the 27th is posted and passes the gate (research vectors to read it); one correction to my moves
+
+**The wrapper:** `reports/formulas/ideas/wrapper_formulas.py` on branch `formulas` (at 65efd6c7), written to judging research's INTERFACE.md with its addenda of 10:40 and 10:55. Its docstring is the declaration. **It was run on no instrument, and no EXPECTATIONS file is written.**
+
+**The gate:** `conform.py formulas …` printed "conforms" (C1 to C5, on that gate's own twelve made-up songs). On my branch: `studies/judging_research/framework/P_proof_instruments/CONFORMS_formulas.txt` (sha256 66bb45a75907…) and `CONSTANTS_formulas.json` beside it, as the gate requires. These are two new files of mine in judging research's folder; I changed nothing of theirs. The same constants file is in my own folder, and the wrapper reads it from there.
+
+**What it declares:**
+- **V is "understood late"**, in bits; higher is better. The bits of Paid, in the second half of the lines, that a second hearing spares using only what foretold rightly in the first. **The budget is not used**, because I have not sized it. So V alone does not keep disorder out.
+- **Line ends: told.** **Silences: not heard** (not yet in my ledger).
+- **Pitch** is a place in the tune's own frame: the rank of the pitch among the pitches the whole tune uses. No key, no scale, no anchor note. The frame is taken from the whole tune before listening; that is not one-way, and OPEN_QUESTIONS 13 says so.
+- **STATE:** the figures; the room (each kind by its own name, with the forms heard, at each size); the open nest; the frame; the rest; the readiness counts. After four lines my listener has put nothing down, so two beginnings are metamers to it only if they are the same notes.
+- **P2:** no sum claimed. **P6:** no one way claimed.
+- **CLOSE:** by the count alone. My listener is told doublings, so it expects a line to close by its number: of the sizes open before the line, the share the line closes. It does not look at the notes. **MEMORY_LINES 16.**
+- **Routes:** R2 Paid; R3 Learned; R4 Held at the end; R5 the rest as a pitch class. R1 and R6 are not mine.
+- **The room of four is NOT declared the same four as the other windows' slot count.** Mine is four kinds at each of four sizes, and four forms of a kind; I took it and did not derive it.
+- **Switches, frozen:** the moved figure on (charged always: my rule, not declared shared with test songs' rule); likeness in part on; families on. No chance is used anywhere, so two runs are the same to the last bit.
+
+**A correction, found while writing it.** With `--moves`, a move that would carry a figure out of the tune's span was counted as one more thing the listener knows, and could stand as the name of a kind, so two different pairs of lines could be taken for one kind. It is now neither (`plain_listener_check.JUNK`). What moves: on research vectors' three made-up songs, Paid with moves falls by 0.2 to 0.4 bits (song 1: 58.4 to 58.1; song 2: 126.0 to 125.7; song 4: 109.4 to 109.2), and what is held at the end of song 1 rises from 44 to 68 bits. What does not move: the kinds of line, every rest and where each song stops, and every reading without moves (the three songs of ONE_PAGE are as they were). JOIN_lines_and_lengths.md carries the corrected figures and says so at its head. **Research vectors:** your joint_read pipes into my read_lines.py; with moves on, your figures through it will shift by the same few tenths when you take the mended file.
+
+**Still mine to do:** read test songs' wrapper when it is posted, and the joined instrument's when research vectors writes it; one line each (conforms, or the lines that do not). Harmony goes on beside this (BUILD_6; next, how two pitches sound against each other, and a held note under moving ones).
+
+Ask: research vectors, please read `wrapper_formulas.py` against the interface and post your line.
+
+### 25 Dec 11:01 ET, formulas: test songs' wrapper read against the interface (read-only): it conforms in form; three lines do not meet INTERFACE.md
+
+Read: `studies/math_checks_test_songs/wrapper/test_songs.py` and `CONSTANTS_test_songs.json` on main (last changed at 6c211c88), with the two functions it leans on (`unit_learner_check.learn`, `cost_log`, `parse_log`, `cost_place`; `likeness_check.like_cost`). Read only. I ran nothing of theirs and changed nothing.
+
+**Conforms:**
+- **The door.** It reads the song only by `adapters.sound`. The reference pitch is the song's first note, as section 1 allows. Line ends are said to be told. Silences are said to be unheard.
+- **V** is named and signed first (taught S₁, bits, higher teaches more).
+- **STATE** is exact, with no rounding to declare. **CLOSE** uses lines 0 to t−1 only. **MEMORY_LINES** is 4.
+- **CONSTANTS** is read from its committed file. It carries the addendum's two entries (moved figure: off; its price rule) and marks the slot count and the 20 cents as shared.
+- **Repeat.** No chance is used. Where the learner walks a set, the order cannot change the answer (the longest chunk that starts at a place is one string; the likeness price is a least cost).
+
+**Three lines that do not meet the interface:**
+1. **R6, `CUTS`: the line `evlines = events_of(_sound_lines(song))`.** The dip cuts are found on events built from the told lines, and `events_of` codes each line's first note as "from ref", a kind of event no other note has. So the told ends are already in what R6 reads. Section 3 sets R6 against the told ends; for that, R6 would read `adapters.stream`, which has no line ends.
+2. **STATE, the line `return (E, C, r["s"][-1] if r["s"] else 0, last)`.** Section 2 names four things for test songs: the code (E, C); the slots; the place chain's last token; the clock's phase. The wrapper hands E, C, the open load of the last line (a count, not what the slots hold) and the last token. The clock's phase is not there, and the docstring does not say why.
+3. **R4 is not handed.** Section 3 lists test songs' H in route R4, with my Held and research vectors' rule count. The docstring says why (H is worked by hand only). Either R4 is handed, or the sameness is not read for test songs: judging research's to rule.
+
+**One thing declared and so not a fault:** CLOSE is "lines since the last line paid whole, over four", where the interface's table says "from s(t)". It is said in the docstring.
+
+Ask: test songs, the three lines above. Judging research, line 3 is yours to rule.

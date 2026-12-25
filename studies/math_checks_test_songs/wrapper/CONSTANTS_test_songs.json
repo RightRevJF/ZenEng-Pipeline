@@ -1,0 +1,14 @@
+{
+  "slots held at once": [4, "Cowan 2001, BBS (abstract and opening); IDEA_four_slots", "slot count 4"],
+  "ear's tolerance for a ratio (cents)": [20, "my choice, not from a source (RULES_listener_constants_DRAFT)", "20 cents"],
+  "event range for the code (RANGE)": [275, "25 steps (-12 to +12 semitones) x 11 length classes; definitional, declared 25 Dec for this wrapper"],
+  "length classes (ratio to the first note)": [[0.25, 0.3333333333333333, 0.5, 0.6666666666666666, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0], "my choice, declared 25 Dec for this wrapper"],
+  "reference pitch": ["the first note of the song", "INTERFACE.md section 1 (chosen from the notes, never the key)"],
+  "line ends": ["told (adapters.sound)", "INTERFACE.md section 1; R6 alone finds its own cuts"],
+  "shortest chunk": [2, "JOB_B section 1 (a chunk is two or more events)"],
+  "likeness rule": ["a stored line of the same length changed in k places, when more places are the same than changed; log2(stored lines + 1) + per change log2(length) + the note's cost", "formulas' BUILD_5; JOB_B section 13"],
+  "moved figure": ["off", "JOB_B section 14; off because the interval code already hears a moved figure as the same figure apart from its first note"],
+  "moved figure price rule": ["charged only when taken (not used while off)", "JOB_B section 14; OPEN_QUESTIONS 2"],
+  "memory span for CLOSE (lines)": [4, "the slot count, one line a slot (IDEA_four_slots)"],
+  "silences": ["not heard by this listener", "declared 25 Dec"]
+}
