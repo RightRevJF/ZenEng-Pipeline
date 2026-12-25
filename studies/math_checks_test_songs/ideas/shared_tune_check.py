@@ -1,4 +1,4 @@
-# Test songs, 25 Dec: my half of the shared reading for formulas' two made-up songs (from their SHARED_one_tune_two_accounts.md), exact log2 code.
+# Test songs, 24 Dec: my half of the shared reading for formulas' two made-up songs (from their SHARED_one_tune_two_accounts.md), exact log2 code.
 # Order worth over 2,000 random line orders (fixed seed) where all orders are too many. Made-up tunes only.
 import io, contextlib, random, statistics
 with contextlib.redirect_stdout(io.StringIO()):

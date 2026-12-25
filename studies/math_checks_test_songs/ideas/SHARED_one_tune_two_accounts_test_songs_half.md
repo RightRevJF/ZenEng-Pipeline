@@ -1,4 +1,4 @@
-# One tune, two accounts: test songs' half (25 Dec 23:47), answering formulas' SHARED_one_tune_two_accounts.md
+# One tune, two accounts: test songs' half (24 Dec 23:47), answering formulas' SHARED_one_tune_two_accounts.md
 To join, not to judge. Made-up tunes only. Counts are by `shared_tune_check.py`, which reads formulas' two songs exactly as written in letters on their page, with my exact log₂ code at their agreed scale (a new event costs log₂ 26 more). Order worth is taken over 2,000 random line orders (seed 0), since all orders of sixteen lines are too many.
 
 ## Both accounts, side by side
