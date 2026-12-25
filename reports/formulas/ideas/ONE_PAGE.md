@@ -2,7 +2,7 @@
 
 Behind it: fourteen idea pages, six builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
-**One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences.
+**One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
 ## The system in ten lines
 

@@ -2,6 +2,8 @@
 
 Research vectors ran my instrument on their made-up songs (their JOB_B_instrument_join) and found we part on two of three, because "both systems read the same tune with the same lengths and silences" was not possible: "formulas' instrument would need lengths for it." This page gives it lengths. To join, not to judge. Made-up tunes only; the runs are `lines_join_check.sh`.
 
+**Corrected 25 Dec (about 11:00 ET), found while writing my wrapper for the 27th.** With moves on, a move that would carry a figure out of the tune's span was being counted as one more thing the listener knows, and could stand as the name of a kind, so that two different pairs of lines could be taken for one kind. It is now neither. With moves on, Paid falls by 0.2 to 0.4 bits on each of the three songs, and what is held at the end of song 1 rises from 44 to 68 bits. Nothing else on this page moves: the kinds of line, the rest of each song and where each stops are as they were, and every reading without moves is unchanged. The figures below are the corrected ones; the old ones are in my coord posts of 25 Dec.
+
 ## What was built: `read_lines.py`
 
 The same listener and the same ledger. Four things change, each by a rule the system already had.
@@ -13,7 +15,7 @@ The same listener and the same ledger. Four things change, each by a rule the sy
 
 **One line by hand.** Research vectors' first song begins 6 7 5 (the last note two beats), then the same figure a step lower: 5 6 4.
 - Line 1: three new notes at 4 bits (8 pitches, 2 lengths): **12.00 bits.**
-- Line 2, with moves seen: nobody votes. The first figure can stand in 5 places within the tune's span, under 4 changes: 20 known things, and one more for "out of span", and "something new": 22. **log₂ 22 = 4.46 bits,** against 14.32 when the move is not seen.
+- Line 2, with moves seen: nobody votes. The first figure can stand in 5 places within the tune's span, under 4 changes: 20 known things, and "something new": 21. **log₂ 21 = 4.39 bits,** against 14.32 when the move is not seen.
 
 ## The joint reading
 
@@ -32,12 +34,12 @@ The ledger on the same songs (8 pitches; 120 beats a minute):
 | | Song 1 | Song 2 | Song 4 |
 |---|---|---|---|
 | Kinds of line: four changes; with moves | 6; **2** | 6; 5 | 3; 3 |
-| Paid: four changes; with moves | 90.5; **58.4** | 141.2; 126.0 | **100.9**; 109.4 |
-| Understood + rote, with moves | 13.0 + 31.7 | 18.5 − 1.8 | 50.4 + 44.3 |
-| Bits a second, with moves | 3.7 | **9.2** | 4.2 |
+| Paid: four changes; with moves | 90.5; **58.1** | 141.2; 125.7 | **100.9**; 109.2 |
+| Understood + rote, with moves | 13.0 + 31.4 | 18.5 − 2.0 | 50.4 + 44.1 |
+| Bits a second, with moves | 3.6 | **9.1** | 4.2 |
 
 - **Song 1 is one figure walked down the scale and a short close.** Seeing the move takes it from six kinds of line to two and from 90 bits to 58.
-- **Song 4 never moves a whole line, and seeing moves costs it 8.5 bits.** A listener ready for more kinds of return pays for the readiness. That is the same price likeness in part showed (BUILD_5), and it is why the fifth change is not free.
+- **Song 4 never moves a whole line, and seeing moves costs it 8.3 bits.** A listener ready for more kinds of return pays for the readiness. That is the same price likeness in part showed (BUILD_5), and it is why the fifth change is not free.
 - **Song 2 runs at 9 to 10 bits a second: at the ceiling of IDEA_the_rate.** It has five kinds of line in six, three lengths, and little returns whole.
 
 ## What is left between us

@@ -1,0 +1,102 @@
+{
+ "changes": [
+  4,
+  "BUILD_the_ledger: as it was, turned over, backwards, both"
+ ],
+ "moved_figure_on": [
+  true,
+  "read_lines.py --moves; IDEA_the_place: the same figure moved along the tune's own frame, within the tune's span"
+ ],
+ "moved_figure_price_rule": [
+  "charged always: every place a figure could be moved to is one more thing the listener knows, so an unforetold line pays for which place whether or not anything moves",
+  "read_lines.py; OPEN_QUESTIONS 2. Not declared shared with test songs' rule (they charge only when a move is taken)"
+ ],
+ "sizes_in_lines": [
+  [
+   16,
+   8,
+   4,
+   2
+  ],
+  "plain_listener_check.SIZES: told that units go in doublings"
+ ],
+ "room_kinds_at_each_size": [
+  4,
+  "plain_listener_check.CAP; taken, not derived (OPEN_QUESTIONS 11). NOT declared the same four as other windows' slot count: it is four kinds at each of four sizes"
+ ],
+ "forms_of_a_kind": [
+  4,
+  "plain_listener_check.CAP, with families on (BUILD_5 section 6)"
+ ],
+ "likeness_in_part_on": [
+  true,
+  "BUILD_5: a new line may be said as a known line with some notes changed"
+ ],
+ "alike": [
+  "more notes the same than changed (2k < n)",
+  "BUILD_5, corrected 25 Dec"
+ ],
+ "families_on": [
+  true,
+  "BUILD_5 section 6: near-alike figures share a place in the room"
+ ],
+ "readiness_rule": [
+  "charged at every line: (changed so far + 1) / (heard so far + 2)",
+  "BUILD_5; OPEN_QUESTIONS 2"
+ ],
+ "price_of_a_new_note_bits": [
+  "log2(pitches the tune uses) + log2(lengths the tune uses)",
+  "read_lines.py"
+ ],
+ "price_of_a_known_place_bits": [
+  null,
+  "none: no table of pitches or chords is used"
+ ],
+ "pitch_mapping": [
+  "rank among the pitches the whole tune uses, cents rounded to 1 cent",
+  "wrapper_formulas.py; ONE_PAGE line 7 (the frame is found from the notes)"
+ ],
+ "length_rounding_decimals": [
+  3,
+  "wrapper_formulas.py: seconds to the thousandth"
+ ],
+ "rest_rule": [
+  "the place that leaves least open, each note weighted by its length, as taught before the tune's last note",
+  "IDEA_where_it_rests; read_lines.rest_of(before_last=True)"
+ ],
+ "second_half": [
+  "lines from index floor(n/2) on",
+  "read_lines.py (und2)"
+ ],
+ "line_ends": [
+  "told",
+  "adapters.sound; alone my listener does not find them"
+ ],
+ "silences": [
+  "not heard",
+  "not yet in my ledger"
+ ],
+ "budget_bits_a_second": [
+  null,
+  "not sized (ONE_PAGE, the one thing it most lacks); V does not use it"
+ ],
+ "shuffles": [
+  0,
+  "none: order worth (200 shuffles at seed 1 in read_lines.py) is not part of V or of any route here"
+ ],
+ "bits_to_commit_to_a_bar": [
+  3,
+  "read_a_tune.py; not used here, because lines are told"
+ ],
+ "bar_lengths_tried": [
+  [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "read_a_tune.py; not used here, because lines are told"
+ ]
+}

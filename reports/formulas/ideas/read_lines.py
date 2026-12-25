@@ -64,16 +64,23 @@ def rest_of(bb, before_last=False):
     rho = {p: tot[p] / wt[p] for p in tot}; r = min(rho, key=lambda p: (rho[p], p))
     return r, allo / allw - rho[r], bb[-1][-1][0]
 
-def read_lines(song, rng_pitches=None, moves=False, part=False, family=False, bpm=120.0, shuffles=200, show=True):
-    """song: a list of (notes, silence after), notes = [(length in beats, pitch as a step)]: research vectors' own form"""
+def read_lines(song, rng_pitches=None, moves=False, part=False, family=False, bpm=120.0, shuffles=200, show=True, lean=False):
+    """song: a list of (notes, silence after), notes = [(length in beats, pitch as a step)]: research vectors' own form.
+    lean (for wrapper_formulas.py): the ledger, what is held and the rest only; no shuffles, so no chance is used"""
     bb = [tuple((p, float(d)) for d, p in notes) for notes, _ in song]; sil = [r for _, r in song]
     pitches = [p for ln in bb for p, _ in ln]; lo, hi = min(pitches), max(pitches)
     q = rng_pitches or len(set(pitches)); m = len({d for ln in bb for _, d in ln})
-    P.CH = changes(lo, hi, moves); P.PER_NOTE = log2(q) + log2(m); P.PART = part; P.FAMILY = family
+    P.CH = changes(lo, hi, moves); P.PER_NOTE = log2(q) + log2(m); P.PART = part; P.FAMILY = family; P.JUNK = JUNK if moves else None
     nb = len(bb); half = nb // 2
     L1, r1 = P.run(bb); L2, r2 = P.run(bb, start=L1); Lu, ru = P.run(bb, start=L1.used_only())
     paid = sum(a[0] for a in r1); news = sum(a[0] for a in r2); newsu = sum(a[0] for a in ru)
     lu = [a[0] - b[0] for a, b in zip(r1, ru)]; tot = [a[7] + a[8] for a in r1]; fore = []
+    if lean:
+        r, kappa, last = rest_of(bb, True)
+        out = dict(paid=paid, news=news, und=paid - newsu, rote=newsu - news, und2=sum(lu[half:]), held=tot[-1], rest=r, kappa=kappa, on=(last == r),
+                   X=sum(a[5] for a in r1), per=[a[0] for a in r1])
+        P.CH = (("e", P.E), ("t", P.T), ("b", P.Bk), ("tb", P.TB)); P.PER_NOTE = None; P.PART = False; P.FAMILY = False; P.JUNK = None
+        return out
     for i in range(nb):
         fresh = sum(c[0] for c in P.run(bb, lo=i + 1)[1]) if i < nb - 1 else 0.0
         fore.append(fresh - sum(c[0] for c in r1[i + 1:]))
@@ -100,7 +107,7 @@ def read_lines(song, rng_pitches=None, moves=False, part=False, family=False, bp
         print("TWO DISTANCES  order worth of its lines %+.1f | understood in the second half %.2f" % (W, out['und2']))
         print("THE BUDGET   %.2f bits a second over the tune; by line: %s; best guess right %.2f, on a second hearing %.2f" % (
               out['rate'], " ".join("%.1f" % (a[0] / s) for a, s in zip(r1, secs)), st.mean(g1), st.mean(g2)))
-    P.CH = (("e", P.E), ("t", P.T), ("b", P.Bk), ("tb", P.TB)); P.PER_NOTE = None; P.PART = False; P.FAMILY = False
+    P.CH = (("e", P.E), ("t", P.T), ("b", P.Bk), ("tb", P.TB)); P.PER_NOTE = None; P.PART = False; P.FAMILY = False; P.JUNK = None
     return out
 
 def parse(s):

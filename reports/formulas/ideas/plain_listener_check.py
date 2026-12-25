@@ -19,6 +19,7 @@ def price_new(x): return PER_NOTE * len(x) if PER_NOTE else FRESH
 CAP = 4
 PART = False   # likeness in part (BUILD_5): off by default, so every earlier page's figures stand
 FAMILY = False # with PART: near-alike figures share a place in the room (BUILD_5, section 6)
+JUNK = None    # what a change gives when it cannot be made (read_lines.py: a move out of the tune's span); never a name, never a known thing
 
 class L:
     def __init__(s):
@@ -82,10 +83,10 @@ class L:
                 s.figs.append(x); s.figprice[x] = price
                 bf = next((f for f in s.figs if base is not None and s.key((f,)) == s.key((base,))), None)
                 s.head[x] = s.head.get(bf, bf) if bf is not None else x
-                for _, r in CH: s.known.add(r(x))
+                s.known.update(r(x) for _, r in CH); s.known.discard(JUNK)
         elif new:
             cost += price_new(x); s.figs.append(x)
-            for _, r in CH: s.known.add(r(x))
+            s.known.update(r(x) for _, r in CH); s.known.discard(JUNK)
         tops = [max(v, key=v.get) for _, v in live]
         cross = len(set(tops)) > 1
         for zz in SIZES:
@@ -95,7 +96,7 @@ class L:
         for zz in reversed(SIZES): s.trim(zz)
         s.cascade()
         return cost, z, n, dict(votes), len(live), cross, new
-    def key(s, U): return min(tuple(r(b) for b in U) for _, r in CH)
+    def key(s, U): return min(im for im in (tuple(r(b) for b in U) for _, r in CH) if JUNK not in im)
     def trim(s, z):
         reps = {}
         for k, U in enumerate(s.tab[z]): reps.setdefault(s.key(U), []).append(k)
@@ -117,13 +118,13 @@ class L:
                 while len(mem) > CAP:
                     d = min((f for f in mem if f != h), key=lambda f: (use(f), s.figs.index(f)))
                     mem.remove(d); s.figs.remove(d)
-            s.known = set(r(f) for f in s.figs for _, r in CH)
+            s.known = set(r(f) for f in s.figs for _, r in CH) - {JUNK}
             return
         while len(s.figs) > CAP:
             use = {f: sum(1 for U in s.tab[2] for b in U if s.key((b,)) == s.key((f,))) for f in s.figs}
             drop = min(s.figs, key=lambda f: (use[f], s.figs.index(f)))
             s.figs.remove(drop)
-            s.known = set(r(f) for f in s.figs for _, r in CH)
+            s.known = set(r(f) for f in s.figs for _, r in CH) - {JUNK}
     def open_bits(s, i_heard):
         """pointers to the closed parts of the units still open after i_heard bars (the binary parts of the count)"""
         rem = i_heard % SIZES[0]; bits = 0.0
@@ -142,7 +143,7 @@ class L:
                 if (z, s.key(U)) in need and z > 2:
                     h = z // 2; need.add((h, s.key(U[:h]))); need.add((h, s.key(U[h:])))
         n.figs = [f for f in s.figs if ("fig", s.key((f,))) in s.used]
-        n.known = set(r(f) for f in n.figs for _, r in CH)
+        n.known = set(r(f) for f in n.figs for _, r in CH) - {JUNK}
         for z in SIZES: n.tab[z] = [U for U in s.tab[z] if (z, s.key(U)) in need]
         n.cascade(); return n
     def cascade(s):
@@ -174,7 +175,7 @@ class L:
             reps = {}
             for U in s.tab[z]:
                 if only_used and (z, s.key(U)) not in need: continue
-                key = min(tuple(r(b) for b in U) for _, r in CH)
+                key = s.key(U)
                 reps[key] = reps.get(key, 0) + 1
             m = len(reps)
             b = sum(2 * log2(max(lower, 1)) for c in reps.values()) if m else 0.0
