@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: fourteen idea pages, six builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: fifteen idea pages, six builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
@@ -77,7 +77,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 - One note that breaks the tie costs about 9 bits: more than a new figure in the tune.
 - Who leads is a number of bits with a sign (+16.29 when the under-voice answers a bar late; 0.00 when the voices move together). Played backwards it changes sign. This is the turning, now in the ledger.
 - One room holds a tune and a tied voice (58.3 bits against 54.3 for the tune alone), or a tune and a loop, and not two tunes of their own.
-- Not yet in it: how two pitches sound against each other, and a held note under moving ones.
+- Two notes at once are held as one pattern (log₂ a + log₂ b bits, for periods as a : b) or as two (a place), whichever is less: one thing when a × b is below the number of pitches. The same count reads two rhythms at once and picks the cheapest held note under a bar (IDEA_two_as_one, `two_as_one.py`; not yet inside `two_voices.py`).
 
 ## The one thing it most lacks
 

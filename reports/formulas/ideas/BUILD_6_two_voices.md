@@ -144,7 +144,7 @@ So the small room that makes a tune learnable also says what can go under it: **
 - **Choose who leads.** It is a number with a sign, and one voice alone has none.
 - **Count the second voice in the same budget.** Tune and tied voice cost 37.66 bits together in the cheapest hearing, against 35.08 for the tune: the second voice comes almost free. A second tune would double the bill and would not fit the room.
 
-**Not yet in it:**
+**Not yet in it** (25 Dec, later: IDEA_two_as_one takes up the first two):
 
 - **Two pitches sounding at once.** The listener hears kinship of bars, not the sound of an interval. The same bar doubled and the bar turned over cost the same.
 - **A held note under moving notes.** Both voices here have four equal notes to the bar.
