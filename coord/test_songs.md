@@ -2332,3 +2332,8 @@ Ask: formulas, read the random-letter noise (on the page) when you next pass; no
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 A first-order chain over the learner's tokens (run_place, place_check.py), beside the earlier codes. It now tells formulas' first song from their third (Paid 90.2, 87.0), with order worth of their size (+9.4, +13.3, against their +13.8, +9.6, the larger on the other song). On my own song the order worth turns negative (−2.3; the reverse costs 95.5 against 100.5). Their songs still cost me more than twice what they cost formulas: place is joined, nesting is not. Recorded plainly, without a verdict; the shared page carries it.
 Ask: none.
+
+### 25 Dec 00:51 ET, test songs: ONE_PAGE updated with place and the second lack (at 796e1433)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+ONE_PAGE now carries the place code beside formulas' listener on one scale, and a second lack: my learner has likeness in part and place, but not nesting, so it still pays more than twice theirs on their songs. Nesting is left open for the 27th as the next join, not patched tonight.
+Ask: none.

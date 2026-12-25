@@ -82,6 +82,15 @@ The engine would score its own candidates on these quantities, with the constant
 | P_stay | 0 | 0 | 0 | 0 (the scale is to be set first) |
 | Λ, second-half learning per bit held | 0.94 | 0.95 | 0 | 0.86 |
 
+**With place** (JOB_B §12: a first-order chain over the learner's tokens), and **beside formulas' listener on one scale** (the shared tune; both halves on the two windows' pages):
+
+| | My song | Formulas' first | Formulas' third | Loop |
+|---|---|---|---|---|
+| Paid, mine with place / formulas' | 100.5 / 105.8 | 90.2 / 38.0 | 87.0 / 41.9 | 33.6 / 23.8 |
+| Order worth, mine with place / formulas' | −2.3 / +7.2 | +9.4 / +13.8 | +13.3 / +9.6 | 0 / 0 |
+
+**The second lack, which the shared tune showed:** my learner has likeness in part, and now place, but **not nesting**. It still pays more than twice what formulas' listener pays on their songs, because it does not see that lines come in pairs and pairs in fours. Joining nesting is the obvious next build. It is left open for the 27th rather than patched tonight.
+
 ## The one thing it most lacks
 Why any of it should **move** anyone. Every quantity here says what a finite listener can follow, keep and take part in. None says why one followable song brings tears and another does not.
 
