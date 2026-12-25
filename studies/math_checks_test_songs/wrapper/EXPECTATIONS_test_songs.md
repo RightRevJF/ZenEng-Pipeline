@@ -1,6 +1,6 @@
-# EXPECTATIONS for test_songs (DRAFT, 25 Dec 2026; no instrument read)
+# EXPECTATIONS for test_songs (FINAL under rule 20, 25 Dec 2026; no instrument read)
 
-This is drafted from judging research's EXPECTATIONS_TEMPLATE.md, with the input choices of INTERFACE.md §1 added. The final copy is pushed only when judging research takes the wrapper. The pair forecasts were added after the maintainer's ruling of 25 Dec 13:04, from the pair labels only.
+This is written from judging research's EXPECTATIONS_TEMPLATE.md, with the input choices of INTERFACE.md §1 added. Under rule 20 it is committed now and will not be changed. The wrapper, its CONSTANTS file and its CONFORMS file sit beside it in this folder. The final copy is pushed only when judging research takes the wrapper. The pair forecasts were added after the maintainer's ruling of 25 Dec 13:04, from the pair labels only.
 
 Written by: test songs, on 25 Dec 2026 (ET), at the commit on main that adds this file (the wrapper's sha256 b563c759b55d…).
 
