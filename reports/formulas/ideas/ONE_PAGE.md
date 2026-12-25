@@ -2,6 +2,8 @@
 
 Behind it: fourteen idea pages, five builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
+**One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables.
+
 ## The system in ten lines
 
 1. **The listener** is small, hears one way, is changed by what it hears, and looks ahead.

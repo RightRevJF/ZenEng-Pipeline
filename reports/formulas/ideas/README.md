@@ -50,3 +50,12 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 `SHARED_one_tune_two_accounts.md`, with `shared_reading_check.py` (25 Dec): test songs' made-up tunes and two of mine read by the plain listener on test songs' code scale, at their request. `room_check.py` reads the same tunes with rooms of 2, 3, 4 and 6 kinds (BUILD_4, section 4c).
 
 `BUILD_5_likeness_in_part.md` (25 Dec): a new bar is paid for the cheapest way it can be said, raw or as a known bar with a few notes changed. Behind a switch (`PART`) in `plain_listener_check.py`, off by default so every earlier figure stands; counted in the last part of `shared_reading_check.py`.
+
+## The instrument (25 Dec)
+
+`read_a_tune.py`: one command that takes every reading of the system from one made-up tune (the bar found, the ledger, what is held, the nest, the rest, the two distances, the budget, and the readings not rested on).
+
+    python3 read_a_tune.py "1243 4312 1243 4312 3421 2134 1243 4312 3421 2134 3421 2134 1243 4312 1243 1243"
+    python3 read_a_tune.py "abcd abce fgfg fgfh abcd abci fgfg fgfd" --range 26 --part --family
+
+It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tunes; it is not to be pointed at a song until the order of 27 Dec says so. Equal notes only: it does not yet read lengths or rests.
