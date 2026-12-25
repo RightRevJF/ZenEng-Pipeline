@@ -46,5 +46,6 @@
    - By intervals in cents, within 20 cents, the return would be one-way and need no frame.
    - JOB_B_one_way_frame.
    - **Worked** (JOB_B_return_cents): by intervals in cents, songs 1, 2, 5, 6 and 7 give the same ends as the whole-tune frame, and song 7's return is found one-way. Song 4 parts: in cents a figure moved along the scale is not a return, so its A lines stay whole.
+   - **But** (the_return_cents_noise): the cents return is brittle to tuning. It slips at ±20 cents and fails by ±30 on songs 4 and 7, where steps hold to ±30. For after the reading: intervals snapped to the classes heard so far, with raw cents only for a new class.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.

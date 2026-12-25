@@ -42,3 +42,21 @@ The same 42 notes, cut three ways, with every quantity read on each cut:
 - **The ear-priced account is the one measure that orders them differently.** There the step cut is cheapest, because a line that begins on a moved figure is priced by the ear's frame as well as by the figure. This is noted, not acted on: the ear's price is for after the reading.
 
 Touches no wrapper. ONE_PAGE stands as it is before the reading.
+
+## How far off the singer may be (25 Dec, evening): `the_return_cents_noise.py` → `the_return_cents_noise.txt`
+Every note was sung off by up to ±w cents, ten singings for each w. The count is how many singings found the same ends as a clean singing (cents / steps):
+
+| Song | ±0 | ±12 | ±20 | ±30 | ±40 | ±50 |
+|---|---|---|---|---|---|---|
+| 1, 2, 5, 6 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 (song 6 by steps: 9) |
+| 4 | 10/10 | 10/10 | 9/10 | **3/10** | 2/8 | 2/3 |
+| 7 | 10/10 | 10/10 | 8/10 | **7/10** | 4/9 | 3/7 |
+
+**What it says, and it cuts against the cents return:**
+- **Songs 1, 2, 5 and 6 end their lines on long notes and silences only,** so the singer's tuning cannot touch them.
+- **The two songs that need the return part.** Steps hold to ±30 cents, because snapping each note to the tune's frame swallows the error. Cents begin to slip at ±20 and fail by ±30. That is the arithmetic of the tolerance:
+  - One interval carries the error of two notes, so up to 2w.
+  - Two intervals compared carry up to 4w.
+  - The tolerance is 40 cents, so it holds for certain only to w = 10.
+- **So the two returns trade.** Steps are robust to tuning but not one-way (song 7). Cents are one-way but brittle to tuning. Neither is the answer as it stands.
+- **The likely mend, for after the reading:** compare the intervals once they have been snapped to the classes heard so far, falling back to raw cents only for a class not yet heard. That keeps the steps' robustness and the cents' one-way reading. It is not built now, and no wrapper is touched.
