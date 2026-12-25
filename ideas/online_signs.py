@@ -20,9 +20,9 @@ def signs_of(song):
             row.append(({"long": q(d) > med, "silence": last and r >= med, "return": ret}, last))
         out.append(row)
     return out
-def run(song, name):
+def run(song, name, absent=True):
     rows = signs_of(song); cnt = {k: [0, 0] for k in ("long", "silence", "return")}; ne = nn = 0
-    print(f"==== {name}")
+    print(f"==== {name}{'' if absent else ' (present signs only: an absent sign weighs nothing)'}")
     for i, row in enumerate(rows):
         def chance(sg):
             lo = math.log((ne + .5) / (nn + .5))
@@ -30,7 +30,8 @@ def run(song, name):
                 a, b = cnt[k]
                 if a + b == 0: continue                                   # a sign never heard weighs 0
                 pe, pn = (a + .5) / (ne + 1), (b + .5) / (nn + 1)
-                lo += math.log(pe / pn) if v else math.log((1 - pe) / (1 - pn)) if pe < 1 and pn < 1 else 0
+                if v: lo += math.log(pe / pn)
+                elif absent and pe < 1 and pn < 1: lo += math.log((1 - pe) / (1 - pn))
             return 1 / (1 + math.exp(-lo))
         end_c = chance(row[-1][0]); other = max((chance(sg) for sg, last in row if not last), default=0.0)
         on = [k for k, v in row[-1][0].items() if v]
@@ -40,3 +41,4 @@ def run(song, name):
                 if v: cnt[k][0 if last else 1] += 1
             ne += last; nn += not last
 run(song1, "song 1"); run(song2, "song 2"); run(song4, "song 4")
+run(song1, "song 1", absent=False); run(song2, "song 2", absent=False)

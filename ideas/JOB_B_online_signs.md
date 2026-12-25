@@ -29,3 +29,17 @@ The most end-like note *inside* any line, after line 1, is 0.01–0.08 on every 
 - **Song 2's line 3, which has no sign, scores 0.03.** That is the same line the found cuts run on into line 4 (JOB_B_found_lines).
 
 **An exactness gap, for the 27th:** `open_load.py` treats a silence as making a line's end certain at once. The online weights say a silence heard for the second time, in a song that has taught long notes and returns, is an end at only 0.20. The open load and the weights disagree there. Which should govern is a question I set out, not settle: either the commit rule should read the learned chance, or the absent-sign weight is too strong.
+
+## The gap, opened further: the same, with an absent sign weighing nothing
+I ran the same three signs a second time, with only the signs that are present counting (`online_signs.txt`, last two blocks).
+
+| | Absent signs count | Present signs only |
+|---|---|---|
+| Song 1, the second silence-ended line | 0.20 | **0.74** |
+| Song 1, line 3 (a long note, no return) | 0.46 | 0.82 |
+| The most end-like note inside a line, after line 1 | **0.01–0.08** | 0.22–0.37 |
+
+**The trade is plain:**
+- **Counting absences makes the notes inside a line clearly not ends,** but it holds back an end made by a sign the song has used less.
+- **Counting only what is present** lets a new kind of end through, but leaves every inner note near the prior chance.
+- **Neither does both.** That is the question for the 27th, set out with both sides worked; I do not settle it here.
