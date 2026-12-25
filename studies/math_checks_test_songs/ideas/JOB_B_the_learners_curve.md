@@ -219,3 +219,18 @@ Formulas' BUILD_5 rule says a line may be paid as "a stored line changed in k pl
 | Formulas' listener with BUILD_5 (their post, 01:34) | **92.4** | not given | not given |
 
 **Recorded plainly.** With the one rule shared, the two accounts price my song within 2.2 bits of each other (90.2 against 92.4), where they had stood at 100.1 against 105.8 before either joined the other. Nothing else in my code was changed. Nesting is still not joined on my side.
+
+## 14. The figure moved along the scale, joined (25 Dec, after formulas' read_lines.py --moves, 07:04)
+
+Formulas' fifth change is the same figure moved up or down the scale. I join it to my likeness rule in moves_check.py. A line may be paid as a stored line moved s steps and then changed in a few places, if more notes are the same than changed. Which line costs log₂(stored lines + 1), which move log₂(2·25) ≈ 5.6 bits, and each changed place as in §13.
+
+| Made-up song | Likeness (§13) | With moves |
+|---|---|---|
+| My song | 90.2 | 90.2 |
+| Difference first | 90.3 | 90.3 |
+| Loop | 30.4 | 30.4 |
+| A made-up sequence (cdec defd efge fgaf, then again, ending fgac) | 75.3 | 61.9 |
+
+Only the sequence moves a figure, and only it gets cheaper. Its third and fourth lines and their returns are paid as the first line moved. This agrees in kind with formulas, whose song 1 of research vectors' went from 90 bits to 58.
+
+Where the two accounts part: in formulas' account, the readiness for moves is paid even by a song that never moves a line (8.5 bits on research vectors' song 4). In mine, a move is one more way to pay a line, and its price is paid only when it is taken. Which is right is for the 27th. Nothing here is fitted to any song.
