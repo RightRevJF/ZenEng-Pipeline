@@ -7,7 +7,7 @@ Songs 1 and 2 keep every onset on the grid, so the aim of attention (σ, z) neve
 | | 3a: after sway | 3b: after steadiness |
 |---|---|---|
 | Aim of attention when the late note comes | σ = 0.045 | σ = 0.020 (the floor) |
-| **Weight of the late note** | **z = 2.2** | **z = 5.0** |
+| **Weight of the late note** | **z = 2.2** | **z = 5.0** (2.9 with the sourced σ₀, JOB_B_constants) |
 | Everything else (kinds, sign, stanzas, H, rules, account) | as song 1 | as song 1 |
 | Arrow | 1.44 | 1.51 (song 1: 1.52) |
 

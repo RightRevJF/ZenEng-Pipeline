@@ -26,7 +26,7 @@ song 3a at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 
 ==== song 1 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
 ######## song 1 as sound at 120 bpm
 class: median note 1; %H = 43%  passing runs [2.0, 2.0, 2.0, 4.0, 2.0, 2.0, 2.0]  dP = 0.70  spans [4.0, 4.0, 8.0, 4.0, 4.0] -> span kinds [4.0, 7.99] -> unit = held note
-attention: rms miss 0.020; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
 kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
 sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others; w+ = +2.42, w- = -1.14; chance of an end at a later long note 0.86
   line 1: certain at  3.0 by long     open 3.0 beats
@@ -47,7 +47,7 @@ arrow: held backwards / forwards = 1.52
 ==== song 1 as sound at 180 bpm: beat found 0.333 s; 7 pitch classes found
 ######## song 1 as sound at 180 bpm
 class: median note 1; %H = 43%  passing runs [2.0, 2.0, 2.0, 4.0, 2.0, 2.0, 2.0]  dP = 0.70  spans [4.0, 4.0, 8.0, 4.0, 4.0] -> span kinds [4.0, 7.99] -> unit = held note
-attention: rms miss 0.020; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
 kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
 sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others; w+ = +2.42, w- = -1.14; chance of an end at a later long note 0.86
   line 1: certain at  3.0 by long     open 3.0 beats
@@ -68,7 +68,7 @@ arrow: held backwards / forwards = 1.52
 ==== song 2 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
 ######## song 2 as sound at 120 bpm
 class: median note 1; %H = 39%  passing runs [2.5, 2.5, 6.0, 2.5, 2.0]  dP = 1.46  spans [4.5, 8.0, 5.5, 4.0] -> span kinds [4.54] -> unit = span
-attention: rms miss 0.020; largest weighted miss z = 0.0 at note 27 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 27 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
 kinds of length (modes at h = 0.25 octave): 3: centres [0.5, 1.0, 2.0]
 sign (long last note), learned from stanza 1 (3 lines): on 2/3 ends, 0/10 others; w+ = +2.62, w- = -0.93; chance of an end at a later long note 0.80
   line 1: certain at  3.5 by long     open 3.5 beats

@@ -4,7 +4,7 @@
 3. my listener on test songs' JOB_B song: 5 lines, lengths [4, 3, 9, 4, 12], ended by ['return', 'return', 'return', 'return', 'the end']
 ######## test songs' JOB_B song, read by research vectors
 class: median note 1; %H = 0%  passing runs [32.0]  dP = 0.00  spans [] -> span kinds [0] -> unit = span
-attention: rms miss 0.020; largest weighted miss z = 0.0 at note 32 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 32 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
 kinds of length (modes at h = 0.25 octave): 1: centres [1.0]
 sign (long last note), learned from stanza 1 (2 lines): on 0/2 ends, 0/5 others; w+ = +0.00, w- = +0.00; chance of an end at a later long note 0.29
   line 1: certain at  7.0 by return   open 7.0 beats

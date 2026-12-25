@@ -19,22 +19,18 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 - **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
 - **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. `found_lines.py` reads every quantity on the found cuts. Songs 1 and 3 are unchanged; song 2 reads as five lines, with an arrow of 1.56. Formulas' even 64-note song carries no end-sign at all, so it is heard as one line (JOB_B_found_lines); with the return as a sign, it is cut into six lines, every cut on one of formulas' bar lines (JOB_B_the_return).
 - **Octaves fold.**
-- **The listener's constants,** named, never fitted:
-  - σ₀ = 0.02 cycle;
-  - a quarter-beat grid for misses;
-  - λ = ½, the pull toward a kind;
-  - h = 0.25 octave, the width of a category of length. It is named. Discrimination (about 5%, so 0.05 octave) is only its floor, and at that blur every notated value is its own kind (JOB_B_the_blur). The number of kinds depends on h;
-  - a pointer of 2 bits;
-  - half counts;
-  - test songs' home rate (0.6 s, with a width of one octave);
-  - a 5% grid tolerance, and beat levels of 1, 2, 3, 4, 6 and 8 tatums.
+- **The listener's constants, never fitted** (JOB_B_constants):
+  - **sourced:** σ₀ = 0.035 cycle and the beat's 5% grid, both from the Weber fraction for intervals;
+  - **derived:** a pointer of 2 bits (log₂ of four slots) and a smallest figure of 3 notes (the fewest with a shape);
+  - **named:** h = 0.25 octave, the width of a length kind (discrimination, 0.05 octave, is its floor, and the number of kinds depends on h); λ = ½, the pull toward a kind; half counts;
+  - a quarter-beat grid for misses, and beat levels of 1, 2, 3, 4, 6 and 8 tatums.
 - **From test songs:** 20 cents and K₀.
 
 ## Every quantity on JOB_B's eight made-up lines (`run_all.sh`; `pipeline.py` reads them from seconds and cents, cut into the written lines)
 | Quantity | Value |
 |---|---|
 | Spans; counted unit | 4, 4, 8, 4, 4: two kinds, so the held note |
-| σ; a note 0.1 beat late | 0.02 (on the grid); z = 5.0 |
+| σ; a note 0.1 beat late | 0.035 (the floor: on the grid); z = 2.9 |
 | Kinds of length; frame | 1 and 2 beats; 7 pitch classes found from cents, every step recovered |
 | Long-last-note sign, from stanza 1 | w⁺ +2.42, w⁻ −1.14; chance of an end at line 5's long note 0.86 |
 | Ends; stanzas | long note (lines 1–3, 5–7), silence (4, 8); (0, 15), (16, 31) |
@@ -49,7 +45,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 
 **Two more made-up songs:**
 - **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.81 (1.88 before the return was a sign; reversed, one of its lines now ends by a return).
-- **Song 3** (JOB_B_third_song): its timing sways, and the same late note weighs 2.2 after sway against 5.0 after steadiness.
+- **Song 3** (JOB_B_third_song): its timing sways, and the same late note weighs 2.2 after sway against 2.9 after steadiness.
 
 The same songs sung in seven equal steps cost more to the ear, while every rhythmic quantity is unchanged. What each quantity would have the engine check on a draft is in JOB_B_second_song.
 
@@ -61,4 +57,4 @@ The same songs sung in seven equal steps cost more to the ear, while every rhyth
 **A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, two things are still told: the sound (seconds and cents) and, so far, where the lines are cut.
 
 ## Understanding, or a description of what songs do? (rule 18)
-Each quantity follows from a listener stated before any song: few slots, limited attention, finite memory, and a need to commit before it is sure. Its constants are from the literature or named, and none was read off a song. So it says what any notes would cost to hear, including notes nobody has written. It predicts what no description of songs needs, such as the arrow, or that the same lateness weighs twice as much after steadiness. But it understands *hearing* music, not yet music's worth. It says how a song is cut, held, placed and understood again, not why being held that way should move anyone.
+Each quantity follows from a listener stated before any song: few slots, limited attention, finite memory, and a need to commit before it is sure. Its constants are from the literature or named, and none was read off a song. So it says what any notes would cost to hear, including notes nobody has written. It predicts what no description of songs needs, such as the arrow, or that the same lateness weighs more after steadiness than after sway. But it understands *hearing* music, not yet music's worth. It says how a song is cut, held, placed and understood again, not why being held that way should move anyone.

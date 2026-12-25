@@ -4,7 +4,7 @@
    cuts after notes [8, 24, 48, 56, 60, 64]; on formulas' 4-note bar lines (BUILD_3): 6/6
 ######## formulas' BUILD song
 class: median note 1; %H = 0%  passing runs [64.0]  dP = 0.00  spans [] -> span kinds [0] -> unit = span
-attention: rms miss 0.020; largest weighted miss z = 0.0 at note 64 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 64 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
 kinds of length (modes at h = 0.25 octave): 1: centres [1.0]
 sign (long last note), learned from stanza 1 (6 lines): on 0/6 ends, 0/58 others; w+ = +0.00, w- = +0.00; chance of an end at a later long note 0.09
   line 1: certain at 11.0 by return   open 11.0 beats

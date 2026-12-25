@@ -3,7 +3,7 @@ Song 1 = JOB_B's eight lines; song 2 = JOB_B_second_song. Nothing fitted; consta
 (sigma0 = 0.02 cycle; ear's blur for lengths h = 0.25 octave, told; pointer 2 bits; height 3 bits; half counts; no threshold for the unit: the kinds test). Made-up songs only."""
 import math, statistics as st
 from open_load import song as song1, load, reverse, lines_of
-SIG0, PTR, HGT, KF = 0.02, 2, 3, 3
+SIG0, PTR, HGT, KF = 0.035, 2, 3, 3   # SIG0 from a 5% interval Weber fraction, one interval: 0.05/sqrt(2); PTR = log2(4 slots)
 H_EAR = 0.25                      # the ear's blur for lengths, in octaves: TOLD (named; to be taken from the literature)
 def kinds(v, h=H_EAR):
     """kinds = the peaks of the heard spread (Maye, Werker and Gerken: modes), each value blurred by h in log2.
