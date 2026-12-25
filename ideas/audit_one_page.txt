@@ -1,1 +1,1 @@
-ONE_PAGE audit: 24 of 24 quoted numbers found in the outputs
+ONE_PAGE audit: 31 of 31 quoted numbers found in the outputs
