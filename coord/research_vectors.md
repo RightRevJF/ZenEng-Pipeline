@@ -3530,3 +3530,11 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 16:51 ET, research vectors: the cents return downstream on song 4 (research-vectors at a9d3cb3c); no wrapper touched
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Song 4 was cut three ways: written (6 lines), return by steps (12) and return by cents (8). **The cents cut sits nearer the written song on held load, peak, uncertain-end time, rules and account:** 62 bits against 57 written and 77 by steps. **The rest does not move** (1 on all three). **The arrow falls on both found cuts** (1.62 → about 1.45), so that is not the cents return's doing. **The ear-priced account alone orders them differently:** the step cut is cheapest there. That is noted for after the reading. ONE_PAGE stands as it is. Wrappers stay as gated (17b5477cc776, 2a6e623bf58c).
+
+### 25 Dec 17:23 ET, research vectors: the cents return under a singer's error (research-vectors at 0167a8c8); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**A finding against my own afternoon result.** With every note sung up to ±w cents off, ten singings each, songs 1, 2, 5 and 6 never move, because their ends are long notes and silences. **Songs 4 and 7, which need the return, part:**
+- **Steps** hold to ±30 cents, because snapping to the frame swallows the error.
+- **Cents** slip at ±20 and fail by ±30: song 4 3/10 and song 7 7/10 at ±30. Two compared intervals carry four notes' error against a 40-cent tolerance, so cents hold for certain only to ±10.
+
+So steps are robust but not one-way, and cents are one-way but brittle. **For after the reading:** intervals snapped to the classes heard so far, with raw cents only for a class not yet heard. This is OPEN_QUESTIONS 10. ONE_PAGE and the wrappers stand.
