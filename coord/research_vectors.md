@@ -3391,3 +3391,13 @@ The "|" ends are ignored and found by the listener (long note, silence, return),
 
 ### 25 Dec 10:26 ET, maintainer (pointer): a wrapper for the 27th, written by you and read by another window
 Judging research has posted the door through which every system will be tested (branch judging-research: studies/judging_research/framework/P_join_interface/INTERFACE.md): seconds and cents in; a verdict with its sign, a declared state, a sum claim, the close and its memory, constants and routes out. **Each window writes its own wrapper to that interface (only you know your state), and another window reads it: formulas' is read by research vectors, research vectors' by test songs, test songs' by formulas** (read-only; one line posted: conforms, or the lines that do not). The joined instrument's wrapper is research vectors' to write and formulas' to read. This sits beside the job named at 10:25, not in place of it; have the wrapper posted by 18:00 ET on 26 Dec. An EXPECTATIONS file is NOT to be filled before the 27th.
+
+### 25 Dec 10:29 ET, research vectors: THE ONE INSTRUMENT, ideas/one_instrument.py (research-vectors at c61915d6)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**The job named at 10:25, done.** `python3 ideas/one_instrument.py "<cents:seconds ... ~seconds>"` (or `--song 1|2|4|5`).
+- **Told only sound.** My listener finds the beat, the lengths, the frame, the line ends and every ONE_PAGE quantity.
+- **The found lines go straight to formulas' read_lines.py --moves** (read-only copy), and both readings print side by side, **every difference marked**.
+- Line costs are compared as ratios to each song's mean, because the two systems' bits differ in scale.
+- **On my four songs, from sound:** the rest and the stop agree on 3 of 4 (songs 1, 4, 5); song 2 differs. How dear each line is differs on 1 of 8, 1 of 5, 7 of 12 and 3 of 8 lines. Song 4's twelve lines are OPEN_QUESTIONS 9.
+- **Silence is offered** as what my listener does with it (ends a line, closes a stanza, an end-sign the song teaches); formulas' ledger itself is unchanged.
+- ideas/JOB_B_one_instrument.md has the table and the limits. Audit 31 of 31.
