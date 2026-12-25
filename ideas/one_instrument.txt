@@ -6,9 +6,9 @@ HANDED       to formulas' read_lines.py --moves: 5 6 4:2 | 4 5 3:2 | 3 4 2:2 | 3
 SIDE BY SIDE                                  research vectors     formulas
   the rest (taught before the last note)       2                    2   same
   the tune stops on its rest                   off                  off   same
-  bits a second over the tune (own bits)       2.81                 3.59
-  account / Paid, in each system's own bits    45                   57.48
-  held / held at the end (own units)           27.0 slot-s          43.04 bits
+  bits a second over the tune (own bits)       2.81                 3.57
+  account / Paid, in each system's own bits    45                   57.09
+  held / held at the end (own units)           27.0 slot-s          67.04 bits
   arrow / nest                                 arrow 1.52           nest 2 deep
   the ear, bits a note against the rest (from cents) 4.44                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
@@ -34,15 +34,15 @@ HANDED       to formulas' read_lines.py --moves: 3:0.5 4:0.5 5:0.5 4 2:2 | 4:0.5
 SIDE BY SIDE                                  research vectors     formulas
   the rest (taught before the last note)       1                    2   DIFFER
   the tune stops on its rest                   on                   off   DIFFER
-  bits a second over the tune (own bits)       5.16                 8.73
-  account / Paid, in each system's own bits    71                   120.01
-  held / held at the end (own units)           22.0 slot-s          130.98 bits
+  bits a second over the tune (own bits)       5.16                 8.71
+  account / Paid, in each system's own bits    71                   119.79
+  held / held at the end (own units)           22.0 slot-s          130.96 bits
   arrow / nest                                 arrow 1.56           nest 0 deep
   the ear, bits a note against the rest (from cents) 4.20                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
-    line  1:   1.33     1.20
+    line  1:   1.33     1.21
     line  2:   0.44     0.24   DIFFER (one dearer than the other by half again)
-    line  3:   1.19     1.20
+    line  3:   1.19     1.19
     line  4:   1.33     1.45
     line  5:   0.72     0.91
   lines where the two differ in how dear they are: 1 of 5
@@ -59,22 +59,22 @@ HANDED       to formulas' read_lines.py --moves: 2 3 4 | 3 4 5 4:2 | 6 5 4 | 5 4
 SIDE BY SIDE                                  research vectors     formulas
   the rest (taught before the last note)       1                    1   same
   the tune stops on its rest                   off                  off   same
-  bits a second over the tune (own bits)       2.96                 4.09
-  account / Paid, in each system's own bits    77                   106.44
+  bits a second over the tune (own bits)       2.96                 4.08
+  account / Paid, in each system's own bits    77                   105.99
   held / held at the end (own units)           55.0 slot-s          112.04 bits
   arrow / nest                                 arrow 1.45           nest 3 deep
   the ear, bits a note against the rest (from cents) 3.63                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.81     1.66
-    line  2:   0.97     1.63   DIFFER (one dearer than the other by half again)
+    line  2:   0.97     1.61   DIFFER (one dearer than the other by half again)
     line  3:   1.81     0.71   DIFFER (one dearer than the other by half again)
     line  4:   0.97     1.89   DIFFER (one dearer than the other by half again)
-    line  5:   1.00     0.80
-    line  6:   0.43     0.11   DIFFER (one dearer than the other by half again)
+    line  5:   1.00     0.81
+    line  6:   0.43     0.12   DIFFER (one dearer than the other by half again)
     line  7:   1.00     0.94
     line  8:   0.97     2.05   DIFFER (one dearer than the other by half again)
     line  9:   1.00     0.85
-    line 10:   0.60     0.34   DIFFER (one dearer than the other by half again)
+    line 10:   0.60     0.35   DIFFER (one dearer than the other by half again)
     line 11:   1.00     0.85
     line 12:   0.43     0.16   DIFFER (one dearer than the other by half again)
   lines where the two differ in how dear they are: 7 of 12
@@ -91,20 +91,20 @@ HANDED       to formulas' read_lines.py --moves: 3 4 5:2 | 4 5 3:2 | 5 6 4:2 | 3
 SIDE BY SIDE                                  research vectors     formulas
   the rest (taught before the last note)       1                    1   same
   the tune stops on its rest                   on                   on   same
-  bits a second over the tune (own bits)       3.75                 4.97
-  account / Paid, in each system's own bits    60                   79.56
+  bits a second over the tune (own bits)       3.75                 4.95
+  account / Paid, in each system's own bits    60                   79.26
   held / held at the end (own units)           30.0 slot-s          99.02 bits
   arrow / nest                                 arrow 1.23           nest 0 deep
   the ear, bits a note against the rest (from cents) 3.72                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.20     1.09
-    line  2:   1.07     1.51
-    line  3:   0.67     0.50
-    line  4:   1.20     0.50   DIFFER (one dearer than the other by half again)
-    line  5:   1.07     1.59
-    line  6:   1.07     1.63   DIFFER (one dearer than the other by half again)
-    line  7:   0.67     0.58
-    line  8:   1.07     0.58   DIFFER (one dearer than the other by half again)
+    line  2:   1.07     1.49
+    line  3:   0.67     0.51
+    line  4:   1.20     0.51   DIFFER (one dearer than the other by half again)
+    line  5:   1.07     1.60
+    line  6:   1.07     1.64   DIFFER (one dearer than the other by half again)
+    line  7:   0.67     0.59
+    line  8:   1.07     0.59   DIFFER (one dearer than the other by half again)
   lines where the two differ in how dear they are: 3 of 8
 
 SILENCE OFFERED to formulas' ledger (what research vectors' listener does with each; their ledger is unchanged):
