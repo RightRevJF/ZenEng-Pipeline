@@ -37,4 +37,4 @@
 - **The account priced by the ear (65.6 of 94.1 bits):** `the_ear_check.txt`.
 
 ## Debate and older work
-debate/ (23 Dec, closed), variation/ and time_away/ (19 Dec), momentum/.
+In reports/research_vectors/: debate/ (23 Dec, closed), variation/ and time_away/ (19 Dec), momentum/.
