@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: fourteen idea pages, five builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: fourteen idea pages, six builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences.
 
@@ -26,6 +26,7 @@ The bar. The figures, their kinships under four changes, and their near-relative
 - **The notes** (pitch, start, length), **how many places the octave has, and the shape of the scale** (not its key).
 - **That sizes go in doublings,** and a list of bar lengths to try.
 - **Its own constants, none from any song:** four changes; room for four kinds at each size and four forms of a kind; "alike" means more notes the same than changed; 3 bits clear before it commits to a carving.
+- With two voices: which one is the tune.
 - It is told no key, no mode, no home note, no bar and no section names.
 
 ## Every quantity on the same eight made-up lines
@@ -71,11 +72,18 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 - At 32 bars no built tune is free of crossings, so "no crossing" cannot be a condition. A crossing has a price instead, about a bit, inside a larger reading: *misled*, the bits paid for votes that did not come true. The three songs were misled 4.83, 5.53 and 6.47 bits, and understood late in the same order.
 - On test songs' made-up song and scale, my listener and theirs now price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
 
+**A second voice (BUILD_6, by the writer's word of 25 Dec; `two_voices.py`).** The same listener, the same rule, no table of chords.
+- A voice under the tune is cheap when it can be said by a tie to the tune (the same bar under a change, at once or a bar later): 2.57 to 11.68 bits added to a tune of 31 to 35. A ground adds 16.71; a voice with nothing to do with the tune adds 37.18, as much as the tune.
+- One note that breaks the tie costs about 9 bits: more than a new figure in the tune.
+- Who leads is a number of bits with a sign (+16.29 when the under-voice answers a bar late; 0.00 when the voices move together). Played backwards it changes sign. This is the turning, now in the ledger.
+- One room holds a tune and a tied voice (58.3 bits against 54.3 for the tune alone), or a tune and a loop, and not two tunes of their own.
+- Not yet in it: how two pitches sound against each other, and a held note under moving ones.
+
 ## The one thing it most lacks
 
 **The size of the budget, more finely than an order of magnitude.** The form of the balance is settled (line 9). Its size must come from what is known of people, not from any song. Two open sources give it to an order (IDEA_the_rate): about 10 bits a second pass through a person, within a factor of two, in the task's own symbols. I take that as a ceiling and no finer mark, because my listener differs from a person in two ways that pull opposite ways. Against it my three small songs run at a tenth; test songs' made-up song runs at 5.8, and research vectors' second at 9. From inside the system I have only a mark for made-up tunes of one figure: about 2 bits a bar, at 16 bars and at 32.
 
-**Everything else unsettled is listed in OPEN_QUESTIONS.md** (fifteen items, no verdicts): among them whether readiness is charged always, what counts as alike, why four, whether "nothing in vain" is measurable as I defined it, and what the system is still told.
+**Everything else unsettled is listed in OPEN_QUESTIONS.md** (sixteen items, no verdicts): among them whether readiness is charged always, what counts as alike, why four, whether "nothing in vain" is measurable as I defined it, and what the system is still told.
 
 ## The writer's question: an understanding of music, or a description of what songs happen to do?
 

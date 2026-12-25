@@ -64,4 +64,6 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 
 `read_lines.py` and `JOIN_lines_and_lengths.md` (25 Dec): the instrument for tunes with lengths and silences whose line ends are given; the same figure moved along the scale as a fifth change (`--moves`); where a tune stops is judged against the rest taught before its last note. On research vectors' three made-up songs the two systems then agree on the rest. Runs: `lines_join_check.sh`.
 
-`OPEN_QUESTIONS.md` (25 Dec): fifteen things not settled, each with the page that works it, for the 27th. BUILD_4's section 4d prices a crossing and adds the reading *misled*.
+`OPEN_QUESTIONS.md` (25 Dec): sixteen things not settled, each with the page that works it, for the 27th. BUILD_4's section 4d prices a crossing and adds the reading *misled*.
+
+`BUILD_6_two_voices.md` and `two_voices.py` (25 Dec, by the writer's word: harmony): a second voice in the ledger. What a note under the tune costs (a tied voice adds 2.57 to 11.68 bits; a ground 16.71; an unrelated voice 37.18), what each voice foretells of the other and who leads (the turning, in bits), and what one room can hold (a tune and a tied voice, or a tune and a loop). Made-up two-voice tunes; no table of chords.
