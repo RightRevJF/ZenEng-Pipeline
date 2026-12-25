@@ -22,7 +22,7 @@ def fetch_formulas():
         if f.endswith(".py"):
             open(os.path.join(FM, os.path.basename(f)), "w").write(subprocess.run(["git", "-C", R, "show", f"origin/formulas:{f}"], capture_output=True, text=True, check=True).stdout)
 from the_beat_check import find_beat
-from the_frame_check import to_steps, in_cents, MAJOR
+from the_frame_check import to_steps, in_cents, MAJOR, height_c
 from the_return import cut_with_return
 from one_page_check import check, song1, song2, song4
 from online_signs import song5
@@ -71,6 +71,12 @@ def main():
     print(f"TOLD         sound only: {sum(len(l) for l, r in secs)} notes in cents and seconds")
     print(f"FOUND        beat {P:.3f} s ({tempo:.0f} bpm); {len(cl)} pitch classes; {len(lines)} lines, ended by {', '.join(sorted(set(why)))}")
     rv = grab(check, lines, "rv", tempo) + grab(ear, lines, "rv")
+    # the ear priced from cents, not from a major mapping: each note against the rest's own sung pitch (test songs' K0)
+    cents = [c for ln, r in beats for d, c in ln]; stp = [p for ln, r in lines for d, p in ln]
+    rr = int(re.search(r"rest taught before the last note = (\d+)", rv).group(1))
+    rc = st.mean(c for c, p in zip(cents, stp) if p == rr)
+    hs = [height_c(abs(c - rc) % 1200) for c in cents]
+    ear_c = sum(hs) / len(hs)
     # 4. hand the found lines to formulas' ledger
     fmt = lambda d: "%g" % d
     tune = " | ".join(" ".join(f"{p}" if d == 1 else f"{p}:{fmt(d)}" for d, p in ln) + (f" ~{fmt(r)}" if r else "") for ln, r in lines)
@@ -93,10 +99,11 @@ def main():
             ("bits a second over the tune (own bits)", g(r"whole song ([0-9.]+)", rv), g(r"THE BUDGET\s+([0-9.]+) bits a second", fm)),
             ("account / Paid, in each system's own bits", g(r"account: (\d+) bits", rv), g(r"Paid ([0-9.]+)", fm)),
             ("held / held at the end (own units)", g(r"held ([0-9.]+) slot-s", rv) + " slot-s", g(r"at the end ([0-9.]+) bits", fm) + " bits"),
-            ("arrow / nest", "arrow " + g(r"forwards = ([0-9.]+)", rv), "nest " + g(r"THE NEST\s+(\d+) deep", fm) + " deep")]
+            ("arrow / nest", "arrow " + g(r"forwards = ([0-9.]+)", rv), "nest " + g(r"THE NEST\s+(\d+) deep", fm) + " deep"),
+            ("the ear, bits a note against the rest (from cents)", f"{ear_c:.2f}", "(not in its ledger)")]
     print("\nSIDE BY SIDE                                  research vectors     formulas")
     for name, x, y in rows:
-        same = "" if name.startswith(("account", "held", "arrow", "bits a second")) else ("   same" if x == y else "   DIFFER")
+        same = "" if name.startswith(("account", "held", "arrow", "bits a second", "the ear")) else ("   same" if x == y else "   DIFFER")
         print(f"  {name:44s} {x:20s} {y}{same}")
     print("  by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):")
     mx, my_ = (st.mean(my_bps) if my_bps else 1), (st.mean(fm_bps) if fm_bps else 1); nd = 0

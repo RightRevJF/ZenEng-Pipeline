@@ -25,5 +25,5 @@
 
 **Limits, plainly:**
 - **Steps are counted from the lowest pitch class found,** so step numbers differ from the written ones by a shift: song 1's rest 2 is written pitch 3.
-- **In this command the ear's price comes from the found steps** on a major mapping. The cost from cents is in `the_frame_check.py`.
+- **The ear is now priced from cents inside the command** (25 Dec 10:45): each note against the rest's own sung pitch, by test songs' K₀. It gives 4.44 bits a note on song 1, against 4.54 in `the_frame_check.py`; the gap comes from the command rounding sung pitches to whole cents, which moves a few intervals across the 20-cent tolerance. Songs 2, 4 and 5 give 4.20, 3.63 and 3.72.
 - **Made-up songs only,** until the order of the 27th says otherwise.

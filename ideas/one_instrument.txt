@@ -10,6 +10,7 @@ SIDE BY SIDE                                  research vectors     formulas
   account / Paid, in each system's own bits    45                   57.48
   held / held at the end (own units)           27.0 slot-s          43.04 bits
   arrow / nest                                 arrow 1.52           nest 2 deep
+  the ear, bits a note against the rest (from cents) 4.44                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.60     1.59
     line  2:   0.89     0.62
@@ -37,6 +38,7 @@ SIDE BY SIDE                                  research vectors     formulas
   account / Paid, in each system's own bits    71                   120.01
   held / held at the end (own units)           22.0 slot-s          130.98 bits
   arrow / nest                                 arrow 1.56           nest 0 deep
+  the ear, bits a note against the rest (from cents) 4.20                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.33     1.20
     line  2:   0.44     0.24   DIFFER (one dearer than the other by half again)
@@ -61,6 +63,7 @@ SIDE BY SIDE                                  research vectors     formulas
   account / Paid, in each system's own bits    77                   106.44
   held / held at the end (own units)           55.0 slot-s          112.04 bits
   arrow / nest                                 arrow 1.45           nest 3 deep
+  the ear, bits a note against the rest (from cents) 3.63                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.81     1.66
     line  2:   0.97     1.63   DIFFER (one dearer than the other by half again)
@@ -92,6 +95,7 @@ SIDE BY SIDE                                  research vectors     formulas
   account / Paid, in each system's own bits    60                   79.56
   held / held at the end (own units)           30.0 slot-s          99.02 bits
   arrow / nest                                 arrow 1.23           nest 0 deep
+  the ear, bits a note against the rest (from cents) 3.72                 (not in its ledger)
   by line, bits a second, each over its own song's mean (the bits differ in scale; the ratios do not):
     line  1:   1.20     1.09
     line  2:   1.07     1.51
