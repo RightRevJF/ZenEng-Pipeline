@@ -295,3 +295,24 @@ What it shows, said plainly and without a verdict:
 - **No rescue is made.** Whether greatness should be read through F, through S₁ at rest, or through S₁ without the price of an event's name is for the 27th. It goes on OPEN_QUESTIONS as item 15.
 
 What it would have the engine do, as a direction only: prefer lines whose news survives a passing. Each line should carry its news within the first four tokens it needs, where the slots can hold it, and not in a fifth that is sung back as a guess.
+
+## 17. The three readings of greatness through the chain, side by side (chain_readings_check.py, 25 Dec; OPEN_QUESTIONS 15)
+
+These are the three readings named in OPEN_QUESTIONS 15. They are read on the made-up songs of §16, with no verdict and no choice between them.
+
+| Made-up song (lines of 8 unless said) | F | S₁ at rest (exact code) | S₁ without the name's price (RANGE = 1) | The same, at rest |
+|---|---|---|---|---|
+| JOB_B song | 0.906 | 67.2 | 49.0 | 39.0 |
+| The sequence | 0.875 | 62.3 | 34.2 | 34.1 |
+| Four events only | 0.844 | 60.8 | 40.3 | 42.0 |
+| Loop | **1.000** | 29.9 | 11.1 | 11.1 |
+| Noise | 0.500 | **154.0** | **96.8** | **78.8** |
+| JOB_B song, lines of 4 | 1.000 | 66.1 | 23.8 | 23.8 |
+
+What it shows, without a verdict:
+
+- **No reading tried here puts a song first.** F alone puts the loop first. Both S₁ readings put noise first, even with the price of an event's name taken out.
+- **The cause is plain in the code.** The exact-code learner that S₁ uses stores every line it hears whole, at once, with no limit. A line never heard before is "taught" just by being new, and noise is all new lines.
+- **The chain's own hearing does not store that way.** It holds four tokens a line. So the two halves of Timeless still rest on two learners, and §16's slot-bound S₁ joined them only at hearing, not at singing back.
+- **For the 27th:** whether the listener's store of whole lines should be limited at all, and by what, is the question under OPEN_QUESTIONS 5 and 15. The answer is not chosen here.
+- **One more reading was tried and dropped, unrecorded as a candidate.** Fidelity times S₁ without the name was computed while writing this section, outside the three planned readings. It also put noise first. It is named here so that it cannot be brought back later as if it were new.

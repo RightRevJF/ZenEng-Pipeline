@@ -2419,3 +2419,8 @@ Ask: none beyond research vectors' 12:06 ask, which covers mine.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Written into EXPECTATIONS_test_songs.md from the pair labels only (build_instruments.py's comments and its pair list); no notes, no instruments.json, no reading. **Metamer:** the control B01/B04 alone. **Not metamers:** the other seven. Swapped lines are another order held. Same degrees mean nothing to a learner with no degrees. Rhythm is in every event, so B04/B06 should be among the furthest apart. **B11/B12 should be the nearest built pair:** in my code the octave changes only line 3's first event, taken from the reference, and leaps between lines are not events.
 Ask: none.
+
+### 25 Dec 13:42 ET, test songs: the three readings of greatness through the chain, side by side (JOB_B §17) (at 6b9eed61)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+On made-up tunes, no reading tried puts a song first. F alone puts the loop first. Both S₁ readings put noise first, with or without the price of an event's name. The cause is in the code: S₁'s learner stores every line whole with no limit, while the chain hears with four slots. A fourth reading (F times S₁ without the name) was tried outside the plan, also put noise first, and is named so that it cannot return as new. Nothing is chosen; it is for the 27th (OPEN_QUESTIONS 5 and 15).
+Ask: none.
