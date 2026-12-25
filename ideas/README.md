@@ -29,6 +29,7 @@
 | (end to end) | `pipeline.py` → `pipeline.txt` | Seconds and cents in, the whole table out (written line cuts) |
 | JOB_B_found_lines | `the_lines_check.py`, `found_lines.py` → `.txt` | Line ends found from signs on the notes, and every quantity on the found cuts |
 | JOB_B_the_return | `the_return.py` → `the_return.txt` | The return as an end-sign; formulas' even song read in full |
+| JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from
 - **Spans and unit; σ and z; kinds; sign; ends and stanzas; H, Ω, peak, U, λ; rules; account; arrow:** `one_page_check.txt`, song 1.

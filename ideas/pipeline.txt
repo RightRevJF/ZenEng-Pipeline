@@ -40,7 +40,7 @@ sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others;
 open load (tempo 120): held 27.0 slot-s, mean 1.69, peak 2, uncertain-end time 1.0 s; stanzas [(0.0, 15.0), (16.0, 31.0)]
 doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
-rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes)
+rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
 arrow: held backwards / forwards = 1.52
    song 1 as sound at 120 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
@@ -61,7 +61,7 @@ sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others;
 open load (tempo 180): held 18.0 slot-s, mean 1.69, peak 2, uncertain-end time 0.7 s; stanzas [(0.0, 15.0), (16.0, 31.0)]
 doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
-rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes)
+rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
 arrow: held backwards / forwards = 1.52
    song 1 as sound at 180 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
@@ -81,7 +81,7 @@ open load (tempo 120): held 22.0 slot-s, mean 1.60, peak 2, uncertain-end time 0
 doorway: open when the stanza (0.0, 12.0) closes = 0
 doorway: open when the stanza (12.0, 16.0) closes = 0
 doorway: open when the stanza (18.0, 25.5) closes = 0
-rules per line ['3', '1+e', '1', '4', '4', '1']; total 14 (literal 27 notes)
+rules per line ['3', '1+e', '1', '4', '4', '1']; total 14 (literal 27 notes); lines read by inner figures: []
 account: 71 bits against 81 literal; first re-telling at note 7
 arrow: held backwards / forwards = 1.81
    song 2 as sound at 120 bpm, the ear: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits

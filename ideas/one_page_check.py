@@ -3,7 +3,7 @@ Song 1 = JOB_B's eight lines; song 2 = JOB_B_second_song. Nothing fitted; consta
 (sigma0 = 0.02 cycle; ear's blur for lengths h = 0.25 octave, told; pointer 2 bits; height 3 bits; half counts; no threshold for the unit: the kinds test). Made-up songs only."""
 import math, statistics as st
 from open_load import song as song1, load, reverse, lines_of
-SIG0, PTR, HGT = 0.02, 2, 3
+SIG0, PTR, HGT, KF = 0.02, 2, 3, 3
 H_EAR = 0.25                      # the ear's blur for lengths, in octaves: TOLD (named; to be taken from the literature)
 def kinds(v, h=H_EAR):
     """kinds = the peaks of the heard spread (Maye, Werker and Gerken: modes), each value blurred by h in log2.
@@ -63,18 +63,38 @@ def check(song, name, tempo=120.0):
     for a, c in stz:
         lam = sum(1 for s, e2, cc, cue, cl in o if s < c < cc)
         print(f"doorway: open when the stanza ({a}, {c}) closes = {lam}")
-    seen, cost, acc, red, t = [], [], 0, [], 0
+    seen, cost, acc, red, t, inner_used = [], [], 0, [], 0, []
+    flat = [(round(q(d), 3), p) for ln, r in L for _, d, p in ln]              # the stream heard, lengths as kinds
+    fshape = lambda seg: (tuple(b[1] - a[1] for a, b in zip(seg, seg[1:])), tuple(x[0] for x in seg))
+    def inner(ln, t0):
+        """the nest inside a line, from found figures: cut the line into segments; a segment of at least KF notes whose
+        shape (steps and length kinds, at any height) was heard before costs one rule (pointer + height, 5 bits); any
+        other segment costs its runs (3 bits a note). Least bits by dynamic programming. Returns (rules, bits)."""
+        n = len(ln); seg = flat[t0:t0 + n]; INF = (10**9, 10**9); D = [INF] * (n + 1); D[0] = (0, 0)
+        for j in range(1, n + 1):
+            for i in range(j):
+                part = seg[i:j]; heard = flat[:t0 + i]
+                old = j - i >= KF and any(fshape(heard[a:a + j - i]) == fshape(part) for a in range(len(heard) - (j - i) + 1))
+                bits, rules = (PTR + HGT, 1) if old else (3 * (j - i), nruns(tuple(b[1] - a[1] for a, b in zip(part, part[1:]))))
+                cand = (D[i][0] + bits, D[i][1] + rules)                    # D[j] = (bits, rules), least bits first
+                if cand < D[j]: D[j] = cand
+        return D[n][1], D[n][0]
     for ln, rr in L:
         sh = steps(ln) + tuple(round(q(x[1]), 3) for x in ln)                 # steps and lengths (as kinds) together
         best = min([kdiff(sh, q) for q in seen] or [99])
         if best == 0: cost.append(1.0); b = PTR + HGT
         elif best == 1: cost.append(2.0); b = PTR + HGT + HGT
-        else: cost.append(float(nruns(steps(ln)))); b = 3 * len(ln)
+        else:                                                                   # a new line: its own runs, or inner figures heard before
+            rr_, bb_ = inner(ln, t)
+            if bb_ < 3 * len(ln):
+                cost.append(float(rr_)); b = bb_; inner_used.append(len(cost))
+                if not red: red.append((t + KF, 3 * len(ln) - bb_))                  # an inner figure re-told: adopted once it has sounded
+            else: cost.append(float(nruns(steps(ln)))); b = 3 * len(ln)
         if best <= 1 and not red: red.append((t + 2, 3*len(ln) - b if len(ln) > 2 else 0))
         acc += b; t += len(ln); seen.append(sh)
     lab = ["1+e" if c == 1.0 and i and min(kdiff(steps(L[i][0]) + tuple(round(q(x[1]), 3) for x in L[i][0]), qq) for qq in
            [steps(x[0]) + tuple(round(q(y[1]), 3) for y in x[0]) for x in L[:i]]) == 0 else f"{c:g}" for i, c in enumerate(cost)]
-    print(f"rules per line {lab}; total {sum(cost):g} (literal {len(notes)} notes)")
+    print(f"rules per line {lab}; total {sum(cost):g} (literal {len(notes)} notes); lines read by inner figures: {inner_used}")
     print(f"account: {acc} bits against {3*len(notes)} literal; first re-telling at note {red[0][0] if red else '-'}")
     rs, _ = reverse(song); hb = load(rs, tempo)[2]
     print(f"arrow: held backwards / forwards = {hb/H:.2f}")

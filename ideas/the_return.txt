@@ -15,6 +15,6 @@ sign (long last note), learned from stanza 1 (6 lines): on 0/6 ends, 0/58 others
   line 6: certain at 64.0 by held on  open 4.0 beats
 open load (tempo 120): held 71.5 slot-s, mean 2.23, peak 3, uncertain-end time 7.5 s; stanzas [(0.0, 64.0)]
 doorway: open when the stanza (0.0, 64.0) closes = 0
-rules per line ['7', '13', '21', '1+e', '3', '1+e']; total 46 (literal 64 notes)
-account: 166 bits against 192 literal; first re-telling at note 50
+rules per line ['7', '4', '2', '1+e', '1', '1+e']; total 16 (literal 64 notes); lines read by inner figures: [2, 3, 5]
+account: 71 bits against 192 literal; first re-telling at note 11
 arrow: held backwards / forwards = 1.43
