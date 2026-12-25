@@ -87,3 +87,29 @@ def p_stay(notes, h0=0.0125, beta=0.27, star=1.25):
     p=1.0
     for x in notes: p*=1-min(1,h0*_m.exp(beta*(x-star)**2))
     return p
+
+# ---- 25 Dec: the learner given place. A first-order chain over tokens: a token that has followed the previous token before
+# costs log2(successors of previous + 1); otherwise that plus the token's own log2 cost. Successors are learned after each line.
+from collections import defaultdict as _dd
+def cost_place(line, E, C, succ, prev_tok):
+    E=set(E); i=0; c=0.0; toks=[]; p=prev_tok
+    while i<len(line):
+        best=None
+        for ch in C:
+            if len(ch)>=2 and line.startswith(ch,i) and (best is None or len(ch)>len(best)): best=ch
+        if best: tok=best; own=_m.log2(len(C)+len(E)+1); i+=len(best)
+        else:
+            tok=line[i]; own=_m.log2(len(E)+1) + (0 if tok in E else _m.log2(RANGE)); E.add(tok); i+=1
+        s=succ.get(p,set()); k=_m.log2(len(s)+1)
+        c+= k if tok in s else k+own
+        toks.append(tok); p=tok
+    return c, toks
+def run_place(lines):
+    E=set(); C=set(); prev=[]; succ=_dd(set); p=None; costs=[]
+    for x in lines:
+        c,toks=cost_place(x,E,C,succ,p); costs.append(c)
+        q=p
+        for t in toks: succ[q].add(t); q=t
+        p=toks[-1] if toks else p
+        learn(x,prev,E,C); prev.append(x)
+    return costs
