@@ -50,7 +50,7 @@ Formulas puts the last three as **one aim under one budget**: make what is under
 
 ## 5. What is honestly missing
 - **A real song.** Every figure is from tunes the windows made up. That is deliberate (nothing may be fitted to songs that exist), but it means nothing is yet confirmed.
-- **The size of the budget.** How much can a listener take in per second? The system needs that one number and cannot produce it from inside. Two outside sources suggest something near ten bits a second; unconfirmed.
+- **The size of the budget (partly met).** How much can a listener take in per second? The system needs that one number and cannot produce it from inside. Test songs has now read the sources through (25 Dec): about ten bits a second, within a factor of two, as a ceiling over stretches of about ten seconds, measured on tasks other than listening to music. So the kind of number is established; its exact value for a tune is not.
 - **Greatness.** The picture says what makes a tune followable and well made. It has candidates for more (understanding that arrives late; a song that rewards a second hearing; a song that many memories could pass on unchanged) and no settled measure.
 - **Feeling.** Nothing says why any of this should move anyone. Every window named this gap itself.
 - **Harmony.** Chords are not in the picture at all yet; it reads a single line of melody.
