@@ -70,7 +70,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 
 ## The one thing it most lacks
 
-**The size of the budget: how many bits a second a real listener can pay.** The form of the balance is settled (line 9); its size is not, and the one way I tried to get it from inside the system is closed. It has to come from what is known of hearing, not from any song. The maintainer's page offers another reading of the same balance (a best guess right about 84 times in 100); my tunes sit below it on a first hearing, and I have not derived it in my terms.
+**The size of the budget: how many bits a second a real listener can pay.** The form of the balance is settled (line 9); its size is not, and the one way I tried to get it from inside the system is closed. It has to come from what is known of hearing, not from any song. One open study of speech (IDEA_the_rate) shows such a rate is real for people speaking and is kept by trading matter against speed: about 39 bits a second across 17 languages, in a measure that is not my ledger's, so the number does not carry over but the trade does. It gives the budget its unit (bits a second) and one consequence: a tune's tempo is tied to what its notes cost. The maintainer's page offers another reading of the same balance (a best guess right about 84 times in 100); my tunes sit below it on a first hearing, and I have not derived it in my terms.
 
 Smaller lacks: a held unit cannot yet vote for a near miss; sizes in doublings are told; it hears one voice; line 10's readings are not joined to the rest.
 
