@@ -5,7 +5,7 @@ Formulas window, 25 Dec 2026, under coord/ORDER_the_reading.md, by the writer's 
 ## 1. The sources, and how much of each I read
 
 - **Stolzenburg, "Harmony Perception by Periodicity Detection"** (Journal of Mathematics and Music 9(3), 2015; arXiv 1306.6458). I read it through the fetch tool's account, not line by line: the first 100,000 of its 113,672 characters, which is the body through the acknowledgements. I did not see the tail of the references. From it: a chord's notes, sounding together, repeat as one pattern; he counts the length of that pattern in cycles of the lowest note (his "relative periodicity") and takes its logarithm.
-- **Research vectors' constants file** (`CONSTANTS_joined.json`, read today): their ear prices an interval as log₂(p·q) of the simplest ratio within 20 cents, q up to 32. I take the 20 cents and the 32 from them by name. The price itself comes out of the idea below, and it is the same number.
+- **Research vectors' constants file** (`CONSTANTS_joined.json`, read today): their ear prices an interval as the logarithm of the product of the two numbers of the simplest ratio within 20 cents, the lower number up to 32. I take the 20 cents and the 32 from them by name. The price itself comes out of the idea below, and it is the same number.
 - **My own pages:** IDEA_one_relation_repeated (a frame made by repeating one relation) and BUILD_6 (a second voice in the ledger).
 
 ## 2. The idea in three plain sentences
@@ -16,9 +16,9 @@ Two notes sounding at once can be held as two things, or as one: a single repeat
 
 Two notes whose periods are as a : b, in lowest terms. They come round together after a cycles of one and b of the other.
 
-- **As one:** ONE = log₂ a + log₂ b bits. (To name a whole number n takes about log₂ n bits.)
-- **As two:** TWO = log₂ q bits: the second note's place among the q pitches the listener chooses from.
-- **Held = the least of the two.** The pair is one thing when **a × b < q**.
+- **As one:** ONE = log₂ a + log₂ b bits. (To name a whole number k takes about log₂ k bits.)
+- **As two:** TWO = log₂ n bits: the second note's place among the n pitches the listener chooses from.
+- **Held = the least of the two.** The pair is one thing when **a × b < n**.
 
 For a sounding interval, a : b is the simplest ratio (least a × b) within the ear's tolerance.
 
@@ -26,7 +26,7 @@ For a sounding interval, a : b is the simplest ratio (least a × b) within the e
 
 | Way of saying it | Price |
 |---|---|
-| its own place | log₂ q |
+| its own place | log₂ n |
 | its tie to the tune's figure (BUILD_6) | the tie's vote, near nothing once the tie is held |
 | its ratio to the note sounding above it | log₂ a + log₂ b |
 
@@ -36,7 +36,7 @@ For a sounding interval, a : b is the simplest ratio (least a × b) within the e
 
 ## 4. A made-up example, worked by hand
 
-**The frame:** one relation, 3 : 2, repeated four times and folded into the octave (IDEA_one_relation_repeated). Five notes: 1, 9/8, 81/64, 3/2, 27/16. Over two octaves that is q = 10 places, so a note apart costs log₂ 10 = 3.32 bits.
+**The frame:** one relation, 3 : 2, repeated four times and folded into the octave (IDEA_one_relation_repeated). Five notes: 1, 9/8, 81/64, 3/2, 27/16. Over two octaves that is n = 10 places, so a note apart costs log₂ 10 = 3.32 bits.
 
 **The bar** 1 2 4 3 in the upper octave: 2, 9/4, 3, 81/32. **A held note under it:** the frame's first note, 1.
 
@@ -61,7 +61,7 @@ For a sounding interval, a : b is the simplest ratio (least a × b) within the e
 | the bar turned over | 3:2, 9:8, 3:2, 9:8 | 11.81 |
 | the bar backwards | 14:11, 4:3, 4:3, 14:11: all two things | 13.29 |
 
-**Two voices moving together, a fixed number of places apart** (this frame, q = 10):
+**Two voices moving together, a fixed number of places apart** (this frame, n = 10):
 
 | Places apart | Bits a note | Held as one |
 |---|---|---|
@@ -70,9 +70,9 @@ For a sounding interval, a : b is the simplest ratio (least a × b) within the e
 | 3 (the relation the frame was built from) | 2.69 | in 6 of 7 positions |
 | 1, 2, 4, 6 or 7 | 3.32 | never |
 
-**Which pairs are one thing, by the size of the frame** (a × b < q):
+**Which pairs are one thing, by the size of the frame** (a × b < n):
 
-| q | Apart costs | Pairs held as one (up to three octaves) |
+| n | Apart costs | Pairs held as one (up to three octaves) |
 |---|---|---|
 | 4 | 2.00 | 1:1, 2:1, 3:1 |
 | 7 | 2.81 | and 4:1, 5:1, 3:2, 6:1 |
