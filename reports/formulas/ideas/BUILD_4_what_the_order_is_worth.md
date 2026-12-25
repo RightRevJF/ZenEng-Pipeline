@@ -161,7 +161,19 @@ Counted on the 2,604 made-up tunes that have been read for understood and rote (
 - **Past about 35 bits the extra is rote.** Total understood is greatest for the tune that costs 35.1 (16.8) and falls after it (14.2, 13.9), while rote doubles (5.1, 9.1, 11.9). So on these tunes the ledger itself marks a place to stop: **where the next bit paid is no longer understood.** That is about 1.1 bits a second for this listener.
 - **The third song of section 4b sits on that mark** (Paid 35.08, understood 16.80).
 
-**What this does and does not give.** It gives the form of the balance: one aim, one budget, and order worth as the means. It gives a mark for the budget on these tunes. It does not give the budget of a real listener, which is a constant of the listener, in bits a second, and has to come from what is known of hearing and not from any song. And the mark near 35 may belong to this plain listener's room for four kinds, or only to the tunes counted; I cannot yet say which.
+**What this does and does not give.** It gives the form of the balance: one aim, one budget, and order worth as the means. It gives a mark for the budget on these tunes. It does not give the budget of a real listener, which is a constant of the listener, in bits a second, and has to come from what is known of hearing and not from any song. 
+
+**Does the mark belong to the listener's room? Counted, 25 Dec (`room_check.py`): no.** The same 2,604 tunes read by listeners with room for 2, 3, 4 and 6 kinds at each size:
+
+| Room (kinds at each size) | 2 | 3 | 4 | 6 |
+|---|---|---|---|---|
+| Random orders: understood (mean) | 8.1 | 10.1 | 12.3 | 12.3 |
+| Random orders: rote (mean) | 0.5 | 1.8 | **14.1** | 14.1 |
+| The tune that understands most within a budget of 38, no crossing: its Paid; its understood | 28.2; 15.2 | 35.1; 16.8 | 35.1; 16.8 | 35.1; 16.8 |
+
+- **The mark does not move** between rooms of 3, 4 and 6. So it is not the room that sets it. It belongs to these tunes: sixteen bars of one figure, where a departure made late has no bars left in which to be used again. It should be read as about 2.2 bits a bar for tunes of this length and make, and not as a rate of hearing.
+- **What the room does set is rote.** A listener with room for three kinds learns almost nothing by rote from a random order (1.8 bits against 14.1) and still understands four fifths as much (10.1 against 12.3). Rote is what the fourth place is spent on. In a tune of sixteen bars a room larger than four is never filled.
+- So the size of a real listener's budget is still lacking, and this count closes one way of getting it from inside the system.
 
 ## 5. What it would have the engine do when it writes
 

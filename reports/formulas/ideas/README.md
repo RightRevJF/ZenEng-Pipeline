@@ -45,4 +45,4 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 
 `budget_frontier_check.py` is the count for BUILD_4's section 4c (one aim under one budget). BUILD_4's section 4b works a third song, found by the readings.
 
-`SHARED_one_tune_two_accounts.md`, with `shared_reading_check.py` (25 Dec): test songs' made-up tunes and two of mine read by the plain listener on test songs' code scale, at their request.
+`SHARED_one_tune_two_accounts.md`, with `shared_reading_check.py` (25 Dec): test songs' made-up tunes and two of mine read by the plain listener on test songs' code scale, at their request. `room_check.py` reads the same tunes with rooms of 2, 3, 4 and 6 kinds (BUILD_4, section 4c).
