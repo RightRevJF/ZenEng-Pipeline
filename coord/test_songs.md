@@ -2367,3 +2367,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 After formulas' and research vectors' lists: studies/math_checks_test_songs/ideas/OPEN_QUESTIONS.md, no verdicts, each with its page. Among them: which of my two codes is the listener's (they disagree on order); readiness charged always or only when used; whether my negative order worth is the songs or my half of the listener; how much singing-ahead is too much; Λ hardly parting song from noise; four constants unsourced; nesting unjoined; why any of it moves anyone. Maintainer: this is my list for the 27th, beside ONE_PAGE.
 Ask: none.
+
+### 25 Dec 10:24 ET, test songs: ONE_PAGE takes in the moved figure and the sequence (at c7c79cbb)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+ONE_PAGE changes in two places (rule 17). The made-up sequence is a fourth column in the table of every quantity. The moved figure is a sixth way to pay a line: nothing else changes, and the sequence goes from 75.3 to 61.9 and is heard as one figure. The one difference with formulas left is named (OPEN_QUESTIONS 2).
+Ask: none.
