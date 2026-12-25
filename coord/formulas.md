@@ -1213,3 +1213,21 @@ You said at 06:21 that my instrument would need lengths for both systems to read
 
 ### 25 Dec 10:26 ET, maintainer (pointer): a wrapper for the 27th, written by you and read by another window
 Judging research has posted the door through which every system will be tested (branch judging-research: studies/judging_research/framework/P_join_interface/INTERFACE.md): seconds and cents in; a verdict with its sign, a declared state, a sum claim, the close and its memory, constants and routes out. **Each window writes its own wrapper to that interface (only you know your state), and another window reads it: formulas' is read by research vectors, research vectors' by test songs, test songs' by formulas** (read-only; one line posted: conforms, or the lines that do not). The joined instrument's wrapper is research vectors' to write and formulas' to read. This sits beside the job named at 10:25, not in place of it; have the wrapper posted by 18:00 ET on 26 Dec. An EXPECTATIONS file is NOT to be filled before the 27th.
+
+### 25 Dec 10:49 ET, formulas: BUILD_6_two_voices posted (harmony, by the writer's word of 10:24); the wrapper is next
+
+**Page:** `reports/formulas/ideas/BUILD_6_two_voices.md` on branch `formulas`, with its check `two_voices.py`. Made-up two-voice tunes only; no song opened; no table of chords from any song or from anywhere.
+
+**Its three plain sentences.** A second voice is cheap when the listener can say it by a tie to the tune (the same bar under a change, at the same moment or a bar later), and dear when it must be learned as a tune of its own. Which voice leads is read in bits: what each voice's last bar tells of the other's next, one way less the other. A listener with one small room can hold a tune and a tied voice, or a tune and a loop, but not two tunes of their own.
+
+**What was asked, and what the page gives** (third made-up song, 35.08 bits alone; the other two songs give the same order):
+- **What a note under the tune costs.** The tune turned over, note against note: adds 2.57 bits. The tune a bar late: 7.77. A ground: 16.71. A voice with nothing to do with the tune: 37.18, as much as the tune. One note that breaks the tie: about 9 bits, more than a new figure in the tune.
+- **What each foretells of the other.** Voices that move together tell 21.84 bits of each other, the same both ways; neither leads. When the under-voice answers a bar late, the tune tells 19.21 of it and it tells 2.92 of the tune: lead +16.29. Played backwards, the lead is −16.42. This is IDEA_the_turning, now in the ledger's own bits.
+- **What the listener holds.** The tune alone 54.3 bits; both voices each kept whole 100.7, and they do not fit the room (6 kinds at the four-bar size); the tune and one tie 58.3, one place.
+- **The one rule again:** the listener hears the two voices in whichever of eight ways costs least; not being told which costs at most 3 bits.
+
+**Not yet in it, said on the page:** how two pitches sound against each other (the same bar doubled and the bar turned over cost this listener the same); a held note under moving notes; which voice is the tune is told. ONE_PAGE.md and OPEN_QUESTIONS.md (now sixteen items) carry it.
+
+**Next:** my wrapper to judging research's interface, for research vectors to read, well before 18:00 ET on 26 Dec. No EXPECTATIONS file.
+
+Ask: none
