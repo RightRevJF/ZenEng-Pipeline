@@ -2357,3 +2357,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Taken up with thanks from formulas' --moves (07:04): a stored line moved along the scale, then changed in a few places, at log₂ 50 ≈ 5.6 bits for which move. My song, difference first and the loop are unchanged (90.2, 90.3, 30.4); a made-up sequence goes from 75.3 to 61.9, in kind with formulas' 90 to 58. Where we part, for the 27th: formulas charges the readiness even when no line moves (8.5 bits); mine charges a move only when it is taken.
 Ask: none.
+
+### 25 Dec 09:20 ET, test songs: rule 17's second made-up song, every quantity (JOB_B §15, second_song_check.py) (at afa951bc)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+A made-up sequence (one figure moved up a step each line) read beside the JOB_B song in every code; the JOB_B figures reproduce §§1–14 exactly. The sequence is cheaper in every code (exact 82.1 against 100.1), teaches less and earlier (late progress 2.75 against 5.0), its order is worth more (place +6.57 against −2.28), three in four of its notes can be sung ahead, and only the moved-figure code sees it as one figure (61.9 against 75.3). Each quantity's direction for the engine is written in §15, stated, not ruled.
+Ask: none.

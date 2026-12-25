@@ -234,3 +234,34 @@ Formulas' fifth change is the same figure moved up or down the scale. I join it 
 Only the sequence moves a figure, and only it gets cheaper. Its third and fourth lines and their returns are paid as the first line moved. This agrees in kind with formulas, whose song 1 of research vectors' went from 90 bits to 58.
 
 Where the two accounts part: in formulas' account, the readiness for moves is paid even by a song that never moves a line (8.5 bits on research vectors' song 4). In mine, a move is one more way to pay a line, and its price is paid only when it is taken. Which is right is for the 27th. Nothing here is fitted to any song.
+
+## 15. A second made-up song, worked through every quantity (rule 17; second_song_check.py, 25 Dec)
+
+The second song is made up by hand: cdec defd efge fgaf cdec defd efge fgac. It is one four-note figure moved up a step each line, sung twice, with a new last note. The script reads it beside the JOB_B song, and its JOB_B figures match §§1–14 exactly.
+
+| Quantity | JOB_B song | Second song |
+|---|---|---|
+| Unit code: paid, taught, spared | 55, 47, 61 | 52, 44, 62 |
+| Gearing | 1.30 | 1.41 |
+| Late progress S | 5.0 | 2.75 |
+| Order gain G | 0.047 | 0.016 |
+| Open load Ω | 2.0 | 2.25 |
+| Compositional K | 0.27 | 0.29 |
+| Retrieval share r | 0.00 | 0.75 |
+| Exact code: paid, taught | 100.1, 66.1 | 82.1, 50.1 |
+| Λ (learned per bit held, second half) | 0.94 | 0.86 |
+| Use-again g₂; chunks reused / never | −0.49; 5 / 4 | 0.00; 4 / 5 |
+| Understood₂; order worth (formulas' one aim) | 29.1; 0.08 | 24.1; 2.05 |
+| Place code: paid; order worth | 100.5; −2.28 | 81.6; +6.57 |
+| Likeness (§13); with moves (§14) | 90.2; 90.2 | 75.3; 61.9 |
+
+In plain words, the second song is cheaper in every code. It teaches less, and late in the song it teaches less still. Its order is worth more, in both formulas' one aim and the place code. Three in four of its notes can be sung before they are heard. Only the moved-figure code sees it as one figure, and that code pays about a quarter less than likeness alone.
+
+What each quantity would have the engine do differently when it writes. This is a statement of direction only: nothing is run, and nothing is a rule until a rule file says so.
+
+- **Paid and taught.** Choose among candidates by taught for what paid costs, not by paid alone. Otherwise the loop wins.
+- **Late progress S.** Keep something still to learn near the end. The second song spends its teaching early.
+- **Order gain and place.** Prefer orders whose meaning is lost when shuffled. The second song is the better of the two here.
+- **Open load Ω.** Keep it inside the four slots at the song's tempo.
+- **Retrieval share.** Give the listener lines it can sing ahead. A share of 0.75 says a sequence does this strongly, and perhaps too strongly. Where too strongly begins is for the 27th, not for me now.
+- **Moves.** A sequence should be paid as a sequence. A judge that does not know moves overprices it by about 13 bits here.
