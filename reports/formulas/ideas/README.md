@@ -44,3 +44,5 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 `BUILD_4_what_the_order_is_worth.md`, with `order_worth_check.py`: a tune read beside its own bars in random order. Zero for a loop, zero on the average for a random order, +9 to +21 bits for the designed tunes; with what is understood late it gives two distances (from disorder, from the loop) that pull against each other.
 
 `budget_frontier_check.py` is the count for BUILD_4's section 4c (one aim under one budget). BUILD_4's section 4b works a third song, found by the readings.
+
+`SHARED_one_tune_two_accounts.md`, with `shared_reading_check.py` (25 Dec): test songs' made-up tunes and two of mine read by the plain listener on test songs' code scale, at their request.
