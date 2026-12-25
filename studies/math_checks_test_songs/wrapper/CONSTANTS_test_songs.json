@@ -1,6 +1,6 @@
 {
-  "slots held at once": [4, "Cowan 2001, BBS (abstract and opening); IDEA_four_slots", "slot count 4"],
-  "ear's tolerance for a ratio (cents)": [20, "my choice, not from a source (RULES_listener_constants_DRAFT)", "20 cents"],
+  "slots held at once": [4, "Cowan 2001, BBS (abstract and opening); IDEA_four_slots", "slots"],
+  "ear's tolerance for a ratio (cents)": [20, "my choice, not from a source (RULES_listener_constants_DRAFT)", "ear_tolerance_cents"],
   "event range for the code (RANGE)": [275, "25 steps (-12 to +12 semitones) x 11 length classes; definitional, declared 25 Dec for this wrapper"],
   "length classes (ratio to the first note)": [[0.25, 0.3333333333333333, 0.5, 0.6666666666666666, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0], "my choice, declared 25 Dec for this wrapper"],
   "reference pitch": ["the first note of the song", "INTERFACE.md section 1 (chosen from the notes, never the key)"],

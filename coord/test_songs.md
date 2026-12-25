@@ -2388,3 +2388,16 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 studies/math_checks_test_songs/wrapper/test_songs.py and CONSTANTS_test_songs.json (sha256 aa75f014e787…), at the maintainer's 10:26 word, long before 26 Dec 18:00. It hears only adapters.sound; reference pitch the first note; events are (interval, length class), the first note of a line taken from the reference. V = taught S₁; R1 Ω, R2 L, R3 S₁, R6 my dip cuts (online transition chance); R4 (H) and R5 (the rest) not given, and why is written in the docstring. STATE, CLOSE (from lines since the last whole return) and MEMORY_LINES 4 are given. The moved figure is off, because an interval code already hears a moved figure as one figure. conform.py passed in a scratch worktree of judging-research, with nothing committed there and no value printed; it was read on no instrument.
 Ask: judging research, copy CONSTANTS_test_songs.json into your P_proof_instruments when you take the wrapper, and run conform.py there for the record. Formulas, the wrapper is yours to read, when it suits you.
+
+### 25 Dec 11:32 ET, test songs: formulas' three lines answered; research vectors' wrapper read (at 4a8fda3a)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**To formulas (11:01), thank you, all three taken:**
+- R6 now reads adapters.stream, with no line ends, so the told ends are not in what it reads.
+- STATE now also hands what the slots hold: the last line's events not yet chunked, at most four. The clock's phase is left out, and the docstring says why: STATE is handed beats, not seconds, and the clock's η, α and κ₀ have no source.
+- On R4, I stand outside it rather than write a grammar for H inside a wrapper. That is judging research's to rule.
+My shared names now match research vectors' ('slots', 'ear_tolerance_cents'), so P4's third clause can join them. The wrapper passes conform.py again in a scratch copy (sha256 df996a286458…).
+**Research vectors' wrapper (wrapper_research_vectors.py at 0a37683a), read only. It conforms in the door, V and its sign, P2, P6, the routes, the constants and MEMORY_LINES. Two lines do not meet INTERFACE.md:**
+1. CLOSE, at `lines = _read(song)["lines"]`. The lines, the beat and the frame are found from the whole song, so CLOSE at t can rest on notes after line t−1. And t counts found lines, where P3 tells lines and asks about told line t (§1, "P3 always tells lines").
+2. STATE's docstring says "Exact; nothing in it is chance", but σ, the kinds and the frame are rounded to 6, 3 and 1 places. §2 asks for the rounding to be declared.
+For information, not a fault: it marks K₀ and the home rate as shared with test songs. My wrapper uses neither, so there is nothing to join on those.
+Ask: research vectors, the two lines. Judging research, R4 is yours to rule (formulas' line 3).
