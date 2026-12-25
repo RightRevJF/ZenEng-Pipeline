@@ -2,30 +2,30 @@
   line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
   line 2: signs on its last note ['long', 'return']; chance it ends here 0.92; most end-like other note 0.05
   line 3: signs on its last note ['long']; chance it ends here 0.46; most end-like other note 0.02
-  line 4: signs on its last note ['silence']; chance it ends here 0.03; most end-like other note 0.03
-  line 5: signs on its last note ['long', 'return']; chance it ends here 0.98; most end-like other note 0.07
-  line 6: signs on its last note ['long', 'return']; chance it ends here 0.99; most end-like other note 0.05
-  line 7: signs on its last note ['long']; chance it ends here 0.77; most end-like other note 0.04
-  line 8: signs on its last note ['silence']; chance it ends here 0.20; most end-like other note 0.04
+  line 4: signs on its last note ['silence', 'reset']; chance it ends here 0.03; most end-like other note 0.03
+  line 5: signs on its last note ['long', 'return']; chance it ends here 0.97; most end-like other note 0.05
+  line 6: signs on its last note ['long', 'return']; chance it ends here 0.98; most end-like other note 0.04
+  line 7: signs on its last note ['long']; chance it ends here 0.73; most end-like other note 0.03
+  line 8: signs on its last note ['silence']; chance it ends here 0.18; most end-like other note 0.03
 ==== song 2
   line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
   line 2: signs on its last note ['long']; chance it ends here 0.41; most end-like other note 0.03
-  line 3: signs on its last note ['none']; chance it ends here 0.03; most end-like other note 0.03
-  line 4: signs on its last note ['long', 'silence']; chance it ends here 0.75; most end-like other note 0.08
-  line 5: signs on its last note ['long']; chance it ends here 0.77; most end-like other note 0.04
-  line 6: signs on its last note ['long', 'silence']; chance it ends here 0.98; most end-like other note 0.04
+  line 3: signs on its last note ['reset']; chance it ends here 0.03; most end-like other note 0.03
+  line 4: signs on its last note ['long', 'silence']; chance it ends here 0.66; most end-like other note 0.05
+  line 5: signs on its last note ['long']; chance it ends here 0.71; most end-like other note 0.03
+  line 6: signs on its last note ['long', 'silence']; chance it ends here 0.98; most end-like other note 0.03
 ==== song 4
-  line 1: signs on its last note ['long']; chance it ends here 0.50; most end-like other note 0.50
-  line 2: signs on its last note ['long']; chance it ends here 0.71; most end-like other note 0.06
-  line 3: signs on its last note ['long', 'silence', 'return']; chance it ends here 0.81; most end-like other note 0.03
-  line 4: signs on its last note ['long']; chance it ends here 0.72; most end-like other note 0.01
-  line 5: signs on its last note ['long']; chance it ends here 0.81; most end-like other note 0.01
+  line 1: signs on its last note ['long', 'reset']; chance it ends here 0.50; most end-like other note 0.50
+  line 2: signs on its last note ['long']; chance it ends here 0.39; most end-like other note 0.02
+  line 3: signs on its last note ['long', 'silence', 'return']; chance it ends here 0.69; most end-like other note 0.02
+  line 4: signs on its last note ['long', 'reset']; chance it ends here 0.97; most end-like other note 0.01
+  line 5: signs on its last note ['long']; chance it ends here 0.68; most end-like other note 0.00
   line 6: signs on its last note ['long', 'silence']; chance it ends here 0.99; most end-like other note 0.01
 ==== song 1 (present signs only: an absent sign weighs nothing)
   line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
   line 2: signs on its last note ['long', 'return']; chance it ends here 0.92; most end-like other note 0.37
   line 3: signs on its last note ['long']; chance it ends here 0.82; most end-like other note 0.36
-  line 4: signs on its last note ['silence']; chance it ends here 0.35; most end-like other note 0.35
+  line 4: signs on its last note ['silence', 'reset']; chance it ends here 0.35; most end-like other note 0.35
   line 5: signs on its last note ['long', 'return']; chance it ends here 0.98; most end-like other note 0.37
   line 6: signs on its last note ['long', 'return']; chance it ends here 0.99; most end-like other note 0.37
   line 7: signs on its last note ['long']; chance it ends here 0.91; most end-like other note 0.36
@@ -33,7 +33,7 @@
 ==== song 2 (present signs only: an absent sign weighs nothing)
   line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
   line 2: signs on its last note ['long']; chance it ends here 0.71; most end-like other note 0.25
-  line 3: signs on its last note ['none']; chance it ends here 0.23; most end-like other note 0.23
+  line 3: signs on its last note ['reset']; chance it ends here 0.23; most end-like other note 0.23
   line 4: signs on its last note ['long', 'silence']; chance it ends here 0.82; most end-like other note 0.25
   line 5: signs on its last note ['long']; chance it ends here 0.87; most end-like other note 0.23
   line 6: signs on its last note ['long', 'silence']; chance it ends here 0.99; most end-like other note 0.22

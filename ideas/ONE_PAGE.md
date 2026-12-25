@@ -33,7 +33,7 @@ The beat; where each line ends, wherever a sign falls on the notes (`the_lines_c
 | σ; a note 0.1 beat late | 0.035 (the floor: on the grid); z = 2.9 |
 | Kinds of length; frame | 1 and 2 beats; 7 pitch classes found from cents, every step recovered |
 | Long-last-note sign, from stanza 1 | w⁺ +2.42, w⁻ −1.14; chance of an end at line 5's long note 0.86 |
-| End-signs learned line by line | by line 2 a long note with a return is an end at 0.92; the inner notes stay at 0.01–0.08; the second silence-ended line is only 0.20 (an open question: JOB_B_online_signs) |
+| End-signs learned line by line | by line 2 a long note with a return is an end at 0.92; the inner notes stay at 0.01–0.08; the second silence-ended line is only 0.18 (an open question: JOB_B_online_signs) |
 | Ends; stanzas | long note (lines 1–3, 5–7), silence (4, 8); (0, 15), (16, 31) |
 | H; Ω; peak; U; λ | 27.0 slot-s; 1.69; 2; 1.0 s; 0 |
 | Rest; the last note | 3 (κ 0.24); stops on 2, off its rest |

@@ -1,6 +1,6 @@
 """Research vectors, Job B, 25 Dec: each end-sign's weight learned ONLINE, line by line, as ONE_PAGE line 5 says
 (one_page_check learns the long-note sign once, from stanza 1). Signs on a note: LONG (it outlasts the median, as kinds),
-SILENCE (a rest of at least the median after it), RETURN (the next line begins with this line's opening figure; known only
+SILENCE (a rest of at least the median after it), RESET (the next line's first note rises above this line's peak), RETURN (the next line begins with this line's opening figure; known only
 once the return has sounded). After each line the listener counts, for each sign, how often it fell on an end and on
 other notes (half counts; a sign never heard weighs 0) and adds the weights as log-odds (IDEA_evidence_adds). For each
 line, before learning from it: the chance that its last note ends it, and the chance that its most end-like other note
@@ -17,11 +17,12 @@ def signs_of(song):
         for j, (d, p) in enumerate(ln):
             last = j == len(ln) - 1
             ret = last and i + 1 < len(song) and len(ln) >= 3 and len(song[i + 1][0]) >= 3 and fig(song[i + 1][0]) == fig(ln)
-            row.append(({"long": q(d) > med, "silence": last and r >= med, "return": ret}, last))
+            rst = last and i + 1 < len(song) and song[i + 1][0][0][1] > max(x[1] for x in ln)   # the next line starts over this line's peak
+            row.append(({"long": q(d) > med, "silence": last and r >= med, "return": ret, "reset": rst}, last))
         out.append(row)
     return out
 def run(song, name, absent=True):
-    rows = signs_of(song); cnt = {k: [0, 0] for k in ("long", "silence", "return")}; ne = nn = 0
+    rows = signs_of(song); cnt = {k: [0, 0] for k in ("long", "silence", "return", "reset")}; ne = nn = 0
     print(f"==== {name}{'' if absent else ' (present signs only: an absent sign weighs nothing)'}")
     for i, row in enumerate(rows):
         def chance(sg):

@@ -43,3 +43,12 @@ I ran the same three signs a second time, with only the signs that are present c
 - **Counting absences makes the notes inside a line clearly not ends,** but it holds back an end made by a sign the song has used less.
 - **Counting only what is present** lets a new kind of end through, but leaves every inner note near the prior chance.
 - **Neither does both.** That is the question for the 27th, set out with both sides worked; I do not settle it here.
+
+## With the reset added as a fourth sign (later the same night)
+The fourth sign is **reset:** the next line's first note rises above this line's peak, known once that note has sounded. With it, the figures above shift a little. All of them are in `online_signs.txt`, which supersedes the tables above.
+- **Song 1:** its second silence-ended line is now **0.18** (it was 0.20). Its line 4 carries silence and reset together and still scores 0.03, since both signs are new there.
+- **Song 2's line 3,** whose only sign is a reset heard for the first time, still scores 0.03. A sign never heard weighs nothing.
+- **Song 4's line 4** (long and reset) is an end at 0.97.
+- **The notes inside lines** stay at 0.00–0.05 after line 1.
+
+The new `audit_one_page.py` caught the one number on ONE_PAGE this moved (0.20 to 0.18) before it could stand wrong.
