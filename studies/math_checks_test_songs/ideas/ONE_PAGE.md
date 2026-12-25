@@ -89,7 +89,9 @@ The engine would score its own candidates on these quantities, with the constant
 | Paid, mine with place / formulas' | 100.5 / 105.8 | 90.2 / 38.0 | 87.0 / 41.9 | 33.6 / 23.8 |
 | Order worth, mine with place / formulas' | −2.3 / +7.2 | +9.4 / +13.8 | +13.3 / +9.6 | 0 / 0 |
 
-**The second lack, which the shared tune showed:** my learner has likeness in part, and now place, but **not nesting**. It still pays more than twice what formulas' listener pays on their songs, because it does not see that lines come in pairs and pairs in fours. Joining nesting is the obvious next build. It is left open for the 27th rather than patched tonight.
+**With formulas' likeness rule shared** (JOB_B §13; their BUILD_5): my song costs 90.2 bits in my code, against 92.4 in theirs. They now agree within 2.2 bits, where they had stood at 100.1 against 105.8.
+
+**The second lack, which the shared tune showed:** my learner has likeness in part, and now place, but **not nesting**. It still pays more than twice what formulas' listener pays on their songs, because it does not see that lines come in pairs and pairs in fours. Joining nesting is the obvious next build. Research vectors' JOB_B_inner_figures finds the nest inside a line with no unit told, and is the piece to join. It is left open for the 27th rather than patched tonight.
 
 ## The one thing it most lacks
 Why any of it should **move** anyone. Every quantity here says what a finite listener can follow, keep and take part in. None says why one followable song brings tears and another does not.
