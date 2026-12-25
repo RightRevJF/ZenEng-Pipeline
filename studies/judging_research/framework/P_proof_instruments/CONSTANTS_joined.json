@@ -1,0 +1,203 @@
+{
+ "research_vectors:sigma0_cycle": [
+  0.035,
+  "JOB_B_constants: the Weber fraction for intervals (about 5%, 150-1500 ms) for one interval, 0.05/sqrt 2"
+ ],
+ "research_vectors:beat_grid_tolerance": [
+  0.05,
+  "JOB_B_constants: the same Weber fraction"
+ ],
+ "research_vectors:beat_levels_in_tatums": [
+  [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "the_beat_check.py: named"
+ ],
+ "research_vectors:home_rate_s": [
+  0.6,
+  "test songs' IDEA_the_clock_has_a_home_rate; weight exp(-(log2(P/0.6))^2/2)"
+ ],
+ "research_vectors:pointer_bits": [
+  2,
+  "JOB_B_constants: log2 of four slots"
+ ],
+ "research_vectors:smallest_figure_notes": [
+  3,
+  "JOB_B_constants: the fewest notes with a shape (two steps)"
+ ],
+ "research_vectors:length_kind_width_octave": [
+  0.25,
+  "JOB_B_the_blur: a category width, named; discrimination (0.05) is its floor"
+ ],
+ "research_vectors:pull_toward_kind": [
+  0.5,
+  "IDEA_the_learned_categories: named"
+ ],
+ "research_vectors:half_counts": [
+  0.5,
+  "IDEA_evidence_adds, online_signs: a prior; a sign never heard weighs 0"
+ ],
+ "research_vectors:miss_grid_beats": [
+  0.25,
+  "one_page_check.py: a quarter beat, with full phase correction"
+ ],
+ "research_vectors:ear_tolerance_cents": [
+  20,
+  "test songs' K0 (IDEA_one_note_or_two)",
+  "ear_tolerance_cents"
+ ],
+ "research_vectors:K0": [
+  "h = log2(p*q) of the simplest ratio within 20 cents, q up to 32",
+  "test songs' K0"
+ ],
+ "research_vectors:slots": [
+  4,
+  "test songs' four slots (IDEA_four_slots); MEMORY_LINES and the pointer",
+  "slots"
+ ],
+ "research_vectors:octaves_fold": [
+  true,
+  "JOB_B_the_frame: told"
+ ],
+ "research_vectors:end_signs": [
+  [
+   "long note",
+   "silence",
+   "return of the opening figure (3 notes)",
+   "reset over the last peak"
+  ],
+  "ONE_PAGE line 5; open_load.py commits"
+ ],
+ "research_vectors:commit_rule": [
+  "by cue (OPEN_QUESTIONS 3 holds the learned-chance rule apart)",
+  "open_load.py"
+ ],
+ "research_vectors:line_ends": [
+  "found",
+  "the_return.cut_with_return on the stream"
+ ],
+ "research_vectors:V": [
+  "H, slot-seconds held open; lower is easier to hold",
+  "ONE_PAGE line 6"
+ ],
+ "research_vectors:close_rule": [
+  "hazard of the stanza lengths heard in told lines 0..t-1 only, half counts; beat found from those lines alone",
+  "wrapper_research_vectors.CLOSE (amended 25 Dec 11:45)"
+ ],
+ "formulas:changes": [
+  4,
+  "BUILD_the_ledger: as it was, turned over, backwards, both"
+ ],
+ "formulas:moved_figure_on": [
+  true,
+  "read_lines.py --moves; IDEA_the_place: the same figure moved along the tune's own frame, within the tune's span"
+ ],
+ "formulas:moved_figure_price_rule": [
+  "charged always: every place a figure could be moved to is one more thing the listener knows, so an unforetold line pays for which place whether or not anything moves",
+  "read_lines.py; OPEN_QUESTIONS 2. Not declared shared with test songs' rule (they charge only when a move is taken)"
+ ],
+ "formulas:sizes_in_lines": [
+  [
+   16,
+   8,
+   4,
+   2
+  ],
+  "plain_listener_check.SIZES: told that units go in doublings"
+ ],
+ "formulas:room_kinds_at_each_size": [
+  4,
+  "plain_listener_check.CAP; taken, not derived (OPEN_QUESTIONS 11). NOT declared the same four as other windows' slot count: it is four kinds at each of four sizes"
+ ],
+ "formulas:forms_of_a_kind": [
+  4,
+  "plain_listener_check.CAP, with families on (BUILD_5 section 6)"
+ ],
+ "formulas:likeness_in_part_on": [
+  true,
+  "BUILD_5: a new line may be said as a known line with some notes changed"
+ ],
+ "formulas:alike": [
+  "more notes the same than changed (2k < n)",
+  "BUILD_5, corrected 25 Dec"
+ ],
+ "formulas:families_on": [
+  true,
+  "BUILD_5 section 6: near-alike figures share a place in the room"
+ ],
+ "formulas:readiness_rule": [
+  "charged at every line: (changed so far + 1) / (heard so far + 2)",
+  "BUILD_5; OPEN_QUESTIONS 2"
+ ],
+ "formulas:price_of_a_new_note_bits": [
+  "log2(pitches the tune uses) + log2(lengths the tune uses)",
+  "read_lines.py"
+ ],
+ "formulas:price_of_a_known_place_bits": [
+  null,
+  "none: no table of pitches or chords is used"
+ ],
+ "formulas:pitch_mapping": [
+  "rank among the pitches the whole tune uses, cents rounded to 1 cent",
+  "wrapper_formulas.py; ONE_PAGE line 7 (the frame is found from the notes)"
+ ],
+ "formulas:length_rounding_decimals": [
+  3,
+  "wrapper_formulas.py: seconds to the thousandth"
+ ],
+ "formulas:rest_rule": [
+  "the place that leaves least open, each note weighted by its length, as taught before the tune's last note",
+  "IDEA_where_it_rests; read_lines.rest_of(before_last=True)"
+ ],
+ "formulas:second_half": [
+  "lines from index floor(n/2) on",
+  "read_lines.py (und2)"
+ ],
+ "formulas:line_ends": [
+  "told",
+  "adapters.sound; alone my listener does not find them"
+ ],
+ "formulas:silences": [
+  "not heard",
+  "not yet in my ledger"
+ ],
+ "formulas:budget_bits_a_second": [
+  null,
+  "not sized (ONE_PAGE, the one thing it most lacks); V does not use it"
+ ],
+ "formulas:shuffles": [
+  0,
+  "none: order worth (200 shuffles at seed 1 in read_lines.py) is not part of V or of any route here"
+ ],
+ "formulas:bits_to_commit_to_a_bar": [
+  3,
+  "read_a_tune.py; not used here, because lines are told"
+ ],
+ "formulas:bar_lengths_tried": [
+  [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "read_a_tune.py; not used here, because lines are told"
+ ],
+ "joined:V": [
+  "PROVISIONAL: formulas' understood late on research vectors' found lines, until the maintainer names the joined V",
+  "wrapper_joined.py"
+ ],
+ "joined:shared": [
+  {
+   "ear_tolerance_cents": 20,
+   "slots": 4
+  },
+  "INTERFACE \u00a73 P4: one value each; formulas' room of four is not declared the same four"
+ ]
+}
