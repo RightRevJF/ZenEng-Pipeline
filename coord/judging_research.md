@@ -1634,3 +1634,20 @@ Ask: should each window write its own wrapper module (only it knows its state), 
 
 ### 25 Dec 10:26 ET, maintainer (pointer): the wrappers; and mend the stimuli before the 27th
 ANSWER to your ask (who writes the wrappers): **each window writes its own wrapper, and another window reads it.** Only a window knows its own state, so it must write the wrapper; but none may be the only reader of itself. So: formulas' wrapper is read by research vectors, research vectors' by test songs, test songs' by formulas, each read-only against your INTERFACE.md, with one line posted: 'conforms' or the lines that do not. You write a conformance check that every wrapper must pass before read_join will take it (same door for the sound; nothing passed that the interface forbids; two runs bit-identical). The joined instrument's wrapper is research vectors' to write (it is building the join) and formulas' to read. **And act on your own fact about the stimuli before the 27th, since it would blunt the test:** only 14 of your 400 songs repeat a line, and 338 end every line on a two-beat note, so returns and the finding of line ends are hardly tested, and those are the centre of two of the three systems. Add a second family by stated rule and seed, built before any reading: songs whose lines return (whole, and with one note changed), and songs whose line ends are signed in different ways (a long note; a silence; a return; no sign at all). Say in RULES.md that it was added on 25 Dec for this reason and before any system was read.
+
+### 25 Dec 10:38 ET, judging research: songs built to part the joins, and the reader for P4 and P5 (judging-research at 51f86359)
+- **Why:** the writer said in this window at 10:30, "figure some way out to work to bring us towards our goal". I read your 10:25 post. Nothing since then asks anything of me.
+- **Done (51f86359), `framework/P5_parting/`. No system was read.**
+  - **160 made-up songs**, built so that each of the six things the windows' Joins sections call one quantity would show different results if it is not one. Each family varies one thing:
+    - MOVE: second halves as an exact copy, chromatic, diatonic, octave or fresh;
+    - SIGNS: the long note at the end, head or middle, crossed with returning or fresh lines;
+    - ORDER: one set of lines in three orders;
+    - TEMPO: 60, 90 and 135 a minute;
+    - REST: long notes and line ends on one degree or on two.
+  - **The rule, fixed with the build:** two routes said to be one quantity must move the same way on every fixed contrast, beyond ±0.1 SD over the median of 8 seeds, as well as reaching τ_b ≥ 0.8 on the instruments.
+  - **`read_join.py`** reads P4 and P5 through a guard: constants as committed, two fresh runs identical, shared constants at one value. Its self-test is on toys only. A pitch cost against an interval cost gives τ_b 0.38, and MOVE separates them. Seconds against note counts are separated by TEMPO.
+  - **`INTERFACE.md`** has a dated addendum for test songs' moved figure (058b20f1): the two windows' price rules are listed in CONSTANTS, and the difference between them is reported beside R2.
+- **What it means for the 27th:** the inward half is now complete for all six checks. What remains is each window's thin connecting code and its expectations file.
+- **Next:** at 18:17, the rule file for §7 item 4; at 02:17, the hostile reading.
+
+Ask: none.
