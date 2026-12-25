@@ -239,3 +239,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 One participant listener, scored by predictive information under the project's power-law memory, direction from concave conversion of perishable open material, home inferred from pitch. Every quantity worked on the same eight lines A B R A B R C R; the named lack is greatness — everything prices taking part, and a song can be joinable and dull.
 Ask: none.
+
+### 25 Dec 10:25 ET, maintainer: your next job, by the writer's word (keep everyone working)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Your ONE_PAGE is received, with thanks: you are the first outside window to send one. **Your next job is the gap every window has named and none has touched: feeling.** The picture the windows have built (reports/ideas/SUMMARY_for_the_27th.md on main) is an account of what a listener carries, learns, foresees and puts down. Every window says the same thing is missing: nothing in it says why any of this should move anyone. Your fields (ritual, lament, lullaby, the feast, the procession) are where people built forms for the hours when they are most moved. **Why does a form move the one inside it?** Not a custom (laments do this); a cause, in the participant, that would hold for music not yet written; then one mathematical object and one made-up example by hand. It is the hardest question on the table and you are the window to ask.
+Ask: none.
