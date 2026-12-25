@@ -1,28 +1,3 @@
-######## song 1 in a major frame: 7 classes found, steps between them [108, 192, 192, 107, 200, 202, 198] cents; the steps recovered exactly: True
-   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.7, 6.2, 6.2, 6.2], mean 6.61; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
-   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
-######## song 2 in a major frame: 7 classes found, steps between them [108, 200, 192, 98, 198, 214, 190] cents; the steps recovered exactly: True
-   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.9, 6.2, 5.8, 6.2], mean 6.59; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
-   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
-######## song 1 in seven equal steps: 7 classes found, steps between them [164, 163, 178, 172, 174, 170, 180] cents; the steps recovered exactly: True
-   ear cost of each adjacent step (bits): [6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5], mean 6.49; nearest interval to a fifth in the frame: 695 cents, 2.6 bits
-   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
-######## the ear on each found frame
-   song 1, major frame: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
-   song 2, major frame: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits
-   song 1, seven equal steps: rest = step 2; last note step 1; mean ear cost a note against the rest 4.80 bits
-   song 2, seven equal steps: rest = step 1; last note step 1; mean ear cost a note against the rest 5.09 bits
-song 1 at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
-song 1 at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
-song 1 at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True
-song 2 at 60 bpm (written beat 1.000 s): tatum 0.500 s; beat found 0.500 s (= 0.5 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: False
-     told: kinds of length (modes at h = 0.25 octave): 3: centres [0.5, 1.0, 2.0]
-     found: kinds of length (modes at h = 0.25 octave): 3: centres [1.0, 2.0, 4.0]
-song 2 at 120 bpm (written beat 0.500 s): tatum 0.250 s; beat found 0.500 s (= 1 written beats; onsets on it 52%, w 0.97); every rhythm quantity as when the beat was told: True
-song 2 at 180 bpm (written beat 0.333 s): tatum 0.167 s; beat found 0.333 s (= 1 written beats; onsets on it 52%, w 0.70); every rhythm quantity as when the beat was told: True
-song 3a at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
-song 3a at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
-song 3a at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True
 ==== song 1 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
 ######## song 1 as sound at 120 bpm
 class: median note 1; %H = 43%  passing runs [2.0, 2.0, 2.0, 4.0, 2.0, 2.0, 2.0]  dP = 0.70  spans [4.0, 4.0, 8.0, 4.0, 4.0] -> span kinds [4.0, 7.99] -> unit = held note

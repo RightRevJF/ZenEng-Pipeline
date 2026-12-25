@@ -39,14 +39,15 @@ def quiet(song):
         if "unit =" in l: out.append("unit = " + l.split("unit =")[1].strip())
         elif l.startswith(keep): out.append(l[:110])
     return out
-for name, song in (("song 1", song1), ("song 2", song2), ("song 3a", song3a)):
-    ref = quiet(song)
-    for bpm in (60, 120, 180):
-        (sc, P, k, fit), tat = find_beat(in_seconds(song, bpm))
-        written = 60 / bpm; got = in_beats(in_seconds(song, bpm), P)
-        same = quiet(got) == ref
-        print(f"{name} at {bpm} bpm (written beat {written:.3f} s): tatum {tat:.3f} s; beat found {P:.3f} s (= {P/written:g} written beats; "
-              f"onsets on it {fit:.0%}, w {w(P):.2f}); every rhythm quantity as when the beat was told: {same}")
-        if not same:
-            for a, b in zip(ref, quiet(got)):
-                if a != b: print(f"     told: {a}\n     found: {b}")
+if __name__ == "__main__":
+    for name, song in (("song 1", song1), ("song 2", song2), ("song 3a", song3a)):
+        ref = quiet(song)
+        for bpm in (60, 120, 180):
+            (sc, P, k, fit), tat = find_beat(in_seconds(song, bpm))
+            written = 60 / bpm; got = in_beats(in_seconds(song, bpm), P)
+            same = quiet(got) == ref
+            print(f"{name} at {bpm} bpm (written beat {written:.3f} s): tatum {tat:.3f} s; beat found {P:.3f} s (= {P/written:g} written beats; "
+                  f"onsets on it {fit:.0%}, w {w(P):.2f}); every rhythm quantity as when the beat was told: {same}")
+            if not same:
+                for a, b in zip(ref, quiet(got)):
+                    if a != b: print(f"     told: {a}\n     found: {b}")

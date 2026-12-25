@@ -35,19 +35,6 @@ def height_c(c):
     return best
 MAJOR = [0, 200, 400, 500, 700, 900, 1100]
 SEVEN_EQUAL = [round(1200 * k / 7, 1) for k in range(7)]
-for name, song, frame in [("song 1 in a major frame", song1, MAJOR), ("song 2 in a major frame", song2, MAJOR),
-                          ("song 1 in seven equal steps", song1, SEVEN_EQUAL)]:
-    sc = in_cents(song, frame); st, cl = to_steps(sc)
-    a = [p for ln, r in st for _, p in ln]; b = [p for ln, r in song for _, p in ln]
-    same = [x - a[0] for x in a] == [x - b[0] for x in b]
-    gaps = [round((cl[(i + 1) % len(cl)] - cl[i]) % 1200) for i in range(len(cl))]
-    print(f"######## {name}: {len(cl)} classes found, steps between them {gaps} cents; the steps recovered exactly: {same}")
-    adj = [height_c(g) for g in gaps]
-    five = min(((b - a) % 1200 for b in cl for a in cl if b != a), key=lambda v: abs(v - 702))
-    print(f"   ear cost of each adjacent step (bits): {[round(x, 1) for x in adj]}, mean {sum(adj)/len(adj):.2f}; "
-          f"nearest interval to a fifth in the frame: {five:.0f} cents, {height_c(five):.1f} bits")
-    if same:
-        print("   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones")
 # the ear on the found frame: the rest from the open load (as JOB_B_the_ear), each note priced in cents against it
 def ear_from_cents(song_c, name):
     st, cl = to_steps(song_c); L, T = lines_of(st); o, stz, *_ = load(st)
@@ -60,8 +47,22 @@ def ear_from_cents(song_c, name):
     rc = [c for (on, d, p), c in zip(notes, cents) if p == r]; rc = sum(rc) / len(rc)
     hs = [height_c(abs(c - rc) % 1200) for c in cents]
     print(f"   {name}: rest = step {r}; last note step {notes[-1][2]}; mean ear cost a note against the rest {sum(hs)/len(hs):.2f} bits")
-print("######## the ear on each found frame")
-ear_from_cents(in_cents(song1, MAJOR), "song 1, major frame")
-ear_from_cents(in_cents(song2, MAJOR), "song 2, major frame")
-ear_from_cents(in_cents(song1, SEVEN_EQUAL), "song 1, seven equal steps")
-ear_from_cents(in_cents(song2, SEVEN_EQUAL), "song 2, seven equal steps")
+if __name__ == "__main__":
+    for name, song, frame in [("song 1 in a major frame", song1, MAJOR), ("song 2 in a major frame", song2, MAJOR),
+                              ("song 1 in seven equal steps", song1, SEVEN_EQUAL)]:
+        sc = in_cents(song, frame); st, cl = to_steps(sc)
+        a = [p for ln, r in st for _, p in ln]; b = [p for ln, r in song for _, p in ln]
+        same = [x - a[0] for x in a] == [x - b[0] for x in b]
+        gaps = [round((cl[(i + 1) % len(cl)] - cl[i]) % 1200) for i in range(len(cl))]
+        print(f"######## {name}: {len(cl)} classes found, steps between them {gaps} cents; the steps recovered exactly: {same}")
+        adj = [height_c(g) for g in gaps]
+        five = min(((b - a) % 1200 for b in cl for a in cl if b != a), key=lambda v: abs(v - 702))
+        print(f"   ear cost of each adjacent step (bits): {[round(x, 1) for x in adj]}, mean {sum(adj)/len(adj):.2f}; "
+              f"nearest interval to a fifth in the frame: {five:.0f} cents, {height_c(five):.1f} bits")
+        if same:
+            print("   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones")
+    print("######## the ear on each found frame")
+    ear_from_cents(in_cents(song1, MAJOR), "song 1, major frame")
+    ear_from_cents(in_cents(song2, MAJOR), "song 2, major frame")
+    ear_from_cents(in_cents(song1, SEVEN_EQUAL), "song 1, seven equal steps")
+    ear_from_cents(in_cents(song2, SEVEN_EQUAL), "song 2, seven equal steps")

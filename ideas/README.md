@@ -43,6 +43,7 @@
 | JOB_B_commit_by_chance | `commit_by_chance.py` | The commit rule read by the learned chance: more held early, where signs are still being learned |
 | JOB_B_joint_read | `joint_read.py` (my found ends into formulas' read_lines.py) | The two systems as one command: 3 of 4 agree |
 | (one command) | `listen.py "<tune>"` (same tune format as formulas' read_lines.py; lines found unless --told) | My side of the summary's step 1; reproduces ONE_PAGE (audited) |
+| JOB_B_one_instrument | `one_instrument.py` (told only sound) | THE ONE INSTRUMENT: my ends handed to formulas' ledger, both readings side by side, every difference marked |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from
