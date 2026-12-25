@@ -20,8 +20,7 @@
  ],
  "home_rate_s": [
   0.6,
-  "test songs' IDEA_the_clock_has_a_home_rate; weight exp(-(log2(P/0.6))^2/2)",
-  "test_songs_home_rate"
+  "test songs' IDEA_the_clock_has_a_home_rate; weight exp(-(log2(P/0.6))^2/2)"
  ],
  "pointer_bits": [
   2,
@@ -54,8 +53,7 @@
  ],
  "K0": [
   "h = log2(p*q) of the simplest ratio within 20 cents, q up to 32",
-  "test songs' K0",
-  "K0"
+  "test songs' K0"
  ],
  "slots": [
   4,
@@ -88,7 +86,7 @@
   "ONE_PAGE line 6"
  ],
  "close_rule": [
-  "hazard of the stanza lengths heard, half counts",
-  "wrapper_research_vectors.CLOSE"
+  "hazard of the stanza lengths heard in told lines 0..t-1 only, half counts; beat found from those lines alone",
+  "wrapper_research_vectors.CLOSE (amended 25 Dec 11:45)"
  ]
 }

@@ -16,20 +16,22 @@ WHAT IT DECLARES (the interface's table, column "Research vectors")
   SILENCES     heard as the gap between a note's end and the next onset; one of the end-signs.
   PITCH        steps on the frame found from the cents, counted from the lowest class found. No key, no anchor note.
                The frame is taken from the whole tune before listening (as formulas' is): not one-way, said here.
-  STATE        after the lines given: the open groups (each with its opening figure: steps and lengths of its first
+  STATE        (rounding declared in STATE's docstring) after the lines given: the open groups (each with its opening figure: steps and lengths of its first
                three notes), the end-sign counts learned so far (online_signs: on ends, on other notes, for long,
                silence, reset), sigma (attention's aim), the kinds of length and the frame.
   P2           V does NOT claim a tune part plus a time part. (ONE_PAGE claims the ear's cost separable from every
                rhythmic quantity; V is H, which pitch reaches through the return and the reset, so it is not a sum.)
-  CLOSE        the chance that line t ends a stanza, from the stanza lengths heard in lines 0..t-1 alone (a hazard,
-               with half counts): the end-signs fall on line t, which is not yet heard, so only the lengths can speak.
+  CLOSE        the chance that TOLD line t ends a stanza (P3 tells lines), from told lines 0..t-1 alone: the beat is
+               found from their seconds only, and the stanza lengths heard give a hazard with half counts. The end-signs
+               fall on line t, which is not yet heard, so only the lengths can speak. (Amended 25 Dec 11:45 at test
+               songs' reading: it had read the found lines of the whole song, so it could rest on notes after t-1.)
   MEMORY_LINES 4: four slots, given in lines (the four things held).
   P6           V CLAIMS ONE WAY: the same notes reversed (lines last to first, each line's notes last to first) hold
                more, so V is larger backwards (ONE_PAGE line 10; on the made-up songs 1.43 to 1.88 times).
   ROUTES       R1 the mean open load (Omega); R4 the rule count; R5 the rest, as a pitch class 0..11 (the pitch that
                sounds when least is open, taught before the last note); R6 the found line ends, as the index of the
                last note of each found line.
-  SHARED       20 cents and the four slots, shared with test songs as the interface says.
+  SHARED       20 cents and the four slots, shared with test songs as the interface says (and nothing else).
 """
 import os, sys, json, io, re, math, contextlib, statistics as st
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -118,18 +120,25 @@ def _stanza_lengths(lines):
     return lens, start
 
 def CLOSE(song, t):
-    """the chance that line t (0-based, of the lines this listener finds) ends a stanza, having heard lines 0..t-1:
-    of the stanzas heard, the share that ended at the length the current stanza reaches with line t, among those that
-    reached it (half counts). Nothing is heard of line t itself."""
-    lines = _read(song)["lines"]
-    if t <= 0 or t > len(lines): return 0.5
-    lens, start = _stanza_lengths(lines[:t])
+    """the chance that TOLD line t (0-based; P3 tells lines, INTERFACE §1) ends a stanza, having heard told lines
+    0..t-1 and nothing after: the beat is found from those lines' seconds alone, pitch is taken as the semitone of the
+    cents (no frame is needed: a stanza closes by a silence or a reset), and the listener's commits on those lines give
+    the stanza lengths heard. Of the stanzas heard, the share that ended at the length the current stanza reaches with
+    line t, among those that reached it (half counts). Nothing is heard of line t itself."""
+    S = AD.sound(song)
+    if t <= 0 or t > len(S): return 0.5
+    heard = S[:t]
+    (sc, P, k, fit), tat = find_beat([(list(ln), r) for ln, r in heard])
+    lines = [([(round(d / P, 6), int(round(c / 100.0))) for d, c in ln], round(r / P, 6)) for ln, r in heard]
+    lens, start = _stanza_lengths(lines)
     m = t - start + 1
     eq = sum(1 for L in lens if L == m); ge = sum(1 for L in lens if L >= m)
     return (eq + 0.5) / (ge + 1.0)
 
 def STATE(lines):
-    """lines: [[beats, midi or None], ...] a line, as read_instruments.py hands them. Exact; nothing in it is chance."""
+    """lines: [[beats, midi or None], ...] a line, as read_instruments.py hands them. Nothing in it is chance. ROUNDING,
+    declared (INTERFACE §2): opening-figure lengths to 3 places (beats), sigma to 6 places (cycles), the kinds of length to
+    3 places (beats), the frame's classes to 0.1 cent; the steps and the sign counts are exact integers."""
     song = []
     for ln in lines:
         notes = [(float(d), int(m)) for d, m in ln if m is not None]; rest = sum(float(d) for d, m in ln if m is None)
