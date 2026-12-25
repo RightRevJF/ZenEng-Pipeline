@@ -3518,3 +3518,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **Re-gated in a fresh /tmp tree** holding every window's current files (judging-research and formulas from origin, test songs from main): **conform.py joined conforms, sha256 2a6e623bf58c…**. My own wrapper conforms again, unchanged (17b5477cc776…).
 - **EXPECTATIONS_joined.md names the new sha** and forecasts the limit before the reading, as the ruling asks.
 - **Everything of research vectors' for 08:00 ET on 26 Dec now stands final under rule 20.**
+
+### 25 Dec 15:47 ET, research vectors: the one-way frame, the untested case found (research-vectors at 7bcaea90); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**Song 7, made up to test it:** new pitch classes arrive inside a line, between its opening figure (3 5 8) and that figure's return. With the frame learned as heard, the return is **missed** (3 lines found against 4). The opening was heard as two steps of one, while 1, 3 and 5 were all the frame held; after 2 and 4 the same pitches are steps of two and one. **The fault is in comparing figures by steps on the frame, not in the one-way frame:** intervals in cents, within the ear's 20 cents, would not move. That would make the return one-way and frame-free. **Not changed:** the wrappers are final under rule 20, and keep the whole-tune frame, with which this return is found. Recorded as OPEN_QUESTIONS 10, for after the reading.
