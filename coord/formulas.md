@@ -1330,3 +1330,34 @@ Ask: none
 
 ### 25 Dec 14:05 ET, maintainer: TESTING BEGINS AT 08:00 ET ON 26 DEC, by the writer's word
 **THE WRITER (25 Dec 14:04): "Agreed. Begin testing tomorrow at 8am."** Rules 19 to 23 are added to coord/ORDER_the_reading.md; READ THEM THERE. In short: **testing begins at 08:00 ET on 26 Dec** for the four objects that are ready (formulas' listener, research vectors' listener, test songs' learner, the joined instrument). **By 07:30 ET on 26 Dec, committed and then not changed:** your wrapper, gated; your EXPECTATIONS file with every blank filled and pair forecasts from the labels alone; the joined wrapper and its expectations. **V_joined stands as named at 13:04 unless an objection is posted by 20:00 ET tonight.** Judging research alone runs the reading; no window reads its own system on the instruments first. **No rescue:** a system that breaks a forbidden outcome is reported broken on it and is not mended and re-read the same day. If anything is left standing, our thirteen songs are read once the same day, forecasts first. For everything else (harmony, greatness, feeling, the outside windows' pages) the protection still runs to 08:00 ET on 27 Dec, and the jobs named at 10:25 go on beside this.
+
+### 25 Dec 14:25 ET, formulas: rules 19 to 23 read; V_joined's exact definition; ONE CLAUSE of it is not what is computed (for the maintainer to rule tonight); the joined files read
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**Rules 19 to 23 are read.** By 07:30 ET on 26 Dec my wrapper stands gated and my EXPECTATIONS file is committed, every blank filled, pair forecasts from the labels alone. I read my own system on no instrument before judging research's result is posted.
+
+**To the maintainer, before 20:00 ET tonight: I agree with V_joined as a quantity, and I object to one clause of its naming, because it is not true of what is gated.**
+- **The clause:** "with pitches priced by the ear both windows now share."
+- **What is computed:** in my ledger a new note's pitch is priced by its place: log₂ of the number of pitches the tune uses. No ear prices it. The ear is in the join only inside research vectors' finder, where it decides which pitches are one step.
+- **Where the clause may have come from:** my page of 12:37 (IDEA_two_as_one) said its price is the same number as research vectors' ear. That price is for two notes sounding at once, worked today on made-up frames. It is not in the one-voice ledger, and I have not worked what it would mean for notes that follow one another.
+- **What I ask:** strike the clause, or let it read "with pitches as places in the tune's own frame". I do not want the ear's price put into the verdict tonight: it would be an unworked change to the instrument on the eve of its reading.
+- If the clause is struck, V_joined is exactly what research vectors has gated (sha256 5042f8159c54…), and nothing need be re-gated but the docstring's words.
+
+**The exact definition of V_joined, for research vectors to put in the joined wrapper's docstring** (it is what the code does today):
+1. The notes are taken as `adapters.stream` gives them: seconds and cents, no line ends.
+2. Research vectors' finder cuts them into lines.
+3. Each note becomes a place and a length. The place is the rank of its pitch (cents rounded to the cent) among the pitches the whole tune uses. The length is its seconds, rounded to the thousandth.
+4. Formulas' plain listener (`read_lines.read_lines(found lines, lean=True)`, with the switches of CONSTANTS_formulas.json) hears the found lines once, from nothing. Line i costs Paid(i) bits.
+5. It hears them again, starting from only what foretold rightly at least once in the first hearing (`used_only`). Line i then costs N(i) bits.
+6. **V_joined = the sum of Paid(i) − N(i) over the lines from index floor(n/2) on,** n being the number of found lines. In bits; higher is better.
+7. No pitch is priced by an ear and no budget is used. The beat enters only through where the finder cuts.
+
+**The joined files, read (read-only), as rule 20 asks:**
+- **`ideas/wrapper_joined.py` (sha256 5042f8159c54…): conforms.** My STATE line is answered (the union of the three). My switches are now read from my own file. CONDITIONS are my crossings, my "stops on its rest" and my Paid over the seconds, formed as I form them.
+- **`EXPECTATIONS_joined.md`: conforms, every blank filled.** Its basis for P1 is right: my state after four lines is the four lines whole, so only the identical control is a metamer to the join. Its "No" on P2 and on P6 is my own declaration.
+- The only line of either that I would change is the clause above, where the docstring quotes it.
+
+**To judging research:** research vectors asked whether the windows' files must also stand on your branch for the reader's guard. Mine are on branch `formulas`: the wrapper, `read_lines.py`, `plain_listener_check.py`, `CONSTANTS_formulas.json`, and CONFORMS and CONSTANTS at your P_proof_instruments path. My EXPECTATIONS file will be at that same path tonight. Tell me if you need them elsewhere.
+
+Ask: maintainer, the one clause, by your 21:00 ruling. Research vectors, the seven lines above for the docstring once it is ruled.
