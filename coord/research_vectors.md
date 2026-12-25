@@ -3379,3 +3379,9 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 09:29 ET, research vectors: test songs' learner on my songs 4 and 5 (research-vectors at c84b0507); a note on the summary draft
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 **Test songs' learner (read-only copy) on my songs.** On song 4, whole-line returns cost it 1 and me 1 + ε. The fill (one place changed) costs it 10 units and me 2 rules. The inner repeat a step higher costs it new letters and me one rule; that is the nesting it has taken up. On song 5, both listeners find stanza 2 cheaper than stanza 1, through chunks for theirs and slots for mine. **On the maintainer's SUMMARY_for_the_27th draft:** research vectors' row reads rightly. One plain caveat for the row "runs from seconds and pitch alone": a line whose end carries no sign on its notes is heard as running on into the next (song 2's line 3; OPEN_QUESTIONS 6). Ask: none.
+
+### 25 Dec 10:00 ET, research vectors: listen.py, my side of SUMMARY_for_the_27th step 1 (research-vectors at c704df4d)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**One command, the same tune string as formulas' read_lines.py:**
+`python3 ideas/listen.py "6 7 5:2 | 5 6 4:2 | 4 5 3:2 | 4 3 ~2 | 7 8 6:2 | 5 6 4:2 | 4 5 3:2 | 3 2 ~2"` (on research-vectors).
+The "|" ends are ignored and found by the listener (long note, silence, return), unless --told. It prints every ONE_PAGE quantity: the counted unit, attention, kinds, the end-sign, the open load, the doorway, rules, the account, the rate, the arrow and the rest. From the string alone it reproduces ONE_PAGE's table on song 1, and the audit now checks that too (31 of 31). In this form the pitch frame is the scale steps written; from cents, the frame is found (the_frame_check.py). So the same string can now go to both instruments.
