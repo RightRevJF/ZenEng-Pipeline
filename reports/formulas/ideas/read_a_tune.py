@@ -59,6 +59,24 @@ def wins(bb, second=False):
         Ls.hear(bb, i)
     return out
 
+def misled(bb):
+    """BUILD_4, section 4d: the bits a first hearing pays because held units voted for something that did not come.
+    Bar by bar: what was paid for the vote, less what it would have cost had every wrong vote been withheld.
+    Returns (all of it, the part at crossings, bar by bar)."""
+    Ls = P.L(); per = []; at_x = 0.0
+    for i in range(len(bb)):
+        v = {}; tops = []
+        for _, vv in Ls.predict(bb, i):
+            tops.append(max(vv, key=vv.get))
+            for y, c in vv.items(): v[y] = v.get(y, 0) + c
+        n = sum(v.values()); N = len(Ls.known); x = bb[i]
+        if n == 0: m = 0.0
+        elif x in v: m = log2((n + 1) / (v[x] + 1))
+        else: m = log2((n + 1) * (N - len(v) + 1)) - log2(N + 1)
+        per.append(m); at_x += m if len(set(tops)) > 1 else 0.0
+        Ls.hear(bb, i)
+    return sum(per), at_x, per
+
 def rest_of(notes, p, phi):
     """IDEA_where_it_rests: sizes are doublings of the note inside the bar (when the bar is 2, 4 or 8 notes) and of the bar above it"""
     body = notes[phi:]; N = len(body); sizes = [z for z in (2, 4) if z < p and p % z == 0]; z = p
@@ -67,7 +85,10 @@ def rest_of(notes, p, phi):
     tot = {}; cnt = {}
     for i, x in enumerate(body): tot[x] = tot.get(x, 0) + left(i + 1); cnt[x] = cnt.get(x, 0) + 1
     rho = {x: tot[x] / cnt[x] for x in tot}; r = min(rho, key=lambda x: (rho[x], x)); mean = sum(tot.values()) / N
-    return r, mean - rho[r], body[-1], rho
+    # as taught by every note but the last (JOIN_lines_and_lengths): a one-way listener judges the last note by what came before
+    tb = dict(tot); cb = dict(cnt); tb[body[-1]] -= left(N); cb[body[-1]] -= 1
+    rb = {x: tb[x] / cb[x] for x in tb if cb[x]}; before = min(rb, key=lambda x: (rb[x], x))
+    return r, mean - rho[r], body[-1], rho, before
 
 def read_tune(notes, rng_pitches=None, part=False, family=False, tempo=2.0, ones=False, shuffles=200, show=True, label=str):
     P.PART = part; P.FAMILY = family
@@ -89,14 +110,15 @@ def read_tune(notes, rng_pitches=None, part=False, family=False, tempo=2.0, ones
             q = parts[:]; rg.shuffle(q); xs.append(paid_of([b for part_ in q for b in part_]))
         return st.mean(xs) - paid
     W = {z: worth(z) for z in (1, 2, 4)}
-    g1 = wins(bb); g2 = wins(bb, True); r, kappa, last, rho = rest_of(notes, p, phi)
+    g1 = wins(bb); g2 = wins(bb, True); r, kappa, last, rho, r_before = rest_of(notes, p, phi)
+    mis, mis_x, mis_per = misled(bb)
     back = paid_of([P.Bk(b) for b in reversed(bb)])
     ch = P.CH; P.CH = (("e", P.E),); quick = paid_of(bb); P.CH = ch
     sec = N / tempo; dear = max(range(nb), key=lambda i: r1[i][0])
     out = dict(bar=(p, phi), told=told, commit=commit, paid=paid, news=news, learned=paid - news, und=paid - newsu, rote=newsu - news,
                und2=sum(lu[half:]), held=tot[-1], step=tot[-1] - tot[-2] if nb > 1 else 0.0, residue=tot[-1] - L1.held(True)[0], vain=vain,
                depth=max(a[4] for a in r1), X=sum(a[5] for a in r1), W=W, win=st.mean(g1) if g1 else 0.0, win2=st.mean(g2), rest=r, kappa=kappa,
-               on=(last == r), back=back, quick=quick - paid, rate=(paid + bit * (N - nb * p)) / sec, per=[a[0] for a in r1])
+               on=(last == r), back=back, quick=quick - paid, misled=mis, misled_x=mis_x, misled_per=mis_per, rate=(paid + bit * (N - nb * p)) / sec, per=[a[0] for a in r1])
     if show:
         w = lambda v: "n/a" if v is None else "%+.1f" % v
         print("notes %d; pitches to choose from %s (%.2f bits a new note); tempo %.1f notes a second (%.0f seconds)" % (N, rng_pitches or len(set(notes)), bit, tempo, sec))
@@ -105,12 +127,13 @@ def read_tune(notes, rng_pitches=None, part=False, family=False, tempo=2.0, ones
         print("THE LEDGER   Paid %.2f; News %.2f; Learned %.2f = understood %.2f + rote %.2f" % (paid, news, paid - news, paid - newsu, newsu - news))
         print("             by bar: " + " ".join("%.2f" % a[0] for a in r1))
         print("HELD         at the end %.2f bits; last step %+.2f; residue %.2f; in vain %.2f of all held" % (out['held'], out['step'], out['residue'], vain))
-        print("THE NEST     %d deep; crossings %d" % (out['depth'], out['X']))
-        print("THE REST     %s, taught at %.2f slots; the tune stops on %s (%s)" % (label(r), kappa, label(last), "on its rest" if last == r else "off its rest"))
+        print("THE NEST     %d deep; crossings %d; misled %.2f bits of Paid, of which %.2f at crossings" % (out['depth'], out['X'], mis, mis_x))
+        print("THE REST     %s, taught at %.2f slots; the tune stops on %s (%s); the rest taught before the last note: %s" % (
+              label(r), kappa, label(last), "on its rest" if last == r else "off its rest", label(r_before)))
         print("TWO DISTANCES  order worth: bars %s, pairs of bars %s, fours %s | understood in the second half %.2f" % (w(W[1]), w(W[2]), w(W[4]), out['und2']))
         print("THE BUDGET   %.2f bits a second over the tune; dearest bar is bar %d, %.2f bits a second; best guess right %.2f, on a second hearing %.2f" % (
               out['rate'], dear + 1, r1[dear][0] / (p / tempo), out['win'], out['win2']))
-        print("NOT RESTED ON  backwards Paid %.2f (%s); what the four changes spare %.1f bits" % (back, "dearer" if back > paid else "cheaper", quick - paid))
+        print("NOT RESTED ON  backwards Paid %.2f (%s); what the four changes spare %.1f bits" % (back, "the same" if abs(back - paid) < 0.005 else "dearer" if back > paid else "cheaper", quick - paid))
     P.PART = False; P.FAMILY = False; P.FRESH = 8.0
     return out
 

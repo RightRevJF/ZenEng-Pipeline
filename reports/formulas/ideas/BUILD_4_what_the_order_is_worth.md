@@ -190,6 +190,34 @@ Counted on the 2,604 made-up tunes that have been read for understood and rote (
 - **A random order does not grow more understood by being longer** (12.5 against 11.7), and at 32 bars it can no longer be got by rote at all: the room overflows. The built tunes understand twice as much as a random order for three quarters of the price.
 - **"No crossing" does not survive length.** Every built tune of 32 bars crosses itself one to five times. A tune with form at many sizes has sizes that disagree somewhere. So the budget's last clause has to be read as *few crossings, each one meant*, and the count of them per bar is a reading and not a bar to entry. ONE_PAGE is changed to say so.
 
+## 4d. The price of a crossing, and of being misled (25 Dec)
+
+Section 4c found that "no crossing" cannot be a condition: every built tune of 32 bars has some. So a crossing needs a price on the ledger in place of a ban. It has one, and it turns out to be part of something larger.
+
+    misled at a bar   =  what was paid for the bar  −  what it would have cost had every wrong vote been withheld      bits
+    Misled            =  the sum over the tune.       Paid  =  (Paid with no wrong vote cast)  +  Misled
+
+**By hand, on the first song.**
+- **Bar 7.** One vote, for B; G came. Paid log₂ 8 = 3.00. Had that vote been withheld, nobody votes: log₂ 5 = 2.32. **Misled 0.68.**
+- **Bar 11.** B two votes, G one; B came. Paid log₂(4/2) = 1.00. With the wrong vote withheld, B has two of two: log₂(3/2) = 0.58. **Misled 0.42.**
+- **Bar 15, the crossing.** G two, B two; G came. Paid log₂(5/2) = 1.32; withheld, 0.58. **Misled 0.74.**
+- **Bar 16.** Nine votes, all for T; G came. Paid 5.32; withheld, 2.32. **Misled 3.00.**
+- The song: **4.83 bits misled of 31.28 paid,** and its one crossing accounts for 0.74 of them.
+
+| Tune | Paid | Misled | of which at crossings | Understood in the second half |
+|---|---|---|---|---|
+| a loop; the perfectly nested tune | 22.39 | **0** | 0 | 1.41 |
+| first song | 31.28 | 4.83 | 0.74 (1 crossing) | 0.26 |
+| second song | 35.49 | 5.53 | 0 | 2.95 |
+| third song | 35.08 | 6.47 | 0 | 4.31 |
+| 300 random orders, 16 bars (mean) | 44.7 | 9.4 | | |
+| 200 built tunes of 32 bars (mean) | 59.6 | 17.4 | 4.1 (3.5 crossings) | |
+
+- **A crossing costs about a bit.** It is a small part of being misled: in the 32-bar tunes, 4.1 bits of 17.4.
+- **Misled is what a tune's departures cost on the spot.** A tune that never wrong-foots its listener pays none and teaches nothing late. The three songs, in order, were misled more and understood more late: 4.83 for 0.26, 5.53 for 2.95, 6.47 for 4.31.
+- **So a departure can be read both ways at once:** what it cost when it came (misled), and what came back before the end (understood late). The first song's dearest wrong-footing is its last bar, 3 bits, with no bars left for anything to come back.
+- **For the engine:** a departure in the last bar is the dearest kind and the least repaid. Wrong-foot the listener while there is still time to use what it learns.
+
 ## 5. What it would have the engine do when it writes
 
 - **Read every draft beside its own shuffles.** A draft whose order is worth little is spending the listener's attention on contents it has not arranged.

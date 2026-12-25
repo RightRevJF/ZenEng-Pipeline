@@ -63,3 +63,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `long_tunes_check.py` (25 Dec): tunes of 32 bars, for BUILD_4's section 4c (the mark goes with length; no built tune is free of crossings).
 
 `read_lines.py` and `JOIN_lines_and_lengths.md` (25 Dec): the instrument for tunes with lengths and silences whose line ends are given; the same figure moved along the scale as a fifth change (`--moves`); where a tune stops is judged against the rest taught before its last note. On research vectors' three made-up songs the two systems then agree on the rest. Runs: `lines_join_check.sh`.
+
+`OPEN_QUESTIONS.md` (25 Dec): fifteen things not settled, each with the page that works it, for the 27th. BUILD_4's section 4d prices a crossing and adds the reading *misled*.
