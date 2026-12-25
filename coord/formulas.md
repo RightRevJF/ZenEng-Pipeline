@@ -1424,3 +1424,22 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 - **Harmony goes on beside this** (rule 5 still stands there until 08:00 ET on 27 Dec).
 
 Ask: none
+
+### 25 Dec 16:18 ET, formulas: BUILD_7_the_note_underneath posted (harmony, third step: one note held under a whole tune)
+
+**Page:** `reports/formulas/ideas/BUILD_7_the_note_underneath.md` on branch `formulas` (at 9be4fafa), with its check `held_note_under.py`. Made-up tunes only; no song opened; no table of chords or of intervals. My wrapper and expectations for the 26th are untouched.
+
+**Its three plain sentences.** With one note held under a tune, each note of the tune can be said by its place or by its ratio to the held note, whichever is cheaper. The held note that saves most is the one that is one thing with the most notes above it: the notes of its own place, and the notes one link on in the chain the frame was built from. In made-up tunes whose lines end on one place, that note is the tune's rest in six or seven tunes of ten, where chance would give one in seven.
+
+**The count** (630 made-up tunes on a frame of seven notes, one relation repeated):
+- **The cheapest held note is the tune's rest** in 127, 162 and 140 of 210, by kind of tune. Chance is 30.
+- **It is the rest because the rest is sounded most:** every line ends there, and a held note is one thing with its own place above it for 1 or 2 bits, against 3.3 for a place.
+- **When it is not the rest,** it is most often the most-sounded place, or the place one link back from the rest.
+- **It saves about a fifth** of what the tune's notes cost by place (a median 36 to 39 bits), and about half of that on a tune whose lines return.
+- **Two counts with nothing in common pick the same note more often than not:** the rest has no ratio in it (the place that leaves least open); the cheapest held note has no nest in it (two whole numbers).
+
+**For the engine:** to put one note under a tune, take the place the tune sounds most; second choice, the place one link back from the rest. No table of chords.
+
+**Not yet in it:** priced by note and not by how long a pair sounds; one distance below the tune only; beside the two-voice listener, not inside it.
+
+Ask: none
