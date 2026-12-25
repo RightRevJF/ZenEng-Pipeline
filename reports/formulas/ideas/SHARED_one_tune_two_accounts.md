@@ -39,4 +39,4 @@ On their scale my listener reads these as: first song, Paid 38.0 at bars of 2 (4
 - **One tune for both:** their song and my third song, each read by both accounts on this scale. My half of both is above.
 - **Two lacks, one on each side, and each is what the other has:** mine sees likeness only whole, under four changes; theirs sees likeness in part but not place. A listener with both is the join.
 
-**Added 25 Dec:** point 4 is mended as to price in BUILD_5_likeness_in_part. With it my listener finds their song's own bar of four notes and reads the song for 85.2 bits. What is left is the room: each near-alike figure still takes a whole place.
+**Added 25 Dec:** point 4 is mended as to price in BUILD_5_likeness_in_part. With it my listener finds their song's own bar of four notes and reads the song for 92.4 bits, and near-alike figures now share a place in its room (the song is held as two families).

@@ -16,6 +16,7 @@ SIZES = (16, 8, 4, 2)
 FRESH = 8.0
 CAP = 4
 PART = False   # likeness in part (BUILD_5): off by default, so every earlier page's figures stand
+FAMILY = False # with PART: near-alike figures share a place in the room (BUILD_5, section 6)
 
 class L:
     def __init__(s):
@@ -23,9 +24,9 @@ class L:
         s.known = set()        # every bar that can be had from a held figure by a change
         s.tab = {z: [] for z in SIZES}   # completed units, every occurrence
         s.used = set()
-        s.alt = 0; s.heard = 0; s.figprice = {}
+        s.alt = 0; s.heard = 0; s.figprice = {}; s.head = {}
     def copy(s):
-        n = L(); n.used = set(s.used); n.alt = s.alt; n.heard = s.heard; n.figprice = dict(s.figprice); n.figs = list(s.figs); n.known = set(s.known); n.tab = {z: list(v) for z, v in s.tab.items()}; return n
+        n = L(); n.used = set(s.used); n.alt = s.alt; n.heard = s.heard; n.figprice = dict(s.figprice); n.head = dict(s.head); n.figs = list(s.figs); n.known = set(s.known); n.tab = {z: list(v) for z, v in s.tab.items()}; return n
     def predict(s, bars, i):
         """returns (size used or 0, votes dict, n, live sizes with their top votes)"""
         live = []
@@ -63,20 +64,22 @@ class L:
             # a new bar is paid for the cheapest way it can be said: raw, or as a known bar with k notes changed.
             # Being ready for a change has its own price: the chance of one is (changes so far + 1) / (bars so far + 2).
             pi = (s.alt + 1) / (s.heard + 2); keep = (1 / (n + 1)) / (N - len(votes) + 1); q = 2 ** (FRESH / len(x))
-            price = FRESH; changed = False
+            price = FRESH; changed = False; base = None
             if not new: cost += -log2(1 - pi)
             else:
                 best = -log2(keep) - log2(1 - pi) + FRESH
                 for y in s.known:
                     k = sum(1 for u, w in zip(y, x) if u != w)
-                    if len(y) != len(x) or k == 0 or k > len(x) // 2: continue
+                    if len(y) != len(x) or k == 0 or 2 * k >= len(x): continue      # alike = more notes the same than changed
                     edit = log2(comb(len(x), k)) + k * log2(max(q - 1, 1))
                     c = -log2(votes[y] / (n + 1) if y in votes else keep) - log2(pi) + edit
-                    if c < best: best = c; changed = True; price = min(FRESH, log2(max(N, 1)) + edit)
+                    if c < best: best = c; changed = True; base = y; price = min(FRESH, log2(max(N, 1)) + edit)
                 cost = best
             s.heard += 1; s.alt += 1 if changed else 0
             if new:
                 s.figs.append(x); s.figprice[x] = price
+                bf = next((f for f in s.figs if base is not None and s.key((f,)) == s.key((base,))), None)
+                s.head[x] = s.head.get(bf, bf) if bf is not None else x
                 for _, r in CH: s.known.add(r(x))
         elif new:
             cost += FRESH; s.figs.append(x)
@@ -100,6 +103,20 @@ class L:
             reps = {}
             for k, U in enumerate(s.tab[z]): reps.setdefault(s.key(U), []).append(k)
     def trimfigs(s):
+        if PART and FAMILY:
+            use = lambda f: sum(1 for U in s.tab[2] for b in U if s.key((b,)) == s.key((f,)))
+            fam = lambda: {h: [f for f in s.figs if s.head.get(f, f) == h] for h in dict.fromkeys(s.head.get(f, f) for f in s.figs)}
+            F = fam()
+            while len(F) > CAP:                                   # the room counts families
+                h = min(F, key=lambda h: (sum(use(f) for f in F[h]), min(s.figs.index(f) for f in F[h])))
+                for f in F[h]: s.figs.remove(f)
+                F = fam()
+            for h, mem in F.items():                              # and a family holds at most CAP forms
+                while len(mem) > CAP:
+                    d = min((f for f in mem if f != h), key=lambda f: (use(f), s.figs.index(f)))
+                    mem.remove(d); s.figs.remove(d)
+            s.known = set(r(f) for f in s.figs for _, r in CH)
+            return
         while len(s.figs) > CAP:
             use = {f: sum(1 for U in s.tab[2] for b in U if s.key((b,)) == s.key((f,))) for f in s.figs}
             drop = min(s.figs, key=lambda f: (use[f], s.figs.index(f)))

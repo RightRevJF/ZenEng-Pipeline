@@ -2,6 +2,8 @@
 
 Rule 17, deepening Job B. SHARED_one_tune_two_accounts found that "a figure that differs from another by one note is a stranger to my listener." This page mends the price of that, by the system's own rule and no new idea. Paper only, made-up tunes only. The change is behind a switch in `plain_listener_check.py` that is off by default, so every earlier figure stands; the counts are the last part of `shared_reading_check.py`.
 
+**Corrected 25 Dec, an hour after posting.** The first version let a bar count as "like" another when up to half its notes were changed. That made fgfg a form of abcd (turned over, backwards, two notes of four changed), which is no likeness. The rule is now: **more notes the same than changed.** I saw the far-fetched case before it affected any figure I cared about, and I record the change here and not silently. Every number below is by the corrected rule; the first version's total for test songs' song was 85.2, and is now 92.4. Section 4 is new: near-alike figures share a place.
+
 ## 1. The rule: the least-cost rule again
 
 BUILD_3 had the listener carve the tune where carving costs least. The same rule, applied to a bar it has not heard before:
@@ -13,8 +15,8 @@ BUILD_3 had the listener carve the tune where carving costs least. The same rule
 
 - **Likeness becomes a price and stops being yes or no.** The four changes of BUILD_the_ledger are the likenesses that cost nothing. A bar one note away costs a little. A bar unlike anything costs its full length.
 - **Being ready for a changed note is itself paid for.** Before each bar the listener allows a chance (changes so far + 1) / (bars so far + 2) that the bar will be a changed one. If none ever comes, that readiness costs log₂(bars + 1) bits over the tune: 4.09 bits for sixteen bars. This is the only thing it adds to a tune with no near-likenesses.
-- **A limit:** no more than half the notes may be changed. Past that the bar is not like the other in any useful sense.
-- **New constants: none.** The half is the only choice made, and it is not taken from a song.
+- **A limit:** a bar is like another only if more of its notes are the same than are changed. So in a bar of four, one note may differ; in a bar of two, none.
+- **New constants: none.** "More the same than changed" is the only choice made, and it is not taken from a song.
 
 ## 2. Two bars by hand
 
@@ -26,31 +28,49 @@ Test songs' made-up song on their scale (a new note costs log₂ 26 = 4.70 bits)
   - As abcd with one note changed: log₂ 5 (which bar) + log₂ 3 (a change came, at 1 in 3) + log₂ 4 (which place) + log₂ 25 (the new note) = 2.32 + 1.58 + 2.00 + 4.64 = **10.55.**
   - The listener pays 10.55. Without likeness in part it paid 21.12.
 
-The whole song, bar by bar: 19.80, 10.55, 16.04, 11.08, 5.67, 8.04, 5.50, 8.49. **Total 85.2 bits, where it was 140.8.**
+- **Bar 3, fgfg.** Eight bars are known, nobody votes, and nothing known is one note away. Raw: log₂ 9 + 1 (ready at 2 in 4, none came) + 18.80 = **22.97.**
+
+The whole song, bar by bar: 19.80, 10.55, 22.97, 11.67, 5.09, 8.45, 5.09, 8.81. **Total 92.4 bits, where it was 140.8.**
 
 ## 3. The shared tunes again (test songs' scale; the bar found, not told)
 
-| Tune | Before: bar found; Paid | With likeness in part: bar found; Paid | Understood; rote (room for 4) | Understood; rote (room for 6) | Test songs' learner, Paid |
-|---|---|---|---|---|---|
-| their song | 2 notes; 105.8 | **4 notes; 85.2** | 7.1; 4.9 | 26.5; 40.8 | 100.1 |
-| their "difference first" | 1 note; 94.8 | **4 notes; 85.2** | 7.1; 4.9 | 26.5; 40.8 | 101.3 |
-| their loop | 2 notes; 23.8 | 2 notes; 27.9 | 20.0; 1.7 | 20.0; 1.7 | 41.5 |
-| my first song | 2 notes; 38.0 | 2 notes; 43.1 | 24.1; 3.6 | the same | |
-| my third song | 2 notes; 41.9 | 2 notes; 46.9 | 27.0; 1.8 | the same | |
+| Tune | Before: bar found; Paid | With likeness in part: bar found; Paid | Test songs' learner, Paid |
+|---|---|---|---|
+| their song | 2 notes; 105.8 | **4 notes; 92.4** | 100.1 |
+| their "difference first" | 1 note; 94.8 | **4 notes; 92.4** | 101.3 |
+| their loop | 2 notes; 23.8 | 2 notes; 27.9 | 41.5 |
+| my first song | 2 notes; 38.0 | 2 notes; 43.1 | |
+| my third song | 2 notes; 41.9 | 2 notes; 46.9 | |
 
-Plainly:
 - **The listener now finds their song's own bar.** Before, it had to carve the tune into pairs, or single notes, to make sense of it. Now the lines of four are the cheapest carving, and the two songs that differ only in where the odd note falls cost it the same.
-- **It reads their song for less than their own learner does** (85.2 against 100.1) on their scale.
+- **It reads their song for a little less than their own learner does** (92.4 against 100.1) on their scale.
 - **Tunes with nothing near-alike pay only for being ready:** 3 to 5 bits.
-- **The room is now what binds.** Their song has six kinds of line, alike in pairs and threes. With room for four the listener understands 7.1 bits of it; with room for six, 26.5. Each near-alike figure still takes a whole place.
 
-## 4. What is left
+## 4. Near-alike figures share a place (built 25 Dec, behind a second switch)
 
-1. **Near-alike figures should share a place.** A figure held as "that one, with its last note changed" is a small thing, and the room should count it as less than a whole kind. That is what test songs' chunk does, and it is the next step here.
-2. **A vote does not yet reach a near miss.** When the listener expects abcd and abce comes, it pays for abcd's vote and then for the change, which is right. But a held unit that contains abce cannot yet vote for abci.
-3. **The cheapest single way is taken, not the sum of all ways.** The sum would be a little cheaper and is the exact price; the single way is what can be worked by hand.
+With likeness priced, the room became what bound: their song has six kinds of line, alike in threes, and room for four.
+
+**The rule.** A figure first said as "that one, changed" joins that one's family. **The room counts families, and a family holds up to four forms.** This is the room of BUILD_the_ledger carried one level down (four kinds of thing at each size, and four forms of a kind), and adds no constant.
+
+Their song, at its bar of four:
+
+| | Room for 4, each figure a place | Room for 6, each figure a place | **Room for 4, families share a place** |
+|---|---|---|---|
+| Paid | 92.4 | 92.7 | 92.7 |
+| Understood | 6.4 | 33.9 | **33.9** |
+| Rote | 12.3 | 42.2 | 42.2 |
+
+- **Two families hold the song:** abcd with abce and abci; fgfg with fgfh and fgfd. With families, room for four does exactly what room for six did without them.
+- **My own tunes are untouched** by either switch beyond the 3 to 5 bits of readiness: they have no near-alike figures.
+- **Most of what the song teaches this listener is still rote** (42.2 of 76.2): its eight lines are six different things heard once or twice each, and little in it foretells rightly before it ends.
+
+## 4a. What is left
+
+1. **A vote does not yet reach a near miss.** When the listener expects abcd and abce comes, it pays for abcd's vote and then for the change, which is right. But a held unit that contains abce cannot yet vote for abci.
+2. **The cheapest single way is taken, not the sum of all ways.** The sum would be a little cheaper and is the exact price; the single way is what can be worked by hand.
+3. **"Understood in the second half" falls below zero on their song** (−9.4 with each figure a place; 0.2 with families). Having met four changed bars in eight, the listener comes to a second hearing expecting change at better than even odds, and pays for every bar that is exact. That is the readiness doing what it should; it also shows that this reading of "understood late" needs care when the listener's expectations themselves have moved.
 
 ## 5. What it would have the engine do when it writes
 
 - **Price a varied return for what it is.** Today a line that returns with one note changed is either "the same" or "different" to a rule. Here it has a price between the two, and the price falls with every such change the song has already made: a song teaches its listener to expect variation.
-- **Spend variation where the room allows.** Each near-alike figure takes a place until item 1 above is built; a tune with more kinds than places teaches less than nothing, however alike the kinds are.
+- **Spend variation inside families.** A varied form of a figure already held costs the listener no new place; a new figure does. A tune with more families than places teaches less than nothing, however good each is.

@@ -48,13 +48,13 @@ if __name__ == "__main__":
             print("   bars of %d%s: Paid %.1f; kinds of figure in the tune %d (room for 4); Learned %.1f = understood %.1f + rote %.1f; understood in the second half %.1f; crossings %d" % (
                   p, " (cheapest)" if p == best else "", r['paid'], r['kinds'], r['learned'], r['und'], r['rote'], r['und2'], r['X']))
         print("   order worth of its 4-note lines, at the cheapest carving: %+.1f" % worth(notes, best))
-    # BUILD_5: the same tunes with likeness in part switched on, for rooms of 4 and of 6
-    for cap in (4, 6):
-        P.PART = True; P.CAP = cap
-        print("== likeness in part on; room for %d kinds" % cap)
+    # BUILD_5: the same tunes with likeness in part switched on
+    for cap, fam in ((4, False), (6, False), (4, True)):
+        P.PART = True; P.CAP = cap; P.FAMILY = fam
+        print("== likeness in part on; room for %d; near-alike figures %s" % (cap, "share a place" if fam else "each take a place"))
         for name, s in TUNES:
             letters = s.replace(' ', ''); notes = [ord(c) - 96 if c.islower() else ord(c) - 64 + 26 for c in letters]
-            rs = {p: read(notes, p) for p in (1, 2, 4, 8)}; best = min(rs, key=lambda p: rs[p]['paid']); r = rs[best]
-            print("   %-30s bars of %d: Paid %.1f; Learned %.1f = understood %.1f + rote %.1f; understood in the second half %.1f; order worth of its lines %+.1f" % (
-                  name, best, r['paid'], r['learned'], r['und'], r['rote'], r['und2'], worth(notes, best)))
-    P.PART = False; P.CAP = 4
+            rs = {p: read(notes, p) for p in (1, 2, 4, 8)}; best = min(rs, key=lambda p: rs[p]['paid']); r = rs[best]; r4 = rs[4]
+            print("   %-30s cheapest: bars of %d, Paid %.1f | at bars of 4: Paid %.1f; Learned %.1f = understood %.1f + rote %.1f; understood in the second half %.1f" % (
+                  name, best, r['paid'], r4['paid'], r4['learned'], r4['und'], r4['rote'], r4['und2']))
+    P.PART = False; P.CAP = 4; P.FAMILY = False
