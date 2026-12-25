@@ -10,10 +10,23 @@ handed to formulas' ledger (read_lines.read_lines, lean, with formulas' own swit
 the same found lines. It was RUN ON NO INSTRUMENT. No chance is used.
 
 WHAT IT DECLARES
-  V            NAMED by the maintainer, 25 Dec 13:04 ET: V_joined = what is understood in the second half of the song
-               (formulas' "understood late", in bits; higher is better), computed on research vectors' found line ends
-               and beat, "with pitches priced by the ear both windows now share". FORMULAS WRITES THE EXACT DEFINITION
-               HERE (the maintainer's word); until it does, V() is formulas' und2 on the found lines, as below.
+  V            V_joined, FIXED by the maintainer's ruling of 25 Dec 15:06 ET: what is understood in the second half of the
+               song, in bits, higher better, computed on research vectors' found line ends, with pitches as places in the
+               tune's own frame. (The clause "with pitches priced by the ear both windows now share" is STRUCK: no ear's
+               price and no budget enter the verdict.) Its exact definition, formulas' seven lines of 14:25:
+                 1. The notes are taken as adapters.stream gives them: seconds and cents, no line ends.
+                 2. Research vectors' finder cuts them into lines.
+                 3. Each note becomes a place and a length. The place is the rank of its pitch (cents rounded to the cent)
+                    among the pitches the whole tune uses. The length is its seconds, rounded to the thousandth.
+                 4. Formulas' plain listener (read_lines.read_lines(found lines, lean=True), with the switches of
+                    CONSTANTS_formulas.json) hears the found lines once, from nothing. Line i costs Paid(i) bits.
+                 5. It hears them again, starting from only what foretold rightly at least once in the first hearing
+                    (used_only). Line i then costs N(i) bits.
+                 6. V_joined = the sum of Paid(i) - N(i) over the lines from index floor(n/2) on, n being the number of
+                    found lines. In bits; higher is better.
+                 7. No pitch is priced by an ear and no budget is used. The beat enters only through where the finder cuts.
+               ITS LIMIT, on record before the reading (formulas, 14:31; the maintainer, 15:06): it is near nothing for a
+               loop, for a song with no returns, and for any song whose second half only returns to its first.
   CONDITIONS   reported beside V and not folded into it (the maintainer's word): Paid per second against a budget of
                ten bits a second (test songs' sourced figure, with its factor of two said); the count of crossings;
                whether the song stops on the rest it taught. CONDITIONS(song) returns them.
@@ -49,7 +62,7 @@ FW = _load("wrapper_formulas", "reports", "formulas", "ideas", "wrapper_formulas
 TS = _load("test_songs_wrapper", "studies", "math_checks_test_songs", "wrapper", "test_songs.py")    # test songs' own wrapper
 
 NAME = "joined"
-V_NAME = "V_joined (the maintainer, 25 Dec 13:04): understood in the second half (bits), on research vectors' found lines and beat"
+V_NAME = "V_joined (fixed 25 Dec 15:06): understood in the second half (bits), on research vectors' found line ends, pitches as places in the tune's own frame"
 V_SIGN = "higher is better (formulas' declaration)"
 LINE_ENDS = "found"
 CLAIMS_SUM = False
