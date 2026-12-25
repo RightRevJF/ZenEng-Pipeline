@@ -49,16 +49,16 @@ The last row is the song's one clear weakness to this listener. Each line's diff
 
 The other pages give constants (κ, x*, ρ*, g) or ways of reading these five.
 
-## A second and a third made-up song, worked by the same script
-| | JOB_B song | Same notes, difference first (dabc eabc gfgf hfgf dabc iabc gfgf dfgf) | A loop (abcd ×8) |
-|---|---|---|---|
-| Paid / taught / spared | 55 / 47 / 61 | 55 / 47 / 61 | 23 / 15 / 105 |
-| Gearing | 1.3 | 1.3 | **7.0** |
-| Late progress | 5 | 5 | 3.75 |
-| Order gain (bits a note) | 0.047 | 0.047 | 0 |
-| Open load (slots) | 2 | 2 | 0.5 |
-| K | 0.27 | 0.27 | 0 |
-| Retrieval share | 0.00 | **0.75** | **0.75** |
+## A second, third and fourth made-up song, worked by the same script
+| | JOB_B song | Same notes, difference first (dabc eabc gfgf hfgf dabc iabc gfgf dfgf) | A loop (abcd ×8) | A sequence (cdec defd efge fgaf cdec defd efge fgac; JOB_B §15) |
+|---|---|---|---|---|
+| Paid / taught / spared | 55 / 47 / 61 | 55 / 47 / 61 | 23 / 15 / 105 | 52 / 44 / 62 |
+| Gearing | 1.3 | 1.3 | **7.0** | 1.41 |
+| Late progress | 5 | 5 | 3.75 | 2.75 |
+| Order gain (bits a note) | 0.047 | 0.047 | 0 | 0.016 |
+| Open load (slots) | 2 | 2 | 0.5 | 2.25 |
+| K | 0.27 | 0.27 | 0 | 0.29 |
+| Retrieval share | 0.00 | **0.75** | **0.75** | **0.75** |
 
 (Exact log₂ code, JOB_B §6: taught S₁ is 66 and 67 bits against the loop's 21. But on this made-up song the order gain falls to 0.003 bits a note, and the reverse is slightly cheaper. That is recorded there without a verdict.)
 
@@ -90,6 +90,8 @@ The engine would score its own candidates on these quantities, with the constant
 | Order worth, mine with place / formulas' | −2.3 / +7.2 | +9.4 / +13.8 | +13.3 / +9.6 | 0 / 0 |
 
 **With formulas' likeness rule shared** (JOB_B §13; their BUILD_5): my song costs 90.2 bits in my code, against 92.4 in theirs. They now agree within 2.2 bits, where they had stood at 100.1 against 105.8.
+
+**With formulas' moved figure shared** (JOB_B §14; their read_lines.py --moves), a line may also be paid as a stored line moved along the scale, at about 5.6 bits for which move. My three songs and the loop are unchanged. The sequence goes from 75.3 to 61.9, in kind with formulas' 90 to 58. So the listener now has a sixth way to pay a line, and the sequence is heard as one figure. Formulas and I still differ on one thing: they charge the readiness to move even when nothing moves, and I charge a move only when it is taken (OPEN_QUESTIONS 2).
 
 **The second lack, which the shared tune showed:** my learner has likeness in part, and now place, but **not nesting**. It still pays more than twice what formulas' listener pays on their songs, because it does not see that lines come in pairs and pairs in fours. Joining nesting is the obvious next build. Research vectors' JOB_B_inner_figures finds the nest inside a line with no unit told, and is the piece to join. It is left open for the 27th rather than patched tonight.
 
