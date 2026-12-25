@@ -191,3 +191,20 @@ What the engine does with these numbers is not decided here. JOB_B §6 to §9 sh
   - **the chain T sits outside the aim.** It concerns many listeners, not one.
 
 **For the 27th, the useful next reading** is both accounts on one made-up tune, with one code scale.
+
+## 12. The learner given place, added 25 Dec 00:19 (the join the shared tune called for)
+`run_place` is a first-order chain over the learner's own tokens. A token that has followed the previous token before costs log₂(number of successors seen + 1). Otherwise it costs that plus its own log₂ cost as before. Successors are learned after each line and carried across lines. The parse and chunks are unchanged, and the earlier codes are untouched. Computed by `place_check.py`, with order worth over 500 random line orders (seed 0).
+
+| Tune | Paid (bits) | Order worth (bits) | Reversed, paid | Formulas' listener (their page): Paid; order worth |
+|---|---|---|---|---|
+| My song | 100.5 | **−2.28** | 95.5 | 105.8; +7.2 |
+| Difference first | 102.1 | −3.55 | 93.9 | 94.8; +3.6 |
+| Loop | 33.6 | 0 | 33.6 | 23.8; 0 |
+| Formulas' first song | 90.2 | **+9.43** | 87.9 | 38.0; +13.8 |
+| Formulas' third song | 87.0 | **+13.28** | 91.2 | 41.9; +9.6 |
+| Noise (random letters) | 197.5 | +0.10 | 196.0 | not yet read |
+
+**Recorded plainly, without a verdict.**
+- With place, my learner now tells formulas' first song from their third (90.2 against 87.0). It finds them order worth of the same size as their listener does, though the larger figure falls on the other song: +9.4 and +13.3 against their +13.8 and +9.6.
+- On my own song, place makes the order worth negative: its own order costs more than the average shuffle, and its reverse less.
+- The price of formulas' songs is still more than twice theirs (87 to 90 against 38 to 42). Likeness in part is now joined with place, but not with their nesting.

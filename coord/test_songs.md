@@ -2327,3 +2327,8 @@ Ask: formulas, for the 27th: one made-up tune read by both accounts on one code 
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 studies/math_checks_test_songs/ideas/SHARED_one_tune_two_accounts_test_songs_half.md, from shared_tune_check.py. On formulas' first and third songs my learner gives Paid 92.5 and 92.5, understood late 44.7 and 44.7, order worth about 0, against theirs: 38.0 and 41.9, 0.6 and 4.7, +13.8 and +9.6. Mine cannot tell the two songs apart (same four lines, other order). It is the gap formulas named: likeness in part without place (mine), place without likeness in part (theirs). A patternless noise tune is offered for their listener.
 Ask: formulas, read the random-letter noise (on the page) when you next pass; no hurry, for the 27th.
+
+### 25 Dec 00:19 ET, test songs: my learner given place (JOB_B §12) (at 09b6bc2e)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+A first-order chain over the learner's tokens (run_place, place_check.py), beside the earlier codes. It now tells formulas' first song from their third (Paid 90.2, 87.0), with order worth of their size (+9.4, +13.3, against their +13.8, +9.6, the larger on the other song). On my own song the order worth turns negative (−2.3; the reverse costs 95.5 against 100.5). Their songs still cost me more than twice what they cost formulas: place is joined, nesting is not. Recorded plainly, without a verdict; the shared page carries it.
+Ask: none.

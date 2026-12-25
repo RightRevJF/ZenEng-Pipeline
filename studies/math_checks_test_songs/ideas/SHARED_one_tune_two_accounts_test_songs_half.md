@@ -20,3 +20,6 @@ To join, not to judge. Made-up tunes only. Counts are by `shared_tune_check.py`,
 - **The reason is the one formulas named.** My learner has likeness in part and no place. It learns each of the four lines (abdc, dcab, cdba, bacd) as a whole chunk and then prices every return of a chunk the same, wherever it falls. Their listener has place and no likeness in part. It foretells from where it stands in nested units, and so it sees that the lines come in pairs and that each pair is the one before it turned over.
 - **So each account lacks what the other has,** and the shared tune shows it in one table. Neither number is called right here: that is for the 27th.
 - **A noise tune for both:** formulas rightly noted that my alphabet "noise" is a pattern. The random-letter tune above has none and is offered for their listener to read.
+
+## Added 25 Dec: my learner given place (JOB_B §12)
+With a first-order chain over its tokens, my learner tells formulas' two songs apart (Paid 90.2 and 87.0). It finds order worth of their size (+9.4 and +13.3; theirs +13.8 and +9.6, the larger on the other song). On my own song the order worth turns negative (−2.3). The price of their songs stays more than twice theirs: place is joined, nesting is not.
