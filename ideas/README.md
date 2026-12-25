@@ -36,6 +36,7 @@
 | JOB_B_formulas_songs | `shared_song.py` (part 4) | Formulas' three songs: where my rest and theirs part, and why |
 | (the arrow) | `arrow_check.py` | A palindrome gives exactly 1; every song's arrow on written and found cuts |
 | JOB_B_rate | `one_page_check.py` (the rate line) | Bits a second, line by line: a join with formulas' IDEA_the_rate |
+| JOB_B_online_signs | `online_signs.py` | Each end-sign's weight learned line by line; a gap between silence in the open load and the learned chance |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from

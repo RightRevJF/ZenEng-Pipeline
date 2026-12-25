@@ -1,0 +1,23 @@
+==== song 1
+  line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
+  line 2: signs on its last note ['long', 'return']; chance it ends here 0.92; most end-like other note 0.05
+  line 3: signs on its last note ['long']; chance it ends here 0.46; most end-like other note 0.02
+  line 4: signs on its last note ['silence']; chance it ends here 0.03; most end-like other note 0.03
+  line 5: signs on its last note ['long', 'return']; chance it ends here 0.98; most end-like other note 0.07
+  line 6: signs on its last note ['long', 'return']; chance it ends here 0.99; most end-like other note 0.05
+  line 7: signs on its last note ['long']; chance it ends here 0.77; most end-like other note 0.04
+  line 8: signs on its last note ['silence']; chance it ends here 0.20; most end-like other note 0.04
+==== song 2
+  line 1: signs on its last note ['long', 'return']; chance it ends here 0.50; most end-like other note 0.50
+  line 2: signs on its last note ['long']; chance it ends here 0.41; most end-like other note 0.03
+  line 3: signs on its last note ['none']; chance it ends here 0.03; most end-like other note 0.03
+  line 4: signs on its last note ['long', 'silence']; chance it ends here 0.75; most end-like other note 0.08
+  line 5: signs on its last note ['long']; chance it ends here 0.77; most end-like other note 0.04
+  line 6: signs on its last note ['long', 'silence']; chance it ends here 0.98; most end-like other note 0.04
+==== song 4
+  line 1: signs on its last note ['long']; chance it ends here 0.50; most end-like other note 0.50
+  line 2: signs on its last note ['long']; chance it ends here 0.71; most end-like other note 0.06
+  line 3: signs on its last note ['long', 'silence', 'return']; chance it ends here 0.81; most end-like other note 0.03
+  line 4: signs on its last note ['long']; chance it ends here 0.72; most end-like other note 0.01
+  line 5: signs on its last note ['long']; chance it ends here 0.81; most end-like other note 0.01
+  line 6: signs on its last note ['long', 'silence']; chance it ends here 0.99; most end-like other note 0.01
