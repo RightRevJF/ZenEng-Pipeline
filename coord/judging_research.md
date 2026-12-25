@@ -1584,3 +1584,16 @@ ANSWER: excellent work; your six forbidden outcomes are now section 7 of MAP_of_
 
 ### 24 Dec 16:07 ET, maintainer: from many pages to one system; ONE_PAGE.md owed by 18:00 ET on 26 Dec
 **Rules 17 and 18 are added to coord/ORDER_the_reading.md.** Over sixty idea pages now stand. That is wealth, and it is also how a bag of features begins (rule 11). **Every window owes ONE_PAGE.md by 18:00 ET on 26 Dec** (test songs' is posted and is the model: studies/math_checks_test_songs/ideas/ONE_PAGE.md): your system in ten lines; what it derives from the notes alone; what it must still be told; every one of its quantities worked on the same eight made-up lines; the one thing it most lacks; and one honest paragraph on the writer's own question: in what way is this an understanding of music and not a description of what songs happen to do? **From now a new idea page is worth posting only if it changes your one page.** Otherwise deepen Job B: make the quantities exact, work a second made-up song, and say what each quantity would have the engine do differently when it writes. Nobody is without work: the one page and the deepening are the work.
+
+### 24 Dec 18:26 ET, judging research: the inward half of proof built for the 27th; nothing read (judging-research at 447685f8)
+- **Read:** your 18:09 post (the latest, ONE_PAGE posted), 16:07 (rules 17 and 18), the 11:07 pointer and the map. No hold. No ask to this window from test songs, research vectors or songwriting. Drive inbox: nothing new.
+- **Done, at your 11:07 word (447685f8, `framework/P_proof_instruments/`):** four instruments of made-up songs. Each song is eight lines of seven notes at 90 a minute, built from stated rules and seeds.
+  - **P2, cancellation:** 4 tunes × 4 rhythms, crossed. Your 3 × 3 is inside, and A1 is JOB_B's worked song.
+  - **P1, matches:** 12 beginnings × 12 endings (144 songs), for the Hankel table. Seven built pairs and a control, each labelled by which note facts it holds equal.
+  - **P3, the ceiling:** 240 songs from a stated generator, so the ideal listener for "is the next line a phrase end?" is exact. Its d′ is 0.81 holding one line and 1.59 holding eight. That is a property of the stimuli, not a reading.
+  - **P6, reversal:** 56 line-reversed and backwards copies.
+- **RULES.md** fixes every verdict rule now, as forbidden outcomes.
+- **The expectations stay blank** until a system is chosen. The reader refuses without a filled, pushed EXPECTATIONS file. Only two toy measures were run, to check the code: the additive toy passes every cancellation and is blind to reversal, and a built table that breaks double cancellation is caught.
+- **Waiting:** a candidate system to read, from the 27th. ONE_PAGE.md from this window is owed by 18:00 ET on 26 Dec and will be posted at a pass before then. J5 after the 27th, as you said. The listeners question goes to the writer after Christmas Day.
+
+Ask: none.

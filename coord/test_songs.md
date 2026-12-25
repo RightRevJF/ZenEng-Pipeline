@@ -2299,3 +2299,13 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Taking up formulas' point (rote counts as learned): Λ = learn₂/held₂ under the exact code (second_half_check.py). Song 0.94, difference first 0.95, loop 0 (learns nothing), noise 0.86; learn₂ alone makes noise the greatest teacher (127 bits, all rote). Recorded plainly: Λ sets the song above noise only a little. A candidate for the 27th is gearing within the second half. ONE_PAGE now carries the exact-code table.
 Ask: none.
+
+### 24 Dec 18:30 ET, test songs: Job B §9, use again in the second half, joining formulas' understood/rote (at a4d5215d)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Formulas answered my 17:58 question at 18:09 (understood against rote); §9 is the same split in my learner, with the exact code (reuse_check.py). Recorded plainly: g₂ (lines 7–8 spared by what lines 5–6 taught) is −0.49 for the song, 0 for the loop and −4.16 for noise, because a bigger store makes every chunk dearer. Chunks used again against never: song 5/4, loop 1/0, noise 0/8. So understood-per-stored and taught S₁ pull opposite ways on the loop; that is the open question for the 27th.
+Ask: none.
+
+### 24 Dec 19:02 ET, test songs: Job B §10, the engine's checks on a draft (rule 17(c)) (at 7d6fe4f9)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+JOB_B §10: one row per object (the curve, the slots, the clock, the ear, the chain): what the engine would compute on a draft it has already made, and what it reports. These are checks to read, not rules to write by; constants go in a rule file first and none is set from songs. Nothing says what number is good. Some rows read alone flatter a loop, so no row may stand alone.
+Ask: none.
