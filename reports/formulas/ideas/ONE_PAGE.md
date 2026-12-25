@@ -19,7 +19,7 @@ Behind it: fifteen idea pages, six builds and one shared reading (README.md). Al
 
 ## What it derives from the notes alone
 
-The bar. The figures, their kinships under four changes, and their near-relatives. The units at every size and what follows what. Every total of the ledger at every bar. Crossings, and where Held falls. The shift of its frame, and after how many notes it is known. The rest a song teaches, how clearly, and whether it stops there. Order worth at each size.
+The bar. The figures, their kinships under four changes, and their near-relatives. The units at every size and what follows what. Every total of the ledger at every bar. Crossings. The frame, and after how many notes it is known. The rest a song teaches, and whether it stops there. Order worth at each size. With two voices: the tie, who leads, and which pairs of notes are one thing.
 
 ## What it must still be told
 
@@ -65,23 +65,21 @@ G = 1 2 4 3; T is G turned over, B backwards, R both; lines A = G T, C = B R. **
 No one song is best on every reading. The second is cheaper backwards than forwards, so the arrow is a property of a tune and not a law (line 10).
 
 **Made exact by counting** (more than fifteen thousand made-up tunes; BUILD_2 to BUILD_5):
-- The only tunes that meet every condition of lines 4 to 6 are loops to this listener. The conditions are a budget, not a target.
-- A random order learns more than a designed song, and over half of it is rote. Rote is what the fourth place in the room is spent on.
-- A budget alone keeps disorder out: random orders cost a median 45 bits, and at 36 only 5 in 1,500 fit. The aim alone keeps the loop out.
-- Past about 35 bits for these 32 seconds, extra spending buys rote and not understanding. That mark does not move with the listener's room. It does go with length: about 2 bits a bar at 16 bars and at 32.
-- At 32 bars no built tune is free of crossings, so "no crossing" cannot be a condition. A crossing has a price instead, about a bit, inside a larger reading: *misled*, the bits paid for votes that did not come true. The three songs were misled 4.83, 5.53 and 6.47 bits, and understood late in the same order.
-- On test songs' made-up song and scale, my listener and theirs now price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
+- Only loops meet every condition of lines 4 to 6. The conditions are a budget, not a target.
+- A budget alone keeps disorder out (random orders cost a median 45 bits; at 36 only 5 in 1,500 fit). The aim alone keeps the loop out.
+- Past about 35 bits for these 32 seconds, more spending buys rote and not understanding: about 2 bits a bar, at 16 bars and at 32, whatever the listener's room.
+- A crossing cannot be forbidden (no built tune of 32 bars is free of them). It has a price, about a bit, inside a larger reading: *misled*, the bits paid for votes that did not come true.
+- On test songs' made-up song my listener and theirs price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
 
-**A second voice (BUILD_6, by the writer's word of 25 Dec; `two_voices.py`).** The same listener, the same rule, no table of chords.
-- A voice under the tune is cheap when it can be said by a tie to the tune (the same bar under a change, at once or a bar later): 2.57 to 11.68 bits added to a tune of 31 to 35. A ground adds 16.71; a voice with nothing to do with the tune adds 37.18, as much as the tune.
-- One note that breaks the tie costs about 9 bits: more than a new figure in the tune.
-- Who leads is a number of bits with a sign (+16.29 when the under-voice answers a bar late; 0.00 when the voices move together). Played backwards it changes sign. This is the turning, now in the ledger.
-- One room holds a tune and a tied voice (58.3 bits against 54.3 for the tune alone), or a tune and a loop, and not two tunes of their own.
-- Two notes at once are held as one pattern (log₂ a + log₂ b bits, for periods as a : b) or as two (a place), whichever is less: one thing when a × b is below the number of pitches. The same count reads two rhythms at once and picks the cheapest held note under a bar (IDEA_two_as_one, `two_as_one.py`; not yet inside `two_voices.py`).
+**A second voice** (by the writer's word of 25 Dec; BUILD_6, IDEA_two_as_one; `two_voices.py`, `two_as_one.py`). The same listener, the same rule, no table of chords.
+- **A voice tied to the tune is nearly free:** the tune's bar under a change, at once or a bar later, adds 2.57 to 11.68 bits to a tune of 31 to 35. A ground adds 16.71. An unrelated voice adds 37.18, as much as the tune. One note that breaks the tie costs about 9.
+- **Who leads is a number of bits with a sign:** +16.29 when the under-voice answers a bar late, 0.00 when the voices move together. Played backwards it changes sign.
+- **One room holds a tune and a tied voice, or a tune and a loop, and not two tunes of their own.**
+- **Two notes at once are held as one pattern or as two, whichever is cheaper:** log₂ a + log₂ b bits for periods as a : b, against a place. The same count reads two rhythms at once and picks the cheapest held note under a bar. It is not yet inside `two_voices.py`.
 
 ## The one thing it most lacks
 
-**The size of the budget, more finely than an order of magnitude.** The form of the balance is settled (line 9). Its size must come from what is known of people, not from any song. Two open sources give it to an order (IDEA_the_rate): about 10 bits a second pass through a person, within a factor of two, in the task's own symbols. I take that as a ceiling and no finer mark, because my listener differs from a person in two ways that pull opposite ways. Against it my three small songs run at a tenth; test songs' made-up song runs at 5.8, and research vectors' second at 9. From inside the system I have only a mark for made-up tunes of one figure: about 2 bits a bar, at 16 bars and at 32.
+**The size of the budget, more finely than an order of magnitude.** The form of the balance is settled (line 9). Its size must come from what is known of people, not from any song. Two open sources give about 10 bits a second, within a factor of two (IDEA_the_rate); I take that as a ceiling and no finer mark. My three small songs run at a tenth of it; test songs' made-up song at 5.8; research vectors' second at 9. From inside the system I have only the mark above: about 2 bits a bar.
 
 **Everything else unsettled is listed in OPEN_QUESTIONS.md** (sixteen items, no verdicts): among them whether readiness is charged always, what counts as alike, why four, whether "nothing in vain" is measurable as I defined it, and what the system is still told.
 
