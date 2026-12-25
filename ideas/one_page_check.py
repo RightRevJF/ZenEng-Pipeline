@@ -16,7 +16,7 @@ def shape(ln): p = [x[2] for x in ln]; return tuple((d, b - a) for (d, a), b in 
 def steps(ln): p = [x[2] for x in ln]; return tuple(b - a for a, b in zip(p, p[1:]))
 def nruns(sh): return 1 + sum(1 for a, b in zip(sh, sh[1:]) if a != b) if sh else 1
 def kdiff(a, b): return sum(1 for x, y in zip(a, b) if x != y) + abs(len(a) - len(b)) if len(a) == len(b) else 99
-def check(song, name):
+def check(song, name, tempo=120.0):
     print(f"######## {name}")
     L, T = lines_of(song); notes = [n for ln, r in L for n in ln]
     kl = kinds([d for _, d, _ in notes])
@@ -47,16 +47,18 @@ def check(song, name):
     print(f"attention: rms miss {sig:.3f}; largest weighted miss z = {big[0]:.1f} at note {big[2-1]+1} (miss {big[3]:+.2f} against an aim of {big[2]:.3f}); "
           f"a note 0.1 late at the end would weigh {0.1/sig:.1f}")
     print(f"kinds of length (modes at h = 0.25 octave): {len(kl)}: centres {[round(x,2) for x in kl]}")
-    o, stz, H, omega, peak, lag, Ts = load(song)
+    o, stz, H, omega, peak, lag, Ts = load(song, tempo)
     k1 = next(i for i, x in enumerate(o) if x[4]) + 1                        # lines in the first stanza
     first = [n for ln, r in L[:k1] for n in ln]; ends = {ln[-1][0] for ln, r in L[:k1]}
     n11 = sum(1 for oo, d, p in first if oo in ends and q(d) > dmed); n10 = sum(1 for oo, d, p in first if oo not in ends and q(d) > dmed)
     Ne, Nn = len(ends), len(first) - len(ends)
     wp = math.log(((n11+.5)/(Ne+1))/((n10+.5)/(Nn+1))); wm = math.log(((Ne-n11+.5)/(Ne+1))/((Nn-n10+.5)/(Nn+1)))
-    print(f"sign (long last note), learned from stanza 1 ({k1} lines): on {n11}/{Ne} ends, {n10}/{Nn} others; w+ = {wp:+.2f}, w- = {wm:+.2f}")
+    post = math.log(Ne / Nn) + wp
+    print(f"sign (long last note), learned from stanza 1 ({k1} lines): on {n11}/{Ne} ends, {n10}/{Nn} others; w+ = {wp:+.2f}, w- = {wm:+.2f}; "
+          f"chance of an end at a later long note {1 / (1 + math.exp(-post)):.2f}")
     for i, (s, e2, c, cue, cl) in enumerate(o):
         print(f"  line {i+1}: certain at {c:4.1f} by {cue:8s} open {c-s:3.1f} beats{'  (closes a stanza)' if cl else ''}")
-    print(f"open load: held {H:.1f} slot-s, mean {omega:.2f}, peak {peak}, uncertain-end time {lag:.1f} s; stanzas {stz}")
+    print(f"open load (tempo {tempo:g}): held {H:.1f} slot-s, mean {omega:.2f}, peak {peak}, uncertain-end time {lag:.1f} s; stanzas {stz}")
     for a, c in stz:
         lam = sum(1 for s, e2, cc, cue, cl in o if s < c < cc)
         print(f"doorway: open when the stanza ({a}, {c}) closes = {lam}")
@@ -73,7 +75,7 @@ def check(song, name):
            [steps(x[0]) + tuple(round(q(y[1]), 3) for y in x[0]) for x in L[:i]]) == 0 else f"{c:g}" for i, c in enumerate(cost)]
     print(f"rules per line {lab}; total {sum(cost):g} (literal {len(notes)} notes)")
     print(f"account: {acc} bits against {3*len(notes)} literal; first re-telling at note {red[0][0] if red else '-'}")
-    rs, _ = reverse(song); hb = load(rs)[2]
+    rs, _ = reverse(song); hb = load(rs, tempo)[2]
     print(f"arrow: held backwards / forwards = {hb/H:.2f}")
 song2 = [([(.5,3),(.5,4),(.5,5),(1,4),(2,2)], 0.0),        # A
          ([(.5,4),(.5,5),(.5,6),(1,5),(2,3)], 0.0),        # A one step higher (a fill)

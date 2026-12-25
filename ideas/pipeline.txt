@@ -1,0 +1,87 @@
+######## song 1 in a major frame: 7 classes found, steps between them [108, 192, 192, 107, 200, 202, 198] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.7, 6.2, 6.2, 6.2], mean 6.61; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## song 2 in a major frame: 7 classes found, steps between them [108, 200, 192, 98, 198, 214, 190] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.9, 6.2, 5.8, 6.2], mean 6.59; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## song 1 in seven equal steps: 7 classes found, steps between them [164, 163, 178, 172, 174, 170, 180] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5], mean 6.49; nearest interval to a fifth in the frame: 695 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## the ear on each found frame
+   song 1, major frame: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
+   song 2, major frame: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits
+   song 1, seven equal steps: rest = step 2; last note step 1; mean ear cost a note against the rest 4.80 bits
+   song 2, seven equal steps: rest = step 1; last note step 1; mean ear cost a note against the rest 5.09 bits
+song 1 at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
+song 1 at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
+song 1 at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True
+song 2 at 60 bpm (written beat 1.000 s): tatum 0.500 s; beat found 0.500 s (= 0.5 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: False
+     told: kinds of length (modes at h = 0.25 octave): 3: centres [0.5, 1.0, 2.0]
+     found: kinds of length (modes at h = 0.25 octave): 3: centres [1.0, 2.0, 4.0]
+song 2 at 120 bpm (written beat 0.500 s): tatum 0.250 s; beat found 0.500 s (= 1 written beats; onsets on it 52%, w 0.97); every rhythm quantity as when the beat was told: True
+song 2 at 180 bpm (written beat 0.333 s): tatum 0.167 s; beat found 0.333 s (= 1 written beats; onsets on it 52%, w 0.70); every rhythm quantity as when the beat was told: True
+song 3a at 60 bpm (written beat 1.000 s): tatum 1.000 s; beat found 1.000 s (= 1 written beats; onsets on it 100%, w 0.76); every rhythm quantity as when the beat was told: True
+song 3a at 120 bpm (written beat 0.500 s): tatum 0.500 s; beat found 0.500 s (= 1 written beats; onsets on it 100%, w 0.97); every rhythm quantity as when the beat was told: True
+song 3a at 180 bpm (written beat 0.333 s): tatum 0.333 s; beat found 0.333 s (= 1 written beats; onsets on it 100%, w 0.70); every rhythm quantity as when the beat was told: True
+==== song 1 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
+######## song 1 as sound at 120 bpm
+class: median note 1; %H = 43%  passing runs [2.0, 2.0, 2.0, 4.0, 2.0, 2.0, 2.0]  dP = 0.70  spans [4.0, 4.0, 8.0, 4.0, 4.0] -> span kinds [4.0, 7.99] -> unit = held note
+attention: rms miss 0.020; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
+sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others; w+ = +2.42, w- = -1.14; chance of an end at a later long note 0.86
+  line 1: certain at  3.0 by long     open 3.0 beats
+  line 2: certain at  7.0 by long     open 3.0 beats
+  line 3: certain at 11.0 by long     open 3.0 beats
+  line 4: certain at 15.0 by silence  open 3.0 beats  (closes a stanza)
+  line 5: certain at 19.0 by long     open 3.0 beats
+  line 6: certain at 23.0 by long     open 3.0 beats
+  line 7: certain at 27.0 by long     open 3.0 beats
+  line 8: certain at 31.0 by silence  open 3.0 beats  (closes a stanza)
+open load (tempo 120): held 27.0 slot-s, mean 1.69, peak 2, uncertain-end time 1.0 s; stanzas [(0.0, 15.0), (16.0, 31.0)]
+doorway: open when the stanza (0.0, 15.0) closes = 0
+doorway: open when the stanza (16.0, 31.0) closes = 0
+rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes)
+account: 45 bits against 66 literal; first re-telling at note 5
+arrow: held backwards / forwards = 1.52
+   song 1 as sound at 120 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
+==== song 1 as sound at 180 bpm: beat found 0.333 s; 7 pitch classes found
+######## song 1 as sound at 180 bpm
+class: median note 1; %H = 43%  passing runs [2.0, 2.0, 2.0, 4.0, 2.0, 2.0, 2.0]  dP = 0.70  spans [4.0, 4.0, 8.0, 4.0, 4.0] -> span kinds [4.0, 7.99] -> unit = held note
+attention: rms miss 0.020; largest weighted miss z = 0.0 at note 22 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
+sign (long last note), learned from stanza 1 (4 lines): on 3/4 ends, 0/7 others; w+ = +2.42, w- = -1.14; chance of an end at a later long note 0.86
+  line 1: certain at  3.0 by long     open 3.0 beats
+  line 2: certain at  7.0 by long     open 3.0 beats
+  line 3: certain at 11.0 by long     open 3.0 beats
+  line 4: certain at 15.0 by silence  open 3.0 beats  (closes a stanza)
+  line 5: certain at 19.0 by long     open 3.0 beats
+  line 6: certain at 23.0 by long     open 3.0 beats
+  line 7: certain at 27.0 by long     open 3.0 beats
+  line 8: certain at 31.0 by silence  open 3.0 beats  (closes a stanza)
+open load (tempo 180): held 18.0 slot-s, mean 1.69, peak 2, uncertain-end time 0.7 s; stanzas [(0.0, 15.0), (16.0, 31.0)]
+doorway: open when the stanza (0.0, 15.0) closes = 0
+doorway: open when the stanza (16.0, 31.0) closes = 0
+rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes)
+account: 45 bits against 66 literal; first re-telling at note 5
+arrow: held backwards / forwards = 1.52
+   song 1 as sound at 180 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
+==== song 2 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
+######## song 2 as sound at 120 bpm
+class: median note 1; %H = 39%  passing runs [2.5, 2.5, 6.0, 2.5, 2.0]  dP = 1.46  spans [4.5, 8.0, 5.5, 4.0] -> span kinds [4.54] -> unit = span
+attention: rms miss 0.020; largest weighted miss z = 0.0 at note 27 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+kinds of length (modes at h = 0.25 octave): 3: centres [0.5, 1.0, 2.0]
+sign (long last note), learned from stanza 1 (3 lines): on 2/3 ends, 0/10 others; w+ = +2.62, w- = -0.93; chance of an end at a later long note 0.80
+  line 1: certain at  3.5 by long     open 3.5 beats
+  line 2: certain at  8.0 by long     open 3.5 beats
+  line 3: certain at 12.0 by reset    open 3.0 beats  (closes a stanza)
+  line 4: certain at 16.0 by long     open 4.0 beats  (closes a stanza)
+  line 5: certain at 21.5 by long     open 3.5 beats
+  line 6: certain at 25.5 by long     open 3.0 beats  (closes a stanza)
+open load (tempo 120): held 22.0 slot-s, mean 1.60, peak 2, uncertain-end time 0.0 s; stanzas [(0.0, 12.0), (12.0, 16.0), (18.0, 25.5)]
+doorway: open when the stanza (0.0, 12.0) closes = 0
+doorway: open when the stanza (12.0, 16.0) closes = 0
+doorway: open when the stanza (18.0, 25.5) closes = 0
+rules per line ['3', '1+e', '1', '4', '4', '1']; total 14 (literal 27 notes)
+account: 71 bits against 81 literal; first re-telling at note 7
+arrow: held backwards / forwards = 1.88
+   song 2 as sound at 120 bpm, the ear: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits

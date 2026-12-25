@@ -29,7 +29,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
   - a 5% grid tolerance, and beat levels of 1, 2, 3, 4, 6 and 8 tatums.
 - **From test songs:** 20 cents and K₀.
 
-## Every quantity on JOB_B's eight made-up lines (`one_page_check.py`, `the_ear_check.py`, `the_frame_check.py`)
+## Every quantity on JOB_B's eight made-up lines (`run_all.sh`; `pipeline.py` reads them all from sound alone)
 | Quantity | Value |
 |---|---|
 | Spans; counted unit | 4, 4, 8, 4, 4: two kinds, so the held note |
@@ -41,8 +41,10 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 | Rest; the last note | 3 (κ 0.24); stops on 2, off its rest |
 | Ear cost a note (from cents) | 4.54 bits |
 | Rules | 9 + 6ε, against 22 notes |
-| Shortest account | 45 of 66 bits; re-told once, at note 5 |
+| Shortest account | 45 of 66 bits (flat 3 bits a note); 65.6 of 94.1 priced by the ear; re-told once, at note 5 |
 | Arrow | 1.52 |
+
+`pipeline.py` takes the song only as seconds and cents, at 120 and at 180 bpm, and gives this same table. At 180 bpm only the quantities measured in seconds scale: H is 18.0 slot-s and U is 0.7 s.
 
 **Two more made-up songs:**
 - **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.88.
