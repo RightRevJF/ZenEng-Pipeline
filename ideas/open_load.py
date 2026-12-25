@@ -30,6 +30,11 @@ def commits(spec, lead=0.0):
         if c is None and i + 1 < len(L):
             nxt = [n for n in L[i + 1][0] if n[2] > peaks[i]]                     # (c) the first note over this line's peak
             if nxt: c, cue, stanza = nxt[0][0], "reset", True
+            nl = L[i + 1][0]; K = 3                                                # (e) the return: the next line begins with this one's
+            fig = lambda l: (tuple(b[2] - a[2] for a, b in zip(l[:K], l[1:K])), tuple(x[1] for x in l[:K]))
+            if len(ln) >= K and len(nl) >= K and fig(nl) == fig(ln):              #     opening figure; certain once it has sounded
+                cr = nl[K - 1][0] + nl[K - 1][1]
+                if c is None or cr < c: c, cue, stanza = cr, "return", False
         if rest >= dmed: stanza = True                                         # a silence closes a stanza, whichever cue decided the line
         out.append([start, end, c, cue, stanza])
     for i in range(len(out) - 1, -1, -1):                                       # (d) uncommitted: held until the next commit

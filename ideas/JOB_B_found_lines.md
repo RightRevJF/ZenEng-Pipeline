@@ -9,7 +9,7 @@
 |---|---|---|
 | Song 1 | 8 (8) | nothing |
 | Song 3a (sways) | 8 (8) | nothing |
-| Song 2 | **5 (6)** | Lines 3 and 4 are heard as one line, since line 3 ends with no sign on its notes. Rules 3, 1+ε, **5**, 4, 1 (still 14 in all); account still 71 of 81 bits; **two stanzas**, (0, 16) and (18, 25.5), where the written cuts gave three; **arrow 1.60** (written cuts: 1.88). |
+| Song 2 | **5 (6)** | Lines 3 and 4 are heard as one line, since line 3 ends with no sign on its notes. Rules 3, 1+ε, **5**, 4, 1 (still 14 in all); account still 71 of 81 bits; **two stanzas**, (0, 16) and (18, 25.5), where the written cuts gave three; **arrow 1.60** (written cuts: 1.88; with the return as a sign, 1.56 and 1.81). |
 | **Formulas' BUILD song** (64 equal notes, no rests) | **1** | **No note carries an end-sign:** every length is one kind and nothing is silent. So my listener hears one line and one stanza, open for all 32 s (held 64 slot-s). |
 
 **What it says:**

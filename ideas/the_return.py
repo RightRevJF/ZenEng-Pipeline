@@ -29,9 +29,4 @@ if __name__ == "__main__":
         if name.startswith("formulas"):
             at = [sum(len(l) for l, r in lines[:j + 1]) for j in range(len(lines))]
             print(f"   cuts after notes {at}; on formulas' 4-note bar lines (BUILD_3): {sum(1 for a in at if a % 4 == 0)}/{len(at)}")
-            # open load with the return's commit: a line ended by a return is certain K notes into the return
-            sec = 0.5; starts = [0] + at[:-1]
-            held = sum(((at[j] + K if why[j] == "return" else at[j]) - starts[j]) for j in range(len(lines))) * sec
-            print(f"   open load with the return as the sign: held {held:.1f} slot-s, mean {held / (64 * sec):.2f} "
-                  f"(with no sign at all, as one line: 64.0 slot-s); open_load.py does not yet take the return, so the "
-                  f"other quantities are not read here")
+            check(lines, name)

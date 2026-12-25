@@ -48,11 +48,12 @@ def check(song, name, tempo=120.0):
           f"a note 0.1 late at the end would weigh {0.1/sig:.1f}")
     print(f"kinds of length (modes at h = 0.25 octave): {len(kl)}: centres {[round(x,2) for x in kl]}")
     o, stz, H, omega, peak, lag, Ts = load(song, tempo)
-    k1 = next(i for i, x in enumerate(o) if x[4]) + 1                        # lines in the first stanza
+    k1 = next((i for i, x in enumerate(o) if x[4]), len(o) - 1) + 1          # lines in the first stanza (all, if none closes)
     first = [n for ln, r in L[:k1] for n in ln]; ends = {ln[-1][0] for ln, r in L[:k1]}
     n11 = sum(1 for oo, d, p in first if oo in ends and q(d) > dmed); n10 = sum(1 for oo, d, p in first if oo not in ends and q(d) > dmed)
     Ne, Nn = len(ends), len(first) - len(ends)
     wp = math.log(((n11+.5)/(Ne+1))/((n10+.5)/(Nn+1))); wm = math.log(((Ne-n11+.5)/(Ne+1))/((Nn-n10+.5)/(Nn+1)))
+    if n11 + n10 == 0: wp = wm = 0.0                                          # a sign never heard carries no weight either way
     post = math.log(Ne / Nn) + wp
     print(f"sign (long last note), learned from stanza 1 ({k1} lines): on {n11}/{Ne} ends, {n10}/{Nn} others; w+ = {wp:+.2f}, w- = {wm:+.2f}; "
           f"chance of an end at a later long note {1 / (1 + math.exp(-post)):.2f}")

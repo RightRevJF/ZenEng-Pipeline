@@ -20,6 +20,18 @@
   - Mine finds where lines end by the return of their opening, and is told neither.
   - The two agree on where every cut may fall, and differ on which bar lines are cuts.
 
-**What it does not yet do:**
-- `open_load.py` does not take the return as a cue, so the other quantities are not yet read on formulas' song.
-- A line whose opening never returns, like song 2's line 3, is still not cut.
+**Wired through (later the same evening).** `open_load.py` now takes the return as a cue: a line whose next line begins with its own opening figure is certain once that figure has sounded. That gives every quantity on formulas' song:
+
+| Quantity | Formulas' song, read by my listener |
+|---|---|
+| Lines; stanzas | 6 lines, all cut by the return; 1 stanza, the whole song |
+| H; Ω; peak; U | 71.5 slot-s; 2.23; 3; 7.5 s |
+| Rules | 7, 13, 21, 1+ε, 3, 1+ε: 46 for 64 notes |
+| Shortest account | 166 of 192 bits; first re-told at note 50 |
+| Arrow | 1.43 (formulas' own arrow on it, in bit-seconds held in vain: 1.56) |
+
+**Two exactness points it showed:**
+- **A sign never heard was given a weight.** With no long note anywhere, the half counts made w⁺ = +2.13. It is now 0 both ways when a sign has never sounded. Songs 1–3 are unchanged by this.
+- **My rules compare line with line, not inside a line.** A line made of G T G T B R costs as its runs (13 rules), although it repeats within itself. Formulas' nest sees that repetition, and mine does not. That is a join: the nest inside a line is theirs.
+
+**Changed elsewhere by the new cue:** song 2's arrow is 1.81 (it was 1.88), because one line of the reversed song now ends by a return. Song 2 on found cuts gives 1.56 (it was 1.60). Every other number is unchanged.

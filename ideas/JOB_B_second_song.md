@@ -23,7 +23,7 @@
 | Lost at borders λ | 0, 0 | 0, 0, 0 |
 | Rules | 9 for 22 notes | 14 for 27 notes |
 | Shortest account | 45 of 66 bits; re-told at note 5 | 71 of 81 bits; re-told at note 7 |
-| Arrow | 1.52 | 1.88 |
+| Arrow | 1.52 | 1.88 (1.81 since the return became a sign, JOB_B_the_return) |
 
 **What the system says of song 2,** from the notes alone:
 - **It compresses far less than song 1** (88% of literal, against 68%). The slip in line 5 breaks A's frame in two places, so line 5 costs as a new phrase (4 rules) instead of a fill (1 + ε).

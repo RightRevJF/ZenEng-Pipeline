@@ -17,7 +17,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 
 ## Still told
 - **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
-- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. `found_lines.py` reads every quantity on the found cuts. Songs 1 and 3 are unchanged; song 2 reads as five lines, with an arrow of 1.60. Formulas' even 64-note song carries no end-sign at all, so it is heard as one line (JOB_B_found_lines); with the return as a sign, it is cut into six lines, every cut on one of formulas' bar lines (JOB_B_the_return).
+- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. `found_lines.py` reads every quantity on the found cuts. Songs 1 and 3 are unchanged; song 2 reads as five lines, with an arrow of 1.56. Formulas' even 64-note song carries no end-sign at all, so it is heard as one line (JOB_B_found_lines); with the return as a sign, it is cut into six lines, every cut on one of formulas' bar lines (JOB_B_the_return).
 - **Octaves fold.**
 - **The listener's constants,** named, never fitted:
   - σ₀ = 0.02 cycle;
@@ -48,7 +48,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 `pipeline.py` takes the song only as seconds and cents, at 120 and at 180 bpm, and gives this same table. At 180 bpm only the quantities measured in seconds scale: H is 18.0 slot-s and U is 0.7 s.
 
 **Two more made-up songs:**
-- **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.88.
+- **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.81 (1.88 before the return was a sign; reversed, one of its lines now ends by a return).
 - **Song 3** (JOB_B_third_song): its timing sways, and the same late note weighs 2.2 after sway against 5.0 after steadiness.
 
 The same songs sung in seven equal steps cost more to the ear, while every rhythmic quantity is unchanged. What each quantity would have the engine check on a draft is in JOB_B_second_song.
