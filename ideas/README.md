@@ -38,6 +38,7 @@
 | JOB_B_rate | `one_page_check.py` (the rate line) | Bits a second, line by line: a join with formulas' IDEA_the_rate |
 | JOB_B_online_signs | `online_signs.py` | Each end-sign's weight learned line by line; a gap between silence in the open load and the learned chance |
 | (audit) | `audit_one_page.py` (run last by run_all.sh) | Every number ONE_PAGE quotes, checked against the outputs |
+| JOB_B_instrument_join | `instrument_join.sh` (formulas' instrument read-only) | Formulas' instrument on my songs: agree on song 1, part on 2 and 4 |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from

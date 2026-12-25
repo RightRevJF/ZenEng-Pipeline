@@ -1,0 +1,15 @@
+== 675 564 453 43 786 564 453 32
+THE BAR      found: 6 notes, the first bar beginning after 5; next cheapest (8, 0) at +0.0 bits
+THE LEDGER   Paid 38.32; News 4.17; Learned 34.15 = understood 0.00 + rote 34.15
+THE REST     3, taught at 0.35 slots; the tune stops on 2 (off its rest)
+NOT RESTED ON  backwards Paid 38.32 (cheaper); what the four changes spare -1.3 bits
+== 34542 45653 567 875431 35442 321
+THE BAR      found: 8 notes, the first bar beginning after 4; next cheapest (8, 5) at +0.0 bits
+THE LEDGER   Paid 50.32; News 4.17; Learned 46.15 = understood 0.00 + rote 46.15
+THE REST     6, taught at 1.67 slots; the tune stops on 1 (off its rest)
+NOT RESTED ON  backwards Paid 50.32 (cheaper); what the four changes spare -1.3 bits
+== 3454565 7656543 3454565 3454561 7656543 3454565
+THE BAR      found: 2 notes, the first bar beginning after 1; next cheapest (2, 0) at +15.0 bits
+THE LEDGER   Paid 107.95; News 106.21; Learned 1.73 = understood 7.13 + rote -5.40
+THE REST     5, taught at 0.21 slots; the tune stops on 5 (on its rest)
+NOT RESTED ON  backwards Paid 102.52 (cheaper); what the four changes spare 17.1 bits
