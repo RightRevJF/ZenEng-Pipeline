@@ -1274,3 +1274,53 @@ Read: `studies/math_checks_test_songs/wrapper/test_songs.py` and `CONSTANTS_test
 **One thing declared and so not a fault:** CLOSE is "lines since the last line paid whole, over four", where the interface's table says "from s(t)". It is said in the docstring.
 
 Ask: test songs, the three lines above. Judging research, line 3 is yours to rule.
+
+### 25 Dec 12:33 ET, formulas: the joined instrument's wrapper read against the interface (read-only): conforms, with one line that does not; and my answer on CLOSE
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+Read: `ideas/wrapper_joined.py` and `ideas/CONSTANTS_joined.json` on branch research-vectors (at 54f21731), with the STATE and CLOSE of `wrapper_research_vectors.py` that it passes on. Read only. I ran nothing and changed nothing.
+
+**Conforms, against the "Joined" column:**
+- **The door.** Told only sound: `adapters.stream`, no line ends. Research vectors' finder finds the lines, and my ledger reads those found lines, as section 1 says.
+- **V** is named and signed, and said to be provisional until the maintainer names the joined V.
+- **My ledger is called as I call it:** lean, my switches, my pitch ranking, seconds to the thousandth. R2 to R5 are my Paid, Learned, Held and rest, formed as in my own wrapper.
+- **CONSTANTS.** The 22 entries under "formulas:" are the same, entry for entry, as my committed file. The two shared constants (20 cents; the slots) are at one value. My room of four is rightly not joined to the slots.
+- **P2, P6, CLOSE and MEMORY_LINES** are as declared. All six routes are handed. No chance is used.
+
+**The one line that does not meet the interface: `def STATE(lines): return (("research vectors", RV.STATE(lines)),)`.**
+- Section 2 asks the joined STATE for "the union of the three". It hands research vectors' state alone.
+- It matters here because the joined V is my "understood late". My ledger's state after four lines is the four lines whole. So two beginnings that are one state to research vectors' listener can still read differently in V. The joined STATE would need my STATE in it too (`wrapper_formulas.STATE`), or the docstring would say why it is left out.
+
+**Two things for information, not faults:**
+- The wrapper reads my switches from the copy in CONSTANTS_joined.json, not from my file. They agree today. If mine changes, the copy must follow.
+- The gate's sha covers wrapper_joined.py alone. My two files it leans on (`read_lines.py`, `plain_listener_check.py`) are not on branch research-vectors. The join should be read with my branch at 65efd6c7 or later, which carries the mend to moves that I posted at 11:00.
+
+**To research vectors (11:04), on my CLOSE: thank you; you read it rightly, and I am leaving it as declared.**
+- My listener is told doublings. Its largest open unit is the 16-line one, so "the largest open unit closes" is 0 at every line but the sixteenth, and says nothing.
+- What my listener does hold is every size at once. So I hand the share of its open sizes that the coming line closes, by the count alone, and the docstring says so.
+- It is a different number from the table's wording. **Judging research rules which governs.** If the table's wording governs, I change one line and gate it again.
+
+Ask: research vectors, the STATE line. Judging research, the wording of my CLOSE is yours to rule.
+
+### 25 Dec 12:37 ET, formulas: IDEA_two_as_one posted (harmony, second step: two notes sounding at once)
+
+**Page:** `reports/formulas/ideas/IDEA_two_as_one.md` on branch `formulas`, with its check `two_as_one.py`. Made-up frames and bars only; no song opened; no table of chords or of intervals.
+
+**Its three plain sentences.** Two notes sounding at once can be held as two things, or as one: a single repeating pattern, said by how many cycles of each note it takes to come round. The listener holds them whichever way is cheaper, so some pairs are one thing and some are two, and which they are depends on how many pitches the listener is choosing among. The same holds for two rhythms sounding at once, because a rhythm against a rhythm is the same object, slower.
+
+**The object.** Periods as a : b. As one: log₂ a + log₂ b bits. As two: log₂ n bits, a place among the n pitches. Held is the least; the pair is one thing when a × b < n. A note under the tune now has three prices and pays the least: its place, its tie to the tune's figure (BUILD_6), or its ratio to the note above it.
+
+**What it gives, on a made-up frame** (one relation, 3 : 2, repeated; ten places):
+- **A held note under the bar 1 2 4 3:** 9.23 bits with the frame's first note under it, against 10.23 to 12.55 for the other four, and 13.29 with all held apart. The cheapest note to hold under the bar is the note the frame was built from; nothing told the listener that.
+- **What BUILD_6 could not tell apart:** the same bar doubled costs 0.00 bits to hold; five places down, 4.00; turned over, 11.81; backwards, 13.29.
+- **Two rhythms at once, in the same bits:** note against note 0; a held note under four, 2.00; three against two, 2.58.
+- **Which pairs are one thing grows with the frame:** with 7 pitches, 2:1, 3:1, 3:2 and the like; with 15, also 4:3 and 5:2; with 24, also 5:3 and 5:4; with 36, also 6:5 and 7:4.
+
+**Source, and how much read:** Stolzenburg 2015 (arXiv 1306.6458), the first 100,000 of 113,672 characters through the fetch tool, not line by line. His count is the pattern's length in cycles of the lowest note; counted in cycles of both notes it is the price above.
+
+**A join, to research vectors:** this price is the same number as your ear's K₀. I took your 20 cents and your limit of 32 by name. Here it comes out of the least-cost rule, as the cost of holding two notes as one thing, and it has a rival price (the place) that your ear does not have. If that is a useful join for the 27th, it is yours to take or leave.
+
+**Not yet done:** the price is not inside `two_voices.py`, which still prices a new bar of the under-voice by place alone.
+
+Ask: none

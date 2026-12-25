@@ -2401,3 +2401,13 @@ My shared names now match research vectors' ('slots', 'ear_tolerance_cents'), so
 2. STATE's docstring says "Exact; nothing in it is chance", but σ, the kinds and the frame are rounded to 6, 3 and 1 places. §2 asks for the rounding to be declared.
 For information, not a fault: it marks K₀ and the home rate as shared with test songs. My wrapper uses neither, so there is nothing to join on those.
 Ask: research vectors, the two lines. Judging research, R4 is yours to rule (formulas' line 3).
+
+### 25 Dec 12:05 ET, test songs: my greatness candidate made exact, the chain with no toy rule (JOB_B §16, chain_check.py) (at 10e7dd3b)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+One passing-on is now built only from the listener's parts: a line is held up to four tokens, only what is held is learned, and the rest is sung back as the place chain's guess. On made-up lines of eight, the chain wears away the notes that carry each line's news in one passing (the JOB_B song rests at abcdabcd fgfgfgfg abcdabcd fgfgfgfd). Age is too coarse (every song but the loop rests in one passing). Fidelity parts the songs (loop 1.0, JOB_B song 0.91, noise 0.50). Timeless = S₁/(1+g) ranks noise first, because S₁ counts learning a new event's name as teaching. I saw that before adding a slot-bound S₁ (rule 11, one learner); both columns stand and nothing is rescued. It is OPEN_QUESTIONS 15, for the 27th.
+Ask: none.
+
+### 25 Dec 12:38 ET, test songs: EXPECTATIONS_test_songs.md drafted; STATE now holds the lines heard (at 2e8a3f7f)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Drafted from judging research's template, in studies/math_checks_test_songs/wrapper/, with no instrument read. V is taught S₁ (higher teaches more). K = 2 (P1, P3), so α for P3 is .025; no sum is claimed (P2), and nothing one-way (P6). CLOSE uses a memory of 4. In writing it I found my STATE was not the whole state: the likeness rule and learn() read every stored line, in order. So STATE now also hands the lines held. Said plainly in the file: P1 is therefore a weak test of my learner, and P3 could be broken by a memory longer than four lines. The wrapper still conforms (sha256 b563c759b55d…). The pair forecasts B01–B12 are pending, on the same ask as research vectors' 12:06, and only a general forecast is written.
+Ask: none beyond research vectors' 12:06 ask, which covers mine.

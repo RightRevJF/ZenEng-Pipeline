@@ -17,7 +17,10 @@ LENGTHS on a log scale. Events are named by order of first hearing, so the learn
                   for it written inside a wrapper would be a new quantity made for the test; the rest is not a quantity of
                   this listener. So test songs stands outside route R4 unless judging research rules otherwise.
     STATE(lines)  (events known, chunks known, open load of the last line, what the slots hold, the place chain's last
-                  token), as event tuples. What the slots hold is the last line's events not yet taken in as a chunk, at
+                  token, the lines held in the order heard), as event tuples. The last entry is there because this learner
+                  forgets nothing it has held: the likeness rule prices against every stored line, and learn() reads the
+                  lines in order, so without them the state would not be the whole state (added 25 Dec 12:4x, before any
+                  reading). What the slots hold is the last line's events not yet taken in as a chunk, at
                   most four. The clock's phase is NOT in it: STATE is handed beats, not seconds, and the clock's constants
                   (eta, alpha, kappa0) have no source yet (RULES_listener_constants_DRAFT), so a phase would rest on placeholders.
     CLOSE(song,t) min(1, k/4), k = lines heard since the last line paid whole as a stored line (chunk or likeness)
@@ -130,7 +133,7 @@ def STATE(lines):
         for x in r["lines"][:-1]: U.learn(x, prev3, E3, C3); prev3.append(x)
         raw = [t for t, _, israw in U.parse_log(r["lines"][-1], E3, C3) if israw]
         held = tuple(r["back"][t] for t in raw[-SLOTS:])
-    return (E, C, r["s"][-1] if r["s"] else 0, held, last)
+    return (E, C, r["s"][-1] if r["s"] else 0, held, last, tuple(dec(x) for x in r["lines"]))
 
 def CLOSE(song, t):
     sl = _sound_lines(song)[:t]
