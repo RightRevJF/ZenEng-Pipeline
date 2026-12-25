@@ -126,6 +126,36 @@ def p5_pair(r, na, ma, nb, mb, S, P):
         res["against_told_b"] = statistics.mean(len(set(fb(s)) & set(told_ends(s))) / len(told_ends(s)) for s in S + pr)
     return res
 
+def p6_reversed(m, P):
+    """P6 on the RETURN and ENDSIGN songs' reversed copies, read exactly as ../P_proof_instruments RULES.md reads P6"""
+    if not hasattr(m, "V"): return None
+    base = {s["id"]: s for s in P["songs"]}; rows = []
+    for s in P["songs"]:
+        if s["meta"]["family"] == "REVERSED": rows.append((s["meta"]["change"], m.V(base[s["meta"]["made_from"]]), m.V(s)))
+    spread = statistics.pstdev([v for _, v, _ in rows]) or 1.0; out = {}
+    for ch in sorted({c for c, _, _ in rows}):
+        d = [w - v for c, v, w in rows if c == ch]
+        out[ch] = {"n": len(d), "moved_share": statistics.mean(abs(x) > 0.01 * spread for x in d),
+                   "reversed_reads_lower_share": statistics.mean(x < -0.01 * spread for x in d)}
+    return out
+
+def finder_report(m, P):
+    """reported, not a verdict: the share of told line ends a module's R6 marks, and of its marks that are told ends,
+    by how the ENDSIGN songs sign their ends and by RETURN level"""
+    if "R6" not in getattr(m, "ROUTES", {}): return None
+    out = {}
+    for s in P["songs"]:
+        if s["meta"]["family"] not in ("ENDSIGN", "RETURN"): continue
+        k = s["meta"]["family"] + "/" + str(s["meta"]["level"]); t = set(told_ends(s)); f = set(m.ROUTES["R6"](s))
+        a = out.setdefault(k, [0, 0, 0]); a[0] += len(t & f); a[1] += len(t); a[2] += len(f)
+    return {k: {"told_found": round(a / b, 3), "marks_that_are_told": round(a / c, 3) if c else None} for k, (a, b, c) in sorted(out.items())}
+
+def conformed(name, path):
+    f = os.path.join(PI, f"CONFORMS_{name}.txt")
+    if not os.path.exists(f): return False
+    want = hashlib.sha256(open(path, "rb").read()).hexdigest()
+    return open(f).read().split()[:2] == [want, "conforms"]
+
 def read_p5(mods, S, P):
     out = []
     for r in NUMBER + CATEGORY:
@@ -186,6 +216,12 @@ def selftest():
     print("  R6 told ends against ends at long notes: agreement on the instruments", round(d["agree_instruments"], 3),
           "parting", round(d["agree_parting"], 3), "| against told", round(d["against_told_b"], 3))
     print("  P4 shared constant 'slot count' at 4 and 5:", sh["two_values"])
+    fr = finder_report(ToyInterval, P)
+    print("  finder report, toy 'an end at every long note':", {k: v["told_found"] for k, v in fr.items()})
+    assert fr["ENDSIGN/long"]["told_found"] == 1.0 and fr["ENDSIGN/none"]["told_found"] == 0.0
+    class ToyV:
+        V = staticmethod(lambda s: ToyPitch.ROUTES["R2"](s))
+    p6 = p6_reversed(ToyV, P); print("  P6 on the reversed RETURN and ENDSIGN copies, toy pitch cost:", p6)
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--selftest"]: selftest(); sys.exit()
@@ -196,10 +232,13 @@ if __name__ == "__main__":
     for n, p in specs.items():
         exp = os.path.join(PI, f"EXPECTATIONS_{n}.md")
         if not os.path.exists(exp) or "BLANK" in open(exp).read(): sys.exit(f"guard: {exp} missing or has BLANK: refused")
-        paths += [exp, os.path.join(PI, f"CONSTANTS_{n}.json"), p]
+        if not conformed(n, p): sys.exit(f"guard: {n} has not passed conform.py at this module's sha256: refused")
+        paths += [exp, os.path.join(PI, f"CONSTANTS_{n}.json"), os.path.join(PI, f"CONFORMS_{n}.txt"), p]
     guard(paths)
     mods = {n: load(p, n) for n, p in specs.items()}; S, P = songs()
     res = {"P4": {n: {"constants": p4_constants(n, m), "determinism": p4_determinism(f"{n}={specs[n]}")} for n, m in mods.items()},
-           "P4_shared": p4_shared(mods), "P5": read_p5(mods, S, P)}
+           "P4_shared": p4_shared(mods), "P5": read_p5(mods, S, P),
+           "P6_returns_and_endsigns": {n: p6_reversed(m, P) for n, m in mods.items()},
+           "finder_report": {n: finder_report(m, P) for n, m in mods.items()}}
     out = os.path.join(HERE, "READ_join_" + "_".join(sorted(specs)) + ".json"); json.dump(res, open(out, "w"), indent=1, default=str)
     print("written", out)

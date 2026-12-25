@@ -1,0 +1,6 @@
+selftest passed (toy wrappers only; no window's wrapper or system read)
+  good: conforms
+  reads_key: ["C2: the record was read outside adapters.py (['key'] from toy_reads_key.py:3)", 'C3: an output moved when only key, metre, chords, kinds, id or meta changed']
+  reads_meta_quietly: ['C2: the record was read outside adapters.py (items() from encoder.py:263)', 'C3: an output moved when only key, metre, chords, kinds, id or meta changed']
+  unseeded: ['C3: an output moved when only key, metre, chords, kinds, id or meta changed', 'C5: two fresh runs differ (or failed)']
+  bad_r6: ['C4: R6 is not a sorted list of distinct note indices in range']

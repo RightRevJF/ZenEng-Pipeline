@@ -7,6 +7,11 @@ selftest passed (toy measures only; no window's system read)
       {'family': 'MOVE', 'contrast': 'octave against fresh', 'median_sd_a': 0.4736, 'median_sd_b': -2.0089, 'agree': False}
       {'family': 'ORDER', 'contrast': 'rotated against paired', 'median_sd_a': 0.0, 'median_sd_b': 0.0, 'agree': True}
       {'family': 'ORDER', 'contrast': 'nested against paired', 'median_sd_a': 0.0, 'median_sd_b': 0.0, 'agree': True}
-  R4 toy seconds against toy note count: tau_b None | parting: [('60 against 90', False), ('135 against 90', False), ('rotated against paired', True), ('nested against paired', True), ('exact against fresh', True), ('chromatic against fresh', True), ('diatonic against fresh', True), ('octave against fresh', True)]
-  R6 told ends against ends at long notes: agreement on the instruments 0.276 parting 0.227 | against told 0.812
+      {'family': 'RETURN', 'contrast': 'whole against none', 'median_sd_a': -2.6798, 'median_sd_b': -2.604, 'agree': True}
+      {'family': 'RETURN', 'contrast': 'changed_early against whole', 'median_sd_a': 1.9076, 'median_sd_b': 2.046, 'agree': True}
+      {'family': 'RETURN', 'contrast': 'changed_late against whole', 'median_sd_a': 1.9076, 'median_sd_b': 2.046, 'agree': True}
+  R4 toy seconds against toy note count: tau_b None | parting: [('60 against 90', False), ('135 against 90', False), ('rotated against paired', True), ('nested against paired', True), ('exact against fresh', True), ('chromatic against fresh', True), ('diatonic against fresh', True), ('octave against fresh', True), ('whole against none', True), ('changed_early against whole', True), ('changed_late against whole', True)]
+  R6 told ends against ends at long notes: agreement on the instruments 0.276 parting 0.335 | against told 0.762
   P4 shared constant 'slot count' at 4 and 5: {'slot count': [('pitch', 'slots', 4), ('interval', 'slots', 5)]}
+  finder report, toy 'an end at every long note': {'ENDSIGN/long': 1.0, 'ENDSIGN/mixed': 0.375, 'ENDSIGN/none': 0.0, 'ENDSIGN/return': 0.0, 'ENDSIGN/silence': 0.0, 'RETURN/changed_early': 1.0, 'RETURN/changed_late': 1.0, 'RETURN/none': 1.0, 'RETURN/whole': 1.0}
+  P6 on the reversed RETURN and ENDSIGN copies, toy pitch cost: {'line order reversed': {'n': 72, 'moved_share': 0, 'reversed_reads_lower_share': 0}, 'played backwards': {'n': 72, 'moved_share': 0, 'reversed_reads_lower_share': 0}}

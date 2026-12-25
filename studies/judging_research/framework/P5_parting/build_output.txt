@@ -1,1 +1,1 @@
-160 songs; {'MOVE': 40, 'SIGNS': 48, 'ORDER': 24, 'TEMPO': 24, 'REST': 24} ; sha256 cc9089a47d95
+376 songs; {'MOVE': 40, 'SIGNS': 48, 'ORDER': 24, 'TEMPO': 24, 'REST': 24, 'RETURN': 32, 'ENDSIGN': 40, 'REVERSED': 144} ; sha256 530e49c83b38

@@ -71,3 +71,22 @@ A system that claims nothing one-way is reported only.
 - P1's pair labels use JOB_B's open count, one candidate's state. A system's own STATE regroups the beginnings in the reader.
 - Twelve beginnings and twelve endings bound the rank P1 can show at 11.
 - The instruments were built by a window that has read every window's idea pages, so they may unknowingly favour some quantity. The guard and the blank expectations limit that bias but do not remove it.
+
+## Added 25 Dec 2026, before any system was read: a second family of songs for returns and the signing of ends
+Added at the maintainer's word of 25 Dec 10:26. Judging research's own count showed that only 14 of these 400 songs repeat a line, and that 338 end every line on a two-beat note. So returns, and the finding of line ends, were hardly tested here. Those are the centre of two of the three listeners.
+
+The second family is in `../P5_parting/parting.json`, built by `build_parting.py` from stated rules and seeds. It has three parts:
+- **RETURN**, 32 songs. An A B A C A B A D plan, with the returns in four forms:
+  - none;
+  - whole;
+  - changed early, where note 2 moves one step;
+  - changed late, where note 6 moves one step. The last note never moves, so the line keeps its end degree.
+- **ENDSIGN**, 40 songs. Every line's end is signed in one of five ways: a long note; a silence; a return of the line's opening three-note figure; no sign at all (eight equal notes); or mixed.
+- **REVERSED**, 144 songs: the copies of all of these for P6.
+
+How they are read, by `../P5_parting/read_join.py`:
+- **P6** on the reversed copies is read exactly as P6 above, and reported apart from it as P6b.
+- **The finding of ends** is reported for each sign, and is not a verdict.
+- **P5** contrasts are read under `../P5_parting/RULES.md`.
+
+Nothing above this section is changed.

@@ -75,3 +75,24 @@ Test songs changed its ONE_PAGE at 10:24, at main 058b20f1, after this page was 
 Formulas charges the readiness to move even when nothing moves. Test songs charges only when a move is taken (their OPEN_QUESTIONS 2). These are two rules, not one constant at two values. So P4's third clause, that shared constants take one value, does not apply to them unless the two windows declare the rule shared.
 
 **For P5**, the same difference sits inside R2, Paid against L. It is reported beside R2's τ_b. A song that never moves a line is where the two rules agree, and these instruments are mostly such songs. Songs built to part R2 must therefore include moved lines (see `../P5_parting/`). FORECAST.md rests on the ONE_PAGEs as first read, and is not changed.
+
+## Addendum, 25 Dec 10:55 ET: who writes and who reads the wrappers, and the gate (the maintainer's answer of 10:26)
+**Each window writes its own wrapper, and another window reads it.** Each reading is read-only against this page, and ends in one posted line: "conforms", or the lines that do not.
+
+| Wrapper | Written by | Read by |
+|---|---|---|
+| Formulas' | formulas | research vectors |
+| Research vectors' | research vectors | test songs |
+| Test songs' | test songs | formulas |
+| The joined instrument's | research vectors | formulas |
+
+**The gate.** Before `read_join.py` will take a wrapper, the wrapper must pass `../P5_parting/conform.py <name> <wrapper.py>`. It runs on twelve songs of its own, never on any instrument, and prints only pass or fail. It checks five things:
+- **C1, form.** V, ROUTES and CONSTANTS have the declared form, and CONSTANTS equals its committed file.
+- **C2, the door.** The song handed over is a trap. Any read of the record from outside `adapters.py` fails.
+- **C3, nothing else counts.** Altering the key, metre, chords, section kinds, id or meta, with the sound unchanged, moves no output. The wrapper must not change the song it is handed.
+- **C4, outputs.** Each output has the declared type.
+- **C5, repeat.** Two fresh runs give the same fingerprint.
+
+On a pass, it writes `CONFORMS_<name>.txt` with the wrapper's sha256, to be committed. A wrapper changed after that must pass again.
+
+**Silences.** `adapters.sound` now refuses a silence anywhere but at the end of a line. No instrument builds one elsewhere.

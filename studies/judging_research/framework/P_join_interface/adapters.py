@@ -21,8 +21,11 @@ def sound(song):
     q = 60.0 / song["tempo_bpm"]; out = []
     for ln in _lines(song):
         notes, rest = [], 0.0
-        for d, p in ln:
-            if p is None: rest += d * q          # a rest inside a line is carried as silence after the note before it
+        for i, (d, p) in enumerate(ln):
+            if p is None:
+                # a silence may stand only at the end of a line (no instrument builds any other); refused elsewhere
+                assert all(x is None for _, x in ln[i:]), "a silence inside or at the head of a line: refused"
+                rest += d * q
             else: notes.append((d * q, 100 * p))
         out.append((notes, rest))
     return out

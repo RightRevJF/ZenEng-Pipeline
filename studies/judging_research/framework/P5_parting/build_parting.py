@@ -6,7 +6,9 @@ Every song is built by a stated rule from a stated seed. Record shape as ../P_pr
 [length_in_beats, midi] or [length, None] for a silence), plus tempo_bpm. `meta` says how a song was built and which
 contrast it belongs to; a system must not read meta (adapters.py never passes it).
 
-Families (8 seeds each), and the plain fact each varies with all else held:
+Families (8 seeds each), and the plain fact each varies with all else held (RETURN, ENDSIGN and REVERSED were added
+on 25 Dec at the maintainer's 10:26 word, before any system was read, because only 14 of the first instruments' 400
+songs repeat a line and 338 end every line on a two-beat note, so returns and the finding of ends were hardly tested):
   MOVE   (parts R2 Paid~L, R3, R4): lines 5-8 relate to lines 1-4 as  exact | chromatic (+2 semitones, same intervals,
          new pitches, out of the scale) | diatonic (one scale step up: same degrees+1, semitone intervals change) |
          octave (+12) | fresh (new walks to the same endings).                              5 levels x 8 = 40
@@ -18,6 +20,14 @@ Families (8 seeds each), and the plain fact each varies with all else held:
   REST   (parts R5 the rest: length-weighted against least-open): long mid-line notes and line ends on the same degree
          (agree: both on 1) | long notes on 5, every line ending on 1 by a short note and a silence (part) | the swap
          (long notes on 1, ends on 5 by a short note and a silence).                      3 x 8 = 24
+  RETURN (parts R1, R2, R3, R4, R6; the centre of test songs' learner and research vectors' return sign): an A B A C A B A D
+         plan whose returns are none (all fresh) | whole | changed early (note 2 moved one step) | changed late (note 6
+         moved one step; never the last note, so the end degree holds).                  4 x 8 = 32
+  ENDSIGN (parts R1, R6; the finding of ends): every line's end signed by a long note | a silence | a return (each
+         line opens with the same three-note figure, notes all equal) | no sign (eight equal notes, no silence, no
+         figure) | mixed (long, silence, none in turn). Same line-end degrees under every level.  5 x 8 = 40
+  REVERSED: every RETURN and ENDSIGN song with its line order reversed and played backwards (silences kept at the
+         ends of lines), for P6.                                                           144
 """
 import json, random, zlib, hashlib, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "P_proof_instruments"))
@@ -88,6 +98,41 @@ def build():
                 lines.append(ln)
                 r = rng_for("rest", k, i)                             # the same interiors under every level of one seed
             S.append(song(f"REST_{lev}_s{k}", lines, meta={"family": "REST", "level": lev, "seed": k}))
+    # ---- added 25 Dec at the maintainer's 10:26 word, before any system was read: returns and the signing of ends
+    ONE = [1] * 8
+    for k in SEEDS:                                                   # RETURN
+        kinds = walks(k, "ret", [5, 2, 3, 6, 4, 1, 2, 1]); plan = [0, 1, 0, 2, 0, 1, 0, 3]
+        for lev in ("none", "whole", "changed_early", "changed_late"):
+            if lev == "none": lines = [dress(kinds[j], EVEN) for j in range(8)]
+            else:
+                lines, seen = [], set()
+                for j in plan:
+                    degs = kinds[j][:]
+                    if j in seen and lev != "whole":
+                        at = 1 if lev == "changed_early" else 5       # never the last note, so the line's end degree holds
+                        degs[at] += rng_for("ret_change", k, len(lines)).choice([-1, 1])
+                    seen.add(j); lines.append(dress(degs, EVEN))
+            S.append(song(f"RETURN_{lev}_s{k}", lines, meta={"family": "RETURN", "level": lev, "seed": k}))
+    for k in SEEDS:                                                   # ENDSIGN
+        ends = [5, 2, 3, 6, 4, 1, 2, 1]; r0 = rng_for("endsign_fig", k)
+        fig = [4, 4 + r0.choice([-1, 1]), 4 + r0.choice([-2, 2])]                # the opening figure of "return"
+        def line_for(sign, i):
+            r = rng_for("endsign", k, i); prev = 4 if i == 0 else ends[i - 1] - 1
+            if sign == "long": return dress(walk_to(r, prev, ends[i] - 1), EVEN)
+            if sign == "silence": return dress(walk_to(r, prev, ends[i] - 1), [1] * 7) + [[1.0, None]]
+            if sign == "return": return dress(fig + walk_to(r, fig[-1], ends[i] - 1, n=6)[1:], ONE)
+            return dress(walk_to(r, prev, ends[i] - 1, n=8), ONE)                 # none: even notes, no silence, no figure
+        for lev in ("long", "silence", "return", "none", "mixed"):
+            signs = [lev] * 8 if lev != "mixed" else ["long", "silence", "none", "long", "silence", "none", "long", "silence"]
+            S.append(song(f"ENDSIGN_{lev}_s{k}", [line_for(sg, i) for i, sg in enumerate(signs)],
+                          meta={"family": "ENDSIGN", "level": lev, "seed": k, "signs": signs}))
+    base = [s for s in S if s["meta"]["family"] in ("RETURN", "ENDSIGN")]
+    for b in base:                                                    # their reversed copies, for P6
+        L = [ln for sec in b["sections"] for ln in sec["lines"]]
+        notes_bk = lambda ln: [n for n in ln if n[1] is not None][::-1] + [n for n in ln if n[1] is None]
+        for ch, lines in (("line order reversed", L[::-1]), ("played backwards", [notes_bk(ln) for ln in L[::-1]])):
+            S.append(song(b["id"] + ("_LR" if ch.startswith("line") else "_BK"), [[list(n) for n in ln] for ln in lines],
+                          tempo=b["tempo_bpm"], meta={"family": "REVERSED", "made_from": b["id"], "change": ch}))
     return S
 
 CONTRASTS = {   # (family, level against, base level): the contrasts the verdict rule reads, fixed with the build
@@ -96,9 +141,12 @@ CONTRASTS = {   # (family, level against, base level): the contrasts the verdict
     "ORDER": [("rotated", "paired"), ("nested", "paired")],
     "TEMPO": [("60", "90"), ("135", "90")],
     "REST": [("part", "agree"), ("swap", "agree")],
+    "RETURN": [("whole", "none"), ("changed_early", "whole"), ("changed_late", "whole")],
+    "ENDSIGN": [("long", "none"), ("silence", "none"), ("return", "none"), ("mixed", "none")],
 }
-ROUTE_FAMILIES = {"R1": ["SIGNS", "ORDER"], "R2": ["MOVE", "ORDER"], "R3": ["ORDER", "MOVE"],
-                  "R4": ["TEMPO", "ORDER", "MOVE"], "R5": ["REST"], "R6": ["SIGNS", "REST"]}
+ROUTE_FAMILIES = {"R1": ["SIGNS", "ORDER", "RETURN", "ENDSIGN"], "R2": ["MOVE", "ORDER", "RETURN"],
+                  "R3": ["ORDER", "MOVE", "RETURN"], "R4": ["TEMPO", "ORDER", "MOVE", "RETURN"], "R5": ["REST"],
+                  "R6": ["SIGNS", "REST", "RETURN", "ENDSIGN"]}
 
 def check(S):
     """assert, from the notes, that each contrast varies what it says and holds what it says"""
@@ -120,6 +168,20 @@ def check(S):
         for x in r: assert all(abs(sum(d for d, _ in ln) - 8) < 1e-9 for ln in x)
         offs = lambda x, base: [[p - 60 - base if p else None for _, p in ln[:2]] for ln in x]
         assert offs(r[0], 0) == offs(r[2], 0)                                                   # same interior shapes
+        w, e, l8 = (L(B[f"RETURN_{v}_s{k}"]) for v in ("whole", "changed_early", "changed_late"))
+        assert len({tuple(map(tuple, x)) for x in w}) == 4                                       # four kinds, returned whole
+        for x, at in ((e, 1), (l8, 5)):
+            for i in (2, 4, 6, 5):                                                               # every return differs by one note
+                src = {2: 0, 4: 0, 6: 0, 5: 1}[i]
+                dif = [j for j in range(7) if x[i][j] != w[src][j]]; assert dif == [at], (k, i, dif)
+                assert x[i][-1] == w[src][-1]
+        for v in ("long", "silence", "return", "none", "mixed"):
+            x = L(B[f"ENDSIGN_{v}_s{k}"])
+            last = [[p for _, p in ln if p is not None][-1] for ln in x]
+            assert [(p - 60) % 12 for p in last] == [(SCALE[(e - 1) % 7]) for e in [5, 2, 3, 6, 4, 1, 2, 1]], (v, last)
+            if v == "none": assert all(len(ln) == 8 and all(d == 1 for d, _ in ln) for ln in x)
+            if v == "return": assert len({tuple(p for _, p in ln[:3]) for ln in x}) == 1
+    rev = [s for s in S if s["meta"]["family"] == "REVERSED"]; assert len(rev) == 2 * 72
 
 if __name__ == "__main__":
     S = build(); assert len({s["id"] for s in S}) == len(S); check(S)
