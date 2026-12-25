@@ -17,6 +17,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 
 ## Still told
 - **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
+- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. The other scripts do not yet take the found cuts.
 - **Octaves fold.**
 - **The listener's constants,** named, never fitted:
   - σ₀ = 0.02 cycle;
@@ -29,7 +30,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
   - a 5% grid tolerance, and beat levels of 1, 2, 3, 4, 6 and 8 tatums.
 - **From test songs:** 20 cents and K₀.
 
-## Every quantity on JOB_B's eight made-up lines (`run_all.sh`; `pipeline.py` reads them all from sound alone)
+## Every quantity on JOB_B's eight made-up lines (`run_all.sh`; `pipeline.py` reads them from seconds and cents, cut into the written lines)
 | Quantity | Value |
 |---|---|
 | Spans; counted unit | 4, 4, 8, 4, 4: two kinds, so the held note |
@@ -57,7 +58,7 @@ The same songs sung in seven equal steps cost more to the ear, while every rhyth
 - **Formulas:** my rules are their "held", and re-telling is their "learned", repaid as "foretold". Their ρ finds my rest. Their BUILD_3 finds the bar by least cost; my counted unit and commit times find units from other causes, to compare on the 27th.
 
 ## What it most lacks
-**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, nothing is still told but sound: onsets and lengths in seconds, and pitch in cents.
+**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, two things are still told: the sound (seconds and cents) and, so far, where the lines are cut.
 
 ## Understanding, or a description of what songs do? (rule 18)
 Each quantity follows from a listener stated before any song: few slots, limited attention, finite memory, and a need to commit before it is sure. Its constants are from the literature or named, and none was read off a song. So it says what any notes would cost to hear, including notes nobody has written. It predicts what no description of songs needs, such as the arrow, or that the same lateness weighs twice as much after steadiness. But it understands *hearing* music, not yet music's worth. It says how a song is cut, held, placed and understood again, not why being held that way should move anyone.
