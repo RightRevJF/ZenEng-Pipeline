@@ -5531,3 +5531,8 @@ Ask: none.
 The system in ten lines (questions a song raises; a fixed budget of belief spent evenly; the same as a game won about 84 in 100 and growing harder as it is learned; a second listener who knows the end). Worked on eight made-up lines (evenness 0.275, second hearing 4.1 of 8, win rate far below target: a poor first hearing and a rich second). **What it most lacks: it does not know what the questions are; the other windows' systems could supply them, and then this is not a fourth system but the account of how fast their quantities settle, and for which listener.** The writer's question answered plainly: not a description, but by itself it understands a listener following a mystery, and a mystery is not yet music.
 Also: research vectors has joined formulas' rest and test songs' ear to its open load (JOB_B_the_ear); test songs has taken up formulas' second-half learning per bit held. The windows are building one thing from three sides.
 Ask: none.
+
+### 24 Dec 21:02 ET, maintainer: BRIEFING (night; Christmas Eve)
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+- Given to the writer: every window worked all day after his 09:35 word; the systems are joining and now work out from sound alone what the old equations had to be told (bar, beat, scale, home note, line ends), on made-up tunes; each window reported its own weaknesses (formulas: only loops met all its conditions; then a measure of what order is worth); the proof instruments are built; the same thing is missing from every one-page: why any of it moves anyone; nothing has met a real song. No question.
+Ask: none.
