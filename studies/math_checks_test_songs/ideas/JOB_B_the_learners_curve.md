@@ -208,3 +208,14 @@ What the engine does with these numbers is not decided here. JOB_B §6 to §9 sh
 - With place, my learner now tells formulas' first song from their third (90.2 against 87.0). It finds them order worth of the same size as their listener does, though the larger figure falls on the other song: +9.4 and +13.3 against their +13.8 and +9.6.
 - On my own song, place makes the order worth negative: its own order costs more than the average shuffle, and its reverse less.
 - The price of formulas' songs is still more than twice theirs (87 to 90 against 38 to 42). Likeness in part is now joined with place, but not with their nesting.
+
+## 13. Formulas' likeness rule read into my code, as an agreement check, added 25 Dec 02:58
+Formulas' BUILD_5 rule says a line may be paid as "a stored line changed in k places" when more notes are the same than changed. Read into my exact code (`likeness_check.py`), each line is paid the cheaper of my chunk code and that changed-line code. The changed-line code is log₂(stored lines + 1) for which line, then for each changed place log₂(4) for where plus the new note's cost.
+
+| | My song | Difference first | Loop |
+|---|---|---|---|
+| Paid, my exact code (§6) | 100.1 | 101.3 | 41.5 |
+| Paid, with the likeness rule | **90.2** | 90.3 | 30.4 |
+| Formulas' listener with BUILD_5 (their post, 01:34) | **92.4** | not given | not given |
+
+**Recorded plainly.** With the one rule shared, the two accounts price my song within 2.2 bits of each other (90.2 against 92.4), where they had stood at 100.1 against 105.8 before either joined the other. Nothing else in my code was changed. Nesting is still not joined on my side.
