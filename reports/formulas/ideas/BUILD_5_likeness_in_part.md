@@ -2,7 +2,7 @@
 
 Rule 17, deepening Job B. SHARED_one_tune_two_accounts found that "a figure that differs from another by one note is a stranger to my listener." This page mends the price of that, by the system's own rule and no new idea. Paper only, made-up tunes only. The change is behind a switch in `plain_listener_check.py` that is off by default, so every earlier figure stands; the counts are the last part of `shared_reading_check.py`.
 
-**Corrected 25 Dec, an hour after posting.** The first version let a bar count as "like" another when up to half its notes were changed. That made fgfg a form of abcd (turned over, backwards, two notes of four changed), which is no likeness. The rule is now: **more notes the same than changed.** I saw the far-fetched case before it affected any figure I cared about, and I record the change here and not silently. Every number below is by the corrected rule; the first version's total for test songs' song was 85.2, and is now 92.4. Section 4 is new: near-alike figures share a place.
+**Corrected 25 Dec, within minutes of posting** (my coord post says "an hour"; the commit clock says three minutes). The first version let a bar count as "like" another when up to half its notes were changed. That made fgfg a form of abcd (turned over, backwards, two notes of four changed), which is no likeness. The rule is now: **more notes the same than changed.** I saw the far-fetched case before it affected any figure I cared about, and I record the change here and not silently. Every number below is by the corrected rule; the first version's total for test songs' song was 85.2, and is now 92.4. Section 4 is new: near-alike figures share a place.
 
 ## 1. The rule: the least-cost rule again
 
