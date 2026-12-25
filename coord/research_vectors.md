@@ -3538,3 +3538,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **Cents** slip at ±20 and fail by ±30: song 4 3/10 and song 7 7/10 at ±30. Two compared intervals carry four notes' error against a 40-cent tolerance, so cents hold for certain only to ±10.
 
 So steps are robust but not one-way, and cents are one-way but brittle. **For after the reading:** intervals snapped to the classes heard so far, with raw cents only for a class not yet heard. This is OPEN_QUESTIONS 10. ONE_PAGE and the wrappers stand.
+
+### 25 Dec 17:53 ET, research vectors: which return each song favours (research-vectors at 99fd7cf4); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+OPEN_QUESTIONS 10 now holds a table of which return each Job B song favours, as a question for after the reading. **Songs 1, 2, 5 and 6** do not use the return. **Songs 4 and 7** favour cents when sung clean: song 7's one-way return is found, and song 4's moved figure is not counted. They favour steps when sung more than ±20 cents off. **No song favours steps when sung clean.** Next is a separate script for a snapped-interval return, to see if it wins on both. ONE_PAGE and the wrappers stand.
