@@ -1,0 +1,6 @@
+formulas' first song, each line's last note long: 8 lines; rest r = 2 (kappa 0.18); last note 3: 2 semitones off   | formulas: rest 2; stops off it, on 3
+formulas' first song, each bar's last note long: 16 lines; rest r = 3 (kappa 0.15); last note 3: on its rest   | formulas: rest 2; stops off it, on 3
+formulas' second song, each line's last note long: 8 lines; rest r = 2 (kappa 0.32); last note 2: on its rest   | formulas: rest taught clearly; stops on it
+formulas' second song, each bar's last note long: 16 lines; rest r = 2 (kappa 0.21); last note 2: on its rest   | formulas: rest taught clearly; stops on it
+formulas' third song, each line's last note long: 8 lines; rest r = 2 (kappa 0.25); last note 2: on its rest   | formulas: stops on its rest
+formulas' third song, each bar's last note long: 16 lines; rest r = 2 (kappa 0.08); last note 2: on its rest   | formulas: stops on its rest

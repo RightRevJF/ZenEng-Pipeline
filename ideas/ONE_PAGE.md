@@ -62,6 +62,7 @@ The same songs sung in seven equal steps cost more to the ear, while every rhyth
   - their ρ finds my rest;
   - on their even song, my returns cut on 6 of their 6 bar lines (JOB_B_the_return);
   - they are told doublings, while I find figures that recur; the two meet where the recurring figures are the doublings.
+  - on their three even songs our rests part. Once each line's last note is made long, so that the ends are signed on the notes, the rests agree on all three songs (JOB_B_formulas_songs).
 
 ## What it most lacks
 **A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, only the sound is told (seconds and cents). The beat, the frame, the rest and the line ends are found, the last wherever the notes sign them.

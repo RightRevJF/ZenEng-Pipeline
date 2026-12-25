@@ -20,3 +20,16 @@
 - **An even song with no signed ends teaches my listener almost no rest.** κ stays under 0.3, and the rest it does teach lies at the third note of each return.
 - **Formulas' listener hears a rest there,** because it is told where units end.
 - **On songs whose ends are signed, the two listeners should agree** on which notes teach the rest. That is the test to set when the windows' songs are read together.
+
+## The signed-ends test, run (later the same night): `signed_ends.py` → `signed_ends.txt`
+I took the same three songs and made the last note of each of formulas' 8-note lines twice as long, so each line's end is signed on its own note. My listener then cuts by long notes, and finds its rest by its open load.
+
+| Song | My rest; last note (line ends signed) | Formulas' reading |
+|---|---|---|
+| First | **2; stops off it, on 3** | rest 2; stops off it, on 3 |
+| Second | **2; on it** | rest taught clearly; on it |
+| Third | **2; on it** | on its rest |
+
+**All three agree** once the lines' ends are signed: the same rest, and the same answer on whether the song stops on it. The explanation above holds. The two listeners part on the even songs only because mine cannot be certain of an end that the notes do not sign.
+
+**Signed at every bar instead** (each 4-note bar's last note long): the second and third songs still agree, but the first gives rest 3, stopped on, and every κ is fainter (0.08–0.21). Signing every bar makes 16 equal lines, and the bars ending on 3 outnumber those ending on 2. So where my listener hears the units matters as much as how it hears them.
