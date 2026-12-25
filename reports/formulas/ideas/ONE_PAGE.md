@@ -14,7 +14,7 @@ Behind it: fourteen idea pages, five builds and one shared reading (README.md). 
 6. **The clean ending.** The last notes let the listener put down more than they make it take up.
 7. **Pitch.** The listener must find its frame from the notes (impossible if the scale is perfectly even) and must be taught where the song rests: the place that sounds when little is left open.
 8. **Two distances place any tune.** From its own disorder: *order worth*, its cost with its own bars shuffled, less its cost as written. From its own loop: what it still makes *understood* in its second half.
-9. **One aim under one budget.** Make what is understood late as large as possible, with Paid no more than the listener can pay in the time, and no crossing. Order worth is how a tune with much in it comes inside the budget.
+9. **One aim under one budget.** Make what is understood late as large as possible, with Paid no more than the listener can pay in the time, and few crossings, each one meant. Order worth is how a tune with much in it comes inside the budget.
 10. **Readings it can take but does not yet rest on:** the trace a thing leaves (ln(1 + stay/wait)), depth (what seeing through changes spares), and the arrow (the tune against itself backwards).
 
 ## What it derives from the notes alone
@@ -67,7 +67,8 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 - The only tunes that meet every condition of lines 4 to 6 are loops to this listener. The conditions are a budget, not a target.
 - A random order learns more than a designed song, and over half of it is rote. Rote is what the fourth place in the room is spent on.
 - A budget alone keeps disorder out: random orders cost a median 45 bits, and at 36 only 5 in 1,500 fit. The aim alone keeps the loop out.
-- Past about 35 bits for these 32 seconds, extra spending buys rote and not understanding. That mark does not move with the listener's room; it belongs to tunes of this length.
+- Past about 35 bits for these 32 seconds, extra spending buys rote and not understanding. That mark does not move with the listener's room. It does go with length: about 2 bits a bar at 16 bars and at 32.
+- At 32 bars no built tune is free of crossings (one to five each), so "no crossing" cannot be a condition; and a random order can no longer be got by rote at all.
 - On test songs' made-up song and scale, my listener and theirs now price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
 
 ## The one thing it most lacks

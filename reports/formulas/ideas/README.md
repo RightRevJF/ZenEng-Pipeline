@@ -59,3 +59,5 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
     python3 read_a_tune.py "abcd abce fgfg fgfh abcd abci fgfg fgfd" --range 26 --part --family
 
 It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tunes; it is not to be pointed at a song until the order of 27 Dec says so. Equal notes only: it does not yet read lengths or rests.
+
+`long_tunes_check.py` (25 Dec): tunes of 32 bars, for BUILD_4's section 4c (the mark goes with length; no built tune is free of crossings).

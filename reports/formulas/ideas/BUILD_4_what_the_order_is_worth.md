@@ -175,6 +175,21 @@ Counted on the 2,604 made-up tunes that have been read for understood and rote (
 - **What the room does set is rote.** A listener with room for three kinds learns almost nothing by rote from a random order (1.8 bits against 14.1) and still understands four fifths as much (10.1 against 12.3). Rote is what the fourth place is spent on. In a tune of sixteen bars a room larger than four is never filled.
 - So the size of a real listener's budget is still lacking, and this count closes one way of getting it from inside the system.
 
+**Does the mark go with the tune's length? Counted on tunes of 32 bars, 25 Dec (`long_tunes_check.py`).** 500 random orders, and 904 tunes made of the third song, then a change of it, with one or two bars of the second half replaced; sizes now run to 32 bars.
+
+| | 16 bars | 32 bars |
+|---|---|---|
+| Random orders: Paid (median) | 45 (2.8 a bar) | 83.5 (2.6 a bar) |
+| Random orders: understood; rote (median) | 11.7; 14.8 | 12.5; **−0.5** |
+| Built tunes: Paid | 28 to 42 | 47 to 72 |
+| Where understood stops rising: Paid; understood | 35.1 (2.2 a bar); 16.8 | 64.2 (2.0 a bar); 28.9 |
+| Random orders inside that Paid | 5 in 1,500 | **none in 500** |
+| Tunes with no crossing | most of the built ones | **none of the 904 built ones**; 6 of the 500 random |
+
+- **The mark goes with length: about 2 bits a bar at both lengths.** So for these tunes it is a rate, in bits a bar, and the budget's form holds at twice the length.
+- **A random order does not grow more understood by being longer** (12.5 against 11.7), and at 32 bars it can no longer be got by rote at all: the room overflows. The built tunes understand twice as much as a random order for three quarters of the price.
+- **"No crossing" does not survive length.** Every built tune of 32 bars crosses itself one to five times. A tune with form at many sizes has sizes that disagree somewhere. So the budget's last clause has to be read as *few crossings, each one meant*, and the count of them per bar is a reading and not a bar to entry. ONE_PAGE is changed to say so.
+
 ## 5. What it would have the engine do when it writes
 
 - **Read every draft beside its own shuffles.** A draft whose order is worth little is spending the listener's attention on contents it has not arranged.
