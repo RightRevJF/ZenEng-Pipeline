@@ -48,3 +48,13 @@ if __name__ == "__main__":
             print("   bars of %d%s: Paid %.1f; kinds of figure in the tune %d (room for 4); Learned %.1f = understood %.1f + rote %.1f; understood in the second half %.1f; crossings %d" % (
                   p, " (cheapest)" if p == best else "", r['paid'], r['kinds'], r['learned'], r['und'], r['rote'], r['und2'], r['X']))
         print("   order worth of its 4-note lines, at the cheapest carving: %+.1f" % worth(notes, best))
+    # BUILD_5: the same tunes with likeness in part switched on, for rooms of 4 and of 6
+    for cap in (4, 6):
+        P.PART = True; P.CAP = cap
+        print("== likeness in part on; room for %d kinds" % cap)
+        for name, s in TUNES:
+            letters = s.replace(' ', ''); notes = [ord(c) - 96 if c.islower() else ord(c) - 64 + 26 for c in letters]
+            rs = {p: read(notes, p) for p in (1, 2, 4, 8)}; best = min(rs, key=lambda p: rs[p]['paid']); r = rs[best]
+            print("   %-30s bars of %d: Paid %.1f; Learned %.1f = understood %.1f + rote %.1f; understood in the second half %.1f; order worth of its lines %+.1f" % (
+                  name, best, r['paid'], r['learned'], r['und'], r['rote'], r['und2'], worth(notes, best)))
+    P.PART = False; P.CAP = 4

@@ -6,7 +6,7 @@ engine or of the exam's module. Run: python3 plain_listener_check.py
 The plain listener: told the notes and the bar; it comes with four changes (as it was, turned over, backwards,
 both), sizes in doublings of the bar, and room for CAP kinds of thing at each size. Everything else it finds.
 """
-from math import log2
+from math import log2, comb
 E = lambda x: x
 T = lambda x: tuple(5 - p for p in x)
 Bk = lambda x: tuple(reversed(x))
@@ -15,6 +15,7 @@ CH = (("e", E), ("t", T), ("b", Bk), ("tb", TB))
 SIZES = (16, 8, 4, 2)
 FRESH = 8.0
 CAP = 4
+PART = False   # likeness in part (BUILD_5): off by default, so every earlier page's figures stand
 
 class L:
     def __init__(s):
@@ -22,8 +23,9 @@ class L:
         s.known = set()        # every bar that can be had from a held figure by a change
         s.tab = {z: [] for z in SIZES}   # completed units, every occurrence
         s.used = set()
+        s.alt = 0; s.heard = 0; s.figprice = {}
     def copy(s):
-        n = L(); n.used = set(s.used); n.figs = list(s.figs); n.known = set(s.known); n.tab = {z: list(v) for z, v in s.tab.items()}; return n
+        n = L(); n.used = set(s.used); n.alt = s.alt; n.heard = s.heard; n.figprice = dict(s.figprice); n.figs = list(s.figs); n.known = set(s.known); n.tab = {z: list(v) for z, v in s.tab.items()}; return n
     def predict(s, bars, i):
         """returns (size used or 0, votes dict, n, live sizes with their top votes)"""
         live = []
@@ -57,7 +59,26 @@ class L:
         else: p = (1 / (n + 1)) / (N - len(votes) + 1)
         cost = -log2(p); new = x not in s.known
         if not new: s.used.add(("fig", s.key((x,))))
-        if new:
+        if PART:
+            # a new bar is paid for the cheapest way it can be said: raw, or as a known bar with k notes changed.
+            # Being ready for a change has its own price: the chance of one is (changes so far + 1) / (bars so far + 2).
+            pi = (s.alt + 1) / (s.heard + 2); keep = (1 / (n + 1)) / (N - len(votes) + 1); q = 2 ** (FRESH / len(x))
+            price = FRESH; changed = False
+            if not new: cost += -log2(1 - pi)
+            else:
+                best = -log2(keep) - log2(1 - pi) + FRESH
+                for y in s.known:
+                    k = sum(1 for u, w in zip(y, x) if u != w)
+                    if len(y) != len(x) or k == 0 or k > len(x) // 2: continue
+                    edit = log2(comb(len(x), k)) + k * log2(max(q - 1, 1))
+                    c = -log2(votes[y] / (n + 1) if y in votes else keep) - log2(pi) + edit
+                    if c < best: best = c; changed = True; price = min(FRESH, log2(max(N, 1)) + edit)
+                cost = best
+            s.heard += 1; s.alt += 1 if changed else 0
+            if new:
+                s.figs.append(x); s.figprice[x] = price
+                for _, r in CH: s.known.add(r(x))
+        elif new:
             cost += FRESH; s.figs.append(x)
             for _, r in CH: s.known.add(r(x))
         tops = [max(v, key=v.get) for _, v in live]
@@ -122,7 +143,7 @@ class L:
                 s.tab[z] = keep
     def held(s, only_used=False):
         figs = [f for f in s.figs if not only_used or ("fig", s.key((f,))) in s.used]
-        bits = FRESH * len(figs); detail = {"figures": bits}
+        bits = sum(s.figprice.get(f, FRESH) for f in figs) if PART else FRESH * len(figs); detail = {"figures": bits}
         lower = 4 * len(figs)
         need = set(s.used)
         if only_used:

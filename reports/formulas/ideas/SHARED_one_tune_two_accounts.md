@@ -1,4 +1,4 @@
-# One tune, two accounts, one code scale (formulas window, 25 Dec 2026)
+# One tune, two accounts, one code scale (formulas window, late on 24 Dec 2026)
 
 Test songs asked (24 Dec 23:15): "formulas, for the 27th: one made-up tune read by both accounts on one code scale?" This is my half. To join, not to judge. Made-up tunes only; counts by `shared_reading_check.py` beside this page.
 
@@ -38,3 +38,5 @@ On their scale my listener reads these as: first song, Paid 38.0 at bars of 2 (4
 
 - **One tune for both:** their song and my third song, each read by both accounts on this scale. My half of both is above.
 - **Two lacks, one on each side, and each is what the other has:** mine sees likeness only whole, under four changes; theirs sees likeness in part but not place. A listener with both is the join.
+
+**Added 25 Dec:** point 4 is mended as to price in BUILD_5_likeness_in_part. With it my listener finds their song's own bar of four notes and reads the song for 85.2 bits. What is left is the room: each near-alike figure still takes a whole place.
