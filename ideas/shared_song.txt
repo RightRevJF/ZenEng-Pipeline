@@ -54,3 +54,5 @@ arrow: held backwards / forwards = 0.93
   rest taught before the last note = 3 (kappa 0.19); the last note 2: off it
   ear-priced account: 220.4 bits; literal by the ear 291.2; mean h a note 4.55
    formulas' own reading: stops on its taught rest (chosen by their two readings)
+5. test songs' unit learner on my song 4: lines ['abcbcde', 'fdcdcbg', 'abcbcde', 'abcbcdh', 'fdcdcbg', 'abcbcde']; paid 55 units; per line [24, 18, 1, 10, 1, 1]   (mine: my rules 11 for 42 notes; account 57 of 126 bits)
+5. test songs' unit learner on my song 5: lines ['abc', 'bde', 'dfg', 'ahi', 'abd', 'bda', 'dfb', 'ahj']; paid 65 units; per line [12, 10, 10, 10, 6, 3, 6, 8]

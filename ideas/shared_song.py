@@ -53,3 +53,11 @@ for name, bars, theirs in fsongs:
     print("   " + "\n   ".join(keep))
     ear(lines4, name + ", the rest by my open load")
     print(f"   formulas' own reading: {theirs}")
+# 5. test songs' unit learner on my songs 4 and 5 (each distinct length-and-pitch note a letter; my lines as its lines)
+from one_page_check import song4
+from online_signs import song5
+for name, s, mine in (("song 4", song4, "my rules 11 for 42 notes; account 57 of 126 bits"), ("song 5", song5, "")):
+    alpha = {}; lines = ["".join(alpha.setdefault((d, p), chr(97 + len(alpha))) for d, p in ln) for ln, r in s]
+    out, Ks = U.run(lines)
+    print(f"5. test songs' unit learner on my {name}: lines {lines}; paid {sum(c for _, c, _ in out)} units; per line {[c for _, c, _ in out]}"
+          + (f"   (mine: {mine})" if mine else ""))
