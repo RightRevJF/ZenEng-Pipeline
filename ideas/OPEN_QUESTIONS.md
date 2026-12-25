@@ -29,5 +29,16 @@
    - The return cue cuts song 4's lines at their inner repeat (12 lines for 6), while the inner figures read it as a repeat inside the line.
    - On the found cuts, the joint command agrees with formulas on 3 of my 4 songs. On song 2, where my listener runs two written lines together, the two parts.
    - JOB_B_joint_read; JOB_B_inner_figures; JOB_B_the_return.
+   - **Worked both ways** (`question9.py` → `question9.txt`):
+
+     | Reading | Six lines | Twelve lines |
+     |---|---|---|
+     | H; peak; U | 44.0 slot-s; 2; 0.0 s | 55.0; 4; 7.0 s |
+     | Rules; account | 11; 57 of 126 bits | 15; 77 of 126 |
+     | Arrow | 1.62 | 1.45 |
+     | Rest | 1, off it on 5 | 1, off it on 5 |
+
+   - **By the system's own line 9** (the shortest account so far), the six-line reading is the cheaper: 57 bits against 77. So a listener keeping the shortest account would hear the repeat as inside the line.
+   - Whether the return cue should defer to the account is the question; the rest is the same either way.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.

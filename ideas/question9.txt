@@ -1,0 +1,56 @@
+######## song 4, six written lines (the inner repeat inside the line)
+class: median note 1; %H = 25%  passing runs [6.0, 6.0, 6.0, 6.0, 6.0, 6.0]  dP = 0.00  spans [8.0, 8.0, 10.0, 8.0, 8.0] -> span kinds [8.21] -> unit = span
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 42 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
+kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
+sign (long last note), learned from stanza 1 (3 lines): on 3/3 ends, 0/18 others; w+ = +3.50, w- = -2.05; chance of an end at a later long note 0.85
+  line 1: certain at  7.0 by long     open 7.0 beats
+  line 2: certain at 15.0 by long     open 7.0 beats
+  line 3: certain at 23.0 by long     open 7.0 beats  (closes a stanza)
+  line 4: certain at 33.0 by long     open 7.0 beats
+  line 5: certain at 41.0 by long     open 7.0 beats
+  line 6: certain at 49.0 by long     open 7.0 beats  (closes a stanza)
+open load (tempo 120): held 44.0 slot-s, mean 1.69, peak 2, uncertain-end time 0.0 s; stanzas [(0.0, 23.0), (26.0, 49.0)]
+doorway: open when the stanza (0.0, 23.0) closes = 0
+doorway: open when the stanza (26.0, 49.0) closes = 0
+rules per line ['3', '3', '1+e', '2', '1+e', '1+e']; total 11 (literal 42 notes); lines read by inner figures: [1, 2]
+account: 57 bits against 126 literal; first re-telling at note 6
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [17, 17, 5, 8, 5, 5]; bits a second per line [4.25, 4.25, 1.0, 2.0, 1.25, 1.0]; whole song 2.19
+arrow: held backwards / forwards = 1.62
+######## song 4, six lines
+  rho by pitch: 1: 1.00, 3: 1.50, 4: 2.00, 5: 1.44, 6: 2.00, 7: 2.00
+  rest r = 1 (kappa 0.67); last note 5: 7 semitones off
+  rest taught before the last note = 1 (kappa 0.74); the last note 5: off it
+  ear-priced account: 77.5 bits; literal by the ear 145.5; mean h a note 3.46
+######## song 4, twelve lines (the inner repeat as a line end)
+class: median note 1; %H = 25%  passing runs [6.0, 6.0, 6.0, 6.0, 6.0, 6.0]  dP = 0.00  spans [8.0, 8.0, 10.0, 8.0, 8.0] -> span kinds [8.21] -> unit = span
+attention: rms miss 0.035; largest weighted miss z = 0.0 at note 42 (miss +0.00 against an aim of 0.035); a note 0.1 late at the end would weigh 2.9
+kinds of length (modes at h = 0.25 octave): 2: centres [1.0, 2.0]
+sign (long last note), learned from stanza 1 (1 lines): on 0/1 ends, 0/2 others; w+ = +0.00, w- = +0.00; chance of an end at a later long note 0.33
+  line 1: certain at  5.0 by reset    open 5.0 beats  (closes a stanza)
+  line 2: certain at  7.0 by long     open 4.0 beats
+  line 3: certain at 14.0 by return   open 6.0 beats
+  line 4: certain at 15.0 by long     open 4.0 beats
+  line 5: certain at 21.0 by reset    open 5.0 beats  (closes a stanza)
+  line 6: certain at 23.0 by long     open 4.0 beats  (closes a stanza)
+  line 7: certain at 31.0 by reset    open 5.0 beats  (closes a stanza)
+  line 8: certain at 33.0 by long     open 4.0 beats
+  line 9: certain at 40.0 by return   open 6.0 beats
+  line 10: certain at 41.0 by long     open 4.0 beats
+  line 11: certain at 47.0 by reset    open 5.0 beats  (closes a stanza)
+  line 12: certain at 49.0 by long     open 4.0 beats  (closes a stanza)
+open load (tempo 120): held 55.0 slot-s, mean 2.12, peak 4, uncertain-end time 7.0 s; stanzas [(0.0, 5.0), (3.0, 21.0), (19.0, 23.0), (26.0, 31.0), (29.0, 47.0), (45.0, 49.0)]
+doorway: open when the stanza (0.0, 5.0) closes = 1
+doorway: open when the stanza (3.0, 21.0) closes = 1
+doorway: open when the stanza (19.0, 23.0) closes = 0
+doorway: open when the stanza (26.0, 31.0) closes = 1
+doorway: open when the stanza (29.0, 47.0) closes = 1
+doorway: open when the stanza (45.0, 49.0) closes = 0
+rules per line ['1', '2', '1', '2', '1+e', '1+e', '1+e', '2', '1+e', '1+e', '1+e', '1+e']; total 15 (literal 42 notes); lines read by inner figures: [2, 4]
+account: 77 bits against 126 literal; first re-telling at note 6
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [9, 8, 9, 8, 5, 5, 5, 8, 5, 5, 5, 5]; bits a second per line [6.0, 3.2, 6.0, 3.2, 3.33, 1.43, 3.33, 3.2, 3.33, 2.0, 3.33, 1.43]; whole song 2.96
+arrow: held backwards / forwards = 1.45
+######## song 4, twelve lines
+  rho by pitch: 1: 1.00, 3: 1.50, 4: 3.00, 5: 2.00, 6: 2.25, 7: 2.00
+  rest r = 1 (kappa 1.12); last note 5: 7 semitones off
+  rest taught before the last note = 1 (kappa 1.22); the last note 5: off it
+  ear-priced account: 75.0 bits; literal by the ear 145.5; mean h a note 3.46
