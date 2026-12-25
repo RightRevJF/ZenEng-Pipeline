@@ -66,3 +66,9 @@ if __name__ == "__main__":
         print("%-24s %.2f (%.2f, %.2f); %.2f" % (name, st.mean(w), st.mean(w[:7]), st.mean(w[7:]), st.mean(w2)))
     random.seed(21); g = [st.mean(wins("G" + "".join(random.choice(NM) for _ in range(15)))) for _ in range(300)]
     print("300 tunes in random order: mean %.2f, from %.2f to %.2f" % (st.mean(g), min(g), max(g)))
+    # the third song (section 4b)
+    s3 = "GTGTBRGTBRGRGTBT"; own = U.read(bars(s3)); w = [worth(s3, z) for z in (1, 2, 4)]
+    print("third song %s: Paid %.2f, Learned %.2f = understood %.2f + rote %.2f, understood in the second half %.2f, residue %.2f, last step %+.2f, crossings %d" % (
+          s3, own['paid'], own['learned'], own['und'], own['rote'], own['und2'], own['res'], own['step'], own['X']))
+    print("   order worth: bars %+.1f, lines %+.1f, quarters %+.1f; best guess right %.2f, second hearing %.2f" % (
+          w[0][0], w[1][0], w[2][0], st.mean(wins(s3)), st.mean(wins(s3, True))))

@@ -61,6 +61,8 @@ The song of BUILD_the_ledger: G = 1 2 4 3, T = G turned over, B = G backwards, R
 
 **A second song, chosen by the quantities** (BUILD_2_what_the_conditions_buy: lines A A C A A D C A, with D = T T): Learned 22.28 (8.60 in the second half), last step +2.58, residue 13.17, no crossing, rest taught clearly (1.02) and stopped on; but 0.77 held in vain, and cheaper backwards than forwards. So the arrow in what is held is a property of a tune, not of tunes.
 
+**A third song, found by the two distances together** (BUILD_4, section 4b: lines A A C A C E A F): order worth +9.3, understood in the second half 4.31, understood 16.80 with 5.14 rote, no crossing, stops on its taught rest; 0.78 held in vain. The readings picked it out of tunes already counted.
+
 **Made exact by counting over fifteen thousand made-up tunes** (BUILD_2, section 1):
 - A perfectly nested tune is a loop to this listener, and the only tunes that meet every condition are such loops.
 - Learned counts order learned by rote the same as order understood, so it is not the thing to make large. It splits exactly: **understood** (spared by things that foretold rightly within the hearing) and **rote** (spared by the rest). Tunes in any order: 26.6 learned, of which 14.8 rote. First song 13.94 + 6.20; second song 15.75 + 6.53; a loop 15.44 + 1.69.

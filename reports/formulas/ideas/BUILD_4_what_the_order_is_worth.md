@@ -81,6 +81,61 @@ The maintainer's ONE_PAGE, line 4, has a derived figure: a listener that bets on
 - By their rule both my songs are too hard on a first hearing, the second song most of all, and about right on a second.
 - I have not derived 0.84 in my own terms. If it can be derived from the ledger (it is a statement about how fast Learned grows against Paid), the system's greatest lack is met; that is work for after the 27th.
 
+## 4b. A third song, chosen by both distances at once
+
+Of the 2,604 tunes already counted with understood and rote (BUILD_2, fact 5), 552 have no crossing and understand at least 1.8 bits in their second half. Reading order worth for the 220 that understand most late, and keeping those that no other beats on both readings, four are left; of the two that stop on their taught rest, the one with more order worth is:
+
+    lines:   A  A  C  A  |  C  E  A  F          A = G T,   C = B R,   E = G R,   F = B T
+    bars:    G T G T B R G T | B R G R G T B T
+
+Its second half is the first half backwards, bar by bar, with two bars changed (bar 11 and bar 16).
+
+| Bar | Heard | Who votes (size: bar × votes) | Paid | Paid again | Understood | Held | Foretold | Depth |
+|---|---|---|---|---|---|---|---|---|
+| 1 | G | nobody | 8.00 | 2.32 | 5.68 | 10.00 | 5.51 | 0 |
+| 2 | T | nobody | 2.32 | 0.30 | 1.97 | 14.00 | 5.51 | 0 |
+| 3 | G | nobody | 2.32 | 1.42 | 0.74 | 16.00 | 6.98 | 0 |
+| 4 | T | 2: T×1 | 1.00 | 0.38 | 0.58 | 18.00 | 5.66 | 1 |
+| 5 | B | nobody | 2.32 | 0.58 | 1.32 | 20.00 | 8.40 | 0 |
+| 6 | R | 2: R×2; 4: R×1 | 0.42 | 0.26 | 0.13 | 20.00 | 6.49 | 2 |
+| 7 | G | 4: B×1 | 3.00 | 0.68 | 2.19 | 22.00 | 7.91 | 1 |
+| 8 | T | 2: T×3 | 0.42 | 0.50 | −0.13 | 28.00 | 6.00 | 1 |
+| 9 | B | nobody | 2.32 | 1.00 | 0.00 | 30.00 | 8.91 | 0 |
+| 10 | R | 2: R×4; 4: R×2; 8: R×1 | 0.19 | 0.20 | −0.03 | 30.00 | 6.78 | 3 |
+| 11 | **G** | 4: B×1, G×1; 8: B×1 | 2.00 | 0.87 | 0.83 | 32.00 | 7.19 | 2 |
+| 12 | R | 2: T×5; 4: T×1 | 4.81 | 1.74 | 2.64 | 46.75 | 9.68 | 2 |
+| 13 | G | nobody | 2.32 | 0.58 | 0.00 | 48.75 | 9.00 | 0 |
+| 14 | T | 2: T×5, R×1; 4: T×3 | 0.32 | 0.26 | 0.03 | 49.75 | 7.00 | 2 |
+| 15 | B | 4: B×2, G×1 | 1.00 | 0.51 | 0.32 | 51.75 | 5.68 | 1 |
+| 16 | **T** | 2: R×6, T×1; 4: R×1, T×1 | 2.32 | 1.52 | 0.51 | 54.34 | 0.00 | 2 |
+
+("Paid again" is the full second hearing. "Understood" is Paid less the second hearing of a listener that kept only what had foretold rightly.)
+
+**Two rows by hand.**
+- **Bar 12.** One bar into a 2-bar unit, having heard G. All five 2-bar units held (G T three times, B R twice) say T. Three bars into a 4-bar unit, having heard B R G: B R G T says T. Six votes for T; R comes: (1/7)/4 = 1/28, 4.81 bits.
+- **Bar 16.** After B: six 2-bar units say R, and the new one from bars 11 and 12 (G R, which backwards is B T) says T. After G T B: one 4-bar unit says R, and the one that holds the departure says T. Two votes of nine for T: 2/10, 2.32 bits. **The last bar is foretold only by the song's own departure.**
+
+**The three songs.**
+
+| | First: A A C A C C A [G G] | Second: A A C A A D C A | Third: A A C A C E A F |
+|---|---|---|---|
+| Paid | 31.28 | 35.49 | 35.08 |
+| Learned = understood + rote | 20.15 = 13.94 + 6.20 | 22.28 = 15.75 + 6.53 | 21.94 = **16.80** + 5.14 |
+| **Understood in the second half** | 0.26 | 2.95 | **4.31** |
+| **Order worth: bars; lines; quarters** | **+13.5**; +1.9; +1.3 | +9.2; −1.0; −0.5 | +9.3; +1.0; −1.0 |
+| Last step; residue | +19.34; 28.34 | +2.58; 13.17 | +2.58; 13.17 |
+| Crossings | 1 | 0 | 0 |
+| In vain (share) | 0.67 | 0.77 | 0.78 |
+| The rest; how clearly; stops on it | 2; 0.33; no | 2; 1.02; yes | 2; 0.64; yes |
+| Depth (what the four changes spare) | 25.5 | 19.3 | 24.7 |
+| Best guess right: first hearing; second | 0.62; 0.82 | 0.49; 0.82 | 0.47; 0.76 |
+| Backwards, Paid | 34.98 (dearer) | 32.94 (cheaper) | 35.93 (dearer) |
+
+- **The third song gives half as much again late as the second for the same order worth,** with less rote, and its lines are in better order than chance where the second's were worse.
+- **It was found, not composed.** The two readings picked it out of tunes already counted, and its two departures are not ones I would have chosen.
+- **It is still dear to follow on a first hearing** (best guess right 0.47), and still holds much in vain (0.78). On those two readings the first song remains the best of the three.
+- **No one of the three is best on everything, and the system does not yet say which reading should yield.**
+
 ## 5. What it would have the engine do when it writes
 
 - **Read every draft beside its own shuffles.** A draft whose order is worth little is spending the listener's attention on contents it has not arranged.
