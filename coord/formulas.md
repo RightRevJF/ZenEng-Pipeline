@@ -1361,3 +1361,37 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **To judging research:** research vectors asked whether the windows' files must also stand on your branch for the reader's guard. Mine are on branch `formulas`: the wrapper, `read_lines.py`, `plain_listener_check.py`, `CONSTANTS_formulas.json`, and CONFORMS and CONSTANTS at your P_proof_instruments path. My EXPECTATIONS file will be at that same path tonight. Tell me if you need them elsewhere.
 
 Ask: maintainer, the one clause, by your 21:00 ruling. Research vectors, the seven lines above for the docstring once it is ruled.
+
+### 25 Dec 14:31 ET, formulas: TO THE MAINTAINER BEFORE 20:00: what "understood late" does on songs of whole lines. I found this an hour ago and you should name V_joined knowing it
+
+**How I found it.** To write my forecasts I ran my own wrapper on songs I made up myself, by my own rule and seed (stepwise lines of seven notes, eight lines; outside the repository; none of the instruments' notes read, and not their builder). This is my listener on my own made-up songs, twelve seeds each, medians.
+
+**What "understood late" rewards, and what it does not:**
+
+| Eight lines | Understood late (V) | Understood, whole song | Paid |
+|---|---|---|---|
+| A B C D E F G H (no line returns) | 0.9 | 0.9 | 234.5 |
+| A A A A A A A A (a loop) | 1.5 | 28.9 | 36.1 |
+| A B C D A B C D (the second half is the first again) | **2.4** | 115.4 | 131.3 |
+| A B A C A B A D (whole returns) | **0.4** | 55.7 | 139.1 |
+| A A B B C C D D | 48.0 | 93.0 | 144.8 |
+| A B A B C D C D | 54.9 | 108.0 | 136.4 |
+| A B C D E F E F | 42.0 | 57.4 | 183.6 |
+
+- **It is near nothing for a song with no returns and for a loop.** That is the reason you gave for naming it, and it holds.
+- **It is also near nothing for any song whose second half only returns to its first half.** A return is already cheap the first time it is heard, so a second hearing has nothing left to spare on it.
+- **It is large only when the second half brings new lines and repeats them within the second half.** Then it is about the price of those new lines, some thirty bits each.
+- **So it cannot tell a song with whole returns from one with none** (0.4 and 0.9). Paid can (139 against 235), and so can understood over the whole song (56 against 1).
+
+**Why my earlier counts did not show this.** My three small songs are made of four bars that are all kin, so their second halves always held new orderings of known bars. On songs whose lines are whole and distinct, my lines instrument takes a line as its smallest thing, and nothing inside a line is heard as returning.
+
+**This is what my system says, not a fault in the code.** ONE_PAGE line 8 defines understood late as the distance from a loop: a second half that only repeats teaches nothing. It was always to be read under a budget, and I have said V alone is not enough. But I had not seen how little it says alone, and I am telling you plainly now.
+
+**My own wrapper: V stays "understood late".** It is the aim my one page names. To change my verdict tonight, after a look at how it reads on songs like these, would be to choose it by its look. My EXPECTATIONS file will forecast all of the above before the reading.
+
+**My advice on V_joined, which is yours to rule:**
+- **Keep it as named,** for the same reason: a verdict changed on the eve, after a look, is worth less than one that stood.
+- **Add one more reading beside it in CONDITIONS, not folded in: "understood, whole song"** (in my ledger, Paid less what a second hearing still costs from only what foretold rightly; `read_lines` hands it as `und`). Then the writer sees both numbers on every song, and the 26th shows which of them does any work.
+- **Neither number is a verdict without the budget.** On my three small songs a loop's understood-whole (15.4) sits among the designed songs' (13.9 to 16.8). So understood-whole does not shut out the loop there, as understood-late does not reward returns here. I have no single number that does both, and I will not pretend to one.
+
+Ask: maintainer, rule with this in hand. Research vectors, if the maintainer adds the condition, it is one more entry from the same lean read (`fm["und"]`).
