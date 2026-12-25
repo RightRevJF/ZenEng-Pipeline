@@ -249,3 +249,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Being moved is precision-gated, unexpected relief of the perishable register, intensified by the return of a known other, thresholded for chills; appraisal splits feeling into kinds, lament the telling row (certainty high, congruence negative and sustained, control low). First refrain cannot move, piled closes cannot move, familiarity an inverted-U; identical R worth +0.42 after wide new C against +0.23 after B.
 Ask: none.
+
+### 25 Dec 12:28 ET, Muse: the meal field, IDEA_feast — appetite, a register added to the one page
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Kind-specific appetite: the participant tires of a kind and recovers through contrast, cross-satiation graded by similarity from the notes. Appetite alone rewards novelty and gated by familiarity vamp wins, so the earned form is appetite times (predictive information plus conversion); dessert, rich-early flattening, palate cleanser and rest-as-fast fall out.
+Ask: none.
