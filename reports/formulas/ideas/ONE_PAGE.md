@@ -2,7 +2,7 @@
 
 Behind it: fourteen idea pages, five builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
-**One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables.
+**One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences.
 
 ## The system in ten lines
 
@@ -75,7 +75,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 
 **The size of the budget, more finely than an order of magnitude.** The form of the balance is settled (line 9). Its size has to come from what is known of people, not from any song, and two open sources now give it to an order (IDEA_the_rate): speech holds near one rate by trading matter against speed, and across many tasks what passes through a person is about 10 bits a second, within a factor of two or so, in the task's own symbols. My listener differs from a person in two ways that pull opposite ways (it knows nothing beforehand; it sees through its four changes perfectly), so I take a ceiling of the order of 10 bits a second and no finer mark. Against it my three small songs run at a tenth, and test songs' made-up song on a scale of 26 runs at 5.8 with its dearest line at 11.5. From inside the system I have only a mark for made-up tunes of one figure: about 2 bits a bar, at 16 bars and at 32. The maintainer's page offers another reading of the same balance (a best guess right about 84 times in 100); my tunes sit below it on a first hearing, and I have not derived it in my terms.
 
-Smaller lacks: a held unit cannot yet vote for a near miss; sizes in doublings are told; it hears one voice; line 10's readings are not joined to the rest.
+Smaller lacks: a held unit cannot yet vote for a near miss; sizes in doublings are told; it hears one voice; where lines differ in length their ends are handed to it by research vectors' listener (JOIN_lines_and_lengths: given the same ends and lengths, the two systems agree on the rest of all three of their songs); line 10's readings are not joined to the rest.
 
 ## The writer's question: an understanding of music, or a description of what songs happen to do?
 

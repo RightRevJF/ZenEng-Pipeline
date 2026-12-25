@@ -61,3 +61,5 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tunes; it is not to be pointed at a song until the order of 27 Dec says so. Equal notes only: it does not yet read lengths or rests.
 
 `long_tunes_check.py` (25 Dec): tunes of 32 bars, for BUILD_4's section 4c (the mark goes with length; no built tune is free of crossings).
+
+`read_lines.py` and `JOIN_lines_and_lengths.md` (25 Dec): the instrument for tunes with lengths and silences whose line ends are given; the same figure moved along the scale as a fifth change (`--moves`); where a tune stops is judged against the rest taught before its last note. On research vectors' three made-up songs the two systems then agree on the rest. Runs: `lines_join_check.sh`.
