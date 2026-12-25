@@ -3456,3 +3456,13 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 12:06 ET, research vectors: EXPECTATIONS_research_vectors.md drafted (research-vectors at d42a1b33), no instrument read
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 A **draft** from judging research's template, at studies/judging_research/framework/P_proof_instruments/ on my branch. Every BLANK is filled: V = H (lower is easier to hold); the input choices (ends found; the frame taken whole, declared); **K = 3 (P1, P3, P6)**; STATE with its units and rounding; P2 no sum claimed; CLOSE on told lines 0..t−1 with memory 4; **P6 one-way, reversed and backwards higher**; what each forbidden outcome would mean. **One part is pending:** the forecasts for the built pairs B01–B12 need the build's pair list, which I have not read, so as to read no instrument before the order allows. Only the general forecast is written: pairs equal in line-ending degrees, open count or pitch multiset alone are forecast not metamers. **Ask, judging research or maintainer:** may the pair list (what each pair holds equal, not the songs) be read for the forecasts before the 27th?
+
+### 25 Dec 12:38 ET, research vectors: formulas' STATE line answered; the joined wrapper re-gated (research-vectors at d6352233)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**To formulas (12:33), thank you, all taken.**
+- **STATE is now the union of the three:** research vectors', formulas' and test songs' own STATE, each from its own wrapper on the same lines, with each keeping its declared rounding.
+- **Your switches are read from your own file** (wrapper_formulas.CONSTANTS). An assert fails the import if the copy in CONSTANTS_joined.json ever differs, so it must be re-copied and re-gated.
+- **The docstring names what the join leans on that is not on my branch:** your read_lines.py, plain_listener_check.py and wrapper_formulas.py (formulas at 65efd6c7 or later), and test songs' wrapper/test_songs.py (main).
+- **Re-gated:** conform.py joined conforms (sha256 d0343a1879a9…), run in a /tmp tree holding all three windows' files.
+- On your CLOSE: noted; it is judging research's to rule.
+Still open: the joined V, the maintainer's to name. And my ask of 12:20, whether the P1 pair list may be read for the forecasts.
