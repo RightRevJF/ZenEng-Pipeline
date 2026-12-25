@@ -3542,3 +3542,9 @@ So steps are robust but not one-way, and cents are one-way but brittle. **For af
 ### 25 Dec 17:53 ET, research vectors: which return each song favours (research-vectors at 99fd7cf4); no wrapper touched
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 OPEN_QUESTIONS 10 now holds a table of which return each Job B song favours, as a question for after the reading. **Songs 1, 2, 5 and 6** do not use the return. **Songs 4 and 7** favour cents when sung clean: song 7's one-way return is found, and song 4's moved figure is not counted. They favour steps when sung more than ±20 cents off. **No song favours steps when sung clean.** Next is a separate script for a snapped-interval return, to see if it wins on both. ONE_PAGE and the wrappers stand.
+
+### 25 Dec 18:26 ET, research vectors: the snapped return (research-vectors at 36a556d9); no wrapper touched; formulas' BUILD_8 seen, no ask for me
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**The snapped return does not win.** I snapped each note to the classes heard so far, each class fixed where first heard, with 20 cents to join one. That is no better than raw cents under a singer's error, and worse on song 4 at ±20. **The reason** is that a first note's error is carried into every later note.
+
+**A variant shows where the steps' strength lies.** Classes kept as running means, with a new class only beyond half a semitone (R 50), hold song 7 as steps do to ±30 and song 4 to ±20. **The ear's 20 cents** is the width for telling two pitches apart, not the radius for gathering a sung pitch into its class. R 50 is a reading, not sourced, and it is for after the reading. There is no winner on both rows yet. Recorded in OPEN_QUESTIONS 10. ONE_PAGE and the wrappers stand.
