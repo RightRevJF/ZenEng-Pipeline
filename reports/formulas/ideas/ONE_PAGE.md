@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: thirteen idea pages, five builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: fourteen idea pages, five builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 ## The system in ten lines
 
