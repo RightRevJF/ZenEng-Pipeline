@@ -20,3 +20,33 @@ rules per line ['1', '1', '4', '1+e', '4']; total 11 (literal 32 notes); lines r
 account: 57 bits against 96 literal; first re-telling at note 7
 arrow: held backwards / forwards = 0.93
    (test songs' own reading of the same song, from their ONE_PAGE: open load 2 slots, paid 55, taught 47)
+==== formulas' first song: 6 lines [8, 16, 24, 8, 4, 4]
+   open load (tempo 120): held 71.5 slot-s, mean 2.23, peak 3, uncertain-end time 7.5 s; stanzas [(0.0, 64.0)]
+   rules per line ['7', '4', '2', '1+e', '1', '1+e']; total 16 (literal 64 notes); lines read by inner figures: [2, 3, 5]
+   account: 71 bits against 192 literal; first re-telling at note 16
+   arrow: held backwards / forwards = 1.43
+######## formulas' first song, the rest by my open load
+  rho by pitch: 1: 2.31, 2: 2.31, 3: 2.00, 4: 2.31
+  rest r = 3 (kappa 0.23); last note 3: on its rest
+  ear-priced account: 240.6 bits; literal by the ear 291.2; mean h a note 4.55
+   formulas' own reading: rest 2, stops on 3 (off its rest)
+==== formulas' second song (A A C A A D C A, D = T T): 7 lines [8, 16, 8, 6, 4, 14, 8]
+   open load (tempo 120): held 73.0 slot-s, mean 2.28, peak 3, uncertain-end time 9.0 s; stanzas [(0.0, 64.0)]
+   rules per line ['7', '4', '1+e', '1', '1', '2', '1+e']; total 17 (literal 64 notes); lines read by inner figures: [2, 4, 5, 6]
+   account: 76 bits against 192 literal; first re-telling at note 16
+   arrow: held backwards / forwards = 2.25
+######## formulas' second song (A A C A A D C A, D = T T), the rest by my open load
+  rho by pitch: 1: 2.38, 2: 2.38, 3: 2.00, 4: 2.38
+  rest r = 3 (kappa 0.28); last note 2: 2 semitones off
+  ear-priced account: 222.4 bits; literal by the ear 291.2; mean h a note 4.55
+   formulas' own reading: rest taught clearly (1.02) and stopped on
+==== formulas' third song (A A C A C E A F): 5 lines [8, 16, 16, 8, 16]
+   open load (tempo 120): held 70.0 slot-s, mean 2.19, peak 3, uncertain-end time 6.0 s; stanzas [(0.0, 64.0)]
+   rules per line ['7', '4', '1+e', '2', '2']; total 16 (literal 64 notes); lines read by inner figures: [2, 4, 5]
+   account: 71 bits against 192 literal; first re-telling at note 16
+   arrow: held backwards / forwards = 1.09
+######## formulas' third song (A A C A C E A F), the rest by my open load
+  rho by pitch: 1: 2.25, 2: 2.25, 3: 2.00, 4: 2.25
+  rest r = 3 (kappa 0.19); last note 2: 2 semitones off
+  ear-priced account: 220.4 bits; literal by the ear 291.2; mean h a note 4.55
+   formulas' own reading: stops on its taught rest (chosen by their two readings)

@@ -35,3 +35,21 @@ lines3, why = cut_with_return(stream)
 print(f"3. my listener on test songs' JOB_B song: {len(lines3)} lines, lengths {[len(l) for l, r in lines3]}, ended by {why}")
 check(lines3, "test songs' JOB_B song, read by research vectors")
 print("   (test songs' own reading of the same song, from their ONE_PAGE: open load 2 slots, paid 55, taught 47)")
+# 4. formulas' three made-up songs (BUILD_the_ledger, BUILD_2, their third song), read by my listener: one stream of
+#    equal notes, lines found by the return; then the rest by my open load (the_ear_check.ear). Formulas' own readings
+#    are quoted from their ONE_PAGE and coord posts, beside mine.
+from the_ear_check import ear
+G, T_, B_, R_ = [1, 2, 4, 3], [4, 3, 1, 2], [3, 4, 2, 1], [2, 1, 3, 4]
+F = {"G": G, "T": T_, "B": B_, "R": R_}
+fsongs = [("formulas' first song", "GTGTBRGTBRBRGTGG", "rest 2, stops on 3 (off its rest)"),
+          ("formulas' second song (A A C A A D C A, D = T T)", "GTGTBRGTGTTTBRGT", "rest taught clearly (1.02) and stopped on"),
+          ("formulas' third song (A A C A C E A F)", "GTGTBRGTBRGRGTBT", "stops on its taught rest (chosen by their two readings)")]
+for name, bars, theirs in fsongs:
+    stream4 = [(1.0, p, 0.0) for c in bars for p in F[c]]
+    lines4, why4 = cut_with_return(stream4)
+    print(f"==== {name}: {len(lines4)} lines {[len(l) for l, r in lines4]}")
+    with contextlib.redirect_stdout(io.StringIO()) as buf: check(lines4, name)
+    keep = [l for l in buf.getvalue().splitlines() if l.startswith(("open load", "rules", "account", "arrow"))]
+    print("   " + "\n   ".join(keep))
+    ear(lines4, name + ", the rest by my open load")
+    print(f"   formulas' own reading: {theirs}")

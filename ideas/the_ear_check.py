@@ -39,4 +39,5 @@ def ear(song, name):
             acc += sum(h(p, r) for _, _, p in ln)
         seen.append((sh, ln[0][2])); flat += 3 * len(ln)
     print(f"  ear-priced account: {acc:.1f} bits; literal by the ear {sum(h(p, r) for _, _, p in notes):.1f}; mean h a note {sum(h(p, r) for _, _, p in notes)/len(notes):.2f}")
-ear(song1, "song 1"); ear(song2, "song 2")
+if __name__ == "__main__":
+    ear(song1, "song 1"); ear(song2, "song 2")
