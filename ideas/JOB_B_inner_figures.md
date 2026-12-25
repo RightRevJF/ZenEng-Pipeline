@@ -14,7 +14,7 @@
 | Song 1 | 9 → **9** | 45 → **45** | note 5 |
 | Song 2 | 14 → **14** | 71 → **71** | note 7 |
 | Songs 3a, 3b | 9 → **9** | 45 → **45** | note 5 |
-| **Formulas' BUILD song** | **46 → 16** | **166 → 71** of 192 | **note 50 → note 11** |
+| **Formulas' BUILD song** | **46 → 16** | **166 → 71** of 192 | **note 50 → note 16** (corrected 25 Dec: the heard figure G T must finish sounding) |
 
 **Formulas' song, line by line,** cut by the return as in JOB_B_the_return:
 - **G T** costs 7: nothing has been heard before it.
@@ -22,7 +22,7 @@
 - **G T B R B R** costs 2: G T B R, then B R.
 - **G T** costs 1 + ε, **G** costs 1, and **G** costs 1 + ε.
 
-The listener now re-tells the song at note 11, as soon as the first heard figure inside line 2 has sounded. Before, it waited for a whole line to return.
+The listener now re-tells the song at note 16, once the first heard figure inside line 2 (G T, 8 notes) has finished sounding. This was first written as note 11, and corrected on 25 Dec. Before, it waited for a whole line to return.
 
 **What it says:**
 - **Songs 1–3 do not change.** Their repeats are whole lines, which the line-with-line comparison already saw. So ONE_PAGE's table stands.

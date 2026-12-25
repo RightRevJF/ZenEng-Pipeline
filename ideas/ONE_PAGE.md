@@ -46,6 +46,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 **Two more made-up songs:**
 - **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.81 (1.88 before the return was a sign; reversed, one of its lines now ends by a return).
 - **Song 3** (JOB_B_third_song): its timing sways, and the same late note weighs 2.2 after sway against 2.9 after steadiness.
+- **Song 4** (JOB_B_fourth_song): a figure that returns inside a line, and lines that return whole. It costs 11 rules for 42 notes, its account is 57 of 126 bits, and it is first re-told at note 6, where the inner return has sounded.
 
 The same songs sung in seven equal steps cost more to the ear, while every rhythmic quantity is unchanged. What each quantity would have the engine check on a draft is in JOB_B_second_song.
 

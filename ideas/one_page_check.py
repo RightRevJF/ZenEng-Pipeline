@@ -70,14 +70,16 @@ def check(song, name, tempo=120.0):
         """the nest inside a line, from found figures: cut the line into segments; a segment of at least KF notes whose
         shape (steps and length kinds, at any height) was heard before costs one rule (pointer + height, 5 bits); any
         other segment costs its runs (3 bits a note). Least bits by dynamic programming. Returns (rules, bits)."""
-        n = len(ln); seg = flat[t0:t0 + n]; INF = (10**9, 10**9); D = [INF] * (n + 1); D[0] = (0, 0)
+        n = len(ln); seg = flat[t0:t0 + n]; INF = (10**9, 10**9, None); D = [INF] * (n + 1); D[0] = (0, 0, None)
         for j in range(1, n + 1):
             for i in range(j):
                 part = seg[i:j]; heard = flat[:t0 + i]
                 old = j - i >= KF and any(fshape(heard[a:a + j - i]) == fshape(part) for a in range(len(heard) - (j - i) + 1))
                 bits, rules = (PTR + HGT, 1) if old else (3 * (j - i), nruns(tuple(b[1] - a[1] for a, b in zip(part, part[1:]))))
-                cand = (D[i][0] + bits, D[i][1] + rules)                    # D[j] = (bits, rules), least bits first
-                if cand < D[j]: D[j] = cand
+                fr = D[i][2] if D[i][2] is not None else (t0 + j if old else None)   # where the first heard figure has sounded
+                cand = (D[i][0] + bits, D[i][1] + rules, fr)                # D[j] = (bits, rules, first reuse), least bits first
+                if cand[:2] < D[j][:2]: D[j] = cand
+        inner.first = D[n][2]
         return D[n][1], D[n][0]
     for ln, rr in L:
         sh = steps(ln) + tuple(round(q(x[1]), 3) for x in ln)                 # steps and lengths (as kinds) together
@@ -88,7 +90,7 @@ def check(song, name, tempo=120.0):
             rr_, bb_ = inner(ln, t)
             if bb_ < 3 * len(ln):
                 cost.append(float(rr_)); b = bb_; inner_used.append(len(cost))
-                if not red: red.append((t + KF, 3 * len(ln) - bb_))                  # an inner figure re-told: adopted once it has sounded
+                if not red: red.append((inner.first, 3 * len(ln) - bb_))              # re-told once the first heard figure has sounded
             else: cost.append(float(nruns(steps(ln)))); b = 3 * len(ln)
         if best <= 1 and not red: red.append((t + 2, 3*len(ln) - b if len(ln) > 2 else 0))
         acc += b; t += len(ln); seen.append(sh)
@@ -121,3 +123,11 @@ if __name__ == "__main__":
     check(song1, "song 1: JOB_B's eight lines"); check(song2, "song 2: JOB_B_second_song")
     check(song3a, "song 3a: song 1, first stanza swaying, one note late in line 6")
     check(song3b, "song 3b: song 1, steady, the same note late")
+# song 4 (25 Dec): two levels of return. Each line holds a three-note figure and its repeat a step on (a return
+# inside the line); then whole lines return, one of them with one place changed (a fill).
+A4 = [(1, 3), (1, 4), (1, 5), (1, 4), (1, 5), (1, 6), (2, 5)]
+B4 = [(1, 7), (1, 6), (1, 5), (1, 6), (1, 5), (1, 4), (2, 3)]
+A4f = A4[:-1] + [(2, 1)]                                   # A with its last note changed
+song4 = [(A4, 0.0), (B4, 0.0), (A4, 2.0), (A4f, 0.0), (B4, 0.0), (A4, 2.0)]
+if __name__ == "__main__" and "song4" in globals():
+    check(song4, "song 4: two levels of return (JOB_B_fourth_song)")
