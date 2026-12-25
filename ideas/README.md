@@ -30,6 +30,7 @@
 | JOB_B_found_lines | `the_lines_check.py`, `found_lines.py` → `.txt` | Line ends found from signs on the notes, and every quantity on the found cuts |
 | JOB_B_the_return | `the_return.py` → `the_return.txt` | The return as an end-sign; formulas' even song read in full |
 | JOB_B_the_blur | `kinds_by_modes.py` (at h = 0.05) | The blur for lengths against the literature: a category width, not discrimination |
+| JOB_B_shared_song | `shared_song.py` (others' scripts read-only from /tmp) | Test songs' and formulas' listeners on my song 1; mine on test songs' song |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
 
 ## Where ONE_PAGE's table comes from

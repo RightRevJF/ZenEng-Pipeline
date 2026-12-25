@@ -1,0 +1,22 @@
+1. test songs' unit learner on my song 1: lines ['abc', 'dae', 'fdg', 'fh', 'bij', 'dae', 'fdg', 'hk']; paid 56 units; per line [12, 10, 10, 6, 10, 1, 1, 6]
+2. formulas' plain listener on my song 1's pitches, bars of 1: Paid 79.8; Learned 6.7; understood 9.2; rote -2.6
+2. formulas' plain listener on my song 1's pitches, bars of 2: Paid 119.6; Learned 13.7; understood -4.6; rote 18.3
+3. my listener on test songs' JOB_B song: 5 lines, lengths [4, 3, 9, 4, 12], ended by ['return', 'return', 'return', 'return', 'the end']
+######## test songs' JOB_B song, read by research vectors
+class: median note 1; %H = 0%  passing runs [32.0]  dP = 0.00  spans [] -> span kinds [0] -> unit = span
+attention: rms miss 0.020; largest weighted miss z = 0.0 at note 32 (miss +0.00 against an aim of 0.020); a note 0.1 late at the end would weigh 5.0
+kinds of length (modes at h = 0.25 octave): 1: centres [1.0]
+sign (long last note), learned from stanza 1 (2 lines): on 0/2 ends, 0/5 others; w+ = +0.00, w- = +0.00; chance of an end at a later long note 0.29
+  line 1: certain at  7.0 by return   open 7.0 beats
+  line 2: certain at  7.0 by reset    open 3.0 beats  (closes a stanza)
+  line 3: certain at 19.0 by return   open 12.0 beats
+  line 4: certain at 23.0 by reset    open 7.0 beats  (closes a stanza)
+  line 5: certain at 32.0 by held on  open 12.0 beats
+open load (tempo 120): held 38.0 slot-s, mean 2.38, peak 4, uncertain-end time 4.5 s; stanzas [(0.0, 7.0), (7.0, 23.0), (20.0, 32.0)]
+doorway: open when the stanza (0.0, 7.0) closes = 0
+doorway: open when the stanza (7.0, 23.0) closes = 1
+doorway: open when the stanza (20.0, 32.0) closes = 0
+rules per line ['1', '1', '4', '1+e', '4']; total 11 (literal 32 notes); lines read by inner figures: [2, 3, 5]
+account: 57 bits against 96 literal; first re-telling at note 7
+arrow: held backwards / forwards = 0.93
+   (test songs' own reading of the same song, from their ONE_PAGE: open load 2 slots, paid 55, taught 47)

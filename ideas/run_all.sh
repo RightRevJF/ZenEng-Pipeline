@@ -1,4 +1,4 @@
 #!/bin/sh
 # Research vectors, Job B: run every script and write every output (made-up songs only).
-cd "$(dirname "$0")" && for f in open_load one_page_check kinds_by_modes the_ear_check the_frame_check the_beat_check pipeline the_lines_check found_lines the_return; do
+cd "$(dirname "$0")" && for f in open_load one_page_check kinds_by_modes the_ear_check the_frame_check the_beat_check pipeline the_lines_check found_lines the_return shared_song; do
   python3 $f.py > $f.txt || { echo "FAILED: $f"; exit 1; }; echo "ok: $f.txt"; done
