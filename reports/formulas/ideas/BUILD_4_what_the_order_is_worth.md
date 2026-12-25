@@ -136,6 +136,33 @@ Its second half is the first half backwards, bar by bar, with two bars changed (
 - **It is still dear to follow on a first hearing** (best guess right 0.47), and still holds much in vain (0.78). On those two readings the first song remains the best of the three.
 - **No one of the three is best on everything, and the system does not yet say which reading should yield.**
 
+## 4c. One aim under one budget (the balance, as far as the ledger gives it)
+
+Section 4 left two measures pulling against each other and no rule between them. Line 1 of the system supplies one: **the listener is small.** A small listener can pay only so many bits a second. Under that one limit the two measures stop being rivals:
+
+    the aim       make what is understood in the second half as large as possible
+    the budget    Paid over the song  ≤  (the listener's rate) × (the song's seconds),   with no crossing
+    order worth   is then not a second aim.  It is how a tune with much in it comes inside the budget at all.
+
+Counted on the 2,604 made-up tunes that have been read for understood and rote (`budget_frontier_check.py`):
+
+| Budget (bits for the 32 seconds) | 28 | 30 | 32 | 34 | 36 | 38 | 42 | 48 |
+|---|---|---|---|---|---|---|---|---|
+| Random orders within it, of 1,500 | 0 | 0 | 0 | 1 | 5 | 16 | 213 | 1,488 |
+| Planned departures within it, of 1,104 | 8 | 24 | 72 | 132 | 272 | 528 | all | all |
+| Most understood in the second half, no crossing | 0.56 | 1.58 | 1.58 | 3.07 | 4.31 | 5.90 | 6.15 | 6.15 |
+| …that tune's own Paid | 27.8 | 28.2 | 28.2 | 33.3 | 35.1 | 36.3 | 41.9 | 41.9 |
+| …its understood; rote | 14.2; 4.5 | 15.2; 4.3 | 15.2; 4.3 | 16.2; 5.2 | **16.8; 5.1** | 14.2; 9.1 | 13.9; 11.9 | 13.9; 11.9 |
+| …its order worth; best guess right | +14.8; 0.65 | +16.3; 0.60 | | +11.3; 0.53 | +9.4; 0.47 | +8.5; 0.48 | +2.5; 0.33 | |
+
+- **A budget alone keeps disorder out.** Random orders cost a median 45 bits; at a budget of 36 only 5 in 1,500 come inside it. No separate rule against randomness is needed.
+- **Inside the budget, the aim alone keeps the loop out:** a loop understands 1.41 bits late and is beaten at every budget from 30 up.
+- **Spending buys late understanding at about half a bit for each bit, and then stops.** From the tune that costs 28.2 to the one that costs 36.3, eight bits more buy 4.3 bits understood late. The next ten bits of budget buy a quarter of a bit.
+- **Past about 35 bits the extra is rote.** Total understood is greatest for the tune that costs 35.1 (16.8) and falls after it (14.2, 13.9), while rote doubles (5.1, 9.1, 11.9). So on these tunes the ledger itself marks a place to stop: **where the next bit paid is no longer understood.** That is about 1.1 bits a second for this listener.
+- **The third song of section 4b sits on that mark** (Paid 35.08, understood 16.80).
+
+**What this does and does not give.** It gives the form of the balance: one aim, one budget, and order worth as the means. It gives a mark for the budget on these tunes. It does not give the budget of a real listener, which is a constant of the listener, in bits a second, and has to come from what is known of hearing and not from any song. And the mark near 35 may belong to this plain listener's room for four kinds, or only to the tunes counted; I cannot yet say which.
+
 ## 5. What it would have the engine do when it writes
 
 - **Read every draft beside its own shuffles.** A draft whose order is worth little is spending the listener's attention on contents it has not arranged.
@@ -146,3 +173,4 @@ Its second half is the first half backwards, bar by bar, with two bars changed (
 
 - The table gains order worth.
 - "The one thing it most lacks" changes again, and narrows: no longer a measure, but **a rule for the balance between its two measures of what a song gives.**
+- Section 4c narrows it once more: the balance has a form (one aim under one budget), and what is lacking is **the size of the budget: the listener's rate, in bits a second.**

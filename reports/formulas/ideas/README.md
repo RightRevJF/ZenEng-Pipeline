@@ -42,3 +42,5 @@ Nothing here has been built, run on a song, or attacked. By the order, none of t
 `BUILD_3_the_bar_found.md`, with `bar_found_check.py`: the bar is taken away and found again as the carving that costs least (under 5 bits, within four bars, on every made-up tune tried). `understood_check.py` is the count for BUILD_2's fact 5.
 
 `BUILD_4_what_the_order_is_worth.md`, with `order_worth_check.py`: a tune read beside its own bars in random order. Zero for a loop, zero on the average for a random order, +9 to +21 bits for the designed tunes; with what is understood late it gives two distances (from disorder, from the loop) that pull against each other.
+
+`budget_frontier_check.py` is the count for BUILD_4's section 4c (one aim under one budget). BUILD_4's section 4b works a third song, found by the readings.
