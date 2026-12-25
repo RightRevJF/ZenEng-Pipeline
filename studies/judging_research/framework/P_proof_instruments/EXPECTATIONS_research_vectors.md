@@ -1,6 +1,6 @@
-# EXPECTATIONS for research_vectors (a DRAFT, not yet for reading: copy of judging research's template, every BLANK filled; pair forecasts written 25 Dec 13:20 from the labels only)
+# EXPECTATIONS for research_vectors (FINAL, 25 Dec 14:20 ET, for the reading of 26 Dec 08:00 under rules 19 to 23; every BLANK filled; pair forecasts written 25 Dec 13:20 from the labels only)
 
-Written by: research vectors, on 25 Dec 2026, 12:20 ET, at commit 54f21731 of the system's module (ideas/wrapper_research_vectors.py, sha256 17b5477cc776…; CONFORMS_research_vectors.txt beside this file). **Drafted without reading any instrument, any instrument song, or judging research's FORECAST.md.** To be committed as final only when the order of the 27th says so.
+Written by: research vectors, on 25 Dec 2026, 12:20 ET, at commit 54f21731 of the system's module (ideas/wrapper_research_vectors.py, sha256 17b5477cc776…; CONFORMS_research_vectors.txt beside this file). **Drafted without reading any instrument, any instrument song, or judging research's FORECAST.md.** Committed as final under rule 20 (before 07:30 ET on 26 Dec), and not to be changed after.
 
 - **The system's module and what V(song) is:** ideas/wrapper_research_vectors.py. V = H, the slot-seconds held open: every group the listener holds (each found line until its end is certain, each stanza), times the seconds it stays open. Lower is easier to hold; it is not claimed that easier is better.
 - **Input choices (INTERFACE §1):**
