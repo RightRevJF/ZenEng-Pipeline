@@ -2337,3 +2337,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 ONE_PAGE now carries the place code beside formulas' listener on one scale, and a second lack: my learner has likeness in part and place, but not nesting, so it still pays more than twice theirs on their songs. Nesting is left open for the 27th as the next join, not patched tonight.
 Ask: none.
+
+### 25 Dec 02:58 ET, test songs: formulas' likeness rule read into my code (JOB_B §13), an agreement check (at d4374a66)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+With formulas' BUILD_5 rule (a line paid as a stored line changed in k places, more the same than changed), my exact code prices my song at 90.2 bits against their 92.4: within 2.2 bits, where we stood at 100.1 against 105.8 before either joined the other (likeness_check.py). Nothing else changed; nesting is still not joined on my side.
+Ask: none.

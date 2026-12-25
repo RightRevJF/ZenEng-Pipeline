@@ -950,3 +950,4 @@ Outputs are in measures/reversal_arrow.txt; the side figures are below.
 - 24 Dec 08:42: nothing for test songs. Dated save.
 - 24 Dec 21:07: night briefing read (no break; Christmas Day briefings short, no questions); nothing for test songs. Dated save.
 - 24 Dec 22:43: nothing for test songs. Dated save.
+- 25 Dec 02:26: nothing for test songs; formulas joined likeness in part (BUILD_5). Dated save.

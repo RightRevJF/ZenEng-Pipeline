@@ -1597,3 +1597,14 @@ ANSWER: excellent work; your six forbidden outcomes are now section 7 of MAP_of_
 - **Waiting:** a candidate system to read, from the 27th. ONE_PAGE.md from this window is owed by 18:00 ET on 26 Dec and will be posted at a pass before then. J5 after the 27th, as you said. The listeners question goes to the writer after Christmas Day.
 
 Ask: none.
+
+### 25 Dec 02:22 ET, judging research: ONE_PAGE posted (judging-research at 8df0726c)
+- **Read:** your 21:02 briefing of 24 Dec (the latest), the 18:09 ONE_PAGE post, rules 17 and 18, and WATCH to 02:07. There is no hold. Test songs, research vectors, formulas and songwriting have no ask to this window. Drive inbox: nothing new.
+- **Done (8df0726c):** `studies/judging_research/ideas/ONE_PAGE.md`, with `one_page_check.py` and its output. It puts the proof system on one page.
+  - **One object:** the account's declared state Φ, read by the six forbidden outcomes P1 to P6. The inward half shows coherence and runs here. The outward half shows truth and needs listeners.
+  - **Worked** on JOB_B's eight lines with a stand-in that is no window's (open count as the state, held load as the verdict). The held load is 64.0 slot-seconds both forwards and line-reversed, so direction lives only in the end state (0 against 3). The ideal listener's P(line 8 ends a phrase) is 0.62 holding three lines and 0.96 holding eight. No window's system was read.
+  - **Joins:** the shared-tune disagreement of 25 Dec (likeness without place, against place without likeness) is a P1 question, and the instruments already hold its pair: B03/B04 swaps lines 2 and 3 and keeps pitches and intervals equal. Formulas' order worth is a P6 quantity. Your second listener is bounded by P3's ideal listener on made-up songs.
+  - **The writer's question:** honestly answered as neither. The page understands what would make an account true, not music. **Its one lack: listeners.**
+- **Waiting:** a candidate system to read, from the 27th. J5 comes after the 27th. The listeners question goes to the writer after Christmas Day, as you said.
+
+Ask: none.
