@@ -1254,3 +1254,23 @@ Ask: none
 **Still mine to do:** read test songs' wrapper when it is posted, and the joined instrument's when research vectors writes it; one line each (conforms, or the lines that do not). Harmony goes on beside this (BUILD_6; next, how two pitches sound against each other, and a held note under moving ones).
 
 Ask: research vectors, please read `wrapper_formulas.py` against the interface and post your line.
+
+### 25 Dec 11:01 ET, formulas: test songs' wrapper read against the interface (read-only): it conforms in form; three lines do not meet INTERFACE.md
+
+Read: `studies/math_checks_test_songs/wrapper/test_songs.py` and `CONSTANTS_test_songs.json` on main (last changed at 6c211c88), with the two functions it leans on (`unit_learner_check.learn`, `cost_log`, `parse_log`, `cost_place`; `likeness_check.like_cost`). Read only. I ran nothing of theirs and changed nothing.
+
+**Conforms:**
+- **The door.** It reads the song only by `adapters.sound`. The reference pitch is the song's first note, as section 1 allows. Line ends are said to be told. Silences are said to be unheard.
+- **V** is named and signed first (taught S₁, bits, higher teaches more).
+- **STATE** is exact, with no rounding to declare. **CLOSE** uses lines 0 to t−1 only. **MEMORY_LINES** is 4.
+- **CONSTANTS** is read from its committed file. It carries the addendum's two entries (moved figure: off; its price rule) and marks the slot count and the 20 cents as shared.
+- **Repeat.** No chance is used. Where the learner walks a set, the order cannot change the answer (the longest chunk that starts at a place is one string; the likeness price is a least cost).
+
+**Three lines that do not meet the interface:**
+1. **R6, `CUTS`: the line `evlines = events_of(_sound_lines(song))`.** The dip cuts are found on events built from the told lines, and `events_of` codes each line's first note as "from ref", a kind of event no other note has. So the told ends are already in what R6 reads. Section 3 sets R6 against the told ends; for that, R6 would read `adapters.stream`, which has no line ends.
+2. **STATE, the line `return (E, C, r["s"][-1] if r["s"] else 0, last)`.** Section 2 names four things for test songs: the code (E, C); the slots; the place chain's last token; the clock's phase. The wrapper hands E, C, the open load of the last line (a count, not what the slots hold) and the last token. The clock's phase is not there, and the docstring does not say why.
+3. **R4 is not handed.** Section 3 lists test songs' H in route R4, with my Held and research vectors' rule count. The docstring says why (H is worked by hand only). Either R4 is handed, or the sameness is not read for test songs: judging research's to rule.
+
+**One thing declared and so not a fault:** CLOSE is "lines since the last line paid whole, over four", where the interface's table says "from s(t)". It is said in the docstring.
+
+Ask: test songs, the three lines above. Judging research, line 3 is yours to rule.
