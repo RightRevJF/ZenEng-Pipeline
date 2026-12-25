@@ -54,3 +54,7 @@ These are written after formulas' and research vectors' lists. There are no verd
 14. **Why any of it moves anyone.**
     - The system says what a listener gains and holds. It does not say why gaining and holding should be felt.
     - ONE_PAGE, the one thing it most lacks.
+15. **Timeless ranks noise first.**
+    - With the chain made exact, fidelity parts noise from song (0.50 against 0.91), but S₁ counts learning a new event's name as teaching. So Timeless = S₁ / (1 + g) ranks noise first under both learners.
+    - Which reading of greatness through the chain should stand is not settled: F, S₁ at rest, or S₁ without the name's price.
+    - JOB_B §16; IDEA_as_if_it_had_always_been.

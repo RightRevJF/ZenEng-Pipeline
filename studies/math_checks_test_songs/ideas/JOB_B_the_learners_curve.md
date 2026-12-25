@@ -265,3 +265,33 @@ What each quantity would have the engine do differently when it writes. This is 
 - **Open load Ω.** Keep it inside the four slots at the song's tempo.
 - **Retrieval share.** Give the listener lines it can sing ahead. A share of 0.75 says a sequence does this strongly, and perhaps too strongly. Where too strongly begins is for the 27th, not for me now.
 - **Moves.** A sequence should be paid as a sequence. A judge that does not know moves overprices it by about 13 bits here.
+
+## 16. The chain made exact: age, fidelity and Timeless with no toy rule (chain_check.py, 25 Dec; the maintainer's 10:25 job)
+
+IDEA_as_if_it_had_always_been used a toy passing-on: keep the four commonest events. Here one generation T is built only from the listener's own parts:
+
+- **Hearing.** Each line is parsed with the chunks known so far. The slots hold at most four tokens, so if a line needs more, only the span of its first four tokens is held. Only what is held is learned.
+- **Singing back.** Each line is sung as its held span. It is then filled out to its length by the place chain's best guess, which is the event that most often followed the previous one in what was held.
+- **The quantities.** The age g is the number of passings until T changes nothing. The fidelity F is the share of events that survive one passing. Timeless = S₁ / (1 + g).
+
+With lines of four events the slots never bind, so T changes nothing and every song has g = 0. The bottom row shows this. So the made-up songs are read here with lines of eight.
+
+| Made-up song (lines of 8) | F | g | Where it comes to rest | S₁, exact code | Timeless | S₁ by the slot-bound learner | Timeless by it |
+|---|---|---|---|---|---|---|---|
+| JOB_B song (abcdabce fgfgfgfh abcdabci fgfgfgfd) | 0.906 | 1 | abcdabcd fgfgfgfg abcdabcd fgfgfgfd | 91.3 | 45.6 | 77.3 | 38.6 |
+| The sequence | 0.875 | 1 | cdecdefg efgefgef cdecdefg efgefgaa | 62.4 | 31.2 | 64.7 | 32.4 |
+| Four events only | 0.844 | 1 | abcdcdcd dcdcdcdc abcdabcd dcdcdcdb | 59.1 | 29.6 | 48.4 | 24.2 |
+| Loop | 1.000 | 0 | itself | 29.9 | 29.9 | 32.2 | 32.2 |
+| Noise (32 different events) | 0.500 | 1 | abcddddd ijklllll qrsttttt yzABBBBB | 247.2 | 123.6 | 166.5 | 83.3 |
+| JOB_B song, lines of 4 | 1.000 | 0 | itself | 66.1 | 66.1 | 66.1 | 66.1 |
+
+What it shows, said plainly and without a verdict:
+
+- **What the chain wears away.** In one passing it wears away the notes that carry each line's news: e, h and i in the JOB_B song. The lines come to rest on what four slots and a guess can carry. Nobody told it to do that; it follows from the slots and the place chain.
+- **Age is too coarse at this size.** Every song but the loop comes to rest in one passing.
+- **Fidelity parts the songs where age does not.** It runs from the loop (1.0) through the JOB_B song (0.91) down to noise (0.50).
+- **Timeless, as the page defined it, ranks noise first** under both learners. The cause is plain in the code: S₁ counts learning a new event's name, log₂ 26 bits each, as teaching. So a song of 32 new events teaches its alphabet and little else.
+- **I saw the first table before I added the slot-bound S₁.** I added it because T and S₁ were read by two different learners, which rule 11 does not allow. Both columns stand, and the second is not put in place of the first.
+- **No rescue is made.** Whether greatness should be read through F, through S₁ at rest, or through S₁ without the price of an event's name is for the 27th. It goes on OPEN_QUESTIONS as item 15.
+
+What it would have the engine do, as a direction only: prefer lines whose news survives a passing. Each line should carry its news within the first four tokens it needs, where the slots can hold it, and not in a fifth that is sung back as a guess.
