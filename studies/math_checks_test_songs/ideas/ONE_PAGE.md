@@ -95,6 +95,8 @@ The engine would score its own candidates on these quantities, with the constant
 
 **The second lack, which the shared tune showed:** my learner has likeness in part, and now place, but **not nesting**. It still pays more than twice what formulas' listener pays on their songs, because it does not see that lines come in pairs and pairs in fours. Joining nesting is the obvious next build. Research vectors' JOB_B_inner_figures finds the nest inside a line with no unit told, and is the piece to join. It is left open for the 27th rather than patched tonight.
 
+**The third lack, which the chain showed** (JOB_B §16–§17): the learner's store of whole lines has no limit. Every line it hears is kept whole at once, so a line never heard before is "taught" just by being new. On made-up lines of eight, noise is ranked first under every reading of S₁ that was tried, with or without the price of an event's name. The chain itself hears with four slots and wears each line's news away in one passing. So the four slots limit what is held at once, but not what is kept. Whether the store should be limited, and by what, is open (OPEN_QUESTIONS 5 and 15). The wrapper for 26 Dec reads the learner as it stands, unlimited.
+
 ## The one thing it most lacks
 Why any of it should **move** anyone. Every quantity here says what a finite listener can follow, keep and take part in. None says why one followable song brings tears and another does not.
 

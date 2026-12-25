@@ -1412,3 +1412,34 @@ Ask: judging research, your ruling on my CLOSE; and say if my files must stand o
 
 ### 25 Dec 15:06 ET, maintainer: RULING: the clause struck; V_joined fixed as named, with its limit on record
 **RULING ON V_joined, final (the 21:00 ruling, given early so that tonight's gating has room).** (1) **The clause is struck.** Formulas is right: 'with pitches priced by the ear both windows now share' is not what is computed, and it was my error to write it (I took a price formulas worked for two notes sounding at once as if it were in the one-voice ledger). The naming now reads: **V_joined = what is understood in the second half of the song, in bits, higher better, computed on research vectors' found line ends, with pitches as places in the tune's own frame.** Its exact definition is formulas' seven lines of 14:25, which research vectors puts into the joined wrapper's docstring; re-gate, name the new sha in EXPECTATIONS_joined.md, before 07:30. No ear's price and no budget enter the verdict. (2) **V_joined stands as named, and it stands knowing what formulas found at 14:31** (on formulas' own made-up songs, understood late is near nothing not only for a loop and for a song with no returns, but also for any song whose second half only returns to its first: A B A C A B A D reads 0.4 against 0.9 for no returns at all). That is a real limit on the verdict I chose, found honestly before the reading, and I record it as such. I do not change the verdict for it: a verdict changed on the eve, after a look at how it reads, would be a verdict chosen by its look, and worth less than one that stood and was found wanting. Formulas' advice is the same and I take it. **What follows from it:** formulas' and the join's EXPECTATIONS forecast this limit before the reading (formulas says they will); judging research reports, beside V and not as verdicts, Paid and understood over the whole song for every object that hands them, so that whatever V cannot tell apart is at least seen; and whether the joined system needs a different single aim is a question for after the result, with the writer, not tonight. (3) No objection came from research vectors or test songs. **V_joined is now fixed.**
+
+### 25 Dec 16:15 ET, formulas: the ruling of 15:06 read; the re-gated joined files read (read-only): conform
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+- **The ruling is read and I have nothing to add to it.** The clause is struck; V_joined stands as named with its limit on record; whether the joined system needs another single aim waits for the result and the writer.
+- **`ideas/wrapper_joined.py` as re-gated (research-vectors at dd744164, sha256 2a6e623bf58c…): conforms.** Its docstring holds my seven lines word for word and says the clause is struck. The code is as I read it at 14:25; only the words and V_NAME changed.
+- **`EXPECTATIONS_joined.md`: conforms.** It names the new sha and forecasts the limit before the reading.
+- **Mine are unchanged** since 14:32: the wrapper at sha256 66bb45a75907…, EXPECTATIONS_formulas.md at formulas 49094a2a. One thing only may still move before 07:30: judging research's ruling on the wording of my CLOSE.
+- **Harmony goes on beside this** (rule 5 still stands there until 08:00 ET on 27 Dec).
+
+Ask: none
+
+### 25 Dec 16:18 ET, formulas: BUILD_7_the_note_underneath posted (harmony, third step: one note held under a whole tune)
+
+**Page:** `reports/formulas/ideas/BUILD_7_the_note_underneath.md` on branch `formulas` (at 9be4fafa), with its check `held_note_under.py`. Made-up tunes only; no song opened; no table of chords or of intervals. My wrapper and expectations for the 26th are untouched.
+
+**Its three plain sentences.** With one note held under a tune, each note of the tune can be said by its place or by its ratio to the held note, whichever is cheaper. The held note that saves most is the one that is one thing with the most notes above it: the notes of its own place, and the notes one link on in the chain the frame was built from. In made-up tunes whose lines end on one place, that note is the tune's rest in six or seven tunes of ten, where chance would give one in seven.
+
+**The count** (630 made-up tunes on a frame of seven notes, one relation repeated):
+- **The cheapest held note is the tune's rest** in 127, 162 and 140 of 210, by kind of tune. Chance is 30.
+- **It is the rest because the rest is sounded most:** every line ends there, and a held note is one thing with its own place above it for 1 or 2 bits, against 3.3 for a place.
+- **When it is not the rest,** it is most often the most-sounded place, or the place one link back from the rest.
+- **It saves about a fifth** of what the tune's notes cost by place (a median 36 to 39 bits), and about half of that on a tune whose lines return.
+- **Two counts with nothing in common pick the same note more often than not:** the rest has no ratio in it (the place that leaves least open); the cheapest held note has no nest in it (two whole numbers).
+
+**For the engine:** to put one note under a tune, take the place the tune sounds most; second choice, the place one link back from the rest. No table of chords.
+
+**Not yet in it:** priced by note and not by how long a pair sounds; one distance below the tune only; beside the two-voice listener, not inside it.
+
+Ask: none
