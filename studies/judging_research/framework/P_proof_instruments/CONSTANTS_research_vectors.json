@@ -1,0 +1,94 @@
+{
+ "sigma0_cycle": [
+  0.035,
+  "JOB_B_constants: the Weber fraction for intervals (about 5%, 150-1500 ms) for one interval, 0.05/sqrt 2"
+ ],
+ "beat_grid_tolerance": [
+  0.05,
+  "JOB_B_constants: the same Weber fraction"
+ ],
+ "beat_levels_in_tatums": [
+  [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "the_beat_check.py: named"
+ ],
+ "home_rate_s": [
+  0.6,
+  "test songs' IDEA_the_clock_has_a_home_rate; weight exp(-(log2(P/0.6))^2/2)",
+  "test_songs_home_rate"
+ ],
+ "pointer_bits": [
+  2,
+  "JOB_B_constants: log2 of four slots"
+ ],
+ "smallest_figure_notes": [
+  3,
+  "JOB_B_constants: the fewest notes with a shape (two steps)"
+ ],
+ "length_kind_width_octave": [
+  0.25,
+  "JOB_B_the_blur: a category width, named; discrimination (0.05) is its floor"
+ ],
+ "pull_toward_kind": [
+  0.5,
+  "IDEA_the_learned_categories: named"
+ ],
+ "half_counts": [
+  0.5,
+  "IDEA_evidence_adds, online_signs: a prior; a sign never heard weighs 0"
+ ],
+ "miss_grid_beats": [
+  0.25,
+  "one_page_check.py: a quarter beat, with full phase correction"
+ ],
+ "ear_tolerance_cents": [
+  20,
+  "test songs' K0 (IDEA_one_note_or_two)",
+  "ear_tolerance_cents"
+ ],
+ "K0": [
+  "h = log2(p*q) of the simplest ratio within 20 cents, q up to 32",
+  "test songs' K0",
+  "K0"
+ ],
+ "slots": [
+  4,
+  "test songs' four slots (IDEA_four_slots); MEMORY_LINES and the pointer",
+  "slots"
+ ],
+ "octaves_fold": [
+  true,
+  "JOB_B_the_frame: told"
+ ],
+ "end_signs": [
+  [
+   "long note",
+   "silence",
+   "return of the opening figure (3 notes)",
+   "reset over the last peak"
+  ],
+  "ONE_PAGE line 5; open_load.py commits"
+ ],
+ "commit_rule": [
+  "by cue (OPEN_QUESTIONS 3 holds the learned-chance rule apart)",
+  "open_load.py"
+ ],
+ "line_ends": [
+  "found",
+  "the_return.cut_with_return on the stream"
+ ],
+ "V": [
+  "H, slot-seconds held open; lower is easier to hold",
+  "ONE_PAGE line 6"
+ ],
+ "close_rule": [
+  "hazard of the stanza lengths heard, half counts",
+  "wrapper_research_vectors.CLOSE"
+ ]
+}
