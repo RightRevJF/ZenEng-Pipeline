@@ -21,9 +21,10 @@ def signs_of(song):
             row.append(({"long": q(d) > med, "silence": last and r >= med, "return": ret, "reset": rst}, last))
         out.append(row)
     return out
-def run(song, name, absent=True):
+def run(song, name, absent=True, third=False):
     rows = signs_of(song); cnt = {k: [0, 0] for k in ("long", "silence", "return", "reset")}; ne = nn = 0
-    print(f"==== {name}{'' if absent else ' (present signs only: an absent sign weighs nothing)'}")
+    tag = " (present signs only: an absent sign weighs nothing)" if not absent else " (third way: an absence counts only for a sign that has marked most ends so far)" if third else ""
+    print(f"==== {name}{tag}")
     for i, row in enumerate(rows):
         def chance(sg):
             lo = math.log((ne + .5) / (nn + .5))
@@ -32,7 +33,7 @@ def run(song, name, absent=True):
                 if a + b == 0: continue                                   # a sign never heard weighs 0
                 pe, pn = (a + .5) / (ne + 1), (b + .5) / (nn + 1)
                 if v: lo += math.log(pe / pn)
-                elif absent and pe < 1 and pn < 1: lo += math.log((1 - pe) / (1 - pn))
+                elif absent and pe < 1 and pn < 1 and (not third or pe > 0.5): lo += math.log((1 - pe) / (1 - pn))
             return 1 / (1 + math.exp(-lo))
         end_c = chance(row[-1][0]); other = max((chance(sg) for sg, last in row if not last), default=0.0)
         on = [k for k, v in row[-1][0].items() if v]
@@ -43,3 +44,9 @@ def run(song, name, absent=True):
             ne += last; nn += not last
 run(song1, "song 1"); run(song2, "song 2"); run(song4, "song 4")
 run(song1, "song 1", absent=False); run(song2, "song 2", absent=False)
+# song 5 (25 Dec): the sign changes halfway. Stanza 1's lines end on a long note; stanza 2's lines end with a short note
+# and a silence after it (the same pitches). Read both ways.
+L5 = [[(1, 3), (1, 4), (2, 5)], [(1, 4), (1, 5), (2, 3)], [(1, 5), (1, 6), (2, 4)], [(1, 3), (1, 2), (2, 1)]]
+song5 = [(l, 0.0) for l in L5] + [([(d if j < len(l) - 1 else 1) for j, (d, p) in enumerate(l)] and [(d, p) if j < len(l) - 1 else (1, p) for j, (d, p) in enumerate(l)], 1.0) for l in L5]
+run(song5, "song 5 (the sign changes halfway)"); run(song5, "song 5 (the sign changes halfway)", absent=False)
+for nm, sg in (("song 1", song1), ("song 2", song2), ("song 5 (the sign changes halfway)", song5)): run(sg, nm, third=True)
