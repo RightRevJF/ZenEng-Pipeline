@@ -60,3 +60,26 @@ Every note was sung off by up to ±w cents, ten singings for each w. The count i
   - The tolerance is 40 cents, so it holds for certain only to w = 10.
 - **So the two returns trade.** Steps are robust to tuning but not one-way (song 7). Cents are one-way but brittle to tuning. Neither is the answer as it stands.
 - **The likely mend, for after the reading:** compare the intervals once they have been snapped to the classes heard so far, falling back to raw cents only for a class not yet heard. That keeps the steps' robustness and the cents' one-way reading. It is not built now, and no wrapper is touched.
+
+## The snapped return (25 Dec, evening): `the_return_snapped.py` → `the_return_snapped.txt`
+**Snapped to the classes heard so far, with each class fixed where first heard and a new class beyond 20 cents: it does not win.**
+- It finds the clean ends: 8, 5, 8, 8, 4, 4 lines, the same as cents.
+- Under a singer's error it is no better than raw cents, and worse on song 4 at ±20 (6/10 against 9).
+- **Why:** a class fixed where it was first heard carries that first note's error into every later one. A note more than 20 cents from it starts a false new class.
+
+**A variant names where the steps' strength comes from.** Classes are kept as running means, and a new class is made only beyond R cents. It is still one-way.
+
+| Singings agreeing, of 10 | ±0 | ±12 | ±20 | ±30 | ±40 | ±50 |
+|---|---|---|---|---|---|---|
+| Song 4, steps (whole tune) | 10 | 10 | 10 | 10 | 8 | 3 |
+| Song 4, running mean, R 20 | 10 | 10 | 9 | 4 | 2 | 0 |
+| Song 4, running mean, R 50 | 10 | 10 | 9 | 7 | 5 | 1 |
+| Song 7, steps (whole tune) | 10 | 10 | 10 | 10 | 9 | 7 |
+| Song 7, running mean, R 50 | 10 | 10 | 10 | 10 | 8 | 4 |
+
+**What it says:**
+- **The steps' robustness is two things:** averaging over many hearings, and the nearest class with no radius.
+- **The 20 cents is the ear's width for telling two pitches apart.** It is the wrong radius for gathering a sung pitch into its class. Half a semitone, R 50, is nearer the right one. That is a reading, not a sourced constant, and it is for after the reading.
+- **With R 50 the one-way return holds song 7 as well as steps do to ±30, and song 4 to ±20.**
+- **Song 4 still falls short at ±30** (7 against 10). Its repeats sit in the first notes, before the means have settled.
+- **No winner on both rows yet.** No wrapper is touched.

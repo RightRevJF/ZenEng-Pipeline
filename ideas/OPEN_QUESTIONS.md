@@ -56,5 +56,6 @@
      | 7 | long notes and a return after a new class | 4 lines | 3 (the return missed) | 4 lines | **cents** for a one-way listener; **steps** at a singer's error past ±20 cents |
 
      So no song favours steps when sung clean, and the two songs that use the return favour steps when sung badly. The question to put after 26 Dec is whether a snapped-interval return (classes heard so far, raw cents for a new class) wins on both rows. That is the next Job B script; it touches no wrapper.
+   - **Tried** (the_return_snapped): snapped to classes fixed where first heard, it does not win; first-note error carries into every later note. Running-mean classes with a new class only beyond half a semitone (R 50, a reading, not sourced) hold song 7 as steps do to ±30 and song 4 to ±20. The 20 cents is the ear's width for telling pitches apart, not the radius for gathering a sung pitch into its class. Not yet a winner on both rows.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.
