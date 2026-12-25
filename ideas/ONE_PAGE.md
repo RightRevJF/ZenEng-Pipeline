@@ -1,4 +1,4 @@
-# Research vectors' system on one page (rule 17; 24 Dec, for 18:00 ET on 26 Dec)
+# Research vectors' system on one page (rule 17; final for 18:00 ET on 26 Dec, written 24–25 Dec)
 
 ## The system in ten lines
 1. **One cause.** The listener commits to a grouping as early as the notes allow, and can revise it only by what comes after. Each line below is this cause at one size.
@@ -13,11 +13,11 @@
 10. **The arrow.** Commitment runs forward, so the same notes reversed hold more open for longer. The ratio of held backward to held forward is the arrow. (formulas' Theorems 1–2: no reversible listener gives one.)
 
 ## Derived from the notes alone
-The beat; the counted unit; the aim of attention; the kinds of length; the frame of pitch; each end-sign's weight; when each line's end is certain; the stanzas; s, H, Ω, the peak, U and λ; the rest, and whether the song stops on it; every note's cost to the ear; the rules of every line and return; the shortest account and its re-tellings; the arrow.
+The beat; where each line ends, wherever a sign falls on the notes (`the_lines_check.py`, `found_lines.py`, `the_return.py`); the counted unit; the aim of attention; the kinds of length; the frame of pitch; each end-sign's weight; when each line's end is certain; the stanzas; s, H, Ω, the peak, U and λ; the rest, and whether the song stops on it; every note's cost to the ear; the rules of every line and return; the shortest account and its re-tellings; the arrow.
 
 ## Still told
-- **The notes:** onsets and lengths in seconds; pitch in cents. The beat is found (JOB_B_the_beat).
-- **Where each line ends.** Until now every script took the song already cut into lines, and the earlier versions of this page did not say so. `the_lines_check.py` finds the ends from the signs on the notes themselves (a long note, or a silence after). It finds every written end of songs 1 and 3, and 5 of 6 in song 2. The miss is song 2's line 3, which ends with no sign on its own notes, so the listener hears lines 3 and 4 as one. `found_lines.py` reads every quantity on the found cuts. Songs 1 and 3 are unchanged; song 2 reads as five lines, with an arrow of 1.56. Formulas' even 64-note song carries no end-sign at all, so it is heard as one line (JOB_B_found_lines); with the return as a sign, it is cut into six lines, every cut on one of formulas' bar lines (JOB_B_the_return).
+- **The notes:** onsets and lengths in seconds; pitch in cents. The beat and the line ends are found.
+  - A line whose end carries no sign is heard as running on: song 2's line 3. The table below uses the written cuts; on the found cuts, songs 1, 3 and 4 are unchanged and song 2 has five lines.
 - **Octaves fold.**
 - **The listener's constants, never fitted** (JOB_B_constants):
   - **sourced:** σ₀ = 0.035 cycle and the beat's 5% grid, both from the Weber fraction for intervals;
@@ -40,10 +40,11 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 | Rules | 9 + 6ε, against 22 notes |
 | Shortest account | 45 of 66 bits (flat 3 bits a note); 65.6 of 94.1 priced by the ear; re-told once, at note 5 |
 | Arrow | 1.52 |
+| The same, from one stream | lines found 8 of 8; every number as above |
 
 `pipeline.py` takes the song only as seconds and cents, at 120 and at 180 bpm, and gives this same table. At 180 bpm only the quantities measured in seconds scale: H is 18.0 slot-s and U is 0.7 s.
 
-**Two more made-up songs:**
+**Three more made-up songs:**
 - **Song 2** (JOB_B_second_song): compresses to 71 of 81 bits, teaches its rest clearly and stops on it, and has an arrow of 1.81 (1.88 before the return was a sign; reversed, one of its lines now ends by a return).
 - **Song 3** (JOB_B_third_song): its timing sways, and the same late note weighs 2.2 after sway against 2.9 after steadiness.
 - **Song 4** (JOB_B_fourth_song): a figure that returns inside a line, and lines that return whole. It costs 11 rules for 42 notes, its account is 57 of 126 bits, and it is first re-told at note 6, where the inner return has sounded.
@@ -51,11 +52,19 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
 The same songs sung in seven equal steps cost more to the ear, while every rhythmic quantity is unchanged. What each quantity would have the engine check on a draft is in JOB_B_second_song.
 
 ## Joins
-- **Test songs:** my s is their open load. Their predictability dips are the slow signal my signs learn from. Their clock is the period my attention locks to, and K₀ prices my pitches.
-- **Formulas:** my rules are their "held", and re-telling is their "learned", repaid as "foretold". Their ρ finds my rest. Their BUILD_3 finds the bar by least cost; my counted unit and commit times find units from other causes, to compare on the 27th.
+- **Test songs:**
+  - my s is their open load, and their predictability dips are the slow signal my signs learn from;
+  - their clock is the period my attention locks to, and K₀ prices my pitches;
+  - their second lack, nesting, is what my inner figures give without a told size (JOB_B_inner_figures);
+  - on their own made-up song, both listeners find the song easier backwards (my arrow 0.93; JOB_B_shared_song).
+- **Formulas:**
+  - my rules are their "held", and re-telling is their "learned", repaid as "foretold";
+  - their ρ finds my rest;
+  - on their even song, my returns cut on 6 of their 6 bar lines (JOB_B_the_return);
+  - they are told doublings, while I find figures that recur; the two meet where the recurring figures are the doublings.
 
 ## What it most lacks
-**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, two things are still told: the sound (seconds and cents) and, so far, where the lines are cut.
+**A real listener.** Every number here is from made-up songs: the tunebook bed is closed and the writer's songs are held out. Whether people cut, aim, group and rest where it says is untested. From the notes, only the sound is told (seconds and cents). The beat, the frame, the rest and the line ends are found, the last wherever the notes sign them.
 
 ## Understanding, or a description of what songs do? (rule 18)
 Each quantity follows from a listener stated before any song: few slots, limited attention, finite memory, and a need to commit before it is sure. Its constants are from the literature or named, and none was read off a song. So it says what any notes would cost to hear, including notes nobody has written. It predicts what no description of songs needs, such as the arrow, or that the same lateness weighs more after steadiness than after sway. But it understands *hearing* music, not yet music's worth. It says how a song is cut, held, placed and understood again, not why being held that way should move anyone.
