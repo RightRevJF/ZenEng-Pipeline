@@ -23,7 +23,7 @@ The beat; the counted unit; the aim of attention; the kinds of length; the frame
   - σ₀ = 0.02 cycle;
   - a quarter-beat grid for misses;
   - λ = ½, the pull toward a kind;
-  - h = 0.25 octave, the blur for lengths (named, not yet from the literature; the number of kinds depends on it);
+  - h = 0.25 octave, the width of a category of length. It is named. Discrimination (about 5%, so 0.05 octave) is only its floor, and at that blur every notated value is its own kind (JOB_B_the_blur). The number of kinds depends on h;
   - a pointer of 2 bits;
   - half counts;
   - test songs' home rate (0.6 s, with a width of one octave);
