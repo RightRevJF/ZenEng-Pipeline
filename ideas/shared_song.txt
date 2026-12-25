@@ -29,6 +29,7 @@ arrow: held backwards / forwards = 0.93
 ######## formulas' first song, the rest by my open load
   rho by pitch: 1: 2.31, 2: 2.31, 3: 2.00, 4: 2.31
   rest r = 3 (kappa 0.23); last note 3: on its rest
+  rest taught before the last note = 3 (kappa 0.24); the last note 3: on it
   ear-priced account: 240.6 bits; literal by the ear 291.2; mean h a note 4.55
    formulas' own reading: rest 2, stops on 3 (off its rest)
 ==== formulas' second song (A A C A A D C A, D = T T): 7 lines [8, 16, 8, 6, 4, 14, 8]
@@ -39,6 +40,7 @@ arrow: held backwards / forwards = 0.93
 ######## formulas' second song (A A C A A D C A, D = T T), the rest by my open load
   rho by pitch: 1: 2.38, 2: 2.38, 3: 2.00, 4: 2.38
   rest r = 3 (kappa 0.28); last note 2: 2 semitones off
+  rest taught before the last note = 3 (kappa 0.29); the last note 2: off it
   ear-priced account: 222.4 bits; literal by the ear 291.2; mean h a note 4.55
    formulas' own reading: rest taught clearly (1.02) and stopped on
 ==== formulas' third song (A A C A C E A F): 5 lines [8, 16, 16, 8, 16]
@@ -49,5 +51,6 @@ arrow: held backwards / forwards = 0.93
 ######## formulas' third song (A A C A C E A F), the rest by my open load
   rho by pitch: 1: 2.25, 2: 2.25, 3: 2.00, 4: 2.25
   rest r = 3 (kappa 0.19); last note 2: 2 semitones off
+  rest taught before the last note = 3 (kappa 0.19); the last note 2: off it
   ear-priced account: 220.4 bits; literal by the ear 291.2; mean h a note 4.55
    formulas' own reading: stops on its taught rest (chosen by their two readings)

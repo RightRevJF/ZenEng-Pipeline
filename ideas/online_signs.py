@@ -42,11 +42,12 @@ def run(song, name, absent=True, third=False):
             for k, v in sg.items():
                 if v: cnt[k][0 if last else 1] += 1
             ne += last; nn += not last
-run(song1, "song 1"); run(song2, "song 2"); run(song4, "song 4")
-run(song1, "song 1", absent=False); run(song2, "song 2", absent=False)
 # song 5 (25 Dec): the sign changes halfway. Stanza 1's lines end on a long note; stanza 2's lines end with a short note
 # and a silence after it (the same pitches). Read both ways.
 L5 = [[(1, 3), (1, 4), (2, 5)], [(1, 4), (1, 5), (2, 3)], [(1, 5), (1, 6), (2, 4)], [(1, 3), (1, 2), (2, 1)]]
 song5 = [(l, 0.0) for l in L5] + [([(d if j < len(l) - 1 else 1) for j, (d, p) in enumerate(l)] and [(d, p) if j < len(l) - 1 else (1, p) for j, (d, p) in enumerate(l)], 1.0) for l in L5]
-run(song5, "song 5 (the sign changes halfway)"); run(song5, "song 5 (the sign changes halfway)", absent=False)
-for nm, sg in (("song 1", song1), ("song 2", song2), ("song 5 (the sign changes halfway)", song5)): run(sg, nm, third=True)
+if __name__ == "__main__":
+    run(song1, "song 1"); run(song2, "song 2"); run(song4, "song 4")
+    run(song1, "song 1", absent=False); run(song2, "song 2", absent=False)
+    run(song5, "song 5 (the sign changes halfway)"); run(song5, "song 5 (the sign changes halfway)", absent=False)
+    for nm, sg in (("song 1", song1), ("song 2", song2), ("song 5 (the sign changes halfway)", song5)): run(sg, nm, third=True)

@@ -25,4 +25,9 @@
 7. **The two loads, what is paid (bits a second) against what is held (slot-seconds).** They read differently line by line. They belong side by side; how they are to be weighed together is open. JOB_B_rate.
 8. **The ear and the compression read the same song differently** (song 2: cheaper a note to the ear, dearer to compress). Both are in bits; how they combine is open. JOB_B_the_ear.
 
+9. **Does a figure repeated a step higher begin a new line, or continue one?**
+   - The return cue cuts song 4's lines at their inner repeat (12 lines for 6), while the inner figures read it as a repeat inside the line.
+   - On the found cuts, the joint command agrees with formulas on 3 of my 4 songs. On song 2, where my listener runs two written lines together, the two parts.
+   - JOB_B_joint_read; JOB_B_inner_figures; JOB_B_the_return.
+
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.

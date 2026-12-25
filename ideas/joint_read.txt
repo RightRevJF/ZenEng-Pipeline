@@ -1,0 +1,16 @@
+==== song 1: 8 lines found by my listener (long, silence), handed across as: 6 7 5:2 | 5 6 4:2 | 4 5 3:2 | 4 3 ~2 | 7 8 6:2 | 5 6 4:2 | 4 5 3:2 | 3 2 ~2
+   mine: rest r = 3 (kappa 0.24); last note 2: 2 semitones off; rest taught before the last note = 3 (kappa 0.22); the last note 2: off it
+   formulas' read_lines: THE LEDGER   Paid 58.44; News 13.70; Learned 44.74 = understood 13.00 + rote 31.74; kinds of line 2
+   formulas' read_lines: THE REST     taught before the last note: 3 (0.46 slots); the tune stops on 2 (off its rest); with the last note counted: 2 (3.18)
+==== song 2: 5 lines found by my listener (long), handed across as: 3:0.5 4:0.5 5:0.5 4 2:2 | 4:0.5 5:0.5 6:0.5 5 3:2 | 5 6 7 8:0.5 7:0.5 5 4:0.5 3:0.5 1:2 ~1 | 3:0.5 5:0.5 4:0.5 4 2:2 | 3 2 1:2 ~1
+   mine: rest r = 1 (kappa 1.45); last note 1: on its rest; rest taught before the last note = 1 (kappa 1.57); the last note 1: on it
+   formulas' read_lines: THE LEDGER   Paid 120.01; News 14.43; Learned 105.58 = understood 18.47 + rote 87.12; kinds of line 4
+   formulas' read_lines: THE REST     taught before the last note: 2 (1.00 slots); the tune stops on 1 (off its rest); with the last note counted: 2 (0.97)
+==== song 4: 12 lines found by my listener (long, return), handed across as: 3 4 5 | 4 5 6 5:2 | 7 6 5 | 6 5 4 3:2 | 3 4 5 | 4 5 6 5:2 ~2 | 3 4 5 | 4 5 6 1:2 | 7 6 5 | 6 5 4 3:2 | 3 4 5 | 4 5 6 5:2 ~2
+   mine: rest r = 1 (kappa 1.12); last note 5: 7 semitones off; rest taught before the last note = 1 (kappa 1.22); the last note 5: off it
+   formulas' read_lines: THE LEDGER   Paid 115.17; News 29.30; Learned 85.88 = understood 47.93 + rote 37.95; kinds of line 4
+   formulas' read_lines: THE REST     taught before the last note: 1 (3.30 slots); the tune stops on 5 (off its rest); with the last note counted: 1 (3.21)
+==== song 5: 8 lines found by my listener (long, silence), handed across as: 3 4 5:2 | 4 5 3:2 | 5 6 4:2 | 3 2 1:2 | 3 4 5 ~1 | 4 5 3 ~1 | 5 6 4 ~1 | 3 2 1 ~1
+   mine: rest r = 1 (kappa 0.38); last note 1: on its rest; rest taught before the last note = 1 (kappa 0.70); the last note 1: on it
+   formulas' read_lines: THE LEDGER   Paid 84.54; News 10.27; Learned 74.27 = understood 37.68 + rote 36.59; kinds of line 4
+   formulas' read_lines: THE REST     taught before the last note: 1 (2.33 slots); the tune stops on 1 (on its rest); with the last note counted: 1 (2.55)

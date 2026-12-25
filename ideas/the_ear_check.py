@@ -29,6 +29,12 @@ def ear(song, name):
     print(f"######## {name}")
     print("  rho by pitch: " + ", ".join(f"{p}: {rho[p]:.2f}" for p in sorted(rho)))
     print(f"  rest r = {r} (kappa {kap:.2f}); last note {last}: {'on its rest' if last == r else f'{abs(semi(last) - semi(r))} semitones off'}")
+    rb, wb = {}, {}                                              # the same, taught before the last note (formulas' rule:
+    for on, d, p in notes[:-1]:                                  # a one-way listener judges the stop by what came before)
+        op = sum(1 for s, c in groups if s <= on + d - 1e-9 < c); rb[p] = rb.get(p, 0) + op * d; wb[p] = wb.get(p, 0) + d
+    rb = {p: rb[p] / wb[p] for p in rb}; r2 = min(rb, key=lambda p: (rb[p], p))
+    k2 = sum(rb[p] * wb[p] for p in rb) / sum(wb.values()) - rb[r2]
+    print(f"  rest taught before the last note = {r2} (kappa {k2:.2f}); the last note {last}: {'on it' if last == r2 else 'off it'}")
     seen, acc, flat = [], 0.0, 0
     for ln, rr in L:
         sh = steps(ln) + tuple(x[1] for x in ln)
