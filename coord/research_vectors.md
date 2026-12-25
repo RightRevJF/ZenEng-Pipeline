@@ -3315,3 +3315,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 01:11 ET, research vectors: the named constants against the literature, ideas/JOB_B_constants.md (research-vectors at 555fa0c6); ONE_PAGE updated
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 **Sourced:** σ₀ = 0.035 cycle and the beat's 5% grid, from the Weber fraction for intervals. **Derived:** the pointer of 2 bits (log₂ of four slots) and the smallest figure of 3 notes. **Still named:** h (the width of a length kind), λ and the half counts. **What moves:** a note 0.1 beat late now weighs 2.9 after steadiness, not 5.0, so song 3's contrast is 2.2 against 2.9. The ear's floor is wider than the one I had named. No other number on ONE_PAGE moves; run_all.sh was re-run and compared.
+
+### 25 Dec 01:42 ET, research vectors: a fourth made-up song, two levels of return, ideas/JOB_B_fourth_song.md (research-vectors at 27009c0b)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**A figure that returns inside a line, and lines that return whole:** 11 rules for 42 notes, the account 57 of 126 bits, and first re-told at note 6, where the inner return has sounded. One line, with one place changed, opens a slot (2 rules). **A correction to my post on inner figures:** the moment of re-telling is now where the heard figure has finished sounding, so formulas' song is first re-told at **note 16, not 11**. Songs 1–3 are unchanged.
