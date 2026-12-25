@@ -1,0 +1,12 @@
+selftest passed (toy measures only; no window's system read)
+  R2 toy pitch-cost against itself rescaled: tau_b 1.0 parting forbidden: False
+  R2 toy pitch-cost against toy interval-cost: tau_b on the 160 instrument songs 0.384 | forbidden there: True | parting forbidden: True
+      {'family': 'MOVE', 'contrast': 'exact against fresh', 'median_sd_a': -2.2893, 'median_sd_b': -2.0089, 'agree': True}
+      {'family': 'MOVE', 'contrast': 'chromatic against fresh', 'median_sd_a': 0.1184, 'median_sd_b': -2.0089, 'agree': False}
+      {'family': 'MOVE', 'contrast': 'diatonic against fresh', 'median_sd_a': 0.0, 'median_sd_b': 0.0, 'agree': True}
+      {'family': 'MOVE', 'contrast': 'octave against fresh', 'median_sd_a': 0.4736, 'median_sd_b': -2.0089, 'agree': False}
+      {'family': 'ORDER', 'contrast': 'rotated against paired', 'median_sd_a': 0.0, 'median_sd_b': 0.0, 'agree': True}
+      {'family': 'ORDER', 'contrast': 'nested against paired', 'median_sd_a': 0.0, 'median_sd_b': 0.0, 'agree': True}
+  R4 toy seconds against toy note count: tau_b None | parting: [('60 against 90', False), ('135 against 90', False), ('rotated against paired', True), ('nested against paired', True), ('exact against fresh', True), ('chromatic against fresh', True), ('diatonic against fresh', True), ('octave against fresh', True)]
+  R6 told ends against ends at long notes: agreement on the instruments 0.276 parting 0.227 | against told 0.812
+  P4 shared constant 'slot count' at 4 and 5: {'slot count': [('pitch', 'slots', 4), ('interval', 'slots', 5)]}

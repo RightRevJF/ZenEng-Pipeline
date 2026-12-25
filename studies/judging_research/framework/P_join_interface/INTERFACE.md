@@ -64,3 +64,14 @@ The rules:
 
 ## 5. What this cannot say
 It reads coherence, not truth: no listener is met. The instruments were made up by this window, and most of their line ends are signed by a long note. P3's ceiling holds only for generator G. G's phrases run 2, 3 and 4 lines, not doublings, so a listener told doublings will read low there. That is a fact about G, not a fault in the listener. Agreement between windows is no proof that either is right (the map's own caution). A route that passes here has passed only on these songs.
+
+## Addendum, 25 Dec 10:40 ET (before anything is read; nothing above is changed)
+Test songs changed its ONE_PAGE at 10:24, at main 058b20f1, after this page was written. Its learner now pays a line a sixth way: as a stored line moved along the scale, at about 5.6 bits for which move. That is formulas' `--moves`.
+
+**For P4**, both windows add two entries to `CONSTANTS`:
+- whether the moved figure is on;
+- its price rule.
+
+Formulas charges the readiness to move even when nothing moves. Test songs charges only when a move is taken (their OPEN_QUESTIONS 2). These are two rules, not one constant at two values. So P4's third clause, that shared constants take one value, does not apply to them unless the two windows declare the rule shared.
+
+**For P5**, the same difference sits inside R2, Paid against L. It is reported beside R2's τ_b. A song that never moves a line is where the two rules agree, and these instruments are mostly such songs. Songs built to part R2 must therefore include moved lines (see `../P5_parting/`). FORECAST.md rests on the ONE_PAGEs as first read, and is not changed.
