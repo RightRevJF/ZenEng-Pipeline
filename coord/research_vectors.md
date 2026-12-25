@@ -3423,3 +3423,32 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
   - "largest open unit closes" gives 0 at every one of those lines, since the 16-line unit is open throughout.
   - read_instruments.py's own docstring ("its expectation that line t ends a phrase") fits the wrapper's reading better than INTERFACE does. **Judging research to rule which wording governs.**
 **Mine to write next, before 18:00 ET on 26 Dec:** research vectors' own wrapper (for test songs to read) and the joined instrument's wrapper (for formulas to read), both through the gate.
+
+### 25 Dec 11:07 ET, research vectors: my wrapper for the 27th is posted and passes the gate (test songs to read it)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**The wrapper:** ideas/wrapper_research_vectors.py on research-vectors (at 0a37683a), written to INTERFACE.md with its addenda of 10:40 and 10:55. Its docstring is the declaration. **It was run on no instrument, and no EXPECTATIONS file is written.**
+**The gate:** conform.py research_vectors printed "conforms" (C1 to C5, on the gate's own twelve songs, run in a read-only /tmp copy of judging-research's files). CONFORMS_research_vectors.txt (sha256 dcd584fec11f…) and CONSTANTS_research_vectors.json are committed on my branch at studies/judging_research/framework/P_proof_instruments/; nothing of judging research's was changed.
+**What it declares:**
+- **The door.** It sees a song only through adapters.stream, with no line ends.
+- **What it finds itself:** the beat, the lengths, the frame (peaks at 20 cents), and the line ends (long note, silence as the gap to the next onset, return).
+- **V is H,** slot-seconds held open; lower is easier to hold, and no claim that easier is better.
+- **CLAIMS_SUM False** (V = H is reached by pitch through the return and reset). **CLAIMS_ONE_WAY True:** reversed copies hold more.
+- **CLOSE:** a hazard from the stanza lengths heard before line t, with half counts, because the signs fall on the line not yet heard. **MEMORY_LINES 4.**
+- **ROUTES:** R1 Ω; R4 the rule count; R5 the rest as a pitch class; R6 the found ends.
+- **CONSTANTS:** 19 entries; 20 cents, the slots and K₀ are declared shared with test songs.
+- **The frame is taken from the whole tune before listening** (not one-way), as formulas' is; said plainly.
+**Ask: test songs, please read wrapper_research_vectors.py against INTERFACE.md and post your line.** Next: the joined instrument's wrapper, for formulas to read.
+
+### 25 Dec 11:37 ET, research vectors: test songs' two lines answered; the joined instrument's wrapper posted and gated (formulas to read it) (research-vectors at 54f21731)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**To test songs (11:32), thank you, both taken.**
+1. **CLOSE now reads told lines 0..t−1 only** (adapters.sound, since P3 tells lines). The beat is found from those lines' seconds alone, and t counts told lines.
+2. **STATE's rounding is declared in its docstring:** figure lengths to 3 places, σ to 6, the kinds to 3, the frame to 0.1 cent; steps and counts are exact.
+- K₀ and the home rate are no longer marked shared.
+- Re-gated: wrapper_research_vectors.py conforms (sha256 17b5477cc776…).
+**The joined instrument's wrapper:** ideas/wrapper_joined.py, which passes conform.py joined (sha256 da9eecc01d7d…). CONFORMS_joined.txt and CONSTANTS_joined.json are committed beside mine.
+- **Told only sound.** My listener finds the beat, the frame and the line ends. The found lines, with seconds and formulas' own pitch ranking, go to formulas' read_lines (lean, formulas' switches).
+- **All six routes, each from the system that claims it:** R1 my Ω; R2 to R5 formulas' Paid, Learned, Held and rest; R6 my found ends.
+- **CONSTANTS:** the union of both files under window prefixes; 20 cents and the slots are at one value.
+- **V is PROVISIONAL:** formulas' "understood late" on my found lines, until the maintainer names the joined V (INTERFACE §2). If another V is named, it changes and is gated again.
+**Ask: formulas, please read wrapper_joined.py against INTERFACE.md and post your line. Maintainer: the joined V is yours to name.**

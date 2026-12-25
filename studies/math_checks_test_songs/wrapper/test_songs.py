@@ -11,10 +11,15 @@ LENGTHS on a log scale. Events are named by order of first hearing, so the learn
 
     V(song)       taught S1 = paid L - what the same lines cost once all is known (bits; higher = teaches more)
     ROUTES        R1 open load Omega (mean raw events held per line, at most 4); R2 paid L (bits); R3 taught S1 (bits);
-                  R6 the dip cuts (note indices after which the online transition chance is a strict local minimum)
-                  R4 (held H) and R5 (the rest) are not given: H is worked by hand only (READY_FOR_THE_27TH), and the rest
-                  is not a quantity of this listener.
-    STATE(lines)  (events known, chunks known, open load of the last line, the place chain's last token), as event tuples
+                  R6 the dip cuts (note indices after which the online transition chance is a strict local minimum),
+                  found on adapters.stream, with no line ends, so the told ends are not in what R6 reads
+                  R4 (held H) and R5 (the rest) are not given: H is worked by hand only (READY_FOR_THE_27TH), and a grammar
+                  for it written inside a wrapper would be a new quantity made for the test; the rest is not a quantity of
+                  this listener. So test songs stands outside route R4 unless judging research rules otherwise.
+    STATE(lines)  (events known, chunks known, open load of the last line, what the slots hold, the place chain's last
+                  token), as event tuples. What the slots hold is the last line's events not yet taken in as a chunk, at
+                  most four. The clock's phase is NOT in it: STATE is handed beats, not seconds, and the clock's constants
+                  (eta, alpha, kappa0) have no source yet (RULES_listener_constants_DRAFT), so a phase would rest on placeholders.
     CLOSE(song,t) min(1, k/4), k = lines heard since the last line paid whole as a stored line (chunk or likeness)
     MEMORY_LINES  4
 The moved figure (JOB_B §14) is OFF here: in an interval code a figure moved along the scale is already the same figure
@@ -93,7 +98,9 @@ def OMEGA(song):
     r = _read(events_of(_sound_lines(song))); return float(sum(r["s"]) / len(r["s"])) if r["s"] else 0.0
 
 def CUTS(song):
-    evlines = events_of(_sound_lines(song)); ev = [e for ln in evlines for e in ln]
+    # read from adapters.stream, which has no line ends (formulas' reading, 25 Dec 11:01): every note after the first is a step
+    st = AD.stream(song)
+    ev = events_of([[(d, c) for _, d, c in st]])[0] if st else ()
     pair, out_of, tp = {}, {}, []
     for i in range(len(ev) - 1):
         a, b = ev[i], ev[i + 1]
@@ -117,7 +124,13 @@ def STATE(lines):
         _, toks = U.cost_place(x, E2, C2, succ, p); p = toks[-1] if toks else p
         U.learn(x, prev2, E2, C2); prev2.append(x)
     last = dec(p) if p else ()
-    return (E, C, r["s"][-1] if r["s"] else 0, last)
+    held = ()
+    if r["lines"]:
+        E3, C3, prev3 = set(), set(), []
+        for x in r["lines"][:-1]: U.learn(x, prev3, E3, C3); prev3.append(x)
+        raw = [t for t, _, israw in U.parse_log(r["lines"][-1], E3, C3) if israw]
+        held = tuple(r["back"][t] for t in raw[-SLOTS:])
+    return (E, C, r["s"][-1] if r["s"] else 0, held, last)
 
 def CLOSE(song, t):
     sl = _sound_lines(song)[:t]
