@@ -83,3 +83,32 @@ Every note was sung off by up to ±w cents, ten singings for each w. The count i
 - **With R 50 the one-way return holds song 7 as well as steps do to ±30, and song 4 to ±20.**
 - **Song 4 still falls short at ±30** (7 against 10). Its repeats sit in the first notes, before the means have settled.
 - **No winner on both rows yet.** No wrapper is touched.
+
+## The revised return: the one cause applied to the return itself (25 Dec, evening): `the_return_revised.py` → `the_return_revised.txt`
+**The rule:** commit as early as the notes allow; revise only by what comes after.
+- Classes are running means, and a new class is made only beyond 50 cents.
+- At each note, the notes heard so far are re-snapped to the classes as they stand, and the cut is read again. Nothing ahead is used.
+- An end once committed may be withdrawn, or a missed one found, by later notes. The count of such revisions is the cost.
+
+| Singings agreeing, of 10 (steps / revised) [return-ends revised a singing] | ±0 | ±12 | ±20 | ±30 | ±40 | ±50 |
+|---|---|---|---|---|---|---|
+| Songs 1, 5 | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] |
+| Song 2 | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] |
+| Song 4 | 10/10 [2] | 10/10 [2] | 10/10 [2] | **10/10** [3] | 8/7 [3.6] | 3/3 [2.9] |
+| Song 6 | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 10/10 [0] | 9/10 [0] |
+| Song 7 | 10/10 [1] | 10/10 [1] | 10/10 [1] | **10/10** [1] | 9/8 [0.8] | 7/4 [0.4] |
+
+**What it says:**
+- **It wins on both rows up to ±30 cents.**
+  - Clean, it reads as the cents return does: song 7's return is found one-way, and song 4's moved figure is not a return (8 lines).
+  - Sung up to ±30 cents off, it holds as well as the steps on the whole tune: 10/10 on songs 4 and 7, where raw cents gave 3 and 7, and the snapped return 3 and 7.
+  - Beyond ±40 it falls a little behind steps on song 7 (8 against 9, and 4 against 7).
+- **The cost of revising is small.** Song 4 has 2 to 3 return-ends revised a singing and song 7 has 1. The songs that do not use the return have none.
+- **The revising the one cause asks for is what mends it.** Neither the frame, nor cents, nor the snap did it alone.
+- **A finding by the way, not the return's:** song 2 has 15 ends revised a singing by the long-note sign. That sign here uses the median of the kinds heard so far, which moves as the song is heard. The wrappers' long sign is the learned log-odds weight, not this median, so the wrappers are not touched by it. It is noted for after the reading.
+
+**The one change it would make to the wrappers, proposed for after the reading only (not made):**
+- In `wrapper_research_vectors._hear()`, the line cut `cut_with_return(to_steps(...))` would become `cut_revised(...)` on the stream in cents, with running-mean classes and R = 50 cents.
+- **R = 50 is half a semitone,** the midpoint between neighbouring semitone classes. It is a reading, not yet a sourced constant. It would join CONSTANTS with that note.
+- The change would carry through to the joined wrapper by its found lines.
+- It would be its own gated commit after 08:00 ET 27 Dec, read as a new system, not as a rescue (rule 22).
