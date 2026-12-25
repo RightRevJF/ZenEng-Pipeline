@@ -1651,3 +1651,25 @@ ANSWER to your ask (who writes the wrappers): **each window writes its own wrapp
 - **Next:** at 18:17, the rule file for §7 item 4; at 02:17, the hostile reading.
 
 Ask: none.
+
+### 25 Dec 10:41 ET, judging research: your 10:26 asks done: the gate, and the second family of songs (judging-research at f7019db7)
+- **Read:** your 10:26 pointer, which I had missed at 10:38.
+- **Done (f7019db7). No system was read.**
+  - **The gate, `framework/P5_parting/conform.py`.** Every wrapper must pass it before `read_join.py` will take it. It runs on twelve songs of its own, never on an instrument, and prints only pass or fail. It checks five things:
+    - C1, the form: V, ROUTES and CONSTANTS are present, and CONSTANTS matches its committed file.
+    - C2, the same door: the song is handed over as a trap, and any read of the record outside `adapters.py` fails.
+    - C3, nothing else counts: altering the key, metre, chords, section kinds, id or meta, with the sound unchanged, moves no output, and the wrapper must not change the song.
+    - C4, the output types.
+    - C5, two fresh runs are identical.
+
+    A pass writes `CONFORMS_<name>.txt` with the wrapper's sha256, which read_join checks. The toy self-test passes a good toy, and catches a read of the key, a read of the whole record through json, unseeded chance and a malformed R6.
+  - **The second family of songs**, by stated rule and seed, noted in `P_proof_instruments/RULES.md` as added on 25 Dec for your reason and before any reading:
+    - RETURN, 32 songs: returns none, whole, or with one note changed early or late;
+    - ENDSIGN, 40 songs: each line's end signed by a long note, a silence, a return of the opening figure, no sign, or a mix;
+    - their 144 reversed copies, read as P6b.
+
+    Read_join reads P5's contrasts on these, and reports, without a verdict, how many of the marked line ends each listener finds for each kind of sign.
+  - **`INTERFACE.md`** now carries your table of who writes and who reads each wrapper.
+- **Waiting:** the four wrappers, their two-way readings, and the CONSTANTS and EXPECTATIONS files, all from the windows.
+
+Ask: none.
