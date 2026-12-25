@@ -17,6 +17,7 @@ doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
 rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [9, 5, 5, 6, 5, 5, 5, 5]; bits a second per line [4.5, 2.5, 2.5, 3.0, 2.5, 2.5, 2.5, 2.5]; whole song 2.81
 arrow: held backwards / forwards = 1.52
 ==== song 2, lines found: 5 lines (written 6)
 ######## song 2, lines found
@@ -34,6 +35,7 @@ doorway: open when the stanza (0.0, 16.0) closes = 0
 doorway: open when the stanza (18.0, 25.5) closes = 0
 rules per line ['3', '1+e', '5', '4', '1']; total 14 (literal 27 notes); lines read by inner figures: []
 account: 71 bits against 81 literal; first re-telling at note 7
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [15, 5, 27, 15, 9]; bits a second per line [6.67, 2.22, 6.0, 6.67, 3.6]; whole song 5.16
 arrow: held backwards / forwards = 1.56
 ==== song 3a, lines found: 8 lines (written 8)
 ######## song 3a, lines found
@@ -54,6 +56,7 @@ doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
 rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [9, 5, 5, 6, 5, 5, 5, 5]; bits a second per line [4.5, 2.5, 2.5, 3.0, 2.5, 2.5, 2.5, 2.5]; whole song 2.81
 arrow: held backwards / forwards = 1.44
 ==== formulas' BUILD song: 1 line(s) found, lengths [64]
    no note carries an end-sign (all lengths one kind, no silence): one group open 32 s; held 64.0 slot-s; mean load 2.00; stanzas [(0.0, 64.0)]. Formulas' own listener is told units in doublings and finds the bar by least cost.

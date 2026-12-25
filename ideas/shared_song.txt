@@ -18,6 +18,7 @@ doorway: open when the stanza (7.0, 23.0) closes = 1
 doorway: open when the stanza (20.0, 32.0) closes = 0
 rules per line ['1', '1', '4', '1+e', '4']; total 11 (literal 32 notes); lines read by inner figures: [2, 3, 5]
 account: 57 bits against 96 literal; first re-telling at note 7
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [12, 5, 19, 5, 16]; bits a second per line [6.0, 3.33, 4.22, 2.5, 2.67]; whole song 3.56
 arrow: held backwards / forwards = 0.93
    (test songs' own reading of the same song, from their ONE_PAGE: open load 2 slots, paid 55, taught 47)
 ==== formulas' first song: 6 lines [8, 16, 24, 8, 4, 4]

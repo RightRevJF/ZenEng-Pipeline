@@ -42,6 +42,7 @@ doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
 rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [9, 5, 5, 6, 5, 5, 5, 5]; bits a second per line [4.5, 2.5, 2.5, 3.0, 2.5, 2.5, 2.5, 2.5]; whole song 2.81
 arrow: held backwards / forwards = 1.52
    song 1 as sound at 120 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
 ==== song 1 as sound at 180 bpm: beat found 0.333 s; 7 pitch classes found
@@ -63,6 +64,7 @@ doorway: open when the stanza (0.0, 15.0) closes = 0
 doorway: open when the stanza (16.0, 31.0) closes = 0
 rules per line ['2', '1+e', '1+e', '1', '1+e', '1+e', '1+e', '1+e']; total 9 (literal 22 notes); lines read by inner figures: []
 account: 45 bits against 66 literal; first re-telling at note 5
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [9, 5, 5, 6, 5, 5, 5, 5]; bits a second per line [6.75, 3.75, 3.75, 4.5, 3.75, 3.75, 3.75, 3.75]; whole song 4.22
 arrow: held backwards / forwards = 1.52
    song 1 as sound at 180 bpm, the ear: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
 ==== song 2 as sound at 120 bpm: beat found 0.500 s; 7 pitch classes found
@@ -83,5 +85,6 @@ doorway: open when the stanza (12.0, 16.0) closes = 0
 doorway: open when the stanza (18.0, 25.5) closes = 0
 rules per line ['3', '1+e', '1', '4', '4', '1']; total 14 (literal 27 notes); lines read by inner figures: []
 account: 71 bits against 81 literal; first re-telling at note 7
+rate (formulas' IDEA_the_rate, in my account's bits): bits per line [15, 5, 9, 18, 15, 9]; bits a second per line [6.67, 2.22, 6.0, 6.0, 6.67, 3.6]; whole song 5.16
 arrow: held backwards / forwards = 1.81
    song 2 as sound at 120 bpm, the ear: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits

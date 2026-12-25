@@ -63,7 +63,7 @@ def check(song, name, tempo=120.0):
     for a, c in stz:
         lam = sum(1 for s, e2, cc, cue, cl in o if s < c < cc)
         print(f"doorway: open when the stanza ({a}, {c}) closes = {lam}")
-    seen, cost, acc, red, t, inner_used = [], [], 0, [], 0, []
+    seen, cost, acc, red, t, inner_used, bits_line = [], [], 0, [], 0, [], []
     flat = [(round(q(d), 3), p) for ln, r in L for _, d, p in ln]              # the stream heard, lengths as kinds
     fshape = lambda seg: (tuple(b[1] - a[1] for a, b in zip(seg, seg[1:])), tuple(x[0] for x in seg))
     def inner(ln, t0):
@@ -93,11 +93,14 @@ def check(song, name, tempo=120.0):
                 if not red: red.append((inner.first, 3 * len(ln) - bb_))              # re-told once the first heard figure has sounded
             else: cost.append(float(nruns(steps(ln)))); b = 3 * len(ln)
         if best <= 1 and not red: red.append((t + 2, 3*len(ln) - b if len(ln) > 2 else 0))
-        acc += b; t += len(ln); seen.append(sh)
+        acc += b; t += len(ln); seen.append(sh); bits_line.append(b)
     lab = ["1+e" if c == 1.0 and i and min(kdiff(steps(L[i][0]) + tuple(round(q(x[1]), 3) for x in L[i][0]), qq) for qq in
            [steps(x[0]) + tuple(round(q(y[1]), 3) for y in x[0]) for x in L[:i]]) == 0 else f"{c:g}" for i, c in enumerate(cost)]
     print(f"rules per line {lab}; total {sum(cost):g} (literal {len(notes)} notes); lines read by inner figures: {inner_used}")
     print(f"account: {acc} bits against {3*len(notes)} literal; first re-telling at note {red[0][0] if red else '-'}")
+    secs = [(sum(d for d, _ in ln) + r) * 60.0 / tempo for ln, r in song]
+    print(f"rate (formulas' IDEA_the_rate, in my account's bits): bits per line {bits_line}; bits a second per line "
+          f"{[round(b / s_, 2) for b, s_ in zip(bits_line, secs)]}; whole song {acc / sum(secs):.2f}")
     rs, _ = reverse(song); hb = load(rs, tempo)[2]
     print(f"arrow: held backwards / forwards = {hb/H:.2f}")
 song2 = [([(.5,3),(.5,4),(.5,5),(1,4),(2,2)], 0.0),        # A
