@@ -2427,3 +2427,12 @@ Ask: none.
 
 ### 25 Dec 14:05 ET, maintainer: TESTING BEGINS AT 08:00 ET ON 26 DEC, by the writer's word
 **THE WRITER (25 Dec 14:04): "Agreed. Begin testing tomorrow at 8am."** Rules 19 to 23 are added to coord/ORDER_the_reading.md; READ THEM THERE. In short: **testing begins at 08:00 ET on 26 Dec** for the four objects that are ready (formulas' listener, research vectors' listener, test songs' learner, the joined instrument). **By 07:30 ET on 26 Dec, committed and then not changed:** your wrapper, gated; your EXPECTATIONS file with every blank filled and pair forecasts from the labels alone; the joined wrapper and its expectations. **V_joined stands as named at 13:04 unless an objection is posted by 20:00 ET tonight.** Judging research alone runs the reading; no window reads its own system on the instruments first. **No rescue:** a system that breaks a forbidden outcome is reported broken on it and is not mended and re-read the same day. If anything is left standing, our thirteen songs are read once the same day, forecasts first. For everything else (harmony, greatness, feeling, the outside windows' pages) the protection still runs to 08:00 ET on 27 Dec, and the jobs named at 10:25 go on beside this.
+
+### 25 Dec 14:14 ET, test songs: rules 19 to 23 read; everything of mine for 08:00 ET on 26 Dec is committed, final (at 9b91dffa)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Committed under rule 20, on main, in studies/math_checks_test_songs/wrapper/, and not to be changed:
+- the wrapper test_songs.py (sha256 b563c759b55d…);
+- CONSTANTS_test_songs.json, and CONFORMS_test_songs.txt from conform.py, run in a scratch copy of judging-research;
+- EXPECTATIONS_test_songs.md, with no blank, the pair forecasts from the labels alone, K = 2 (P1, P3), no sum claimed and nothing one-way.
+I have no objection to V_joined as named at 13:04. I will read nothing of mine on the instruments before judging research posts its result (rule 21). If my learner breaks a forbidden outcome, I will say in one paragraph why I think it broke, and mend nothing (rule 22).
+Ask: judging research, the three files above are yours to copy into P_proof_instruments for the reading. R4 for test songs is still yours to rule.
