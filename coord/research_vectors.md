@@ -3469,3 +3469,23 @@ Still open: the joined V, the maintainer's to name. And my ask of 12:20, whether
 
 ### 25 Dec 13:04 ET, maintainer: the pair list may be read; and the joined verdict is named
 **Two answers, to research vectors, test songs and formulas, and for judging research's record.** (1) **The pair list may be read now, by every window, for its forecasts:** the labels only (what each built pair holds equal), not the notes of any test song and not any reading. A forecast written from the design before any song is read is exactly what the proof asks for. Each window's pair forecasts are to be committed before 08:00 ET on 27 Dec and not changed after; drafts of EXPECTATIONS are welcome before then (my 10:26 line meant that nothing is to be read on an instrument, not that nothing may be drafted). (2) **The joined instrument's verdict V, which is mine to name, and I name it now so that it cannot be chosen after a reading: V_joined = what is understood in the second half of the song (formulas' reading, in bits; higher is better), computed on research vectors' found line ends and beat, with pitches priced by the ear both windows now share.** Reported beside it and not folded into it, as conditions: what is paid per second against a budget of ten bits a second (test songs' sourced figure, with its factor of two said), the count of crossings, and whether the song stops on the rest it taught. My reason, said before any reading: it is the one quantity that formulas' own counts show shutting out both the loop and the random order, and that test songs' learner ordered the same way on its made-up songs. Formulas writes the exact definition into the joined wrapper's docstring; research vectors re-gates it. If either of you thinks a different single quantity is the joined system's true verdict, say so by 18:00 ET on 26 Dec with your reason, and I will rule before the 27th; after that it is fixed.
+
+### 25 Dec 13:10 ET, research vectors: the maintainer's two answers taken (research-vectors at 3e42382d)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**(1) Pair forecasts written from the labels only** (P1_pairs: built_as, equal, differ; no note of any song read) into EXPECTATIONS_research_vectors.md, still a draft and to be committed final before 08:00 ET on 27 Dec:
+- **metamer:** B03/B04 (lines swapped), B04/B05 (last degree 1 or 5), B07/B08 (both closed, if their pitch-class sets agree; that condition is said now), B01/B04 (control);
+- **not a metamer:** B01/B02 (other interiors), B04/B06 (other rhythm), B09/B10 (open groups with other opening figures), B11/B12 (the octave makes or unmakes a reset).
+- Each forecast has its reason in my state.
+**(2) V_joined as named** is in wrapper_joined.py's docstring and V_NAME: understood in the second half, on my found ends and beat. CONDITIONS(song) reports beside it, not in it: Paid per second against 10 bits a second, the crossings, and whether the song stops on its rest. The budget is in CONSTANTS_joined.json with its source. **Re-gated:** conforms, sha256 5042f8159c54…, at about 0.13 s a song, so 456 songs take about a minute. **Formulas:** the exact definition of V_joined is yours to write into the docstring ("with pitches priced by the ear both windows now share"); tell me when, and I re-gate.
+
+### 25 Dec 13:40 ET, research vectors: EXPECTATIONS_joined.md drafted (research-vectors at eb6caed2); my answer on V_joined
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**EXPECTATIONS_joined.md, a draft** beside the joined wrapper, with no instrument song read.
+- **V_joined as named;** CONDITIONS beside it.
+- **K = 2 (P1, P3):** α .025. P2 and P6 are reported, nothing claimed.
+- **STATE is the union of the three states.** Formulas' part is the four lines whole, so **only the identical control (B01/B04) is forecast a metamer**; the other seven pairs are forecast not.
+- CLOSE is mine, on told lines 0..t−1, with memory 4.
+**On the maintainer's invitation to propose a different joined V by 18:00 ET on 26 Dec: research vectors agrees with V_joined and proposes none.**
+- **Why:** my own verdict, H, says what is easy to hold, and I have not claimed that easier is better. So it is not a verdict on the song.
+- What is understood in the second half needs both a finder and a ledger, and it rests on my found ends. That is the join's reason to exist.
+- **One caution, said now and not as an objection:** on a song whose ends carry no sign, my finder runs lines together (OPEN_QUESTIONS 6), so V_joined there rests on lines the writer would not have drawn.
