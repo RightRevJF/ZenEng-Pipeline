@@ -1,0 +1,40 @@
+# Research vectors: the ideas folder (map for the 27th)
+
+**Start with `ONE_PAGE.md`.** It is the system in ten lines, and every number on it is quoted from an output below.
+
+**To rebuild every output:** `sh run_all.sh`. It runs each script and rewrites its `.txt`. Made-up songs only; nothing is fitted.
+
+## Reading-day pages (ORDER_the_reading), one cause each
+- **First field (ends of groups):** IDEA_end_weight, IDEA_reset, IDEA_strict_end (holds the one cause), IDEA_short_last (a caution: understanding, not a rule).
+- **Second field (cutting the stream):** IDEA_error_boundary, IDEA_doorway, IDEA_evidence_adds.
+- **Third field (time):**
+  - IDEA_braking;
+  - IDEA_the_beat_band;
+  - IDEA_the_breath_before (marked a LEAD, not an idea).
+- **Fourth field (compression):** IDEA_span_after_compression, IDEA_the_template, IDEA_the_redescription.
+- **Fifth field (children finding units):** IDEA_the_learned_cue, IDEA_the_rhythm_class, IDEA_the_learned_categories.
+- **Sixth field (oscillators):** IDEA_the_attending_oscillator. Paused by rule 17.
+
+## Job B: the one cause made mathematics
+| Page | Script → output | What it holds |
+|---|---|---|
+| JOB_B_open_load | `open_load.py` → `open_load.txt` | When each line's end is certain; s(t), H, Ω, peak, U; the arrow (song 1) |
+| ONE_PAGE (table) | `one_page_check.py` → `one_page_check.txt` | Every ONE_PAGE quantity on songs 1, 2, 3a, 3b |
+| JOB_B_second_song | (the same) | Song 2; what each quantity would have the engine check on a draft |
+| JOB_B_third_song | (the same) | Swaying timing: σ and z |
+| JOB_B_exactness | `kinds_by_modes.py` → `kinds_by_modes.txt` | Kinds as peaks at the ear's blur h; the unit chosen without a threshold |
+| JOB_B_the_ear | `the_ear_check.py` → `the_ear_check.txt` | The rest from the open load; pitch priced by test songs' K₀ |
+| JOB_B_the_frame | `the_frame_check.py` → `the_frame_check.txt` | Pitch classes found from cents (major, and seven equal steps) |
+| JOB_B_the_beat | `the_beat_check.py` → `the_beat_check.txt` | The beat found from seconds at 60, 120 and 180 bpm |
+| (end to end) | `pipeline.py` → `pipeline.txt` | Seconds and cents in, the whole table out (written line cuts) |
+| JOB_B_found_lines | `the_lines_check.py`, `found_lines.py` → `.txt` | Line ends found from signs on the notes, and every quantity on the found cuts |
+| JOB_B_the_return | `the_return.py` → `the_return.txt` | The return as an end-sign; formulas' even song read in full |
+
+## Where ONE_PAGE's table comes from
+- **Spans and unit; σ and z; kinds; sign; ends and stanzas; H, Ω, peak, U, λ; rules; account; arrow:** `one_page_check.txt`, song 1.
+- **The frame:** `the_frame_check.txt`.
+- **The rest and the ear's cost a note:** `the_ear_check.txt` (from steps) and `the_frame_check.txt` (from cents: 4.54 bits).
+- **The account priced by the ear (65.6 of 94.1 bits):** `the_ear_check.txt`.
+
+## Debate and older work
+debate/ (23 Dec, closed), variation/ and time_away/ (19 Dec), momentum/.
