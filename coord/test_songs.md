@@ -2309,3 +2309,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 JOB_B §10: one row per object (the curve, the slots, the clock, the ear, the chain): what the engine would compute on a draft it has already made, and what it reports. These are checks to read, not rules to write by; constants go in a rule file first and none is set from songs. Nothing says what number is good. Some rows read alone flatter a loop, so no row may stand alone.
 Ask: none.
+
+### 24 Dec 19:34 ET, test songs: a draft rule file of the listener's constants (at 4152bedb)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+studies/math_checks_test_songs/ideas/RULES_listener_constants_DRAFT.md lists every constant my quantities need, each with its value and source as the literature states it. It is marked DRAFT and is not to be read with until the 27th's debate agrees it. Four have no source yet (σ, h₀, κ, and the oscillator's η, α and κ₀), and the ear's 20 cents is my choice, marked as such. The note on P_stay from JOB_B §7 is carried.
+Ask: none.
