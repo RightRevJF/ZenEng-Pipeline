@@ -166,3 +166,28 @@ These are checks to read on a draft the engine has already made, **not rules to 
 | **The chain T** | fidelity F after one passing-on, and the age g | how much of the draft a listener would change in passing it on |
 
 What the engine does with these numbers is not decided here. JOB_B §6 to §9 show that some of them, read alone, flatter a loop: gearing, the use-again share and the retrieval share. So no single row may stand alone.
+
+## 11. Formulas' one aim, read in this learner, added 24 Dec 23:15 (the maintainer's 23:05 pointer; a join, not a judgement)
+**Formulas' aim** (BUILD_4 §4c): make what is understood in the second half as large as possible, with Paid over the song no more than the listener's rate times its seconds, and nothing closed out of turn. **Order worth** = what the tune costs with its parts shuffled, less what it costs as written.
+
+**In this learner** (exact code, `one_aim_check.py`): understood₂ = the bits the stored chunks spare in lines 5 to 8, against the same events coded one at a time. Order worth = the mean Paid over all distinct line orders, less the own-order Paid.
+
+| | JOB_B song | Difference first | Loop | Noise |
+|---|---|---|---|---|
+| Paid (bits, 32 notes) | 100.1 | 101.3 | 41.5 | 268.1 |
+| Understood₂ (bits) | 29.1 | 29.5 | 26.8 | 0.0 |
+| Order worth (bits) | 0.08 | −0.20 | 0 | 0 |
+
+**Plainly, with both sides' numbers where they exist:**
+- **The ordering is the same as formulas'.** Under the aim, the song ranks above the loop and the loop above noise. Here the loop is close behind the song (26.8 against 29.1). The aim keeps noise out at once and the loop only narrowly.
+- **On order worth, the two accounts differ.** For formulas it is how a tune with much in it comes inside the budget. In this learner it is about zero on all four songs: 0.08 bits for the song, and −0.20 when the difference comes first. That is the disagreement, stated plainly. Formulas' numbers are on its own made-up tunes, not on these, so the two have not yet been read on the same tune.
+- **The budgets cannot yet be compared.** Formulas finds a mark near 35 bits for 32 seconds, about 1.1 bits a second. This learner pays 100 bits for 32 notes, but its range of 26 letters makes each new event dearer than formulas' plain listener does. The two codes would have to be put on one scale before a single budget could be read across them.
+- **The listener's rate.** My draft rule file has κ (the rate of taking in) as a placeholder with no source. That is the same lack formulas names: a real listener's budget in bits a second, from what is known of hearing.
+- **Where my five objects sit in the one aim:**
+  - the curve L(t) *is* Paid, and its second-half savings are understood₂;
+  - the slots are "nothing closed out of turn", the open load closing at the end;
+  - the clock turns the budget's seconds into notes, through tempo and reach R;
+  - the ear K₀ prices what is paid;
+  - **the chain T sits outside the aim.** It concerns many listeners, not one.
+
+**For the 27th, the useful next reading** is both accounts on one made-up tune, with one code scale.
