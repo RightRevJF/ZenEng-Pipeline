@@ -1,5 +1,7 @@
 """The joined instrument's wrapper to judging research's interface for the 27th (INTERFACE.md, column "Joined",
 with its addenda of 25 Dec 10:40 and 10:55 ET). Written by research vectors on 25 Dec 2026; to be read by formulas.
+It leans on files not on branch research-vectors: formulas' read_lines.py, plain_listener_check.py, wrapper_formulas.py
+(branch formulas at 65efd6c7 or later) and test songs' wrapper/test_songs.py (main); read with those trees in place.
 
 THE JOIN: told only sound (adapters.stream: onsets, lengths, cents; no line ends). Research vectors' listener finds
 the beat, the frame and the line ends (wrapper_research_vectors._hear). Those found lines, with each note's seconds and
@@ -23,6 +25,8 @@ WHAT IT DECLARES
   ROUTES       all six of INTERFACE §3, each from the system that claims it, on the same found lines:
                R1 research vectors' Omega; R2 formulas' Paid; R3 formulas' Learned (Paid less News);
                R4 formulas' Held at the end; R5 formulas' rest, as a pitch class; R6 research vectors' found ends.
+  STATE        the union of the three windows' STATE (research vectors', formulas' and test songs' own wrappers).
+               (Amended 25 Dec 12:50 at formulas' reading: it had handed research vectors' state alone.)
   CONSTANTS    the union of both windows' files, each entry under its window's prefix; the shared ones (20 cents;
                the slots) at one value.
 """
@@ -30,9 +34,15 @@ import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in (HERE, os.path.join(HERE, "..", "reports", "formulas", "ideas")):
     if p not in sys.path: sys.path.insert(0, p)
+import importlib.util
 import wrapper_research_vectors as RV
 AD = RV.AD
 import read_lines as RL
+def _load(name, *rel):
+    p = os.path.join(HERE, "..", *rel)
+    spec = importlib.util.spec_from_file_location(name, p); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+FW = _load("wrapper_formulas", "reports", "formulas", "ideas", "wrapper_formulas.py")              # formulas' own wrapper
+TS = _load("test_songs_wrapper", "studies", "math_checks_test_songs", "wrapper", "test_songs.py")    # test songs' own wrapper
 
 NAME = "joined"
 V_NAME = "PROVISIONAL: formulas' understood late (bits), on research vectors' found lines"
@@ -42,7 +52,9 @@ CLAIMS_SUM = False
 CLAIMS_ONE_WAY = False
 MEMORY_LINES = 4
 CONSTANTS = json.load(open(os.path.join(HERE, "CONSTANTS_joined.json")))
-_F = {k[len("formulas:"):]: v for k, v in CONSTANTS.items() if k.startswith("formulas:")}
+_F = FW.CONSTANTS                     # formulas' switches read from formulas' own file (formulas' reading, 12:33)
+assert {k[len("formulas:"):]: v for k, v in CONSTANTS.items() if k.startswith("formulas:")} == json.loads(json.dumps(_F)), \
+    "CONSTANTS_joined.json's formulas entries no longer match formulas' file: copy them again and re-gate"
 
 _memo = {}
 def _read(song):
@@ -70,7 +82,10 @@ def _read(song):
 def V(song): return _read(song)["V"]
 ROUTES = {r: (lambda r: (lambda song: _read(song)[r]))(r) for r in ("R1", "R2", "R3", "R4", "R5", "R6")}
 def CLOSE(song, t): return RV.CLOSE(song, t)
-def STATE(lines): return (("research vectors", RV.STATE(lines)),)
+def STATE(lines):
+    """the union of the three (INTERFACE §2, column Joined; formulas' reading of 12:33): each window's own STATE, from its
+    own wrapper, on the same lines. Each part keeps its window's declared rounding."""
+    return (("research vectors", RV.STATE(lines)), ("formulas", FW.STATE(lines)), ("test songs", TS.STATE(lines)))
 
 if __name__ == "__main__":
     made_up = {"tempo_bpm": 120, "sections": [{"lines": [
