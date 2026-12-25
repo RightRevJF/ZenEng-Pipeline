@@ -13,4 +13,14 @@
 
 **What it says:** on these four songs, taking the frame whole changes no found end. Length, silence and the return of a figure's step shape decide the ends, and a new class added later does not change the steps between notes already heard in the same order.
 
-**What it does not say:** whether a song that brings in a new pitch class between two already heard, partway through, would have a return found differently. On such a song the ranks of later notes shift, while those of earlier notes do not. It touches no wrapper, and the wrappers keep their declared whole-tune frame for the reading of 26 Dec.
+**Two made-up songs built to test the untested case** (25 Dec 15:50 ET):
+- **Song 6** has stanza 1 on degrees 1, 3 and 5 only, and stanza 2 brings in 2 and 4 between them. **The same ends,** because the return there is not of a line's own opening.
+- **Song 7** is the same, but the new classes come **inside a line, between its opening figure (3 5 8) and that figure's return.**
+  - **The ends DIFFER:** the whole-tune frame finds 4 lines, the one-way frame 3.
+  - With the frame as heard, the opening 3 5 8 is two steps of one (1, 3 and 5 were all it knew). Once 2 and 4 have been heard, the same three pitches are steps of two and one, so the return is not recognized.
+
+**What it says:** the return cue compares figures by their **steps on the frame**, and a one-way frame changes the steps of pitches already heard whenever a class arrives between them. The same pitches, sung again, are then not the same figure.
+- **A listener would surely hear 3 5 8 again as 3 5 8.** So the fault is in comparing steps, not in the one-way frame.
+- **The remedy this points to:** compare a figure by its intervals in cents, within the ear's 20 cents. Those do not move when a class is added. That would make the return cue both one-way and frame-free.
+- **Not done:** the wrappers are final under rule 20 and keep the whole-tune frame, with which song 7's return IS found.
+- **Recorded as OPEN_QUESTIONS 10.**

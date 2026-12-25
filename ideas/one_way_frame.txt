@@ -2,3 +2,5 @@ song 1: whole-tune frame 8 lines, ends after notes [3, 6, 9, 11, 14, 17, 20, 22]
 song 2: whole-tune frame 5 lines, ends after notes [5, 10, 19, 24, 27]; one-way frame 5 lines; the same ends
 song 4: whole-tune frame 12 lines, ends after notes [3, 7, 10, 14, 17, 21, 24, 28, 31, 35, 38, 42]; one-way frame 12 lines; the same ends
 song 5: whole-tune frame 8 lines, ends after notes [3, 6, 9, 12, 15, 18, 21, 24]; one-way frame 8 lines; the same ends
+song 6 (new classes between heard ones): whole-tune frame 4 lines, ends after notes [3, 6, 14, 17]; one-way frame 4 lines; the same ends
+song 7 (new classes inside the line, before its return): whole-tune frame 4 lines, ends after notes [3, 6, 11, 16]; one-way frame 3 lines, ends after notes [3, 6, 16]: DIFFER

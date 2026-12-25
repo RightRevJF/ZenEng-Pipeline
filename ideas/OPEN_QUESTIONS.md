@@ -41,4 +41,9 @@
    - **By the system's own line 9** (the shortest account so far), the six-line reading is the cheaper: 57 bits against 77. So a listener keeping the shortest account would hear the repeat as inside the line.
    - Whether the return cue should defer to the account is the question; the rest is the same either way.
 
+10. **Should the return compare figures by steps on the frame, or by intervals in cents?**
+   - By steps (as built), a one-way frame misses song 7's return once a new class arrives between pitches already heard. The whole-tune frame, declared in the wrappers, finds it.
+   - By intervals in cents, within 20 cents, the return would be one-way and need no frame.
+   - JOB_B_one_way_frame.
+
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.
