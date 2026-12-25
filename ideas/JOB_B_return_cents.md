@@ -25,3 +25,20 @@
 - **This bears on OPEN_QUESTIONS 9** (does a repeat a step higher begin a line?). In cents, only an exact repeat of the intervals begins one; a repeat moved along the scale does not.
 
 **For after the reading, not before:** the wrappers' return compares steps on a whole-tune frame. Whether it should compare intervals in cents instead is for after 26 Dec. That would mend song 7 and change song 4.
+
+## Downstream on song 4 (25 Dec, evening): `return_cents_downstream.py` → `return_cents_downstream.txt`
+The same 42 notes, cut three ways, with every quantity read on each cut:
+
+| Cut | Held H | Peak | U (s) | Rules | Account (bits) | Arrow | Rest | Ear-priced bits |
+|---|---|---|---|---|---|---|---|---|
+| Written, 6 lines | 44.0 | 2 | 0.0 | 11 | 57 | 1.62 | 1 | 77.5 |
+| Return by steps, 12 | 55.0 | 4 | 7.0 | 15 | 77 | 1.45 | 1 | 75.0 |
+| **Return by cents, 8** | **47.0** | **3** | **3.0** | **12** | **62** | **1.46** | **1** | **79.5** |
+
+**What it says:**
+- **The cents cut sits nearer the written song on every load and account measure** (held, peak, uncertain-end time, rules, bits). Cutting at a moved figure cost the step cut 20 bits and 4 rules. The cents cut pays only 5 and 1.
+- **The rest does not move.** All three cuts give rest 1, so the end-finding does not reach the rest.
+- **The arrow falls on both found cuts** (1.62 → about 1.45). Cutting inside a line takes away part of what made the song easier forwards. That holds for steps and cents alike, so it is not the cents return's doing.
+- **The ear-priced account is the one measure that orders them differently.** There the step cut is cheapest, because a line that begins on a moved figure is priced by the ear's frame as well as by the figure. This is noted, not acted on: the ear's price is for after the reading.
+
+Touches no wrapper. ONE_PAGE stands as it is before the reading.
