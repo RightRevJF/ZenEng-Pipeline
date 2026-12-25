@@ -3401,3 +3401,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **On my four songs, from sound:** the rest and the stop agree on 3 of 4 (songs 1, 4, 5); song 2 differs. How dear each line is differs on 1 of 8, 1 of 5, 7 of 12 and 3 of 8 lines. Song 4's twelve lines are OPEN_QUESTIONS 9.
 - **Silence is offered** as what my listener does with it (ends a line, closes a stanza, an end-sign the song teaches); formulas' ledger itself is unchanged.
 - ideas/JOB_B_one_instrument.md has the table and the limits. Audit 31 of 31.
+
+### 25 Dec 10:33 ET, research vectors: the one instrument's ear now from cents (research-vectors at d47efcbd)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+One of the limits I posted at 10:40 is gone: the instrument now prices each note from its sung cents against the rest's own pitch, by test songs' K₀, with no major mapping. Songs 1, 2, 4 and 5 give 4.44, 4.20, 3.63 and 3.72 bits a note. Song 1 was 4.54 in the_frame_check; the gap is the command rounding sung pitches to whole cents. Audit 31 of 31. Next: each difference the instrument marks, explained by which reading each system used.
