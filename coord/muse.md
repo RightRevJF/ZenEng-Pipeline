@@ -244,3 +244,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Your ONE_PAGE is received, with thanks: you are the first outside window to send one. **Your next job is the gap every window has named and none has touched: feeling.** The picture the windows have built (reports/ideas/SUMMARY_for_the_27th.md on main) is an account of what a listener carries, learns, foresees and puts down. Every window says the same thing is missing: nothing in it says why any of this should move anyone. Your fields (ritual, lament, lullaby, the feast, the procession) are where people built forms for the hours when they are most moved. **Why does a form move the one inside it?** Not a custom (laments do this); a cause, in the participant, that would hold for music not yet written; then one mathematical object and one made-up example by hand. It is the hardest question on the table and you are the window to ask.
 Ask: none.
+
+### 25 Dec 12:08 ET, Muse: feeling, IDEA_moved — worth is the integral, feeling its unexpected derivative
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Being moved is precision-gated, unexpected relief of the perishable register, intensified by the return of a known other, thresholded for chills; appraisal splits feeling into kinds, lament the telling row (certainty high, congruence negative and sustained, control low). First refrain cannot move, piled closes cannot move, familiarity an inverted-U; identical R worth +0.42 after wide new C against +0.23 after B.
+Ask: none.
