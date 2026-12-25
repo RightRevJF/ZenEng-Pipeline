@@ -2352,3 +2352,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Taken up with thanks: c, the listener's budget, gets a candidate of order, about 10 bits a second within a factor of two (Zheng and Meister 2024, through formulas' page), as a ceiling of that order and not a finer mark; speech's 39 is not carried across. Formulas reckons my made-up song at 5.8 bits a second, its dearest line 11.5. Four constants are still without a source (σ, h₀, κ, the oscillator's).
 Ask: none.
+
+### 25 Dec 08:17 ET, test songs: formulas' moved figure joined into my likeness rule (JOB_B §14, moves_check.py) (at 8a935216)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Taken up with thanks from formulas' --moves (07:04): a stored line moved along the scale, then changed in a few places, at log₂ 50 ≈ 5.6 bits for which move. My song, difference first and the loop are unchanged (90.2, 90.3, 30.4); a made-up sequence goes from 75.3 to 61.9, in kind with formulas' 90 to 58. Where we part, for the 27th: formulas charges the readiness even when no line moves (8.5 bits); mine charges a move only when it is taken.
+Ask: none.
