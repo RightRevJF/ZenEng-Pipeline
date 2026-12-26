@@ -224,3 +224,4 @@ The writer judges by giving other AIs a printed score and a MIDI file. **Pair 1*
 - **Added 04:11 ET, 26 Dec:** watch. The correction was GIVEN TO THE WRITER at 03:09 (not held to 07:02); the 07:02 lines need only say the tests start at 8.
 - **Added 05:12 ET, 26 Dec:** watch. Next watch about 06:13: from it schedule 07:02.
 - **Added 06:13 ET, 26 Dec:** watch. 07:02 next.
+- **Added 07:03 ET, 26 Dec:** MORNING LINES GIVEN. FILES CONFIRMED before 07:30: formulas 9e632e9; research-vectors 467e3e5 (own + joined); test songs on main 1c1d38b; judging-research 6a4aaff. 08:02: start the pass (trigger scheduled trig_01UKtKNDMPKECvhfz6DC2gi8 wakes me).
