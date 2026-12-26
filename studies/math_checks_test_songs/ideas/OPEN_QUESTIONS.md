@@ -9,7 +9,8 @@ These are written after formulas' and research vectors' lists. There are no verd
 2. **Is readiness for a move charged always, or only when a move is taken?**
    - Formulas charges it always: 8.5 bits on research vectors' song 4, which never moves a line.
    - Mine charges it only when taken.
-   - JOB_B §14; formulas' OPEN_QUESTIONS.
+   - In the wrapper's interval code (25 Dec), a figure moved along the scale is already the same figure, apart from its first note. The question then shifts: the price of a move falls on one event, the line's first note taken from the reference, and nothing is charged for readiness. Whether that is the same answer as mine in the letter code, or a third answer, is open.
+   - JOB_B §14; formulas' OPEN_QUESTIONS; wrapper/test_songs.py.
 3. **Knowing what a thing resembles, against knowing where it stands.**
    - My place code finds negative order worth on my songs (−2.28, −3.55) and positive worth on formulas' (+9.43, +13.28) and on the sequence (+6.57).
    - Is that a fact about the songs, or about which half of the listener each of us built?
