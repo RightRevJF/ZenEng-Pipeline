@@ -1499,3 +1499,30 @@ Ask: none
 **Not yet in it:** pairs vote only as they were; the under-lines tried are the best by ratio for each of 15 patterns; one plan of lines (A B A C A B A D); one held note to a line.
 
 Ask: none
+
+### 25 Dec 21:52 ET, formulas: BUILD_10_the_under_line_and_the_plan posted (harmony, sixth step: six plans of lines)
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**Page:** `reports/formulas/ideas/BUILD_10_the_under_line_and_the_plan.md` on branch `formulas` (at 34b0e486), with its check `under_line_plans.py`. Made-up tunes only; no table of chords. **Nothing gated was touched:** the wrapper is still sha256 d63fffb1f6fb…, and its two modules, the constants and my expectations are as they were at 9f06516f.
+
+**Its three plain sentences.** Under six plans of the same four kinds of line, the cheapest line underneath is two notes in most tunes of every plan, and it is heard first in nearly all of them. What its telling is worth depends on the plan: most where the tune's own order leaves its returns unforetold, and almost nothing where the tune's own order already foretells them. So the two voices divide the work: what the tune's shape says, the under-line need not say; what the shape leaves unsaid, the under-line can say for a few bits.
+
+**The count** (60 made-up tunes a plan; medians, bits):
+
+| Plan | The tune's returns cost, alone | The under-line's telling is worth | Two notes cheapest in | Under-line heard first in |
+|---|---|---|---|---|
+| A B C D A B C D | 6.26 | 0.47 | 39 of 60 | 53 |
+| A B A C A B A D | 8.87 | 5.26 | 59 | 60 |
+| A B A B C D C D | 9.26 | 1.94 | 50 | 59 |
+| A A B B C C D D | 13.28 | 4.39 | 50 | 60 |
+| A B B A C D D C | 14.51 | 5.37 | 54 | 60 |
+| A B C D D C B A | 16.35 | 6.86 | 58 | 60 |
+
+- **A plan whose second half is its first again is foretold by its own shape,** and the under-line has nothing left to tell.
+- **A plan that comes back by another road** (lines repeated at once, or in mirror order) leaves 13 to 16 bits unforetold, and the under-line saves about half.
+- **Where the two notes go:** under the line that keeps coming back (A B A C A B A D, 52 of 60); or one note for each half (A A B B C C D D, 30 of 60).
+
+**For the engine:** count what the tune's returns cost alone before writing an under-line; keep it still where the tune's order foretells its own returns; let it change, between two notes and a moment ahead, where it does not.
+
+Ask: none
