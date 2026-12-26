@@ -59,6 +59,26 @@ And the ledger's three parts for the whole song, from BUILD_11: understood U, sp
 - **The three plans in which all four kinds come back understand the most** (90.7 to 113.1), whatever the order.
 - **Understood late, the verdict my wrapper hands to the reading, is the same count taken over kinds first heard in the second half.** That is why it is about 47 for A A B B C C D D and 2 for A B C D A B C D, which understands the most of all.
 
+## 4a. Added 26 Dec, 11:00 ET: sixteen lines and up to eight kinds
+
+(`what_comes_back_16.py`; twelve made-up tunes a plan; medians. Still before any result of the reading is posted.)
+
+| Plan | K₁, R, K₀ | Understood | Spared | Left | Understood for each kind that comes back |
+|---|---|---|---|---|---|
+| sixteen lines, none returning | 0, 0, 16 | 1.4 | 38.8 | 443.8 | |
+| A B, eight times | 2, 14, 0 | 62.7 | 334.3 | 12.5 | 31.3 |
+| A B C D, four times | 4, 12, 0 | 121.6 | 318.5 | 17.3 | 30.4 |
+| A B A C A B A D, twice | 4, 12, 0 | 126.1 | 309.0 | 24.7 | 31.5 |
+| A B C D E F G H, twice | 8, 8, 0 | 192.8 | 213.9 | 67.5 | 24.1 |
+| A B C D A B C D E F G H E F G H | 8, 8, 0 | 188.2 | 210.7 | 74.6 | 23.5 |
+| A B A B C D C D E F E F G H G H | 8, 8, 0 | 174.8 | 201.6 | 98.6 | 21.8 |
+| A A B B C C D D E E F F G G H H | 8, 8, 0 | 134.4 | 182.5 | 155.7 | 16.8 |
+
+- **Up to four kinds the count holds:** about 31 bits understood for each kind that comes back, and almost nothing left.
+- **With eight kinds it bends.** Every kind comes back, yet each is worth 17 to 24 bits and 68 to 156 bits are left.
+- **The reason is the listener's room.** It holds four kinds at a size. With eight kinds in play it has had to put some down, and what was put down is paid for again.
+- **So what a song can give to keep is bounded by the room, not only by what comes back.** Eight kinds brought back once each are kept less well than four kinds; least well when each comes back at once and is never heard again (the last row).
+
 ## 5. Why it must be so
 
 - **A thing is understood when it is paid for and then foretells rightly.** It has to come back once to do that. Coming back again foretells nothing more about the thing; it is only spared again.

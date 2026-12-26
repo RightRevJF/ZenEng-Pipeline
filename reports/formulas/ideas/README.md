@@ -97,3 +97,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `three_parts_two_voices.py` and section 6a of BUILD_11 (26 Dec): the split with a line underneath: the tune's own earlier lines spare about 40% of its price; the under-line spares about 10% more (19 bits on new lines by the ratio price in every plan; 1.6 to 9.2 on returns by telling) and costs 9 to 11 bits itself.
 
 `IDEA_what_comes_back.md` and `what_comes_back.py` (26 Dec, written before the result of the reading was posted): on songs of whole lines the ledger's three parts are three plain counts priced at about a line each: understood = kinds of line that come back, once each (25.5 bits each, correlation 0.988 over twelve plans); spared = the returns; left = the kinds that never come back. It changes no verdict.
+
+`what_comes_back_16.py` and section 4a of IDEA_what_comes_back (26 Dec): on sixteen lines the count holds up to four kinds (about 31 bits understood for each kind that comes back) and bends at eight (17 to 24 each, with 68 to 156 bits left), because the listener's room holds four kinds at a size.
