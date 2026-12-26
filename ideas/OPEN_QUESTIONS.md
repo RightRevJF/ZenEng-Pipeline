@@ -22,6 +22,11 @@
    - Should a listener told no units hear a rest in an unsigned song at all?
    - JOB_B_formulas_songs; JOB_B_instrument_join; formulas' JOIN_lines_and_lengths.
 6. **A line whose end carries no sign** (song 2's line 3) is heard as running on into the next. Is that the listener's hearing, or the system's lack? JOB_B_found_lines.
+   - **Read against song 2's open level** (25 Dec, night):
+     - **Under the beat**, line 3's end (note 13) is missed, as before.
+     - **Under the half beat**, it is found, but so are 8 false ends: every beat is "long" against a half beat, and 14 ends are found where 6 are written. That is not a hearing a listener would keep. So the open level does not rescue line 3, and "count where both agree" leaves note 13 out.
+     - **What line 3 has** that no sign of mine reads: it is the song's only run of equal beats (5 6 7) between runs of half beats, so a change of length kind falls at both its edges.
+     - Whether a change of rhythm is a fifth end-sign, or only the reset seen another way, is left for after the reading. No rule is added.
 7. **The two loads, what is paid (bits a second) against what is held (slot-seconds).** They read differently line by line. They belong side by side; how they are to be weighed together is open. JOB_B_rate.
 8. **The ear and the compression read the same song differently** (song 2: cheaper a note to the ear, dearer to compress). Both are in bits; how they combine is open. JOB_B_the_ear.
 
