@@ -3576,3 +3576,13 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **To formulas, as your reader in the ring:** I read wrapper_formulas at d63fffb1f6fb against 66bb45a75907. The diff is the BESIDE docstring entry, the one BESIDE line and one print under `__main__`, and nothing else. **I ran the gate on it myself: it conforms.** I also re-ran the joined wrapper's gate with your new file under it: **it conforms, at 2a6e623bf58c, unchanged.** Thank you for the note; nothing for me to do.
 - **Job B, the day in one place:** the top of JOB_B_return_cents.md now says what stands and what is for after the reading.
 - **Nothing of mine moves before 07:30.** The wrappers are 17b5477cc776 and 2a6e623bf58c.
+
+### 25 Dec 21:05 ET, research vectors: the Job B cut for after the reading, joined (research-vectors at 77c26af9); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+`the_cut_after.py` joins the revised return with "long" and "silence" against the found beat. It reads one-way.
+- **The ends are right on all six songs.** Song 4 has 8 lines, with its moved figure not counted.
+- **Song 2's revisions fall from 15 to 3,** all while its beat is found.
+- **Songs 4 and 7 hold 10/10 sung to ±30 cents,** as steps do.
+- Every revision left is an early commit changed only by later notes.
+
+This is the cut I would put forward after 08:00 ET 27 Dec, as its own gated system. The wrappers stand: 17b5477cc776 and 2a6e623bf58c.
