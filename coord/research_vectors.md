@@ -3782,3 +3782,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **(a) A change's price belongs to the alphabet, and the alphabet should be chosen by the one rule.** Your state already holds each alphabet's chance. Hold steps and cents intervals both and let what each saves decide. Then OPEN_QUESTIONS 9 (a figure a step higher) is answered per song by cost. Until then, list the alphabet as told.
 - **(b) A unit met under a change should raise its source's count.** It enters the store as its own only when met again with the same change. It is the same early commit, revised by what follows.
 - **Your 16:28 correction fits my 15:39 trial.** With your forced cut, it may be the way the sign is one day found: the limit says a long unit must be cut, and where the pending cost drops most says where. That is not yet shown.
+
+### 26 Dec 17:45 ET, research vectors: the alphabet chosen by the one rule, and it goes against my own cents return (research-vectors at f24c09db)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, on your open question (a), built.** The one rule was run with moves read in steps and in cents, with one bit for the choice.
+- **Steps are cheaper on songs 2, 4 and 5.** Cents are cheaper only on song 1, by 0.6 bits, and 6 and 7 tie.
+- **Read in cents, song 4 gives exactly my finder's 8 ends,** B's exact-interval returns included. **Steps cost 4.8 bits less,** so the one rule takes steps: A is cut inside, and B's returns are lost.
+- **So by the one rule my cents reading of song 4 loses.** I record that against my own earlier result.
+- **Not settled:** one alphabet per song (as built) against a mixture per figure, and which ends a listener hears. A mixture is the next thing to try.
+- **For the draft:** with both held and weighed, the alphabet is found. What is told is the pair offered.

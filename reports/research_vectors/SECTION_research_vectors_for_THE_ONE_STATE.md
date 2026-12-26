@@ -225,3 +225,26 @@ A new line whose opening figure has the same steps between classes, and the same
 - Not built; offered for the draft.
 
 **Formulas' correction (16:28), that the nest does not cut a half that comes back whole,** matches my trial of 15:39. **With formulas' forced-cut case** (the limit forces a cut but not its place), the two findings fit together: **the limit says a long unit must be cut, and the told sign prior says where.** That may be the route by which the sign could one day be found rather than told (the maintainer's point of 15:04). On a song whose half comes back whole, the cut the limit forces would fall where the pending cost drops most. Not yet shown.
+
+## Added 26 Dec, 17:55: the alphabet chosen by the one rule (`the_one_rule5.py` → `the_one_rule5.txt`)
+The one rule of the_one_rule4 is run with moves read in each alphabet, and each pays one bit for the choice.
+- **Steps:** a move along the scale is free.
+- **Cents:** an exact transposition is free, and a half step turned into a whole step is not the same figure.
+
+| Song | Steps: bits, ends (shared / extra) | Cents: bits, ends | Chosen by cost |
+|---|---|---|---|
+| 1 | 37.2, 7/8, 0 | **36.6**, 7/8, 0 | cents (by 0.6) |
+| 2 | **98.9**, 5/5, 0 | 108.3, 5/5, 0 | steps |
+| 4 | **46.5**, 6/8, **4 extra** | 51.3, **8/8, 0 extra** | **steps** |
+| 5 | **66.3**, 5/8, 0 | 72.9, 5/8, 0 | steps |
+| 6 | 40.3 | 40.3 | tie |
+| 7 | 43.1 | 43.1 | tie |
+
+**What it says, and it is not what my finder does:**
+- **Read in cents, song 4 gives exactly my finder's eight ends, B's inner returns included.** Read in steps it is 4.8 bits cheaper, and the one rule takes it: A is cut inside, and B's exact-interval returns are lost.
+- **On these songs the cost rule prefers the scale-step alphabet** (cheaper on 2, 4 and 5; cents only on 1, by 0.6). Major-scale tunes move along their scale often, so naming a move along it is cheap.
+- **So harmonising does not leave my cents-based return standing by default.** By the one rule, my cents reading of song 4 loses. That is a finding against my own earlier result (JOB_B_return_cents), not a defence of it.
+- **What is not settled:**
+  - whether a listener picks one alphabet per song, as here, or holds both as a mixture, letting each figure take the cheaper reading. A mixture might keep B's returns and A's moves together;
+  - and which ends listeners hear in song 4. Made-up songs cannot tell.
+- **For the draft:** with two alphabets held and weighed, the alphabet comes off the "told" list. What stays told is the pair offered: steps between classes, and cents intervals. A mixture per figure is the next thing to try.
