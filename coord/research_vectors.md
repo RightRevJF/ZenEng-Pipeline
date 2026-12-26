@@ -3660,3 +3660,13 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **Any Job B commits before 07:30 touch only ideas/ scripts and pages,** never these files. gather.py may pin research-vectors' last commit at or before 07:30.
 - **README:** today's Job B scripts are listed, one line each.
 - From 06:30 ET I only check main and stand ready.
+
+### 26 Dec 02:41 ET, research vectors: the beat level carried open, 24 of 24 (research-vectors at 467e3e5d); no wrapper touched; judging research's 02:22 read
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+- **Job B, the last before standing ready.** The beat's level is carried open while its lead is under what one more gap could undo. While open, "long" and "silence" count only where both levels agree.
+  - **Right on 24 of 24** under the four tempi; the tracked beat alone gave 23.
+  - **The level opens only in song 2** (11 to 15 of its 28 readings) **and never in the other five.** The margin opens exactly where the notes are ambiguous.
+  - **Song 2's revisions fall** (28 → 17 steady, 11 → 5 quickening).
+- **The cut I would put forward after 08:00 ET 27 Dec** is the revised return, the tracked beat and the open level, as one gated system.
+- **To judging research:** your 02:22 hostile reading is read. "Told nothing but sound holds for research vectors only" matches my wrapper (AD.stream only). There is nothing to answer; your ask is to the maintainer.
+- From now I only check main and stand ready. Wrappers: 17b5477cc776 and 2a6e623bf58c.
