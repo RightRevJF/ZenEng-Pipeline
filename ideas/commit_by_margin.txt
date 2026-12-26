@@ -1,0 +1,8 @@
+song 1: by cue H 27.0, U 1.0 | by chance H 33.0, U 6.5, held on [3, 4] | by margin H 37.0, U 9.5, held on [1, 3, 4, 7]
+    per line (now, if one more end, if one more non-end): 0.50/0.87/0.13  0.92/0.96/0.63  0.46/0.74/0.22  0.03/0.68/0.01  0.97/0.98/0.79  0.98/0.99/0.88  0.73/0.81/0.47  0.18/0.39/0.07
+song 2: by cue H 22.0, U 0.0 | by chance H 28.0, U 5.5, held on [2, 3] | by margin H 55.2, U 31.2, held on [1, 2, 3, 4, 5]
+    per line (now, if one more end, if one more non-end): 0.50/0.87/0.13  0.41/0.72/0.18  0.03/0.42/0.03  0.66/0.96/0.39  0.71/0.80/0.45  0.98/0.99/0.85
+song 4: by cue H 44.0, U 0.0 | by chance H 48.0, U 3.5, held on [2] | by margin H 60.0, U 14.5, held on [1, 2, 5]
+    per line (now, if one more end, if one more non-end): 0.50/0.87/0.13  0.39/0.71/0.18  0.69/1.00/0.64  0.97/0.99/0.81  0.68/0.78/0.42  0.99/0.99/0.89
+song 5: by cue H 30.0, U 2.0 | by chance H 32.0, U 4.0, held on [5] | by margin H 54.0, U 24.5, held on [1, 2, 3, 5, 6, 7]
+    per line (now, if one more end, if one more non-end): 0.50/0.82/0.18  0.73/0.94/0.36  0.72/0.83/0.45  0.82/0.87/0.59  0.04/0.38/0.02  0.81/0.93/0.33  0.55/0.69/0.28  0.69/0.77/0.42

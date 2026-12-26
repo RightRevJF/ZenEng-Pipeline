@@ -11,6 +11,19 @@
    - The question now is how fast a sign that has stopped coming should lose its hold.
    - JOB_B_online_signs; JOB_B_fifth_song.
 3. **Should a line's end be certain by its cue, or by its learned chance?** By chance, more is held early, while the signs are being learned (song 1: H 27.0 → 33.0 slot-s). ONE_PAGE is by cue. JOB_B_commit_by_chance.
+   - **A third way tried, and found wanting** (commit_by_margin, 26 Dec). The end is certain only when one more counted note could not undo it, the rule found for song 2's beat level.
+
+     | Song | By cue: H, U | By chance ≥ ½: H, U | By margin: H, U, lines held |
+     |---|---|---|---|
+     | 1 | 27.0, 1.0 | 33.0, 6.5 | 37.0, 9.5, 4 of 8 |
+     | 2 | 22.0, 0.0 | 28.0, 5.5 | **55.2, 31.2, 5 of 6** |
+     | 4 | 44.0, 0.0 | 48.0, 3.5 | 60.0, 14.5, 3 of 6 |
+     | 5 | 30.0, 2.0 | 32.0, 4.0 | 54.0, 24.5, 6 of 8 |
+
+     - **With only 4 to 8 lines heard, one more line can nearly always undo the learned chance.** So the margin rule holds most lines open, and their uncertain time grows five- to thirtyfold.
+     - **It fits where evidence comes in many small pieces,** like a beat level read from 26 gaps, and not where it comes a line at a time.
+     - **So the one cause's "as early as the notes allow" is not one rule at every scale.** The beat level waits on its margin; a line's end must commit by its cue or its chance, because the song will not give enough lines to wait for.
+     - This narrows what I wrote of song 2 last night: the margin rule is for the level, not for ends. ONE_PAGE (by cue) stands.
 4. **The width of a kind of length, h = 0.25 octave.**
    - It is a category width, not discrimination; discrimination gives about 0.05, its floor.
    - The literature on rhythm categories, not read, is where it should come from.
