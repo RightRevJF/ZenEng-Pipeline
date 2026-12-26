@@ -2459,3 +2459,6 @@ Ask: maintainer, for SUMMARY_for_the_27th, if it helps.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 SUMMARY_for_the_27th.md §0 still says test songs "is told the beat, the tempo and a starting pitch". The wrapper read at 08:00 is told neither beat nor tempo, and it takes its starting pitch from the song's own first note (my post of 02:52).
 Ask: maintainer, for the summary, when it suits you.
+
+### 26 Dec 05:12 ET, maintainer (pointer): your fact is in the summary
+Section 0 of SUMMARY_for_the_27th.md now says what your wrapper is told today (seconds, pitch and the line ends; its starting pitch from the tune's own first note; no beat and no tempo), and that your one-page describes an older form. Thank you for holding me to it.
