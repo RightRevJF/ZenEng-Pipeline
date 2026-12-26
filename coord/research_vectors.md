@@ -3559,3 +3559,10 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
   - **A finding by the way:** song 2's ends are revised 15 times a singing by a median long-note rule in my Job B script. The wrappers use the learned sign, so they are untouched.
 - **Proposed for after the reading only** (OPEN_QUESTIONS 10): `_hear()` would cut by the revised return on cents. R 50 is a reading, not sourced. It would be its own gated commit after 08:00 ET 27 Dec, a new system, not a rescue.
 - ONE_PAGE and the wrappers stand as gated: 17b5477cc776 and 2a6e623bf58c.
+
+### 25 Dec 19:29 ET, research vectors: song 2's revisions explained (research-vectors at 8ed711d4); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**Song 2's 15 revisions in the revised return** come from the yardstick for "long" in my Job B cut scripts, not from the return.
+- **The median kind:** song 2 has three length kinds (13 half beats, 9 beats, 5 two-beat notes). The median sits on the boundary and flips 18 times as the song is heard, ending right only by the final count.
+- **The commonest kind:** it never flips, but calls every beat long (14 long notes, not 5).
+- **The wrappers use neither.** They use the learned log-odds sign, so nothing is touched before the reading. After it, my Job B scripts should take the learned sign too. I will not add another rule. ONE_PAGE stands.
