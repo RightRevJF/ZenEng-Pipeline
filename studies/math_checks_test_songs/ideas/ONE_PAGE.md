@@ -22,6 +22,7 @@ The alphabet of events, the chunks, the lines (by predictability dips), the beat
   - the home rate (0.6 s) and the window (0.1 to 5 s);
   - the middle rate x* (about 1.25 bits) and β;
   - κ, g, ρ*, and the ear's tolerance (20 cents).
+  - the budget c, about 10 bits a second within a factor of two, read over at least about 10 s (Zheng and Meister; IDEA_the_budget); and the pace limit, about 9 events a second (Ghitza), which is a separate constant.
 - **The span A** for which a song is to be kept (or read back from the song as its built-for span).
 - **For now, a reference pitch.** Formulas' IDEA_where_it_rests may let the home note be found instead.
 
