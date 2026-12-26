@@ -6,6 +6,9 @@ unit's end and 1/4 inside one), read from its state after every note, at that no
   PAID      -log2 of the chance it gave the note it then heard (pitch and length)
   END NOW   the chance that a unit ends at this note
   PENDING   H(cuts | heard so far), in bits
+  OPEN      the price of the open unit's notes that no stored unit explains, averaged over the readings
+  KEPT      the bits it takes to spell the store, averaged over the readings
+  HELD      KEPT + OPEN + PENDING
   FORETOLD  the rest of the tune's cost to a listener beginning with nothing at this note,
             less its cost to this listener (read after the tune, about the state at this note)
   SETTLED   the gaps whose chance of a cut has passed one half (this note's own gap included)
@@ -54,6 +57,23 @@ def weights(tune, longs, t):
     return out
 
 
+def kept_open(tune, gaps, t):
+    """For one reading of the first t notes: KEPT, the bits it takes to spell the units in its store
+    (each kind once: log2 K and one bit for goes on / ends, a note); and OPEN, the same price for the
+    notes of the open unit, unless a stored unit already begins that way (then nothing is open)."""
+    units, start = [], 0
+    for i in range(t - 1):
+        if gaps[i]:
+            units.append(tuple(tune[start:i + 1])); start = i + 1
+    u = tuple(tune[start:t])
+    per = math.log2(K) + 1
+    if gaps[t - 1]:
+        units.append(u); u = ()
+    kept = sum(len(x) * per for x in set(units))
+    explained = any(len(x) > len(u) and x[:len(u)] == u for x in set(units))
+    return kept, (0.0 if (not u or explained) else len(u) * per)
+
+
 def second_hearing(tune, longs, gaps, only_met_again=False, nothing=False):
     """The tune heard again by a listener that begins with the store the best cut kept
     (or with only the units that were met again in the first hearing; or with nothing,
@@ -91,7 +111,7 @@ def full_cost(tune, longs):
 def walk(name, tune, longs):
     print("\n%s   tune %s   long notes at %s" % (name, " ".join(map(str, tune)),
                                               " ".join(str(i + 1) for i, l in enumerate(longs) if l) or "none"))
-    print("   note  pitch long    PAID  END NOW  PENDING  FORETOLD  SETTLED (cut after notes)")
+    print("   note  pitch long    PAID  END NOW  PENDING    OPEN    KEPT    HELD  FORETOLD  SETTLED (cut after notes)")
     prev, total = 1.0, 0.0
     whole = full_cost(tune, longs); rows = []
     for t in range(1, len(tune) + 1):
@@ -101,13 +121,17 @@ def walk(name, tune, longs):
         end_now = sum(w for g, w in W.items() if g[t - 1]) / z
         pend = -sum((w / z) * math.log2(w / z) for w in W.values() if w > 0)
         settled = [i + 1 for i in range(t) if sum(w for g, w in W.items() if g[i]) / z > 0.5]
-        rows.append((t, paid, end_now, pend, settled))
-    for t, paid, end_now, pend, settled in rows:
+        ko = [kept_open(tune, g, t) for g in W]
+        kept = sum((w / z) * k for (k, _), w in zip(ko, W.values()))
+        opn = sum((w / z) * o for (_, o), w in zip(ko, W.values()))
+        rows.append((t, paid, end_now, pend, settled, kept, opn))
+    for t, paid, end_now, pend, settled, kept, opn in rows:
         # FORETOLD: the rest of the tune to a listener beginning with nothing at t, less its cost to this one
         rest_here = whole - sum(r[1] for r in rows[:t])
         fore = full_cost(tune[t:], longs[t:]) - rest_here
-        print("   %4d  %5d %4s %7.3f  %7.2f  %7.3f  %8.3f  %s" % (t, tune[t - 1], "long" if longs[t - 1] else "", paid, end_now,
-                                                                 pend, fore, " ".join(map(str, settled)) or "-"))
+        print("   %4d  %5d %4s %7.3f  %7.2f  %7.3f %7.3f %7.3f %7.3f  %8.3f  %s" % (
+            t, tune[t - 1], "long" if longs[t - 1] else "", paid, end_now, pend, opn, kept, kept + opn + pend, fore,
+            " ".join(map(str, settled)) or "-"))
     t = len(tune)
     closed = {g: w for g, w in W.items() if g[t - 1]}
     zc = sum(closed.values())

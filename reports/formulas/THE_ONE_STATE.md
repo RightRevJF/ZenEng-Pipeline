@@ -214,6 +214,19 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **A cut past one half can fall back.** With the long notes inside the units, the cuts after notes 2 and 5 pass one half, and both fall back at note 8. A listener forced by the limit to settle them would pay for it.
 - **Without a sign, the return settles the cut.** With no long notes, the cut after note 3 passes one half only at note 5, when the unit is two notes into its return.
 
+**Kept, Open and Held, computed** (the same walk; each averaged over the readings' chances; Kept is the bits it takes to spell the store, each kind once):
+
+| Tune | The present's load (Open + Pending) at its highest | Kept at the end | Held at the end |
+|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the ends | 5.582, at note 2 | 13.051 | 15.824 |
+| The same, no long notes | 8.149, at note 8 | 11.041 | 19.190 |
+| The same, long notes inside the units | 8.119, at note 7 | 15.614 | 21.668 |
+| 0 2 1 3 2 0 3 1, where nothing comes back | 9.546, at note 5 | 21.316 | 29.077 |
+
+- **The present's load is lowest where signs and returns agree,** and it falls to 0.25 bits as the unit finishes coming back. This is the quantity R1 was after, and the one the present's bound would act on.
+- **Kept is lowest for its length where units come back.** Where nothing comes back it reaches 21 bits for eight notes.
+- **Foretold can exceed Held on one tune** (5.4 against 3.8 at the first note of the first tune). Identity 5 is a bound on averages, as it says.
+
 **A unit met again under a change** (`one_state_changes.py`; five pitch classes; every set of cuts counted). By hand, for 3 2 1 then 2 1 0: the first unit, new, costs 9.966 bits. The second, met again and moved, costs log₂(2/1) + 2 + log₂ 2 = 4 bits. As a new unit it would cost 10.966.
 
 | Tune | Best cut without the changes | Best cut with them | Chance of the cut after note 3: without, with | Bits: without, with |
@@ -267,7 +280,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **Changes above one level, and a unit's opening met again.** The changes are priced and tried at one level here. Research vectors built the opening met again at 15:39, without the changes.
 - **The two alphabets held together, in the instrument.** Counted here on tunes of nine notes or fewer. Research vectors built the choice for the whole song at 17:45.
 - **The cutting down to the limit.** Here every reading was held, which eight notes allow.
-- **Kept, Open and Held.** They are defined in section 3 and not yet computed in the walk.
+- **Kept, Open and Held, above one level.** They are computed in the walk at one level (section 9). How a store of units made of units is to be spelled is not written.
 - **The two bounds of section 6.** The present's bound is applied once, crudely, in the nest's last row. The store's rate is applied nowhere.
 - **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of the limit, and must be said.
 
