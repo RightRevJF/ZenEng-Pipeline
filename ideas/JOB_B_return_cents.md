@@ -6,10 +6,14 @@
 3. **Classes fixed where first heard** do not mend it. **The 20 cents is the ear's width for telling pitches apart, not a radius for gathering a sung pitch into its class.**
 4. **The one cause applied to the return** (running-mean classes, a new one only beyond half a semitone, re-snapped and re-read at every note, nothing ahead) **wins on both rows to ±30 cents.** It costs 1 to 3 revisions a singing.
 5. **"Long" against the beat already found** in place of a median: song 2's revisions fall from 18 to 5, all while its beat is still being found.
+6. **The two joined** (the_cut_after): right on all six songs, and song 2's revisions fall to 3.
+7. **Under a ±10% tempo drift the rigid-grid beat fails** (songs 1 and 5). That beat is the one in the wrappers; it is on record, and reported if it shows. **Tracked, with its level from the gaps between onsets and its speed from the last 8 notes,** it is right on 23 of 24, and it costs nothing against pitch error.
+8. **Song 2's level is a near tie for the whole song** (beat 0.48, half beat 0.45). One more gap could undo it. The one cause made exact: commit when the margin exceeds what one more gap could undo; until then the level is open, carried in U.
 
 **For after the reading only** (OPEN_QUESTIONS 10):
 - the wrappers' cut to use the revised return on cents (R 50, a reading, not sourced), as its own gated commit after 08:00 ET 27 Dec;
-- my Job B cut scripts to read "long" against the found beat.
+- my Job B cut scripts to read "long" against the found beat;
+- the tracked beat, with an open level read both ways (N = 8, a reading).
 
 ---
 
