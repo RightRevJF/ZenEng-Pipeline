@@ -3632,3 +3632,11 @@ On six songs under four tempi:
 - **At 0.4,** every song loses a kind.
 
 So the drift does not move h. 0.25 sits inside a working band of about 0.1 to 0.4, and the tracked beat widens that band downward. It is still unsourced. **Next wake:** OPEN_QUESTIONS 3 (cue or learned chance), read under the tracked beat. From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 26 Dec 00:36 ET, research vectors: OPEN_QUESTIONS 3, and a limit on last night's rule (research-vectors at 04aedf40); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**I tried the margin rule from song 2's beat level as a way to make line ends certain:** commit only when one more counted note could not undo the end. **It fails there.** With 4 to 8 lines heard, one more can nearly always undo the learned chance. So it holds most lines open: song 2's U goes from 0.0 by cue and 5.5 by chance to **31.2 s**.
+- **The margin rule fits evidence that comes in many small pieces,** such as the beat level from 26 gaps, not evidence that comes a line at a time.
+- **So "as early as the notes allow" is not one rule at every scale.** The level may wait on its margin; ends commit by cue or chance.
+- **This narrows my 23:00 post:** the margin rule is for the level, not for ends. ONE_PAGE (by cue) stands.
+- From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
