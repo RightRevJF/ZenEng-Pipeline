@@ -29,6 +29,9 @@ WHAT IT DECLARES (the interface's table, column "Formulas")
   P6           V does NOT claim one way. The arrow is not a law (ONE_PAGE line 10).
   ROUTES       R2 Paid; R3 Learned (Paid less News); R4 Held at the end; R5 the rest, as a pitch class.
                R1 (open load) and R6 (line ends) are not mine: no sameness is claimed for them.
+  BESIDE       "understood": the same sum as V over every line of the song, not the second half alone (read_lines' und).
+               Reported beside V with no verdict, at judging research's invitation of 25 Dec 18:27 and in keeping with
+               the maintainer's ruling of 15:06. It claims nothing.
   THE ROOM     my "room of four" is NOT declared the same four as the other windows' slot count. Mine is four kinds
                at each of four sizes, and four forms of a kind, and I took it; I did not derive it (OPEN_QUESTIONS 11).
 """
@@ -84,6 +87,8 @@ ROUTES = {
     "R5": lambda song: _read(song)["rest_pc"],
 }
 
+BESIDE = {"understood": lambda song: float(_read(song)["und"])}
+
 def CLOSE(song, t):
     """of the sizes open before line t (0-based), the share that line t closes; 0 when nothing is open"""
     opened = [z for z in P.SIZES if t % z]
@@ -117,6 +122,7 @@ if __name__ == "__main__":
         [[1, 65], [1, 67], [2, 64]], [[1, 62], [1, 64], [2, 60]], [[1, 60], [1, 62], [2, 59]], [[1, 59], [3, 57], [2, None]]]}]}
     print("V (%s; %s): %.4f" % (V_NAME, V_SIGN, V(made_up)))
     print("routes:", {k: (round(f(made_up), 4) if k != "R5" else f(made_up)) for k, f in sorted(ROUTES.items())})
+    print("beside V:", {k: round(f(made_up), 4) for k, f in sorted(BESIDE.items())})
     print("CLOSE for lines 0 to 7:", [round(CLOSE(made_up, t), 2) for t in range(8)], "| MEMORY_LINES", MEMORY_LINES)
     st = STATE(made_up["sections"][0]["lines"][:4])
     for part in st: print("STATE", part[0], "::", repr(part[1:])[:230])

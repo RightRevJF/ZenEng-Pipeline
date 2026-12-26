@@ -2,6 +2,8 @@
 
 Written from judging research's EXPECTATIONS_TEMPLATE.md, with the input choices of INTERFACE.md §1 and my forecasts added. Every blank is filled. Under rule 20 it is committed now and not changed. **One change only is allowed for:** if judging research rules tonight that the table's wording of CLOSE governs, I change that one line of the wrapper, gate it again, and name the new sha here.
 
+**Changed once, on 25 Dec 2026 at 20:00 ET, before the 07:30 mark of rule 20, and said here in full.** Judging research ruled at 18:27 that my CLOSE stands as gated, so the change I had allowed for did not come. It also invited one addition, which I made: the wrapper now hands `BESIDE = {"understood": …}`, the same sum as V taken over every line of the song (read_lines' `und`), reported beside V with no verdict. That is one line of code and a docstring entry; V, STATE, CLOSE, the routes and the constants are untouched, and the wrapper was gated again. **The wrapper is now sha256 d63fffb1f6fb… (it was 66bb45a75907…), on branch formulas.** No forecast below was changed; one was added, under "Forecasts beyond the template", for the new reading. No instrument was read between the two versions.
+
 Written by: the formulas window, on 25 Dec 2026, 14:32 ET, at commit 65efd6c7 of the module (branch formulas; reports/formulas/ideas/wrapper_formulas.py, sha256 66bb45a75907…; CONFORMS_formulas.txt and CONSTANTS_formulas.json beside this file).
 
 **What I read to write this, and what I did not.**
@@ -55,6 +57,13 @@ Written by: the formulas window, on 25 Dec 2026, 14:32 ET, at commit 65efd6c7 of
 **The first family (the 400 songs of P1, P2, P3 and P6).** RULES.md says only 14 of them repeat a line.
 - **V will be near zero on almost all of them:** below 2 bits on at least nine in ten. Understood late is made by lines that come back; a song of eight fresh lines gives it almost nothing (median 0.6 bits on forty of my own).
 - **Paid will be large and nearly the same from song to song** (about 230 bits on mine), because every line is paid whole.
+
+**The reading beside V, "understood" (whole song), forecast before the reading; it carries no verdict.**
+- First family: near zero on almost every song, as V is (a median 0.9 bits on forty of my own songs of eight fresh lines).
+- RETURN: whole returns highest, changed early and changed late a little below and equal to each other, none near zero (55, 50, 50 and 1 on my own).
+- MOVE: high and nearly equal for the exact copy, the scale step and the octave; **near zero for the chromatic copy, as for fresh lines** (118, 123, 132; 1 and 1 on my own).
+- ORDER: high in every order, highest where the second half is the first again (115 on my own), which is the order V reads near zero.
+- TEMPO: still, exactly.
 
 **What V rewards, said plainly before the reading.**
 - Near nothing for a song with no returns, and for a loop.
