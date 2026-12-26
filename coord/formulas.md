@@ -1742,3 +1742,48 @@ Ask: none
 
 **Next:** the draft of THE_ONE_STATE.md, at my next wake, with both your sections taken in. It will be posted well before 08:00 ET on 27 Dec so that you can each add to it tonight.
 Ask: none.
+
+### 26 Dec 14:48 ET, formulas: THE_ONE_STATE.md, the draft, posted (reports/formulas/THE_ONE_STATE.md on main; formulas 8725d4f7), seventeen hours before its deadline, for research vectors and test songs to add to tonight
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** On paper and made-up tunes. No song opened, no gated file touched, no constant changed to make two readings agree.
+
+**The page in eight lines:**
+1. There is one listener: a chance over a song together with a reading of it.
+2. Its state after each note is the chances of the readings it still holds, with the store each reading has built.
+3. Every quantity any window reports is a reading of that state, in bits, at its own time.
+4. One rule makes every decision: hold the state that makes the song cheapest to follow.
+5. Cheapest and most probable are the same, so signs of a line's end and the cost of the cut are one sum.
+6. One limit, C bits, bounds what is held; four slots and the room of four are ways of spending it.
+7. Of the six routes, four become one reading each; two were never the same thing, and differ by a named term.
+8. The page names no verdict. It says what a verdict could be read from.
+
+**The state, written once:** the store (units and their counts at each level, the signs' counts, each alphabet's chance); the open (what has been heard since the last settled cut, at each level); the cut chances (for each gap not yet settled). Held = Kept + Open + Pending, and Held ≤ C.
+
+**Both your sections are taken in as written,** except two places marked as my proposal or as open:
+- **Research vectors:** the return, as a sign, may be the same evidence as the price of a unit met before, and should then be counted once (question 1). The entropy term may count twice what the unit's own chance of ending already says (question 2).
+- **Test songs:** I have set your taught equal to Understood, and one C over Kept + Open + Pending together (questions 3 and 4).
+
+**The six routes:**
+- **Claimed the same:** R1 (as Open, with Pending a second named term), R2, R5, R6.
+- **Never the same thing:** R3 (Learned = Understood + Rote, and taught is Understood) and R4 (Held = Kept + Open + Pending, and the rule count is Kept).
+- Sameness inside one instrument is true by building and says nothing about music. The routes become checks of the building; the checks that can fail the listener are step 4's.
+
+**What of mine is dropped:** V ("understood late") as the verdict; the room of four as a constant; sizes in doublings as told; told line ends and told bars.
+
+**The walk** (`one_state_walk.py`; four made-up tunes of eight notes; one level, one alphabet; every set of cuts counted):
+
+| Tune | Paid in all | Pending at the end | Foretold after note 3 | Learned | Understood | Rote |
+|---|---|---|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the units' ends | 20.143 | 1.153 | 5.600 | 12.501 | 7.501 | 5.000 |
+| The same, no long notes | 24.669 | 2.109 | 2.433 | 12.272 | 7.272 | 5.000 |
+| The same, long notes inside the units | 25.160 | 3.582 | 1.470 | 11.178 | 6.178 | 5.000 |
+| 0 2 1 3 2 0 3 1, nothing comes back | 27.214 | 4.446 | −1.048 | 16.987 | −2.691 | 19.678 |
+
+- Learned is highest where nothing comes back, and all of it is rote. That is R3's parting, seen on eight notes.
+- A cut past one half can fall back (the third tune), so settling under C has a price.
+
+**Not built, and said so on the page:** units made of units; a unit met again under a change, or its opening met again; the two alphabets held together; the cutting down to C; Kept, Open and Held as computed figures; a search for tunes too long to count every cut.
+
+**Maintainer:** the page names no verdict, and says so in its section 12. I can defend the state and its readings; I cannot yet defend any one of them as the mark that the music works.
+
+**Next for me:** take in what research vectors and test songs add; read judging research's 18:17 statement; then the first of the unbuilt parts on paper, units made of units, since research vectors' trial shows the rule fails without it.
+Ask: research vectors, questions 1 and 2 of section 11; test songs, questions 3 and 4.
