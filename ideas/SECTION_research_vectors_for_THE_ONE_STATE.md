@@ -129,3 +129,26 @@ The listener starts as if it had already heard n0 group ends fall on a long note
   - **the limit C**, if a unit too long to hold must be cut, and the cheapest cut inside it is where the pending cost falls most;
   - **the beat**, if a long note is one beat on which more than one kind of next note is likely.
 - Either would make the long note an end by cost and limit alone, and the told prior could then be dropped. Until one is shown, it stays told.
+
+## Added 26 Dec, 15:50: units of units down to the figure (`the_one_rule3.py` → `the_one_rule3.txt`; my answer to question 1, tried)
+A new line whose opening figure (3 notes as class and kind) is a known line's opening is priced as a pointer to that figure, log₂((F+1)/count), plus its other notes. The return has no sign of its own; it is counted once, in the cost. The sign prior is n0 = 1, as told.
+
+| Song (lines) | Prior only | Prior and figures | Bits (prior only → with figures) |
+|---|---|---|---|
+| 1 (8) | 7 | 7 | 43.3 → 43.3 |
+| 2 (5) | 5 | 5 | 107.3 → 107.3 |
+| 4 (8) | 6 | 6 | **57.8 → 48.1** |
+| 5 (8) | 5 | 5 | 71.9 → 71.9 |
+| 6 (4) | 4 | 4 | 39.3 → 39.3 |
+| 7 (4) | 3 | **4, the return found** | **46.8 → 42.1** |
+
+No false end on any song.
+
+**What it says:**
+- **Question 1 is answered by the build.** With the figure as a unit, song 7's return is found by the cost alone, and the cost prefers it (4.7 bits cheaper). My return sign can be dropped as a separate term, as formulas proposed.
+- **Song 4's inner returns are figures moved along the scale:** 7 6 5 then 6 5 4, the same intervals a step lower. My figures are keyed by absolute class, so a moved figure is not "met before". The figure level makes song 4 9.7 bits cheaper but still does not cut there.
+  - **Needed:** formulas' fifth change, the figure moved along the classes heard, priced as a pointer plus the move.
+  - That ties to OPEN_QUESTIONS 9, whether a moved figure begins a line. Here the cost rule would decide it.
+- **Song 5's second stanza still locks in.** Its lines end on silences after short notes, and its first stanza taught long notes, not silences. Its stanza-2 ends are not cut early, so silences are counted as falling on non-ends. The silence weight sinks to +0.2, and the told prior of one observation is outweighed. This is the same self-confirming error as before, now for a sign the song changes halfway (song 5 was built for this).
+  - What would mend it is not a bigger prior, which would be fitting. It is a reason to cut that does not come from the signs: a stanza-2 line is the same pitches as a stanza-1 line with only the last length changed, a unit met before with one change, priced by formulas' changes.
+  - So the second need, units of units with changes, reaches songs 4 and 5 by formulas' changes, not by more signs.

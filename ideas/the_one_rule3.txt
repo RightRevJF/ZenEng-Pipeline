@@ -1,0 +1,19 @@
+ends (1-based): the_cut_after / one rule with sign prior (no figures) / with figure-level units too
+song 1: after [3, 6, 9, 11, 14, 17, 20, 22]
+   prior only [3, 6, 9, 14, 17, 20, 22] (7/8 shared, 0 extra; 43.3 bits)
+   + figures  [3, 6, 9, 14, 17, 20, 22] (7/8 shared, 0 extra; 43.3 bits; long +5.0, silence +0.4)
+song 2: after [5, 10, 19, 24, 27]
+   prior only [5, 10, 19, 24, 27] (5/5 shared, 0 extra; 107.3 bits)
+   + figures  [5, 10, 19, 24, 27] (5/5 shared, 0 extra; 107.3 bits; long +3.9, silence +2.7)
+song 4: after [7, 10, 14, 21, 28, 31, 35, 42]
+   prior only [7, 14, 21, 28, 35, 42] (6/8 shared, 0 extra; 57.8 bits)
+   + figures  [7, 14, 21, 28, 35, 42] (6/8 shared, 0 extra; 48.1 bits; long +4.6, silence +3.2)
+song 5: after [3, 6, 9, 12, 15, 18, 21, 24]
+   prior only [3, 6, 9, 12, 24] (5/8 shared, 0 extra; 71.9 bits)
+   + figures  [3, 6, 9, 12, 24] (5/8 shared, 0 extra; 71.9 bits; long +5.3, silence +0.2)
+song 6: after [3, 6, 14, 17]
+   prior only [3, 6, 14, 17] (4/4 shared, 0 extra; 39.3 bits)
+   + figures  [3, 6, 14, 17] (4/4 shared, 0 extra; 39.3 bits; long +3.2, silence +2.3)
+song 7: after [3, 6, 11, 16]
+   prior only [3, 6, 16] (3/4 shared, 0 extra; 46.8 bits)
+   + figures  [3, 6, 11, 16] (4/4 shared, 0 extra; 42.1 bits; long +2.7, silence +2.2)
