@@ -2,11 +2,22 @@
 
 Draft begun 25 Dec by the maintainer; kept current until the morning of the 27th. Plain words throughout. Nothing here has been tested on a real song.
 
+## 0. Corrections, after judging research read this page as a hostile reader would (26 Dec 02:22)
+I asked for that reading, and it found 25 places where this page said more than the windows' own pages support: 8 unsupported, 13 overstated, 3 out of date (studies/judging_research/framework/H_hostile_summary/HOSTILE_READING.md on branch judging-research). I have corrected the text below. The ones that matter most, plainly:
+- **"Told nothing but sound" is true of one window only** (research vectors). Formulas is still told the shape of the scale, that sizes go in doublings, and which bar lengths to try. Test songs is told the beat, the tempo and a starting pitch. **There is not yet one listener. There are three, and a joined tool.**
+- **"One rule, least cost" is formulas' rule only.** Research vectors finds line ends by signs it learns; test songs by dips in predictability. Three ways, not one.
+- **By the "well made" conditions as stated, the only well-made songs are loops.** Formulas' own count of fifteen thousand made-up tunes says so. The conditions are limits, not a target.
+- **The measure of "worth more" has a blind spot** (it cannot tell a song with returns from one with none), and on test songs' learner random noise scores highest. One random tune in seven beats a loop on formulas' order measure.
+- **"Independently" was too strong.** The three began apart and have since borrowed parts from one another on purpose. Their agreement is partly built in.
+- **They agree on what a tune costs to follow, and disagree on order.**
+- **The budget per second has not been shown to bind on anything.**
+- **My item 4 of the plan (a comparison by you) was badly put.** Steering by the present measure would push the engine away from songs with returns. And nothing in this plan asks you to judge by listening to audio we render; that stays ruled out.
+
 ## 1. Where we stand, in five lines
 1. For two weeks we had equations that scored a song once they were told its key, bar, lines, sections and chords, and they failed their exam.
 2. In three days the windows read outside music and brought back about seventy ideas; you then asked for understanding, not emulation, and one system, not a bag.
-3. What came of that is a single picture of **a listener**, drawn independently by three windows from three fields, and those three pictures now run on each other's made-up tunes and largely agree.
-4. That listener is told nothing but sound (when each note starts, how long it lasts, its pitch) and from that finds the beat, the bar, the scale, the home note, the ends of lines and verses, and which figures are relatives of which.
+3. What came of that is a shared picture of **a listener**, begun separately by three windows in three fields. The three have since borrowed parts from each other; they run on each other's made-up tunes, agree on what a tune costs to follow, and disagree on what its order is worth.
+4. One of the three (research vectors) is told nothing but sound (when each note starts, how long it lasts, its pitch) and from that finds the beat, the pitches in use, the home note, and line ends wherever the notes mark them. The other two are still told more (see section 0). Between them they find the bar, the home note, line and verse ends, and which figures are relatives of which.
 5. It is not yet a judge of greatness, it has not met a real song, and it does not say why music moves anyone.
 
 ## 2. The one picture
@@ -14,9 +25,9 @@ Draft begun 25 Dec by the maintainer; kept current until the morning of the 27th
 
 **It keeps one account as the song goes by.** What each note costs it to take in. What it learns from that. What it can now foresee because of what it learned. What it is still carrying that has not yet paid off.
 
-**It follows one rule: least cost.** It cuts the stream wherever cutting makes the song cheapest to follow, and it names each new thing the cheapest way it can ("that figure again, with one note changed"). That single rule is how it finds the bar, the lines, and the family resemblances, without being told any of them.
+**In formulas' version it follows one rule: least cost.** It cuts the stream wherever cutting makes the song cheapest to follow, and names each new thing the cheapest way it can ("that figure again, with one note changed"). That is how formulas finds the bar and the family resemblances. The other two windows find line ends by different rules (learned signs; dips in predictability).
 
-**A song is well made, by this picture, when:**
+**Four conditions formulas proposes for a song being well made (limits, not a target: by its own count only loops meet all of them at once):**
 - nothing is carried in vain (what the listener is made to hold goes on to tell it something);
 - what is opened last is closed first (a figure inside a line inside a verse), and only a few deep;
 - the ending lets the listener put down more than it picks up, by bringing back the oldest material newly understood;
@@ -25,7 +36,7 @@ Draft begun 25 Dec by the maintainer; kept current until the morning of the 27th
 **And a song is worth more, by this picture, when:**
 - the listener is still coming to understand new things in the second half (a loop teaches everything at once and then nothing);
 - it does so within what a listener can take in per second (too much, and the extra is only learned by rote);
-- its order matters: the same bars shuffled would cost far more to follow.
+- its order matters: the same bars shuffled cost more to follow (clearly so at the size of bars in formulas' count; barely at the size of lines; and hardly at all for test songs' learner).
 
 Formulas puts the last three as **one aim under one budget**: make what is understood late as large as possible, without asking more of the listener per second than it can pay.
 
@@ -42,18 +53,18 @@ Formulas puts the last three as **one aim under one budget**: make what is under
 | Grok | The worth of looking forward: waiting for a thing can be worth more than the thing. |
 
 ## 4. What we can do now that we could not on 23 December
-- Read a tune given only as sound, with no key, bar, line or section supplied.
+- Read a tune given only as sound, with no key, bar, line or section supplied (research vectors' listener only, and only where line ends are marked in the notes).
 - Say in numbers what a changed last line does to an ending.
 - Tell a loop from a tune that merely costs the same as a loop.
-- Tell a tune from its own bars in shuffled order.
-- Have two independently built listeners read the same tune and compare them. Where they hear the same line-ends, they agree on the home note and on where the tune stops.
+- Tell a tune from its own bars in shuffled order (formulas' listener; test songs' learner hardly can).
+- Have two listeners read the same tune and compare them. Where they are handed the same line-ends they agree on the home note and on where the tune stops; on formulas' own even tunes they do not, until each line's last note is made long by hand.
 
 ## 5. What is honestly missing
 - **A real song.** Every figure is from tunes the windows made up. That is deliberate (nothing may be fitted to songs that exist), but it means nothing is yet confirmed.
 - **The size of the budget (partly met).** How much can a listener take in per second? The system needs that one number and cannot produce it from inside. Test songs has now read the sources through (25 Dec): about ten bits a second, within a factor of two, as a ceiling over stretches of about ten seconds, measured on tasks other than listening to music. So the kind of number is established; its exact value for a tune is not.
 - **Greatness.** The picture says what makes a tune followable and well made. It has candidates for more (understanding that arrives late; a song that rewards a second hearing; a song that many memories could pass on unchanged) and no settled measure.
 - **Feeling.** Nothing says why any of this should move anyone. Every window named this gap itself.
-- **Harmony.** Chords are not in the picture at all yet; it reads a single line of melody.
+- **Harmony (begun 25 Dec).** Formulas has taken seven steps on paper (two notes heard as one; a held note and then a line under a tune; three or more at once), all from the same rule and no table of chords. None of it is in the listeners being tested.
 - **Words.** A song's lyric is outside it entirely.
 
 ## 6. Where the windows still disagree
@@ -66,7 +77,7 @@ Formulas puts the last three as **one aim under one budget**: make what is under
 1. **Join the three listeners into one instrument** (formulas' account and rule; research vectors' finding of ends; test songs' ear and clock). They already run on each other's tunes. One tool, told only sound.
 2. **Put it through judging research's six checks** on made-up material, with every window's forecast written first. These can fail it outright.
 3. **Only then, our own thirteen songs, once,** forecasts first, as on the 23rd.
-4. **Then the real test, which is yours:** have the engine write two versions of a song, one by the old engine and one steered by the one aim, and you say which is better without knowing which is which. That is the only judge the project has ever trusted.
+4. **Then the real test, which is yours, in a form you choose:** your own judgement of songs the engine writes, old way against new, is the only judge the project has ever trusted. It must wait until the system has an aim that does not have the blind spot in section 0 (the present measure would steer the engine away from songs with returns), and it will not ask you to judge from audio we render.
 5. **In parallel, one window on each named gap:** harmony; the budget's size; greatness.
 
 ## 8. What I will need from you
