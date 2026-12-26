@@ -86,6 +86,23 @@ Twenty made-up tunes a plan; medians; each part as a share of NEW.
 - **Tell the three plain failures apart by the split:** all left (nothing returns), all spared (a loop), and spared late with nothing new (a second half that only returns).
 - **Which mix of the three is best is not settled here.** The reading of 26 Dec reports the understood part late (V) and whole (beside V) on every song, and total cost with them. The split is how I will read what it finds.
 
+## 6a. Added 26 Dec: the same split with a line underneath
+
+With a line of held notes under the tune (the cheapest in all, BUILD_9), the spared part of the tune's price has two sources. (`three_parts_two_voices.py`; the tunes and the plain listener of BUILD_8 to BUILD_10; 60 tunes a plan; medians; a tune's lines are new at 224.0 bits.)
+
+| Plan | Spared by the tune's own earlier lines | Spared by the under-line: on new lines; on returns | Still paid | The under-line costs |
+|---|---|---|---|---|
+| A B C D A B C D | 96.6 (43%) | 20.2; 1.6 (9%) | 107.1 | 9.7 |
+| A B A C A B A D | 91.0 (41%) | 18.2; 6.0 (11%) | 110.6 | 9.2 |
+| A B A B C D C D | 93.6 (42%) | 19.1; 4.4 (10%) | 109.2 | 10.2 |
+| A A B B C C D D | 89.5 (40%) | 18.8; 7.3 (11%) | 109.7 | 10.2 |
+| A B B A C D D C | 88.3 (39%) | 19.0; 7.9 (12%) | 110.1 | 10.4 |
+| A B C D D C B A | 86.5 (39%) | 19.1; 9.2 (13%) | 110.8 | 11.1 |
+
+- **The tune's own lines spare about two-fifths of its price; a line underneath spares about a tenth more,** and costs 9 to 11 bits itself.
+- **On new lines the under-line spares the same in every plan** (about 19 bits): that is the ratio price, which does not depend on the order of the lines.
+- **On returns it spares more the less the tune's own order spares:** 1.6 bits where the tune's own lines spare most (96.6), 9.2 where they spare least (86.5). The two sources make up for one another.
+
 ## 7. What it says that our present equations cannot say
 
 Our present equations give a tune one number for its going away and its homecoming together. They cannot say that a homecoming is paid for where the tune first went away, nor separate what a return spares from what a new thing teaches. Effort in their sense is the first hearing's cost alone; Q and fade have no part in this split.

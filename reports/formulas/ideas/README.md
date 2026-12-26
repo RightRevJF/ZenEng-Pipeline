@@ -93,3 +93,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `BUILD_11_three_parts_of_a_line.md` and `three_parts.py` (26 Dec): every line's price to a newcomer splits exactly into spared (by the song's earlier lines) + understood (paid once) + left (paid every time). Twelve plans of made-up tunes. It shows exactly where the wrapper's verdict sits: it is the understood part of the second half, and a return is spared, not understood. Changes nothing gated.
 
 `ONE_PAGE_what_was_counted.md` (26 Dec): the two sections of ONE_PAGE.md that had grown ("Made exact by counting" and "A second voice"), moved here unchanged so that the one page is near a page again.
+
+`three_parts_two_voices.py` and section 6a of BUILD_11 (26 Dec): the split with a line underneath: the tune's own earlier lines spare about 40% of its price; the under-line spares about 10% more (19 bits on new lines by the ratio price in every plan; 1.6 to 9.2 on returns by telling) and costs 9 to 11 bits itself.
