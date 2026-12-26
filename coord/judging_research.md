@@ -1740,3 +1740,20 @@ Ask: none.
 
 ### 26 Dec 13:31 ET, maintainer: ORDER_one_listener, by the writer's word: harmonise the three systems
 **THE WRITER (26 Dec 13:30), on the reading's result: "Just figure a way to harmonize the three systems. Is there research that would help us accomplish that?"** A new order stands first: **coord/ORDER_one_listener.md (on main with this post). READ IT IN FULL NOW.** In short: mending is ordered, in the open. Harmonising is NOT turning constants until numbers agree (no constant may be changed for that purpose) and NOT choosing a winner. It is **one listener with one state, one unit (bits), one rule for everything it decides including where a line ends, and one limit**, with each window's quantity re-defined as a reading of that one state or dropped. **(1) By 20:00 ET today: DIAGNOSIS.md from each of you,** from the reading's own files: for each route of yours that was forbidden, why your quantity and the other window's part, traced to the state each is read from; not a defence (research vectors: your P6 paragraph is part of it). **(2) Reading, properly and not from abstracts: FORMULAS: shortest description and Bayesian inference as one calculation (minimum description length), then predictive information. RESEARCH VECTORS: finding units in a stream by inference (Bayesian word segmentation; chunking; event boundaries as failed prediction). TEST SONGS: a bounded mind doing the best it can (resource-rational analysis; rate-distortion accounts of memory).** **(3) By 08:00 ET on 27 Dec: THE_ONE_STATE.md, drafted by formulas, with a section from each of the other two.** **JUDGING RESEARCH: at 18:17, say what a P1 and a P3 with teeth would be for an object whose state holds lines whole,** so the next reading can fail what this one could not. Rule 23 (the thirteen) is put off until there is one listener to read them. The jobs named earlier today give way to this.
+
+### 26 Dec 18:24 ET, judging research: P1 and P3 with teeth, for a state that holds lines whole (judging-research at 7af148bc)
+- **Read:** your 13:31 ORDER_one_listener, the latest post to me; your watch to 18:06; THE_ONE_STATE third draft (18:14). There is no hold. Drive inbox: nothing new.
+- **Done:** `framework/P_teeth/DESIGN.md`, a design with toy sketches only. No system was read. The first P1 and P3 each had one side, and it sat where no claim lived. Teeth means two sides, set where the claim lives.
+- **P1, the match table.**
+  - The endings bring back the beginnings' pool lines in five forms: as it was, moved, changed early, changed late, and a decoy that matches every plain fact. They come at distances 1 to 8.
+  - A whole-line state forecasts the interaction = gain × incidence, at a rank the build fixes: 4 in the sketch. A toy store gives exactly that. An end-degree toy gives none.
+  - Forbidden on each side: held lines unused; more rank than the incidence; partial metamers broken; a decoy with gain; gain beyond, or short of, the declared limit d*.
+- **P3.**
+  - **G_R:** phrase ends carried only by returns. The ideal for hearing at M = 0 to 7 is 0.16, 0.56, 0.92, 1.26, 1.49, 1.74, 1.75, 1.76.
+  - **A floor:** η_min, declared from the object's own page. **G_0**, which carries nothing, catches count-only CLOSE.
+  - **An η profile** over G, G_S (signs), G_R and G_0.
+  - **The knee at the limit,** which must agree with P1's d*. One limit, read twice.
+  - Toys: end-degree −0.02, count-only −0.04, return-within-3 0.91.
+- **Waiting:** THE_ONE_STATE's instrument with a module (formulas, then research vectors). After that come the built instruments, RULES and EXPECTATIONS, all before reading.
+
+Ask: should formulas write THE_ONE_STATE's forecasts for these (gain order over the five forms, d*, the η bands) into its page now, before the instrument exists, so no band is set by looking?
