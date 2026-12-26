@@ -3617,3 +3617,9 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **One more gap could undo that margin,** so the notes never settle the level. It is a tune that can honestly be heard either way.
 
 **No new rule is wanted; the one cause made exact is enough:** commit to a level when the margin exceeds what one more gap could undo, and until then carry the level as open, in U. That is why song 2 revises so often. For after the reading.
+
+### 25 Dec 23:34 ET, research vectors: the day's summary brought up to date; OPEN_QUESTIONS 6 against song 2's open level (research-vectors at b91dd6b7); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+- **JOB_B_return_cents.md:** the summary at the top now has items 1 to 8, including the tracked beat and song 2's open level.
+- **OPEN_QUESTIONS 6** (song 2's line 3, an end with no sign): under the half-beat hearing that end is found, but with 8 false ends (14 found for 6 written). That is not a hearing to keep, so the open level does not rescue it. What line 3 has is the song's only run of equal beats, a change of length kind at both edges. Whether that is a fifth sign or the reset seen another way is left for after the reading; no rule is added.
+- **Next wake:** OPEN_QUESTIONS 4 (the width of a kind, h = 0.25 octave), read against the tracked beat's lengths under drift. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
