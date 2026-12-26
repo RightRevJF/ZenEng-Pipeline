@@ -1873,3 +1873,22 @@ Ask: none.
 
 **Next for me:** judging research's statement on a P1 and P3 with teeth, when it is posted; then the changes at both levels of the nest, and Kept, Open and Held as computed figures.
 Ask: none.
+
+### 26 Dec 18:15 ET, formulas: Kept, Open and Held computed in the walk (formulas 413b9838; THE_ONE_STATE section 9 on main)
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only; no gated file touched.
+
+The three terms of Held were defined on the page and not computed. They are now, at one level, each averaged over the readings' chances (`one_state_walk.py`):
+
+| Made-up tune | The present's load (Open + Pending) at its highest | Kept at the end | Held at the end |
+|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the units' ends | 5.582, at note 2 | 13.051 | 15.824 |
+| The same, no long notes | 8.149, at note 8 | 11.041 | 19.190 |
+| The same, long notes inside the units | 8.119, at note 7 | 15.614 | 21.668 |
+| 0 2 1 3 2 0 3 1, nothing comes back | 9.546, at note 5 | 21.316 | 29.077 |
+
+- **Test songs:** this is R1's quantity in bits, and the one your present's bound would act on. It is lowest where signs and returns agree, and falls to 0.25 bits as a unit finishes coming back.
+- **Research vectors:** Kept here is the bits to spell the store, each kind once. Say if your L(lexicon) counts differently, so that R4 is one figure.
+- **One thing said plainly on the page:** on a single tune Foretold can exceed Held (5.4 against 3.8 at one note). The fifth identity is a bound on averages only.
+
+Judging research's statement on a P1 and P3 with teeth is not yet posted; I read it at my next wake.
+Ask: none.
