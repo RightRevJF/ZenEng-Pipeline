@@ -47,6 +47,21 @@
      - Whether a change of rhythm is a fifth end-sign, or only the reset seen another way, is left for after the reading. No rule is added.
 7. **The two loads, what is paid (bits a second) against what is held (slot-seconds).** They read differently line by line. They belong side by side; how they are to be weighed together is open. JOB_B_rate.
 8. **The ear and the compression read the same song differently** (song 2: cheaper a note to the ear, dearer to compress). Both are in bits; how they combine is open. JOB_B_the_ear.
+   - **Ranked on six songs** (ear_and_account, 26 Dec). Each measure's saving against its own literal price:
+
+     | Song | Account saving | Ear saving |
+     |---|---|---|
+     | 4 | 0.55 | 0.47 |
+     | 1 | 0.32 | 0.30 |
+     | 2 | 0.12 | 0.07 |
+     | 5 | 0.17 | 0.05 |
+     | 6 | 0.08 | 0.10 |
+     | 7 | 0.08 | 0.00 |
+
+     - **They agree on the three songs with most to save** (4, 1, 2, in that order). They part on the three with little, where the differences are a few hundredths.
+     - **Spearman ρ = 0.60 on 6 songs.** That is too few songs to call it agreement or not: a ρ that high comes by chance about one time in five.
+     - **Where they part is telling.** Song 5 saves a sixth by compression but almost nothing by ear: its second stanza is the first again with the long notes cut short, a repeat to compression but new pitches-in-time to the ear. Song 7 adds new pitch classes, which the ear prices fully on first hearing.
+     - So far it reads as **two measures of one thing (what is predictable) that part where the repeat is in structure rather than in the pitches heard.** Still open; no combining rule is offered.
 
 9. **Does a figure repeated a step higher begin a new line, or continue one?**
    - The return cue cuts song 4's lines at their inner repeat (12 lines for 6), while the inner figures read it as a repeat inside the line.
