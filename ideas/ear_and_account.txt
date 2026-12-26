@@ -1,0 +1,8 @@
+song  notes  account bits/note  saving  |  ear bits/note  saving
+   1     22               2.05    0.32  |           2.98    0.30
+   2     27               2.63    0.12  |           3.39    0.07
+   4     42               1.36    0.55  |           1.85    0.47
+   5     24               2.50    0.17  |           3.30    0.05
+   6     17               2.76    0.08  |           2.68    0.10
+   7     16               2.75    0.08  |           2.76    0.00
+rank of savings, account: [5, 3, 6, 4, 1, 2]; ear: [5, 3, 6, 2, 4, 1]; Spearman rho = 0.60 on 6 songs

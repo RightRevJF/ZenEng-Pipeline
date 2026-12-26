@@ -1,0 +1,6 @@
+song 1: 22 notes; median yardstick 0 revisions, 6 long; commonest-kind yardstick 0 revisions, 6 long; the two agree on the whole song: True
+song 2: 27 notes; median yardstick 18 revisions, 5 long; commonest-kind yardstick 0 revisions, 14 long; the two agree on the whole song: False
+song 4: 42 notes; median yardstick 0 revisions, 6 long; commonest-kind yardstick 0 revisions, 6 long; the two agree on the whole song: True
+song 5: 24 notes; median yardstick 0 revisions, 4 long; commonest-kind yardstick 0 revisions, 4 long; the two agree on the whole song: True
+song 6: 17 notes; median yardstick 0 revisions, 4 long; commonest-kind yardstick 0 revisions, 4 long; the two agree on the whole song: True
+song 7: 16 notes; median yardstick 0 revisions, 3 long; commonest-kind yardstick 0 revisions, 3 long; the two agree on the whole song: True

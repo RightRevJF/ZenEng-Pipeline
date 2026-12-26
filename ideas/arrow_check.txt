@@ -1,0 +1,6 @@
+palindrome A A A: reverse equals itself True; arrow 1.000
+palindrome A M A: reverse equals itself True; arrow 1.000
+song 1: arrow on the written cuts 1.52; on the found cuts 1.52
+song 2: arrow on the written cuts 1.81; on the found cuts 1.56
+song 3a: arrow on the written cuts 1.44; on the found cuts 1.44
+song 4: arrow on the written cuts 1.62; on the found cuts 1.62

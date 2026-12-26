@@ -1,0 +1,7 @@
+same ends as the_cut_after at a steady tempo? and ends revised: whole-song beat / beat found in a window / beat tracked (level from all, speed from the window) / tracked, its level from the gaps
+song 1 (8 lines): steady: ok 0 / ok 0 / ok 0 / ok 0; slowing 0.9->1.1: X 18 / ok 0 / X 18 / ok 0; quickening 1.1->0.9: ok 0 / ok 0 / ok 0 / ok 0; swell +-10%: ok 7 / ok 0 / ok 7 / ok 0
+song 2 (5 lines): steady: ok 3 / X  0 / ok 4 / ok28; slowing 0.9->1.1: ok19 / X  1 / ok24 / ok 5; quickening 1.1->0.9: ok22 / X  5 / ok38 / X 11; swell +-10%: ok23 / X  0 / X 26 / ok27
+song 4 (8 lines): steady: ok 2 / ok 2 / ok 2 / ok 2; slowing 0.9->1.1: ok 2 / X  1 / ok 2 / ok 2; quickening 1.1->0.9: ok 2 / X  1 / ok 2 / ok 2; swell +-10%: ok12 / ok 2 / ok12 / ok 2
+song 5 (8 lines): steady: ok 0 / ok 0 / ok 0 / ok 0; slowing 0.9->1.1: ok45 / ok 0 / ok45 / ok 0; quickening 1.1->0.9: X 19 / ok 0 / ok24 / ok 0; swell +-10%: X  0 / ok 0 / ok14 / ok 0
+song 6 (4 lines): steady: ok 0 / ok 0 / ok 0 / ok 0; slowing 0.9->1.1: ok 4 / ok 0 / ok 4 / ok 0; quickening 1.1->0.9: ok 4 / ok 0 / ok 4 / ok 0; swell +-10%: ok 0 / ok 0 / ok 0 / ok 0
+song 7 (4 lines): steady: ok 1 / ok 1 / ok 1 / ok 1; slowing 0.9->1.1: ok 5 / X  0 / ok 5 / ok 1; quickening 1.1->0.9: ok 5 / X  0 / ok 5 / ok 1; swell +-10%: ok 5 / ok 1 / ok 5 / ok 1

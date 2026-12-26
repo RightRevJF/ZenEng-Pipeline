@@ -1,0 +1,4 @@
+song 1: by cue H 27.0 slot-s, U 1.0 s | by learned chance H 33.0 slot-s, U 6.5 s; lines held on [3, 4]
+song 2: by cue H 22.0 slot-s, U 0.0 s | by learned chance H 28.0 slot-s, U 5.5 s; lines held on [2, 3]
+song 4: by cue H 44.0 slot-s, U 0.0 s | by learned chance H 48.0 slot-s, U 3.5 s; lines held on [2]
+song 5: by cue H 30.0 slot-s, U 2.0 s | by learned chance H 32.0 slot-s, U 4.0 s; lines held on [5]

@@ -1,0 +1,22 @@
+clean (sung within +-12 cents, seed 1): lines found - steps (whole-tune) / cents / snapped
+song 1: 8 / 8 / 8
+song 2: 5 / 5 / 5
+song 4: 12 / 8 / 8
+song 5: 8 / 8 / 8
+song 6: 4 / 4 / 4
+song 7: 4 / 4 / 4
+
+singings agreeing with the clean ends, of 10 each: cents / steps / snapped
+song     +- 0c       +-12c       +-20c       +-30c       +-40c       +-50c   
+1      10/10/10    10/10/10    10/10/10    10/10/10    10/10/10    10/10/10  
+2      10/10/10    10/10/10    10/10/10    10/10/10    10/10/10    10/10/10  
+4      10/10/10    10/10/10     9/10/6      3/10/3      2/ 8/3      2/ 3/0   
+5      10/10/10    10/10/10    10/10/10    10/10/10    10/10/10    10/10/10  
+6      10/10/10    10/10/10    10/10/10    10/10/10    10/10/10    10/ 9/10  
+7      10/10/10    10/10/10     8/10/8      7/10/7      4/ 9/5      3/ 7/3   
+
+variant: classes as running means; a new class only beyond R cents (one-way still). Agreeing of 10:
+  R 20, song 4: +-0c 10  +-12c 10  +-20c  9  +-30c  4  +-40c  2  +-50c  0
+  R 20, song 7: +-0c 10  +-12c 10  +-20c 10  +-30c  7  +-40c  4  +-50c  2
+  R 50, song 4: +-0c 10  +-12c 10  +-20c  9  +-30c  7  +-40c  5  +-50c  1
+  R 50, song 7: +-0c 10  +-12c 10  +-20c 10  +-30c 10  +-40c  8  +-50c  4

@@ -1,0 +1,8 @@
+same ends as the steady-tempo cut? and ends revised: tracked beat, level from gaps / the same with an open level read both ways
+song 1: steady: ok 0 / ok 0 (open 0/23); slowing: ok 0 / ok 0 (open 0/23); quickening: ok 0 / ok 0 (open 0/23); swell: ok 0 / ok 0 (open 0/23)
+song 2: steady: ok28 / ok17 (open 15/28); slowing: ok 5 / ok 4 (open 12/28); quickening: X 11 / ok 5 (open 13/28); swell: ok27 / ok17 (open 11/28)
+song 4: steady: ok 2 / ok 2 (open 0/43); slowing: ok 2 / ok 2 (open 0/43); quickening: ok 2 / ok 2 (open 0/43); swell: ok 2 / ok 2 (open 0/43)
+song 5: steady: ok 0 / ok 0 (open 0/25); slowing: ok 0 / ok 0 (open 0/25); quickening: ok 0 / ok 0 (open 0/25); swell: ok 0 / ok 0 (open 0/25)
+song 6: steady: ok 0 / ok 0 (open 0/18); slowing: ok 0 / ok 0 (open 0/18); quickening: ok 0 / ok 0 (open 0/18); swell: ok 0 / ok 0 (open 0/18)
+song 7: steady: ok 1 / ok 1 (open 0/17); slowing: ok 1 / ok 1 (open 0/17); quickening: ok 1 / ok 1 (open 0/17); swell: ok 1 / ok 1 (open 0/17)
+right of 24: tracked 23, with the open level 24

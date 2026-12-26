@@ -1,0 +1,6 @@
+song 1: whole-tune frame 8 lines; one-way frame 8; intervals in cents 8 (long, silence), the same as the whole-tune frame
+song 2: whole-tune frame 5 lines; one-way frame 5; intervals in cents 5 (long), the same as the whole-tune frame
+song 4: whole-tune frame 12 lines; one-way frame 12; intervals in cents 8 (long, return), DIFFERS from the whole-tune frame
+song 5: whole-tune frame 8 lines; one-way frame 8; intervals in cents 8 (long, silence), the same as the whole-tune frame
+song 6: whole-tune frame 4 lines; one-way frame 4; intervals in cents 4 (long), the same as the whole-tune frame
+song 7: whole-tune frame 4 lines; one-way frame 3; intervals in cents 4 (long, return), the same as the whole-tune frame

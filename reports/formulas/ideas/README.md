@@ -1,0 +1,97 @@
+# The formulas window's idea pages, as one system (reading days, 23 to 26 Dec 2026)
+
+Field: things that cannot be undone. Ten pages. They are meant to be read as one account, in this order.
+
+| Read | Page | What it is in the system | In a sentence |
+|---|---|---|---|
+| 1 | `IDEA_nothing_in_vain.md` | **the cause** | A listener's memory is paid for; a song is worth what that memory foretells, and well made when nothing is held in vain |
+| 2 | `IDEA_one_ledger.md` | **the account** | Paid = news + learned; what is learned adds up to what is foretold; what is held is at least what is foretold |
+| 3 | `IDEA_the_ratchet.md` | **the mechanism** | Loose time takes in, a catch lets go, and lopsided resting places on a clock turn directionless news into motion one way |
+| 4 | `IDEA_records.md` | first stroke: taking in | A listener is moved only when a song goes beyond the most it has yet done |
+| 5 | `IDEA_the_turning.md` | second stroke: turning to account | One voice's news becomes another's foresight; the pair goes round one way |
+| 6 | `IDEA_forgetting.md` | third stroke: letting go | Many ways of arriving become one state; a song is small forwards and large backwards |
+| 7 | `IDEA_the_nest.md` | **the shape in time** | What was opened last must be closed first; sizes are forced, not told |
+| 8 | `IDEA_the_clean_ending.md` | **the end** | Only what is still held another way can be put down for nothing; an ending teaches and lightens at once |
+| 9 | `IDEA_as_long_as_you_stayed.md` | **the law of time** | What is not closed clears only with time, in proportion to how long it lasted; no constant |
+| 10 | `IDEA_depth.md` | **the listener's time** | Order that takes work to find; what a quick listener misses and a patient one finds; depth cannot be made quickly |
+
+Every page has its own section "Why it must be so". The common cause, in one line: **the listener is finite, in memory and in time, hears in one direction, and is changed by what it hears in ways that cannot be undone within the hearing.**
+
+Nothing here has been built, run on a song, or attacked. By the order, none of that happens before 08:00 ET on 27 Dec.
+
+## The build (rule 13, Job B; 24 Dec)
+
+`BUILD_the_ledger.md`, with `plain_listener_check.py` beside it. The four totals (paid, learned, foretold, held) as formulas with units, the nest and the clean ending as conditions on them, and one made-up song of eight lines worked by hand, bar by bar. It adds no idea; it makes the account of pages 1, 2, 7 and 8 computable, and says in its last sections what of pages 3 to 6, 9 and 10 it does not hold yet. A build on paper: made-up tunes only, nothing tested, nothing attacked.
+
+## The third field (rule 16): pitch itself
+
+| Page | What it adds to the one system |
+|---|---|
+| `IDEA_the_place.md` | A frame must be found from the notes; its symmetries are exactly what can never be learned; as even as can be without being even |
+| `IDEA_one_relation_repeated.md` | A frame made of one relation is the cheapest to hold and to find; three step sizes at most, two at counts fixed by arithmetic; moving it by one link changes one note |
+| `IDEA_where_it_rests.md` | The frame favours no note; the rest is the place a song keeps sounding when little is left open; taught by endings, never by beginnings |
+
+`IDEA_the_rate.md` (25 Dec, posted because it changes ONE_PAGE): a budget in bits a second ties a tune's tempo to what its notes cost; speech keeps such a rate by trading matter against speed.
+
+## The one page (rules 17 and 18; 24 Dec)
+
+`ONE_PAGE.md`: the system in ten lines, what it derives, what it must be told, every quantity worked on the same eight made-up lines, the one thing it most lacks, and the writer's question answered in one paragraph. From now a new idea page is posted only if it changes that page.
+
+## The deepening (rule 17; 24 Dec)
+
+`BUILD_2_what_the_conditions_buy.md`, with `second_song_search.py` beside it: four exact facts about the quantities, counted over more than fifteen thousand made-up tunes; a second made-up song chosen by the quantities and worked by hand; the two songs side by side; and what each quantity would have the engine do when it writes.
+
+`BUILD_3_the_bar_found.md`, with `bar_found_check.py`: the bar is taken away and found again as the carving that costs least (under 5 bits, within four bars, on every made-up tune tried). `understood_check.py` is the count for BUILD_2's fact 5.
+
+`BUILD_4_what_the_order_is_worth.md`, with `order_worth_check.py`: a tune read beside its own bars in random order. Zero for a loop, zero on the average for a random order, +9 to +21 bits for the designed tunes; with what is understood late it gives two distances (from disorder, from the loop) that pull against each other.
+
+`budget_frontier_check.py` is the count for BUILD_4's section 4c (one aim under one budget). BUILD_4's section 4b works a third song, found by the readings.
+
+`SHARED_one_tune_two_accounts.md`, with `shared_reading_check.py` (25 Dec): test songs' made-up tunes and two of mine read by the plain listener on test songs' code scale, at their request. `room_check.py` reads the same tunes with rooms of 2, 3, 4 and 6 kinds (BUILD_4, section 4c).
+
+`BUILD_5_likeness_in_part.md` (25 Dec): a new bar is paid for the cheapest way it can be said, raw or as a known bar with a few notes changed. Behind a switch (`PART`) in `plain_listener_check.py`, off by default so every earlier figure stands; counted in the last part of `shared_reading_check.py`.
+
+## The instrument (25 Dec)
+
+`read_a_tune.py`: one command that takes every reading of the system from one made-up tune (the bar found, the ledger, what is held, the nest, the rest, the two distances, the budget, and the readings not rested on).
+
+    python3 read_a_tune.py "1243 4312 1243 4312 3421 2134 1243 4312 3421 2134 3421 2134 1243 4312 1243 1243"
+    python3 read_a_tune.py "abcd abce fgfg fgfh abcd abci fgfg fgfd" --range 26 --part --family
+
+It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tunes; it is not to be pointed at a song until the order of 27 Dec says so. Equal notes only: it does not yet read lengths or rests.
+
+`long_tunes_check.py` (25 Dec): tunes of 32 bars, for BUILD_4's section 4c (the mark goes with length; no built tune is free of crossings).
+
+`read_lines.py` and `JOIN_lines_and_lengths.md` (25 Dec): the instrument for tunes with lengths and silences whose line ends are given; the same figure moved along the scale as a fifth change (`--moves`); where a tune stops is judged against the rest taught before its last note. On research vectors' three made-up songs the two systems then agree on the rest. Runs: `lines_join_check.sh`.
+
+`OPEN_QUESTIONS.md` (25 Dec): sixteen things not settled, each with the page that works it, for the 27th. BUILD_4's section 4d prices a crossing and adds the reading *misled*.
+
+`BUILD_6_two_voices.md` and `two_voices.py` (25 Dec, by the writer's word: harmony): a second voice in the ledger. What a note under the tune costs (a tied voice adds 2.57 to 11.68 bits; a ground 16.71; an unrelated voice 37.18), what each voice foretells of the other and who leads (the turning, in bits), and what one room can hold (a tune and a tied voice, or a tune and a loop). Made-up two-voice tunes; no table of chords.
+
+`wrapper_formulas.py` and `CONSTANTS_formulas.json` (25 Dec): my wrapper to judging research's interface for the 27th (branch judging-research, studies/judging_research/framework/P_join_interface/INTERFACE.md). Its docstring is the declaration: V is *understood late*, higher is better, no budget used; line ends told; silences not heard; pitch a place in the tune's own frame; STATE, CLOSE (by the count alone), MEMORY_LINES 16; routes R2 Paid, R3 Learned, R4 Held, R5 the rest; no sum claimed, no one way claimed; the room of four not declared the same four as the others'. It passed their gate (`conform.py`, on that gate's own twelve made-up songs; no instrument read): `studies/judging_research/framework/P_proof_instruments/CONFORMS_formulas.txt`, with a copy of the constants beside it as the gate requires. It was run on no instrument. No EXPECTATIONS file is written.
+
+**Corrected 25 Dec:** with `--moves`, a move out of the tune's span is no longer a thing the listener knows nor the name of a kind (`plain_listener_check.JUNK`). Readings without moves are unchanged; JOIN_lines_and_lengths.md carries the corrected figures.
+
+`IDEA_two_as_one.md` and `two_as_one.py` (25 Dec, harmony, second step): two notes sounding at once are held as one repeating pattern (log₂ a + log₂ b) or as two (a place), whichever is cheaper; the same for two rhythms at once; the cheapest held note under a bar falls out of the count. Source: Stolzenburg 2015 (most of it, through the fetch tool). No table of chords or intervals.
+
+`studies/judging_research/framework/P_proof_instruments/EXPECTATIONS_formulas.md` (25 Dec, final under rule 20): my expectations for the reading of 26 Dec 08:00 ET. Every blank filled; pair forecasts from the labels alone; further forecasts from my own made-up songs. It says plainly what V rewards and does not: near nothing for a song with no returns, for a loop, and for a song whose second half only returns to its first; large only when new lines are brought and repeated late.
+
+`BUILD_7_the_note_underneath.md` and `held_note_under.py` (25 Dec, harmony, third step): which single note held under a whole tune makes it cheapest, counted on 630 made-up tunes. It is the tune's rest in 127, 162 and 140 of 210 (chance 30), and the most-sounded place more often still; it saves about a fifth of the price of new lines. No table of chords.
+
+`BUILD_8_the_line_underneath.md` and `bass_line_count.py` (25 Dec, harmony, fourth step): a line of held notes under a tune, both voices paid for in the one ledger. On 120 made-up tunes the cheapest under-line in all is one note held (40), two notes turn about (46), another two-note line (33) or three notes (1); the best note for each line alone costs more than it saves. No table of chords.
+
+**25 Dec, evening:** `wrapper_formulas.py` now also hands `BESIDE = {"understood": …}` (understood over the whole song, beside V, no verdict), at judging research's invitation of 18:27. Gated again: sha256 d63fffb1f6fb…. EXPECTATIONS_formulas.md says what changed and adds the one forecast for it. Judging research ruled that my CLOSE stands as gated.
+
+`BUILD_9_what_the_under_line_tells.md` and `under_line_votes.py` (25 Dec, harmony, fifth step): the under-line as a second voice whose pairs vote (which line came over which held note). On the 120 tunes of BUILD_8 the votes are worth a median 5.3 bits; the cheapest under-line is two notes turn about in 119; it is heard first in all 120. No table of chords.
+
+`BUILD_10_the_under_line_and_the_plan.md` and `under_line_plans.py` (25 Dec, harmony, sixth step): BUILD_9 under six plans of lines, 60 made-up tunes each. Two notes in most tunes of every plan; the under-line heard first in 53 to 60 of 60; its telling worth 0.47 to 6.86 bits, most where the tune's own order leaves its returns unforetold.
+
+`HARMONY_in_one_page.md` (25 Dec, late): the six steps of harmony gathered on one page: what a note under the tune costs, what each voice foretells of the other, what the listener holds when two things sound at once, seven things it would have the engine do, and what is not in it. `held_note_more.py` and section 6a of BUILD_7: the held note counted by how long each pair sounds (it then leans to the long notes, where by note it leans to the line ends) and at three distances below the tune (the nearer, the more it saves).
+
+`IDEA_many_as_one.md` and `three_at_once.py` (26 Dec, harmony, seventh step): three or more notes at once are held apart, linked by their cheapest chain of pairs, or as one pattern, whichever is least. Linking nearly always wins. Counted on every set of three among twelve equal steps, on four at once, and on two notes held under the tunes of BUILD_7 (63 bits saved against 36 for one; best two links apart).
+
+`BUILD_11_three_parts_of_a_line.md` and `three_parts.py` (26 Dec): every line's price to a newcomer splits exactly into spared (by the song's earlier lines) + understood (paid once) + left (paid every time). Twelve plans of made-up tunes. It shows exactly where the wrapper's verdict sits: it is the understood part of the second half, and a return is spared, not understood. Changes nothing gated.
+
+`ONE_PAGE_what_was_counted.md` (26 Dec): the two sections of ONE_PAGE.md that had grown ("Made exact by counting" and "A second voice"), moved here unchanged so that the one page is near a page again.
+
+`three_parts_two_voices.py` and section 6a of BUILD_11 (26 Dec): the split with a line underneath: the tune's own earlier lines spare about 40% of its price; the under-line spares about 10% more (19 bits on new lines by the ratio price in every plan; 1.6 to 9.2 on returns by telling) and costs 9 to 11 bits itself.

@@ -1,0 +1,14 @@
+######## song 1 in a major frame: 7 classes found, steps between them [108, 192, 192, 107, 200, 202, 198] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.7, 6.2, 6.2, 6.2], mean 6.61; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## song 2 in a major frame: 7 classes found, steps between them [108, 200, 192, 98, 198, 214, 190] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [7.7, 6.2, 6.2, 7.9, 6.2, 5.8, 6.2], mean 6.59; nearest interval to a fifth in the frame: 702 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## song 1 in seven equal steps: 7 classes found, steps between them [164, 163, 178, 172, 174, 170, 180] cents; the steps recovered exactly: True
+   ear cost of each adjacent step (bits): [6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5], mean 6.49; nearest interval to a fifth in the frame: 695 cents, 2.6 bits
+   -> songs 1/2 can be read from cents with no scale told: the found steps equal the written ones
+######## the ear on each found frame
+   song 1, major frame: rest = step 2; last note step 1; mean ear cost a note against the rest 4.54 bits
+   song 2, major frame: rest = step 1; last note step 1; mean ear cost a note against the rest 4.20 bits
+   song 1, seven equal steps: rest = step 2; last note step 1; mean ear cost a note against the rest 4.80 bits
+   song 2, seven equal steps: rest = step 1; last note step 1; mean ear cost a note against the rest 5.09 bits

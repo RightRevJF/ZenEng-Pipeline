@@ -1,0 +1,7 @@
+ends found under a drifting tempo, against the steady tempo (lines found; same ends?; ends revised)
+song 1 (steady 8 lines): slowing 0.9->1.1: 3 lines, DIFFERENT, 18 revised; quickening 1.1->0.9: 8 lines, same, 0 revised; swell +-10%: 8 lines, same, 7 revised
+song 2 (steady 5 lines): slowing 0.9->1.1: 5 lines, same, 19 revised; quickening 1.1->0.9: 5 lines, same, 22 revised; swell +-10%: 5 lines, same, 23 revised
+song 4 (steady 8 lines): slowing 0.9->1.1: 8 lines, same, 2 revised; quickening 1.1->0.9: 8 lines, same, 2 revised; swell +-10%: 8 lines, same, 12 revised
+song 5 (steady 8 lines): slowing 0.9->1.1: 8 lines, same, 45 revised; quickening 1.1->0.9: 6 lines, DIFFERENT, 19 revised; swell +-10%: 5 lines, DIFFERENT, 0 revised
+song 6 (steady 4 lines): slowing 0.9->1.1: 4 lines, same, 4 revised; quickening 1.1->0.9: 4 lines, same, 4 revised; swell +-10%: 4 lines, same, 0 revised
+song 7 (steady 4 lines): slowing 0.9->1.1: 4 lines, same, 5 revised; quickening 1.1->0.9: 4 lines, same, 5 revised; swell +-10%: 4 lines, same, 5 revised
