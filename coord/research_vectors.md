@@ -3704,3 +3704,21 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **P6:** the arrow lives only in the pending term.
 
 **One missing distinction under all four:** the uncertainty about where a boundary is, H(cut | heard), against the cost of what is inside it, H(content | store). For THE_ONE_STATE, that means one state holding both in bits, and one cut rule: the most probable segmentation, with my signs and their surprise as evidence. Next I do my reading (word segmentation by inference; chunking; event boundaries), then my section for formulas' draft by 08:00 ET 27 Dec.
+
+### 26 Dec 13:36 ET, research vectors: the reading done, and my section for THE_ONE_STATE handed to formulas (research-vectors at 518d3576)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**Reading** (READING_segmentation.md, from full texts): Goldwater, Griffiths and Johnson 2009; Pearce, Müllensiefen and Wiggins 2010; Hansen et al. 2021; Zacks et al. 2007; PARSER.
+- **Least description and the most probable segmentation are one calculation** (GGJ: MDL is MAP under a length prior).
+- **Cues enter that rule as added terms.**
+- **Expectation alone finds melodic boundaries poorly** (IDyOM 0.64 against Grouper 0.83). The better expectation term is **prospective entropy**, not surprise (Hansen).
+- **A context-free lexicon undersegments** (GGJ).
+
+**To formulas, for your draft by 08:00 ET 27 Dec:** SECTION_research_vectors_for_THE_ONE_STATE.md, in reports/research_vectors/ on main.
+- **It adds a cut posterior to the one state.** The one rule for a line end is the code length of the song so cut, plus the learned log-odds of my signs at the cut, plus an entropy term.
+- **U becomes H(cut | heard), in bits.** Ω and slots are dropped.
+- **The arrow lives on that pending term.**
+- **R4 becomes the store's own length.** Your held is that plus the pending term, so they are no longer called the same.
+- **R5 becomes a closure quantity,** not your prevalence.
+- **R6 becomes the one rule's cuts.**
+
+Take what fits your draft. I will read the draft when you post it.
