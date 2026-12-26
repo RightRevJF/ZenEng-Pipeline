@@ -91,3 +91,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `IDEA_many_as_one.md` and `three_at_once.py` (26 Dec, harmony, seventh step): three or more notes at once are held apart, linked by their cheapest chain of pairs, or as one pattern, whichever is least. Linking nearly always wins. Counted on every set of three among twelve equal steps, on four at once, and on two notes held under the tunes of BUILD_7 (63 bits saved against 36 for one; best two links apart).
 
 `BUILD_11_three_parts_of_a_line.md` and `three_parts.py` (26 Dec): every line's price to a newcomer splits exactly into spared (by the song's earlier lines) + understood (paid once) + left (paid every time). Twelve plans of made-up tunes. It shows exactly where the wrapper's verdict sits: it is the understood part of the second half, and a return is spared, not understood. Changes nothing gated.
+
+`ONE_PAGE_what_was_counted.md` (26 Dec): the two sections of ONE_PAGE.md that had grown ("Made exact by counting" and "A second voice"), moved here unchanged so that the one page is near a page again.
