@@ -65,5 +65,6 @@
    - The return and the pitch classes are untouched by the drift.
    - find_beat is in the wrappers too. If it shows at the reading, it is reported under rule 22, not mended before.
    - **Tried** (the_beat_window): a beat found afresh over 8 notes wobbles in level and loses returns, 16 of 24. **The beat tracked, its level from whether each gap between onsets is a whole number of beats and its speed from the last 8 notes, with rests as kinds,** is right on 23 of 24: songs 1 and 5 are mended under every drift. Song 2, with three length kinds, still fails under quickening, and its revisions run high. N = 8 is a reading.
+   - **Song 2 by hand:** its level is a near tie for the whole song (beat 0.48 against half beat 0.45 at the end), and one more gap could undo the margin. So the notes never settle it, and the honest reading is an open level carried in U, not a forced choice. The commit rule is the one cause made exact: commit when the margin exceeds what one more gap could undo. For after the reading: read long by both levels while open.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.

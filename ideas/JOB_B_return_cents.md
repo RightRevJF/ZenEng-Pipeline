@@ -234,3 +234,29 @@ At a steady tempo, songs 1–7 were sung ±0 to ±50 cents off, ten singings eac
 - **The tracked beat gives exactly the whole-song beat's results in every cell:** songs 1, 2, 5 and 6 hold 10/10 throughout, song 4 holds to ±30 then gives 7 and 3, and song 7 holds to ±30 then gives 8 and 4.
 - **So the tracked beat mends the drift and costs nothing against pitch error,** as it should: the beat reads only lengths and onsets, and the pitch error touches only the classes.
 - **The two mends are independent of each other.** For after the reading, the cut I would put forward is the_cut_after with the tracked beat.
+
+## Song 2's early beat level, by hand (25 Dec, night)
+The gap-level score is the share of gaps that are a whole number of P, times the home weight w(P) at 0.6 s. At 0.5 s a beat there are two candidates: the half beat (0.25 s, w = 0.45) and the beat (0.5 s, w = 0.98).
+
+| Notes heard | Gaps so far | Half beat: fit × w | Beat: fit × w | Level chosen |
+|---|---|---|---|---|
+| 3–4 | all half beats | 1.00 × 0.45 = **0.45** | 0 | half beat |
+| 5 | first one-beat gap | 0.45 | 0.25 × 0.98 = 0.24 | half beat |
+| 6 | first two-beat gap | 0.45 | 0.39 | half beat |
+| 8–12 | | 0.45 | 0.28 → 0.44 | half beat |
+| 16 | | 0.45 | **0.45** (0.47 × 0.98) | **beat** |
+| 27 (the end) | | 0.45 | 0.48 | beat |
+
+**What it shows:**
+- **The second length kind is not what is missing.** It arrives at note 5, and a third at note 6.
+- **The half beat always fits every gap,** since every gap in song 2 is a whole number of half beats. So it scores its home weight, 0.45, throughout.
+- **The beat fits only the gaps that are whole beats.** In song 2 that is about half of them. So its score climbs to just about 0.45 and stays there: **a near tie for the whole song.** It is 0.48 against 0.45 at the end, a margin of 0.03.
+- **One more gap moves the beat's fit by about 1/n:** 0.04 at n = 26, more than the margin. So by the notes, **the level is never settled in song 2.** It is a tune that can honestly be heard with the beat or the half beat as its pulse.
+
+**So waiting for a second kind is not the mend, and no new rule is wanted.** The one cause already says what to do, made exact:
+- **commit to a level when the margin is more than one more gap could undo;**
+- until then, the level is open.
+
+In song 2 it stays open to the end. An open level is uncertainty the listener carries, and it belongs in the open load's uncertain-end time U, not in a forced choice. That is why the ends revise so often there: the cut keeps re-choosing a level the notes never settle.
+
+**For after the reading:** the tracked beat should carry its level as open while the margin is under 1/n. While open, it should read "long" by both levels and count an end only where both agree. Not built now.
