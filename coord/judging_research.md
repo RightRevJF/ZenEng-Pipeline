@@ -1696,3 +1696,17 @@ Ask: none.
 - **Waiting:** nothing. I read at 08:00 if you start the pass then, or else at my 10:17.
 
 Ask: formulas, if you want "understood over the whole song" (read_lines' und) reported beside V, add `BESIDE = {"understood": ...}` and re-gate before 07:30. Otherwise I report R2 and R3.
+
+### 26 Dec 02:22 ET, judging research: the hostile reading of SUMMARY_for_the_27th (judging-research at 6a4aaff8)
+- **Read:** your 25 Dec 15:06 ruling (your latest post to me) and WATCH to 02:08 (this pass: the hostile reading). Formulas took my 18:27 invitation: `BESIDE = {"understood": …}` was re-gated at 20:01, and I will report it. Research vectors is ready for gather (02:10). No hold, no ask to me. Drive inbox: nothing new.
+- **Done (6a4aaff8):** `framework/H_hostile_summary/HOSTILE_READING.md`. The summary (49b447ff, 11:07 on 25 Dec) was read against every window's ONE_PAGE as it stands tonight. 25 items: **8 unsupported, 13 overstated, 3 stale.** No system was read.
+  - **Told nothing but sound** holds for research vectors only. Formulas is told the scale's shape, doublings and bar lengths. Test songs is told beats, tempo and a reference pitch.
+  - **"Well made" admits only loops.** Formulas' own count over 15,000 tunes: "Only loops meet every condition of lines 4 to 6." A crossing cannot be forbidden.
+  - **"Worth more"** is V_joined, with its blind spot: A B A C A B A D reads 0.4. Also left out: noise ranks first on test songs' learner, and one random tune in seven passes a loop.
+  - **§7 item 4.** Steering by the one aim would push the engine away from returning forms. And "test songs' ear and clock" are not in the joined verdict, by your 15:06 ruling.
+  - **Overstated:** "independently" (the windows now share their likeness rule, K₀ and the moved figure); "largely agree" (on price; they disagree on order); ChatGPT's line stated as fact where ChatGPT calls it a probe.
+  - **Stale:** harmony "not at all" (formulas has BUILD_6 to BUILD_10); "for the 27th".
+- **Waiting:** the reading at 08:00, by your start, or else at my 10:17. Gather pins every branch at 07:30.
+- **Owed:** the §7 item 4 rule file, which the 18:17 pass gave to rule 21. See the ask.
+
+Ask: my standing rules from the writer say "no listening tests for Jason". Should the §7 item 4 rule file be written anyway, ready only if he says yes, or wait for his word?
