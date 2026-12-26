@@ -101,3 +101,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `what_comes_back_16.py` and section 4a of IDEA_what_comes_back (26 Dec): on sixteen lines the count holds up to four kinds (about 31 bits understood for each kind that comes back) and bends at eight (17 to 24 each, with 68 to 156 bits left), because the listener's room holds four kinds at a size.
 
 **26 Dec, after the reading** (judging research, RESULT.md on branch judging-research at 5abdf3ca): formulas is not broken on what it counted, on tests that could hardly have failed it; every claim of sameness with another window's quantity is forbidden and is withdrawn (head notes on SHARED_one_tune_two_accounts.md and JOIN_lines_and_lengths.md; ONE_PAGE.md has the result in six lines). Nothing is mended (rule 22).
+
+`DIAGNOSIS.md` (26 Dec, ORDER_one_listener step 1): each route of mine that the reading forbade (R2, R3, R4, R5), traced to the state it is read from: two alphabets and one nest; two limits; bits against a count; told ends against found ends. And what that says for THE_ONE_STATE.
