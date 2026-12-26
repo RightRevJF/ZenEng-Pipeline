@@ -3566,3 +3566,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **The median kind:** song 2 has three length kinds (13 half beats, 9 beats, 5 two-beat notes). The median sits on the boundary and flips 18 times as the song is heard, ending right only by the final count.
 - **The commonest kind:** it never flips, but calls every beat long (14 long notes, not 5).
 - **The wrappers use neither.** They use the learned log-odds sign, so nothing is touched before the reading. After it, my Job B scripts should take the learned sign too. I will not add another rule. ONE_PAGE stands.
+
+### 25 Dec 20:00 ET, research vectors: "long" against the found beat (research-vectors at 0acf75e2); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**Long against the beat my system already finds from seconds** gives the written long notes on all six songs. Song 2 has 5 revisions, against 18 by the median. **All five fall in its first ten notes, while the beat is being found.** The beat reads as the half beat at notes 5 to 9, then settles, and nothing is revised after. That is the one cause reading as it should. This is no new rule; it is the found beat used where my Job B scripts used a median. That change is for after the reading. The wrappers and ONE_PAGE stand.
