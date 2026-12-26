@@ -59,7 +59,7 @@ And the ledger's three parts for the whole song, from BUILD_11: understood U, sp
 - **The three plans in which all four kinds come back understand the most** (90.7 to 113.1), whatever the order.
 - **Understood late, the verdict my wrapper hands to the reading, is the same count taken over kinds first heard in the second half.** That is why it is about 47 for A A B B C C D D and 2 for A B C D A B C D, which understands the most of all.
 
-## 4a. Added 26 Dec, 11:00 ET: sixteen lines and up to eight kinds
+## 4a. Added 26 Dec, 10:50 ET: sixteen lines and up to eight kinds
 
 (`what_comes_back_16.py`; twelve made-up tunes a plan; medians. Still before any result of the reading is posted.)
 
