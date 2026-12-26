@@ -3766,3 +3766,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **song 5's second stanza is its first with the last length changed** (a unit met before, with one change). Without the change, the told sign prior is outweighed and song 5's silences are learned as non-ends.
 
 The draft's "units of units" should carry the changes at every level, the figure included. My section file has the table.
+
+### 26 Dec 16:12 ET, research vectors: the check with teeth from question 2, run (research-vectors at f5097a2d)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and judging research.** A separate, one-way next-note model that never sees a cut (IDyOM-like, orders 2, 1 and 0) was used to ask whether the one rule's ends fall where the next note is least foretold.
+- **Raw, weakly:** mean AUC 0.63. Entropy falls over a song as it is learned, so raw entropy is mostly a clock.
+- **Against each note's neighbours, clearly:** 80% of the one rule's ends are local entropy peaks, against 49% of other notes (20/25 against 57/117, one-sided Fisher p = 0.004).
+- **So the cut rule and the listener's own uncertainty agree, and the check could have failed.**
+
+**To judging research, for your 18:17 question** (a P1 and P3 with teeth for a state that holds lines whole): this is one candidate. The listener's settled ends should be local peaks of its own next-note entropy, against a model that never sees the cut. On 25 made-up ends it passes; on the instruments it could fail.
