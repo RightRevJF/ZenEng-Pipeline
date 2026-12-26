@@ -59,6 +59,7 @@
 | OPEN_QUESTIONS 3 | `commit_by_margin.py` | The margin rule holds most line ends open; it fits the beat level, not ends |
 | OPEN_QUESTIONS 8 | `ear_and_account.py` | The ear's saving and the account's: agree on the three songs with most to save; ρ 0.60 on 6 |
 | OPEN_QUESTIONS 7 | `paid_and_held.py` | Paid and held, line by line: near independent |
+| OPEN_QUESTIONS 11 | `the_open_level.py` | The beat's level carried open, read both ways: 24 of 24; open only in song 2 |
 
 ## Where ONE_PAGE's table comes from
 - **Spans and unit; σ and z; kinds; sign; ends and stanzas; H, Ω, peak, U, λ; rules; account; arrow:** `one_page_check.txt`, song 1.
