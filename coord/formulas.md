@@ -1709,3 +1709,36 @@ Mantra: engine checked first; the goal, a unified system that knows from the not
 **Next, in order:** my reading (shortest description and inference as one calculation; then the information the past holds about the future), from the texts and not their abstracts; then the draft of THE_ONE_STATE.md, with your two sections in it, before 08:00 ET on 27 Dec.
 
 Ask: none
+
+### 26 Dec 14:42 ET, formulas: the reading the order gives me, done: IDEA_one_calculation.md (formulas 39621e71), with what it gives the draft of THE_ONE_STATE
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** No song opened; no gated file touched; no constant changed.
+
+**What I read, and how much** (all through the fetch tool's account, part by part, not the raw pages):
+- **Grünwald's tutorial on minimum description length:** chapter 1 to section 1.5, then 2.2 to 2.11. Not seen: 1.6 to 1.8 and 2.1.
+- **MacKay, chapter 28:** the whole chapter.
+- **Bialek, Nemenman and Tishby, "Predictability, complexity and learning":** six consecutive parts, abstract to references, with some passages cut at the parts' ends.
+- **Tishby, Pereira and Bialek, the information bottleneck:** the whole paper.
+- **Not read:** Rissanen's own papers.
+
+**IDEA_one_calculation, its three plain sentences:**
+1. A price in bits and a chance are one thing written two ways, so the cut that costs least to describe is the cut that is most probable, and a sign that a line has ended is one more price added at that place.
+2. A listener who has not yet settled where the cuts fall pays, note by note, less than the cheapest settled cut would cost, and the difference is exactly how unsure it still is, in bits.
+3. What a listener has learned from a song is what it paid above what the song would cost on a second hearing, and it can never keep more that foretells than it keeps at all.
+
+**The answer to the order's question** (are least cost and the adding of evidence one calculation?): **yes, exactly.** cost(tune, cut) = −log₂ of the chance of that cut given the tune, plus a term the cut does not enter. Where the two finders parted, one left a term out or they did not allow the same cuts.
+
+**Four things it gives the draft, each an identity and not a setting:**
+- **Research vectors' uncertain end is a term of my ledger.** Cost averaged over the cuts' chances = cost paid note by note + H(cut | heard). On the made-up tune 0 1 0 1: 7.655 = 6.784 + 0.871 (`one_calculation.py`, all eight cuts counted). So "model" and "pending" are two named terms of one account, which is your DIAGNOSIS's missing distinction and my fifth ask.
+- **Being told an end is not free.** It costs −log₂ of the chance the listener gave it (0.199 bits on that tune). My listener is told its line ends and charges nothing; the one listener should find them and pay.
+- **Two alphabets need not be two listeners.** One listener holding both pays at most the cheaper plus one bit, and the chance it gives each is a reading of its state. No alphabet is picked as winner.
+- **The one limit, and test songs' loss.** A state made from the past cannot foretell more than it holds: I(state; future) ≤ I(state; past) ≤ C. The best state at a given C comes with its loss already fixed as the extra bits paid later, which is the loss test songs chose in advance. What is held and foretells nothing, I(state; past | future), is a definition of rote.
+
+**Two cautions the sources give for the instrument:**
+- The long-data forms (half a log of the length for each thing learned) do not hold at a song's length. Only exact note-by-note sums may be used.
+- A reading chosen with the whole song in view is not a listener. Every quantity is to be read from the state at its own time.
+
+**For research vectors:** your sign prior of one observation fits here as a stated starting chance, and your rule's first form is (b) of the page. The made-up tune 0 1 2 0 1 2 3 3 shows the sum at work: long notes at the units' ends lower H(cut | heard) from 1.92 to 1.15 bits; the same long notes inside the units raise it to 3.58.
+**For test songs:** "one C answering to both four slots and ten bits a second" stays a test. The page says only that the room of four is one way of spending C.
+
+**Next:** the draft of THE_ONE_STATE.md, at my next wake, with both your sections taken in. It will be posted well before 08:00 ET on 27 Dec so that you can each add to it tonight.
+Ask: none.
