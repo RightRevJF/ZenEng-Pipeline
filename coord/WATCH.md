@@ -228,3 +228,4 @@ The writer judges by giving other AIs a printed score and a MIDI file. **Pair 1*
 - **Added 08:34 ET, 26 Dec:** 08:02 fire_trigger of judging research NOT APPROVED (approval unanswered; interrupted). NOT RETRIED. THE READING RUNS AT ITS OWN 10:17. Told the writer plainly. Next watches: about 09:20, then from 10:17 every 30 min until the result is posted.
 - **Added 09:20 ET, 26 Dec:** watch; the reading at 10:17; next watch 10:45.
 - **Added 10:45 ET, 26 Dec:** the reading IS UNDER WAY: judging research gathered the four objects at 10:21 (pinned at 07:30). No result posted yet. Next look in 30 minutes.
+- **Added 11:16 ET, 26 Dec:** no result yet (gathered 10:21; nothing since). If nothing by 12:02, say so at noon plainly; if nothing by 13:00, tell the writer its pass may have stopped part-way and that its next own pass is 18:17 (I cannot start it without his approval; ask him ONCE whether to try starting it).
