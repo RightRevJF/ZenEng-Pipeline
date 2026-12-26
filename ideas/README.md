@@ -45,6 +45,20 @@
 | (one command) | `listen.py "<tune>"` (same tune format as formulas' read_lines.py; lines found unless --told) | My side of the summary's step 1; reproduces ONE_PAGE (audited) |
 | JOB_B_one_instrument | `one_instrument.py` (told only sound) | THE ONE INSTRUMENT: my ends handed to formulas' ledger, both readings side by side, every difference marked |
 | JOB_B_inner_figures | `one_page_check.py` (the inner pass) | The nest inside a line, from found figures |
+| JOB_B_one_way_frame | `one_way_frame.py` (songs 6 and 7) | The frame read one-way: song 7's return lost when a class arrives between |
+| JOB_B_return_cents | `the_return_cents.py` | The return by intervals in cents: one-way, frame-free; song 4's moved figure not a return |
+| JOB_B_return_cents | `return_cents_downstream.py` | Song 4 cut three ways; every quantity read on each |
+| JOB_B_return_cents | `the_return_cents_noise.py` | A singer's error: steps hold to ±30 cents, raw cents fail by ±30 |
+| JOB_B_return_cents | `the_return_snapped.py` | Classes fixed where first heard do not mend it; running means at R 50 partly do |
+| JOB_B_return_cents | `the_return_revised.py` | The one cause applied to the return: wins on both rows to ±30 cents |
+| JOB_B_return_cents | `long_sign_revisions.py`, `long_sign_pulse.py` | "Long" by median, by mode, and against the found beat (song 2: 18 → 5 revisions) |
+| JOB_B_return_cents | `the_cut_after.py` | The revised return and the beat joined: the cut for after the reading |
+| JOB_B_return_cents | `the_cut_after_tempo.py` | A ±10% drift breaks the rigid-grid beat (songs 1 and 5) |
+| JOB_B_return_cents | `the_beat_window.py`, `the_beat_window_sung.py` | The beat tracked (level from gaps, speed from 8 notes): 23 of 24 under drift; nothing lost to pitch error |
+| OPEN_QUESTIONS 4 | `kind_width_drift.py` | h = 0.25 gives the written kinds under every drift; 0.1 to 0.4 is the working band |
+| OPEN_QUESTIONS 3 | `commit_by_margin.py` | The margin rule holds most line ends open; it fits the beat level, not ends |
+| OPEN_QUESTIONS 8 | `ear_and_account.py` | The ear's saving and the account's: agree on the three songs with most to save; ρ 0.60 on 6 |
+| OPEN_QUESTIONS 7 | `paid_and_held.py` | Paid and held, line by line: near independent |
 
 ## Where ONE_PAGE's table comes from
 - **Spans and unit; σ and z; kinds; sign; ends and stanzas; H, Ω, peak, U, λ; rules; account; arrow:** `one_page_check.txt`, song 1.
