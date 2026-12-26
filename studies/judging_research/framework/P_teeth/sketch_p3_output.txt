@@ -1,0 +1,6 @@
+questions 1680 yes 421
+hear d_ideal(M=0..7) [0.16, 0.56, 0.92, 1.26, 1.49, 1.74, 1.75, 1.76]
+foretell d_ideal(M=0..7) [0.16, 0.16, 0.26, 0.3, 0.3, 0.35, 0.43, 0.45]
+toy end-degree d -0.02
+toy count-only d -0.04
+toy any-return-in-last-3 d 0.91

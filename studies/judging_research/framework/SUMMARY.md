@@ -251,3 +251,14 @@ Running table: `studies/bench/TABLE.md`.
   - shared line ends 1.5% and 4%.
 - **Formulas' found-line readings do not keep the order of its told-line ones** (the joined object: R3 τ_b 0.65, R5 72.5%).
 - Rule 23 passes the thirteen songs to the maintainer.
+
+**The pass of 26 Dec 18:17: P1 and P3 with teeth (`framework/P_teeth/DESIGN.md`; asked by the maintainer at 13:31 under ORDER_one_listener; a design with toy sketches, no system read).**
+- **P1, the match table:** the endings bring back the beginnings' lines (as it was, moved, changed early, changed late, a decoy) at distances 1 to 8.
+  - A whole-line state forecasts interaction = gain × incidence, at a rank fixed by the build: 4 in the sketch. A toy whole-line store hits it exactly. An end-degree toy shows none.
+  - Forbidden on each side: no use of held lines; more rank than the incidence; partial metamers broken; a decoy with gain; gain past or short of the declared limit d*.
+- **P3:**
+  - **G_R**, where phrase ends are carried only by returns. The ideal for the hearing question at M = 0 to 7 is 0.16 to 1.76, climbing to M = 5.
+  - **A floor** (η_min declared from the object's own page), and **G_0**, which carries nothing.
+  - **A profile of η across G, G_S, G_R and G_0**, and the knee at the limit, which must agree with P1's d*.
+  - Toys: end-degree −0.02, count-only −0.04, return-within-3 0.91 (η 0.52).
+- **Standing:** no measure's standing changes. The instruments are built and ruled only once THE_ONE_STATE's instrument has a module.
