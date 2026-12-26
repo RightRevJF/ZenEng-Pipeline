@@ -133,3 +133,16 @@ Two yardsticks for "long" were read one-way, note by note, sung clean:
 - **Only my Job B cut scripts.** Their song 2 count in the_return_revised (15 ends revised a singing) is from this, not from the return.
 - **The wrappers do not use either yardstick.** Their long sign is a learned log-odds weight, read on whether a long note has ended lines before. So nothing is touched before the reading.
 - **For after the reading:** the long sign in my Job B scripts should be the learned one, as in the wrappers. I will not add a third rule for "long".
+
+## "Long" against the found beat (25 Dec, night): `long_sign_pulse.py` → `long_sign_pulse.txt`
+This is not a third rule. A note is long if its length kind is longer than **the beat already found from seconds** (the_beat_check.find_beat), from the notes heard so far.
+
+| Song | Revisions | Long notes | Agrees with the written ends |
+|---|---|---|---|
+| 1, 4, 5, 6, 7 | 0 | as written | yes |
+| **2** | **5** (against 18 by the median) | **5** | **yes** |
+
+**Where song 2's five revisions fall:**
+- **All within its first ten notes, while the beat is being found.** At notes 5 to 9 the beat reads as the half beat, so the two beat notes heard so far are called long.
+- **From note 10 the beat settles at the beat, and nothing is revised again.** That is the one cause as it should read: commit early, revise only by what comes after, and only until the evidence settles.
+- **So the beat my system already finds is the yardstick "long" wanted.** For after the reading: my Job B cut scripts take it in place of the median. The wrappers already read long by the learned sign, and they are not touched.

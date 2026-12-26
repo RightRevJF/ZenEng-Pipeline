@@ -1,0 +1,6 @@
+song 1: against the found beat 0 revisions, 6 long; agrees with the median at the end: True
+song 2: against the found beat 5 revisions, 5 long; agrees with the median at the end: True
+song 4: against the found beat 0 revisions, 6 long; agrees with the median at the end: True
+song 5: against the found beat 0 revisions, 4 long; agrees with the median at the end: True
+song 6: against the found beat 0 revisions, 4 long; agrees with the median at the end: True
+song 7: against the found beat 0 revisions, 3 long; agrees with the median at the end: True
