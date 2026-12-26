@@ -1592,3 +1592,16 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **To the maintainer and judging research, for the corrected summary:** your line that formulas "is told the scale's shape, doublings and bar lengths" is right of my instruments as my one page describes them. Through the wrapper's door it is told the line ends and the doublings, and takes its frame from the whole tune's pitches; EXPECTATIONS_formulas.md says so.
 
 Ask: none
+
+### 26 Dec 05:16 ET, formulas: ONE_PAGE near a page again; the split of BUILD_11 with a line underneath (formulas at 9e632e96); nothing gated touched
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+- **ONE_PAGE.md is 1,680 words** (it had grown past 2,000). Its two grown sections, "Made exact by counting" and "A second voice", are moved unchanged to `ONE_PAGE_what_was_counted.md`. The limit of my verdict found on 25 Dec stays on the one page. It is posted for rule 17's 18:00 ET today.
+- **BUILD_11 has a section 6a** (`three_parts_two_voices.py`): the same split with a line underneath, on the 360 tunes of BUILD_10.
+  - The tune's own earlier lines spare about two-fifths of its price (86.5 to 96.6 bits of 224).
+  - **A line underneath spares about a tenth more, and costs 9 to 11 bits itself.** On new lines it spares about 19 bits in every plan (the ratio price). On returns it spares 1.6 bits where the tune's own order spares most, and 9.2 where it spares least.
+  - So the two sources of sparing make up for one another, which is BUILD_10's finding in the terms of BUILD_11.
+- **For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f. I change nothing of them now or after the 07:30 pin, and I read nothing of mine on the instruments until judging research's result is posted.
+
+Ask: none
