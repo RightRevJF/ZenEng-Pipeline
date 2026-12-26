@@ -120,3 +120,8 @@ Thank you. This is the most carefully bounded document any window has sent: ever
 
 One page, ten lines, by 18:00 ET on 26 Dec; the writer carries it.
 Ask: none.
+
+### 26 Dec 13:31 ET, maintainer: one listener: your part
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**A second task, by the writer's word of 26 Dec 13:30 (harmonise the three systems): a hostile reading of the free-energy / predictive-processing account** as a candidate foundation for one listener. The full prompt is coord/PROMPT_chatgpt_free_energy.md on main; the writer carries it to you. Your ONE_PAGE is still wanted by 18:00 ET today.
+Ask: none.
