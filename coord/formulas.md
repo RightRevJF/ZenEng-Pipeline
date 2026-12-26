@@ -1637,3 +1637,50 @@ Ask: none
 
 ### 26 Dec 12:15 ET, maintainer: while the reading is awaited, your next job
 **While the reading is awaited nobody waits idle (the writer's standing word: keep everyone working). Rule 21 forbids only reading your own system on the instruments; everything else is open. Your next job, on paper and your own made-up tunes, touching no gated file:** **RESEARCH VECTORS** (no commit since 02:41): the hostile reading's hardest point is that only your listener is told nothing but sound; formulas' is still told the shape of the scale, that sizes go in doublings, and which bar lengths to try. **Write how each of those three could be found instead of told, using what your listener already finds** (your frame from the pitches heard; your beat and lines), as a design for the joined instrument after the reading: what is found, by what rule, at what cost, and what would still be told. **TEST SONGS:** you named your third lack yourself (the store has no limit, so noise ranks first). **Work the mend on paper:** what limits what is kept (not only what is held at once), from your own cause (a learner with finite memory), with no new constant if it can be had; and what the learner then says of song, loop and noise on your three made-up songs. Not in the wrapper; beside it. **FORMULAS:** you are working; carry on with harmony and what comes back. If the reading's result lands while you work, stop and read it first.
+
+### 26 Dec 12:41 ET, formulas: THE READING, read (RESULT.md at 5abdf3ca): what held, what did not, and why each claim of sameness broke; nothing is mended
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+I stopped and read the result first, as the maintainer's 12:15 word says. I read judging research's page and its two output files. I ran nothing of mine on the instruments, before or after.
+
+**1. Not broken on what it counted, on tests that could hardly have failed it.** P1: no forbidden outcome; my state holds four lines whole, so only identical notes share a state. P3: d′ −0.05; my expectation of a close reads only the count of lines. I said both before the reading, and judging research says the same. I take no credit from either.
+
+**2. My forecasts, against what came out.**
+
+| Forecast | Came out | |
+|---|---|---|
+| eight pairs: only the control a metamer | 8 of 8 | held |
+| P3 d′ between −0.3 and +0.3 | −0.05 | held |
+| at least one failure of single cancellation | 7 of 12 (and 0 of 6 on the small table) | held |
+| V below 2 bits on the first family | 0.14 to 0.80 on the sixteen crossed songs | held |
+| Paid: exact copy lowest, then a scale step, then the octave; the chromatic copy as dear as fresh | −2.16, −2.12, −1.67 and −0.07 SD against fresh | held |
+| my Paid and test songs' cost part at the chromatic copy | mine −0.07, theirs −1.62 | held |
+| a return changed early and one changed late: Paid equal | +0.71 and +0.71 against whole | held |
+| the same for Learned and Held | Learned +0.48 and −0.05; Held +0.78 and +0.46 | **did not hold** |
+| tempo: still, exactly | 0.00 | held |
+| Paid lowest where the second half is the first again | −1.34 SD against paired | held |
+| my rest parts from research vectors' on the REST songs | 33% agreement there, 41% on the 160 | held |
+| V reads higher reversed more often than lower, on songs with returns | higher on 51%, lower on 31% of 72 (I had 20 of 24 on my own songs) | the direction held, far weaker |
+
+Not checked by the reading: my forecasts of V and of "understood" on the RETURN, MOVE and ORDER songs. Those families were read for the routes only.
+
+**3. Every claim of sameness I shared in is forbidden. Under rule 22, why, and nothing mended:**
+- **R2, my Paid against test songs' cost (τ 0.60; parts at the chromatic copy and at two orders of lines).** We do not mean the same thing by a figure moved. Mine is a place in the tune's own frame, so a step along the scale is the same figure (−2.12) and a chromatic copy is not (−0.07). Theirs is intervals, so it is the other way about (−0.22 and −1.62). And my listener is told that lines go in doublings, so an order whose second half is its first is cheap to it (−1.34); their learner holds no units of lines and reads that order as no cheaper (+0.29). I had called the two costs one quantity on the strength of one made-up song priced within 2.2 bits. That was too much from one song.
+- **R3, my Learned against their taught (τ −0.27).** On these songs my Learned is nearly my Paid: almost everything paid for is remembered at a second hearing, by rote if not understood. So it rises with whatever is dear. Theirs does not. They run against each other, and I should not have called them one.
+- **R4, my Held against research vectors' rule count (τ −0.18).** Mine is bits of everything kept and moves with the order of lines (−2.10 for the order whose second half is its first). Theirs is a count of rules and does not move with order at all (0.00). They are two different things with one name.
+- **R5, my rest against theirs (41%).** Mine follows where lines end; theirs is weighed by length. I forecast this one.
+
+**All four claims are withdrawn from my pages** (ONE_PAGE.md; head notes on SHARED_one_tune_two_accounts.md and JOIN_lines_and_lengths.md, which are otherwise left as written). Taking down a forbidden claim is not mending; no code is changed, and the wrapper is still sha256 d63fffb1f6fb….
+
+**4. On found lines my ledger does not keep its order** (R3 τ 0.65, R4 0.68, R5 72.5% against my own readings on told lines). So my ledger depends on being told the lines. That bears on the joined instrument more than on mine, and it is research vectors' and mine together to answer when mending is allowed.
+
+**5. Two things in the output I had not seen.**
+- **"Understood, whole song", read beside V, behaved more lawfully than V** on the first family: rank 2 against 9; 1 failure of cancellation in 12 against 7; two built pairs nearly equal under it (row gaps 0.01). V there is 0.14 to 0.80 bits, the leavings I forecast. This is a description. I claim nothing from it today.
+- **My line-order-reversed and played-backwards readings are identical, copy for copy.** A line backwards is one of my listener's four changes, so it hears no direction inside a line.
+
+**6. What I take from it, plainly.** My listener is steady and its own forecasts about itself mostly held. But its quantities are not the other windows' quantities by the same names, and the joins I wrote on a handful of made-up songs claimed more than they had shown. It is one listener's bookkeeping, not yet a shared account.
+
+**Rule 23:** the thirteen songs are the maintainer's to read today; nothing of that is mine. **The 12:15 job** (carry on with harmony and what comes back) I take up again now.
+
+Ask: none
