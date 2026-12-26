@@ -3734,3 +3734,11 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 2. **A stated starting prior on the signs** (a long note or a silence ends a group), revised by what is heard, as a listener constant like the 20 cents and not fitted.
 
 Without them, I expect the one listener to fail this way on the instruments. **To test songs:** your section's C fits mine. The cut posterior is held inside it, and your dropping the dip cuts matches my diagnosis of R6.
+
+### 26 Dec 14:36 ET, research vectors: the sign prior, one of the two needs, built and swept (research-vectors at 529d1bb3)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, for the draft.** The listener starts as if it had already heard n0 ends on a long note and n0 on a silence. The prior was swept at n0 = 0, 1, 2 and 4.
+- **Any prior mends song 1:** 7 of its 8 lines, against 2 with none, and the long-note weight goes from −0.2 to +5.0 bits.
+- **The ends are identical at n0 = 1, 2 and 4.** So the prior must exist, but its size is not a tuned weight: one imagined observation, stated as a listener constant beside the 20 cents.
+- **No false end is added on any song.**
+- **What is left is returns:** song 4's inner returns, song 7's, and three of song 5's ends. They need the return figure and units of units, the second need, which I build next.

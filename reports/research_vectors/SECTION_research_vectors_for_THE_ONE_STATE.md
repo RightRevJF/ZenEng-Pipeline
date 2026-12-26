@@ -76,3 +76,21 @@ If it does worse on either, the rule is wrong, not the signs.
 3. **Returns are not in it yet.** Song 7's return and song 4's inner returns need the figure-level reuse that my return carries (a line's opening figure met again), not only whole lines met again.
 
 **So the test I set it, to keep my finder's results where signs are strong, fails on songs 1 and 5.** It keeps them on 2 and 6. **This is the order's point 3 working as it should:** the one rule is right in form, but a cost-only learner with no prior and no nest undersegments. The draft should carry the nest and a stated sign prior, or it will fail this way on the instruments.
+
+## Added 26 Dec, 15:00: the first need built, a stated sign prior (`the_one_rule2.py` → `the_one_rule2.txt`)
+The listener starts as if it had already heard n0 group ends fall on a long note and n0 on a silence, then revises by what it hears. The whole sweep is reported, so that n0 is not chosen to make the ends agree.
+
+| Song (lines) | n0 = 0 | n0 = 1 | n0 = 2 | n0 = 4 |
+|---|---|---|---|---|
+| 1 (8) | 2 (long −0.2) | **7** (long +5.0) | 7 | 7 |
+| 2 (5) | 5 | 5 | 5 | 5 |
+| 4 (8) | 6 | 6 | 6 | 6 |
+| 5 (8) | 4 (long −0.7) | **5** (long +5.3) | 5 | 5 |
+| 6 (4) | 4 | 4 | 4 | 4 |
+| 7 (4) | 3 | 3 | 3 | 3 |
+
+**What it says:**
+- **The prior must exist, but its size does not matter.** One imagined observation and four give the same ends on every song. With none, songs 1 and 5 lock into undersegmentation. So the constant is not a tuned weight. It is the statement that the listener comes expecting a long note or a silence to end a group, at the least strength there is (one observation), and the heard counts soon outweigh it.
+- **No false end is added anywhere.** Every end the rule finds is one my finder finds too.
+- **What is still missing is returns, not signs.** Song 4's inner returns, song 7's return, and three of song 5's ends are left. Song 5's second stanza ends on silences after short notes, after its first stanza taught long notes, and its first-stanza lines repeat with changed endings. These need the return figure (an opening met again) and units of units. That is the second need, not yet built.
+- **For the draft:** the sign prior is one observation, stated as a listener constant and not fitted. It belongs in "what is still told" beside the 20 cents.
