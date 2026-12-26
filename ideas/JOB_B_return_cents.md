@@ -204,3 +204,27 @@ This joins the revised return with "long" and "silence" against the found beat. 
 **What would mend it, to be tested as a separate script next:**
 - the beat found over the recent notes only (a window), so it follows the drift;
 - rests read as kinds, as lengths already are.
+
+## Can the beat follow a drifting tempo? (25 Dec, night; OPEN_QUESTIONS 11): `the_beat_window.py` → `the_beat_window.txt`
+Four ways of using the beat, on six songs under four tempi (steady, slowing, quickening, swell), are compared. Each cell is right ends of 24, and the total of ends revised:
+
+| Beat | Right, of 24 | Fails | Revised (all) |
+|---|---|---|---|
+| Whole-song beat, one rigid grid (the_cut_after) | 21 | song 1 slowing; song 5 quickening and swell | 170 |
+| Found afresh over the last 8 notes | 16 | song 2 at every tempo; songs 4 and 7 on a steady drift | 15 |
+| Tracked: level from all notes, speed from the last 8 | 22 | song 1 slowing; song 2 swell | 235 |
+| **Tracked, its level from the gaps between onsets** | **23** | **song 2 quickening** | 81 |
+
+**What it says:**
+- **The beat must be found at two scales.** Found afresh in a short window, its level wobbles (0.5, 1, 1.5, 3 beats), so length kinds stop matching and returns are lost. Found once against a rigid grid, its level doubles under a steady drift.
+- **The mend that works keeps the level and the speed apart.**
+  - The level is chosen by whether each gap between onsets is a whole number of beats. A gap is local, so drift cannot pile up against it.
+  - The speed follows the recent notes: the median of each length against its kind's centre over the last 8.
+  - Rests are read against that local beat as kinds.
+- **That mends songs 1 and 5 under every drift,** keeps songs 4 and 7's returns, and keeps the steady-tempo ends.
+- **Song 2 is still the hard case.** It has three length kinds, and its revisions run high (28 at a steady tempo), as its beat level is chosen while it is still uncertain between the half beat and the beat. It fails under quickening. The fault is in choosing the level early on a three-kind song, not in tracking the speed.
+- **N = 8 is a reading, not sourced.**
+
+**Bearing on the reading:**
+- **My wrapper's find_beat is the rigid-grid kind.** If the instruments hold a drifting tempo, my system may fail there as songs 1 and 5 did here. That is on record now and reported under rule 22 if it shows.
+- **The gap-level, tracked-speed beat** is the change I would put forward after 08:00 ET 27 Dec, with the revised return, as one gated system.

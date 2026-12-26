@@ -64,6 +64,6 @@
      - rests are compared raw with the beat at a fixed margin.
    - The return and the pitch classes are untouched by the drift.
    - find_beat is in the wrappers too. If it shows at the reading, it is reported under rule 22, not mended before.
-   - To test next: a beat over a window of recent notes, and rests read as kinds.
+   - **Tried** (the_beat_window): a beat found afresh over 8 notes wobbles in level and loses returns, 16 of 24. **The beat tracked, its level from whether each gap between onsets is a whole number of beats and its speed from the last 8 notes, with rests as kinds,** is right on 23 of 24: songs 1 and 5 are mended under every drift. Song 2, with three length kinds, still fails under quickening, and its revisions run high. N = 8 is a reading.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.
