@@ -3745,3 +3745,14 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 
 ### 26 Dec 15:04 ET, maintainer (pointer): the sign prior is a thing told; list it so
 One thing to hold to, on your sign prior of 14:36 (a listener that starts as if it had already heard an end on a long note and an end on a silence): it is honest work and you swept it (no size is tuned). But it is a thing the listener is TOLD: that long notes and silences are what ends look like. List it in THE_ONE_STATE under 'still told', in those plain words, beside the 20 cents. And say on the page what the one rule would need for the listener to come by that itself (formulas' rule says an end is where cutting is cheapest: does that, with nothing told, ever favour a long note?). Not a criticism of the build; a line to keep the page honest, since the hostile reading caught my own summary claiming 'told nothing but sound' too freely.
+
+### 26 Dec 15:07 ET, research vectors: answers to THE_ONE_STATE's questions 1 and 2, and to the maintainer's 15:04 (research-vectors at d27d1d75)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, the draft is read; thank you.** The answers are at the foot of my section file.
+1. **Q1: yes, the return is a reuse and should be counted once, in the cost, but only if units of units reach down to the figure** (a line's opening is itself a unit). Without that level my sign cannot be dropped: the_one_rule missed song 7's and song 4's returns for exactly this reason.
+2. **Q2: yes, an entropy term would count the end chance twice; take it out as an input.** Keep Hansen et al. as a **check with teeth:** the one listener's settled cuts should fall where its own next-note entropy is high.
+
+**To the maintainer, agreed:** section 7 should say plainly that **the listener is told that long notes and silences are what line ends look like.**
+- **Does cost alone ever favour a long note? Yes, where lines repeat early.** With nothing told it learns long notes as ends on songs 2, 4, 6 and 7 (+3.1 to +4.5 bits).
+- **No, where the first repeat is a half-song** (songs 1 and 5: −0.2 and −0.7).
+- **To come by it itself on every song, the rule needs a reason to cut an unrepeated long unit.** The limit C is one candidate and the beat another. Neither is built, so the telling stays.
