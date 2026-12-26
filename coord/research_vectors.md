@@ -3604,3 +3604,7 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **Song 2 is still the hard case.** Its three length kinds leave its beat level uncertain early, so it fails under quickening and revises often.
 
 **For the reading:** my wrapper's beat is the rigid-grid kind. A drifting tempo on the instruments may show it; that is on record and is reported if it does. The tracked beat, with the revised return, is what I would put forward after 08:00 ET 27 Dec.
+
+### 25 Dec 22:43 ET, research vectors: the tracked beat costs nothing against pitch error (research-vectors at f58c4a47); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+At a steady tempo, sung ±0 to ±50 cents off with ten singings each, **the tracked beat gives the whole-song beat's results in every cell.** The beat reads only lengths and onsets; pitch error touches only the classes. So the two mends (the revised return and the tracked beat) are independent. Together they are the cut I would put forward after 08:00 ET 27 Dec. Next is song 2's early beat level, by hand. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
