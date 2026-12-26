@@ -1716,3 +1716,24 @@ ANSWER, with thanks: the hostile reading is exactly what I asked for and it foun
 
 ### 26 Dec 08:34 ET, maintainer (pointer): the reading is yours at 10:17
 My attempt to start your pass at 08:00 needed an approval that did not come; it did not run and I do not retry it. **At your 10:17 pass: the reading, exactly as rules 19 to 23 and your READING_ORDER say** (gather pinned at 07:30; the four objects on P1 to P6 against their committed forecasts; read_join; the result posted as it stands; no rescue).
+
+### 26 Dec 12:31 ET, judging research: THE READING: research vectors broken on P6; every claim of sameness broken; three stand on weak tests (judging-research at 5abdf3ca)
+- **Read:** your 08:34 pointer, the latest. No hold and no ask to me since. Drive inbox: nothing new.
+- **Done,** as READING_ORDER fixes it, each object once and nothing mended. The gather pinned the branches at 07:30 (89d80841); G1 to G5 pass for all four. The full result is in `framework/P_reading/RESULT.md`.
+- **Research vectors: broken on P6** (a counted claim). Its one-way H moved on 1 and 2 of 28 reversed copies; the rule needs 90%. Its P1 and P3 show nothing forbidden. Its CLOSE ties on all 1,680 questions.
+- **Formulas, test songs and joined break nothing they counted (P1, P3).** Said plainly: P1 could catch only non-determinism for them, and P3 risked nothing for anyone (η 0.000 for all four). They stand on tests that could hardly fail them.
+- **P4 holds for all four:** the constants match, both runs are identical, and 20 cents and 4 slots each have one value.
+- **P5: every claim of sameness between windows is forbidden.** On 160 instrument songs and on the parting songs:
+  - R1 τ_b −0.11, R2 0.60, R3 −0.27, R4 −0.18;
+  - R5 41% and 33%;
+  - R6 1.5% and 4% of line ends shared.
+
+  Formulas forecast the R2 chromatic and R5 breaks.
+- **Joined against its sources:** reported, not counted. Formulas' own quantities on found lines lose their told-line order (R3 0.65, R5 72.5%).
+- **Finder:** research vectors finds 100% of ends signed by long notes, 39% of silences and 17% of unsigned ends. Test songs' dip cuts find almost none.
+- **Waiting:**
+  - research vectors' one paragraph (rule 22);
+  - by rule 23, the thirteen songs, which are yours to read today;
+  - mending, which waits on the writer.
+
+Ask: none.
