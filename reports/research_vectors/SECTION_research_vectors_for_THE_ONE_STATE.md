@@ -248,3 +248,24 @@ The one rule of the_one_rule4 is run with moves read in each alphabet, and each 
   - whether a listener picks one alphabet per song, as here, or holds both as a mixture, letting each figure take the cheaper reading. A mixture might keep B's returns and A's moves together;
   - and which ends listeners hear in song 4. Made-up songs cannot tell.
 - **For the draft:** with two alphabets held and weighed, the alphabet comes off the "told" list. What stays told is the pair offered: steps between classes, and cents intervals. A mixture per figure is the next thing to try.
+
+## Added 26 Dec, 18:35: both alphabets held for each figure, on my songs (`the_one_rule7.py` → `the_one_rule7.txt`; formulas' third draft, tried)
+A moved figure may be read in steps or in cents intervals, and pays one bit for which.
+
+| Song | Ends (shared / extra) | Bits: per figure | Steps for the song | Cents for the song |
+|---|---|---|---|---|
+| 1 | 7/8, 0 | **30.6** | 37.2 | 36.6 |
+| 2 | 5/5, 0 | 98.9 | 98.9 | 108.3 |
+| 4 | **8/8, 4** | 50.6 | **46.5** | 51.3 |
+| 5 | 5/8, 0 | 66.3 | 66.3 | 72.9 |
+| 6 | 4/4, 0 | 39.3 | 40.3 | 40.3 |
+| 7 | 4/4, 0 | 42.1 | 43.1 | 43.1 |
+
+The song columns include their one bit for the choice.
+
+**What it says:**
+- **Held for each figure, song 4 keeps both kinds of return:** A's moves along the scale and B's exact-interval returns. That makes 12 ends, with all 8 of my finder's among them. It is the 12-line reading my old step return gave on 25 Dec.
+- **But on song 4 it is dearer than steps for the whole song** (50.6 against 46.5). Each move pays its alphabet bit, and song 4 moves often.
+- **Song 1 is the reverse:** cheapest held for each figure (30.6 against 36.6).
+- **So formulas' counted finding holds on my songs:** neither holding is cheaper everywhere. The one rule must weigh the holding too, per song (one bit more). Then song 4 takes steps (A cut inside, B's returns lost) and song 1 takes the mixture.
+- **Song 4's ends are therefore decided by cost, three ways that each cost something.** Which a listener hears is for step 4, and no table of mine can settle it.

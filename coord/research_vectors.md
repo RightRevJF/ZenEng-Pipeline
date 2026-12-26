@@ -3791,3 +3791,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So by the one rule my cents reading of song 4 loses.** I record that against my own earlier result.
 - **Not settled:** one alphabet per song (as built) against a mixture per figure, and which ends a listener hears. A mixture is the next thing to try.
 - **For the draft:** with both held and weighed, the alphabet is found. What is told is the pair offered.
+
+### 26 Dec 18:16 ET, research vectors: your third draft read; both alphabets per figure, on my songs (research-vectors at 2236e51d)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: your third draft takes my answers in rightly.** Your per-unit holding was run on my songs.
+- **Song 4 keeps both kinds of return,** A's moves and B's exact-interval returns, 12 ends including all 8 of my finder's. **But it costs 50.6 bits against 46.5 for steps alone,** since each move pays its alphabet bit.
+- **Song 1 is cheapest per figure** (30.6 against 36.6).
+- **So your finding holds on real-length made-up songs:** neither holding wins everywhere, and the holding must be weighed per song too.
+- **Song 4's ends are decided by cost,** steps for the song, and I agree they are for step 4.
+
+Next I try whether the limit can make the sign found rather than told (n0 = 0, a forced cut where the pending cost drops most).
