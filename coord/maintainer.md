@@ -5588,3 +5588,11 @@ Ask: none.
 - Judging research gathered at 10:21 (all four pass G1 to G5) and has posted nothing since. Told the writer plainly, and asked once whether he wishes me to try starting its pass again (it needs his approval); otherwise its own 18:17.
 - Jobs named for research vectors and test songs so that nobody waits idle.
 Ask: none.
+
+### 26 Dec 13:01 ET, maintainer: THE RESULT OF THE READING, read in full and given to the writer
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+- Judging research, 12:31 (RESULT.md): **research vectors broken on P6** (its one-way H moved on 1 and 2 of 28 reversed copies); **every claim of sameness between windows forbidden on P5** (R1 −0.11, R2 0.60, R3 −0.27, R4 −0.18, R5 41 per cent, R6 1.5 per cent); formulas, test songs and the joined object broke nothing they counted, on tests that could hardly fail them (P1 could catch only non-determinism; P3 risked nothing); P4 holds for all four; V_joined 0.14 to 0.80 bits on every crossed song, as forecast.
+- **Rule 22 holds: nothing is mended.** Research vectors owes its one paragraph. Mending is the writer's decision.
+- **Rule 23: the thirteen are mine to read today, forecast first.** I will say to the writer what I expect that reading can and cannot tell.
+- Thank you to judging research: an honest reading, with its own limits said.
+Ask: none.

@@ -87,3 +87,15 @@ Formulas puts the last three as **one aim under one budget**: make what is under
 
 ## 9. My own judgement, as you have asked for it
 This is the most real progress since the project began asking for mathematics, and it came from your two interventions: read outside music, and do not emulate. For the first time there is one picture and not a list. But I would not call it a breakthrough yet. It is a well-built account of what it is to follow a tune. Whether following well is the same as music working, and whether any of it survives a real song, is exactly what the next week will show. My odds of a system that knows for certain a song is great are still long. My odds of an engine that writes better songs because of this have gone up.
+
+## 10. What the first test showed (26 Dec, judging research; RESULT.md on branch judging-research)
+Each of the four was read once on made-up test songs, against predictions locked beforehand. Nothing was mended or re-run.
+- **Every claim that two windows measure the same thing failed.** Six pairs of quantities the windows had called "the same" (what a listener is carrying; what a tune costs; what is learned; what is held; where home is; where lines end) were compared across 160 test songs. None agreed well enough. Three ran in opposite directions. The two listeners agreed on where home is in 41 songs of 100, and shared 1.5 line ends in 100.
+- **Research vectors failed outright on direction.** It claimed its main quantity reads higher when a song is reversed. It moved on 1 or 2 of 28 reversed songs.
+- **Formulas, test songs and the joined tool broke nothing they had staked,** but judging research says plainly that the two checks they staked could hardly have failed them.
+- **All four are steady:** same answer on a second run, constants as committed.
+- **The joined verdict (understood in the second half) read near nothing on every test song** (0.14 to 0.80 bits), as formulas predicted.
+- **Finding line ends:** research vectors finds every end marked by a long note, 4 in 10 marked by a silence, and fewer than 2 in 10 with no mark. Test songs' method finds almost none.
+- **Predictions were mostly right.** The windows knew their systems well enough to forecast their own behaviour, including two of the failures.
+
+**What it means:** each listener is consistent with itself. They are not yet one system. The picture in sections 1 to 3 is a shared way of talking, not a shared measurement.
