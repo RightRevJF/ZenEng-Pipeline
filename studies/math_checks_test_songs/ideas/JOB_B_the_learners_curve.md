@@ -316,3 +316,39 @@ What it shows, without a verdict:
 - **The chain's own hearing does not store that way.** It holds four tokens a line. So the two halves of Timeless still rest on two learners, and §16's slot-bound S₁ joined them only at hearing, not at singing back.
 - **For the 27th:** whether the listener's store of whole lines should be limited at all, and by what, is the question under OPEN_QUESTIONS 5 and 15. The answer is not chosen here.
 - **One more reading was tried and dropped, unrecorded as a candidate.** Fidelity times S₁ without the name was computed while writing this section, outside the three planned readings. It also put noise first. It is named here so that it cannot be brought back later as if it were new.
+
+## 18. The mend of the third lack, on paper: a store that keeps only what is met again while held (store_limit_check.py, 26 Dec; the maintainer's 12:15 job)
+
+**Nothing here touches the wrapper read on the instruments, nor anything it imports.** This file only imports the exact code.
+
+**The rule.** It comes from the one cause, a learner with finite memory, and needs no new constant: a thing is kept only if it is met again while it is still held.
+
+- "Still held" is the four slots. A unit met for the first time waits.
+- The unit is kept if it is met again before four other new units of its kind have arrived. Otherwise it is pushed out and lost.
+- Events and chunks each obey this, each in their own four.
+- Stretches that recur are sought only in the four lines still held, not in everything ever heard.
+- A stretch that recurs has been met twice, so it is kept.
+
+The rule was written before it was run, and was run once. Two of its parts are my choices and are marked as such: "of its kind", and the treatment of a stretch that recurs within a line.
+
+| Made-up song | Unlimited store (JOB_B §6): paid / again / S₁ | Limited store: paid / again / S₁ | Kept by the limited store: events, chunks |
+|---|---|---|---|
+| JOB_B song | 100.1 / 34.0 / 66.1 | 112.6 / 54.0 / 58.6 | 6, 5 |
+| The sequence | 82.1 / 32.0 / 50.1 | 116.6 / 36.1 / 80.5 | 6, 7 |
+| Difference first | 101.3 / 34.0 / 67.3 | 117.8 / 54.4 / 63.4 | 6, 5 |
+| Loop | 41.5 / 20.7 / 20.8 | 62.3 / 20.7 / 41.6 | 4, 1 |
+| Noise | 268.1 / 42.9 / 225.2 | 187.1 / 187.1 / **0.0** | 0, 0 |
+
+What the limited learner says, without a verdict:
+
+- **Noise now teaches nothing.** No event and no line of it is met again while held, so nothing is kept, and a second hearing costs as much as the first.
+- **The loop teaches half as much as the songs, or less.** Every unit is met again at once and kept, but there are few of them.
+- **The songs lie between, with the sequence highest.** Its moved figure is met again within the slots line after line.
+- **The JOB_B song keeps fewer events than it heard (6 of 9).** The notes that carry each line's news (e, h and i) come once each, and are let go. That is the same thing the chain did to it in §16, now done by one learner in one hearing.
+- **The mend costs something.** The songs now pay more on first hearing (112.6 against 100.1), because an event is paid as new until it is met a second time.
+- **What it does not settle:**
+  - whether a once-heard note that carries a line's news should be lost (here it is);
+  - whether noise of lines that recur once, far apart, would be kept (here it would not, past four new lines);
+  - whether this limit, put into the wrapper's learner after the reading, would change any forecast.
+
+None of that is decided here. Mending the wrapper is for after the writer has seen the reading (rule 22).
