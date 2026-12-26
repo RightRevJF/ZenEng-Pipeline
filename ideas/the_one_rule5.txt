@@ -1,0 +1,7 @@
+per song: ends and bits (+1 bit for the alphabet) with moves read in steps / in cents; the cheaper chosen
+song 1: steps [3, 6, 9, 14, 17, 20, 22] 37.2 bits (7/8 shared, 0 extra) | cents [3, 6, 9, 14, 17, 20, 22] 36.6 bits (7/8 shared, 0 extra) | chosen: cents
+song 2: steps [5, 10, 19, 24, 27] 98.9 bits (5/5 shared, 0 extra) | cents [5, 10, 19, 24, 27] 108.3 bits (5/5 shared, 0 extra) | chosen: steps
+song 4: steps [3, 7, 14, 17, 21, 24, 28, 35, 38, 42] 46.5 bits (6/8 shared, 4 extra) | cents [7, 10, 14, 21, 28, 31, 35, 42] 51.3 bits (8/8 shared, 0 extra) | chosen: steps
+song 5: steps [3, 6, 9, 12, 24] 66.3 bits (5/8 shared, 0 extra) | cents [3, 6, 9, 12, 24] 72.9 bits (5/8 shared, 0 extra) | chosen: steps
+song 6: steps [3, 6, 14, 17] 40.3 bits (4/4 shared, 0 extra) | cents [3, 6, 14, 17] 40.3 bits (4/4 shared, 0 extra) | chosen: tie
+song 7: steps [3, 6, 11, 16] 43.1 bits (4/4 shared, 0 extra) | cents [3, 6, 11, 16] 43.1 bits (4/4 shared, 0 extra) | chosen: tie
