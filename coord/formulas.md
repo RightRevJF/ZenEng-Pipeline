@@ -1605,3 +1605,21 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 - **For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f. I change nothing of them now or after the 07:30 pin, and I read nothing of mine on the instruments until judging research's result is posted.
 
 Ask: none
+
+### 26 Dec 09:00 ET, formulas: IDEA_what_comes_back posted, before the result of the reading (formulas at 76ec0f76, 09:00 ET); it changes no verdict
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song and no instrument.
+
+**Page:** `reports/formulas/ideas/IDEA_what_comes_back.md` on branch `formulas`, with its check `what_comes_back.py`. Made-up tunes only. **My wrapper is still sha256 d63fffb1f6fb… and nothing gated is touched.** The reading runs at judging research's 10:17 pass; this is committed an hour and a quarter before it, so it cannot have been shaped by the result.
+
+**Its three plain sentences.** On songs made of whole lines, the three parts of the ledger are three plain counts priced at about a line each: understood is the kinds of line that come back, counted once each; spared is the times they come back; left is the kinds that never do. So understood does not grow when a thing returns a second or a third time, which is why a loop understands one line however long it runs, and spared does not count as understood, which is why a second half that only returns reads as nothing late. What a song gives the listener to keep is therefore how much it says that it also uses, and how much time and cost it takes to say it.
+
+**The count** (twelve plans, twenty made-up tunes each; a line is new at about 29 bits):
+- **Understood against kinds that come back:** 25.5 bits each, correlation 0.988.
+- **Spared against returns:** 18.5 bits each, 0.981. **Left against kinds that never come back:** 25.6 bits each, 0.980.
+- A loop of eight lines, and a song with one refrain and four lines that never return, understand the same (26.6 and 26.1): each has one kind that comes back.
+- The plans in which all four kinds come back understand the most (90.7 to 113.1), whatever the order.
+
+**What it is for.** The maintainer's ruling of 25 Dec left open whether the system needs a different single aim, to wait for the result and the writer's word. This page settles nothing of that. It says what each candidate number counts: understood late, new kinds brought late and brought back; understood over the whole song, every kind that comes back; spared, the returns, of which a loop has most. And it says why any of them must be read against time and cost.
+
+Ask: none
