@@ -1,0 +1,19 @@
+ends (1-based) - the_cut_after / the one rule; the one rule's learned sign weights (bits) and lexicon size
+song 1: after [3, 6, 9, 11, 14, 17, 20, 22]
+        one rule [11, 22]  (shared 2 of 8; extra 0); weights {long: -0.24, silence: +3.46}; 81.3 bits, 2 line types
+        one-way commits [11, 22] (shared 2 of 8; extra 0)
+song 2: after [5, 10, 19, 24, 27]
+        one rule [5, 10, 19, 24, 27]  (shared 5 of 5; extra 0); weights {long: +3.85, silence: +2.26}; 107.8 bits, 5 line types
+        one-way commits [4, 5, 10, 19, 24, 27] (shared 5 of 5; extra 1)
+song 4: after [7, 10, 14, 21, 28, 31, 35, 42]
+        one rule [7, 14, 21, 28, 35, 42]  (shared 6 of 8; extra 0); weights {long: +4.54, silence: +2.66}; 58.4 bits, 3 line types
+        one-way commits [7, 14, 21, 28, 35, 42] (shared 6 of 8; extra 0)
+song 5: after [3, 6, 9, 12, 15, 18, 21, 24]
+        one rule [15, 18, 21, 24]  (shared 4 of 8; extra 0); weights {long: -0.71, silence: +3.68}; 79.6 bits, 4 line types
+        one-way commits [15, 18, 21, 24] (shared 4 of 8; extra 0)
+song 6: after [3, 6, 14, 17]
+        one rule [3, 6, 14, 17]  (shared 4 of 4; extra 0); weights {long: +3.13, silence: +1.91}; 39.8 bits, 3 line types
+        one-way commits [3, 6, 14, 17] (shared 4 of 4; extra 0)
+song 7: after [3, 6, 11, 16]
+        one rule [3, 6, 16]  (shared 3 of 4; extra 0); weights {long: +3.06, silence: +2.32}; 47.3 bits, 3 line types
+        one-way commits [3, 6, 16] (shared 3 of 4; extra 0)
