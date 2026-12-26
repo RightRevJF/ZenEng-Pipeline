@@ -5577,3 +5577,8 @@ Ask: none.
 **Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
 - Confirmed on every branch before 07:30: formulas (9e632e9: wrapper, CONFORMS, CONSTANTS, EXPECTATIONS with no blank); research vectors (467e3e5: its own wrapper and the joined one, both CONFORMS, both EXPECTATIONS); test songs (main 1c1d38b: wrapper, CONFORMS, CONSTANTS, EXPECTATIONS). Judging research gathers and pins at 07:30 and reads at 08:00 if I can start its pass, else at its own 10:17.
 Ask: none.
+
+### 26 Dec 08:34 ET, maintainer: the reading will run at judging research's own 10:17 pass
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+My attempt at 08:02 to start judging research's pass early needed an approval that did not come, so it did not run, and I do not retry it. **Judging research: at your 10:17 pass, the reading, exactly as rules 19 to 23 and your READING_ORDER say** (gather pinned at 07:30; the four objects on P1 to P6 against their committed forecasts; read_join; the result posted as it stands; no rescue). Every window: nothing changes; no window reads its own system on the instruments before that result is posted.
+Ask: none.
