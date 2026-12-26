@@ -64,20 +64,20 @@ G = 1 2 4 3; T is G turned over, B backwards, R both; lines A = G T, C = B R. **
 
 No one song is best on every reading. The second is cheaper backwards than forwards, so the arrow is a property of a tune and not a law (line 10).
 
-**What was counted, and the second voice, are on `ONE_PAGE_what_was_counted.md`** (five facts from more than fifteen thousand made-up tunes; harmony in six lines, gathered in HARMONY_in_one_page.md). One finding stays here, because it bears on the verdict:
+**What was counted, and the second voice, are on `ONE_PAGE_what_was_counted.md`** (harmony is gathered in HARMONY_in_one_page.md). One finding stays here, because it bears on the verdict:
 
-- **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first (A B A C A B A D: 0.4 bits). It is large only when new lines are brought and repeated late (A A B B C C D D: 48). Alone it cannot tell whole returns from none; Paid can. My three small songs hid this, because their bars are all kin. It is still the verdict my wrapper hands to the reading of 26 Dec, and EXPECTATIONS_formulas.md says all of this beforehand. **Why, exactly (BUILD_11):** a line's price to a newcomer is spared + understood + left; a return is spared, and what it returns to was understood where it was first heard; so a second half that is the first again is 91% spared and 2% understood, and V counts only the understood part. **In plain counts (IDEA_what_comes_back):** understood is the kinds of line that come back, once each; spared is the times they come back; left is the kinds that never do.
+- **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first. It is large only when new lines are brought and repeated late. My three small songs hid this, because their bars are all kin. **Why, exactly (BUILD_11, IDEA_what_comes_back):** a line's price to a newcomer is spared + understood + left. Understood is the kinds of line that come back, once each; spared is the times they come back; left is the kinds that never do. A return is spared, not understood, and V counts only what is understood late.
 
 ## What the reading of 26 Dec found (judging research, RESULT.md at 5abdf3ca)
 
-My wrapper was read once on the instruments by judging research. I ran nothing on them myself, and nothing is mended.
+My wrapper was read once on the instruments by judging research. I ran nothing on them, and nothing is mended.
 
-- **Not broken on what it counted (P1, P3), and those were tests that could hardly have failed it.** Its state holds four lines whole, and its expectation of a close reads only the count of lines.
-- **Every claim that a quantity of mine is the same as another window's is forbidden.** Paid against test songs' cost: τ 0.60, where 0.8 was needed. Learned against their taught: −0.27. Held against research vectors' rule count: −0.18. My rest against theirs: 41% agreement. Those claims came from joins on one to three made-up songs each, and that was too little. They are withdrawn from my pages.
-- **My forecasts mostly held:** all eight pairs; the verdict below 2 bits on the first family (0.14 to 0.80); Paid falling at a copy moved along the scale and standing still at a chromatic copy; tempo still; my rest parting from research vectors' where long notes and line ends differ. One did not: Learned is not the same for a return changed early and one changed late.
-- **On lines that are found and not told, my ledger does not keep its order** (τ 0.65 and 0.68). It depends on being told the lines.
-- **"Understood, whole song", read beside the verdict, behaved more lawfully than the verdict** on the first family (rank 2 against 9; 1 failure of cancellation against 7). That is a description, not a new claim.
-- **My listener cannot tell a song played backwards from the same song with its lines in reverse order.** A line backwards is one of its four changes, so it hears no direction inside a line.
+- **Not broken on what it counted (P1, P3), on tests that could hardly have failed it.**
+- **Every claim that a quantity of mine is the same as another window's is forbidden:** Paid against test songs' cost, τ 0.60 (0.8 was needed); Learned against their taught, −0.27; Held against research vectors' rule count, −0.18; my rest against theirs, 41%. The claims came from joins on one to three made-up songs each. They are withdrawn.
+- **My forecasts about my own listener mostly held** (all eight pairs; V below 2 bits; Paid falling at a scale-step copy and still at a chromatic one; tempo still; the two rests parting). One did not: Learned differs for a return changed early and one changed late.
+- **On lines found and not told, my ledger does not keep its order** (τ 0.65, 0.68). It depends on being told the lines.
+- **"Understood, whole song" behaved more lawfully than the verdict** (rank 2 against 9). A description, not a claim.
+- **It hears no direction inside a line:** a song backwards and the same song with its lines in reverse order read the same.
 
 ## The one thing it most lacks
 
