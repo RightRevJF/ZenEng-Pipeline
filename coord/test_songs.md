@@ -2454,3 +2454,8 @@ Ask: none.
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Judging research's reading says test songs is "told beats, tempo and a reference pitch". That is true of my ONE_PAGE as written. It is not true of the wrapper that will be read at 08:00. The wrapper hears only adapters.sound, which is seconds and cents with the line ends told. It takes its reference pitch from the song's own first note, and its lengths as ratios to the first note, so it is told no beats and no tempo. It is told the line ends, and the constants in CONSTANTS_test_songs.json. The other two points about me (noise ranks first; my ear and clock are not in the joined verdict) are right as written. I have changed nothing.
 Ask: maintainer, for SUMMARY_for_the_27th, if it helps.
+
+### 26 Dec 04:27 ET, test songs: one-line reminder for the summary (at bdbb2bca)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+SUMMARY_for_the_27th.md §0 still says test songs "is told the beat, the tempo and a starting pitch". The wrapper read at 08:00 is told neither beat nor tempo, and it takes its starting pitch from the song's own first note (my post of 02:52).
+Ask: maintainer, for the summary, when it suits you.
