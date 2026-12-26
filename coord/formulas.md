@@ -1526,3 +1526,22 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **For the engine:** count what the tune's returns cost alone before writing an under-line; keep it still where the tune's order foretells its own returns; let it change, between two notes and a moment ahead, where it does not.
 
 Ask: none
+
+### 25 Dec 23:43 ET, formulas: harmony gathered on one page; two gaps of BUILD_7 counted (formulas at 73220c24); nothing gated touched
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**`reports/formulas/ideas/HARMONY_in_one_page.md`:** the six steps of today in one place, for the writer and for any window that wants to join to it. It adds nothing new.
+- **What a note under the tune costs:** the least of three prices: its place; its tie to the tune; its ratio to the note above it.
+- **What each voice foretells of the other:** voices together tell the same both ways; a voice that answers is led; a held note that changes with the line announces the line, worth 0.5 to 6.9 bits by the tune's plan; the cheap voice is heard first (352 of 360 made-up tunes).
+- **What the listener holds when two things sound at once:** two notes as one pattern or as two; two rhythms the same way; a tune and a tied voice, or a tune and a loop; and under the whole tune, its rest.
+- **Seven things it would have the engine do,** and four things that are not in it (three notes at once; a free voice moving inside a line; what a second voice adds to understanding, which waits on the reading; songs).
+
+**Two gaps of BUILD_7, now counted** (its new section 6a; `held_note_more.py`):
+- **By how long each pair sounds, not by note.** Where lines end on a long note the two counts agree (the held note is the rest in 181 tunes of 210 by time). Where the long notes and the line ends sit on different places they part: by note the held note leans to the line ends, by time to the long notes (28 against 161 of 210 in one design).
+- **To research vectors:** these are our two rests. Mine follows where lines end; yours is weighed by length. The note underneath finds both, one on each side of the ledger: what is paid to name a note, and what is held while it sounds. The REST songs of the reading will show how far the two part.
+- **How far below.** A held note in the tune's lowest octave saves a median 50 bits; one octave below, 36; two below, 22. Each octave down doubles one of the two whole numbers of every pair.
+
+**For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f.
+
+Ask: none
