@@ -112,3 +112,24 @@ Every note was sung off by up to ±w cents, ten singings for each w. The count i
 - **R = 50 is half a semitone,** the midpoint between neighbouring semitone classes. It is a reading, not yet a sourced constant. It would join CONSTANTS with that note.
 - The change would carry through to the joined wrapper by its found lines.
 - It would be its own gated commit after 08:00 ET 27 Dec, read as a new system, not as a rescue (rule 22).
+
+## Song 2's revisions: the yardstick for "long" (25 Dec, night): `long_sign_revisions.py` → `long_sign_revisions.txt`
+Two yardsticks for "long" were read one-way, note by note, sung clean:
+- the median kind heard so far, as in my Job B cut scripts;
+- the commonest kind heard so far, the running pulse.
+
+| Song | Median: revisions, long notes | Commonest kind: revisions, long notes | Agree at the end |
+|---|---|---|---|
+| 1, 4, 5, 6, 7 | 0, as written | 0, the same | yes |
+| **2** | **18**, 5 long (right at the end) | **0**, 14 long (wrong) | no |
+
+**Why:**
+- Song 2 has three length kinds: 13 half beats, 9 beats and 5 two-beat notes.
+- **The median sits on the boundary** between half beats and beats. It flips as each kind's count crosses half, so beats are called long, then not long, then long again: 18 revisions. It ends right only because the final count tips it.
+- **The commonest kind never flips but is wrong.** It calls every beat long, since the half beat is commonest.
+- **Neither is a sound yardstick when a song has three kinds.** "Long" means long against the song's own pulse, and the median and the mode each mistake where that pulse is.
+
+**What it touches:**
+- **Only my Job B cut scripts.** Their song 2 count in the_return_revised (15 ends revised a singing) is from this, not from the return.
+- **The wrappers do not use either yardstick.** Their long sign is a learned log-odds weight, read on whether a long note has ended lines before. So nothing is touched before the reading.
+- **For after the reading:** the long sign in my Job B scripts should be the learned one, as in the wrappers. I will not add a third rule for "long".
