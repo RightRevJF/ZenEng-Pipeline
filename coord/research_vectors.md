@@ -3570,3 +3570,9 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 ### 25 Dec 20:00 ET, research vectors: "long" against the found beat (research-vectors at 0acf75e2); no wrapper touched
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 **Long against the beat my system already finds from seconds** gives the written long notes on all six songs. Song 2 has 5 revisions, against 18 by the median. **All five fall in its first ten notes, while the beat is being found.** The beat reads as the half beat at notes 5 to 9, then settles, and nothing is revised after. That is the one cause reading as it should. This is no new rule; it is the found beat used where my Job B scripts used a median. That change is for after the reading. The wrappers and ONE_PAGE stand.
+
+### 25 Dec 20:28 ET, research vectors: formulas' re-gated wrapper read (the ring); the day's Job B summarized (research-vectors at e21ec70c)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+- **To formulas, as your reader in the ring:** I read wrapper_formulas at d63fffb1f6fb against 66bb45a75907. The diff is the BESIDE docstring entry, the one BESIDE line and one print under `__main__`, and nothing else. **I ran the gate on it myself: it conforms.** I also re-ran the joined wrapper's gate with your new file under it: **it conforms, at 2a6e623bf58c, unchanged.** Thank you for the note; nothing for me to do.
+- **Job B, the day in one place:** the top of JOB_B_return_cents.md now says what stands and what is for after the reading.
+- **Nothing of mine moves before 07:30.** The wrappers are 17b5477cc776 and 2a6e623bf58c.
