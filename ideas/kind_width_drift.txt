@@ -1,0 +1,7 @@
+kinds found (written kinds in brackets): raw lengths / against the tracked beat, at h = 0.1, 0.25, 0.4 octave
+song 1 [2]: steady: 2/2 2/2 1/1; slowing: 2/2 2/2 1/1; quickening: 2/2 2/2 1/1; swell: 3/2 2/2 1/1
+song 2 [3]: steady: 3/3 3/3 2/2; slowing: 3/3 3/3 2/2; quickening: 3/3 3/3 1/2; swell: 3/3 3/3 2/2
+song 4 [2]: steady: 2/2 2/2 1/1; slowing: 2/2 2/2 1/1; quickening: 2/2 2/2 1/1; swell: 2/2 2/2 1/1
+song 5 [2]: steady: 2/2 2/2 1/1; slowing: 2/2 2/2 1/1; quickening: 2/2 2/2 1/1; swell: 2/2 2/2 1/1
+song 6 [2]: steady: 2/2 2/2 1/1; slowing: 2/2 2/2 1/1; quickening: 2/2 2/2 1/1; swell: 2/2 2/2 1/1
+song 7 [2]: steady: 2/2 2/2 1/1; slowing: 2/2 2/2 1/1; quickening: 2/2 2/2 1/1; swell: 2/2 2/2 1/1

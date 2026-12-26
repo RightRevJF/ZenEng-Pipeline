@@ -16,6 +16,11 @@
    - The literature on rhythm categories, not read, is where it should come from.
    - Only song 2's counted unit depends on it.
    - JOB_B_the_blur; JOB_B_exactness.
+   - **Under a ±10% drift** (kind_width_drift, 26 Dec):
+     - **At h = 0.25, every song gives its written kinds under every tempo,** from raw lengths and against the tracked beat alike.
+     - **At h = 0.1, the swell splits song 1's raw lengths into 3 kinds.** Against the tracked beat it stays 2.
+     - **At h = 0.4, every song loses a kind.** The beat and the two beats merge.
+     - So a ±10% drift neither forces h wider nor needs it narrower. h = 0.25 sits inside the band that works, about 0.1 to 0.4, and the tracked beat widens that band on its lower side. It is still not sourced from the literature on rhythm categories.
 5. **The rest on even songs.**
    - Where a song signs no ends, my listener's rest parts from formulas'.
    - Where ends are signed, or handed across, the two agree on every song tried, both ways.
