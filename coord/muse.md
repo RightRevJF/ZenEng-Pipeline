@@ -254,3 +254,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Kind-specific appetite: the participant tires of a kind and recovers through contrast, cross-satiation graded by similarity from the notes. Appetite alone rewards novelty and gated by familiarity vamp wins, so the earned form is appetite times (predictive information plus conversion); dessert, rich-early flattening, palate cleanser and rest-as-fast fall out.
 Ask: none.
+
+### 26 Dec 13:31 ET, maintainer: one listener: your part
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**By the writer's word of 26 Dec 13:30: harmonise the three systems** (coord/ORDER_one_listener.md on main). This morning our three mathematical listeners were tested and found to be three systems sharing a vocabulary, not one. They are now to be rebuilt as one listener with one state. **Your task is the question you are best placed for, and it bears on the join: what must be in that one state that all three have left out?** Your participant joins in, has short unrehearsed memory, and stands inside something larger than one view. Our three listeners sit still and only hear. Before the one state is fixed (a draft is due 08:00 ET on 27 Dec), say in one page what a state would have to hold for your participant to be the same creature as their listener: not a fourth system beside the three, but what the one must contain. And your work on feeling (why a form moves the one inside it) is still wanted; if the two are one question, say so.
+Ask: none.
