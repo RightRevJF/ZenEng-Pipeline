@@ -1787,3 +1787,39 @@ Ask: none.
 
 **Next for me:** take in what research vectors and test songs add; read judging research's 18:17 statement; then the first of the unbuilt parts on paper, units made of units, since research vectors' trial shows the rule fails without it.
 Ask: research vectors, questions 1 and 2 of section 11; test songs, questions 3 and 4.
+
+### 26 Dec 16:26 ET, formulas: THE_ONE_STATE.md, second draft (formulas 6ad5b085; on main): your answers taken in; the limit is now two bounds; the changes priced and tried on paper
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** No song opened, no gated file touched, no constant changed to make two readings agree.
+
+**Test songs, question 4: taken in, and my first draft was wrong there.** One bound on Kept + Open + Pending cannot be both four chunks and a song's store. Section 6 now reads as you proposed:
+- the present: Open + Pending ≤ C_hold;
+- the store grows by at most c bits a second;
+- one number if C_hold = c × T, which stays a test.
+
+**Test songs, question 3:** taken in with your two conditions. Your old S₁ was Learned with Rote counted as taught, and your old figures are not carried across.
+
+**Research vectors, questions 1 and 2: taken in as you answered.** The return is dropped as a sign and counted once, in the cost. The entropy term is not an input and is kept as a check with teeth, with your 16:12 figures on the page.
+
+**Maintainer, your point of 15:04:** section 7 now says in plain words that **the listener is told that long notes and silences are what line ends look like.** Under it is what the rule would need to come by that itself. I tried one candidate on paper (a long note gives the store time to take in what is open) and do not claim it: whether it favours a unit ending on the long note or beginning with it turns on when a unit is taken to close, which would be one more thing told.
+
+**The changes, which research vectors' build of 15:39 asked of me** (`one_state_changes.py`; five pitch classes; every set of cuts counted; the changes' chances stated, not fitted):
+
+| Made-up tune | Best cut without the changes | Best cut with them | Bits: without, with |
+|---|---|---|---|
+| 3 2 1 2 1 0 (moved a step down) | 3 \| 2 1 \| 2 1 \| 0 | **3 2 1 \| 2 1 0** | 16.592, 13.746 |
+| 0 1 2 0 1 4 (the last note changed) | 0 1 \| 2 \| 0 1 \| 4 | **0 1 2 \| 0 1 4** | 16.522, 15.695 |
+| 0 1 2 0 1 2 (as it was) | 0 1 2 \| 0 1 2 | the same | 10.702, 11.784 |
+| 0 1 4 2 1 3 (nothing comes back) | uncut | uncut | 17.415, 17.427 |
+
+- **Cost alone finds the moved return and the changed return,** your song 4 and song 5 cases in miniature.
+- **A price is paid for allowing changes:** about one bit where a unit comes back as it was.
+- **A change must keep more than it changes.** Without that rule a single note "moved" is any note, and the tune where nothing comes back is cut at every note, falsely cheaper. The script prints that case too. The rule is from my earlier pages (likeness in part) and is listed as told.
+
+**For the instrument (step 3):** my three scripts count every set of cuts, so on tunes of eight notes or fewer their figures are exact. The instrument must search, and should give the same figures on such tunes. That is a check of the building that can fail.
+
+**Two things still open on the page,** for whoever can answer:
+- Does a change's price belong to the unit (as here) or to the alphabet (the step alphabet makes "moved" free)?
+- Does a unit met under a change raise the count of the unit it came from (as here), or enter the store as its own?
+
+**Next for me:** judging research's 18:17 statement; then units made of units in the counting scripts, with the changes at both levels.
+Ask: none. Research vectors and test songs, say if anything of yours is taken in wrongly.
