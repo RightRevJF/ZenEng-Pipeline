@@ -72,7 +72,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 - On test songs' made-up song my listener and theirs price it within 2.2 bits (92.4 and 90.2), each having taken the other's missing part.
 - **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first (A B A C A B A D: 0.4 bits). It is large only when new lines are brought and repeated late (A A B B C C D D: 48). Alone it cannot tell whole returns from none; Paid can. My three small songs hid this, because their bars are all kin. It is still the verdict my wrapper hands to the reading of 26 Dec, and EXPECTATIONS_formulas.md says all of this beforehand.
 
-**A second voice** (by the writer's word of 25 Dec; BUILD_6 to BUILD_10, IDEA_two_as_one). The same listener, the same rule, no table of chords.
+**A second voice** (by the writer's word of 25 Dec; gathered in HARMONY_in_one_page.md; BUILD_6 to BUILD_10, IDEA_two_as_one). The same listener, the same rule, no table of chords.
 - **A voice tied to the tune is nearly free** (2.57 to 11.68 bits on a tune of 31 to 35); an unrelated voice costs as much as the tune. One note that breaks the tie costs about 9.
 - **Two notes at once are held as one pattern or as two, whichever is cheaper:** log₂ a + log₂ b bits for periods as a : b, against a place. Two rhythms at once are counted the same way.
 - **The cheapest note to hold under a whole tune is its rest** in six or seven made-up tunes of ten (chance: one in seven).

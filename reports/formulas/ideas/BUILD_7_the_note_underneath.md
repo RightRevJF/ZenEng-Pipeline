@@ -79,7 +79,36 @@ So a held note saves on exactly two kinds of note: its own place, and the place 
 - **To move the held note during the tune, count again over the lines in hand.** The same count over a part of the tune gives the cheapest note under that part.
 - **Expect about a fifth off the price of new lines,** and nothing off lines that return, which are already cheap.
 
-**Not yet in it:** the price is counted by note and not by how long a pair sounds; the held note is one octave below the tune and no other distance was tried; the count is beside the two-voice listener of BUILD_6 and not yet inside it.
+**Not yet in it:** the count is beside the two-voice listener of BUILD_6 and not yet inside it. (The other two things first listed here are counted in section 6a.)
+
+## 6a. Added 25 Dec, late: by how long a pair sounds, and how far below
+
+Section 6 said two things were not yet in it. Both are now counted (`held_note_more.py`, the same 210 tunes of each kind).
+
+**By note, or by time.** The saving can be counted with each note of the tune counted once (what is paid to name it), or with each note counted by its length (what is held while it sounds).
+
+| Kind of tune | Counted | Cheapest held note is the lines' end place (the rest) | is the long notes' place |
+|---|---|---|---|
+| lines end long on one place | by note | 127 of 210 | |
+| | by time | 181 | |
+| a long note mid-line four places above the end; the end short | by note | 140 | 48 |
+| | by time | 105 | 103 |
+| a long note mid-line two places above the end; the end short | by note | 94 | 65 |
+| | by time | 28 | 161 |
+
+- **Where the lines end on a long note, the two counts agree,** and by time the held note is the rest in 181 tunes of 210.
+- **Where the long notes and the line ends sit on different places, the two counts part:** by note the held note follows the ends; by time it follows the long notes.
+- **These are the two rests the windows hold.** Mine follows where the lines end; research vectors' is weighed by length. The note underneath finds both, one on each side of the ledger: what is paid, and what is held while it sounds.
+
+**How far below.** The held note in the tune's own lowest octave, one octave below it, and two below (by note; lines ending long on one place):
+
+| Distance | Saves (median) | Is the rest in |
+|---|---|---|
+| in the tune's lowest octave | 50.2 bits | 145 of 210 |
+| one octave below | 35.9 | 127 |
+| two octaves below | 22.4 | 68 |
+
+- **The nearer the held note, the more it saves.** Each octave further down doubles one of the two whole numbers of every pair, which costs a bit a pair, and fewer pairs stay one thing.
 
 ## 7. What it says that our present equations cannot say
 
