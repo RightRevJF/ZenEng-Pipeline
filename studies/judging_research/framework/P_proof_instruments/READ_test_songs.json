@@ -1,0 +1,398 @@
+{
+ "P1": {
+  "singular_values_rel": [
+   1.0,
+   0.3982,
+   0.2221,
+   0.0872,
+   0.0561,
+   0.0455,
+   0.0329,
+   0.0175,
+   0.0093,
+   0.0026,
+   0.0,
+   0.0
+  ],
+  "rank_at_tau": 5,
+  "pairs": [
+   {
+    "a": "B01",
+    "b": "B02",
+    "built_as": "same endings, other interiors",
+    "equal": [
+     "ending_degrees",
+     "last_ending",
+     "open_count_JOB_B",
+     "rhythm_key"
+    ],
+    "differ": [
+     "interval_multiset_within_lines_key",
+     "notes_key",
+     "pitch_multiset_equal_key"
+    ],
+    "row_gap": 129.19610132539466,
+    "row_gap_rel": 0.9876617709924682
+   },
+   {
+    "a": "B03",
+    "b": "B04",
+    "built_as": "lines 2 and 3 swapped (B04 = B01)",
+    "equal": [
+     "interval_multiset_within_lines_key",
+     "last_ending",
+     "open_count_JOB_B",
+     "pitch_multiset_equal_key",
+     "rhythm_key"
+    ],
+    "differ": [
+     "ending_degrees",
+     "notes_key"
+    ],
+    "row_gap": 4.402611066147529,
+    "row_gap_rel": 0.03365651593178231
+   },
+   {
+    "a": "B04",
+    "b": "B05",
+    "built_as": "last note of line 4: 1 or 5",
+    "equal": [
+     "rhythm_key"
+    ],
+    "differ": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "last_ending",
+     "notes_key",
+     "open_count_JOB_B",
+     "pitch_multiset_equal_key"
+    ],
+    "row_gap": 19.427503597073922,
+    "row_gap_rel": 0.1485168856629967
+   },
+   {
+    "a": "B04",
+    "b": "B06",
+    "built_as": "same pitches, other rhythm",
+    "equal": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "last_ending",
+     "open_count_JOB_B",
+     "pitch_multiset_equal_key"
+    ],
+    "differ": [
+     "notes_key",
+     "rhythm_key"
+    ],
+    "row_gap": 166.00735004762427,
+    "row_gap_rel": 1.2690716799019657
+   },
+   {
+    "a": "B07",
+    "b": "B08",
+    "built_as": "both closed at line 4, other history",
+    "equal": [
+     "last_ending",
+     "open_count_JOB_B",
+     "rhythm_key"
+    ],
+    "differ": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "notes_key",
+     "pitch_multiset_equal_key"
+    ],
+    "row_gap": 35.02747894686388,
+    "row_gap_rel": 0.26777357470663055
+   },
+   {
+    "a": "B09",
+    "b": "B10",
+    "built_as": "both three open at line 4, other history",
+    "equal": [
+     "last_ending",
+     "open_count_JOB_B",
+     "rhythm_key"
+    ],
+    "differ": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "notes_key",
+     "pitch_multiset_equal_key"
+    ],
+    "row_gap": 48.99316504418994,
+    "row_gap_rel": 0.37453665906062206
+   },
+   {
+    "a": "B11",
+    "b": "B12",
+    "built_as": "same degrees, line 3 an octave up",
+    "equal": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "last_ending",
+     "open_count_JOB_B",
+     "rhythm_key"
+    ],
+    "differ": [
+     "notes_key",
+     "pitch_multiset_equal_key"
+    ],
+    "row_gap": 13.156864730883399,
+    "row_gap_rel": 0.10057991059718184
+   },
+   {
+    "a": "B01",
+    "b": "B04",
+    "built_as": "identical (control)",
+    "equal": [
+     "ending_degrees",
+     "interval_multiset_within_lines_key",
+     "last_ending",
+     "notes_key",
+     "open_count_JOB_B",
+     "pitch_multiset_equal_key",
+     "rhythm_key"
+    ],
+    "differ": [],
+    "row_gap": 0.0,
+    "row_gap_rel": 0.0
+   }
+  ],
+  "state": {
+   "groups": [
+    [
+     "B01",
+     "B04"
+    ],
+    [
+     "B02"
+    ],
+    [
+     "B03"
+    ],
+    [
+     "B05"
+    ],
+    [
+     "B06"
+    ],
+    [
+     "B07"
+    ],
+    [
+     "B08"
+    ],
+    [
+     "B09"
+    ],
+    [
+     "B10"
+    ],
+    [
+     "B11"
+    ],
+    [
+     "B12"
+    ]
+   ],
+   "metamer_violations": []
+  }
+ },
+ "P2": {
+  "3x3": {
+   "single_tests": 6,
+   "single_fail": 0,
+   "double_tests": 6,
+   "double_fail": 0,
+   "table": [
+    [
+     326.99964,
+     438.090638,
+     464.738174
+    ],
+    [
+     264.840574,
+     354.243535,
+     370.983103
+    ],
+    [
+     320.572723,
+     420.494292,
+     459.204124
+    ]
+   ]
+  },
+  "4x4": {
+   "single_tests": 12,
+   "single_fail": 0,
+   "double_tests": 104,
+   "double_fail": 12,
+   "table": [
+    [
+     326.99964,
+     438.090638,
+     464.738174,
+     341.598005
+    ],
+    [
+     264.840574,
+     354.243535,
+     370.983103,
+     291.194969
+    ],
+    [
+     320.572723,
+     420.494292,
+     459.204124,
+     320.737865
+    ],
+    [
+     230.168325,
+     289.310799,
+     306.237587,
+     271.011484
+    ]
+   ]
+  }
+ },
+ "P3": {
+  "questions": 1680,
+  "phrase_final": 599,
+  "ceiling": {
+   "1": {
+    "auc": 0.7170337858811865,
+    "dprime": 0.8118325110382522
+   },
+   "2": {
+    "auc": 0.7457642169573403,
+    "dprime": 0.9351055658356959
+   },
+   "3": {
+    "auc": 0.7440885904506277,
+    "dprime": 0.9277269655316419
+   },
+   "4": {
+    "auc": 0.8367901173556297,
+    "dprime": 1.387839651518129
+   },
+   "5": {
+    "auc": 0.8528367507362719,
+    "dprime": 1.4830541724278667
+   },
+   "6": {
+    "auc": 0.8666842208491179,
+    "dprime": 1.5709836102022752
+   },
+   "7": {
+    "auc": 0.8697899212223889,
+    "dprime": 1.591553984986664
+   },
+   "8": {
+    "auc": 0.8697899212223889,
+    "dprime": 1.591553984986664
+   }
+  },
+  "system_auc": 0.49820468588566513,
+  "system_dprime": -0.006364244312247301,
+  "system_dprime_se": 0.025185939947468757,
+  "memory_declared": 4,
+  "eta_at_declared": 2.1028829672855936e-05,
+  "eta_full": 1.5990091081246343e-05
+ },
+ "P6": {
+  "line order reversed": {
+   "n": 28,
+   "moved_share": 0.8928571428571429,
+   "reversed_reads_lower_share": 0.25,
+   "median_abs_change_in_spreads": 0.04960040596462017
+  },
+  "played backwards (notes and lines)": {
+   "n": 28,
+   "moved_share": 1.0,
+   "reversed_reads_lower_share": 0.8571428571428571,
+   "median_abs_change_in_spreads": 0.6778671573631545
+  }
+ },
+ "beside_V_no_verdict": {
+  "R2 (cost)": {
+   "P1_rank_at_tau": 5,
+   "P1_pairs_row_gap_rel": {
+    "B01/B02": 0.9991,
+    "B03/B04": 0.0323,
+    "B04/B05": 0.1582,
+    "B04/B06": 1.2695,
+    "B07/B08": 0.2574,
+    "B09/B10": 0.36,
+    "B11/B12": 0.1121,
+    "B01/B04": 0.0
+   },
+   "P2": {
+    "3x3": {
+     "single_fail": 0,
+     "double_fail": 0,
+     "double_tests": 6
+    },
+    "4x4": {
+     "single_fail": 0,
+     "double_fail": 12,
+     "double_tests": 104
+    }
+   },
+   "P6": {
+    "line order reversed": {
+     "n": 28,
+     "moved_share": 0.8928571428571429,
+     "reversed_reads_lower_share": 0.25,
+     "median_abs_change_in_spreads": 0.04933604520307939
+    },
+    "played backwards (notes and lines)": {
+     "n": 28,
+     "moved_share": 1.0,
+     "reversed_reads_lower_share": 0.8571428571428571,
+     "median_abs_change_in_spreads": 0.6742542539108751
+    }
+   }
+  },
+  "R3 (learned)": {
+   "P1_rank_at_tau": 5,
+   "P1_pairs_row_gap_rel": {
+    "B01/B02": 0.9877,
+    "B03/B04": 0.0337,
+    "B04/B05": 0.1485,
+    "B04/B06": 1.2691,
+    "B07/B08": 0.2678,
+    "B09/B10": 0.3745,
+    "B11/B12": 0.1006,
+    "B01/B04": 0.0
+   },
+   "P2": {
+    "3x3": {
+     "single_fail": 0,
+     "double_fail": 0,
+     "double_tests": 6
+    },
+    "4x4": {
+     "single_fail": 0,
+     "double_fail": 12,
+     "double_tests": 104
+    }
+   },
+   "P6": {
+    "line order reversed": {
+     "n": 28,
+     "moved_share": 0.8928571428571429,
+     "reversed_reads_lower_share": 0.25,
+     "median_abs_change_in_spreads": 0.04960040596462017
+    },
+    "played backwards (notes and lines)": {
+     "n": 28,
+     "moved_share": 1.0,
+     "reversed_reads_lower_share": 0.8571428571428571,
+     "median_abs_change_in_spreads": 0.6778671573631545
+    }
+   }
+  }
+ }
+}

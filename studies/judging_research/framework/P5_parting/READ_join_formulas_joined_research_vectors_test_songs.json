@@ -1,0 +1,1379 @@
+{
+ "P4": {
+  "formulas": {
+   "constants": {
+    "forbidden": false,
+    "differ": []
+   },
+   "determinism": {
+    "forbidden": false,
+    "runs": [
+     "7cb93c09e59d85650307c0e78d29ef9296c22f7fa6d9bc5dbdbe41cda031e639",
+     "7cb93c09e59d85650307c0e78d29ef9296c22f7fa6d9bc5dbdbe41cda031e639"
+    ],
+    "stderr": []
+   }
+  },
+  "research_vectors": {
+   "constants": {
+    "forbidden": false,
+    "differ": []
+   },
+   "determinism": {
+    "forbidden": false,
+    "runs": [
+     "96570d709af56f01c50eb07cfda8256516330075eebc514507e961861f662f04",
+     "96570d709af56f01c50eb07cfda8256516330075eebc514507e961861f662f04"
+    ],
+    "stderr": []
+   }
+  },
+  "test_songs": {
+   "constants": {
+    "forbidden": false,
+    "differ": []
+   },
+   "determinism": {
+    "forbidden": false,
+    "runs": [
+     "75758ea19e1620c1295f01ba01ef83b870d114342ac2b7bf31ca3bad84503b97",
+     "75758ea19e1620c1295f01ba01ef83b870d114342ac2b7bf31ca3bad84503b97"
+    ],
+    "stderr": []
+   }
+  },
+  "joined": {
+   "constants": {
+    "forbidden": false,
+    "differ": []
+   },
+   "determinism": {
+    "forbidden": false,
+    "runs": [
+     "bd8f6efd3fe9df743235b631f5691a7ba7bed8648c023ebefeac13b24f529a07",
+     "bd8f6efd3fe9df743235b631f5691a7ba7bed8648c023ebefeac13b24f529a07"
+    ],
+    "stderr": []
+   }
+  }
+ },
+ "P4_shared": {
+  "forbidden": false,
+  "shared": {
+   "ear_tolerance_cents": [
+    [
+     "research_vectors",
+     "ear_tolerance_cents",
+     20
+    ],
+    [
+     "test_songs",
+     "ear's tolerance for a ratio (cents)",
+     20
+    ],
+    [
+     "joined",
+     "research_vectors:ear_tolerance_cents",
+     20
+    ]
+   ],
+   "slots": [
+    [
+     "research_vectors",
+     "slots",
+     4
+    ],
+    [
+     "test_songs",
+     "slots held at once",
+     4
+    ],
+    [
+     "joined",
+     "research_vectors:slots",
+     4
+    ]
+   ]
+  },
+  "two_values": {}
+ },
+ "P5": [
+  {
+   "route": "R1",
+   "a": "research_vectors",
+   "b": "test_songs",
+   "tau_b_instruments": -0.11295474821886357,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "SIGNS",
+     "contrast": "end/return against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": -2.0093,
+     "agree": false
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/fresh against end/fresh",
+     "median_sd_a": -0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "mid/fresh against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/return against head/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": -2.0093,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": 0.0,
+     "median_sd_b": -2.7399,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.0,
+     "median_sd_b": 1.8837,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.0,
+     "median_sd_b": 1.7125,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "long against none",
+     "median_sd_a": -1.0634,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "silence against none",
+     "median_sd_a": 0.03,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "return against none",
+     "median_sd_a": 1.7401,
+     "median_sd_b": -0.9978,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "mixed against none",
+     "median_sd_a": -0.4396,
+     "median_sd_b": 0.0,
+     "agree": false
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R1",
+   "a": "research_vectors",
+   "b": "joined",
+   "tau_b_instruments": 1.0,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": false,
+   "contrasts": [
+    {
+     "family": "SIGNS",
+     "contrast": "end/return against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/fresh against end/fresh",
+     "median_sd_a": -0.0,
+     "median_sd_b": -0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "mid/fresh against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/return against head/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "long against none",
+     "median_sd_a": -1.0634,
+     "median_sd_b": -1.0634,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "silence against none",
+     "median_sd_a": 0.03,
+     "median_sd_b": 0.03,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "return against none",
+     "median_sd_a": 1.7401,
+     "median_sd_b": 1.7401,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "mixed against none",
+     "median_sd_a": -0.4396,
+     "median_sd_b": -0.4396,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": false
+  },
+  {
+   "route": "R1",
+   "a": "test_songs",
+   "b": "joined",
+   "tau_b_instruments": -0.11295474821886357,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "SIGNS",
+     "contrast": "end/return against end/fresh",
+     "median_sd_a": -2.0093,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/fresh against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": -0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "mid/fresh against end/fresh",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "SIGNS",
+     "contrast": "head/return against head/fresh",
+     "median_sd_a": -2.0093,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.7399,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 1.8837,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 1.7125,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "long against none",
+     "median_sd_a": 0.0,
+     "median_sd_b": -1.0634,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "silence against none",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.03,
+     "agree": true
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "return against none",
+     "median_sd_a": -0.9978,
+     "median_sd_b": 1.7401,
+     "agree": false
+    },
+    {
+     "family": "ENDSIGN",
+     "contrast": "mixed against none",
+     "median_sd_a": 0.0,
+     "median_sd_b": -0.4396,
+     "agree": false
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R2",
+   "a": "formulas",
+   "b": "test_songs",
+   "tau_b_instruments": 0.6021420994929801,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.1609,
+     "median_sd_b": -2.617,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": -0.0652,
+     "median_sd_b": -1.6242,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -2.1165,
+     "median_sd_b": -0.2162,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.6665,
+     "median_sd_b": -1.3947,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -1.3352,
+     "median_sd_b": 0.2927,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -0.827,
+     "median_sd_b": 0.1115,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.6402,
+     "median_sd_b": -2.6757,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.7131,
+     "median_sd_b": 0.8883,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.71,
+     "median_sd_b": 0.988,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R2",
+   "a": "formulas",
+   "b": "joined",
+   "tau_b_instruments": 0.8097599596072339,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": false,
+   "contrasts": [
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.1609,
+     "median_sd_b": -2.0718,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": -0.0652,
+     "median_sd_b": -0.0625,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -2.1165,
+     "median_sd_b": -2.0292,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.6665,
+     "median_sd_b": -1.5977,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -1.3352,
+     "median_sd_b": -1.4276,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -0.827,
+     "median_sd_b": -0.8842,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.6402,
+     "median_sd_b": -2.6145,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.7131,
+     "median_sd_b": 0.6765,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.71,
+     "median_sd_b": 0.6594,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": false
+  },
+  {
+   "route": "R2",
+   "a": "test_songs",
+   "b": "joined",
+   "tau_b_instruments": 0.5207464770105221,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.617,
+     "median_sd_b": -2.0718,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": -1.6242,
+     "median_sd_b": -0.0625,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -0.2162,
+     "median_sd_b": -2.0292,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.3947,
+     "median_sd_b": -1.5977,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.2927,
+     "median_sd_b": -1.4276,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.1115,
+     "median_sd_b": -0.8842,
+     "agree": false
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.6757,
+     "median_sd_b": -2.6145,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.8883,
+     "median_sd_b": 0.6765,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.988,
+     "median_sd_b": 0.6594,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R3",
+   "a": "formulas",
+   "b": "test_songs",
+   "tau_b_instruments": -0.26503939965719797,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -1.1763,
+     "median_sd_b": 0.2927,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -0.754,
+     "median_sd_b": 0.1115,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.0659,
+     "median_sd_b": -2.58,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": 0.2764,
+     "median_sd_b": -1.6896,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -1.9125,
+     "median_sd_b": -0.2249,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.3904,
+     "median_sd_b": -1.4509,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -1.7829,
+     "median_sd_b": -2.6573,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.4843,
+     "median_sd_b": 0.8245,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": -0.0501,
+     "median_sd_b": 0.9282,
+     "agree": false
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R3",
+   "a": "formulas",
+   "b": "joined",
+   "tau_b_instruments": 0.6514519576322961,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -1.1763,
+     "median_sd_b": -1.0995,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -0.754,
+     "median_sd_b": -0.6875,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.0659,
+     "median_sd_b": -1.256,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": 0.2764,
+     "median_sd_b": 0.4678,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -1.9125,
+     "median_sd_b": -1.2264,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.3904,
+     "median_sd_b": -0.7572,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -1.7829,
+     "median_sd_b": -1.4443,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.4843,
+     "median_sd_b": 0.4784,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": -0.0501,
+     "median_sd_b": -0.1094,
+     "agree": false
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R3",
+   "a": "test_songs",
+   "b": "joined",
+   "tau_b_instruments": -0.21825056460132555,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.2927,
+     "median_sd_b": -1.0995,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.1115,
+     "median_sd_b": -0.6875,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.58,
+     "median_sd_b": -1.256,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": -1.6896,
+     "median_sd_b": 0.4678,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -0.2249,
+     "median_sd_b": -1.2264,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.4509,
+     "median_sd_b": -0.7572,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.6573,
+     "median_sd_b": -1.4443,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.8245,
+     "median_sd_b": 0.4784,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.9282,
+     "median_sd_b": -0.1094,
+     "agree": false
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R4",
+   "a": "formulas",
+   "b": "research_vectors",
+   "tau_b_instruments": -0.17646199944995952,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "TEMPO",
+     "contrast": "60 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "TEMPO",
+     "contrast": "135 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -2.097,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -1.4978,
+     "median_sd_b": 0.0,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.1189,
+     "median_sd_b": -1.503,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": 0.2019,
+     "median_sd_b": 0.4008,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -2.0356,
+     "median_sd_b": -1.503,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.7026,
+     "median_sd_b": -1.503,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.0046,
+     "median_sd_b": -2.6399,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.7752,
+     "median_sd_b": 0.66,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.4634,
+     "median_sd_b": 0.66,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R4",
+   "a": "formulas",
+   "b": "joined",
+   "tau_b_instruments": 0.6764041820850271,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "TEMPO",
+     "contrast": "60 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "TEMPO",
+     "contrast": "135 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": -2.097,
+     "median_sd_b": -2.1272,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": -1.4978,
+     "median_sd_b": -1.5194,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -2.1189,
+     "median_sd_b": -2.0147,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": 0.2019,
+     "median_sd_b": 0.2797,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -2.0356,
+     "median_sd_b": -1.9323,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.7026,
+     "median_sd_b": -1.5929,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.0046,
+     "median_sd_b": -1.6385,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.7752,
+     "median_sd_b": 0.8961,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.4634,
+     "median_sd_b": 0.5357,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": false
+  },
+  {
+   "route": "R4",
+   "a": "research_vectors",
+   "b": "joined",
+   "tau_b_instruments": -0.3742477752891647,
+   "constant": [
+    false,
+    false
+   ],
+   "instruments_forbidden": true,
+   "contrasts": [
+    {
+     "family": "TEMPO",
+     "contrast": "60 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "TEMPO",
+     "contrast": "135 against 90",
+     "median_sd_a": 0.0,
+     "median_sd_b": 0.0,
+     "agree": true
+    },
+    {
+     "family": "ORDER",
+     "contrast": "rotated against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": -2.1272,
+     "agree": false
+    },
+    {
+     "family": "ORDER",
+     "contrast": "nested against paired",
+     "median_sd_a": 0.0,
+     "median_sd_b": -1.5194,
+     "agree": false
+    },
+    {
+     "family": "MOVE",
+     "contrast": "exact against fresh",
+     "median_sd_a": -1.503,
+     "median_sd_b": -2.0147,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "chromatic against fresh",
+     "median_sd_a": 0.4008,
+     "median_sd_b": 0.2797,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "diatonic against fresh",
+     "median_sd_a": -1.503,
+     "median_sd_b": -1.9323,
+     "agree": true
+    },
+    {
+     "family": "MOVE",
+     "contrast": "octave against fresh",
+     "median_sd_a": -1.503,
+     "median_sd_b": -1.5929,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "whole against none",
+     "median_sd_a": -2.6399,
+     "median_sd_b": -1.6385,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_early against whole",
+     "median_sd_a": 0.66,
+     "median_sd_b": 0.8961,
+     "agree": true
+    },
+    {
+     "family": "RETURN",
+     "contrast": "changed_late against whole",
+     "median_sd_a": 0.66,
+     "median_sd_b": 0.5357,
+     "agree": true
+    }
+   ],
+   "parting_forbidden": true
+  },
+  {
+   "route": "R5",
+   "a": "formulas",
+   "b": "research_vectors",
+   "agree_instruments": 0.4125,
+   "agree_parting": 0.3333333333333333,
+   "instruments_forbidden": true,
+   "parting_forbidden": true
+  },
+  {
+   "route": "R5",
+   "a": "formulas",
+   "b": "joined",
+   "agree_instruments": 0.725,
+   "agree_parting": 0.3333333333333333,
+   "instruments_forbidden": true,
+   "parting_forbidden": true
+  },
+  {
+   "route": "R5",
+   "a": "research_vectors",
+   "b": "joined",
+   "agree_instruments": 0.45625,
+   "agree_parting": 1,
+   "instruments_forbidden": true,
+   "parting_forbidden": false
+  },
+  {
+   "route": "R6",
+   "a": "research_vectors",
+   "b": "test_songs",
+   "agree_instruments": 0.015469613259668509,
+   "agree_parting": 0.03981534910559723,
+   "instruments_forbidden": true,
+   "parting_forbidden": true,
+   "against_told_a": 0.7767269736842105,
+   "against_told_b": 0.04194078947368421
+  },
+  {
+   "route": "R6",
+   "a": "research_vectors",
+   "b": "joined",
+   "agree_instruments": 1.0,
+   "agree_parting": 1.0,
+   "instruments_forbidden": false,
+   "parting_forbidden": false,
+   "against_told_a": 0.7767269736842105,
+   "against_told_b": 0.7767269736842105
+  },
+  {
+   "route": "R6",
+   "a": "test_songs",
+   "b": "joined",
+   "agree_instruments": 0.015469613259668509,
+   "agree_parting": 0.03981534910559723,
+   "instruments_forbidden": true,
+   "parting_forbidden": true,
+   "against_told_a": 0.04194078947368421,
+   "against_told_b": 0.7767269736842105
+  }
+ ],
+ "P6_returns_and_endsigns": {
+  "formulas": {
+   "line order reversed": {
+    "n": 72,
+    "moved_share": 0.8194444444444444,
+    "reversed_reads_lower_share": 0.3055555555555556
+   },
+   "played backwards": {
+    "n": 72,
+    "moved_share": 0.8194444444444444,
+    "reversed_reads_lower_share": 0.3055555555555556
+   }
+  },
+  "research_vectors": {
+   "line order reversed": {
+    "n": 72,
+    "moved_share": 0.3333333333333333,
+    "reversed_reads_lower_share": 0.16666666666666666
+   },
+   "played backwards": {
+    "n": 72,
+    "moved_share": 0.4444444444444444,
+    "reversed_reads_lower_share": 0.2916666666666667
+   }
+  },
+  "test_songs": {
+   "line order reversed": {
+    "n": 72,
+    "moved_share": 0.8888888888888888,
+    "reversed_reads_lower_share": 0.2777777777777778
+   },
+   "played backwards": {
+    "n": 72,
+    "moved_share": 0.9722222222222222,
+    "reversed_reads_lower_share": 0.7083333333333334
+   }
+  },
+  "joined": {
+   "line order reversed": {
+    "n": 72,
+    "moved_share": 0.7916666666666666,
+    "reversed_reads_lower_share": 0.2222222222222222
+   },
+   "played backwards": {
+    "n": 72,
+    "moved_share": 0.8611111111111112,
+    "reversed_reads_lower_share": 0.375
+   }
+  }
+ },
+ "finder_report": {
+  "formulas": null,
+  "research_vectors": {
+   "ENDSIGN/long": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.97
+   },
+   "ENDSIGN/mixed": {
+    "told_found": 0.766,
+    "marks_that_are_told": 0.907
+   },
+   "ENDSIGN/none": {
+    "told_found": 0.172,
+    "marks_that_are_told": 0.55
+   },
+   "ENDSIGN/return": {
+    "told_found": 0.938,
+    "marks_that_are_told": 0.909
+   },
+   "ENDSIGN/silence": {
+    "told_found": 0.391,
+    "marks_that_are_told": 0.735
+   },
+   "RETURN/changed_early": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   },
+   "RETURN/changed_late": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   },
+   "RETURN/none": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.97
+   },
+   "RETURN/whole": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   }
+  },
+  "test_songs": {
+   "ENDSIGN/long": {
+    "told_found": 0.0,
+    "marks_that_are_told": 0.0
+   },
+   "ENDSIGN/mixed": {
+    "told_found": 0.0,
+    "marks_that_are_told": 0.0
+   },
+   "ENDSIGN/none": {
+    "told_found": 0.078,
+    "marks_that_are_told": 0.088
+   },
+   "ENDSIGN/return": {
+    "told_found": 0.125,
+    "marks_that_are_told": 0.157
+   },
+   "ENDSIGN/silence": {
+    "told_found": 0.062,
+    "marks_that_are_told": 0.103
+   },
+   "RETURN/changed_early": {
+    "told_found": 0.047,
+    "marks_that_are_told": 0.081
+   },
+   "RETURN/changed_late": {
+    "told_found": 0.109,
+    "marks_that_are_told": 0.206
+   },
+   "RETURN/none": {
+    "told_found": 0.047,
+    "marks_that_are_told": 0.158
+   },
+   "RETURN/whole": {
+    "told_found": 0.016,
+    "marks_that_are_told": 0.02
+   }
+  },
+  "joined": {
+   "ENDSIGN/long": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.97
+   },
+   "ENDSIGN/mixed": {
+    "told_found": 0.766,
+    "marks_that_are_told": 0.907
+   },
+   "ENDSIGN/none": {
+    "told_found": 0.172,
+    "marks_that_are_told": 0.55
+   },
+   "ENDSIGN/return": {
+    "told_found": 0.938,
+    "marks_that_are_told": 0.909
+   },
+   "ENDSIGN/silence": {
+    "told_found": 0.391,
+    "marks_that_are_told": 0.735
+   },
+   "RETURN/changed_early": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   },
+   "RETURN/changed_late": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   },
+   "RETURN/none": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.97
+   },
+   "RETURN/whole": {
+    "told_found": 1.0,
+    "marks_that_are_told": 0.985
+   }
+  }
+ }
+}
