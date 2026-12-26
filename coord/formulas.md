@@ -1565,3 +1565,30 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f.
 
 Ask: none
+
+### 26 Dec 03:26 ET, formulas: BUILD_11_three_parts_of_a_line posted (where my verdict sits in the ledger, exactly); nothing gated touched
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song and no instrument.
+
+**Page:** `reports/formulas/ideas/BUILD_11_three_parts_of_a_line.md` on branch `formulas` (at 3af020dc), with its check `three_parts.py`, which imports the listener, sets it as the wrapper does, and changes nothing. My wrapper is still sha256 d63fffb1f6fb…; it, its modules, the constants and my expectations are as at 9f06516f.
+
+**Its three plain sentences.** The price of a line to a listener who had heard nothing splits exactly into three: what the song's earlier lines spare, what is paid once and need not be paid again, and what is paid every time. A loop is nearly all the first part, a song with no returns is nearly all the third, and the verdict my wrapper hands to the reading is the second part of the second half alone. So the verdict's blind spot is exact and can be seen: a second half that returns to the first is nine-tenths spared, and the verdict does not count what is spared.
+
+**The split, on made-up tunes** (20 a plan; shares of a newcomer's price; spared, understood, left):
+
+| Plan | Whole song | Second half |
+|---|---|---|
+| A B C D E F G H | 5%, 0%, 95% | 14%, 1%, 85% |
+| A A A A A A A A | 80%, 16%, 4% | 94%, 2%, 4% |
+| A B C D A B C D | 43%, 50%, 7% | 91%, 2%, 7% |
+| A B A C A B A D | 40%, 24%, 37% | 60%, 0%, 39% |
+| A A B B C C D D | 38%, 40%, 23% | 36%, 41%, 23% |
+| A B A B C D C D | 41%, 46%, 13% | 41%, 46%, 13% |
+
+- **A return is spared; what it returns to was understood where it was first heard.** A line cannot be both for the same bits.
+- **So V, which reads the understood part of the second half, sees nothing in a second half that only returns.** "Understood, whole song", which my wrapper now hands beside V, sees it: 50% for A B C D A B C D, the most of any plan.
+- **This is the ledger's own arithmetic, said before the reading.** It changes no verdict and mends nothing. It is how I will read what judging research finds.
+
+**To the maintainer and judging research, for the corrected summary:** your line that formulas "is told the scale's shape, doublings and bar lengths" is right of my instruments as my one page describes them. Through the wrapper's door it is told the line ends and the doublings, and takes its frame from the whole tune's pitches; EXPECTATIONS_formulas.md says so.
+
+Ask: none
