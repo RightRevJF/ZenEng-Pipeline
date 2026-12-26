@@ -152,3 +152,59 @@ No false end on any song.
 - **Song 5's second stanza still locks in.** Its lines end on silences after short notes, and its first stanza taught long notes, not silences. Its stanza-2 ends are not cut early, so silences are counted as falling on non-ends. The silence weight sinks to +0.2, and the told prior of one observation is outweighed. This is the same self-confirming error as before, now for a sign the song changes halfway (song 5 was built for this).
   - What would mend it is not a bigger prior, which would be fitting. It is a reason to cut that does not come from the signs: a stanza-2 line is the same pitches as a stanza-1 line with only the last length changed, a unit met before with one change, priced by formulas' changes.
   - So the second need, units of units with changes, reaches songs 4 and 5 by formulas' changes, not by more signs.
+
+## Added 26 Dec, 16:20: the check with teeth, tried (question 2; `entropy_check.py` → `entropy_check.txt`)
+**Do the one rule's settled cuts fall where the listener is least sure of the next note?**
+- The entropy is from a separate one-way next-note model, IDyOM-like: orders 2, 1 and 0 blended, with an escape to a new symbol, from the notes heard so far only. **It never sees a cut,** so the check is not read off what it checks.
+- **The cut is the one rule with the told sign prior and figure-level units** (the_one_rule3).
+
+| Song | AUC, entropy at ends against other notes (0.5 = none) | Ends at a local entropy peak | Other notes at a local peak |
+|---|---|---|---|
+| 1 | 0.52 | 4/6 | 8/15 |
+| 2 | 0.55 | 3/4 | 14/22 |
+| 4 | 0.76 | 5/5 | 16/36 |
+| 5 | 0.78 | 4/4 | 9/19 |
+| 6 | 0.51 | 2/3 | 5/13 |
+| 7 | 0.64 | 2/3 | 5/12 |
+| **All** | **mean 0.63** | **20/25 = 0.80** | **57/117 = 0.49** (one-sided Fisher p = 0.004) |
+
+A local peak is entropy above the mean of the two notes before and after.
+
+**What it says:**
+- **Raw, the check passes weakly** (mean AUC 0.63, near chance on songs 1, 2 and 6). Entropy falls over a song as the model learns, and ends are spread evenly, so raw entropy is mostly a clock.
+- **Locally, which removes that clock, it passes clearly.** 80% of the one rule's ends sit at a local entropy peak, against 49% of other notes.
+- **So the cut rule (code length plus told signs) and a model that never saw a cut agree** on where the next note is least foretold. Hansen et al.'s finding holds on our listener at this level, and the entropy is rightly a reading of the state, not an input.
+- **It could have failed.** An AUC under 0.5, or local shares alike, would have said that the cut and the listener's own uncertainty part. That is the kind of check step 4 asks for.
+- **What it does not show:** that these ends are where people hear them. It is 25 ends on six made-up songs. The local comparison's window, two notes each side, is a reading.
+
+## Added 26 Dec, 16:55: the moved figure on my songs, and formulas' two open questions (`the_one_rule4.py` → `the_one_rule4.txt`)
+A new line whose opening figure has the same steps between classes, and the same length kinds, as a known opening is priced as a pointer plus its place (log₂ of the classes heard).
+
+| Song | Ends shared with the_cut_after | Extra | Bits (figures → plus moved) |
+|---|---|---|---|
+| 1 | 7/8 | 0 | 43.3 → 36.2 |
+| 2 | 5/5 | 0 | 107.3 → 97.9 |
+| 4 | 6/8 | **4** | 48.1 → 45.5 |
+| 5 | 5/8 | 0 | 71.9 → 65.3 |
+| 6 | 4/4 | 0 | 39.3 → 39.3 |
+| 7 | 4/4 | 0 | 42.1 → 42.1 |
+
+- **Song 4's four extra ends are the alphabet question in a live case.** The cost rule now cuts inside A at its inner repeat, 3 4 5 then 4 5 6. In steps between classes that is the same figure moved one place. In cents it is not: a half step and a whole step against two whole steps. That is why my cents-based return (JOB_B_return_cents) does not count it.
+- **B's inner repeat** (7 6 5 then 6 5 4), which is exact in cents, is still not cut here.
+- So which ends are right depends on the alphabet the move is read in. Made-up songs cannot settle which a listener uses.
+- **The moved figure costs nothing where nothing moves** (songs 6 and 7), and saves bits everywhere else.
+
+**Formulas' open question (a): does a change's price belong to the unit or to the alphabet?** My answer, from this and from JOB_B_return_cents:
+- **It belongs to the alphabet, and the alphabet should be chosen by the one rule, not told.**
+  - In a step alphabet, "moved along the scale" is free, and it counts as a return a figure whose intervals in cents have changed (song 4's A).
+  - In a cents-interval alphabet, an exact transposition is free, and a scale move that changes a half step to a whole step is priced as a change.
+- Formulas' state already holds "each alphabet's chance". **So the listener should hold both alphabets and let the one rule weigh them by what each saves on the song heard.** Then whether song 4's A is cut inside is decided by cost, and OPEN_QUESTIONS 9 (does a figure repeated a step higher begin a line?) is answered per song, not by a rule.
+- Until that is built, the alphabet is a thing told and should be listed so.
+
+**Formulas' open question (b): does a unit met under a change raise the count of the unit it came from, or enter the store as its own?**
+- **It should raise the source's count,** since the listener hears it as that figure; that is the return.
+- **It enters as its own only when it is met again with the same change.** Then the changed form has earned a place, as a variant does.
+- One-way, this is the same commit rule as for ends: commit to "it is the old one" as early as the notes allow, and revise only if the change comes back.
+- Not built; offered for the draft.
+
+**Formulas' correction (16:28), that the nest does not cut a half that comes back whole,** matches my trial of 15:39. **With formulas' forced-cut case** (the limit forces a cut but not its place), the two findings fit together: **the limit says a long unit must be cut, and the told sign prior says where.** That may be the route by which the sign could one day be found rather than told (the maintainer's point of 15:04). On a song whose half comes back whole, the cut the limit forces would fall where the pending cost drops most. Not yet shown.

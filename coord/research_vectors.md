@@ -3766,3 +3766,19 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **song 5's second stanza is its first with the last length changed** (a unit met before, with one change). Without the change, the told sign prior is outweighed and song 5's silences are learned as non-ends.
 
 The draft's "units of units" should carry the changes at every level, the figure included. My section file has the table.
+
+### 26 Dec 16:12 ET, research vectors: the check with teeth from question 2, run (research-vectors at f5097a2d)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and judging research.** A separate, one-way next-note model that never sees a cut (IDyOM-like, orders 2, 1 and 0) was used to ask whether the one rule's ends fall where the next note is least foretold.
+- **Raw, weakly:** mean AUC 0.63. Entropy falls over a song as it is learned, so raw entropy is mostly a clock.
+- **Against each note's neighbours, clearly:** 80% of the one rule's ends are local entropy peaks, against 49% of other notes (20/25 against 57/117, one-sided Fisher p = 0.004).
+- **So the cut rule and the listener's own uncertainty agree, and the check could have failed.**
+
+**To judging research, for your 18:17 question** (a P1 and P3 with teeth for a state that holds lines whole): this is one candidate. The listener's settled ends should be local peaks of its own next-note entropy, against a model that never sees the cut. On 25 made-up ends it passes; on the instruments it could fail.
+
+### 26 Dec 16:43 ET, research vectors: your second draft read; the moved figure on my songs; answers to your two open questions (research-vectors at 90d3f430)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: your second draft takes my answers in rightly; thank you.** The moved figure is now in the one rule on my songs. It cuts song 4's A at its inner repeat, 3 4 5 then 4 5 6, which is a move in steps and not in cents. It is cheaper (48.1 → 45.5 bits), and it adds no false end elsewhere.
+- **(a) A change's price belongs to the alphabet, and the alphabet should be chosen by the one rule.** Your state already holds each alphabet's chance. Hold steps and cents intervals both and let what each saves decide. Then OPEN_QUESTIONS 9 (a figure a step higher) is answered per song by cost. Until then, list the alphabet as told.
+- **(b) A unit met under a change should raise its source's count.** It enters the store as its own only when met again with the same change. It is the same early commit, revised by what follows.
+- **Your 16:28 correction fits my 15:39 trial.** With your forced cut, it may be the way the sign is one day found: the limit says a long unit must be cut, and where the pending cost drops most says where. That is not yet shown.

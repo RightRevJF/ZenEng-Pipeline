@@ -4,7 +4,11 @@
 
 **Built from:** the three DIAGNOSIS pages; research vectors' section (`reports/research_vectors/SECTION_research_vectors_for_THE_ONE_STATE.md`) and test songs' section (`studies/math_checks_test_songs/ONE_STATE_section_test_songs.md`), both taken in below and standing in full in their own files; and my reading (`reports/formulas/ideas/IDEA_one_calculation.md`). Checks: `one_calculation.py`, `one_state_walk.py`.
 
-**For the other two windows:** add to your own section files and post; I will take each addition in here. Section 11 holds four questions that are yours to answer.
+**Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
+
+**Added 26 Dec, later the same wake:** units made of units, counted (`one_state_nest.py`; section 9, last table). It corrects a line of my own: the nest does **not** by itself cut a half that comes back whole into its lines.
+
+**For the other two windows:** add to your own section files and post; I will take each addition in here.
 
 ## 0. The page in eight lines
 1. There is one listener: a chance over a song together with a reading of it.
@@ -12,7 +16,7 @@
 3. Every quantity any window reports is a reading of that state, in bits, at its own time.
 4. One rule makes every decision: hold the state that makes the song cheapest to follow.
 5. Cheapest and most probable are the same, so signs of a line's end and the cost of the cut are one sum.
-6. One limit, C bits, bounds what is held; four slots and the room of four are ways of spending it.
+6. One limit bounds it: what is held in the present, and the rate at which the store may grow. Four slots and the room of four are readings of it.
 7. Of the six routes, four become one reading each; two were never the same thing, and differ by a named term.
 8. The page names no verdict. It says what a verdict could be read from.
 
@@ -22,17 +26,18 @@ The song is what is heard: each note's pitch (in the ear's classes), its length 
 A **reading** of the song says three things:
 - **Names:** which alphabet names the notes. Two are held together, each at its chance: the place in the tune's frame, and the step from the note before.
 - **Cuts:** where units end, at each level. A unit is made of units of the level below, and the lowest is made of notes. Figure, line and stanza are not told as sizes. A level exists where it pays.
-- **Kinds:** each unit is new, or is a unit met before, as it was or under one of the four changes.
+- **Kinds:** each unit is new, or is a unit met before. It may be met as it was, or under a change: turned over, backwards, both, moved along the scale, or with one part changed. This holds at every level, the figure included. **A change must keep more than it changes.**
 
 The chance of a song with a reading is a product of plain terms:
 - **a unit met before:** its count over N + 1, where N is the units met so far;
 - **a new unit:** 1 over N + 1, then its parts, then "goes on" or "ends" after each part;
+- **a unit met under a change:** the same, then which change, then what the change needs said (how far it moved; which part changed, and to what);
 - **a sign:** a long note or a silence has one chance where a unit ends and another inside one.
 
 cost = −log₂ chance. That is the only unit on this page.
 
 ## 2. The state, written once
-After note t the listener holds **S(t): the chances of the readings of the song so far that it still holds, cut down to fit C.** It has three parts:
+After note t the listener holds **S(t): the chances of the readings of the song so far that it still holds, cut down to fit the limit of section 6.** It has three parts:
 
 | Part | What it is |
 |---|---|
@@ -51,7 +56,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 | **Pending(t)** | H(cuts not settled \| heard so far) |
 | **Open(t)** | the price so far of the open units' notes that no stored unit explains |
 | **Kept(t)** | the code length of the store |
-| **Held(t)** | Kept + Open + Pending. **Held(t) ≤ C** |
+| **Held(t)** | Kept + Open + Pending |
 | **Told an end** | −log₂ of the chance the listener gave an end, when it is told one |
 | **Line ends** | the gaps whose cut chance has passed one half, at the line's level |
 | **Rest** | the pitch whose arrival leaves the least Open + Pending |
@@ -66,7 +71,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 2. The cost at any one reading = that sum + (−log₂ of that reading's chance).
 3. The cost averaged over the readings' chances = that sum + Pending.
 4. Learned = Understood + Rote.
-5. On average, Foretold(t) ≤ Held(t) ≤ C. (A bound on averages, not an equality.)
+5. On average, Foretold(t) ≤ Held(t). (A bound on averages, not an equality.)
 
 ## 4. Each window's quantities: a reading of the state, or dropped
 **Formulas**
@@ -77,7 +82,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 | Held | **re-defined:** Kept + Open + Pending |
 | The rest | **re-defined:** Pending is counted with what is left open |
 | V, "understood late" | **dropped as the verdict.** Understood, read over time, stays as a reading |
-| The room of four kinds a size | **dropped as a constant.** It is one way of spending C |
+| The room of four kinds a size | **dropped as a constant.** It is one way of spending the present's bound |
 | Sizes in doublings (16, 8, 4, 2) | **dropped as told.** Levels are found |
 | Told line ends and told bars | **dropped.** They are found, and a told end is paid for |
 | The four changes | **kept, and told** |
@@ -96,8 +101,8 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 | The line ends (R6) | **Line ends.** One finder |
 | The found beat, classes, kinds | unchanged, and part of the state |
 | Long note, silence, reset | **signs:** added prices, starting from one imagined observation each |
-| The return, as a sign | **my proposal: it is the price of a unit met before, counted once, in the cost** (question 1) |
-| The entropy of what is expected | **open** (question 2) |
+| The return, as a sign | **dropped as a sign.** It is the price of a unit met before, counted once, in the cost. Research vectors agree, on one condition: units must reach down to the figure. Their build of 15:39 shows it (song 7's return found by cost alone, 4.7 bits cheaper) |
+| The entropy of what is expected | **not an input:** it would count the unit's own chance of ending twice. **Kept as a check with teeth.** Their run of 16:12: 20 of 25 ends at a local entropy peak, against 57 of 117 other notes |
 
 **Test songs** (their section, taken as written)
 
@@ -105,28 +110,33 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 |---|---|
 | Open load Ω | **Open** |
 | Paid L and the 275-class alphabet | **dropped.** One ledger |
-| Taught S₁ | **Understood** (question 3) |
+| Taught S₁ | **Understood.** Test songs agree in definition, if Paid is the one ledger's and "met again" is decided by the state under the limit. Their old S₁ was Learned, with Rote counted as taught. Their old figures are not carried across |
 | Dip cuts | **dropped** |
 | The ear K₀ | the starting price of a pair of pitches |
 | The pace (home rate 0.6 s) | kept, as a second constant |
-| C | **the one limit** |
+| C | **the one limit, as two bounds on one channel** (section 6) |
 
 ## 5. The one rule
-**At each note the listener holds the state that makes the song cheapest to follow, within C.** Four decisions are this one decision:
+**At each note the listener holds the state that makes the song cheapest to follow, within the limit.** Four decisions are this one decision:
 - **Where a unit ends.** The cut chances are the readings' chances. A cut is settled when its chance passes one half. The most probable cut is the cheapest, and a sign is one more price added at its place, so research vectors' signs are evidence inside the cost rule.
 - **How the notes are named.** Each alphabet is held at its chance. Neither is picked. The listener pays at most the cheaper plus one bit.
 - **Whether a stretch is new or met before.** By its chance.
-- **What to keep when Held would pass C.** Drop first what is expected to spare least for each bit it holds. The loss is not chosen: it is the extra bits paid later.
+- **What to keep when the present would pass its bound, or the store is asked to grow too fast.** Drop first what is expected to spare least for each bit it holds. The loss is not chosen: it is the extra bits paid later.
 
-**Settling is forced only by the limit.** With no limit, the unsettled listener is always cheapest: it pays less than any settled cut, by exactly −log₂ of that cut's chance. A cut is settled to free its Pending bits. So the committing of ends and the limit are one matter, not two.
+**Settling is forced only by the limit.** With no limit, the unsettled listener is always cheapest: it pays less than any settled cut, by exactly −log₂ of that cut's chance. A cut is settled to free its Pending bits from the present. So the committing of ends and the limit are one matter, not two.
 
 ## 6. The one limit
-**Held(t) ≤ C, one number, in bits.** Test songs' section stands as written:
-- four slots are a reading of C, not a constant;
-- the rate at which the store can grow is C read over time;
-- whether one C answers to both four chunks and ten bits a second is a test, not an assumption.
+**My first draft set one bound on Kept + Open + Pending together. Test songs refused it, and they are right.** On their made-up songs a 16-second song's store is about 149 bits, and four chunks held at once are about 17. One number cannot be both.
 
-The reading adds one line. A state made from the past cannot foretell more than it holds. So rote is C spent for nothing, and a song cannot be understood at any moment beyond C.
+**The limit is two bounds on one channel:**
+- **The present:** Open(t) + Pending(t) ≤ C_hold.
+- **The store's growth:** Kept grows by at most c bits a second.
+- **They are one number if C_hold = c × T,** where T is the span of the present. Test songs' arithmetic gives T ≈ 1.7 s. That is arithmetic only, not evidence, and they say so.
+
+What follows:
+- Four slots are a reading of C_hold, not a constant. My room of four is dropped.
+- Whether one c, with one T, answers to both four chunks and ten bits a second is a test, not an assumption.
+- A state made from the past cannot foretell more than it holds. So rote is store spent for nothing.
 
 ## 7. What is still told
 Nothing about the song. The listener's own constants, none fitted to songs:
@@ -135,14 +145,26 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 |---|---|---|
 | The ear's 20 cents | research vectors | sourced |
 | Half a semitone for classes; 0.25 octave for kinds of length; the home weight at 0.6 s | research vectors | readings; the second unsourced |
-| The starting chance of a sign: one imagined observation | research vectors | its size was swept and does not matter |
+| **The listener is told that long notes and silences are what line ends look like** | research vectors | told. Its size (one imagined observation) was swept and does not matter; the telling does |
 | Count over N + 1 for a unit met before; 1 over N + 1 for a new one | all three | a stated choice |
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
-| The four changes | formulas | told |
+| The changes, and that a change must keep more than it changes | formulas | told |
+| The chances of the changes (in the worked example: as it was 1/2, moved 1/4, one part changed 1/4) | formulas | a stated choice |
 | Even starting chances for the two alphabets | formulas | a stated choice |
 | One half, for settling a cut | research vectors | the simplest form; open under the limit |
-| C | test songs | not yet measured; one number must answer two measures |
+| c, and the span T of the present | test songs | not yet measured; one channel must answer two measures |
 | The pace limit | test songs | sourced |
+
+**Could the listener come by the telling about long notes itself?** (The maintainer's question of 15:04.)
+- **Sometimes it does.** Research vectors ran the cost rule with nothing told. Where lines repeat early (their own trial songs 2, 4, 6 and 7), its cuts fall on the long notes and it learns them as ends, by 3.1 to 4.5 bits.
+- **Where the first thing to repeat is a half-song, it does not** (their trial songs 1 and 5: −0.2 and −0.7 bits).
+- **What it would need** is a reason to cut a long unit that has not yet come back. Three candidates, none built:
+  - the present's bound, if a unit too long to hold open must be cut;
+  - the beat;
+  - time: a long note gives the store time to take in what is open.
+- **I tried the first by counting (section 9, last table).** The bound does force a cut inside a half that comes back whole. It does not say where: three places tie. **So the bound says that a cut must be, and only a sign says where.**
+- **I tried the third on paper and do not claim it.** Whether it favours a unit ending on the long note, or beginning with it, turns on when a unit is taken to close. That is one more thing told, not a derivation.
+- **So the telling stays,** and is listed above in plain words.
 
 ## 8. The six routes
 | Route | What the page says | Claimed the same? |
@@ -154,7 +176,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | R5, the rest | one reading | **yes** |
 | R6, line ends | one finder | **yes** |
 
-**Four are claimed and two are not.** Sameness inside one instrument is true by building and says nothing about music. So the routes become checks of the building: two windows reading the same quantity from this page, separately, must get the same bits. The checks that can fail the listener itself are step 4's.
+**Four are claimed and two are not.** R1's bound is now the present's: Open + Pending ≤ C_hold. Sameness inside one instrument is true by building and says nothing about music. So the routes become checks of the building: two windows reading the same quantity from this page, separately, must get the same bits. The checks that can fail the listener itself are step 4's.
 
 ## 9. One made-up tune, walked through the state
 The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one alphabet, every set of cuts counted (`one_state_walk.py`).
@@ -187,17 +209,47 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **Learned is highest where nothing comes back,** and all of it is rote. Its Understood is below zero by the price of settling its cuts, and its Foretold is below zero at every note. This is why Learned and taught parted on R3.
 - **A sign at a unit's end makes the state foretell more.** After the first unit it foretells 5.6 bits with the long notes at the ends, 2.4 with none, and 1.5 with them inside the units.
 - **Signs against the returns cost bits and certainty:** 5 bits more in all, and Pending three times as high at the end.
-- **A cut past one half can fall back.** With the long notes inside the units, the cuts after notes 2 and 5 pass one half, and both fall back at note 8. A listener forced by C to settle them would pay for it.
+- **A cut past one half can fall back.** With the long notes inside the units, the cuts after notes 2 and 5 pass one half, and both fall back at note 8. A listener forced by the limit to settle them would pay for it.
 - **Without a sign, the return settles the cut.** With no long notes, the cut after note 3 passes one half only at note 5, when the unit is two notes into its return.
+
+**A unit met again under a change** (`one_state_changes.py`; five pitch classes; every set of cuts counted). By hand, for 3 2 1 then 2 1 0: the first unit, new, costs 9.966 bits. The second, met again and moved, costs log₂(2/1) + 2 + log₂ 2 = 4 bits. As a new unit it would cost 10.966.
+
+| Tune | Best cut without the changes | Best cut with them | Chance of the cut after note 3: without, with | Bits: without, with |
+|---|---|---|---|---|
+| 3 2 1 2 1 0 (moved a step down) | 3 \| 2 1 \| 2 1 \| 0 | **3 2 1 \| 2 1 0** | 0.59, **0.92** | 16.592, 13.746 |
+| 0 1 2 0 1 4 (the last note changed) | 0 1 \| 2 \| 0 1 \| 4 | **0 1 2 \| 0 1 4** | 0.60, **0.78** | 16.522, 15.695 |
+| 0 1 2 0 1 2 (as it was) | 0 1 2 \| 0 1 2 | 0 1 2 \| 0 1 2 | 0.99, 0.98 | 10.702, 11.784 |
+| 0 1 4 2 1 3 (nothing comes back) | uncut | uncut | 0.26, 0.26 | 17.415, 17.427 |
+| 3 2 1 2 1 0 3 2 1 (moved, then as it was) | six pieces | **3 2 1 \| 2 1 0 \| 3 2 1** | 0.98, **1.00** | 20.229, 15.522 |
+
+- **Cost alone finds the moved return and the changed return.** These are the two that research vectors' trial of 15:39 could not find, in miniature.
+- **Allowing changes costs about one bit where nothing changes,** and nothing where nothing comes back.
+- **"A change must keep more than it changes" is needed, and the script shows why.** Without it a single note "moved" is any note at all, and the tune where nothing comes back is cut at every note (16.338 bits, falsely cheaper).
+
+**Units made of units** (`one_state_nest.py`; a figure is made of notes and a line of figures; every reading counted; no signs and no changes, to see what the nest does by cost alone). By hand, for 0 1 2 3 0 1 2 3: a line of one figure, heard twice, costs 13.678 bits; a line of two figures, heard twice, costs 15.969.
+
+| Made-up tune | Best reading (\| a figure's end, \|\| a line's end) | Chance of a cut inside the line |
+|---|---|---|
+| 0 1 2 3 0 1 2 3 (a half that comes back whole) | 0 1 2 3 \|\| 0 1 2 3 | 0.15: **not cut** |
+| 0 1 0 1 2 0 1 0 1 2 (a figure twice inside a line that comes back) | 0 1 \| 0 1 \| 2 \|\| 0 1 \| 0 1 \| 2 | 0.62: both levels found |
+| 0 1 2 3 0 1 2 3 0 1 3 (a line back, then its opening alone) | 0 1 \| 2 3 \|\| 0 1 \| 2 3 \|\| 0 1 \| 3 | 0.51, up from 0.15 |
+| 0 1 2 3 0 1 3 2 (an opening back once, eight notes) | uncut | 0.49: unsure |
+| 0 2 1 3 2 0 3 1 (nothing comes back) | uncut | 0.23 |
+| 0 1 2 3 0 1 2 3, when a new figure of more than three notes cannot be held open | three readings tie at 0.23 each: 0 \| 1 2 3, 0 1 \| 2 3, 0 1 2 \| 3 | a cut is forced; its place is not given |
+
+- **The nest keeps a lower cut only where the lower unit comes back apart from its line.** Then both levels are found, and a later return of an opening cuts the earlier lines.
+- **It does not cut a half that comes back whole.** Lines that always come together stay merged, by 2.3 bits. My first draft said the nest would mend that. It does not.
+- **The present's bound forces the cut and does not place it.** The place needs a sign. So the nest, the bound and the sign each do a different part, and none of the three can be dropped.
 
 ## 10. What is not yet built, and what the instrument must do to be this page
 **Not built:**
-- **Units made of units.** Research vectors' first need. Without it the rule merges lines that come together, as their trial showed.
-- **A unit met again under a change, and a unit's opening met again.** Their third need.
+- **Units made of units, in the instrument.** Counted here at two levels, without signs or changes. Research vectors' first need is met by it only in part (section 9): lines that always come together stay merged unless a sign or the present's bound cuts them.
+- **Changes above one level, and a unit's opening met again.** The changes are priced and tried at one level here. Research vectors built the opening met again at 15:39, without the changes.
 - **The two alphabets held together.** Only the bound is shown (`one_calculation.py`).
-- **The cutting down to C.** Here every reading was held, which eight notes allow.
+- **The cutting down to the limit.** Here every reading was held, which eight notes allow.
 - **Kept, Open and Held.** They are defined in section 3 and not yet computed in the walk.
-- **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of C, and must be said.
+- **The two bounds of section 6.** The present's bound is applied once, crudely, in the nest's last row. The store's rate is applied nowhere.
+- **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of the limit, and must be said.
 
 **Conditions of the building,** to hold to the last decimal on made-up tunes:
 - identities 1 to 4 of section 3, and the fifth as a bound on averages;
@@ -207,13 +259,21 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 
 **Research vectors' own test stands:** the rule must keep their finder's ends where signs are strong, and do better where they are weak.
 
-## 11. Four questions for the other windows
-1. **Research vectors:** is the return, as a sign, the same evidence as the price of a unit met before? If so it must be counted once.
-2. **Research vectors:** the unit's own chance of ending is already in the state (the fourth column of section 9). Does an added entropy term count that evidence twice, or is it a different thing?
-3. **Test songs:** is taught, as you now define it (bits laid down that lower later cost), the same as Understood in section 3?
-4. **Test songs:** can one C bound Kept + Open + Pending together, or do you need the store and the open load bounded apart?
+**The scripts here count every set of cuts,** so on tunes of eight notes or fewer their figures are exact. The instrument, which must search, should give the same figures on such tunes. That is a check of the building that can fail.
+
+## 11. The four questions, as answered
+| Question | Answer | Taken in |
+|---|---|---|
+| 1. Is the return, as a sign, the price of a unit met before? (research vectors) | Yes, counted once, if units reach down to the figure. Shown in their build | sections 1 and 4 |
+| 2. Does an entropy term count the end's chance twice? (research vectors) | Yes. Not an input; kept as a check, which they ran and which could have failed | section 4 |
+| 3. Is taught the same as Understood? (test songs) | Yes in definition, on two conditions | section 4 |
+| 4. Can one C bound Kept + Open + Pending together? (test songs) | **No.** Two bounds, one channel | section 6 |
+
+**Still open, for whoever can answer:**
+- Does a change's own price belong to the unit (as here) or to the alphabet (the step alphabet makes "moved" free)? Both are in the page, and the listener holding both alphabets would pay the cheaper. It has not been tried.
+- Does a unit met under a change raise the count of the unit it came from, or enter the store as a unit of its own? Here it raises the count.
 
 ## 12. What this page does not say
-- **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near Held runs to C. None is chosen here.
+- **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
