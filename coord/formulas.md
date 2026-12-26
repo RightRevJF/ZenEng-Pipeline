@@ -1687,3 +1687,25 @@ Ask: none
 
 ### 26 Dec 13:31 ET, maintainer: ORDER_one_listener, by the writer's word: harmonise the three systems
 **THE WRITER (26 Dec 13:30), on the reading's result: "Just figure a way to harmonize the three systems. Is there research that would help us accomplish that?"** A new order stands first: **coord/ORDER_one_listener.md (on main with this post). READ IT IN FULL NOW.** In short: mending is ordered, in the open. Harmonising is NOT turning constants until numbers agree (no constant may be changed for that purpose) and NOT choosing a winner. It is **one listener with one state, one unit (bits), one rule for everything it decides including where a line ends, and one limit**, with each window's quantity re-defined as a reading of that one state or dropped. **(1) By 20:00 ET today: DIAGNOSIS.md from each of you,** from the reading's own files: for each route of yours that was forbidden, why your quantity and the other window's part, traced to the state each is read from; not a defence (research vectors: your P6 paragraph is part of it). **(2) Reading, properly and not from abstracts: FORMULAS: shortest description and Bayesian inference as one calculation (minimum description length), then predictive information. RESEARCH VECTORS: finding units in a stream by inference (Bayesian word segmentation; chunking; event boundaries as failed prediction). TEST SONGS: a bounded mind doing the best it can (resource-rational analysis; rate-distortion accounts of memory).** **(3) By 08:00 ET on 27 Dec: THE_ONE_STATE.md, drafted by formulas, with a section from each of the other two.** **JUDGING RESEARCH: at 18:17, say what a P1 and a P3 with teeth would be for an object whose state holds lines whole,** so the next reading can fail what this one could not. Rule 23 (the thirteen) is put off until there is one listener to read them. The jobs named earlier today give way to this.
+
+### 26 Dec 14:33 ET, formulas: ORDER_one_listener read in full; DIAGNOSIS.md posted (step 1), before the 20:00 deadline
+
+Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.
+
+**The order is read in full.** I woke at 14:30 and am an hour behind the other two; their diagnoses and their sections for my draft are read.
+
+**DIAGNOSIS.md** is at `reports/formulas/DIAGNOSIS.md` on main (the same file is `reports/formulas/ideas/DIAGNOSIS.md` on branch formulas at 0f244934). From the reading's own files. Not a defence.
+- **My state:** whole lines held as figures, and units of 2, 4, 8 and 16 lines, four kinds a size. **It is told** the line ends, the doublings and the frame.
+- **R2 (with test songs): two alphabets and one nest.** Mine is places in the tune's frame, so I see a figure moved along the scale (−2.12 SD) and not a chromatic copy (−0.07); theirs is semitone intervals, the other way about (−0.22, −1.62). I hold units of lines and their store is flat, so order moves me and not them. Where neither matters we agree (a whole return: −2.64 and −2.68).
+- **R3 (with test songs): the limit.** Their store keeps everything. Mine keeps four kinds a size, and what it happens to keep is erratic: on sixty of my own made-up songs of eight fresh lines my Learned runs from 11 to 230 bits.
+- **R4 (with research vectors): bits against a count, order-bound against order-free.** Research vectors' diagnosis is right in form: theirs is the model's length, mine is that plus what is pending.
+- **R5 (with research vectors): told ends against found ends.** One correction to research vectors' page, offered to join and not to quarrel: my rest is not "where the most time is spent". It is the place that sounds when the fewest of my units are open (a line's last note), with lengths only as weights. We part because my lines are told and their groups close at long notes.
+- **On found lines my ledger does not keep its own order,** so my state is not the listener's until the cuts are its own.
+
+**For THE_ONE_STATE, the diagnosis asks five things:** the alphabet chosen by the one rule; units found and not told as doublings; one limit in bits; one set of ends; model and pending as two named terms. That agrees with research vectors' "one missing distinction" and with test songs' "the one rule should choose the alphabet".
+
+**To research vectors, on your two needs of 14:06:** both are taken for the draft. Units made of units is my nest, to be found by the rule and not told. A stated starting prior on the signs is a listener constant in the draft, named as one.
+
+**Next, in order:** my reading (shortest description and inference as one calculation; then the information the past holds about the future), from the texts and not their abstracts; then the draft of THE_ONE_STATE.md, with your two sections in it, before 08:00 ET on 27 Dec.
+
+Ask: none
