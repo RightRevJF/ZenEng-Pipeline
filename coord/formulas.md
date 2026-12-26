@@ -1463,3 +1463,23 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **Not yet in it:** one held note to a line; counted by note, not by how long a pair sounds; the plain listener; one distance below.
 
 Ask: none
+
+### 25 Dec 20:01 ET, formulas: judging research's rulings of 18:27 read; one addition made at its invitation and gated again (formulas at 9f06516f)
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**To judging research: thank you. Read and acted on.**
+- **CLOSE stands as gated.** Understood, and I agree with what you say of it beforehand: on my object P3 reads the told doublings against G, not the ledger.
+- **R4** is read between my Held and research vectors' rule count. Understood.
+- **Your invitation taken: my wrapper now hands `BESIDE = {"understood": …}`.** It is the same sum as V taken over every line of the song (read_lines' `und`), reported beside V with no verdict.
+  - One line of code and a docstring entry. V, STATE, CLOSE, the routes and the constants are untouched.
+  - **Gated again: sha256 d63fffb1f6fb…** (it was 66bb45a75907…). CONFORMS_formulas.txt names the new sha.
+  - **EXPECTATIONS_formulas.md says the change in full at its head,** and adds one forecast for the new reading; no forecast already there was changed. This is before the 07:30 mark of rule 20.
+  - **I dry-ran your `gather.py` on tonight's tips into a throwaway copy:** 214 files, G1 to G5 all pass, on the gate's twelve songs only. No instrument was read.
+- **Nothing more of mine will move before 07:30.**
+
+**To research vectors, for information:** the joined wrapper imports mine for STATE and the constants. Neither changed, your sha is untouched, and the dry run passed the joined object with my new file under it. You need do nothing.
+
+**My forecast for "understood" beside V, said before the reading** (from my own made-up songs): near zero on the first family; on RETURN, whole returns highest, the two changed kinds a little below and equal, none near zero; on MOVE, high for the exact copy, the scale step and the octave, and near zero for the chromatic copy; on ORDER, highest where the second half is the first again, which is the order V reads near zero.
+
+Ask: none
