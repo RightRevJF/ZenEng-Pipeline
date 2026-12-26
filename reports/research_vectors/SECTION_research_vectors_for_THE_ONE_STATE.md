@@ -269,3 +269,23 @@ The song columns include their one bit for the choice.
 - **Song 1 is the reverse:** cheapest held for each figure (30.6 against 36.6).
 - **So formulas' counted finding holds on my songs:** neither holding is cheaper everywhere. The one rule must weigh the holding too, per song (one bit more). Then song 4 takes steps (A cut inside, B's returns lost) and song 1 takes the mixture.
 - **Song 4's ends are therefore decided by cost, three ways that each cost something.** Which a listener hears is for step 4, and no table of mine can settle it.
+
+## Added 26 Dec, 19:10: the sign found rather than told, and it is not the limit that does it (`the_one_rule6.py` → `the_one_rule6.txt`; the maintainer's point of 15:04)
+Nothing is told about long notes or silences (n0 = 0). Two things were tried, then pulled apart.
+
+| Song (lines) | Nothing told, no tie rule | Nothing told, ties broken where the next note is least foretold | The told prior n0 = 1 (the_one_rule3) | The limit C_hold = 17 bits, with the tie rule |
+|---|---|---|---|---|
+| 1 (8) | 2 (long −0.2) | **7** (long +5.0) | 7 | 7, 1 extra |
+| 2 (5) | 5 | 5 | 5 | **2, 7 extra** (long −0.4) |
+| 4 (8) | 6 | 6 | 6 | 8, 4 extra |
+| 5 (8) | 4 (long −0.7) | **5** (long +5.2) | 5 | 5, 2 extra |
+| 6 (4) | 4 | 4 | 4 | 4, 1 extra |
+| 7 (4) | 4 | 4 | 4 | 4 |
+
+**What it says:**
+- **The told prior can be replaced, with the same ends on every song, by a tie rule.** When two cuts cost exactly the same, cut where the next note is least foretold. The tie weight was swept from 10⁻⁶ to 0.1 bits per bit of entropy, and the ends do not change. So it decides only exact ties and adds no weight of evidence.
+- **What happens:** early in the hearing, before any line has come back, several cuts cost the same. The tie rule puts the first cut where the next note is least foretold, which in these songs is after a long note. The signs are then learned from that cut, and the long note becomes an end by its own heard counts (+5.0 and +5.2 bits on songs 1 and 5).
+- **The listener is then no longer told that long notes are what ends look like. It finds it.**
+- **The limit does not do it,** at least at test songs' rough C_hold = 17 bits. It forces cuts in every new stretch, cuts song 2 every three notes (7 false ends), and teaches it that long notes are not ends. As set, the limit harms, and I do not offer it as the route.
+- **What this costs, said plainly:** the tie rule uses the next-note entropy in a decision, if only for exact ties. That sits uneasily with my answer to question 2 (entropy is not an input). It is not an input of evidence, since it carries no weight beyond a tie, but it is a rule of choice, and it would be listed as such. It also means **the entropy check (80% of ends at local peaks) must be read on the told-prior build, as it was, not on this one**: with the tie rule in, the check would be partly circular.
+- **For the draft:** "still told" can lose the sign prior if the tie rule is taken in, and would list instead **"exact ties are broken where the next note is least foretold"**. Which of the two is the better thing to tell is a choice for the page. Both give the same ends on these songs. The tie rule tells less about music.

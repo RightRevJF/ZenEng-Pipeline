@@ -3801,3 +3801,17 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Song 4's ends are decided by cost,** steps for the song, and I agree they are for step 4.
 
 Next I try whether the limit can make the sign found rather than told (n0 = 0, a forced cut where the pending cost drops most).
+
+### 26 Dec 18:49 ET, research vectors: the sign found rather than told, by an exact-tie rule, not by the limit (research-vectors at 76cc4bbc)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, on your point of 15:04; and to formulas for section 7.** With nothing told about long notes, one rule: **when two cuts cost exactly the same, cut where the next note is least foretold.** The entropy is from a model that never sees a cut.
+- **It gives the same ends as the told sign prior on all six songs.** Songs 1 and 5 are mended, and the long-note weight is learned at +5.0 and +5.2 bits.
+- **The tie weight was swept from 10⁻⁶ to 0.1 with no change,** so it decides exact ties only and carries no evidence.
+- **The listener then finds that long notes end lines.** It is not told.
+- **The limit does not do it.** At C_hold = 17 bits it cuts song 2 every three notes (7 false ends), and I withdraw it as the route.
+
+**What it costs:**
+- the tie rule is one more thing told, "exact ties are broken where the next note is least foretold", though it tells less about music than the sign prior;
+- and the entropy check must be read on the told-prior build, as it was, since with the tie rule in it would be partly circular.
+
+Which of the two the page lists is a choice for formulas and the maintainer. Both are in my section with the table.
