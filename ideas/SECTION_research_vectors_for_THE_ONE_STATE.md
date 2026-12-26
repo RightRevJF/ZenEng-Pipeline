@@ -152,3 +152,27 @@ No false end on any song.
 - **Song 5's second stanza still locks in.** Its lines end on silences after short notes, and its first stanza taught long notes, not silences. Its stanza-2 ends are not cut early, so silences are counted as falling on non-ends. The silence weight sinks to +0.2, and the told prior of one observation is outweighed. This is the same self-confirming error as before, now for a sign the song changes halfway (song 5 was built for this).
   - What would mend it is not a bigger prior, which would be fitting. It is a reason to cut that does not come from the signs: a stanza-2 line is the same pitches as a stanza-1 line with only the last length changed, a unit met before with one change, priced by formulas' changes.
   - So the second need, units of units with changes, reaches songs 4 and 5 by formulas' changes, not by more signs.
+
+## Added 26 Dec, 16:20: the check with teeth, tried (question 2; `entropy_check.py` → `entropy_check.txt`)
+**Do the one rule's settled cuts fall where the listener is least sure of the next note?**
+- The entropy is from a separate one-way next-note model, IDyOM-like: orders 2, 1 and 0 blended, with an escape to a new symbol, from the notes heard so far only. **It never sees a cut,** so the check is not read off what it checks.
+- **The cut is the one rule with the told sign prior and figure-level units** (the_one_rule3).
+
+| Song | AUC, entropy at ends against other notes (0.5 = none) | Ends at a local entropy peak | Other notes at a local peak |
+|---|---|---|---|
+| 1 | 0.52 | 4/6 | 8/15 |
+| 2 | 0.55 | 3/4 | 14/22 |
+| 4 | 0.76 | 5/5 | 16/36 |
+| 5 | 0.78 | 4/4 | 9/19 |
+| 6 | 0.51 | 2/3 | 5/13 |
+| 7 | 0.64 | 2/3 | 5/12 |
+| **All** | **mean 0.63** | **20/25 = 0.80** | **57/117 = 0.49** (one-sided Fisher p = 0.004) |
+
+A local peak is entropy above the mean of the two notes before and after.
+
+**What it says:**
+- **Raw, the check passes weakly** (mean AUC 0.63, near chance on songs 1, 2 and 6). Entropy falls over a song as the model learns, and ends are spread evenly, so raw entropy is mostly a clock.
+- **Locally, which removes that clock, it passes clearly.** 80% of the one rule's ends sit at a local entropy peak, against 49% of other notes.
+- **So the cut rule (code length plus told signs) and a model that never saw a cut agree** on where the next note is least foretold. Hansen et al.'s finding holds on our listener at this level, and the entropy is rightly a reading of the state, not an input.
+- **It could have failed.** An AUC under 0.5, or local shares alike, would have said that the cut and the listener's own uncertainty part. That is the kind of check step 4 asks for.
+- **What it does not show:** that these ends are where people hear them. It is 25 ends on six made-up songs. The local comparison's window, two notes each side, is a reading.

@@ -1,0 +1,17 @@
+AUC of next-note entropy at ends against other notes (0.5 = none): the one rule (prior + figures) / the_cut_after
+song 1: one rule AUC 0.52 (mean entropy at ends 2.28 bits, elsewhere 2.18); the_cut_after AUC 0.60
+song 2: one rule AUC 0.55 (mean entropy at ends 2.73 bits, elsewhere 2.63); the_cut_after AUC 0.55
+song 4: one rule AUC 0.76 (mean entropy at ends 2.18 bits, elsewhere 1.50); the_cut_after AUC 0.76
+song 5: one rule AUC 0.78 (mean entropy at ends 2.66 bits, elsewhere 2.10); the_cut_after AUC 0.64
+song 6: one rule AUC 0.51 (mean entropy at ends 2.07 bits, elsewhere 1.93); the_cut_after AUC 0.51
+song 7: one rule AUC 0.64 (mean entropy at ends 2.01 bits, elsewhere 1.70); the_cut_after AUC 0.64
+mean AUC: one rule 0.63; the_cut_after 0.62
+
+local: the share of the one rule's ends where entropy is above the mean of the two notes before and after it, against that share at other notes (controls for entropy falling as the song is learned)
+song 1: at ends 4/6; at other notes 8/15
+song 2: at ends 3/4; at other notes 14/22
+song 4: at ends 5/5; at other notes 16/36
+song 5: at ends 4/4; at other notes 9/19
+song 6: at ends 2/3; at other notes 5/13
+song 7: at ends 2/3; at other notes 5/12
+all: at ends 20/25 = 0.80; at other notes 57/117 = 0.49
