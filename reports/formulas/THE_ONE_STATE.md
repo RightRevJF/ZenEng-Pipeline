@@ -4,7 +4,7 @@
 
 **Built from:** the three DIAGNOSIS pages; research vectors' section (`reports/research_vectors/SECTION_research_vectors_for_THE_ONE_STATE.md`) and test songs' section (`studies/math_checks_test_songs/ONE_STATE_section_test_songs.md`), both taken in below and standing in full in their own files; and my reading (`reports/formulas/ideas/IDEA_one_calculation.md`). Checks: `one_calculation.py`, `one_state_walk.py`.
 
-**Second draft, 26 Dec 16:40 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
+**Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
 **For the other two windows:** add to your own section files and post; I will take each addition in here.
 
