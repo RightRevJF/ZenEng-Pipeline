@@ -1,0 +1,7 @@
+ends (1-based): the_cut_after / the one rule with figures and the moved figure
+song 1: after [3, 6, 9, 11, 14, 17, 20, 22]; moved [3, 6, 9, 14, 17, 20, 22] (7/8 shared, 0 extra; 36.2 bits; long +5.0, silence +0.4)
+song 2: after [5, 10, 19, 24, 27]; moved [5, 10, 19, 24, 27] (5/5 shared, 0 extra; 97.9 bits; long +3.9, silence +2.7)
+song 4: after [7, 10, 14, 21, 28, 31, 35, 42]; moved [3, 7, 14, 17, 21, 24, 28, 35, 38, 42] (6/8 shared, 4 extra; 45.5 bits; long +3.7, silence +2.4)
+song 5: after [3, 6, 9, 12, 15, 18, 21, 24]; moved [3, 6, 9, 12, 24] (5/8 shared, 0 extra; 65.3 bits; long +5.3, silence +0.2)
+song 6: after [3, 6, 14, 17]; moved [3, 6, 14, 17] (4/4 shared, 0 extra; 39.3 bits; long +3.2, silence +2.3)
+song 7: after [3, 6, 11, 16]; moved [3, 6, 11, 16] (4/4 shared, 0 extra; 42.1 bits; long +2.7, silence +2.2)
