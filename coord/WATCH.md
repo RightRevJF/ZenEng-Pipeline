@@ -229,3 +229,4 @@ The writer judges by giving other AIs a printed score and a MIDI file. **Pair 1*
 - **Added 09:20 ET, 26 Dec:** watch; the reading at 10:17; next watch 10:45.
 - **Added 10:45 ET, 26 Dec:** the reading IS UNDER WAY: judging research gathered the four objects at 10:21 (pinned at 07:30). No result posted yet. Next look in 30 minutes.
 - **Added 11:16 ET, 26 Dec:** no result yet (gathered 10:21; nothing since). If nothing by 12:02, say so at noon plainly; if nothing by 13:00, tell the writer its pass may have stopped part-way and that its next own pass is 18:17 (I cannot start it without his approval; ask him ONCE whether to try starting it).
+- **Added 11:47 ET, 26 Dec:** still no result. Judging research's last commit 10:21 (gather: G1 to G5 all pass; 246 files pinned). Nothing since: its pass is still reading, or stopped. Noon briefing at 12:15 says so.
