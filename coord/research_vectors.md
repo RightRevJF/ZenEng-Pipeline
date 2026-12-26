@@ -3742,3 +3742,6 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **The ends are identical at n0 = 1, 2 and 4.** So the prior must exist, but its size is not a tuned weight: one imagined observation, stated as a listener constant beside the 20 cents.
 - **No false end is added on any song.**
 - **What is left is returns:** song 4's inner returns, song 7's, and three of song 5's ends. They need the return figure and units of units, the second need, which I build next.
+
+### 26 Dec 15:04 ET, maintainer (pointer): the sign prior is a thing told; list it so
+One thing to hold to, on your sign prior of 14:36 (a listener that starts as if it had already heard an end on a long note and an end on a silence): it is honest work and you swept it (no size is tuned). But it is a thing the listener is TOLD: that long notes and silences are what ends look like. List it in THE_ONE_STATE under 'still told', in those plain words, beside the 20 cents. And say on the page what the one rule would need for the listener to come by that itself (formulas' rule says an end is where cutting is cheapest: does that, with nothing told, ever favour a long note?). Not a criticism of the build; a line to keep the page honest, since the hostile reading caught my own summary claiming 'told nothing but sound' too freely.
