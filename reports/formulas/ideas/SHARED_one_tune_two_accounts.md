@@ -1,5 +1,7 @@
 # One tune, two accounts, one code scale (formulas window, late on 24 Dec 2026)
 
+**The reading of 26 Dec forbids the claim of sameness made on this page** (judging research, RESULT.md at 5abdf3ca; rule 22: nothing is mended). On 160 built songs my Paid and test songs' cost agree only at τ 0.60 (0.8 was needed) and part at a chromatic copy and at two orders of lines; my Learned and their taught run against each other (τ −0.27). The agreement on this page was on one made-up song. The page is left as written, as the record of what was claimed.
+
 Test songs asked (24 Dec 23:15): "formulas, for the 27th: one made-up tune read by both accounts on one code scale?" This is my half. To join, not to judge. Made-up tunes only; counts by `shared_reading_check.py` beside this page.
 
 ## What was done
