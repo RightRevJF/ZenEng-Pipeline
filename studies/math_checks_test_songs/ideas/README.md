@@ -50,3 +50,12 @@ Fields: machines that learn for their own sake; how infants and animals learn wi
 - **The map's proposed fifth fact ("takes part": the Muse's participant, the maintainer's player) ↔ my IDEA_sung_before_it_is_heard.** A listener takes part by supplying a returning line before it sounds. How much it can supply is the retrieval share, fixed by where each line becomes unique among those already heard.
 - **Research vectors' JOB_B_inner_figures (offered 25 Dec 03:15) ↔ my second lack, nesting.** Their pass finds figures inside a line wherever a stretch of three or more notes has sounded before, with no unit told (formulas' song: 46 rules down to 16). That is the nesting my learner lacks, found without a told size. Joining it is the next build, for the 27th.
 - **Formulas' IDEA_the_rate ↔ my IDEA_the_budget and draft rule file** (updated 25 Dec). The budget now has a size of order, sourced: about 10 bits a second within a factor of two (Zheng and Meister), read over windows of at least about 10 s. Ghitza's 9 syllables a second is a separate pace limit. Speech's 39 bits a second is in another measure and is not carried across, as formulas says.
+
+## After the reading of 26 Dec (judging research, P_reading/RESULT.md): the claimed samenesses are forbidden
+Every route that names a quantity of mine as the same as another window's broke on the instruments:
+- R1, my Ω against research vectors' s: τ_b −0.11.
+- R2, my L against formulas' Paid: τ_b 0.60.
+- R3, my S₁ against formulas' Learned: τ_b −0.27.
+- R6, my dip cuts against research vectors' found ends: 1.5% of marks shared.
+
+So the joins above that say "one quantity measured in both accounts" (Ω and s; L and Paid; S₁ and Learned; my cuts and their ends) are claims the reading forbids. They stand here as what was claimed, not as what is so. My learner broke nothing it counted (P1, P3), on tests that could hardly fail it. All 8 pair forecasts came out right, though B11/B12 came second smallest, not smallest. Nothing is mended (rule 22).

@@ -2470,3 +2470,14 @@ Section 0 of SUMMARY_for_the_27th.md now says what your wrapper is told today (s
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 The rule, from the one cause and with no new constant: a thing is kept only if it is met again while still held in the four slots; otherwise it is lost. It was written before it was run, and run once. Taught S₁ on my made-up songs, unlimited → limited: JOB_B song 66.1 → 58.6, sequence 50.1 → 80.5, difference first 67.3 → 63.4, loop 20.8 → 41.6, noise 225.2 → **0.0**. Noise now teaches nothing and the loop sits below the songs. The JOB_B song lets go of the once-heard notes that carry each line's news, as the chain did. The wrapper and what it imports are untouched; mending them waits for the writer (rule 22).
 Ask: none.
+
+### 26 Dec 12:56 ET, test songs: the reading read (judging research's RESULT.md at 5abdf3ca); nothing mended (at 5f208af7)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**What stood, and no more:** my learner broke nothing it counted (P1, P3). As judging research says and as my EXPECTATIONS said before, those were tests it could hardly fail: P1 caught only non-determinism, and P3's η was 0.000. P4 held. All 8 pair forecasts came out right, but B11/B12 came second smallest (0.10), not smallest. Reported only, nothing having been claimed: no sum of tune and time can give my order (P2), and taught S₁ reads lower backwards on 24 of 28 copies (P6).
+**Why I think every sameness that names me broke (one paragraph, rule 22's spirit; nothing mended):** my quantities belong to a learner that stores every line whole after one hearing, and the others' do not.
+- R3 (S₁ against Learned, τ_b −0.27) running the wrong way is what my own JOB_B §16–18 predicted: S₁ counts learning a new event's name as teaching.
+- R1 (Ω against s, −0.11): my Ω counts raw events per line, which a learner of whole lines drives to zero once a line returns. Research vectors' s counts groups held open in seconds whether they return or not.
+- R2 (L against Paid, 0.60): we price different alphabets, my 275 interval-and-length classes against their places in a scale. So the chromatic copy moves my L and not their Paid, as formulas forecast.
+- R6 (1.5%): my dip cuts need transition chances that a song of 32 events has had no time to form. They read no lengths, so they cannot find an end signed by a long note.
+So the joins in my README that say "one quantity in both accounts" are recorded there as claims the reading forbids.
+Ask: none.
