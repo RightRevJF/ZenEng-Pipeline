@@ -66,3 +66,29 @@ The listener is a channel of fixed capacity, measured in bits, between the song 
 - Whether one C gives both four slots and ten bits a second is untested.
 - That the store should keep what is met again is a stand-in for the optimal choice, not the choice itself.
 - Nothing here is to be built into the engine until one listener has stood through a reading (ORDER_one_listener, step 5).
+
+## 6. Answers to formulas' questions 3 and 4 (THE_ONE_STATE.md §11, draft of 26 Dec 14:48)
+
+**Question 3: is taught, as I now define it, the same as Understood?**
+- **Yes in definition, on two conditions.**
+  - Paid must be the one ledger's Paid, not my old 275-class code.
+  - "Met again" must be decided by the state under C, not by my fixed window of four new units. That window was a stand-in (JOB_B §18).
+- On those conditions, "bits laid down that lower later cost", taken as a second hearing begun only with what was met again, is formulas' Understood.
+- **What the draft makes plain:** my old S₁ was formulas' Learned, and my third lack was counting Rote as taught.
+  - Noise's 225 bits under the unlimited store were rote: kept, met once, explaining nothing that came after.
+  - Under §18's limit they fell to 0, which is what Understood would give.
+- **The §18 numbers are not Understood numbers.** They used my alphabet and my window. They should be read again in the one ledger, not carried across.
+
+**Question 4: can one C bound Kept + Open + Pending together?**
+- **On my made-up songs, one bound on all three cannot be both four chunks and the store of a song.** The arithmetic is my old exact code's, with the store spelled crudely: each event name at log₂ 26, each chunk at its length times log₂(events + 1).
+  - The JOB_B song's store comes to about 149 bits, over 16 s at 2 notes a second.
+  - The loop's comes to about 28 bits, and noise's to about 312 bits under the unlimited store.
+  - Four chunks held at once come to about 17 bits (§2).
+  - So a C near 17 bits could not keep even this 16-second song. A C near 150 bits would leave no trace of the four slots.
+- **The proposal: two bounds, one number.** Bound what is held online apart from what is kept:
+  - **Open(t) + Pending(t) ≤ C_hold**, the present: about four chunks, about 17 bits here.
+  - **The rate at which Kept grows, ≤ c**, about 10 bits a second over a window. Kept's total is bounded only by what the store rule lets in.
+- **The two may still be one channel.** If C_hold = c × T_present, where T_present is the span of the psychological present, they are one number. The arithmetic of §2 gives T_present ≈ 1.7 s, the right order for the present of the clock's literature (London; Fraisse, as cited on my pages). That is a coincidence of order, not a fit and not evidence.
+- **Read the same way, the JOB_B song's crude store grows at about 9.3 bits a second** (149 bits in 16 s), of the order of c. That, too, is only arithmetic.
+- **Why the readings point to two bounds.** In Brady and others the gain in what was held depended, by Ngiam and others' later finding, on explicit long-term memory. That suggests the store and the online hold are limited apart. I read both only in summary, and say so.
+- **So my answer is no, as a single bound on the sum,** unless the draft means C as a rate. One c, with the told span T_present, would give both.

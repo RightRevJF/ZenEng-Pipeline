@@ -94,3 +94,61 @@ The listener starts as if it had already heard n0 group ends fall on a long note
 - **No false end is added anywhere.** Every end the rule finds is one my finder finds too.
 - **What is still missing is returns, not signs.** Song 4's inner returns, song 7's return, and three of song 5's ends are left. Song 5's second stanza ends on silences after short notes, after its first stanza taught long notes, and its first-stanza lines repeat with changed endings. These need the return figure (an opening met again) and units of units. That is the second need, not yet built.
 - **For the draft:** the sign prior is one observation, stated as a listener constant and not fitted. It belongs in "what is still told" beside the 20 cents.
+
+## Answers to THE_ONE_STATE's questions 1 and 2, and to the maintainer's point of 15:04 (26 Dec, 15:20)
+**Question 1. Is the return, as a sign, the same evidence as the price of a unit met before? Yes, and it should be counted once, in the cost, on one condition.**
+- My return sign says a line has ended when its opening figure begins again. In the cost rule, a cut just before a returning figure makes the next unit a reuse, which is cheap. So the cut's gain is already in the cost, and adding the sign as well counts the same evidence twice.
+- **The condition:** my sign fires on the opening figure alone (3 notes). A cost rule over whole lines gains nothing until the whole line comes back. That is why the_one_rule missed song 7's return and song 4's inner returns.
+- So the return is counted once, in the cost, **only if units of units reach down to the figure:** a line's opening figure must itself be a unit, priced as a reuse when met again.
+- Then the return is a reuse at the figure level, and my sign is dropped as a separate term. Without that level, dropping the sign loses those ends.
+
+**Question 2. Does an added entropy term count twice what the unit's chance of ending already says? Yes, when the store knows the unit, so it should not be added as evidence. It should be kept as a reading to check against.**
+- In the one state, the chance that a unit ends is already the posterior. The entropy of what comes next is a consequence of it:
+  - inside a known unit the next note is foretold, so entropy is low;
+  - at its end the next note is the first of any unit, so entropy is high.
+- Adding entropy as a further term would count the same thing again.
+- It carries something of its own only where the store is thin and the next-note chance comes from the notes' own alphabet, not from units. Even there it is the model's own prediction, not new evidence from the song.
+- **So: not an input. Hansen et al.'s finding becomes a check with teeth:** the one listener's settled cuts should fall where its own next-note entropy is high. If they do not, the state is wrong somewhere. That fits step 4's call for checks that can fail the listener.
+
+**The maintainer's point (15:04): the sign prior is told; list it so.** Agreed, in plain words: **the listener is told that long notes and silences are what line ends look like.** That belongs in section 7's "still told", beside the 20 cents. Its size (one imagined observation) was swept and does not matter, but the telling does.
+
+**Does the cost rule, with nothing told, ever favour a long note? Yes, sometimes, and my runs say when.** With no prior (n0 = 0, the_one_rule):
+
+| Song | Long-note weight learned, with nothing told |
+|---|---|
+| 2 | +3.8 bits |
+| 4 | +4.5 |
+| 6 | +3.1 |
+| 7 | +3.1 |
+| 1 | **−0.2** |
+| 5 | **−0.7** |
+
+- **On songs 2, 4, 6 and 7 the cost rule finds lines first, because lines repeat early.** Its cuts happen to fall on the long notes, and the long note is then learned as an end. **There the listener comes by the sign itself.**
+- **On songs 1 and 5 the first thing that repeats is a half-song or a stanza.** The cost rule cuts there, and learns long notes as not ends. The telling is needed only there.
+- **So what the one rule would need, to come by the sign itself on every song,** is a reason to cut a long half-song into its lines before any line has repeated. Two candidates, neither yet built or read:
+  - **the limit C**, if a unit too long to hold must be cut, and the cheapest cut inside it is where the pending cost falls most;
+  - **the beat**, if a long note is one beat on which more than one kind of next note is likely.
+- Either would make the long note an end by cost and limit alone, and the told prior could then be dropped. Until one is shown, it stays told.
+
+## Added 26 Dec, 15:50: units of units down to the figure (`the_one_rule3.py` → `the_one_rule3.txt`; my answer to question 1, tried)
+A new line whose opening figure (3 notes as class and kind) is a known line's opening is priced as a pointer to that figure, log₂((F+1)/count), plus its other notes. The return has no sign of its own; it is counted once, in the cost. The sign prior is n0 = 1, as told.
+
+| Song (lines) | Prior only | Prior and figures | Bits (prior only → with figures) |
+|---|---|---|---|
+| 1 (8) | 7 | 7 | 43.3 → 43.3 |
+| 2 (5) | 5 | 5 | 107.3 → 107.3 |
+| 4 (8) | 6 | 6 | **57.8 → 48.1** |
+| 5 (8) | 5 | 5 | 71.9 → 71.9 |
+| 6 (4) | 4 | 4 | 39.3 → 39.3 |
+| 7 (4) | 3 | **4, the return found** | **46.8 → 42.1** |
+
+No false end on any song.
+
+**What it says:**
+- **Question 1 is answered by the build.** With the figure as a unit, song 7's return is found by the cost alone, and the cost prefers it (4.7 bits cheaper). My return sign can be dropped as a separate term, as formulas proposed.
+- **Song 4's inner returns are figures moved along the scale:** 7 6 5 then 6 5 4, the same intervals a step lower. My figures are keyed by absolute class, so a moved figure is not "met before". The figure level makes song 4 9.7 bits cheaper but still does not cut there.
+  - **Needed:** formulas' fifth change, the figure moved along the classes heard, priced as a pointer plus the move.
+  - That ties to OPEN_QUESTIONS 9, whether a moved figure begins a line. Here the cost rule would decide it.
+- **Song 5's second stanza still locks in.** Its lines end on silences after short notes, and its first stanza taught long notes, not silences. Its stanza-2 ends are not cut early, so silences are counted as falling on non-ends. The silence weight sinks to +0.2, and the told prior of one observation is outweighed. This is the same self-confirming error as before, now for a sign the song changes halfway (song 5 was built for this).
+  - What would mend it is not a bigger prior, which would be fitting. It is a reason to cut that does not come from the signs: a stanza-2 line is the same pitches as a stanza-1 line with only the last length changed, a unit met before with one change, priced by formulas' changes.
+  - So the second need, units of units with changes, reaches songs 4 and 5 by formulas' changes, not by more signs.
