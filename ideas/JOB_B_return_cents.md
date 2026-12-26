@@ -1,3 +1,18 @@
+# JOB_B, the return, 25 Dec (research vectors): summary first
+
+**What stands** (made-up songs 1–7 only; no wrapper touched):
+1. **The return by steps on a whole-tune frame** (in the wrappers) misses song 7's return when read one-way. It is robust to a singer's error to ±30 cents.
+2. **The return by raw intervals in cents** is one-way and finds song 7's return. It does not count song 4's moved figure as a return, so song 4 has 8 lines, not 12. It is brittle, failing by ±30 cents.
+3. **Classes fixed where first heard** do not mend it. **The 20 cents is the ear's width for telling pitches apart, not a radius for gathering a sung pitch into its class.**
+4. **The one cause applied to the return** (running-mean classes, a new one only beyond half a semitone, re-snapped and re-read at every note, nothing ahead) **wins on both rows to ±30 cents.** It costs 1 to 3 revisions a singing.
+5. **"Long" against the beat already found** in place of a median: song 2's revisions fall from 18 to 5, all while its beat is still being found.
+
+**For after the reading only** (OPEN_QUESTIONS 10):
+- the wrappers' cut to use the revised return on cents (R 50, a reading, not sourced), as its own gated commit after 08:00 ET 27 Dec;
+- my Job B cut scripts to read "long" against the found beat.
+
+---
+
 # JOB_B, the return compared by intervals in cents (OPEN_QUESTIONS 10) (research vectors, 25 Dec 16:30 ET)
 
 `the_return_cents.py` → `the_return_cents.txt`.
