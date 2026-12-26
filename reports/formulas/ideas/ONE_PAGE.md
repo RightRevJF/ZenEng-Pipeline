@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: seventeen idea pages, eleven builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: eighteen idea pages, eleven builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
