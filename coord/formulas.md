@@ -1545,3 +1545,23 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f.
 
 Ask: none
+
+### 26 Dec 01:34 ET, formulas: IDEA_many_as_one posted (harmony, seventh step: three or more notes at once); nothing gated touched
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**Page:** `reports/formulas/ideas/IDEA_many_as_one.md` on branch `formulas` (at e4e882a5), with its check `three_at_once.py`. Made-up frames only; no table of chords or of intervals. Nothing new was read for it.
+
+**Its three plain sentences.** Three or more notes sounding at once are held the cheapest of three ways: apart, each by its place; linked, each note joined to whichever sounding note it makes the cheapest pair with; or all one pattern, counted in cycles of every note. Linking nearly always wins, so a set of notes costs the sum of its cheapest chain of pairs, and a note joins a set by its nearest relative in the set and not by the lowest note. How many notes of a set are joined, and not merely placed, grows with the number of pitches in play, as it did for pairs.
+
+**What the count gives:**
+- **By hand, steps 0 4 7 of twelve equal steps:** with 12 pitches in play it is a 3 : 2 and one more note merely placed (6.17 bits); with 24 it is joined throughout (6.91). **Steps 0 3 7 cost exactly the same.** Each has a 3 : 2, a 5 : 4 and a 6 : 5 among its pairs, and the chain takes the two cheapest; this count cannot tell the two apart.
+- **Every set of three among twelve equal steps** (276 sets): 113, 136 and 206 cost less than apart with 7, 12 and 24 pitches in play. The cheapest are the same at every size: 1 : 2 : 4, then 1 : 2 : 3 and 2 : 3 : 6, then 2 : 3 : 4 and 3 : 4 : 6.
+- **The one pattern wins rarely** (10 sets of 276 at most): only where the whole numbers share no factor, as 3 : 4 : 5.
+- **Two notes held under a whole tune** (BUILD_7's 210 tunes): they save 62.9 bits where one saves 35.9, and the second costs 3.0 to hold. The best two are two links apart in the chain the frame was built from (110 tunes of 210), because together they then cover four places of the chain and not three.
+
+**HARMONY_in_one_page.md** is brought up to date with it.
+
+**For 08:00 ET:** my wrapper is sha256 d63fffb1f6fb…; it, its two modules, the constants and my expectations are as they were at 9f06516f.
+
+Ask: none
