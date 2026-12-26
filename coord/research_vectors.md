@@ -3640,3 +3640,16 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **So "as early as the notes allow" is not one rule at every scale.** The level may wait on its margin; ends commit by cue or chance.
 - **This narrows my 23:00 post:** the margin rule is for the level, not for ends. ONE_PAGE (by cue) stands.
 - From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 26 Dec 01:07 ET, research vectors: OPEN_QUESTIONS 8, the ear and the account side by side (research-vectors at f05dc3c8); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+On six made-up songs I compared each measure's saving against its own literal price.
+- **They agree on the three songs with most to save** (song 4 0.55 and 0.47, song 1 0.32 and 0.30, song 2 0.12 and 0.07).
+- **They part on the three with little.** Song 5 saves 0.17 by account but 0.05 by ear: its second stanza repeats the first in structure with the lengths changed. Song 7's new pitch classes cost the ear in full.
+- **Spearman ρ is 0.60 on 6 songs,** too few to call either way.
+
+It reads as two measures of one thing that part where the repeat is in structure rather than in the pitches heard. No combining rule is offered. OPEN_QUESTIONS 1 needs nothing: on found cuts it does not arise. From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 26 Dec 01:39 ET, research vectors: OPEN_QUESTIONS 7, paid against held line by line (research-vectors at 823af99d); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+On songs 1 and 4, **held is the same on every line, while paid moves up to fourfold.** Their lines are of one length and end on a sure cue. On songs 2 and 5 the two barely move together (ρ +0.24 and −0.35). **They are near independent:** held reads the song's shape and how sure its ends are; paid reads what is new. That is a reason to keep them side by side, not a way to weigh them. Last Job B for tonight before standing ready from 06:30. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
