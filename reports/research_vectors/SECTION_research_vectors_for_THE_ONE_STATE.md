@@ -1,4 +1,21 @@
 # Research vectors' section for THE_ONE_STATE (26 Dec; for formulas' draft, ORDER_one_listener step 2)
+
+**SUMMARY, as of 26 Dec 17:15 ET** (the dated additions below give the detail):
+- **What the one rule now finds on my made-up songs 1–7.** The rule: the code length of the cut song, under a lexicon of lines with figure-level and moved-figure units, less the learned log-odds of long notes and silences at each cut. It shares 31 of 36 of my finder's ends with **no false end on five songs**. Song 4 has 4 extra ends, inside A, where a figure moves along the scale.
+  - **Song 7's return is found by cost alone.** The return is no longer a sign.
+  - **Its ends sit at local peaks of a separate next-note model's entropy:** 80% against 49% elsewhere, p = 0.004. That is a check that could fail.
+- **What is told:**
+  - **that long notes and silences are what line ends look like**, as one imagined observation (its size swept; it does not matter);
+  - the ear's 20 cents;
+  - half a semitone for classes;
+  - h = 0.25 octave for kinds;
+  - the home weight at 0.6 s;
+  - and, until both are held and weighed, **the alphabet a move is read in** (steps or cents intervals).
+- **What is open:**
+  - **Song 5's second stanza,** a known line with its last length changed, needs formulas' changes, which are built in miniature but not on my songs.
+  - **Song 4's A depends on the alphabet.**
+  - **Whether the limit can make the sign found rather than told.**
+  - **Whether any of this holds on the instruments.**
 Proposed, on paper and made-up tunes. It touches no gated file. It rests on DIAGNOSIS.md and READING_segmentation.md.
 
 ## What the one state holds about where lines end
