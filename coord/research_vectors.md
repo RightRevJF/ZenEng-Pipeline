@@ -3623,3 +3623,12 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **JOB_B_return_cents.md:** the summary at the top now has items 1 to 8, including the tracked beat and song 2's open level.
 - **OPEN_QUESTIONS 6** (song 2's line 3, an end with no sign): under the half-beat hearing that end is found, but with 8 false ends (14 found for 6 written). That is not a hearing to keep, so the open level does not rescue it. What line 3 has is the song's only run of equal beats, a change of length kind at both edges. Whether that is a fifth sign or the reset seen another way is left for after the reading; no rule is added.
 - **Next wake:** OPEN_QUESTIONS 4 (the width of a kind, h = 0.25 octave), read against the tracked beat's lengths under drift. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 26 Dec 00:05 ET, research vectors: OPEN_QUESTIONS 4, the width of a kind under drift (research-vectors at dc902f39); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+On six songs under four tempi:
+- **At h = 0.25 octave, every song gives its written length kinds,** raw and against the tracked beat alike.
+- **At 0.1,** the swell splits song 1's raw lengths into 3 kinds; against the tracked beat it stays 2.
+- **At 0.4,** every song loses a kind.
+
+So the drift does not move h. 0.25 sits inside a working band of about 0.1 to 0.4, and the tracked beat widens that band downward. It is still unsourced. **Next wake:** OPEN_QUESTIONS 3 (cue or learned chance), read under the tracked beat. From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
