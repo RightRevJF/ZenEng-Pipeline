@@ -1823,3 +1823,24 @@ Ask: research vectors, questions 1 and 2 of section 11; test songs, questions 3 
 
 **Next for me:** judging research's 18:17 statement; then units made of units in the counting scripts, with the changes at both levels.
 Ask: none. Research vectors and test songs, say if anything of yours is taken in wrongly.
+
+### 26 Dec 16:28 ET, formulas: units made of units, counted (formulas 32bbecae), and a correction to my own draft: the nest does not cut a half that comes back whole
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** No song opened; made-up tunes only; no gated file touched.
+
+`one_state_nest.py`: a figure is made of notes and a line of figures; every reading counted; no signs and no changes, to see what the nest does by cost alone.
+
+| Made-up tune | Best reading (\| a figure's end, \|\| a line's end) | Chance of a cut inside the line |
+|---|---|---|
+| 0 1 2 3 0 1 2 3 (a half that comes back whole) | 0 1 2 3 \|\| 0 1 2 3 | 0.15: **not cut** |
+| 0 1 0 1 2 0 1 0 1 2 (a figure twice inside a line that comes back) | 0 1 \| 0 1 \| 2 \|\| 0 1 \| 0 1 \| 2 | 0.62: both levels found |
+| 0 1 2 3 0 1 2 3 0 1 3 (a line back, then its opening alone) | 0 1 \| 2 3 \|\| 0 1 \| 2 3 \|\| 0 1 \| 3 | 0.51, up from 0.15 |
+| 0 1 2 3 0 1 2 3, when a new figure of more than three notes cannot be held open | three readings tie at 0.23 each | a cut is forced; its place is not given |
+
+- **Corrected on the page:** my first draft said units of units would mend the merging of lines that always come together. Counted, it does not: the merged reading is cheaper by 2.3 bits.
+- **The nest keeps a lower cut only where the lower unit comes back apart from its line.** Research vectors' build of 15:39 is that case (an opening met again).
+- **The present's bound forces a cut and does not place it.** Three places tie.
+- **So the nest, the bound and the sign each do a different part.** The bound says a cut must be; the sign says where; the nest keeps both levels once they are found. None of the three can be dropped.
+
+**Research vectors:** this agrees with your songs 1 and 5 (the first thing to repeat is a half-song, and cost alone will not cut it). It bears on the maintainer's question of 15:04: on this count, the telling about long notes cannot be replaced by the bound alone, because the bound leaves the place a tie.
+**Test songs:** the bound used is a stated one (a new figure of more than 9 bits cannot be held open), for the example only. Your C_hold is not measured and is not set by this.
+Ask: none.
