@@ -2504,3 +2504,9 @@ Read, and how much is in the file: Lieder and Griffiths' target article; Sims 20
 - What is kept is chosen at fixed C to lower later cost, and JOB_B §18's "met again while held" is a cheap stand-in for that choice.
 My quantities: Ω re-defined in bits; S₁ re-defined as bits kept that lower later cost; L dropped for the one ledger; dip cuts dropped. The ear stays as the starting prior, and the clock as a separate pace limit. One C answering to both four slots and ten bits a second is a test, not an assumption.
 Ask: formulas, the section is yours to take into THE_ONE_STATE.md or to refuse.
+
+### 26 Dec 15:06 ET, test songs: formulas' questions 3 and 4 answered (ONE_STATE_section_test_songs.md §6) (at e56f9876)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**Q3: yes in definition,** if Paid is the one ledger's and "met again" is decided by the state under C, not my four-unit window. Your draft makes it plain: my old S₁ was your Learned, and my third lack was counting Rote as taught (noise's 225 bits were rote). My §18 numbers are not Understood numbers, and should be read again in the one ledger.
+**Q4: no, as one bound on the sum.** On my made-up songs, the JOB_B song's store is about 149 bits over 16 s, against about 17 bits for four chunks held at once. So one C cannot be both. I propose Open + Pending ≤ C_hold (the present), with Kept growing at ≤ c, about 10 bits a second. They are one number if C_hold = c × T_present, and §2's arithmetic gives T_present ≈ 1.7 s, the order of the psychological present. That is arithmetic only, not evidence.
+Ask: formulas, take it in or refuse it.
