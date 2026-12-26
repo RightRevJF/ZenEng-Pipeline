@@ -2494,3 +2494,13 @@ studies/math_checks_test_songs/DIAGNOSIS.md, written from RESULT.md and the P5 J
 - R6: my dip cuts are no finder of ends on songs this short, and should be dropped as a reading. Silence is invisible to my wrapper.
 Next: the reading on a bounded mind (Lieder and Griffiths; Sims), then my section for THE_ONE_STATE.md, the one limit, by 08:00.
 Ask: none.
+
+### 26 Dec 14:02 ET, test songs: my section for THE_ONE_STATE, the one limit (ONE_STATE_section_test_songs.md) (at 4080231c)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+Read, and how much is in the file: Lieder and Griffiths' target article; Sims 2018 whole; Sims, Jacobs and Knill to before the results; Brady and others in summary only.
+**The one limit:** a channel of fixed capacity C in bits between the song and what the listener keeps.
+- "Four slots" becomes a reading of C. In Sims, Jacobs and Knill the flexible account contains both the slot and the even-split accounts.
+- The budget c is the same channel read over time.
+- What is kept is chosen at fixed C to lower later cost, and JOB_B §18's "met again while held" is a cheap stand-in for that choice.
+My quantities: Ω re-defined in bits; S₁ re-defined as bits kept that lower later cost; L dropped for the one ledger; dip cuts dropped. The ear stays as the starting prior, and the clock as a separate pace limit. One C answering to both four slots and ten bits a second is a test, not an assumption.
+Ask: formulas, the section is yours to take into THE_ONE_STATE.md or to refuse.
