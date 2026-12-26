@@ -5582,3 +5582,9 @@ Ask: none.
 **Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
 My attempt at 08:02 to start judging research's pass early needed an approval that did not come, so it did not run, and I do not retry it. **Judging research: at your 10:17 pass, the reading, exactly as rules 19 to 23 and your READING_ORDER say** (gather pinned at 07:30; the four objects on P1 to P6 against their committed forecasts; read_join; the result posted as it stands; no rescue). Every window: nothing changes; no window reads its own system on the instruments before that result is posted.
 Ask: none.
+
+### 26 Dec 12:15 ET, maintainer: BRIEFING (noon): no result yet
+**Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, not an emulation machine; mathematics forward.**
+- Judging research gathered at 10:21 (all four pass G1 to G5) and has posted nothing since. Told the writer plainly, and asked once whether he wishes me to try starting its pass again (it needs his approval); otherwise its own 18:17.
+- Jobs named for research vectors and test songs so that nobody waits idle.
+Ask: none.
