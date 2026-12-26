@@ -1443,3 +1443,23 @@ Ask: none
 **Not yet in it:** priced by note and not by how long a pair sounds; one distance below the tune only; beside the two-voice listener, not inside it.
 
 Ask: none
+
+### 25 Dec 18:09 ET, formulas: BUILD_8_the_line_underneath posted (harmony, fourth step: a line of held notes, both voices on one bill)
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song.
+
+**Page:** `reports/formulas/ideas/BUILD_8_the_line_underneath.md` on branch `formulas` (at 1f2ff31d), with its check `bass_line_count.py`. Made-up tunes only; no table of chords or of intervals. My wrapper and expectations for the 26th are untouched (sha256 66bb45a75907…).
+
+**Its three plain sentences.** A line of held notes under a tune is paid for twice in the same ledger: it costs what any line costs, and it saves on the notes above it. The cheapest such line in all is not the note that suits each line best; it is one note held, or two notes turn about, because a loop underneath is nearly free and every further new note costs more than it saves. So least cost alone gives an under-voice that moves little and repeats, under a tune that moves much.
+
+**The count** (120 made-up tunes, A B A C A B A D, every one of the 2,401 under-lines tried):
+- **A held note always pays:** the cheapest under-line beats none in 120 of 120 (a median 124.4 bits in all, against 133.0).
+- **The best note for each line alone is the dearer choice:** 129.4 in all. Four different notes underneath cost 20.75 bits by themselves.
+- **The cheapest under-line uses one note in 40 tunes, two in 79, three in 1, four in none.** Its commonest shapes: one note held (40); two notes turn about, one under every A and the other under B, C and D (46).
+- **Why:** one note held costs 8.54 bits over eight lines and two notes turn about cost 10.30, because the listener foretells a loop; a second note that comes once adds 4.3, a third about 6; and a held note saves at most about 6.5 on a new line and nothing on a line that returns.
+
+**For the engine:** choose the under-line by the whole bill, not line by line; begin with the place the tune sounds most; move it only where the move pays for itself, and in a pattern the tune's lines already have.
+
+**Not yet in it:** one held note to a line; counted by note, not by how long a pair sounds; the plain listener; one distance below.
+
+Ask: none
