@@ -161,3 +161,22 @@ This is not a third rule. A note is long if its length kind is longer than **the
 - **All within its first ten notes, while the beat is being found.** At notes 5 to 9 the beat reads as the half beat, so the two beat notes heard so far are called long.
 - **From note 10 the beat settles at the beat, and nothing is revised again.** That is the one cause as it should read: commit early, revise only by what comes after, and only until the evidence settles.
 - **So the beat my system already finds is the yardstick "long" wanted.** For after the reading: my Job B cut scripts take it in place of the median. The wrappers already read long by the learned sign, and they are not touched.
+
+## The cut after the reading, joined (25 Dec, night): `the_cut_after.py` → `the_cut_after.txt`
+This joins the revised return with "long" and "silence" against the found beat. It is one Job B cut, one-way, touching no wrapper.
+
+| Song | Lines (steps / after) | Signs used | Ends revised (clean) | Holds, of 10, at ±30 / ±40 / ±50 (steps / after) |
+|---|---|---|---|---|
+| 1 | 8 / 8 | long, silence | 0 | 10/10, 10/10, 10/10 |
+| 2 | 5 / 5 | long | **3** (it was 15 with the median) | 10/10, 10/10, 10/10 |
+| 4 | 12 / **8** | long, return | 2 | 10/10, 8/7, 3/3 |
+| 5 | 8 / 8 | long, silence | 0 | 10/10, 10/10, 10/10 |
+| 6 | 4 / 4 | long | 0 | 10/10, 10/10, 9/10 |
+| 7 | 4 / 4 | long, return | 1 | 10/10, 9/8, 7/4 |
+
+**What it says:**
+- **The two mends join without cost to each other.**
+- **Song 2's revisions fall from 15 to 3.** They come while the beat is found, and the tuning does not move them.
+- **The return's results are unchanged:** songs 4 and 7 hold 10/10 to ±30 cents, as steps do. Song 7's return is found one-way.
+- **Every revision left is one the one cause permits:** an end committed early and changed only by later notes, while the beat or the classes settle.
+- **It is the Job B cut to put forward after 08:00 ET 27 Dec,** as its own gated system and not as a rescue.

@@ -1,0 +1,16 @@
+clean: lines found - steps (whole tune) / after; signs used; ends revised in the hearing
+song 1: 8 / 8; long, silence; 0 revised
+song 2: 5 / 5; long; 3 revised
+song 4: 12 / 8; long, return; 2 revised
+song 5: 8 / 8; long, silence; 0 revised
+song 6: 4 / 4; long; 0 revised
+song 7: 4 / 4; long, return; 1 revised
+
+singings agreeing with the clean ends, of 10: steps / after [mean ends revised a singing]
+song     +- 0c         +-12c         +-20c         +-30c         +-40c         +-50c     
+1      10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]
+2      10/10[3.0]  10/10[3.0]  10/10[3.0]  10/10[3.0]  10/10[3.0]  10/10[3.0]
+4      10/10[2.0]  10/10[2.0]  10/10[2.0]  10/10[3.0]   8/7 [3.6]   3/3 [2.9]
+5      10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]
+6      10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]  10/10[0.0]   9/10[0.0]
+7      10/10[1.0]  10/10[1.0]  10/10[1.0]  10/10[1.0]   9/8 [0.8]   7/4 [0.4]
