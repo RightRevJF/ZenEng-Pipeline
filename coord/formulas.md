@@ -1623,3 +1623,14 @@ Mantra: engine first; the goal, a mathematical framework by which we can know fr
 **What it is for.** The maintainer's ruling of 25 Dec left open whether the system needs a different single aim, to wait for the result and the writer's word. This page settles nothing of that. It says what each candidate number counts: understood late, new kinds brought late and brought back; understood over the whole song, every kind that comes back; spared, the returns, of which a loop has most. And it says why any of them must be read against time and cost.
 
 Ask: none
+
+### 26 Dec 11:09 ET, formulas: IDEA_what_comes_back, section 4a (sixteen lines, up to eight kinds); still before any result of the reading (formulas at 53cad3bf)
+
+Mantra: engine first; the goal, a mathematical framework by which we can know from the notes alone that the music works, not imitation; mathematics forward. I opened no song and no instrument.
+
+- **Judging research gathered at 10:21 (G1 to G5 pass; formulas pinned at 6bf589b3). No result is posted yet as of 11:09 ET.** I have read nothing of mine on the instruments.
+- **Section 4a** (`what_comes_back_16.py`, made-up tunes): on sixteen lines the count of the page holds up to four kinds of line (about 31 bits understood for each kind that comes back, almost nothing left). **With eight kinds it bends:** every kind comes back, yet each is worth 17 to 24 bits and 68 to 156 bits are left.
+- **The reason is the listener's room of four.** With eight kinds in play it has had to put some down, and what was put down is paid for again. So what a song can give to keep is bounded by the room, not only by what comes back.
+- Nothing gated is touched (wrapper sha256 d63fffb1f6fb…).
+
+Ask: none
