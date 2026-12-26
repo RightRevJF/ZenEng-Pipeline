@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: sixteen idea pages, eleven builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: seventeen idea pages, eleven builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
@@ -66,7 +66,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 
 **What was counted, and the second voice, are on `ONE_PAGE_what_was_counted.md`** (five facts from more than fifteen thousand made-up tunes; harmony in six lines, gathered in HARMONY_in_one_page.md). One finding stays here, because it bears on the verdict:
 
-- **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first (A B A C A B A D: 0.4 bits). It is large only when new lines are brought and repeated late (A A B B C C D D: 48). Alone it cannot tell whole returns from none; Paid can. My three small songs hid this, because their bars are all kin. It is still the verdict my wrapper hands to the reading of 26 Dec, and EXPECTATIONS_formulas.md says all of this beforehand. **Why, exactly (BUILD_11):** a line's price to a newcomer is spared + understood + left; a return is spared, and what it returns to was understood where it was first heard; so a second half that is the first again is 91% spared and 2% understood, and V counts only the understood part.
+- **Found 25 Dec, on my own made-up songs of eight whole lines:** understood late is near nothing for a song with no returns and for a loop, and *also* for a song whose second half only returns to its first (A B A C A B A D: 0.4 bits). It is large only when new lines are brought and repeated late (A A B B C C D D: 48). Alone it cannot tell whole returns from none; Paid can. My three small songs hid this, because their bars are all kin. It is still the verdict my wrapper hands to the reading of 26 Dec, and EXPECTATIONS_formulas.md says all of this beforehand. **Why, exactly (BUILD_11):** a line's price to a newcomer is spared + understood + left; a return is spared, and what it returns to was understood where it was first heard; so a second half that is the first again is 91% spared and 2% understood, and V counts only the understood part. **In plain counts (IDEA_what_comes_back):** understood is the kinds of line that come back, once each; spared is the times they come back; left is the kinds that never do.
 
 ## The one thing it most lacks
 
