@@ -46,6 +46,11 @@
      - **What line 3 has** that no sign of mine reads: it is the song's only run of equal beats (5 6 7) between runs of half beats, so a change of length kind falls at both its edges.
      - Whether a change of rhythm is a fifth end-sign, or only the reset seen another way, is left for after the reading. No rule is added.
 7. **The two loads, what is paid (bits a second) against what is held (slot-seconds).** They read differently line by line. They belong side by side; how they are to be weighed together is open. JOB_B_rate.
+   - **Line by line on four songs** (paid_and_held, 26 Dec):
+     - **On songs 1 and 4, held is the same on every line** (1.5 and 3.5 slot-s), while paid moves fourfold (song 4: 4.25 to 1.0 bits a second). Their lines are of one length and end on a sure cue, so held has nothing to tell apart.
+     - **On songs 2 and 5 they barely move together:** ρ = +0.24 and −0.35, on 6 and 8 lines.
+     - **So the two are near independent.** Held reads the song's shape (how long a group stays open, and whether its end is sure). Paid reads what is new in it. A line can be dear and easy to hold (song 4's line 1), or cheap and held longer (song 5's second stanza, where the end waits on a silence).
+     - That is a reason to keep them side by side, not a way to weigh them together, which stays open.
 8. **The ear and the compression read the same song differently** (song 2: cheaper a note to the ear, dearer to compress). Both are in bits; how they combine is open. JOB_B_the_ear.
    - **Ranked on six songs** (ear_and_account, 26 Dec). Each measure's saving against its own literal price:
 
