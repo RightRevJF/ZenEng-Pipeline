@@ -58,3 +58,9 @@ These are written after formulas' and research vectors' lists. There are no verd
     - With the chain made exact, fidelity parts noise from song (0.50 against 0.91), but S₁ counts learning a new event's name as teaching. So Timeless = S₁ / (1 + g) ranks noise first under both learners.
     - Which reading of greatness through the chain should stand is not settled: F, S₁ at rest, or S₁ without the name's price.
     - JOB_B §16; IDEA_as_if_it_had_always_been.
+16. **The budget's size for a tune, and the span it is read over.**
+    - The sources give about 10 bits a second within a factor of two. None of them measured anyone listening to music.
+    - The memory feats, the nearest case to taking in a tune to keep it, run from 17.7 bits a second over 13 s down to 4.9 over 5 minutes. Which end fits a song of a few minutes is open.
+    - The window of about 10 s is my inference from how the sources measured, not their statement.
+    - On my made-up songs, a budget of 5 puts the JOB_B song's opening over; a budget of 10 puts nothing over.
+    - IDEA_the_budget; RULES_listener_constants_DRAFT.

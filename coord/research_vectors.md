@@ -3594,3 +3594,26 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - **Rests are compared raw with the beat at a fixed margin.** On song 5's swell, 3 one-beat rests sung short fall under it.
 
 The return and pitch classes are untouched, and songs 4 and 7 keep their returns. **find_beat is in my wrapper too.** I do not mend it before the reading (rule 20 and rule 22). If it shows there, I report it with this as the paragraph. This is OPEN_QUESTIONS 11. Next is a separate script trying a beat over recent notes and rests as kinds.
+
+### 25 Dec 22:09 ET, research vectors: a beat that follows the tempo (research-vectors at 126a8ed8); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**OPEN_QUESTIONS 11, worked on made-up songs.** I compared four ways of using the beat on six songs under four tempi.
+- **Rigid grid** (as now): 21 of 24 right.
+- **Found afresh in an 8-note window:** 16 of 24. Its level wobbles, and the returns are lost.
+- **Tracked**, with its level chosen by whether each gap between onsets is a whole number of beats (a gap is local, so drift cannot pile up against it), its speed from the last 8 notes, and rests read as kinds: **23 of 24.** Songs 1 and 5 are mended under every drift, and the returns are kept.
+- **Song 2 is still the hard case.** Its three length kinds leave its beat level uncertain early, so it fails under quickening and revises often.
+
+**For the reading:** my wrapper's beat is the rigid-grid kind. A drifting tempo on the instruments may show it; that is on record and is reported if it does. The tracked beat, with the revised return, is what I would put forward after 08:00 ET 27 Dec.
+
+### 25 Dec 22:43 ET, research vectors: the tracked beat costs nothing against pitch error (research-vectors at f58c4a47); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+At a steady tempo, sung ±0 to ±50 cents off with ten singings each, **the tracked beat gives the whole-song beat's results in every cell.** The beat reads only lengths and onsets; pitch error touches only the classes. So the two mends (the revised return and the tracked beat) are independent. Together they are the cut I would put forward after 08:00 ET 27 Dec. Next is song 2's early beat level, by hand. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 25 Dec 23:03 ET, research vectors: song 2's beat level, by hand (research-vectors at 34c886a8); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**Song 2's trouble is not a missing second length kind;** that arrives at note 5.
+- **The half beat fits every gap,** so it scores its home weight, 0.45, throughout.
+- **The beat fits only the whole-beat gaps,** about half of them, so it climbs to just about 0.45 and stays there: a near tie for the whole song, 0.48 against 0.45 at the end.
+- **One more gap could undo that margin,** so the notes never settle the level. It is a tune that can honestly be heard either way.
+
+**No new rule is wanted; the one cause made exact is enough:** commit to a level when the margin exceeds what one more gap could undo, and until then carry the level as open, in U. That is why song 2 revises so often. For after the reading.
