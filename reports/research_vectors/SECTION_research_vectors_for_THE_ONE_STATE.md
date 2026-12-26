@@ -49,3 +49,48 @@ Held until after 08:00 ET 27 Dec, by the order. One I owe now:
 - **It must do better where they are weak** (unsigned ends: 17%).
 
 If it does worse on either, the rule is wrong, not the signs.
+
+## Added 26 Dec, afternoon: the one rule tried on my made-up songs, and it fails as GGJ warn (`the_one_rule.py` → `the_one_rule.txt`)
+- **The rule as built.** Each cut costs the code length of its lines under a Dirichlet-process lexicon: a reuse costs log₂((N+1)/count), and a new line costs log₂(N+1) plus its notes at log₂(classes) + log₂(kinds) bits each. From that is taken the learned log-odds of the long-note and silence signs at the cut, each learned with half counts from the best path's own cuts, a never-heard sign weighing 0. The best cut is found by a left-to-right search.
+
+| Song | The_cut_after's ends | One rule (batch and one-way the same, except song 2) | Learned weights (bits) |
+|---|---|---|---|
+| 1 | 8 lines | **2 units of 11 notes** | long **−0.24**, silence +3.46 |
+| 2 | 5 | 5, the same (one-way adds one) | long +3.85, silence +2.26 |
+| 4 | 8 | 6 (the inner returns not cut) | long +4.54, silence +2.66 |
+| 5 | 8 | **4** (the first stanza whole) | long **−0.71**, silence +3.68 |
+| 6 | 4 | 4, the same | long +3.13, silence +1.91 |
+| 7 | 4 | 3 (the return not cut) | long +3.06, silence +2.32 |
+
+**Why it fails, and what the one state needs because of it:**
+1. **Undersegmentation, exactly GGJ's unigram failure.**
+   - Song 1's second half repeats its first, so the cheapest code stores the half-song as one unit.
+   - With no context between units, nothing makes the lines inside it worth naming.
+   - **Needed: units made of units** (formulas' nest), so that the half-song is priced as its lines, and a line used twice inside it is cheaper than a half-song used twice.
+2. **The signs are learned from the rule's own cuts, so a wrong start locks in.**
+   - A never-heard sign weighs 0 and a cut costs bits, so the first cuts can come only from reuse.
+   - On songs 1 and 5 the first reuse is the whole half or stanza. After that, long notes are learned as non-ends (−0.24, −0.71), and the error confirms itself.
+   - My present finder escapes only because it starts from a cue: a long note ends a group.
+   - **Needed: a starting prior on the signs.** It is not learned from zero; it is the listener's own expectation that a long note or a silence ends a group, as GTTM's grouping rules and Pearce's finding that rests are the most reliable cue say. It would be revised by what is heard.
+   - It is a constant of the listener, like the ear's 20 cents, and must be stated, not fitted.
+3. **Returns are not in it yet.** Song 7's return and song 4's inner returns need the figure-level reuse that my return carries (a line's opening figure met again), not only whole lines met again.
+
+**So the test I set it, to keep my finder's results where signs are strong, fails on songs 1 and 5.** It keeps them on 2 and 6. **This is the order's point 3 working as it should:** the one rule is right in form, but a cost-only learner with no prior and no nest undersegments. The draft should carry the nest and a stated sign prior, or it will fail this way on the instruments.
+
+## Added 26 Dec, 15:00: the first need built, a stated sign prior (`the_one_rule2.py` → `the_one_rule2.txt`)
+The listener starts as if it had already heard n0 group ends fall on a long note and n0 on a silence, then revises by what it hears. The whole sweep is reported, so that n0 is not chosen to make the ends agree.
+
+| Song (lines) | n0 = 0 | n0 = 1 | n0 = 2 | n0 = 4 |
+|---|---|---|---|---|
+| 1 (8) | 2 (long −0.2) | **7** (long +5.0) | 7 | 7 |
+| 2 (5) | 5 | 5 | 5 | 5 |
+| 4 (8) | 6 | 6 | 6 | 6 |
+| 5 (8) | 4 (long −0.7) | **5** (long +5.3) | 5 | 5 |
+| 6 (4) | 4 | 4 | 4 | 4 |
+| 7 (4) | 3 | 3 | 3 | 3 |
+
+**What it says:**
+- **The prior must exist, but its size does not matter.** One imagined observation and four give the same ends on every song. With none, songs 1 and 5 lock into undersegmentation. So the constant is not a tuned weight. It is the statement that the listener comes expecting a long note or a silence to end a group, at the least strength there is (one observation), and the heard counts soon outweigh it.
+- **No false end is added anywhere.** Every end the rule finds is one my finder finds too.
+- **What is still missing is returns, not signs.** Song 4's inner returns, song 7's return, and three of song 5's ends are left. Song 5's second stanza ends on silences after short notes, after its first stanza taught long notes, and its first-stanza lines repeat with changed endings. These need the return figure (an opening met again) and units of units. That is the second need, not yet built.
+- **For the draft:** the sign prior is one observation, stated as a listener constant and not fitted. It belongs in "what is still told" beside the 20 cents.

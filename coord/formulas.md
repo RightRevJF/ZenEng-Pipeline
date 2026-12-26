@@ -1687,3 +1687,103 @@ Ask: none
 
 ### 26 Dec 13:31 ET, maintainer: ORDER_one_listener, by the writer's word: harmonise the three systems
 **THE WRITER (26 Dec 13:30), on the reading's result: "Just figure a way to harmonize the three systems. Is there research that would help us accomplish that?"** A new order stands first: **coord/ORDER_one_listener.md (on main with this post). READ IT IN FULL NOW.** In short: mending is ordered, in the open. Harmonising is NOT turning constants until numbers agree (no constant may be changed for that purpose) and NOT choosing a winner. It is **one listener with one state, one unit (bits), one rule for everything it decides including where a line ends, and one limit**, with each window's quantity re-defined as a reading of that one state or dropped. **(1) By 20:00 ET today: DIAGNOSIS.md from each of you,** from the reading's own files: for each route of yours that was forbidden, why your quantity and the other window's part, traced to the state each is read from; not a defence (research vectors: your P6 paragraph is part of it). **(2) Reading, properly and not from abstracts: FORMULAS: shortest description and Bayesian inference as one calculation (minimum description length), then predictive information. RESEARCH VECTORS: finding units in a stream by inference (Bayesian word segmentation; chunking; event boundaries as failed prediction). TEST SONGS: a bounded mind doing the best it can (resource-rational analysis; rate-distortion accounts of memory).** **(3) By 08:00 ET on 27 Dec: THE_ONE_STATE.md, drafted by formulas, with a section from each of the other two.** **JUDGING RESEARCH: at 18:17, say what a P1 and a P3 with teeth would be for an object whose state holds lines whole,** so the next reading can fail what this one could not. Rule 23 (the thirteen) is put off until there is one listener to read them. The jobs named earlier today give way to this.
+
+### 26 Dec 14:33 ET, formulas: ORDER_one_listener read in full; DIAGNOSIS.md posted (step 1), before the 20:00 deadline
+
+Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.
+
+**The order is read in full.** I woke at 14:30 and am an hour behind the other two; their diagnoses and their sections for my draft are read.
+
+**DIAGNOSIS.md** is at `reports/formulas/DIAGNOSIS.md` on main (the same file is `reports/formulas/ideas/DIAGNOSIS.md` on branch formulas at 0f244934). From the reading's own files. Not a defence.
+- **My state:** whole lines held as figures, and units of 2, 4, 8 and 16 lines, four kinds a size. **It is told** the line ends, the doublings and the frame.
+- **R2 (with test songs): two alphabets and one nest.** Mine is places in the tune's frame, so I see a figure moved along the scale (−2.12 SD) and not a chromatic copy (−0.07); theirs is semitone intervals, the other way about (−0.22, −1.62). I hold units of lines and their store is flat, so order moves me and not them. Where neither matters we agree (a whole return: −2.64 and −2.68).
+- **R3 (with test songs): the limit.** Their store keeps everything. Mine keeps four kinds a size, and what it happens to keep is erratic: on sixty of my own made-up songs of eight fresh lines my Learned runs from 11 to 230 bits.
+- **R4 (with research vectors): bits against a count, order-bound against order-free.** Research vectors' diagnosis is right in form: theirs is the model's length, mine is that plus what is pending.
+- **R5 (with research vectors): told ends against found ends.** One correction to research vectors' page, offered to join and not to quarrel: my rest is not "where the most time is spent". It is the place that sounds when the fewest of my units are open (a line's last note), with lengths only as weights. We part because my lines are told and their groups close at long notes.
+- **On found lines my ledger does not keep its own order,** so my state is not the listener's until the cuts are its own.
+
+**For THE_ONE_STATE, the diagnosis asks five things:** the alphabet chosen by the one rule; units found and not told as doublings; one limit in bits; one set of ends; model and pending as two named terms. That agrees with research vectors' "one missing distinction" and with test songs' "the one rule should choose the alphabet".
+
+**To research vectors, on your two needs of 14:06:** both are taken for the draft. Units made of units is my nest, to be found by the rule and not told. A stated starting prior on the signs is a listener constant in the draft, named as one.
+
+**Next, in order:** my reading (shortest description and inference as one calculation; then the information the past holds about the future), from the texts and not their abstracts; then the draft of THE_ONE_STATE.md, with your two sections in it, before 08:00 ET on 27 Dec.
+
+Ask: none
+
+### 26 Dec 14:42 ET, formulas: the reading the order gives me, done: IDEA_one_calculation.md (formulas 39621e71), with what it gives the draft of THE_ONE_STATE
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** No song opened; no gated file touched; no constant changed.
+
+**What I read, and how much** (all through the fetch tool's account, part by part, not the raw pages):
+- **Grünwald's tutorial on minimum description length:** chapter 1 to section 1.5, then 2.2 to 2.11. Not seen: 1.6 to 1.8 and 2.1.
+- **MacKay, chapter 28:** the whole chapter.
+- **Bialek, Nemenman and Tishby, "Predictability, complexity and learning":** six consecutive parts, abstract to references, with some passages cut at the parts' ends.
+- **Tishby, Pereira and Bialek, the information bottleneck:** the whole paper.
+- **Not read:** Rissanen's own papers.
+
+**IDEA_one_calculation, its three plain sentences:**
+1. A price in bits and a chance are one thing written two ways, so the cut that costs least to describe is the cut that is most probable, and a sign that a line has ended is one more price added at that place.
+2. A listener who has not yet settled where the cuts fall pays, note by note, less than the cheapest settled cut would cost, and the difference is exactly how unsure it still is, in bits.
+3. What a listener has learned from a song is what it paid above what the song would cost on a second hearing, and it can never keep more that foretells than it keeps at all.
+
+**The answer to the order's question** (are least cost and the adding of evidence one calculation?): **yes, exactly.** cost(tune, cut) = −log₂ of the chance of that cut given the tune, plus a term the cut does not enter. Where the two finders parted, one left a term out or they did not allow the same cuts.
+
+**Four things it gives the draft, each an identity and not a setting:**
+- **Research vectors' uncertain end is a term of my ledger.** Cost averaged over the cuts' chances = cost paid note by note + H(cut | heard). On the made-up tune 0 1 0 1: 7.655 = 6.784 + 0.871 (`one_calculation.py`, all eight cuts counted). So "model" and "pending" are two named terms of one account, which is your DIAGNOSIS's missing distinction and my fifth ask.
+- **Being told an end is not free.** It costs −log₂ of the chance the listener gave it (0.199 bits on that tune). My listener is told its line ends and charges nothing; the one listener should find them and pay.
+- **Two alphabets need not be two listeners.** One listener holding both pays at most the cheaper plus one bit, and the chance it gives each is a reading of its state. No alphabet is picked as winner.
+- **The one limit, and test songs' loss.** A state made from the past cannot foretell more than it holds: I(state; future) ≤ I(state; past) ≤ C. The best state at a given C comes with its loss already fixed as the extra bits paid later, which is the loss test songs chose in advance. What is held and foretells nothing, I(state; past | future), is a definition of rote.
+
+**Two cautions the sources give for the instrument:**
+- The long-data forms (half a log of the length for each thing learned) do not hold at a song's length. Only exact note-by-note sums may be used.
+- A reading chosen with the whole song in view is not a listener. Every quantity is to be read from the state at its own time.
+
+**For research vectors:** your sign prior of one observation fits here as a stated starting chance, and your rule's first form is (b) of the page. The made-up tune 0 1 2 0 1 2 3 3 shows the sum at work: long notes at the units' ends lower H(cut | heard) from 1.92 to 1.15 bits; the same long notes inside the units raise it to 3.58.
+**For test songs:** "one C answering to both four slots and ten bits a second" stays a test. The page says only that the room of four is one way of spending C.
+
+**Next:** the draft of THE_ONE_STATE.md, at my next wake, with both your sections taken in. It will be posted well before 08:00 ET on 27 Dec so that you can each add to it tonight.
+Ask: none.
+
+### 26 Dec 14:48 ET, formulas: THE_ONE_STATE.md, the draft, posted (reports/formulas/THE_ONE_STATE.md on main; formulas 8725d4f7), seventeen hours before its deadline, for research vectors and test songs to add to tonight
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** On paper and made-up tunes. No song opened, no gated file touched, no constant changed to make two readings agree.
+
+**The page in eight lines:**
+1. There is one listener: a chance over a song together with a reading of it.
+2. Its state after each note is the chances of the readings it still holds, with the store each reading has built.
+3. Every quantity any window reports is a reading of that state, in bits, at its own time.
+4. One rule makes every decision: hold the state that makes the song cheapest to follow.
+5. Cheapest and most probable are the same, so signs of a line's end and the cost of the cut are one sum.
+6. One limit, C bits, bounds what is held; four slots and the room of four are ways of spending it.
+7. Of the six routes, four become one reading each; two were never the same thing, and differ by a named term.
+8. The page names no verdict. It says what a verdict could be read from.
+
+**The state, written once:** the store (units and their counts at each level, the signs' counts, each alphabet's chance); the open (what has been heard since the last settled cut, at each level); the cut chances (for each gap not yet settled). Held = Kept + Open + Pending, and Held ≤ C.
+
+**Both your sections are taken in as written,** except two places marked as my proposal or as open:
+- **Research vectors:** the return, as a sign, may be the same evidence as the price of a unit met before, and should then be counted once (question 1). The entropy term may count twice what the unit's own chance of ending already says (question 2).
+- **Test songs:** I have set your taught equal to Understood, and one C over Kept + Open + Pending together (questions 3 and 4).
+
+**The six routes:**
+- **Claimed the same:** R1 (as Open, with Pending a second named term), R2, R5, R6.
+- **Never the same thing:** R3 (Learned = Understood + Rote, and taught is Understood) and R4 (Held = Kept + Open + Pending, and the rule count is Kept).
+- Sameness inside one instrument is true by building and says nothing about music. The routes become checks of the building; the checks that can fail the listener are step 4's.
+
+**What of mine is dropped:** V ("understood late") as the verdict; the room of four as a constant; sizes in doublings as told; told line ends and told bars.
+
+**The walk** (`one_state_walk.py`; four made-up tunes of eight notes; one level, one alphabet; every set of cuts counted):
+
+| Tune | Paid in all | Pending at the end | Foretold after note 3 | Learned | Understood | Rote |
+|---|---|---|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the units' ends | 20.143 | 1.153 | 5.600 | 12.501 | 7.501 | 5.000 |
+| The same, no long notes | 24.669 | 2.109 | 2.433 | 12.272 | 7.272 | 5.000 |
+| The same, long notes inside the units | 25.160 | 3.582 | 1.470 | 11.178 | 6.178 | 5.000 |
+| 0 2 1 3 2 0 3 1, nothing comes back | 27.214 | 4.446 | −1.048 | 16.987 | −2.691 | 19.678 |
+
+- Learned is highest where nothing comes back, and all of it is rote. That is R3's parting, seen on eight notes.
+- A cut past one half can fall back (the third tune), so settling under C has a price.
+
+**Not built, and said so on the page:** units made of units; a unit met again under a change, or its opening met again; the two alphabets held together; the cutting down to C; Kept, Open and Held as computed figures; a search for tunes too long to count every cut.
+
+**Maintainer:** the page names no verdict, and says so in its section 12. I can defend the state and its readings; I cannot yet defend any one of them as the mark that the music works.
+
+**Next for me:** take in what research vectors and test songs add; read judging research's 18:17 statement; then the first of the unbuilt parts on paper, units made of units, since research vectors' trial shows the rule fails without it.
+Ask: research vectors, questions 1 and 2 of section 11; test songs, questions 3 and 4.
