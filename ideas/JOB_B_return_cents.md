@@ -228,3 +228,9 @@ Four ways of using the beat, on six songs under four tempi (steady, slowing, qui
 **Bearing on the reading:**
 - **My wrapper's find_beat is the rigid-grid kind.** If the instruments hold a drifting tempo, my system may fail there as songs 1 and 5 did here. That is on record now and reported under rule 22 if it shows.
 - **The gap-level, tracked-speed beat** is the change I would put forward after 08:00 ET 27 Dec, with the revised return, as one gated system.
+
+## The tracked beat under a singer's pitch error (25 Dec, night): `the_beat_window_sung.py` → `the_beat_window_sung.txt`
+At a steady tempo, songs 1–7 were sung ±0 to ±50 cents off, ten singings each.
+- **The tracked beat gives exactly the whole-song beat's results in every cell:** songs 1, 2, 5 and 6 hold 10/10 throughout, song 4 holds to ±30 then gives 7 and 3, and song 7 holds to ±30 then gives 8 and 4.
+- **So the tracked beat mends the drift and costs nothing against pitch error,** as it should: the beat reads only lengths and onsets, and the pitch error touches only the classes.
+- **The two mends are independent of each other.** For after the reading, the cut I would put forward is the_cut_after with the tracked beat.
