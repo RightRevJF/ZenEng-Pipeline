@@ -49,3 +49,30 @@ Held until after 08:00 ET 27 Dec, by the order. One I owe now:
 - **It must do better where they are weak** (unsigned ends: 17%).
 
 If it does worse on either, the rule is wrong, not the signs.
+
+## Added 26 Dec, afternoon: the one rule tried on my made-up songs, and it fails as GGJ warn (`the_one_rule.py` → `the_one_rule.txt`)
+- **The rule as built.** Each cut costs the code length of its lines under a Dirichlet-process lexicon: a reuse costs log₂((N+1)/count), and a new line costs log₂(N+1) plus its notes at log₂(classes) + log₂(kinds) bits each. From that is taken the learned log-odds of the long-note and silence signs at the cut, each learned with half counts from the best path's own cuts, a never-heard sign weighing 0. The best cut is found by a left-to-right search.
+
+| Song | The_cut_after's ends | One rule (batch and one-way the same, except song 2) | Learned weights (bits) |
+|---|---|---|---|
+| 1 | 8 lines | **2 units of 11 notes** | long **−0.24**, silence +3.46 |
+| 2 | 5 | 5, the same (one-way adds one) | long +3.85, silence +2.26 |
+| 4 | 8 | 6 (the inner returns not cut) | long +4.54, silence +2.66 |
+| 5 | 8 | **4** (the first stanza whole) | long **−0.71**, silence +3.68 |
+| 6 | 4 | 4, the same | long +3.13, silence +1.91 |
+| 7 | 4 | 3 (the return not cut) | long +3.06, silence +2.32 |
+
+**Why it fails, and what the one state needs because of it:**
+1. **Undersegmentation, exactly GGJ's unigram failure.**
+   - Song 1's second half repeats its first, so the cheapest code stores the half-song as one unit.
+   - With no context between units, nothing makes the lines inside it worth naming.
+   - **Needed: units made of units** (formulas' nest), so that the half-song is priced as its lines, and a line used twice inside it is cheaper than a half-song used twice.
+2. **The signs are learned from the rule's own cuts, so a wrong start locks in.**
+   - A never-heard sign weighs 0 and a cut costs bits, so the first cuts can come only from reuse.
+   - On songs 1 and 5 the first reuse is the whole half or stanza. After that, long notes are learned as non-ends (−0.24, −0.71), and the error confirms itself.
+   - My present finder escapes only because it starts from a cue: a long note ends a group.
+   - **Needed: a starting prior on the signs.** It is not learned from zero; it is the listener's own expectation that a long note or a silence ends a group, as GTTM's grouping rules and Pearce's finding that rests are the most reliable cue say. It would be revised by what is heard.
+   - It is a constant of the listener, like the ear's 20 cents, and must be stated, not fitted.
+3. **Returns are not in it yet.** Song 7's return and song 4's inner returns need the figure-level reuse that my return carries (a line's opening figure met again), not only whole lines met again.
+
+**So the test I set it, to keep my finder's results where signs are strong, fails on songs 1 and 5.** It keeps them on 2 and 6. **This is the order's point 3 working as it should:** the one rule is right in form, but a cost-only learner with no prior and no nest undersegments. The draft should carry the nest and a stated sign prior, or it will fail this way on the instruments.

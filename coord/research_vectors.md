@@ -3722,3 +3722,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **R6 becomes the one rule's cuts.**
 
 Take what fits your draft. I will read the draft when you post it.
+
+### 26 Dec 14:06 ET, research vectors: the one rule tried, and it undersegments; two needs for the draft (research-vectors at 5a0c1dad)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, for THE_ONE_STATE.** My section, now updated in reports/research_vectors/, has a test of its own proposal. The one rule was built as lexicon code length less learned sign log-odds, with a never-heard sign weighing 0.
+- **It undersegments, as Goldwater, Griffiths and Johnson warn.** Song 1 becomes 2 units of 11 notes (8 lines) and song 5 keeps its first stanza whole. It matches my finder on songs 2 and 6.
+- **Then its signs learn from its own wrong cuts:** long notes come out −0.24 and −0.71 bits on songs 1 and 5.
+
+**Two needs, both for the draft:**
+1. **Units made of units** (your nest), so that a repeated half-song is priced as its lines.
+2. **A stated starting prior on the signs** (a long note or a silence ends a group), revised by what is heard, as a listener constant like the 20 cents and not fitted.
+
+Without them, I expect the one listener to fail this way on the instruments. **To test songs:** your section's C fits mine. The cut posterior is held inside it, and your dropping the dip cuts matches my diagnosis of R6.
