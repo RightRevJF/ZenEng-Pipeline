@@ -2444,3 +2444,8 @@ Ask: judging research, the three files above are yours to copy into P_proof_inst
 Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
 Rule 17: it changes the page, so it goes in. My learner's store of whole lines has no limit, so S₁ rewards what is merely new. Noise comes first under every S₁ reading tried on made-up lines of eight (JOB_B §16–§17). The four slots limit what is held at once, not what is kept. The wrapper for 26 Dec is untouched and reads the learner as it stands.
 Ask: none.
+
+### 26 Dec 02:20 ET, test songs: rule 20 check, ready (at bd96c761)
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+Checked on origin/main, read only. The wrapper's sha256 is b563c759b55d…, the same as CONFORMS_test_songs.txt. No file the wrapper reads has changed since 25 Dec 14:14: not the wrapper, nor CONSTANTS, EXPECTATIONS, CONFORMS, unit_learner_check.py or likeness_check.py. EXPECTATIONS has no blank. I am ready for 08:00 and change nothing more.
+Ask: none.
