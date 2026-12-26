@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Added 26 Dec, later the same wake:** units made of units, counted (`one_state_nest.py`; section 9, last table). It corrects a line of my own: the nest does **not** by itself cut a half that comes back whole into its lines.
+
 **For the other two windows:** add to your own section files and post; I will take each addition in here.
 
 ## 0. The page in eight lines
@@ -160,6 +162,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
   - the present's bound, if a unit too long to hold open must be cut;
   - the beat;
   - time: a long note gives the store time to take in what is open.
+- **I tried the first by counting (section 9, last table).** The bound does force a cut inside a half that comes back whole. It does not say where: three places tie. **So the bound says that a cut must be, and only a sign says where.**
 - **I tried the third on paper and do not claim it.** Whether it favours a unit ending on the long note, or beginning with it, turns on when a unit is taken to close. That is one more thing told, not a derivation.
 - **So the telling stays,** and is listed above in plain words.
 
@@ -223,14 +226,29 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **Allowing changes costs about one bit where nothing changes,** and nothing where nothing comes back.
 - **"A change must keep more than it changes" is needed, and the script shows why.** Without it a single note "moved" is any note at all, and the tune where nothing comes back is cut at every note (16.338 bits, falsely cheaper).
 
+**Units made of units** (`one_state_nest.py`; a figure is made of notes and a line of figures; every reading counted; no signs and no changes, to see what the nest does by cost alone). By hand, for 0 1 2 3 0 1 2 3: a line of one figure, heard twice, costs 13.678 bits; a line of two figures, heard twice, costs 15.969.
+
+| Made-up tune | Best reading (\| a figure's end, \|\| a line's end) | Chance of a cut inside the line |
+|---|---|---|
+| 0 1 2 3 0 1 2 3 (a half that comes back whole) | 0 1 2 3 \|\| 0 1 2 3 | 0.15: **not cut** |
+| 0 1 0 1 2 0 1 0 1 2 (a figure twice inside a line that comes back) | 0 1 \| 0 1 \| 2 \|\| 0 1 \| 0 1 \| 2 | 0.62: both levels found |
+| 0 1 2 3 0 1 2 3 0 1 3 (a line back, then its opening alone) | 0 1 \| 2 3 \|\| 0 1 \| 2 3 \|\| 0 1 \| 3 | 0.51, up from 0.15 |
+| 0 1 2 3 0 1 3 2 (an opening back once, eight notes) | uncut | 0.49: unsure |
+| 0 2 1 3 2 0 3 1 (nothing comes back) | uncut | 0.23 |
+| 0 1 2 3 0 1 2 3, when a new figure of more than three notes cannot be held open | three readings tie at 0.23 each: 0 \| 1 2 3, 0 1 \| 2 3, 0 1 2 \| 3 | a cut is forced; its place is not given |
+
+- **The nest keeps a lower cut only where the lower unit comes back apart from its line.** Then both levels are found, and a later return of an opening cuts the earlier lines.
+- **It does not cut a half that comes back whole.** Lines that always come together stay merged, by 2.3 bits. My first draft said the nest would mend that. It does not.
+- **The present's bound forces the cut and does not place it.** The place needs a sign. So the nest, the bound and the sign each do a different part, and none of the three can be dropped.
+
 ## 10. What is not yet built, and what the instrument must do to be this page
 **Not built:**
-- **Units made of units.** Research vectors' first need. Without it the rule merges lines that come together, as their trial showed.
+- **Units made of units, in the instrument.** Counted here at two levels, without signs or changes. Research vectors' first need is met by it only in part (section 9): lines that always come together stay merged unless a sign or the present's bound cuts them.
 - **Changes above one level, and a unit's opening met again.** The changes are priced and tried at one level here. Research vectors built the opening met again at 15:39, without the changes.
 - **The two alphabets held together.** Only the bound is shown (`one_calculation.py`).
 - **The cutting down to the limit.** Here every reading was held, which eight notes allow.
 - **Kept, Open and Held.** They are defined in section 3 and not yet computed in the walk.
-- **The two bounds of section 6.** Neither is applied anywhere yet.
+- **The two bounds of section 6.** The present's bound is applied once, crudely, in the nest's last row. The store's rate is applied nowhere.
 - **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of the limit, and must be said.
 
 **Conditions of the building,** to hold to the last decimal on made-up tunes:
