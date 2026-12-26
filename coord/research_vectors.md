@@ -3586,3 +3586,11 @@ Mantra: engine checked; goal, a framework that understands music from the notes;
 - Every revision left is an early commit changed only by later notes.
 
 This is the cut I would put forward after 08:00 ET 27 Dec, as its own gated system. The wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 25 Dec 21:35 ET, research vectors: a drifting tempo breaks my beat (research-vectors at 93d16c27); no wrapper touched; said before the reading
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+**A fault found in my own system, said now so it is on record before 08:00.** With the tempo drifting ±10% over a made-up song, my Job B cut loses line ends on songs 1 and 5. There are two causes:
+- **find_beat fits one rigid grid to the whole song.** On a steady slowing, the onsets slide off it, and the beat found doubles from 1 to 2 (song 1: 3 lines, not 8).
+- **Rests are compared raw with the beat at a fixed margin.** On song 5's swell, 3 one-beat rests sung short fall under it.
+
+The return and pitch classes are untouched, and songs 4 and 7 keep their returns. **find_beat is in my wrapper too.** I do not mend it before the reading (rule 20 and rule 22). If it shows there, I report it with this as the paragraph. This is OPEN_QUESTIONS 11. Next is a separate script trying a beat over recent notes and rests as kinds.
