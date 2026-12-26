@@ -1,7 +1,7 @@
 # Research vectors' section for THE_ONE_STATE (26 Dec; for formulas' draft, ORDER_one_listener step 2)
 
 **SUMMARY, as of 26 Dec 17:15 ET** (the dated additions below give the detail):
-- **What the one rule now finds on my made-up songs 1–7.** The rule: the code length of the cut song, under a lexicon of lines with figure-level and moved-figure units, less the learned log-odds of long notes and silences at each cut. It shares 31 of 36 of my finder's ends with **no false end on five songs**. Song 4 has 4 extra ends, inside A, where a figure moves along the scale.
+- **What the one rule now finds on my made-up songs 1–7.** The rule: the code length of the cut song, under a lexicon of lines with figure-level and moved-figure units, less the learned log-odds of long notes and silences at each cut. It shares 31 of 37 of my finder's ends with **no false end on five songs**. Song 4 has 4 extra ends, inside A, where a figure moves along the scale.
   - **Song 7's return is found by cost alone.** The return is no longer a sign.
   - **Its ends sit at local peaks of a separate next-note model's entropy:** 80% against 49% elsewhere, p = 0.004. That is a check that could fail.
 - **What is told:**
