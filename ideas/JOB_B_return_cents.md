@@ -180,3 +180,27 @@ This joins the revised return with "long" and "silence" against the found beat. 
 - **The return's results are unchanged:** songs 4 and 7 hold 10/10 to ±30 cents, as steps do. Song 7's return is found one-way.
 - **Every revision left is one the one cause permits:** an end committed early and changed only by later notes, while the beat or the classes settle.
 - **It is the Job B cut to put forward after 08:00 ET 27 Dec,** as its own gated system and not as a rescue.
+
+## Under a drifting tempo (25 Dec, night): `the_cut_after_tempo.py` → `the_cut_after_tempo.txt`
+**It does not hold.** Songs were sung in tune, with every length and rest stretched by a tempo drifting ±10%. Three drifts were tried: a steady slowing (0.9 → 1.1), a steady quickening (1.1 → 0.9), and one slow swell.
+
+| Song (steady lines) | Slowing | Quickening | Swell |
+|---|---|---|---|
+| 1 (8) | **3, different**, 18 revised | 8, same, 0 | 8, same, 7 |
+| 2 (5) | 5, same, 19 | 5, same, 22 | 5, same, 23 |
+| 4 (8) | 8, same, 2 | 8, same, 2 | 8, same, 12 |
+| 5 (8) | 8, same, **45** | **6, different**, 19 | **5, different**, 0 |
+| 6 (4) | 4, same, 4 | 4, same, 4 | 4, same, 0 |
+| 7 (4) | 4, same, 5 | 4, same, 5 | 4, same, 5 |
+
+**Where and why: two faults, both mine, both in how the beat is used, not in the return.**
+1. **The beat is found against one rigid grid for the whole song.** find_beat asks every onset to sit within 5% of a beat of a fixed grid. Under a steady drift the onsets slide off that grid by more than 5% within a few beats.
+   - On song 1 slowing, the beat found doubles from 1 to 2. No two-beat note is then "longer than the beat", and 5 line ends are lost.
+   - That is a fault of the steady-tempo assumption in find_beat. It is the same find_beat the wrappers use, so it is **a weakness to report at the reading if it shows** (rule 22), not to mend before it.
+2. **Rests are compared raw with the beat, at a fixed margin** (a silence is a rest of at least 0.95 of a beat). On song 5's swell a one-beat rest sung at 0.9 falls under the margin, and 3 silences are lost. Long notes are compared as kinds, which absorb the drift; rests are not.
+
+**Neither the return nor the pitch classes is touched by the drift.** Songs 4 and 7 keep their returns under every drift.
+
+**What would mend it, to be tested as a separate script next:**
+- the beat found over the recent notes only (a window), so it follows the drift;
+- rests read as kinds, as lengths already are.

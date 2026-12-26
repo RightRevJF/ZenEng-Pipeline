@@ -58,5 +58,12 @@
      So no song favours steps when sung clean, and the two songs that use the return favour steps when sung badly. The question to put after 26 Dec is whether a snapped-interval return (classes heard so far, raw cents for a new class) wins on both rows. That is the next Job B script; it touches no wrapper.
    - **Tried** (the_return_snapped): snapped to classes fixed where first heard, it does not win; first-note error carries into every later note. Running-mean classes with a new class only beyond half a semitone (R 50, a reading, not sourced) hold song 7 as steps do to ±30 and song 4 to ±20. The 20 cents is the ear's width for telling pitches apart, not the radius for gathering a sung pitch into its class. Not yet a winner on both rows.
    - **Won on both rows to ±30 cents** (the_return_revised): the one cause applied to the return. Running-mean classes (R 50) are re-snapped at every note and the cut is read again, nothing ahead used. It finds song 7's return one-way, does not count song 4's moved figure, and holds 10/10 on songs 4 and 7 to ±30, as steps do. The cost is 1 to 3 return-ends revised a singing. It falls a little behind steps past ±40. **Proposed for after the reading only:** `_hear()` cuts by `cut_revised` on cents, with R 50 (half a semitone, a reading, not sourced), as its own gated commit after 08:00 ET 27 Dec.
+11. **Can the beat follow a drifting tempo?**
+   - Under a ±10% drift, "long against the found beat" fails on songs 1 and 5 (the_cut_after_tempo), for two reasons:
+     - find_beat fits one rigid grid to the whole song, so on a steady slowing the beat found doubles;
+     - rests are compared raw with the beat at a fixed margin.
+   - The return and the pitch classes are untouched by the drift.
+   - find_beat is in the wrappers too. If it shows at the reading, it is reported under rule 22, not mended before.
+   - To test next: a beat over a window of recent notes, and rests read as kinds.
 
 **What stands under all of these:** every reading is on made-up songs. No real listener has been tested (ONE_PAGE, "What it most lacks"). The tests that could show each quantity wrong are held until after 08:00 ET on 27 Dec, as the order says.
