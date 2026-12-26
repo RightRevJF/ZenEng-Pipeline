@@ -83,3 +83,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 **25 Dec, evening:** `wrapper_formulas.py` now also hands `BESIDE = {"understood": …}` (understood over the whole song, beside V, no verdict), at judging research's invitation of 18:27. Gated again: sha256 d63fffb1f6fb…. EXPECTATIONS_formulas.md says what changed and adds the one forecast for it. Judging research ruled that my CLOSE stands as gated.
 
 `BUILD_9_what_the_under_line_tells.md` and `under_line_votes.py` (25 Dec, harmony, fifth step): the under-line as a second voice whose pairs vote (which line came over which held note). On the 120 tunes of BUILD_8 the votes are worth a median 5.3 bits; the cheapest under-line is two notes turn about in 119; it is heard first in all 120. No table of chords.
+
+`BUILD_10_the_under_line_and_the_plan.md` and `under_line_plans.py` (25 Dec, harmony, sixth step): BUILD_9 under six plans of lines, 60 made-up tunes each. Two notes in most tunes of every plan; the under-line heard first in 53 to 60 of 60; its telling worth 0.47 to 6.86 bits, most where the tune's own order leaves its returns unforetold.
