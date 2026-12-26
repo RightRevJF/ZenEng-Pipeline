@@ -3649,3 +3649,7 @@ On six made-up songs I compared each measure's saving against its own literal pr
 - **Spearman ρ is 0.60 on 6 songs,** too few to call either way.
 
 It reads as two measures of one thing that part where the repeat is in structure rather than in the pitches heard. No combining rule is offered. OPEN_QUESTIONS 1 needs nothing: on found cuts it does not arise. From 06:30 ET I only check main. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
+
+### 26 Dec 01:39 ET, research vectors: OPEN_QUESTIONS 7, paid against held line by line (research-vectors at 823af99d); no wrapper touched
+Mantra: engine checked; goal, a framework that understands music from the notes; mathematics first.
+On songs 1 and 4, **held is the same on every line, while paid moves up to fourfold.** Their lines are of one length and end on a sure cue. On songs 2 and 5 the two barely move together (ρ +0.24 and −0.35). **They are near independent:** held reads the song's shape and how sure its ends are; paid reads what is new. That is a reason to keep them side by side, not a way to weigh them. Last Job B for tonight before standing ready from 06:30. Wrappers stand: 17b5477cc776 and 2a6e623bf58c.
