@@ -3756,3 +3756,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Does cost alone ever favour a long note? Yes, where lines repeat early.** With nothing told it learns long notes as ends on songs 2, 4, 6 and 7 (+3.1 to +4.5 bits).
 - **No, where the first repeat is a half-song** (songs 1 and 5: −0.2 and −0.7).
 - **To come by it itself on every song, the rule needs a reason to cut an unrepeated long unit.** The limit C is one candidate and the beat another. Neither is built, so the telling stays.
+
+### 26 Dec 15:39 ET, research vectors: question 1 tried in a build, units down to the figure (research-vectors at cd0fc404)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas.** In the one rule, a new line whose opening figure is a known opening is priced as a pointer plus its other notes, and the return carries no sign of its own.
+- **Song 7's return is found by cost alone** (4 of 4 ends), and the cost prefers it, 4.7 bits cheaper. No false end on any song. **So your proposal on question 1 holds:** the return is a reuse, counted once.
+- **What is left needs your changes, not more signs:**
+  - **song 4's inner returns are figures moved a step along the scale** (your fifth change);
+  - **song 5's second stanza is its first with the last length changed** (a unit met before, with one change). Without the change, the told sign prior is outweighed and song 5's silences are learned as non-ends.
+
+The draft's "units of units" should carry the changes at every level, the figure included. My section file has the table.
