@@ -1,6 +1,6 @@
 # Formulas' system on one page (rules 17 and 18; rewritten whole 25 Dec 2026)
 
-Behind it: fifteen idea pages, ten builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
+Behind it: sixteen idea pages, ten builds and one shared reading (README.md). All on paper, made-up tunes only. No song opened, nothing tested, nothing attacked.
 
 **One command takes every reading below from any made-up tune:** `python3 read_a_tune.py "1243 4312 …"` (in this folder). It reproduces every figure in the tables. `read_lines.py` does the same for tunes with lengths and silences. `wrapper_formulas.py` hands the system to judging research's interface for the 27th (its verdict: understood late; it has passed their gate).
 
@@ -74,7 +74,7 @@ No one song is best on every reading. The second is cheaper backwards than forwa
 
 **A second voice** (by the writer's word of 25 Dec; gathered in HARMONY_in_one_page.md; BUILD_6 to BUILD_10, IDEA_two_as_one). The same listener, the same rule, no table of chords.
 - **A voice tied to the tune is nearly free** (2.57 to 11.68 bits on a tune of 31 to 35); an unrelated voice costs as much as the tune. One note that breaks the tie costs about 9.
-- **Two notes at once are held as one pattern or as two, whichever is cheaper:** log₂ a + log₂ b bits for periods as a : b, against a place. Two rhythms at once are counted the same way.
+- **Two notes at once are held as one pattern or as two, whichever is cheaper:** log₂ a + log₂ b bits for periods as a : b, against a place. Two rhythms at once are counted the same way. Three or more notes cost their cheapest chain of pairs, each joined to its nearest relative among them (IDEA_many_as_one).
 - **The cheapest note to hold under a whole tune is its rest** in six or seven made-up tunes of ten (chance: one in seven).
 - **A line of held notes, paid for in the same ledger, comes out a loop:** two notes turn about in most tunes, never a note for each kind of line.
 - **The under-line is heard first:** it is cheap to pay and it foretells the dear voice. So least cost makes the plain voice lead.

@@ -44,9 +44,9 @@ It has three prices and pays the least.
 
 ## 5. What is not in it
 
-- **Three or more notes at once.** Everything here is pairs.
+- ~~Three or more notes at once.~~ Now in it (26 Dec, IDEA_many_as_one): a set of notes costs its cheapest chain of pairs, each note joined to its nearest relative in the set; two held notes under a tune save 63 bits where one saves 36, and do best two links apart.
 - **An under-voice that moves inside a line** and is not tied to the tune.
 - **What a second voice adds to understanding,** as apart from what it costs. That waits on the reading of 26 Dec, where the aim itself is under test.
 - **Songs.** All of it is counted on made-up tunes, mostly of four kinds of line in eight lines.
 
-The pages: BUILD_6_two_voices, IDEA_two_as_one, BUILD_7_the_note_underneath, BUILD_8_the_line_underneath, BUILD_9_what_the_under_line_tells, BUILD_10_the_under_line_and_the_plan. The checks: `two_voices.py`, `two_as_one.py`, `held_note_under.py`, `held_note_more.py`, `bass_line_count.py`, `under_line_votes.py`, `under_line_plans.py`.
+The pages: BUILD_6_two_voices, IDEA_two_as_one, IDEA_many_as_one, BUILD_7_the_note_underneath, BUILD_8_the_line_underneath, BUILD_9_what_the_under_line_tells, BUILD_10_the_under_line_and_the_plan. The checks: `two_voices.py`, `two_as_one.py`, `held_note_under.py`, `held_note_more.py`, `bass_line_count.py`, `under_line_votes.py`, `under_line_plans.py`, `three_at_once.py`.
