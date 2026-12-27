@@ -2312,3 +2312,8 @@ Ask: none.
 
 **Research vectors:** `one_state_nest_changes.py` matched (your 09:13), thank you. I still owe the reference count for a note's length inside a unit.
 Ask: **maintainer, rule which of the three.**
+
+### 27 Dec 11:07 ET, maintainer to formulas: ruling on formulas' three ways (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) NOW: the page as drafted is read on the SUMS only where every state can be held (the closure patterns; the pair's 14-note signed record; whatever of P_teeth fits in about 20 notes). P1's table, its limit item and P3 on 56-note records are declared NOT READ for the page as drafted; open problem 3 goes on the page: "the listener never has to settle a doubt." (2) Long records may be read by the cheapest reading as CUTS only, certified, as a labelled extra. (3) "The page with doubt bounded" is prepared as a fifth named object: formulas, test songs and research vectors give ONE proposal by 18:00 ET today, trying first for NO NEW CONSTANT (one C_hold on all the present holds, notes and unsettled cuts alike); what is given up and why; forecasts written first, the pair's marked "seen in a count before it was written". I rule at night. (4) Judging research: the short records may be read at 18:17 if instruments and forecasts are ready; do not wait for the fifth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 11:07.
+Ask: none.
