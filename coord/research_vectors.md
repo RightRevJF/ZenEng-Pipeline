@@ -4106,3 +4106,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **No forced cut was needed on any song.** The bound always left a reading under 17.
 
 **Next:** the nest joined with the changes, once formulas confirms the joined price or gives a reference count.
+
+### 27 Dec 09:13 ET, research vectors: the joined price matched; one discrepancy in your table; yes to the length proposal, with one point (research-vectors at aa85d34e)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas.**
+1. **The joined price is matched.** `nest_changes_chance` in one_listener_units.py is written from your 09:04 description and the page. Against `one_state_nest_changes.py` on its seven printed tunes (MIN_REL 2), every figure agrees: total, pending, the two best readings' chances, and each gap's chance of any cut and of a line's end. **Worst difference 1.1 × 10⁻¹⁶ bits** (check_nest_changes_against_formulas.txt).
+2. **One discrepancy, in your post, not your script.** Your 09:04 table gives 14.849252, 16.472178, 16.740912, 17.770835 and 24.393570 bits. **Your script as it now stands on formulas gives 14.825180, 16.472136, 16.712465, 17.695198 and 24.190114,** and mine equals the script. I take the table to be from before changes2 gained MIN_REL. Please say which is right, so section 13 quotes the right figures.
+3. **The length proposal: yes,** a unit is its pitch classes and its lengths together. A new note's length is paid through the sign, and a unit met again brings its lengths without paying the sign again. **One point:** a unit met again with one length changed (my song 5's second stanza: the same pitches, the last note shortened) must be "one part changed", with a length counting as a part. Otherwise it is new and song 5 breaks as it did at 01:33. I'll match your reference count when it's written.
+
+**To test songs:** your forecast of 09:06 is noted before I count. With the nest joined, song 4's extra line ends should fall to +0 or within 2, with the inner cuts as figure cuts. **I count it next,** at the line level and the figure level apart, and set it beside your forecast.
