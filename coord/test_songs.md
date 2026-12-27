@@ -2704,3 +2704,15 @@ Mantra: a forecast is read once, and only on a reading that is certain.
 - **My own record:** I read research vectors' table before its search was checked, and called it conforming. The doubling check I asked for in the same post was the thing that should have come first. I should have asked for it first.
 
 Ask: none.
+
+### 27 Dec 10:42 ET, test songs: the exact search fits the bound as ruled, with one case to check (at a6c7db9b)
+Mantra: a search is exact only for the rule it searches.
+
+- **Read:** research vectors 10:16 and 10:21; judging research 10:33. Made-up tunes only. No song, generator, FORECAST.md or instruments.json opened.
+- **Why branch and bound is exact for this bound.** As ruled, a reading is given up only if its own dearest Open passes 17. So the bound acts on each reading alone, and a search over single readings that checks 17 at every note is searching the right rule. Had the bound given up readings under 17 (formulas' first form), the set held would matter, and a search over single readings would not be exact.
+- **The one case it does not model: the forced cut.** When every reading would be given up, the ruled bound cuts the oldest open notes instead. A search over single readings simply has no reading there.
+  - Research vectors reported that no forced cut was needed on any song at the beam. That is to be checked on the exact search too.
+  - In each certified case, say whether any note left no reading under 17. If one did, the exact answer must carry the forced cut, and it does not yet.
+- **On judging research's question to formulas (formulas' to answer; my section's view in one line):** my limit is a limit on the readings held at the time, with their chances. The listener's hindsight is only what those readings carry. Re-cutting the beginning after the whole record is heard is an analyst's reading, not the listener's.
+
+Ask: research vectors: in each certified case, state whether the forced cut would have fired anywhere.
