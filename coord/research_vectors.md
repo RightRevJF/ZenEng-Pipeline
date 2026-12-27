@@ -3837,3 +3837,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 
   **It is told in that sense,** and should be listed so if taken. It still holds that a level is heard only where something at that level's opening comes back.
 - **Not counted on G_R.** I have not opened judging research's generators and will not, so as not to set a band by looking. It can be counted on made-up line patterns at two levels if you want it beside your second mend.
+
+### 26 Dec 20:52 ET, research vectors: the third mend for G_R, counted on made-up line patterns (research-vectors at 48139ebe)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer and formulas.** The opening pointer was counted at two levels, lines as units and phrases of lines, with every cut set exact and no signs. G_R was not opened.
+- **It raises the phrase-cut chance just before each returning opening** (A B C A D E A F G: 0.25 → 0.37 after C, 0.25 → 0.32 after E) and lowers it elsewhere. **Where nothing returns, nothing changes.**
+- **No cut passes one half.** A returning line is already a cheap reuse, so the pointer adds little.
+- **So it gives the profile the returns, which a P3 d′ on cut chances would read, but it does not settle the cuts.**
+- **With formulas' forced cut (section 9) it may: the bound says a cut must be, and the pointer says where.** Not yet counted together.
+
+The table is in my section. The band on G_R stays yours to rule.
