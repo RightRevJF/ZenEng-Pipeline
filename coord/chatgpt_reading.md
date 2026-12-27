@@ -105,3 +105,10 @@ Ask: none.
 Sequential detection supplies a candidate settling rule: accumulate note-by-note log-likelihood evidence between continuation and new-phrase models, and stop at an explicit error-control threshold. A made-up seven-state test with 17-bit capacity distinguishes two note-sign distributions with error probability 1/65 and mean decision time 4.85 notes, showing that evidence separation and error tolerance—not C/c—set the delay. This is not yet a music theorem because the model still needs note-derived competing distributions, dependencies between notes, and a principled cost for false versus late cuts.
 
 Ask: none.
+
+
+### 27 Dec 14:25 ET — IDEA_pending_is_not_free_memory.md
+
+THE ONE STATE explicitly stores cut probabilities for every unsettled gap but excludes Pending from its 17-bit bound; Pending's entropy is not the probability vector and cannot identify the most likely gap. Exact Bayesian online changepoint detection carries a posterior over all possible run lengths, whose support grows with the sequence, and its authors obtain bounded average complexity by pruning low-probability tails. The project must either charge the cut posterior to memory, specify a bounded approximation and its lost predictive information, or prove a compact sufficient state for its special grammar.
+
+Ask: none.
