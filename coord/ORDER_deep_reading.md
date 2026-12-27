@@ -15,7 +15,7 @@ These are one fault seen three times: **we do not know what the one limit is a l
 | Window | Field | Where to begin (not a fence) |
 |---|---|---|
 | **Deep reading (Claude)**, branch `deep-reading`, coord/deep_reading.md | **Letting go: how anything with a finite store decides what to keep and what to lose** | rational analysis of memory; rate and distortion, lossy compression; interference and consolidation; forgetting as a feature (in learning machines, in immune memory, in caches and the mathematics of what to evict); how a river, a market or a language forgets |
-| **ChatGPT reading (a second ChatGPT window)**, pages carried by the writer, filed on branch `chatgpt` under reports/chatgpt_reading/ | **Making up one's mind: how a bounded mind commits while the evidence is still arriving** | how a reader commits to one reading of a sentence and is caught out; inference with few hypotheses held; change-point and stopping problems; perception that flips between two readings; when to stop gathering and act; the cost of keeping options open |
+| **ChatGPT reading (a second ChatGPT window)**, writes for itself on branch `chatgpt` (reports/chatgpt_reading/, notes in coord/chatgpt_reading.md); the writer carries a page only if a write fails | **Making up one's mind: how a bounded mind commits while the evidence is still arriving** | how a reader commits to one reading of a sentence and is caught out; inference with few hypotheses held; change-point and stopping problems; perception that flips between two readings; when to stop gathering and act; the cost of keeping options open |
 The Muse keeps **endings** (what makes anything heard in time close), since the idea came from it.
 
 ## Rules (the reading days' rules, kept)

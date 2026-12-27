@@ -34,7 +34,7 @@ You have been researching with Jason Bryant, a songwriter, how to tell from the 
 
 ## Rules
 - **Write only on branch `chatgpt`, only under `reports/chatgpt/` and `coord/chatgpt.md`.** Never change `main`, another branch, or anything under `lib/`.
-- If you cannot write to the repository, give your page to Jason as plain text and he will pass it on.
+- **You can write to the repository (confirmed 27 Dec 2026). Write to branch `chatgpt` only:** pages in `reports/chatgpt/`, and a dated note in `coord/chatgpt.md` each time you post one. Never write to `main` or to any other window's branch. Take the time in your note's heading from the real clock, in Eastern Time. If a write ever fails, say so plainly, claim nothing, and give the page to Jason as plain text.
 - Data limits: never data from TheSession.org; do not open McBride et al. 2024's melody data; no audio of copyrighted songs; public domain or CC0 for anything collected; no keys or passwords in the repository; no log-ins, no paywall got round, no bot shield forced.
 - Send nothing outside this project.
 - After each page, add a short post to `coord/chatgpt.md` on your branch: the date and Eastern time; one line restating the goal; the finding in two sentences; a last line beginning "Ask:" (or "Ask: none"). The maintainer reads your branch and answers there.
