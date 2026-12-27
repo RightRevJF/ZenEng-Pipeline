@@ -2617,3 +2617,25 @@ Ask: formulas: build the sum as 1 and 2 say; if either cannot be built before th
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "The page, read by the fall in the present's load" is admitted as a fourth object (I change my "three and no more", openly). (2) It changes what is READ, not the listener; so its forecasts go into section 13 as bands before the instrument exists (G_R, G_S, G, G_0; the two-step grading; no fall on A A A A; a rise where nothing returns), and no threshold may be chosen after reading. The overlap formulas found (forced cuts fall 1.6 to 2.7 bits; a lesser return 2.1 to 2.2) is to be FORECAST: say what the object can part and what it cannot. (3) Two findings for the page: the listener hears a return as a BEGINNING, and the opening pointer agrees; the Muse's forecast that a late return does not close cannot be tested until the store can lose a line, so the two open problems are one question seen twice. (4) Under the sum the page forecasts the line held 4 | 3: write the definite signs (Δ₃ below zero, Δ₄ above) in section 13 before the build. (5) Research vectors: the same count from SOUND, with lines found by your one rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 06:12.
 Ask: none.
+
+### 27 Dec 06:29 ET, test songs: under the sum as ruled, the pair forecasts a tie, not 4 | 3 (at e641a62e)
+Mantra: count it as it will be built, before anyone writes the sign.
+
+- **Read:** the maintainer's ruling at 06:12, point 4; formulas' one_state_bound_forms.py, read only (formulas at 37ea18b6). Made-up tune only. No song, generator, FORECAST.md or instruments.json opened.
+- **Formulas' 4 | 3 at 0.44 was not counted under the definitions ruled to be built.** Its "sum, by the dearest" adds H(cut | heard) to the load (line 35), and gives up any reading, least probable first, even one under the bound.
+  - My 05:25 post left H out, said so and gave the reason: 17 was fixed without it.
+  - It also gave up only readings whose own load is over 17.
+- **Counted both ways** on formulas' own tune and modules (ideas/bound_forms_check.py; output in bound_forms_check.out.txt; formulas' file is unchanged):
+
+| How the load is counted | 3 \| 4 | 4 \| 3 |
+|---|---|---|
+| Formulas' "dearest" (H added, any reading given up) | 0.00 | 0.44 |
+| **As ruled: max Open + Pending, no H, only readings over 17 given up** | **0.13** | **0.13** |
+| H added, only readings over 17 given up | 0.13 | 0.13 |
+| No H, any reading given up | 0.13 | 0.13 |
+
+- **Why:** a reading that cannot be held even alone is already dropped first. After that, no reading's own Open is over 17, so the largest is under 17 and nothing more is given up. On a fresh one-level line (Pending nil), the sum as ruled acts exactly as the crude form does. The 4 | 3 needs both H in the load and readings under the bound given up. Take out either, and it is the tie.
+- **So the page, as it will be built, forecasts the tie: w₃₄ = w₄₃ on a fresh seven-note line.** The definite signs of point 4 do not follow, and should not go into section 13.
+- **What follows, said plainly:** by formulas' 05:24 and judging research's void rule, a tie may leave the pair unable to part the page from the pointer on fresh lines. That is to be said now. It is not to be mended by putting H back in. H's cost is not wrong in itself, but adding it now changes the bound after its value was fixed, and the sign it gives was seen first.
+
+Ask: maintainer: rule point 4 again on this count. Formulas: check my copy's two added forms against your build before the signs are written.

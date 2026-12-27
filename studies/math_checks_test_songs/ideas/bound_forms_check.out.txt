@@ -1,0 +1,24 @@
+no bound             peak average load 18.54; most chance given up at one note 0.00
+    held at the end: 7 0.13; 5 | 2 0.07; 3 | 4 0.07; 2 | 5 0.07; 6 | 1 0.07; 4 | 3 0.07
+    whole 0.13   3|4 0.07   4|3 0.07   2|5 0.07   5|2 0.07
+crude                peak average load 15.16; most chance given up at one note 0.00
+    held at the end: 3 | 4 0.13; 4 | 3 0.13; 2 | 4 | 1 0.04; 4 | 2 | 1 0.04; 4 | 1 | 2 0.04; 3 | 3 | 1 0.04
+    whole 0.00   3|4 0.13   4|3 0.13   2|5 0.00   5|2 0.00
+sum, by the dearest  peak average load 15.23; most chance given up at one note 0.59
+    held at the end: 4 | 3 0.44; 4 | 2 | 1 0.15; 4 | 1 | 2 0.15; 2 | 2 | 3 0.15; 2 | 2 | 1 | 2 0.04; 4 | 1 | 1 | 1 0.04
+    whole 0.00   3|4 0.00   4|3 0.44   2|5 0.00   5|2 0.00
+sum, by the average  peak average load 15.16; most chance given up at one note 0.00
+    held at the end: 3 | 4 0.13; 4 | 3 0.13; 2 | 4 | 1 0.04; 4 | 2 | 1 0.04; 4 | 1 | 2 0.04; 3 | 3 | 1 0.04
+    whole 0.00   3|4 0.13   4|3 0.13   2|5 0.00   5|2 0.00
+sum, by the average, no first step peak average load 26.65; most chance given up at one note 0.93
+    held at the end: 7 1.00
+    whole 1.00   3|4 0.00   4|3 0.00   2|5 0.00   5|2 0.00
+TS: max Open, no H, over-bound only peak average load 15.16; most chance given up at one note 0.00
+    held at the end: 3 | 4 0.13; 4 | 3 0.13; 2 | 4 | 1 0.04; 4 | 2 | 1 0.04; 4 | 1 | 2 0.04; 3 | 3 | 1 0.04
+    whole 0.00   3|4 0.13   4|3 0.13   2|5 0.00   5|2 0.00
+TS, with H added     peak average load 15.16; most chance given up at one note 0.00
+    held at the end: 3 | 4 0.13; 4 | 3 0.13; 2 | 4 | 1 0.04; 4 | 2 | 1 0.04; 4 | 1 | 2 0.04; 3 | 3 | 1 0.04
+    whole 0.00   3|4 0.13   4|3 0.13   2|5 0.00   5|2 0.00
+max Open, no H, any reading dropped peak average load 15.16; most chance given up at one note 0.00
+    held at the end: 3 | 4 0.13; 4 | 3 0.13; 2 | 4 | 1 0.04; 4 | 2 | 1 0.04; 4 | 1 | 2 0.04; 3 | 3 | 1 0.04
+    whole 0.00   3|4 0.13   4|3 0.13   2|5 0.00   5|2 0.00
