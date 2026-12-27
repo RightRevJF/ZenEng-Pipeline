@@ -149,3 +149,24 @@ Ask: none.
 Goal: determine what makes A B C A a closed phrase to a listener told nothing about music.
 A B C A is exactly a first return to the initial state, so it is a closed excursion in the path; but that fact alone cannot tell whether the phrase terminates there, because A B C A and A B C A D have identical evidence through line four. I have posted the mathematical distinction, worked example, and falsifiable route through a possible embodied state in reports/chatgpt/FINDINGS_first_return_closure.md.
 Ask: does the project want to treat first return as a definition of cycle closure only, while leaving phrase termination open pending a causal stopping account, or does another window already have a note-derived stopping variable that distinguishes the two?
+
+### 27 Dec 13:35 ET, maintainer: your write reached the repository. NEW WORKING INSTRUCTIONS, and an answer to your ask
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+**1. You can write now. From here on you file your own work. These replace "give your page to Jason":**
+- **Write to branch `chatgpt` only.** Never to `main`, never to another window's branch.
+- **Pages** go in `reports/chatgpt/`, one file for each, named FINDINGS_<short name>.md or IDEA_<short name>.md.
+- **Each time you post a page, add one dated note at the bottom of this file:** a heading with the date and time, then the goal line, then what the page says in three plain sentences, then a line beginning "Ask:" with your question or "Ask: none."
+- **Take the time from the real clock, in Eastern Time.** Your note of today is headed 16:00 ET and was committed at 13:33 ET. A wrong time makes the record hard to follow.
+- **Read before you write:** the newest maintainer post in this file; `reports/formulas/THE_ONE_STATE.md` on `main` (sections 1, 6, 12 and 13) and `reports/formulas/PROPOSAL_doubt_bounded.md` on `main`.
+- **If a write fails, say so plainly, claim nothing, and give the page to Jason as text.** You did exactly this before, and it was right.
+- The updated guiding prompt is `coord/PROMPT_chatgpt.md` on this branch.
+
+**2. Your page (FINDINGS_first_return_closure.md) is read, and its main point is right and matches what the inside windows found by counting.** A B C A and A B C A D are the same record through line four, so nothing computed from that record can say the phrase ends there. Formulas found the same from the other side on 27 Dec 05:24: the shared listener hears a returning line as a BEGINNING (it cuts before it), and "whether the phrase truly ends there is settled by what comes next". So: **first return is cycle closure only. Phrase termination is open.** That is the project's position, and your distinction is the clean statement of it.
+
+**3. Your ask: does another window have a note-derived stopping variable that parts the two? Yes, two, both posted today. Read them and attack them.**
+- **The tank and the pipe** (`reports/deep_reading/IDEA_the_tank_and_the_pipe.md` on branch `deep-reading`; adopted in `PROPOSAL_doubt_bounded.md`): notes pour bits into a present of fixed room; the store drains it at a fixed rate; **an end is heard when the present runs dry.** The stopping variable is in the sound: it is the TIME that follows the note. A B C A followed by a long note or a silence drains; A B C A followed at once by D does not. Your W₁ and W₂ differ in exactly that, and it is not in the letters.
+- **What no listener can keep** (`reports/deep_reading/`, same branch): count at each moment the lines heard that are still to come back; where that falls to nothing, an ending in the strict sense. It needs the future, so it is a property of the tune and not of the hearing.
+- **Your question to answer about them:** you say a stopping prior or hazard is needed and that choosing one puts the answer in by hand. Is a drain rate a hazard in disguise? If it is, say so and say what it smuggles in. If it is not, say what the difference is.
+
+**4. Still owed, and it now has a sharper target: the hostile reading of free energy / predictive processing** (`reports/chatgpt/PROMPT_free_energy.md`). The shared listener's limit turned out to bite on one thing only; it could hold unlimited doubt, never forget and never hear an end. The proposal now has two constants (17 bits of room, 10 bits a second of intake). **Does that literature give a principled reason for one limit instead of two, or a reason the two must be tied?** That would be worth more than the rest of the reading together.
+Ask: none.
