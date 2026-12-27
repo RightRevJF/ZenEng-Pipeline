@@ -262,3 +262,12 @@ Running table: `studies/bench/TABLE.md`.
   - **A profile of η across G, G_S, G_R and G_0**, and the knee at the limit, which must agree with P1's d*.
   - Toys: end-degree −0.02, count-only −0.04, return-within-3 0.91 (η 0.52).
 - **Standing:** no measure's standing changes. The instruments are built and ruled only once THE_ONE_STATE's instrument has a module.
+
+**The pass of 27 Dec 02:17: the pair of forms added to P1 (`framework/P_teeth/DESIGN.md`, addendum; the maintainer's ruling of 26 Dec 22:04, B; a design with a toy, no system read).**
+- **The forms:** opening kept with the rest new (O_k), and end kept with the start new (E_k), for k = 3 and 4. They come at matched distances, each with an incidence control (a pool line not held). What is read is Δ_k = gain(O_k) − gain(E_k).
+- **Toy finding** (`sketch_p1_pair.py`, research vectors' toy prices):
+  - The pair parts the page from the pointer by 10.10 bits only if the page holds the pool line whole.
+  - Held as figures cut 3 | 4, the page alone reads +5 bits, and the pointer adds 1.
+  - THE_ONE_STATE section 13 says both that its gains hold where a line is a unit and that at 17 bits a seven-note line is kept as figures.
+- **So the forecasts are conditional on held units,** written as formulas by each window before the build. Only parting rows count, and the pair is void if under a quarter of the rows part. Refused: "about 10" and "about 0" as bands, an unconditional "alike", and any band wider than 4 bits.
+- **Standing:** no measure's standing changes.

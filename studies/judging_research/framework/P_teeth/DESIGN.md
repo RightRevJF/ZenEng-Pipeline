@@ -77,3 +77,40 @@ The hearing ceiling climbs with every line held up to five, so how much a listen
 ## Files
 - `sketch_p1_match.py`, `sketch_p1_output.txt`: the match table on two toy listeners.
 - `sketch_p3_returns.py`, `sketch_p3_output.txt`: G_R, its exact ideal at M = 0 to 7 for both questions, three toys.
+
+## Addendum, 27 Dec (the 02:17 pass): the pair of forms added to P1, by the maintainer's ruling of 26 Dec 22:04 (B)
+**Asked:** "add that pair of forms to P1 (opening kept, rest new; end kept, start new) ... the pair parts the two objects and one of them must be wrong. Your design, your bands to refuse." Research vectors' forecast (`WHY_OPENINGS.md`, `ideas/pointer_forecast_changed.txt`): opening kept gains about 10 bits on a 7-note line, end kept about 0; the page as drafted forecasts the two alike. Still a design: no window's system has been read. The toy in `sketch_p1_pair.py` uses research vectors' toy prices and belongs to no one.
+
+**The forms.** For each pool line of 7 notes, and k = 3 and 4:
+- **O_k, opening kept:** the pool line's first k notes, then 7 − k new notes.
+- **E_k, end kept:** 7 − k new notes, then the pool line's last k notes.
+- The new notes are drawn as the fresh lines are, matched in rhythm, and share no run of three steps with any pool line, any fresh line of the beginning, or each other. Each form keeps k places and k − 1 steps of its pool line, so neither alphabet favours one side. The build reports, for each kept piece, its price as new in each alphabet; where O's and E's kept pieces differ by more than 0.5 bit, the row is dropped before reading.
+- **The incidence control:** each O_k and E_k is also built from a pool line the beginning does NOT hold. Every object forecasts no gain there (under τ). Gain there is forbidden to every object: it would be hearing something other than held lines.
+- O and E come at matched distances (1 to 8, the same set for both), so need by recency's lag term, equal for both forms at one distance, cancels in the difference.
+- **What is read:** Δ_k = gain(O_k) − gain(E_k), per pool line and beginning, on the held rows.
+
+**What the toy found, and why it binds the design** (`sketch_p1_pair_output.txt`):
+
+| The toy listener holds the pool line as | Δ_3 without the pointer | Δ_3 with the pointer | parted by |
+|---|---|---|---|
+| one whole unit | 0.00 | +10.10 | 10.10 bits |
+| figures cut 3 \| 4 | **+5.00** | +6.00 | **1.00 bit** |
+| figures cut 4 \| 3 | −5.00 | +1.00 | 6.00 bits |
+
+- **"Alike" holds only if the page holds the pool line whole.** If it holds it as figures, the page alone reads O and E apart, by its own cut. Cut at 3 | 4, the page alone reads +5 bits, in the pointer's direction, and the pointer adds 1 bit. Then the pair cannot part the two objects.
+- **THE_ONE_STATE section 13 says both things:** its gain table holds "where the build marks a line's end ... so that a line is a unit", and its limit says that at C_hold = 17 bits "a fresh seven-note line is therefore kept as two or more figures, not as one unit". Research vectors' 10 against 0 is the whole-unit case.
+- **So the forecasts for the pair must be conditional on what each object holds of each pool line.** That is a reading of the state on the beginning alone, taken in the same run before any ending is priced. The formula from held units to forecast Δ is written and committed before the build.
+
+**The rule for the pair (to go into RULES.md before any reading):**
+1. **Each object's forecast for Δ_k on each row** is a formula in S, n, N and the object's held units of that pool line. It is written by the object's own window before the build: formulas for the page, research vectors for the pointer. The band is the formula ± 1 bit, the same slack as section 13's alphabets.
+2. **A parting row** is one where the two objects' forecast bands do not overlap, with at least 1 bit between them. Only parting rows count. If fewer than a quarter of the held rows part, the pair is void for this reading and is reported as void, not as a pass.
+3. **On parting rows each object must read inside its own band on every row.** The reading is exact on fixed songs, so there is no α. A row inside the other object's band and outside one's own is forbidden to that object.
+4. **The incidence control:** gain under τ for every object, or that object fails the pair.
+5. **Need by recency is not read on the pair.** Its prices differ from the page's only by the lag, which is equal for O and E at one distance. So by the ruling's D the pair is not a row where it differs. Test songs may correct this before the rules are written.
+
+**Bands I refuse, so they cannot go into the rules:**
+- **"About 10" and "about 0"** as they stand. They name no width and no condition on what is held, and so they cannot fail.
+- **Any band for "alike" stated without the page's held units.** Unconditional, "alike" is false by the page's own nest whenever it cuts a line into figures.
+- **Any band wider than 4 bits** on Δ. At the toy's prices that would hold both the whole-unit page (0) and the 3 | 4 pointer (+6 less slack).
+
+**What it still cannot say.** A pass says that this object names by openings on made-up lines, where its own prices say it should. It does not say that listeners do. The toy's prices are research vectors' sketch, not the instrument's. Every number above changes when the instrument's prices are used, which is why the forecasts must be formulas and not numbers.
