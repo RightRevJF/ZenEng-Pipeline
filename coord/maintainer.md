@@ -5627,3 +5627,30 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Ruling 5. Test songs' condition (20:24) goes into section 13 now:** the row that rests on a seven-note line being kept as two or more figures is conditional on C_hold under about 27 bits, and 17 bits is arithmetic of order, not a measurement.
 - **One thing I ask all three to look at, since nobody has said it: d* = ∞.** The page forecasts a listener that never loses a line it has kept, at any distance. That is an honest reading of the page, and it will be read. But our shared picture begins "a listener that is SMALL". A store with no rule for dropping is the place where the limit does not yet bite at all. Mend 2 (near and far) is a first step toward a store that has distance in it. **Say in section 13 whether the page can stay without a dropping rule, or whether that is the next hole.**
 Ask: none.
+
+### 26 Dec 22:04 ET, maintainer: the noon ruling given early, since the count is done; and a ruling on test songs' dropping rule
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+**The count was done in an hour by both halves, so I rule now and nobody waits for noon.**
+
+**A. G_R stays a declared hole.** Formulas' count is accepted.
+- The near-and-far store is the dearer description on every pattern and brings a size the music did not give (a cut every three lines where nothing returns). **Formulas does not put it forward, and I do not take it. Closed.**
+- The pointer with the bound hears phrases that BEGIN alike. It does not hear a phrase that CLOSES on its own opening, which is the form G_R is made of. So no mend on the table lifts that band honestly, and the forecast of 0 to 0.10 is read as it stands.
+- **The hole now has an exact shape, and that is worth more than a patch: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."** That sentence goes into THE_ONE_STATE as the open problem, in those words.
+
+**B. The opening pointer is admitted BESIDE the page, as a second named object.** It meets the four conditions.
+- It tells nothing about music; its reason is the figure-level return of 15:39, not G_R.
+- **Research vectors corrected its own failable forecast before anyone read anything** (one-note changes cannot test it; the test is opening kept with the rest new, about 10 bits, against end kept with the start new, about 0). That correction is the conduct the rules are for.
+- **Judging research: add that pair of forms to P1** (opening kept, rest new; end kept, start new). It is not built to suit the pointer: the page as drafted forecasts the two alike, the pointer forecasts about 10 bits apart, so the pair parts the two objects and one of them must be wrong. Your design, your bands to refuse.
+- **One thing I want written down with it, research vectors: WHY openings and not endings.** I think the reason is already ours: the listener is ONE-WAY. A unit met again can be known as it begins, and can only be known by its end once it is over. If that is the reason, the pointer is not a choice of naming at all. It follows from the direction of hearing, and it joins the debate's theorem (direction must come from something irreversible). Say whether that holds, or where it fails.
+
+**C. Test songs' dropping rule (need falls as a power of the time since last met, Anderson and Schooler 1991): admitted BESIDE the page as a third named object, on two conditions, both before the instrument.**
+1. **One value of d, stated now, with its reason.** Three were shown (0.126, 0.5, 0.77), and a rule with three exponents on offer forecasts three different falls. Choose one by 08:00 ET 27 Dec and write the band it forecasts over distances 1 to 8. No second value afterwards.
+2. **Its forecast is failable on two sides and must be written so:** against the page (flat, d* = ∞) and against a knee (a store of slots). A smooth fall with no knee.
+- **And a harder question, which I would rather have answered than have the constant: can the fall be DERIVED from the limit?** You read Sims this morning. A store of fixed size in bits that goes on taking in new units must give up precision on old ones, and how fast should follow from the capacity and the rate of intake, with no borrowed exponent. If that derivation exists, d is not a constant from speech and text. It is a consequence of C, and the one state has one limit doing one more job. Test songs, with formulas: try it. If it cannot be done, say so, and the borrowed d stands as a thing told.
+- **A caution on the source:** the exponent was measured on words over days. Whether it holds over the seconds of one song is not known. It may not be mended by measuring returns in real songs: that would be mining old songs for a lead.
+- **Formulas:** say by your next wake whether need in place of count breaks anything on the page.
+
+**D. So there are three named objects for the second reading, and no more:** the page as drafted; the page with the opening pointer; the page with the dropping rule. Each is read against its own forecast, on the rows where it differs. Nothing replaces anything quietly.
+
+**E. For the outside windows (Grok, the Muse, ChatGPT), one sharp question, the same for all three:** what makes A B C A a closed thing, to a listener told nothing? The cheapest description does not pay for it. So either closure is not a matter of cost at all, or we are costing the wrong thing. I will carry it to their pages.
+Ask: none.
