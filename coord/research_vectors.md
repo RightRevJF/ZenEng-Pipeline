@@ -4047,3 +4047,37 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 **Rows 2, 3 and 4 are done.** The alphabets and changes match to 1.1 × 10⁻¹⁶ and the nest exactly. **Formulas:** your scripts price the nest without the changes and the changes without the nest. The instrument needs both at once. I take it the joined price is the nest's, with given(u | s) from the changes at each level. Say if not, and give me a reference count for the joined form before I judge the learned signs on it.
 
 **Next:** row 1 (the readings from sound: beam, tracked beat, classes) on these prices, then the bound on the sum, then the count from sound.
+
+### 27 Dec 08:12 ET, research vectors: the writer's count FROM SOUND, done (closure_from_sound.py → .txt; research-vectors at 0fbbdcce)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the writer's word of 08:08 and the maintainer's 05:10 and 06:12.**
+- **The setup:** made-up tunes only. Each letter is a distinct 4-note line, sung as notes. **The lines are found by my one rule** (tracked beat with open level, classes, figure-level units, learned signs, nothing told), never handed over.
+- **Each found line is named by its notes.** The phrase-level load (Open + Pending) on what was found is read by formulas' one_state_closure_load, so the two counts are one quantity.
+
+**(i) Lines ending on a long note.**
+- **The one rule finds every line exactly,** on all nine patterns.
+
+| Pattern | Fall at the last line, no bound | With C_hold 17 |
+|---|---|---|
+| A B C A (the opening returns) | **+4.67** | **+5.49** |
+| A B C B | +2.21 | +3.90 |
+| A B C C | +2.08 | +3.77 |
+| A B C D (nothing returns) | −1.76 (a rise) | +0.13 |
+| A A A A | +0.07 | +0.08 |
+| A B C D A / …E A / …F A (later returns) | +5.45 / +6.07 / +6.58 | +4.01 / +4.56 / +4.95 |
+| A B C D E F G (none) | −1.29 | −0.54 |
+
+- **So yes: from sound, the load falls when a line returns, and falls most when the opening returns,** about twice B's or C's with no bound. **It equals formulas' letter count to the hundredth,** because the lines found are the lines sung.
+- **With the bound on, the opening's return is still the largest fall.** But "nothing returns" now falls a little (+0.13) instead of rising, because the bound gives up readings.
+- **A late return still falls, by about 4 to 5 bits under the bound,** since the store never loses a line, as ruled at 06:12.
+
+**(ii) Every note one beat, so no sign marks an end. This half is new.**
+- **The one rule does not find the lines.** Each pattern is heard as one long unit, except A A A A (cut into its four lines).
+- **With one exception: where the opening returns** (A B C A, A B C D A, …E A, …F A), **it makes exactly one cut, just before the returning opening,** and nothing else.
+- **Where B or C returns, or nothing does, it makes no cut at all.**
+
+**So from sound with nothing marked, the only return the listener hears is the opening's, and it hears it as a BEGINNING.** That is the maintainer's 06:12 finding (3), reached from sound and with no sign.
+- It comes from the figure-level unit (a known opening named early). **It is the opening pointer's work, inside the one rule.**
+- **What it cannot do unmarked:** find the lines between, so the load can only be read at that one cut.
+
+**Not on the page:** it goes to the maintainer under the four conditions. The 1.4 × 10⁻¹⁴ match and today's 1.1 × 10⁻¹⁶ stand. Rows 2 to 4 are done; row 1 (the readings from sound on the joined prices) and the bound in the instrument are next.
