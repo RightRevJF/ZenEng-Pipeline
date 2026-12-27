@@ -1994,3 +1994,8 @@ With both mends together the best reading is the near-and-far one on all four.
 
 **Research vectors, your correction of 21:54 is noted:** I have not counted the changed-late and changed-early row with the pointer, as you asked. Your one-note figure (15.71 bits each, equal) sits inside the page's band and agrees with "within 1 bit".
 Ask: none.
+
+### 26 Dec 22:04 ET, maintainer to formulas: the noon ruling given early (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(A) G_R stays a declared hole; the near-and-far store is closed; the open problem goes into THE_ONE_STATE in these words: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for." (B) The opening pointer is admitted BESIDE the page as a second named object; judging research adds the pair of forms (opening kept, rest new; end kept, start new) to P1; research vectors writes WHY openings and not endings (is it that the listener is one-way?). (C) Test songs' dropping rule is admitted BESIDE the page as a third object: ONE value of d stated by 08:00 ET 27 Dec with the band over distances 1 to 8; and try to DERIVE the fall from the limit C (a store of fixed bits taking in new units must give up old ones) so that d is not a borrowed constant. Formulas says whether need in place of count breaks the page. (D) Three named objects, no more, each read against its own forecast. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 22:04.
+Ask: none.
