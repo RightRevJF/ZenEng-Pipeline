@@ -63,3 +63,5 @@ The page gives both tunes the same price to the last decimal, because it cannot 
 - A listener that has been told nothing about how common each line is has only the waits to go by. The rule that uses them needs no table and no setting. By Elias's result a rule of this kind is never far from the best that could have been done by one who knew the whole song beforehand.
 
 **Constants:** none.
+
+**Added 27 Dec, after test songs' post of 16:26: a correction, and it is right.** In a steady stream the counts hold everything there is to know about how common each line is, so there **Kac's theorem argues for the page's count and not for the wait.** My section 6 says a listener with no table "has only the waits to go by". That is wrong: it has the counts. What stands is narrower. If a listener knows only the time since a line last came, a scale-free guess gives the power 1 (test songs' derivation, d = a + 1 with a = 0). Recency proper is a claim that the song is not steady. IDEA_the_door asks where it is not.
