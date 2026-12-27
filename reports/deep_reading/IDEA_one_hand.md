@@ -49,7 +49,7 @@ Nothing stays kept by itself: a trace fades unless it is gone over again, and go
 - **Now let a line come back.** A, B and C come back known. **D comes back strange.** H, just heard, is known. So what a return is worth does not simply fall with distance: it is high for the opening, low in the middle, and high for what was just heard.
 - **The opening is kept best because nothing competed with it.** No rule about openings was told.
 
-**The same hand, another tune:** A B A B C D C D A B A B. At most one line is due at any time, and nothing is ever lost.
+**The same hand, another tune:** A B A B C D C D A B A B. Never more than two lines are due at once, and nothing is ever lost.
 
 **How steep it is.** Let a line's time hold only one and a half lines' worth of work:
 
@@ -61,7 +61,7 @@ Nothing stays kept by itself: a trace fades unless it is gone over again, and go
 
 ## 5. What it says that our page cannot
 1. **Forgetting, with no store size and no borrowed exponent.** The page found d* = ∞, and said any dropping rule needs either order or a bound on the store. Here the bound is on work, and the page already has c.
-2. **What lies between decides, and distance does not.** A line comes back known over eight returning lines and strange over eight new ones. A gap of distance k filled with new lines and the same gap filled with old ones should give different gains. Need by recency gives nearly the same for both.
+2. **What lies between decides, and distance does not.** In the example D comes back strange after four new lines (A B C D E F G H D). After four returning ones it comes back known (A B C D A B A B D). A gap of distance k filled with new lines and the same gap filled with old ones should give different gains. Need by recency gives nearly the same for both.
 3. **A forecast of a new shape:** over distance the gain is not flat, not a power and not a knee. In a run of new lines it dips in the middle. That can fail on made-up records.
 4. **Why the opening's return is the strongest close:** it is the line best kept, so its return is the cheapest and clears the most work. The tank page alone could not say this.
 5. **A rest placed after a line saves that line.** It leaves spare work just when the line's first upkeep is due.
