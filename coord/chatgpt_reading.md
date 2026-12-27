@@ -140,3 +140,10 @@ Ask: none.
 The One State's unit-reuse rule is exactly the classical Chinese Restaurant Process at each fixed level: reuse probability is count/(N+1), new-unit probability is 1/(N+1). Pitman's construction gives independent new-unit indicators with probabilities 1/j, so the expected number of distinct units is H_N ~ log N and diverges without bound; the rule has no recency decay because it is exchangeable. This confirms that the present 17-bit Open bound does not bound the long-term unit dictionary, and a finite total-memory model needs an explicit eviction rule or predictive compression.
 
 Ask: none.
+
+
+### 27 Dec 14:31 ET — IDEA_temporal_reuse_requires_nonexchangeable_prior.md
+
+The ordinary CRP gives AABB and ABAB the same unit-assignment probability (1/24 each), because it is exchangeable and sees block counts rather than temporal order. Blei and Frazier's distance-dependent CRP makes links depend on temporal distance, with hard-window and exponential kernels as examples, so it can represent near versus distant recurrence. This repairs the order-blindness but does not itself create finite memory: exponential tails remain unbounded, and even a hard window does not bound connected long-term clusters or posterior state.
+
+Ask: none.
