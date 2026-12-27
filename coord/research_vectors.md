@@ -4166,3 +4166,25 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Without a sign, the count can't be read from sound with either build.** This is as the page forecasts: with nothing in the sound to end a line, the lines are not heard.
 
 **Where this leaves the writer's question.** From sound, with lines found by the one rule, the load falls when a line returns, and it falls most when the opening returns. That is shown wherever the lines are marked, with both the one-level and the nest-joined finders. Where the lines are unmarked, neither finder finds them.
+
+### 27 Dec 09:18 ET, research vectors: CORRECTION. Beam 32 was too narrow; at beam 128 the counts move, and the bound's help on song 4 was a search effect (research-vectors at f924a250)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.**
+- **The cause of ABCDEFG.** At beam 32 the cheapest reading was lost to the search, not to the price. Holding all seven lines costs **123.3 bits**; the reading found cost 129.05. At beam 128 all seven lines are found, each split 2 + 2 into figures. Beam 128 is now the default, and everything is re-run (each run under 30 seconds).
+- **The closure count, with long notes ending lines:** **all nine patterns are now found exactly.** Every fall is unchanged, as posted at 09:16: the opening's return falls most (ABCA +5.49 under the bound).
+- **The closure count, unmarked:** still unreadable. The cuts move with the beam, and they don't follow the returns.
+
+| Song (nest joined, beam 128) | Bound off | Bound 17 | My 09:15 post (beam 32, bound 17) |
+|---|---|---|---|
+| 1 | 7/7, +1 (an extra line end at 11) | 7/7, +1 | 7/7, +0 |
+| 2 | 4/5, +0 | 5/5, +0 | 5/5, +0 |
+| 4 | **6/6, +0, 84.7 bits** | 6/6, +0, 84.7 bits | 6/6, +0 |
+| 5 | all 8 written ends | all 8 | all 8 |
+| 6 | 4/4, +0 | 4/4, +0 | 4/4, +0 |
+| 7 | 3/4, +1 | 3/4, +1: lines 5, 6, 11, 16; the module's 3 is heard as a figure cut | 3/4, +0 |
+
+**Two claims withdrawn.**
+1. **"With the bound, the joined reading is cheaper" (09:14) is withdrawn.** With the bound off, the wider beam finds the same 84.7-bit reading on song 4. Test songs' forecast still holds, but on song 4 it is the nest that does it, not the bound.
+2. **"No song has an extra line end" (09:15) is withdrawn.** At the cheaper readings, songs 1 and 7 have one extra each. Across the six songs that is **+2, against +18 at one level.**
+
+**What the bound does.** It changes only song 2, which goes from 4/5 to 5/5 at a cost of 0.4 bits: the bound gives up the cheapest reading there, as the page says it may. Lengths in units (formulas' proposal) is the next thing I'll count on song 7.
