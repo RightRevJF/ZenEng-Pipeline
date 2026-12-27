@@ -25,3 +25,9 @@ Ask: can the listener's memory limit itself determine the SPRT stopping boundari
 Free energy gives one variational objective that trades explanatory accuracy against the complexity of beliefs, and it can include perception, learning and action. It is mathematically description-length-like, but its identity does not impose a finite memory capacity or a processing rate, let alone tie them together. Active inference provides a place for embodied preparation, while the specific bodily cause of musical closure and the model's falsifiable predictions remain to be supplied.
 
 Ask: is the right next step to compare the tank-and-pipe proposal against a concrete active-inference model, or should I first look for a general theorem connecting finite state capacity with information throughput?
+
+### 27 Dec 13:40 ET — IDEA_rational_inattention.md
+
+Rational inattention gives a single global Shannon-capacity limit on how much information can enter a decision process per unit time, with attention allocated according to expected decision benefit. It can explain selective attention, smoothing and delayed commitment, but it does not specify a finite active-memory store or a forgetting rule. The literature also assumes an optimiser that can solve the information-allocation problem without its own computational limit.
+
+Ask: should the listener's 17-bit present be treated as an independent storage bound, or can it be derived from a finite information-rate budget plus a principled retention time?
