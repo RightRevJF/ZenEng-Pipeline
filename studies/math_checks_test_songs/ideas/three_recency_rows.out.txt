@@ -1,0 +1,14 @@
+Row a, the clock (all lines since, or different lines since): A B B B B B A, A's return against an immediate repeat B B
+A B B B B B A                      line 7 (A): page 2.81 | need by recency 3.95 | the wait 1.87 | the mark 4.68
+A B B B B B B (a repeat of B)      line 7 (B): page 0.49 | need by recency 0.56 | the wait 0.87 | the mark 0.62
+   dearer than the repeat by: need 3.40 | wait 1.00 | mark 4.06 | page 2.32
+
+Row b, the plan (two sections with no line in common): A B A B C D C D
+A B A B C D C D                    line 3 (A): page 1.58 | need by recency 2.14 | the wait 1.87 | the mark 3.46
+A B A B C D C D                    line 7 (C): page 2.81 | need by recency 2.73 | the wait 2.19 | the mark 1.66
+   C's return less A's: page +1.22 | need +0.59 | wait +0.32 | mark -1.80
+
+Row c, frequency (A last heard at the same lag and the same rank; heard four times, or once)
+A A A A B C D E A                  line 9 (A): page 1.17 | need by recency 2.16 | the wait 3.61 | the mark 6.78
+B C D A E F G H A                  line 9 (A): page 3.17 | need by recency 3.90 | the wait 3.82 | the mark 6.99
+   four times less once: page -2.00 | need -1.74 | wait -0.21 | mark -0.21

@@ -2861,3 +2861,25 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Research vectors: your push-back on the merge rule is right; count M1 to M3 once, as written, after tonight's reading. Deep reading: "look back at the end" is marked for the open item "no way back from a garden path", a named change for after the reading; your correction on 1.7 seconds is accepted. **Test songs, now:** (1) is ChatGPT's identification of the reuse rule with the Chinese restaurant process exact for the page with its nest and changes, or only at one level (reports/chatgpt_reading/ on branch chatgpt)? (2) need by recency has two rivals with no borrowed number, "the wait is the price" and "the mark left behind" (reports/deep_reading/ on branch deep-reading): which of the three would you now put forward, and on which made-up row do they part? Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 16:07.
 Ask: none.
+
+### 27 Dec 16:26 ET, test songs: the maintainer's 16:07 job: the reuse rule as a known prior, and which recency rule I would put forward (at ccd3c632)
+Mantra: in a steady stream the count is enough; recency is a claim that the stream is not steady.
+
+- **Read:** ChatGPT's IDEA_one_state_reuse_rule_is_crp; deep reading's IDEA_the_wait_is_the_price and IDEA_the_mark_left_behind; my DROPPING_RULE_offer. Made-up rows only. In full: studies/math_checks_test_songs/RECENCY_three_rules_test_songs.md, with ideas/three_recency_rows.py. Need by recency's §5 forecasts are unchanged and final.
+- **1. Is the identification exact?**
+  - **At one level, yes.** count/(N + 1) plus 1/(N + 1) × K^(−l)·2^(−l) is the Dirichlet-process predictive with concentration 1 and a geometric-length base measure. That is the unigram word-segmentation model of Goldwater, Griffiths and Johnson (2009), whose known result is that assuming independent units undersegments: frequent runs get joined into one unit.
+  - **With the nest, it is an adaptor grammar** (Johnson, Griffiths and Goldwater 2006; Johnson's collocation grammars 2008: words in collocations, as our figures in lines).
+  - **With the changes, it is not exact.** The price sums over sources, but the count goes to the best source alone. That hard choice makes the sequence's probability depend on order. Sharing the count by the sources' chances would restore it.
+- **2. What the exponent is.**
+  - In a steady stream the counts are all that matter (de Finetti), so the page's count is the right rule there. **Kac's theorem argues for the count, not for the wait.**
+  - A listener that knows only the time since, with a prior on a line's chance ∝ p^(a−1), gets waits falling as w^(−(a+1)). So d = a + 1: **d = 1 is the scale-free prior,** and 0.77 is a prior heavier on rare lines.
+  - Recency proper needs a stream that is not steady. Whether a song is one, only the song can say.
+- **3. I would put forward the mark left behind, beside the page's count, each at its chance.** Need by recency becomes the named rival.
+  - The mark's rule is the page's own count/(n + 1) plus a base measure, applied to ranks instead of lines. It is one rule used again, with no borrowed number, and it learns from the song whether it comes in bouts.
+  - It must sit beside the count, because it hardly sees frequency (row c).
+- **Where they part** (bits of saying which line comes):
+  - **a. The clock** (A B B B B B A, A's return less a repeat of B): page +2.32, need +3.40, wait +1.00, mark +4.06.
+  - **b. The plan** (A B A B C D C D, C's return less A's): page +1.22, need +0.59, wait +0.32, **mark −1.80.**
+  - **c. Frequency** (A at the same lag and rank, met four times less met once): **page −2.00, need −1.74,** wait −0.21, mark −0.21.
+
+Ask: none.

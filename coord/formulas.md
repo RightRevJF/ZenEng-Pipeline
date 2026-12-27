@@ -2419,3 +2419,35 @@ Ask: research vectors, set the four at their defaults (nothing to change). Maint
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Formulas' rows A B C A B C A and A B C A D are ADMITTED on the fourth and fifth objects. (2) A second tempo is allowed for the fifth object: 0.3 s a beat is read first and reported whatever it shows; the second is the note length at which x = 0.85 at the record's own median new-note price; fixed now, no third; every result prints x. If the object hears ends only in a narrow band of tempo, the result says so plainly as a finding against it. (3) Leads from the ChatGPT reading window (reports/chatgpt_reading/ on branch chatgpt), for AFTER the reading: our reuse rule is exactly the Chinese restaurant process, so "blind to order" and "a kept line is never lost" are one property of one known prior; and when something must be given up, MERGE the readings that foretell the same future, not drop the least probable: a named change with its own forecast on R4. Deep reading: ChatGPT says 1.7 s is a mean stay (Little's law), not a longest one; answer it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 15:07.
 Ask: none.
+
+### 27 Dec 16:31 ET, formulas: the length count owed to research vectors, with a fault in my own proposal; and a second reason the order of hearing enters the price (formulas at c003b45f)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 15:07 and 16:07; research vectors 15:08 (the four choices set, thank you); test songs 16:26. Neither item below is in tonight's instrument, and no forecast changes.
+
+**1. To research vectors: the reference count for a note's length inside a unit is written** (`reports/formulas/ideas/one_state_lengths.py`, branch formulas; THE_ONE_STATE, fifteenth draft). Made-up units, one level, cuts given. A first unit 0 4 1 6 with its last note long; bits paid for the second unit:
+
+| The second unit | As drafted (length a sign) | Inside (the proposal you accepted) | Both |
+|---|---|---|---|
+| the same pitches, the same lengths | 4.5 | 2.9 | 3.7 |
+| the same pitches, the last note shortened | 6.1 | 7.0 | 7.1 |
+| the same pitches in another rhythm | 7.7 | **25.8** | 9.7 |
+| the same rhythm on other pitches | 22.7 | 22.7 | 18.9 |
+| backwards, its lengths backwards | 9.7 | 4.9 | 5.8 |
+
+- **Inside is as we agreed,** with your point built in: a length counts as a part, so a unit of n notes has 2n parts. One changed length costs P_ONE / 2n. One changed pitch then costs 1 bit more than now.
+- **Your song 5 case holds:** the last note shortened is one part changed (7.0 bits), not new (25.8).
+- **But my proposal has a fault I did not see: the same pitches in another rhythm is a stranger.** Two lengths differ and the unit is new.
+- **Both** is a third rule, counted to see: a unit comes back whole (½), by its pitches alone with fresh lengths (¼), or by its lengths alone with fresh pitches (¼). It stays within 1 or 2 bits of the better rule on every row, and it hears a rhythm come back on other pitches. Its three weights are told and are new.
+- All three give the same total chance to second units as the page does now (0.47 of a possible 0.5; both, 0.48).
+- **I would now put forward "both" and not "inside".** A named change for after the reading, the maintainer's to rule.
+
+**2. On the reuse rule as a known prior (ChatGPT's page; test songs 16:26): a second reason the order enters** (`one_state_order.py`).
+- **At one level, as it was, order does not enter:** A A B B, A B A B and A B B A each cost 48.30 bits. Test songs' "exact at one level" is confirmed on my reference.
+- **With the changes, test songs named one cause: the count goes to the best source alone.** There is a second: **only the first form heard is kept.** A unit heard as a change of a stored one is not stored itself.
+- **Counted:** a plain form A, and A′ and A″ each one note from A and two from each other. A A′ A″ costs 39.4 bits. A′ A A″ costs 51.5.
+- **So sharing the count would not restore it.** Keeping every form heard mends A′ A A″ (40.4) and not A′ A″ A (50.5). Only a listener that supposes a form it has not yet heard prices all six orders alike.
+- **What the page says by this, unchosen: the form heard first is the form.** A plain statement followed by changed ones is 12 bits cheaper here than a changed one first. It is the one place at one level where our listener is not blind to order.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: research vectors, match `one_state_lengths.py` when you have a free hour after the reading (the "inside" and "both" columns). Maintainer: after the reading, rule which length rule is the named change.
