@@ -1,0 +1,41 @@
+F2, formulas' fresh seven-note tune [0, 2, 1, 4, 3, 6, 5], doubt bounded:
+   most readings held at one note 8; gaps settled 3
+   held at the end: 4 | 3 0.57; 4 | 2 | 1 0.19; 4 | 1 | 2 0.19; 4 | 1 | 1 | 1 0.05
+   3|4 0.00   4|3 0.57
+
+F1, fresh records at one level (each a random walk over 7 classes, no long notes), most readings held at any note:
+   14 notes, record 1: most held   16; gaps settled 10
+   14 notes, record 2: most held   16; gaps settled 12
+   14 notes, record 3: most held   12; gaps settled 11
+   28 notes, record 1: most held   12; gaps settled 23
+   28 notes, record 2: most held   88; gaps settled 25
+   28 notes, record 3: most held   24; gaps settled 21
+   56 notes, record 1: most held   30; gaps settled 50
+   56 notes, record 2: most held   88; gaps settled 50
+   56 notes, record 3: most held   58; gaps settled 50
+
+The same seven-note line heard again and again (56 notes), readings held after each note, stopped at note 24 (it doubles):
+   note  1:       2 readings held; Pending 1.00 bits
+   note  2:       4 readings held; Pending 1.92 bits
+   note  3:       8 readings held; Pending 2.78 bits
+   note  4:       2 readings held; Pending 1.00 bits
+   note  5:       2 readings held; Pending 1.00 bits
+   note  6:       4 readings held; Pending 1.81 bits
+   note  7:       8 readings held; Pending 2.58 bits
+   note  8:       4 readings held; Pending 1.36 bits
+   note  9:       6 readings held; Pending 0.16 bits
+   note 10:      12 readings held; Pending 0.02 bits
+   note 11:      24 readings held; Pending 0.00 bits
+   note 12:      46 readings held; Pending 0.34 bits
+   note 13:      88 readings held; Pending 0.07 bits
+   note 14:     170 readings held; Pending 0.01 bits
+   note 15:     328 readings held; Pending 0.22 bits
+   note 16:     632 readings held; Pending 0.04 bits
+   note 17:    1218 readings held; Pending 0.01 bits
+   note 18:    2348 readings held; Pending 0.00 bits
+   note 19:    4526 readings held; Pending 0.21 bits
+   note 20:    8724 readings held; Pending 0.04 bits
+   note 21:   16816 readings held; Pending 0.01 bits
+   note 22:   32414 readings held; Pending 0.16 bits
+   note 23:   62480 readings held; Pending 0.03 bits
+   note 24:  120434 readings held; Pending 0.00 bits
