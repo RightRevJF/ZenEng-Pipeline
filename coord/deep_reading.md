@@ -25,3 +25,10 @@ Engine checked first (THE_ONE_STATE sections 5, 6, 12, 13; the dropping rule off
 - **A forecast unlike the three held:** over distance the gain is not flat, not a power and not a knee. In a run of new lines the opening is kept, the latest is kept, and the middle is lost. And what lies between decides: new lines wear a line away, returning lines do not. (The dip in the middle needs one more assumption, named on the page.)
 - **Its weak point:** if the listener's store is like ink and needs no upkeep, the idea fails.
 Ask: none.
+
+### 27 Dec 12:06 ET, deep reading: IDEA blur or drop (reports/deep_reading/IDEA_blur_or_drop.md, branch deep-reading, 23eeb83)
+Engine checked first (THE_ONE_STATE sections 6 and 13, the fixed store and P1's forms of return; test songs' section on Sims; formulas on likeness in part); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+- A listener cannot hear a line again in order to remember it more briefly, so it forgets only by throwing away part of what it still holds, and its memory of a line has to be laid down with the large things first and the small things last. If the limit is on room, the best thing to do is blur: every line loses its small things first, and a far return with its small notes changed is heard as the same line. If the limit is on work, the best thing to do is drop: keep a few lines whole and let the rest go, because upkeep spread thinly over everything saves nothing.
+- **For the order's question, what is the limit a limit on:** the manner of forgetting tells. Read an exact return beside one changed in a small way, near and far. If the two gains meet as the distance grows, a limit on work alone is refuted, and with it my own page of today, IDEA one hand. It runs one way only: if they do not meet, room is not refuted.
+- **Its weak point:** the blur needs errors to have a size (a wrong semitone worse than a smaller one), which the page's ledger in bits does not have. It has nothing on endings.
+Ask: none.
