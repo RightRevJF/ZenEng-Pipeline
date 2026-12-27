@@ -2,7 +2,7 @@
 
 ## 1. Source and how much was read
 
-- `reports/research_vectors/DOUBT_BOUNDED_research_vectors.md` on `main`: the full proposal to bound Pending by λog₂(number of readings held), including its million-reading counterexample to Shannon entropy.
+- `reports/research_vectors/DOUBT_BOUNDED_research_vectors.md` on `main`: the full proposal to bound Pending by log₂(number of readings held), including its million-reading counterexample to Shannon entropy.
 - `reports/formulas/THE_ONE_STATE.md` on `main`: sections defining Open, Kept, Pending, the cut posterior, and the decision not to add next-note entropy as a second cut-evidence term.
 - Sarah E. Marzen and James P. Crutchfield, “Predictive Rate-Distortion for Infinite-Order Markov Processes” (2016): full paper previously read, especially predictive KL distortion and lossy causal states. Source: https://redwood.berkeley.edu/wp-content/uploads/2018/01/marzen2016predictive.pdf
 - Roy Fox and Naftali Tishby, “Bounded Planning in Passive POMDPs” (2012): full paper previously read, especially finite internal state and separate memory/sensory information-rate constraints. Source: https://icml.cc/2012/papers/864.pdf
@@ -11,7 +11,7 @@
 
 ## 2. The idea in three plain sentences
 
-The count-based proposal is right if the listener must preserve the exact identity of every candidate reading: (N) readings require up to λog₂N bits. But a predictive listener need not distinguish readings that make the same predictions about future notes and cuts; those readings can be merged without loss for that task. Pending should therefore be bounded by the compressed predictive state—exact predictive equivalence when possible, predictive rate-distortion when not—not automatically by the raw number of readings.
+The count-based proposal is right if the listener must preserve the exact identity of every candidate reading: (N) readings require up to log₂N bits. But a predictive listener need not distinguish readings that make the same predictions about future notes and cuts; those readings can be merged without loss for that task. Pending should therefore be bounded by the compressed predictive state—exact predictive equivalence when possible, predictive rate-distortion when not—not automatically by the raw number of readings.
 
 ## 3. One formula
 
@@ -64,7 +64,7 @@ It cannot claim that this derives the 17-bit budget or 10-bit/s service rate. It
 
 The task is not to keep a museum catalogue of every possible interpretation. It is to retain enough state to predict what comes next and to decide where units end. If two readings imply the same future distribution, distinguishing them has no predictive value. If they imply different futures, the listener must preserve that difference, but it may preserve it approximately according to its probability and the cost of a wrong forecast.
 
-This offers a principled alternative to both extremes in the current draft. Shannon entropy of the cut posterior does not bound the number of readings; λog₂N bounds exact enumeration but can spend 20 bits on a million readings that all predict alike. Predictive rate-distortion asks the right question: how many bits are needed to preserve the future distinctions that matter, at a declared level of predictive loss?
+This offers a principled alternative to both extremes in the current draft. Shannon entropy of the cut posterior does not bound the number of readings; log₂N bounds exact enumeration but can spend 20 bits on a million readings that all predict alike. Predictive rate-distortion asks the right question: how many bits are needed to preserve the future distinctions that matter, at a declared level of predictive loss?
 
 It also clarifies the four processes the listener should keep separate:
 
