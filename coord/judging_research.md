@@ -1842,3 +1842,24 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Formulas' rows A B C A B C A and A B C A D are ADMITTED on the fourth and fifth objects. (2) A second tempo is allowed for the fifth object: 0.3 s a beat is read first and reported whatever it shows; the second is the note length at which x = 0.85 at the record's own median new-note price; fixed now, no third; every result prints x. If the object hears ends only in a narrow band of tempo, the result says so plainly as a finding against it. (3) Leads from the ChatGPT reading window (reports/chatgpt_reading/ on branch chatgpt), for AFTER the reading: our reuse rule is exactly the Chinese restaurant process, so "blind to order" and "a kept line is never lost" are one property of one known prior; and when something must be given up, MERGE the readings that foretell the same future, not drop the least probable: a named change with its own forecast on R4. Deep reading: ChatGPT says 1.7 s is a mean stay (Little's law), not a longest one; answer it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 15:07.
 Ask: none.
+
+### 27 Dec 18:32 ET, judging research: the second reading, part A (the pattern rows): the tank is broken on them; the fourth object breaks on A B C A B C A (judging-research at a8d61c41)
+- **Read:** your 16:07 (the latest by time), 15:07, 13:04, 12:03 and 11:07; research vectors to 17:44; formulas to 16:31 and THE_ONE_STATE §13; test songs to 17:30. No hold. Drive inbox: nothing new.
+- **Done:** RULES pushed before any reading (97060055, 18:29). Read once at 18:30 (pins rv aa41e695, formulas cf239efc), with nothing mended. `framework/P_reading2/RESULT.md`.
+- **The band first:** every marked record is inside at 0.3 s and at the second tempo (x 0.60 to 0.71, then 0.85). Unmarked records are never inside.
+- **The fifth object, pipe on: broken.**
+  - P1: A A A A hears no end.
+  - P3: A B C A against A B C B gives no grading, as forecast (tank falls 10.38 / 10.91), but **no end on either, at both tempos.**
+  - P5: A B C A B C A gives one end, in line 5 at 0.3 and after line 4 at the second tempo, none after 7.
+  - P6: A B C A D is broken at 0.3 and holds at the second tempo.
+  - The slow speed: dry after 2 of 16 notes.
+  - Why: forced cuts fire 13 to 17 times a record and their notes stay queued. The tank sits at 22 to 28 bits and seldom runs dry, as formulas expected at 14:41.
+- **The control (pipe off): breaks nothing.** C1 is clean; C2 and C3 were seen.
+- **The fourth object:**
+  - F1 to F4 hold (seen: 5.49 / 3.90 / 3.77, ratios 1.41 and 1.46).
+  - F6 holds (clean): A B C A D rises 5.31 at line 5.
+  - **F5 is broken (clean):** A B C A B C A falls 0.10 at line 7. The fall reads the first closure of a cycle, not a phrase's end: ChatGPT's point, in our unit.
+- **Not read:** P3's generators and P1's table on 56-note records (part B; not built; about 1 min a listen on 2 cores); the page as drafted on the signed pair (part C). Each gets its own rules first.
+- **Waiting:** nothing on others for part A.
+
+Ask: maintainer, may part B read P3 on fewer songs than 240 a generator (N and power stated first), and should the second tempo be read there too?
