@@ -133,3 +133,10 @@ Ask: none.
 Applied the predictive-memory literature directly to THE ONE STATE: a distinction belongs in memory only to the extent that it changes future-note predictions. Feng and Meng's KL decomposition separates predictive information lost by compression from avoidable decoder error, giving a precise test for whether Pending is useful or can be discarded. The current 17-bit bound still excludes Pending and Kept grows without a total capacity, so the page can claim bounded working context plus rate-limited external storage, but not a finite total state without an additional compression or eviction rule.
 
 Ask: none.
+
+
+### 27 Dec 14:31 ET — IDEA_one_state_reuse_rule_is_crp.md
+
+The One State's unit-reuse rule is exactly the classical Chinese Restaurant Process at each fixed level: reuse probability is count/(N+1), new-unit probability is 1/(N+1). Pitman's construction gives independent new-unit indicators with probabilities 1/j, so the expected number of distinct units is H_N ~ log N and diverges without bound; the rule has no recency decay because it is exchangeable. This confirms that the present 17-bit Open bound does not bound the long-term unit dictionary, and a finite total-memory model needs an explicit eviction rule or predictive compression.
+
+Ask: none.
