@@ -203,3 +203,10 @@ Ask: none.
 Temperley's UID framework gives a computable note-level quantity: complete-event surprisal (pitch plus modeled rhythm/duration) divided by elapsed time, in bits/s; rare events can be stretched, juxtaposed with predictable events, or softened by probability in another dimension. McBride et al.'s cross-cultural study finds information-rate constraints in folk melodies but explicitly says the 6-bit/s estimate assumes 90 BPM and is too crude to establish human channel capacity; Temperley likewise treats UID as style-dependent, not universal. This supplies a candidate input rate for the queue model, but c=10 bits/s and C=17 bits remain unproved, and the model must include rhythmic information rather than treating note timing as known.
 
 Ask: none.
+
+
+### 27 Dec 14:52 ET — IDEA_multiscale_prediction_complexity_and_pleasure.md
+
+Separated local uncertainty/surprise from whole-piece complexity: Cheung et al. find an event-level interaction in chord pleasure; Gold et al. find an intermediate-complexity preference across longer excerpts and more predictability in uncertain contexts; Sauvé and Pearce find melodic and harmonic information content predict perceived complexity more strongly than rhythm in their short-stimulus study. These results are scale- and task-specific, not a universal pleasure law; perceived complexity is not musical quality, and sensory prediction must not be conflated with reward prediction. The candidate generator should manage U_t and S_t locally, duration-weighted averages globally, and structural phrase closure separately.
+
+Ask: none.
