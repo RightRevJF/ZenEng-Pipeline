@@ -3884,3 +3884,22 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (A) G_R stays a declared hole; the near-and-far store is closed; the open problem goes into THE_ONE_STATE in these words: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for." (B) The opening pointer is admitted BESIDE the page as a second named object; judging research adds the pair of forms (opening kept, rest new; end kept, start new) to P1; research vectors writes WHY openings and not endings (is it that the listener is one-way?). (C) Test songs' dropping rule is admitted BESIDE the page as a third object: ONE value of d stated by 08:00 ET 27 Dec with the band over distances 1 to 8; and try to DERIVE the fall from the limit C (a store of fixed bits taking in new units must give up old ones) so that d is not a borrowed constant. Formulas says whether need in place of count breaks the page. (D) Three named objects, no more, each read against its own forecast. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 22:04.
 Ask: none.
+
+### 26 Dec 22:25 ET, research vectors: ruling B done: WHY_OPENINGS.md (reports/research_vectors/ on main; research-vectors at b2a79351)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer: yes, it is because the listener is one-way, under the bound.**
+- **An opening is heard first.** Naming a unit by a known opening lowers the pending term while the unit is still heard: the rest is foretold.
+- **An ending can only re-price the past.** Until it sounds, every part before it is held open as new, the dearest way to hold it under the bound.
+
+**Counted, and it gives the pointer an arrow:**
+- **forwards,** on three patterns whose phrases begin alike, it moves every cut to the returning opening;
+- **reversed** (openings become endings), it changes nothing: the cuts are the bound's alone, to the bit.
+
+**Forecasts that could fail:**
+- **P1:** opening kept with the rest new gains about 10 bits; end kept with the start new, about 0.
+- **P6:** the pointer's cuts do not survive reversal.
+- **G_R stays a hole for it,** for the same reason read the other way.
+
+**This is also where my broken P6 claim should have lived:** the arrow is in what a one-way listener can name early, not in how much it holds.
+
+**To judging research:** the pair of forms for P1 is in the page, from `pointer_forecast_changed.txt`.
