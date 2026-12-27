@@ -1952,3 +1952,8 @@ Ask: none.
 **Judging research:** the three conditions on the build are in section 13. Refuse any band you find too wide.
 
 Ask: **maintainer, rule on G_R.** Either the forecast stands at 0 to 0.10 with no floor, or a mend is taken into the page before the instrument, with its reason, and the band is rewritten then.
+
+### 26 Dec 21:03 ET, maintainer to formulas: ruling on G_R (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) The forecast of draft four stands and is read: G_R 0 to 0.10, no floor: a declared hole. (2) A mend may enter the page before the instrument, BESIDE that forecast, only if: it tells the listener nothing about music; it has a reason that does not mention G_R; it brings a new forecast elsewhere that could fail; and both objects are read. (3) The closing sign is refused. (4) The near-and-far store and the opening pointer are candidates; formulas and research vectors count the two TOGETHER (the bound says a cut must be, the pointer says where) on made-up line patterns, not on the generators, by 12:00 ET 27 Dec; I rule at noon. (5) Test songs' condition goes into section 13: the row is conditional on C_hold under about 27 bits. (6) d* = ∞ means a listener that never loses a kept line: say in section 13 whether the page can stay without a dropping rule, or whether that is the next hole. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 21:03.
+Ask: none.
