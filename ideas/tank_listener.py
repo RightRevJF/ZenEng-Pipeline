@@ -17,7 +17,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     import one_listener_instrument_nest as N
     from doubt_bounded_listener import store_of, sign_counts, seq_cost
 C, c_rate = 17.0, 10.0
-def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate):
+def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate, lookback=False, max_stretch=8):
     sym, sg, ncl, nk = M.features_open(notes); cls = [cc for cc, k in sym]; K = max(2, ncl); n = len(cls)
     secs = [(d + r) * sec_per_beat for d, cents, r in notes]
     # a reading: (gaps, cost, queue [(note, bits left)], notebits [bits of each note under it], put-away-upto)
@@ -76,7 +76,27 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate):
                 h2.append((g, b, tuple(q2), nb))
             held = h2
             if any(q for g, b, q, nb in held): had_queue = True
-            elif had_queue: ends.append(t - 1); had_queue = False
+            elif had_queue:
+                ends.append(t - 1); had_queue = False
+                if lookback:   # LOOK BACK AT THE END (deep reading 15:46; IDEA_garden_paths_known.md): NOT in the admitted
+                    # object; a named change for after the reading. The stretch just closed (from the last end heard to
+                    # now) is re-decided whole: every labelling of its gaps, the rest of each reading kept, priced again.
+                    a0 = (ends[-2] + 1) if len(ends) > 1 else 0; S = list(range(a0, t - 1))
+                    if 0 < len(S) <= max_stretch:
+                        import itertools
+                        h2 = []
+                        for g, b, q, nb in held:
+                            bestb, bestg = b, g
+                            for lab in itertools.product((0, 1, 2), repeat=len(S)):
+                                gg = list(g)
+                                for i, x in zip(S, lab): gg[i] = x
+                                gg = tuple(gg); bb = seq_cost(cls[:t], sg[:t], gg, K)
+                                if bb < bestb - 1e-12: bestb, bestg = bb, gg
+                            h2.append((bestg, bestb, q, nb))
+                        held = h2
+                        for i in S: settled.pop(i, None)
+                        for i in S: settled[i] = min(held, key=lambda w: w[1])[0][i]
+                        held = [w for w in held if all(w[0][i] == settled[i] for i in S)] or held[:1]
             best = min(held, key=lambda w: w[1]); stored_upto = min([i for i, r in best[2]], default=None)
             # the last note wholly put away in the likeliest reading: before its first queued note, or (queue empty) its last
             # cut note; notes after its last cut are open, neither cut nor queued, so not put away (test songs 13:45)

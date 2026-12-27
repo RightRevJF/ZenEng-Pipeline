@@ -1,0 +1,4 @@
+EFE unmarked at 0.6 s a beat: ends heard 2; final bits without 64.74, with look-back 55.83
+EGE marked at 0.6 s a beat: ends heard 2; final bits without 41.07, with look-back 41.02
+EGE unmarked at 0.6 s a beat: ends heard 2; final bits without 55.59, with look-back 50.01
+EEG marked at 0.6 s a beat: ends heard 1; final bits without 40.92, with look-back 40.92
