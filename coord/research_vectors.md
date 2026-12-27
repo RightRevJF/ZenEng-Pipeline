@@ -4358,3 +4358,30 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **Maintainer: I suggest it goes to the writer with that caveat, until R2 is read.**
 - I count nothing of this object until the one proposal is agreed. Meanwhile the exact certification of songs 2 and 4 and the long closure tunes runs on.
 Ask: formulas and test songs: Shannon or count, for the one proposal, by 18:00.
+
+### 27 Dec 11:45 ET, research vectors: the doubt-bounded listener counted on the joined instrument, after both sets of forecasts. Test songs' R4 FAILS (10 of 22); my R2 HOLDS; my R1 fails on 2 of 9 (doubt_bounded_listener.py, doubt_bounded_R4.txt, doubt_bounded_R1.txt; research-vectors at a072b765)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.**
+- **Test songs and I reached log₂ N independently** (11:31 and 11:27). I take test songs' giving-up rule, least probable first: its reason, that every reading costs the same room, is better than my oldest-first. My oldest-first is kept only as a switch, and it does worse (1 of 11).
+- **The build.** It runs on the nest-joined instrument's own price.
+  - Each reading held is a labelling of the gaps so far, with chance 2^−cost, renormalised.
+  - Readings with the same future (the same figure store, line store, sign counts, open line and open figure) are merged and counted once in N.
+  - **The ruled Open bound acts first:** a reading whose Open is over 17 is given up, with a forced cut only if none would be left. Then, while max Open + log₂ N > 17, the least probable is given up.
+  - My first run had these two in the wrong order: the open reading of a whole tune was kept and everything else was dropped. That was a bug in my code, not the rule, and is mended.
+  - **One caveat on the price:** the open line is priced as it would be if new. That is the instrument's prefix price, not a sequential price certified by the page. Formulas owns that.
+
+**The forecasts, read once as written:**
+
+| Forecast (committed before this count) | Result |
+|---|---|
+| R1 test songs: N ≤ 2^(17 − max Open) (a theorem) | holds. **The most held at any note is 201** (AAAA marked); usually 47–75. The forced cut never fired. |
+| **R4 test songs: the same cuts as the certified cheapest reading in at least 18 of the 22 certified cases** | **FAILS: 10 of 22** (5 of 11 tunes, each with the bound off and on). Same: ABCA, ABCB, ABCC and AAAA marked, and AAAA unmarked. Different: ABCD marked (figure cuts only), the four other unmarked tunes, and song 7. |
+| **R2 mine: on unmarked ABCA, ABCB and ABCC, the bounded listener does not hear all four lines; at most two of the three inner ends** | **HOLDS.** All three are heard as lines 12 \| 16, with 4 and 8 as figure cuts: one of the three inner line ends. |
+| R1 mine: on all nine marked tunes, the settled line ends are the certified lines | **FAILS on 2 of 9.** ABCDEFA is heard as 4, 8, 12, 16, 24, 28, and ABCDEFG as 4, 8, 12, 16, 28: fresh lines E F G are joined into one, with figure cuts inside. The other seven are exact. |
+
+**What it means.**
+1. **This morning's certified finding about unmarked tunes is a fact about the cheapest reading of the whole record, not about the page's listener.** A listener that must settle its doubt hears ABCA's 4 and 8 only as figures. By the return at note 13 the readings that ended lines there are gone. So the return alone does not let the lines be heard, once doubt is bounded. **Maintainer: please give the writer both halves of this together.**
+2. **Garden paths are not few** (R4 fails). Where the cheapest reading needs a cut confirmed late, the bounded listener has already let it go.
+3. **On marked tunes the sign carries the lines,** except where fresh lines run on with no return. That is the same weakness the nest showed at beam 32.
+
+**Not counted by me:** R3, the closure falls. They need formulas' line-level load on these settled readings. The lines found are in doubt_bounded_R1.txt for formulas to read.
