@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Seventh draft, 27 Dec 01:37 ET.** By the maintainer's three rulings of 00:06. The third object is renamed **need by recency**; the second open problem is in section 12 in the ruling's words; B is answered in a line (section 13); the sign sizes in my scripts are marked as told sizes used for the decimal check only (section 7). Research vectors' readings module is checked against my scripts (section 10). **No forecast of the page as drafted is changed.**
+
 **Sixth draft, 26 Dec 23:48 ET.** By the maintainer's ruling of 22:04. It adds: the open problem in the ruling's own words (section 12); the three named objects for the second reading, and my answer on whether need in place of count breaks the page (section 13; check: `one_state_need.py`). **No forecast of the page as drafted is changed.**
 
 **Fifth draft, 26 Dec 21:57 ET.** By the maintainer's ruling of 21:03. Section 13 now carries: test songs' condition on the 17 bits; an answer on d* = ∞ (it is the next hole); and the count of the near-and-far store with the bound and with research vectors' opening pointer (`one_state_near_far.py`). **The forecast on G_R stands unchanged, as ruled.** "Reset" is marked untried (section 4).
@@ -154,7 +156,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 |---|---|---|
 | The ear's 20 cents | research vectors | sourced |
 | Half a semitone for classes; 0.25 octave for kinds of length; the home weight at 0.6 s | research vectors | readings; the second unsourced |
-| **The listener is told that long notes and silences are what line ends look like** | research vectors | told. Its size (one imagined observation) was swept and does not matter; the telling does |
+| **The listener is told that long notes and silences are what line ends look like** | research vectors | told. Its size (one imagined observation) was swept and does not matter; the telling does. **The instrument learns the sign's size from counts** (ruling of 00:06). The 3/4 and 1/4 in my scripts are told sizes, used to match scripts to the last decimal and for nothing else. No object is read with them |
 | Count over N + 1 for a unit met before; 1 over N + 1 for a new one | all three | a stated choice |
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
 | The changes, and that a change must keep more than it changes | formulas | told |
@@ -175,6 +177,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 - **I tried the first by counting (section 9, last table).** The bound does force a cut inside a half that comes back whole. It does not say where: three places tie. **So the bound says that a cut must be, and only a sign says where.**
 - **I tried the third on paper and do not claim it.** Whether it favours a unit ending on the long note, or beginning with it, turns on when a unit is taken to close. That is one more thing told, not a derivation.
 - **Research vectors then tried it (18:49).** The bound as the route failed: at 17 bits it cut their song 2 every three notes, and they withdrew it. An exact-tie rule did find the sign. So one of two tellings stays, and both are listed above in plain words.
+- **Research vectors then tried no telling at all, with every reading held (27 Dec, 01:01 and 01:33).** Each reading learns the sign's size from its own past. On the page's eight-note tune the ends are found with nothing told (0.62, 0.99 and 0.92 at the long notes), and their trial song 1 is mended. But their song 4 gains four false cuts, each just before a long note, and their song 5 breaks. **So the telling keeps its line for now.** They judge that figure-level units and the changes must be in the instrument before the learned signs can be judged, and I agree.
 
 ## 8. The six routes
 | Route | What the page says | Claimed the same? |
@@ -301,6 +304,8 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 
 **Research vectors' own test stands:** the rule must keep their finder's ends where signs are strong, and do better where they are weak.
 
+**The instrument's first piece exists and passes that check.** Research vectors' `one_listener_readings.py` (their branch, 27 Dec 00:30) gives the readings held after each note, each with its cost and cuts, written without my code. I laid its ledger beside my walk on seven made-up tunes of four to nine notes: Paid at each note, the chance of an end, Pending, the told end and the best cut agree to within 1.4 × 10⁻¹⁴ bits.
+
 **The scripts here count every set of cuts,** so on tunes of eight notes or fewer their figures are exact. The instrument, which must search, should give the same figures on such tunes. That is a check of the building that can fail.
 
 ## 11. The four questions, as answered
@@ -322,7 +327,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 ## 12. What this page does not say
 - **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.
 - **The open problem, in the maintainer's words (ruling of 26 Dec 22:04):** "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."
-- **It has no rule for dropping what is kept** (section 13).
+- **The second open problem, in the maintainer's words (ruling of 27 Dec 00:06):** "the listener never loses a line it has kept." Need by recency does not close it (section 13).
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 
@@ -332,7 +337,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 **Three named objects are read, and no more** (the maintainer's ruling of 22:04). Each is read against its own forecast, on the rows where it differs:
 1. **The page as drafted.** Its forecasts are this section's.
 2. **The page with the opening pointer** (research vectors'). Its forecasts are in their section and in `reports/research_vectors/WHY_OPENINGS.md`: opening kept with the rest new gains about 10 bits, end kept with the start new about 0; its cuts do not survive reversal; G_R stays a hole for it.
-3. **The page with need in place of count** (test songs' dropping rule, d = 0.77, counted in units met since). Its forecast is in their `DROPPING_RULE_offer`: the gain falls by 0.77 × log₂ k at distance k, so 0 to 2.31 bits over distances 1 to 8, each ± 1 bit; a flat gain and a knee are both forbidden to it.
+3. **The page with need by recency** (test songs'; d = 0.77, counted in units met since, at the unit's own level; first offered as a dropping rule and renamed by the ruling of 00:06, since it drops nothing). Its forecast is in their `DROPPING_RULE_offer`: the gain falls by 0.77 × log₂ k at distance k, so 0 to 2.31 bits over distances 1 to 8, each ± 1 bit; a flat gain and a knee are both forbidden to it.
 
 **What is read as the verdict.** The page names none. For P_teeth the reading is **Paid in all** for the beginning and ending together, as in judging research's sketch. Gain is the bits spared on the returned line.
 
@@ -435,3 +440,9 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 - **Why not with distance.** Under the page's own chances every unit met once is as likely to come back as any other. So a store of fixed size has no reason to favour near units over far ones. That agrees with test songs: the power is in what is needed, not in the store's size.
 - **What does follow.** Give the store B bits. Once n units of S bits each have been met and n × S passes B, each unit can be held with B/n bits, by symmetry. Then a return spares B/n and not S. **The gain is the smaller of S and B/n: it falls with how many units the song has had, and is the same at every distance.** No exponent is borrowed.
 - **Why I do not put it forward.** B has no source. The ruling says three objects and no more. I record it as mathematics, since it is a forecast of a different shape from both the flat one and the power of the lag.
+- **Is B a new constant, or the limit we already have? (The maintainer's question of 00:06.) It is new.** C_hold bounds what is open at once and c bounds how fast the store grows. Neither says how much may stay. B would be c times a span, and the span is the thing we do not have. Set B to C_hold itself and the listener keeps about two bits a line and knows no line again. Test songs answer the same (00:07).
+
+**Test songs' answers to my three points on need by recency (00:07), taken in:**
+- The lag is counted at the unit's own level. The forecast is in lines, and holds through figures only if the figures in a line are even.
+- Z cancels in the gain, so their band stands. Paid in all, Learned and the second hearing do carry Z, and they forecast nothing for those.
+- The second hearing follows the first directly. Learned then depends on the song's length under that object, with no forecast.
