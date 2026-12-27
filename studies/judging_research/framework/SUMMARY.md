@@ -277,3 +277,19 @@ Running table: `studies/bench/TABLE.md`.
 - **A fair form parts them:** the pool line signed inside after note 4, read at k = 3. The page holds 4 | 3 and reads Δ₃ −5.00, and the pointer reads +1.00, so they are 6 bits apart. The 3 | 4-signed half of the pool is the control where the two agree. It parts while the page holds the signed cut with chance above about 0.77, and only if the page does not re-cut the beginning in hindsight. The instrument must name its pricing first.
 - **Exact now:** the closure patterns (16 notes) and the pair in its shortest record (14 notes). **Not exact by the present search:** every 56-note record (P1's table and limit, all of P3). Those are held until a stronger bound, an exact recursion, or a stated gap exists.
 - **Standing:** no measure's standing changes.
+
+**The pass of 27 Dec 18:17: THE SECOND READING, part A, the pattern rows (`framework/P_reading2/RESULT.md`; rules 97060055 pushed before reading; read once at 18:30, pins research-vectors aa41e695 and formulas cf239efc; nothing mended).**
+- **The fifth object (the tank and the pipe), pipe on, is broken on its pattern rows.** Every marked record is inside its own band at 0.3 s and at the second tempo, so its forecasts counted.
+  - It heard an end on 2 of 6 records at 0.3 s, neither where forecast, and on 4 of 6 at the second tempo, two where forecast.
+  - Broken: P1 (A A A A), P3 (A B C A against A B C B: no end on either, at both tempos, though there was no grading, 10.38 against 10.91), P5 (A B C A B C A), P6 at 0.3, and the slow speed's "dry after every note" (2 of 16).
+  - Holds: P6 at the second tempo, and the outside-band "not wholly kept" rows.
+  - The cause can be seen in the numbers: forced cuts move notes into the queue, and the tank stays above 17 bits.
+- **The control (pipe off) breaks nothing** (C1 clean; C2 and C3 seen).
+- **The fourth object (the fall in the load):**
+  - Holds on F1 to F4 (seen: +5.49 / +3.90 / +3.77, ratios 1.41 and 1.46; A B C D +0.13; A A A A +0.08; late returns +4.01 to +4.95).
+  - Holds on clean F6 (A B C A D: a rise of 5.31).
+  - **Broken on clean F5:** A B C A B C A falls only 0.10 at the opening's second return. It reads the first closure of a cycle, not a phrase's end.
+- **Standing:**
+  - the fifth object as admitted fails its pattern forecasts;
+  - the fourth object's grading stands only on rows seen before;
+  - P3's generators, P1's table (part B) and the page as drafted on the pair (part C) are still to read.

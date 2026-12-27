@@ -1,0 +1,75 @@
+== 1. THE BAND, read first (c x plain note < median new-note price < c x longest note)
+AAAA_m     0.3000 s/beat: low 3.00  new note 5.00  high 6.00  x 0.600  -> inside
+AAAA_m     0.4250 s/beat: low 4.25  new note 5.00  high 8.50  x 0.850  -> inside
+ABCA_u     0.3000 s/beat: low 3.00  new note 4.35  high 3.00  x 0.689  -> faster
+ABCA_u     0.3700 s/beat: low 3.70  new note 4.35  high 3.70  x 0.850  -> faster
+ABCA_m     0.3000 s/beat: low 3.00  new note 4.56  high 6.00  x 0.659  -> inside
+ABCA_m     0.3872 s/beat: low 3.87  new note 4.56  high 7.74  x 0.850  -> inside
+ABCB_m     0.3000 s/beat: low 3.00  new note 4.56  high 6.00  x 0.659  -> inside
+ABCB_m     0.3872 s/beat: low 3.87  new note 4.56  high 7.74  x 0.850  -> inside
+ABCABCA_m  0.3000 s/beat: low 3.00  new note 4.56  high 6.00  x 0.659  -> inside
+ABCABCA_m  0.3872 s/beat: low 3.87  new note 4.56  high 7.74  x 0.850  -> inside
+ABCAD_m    0.3000 s/beat: low 3.00  new note 4.22  high 6.00  x 0.710  -> inside
+ABCAD_m    0.3589 s/beat: low 3.59  new note 4.22  high 7.18  x 0.850  -> inside
+ABCA_m     0.6000 s/beat (speeds row): low 6.00  new note 4.56  high 12.00  x 1.317  -> slower
+ABCA_m     0.1500 s/beat (speeds row): low 1.50  new note 4.56  high 3.00  x 0.329  -> faster
+
+== 2. THE FIFTH OBJECT
+AAAA_m     pipe ON  0.3000: ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 1; most 10; level after each line's last note [12.36, 7.8, 7.71, 7.82]
+AAAA_m     pipe ON  0.4250: ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 1; most 14; level after each line's last note [9.86, 8.41, 3.37, 3.98]
+AAAA_m     pipe OFF: lines [3, 7, 11, 15]; figs []; forced 0; most 132
+ABCA_u     pipe ON  0.3000: ends [3] -> lines with an end [1]; lines [15]; forced 12; most 9; level after each line's last note [14.34, 26.71, 33.12, 37.2]
+ABCA_u     pipe ON  0.3700: ends [3] -> lines with an end [1]; lines [15]; forced 12; most 9; level after each line's last note [14.34, 23.91, 27.52, 28.8]
+ABCA_u     pipe OFF: lines [15]; figs [3, 7, 11]; forced 0; most 75
+ABCA_m     pipe ON  0.3000: ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 13; most 9; level after each line's last note [14.7, 22.17, 26.51, 16.13]
+ABCA_m     pipe ON  0.3872: ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 2; most 9; level after each line's last note [12.95, 12.7, 6.47, 9.49]
+ABCA_m     pipe OFF: lines [3, 7, 11, 15]; figs [1, 5, 9, 13]; forced 0; most 118
+ABCB_m     pipe ON  0.3000: ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 13; most 9; level after each line's last note [14.7, 22.17, 26.51, 15.6]
+ABCB_m     pipe ON  0.3872: ends [14] -> lines with an end [3]; lines [3, 7, 11, 15]; forced 2; most 9; level after each line's last note [12.95, 12.7, 6.47, 9.24]
+ABCB_m     pipe OFF: lines [3, 7, 11, 15]; figs [1, 5, 9, 13]; forced 0; most 121
+ABCABCA_m  pipe ON  0.3000: ends [22] -> lines with an end [5]; lines [3, 7, 11, 15, 19, 23, 27]; forced 14; most 9; level after each line's last note [14.7, 22.17, 26.51, 16.13, 6.37, 1.0, 9.45]
+ABCABCA_m  pipe ON  0.3872: ends [18] -> lines with an end [4]; lines [3, 7, 11, 15, 19, 23, 27]; forced 2; most 9; level after each line's last note [12.95, 12.7, 6.47, 9.49, 9.1, 8.29, 9.49]
+ABCABCA_m  pipe OFF: lines [3, 7, 11, 15, 19, 23, 27]; figs [1, 5, 9, 13, 17, 21, 25]; forced 0; most 258
+ABCAD_m    pipe ON  0.3000: ends [] -> lines with an end []; lines [3, 7, 11, 15, 19]; forced 17; most 9; level after each line's last note [15.59, 24.07, 28.48, 18.41, 26.97]
+ABCAD_m    pipe ON  0.3589: ends [18] -> lines with an end [4]; lines [3, 7, 11, 15, 19]; forced 13; most 9; level after each line's last note [14.41, 19.95, 21.41, 8.39, 15.31]
+ABCAD_m    pipe OFF: lines [3, 7, 11, 15, 19]; figs [5, 17]; forced 0; most 336
+ABCA_m     pipe ON  0.6000 (speeds row): ends [7, 15] -> lines with an end [2, 4]; lines [3, 7, 11, 15]; forced 1
+ABCA_m     pipe ON  0.1500 (speeds row): ends [] -> lines with an end []; lines [3, 7, 11, 15]; forced 13
+ABCA_m     control load (letters found by pipe off: ABCA): load [3.5, 6.08, 8.58, 1.4]; fall at the last line +7.19
+ABCB_m     control load (letters found by pipe off: ABCB): load [3.5, 6.08, 8.58, 2.16]; fall at the last line +6.42
+
+== 3. THE FOURTH OBJECT
+ABCA_m     lines [3, 7, 11, 15] (doubling check passes); letters ABCA; load [3.5, 6.08, 8.16, 2.67]; fall at the last line +5.49
+ABCB_m     lines [3, 7, 11, 15] (doubling check passes); letters ABCB; load [3.5, 6.08, 8.16, 4.26]; fall at the last line +3.90
+ABCC_m     lines [3, 7, 11, 15] (doubling check passes); letters ABCC; load [3.5, 6.08, 8.16, 4.39]; fall at the last line +3.77
+ABCD_m     lines [3, 7, 11, 15] (doubling check passes); letters ABCD; load [3.5, 6.08, 8.16, 8.03]; fall at the last line +0.13
+AAAA_m     lines [3, 7, 11, 15] (doubling check passes); letters AAAA; load [3.5, 1.45, 0.6, 0.52]; fall at the last line +0.08
+ABCDA_m    lines [3, 7, 11, 15, 19] (doubling check passes); letters ABCDA; load [3.5, 6.08, 8.16, 8.03, 4.02]; fall at the last line +4.01
+ABCDEA_m   lines [3, 7, 11, 15, 19, 23] (doubling check passes); letters ABCDEA; load [3.5, 6.08, 8.16, 8.03, 9.19, 4.62]; fall at the last line +4.56
+ABCDEFA_m  lines [3, 7, 11, 15, 19, 23, 27] (doubling check passes); letters ABCDEFA; load [3.5, 6.08, 8.16, 8.03, 9.19, 10.08, 5.13]; fall at the last line +4.95
+ABCABCA_m  lines [3, 7, 11, 15, 19, 23, 27] (doubling check passes); letters ABCABCA; load [3.5, 6.08, 8.16, 2.67, 1.34, 0.87, 0.77]; fall at the last line +0.10
+ABCAD_m    lines [3, 7, 11, 15, 19] (doubling check passes); letters ABCAD; load [3.5, 6.08, 8.16, 2.67, 7.98]; fall at the last line -5.31
+
+== 4. VERDICTS (RULES.md section 4)
+[fifth, pipe on] P1 four identical lines: A A, then A, then A (first tempo 0.3): FORBIDDEN outcome -- inside band
+[fifth, pipe on] P2 phrase closing on its own opening, nothing marked: an end after the return (first tempo 0.3): holds [research vectors saw E F E and E G E at 0.6 s (17:44)] -- outside, faster: the row is void; read instead 'new notes not wholly kept' (forced 12)
+[fifth, pipe on] P3 A B C A against A B C B: both end at the last line, no grading (first tempo 0.3): FORBIDDEN outcome -- inside band; line 4 has an end: ABCA False, ABCB False; tank falls +10.38 / +10.91; graded False
+[fifth, pipe on] P5 A B C A B C A: an end after line 4 and after line 7 (first tempo 0.3): FORBIDDEN outcome -- inside band
+[fifth, pipe on] P6 A B C A D: an end after line 4, none after line 5 (first tempo 0.3): FORBIDDEN outcome -- inside band
+[fifth, pipe on] P2 phrase closing on its own opening, nothing marked: an end after the return (second tempo): holds [research vectors saw E F E and E G E at 0.6 s (17:44)] -- outside, faster: the row is void; read instead 'new notes not wholly kept' (forced 12)
+[fifth, pipe on] P3 A B C A against A B C B: both end at the last line, no grading (second tempo): FORBIDDEN outcome -- inside band; line 4 has an end: ABCA False, ABCB False; tank falls -3.02 / -2.76; graded False
+[fifth, pipe on] P5 A B C A B C A: an end after line 4 and after line 7 (second tempo): FORBIDDEN outcome -- inside band
+[fifth, pipe on] P6 A B C A D: an end after line 4, none after line 5 (second tempo): holds -- inside band
+[fifth, pipe on] P4 speeds row at 0.6 s/beat: outside the band: FORBIDDEN outcome -- outside, slower: the row is void; read instead 'dry after every note' (2 of 16)
+[fifth, pipe on] P4 speeds row at 0.15 s/beat: outside the band: holds -- outside, faster: the row is void; read instead 'new notes not wholly kept' (forced 13)
+[fifth, pipe on] P4 the ends differ between half and double speed: holds (reported, not counted) -- reported only: a speed is outside the band
+[fifth, pipe off] C1 four identical lines: A | A | A | A: holds -- lines [3, 7, 11, 15]
+[fifth, pipe off] C2 phrase closing on its own opening, nothing marked: no line end before the last note: holds [research vectors heard unmarked A B C A so on the doubt-bounded listener (12:2x)] -- lines [15]
+[fifth, pipe off] C3 A B C A against A B C B: the opening's return falls most: holds [formulas counted it at the letter level, 12:48 (+7.19 / +6.42)] -- +7.19 / +6.42
+[fifth, pipe off] C4 the same line ends at half and double speed: holds (reported, not counted) -- true by construction: with the pipe off no time is used
+[fourth] F1 two steps: the opening's return falls 1.3 to 2.3 times another line's return (ABCB, ABCC), both above 1 bit: holds [research vectors counted these from sound (+5.49, +3.90, +3.77)] -- +5.49 / +3.90 / +3.77; ratios 1.41, 1.46
+[fourth] F2 nothing returns (ABCD): fall under 0.5 bit: holds [counted from sound by research vectors] -- +0.13
+[fourth] F3 A A A A: fall under 0.5 bit: holds [counted from sound by research vectors] -- +0.08
+[fourth] F4 no fall-off with how late the opening returns (4, 5, 6 lines): neither later fall under the first by more than 0.5: holds [counted from sound by research vectors] -- +4.01 / +4.56 / +4.95
+[fourth] F5 A B C A B C A: the opening's return at line 7 falls more than 1 bit: FORBIDDEN outcome -- +0.10
+[fourth] F6 A B C A D: nothing returns at line 5: fall under 0.5 bit: holds -- -5.31
