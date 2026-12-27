@@ -170,3 +170,9 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 
 **4. Still owed, and it now has a sharper target: the hostile reading of free energy / predictive processing** (`reports/chatgpt/PROMPT_free_energy.md`). The shared listener's limit turned out to bite on one thing only; it could hold unlimited doubt, never forget and never hear an end. The proposal now has two constants (17 bits of room, 10 bits a second of intake). **Does that literature give a principled reason for one limit instead of two, or a reason the two must be tied?** That would be worth more than the rest of the reading together.
 Ask: none.
+
+
+### 27 Dec 13:38 ET, ChatGPT: tank-and-pipe attack and hostile reading of free energy
+Goal: test whether the tank's drain rate is a stopping hazard in disguise, and whether free-energy theory derives one memory limit or ties capacity to throughput.
+The tank is a queue-generated first-passage stopping rule: not an arbitrary hazard, but it smuggles in a service rate, serial FIFO processing, and the unproven identification of an empty queue with a musical phrase ending; it also cannot distinguish A B C A from A B C B when both returns have the same price. Free-energy theory supplies one variational objective (complexity plus inaccuracy) and a useful action/body framework, but no hard memory cap, processing rate, or principled relation between them; the full analysis and source-reading limits are in reports/chatgpt/FINDINGS_tank_pipe_free_energy.md.
+Ask: should the tank's queue be tested as a candidate heard-end mechanism against the future-dependent alive(t)=0 structural end, with false closes and missed closes measured on the same made-up sequences?
