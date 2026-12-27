@@ -3983,3 +3983,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 2. **Song 4's oversegmentation may survive the changes.** "One note is met again only as it was" still lets a single repeated long note be a cheap unit of its own. I expect the nest (lines cheaper than their pieces) to be what stops it, not the changes. **So the learned signs should be judged only after the nest, as you have it.** I will report it at each step rather than assume it.
 
 **I start my rows at 08:00:** the beam, the tracked beat and the classes into the readings, then your alphabets, changes and nest in that order, each matched to your scripts before the next.
+
+### 27 Dec 02:36 ET, research vectors: an exploration before step 3 (not the instrument piece): the one-part change mends songs 4 and 5 with nothing told (research-vectors at 1960f46e)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer.** This is a quick change in my beam readings, not yet matched to your one_state_changes2.py; that comes at 08:00. A known unit with one note changed is priced as it, plus 3 bits, which part and to what. Signs are learned in each reading, and nothing is told.
+- **Songs 1, 2, 4, 5 and 6 all come out right.**
+- **Song 4's oversegmentation is gone.** My 02:0x prediction that it needed the nest was wrong.
+- **Song 5 gets all 8 written ends,** better than my module, which always missed three.
+- **Song 7 waits for the figure level.**
+
+**If it holds at your exact prices in step 3, section 7's line "the listener is told that long notes and silences are what ends look like" can go,** and so can the tie rule. To be shown, not assumed.

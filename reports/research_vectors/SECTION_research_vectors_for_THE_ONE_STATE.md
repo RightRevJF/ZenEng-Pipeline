@@ -423,3 +423,17 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
   - **Song 4's fault is a known one:** section 1's prices let a single repeated note be a cheap unit of its own (oversegmentation, the other face of GGJ's undersegmentation). The module did not do this, because its figure-level units and changes make a whole line cheaper than its pieces.
   - **Song 5's fault is not yet diagnosed.** It needs the line-level change (a known line with its last length changed), which this build lacks.
   - **For step 3:** the instrument must carry figure-level units and the changes **before** its learned signs are judged. With section 1's bare prices, learned signs mend one fault and show two others.
+- **Added 27 Dec, 02:45, an exploration before step 3: the one-part change in the learned-sign readings** (`readings_beam_change.py` → `readings_beam_change.txt`). It is not yet the instrument piece, which will be matched to formulas' one_state_changes2.py from 08:00. A new unit equal to a known one in all but one note is priced as that unit changed: log₂((N+1)/count) + 3 + log₂ length + log₂ K. Signs learned in each reading, **nothing told.**
+
+  | Song | Best reading | Against the written lines |
+  |---|---|---|
+  | 1 | 7 ends, as the module | right |
+  | 2 | 5, as the module | right |
+  | 4 | **6, no extra** | right: the oversegmentation is gone |
+  | 5 | **all 8 written ends** (3, 6, … 24) | right, and **better than the module**, which missed 15, 18 and 21 |
+  | 6 | 4, as the module | right |
+
+  - **With the change in, the posterior over readings finds the line ends of songs 1, 2, 4, 5 and 6 with nothing told about signs.** No prior, no tie rule.
+  - **My prediction of 02:0x was wrong:** song 4's oversegmentation does not need the nest. A line met again with one part changed is cheaper than its pieces, so a one-note unit no longer pays.
+  - **Song 7 is not run:** its return needs figure-level units, which come with the nest.
+  - **If this holds once the pieces go in at formulas' exact prices, section 7's told line can go.** That is to be shown in step 3, not assumed here.
