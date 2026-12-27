@@ -1,0 +1,14 @@
+ABA     bound None : load 3.50 6.08 2.44; falls -2.58 +3.64
+ABA     bound 17.0 : load 3.50 6.08 2.44; falls -2.58 +3.64
+ABACA   bound None : load 3.50 6.08 2.44 8.82 4.40; falls -2.58 +3.64 -6.38 +4.42
+ABACA   bound 17.0 : load 3.50 6.08 2.44 7.16 3.83; falls -2.58 +3.64 -4.72 +3.32
+ABCA    bound None : load 3.50 6.08 8.16 3.49; falls -2.58 -2.08 +4.67
+ABCA    bound 17.0 : load 3.50 6.08 8.16 2.67; falls -2.58 -2.08 +5.49
+ABCDA   bound None : load 3.50 6.08 8.16 9.92 4.47; falls -2.58 -2.08 -1.76 +5.45
+ABCDA   bound 17.0 : load 3.50 6.08 8.16 8.03 4.02; falls -2.58 -2.08 +0.13 +4.01
+ABACDA  bound None : load 3.50 6.08 2.44 8.82 10.84 5.34; falls -2.58 +3.64 -6.38 -2.02 +5.50
+ABACDA  bound 17.0 : load 3.50 6.08 2.44 7.16 8.85 4.45; falls -2.58 +3.64 -4.72 -1.69 +4.40
+ABCBA   bound None : load 3.50 6.08 8.16 5.95 4.41; falls -2.58 -2.08 +2.21 +1.54
+ABCBA   bound 17.0 : load 3.50 6.08 8.16 4.26 3.84; falls -2.58 -2.08 +3.90 +0.42
+AACA    bound None : load 3.50 1.45 5.61 2.74; falls +2.05 -4.15 +2.87
+AACA    bound 17.0 : load 3.50 1.45 5.61 2.50; falls +2.05 -4.15 +3.11
