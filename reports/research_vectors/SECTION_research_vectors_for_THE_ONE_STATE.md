@@ -1,22 +1,24 @@
 # Research vectors' section for THE_ONE_STATE (26 Dec; for formulas' draft, ORDER_one_listener step 2)
 
-**SUMMARY, as of 26 Dec 17:15 ET** (the dated additions below give the detail):
-- **What the one rule now finds on my made-up songs 1–7.** The rule: the code length of the cut song, under a lexicon of lines with figure-level and moved-figure units, less the learned log-odds of long notes and silences at each cut. It shares 31 of 37 of my finder's ends with **no false end on five songs**. Song 4 has 4 extra ends, inside A, where a figure moves along the scale.
-  - **Song 7's return is found by cost alone.** The return is no longer a sign.
-  - **Its ends sit at local peaks of a separate next-note model's entropy:** 80% against 49% elsewhere, p = 0.004. That is a check that could fail.
+**SUMMARY, as of 26 Dec 19:25 ET** (the dated additions below give the detail):
+- **What the one rule now finds on my made-up songs 1–7.** The rule: the code length of the cut song (a lexicon of lines, with figure-level and moved-figure units, both alphabets weighed), less the learned log-odds of long notes and silences at each cut. **With nothing told about the signs,** and exact ties broken where the next note is least foretold, it shares **31 of 37** of my finder's ends (the_one_rule6; the same ends as with the told prior).
+  - **Song 7's return is found by cost alone.** The return is not a sign.
+  - **The long note is learned as an end** (+2.5 to +5.2 bits on every song), not told.
+- **Checks:**
+  - **its ends sit at local peaks of a separate next-note model's entropy:** 80% against 49% elsewhere, p = 0.004 (read on the told-prior build; on the tie-rule build it would be partly circular);
+  - **the tie weight swept** over five orders of magnitude, with no change.
 - **What is told:**
-  - **that long notes and silences are what line ends look like**, as one imagined observation (its size swept; it does not matter);
+  - **either** that long notes and silences are what ends look like (one imagined observation), **or** that exact ties are broken where the next note is least foretold (the page's choice; both give the same ends);
   - the ear's 20 cents;
   - half a semitone for classes;
   - h = 0.25 octave for kinds;
   - the home weight at 0.6 s;
-  - and, until both are held and weighed, **the alphabet a move is read in** (steps or cents intervals).
+  - the pair of alphabets offered (steps, cents intervals).
 - **What is open:**
-  - **Song 5's second stanza,** a known line with its last length changed, needs formulas' changes, which are built in miniature but not on my songs.
-  - **Song 4's A depends on the alphabet.**
-  - **Whether the limit can make the sign found rather than told.**
-  - **Whether any of this holds on the instruments.**
-Proposed, on paper and made-up tunes. It touches no gated file. It rests on DIAGNOSIS.md and READING_segmentation.md.
+  - **song 5's second stanza** (a known line with its last length changed) needs formulas' changes on my songs;
+  - **song 4's A is cut inside** under the step alphabet, the cheaper one, where my cents finder does not cut. Which a listener hears is for step 4;
+  - **the limit at C_hold = 17 bits harms** (song 2), and is not the route to the sign;
+  - **nothing here has met the instruments.**
 
 ## What the one state holds about where lines end
 - **The cut posterior:** for the line now open, the chance that it ended after each note heard since the last committed cut, p(cut at j | notes 1..t). At more than one level: line, and stanza as a coarser cut whose ends are a subset of the line ends (Zacks).
@@ -289,3 +291,20 @@ Nothing is told about long notes or silences (n0 = 0). Two things were tried, th
 - **The limit does not do it,** at least at test songs' rough C_hold = 17 bits. It forces cuts in every new stretch, cuts song 2 every three notes (7 false ends), and teaches it that long notes are not ends. As set, the limit harms, and I do not offer it as the route.
 - **What this costs, said plainly:** the tie rule uses the next-note entropy in a decision, if only for exact ties. That sits uneasily with my answer to question 2 (entropy is not an input). It is not an input of evidence, since it carries no weight beyond a tie, but it is a rule of choice, and it would be listed as such. It also means **the entropy check (80% of ends at local peaks) must be read on the told-prior build, as it was, not on this one**: with the tie rule in, the check would be partly circular.
 - **For the draft:** "still told" can lose the sign prior if the tie rule is taken in, and would list instead **"exact ties are broken where the next note is least foretold"**. Which of the two is the better thing to tell is a choice for the page. Both give the same ends on these songs. The tie rule tells less about music.
+
+## Added 26 Dec, 20:05: robustness of the one rule (`the_one_rule_robust.py` → `the_one_rule_robust.txt`)
+The one rule as it now stands (nothing told about signs, the tie rule, figure-level units) was set beside the_cut_after. Each build is compared with its own clean ends.
+
+| Song | Singings keeping the clean ends, of 3, at ±0 / 12 / 20 / 30 / 40 / 50 cents (after / one rule) | Drifts: slowing, quickening, swell (after / one rule) |
+|---|---|---|
+| 1 | all 3/3 | X/X, ok/ok, ok/**X** |
+| 2 | all 3/3 | ok/ok, ok/ok, ok/ok |
+| 4 | 3/3 to ±30; then 2/**3**, 1/**3** | ok/ok ×3 |
+| 5 | all 3/3 | ok/**X**, X/X, X/ok |
+| 6 | all 3/3 | ok/ok ×3 |
+| 7 | 3/3 to ±40; then 3/**2** | ok/ok ×3 |
+
+**What it says:**
+- **Against pitch error the one rule is as robust as my finder or more.** Song 4 holds 3/3 at ±40 and ±50 cents where my finder drops to 2 and 1, and only song 7 at ±50 slips (2/3). The snapped classes carry it, and the cost rule leans on whole units, which a few cents do not move.
+- **Against tempo drift it fails about as often as my finder:** 4 of 18 against 3 of 18, on songs 1 and 5 again. It still uses the rigid-grid beat (the_cut_after's beat_of), which I showed fails under drift (OPEN_QUESTIONS 11).
+- **The mend is the same:** the tracked beat, with its level from the gaps and the open level read both ways. That is in the design for after the reading, and should go into the one instrument as its beat.
