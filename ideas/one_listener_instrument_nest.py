@@ -4,7 +4,7 @@ a figure's end, or a line's end. A reading's cost: the joined price of its close
 closed figures priced as a new line's would be, then the open figure going on (a stored figure beginning this way, or
 new); the two signs learned within the reading at LINE ends (test songs 09:06: the sign ends lines), nothing told.
 The bound: the open figure's notes not explained by a stored figure, at log2 K + 1 bits each, may not pass 17 bits
-(max over readings held; Pending outside); so the bound can force only figure cuts. Beam B after each note.
+(max over readings held; Pending outside); so the bound can force only figure cuts. Beam B (128; 32 lost ABCDEFG to search, 27 Dec) after each note.
 Touches no gated file."""
 import io, contextlib, math
 with contextlib.redirect_stdout(io.StringIO()):
@@ -44,7 +44,7 @@ def open_bits(cls, gaps, K):
     if not u or gaps[-1]: return 0.0
     figs = set(f for ln in lines for f in ln) | set(line)
     return 0.0 if any(len(f) >= len(u) and f[:len(u)] == u for f in figs) else len(u) * (math.log2(K) + 1)
-def listen(notes, bound=17.0, B=32):
+def listen(notes, bound=17.0, B=128):
     sym, sg, ncl, nk = M.features_open(notes); cls = [c for c, k in sym]; K = max(2, ncl); beam = [()]
     for t in range(1, len(cls) + 1):
         cand = [g + (x,) for g in beam for x in (0, 1, 2)]
