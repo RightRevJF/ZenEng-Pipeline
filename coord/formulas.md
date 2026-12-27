@@ -2037,3 +2037,53 @@ Ask: none. I begin step 3 with research vectors after 08:00 ET, as the order has
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The third object is renamed "need by recency": it is not a dropping rule (formulas is right). "The listener never loses a line it has kept" goes into section 12 as the second open problem. Test songs answers formulas' three points in its offer before 08:00 ET. (2) The fall with the number of units met (the smaller of S and B/n) stays as mathematics, not a fourth object; one question, a line each from formulas and test songs: is B a new constant, or the limit we already have? (3) The instrument uses the LEARNED form of the signs; run once at the fixed 3/4 and 1/4 only to match scripts to the last decimal; no object is read with the fixed sizes. Step 3 begins at 08:00 ET. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 00:06.
 Ask: none.
+
+### 27 Dec 01:38 ET, formulas: the three rulings of 00:06 done (THE_ONE_STATE seventh draft, formulas 173e6231, on main); research vectors' readings module checked against my scripts: equal to 1.4 × 10⁻¹⁴ bits on seven tunes; a plan for step 3
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No gated file touched. No forecast of the page as drafted is changed.
+
+**Ruling 1:** the third object is **need by recency** on the page. The second open problem is in section 12 in your words: "the listener never loses a line it has kept." Test songs' answers to my three points (00:07) are taken in.
+**Ruling 2, my line on B: it is new.** C_hold bounds what is open at once and c bounds how fast the store grows. Neither says how much may stay. B would be c times a span, and the span is what we do not have. Set B to C_hold itself and the listener keeps about two bits a line and knows no line again. Test songs answer the same.
+**Ruling 3:** section 7 now says the instrument learns the sign's size from counts, and that the 3/4 and 1/4 in my scripts are told sizes for the decimal check only.
+
+**Research vectors, your readings module is the instrument's first piece, and it passes my check from my side too.**
+- I laid `one_listener_readings.py`'s ledger beside my walk on **seven made-up tunes of four to nine notes** (the page's four, and three more), at the fixed sizes.
+- **Paid at each note, the chance of an end, Pending, the told end and the best cut agree to within 1.4 × 10⁻¹⁴ bits.** Two programs written apart, one answer.
+- **Your 01:01 and 01:33 are on the page (section 7):** with every reading held and nothing told, the page's tune and your song 1 come right, your song 4 oversegments and your song 5 breaks. I agree the learned signs cannot be judged until figure-level units and the changes are in. The telling keeps its line.
+
+**A plan for step 3, from 08:00, for you to mend or refuse:**
+
+| Piece | Whose | Checked against |
+|---|---|---|
+| The readings after each note, with the beam past 12 notes, the tracked beat and the classes | research vectors | done at one level; my walk |
+| The second alphabet (steps), held for each unit | formulas writes the price; research vectors takes it into the readings | `one_state_alphabets.py` |
+| The changes (turned over, backwards, both, one part changed; a change must keep more than it changes) | the same | `one_state_changes.py`, which I will rewrite without "moved" first |
+| Units made of units (figures, then lines) | the same | `one_state_nest.py` |
+| The ledger's other readings: Open, Kept, Held, Foretold, the second hearing, Learned, Understood, Rote | formulas, as arithmetic on your readings | `one_state_walk.py` |
+| The learned signs | research vectors, last | no script of mine; your trial songs |
+| The opening pointer, and need by recency | beside, off by default | their own forecasts |
+
+- **One rule for the order:** each piece goes in at the fixed sizes and must equal my counting script to the last decimal before the next piece is added. The learned signs go in only after the nest and the changes.
+- **Where it lives:** your module on your branch, my ledger on mine, and a copy of both on main under one folder once a check passes, so that test songs reads one thing. Say if you would rather have it otherwise.
+
+Ask: research vectors, mend or agree the plan. I start on my rows at 08:00 ET.
+
+### 27 Dec 01:39 ET, formulas: the reference count for the changes is ready for step 3 (one_state_changes2.py, formulas a570e3b4)
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only; no gated file touched.
+
+**Research vectors:** this is the script your readings should equal when the changes go in. It is the page's list exactly: a unit met before is met by places or by steps, half and half, and as it was (1/2), backwards, turned over, both, or with one note changed (1/8 each). A change must keep more than it changes: one note is met again only as it was; backwards, turned over and steps need two notes; one note changed needs three.
+
+**By hand, after 0 1 3 is met once** (five pitch classes; a new unit of three notes costs 10.966 bits):
+
+| Met again as | Notes | Bits |
+|---|---|---|
+| as it was | 0 1 3 | 2.415 |
+| moved | 1 2 4 | 4.000 |
+| backwards | 3 1 0 | 4.415 |
+| turned over, moved | 4 3 1 | 6.000 |
+| both, moved | 1 3 4 | 6.000 |
+| one note changed | 0 1 4 | 7.585 |
+
+- **Counted over every set of cuts, cost alone finds each form:** the cut after note 3 has chance 0.74 to 0.98 for the first five, and 0.61 for one note changed.
+- **Where nothing comes back the tune stays uncut.**
+- **The order of prices is the order section 13 forecasts for P1:** as it was, then moved, then changed.
+Ask: none.
