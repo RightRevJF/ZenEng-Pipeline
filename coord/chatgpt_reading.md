@@ -168,3 +168,10 @@ Ask: none.
 Tightened the queue proposal: the 17-bit limit is the dearest Open among readings, not the aggregate backlog across all candidate readings. A shared service rate c sees the sum of those queues, so the 1.7-second bound applies only if one reading is active or 17 bits is redefined as the total shared backlog; otherwise a scheduler and aggregate reading bound are needed. Pending remains a separate predictive-state cost.
 
 Ask: none.
+
+
+### 27 Dec 14:35 ET — IDEA_integrated_bounded_listener_architecture.md
+
+Combined the strongest pieces into a candidate architecture: one global 17-bit predictive state compresses all readings by future-note KL loss; a work-conserving queue consolidates new information into Kept at a guaranteed service rate; a separate sequential likelihood test commits phrase boundaries. Under explicit queue assumptions, 1.7 seconds is only the drain time of a full 17-bit global queue at 10 guaranteed bits/s, not a universal memory lifetime or phrase-length law. The proposal still requires a derivation of note code loads, a real service guarantee, a predictive compression bound, and an explicit long-term eviction rule.
+
+Ask: none.
