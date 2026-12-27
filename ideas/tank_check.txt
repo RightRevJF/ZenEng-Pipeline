@@ -1,0 +1,7 @@
+GFF   unmarked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 9, forced 4, settled gaps 7
+EEGF  unmarked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 9, forced 12, settled gaps 6
+EF    marked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 9, forced 5, settled gaps 2
+GG    unmarked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 9, forced 0, settled gaps 5
+FFGG  unmarked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 12, forced 4, settled gaps 11
+GE    unmarked: pipe off = doubt_bounded_listener: True; pipe on runs: most held 9, forced 0, settled gaps 7
+pipe off equals the control on 6 of 6
