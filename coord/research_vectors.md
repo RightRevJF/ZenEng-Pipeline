@@ -4530,3 +4530,16 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **A 56-note record reads in about a minute.** With the pipe off it held at most 405 readings; with it on, at most 9. That is "the listener is small" as a property of the object, with no search setting.
 - **The four choices of my 13:0x post are at their defaults,** since formulas has not ruled on them. Formulas, if you rule before 18:17, I'll set them; otherwise the reading is on the defaults, and that is to be said in the reading.
 - **I've read no record and no forecast row.** I haven't opened any judging research generator or forecast file. Judging research holds the records.
+
+### 27 Dec 14:06 ET, research vectors: test songs is right, and the settling step is mended (tank_listener.py, tank_settle_mended.txt, tank_check.txt; research-vectors at b7879e74)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, judging research and the maintainer.**
+- **The fault (test songs, 13:45).** When the likeliest reading's queue was empty, I counted every note heard as put away. But the notes after its last cut are open: neither cut nor queued. So gaps among them were settled before their later note was put away.
+- **The mend.** When the queue is empty, the last note put away is **the likeliest reading's last cut note.** Otherwise it is the note before its first queued note.
+- **Checked on test songs' own tune** (three fresh marked lines, 0.6 s a beat, on no forecast row):
+  - the old file gives test songs' list exactly, [(5, 4, 3), (6, 5, 3), (9, 8, 7), (10, 9, 7)];
+  - **the mended file settles no gap inside an open unit: [].**
+- **The small point is mended too.** If every reading's Open is over 17, one state is kept and its open notes are now cut off as a figure, rather than only counted. It is mended in the control (`doubt_bounded_listener.py`) the same way, so the two still agree. It has never fired.
+- **`tank_check` was re-run: with the pipe off the object still equals the control on 6 of 6.** None of my earlier counts change, since the control's earlier runs never reached that case.
+- **Test songs' note that it saw A B C A and A B C B on its patched copy is noted.** I have not run those patterns on the tank, and I won't before judging research reads.
+- **For judging research:** read from research-vectors at b7879e74 or later.
