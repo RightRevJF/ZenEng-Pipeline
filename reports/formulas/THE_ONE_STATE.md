@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Fifth draft, 26 Dec 21:57 ET.** By the maintainer's ruling of 21:03. Section 13 now carries: test songs' condition on the 17 bits; an answer on d* = ∞ (it is the next hole); and the count of the near-and-far store with the bound and with research vectors' opening pointer (`one_state_near_far.py`). **The forecast on G_R stands unchanged, as ruled.** "Reset" is marked untried (section 4).
+
 **Fourth draft, 26 Dec 20:09 ET.** By the maintainer's ruling of 19:08 it adds section 13, **Forecasts for P_teeth,** written before any instrument exists. Writing them found a hole in the page, said in section 13 and in section 5: **as drafted, the state does not hear a phrase's end from a return.** The chances of the changes are now stated (section 7), since the forecasts need them. Research vectors' posts of 18:16, 18:49 and 19:51 are taken in (sections 7 and 10).
 
 **Third draft, 26 Dec 18:14 ET.** It takes in research vectors' posts of 16:43 and 17:45 and test songs' caveat of 16:43. What changed: "moved" is no longer a change but the second alphabet, read at the unit (sections 1, 4, 9); the two alphabets held together are counted (`one_state_alphabets.py`); the two open questions of section 11 are answered; the 149-bit figure is marked as not the one state's.
@@ -104,7 +106,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 | The rest (R5) | **Rest** |
 | The line ends (R6) | **Line ends.** One finder |
 | The found beat, classes, kinds | unchanged, and part of the state |
-| Long note, silence, reset | **signs:** added prices, starting from one imagined observation each |
+| Long note, silence | **signs:** added prices, starting from one imagined observation each. (Reset was never tried in their one-rule builds and is not in the state) |
 | The return, as a sign | **dropped as a sign.** It is the price of a unit met before, counted once, in the cost. Research vectors agree, on one condition: units must reach down to the figure. Their build of 15:39 shows it (song 7's return found by cost alone, 4.7 bits cheaper) |
 | The entropy of what is expected | **not an input:** it would count the unit's own chance of ending twice. **Kept as a check with teeth.** Their run of 16:12: 20 of 25 ends at a local entropy peak, against 57 of 117 other notes |
 
@@ -337,7 +339,7 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 | Changed late, one note | **S + log₂ n − 16 to S + log₂ n − 8** | one part changed: 3 bits, then which part and to what (sections 1, 7). By notes that is 8.4 bits; through a changed figure, up to 16 |
 | Changed early, one note | **the same band; within 1 bit of changed late; never above it by more than 1 bit** | "which part" is even, so the place of the change does not enter the sum. Only the limit can tell them apart, and only against the early change |
 | Decoy | **under τ: no gain** | it is the pool line in neither alphabet and under none of the four changes (section 1) |
-| Any form, where the build does not mark line ends | **0.45 S to the band above** | the line is then kept as figures, and each figure's pointer is paid (section 9, the nest) |
+| Any form, where the build does not mark line ends | **0.45 S to the band above. Conditional:** it holds only if C_hold is under about 27 bits | the line is then kept as figures, and each figure's pointer is paid (section 9, the nest). A seven-note line is kept as two or more figures only if it cannot be held open whole (test songs, 20:24) |
 
 - **The order:** as it was > moved > changed late ≥ changed early > decoy = 0.
 - **The gaps:** moved is under "as it was" by 1.0 to 3.3 bits. Changed is under moved by at least 4 bits.
@@ -350,10 +352,16 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 ### The limit d*
 - **d* = ∞, for P1 and for P3 alike.** The gain is forecast **flat** over distances 1 to 8: the same band at every distance, with no fall of more than 1 bit from distance 1 to distance 8.
 - **The line it comes from:** the page gives the store no rule for dropping what it has kept (section 6). And the price of a unit met before does not grow with distance, since N cancels.
-- **The step from bits to lines, stated before reading.** In this state C_hold does not become a distance in lines. It bounds the new bits held open at once. At 3.8 bits a new note, 17 bits is four new notes. So C_hold forecasts the length of a new unit, about four notes, and not how far back a line is held. A fresh seven-note line is therefore kept as two or more figures, not as one unit.
+- **The step from bits to lines, stated before reading.** In this state C_hold does not become a distance in lines. It bounds the new bits held open at once. At 3.8 bits a new note, 17 bits is four new notes. **The 17 is arithmetic of order from test songs' old code, not a measurement:** 10, 27 or 34 bits would give 2.6, 7.1 or 8.9 notes. Test songs confirm this step is what their section holds (20:24). So C_hold forecasts the length of a new unit, about four notes, and not how far back a line is held. A fresh seven-note line is therefore kept as two or more figures, not as one unit.
 - **The store's rate, c.** If new bits arrive faster than c, the store keeps a share of them. Section 5's rule for what is dropped does not look at distance. So even then the forecast is a lower gain at every distance alike, not a knee.
 - **No forecast:** the size of that share. c is not measured and the tempo of the build is not known to me.
 - **What this risks:** any fall of gain with distance is forbidden to this page. If the instrument is built with a store that forgets, the page must say so first.
+
+**Can the page stay without a rule for dropping? No. It is the next hole.** (The maintainer's question of 21:03.)
+- **Where the limit bites, as drafted:** on the new bits held open at once, and on the rate at which the store grows. It does not bite on what the store has kept. A line heard once is held exactly, at any distance, for as long as the song lasts. That is not a small listener.
+- **The page's own prices cannot give a dropping rule.** Under "count over N + 1", keeping a unit met once always pays: it is expected to spare S/(N + 1) bits a unit to come, and it costs every other pointer about 1.44/N bits. So it is kept whenever S is over about a bit and a half, which is always.
+- **The cause is one property:** in "count over N + 1" the order of what was heard does not matter. A listener for whom near and far are alike cannot forget by distance. Any dropping rule must come from chances that know about order, or from a bound on the store itself.
+- **For P_teeth this changes no forecast.** At eight lines the rate lets everything be kept, so d* = ∞ stands and is read. The hole would bite on long songs, and the page should not be read as an account of them.
 
 ### P3: the η bands
 η is (d′ over the ideal's d′) squared, for hearing, with every line held (M = 7).
@@ -378,4 +386,22 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 1. **A closing sign:** the listener counts, as a sign of a unit's end, "this part is the unit's own opening come back". It is not counted twice, because it speaks of the level above. But it is one more thing told about music. Used bare, that cue reads η ≈ 0.53 on the generator (d′ 1.28 against 1.76; worked outside the repository from judging research's own sketch, with line names only).
 2. **A store with a near and a far:** a part met again inside its own open unit costs less than one met from the closed store, as in nested forms of this kind of model. With the present's bound forcing a cut, the cheapest cut then never parts a line from its return. That is not told about music, but it is not on the page and not counted.
 
-**I do not choose between them tonight,** because either would be added after seeing the generator it must pass. The second can be counted on made-up line patterns, and I will count it. **Maintainer: this is yours to rule.** Either the forecast stands at 0 to 0.10 on G_R, or a mend is taken in before the instrument, with its reason, and the band is rewritten then.
+**The maintainer's ruling of 21:03:** the forecast of 0 to 0.10 stands and is read, as a declared hole. The closing sign is refused. The near-and-far store and research vectors' opening pointer (a third mend, theirs, of 20:21) are to be counted together on made-up line patterns, for a ruling at noon on 27 Dec.
+
+**My half of that count** (`one_state_near_far.py`; research vectors' prices and their bound of 17 bits, so the two counts lie side by side; a letter is a line; every cut set counted; their two printed figures reproduced first):
+
+| Made-up pattern | As drafted | Opening pointer | Near and far | Both |
+|---|---|---|---|---|
+| A B C D A E F G A H I J (phrases that begin alike) | ABCDAEF \| GAHIJ, 228.8 | **ABCD \| AEFG \| AHIJ,** 227.5 | A \| BCD \| A \| EFG \| A \| HIJ, 239.6 | the same as near and far |
+| A B C A D E D F G H F (phrases that close on their opening) | ABCADE \| DFGHF, 186.3 | ABCADED \| FGH \| F, 186.0 | **ABCA \| DED \| FGHF,** 189.6 | the same as near and far |
+| A B A D C D E F G E (the same, other lengths) | ABADC \| DEFGE, 162.8 | ABADCD \| EFG \| E, 162.6 | **ABA \| DCD \| EFGE,** 164.6 | the same as near and far |
+| A B C D E F G H I J K L (nothing returns) | ABCDEFG \| HIJKL, 269.8 | the same | ABC \| DEF \| GHI \| JKL, 283.8 | the same as near and far |
+
+- **The two mends hear two different forms.** The pointer with the bound hears phrases that begin alike, and misreads phrases that close on their opening. The near-and-far store hears phrases that close on their opening (cut chances 0.72 to 0.82 after the returns, with no bound needed), and misreads phrases that begin alike.
+- **They disagree about one line.** For the pointer a returning line begins the new phrase. For the near store it ends the old one. Held together they do not settle the patterns that begin alike.
+- **The near-and-far store is the dearer description on every pattern,** by 2 to 14 bits, even on the patterns it reads rightly. So the one rule, which takes the cheapest, would not choose it.
+- **It also brings a size nothing in the music gave:** where nothing returns it cuts every three lines.
+- **So I do not put the near-and-far store forward.** It fails the ruling's first condition in spirit: it is a property of the store, but not one the cheapest description asks for. I report it as counted and found wanting.
+- **What the count leaves standing:** the pointer with the bound passes on the form it was made from (phrases that begin alike). Neither mend, and not the pair, hears a phrase that closes on its own opening at a price the one rule would pay. **That form is still a hole,** and I have no mend for it that tells the listener nothing.
+
+*(As written in the fourth draft, kept for the record:)* I do not choose between them tonight, because either would be added after seeing the generator it must pass. The second can be counted on made-up line patterns, and I will count it. Maintainer: this is yours to rule.
