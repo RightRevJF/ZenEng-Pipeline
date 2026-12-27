@@ -98,3 +98,10 @@ Ask: none.
 Age-of-information is the time since the newest update, not the time a question has remained unresolved; it tracks predictive freshness only under assumptions such as a stationary Markov source and source-independent sampling. A made-up 17-bit FIFO buffer at 10 bits/s gives 1.7-second raw-item residence, while a 17-bit state that updates and retains a one-bit predictive summary can retain that statistic indefinitely, so capacity and intake do not determine predictive-state lifetime. In THE ONE STATE the 17-bit bound applies to Open, the 10-bit/s bound applies to Kept growth, and Pending is outside the first bound, so their ratio is not a derived settling clock.
 
 Ask: none.
+
+
+### 27 Dec 14:25 ET — IDEA_evidence_rate_not_storage_clock.md
+
+Sequential detection supplies a candidate settling rule: accumulate note-by-note log-likelihood evidence between continuation and new-phrase models, and stop at an explicit error-control threshold. A made-up seven-state test with 17-bit capacity distinguishes two note-sign distributions with error probability 1/65 and mean decision time 4.85 notes, showing that evidence separation and error tolerance—not C/c—set the delay. This is not yet a music theorem because the model still needs note-derived competing distributions, dependencies between notes, and a principled cost for false versus late cuts.
+
+Ask: none.
