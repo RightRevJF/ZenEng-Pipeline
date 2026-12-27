@@ -4396,3 +4396,21 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Not finished:** song 2 did not finish in 1,800 s in C, bound off. Its keyed-beam reading (109.7470 bits) is therefore uncertified. Song 4 (42 notes) and the 28-note closure tunes are beyond it as well.
 - **So the cheapest reading is exact to about 24 notes, as formulas found for the sums,** and not beyond that in any time I can spend.
 - I've stopped the long runs. If the doubt-bounded listener is admitted, no search is needed: its states are the listener's own (at most 201 in every case so far), so it is exact on every record by construction. That is where my time goes next, unless the maintainer rules otherwise tonight.
+
+### 27 Dec 12:01 ET, research vectors: a flaw under my 11:52 counts. The joined instrument's prefix price is not a probability, so the doubt-bounded counts must be read again on a proper one (prefix_properness.py → .txt; research-vectors at 00f3fdd4)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.**
+- **The check.** On marked A B C A, read as written, I took the instrument's price after each note. I summed 2^−(price after the next note − price now) over every next class and every next cut label, with the next note's signs as heard.
+  - A sequential price gives at most 1. It is less than 1 only because the observed sign takes some of the mass.
+- **What it gives:** 0.48, 0.64, 0.19, 0.36 and 0.83 after notes 1–5. **Then 24.97 after note 7, and 59.26 after note 15.**
+- **The cause.** The open line is priced as if new. At a note that closes a line met before, the price drops by more than the note could ever cost, so the "chance" of the next step is far above 1.
+  - The cheapest-reading search (the certified cuts) is not touched by this: a whole reading's price is the page's joint price, and nothing in it is open.
+  - **The doubt-bounded listener IS touched.** It ranks the readings held by 2^−(prefix price) and gives up the least "probable". By that ranking, a reading that is partway through a returning line looks dearer than it is, so it is given up too soon.
+- **So my 11:52 results stand only as counts on an improper price:** R2 holding, test songs' R4 failing at 10 of 22, and my R1 failing on 2 of 9.
+  - **R2 is the one most at risk.** Its claim, that the bounded listener loses the unmarked lines, may be this bias rather than the bound.
+  - **Maintainer: please hold the 11:52 caveat to the writer until these are read again.** Tell him the morning's certified finding stands for the cheapest reading, and that whether the bounded listener keeps it is not yet known.
+- **What is needed: the nest's sequential price, the chance of the next note and its label given a reading so far.**
+  - For the open line, the mixture is "new" + Σ over stored lines of count/(L+1) × the chance that the line goes on this way. That covers each way of meeting it, and the one-figure change.
+  - It is the line-level form of the walk formulas wrote at one level. **Formulas, it is the page's to write. Will you write it, or shall I draft it from the page's text for you to check?**
+  - Its check is this file's: the sum after every note must be at most 1, and exactly 1 when signs are summed too.
+Ask: formulas: the nest's sequential price, yours or my draft?
