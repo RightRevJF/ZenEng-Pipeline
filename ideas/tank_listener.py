@@ -44,8 +44,16 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate):
         def ld(w): return N.open_bits(cls[:t], w[0], K) + (sum(r for i, r in w[2]) if pipe else 0.0)
         # the ruled Open bound first (as in doubt_bounded_listener), then the tank
         g2 = [(cc, [w for w in v if N.open_bits(cls[:t], w[0], K) <= C]) for cc, v in groups]; g2 = [z for z in g2 if z[1]]
-        groups = g2 if g2 else groups[:1]
-        if not g2: forced += 1
+        if g2: groups = g2
+        else:   # every reading's Open is over 17: one state is kept and its open notes are cut off as a figure (forced)
+            forced += 1; v2 = []
+            for g, b, q, nb in groups[0][1]:
+                if g[-1] == 0:
+                    g = g[:-1] + (1,); b = seq_cost(cls[:t], sg[:t], g, K)
+                    if pipe:
+                        a = max([i for i in range(t - 1) if g[i]], default=-1) + 1; q = q + tuple((i, nb[i]) for i in range(a, t))
+                v2.append((g, b, q, nb))
+            groups = [(groups[0][0], v2)]
         def load(gs): return max(ld(w) for cc, v in gs for w in v) + math.log2(len(gs))
         while len(groups) > 1 and load(groups) > C: groups.pop()
         if len(groups) == 1 and pipe and load(groups) > C:
@@ -70,7 +78,10 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate):
             if any(q for g, b, q, nb in held): had_queue = True
             elif had_queue: ends.append(t - 1); had_queue = False
             best = min(held, key=lambda w: w[1]); stored_upto = min([i for i, r in best[2]], default=None)
-            done = (t - 1) if stored_upto is None and any(best[0]) else (stored_upto - 1 if stored_upto is not None else -1)
+            # the last note wholly put away in the likeliest reading: before its first queued note, or (queue empty) its last
+            # cut note; notes after its last cut are open, neither cut nor queued, so not put away (test songs 13:45)
+            lastcut = max([i for i, x in enumerate(best[0]) if x], default=-1)
+            done = (stored_upto - 1) if stored_upto is not None else lastcut
             # notes 0..done are wholly put away in the likeliest reading: the gaps before them are settled
             for i in range(0, done):
                 if i not in settled:

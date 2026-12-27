@@ -58,7 +58,13 @@ def listen(notes, C=17.0, rule="least"):
         # the Open bound as ruled acts first: a reading over 17 is given up, unless none would be left
         g2 = [(c, [w for w in v if w[2] <= C]) for c, v in groups]; g2 = [z for z in g2 if z[1]]
         if g2: groups = g2
-        else: forced += 1; groups = groups[:1]
+        else:   # every reading's Open is over 17: keep one state and cut its open notes off as a figure (forced)
+            forced += 1; v2 = []
+            for b, g, ob in groups[0][1]:
+                if g[-1] == 0:
+                    g = g[:-1] + (1,); b = (seq_cost(cls[:t], sg[:t], g, K) if PRICE == "sequential" else N.cost(cls[:t], sg[:t], g, K)); ob = N.open_bits(cls[:t], g, K)
+                v2.append((b, g, ob))
+            groups = [(groups[0][0], v2)]
         def load(gs): return max(ob for c, v in gs for b, g, ob in v) + math.log2(len(gs))
         while len(groups) > 1 and load(groups) > C:
             if rule == "least": groups.pop()
