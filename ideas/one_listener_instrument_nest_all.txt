@@ -1,0 +1,12 @@
+song 1, bound None: line ends 7/7 of the module's, +0; 1 figure cuts (0 of them at module ends); 100.0 bits
+song 1, bound 17.0: line ends 7/7 of the module's, +0; 1 figure cuts (0 of them at module ends); 100.0 bits
+song 2, bound None: line ends 4/5 of the module's, +0; 0 figure cuts (0 of them at module ends); 116.6 bits
+song 2, bound 17.0: line ends 5/5 of the module's, +0; 2 figure cuts (0 of them at module ends); 117.0 bits
+song 4, bound None: line ends 6/6 of the module's, +0; 8 figure cuts (0 of them at module ends); 89.3 bits
+song 4, bound 17.0: line ends 6/6 of the module's, +0; 10 figure cuts (0 of them at module ends); 84.7 bits
+song 5, bound None: line ends 5/5 of the module's, +3; 8 figure cuts (0 of them at module ends); 75.1 bits
+song 5, bound 17.0: line ends 5/5 of the module's, +3; 8 figure cuts (0 of them at module ends); 75.1 bits
+song 6, bound None: line ends 4/4 of the module's, +0; 2 figure cuts (0 of them at module ends); 67.5 bits
+song 6, bound 17.0: line ends 4/4 of the module's, +0; 2 figure cuts (0 of them at module ends); 67.5 bits
+song 7, bound None: line ends 3/4 of the module's, +0; 4 figure cuts (1 of them at module ends); 58.6 bits
+song 7, bound 17.0: line ends 3/4 of the module's, +0; 4 figure cuts (1 of them at module ends); 58.6 bits
