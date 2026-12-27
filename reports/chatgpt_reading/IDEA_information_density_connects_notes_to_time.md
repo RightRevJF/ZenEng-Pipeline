@@ -3,7 +3,7 @@
 ## 1. Source and how much was read
 
 - David Temperley, “Uniform Information Density in Music,” *Music Theory Online* 25.2 (2019). I read the complete article: the information-theoretic definition, note-duration examples, three UID strategies, evidence from counterpoint and performance, motivic repetition, and the author's objections and limitations. Source: https://mtosmt.org/issues/mto.19.25.2/mto.19.25.2.temperley.html
-- J. McBride, N. K. (et al.), “Information and motor constraints shape melodic diversity across cultures” (2024 preprint). I read the full main text, results, limitations, methods and discussion. It analyzes 113 melodic corpora, but I did not access or use its corpus or data. Source: https://arxiv.org/abs/2408.12635
+- John M. McBride, Nahie Kim, Yuri Nishikawa, Mekhmed Saadakeev, Marcus T. Pearce and Tsvi Tlusty, “Information and motor constraints shape melodic diversity across cultures” (2024 preprint). I read the full main text, results, limitations, methods and discussion. It analyzes 113 melodic corpora, but I did not access or use its corpus or data. Source: https://arxiv.org/abs/2408.12635
 - I compared the proposal with Hansen et al. (2021), “Predictive Uncertainty Underlies Auditory Boundary Perception,” especially the distinction between realized information content and predictive entropy.
 
 ## 2. The idea in three plain sentences
@@ -17,7 +17,7 @@ For note (n_t), conditional probability (P(n_t\mid\mathcal H_{t-1})), and time �
 \[
 \boxed{
 D_t=\frac{IC_t}{\Delta t_t}
-=\frac{-\log_2 P(n_t\mid\mathcal H_{t-1})}{\Delta t_t}
+=\frac{-\log_2 P(X_t\mid\mathcal H_{t-1})}{\Delta t_t}
 \quad\text{bits/s}.
 }
 \]
