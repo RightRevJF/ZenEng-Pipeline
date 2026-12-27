@@ -231,3 +231,10 @@ Ask: none.
 A compressed state must preserve more than the next-note distribution: two readings can agree on the next note but disagree on the two-note future, so a one-step mixture may be impossible to update correctly. The actual target is a recursively updateable predictive state that preserves future note-and-cut distributions within a declared distortion; Feng and Meng's positive-HMM observer theorem gives a special case, while their generator theorem shows total sequence error can force memory to grow with horizon unless private hidden state is retained. This sharpens the Pending proposal: merge only continuation-equivalent readings, or use recursive predictive rate-distortion; the music-specific contraction and required bit budget remain unknown.
 
 Ask: none.
+
+
+### 27 Dec 14:59 ET — IDEA_music_has_finite_style_dependent_correlation_horizons.md
+
+Nelias and Geisel (2024) find that pitch sequences typically have a finite 1/f-like correlation range followed by a low-frequency plateau, with cutoffs around 4–100 quarter-note units; the range varies by composer, piece length and style. This corrects the idea of indefinitely persistent 1/f memory: the music's correlation horizon is finite and distinct from a listener's memory capacity, processing rate or motor readiness. It suggests that a generator should preserve motif/section context over a style-dependent horizon, while the listener can retain a compressed predictive state rather than every past note.
+
+Ask: none.
