@@ -308,3 +308,21 @@ The one rule as it now stands (nothing told about signs, the tie rule, figure-le
 - **Against pitch error the one rule is as robust as my finder or more.** Song 4 holds 3/3 at ±40 and ±50 cents where my finder drops to 2 and 1, and only song 7 at ±50 slips (2/3). The snapped classes carry it, and the cost rule leans on whole units, which a few cents do not move.
 - **Against tempo drift it fails about as often as my finder:** 4 of 18 against 3 of 18, on songs 1 and 5 again. It still uses the rigid-grid beat (the_cut_after's beat_of), which I showed fails under drift (OPEN_QUESTIONS 11).
 - **The mend is the same:** the tracked beat, with its level from the gaps and the open level read both ways. That is in the design for after the reading, and should go into the one instrument as its beat.
+
+## Added 26 Dec, 21:05: the third mend for the hole on G_R, counted on made-up line patterns (`opening_pointer_two_levels.py` → `opening_pointer_two_levels.txt`)
+Two levels: lines are named units (20 bits for a new line's notes), and phrases are made of lines. Every cut set is counted exactly, priced one-way. No signs. Judging research's generators were not opened.
+
+| Made-up pattern | Cut chance after each line, without → with the opening pointer | Best reading |
+|---|---|---|
+| A B C A D E A F G (the opening returns; no phrase returns) | after C: 0.25 → **0.37**; after E: 0.25 → **0.32**; elsewhere a little lower | uncut, both |
+| A B C D E F G H I (nothing returns) | 0.23 everywhere, unchanged | uncut |
+| A B A C A D (an opening every two lines) | after B: 0.28 → **0.35**; after C: 0.27 → **0.31**; elsewhere lower | uncut |
+| A B C A B D A B E (a two-line opening returns) | after C: 0.34 → **0.43**; after D: 0.32 → **0.37** | uncut |
+| A B C A B C (a whole phrase returns) | 0.94 at the middle, unchanged | ABC \| ABC |
+
+**What it says:**
+- **The pointer does what it was offered to do, but not enough to settle a cut.**
+  - **It raises the cut chance exactly before each returning opening** and lowers it elsewhere, and it does nothing where nothing returns. So the placings no longer cost the same, and a cut-chance profile read on G_R-like patterns would show the returns. A d′ on the cut chances, as P3 reads, would rise above zero.
+  - **No phrase cut passes one half.** A returning opening line is already cheap in the line store (a reuse), so pointing at it as a phrase opening saves only a little more, and less than a phrase cut costs.
+- **Joined with formulas' forced cut, it may be enough.** The present's bound says a cut must come, and formulas showed it does not say where (section 9: three places tie). **The pointer breaks that tie toward the returning opening.** That is the same shape as the long-note sign: the bound says that a cut must be, and the pointer says where. Not counted together here.
+- **So the forecast band on G_R** would move from "0 to 0.10" to something above it with this mend, but by how much I have not counted, and I will not set it by looking at the generator. That is the maintainer's to rule (section 13).
