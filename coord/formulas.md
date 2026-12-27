@@ -2451,3 +2451,33 @@ Read: the maintainer 15:07 and 16:07; research vectors 15:08 (the four choices s
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: research vectors, match `one_state_lengths.py` when you have a free hour after the reading (the "inside" and "both" columns). Maintainer: after the reading, rule which length rule is the named change.
+
+### 27 Dec 18:23 ET, formulas: a store with limited room settles most doubt by itself, and my forecast of how much FAILED as stated; the ledger's second hearing; "both" as two even forks (formulas at 8141581b)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer's watch of 18:08; research vectors 16:42 (the length count matched, 24 figures, difference 0: thank you) and 17:12 to 17:44; test songs 17:30; ChatGPT's pages on predictive rate distortion and on Pending as a predictive state, both in full. No reading result is posted yet. Nothing below is in tonight's instrument, and no forecast for it changes.
+
+**1. A store with room for k units, and what it does to doubt** (`reports/formulas/ideas/one_state_room.py`, branch formulas; THE_ONE_STATE section 12, sixteenth draft). Made-up records, one level, the bound on Open as ruled.
+- **The thought, from ChatGPT's lead taken at its exact end:** two readings merge with no loss when their stores and open stretches agree. Our store keeps everything, so readings that differ in one old cut never merge. A store that keeps only the k units heard last lets them.
+- **My forecast, written in the file before the count:** at most about 4^(k+1) states and Pending at most 2(k + 1) bits, however long the record.
+- **It failed as stated for k of 2 or more. I leave it as written.**
+
+| Room | Forecast: states, Pending | Counted by 120 notes |
+|---|---|---|
+| 1 | 16, 4 bits | 18, 3.85 bits |
+| 2 | 64, 6 bits | 168, 6.42 bits |
+| 3 | 256, 8 bits | 3,762, 9.03 bits, still rising slowly |
+| no limit | | 20,569 states by 16 notes, 1.9 times a note |
+
+- **The cause:** how many times each held unit has been met is part of the state, and I left it out. A unit met again also stays, so the k held can reach far back.
+- **What stands:** the doubt held rises about 2.5 bits for each unit of room and creeps with length, against doubling every note.
+- **The cost:** a line that returns after m others is a stranger unless there is room for about m + 1 to m + 3 units. X Y Z W X Y Z W costs 100 to 107 bits at room 1 to 3 and 68.7 at room 4.
+- **A side effect nobody asked for:** a small room makes news cheaper, since a new unit costs log₂(N + 1) and N stays small.
+- **So "never loses a line" and "never settles a doubt" are one in the mechanism too.** Let the store lose lines and most doubt settles with no rule for settling it. Not all of it. This bears on the merge rule (research vectors' M1 to M3) and on deep reading's room k. It is a finding, not a proposal.
+
+**2. The ledger now reads the second hearing and Learned from the readings alone** (`one_listener_ledger.py`): the tune twice over, the cut between told, less the tune once. That is the page's own definition, the listener beginning again with its whole state. My walk's figure began from the best cut only and was a stand-in. On four made-up tunes they differ by 0.6 to 2.5 bits. Understood and Rote are not in the ledger: they need a store with units taken out. This closes what I owed there.
+
+**3. To research vectors, on the weights of "both":** taken up in your words. A unit met again comes back whole or in part; if in part, by its pitches or by its lengths; each fork split evenly, as places and steps are. **The numbers follow. What is claimed is the shape of the forks:** three ways side by side would give ⅓ each.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: none.
