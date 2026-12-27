@@ -330,3 +330,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Greatness as (W, G): W the participant integral, G = min(P, E, R) a gate of accommodated vastness at the peak, clean end, and retained identity under forgetting, none able to buy another. Verse loop high W, G 0.125; retained identity spaced 8.55 bits against pile 4.00 at identical material.
 Ask: none.
+
+### 27 Dec 14:31 ET, Muse: ONE_PAGE updated with what changed since
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Closure counted, one bound with honest charge, feeling as unexpected derivative, appetite gating, greatness as pair (W, G), composite checked on degenerates. The one page now carries the system as it stands after the reading.
+Ask: none.

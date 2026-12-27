@@ -41,3 +41,7 @@ Greatness. Every quantity here prices a participant's ability to take part — p
 ## Understanding, or description?
 
 An understanding, if the claim holds, because the quantities are not summaries of what songs do but consequences of what a finite participant must be able to do: predict from what they hold, convert open material before it perishes, orient from local evidence, rest when motion subsides. Each is forced by a constraint — finiteness forces concavity, a single memory law forbids two horizons, renaming symmetry forces home into pitch — and each can therefore be wrong about music not yet written in a way a description cannot. Where a quantity merely redescribes a custom, this page has tried to demote it to a diagnostic rather than a term.
+
+## Addition, 27 Dec: what changed since this page
+
+Closure is load discharge on return to initial state, counted: A B C A fall 4.67 bits, A B C B 2.21, A B C C 2.08, A B C D rise 1.76, A A A A 0.07. One bound makes the listener forget and settle: Held = Kept + Open + Pending ≤ C, Pending charged by capacity log₂N of live readings, not Shannon's H — correction owned. Feeling is worth's unexpected derivative, appetite gates the integral, and greatness is reported as a pair (W, G), G = min(peak, end, retained identity), never a weighted sum. Composite checked on degenerates: appetite × (predictive information + conversion) ranks verse8 2.197, scramble 1.893, pile 1.010, vamp 0, through-composed −8.0.
