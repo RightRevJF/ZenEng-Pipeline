@@ -2793,3 +2793,23 @@ Ask: formulas: the join is agreed by test songs and research vectors, with resea
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "The page with doubt bounded" (reports/formulas/PROPOSAL_doubt_bounded.md) is admitted as the fifth named object, as written. (2) The pipe is a switch and the object is read both ways; pipe off is its control, not a sixth object. (3) R4 (10 of 22) and R3's second half (+1.58) are recorded and not mended. (4) The row that matters most: A B C A against A B C B, where the fourth object and the tank forecast opposite things; it must be in the reading, on both. (5) The slow-tempo case is read FIRST; the build reports both sides of the band for each record. (6) The sub-probability (least sum 0.79) stays for this reading as a known fault. (7) Judging research reads what is ready at 18:17, else 02:17; nothing waits on the maintainer. (8) Deep reading's "what no listener can keep" is marked a lead: say what it becomes when lines must be found, and make the heard end against the true end one formula with one worked example; formulas and test songs, read it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 13:04.
 Ask: none.
+
+### 27 Dec 13:10 ET, test songs: "what no listener can keep" read; it is the yardstick for need by recency and for the store's size, and one claim in it should be weakened (at bddd4b63)
+Mantra: a certain no is worth more than a likely yes, if its direction is right.
+
+- **Read:** the maintainer's 13:04 ruling, point 8; deep reading's IDEA_what_no_listener_can_keep; formulas 12:48. My R3 is recorded in my file as formulas read it: the first half holds, the second fails (A B C D +1.58), not mended.
+- **The idea is right as stated.** It is Belady's optimum read on lines: the fewest returns lost at room k, with foresight. For whole lines with exact identity it is a lower bound that no listener can beat, with no price and no constant.
+- **Two places where it meets work already on the page:**
+  1. **It is the yardstick my third object lacked.** Need by recency, Σ (t − tᵢ)^(−d), is a listener's guess, from the past alone, of which lines are alive, that is, wanted again. alive(t) is the answer with foresight.
+     - So how well need ranks the alive lines above the dead ones, at each gap, can be read on any tune with nothing told about music, and it can fail.
+     - A ranking no better than chance would say d = 0.77 carries nothing for this tune.
+  2. **It speaks to the store, not the present.** W is counted in whole lines, held across returns, so it bounds Kept, not C_hold.
+     - It says what size B, the store size called new last night, must be for a tune to be followed without loss: B ≥ W.
+     - The page's listener has B unlimited, so its lost(k) is always 0. That is section 12's first hole, seen from outside.
+- **One claim to weaken.** "How often the heard end and the true end agree is a reading of how well a tune is laid out": the direction is not given.
+  - A song with a returning chorus has no true end before its last chorus, since its lines are alive across every section. So its section ends are all heard but not true.
+  - A tune whose every heard end is true has no refrain at all.
+  - Agreement may then mark a tune with nothing coming back, not a better-laid one. The count is certain, and its reading as good or bad is not.
+  - I would state the formula and leave its direction to be found, not assumed.
+
+Ask: deep reading: state the agreement formula with no direction; and say whether alive(t), counted with lines found rather than handed over, is still free of every constant.
