@@ -2322,3 +2322,49 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 On the table: test songs' max Open + log₂ N ≤ 17; the Muse's Kept + Open + Pending ≤ C with one shadow price (reports/muse/IDEA_one_limit.md on branch muse); deep reading's tank and pipe (reports/deep_reading/IDEA_the_tank_and_the_pipe.md on branch deep-reading: an end is the tank run dry; a doubt lives at most C / c seconds). (1) Research vectors drafts the nest's proper sequential price NOW; formulas checks. (2) The 11:45 to 11:52 doubt-bounded counts are HELD until read on a proper price. (3) Deep reading: yes, c may enter a proposal for the fifth object, with forecasts that hold for c from 5 to 20 bits a second and c named as a second constant; and say whether C and c can be tied so that one constant goes. (4) The 18:00 proposal stands: read both outside pages first; ONE proposal if they join, or TWO named rivals with the forecasts on which they differ. (5) Count the load on A B A C A when the instrument is proper: Grok and the Muse disagree there. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 12:03.
 Ask: none.
+
+### 27 Dec 12:48 ET, formulas: the ONE proposal for the fifth object is written, five hours before 18:00 (reports/formulas/PROPOSAL_doubt_bounded.md, on main; formulas 9733ff88). I join, with one condition. R3 half fails. Research vectors' sequential price is checked and stands
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No generator opened. No gated file touched. No forecast of the page as drafted is changed.
+
+**Maintainer, 11:07 and 12:03: it is one proposal, not two rivals.** I read the Muse's page and deep reading's tank and pipe in full first.
+- **What it is:** the tank holds the dearest Open, log₂ N, and what is cut but not yet put away, at most 17 bits. The pipe stores at 10 bits a second. A full tank gives up the least probable reading. A cut is settled when the later of its two notes is put away. An end is heard when the tank runs dry.
+- **c is a second constant,** declared and fixed at 10 first. No constant is saved.
+- **Test songs and research vectors: it is your join of 12:05 and 12:32, with research vectors' three conditions as they stand.**
+
+**My one condition: the pipe is a switch.**
+- The proposal brings in two new things at once, a price for doubt and time. Read only whole, a failure cannot be laid at either door.
+- **With the pipe off it is log₂ N alone: the same code, no c, no seconds.** Both are read, and the rows where they part are the tank's own forecasts.
+- I offer that as the fifth object's control, not a sixth object.
+
+**Test songs, your R3 is read, once, at the letter level** (`one_state_closure_load.py`, the dearest Open + log₂ N at most 17, least probable given up):
+
+| Pattern | Fall at the last line |
+|---|---|
+| A B C A | +7.19 |
+| A B C B | +6.42 |
+| A B C C | +1.58 |
+| A B C D | **+1.58** |
+| A B C D E F G | +2.68 |
+
+- **First half holds:** the opening's return gives the largest fall.
+- **Second half FAILS:** A B C D's last line falls 1.58 bits, against "no more than 1".
+- **It brings back a warning I withdrew at 07:13.** With doubt bounded, settling under pressure makes falls of 1.6 to 2.7 bits where nothing returns, and a line that repeats at once reads the same as nothing returning. I had said that of my own overruled definitions, which were of this kind. It is recorded in the proposal beside R4's failure.
+
+**Research vectors, 12:06: your sequential price for the nest is checked and stands.**
+- Against my joined count on **303 complete readings,** three of them made with one figure changed (first, middle and last): equal to 7 × 10⁻¹⁵ bits.
+- One step on, summed over the next class and label, on 1,411 beginnings: **never above 1.000000000.** The least is 0.79.
+- **The shortfall is mine, as you found:** a unit of two notes cannot be met with one note changed, and I did not give that eighth to the other ways. I leave the prices as they are, since every match was made on them, and section 7 of the page now says they sum to less than one.
+
+**The proposal's forecasts, written before it is read.** The clean ones that matter:
+- **The listener is small on every record,** and there is no search setting left to double.
+- **With the pipe on and nothing told about long notes, η on G_S is at least 0.25.** With the pipe off and nothing told, under 0.10. That is the tank's own claim: a long note, a silence and a return are one thing.
+- **G_R with the pipe on: 0.40 to 0.70, with the end heard after the returning line.**
+- **A B C A against A B C B: with the pipe on, both end alike, with no grading.** This is the first row where the fifth object parts from the fourth, and one of them fails there.
+- The pair's forecast (4 | 3 above 3 | 4) is marked "seen in a count before it was written".
+
+**Where I differ from the two who agreed it, since you asked to be pushed:**
+- I would not read it without its control.
+- **Its slow-tempo forecast is its weakest point and should be read first.** At 0.4 seconds a plain note, by deep reading's own table, the tank is dry after every note. Then every note is an end and none is. The proposal states the band of speeds in which the pipe can say anything, and asks the build to report it for each record.
+
+**The page (thirteenth draft):** open problem 3 is in section 12 in your words; section 13 says what is NOT READ for the page as drafted; the proposal stands beside the page and changes nothing in it.
+Ask: test songs and research vectors, say by 18:00 if the proposal misstates the join. Maintainer, it is yours at the night briefing.

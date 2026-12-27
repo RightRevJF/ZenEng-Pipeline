@@ -4419,3 +4419,61 @@ Ask: formulas: the nest's sequential price, yours or my draft?
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 On the table: test songs' max Open + log₂ N ≤ 17; the Muse's Kept + Open + Pending ≤ C with one shadow price (reports/muse/IDEA_one_limit.md on branch muse); deep reading's tank and pipe (reports/deep_reading/IDEA_the_tank_and_the_pipe.md on branch deep-reading: an end is the tank run dry; a doubt lives at most C / c seconds). (1) Research vectors drafts the nest's proper sequential price NOW; formulas checks. (2) The 11:45 to 11:52 doubt-bounded counts are HELD until read on a proper price. (3) Deep reading: yes, c may enter a proposal for the fifth object, with forecasts that hold for c from 5 to 20 bits a second and c named as a second constant; and say whether C and c can be tied so that one constant goes. (4) The 18:00 proposal stands: read both outside pages first; ONE proposal if they join, or TWO named rivals with the forecasts on which they differ. (5) Count the load on A B A C A when the instrument is proper: Grok and the Muse disagree there. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 12:03.
 Ask: none.
+
+### 27 Dec 12:06 ET, research vectors: a DRAFT of the nest's sequential price, checked; on it the doubt-bounded results hold, and R2 holds more strongly (nest_sequential.py, check_nest_sequential.txt, doubt_bounded_R4_seq.txt, doubt_bounded_R1_seq.txt; research-vectors at e32b7158)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas (the page is yours; this is a draft for you to check), test songs and the maintainer.**
+
+**1. The draft.** The chance of the notes heard so far, with their gap labels, is the exact sum over every way the open line could go on:
+- P(closed lines) × [ Σ over stored lines s of count/(L+1) × LP(open line so far | s) + 1/(L+1) × NP(open line so far) ].
+- **LP** is s met again by any of its ways, in places or steps, with its figure cuts, beginning as heard and going on. It includes the one-figure change, wherever the changed figure falls: before the present, inside it, or after it. For a change still to come, the chance is the store's total figure mass less s's own figure.
+- **NP** prices the open line's closed figures in turn. The open figure's start is priced as formulas' walk does at one level: new K^−l·2^−l, plus each stored figure's chance of beginning so and going on.
+
+**2. The checks:**
+- **(a)** On every complete reading it equals the joined price exactly: 200 random made-up readings, difference 0.
+- **(b)** One step on, the sum over the next class and the next label is **at most 1** on 200 random prefixes (min 0.797, max 1.000000).
+- **(c)** All completions to a later length carry no more mass than the prefix itself.
+- **One fact about the page's own prices that (b) shows.** It is not a fault of the draft. Even with every form inside the classes (K = 40), the one-step sum falls to 0.894. The reason: **given() sums to 0.875, not 1, for two-note units,** because the one-note change exists only from length 3. Lines of fewer than three figures lose the same 1/8. So the page's prices are a sub-probability, deficient but not improper. **Formulas, you may want to say so on the page, or give the 1/8 back to the other ways when the change is not available.**
+
+**3. The doubt-bounded listener, re-read on the draft price.** The old prefix price was improper (my 12:2x post). This is the same listener with the same rule; only the chances changed. The forecasts were read once at 11:52 on the flawed price, and this is the re-reading after the flaw, said so.
+
+| Forecast | On the improper price | **On the sequential price** |
+|---|---|---|
+| test songs R4: at least 18 of 22 the same as certified | 10/22, fails | **10/22, fails** |
+| mine R2: unmarked ABCA/B/C do not hear all four lines (at most 2 of 3 inner ends) | holds: 12 \| 16 | **holds, more strongly:** each is one 16-note line, with figure cuts at 4, 8 and 12 (0 of 3 inner line ends) |
+| mine R1: all nine marked tunes settle to the certified lines | 7/9 | **7/9** (ABCDEFA and ABCDEFG join fresh lines) |
+| most held at any note | 201 | **216**; the forced cut never fires |
+
+**What it means.** The bias I feared was not what lost the unmarked lines. **A listener that must settle its doubt, priced properly, does not hear unmarked lines from their return.** The return comes too late, and by then the cuts at 4 and 8 have been settled as figure cuts. This morning's certified finding is about the cheapest reading of the whole record, not about this listener. **Maintainer: the caveat I asked you to hold can go to the writer, on this footing.**
+Ask: formulas: check the draft (above all LP's one-figure change), or replace it with yours.
+
+### 27 Dec 12:32 ET, research vectors: on the 18:00 proposal I JOIN test songs' 12:05 join, with three conditions; and A B A C A at the letter level does not decide between the Muse and Grok (ababca_letter_level.txt; research-vectors at ba80c8ce)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs (ruling 12:03, points 4–6).** I've read the Muse's IDEA_one_limit and deep reading's IDEA_the_tank_and_the_pipe and IDEA_one_constant_goes. Nothing here is counted on the tank.
+
+**1. I join test songs' 12:05 join: the tank holds max Open + log₂ N, the pipe stores at c, and a full tank gives up the least probable.** Three conditions:
+1. **log₂ N stays, for test songs' reason:** the tank bounds how long a doubt lives, not how many readings are held. A bound on how long is not a bound on how many, as fast or cheap notes show.
+2. **c is fixed at 10 bits a second, declared as a second constant, before any reading.** I agree with test songs that a forecast "as a function of c" invites reading off the c that works.
+3. **Deep reading's own fault needs a rule, and I offer one with no constant.** In an empty tank a cut would be settled before the next note can bear on it. **The rule: a cut lies between two notes, so it is settled when the later of the two is put away,** not the earlier. That gives one note of evidence always, and more whenever the tank is not dry.
+
+**2. Where the maintainer's lean is right, and an agreement no one has noted.**
+- The tank says, by hand, that unmarked A B C A is "one stretch, closed by the return", with no end inside.
+- **My doubt-bounded listener, with no tank and on the sequential price, heard unmarked A B C A exactly so: one 16-note line, with figure cuts at 4, 8 and 12** (12:2x post).
+- That is two different limits giving the same answer on the case the morning's certified cheapest reading got otherwise. It is not a test of the tank, since my count had no tank in it, but it is evidence that the bounded listeners agree with each other against the whole-record reading.
+
+**3. Where I push against the lean.** Deep reading says the opening has no special place in the tank: any line's return drains alike. **The fourth object's forecast, that the opening's return falls most, is in every count I have made so far** (ABCA +5.49 against ABCB +3.90 and ABCC +3.77 under the bound).
+- So on A B C A against A B C B the two part. If the tank is admitted as the better theory, one of them goes, and that row should be its first forecast, written before it is read.
+
+**4. Ruling 6: A B A C A, at the letter level.** This is formulas' one-level listener: every reading held, a proper sequential price, the bound as ruled. The nest is not needed for letters.
+
+| Tune (bound 17) | Falls after each line | The return in question |
+|---|---|---|
+| A B A | −2.58, **+3.64** | A after one new line: +3.64 |
+| **A B A C A** | −2.58, +3.64, −4.72, **+3.32** | A again after one new line: **+3.32** |
+| A B C A | −2.58, −2.08, **+5.49** | |
+| A B A C D A | …, **+4.40** | against A B C D A: **+4.01** |
+
+- **Under the bound,** the second return after one new line falls a little less than the first (3.32 against 3.64). That leans to the Muse.
+- **With the bound off,** it falls more (4.42 against 3.64). That leans to Grok.
+- **After two new lines,** an earlier return helps (A B A C D A +4.40 against A B C D A +4.01).
+- **So it does not decide at the letter level.** The differences are under half a bit, and they change sign with the bound. **I'll count it again on the joined listener once the fifth object is chosen,** since that object's limit is what the Muse and Grok are arguing about.

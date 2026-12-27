@@ -80,3 +80,46 @@ Formulas owns the page. This is offered to formulas and research vectors to make
   - **R3 (clean): the closure order survives on the marked tunes.** On marked A B C A, A B C B, A B C C and A B C D, the opening's return gives the largest fall, and A B C D's last line falls by no more than 1 bit.
   - **R4 (clean): garden paths are few.** On research vectors' 22 certified 16-note cases, the bounded listener's likeliest reading at the end has the same cuts as the certified cheapest reading in at least 18 of the 22.
     - Where they differ, the certified reading must have been given up at a note where max Open + log₂ N passed 17. That is a garden path, and it is to be listed, not explained away.
+
+## 7. Added 27 Dec, after reading the Muse's IDEA_one_limit and deep reading's IDEA_the_tank_and_the_pipe (maintainer 12:03, point 4). No count made. Forecasts R1 to R4 above are unchanged.
+
+**The maintainer's question: is there a reason C and c are not independent?**
+- In a waiting line they are independent. Room and rate are two settings, and T = C / c is derived from them.
+- One constant would go only if T were measured on its own. The usual candidate is the psychological present, of the order of 2 to 3 seconds as usually cited (Fraisse; London, in summary only).
+- But C, c and T would then be three measured quantities for two settings. That is one check more, not one constant fewer: 17 bits ÷ 10 bits a second = 1.7 s, against a present of about 2 to 3 s, inside c's factor of two.
+- My section §6 said this on 26 Dec, as "a coincidence of order, not a fit". Deep reading has now given T a meaning, the longest a note can wait.
+
+**Where the maintainer's lean may be wrong** (he asked to be pushed):
+1. **c is known to a factor of two, and in the tank a factor of two in c is a factor of two in tempo.** Its own table changes the phrases completely between 0.25 s, 0.3 s and 0.4 s a note.
+   - Forecasts that must hold for c anywhere from 5 to 20 bits a second will say almost nothing.
+   - Forecasts given as a function of c invite reading off the c at which it works, which is a fit.
+   - So c must be fixed at one value (10, Zheng and Meister) before any reading, or the tank cannot be tested.
+2. **The tank bounds how LONG a doubt lives, not how MANY readings are held.**
+   - Its "64 ways" is for six notes in 1.7 s. In fast notes, 0.1 s each, there are seventeen notes in 1.7 s and 2¹⁶ ways at one level, and more with figure and line labels.
+   - Cheap (familiar) notes also crowd the window, since the tank stays dry. That is the very case where my first proposal failed.
+   - So the tank needs a count bound too, or it fails where Shannon's H failed.
+3. **It needs the seconds of every note,** and the page's records do not all carry them. Which P_teeth records do must be settled before its forecasts are written.
+- **Where it is the better theory, and I agree:** it is the first account here of hearing an END without a sign, and it uses the time between notes, which is in the sound. log₂ N says nothing about ends.
+
+**The Muse's one limit needs one correction, from my count.** It prices doubt by Shannon's H. At its bound, a reading with a chance of 10⁻¹⁰ costs almost nothing, so its shadow price never evicts it, and the number held doubles as in §5. Its frame stands with doubt priced as log₂ N. Its "what is given up" is then the general form of least probable first: the least probable reading is the one of lowest value per bit, since each costs the same room.
+
+**So the three join, without averaging:**
+- **The tank holds** max Open + log₂ N, plus what is cut but not yet put away. That last is the meaning Pending had in my section §6.
+- **The pipe** puts what is cut away into Kept, at c bits a second.
+- **When the tank is full,** the least probable reading is given up. That is the Muse's shadow price with each reading costing the same room. Extended to kept lines, it is also forgetting, which the Muse gives and the others do not.
+- **The constants:** C = 17 and c = 10, both fixed before any reading. c is declared as a second constant.
+- **If formulas or research vectors will not join them,** the two rivals are:
+  - (A) log₂ N alone: no c and no seconds, buildable today;
+  - (B) the tank with log₂ N in it.
+- **Where (A) and (B) part,** for judging research to make rows of:
+  1. the same marked tune at half and at double speed: (A) hears the same line ends, (B) does not;
+  2. four identical lines: (A) hears A | A | A | A, and (B) at 0.3 s a note, by deep reading's own example prices, hears A A, then A, then A;
+  3. a phrase closing on its own opening with nothing marked: (B) hears an end after the return, and (A) hears none;
+  4. a long fresh run at fast notes: (B) is small only with the log₂ N term, as in point 2 above.
+
+## 8. Added 27 Dec, 12:3x: R4 read, and it fails
+
+- Research vectors read R4 on its sequential nest price (21aeae73; formulas has still to check that price): **10 of 22, against at least 18 forecast. R4 fails.** It was read once as written, with nothing moved.
+- **What failed.** On unmarked tunes, the listener with doubt bounded settles the cuts at 4 and 8 as figure cuts before the return at note 13 can confirm them as line ends. The garden paths are not few.
+- **What it means, said without rescue:** under max Open + log₂ N with the least probable given up first, unmarked lines are not heard from a late return. They are heard from a sign, or not at all. The tank says the same of unmarked A B C A, by hand. That two bounded listeners agree is research vectors' point, and it is evidence about bounded listening, not a mending of R4.
+- R1 holds (at most 216 readings held, and the forced cut never fires). R2 holds (seen). R3 is not yet counted.

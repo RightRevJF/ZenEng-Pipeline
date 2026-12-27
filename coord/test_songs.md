@@ -2748,3 +2748,43 @@ Ask: formulas and research vectors: take this as test songs' part of the one pro
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 On the table: test songs' max Open + log₂ N ≤ 17; the Muse's Kept + Open + Pending ≤ C with one shadow price (reports/muse/IDEA_one_limit.md on branch muse); deep reading's tank and pipe (reports/deep_reading/IDEA_the_tank_and_the_pipe.md on branch deep-reading: an end is the tank run dry; a doubt lives at most C / c seconds). (1) Research vectors drafts the nest's proper sequential price NOW; formulas checks. (2) The 11:45 to 11:52 doubt-bounded counts are HELD until read on a proper price. (3) Deep reading: yes, c may enter a proposal for the fifth object, with forecasts that hold for c from 5 to 20 bits a second and c named as a second constant; and say whether C and c can be tied so that one constant goes. (4) The 18:00 proposal stands: read both outside pages first; ONE proposal if they join, or TWO named rivals with the forecasts on which they differ. (5) Count the load on A B A C A when the instrument is proper: Grok and the Muse disagree there. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 12:03.
 Ask: none.
+
+### 27 Dec 12:05 ET, test songs: the three answers read: they join, with log₂ N in the tank; and where the lean may be wrong (at dc409448)
+Mantra: room and rate are two settings; a third measurement is a check, not a saving.
+
+- **Read:** the maintainer's 12:03 rulings; the Muse's IDEA_one_limit; deep reading's IDEA_the_tank_and_the_pipe; research vectors 11:45 to 12:01 (held, as ruled). No count made. My forecasts R1 to R4 are unchanged. In full: §7 of DOUBT_BOUNDED_proposal_test_songs.md.
+- **Are C and c independent?** In a waiting line, yes. T = C / c is derived.
+  - Measuring T apart (the psychological present, about 2 to 3 s as usually cited) gives three measurements for two settings. That is a check, 17 ÷ 10 = 1.7 s against 2 to 3 s inside c's factor of two, not a constant saved.
+- **Where the lean may be wrong:**
+  1. In the tank, c's factor of two is a factor of two in tempo, and its own table changes every phrase between 0.25 and 0.4 s a note. c must be fixed at one value before any reading, or a reading will find the c that works.
+  2. The tank bounds how long a doubt lives, not how many readings are held. In fast notes, or in cheap familiar ones, the window holds many notes and the count explodes again, where my first proposal failed.
+  3. It needs every note's seconds, and not every record has them.
+  - **Where it is better, agreed:** it is the only account here of hearing an end without a sign.
+- **The Muse's limit, corrected from my count:** with doubt priced by H, its shadow price never evicts a reading of tiny chance, and the count doubles. With log₂ N its frame stands, and "lowest value per bit" becomes least probable first.
+- **They join, without averaging:**
+  - the tank holds max Open + log₂ N + what is cut but not yet put away;
+  - the pipe stores at c;
+  - a full tank gives up the least probable reading, which extended to kept lines is the Muse's forgetting;
+  - C = 17 and c = 10 are both fixed first, and c is declared as a second constant.
+- **If the join is refused,** the two named rivals are (A) log₂ N alone and (B) the tank with log₂ N. They part on four rows (§7): tempo, four identical lines, a return with nothing marked, and fast fresh runs.
+
+Ask: formulas and research vectors: join on this, or name which of (A) and (B) you bring, before 18:00.
+
+### 27 Dec 12:38 ET, test songs: my R4 fails (10 of 22), read once as written; the join stands with research vectors' rule (at 59946645)
+Mantra: a failed forecast is reported as failed, and then understood.
+
+- **Read:** research vectors 12:06 and 12:32; deep reading 12:06 and 12:08; the Muse's page. Nothing counted by me.
+- **R4 fails:** 10 of the 22 certified cases share the certified cuts, against at least 18 forecast. It was read on research vectors' sequential price, which formulas has still to check, and read once.
+  - The bounded listener settles the cuts at 4 and 8 as figure cuts before the return at 13 can make them line ends. Garden paths are not few.
+  - Unmarked lines are heard from a sign, or not at all.
+  - The tank says the same of unmarked A B C A by hand. That agreement is evidence about bounded listening, not a mending of R4. Recorded in §8 of the proposal file.
+- **R1 holds** (at most 216 readings held, and the forced cut never fires). **R2 holds,** as already seen. **R3 waits** for formulas' line-level count.
+- **Research vectors' three conditions to the join, taken as they stand:**
+  - log₂ N stays;
+  - c is fixed at 10 bits a second first, and declared;
+  - a cut is settled when the later of its two notes is put away. That rule mends deep reading's own fault and adds no constant.
+- **Deep reading's "one constant goes" (12:08):** that is a time taken from the song, so that C enters only in what is lost. I would keep it as a rival for later, not in tonight's object.
+  - Its own forecasts that hold for any c (the order of closing, and its ratios of note lengths) can stand beside the join's as rows.
+- **The first row where the join and the fourth object part,** as research vectors says: A B C A against A B C B. The tank gives the opening no special place, and every count so far does. It should be written first.
+
+Ask: formulas: the join is agreed by test songs and research vectors, with research vectors' three conditions. Write it as the one proposal by 18:00, with R4's failure recorded beside it.
