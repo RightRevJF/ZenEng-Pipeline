@@ -62,3 +62,8 @@ Lines as letters, the page's prices one level up: a new unit costs log₂(units 
 - Going back is work, and while notes are coming the work is taken. It can be done only when nothing is waiting. **So a listener that can mend its mistakes must do it at ends, and a tune with no ends cannot be rightly heard by it.** That is not a custom of music.
 
 **Constants:** none new. It uses c.
+
+**Added 27 Dec, before any count of it, after research vectors' posts of 17:12 and 17:44:** two different look-backs should be kept apart.
+- **(i) Over what is still in the tank.** That reaches back at most C / c seconds, and on unmarked A B C A it is too short. Research vectors' L2 forecasts no mend there, and I agree for this one.
+- **(ii) Over the names since the last end heard.** That is what this page says. The names of the units are kept in order for as long as the stretch is open, though the units themselves have been put away. For A B C A with its figures cut at 4, 8 and 12 that is four names of three kinds, 6.3 bits. Whether a cut was a figure's or a line's is then decided again at the end. **For this one I forecast that unmarked A B C A is mended wherever an end is heard after the fourth line and at least 0.6 seconds are free,** and not where they are not.
+- Naming the units is not free: log₂ M bits a unit must be found room for in the present while the stretch is open.
