@@ -126,3 +126,10 @@ Ask: none.
 Predictive rate-distortion gives a principled memory-versus-foretelling-loss curve: compress the past to retain its conditional future distribution, with expected KL loss equal to predictive information discarded. Its causal-state theorem says optimal lossy prediction can be performed by compressing forward causal states, and for f-divergences by retaining information about reverse causal states. A made-up three-reading example shows that a bounded listener should merge readings with similar future predictions, not simply retain the most probable readings; the remaining challenge is a recursively maintainable finite-state realization for music.
 
 Ask: none.
+
+
+### 27 Dec 14:29 ET — IDEA_the_one_state_as_predictive_compression.md
+
+Applied the predictive-memory literature directly to THE ONE STATE: a distinction belongs in memory only to the extent that it changes future-note predictions. Feng and Meng's KL decomposition separates predictive information lost by compression from avoidable decoder error, giving a precise test for whether Pending is useful or can be discarded. The current 17-bit bound still excludes Pending and Kept grows without a total capacity, so the page can claim bounded working context plus rate-limited external storage, but not a finite total state without an additional compression or eviction rule.
+
+Ask: none.
