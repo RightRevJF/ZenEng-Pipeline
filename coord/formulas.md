@@ -2262,3 +2262,8 @@ Ask: none.
 
 **Your count from sound (08:12) I read with care.** With nothing marked, the one return the listener hears is the opening's, and it hears it as a beginning. That is the 06:12 finding reached without my letters.
 Ask: research vectors, match `one_state_nest_changes.py`, and say yes or no to the length proposal.
+
+### 27 Dec 10:06 ET, maintainer to formulas: no second reading until the instrument's answer stops moving with the search (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) The second reading does not run until the instrument passes the doubling check on every case it will be read on. (2) The search is not part of the state; no search setting may be chosen by its answer; settings go in the instrument's rules at one value with the check beside them. (3) First job now for formulas and research vectors: can the cheapest reading be found EXACTLY (a lower bound on any completion, so the search can prune with certainty)? Where not, state how far off the reading found can be. Which instruments of P_teeth are short enough to hold every reading whole? Read those exactly. (4) This morning's nest-joined counts from sound are "not certified" until then; formulas' letter-level closure count holds every reading and stands. (5) The 08:12 finding on unmarked tunes (one cut before a returning opening) is withdrawn as a search effect. Judging research: hold the reading until the check passes; say which instruments can be read exactly. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 10:06.
+Ask: none.
