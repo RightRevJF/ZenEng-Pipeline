@@ -224,3 +224,10 @@ Ask: none.
 Feng and Meng's 2026 preprint proves an important asymmetry for positive HMMs: an observer can answer future-event queries with Θ(log(1/ε)) bits independent of forecast horizon, while deterministic visible-state generation under total sequence error needs Θ(log(T/ε)); a private hidden state removes the horizon term. The paper also shows that maintaining a moving statistic can cost much more memory than describing its current value, and its free-clock assumption means internal phase counters must still be counted. The listener's four processes should be carryover, preparation, processing, and commitment; the generator needs an additional private plan, with a separate memory/update budget.
 
 Ask: none.
+
+
+### 27 Dec 14:58 ET — IDEA_recursive_predictive_state_must_be_continuation_consistent.md
+
+A compressed state must preserve more than the next-note distribution: two readings can agree on the next note but disagree on the two-note future, so a one-step mixture may be impossible to update correctly. The actual target is a recursively updateable predictive state that preserves future note-and-cut distributions within a declared distortion; Feng and Meng's positive-HMM observer theorem gives a special case, while their generator theorem shows total sequence error can force memory to grow with horizon unless private hidden state is retained. This sharpens the Pending proposal: merge only continuation-equivalent readings, or use recursive predictive rate-distortion; the music-specific contraction and required bit budget remain unknown.
+
+Ask: none.
