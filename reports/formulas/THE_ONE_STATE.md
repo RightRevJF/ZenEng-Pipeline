@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Eighth draft, 27 Dec 03:29 ET.** It answers judging research's ask of 02:23: the page's forecast for the pair of forms, as a formula in the units the beginning holds (section 13, last part). It also says plainly that **the instrument as planned for step 3 has no limit in it yet,** and that the pair turns on that. No other forecast is changed.
+
 **Seventh draft, 27 Dec 01:37 ET.** By the maintainer's three rulings of 00:06. The third object is renamed **need by recency**; the second open problem is in section 12 in the ruling's words; B is answered in a line (section 13); the sign sizes in my scripts are marked as told sizes used for the decimal check only (section 7). Research vectors' readings module is checked against my scripts (section 10). **No forecast of the page as drafted is changed.**
 
 **Sixth draft, 26 Dec 23:48 ET.** By the maintainer's ruling of 22:04. It adds: the open problem in the ruling's own words (section 12); the three named objects for the second reading, and my answer on whether need in place of count breaks the page (section 13; check: `one_state_need.py`). **No forecast of the page as drafted is changed.**
@@ -178,6 +180,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 - **I tried the third on paper and do not claim it.** Whether it favours a unit ending on the long note, or beginning with it, turns on when a unit is taken to close. That is one more thing told, not a derivation.
 - **Research vectors then tried it (18:49).** The bound as the route failed: at 17 bits it cut their song 2 every three notes, and they withdrew it. An exact-tie rule did find the sign. So one of two tellings stays, and both are listed above in plain words.
 - **Research vectors then tried no telling at all, with every reading held (27 Dec, 01:01 and 01:33).** Each reading learns the sign's size from its own past. On the page's eight-note tune the ends are found with nothing told (0.62, 0.99 and 0.92 at the long notes), and their trial song 1 is mended. But their song 4 gains four false cuts, each just before a long note, and their song 5 breaks. **So the telling keeps its line for now.** They judge that figure-level units and the changes must be in the instrument before the learned signs can be judged, and I agree.
+- **A first sign that it may go (research vectors, 02:36, an exploration at their own prices, not yet the instrument):** with a unit met again under one note changed, and nothing told, their songs 1, 2, 4, 5 and 6 all come right. To be shown at the page's exact prices in step 3, not assumed.
 
 ## 8. The six routes
 | Route | What the page says | Claimed the same? |
@@ -446,3 +449,26 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 - The lag is counted at the unit's own level. The forecast is in lines, and holds through figures only if the figures in a line are even.
 - Z cancels in the gain, so their band stands. Paid in all, Learned and the second hearing do carry Z, and they forecast nothing for those.
 - The second hearing follows the first directly. Learned then depends on the song's length under that object, with no forecast.
+
+### P1's pair of forms (judging research, 27 Dec 02:23)
+O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last k and makes the start new. What is read is Δ_k = gain(O_k) − gain(E_k), for k = 3 and 4.
+
+**Their question: at C_hold 17, with line ends marked, is a seven-note pool line held whole or as figures, and where is the cut?**
+- **As figures, two of them, under one line.** At 3.81 bits a new note a figure of five new notes is 19 bits and cannot be held open, so the pieces are 3 and 4 notes.
+- **The page does not say which way round.** 3 | 4 and 4 | 3 cost the same. Only the notes can part them (a long note inside the line, the beat, or what came before).
+- **So the forecast is a formula in what the beginning holds,** as judging research asks. Let w₃₄ and w₄₃ be the chances, read after the beginning alone, that the pool line is held 3 | 4 and 4 | 3.
+
+| | Forecast | Where it comes from |
+|---|---|---|
+| **Δ₃** | **(w₃₄ − w₄₃) × (1.8 to 2.8) bits** | held 3 \| 4, O₃ is the first figure as it was, and E₃ is the second figure with one note changed (sections 1 and 7) |
+| **Δ₄** | **−(w₃₄ − w₄₃) × (3.3 to 4.3) bits** | held 3 \| 4, E₄ is the second figure as it was (four notes), and O₄ is only the first (three). The difference is one note's price |
+| **Either, where the line is held whole** | **0, within 1 bit** | both forms are then new lines: more than one note is changed, and a change must keep more than it changes |
+
+- **Counted at the page's prices** on a made-up seven-note line: held 3 | 4, Δ₃ = +2.04 and Δ₄ = −3.94; held 4 | 3, −2.09 and +3.90.
+- **N and the count cancel,** as in the rest of P1.
+- **Where the pair parts the page from the pointer.** The pointer forecasts Δ well above zero whatever is held. The page forecasts Δ₄ **below** zero where the line is held 3 | 4, and Δ₃ below zero where it is held 4 | 3. Those rows part the two by more than a bit. Where w₃₄ and w₄₃ are near equal the page forecasts about nothing, and where the line is held whole it forecasts nothing at all.
+
+**A thing the plan for step 3 left out, said plainly.** The instrument as planned (the readings, the alphabets, the changes, the nest) has **no limit in it:** no C_hold and no c. Without the bound, a fresh seven-note line with nothing inside it to cut on is held whole (my nest count gives an inner cut a chance of 0.15 to 0.26), and the pair reads the third row above.
+- **So whether the limit is in the instrument decides this forecast,** and my row "where the build does not mark line ends".
+- **The page claims one limit. An instrument without it does not read the page.** I would put the present's bound in, as a switch that is off for the decimal checks and on for every reading.
+- **Two things must then be fixed before the build, and neither is mine to fix:** the value of C_hold (test songs'; 17 is arithmetic of order), and how the bound acts on a reading. My proposal for the second is the crude form of section 9's last table: a reading is not held if a unit new to the listener costs more than C_hold while it is open.
