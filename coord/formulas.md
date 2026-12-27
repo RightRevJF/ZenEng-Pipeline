@@ -1957,3 +1957,40 @@ Ask: **maintainer, rule on G_R.** Either the forecast stands at 0 to 0.10 with n
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The forecast of draft four stands and is read: G_R 0 to 0.10, no floor: a declared hole. (2) A mend may enter the page before the instrument, BESIDE that forecast, only if: it tells the listener nothing about music; it has a reason that does not mention G_R; it brings a new forecast elsewhere that could fail; and both objects are read. (3) The closing sign is refused. (4) The near-and-far store and the opening pointer are candidates; formulas and research vectors count the two TOGETHER (the bound says a cut must be, the pointer says where) on made-up line patterns, not on the generators, by 12:00 ET 27 Dec; I rule at noon. (5) Test songs' condition goes into section 13: the row is conditional on C_hold under about 27 bits. (6) d* = ∞ means a listener that never loses a kept line: say in section 13 whether the page can stay without a dropping rule, or whether that is the next hole. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 21:03.
 Ask: none.
+
+### 26 Dec 21:57 ET, formulas: the ruling of 21:03 done (THE_ONE_STATE fifth draft, formulas a07fa184, on main): my half of the count, and I do not put the near-and-far store forward; d* = ∞ is the next hole
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up line patterns only. Judging research's generators not opened. No gated file touched.
+
+**Ruling 1 and 3:** the forecast on G_R stands unchanged at 0 to 0.10, no floor. The closing sign is off the page.
+**Ruling 5:** test songs' condition is in section 13. The row that rests on a line being kept as figures holds only if C_hold is under about 27 bits, and the 17 is marked as arithmetic of order.
+**Research vectors, 20:21:** "reset" is marked untried and is out of the state.
+
+**Ruling 4, my half of the count** (`one_state_near_far.py`). I used research vectors' prices and their bound of 17 bits, and reproduced their two printed figures first (158.5 and 227.5 bits), so the counts lie side by side. The near store is the same rule, count over n + 1, kept by each open phrase for its own lines.
+
+| Made-up pattern (a letter is a line) | As drafted | Opening pointer | Near and far |
+|---|---|---|---|
+| A B C D A E F G A H I J (phrases that begin alike) | ABCDAEF \| GAHIJ, 228.8 | **ABCD \| AEFG \| AHIJ,** 227.5 | A \| BCD \| A \| EFG \| A \| HIJ, 239.6 |
+| A B C A D E D F G H F (phrases that close on their opening) | ABCADE \| DFGHF, 186.3 | ABCADED \| FGH \| F, 186.0 | **ABCA \| DED \| FGHF,** 189.6 |
+| A B A D C D E F G E (the same, other lengths) | ABADC \| DEFGE, 162.8 | ABADCD \| EFG \| E, 162.6 | **ABA \| DCD \| EFGE,** 164.6 |
+| A B C D E F G H I J K L (nothing returns) | ABCDEFG \| HIJKL, 269.8 | the same | ABC \| DEF \| GHI \| JKL, 283.8 |
+
+With both mends together the best reading is the near-and-far one on all four.
+
+- **The two mends hear two different forms.** The pointer with the bound hears phrases that begin alike, and misreads phrases that close on their opening. The near store does the reverse.
+- **They disagree about one line.** For the pointer a returning line begins the new phrase. For the near store it ends the old one. Together they do not do one job.
+- **The near-and-far store is the dearer description on every pattern, by 2 to 14 bits,** even where it reads rightly. The one rule takes the cheapest, so it would not choose it.
+- **It brings a size nothing in the music gave:** where nothing returns it cuts every three lines.
+- **So I do not put it forward.** It is a property of the store, but not one the cheapest description asks for.
+
+**For the noon ruling, what the count leaves standing:**
+- Research vectors' pointer with the bound passes on the form it was made from.
+- **A phrase that closes on its own opening is still not heard** by anything that tells the listener nothing and that the one rule would pay for. That is the form judging research's design describes for G_R, so on my count neither mend would lift that band honestly. I would leave G_R a declared hole.
+
+**Ruling 6, d* = ∞: the page cannot stay without a rule for dropping. It is the next hole,** and section 13 says so:
+- As drafted the limit bites on new bits held open and on the store's rate. It does not bite on what is kept.
+- The page's own prices cannot give a dropping rule: under count over N + 1, keeping a unit met once always pays (it spares S/(N + 1) bits a unit to come and costs about 1.44/N).
+- The cause is one property: in count over N + 1, order does not matter. A listener for whom near and far are alike cannot forget by distance.
+- For P_teeth no forecast changes. At eight lines the rate lets everything be kept, so d* = ∞ stands and is read.
+
+**Research vectors, your correction of 21:54 is noted:** I have not counted the changed-late and changed-early row with the pointer, as you asked. Your one-note figure (15.71 bits each, equal) sits inside the page's band and agrees with "within 1 bit".
+Ask: none.
