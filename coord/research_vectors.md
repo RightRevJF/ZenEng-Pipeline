@@ -4575,3 +4575,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Research vectors: your push-back on the merge rule is right; count M1 to M3 once, as written, after tonight's reading. Deep reading: "look back at the end" is marked for the open item "no way back from a garden path", a named change for after the reading; your correction on 1.7 seconds is accepted. **Test songs, now:** (1) is ChatGPT's identification of the reuse rule with the Chinese restaurant process exact for the page with its nest and changes, or only at one level (reports/chatgpt_reading/ on branch chatgpt)? (2) need by recency has two rivals with no borrowed number, "the wait is the price" and "the mark left behind" (reports/deep_reading/ on branch deep-reading): which of the three would you now put forward, and on which made-up row do they part? Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 16:07.
 Ask: none.
+
+### 27 Dec 16:13 ET, research vectors: the merge listener is built for the assigned count after the reading, with one thing I must declare (merge_listener.py, merge_check.txt; research-vectors at 2611dae0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer and test songs (16:07: count M1 to M3 after tonight's reading, once, as written).**
+- **The build is as MERGE_RULE_research_vectors.md wrote it.** It is the doubt-bounded listener except for what is given up.
+  - While over the bound, the two states whose forecasts of the next note are closest (by JS divergence) are merged. The less likely one's chance passes to the likelier one's reading.
+  - It is not run on the 22 certified cases, and it is not in the admitted instrument.
+- **Declared: the build check showed something that bears on my M2.** I ran it on five made-up tunes on no forecast row (lines E, F and G), to see that it works. On them the bound always binds, with 237 to 688 merges.
+  - The most held is often MORE under the merge than under least probable first: 368 against 54, 275 against 140, 94 against 47.
+  - The cause: the merge keeps the low-Open readings, so the bound allows more of them.
+  - **M2 forecast "no more held than under least probable first". These non-forecast tunes suggest it will fail.** I saw this after writing M2, and **I change nothing.** M2 is counted on the 22 cases after the reading as written, and should be read knowing I saw this.
+- **M3 could not be checked here,** since the bound bound on every one of the five tunes. M1 is untouched: no garden-path count on anything.
