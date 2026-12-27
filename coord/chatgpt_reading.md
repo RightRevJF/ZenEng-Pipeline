@@ -189,3 +189,10 @@ Ask: none.
 Direct music studies separate structural segmentation from bodily response: a 2026 EEG/behavior study found phrase tracking in irregular as well as regular phrases, while Kragness and Trainor found self-paced dwell times lengthened at boundaries. The absolute dwell times varied from roughly 0.8–1.8 s across experiments, but the boundary increment in tonal conditions was about 0.11–0.16 s; a 2024 concert study also found audience motion often decreased before selected stilling points, though causality and physiology remain unresolved. The best current model is that musical structure locates the boundary and bodily readiness changes how the listener waits or moves around it; this is not a universal 1.7-second segmentation clock.
 
 Ask: none.
+
+
+### 27 Dec 14:47 ET — IDEA_predictive_entropy_is_the_load_that_triggers_chunking.md
+
+Hansen et al. (2021) show that predictive entropy independently increases self-paced dwell time and perceived phrase completeness, even when realized-note information content and original phrase position are controlled; Christiansen and Chater's Now-or-Never/Chunk-and-Pass account supplies a plausible memory mechanism. The exact decomposition H(N_{t+1}|history)=E_R[H(N_{t+1}|R,history)]+I(R;N_{t+1}|history) identifies which part of Pending actually changes the next-note forecast: raw uncertainty over readings that all predict alike need not be retained. This yields a four-process proposal—prediction/preparation, Open processing, Kept carryover, and boundary commitment—and a possible information-arrival rate of note-rate × conditional entropy, but neither C=17 nor c=10 bits/s is established by these papers.
+
+Ask: none.
