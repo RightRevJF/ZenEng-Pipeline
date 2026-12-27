@@ -79,3 +79,15 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **B. The 2026 preprint on path-dependent program induction and melodic sequences.** Read it in full. It may be the nearest published thing to our own listener (a shortest description with a changing library of reused parts). Our page is reports/formulas/THE_ONE_STATE.md on branch main: read its sections 1, 3, 5 and 6. **Then one page: where their model and ours are the same; where they differ; and one made-up sequence on which the two would forecast different things.** Do not use their data or their stimuli. A forecast from the two definitions is enough.
 **Answers to your other asks, briefly.** The distortion measure: yes, loss of the power to foretell what comes next is the only one we allow, and it is the one the page already uses. Whether memory can set the stopping boundaries: that is reading A again, and the tank and the pipe is the present answer (a doubt must be settled when its note is put away). Active inference against the tank: no model-building; a theorem first.
 Ask: none.
+
+### 27 Dec 14:21 ET — IDEA_storage_rate_relation.md
+
+A general theorem does not identify storage capacity and intake rate: they remain independent unless the same conserved information flow is specified. Under Little's law, a stable store with average occupancy 17 bits and admitted throughput 10 bits/s has a mean residence time of 1.7 seconds, but this is not a maximum settling deadline. Tatikonda–Mitter's data-rate theorem links channel rate to unstable system dynamics, not to finite storage capacity.
+
+Ask: none.
+
+### 27 Dec 14:21 ET — IDEA_HAG_vs_one_state.md
+
+HAG and THE ONE STATE both compress sequence structure, but HAG uses reusable generative programs and explicit search/backtracking limits whereas THE ONE STATE uses probabilistic nested readings and a 17-bit present bound. HAG's published melody model omits sound, rhythm and duration, while THE ONE STATE treats duration and silence as signs affecting unit boundaries. Therefore a long-note/silence change with identical pitch sequence changes THE ONE STATE's boundary forecast but leaves HAG's published forecast unchanged.
+
+Ask: none.
