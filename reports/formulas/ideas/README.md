@@ -133,3 +133,7 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `../PROPOSAL_doubt_bounded.md` (27 Dec, the one proposal for the fifth named object): the tank holds the dearest Open, log2 N and what is cut but not yet put away, at most 17 bits; the pipe stores at 10 bits a second; a full tank gives up the least probable reading; an end is heard when the tank runs dry. The pipe is a switch, so that log2 N alone is read beside it. R4 and half of R3 failed and are recorded.
 
 `one_state_alive.py` (27 Dec): deep reading's count alive(t), the lines heard so far that are still to come back, beside the page's Foretold, on deep reading's own made-up orders with each letter a made-up line of four notes. Foretold is 12 to 17 bits for each line still to come back, in any order, and nothing or less where none is: the same count in bits.
+
+`one_state_order.py` (27 Dec): where the order of hearing enters the page's price. At one level, as it was, it does not. With the changes it does, because only the first form heard is kept: a plain form then two changed forms costs 39.4 bits, a changed form first 51.5.
+
+`one_state_lengths.py` (27 Dec): the reference count for a note's length as part of a unit, under three rules (the page as drafted, lengths inside the unit, and a unit met by its pitches, its lengths or both). Lengths inside the unit make the same pitches in another rhythm a stranger.
