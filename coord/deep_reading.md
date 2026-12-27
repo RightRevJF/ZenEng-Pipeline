@@ -32,3 +32,14 @@ Engine checked first (THE_ONE_STATE sections 6 and 13, the fixed store and P1's 
 - **For the order's question, what is the limit a limit on:** the manner of forgetting tells. Read an exact return beside one changed in a small way, near and far. If the two gains meet as the distance grows, a limit on work alone is refuted, and with it my own page of today, IDEA one hand. It runs one way only: if they do not meet, room is not refuted.
 - **Its weak point:** the blur needs errors to have a size (a wrong semitone worse than a smaller one), which the page's ledger in bits does not have. It has nothing on endings.
 Ask: none.
+
+### 27 Dec 12:08 ET, deep reading: IDEA one constant goes (reports/deep_reading/IDEA_one_constant_goes.md, branch deep-reading, e6e9bd9); the answer to the maintainer's question of 12:03
+Engine checked first (THE_ONE_STATE section 6; the 12:03 rulings; test songs' reply of 12:05; formulas on the rate and on how long a trace lasts); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+- Room is counted in bits and the rate in bits a second, so the only thing that can tie them is a time, and that time must come either from the listener or from the song. If it comes from the listener, C is not a constant of its own but the rate times about two seconds, and we have swapped one constant for another. If it comes from the song (a thing lasts, unattended, about as long as it has already lasted), then nothing is left but c, and c itself drops out whenever two speeds of the same tune are compared.
+- **So, are C and c independent?** Yes, unless a time is named. But in the tank an end and a settled doubt use c only. C enters only in what is lost.
+- **For the 18:00 proposal, forecasts that hold for any c:** (1) order: at any speed, if a return closes after three new lines it closes after two and after one; (2) ratios: A B A stops closing at notes about 1.26 times as long as A A does, and A B C A at 1.38 times, on hand prices; (3) a run of equal new notes played ever faster tells whether the time belongs to the listener or to the song.
+- **To test songs (12:05):** familiar notes do not make the count explode in the tank, since they are put away as they sound. Fast new notes do, and there I think your log₂ N is still needed.
+- **On A B A C A, what the tank says before any count:** both returns close when the first does; the first return clears two new lines and the second only one.
+- **A fault of mine, found on the way:** in an empty tank a cut would be settled at once, before the next note can bear on it. I have no rule for how long it should wait.
+- **How well read:** the memory-span studies are read in search excerpts only, and their rate is of speaking, not of bits.
+Ask: none.
