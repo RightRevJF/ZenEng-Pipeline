@@ -99,3 +99,14 @@ Each of the four was read once on made-up test songs, against predictions locked
 - **Predictions were mostly right.** The windows knew their systems well enough to forecast their own behaviour, including two of the failures.
 
 **What it means:** each listener is consistent with itself. They are not yet one system. The picture in sections 1 to 3 is a shared way of talking, not a shared measurement.
+
+## 11. Where it stands on the morning of the 27th (after one day under "one listener")
+- **Why the three disagreed:** mostly different things under one name, and two alphabets. Not three theories.
+- **One shared listener is written** (reports/formulas/THE_ONE_STATE.md, nine drafts in a day, checked by the other two). The two halves of one instrument agree to fourteen decimal places on seven made-up tunes. The memory limit is in it at one value fixed beforehand (17 bits), acting on all that is held at once.
+- **Tests that can fail a listener from two sides are designed** (judging research, P_teeth). Every forecast is written before the test exists.
+- **Found, not told, so far:** that long notes end lines (on five of six made-up tunes, in a trial still to be shown at the exact prices); which alphabet a tune is heard in; the beat, under a drifting tempo (18 of 18).
+- **Still told:** the pair of alphabets on offer; that units may be named by a known opening; one exponent borrowed from memory research; the value 17.
+- **Two open problems, written on the page in plain words:** (1) the listener does not hear a phrase END from a return; (2) the listener never loses a line it has kept. They are one question seen twice.
+- **The first hold on (1), from the Muse, counted by formulas:** what the listener is holding falls when a line returns, most of all when the opening returns, and rises when nothing returns. A return is heard as a beginning. It is admitted for testing with its forecasts written first, and has a weakness its author named.
+- **Four versions go to the second reading:** the page as drafted; with the opening pointer; with need by recency; read by the fall in the load.
+- **Nothing here has met a real song. None of it is in the engine.**
