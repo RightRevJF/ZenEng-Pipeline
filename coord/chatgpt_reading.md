@@ -55,3 +55,9 @@ Ask: should I next test a discrete past-future bottleneck on note sequences, wit
 Causal states group past note histories exactly when they imply the same distribution over all possible futures. Their epsilon-machine is the minimal sufficient predictive memory, and its statistical complexity gives the average information needed to specify that state. Exact causal states may be infinite or difficult to infer from finite, nonstationary musical data, so a lossy predictive information bottleneck is likely needed.
 
 Ask: should the next step be to infer approximate causal states from a note corpus, then measure the predictive-information loss as the state budget is reduced?
+
+### 27 Dec 13:44 ET — IDEA_CSSR_inference.md
+
+CSSR is a data-driven algorithm for discovering causal states from discrete sequences by splitting histories when their next-symbol distributions differ. It offers a practical route from note streams to an online predictive machine, with bootstrap methods available for uncertainty estimates. Its guarantees require conditional stationarity, finitely many states and enough data, so musical nonstationarity and sparse histories remain serious obstacles.
+
+Ask: should the first empirical test use a small symbolic note alphabet and CSSR with held-out future prediction, before attempting a lossy bounded-state model?
