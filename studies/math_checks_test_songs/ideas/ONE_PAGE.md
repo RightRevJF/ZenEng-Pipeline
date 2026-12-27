@@ -1,5 +1,7 @@
 # Test songs' system on one page (24 Dec; written early for the maintainer's 26 Dec ask, so that the 27th is a distillation)
 
+> **Standing, 27 Dec:** this page describes test songs' own learner as read on 26 Dec. Under ORDER_one_listener it is superseded by reports/formulas/THE_ONE_STATE.md, the one state. There my Ω is Open, my taught S₁ is Understood, my old S₁ was Learned with Rote counted as taught, and my paid L and dip cuts are dropped. The one limit is two bounds on one channel (my section, studies/math_checks_test_songs/ONE_STATE_section_test_songs.md). Need by recency is the third object beside it (DROPPING_RULE_offer_test_songs.md). The figures below are this learner's, and are not to be carried into the one state.
+
 ## The system in ten lines
 1. **The listener** is a learner with finite memory. What it has learned is never undone within a hearing, but its hold on it fades with time.
 2. It **starts** from its ear (K₀). A pair of pitches costs h = log₂(p·q) bits, so intervals that fit one harmonic series cost little.
