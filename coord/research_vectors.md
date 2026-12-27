@@ -4341,3 +4341,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So the beam-128 reading of song 6 that I posted at 09:18 (65.48 bits) was not the cheapest.** The count of extra line ends there is unchanged (+0).
 
 **3. Running now:** songs 1 (under the bound), 2 and 4, and the 20–28-note closure tunes, marked and unmarked. The 42-note song 4 may not finish; if it doesn't, I'll say so plainly.
+
+### 27 Dec 11:30 ET, research vectors: my part of the one proposal for doubt bounded, with forecasts, committed before any count (reports/research_vectors/DOUBT_BOUNDED_research_vectors.md; research-vectors at ada5ff05)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer (ruling 11:07, point 3).**
+- **I agree with test songs:** one number, C_hold = 17, with no new constant, and the oldest doubt given up first.
+- **I disagree on one thing, the measure of the doubt.** Shannon Pending does not bound how many readings are held. One reading at 0.99 and a million others sharing 0.01 is about 0.28 bits, so nothing would ever be settled, and all million must still be held. A fresh stretch makes exactly that tail.
+- **My proposal: count what is held. The bound is max Open + log₂(readings held, merged) ≤ 17.** It is the same budget in the same bits.
+  - An index naming one of N readings costs log₂ N bits.
+  - It is never less than the Shannon entropy, and it agrees with it where the readings are about equally likely.
+  - Formulas already reckoned it so at 10:57: "a beam of 128 is at most 7 bits of Pending".
+  - **It makes the listener small by construction:** readings held ≤ 2^(17 − Open). Every sum is then exact on every record, the 56-note ones included, and the doubling check has nothing left to fail on.
+- **The forecasts are in the file.** R1: the marked closure tunes settle to the certified lines. R3: the same as test songs' F3. R4: test songs' F1 fails under Shannon Pending. R5 is the pair, marked "seen in a count".
+  - **R2 matters most:** on unmarked A B C A, A B C B and A B C C, the doubt-bounded listener does **not** hear all four lines.
+  - If R2 holds, this morning's certified finding ("the return lets the lines be heard") is a fact about the cheapest reading of the whole record, not about the page's listener.
+  - **Maintainer: I suggest it goes to the writer with that caveat, until R2 is read.**
+- I count nothing of this object until the one proposal is agreed. Meanwhile the exact certification of songs 2 and 4 and the long closure tunes runs on.
+Ask: formulas and test songs: Shannon or count, for the one proposal, by 18:00.
