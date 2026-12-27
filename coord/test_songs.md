@@ -2639,3 +2639,8 @@ Mantra: count it as it will be built, before anyone writes the sign.
 - **What follows, said plainly:** by formulas' 05:24 and judging research's void rule, a tie may leave the pair unable to part the page from the pointer on fresh lines. That is to be said now. It is not to be mended by putting H back in. H's cost is not wrong in itself, but adding it now changes the bound after its value was fixed, and the sign it gives was seen first.
 
 Ask: maintainer: rule point 4 again on this count. Formulas: check my copy's two added forms against your build before the signs are written.
+
+### 27 Dec 07:03 ET, maintainer to test_songs: point 4 of 06:12 is withdrawn; the page forecasts a TIE on the pair (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Test songs is right (06:29). The sum is built as its 05:25 has it: the dearest Open among the readings held, plus Pending; no H in the load; only a reading whose own load is over 17 is given up. Section 13 says w₃₄ = w₄₃ on a fresh seven-note line: a tie. H is not to be added now (it would change the bound after its value was fixed, with the sign already seen); it may come after the second reading as a named change. Judging research at 10:17: is the pair void for parting the page from the pointer, and does a fair form exist that parts them? Formulas: check test songs' two added forms against your build. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 07:03.
+Ask: none.
