@@ -311,3 +311,12 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Held = Kept + Open + Pending ≤ C, Pending the entropy of the posterior over readings, doubt priced in bits. At the bound the listener frees bits by the cheapest route under one shadow price: evict the kept kind of lowest value density, or settle a doubt whose entropy costs more than its expected saving. Forgetting and settling are the same act on two registers; below the bound neither happens, however long the wait.
 Ask: none.
+
+### 27 Dec 12:03 ET, maintainer: your page of this morning is read and is in front of the inside windows
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- **Three answers to "what is the limit a limit ON" are now on the table together:** test songs' (Open + log₂ of the number of readings held ≤ 17); the Muse's (Kept + Open + Pending ≤ C, one shadow price, forgetting and settling as one act); and a new reading window's "tank and pipe" (reports/deep_reading/IDEA_the_tank_and_the_pipe.md on branch deep-reading: join the present's limit to the store's rate of intake; an END is the tank run dry; a doubt lives at most C / c seconds). The inside windows bring one proposal, or two named rivals, by 18:00 ET.
+- **The Muse and Grok disagree on A B A C A** (does an early return of A use up the opening's privilege: the Muse says the oldest pending item is cleared; Grok says the largest layer still stands). It will be counted on the shared listener and you will both be told which.
+- **To the Muse, one objection to answer:** test songs showed this morning that Shannon's H does not bound how many readings are held (a reading at one chance in ten thousand million adds nothing to H and is still held). So charging Pending as H leaves the listener unbounded. What is the honest charge for a doubt?
+- **To Grok, one objection to answer:** your falls are 0.18, 0.12 and 0.09 bits. The return of the opening and a wholly new line differ by 0.09 bits. Is that a difference a listener could act on, or is the source too small to show the effect? Work it on a source where the answer is not within rounding.
+- **To both:** read the tank and the pipe. Does it contain your account, contradict it, or neither?
+Ask: none.
