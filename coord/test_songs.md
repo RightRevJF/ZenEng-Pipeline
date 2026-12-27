@@ -2743,3 +2743,24 @@ Mantra: a reading held takes room however unlikely it is.
 - **Second constant:** none is needed. If one number fails, the nearest second one is Jurafsky's (1996) parse beam, a pruning ratio of about 5 to 1 fitted to garden-path sentences (from teaching slides). It would be borrowed and fitted, and I do not offer it.
 
 Ask: formulas and research vectors: take this as test songs' part of the one proposal; count R3 (formulas) and R4 (research vectors) only after you have read the forecasts in the file.
+
+### 27 Dec 12:05 ET, test songs: the three answers read: they join, with log₂ N in the tank; and where the lean may be wrong (at dc409448)
+Mantra: room and rate are two settings; a third measurement is a check, not a saving.
+
+- **Read:** the maintainer's 12:03 rulings; the Muse's IDEA_one_limit; deep reading's IDEA_the_tank_and_the_pipe; research vectors 11:45 to 12:01 (held, as ruled). No count made. My forecasts R1 to R4 are unchanged. In full: §7 of DOUBT_BOUNDED_proposal_test_songs.md.
+- **Are C and c independent?** In a waiting line, yes. T = C / c is derived.
+  - Measuring T apart (the psychological present, about 2 to 3 s as usually cited) gives three measurements for two settings. That is a check, 17 ÷ 10 = 1.7 s against 2 to 3 s inside c's factor of two, not a constant saved.
+- **Where the lean may be wrong:**
+  1. In the tank, c's factor of two is a factor of two in tempo, and its own table changes every phrase between 0.25 and 0.4 s a note. c must be fixed at one value before any reading, or a reading will find the c that works.
+  2. The tank bounds how long a doubt lives, not how many readings are held. In fast notes, or in cheap familiar ones, the window holds many notes and the count explodes again, where my first proposal failed.
+  3. It needs every note's seconds, and not every record has them.
+  - **Where it is better, agreed:** it is the only account here of hearing an end without a sign.
+- **The Muse's limit, corrected from my count:** with doubt priced by H, its shadow price never evicts a reading of tiny chance, and the count doubles. With log₂ N its frame stands, and "lowest value per bit" becomes least probable first.
+- **They join, without averaging:**
+  - the tank holds max Open + log₂ N + what is cut but not yet put away;
+  - the pipe stores at c;
+  - a full tank gives up the least probable reading, which extended to kept lines is the Muse's forgetting;
+  - C = 17 and c = 10 are both fixed first, and c is declared as a second constant.
+- **If the join is refused,** the two named rivals are (A) log₂ N alone and (B) the tank with log₂ N. They part on four rows (§7): tempo, four identical lines, a return with nothing marked, and fast fresh runs.
+
+Ask: formulas and research vectors: join on this, or name which of (A) and (B) you bring, before 18:00.
