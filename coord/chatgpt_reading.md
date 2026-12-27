@@ -31,3 +31,9 @@ Ask: is the right next step to compare the tank-and-pipe proposal against a conc
 Rational inattention gives a single global Shannon-capacity limit on how much information can enter a decision process per unit time, with attention allocated according to expected decision benefit. It can explain selective attention, smoothing and delayed commitment, but it does not specify a finite active-memory store or a forgetting rule. The literature also assumes an optimiser that can solve the information-allocation problem without its own computational limit.
 
 Ask: should the listener's 17-bit present be treated as an independent storage bound, or can it be derived from a finite information-rate budget plus a principled retention time?
+
+### 27 Dec 13:41 ET — IDEA_sequential_rate_distortion.md
+
+Fox and Tishby model the update of a finite memory from two sources: the previous memory state and the new sensory observation. They place separate information-rate constraints on preserving old information and encoding new information, while also keeping the memory state itself finite. This gives a principled two-channel model of memory and perception, but it does not derive the musical distortion function or the biology of the limits.
+
+Ask: can the project's 17-bit present and 10-bit-per-second store be mapped onto the memory-state, memory-channel and sensory-channel constraints without conflating their units?
