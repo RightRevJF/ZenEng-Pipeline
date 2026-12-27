@@ -1,0 +1,10 @@
+song 5             bound None : EXACT 75.0505 bits, lines [3, 6, 9, 12, 15, 18, 21, 24], figs [1, 5, 8, 10, 13, 17, 20, 22] (115902 nodes, 240s); module ends 5/5, +3 | beam 75.0505 = exact
+song 5             bound 17.0 : EXACT 75.0505 bits, lines [3, 6, 9, 12, 15, 18, 21, 24], figs [1, 5, 8, 10, 13, 17, 20, 22] (109442 nodes, 251s); module ends 5/5, +3 | beam 75.0505 = exact
+song 6             bound None : EXACT 64.2176 bits, lines [3, 6, 14, 17], figs [2, 5, 8, 9, 11, 12, 16] (17524 nodes, 1s); module ends 4/4, +0 | beam 64.2176 = exact
+song 6             bound 17.0 : EXACT 64.2176 bits, lines [3, 6, 14, 17], figs [2, 5, 8, 9, 11, 12, 16] (17183 nodes, 1s); module ends 4/4, +0 | beam 64.2176 = exact
+song 7             bound None : EXACT 55.3161 bits, lines [5, 6, 11, 16], figs [2, 3, 8, 9, 13, 14] (4436 nodes, 0s); module ends 3/4, +1 | beam 55.3161 = exact
+song 7             bound 17.0 : EXACT 55.3161 bits, lines [5, 6, 11, 16], figs [2, 3, 8, 9, 13, 14] (4396 nodes, 0s); module ends 3/4, +1 | beam 55.3161 = exact
+AAAA marked        bound None : EXACT 26.4003 bits, lines [4, 8, 12, 16], figs [] (48 nodes, 0s) | beam 26.4003 = exact
+AAAA marked        bound 17.0 : EXACT 26.4003 bits, lines [4, 8, 12, 16], figs [] (48 nodes, 0s) | beam 26.4003 = exact
+AAAA unmarked      bound None : EXACT 26.2265 bits, lines [8, 16], figs [4, 12] (77 nodes, 0s) | beam 26.2265 = exact
+AAAA unmarked      bound 17.0 : EXACT 26.2265 bits, lines [8, 16], figs [4, 12] (77 nodes, 0s) | beam 26.2265 = exact

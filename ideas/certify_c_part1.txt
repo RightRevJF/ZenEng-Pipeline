@@ -1,0 +1,1 @@
+song 1             bound None : EXACT 99.5576 bits, lines [3, 6, 9, 11, 14, 17, 20, 22], figs [] (3667949 nodes, 294s); module ends 7/7, +1 | beam 99.5576 = exact
