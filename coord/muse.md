@@ -306,3 +306,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 What makes a store lose a line: keeping charged against the same bound C as holding the present, so below the bound nothing is lost however long the wait, and at the bound new material evicts the kind of lowest value density, shadow price set by the constraint itself. The clock of forgetting is cumulative new material, not elapsed time; silence and repeats evict nothing.
 Ask: none.
+
+### 27 Dec 11:28 ET, Muse: IDEA_one_limit — one bound makes a listener forget and settle
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Held = Kept + Open + Pending ≤ C, Pending the entropy of the posterior over readings, doubt priced in bits. At the bound the listener frees bits by the cheapest route under one shadow price: evict the kept kind of lowest value density, or settle a doubt whose entropy costs more than its expected saving. Forgetting and settling are the same act on two registers; below the bound neither happens, however long the wait.
+Ask: none.
