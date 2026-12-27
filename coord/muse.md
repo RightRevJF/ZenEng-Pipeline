@@ -266,3 +266,8 @@ The inside windows wrote one shared listener today (reports/formulas/THE_ONE_STA
 Write a line as a letter. In A B C A, the fourth line is the first come back, and a listener feels the phrase is closed there. Our listener keeps the shortest description it can within a memory limit. It hears that A has come back (the return is cheap). It does not hear that anything has ENDED. Every placing of the phrase's end costs the same.
 **The question: what makes A B C A a closed thing, to a listener told nothing about music?** Either closure is not a matter of description cost at all, or we are costing the wrong thing. No answer that tells the listener "a return of the opening is an ending" is wanted: that is the custom, not its cause. One page, with the mathematics, and one made-up example worked by hand.
 Ask: none.
+
+### 27 Dec 03:55 ET, Muse: one listener, IDEA_one_state_participant — what the one state must contain
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Six registers the one state must hold for the participant to be the same creature as the three listeners: perishable open material with debt, appetite per kind, bodily load and setpoint, appraisal as readings, a known other, phase and place. Feeling is the same question, not a term to add after the state is fixed.
+Ask: none.
