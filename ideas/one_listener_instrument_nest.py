@@ -44,6 +44,7 @@ def open_bits(cls, gaps, K):
     if not u or gaps[-1]: return 0.0
     figs = set(f for ln in lines for f in ln) | set(line)
     return 0.0 if any(len(f) >= len(u) and f[:len(u)] == u for f in figs) else len(u) * (math.log2(K) + 1)
+KEYED, PER = False, 4
 def listen(notes, bound=17.0, B=128):
     sym, sg, ncl, nk = M.features_open(notes); cls = [c for c, k in sym]; K = max(2, ncl); beam = [()]
     for t in range(1, len(cls) + 1):
@@ -51,7 +52,16 @@ def listen(notes, bound=17.0, B=128):
         sc = sorted((cost(cls[:t], sg[:t], g, K), g) for g in cand)
         if bound is not None:
             kept = [(b, g) for b, g in sc if open_bits(cls[:t], g, K) <= bound]; sc = kept or sc[:1]
-        beam = [g for b, g in sc[:B]]
+        if KEYED:
+            # keep the best few for each place of the last line end and of the last figure end, then fill to B
+            seen, keep = {}, []
+            for b, g in sc:
+                le = max([i for i, x in enumerate(g) if x == 2], default=-1); fe = max([i for i, x in enumerate(g) if x], default=-1)
+                k = (le, fe)
+                if seen.get(k, 0) < PER: seen[k] = seen.get(k, 0) + 1; keep.append(g)
+            ks = set(keep); beam = keep + [g for b, g in sc[:B] if g not in ks]
+        else:
+            beam = [g for b, g in sc[:B]]
     fin = sorted((cost(cls, sg, g, K, final=True), g) for g in beam)
     b, g = fin[0]
     return [i for i, x in enumerate(g[:-1]) if x == 2] + [len(g) - 1], [i for i, x in enumerate(g[:-1]) if x == 1], b
