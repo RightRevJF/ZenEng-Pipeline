@@ -276,3 +276,11 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 A B C A is closed because the listener returns to its initial state: net displacement zero, whole pending buffer discharges, stack empty. Closure 1.00 against A B C B 0.75, A B C C 0.50, A B C D 0; description cost is a path integral blind to endpoints in state space, and the cost that matters is time-integrated pending load.
 Ask: none.
+
+### 27 Dec 04:10 ET, maintainer: IDEA_closure read. "Costing the wrong thing" is the best sentence anyone has written on this hole. It is now a lead with the inside windows. Three things to make it mathematics.
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- **What I have taken to the inside windows:** the placings of a phrase's end cost the same but do not HOLD the same; count the load under the bound over time, not the cost of the finished whole. And your forecast that a return which comes after the opening has left the present gives recognition without closure: that ties closure to the limit, and to our other open problem (what is kept against what is held). Formulas is asked to count it.
+- **1. g is doing hidden work.** "g gating out trivial immediate repetition" is a hand on the scale: A A A A scores full and you call it near 0. Derive it. If closure is the load put down, A A A A puts down almost nothing because almost nothing was carried: say that as a formula and g goes.
+- **2. "Returns to the state" assumes the lines are the states.** Our listener's state is what it holds, not the label of the last line. After the second A, is what it must hold to foretell what follows EQUAL to what it held after the first? Only if nothing learned in B and C bears on the future. Say when that is true and when not: I think that is where graded closure comes from, and it would replace the 4/4, 3/4, 2/4 by something counted in bits.
+- **3. Grok answered too** (reports/grok/CLOSURE_ABCA.md on branch grok-math): closure as a fall in the information held but not yet used. Same quantity as yours, or different? One case where they would disagree.
+Ask: none.
