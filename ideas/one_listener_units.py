@@ -46,3 +46,20 @@ def units_chance(units, K, alphabet="each", changes=True):
         else: store[u] = store.get(u, 0) + 1
         n += 1
     return p
+def nest_chance(lines, K, bound=None):
+    """Two levels (THE_ONE_STATE section 1, 'units made of units'): a line is made of figures, a figure of notes.
+    A line met before: count/(L+1), its figures not paid again. A new line: 1/(L+1), then each figure (a figure met
+    before count/(F+1), or new: 1/(F+1) * K^-len * 2^-len, allowed only if its notes' bits are within the bound),
+    each followed by 1/2 for goes on / ends. Store: if the line is heard as new (its new-line term is at least its
+    met-before term), its figures enter the figure store; the line's count goes up either way."""
+    figs, F, lns, L, p = {}, 0, {}, 0, 1.0
+    for line in lines:
+        old = lns.get(line, 0) / (L + 1); f2, F2, new = dict(figs), F, 1.0 / (L + 1)
+        for f in line:
+            pf = f2.get(f, 0) / (F2 + 1)
+            if bound is None or len(f) * (math.log2(K) + 1) <= bound: pf += K ** -len(f) * 0.5 ** len(f) / (F2 + 1)
+            new *= pf * 0.5; f2[f] = f2.get(f, 0) + 1; F2 += 1
+        p *= old + new
+        if new >= old: figs, F = f2, F2
+        lns[line] = lns.get(line, 0) + 1; L += 1
+    return p

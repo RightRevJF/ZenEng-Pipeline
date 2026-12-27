@@ -1,0 +1,16 @@
+bound None: tune 0 1 0 1 0 1 0 1: formulas 7.434633 bits, pending 2.412396 | mine 7.434633, 2.412396; max diff over 19 figures 0.0e+00
+bound None: tune 0 1 2 3 0 1 2 3 1 3 0 2: formulas 26.786798 bits, pending 5.524016 | mine 26.786798, 5.524016; max diff over 27 figures 0.0e+00
+bound None: tune 0 1 2 0 3 2 1 3: formulas 22.251112 bits, pending 6.617473 | mine 22.251112, 6.617473; max diff over 19 figures 0.0e+00
+bound 9.0: tune 0 1 0 1 0 1 0 1: formulas 7.461800 bits, pending 2.303319 | mine 7.461800, 2.303319; max diff over 19 figures 0.0e+00
+bound 9.0: tune 0 1 2 3 0 1 2 3 1 3 0 2: formulas 30.306420 bits, pending 7.557608 | mine 30.306420, 7.557608; max diff over 27 figures 0.0e+00
+bound 9.0: tune 0 1 2 0 3 2 1 3: formulas 25.202617 bits, pending 8.008023 | mine 25.202617, 8.008023; max diff over 19 figures 0.0e+00
+WORST DIFFERENCE: 0.00e+00
+formulas' own printed tunes:
+  bound None: 0 1 2 3 0 1 2 3: formulas 12.488731, mine 12.488731; max diff over 19 figures 0.0e+00
+  bound None: 0 1 2 3 0 1 3 2: formulas 21.651473, mine 21.651473; max diff over 19 figures 0.0e+00
+  bound None: 0 1 0 1 2 0 1 0 1 2: formulas 14.085172, mine 14.085172; max diff over 23 figures 0.0e+00
+  bound None: 0 1 2 3 0 1 2 3 0 1 3: formulas 22.750491, mine 22.750491; max diff over 25 figures 0.0e+00
+  bound None: 0 2 1 3 2 0 3 1: formulas 22.247547, mine 22.247547; max diff over 19 figures 0.0e+00
+  bound 9.0: 0 1 2 3 0 1 2 3: formulas 13.865234, mine 13.865234; max diff over 19 figures 0.0e+00
+  bound 9.0: 0 2 1 3 2 0 3 1: formulas 25.146792, mine 25.146792; max diff over 19 figures 0.0e+00
+WORST DIFFERENCE on formulas' own tunes: 0.00e+00
