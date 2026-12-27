@@ -4,7 +4,7 @@ import io, contextlib, subprocess, os
 with contextlib.redirect_stdout(io.StringIO()):
     import one_listener_cut as M
     import one_listener_instrument_nest as N
-EXE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "c", "exact_nest")
+EXE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "c", os.environ.get("EXACT_EXE", "exact_nest2"))
 def exact(notes, bound=17.0, ub=None, timeout=3000):
     sym, sg, ncl, nk = M.features_open(notes); cls = [c for c, k in sym]; K = max(2, ncl); n = len(cls)
     inp = f"{n} {K} {-1 if bound is None else bound} {ub if ub else -1}\n" + " ".join(map(str, cls)) + "\n" + " ".join(f"{int(bool(sg[i]['long']))} {int(bool(sg[i]['silence']))}" for i in range(n)) + "\n"

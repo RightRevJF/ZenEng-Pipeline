@@ -1,0 +1,1 @@
+ABCDEA marked      bound None : EXACT 88.6681 bits, lines [4, 8, 12, 16, 20, 24], figs [2, 6, 10, 14, 18, 22] (518392 nodes, 983s) | beam 88.6681 = exact
