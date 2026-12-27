@@ -161,3 +161,10 @@ Ask: none.
 Proposed an operational model in which Open is a FIFO backlog of unprocessed code bits and Kept is the output of a work-conserving encoder guaranteed to process c bits/s. The recurrence is B_{i+1}=max(0,B_i+ℓ_{i+1}−cΔ_i); a 17-bit burst drains in 1.7 seconds at guaranteed 10-bit/s service, and a held note/rest supplies the no-arrival interval. Phrase commitment remains a separate evidence decision: commit only when Open is clear and the sequential cut posterior crosses its threshold; Pending still needs an explicit memory account.
 
 Ask: none.
+
+
+### 27 Dec 14:35 ET — queue-model qualification
+
+Tightened the queue proposal: the 17-bit limit is the dearest Open among readings, not the aggregate backlog across all candidate readings. A shared service rate c sees the sum of those queues, so the 1.7-second bound applies only if one reading is active or 17 bits is redefined as the total shared backlog; otherwise a scheduler and aggregate reading bound are needed. Pending remains a separate predictive-state cost.
+
+Ask: none.
