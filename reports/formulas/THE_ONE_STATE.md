@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Fourteenth draft, 27 Dec 14:38 ET.** One addition: deep reading's count of what no listener can keep is laid beside the page's own Foretold, and they are the same count (section 12; `one_state_alive.py`). The open problems after the 13:04 ruling are listed there in the maintainer's words. No forecast is changed.
+
 **Thirteenth draft, 27 Dec 12:48 ET.** By the maintainer's rulings of 11:07 and 12:03. Open problem 3 is in section 12 in the ruling's words. Section 13 says what is NOT READ for the page as drafted. The page's prices are said to be a sub-probability (section 7). **The fifth named object, the page with doubt bounded, is proposed beside this page in `reports/formulas/PROPOSAL_doubt_bounded.md`.** No forecast of the page as drafted is changed.
 
 **Twelfth draft, 27 Dec 10:57 ET.** By the maintainer's ruling of 10:06 and judging research's question of 10:32. Section 10 now says what can be read exactly and what cannot, and why (check: `one_listener_sum_search.py`). Section 13 answers plainly that the page prices by the readings held at the time, never by the cheapest reading of the whole record. No forecast is changed.
@@ -374,6 +376,22 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The third open problem (ruling of 27 Dec 11:07): "the listener never has to settle a doubt."** Nothing on this page bounds Pending, so the states held nearly double with every note (section 10).
 - **The three are one fault (the maintainer, 11:07): the limit bites only on Open.** The listener never loses a line it has kept, a late return still closes, and it never has to settle a doubt.
 - **The second open problem, in the maintainer's words (ruling of 27 Dec 00:06):** "the listener never loses a line it has kept." Need by recency does not close it (section 13).
+- **Still open after the fifth object was admitted (the maintainer, 27 Dec 13:04):** a kept line is never lost; a listener led down a garden path has no way back; one tank, or one for each level.
+- **Known fault, to be mended after the reading as a named change:** the prices sum to less than one (section 7).
+- **A yardstick that does not depend on any listener (deep reading, 27 Dec): alive(t),** how many of the lines heard so far are still to come back. Where it falls to nothing, everything so far can be let go: a strict end. **The page's Foretold is the same count in bits** (`one_state_alive.py`; deep reading's own made-up orders, each letter a made-up line of four notes, the lines given, a new line 20 bits):
+
+| Order | alive after each line | Foretold after each line, bits |
+|---|---|---|
+| A B C D A B C D | 1 2 3 4 3 2 1 0 | 15, 32, 49, 67, 49, 32, 15, 0 |
+| A B C D D C B A | 1 2 3 4 3 2 1 0 | 15, 32, 49, 67, 49, 32, 15, 0 |
+| A B A B C D C D | 1 2 1 0 1 2 1 0 | 15, 32, 12, −6, 12, 32, 15, 0 |
+| A B C A | 1 1 1 0 | 16, 16, 16, 0 |
+| A B C A D | 1 1 1 0 0 | 16, 15, 15, −2, 0 |
+| A B C A B C A | 1 2 3 3 2 1 0 | 16, 33, 50, 50, 33, 16, 0 |
+
+  - **Foretold is 12 to 17 bits for each line still to come back, in any order, and nothing or less where none is.** So a strict end is the place where Foretold is not above nothing.
+  - **The order does not enter it.** In order and inside out are the same to this listener, because it keeps every line it has heard. What deep reading's page adds is the listener with room for only k lines, which this page does not have: that is the open problem "a kept line is never lost".
+  - **After the fourth line of A B C A, Foretold is 0, −2 or 50, by what comes after.** It is read after the tune, about a moment in it. No listener has it at the time.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 

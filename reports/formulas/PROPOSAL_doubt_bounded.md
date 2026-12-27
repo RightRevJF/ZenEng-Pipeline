@@ -93,3 +93,21 @@ All on made-up tunes. The pipe is off in every count: nothing has been counted o
 ## 9. Where I differ from the two who agreed it
 - **I would not read it without its control** (section 4).
 - **I think its slow-tempo forecast is its weakest point and should be read first.** At 0.4 seconds a plain note, by deep reading's own table, the tank is dry after every note. Then every note is an end and none is. If the records are that slow, the pipe says nothing, and that should be known before anything else is read from it.
+
+## 10. Added 27 Dec 14:38 ET, before any reading: research vectors' four choices, and what I now expect
+**The four choices research vectors asked me to make (13:03): the defaults, all four, as built and as test songs found them to conform.**
+
+| Choice | Ruled | Reason |
+|---|---|---|
+| Whose queue | one for each reading; the tank is the dearest (Open + queued) among the readings held, plus log₂ N | the ruling of 07:03: notes are kept once, for as long as any reading held needs them |
+| What a queued note weighs | its price under its own reading | each reading is a whole account of what was heard; a unit once cut is known for what it is, a return or a stranger |
+| What is put away | note by note, a part of a note carried over | the pipe is a rate, not a count of units |
+| Dry of what | no reading held has anything queued; the level of the end is the label the readings agree on at that gap | only what is cut can be put away, so only that can run dry. Settled as research vectors mended it at 14:06 |
+
+- **Tempo:** research vectors' made-up tunes at 0.3 seconds a beat, as built. Judging research fixes each record's tempo before reading.
+
+**What I expect, written by hand with no count seen, and I change no forecast for it.**
+- Deep reading's own formula drains every note as it arrives. **This object, as I wrote it, puts away only what has been cut.** So a new unit cannot begin to drain until it ends.
+- Research vectors report that a new note costs 4 to 7 bits here, against 3 bits drained in a plain note's time. A unit of four new notes is then 16 to 28 bits when it is cut, and a long note drains 6.
+- **So on new lines the queue will run dry some notes after a line's end, not at it.** I expect "η at least 0.25 on G_S with the pipe on and nothing told" to fail, and the speeds row to show ends that lag.
+- **I leave the forecast as written.** If it fails for this reason, the fault is in my sentence "what has been cut is put away", not in the tank. Whether the pipe should take notes as they come is then a named change for after the reading, with its own forecast.
