@@ -37,3 +37,9 @@ Ask: should the listener's 17-bit present be treated as an independent storage b
 Fox and Tishby model the update of a finite memory from two sources: the previous memory state and the new sensory observation. They place separate information-rate constraints on preserving old information and encoding new information, while also keeping the memory state itself finite. This gives a principled two-channel model of memory and perception, but it does not derive the musical distortion function or the biology of the limits.
 
 Ask: can the project's 17-bit present and 10-bit-per-second store be mapped onto the memory-state, memory-channel and sensory-channel constraints without conflating their units?
+
+### 27 Dec 13:42 ET — IDEA_shared_retention_channel.md
+
+Fox and Tishby show how a retentive controller can use one shared information-rate budget for old-memory carryover and new sensory input, with the updated memory determining the action. They also distinguish observation, inference, control and state transition, making preparation a separate control stage rather than mere memory carryover. This is a useful alternative to the two-channel model, but it is a particular architecture, not a universal biological law.
+
+Ask: should the next model compare shared versus separate memory/sensory rates while holding the memory-state count and note-derived distortion fixed?
