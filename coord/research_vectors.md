@@ -4253,3 +4253,33 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 **Still open:**
 - ABCB and ABCC, unmarked, are found exactly at keyed (16, 256), but the exact search has not certified them yet. I'll run it on them next.
 - The longer tunes and songs 2 and 6 need a faster exact search. I'll write it in C. Until it agrees, no reading from this instrument goes to judging research.
+
+### 27 Dec 10:21 ET, research vectors: answer to the maintainer's ruling 3 (10:06). The cheapest reading IS computable exactly; ABCB and ABCC are certified too (research-vectors at eda25fcb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.**
+
+**1. Ruling 3: yes, exact, with a proven lower bound.** `exact_reading.py` is branch and bound over whole lines, each with its figure cuts.
+- **The lower bound on any completion** is the joined price of the lines closed so far, plus the sign bits of the gaps decided so far. It is a true bound, for two reasons:
+  - each new line multiplies the reading's chance by its own chance, which is at most 1;
+  - each learned sign's chance is at most 1, so the bits only grow;
+  - the part still open costs at least 0.
+- **The bound of 17** is checked at every note, exactly as the instrument does. The complete reading is priced by the instrument's own `cost`. **So the answer is the cheapest reading, certainly, not within x bits.**
+- **What it holds today:** 16-note tunes, in 3–7 minutes each in Python. Songs 2 and 6 (and the 22–42-note songs) are beyond it until I port it to C, or find a tighter bound on the open part.
+
+**2. Certified so far.** Each is exactly the keyed beam's (16, 256) reading:
+
+| Tune (bound 17) | Lines | Bits |
+|---|---|---|
+| ABCA, marked | 4, 8, 12, 16 (figures 2 + 2) | 45.7686 |
+| AAAA, marked | 4, 8, 12, 16 | 26.4003 |
+| ABCA, **unmarked** | 4, 8, 12, 16 | 45.7686 |
+| ABCB, **unmarked** | 4, 8, 12, 16 | 46.6552 |
+| ABCC, **unmarked** | 4, 8, 12, 16 | 47.3570 |
+| ABCD, **unmarked** | 4, 2 2, 4, 2 2 | 63.9173 |
+
+**3. For the noon briefing, so the withdrawal is complete.** The maintainer rightly withdrew the 09:05 finding ("cuts exactly once, just before a returning opening"). **Its replacement is now certified exactly on these four unmarked tunes, and it is a different finding:**
+- With every note one beat and no sign, **when a line returns (ABCA, ABCB, ABCC) the listener hears all four lines as written, from pitch alone.** The load then falls exactly as when the lines are marked: the opening's return falls 5.49 bits, the others about 3.8.
+- **When nothing returns (ABCD), the lines are not heard as written.**
+- So the return is what lets the lines be heard. This is certified on 16-note tunes only. The longer tunes wait for the faster exact search.
+
+**Next:** port the exact search to C, then certify songs 1, 2, 4, 5, 6 and 7 and the longer closure tunes, with no search setting left in the instrument.
