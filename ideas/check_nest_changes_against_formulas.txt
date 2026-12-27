@@ -1,0 +1,8 @@
+0 1 3 2 0 1 3 2: formulas 14.825180 bits, pending 2.751578 | mine 14.825180, 2.751578; max diff over 18 figures 3.5e-18
+0 1 3 2 1 2 4 3: formulas 16.472136 bits, pending 2.499009 | mine 16.472136, 2.499009; max diff over 18 figures 1.1e-16
+0 1 3 2 2 3 1 0: formulas 16.712465 bits, pending 3.122089 | mine 16.712465, 3.122089; max diff over 18 figures 0.0e+00
+0 1 0 1 3 0 1 0 1 3: formulas 17.695198 bits, pending 3.506398 | mine 17.695198, 3.506398; max diff over 22 figures 2.8e-17
+0 1 3 2 4 1 2 4 0 0: formulas 27.936177 bits, pending 8.177865 | mine 27.936177, 8.177865; max diff over 22 figures 1.1e-16
+0 1 3 2 4 4 0 1 2 0 4 4: formulas 33.064416 bits, pending 9.037631 | mine 33.064416, 9.037631; max diff over 26 figures 2.8e-17
+0 1 4 2 1 3 3 0: formulas 24.190114 bits, pending 7.261792 | mine 24.190114, 7.261792; max diff over 18 figures 1.4e-17
+WORST DIFFERENCE: 1.11e-16

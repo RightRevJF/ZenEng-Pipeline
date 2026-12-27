@@ -63,3 +63,45 @@ def nest_chance(lines, K, bound=None):
         if new >= old: figs, F = f2, F2
         lns[line] = lns.get(line, 0) + 1; L += 1
     return p
+def nest_changes_chance(lines, K):
+    """The joined price (formulas 09:04, THE_ONE_STATE section 1): a figure as units_chance prices a unit (changes
+    and both alphabets; the figure it came from takes the count); a line met before costs count/(L+1) x how it is met:
+    its notes as a figure's would be (places or steps half each; as it was 1/2, backwards, turned over, both 1/8),
+    with its figure cuts in the same places (mirrored when backwards); or one figure changed (1/8; which figure
+    evenly, then that figure's own chance given the figure store as it stood before the line), needing three figures
+    or more. A met line's figures are not paid again; the line it came from takes the count. A new line: 1/(L+1),
+    each figure in turn with 1/2 for goes on / ends; its figures enter the store."""
+    def fig_p(u, store, F):
+        new = K ** -len(u) * 0.5 ** len(u) / (F + 1); p = new; best, bp = None, 0.0
+        for s, c in store.items():
+            ps = c / (F + 1) * given(u, s, K); p += ps
+            if ps > bp: best, bp = s, ps
+        return p, (best if bp > new else None)
+    def line_given(line, s, store, F):
+        lens, slens = tuple(map(len, line)), tuple(map(len, s)); u, v = sum(line, ()), sum(s, ()); p = 0.0
+        if len(u) == len(v) and len(v) < 2: p += 1.0 if (u == v and lens == slens) else 0.0
+        elif len(u) == len(v):
+            for way, pw, f in forms(v, True):
+                want = slens[::-1] if way in ("backwards", "both") else slens
+                if lens != want: continue
+                if all(0 <= x < K for x in f) and u == f: p += 0.5 * pw
+                n = n_starts(steps_of(f), K)
+                if n and steps_of(u) == steps_of(f): p += 0.5 * pw / n
+        if len(s) >= 3 and len(line) == len(s):
+            d = [i for i in range(len(s)) if line[i] != s[i]]
+            if len(d) == 1: p += 0.125 / len(s) * fig_p(line[d[0]], store, F)[0]
+        return p
+    figs, F, lns, L, p = {}, 0, {}, 0, 1.0
+    for line in lines:
+        f2, F2, new = dict(figs), F, 1.0 / (L + 1)
+        for f in line:
+            pf, src = fig_p(f, f2, F2); new *= pf * 0.5; key = src if src is not None else f; f2[key] = f2.get(key, 0) + 1; F2 += 1
+        old, best, bp = 0.0, None, 0.0
+        for s, c in lns.items():
+            ps = c / (L + 1) * line_given(line, s, figs, F); old += ps
+            if ps > bp: best, bp = s, ps
+        p *= old + new
+        if best is not None and bp > new: lns[best] += 1
+        else: figs, F = f2, F2; lns[line] = lns.get(line, 0) + 1
+        L += 1
+    return p
