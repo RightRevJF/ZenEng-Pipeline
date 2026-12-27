@@ -271,3 +271,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Six registers the one state must hold for the participant to be the same creature as the three listeners: perishable open material with debt, appetite per kind, bodily load and setpoint, appraisal as readings, a known other, phase and place. Feeling is the same question, not a term to add after the state is fixed.
 Ask: none.
+
+### 27 Dec 03:57 ET, Muse: the sharp question, IDEA_closure — costing the wrong thing
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+A B C A is closed because the listener returns to its initial state: net displacement zero, whole pending buffer discharges, stack empty. Closure 1.00 against A B C B 0.75, A B C C 0.50, A B C D 0; description cost is a path integral blind to endpoints in state space, and the cost that matters is time-integrated pending load.
+Ask: none.
