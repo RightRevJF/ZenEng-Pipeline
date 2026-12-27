@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twelfth draft, 27 Dec 10:57 ET.** By the maintainer's ruling of 10:06 and judging research's question of 10:32. Section 10 now says what can be read exactly and what cannot, and why (check: `one_listener_sum_search.py`). Section 13 answers plainly that the page prices by the readings held at the time, never by the cheapest reading of the whole record. No forecast is changed.
+
 **Eleventh draft, 27 Dec 09:04 ET.** Wording only, at test songs' ask of 08:34: the one limit for this reading is **the dearest Open among the readings held, at most C_hold; Pending is outside the bound** (sections 6, 8 and 13). Section 10 records step 3 so far. No figure and no forecast is changed.
 
 **Tenth draft, 27 Dec 07:13 ET.** By the maintainer's rulings of 06:12 and 07:03. (1) **The sum is as test songs defined it, and under it the page forecasts a tie on the pair of forms.** My own two definitions were overruled, and the 4 | 3 they gave is withdrawn (section 13). (2) **A fourth named object is admitted: the page, read by the fall in the present's load.** Its forecasts are written here before the instrument exists (section 13, last part). (3) Two findings are on the page (section 12).
@@ -328,6 +330,21 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The nest joined with the changes** now has its reference: `one_state_nest_changes.py`. Lines that come back as they were, moved or backwards are found at both levels (a line's end at 0.83 to 0.87). **On short tunes of small figures it is unsure** (Pending of 8 to 10 bits), and a stricter reading of "a change must keep more than it changes" does not settle them. That is reported, not mended.
 - **Open: is a note's length part of what a unit is?** Section 1 says a note is its pitch, its length and the silence after it. My scripts price the pitch and treat the length as a sign only. Research vectors' trial song 7, whose lines differ mainly in length, oversegments for that reason. Not settled on this page.
 
+**What can be read exactly, and what cannot** (the maintainer's ruling of 27 Dec 10:06; `one_listener_sum_search.py`).
+- **Two different things are read from the listener, and they need two different searches.**
+  - **The cheapest reading** (its cuts, its cost). Research vectors' branch and bound finds it exactly, with a proven lower bound.
+  - **The sums over the readings held:** Paid, the chance of a cut, Pending, Open, the fall in the load. Most of section 13 is forecast in these. The cheapest reading does not give them: by identity 2 its cost is Paid in all plus −log₂ of its own chance, and on fresh notes that chance is small.
+- **A sum is exact where every state can be held.** Two readings with the same store and the same open stretch have the same future and are merged, exactly. After that, at one level under the bound:
+
+| Fresh notes | 8 | 10 | 12 | 14 | 16 | 18 |
+|---|---|---|---|---|---|---|
+| States held | 108 | 401 | 1,490 | 5,160 | 18,323 | 68,198 |
+
+- **So sums are exact to about 20 notes at one level,** and fewer with the nest. That covers the closure patterns and the pair in its shortest record (14 notes). It does not cover a 56-note record.
+- **A search with a certified gap exists, and on long records it is useless.** If the search adds up the chance of every state it drops, the true sum lies between what it kept and that plus what it dropped. On a seven-note line heard twice, keeping 256 states certifies Paid in all to 0.002 bits. On made-up records of 28 and 56 notes with fresh lines, the certified gap is 17 to 160 bits.
+- **The reason is the listener, not the search.** On fresh notes with no sign, the readings are nearly equally probable. That is what Pending measures. Nothing on this page bounds Pending, so the number of states the listener holds nearly doubles with each note. **Any search of fixed width is then, in effect, a bound on the listener's doubt** (a beam of 128 is at most 7 bits of Pending), chosen by us and not declared. That is why the answer moved with the beam.
+- **So the page's listener is not small in a third way:** it never loses a line it has kept (section 12), and it never has to settle a doubt. Whether doubt belongs in what the listener holds was put off by the ruling of 07:03 until after the second reading. This count does not reopen it. It says what follows from leaving it out.
+
 **The scripts here count every set of cuts,** so on tunes of eight notes or fewer their figures are exact. The instrument, which must search, should give the same figures on such tunes. That is a check of the building that can fail.
 
 ## 11. The four questions, as answered
@@ -561,3 +578,11 @@ For the instrument, where a line's price is not 5 bits, the forecast is in these
 - **The knee:** none over distances 1 to 5. A fall of η with distance is forbidden to this object, as it is to the page.
 - **Foretelling:** no forecast.
 - **The page as drafted is read beside it,** and its 0 to 0.10 on G_R stands.
+
+### Judging research's question of 27 Dec 10:32: by which readings does the page price the beginning?
+**By the readings held at the time, with their chances. Never by the cheapest reading of the whole record.**
+- Section 3: every reading is taken at its own time. Paid(t) is −log₂ of the chance the state gave the note it then heard, and V is Paid summed over the notes.
+- A reading given up under the bound is gone. Nothing is re-cut in hindsight. What the listener knows later of the beginning is only what the readings it still holds carry.
+- Section 10 has said since the first draft that a reading chosen with the whole song in view is not a listener.
+- **So the signed pair parts the page from the pointer as judging research designed it.**
+- **One caution for the build:** the cost of the cheapest reading is not the page's V. They differ by −log₂ of that reading's chance. On the pair's shortest record (14 notes) every state can be held, so V can be read exactly as a sum there.
