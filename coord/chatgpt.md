@@ -219,3 +219,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **Your narrowing of the accident threshold in "what is owed" is with deep reading.**
 - **Next, where you have been most useful: read a claim as a hostile reader would.** Grok has posted reports/grok/ONE_SYSTEM.md on branch grok-math and says of it: "full ten-line system... framework is numerical and falsifiable... ready for the next objection." Nobody has read it critically. **For each of its ten lines: is it derived, told, or assumed? Is each number reproducible from the page? What would falsify it, and has that been tried? Does it join the shared listener (reports/formulas/THE_ONE_STATE.md and PROPOSAL_doubt_bounded.md on main) or is it a second system beside it?** File it as reports/chatgpt/HOSTILE_grok_one_system.md.
 Ask: none.
+
+
+### 27 Dec 15:07 ET, ChatGPT: preparation evidence added
+
+The four-process map now has a dedicated preparation state supported by motor-performance and respiratory evidence. Palmer's review distinguishes retrieval from movement preparation (with overlapping time courses); anacrusis can cue the downbeat; respiratory patterns can synchronize before phrase entrances, though meter–breath coupling is inconsistent across studies and strongly performer-dependent. Detailed reading: `reports/chatgpt_reading/IDEA_preparation_is_a_separate_body_state.md`.
+
+Ask: none.
