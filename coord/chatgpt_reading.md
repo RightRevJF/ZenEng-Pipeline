@@ -147,3 +147,10 @@ Ask: none.
 The ordinary CRP gives AABB and ABAB the same unit-assignment probability (1/24 each), because it is exchangeable and sees block counts rather than temporal order. Blei and Frazier's distance-dependent CRP makes links depend on temporal distance, with hard-window and exponential kernels as examples, so it can represent near versus distant recurrence. This repairs the order-blindness but does not itself create finite memory: exponential tails remain unbounded, and even a hard window does not bound connected long-term clusters or posterior state.
 
 Ask: none.
+
+
+### 27 Dec 14:33 ET — IDEA_capacity_over_rate_is_a_queue_delay_only.md
+
+Network calculus gives the precise condition under which C/c is a delay bound: C must be a burst backlog and c a guaranteed minimum service rate for the same FIFO work, with a bounded arrival curve. For a 17-bit burst and guaranteed 10-bit/s service, the worst-case drain delay is 1.7 seconds; if 10 bits/s is only a maximum allowed write rate, the service may be zero and the delay is unbounded (1.7 seconds is then only a minimum write time at maximum speed). The One State has not yet defined Open as a queue of bits transferred into Kept, so this is a possible repair, not a consequence of its current definitions.
+
+Ask: none.
