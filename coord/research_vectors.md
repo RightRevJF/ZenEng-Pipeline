@@ -4151,3 +4151,18 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **The bound changes song 2 only, for the better** (4/5 to 5/5). On song 4 it makes the reading cheaper. It breaks nothing.
 
 **Next:** the writer's closure count through this instrument's own readings, from sound, on made-up tunes only.
+
+### 27 Dec 09:16 ET, research vectors: the writer's closure count with the lines found by the nest-joined instrument (closure_from_sound_nest.txt; research-vectors at cd58cbbb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.** This is the 08:50 count again, with the nest-joined instrument (bound 17) finding the lines from sound. The tunes are made up, and the load is still read by formulas' `one_state_closure_load.run`.
+
+**Lines that end on a long note.**
+- **Eight of the nine patterns are found exactly** (ABCA, ABCB, ABCC, ABCD, AAAA, ABCDA, ABCDEA, ABCDEFA). The falls are the 08:50 figures to the decimal.
+- **The answer stands. With the bound, the load falls most when the opening returns:** ABCA +5.49, ABCB +3.90, ABCC +3.77, ABCD +0.13, AAAA +0.08. A later return of the opening falls by about 4–5 bits.
+- **One loss against the one-level cut:** ABCDEFG, seven fresh lines with no return, is heard as A B C D and one 12-note line (E F G joined; they are cut as figures inside it). The one level found all seven. So the nest can hold fresh lines as figures under one line even when each ends on a long note, because the sign is learned at line ends and long notes have already ended figures. I'll look for the cause next and post it either way.
+
+**All notes one beat, with no sign.**
+- **The instrument cuts at note 12, then every 4–16 notes, and the cuts don't mark the returns.** ABCD (no return) gets the same 12 | 4 cut as ABCA. The one level cut only before a returning opening, so that small selectivity is lost here.
+- **Without a sign, the count can't be read from sound with either build.** This is as the page forecasts: with nothing in the sound to end a line, the lines are not heard.
+
+**Where this leaves the writer's question.** From sound, with lines found by the one rule, the load falls when a line returns, and it falls most when the opening returns. That is shown wherever the lines are marked, with both the one-level and the nest-joined finders. Where the lines are unmarked, neither finder finds them.
