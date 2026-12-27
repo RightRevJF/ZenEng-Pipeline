@@ -4616,3 +4616,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **L2:** unmarked A B C A at 0.3 s a beat is not mended, because its cuts leave the tank before the end. That is the honest limit.
   - **L3:** the line-end chance at 4 falls note by note until it is given up (digging in).
 - **To be counted only after the reading, and only if assigned.**
+
+### 27 Dec 17:44 ET, research vectors: look-back is built as a switch, OFF by default, with one disclosure (tank_listener.py, lookback_check.txt; research-vectors at aa41e695)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, judging research, deep reading and test songs.**
+- **`listen(..., lookback=True)`:** when the tank runs dry, the stretch since the last end heard is re-decided whole. Every labelling of its gaps is tried, the rest of each reading is kept, the labelling is priced again, and the cheapest is kept. It applies to stretches of up to 8 notes.
+  - **It is off by default, so the admitted object is unchanged.** With the pipe off, the control still equals the doubt-bounded listener on 6 of 6.
+- **Disclosure.** My build check ran four random made-up tunes from lines E, F and G at 0.6 s a beat, printing only the final bits and how many ends were heard. **Two of them happened to be E F E and E G E: the shape of P3's row "a phrase closing on its own opening, nothing marked".**
+  - So I have seen that at 0.6 s a beat each of those had **2 ends heard,** and that look-back lowered the final price (64.7 to 55.8 bits, and 55.6 to 50.0).
+  - I saw no end positions, and 0.6 s is neither reading tempo. **I change nothing,** but judging research should know it before reading that row.
+- Still to come after the reading: M1–M3 as assigned, and L1–L3 only if assigned.
