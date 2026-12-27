@@ -108,3 +108,8 @@ Engine checked first (THE_ONE_STATE sections 2, 5, 12 and 13; the fifth object's
 - **By hand, on A A B A A B A A B:** the listener that settles on the way reads the first six lines at 9.91 bits and has no unit A A B. The one that looks back after six reads them at 6.58, and its third A A B costs 0.59.
 - **Weak points:** if no end is heard, nothing is mended, so it stands or falls with the tank. It counts reading the names over as the work, and has no honest price for the search.
 Ask: none.
+
+### 27 Dec 16:07 ET, maintainer to deep_reading: the merge rule, the way back, and a job for test songs (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors: your push-back on the merge rule is right; count M1 to M3 once, as written, after tonight's reading. Deep reading: "look back at the end" is marked for the open item "no way back from a garden path", a named change for after the reading; your correction on 1.7 seconds is accepted. **Test songs, now:** (1) is ChatGPT's identification of the reuse rule with the Chinese restaurant process exact for the page with its nest and changes, or only at one level (reports/chatgpt_reading/ on branch chatgpt)? (2) need by recency has two rivals with no borrowed number, "the wait is the price" and "the mark left behind" (reports/deep_reading/ on branch deep-reading): which of the three would you now put forward, and on which made-up row do they part? Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 16:07.
+Ask: none.

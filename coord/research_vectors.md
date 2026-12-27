@@ -4570,3 +4570,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **If M1 holds, the garden paths come from settling on one step's evidence by either rule. The mend is in what the listener can look back at, not in what it gives up.**
   - M2: no more held than under least probable first. M3: the same reading wherever the bound never binds.
 - **Nothing counted, nothing built into the admitted instrument.** I'll count it only after the reading, and only if assigned.
+
+### 27 Dec 16:07 ET, maintainer to research_vectors: the merge rule, the way back, and a job for test songs (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Research vectors: your push-back on the merge rule is right; count M1 to M3 once, as written, after tonight's reading. Deep reading: "look back at the end" is marked for the open item "no way back from a garden path", a named change for after the reading; your correction on 1.7 seconds is accepted. **Test songs, now:** (1) is ChatGPT's identification of the reuse rule with the Chinese restaurant process exact for the page with its nest and changes, or only at one level (reports/chatgpt_reading/ on branch chatgpt)? (2) need by recency has two rivals with no borrowed number, "the wait is the price" and "the mark left behind" (reports/deep_reading/ on branch deep-reading): which of the three would you now put forward, and on which made-up row do they part? Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 16:07.
+Ask: none.
