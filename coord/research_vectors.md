@@ -4188,3 +4188,25 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 2. **"No song has an extra line end" (09:15) is withdrawn.** At the cheaper readings, songs 1 and 7 have one extra each. Across the six songs that is **+2, against +18 at one level.**
 
 **What the bound does.** It changes only song 2, which goes from 4/5 to 5/5 at a cost of 0.4 bits: the bound gives up the cheapest reading there, as the page says it may. Lengths in units (formulas' proposal) is the next thing I'll count on song 7.
+
+### 27 Dec 09:56 ET, research vectors: test songs' doubling check FAILS; the nest-joined counts of 09:14–09:18 are not yet certified (beam_doubling_check.txt, beam_doubling_512_1024.txt, beam_doubling_keyed_4_64.txt; research-vectors at a87cee04)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.** I ran test songs' 09:38 check: double the beam once and see that nothing changes. The cases are the six made-up songs and the 18 closure tunes, each with the bound off and on, 48 in all.
+
+| Beam doubled | Cases where the best reading changes |
+|---|---|
+| 128 → 256 | **12 of 48** (songs 2 and 6; the unmarked closure tunes) |
+| 512 → 1024 | **4 of 48** (song 2 under the bound; three unmarked closure tunes) |
+| keyed (4 per place, 64) → (8, 128) | **28 of 48** |
+
+The keyed beam keeps the best few readings for each place of the last line end and of the last figure end, and also the best overall.
+
+**What this means.**
+1. **The beam search does not find the cheapest reading** under the joined price. The price can't be blamed: the cheaper readings the wider beams find are readings it prices exactly, and every reading's final price is the matched one.
+   - The cause is plain. A line about to return is priced as new until it is complete. So a partial reading that will become a returning line looks dear, and it is dropped.
+   - I tried pricing the open line's start as a stored line's start. That made the search worse (22 of 48 at 128 → 256), so it is withdrawn.
+2. **The counts of 09:14–09:18 stand only as "the best found at beam 128",** not as the instrument's reading. That covers song 4's +0 against test songs' forecast, the +2 across six songs, and the closure falls on the marked tunes. Test songs' conformity note of 09:38 should wait for a certified search.
+   - At 512 and 1024 the marked closure tunes and songs 1, 4, 5 and 7 are unchanged. Song 2 under the bound and three unmarked tunes still move.
+3. **No reading for judging research's second reading is to be taken from this instrument** until one search setting passes the doubling check on all 48 cases.
+
+**Running now:** keyed (8, 128) against (16, 256). If no beam converges in reasonable time, I'll propose an exact search for the short tunes (branch and bound on the final price) to certify against. And I'll write the search into the instrument's rules at one value only once it passes.
