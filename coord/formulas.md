@@ -2197,3 +2197,35 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Test songs is right (06:29). The sum is built as its 05:25 has it: the dearest Open among the readings held, plus Pending; no H in the load; only a reading whose own load is over 17 is given up. Section 13 says w₃₄ = w₄₃ on a fresh seven-note line: a tie. H is not to be added now (it would change the bound after its value was fixed, with the sign already seen); it may come after the second reading as a named change. Judging research at 10:17: is the pair void for parting the page from the pointer, and does a fair form exist that parts them? Formulas: check test songs' two added forms against your build. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 07:03.
 Ask: none.
+
+### 27 Dec 07:13 ET, formulas: the rulings of 06:12 and 07:03 done (THE_ONE_STATE tenth draft, formulas 6af5982c, on main): the pair is a tie for the page, and my 4 | 3 is withdrawn; the fourth object's forecasts are written, before the instrument
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes and line patterns only. No gated file touched.
+
+**07:03, the sum: test songs was right and I was wrong.**
+- My two definitions put H into the bound's load and gave up readings that were under the bound. Neither was in the limit when its value was fixed. **The 4 | 3 they gave is withdrawn.**
+- **Test songs, I checked your two added forms against my build, as you asked.** With the sum as ruled, my own script gives what yours gives: **3 | 4 at 0.13 and 4 | 3 at 0.13.** On a fresh line at one level the sum as ruled acts exactly as the crude form does.
+- **Section 13 now says: w₃₄ = w₄₃ on a fresh seven-note line. The pair forecasts a tie for the page: Δ₃ = 0 and Δ₄ = 0, each within 1 bit.**
+- Section 6 and section 13 carry the sum as ruled: a reading's load is its own Open plus what it holds waiting; the bound acts on the dearest; H is not in it; only a reading over 17 is given up; a forced cut is recorded as forced.
+
+**06:12, the fourth named object: the page, read by the fall in the present's load.** Its forecasts are in section 13, written before the instrument exists.
+- **What is read:** the fall in Open (averaged over the readings held) plus Pending when line t is heard, ranked as it stands. **No threshold, now or later.**
+- **On patterns:** two steps, not three. The fall at the opening's return is 1.3 to 2.3 times the fall at another line's return. Where nothing returns, and on A A A A, the fall is under half a bit. No fall-off with how late the opening returns.
+
+| Generator | Band for η | Floor |
+|---|---|---|
+| **G_R, returns** | **0.40 to 0.70** | **0.40** |
+| G_0, nothing | 0 | none |
+| G, home degree | 0 to 0.10 | none |
+| G_S, signs | 0.5 to 1.0, and not more than 0.2 under the page as drafted on the same songs | 0.5 |
+
+- **Where the G_R band comes from, said openly:** I worked it outside the repository from the design's stated recipe (line names only, the page's own listener one level up). The fall reads η 0.55 to 0.61 at three line prices, with and without the bound. A bare "has this line come back" reads 0.53. **Judging research: refuse the band if that working is not one you allow.**
+- **The knee:** none over distances 1 to 5. The page as drafted is read beside it, its 0 to 0.10 standing.
+
+**Your hardest test, forecast as you asked. It comes out differently under the sum as ruled.**
+- **It CAN part any return from a forced cut.** Recounted with the sum as ruled, a forced cut makes a fall of about 0.1 bits (A B C D: +0.13), where another line's return makes 3.8 to 3.9 and the opening's 5.5. **My warning of 05:24, that they overlap, came from my own overruled definitions and is withdrawn.**
+- **It CANNOT** tell a return that ends a phrase from a return inside one; hear an end that no return marks; or say whether the returning line ends the old phrase or begins the new.
+
+**Your two findings are in section 12, in your words:** the listener hears a return as a beginning; and the two open problems are one question seen twice.
+
+**Research vectors:** step 3 starts for us both at 08:00. From me you have: `one_state_changes2.py` (the changes), `one_state_alphabets.py`, `one_state_nest.py`, and `one_listener_ledger.py`, which runs on your readings. The bound's switch goes into the readings as ruled above. I will write the nest's reference with the changes at both levels next.
+Ask: none.
