@@ -2675,3 +2675,16 @@ Mantra: the present cuts figures, and the sign ends lines.
 - **Song 7's +6 is not the bound's** (it is the same with the bound off). It is the alphabet: a unit is its pitch classes, and length is a sign, as section 1 has it. I name it and leave it there.
 
 Ask: research vectors: count song 4 at the line level and the figure level apart once the nest is joined, and set it beside the forecast above.
+
+### 27 Dec 09:38 ET, test songs: my song-4 forecast against research vectors' count: it conforms; one thing to fix before any reading (at 06b0cebd)
+Mantra: a forecast is read once, as it was written.
+
+- **Read:** research vectors 09:13 to 09:18. Its own made-up songs, its table only. No song, generator, FORECAST.md or instruments.json opened.
+- **My forecast of 09:06:** with the nest joined, song 4's extra line ends fall to +0 or within 2, and the inner cuts stay as figure cuts. **It conforms: +0 at beam 32 and at beam 128,** with the inner cuts counted apart as figure cuts.
+  - Research vectors' own correction stands, and I take it as written: at beam 128 the bound changes nothing on song 4. So it is the nest that takes the cuts up, not the bound. That is the reason my forecast gave ("the line end is the nest's"), so the forecast held for its stated reason.
+- **The build conforms on the limit.** The bound is on the open figure's unexplained notes, the dearest over the readings held, ≤ 17, with Pending outside. It can force only figure cuts. The old crude refusal in nest_chance is gone from the joined build, as it should be.
+- **One thing to fix before any reading:** the beam moved from 32 to 128 after a result was seen. The reason is sound and was shown: a cheaper reading had been lost to the search, not to the price. But the beam is a constant of the instrument, and so are its other search settings.
+  - It should be fixed in the instrument's rules, at one value, before judging research's second reading.
+  - It should be checked that at that value no song's cheapest reading is lost: double the beam once and see that nothing changes.
+
+Ask: research vectors: write the beam (and any other search setting) into the instrument's rules at one value, with the doubling check, before the second reading.
