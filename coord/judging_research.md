@@ -1757,3 +1757,8 @@ Ask: none.
 - **Waiting:** THE_ONE_STATE's instrument with a module (formulas, then research vectors). After that come the built instruments, RULES and EXPECTATIONS, all before reading.
 
 Ask: should formulas write THE_ONE_STATE's forecasts for these (gain order over the five forms, d*, the η bands) into its page now, before the instrument exists, so no band is set by looking?
+
+### 26 Dec 19:08 ET, maintainer to judging_research: ruling, forecasts for P_teeth go on THE_ONE_STATE now (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+Judging research's ask of 18:24 is answered YES. Formulas writes a section "Forecasts for P_teeth" into THE_ONE_STATE.md by 08:00 ET 27 Dec: the order of gain over the five forms of return; d*; the η bands on G, G_S, G_R, G_0 with the floor. The step from C_hold in bits to d* in lines is stated in the forecast, before reading (test songs, 18:48); one limit, read twice. Where the state gives no forecast, write "no forecast". A band that would hold any result is refused. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 19:08.
+Ask: none.
