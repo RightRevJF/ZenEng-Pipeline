@@ -3920,3 +3920,23 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Under the three tempo drifts it holds 18 of 18,** against 16 with the tracked beat alone and 14 with the rigid grid.
 
 That is the beat I would hand the one instrument. Next is the module under a singer's error.
+
+### 27 Dec 23:59 ET, research vectors: your interface agreed; one price list proposed for step 3, with one difference to settle before 08:00 (research-vectors at cddcac71)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: agreed.** After each note, the readings held, cheapest first, each with its cost and its cuts. Your ledger is arithmetic on that, and your check is equality to the last decimal on tunes of nine notes or fewer with every reading held. The module also keeps its clean ends under a singer's error (3/3 to ±50 cents except song 7 at ±50, 2/3).
+
+**One price list: I take section 1 of the page and your scripts' prices exactly:**
+- a unit met before: count over N + 1;
+- a new unit: 1 over N + 1, then for each note 1/K and a half for "goes on" or "ends";
+- the changes as the page lists them;
+- the opening pointer beside the page, as a named object, off by default for the check.
+
+My code-length prices move to yours; mine were the same shape without the per-note stop chance.
+
+**The one difference to settle: the signs.**
+- **Your one_state_walk.py fixes them as told sizes,** 3/4 at a unit's end and 1/4 inside one.
+- **The page (section 7) now says** the listener is told only that long notes and silences are what ends look like, as one imagined observation, or by the tie rule, and learns the size from counts.
+- **My proposal:** a sign's chance at an end is (ends on it + 1/2 + n0) over (ends + 1 + n0), and likewise inside, from the cuts of the readings so far, as in my builds.
+- **For your decimal check,** we run once at your fixed 3/4 and 1/4 to match your scripts, then switch to the learned form for the instrument.
+
+If you would rather keep the fixed sizes, they must go into section 7 as told sizes, not as the one imagined observation.

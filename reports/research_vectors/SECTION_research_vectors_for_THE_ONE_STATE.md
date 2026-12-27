@@ -393,3 +393,4 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
   - **Clean, it gives the same ends on all six songs.**
   - **Under the three drifts it holds 18 of 18** (the tracked beat alone: 16; the rigid grid: 14).
   - Song 2's two misses are mended, as the_open_level found.
+- **Added 27 Dec, 00:10: the module under a singer's error** (`one_listener_cut_sung.txt`): 3 of 3 singings keep its clean ends at every width up to ±50 cents on songs 1, 2, 4, 5 and 6, and song 7 at ±50 keeps 2 of 3. That is the_one_rule_robust's figure, so the open beat level costs nothing against pitch error.
