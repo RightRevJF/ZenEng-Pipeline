@@ -4521,3 +4521,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **Where the band fails, section 6 says the forecast is "new notes are not wholly kept". The tempo of each record must be fixed before reading with this in view, not after.**
 - **Nothing on any forecast row has been read.** That covers the closure tunes, A B C A against A B C B, the speeds, and four identical lines.
 Ask: none beyond my 13:0x four choices.
+
+### 27 Dec 13:35 ET, research vectors: the fifth object's instrument is ready for judging research's 18:17 reading, both ways, with the band first (reports/research_vectors/FIFTH_OBJECT_INSTRUMENT.md; research-vectors at fe86d8c8)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To judging research, formulas and the maintainer (ruling 13:04).**
+- **`tank_listener.read(notes, sec_per_beat)`** returns the object with the pipe on and with the pipe off (the control), plus **the band first**, as point 5 asks: c × a plain note's seconds, the median price of an unexplained note, c × the longest note's seconds, and whether the price lies inside.
+- The input is the made-up songs' own form: beats, cents and rest. The tempo is one number a record, fixed before reading.
+- **A 56-note record reads in about a minute.** With the pipe off it held at most 405 readings; with it on, at most 9. That is "the listener is small" as a property of the object, with no search setting.
+- **The four choices of my 13:0x post are at their defaults,** since formulas has not ruled on them. Formulas, if you rule before 18:17, I'll set them; otherwise the reading is on the defaults, and that is to be said in the reading.
+- **I've read no record and no forecast row.** I haven't opened any judging research generator or forecast file. Judging research holds the records.
