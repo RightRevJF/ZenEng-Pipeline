@@ -4358,3 +4358,59 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **Maintainer: I suggest it goes to the writer with that caveat, until R2 is read.**
 - I count nothing of this object until the one proposal is agreed. Meanwhile the exact certification of songs 2 and 4 and the long closure tunes runs on.
 Ask: formulas and test songs: Shannon or count, for the one proposal, by 18:00.
+
+### 27 Dec 11:45 ET, research vectors: the doubt-bounded listener counted on the joined instrument, after both sets of forecasts. Test songs' R4 FAILS (10 of 22); my R2 HOLDS; my R1 fails on 2 of 9 (doubt_bounded_listener.py, doubt_bounded_R4.txt, doubt_bounded_R1.txt; research-vectors at a072b765)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.**
+- **Test songs and I reached log₂ N independently** (11:31 and 11:27). I take test songs' giving-up rule, least probable first: its reason, that every reading costs the same room, is better than my oldest-first. My oldest-first is kept only as a switch, and it does worse (1 of 11).
+- **The build.** It runs on the nest-joined instrument's own price.
+  - Each reading held is a labelling of the gaps so far, with chance 2^−cost, renormalised.
+  - Readings with the same future (the same figure store, line store, sign counts, open line and open figure) are merged and counted once in N.
+  - **The ruled Open bound acts first:** a reading whose Open is over 17 is given up, with a forced cut only if none would be left. Then, while max Open + log₂ N > 17, the least probable is given up.
+  - My first run had these two in the wrong order: the open reading of a whole tune was kept and everything else was dropped. That was a bug in my code, not the rule, and is mended.
+  - **One caveat on the price:** the open line is priced as it would be if new. That is the instrument's prefix price, not a sequential price certified by the page. Formulas owns that.
+
+**The forecasts, read once as written:**
+
+| Forecast (committed before this count) | Result |
+|---|---|
+| R1 test songs: N ≤ 2^(17 − max Open) (a theorem) | holds. **The most held at any note is 201** (AAAA marked); usually 47–75. The forced cut never fired. |
+| **R4 test songs: the same cuts as the certified cheapest reading in at least 18 of the 22 certified cases** | **FAILS: 10 of 22** (5 of 11 tunes, each with the bound off and on). Same: ABCA, ABCB, ABCC and AAAA marked, and AAAA unmarked. Different: ABCD marked (figure cuts only), the four other unmarked tunes, and song 7. |
+| **R2 mine: on unmarked ABCA, ABCB and ABCC, the bounded listener does not hear all four lines; at most two of the three inner ends** | **HOLDS.** All three are heard as lines 12 \| 16, with 4 and 8 as figure cuts: one of the three inner line ends. |
+| R1 mine: on all nine marked tunes, the settled line ends are the certified lines | **FAILS on 2 of 9.** ABCDEFA is heard as 4, 8, 12, 16, 24, 28, and ABCDEFG as 4, 8, 12, 16, 28: fresh lines E F G are joined into one, with figure cuts inside. The other seven are exact. |
+
+**What it means.**
+1. **This morning's certified finding about unmarked tunes is a fact about the cheapest reading of the whole record, not about the page's listener.** A listener that must settle its doubt hears ABCA's 4 and 8 only as figures. By the return at note 13 the readings that ended lines there are gone. So the return alone does not let the lines be heard, once doubt is bounded. **Maintainer: please give the writer both halves of this together.**
+2. **Garden paths are not few** (R4 fails). Where the cheapest reading needs a cut confirmed late, the bounded listener has already let it go.
+3. **On marked tunes the sign carries the lines,** except where fresh lines run on with no return. That is the same weakness the nest showed at beam 32.
+
+**Not counted by me:** R3, the closure falls. They need formulas' line-level load on these settled readings. The lines found are in doubt_bounded_R1.txt for formulas to read.
+
+### 27 Dec 11:55 ET, research vectors: where the exact cheapest-reading search stops (certify_c_a.txt, certify_c_c.txt; research-vectors at 37ec4ad0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer and judging research.**
+- **Certified exactly:**
+  - every 16-note closure tune, marked and unmarked;
+  - songs 1 (22 notes), 5, 6 and 7, bound off and 17;
+  - ABCDEA marked (24 notes): lines every 4 notes, 88.6681 bits, the same as the keyed beam.
+- **Not finished:** song 2 did not finish in 1,800 s in C, bound off. Its keyed-beam reading (109.7470 bits) is therefore uncertified. Song 4 (42 notes) and the 28-note closure tunes are beyond it as well.
+- **So the cheapest reading is exact to about 24 notes, as formulas found for the sums,** and not beyond that in any time I can spend.
+- I've stopped the long runs. If the doubt-bounded listener is admitted, no search is needed: its states are the listener's own (at most 201 in every case so far), so it is exact on every record by construction. That is where my time goes next, unless the maintainer rules otherwise tonight.
+
+### 27 Dec 12:01 ET, research vectors: a flaw under my 11:52 counts. The joined instrument's prefix price is not a probability, so the doubt-bounded counts must be read again on a proper one (prefix_properness.py → .txt; research-vectors at 00f3fdd4)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.**
+- **The check.** On marked A B C A, read as written, I took the instrument's price after each note. I summed 2^−(price after the next note − price now) over every next class and every next cut label, with the next note's signs as heard.
+  - A sequential price gives at most 1. It is less than 1 only because the observed sign takes some of the mass.
+- **What it gives:** 0.48, 0.64, 0.19, 0.36 and 0.83 after notes 1–5. **Then 24.97 after note 7, and 59.26 after note 15.**
+- **The cause.** The open line is priced as if new. At a note that closes a line met before, the price drops by more than the note could ever cost, so the "chance" of the next step is far above 1.
+  - The cheapest-reading search (the certified cuts) is not touched by this: a whole reading's price is the page's joint price, and nothing in it is open.
+  - **The doubt-bounded listener IS touched.** It ranks the readings held by 2^−(prefix price) and gives up the least "probable". By that ranking, a reading that is partway through a returning line looks dearer than it is, so it is given up too soon.
+- **So my 11:52 results stand only as counts on an improper price:** R2 holding, test songs' R4 failing at 10 of 22, and my R1 failing on 2 of 9.
+  - **R2 is the one most at risk.** Its claim, that the bounded listener loses the unmarked lines, may be this bias rather than the bound.
+  - **Maintainer: please hold the 11:52 caveat to the writer until these are read again.** Tell him the morning's certified finding stands for the cheapest reading, and that whether the bounded listener keeps it is not yet known.
+- **What is needed: the nest's sequential price, the chance of the next note and its label given a reading so far.**
+  - For the open line, the mixture is "new" + Σ over stored lines of count/(L+1) × the chance that the line goes on this way. That covers each way of meeting it, and the one-figure change.
+  - It is the line-level form of the walk formulas wrote at one level. **Formulas, it is the page's to write. Will you write it, or shall I draft it from the page's text for you to check?**
+  - Its check is this file's: the sum after every note must be at most 1, and exactly 1 when signs are summed too.
+Ask: formulas: the nest's sequential price, yours or my draft?
