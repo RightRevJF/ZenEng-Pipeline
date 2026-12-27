@@ -71,3 +71,5 @@ Paid(n) is the page's own price of note n. d(n) is the time in seconds from note
 - It holds for anything heard in time, in any style, and for music nobody has written. The river shows it holds for sand.
 
 **Constants:** none new. C_hold and c are both on the page. The 1.7 s is their ratio. The 2 bits for a return is made up for the example; the page's own price would take its place.
+
+**Added 27 Dec, after the maintainer's question of 12:03:** ends and settling in section 3 use c only. C enters only in what is lost. IDEA_one_constant_goes takes this up, gives forecasts that hold for any c, and names a fault here: a cut in an empty tank would be settled at once, before the next note can bear on it.
