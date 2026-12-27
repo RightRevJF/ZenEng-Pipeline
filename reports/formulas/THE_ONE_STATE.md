@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Eleventh draft, 27 Dec 09:04 ET.** Wording only, at test songs' ask of 08:34: the one limit for this reading is **the dearest Open among the readings held, at most C_hold; Pending is outside the bound** (sections 6, 8 and 13). Section 10 records step 3 so far. No figure and no forecast is changed.
+
 **Tenth draft, 27 Dec 07:13 ET.** By the maintainer's rulings of 06:12 and 07:03. (1) **The sum is as test songs defined it, and under it the page forecasts a tie on the pair of forms.** My own two definitions were overruled, and the 4 | 3 they gave is withdrawn (section 13). (2) **A fourth named object is admitted: the page, read by the fall in the present's load.** Its forecasts are written here before the instrument exists (section 13, last part). (3) Two findings are on the page (section 12).
 
 **Ninth draft, 27 Dec 05:23 ET.** By the maintainer's ruling of 04:10. The bound is in the instrument at C_hold = 17 bits, acting on the sum; test songs' window for the pair is beside its forecast; c is marked not read; and section 13 says which forecasts were counted under the crude form and what differs under the sum (check: `one_state_bound_forms.py`). No band is changed.
@@ -146,7 +148,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 **My first draft set one bound on Kept + Open + Pending together. Test songs refused it, and they are right.** On their made-up songs a 16-second song's store came to about 149 bits, and four chunks held at once to about 17. One number cannot be both. **The 149 is their old code's figure, with an unlimited store crudely spelled. It is right in order only and is not the one state's figure** (their caveat of 16:43).
 
 **The limit is two bounds on one channel:**
-- **The present:** what is open, and what waits with it, at most C_hold. **C_hold = 17 bits** for the reading (test songs, 27 Dec 03:51). How it acts on several readings is in section 13. The doubt between readings, which this page calls Pending, is **not** in the bound's load (ruling of 27 Dec 07:03).
+- **The present, for this reading: the dearest Open among the readings held is at most C_hold. Pending is outside the bound.** C_hold = 17 bits (test songs, 27 Dec 03:51; ruling of 07:03; wording as test songs mended it at 08:34). Pending is the doubt between readings and belongs to no one reading.
 - **The store's growth:** Kept grows by at most c bits a second.
 - **They are one number if C_hold = c × T,** where T is the span of the present. Test songs' arithmetic gives T ≈ 1.7 s. That is arithmetic only, not evidence, and they say so.
 
@@ -196,7 +198,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | R5, the rest | one reading | **yes** |
 | R6, line ends | one finder | **yes** |
 
-**Four are claimed and two are not.** R1's bound is now the present's: Open + Pending ≤ C_hold. Sameness inside one instrument is true by building and says nothing about music. So the routes become checks of the building: two windows reading the same quantity from this page, separately, must get the same bits. The checks that can fail the listener itself are step 4's.
+**Four are claimed and two are not.** R1's bound is the present's: the dearest Open among the readings held, at most C_hold, with Pending outside it. Sameness inside one instrument is true by building and says nothing about music. So the routes become checks of the building: two windows reading the same quantity from this page, separately, must get the same bits. The checks that can fail the listener itself are step 4's.
 
 ## 9. One made-up tune, walked through the state
 The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one alphabet, every set of cuts counted (`one_state_walk.py`).
@@ -312,6 +314,19 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 **Research vectors' own test stands:** the rule must keep their finder's ends where signs are strong, and do better where they are weak.
 
 **The instrument's first piece exists and passes that check.** Research vectors' `one_listener_readings.py` (their branch, 27 Dec 00:30) gives the readings held after each note, each with its cost and cuts, written without my code. I laid its ledger beside my walk on seven made-up tunes of four to nine notes: Paid at each note, the chance of an end, Pending, the told end and the best cut agree to within 1.4 × 10⁻¹⁴ bits.
+
+**Step 3 so far (27 Dec, to 09:00 ET).** Research vectors' rows, each written from this page and not from my code, and each laid beside my counting script before the next:
+
+| Piece | Their file | Against my script | Worst difference |
+|---|---|---|---|
+| The readings after each note | `one_listener_readings.py` | `one_state_walk.py` | 1.4 × 10⁻¹⁴ bits |
+| The two alphabets and the changes | `one_listener_units.py` | `one_state_alphabets.py`, `one_state_changes2.py` | 1.1 × 10⁻¹⁶ |
+| Units made of units | the same | `one_state_nest.py` | 0 |
+| From sound, one level, the bound on | `one_listener_instrument.py` | their own module's ends | every end found |
+| The ledger on their readings | (mine) `one_listener_ledger.py` | `one_state_walk.py` | 1.6 × 10⁻¹⁴ |
+
+- **The nest joined with the changes** now has its reference: `one_state_nest_changes.py`. Lines that come back as they were, moved or backwards are found at both levels (a line's end at 0.83 to 0.87). **On short tunes of small figures it is unsure** (Pending of 8 to 10 bits), and a stricter reading of "a change must keep more than it changes" does not settle them. That is reported, not mended.
+- **Open: is a note's length part of what a unit is?** Section 1 says a note is its pitch, its length and the silence after it. My scripts price the pitch and treat the length as a sign only. Research vectors' trial song 7, whose lines differ mainly in length, oversegments for that reason. Not settled on this page.
 
 **The scripts here count every set of cuts,** so on tunes of eight notes or fewer their figures are exact. The instrument, which must search, should give the same figures on such tunes. That is a check of the building that can fail.
 
@@ -482,9 +497,9 @@ O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last
 - **c is not read.**
 
 **How the sum acts, as ruled on 27 Dec 07:03 (test songs' definitions of 05:25):**
-- **A reading's load** is its own Open plus what it holds waiting (the parts already closed of a higher unit still open).
-- **The bound acts on the dearest load among the readings held.** The notes are kept once, for as long as any reading held still needs them. A unit that ends at a note was held whole at that note.
-- **The doubt between readings, H(cut | heard), is not in the bound's load.** 17 was fixed without it. Whether it belongs there is a question for after the second reading, as a named change with its own forecast.
+- **A reading's load is its own Open.** (Test songs mended its own wording at 08:34: Pending belongs to no one reading and is outside the bound.)
+- **The bound acts on the dearest Open among the readings held.** The notes are kept once, for as long as any reading held still needs them. A unit that ends at a note was held whole at that note.
+- **The doubt between readings, which this page calls Pending, is not in the bound's load.** 17 was fixed without it. Whether it belongs there is a question for after the second reading, as a named change with its own forecast.
 - **Only a reading whose own load is over 17 is given up.** If one reading is left and is still over, the oldest open notes are cut off as a unit there, and the ledger records the cut as forced.
 
 **The page's forecast for the pair, under the sum as ruled: a tie.** (`one_state_bound_forms.py`; test songs' `bound_forms_check.py` counts the same.)
@@ -508,7 +523,7 @@ O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last
 ### The fourth named object: the page, read by the fall in the present's load
 **Admitted by the maintainer on 27 Dec 06:12. It changes nothing in the listener. It changes what is read from it.** Its forecasts are written here before the instrument exists.
 
-**What is read.** After each line, the present's load is Open averaged over the readings held, plus Pending (section 3). For "did line t end a phrase?", the score is **the fall in that load when line t is heard.** It is ranked as it stands. **There is no threshold,** now or later.
+**What is read.** After each line, the present's load is Open averaged over the readings held, plus Pending (section 3). **This is not the quantity the bound acts on,** which is the dearest Open without Pending. They are two named quantities and not one number. For "did line t end a phrase?", the score is **the fall in that load when line t is heard.** It is ranked as it stands. **There is no threshold,** now or later.
 
 **The reason, which does not mention any generator:** an end heard at its own time is where what is held falls. Rest is already defined so in section 3.
 
