@@ -326,3 +326,35 @@ Two levels: lines are named units (20 bits for a new line's notes), and phrases 
   - **No phrase cut passes one half.** A returning opening line is already cheap in the line store (a reuse), so pointing at it as a phrase opening saves only a little more, and less than a phrase cut costs.
 - **Joined with formulas' forced cut, it may be enough.** The present's bound says a cut must come, and formulas showed it does not say where (section 9: three places tie). **The pointer breaks that tie toward the returning opening.** That is the same shape as the long-note sign: the bound says that a cut must be, and the pointer says where. Not counted together here.
 - **So the forecast band on G_R** would move from "0 to 0.10" to something above it with this mend, but by how much I have not counted, and I will not set it by looking at the generator. That is the maintainer's to rule (section 13).
+
+## Added 26 Dec, 21:45: the opening pointer counted TOGETHER with the bound (the maintainer's ruling of 21:03, item 4; `opening_pointer_forced.py` → `opening_pointer_forced.txt`)
+**Setup:**
+- Made-up line patterns only; judging research's generators were not opened.
+- The bound is on what is held open at once: a heard line is held as a chunk, its pointer log₂(types + 1). An open phrase holds the sum of its chunks, and may not pass C_hold.
+- C_hold = 17 (test songs' rough figure) and 27 (the ruling's ceiling).
+- Every cut set that keeps the bound is counted exactly. No signs.
+
+**At C_hold = 27 the bound bites on none of these patterns,** so the pointer is as it was alone: it raises cut chances before returning openings, and none passes one half.
+
+**At C_hold = 17 the bound forces cuts. The confound first:** with returns every three lines, the bound itself bites at three lines, so the first cut lands there even where nothing returns. So the return period was changed:
+
+| Made-up pattern (C_hold = 17) | Best reading, the bound alone | Best reading, the bound and the pointer |
+|---|---|---|
+| A B C D E F G H I J K L (nothing returns) | ABCDEFG \| HIJKL | **the same** |
+| A B C D A E F G A H I J (the opening every four) | ABCDAEF \| GAHIJ (where the bound bites) | **ABCD \| AEFG \| AHIJ**: before each returning opening (chances 0.41, 0.56) |
+| A B A C A D A E A F (the opening every two) | ABACA \| DAEAF (after an A) | **ABACAD \| AEAF** (before an A) |
+| A B C A B D A B E (a two-line opening every three) | AB \| C \| AB \| DABE | **ABC \| ABDABE** (before the returning opening) |
+| A B C A B C (a whole phrase returns) | ABC \| ABC | the same |
+
+**What it says:**
+- **Together they do what neither does alone.** The bound says a cut must come, and alone it puts the cut where the bound bites, the same as when nothing returns. The pointer alone raises the right chances, but settles nothing.
+- **Together, the cut falls just before the returning opening on every pattern where an opening returns, and nowhere else.** The control is unchanged.
+- **Against the ruling's four conditions:**
+  1. **It tells the listener nothing about music.** It is a way of naming a unit (by a known opening), the same kind of thing as formulas' changes.
+  2. **Its reason does not mention G_R.** It was built at 15:39 to price song 7's return at the figure level, where it found the return by cost alone, 4.7 bits cheaper.
+  3. **A new forecast elsewhere that could fail: on P1, "changed late" gains more than "changed early".** A line changed only at its end keeps its opening, so it can be named as a pointer to its own opening plus the rest; one changed at its start cannot. The draft's section 13 forecasts the two **within 1 bit**. **With the pointer the forecast is changed late above changed early by the pointer's saving,** about S × (K / line length) less a pointer, several bits for a 7-note line with a 3-note opening. That is not counted here, and if taken in it should be counted by formulas before the instrument. **If P1 reads them equal, the pointer is wrong.**
+  4. **Both objects are read:** the page with and without the pointer, as the ruling asks.
+- **Its limits:**
+  - **C_hold = 17 is test songs' rough figure.** At 27 the bound does not bite on these short patterns, so the pointer cannot settle cuts there. Whether the bound bites on the instruments' songs is for the build.
+  - **Only one level of nesting** is counted.
+  - **Formulas' near-and-far store is not counted here.** It is theirs to count beside this by noon.
