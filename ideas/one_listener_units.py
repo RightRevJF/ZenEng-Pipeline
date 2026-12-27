@@ -1,0 +1,48 @@
+"""Research vectors, 27 Dec, step 3 row 2-3: the unit price of THE_ONE_STATE (sections 1 and 7), written from the
+page's text for the readings, with switches, to be matched to formulas' counting scripts to the last decimal.
+A unit u heard after N units, with the store S of stored units and their counts, has chance
+    new(u) + sum over s in S of count(s)/(N+1) * given(u | s)
+where new(u) = 1/(N+1) * K^-len(u) * 2^-len(u). given(u | s), for len(u) = len(s):
+- a one-note unit is met again only as it was;
+- otherwise each way of meeting it again: as it was (1/2), backwards, turned over (about its first note), both (1/8
+  each; only with changes on); for each way, half the chance by PLACES (u is the form itself, inside the K classes) and
+  half by STEPS (u has the form's steps, its start paid evenly over the starts that keep the form inside the K classes);
+- with changes on, and len >= 3: one note changed, by places, 1/8 spread over the len x (K - 1) changed forms;
+- alphabet "places" or "steps" alone takes that half at full weight (steps: a one-note unit as it was).
+The store: if the best single source's term is above new(u), that source's count goes up; otherwise u is stored."""
+import math
+def steps_of(u): return tuple(b - a for a, b in zip(u, u[1:]))
+def n_starts(st, K):
+    pos = lo = hi = 0
+    for d in st: pos += d; lo = min(lo, pos); hi = max(hi, pos)
+    return sum(1 for x in range(K) if 0 <= x + lo and x + hi < K)
+def forms(s, changes):
+    out = [("as it was", 0.5 if changes else 1.0, s)]
+    if changes:
+        t = tuple(2 * s[0] - x for x in s)
+        out += [("backwards", 0.125, s[::-1]), ("turned over", 0.125, t), ("both", 0.125, t[::-1])]
+    return out
+def given(u, s, K, alphabet="each", changes=True):
+    if len(u) != len(s): return 0.0
+    if len(s) == 1: return 1.0 if u == s else 0.0
+    wp, ws = {"each": (0.5, 0.5), "places": (1.0, 0.0), "steps": (0.0, 1.0)}[alphabet]
+    p = 0.0
+    for _, pw, f in forms(s, changes):
+        if wp and all(0 <= x < K for x in f) and u == f: p += wp * pw
+        if ws:
+            n = n_starts(steps_of(f), K)
+            if n and steps_of(u) == steps_of(f): p += ws * pw / n
+    if changes and len(s) >= 3 and sum(a != b for a, b in zip(u, s)) == 1: p += 0.125 / (len(s) * (K - 1))
+    return p
+def units_chance(units, K, alphabet="each", changes=True):
+    store, n, p = {}, 0, 1.0
+    for u in units:
+        new = K ** -len(u) * 0.5 ** len(u) / (n + 1); tot = new; best, bp = None, 0.0
+        for s, c in store.items():
+            ps = c / (n + 1) * given(u, s, K, alphabet, changes); tot += ps
+            if ps > bp: best, bp = s, ps
+        p *= tot
+        if best is not None and bp > new: store[best] += 1
+        else: store[u] = store.get(u, 0) + 1
+        n += 1
+    return p
