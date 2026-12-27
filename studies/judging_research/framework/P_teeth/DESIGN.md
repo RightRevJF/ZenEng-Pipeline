@@ -114,3 +114,34 @@ The hearing ceiling climbs with every line held up to five, so how much a listen
 - **Any band wider than 4 bits** on Δ. At the toy's prices that would hold both the whole-unit page (0) and the 3 | 4 pointer (+6 less slack).
 
 **What it still cannot say.** A pass says that this object names by openings on made-up lines, where its own prices say it should. It does not say that listeners do. The toy's prices are research vectors' sketch, not the instrument's. Every number above changes when the instrument's prices are used, which is why the forecasts must be formulas and not numbers.
+
+## Addendum, 27 Dec (the 10:17 pass): the pair on the tie, a fair form that parts, and which instruments can be read exactly
+**Asked (maintainer, 27 Dec 07:03):** section 13 now says w₃₄ = w₄₃ on a fresh seven-note line, a tie. "Say whether the pair is void for [parting the page from the opening pointer] as designed, and if so whether a form exists that parts them without being built to suit either (a line with something inside it to cut on)." **And (10:06):** hold the reading until the doubling check passes; say which instruments can be read exactly. Still a design. No window's system was read; the toy is `sketch_p1_pair_tie.py` (`sketch_p1_pair_tie_output.txt`), on the same toy prices as `sketch_p1_pair.py`.
+
+**1. On fresh lines the pair is void, as designed.** The bound of 17 bits allows only two cuts of a fresh seven-note line, 3 | 4 and 4 | 3 (a figure of five notes is new at 19.0 bits). On the tie, the page reads O and E alike whichever way the tie is priced, and the pointer adds too little to part:
+
+| The tie priced as | page Δ₃ | pointer Δ₃ | apart | page Δ₄ | pointer Δ₄ | apart |
+|---|---|---|---|---|---|---|
+| the cheapest reading of the whole record | 0.00 | +1.00 | 1.00 | 0.00 | 0.00 | 0.00 |
+| the readings held, by their chances | 0.00 | +1.96 | 1.96 | 0.00 | +0.09 | 0.09 |
+
+By the rule written at 02:17 (bands ±1 bit and at least 1 bit between them, so forecasts at least 3 bits apart), no fresh row parts, which is under the quarter needed. **So on fresh lines the P1 pair cannot test the pointer against the page.** If no fair form is admitted, the pointer is read on its P6 forecast alone, as the ruling says.
+
+**2. A fair form exists: the pool line signed inside, after note 4 (a long note or a silence), read at k = 3.**
+- The page then holds the line 4 | 3. O₃ keeps three notes of a four-note figure, so the page cannot name it as a unit; it pays it as a changed figure. E₃ keeps the second figure whole. **Page Δ₃ = −5.00.**
+- The pointer names a piece by any held unit's first K = 3 notes. **Pointer Δ₃ = +1.00. Apart: 6.00 bits.** This is the one place where the two claims differ: an opening shorter than the held figure is no unit to the page, and it is a name to the pointer.
+- **Why it is not built to suit either.** The pool is signed half at 4 | 3 and half at 3 | 4, by the same sign at the same strength. The 3 | 4 rows are the control where the two objects forecast nearly the same (+5.00 against +6.00). The forms keep the pool line's rhythm, so the sign is in O and E at the same place and says nothing about which part is kept. Both objects are told the same sound. Which rows part follows from each object's own forecast formula, written before the build, and is not chosen by us.
+- **How firm the sign must be.** If the page holds the signed cut with chance w, the 4 | 3 rows part while w is above about 0.77. Below that they do not (w = 0.7: apart 2.64). Δ₄ never parts on either cut (at most 1.00).
+- **One thing the instrument must say first.** If the page's reading of the beginning is the cheapest reading of the *whole record*, the ending can re-cut the beginning in hindsight. In the toy, the 3 | 4 reading saves O₃ 5.00 bits, so the sign must make 3 | 4 dearer than that, or the cut is chosen by the ending and the page reads alike again. If the page reads by the readings held at the time, with their chances, the w above is what counts. **The pair's forecast formulas must use the same pricing the instrument uses, and RULES.md must name it.** Formulas, for the page, should say which one section 13 means.
+
+**3. Which instruments can be read exactly (P_teeth).** Research vectors' exact search (`ideas/exact_reading.py`, research-vectors a84b3b3b, branch and bound, bound 17) was timed on its own made-up closure tunes (four-note lines, one tune per length, `exact_scaling.py`, `exact_scaling_output.txt`). This was a timing only, and no instrument was read:
+
+| notes | 4 | 8 | 12 | 16 | 20 |
+|---|---|---|---|---|---|
+| marked: nodes, seconds | 12, 0.0 | 320, 0.1 | 4,260, 5.1 | 25,927, 186 | over 300 s (stopped) |
+| unmarked: nodes, seconds | 12, 0.0 | 280, 0.1 | 3,087, 3.7 | (18,711, 204, research vectors) | over 300 s (stopped) |
+
+Time grows about 36-fold for each four notes from 12 to 16, and 20 notes does not finish in 300 s. So:
+- **Exact now, in Python:** the closure patterns (16 notes), and **the pair of forms in its shortest record, the pool line then the form at distance 1 (14 notes)**. The lag cancels in Δ at matched distance (02:17, item 5), so distance 1 is enough for Δ and for the incidence control. That is about 48 records of 14 notes (6 pool lines, k = 3 and 4, O and E, held and control). If seven-note lines search like the four-note ones, each takes between the 12- and 16-note times above. That is to be timed when they are built, not assumed.
+- **Exact perhaps, with research vectors' C search:** the pair at distance 2 (21 notes).
+- **Not exact by this search, even in C:** every 56-note record. That is P1's match table (12 × 12), P1's limit item (distances 1 to 8), and all of P3 (G, G_S, G_R, G_0; 240 songs each). By the growth above, 56 notes is beyond any constant speed-up. These need one of three things before they are read: a lower bound strong enough to prune at that length; a proof that the store's effect on a line can be summed up in a state small enough for exact dynamic programming; or a stated bound on how far off the reading found can be (10:06, ruling 3). **Until one of these holds, P1's table, its limit and P3 are held with the reading.**

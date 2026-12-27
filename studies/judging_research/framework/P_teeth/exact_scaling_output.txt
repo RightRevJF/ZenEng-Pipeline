@@ -1,0 +1,11 @@
+# exact_scaling.py on research-vectors a84b3b3b, bound 17, limit 300 s per tune (27 Dec 10:17 pass); the marked run was stopped after ABCAB timed out (ABCABC, ABCABCA not reached)
+A 4 marked EXACT [4] 18.3561 12 nodes 0.0s
+AB 8 marked EXACT [4, 8] 36.8954 320 nodes 0.1s
+ABC 12 marked EXACT [4, 8, 12] 42.5683 4260 nodes 5.1s
+ABCA 16 marked EXACT [4, 8, 12, 16] 45.7686 25927 nodes 185.8s
+ABCAB 20 marked TIMEOUT >300s
+A 4 unmarked EXACT [2, 4] 17.8188 12 nodes 0.0s
+AB 8 unmarked EXACT [2, 4, 6, 8] 35.0461 280 nodes 0.1s
+ABC 12 unmarked EXACT [4, 6, 8, 12] 42.5287 3087 nodes 3.7s
+ABCAB 20 unmarked TIMEOUT >300s
+ABCA 16 unmarked EXACT [4, 8, 12, 16] 45.7686 18711 nodes 204s  (research vectors' own exact_unmarked_ABCA.txt, not rerun here)

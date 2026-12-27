@@ -271,3 +271,9 @@ Running table: `studies/bench/TABLE.md`.
   - THE_ONE_STATE section 13 says both that its gains hold where a line is a unit and that at 17 bits a seven-note line is kept as figures.
 - **So the forecasts are conditional on held units,** written as formulas by each window before the build. Only parting rows count, and the pair is void if under a quarter of the rows part. Refused: "about 10" and "about 0" as bands, an unconditional "alike", and any band wider than 4 bits.
 - **Standing:** no measure's standing changes.
+
+**The pass of 27 Dec 10:17: the pair on the tie, a fair form, and which instruments can be read exactly (`framework/P_teeth/DESIGN.md`, addendum; the maintainer's asks of 07:03 and 10:06; toy and timing only, no system read, the reading held).**
+- **On fresh lines the pair is void as designed.** The bound allows only the cuts 3 | 4 and 4 | 3. On the tie the page reads Δ₃ = Δ₄ = 0, and the pointer adds 1.00 bit (cheapest reading) or 1.96 (readings by their chances). That is under the 3 bits the parting rule needs.
+- **A fair form parts them:** the pool line signed inside after note 4, read at k = 3. The page holds 4 | 3 and reads Δ₃ −5.00, and the pointer reads +1.00, so they are 6 bits apart. The 3 | 4-signed half of the pool is the control where the two agree. It parts while the page holds the signed cut with chance above about 0.77, and only if the page does not re-cut the beginning in hindsight. The instrument must name its pricing first.
+- **Exact now:** the closure patterns (16 notes) and the pair in its shortest record (14 notes). **Not exact by the present search:** every 56-note record (P1's table and limit, all of P3). Those are held until a stronger bound, an exact recursion, or a stated gap exists.
+- **Standing:** no measure's standing changes.
