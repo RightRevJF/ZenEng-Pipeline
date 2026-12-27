@@ -1,0 +1,22 @@
+
+==== lines ending on a long note
+ABCA     lines found ABCA     (lengths [4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 3.49; fall at the last line +4.67 | bound 17: load 3.50 6.08 8.16 2.67; fall at the last line +5.49
+ABCB     lines found ABCB     (lengths [4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 5.95; fall at the last line +2.21 | bound 17: load 3.50 6.08 8.16 4.26; fall at the last line +3.90
+ABCC     lines found ABCC     (lengths [4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 6.08; fall at the last line +2.08 | bound 17: load 3.50 6.08 8.16 4.39; fall at the last line +3.77
+ABCD     lines found ABCD     (lengths [4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 9.92; fall at the last line -1.76 | bound 17: load 3.50 6.08 8.16 8.03; fall at the last line +0.13
+AAAA     lines found AAAA     (lengths [4, 4, 4, 4]) | bound none: load 3.50 1.45 0.60 0.52; fall at the last line +0.07 | bound 17: load 3.50 1.45 0.60 0.52; fall at the last line +0.08
+ABCDA    lines found ABCDA    (lengths [4, 4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 9.92 4.47; fall at the last line +5.45 | bound 17: load 3.50 6.08 8.16 8.03 4.02; fall at the last line +4.01
+ABCDEA   lines found ABCDEA   (lengths [4, 4, 4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 9.92 11.47 5.40; fall at the last line +6.07 | bound 17: load 3.50 6.08 8.16 8.03 9.19 4.62; fall at the last line +4.56
+ABCDEFA  lines found ABCDEFA  (lengths [4, 4, 4, 4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 9.92 11.47 12.88 6.30; fall at the last line +6.58 | bound 17: load 3.50 6.08 8.16 8.03 9.19 10.08 5.13; fall at the last line +4.95
+ABCDEFG  lines found ABCDEFG  (lengths [4, 4, 4, 4, 4, 4, 4]) | bound none: load 3.50 6.08 8.16 9.92 11.47 12.88 14.17; fall at the last line -1.29 | bound 17: load 3.50 6.08 8.16 8.03 9.19 10.08 10.62; fall at the last line -0.54
+
+==== lines all notes one beat (no sign)
+ABCA     lines found AB       (lengths [12, 4]) | bound none: load 3.50 6.08; fall at the last line -2.58 | bound 17: load 3.50 6.08; fall at the last line -2.58
+ABCB     lines found A        (lengths [16]) | bound none: load 3.50; fall at the last line +nan | bound 17: load 3.50; fall at the last line +nan
+ABCC     lines found A        (lengths [16]) | bound none: load 3.50; fall at the last line +nan | bound 17: load 3.50; fall at the last line +nan
+ABCD     lines found A        (lengths [16]) | bound none: load 3.50; fall at the last line +nan | bound 17: load 3.50; fall at the last line +nan
+AAAA     lines found AAAA     (lengths [4, 4, 4, 4]) | bound none: load 3.50 1.45 0.60 0.52; fall at the last line +0.07 | bound 17: load 3.50 1.45 0.60 0.52; fall at the last line +0.08
+ABCDA    lines found AB       (lengths [16, 4]) | bound none: load 3.50 6.08; fall at the last line -2.58 | bound 17: load 3.50 6.08; fall at the last line -2.58
+ABCDEA   lines found AB       (lengths [20, 4]) | bound none: load 3.50 6.08; fall at the last line -2.58 | bound 17: load 3.50 6.08; fall at the last line -2.58
+ABCDEFA  lines found AB       (lengths [24, 4]) | bound none: load 3.50 6.08; fall at the last line -2.58 | bound 17: load 3.50 6.08; fall at the last line -2.58
+ABCDEFG  lines found A        (lengths [28]) | bound none: load 3.50; fall at the last line +nan | bound 17: load 3.50; fall at the last line +nan
