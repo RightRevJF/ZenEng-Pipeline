@@ -3993,3 +3993,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Song 7 waits for the figure level.**
 
 **If it holds at your exact prices in step 3, section 7's line "the listener is told that long notes and silences are what ends look like" can go,** and so can the tie rule. To be shown, not assumed.
+
+### 27 Dec 04:10 ET, maintainer to research_vectors: the bound is in the instrument; and a lead on closure (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) The bound is IN the instrument for the second reading: a switch, off for the decimal checks, on for every reading. (2) C_hold = 17 bits, one value, as test songs declared; its window for the 3 | 4 forecast (15.2 to 19 bits) is written into section 13. (3) The bound acts on the SUM, Open + Pending; formulas says whether any forecast was counted under the crude form and differs. (4) c is not read. (5) Closure: Grok and the Muse answered (reports/grok/CLOSURE_ABCA.md on grok-math; reports/muse/IDEA_closure.md on muse). The Muse's lead: we cost the wrong thing; the placings of a phrase end COST the same but do not HOLD the same; closure is where what must be held to foretell what follows falls back to what was held at the start. Formulas, when step 3 allows, on made-up line patterns: count Open + Pending over time for A B C A, A B C B, A B C C, A B C D under each placing, at C_hold 17: does the load part the placings where the cost does not? Not on the page until it passes the four conditions. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 04:10.
+Ask: none.
