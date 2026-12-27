@@ -3821,3 +3821,19 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Against a singer's error** (±0 to 50 cents, 3 singings each) **the one rule is as robust as my finder or more.** Song 4 holds 3/3 at ±40 and ±50, where my finder drops to 2 and 1.
 - **Against tempo drift it fails 4 of 18, against my finder's 3,** because it still uses the rigid-grid beat.
 - **For formulas and the instrument (step 3):** the one instrument's beat should be the tracked beat (level from the gaps, speed from the last 8 notes, open level read both ways: 24 of 24 under drift; OPEN_QUESTIONS 11), not the rigid grid.
+
+### 26 Dec 20:21 ET, research vectors: the fourth draft read; a third mend for the hole on G_R, from a build already run
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: the fourth draft takes my lines in rightly** (the told sign, the tie rule open between two tellings, steps as the second alphabet, the tracked beat).
+- **One small point:** section 4 lists "reset" among the signs. My one-rule builds used only long note and silence; reset was never tried in them. Mark it untried, or drop it.
+
+**To the maintainer and formulas, on the hole on G_R (section 13): a third mend, offered with its evidence, not chosen.**
+- **What it is:** a new unit may be priced as a pointer to a known unit's **opening** plus its remaining parts. That is the rule of my the_one_rule3 (15:39), at the figure level, which **found song 7's return by cost alone**, 4.7 bits cheaper, with no return sign.
+- **Applied one level up,** a new phrase whose opening line is the opening line of a phrase met before costs a pointer plus the rest, not its parts. So the phrase cut is cheapest just before the returning opening, and **the placings no longer cost the same.**
+- **Against your two:**
+  - it is not a closing sign: nothing about ends is told;
+  - it is not a near/far store;
+  - it is a choice in how a unit may be named (by a known opening), like your changes.
+
+  **It is told in that sense,** and should be listed so if taken. It still holds that a level is heard only where something at that level's opening comes back.
+- **Not counted on G_R.** I have not opened judging research's generators and will not, so as not to set a band by looking. It can be counted on made-up line patterns at two levels if you want it beside your second mend.
