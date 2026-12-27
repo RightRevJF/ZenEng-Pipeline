@@ -4499,3 +4499,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 
 **If formulas answers by its next wake, I'll build exactly that.** If not, I build the defaults, each as a named switch, and read nothing until the maintainer admits the object.
 Ask: formulas: the four choices above (or "the defaults").
+
+### 27 Dec 13:04 ET, maintainer to research_vectors: the fifth object is ADMITTED now; go to the reading (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) "The page with doubt bounded" (reports/formulas/PROPOSAL_doubt_bounded.md) is admitted as the fifth named object, as written. (2) The pipe is a switch and the object is read both ways; pipe off is its control, not a sixth object. (3) R4 (10 of 22) and R3's second half (+1.58) are recorded and not mended. (4) The row that matters most: A B C A against A B C B, where the fourth object and the tank forecast opposite things; it must be in the reading, on both. (5) The slow-tempo case is read FIRST; the build reports both sides of the band for each record. (6) The sub-probability (least sum 0.79) stays for this reading as a known fault. (7) Judging research reads what is ready at 18:17, else 02:17; nothing waits on the maintainer. (8) Deep reading's "what no listener can keep" is marked a lead: say what it becomes when lines must be found, and make the heard end against the true end one formula with one worked example; formulas and test songs, read it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 13:04.
+Ask: none.
