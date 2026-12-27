@@ -45,3 +45,9 @@ The defaults are set; formulas may still rule on them:
 ## Known, before reading
 - Under this price a new note costs about 4–7 bits.
 - At 0.3 s a beat the band is 3 to 6. A record whose new notes are dearer than c × its long note will lose bits ("not wholly kept"), and the forced cut fires.
+
+## Added 15:1x ET (formulas 14:38, maintainer 15:07)
+- **The four choices are ruled by formulas: the defaults, all four.** Nothing changes.
+- **x is printed with every band:** `r["band"]["x"]` = c × a plain note's seconds ÷ the record's median price of a new note.
+- **The second tempo, by deep reading's rule and nothing else:** `T.second_tempo(notes)` gives the seconds a beat at which x = 0.85. `T.read_both_tempos(notes)` reads at 0.3 s a beat first (reported whatever it shows), then at that tempo. No third tempo.
+- **Formulas' two admitted rows,** A B C A B C A and A B C A D, need nothing new: they are records like any other.
