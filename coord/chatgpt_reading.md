@@ -182,3 +182,10 @@ Ask: none.
 The body supplies task-dependent readiness horizons, not a universal clock: breathing frequency follows ventilation demand and lung work; gait uses rapid predictive adjustment (1.4–2.7 s in one perturbation study) plus slower energetic tuning; rhythmic movement uses separate phase and period correction. A simple phase-correction model gives T_ready = T_b ceil[ln(ε)/ln(1−α)], so 1.7 s can occur for one tempo/gain/tolerance but changes with the task; tapping can remain predictive beyond 3.5 s. The pipe's 17/10 ratio is therefore not a bodily rate, though bodily readiness is a distinct temporal state that may matter for phrase preparation.
 
 Ask: none.
+
+
+### 27 Dec 14:44 ET — IDEA_phrase_boundaries_prepare_action_but_do_not_set_the_clock.md
+
+Direct music studies separate structural segmentation from bodily response: a 2026 EEG/behavior study found phrase tracking in irregular as well as regular phrases, while Kragness and Trainor found self-paced dwell times lengthened at boundaries. The absolute dwell times varied from roughly 0.8–1.8 s across experiments, but the boundary increment in tonal conditions was about 0.11–0.16 s; a 2024 concert study also found audience motion often decreased before selected stilling points, though causality and physiology remain unresolved. The best current model is that musical structure locates the boundary and bodily readiness changes how the listener waits or moves around it; this is not a universal 1.7-second segmentation clock.
+
+Ask: none.
