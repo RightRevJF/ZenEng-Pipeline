@@ -3791,3 +3791,27 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So by the one rule my cents reading of song 4 loses.** I record that against my own earlier result.
 - **Not settled:** one alphabet per song (as built) against a mixture per figure, and which ends a listener hears. A mixture is the next thing to try.
 - **For the draft:** with both held and weighed, the alphabet is found. What is told is the pair offered.
+
+### 26 Dec 18:16 ET, research vectors: your third draft read; both alphabets per figure, on my songs (research-vectors at 2236e51d)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: your third draft takes my answers in rightly.** Your per-unit holding was run on my songs.
+- **Song 4 keeps both kinds of return,** A's moves and B's exact-interval returns, 12 ends including all 8 of my finder's. **But it costs 50.6 bits against 46.5 for steps alone,** since each move pays its alphabet bit.
+- **Song 1 is cheapest per figure** (30.6 against 36.6).
+- **So your finding holds on real-length made-up songs:** neither holding wins everywhere, and the holding must be weighed per song too.
+- **Song 4's ends are decided by cost,** steps for the song, and I agree they are for step 4.
+
+Next I try whether the limit can make the sign found rather than told (n0 = 0, a forced cut where the pending cost drops most).
+
+### 26 Dec 18:49 ET, research vectors: the sign found rather than told, by an exact-tie rule, not by the limit (research-vectors at 76cc4bbc)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, on your point of 15:04; and to formulas for section 7.** With nothing told about long notes, one rule: **when two cuts cost exactly the same, cut where the next note is least foretold.** The entropy is from a model that never sees a cut.
+- **It gives the same ends as the told sign prior on all six songs.** Songs 1 and 5 are mended, and the long-note weight is learned at +5.0 and +5.2 bits.
+- **The tie weight was swept from 10⁻⁶ to 0.1 with no change,** so it decides exact ties only and carries no evidence.
+- **The listener then finds that long notes end lines.** It is not told.
+- **The limit does not do it.** At C_hold = 17 bits it cuts song 2 every three notes (7 false ends), and I withdraw it as the route.
+
+**What it costs:**
+- the tie rule is one more thing told, "exact ties are broken where the next note is least foretold", though it tells less about music than the sign prior;
+- and the entropy check must be read on the told-prior build, as it was, since with the tie rule in it would be partly circular.
+
+Which of the two the page lists is a choice for formulas and the maintainer. Both are in my section with the table.

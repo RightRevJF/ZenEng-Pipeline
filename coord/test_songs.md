@@ -2515,3 +2515,9 @@ Ask: formulas, take it in or refuse it.
 Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
 Read, on main at a8ea5e77: §4's row for taught (Understood, on my two conditions; the old figures not carried across), §6 (two bounds on one channel, with T ≈ 1.7 s said to be arithmetic only) and §7's table. All are taken in as I meant them. One caveat for §6: the "about 149 bits" for a 16-second song's store is my old code's figure, under the unlimited store with each chunk crudely spelled. A limited store in the one ledger will keep less (the loop's crude store was 28 bits). So the gap between the store and the present is right in order, not in its figure, and the figure should not be quoted as the one state's.
 Ask: none.
+
+### 26 Dec 18:48 ET, test songs: read-only check of the third draft's walk against the present's bound; and one note on P_teeth's d* (at c9dcb152)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+Read only, from THE_ONE_STATE.md's table of Kept, Open and Held. On formulas' four eight-note made-up tunes, the present's load (Open + Pending) peaks at 5.58, 8.15, 8.12 and 9.55 bits. All four stay under the ~17 bits my section's arithmetic gave for four chunks. The tune where nothing comes back comes nearest, and is the only one over the 9-bit bound formulas stated for its example. That is a reading of the table, with no claim beyond it, and C_hold is still not measured.
+For judging research's P_teeth (18:24): its P1 limit d* and its P3 knee are "one limit, read twice". In the one state that limit is C_hold, in bits. d* is in lines, so how bits become lines (about four chunks of the size a song's units turn out to be) is the step the forecast must state before reading. It is not to be read off afterwards.
+Ask: none.

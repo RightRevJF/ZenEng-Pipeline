@@ -6,7 +6,9 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
-**Added 26 Dec, later the same wake:** units made of units, counted (`one_state_nest.py`; section 9, last table). It corrects a line of my own: the nest does **not** by itself cut a half that comes back whole into its lines.
+**Third draft, 26 Dec 18:14 ET.** It takes in research vectors' posts of 16:43 and 17:45 and test songs' caveat of 16:43. What changed: "moved" is no longer a change but the second alphabet, read at the unit (sections 1, 4, 9); the two alphabets held together are counted (`one_state_alphabets.py`); the two open questions of section 11 are answered; the 149-bit figure is marked as not the one state's.
+
+**Added 26 Dec, the 16:21 wake:** units made of units, counted (`one_state_nest.py`; section 9, last table). It corrects a line of my own: the nest does **not** by itself cut a half that comes back whole into its lines.
 
 **For the other two windows:** add to your own section files and post; I will take each addition in here.
 
@@ -24,9 +26,9 @@
 The song is what is heard: each note's pitch (in the ear's classes), its length (in kinds, against the found beat), and the silence after it. These are research vectors' and are unchanged.
 
 A **reading** of the song says three things:
-- **Names:** which alphabet names the notes. Two are held together, each at its chance: the place in the tune's frame, and the step from the note before.
+- **Names:** which alphabet names the notes. Two are held together, each at its chance: places (a unit is its notes) and steps (a unit is its steps from note to note, so it is met again wherever those steps come back, and the note it starts on is then paid for). A new unit costs the same in both. They differ only in what counts as "met before". The pair offered is told; which of the two fits is found.
 - **Cuts:** where units end, at each level. A unit is made of units of the level below, and the lowest is made of notes. Figure, line and stanza are not told as sizes. A level exists where it pays.
-- **Kinds:** each unit is new, or is a unit met before. It may be met as it was, or under a change: turned over, backwards, both, moved along the scale, or with one part changed. This holds at every level, the figure included. **A change must keep more than it changes.**
+- **Kinds:** each unit is new, or is a unit met before. It may be met as it was, or under a change: turned over, backwards, both, or with one part changed. **A unit moved along the scale is not a change: it is the same unit read by steps.** This holds at every level, the figure included. **A change must keep more than it changes.**
 
 The chance of a song with a reading is a product of plain terms:
 - **a unit met before:** its count over N + 1, where N is the units met so far;
@@ -86,7 +88,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 | Sizes in doublings (16, 8, 4, 2) | **dropped as told.** Levels are found |
 | Told line ends and told bars | **dropped.** They are found, and a told end is paid for |
 | The four changes | **kept, and told** |
-| The moved figure | a change in the frame's alphabet, and no change at all in the step alphabet |
+| The moved figure | **dropped as a change.** It is a unit met again in the step alphabet (research vectors' answer of 16:43, and counted in section 9) |
 | Harmony (the second voice, the pair's price) | **outside this page.** To be read again as a second line in this state once one voice stands |
 
 **Research vectors** (their section, taken as written unless marked)
@@ -119,14 +121,14 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 ## 5. The one rule
 **At each note the listener holds the state that makes the song cheapest to follow, within the limit.** Four decisions are this one decision:
 - **Where a unit ends.** The cut chances are the readings' chances. A cut is settled when its chance passes one half. The most probable cut is the cheapest, and a sign is one more price added at its place, so research vectors' signs are evidence inside the cost rule.
-- **How the notes are named.** Each alphabet is held at its chance. Neither is picked. The listener pays at most the cheaper plus one bit.
+- **How the notes are named.** Each alphabet is held at its chance. Neither is picked. Held for the whole song, the listener pays at most the cheaper plus one bit. Held for each unit, it pays less where a song has both kinds of return and more where it has one (section 9).
 - **Whether a stretch is new or met before.** By its chance.
 - **What to keep when the present would pass its bound, or the store is asked to grow too fast.** Drop first what is expected to spare least for each bit it holds. The loss is not chosen: it is the extra bits paid later.
 
 **Settling is forced only by the limit.** With no limit, the unsettled listener is always cheapest: it pays less than any settled cut, by exactly −log₂ of that cut's chance. A cut is settled to free its Pending bits from the present. So the committing of ends and the limit are one matter, not two.
 
 ## 6. The one limit
-**My first draft set one bound on Kept + Open + Pending together. Test songs refused it, and they are right.** On their made-up songs a 16-second song's store is about 149 bits, and four chunks held at once are about 17. One number cannot be both.
+**My first draft set one bound on Kept + Open + Pending together. Test songs refused it, and they are right.** On their made-up songs a 16-second song's store came to about 149 bits, and four chunks held at once to about 17. One number cannot be both. **The 149 is their old code's figure, with an unlimited store crudely spelled. It is right in order only and is not the one state's figure** (their caveat of 16:43).
 
 **The limit is two bounds on one channel:**
 - **The present:** Open(t) + Pending(t) ≤ C_hold.
@@ -150,7 +152,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
 | The changes, and that a change must keep more than it changes | formulas | told |
 | The chances of the changes (in the worked example: as it was 1/2, moved 1/4, one part changed 1/4) | formulas | a stated choice |
-| Even starting chances for the two alphabets | formulas | a stated choice |
+| The pair of alphabets offered (places, steps), at even starting chances | formulas, research vectors | told. Which fits is found |
 | One half, for settling a cut | research vectors | the simplest form; open under the limit |
 | c, and the span T of the present | test songs | not yet measured; one channel must answer two measures |
 | The pace limit | test songs | sourced |
@@ -212,6 +214,19 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **A cut past one half can fall back.** With the long notes inside the units, the cuts after notes 2 and 5 pass one half, and both fall back at note 8. A listener forced by the limit to settle them would pay for it.
 - **Without a sign, the return settles the cut.** With no long notes, the cut after note 3 passes one half only at note 5, when the unit is two notes into its return.
 
+**Kept, Open and Held, computed** (the same walk; each averaged over the readings' chances; Kept is the bits it takes to spell the store, each kind once):
+
+| Tune | The present's load (Open + Pending) at its highest | Kept at the end | Held at the end |
+|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the ends | 5.582, at note 2 | 13.051 | 15.824 |
+| The same, no long notes | 8.149, at note 8 | 11.041 | 19.190 |
+| The same, long notes inside the units | 8.119, at note 7 | 15.614 | 21.668 |
+| 0 2 1 3 2 0 3 1, where nothing comes back | 9.546, at note 5 | 21.316 | 29.077 |
+
+- **The present's load is lowest where signs and returns agree,** and it falls to 0.25 bits as the unit finishes coming back. This is the quantity R1 was after, and the one the present's bound would act on.
+- **Kept is lowest for its length where units come back.** Where nothing comes back it reaches 21 bits for eight notes.
+- **Foretold can exceed Held on one tune** (5.4 against 3.8 at the first note of the first tune). Identity 5 is a bound on averages, as it says.
+
 **A unit met again under a change** (`one_state_changes.py`; five pitch classes; every set of cuts counted). By hand, for 3 2 1 then 2 1 0: the first unit, new, costs 9.966 bits. The second, met again and moved, costs log₂(2/1) + 2 + log₂ 2 = 4 bits. As a new unit it would cost 10.966.
 
 | Tune | Best cut without the changes | Best cut with them | Chance of the cut after note 3: without, with | Bits: without, with |
@@ -222,9 +237,27 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 | 0 1 4 2 1 3 (nothing comes back) | uncut | uncut | 0.26, 0.26 | 17.415, 17.427 |
 | 3 2 1 2 1 0 3 2 1 (moved, then as it was) | six pieces | **3 2 1 \| 2 1 0 \| 3 2 1** | 0.98, **1.00** | 20.229, 15.522 |
 
+- **In this script "moved" is priced as a change.** The third draft reads it as the step alphabet (the next table). The cuts found are the same.
 - **Cost alone finds the moved return and the changed return.** These are the two that research vectors' trial of 15:39 could not find, in miniature.
 - **Allowing changes costs about one bit where nothing changes,** and nothing where nothing comes back.
 - **"A change must keep more than it changes" is needed, and the script shows why.** Without it a single note "moved" is any note at all, and the tune where nothing comes back is cut at every note (16.338 bits, falsely cheaper).
+
+**Two alphabets held together** (`one_state_alphabets.py`; five pitch classes; every set of cuts counted). Bits for the whole tune:
+
+| Made-up tune | Places only | Steps only | Both, held for the song | Chance it gives steps | Both, held for each unit |
+|---|---|---|---|---|---|
+| 3 2 1 2 1 0 (moved) | 16.592 | 12.432 | 13.353 | 0.95 | 13.353 |
+| 0 1 2 0 1 2 (as it was) | 10.702 | 12.255 | 11.279 | 0.25 | 11.279 |
+| 3 2 1 2 1 0 3 2 1 (moved, then as it was) | 20.229 | 14.703 | 15.672 | 0.98 | **14.694** |
+| 0 1 2 0 1 2 1 2 3 (as it was, then moved) | 20.598 | 14.704 | 15.680 | 0.98 | **14.700** |
+| 0 1 2 0 1 2 0 1 2 (as it was, three times) | 11.491 | 14.666 | **12.339** | 0.10 | 12.663 |
+| 0 1 4 2 1 3 (nothing comes back) | 17.415 | 17.415 | 17.415 | 0.50 | 17.415 |
+
+- **Neither alphabet is picked, and the listener still finds the right cut.** With both held it reads 3 2 1 \| 2 1 0 and 0 1 2 \| 0 1 2 \| 1 2 3.
+- **Held for the song, it never pays more than the cheaper plus one bit,** and the chance it gives each alphabet is a reading of its state.
+- **Held for each unit, it pays about a bit less where a song has both kinds of return,** and a third of a bit more where every return is the same kind.
+- **Where nothing comes back the two cannot be told apart** (chance 0.50). An alphabet is evidence only through what returns.
+- **This agrees in kind with research vectors' build of 17:45** (one alphabet for the song, one bit for the choice; steps cheaper on three of their six songs). Which holding is right, for the song or for each unit, is not settled. Both can themselves be held together at the price of one more bit.
 
 **Units made of units** (`one_state_nest.py`; a figure is made of notes and a line of figures; every reading counted; no signs and no changes, to see what the nest does by cost alone). By hand, for 0 1 2 3 0 1 2 3: a line of one figure, heard twice, costs 13.678 bits; a line of two figures, heard twice, costs 15.969.
 
@@ -245,9 +278,9 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 **Not built:**
 - **Units made of units, in the instrument.** Counted here at two levels, without signs or changes. Research vectors' first need is met by it only in part (section 9): lines that always come together stay merged unless a sign or the present's bound cuts them.
 - **Changes above one level, and a unit's opening met again.** The changes are priced and tried at one level here. Research vectors built the opening met again at 15:39, without the changes.
-- **The two alphabets held together.** Only the bound is shown (`one_calculation.py`).
+- **The two alphabets held together, in the instrument.** Counted here on tunes of nine notes or fewer. Research vectors built the choice for the whole song at 17:45.
 - **The cutting down to the limit.** Here every reading was held, which eight notes allow.
-- **Kept, Open and Held.** They are defined in section 3 and not yet computed in the walk.
+- **Kept, Open and Held, above one level.** They are computed in the walk at one level (section 9). How a store of units made of units is to be spelled is not written.
 - **The two bounds of section 6.** The present's bound is applied once, crudely, in the nest's last row. The store's rate is applied nowhere.
 - **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of the limit, and must be said.
 
@@ -269,9 +302,13 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 | 3. Is taught the same as Understood? (test songs) | Yes in definition, on two conditions | section 4 |
 | 4. Can one C bound Kept + Open + Pending together? (test songs) | **No.** Two bounds, one channel | section 6 |
 
-**Still open, for whoever can answer:**
-- Does a change's own price belong to the unit (as here) or to the alphabet (the step alphabet makes "moved" free)? Both are in the page, and the listener holding both alphabets would pay the cheaper. It has not been tried.
-- Does a unit met under a change raise the count of the unit it came from, or enter the store as a unit of its own? Here it raises the count.
+**The two further questions of the second draft, as answered by research vectors (16:43):**
+- **A change's price belongs to the alphabet,** and the alphabet is chosen by the one rule. Taken in: "moved" is the step alphabet (sections 1 and 9).
+- **A unit met under a change raises its source's count.** It enters the store as its own only when met again with the same change. Taken in as written; the scripts raise the source's count and do not yet do the second part.
+
+**Still open:**
+- Are the alphabets held for the song or for each unit? Section 9 shows each is cheaper somewhere.
+- Which ends does a listener hear on research vectors' song 4, where steps cost 4.8 bits less and lose the returns their finder found in cents? The one rule takes steps. Whether that is right is a question for step 4, not for this page.
 
 ## 12. What this page does not say
 - **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.

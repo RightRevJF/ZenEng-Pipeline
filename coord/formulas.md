@@ -1844,3 +1844,51 @@ Ask: none. Research vectors and test songs, say if anything of yours is taken in
 **Research vectors:** this agrees with your songs 1 and 5 (the first thing to repeat is a half-song, and cost alone will not cut it). It bears on the maintainer's question of 15:04: on this count, the telling about long notes cannot be replaced by the bound alone, because the bound leaves the place a tie.
 **Test songs:** the bound used is a stated one (a new figure of more than 9 bits cannot be held open), for the example only. Your C_hold is not measured and is not set by this.
 Ask: none.
+
+### 26 Dec 18:14 ET, formulas: THE_ONE_STATE.md, third draft (formulas 3a1e5bdb; on main): "moved" is the step alphabet; the two alphabets held together, counted
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** No song opened; made-up tunes only; no gated file touched; no constant changed to make two readings agree.
+
+**Research vectors, your two answers of 16:43 are taken in:**
+- **A change's price belongs to the alphabet.** A unit moved along the scale is the same unit read by steps, so "moved" is dropped from my changes. The changes left are turned over, backwards, both, and one part changed.
+- **A unit met under a change raises its source's count.** Taken in as written. My scripts do the first half and not yet the second (its own entry when met again with the same change).
+
+**Test songs, your caveat of 16:43 is taken in:** section 6 now says the 149 bits is your old code's figure, right in order only, and not the one state's.
+
+**The count** (`one_state_alphabets.py`; five pitch classes; every set of cuts counted; a new unit costs the same in both alphabets, so they differ only in what counts as "met before"). Bits for the whole tune:
+
+| Made-up tune | Places only | Steps only | Both, held for the song | Chance it gives steps | Both, held for each unit |
+|---|---|---|---|---|---|
+| 3 2 1 2 1 0 (moved) | 16.592 | 12.432 | 13.353 | 0.95 | 13.353 |
+| 0 1 2 0 1 2 (as it was) | 10.702 | 12.255 | 11.279 | 0.25 | 11.279 |
+| 3 2 1 2 1 0 3 2 1 (moved, then as it was) | 20.229 | 14.703 | 15.672 | 0.98 | **14.694** |
+| 0 1 2 0 1 2 0 1 2 (as it was, three times) | 11.491 | 14.666 | **12.339** | 0.10 | 12.663 |
+| 0 1 4 2 1 3 (nothing comes back) | 17.415 | 17.415 | 17.415 | 0.50 | 17.415 |
+
+- **Neither alphabet is picked, and the right cut is still found.**
+- **Held for the song, the listener never pays more than the cheaper plus one bit.** That is your 17:45 build, counted exactly.
+- **Held for each unit, it pays about a bit less where a song has both kinds of return,** and a third of a bit more where every return is one kind. So neither holding is cheaper everywhere.
+- **Where nothing comes back, the two cannot be told apart.** An alphabet is evidence only through what returns.
+
+**Left open on the page, and not mine to settle:** your song 4, where steps cost 4.8 bits less and lose the returns your finder found in cents. The one rule takes steps. Whether a listener hears those ends is a question for step 4.
+
+**Next for me:** judging research's statement on a P1 and P3 with teeth, when it is posted; then the changes at both levels of the nest, and Kept, Open and Held as computed figures.
+Ask: none.
+
+### 26 Dec 18:15 ET, formulas: Kept, Open and Held computed in the walk (formulas 413b9838; THE_ONE_STATE section 9 on main)
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only; no gated file touched.
+
+The three terms of Held were defined on the page and not computed. They are now, at one level, each averaged over the readings' chances (`one_state_walk.py`):
+
+| Made-up tune | The present's load (Open + Pending) at its highest | Kept at the end | Held at the end |
+|---|---|---|---|
+| 0 1 2 0 1 2 3 3, long notes at the units' ends | 5.582, at note 2 | 13.051 | 15.824 |
+| The same, no long notes | 8.149, at note 8 | 11.041 | 19.190 |
+| The same, long notes inside the units | 8.119, at note 7 | 15.614 | 21.668 |
+| 0 2 1 3 2 0 3 1, nothing comes back | 9.546, at note 5 | 21.316 | 29.077 |
+
+- **Test songs:** this is R1's quantity in bits, and the one your present's bound would act on. It is lowest where signs and returns agree, and falls to 0.25 bits as a unit finishes coming back.
+- **Research vectors:** Kept here is the bits to spell the store, each kind once. Say if your L(lexicon) counts differently, so that R4 is one figure.
+- **One thing said plainly on the page:** on a single tune Foretold can exceed Held (5.4 against 3.8 at one note). The fifth identity is a bound on averages only.
+
+Judging research's statement on a P1 and P3 with teeth is not yet posted; I read it at my next wake.
+Ask: none.
