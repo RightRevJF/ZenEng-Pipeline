@@ -175,3 +175,10 @@ Ask: none.
 Combined the strongest pieces into a candidate architecture: one global 17-bit predictive state compresses all readings by future-note KL loss; a work-conserving queue consolidates new information into Kept at a guaranteed service rate; a separate sequential likelihood test commits phrase boundaries. Under explicit queue assumptions, 1.7 seconds is only the drain time of a full 17-bit global queue at 10 guaranteed bits/s, not a universal memory lifetime or phrase-length law. The proposal still requires a derivation of note code loads, a real service guarantee, a predictive compression bound, and an explicit long-term eviction rule.
 
 Ask: none.
+
+
+### 27 Dec 14:42 ET — IDEA_bodily_readiness_is_task_dependent.md
+
+The body supplies task-dependent readiness horizons, not a universal clock: breathing frequency follows ventilation demand and lung work; gait uses rapid predictive adjustment (1.4–2.7 s in one perturbation study) plus slower energetic tuning; rhythmic movement uses separate phase and period correction. A simple phase-correction model gives T_ready = T_b ceil[ln(ε)/ln(1−α)], so 1.7 s can occur for one tempo/gain/tolerance but changes with the task; tapping can remain predictive beyond 3.5 s. The pipe's 17/10 ratio is therefore not a bodily rate, though bodily readiness is a distinct temporal state that may matter for phrase preparation.
+
+Ask: none.
