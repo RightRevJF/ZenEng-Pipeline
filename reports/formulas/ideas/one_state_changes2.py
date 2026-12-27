@@ -16,6 +16,9 @@ import itertools, math
 K = 5
 WAYS = (("as it was", 0.5), ("backwards", 0.125), ("turned over", 0.125), ("both", 0.125))
 P_ONE = 0.125
+MIN_REL = 2      # the fewest notes a unit needs to be met again by steps, backwards or turned over.
+                 # 2 is the rule as first written and as research vectors matched it on 27 Dec 08:10.
+                 # 3 is the stricter reading of "a change must keep more than it changes" (see one_state_nest_changes.py).
 
 
 def steps(u):
@@ -44,7 +47,7 @@ def given(u, s, changes=True):
     """Chance of hearing u when the stored unit s is met again."""
     if len(u) != len(s):
         return 0.0
-    if len(s) == 1:
+    if len(s) < MIN_REL:
         return 1.0 if u == s else 0.0
     ways = WAYS if changes else (("as it was", 1.0),)
     p = 0.0
