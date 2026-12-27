@@ -394,3 +394,8 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
   - **Under the three drifts it holds 18 of 18** (the tracked beat alone: 16; the rigid grid: 14).
   - Song 2's two misses are mended, as the_open_level found.
 - **Added 27 Dec, 00:10: the module under a singer's error** (`one_listener_cut_sung.txt`): 3 of 3 singings keep its clean ends at every width up to ±50 cents on songs 1, 2, 4, 5 and 6, and song 7 at ±50 keeps 2 of 3. That is the_one_rule_robust's figure, so the open beat level costs nothing against pitch error.
+
+## Added 27 Dec, 00:40: the readings interface for step 3, and the decimal check passed (`one_listener_readings.py` → `one_listener_readings.txt`)
+- **What it is:** after each note, every reading held, with its cost and cuts, cheapest first. It uses section 1's prices: count over N + 1, or 1/(N + 1) then 1/K and a half per note; an open unit priced as going on. It is **written independently of formulas' scripts.**
+- **The check:** on the page's worked tune (0 1 2 0 1 2 3 3, long notes at 3, 6 and 8, K = 4, signs fixed at 3/4 and 1/4 for this check only, by the ruling of 00:06), it gives **every note's Paid, chance of an end, and Pending equal to section 9's table to its three decimals.** It also gives paid in all 19.859, told end 0.284 and best cut 20.905.
+- **Not yet:** Foretold (it needs the second hearing), the second alphabet, the changes, the nest, the opening pointer, the learned signs, and a beam for tunes past 12 notes. Those are step 3 with formulas from 08:00.

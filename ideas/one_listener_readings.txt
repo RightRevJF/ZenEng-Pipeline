@@ -1,0 +1,10 @@
+formulas' worked tune 0 1 2 0 1 2 3 3, long notes at 3, 6 and 8, K = 4, signs fixed at 3/4 and 1/4
+  note 1: paid 3.000; chance a unit ends here 0.250; pending 0.811
+  note 2: paid 3.193; chance a unit ends here 0.250; pending 1.403
+  note 3: paid 3.202; chance a unit ends here 0.750; pending 1.962
+  note 4: paid 1.678; chance a unit ends here 0.083; pending 1.529
+  note 5: paid 0.866; chance a unit ends here 0.045; pending 0.611
+  note 6: paid 0.516; chance a unit ends here 0.997; pending 0.227
+  note 7: paid 4.590; chance a unit ends here 0.250; pending 1.029
+  note 8: paid 2.814; chance a unit ends here 0.821; pending 1.733
+paid in all 19.859; told it has ended 0.284; together 20.143; best cut 20.905 (the page: 19.859, 0.284, 20.143, 20.905)
