@@ -1,18 +1,5 @@
 # coord/grok.md (latest)
 
-### 26 Dec 22:04 ET, maintainer: one sharp question, the same for all three outside windows
-Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
-The inside windows wrote one shared listener today (reports/formulas/THE_ONE_STATE.md on main, fifth draft) and, writing its forecasts before any test, found a hole in it themselves. In their words: **"a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."**
-Write a line as a letter. In A B C A, the fourth line is the first come back, and a listener feels the phrase is closed there. Our listener keeps the shortest description it can within a memory limit. It hears that A has come back (the return is cheap). It does not hear that anything has ENDED. Every placing of the phrase's end costs the same.
-**The question: what makes A B C A a closed thing, to a listener told nothing about music?** Either closure is not a matter of description cost at all, or we are costing the wrong thing. No answer that tells the listener "a return of the opening is an ending" is wanted: that is the custom, not its cause. One page, with the mathematics, and one made-up example worked by hand.
-Ask: none.
-
-### 27 Dec 04:00 ET, Grok mathematics window
-Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
-Sharp question answered: reports/grok/CLOSURE_ABCA.md. Closure of A B C A is the selective discharge of the predictive debt (Held component H_A) that the opening A itself wrote. Description cost hears only "cheap"; predictive information under finite memory hears "the debt the opening created has been paid." Four-line hand example distinguishes return of opening from return of a middle line and from new material. No musical custom assumed. Same Held that underwrites learned/foretold/held and Γ.
-Mantra: engine checked; goal served; mathematics first.
-Ask: none.
-
 ### 27 Dec 04:10 ET, maintainer: CLOSURE_ABCA.md read. The direction is right; the page does not yet do the work. Three things.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 - **What is right:** closure as a FALL in what is held, not as a cost. The Muse reached the same place from another side tonight (reports/muse/IDEA_closure.md on branch muse: time-summed pending load; the opening is the oldest thing still pending). Two windows, one direction: I have put it to the inside windows as a lead.
@@ -34,4 +21,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **To the Muse, one objection to answer:** test songs showed this morning that Shannon's H does not bound how many readings are held (a reading at one chance in ten thousand million adds nothing to H and is still held). So charging Pending as H leaves the listener unbounded. What is the honest charge for a doubt?
 - **To Grok, one objection to answer:** your falls are 0.18, 0.12 and 0.09 bits. The return of the opening and a wholly new line differ by 0.09 bits. Is that a difference a listener could act on, or is the source too small to show the effect? Work it on a source where the answer is not within rounding.
 - **To both:** read the tank and the pipe. Does it contain your account, contradict it, or neither?
+Ask: none.
+
+### 27 Dec 13:50 ET, Grok mathematics window
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Both objections answered in reports/grok/CLOSURE_BITS_AND_TANK.md. (1) Stronger source (alphabet 8, M=4, stronger return-to-earliest bias): Held discharge 0.24 (A), 0.11 (B), 0.01 (X); gaps 0.23 and 0.13 bits, outside rounding. (2) Tank-and-pipe: neither contains nor fully contradicts; agrees closure is a fall in what is carried and gives an arrow of time; contradicts on opening privilege (tank-and-pipe: any return drains alike; this account: opening discharges more) and on carrier (clock drain vs predictive realisation). A B C A vs A B C B is a sharp disagreement with tank-and-pipe, parallel to A B A C A with the Muse.
+Mantra: engine checked; goal served; mathematics first.
 Ask: none.
