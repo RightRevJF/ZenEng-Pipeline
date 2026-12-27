@@ -106,7 +106,16 @@ def band(notes, sec_per_beat=0.3, c=c_rate):
         if N.open_bits(cls[:t], g[:t - 1] + (0,), K) > 0:
             incs.append(seq_cost(cls[:t], sg[:t], g[:t], K) - seq_cost(cls[:t - 1], sg[:t - 1], g[:t - 1], K))
     incs.sort(); med = incs[len(incs) // 2] if incs else float("nan")
-    return dict(low=c * short, new_note=med, high=c * long_, inside=(c * short < med < c * long_))
+    return dict(low=c * short, new_note=med, high=c * long_, inside=(c * short < med < c * long_), x=c * short / med,
+                short_beats=durs[0])
+def second_tempo(notes, c=c_rate):
+    """Maintainer 15:07, point 2 (deep reading's rule, 14:44): the seconds a beat at which x = c x a plain note's seconds /
+    the record's own median price of a new note = 0.85. The median price does not depend on the tempo (pipe off)."""
+    b = band(notes, 0.3, c); return 0.85 * b["new_note"] / c / b["short_beats"]
 def read(notes, sec_per_beat=0.3):
-    """The fifth object read both ways (formulas' section 4, maintainer 13:04 point 2), with the band."""
-    return dict(pipe_on=listen(notes, sec_per_beat, pipe=True), pipe_off=listen(notes, sec_per_beat, pipe=False), band=band(notes, sec_per_beat))
+    """The fifth object read both ways (formulas' section 4, maintainer 13:04 point 2), with the band and x
+    (maintainer 15:07: every result prints x for its record beside it)."""
+    return dict(pipe_on=listen(notes, sec_per_beat, pipe=True), pipe_off=listen(notes, sec_per_beat, pipe=False), band=band(notes, sec_per_beat), sec_per_beat=sec_per_beat)
+def read_both_tempos(notes):
+    """The first reading at 0.3 s a beat (reported whatever it shows), then the second tempo by deep reading's rule."""
+    return dict(first=read(notes, 0.3), second=read(notes, second_tempo(notes)))
