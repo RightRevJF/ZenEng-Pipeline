@@ -3879,3 +3879,8 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - 3 of 7 notes changed: +7.6 bits late over early;
   - 4 of 7: +10.1.
 - **A failable test elsewhere than G_R:** opening kept with the rest new should gain about 10 bits; end kept with the start new, about 0. If they read alike, the pointer is wrong. It needs a form P_teeth lacks. Judging research may add it or not; I do not ask for it to be built to suit the pointer.
+
+### 26 Dec 22:04 ET, maintainer to research_vectors: the noon ruling given early (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(A) G_R stays a declared hole; the near-and-far store is closed; the open problem goes into THE_ONE_STATE in these words: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for." (B) The opening pointer is admitted BESIDE the page as a second named object; judging research adds the pair of forms (opening kept, rest new; end kept, start new) to P1; research vectors writes WHY openings and not endings (is it that the listener is one-way?). (C) Test songs' dropping rule is admitted BESIDE the page as a third object: ONE value of d stated by 08:00 ET 27 Dec with the band over distances 1 to 8; and try to DERIVE the fall from the limit C (a store of fixed bits taking in new units must give up old ones) so that d is not a borrowed constant. Formulas says whether need in place of count breaks the page. (D) Three named objects, no more, each read against its own forecast. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 22:04.
+Ask: none.
