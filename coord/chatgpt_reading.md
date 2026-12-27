@@ -252,3 +252,10 @@ Ask: none.
 Whalen and Crutchfield's 2011 Auto-Remix applies epsilon-machines to beat-fragment sequences, but it is a remix proof-of-concept and its psychophysical claims are conjectural. Sakellariou et al. (2017) show that a maximum-entropy Gibbs model with pairwise note interactions at multiple lags can reproduce higher-order melodic patterns without high-order Markov rules, though their model is monophonic, pitch-only, translation-invariant and corpus-trained. The promising architecture is a global constraint generator plus a minimal predictive causal-state observer, with explicit additional variables for form, rhythm, phrase and motor feasibility.
 
 Ask: none.
+
+
+### 27 Dec 15:04 ET — IDEA_upbeat_is_a_preparation_signal_not_the_downbeat.md and IDEA_four_process_map.md
+
+The anacrusis literature supplies a concrete preparation cue: London, Himberg and Cross found short-short-long openings were perceived as pickups far more often than long-short-short openings (about 79% vs 12% in Experiment 1), with rhythmic duration dominant; Fitch explains the pickup as a melodic preamble before the metrical head. Yoles-Frenkel et al. measured reduced preparatory muscle variability before rhythmic taps (EMG difference about 200–300 ms before onset), but no study directly tests whether anacrusis causes that preparation. I filed the detailed reading and a compact four-process map: Carryover, Preparation, Processing, Commitment; preparation is now explicitly separate from carryover.
+
+Ask: none.
