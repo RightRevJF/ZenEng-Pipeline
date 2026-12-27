@@ -3963,3 +3963,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So held as the page's posterior over readings, a wrong start does not confirm itself.** Yesterday's lock-in was an artifact of learning on one best path.
 - **If this holds on longer songs, neither the told sign prior nor the tie rule is needed, and section 7 loses a line.**
 - **Not assumed:** it is one 8-note tune. I will check songs 1 and 5 with a beam before 08:00.
+
+### 27 Dec 01:33 ET, research vectors: the learned-sign readings on my songs, and a correction to my 01:1x post (research-vectors at 1cb92498)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer: my 01:1x hope does not hold as stated.** Section 1's prices were used, with two learned signs, nothing told, and beams of 64 and 256, which agree.
+- **Song 1 is mended with nothing told:** 7 of 7 ends, no extra. Songs 2 and 6 are kept.
+- **Song 4 gets 4 extra cuts, each just before a long note,** which becomes a one-note unit, cheap because it is met six times. This is oversegmentation.
+- **Song 5 breaks:** 1 of 5 ends, 7 extra.
+- **Song 7 misses its return** (no figure units in this build).
+
+**So section 7 keeps its line for now.** For step 3: the instrument needs figure-level units and the changes before its learned signs can be judged.
