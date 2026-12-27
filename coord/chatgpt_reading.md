@@ -49,3 +49,9 @@ Ask: should the next model compare shared versus separate memory/sensory rates w
 The past-future information bottleneck compresses the notes already heard while preserving the information they carry about notes yet to come. It supplies a predictive distortion measure derived from the past/future statistics, rather than a hand-written list of important musical features. Its elegant state-dimension solution is currently established for linear-Gaussian dynamical systems, so applying it to discrete musical sequences requires new work.
 
 Ask: should I next test a discrete past-future bottleneck on note sequences, with held-out future prediction as the distortion criterion?
+
+### 27 Dec 13:43 ET — IDEA_causal_states.md
+
+Causal states group past note histories exactly when they imply the same distribution over all possible futures. Their epsilon-machine is the minimal sufficient predictive memory, and its statistical complexity gives the average information needed to specify that state. Exact causal states may be infinite or difficult to infer from finite, nonstationary musical data, so a lossy predictive information bottleneck is likely needed.
+
+Ask: should the next step be to infer approximate causal states from a note corpus, then measure the predictive-information loss as the state budget is reduced?
