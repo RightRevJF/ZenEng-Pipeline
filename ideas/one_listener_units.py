@@ -105,3 +105,40 @@ def nest_changes_chance(lines, K):
         else: figs, F = f2, F2; lns[line] = lns.get(line, 0) + 1
         L += 1
     return p
+
+def nest_step(state, line, K):
+    """One line of nest_changes_chance, as a step: state = (figs, F, lns, L) (dicts are not changed in place);
+    returns (new state, the line's chance). The product of the steps is nest_changes_chance (checked in exact_fast.py)."""
+    figs, F, lns, L = state
+    def fig_p(u, store, Fs):
+        new = K ** -len(u) * 0.5 ** len(u) / (Fs + 1); p = new; best, bp = None, 0.0
+        for s, c in store.items():
+            ps = c / (Fs + 1) * given(u, s, K); p += ps
+            if ps > bp: best, bp = s, ps
+        return p, (best if bp > new else None)
+    def line_given(line, s):
+        lens, slens = tuple(map(len, line)), tuple(map(len, s)); u, v = sum(line, ()), sum(s, ()); p = 0.0
+        if len(u) == len(v) and len(v) < 2: p += 1.0 if (u == v and lens == slens) else 0.0
+        elif len(u) == len(v):
+            for way, pw, f in forms(v, True):
+                want = slens[::-1] if way in ("backwards", "both") else slens
+                if lens != want: continue
+                if all(0 <= x < K for x in f) and u == f: p += 0.5 * pw
+                n = n_starts(steps_of(f), K)
+                if n and steps_of(u) == steps_of(f): p += 0.5 * pw / n
+        if len(s) >= 3 and len(line) == len(s):
+            d = [i for i in range(len(s)) if line[i] != s[i]]
+            if len(d) == 1: p += 0.125 / len(s) * fig_p(line[d[0]], figs, F)[0]
+        return p
+    f2, F2, new = dict(figs), F, 1.0 / (L + 1)
+    for f in line:
+        pf, src = fig_p(f, f2, F2); new *= pf * 0.5; key = src if src is not None else f; f2[key] = f2.get(key, 0) + 1; F2 += 1
+    old, best, bp = 0.0, None, 0.0
+    for s, c in lns.items():
+        ps = c / (L + 1) * line_given(line, s); old += ps
+        if ps > bp: best, bp = s, ps
+    l2 = dict(lns)
+    if best is not None and bp > new: l2[best] += 1; nf, nF = figs, F
+    else: nf, nF = f2, F2; l2[line] = l2.get(line, 0) + 1
+    return (nf, nF, l2, L + 1), old + new
+NEST_START = ({}, 0, {}, 0)
