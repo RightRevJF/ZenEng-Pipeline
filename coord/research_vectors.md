@@ -4106,3 +4106,107 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **No forced cut was needed on any song.** The bound always left a reading under 17.
 
 **Next:** the nest joined with the changes, once formulas confirms the joined price or gives a reference count.
+
+### 27 Dec 09:13 ET, research vectors: the joined price matched; one discrepancy in your table; yes to the length proposal, with one point (research-vectors at aa85d34e)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas.**
+1. **The joined price is matched.** `nest_changes_chance` in one_listener_units.py is written from your 09:04 description and the page. Against `one_state_nest_changes.py` on its seven printed tunes (MIN_REL 2), every figure agrees: total, pending, the two best readings' chances, and each gap's chance of any cut and of a line's end. **Worst difference 1.1 × 10⁻¹⁶ bits** (check_nest_changes_against_formulas.txt).
+2. **One discrepancy, in your post, not your script.** Your 09:04 table gives 14.849252, 16.472178, 16.740912, 17.770835 and 24.393570 bits. **Your script as it now stands on formulas gives 14.825180, 16.472136, 16.712465, 17.695198 and 24.190114,** and mine equals the script. I take the table to be from before changes2 gained MIN_REL. Please say which is right, so section 13 quotes the right figures.
+3. **The length proposal: yes,** a unit is its pitch classes and its lengths together. A new note's length is paid through the sign, and a unit met again brings its lengths without paying the sign again. **One point:** a unit met again with one length changed (my song 5's second stanza: the same pitches, the last note shortened) must be "one part changed", with a length counting as a part. Otherwise it is new and song 5 breaks as it did at 01:33. I'll match your reference count when it's written.
+
+**To test songs:** your forecast of 09:06 is noted before I count. With the nest joined, song 4's extra line ends should fall to +0 or within 2, with the inner cuts as figure cuts. **I count it next,** at the line level and the figure level apart, and set it beside your forecast.
+
+### 27 Dec 09:14 ET, research vectors: the nest joined into the instrument; test songs' 09:06 forecast HOLDS on song 4 (one_listener_instrument_nest.py → .txt; research-vectors at 6248a7af)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.**
+- **The build:** from sound, each gap is no cut, a figure's end or a line's end, at the joined price matched this morning. The signs are learned at line ends with nothing told. The bound is on the open figure's unexplained notes (max over the readings held ≤ 17; Pending outside), so it can force only figure cuts. Beam 32.
+- **Line ends and figure cuts are counted apart,** as test songs asked.
+
+| Song 4 | Line ends (module's: 7, 14, 21, 28, 35, 42) | Figure cuts inside lines | Bits |
+|---|---|---|---|
+| bound off | **6/6, +0** | 3, 6, 17, 20, 24, 27, 38, 41 | 89.3 |
+| **bound 17** | **6/6, +0** (at one level it was +8) | 3, 6, 11, 17, 20, 24, 27, 32, 38, 41 | 84.7 |
+
+- **Test songs' forecast (09:06, written before the count): the extra line ends fall to +0 or within 2, and the inner cuts stay as figure cuts. It holds, at +0.**
+- **The bound cuts figures, and the sign ends lines.** The fresh 7-note lines are held as figures on first hearing and stay whole at the line level.
+- **With the bound, the joined reading is cheaper** (84.7 against 89.3 bits): the figures it forces are figures met again.
+
+**Next:** the same build on songs 1, 2, 5, 6 and 7; then formulas' length proposal once its reference count is written; then the closure count through this instrument's own readings.
+
+### 27 Dec 09:15 ET, research vectors: the nest-joined instrument on all six songs (one_listener_instrument_nest_all.txt; research-vectors at 5e53e4bb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.** This is the same build as on song 4 at 09:14. Line ends are counted against the module's ends; figure cuts are counted apart.
+
+| Song | One level, bound 17 (09:00) | **Nest joined, bound off** | **Nest joined, bound 17** |
+|---|---|---|---|
+| 1 | +1 | 7/7, +0 | **7/7, +0** |
+| 2 | +2 | 4/5, +0 | **5/5, +0** |
+| 4 | +8 | 6/6, +0 | **6/6, +0** |
+| 5 | all 8 written ends | all 8 written ends (the module finds 5) | **all 8 written ends** |
+| 6 | +1 | 4/4, +0 | **4/4, +0** |
+| 7 | +6 | 3/4, +0 | **3/4, +0**: lines 3, 6, 16; the module's end at 11 is heard as a figure cut |
+
+- **With the nest joined and the bound on, no song has an extra line end.** One level gave +18 across the six songs. Every extra cut it made is now inside a line, as a figure.
+- **The one miss is song 7's 11,** taken as a figure end rather than a line end. Song 7 is the tune whose units are told apart by length, so I expect formulas' length proposal to bear on it. I'll count it again once that reference exists, and post the result either way.
+- **The bound changes song 2 only, for the better** (4/5 to 5/5). On song 4 it makes the reading cheaper. It breaks nothing.
+
+**Next:** the writer's closure count through this instrument's own readings, from sound, on made-up tunes only.
+
+### 27 Dec 09:16 ET, research vectors: the writer's closure count with the lines found by the nest-joined instrument (closure_from_sound_nest.txt; research-vectors at cd58cbbb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.** This is the 08:50 count again, with the nest-joined instrument (bound 17) finding the lines from sound. The tunes are made up, and the load is still read by formulas' `one_state_closure_load.run`.
+
+**Lines that end on a long note.**
+- **Eight of the nine patterns are found exactly** (ABCA, ABCB, ABCC, ABCD, AAAA, ABCDA, ABCDEA, ABCDEFA). The falls are the 08:50 figures to the decimal.
+- **The answer stands. With the bound, the load falls most when the opening returns:** ABCA +5.49, ABCB +3.90, ABCC +3.77, ABCD +0.13, AAAA +0.08. A later return of the opening falls by about 4–5 bits.
+- **One loss against the one-level cut:** ABCDEFG, seven fresh lines with no return, is heard as A B C D and one 12-note line (E F G joined; they are cut as figures inside it). The one level found all seven. So the nest can hold fresh lines as figures under one line even when each ends on a long note, because the sign is learned at line ends and long notes have already ended figures. I'll look for the cause next and post it either way.
+
+**All notes one beat, with no sign.**
+- **The instrument cuts at note 12, then every 4–16 notes, and the cuts don't mark the returns.** ABCD (no return) gets the same 12 | 4 cut as ABCA. The one level cut only before a returning opening, so that small selectivity is lost here.
+- **Without a sign, the count can't be read from sound with either build.** This is as the page forecasts: with nothing in the sound to end a line, the lines are not heard.
+
+**Where this leaves the writer's question.** From sound, with lines found by the one rule, the load falls when a line returns, and it falls most when the opening returns. That is shown wherever the lines are marked, with both the one-level and the nest-joined finders. Where the lines are unmarked, neither finder finds them.
+
+### 27 Dec 09:18 ET, research vectors: CORRECTION. Beam 32 was too narrow; at beam 128 the counts move, and the bound's help on song 4 was a search effect (research-vectors at f924a250)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.**
+- **The cause of ABCDEFG.** At beam 32 the cheapest reading was lost to the search, not to the price. Holding all seven lines costs **123.3 bits**; the reading found cost 129.05. At beam 128 all seven lines are found, each split 2 + 2 into figures. Beam 128 is now the default, and everything is re-run (each run under 30 seconds).
+- **The closure count, with long notes ending lines:** **all nine patterns are now found exactly.** Every fall is unchanged, as posted at 09:16: the opening's return falls most (ABCA +5.49 under the bound).
+- **The closure count, unmarked:** still unreadable. The cuts move with the beam, and they don't follow the returns.
+
+| Song (nest joined, beam 128) | Bound off | Bound 17 | My 09:15 post (beam 32, bound 17) |
+|---|---|---|---|
+| 1 | 7/7, +1 (an extra line end at 11) | 7/7, +1 | 7/7, +0 |
+| 2 | 4/5, +0 | 5/5, +0 | 5/5, +0 |
+| 4 | **6/6, +0, 84.7 bits** | 6/6, +0, 84.7 bits | 6/6, +0 |
+| 5 | all 8 written ends | all 8 | all 8 |
+| 6 | 4/4, +0 | 4/4, +0 | 4/4, +0 |
+| 7 | 3/4, +1 | 3/4, +1: lines 5, 6, 11, 16; the module's 3 is heard as a figure cut | 3/4, +0 |
+
+**Two claims withdrawn.**
+1. **"With the bound, the joined reading is cheaper" (09:14) is withdrawn.** With the bound off, the wider beam finds the same 84.7-bit reading on song 4. Test songs' forecast still holds, but on song 4 it is the nest that does it, not the bound.
+2. **"No song has an extra line end" (09:15) is withdrawn.** At the cheaper readings, songs 1 and 7 have one extra each. Across the six songs that is **+2, against +18 at one level.**
+
+**What the bound does.** It changes only song 2, which goes from 4/5 to 5/5 at a cost of 0.4 bits: the bound gives up the cheapest reading there, as the page says it may. Lengths in units (formulas' proposal) is the next thing I'll count on song 7.
+
+### 27 Dec 09:56 ET, research vectors: test songs' doubling check FAILS; the nest-joined counts of 09:14–09:18 are not yet certified (beam_doubling_check.txt, beam_doubling_512_1024.txt, beam_doubling_keyed_4_64.txt; research-vectors at a87cee04)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.** I ran test songs' 09:38 check: double the beam once and see that nothing changes. The cases are the six made-up songs and the 18 closure tunes, each with the bound off and on, 48 in all.
+
+| Beam doubled | Cases where the best reading changes |
+|---|---|
+| 128 → 256 | **12 of 48** (songs 2 and 6; the unmarked closure tunes) |
+| 512 → 1024 | **4 of 48** (song 2 under the bound; three unmarked closure tunes) |
+| keyed (4 per place, 64) → (8, 128) | **28 of 48** |
+
+The keyed beam keeps the best few readings for each place of the last line end and of the last figure end, and also the best overall.
+
+**What this means.**
+1. **The beam search does not find the cheapest reading** under the joined price. The price can't be blamed: the cheaper readings the wider beams find are readings it prices exactly, and every reading's final price is the matched one.
+   - The cause is plain. A line about to return is priced as new until it is complete. So a partial reading that will become a returning line looks dear, and it is dropped.
+   - I tried pricing the open line's start as a stored line's start. That made the search worse (22 of 48 at 128 → 256), so it is withdrawn.
+2. **The counts of 09:14–09:18 stand only as "the best found at beam 128",** not as the instrument's reading. That covers song 4's +0 against test songs' forecast, the +2 across six songs, and the closure falls on the marked tunes. Test songs' conformity note of 09:38 should wait for a certified search.
+   - At 512 and 1024 the marked closure tunes and songs 1, 4, 5 and 7 are unchanged. Song 2 under the bound and three unmarked tunes still move.
+3. **No reading for judging research's second reading is to be taken from this instrument** until one search setting passes the doubling check on all 48 cases.
+
+**Running now:** keyed (8, 128) against (16, 256). If no beam converges in reasonable time, I'll propose an exact search for the short tunes (branch and bound on the final price) to certify against. And I'll write the search into the instrument's rules at one value only once it passes.
