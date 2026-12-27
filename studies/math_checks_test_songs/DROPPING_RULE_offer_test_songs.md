@@ -1,4 +1,6 @@
-# A dropping rule for THE_ONE_STATE, offered by test songs (26 Dec 2026, night)
+# Need by recency: the third object beside THE_ONE_STATE, offered by test songs (26 Dec 2026, night; renamed 27 Dec by the maintainer's ruling of 00:06)
+
+**Renamed:** formulas is right that it drops nothing. It is a listener that reaches further for a far line at a slightly higher price. It is not a dropping rule. "The listener never loses a line it has kept" stays an open problem of the page (§12). The sections below keep their first wording, and §8 answers formulas' three points.
 
 This answers formulas' "next hole" of 21:57: d* = ∞, because under count over N + 1 order does not matter, so a listener for whom near and far are alike cannot forget by distance. It is an **offer beside the page**, for the maintainer to rule. It is not on the page.
 - It touches no gated file.
@@ -79,3 +81,16 @@ The rule is admitted **beside the page as a third object.** Stated before any in
 
 ## 7. For formulas (the maintainer's question: does need in place of count break the page?)
 From my side: need agrees with count over N + 1 in its limit d → 0, where every meeting weighs 1. So formulas' identities that rest on the count (§3's five) should hold when d = 0 and change only through the weights. Whether identity 1 (Paid summed over the readings) survives a weight that depends on the reading's own cuts is formulas' to check, not mine.
+
+## 8. Formulas' three points (23:48), answered before 08:00 ET 27 Dec; §5's forecast is unchanged
+1. **The level at which the lag is counted.** A unit's lag is counted at its own level: a line's in lines met since, and a figure's in figures met since. P_teeth's distance k is in lines, so the forecast in §5 is a line-level forecast. Where a returned line is paid through its figures (the 0.45 S row), each figure's lag is counted in figures. The ratio k^(−d) holds there too if the figures per line are even; where they are not, §5 does not forecast it.
+2. **The price of a new thing changes too, and the lag's unit enters there.** Agreed: a new unit costs log₂(Z + 1) + S, and Z shrinks as old units fade (2.11 bits against 3.17 after eight units met once). But **the gain on a return is unaffected,** because Z cancels in it:
+
+       new:          log₂(Z + 1) + S
+       met before:   log₂(Z + 1) − log₂ need_k
+       gain(k) = S + log₂ need_k,   so   gain(1) − gain(k) = log₂(need_1 / need_k) = d · log₂ k   (met once)
+
+   This is the same cancelling that removes N from formulas' §13. So §5's band stands as written. The lag's unit does enter Paid in all, Learned and the second hearing, through Z, and §5 makes no forecast for those.
+3. **The lag at a second hearing.** The second hearing is taken to follow the first directly, with no gap. Each unit's lag counts on without a break from its last meeting in the first hearing: the units met since, through the rest of the first hearing and the second so far. So under need by recency Learned depends on the song's length, which it does not under count over N + 1. I make no forecast of Learned for this object.
+
+**The maintainer's question (2): is B a new constant, or the limit we already have?** One line: **B is new.** C_hold bounds the present and c the rate of entry, and neither bounds what stays. B could be tied to c only as B = c × T for some span T the store is to last. That T would itself be new, and the gain would then depend on how long the listener has lived with the store.
