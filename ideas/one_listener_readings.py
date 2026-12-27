@@ -27,11 +27,24 @@ def reading_bits(tune, longs, gaps, K, p_end, p_in):
         b, store, n = unit_bits(units, K) if units else (0.0, {}, 0)
         on = sum(c for s, c in store.items() if len(s) > len(u) and s[:len(u)] == u) / (n + 1) + (1 / (n + 1)) * K ** -len(u) * 0.5 ** len(u)
         b += -math.log2(on)
+    if p_end is not None:
+        for i in range(t):
+            p = p_end if gaps[i] else p_in
+            b += -math.log2(p if longs[i] else 1 - p)
+        return b
+    # LEARNED (the instrument's form): each reading learns its own sign chances from its own past, one-way. At an end
+    # (and inside a unit, apart), the chance that the note is long is (longs so far there + 1/2 + n0e) over (notes so
+    # far there + 1 + n0e), a Beta(1/2, 1/2) prior plus n0 imagined long ends (n0e = n0 at ends, 0 inside).
+    n0 = p_in if p_in is not None else 0.0
+    cnt = {1: [0, 0], 0: [0, 0]}                     # [longs, all] at ends (1) and inside (0)
     for i in range(t):
-        p = p_end if gaps[i] else p_in
+        g = gaps[i]; a, m = cnt[g]; extra = n0 if g == 1 else 0.0
+        p = (a + 0.5 + extra) / (m + 1 + extra)
         b += -math.log2(p if longs[i] else 1 - p)
+        cnt[g][0] += longs[i]; cnt[g][1] += 1
     return b
 def readings(tune, longs, t, K, p_end=0.75, p_in=0.25):
+    """p_end = None: the LEARNED signs, with p_in then read as n0 (imagined long ends; 0 = nothing told)"""
     out = [(reading_bits(tune, longs, g, K, p_end, p_in), g) for g in itertools.product((0, 1), repeat=t)]
     return sorted(out)
 def ledger(tune, longs, K, p_end=0.75, p_in=0.25):
@@ -51,3 +64,8 @@ if __name__ == "__main__":
     for t, pd, end, pe in rows: print(f"  note {t}: paid {pd:.3f}; chance a unit ends here {end:.3f}; pending {pe:.3f}")
     print(f"paid in all {paid:.3f}; told it has ended {told:.3f}; together {paid + told:.3f}; best cut {best:.3f} "
           f"(the page: 19.859, 0.284, 20.143, 20.905)")
+    for n0 in (0.0, 1.0):
+        rows, paid, told, best = ledger(tune, longs, K=4, p_end=None, p_in=n0)
+        R = readings(tune, longs, len(tune), 4, None, n0); bg = [g for b, g in R if g[-1]][0]
+        print(f"LEARNED signs, n0 = {n0:g}: paid in all {paid:.3f}; told end {told:.3f}; best cut {best:.3f}, ends after {[i + 1 for i, x in enumerate(bg) if x]}; "
+              f"chance of an end at each note {' '.join(f'{r[2]:.2f}' for r in rows)}")

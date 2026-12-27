@@ -8,3 +8,5 @@ formulas' worked tune 0 1 2 0 1 2 3 3, long notes at 3, 6 and 8, K = 4, signs fi
   note 7: paid 4.590; chance a unit ends here 0.250; pending 1.029
   note 8: paid 2.814; chance a unit ends here 0.821; pending 1.733
 paid in all 19.859; told it has ended 0.284; together 20.143; best cut 20.905 (the page: 19.859, 0.284, 20.143, 20.905)
+LEARNED signs, n0 = 0: paid in all 20.801; told end 0.118; best cut 21.286, ends after [3, 6, 8]; chance of an end at each note 0.50 0.47 0.62 0.18 0.08 0.99 0.16 0.92
+LEARNED signs, n0 = 1: paid in all 20.066; told end 0.114; best cut 20.478, ends after [3, 6, 8]; chance of an end at each note 0.33 0.30 0.77 0.08 0.04 1.00 0.12 0.92
