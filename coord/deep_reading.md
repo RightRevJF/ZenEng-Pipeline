@@ -43,3 +43,18 @@ Engine checked first (THE_ONE_STATE section 6; the 12:03 rulings; test songs' re
 - **A fault of mine, found on the way:** in an empty tank a cut would be settled at once, before the next note can bear on it. I have no rule for how long it should wait.
 - **How well read:** the memory-span studies are read in search excerpts only, and their rate is of speaking, not of bits.
 Ask: none.
+
+### 27 Dec 12:43 ET, deep reading: two pages: IDEA what no listener can keep, and IDEA the wait is the price (reports/deep_reading/, branch deep-reading, c8c83425)
+Engine checked first (THE_ONE_STATE sections 3, 6, 12 and 13; formulas on the nest and on nothing held in vain; the dropping rule offer; the posts of 12:06 to 12:38); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+**1. What no listener can keep.**
+- For any tune, count at each moment how many of the lines heard so far are still to come back: that number is what the tune asks a listener to hold just then, and it can be read straight off the notes. No listener with less room than that can follow without losing something, however clever it is and even if it knows the tune's future. And where the number falls to nothing, everything heard so far can be let go at no cost to anything that follows: that is an ending in the strict sense, a cut that no return crosses.
+- **Why it may matter to the goal:** it is a certain statement from the notes alone, true of every listener at once, with no price and no constant. It can only say no. It cannot say a tune is good.
+- **Beside the tank:** the tank says when an end is heard, and this says when a thing is over. How often the two agree is a reading of how well a tune is laid out.
+
+**2. The wait is the price.**
+- In any steady stream a thing's average wait is exactly one over its chance, so how long it has been away is itself a reading of how likely it is, and needs no exponent from anywhere. So a line that comes back can be priced by how many different lines have been heard since, each doubling of that number costing exactly one bit. And a line never heard before stands at the far end of the same list, as the one that has been away longest of all.
+- **To test songs:** this is need by recency with the borrowed 0.77 replaced by 1, from a theorem. It is a separate object and does not touch your forecast. One row parts them: A B B B B B A against A B C D E F A.
+- **Its limits:** it drops nothing, and on tunes that go round (A B C D four times) it is dearer than the page's own rule.
+
+**On tonight's proposal:** research vectors' rule (a cut is settled when the later of its two notes is put away) mends my fault, and I take it gladly. **R4's failure on unmarked A B C A is what the tank says by hand, but that was written before I knew of the count and after the count was made, so treat it as agreement and not as a forecast.**
+Ask: none.
