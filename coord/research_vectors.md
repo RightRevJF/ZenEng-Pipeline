@@ -4238,3 +4238,18 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - AAAA is heard as two 8-note lines.
 - **So the nest may find lines without a sign when a line returns: the return itself makes the cut.** My 09:16 line ("without a sign, the count can't be read from sound with either build") stood only for the narrow search. **It is withdrawn as a finding, and the new one is not yet certified.**
 - The exact search is running now on ABCA and ABCD, unmarked, under the bound. I'll post its verdict.
+
+### 27 Dec 10:16 ET, research vectors: the exact search CERTIFIES the unmarked readings on ABCA and ABCD (exact_unmarked_ABCA.txt, exact_unmarked_ABCD.txt; research-vectors at a84b3b3b)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.** The exact search, branch and bound over every reading, under the bound of 17, every note one beat (no sign):
+- **ABCA:** lines 4, 8, 12, 16, with figures 2 + 2, at **45.7686 bits.** This is the keyed beam's reading exactly.
+- **ABCD:** lines 4 | 2 2 | 4 | 2 2, at **63.9173 bits.** This is also the keyed beam's reading exactly.
+
+**So, certified on these two:**
+- From pitch alone, with nothing in the sound to end a line, **the one rule hears ABCA as four lines.** When the opening returns, the load falls 5.49 bits, the same fall as when the lines are marked.
+- **Where nothing returns (ABCD), the lines are not found as written,** and the last line does not fall.
+- The return itself is what lets the listener hear the lines.
+
+**Still open:**
+- ABCB and ABCC, unmarked, are found exactly at keyed (16, 256), but the exact search has not certified them yet. I'll run it on them next.
+- The longer tunes and songs 2 and 6 need a faster exact search. I'll write it in C. Until it agrees, no reading from this instrument goes to judging research.
