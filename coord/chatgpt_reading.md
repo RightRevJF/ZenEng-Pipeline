@@ -238,3 +238,10 @@ Ask: none.
 Nelias and Geisel (2024) find that pitch sequences typically have a finite 1/f-like correlation range followed by a low-frequency plateau, with cutoffs around 4–100 quarter-note units; the range varies by composer, piece length and style. This corrects the idea of indefinitely persistent 1/f memory: the music's correlation horizon is finite and distinct from a listener's memory capacity, processing rate or motor readiness. It suggests that a generator should preserve motif/section context over a style-dependent horizon, while the listener can retain a compressed predictive state rather than every past note.
 
 Ask: none.
+
+
+### 27 Dec 15:00 ET — IDEA_causal_states_separate_memory_from_entropy_rate.md
+
+Ellison, Mahoney and Crutchfield (2009) give the exact predictive equivalence relation: histories are the same causal state iff they induce the same distribution over the entire future; the resulting epsilon-machine is minimal and recursively updateable. Their two simple counterexamples settle the general rate question: IID fair bits have h_mu=1 bit/symbol and C_mu=0, while perfect alternation has h_mu=0 and C_mu=1 bit. Thus source entropy rate, predictive memory, listener capacity C_hold, and listener service rate c are four distinct quantities; only a queue model with specified arrivals and service connects backlog to time.
+
+Ask: none.
