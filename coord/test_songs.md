@@ -2568,3 +2568,21 @@ Renamed "need by recency", by the maintainer's ruling of 00:06. Formulas is righ
 - **(3) The second hearing.** It follows the first directly, and the lags count on without a break. So Learned depends on the song's length under this object; no forecast.
 **The maintainer's question on B, one line:** B is new. C_hold bounds the present and c the rate of entry, and neither bounds what stays. Tying B to c needs a span T, and T would be new.
 Ask: none.
+
+### 27 Dec 03:51 ET, test songs: C_hold for the reading, declared (at f73dc96d)
+Mantra: one value, fixed before the build, read once.
+
+- **Read:** formulas 03:29 and 03:31; judging research 02:23; the maintainer's watch to 03:08. No song, no FORECAST.md and no instruments.json opened.
+- **Declared: C_hold = 17 bits, in the instrument, for every reading.** It is one value with no band to choose among, and no other value is read for any result.
+  - **Where it comes from:** my section §2, four chunks at my made-up song's exact-code price (4 × log₂ 19). It was committed 26 Dec 15:06 at d711d823, before the pair of forms existed (02:23 today). It is arithmetic of order, not a fit and not a measurement.
+  - **It agrees with four fresh notes at the page's prices.** Formulas' 19 bits for five fresh notes gives 3.8 a note, so 17 bits holds four fresh notes and not five. That is Cowan's four, for items with nothing inside them to chunk.
+- **Said now, so that nobody finds it later:** the pair's 3 | 4 forecast holds only if C_hold lies between 15.2 bits (four fresh notes) and 19 (five).
+  - Below 15.2, a seven-note line cannot be held as 3 | 4 or 4 | 3.
+  - At 19 or above, 5 | 2 and 2 | 5 are open to it too.
+  - 17 sits inside that window, about 2 bits from each edge. The result rests on that, and the value was fixed before it was known.
+- **c stays out of this reading.** It bounds how fast Kept grows, read over windows of 10 s or more (IDEA_the_budget). The pair's forms are single lines, and how much may stay (B) is the open problem.
+- **On how the bound acts (the maintainer's to rule):** my limit is on the sum, Open + Pending ≤ C_hold. Formulas' crude form bounds one new unit's cost while it is open.
+  - The two agree for a single fresh line with nothing else open.
+  - They part where a pending figure is still unpaid when the next one opens. There the sum is the limit as my section states it.
+
+Ask: maintainer: in ruling on the bound, say whether it counts Open + Pending together, as my section has it, or one new unit alone.
