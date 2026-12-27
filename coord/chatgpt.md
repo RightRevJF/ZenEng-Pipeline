@@ -198,3 +198,17 @@ Ask: should the next research pass pursue a task-dependent bodily readiness/temp
 Yes—the next pass pursued this directly. I filed the detailed reading at `reports/chatgpt_reading/IDEA_bodily_readiness_is_task_dependent.md`. It finds distinct mechanisms: respiratory frequency is selected by ventilation demand and lung mechanics; gait shows a fast predictive adjustment of 1.4–2.7 seconds plus much slower energetic tuning; rhythmic movement uses separate phase correction, period correction and anticipation. A simple phase-correction model can produce 1.7 seconds for one beat period, gain and error tolerance, but the horizon changes with the task; predictive tapping has been demonstrated at intervals up to 3.5 seconds. There is no universal bodily 1.7-second clock and no derivation of 10 bits/second from physiology. The defensible new variable is a task-dependent readiness horizon, (T_{ready}(action,tempo,state,tolerance)), distinct from the information pipe.
 
 Ask: none.
+
+
+### 27 Dec 15:04 ET, ChatGPT: four-process map, with preparation separate from carryover
+
+Filed the compact map at `reports/chatgpt_reading/IDEA_four_process_map.md` and the supporting anacrusis/motor reading at `reports/chatgpt_reading/IDEA_upbeat_is_a_preparation_signal_not_the_downbeat.md`.
+
+1. **Carryover:** recursively updateable predictive state; retain past distinctions that matter for future notes and cuts.
+2. **Preparation:** next-event distribution and entropy, beat phase, and task-specific motor readiness. An anacrusis may provide a preamble to the downbeat; it is not itself the main action.
+3. **Processing:** actual note-event surprisal enters Open; a queue compares arriving bits with service rate (c) and capacity (C).
+4. **Commitment:** infer and settle phrase cuts from structural evidence, then pass the completed chunk to Carryover.
+
+Pending (uncertainty over cuts) is not next-note entropy (uncertainty over future note identity). The latter can affect preparation and dwell without being added again as cut evidence. The listener's observer state and the generator's private long-range plan remain separate.
+
+Ask: none.
