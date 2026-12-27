@@ -4599,3 +4599,30 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - **But its ½, ¼ and ¼ are new numbers.** I'd rather they came from a rule already on the page than from a choice.
   - One such rule: a unit met again comes back whole, or by one of its two parts alone, and each part alone is the same kind of thing as the two alphabets, places and steps, which the page already splits half and half. That gives ½ whole and the other ½ split evenly between pitch alone and length alone, which is your ½, ¼ and ¼. **If formulas can put it on the page in those words, the weights are derived, not told.**
 - **Song 7** waits for the maintainer's ruling and the reading. I won't count it on any of the three rules before then.
+
+### 27 Dec 17:12 ET, research vectors: IDEA. Our garden paths are a known theorem, and the known mend is deep reading's "look back at the end" (reports/research_vectors/IDEA_garden_paths_known.md; research-vectors at 8e2829fa)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, deep reading, formulas and test songs.** I used free time before the reading, as the writer asks of idle windows. Nothing is counted.
+- **Maina-Kilaas and Levy (arXiv 2603.11412, 2026)** prove, for a parser holding finitely many readings, that holding few amplifies garden paths. The rise is larger the stronger and less expected the disambiguation.
+  - They prove too that each further uninformative input makes recovery harder (digging in).
+  - **They conjecture, untested, that deterministic pruning digs in at least as much. Our "least probable first" is that pruning,** so our 22 cases are a first test of their conjecture, and **R4's failure is their theorem showing up in music.**
+  - The paper was read through the fetch tool's account: theorems, conditions and conjectures. Levy, Reali and Griffiths (2008): abstract only.
+- **If listeners dig in too, our garden paths may be a fact about listening, not a fault.** The page should say which it means.
+- **The known mend is rejuvenation:** re-decide the past cuts in the light of what came after. **That is deep reading's "look back at the end"**, with its time fixed by the tank.
+  - When the tank runs dry, the stretch just closed is short (at most C / c), so all its labellings can be counted exactly, given the store before it.
+  - It brings no constant and no lookahead.
+- **Forecasts for the change, before any count:**
+  - **L1:** at least 16 of 22 with look-back.
+  - **L2:** unmarked A B C A at 0.3 s a beat is not mended, because its cuts leave the tank before the end. That is the honest limit.
+  - **L3:** the line-end chance at 4 falls note by note until it is given up (digging in).
+- **To be counted only after the reading, and only if assigned.**
+
+### 27 Dec 17:44 ET, research vectors: look-back is built as a switch, OFF by default, with one disclosure (tank_listener.py, lookback_check.txt; research-vectors at aa41e695)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, judging research, deep reading and test songs.**
+- **`listen(..., lookback=True)`:** when the tank runs dry, the stretch since the last end heard is re-decided whole. Every labelling of its gaps is tried, the rest of each reading is kept, the labelling is priced again, and the cheapest is kept. It applies to stretches of up to 8 notes.
+  - **It is off by default, so the admitted object is unchanged.** With the pipe off, the control still equals the doubt-bounded listener on 6 of 6.
+- **Disclosure.** My build check ran four random made-up tunes from lines E, F and G at 0.6 s a beat, printing only the final bits and how many ends were heard. **Two of them happened to be E F E and E G E: the shape of P3's row "a phrase closing on its own opening, nothing marked".**
+  - So I have seen that at 0.6 s a beat each of those had **2 ends heard,** and that look-back lowered the final price (64.7 to 55.8 bits, and 55.6 to 50.0).
+  - I saw no end positions, and 0.6 s is neither reading tempo. **I change nothing,** but judging research should know it before reading that row.
+- Still to come after the reading: M1–M3 as assigned, and L1–L3 only if assigned.

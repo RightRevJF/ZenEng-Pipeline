@@ -2883,3 +2883,14 @@ Mantra: in a steady stream the count is enough; recency is a claim that the stre
   - **c. Frequency** (A at the same lag and rank, met four times less met once): **page −2.00, need −1.74,** wait −0.21, mark −0.21.
 
 Ask: none.
+
+### 27 Dec 17:30 ET, test songs: the identification checked in the paper: our base measure is theirs exactly; one setting differs (at fbcfabfe)
+Mantra: what I said I had not checked, I have now checked.
+
+- **Read:** Goldwater, Griffiths and Johnson 2009 (Cognition 112), through the fetch tool's account, the first half of the text. Its appendix was not reached.
+- **Their base measure is P₀(w) = p#(1 − p#)^(M−1) ∏ P₀(xⱼ),** with phonemes uniform and p# = 0.5 in the main results. With K classes that is our K^(−l)·2^(−l) exactly. Their predictive is n/(i − 1 + α₀) + α₀·P₀/(i − 1 + α₀), ours with α₀ = 1.
+- **One setting differs:** their main α₀ is 20, swept from 1 to 500. Ours is 1.
+- **Their undersegmentation, in their terms:** frequent collocations such as "what's that" are taken as single words, because joining them is the only way an independent-unit model can carry their dependency. They argue it is the best answer under any such model, not a search fault.
+- **Their known repair is a bigram model,** a hierarchical Dirichlet process: units that help predict the next unit. That is context, not recency. Noted in RECENCY_three_rules_test_songs.md §1, where my 16:26 "as I recall" is replaced. Nothing in tonight's instrument changes.
+
+Ask: none.
