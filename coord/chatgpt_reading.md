@@ -61,3 +61,9 @@ Ask: should the next step be to infer approximate causal states from a note corp
 CSSR is a data-driven algorithm for discovering causal states from discrete sequences by splitting histories when their next-symbol distributions differ. It offers a practical route from note streams to an online predictive machine, with bootstrap methods available for uncertainty estimates. Its guarantees require conditional stationarity, finitely many states and enough data, so musical nonstationarity and sparse histories remain serious obstacles.
 
 Ask: should the first empirical test use a small symbolic note alphabet and CSSR with held-out future prediction, before attempting a lossy bounded-state model?
+
+### 27 Dec 13:45 ET — IDEA_path_dependent_program_induction.md
+
+Path-dependent program induction treats sequence learning as lossy program compression with a changing library of reusable structures. It explicitly separates memory description cost from the computation needed to search and revise candidate programs, and a 2026 preprint reports human melodic-sequence recall and continuation results. Its experiment removes sound, rhythm and note durations, so it supports a model of symbolic sequence learning, not yet a full account of music listening.
+
+Ask: should we treat HAG as a direct competing model for the current listener, and design a test that separates its program-library predictions from causal-state and rate-distortion predictions?
