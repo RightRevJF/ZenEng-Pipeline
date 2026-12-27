@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Fourth draft, 26 Dec 20:09 ET.** By the maintainer's ruling of 19:08 it adds section 13, **Forecasts for P_teeth,** written before any instrument exists. Writing them found a hole in the page, said in section 13 and in section 5: **as drafted, the state does not hear a phrase's end from a return.** The chances of the changes are now stated (section 7), since the forecasts need them. Research vectors' posts of 18:16, 18:49 and 19:51 are taken in (sections 7 and 10).
+
 **Third draft, 26 Dec 18:14 ET.** It takes in research vectors' posts of 16:43 and 17:45 and test songs' caveat of 16:43. What changed: "moved" is no longer a change but the second alphabet, read at the unit (sections 1, 4, 9); the two alphabets held together are counted (`one_state_alphabets.py`); the two open questions of section 11 are answered; the 149-bit figure is marked as not the one state's.
 
 **Added 26 Dec, the 16:21 wake:** units made of units, counted (`one_state_nest.py`; section 9, last table). It corrects a line of my own: the nest does **not** by itself cut a half that comes back whole into its lines.
@@ -121,6 +123,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 ## 5. The one rule
 **At each note the listener holds the state that makes the song cheapest to follow, within the limit.** Four decisions are this one decision:
 - **Where a unit ends.** The cut chances are the readings' chances. A cut is settled when its chance passes one half. The most probable cut is the cheapest, and a sign is one more price added at its place, so research vectors' signs are evidence inside the cost rule.
+  - **A limit on this, found in writing section 13.** A unit met again is evidence for cuts at its own two edges, at its own level. It is no evidence about the level above. Whether a line that comes back ends the phrase it stands in, the cost does not say.
 - **How the notes are named.** Each alphabet is held at its chance. Neither is picked. Held for the whole song, the listener pays at most the cheaper plus one bit. Held for each unit, it pays less where a song has both kinds of return and more where it has one (section 9).
 - **Whether a stretch is new or met before.** By its chance.
 - **What to keep when the present would pass its bound, or the store is asked to grow too fast.** Drop first what is expected to spare least for each bit it holds. The loss is not chosen: it is the extra bits paid later.
@@ -151,7 +154,8 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | Count over N + 1 for a unit met before; 1 over N + 1 for a new one | all three | a stated choice |
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
 | The changes, and that a change must keep more than it changes | formulas | told |
-| The chances of the changes (in the worked example: as it was 1/2, moved 1/4, one part changed 1/4) | formulas | a stated choice |
+| The chances of how a unit is met again: as it was 1/2; turned over, backwards, both, one part changed, 1/8 each | formulas | a stated choice, fixed here on 26 Dec before any instrument. (The worked example of section 9 used 1/2, 1/4, 1/4, with "moved" still a change) |
+| When two cuts cost exactly the same: which is taken | research vectors | **open between two tellings.** Their tie rule of 18:49 (cut where the next note is least foretold) finds the long-note sign with nothing told about long notes, on all six of their trial songs. It is itself told. The page lists the sign prior until the windows choose |
 | The pair of alphabets offered (places, steps), at even starting chances | formulas, research vectors | told. Which fits is found |
 | One half, for settling a cut | research vectors | the simplest form; open under the limit |
 | c, and the span T of the present | test songs | not yet measured; one channel must answer two measures |
@@ -166,7 +170,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
   - time: a long note gives the store time to take in what is open.
 - **I tried the first by counting (section 9, last table).** The bound does force a cut inside a half that comes back whole. It does not say where: three places tie. **So the bound says that a cut must be, and only a sign says where.**
 - **I tried the third on paper and do not claim it.** Whether it favours a unit ending on the long note, or beginning with it, turns on when a unit is taken to close. That is one more thing told, not a derivation.
-- **So the telling stays,** and is listed above in plain words.
+- **Research vectors then tried it (18:49).** The bound as the route failed: at 17 bits it cut their song 2 every three notes, and they withdrew it. An exact-tie rule did find the sign. So one of two tellings stays, and both are listed above in plain words.
 
 ## 8. The six routes
 | Route | What the page says | Claimed the same? |
@@ -282,6 +286,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The cutting down to the limit.** Here every reading was held, which eight notes allow.
 - **Kept, Open and Held, above one level.** They are computed in the walk at one level (section 9). How a store of units made of units is to be spelled is not written.
 - **The two bounds of section 6.** The present's bound is applied once, crudely, in the nest's last row. The store's rate is applied nowhere.
+- **The beat.** Research vectors' run of 19:51: the instrument's beat should be the tracked beat, not the rigid grid, which fails 4 of 18 under tempo drift.
 - **A search that keeps the most probable readings.** Counting every cut is possible only on tunes this small. What the search drops is itself a use of the limit, and must be said.
 
 **Conditions of the building,** to hold to the last decimal on made-up tunes:
@@ -314,3 +319,63 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
+
+## 13. Forecasts for P_teeth
+**Written 26 Dec, before any instrument exists,** by the maintainer's ruling of 19:08, for judging research's design of 18:24 (`framework/P_teeth/DESIGN.md`). Each forecast names the line of this page it comes from. They come from the page's price list and from the counting scripts at one and two levels. No system has been read.
+
+**What is read as the verdict.** The page names none. For P_teeth the reading is **Paid in all** for the beginning and ending together, as in judging research's sketch. Gain is the bits spared on the returned line.
+
+**S** is the price the instrument gives a pool line when it is new (its spelling: section 1, "a new unit"). The build is to report S for each pool line in each alphabet before reading. At one level, by places, seven notes of seven degrees cost 7 × (log₂ 7 + 1) = 26.65 bits.
+
+### P1: the gain for each form of return
+For a pool line the beginning holds *n* times. These hold where the build marks a line's end with a long note or a silence, so that a line is a unit. Where it does not, see the last row.
+
+| Form | Forecast gain, in bits | The line of the page it comes from |
+|---|---|---|
+| As it was | S + log₂ n − 1, less 0 to 1 for the alphabets. **Band: S + log₂ n − 2.5 to S + log₂ n − 0.5** | a unit met before costs log₂((N + 1)/count), and a new one log₂(N + 1) + S, so N cancels (section 1); "as it was" has chance 1/2 (section 7) |
+| Moved | **1.0 to 3.3 bits under "as it was"** | read by steps, the start note is paid, evenly over the 2 to 7 starts in range (sections 1, 9) |
+| Changed late, one note | **S + log₂ n − 16 to S + log₂ n − 8** | one part changed: 3 bits, then which part and to what (sections 1, 7). By notes that is 8.4 bits; through a changed figure, up to 16 |
+| Changed early, one note | **the same band; within 1 bit of changed late; never above it by more than 1 bit** | "which part" is even, so the place of the change does not enter the sum. Only the limit can tell them apart, and only against the early change |
+| Decoy | **under τ: no gain** | it is the pool line in neither alphabet and under none of the four changes (section 1) |
+| Any form, where the build does not mark line ends | **0.45 S to the band above** | the line is then kept as figures, and each figure's pointer is paid (section 9, the nest) |
+
+- **The order:** as it was > moved > changed late ≥ changed early > decoy = 0.
+- **The gaps:** moved is under "as it was" by 1.0 to 3.3 bits. Changed is under moved by at least 4 bits.
+- **The rank** of the centred table is the build's incidence rank. Holding a line twice adds one bit, which is under the sketch's 5 per cent cut when S is 20 bits or more.
+- **Three conditions the build must check and report, or the forecast for that item is void:**
+  - the decoy is not the pool line backwards, turned over, or both, in either alphabet;
+  - the decoy shares no run of three notes' steps with the pool line (a shared figure would be met again, rightly);
+  - a "changed" form changes one note. If it changes more than half a figure, the page forecasts no gain from that figure (a change must keep more than it changes).
+
+### The limit d*
+- **d* = ∞, for P1 and for P3 alike.** The gain is forecast **flat** over distances 1 to 8: the same band at every distance, with no fall of more than 1 bit from distance 1 to distance 8.
+- **The line it comes from:** the page gives the store no rule for dropping what it has kept (section 6). And the price of a unit met before does not grow with distance, since N cancels.
+- **The step from bits to lines, stated before reading.** In this state C_hold does not become a distance in lines. It bounds the new bits held open at once. At 3.8 bits a new note, 17 bits is four new notes. So C_hold forecasts the length of a new unit, about four notes, and not how far back a line is held. A fresh seven-note line is therefore kept as two or more figures, not as one unit.
+- **The store's rate, c.** If new bits arrive faster than c, the store keeps a share of them. Section 5's rule for what is dropped does not look at distance. So even then the forecast is a lower gain at every distance alike, not a knee.
+- **No forecast:** the size of that share. c is not measured and the tempo of the build is not known to me.
+- **What this risks:** any fall of gain with distance is forbidden to this page. If the instrument is built with a store that forgets, the page must say so first.
+
+### P3: the η bands
+η is (d′ over the ideal's d′) squared, for hearing, with every line held (M = 7).
+
+| Generator | Forecast band for η | Floor η_min | The line of the page it comes from |
+|---|---|---|---|
+| **G_S,** ends signed by long notes or silences | **0.5 to 1.0** | **0.5** | a sign is one more price at its place (section 1); the listener is told (section 7). Holds only if the sign marks phrase ends and not every line end alike |
+| **G_R,** ends carried by returns | **0 to 0.10** | **none claimed** | see below |
+| **G,** ends on the home degree | **0 to 0.10** | none | the store counts no end degrees (section 2). Rest is a reading and feeds no cut |
+| **G_0,** nothing | **0:** d′ within z·SE of zero | none | nothing in the state reads the count of lines |
+
+- **The knee:** no forecast. With no hearing forecast on G_R there is nothing to split by distance. If the state is mended to hear G_R, the forecast is no knee over distances 1 to 5, by d* = ∞.
+- **Foretelling:** no forecast.
+
+### The hole this found: G_R
+**As drafted, the state will not hear a phrase's end from a return.** Judging research expected "well above zero on G_R (cost)", and section 5 of this page said returns are evidence inside the cost rule. Worked through, that is true only at the return's own level.
+
+- **Why, in two lines.** In G_R no phrase ever comes back, so every phrase is a new unit. A new unit's price is its parts plus one bit a part, wherever its end falls. The lines' own prices do not change with the phrase cuts either. So every placing of the phrase cuts costs the same, and the chance of a cut after line t is the same for every t.
+- **What it means.** The page claims signs and returns "in one sum". On G_S it should show the signs. On G_R it should show nothing. That is a narrower claim than the third draft made, and the third draft was wrong.
+
+**Two mends I can see, neither put on the page:**
+1. **A closing sign:** the listener counts, as a sign of a unit's end, "this part is the unit's own opening come back". It is not counted twice, because it speaks of the level above. But it is one more thing told about music. Used bare, that cue reads η ≈ 0.53 on the generator (d′ 1.28 against 1.76; worked outside the repository from judging research's own sketch, with line names only).
+2. **A store with a near and a far:** a part met again inside its own open unit costs less than one met from the closed store, as in nested forms of this kind of model. With the present's bound forcing a cut, the cheapest cut then never parts a line from its return. That is not told about music, but it is not on the page and not counted.
+
+**I do not choose between them tonight,** because either would be added after seeing the generator it must pass. The second can be counted on made-up line patterns, and I will count it. **Maintainer: this is yours to rule.** Either the forecast stands at 0 to 0.10 on G_R, or a mend is taken in before the instrument, with its reason, and the band is rewritten then.
