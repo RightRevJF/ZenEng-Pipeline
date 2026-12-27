@@ -69,3 +69,6 @@ Four-note lines, p = 3.8, r = 2, so e = 2 / 15.2 = 0.13.
 **What stands against it.** The span studies favour a time that belongs to the listener, about two seconds. If that is right, forecast 3 will come out the first way, C goes, and a time T comes in its place. "As long again" is also a number (a ratio of one). With another ratio q the ½ becomes 1 / (1 + q), and the doubling becomes 1 + q.
 
 **Not covered:** one level, equal new notes, and returns priced by hand. The page's own prices change as the store grows, so the ladder has to be counted again with them.
+
+## Added 27 Dec 2026, about 19:00 ET: x must be taken a line at a time
+I measured x = c·d / p on one plain note, and gave x = 0.85 as the second tempo. **Where a line's last note is held, that is wrong.** Four new notes in five beats turn at x = 4 / 5, so 0.85 lies above the band and every line ends by itself. The ladder on this page holds for lines with no held note. With held notes, x must be the line's beats × c·d over the line's bits.

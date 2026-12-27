@@ -62,3 +62,6 @@ What is still waiting after each line (notes are at nothing after every line, in
 - From that order the sizes of ends follow, and that they nest. **Nothing about music, or about minds, is used but that small things spoil sooner.**
 
 **Constants:** none new. It uses c and the page's prices.
+
+## Added 27 Dec 2026, about 19:00 ET: point 5 of section 5 is withdrawn
+I wrote that at a slow tempo the larger ends can still be told apart. **That is true only just above the turning point.** For A B C A with a last note of two beats and new notes of 4.56 bits, lines and the group end apart only for x from 0.80 to 0.84. Slower than that, the names are put away within each line too, and every line is a larger end. The order of the sizes stands. The claim about slow tempos does not. See IDEA_the_same_at_every_speed.
