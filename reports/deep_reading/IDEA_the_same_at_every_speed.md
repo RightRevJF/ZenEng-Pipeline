@@ -40,7 +40,7 @@ Lines of four notes, the last held two beats: five beats a line. A new note 4 bi
 - **After line 4:** A costs log₂(4 / 1) = 2 bits. A alone 2 / 5 = 0.4, C A 18 / 10 = 1.8, B C A 34 / 15 = 2.27, **all four 50 / 20 = 2.5.** The largest is 2.5.
 - **After line 5:** D alone 16 / 5 = **3.2.**
 
-So the fourth line is the largest end, and D opens something new. In the judged reading the seconds a beat were 0.3 and 0.359. With c = 10 the bar stands at 3.0 and then at about 3.6: at the first tempo only line 4 is under it, and at the second every line is. **The tank gave two answers from one order.**
+So the fourth line is the largest end, and D opens something new. In the judged reading the seconds a beat were 0.3 and 0.359. With c = 10 the bar stands at 3.0 and then at about 3.6: at the first tempo only line 4 is under it, and at the second every line is. **So my page's tank gives two answers from one order.** (The object as built, with its longer queue, heard no end at the first tempo.)
 
 | Tune | s after each line | What it says |
 |---|---|---|
@@ -55,7 +55,7 @@ So the fourth line is the largest end, and D opens something new. In the judged 
 ## 5. What it says that our page cannot
 1. **How large each end is, on one scale, from the notes alone,** with no rate and no store.
 2. **Why the same tune has the same shape fast and slow.** Tempo chooses how small an end is still heard, and nothing else.
-3. **A row that parts it from the fourth object.** There a later return falls no less (4.01, 4.56, 4.95 bits after three, four and five or more new lines). Here a later return is a smaller end: 2.65 against 2.82. Both cannot be right.
+3. **A row that parts it from the fourth object.** There a later return falls no less (4.01, 4.56 and 4.95 bits after four, five and six new lines). Here a later return is a smaller end: 2.65 against 2.82. Both cannot be right.
 4. **What it forbids, for any prices of this kind:** any end after D in A B C A D as large as the one after line 4; a rest that makes the end before it smaller; an end heard at a fast tempo and not at a slow one.
 
 **Weak points:**
