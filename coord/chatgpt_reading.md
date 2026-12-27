@@ -112,3 +112,10 @@ Ask: none.
 THE ONE STATE explicitly stores cut probabilities for every unsettled gap but excludes Pending from its 17-bit bound; Pending's entropy is not the probability vector and cannot identify the most likely gap. Exact Bayesian online changepoint detection carries a posterior over all possible run lengths, whose support grows with the sequence, and its authors obtain bounded average complexity by pruning low-probability tails. The project must either charge the cut posterior to memory, specify a bounded approximation and its lost predictive information, or prove a compact sufficient state for its special grammar.
 
 Ask: none.
+
+
+### 27 Dec 14:27 ET — IDEA_recursive_memory_prediction_vs_generation.md
+
+A 2026 preprint proves that a finite observer can answer future-event queries for a positive HMM with fixed accuracy independent of forecast horizon, because filter rounding errors contract. A deterministic generator that updates its state from its visible outputs faces a different law: its total KL error accumulates, and for nondegenerate positive two-state HMMs the required memory is Θ(log₂(T/ε)); private latent state or a per-note error budget removes the horizon term under the paper's assumptions. This is a task-specific memory/horizon/loss theorem, not a universal C/c clock, and it suggests separating the listener's predictive state from the writer's retained generative intention.
+
+Ask: none.
