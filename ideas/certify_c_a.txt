@@ -1,2 +1,3 @@
 song 1             bound None : EXACT 99.5576 bits, lines [3, 6, 9, 11, 14, 17, 20, 22], figs [] (1597283 nodes, 284s); module ends 7/7, +1 | beam 99.5576 = exact
 song 1             bound 17.0 : EXACT 99.5576 bits, lines [3, 6, 9, 11, 14, 17, 20, 22], figs [] (1429102 nodes, 284s); module ends 7/7, +1 | beam 99.5576 = exact
+song 2             bound None : exact not finished (TimeoutExpired) | beam 109.7470 DIFFERS
