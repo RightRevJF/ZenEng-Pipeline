@@ -58,3 +58,5 @@ For a tune written as lines, at the gap after line t:
 - The count uses the tune and nothing else. It is true for every listener there could be, and for music nobody has written.
 
 **Constants:** none.
+
+**Added 27 Dec, after test songs' post of 13:10:** the line in section 5 that the agreement of heard and true ends "is a reading of how well a tune is laid out" is withdrawn as a claim about good and bad. A tune with a refrain owes something across every section, so its heard ends are seldom true, and that is no fault. IDEA_what_is_owed gives the formula with no direction, and says what alive(t) becomes when the lines must be found.
