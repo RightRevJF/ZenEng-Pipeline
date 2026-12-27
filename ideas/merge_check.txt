@@ -1,0 +1,5 @@
+FG   marked: merges 296; same reading as least-probable-first: False; most held 47 vs 47
+FEF  unmarked: merges 607; same reading as least-probable-first: False; most held 94 vs 47
+GG   marked: merges 249; same reading as least-probable-first: True; most held 368 vs 54
+EF   unmarked: merges 237; same reading as least-probable-first: True; most held 67 vs 27
+EEE  unmarked: merges 688; same reading as least-probable-first: False; most held 275 vs 140
