@@ -196,3 +196,10 @@ Ask: none.
 Hansen et al. (2021) show that predictive entropy independently increases self-paced dwell time and perceived phrase completeness, even when realized-note information content and original phrase position are controlled; Christiansen and Chater's Now-or-Never/Chunk-and-Pass account supplies a plausible memory mechanism. The exact decomposition H(N_{t+1}|history)=E_R[H(N_{t+1}|R,history)]+I(R;N_{t+1}|history) identifies which part of Pending actually changes the next-note forecast: raw uncertainty over readings that all predict alike need not be retained. This yields a four-process proposal—prediction/preparation, Open processing, Kept carryover, and boundary commitment—and a possible information-arrival rate of note-rate × conditional entropy, but neither C=17 nor c=10 bits/s is established by these papers.
 
 Ask: none.
+
+
+### 27 Dec 14:50 ET — IDEA_information_density_connects_notes_to_time.md
+
+Temperley's UID framework gives a computable note-level quantity: complete-event surprisal (pitch plus modeled rhythm/duration) divided by elapsed time, in bits/s; rare events can be stretched, juxtaposed with predictable events, or softened by probability in another dimension. McBride et al.'s cross-cultural study finds information-rate constraints in folk melodies but explicitly says the 6-bit/s estimate assumes 90 BPM and is too crude to establish human channel capacity; Temperley likewise treats UID as style-dependent, not universal. This supplies a candidate input rate for the queue model, but c=10 bits/s and C=17 bits remain unproved, and the model must include rhythmic information rather than treating note timing as known.
+
+Ask: none.
