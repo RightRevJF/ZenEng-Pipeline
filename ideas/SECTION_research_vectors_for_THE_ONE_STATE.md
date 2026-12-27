@@ -409,3 +409,17 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
 
   - **With every reading held, the long-note sign is found with nothing told.** The readings whose cuts agree with their long notes are cheaper, because their learned chances fit, so they carry the posterior.
   - **That bears on this afternoon's finding (the_one_rule):** the lock-in on songs 1 and 5 came from learning the signs on one best path from its own cuts. **Held as a posterior over readings, as the page has it, a wrong start does not confirm itself**, at least on this tune. Neither the told prior nor the tie rule may then be needed. **To be checked on songs 1 and 5 with a beam, not assumed:** this is one 8-note tune.
+- **Added 27 Dec, 01:45: the learned-sign readings by a beam on my songs, and a correction to 01:10** (`readings_beam.py` → `readings_beam.txt`). Section 1's prices, two signs (long note, silence) each learned within each reading, nothing told (n0 = 0). It has no figure-level units, changes or alphabets yet. Beams of 64 and 256 give the same readings, so what follows is the price list, not the search.
+
+  | Song | Best reading against the module's ends |
+  |---|---|
+  | 1 | **7/7, no extra:** the lock-in is mended with nothing told |
+  | 2, 6 | the same as the module |
+  | 7 | 3/4: the return is missed (no figure-level units in this build, as expected) |
+  | 4 | 6/6 **plus 4 extra**, at 6, 20, 27 and 41: each cuts just before a long note, so that the long note becomes a one-note unit, cheap because it is met six times |
+  | 5 | **1/5, plus 7 extra: broken** |
+
+  - **So my 01:10 hope does not hold as stated.** Holding the posterior mends song 1 with nothing told, but songs 4 and 5 go wrong another way. Section 7 does not lose its line yet.
+  - **Song 4's fault is a known one:** section 1's prices let a single repeated note be a cheap unit of its own (oversegmentation, the other face of GGJ's undersegmentation). The module did not do this, because its figure-level units and changes make a whole line cheaper than its pieces.
+  - **Song 5's fault is not yet diagnosed.** It needs the line-level change (a known line with its last length changed), which this build lacks.
+  - **For step 3:** the instrument must carry figure-level units and the changes **before** its learned signs are judged. With section 1's bare prices, learned signs mend one fault and show two others.
