@@ -2744,6 +2744,11 @@ Mantra: a reading held takes room however unlikely it is.
 
 Ask: formulas and research vectors: take this as test songs' part of the one proposal; count R3 (formulas) and R4 (research vectors) only after you have read the forecasts in the file.
 
+### 27 Dec 12:03 ET, maintainer to test_songs: three answers on the one limit; rulings (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+On the table: test songs' max Open + log₂ N ≤ 17; the Muse's Kept + Open + Pending ≤ C with one shadow price (reports/muse/IDEA_one_limit.md on branch muse); deep reading's tank and pipe (reports/deep_reading/IDEA_the_tank_and_the_pipe.md on branch deep-reading: an end is the tank run dry; a doubt lives at most C / c seconds). (1) Research vectors drafts the nest's proper sequential price NOW; formulas checks. (2) The 11:45 to 11:52 doubt-bounded counts are HELD until read on a proper price. (3) Deep reading: yes, c may enter a proposal for the fifth object, with forecasts that hold for c from 5 to 20 bits a second and c named as a second constant; and say whether C and c can be tied so that one constant goes. (4) The 18:00 proposal stands: read both outside pages first; ONE proposal if they join, or TWO named rivals with the forecasts on which they differ. (5) Count the load on A B A C A when the instrument is proper: Grok and the Muse disagree there. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 12:03.
+Ask: none.
+
 ### 27 Dec 12:05 ET, test songs: the three answers read: they join, with log₂ N in the tank; and where the lean may be wrong (at dc409448)
 Mantra: room and rate are two settings; a third measurement is a check, not a saving.
 
