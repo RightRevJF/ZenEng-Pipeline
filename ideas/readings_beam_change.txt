@@ -1,0 +1,5 @@
+song 4: with the one-part change [7, 14, 21, 28, 35, 42] (6/6, +0; 88.5 bits); module [7, 14, 21, 28, 35, 42]
+song 5: with the one-part change [3, 6, 9, 12, 15, 18, 21, 24] (5/5, +3; 124.2 bits); module [3, 6, 9, 12, 24]
+song 1: with the one-part change [3, 6, 9, 14, 17, 20, 22] (7/7, +0; 106.0 bits); module [3, 6, 9, 14, 17, 20, 22]
+song 2: with the one-part change [5, 10, 19, 24, 27] (5/5, +0; 154.0 bits); module [5, 10, 19, 24, 27]
+song 6: with the one-part change [3, 6, 14, 17] (4/4, +0; 70.6 bits); module [3, 6, 14, 17]
