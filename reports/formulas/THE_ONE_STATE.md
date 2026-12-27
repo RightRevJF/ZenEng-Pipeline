@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Sixth draft, 26 Dec 23:48 ET.** By the maintainer's ruling of 22:04. It adds: the open problem in the ruling's own words (section 12); the three named objects for the second reading, and my answer on whether need in place of count breaks the page (section 13; check: `one_state_need.py`). **No forecast of the page as drafted is changed.**
+
 **Fifth draft, 26 Dec 21:57 ET.** By the maintainer's ruling of 21:03. Section 13 now carries: test songs' condition on the 17 bits; an answer on d* = ∞ (it is the next hole); and the count of the near-and-far store with the bound and with research vectors' opening pointer (`one_state_near_far.py`). **The forecast on G_R stands unchanged, as ruled.** "Reset" is marked untried (section 4).
 
 **Fourth draft, 26 Dec 20:09 ET.** By the maintainer's ruling of 19:08 it adds section 13, **Forecasts for P_teeth,** written before any instrument exists. Writing them found a hole in the page, said in section 13 and in section 5: **as drafted, the state does not hear a phrase's end from a return.** The chances of the changes are now stated (section 7), since the forecasts need them. Research vectors' posts of 18:16, 18:49 and 19:51 are taken in (sections 7 and 10).
@@ -319,11 +321,18 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 
 ## 12. What this page does not say
 - **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.
+- **The open problem, in the maintainer's words (ruling of 26 Dec 22:04):** "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."
+- **It has no rule for dropping what is kept** (section 13).
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 
 ## 13. Forecasts for P_teeth
 **Written 26 Dec, before any instrument exists,** by the maintainer's ruling of 19:08, for judging research's design of 18:24 (`framework/P_teeth/DESIGN.md`). Each forecast names the line of this page it comes from. They come from the page's price list and from the counting scripts at one and two levels. No system has been read.
+
+**Three named objects are read, and no more** (the maintainer's ruling of 22:04). Each is read against its own forecast, on the rows where it differs:
+1. **The page as drafted.** Its forecasts are this section's.
+2. **The page with the opening pointer** (research vectors'). Its forecasts are in their section and in `reports/research_vectors/WHY_OPENINGS.md`: opening kept with the rest new gains about 10 bits, end kept with the start new about 0; its cuts do not survive reversal; G_R stays a hole for it.
+3. **The page with need in place of count** (test songs' dropping rule, d = 0.77, counted in units met since). Its forecast is in their `DROPPING_RULE_offer`: the gain falls by 0.77 × log₂ k at distance k, so 0 to 2.31 bits over distances 1 to 8, each ± 1 bit; a flat gain and a knee are both forbidden to it.
 
 **What is read as the verdict.** The page names none. For P_teeth the reading is **Paid in all** for the beginning and ending together, as in judging research's sketch. Gain is the bits spared on the returned line.
 
@@ -405,3 +414,24 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 - **What the count leaves standing:** the pointer with the bound passes on the form it was made from (phrases that begin alike). Neither mend, and not the pair, hears a phrase that closes on its own opening at a price the one rule would pay. **That form is still a hole,** and I have no mend for it that tells the listener nothing.
 
 *(As written in the fourth draft, kept for the record:)* I do not choose between them tonight, because either would be added after seeing the generator it must pass. The second can be counted on made-up line patterns, and I will count it. Maintainer: this is yours to rule.
+
+### Need in place of count: does it break the page?
+**No identity breaks.** (The maintainer's question of 22:04, and test songs' of 22:32. Check: `one_state_need.py`.)
+- **The chances stay proper.** Inside each reading, a unit met before has chance need/(Z + 1) and a new one 1/(Z + 1), which sum to one. Counted on every beginning of up to four notes: each one's chance equals the sum of its continuations', to sixteen places, at d = 0 and at d = 0.77. Identities 1 to 4 rest on that alone, so they hold.
+- **The lag may depend on the reading's cuts** without harm. Each reading counts its own units, and the listener still sums over readings.
+
+**Three things it must state, which the offer does not yet:**
+1. **At which level the lag is counted.** In a nest each level has its own units. The lag of a line is in lines, of a figure in figures.
+2. **The price of a new thing changes too.** It is log₂(Z + 1), and Z shrinks as old units fade. After eight units met once, a new unit costs 2.11 bits by need against 3.17 by count. So "k to the minus d carries no unit" is true between one old unit and another, and not between old and new: the unit in which the lag is counted does enter.
+3. **The lag at a second hearing.** Learned is Paid less a second hearing, and need makes that depend on how long after.
+
+**What it does not do: it drops nothing.**
+- A unit met once, k units ago, still spares S − d × log₂ k when it comes back. At distance 8 that is 2.3 bits off about 27.
+- Keeping it always pays, at any distance. Counted at k = 1, 8, 64 and 512: what it is expected to spare is about ten times what it costs the other units, every time.
+- **So with need the listener reaches further for a far line at a slightly higher price. It does not lose it.** The line is still held whole for the length of the song. The third object changes the forecast over distance. It does not close the hole named above, a listener that never loses a kept line.
+
+### Can the fall be derived from the limit?
+**Not a fall with distance. A fall with the number of units met can be, but it needs a size the page does not have.** (The maintainer's harder question; test songs tried first and answered no.)
+- **Why not with distance.** Under the page's own chances every unit met once is as likely to come back as any other. So a store of fixed size has no reason to favour near units over far ones. That agrees with test songs: the power is in what is needed, not in the store's size.
+- **What does follow.** Give the store B bits. Once n units of S bits each have been met and n × S passes B, each unit can be held with B/n bits, by symmetry. Then a return spares B/n and not S. **The gain is the smaller of S and B/n: it falls with how many units the song has had, and is the same at every distance.** No exponent is borrowed.
+- **Why I do not put it forward.** B has no source. The ruling says three objects and no more. I record it as mathematics, since it is a forecast of a different shape from both the flat one and the power of the lag.
