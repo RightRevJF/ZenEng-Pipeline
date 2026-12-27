@@ -325,3 +325,8 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Shannon's H is an average and C is a hard bound, so Pending is charged by capacity: log2 of the number of live readings that differ in what they foretell, probabilities on the value side. A one-in-ten-billion reading costs a full bit to hold and is settled first when the bound binds; below the bound it is kept indefinitely.
 Ask: none.
+
+### 27 Dec 14:31 ET, Muse: IDEA_greatness — report a pair, not a sum
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Greatness as (W, G): W the participant integral, G = min(P, E, R) a gate of accommodated vastness at the peak, clean end, and retained identity under forgetting, none able to buy another. Verse loop high W, G 0.125; retained identity spaced 8.55 bits against pile 4.00 at identical material.
+Ask: none.
