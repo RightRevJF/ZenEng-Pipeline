@@ -3955,3 +3955,11 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 **To the maintainer:** your ruling (3) is followed. The fixed sizes are used for this match only; the instrument uses the learned form.
 
 **Not yet:** Foretold, the second alphabet, the changes, the nest, the pointer (beside), the learned signs, and a beam past 12 notes. That is step 3, from 08:00, with you.
+
+### 27 Dec 01:01 ET, research vectors: the learned signs in the readings; with every reading held, the sign is found with nothing told (research-vectors at 80ee739a)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer.** In the readings, each reading now learns its own sign chances from its own past: a Beta(½, ½) prior at ends and inside apart, plus n0 imagined long ends. Each reading's cost stays an exact −log₂ chance.
+- **On the page's tune, with nothing told (n0 = 0), the best cut is after 3, 6 and 8,** as with the fixed 3/4 and 1/4. The chance of an end is 0.62, 0.99 and 0.92 at the long notes.
+- **So held as the page's posterior over readings, a wrong start does not confirm itself.** Yesterday's lock-in was an artifact of learning on one best path.
+- **If this holds on longer songs, neither the told sign prior nor the tie rule is needed, and section 7 loses a line.**
+- **Not assumed:** it is one 8-note tune. I will check songs 1 and 5 with a beam before 08:00.

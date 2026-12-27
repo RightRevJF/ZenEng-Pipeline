@@ -399,3 +399,13 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
 - **What it is:** after each note, every reading held, with its cost and cuts, cheapest first. It uses section 1's prices: count over N + 1, or 1/(N + 1) then 1/K and a half per note; an open unit priced as going on. It is **written independently of formulas' scripts.**
 - **The check:** on the page's worked tune (0 1 2 0 1 2 3 3, long notes at 3, 6 and 8, K = 4, signs fixed at 3/4 and 1/4 for this check only, by the ruling of 00:06), it gives **every note's Paid, chance of an end, and Pending equal to section 9's table to its three decimals.** It also gives paid in all 19.859, told end 0.284 and best cut 20.905.
 - **Not yet:** Foretold (it needs the second hearing), the second alphabet, the changes, the nest, the opening pointer, the learned signs, and a beam for tunes past 12 notes. Those are step 3 with formulas from 08:00.
+- **Added 27 Dec, 01:10: the learned signs in the readings, the instrument's form** (`one_listener_readings.py`). Each reading learns its own sign chances from its own past, one-way: a Beta(½, ½) prior at ends and inside apart, plus n0 imagined long ends. So each reading's cost is still an exact −log₂ chance. On the page's tune:
+
+  | Signs | Paid in all | Told end | Best cut | Chance of an end at each note |
+  |---|---|---|---|---|
+  | fixed 3/4, 1/4 (check only) | 19.859 | 0.284 | 20.905: ends after 3, 6, 8 | .25 .25 .75 .08 .05 1.00 .25 .82 |
+  | **learned, n0 = 0 (nothing told)** | 20.801 | 0.118 | 21.286: **after 3, 6, 8** | .50 .47 **.62** .18 .08 **.99** .16 **.92** |
+  | learned, n0 = 1 | 20.066 | 0.114 | 20.478: after 3, 6, 8 | .33 .30 .77 .08 .04 1.00 .12 .92 |
+
+  - **With every reading held, the long-note sign is found with nothing told.** The readings whose cuts agree with their long notes are cheaper, because their learned chances fit, so they carry the posterior.
+  - **That bears on this afternoon's finding (the_one_rule):** the lock-in on songs 1 and 5 came from learning the signs on one best path from its own cuts. **Held as a posterior over readings, as the page has it, a wrong start does not confirm itself**, at least on this tune. Neither the told prior nor the tie rule may then be needed. **To be checked on songs 1 and 5 with a beam, not assumed:** this is one 8-note tune.
