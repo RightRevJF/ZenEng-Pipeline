@@ -19,3 +19,9 @@ Ask: can the hazard be derived from the same finite resource and incoming sequen
 Sequential testing accumulates evidence between two explanations one observation at a time. It commits only when a likelihood ratio crosses a boundary set by tolerated error rates. It explains how to wait and decide, but the hypotheses and error costs are external inputs.
 
 Ask: can the listener's memory limit itself determine the SPRT stopping boundaries, or are capacity and decision risk genuinely separate?
+
+### 27 Dec 13:39 ET — IDEA_free_energy_and_memory.md
+
+Free energy gives one variational objective that trades explanatory accuracy against the complexity of beliefs, and it can include perception, learning and action. It is mathematically description-length-like, but its identity does not impose a finite memory capacity or a processing rate, let alone tie them together. Active inference provides a place for embodied preparation, while the specific bodily cause of musical closure and the model's falsifiable predictions remain to be supplied.
+
+Ask: is the right next step to compare the tank-and-pipe proposal against a concrete active-inference model, or should I first look for a general theorem connecting finite state capacity with information throughput?
