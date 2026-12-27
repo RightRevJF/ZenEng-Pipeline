@@ -1,0 +1,12 @@
+ABCA    certified lines [4, 8, 12, 16] | least: lines [4, 8, 12, 16] figs [2, 6, 10, 14] SAME; most held 118; forced 0 (0s) | oldest: lines [4, 8, 12, 16] figs [6] differs; most held 72; forced 0 (0s)
+ABCB    certified lines [4, 8, 12, 16] | least: lines [4, 8, 12, 16] figs [2, 6, 10, 14] SAME; most held 121; forced 0 (0s) | oldest: lines [4, 8, 12, 16] figs [6, 14] differs; most held 72; forced 0 (0s)
+ABCC    certified lines [4, 8, 12, 16] | least: lines [4, 8, 12, 16] figs [2, 6, 10, 14] SAME; most held 119; forced 0 (0s) | oldest: lines [4, 8, 12, 16] figs [6] differs; most held 72; forced 0 (0s)
+ABCD    certified lines [4, 8, 12, 16] | least: lines [4, 8, 12, 16] figs [6, 14] differs; most held 102; forced 0 (0s) | oldest: lines [16] figs [5, 10, 13] differs; most held 27; forced 0 (0s)
+AAAA    certified lines [4, 8, 12, 16] | least: lines [4, 8, 12, 16] figs [] SAME; most held 132; forced 0 (0s) | oldest: lines [4, 8, 12, 16] figs [] SAME; most held 81; forced 0 (0s)
+ABCAu   certified lines [4, 8, 12, 16] | least: lines [16] figs [4, 8, 12] differs; most held 75; forced 0 (0s) | oldest: lines [16] figs [4, 8, 12] differs; most held 72; forced 0 (0s)
+ABCBu   certified lines [4, 8, 12, 16] | least: lines [16] figs [4, 8, 12] differs; most held 75; forced 0 (0s) | oldest: lines [16] figs [4, 8, 12] differs; most held 72; forced 0 (0s)
+ABCCu   certified lines [4, 8, 12, 16] | least: lines [16] figs [4, 8, 12] differs; most held 75; forced 0 (0s) | oldest: lines [16] figs [4, 8, 12] differs; most held 72; forced 0 (0s)
+ABCDu   certified lines [4, 6, 8, 12, 14, 16] | least: lines [16] figs [5, 10, 15] differs; most held 47; forced 0 (0s) | oldest: lines [16] figs [5, 10, 13] differs; most held 27; forced 0 (0s)
+AAAAu   certified lines [8, 16] | least: lines [8, 16] figs [4, 12] SAME; most held 216; forced 0 (0s) | oldest: lines [16] figs [6, 12] differs; most held 162; forced 0 (0s)
+song 7  certified lines [5, 6, 11, 16] | least: lines [6, 16] figs [4, 10, 12] differs; most held 27; forced 0 (0s) | oldest: lines [6, 16] figs [4, 10, 11, 15] differs; most held 81; forced 0 (0s)
+same cuts as certified: least-probable-first 5/11 tunes (10/22 cases); oldest-first 1/11

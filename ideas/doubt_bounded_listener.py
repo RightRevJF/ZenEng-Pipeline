@@ -1,4 +1,6 @@
-"""Research vectors, 27 Dec: the page with doubt bounded (test songs' replacement of 11:31, d406e4d5, and mine of
+"""(Since 12:4x ET: the chances of the readings held are the DRAFT sequential price, nest_sequential.seq_chance, with
+the learned signs; the old prefix price was improper, prefix_properness.txt.)
+Research vectors, 27 Dec: the page with doubt bounded (test songs' replacement of 11:31, d406e4d5, and mine of
 DOUBT_BOUNDED_research_vectors.md, which agree on log2 N; test songs' giving-up rule, the least probable first, is
 used, and the oldest-first rule of my file is given as a switch). Built on the nest-joined instrument's own price:
 each reading held is a labelling of the gaps so far, priced by one_listener_instrument_nest.cost (closed lines at the
@@ -15,6 +17,15 @@ with contextlib.redirect_stdout(io.StringIO()):
     import one_listener_cut as M
     import one_listener_instrument_nest as N
     from one_listener_units import nest_step, NEST_START
+    from nest_sequential import seq_chance
+PRICE = "sequential"   # or "prefix": the instrument's old prefix price (improper, kept to show the difference)
+def seq_cost(cls, sg, g, K):
+    p = seq_chance(cls, g, K); b = -math.log2(p) if p > 0 else float("inf")
+    for k in ("long", "silence"):
+        cnt = {1: [0, 0], 0: [0, 0]}
+        for i, x in enumerate(g):
+            e = 1 if x == 2 else 0; v = sg[i][k]; a, m = cnt[e]; r = (a + 0.5) / (m + 1); b += -math.log2(r if v else 1 - r); cnt[e][0] += v; cnt[e][1] += 1
+    return b
 _st = {}
 def store_of(lines, K):
     key = (tuple(lines), K)
@@ -40,7 +51,7 @@ def listen(notes, C=17.0, rule="least"):
         for g in cand:
             lines, line, u = N.split(cls[:t], g)
             key = (store_of(lines, K), sign_counts(sg[:t], g), tuple(line), u)
-            b = N.cost(cls[:t], sg[:t], g, K); ob = N.open_bits(cls[:t], g, K)
+            b = (seq_cost(cls[:t], sg[:t], g, K) if PRICE == "sequential" else N.cost(cls[:t], sg[:t], g, K)); ob = N.open_bits(cls[:t], g, K)
             states.setdefault(key, []).append((b, g, ob))
         groups = [(-math.log2(sum(2 ** -(b - min(x[0] for x in v)) for b, g, ob in v)) + min(x[0] for x in v), v) for v in states.values()]
         groups.sort(key=lambda z: z[0])

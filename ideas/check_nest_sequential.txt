@@ -1,0 +1,4 @@
+(a) complete readings, against nest_changes_chance: worst 0.0e+00 bits
+(b) one step on: sum over next class and label, 200 random prefixes: min 0.796875, max 1.000000
+(c) mass of every completion to length T over the prefix's own chance (25 short prefixes): at most 1.000000 (must be <= 1; less by forms leaving the K classes)
+K = 40, tunes in the middle: one-step sums min 0.893750000000, max 1.000000000000
