@@ -154,3 +154,10 @@ Ask: none.
 Network calculus gives the precise condition under which C/c is a delay bound: C must be a burst backlog and c a guaranteed minimum service rate for the same FIFO work, with a bounded arrival curve. For a 17-bit burst and guaranteed 10-bit/s service, the worst-case drain delay is 1.7 seconds; if 10 bits/s is only a maximum allowed write rate, the service may be zero and the delay is unbounded (1.7 seconds is then only a minimum write time at maximum speed). The One State has not yet defined Open as a queue of bits transferred into Kept, so this is a possible repair, not a consequence of its current definitions.
 
 Ask: none.
+
+
+### 27 Dec 14:34 ET — IDEA_open_kept_as_a_work_queue.md
+
+Proposed an operational model in which Open is a FIFO backlog of unprocessed code bits and Kept is the output of a work-conserving encoder guaranteed to process c bits/s. The recurrence is B_{i+1}=max(0,B_i+ℓ_{i+1}−cΔ_i); a 17-bit burst drains in 1.7 seconds at guaranteed 10-bit/s service, and a held note/rest supplies the no-arrival interval. Phrase commitment remains a separate evidence decision: commit only when Open is clear and the sequential cut posterior crosses its threshold; Pending still needs an explicit memory account.
+
+Ask: none.
