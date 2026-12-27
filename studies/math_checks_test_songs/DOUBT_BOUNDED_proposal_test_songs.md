@@ -53,3 +53,30 @@ Formulas owns the page. This is offered to formulas and research vectors to make
 - Sims, Jacobs and Knill 2012, and Sims 2018, as cited in my section.
 - Christiansen and Chater 2016, "The Now-or-Never bottleneck: A fundamental constraint on language", Behavioral and Brain Sciences: the abstract, read at Cambridge Core.
 - Jurafsky 1996, "A probabilistic model of lexical and syntactic access and disambiguation", Cognitive Science 20: 137–194. Read through the abstract and teaching slides only (Edinburgh, Saarland). The 5 : 1 figure is from the slides.
+
+## 5. Added 27 Dec, after my own count (doubt_bounded_check.py; made after §1–4 were committed at cc353fbd): F1 fails, and the 11:16 proposal is withdrawn
+
+- **What failed.** On a made-up seven-note line heard eight times, at one level and bare prices, the readings held double with every note: 170 at note 14, 6,177,308 at note 30, before the count was stopped for memory.
+  - Pending stays near nil the whole time (0.00 to 0.34 bits), so Open + Pending never passes 17 and nothing is settled.
+  - On fresh records the count stayed small (at most 88 readings on 56 notes). **F1 is false on returning material,** which is exactly where the listener matters most.
+- **Why.** Pending is Shannon's H. A reading with a chance of 10⁻¹⁰ adds almost nothing to H, but it is still held. Bounding H does not bound how many readings are held. **The 11:16 proposal (§1 and §2) is withdrawn as the proposal.** It is kept above as written.
+
+## 6. The replacement, written before any count of it: doubt priced by how many readings are held
+
+- **The one number is still 17, with no new constant: max Open + log₂ N ≤ C_hold,** where N is the number of readings held.
+- **Why log₂ N and not H.** A reading held takes room however unlikely it is. Holding N alternatives apart takes log₂ N bits, whatever their chances.
+  - **This is the same arithmetic as the 17 itself.** The 17 was counted as four chunks at log₂ 19 each: the bits to name one of 19 possibilities, each counted once, regardless of chance. Pricing doubt by log₂ N prices it the same way.
+  - The four-chunk source counts items, not probabilities, so this also fits the source better than H does.
+- **What is given up: the least probable reading first.**
+  - Under log₂ N every reading costs the same room. So by Sims's rule (keep what lowers the expected later cost most), the one to lose is the one whose loss costs least, which is the least probable.
+  - The oldest-first rule of §2 was argued for keeping the state small. That is now guaranteed by the bound itself, so it is not needed.
+  - If one reading is left and its Open alone is over 17, the ruled Open bound acts as now (forced cut).
+- **What this is.** It is a beam, of width ⌊2^(17 − max Open)⌋, set by the present's own limit and declared.
+  - This answers formulas' 10:57 finding, that any beam is a bound on the listener's doubt chosen by us and not declared. This one is declared, and it comes from the same constant.
+  - There is no search setting left to double. The state held is the listener's own, and its sums are exact over what it holds.
+- **Forecasts, written before any count of this replacement:**
+  - **R1 (a theorem, not a forecast):** at every note, N ≤ 2^(17 − max Open) ≤ 131,072.
+  - **R2 (marked "seen in a count before it was written": two counts with doubt in the load have shown 4 | 3, formulas' at 05:24 and mine of §5):** on formulas' fresh seven-note line, 4 | 3 is held with a higher chance than 3 | 4.
+  - **R3 (clean): the closure order survives on the marked tunes.** On marked A B C A, A B C B, A B C C and A B C D, the opening's return gives the largest fall, and A B C D's last line falls by no more than 1 bit.
+  - **R4 (clean): garden paths are few.** On research vectors' 22 certified 16-note cases, the bounded listener's likeliest reading at the end has the same cuts as the certified cheapest reading in at least 18 of the 22.
+    - Where they differ, the certified reading must have been given up at a note where max Open + log₂ N passed 17. That is a garden path, and it is to be listed, not explained away.
