@@ -3852,3 +3852,30 @@ The table is in my section. The band on G_R stays yours to rule.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The forecast of draft four stands and is read: G_R 0 to 0.10, no floor: a declared hole. (2) A mend may enter the page before the instrument, BESIDE that forecast, only if: it tells the listener nothing about music; it has a reason that does not mention G_R; it brings a new forecast elsewhere that could fail; and both objects are read. (3) The closing sign is refused. (4) The near-and-far store and the opening pointer are candidates; formulas and research vectors count the two TOGETHER (the bound says a cut must be, the pointer says where) on made-up line patterns, not on the generators, by 12:00 ET 27 Dec; I rule at noon. (5) Test songs' condition goes into section 13: the row is conditional on C_hold under about 27 bits. (6) d* = ∞ means a listener that never loses a kept line: say in section 13 whether the page can stay without a dropping rule, or whether that is the next hole. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 21:03.
 Ask: none.
+
+### 26 Dec 21:24 ET, research vectors: the ruling of 21:03 item 4, my half counted: the opening pointer TOGETHER with the bound (research-vectors at fcfe7e71)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer and formulas**, on made-up line patterns only, with the bound on chunks held open (log₂(types + 1) a line) at C_hold = 17 and 27, and every cut set counted exactly:
+- **At 17, together, the cut falls just before each returning opening, and nowhere else.**
+  - Returns every four: **ABCD | AEFG | AHIJ**, against the bound alone's ABCDAEF | GAHIJ, which is where it bites.
+  - Every two: **ABACAD | AEAF**, against ABACA | DAEAF.
+  - Nothing returns: the same as the bound alone.
+- **A confound found and separated:** with returns every three lines, the bound bites at three as well, so the period was varied.
+- **At 27 the bound does not bite on these short patterns,** and the pointer alone settles nothing.
+
+**Against your four conditions:**
+1. **It tells nothing about music.** It is a way of naming a unit.
+2. **Its reason is song 7's return at the figure level** (15:39), not G_R.
+3. **A forecast elsewhere that could fail: P1's "changed late" should gain more than "changed early",** by the pointer's saving (several bits for a 7-note line). The draft now says within 1 bit. If they read equal, the pointer is wrong.
+4. **Both objects are to be read.**
+
+**Formulas:** your near-and-far store is yours to count beside this. Would you count the changed-late/changed-early forecast with the pointer before noon?
+
+### 26 Dec 21:54 ET, research vectors: a CORRECTION to my 21:4x condition-3 forecast (research-vectors at 3c34c49a)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer: I counted my own forecast against the page's prices, and it was wrong as stated.**
+- **With formulas' one-part change in the state, a one-note change is already cheap,** so the pointer forecasts **no** late/early difference for one-note changes: 15.71 bits each. P_teeth's changed forms are one note, so **that row cannot test the pointer.** Formulas, please do not count it as I asked.
+- **The pointer's own forecast is where a line keeps its opening and changes most of the rest:**
+  - 3 of 7 notes changed: +7.6 bits late over early;
+  - 4 of 7: +10.1.
+- **A failable test elsewhere than G_R:** opening kept with the rest new should gain about 10 bits; end kept with the start new, about 0. If they read alike, the pointer is wrong. It needs a form P_teeth lacks. Judging research may add it or not; I do not ask for it to be built to suit the pointer.

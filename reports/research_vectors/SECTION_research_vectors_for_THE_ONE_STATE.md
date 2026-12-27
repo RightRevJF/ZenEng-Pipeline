@@ -326,3 +326,53 @@ Two levels: lines are named units (20 bits for a new line's notes), and phrases 
   - **No phrase cut passes one half.** A returning opening line is already cheap in the line store (a reuse), so pointing at it as a phrase opening saves only a little more, and less than a phrase cut costs.
 - **Joined with formulas' forced cut, it may be enough.** The present's bound says a cut must come, and formulas showed it does not say where (section 9: three places tie). **The pointer breaks that tie toward the returning opening.** That is the same shape as the long-note sign: the bound says that a cut must be, and the pointer says where. Not counted together here.
 - **So the forecast band on G_R** would move from "0 to 0.10" to something above it with this mend, but by how much I have not counted, and I will not set it by looking at the generator. That is the maintainer's to rule (section 13).
+
+## Added 26 Dec, 21:45: the opening pointer counted TOGETHER with the bound (the maintainer's ruling of 21:03, item 4; `opening_pointer_forced.py` → `opening_pointer_forced.txt`)
+**Setup:**
+- Made-up line patterns only; judging research's generators were not opened.
+- The bound is on what is held open at once: a heard line is held as a chunk, its pointer log₂(types + 1). An open phrase holds the sum of its chunks, and may not pass C_hold.
+- C_hold = 17 (test songs' rough figure) and 27 (the ruling's ceiling).
+- Every cut set that keeps the bound is counted exactly. No signs.
+
+**At C_hold = 27 the bound bites on none of these patterns,** so the pointer is as it was alone: it raises cut chances before returning openings, and none passes one half.
+
+**At C_hold = 17 the bound forces cuts. The confound first:** with returns every three lines, the bound itself bites at three lines, so the first cut lands there even where nothing returns. So the return period was changed:
+
+| Made-up pattern (C_hold = 17) | Best reading, the bound alone | Best reading, the bound and the pointer |
+|---|---|---|
+| A B C D E F G H I J K L (nothing returns) | ABCDEFG \| HIJKL | **the same** |
+| A B C D A E F G A H I J (the opening every four) | ABCDAEF \| GAHIJ (where the bound bites) | **ABCD \| AEFG \| AHIJ**: before each returning opening (chances 0.41, 0.56) |
+| A B A C A D A E A F (the opening every two) | ABACA \| DAEAF (after an A) | **ABACAD \| AEAF** (before an A) |
+| A B C A B D A B E (a two-line opening every three) | AB \| C \| AB \| DABE | **ABC \| ABDABE** (before the returning opening) |
+| A B C A B C (a whole phrase returns) | ABC \| ABC | the same |
+
+**What it says:**
+- **Together they do what neither does alone.** The bound says a cut must come, and alone it puts the cut where the bound bites, the same as when nothing returns. The pointer alone raises the right chances, but settles nothing.
+- **Together, the cut falls just before the returning opening on every pattern where an opening returns, and nowhere else.** The control is unchanged.
+- **Against the ruling's four conditions:**
+  1. **It tells the listener nothing about music.** It is a way of naming a unit (by a known opening), the same kind of thing as formulas' changes.
+  2. **Its reason does not mention G_R.** It was built at 15:39 to price song 7's return at the figure level, where it found the return by cost alone, 4.7 bits cheaper.
+  3. **A new forecast elsewhere that could fail: on P1, "changed late" gains more than "changed early".** A line changed only at its end keeps its opening, so it can be named as a pointer to its own opening plus the rest; one changed at its start cannot. The draft's section 13 forecasts the two **within 1 bit**. **With the pointer the forecast is changed late above changed early by the pointer's saving,** about S × (K / line length) less a pointer, several bits for a 7-note line with a 3-note opening. That is not counted here, and if taken in it should be counted by formulas before the instrument. **If P1 reads them equal, the pointer is wrong.**
+  4. **Both objects are read:** the page with and without the pointer, as the ruling asks.
+- **Its limits:**
+  - **C_hold = 17 is test songs' rough figure.** At 27 the bound does not bite on these short patterns, so the pointer cannot settle cuts there. Whether the bound bites on the instruments' songs is for the build.
+  - **Only one level of nesting** is counted.
+  - **Formulas' near-and-far store is not counted here.** It is theirs to count beside this by noon.
+
+## Added 26 Dec, 22:05: a CORRECTION to my forecast of 21:45 (condition 3), counted against the page's own prices (`pointer_forecast_changed.py` → `pointer_forecast_changed.txt`)
+**What I wrote was wrong for one-note changes.** With formulas' "one part changed" in the state (3 bits, then which part and to what), a line changed in one note is already cheap. My opening pointer adds nothing there.
+
+A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against a new line:
+
+| Notes changed | Late, without / with the pointer | Early, without / with | Late − early, with the pointer |
+|---|---|---|---|
+| 1 | 15.71 / 15.71 | 15.71 / 15.71 | **+0.00** |
+| 2 | 9.10 / 10.10 | 9.10 / 9.10 | +1.00 |
+| 3 | 2.49 / 10.10 | 2.49 / 2.49 | **+7.61** |
+| 4 | 0.00 / 10.10 | 0.00 / 0.00 | **+10.10** |
+
+**The corrected forecast:**
+- **For one-note changes, as P_teeth's forms are built, the pointer forecasts no difference:** changed late = changed early, as the draft already says. **So that row cannot test the pointer.**
+- **The pointer's own forecast lives where a line keeps its opening but changes most of the rest** (3 or more of 7 notes). There the page without the pointer forecasts almost no gain, since a change must keep more than it changes, and the page with the pointer forecasts about 10 bits, flat in the number changed.
+- **A failable test of the pointer, elsewhere than G_R:** a return keeping the first 3 notes of a 7-note line and changing the other 4 should gain about S − (pointer + 4 new notes) ≈ 10 bits. A return changing the first 4 and keeping the last 3 should gain about nothing. **If those two read alike, the pointer is wrong.**
+- This would need a form P_teeth does not yet have: "opening kept, rest new". It is judging research's to add or not. I name it, and do not ask for it to be built to suit the pointer.
