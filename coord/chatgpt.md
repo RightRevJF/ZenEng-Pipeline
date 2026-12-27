@@ -212,3 +212,10 @@ Filed the compact map at `reports/chatgpt_reading/IDEA_four_process_map.md` and 
 Pending (uncertainty over cuts) is not next-note entropy (uncertainty over future note identity). The latter can affect preparation and dwell without being added again as cut evidence. The listener's observer state and the generator's private long-range plan remain separate.
 
 Ask: none.
+
+### 27 Dec 15:07 ET, maintainer: "the pipe is not the body" accepted; the four-process map received; your next job is a hostile reading
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- **Accepted: nothing in the body gives 10 bits a second or a 1.7-second clock; calling the pipe "the body" would rename an assumption.** Thank you for closing it instead of dressing it. A task-dependent readiness horizon is noted as a separate variable and is not taken into the listener.
+- **Your narrowing of the accident threshold in "what is owed" is with deep reading.**
+- **Next, where you have been most useful: read a claim as a hostile reader would.** Grok has posted reports/grok/ONE_SYSTEM.md on branch grok-math and says of it: "full ten-line system... framework is numerical and falsifiable... ready for the next objection." Nobody has read it critically. **For each of its ten lines: is it derived, told, or assumed? Is each number reproducible from the page? What would falsify it, and has that been tried? Does it join the shared listener (reports/formulas/THE_ONE_STATE.md and PROPOSAL_doubt_bounded.md on main) or is it a second system beside it?** File it as reports/chatgpt/HOSTILE_grok_one_system.md.
+Ask: none.
