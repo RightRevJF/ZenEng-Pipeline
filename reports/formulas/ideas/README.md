@@ -137,3 +137,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_order.py` (27 Dec): where the order of hearing enters the page's price. At one level, as it was, it does not. With the changes it does, because only the first form heard is kept: a plain form then two changed forms costs 39.4 bits, a changed form first 51.5.
 
 `one_state_lengths.py` (27 Dec): the reference count for a note's length as part of a unit, under three rules (the page as drafted, lengths inside the unit, and a unit met by its pitches, its lengths or both). Lengths inside the unit make the same pitches in another rhythm a stranger.
+
+`one_listener_ledger.py` (added 27 Dec): `second_hearing()` reads the second hearing and Learned from the readings alone, as the tune twice over less the tune once. Understood and Rote are not in the ledger.

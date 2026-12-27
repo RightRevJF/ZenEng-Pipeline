@@ -13,6 +13,9 @@ one_listener_readings.py supplies it.  Nothing here prices a note: every figure 
   HELD(t)      KEPT + OPEN + PENDING
   FORETOLD(t)  the rest of the tune to a listener beginning with nothing at t, less its cost to this one   (after)
   TOLD END, BEST CUT, PAID IN ALL                                                                           (after)
+  SECOND HEARING, LEARNED   second_hearing(): the tune twice over less the tune once; LEARNED = the whole - that   (after)
+  UNDERSTOOD and ROTE are not here: they need a store with units taken out, which no sum of readings gives.
+  Forced cuts are counted by the instrument that makes them (research vectors' listeners), not by this ledger.
 
 Its own check (run this file): fed the exact readings of one_state_walk.py, it must give that script's figures.
 Made-up tunes only.  No song is opened.  This is a piece of the instrument, not yet the instrument.
@@ -50,6 +53,17 @@ def ledger(readings, tune, longs, K, foretold=True):
             alone = whole_cost(readings, tune[t:], longs[t:])       # the same notes to a listener beginning with nothing
             r["foretold"] = alone - rest_here
     return out
+
+
+def second_hearing(readings, tune, longs):
+    """The tune heard a second time by the listener that has just heard it once and been told it ended: the cost of the
+    tune twice over, the cut between the two hearings told, less the cost of the tune once.  Read from the readings
+    alone: every reading of the first hearing is still held when the second begins, each at its chance.
+    (one_state_walk.py's second hearing begins with what the BEST cut kept, one reading only.  This is the sum.)"""
+    n = len(tune)
+    R = readings(tune + tune, longs + longs, 2 * n)
+    twice = -math.log2(sum(2.0 ** -b for b, g in R if g[n - 1] and g[-1]))
+    return twice - whole_cost(readings, tune, longs)
 
 
 def whole_cost(readings, tune, longs):
@@ -113,3 +127,14 @@ if __name__ == "__main__":
             show("the page's walk", L, tune, longs)
     print("\nthe ledger on the readings against one_state_walk.py, four tunes, every figure: worst difference %.1e bits" % worst)
     assert worst < 1e-9
+
+    # the second hearing by the sum, beside the walk's (begun with what the best cut kept, read along that cut alone)
+    print("\n   tune / long notes                     the whole   second (sum)  learned   second (best cut)  learned")
+    for tune, longs in (([0, 1, 2, 0, 1, 2, 3, 3], [0, 0, 1, 0, 0, 1, 0, 1]), ([0, 1, 2, 0, 1, 2, 3, 3], [0] * 8),
+                        ([0, 2, 1, 3, 2, 0, 3, 1], [0, 0, 1, 0, 0, 1, 0, 1]), ([0, 2, 1, 3, 2, 0, 3, 1], [0] * 8)):
+        L = ledger(exact, tune, longs, K, foretold=False)
+        sec = second_hearing(exact, tune, longs)
+        best = W.second_hearing(tune, longs, L["best_cut"])
+        print("   %s / %s   %9.3f   %11.3f  %7.3f   %17.3f  %7.3f" % (" ".join(map(str, tune)), "".join(map(str, longs)),
+              L["whole"], sec, L["whole"] - sec, best, L["whole"] - best))
+        assert sec > 0 and sec < L["whole"]
