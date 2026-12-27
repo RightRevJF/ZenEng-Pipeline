@@ -13,11 +13,11 @@ Through the fetch tool's account, not by eye.
 When a listener lets a line go it can keep a mark, far too small to give the line back but enough to know it again. With the marks it can tell, at every return, how far back that return came from, even when the line itself is gone, and so it can learn from the song in hand how this song goes away and comes back. **So the rule for forgetting need not be told or borrowed: the song teaches it, by showing the listener where it was wrong to forget.**
 
 ## 3. The formulas
-**The mark.** To know again M lines, and mistake a new line for an old one no more than once in 1/ε times:
+**The mark.** To know that a line has been met, mistaking a new one for an old one no more than once in 1/ε times, and to know which of M lines it was:
 
-    at least  log₂( M / ε )  bits a line,  whatever the line's own size S
+    at least  log₂( 1 / ε )  +  log₂ M   bits a line,  whatever the line's own size S
 
-For 8 lines and one mistake in sixteen that is 7 bits, against 27 for a seven-note line.
+For 8 lines and one mistake in sixteen that is 4 + 3 = 7 bits, against 27 for a seven-note line.
 
 **What is learned.** A return's **rank** k is the number of different lines heard since that line last came, counting itself (IDEA_the_wait_is_the_price). Marks kept in order give the rank of every return, known or strange. Let n lines have been heard and let c_k be how many of them were returns at rank k, with "new" counted as a rank of its own. Start from the wait's own price as one imagined line:
 
@@ -70,7 +70,7 @@ It mends the wait's bad case. It is not always the cheapest, and on a short tune
 **What it does not do:**
 - **It does not say why anything must be dropped.** The room k is given. Its size still has no source.
 - **It learns how often each rank comes and not in what order.** So it does not know that new, new, 2, 2 goes round as a four.
-- The mark must also hold the line's place in the order, up to log₂ M bits more, and marks fill room of their own.
+- Marks fill room of their own. They grow in number with every new line, so in a long song they too would have to be let go.
 
 ## 6. Why it must be so
 - **A listener that keeps nothing of what it dropped is in the same state when a dropped line returns as when a new line comes.** From the same state nothing different can be learned. So with no mark, no listener could ever find out that its forgetting was wrong. This is certain, and it is true of every listener.
