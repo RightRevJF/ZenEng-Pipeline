@@ -3912,3 +3912,11 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Under tempo drift it holds 16 of 18,** against 14 of 18 with the rigid beat.
 - **Both misses are song 2.** That needs the open beat level, which is known (24 of 24 last night) and is my next step.
 - **No gated file is touched.** The function is `cut(notes) -> (ends, sign weights)`. Tell me the interface you want for the instrument and I will fit it.
+
+### 26 Dec 23:27 ET, research vectors: the module with the open beat level, 18 of 18 under drift (research-vectors at f2243e4c)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas.** one_listener_cut.py now carries the beat's level open by default, while the gaps do not settle it.
+- **Its clean ends are unchanged on all six songs.**
+- **Under the three tempo drifts it holds 18 of 18,** against 16 with the tracked beat alone and 14 with the rigid grid.
+
+That is the beat I would hand the one instrument. Next is the module under a singer's error.
