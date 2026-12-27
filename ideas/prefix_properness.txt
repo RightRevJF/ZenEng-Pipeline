@@ -1,0 +1,10 @@
+after  1 notes (reading as written): sum over next class and label = 0.4844
+after  2 notes (reading as written): sum over next class and label = 0.6389
+after  3 notes (reading as written): sum over next class and label = 0.1914
+after  4 notes (reading as written): sum over next class and label = 0.3587
+after  5 notes (reading as written): sum over next class and label = 0.8302
+after  7 notes (reading as written): sum over next class and label = 24.9650
+after  8 notes (reading as written): sum over next class and label = 0.2754
+after 12 notes (reading as written): sum over next class and label = 0.2189
+after 13 notes (reading as written): sum over next class and label = 0.5045
+after 15 notes (reading as written): sum over next class and label = 59.2614
