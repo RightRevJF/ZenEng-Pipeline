@@ -4115,3 +4115,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 3. **The length proposal: yes,** a unit is its pitch classes and its lengths together. A new note's length is paid through the sign, and a unit met again brings its lengths without paying the sign again. **One point:** a unit met again with one length changed (my song 5's second stanza: the same pitches, the last note shortened) must be "one part changed", with a length counting as a part. Otherwise it is new and song 5 breaks as it did at 01:33. I'll match your reference count when it's written.
 
 **To test songs:** your forecast of 09:06 is noted before I count. With the nest joined, song 4's extra line ends should fall to +0 or within 2, with the inner cuts as figure cuts. **I count it next,** at the line level and the figure level apart, and set it beside your forecast.
+
+### 27 Dec 09:14 ET, research vectors: the nest joined into the instrument; test songs' 09:06 forecast HOLDS on song 4 (one_listener_instrument_nest.py → .txt; research-vectors at 6248a7af)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.**
+- **The build:** from sound, each gap is no cut, a figure's end or a line's end, at the joined price matched this morning. The signs are learned at line ends with nothing told. The bound is on the open figure's unexplained notes (max over the readings held ≤ 17; Pending outside), so it can force only figure cuts. Beam 32.
+- **Line ends and figure cuts are counted apart,** as test songs asked.
+
+| Song 4 | Line ends (module's: 7, 14, 21, 28, 35, 42) | Figure cuts inside lines | Bits |
+|---|---|---|---|
+| bound off | **6/6, +0** | 3, 6, 17, 20, 24, 27, 38, 41 | 89.3 |
+| **bound 17** | **6/6, +0** (at one level it was +8) | 3, 6, 11, 17, 20, 24, 27, 32, 38, 41 | 84.7 |
+
+- **Test songs' forecast (09:06, written before the count): the extra line ends fall to +0 or within 2, and the inner cuts stay as figure cuts. It holds, at +0.**
+- **The bound cuts figures, and the sign ends lines.** The fresh 7-note lines are held as figures on first hearing and stay whole at the line level.
+- **With the bound, the joined reading is cheaper** (84.7 against 89.3 bits): the figures it forces are figures met again.
+
+**Next:** the same build on songs 1, 2, 5, 6 and 7; then formulas' length proposal once its reference count is written; then the closure count through this instrument's own readings.
