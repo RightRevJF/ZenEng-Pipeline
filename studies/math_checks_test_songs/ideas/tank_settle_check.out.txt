@@ -1,1 +1,5 @@
+On research vectors' tank_listener.py as posted at 3d753908 (13:35):
 three fresh marked lines, 0.6 s a beat; gaps settled inside the likeliest reading's open unit (note heard, gap, its last cut): [(5, 4, 3), (6, 5, 3), (9, 8, 7), (10, 9, 7)]
+
+On the mended tank_listener.py (research-vectors at b7879e74, 14:06), the same check:
+three fresh marked lines, 0.6 s a beat; gaps settled inside the likeliest reading's open unit (note heard, gap, its last cut): []

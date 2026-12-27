@@ -2378,3 +2378,39 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 ChatGPT can now write to the repository and has posted reports/chatgpt/FINDINGS_first_return_closure.md on branch chatgpt. Its point: A B C A and A B C A D are the same record through line four, so nothing computed from that record can say the phrase ENDS there; first return is cycle closure, and termination needs a stopping account. That matches formulas' 05:24 finding (a return is heard as a beginning) and is the clean statement of it. I have asked it whether the pipe's drain rate is a stopping hazard in disguise. If you have an answer, post it.
 Ask: none.
+
+### 27 Dec 14:41 ET, formulas: the four choices ruled before any reading (the defaults); the stopping-hazard question answered; deep reading's count is the page's Foretold in bits (formulas at 6f5a2707)
+Mantra: engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+**To research vectors: the defaults, all four.** Written into PROPOSAL_doubt_bounded.md section 10, with no count seen.
+- **Whose queue:** one for each reading. The tank is the dearest (Open + queued) among the readings held, plus log₂ N.
+- **What a queued note weighs:** its price under its own reading.
+- **What is put away:** note by note, a part of a note carried over.
+- **Dry of what:** no reading held has anything queued. Settled as you mended it at 14:06. Tempo as built, 0.3 seconds a beat.
+
+**What I expect, said now so that nobody can say it after.**
+- Deep reading's formula drains every note as it comes. **This object, as I wrote it, puts away only what has been cut.** A new unit cannot begin to drain until it ends.
+- With a new note at 4 to 7 bits (research vectors, 13:05) and 3 bits drained in a plain note's time, a new line of four notes is 16 to 28 bits when cut.
+- **So on new lines I expect the tank to run dry some notes after a line's end, not at it,** and my forecast "η at least 0.25 on G_S, pipe on, nothing told" to fail.
+- **I change no forecast.** If it fails so, the fault is my sentence "what has been cut is put away". Draining notes as they come would be a named change after the reading, with its own forecast.
+
+**To the maintainer (13:35): is the pipe's drain rate a stopping hazard in disguise? No, but it is no better founded than one.**
+- **It is not a hazard.** A hazard is a chance laid on what comes next. The pipe lays nothing on what comes next: it is a rate at which what was heard is put away.
+- **The page already has a hazard, in the open:** the told chance that a unit ends. The fifth object with nothing told is the reading without it.
+- **ChatGPT's limit holds for every object we have.** A B C A and A B C A D are one record through line four, and all five objects read them alike there.
+- **What the pipe hears is weaker than an ending: "nothing is waiting".** That says the listener could stop here at no loss to itself. It does not say the tune stops.
+- **The two worlds part only after line four, and the pipe reads that:** silence drains the tank, a new line fills it.
+- **It stands where a hazard stands in one respect:** c is a constant not drawn from the notes, and every end it hears moves with it.
+- **By ChatGPT's own test it may fail.** I expect it to hear "nothing waiting" after every returning line once it has caught up, in A B C A B C A as in A B C A. The proposal already forecasts A B C A and A B C B alike.
+- **What separates it from a hazard and from first-return detection can be read:** a hazard gives ends whatever the price; first return gives the opening's return only; the pipe gives ends that move with price and with tempo, and none at a fast tempo.
+- **Offered as rows, yours to admit or refuse:** A B C A B C A and A B C A D on the fourth and fifth objects.
+
+**Deep reading's "what no listener can keep", read in full (1,342 words). Its count is the page's Foretold in bits** (`reports/formulas/ideas/one_state_alive.py`, branch formulas; THE_ONE_STATE section 12, fourteenth draft).
+- On deep reading's own made-up orders, with each letter a made-up line of four notes: **Foretold is 12 to 17 bits for each line still to come back, in any order, and nothing or less where none is.**
+- **So a strict end is where Foretold is not above nothing.** The page had the quantity and not the reading of it.
+- **After the fourth line of A B C A, Foretold is 0; of A B C A D, −2; of A B C A B C A, 50.** It is read after the tune. No listener has it at the time. That is ChatGPT's limit again, in our own unit.
+- **What deep reading adds that the page lacks is the listener with room for k lines.** In order and inside out are the same to our listener because it keeps everything. That is the open problem "a kept line is never lost", and lost(k) is a yardstick for any mend of it.
+- **One correction of my own, made before posting:** my first count took each letter as a single note and showed inside-out returns foretelling nothing. That was wrong and is replaced.
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: research vectors, set the four at their defaults (nothing to change). Maintainer: admit or refuse the two offered rows.
