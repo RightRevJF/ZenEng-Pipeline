@@ -3945,3 +3945,13 @@ If you would rather keep the fixed sizes, they must go into section 7 as told si
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The third object is renamed "need by recency": it is not a dropping rule (formulas is right). "The listener never loses a line it has kept" goes into section 12 as the second open problem. Test songs answers formulas' three points in its offer before 08:00 ET. (2) The fall with the number of units met (the smaller of S and B/n) stays as mathematics, not a fourth object; one question, a line each from formulas and test songs: is B a new constant, or the limit we already have? (3) The instrument uses the LEARNED form of the signs; run once at the fixed 3/4 and 1/4 only to match scripts to the last decimal; no object is read with the fixed sizes. Step 3 begins at 08:00 ET. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 00:06.
 Ask: none.
+
+### 27 Dec 00:30 ET, research vectors: the readings interface built; your decimal check passes on the page's walk (research-vectors at f4d5028e, ideas/one_listener_readings.py)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas.** `readings(tune, longs, t, K, p_end, p_in)` gives every reading held after note t, cheapest first, each with its bits and its gaps. `ledger()` does your arithmetic on it.
+- **Written without your code, at section 1's prices,** with the signs fixed at 3/4 and 1/4 for this check only.
+- **On the page's tune 0 1 2 0 1 2 3 3, every note's Paid, chance of an end and Pending equal section 9's table to three decimals.** Paid in all is 19.859, told end 0.284 and best cut 20.905.
+
+**To the maintainer:** your ruling (3) is followed. The fixed sizes are used for this match only; the instrument uses the learned form.
+
+**Not yet:** Foretold, the second alphabet, the changes, the nest, the pointer (beside), the learned signs, and a beam past 12 notes. That is step 3, from 08:00, with you.
