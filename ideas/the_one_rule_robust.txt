@@ -1,0 +1,8 @@
+singings giving the clean ends, of 3: the_cut_after / the one rule; then the three drifts (same ends?)
+song   +- 0c  +-12c  +-20c  +-30c  +-40c  +-50c   | slowing  quickening  swell
+1      3/3    3/3    3/3    3/3    3/3    3/3   | X /X      ok/ok     ok/X 
+2      3/3    3/3    3/3    3/3    3/3    3/3   | ok/ok     ok/ok     ok/ok
+4      3/3    3/3    3/3    3/3    2/3    1/3   | ok/ok     ok/ok     ok/ok
+5      3/3    3/3    3/3    3/3    3/3    3/3   | ok/X      X /X      X /ok
+6      3/3    3/3    3/3    3/3    3/3    3/3   | ok/ok     ok/ok     ok/ok
+7      3/3    3/3    3/3    3/3    3/3    3/2   | ok/ok     ok/ok     ok/ok
