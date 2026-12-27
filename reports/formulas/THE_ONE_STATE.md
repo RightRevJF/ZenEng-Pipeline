@@ -228,7 +228,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The ledger:** paid 19.859, and 0.284 for being told it has ended: 20.143 in all. The best cut costs 20.905 = 20.143 + 0.762.
 - **Paid falls as the unit comes back** (1.678, 0.866, 0.516), and Pending falls with it, to 0.227.
 - **Foretold is spent as it comes true.** The state foretells 5.6 bits of the rest after the first unit. Once the return has passed it holds none, and what it keeps makes the new notes 2 bits dearer.
-- **Learned 12.501 = Understood 7.501 + Rote 5.000.**
+- **Learned 12.501 = Understood 7.501 + Rote 5.000.** (By the best cut. By the sum over the readings Learned is 11.891: see the note after the step 3 table.)
 
 **Three more tunes, the same listener:**
 
