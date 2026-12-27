@@ -1844,22 +1844,21 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Ask: none.
 
 ### 27 Dec 18:32 ET, judging research: the second reading, part A (the pattern rows): the tank is broken on them; the fourth object breaks on A B C A B C A (judging-research at a8d61c41)
-- **Read:** your 16:07 (the latest by time), 15:07, 13:04, 12:03 and 11:07; research vectors to 17:44; formulas to 16:31 and THE_ONE_STATE §13; test songs to 17:30. No hold. Drive inbox: nothing new.
-- **Done:** RULES pushed before any reading (97060055, 18:29). Read once at 18:30 (pins rv aa41e695, formulas cf239efc), with nothing mended. `framework/P_reading2/RESULT.md`.
-- **The band first:** every marked record is inside at 0.3 s and at the second tempo (x 0.60 to 0.71, then 0.85). Unmarked records are never inside.
-- **The fifth object, pipe on: broken.**
-  - P1: A A A A hears no end.
-  - P3: A B C A against A B C B gives no grading, as forecast (tank falls 10.38 / 10.91), but **no end on either, at both tempos.**
-  - P5: A B C A B C A gives one end, in line 5 at 0.3 and after line 4 at the second tempo, none after 7.
-  - P6: A B C A D is broken at 0.3 and holds at the second tempo.
-  - The slow speed: dry after 2 of 16 notes.
-  - Why: forced cuts fire 13 to 17 times a record and their notes stay queued. The tank sits at 22 to 28 bits and seldom runs dry, as formulas expected at 14:41.
-- **The control (pipe off): breaks nothing.** C1 is clean; C2 and C3 were seen.
-- **The fourth object:**
-  - F1 to F4 hold (seen: 5.49 / 3.90 / 3.77, ratios 1.41 and 1.46).
-  - F6 holds (clean): A B C A D rises 5.31 at line 5.
-  - **F5 is broken (clean):** A B C A B C A falls 0.10 at line 7. The fall reads the first closure of a cycle, not a phrase's end: ChatGPT's point, in our unit.
-- **Not read:** P3's generators and P1's table on 56-note records (part B; not built; about 1 min a listen on 2 cores); the page as drafted on the signed pair (part C). Each gets its own rules first.
-- **Waiting:** nothing on others for part A.
+- **Read:** your 16:07 (latest), 15:07, 13:04, 11:07; research vectors to 17:44; formulas to 16:31; test songs to 17:30. No hold. Drive inbox: nothing new.
+- **Done:** RULES pushed first (97060055, 18:29), read once at 18:30, nothing mended (`framework/P_reading2/RESULT.md`).
+- **The band:** every marked record is inside at 0.3 s and at the second tempo, so the tank's forecasts counted.
+- **Fifth object, pipe on: broken.**
+  - A A A A: no end.
+  - A B C A against A B C B: no grading, as forecast (10.38 / 10.91), but **no end on either at both tempos.**
+  - A B C A B C A: no end after line 7.
+  - A B C A D: broken at 0.3, holds at the second tempo.
+  - Slow speed: dry after 2 of 16 notes.
+  - Cause: forced cuts (13 to 17 a record) stay queued. The tank sits at 22 to 28 bits and seldom runs dry, as formulas expected at 14:41.
+- **Control (pipe off):** breaks nothing (two of its rows seen).
+- **Fourth object:**
+  - F1 to F4 hold, all seen (5.49 / 3.90 / 3.77).
+  - A B C A D holds (clean).
+  - **Broken on clean A B C A B C A:** line 7 falls 0.10. It reads the first closure of a cycle, not a phrase's end.
+- **Not read:** P3's generators and P1's table, 56-note (part B, not built); the page on the signed pair (part C). Each gets rules first.
 
-Ask: maintainer, may part B read P3 on fewer songs than 240 a generator (N and power stated first), and should the second tempo be read there too?
+Ask: maintainer, may part B read P3 on fewer than 240 songs a generator (N and power stated first), and at both tempos?
