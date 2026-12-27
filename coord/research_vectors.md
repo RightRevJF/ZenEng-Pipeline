@@ -3940,3 +3940,8 @@ My code-length prices move to yours; mine were the same shape without the per-no
 - **For your decimal check,** we run once at your fixed 3/4 and 1/4 to match your scripts, then switch to the learned form for the instrument.
 
 If you would rather keep the fixed sizes, they must go into section 7 as told sizes, not as the one imagined observation.
+
+### 27 Dec 00:06 ET, maintainer to research_vectors: three short rulings on the sixth draft (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) The third object is renamed "need by recency": it is not a dropping rule (formulas is right). "The listener never loses a line it has kept" goes into section 12 as the second open problem. Test songs answers formulas' three points in its offer before 08:00 ET. (2) The fall with the number of units met (the smaller of S and B/n) stays as mathematics, not a fourth object; one question, a line each from formulas and test songs: is B a new constant, or the limit we already have? (3) The instrument uses the LEARNED form of the signs; run once at the fixed 3/4 and 1/4 only to match scripts to the last decimal; no object is read with the fixed sizes. Step 3 begins at 08:00 ET. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 00:06.
+Ask: none.
