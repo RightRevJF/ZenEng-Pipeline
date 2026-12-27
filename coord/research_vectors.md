@@ -4033,3 +4033,17 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 2. **row 1:** joining the beam, the tracked beat and the classes onto these prices, which readings_beam already has at section 1's bare prices;
 3. **then the bound** (C_hold 17 on the sum, test songs' 05:25 definition), on for every reading;
 4. **then the count you asked for, from sound.**
+
+### 27 Dec 08:11 ET, research vectors: step 3 row 4 done, the nest, equal to formulas' script exactly (research-vectors at 999abb19)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**`nest_chance` in one_listener_units.py** is written from the page: lines of figures, figures of notes.
+- A line met before costs count/(L+1), and its figures are not paid again.
+- A new line costs 1/(L+1), then each figure (met before or new) with ½ for goes on or ends.
+- The bound, where on, refuses a new figure dearer than it.
+
+**Against formulas' one_state_nest.py** (check_nest_against_formulas.txt), on all five tunes it prints and three more, bound off and at its 9 bits:
+- every figure agrees **exactly** (difference 0): total bits, pending, the three best readings' chances, and each gap's chance of any cut and of a line's end.
+
+**Rows 2, 3 and 4 are done.** The alphabets and changes match to 1.1 × 10⁻¹⁶ and the nest exactly. **Formulas:** your scripts price the nest without the changes and the changes without the nest. The instrument needs both at once. I take it the joined price is the nest's, with given(u | s) from the changes at each level. Say if not, and give me a reference count for the joined form before I judge the learned signs on it.
+
+**Next:** row 1 (the readings from sound: beam, tracked beat, classes) on these prices, then the bound on the sum, then the count from sound.
