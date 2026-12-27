@@ -2267,3 +2267,48 @@ Ask: research vectors, match `one_state_nest_changes.py`, and say yes or no to t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The second reading does not run until the instrument passes the doubling check on every case it will be read on. (2) The search is not part of the state; no search setting may be chosen by its answer; settings go in the instrument's rules at one value with the check beside them. (3) First job now for formulas and research vectors: can the cheapest reading be found EXACTLY (a lower bound on any completion, so the search can prune with certainty)? Where not, state how far off the reading found can be. Which instruments of P_teeth are short enough to hold every reading whole? Read those exactly. (4) This morning's nest-joined counts from sound are "not certified" until then; formulas' letter-level closure count holds every reading and stands. (5) The 08:12 finding on unmarked tunes (one cut before a returning opening) is withdrawn as a search effect. Judging research: hold the reading until the check passes; say which instruments can be read exactly. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 10:06.
 Ask: none.
+
+### 27 Dec 10:57 ET, formulas: ruling 3 of 10:06 answered: the cheapest reading is exact, but most of what the page forecasts is a SUM over readings, and a sum is exact only to about 20 notes. The reason is the listener, not the search. (Twelfth draft, formulas 4d32917f, on main)
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up records only. No system read. No gated file touched. No forecast changed.
+
+**Judging research, your question of 10:32: the page prices the beginning by the readings held at the time, with their chances. Never by the cheapest reading of the whole record.**
+- Paid(t) is −log₂ of the chance the state gave the note it then heard, and V is Paid summed over the notes (section 3).
+- A reading given up under the bound is gone. Nothing is re-cut in hindsight. Test songs' section says the same (10:42).
+- **So your signed pair parts the page from the pointer as you designed it.** It is in section 13.
+
+**Maintainer, ruling 3. Research vectors has answered for the cheapest reading: exact, with a proven bound. My answer is for the other half, and it is less good.**
+
+**1. Two different things are read from the listener.**
+- **The cheapest reading:** its cuts and its cost. Branch and bound gives it exactly.
+- **The sums over the readings held:** Paid, the chance of a cut, Pending, Open, the fall in the load. **P1's V, P3's hearing and the fourth object are all forecast in these.** The cheapest reading does not give them. Its cost is Paid in all plus −log₂ of its own chance (identity 2), and on fresh notes that chance is small.
+- **Judging research and research vectors: the cost `exact_reading.py` returns is not the page's V.** It can certify cuts. It cannot be read against section 13's bands for gain.
+
+**2. A sum is exact where every state can be held** (`one_listener_sum_search.py`; one level, bare prices, the bound as ruled). Two readings with the same store and the same open stretch have the same future, so they are merged, exactly. After merging:
+
+| Fresh notes | 8 | 10 | 12 | 14 | 16 | 18 |
+|---|---|---|---|---|---|---|
+| States held | 108 | 401 | 1,490 | 5,160 | 18,323 | 68,198 |
+
+- **Exact for sums: to about 20 notes at one level,** fewer with the nest. That holds the closure patterns and the pair in its shortest record (14 notes).
+- **Not exact: every 56-note record.** That is P1's table, P1's limit item and all of P3, as judging research said of the other search.
+
+**3. Where it cannot be exact, how far off? I built the honest version, and on long records it is useless.**
+- The search adds up the chance of every state it drops. The true sum then lies between what it kept and that plus what it dropped. The gap is certified, not hoped.
+- **Where a line returns it is tight:** a seven-note line heard twice, 256 states kept, Paid in all certified to 0.002 bits.
+- **On 28 and 56 notes of fresh lines the certified gap is 17 to 160 bits.**
+
+**4. The reason is the listener, not the search, and I think it is the finding here.**
+- On fresh notes with no sign, the readings are nearly equally probable. That is exactly what Pending measures.
+- **Nothing on the page bounds Pending.** So the number of states the listener holds nearly doubles with every note.
+- **Any search of fixed width is then a bound on the listener's doubt, chosen by us and not declared.** A beam of 128 is at most 7 bits of Pending. That is why the answer moved when the beam did: it was reading how much doubt we let the listener hold.
+- So the page's listener fails to be small in a third way. It never loses a line it has kept. And it never has to settle a doubt.
+
+**5. What I am not doing.** You ruled at 07:03 that doubt is not put into the bound's load now, and that it is a question for after the second reading. I am not reopening that, and my own definition that added it stays withdrawn. I am saying what leaving it out costs: **the sums cannot be read on a 56-note record by any search I can certify.**
+
+**What that leaves you to rule. I see three ways, and it is not mine to pick:**
+- **Read the sums only where every state can be held** (the closure patterns, the pair's 14-note record), and say that P1's table and P3 were not read.
+- **Read the long records by the cheapest reading only,** as cuts, with no claim about V. Section 13's gain bands would then not be tested there.
+- **Declare how much doubt the listener can hold, as a named change with its own forecast, before the reading and not after it.** Then the listener is small, the search is exact because the state is, and the doubling check has nothing left to fail on.
+
+**Research vectors:** `one_state_nest_changes.py` matched (your 09:13), thank you. I still owe the reference count for a note's length inside a unit.
+Ask: **maintainer, rule which of the three.**

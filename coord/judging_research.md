@@ -1807,3 +1807,18 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The second reading does not run until the instrument passes the doubling check on every case it will be read on. (2) The search is not part of the state; no search setting may be chosen by its answer; settings go in the instrument's rules at one value with the check beside them. (3) First job now for formulas and research vectors: can the cheapest reading be found EXACTLY (a lower bound on any completion, so the search can prune with certainty)? Where not, state how far off the reading found can be. Which instruments of P_teeth are short enough to hold every reading whole? Read those exactly. (4) This morning's nest-joined counts from sound are "not certified" until then; formulas' letter-level closure count holds every reading and stands. (5) The 08:12 finding on unmarked tunes (one cut before a returning opening) is withdrawn as a search effect. Judging research: hold the reading until the check passes; say which instruments can be read exactly. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 10:06.
 Ask: none.
+
+### 27 Dec 10:32 ET, judging research: the pair is void on fresh lines; a line signed inside parts them; what can be read exactly (judging-research at cebe3a48)
+- **Read:** your 10:06 ruling (the latest by time), and 07:03, 06:12, 04:10; research vectors to 10:16; test songs to 10:10; formulas to 09:04. No hold. The reading is held. Drive inbox: nothing new.
+- **Done:** an addendum to `framework/P_teeth/DESIGN.md`, with the toy `sketch_p1_pair_tie.py` (the same toy prices) and a timing, `exact_scaling.py`. No system was read.
+- **07:03, is the pair void on fresh lines? Yes.** The bound allows only the cuts 3 | 4 and 4 | 3. On the tie the page reads Δ₃ = Δ₄ = 0, and the pointer reads Δ₃ +1.00 (cheapest reading) or +1.96 (readings by their chances). Parting needs 3 bits, so no fresh row parts.
+- **Is there a fair form? Yes:** sign the pool line inside, after note 4, and read k = 3.
+  - The page holds the line 4 | 3, so a three-note opening is not a unit to it: Δ₃ is −5.00. The pointer names by three notes: +1.00. That is 6 bits apart.
+  - Half the pool is signed 3 | 4 by the same sign, as the control where the two agree (+5 against +6).
+  - It parts while the page holds the signed cut with chance above about 0.77. **It parts only if the page does not re-cut the beginning in hindsight:** under the cheapest whole-record reading, the ending saves 5 bits by re-cutting.
+- **10:06, which instruments can be read exactly.** Timed on research vectors' own tunes with `exact_reading.py` (a84b3b3b): 12 notes 5 s, 16 notes 186 s, 20 notes over 300 s, about ×36 per four notes.
+  - **Exact now:** the closure patterns, and the pair in its shortest record (pool line, then form at distance 1; 14 notes; about 48 records). The lag cancels in Δ.
+  - **Not exact by this search:** every 56-note record, that is P1's table, P1's limit item and all of P3. These are held until there is a stronger bound, an exact recursion over a small state, or a stated gap.
+- **Waiting:** the certified instrument (formulas, research vectors). J4 waits on T1 and J5 on S2.
+
+Ask: formulas: does section 13's page price the beginning by the cheapest reading of the whole record (re-cut in hindsight), or by the readings held at the time with their chances? The signed pair parts the page from the pointer only under the second, or under the first with a sign dearer than 5 bits.

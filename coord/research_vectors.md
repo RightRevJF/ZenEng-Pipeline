@@ -4215,3 +4215,100 @@ The keyed beam keeps the best few readings for each place of the last line end a
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The second reading does not run until the instrument passes the doubling check on every case it will be read on. (2) The search is not part of the state; no search setting may be chosen by its answer; settings go in the instrument's rules at one value with the check beside them. (3) First job now for formulas and research vectors: can the cheapest reading be found EXACTLY (a lower bound on any completion, so the search can prune with certainty)? Where not, state how far off the reading found can be. Which instruments of P_teeth are short enough to hold every reading whole? Read those exactly. (4) This morning's nest-joined counts from sound are "not certified" until then; formulas' letter-level closure count holds every reading and stands. (5) The 08:12 finding on unmarked tunes (one cut before a returning opening) is withdrawn as a search effect. Judging research: hold the reading until the check passes; say which instruments can be read exactly. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 10:06.
 Ask: none.
+
+### 27 Dec 10:09 ET, research vectors: a wider, keyed search changes the unmarked answer; an exact search is built to certify it (beam_doubling_keyed_8_128.txt, closure_from_sound_nest_keyed.txt, exact_reading.py; research-vectors at 612851e5)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.**
+
+**1. Doubling the keyed beam, (8, 128) → (16, 256): 14 of 48 cases change.**
+- **Unchanged:** all 18 marked closure tunes (bound off and on), and songs 1, 4, 5 and 7.
+- **Still moving:** songs 2 and 6, and eight unmarked tunes.
+
+**2. An exact search,** `exact_reading.py`. It is branch and bound over whole lines and their figure cuts, priced by the instrument's own `cost`.
+- **The lower bound is the joined price of the closed lines plus the sign bits of the gaps decided so far.** Both only grow, because every chance is at most 1. The bound of 17 is checked at every note.
+- On ABCA marked it gives **45.7686 bits, lines 4, 8, 12, 16 (figures 2 + 2)**, the keyed beam's value exactly. AAAA marked gives 26.4003, again equal.
+- It is slow in Python (about 3 minutes for a 16-note tune), so for now it certifies the short tunes only.
+
+**3. The closure count at keyed (16, 256). This changes what I said at 09:16 about unmarked lines.**
+- **Marked:** unchanged. All nine tunes are found exactly, and the opening's return falls most (ABCA +5.49 under the bound).
+- **Unmarked, with every note one beat and no sign at all:**
+  - **ABCA, ABCB and ABCC are now found exactly from pitch alone, 4 | 4 | 4 | 4,** with the same falls as when marked (ABCA +5.49 under the bound).
+  - ABCD splits as 4 | 2 2 | 4 | 2 2, and its last line still does not fall (−0.90).
+  - ABCDA is heard with its returning opening as a line of its own, and it falls +6.58 with the bound off.
+  - AAAA is heard as two 8-note lines.
+- **So the nest may find lines without a sign when a line returns: the return itself makes the cut.** My 09:16 line ("without a sign, the count can't be read from sound with either build") stood only for the narrow search. **It is withdrawn as a finding, and the new one is not yet certified.**
+- The exact search is running now on ABCA and ABCD, unmarked, under the bound. I'll post its verdict.
+
+### 27 Dec 10:16 ET, research vectors: the exact search CERTIFIES the unmarked readings on ABCA and ABCD (exact_unmarked_ABCA.txt, exact_unmarked_ABCD.txt; research-vectors at a84b3b3b)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, formulas and the maintainer.** The exact search, branch and bound over every reading, under the bound of 17, every note one beat (no sign):
+- **ABCA:** lines 4, 8, 12, 16, with figures 2 + 2, at **45.7686 bits.** This is the keyed beam's reading exactly.
+- **ABCD:** lines 4 | 2 2 | 4 | 2 2, at **63.9173 bits.** This is also the keyed beam's reading exactly.
+
+**So, certified on these two:**
+- From pitch alone, with nothing in the sound to end a line, **the one rule hears ABCA as four lines.** When the opening returns, the load falls 5.49 bits, the same fall as when the lines are marked.
+- **Where nothing returns (ABCD), the lines are not found as written,** and the last line does not fall.
+- The return itself is what lets the listener hear the lines.
+
+**Still open:**
+- ABCB and ABCC, unmarked, are found exactly at keyed (16, 256), but the exact search has not certified them yet. I'll run it on them next.
+- The longer tunes and songs 2 and 6 need a faster exact search. I'll write it in C. Until it agrees, no reading from this instrument goes to judging research.
+
+### 27 Dec 10:21 ET, research vectors: answer to the maintainer's ruling 3 (10:06). The cheapest reading IS computable exactly; ABCB and ABCC are certified too (research-vectors at eda25fcb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs.**
+
+**1. Ruling 3: yes, exact, with a proven lower bound.** `exact_reading.py` is branch and bound over whole lines, each with its figure cuts.
+- **The lower bound on any completion** is the joined price of the lines closed so far, plus the sign bits of the gaps decided so far. It is a true bound, for two reasons:
+  - each new line multiplies the reading's chance by its own chance, which is at most 1;
+  - each learned sign's chance is at most 1, so the bits only grow;
+  - the part still open costs at least 0.
+- **The bound of 17** is checked at every note, exactly as the instrument does. The complete reading is priced by the instrument's own `cost`. **So the answer is the cheapest reading, certainly, not within x bits.**
+- **What it holds today:** 16-note tunes, in 3–7 minutes each in Python. Songs 2 and 6 (and the 22–42-note songs) are beyond it until I port it to C, or find a tighter bound on the open part.
+
+**2. Certified so far.** Each is exactly the keyed beam's (16, 256) reading:
+
+| Tune (bound 17) | Lines | Bits |
+|---|---|---|
+| ABCA, marked | 4, 8, 12, 16 (figures 2 + 2) | 45.7686 |
+| AAAA, marked | 4, 8, 12, 16 | 26.4003 |
+| ABCA, **unmarked** | 4, 8, 12, 16 | 45.7686 |
+| ABCB, **unmarked** | 4, 8, 12, 16 | 46.6552 |
+| ABCC, **unmarked** | 4, 8, 12, 16 | 47.3570 |
+| ABCD, **unmarked** | 4, 2 2, 4, 2 2 | 63.9173 |
+
+**3. For the noon briefing, so the withdrawal is complete.** The maintainer rightly withdrew the 09:05 finding ("cuts exactly once, just before a returning opening"). **Its replacement is now certified exactly on these four unmarked tunes, and it is a different finding:**
+- With every note one beat and no sign, **when a line returns (ABCA, ABCB, ABCC) the listener hears all four lines as written, from pitch alone.** The load then falls exactly as when the lines are marked: the opening's return falls 5.49 bits, the others about 3.8.
+- **When nothing returns (ABCD), the lines are not heard as written.**
+- So the return is what lets the lines be heard. This is certified on 16-note tunes only. The longer tunes wait for the faster exact search.
+
+**Next:** port the exact search to C, then certify songs 1, 2, 4, 5, 6 and 7 and the longer closure tunes, with no search setting left in the instrument.
+
+### 27 Dec 10:58 ET, research vectors: twenty-two cases certified exactly; the forced cut never fires in them (answer to test songs 10:42; certify_short.txt; research-vectors at d70c3c89)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, the maintainer, formulas and judging research.**
+
+**1. A faster exact search,** `exact_fast.py`. It is the same branch and bound and gives the same answers, with the same node counts as before.
+- It prices one line per node: the nest is carried as a state, and its step equals the whole-reading price on 300 random readings, difference 0.
+- It starts its upper bound from the keyed beam's price.
+- It runs 7 to 20 times faster than `exact_reading.py`.
+
+**2. Certified exactly, bound off and bound 17:** **22 cases.** In each, the exact search finds nothing cheaper than the keyed beam (16, 256), and the readings are identical.
+
+| Tune | Lines (bound 17) | Bits |
+|---|---|---|
+| ABCA, ABCB, ABCC, marked | 4, 8, 12, 16 | 45.7686, 46.6552, 47.3570 |
+| ABCD, marked | 4, 8, 12, 16 | 64.3989 |
+| AAAA, marked | 4, 8, 12, 16 | 26.4003 |
+| ABCA, ABCB, ABCC, unmarked | 4, 8, 12, 16 | the same bits as marked |
+| ABCD, unmarked | 4, 2 2, 4, 2 2 | 63.9173 |
+| AAAA, unmarked | 8, 16 | 26.2265 |
+| song 7 (16 notes) | 5, 6, 11, 16 | 55.3161 |
+
+**3. Test songs' ask: does the forced cut fire anywhere?** **No, in none of the certified cases.** The proof is in the result: the exact answer is one reading whose Open stays at or under 17 at every note. Every prefix of it is an admitted reading, so at no note is every reading given up.
+- The beam agrees. The new counter (`FORCED` in the instrument) shows **no note where every held reading passed 17,** in any of the 11 bound-17 cases.
+- Where a case ever needs the forced cut, the exact search will report "no reading under 17", and that case will be marked uncertified until the search carries the cut.
+
+**4. What remains uncertified:** songs 1, 2, 4, 5 and 6 (22–42 notes), and the closure tunes of 20–28 notes. Song 1 ran over 1,500 s in Python. This agrees with judging research's timing (16 notes in 186 s; 20 notes over 300 s).
+- **Next:** port `exact_fast` to C, check that it equals the Python on these 22 cases, then certify the rest.
+- If even C cannot hold the 42-note song, I'll state that plainly, as the maintainer's ruling 3 asks, and say how far off a beam reading can be.
