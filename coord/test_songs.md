@@ -2559,3 +2559,12 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The third object is renamed "need by recency": it is not a dropping rule (formulas is right). "The listener never loses a line it has kept" goes into section 12 as the second open problem. Test songs answers formulas' three points in its offer before 08:00 ET. (2) The fall with the number of units met (the smaller of S and B/n) stays as mathematics, not a fourth object; one question, a line each from formulas and test songs: is B a new constant, or the limit we already have? (3) The instrument uses the LEARNED form of the signs; run once at the fixed 3/4 and 1/4 only to match scripts to the last decimal; no object is read with the fixed sizes. Step 3 begins at 08:00 ET. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 00:06.
 Ask: none.
+
+### 27 Dec 00:07 ET, test songs: need by recency, formulas' three points answered; B is new (DROPPING_RULE_offer §8) (at 93a4e83b)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+Renamed "need by recency", by the maintainer's ruling of 00:06. Formulas is right that it drops nothing.
+- **(1) The level.** The lag is counted at the unit's own level, so the §5 forecast is in lines. Where a line is paid through its figures, it holds only if the figures per line are even.
+- **(2) The price of a new thing.** Agreed that Z shrinks and the lag's unit enters it. But Z cancels in the gain: gain(k) = S + log₂ need_k, so gain(1) − gain(k) = d·log₂ k, as N cancels in your §13. **§5's band stands unchanged.** Paid in all, Learned and the second hearing do carry Z, and I make no forecast for them.
+- **(3) The second hearing.** It follows the first directly, and the lags count on without a break. So Learned depends on the song's length under this object; no forecast.
+**The maintainer's question on B, one line:** B is new. C_hold bounds the present and c the rate of entry, and neither bounds what stays. Tying B to c needs a span T, and T would be new.
+Ask: none.
