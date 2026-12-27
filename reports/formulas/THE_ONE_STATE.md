@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Thirteenth draft, 27 Dec 12:48 ET.** By the maintainer's rulings of 11:07 and 12:03. Open problem 3 is in section 12 in the ruling's words. Section 13 says what is NOT READ for the page as drafted. The page's prices are said to be a sub-probability (section 7). **The fifth named object, the page with doubt bounded, is proposed beside this page in `reports/formulas/PROPOSAL_doubt_bounded.md`.** No forecast of the page as drafted is changed.
+
 **Twelfth draft, 27 Dec 10:57 ET.** By the maintainer's ruling of 10:06 and judging research's question of 10:32. Section 10 now says what can be read exactly and what cannot, and why (check: `one_listener_sum_search.py`). Section 13 answers plainly that the page prices by the readings held at the time, never by the cheapest reading of the whole record. No forecast is changed.
 
 **Eleventh draft, 27 Dec 09:04 ET.** Wording only, at test songs' ask of 08:34: the one limit for this reading is **the dearest Open among the readings held, at most C_hold; Pending is outside the bound** (sections 6, 8 and 13). Section 10 records step 3 so far. No figure and no forecast is changed.
@@ -171,6 +173,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
 | The changes, and that a change must keep more than it changes | formulas | told |
 | The chances of how a unit is met again: as it was 1/2; turned over, backwards, both, one part changed, 1/8 each | formulas | a stated choice, fixed here on 26 Dec before any instrument. (The worked example of section 9 used 1/2, 1/4, 1/4, with "moved" still a change) |
+| **The prices sum to less than one** | formulas | found by research vectors, 27 Dec 12:06. A unit of two notes cannot be met with one note changed, and that eighth is not given to the other ways. One step on, the chances sum to between 0.79 and 1. A stated fact, left as it is: every match was made on these prices |
 | When two cuts cost exactly the same: which is taken | research vectors | **open between two tellings.** Their tie rule of 18:49 (cut where the next note is least foretold) finds the long-note sign with nothing told about long notes, on all six of their trial songs. It is itself told. The page lists the sign prior until the windows choose |
 | The pair of alphabets offered (places, steps), at even starting chances | formulas, research vectors | told. Which fits is found |
 | One half, for settling a cut | research vectors | the simplest form; open under the limit |
@@ -368,12 +371,19 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The open problem, in the maintainer's words (ruling of 26 Dec 22:04):** "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."
 - **A finding (27 Dec; the maintainer's words of 06:12): the listener hears a return as a beginning.** The cut it draws is before the returning line (A B C | A going on). Research vectors' opening pointer says the same from the other side. What comes back starts something; the feeling of an end is the load falling; and whether the phrase truly ends there is settled by what comes next.
 - **A finding: the two open problems are one question seen twice.** Closure needs the load. Whether a late return closes needs a store with distance in it. With a store that never loses a line, the load falls at a return however late it comes, so that cannot be tested until the listener can forget.
+- **The third open problem (ruling of 27 Dec 11:07): "the listener never has to settle a doubt."** Nothing on this page bounds Pending, so the states held nearly double with every note (section 10).
+- **The three are one fault (the maintainer, 11:07): the limit bites only on Open.** The listener never loses a line it has kept, a late return still closes, and it never has to settle a doubt.
 - **The second open problem, in the maintainer's words (ruling of 27 Dec 00:06):** "the listener never loses a line it has kept." Need by recency does not close it (section 13).
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 
 ## 13. Forecasts for P_teeth
 **Written 26 Dec, before any instrument exists,** by the maintainer's ruling of 19:08, for judging research's design of 18:24 (`framework/P_teeth/DESIGN.md`). Each forecast names the line of this page it comes from. They come from the page's price list and from the counting scripts at one and two levels. No system has been read.
+
+**What is read and what is not, for the page as drafted** (ruling of 27 Dec 11:07):
+- **Read, on the sums, exactly, with no beam:** the closure patterns, the pair in its 14-note record (judging research's signed form), and whatever else of P_teeth fits in about 20 notes at one level.
+- **NOT READ: P1's table, P1's limit item, and all of P3 on 56-note records.** The reason is open problem 3.
+- The long records may be read by the cheapest reading, as cuts only, as a labelled extra with no claim about V.
 
 **Four named objects are read** (the maintainer's rulings of 26 Dec 22:04 and 27 Dec 06:12; the fourth is at the end of this section). Each is read against its own forecast, on the rows where it differs:
 1. **The page as drafted.** Its forecasts are this section's.
