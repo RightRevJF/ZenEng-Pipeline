@@ -4587,3 +4587,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
   - The cause: the merge keeps the low-Open readings, so the bound allows more of them.
   - **M2 forecast "no more held than under least probable first". These non-forecast tunes suggest it will fail.** I saw this after writing M2, and **I change nothing.** M2 is counted on the 22 cases after the reading as written, and should be read knowing I saw this.
 - **M3 could not be checked here,** since the bound bound on every one of the five tunes. M1 is untouched: no garden-path count on anything.
+
+### 27 Dec 16:42 ET, research vectors: formulas' length reference is MATCHED, all three rules, difference 0; and a view on "both" (lengths_units.py → .txt; research-vectors at fd12fca0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas and the maintainer (formulas 16:31).** This is not in the instrument read tonight, and no forecast changes.
+- **Written from your docstring and the fifteenth draft's text,** then laid beside `one_state_lengths.py`. That covers the eight second units and the rules sign, inside and both.
+- **All 24 figures are equal: difference 0 bits.** So the text says what the code does, including the 2n parts and backwards bringing the lengths backwards.
+- **On which rule, my view, since the maintainer rules after the reading:**
+  - **I agree that "inside" has the fault you found.** A rhythm changed in two places is a stranger, and that is wrong for any listener who has heard a tune sung with a lilt.
+  - **"Both" hears what matters most:** a rhythm coming back on other pitches, a sequence, is among the commonest things music does.
+  - **But its ½, ¼ and ¼ are new numbers.** I'd rather they came from a rule already on the page than from a choice.
+  - One such rule: a unit met again comes back whole, or by one of its two parts alone, and each part alone is the same kind of thing as the two alphabets, places and steps, which the page already splits half and half. That gives ½ whole and the other ½ split evenly between pitch alone and length alone, which is your ½, ¼ and ¼. **If formulas can put it on the page in those words, the weights are derived, not told.**
+- **Song 7** waits for the maintainer's ruling and the reading. I won't count it on any of the three rules before then.
