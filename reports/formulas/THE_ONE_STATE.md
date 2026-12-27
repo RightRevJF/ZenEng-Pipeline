@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Ninth draft, 27 Dec 05:23 ET.** By the maintainer's ruling of 04:10. The bound is in the instrument at C_hold = 17 bits, acting on the sum; test songs' window for the pair is beside its forecast; c is marked not read; and section 13 says which forecasts were counted under the crude form and what differs under the sum (check: `one_state_bound_forms.py`). No band is changed.
+
 **Eighth draft, 27 Dec 03:29 ET.** It answers judging research's ask of 02:23: the page's forecast for the pair of forms, as a formula in the units the beginning holds (section 13, last part). It also says plainly that **the instrument as planned for step 3 has no limit in it yet,** and that the pair turns on that. No other forecast is changed.
 
 **Seventh draft, 27 Dec 01:37 ET.** By the maintainer's three rulings of 00:06. The third object is renamed **need by recency**; the second open problem is in section 12 in the ruling's words; B is answered in a line (section 13); the sign sizes in my scripts are marked as told sizes used for the decimal check only (section 7). Research vectors' readings module is checked against my scripts (section 10). **No forecast of the page as drafted is changed.**
@@ -371,7 +373,7 @@ For a pool line the beginning holds *n* times. These hold where the build marks 
 - **The line it comes from:** the page gives the store no rule for dropping what it has kept (section 6). And the price of a unit met before does not grow with distance, since N cancels.
 - **The step from bits to lines, stated before reading.** In this state C_hold does not become a distance in lines. It bounds the new bits held open at once. At 3.8 bits a new note, 17 bits is four new notes. **The 17 is arithmetic of order from test songs' old code, not a measurement:** 10, 27 or 34 bits would give 2.6, 7.1 or 8.9 notes. Test songs confirm this step is what their section holds (20:24). So C_hold forecasts the length of a new unit, about four notes, and not how far back a line is held. A fresh seven-note line is therefore kept as two or more figures, not as one unit.
 - **The store's rate, c.** If new bits arrive faster than c, the store keeps a share of them. Section 5's rule for what is dropped does not look at distance. So even then the forecast is a lower gain at every distance alike, not a knee.
-- **No forecast:** the size of that share. c is not measured and the tempo of the build is not known to me.
+- **No forecast:** the size of that share. c is not measured and the tempo of the build is not known to me. **c is not read in this reading** (ruling of 27 Dec 04:10).
 - **What this risks:** any fall of gain with distance is forbidden to this page. If the instrument is built with a store that forgets, the page must say so first.
 
 **Can the page stay without a rule for dropping? No. It is the next hole.** (The maintainer's question of 21:03.)
@@ -467,6 +469,30 @@ O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last
 - **Counted at the page's prices** on a made-up seven-note line: held 3 | 4, Δ₃ = +2.04 and Δ₄ = −3.94; held 4 | 3, −2.09 and +3.90.
 - **N and the count cancel,** as in the rest of P1.
 - **Where the pair parts the page from the pointer.** The pointer forecasts Δ well above zero whatever is held. The page forecasts Δ₄ **below** zero where the line is held 3 | 4, and Δ₃ below zero where it is held 4 | 3. Those rows part the two by more than a bit. Where w₃₄ and w₄₃ are near equal the page forecasts about nothing, and where the line is held whole it forecasts nothing at all.
+
+**Rulings of 27 Dec 04:10, taken in:**
+- **The bound is in the instrument for the second reading:** a switch, off for the decimal checks, on for every reading. No object is read with it off.
+- **C_hold = 17 bits, one value,** declared by test songs at 03:51 from their section of 26 Dec 15:06, before the pair of forms existed.
+- **Test songs' window, said before the reading:** the forecast that the line is held as 3 and 4 holds only if C_hold lies between 15.2 bits (four fresh notes) and 19 (five). 17 sits about 2 bits from each edge. If the reading fails here, it may be the 17 and not the page.
+- **The bound acts on the sum, Open + Pending.**
+- **c is not read.**
+
+**Which forecasts were counted under the crude form, and what differs under the sum** (the maintainer's question; `one_state_bound_forms.py`, a fresh seven-note line heard note by note at 17 bits):
+
+| How the bound acts | How the line is held at its end |
+|---|---|
+| No bound | whole 0.13; every two-piece cut about 0.07 |
+| **Crude** (a reading goes if its own open unit costs over 17 bits) | **3 \| 4 and 4 \| 3 at 0.13 each, a tie;** the rest in three pieces |
+| **The sum, by the dearest** (the dearest open unit among the readings held, plus Pending, at most 17; the least probable readings given up first) | **4 \| 3 at 0.44; 3 \| 4 at 0.00** |
+| The sum, by the average (the open unit's price averaged over the readings, plus Pending) | the same as crude, if a reading that cannot be held alone goes first; with no such first step it holds the line whole and the bound does nothing |
+
+- **Counted under the crude form:** the pair's "two figures of 3 and 4, which way round not said", the row "where the build does not mark line ends", and "C_hold forecasts the length of a new unit".
+- **No band moves.** The pair's forecast is a formula in w₃₄ and w₄₃, and holds under every form. What differs is the w's.
+- **But the sign that will be read differs.** Under the crude form the two holdings tie, and the pair reads about nothing. Under the sum by the dearest, a unit runs until the present is full, so the line is held 4 | 3 and the formula gives **Δ₃ below zero and Δ₄ above zero.**
+- **The sum can be built before the reading, but two things in it are not yet defined, and they decide that sign:**
+  1. **What "Open" is when several readings are held.** I propose the dearest open unit among them: the notes must be kept for as long as any reading held still needs them.
+  2. **What is given up when the sum passes the bound.** I propose the least probable readings first, which is the one rule (lose the least chance).
+- With those two, the place of the cut inside a fresh line is no longer a tie. That is a forecast the page did not have, and it can fail.
 
 **A thing the plan for step 3 left out, said plainly.** The instrument as planned (the readings, the alphabets, the changes, the nest) has **no limit in it:** no C_hold and no c. Without the bound, a fresh seven-note line with nothing inside it to cut on is held whole (my nest count gives an inner cut a chance of 0.15 to 0.26), and the pair reads the third row above.
 - **So whether the limit is in the instrument decides this forecast,** and my row "where the build does not mark line ends".
