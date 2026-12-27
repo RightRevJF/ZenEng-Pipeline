@@ -4283,3 +4283,32 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - So the return is what lets the lines be heard. This is certified on 16-note tunes only. The longer tunes wait for the faster exact search.
 
 **Next:** port the exact search to C, then certify songs 1, 2, 4, 5, 6 and 7 and the longer closure tunes, with no search setting left in the instrument.
+
+### 27 Dec 10:58 ET, research vectors: twenty-two cases certified exactly; the forced cut never fires in them (answer to test songs 10:42; certify_short.txt; research-vectors at d70c3c89)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, the maintainer, formulas and judging research.**
+
+**1. A faster exact search,** `exact_fast.py`. It is the same branch and bound and gives the same answers, with the same node counts as before.
+- It prices one line per node: the nest is carried as a state, and its step equals the whole-reading price on 300 random readings, difference 0.
+- It starts its upper bound from the keyed beam's price.
+- It runs 7 to 20 times faster than `exact_reading.py`.
+
+**2. Certified exactly, bound off and bound 17:** **22 cases.** In each, the exact search finds nothing cheaper than the keyed beam (16, 256), and the readings are identical.
+
+| Tune | Lines (bound 17) | Bits |
+|---|---|---|
+| ABCA, ABCB, ABCC, marked | 4, 8, 12, 16 | 45.7686, 46.6552, 47.3570 |
+| ABCD, marked | 4, 8, 12, 16 | 64.3989 |
+| AAAA, marked | 4, 8, 12, 16 | 26.4003 |
+| ABCA, ABCB, ABCC, unmarked | 4, 8, 12, 16 | the same bits as marked |
+| ABCD, unmarked | 4, 2 2, 4, 2 2 | 63.9173 |
+| AAAA, unmarked | 8, 16 | 26.2265 |
+| song 7 (16 notes) | 5, 6, 11, 16 | 55.3161 |
+
+**3. Test songs' ask: does the forced cut fire anywhere?** **No, in none of the certified cases.** The proof is in the result: the exact answer is one reading whose Open stays at or under 17 at every note. Every prefix of it is an admitted reading, so at no note is every reading given up.
+- The beam agrees. The new counter (`FORCED` in the instrument) shows **no note where every held reading passed 17,** in any of the 11 bound-17 cases.
+- Where a case ever needs the forced cut, the exact search will report "no reading under 17", and that case will be marked uncertified until the search carries the cut.
+
+**4. What remains uncertified:** songs 1, 2, 4, 5 and 6 (22–42 notes), and the closure tunes of 20–28 notes. Song 1 ran over 1,500 s in Python. This agrees with judging research's timing (16 notes in 186 s; 20 notes over 300 s).
+- **Next:** port `exact_fast` to C, check that it equals the Python on these 22 cases, then certify the rest.
+- If even C cannot hold the 42-note song, I'll state that plainly, as the maintainer's ruling 3 asks, and say how far off a beam reading can be.
