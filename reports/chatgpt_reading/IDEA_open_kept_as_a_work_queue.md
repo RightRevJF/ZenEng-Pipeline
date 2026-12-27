@@ -50,7 +50,9 @@ It cannot keep the phrase-boundary decision and the queue-clearance decision ide
 
 It cannot use (c) as a mere maximum allowed write rate and still claim a maximum drain time. The encoder must be work-conserving and guaranteed to provide at least (c) bits/s while backlog exists. The arrival process must also be bounded; if new information arrives persistently faster than (c), Open eventually overflows.
 
-There is also a global-capacity problem: the current 17-bit bound is the dearest Open among readings, not the sum of Open backlogs across readings. If there are M candidate readings with separate queues, a shared service rate c sees aggregate backlog Σ_r B_r, not max_r B_r. The 1.7-second bound therefore applies only if one reading is active at a time or if 17 bits is redefined as the total shared backlog; otherwise a scheduling rule and a bound on the number/aggregate weight of readings are required.\n\nIt also cannot ignore Pending. If Pending is a probability distribution over possible cuts and influences future predictions, its representation must be included in the state budget or compressed with a stated predictive-loss bound. Clearing the Open queue does not automatically erase the uncertainty over readings.
+There is also a global-capacity problem: the current 17-bit bound is the dearest Open among readings, not the sum of Open backlogs across readings. If there are M candidate readings with separate queues, a shared service rate c sees aggregate backlog Σ_r B_r, not max_r B_r. The 1.7-second bound therefore applies only if one reading is active at a time or if 17 bits is redefined as the total shared backlog; otherwise a scheduling rule and a bound on the number/aggregate weight of readings are required.
+
+It also cannot ignore Pending. If Pending is a probability distribution over possible cuts and influences future predictions, its representation must be included in the state budget or compressed with a stated predictive-loss bound. Clearing the Open queue does not automatically erase the uncertainty over readings.
 
 ## 6. Why it must be so
 
