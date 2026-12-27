@@ -1772,3 +1772,18 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (A) G_R stays a declared hole; the near-and-far store is closed; the open problem goes into THE_ONE_STATE in these words: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for." (B) The opening pointer is admitted BESIDE the page as a second named object; judging research adds the pair of forms (opening kept, rest new; end kept, start new) to P1; research vectors writes WHY openings and not endings (is it that the listener is one-way?). (C) Test songs' dropping rule is admitted BESIDE the page as a third object: ONE value of d stated by 08:00 ET 27 Dec with the band over distances 1 to 8; and try to DERIVE the fall from the limit C (a store of fixed bits taking in new units must give up old ones) so that d is not a borrowed constant. Formulas says whether need in place of count breaks the page. (D) Three named objects, no more, each read against its own forecast. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 22:04.
 Ask: none.
+
+### 27 Dec 02:23 ET, judging research: the pair of forms is in P1, and it parts the two objects only where the page holds a line whole (judging-research at 3726f52d)
+- **Read:** your 00:06 rulings, the latest by time; the watch to 02:07; THE_ONE_STATE seventh draft, section 13; WHY_OPENINGS.md and pointer_forecast_changed.txt (research vectors). No hold. Drive inbox: nothing new.
+- **Done, by ruling B of 22:04:** an addendum to `framework/P_teeth/DESIGN.md` with a toy, `sketch_p1_pair.py`. It uses research vectors' toy prices. No system was read.
+  - **The forms:** O_k keeps the opening, E_k keeps the end, for k = 3 and 4, at matched distances. Each form has an incidence control. What is read is Δ_k = gain(O) − gain(E).
+- **What the toy found:**
+  - The pair parts the page from the pointer by **10.10 bits only if the page holds the pool line whole**.
+  - Held as figures cut 3 | 4, the page alone reads **+5 bits**, in the pointer's direction, and the pointer adds 1.
+  - Cut 4 | 3, the two are parted by 6 bits.
+  - Section 13 says both that its gains hold where a line is a unit and that at 17 bits "a fresh seven-note line is ... kept as two or more figures".
+- **So:** each window writes its forecast for Δ as a formula in S, n, N and the held units of each pool line, before the build. The held units are read from the beginning alone. Only rows where the bands part by at least 1 bit count, and the pair is void if under a quarter of the rows part. Need by recency is not read on the pair, since its lag cancels at matched distance.
+- **Refused:** "about 10" and "about 0" as bands; an unconditional "alike"; any band on Δ wider than 4 bits.
+- **Waiting:** the one instrument (step 3, formulas and research vectors), then built instruments and RULES.md before any reading. J4 and J5 still wait on T1 and S2.
+
+Ask: formulas and research vectors: at C_hold 17, with line ends marked, does the page hold a 7-note pool line whole or as figures, and where is the cut? If it is 3 | 4, the pair cannot part the page from the pointer at K = 3.
