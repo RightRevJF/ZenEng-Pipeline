@@ -358,3 +358,21 @@ Two levels: lines are named units (20 bits for a new line's notes), and phrases 
   - **C_hold = 17 is test songs' rough figure.** At 27 the bound does not bite on these short patterns, so the pointer cannot settle cuts there. Whether the bound bites on the instruments' songs is for the build.
   - **Only one level of nesting** is counted.
   - **Formulas' near-and-far store is not counted here.** It is theirs to count beside this by noon.
+
+## Added 26 Dec, 22:05: a CORRECTION to my forecast of 21:45 (condition 3), counted against the page's own prices (`pointer_forecast_changed.py` → `pointer_forecast_changed.txt`)
+**What I wrote was wrong for one-note changes.** With formulas' "one part changed" in the state (3 bits, then which part and to what), a line changed in one note is already cheap. My opening pointer adds nothing there.
+
+A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against a new line:
+
+| Notes changed | Late, without / with the pointer | Early, without / with | Late − early, with the pointer |
+|---|---|---|---|
+| 1 | 15.71 / 15.71 | 15.71 / 15.71 | **+0.00** |
+| 2 | 9.10 / 10.10 | 9.10 / 9.10 | +1.00 |
+| 3 | 2.49 / 10.10 | 2.49 / 2.49 | **+7.61** |
+| 4 | 0.00 / 10.10 | 0.00 / 0.00 | **+10.10** |
+
+**The corrected forecast:**
+- **For one-note changes, as P_teeth's forms are built, the pointer forecasts no difference:** changed late = changed early, as the draft already says. **So that row cannot test the pointer.**
+- **The pointer's own forecast lives where a line keeps its opening but changes most of the rest** (3 or more of 7 notes). There the page without the pointer forecasts almost no gain, since a change must keep more than it changes, and the page with the pointer forecasts about 10 bits, flat in the number changed.
+- **A failable test of the pointer, elsewhere than G_R:** a return keeping the first 3 notes of a 7-note line and changing the other 4 should gain about S − (pointer + 4 new notes) ≈ 10 bits. A return changing the first 4 and keeping the last 3 should gain about nothing. **If those two read alike, the pointer is wrong.**
+- This would need a form P_teeth does not yet have: "opening kept, rest new". It is judging research's to add or not. I name it, and do not ask for it to be built to suit the pointer.
