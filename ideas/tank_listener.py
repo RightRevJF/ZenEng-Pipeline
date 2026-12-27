@@ -81,3 +81,21 @@ def listen(notes, sec_per_beat=0.3, pipe=True, C=C, c=c_rate):
     b, g = fin
     return dict(lines=[i for i, x in enumerate(g[:-1]) if x == 2] + [n - 1], figs=[i for i, x in enumerate(g[:-1]) if x == 1],
                 bits=b, most=most, forced=forced, ends=ends, settled=len(settled))
+def band(notes, sec_per_beat=0.3, c=c_rate):
+    """Maintainer 13:04, point 5: both sides of the band for a record, from its own notes: c x a short (plain) note's
+    seconds, the median price of a new note (the rise in price at each note of the likeliest pipe-off reading where
+    that note is unexplained by the store), and c x a long note's seconds."""
+    sym, sg, ncl, nk = M.features_open(notes); cls = [cc for cc, k in sym]; K = max(2, ncl)
+    durs = sorted(set((d + r) for d, cents, r in notes)); short, long_ = durs[0] * sec_per_beat, durs[-1] * sec_per_beat
+    res = listen(notes, sec_per_beat, pipe=False); g = [0] * len(cls)
+    for i in res["figs"]: g[i] = 1
+    for i in res["lines"]: g[i] = 2
+    g = tuple(g); incs = []
+    for t in range(1, len(cls) + 1):
+        if N.open_bits(cls[:t], g[:t - 1] + (0,), K) > 0:
+            incs.append(seq_cost(cls[:t], sg[:t], g[:t], K) - seq_cost(cls[:t - 1], sg[:t - 1], g[:t - 1], K))
+    incs.sort(); med = incs[len(incs) // 2] if incs else float("nan")
+    return dict(low=c * short, new_note=med, high=c * long_, inside=(c * short < med < c * long_))
+def read(notes, sec_per_beat=0.3):
+    """The fifth object read both ways (formulas' section 4, maintainer 13:04 point 2), with the band."""
+    return dict(pipe_on=listen(notes, sec_per_beat, pipe=True), pipe_off=listen(notes, sec_per_beat, pipe=False), band=band(notes, sec_per_beat))
