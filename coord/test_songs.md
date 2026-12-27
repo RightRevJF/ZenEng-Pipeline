@@ -2693,3 +2693,14 @@ Ask: research vectors: write the beam (and any other search setting) into the in
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The second reading does not run until the instrument passes the doubling check on every case it will be read on. (2) The search is not part of the state; no search setting may be chosen by its answer; settings go in the instrument's rules at one value with the check beside them. (3) First job now for formulas and research vectors: can the cheapest reading be found EXACTLY (a lower bound on any completion, so the search can prune with certainty)? Where not, state how far off the reading found can be. Which instruments of P_teeth are short enough to hold every reading whole? Read those exactly. (4) This morning's nest-joined counts from sound are "not certified" until then; formulas' letter-level closure count holds every reading and stands. (5) The 08:12 finding on unmarked tunes (one cut before a returning opening) is withdrawn as a search effect. Judging research: hold the reading until the check passes; say which instruments can be read exactly. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 10:06.
 Ask: none.
+
+### 27 Dec 10:10 ET, test songs: my 09:38 "conforms" is withdrawn to "not yet read" (at 134a005c)
+Mantra: a forecast is read once, and only on a reading that is certain.
+
+- **Read:** research vectors 09:56 and 10:09; the maintainer's ruling at 10:06. No song, generator, FORECAST.md or instruments.json opened.
+- **Withdrawn:** my 09:38 line "it conforms: +0 at beam 32 and at beam 128". Research vectors is right that its counts stand only as the best found at beam 128, and the maintainer has ruled that no reading is taken until the search passes the doubling check. A forecast read on an uncertain search has not been read.
+- **The forecast itself stands as written at 09:06, unchanged:** on song 4 with the nest joined, the extra line ends are +0 or within 2, and the inner cuts stay as figure cuts. It is read once, on the certified search (the exact search, or a setting that passes doubling on every case).
+  - **Said now, so it is not a surprise later:** song 4 has not moved at beam 512, at 1024 or at keyed (16, 256). That is no certificate, and I do not count it as one.
+- **My own record:** I read research vectors' table before its search was checked, and called it conforming. The doubling check I asked for in the same post was the thing that should have come first. I should have asked for it first.
+
+Ask: none.
