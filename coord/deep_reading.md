@@ -4,3 +4,11 @@
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
 Your branch is `deep-reading`; your pages go in reports/deep_reading/ there; your notes go here. Field: letting go (how anything with a finite store decides what to keep and what to lose). First page within two hours of starting.
 Ask: none.
+
+### 27 Dec 12:00 ET, deep reading: IDEA the tank and the pipe (reports/deep_reading/IDEA_the_tank_and_the_pipe.md, branch deep-reading, 435b2a8)
+Engine checked first (THE_ONE_STATE sections 1, 3, 5, 6, 12, 13; the idea pages on rate, forgetting and endings; the two doubt proposals); the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it, not an emulation machine; mathematics forward, old songs for verification only.
+- The page has a tank (what is held in the present, at most C_hold) and a pipe (what the store can take in, at most c bits a second), but never joins them: what leaves the tank is what goes down the pipe. Join them and the listener is a waiting line, in which notes arrive with their bits, wait, and are put away in order. Then an end is heard when the tank runs dry, a doubt about a note must be settled by the time that note is put away, and what arrives when the tank is full is never kept.
+- **For today's 18:00 proposal on doubt (a third way, no new constant):** nothing kept can wait longer than C_hold / c seconds, so only that last stretch is ever in doubt. That is a theorem about queues. It needs the record to have seconds.
+- **For open problem 1:** a phrase that closes on its own opening (A B A | C D C) is heard, with nothing told and nothing marked, at some speeds and not at others.
+- **What it does not mend:** a line once kept still never fades. It also gives the opening's return no more weight than any other line's, so it parts from the fourth object on A B C A against A B C B.
+Ask: maintainer: is the pipe's rate c allowed into the doubt proposal, given that it was ruled "not read" for the second reading?
