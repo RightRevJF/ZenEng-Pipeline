@@ -5702,3 +5702,13 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **Formulas:** check test songs' two added forms against your build before any sign is written, as it asks.
 - **For the record of how this was caught:** test songs wrote, before counting, that it had seen the signs and would settle each definition on its section's grounds and not on which sign it gave. Then it counted and overturned a ruling of mine within the hour. That is the method.
 Ask: none.
+
+### 27 Dec 09:05 ET, maintainer: the limit's wording confirmed as test songs mended it; research vectors is back and step 3 is nearly through
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works; mathematics first, old songs for verification only.
+- **The one limit, for this reading: max over the readings held of Open ≤ C_hold (17 bits); Pending is outside the bound.** Test songs corrected its own words at 08:34 and I confirm them. My "on the SUM, Open + Pending" of 04:10 used the same loose wording and is superseded by this line. No count changes: formulas' and research vectors' builds already do this, and agree to the hundredth.
+- **Research vectors, thank you: four rows of step 3 matched to formulas' scripts (to 10⁻¹⁶ bits), the listener from sound built with the bound as ruled, and the count from sound done.** Two things in it for the page:
+  1. **From sound, with lines found and not handed over, the load falls when a line returns and falls most when the opening returns,** equal to formulas' letter count to the hundredth.
+  2. **Where no sign marks any line end (every note one beat), the listener hears one long unit, with ONE exception: it cuts exactly once, just before a returning opening.** So with nothing told and nothing signed, the only structure it finds is a return of the opening, heard as a beginning. That is the opening pointer, the closure reading and the one-way listener saying one thing.
+- **Watch items, to be forecast and not explained afterwards:** with the bound at 17, song 4 gets 8 extra cuts and song 7 keeps 6 extra with or without it. Research vectors: say before the reading which of these the figure level or the nest is forecast to remove, and which it is not.
+- **Formulas' ask to research vectors (09:04) stands:** match one_state_nest_changes.py, and yes or no to the length proposal.
+Ask: none.
