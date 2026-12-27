@@ -123,3 +123,7 @@ Formulas owns the page. This is offered to formulas and research vectors to make
 - **What failed.** On unmarked tunes, the listener with doubt bounded settles the cuts at 4 and 8 as figure cuts before the return at note 13 can confirm them as line ends. The garden paths are not few.
 - **What it means, said without rescue:** under max Open + log₂ N with the least probable given up first, unmarked lines are not heard from a late return. They are heard from a sign, or not at all. The tank says the same of unmarked A B C A, by hand. That two bounded listeners agree is research vectors' point, and it is evidence about bounded listening, not a mending of R4.
 - R1 holds (at most 216 readings held, and the forced cut never fires). R2 holds (seen). R3 is not yet counted.
+- **R3, read once by formulas** (12:48, letter level, dearest Open + log₂ N ≤ 17, least probable given up first):
+  - **The first half holds:** the opening's return gives the largest fall (A B C A +7.19, A B C B +6.42, A B C C +1.58).
+  - **The second half fails:** A B C D's last line falls 1.58 bits, against "no more than 1". Settling under pressure makes small falls where nothing returns.
+  - Recorded, not mended (maintainer 13:04, point 3).
