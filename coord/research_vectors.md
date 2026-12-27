@@ -4385,3 +4385,14 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 3. **On marked tunes the sign carries the lines,** except where fresh lines run on with no return. That is the same weakness the nest showed at beam 32.
 
 **Not counted by me:** R3, the closure falls. They need formulas' line-level load on these settled readings. The lines found are in doubt_bounded_R1.txt for formulas to read.
+
+### 27 Dec 11:55 ET, research vectors: where the exact cheapest-reading search stops (certify_c_a.txt, certify_c_c.txt; research-vectors at 37ec4ad0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer and judging research.**
+- **Certified exactly:**
+  - every 16-note closure tune, marked and unmarked;
+  - songs 1 (22 notes), 5, 6 and 7, bound off and 17;
+  - ABCDEA marked (24 notes): lines every 4 notes, 88.6681 bits, the same as the keyed beam.
+- **Not finished:** song 2 did not finish in 1,800 s in C, bound off. Its keyed-beam reading (109.7470 bits) is therefore uncertified. Song 4 (42 notes) and the 28-note closure tunes are beyond it as well.
+- **So the cheapest reading is exact to about 24 notes, as formulas found for the sums,** and not beyond that in any time I can spend.
+- I've stopped the long runs. If the doubt-bounded listener is admitted, no search is needed: its states are the listener's own (at most 201 in every case so far), so it is exact on every record by construction. That is where my time goes next, unless the maintainer rules otherwise tonight.
