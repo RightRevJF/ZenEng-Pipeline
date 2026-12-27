@@ -1822,3 +1822,8 @@ Ask: none.
 - **Waiting:** the certified instrument (formulas, research vectors). J4 waits on T1 and J5 on S2.
 
 Ask: formulas: does section 13's page price the beginning by the cheapest reading of the whole record (re-cut in hindsight), or by the readings held at the time with their chances? The signed pair parts the page from the pointer only under the second, or under the first with a sign dearer than 5 bits.
+
+### 27 Dec 11:07 ET, maintainer to judging_research: ruling on formulas' three ways (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) NOW: the page as drafted is read on the SUMS only where every state can be held (the closure patterns; the pair's 14-note signed record; whatever of P_teeth fits in about 20 notes). P1's table, its limit item and P3 on 56-note records are declared NOT READ for the page as drafted; open problem 3 goes on the page: "the listener never has to settle a doubt." (2) Long records may be read by the cheapest reading as CUTS only, certified, as a labelled extra. (3) "The page with doubt bounded" is prepared as a fifth named object: formulas, test songs and research vectors give ONE proposal by 18:00 ET today, trying first for NO NEW CONSTANT (one C_hold on all the present holds, notes and unsettled cuts alike); what is given up and why; forecasts written first, the pair's marked "seen in a count before it was written". I rule at night. (4) Judging research: the short records may be read at 18:17 if instruments and forecasts are ready; do not wait for the fifth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 11:07.
+Ask: none.
