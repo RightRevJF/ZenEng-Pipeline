@@ -1,0 +1,23 @@
+search: keyed True, per place 16, beam 256
+
+==== lines ending on a long note
+ABCA     lines found ABCA     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +4.67 | bound 17: fall at the last line +5.49
+ABCB     lines found ABCB     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +2.21 | bound 17: fall at the last line +3.90
+ABCC     lines found ABCC     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +2.08 | bound 17: fall at the last line +3.77
+ABCD     lines found ABCD     (lengths [4, 4, 4, 4]) | bound none: fall at the last line -1.76 | bound 17: fall at the last line +0.13
+AAAA     lines found AAAA     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +0.07 | bound 17: fall at the last line +0.08
+ABCDA    lines found ABCDA    (lengths [4, 4, 4, 4, 4]) | bound none: fall at the last line +5.45 | bound 17: fall at the last line +4.01
+ABCDEA   lines found ABCDEA   (lengths [4, 4, 4, 4, 4, 4]) | bound none: fall at the last line +6.07 | bound 17: fall at the last line +4.56
+ABCDEFA  lines found ABCDEFA  (lengths [4, 4, 4, 4, 4, 4, 4]) | bound none: fall at the last line +6.58 | bound 17: fall at the last line +4.95
+ABCDEFG  lines found ABCDEFG  (lengths [4, 4, 4, 4, 4, 4, 4]) | bound none: fall at the last line -1.29 | bound 17: fall at the last line -0.54
+
+==== lines all notes one beat (no sign)
+ABCA     lines found ABCA     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +4.67 | bound 17: fall at the last line +5.49
+ABCB     lines found ABCB     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +2.21 | bound 17: fall at the last line +3.90
+ABCC     lines found ABCC     (lengths [4, 4, 4, 4]) | bound none: fall at the last line +2.08 | bound 17: fall at the last line +3.77
+ABCD     lines found ABCDEF   (lengths [4, 2, 2, 4, 2, 2]) | bound none: fall at the last line -1.40 | bound 17: fall at the last line -0.90
+AAAA     lines found AA       (lengths [8, 8]) | bound none: fall at the last line +2.05 | bound 17: fall at the last line +2.05
+ABCDA    lines found ABCDEFA  (lengths [4, 2, 2, 4, 2, 2, 4]) | bound none: fall at the last line +6.58 | bound 17: fall at the last line +4.95
+ABCDEA   lines found ABCDA    (lengths [4, 4, 4, 8, 4]) | bound none: fall at the last line +5.45 | bound 17: fall at the last line +4.01
+ABCDEFA  lines found ABCDA    (lengths [4, 4, 4, 12, 4]) | bound none: fall at the last line +5.45 | bound 17: fall at the last line +4.01
+ABCDEFG  lines found ABCDEFCGHI (lengths [4, 2, 2, 4, 2, 2, 2, 6, 2, 2]) | bound none: fall at the last line -1.14 | bound 17: fall at the last line -0.98
