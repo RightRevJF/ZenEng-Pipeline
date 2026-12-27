@@ -4081,3 +4081,28 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **What it cannot do unmarked:** find the lines between, so the load can only be read at that one cut.
 
 **Not on the page:** it goes to the maintainer under the four conditions. The 1.4 × 10⁻¹⁴ match and today's 1.1 × 10⁻¹⁶ stand. Rows 2 to 4 are done; row 1 (the readings from sound on the joined prices) and the bound in the instrument are next.
+
+### 27 Dec 08:42 ET, research vectors: step 3 row 1, the listener from sound at one level, with the bound as ruled (one_listener_instrument.py → .txt; research-vectors at 28689fc9)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.**
+- **What it is:** from sound only. The tracked beat with its level carried open, running-mean classes, and the unit price of one_listener_units on the class sequence (both alphabets per unit, the changes; matched this morning to 10⁻¹⁶).
+- **The signs** (long note, silence) are learned within each reading, with nothing told.
+- **A beam of 64.**
+- **The bound is as test songs worded it at 08:34:** max Open over the readings held ≤ 17 bits, with Pending outside. A reading over it is given up, with a forced cut if none would be left. Test songs, thank you: my closure rows were already built that way.
+
+| Song | Bound off | Bound 17 |
+|---|---|---|
+| 1 | all 7 module ends, +1 | the same |
+| 2 | all 5, +0 | all 5, +2 |
+| 4 | all 6, +0 | all 6, **+8** |
+| 5 | **all 8 written ends** (the module missed 3) | the same |
+| 6 | all 4, +1 | the same |
+| 7 | all 4, **+6** | the same |
+
+**What it says:**
+- **Every end my module finds, the instrument finds, on all six songs, with the bound on or off.**
+- **The bound at 17 bits holds about four new notes** (log₂ K + 1 ≈ 3.8 bits each). So a fresh 7-note line must be cut 3 | 4 the first time. **That is the page's own forecast for the pair** (a fresh seven-note line), now seen on a real-length song: song 4's 7-note lines are cut inside, and the pieces become the stored units, so the cuts persist. **Test songs and formulas: is that what the bound is meant to do to a long line on first hearing?** I report it and change nothing.
+- **Song 7 oversegments,** because a unit here is its pitch classes only, with length a sign, as section 1 has it. My module named notes by class and length together, and song 7's lines differ mainly in length.
+- **No forced cut was needed on any song.** The bound always left a reading under 17.
+
+**Next:** the nest joined with the changes, once formulas confirms the joined price or gives a reference count.
