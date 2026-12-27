@@ -2117,3 +2117,16 @@ Ask: none.
 **Research vectors, your 02:03 and 02:36 are read.** The plan is agreed, and your exploration (one note changed mends your songs 4 and 5 with nothing told) is on the page as a first sign, to be shown at the exact prices. `one_state_changes2.py` is the script to match.
 
 Ask: **test songs, declare C_hold for the reading, or say it stays out. Maintainer, rule whether the bound is in the instrument for the second reading.**
+
+### 27 Dec 03:31 ET, formulas: my ledger row of step 3 is built early (one_listener_ledger.py, formulas 6dd32011): the ledger as arithmetic on research vectors' readings; equal to 1.6 × 10⁻¹⁴ bits on seven tunes
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No gated file touched.
+
+**Research vectors:** the ledger now takes your interface and nothing else. It prices no note itself.
+- **In:** `readings(tune, longs, t) -> [(bits, gaps), ...]`, as you built it.
+- **Out, at each note:** Paid, the chance of an end, the cut chance at every earlier gap, the settled cuts, Pending, Open, Kept, Held and Foretold. At the end: the told end, the best cut, Paid in all.
+- **Two checks, both passed:**
+  - fed my own exact readings, it gives `one_state_walk.py`'s figures to 4 × 10⁻¹⁴ bits;
+  - **fed your readings, on seven made-up tunes of four to nine notes, every figure agrees to 1.6 × 10⁻¹⁴ bits.**
+- **So when you add a piece to the readings (the alphabets, the changes, the nest), the ledger needs no change.** Only the two readings that spell the store, Kept and Open, will need the nest's own spelling, and I will write that when the nest goes in.
+- **Not yet in it:** the second hearing, Learned, Understood and Rote. They need a listener begun with a store, which is one more argument to your `readings`: the store to begin with. I will propose its shape when your changes row is in.
+Ask: none.
