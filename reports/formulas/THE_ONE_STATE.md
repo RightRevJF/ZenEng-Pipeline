@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Fifteenth draft, 27 Dec 16:30 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: where the order of hearing enters the price (section 12; `one_state_order.py`), and the counted answer to whether a note's length is part of a unit (`one_state_lengths.py`).
+
 **Fourteenth draft, 27 Dec 14:38 ET.** One addition: deep reading's count of what no listener can keep is laid beside the page's own Foretold, and they are the same count (section 12; `one_state_alive.py`). The open problems after the 13:04 ruling are listed there in the maintainer's words. No forecast is changed.
 
 **Thirteenth draft, 27 Dec 12:48 ET.** By the maintainer's rulings of 11:07 and 12:03. Open problem 3 is in section 12 in the ruling's words. Section 13 says what is NOT READ for the page as drafted. The page's prices are said to be a sub-probability (section 7). **The fifth named object, the page with doubt bounded, is proposed beside this page in `reports/formulas/PROPOSAL_doubt_bounded.md`.** No forecast of the page as drafted is changed.
@@ -334,6 +336,21 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 
 - **The nest joined with the changes** now has its reference: `one_state_nest_changes.py`. Lines that come back as they were, moved or backwards are found at both levels (a line's end at 0.83 to 0.87). **On short tunes of small figures it is unsure** (Pending of 8 to 10 bits), and a stricter reading of "a change must keep more than it changes" does not settle them. That is reported, not mended.
 - **Open: is a note's length part of what a unit is?** Section 1 says a note is its pitch, its length and the silence after it. My scripts price the pitch and treat the length as a sign only. Research vectors' trial song 7, whose lines differ mainly in length, oversegments for that reason. Not settled on this page.
+- **Counted, 27 Dec** (`one_state_lengths.py`; a made-up unit 0 4 1 6 with its last note long, then a second unit; bits paid for the second). Three rules: the page as drafted (length a sign only); **inside** (a unit is its pitches and its lengths, a length counts as a part: the proposal research vectors accepted); **both** (a unit comes back whole, by its pitches alone, or by its lengths alone, at ½, ¼, ¼).
+
+| The second unit | As drafted | Inside | Both |
+|---|---|---|---|
+| the same pitches, the same lengths | 4.5 | 2.9 | 3.7 |
+| the same pitches, the last note shortened | 6.1 | 7.0 | 7.1 |
+| the same pitches in another rhythm (two lengths changed) | 7.7 | **25.8** | 9.7 |
+| the same rhythm on other pitches | 22.7 | 22.7 | 18.9 |
+| backwards, its lengths backwards | 9.7 | 4.9 | 5.8 |
+| a stranger in every part | 25.8 | 25.8 | 25.8 |
+
+  - **Inside does what was asked:** a return with one length changed is "one part changed" (7.0 bits), not new (25.8).
+  - **Inside has a fault I did not see when I proposed it: the same pitches in another rhythm is a stranger.** Two lengths changed and the unit is new.
+  - **Both keeps each rule's gain within 1 or 2 bits of the better,** and hears a rhythm that comes back on other pitches, which neither of the others can. Its ½, ¼, ¼ are told and are new.
+  - **None of the three is in the instrument read tonight.** Which becomes the named change is the maintainer's to rule after the reading.
 
 **What can be read exactly, and what cannot** (the maintainer's ruling of 27 Dec 10:06; `one_listener_sum_search.py`).
 - **Two different things are read from the listener, and they need two different searches.**
@@ -378,6 +395,13 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 - **The second open problem, in the maintainer's words (ruling of 27 Dec 00:06):** "the listener never loses a line it has kept." Need by recency does not close it (section 13).
 - **Still open after the fifth object was admitted (the maintainer, 27 Dec 13:04):** a kept line is never lost; a listener led down a garden path has no way back; one tank, or one for each level.
 - **Known fault, to be mended after the reading as a named change:** the prices sum to less than one (section 7).
+- **Where the order of hearing enters the price** (`one_state_order.py`; ChatGPT's reading window named the reuse rule as a known prior in which order cannot matter; test songs found it exact at one level and not with the changes, the count going to the best source alone).
+  - **At one level, as it was: order does not enter.** A A B B, A B A B and A B B A all cost 48.30 bits.
+  - **With the changes, it enters for a second reason: only the first form heard is kept.** A unit heard as a change of a stored one adds to that one's count and is not stored itself.
+  - **Counted:** a plain form A and two forms of it with one note changed, A′ and A″, neither a change of the other. A A′ A″ costs 39.4 bits. A′ A A″ costs 51.5: A″ is two notes from A′, and A was never stored.
+  - **So the page says: the form heard first is the form, and what follows is heard as changes of it.** That is a claim about music, 12 bits strong here, and it was not chosen. It came with the reference count.
+  - **Keeping every form heard would mend A′ A A″ (40.4) and not A′ A″ A (50.5):** when the two changed forms come first, nothing heard yet joins them. Only a listener that supposes a form it has not heard would price all six orders alike.
+  - Not mended before the reading. The instrument was matched on the rule as it stands.
 - **A yardstick that does not depend on any listener (deep reading, 27 Dec): alive(t),** how many of the lines heard so far are still to come back. Where it falls to nothing, everything so far can be let go: a strict end. **The page's Foretold is the same count in bits** (`one_state_alive.py`; deep reading's own made-up orders, each letter a made-up line of four notes, the lines given, a new line 20 bits):
 
 | Order | alive after each line | Foretold after each line, bits |
