@@ -1,0 +1,7 @@
+self-test: one_listener_cut against the_one_rule6 (rigid beat), clean; then the three drifts (same as its own clean ends?)
+song 1: [3, 6, 9, 14, 17, 20, 22] = the_one_rule6; long +5.0, silence -1.0; drifts ok ok ok
+song 2: [5, 10, 19, 24, 27] = the_one_rule6; long +3.8, silence +2.3; drifts ok X X
+song 4: [7, 14, 21, 28, 35, 42] = the_one_rule6; long +4.5, silence +2.7; drifts ok ok ok
+song 5: [3, 6, 9, 12, 24] = the_one_rule6; long +5.2, silence -1.1; drifts ok ok ok
+song 6: [3, 6, 14, 17] = the_one_rule6; long +3.1, silence +1.9; drifts ok ok ok
+song 7: [3, 6, 11, 16] = the_one_rule6; long +2.5, silence +1.8; drifts ok ok ok

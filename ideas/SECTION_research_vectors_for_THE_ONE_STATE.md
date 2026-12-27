@@ -376,3 +376,16 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
 - **The pointer's own forecast lives where a line keeps its opening but changes most of the rest** (3 or more of 7 notes). There the page without the pointer forecasts almost no gain, since a change must keep more than it changes, and the page with the pointer forecasts about 10 bits, flat in the number changed.
 - **A failable test of the pointer, elsewhere than G_R:** a return keeping the first 3 notes of a 7-note line and changing the other 4 should gain about S − (pointer + 4 new notes) ≈ 10 bits. A return changing the first 4 and keeping the last 3 should gain about nothing. **If those two read alike, the pointer is wrong.**
 - This would need a form P_teeth does not yet have: "opening kept, rest new". It is judging research's to add or not. I name it, and do not ask for it to be built to suit the pointer.
+
+## Added 26 Dec, 23:10: the one rule as a clean module for step 3 (`one_listener_cut.py` → `one_listener_cut.txt`)
+**What it is:**
+- Sound only: onsets, lengths and cents.
+- **The tracked beat** (its level from the gaps, its speed from the last 8 notes), not the rigid grid.
+- Running-mean classes; lengths and rests as kinds against the local beat.
+- The one rule: code length with figure-level units, less the learned sign log-odds. Nothing is told about the signs (n0 = 0), and the tie rule is in.
+- It touches no gated file.
+
+**Self-test:**
+- **Clean, it gives the_one_rule6's ends on all six songs.** The long note is learned as an end on every song (+2.5 to +5.2 bits).
+- **Under the three tempo drifts it holds 16 of 18,** against the rigid-grid one rule's 14 of 18 (the_one_rule_robust).
+- **Both failures are song 2** (quickening, swell). That is the song whose beat level is a near tie, mended last night by carrying the level open and reading long both ways (the_open_level: 24 of 24). **The module does not yet carry the open level.** Adding it is the next step, and it is a known mend, not a new one.
