@@ -25,6 +25,10 @@ def open_dear(tune, g):              # for the bound: the lines of the open phra
     return len(u) * PER
 def H(ws):
     z = sum(ws); return -sum((w / z) * math.log2(w / z) for w in ws if w > 0)
+LOG_N = False      # True: the fifth object's bound with the pipe off (test songs, 27 Dec 11:32): the dearest Open + log2 N <= C_hold,
+                   # N the readings held; the least probable reading is given up first.
+
+
 def run(pat, CH=None):
     tune = [ord(c) - 65 for c in pat]; longs = [0] * len(tune); held = None; out = []
     for t in range(1, len(tune) + 1):
@@ -33,6 +37,10 @@ def run(pat, CH=None):
         if CH is not None:
             # the sum as ruled on 27 Dec 07:03: only a reading whose own open load is over the bound is given up; no H in the load
             cand = {g: w for g, w in cand.items() if open_dear(tune[:t], g) <= CH}
+            if LOG_N:
+                order = sorted(cand, key=cand.get)
+                while len(cand) > 1 and max(open_dear(tune[:t], g) for g in cand) + math.log2(len(cand)) > CH:
+                    cand.pop(order.pop(0))
         z = sum(cand.values())
         o = sum(w / z * open_avg(tune[:t], g) for g, w in cand.items()); p = H(list(cand.values()))
         best = max(cand, key=cand.get); units, u = parts(tune[:t], best)
@@ -55,3 +63,6 @@ for pat in ('ABCDA', 'ABCDEA', 'ABCDEFA', 'ABCDEFG'): show(pat, 17.0)
 for pat in ('ABCDEA', 'ABCDEFA', 'ABCDEFG'): show(pat)
 print('\ntwo phrases that each close on their opening, then on (bound 17)')
 for pat in ('ABCADEFD', 'ABCDEFGH', 'ABACDC'): show(pat, 17.0)
+LOG_N = True
+print('\nTHE FIFTH OBJECT, PIPE OFF: the dearest Open + log2 N <= 17, least probable given up (test songs\' R3, read once)')
+for pat in ('ABCA', 'ABCB', 'ABCC', 'ABCD', 'AAAA', 'ABCDA', 'ABCDEA', 'ABCDEFG', 'ABACA'): show(pat, 17.0)
