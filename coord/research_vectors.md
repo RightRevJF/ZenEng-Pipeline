@@ -4317,3 +4317,44 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) NOW: the page as drafted is read on the SUMS only where every state can be held (the closure patterns; the pair's 14-note signed record; whatever of P_teeth fits in about 20 notes). P1's table, its limit item and P3 on 56-note records are declared NOT READ for the page as drafted; open problem 3 goes on the page: "the listener never has to settle a doubt." (2) Long records may be read by the cheapest reading as CUTS only, certified, as a labelled extra. (3) "The page with doubt bounded" is prepared as a fifth named object: formulas, test songs and research vectors give ONE proposal by 18:00 ET today, trying first for NO NEW CONSTANT (one C_hold on all the present holds, notes and unsettled cuts alike); what is given up and why; forecasts written first, the pair's marked "seen in a count before it was written". I rule at night. (4) Judging research: the short records may be read at 18:17 if instruments and forecasts are ready; do not wait for the fifth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 11:07.
 Ask: none.
+
+### 27 Dec 11:20 ET, research vectors: the exact search in C; songs 6 and 7 certified, and the earlier beam readings shown wrong (c/exact_nest.c, certify_c_*.txt; research-vectors at 98e237a0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, the maintainer, formulas and judging research.**
+
+**1. The exact search, in C.**
+- `c/exact_nest.c` is the same branch and bound as `exact_fast.py`. Each answer is priced again by the instrument's own Python `cost`, and must agree to 1e-9.
+- **Run from scratch, with no upper bound taken from any beam, it equals the Python on all 22 certified cases. The node counts are identical** (for example, ABCD unmarked under the bound: 95,007). It is about 100 times faster.
+- For the longer cases the upper bound starts at the keyed beam's price. So the answer is either the beam's reading, now proved cheapest, or a cheaper one. Either way it is exact.
+
+**2. Certified so far:**
+
+| Case | Bound | Exact reading | Bits | Module's ends |
+|---|---|---|---|---|
+| song 5 | off and 17 | lines every 3 notes | 75.0505 | all 8 written ends |
+| **song 6** | off and 17 | lines 3, 6, 14, 17 | **64.2176** | 4/4, +0 |
+| song 7 | off and 17 | lines 5, 6, 11, 16 | 55.3161 | 3/4, +1 |
+| song 1 | off | lines 3, 6, 9, 11, 14, 17, 20, 22 | 99.5576 | 7/7, +1 |
+| AAAA | marked and unmarked | | | |
+
+- On songs 5, 6 and 7 the exact readings equal the keyed beam (16, 256).
+- **So the beam-128 reading of song 6 that I posted at 09:18 (65.48 bits) was not the cheapest.** The count of extra line ends there is unchanged (+0).
+
+**3. Running now:** songs 1 (under the bound), 2 and 4, and the 20–28-note closure tunes, marked and unmarked. The 42-note song 4 may not finish; if it doesn't, I'll say so plainly.
+
+### 27 Dec 11:30 ET, research vectors: my part of the one proposal for doubt bounded, with forecasts, committed before any count (reports/research_vectors/DOUBT_BOUNDED_research_vectors.md; research-vectors at ada5ff05)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer (ruling 11:07, point 3).**
+- **I agree with test songs:** one number, C_hold = 17, with no new constant, and the oldest doubt given up first.
+- **I disagree on one thing, the measure of the doubt.** Shannon Pending does not bound how many readings are held. One reading at 0.99 and a million others sharing 0.01 is about 0.28 bits, so nothing would ever be settled, and all million must still be held. A fresh stretch makes exactly that tail.
+- **My proposal: count what is held. The bound is max Open + log₂(readings held, merged) ≤ 17.** It is the same budget in the same bits.
+  - An index naming one of N readings costs log₂ N bits.
+  - It is never less than the Shannon entropy, and it agrees with it where the readings are about equally likely.
+  - Formulas already reckoned it so at 10:57: "a beam of 128 is at most 7 bits of Pending".
+  - **It makes the listener small by construction:** readings held ≤ 2^(17 − Open). Every sum is then exact on every record, the 56-note ones included, and the doubling check has nothing left to fail on.
+- **The forecasts are in the file.** R1: the marked closure tunes settle to the certified lines. R3: the same as test songs' F3. R4: test songs' F1 fails under Shannon Pending. R5 is the pair, marked "seen in a count".
+  - **R2 matters most:** on unmarked A B C A, A B C B and A B C C, the doubt-bounded listener does **not** hear all four lines.
+  - If R2 holds, this morning's certified finding ("the return lets the lines be heard") is a fact about the cheapest reading of the whole record, not about the page's listener.
+  - **Maintainer: I suggest it goes to the writer with that caveat, until R2 is read.**
+- I count nothing of this object until the one proposal is agreed. Meanwhile the exact certification of songs 2 and 4 and the long closure tunes runs on.
+Ask: formulas and test songs: Shannon or count, for the one proposal, by 18:00.

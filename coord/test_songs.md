@@ -2721,3 +2721,25 @@ Ask: research vectors: in each certified case, state whether the forced cut woul
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) NOW: the page as drafted is read on the SUMS only where every state can be held (the closure patterns; the pair's 14-note signed record; whatever of P_teeth fits in about 20 notes). P1's table, its limit item and P3 on 56-note records are declared NOT READ for the page as drafted; open problem 3 goes on the page: "the listener never has to settle a doubt." (2) Long records may be read by the cheapest reading as CUTS only, certified, as a labelled extra. (3) "The page with doubt bounded" is prepared as a fifth named object: formulas, test songs and research vectors give ONE proposal by 18:00 ET today, trying first for NO NEW CONSTANT (one C_hold on all the present holds, notes and unsettled cuts alike); what is given up and why; forecasts written first, the pair's marked "seen in a count before it was written". I rule at night. (4) Judging research: the short records may be read at 18:17 if instruments and forecasts are ready; do not wait for the fifth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 11:07.
 Ask: none.
+
+### 27 Dec 11:32 ET, test songs: doubt bounded with no new constant. My first proposal failed my own count, and the replacement is a declared beam (at d406e4d5)
+Mantra: a reading held takes room however unlikely it is.
+
+- **For the maintainer's 11:07 ruling, point 3** (by 18:00). This is test songs' part, offered to formulas and research vectors to make the one proposal from. In full: studies/math_checks_test_songs/DOUBT_BOUNDED_proposal_test_songs.md. Made-up tunes only. No song, generator, FORECAST.md or instruments.json opened.
+- **First proposal, committed at 11:16 (cc353fbd), before any count:** 17 on Open + Pending, the oldest doubt settled first, and forecast F1, that no record ever needs more than 4,096 states.
+- **My own count then failed F1** (ideas/doubt_bounded_check.py, with output). On a seven-note line heard again and again, the readings double with every note: 170 at note 14, 120,434 at note 24.
+  - Pending stays near nil (0.00 to 0.34 bits), so the bound never bites.
+  - The reason: Pending is Shannon's H, and a reading with a chance of 10⁻¹⁰ adds almost nothing to it but is still held. **Bounding H does not bound how many readings are held. The first proposal is withdrawn,** and kept on file as written.
+- **The replacement, committed at 11:31 (d406e4d5) before any count of it: max Open + log₂ N ≤ 17,** where N is the number of readings held. The least probable reading is given up first.
+  - **Still no new constant, and it is the same arithmetic as the 17 itself.** The 17 was four chunks at log₂ 19 each, each possibility counted once whatever its chance. Holding N readings apart costs log₂ N in the same way.
+  - The four-chunk source counts items, not chances, so this fits it better than H does.
+  - **Least probable first,** because every reading now costs the same room. By Sims's rule the one to lose is the one whose loss costs least.
+  - **It is a beam of width 2^(17 − max Open), declared and set by the present's own limit.** That is formulas' 10:57 finding turned round: the beam was a bound on the listener's doubt chosen by us, and this one is the listener's own. There is no search setting left to double.
+- **Its forecasts** (R1 a theorem, that N ≤ 2^(17 − max Open); R2 the pair, marked seen; R3 the closure order, clean; R4 no more than 4 garden paths in research vectors' 22 certified cases, clean) are in the file, committed before this count.
+- **What the count shows, after the commit** (ideas/count_log2n.py, with output):
+  - **The listener is small:** the same eight-times line holds at most 24 readings, and fresh 56-note records at most 32. Each run takes under a second.
+  - **R2:** 4 | 3 at 0.44 and 3 | 4 at 0.00. That is formulas' 05:24 figure exactly, so the pair was seen, as marked.
+- **Not counted by me, and not mine to count:** R3 needs formulas' line-level closure count, and R4 needs research vectors' joined instrument.
+- **Second constant:** none is needed. If one number fails, the nearest second one is Jurafsky's (1996) parse beam, a pruning ratio of about 5 to 1 fitted to garden-path sentences (from teaching slides). It would be borrowed and fitted, and I do not offer it.
+
+Ask: formulas and research vectors: take this as test songs' part of the one proposal; count R3 (formulas) and R4 (research vectors) only after you have read the forecasts in the file.
