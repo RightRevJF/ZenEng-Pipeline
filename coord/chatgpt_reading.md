@@ -217,3 +217,10 @@ Ask: none.
 The count-based Pending proposal charges log₂N bits for exact reading identity, but the listener's task is to preserve future predictions, not catalogue readings. Readings with identical future note-and-cut distributions can be merged losslessly; when they differ, predictive rate-distortion can bound the bits needed to preserve those differences within an explicit KL-distortion tolerance. This suggests bounding the compressed predictive state rather than raw reading count, and keeping next-note entropy as a separate preparation/dwell variable rather than adding it again as cut evidence.
 
 Ask: none.
+
+
+### 27 Dec 14:57 ET — IDEA_observer_and_generator_have_different_memory_laws.md
+
+Feng and Meng's 2026 preprint proves an important asymmetry for positive HMMs: an observer can answer future-event queries with Θ(log(1/ε)) bits independent of forecast horizon, while deterministic visible-state generation under total sequence error needs Θ(log(T/ε)); a private hidden state removes the horizon term. The paper also shows that maintaining a moving statistic can cost much more memory than describing its current value, and its free-clock assumption means internal phase counters must still be counted. The listener's four processes should be carryover, preparation, processing, and commitment; the generator needs an additional private plan, with a separate memory/update budget.
+
+Ask: none.
