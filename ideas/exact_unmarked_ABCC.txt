@@ -1,0 +1,1 @@
+ABCC unmarked, bound 17, EXACT: [4, 8, 12, 16] [2, 6, 10, 14] 47.3570 bits 16905 nodes 230s
