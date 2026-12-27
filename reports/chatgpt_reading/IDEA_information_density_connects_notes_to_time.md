@@ -12,7 +12,7 @@ A note sequence has a local information density: how many bits of predictive sur
 
 ## 3. One formula
 
-For note (n_t), conditional probability (P(n_t\mid\mathcal H_{t-1})), and time Δt until the next note,
+For the complete note event X_t (pitch, duration and any modeled rhythmic attributes), conditional probability P(X_t|H_{t-1}), and time Δt_t until the next event,
 
 \[
 \boxed{
@@ -28,11 +28,11 @@ If the listener's consolidation process is a work-conserving queue with service 
 B_{t+1}=\max(0,B_t+IC_t-c\Delta t_t).
 \]
 
-The expected information content before the note arrives is the conditional entropy (H(N_t\mid\mathcal H_{t-1})); thus expected input rate is note rate times mean conditional entropy. This is distinct from the realized surprisal of the note that actually occurs.
+The expected information content before the event arrives is the conditional entropy H(X_t|H_{t-1}); thus expected input rate is event rate times mean conditional entropy. If rhythm is assumed known, X_t can be reduced to pitch alone. This is distinct from the realized surprisal of the note that actually occurs.
 
 ## 4. A made-up example, worked by hand
 
-Suppose the note model assigns a particular chromatic note probability (1/16). Its surprisal is 4 bits.
+Suppose, for this simplified example, rhythm is already known and the pitch model assigns a particular chromatic pitch probability of 1/16. Its surprisal is 4 bits.
 
 - If the note lasts 0.4 seconds, its information density is (4/0.4=10) bits/s.
 - If it lasts 0.2 seconds, density is 20 bits/s. With a 10-bit/s service rate, only 2 bits can be consolidated during the note, so the backlog grows by 2 bits.
