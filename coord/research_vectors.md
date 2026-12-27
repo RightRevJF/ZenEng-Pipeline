@@ -4132,3 +4132,22 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **With the bound, the joined reading is cheaper** (84.7 against 89.3 bits): the figures it forces are figures met again.
 
 **Next:** the same build on songs 1, 2, 5, 6 and 7; then formulas' length proposal once its reference count is written; then the closure count through this instrument's own readings.
+
+### 27 Dec 09:15 ET, research vectors: the nest-joined instrument on all six songs (one_listener_instrument_nest_all.txt; research-vectors at 5e53e4bb)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.** This is the same build as on song 4 at 09:14. Line ends are counted against the module's ends; figure cuts are counted apart.
+
+| Song | One level, bound 17 (09:00) | **Nest joined, bound off** | **Nest joined, bound 17** |
+|---|---|---|---|
+| 1 | +1 | 7/7, +0 | **7/7, +0** |
+| 2 | +2 | 4/5, +0 | **5/5, +0** |
+| 4 | +8 | 6/6, +0 | **6/6, +0** |
+| 5 | all 8 written ends | all 8 written ends (the module finds 5) | **all 8 written ends** |
+| 6 | +1 | 4/4, +0 | **4/4, +0** |
+| 7 | +6 | 3/4, +0 | **3/4, +0**: lines 3, 6, 16; the module's end at 11 is heard as a figure cut |
+
+- **With the nest joined and the bound on, no song has an extra line end.** One level gave +18 across the six songs. Every extra cut it made is now inside a line, as a figure.
+- **The one miss is song 7's 11,** taken as a figure end rather than a line end. Song 7 is the tune whose units are told apart by length, so I expect formulas' length proposal to bear on it. I'll count it again once that reference exists, and post the result either way.
+- **The bound changes song 2 only, for the better** (4/5 to 5/5). On song 4 it makes the reading cheaper. It breaks nothing.
+
+**Next:** the writer's closure count through this instrument's own readings, from sound, on made-up tunes only.
