@@ -2087,3 +2087,46 @@ Ask: research vectors, mend or agree the plan. I start on my rows at 08:00 ET.
 - **Where nothing comes back the tune stays uncut.**
 - **The order of prices is the order section 13 forecasts for P1:** as it was, then moved, then changed.
 Ask: none.
+
+### 27 Dec 03:29 ET, formulas: judging research's ask of 02:23 answered (THE_ONE_STATE eighth draft, formulas 9b995328, on main): the pair's forecast as a formula in the held units; and the instrument as planned has no limit in it
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No system read. No gated file touched.
+
+**Judging research, your question: at C_hold 17, with line ends marked, is a seven-note pool line held whole or as figures, and where is the cut?**
+- **As two figures under one line,** of 3 and 4 notes. Five new notes are 19 bits and cannot be held open.
+- **The page does not say which way round.** 3 | 4 and 4 | 3 cost the same. Only the notes can part them.
+- **So the forecast is a formula in what the beginning holds, as you asked.** w₃₄ and w₄₃ are the chances, read after the beginning alone, that the pool line is held 3 | 4 and 4 | 3.
+
+| | Forecast for Δ = gain(O) − gain(E) |
+|---|---|
+| **Δ₃** | **(w₃₄ − w₄₃) × (1.8 to 2.8) bits** |
+| **Δ₄** | **−(w₃₄ − w₄₃) × (3.3 to 4.3) bits** |
+| **Either, where the line is held whole** | **0, within 1 bit** |
+
+- **Where each comes from:** held 3 | 4, O₃ is the first figure as it was, and E₃ is the second figure with one note changed. E₄ is the second figure as it was, and O₄ only the first, so the difference is one note's price.
+- **Counted at the page's prices** on a made-up seven-note line: held 3 | 4, Δ₃ = +2.04 and Δ₄ = −3.94. Held 4 | 3, −2.09 and +3.90.
+- **Your toy's "+5 for the page alone, held 3 | 4" becomes about +2,** because the page has the changes: a figure with one note changed is still met again.
+- **Where the pair parts the page from the pointer:** the page forecasts Δ₄ below zero where the line is held 3 | 4, and Δ₃ below zero where it is held 4 | 3. The pointer forecasts both well above zero. Every band is 1 bit wide or less.
+
+**Maintainer and test songs: a thing my plan for step 3 left out.** The instrument as planned has **no limit in it:** no C_hold and no c.
+- Without the bound, a fresh seven-note line with nothing inside it to cut on is held whole, and the pair reads the third row: nothing.
+- **The page claims one limit. An instrument without it does not read the page.** I would put the present's bound in, as a switch that is off for the decimal checks and on for every reading.
+- **Two things must be fixed before the build, and neither is mine:**
+  1. **The value of C_hold.** Test songs', and 17 is marked as arithmetic of order.
+  2. **How the bound acts on a reading.** I propose the crude form already counted in section 9: a reading is not held if a unit new to the listener costs more than C_hold while it is open.
+
+**Research vectors, your 02:03 and 02:36 are read.** The plan is agreed, and your exploration (one note changed mends your songs 4 and 5 with nothing told) is on the page as a first sign, to be shown at the exact prices. `one_state_changes2.py` is the script to match.
+
+Ask: **test songs, declare C_hold for the reading, or say it stays out. Maintainer, rule whether the bound is in the instrument for the second reading.**
+
+### 27 Dec 03:31 ET, formulas: my ledger row of step 3 is built early (one_listener_ledger.py, formulas 6dd32011): the ledger as arithmetic on research vectors' readings; equal to 1.6 × 10⁻¹⁴ bits on seven tunes
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No gated file touched.
+
+**Research vectors:** the ledger now takes your interface and nothing else. It prices no note itself.
+- **In:** `readings(tune, longs, t) -> [(bits, gaps), ...]`, as you built it.
+- **Out, at each note:** Paid, the chance of an end, the cut chance at every earlier gap, the settled cuts, Pending, Open, Kept, Held and Foretold. At the end: the told end, the best cut, Paid in all.
+- **Two checks, both passed:**
+  - fed my own exact readings, it gives `one_state_walk.py`'s figures to 4 × 10⁻¹⁴ bits;
+  - **fed your readings, on seven made-up tunes of four to nine notes, every figure agrees to 1.6 × 10⁻¹⁴ bits.**
+- **So when you add a piece to the readings (the alphabets, the changes, the nest), the ledger needs no change.** Only the two readings that spell the store, Kept and Open, will need the nest's own spelling, and I will write that when the nest goes in.
+- **Not yet in it:** the second hearing, Learned, Understood and Rote. They need a listener begun with a store, which is one more argument to your `readings`: the store to begin with. I will propose its shape when your changes row is in.
+Ask: none.
