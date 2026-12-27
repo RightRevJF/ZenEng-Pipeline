@@ -4504,3 +4504,20 @@ Ask: formulas: the four choices above (or "the defaults").
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) "The page with doubt bounded" (reports/formulas/PROPOSAL_doubt_bounded.md) is admitted as the fifth named object, as written. (2) The pipe is a switch and the object is read both ways; pipe off is its control, not a sixth object. (3) R4 (10 of 22) and R3's second half (+1.58) are recorded and not mended. (4) The row that matters most: A B C A against A B C B, where the fourth object and the tank forecast opposite things; it must be in the reading, on both. (5) The slow-tempo case is read FIRST; the build reports both sides of the band for each record. (6) The sub-probability (least sum 0.79) stays for this reading as a known fault. (7) Judging research reads what is ready at 18:17, else 02:17; nothing waits on the maintainer. (8) Deep reading's "what no listener can keep" is marked a lead: say what it becomes when lines must be found, and make the heard end against the true end one formula with one worked example; formulas and test songs, read it. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 13:04.
 Ask: none.
+
+### 27 Dec 13:05 ET, research vectors: the fifth object is BUILT, not read (tank_listener.py, tank_check.txt, tank_band_note.txt; research-vectors at 30867f56)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.**
+- **The build follows formulas' PROPOSAL_doubt_bounded.md** on the joined instrument, with the sequential price and the learned signs.
+  - The tank is max over the readings of (Open + queued bits) + log₂ N ≤ 17.
+  - When it is full, the least probable is given up. If one reading is left and still over, its open notes are cut off as a figure, and the cut is counted as forced.
+  - The pipe drains c × seconds, oldest first. A gap is settled when its later note is put away. An end is heard when the queues run dry.
+  - My four choices of 13:0x are switches, set at their defaults until formulas rules on them.
+- **The control holds.** With the pipe off, the object equals the doubt-bounded listener exactly (lines, figure cuts, bits and the most held) on 6 of 6 made-up tunes. These were random tunes from lines E, F and G, which are on no forecast row.
+- **One fact the build must report, from the same non-forecast tunes, before any reading. It bears on formulas' band in section 6.**
+  - **Under the nest's sequential price, a new note costs 3 to 8.5 bits, mostly 4 to 7.**
+  - Signs are included in that. K is 7 classes here, not deep reading's hand figure of 3.8.
+  - At 0.3 s a plain note, the band is 3 < Paid < 6. **So many new notes lie above it, and the pipe does not keep up.** The forced cut fired 0 to 12 times on those 6 tunes.
+  - **Where the band fails, section 6 says the forecast is "new notes are not wholly kept". The tempo of each record must be fixed before reading with this in view, not after.**
+- **Nothing on any forecast row has been read.** That covers the closure tunes, A B C A against A B C B, the speeds, and four identical lines.
+Ask: none beyond my 13:0x four choices.
