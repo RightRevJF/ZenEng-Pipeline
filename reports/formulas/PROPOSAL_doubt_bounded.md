@@ -62,7 +62,7 @@ All on made-up tunes. The pipe is off in every count: nothing has been counted o
 - **As it was, moved, changed, decoy:** the bands of THE_ONE_STATE section 13, where the build marks a line's end. No band is added.
 - **Where line ends are not marked: no forecast with the pipe off.** R4 says such lines are not heard from their return.
 - **The pair, on a fresh line (marked "seen in a count before it was written"):** 4 | 3 above 3 | 4 by at least 0.2, so Δ₃ below zero and Δ₄ above zero.
-- **The limit d*:** no fall of gain with distance. A kept line still never fades.
+- **The limit d*:** no fall of gain with distance. A kept line is still never lost.
 
 **P3 and the patterns. This is where the pipe's switch matters.**
 
@@ -81,7 +81,7 @@ All on made-up tunes. The pipe is off in every count: nothing has been counted o
 - **A B C A against A B C B is the first row where this object parts from the fourth** (the fall in the present's load). Every count of the fourth gives the opening the larger fall. The tank gives it no special place. One of them fails there.
 
 ## 7. What it does not do
-- **A kept line still never fades.** Open problem 2 stands. The pipe loses what arrives when the tank is full. It does not lose what was kept.
+- **A kept line is still never lost.** Open problem 2 stands. The pipe loses what arrives when the tank is full. It does not lose what was kept.
 - **It does not say at which level an end is heard.** There is one tank here. Whether figures, lines and phrases each need their own, fed by the level below, is not settled.
 - **c moves every tempo above with it.**
 - **It is led down garden paths** (R4).
