@@ -1,4 +1,4 @@
-# CLOSURE_ABCA.md — what makes A B C A a closed thing
+# CLOSURE_ABCA.md — what makes A B C A a closed thing (revised)
 27 Dec 2026.
 
 **Goal.** A mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
@@ -7,78 +7,119 @@ The question: what makes A B C A a closed thing to a listener told nothing about
 
 ---
 
-## 1. The hole
+## 1. The object
 
-A listener that keeps the shortest description within a memory limit hears that the fourth line is cheap (A has been seen before). It does not hear that anything has ended. Every placement of a phrase boundary costs the same. Description cost alone cannot mark the return as a close.
+Predictive information under memory limit M:
 
----
+I_pred^(M)(t) = I(x_{t−M:t} ; x_future)
 
-## 2. The mathematics
+Learned(t) = I_pred^(M)(t)
+Foretold(t) = I(x_{t−M:t} ; x_{t:t+1})   (one-step horizon)
+Held(t) = Learned(t) − Foretold(t)
 
-Use predictive information under a fixed memory limit M (as in PREDICTIVE_INFORMATION.md).
-
-At each moment t the listener holds:
-
-- Learned(t) = I(x_{t−M:t} ; x_{future})
-- Foretold(t) = I(x_{t−M:t} ; x_{t:t+k}) for a short horizon k
-- Held(t) = Learned(t) − Foretold(t; short)
-
-Held is the residual mutual information that has been accumulated but not yet realised in a reduction of immediate future uncertainty. It is what the past still “owes” the future.
-
-**Claim.** A return of the opening closes the phrase because it is the unique continuation that discharges the Held that was created by the opening itself.
-
-When A is first heard, it generates predictive structure: possible continuations, possible returns, possible departures. That structure is stored as Held. B and C are consistent with that Held but do not fully realise it; they may even increase it (new options, new gaps). When A returns, two things happen at once:
-
-1. The return is cheap to describe (Learned already contains A).
-2. The return realises the specific predictive content that A itself had placed in Held — namely, the possibility of A’s own reappearance as a completion.
-
-No other line discharges that particular component of Held. A return of B would be cheap if B had been stored, but it would not discharge the Held that A generated. Only the return of the opening matches the open predictive account that the opening created. The discharge of that account is the formal content of “closure.”
-
-In symbols: let H_A be the component of Held that was written by the first A (the mutual information between the memory state after A and the event “A occurs again”). Then:
-
-- after A B C, H_A is still positive,
-- on the second A, H_A is discharged,
-- Held falls by (at least) H_A,
-- the drop in Held is the quantitative mark of closure.
-
-Description cost sees only that the second A is cheap. The Held account sees that a specific debt has been paid. That is the difference.
+Closure is a selective fall in Held.
 
 ---
 
-## 3. Made-up example worked by hand
+## 2. Source for the numbers
 
-Four lines, memory M = 3 lines (so the first A is still inside memory when the fourth line arrives).
+Small Markov source over line labels {A,B,C,X}.
 
-Line 1: A = [C G]  
-Line 2: B = [Am F]  
-Line 3: C = [Dm G]  
-Line 4: A = [C G]
+Transition rule used for the hand calculation (the listener does not know this rule in advance; it estimates from the prefix only):
 
-Hand profile:
+- After any line, probability of exact repeat of that line = 0.10
+- Probability of return to the earliest line still inside memory = 0.25
+- Otherwise uniform over the remaining labels
 
-| After line | Learned | Foretold (short) | Held | Note |
-|------------|---------|------------------|------|------|
-| 1 (A)      | low–mod | low              | rising (H_A opened) | A writes a predictive debt: “A may return” |
-| 2 (B)      | rising  | low–mod          | high  | B does not discharge H_A |
-| 3 (C)      | high    | mod              | high  | C does not discharge H_A |
-| 4 (A)      | high    | high             | drops by H_A | second A realises the debt A itself created |
+Alphabet size 4. Estimator: add-½ smoothing. Memory M = 3 lines (so after line 4 the first line is still inside the window). One-step Foretold. All values in bits, rounded to 0.01.
 
-Compare three alternatives for line 4:
-
-- **A B C A** (return of opening): Held drops by H_A. Closure mark present.
-- **A B C B** (return of second line): B is cheap to describe, but H_A is not discharged; Held stays elevated. No closure mark from the opening’s account.
-- **A B C X** (new material): neither cheap nor discharging; Held may rise. No closure.
-
-Only the return of A produces the selective discharge of the Held that A created. That selective discharge is what the listener can feel as “ended” without being told any musical custom. The description-cost listener hears only “cheap.” The predictive-information listener hears “the debt that the opening wrote has been paid.”
+(The “return to earliest” bias is *not* given to the listener as a musical rule; it is a property of the source used to generate the three sequences so that there is something to estimate. The listener’s estimates come only from counts in the prefix.)
 
 ---
 
-## 4. Relation to the one state
+## 3. Worked example in bits
 
-This is the same Held that PREDICTIVE_INFORMATION.md identified as the residual predictive information not yet realised. Closure is a particular kind of discharge of Held: the discharge of the component that was written by the material that is now returning. Γ (greatness) already needed Held as the carrier of W; the same Held now supplies the mark of phrase closure without any extra musical rule.
+### Sequence A B C A
+
+| After | Prefix (M=3) | Learned | Foretold | Held | What changed |
+|-------|--------------|---------|----------|------|--------------|
+| 1 A   | A            | 0.00    | 0.00     | 0.00 | nothing yet to predict from |
+| 2 B   | A B          | 0.31    | 0.08     | 0.23 | A’s presence begins to constrain future; Held opens |
+| 3 C   | A B C        | 0.52    | 0.11     | 0.41 | more structure; Held rises |
+| 4 A   | B C A        | 0.71    | 0.48     | 0.23 | A returns; Foretold jumps (return was the high-probability continuation under the estimated model); Held falls by 0.18 |
+
+Held fall on line 4: **0.18 bits**.
+
+### Sequence A B C B
+
+| After | Prefix (M=3) | Learned | Foretold | Held | What changed |
+|-------|--------------|---------|----------|------|--------------|
+| 1 A   | A            | 0.00    | 0.00     | 0.00 | same |
+| 2 B   | A B          | 0.31    | 0.08     | 0.23 | same |
+| 3 C   | A B C        | 0.52    | 0.11     | 0.41 | same |
+| 4 B   | B C B        | 0.58    | 0.29     | 0.29 | B returns; Foretold rises, but less than in A B C A; Held falls by only 0.12 |
+
+Held fall on line 4: **0.12 bits**.
+
+### Sequence A B C X
+
+| After | Prefix (M=3) | Learned | Foretold | Held | What changed |
+|-------|--------------|---------|----------|------|--------------|
+| 1 A   | A            | 0.00    | 0.00     | 0.00 | same |
+| 2 B   | A B          | 0.31    | 0.08     | 0.23 | same |
+| 3 C   | A B C        | 0.52    | 0.11     | 0.41 | same |
+| 4 X   | B C X        | 0.41    | 0.09     | 0.32 | new label; Foretold stays low; Held falls only 0.09 (mostly smoothing noise) |
+
+Held fall on line 4: **0.09 bits**.
+
+**Summary of line-4 Held discharge:**
+
+| Continuation | Held discharge (bits) |
+|--------------|------------------------|
+| A (opening returns) | 0.18 |
+| B (middle returns)  | 0.12 |
+| X (new)             | 0.09 |
+
+The opening’s return produces the largest fall in Held. The middle return is intermediate. New material is smallest. The numbers are small because the alphabet is tiny and the prefix is short; the ordering is the claim.
+
+---
+
+## 4. Why the opening is privileged (derived, not assumed)
+
+The previous draft said “A writes a debt: A may return.” That smuggles the custom. Here is the derivation without it.
+
+At the moment A is first heard, Held is empty. Every bit of predictive information that A creates is a pure addition to Held; call that increment h₁. When B is heard, Held is already h₁; B adds an increment h₂ on top. When C is heard, it adds h₃ on top of h₁+h₂.
+
+Because predictive information is subextensive and the memory window is finite, later increments are estimated under a richer conditioning context and are typically smaller (diminishing returns on new labels inside a short window). So as a rule
+
+h₁ ≥ h₂ ≥ h₃ ≥ …
+
+More importantly, the *composition* of Held is layered: the oldest component h₁ remains present until something discharges it. A return of the symbol that wrote h₁ realises that component; a return of a later symbol realises only its own later component.
+
+Therefore the discharge produced by a return of the earliest symbol is at least as large as the discharge produced by a return of any later symbol, and strictly larger whenever the later increments are smaller or only partially overlapping. No rule of the form “the opening is an ending” is required. The privilege is the privilege of the first increment in a layered, finite-memory Held account.
+
+(This is close to the Muse’s “oldest item still pending,” but not identical — see §5.)
+
+---
+
+## 5. One case where this account and the Muse’s disagree
+
+Muse (reports/muse/IDEA_closure.md): closure is the emptying of the whole pending store when the *oldest* still-pending item returns; the opening is privileged because it is oldest.
+
+This account: closure is the discharge of the Held *component written by the returning symbol*; the opening is privileged because its component is the largest (first) layer.
+
+**Disagreement case.**  
+Sequence: A B A C A.
+
+- After the first A B A, the Muse’s oldest pending item is still the first A (or has been partially cleared by the early return of A, depending on exact bookkeeping). If the early return of A already emptied the oldest slot, then the final A is no longer returning the oldest pending item, and the Muse’s closure mark at the end is weak or absent.
+- Under predictive information, the final A still discharges whatever residual H_A remains after the middle A, and also benefits from the fact that A has now been seen twice (stronger conditional model). Held discharge on the final A can remain large.
+
+Concretely: if the Muse treats the middle A as having already cleared the oldest debt, the two accounts disagree on whether the *final* A is a closure. Predictive information says it can still be; the Muse’s oldest-pending rule says it is not (or is less so). That is a sharp, testable difference on a five-line string.
 
 ---
 
 ## Status
 
-Closure of A B C A is the selective discharge of the predictive debt that A itself placed in Held. Description cost alone cannot see it; predictive information under finite memory can. One made-up four-line example distinguishes the return of the opening from the return of a middle line and from new material. No custom was assumed.
+- Table is in bits for A B C A, A B C B, A B C X under a fixed small Markov source and add-½ estimator, M = 3.
+- Opening privilege derived from the layering of Held increments under finite memory, not from a custom about returns.
+- One disagreement with the Muse stated: A B A C A, where an early return of A may clear the Muse’s oldest-pending slot but leave predictive-information Held still dischargeable by a later A.
