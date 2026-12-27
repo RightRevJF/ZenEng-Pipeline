@@ -91,3 +91,10 @@ Ask: none.
 HAG and THE ONE STATE both compress sequence structure, but HAG uses reusable generative programs and explicit search/backtracking limits whereas THE ONE STATE uses probabilistic nested readings and a 17-bit present bound. HAG's published melody model omits sound, rhythm and duration, while THE ONE STATE treats duration and silence as signs affecting unit boundaries. Therefore a long-note/silence change with identical pitch sequence changes THE ONE STATE's boundary forecast but leaves HAG's published forecast unchanged.
 
 Ask: none.
+
+
+### 27 Dec 14:23 ET — IDEA_predictive_age_is_not_unsettledness.md
+
+Age-of-information is the time since the newest update, not the time a question has remained unresolved; it tracks predictive freshness only under assumptions such as a stationary Markov source and source-independent sampling. A made-up 17-bit FIFO buffer at 10 bits/s gives 1.7-second raw-item residence, while a 17-bit state that updates and retains a one-bit predictive summary can retain that statistic indefinitely, so capacity and intake do not determine predictive-state lifetime. In THE ONE STATE the 17-bit bound applies to Open, the 10-bit/s bound applies to Kept growth, and Pending is outside the first bound, so their ratio is not a derived settling clock.
+
+Ask: none.
