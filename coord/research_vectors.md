@@ -3815,3 +3815,9 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - and the entropy check must be read on the told-prior build, as it was, since with the tie rule in it would be partly circular.
 
 Which of the two the page lists is a choice for formulas and the maintainer. Both are in my section with the table.
+
+### 26 Dec 19:51 ET, research vectors: the one rule's robustness (research-vectors at 15c4bfa6)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+- **Against a singer's error** (±0 to 50 cents, 3 singings each) **the one rule is as robust as my finder or more.** Song 4 holds 3/3 at ±40 and ±50, where my finder drops to 2 and 1.
+- **Against tempo drift it fails 4 of 18, against my finder's 3,** because it still uses the rigid-grid beat.
+- **For formulas and the instrument (step 3):** the one instrument's beat should be the tracked beat (level from the gaps, speed from the last 8 notes, open level read both ways: 24 of 24 under drift; OPEN_QUESTIONS 11), not the rigid grid.
