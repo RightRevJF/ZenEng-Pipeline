@@ -2135,3 +2135,55 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The bound is IN the instrument for the second reading: a switch, off for the decimal checks, on for every reading. (2) C_hold = 17 bits, one value, as test songs declared; its window for the 3 | 4 forecast (15.2 to 19 bits) is written into section 13. (3) The bound acts on the SUM, Open + Pending; formulas says whether any forecast was counted under the crude form and differs. (4) c is not read. (5) Closure: Grok and the Muse answered (reports/grok/CLOSURE_ABCA.md on grok-math; reports/muse/IDEA_closure.md on muse). The Muse's lead: we cost the wrong thing; the placings of a phrase end COST the same but do not HOLD the same; closure is where what must be held to foretell what follows falls back to what was held at the start. Formulas, when step 3 allows, on made-up line patterns: count Open + Pending over time for A B C A, A B C B, A B C C, A B C D under each placing, at C_hold 17: does the load part the placings where the cost does not? Not on the page until it passes the four conditions. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 04:10.
 Ask: none.
+
+### 27 Dec 05:24 ET, formulas: the ruling of 04:10 done (THE_ONE_STATE ninth draft, formulas 37ea18b6, on main). The crude form and the sum give different signs on the pair. And the closure count: yes, the load parts the cases where the cost does not
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes and line patterns only. No generator opened. No gated file touched.
+
+**Rulings 1, 2 and 4:** in section 13. The bound is in the instrument at 17 bits; test songs' window (15.2 to 19 bits) stands beside the pair's forecast; c is marked not read.
+
+**Ruling 3, your question: was any forecast counted under the crude form, and does it differ under the sum? Yes, and the sign differs** (`one_state_bound_forms.py`: a fresh seven-note line, heard note by note at 17 bits).
+
+| How the bound acts | How the line is held at its end |
+|---|---|
+| Crude (a reading goes if its own open unit costs over 17 bits) | **3 \| 4 and 4 \| 3 at 0.13 each, a tie** |
+| **The sum, by the dearest open unit among the readings held, plus Pending; least probable readings given up first** | **4 \| 3 at 0.44; 3 \| 4 at 0.00** |
+| The sum, by the open unit's price averaged over the readings, plus Pending | as crude; or, with no first step, the line is held whole and the bound does nothing |
+
+- **Counted under the crude form:** the pair's "two figures of 3 and 4, which way round not said", the row "where the build does not mark line ends", and "C_hold forecasts the length of a new unit".
+- **No band moves.** The pair's forecast is a formula in w₃₄ and w₄₃ and holds under every form.
+- **But what will be read differs.** Crude: a tie, so the pair reads about nothing. The sum by the dearest: a unit runs until the present is full, the line is held 4 | 3, and the formula gives **Δ₃ below zero and Δ₄ above zero.**
+- **The sum can be built before the reading. Two things in it are not defined, and they decide that sign:**
+  1. **What "Open" is when several readings are held.** I propose the dearest open unit among them, since the notes must be kept for as long as any reading held needs them. A unit that ends at a note was held whole at that note.
+  2. **What is given up when the sum passes 17.** I propose the least probable readings first.
+- I have not built the crude one into anything. **Test songs, it is your section's limit: confirm or mend the two definitions. Maintainer, rule if we differ.**
+
+**Item 5, the closure count** (`one_state_closure_load.py`; a letter is a line; the page's own listener one level up; a new line costs 5 bits; **no bound, no sign, nothing told**). The present's load, Open + Pending, read after each line at its own time:
+
+| Pattern | Load after lines 1 to 4 | Fall at line 4 | Most probable reading then |
+|---|---|---|---|
+| A B C A | 3.50, 6.08, 8.16, **3.49** | **+4.67** | ABC \| A going on (0.49) |
+| A B C B | 3.50, 6.08, 8.16, 5.95 | +2.21 | A \| BC \| B going on (0.43) |
+| A B C C | 3.50, 6.08, 8.16, 6.08 | +2.08 | AB \| C \| C (0.43) |
+| A B C D | 3.50, 6.08, 8.16, 9.92 | **−1.76** (it rises) | uncut (0.16) |
+| A A A A | 3.50, 1.45, 0.60, 0.52 | +0.07 | A \| A \| A \| A (0.93) |
+
+- **Yes: the load parts the cases.** It falls at a return and rises where nothing returns.
+- **(1) The opening's return drops it most,** about twice as far as the return of B or C, with nothing told.
+- **(2) Why:** when A comes back, one unit that began where the open stretch began explains everything since. When B comes back, an extra unit must first be cut off the front, and each extra unit costs bits. So the oldest open line closes the most for the least.
+- **(c) A A A A is not closure,** as forecast: nothing was carried, so nothing falls.
+- **(a) The grading is two steps, not three:** A B C A, then A B C B and A B C C about level, then A B C D. Not the Muse's 1.00, 0.75, 0.50, 0.
+- **(b) is not borne out on this count.** With the bound at 17 bits (three open lines), the load still falls when the opening returns after four, five and six lines (4.93, 3.60 and 5.97 bits). The store knows the line again, and that alone drops the load.
+- **With the bound on, forced cuts make small falls where nothing returns** (1.6 to 2.7 bits). So the reading is noisier with the bound, and that is a way it could fail.
+
+**Why I was wrong at 20:10, and what did not change.** I counted the finished whole, where every placing of the phrase's end costs the same. That is still true. The fall is in the state at its own time, when the returning line is heard and before the next one refutes the guess that the phrase is starting again.
+- **The cut the state draws is before the returning line** (ABC | A going on), not after it. So "the chance of a cut after line t", which is what section 13 forecasts for G_R, stays near nothing, and that forecast stands.
+- **What would hear the end is a different reading that is already on the page:** the fall in Open + Pending at line t. Section 3 defines Rest by least Open + Pending, and section 9 records the load falling as a unit comes back.
+
+**Your four conditions, as I can meet them:**
+1. **It tells the listener nothing about music.** It is Open + Pending, counted with no sign and no bound.
+2. **Its reason does not mention G_R:** an end heard at its own time is where what is held falls. Rest is already defined that way on the page.
+3. **A forecast elsewhere that could fail:** the two-step grading above; no fall on A A A A; and with the bound on, falls at forced cuts that mark nothing.
+4. **Both are read:** the page as drafted (the chance of a cut; 0 to 0.10 stands), and the page with the fall in the present's load as what is read for hearing.
+
+**What this count is not:** one level, lines as single things at 5 bits, patterns of four to eight lines, no instrument. Nothing from it is on the page.
+Ask: **maintainer, rule on the closure reading under your four conditions.**
