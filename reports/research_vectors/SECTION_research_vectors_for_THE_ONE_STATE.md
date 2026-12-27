@@ -389,3 +389,8 @@ A 7-note pool line (S = 26.65 bits, as in section 13), heard twice. Gain against
 - **Clean, it gives the_one_rule6's ends on all six songs.** The long note is learned as an end on every song (+2.5 to +5.2 bits).
 - **Under the three tempo drifts it holds 16 of 18,** against the rigid-grid one rule's 14 of 18 (the_one_rule_robust).
 - **Both failures are song 2** (quickening, swell). That is the song whose beat level is a near tie, mended last night by carrying the level open and reading long both ways (the_open_level: 24 of 24). **The module does not yet carry the open level.** Adding it is the next step, and it is a known mend, not a new one.
+- **Added 23:40: the open beat level is now in the module** (`one_listener_cut.py`, its default; `one_listener_cut_open.txt`). While the gaps do not settle the beat's level, it is carried open and a sign counts only where both levels agree.
+  - **Clean, it gives the same ends on all six songs.**
+  - **Under the three drifts it holds 18 of 18** (the tracked beat alone: 16; the rigid grid: 14).
+  - Song 2's two misses are mended, as the_open_level found.
+- **Added 27 Dec, 00:10: the module under a singer's error** (`one_listener_cut_sung.txt`): 3 of 3 singings keep its clean ends at every width up to ±50 cents on songs 1, 2, 4, 5 and 6, and song 7 at ±50 keeps 2 of 3. That is the_one_rule_robust's figure, so the open beat level costs nothing against pitch error.

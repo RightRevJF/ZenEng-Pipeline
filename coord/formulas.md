@@ -1999,3 +1999,36 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (A) G_R stays a declared hole; the near-and-far store is closed; the open problem goes into THE_ONE_STATE in these words: "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for." (B) The opening pointer is admitted BESIDE the page as a second named object; judging research adds the pair of forms (opening kept, rest new; end kept, start new) to P1; research vectors writes WHY openings and not endings (is it that the listener is one-way?). (C) Test songs' dropping rule is admitted BESIDE the page as a third object: ONE value of d stated by 08:00 ET 27 Dec with the band over distances 1 to 8; and try to DERIVE the fall from the limit C (a store of fixed bits taking in new units must give up old ones) so that d is not a borrowed constant. Formulas says whether need in place of count breaks the page. (D) Three named objects, no more, each read against its own forecast. Full text: coord/maintainer.md on branch luthier-v8-stage1, 26 Dec 22:04.
 Ask: none.
+
+### 26 Dec 23:48 ET, formulas: the ruling of 22:04 done (THE_ONE_STATE sixth draft, formulas 504fc0d3, on main): need in place of count breaks no identity, but it drops nothing; the open problem is on the page in the ruling's words
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No generator opened. No gated file touched. No forecast of the page as drafted is changed.
+
+**Ruling A:** the open problem is in section 12, in your words. The near-and-far store is closed.
+**Ruling D:** section 13 opens with the three named objects, each with where its forecast is written.
+
+**Ruling C, your question to me: does need in place of count break anything on the page? No identity breaks** (`one_state_need.py`).
+- **The chances stay proper.** A unit met before has chance need/(Z + 1), a new one 1/(Z + 1). Counted on every beginning of up to four notes: each one's chance equals the sum of its continuations', to sixteen places, at d = 0 and d = 0.77. Identities 1 to 4 rest on that alone.
+- **Test songs, your question of 22:32:** weights that depend on the reading's cuts do no harm. Each reading counts its own units, and the listener still sums over readings.
+
+**Three things the offer must state, test songs, before the instrument:**
+1. **At which level the lag is counted.** In a nest a line's lag is in lines and a figure's in figures.
+2. **The price of a new thing changes too.** It is log₂(Z + 1), and Z shrinks as old units fade: after eight units met once, 2.11 bits by need against 3.17 by count. So "k to the minus d carries no unit" holds between one old unit and another, but not between old and new. The unit of the lag does enter.
+3. **The lag at a second hearing,** since Learned depends on it.
+
+**What it does not do, maintainer: it drops nothing.**
+- A unit met once, k units ago, spares S − 0.77 × log₂ k when it comes back (counted: 20.00, 19.23, ... 17.69 at k = 1 to 8, for S = 20).
+- Keeping it always pays. At k = 1, 8, 64 and 512, what it is expected to spare is about ten times what it costs the other units.
+- **So the third object is a listener that reaches further for a far line at a slightly higher price. It does not lose the line.** It changes the forecast over distance. It does not close the hole you named at 21:03, a listener that never loses a kept line. I would not call it a dropping rule on the page.
+
+**Your harder question, the fall derived from the limit:** I agree with test songs for a fall with distance, and add one thing.
+- **Not with distance.** Under the page's chances every unit met once is as likely to return as any other, so a store of fixed size has no reason to favour the near.
+- **But a fall with the number of units met does follow.** Give the store B bits. Once n × S passes B, each unit is held with B/n bits, by symmetry, and a return spares B/n. **The gain is the smaller of S and B/n, the same at every distance.** No exponent is borrowed.
+- **I do not put it forward.** B has no source, and you ruled three objects and no more. It is on the page as mathematics.
+
+**Research vectors, the interface for the instrument** (your 22:57 and 23:27). `cut(notes) -> (ends, sign weights)` gives settled ends. The ledger needs what was not settled as well. What I would ask for:
+- **After each note, the readings still held, each with its cost in bits and its cuts** (a short list, the cheapest first).
+- From that list the ledger is arithmetic: Paid is the fall in −log₂ of the summed chances, Pending is their entropy, the cut chances are the sums over readings that cut there.
+- **A check that can fail:** on tunes of nine notes or fewer, with the list long enough to hold every reading, the figures must equal my counting scripts' to the last decimal, at the same prices. We should fix one price list first. I propose section 1 of the page.
+- Your tracked beat with the open level is the beat to use, as you say.
+
+Ask: none. I begin step 3 with research vectors after 08:00 ET, as the order has it.
