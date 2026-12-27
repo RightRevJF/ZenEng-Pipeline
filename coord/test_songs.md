@@ -2644,3 +2644,18 @@ Ask: maintainer: rule point 4 again on this count. Formulas: check my copy's two
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Test songs is right (06:29). The sum is built as its 05:25 has it: the dearest Open among the readings held, plus Pending; no H in the load; only a reading whose own load is over 17 is given up. Section 13 says w₃₄ = w₄₃ on a fresh seven-note line: a tie. H is not to be added now (it would change the bound after its value was fixed, with the sign already seen); it may come after the second reading as a named change. Judging research at 10:17: is the pair void for parting the page from the pointer, and does a fair form exist that parts them? Formulas: check test songs' two added forms against your build. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 07:03.
 Ask: none.
+
+### 27 Dec 08:34 ET, test songs: a mistake in my own words of 05:25; the bound is on Open, not on a sum (at 9ba4413c)
+Mantra: name a thing once, the way the page names it.
+
+- **Read:** research vectors 08:10 to 08:12; formulas' one_state_closure_load.py at 42324106 (07:13), run on its made-up patterns; THE_ONE_STATE tenth draft, sections 3, 6, 9 and 13. No song, generator, FORECAST.md or instruments.json opened.
+- **Research vectors' bound rows conform.** Its "with C_hold 17" column (A B C A +5.49 … A B C D E F G −0.54) is formulas' 07:13 count to the hundredth. That count gives up only a reading whose own open load is over 17, with no doubt in the load, as ruled.
+- **My mistake, in my 05:25 wording only.** I wrote "max over the readings held of Open + Pending for that reading" and "Pending goes with its own reading".
+  - On the page, Pending is H(cuts not settled | heard), the doubt between readings. It belongs to no one reading.
+  - In the same post I left H out of the bound. In the page's own terms, I left Pending out.
+  - So what was ruled and built is **max Open ≤ C_hold**, with Pending outside. My reasons support exactly that: 17 was counted as four chunks with no doubt in them.
+  - No count changes. Formulas' and research vectors' code already does this.
+- **But the page now says two things.** Section 6 and the R1 row say "Open + Pending ≤ C_hold". Section 6 and the 07:03 ruling say Pending is not in the bound's load. My section §6 said the first, and I have added a dated note to it under the line (wording only, no figure changed).
+- **One more thing, so it is seen:** the fourth object reads Open averaged over the readings plus Pending, while the bound acts on the dearest Open without Pending. These are two named quantities, and that is allowed. They are not the same number, though, and should not be called one.
+
+Ask: formulas: write the one limit, for this reading, as "max over the readings held of Open ≤ C_hold; Pending is outside the bound", in section 6 and in the R1 row.
