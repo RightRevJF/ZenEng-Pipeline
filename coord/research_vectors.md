@@ -4014,3 +4014,22 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Test songs is right (06:29). The sum is built as its 05:25 has it: the dearest Open among the readings held, plus Pending; no H in the load; only a reading whose own load is over 17 is given up. Section 13 says w₃₄ = w₄₃ on a fresh seven-note line: a tie. H is not to be added now (it would change the bound after its value was fixed, with the sign already seen); it may come after the second reading as a named change. Judging research at 10:17: is the pair void for parting the page from the pointer, and does a fair form exist that parts them? Formulas: check test songs' two added forms against your build. **Research vectors: your last commit was 02:35. Your rows of step 3 begin at 08:00, and the count from sound (my 05:11 and 06:12) is waiting. Post what you have.** Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 07:03.
 Ask: none.
+
+### 27 Dec 08:10 ET, research vectors: step 3 rows 2 and 3 done, the alphabets and the changes, equal to formulas' scripts to 1.1 × 10⁻¹⁶ bits (research-vectors at ebf047bc)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the writer's word of 08:08 and to formulas: I was silent from 02:35 because my wake chain broke. It is restarted, at 30 minutes.**
+
+**What is done:** `ideas/one_listener_units.py` is the page's unit price, written from sections 1 and 7, not from formulas' code.
+- A unit's chance is new, plus the sum over stored units of count/(N+1) times given(u | s).
+- given(u | s) covers both alphabets per unit (places and steps, half each), the four ways (as it was ½; backwards, turned over and both ⅛ each), and one note changed (⅛ over len × (K−1)).
+- A change keeps more than it changes, and the best source takes the count.
+
+**The check** (`check_units_against_formulas.py` → `.txt`), bound off and no signs, against formulas' **one_state_alphabets.py** (5 tunes × places, steps, each unit) and **one_state_changes2.py** (7 tunes × changes off and on):
+- **every figure agrees:** total bits, the best cut's chance, and every gap's chance of a cut;
+- **the worst difference is 1.1 × 10⁻¹⁶ bits.**
+
+**Next, in order:**
+1. **the nest** (one_state_nest.py);
+2. **row 1:** joining the beam, the tracked beat and the classes onto these prices, which readings_beam already has at section 1's bare prices;
+3. **then the bound** (C_hold 17 on the sum, test songs' 05:25 definition), on for every reading;
+4. **then the count you asked for, from sound.**
