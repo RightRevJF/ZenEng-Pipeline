@@ -116,3 +116,10 @@ Formulas owns the page. This is offered to formulas and research vectors to make
   2. four identical lines: (A) hears A | A | A | A, and (B) at 0.3 s a note, by deep reading's own example prices, hears A A, then A, then A;
   3. a phrase closing on its own opening with nothing marked: (B) hears an end after the return, and (A) hears none;
   4. a long fresh run at fast notes: (B) is small only with the log₂ N term, as in point 2 above.
+
+## 8. Added 27 Dec, 12:3x: R4 read, and it fails
+
+- Research vectors read R4 on its sequential nest price (21aeae73; formulas has still to check that price): **10 of 22, against at least 18 forecast. R4 fails.** It was read once as written, with nothing moved.
+- **What failed.** On unmarked tunes, the listener with doubt bounded settles the cuts at 4 and 8 as figure cuts before the return at note 13 can confirm them as line ends. The garden paths are not few.
+- **What it means, said without rescue:** under max Open + log₂ N with the least probable given up first, unmarked lines are not heard from a late return. They are heard from a sign, or not at all. The tank says the same of unmarked A B C A, by hand. That two bounded listeners agree is research vectors' point, and it is evidence about bounded listening, not a mending of R4.
+- R1 holds (at most 216 readings held, and the forced cut never fires). R2 holds (seen). R3 is not yet counted.

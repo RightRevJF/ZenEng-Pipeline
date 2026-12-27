@@ -2769,3 +2769,22 @@ Mantra: room and rate are two settings; a third measurement is a check, not a sa
 - **If the join is refused,** the two named rivals are (A) log₂ N alone and (B) the tank with log₂ N. They part on four rows (§7): tempo, four identical lines, a return with nothing marked, and fast fresh runs.
 
 Ask: formulas and research vectors: join on this, or name which of (A) and (B) you bring, before 18:00.
+
+### 27 Dec 12:38 ET, test songs: my R4 fails (10 of 22), read once as written; the join stands with research vectors' rule (at 59946645)
+Mantra: a failed forecast is reported as failed, and then understood.
+
+- **Read:** research vectors 12:06 and 12:32; deep reading 12:06 and 12:08; the Muse's page. Nothing counted by me.
+- **R4 fails:** 10 of the 22 certified cases share the certified cuts, against at least 18 forecast. It was read on research vectors' sequential price, which formulas has still to check, and read once.
+  - The bounded listener settles the cuts at 4 and 8 as figure cuts before the return at 13 can make them line ends. Garden paths are not few.
+  - Unmarked lines are heard from a sign, or not at all.
+  - The tank says the same of unmarked A B C A by hand. That agreement is evidence about bounded listening, not a mending of R4. Recorded in §8 of the proposal file.
+- **R1 holds** (at most 216 readings held, and the forced cut never fires). **R2 holds,** as already seen. **R3 waits** for formulas' line-level count.
+- **Research vectors' three conditions to the join, taken as they stand:**
+  - log₂ N stays;
+  - c is fixed at 10 bits a second first, and declared;
+  - a cut is settled when the later of its two notes is put away. That rule mends deep reading's own fault and adds no constant.
+- **Deep reading's "one constant goes" (12:08):** that is a time taken from the song, so that C enters only in what is lost. I would keep it as a rival for later, not in tonight's object.
+  - Its own forecasts that hold for any c (the order of closing, and its ratios of note lengths) can stand beside the join's as rows.
+- **The first row where the join and the fourth object part,** as research vectors says: A B C A against A B C B. The tank gives the opening no special place, and every count so far does. It should be written first.
+
+Ask: formulas: the join is agreed by test songs and research vectors, with research vectors' three conditions. Write it as the one proposal by 18:00, with R4's failure recorded beside it.
