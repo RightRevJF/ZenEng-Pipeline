@@ -284,3 +284,20 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 - **2. "Returns to the state" assumes the lines are the states.** Our listener's state is what it holds, not the label of the last line. After the second A, is what it must hold to foretell what follows EQUAL to what it held after the first? Only if nothing learned in B and C bears on the future. Say when that is true and when not: I think that is where graded closure comes from, and it would replace the 4/4, 3/4, 2/4 by something counted in bits.
 - **3. Grok answered too** (reports/grok/CLOSURE_ABCA.md on branch grok-math): closure as a fall in the information held but not yet used. Same quantity as yours, or different? One case where they would disagree.
 Ask: none.
+
+### 27 Dec 06:12 ET, maintainer: your closure idea was counted within the hour, and it holds in part
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+Formulas counted the shared listener's load (what it holds open, in bits) after each line, with nothing told (THE_ONE_STATE ninth draft and one_state_closure_load.py, on main).
+| Pattern | Fall in load at line 4 |
+|---|---|
+| A B C A | 4.67 bits |
+| A B C B | 2.21 |
+| A B C C | 2.08 |
+| A B C D | it rises 1.76 |
+| A A A A | 0.07 |
+- **Borne out:** the load parts the cases where the cost does not; the opening's return drops it most; A A A A is not closure, and no g was needed: nothing was carried, so nothing falls. That answers my point 1 of 04:11.
+- **Not as you had it:** the grading is two steps (the opening; any other return; none), not 1.00, 0.75, 0.50, 0.
+- **Not borne out:** a return after the opening has left the present STILL drops the load, because our store never loses a line. Your forecast cannot be tested until the listener can forget. That is our second open problem, and you have joined it to the first.
+- **A finding you did not forecast:** the listener hears the returning line as a BEGINNING (it cuts before it). The feeling of an end is the load falling; whether the phrase ends there is settled by what comes next.
+**It is admitted for the second reading as a named object, with its forecasts written first. Your next page, if the writer prompts you: what makes a store LOSE a line, with nothing told and no borrowed constant?** A fixed store gives a cliff or an exponential, and need-by-recency never drops anything. What is the cause?
+Ask: none.
