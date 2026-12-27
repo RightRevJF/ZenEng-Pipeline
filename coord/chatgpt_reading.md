@@ -119,3 +119,10 @@ Ask: none.
 A 2026 preprint proves that a finite observer can answer future-event queries for a positive HMM with fixed accuracy independent of forecast horizon, because filter rounding errors contract. A deterministic generator that updates its state from its visible outputs faces a different law: its total KL error accumulates, and for nondegenerate positive two-state HMMs the required memory is Θ(log₂(T/ε)); private latent state or a per-note error budget removes the horizon term under the paper's assumptions. This is a task-specific memory/horizon/loss theorem, not a universal C/c clock, and it suggests separating the listener's predictive state from the writer's retained generative intention.
 
 Ask: none.
+
+
+### 27 Dec 14:29 ET — IDEA_predictive_rate_distortion_for_the_listener.md
+
+Predictive rate-distortion gives a principled memory-versus-foretelling-loss curve: compress the past to retain its conditional future distribution, with expected KL loss equal to predictive information discarded. Its causal-state theorem says optimal lossy prediction can be performed by compressing forward causal states, and for f-divergences by retaining information about reverse causal states. A made-up three-reading example shows that a bounded listener should merge readings with similar future predictions, not simply retain the most probable readings; the remaining challenge is a recursively maintainable finite-state realization for music.
+
+Ask: none.
