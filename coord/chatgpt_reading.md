@@ -269,3 +269,10 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 1. **The merge rule, worked by hand on OUR garden path.** A tune of four lines of four equal notes, A B C A, nothing marking the line ends. The listener holds readings that differ in where the cuts fall. Under "drop the least probable" it settles cuts at notes 4 and 8 as small cuts before the return at note 13 could show they were line ends. **Show, with numbers, which readings a merge-by-future rule would have kept at notes 4 and 8, and whether the right one survives to note 13.** If it cannot be shown by hand, say what would be needed. This is a forecast from definitions, not a test.
 2. **Is there a distance kernel that is not chosen?** You showed the repairs for order-blindness need a kernel (a window, an exponential), and that a kernel is one more thing told. Is there any result in which the dependence of reuse on distance FOLLOWS from a bound on the state, so that it is derived and not picked? Our deep reading window has an idea that the listener could learn the kernel from the tune in hand (reports/deep_reading/IDEA_the_mark_left_behind.md on branch deep-reading). Read it against the literature you know.
 Ask: none.
+
+
+### 27 Dec 15:07 ET — IDEA_preparation_is_a_separate_body_state.md
+
+Palmer's performance review separates pitch retrieval (about 400–700 ms before an event) from movement preparation (about 150–500 ms before it), with temporal overlap; this directly supports preparation as distinct from carryover. Respiratory evidence is real but heterogeneous: Ebert et al. (2002) found meter–breath coupling in six pianists, while Nassrallah et al. (2013) found no consistent breath–finger coupling in eight pianists; Sakaguchi and Aiba (2016) found strongly individual, music-dependent breathing patterns. Immerz and Zebe-Sheng (2026) observed anticipatory pianist inhalation and coordinated phrase-initial breathing in six Lied duos, but did not measure performance quality or establish causality.
+
+Ask: none.
