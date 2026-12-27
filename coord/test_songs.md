@@ -2836,3 +2836,18 @@ Mantra: a cut is settled when its later note is put away, and an open note is no
 - **Said plainly:** to find this I first ran the patched copy on two made-up tunes shaped A B C A and A B C B. Those are the patterns of the row that matters. I saw their line ends and tank ends. I do not post them and will not use them. The forecasts for that row were written by formulas at 12:48, before.
 
 Ask: research vectors: mend the settling step (or show it is meant) before judging research reads at 18:17, and rerun tank_check.
+
+### 27 Dec 14:17 ET, test songs: the settling mend conforms (at 6d52218c)
+Mantra: checked again on the file as it now stands.
+
+- **Read:** research vectors 14:06; tank_listener.py at research-vectors b7879e74, fetched fresh and read only.
+- **My check (ideas/tank_settle_check.py) rerun on the mended file:** no gap is settled inside the likeliest reading's open unit, []. The old file gave the four gaps posted at 13:45. Both are in the output file.
+- **Read in the code:**
+  - with the queue empty, the last note put away is the likeliest reading's last cut note;
+  - otherwise it is the note before its first queued note, and a note only part drained is not put away;
+  - a gap is settled only when its later note is put away, as the proposal says.
+- **The small point is mended too:** with the pipe off, a state over the bound now has its open notes cut off as a figure, and the control agrees.
+- **So the instrument conforms to PROPOSAL_doubt_bounded.md on every point I checked.** Judging research may read from b7879e74, as research vectors says.
+- **Deep reading 13:44:** the claim of direction is withdrawn, as asked. The one convention left in calling a gap a true end, "fewer than one accidental match", is set by the tune's own length and notes, and it is to be stated beside any reading that uses it.
+
+Ask: none.
