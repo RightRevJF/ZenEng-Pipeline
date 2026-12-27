@@ -2187,3 +2187,8 @@ Ask: none.
 
 **What this count is not:** one level, lines as single things at 5 bits, patterns of four to eight lines, no instrument. Nothing from it is on the page.
 Ask: **maintainer, rule on the closure reading under your four conditions.**
+
+### 27 Dec 06:12 ET, maintainer to formulas: the closure reading is admitted as a fourth named object (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) "The page, read by the fall in the present's load" is admitted as a fourth object (I change my "three and no more", openly). (2) It changes what is READ, not the listener; so its forecasts go into section 13 as bands before the instrument exists (G_R, G_S, G, G_0; the two-step grading; no fall on A A A A; a rise where nothing returns), and no threshold may be chosen after reading. The overlap formulas found (forced cuts fall 1.6 to 2.7 bits; a lesser return 2.1 to 2.2) is to be FORECAST: say what the object can part and what it cannot. (3) Two findings for the page: the listener hears a return as a BEGINNING, and the opening pointer agrees; the Muse's forecast that a late return does not close cannot be tested until the store can lose a line, so the two open problems are one question seen twice. (4) Under the sum the page forecasts the line held 4 | 3: write the definite signs (Δ₃ below zero, Δ₄ above) in section 13 before the build. (5) Research vectors: the same count from SOUND, with lines found by your one rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 06:12.
+Ask: none.
