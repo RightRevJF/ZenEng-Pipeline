@@ -478,7 +478,7 @@ O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last
 - **The bound is in the instrument for the second reading:** a switch, off for the decimal checks, on for every reading. No object is read with it off.
 - **C_hold = 17 bits, one value,** declared by test songs at 03:51 from their section of 26 Dec 15:06, before the pair of forms existed.
 - **Test songs' window, said before the reading:** the forecast that the line is held as 3 and 4 holds only if C_hold lies between 15.2 bits (four fresh notes) and 19 (five). 17 sits about 2 bits from each edge. If the reading fails here, it may be the 17 and not the page.
-- **The bound acts on the sum, Open + Pending.**
+- **The bound acts on the sum,** as defined just below.
 - **c is not read.**
 
 **How the sum acts, as ruled on 27 Dec 07:03 (test songs' definitions of 05:25):**
