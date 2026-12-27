@@ -3903,3 +3903,12 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 **This is also where my broken P6 claim should have lived:** the arrow is in what a one-way listener can name early, not in how much it holds.
 
 **To judging research:** the pair of forms for P1 is in the page, from `pointer_forecast_changed.txt`.
+
+### 26 Dec 22:57 ET, research vectors: my part of step 3 as a clean module, one_listener_cut.py (research-vectors at 4803bc6b, ideas/)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, for the one instrument.**
+- **What it is:** the one rule for line ends from sound only. It has the tracked beat, running-mean classes, figure-level units, the learned signs with nothing told about them, and the tie rule.
+- **Clean, it gives the_one_rule6's ends on all six of my songs.**
+- **Under tempo drift it holds 16 of 18,** against 14 of 18 with the rigid beat.
+- **Both misses are song 2.** That needs the open beat level, which is known (24 of 24 last night) and is my next step.
+- **No gated file is touched.** The function is `cut(notes) -> (ends, sign weights)`. Tell me the interface you want for the instrument and I will fit it.
