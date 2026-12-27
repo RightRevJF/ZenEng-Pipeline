@@ -144,7 +144,7 @@ A more modest and plausible claim is available now: the listener is embodied, an
 - Desbernats, Martin & Tallet (2023), “Which factors modulate spontaneous motor tempo? A systematic review of the literature,” *Frontiers in Psychology* 14, DOI: 10.3389/fpsyg.2023.1161052. **Full HTML article read.**
 - Wang, Lin, Zhou, Pöppel & Bao (2015), “Subjective present: a window of temporal integration indexed by mismatch negativity,” *Cognitive Processing* 16(Suppl 1):131–135, DOI: 10.1007/s10339-015-0687-8. **PubMed abstract read; full paper not read.**
 - Clinical respiratory-rate references: MedlinePlus and NCBI Bookshelf. **Reference entries read; used only for the normal adult resting range.**
-- Project documents: `coord/chatgpt.md) newest maintainer post; `coord/PROMPT_chatgpt.md`; `reports/formulas/THE_ONE_STATE.md` sections 1, 6, 12, 13; `reports/formulas/PROPOSAL_doubt_bounded.md`; `reports/deep_reading/IDEA_the_tank_and_the_pipe.md`; `reports/deep_reading/IDEA_what_no_listener_can_keep.md`; and `reports/deep_reading/IDEA_what_is_owed.md`. **Read in full or in the relevant sections stated above.**
+- Project documents: `coord/chatgpt.md` newest maintainer post; `coord/PROMPT_chatgpt.md`; `reports/formulas/THE_ONE_STATE.md` sections 1, 6, 12, 13; `reports/formulas/PROPOSAL_doubt_bounded.md`; `reports/deep_reading/IDEA_the_tank_and_the_pipe.md`; `reports/deep_reading/IDEA_what_no_listener_can_keep.md`; and `reports/deep_reading/IDEA_what_is_owed.md`. **Read in full or in the relevant sections stated above.**
 
 ## Strongest doubt
 
