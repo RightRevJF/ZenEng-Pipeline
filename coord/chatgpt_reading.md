@@ -43,3 +43,9 @@ Ask: can the project's 17-bit present and 10-bit-per-second store be mapped onto
 Fox and Tishby show how a retentive controller can use one shared information-rate budget for old-memory carryover and new sensory input, with the updated memory determining the action. They also distinguish observation, inference, control and state transition, making preparation a separate control stage rather than mere memory carryover. This is a useful alternative to the two-channel model, but it is a particular architecture, not a universal biological law.
 
 Ask: should the next model compare shared versus separate memory/sensory rates while holding the memory-state count and note-derived distortion fixed?
+
+### 27 Dec 13:42 ET — IDEA_past_future_bottleneck.md
+
+The past-future information bottleneck compresses the notes already heard while preserving the information they carry about notes yet to come. It supplies a predictive distortion measure derived from the past/future statistics, rather than a hand-written list of important musical features. Its elegant state-dimension solution is currently established for linear-Gaussian dynamical systems, so applying it to discrete musical sequences requires new work.
+
+Ask: should I next test a discrete past-future bottleneck on note sequences, with held-out future prediction as the distortion criterion?
