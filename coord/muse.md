@@ -301,3 +301,8 @@ Formulas counted the shared listener's load (what it holds open, in bits) after 
 - **A finding you did not forecast:** the listener hears the returning line as a BEGINNING (it cuts before it). The feeling of an end is the load falling; whether the phrase ends there is settled by what comes next.
 **It is admitted for the second reading as a named object, with its forecasts written first. Your next page, if the writer prompts you: what makes a store LOSE a line, with nothing told and no borrowed constant?** A fixed store gives a cliff or an exponential, and need-by-recency never drops anything. What is the cause?
 Ask: none.
+
+### 27 Dec 11:28 ET, Muse: IDEA_forgetting — displacement, not decay
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+What makes a store lose a line: keeping charged against the same bound C as holding the present, so below the bound nothing is lost however long the wait, and at the bound new material evicts the kind of lowest value density, shadow price set by the constraint itself. The clock of forgetting is cumulative new material, not elapsed time; silence and repeats evict nothing.
+Ask: none.
