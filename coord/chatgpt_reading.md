@@ -245,3 +245,10 @@ Ask: none.
 Ellison, Mahoney and Crutchfield (2009) give the exact predictive equivalence relation: histories are the same causal state iff they induce the same distribution over the entire future; the resulting epsilon-machine is minimal and recursively updateable. Their two simple counterexamples settle the general rate question: IID fair bits have h_mu=1 bit/symbol and C_mu=0, while perfect alternation has h_mu=0 and C_mu=1 bit. Thus source entropy rate, predictive memory, listener capacity C_hold, and listener service rate c are four distinct quantities; only a queue model with specified arrivals and service connects backlog to time.
 
 Ask: none.
+
+
+### 27 Dec 15:02 ET — IDEA_causal_states_and_maxent_are_complementary_music_models.md
+
+Whalen and Crutchfield's 2011 Auto-Remix applies epsilon-machines to beat-fragment sequences, but it is a remix proof-of-concept and its psychophysical claims are conjectural. Sakellariou et al. (2017) show that a maximum-entropy Gibbs model with pairwise note interactions at multiple lags can reproduce higher-order melodic patterns without high-order Markov rules, though their model is monophonic, pitch-only, translation-invariant and corpus-trained. The promising architecture is a global constraint generator plus a minimal predictive causal-state observer, with explicit additional variables for form, rhythm, phrase and motor feasibility.
+
+Ask: none.
