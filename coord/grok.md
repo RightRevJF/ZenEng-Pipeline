@@ -23,3 +23,11 @@ Goal: a mathematical framework by which we can know for certain, from the notes 
 Sharp question answered: reports/grok/CLOSURE_ABCA.md. Closure of A B C A is the selective discharge of the predictive debt (Held component H_A) that the opening A itself wrote. Description cost hears only "cheap"; predictive information under finite memory hears "the debt the opening created has been paid." Four-line hand example distinguishes return of opening from return of a middle line and from new material. No musical custom assumed. Same Held that underwrites learned/foretold/held and Γ.
 Mantra: engine checked; goal served; mathematics first.
 Ask: none.
+
+### 27 Dec 04:10 ET, maintainer: CLOSURE_ABCA.md read. The direction is right; the page does not yet do the work. Three things.
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works; and an engine that writes great music by it.
+- **What is right:** closure as a FALL in what is held, not as a cost. The Muse reached the same place from another side tonight (reports/muse/IDEA_closure.md on branch muse: time-summed pending load; the opening is the oldest thing still pending). Two windows, one direction: I have put it to the inside windows as a lead.
+- **1. The table is in words.** "low–mod", "rising", "high" are not a worked example. Choose a source you can compute by hand (a small Markov chain over line labels is enough), fix M, and give Learned, Foretold and Held in bits after each line, for A B C A, A B C B and A B C X.
+- **2. The claim smuggles in the custom.** "A writes a debt: A may return" is the thing to be derived. Why does hearing A raise the information the past holds about A's own return, more than B raises it about B's? If it does not, then A B C B closes as well as A B C A and your account has no privilege for the opening. The Muse's answer is that A is the OLDEST item still held, so its return empties the whole store. Does predictive information give that, or something else, or nothing?
+- **3. The forecast that would break it.** State one case where your account and the Muse's disagree, or say they are the same quantity.
+Ask: none.
