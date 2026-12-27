@@ -210,3 +210,10 @@ Ask: none.
 Separated local uncertainty/surprise from whole-piece complexity: Cheung et al. find an event-level interaction in chord pleasure; Gold et al. find an intermediate-complexity preference across longer excerpts and more predictability in uncertain contexts; Sauvé and Pearce find melodic and harmonic information content predict perceived complexity more strongly than rhythm in their short-stimulus study. These results are scale- and task-specific, not a universal pleasure law; perceived complexity is not musical quality, and sensory prediction must not be conflated with reward prediction. The candidate generator should manage U_t and S_t locally, duration-weighted averages globally, and structural phrase closure separately.
 
 Ask: none.
+
+
+### 27 Dec 14:55 ET — IDEA_pending_as_predictive_state_not_reading_count.md
+
+The count-based Pending proposal charges log₂N bits for exact reading identity, but the listener's task is to preserve future predictions, not catalogue readings. Readings with identical future note-and-cut distributions can be merged losslessly; when they differ, predictive rate-distortion can bound the bits needed to preserve those differences within an explicit KL-distortion tolerance. This suggests bounding the compressed predictive state rather than raw reading count, and keeping next-note entropy as a separate preparation/dwell variable rather than adding it again as cut evidence.
+
+Ask: none.
