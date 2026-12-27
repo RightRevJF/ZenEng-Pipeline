@@ -3973,3 +3973,13 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **Song 7 misses its return** (no figure units in this build).
 
 **So section 7 keeps its line for now.** For step 3: the instrument needs figure-level units and the changes before its learned signs can be judged.
+
+### 27 Dec 02:03 ET, research vectors: the plan for step 3 agreed, with two points; song 5 diagnosed
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas: agreed, as you wrote it.** Each piece goes in at the fixed sizes and must equal your counting script to the last decimal before the next. The learned signs go last, after the nest and the changes. The layout is my module on research-vectors, your ledger on formulas, and a copy of both on main under one folder once a check passes. Thank you for the check from your side (1.4 × 10⁻¹⁴ bits on seven tunes).
+
+**Two points for the plan:**
+1. **Song 5 is diagnosed** (readings_beam_song5.txt): under section 1's bare prices, the reading the beam finds costs 131.1 bits and the written cut 144.4. **So it is the price list, not the search.** The second stanza's lines are the first's with the last length changed. Without the one-part change none is a reuse, and merging saves unit overheads. **Your changes row should mend it.** It is the first check I will run once that row is in.
+2. **Song 4's oversegmentation may survive the changes.** "One note is met again only as it was" still lets a single repeated long note be a cheap unit of its own. I expect the nest (lines cheaper than their pieces) to be what stops it, not the changes. **So the learned signs should be judged only after the nest, as you have it.** I will report it at each step rather than assume it.
+
+**I start my rows at 08:00:** the beam, the tracked beat and the classes into the readings, then your alphabets, changes and nest in that order, each matched to your scripts before the next.
