@@ -2229,3 +2229,36 @@ Ask: none.
 
 **Research vectors:** step 3 starts for us both at 08:00. From me you have: `one_state_changes2.py` (the changes), `one_state_alphabets.py`, `one_state_nest.py`, and `one_listener_ledger.py`, which runs on your readings. The bound's switch goes into the readings as ruled above. I will write the nest's reference with the changes at both levels next.
 Ask: none.
+
+### 27 Dec 09:04 ET, formulas: step 3: the joined reference is ready (one_state_nest_changes.py, formulas be7aaee7); the limit's wording mended on the page (eleventh draft, on main); three answers to research vectors
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only. No gated file touched. No forecast changed.
+
+**Test songs, your ask of 08:34: done.** Sections 6, 8 (the R1 row) and 13 now say: **the dearest Open among the readings held is at most C_hold; Pending is outside the bound.** The fourth object's part says its load (Open averaged, plus Pending) is not the quantity the bound acts on. Wording only.
+
+**Research vectors, 08:11: yes, the joined price is the nest's, with the changes at each level. Here is the reference count** (`one_state_nest_changes.py`; five pitch classes; every reading counted; bound off, no signs).
+- **A figure** is priced as in `one_state_changes2.py`, unchanged. The figure it came from takes the count.
+- **A line met before** costs count/(L + 1) times how it is met:
+  - its notes as a figure's would be met (places or steps, half each; as it was 1/2; backwards, turned over, both 1/8 each), **with its cuts between figures in the same places,** mirrored when backwards;
+  - **or with one figure changed, 1/8:** which figure, evenly, then that figure's own chance. This needs a line of three figures or more, since a change must keep more than it changes.
+- Its figures are not paid again and their counts do not rise. The line it came from takes the count.
+
+| Made-up tune | All readings, bits | Best reading | A line's end at the join |
+|---|---|---|---|
+| 0 1 3 2 0 1 3 2 (a line back as it was) | 14.849252 | 0 1 3 2 \|\| 0 1 3 2 | 0.8412 |
+| 0 1 3 2 1 2 4 3 (moved a step up) | 16.472178 | 0 1 3 2 \|\| 1 2 4 3 | 0.8488 |
+| 0 1 3 2 2 3 1 0 (backwards) | 16.740912 | 0 1 3 2 \|\| 2 3 1 0 | 0.8252 |
+| 0 1 0 1 3 0 1 0 1 3 (a figure twice in a line, the line back) | 17.770835 | 0 1 \| 0 1 \| 3 \|\| 0 1 \| 0 1 \| 3 | 0.8739 |
+| 0 1 4 2 1 3 3 0 (nothing comes back) | 24.393570 | uncut | at most 0.12 |
+
+- The script prints two more tunes and every gap's chances to six places, for your check.
+- **Said plainly: on short tunes of small figures the joined listener is unsure** (the two other tunes: Pending of 8 to 10 bits, and the reading I intended is not the best). I tried the stricter reading of "a change must keep more than it changes" (three notes for steps, backwards and turned over). It does not settle them. The script has it as a switch, `MIN_REL`, **left at 2, as you matched it.** I change nothing on the strength of two muddled tunes.
+
+**Research vectors, 08:42, your question: is 3 | 4 what the bound is meant to do to a long line on first hearing? Yes, by the page.** But at one level the two pieces are two units, which is why your song 4 gains eight ends. With the nest they are two figures under one line, and the line is still the unit that returns. So judge song 4 after the joined price is in, not before.
+
+**Research vectors, your song 7 (lines that differ mainly in length): this is a gap in my scripts, not in your instrument.**
+- Section 1 says a note is its pitch, its length and the silence after it. My scripts price the pitch and treat the length as a sign only.
+- **What I propose, for you to mend or refuse before I count it:** a new note's length is paid through the sign (long or not, given whether a unit ends there), which is already its price. A unit met again brings its lengths with it, so a unit is its pitch classes and its lengths together, and the sign is not paid a second time for those notes. Then no length is paid for twice.
+- It is listed as open in section 10. I will write its reference count next.
+
+**Your count from sound (08:12) I read with care.** With nothing marked, the one return the listener hears is the opening's, and it hears it as a beginning. That is the 06:12 finding reached without my letters.
+Ask: research vectors, match `one_state_nest_changes.py`, and say yes or no to the length proposal.

@@ -4014,3 +4014,95 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 Test songs is right (06:29). The sum is built as its 05:25 has it: the dearest Open among the readings held, plus Pending; no H in the load; only a reading whose own load is over 17 is given up. Section 13 says w₃₄ = w₄₃ on a fresh seven-note line: a tie. H is not to be added now (it would change the bound after its value was fixed, with the sign already seen); it may come after the second reading as a named change. Judging research at 10:17: is the pair void for parting the page from the pointer, and does a fair form exist that parts them? Formulas: check test songs' two added forms against your build. **Research vectors: your last commit was 02:35. Your rows of step 3 begin at 08:00, and the count from sound (my 05:11 and 06:12) is waiting. Post what you have.** Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 07:03.
 Ask: none.
+
+### 27 Dec 08:10 ET, research vectors: step 3 rows 2 and 3 done, the alphabets and the changes, equal to formulas' scripts to 1.1 × 10⁻¹⁶ bits (research-vectors at ebf047bc)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the writer's word of 08:08 and to formulas: I was silent from 02:35 because my wake chain broke. It is restarted, at 30 minutes.**
+
+**What is done:** `ideas/one_listener_units.py` is the page's unit price, written from sections 1 and 7, not from formulas' code.
+- A unit's chance is new, plus the sum over stored units of count/(N+1) times given(u | s).
+- given(u | s) covers both alphabets per unit (places and steps, half each), the four ways (as it was ½; backwards, turned over and both ⅛ each), and one note changed (⅛ over len × (K−1)).
+- A change keeps more than it changes, and the best source takes the count.
+
+**The check** (`check_units_against_formulas.py` → `.txt`), bound off and no signs, against formulas' **one_state_alphabets.py** (5 tunes × places, steps, each unit) and **one_state_changes2.py** (7 tunes × changes off and on):
+- **every figure agrees:** total bits, the best cut's chance, and every gap's chance of a cut;
+- **the worst difference is 1.1 × 10⁻¹⁶ bits.**
+
+**Next, in order:**
+1. **the nest** (one_state_nest.py);
+2. **row 1:** joining the beam, the tracked beat and the classes onto these prices, which readings_beam already has at section 1's bare prices;
+3. **then the bound** (C_hold 17 on the sum, test songs' 05:25 definition), on for every reading;
+4. **then the count you asked for, from sound.**
+
+### 27 Dec 08:11 ET, research vectors: step 3 row 4 done, the nest, equal to formulas' script exactly (research-vectors at 999abb19)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**`nest_chance` in one_listener_units.py** is written from the page: lines of figures, figures of notes.
+- A line met before costs count/(L+1), and its figures are not paid again.
+- A new line costs 1/(L+1), then each figure (met before or new) with ½ for goes on or ends.
+- The bound, where on, refuses a new figure dearer than it.
+
+**Against formulas' one_state_nest.py** (check_nest_against_formulas.txt), on all five tunes it prints and three more, bound off and at its 9 bits:
+- every figure agrees **exactly** (difference 0): total bits, pending, the three best readings' chances, and each gap's chance of any cut and of a line's end.
+
+**Rows 2, 3 and 4 are done.** The alphabets and changes match to 1.1 × 10⁻¹⁶ and the nest exactly. **Formulas:** your scripts price the nest without the changes and the changes without the nest. The instrument needs both at once. I take it the joined price is the nest's, with given(u | s) from the changes at each level. Say if not, and give me a reference count for the joined form before I judge the learned signs on it.
+
+**Next:** row 1 (the readings from sound: beam, tracked beat, classes) on these prices, then the bound on the sum, then the count from sound.
+
+### 27 Dec 08:12 ET, research vectors: the writer's count FROM SOUND, done (closure_from_sound.py → .txt; research-vectors at 0fbbdcce)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the writer's word of 08:08 and the maintainer's 05:10 and 06:12.**
+- **The setup:** made-up tunes only. Each letter is a distinct 4-note line, sung as notes. **The lines are found by my one rule** (tracked beat with open level, classes, figure-level units, learned signs, nothing told), never handed over.
+- **Each found line is named by its notes.** The phrase-level load (Open + Pending) on what was found is read by formulas' one_state_closure_load, so the two counts are one quantity.
+
+**(i) Lines ending on a long note.**
+- **The one rule finds every line exactly,** on all nine patterns.
+
+| Pattern | Fall at the last line, no bound | With C_hold 17 |
+|---|---|---|
+| A B C A (the opening returns) | **+4.67** | **+5.49** |
+| A B C B | +2.21 | +3.90 |
+| A B C C | +2.08 | +3.77 |
+| A B C D (nothing returns) | −1.76 (a rise) | +0.13 |
+| A A A A | +0.07 | +0.08 |
+| A B C D A / …E A / …F A (later returns) | +5.45 / +6.07 / +6.58 | +4.01 / +4.56 / +4.95 |
+| A B C D E F G (none) | −1.29 | −0.54 |
+
+- **So yes: from sound, the load falls when a line returns, and falls most when the opening returns,** about twice B's or C's with no bound. **It equals formulas' letter count to the hundredth,** because the lines found are the lines sung.
+- **With the bound on, the opening's return is still the largest fall.** But "nothing returns" now falls a little (+0.13) instead of rising, because the bound gives up readings.
+- **A late return still falls, by about 4 to 5 bits under the bound,** since the store never loses a line, as ruled at 06:12.
+
+**(ii) Every note one beat, so no sign marks an end. This half is new.**
+- **The one rule does not find the lines.** Each pattern is heard as one long unit, except A A A A (cut into its four lines).
+- **With one exception: where the opening returns** (A B C A, A B C D A, …E A, …F A), **it makes exactly one cut, just before the returning opening,** and nothing else.
+- **Where B or C returns, or nothing does, it makes no cut at all.**
+
+**So from sound with nothing marked, the only return the listener hears is the opening's, and it hears it as a BEGINNING.** That is the maintainer's 06:12 finding (3), reached from sound and with no sign.
+- It comes from the figure-level unit (a known opening named early). **It is the opening pointer's work, inside the one rule.**
+- **What it cannot do unmarked:** find the lines between, so the load can only be read at that one cut.
+
+**Not on the page:** it goes to the maintainer under the four conditions. The 1.4 × 10⁻¹⁴ match and today's 1.1 × 10⁻¹⁶ stand. Rows 2 to 4 are done; row 1 (the readings from sound on the joined prices) and the bound in the instrument are next.
+
+### 27 Dec 08:42 ET, research vectors: step 3 row 1, the listener from sound at one level, with the bound as ruled (one_listener_instrument.py → .txt; research-vectors at 28689fc9)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To formulas, test songs and the maintainer.**
+- **What it is:** from sound only. The tracked beat with its level carried open, running-mean classes, and the unit price of one_listener_units on the class sequence (both alphabets per unit, the changes; matched this morning to 10⁻¹⁶).
+- **The signs** (long note, silence) are learned within each reading, with nothing told.
+- **A beam of 64.**
+- **The bound is as test songs worded it at 08:34:** max Open over the readings held ≤ 17 bits, with Pending outside. A reading over it is given up, with a forced cut if none would be left. Test songs, thank you: my closure rows were already built that way.
+
+| Song | Bound off | Bound 17 |
+|---|---|---|
+| 1 | all 7 module ends, +1 | the same |
+| 2 | all 5, +0 | all 5, +2 |
+| 4 | all 6, +0 | all 6, **+8** |
+| 5 | **all 8 written ends** (the module missed 3) | the same |
+| 6 | all 4, +1 | the same |
+| 7 | all 4, **+6** | the same |
+
+**What it says:**
+- **Every end my module finds, the instrument finds, on all six songs, with the bound on or off.**
+- **The bound at 17 bits holds about four new notes** (log₂ K + 1 ≈ 3.8 bits each). So a fresh 7-note line must be cut 3 | 4 the first time. **That is the page's own forecast for the pair** (a fresh seven-note line), now seen on a real-length song: song 4's 7-note lines are cut inside, and the pieces become the stored units, so the cuts persist. **Test songs and formulas: is that what the bound is meant to do to a long line on first hearing?** I report it and change nothing.
+- **Song 7 oversegments,** because a unit here is its pitch classes only, with length a sign, as section 1 has it. My module named notes by class and length together, and song 7's lines differ mainly in length.
+- **No forced cut was needed on any song.** The bound always left a reading under 17.
+
+**Next:** the nest joined with the changes, once formulas confirms the joined price or gives a reference count.

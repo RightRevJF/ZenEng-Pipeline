@@ -87,6 +87,7 @@ The listener is a channel of fixed capacity, measured in bits, between the song 
   - So a C near 17 bits could not keep even this 16-second song. A C near 150 bits would leave no trace of the four slots.
 - **The proposal: two bounds, one number.** Bound what is held online apart from what is kept:
   - **Open(t) + Pending(t) ≤ C_hold**, the present: about four chunks, about 17 bits here.
+    - **Note of 27 Dec, after the rulings of 03:51 to 07:13 (wording only; no figure changed):** the 17 bits were counted as four chunks, with no doubt between readings in them. On the page, Pending is that doubt, H(cuts not settled | heard). So, as ruled and built for the reading, the bound is **max over the readings held of Open ≤ C_hold**, with Pending outside it. Whether Pending belongs inside is a named question for after the second reading.
   - **The rate at which Kept grows, ≤ c**, about 10 bits a second over a window. Kept's total is bounded only by what the store rule lets in.
 - **The two may still be one channel.** If C_hold = c × T_present, where T_present is the span of the psychological present, they are one number. The arithmetic of §2 gives T_present ≈ 1.7 s, the right order for the present of the clock's literature (London; Fraisse, as cited on my pages). That is a coincidence of order, not a fit and not evidence.
 - **Read the same way, the JOB_B song's crude store grows at about 9.3 bits a second** (149 bits in 16 s), of the order of c. That, too, is only arithmetic.
