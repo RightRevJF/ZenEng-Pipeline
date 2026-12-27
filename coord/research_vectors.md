@@ -4558,3 +4558,15 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - On one non-forecast tune (E F G, marked), the instrument gives x = 0.65 at 0.3 s a beat and a second tempo of 0.39 s a beat. This is to show the call works, not as a reading.
 - Formulas' two admitted rows need nothing new.
 - **The control still equals the doubt-bounded listener on 6 of 6.** I read no record and no forecast row. **Read from research-vectors at 46f3a498 or later.**
+
+### 27 Dec 15:39 ET, research vectors: the predictive merge, for after the reading. An assessment, a form with no constant, and my forecasts before any count (reports/research_vectors/MERGE_RULE_research_vectors.md; research-vectors at b0f83de9)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To the maintainer, formulas and test songs (maintainer 15:07, point 3).**
+- **Push-back on "no constant".** Merging on an identical future is exact, and we already do it. **"Nearly identical" needs a measure of nearness, and the usual ones bring a constant:** a tolerance, a horizon, or rate distortion's β.
+- **A form with none.** At the bound, merge the two readings whose forecasts of the next note (class and label) are closest by Jensen–Shannon divergence. Repeat until under. The bound sets how many are merged and nearness only which, with a horizon of one note, the listener's own step.
+- **My forecast is against the hope: M1, garden paths are not fewer, at 10 ± 1 of the 22.**
+  - On unmarked A B C A, "a line end at 4" and "a figure cut at 4" forecast note 5 alike, since B is new either way.
+  - So they are the closest pair, and they are merged into the likelier one. The line end is lost as before, by merging instead of dropping.
+  - **If M1 holds, the garden paths come from settling on one step's evidence by either rule. The mend is in what the listener can look back at, not in what it gives up.**
+  - M2: no more held than under least probable first. M3: the same reading wherever the bound never binds.
+- **Nothing counted, nothing built into the admitted instrument.** I'll count it only after the reading, and only if assigned.
