@@ -6,7 +6,7 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
-**Sixteenth draft, 27 Dec 18:18 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: the ledger now reads the second hearing and Learned from the readings alone (after the step 3 table), and the weights of the length rule "both" are said as two even forks (the length count).
+**Sixteenth draft, 27 Dec 18:18 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: the ledger now reads the second hearing and Learned from the readings alone (after the step 3 table), and the weights of the length rule "both" are said as two even forks (the length count). A third, with a forecast of mine that failed: a store with room for k units, and what it does to doubt (section 12; `one_state_room.py`).
 
 **Fifteenth draft, 27 Dec 16:30 ET.** Two additions, neither in the instrument read tonight and neither changing a forecast: where the order of hearing enters the price (section 12; `one_state_order.py`), and the counted answer to whether a note's length is part of a unit (`one_state_lengths.py`).
 
@@ -425,6 +425,13 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
   - **Foretold is 12 to 17 bits for each line still to come back, in any order, and nothing or less where none is.** So a strict end is the place where Foretold is not above nothing.
   - **The order does not enter it.** In order and inside out are the same to this listener, because it keeps every line it has heard. What deep reading's page adds is the listener with room for only k lines, which this page does not have: that is the open problem "a kept line is never lost".
   - **After the fourth line of A B C A, Foretold is 0, −2 or 50, by what comes after.** It is read after the tune, about a moment in it. No listener has it at the time.
+- **A store with room for k units, counted (27 Dec; `one_state_room.py`; one level, bare prices, the bound on Open as ruled; not in any instrument).** Two readings merge exactly when their stores and open stretches agree. The page's store keeps everything, so readings that differ in one old cut never merge. A store that keeps only the k units heard last lets them merge.
+  - **My forecast, written first, failed as stated.** I said at most about 4^(k+1) states and Pending at most 2(k + 1) bits, however long the tune. Room 1 holds (18 states, 3.85 bits). Room 2 reaches 168 states and 6.42 bits by 120 notes. Room 3 reaches 3,762 and 9.03, still rising slowly.
+  - **The cause:** how many times each held unit has been met is part of the state, and I left it out. A unit met again also stays, so the k held can reach far back.
+  - **What stands:** the doubt held rises by about 2.5 bits for each unit of room and creeps with length. With no limit the states grow 1.9 times a note (20,569 by 16 notes).
+  - **What it costs:** a line that comes back after m others is a stranger unless there is room for about m + 1 to m + 3 units. X Y Z W X Y Z W costs 100 to 107 bits at room 1 to 3, and 68.7 at room 4.
+  - **A small room also makes news cheaper.** A new unit costs log₂(N + 1) more as the store fills, and a listener that holds little pays less for a stranger (X Y Z X: 51.6 bits at room 1, 53.1 at room 2).
+  - **So the two open problems are one in the mechanism too:** let the store lose lines, and most doubt settles with no rule for settling it. Not all of it.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 

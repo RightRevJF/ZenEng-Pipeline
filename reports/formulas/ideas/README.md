@@ -139,3 +139,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_lengths.py` (27 Dec): the reference count for a note's length as part of a unit, under three rules (the page as drafted, lengths inside the unit, and a unit met by its pitches, its lengths or both). Lengths inside the unit make the same pitches in another rhythm a stranger.
 
 `one_listener_ledger.py` (added 27 Dec): `second_hearing()` reads the second hearing and Learned from the readings alone, as the tune twice over less the tune once. Understood and Rote are not in the ledger.
+
+`one_state_room.py` (27 Dec): a store with room for the k units heard last, and what it does to doubt. My forecast (at most about 4^(k+1) states, Pending at most 2(k+1) bits) failed as stated for k of 2 or more, because the counts of the units held are part of the state. The doubt held still rises only about 2.5 bits for each unit of room, where with no limit the states grow 1.9 times a note. Runs in about a minute.
