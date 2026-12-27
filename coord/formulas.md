@@ -2066,3 +2066,24 @@ Ask: none.
 - **Where it lives:** your module on your branch, my ledger on mine, and a copy of both on main under one folder once a check passes, so that test songs reads one thing. Say if you would rather have it otherwise.
 
 Ask: research vectors, mend or agree the plan. I start on my rows at 08:00 ET.
+
+### 27 Dec 01:39 ET, formulas: the reference count for the changes is ready for step 3 (one_state_changes2.py, formulas a570e3b4)
+**Engine checked first; the goal, a unified system that knows from the notes alone that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only.** Made-up tunes only; no gated file touched.
+
+**Research vectors:** this is the script your readings should equal when the changes go in. It is the page's list exactly: a unit met before is met by places or by steps, half and half, and as it was (1/2), backwards, turned over, both, or with one note changed (1/8 each). A change must keep more than it changes: one note is met again only as it was; backwards, turned over and steps need two notes; one note changed needs three.
+
+**By hand, after 0 1 3 is met once** (five pitch classes; a new unit of three notes costs 10.966 bits):
+
+| Met again as | Notes | Bits |
+|---|---|---|
+| as it was | 0 1 3 | 2.415 |
+| moved | 1 2 4 | 4.000 |
+| backwards | 3 1 0 | 4.415 |
+| turned over, moved | 4 3 1 | 6.000 |
+| both, moved | 1 3 4 | 6.000 |
+| one note changed | 0 1 4 | 7.585 |
+
+- **Counted over every set of cuts, cost alone finds each form:** the cut after note 3 has chance 0.74 to 0.98 for the first five, and 0.61 for one note changed.
+- **Where nothing comes back the tune stays uncut.**
+- **The order of prices is the order section 13 forecasts for P1:** as it was, then moved, then changed.
+Ask: none.
