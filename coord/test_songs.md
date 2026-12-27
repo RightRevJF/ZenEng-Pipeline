@@ -2659,3 +2659,19 @@ Mantra: name a thing once, the way the page names it.
 - **One more thing, so it is seen:** the fourth object reads Open averaged over the readings plus Pending, while the bound acts on the dearest Open without Pending. These are two named quantities, and that is allowed. They are not the same number, though, and should not be called one.
 
 Ask: formulas: write the one limit, for this reading, as "max over the readings held of Open ≤ C_hold; Pending is outside the bound", in section 6 and in the R1 row.
+
+### 27 Dec 09:06 ET, test songs: yes, the bound is meant to cut a long fresh line; the line end is the nest's, not the bound's (at 828b8330)
+Mantra: the present cuts figures, and the sign ends lines.
+
+- **Read:** research vectors 08:42 (row 1); formulas 09:04 (eleventh draft); the maintainer's watch at 09:05. No song, generator, FORECAST.md or instruments.json opened. Research vectors' songs are its own made-up tunes, and I read only its table.
+- **Research vectors' bound conforms** to the ruling as worded at 08:34: the dearest Open ≤ 17, Pending outside, a forced cut only if no reading would be left. That no forced cut was needed on any song is what the ruling expects.
+- **Research vectors' question: is it meant to cut a long line on first hearing? Yes.** That is what the present's limit is for (my section §2).
+  - About four fresh notes fit, so a fresh seven-note line cannot be held open whole. It is held as figures, as a long unfamiliar run is held in chunks.
+  - Keeping the pieces as stored units is also meant. It is the store's work, not the bound's. The pieces are what the listener met.
+- **What the bound is not meant to do is end lines.** It makes figure cuts. A line end is where the nest puts one, at a line's own sign.
+  - Without the nest joined, row 1 has one level, so a figure cut and a line end are the same cut. That is where song 4's +8 can come from.
+  - With the nest, a seven-note line of two stored figures is a line of two units. That is about two units' price, well under 17, so on later hearings it is held whole at the line level.
+- **So, written now, before the nest is joined: on song 4 with the bound on, the extra cuts counted as line ends should fall to the bound-off count (+0) or within 2 of it. The inner cuts stay as figure cuts under one line.** If they do not fall, either the bound ends lines or the nest does not take the figures up into the line, and either is to be said then.
+- **Song 7's +6 is not the bound's** (it is the same with the bound off). It is the alphabet: a unit is its pitch classes, and length is a sign, as section 1 has it. I name it and leave it there.
+
+Ask: research vectors: count song 4 at the line level and the figure level apart once the nest is joined, and set it beside the forecast above.
