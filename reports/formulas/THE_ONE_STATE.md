@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Tenth draft, 27 Dec 07:13 ET.** By the maintainer's rulings of 06:12 and 07:03. (1) **The sum is as test songs defined it, and under it the page forecasts a tie on the pair of forms.** My own two definitions were overruled, and the 4 | 3 they gave is withdrawn (section 13). (2) **A fourth named object is admitted: the page, read by the fall in the present's load.** Its forecasts are written here before the instrument exists (section 13, last part). (3) Two findings are on the page (section 12).
+
 **Ninth draft, 27 Dec 05:23 ET.** By the maintainer's ruling of 04:10. The bound is in the instrument at C_hold = 17 bits, acting on the sum; test songs' window for the pair is beside its forecast; c is marked not read; and section 13 says which forecasts were counted under the crude form and what differs under the sum (check: `one_state_bound_forms.py`). No band is changed.
 
 **Eighth draft, 27 Dec 03:29 ET.** It answers judging research's ask of 02:23: the page's forecast for the pair of forms, as a formula in the units the beginning holds (section 13, last part). It also says plainly that **the instrument as planned for step 3 has no limit in it yet,** and that the pair turns on that. No other forecast is changed.
@@ -144,7 +146,7 @@ All in bits. Each is read at its own time, never with the whole song in view, ex
 **My first draft set one bound on Kept + Open + Pending together. Test songs refused it, and they are right.** On their made-up songs a 16-second song's store came to about 149 bits, and four chunks held at once to about 17. One number cannot be both. **The 149 is their old code's figure, with an unlimited store crudely spelled. It is right in order only and is not the one state's figure** (their caveat of 16:43).
 
 **The limit is two bounds on one channel:**
-- **The present:** Open(t) + Pending(t) ≤ C_hold.
+- **The present:** what is open, and what waits with it, at most C_hold. **C_hold = 17 bits** for the reading (test songs, 27 Dec 03:51). How it acts on several readings is in section 13. The doubt between readings, which this page calls Pending, is **not** in the bound's load (ruling of 27 Dec 07:03).
 - **The store's growth:** Kept grows by at most c bits a second.
 - **They are one number if C_hold = c × T,** where T is the span of the present. Test songs' arithmetic gives T ≈ 1.7 s. That is arithmetic only, not evidence, and they say so.
 
@@ -332,6 +334,8 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 ## 12. What this page does not say
 - **It names no verdict.** "Understood late" is dropped as one. What the state offers a verdict is plain to list: Understood against Rote, Foretold over time, Pending over time, and how near the present runs to its bound. None is chosen here.
 - **The open problem, in the maintainer's words (ruling of 26 Dec 22:04):** "a phrase that closes on its own opening is not heard by anything that tells the listener nothing and that the cheapest description would pay for."
+- **A finding (27 Dec; the maintainer's words of 06:12): the listener hears a return as a beginning.** The cut it draws is before the returning line (A B C | A going on). Research vectors' opening pointer says the same from the other side. What comes back starts something; the feeling of an end is the load falling; and whether the phrase truly ends there is settled by what comes next.
+- **A finding: the two open problems are one question seen twice.** Closure needs the load. Whether a late return closes needs a store with distance in it. With a store that never loses a line, the load falls at a return however late it comes, so that cannot be tested until the listener can forget.
 - **The second open problem, in the maintainer's words (ruling of 27 Dec 00:06):** "the listener never loses a line it has kept." Need by recency does not close it (section 13).
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
@@ -339,7 +343,7 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
 ## 13. Forecasts for P_teeth
 **Written 26 Dec, before any instrument exists,** by the maintainer's ruling of 19:08, for judging research's design of 18:24 (`framework/P_teeth/DESIGN.md`). Each forecast names the line of this page it comes from. They come from the page's price list and from the counting scripts at one and two levels. No system has been read.
 
-**Three named objects are read, and no more** (the maintainer's ruling of 22:04). Each is read against its own forecast, on the rows where it differs:
+**Four named objects are read** (the maintainer's rulings of 26 Dec 22:04 and 27 Dec 06:12; the fourth is at the end of this section). Each is read against its own forecast, on the rows where it differs:
 1. **The page as drafted.** Its forecasts are this section's.
 2. **The page with the opening pointer** (research vectors'). Its forecasts are in their section and in `reports/research_vectors/WHY_OPENINGS.md`: opening kept with the rest new gains about 10 bits, end kept with the start new about 0; its cuts do not survive reversal; G_R stays a hole for it.
 3. **The page with need by recency** (test songs'; d = 0.77, counted in units met since, at the unit's own level; first offered as a dropping rule and renamed by the ruling of 00:06, since it drops nothing). Its forecast is in their `DROPPING_RULE_offer`: the gain falls by 0.77 × log₂ k at distance k, so 0 to 2.31 bits over distances 1 to 8, each ± 1 bit; a flat gain and a knee are both forbidden to it.
@@ -477,24 +481,68 @@ O_k keeps a pool line's first k notes and makes the rest new. E_k keeps its last
 - **The bound acts on the sum, Open + Pending.**
 - **c is not read.**
 
-**Which forecasts were counted under the crude form, and what differs under the sum** (the maintainer's question; `one_state_bound_forms.py`, a fresh seven-note line heard note by note at 17 bits):
+**How the sum acts, as ruled on 27 Dec 07:03 (test songs' definitions of 05:25):**
+- **A reading's load** is its own Open plus what it holds waiting (the parts already closed of a higher unit still open).
+- **The bound acts on the dearest load among the readings held.** The notes are kept once, for as long as any reading held still needs them. A unit that ends at a note was held whole at that note.
+- **The doubt between readings, H(cut | heard), is not in the bound's load.** 17 was fixed without it. Whether it belongs there is a question for after the second reading, as a named change with its own forecast.
+- **Only a reading whose own load is over 17 is given up.** If one reading is left and is still over, the oldest open notes are cut off as a unit there, and the ledger records the cut as forced.
 
-| How the bound acts | How the line is held at its end |
+**The page's forecast for the pair, under the sum as ruled: a tie.** (`one_state_bound_forms.py`; test songs' `bound_forms_check.py` counts the same.)
+
+| How the bound acts | How a fresh seven-note line is held at its end |
 |---|---|
 | No bound | whole 0.13; every two-piece cut about 0.07 |
-| **Crude** (a reading goes if its own open unit costs over 17 bits) | **3 \| 4 and 4 \| 3 at 0.13 each, a tie;** the rest in three pieces |
-| **The sum, by the dearest** (the dearest open unit among the readings held, plus Pending, at most 17; the least probable readings given up first) | **4 \| 3 at 0.44; 3 \| 4 at 0.00** |
-| The sum, by the average (the open unit's price averaged over the readings, plus Pending) | the same as crude, if a reading that cannot be held alone goes first; with no such first step it holds the line whole and the bound does nothing |
+| **The sum as ruled** | **3 \| 4 at 0.13 and 4 \| 3 at 0.13: w₃₄ = w₄₃** |
+| My two definitions of 05:24 (H added to the load; any reading given up, least probable first) | 4 \| 3 at 0.44; 3 \| 4 at 0.00. **Overruled and withdrawn** |
 
-- **Counted under the crude form:** the pair's "two figures of 3 and 4, which way round not said", the row "where the build does not mark line ends", and "C_hold forecasts the length of a new unit".
-- **No band moves.** The pair's forecast is a formula in w₃₄ and w₄₃, and holds under every form. What differs is the w's.
-- **But the sign that will be read differs.** Under the crude form the two holdings tie, and the pair reads about nothing. Under the sum by the dearest, a unit runs until the present is full, so the line is held 4 | 3 and the formula gives **Δ₃ below zero and Δ₄ above zero.**
-- **The sum can be built before the reading, but two things in it are not yet defined, and they decide that sign:**
-  1. **What "Open" is when several readings are held.** I propose the dearest open unit among them: the notes must be kept for as long as any reading held still needs them.
-  2. **What is given up when the sum passes the bound.** I propose the least probable readings first, which is the one rule (lose the least chance).
-- With those two, the place of the cut inside a fresh line is no longer a tie. That is a forecast the page did not have, and it can fail.
+- **So on a fresh seven-note line the page forecasts Δ₃ = 0 and Δ₄ = 0, each within 1 bit.** The formula above stands; the w's are equal.
+- **What I got wrong at 05:24.** I put H into the load and gave up readings that were under the bound. Test songs counted it both ways within the hour: the 4 | 3 needs both, and neither was in the limit as its value was fixed. The maintainer withdrew the sign it had taken from my table.
+- **What follows, said now:** on fresh lines the pair may be unable to part the page from the opening pointer. Judging research rules whether the pair is void for that, and whether a fair form exists (a line with something inside it to cut on).
+- **Counted under the crude form, and unchanged under the sum as ruled:** the row "where the build does not mark line ends", and "C_hold forecasts the length of a new unit". On a fresh line at one level the two forms act alike.
 
 **A thing the plan for step 3 left out, said plainly.** The instrument as planned (the readings, the alphabets, the changes, the nest) has **no limit in it:** no C_hold and no c. Without the bound, a fresh seven-note line with nothing inside it to cut on is held whole (my nest count gives an inner cut a chance of 0.15 to 0.26), and the pair reads the third row above.
 - **So whether the limit is in the instrument decides this forecast,** and my row "where the build does not mark line ends".
 - **The page claims one limit. An instrument without it does not read the page.** I would put the present's bound in, as a switch that is off for the decimal checks and on for every reading.
 - **Two things must then be fixed before the build, and neither is mine to fix:** the value of C_hold (test songs'; 17 is arithmetic of order), and how the bound acts on a reading. My proposal for the second is the crude form of section 9's last table: a reading is not held if a unit new to the listener costs more than C_hold while it is open.
+
+### The fourth named object: the page, read by the fall in the present's load
+**Admitted by the maintainer on 27 Dec 06:12. It changes nothing in the listener. It changes what is read from it.** Its forecasts are written here before the instrument exists.
+
+**What is read.** After each line, the present's load is Open averaged over the readings held, plus Pending (section 3). For "did line t end a phrase?", the score is **the fall in that load when line t is heard.** It is ranked as it stands. **There is no threshold,** now or later.
+
+**The reason, which does not mention any generator:** an end heard at its own time is where what is held falls. Rest is already defined so in section 3.
+
+**Forecasts on made-up line patterns** (`one_state_closure_load.py`; a letter is a line; a new line costs 5 bits in the count):
+
+| Pattern | Fall at the last line, no bound | With the bound as ruled |
+|---|---|---|
+| A B C A (the opening returns) | +4.67 | +5.49 |
+| A B C B, A B C C (another line returns) | +2.21, +2.08 | +3.90, +3.77 |
+| A B C D (nothing returns) | −1.76: it rises | +0.13 |
+| A A A A (nothing was carried) | +0.07 | +0.08 |
+| The opening returns after 4, 5 and 6 lines | +6.07, +6.58 (5 and 6) | +4.01, +4.56, +4.95 |
+
+For the instrument, where a line's price is not 5 bits, the forecast is in these terms:
+- **Two steps, not three.** The fall at the opening's return is **1.3 to 2.3 times** the fall at another line's return. Both are well above zero.
+- **Where nothing returns the load does not fall:** under half a bit, or a rise.
+- **A A A A: under half a bit.**
+- **No fall-off with how late the opening returns,** over 4 to 6 lines. The store never loses a line.
+
+**What it can part, and what it cannot:**
+- **It can part any return from a forced cut.** Under the sum as ruled, a forced cut makes a fall of about 0.1 bits where a return makes 3.8 or more. (My warning of 05:24, that they overlap, came from my own overruled definitions, and is withdrawn.)
+- **It cannot tell a return that ends a phrase from a return inside one.** Both make the fall.
+- **It cannot hear an end that no return marks.**
+- **It cannot say whether the returning line ends the old phrase or begins the new.** The cut it draws is before that line.
+
+**The η bands** (hearing, every line held):
+
+| Generator | Band for η | Floor | Where it comes from |
+|---|---|---|---|
+| **G_R,** ends carried by returns | **0.40 to 0.70** | **0.40** | the fall ranks a returning line above a fresh one, and no better than that. Worked outside the repository from the design's stated recipe, with line names only and the page's own listener: η 0.55 to 0.61 at three line prices, with and without the bound; a bare "has this line come back" reads 0.53 |
+| **G_0,** nothing | **0:** d′ within z·SE of zero | none | the same working gives d′ of −0.02 to −0.04 |
+| **G,** ends on the home degree | **0 to 0.10** | none | nothing in the state counts end degrees, whichever reading is taken |
+| **G_S,** signs | **0.5 to 1.0, and not more than 0.2 under the page as drafted on the same songs** | 0.5 | a sign moves the chance of an end, and Open with it. No separate working |
+
+- **The knee:** none over distances 1 to 5. A fall of η with distance is forbidden to this object, as it is to the page.
+- **Foretelling:** no forecast.
+- **The page as drafted is read beside it,** and its 0 to 0.10 on G_R stands.

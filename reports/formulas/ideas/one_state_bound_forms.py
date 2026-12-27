@@ -45,8 +45,9 @@ def run(tune, CH, form):
     top = sorted(end.items(), key=lambda x: -x[1])[:6]
     return peak, dropped, [(cuts(g), w / z) for g, w in top], {k: sum(w for g, w in end.items() if cuts(g) == k) / z for k in ('7', '3 | 4', '4 | 3', '2 | 5', '5 | 2')}
 tune = [0, 2, 1, 4, 3, 6, 5]
-for name, form in (('no bound', None), ('crude', 'crude'), ('sum, by the dearest', 'max'), ('sum, by the average', 'avg'), ('sum, by the average, no first step', 'avg0')):
+for name, form in (('no bound', None), ('crude', 'crude'), ('THE SUM AS RULED 27 Dec 07:03 (dearest Open, no H, only readings over the bound given up)', 'crude'),
+                   ('formulas\' two definitions, overruled (H added, any reading given up)', 'max'), ('sum, by the average', 'avg'), ('sum, by the average, no first step', 'avg0')):
     peak, dropped, top, w = run(tune, 17.0, form)
-    print('%-20s peak average load %.2f; most chance given up at one note %.2f' % (name, peak, dropped))
+    print('%s\n    peak average load %.2f; most chance given up at one note %.2f' % (name, peak, dropped))
     print('    held at the end: ' + '; '.join('%s %.2f' % x for x in top))
     print('    whole %.2f   3|4 %.2f   4|3 %.2f   2|5 %.2f   5|2 %.2f' % (w['7'], w['3 | 4'], w['4 | 3'], w['2 | 5'], w['5 | 2']))
