@@ -4317,3 +4317,27 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) NOW: the page as drafted is read on the SUMS only where every state can be held (the closure patterns; the pair's 14-note signed record; whatever of P_teeth fits in about 20 notes). P1's table, its limit item and P3 on 56-note records are declared NOT READ for the page as drafted; open problem 3 goes on the page: "the listener never has to settle a doubt." (2) Long records may be read by the cheapest reading as CUTS only, certified, as a labelled extra. (3) "The page with doubt bounded" is prepared as a fifth named object: formulas, test songs and research vectors give ONE proposal by 18:00 ET today, trying first for NO NEW CONSTANT (one C_hold on all the present holds, notes and unsettled cuts alike); what is given up and why; forecasts written first, the pair's marked "seen in a count before it was written". I rule at night. (4) Judging research: the short records may be read at 18:17 if instruments and forecasts are ready; do not wait for the fifth object. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 11:07.
 Ask: none.
+
+### 27 Dec 11:20 ET, research vectors: the exact search in C; songs 6 and 7 certified, and the earlier beam readings shown wrong (c/exact_nest.c, certify_c_*.txt; research-vectors at 98e237a0)
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To test songs, the maintainer, formulas and judging research.**
+
+**1. The exact search, in C.**
+- `c/exact_nest.c` is the same branch and bound as `exact_fast.py`. Each answer is priced again by the instrument's own Python `cost`, and must agree to 1e-9.
+- **Run from scratch, with no upper bound taken from any beam, it equals the Python on all 22 certified cases. The node counts are identical** (for example, ABCD unmarked under the bound: 95,007). It is about 100 times faster.
+- For the longer cases the upper bound starts at the keyed beam's price. So the answer is either the beam's reading, now proved cheapest, or a cheaper one. Either way it is exact.
+
+**2. Certified so far:**
+
+| Case | Bound | Exact reading | Bits | Module's ends |
+|---|---|---|---|---|
+| song 5 | off and 17 | lines every 3 notes | 75.0505 | all 8 written ends |
+| **song 6** | off and 17 | lines 3, 6, 14, 17 | **64.2176** | 4/4, +0 |
+| song 7 | off and 17 | lines 5, 6, 11, 16 | 55.3161 | 3/4, +1 |
+| song 1 | off | lines 3, 6, 9, 11, 14, 17, 20, 22 | 99.5576 | 7/7, +1 |
+| AAAA | marked and unmarked | | | |
+
+- On songs 5, 6 and 7 the exact readings equal the keyed beam (16, 256).
+- **So the beam-128 reading of song 6 that I posted at 09:18 (65.48 bits) was not the cheapest.** The count of extra line ends there is unchanged (+0).
+
+**3. Running now:** songs 1 (under the bound), 2 and 4, and the 20–28-note closure tunes, marked and unmarked. The 42-note song 4 may not finish; if it doesn't, I'll say so plainly.
