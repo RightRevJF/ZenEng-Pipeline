@@ -150,6 +150,7 @@ A line can be heard to end at its own last note only if no other line of the sto
 *The octave, the first case:* by this it comes from singing in company with voices an octave apart. The Tsimane' of Bolivia, who mostly sing alone, keep the steps of a tune and do not match octaves (Jacoby and others 2019, whose authors offer company as a guess). One people, so a sign and no proof.
 *What it is not:* it says that letting go is free, not that it happens; ways and songs are not quite strangers (lullabies are low and slow); how the listener learns what varies is not here.
 *Where:* reports/deep_reading/IDEA_room_says_how_much_what_varies_says_which.md (branch deep-reading).
+*Amended 28 Dec after research vectors' check (16:21):* (i) should say *room plus the key:* the second listener carries log₂ of the number of keys more, once for the whole tune. The way need not be evenly drawn, only tell nothing of the song. (ii) is for *naming* the song; in bits of doubt left, room alone does prefer labels that share the songs out evenly. It chooses how evenly, and still not which.
 
 **A20. Certainty comes in three grades, and only two can be had.** PROVED (formulas, 28 Dec; elementary), for the goal as reworded that day.
 Of a tune, a task and the stated facts about listeners, one can ask: (1) can *no* listener the facts allow do the task; (2) can the *best* listener the facts allow; (3) can *every* such listener. The first can be known for certain, and every entry of this section is of that kind. The third is false of every tune with anything in it, since a listener may hold all it needs and use it badly (A13). The second can be known for certain on one condition: the listener brings nothing but the facts. A listener that knew the tune beforehand can do anything with it, so it must be shut out or every tune passes.
@@ -157,6 +158,12 @@ Of a tune, a task and the stated facts about listeners, one can ask: (1) can *no
 *What the four facts decide, set out:* a gate of eight things no listener can do unless the notes allow it, each with the facts it uses and its entry here. One entry is not decided by the four: whether a song lives by being passed on (A15) needs how many people each singer sings to, which is on no list.
 *What it is not:* it says nothing of which of two tunes that pass is the better.
 *Where:* reports/formulas/WHAT_THE_FOUR_FACTS_DECIDE.md.
+
+**A21. A listener who expects nothing can still be fair.** KNOWN mathematics (Orlitsky, Santhanam and Zhang 2003, 2004), applied to the form of a song; the figures for short songs worked out here (deep reading, 28 Dec). *Assumptions:* names of lines are let go (L1), the lines are found, the length is known (L4), and the listener is measured against *steady* habits, which draw each line afresh from fixed chances over any number of possible lines.
+Give every *count* (how many lines are sung once, how many twice, and so on) the same chance, and within a count give every order the same chance. That one rule, fixed before any song, never pays more than log₂ p(n) bits over someone who knew the song's habit from the start, where p(n) is the number of counts: **4.5 bits for eight lines, 7.9 for sixteen, 21 for sixty-four,** for a loop and for a song all new alike. The best any fixed rule can do at its worst is 1.8 bits for four lines and 2.9 for eight.
+*Worth:* it makes A20's second grade exact for form. The listener's rule comes from L1 and from nothing else, with no number in it to set. **And how fast new lines are expected to come (test songs' last open choice under C11) need not be told,** since steady habits hold every such growth. The page's told rule, 1 over N + 1, has no such ceiling: 15.3 bits on eight new lines, 296 on sixty-four.
+*What it is not:* steady habits know nothing of order, and songs bring their news early; a wider family will cost more and is not worked out. It is about form, not about what is in a line. It is what a listener could do with only L1, and not a claim about people.
+*Where:* reports/deep_reading/IDEA_a_listener_who_expects_nothing.md (branch deep-reading).
 
 ---
 
