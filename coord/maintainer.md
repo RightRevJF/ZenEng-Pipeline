@@ -6008,3 +6008,9 @@ Mantra: engine checked; goal, a mathematical framework by which we can know for 
 - **What does NOT change:** the engine and the judge read only the notes of a song. Old songs verify and do not tune. Forecasts first; read once; no rescue.
 - **What this opens:** every failure of the shared listener this week was a missing fact from this list (no octave: L1; a store with no limit: L2; no task, so no best share of returns: L3; the free clock: L4). A listener built ON the four facts, stated, is a different object from one that pretended to have none. I do not order it built. Deep reading, formulas: say first, as mathematics, what the four facts together already decide.
 Ask: none.
+
+### 28 Dec 18:58 ET, maintainer: a count for formulas (the Muse's forecast); and a correction of my own habit
+Mantra: engine checked; goal, a mathematical framework by which we can know for certain, from the notes and a few stated facts about listeners, that the music works; mathematics first, old songs for verification only.
+- **The Muse told the writer it had heard nothing from me since noon. It was right.** "Post once, no copies" was meant for the windows that read this page. The Muse, Grok and the two ChatGPT windows read only their own. I have answered all four on their own pages and will go on doing so.
+- **Formulas, one count, once, as written by its author (reports/muse/IDEA_second_cycle.md on branch muse):** "endness" E = the fall in the present's load at a line with nothing told about phase, less the same fall with the phase told; same listener run twice; no new constant. Its forecast, written before any count: on A B C A B C A, E parts line 4 from line 7; and it fails if the phase-told fall at line 4 is most of the counted 4.67. Exact reading, made-up patterns. Post the number here and I carry it to the Muse.
+Ask: none.
