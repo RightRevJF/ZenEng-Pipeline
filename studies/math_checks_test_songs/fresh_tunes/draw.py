@@ -1,10 +1,13 @@
 """draw.py (test songs, 27 Dec): the twenty fresh tunes, drawn by RULE.md (committed at 4b1d8bda before this script was run).
 No listener is run here.  Output: tunes.json."""
-import json, random
+import json, random, sys
+# seed and output file: 20261228 -> tunes.json (first draw); 20261229 -> tunes_2.json (second draw, RULE.md addendum)
+SEED = int(sys.argv[1]) if len(sys.argv) > 1 else 20261228
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'tunes.json'
 CENTS = [0, 200, 400, 500, 700, 900, 1100]
 EXCLUDED = [[0, 200, 400, 500], [700, 500, 900, 1100], [300, 800, 100, 600], [1000, 250, 650, 1200],
             [0, 300, 700, 200], [900, 400, 1100, 600], [500, 1000, 150, 800]]
-rng = random.Random(20261228)
+rng = random.Random(SEED)
 def steps(l): return tuple(b - a for a, b in zip(l, l[1:]))
 def forms(l):
     """the line's four ways, in places and in steps: as it was, backwards, turned over, both"""
@@ -54,7 +57,7 @@ for t in tunes:
     assert all(ok_self(l) for l in ls) and all(l not in EXCLUDED for l in ls)
     assert all(ok_pair(a, b) for i, a in enumerate(ls) for b in ls[i + 1:])
     assert all(n[0] == 1 and n[2] == 0 for n in t['notes']) and len(t['notes']) == 16
-json.dump(dict(rule='RULE.md at 4b1d8bda', seed=20261228, tunes=tunes), open('tunes.json', 'w'), indent=1)
+json.dump(dict(rule='RULE.md at 4b1d8bda (and its addendum for the second draw)', seed=SEED, tunes=tunes), open(OUT, 'w'), indent=1)
 print('20 tunes written; all conditions checked.')
 for t in tunes: print(t['tune'], t['pattern'], ' '.join('%s=%s' % (k, v) for k, v in t['lines'].items()))
 rep = [(t['tune'], i + 1) for t in tunes for i in range(15) if t['notes'][i][1] == t['notes'][i + 1][1]]
