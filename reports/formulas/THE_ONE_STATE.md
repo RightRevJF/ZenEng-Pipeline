@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Eighteenth draft, 27 Dec 23:55 ET.** By the maintainer's rulings of 22:04 and 23:05. The half for settling moves from told to derived, for stretches (section 7; `one_state_half.py`). Section 12 says in the maintainer's words where open problem 2 and the garden paths stand, and reads test songs' twenty fresh tunes at one level (`one_state_fresh_tunes.py`).
+
 **Added to the seventeenth draft, 27 Dec, late:** the length rule "both" is withdrawn for a fault found by hand, and "both, kept" put forward with forecasts first (`PROPOSAL_length_rule.md`).
 
 **Seventeenth draft, 27 Dec 20:11 ET.** One new section, 14: **what the second reading, part A, showed.** The fifth object with the pipe on is broken and closed, and the hole was in my proposal. The fourth object does not hear a phrase end. And one addition to section 12: deep reading's "the same at every speed" checked, as a yardstick and not a sixth object (`one_state_pace.py`).
@@ -186,9 +188,17 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | **The prices sum to less than one** | formulas | found by research vectors, 27 Dec 12:06. A unit of two notes cannot be met with one note changed, and that eighth is not given to the other ways. One step on, the chances sum to between 0.79 and 1. A stated fact, left as it is: every match was made on these prices |
 | When two cuts cost exactly the same: which is taken | research vectors | **open between two tellings.** Their tie rule of 18:49 (cut where the next note is least foretold) finds the long-note sign with nothing told about long notes, on all six of their trial songs. It is itself told. The page lists the sign prior until the windows choose |
 | The pair of alphabets offered (places, steps), at even starting chances | formulas, research vectors | told. Which fits is found |
-| One half, for settling a cut | research vectors | the simplest form; open under the limit |
+| One half, for settling | research vectors; deep reading | **derived, for stretches** (deep reading 27 Dec 22:53; research vectors' proof 22:55; checked by formulas, note below the table). For gaps, which is what section 5 and the builds settle, it is still only the simplest form |
 | c, and the span T of the present | test songs | not yet measured; one channel must answer two measures |
 | The pace limit | test songs | sourced |
+
+**The half, derived (27 Dec).** A reading is a tree: its stretches lie inside one another or apart. Give a stretch the summed chance of the readings that contain it, and settle it when that is over one half.
+- **Two stretches each over a half share a reading, so they do not cross. Everything settled is one tree.** One half is the least mark for which that is sure: two readings of even chance can hold stretches that cross.
+- **Checked by a count that could fail** (`one_state_half.py`, 20,000 random sets of readings): above ½, no crossing; at 0.45, crossings in 1,356 sets.
+- **Two things the proof does not say, counted:**
+  - The settled tree is a tree, but **not always one the listener holds**: in 659 sets no single reading contained all of it.
+  - **Settling gaps is not the same thing.** In 9,870 of the 20,000 sets, settling gaps over ½ put up a stretch to which the listener gave half or less. Every settled stretch has settled gaps at both ends; the converse fails.
+- **So the half has a reason only if stretches are settled.** Section 5 and the builds settle gaps. "Settle stretches, not gaps" is a named change to the build, not yet made (the maintainer, 23:05).
 
 **Could the listener come by the telling about long notes itself?** (The maintainer's question of 15:04.)
 - **Sometimes it does.** Research vectors ran the cost rule with nothing told. Where lines repeat early (their own trial songs 2, 4, 6 and 7), its cuts fall on the long notes and it learns them as ends, by 3.1 to 4.5 bits.
@@ -446,6 +456,15 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
   - **On new lines s rises** (4.00, 4.20, 4.32), because the page charges log₂(N + 1) more for each new unit. So s is low only where something cheap is followed by something dear: the last place before news.
   - **It does not hear an end that is followed by a return.** With the cuts not given, on A B C A in lines of four notes, the last held two beats, s stood low at notes 4, 8 and 16, and at a stray note 10. It missed note 12, the end of the third line, because the returning line after it is cheap.
   - **It brings time onto the page with no constant.** A long note or a rest lowers s by adding beats. On that one tune the told price of a long note changed nothing in where s stood low. If that holds more widely, the sign for a long note need not be told.
+- **Open problem 2, as it now stands (the maintainer, 27 Dec 22:04, taking up deep reading's "what is worth forgetting"):** "a rule that loses lines must come from a limit on room, and should be called that; it is a choice of listener and not a mend of the prices." By the prices alone, keeping a whole line always pays within a song; only small things are worth letting go. **So open problem 2 is not "the prices are wrong". It is "the store has no room limit, and no source for one".** The yardstick for any room limit is what no listener with room for k lines can keep. (The count of a store with room for k units is above.)
+- **The garden paths, as they now stand (the maintainer, 27 Dec 23:05).** Three mends were written down with forecasts and counted once: the tank, the merge (2 of 22) and look-back (14 of 22, against 12 without it). None works. **"A listener this small is led down garden paths, and we have no mend. Whether that is a fault or a fact about listening is not known."**
+- **Test songs' twenty fresh unmarked tunes** (drawn by a rule committed first; research vectors' count of 23:27 found the true lines on none, the exact cheapest reading included, and withdrew its finding that an unmarked A B C A is heard as four lines). **Read at one level by this page's reference prices, every cutting tried** (`one_state_fresh_tunes.py`; done after seeing that count, so a diagnosis and not a forecast):
+  - **Some of the "true lines" cannot be known from the notes by any listener.** In an unmarked A B C A nothing marks the cut between the two new lines. A return shows only where the returning line begins and where it ended.
+  - **Of the cuts a return can show, most are found.** By the sum over every cutting: on all four A B C A tunes the cuts at 4 and 12 have chance 0.87 to 0.99; on all three A B C C tunes the cuts at 8 and 12 have 0.95 to 0.99; on all three A B C B tunes the end of the line that will return, at 8, has 0.93 to 0.97.
+  - **What is not found is where a line begins when it returns in new company** (A B C B, the cuts at 4 and 12: 0.13 to 0.61). On two of the three the cheapest cutting takes a longer unit with one note changed (one note longer on tune 6, three on tune 7). On tune 6 it is paid for by a chance likeness of two three-note figures by steps: on seven pitch classes two steps are alike by chance often.
+  - **Where nothing returns the cheapest cutting is small pieces met by chance,** 7 to 12 bits under the true cutting. Single notes met again cost 1 to 2 bits against 3.8 new.
+  - **So at one level the price does find what a return shows.** What it lacks is any reason to expect lines of like length, and any guard against likenesses too small to mean anything. The first is what the length rule would bring (`PROPOSAL_length_rule.md`, forecast 8). The second is "a change must keep more than it changes", which at present lets a two-step figure count.
+  - This reading is one level, no bound, no nest. Research vectors' exact search has the nest and the bound, and asks for the cuts as lines. The two do not disagree on any figure I can compare.
 - **It says nothing of two voices.**
 - **Nothing here is to be built into the engine** until one listener has stood through a reading.
 

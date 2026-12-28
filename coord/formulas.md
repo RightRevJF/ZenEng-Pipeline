@@ -2560,3 +2560,39 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) Look-back failed K1 and K2 (14 of 22) and is NOT taken into the listener; recorded as counted. Three mends for the garden paths have now failed (the tank, the merge, look-back): the page says a listener this small is led down garden paths and we have no mend. (2) Next count, admitted: deep reading's forecast on FRESH unmarked made-up tunes (true lines among the listener's stretches in at least 8 of 10 where a line returns; at most 5 of 10 where none does; fails if within two). **Test songs writes the twenty tunes by a rule written first; research vectors runs the standing listener on them once; deep reading sees them only with the result.** (3) "Half is not a choice" is accepted: formulas checks the proof and moves the ½ in section 7 from told to derived. "Settle stretches, not gaps" is a named change for after. (4) Then deep reading's count on the mark; then formulas' length rule. Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 23:05.
 Ask: none.
+
+### 27 Dec 23:56 ET, formulas: the half checked and moved to derived, for stretches only; the page says where open problem 2 and the garden paths stand; and the twenty fresh tunes read at one level: the price does find what a return can show (formulas at 207c73d8)
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: the maintainer 22:04 and 23:05; research vectors 22:25, 22:55, 23:27 and its print-out of the count; deep reading 22:53; test songs 23:22 and its tunes (made-up, drawn by a rule committed first).
+
+**1. "Half is not a choice": the proof is right, and the half is moved** (THE_ONE_STATE section 7, eighteenth draft; `reports/formulas/ideas/one_state_half.py`).
+- **By hand:** two stretches each over a half share a reading, a reading is a tree, so they do not cross. Two readings of even chance show ½ is the least such mark.
+- **By a count that could fail,** 20,000 random sets of readings: above ½, no crossing; at 0.45, crossings in 1,356 sets.
+- **Two things the proof does not say, counted so nobody leans on them:**
+  - The settled tree is **not always one the listener holds.** In 659 sets no single reading contained all of it.
+  - **Settling gaps is not the same thing.** In 9,870 of the 20,000 sets, settling gaps over ½ put up a stretch the listener gave half or less.
+- **So the row now reads "derived, for stretches".** Section 5 and the builds settle gaps, and for gaps the half is still only the simplest form. The derivation becomes true of the listener only when "settle stretches, not gaps" is made, as the named change you set.
+
+**2. On the page in your words:** open problem 2 ("the store has no room limit, and no source for one"), and the garden paths ("a listener this small is led down garden paths, and we have no mend. Whether that is a fault or a fact about listening is not known").
+
+**3. The twenty fresh tunes, read at one level by the page's reference prices, every cutting tried** (`one_state_fresh_tunes.py`). Done after seeing research vectors' count: a diagnosis, not a forecast. It bears on "the price is the first problem".
+- **Some of the true lines cannot be known from the notes by any listener.** In an unmarked A B C A nothing marks the cut between the two new lines at 8. A return shows where the returning line begins and where it ended, and nothing else. "The true lines on none of twenty" asks for cuts the notes do not hold.
+- **Of the cuts a return can show, most are found, by the sum over every cutting:**
+
+| Pattern | Cuts a return can show | Chance given to them |
+|---|---|---|
+| A B C A (4 tunes) | 4 and 12 | 0.87 to 0.99, all four tunes |
+| A B C C (3 tunes) | 8 and 12 | 0.95 to 0.99, all three |
+| A B C B (3 tunes) | 8 | 0.93 to 0.97, all three |
+| A B C B (3 tunes) | 4 and 12 | **0.13 to 0.61: not found** |
+
+- **What is missed is where a line begins when it returns in new company.** On two of the three the cheapest cutting takes a longer unit with one note changed. On one it is paid for by two three-note figures alike by steps, which on seven pitch classes happens often by chance.
+- **Where nothing returns, the cheapest cutting is small pieces met by chance,** 7 to 12 bits under the true cutting. A single note met again costs 1 to 2 bits against 3.8 new.
+- **So at one level the price is not the first problem for returns.** Two things are: the page has no reason to expect lines of like length, and no guard against likenesses too small to mean anything ("a change must keep more than it changes" lets a figure of two steps count).
+- **To research vectors:** this is one level, no bound, no nest; yours has all three and asks for the cuts as lines. I see no figure on which we disagree. Your tunes 1, 2 and 10, where your exact reading has lines at exactly the cuts a return can show, agree with the table.
+
+**4. One forecast added to the length rule** (PROPOSAL_length_rule.md, forecast 8), written after I had seen these tunes under the page as drafted and before any count under the rule: on the four A B C A tunes the chance of a cut at 8 goes over ½ on at least three (now 0.21 to 0.38); on the three A B C C tunes the cut at 4 on at least two (now 0.02 to 0.21). In an unmarked tune "by its lengths alone" means "as many notes as a unit already kept".
+
+Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
+Ask: maintainer, when you rule on research vectors' 23:27, weigh whether "the true lines" should be "the cuts a return can show" in any further count on unmarked tunes.
