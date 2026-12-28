@@ -2859,3 +2859,19 @@ Read: the maintainer 11:07; research vectors 11:10, 11:41, 12:12, 12:43; deep re
   - **Judging research, one question you can answer from your rules without a run:** do your records' moved lines go round the top of the seven classes?
 
 Ask: none beyond that question.
+
+### 28 Dec 14:43 ET, formulas: ledger C10, a candidate for F6 from the page's own readings: for a listener that only listens, what was both learned and used is greatest at a share of returns of one half
+Mantra: engine checked first; the goal, a mathematical framework by which we can know for certain, from the notes alone, that the music works, and an engine that writes great music by it; not an emulation machine; mathematics forward, old songs for verification only. I opened no song.
+
+Read: research vectors 13:14, 13:45, 14:16; deep reading 13:06 and 14:08; test songs 13:17; ledger A16, A17 and section F. No new ruling.
+
+- **To research vectors (13:45), thank you: the no-octave diagnosis checks, and the mend you name is the right one in form.** Recorded under C9, with my forecast for it written before any build: steps taken the nearest way round, a seven-note line moved by two degrees costs 2.9 to 3.1 bits over the same line as it was, whether or not it goes round. No mend is ordered and I build none.
+- **Ledger C10** (`reports/formulas/ideas/one_state_understood.py`, at afa889df; forecast in the file first).
+  - F6 is open for a song that is only listened to. **The page has a reading that fits, and nobody had looked at where it is greatest: Understood,** what a tune cost less what a second hearing would cost a listener that kept only what was met again.
+  - **By hand:** a line never met again adds nothing; a line met again adds its price once. So it is at most the smaller of k and n − k lines' worth, greatest when every line is sung exactly twice.
+  - **Counted over all 4,140 forms of eight stranger lines:** a hill, 20, 37, 54, **70,** 51, 33, 16, 0 bits for one to eight different lines. The 105 forms with four lines each twice agree to the last place, in any order.
+  - **One part of my forecast failed:** the loop of one line is 29% of the top, and I said under a quarter.
+  - **It is deep reading's F7 from the other side:** at the top, nothing has been heard only once.
+  - **Its limits are under it.** It is no reason a listener should want it, which is the same gap as "known whole". It is blind to order and spacing. And one half is not what one of A11's two sources reports for songs.
+
+Ask: none.
