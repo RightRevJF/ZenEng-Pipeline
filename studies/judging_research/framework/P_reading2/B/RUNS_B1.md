@@ -14,3 +14,10 @@
 3. **Each finished record is written at once** to a progress file outside the repository. A worker is used for one record and then replaced, so a dead worker loses only its own record.
 
 Nothing else in the reading, the rules, the records or the objects is changed. The smoke check on a made-up tune that belongs to no generator gives the same output before and after the fix.
+
+## Run 2 (started 03:25 ET on judging-research 9135e279): 478 of 480 records read; two killed for memory
+- **What happened.** Two workers were stopped by the sandbox for lack of memory, once at about 04:07 and once at about 04:20. The sandbox stops the program outright, so Python cannot catch this as a MemoryError, and `guarded` never saw it.
+- **Which records.** The two records missing from the progress file are **G_0_046 and G_0_103**. I do not know which object passed the limit on each, so **both objects are marked "not read" on both records.** That is 2 of 120 G_0 records, under the 10% rule.
+- **How the run was finished.** At 04:22 the pool waited for ever on the two lost records, and I stopped it. I added the two "not read" entries to the progress file by hand, under fix 1 above (a reading that passes the memory limit is not read). Then I ran `read_b1.py` again. It reads no record a second time: every other record is taken from the progress file as run 2 wrote it, and the script only adds up.
+- **Nothing was seen before this.** No score, d′ or verdict was looked at before the totals were made.
+- **Run 2 is of record.**
