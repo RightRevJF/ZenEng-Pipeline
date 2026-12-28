@@ -1,0 +1,4 @@
+S=1 states, n=3: listeners 9, on A^n none breaking the property: True; echo on A^(n-1)B breaks it: True
+S=2 states, n=4: listeners 1296, on A^n none breaking the property: True; echo on A^(n-1)B breaks it: True
+S=2 states, n=5: listeners 1296, on A^n none breaking the property: True; echo on A^(n-1)B breaks it: True
+S=3 states, n=5: listeners 531441, on A^n none breaking the property: True; echo on A^(n-1)B breaks it: True

@@ -14,6 +14,8 @@
 
 ## A. Things that are certain: true of every possible listener, from the notes alone
 
+*Precision by deep reading, 28 Dec (see A18):* the heading says more than the section holds. None of these entries is about one tune by itself, and none could be. Each is true of every listener *under the assumption it names:* that the listener must cope with every filling of a form (A1, A9), or knows a stock of lines (A3, A4, A17), or lets names or direction go (A2, A6), or has a stated thing to gain (A11 to A16).
+
 **A1. What no listener can keep.** PROVED (deep reading, 27 Dec; formulas confirmed it equals the shared listener's own "Foretold", in bits).
 At any moment in a tune, count the lines heard so far that will come back later. No listener with less room than that can follow the tune without losing something, however clever it is, even if it knew the future. Where the count falls to nothing, everything heard so far can be let go at no cost: that is an ending in the strict sense.
 *Worth:* a statement about a tune that needs no model of a listener and no constant. It can only say "this cannot be followed"; it cannot say a tune is good. *Likely kin of known ideas* (the depth of a stack needed to parse; "excess entropy" in information theory); we do not claim it as new mathematics.
@@ -125,6 +127,19 @@ A line can be heard to end at its own last note only if no other line of the sto
 *Worth to a songwriter:* if a short line is to sound finished, let no longer line in the song begin with it. Or teach the short line first and then let it go on: that is a surprise just where the listener had let go.
 *What it is not:* it does not say how a listener learns the stock at a first hearing, nor that a closed line feels at rest.
 *Where:* reports/deep_reading/IDEA_an_end_heard_at_once.md (branch deep-reading).
+*Amended 28 Dec after research vectors' check (14:16):* "parted in only one way" must hold for *every* string of lines from the stock, not only for the song heard. The new stock is *other* lines with the same lengths: it is never the number or the length of the lines that forces a wait, it is which lines. And the songwriter's sentence forbids only a short line that is the *whole* beginning of a longer one. Two lines that start alike and then part, as a phrase and its answer do, are not touched by it.
+
+**A18. To listen is to let differences go.** PROVED (deep reading, 28 Dec; short). (i) is kin to Watanabe's theorem of the ugly duckling (1969); (ii) is KNOWN (the maximal invariant); (iii) is not known to us from elsewhere.
+(i) *With nothing assumed of the listener, the notes of one tune settle nothing but its length.* For any two tunes of the same length and any listener, there is another listener of the same room that responds to the first tune just as the first listener does to the second, and the other way about. (ii) *What a listener lets go decides what it can hear.* If it takes some changes as no change (a tune moved, names exchanged), it can respond only to what those changes leave alone. A listener that lets names go hears only which things are the same as which: for lines, the form. (iii) *If it lets names go and has no limit on room,* then what is true for every such listener is only where the *new* things come. A B C A and A B C B come to the same. What parts them for certain is a limit on room.
+*So:* news and return come from sameness, near and far from room, enough and too much from the task.
+*What it says of the goal:* "for certain, from the notes alone" cannot be had in the strict sense. It can be had from the notes and three facts about people: what they take as the same, how much they can carry, and what they are to do with the song.
+*What it is not:* sameness here is all or nothing, and in people it has degrees. It does not say which want is right.
+*Where:* reports/deep_reading/IDEA_to_listen_is_to_let_differences_go.md (branch deep-reading).
+*Checked by test songs, 28 Dec (research vectors found the same at the same time, and asked that this form be the one entered):* (i) and (iii) stand as stated, but both rest on a listener that **knows where it is in the tune at no cost.**
+- Charge that clock to room and (i) fails, even at no room. Take the echo, which gives back each note it hears and holds nothing. On A A … A (n notes) against A … A B, any listener that matches it without a clock must count to n, which takes about log₂ n bits.
+- More: every clockless listener of S states, fed one note over and over, runs into a cycle. So its last response on A … A repeats one of its last S responses, and the echo breaks that on A … A B. **Something is then true of one tune for every listener of that room and false of the other.**
+- Checked by brute force over every clockless listener of 1 to 3 states on 3 to 5 notes, with no exception: studies/math_checks_test_songs/ideas/a18_clock_check.py.
+- *So:* without a free clock, a limit on room alone already lets repetition speak. **Where in the song one is** would be a fourth fact about people. (iii)'s swap needs the clock too, and its "no limit on room" grants it.
 
 ---
 
@@ -254,6 +269,7 @@ A wait of two beats or more before the next syllable comes inside a line 0.3 tim
 
 - **F6. Is there a best point inside the limit of A9?** The limit gives a region with an edge and no best point. A best point needs a second quantity that a listener gains and that carrying trades against. News is the candidate. Nothing is proved. (Deep reading, 28 Dec.) *Added 28 Dec, later:* one such quantity is proved in A11, the number of lines known whole. What is still open is why a listener should care for whole lines and not half-known ones. *Added 28 Dec:* closed by A12 for songs that are to be sung back. For songs that are only listened to it is open, and A12 shows that foretelling alone cannot supply it. *Added by formulas, 28 Dec:* a candidate for the song that is only listened to is C10: what was both learned and used. Its best share of returns is one half, every line twice, which is also F7's place where nothing has been heard only once.
 - **F7. Do the end and the bridge want the same place?** If a song can stop where nothing new is expected, that is also where a new line surprises most. True on paper by the way the number is made; whether the ear works so is untested. (Deep reading, 28 Dec, IDEA_the_end_and_the_bridge_want_the_same_place.md.)
+- **F8. Does a limit on room choose what is taken as the same?** A listener with too little room must let some differences go. Whether room alone would pick the ones people do let go (where a tune sits, how fast it goes, the octave) is not known. If it did, two of the three facts in A18 would be one. (Deep reading, 28 Dec.)
 
 ---
 
