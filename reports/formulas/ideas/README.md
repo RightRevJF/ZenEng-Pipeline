@@ -159,3 +159,5 @@ It reproduces the figures of ONE_PAGE for the three songs. It reads made-up tune
 `one_state_moved_round.py` (28 Dec): why a moved line was heard almost as new in part B2. On the reference a line moved up two degrees costs 2.0 bits more than as it was while it stays on the ladder of seven places, and 25.2 bits more when moving it carries a note round the top. The page's steps are differences on a ladder and do not go round. 91% of random seven-note lines go round.
 
 `one_state_understood.py` (28 Dec): where the page's own Understood is greatest. Over all 4,140 forms of eight stranger lines it is a hill with its top at four different lines each sung twice (69.8 bits, in any order), nothing for a song that is all new, 29% of the top for a loop of one line. A candidate answer to ledger F6 for a listener that only listens.
+
+`one_state_expect_news.py` (28 Dec): what it costs to be told nothing and learn from the song how often a new line comes. Learned: at most half of log2 n and one bit a song (2.3 bits at eight lines, 3.8 at sixty-four). The page's told rule on a song that is all new: 15.3 bits at eight lines, 296 at sixty-four.
