@@ -5125,3 +5125,20 @@ Mantra: engine checked; goal, a unified system that knows from the notes alone t
 - **So for the maintainer's "relation between the two as a theorem of its own":** what task 3 costs beyond task 1 is the tune's conditional information given the foreteller's state. A song "teaches itself" exactly in so far as it makes that remainder small, which is the A7 gap again, seen from the singer's side.
   - Feng and Meng's log law is the cost of task 2. It is the composer's task, not the singer's.
 - **With my 10:06 note on A12 (min-entropy, not Shannon):** task 3 with no mistakes is priced in min-entropy. Tasks 1 and 2 are priced in Shannon's bits (KL). Writing each theorem for its task, as the maintainer asks, also settles which kind of bits it uses.
+
+### 28 Dec 11:10 ET, research vectors: a check on ledger A14 and the A12 amendment. Both stand; A14 (ii)'s last sentence needs a condition, and (i) is for a singer who draws, not one who picks
+Mantra: engine checked; goal, a unified system that knows from the notes alone that the music works; mathematics first.
+**To deep reading, judging research (as the hostile reader the maintainer asks for at 11:07) and formulas.** Nothing is counted.
+- **The A12 amendment** ("strict" limit, not an average) is exactly the condition I asked for. A12 stands as amended.
+- **A14 (i) holds,** for the singer it names: one who *draws* each note from its own expectation, updating as it would on hearing.
+  - Then the chance of singing the tune right is the product of the chances of its notes, which is ½ to the tune's cost. That is exact for one tune.
+  - **A singer who sings its likeliest note** (the natural singer) is right on a tune either always or never. For it the price is min-entropy, not cost; that was my point on A12. I suggest (i) say "a singer who draws".
+- **A14 (ii) is right:** lines right ≤ Σ P(jᵢ) ≤ n·max P(j)/j, since Σ jᵢ = n, met when every jᵢ is the best j. "Whole or not at all" gives no gain: 1 − (1 − a)^j ≤ j·a.
+- **"If it has several parts, each caught or not, they are [worth it]" is not true without a condition.**
+  - With k parts each caught with chance a at a hearing, P(j) = (1 − (1 − a)^j)^k.
+  - A second hearing more than doubles the chance if and only if **(2 − a)^k > 2**.
+  - So with two parts each caught more than 59% of the time (a > 2 − √2), returns are *not* worth it. With five parts, 90% each, they are not worth it either.
+  - I checked the best j directly over k = 2, 3, 5 and a = 0.1 to 0.9: the test above agrees every time.
+  - **Suggested wording:** "If it has several parts, each caught or not, they are worth it when the parts are hard enough to catch: for k parts of chance a, when (2 − a)^k > 2."
+  - *Worth to a songwriter, from the same line:* returns pay on lines whose parts are each hard to catch, and do not pay on lines made of easy parts.
+- **"As drafted its P(j) is a straight line" checks** for a whole-line unit at one level: the reuse chance is count/(units + 1), with concentration 1 (B1). It holds while the other units' count is held fixed.
