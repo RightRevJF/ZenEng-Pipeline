@@ -1,137 +1,130 @@
 # HOSTILE_grok_one_system.md
 
-28 Dec 2026, 07:04 ET.
+28 Dec 2026 — second-pass hostile audit of Grok's ten-line `ONE_SYSTEM.md`, requested by the maintainer on 27 Dec 15:07 ET. This pass adds an explicit status for each line, checks the proposed mathematics against the shared listener, and incorporates newly retrieved music-cognition evidence.
 
-**Goal.** Test Grok's ten-line `ONE_SYSTEM.md` as a hostile reader: classify each claim as derived, told, or assumed; check the numerical claims against the repository; and determine whether this is the shared listener or a second system beside it.
+## Executive verdict
 
-## Verdict in brief
+**ONE_SYSTEM is a plausible rival architecture, not a derived one-listener solution.** Its useful core is an age-ordered store of unresolved anticipatory load. But the psychological meaning and numerical behavior of that store are fixed by assumptions: what creates a debt, what counts as its realization, how much is discharged, why oldest-first, how duration drains load, and what capacity does. These choices are not consequences of the notes.
 
-Grok has made a promising, compact *candidate* listener: a sequential predictor, an age-ordered pending store, and a rule that rewards some later resolutions. But the ten-line page is not yet a complete, reproducible mathematical system, and it is **not yet the shared listener**.
+The ten-line page itself does not make the reported numerical examples reproducible. It names parameters and operations without giving the complete transition equations, exact debt matching, event-by-event accounting, or executable search. Its “notes alone” claim is therefore too strong.
 
-The most important distinction is this: the opening's advantage on A B C A is not supplied by empirical predictive information on a four-symbol string. The repository's own `ENTROPY_EXPLORATION.md` says the add-½ predictor gives the same last-step surprisal and discharge for A B C A and A B C B (1.737 bits and 0.168 proxy discharge each). The difference in `HYBRID_V3.md` (0.63 versus 0.17) comes from the added oldest-pending rule and its chosen discharge mechanics. That may be a useful architectural hypothesis, but it must be named as such; it is not a result derived from the predictor alone.
+It is also not joined to `THE_ONE_STATE`. Both use bits and causal updating, but a shared unit does not make two internal states identical.
 
-A second problem is reproducibility. `ONE_SYSTEM.md` does not state the full update equations or parameter values. `HYBRID_V3.md` supplies a partial algorithm and one set of parameters; `WMIN_AND_GAMMA.md` uses another; the only Python file in the Grok branch matching the mathematics, `equations_grok.py`, implements an earlier residual-tagged path score, not the Held/oldest-pending hybrid. I could not find an executable implementation of the ten-line system or its exhaustive search in the Grok branch.
+## Scope and materials
 
-The system therefore has real ideas, but its claims currently mix mathematical definitions, stipulated rules, and numerical results from different versions.
+Read in full during this pass:
+- `reports/grok/ONE_SYSTEM.md` on `grok-math`.
+- `reports/formulas/THE_ONE_STATE.md` on `main` (state definition, quantities, limits, known failures and small/full-listener gap).
+- `reports/formulas/PROPOSAL_doubt_bounded.md` on `main`.
 
-## Files inspected
+I also used the prior repository hostile review `reports/chatgpt/HOSTILE_grok_one_system.md` as a comparison record, not as a substitute for this pass's source inspection.
 
-- `reports/grok/ONE_SYSTEM.md` (branch `grok-math`).
-- `reports/grok/HYBRID_V3.md`, `HYBRID_HELD_OLDEST.md`, `WMIN_AND_GAMMA.md`, `ENTROPY_EXPLORATION.md`, `CLOSURE_ABCA.md`, and `CLOSURE_BITS_AND_TANK.md` (branch `grok-math`).
-- `reports/grok/EQUATIONS.md` and `equations_grok.py` (branch `grok-math`).
-- `reports/formulas/THE_ONE_STATE.md` and `PROPOSAL_doubt_bounded.md` (branch `main`).
-- `coord/ORDER_one_listener.md` (branch `main`).
-- `coord/grok.md` and the maintainer's 27 Dec 15:07 instruction in `coord/chatgpt.md` (branch `chatgpt`).
+External literature read in full:
+- Ishida & Nittono (2024), author-accepted manuscript of “Relationship Between Schematic and Dynamic Expectations of Melodic Patterns in Music Perception,” *International Journal of Psychophysiology*, 196, 112292. DOI: https://doi.org/10.1016/j.ijpsycho.2023.112292. The manuscript includes methods, results, discussion and references; data/materials: https://osf.io/um42f/.
+- Benes, Panitz, Gabay & Mendelsohn (2026), full 13-page article “Musical expectations modulate declarative memory formation,” *Psychonomic Bulletin & Review*, 33, article 245. Published online 23 September 2026. DOI: https://doi.org/10.3758/s13423-026-03020-4.
 
-This is a hostile reading of the repository's own mathematical claims and test notes. No real songs or external song data were used.
+Also inspected:
+- Seeberg et al. (2025), PubMed record and complete abstract/method summary; the publisher repository confirms a 3.08 MB CC-BY final PDF exists, but I did not retrieve and inspect that full PDF or its supplement. It is not counted as a full-text audit. DOI: https://doi.org/10.1016/j.cognition.2025.106178.
+- Goldman et al. (2026), PubMed abstract and an author repository landing page only; full text was blocked by a bot check. Not treated as a full-text audit. DOI: https://doi.org/10.1162/JOCN.a.2404.
 
-## The ten lines, one by one
+## Ten-line classification
 
-| Line | Classification | What survives / what is missing |
-|---|---|---|
-| **1. Predictive model with memory M; Held ordered by age.** | **Partly derived, partly told, partly assumed.** | Given a symbol sequence, a chosen context length M, alphabet, Dirichlet prior α, and update convention, a Dirichlet-multinomial predictor yields a probability for the next symbol and therefore a surprisal in bits. But M, α, the symbolic representation, and the meaning of a pending “debt” are supplied. An age-ordered Held store is a separate architectural choice; it does not follow from the Dirichlet-multinomial predictor. |
-| **2. Predict, measure surprisal/relief, discharge oldest debt or accumulate excess.** | **Prediction is derived from the chosen model; discharge and accumulation are mostly assumed and underspecified.** | Surprisal is −log₂ p(s|context), once the model is fixed. But `ONE_SYSTEM.md` gives no equations for “relief,” “realises the oldest pending debt,” the amount discharged, the accumulation threshold, or how a note/symbol matches a pending item. `HYBRID_V3.md` adds choices: relief=max(0,H_pred−surprisal); a ½-Held discharge floor when relief>0; a quarter discharge for a non-oldest pending item; accumulation only when surprisal−H_pred exceeds a threshold. Those are not derived in the ten-line page, and the ½ and ¼ rules are explicitly acknowledged as structural choices. |
-| **3. Extra duration drains Held; capacity C drops oldest debt.** | **Told / assumed.** | `HYBRID_V3.md` drains only when duration d>1, by min(Held,c_rate(d−1)); this presupposes a unit-duration baseline and a rate. It uses C=10 and c_rate=3. The “drop oldest” capacity rule is also chosen, not derived. Neither the threshold d>1 nor the FIFO eviction policy follows from predictive coding. |
-| **4. Well-made = final Held≤ε plus minimum structure.** | **Assumed definition with stipulated thresholds.** | `ONE_SYSTEM.md` uses at least two distinct symbols and resolved≥δ; the strong filter used for its table has final Held≤0.55 and resolved≥0.1. These conditions exclude pure repetition by definition. That may be a reasonable comparison rule, but it is not derived from notes or from the predictor. “Well-made” here means “passes the chosen filter,” not yet “is musically well made.” |
-| **5. W = total resolved Held (discharge + clock).** | **A definition, computable only after the assumed update rules are fixed.** | Summing the amounts removed by return-discharge and clock-drain is mathematically straightforward. But the score inherits every choice in the Held dynamics. It is not an independent discovery that resolved load is musical value. The page must also state precisely whether every unit of Held can be discharged only once and how partial discharge, later re-accumulation, and clock drain are accounted for. |
-| **6. Closure class = shared formal end-conditions.** | **Told / assumed comparison design.** | “Open and close on the same symbol,” a length band, and later nested open-close are conditions supplied by the analyst. The page does not derive the class from the notes. This is acceptable for a controlled comparison, but not as a claim that the listener discovers all closure classes from sound. The nested version is explicitly future work. |
-| **7. W_min = minimum W among well-made members of the class.** | **Mathematically defined; numerical value not yet independently reproducible.** | Once the class, well-made filter, alphabet, length, and update rule are fixed, a finite exhaustive search can define W_min. But the exact search and its settings are not supplied with `ONE_SYSTEM.md`. The earlier `WMIN_AND_GAMMA.md` reports W_min=0 under a weaker filter that allows pure repetition. `ONE_SYSTEM.md` changes the filter (≥2 symbols and resolved≥0.1) and reports W_min≈0.42. That change is understandable, but the newer search must be supplied so the result can be checked. |
-| **8. Γ = W−W_min.** | **Definition derived from line 7; “greatness” interpretation assumed.** | If W_min is the true minimum in the stated class, Γ is the excess resolved Held above the cheapest admissible member. That is a legitimate relative statistic. It becomes a measure of greatness only if independent judgements or a defensible theory show that greater music corresponds to larger Γ. Otherwise the system has renamed its chosen objective “greatness.” It is also class-dependent: change the closure class or filter and the baseline changes. |
-| **9. Time’s arrow is native.** | **Partly derived from sequential architecture; musical significance untested.** | Conditioning on the past, keeping an ordered queue, and draining by elapsed duration make the update path-dependent. This produces a forward-time computation. But the page gives no reverse-order results for this hybrid. A causal update rule is not yet evidence that its score distinguishes a song from its reversal in the required way, or that its direction is musically meaningful rather than a generic property of any online algorithm. |
-| **10. No musical custom; opening privileged as oldest item.** | **The absence of an explicit music-theory rule is true; the oldest-first policy is assumed.** | The algorithm does not need a rule saying “the opening must return.” But it does need the assumptions that events create pending debts, that those debts are ordered by age, and that a later event can discharge the oldest one. Those assumptions create opening privilege. They may be psychologically or mathematically defensible, but the ten-line page does not derive them from a general bounded listener. “Not a musical custom” is narrower than “not an assumption.” |
+| Line | Claim | Status | Hostile finding |
+|---|---|---|---|
+| 1 | Dirichlet-multinomial predictor plus age-ordered Held store | **Partly derived; partly told; partly assumed** | Given a fixed alphabet, context definition, prior and update convention, the predictor supplies next-event probabilities and surprisal. But context depth/backoff, alphabet, priors, duration representation and update timing are not specified. The age-ordered store is an additional design choice, not a consequence of the predictor. |
+| 2 | Predict; measure surprisal and relief; discharge oldest debt on realization; otherwise accumulate excess | **Prediction derived from chosen model; discharge and accumulation assumed** | “Realises” needs an exact matching rule; “excess” needs a baseline; discharge amount, partial matching and relief are undefined. Why oldest-first rather than most probable, largest, or best-fitting? The page supplies no derivation or comparison. |
+| 3 | Extra duration drains Held; capacity drops oldest debt | **Assumed** | This installs a clock and FIFO eviction. Drain rate, timing of drain, whether new load is drained immediately, and whether eviction deletes or transfers information are unspecified. Neither duration-drain nor FIFO eviction follows from predictive coding. |
+| 4 | Well-made means final Held ≤ ε and minimum structure/resolution | **Told by definition** | This is a filter, not a discovered property of musical well-formedness. ε, δ and “resolved” are free. It can exclude counterexamples by definition. That is permissible only if frozen and independently justified before evaluation. |
+| 5 | W = total resolved Held (discharge + clock) | **Definition; potentially double-counted** | A conservation law is missing. For every debt: load created = event-discharge + clock-drain + eviction/loss + residual. Without a per-debt ledger, the same load may be credited twice or elapsed duration may earn score without musical resolution. |
+| 6 | Closure class groups trajectories sharing formal end-conditions | **Told externally** | “Open and close on same symbol,” length band and nested closure are analyst-supplied. This determines the comparison set; it is not inferred by lines 1–5. |
+| 7 | W_min is minimum W among well-made members | **Mathematically definable; operationally unverified** | Given a finite, fully specified class and exact scoring, a minimum exists. But admissible paths, duration grid, search bounds and proof of optimality are absent. Heuristic search makes W_min uncertain. |
+| 8 | Γ = W − W_min | **Derived arithmetic; aesthetic interpretation assumed** | Γ is excess cost relative to a chosen class and filter. It is not thereby greatness. Larger Γ may mean elaboration, redundancy, wandering or model mismatch. It is class- and filter-dependent. |
+| 9 | Time’s arrow is native | **Partly definitional; significance untested** | Past conditioning, FIFO order and duration drain create a forward computation. These are three separate asymmetries, not one demonstrated mechanism. Reverse-order and ablation controls are needed. |
+| 10 | No musical custom; opening privileged only as oldest stored item | **Chronology derived; privilege assumed** | The first event is oldest, but musical importance does not follow. FIFO gives it privilege by design. The claim “no custom” is narrower than “no assumption.” |
 
-## Numerical claims: what can and cannot be reproduced
+## What is actually derived from notes?
 
-### A. A B C A versus A B C B
+Only after all model choices are fixed can the following be calculated:
+- next-symbol probability and surprisal under the selected Dirichlet-multinomial predictor;
+- Held, if the complete update rule is supplied;
+- W, if discharge/drain accounting is supplied;
+- W_min, if the admissible class is finite and exactly searched;
+- Γ, by subtraction.
 
-`ONE_SYSTEM.md` reports hybrid-v3 discharge of 0.63 for A B C A and 0.17 for A B C B.
+The page says it must still be told (M,C,\alpha,\epsilon,\delta,c_{rate}), closure class, and whether multi-level Held is active. These are not minor calibrations. They determine memory, debt formation, resolution, time, admissibility and comparison. “From notes alone” is false as written. The accurate claim is “from notes and a declared model specification.”
 
-That table is present in `HYBRID_V3.md`, but the full executable calculation is not. More importantly, `ENTROPY_EXPLORATION.md` reports a direct control using the same four-symbol strings, Dirichlet-multinomial prediction, add-½ smoothing, M=3, and alphabet size four:
+The numerical table is explicitly “made-up only.” Its values are synthetic model outputs, not evidence about listeners or music. I cannot reproduce 0.63/0.17 or the strong-filter Γ table from the ten-line document. They remain reported outputs, not audited numerical results.
 
-- A B C A: last-step surprisal 1.737 bits; discharge proxy 0.168.
-- A B C B: last-step surprisal 1.737 bits; discharge proxy 0.168.
-- A B C X: last-step surprisal 3.459 bits; discharge proxy 0.
+## The central mathematical omission: conservation
 
-The repository itself concludes that the empirical predictor does **not** privilege A over B after only this short prefix. The stronger A-versus-B separation in hybrid v3 therefore comes from the oldest-pending architecture and the added discharge rule, not from empirical predictive information alone.
+Line 5 needs an accounting identity. For debt (i), let (a_i) be total load ever added, (d_i) event-discharge, (c_i) clock-drain, (e_i) evicted/lost load and (h_i) residual Held. Then require:
 
-The earlier `CLOSURE_ABCA.md` and `CLOSURE_BITS_AND_TANK.md` tables (0.18/0.12/0.09 and 0.24/0.11/0.01) are also not empirical evidence for a four-line listener. `ENTROPY_EXPLORATION.md` explicitly withdraws those as empirical claims: they were generated under a source with a return-to-earliest bias that the short-prefix listener had not learned. They can be retained only as oracle/source-conditioned illustrations.
+[
+a_i=d_i+c_i+e_i+h_i
+]
 
-**Required correction:** state plainly that oldest-pending creates the opening privilege. The predictor supplies quantities for the update, but it does not discover the privilege on this short example.
+with an explicit rule for whether later additions can enter an existing debt and whether a partial discharge can be credited more than once. If W sums (d_i+c_i), report each term by debt and event. If the identity does not hold, W is not a conserved amount of resolved load.
 
-### B. The W_min and Γ table
+This is the first required audit, before further aesthetic interpretation.
 
-`ONE_SYSTEM.md` reports, under the stronger filter:
+## Does it join THE_ONE_STATE?
 
-| Length | W_min | W_max | Γ_max |
-|---:|---:|---:|---:|
-| 5 | 0.42 | 1.45 | 1.04 |
-| 6 | 0.42 | 1.97 | 1.55 |
-| 7 | 0.42 | 3.39 | 2.97 |
+**No. It remains a second listener beside the shared one.**
 
-The subtraction is broadly consistent at the displayed precision: 1.45−0.42=1.03 rather than 1.04 (unrounded internal values could explain the 0.01 difference); the other two rows match. The earlier `WMIN_AND_GAMMA.md` search used M=3, C=8, ε=0.55 and a weaker well-made definition, and found W_min=0 because pure repetition was admissible. The newer page's W_min≈0.42 depends on adding the ≥2-symbol and resolved≥0.1 restrictions. That is not an arithmetic error; it is a changed definition. But no search script or full enumeration is present to reproduce the newer table.
+`THE_ONE_STATE` defines one state after each note as a probability distribution over readings still held, with each reading carrying a store, open material and unsettled cut chances. Quantities are readings of that same state in bits. The Grok proposal instead has a predictive model plus a scalar Held quantity and age-ordered pending list.
 
-### C. The held-final-note example
+Possible analogies are not mappings:
+- Grok Held might resemble Open, or Open + Pending, but neither equality is defined.
+- Grok pending debts might resemble unresolved cuts, but the items and their bit weights are not shown to be the same.
+- Grok clock-drain removes Held; the shared proposal's pipe transfers cut material into Kept. Those are different operations.
+- Grok capacity C bounds Held; the shared page's C_hold applies to the dearest Open and explicitly treats Pending separately.
+- Grok W and Γ have no present shared-state definition.
 
-`HYBRID_V3.md` reports that G with a held final note resolves 6.17 and finishes at Held=0.05, while the equal-duration version resolves 3.11 and leaves Held=3.11. This is an interesting duration effect. It depends on the chosen clock rule (drain only beyond duration 1), c_rate=3, and the chosen update. The handoff page does not provide the event-by-event ledger needed to reproduce 6.17 and 0.05. The claim is therefore a reported result, not a result independently verified here.
+Both using bits does not unify their states. A join requires an explicit map from the Grok predictive distribution, Held and pending list to the shared (S(t)), and proof that every reported quantity is a function of that single state without a second uncharged queue or memory budget.
 
-### D. The available Python file is a different model
+This does not mean THE_ONE_STATE is solved. Its own long-record tests show the standing listener often hears little, and its line-ending problem remains open. The right response is to repair or reject the shared state through common tests—not to call two incompatible states one listener.
 
-The only matching Python file in the Grok branch is `reports/grok/equations_grok.py`. It implements an earlier residual-tagged path score P(song), with LAG=2, RHO=0.90, P_POWER=1.25, ALPHA=1.2, BETA=0.6, MU=2.0, NU=0.6, SMOOTH=0.25, and other constants. It converts pitch, chord root, and onset phase to symbols and computes a path score J. It does **not** implement the Held variable, oldest-pending queue, clock drain, W, W_min, or Γ in `ONE_SYSTEM.md`. It cannot reproduce the ten-line system's tables.
+## New music-cognition evidence: implications, not validation of Held
 
-I searched the Grok branch tree for hybrid/Held/Grok implementation files. The documentation files are present, but there is no separate executable for `HYBRID_V3` or the strong-filter W_min search. This is the largest immediate reproducibility gap.
+### Ishida & Nittono (2024): expectation sources interact
 
-## Is it the shared listener or a second system?
+The full author manuscript reports 37 analyzed participants (40 recruited), melodies in all 12 major keys, and a preregistered design. It separately manipulated:
+- schematic expectation from tonal syntax (an out-of-key ending);
+- dynamic expectation learned online from melodic-contour transition probabilities.
 
-**At present, it is a second system beside the shared listener.** It overlaps with the shared account, but it has not been expressed as a reading of the same state.
+The two manipulations elicited ERAN and MMN responses in a similar latency range. Their simultaneous violation produced an ERP response larger than the sum of the two single violations (interaction (F(1,36)=9.76,p=.004)). The authors discuss at least two alternatives: antagonism between one expectation being met while the other is violated, and heightened salience of the double deviant. They explicitly say further evidence is needed to establish the proposed predictive hierarchy. <Cite refs={["turn528405view4","turn172268view0","turn303663view4","turn559254view2"]}/>
 
-The current `THE_ONE_STATE.md` defines one state after each note as the probability distribution over readings still held, with each reading carrying a store, an open part, and cut chances. Its rule is least description cost within the limit. Its unit is bits. The present limit is currently expressed as C_hold=17 bits on the dearest Open (Pending is explicitly outside that bound), plus a separate Kept-store growth rate c=10 bits/second; the page itself says these are two bounds on one channel and that their proposed relation remains to be tested.
+This matters because a single scalar “Held” may collapse expectation sources that interact nonlinearly. The study does not show that a queue is wrong; it shows that a single undifferentiated debt amount cannot simply be assumed psychologically sufficient.
 
-Grok's hybrid instead has a Dirichlet-multinomial predictive model, a scalar Held∈[0,C], and an ordered pending list of symbols with contributions. It uses M, α, a discharge floor, a non-oldest discharge fraction, an accumulation threshold, C, and c_rate. Those are not presently the same state variables as the shared listener's distribution over readings, Open, Pending, and Kept.
+### Benes et al. (2026): prediction error, memory and temporal position
 
-There is overlap:
-- both use probabilities and surprisal in bits;
-- both update causally as notes arrive;
-- both preserve some account of unresolved past material;
-- both use a finite-memory or capacity idea;
-- both allow duration to affect what remains unresolved.
+The full paper used instrument identity as a probabilistic cue to consonant or dissonant endings in Bach chorale phrases. Sixty participants heard 40 phrases; instrument A/B predicted one ending type at 75%, with the alternative at 25%. Neutral images appeared before and after the critical musical change; recognition and confidence were tested 24 hours later. <Cite refs={["turn172268view1","turn303663view1"]}/>
 
-But overlap is not identity. To join them, Grok must give an explicit map from its predictive distribution, Held, and pending list to the shared state S(t), and show that every quantity is computed from that same S(t). If Held is intended to be Open, say exactly how; if pending is the shared Pending, show the same items and same bit costs; if the Dirichlet predictive distribution is part of each reading's store, specify the factorization. No extra independent queue may be added beside S(t) and still be called one state.
+Unsigned trial-wise prediction error predicted recognition and confidence. The PE-confidence association was stronger for images shown before the musical change; value itself did not predict accuracy or confidence in the corresponding analyses. The authors explicitly acknowledge that prediction error and contextual/event-boundary change were not independently manipulated, so event segmentation remains a competing explanation. <Cite refs={["turn303663view2","turn303663view3","turn559254view0"]}/>
 
-There is also a limit mismatch. Grok's hybrid v3 uses C=10 and c_rate=3; its W_min search uses C=8; the shared page uses C_hold=17 and c=10 bits/second. All are in bits or bits/second, but a common unit does not make the capacities or the underlying quantities identical. These constants cannot be merged by verbal analogy.
+This supports a role for expectation violation in memory encoding. It does **not** show that more unresolved Held makes music better, that debt discharge is pleasurable, or that Γ measures musical value.
 
-## What would falsify it — tests that have teeth
+### Seeberg et al. (2025): rhythmic complexity depends on layers
 
-The page's current falsifiability section is a useful start, but the following tests are more diagnostic and should be forecast before running:
+The accessible record reports two online studies (N=108 and N=46), with 12 rhythms presented in four layer configurations. Syncopation’s relationship to pleasurable urge to move differed by rhythmic-layer configuration; the snare-only condition was nearly flat, while fuller combinations showed stronger inverted-U patterns. I did not inspect the full paper or supplement, so this is provisional evidence only. <Cite refs={["turn528405view2","turn172268search1"]}/>
 
-1. **Predictor versus oldest-first control.** Run A B C A, A B C B, and A B C X with (a) the empirical predictor alone, (b) oldest-pending alone, and (c) the hybrid. The predictor-only control should reproduce the equality in `ENTROPY_EXPLORATION.md` on the four-symbol case. The hybrid's A/B separation must be attributed to the queue, not to the predictor.
-2. **Same prefix, different future.** Compare A B C A with A B C A D. At the fourth event their observed prefixes are identical. The listener cannot know at that instant that one is the final line and the other continues. The model may identify a first-return cycle; it must not call that a phrase termination unless later evidence changes the decision.
-3. **Reverse test.** Score every test sequence and its reversal with parameters frozen. Report both the score difference and the Held trajectory. If the direction claim is real, it must survive symmetric examples and must not depend only on a terminal-duration convention.
-4. **Duration/speed test.** Keep symbols fixed and scale every duration by ½ and 2. The current `d>1` clock rule has a built-in threshold in the chosen unit; if line cuts or rankings change abruptly at that threshold, the result is a property of the clock convention. A scale-invariant or principled tempo treatment must be stated before the test.
-5. **Capacity test.** Vary C while holding every other parameter fixed. Report what is dropped, how much Held remains, and whether old returns cease to count. If oldest pending is dropped only when Held>C, the precise tie/drop rule must be specified.
-6. **Loop and noise controls.** Test pure vamps, repeated noise, a scramble, a long excursion with one return, and a varied return. The strong well-made filter must be fixed before the run, not adjusted to exclude whichever counterexample wins.
-7. **Γ test.** For every class, publish the complete enumeration or code, the admissible set, W values, W_min, and ties. Then test whether Γ predicts independent judgements rather than merely reproducing its own definition.
-8. **One-state test.** Run the same notes through the shared state and Grok's state and compare each proposed shared quantity. A successful join requires the same bits for quantities explicitly claimed identical, not just similar rankings or a shared vocabulary.
+It warns against treating rhythmic complexity as a single scalar independent of instrumentation and layer interaction.
 
-## Line-by-line relation to THE_ONE_STATE
+## Falsification tests required before acceptance
 
-| Grok quantity | Closest shared-state term | Status of the mapping |
-|---|---|---|
-| Predictive distribution q(context) | Chances of readings / each reading's store | Possible correspondence, not defined; different model objects so far. |
-| Held | Open or Open+Pending | Not mapped. The shared page explicitly distinguishes Open, Pending, and Kept. |
-| Ordered pending symbols | Pending open notes / unresolved cuts | Superficial resemblance; no proof that the same items or bit amounts are held. |
-| Clock drain | Kept-store growth / time allowance | Not the same operation: one removes Held; the other transfers cut material into Kept at a rate. |
-| Capacity C | C_hold / total present bound | Not the same: Grok C caps Held; shared C_hold caps a particular Open term and excludes Pending. |
-| W | resolved Held | No shared-state quantity yet; must be defined as a function of S(t). |
-| Γ | no current shared equivalent | New objective proposal; needs independent validation. |
+1. **Predictor/queue ablation:** compare predictor alone, FIFO queue alone, and hybrid on ABCA, ABCB, ABCX. Attribute any ABCA advantage to the component that creates it.
+2. **Debt conservation:** publish the per-debt identity above for every event in every numerical example.
+3. **Tempo invariance:** scale identical note sequences to half and double speed. Report changes in Held, W, Γ and inferred closure. If endings shift with tempo, that is a substantive clock hypothesis, not an innocuous implementation detail.
+4. **Rotation/reversal:** rotate loops and reverse sequences with all parameters frozen. Separate asymmetry caused by input from asymmetry imposed by FIFO and past-only prediction.
+5. **Trivial-path attack:** constant vamps, two-note alternation, immediate return, random excursion plus one return, and varied return. Freeze the well-made filter before the run.
+6. **Closure-class sensitivity:** repeat Γ rankings across independently motivated closure classes. If rankings reverse, Γ is class-relative, not an invariant quality measure.
+7. **Search certification:** for small alphabets and lengths, publish exhaustive enumeration and compare with any beam/heuristic search.
+8. **Human validation:** preregister separate measures of closure recognition, prospective anticipation, tension, satisfaction/relief, pleasure and preference. No one outcome stands in for greatness.
 
-## What I would tell the maintainer
+## Final classification
 
-Grok's strongest new contribution is not a new predictive-information formula. It is the proposal that unresolved anticipatory load is carried in an age-ordered queue, so a return to the oldest still-open material can discharge more than a return to a newer item. That is a clear, falsifiable mechanism and it explains why its hybrid table separates A B C A from A B C B. But the repository's own entropy control shows that the Dirichlet predictor alone does not make that distinction on a four-symbol prefix. The privilege is coming from the oldest-pending architecture and its hand-set discharge rules.
+- **Derived:** conditional next-event probabilities/surprisal under a specified predictor; Γ = W − W_min once W and exact W_min are defined; first event is chronologically oldest.
+- **Told:** model family, parameters, capacity, debt ordering, discharge rule, clock rate, closure class, well-made thresholds and hierarchy.
+- **Assumed:** unresolved surprisal is a debt; oldest-first is privileged; duration drains it; W measures meaningful anticipatory work; larger Γ tracks musical greatness; the resulting state corresponds to a human listener.
 
-I cannot reproduce the 0.63/0.17 or the strong-filter W_min table from the current files. The ten-line page lacks full update equations and parameters; HYBRID_V3 is a prose algorithm with additional chosen constants; WMIN_AND_GAMMA documents an earlier, weaker filter; and equations_grok.py is an older, different path score. Please file the executable hybrid and search, with the exact settings and event-by-event ledgers, before treating those numbers as checked.
-
-As written, Grok's system is not yet the shared listener. It has a different internal state and different limits. It could be incorporated only by expressing its predictive beliefs, Held, and pending list as explicit readings of THE_ONE_STATE's single S(t), with no second queue or second memory budget. Until that mapping exists, it is a second candidate system—not a harmonisation.
-
-## Strongest doubt
-
-The oldest-pending queue may be a useful general mechanism of temporal expectation, but it may also be the very musical preference it is supposed to explain, encoded as a generic FIFO rule. The decisive question is whether the queue and its discharge magnitude can be derived from a bounded listener's general update problem, without stipulating that the oldest item deserves privileged resolution. The current evidence does not answer that.
+**Recommendation:** keep ONE_SYSTEM as a rival hypothesis, not the shared listener. Require an executable transition rule, exact search, event-by-event debt ledger, and a mapping to THE_ONE_STATE before any claim of unification. The decisive test is whether its distinctive FIFO and clock assumptions predict independent observations that the shared state and simpler baselines cannot.
