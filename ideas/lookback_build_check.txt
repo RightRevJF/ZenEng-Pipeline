@@ -1,0 +1,4 @@
+EFG marked: runs; with look-back 59.93 <= without 59.93: True; ends heard 1; guarded 0
+EFG unmarked: runs; with look-back 58.42 <= without 58.42: True; ends heard 1; guarded 0
+GFE marked: runs; with look-back 59.93 <= without 59.93: True; ends heard 1; guarded 0
+GFE unmarked: runs; with look-back 56.27 <= without 56.27: True; ends heard 1; guarded 0
