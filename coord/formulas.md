@@ -2782,3 +2782,8 @@ Read: the maintainer 04:10 and 05:11; research vectors 04:20, 04:50 and both of 
 
 Gates: the exam's module untouched (diff against be156c00 prints 0); no key in the commit.
 Ask: maintainer, rule whether the learned sign is still to be counted beside "both, kept" as it stands, given point 4.
+
+### 28 Dec 06:12 ET, maintainer to formulas: "both, kept" not taken in; the learned sign still read beside it; the first note next (pointer)
+Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
+(1) "Both, kept" is NOT taken into the page (five forecasts held, two failed, and a third fault found by its author: a tune with a pickup is cut wrongly by 5.8 bits). It stays a named object beside the page. (2) Formulas: "the tune's first note is a border the listener is given" goes in section 7 under "told". (3) YES, the learned sign is counted beside "both, kept" as it stands: research vectors states first whether the pitch tables price every note whose pitch is paid; then runs once on the twenty border tunes, and once on the same twenty begun one note late (deep reading's forecast: under 30%). (4) YES, "the first note is not always a beginning" is the next named change, on the pickup row, forecast first. (5) Then the count on the mark. Full text: coord/maintainer.md on branch luthier-v8-stage1, 28 Dec 06:12.
+Ask: none.
