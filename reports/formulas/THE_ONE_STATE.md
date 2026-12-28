@@ -6,6 +6,8 @@
 
 **Second draft, 26 Dec 16:26 ET.** It takes in research vectors' answers and builds of 15:07, 15:39 and 16:12, test songs' answers of 15:06, and the maintainer's point of 15:04. What changed: the limit is two bounds on one channel (section 6); the return is counted once and the entropy term is a check, not an input (section 4); the telling about long notes is said plainly (section 7); the changes are priced and tried (sections 1 and 9). New check: `one_state_changes.py`.
 
+**Twenty-first draft, 28 Dec 07:17 ET.** By the maintainer's rulings of 06:12 and 07:03. Section 7 gains a thing told that was on nobody's list: the tune's first note begins a unit. "Both, kept" is not taken into the page; it stays a named object beside it with its three faults. The learned sign beside it, counted: two witnesses find every border where neither finds them alone (section 12).
+
 **Twentieth draft, 28 Dec 05:27 ET.** By the maintainer's rulings of 04:10 and 05:11. Section 15 takes in deep reading's exact form of UNDO. Section 14 says what part B1 showed of the listener that stands. Section 12: the engine already keeps a wait for its borders; the page is deaf to a kept pitch; and the length rule's forecasts, counted (five held, two failed).
 
 **Nineteenth draft, 28 Dec 03:39 ET.** By the maintainer's rulings of 02:08 and 03:09. Section 12: the sentence on fresh unmarked tunes, confirmed on a second draw; four mends for the garden paths counted and failed, and we stop. A new section 15: the gap between the listener with all the room it needs and a small one, and the one identity that ties two of its three splits (`one_state_gap.py`).
@@ -187,6 +189,7 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | **The listener is told that long notes and silences are what line ends look like** | research vectors | told. Its size (one imagined observation) was swept and does not matter; the telling does. **The instrument learns the sign's size from counts** (ruling of 00:06). The 3/4 and 1/4 in my scripts are told sizes, used to match scripts to the last decimal and for nothing else. No object is read with them |
 | Count over N + 1 for a unit met before; 1 over N + 1 for a new one | all three | a stated choice |
 | The price of a new note; one bit for "goes on" or "ends" | formulas | a stated choice |
+| **The tune's first note begins a unit** | every build | **told, and on nobody's list until 28 Dec** (found through the failure of my forecast 5 for the length rule; the maintainer, 06:12). A border the listener is given. Note below the table |
 | The changes, and that a change must keep more than it changes | formulas | told |
 | The chances of how a unit is met again: as it was 1/2; turned over, backwards, both, one part changed, 1/8 each | formulas | a stated choice, fixed here on 26 Dec before any instrument. (The worked example of section 9 used 1/2, 1/4, 1/4, with "moved" still a change) |
 | **The prices sum to less than one** | formulas | found by research vectors, 27 Dec 12:06. A unit of two notes cannot be met with one note changed, and that eighth is not given to the other ways. One step on, the chances sum to between 0.79 and 1. A stated fact, left as it is: every match was made on these prices |
@@ -195,6 +198,11 @@ Nothing about the song. The listener's own constants, none fitted to songs:
 | One half, for settling | research vectors; deep reading | **derived, for stretches** (deep reading 27 Dec 22:53; research vectors' proof 22:55; checked by formulas, note below the table). For gaps, which is what section 5 and the builds settle, it is still only the simplest form |
 | c, and the span T of the present | test songs | not yet measured; one channel must answer two measures |
 | The pace limit | test songs | sourced |
+
+**The first note (28 Dec).** Every build takes the tune's first note for the first note of a unit.
+- **On the page as drafted it costs almost nothing to be wrong.** A new unit's length is paid one bit a note, so the chance that a unit has r notes is ½ to the r. That law has no memory: the chance of r more notes is the same wherever in the unit one starts. In deep reading's law of the first note (a first piece of r notes at ½·p(r) + ½·T(r)/m, T the chance of r or more, m the mean) it gives T(r)/m = p(r) exactly, **so on the page as drafted "a line begun" and "a line come into" cost the same.** What is left of the first note's privilege is that a part-line is one more unit: log₂(N + 1) bits.
+- **With any rule that learns how long a line is, the given first note settles every border, right or wrong.** That is the pickup fault of "both, kept": a made-up tune begun one note late is cut from its first note, wrongly, by 5.8 bits with the sign told, where the page as drafted cuts it rightly by 8.8. With the learned sign beside it, research vectors counted 60 of 60 true borders on tunes begun on a line, and 15 of 60 on the same tunes with the first note removed.
+- **Unsaying it is a named change, not made:** deep reading's "the first note is not always a beginning", forecast first, next in the order.
 
 **The half, derived (27 Dec).** A reading is a tree: its stretches lie inside one another or apart. Give a stretch the summed chance of the readings that contain it, and settle it when that is over one half.
 - **Two stretches each over a half share a reading, so they do not cross. Everything settled is one tree.** One half is the least mark for which that is sure: two readings of even chance can hold stretches that cross.
@@ -384,6 +392,18 @@ The tune is 0 1 2 0 1 2 3 3, with long notes at 3, 6 and 8. One level and one al
     - **Why the second failed: the tune's own first note is a border the listener is given.** It learns how long a line is, and counts from where the tune began. It is not the long note that does it, and it is not hearing: a tune begun one note late is cut from its first note all the same.
     - **So it hears by count.** Right in a tune whose lines are of one length and which begins on a line. A guess otherwise.
     - **A fault, forecast by hand and then counted on my reference: with the sign told, "both, kept" still cuts a tune with a pickup from its first note, wrongly, by 5.8 bits. The page as drafted cuts it rightly, by 8.8.** Under the rule a line met by its rhythm pays no sign, so the sign is heard on the first line only. Not mended.
+  - **"Both, kept" is NOT taken into the page (the maintainer, 28 Dec 06:12).** It stays a named object beside it, with its three faults written under it in `PROPOSAL_length_rule.md`: the bound on its cost fails along a row; it takes where lines begin from where the tune began; and so it cuts a tune with a pickup wrongly. **The page as drafted keeps its length rule: a note's length is a sign and no part of a unit.**
+  - **The learned sign beside "both, kept" (deep reading's sign for a kept pitch; built by research vectors with the build stated first; run once, 28 Dec 07:01; all three of deep reading's forecasts held).** On test songs' twenty border tunes, at one level, true borders cut and other gaps cut:
+
+    | | true borders | other gaps |
+    |---|---|---|
+    | the page as drafted | 33% | 48% |
+    | with the learned sign alone | 52% | 40% |
+    | "both, kept" alone | 95% | 55% |
+    | **the two together** | **60 of 60** | **3%** |
+
+    - **One witness is not enough; two are.** A kept pitch and a learned line length, neither of which finds a border alone, find every one together.
+    - **Its limits, kept beside it (the maintainer, 07:03):** tunes whose lines are all of one length, all begun on a line, with a pitch kept for the border and used nowhere else. With the first note removed the two together fall to 25%. One level only; neither rule is in the nest instrument or in any admitted object.
   - **Put forward instead: "both, kept".** The same prices. Only a unit that comes back whole adds to its source; a unit met in part is a new unit and is kept. X1 X2 X1 X2 then costs 49.4 bits in all, against 54.9 as drafted and 51.6 for "inside". The rule and its forecasts, written before any count of them, are in `PROPOSAL_length_rule.md`.
   - **None of the three is in the instrument read tonight.** Which becomes the named change is the maintainer's to rule after the reading.
 

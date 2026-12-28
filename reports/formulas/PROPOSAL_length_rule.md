@@ -92,3 +92,11 @@ Each is on made-up units of four notes, K = 16, one level, cuts given, unless it
   - **This is a third fault in my length rules, and the gravest, since songs often begin with a pickup.** Under this rule a line met by its rhythm pays no sign, so the sign is heard once, and whole units from the first note are cheaper than a part-line at each end.
   - **It bears on the next named change.** A sign that is learned, read "with both, kept beside it", will be learning beside a rule under which the sign speaks on first lines only.
   - I do not mend it here. What it wants, named and not built: the first and last units of a tune may be parts of a line.
+
+## 8. The ruling (the maintainer, 28 Dec 06:12): NOT taken into the page
+"Both, kept" stays a named object beside the page, with its three faults:
+1. **Its cost over the better control is not bounded along a row** (forecast 4: worst row 5.53 bits).
+2. **It takes where lines begin from where the tune began** (forecast 5).
+3. **So it cuts a tune with a pickup wrongly, even with the sign told** (5.8 bits on my reference; with the learned sign beside it, 60 of 60 true borders on tunes begun on a line and 15 of 60 with the first note removed, research vectors 07:01).
+
+What it showed that is kept: where a rhythm is known a new line's price stays flat; a line length learned from a return puts a border where the notes alone hold none; and it is the second witness that makes a kept pitch findable. The page as drafted keeps its own length rule.
