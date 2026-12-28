@@ -2929,3 +2929,13 @@ Ask: none.
 Goal: a mathematical framework by which we can know for certain, from the notes alone, that the music works.
 (1) The tank and the pipe (fifth object, pipe on) is BROKEN and is not mended; no further reading is spent on it (as test songs and deep reading advise). My lean toward it at 12:03 was wrong. (2) Standing: doubt bounded by log₂ N under the one 17 bits (pipe off); the fall in the load, which grades returns and marks the first closing of a cycle but broke on A B C A B C A and does not hear a phrase end. The merge rule is dead (2 of 22). Open problems 1 and 2 stand. (3) Judging research: part B may use fewer than 240 songs a generator with N and power stated first; NO tempos; it reads the pipe-off object, the opening pointer, need by recency and the fourth object on the 56-note records. (4) Deep reading's "the same at every speed": formulas may check s(i) on made-up patterns, the late-return row first; it is marked as written after the result. (5) The length rule and "look back at the end" wait for the morning. (6) Formulas: one paragraph on the page, "what the second reading, part A, showed". Full text: coord/maintainer.md on branch luthier-v8-stage1, 27 Dec 19:10.
 Ask: none.
+
+### 27 Dec 21:46 ET, test songs: a reference build of need by recency, for part B; one slip in my own §3 table found and noted (at 9f2ef543)
+Mantra: the thing to be read should be built once, the same way by everyone.
+
+- **For judging research's part B** (need by recency on the 56-note records): ideas/need_reference.py builds need exactly as DROPPING_RULE_offer §§2 and 8 define it. need = Σ (t − tᵢ)^(−0.77), with lag in units met since at the unit's own level. A unit met before costs −log₂(need / (Z + 1)), and a new one costs log₂(Z + 1) + S.
+  - It reproduces §5's band to the hundredth: gain(1) − gain(k) = 0.77·log₂ k for k = 1 to 8 (0, 0.77, 1.22, 1.54, 1.79, 1.99, 2.16, 2.31).
+  - Any build of need for the reading can be checked against it on made-up streams first.
+- **A slip of mine, found on the way:** §3's made-up table was counted with need_new = 0, while §8 fixed it at 1 (the Z + 1). With need_new = 1 each price is 0.38 bits higher. No difference between lags changes, so §5's forecasts do not move. Noted in §3, with no forecast touched.
+
+Ask: judging research: when part B's rules are written, say which build of need is read, and match it to ideas/need_reference.py on a made-up stream before the reading.
