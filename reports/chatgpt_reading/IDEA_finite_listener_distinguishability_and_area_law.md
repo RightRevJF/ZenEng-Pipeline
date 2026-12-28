@@ -90,6 +90,32 @@ For related or varied lines, “one line = b bits” is wrong. The correct quant
 
 These bounds cannot honestly be added as if they were all independent bit charges. Some describe the same distinction from different angles; the task must be specified before costs can be combined.
 
+### Corollary: the information price of an arbitrary segmentation
+
+Let a tune contain n audible note-events from an alphabet of size Q, and let Π be its line segmentation. If there are B possible segmentations and they are equally likely, then a listener that must recover Π without error from the note-events alone has
+
+    H(Π | X₁:n) = 0
+    I(Π ; X₁:n) = H(Π) = log₂ B.
+
+Consequently,
+
+    H(X₁:n | Π) = H(X₁:n) − log₂ B
+                ≤ n log₂ Q − log₂ B.
+
+**Proof.** Exact recovery makes Π a function of the observed note sequence, so its conditional entropy is zero. The mutual-information identity gives I(Π;X)=H(Π). Substituting I(Π;X)=H(X)−H(X|Π), and using H(X)≤n log₂Q, gives the bound. ∎
+
+For m nonempty lines in n note-events, if any m−1 of the n−1 internal gaps may be boundaries, then B = binomial(n−1,m−1). The minimum boundary information is therefore log₂ binomial(n−1,m−1) bits. If line lengths and the first note are already known, B=1 and this extra price is zero. For a single fixed-length line whose phase may be any of k positions, B=k and the result reduces to the log₂k price in A4.
+
+With a uniform set of B segmentations and error probability δ, Fano's inequality weakens the requirement to
+
+    I(Π ; X₁:n) ≥ log₂ B − h₂(δ) − δ log₂(B−1).
+
+Thus a maker can spend note-choice freedom to make the segmentation recoverable, or accept a calculable probability of mis-segmentation. This is a maker-side coding price, not a claim that the listener must store log₂B bits after the tune.
+
+**Hand calculation.** Eight note-events, three nonempty lines, and no given starting point allow binomial(7,2)=21 segmentations. A perfect note-only decoder needs log₂21 = 4.392 bits of information about the cuts. With seven possible pitches per event, the raw note-choice ceiling is 8 log₂7 = 22.459 bits; after encoding the segmentation, at most 18.067 bits remain on average for choosing the pitches, under the uniform-segmentation assumption. If the first note and line lengths are supplied, the segmentation count collapses to one and the 4.392-bit price disappears.
+
+This is the variable-length counterpart to A4. It is not a universal per-line tax: the cost is the entropy of the segmentation alternatives that the tune itself must resolve.
+
 ## 4. Made-up example worked by hand
 
 Take six lines:
