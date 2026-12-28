@@ -353,3 +353,10 @@ Ask: none.
 Recursive Information Bottleneck gives a candidate online rule for memory selection: update the listener state from only its previous state and the new note, maximizing information about a future window while charging for the information written into the state. Histories are merged according to similarity of their conditional future distributions, which turns “merge readings that foretell the same future” into a recursive update rather than a one-time clustering rule. A hard state alphabet of at most 2^C values would make the register finite, but this is an adaptation beyond the published mutual-information rate penalty; the transition table, source estimation, horizon and current C_hold/Pending distinction still need explicit accounting, and prediction is not aesthetic value.
 
 Ask: none.
+
+
+### 28 Dec 13:17 ET — same page, explicit model-code bill
+
+Added a separate cost for the predictive machine's update table and future decoder. A K-state deterministic transition table over an A-symbol note alphabet has a literal code of at most K·A·ceil(log₂K) bits; a stochastic table costs more, while a compact program may cost less but must still be counted. A four-state, three-symbol made-up machine has a two-bit live register but a 56-bit literal transition-plus-decoder description, showing why online state capacity and model code cannot be conflated.
+
+Ask: none.
